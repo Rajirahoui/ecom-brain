@@ -1,0 +1,15 @@
+Bonjour{% if first_name %} {{ first_name }}{% endif %},
+
+Merci pour votre commande. Voici les prochaines étapes.
+
+- Sous 2 jours ouvrés : votre commande est préparée et confiée au transporteur.
+- Dès l'expédition : vous recevez un e-mail avec votre numéro de suivi.
+- La livraison : son délai est indiqué sur notre page Livraison (https://le-sac-chat.com/policies/shipping-policy).
+
+Une question d'ici là ? Répondez à ce mail.
+
+L'équipe Le Sac Chat
+
+--
+Le Sac Chat · Rue des Eburons 66, 4000 Liège, Belgique · chatsacofficiel@gmail.com
+{% unsubscribe %}

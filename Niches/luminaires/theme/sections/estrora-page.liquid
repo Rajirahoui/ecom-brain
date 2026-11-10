@@ -1,0 +1,91 @@
+{%- comment -%}
+  Page de contenu — Notre histoire, Contact, pages légales.
+
+  Les pages tournaient sur `main-page`, la section générique du thème : police du corps
+  pour les titres, largeur de ligne non tenue, aucun rythme vertical. Elles sortaient du
+  reste du site. Cette section reprend la grammaire de la fiche produit : Marcellus pour
+  les titres, Jost pour le texte, une colonne de lecture bornée, et le filet laiton des
+  encadrés. Demande de Raji, 2026-09-16.
+
+  Le formulaire n'apparaît que sur la page dont le gabarit est `contact` : c'est le seul
+  endroit où on attend une réponse du visiteur.
+{%- endcomment -%}
+{%- assign s = section.settings -%}
+<section class="estrora estrora-page">
+  <div class="estrora-wrap estrora-page__colonne">
+
+    <header class="estrora-page__tete">
+      {%- if s.surtitre != blank -%}
+        <span class="estrora-sur">{{ s.surtitre }}</span>
+      {%- endif -%}
+      <h1>{{ page.title }}</h1>
+    </header>
+
+    <div class="estrora-page__corps rte">
+      {{ page.content }}
+    </div>
+
+    {%- if page.template_suffix == 'contact' -%}
+      <div class="estrora-page__form">
+        <h2>{{ s.form_titre }}</h2>
+        {%- if s.form_intro != blank -%}
+          <p class="estrora-page__form-intro">{{ s.form_intro }}</p>
+        {%- endif -%}
+
+        {%- form 'contact', class: 'estrora-form' -%}
+          {%- if form.posted_successfully? -%}
+            <p class="estrora-form__ok" role="status">{{ s.form_merci }}</p>
+          {%- endif -%}
+          {%- if form.errors -%}
+            <p class="estrora-form__erreur" role="alert">
+              {{ form.errors | default_errors }}
+            </p>
+          {%- endif -%}
+
+          <div class="estrora-form__duo">
+            <label class="estrora-form__champ">
+              <span>Votre nom</span>
+              <input type="text" name="contact[name]" value="{{ form.name }}" autocomplete="name" required>
+            </label>
+            <label class="estrora-form__champ">
+              <span>Votre e-mail</span>
+              <input type="email" name="contact[email]" value="{{ form.email }}" autocomplete="email" required>
+            </label>
+          </div>
+
+          <label class="estrora-form__champ">
+            <span>Numéro de commande <em>— si vous en avez un</em></span>
+            <input type="text" name="contact[Numéro de commande]" value="{{ form.body }}">
+          </label>
+
+          <label class="estrora-form__champ">
+            <span>Votre message</span>
+            <textarea name="contact[body]" rows="6" required>{{ form.body }}</textarea>
+          </label>
+
+          <button type="submit" class="estrora-form__envoi">{{ s.form_bouton }}</button>
+          <p class="estrora-form__note">{{ s.form_note }}</p>
+        {%- endform -%}
+      </div>
+    {%- endif -%}
+
+  </div>
+</section>
+{% schema %}
+{
+  "name": "Estrora — page",
+  "settings": [
+    {"type":"text","id":"surtitre","label":"Surtitre"},
+    {"type":"header","content":"Formulaire (gabarit contact seulement)"},
+    {"type":"text","id":"form_titre","label":"Titre du formulaire","default":"Écrivez-nous"},
+    {"type":"textarea","id":"form_intro","label":"Introduction",
+     "default":"Une question sur une pièce, un format, une pose, une commande en cours ? C'est nous qui répondons, pendant les horaires ci-dessus."},
+    {"type":"text","id":"form_bouton","label":"Bouton","default":"Envoyer le message"},
+    {"type":"textarea","id":"form_merci","label":"Message de confirmation",
+     "default":"Message reçu. Nous répondons sous un jour ouvré."},
+    {"type":"textarea","id":"form_note","label":"Note sous le formulaire",
+     "default":"Vos coordonnées servent à vous répondre, rien d'autre."}
+  ],
+  "presets": [{"name":"Estrora — page"}]
+}
+{% endschema %}

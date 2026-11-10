@@ -1,0 +1,216 @@
+{
+  "_note": "Textes du bloc bundle (`custom.offre`), posés le 2026-10-07 quand le bundle est remis sur toutes les fiches. Les fiches d'applique sans métachamp gardent le texte du thème (« Une applique / Deux appliques / Trois appliques »). `defaut` = offre cochée à l'ouverture ; sans lui, c'est l'offre qui porte le badge, sinon la deuxième. Avant : `avant` garde la valeur remplacée. Badge « Le plus choisi » remplacé par « Notre conseil » le 2026-10-07 : aucune vente ne l'appuie (gate HALAL §3).",
+  "produits": {
+    "atelier-27-abat-jour-metal": {
+      "avant": {
+        "mot_unite": "Abat-jour",
+        "nom1": "Un abat-jour",
+        "usage1": "Pour un point unique : une table, un plan de travail.",
+        "nom2": "Deux abat-jour",
+        "usage2": "Au-dessus d'un îlot, ou dans deux pièces.",
+        "badge2": "Le plus choisi",
+        "nom3": "Trois abat-jour",
+        "usage3": "Alignés au-dessus d'un îlot de cuisine."
+      },
+      "offre": {
+        "mot_unite": "Suspension",
+        "nom1": "Une suspension",
+        "usage1": "Pour un point unique : une table, un plan de travail.",
+        "nom2": "Deux suspensions",
+        "usage2": "Au-dessus d'un îlot, ou dans deux pièces.",
+        "nom3": "Trois suspensions",
+        "usage3": "Alignées au-dessus d'un îlot de cuisine.",
+        "badge3": "La meilleure offre",
+        "defaut": 2
+      }
+    },
+    "colonne-183-lampadaire-led-variation": {
+      "offre": {
+        "mot_unite": "Lampadaire",
+        "nom1": "Un lampadaire",
+        "usage1": "À côté d'un canapé ou d'un fauteuil de lecture.",
+        "nom2": "Deux lampadaires",
+        "usage2": "De part et d'autre d'un canapé, ou dans deux pièces.",
+        "badge2": "La meilleure offre",
+        "defaut": 1
+      }
+    },
+    "macaron-suspension-deux-coques": {
+      "offre": {
+        "mot_unite": "Suspension",
+        "nom1": "Une suspension",
+        "usage1": "Au-dessus d'une petite table ou d'un bureau.",
+        "nom2": "Deux suspensions",
+        "usage2": "Au-dessus d'une table à manger, ou dans deux pièces.",
+        "nom3": "Trois suspensions",
+        "usage3": "Alignées au-dessus d'un îlot ou d'une longue table.",
+        "badge3": "La meilleure offre",
+        "defaut": 2
+      }
+    },
+    "bille-veilleuse-usb-tactile": {
+      "offre": {
+        "mot_unite": "Veilleuse",
+        "nom1": "Une veilleuse",
+        "usage1": "Sur une table de chevet ou un bureau.",
+        "nom2": "Deux veilleuses",
+        "usage2": "De chaque côté du lit.",
+        "nom3": "Trois veilleuses",
+        "usage3": "Une pour chaque chambre."
+      }
+    },
+    "coupole-lampe-a-poser-verre-laiton": {
+      "offre": {
+        "mot_unite": "Lampe",
+        "nom1": "Une lampe",
+        "usage1": "Sur un chevet, un bureau ou un buffet.",
+        "nom2": "Deux lampes",
+        "usage2": "De chaque côté d'un lit ou d'un buffet."
+      }
+    },
+    "halo-lampe-de-table-champignon-sans-fil": {
+      "offre": {
+        "mot_unite": "Lampe",
+        "nom1": "Une lampe",
+        "usage1": "Sur un chevet, un bureau ou une étagère.",
+        "nom2": "Deux lampes",
+        "usage2": "De chaque côté du lit, ou sur la table du dîner.",
+        "nom3": "Trois lampes",
+        "usage3": "Le long d'une table ou d'une étagère."
+      }
+    },
+    "fuseau-lampe-de-table-conique-sans-fil": {
+      "offre": {
+        "mot_unite": "Lampe",
+        "nom1": "Une lampe",
+        "usage1": "Sur la table du dîner, un comptoir ou un chevet.",
+        "nom2": "Deux lampes",
+        "usage2": "De chaque côté du lit, ou aux deux bouts d'une table.",
+        "nom3": "Trois lampes",
+        "usage3": "Alignées sur une longue table."
+      }
+    },
+    "trait-applique-miroir-salle-de-bain-noir": {
+      "avant": {
+        "mot_unite": "Applique",
+        "nom1": "Une applique",
+        "usage1": "Au-dessus d'un miroir de salle de bain.",
+        "badge1": "Le plus choisi",
+        "nom2": "Deux appliques",
+        "usage2": "Pour deux salles d'eau, ou deux miroirs."
+      },
+      "offre": {
+        "mot_unite": "Applique",
+        "nom1": "Une applique",
+        "usage1": "Au-dessus d'un miroir de salle de bain.",
+        "badge1": "Notre conseil",
+        "nom2": "Deux appliques",
+        "usage2": "Pour deux salles d'eau, ou deux miroirs."
+      }
+    },
+    "pivot-350-applique-murale-led-orientable": {
+      "avant": {
+        "mot_unite": "Applique",
+        "nom1": "Une applique",
+        "usage1": "Pour un point précis : une porte, un accès.",
+        "nom2": "Deux appliques",
+        "usage2": "De chaque côté d'une porte d'entrée.",
+        "badge2": "Le plus choisi",
+        "nom3": "Trois appliques",
+        "usage3": "Le long d'une façade ou d'une allée."
+      },
+      "offre": {
+        "mot_unite": "Applique",
+        "nom1": "Une applique",
+        "usage1": "Pour un point précis : une porte, un accès.",
+        "nom2": "Deux appliques",
+        "usage2": "De chaque côté d'une porte d'entrée.",
+        "badge2": "Notre conseil",
+        "nom3": "Trois appliques",
+        "usage3": "Le long d'une façade ou d'une allée."
+      }
+    },
+    "nebuleuse-32-abat-jour-sculptural-blanc": {
+      "avant": {
+        "mot_unite": "Abat-jour",
+        "nom1": "Un abat-jour",
+        "usage1": "Pour une pièce : au-dessus d'une table, d'un lit.",
+        "nom2": "Deux abat-jour",
+        "usage2": "De part et d'autre d'un lit, ou dans deux pièces.",
+        "badge2": "Le plus choisi",
+        "nom3": "Trois abat-jour",
+        "usage3": "Alignés au-dessus d'une table longue."
+      },
+      "offre": {
+        "mot_unite": "Abat-jour",
+        "nom1": "Un abat-jour",
+        "usage1": "Pour une pièce : au-dessus d'une table, d'un lit.",
+        "nom2": "Deux abat-jour",
+        "usage2": "De part et d'autre d'un lit, ou dans deux pièces.",
+        "badge2": "Notre conseil",
+        "nom3": "Trois abat-jour",
+        "usage3": "Alignés au-dessus d'une table longue."
+      }
+    },
+    "nuage-abat-jour-a-deplier": {
+      "avant": {
+        "mot_unite": "Abat-jour",
+        "nom1": "Un abat-jour",
+        "usage1": "Pour une pièce : salon, chambre, entrée.",
+        "nom2": "Deux abat-jour",
+        "usage2": "Deux formats différents, ou deux pièces.",
+        "badge2": "Le plus choisi",
+        "nom3": "Trois abat-jour",
+        "usage3": "Trois diamètres, en composition."
+      },
+      "offre": {
+        "mot_unite": "Abat-jour",
+        "nom1": "Un abat-jour",
+        "usage1": "Pour une pièce : salon, chambre, entrée.",
+        "nom2": "Deux abat-jour",
+        "usage2": "Deux formats différents, ou deux pièces.",
+        "badge2": "Notre conseil",
+        "nom3": "Trois abat-jour",
+        "usage3": "Trois diamètres, en composition."
+      }
+    },
+    "waveline-suspension-lineaire-led-noire": {
+      "avant": {
+        "mot_unite": "Suspension",
+        "nom1": "Une suspension",
+        "usage1": "Au-dessus d'une table ou d'un îlot.",
+        "badge1": "Le plus choisi",
+        "nom2": "Deux suspensions",
+        "usage2": "Pour une très longue table, ou deux pièces."
+      },
+      "offre": {
+        "mot_unite": "Suspension",
+        "nom1": "Une suspension",
+        "usage1": "Au-dessus d'une table ou d'un îlot.",
+        "badge1": "Notre conseil",
+        "nom2": "Deux suspensions",
+        "usage2": "Pour une très longue table, ou deux pièces."
+      }
+    },
+    "epingle-55-applique-murale-double-tube-55-cm": {
+      "avant": "aucun métachamp : textes du thème, badge « Notre conseil » sur l'offre 2",
+      "offre": {
+        "mot_unite": "Applique",
+        "nom1": "Une applique",
+        "usage1": "Pour un point précis : une entrée, un miroir.",
+        "nom2": "Deux appliques",
+        "usage2": "De chaque côté du lit ou du miroir.",
+        "nom3": "Trois appliques",
+        "usage3": "Alignées le long d'un couloir.",
+        "badge3": "La meilleure offre",
+        "defaut": 2
+      }
+    }
+  },
+  "sans_offre_efface": [
+    "atelier-27-abat-jour-metal",
+    "colonne-183-lampadaire-led-variation",
+    "epingle-55-applique-murale-double-tube-55-cm",
+    "macaron-suspension-deux-coques"
+  ]
+}

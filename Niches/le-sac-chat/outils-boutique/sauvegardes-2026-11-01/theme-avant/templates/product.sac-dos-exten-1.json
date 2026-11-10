@@ -1,0 +1,571 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "2901c3cb-238c-4ae5-ad93-576fa7b45359": {
+      "type": "breadcrumbs",
+      "settings": {
+        "color_scheme": "",
+        "title_home": "Accueil",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top": 12,
+        "margin_bottom": 12
+      }
+    },
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "custom_liquid_kit_cards": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{%- assign s_prod = all_products['spray-calmant-pour-chat'] -%}\n{%- assign g_prod = all_products['harnais-pour-chat-copie'] -%}\n{%- assign kit_ok = false -%}\n{%- if s_prod != blank and s_prod != empty -%}\n  {%- if s_prod.variants.size > 0 -%}{%- assign kit_ok = true -%}{%- endif -%}\n{%- endif -%}\n{%- assign g_paye = null -%}\n{%- if g_prod != blank and g_prod != empty -%}\n  {%- for v in g_prod.variants -%}{%- if v.price > 0 -%}{%- assign g_paye = v -%}{%- endif -%}{%- endfor -%}\n{%- endif -%}\n{%- assign s_gift_prod = all_products['spray-calmant-pour-chat-offert-avec-le-kit-voyage'] -%}\n{%- assign offre2_ok = false -%}\n{%- if g_paye != null and s_gift_prod != blank and s_gift_prod != empty -%}\n  {%- if s_gift_prod.variants.size > 0 -%}{%- assign offre2_ok = true -%}{%- endif -%}\n{%- endif -%}\n{%- if kit_ok -%}\n  {%- assign kit_price = product.price | plus: s_prod.price -%}\n  {%- if offre2_ok -%}{%- assign kit_price_b = product.price | plus: g_paye.price -%}\n    {%- if product.compare_at_price > product.price and g_paye.compare_at_price > g_paye.price -%}\n      {%- assign kit_compare_b = product.compare_at_price | plus: g_paye.compare_at_price -%}\n    {%- endif -%}{%- endif -%}\n  {%- assign s_cmp = s_prod.variants.first.compare_at_price -%}\n  {%- if product.compare_at_price > product.price and s_cmp > s_prod.price -%}\n    {%- assign kit_compare = product.compare_at_price | plus: s_cmp -%}\n  {%- endif -%}\n{%- endif -%}\n<style>\n  .kvb{max-width:600px;margin:14px 0;font-family:inherit;color:#2A2320;}\n  .kvb *{box-sizing:border-box;}\n  variant-radios{display:none !important;}\n  .kvb-wrap{background:#fff;border:1.5px solid #E4C9C4;border-radius:16px;padding:15px;box-shadow:0 12px 30px -20px rgba(232,93,104,.5);}\n  .kvb-head{display:flex;justify-content:space-between;align-items:center;gap:8px 10px;flex-wrap:wrap;margin-bottom:12px;}\n  .kvb-title{font-size:15px;font-weight:800;letter-spacing:.03em;margin:0;}\n  .kvb-gift{background:#2A2320;color:#fff;font-size:11px;font-weight:700;padding:5px 10px;border-radius:20px;white-space:nowrap;}\n  .kvb-packs{display:grid;grid-template-columns:1fr 1fr;gap:10px;}\n  .kvb-pack{position:relative;text-align:left;cursor:pointer;background:#fff;border:2px solid #EEDCD8;border-radius:13px;padding:13px 13px 12px;transition:border-color .15s,background .15s;}\n  .kvb-pack:hover{border-color:#F7888A;}\n  .kvb-pack.sel{border-color:#F7888A;background:#FFF1EF;}\n  .kvb-pack:focus-visible{outline:3px solid rgba(247,136,138,.5);outline-offset:2px;}\n  .kvb-check{position:absolute;top:11px;right:11px;width:18px;height:18px;border-radius:50%;border:2px solid #E4C9C4;background:#fff;}\n  .kvb-pack.sel .kvb-check{border-color:#F7888A;background:#F7888A;}\n  .kvb-pack.sel .kvb-check::after{content:\"\\2713\";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;font-size:10px;font-weight:900;}\n  .kvb-save{position:absolute;top:-10px;left:50%;transform:translateX(-50%);background:#2E9E6B;color:#fff;font-size:10.5px;font-weight:800;padding:3px 9px;border-radius:20px;white-space:nowrap;}\n  .kvb-name{font-weight:800;font-size:14.5px;padding-right:22px;}\n  .kvb-price{margin-top:6px;font-size:18px;font-weight:800;font-variant-numeric:tabular-nums;}\n  .kvb-price s{font-size:12px;font-weight:500;color:#8A7C77;margin-left:5px;}\n  .kvb-thumbs{display:flex;gap:6px;margin-top:11px;}\n  .kvb-th{position:relative;width:38px;height:38px;border-radius:8px;overflow:visible;border:1px solid #EEDCD8;background:#FFF1EF;flex:0 0 auto;padding:0;cursor:zoom-in;}\n  .kvb-th img{width:100%;height:100%;object-fit:cover;display:block;border-radius:7px;}\n  .kvb-th:hover{border-color:#F7888A;}\n  .kvb-th .kvb-zoom{position:absolute;top:-6px;right:-6px;width:17px;height:17px;border-radius:50%;background:#2A2320;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 3px rgba(0,0,0,.35);}\n  .kvb-th .kvb-zoom svg{width:9px;height:9px;}\n  .kvb-th.gift::after,.kvb-th.gift-a::after,.kvb.kvb-offre-b .kvb-th.gift-b::after{content:\"\\1F381\";position:absolute;bottom:-4px;left:-4px;font-size:12px;}\n  .kvb.kvb-offre-b .kvb-th.gift-a::after{content:none;}\n  .kvb-inc{display:flex;gap:7px;margin-top:12px;}\n  .kvb-inc-item{flex:1 1 0;min-width:0;text-align:center;border:1px solid #F0E0DD;border-radius:11px;padding:10px 4px 8px;background:#FFF8F7;}\n  .kvb-inc-item .kvb-th{margin:0 auto;}\n  .kvb-inc-p{margin-top:9px;line-height:1.2;}\n  .kvb-inc-p s{display:block;font-size:11px;color:#9a8d89;font-weight:500;font-variant-numeric:tabular-nums;}\n  .kvb-inc-p .kvb-free{font-size:12px;font-weight:800;color:#2E9E6B;}\n  .kvb-inc-p .kvb-now{font-size:12.5px;font-weight:800;color:#1a1a1a;}\n  .kvb-modal{position:fixed;inset:0;z-index:99999;display:none;align-items:center;justify-content:center;padding:20px;}\n  .kvb-modal.open{display:flex;}\n  .kvb-modal-bg{position:absolute;inset:0;background:rgba(25,12,12,.62);}\n  .kvb-modal-card{position:relative;z-index:1;background:#fff;border-radius:16px;padding:16px;max-width:360px;width:100%;box-shadow:0 30px 70px -18px rgba(0,0,0,.55);text-align:center;}\n  .kvb-modal-img{width:100%;height:auto;max-height:60vh;object-fit:contain;border-radius:10px;background:#FFF1EF;}\n  .kvb-modal-t{margin-top:12px;font-weight:700;font-size:16px;}\n  .kvb-modal-x{position:absolute;top:8px;right:10px;border:none;background:rgba(0,0,0,.06);width:32px;height:32px;border-radius:50%;font-size:22px;line-height:1;cursor:pointer;color:#2A2320;}\n  .kvb-modal-x:hover{background:rgba(0,0,0,.12);}\n  @media (max-width:480px){\n    .kvb-packs{grid-template-columns:1fr;}\n    .kvb-price{font-size:17px;}\n  }\n  .kvb-inc-n{font-size:10px;color:#6B5E58;text-align:center;margin-top:2px;line-height:1.2;}\n  .kvb-title .kvb-timer-t{color:#E85D68;font-variant-numeric:tabular-nums;font-weight:800;margin-left:6px;}\n  .kvb-nav{font-size:10px;font-weight:600;color:#8A7C77;margin-left:5px;letter-spacing:.03em;white-space:nowrap;}\n  .kvb-fin{display:none;}\n  .kvb-b{display:none;}\n  .kvb.kvb-offre-b .kvb-a{display:none;}\n  .kvb.kvb-offre-b .kvb-b{display:inline;}\n  .kvb.kvb-offre-b .kvb-inc-item.kvb-b{display:flex;}\n  .kvb.kvb-expired .kvb-fin{display:inline;}\n  .kvb.kvb-expired .kvb-gift-el{display:none !important;}\n</style>\n<div class=\"kvb\">\n  <div class=\"kvb-wrap\">\n    <div class=\"kvb-head\">\n      <h3 class=\"kvb-title\"><span class=\"kvb-gift-el\"><span class=\"kvb-a\">OFFRE DE BIENVENUE</span><span class=\"kvb-b\">OFFRE DU MOMENT</span> <span class=\"kvb-timer-t\">23:00:00</span></span><span class=\"kvb-fin\">CHOISISSEZ VOTRE FORMULE</span></h3>\n    </div>\n    <div class=\"kvb-packs\">\n      <div class=\"kvb-pack sel\" role=\"button\" tabindex=\"0\" aria-pressed=\"true\" data-formule=\"Sac seul\">\n        <span class=\"kvb-check\"></span>\n        <div class=\"kvb-name\">{{ product.title }}</div>\n        <div class=\"kvb-price\">{{ product.price | money }}{% if product.compare_at_price > product.price %}<s>{{ product.compare_at_price | money }}</s>{% endif %}</div>\n        </div>\n      {% if kit_ok %}<div class=\"kvb-pack\" role=\"button\" tabindex=\"0\" aria-pressed=\"false\" data-formule=\"Kit Voyage\">\n        <span class=\"kvb-save kvb-gift-el\"><span class=\"kvb-a\">🎁 Gamelle offerte</span><span class=\"kvb-b\">🎁 Spray offert</span></span>\n        <span class=\"kvb-check\"></span>\n        <div class=\"kvb-name\">Kit Premier Voyage</div>\n        <div class=\"kvb-price\"><span class=\"kvb-a\">{{ kit_price | money }}{% if kit_compare %}<s>{{ kit_compare | money }}</s>{% endif %}</span>{% if offre2_ok %}<span class=\"kvb-b\">{{ kit_price_b | money }}{% if kit_compare_b %}<s>{{ kit_compare_b | money }}</s>{% endif %}</span>{% endif %}</div>\n        <div class=\"kvb-inc\">\n          <div class=\"kvb-inc-item\">\n            <button type=\"button\" class=\"kvb-th gift-b\" data-img=\"https://cdn.shopify.com/s/files/1/0999/6550/1780/files/187f0ec1e5cdb0633fb1b2fc21ab9546.png?v=1783952440&width=800\" data-title=\"Spray calmant pour chat\" aria-label=\"Voir le spray en grand\"><img src=\"https://cdn.shopify.com/s/files/1/0999/6550/1780/files/187f0ec1e5cdb0633fb1b2fc21ab9546.png?v=1783952440&width=160\" loading=\"lazy\" alt=\"\"><span class=\"kvb-zoom\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\"><circle cx=\"11\" cy=\"11\" r=\"7\"></circle><line x1=\"21\" y1=\"21\" x2=\"16.65\" y2=\"16.65\"></line></svg></span></button>\n            <div class=\"kvb-inc-p\"><span class=\"kvb-a\">{% if s_cmp > s_prod.price %}<s>{{ s_cmp | money }}</s>{% endif %}<span class=\"kvb-now\">{{ s_prod.price | money }}</span></span><span class=\"kvb-b\"><s>{{ s_prod.price | money }}</s><span class=\"kvb-free\">Offert</span></span></div>\n            <div class=\"kvb-inc-n\">Spray calmant</div>\n          </div>\n          <div class=\"kvb-inc-item\">\n            <button type=\"button\" class=\"kvb-th gift-a\" data-img=\"https://cdn.shopify.com/s/files/1/0999/6550/1780/files/image_amelioree_1_a26aa339-263d-4295-a85f-b2aa678ca568.webp?v=1772461437&width=800\" data-title=\"Gamelle pliable\" aria-label=\"Voir la gamelle en grand\"><img src=\"https://cdn.shopify.com/s/files/1/0999/6550/1780/files/image_amelioree_1_a26aa339-263d-4295-a85f-b2aa678ca568.webp?v=1772461437&width=160\" loading=\"lazy\" alt=\"\"><span class=\"kvb-zoom\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\"><circle cx=\"11\" cy=\"11\" r=\"7\"></circle><line x1=\"21\" y1=\"21\" x2=\"16.65\" y2=\"16.65\"></line></svg></span></button>\n            <div class=\"kvb-inc-p\"><span class=\"kvb-a\"><s>{{ g_prod.variants.first.compare_at_price | money }}</s><span class=\"kvb-free\">Offert</span></span>{% if offre2_ok %}<span class=\"kvb-b\"><span class=\"kvb-now\">{{ g_paye.price | money }}</span></span>{% endif %}</div>\n          <div class=\"kvb-inc-n\">Gamelle</div></div>\n        </div>\n      </div>{% endif %}\n    </div>\n  </div>\n\n  <div class=\"kvb-modal\" id=\"kvb-modal\" aria-hidden=\"true\">\n    <div class=\"kvb-modal-bg\" data-close></div>\n    <div class=\"kvb-modal-card\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"kvb-modal-t\">\n      <button type=\"button\" class=\"kvb-modal-x\" data-close aria-label=\"Fermer\">×</button>\n      <img class=\"kvb-modal-img\" id=\"kvb-modal-img\" src=\"\" alt=\"\">\n      <div class=\"kvb-modal-t\" id=\"kvb-modal-t\"></div>\n    </div>\n  </div>\n</div>\n<script>\n(function(){\n  var wrap=document.querySelector('.kvb'); if(!wrap)return;\n  var cards=wrap.querySelectorAll('.kvb-pack');\n  function selectCard(card){\n    for(var i=0;i<cards.length;i++){cards[i].classList.remove('sel');cards[i].setAttribute('aria-pressed','false');}\n    card.classList.add('sel'); card.setAttribute('aria-pressed','true');\n  }\n  for(var i=0;i<cards.length;i++){(function(c){\n    c.addEventListener('click',function(){selectCard(c);});\n    c.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();selectCard(c);}});\n  })(cards[i]);}\n\n  var modal=document.getElementById('kvb-modal');\n  if(modal && modal.parentNode!==document.body){document.body.appendChild(modal);}\n  var mImg=document.getElementById('kvb-modal-img');\n  var mT=document.getElementById('kvb-modal-t');\n  function open(img,title){mImg.src=img;mImg.alt=title;mT.textContent=title;modal.classList.add('open');modal.setAttribute('aria-hidden','false');}\n  function close(){modal.classList.remove('open');modal.setAttribute('aria-hidden','true');mImg.src='';}\n  var thumbs=wrap.querySelectorAll('.kvb-th');\n  for(var j=0;j<thumbs.length;j++){(function(t){\n    t.addEventListener('click',function(e){e.stopPropagation();open(t.getAttribute('data-img'),t.getAttribute('data-title'));});\n  })(thumbs[j]);}\n  var cl=modal.querySelectorAll('[data-close]');\n  for(var k=0;k<cl.length;k++)cl[k].addEventListener('click',close);\n  document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});\n\n  // --- Kit Voyage: ajoute les accessoires puis laisse le bouton natif ajouter LE produit courant ---\n  var GAMELLE={id:{{ g_prod.variants.first.id | default: 53844005454164 }},quantity:1};\n  {% if kit_ok -%}\n  {%- else -%}\n  {%- endif %}\n  var SAC_ITEMS=[];\n  // DEUX OFFRES QUI ALTERNENT TOUTES LES 23 H (demande user du 23-08).\n  // Cycle pair  = OFFRE A : le client paie le spray, la GAMELLE est offerte.\n  // Cycle impair = OFFRE B : le client paie la gamelle, le SPRAY est offert.\n  // Chaque offre se termine reellement au bout de 23 h : celui qui rate l'offre A\n  // n'a plus la gamelle en cadeau, il tombe sur une offre differente (contenu paye\n  // different, prix different). Le compteur dit donc vrai a chaque cycle.\n  var W_KEY='lsc_offre_debut', W_MS=23*3600*1000;\n  var debut=parseInt(localStorage.getItem(W_KEY)||'0',10);\n  if(!debut||isNaN(debut)){debut=Date.now();localStorage.setItem(W_KEY,String(debut));}\n  function cycle(){return Math.floor((Date.now()-debut)/W_MS);}\n  function offreB(){return {% if offre2_ok %}cycle()%2===1{% else %}false{% endif %};}\n  function resteMs(){return W_MS-((Date.now()-debut)%W_MS);}\n  function offerActive(){return true;}   // il y a toujours une offre en cours, elles alternent\n  function majOffre(){\n    if(offreB()){wrap.classList.add('kvb-offre-b');}else{wrap.classList.remove('kvb-offre-b');}\n  }\n  var SPRAY_PAYANT={id:{{ s_prod.variants.first.id }},quantity:1};\n  {% if offre2_ok %}var GAMELLE_PAYEE={id:{{ g_paye.id }},quantity:1};\n  var SPRAY_OFFERT={id:{{ s_gift_prod.variants.first.id }},quantity:1};{% endif %}\n  function kitItems(){\n    {% if offre2_ok %}if(offreB()){return [GAMELLE_PAYEE,SPRAY_OFFERT];}{% endif %}\n    return [SPRAY_PAYANT,GAMELLE];\n  }\n  function fmt(ms){var s=Math.max(0,Math.floor(ms/1000));var h=Math.floor(s/3600),m=Math.floor((s%3600)/60),x=s%60;\n    return (h<10?'0':'')+h+':'+(m<10?'0':'')+m+':'+(x<10?'0':'')+x;}\n  var tEl=wrap.querySelector('.kvb-timer-t');\n  function tick(){\n    majOffre();\n    if(tEl)tEl.textContent=fmt(resteMs());\n    setTimeout(tick,1000);\n  }\n  tick();\n  function isKit(){var s=wrap.querySelector('.kvb-pack.sel');return s&&s.getAttribute('data-formule')==='Kit Voyage';}\n  document.addEventListener('click',function(e){\n    var t=e.target;\n    var btn=t.closest?t.closest('.product-form__submit,button[name=\"add\"],[type=\"submit\"]'):null;\n    if(!btn)return;\n    var form=btn.closest?btn.closest('form[action*=\"/cart/add\"]'):null;\n    if(!form)return;\n    var items=isKit()?kitItems():SAC_ITEMS;\n    if(!items.length)return; // sac seul : bouton natif inchange\n    e.preventDefault();e.stopImmediatePropagation();\n    // anti-doublon : spray et gamelle limites a 1 par panier, quel que soit le nombre de clics\n    fetch('/cart.js').then(function(r){return r.json();}).then(function(cart){\n      var have={};(cart.items||[]).forEach(function(i){have[i.variant_id]=1;});\n      var toAdd=items.filter(function(it){return !have[it.id];});\n      if(!toAdd.length)return;\n      return fetch('/cart/add.js',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({items:toAdd})});\n    }).then(function(){ if(form.requestSubmit){form.requestSubmit(btn);} else {window.location.href='/cart';} })\n      .catch(function(){window.location.href='/cart';});\n  },true);\n})();\n</script>\n"
+          }
+        },
+        "custom_liquid_stock_limite": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<style>\n  .srk-stock{display:flex;align-items:center;gap:8px;margin:4px 0 12px;font-family:inherit;}\n  .srk-stock .srk-dot{animation:srk-blink 1.1s steps(1,end) infinite;position:relative;width:9px;height:9px;flex:0 0 auto;border-radius:50%;background:#e02424;}\n  .srk-stock .srk-dot::before{content:'';position:absolute;inset:0;border-radius:50%;background:#e02424;animation:srk-stock-pulse 1.6s ease-out infinite;}\n  .srk-stock .srk-label{font-size:14px;font-weight:600;color:#e02424;letter-spacing:.2px;}\n  @keyframes srk-blink{0%,55%{opacity:1;}56%,100%{opacity:.15;}}@keyframes srk-stock-pulse{0%{transform:scale(1);opacity:.6;}100%{transform:scale(3.4);opacity:0;}}\n  @media (prefers-reduced-motion:reduce){.srk-stock .srk-dot,.srk-stock .srk-dot::before{animation:none;}}\n</style>\n<div class=\"srk-stock\">\n  <span class=\"srk-dot\"></span>\n  <span class=\"srk-label\">Stock limit&eacute;</span>\n</div>"
+          }
+        },
+        "judge_me_reviews_preview_badge_ncwG3V": {
+          "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {}
+        },
+        "title": {
+          "type": "title",
+          "settings": {
+            "title_size": 20,
+            "title_height": 100,
+            "text_transform": "none"
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "price_style": "price",
+            "price_size": 20,
+            "badge_text_1": 13,
+            "price_first": false,
+            "badge_bg_1": "#d50000",
+            "badge_price_1": "#ffffff",
+            "price_size_2": 1,
+            "badge_price": "#8b8d8f",
+            "price_bold_2": false,
+            "sale_price_color": "#888888",
+            "regular_price_color": "#212121",
+            "price_bold": true,
+            "badge_hide": false,
+            "taxes_hide": true,
+            "shipping_hide": true,
+            "padding_top": 4,
+            "padding_bottom": 4
+          }
+        },
+        "custom_liquid_ekMQ3x": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{% comment %}\n  ========================================\n  Texte court dynamique affiché au-dessus des bénéfices\n  ========================================\n{% endcomment %}\n{% assign product_signal = product.title | append: ' ' | append: product.handle | downcase %}\n{% if product_signal contains '2 chats' or product_signal contains '2-chats' or product_signal contains 'deux chats' %}\n  {% assign testimonial_text = \"Un sac renforcé pour transporter deux chats ensemble, sans fuite, sans bagarre et sans sensation d’écrasement.\" %}\n{% elsif product_signal contains '10kg' or product_signal contains '10 kg' or product_signal contains 'xxl' %}\n  {% assign testimonial_text = \"Un sac renforcé pour grand chat, pensé pour garder sa forme et le rassurer pendant les trajets.\" %}\n{% elsif product_signal contains 'cabine' or product_signal contains 'avion' or product_signal contains 'aero' or product_signal contains 'aérien' or product_signal contains 'aerien' %}\n  {% assign testimonial_text = \"Un sac format cabine pour voyager avec votre chat sans fuite, sans chaleur et sans panique.\" %}\n{% elsif product_signal contains 'extensible' or product_signal contains 'dépliable' or product_signal contains 'depliable' or product_signal contains 'modulable' or product_signal contains 'grand espace' or product_signal contains 'grand-espace' %}\n  {% assign testimonial_text = \"Un sac extensible qui reste compact en trajet et offre plus d’espace à votre chat dès que vous le posez.\" %}\n{% elsif product_signal contains 'randonnée' or product_signal contains 'randonnee' %}\n  {% assign testimonial_text = \"Un sac à dos respirant pour les balades et sorties longues, avec votre chat protégé tout contre vous.\" %}\n{% elsif product_signal contains 'panoramique' or product_signal contains 'vision' %}\n  {% assign testimonial_text = \"Un sac à dos panoramique pour laisser votre chat observer dehors sans perdre la sécurité.\" %}\n{% elsif product_signal contains 'chaton' %}\n  {% assign testimonial_text = \"Un sac compact et rassurant pour les premiers trajets du chaton, le vétérinaire et la voiture.\" %}\n{% elsif product_signal contains 'sac à dos' or product_signal contains 'sac-a-dos' %}\n  {% assign testimonial_text = \"Un sac à dos respirant pour garder les mains libres tout en transportant votre chat plus calmement.\" %}\n{% elsif product_signal contains 'panier' %}\n  {% assign testimonial_text = \"Un panier de transport douillet pour offrir à votre chat un cocon calme dès le départ.\" %}\n{% elsif product_signal contains 'caisse' %}\n  {% assign testimonial_text = \"Une caisse stable et sécurisée pour protéger votre chat quand le trajet demande plus de rigidité.\" %}\n{% elsif product_signal contains 'voyage' or product_signal contains 'souple' or product_signal contains 'transit' %}\n  {% assign testimonial_text = \"Un sac souple et sécurisé pour le vétérinaire, la voiture et les déplacements du quotidien.\" %}\n{% else %}\n  {% assign testimonial_text = \"Un sac de transport sécurisé pour sortir votre chat sans lutte, sans fuite et avec plus de calme.\" %}\n{% endif %}\n<style>\n  .testimonial-card {\n    background-color: #ffffff;\n    border-radius: 8px;\n    padding: 16px;\n    margin: 15px 0 15px -20px;\n    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;\n  }\n  .testimonial-text {\n    color: #1a1a1a;\n    font-size: 16px;\n    line-height: 1.5;\n    font-weight: 400;\n    text-align: left;\n  }\n  @media screen and (max-width: 768px) {\n    .testimonial-card {\n      padding: 14px;\n      margin: 10px 0 10px -14px;\n      border-radius: 6px;\n    }\n    .testimonial-text {\n      font-size: 15px;\n      line-height: 1.4;\n    }\n  }\n  @media screen and (max-width: 480px) {\n    .testimonial-card {\n      padding: 12px;\n      margin: 8px 0 8px -10px;\n    }\n    .testimonial-text {\n      font-size: 14px;\n    }\n  }\n</style>\n<div class=\"testimonial-card\">\n  <p class=\"testimonial-text\">{{ testimonial_text }}</p>\n</div>"
+          }
+        },
+        "custom_liquid_wgwyeL": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<style>\n  .custom-benefits-list {\n    list-style: none;\n    padding: 0;\n    margin: 10px 0;\n    width: 100%;\n  }\n\n  .custom-benefit-item {\n    display: flex;\n    align-items: flex-start;\n    gap: 8px;\n    margin-bottom: 8px;\n    font-size: 15px;\n    font-weight: 600;\n    color: #1C1C1C;\n    line-height: 1.35;\n    white-space: normal;\n    overflow: visible;\n    text-overflow: clip;\n  }\n\n  .custom-benefit-icon {\n    display: flex;\n    justify-content: center;\n    align-items: center;\n    width: 18px;\n    height: 18px;\n    min-width: 18px;\n    background-color: #8BA88E;\n    border-radius: 50%;\n    margin-top: 1px;\n  }\n\n  .custom-benefit-icon svg {\n    width: 10px;\n    height: 10px;\n    fill: #ffffff;\n  }\n\n  .custom-benefit-item--oneline span {\n    white-space: nowrap;\n  }\n\n  @media (max-width: 500px) {\n    .custom-benefit-item--oneline {\n      font-size: 13px;\n    }\n  }\n\n  @media (max-width: 355px) {\n    .custom-benefit-item--oneline span {\n      white-space: normal;\n    }\n  }\n</style>\n\n<ul class=\"custom-benefits-list\">\n\n  <li class=\"custom-benefit-item\">\n    <div class=\"custom-benefit-icon\">\n      <svg viewBox=\"0 0 24 24\"><path d=\"M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z\"/></svg>\n    </div>\n    <span>Fini la lutte avant le vétérinaire.</span>\n  </li>\n\n  <li class=\"custom-benefit-item custom-benefit-item--oneline\">\n    <div class=\"custom-benefit-icon\">\n      <svg viewBox=\"0 0 24 24\"><path d=\"M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z\"/></svg>\n    </div>\n    <span>Votre chat reste attaché, même à l’ouverture.</span>\n  </li>\n\n  <li class=\"custom-benefit-item\">\n    <div class=\"custom-benefit-icon\">\n      <svg viewBox=\"0 0 24 24\"><path d=\"M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z\"/></svg>\n    </div>\n    <span>Il respire, voit, et se calme plus vite.</span>\n  </li>\n\n  <li class=\"custom-benefit-item\">\n    <div class=\"custom-benefit-icon\">\n      <svg viewBox=\"0 0 24 24\"><path d=\"M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z\"/></svg>\n    </div>\n    <span>Le fond reste stable sous ses pattes.</span>\n  </li>\n</ul>"
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "show_full_button": false,
+            "lm_main_button": "#f7888a",
+            "lm_main_button_gr": "",
+            "lm_main_text": "#ffffff",
+            "lm_button_animation": "soft",
+            "show_gift_card_recipient": true,
+            "skip_cart": false,
+            "cart_text": ""
+          }
+        },
+        "custom_liquid_gThGmM": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": ""
+          }
+        },
+        "payment_P4e6hK": {
+          "type": "payment",
+          "settings": {
+            "original": "custom",
+            "payment_icon": "visa,master,paypal,apple_pay,shopify-pay,google-pay",
+            "payment_content_alignment": "center"
+          }
+        },
+        "custom_liquid_PHxbH4": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{% comment %}\n  ========================================\n  📝 MODIFIEZ VOTRE TEXTE ICI (lignes 6-7)\n  ========================================\n{% endcomment %}\n\n{% assign livraison_text = \"Livraison gratuite\" %}\n{% assign retours_text = \"Retours gratuits\" %}\n\n<style>\n  .shipping-benefits {\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    gap: 40px;\n    margin: 15px 0;\n    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;\n  }\n\n  .benefit-item {\n    display: flex;\n    align-items: center;\n    gap: 10px;\n    color: #2d3748;\n    font-size: 15px;\n    font-weight: 500;\n  }\n\n  .benefit-icon {\n    width: 32px;\n    height: 32px;\n    flex-shrink: 0;\n  }\n\n  .benefit-icon svg {\n    width: 100%;\n    height: 100%;\n    display: block;\n  }\n\n  /* Mobile responsive */\n  @media screen and (max-width: 768px) {\n    .shipping-benefits {\n      gap: 25px;\n    }\n\n    .benefit-item {\n      font-size: 14px;\n      gap: 8px;\n    }\n\n    .benefit-icon {\n      width: 28px;\n      height: 28px;\n    }\n  }\n\n  @media screen and (max-width: 480px) {\n    .shipping-benefits {\n      gap: 20px;\n    }\n\n    .benefit-item {\n      font-size: 13px;\n      gap: 6px;\n    }\n\n    .benefit-icon {\n      width: 24px;\n      height: 24px;\n    }\n  }\n</style>\n\n<div class=\"shipping-benefits\">\n  <div class=\"benefit-item\">\n    <span class=\"benefit-icon\">\n      <svg viewBox=\"0 0 32 32\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n        <!-- Truck body -->\n        <rect x=\"2\" y=\"12\" width=\"18\" height=\"10\" rx=\"1.5\" stroke=\"#2d3748\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n        <!-- Truck cab -->\n        <path d=\"M20 15H25L28 18V22H20V15Z\" stroke=\"#2d3748\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n        <!-- Front wheel -->\n        <circle cx=\"8\" cy=\"25\" r=\"3\" stroke=\"#2d3748\" stroke-width=\"2\"/>\n        <circle cx=\"8\" cy=\"25\" r=\"1.5\" fill=\"#2d3748\"/>\n        <!-- Back wheel -->\n        <circle cx=\"24\" cy=\"25\" r=\"3\" stroke=\"#2d3748\" stroke-width=\"2\"/>\n        <circle cx=\"24\" cy=\"25\" r=\"1.5\" fill=\"#2d3748\"/>\n        <!-- Speed lines -->\n        <line x1=\"2\" y1=\"8\" x2=\"8\" y2=\"8\" stroke=\"#2d3748\" stroke-width=\"2\" stroke-linecap=\"round\"/>\n        <line x1=\"4\" y1=\"5\" x2=\"10\" y2=\"5\" stroke=\"#2d3748\" stroke-width=\"2\" stroke-linecap=\"round\"/>\n      </svg>\n    </span>\n    <span>{{ livraison_text }}</span>\n  </div>\n\n  <div class=\"benefit-item\">\n    <span class=\"benefit-icon\">\n      <svg viewBox=\"0 0 32 32\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n        <!-- Box -->\n        <path d=\"M16 4L6 9V23L16 28L26 23V9L16 4Z\" stroke=\"#2d3748\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n        <!-- Box middle line -->\n        <path d=\"M16 4V28\" stroke=\"#2d3748\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n        <!-- Box top lines -->\n        <path d=\"M6 9L16 14L26 9\" stroke=\"#2d3748\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n        <!-- Return arrow -->\n        <path d=\"M20 18C20 18 18 16 16 16C14 16 12 18 12 18\" stroke=\"#2d3748\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n        <path d=\"M18 19L20 18L19 16\" stroke=\"#2d3748\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n      </svg>\n    </span>\n    <span>{{ retours_text }}</span>\n  </div>\n</div>"
+          }
+        },
+        "custom_liquid_pqq37C": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{% assign bg_color = \"#FAEDEB\" %}\n{% assign titre = \"Sans risque pendant 14 jours.\" %}\n\n<div class=\"guarantee-banner\" style=\"background-color: {{ bg_color }};\">\n  <div class=\"guarantee-inner\">\n    <p class=\"guarantee-title\">{{ titre }}</p>\n    <div class=\"guarantee-text\">\n      <p>Si votre chat refuse d’utiliser le sac après une période d’acclimatation, nous vous remboursons intégralement, sans poser de questions.</p>\n    </div>\n  </div>\n</div>\n\n<style>\n  .guarantee-banner {\n    padding: 12px 18px; /* Réduit pour un bloc plus fin */\n    border-radius: 4px;\n    max-width: 600px;    /* Réduit de 700px à 600px */\n    margin: 10px auto;\n    background-color: #FAEDEB;\n  }\n  .guarantee-inner {\n    display: flex;\n    flex-direction: column;\n    gap: 4px; /* Espace réduit entre le titre et le texte */\n  }\n  .guarantee-title {\n    font-weight: 700;\n    font-size: 14px; /* Légèrement plus petit */\n    color: #1a1a1a;\n    margin: 0;\n    line-height: 1.3;\n  }\n  .guarantee-text {\n    font-size: 13px; /* Légèrement plus petit pour l'équilibre */\n    color: #333;\n    margin: 0;\n    line-height: 1.5;\n  }\n  .guarantee-text p {\n    margin: 0;\n  }\n</style>"
+          }
+        },
+        "collapsible_description_7jwddP": {
+          "type": "collapsible_description",
+          "settings": {
+            "heading": "Description",
+            "icon": "none",
+            "content": "",
+            "page": ""
+          }
+        },
+        "eb02bfdc-836f-40fa-bc36-a93ccbb6f998": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Expéditions et retours",
+            "icon": "none",
+            "content": "<p>La livraison est gratuite en France.</p><p>Veuillez tenir compte des délais d'expédition suivants : Nos délais de livraison sont de 5 à 15 jours ouvrés à partir du moment où vous passez commande, jusqu’à la réception de votre colis.<br/><br/><a href=\"https://le-sac-chat.com/policies/refund-policy\" target=\"_blank\" title=\"Refund Policy\">Retours gratuits</a> sous 14 jours<br/><br/><strong>“</strong>Les délais de livraison peuvent varier d’un produit à un autre. Avant de commander, merci de vérifier le délai indiqué dans l’onglet <strong>« Expéditions et retours »</strong> de chaque article.<br/><br/>Votre commande peut donc être expédiée en <strong>plusieurs colis</strong> afin de <strong>réduire votre temps d’attente</strong>. Vous recevrez <strong>plusieurs numéros de suivi</strong> le cas échéant.<strong>”</strong></p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_cJEBWz": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Garantie",
+            "icon": "none",
+            "content": "<h2>Notre Politique de Garantie à Vie</h2><p>Nos garanties couvrent exclusivement les <strong>défauts de fabrication</strong> de nos produits. En cas de défaut avéré, nous nous engageons à réparer ou à remplacer votre sac de transport.</p><p>Si vous pensez rencontrer un défaut couvert par notre garantie, veuillez contacter notre équipe via notre <a href=\"https://le-sac-chat.com/pages/contact\" target=\"_blank\">formulaire de contact</a> pour effectuer votre demande.</p><h3>Informations importantes :</h3><ul><li><strong>Preuve d’achat :</strong> Un numéro de commande est strictement requis pour traiter votre demande.</li><li><strong>Exclusions :</strong> Les dommages esthétiques taches et l’usure normale liée aux déplacements avec votre chat ne sont pas couverts.</li><li><strong>Frais d'expédition :</strong> Si vous résidez désormais hors de la région d’achat initiale, <strong>Le Sac Chat</strong> ne prend pas en charge les frais d’expédition ni les éventuels frais de douane ou taxes imposées par le transporteur.</li><li><strong>Solutions :</strong> Les options proposées (réparation ou remplacement) peuvent varier selon votre emplacement géographique, la disponibilité des stocks et votre situation spécifique.</li></ul>",
+            "page": ""
+          }
+        },
+        "complementary_tbUmKw": {
+          "type": "complementary",
+          "settings": {
+            "block_heading": "Buy it with",
+            "make_collapsible_row": false,
+            "icon": "price_tag",
+            "product_list_limit": 10,
+            "products_per_page": 3,
+            "pagination_style": "counter",
+            "image_ratio": "square",
+            "enable_quick_add": true
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_preview_badge_ncwG3V",
+        "title",
+        "price",
+        "custom_liquid_ekMQ3x",
+        "custom_liquid_wgwyeL",
+        "custom_liquid_gThGmM",
+        "custom_liquid_kit_cards",
+        "custom_liquid_stock_limite",
+        "buy_buttons",
+        "payment_P4e6hK",
+        "custom_liquid_PHxbH4",
+        "custom_liquid_pqq37C",
+        "collapsible_description_7jwddP",
+        "eb02bfdc-836f-40fa-bc36-a93ccbb6f998",
+        "collapsible_tab_cJEBWz",
+        "complementary_tbUmKw"
+      ],
+      "custom_css": [],
+      "settings": {
+        "enable_sticky_info": true,
+        "show_feature_media": false,
+        "color_scheme": "accent-2",
+        "show_container": false,
+        "container_radius": 0,
+        "container_padding": 30,
+        "container_color": "#f9f9f9",
+        "container_border_color": "#f9f9f9",
+        "container_text": "",
+        "container_text_bg": "#212121",
+        "container_text_txt": "#ffffff",
+        "show_container_mb": false,
+        "container_padding_mb": 20,
+        "container_radius_mb": 0,
+        "container_color_mb": "#f9f9f9",
+        "container_border_color_mb": "#f9f9f9",
+        "media_size": "medium",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "gallery_layout": "vertical_left",
+        "thumbnail_size": 70,
+        "thumbnail_radius": 4,
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "mobile_thumbnails": "show",
+        "show_full_image": true,
+        "first_image_size": 100,
+        "second_image_size": 0,
+        "hide_variants": true,
+        "enable_video_looping": true,
+        "padding_top": 8,
+        "padding_bottom": 76,
+        "padding_top_mb": 0,
+        "padding_bottom_mb": 36,
+        "sticky_btn_text": "Ajouter au panier",
+        "sticky_btn_color": "#f7888a",
+        "sticky_btn_text_color": "#ffffff",
+        "sticky_bar_padding": 12,
+        "sticky_bar_side_padding": 16,
+        "sticky_btn_padding": 14,
+        "sticky_btn_font_size": 16,
+        "sticky_btn_radius": 4,
+        "sticky_bar_max_width": 600
+      }
+    },
+    "ils_parlent_de_nous_V3wbfH": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "<style>\n  .srk-reassurance{width:100%;background:#ffffff;overflow:hidden;}\n  .srk-reassurance .srk-track-wrap{overflow:hidden;position:relative;width:100%;padding:16px 0;}\n  .srk-reassurance .srk-track{display:flex;align-items:center;width:max-content;animation:srk-scroll 45s linear infinite;will-change:transform;}\n  .srk-reassurance .srk-track:hover{animation-play-state:paused;}\n  .srk-reassurance .srk-item{display:flex;align-items:center;gap:12px;padding:0 34px;color:#1a1a1a;white-space:nowrap;flex:0 0 auto;border-left:1px solid #e6e6e6;}\n  .srk-reassurance .srk-icon{width:26px;height:26px;flex:0 0 auto;color:#1a1a1a;}\n  .srk-reassurance .srk-item > span{display:flex;flex-direction:column;line-height:1.25;text-align:left;}\n  .srk-reassurance .srk-text-title{font-weight:700;font-size:14px;color:#1a1a1a;}\n  .srk-reassurance .srk-text-sub{font-weight:400;font-size:12px;color:#8a8a8a;}\n  @keyframes srk-scroll{from{transform:translateX(0);}to{transform:translateX(-50%);}}\n  @media (max-width:749px){\n    .srk-reassurance .srk-track{animation-duration:30s;}\n    .srk-reassurance .srk-item{padding:0 22px;gap:8px;}\n    .srk-reassurance .srk-icon{width:22px;height:22px;}\n    .srk-reassurance .srk-text-title{font-size:12px;}\n    .srk-reassurance .srk-text-sub{font-size:10px;}\n  }\n  @media (prefers-reduced-motion: reduce){\n    .srk-reassurance .srk-track{animation:none;width:100%;justify-content:center;}\n    .srk-reassurance .srk-item:nth-child(n+4){display:none;}\n  }\n</style>\n<div class=\"srk-reassurance\"><div class=\"srk-track-wrap\"><div class=\"srk-track\">\n      <div class=\"srk-item\">\n        <svg class=\"srk-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M1 3h15v13H1z\"></path><path d=\"M16 8h4l3 3v5h-7V8z\"></path><circle cx=\"5.5\" cy=\"18.5\" r=\"2.5\"></circle><circle cx=\"18.5\" cy=\"18.5\" r=\"2.5\"></circle></svg>\n        <span><span class=\"srk-text-title\">Livraison gratuite</span><span class=\"srk-text-sub\">Suivie</span></span>\n      </div>\n      <div class=\"srk-item\">\n        <svg class=\"srk-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z\"></path><polyline points=\"3.27 6.96 12 12.01 20.73 6.96\"></polyline><line x1=\"12\" y1=\"22.08\" x2=\"12\" y2=\"12\"></line></svg>\n        <span><span class=\"srk-text-title\">Retours gratuits</span><span class=\"srk-text-sub\">Sous 14 jours</span></span>\n      </div>\n      <div class=\"srk-item\">\n        <svg class=\"srk-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"10\"></circle><line x1=\"12\" y1=\"8\" x2=\"12\" y2=\"12\"></line><line x1=\"12\" y1=\"16\" x2=\"12.01\" y2=\"16\"></line></svg>\n        <span><span class=\"srk-text-title\">Garantie 2 ans</span><span class=\"srk-text-sub\">Protection Le Sac Chat</span></span>\n      </div>      <div class=\"srk-item\" aria-hidden=\"true\">\n        <svg class=\"srk-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M1 3h15v13H1z\"></path><path d=\"M16 8h4l3 3v5h-7V8z\"></path><circle cx=\"5.5\" cy=\"18.5\" r=\"2.5\"></circle><circle cx=\"18.5\" cy=\"18.5\" r=\"2.5\"></circle></svg>\n        <span><span class=\"srk-text-title\">Livraison gratuite</span><span class=\"srk-text-sub\">Suivie</span></span>\n      </div>\n      <div class=\"srk-item\" aria-hidden=\"true\">\n        <svg class=\"srk-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z\"></path><polyline points=\"3.27 6.96 12 12.01 20.73 6.96\"></polyline><line x1=\"12\" y1=\"22.08\" x2=\"12\" y2=\"12\"></line></svg>\n        <span><span class=\"srk-text-title\">Retours gratuits</span><span class=\"srk-text-sub\">Sous 14 jours</span></span>\n      </div>\n      <div class=\"srk-item\" aria-hidden=\"true\">\n        <svg class=\"srk-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"10\"></circle><line x1=\"12\" y1=\"8\" x2=\"12\" y2=\"12\"></line><line x1=\"12\" y1=\"16\" x2=\"12.01\" y2=\"16\"></line></svg>\n        <span><span class=\"srk-text-title\">Garantie 2 ans</span><span class=\"srk-text-sub\">Protection Le Sac Chat</span></span>\n      </div>      <div class=\"srk-item\" aria-hidden=\"true\">\n        <svg class=\"srk-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M1 3h15v13H1z\"></path><path d=\"M16 8h4l3 3v5h-7V8z\"></path><circle cx=\"5.5\" cy=\"18.5\" r=\"2.5\"></circle><circle cx=\"18.5\" cy=\"18.5\" r=\"2.5\"></circle></svg>\n        <span><span class=\"srk-text-title\">Livraison gratuite</span><span class=\"srk-text-sub\">Suivie</span></span>\n      </div>\n      <div class=\"srk-item\" aria-hidden=\"true\">\n        <svg class=\"srk-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z\"></path><polyline points=\"3.27 6.96 12 12.01 20.73 6.96\"></polyline><line x1=\"12\" y1=\"22.08\" x2=\"12\" y2=\"12\"></line></svg>\n        <span><span class=\"srk-text-title\">Retours gratuits</span><span class=\"srk-text-sub\">Sous 14 jours</span></span>\n      </div>\n      <div class=\"srk-item\" aria-hidden=\"true\">\n        <svg class=\"srk-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"10\"></circle><line x1=\"12\" y1=\"8\" x2=\"12\" y2=\"12\"></line><line x1=\"12\" y1=\"16\" x2=\"12.01\" y2=\"16\"></line></svg>\n        <span><span class=\"srk-text-title\">Garantie 2 ans</span><span class=\"srk-text-sub\">Protection Le Sac Chat</span></span>\n      </div>      <div class=\"srk-item\" aria-hidden=\"true\">\n        <svg class=\"srk-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M1 3h15v13H1z\"></path><path d=\"M16 8h4l3 3v5h-7V8z\"></path><circle cx=\"5.5\" cy=\"18.5\" r=\"2.5\"></circle><circle cx=\"18.5\" cy=\"18.5\" r=\"2.5\"></circle></svg>\n        <span><span class=\"srk-text-title\">Livraison gratuite</span><span class=\"srk-text-sub\">Suivie</span></span>\n      </div>\n      <div class=\"srk-item\" aria-hidden=\"true\">\n        <svg class=\"srk-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z\"></path><polyline points=\"3.27 6.96 12 12.01 20.73 6.96\"></polyline><line x1=\"12\" y1=\"22.08\" x2=\"12\" y2=\"12\"></line></svg>\n        <span><span class=\"srk-text-title\">Retours gratuits</span><span class=\"srk-text-sub\">Sous 14 jours</span></span>\n      </div>\n      <div class=\"srk-item\" aria-hidden=\"true\">\n        <svg class=\"srk-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"10\"></circle><line x1=\"12\" y1=\"8\" x2=\"12\" y2=\"12\"></line><line x1=\"12\" y1=\"16\" x2=\"12.01\" y2=\"16\"></line></svg>\n        <span><span class=\"srk-text-title\">Garantie 2 ans</span><span class=\"srk-text-sub\">Protection Le Sac Chat</span></span>\n      </div>      <div class=\"srk-item\" aria-hidden=\"true\">\n        <svg class=\"srk-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M1 3h15v13H1z\"></path><path d=\"M16 8h4l3 3v5h-7V8z\"></path><circle cx=\"5.5\" cy=\"18.5\" r=\"2.5\"></circle><circle cx=\"18.5\" cy=\"18.5\" r=\"2.5\"></circle></svg>\n        <span><span class=\"srk-text-title\">Livraison gratuite</span><span class=\"srk-text-sub\">Suivie</span></span>\n      </div>\n      <div class=\"srk-item\" aria-hidden=\"true\">\n        <svg class=\"srk-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z\"></path><polyline points=\"3.27 6.96 12 12.01 20.73 6.96\"></polyline><line x1=\"12\" y1=\"22.08\" x2=\"12\" y2=\"12\"></line></svg>\n        <span><span class=\"srk-text-title\">Retours gratuits</span><span class=\"srk-text-sub\">Sous 14 jours</span></span>\n      </div>\n      <div class=\"srk-item\" aria-hidden=\"true\">\n        <svg class=\"srk-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"10\"></circle><line x1=\"12\" y1=\"8\" x2=\"12\" y2=\"12\"></line><line x1=\"12\" y1=\"16\" x2=\"12.01\" y2=\"16\"></line></svg>\n        <span><span class=\"srk-text-title\">Garantie 2 ans</span><span class=\"srk-text-sub\">Protection Le Sac Chat</span></span>\n      </div>      <div class=\"srk-item\" aria-hidden=\"true\">\n        <svg class=\"srk-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M1 3h15v13H1z\"></path><path d=\"M16 8h4l3 3v5h-7V8z\"></path><circle cx=\"5.5\" cy=\"18.5\" r=\"2.5\"></circle><circle cx=\"18.5\" cy=\"18.5\" r=\"2.5\"></circle></svg>\n        <span><span class=\"srk-text-title\">Livraison gratuite</span><span class=\"srk-text-sub\">Suivie</span></span>\n      </div>\n      <div class=\"srk-item\" aria-hidden=\"true\">\n        <svg class=\"srk-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z\"></path><polyline points=\"3.27 6.96 12 12.01 20.73 6.96\"></polyline><line x1=\"12\" y1=\"22.08\" x2=\"12\" y2=\"12\"></line></svg>\n        <span><span class=\"srk-text-title\">Retours gratuits</span><span class=\"srk-text-sub\">Sous 14 jours</span></span>\n      </div>\n      <div class=\"srk-item\" aria-hidden=\"true\">\n        <svg class=\"srk-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"10\"></circle><line x1=\"12\" y1=\"8\" x2=\"12\" y2=\"12\"></line><line x1=\"12\" y1=\"16\" x2=\"12.01\" y2=\"16\"></line></svg>\n        <span><span class=\"srk-text-title\">Garantie 2 ans</span><span class=\"srk-text-sub\">Protection Le Sac Chat</span></span>\n      </div>\n</div></div></div>",
+        "color_scheme": "background-1",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "bienfaits_image_hRFtet": {
+      "type": "bienfaits-image",
+      "blocks": {
+        "bienfait_xwMU6e": {
+          "type": "bienfait",
+          "settings": {
+            "icon": "shield-check",
+            "heading": "Sécurité testée et anti-fuite",
+            "text": "Les fermetures éclair se verrouillent pour éviter toute ouverture accidentelle pendant le trajet."
+          }
+        },
+        "bienfait_c7YJRE": {
+          "type": "bienfait",
+          "settings": {
+            "icon": "pillow",
+            "heading": "Confort qui réduit le stress",
+            "text": "L'intérieur est rembourré et spacieux : la majorité des chats se couchent et s'endorment dedans, alors qu'ils miaulaient en caisse de transport classique."
+          }
+        },
+        "bienfait_YMyKXG": {
+          "type": "bienfait",
+          "settings": {
+            "icon": "wind",
+            "heading": "Ventilation maximale",
+            "text": "L'air circule mieux que dans la plupart des caisses en plastique fermées : votre chat reste au frais, voit ce qui se passe autour de lui et ne halète pas pendant le trajet."
+          }
+        },
+        "bienfait_gzDJrj": {
+          "type": "bienfait",
+          "settings": {
+            "icon": "droplet",
+            "heading": "Hygiène facile",
+            "text": "Le sac à dos est équipé d'un tapis amovible et lavable qui absorbe les petits accidents et se nettoie en quelques minutes à la machine."
+          }
+        }
+      },
+      "block_order": [
+        "bienfait_xwMU6e",
+        "bienfait_c7YJRE",
+        "bienfait_YMyKXG",
+        "bienfait_gzDJrj"
+      ],
+      "name": "Bienfaits + Image",
+      "settings": {
+        "title": "Changez la vie de votre chat",
+        "image": "shopify://shop_images/Chat_yeux_fermes_dans_sac.webp",
+        "image_alt": "Image produit",
+        "background_color": "#ffffff",
+        "image_bg_color": "#f5f5f5",
+        "title_color": "#111111",
+        "icon_color": "#111111",
+        "heading_color": "#111111",
+        "text_color": "#444444",
+        "font_family": "inherit",
+        "title_font_size": 22,
+        "title_font_weight": "700",
+        "heading_font_size": 20,
+        "heading_font_weight": "600",
+        "text_font_size": 14,
+        "text_font_weight": "400",
+        "icon_size": 28,
+        "max_width": 1200,
+        "padding_vertical": 60,
+        "padding_horizontal": 40,
+        "gap_left_right": 40,
+        "grid_gap": 32,
+        "title_margin_bottom": 32,
+        "image_width": 40,
+        "image_min_height": 400,
+        "image_border_radius": 8
+      }
+    },
+    "stats_clients_VakiWe": {
+      "type": "stats-clients",
+      "blocks": {
+        "stat_EDcLdw": {
+          "type": "stat",
+          "settings": {
+            "number": "100%",
+            "label": "De sécurité en plus"
+          }
+        },
+        "stat_7m7Dt6": {
+          "type": "stat",
+          "settings": {
+            "number": "90%",
+            "label": "De confort en plus"
+          }
+        },
+        "stat_9bQURU": {
+          "type": "stat",
+          "settings": {
+            "number": "80%",
+            "label": "De stresse en moins"
+          }
+        },
+        "stat_7Hxn6a": {
+          "type": "stat",
+          "settings": {
+            "number": "90%",
+            "label": "Plus hygiénique"
+          }
+        }
+      },
+      "block_order": [
+        "stat_EDcLdw",
+        "stat_7m7Dt6",
+        "stat_9bQURU",
+        "stat_7Hxn6a"
+      ],
+      "name": "Stats clients",
+      "settings": {
+        "title": "Les clients observent par rapport à la caisse traditionnelle.",
+        "text_align": "center",
+        "background_color": "#f9f0ec",
+        "title_color": "#111111",
+        "number_color": "#111111",
+        "label_color": "#111111",
+        "font_family": "inherit",
+        "title_font_size": 22,
+        "title_font_weight": "700",
+        "number_font_size": 58,
+        "number_font_weight": "900",
+        "label_font_size": 14,
+        "label_font_weight": "400",
+        "padding_vertical": 60,
+        "padding_horizontal": 40,
+        "column_gap": 32,
+        "title_margin_bottom": 48,
+        "grid_margin_top": 16
+      }
+    },
+    "section_ingredients_9hmUhi": {
+      "type": "section-ingredients",
+      "name": "Points clés",
+      "settings": {
+        "title": "Les points clés du sac pour chat",
+        "padding_top": 60,
+        "padding_bottom": 12
+      }
+    },
+    "177031136251b58453": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_QNJkCb": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "review_data": "real_data",
+            "max_width": 1200,
+            "show_shop_reviews": false,
+            "empty_state": "empty_widget"
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_QNJkCb"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "e80cb7bb-7295-4d49-bbf9-cb8f0fdd2f92": {
+      "type": "collapsible-content",
+      "blocks": {
+        "template--20428573212984__e80cb7bb-7295-4d49-bbf9-cb8f0fdd2f92-collapsible_row-2": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Mon chat peut-il s'échapper du sac à dos  pour chat ?",
+            "icon": "none",
+            "row_content": "<p>Non. La sécurité est totale grâce aux <strong>zips auto-bloquants</strong>(impossibles à ouvrir de l'intérieur) et à la <strong>laisse de sécurité </strong>intégrée. Votre chat reste à l'abri, même s'il est très malin.<br/><br/><br/></p>",
+            "page": ""
+          }
+        },
+        "template--20428573212984__e80cb7bb-7295-4d49-bbf9-cb8f0fdd2f92-collapsible_row-3": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Le tissu du sac résiste-t-il aux coups de griffes ?",
+            "icon": "none",
+            "row_content": "<p>Absolument. Nous utilisons une<strong>maille résistante anti-griffures</strong>. Elle est conçue pour supporter les griffes et la panique sans jamais se déchirer, garantissant la protection de votre animal.</p>",
+            "page": ""
+          }
+        },
+        "4f82fe7e-cbd8-48ee-8eac-c4c0d675189e": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Le sac risque-t-il de s'écraser sur mon chat ?",
+            "icon": "none",
+            "row_content": "<p>Pas du tout. L'<strong>armature rigide</strong>maintient parfaitement la forme du sac, même pour un chat lourd. Votre compagnon profite d'un espace stable, sans jamais se sentir compressé.</p>",
+            "page": ""
+          }
+        },
+        "83ca6b89-d3b8-4d97-9e69-effe4cf282f5": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Que faire si mon chat a un petit accident à l'intérieur du sac ?",
+            "icon": "none",
+            "row_content": "<p><br/>Aucun problème, il vous suffit de passer le tapis amovible directement à la machine.<br/></p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--20428573212984__e80cb7bb-7295-4d49-bbf9-cb8f0fdd2f92-collapsible_row-2",
+        "template--20428573212984__e80cb7bb-7295-4d49-bbf9-cb8f0fdd2f92-collapsible_row-3",
+        "4f82fe7e-cbd8-48ee-8eac-c4c0d675189e",
+        "83ca6b89-d3b8-4d97-9e69-effe4cf282f5"
+      ],
+      "settings": {
+        "caption": "FAQs",
+        "heading": "Questions fréquentes",
+        "heading_size": "h0",
+        "heading_alignment": "center",
+        "layout": "section",
+        "color_scheme": "background-1",
+        "container_color_scheme": "accent-2",
+        "open_first_collapsible_row": false,
+        "image_ratio": "small",
+        "desktop_layout": "image_second",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "custom_liquid_PrwwqD": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "<style>\n  .trust-badges {\n    padding: 40px 20px;\n    background: #fff;\n  }\n\n  .trust-badges__inner {\n    max-width: 1200px;\n    margin: 0 auto;\n    display: flex;\n    justify-content: space-between;\n    align-items: flex-start;\n    gap: 20px;\n  }\n\n  .trust-badge {\n    flex: 1;\n    display: flex;\n    flex-direction: column;\n    align-items: center;\n    text-align: center;\n    padding: 0 15px;\n  }\n\n  .trust-badge__icon {\n    width: 52px;\n    height: 52px;\n    margin-bottom: 14px;\n    overflow: visible;\n  }\n\n  .trust-badge__icon svg {\n    width: 100%;\n    height: 100%;\n    stroke: #3d3d6b;\n    fill: none;\n    stroke-width: 1.5;\n    stroke-linecap: round;\n    stroke-linejoin: round;\n    overflow: visible;\n  }\n\n  .trust-badge__title {\n    font-size: 11px;\n    font-weight: 700;\n    letter-spacing: 0.08em;\n    text-transform: uppercase;\n    color: #3d3d6b;\n    margin: 0 0 10px 0;\n  }\n\n  .trust-badge__text {\n    font-size: 13.5px;\n    font-weight: 400;\n    color: #5a5a5a;\n    line-height: 1.55;\n    margin: 0;\n  }\n\n  @media (max-width: 768px) {\n    .trust-badges__inner {\n      flex-wrap: wrap;\n    }\n    .trust-badge {\n      flex: 1 1 45%;\n      min-width: 140px;\n      margin-bottom: 24px;\n    }\n  }\n</style>\n\n<div class=\"trust-badges\">\n  <div class=\"trust-badges__inner\">\n\n    <!-- Expédition Rapide -->\n    <div class=\"trust-badge\">\n      <div class=\"trust-badge__icon\">\n        <svg viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">\n          <rect x=\"1\" y=\"3\" width=\"15\" height=\"13\" rx=\"1\"/>\n          <path d=\"M16 8h4l3 5v4h-7V8z\"/>\n          <circle cx=\"5.5\" cy=\"18.5\" r=\"2.5\"/>\n          <circle cx=\"18.5\" cy=\"18.5\" r=\"2.5\"/>\n        </svg>\n      </div>\n      <p class=\"trust-badge__title\">Expédition Rapide</p>\n      <p class=\"trust-badge__text\">Toutes nos commandes sont assurées. Suivi livraison et colis.</p>\n    </div>\n\n    <!-- Paiement Sécurisé -->\n    <div class=\"trust-badge\">\n      <div class=\"trust-badge__icon\">\n        <svg viewBox=\"0 0 26 26\" xmlns=\"http://www.w3.org/2000/svg\">\n          <path d=\"M13 2L4 6.5v5.75c0 5.25 3.75 10.15 9 11.25 5.25-1.1 9-6 9-11.25V6.5L13 2z\"/>\n          <polyline points=\"9.5 13 12 15.5 16.5 11\"/>\n        </svg>\n      </div>\n      <p class=\"trust-badge__title\">Paiement Sécurisé</p>\n      <p class=\"trust-badge__text\">Chaque paiement effectué sur notre boutique en ligne est 100% sécurisé</p>\n    </div>\n\n    <!-- Service Client -->\n    <div class=\"trust-badge\">\n      <div class=\"trust-badge__icon\">\n        <svg viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">\n          <path d=\"M3 18v-6a9 9 0 0 1 18 0v6\"/>\n          <path d=\"M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3z\"/>\n          <path d=\"M3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z\"/>\n        </svg>\n      </div>\n      <p class=\"trust-badge__title\">Service Client</p>\n      <p class=\"trust-badge__text\">Notre équipe est à votre disposition pour répondre à vos questions du lundi au samedi de 8 h à 12 h et de 13 h à 18 h.</p>\n    </div>\n\n    <!-- Retours sous 14 jours -->\n    <div class=\"trust-badge\">\n      <div class=\"trust-badge__icon\">\n        <svg viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">\n          <path d=\"M21 16V8a2 2 0 0 0-1-1.73L13 2.27a2 2 0 0 0-2 0L4 6.27A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z\"/>\n          <polyline points=\"3.27 6.96 12 12.01 20.73 6.96\"/>\n          <line x1=\"12\" y1=\"22.08\" x2=\"12\" y2=\"12\"/>\n        </svg>\n      </div>\n      <p class=\"trust-badge__title\">Retours sous 14 jours</p>\n      <p class=\"trust-badge__text\">Retournez votre article pendant 14 jours après réception</p>\n    </div>\n\n  </div>\n</div>",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "disabled": true,
+      "settings": {
+        "heading": "You may also like",
+        "heading_size": "h2",
+        "collection_text_alignment": "left",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "color_scheme": "background-1",
+        "image_ratio": "adapt",
+        "image_no_crop": true,
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "enable_quick_desc": false,
+        "quick_desc_legth": 90,
+        "quick_desc_size": 14,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 28
+      }
+    },
+    "c6a2756f-efaf-4030-af3c-fec47ba7645e": {
+      "type": "custom-fonts",
+      "blocks": {
+        "2e04c79e-bc65-4c3b-aa91-a09a51a3acb0": {
+          "type": "image",
+          "settings": {
+            "name": "Gotham",
+            "custom_font_weight": "500",
+            "custom_font_style": "none",
+            "custom_font_url": "https://cdn.shopify.com/s/files/1/0839/0370/9486/files/Gotham-Bold.otf?v=1697134394",
+            "apply_h1": true,
+            "apply_h2": true,
+            "apply_h3": true,
+            "apply_h4": true,
+            "apply_h5": true,
+            "apply_h6": true,
+            "apply_span": false,
+            "apply_p": false,
+            "apply_custom": ""
+          }
+        }
+      },
+      "block_order": [
+        "2e04c79e-bc65-4c3b-aa91-a09a51a3acb0"
+      ],
+      "disabled": true,
+      "settings": {
+        "enable": true
+      }
+    },
+    "41eff030-bfe6-4439-9af3-bc24e7cb0559": {
+      "type": "custom-fonts",
+      "blocks": {
+        "abd19213-10d7-45b5-b8e0-532450e7ddab": {
+          "type": "image",
+          "settings": {
+            "name": "customfont",
+            "custom_font_weight": "none",
+            "custom_font_style": "none",
+            "custom_font_url": "",
+            "apply_h1": true,
+            "apply_h2": true,
+            "apply_h3": true,
+            "apply_h4": true,
+            "apply_h5": true,
+            "apply_h6": true,
+            "apply_span": true,
+            "apply_p": true,
+            "apply_custom": ""
+          }
+        }
+      },
+      "block_order": [
+        "abd19213-10d7-45b5-b8e0-532450e7ddab"
+      ],
+      "disabled": true,
+      "settings": {
+        "enable": true
+      }
+    }
+  },
+  "order": [
+    "2901c3cb-238c-4ae5-ad93-576fa7b45359",
+    "main",
+    "ils_parlent_de_nous_V3wbfH",
+    "bienfaits_image_hRFtet",
+    "stats_clients_VakiWe",
+    "section_ingredients_9hmUhi",
+    "177031136251b58453",
+    "e80cb7bb-7295-4d49-bbf9-cb8f0fdd2f92",
+    "custom_liquid_PrwwqD",
+    "related-products",
+    "c6a2756f-efaf-4030-af3c-fec47ba7645e",
+    "41eff030-bfe6-4439-9af3-bc24e7cb0559"
+  ]
+}

@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Section Flatlay - Shopify</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      background: #f9fafb;
+      padding: 2rem;
+    }
+
+    .editor-container {
+      max-width: 1400px;
+      margin: 0 auto 2rem;
+      background: white;
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+
+    .editor-title {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: #1f2937;
+      margin-bottom: 1.5rem;
+    }
+
+    .editor-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+    }
+
+    .form-group {
+      margin-bottom: 1.5rem;
+    }
+
+    .form-label {
+      display: block;
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: #374151;
+      margin-bottom: 0.5rem;
+    }
+
+    .form-input {
+      width: 100%;
+      padding: 0.75rem;
+      border: 1px solid #d1d5db;
+      border-radius: 8px;
+      font-size: 1rem;
+    }
+
+    .form-input:focus {
+      outline: none;
+      border-color: #3b82f6;
+      box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+    }
+
+    textarea.form-input {
+      resize: vertical;
+      font-family: inherit;
+    }
+
+    .color-input-group {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+    }
+
+    .color-picker-wrapper {
+      display: flex;
+      gap: 0.5rem;
+      align-items: center;
+    }
+
+    .color-picker-wrapper input[type="color"] {
+      width: 3rem;
+      height: 2.5rem;
+      border: 1px solid #d1d5db;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .color-picker-wrapper input[type="text"] {
+      flex: 1;
+      padding: 0.5rem;
+      border: 1px solid #d1d5db;
+      border-radius: 6px;
+    }
+
+    .image-upload-zone {
+      border: 2px dashed #d1d5db;
+      border-radius: 8px;
+      padding: 3rem 1rem;
+      text-align: center;
+      cursor: pointer;
+      transition: all 0.3s;
+    }
+
+    .image-upload-zone:hover {
+      border-color: #3b82f6;
+      background: #eff6ff;
+    }
+
+    .image-upload-zone svg {
+      width: 3rem;
+      height: 3rem;
+      margin: 0 auto 1rem;
+      color: #9ca3af;
+    }
+
+    .upload-text {
+      color: #4b5563;
+      font-size: 0.875rem;
+    }
+
+    .upload-text-highlight {
+      color: #3b82f6;
+      font-weight: 600;
+    }
+
+    .image-preview {
+      margin-top: 1rem;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid #e5e7eb;
+    }
+
+    .image-preview img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+    }
+
+    .preview-container {
+      max-width: 1400px;
+      margin: 0 auto;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+      overflow: hidden;
+    }
+
+    .flatlay-section {
+      width: 100%;
+    }
+
+    .flatlay-image-wrapper {
+      width: 100%;
+      margin-bottom: 3rem;
+    }
+
+    .flatlay-image {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .flatlay-content {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 0 1.5rem 4rem;
+    }
+
+    .flatlay-title {
+      font-size: 3.5rem;
+      font-weight: bold;
+      margin-bottom: 2rem;
+      line-height: 1.2;
+    }
+
+    .flatlay-description {
+      font-size: 1.25rem;
+      line-height: 1.7;
+    }
+
+    .flatlay-highlight {
+      font-weight: bold;
+    }
+
+    @media (max-width: 768px) {
+      .editor-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .flatlay-title {
+        font-size: 2rem;
+      }
+
+      .flatlay-description {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Panneau de contrôle -->
+  <div class="editor-container">
+    <h3 class="editor-title">Personnaliser la section Shopify</h3>
+    
+    <div class="editor-grid">
+      <!-- Colonne gauche - Image et couleurs -->
+      <div>
+        <div class="form-group">
+          <label class="form-label">Image flatlay</label>
+          <label class="image-upload-zone" for="imageInput">
+            <svg stroke="currentColor" fill="none" viewBox="0 0 48 48">
+              <path d="M28 8H12a4 4 0 00-4 4v20m32-12v8m0 0v8a4 4 0 01-4 4H12a4 4 0 01-4-4v-4m32-4l-3.172-3.172a4 4 0 00-5.656 0L28 28M8 32l9.172-9.172a4 4 0 015.656 0L28 28m0 0l4 4m4-24h8m-4-4v8m-12 4h.02" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <p class="upload-text">
+              <span class="upload-text-highlight">Cliquez pour télécharger</span> ou glissez-déposez
+            </p>
+            <p style="font-size: 0.75rem; color: #6b7280; margin-top: 0.25rem;">PNG, JPG, GIF jusqu'à 10MB</p>
+          </label>
+          <input type="file" id="imageInput" accept="image/*" style="display: none;">
+          <div id="imagePreview" class="image-preview" style="display: none;">
+            <img id="previewImg" src="" alt="Aperçu">
+          </div>
+        </div>
+
+        <div class="color-input-group">
+          <div class="form-group">
+            <label class="form-label">Couleur de fond</label>
+            <div class="color-picker-wrapper">
+              <input type="color" id="bgColor" value="#ffffff">
+              <input type="text" id="bgColorText" value="#ffffff">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Couleur du titre</label>
+            <div class="color-picker-wrapper">
+              <input type="color" id="titleColor" value="#111827">
+              <input type="text" id="titleColorText" value="#111827">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Couleur du texte</label>
+            <div class="color-picker-wrapper">
+              <input type="color" id="textColor" value="#374151">
+              <input type="text" id="textColorText" value="#374151">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Couleur accent (gras)</label>
+            <div class="color-picker-wrapper">
+              <input type="color" id="accentColor" value="#000000">
+              <input type="text" id="accentColorText" value="#000000">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Colonne droite - Textes -->
+      <div>
+        <div class="form-group">
+          <label class="form-label">Titre principal</label>
+          <textarea id="titleText" class="form-input" rows="3">PASSEZ DE 35L À 60L AVEC LA TECHNOLOGIE À COMPRESSION SOUS VIDE</textarea>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Description</label>
+          <textarea id="descriptionText" class="form-input" rows="3">Emportez deux fois plus d'affaires sans changer de sac. Grâce à notre système de compression sous vide intégré, vous transformez un sac cabine classique en véritable valise de 60L. Résultat :</textarea>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Texte en gras (highlight)</label>
+          <input type="text" id="highlightText" class="form-input" value="10 jours de vêtements dans un seul sac">
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Fin du texte</label>
+          <input type="text" id="footerText" class="form-input" value=", sans frais supplémentaires en soute.">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Aperçu de la section -->
+  <div class="preview-container">
+    <section class="flatlay-section" id="flatlaySection">
+      <div class="flatlay-image-wrapper">
+        <img id="flatlayImage" class="flatlay-image" src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=1400&h=1050&fit=crop" alt="Flatlay produits">
+      </div>
+
+      <div class="flatlay-content">
+        <h2 class="flatlay-title" id="flatlayTitle">
+          PASSEZ DE 35L À 60L AVEC LA TECHNOLOGIE À COMPRESSION SOUS VIDE
+        </h2>
+        
+        <p class="flatlay-description" id="flatlayDescription">
+          Emportez deux fois plus d'affaires sans changer de sac. Grâce à notre système de compression sous vide intégré, vous transformez un sac cabine classique en véritable valise de 60L. Résultat : 
+          <span class="flatlay-highlight" id="flatlayHighlight">10 jours de vêtements dans un seul sac</span><span id="flatlayFooter">, sans frais supplémentaires en soute.</span>
+        </p>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    // Gestion de l'upload d'image
+    const imageInput = document.getElementById('imageInput');
+    const imagePreview = document.getElementById('imagePreview');
+    const previewImg = document.getElementById('previewImg');
+    const flatlayImage = document.getElementById('flatlayImage');
+
+    imageInput.addEventListener('change', function(e) {
+      const file = e.target.files[0];
+      if (file) {
+        const reader = new FileReader();
+        reader.onload = function(e) {
+          const imgUrl = e.target.result;
+          previewImg.src = imgUrl;
+          flatlayImage.src = imgUrl;
+          imagePreview.style.display = 'block';
+        };
+        reader.readAsDataURL(file);
+      }
+    });
+
+    // Synchronisation des couleurs
+    function syncColorInputs(colorPicker, textInput, applyFunction) {
+      colorPicker.addEventListener('input', function() {
+        textInput.value = this.value;
+        applyFunction(this.value);
+      });
+
+      textInput.addEventListener('input', function() {
+        colorPicker.value = this.value;
+        applyFunction(this.value);
+      });
+    }
+
+    const flatlaySection = document.getElementById('flatlaySection');
+    const flatlayTitle = document.getElementById('flatlayTitle');
+    const flatlayDescription = document.getElementById('flatlayDescription');
+    const flatlayHighlight = document.getElementById('flatlayHighlight');
+
+    syncColorInputs(
+      document.getElementById('bgColor'),
+      document.getElementById('bgColorText'),
+      (color) => flatlaySection.style.backgroundColor = color
+    );
+
+    syncColorInputs(
+      document.getElementById('titleColor'),
+      document.getElementById('titleColorText'),
+      (color) => flatlayTitle.style.color = color
+    );
+
+    syncColorInputs(
+      document.getElementById('textColor'),
+      document.getElementById('textColorText'),
+      (color) => flatlayDescription.style.color = color
+    );
+
+    syncColorInputs(
+      document.getElementById('accentColor'),
+      document.getElementById('accentColorText'),
+      (color) => flatlayHighlight.style.color = color
+    );
+
+    // Synchronisation des textes
+    document.getElementById('titleText').addEventListener('input', function() {
+      flatlayTitle.textContent = this.value;
+    });
+
+    document.getElementById('descriptionText').addEventListener('input', function() {
+      updateDescription();
+    });
+
+    document.getElementById('highlightText').addEventListener('input', function() {
+      flatlayHighlight.textContent = this.value;
+    });
+
+    document.getElementById('footerText').addEventListener('input', function() {
+      updateDescription();
+    });
+
+    function updateDescription() {
+      const desc = document.getElementById('descriptionText').value;
+      const highlight = document.getElementById('highlightText').value;
+      const footer = document.getElementById('footerText').value;
+      
+      flatlayDescription.innerHTML = desc + ' <span class="flatlay-highlight" id="flatlayHighlight" style="color: ' + document.getElementById('accentColor').value + '">' + highlight + '</span><span id="flatlayFooter">' + footer + '</span>';
+    }
+  </script>
+</body>
+</html>

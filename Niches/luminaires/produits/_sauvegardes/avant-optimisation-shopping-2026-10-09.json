@@ -1,0 +1,126 @@
+[
+ {
+  "id": "gid://shopify/Product/16028125004106",
+  "handle": "colonne-183-lampadaire-led-variation",
+  "descriptionHtml": "<p>Un mât noir de <strong>183 cm</strong>, une tête plate, une <strong>télécommande</strong>. Ce <strong>lampadaire de salon</strong> éclaire toute la pièce, même là où il n'y a pas de point lumineux au plafond.</p>\n<h2>Deux lampes en une</h2>\n<p>La tête <strong>pivote sur 350°</strong> et <strong>bascule sur 180°</strong>. Tournée vers le plafond, elle offre une <strong>lumière indirecte</strong> qui éclaire tout le salon. Rabattue vers le bas, elle devient une <strong>liseuse</strong> au-dessus de votre fauteuil.</p>\n<h2>L'ambiance au bout des doigts</h2>\n<p>Depuis le canapé, la télécommande règle l'intensité en continu et fait passer la lumière du <strong>blanc chaud 2700 K</strong> au <strong>blanc du jour 6500 K</strong>. Puissance 32 W, flux 3000 lumens (données constructeur).</p>\n<h2>Dimensions</h2>\n<p>Hauteur <strong>183 cm</strong>, base ronde de <strong>25 cm</strong> et 3,5 cm d'épaisseur : elle se glisse sous le pied d'un canapé. Poids 5,2 kg (donnée constructeur).</p>",
+  "productType": "Lampadaire",
+  "category": "gid://shopify/TaxonomyCategory/hg-13-5-3",
+  "seo": {
+   "title": "Lampadaire LED de salon à variation, 183 cm — Colonne 183 | Estrora",
+   "description": "Lampadaire LED de salon de 183 cm, tête orientable sur 350°, variation continue et températures de 2700 à 6500 K par télécommande. Livraison offerte en France et en Belgique."
+  },
+  "metafields": [
+   {
+    "namespace": "custom",
+    "key": "puces",
+    "type": "list.single_line_text_field",
+    "value": "[\"Une lumière douce et chaleureuse\",\"Installation facile, en quelques minutes\",\"Une lumière qui ne pique pas les yeux\",\"Tête pivotante sur 350°, inclinable sur 180°\"]"
+   },
+   {
+    "namespace": "custom",
+    "key": "installation_etapes",
+    "type": "list.single_line_text_field",
+    "value": "[\"Sortez les éléments du carton et montez le mât sur l'embase ronde.\",\"Branchez la fiche sur une prise murale : aucun fil à raccorder, aucun perçage.\",\"Allumez avec l'interrupteur au pied, puis réglez la lumière à la télécommande et orientez la tête.\"]"
+   },
+   {
+    "namespace": "custom",
+    "key": "avis_liste",
+    "type": "json",
+    "value": "[{\"texte\":\"La lampe est excellente, dimmable, avec de nombreux réglages.\",\"pays\":\"Allemagne\",\"date\":\"29 octobre 2025\",\"nom\":\"l***r\",\"carrousel\":true},{\"texte\":\"Parfait, donne beaucoup de lumière et est réglable en intensité.\",\"pays\":\"Espagne\",\"date\":\"17 novembre 2025\",\"carrousel\":true},{\"texte\":\"Elle fonctionne et semble identique à la photo.\",\"date\":\"9 décembre 2025\",\"note\":5},{\"texte\":\"Très complète, et soignée dans les détails.\",\"date\":\"1er décembre 2025\",\"note\":5,\"nom\":\"E***r\"},{\"texte\":\"Super lampe.\",\"date\":\"12 novembre 2025\",\"note\":5},{\"texte\":\"Super, très bien.\",\"date\":\"8 novembre 2025\",\"note\":5},{\"texte\":\"Excellente qualité et livraison très rapide.\",\"date\":\"29 octobre 2025\",\"note\":5}]"
+   }
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/16040575205706",
+  "handle": "macaron-suspension-deux-coques",
+  "descriptionHtml": "<p>Deux coques de couleur posées l'une sur l'autre, séparées par un disque clair. La coque haute abrite la lumière, la coque basse l'ouvre vers la table. De loin, une forme simple ; de près, <strong>deux couleurs franches</strong> qui se répondent. Une <strong>suspension luminaire géométrique</strong> qui donne du caractère à une cuisine ou une salle à manger.</p>\n<h2>Six duos de couleurs, trois tailles</h2>\n<p>Moutarde et rose, rose et marine : 18 cm de large sur 24 cm de haut. Anthracite et marine, rose et vert menthe : 22 × 22 cm. Bleu ciel et jaune, bleu ciel et orange : 29 × 28 cm.</p>\n<h2>Prête à poser, ampoule incluse</h2>\n<p>La suspension arrive <strong>montée</strong>, avec son <strong>câble textile noir de 150 cm</strong> et son cache-fil de 14 cm. Douille <strong>E27 à vis</strong>, standard, et <strong>nous ajoutons l'ampoule au colis</strong>. Le câble se règle à la pose : vous choisissez la hauteur au-dessus de la table.</p>\n<h2>Matières</h2>\n<p>Coques en <strong>acrylique</strong> sur monture en fer : finition mate à l'extérieur, claire à l'intérieur pour <strong>renvoyer la lumière</strong>. Tension 90 à 260 V (données constructeur). Elle se raccorde au plafond comme une suspension classique.</p>",
+  "productType": "Suspension",
+  "category": "gid://shopify/TaxonomyCategory/hg-13-9-2",
+  "seo": {
+   "title": null,
+   "description": null
+  },
+  "metafields": [
+   {
+    "namespace": "custom",
+    "key": "puces",
+    "type": "list.single_line_text_field",
+    "value": "[\"Ampoule E27 incluse\",\"Une lumière chaude qui ne pique pas les yeux\",\"Installation facile, en quelques minutes\",\"Hauteur réglable jusqu’à 150 cm\"]"
+   },
+   {
+    "namespace": "custom",
+    "key": "avis_liste",
+    "type": "json",
+    "value": "[{\"texte\":\"Très beau, bien fait et arrivé intact. La luminosité est idéale pour l'installer au-dessus de la table à manger.\",\"pays\":\"Allemagne\",\"date\":\"12 novembre 2025\",\"nom\":\"R***t\",\"carrousel\":true},{\"texte\":\"Esthétiquement, c'est agréable.\",\"pays\":\"Allemagne\",\"date\":\"18 mai 2026\",\"note\":4,\"nom\":\"v***k\",\"carrousel\":true},{\"texte\":\"Parfait, je le recommande.\",\"date\":\"10 décembre 2025\",\"note\":5},{\"texte\":\"Tout est bon : très bien emballée et protégée, la lampe est conforme à la description. Merci !\",\"date\":\"13 novembre 2025\",\"note\":5,\"nom\":\"D***c\"},{\"texte\":\"Très contente de cette belle lampe, vraiment de bonne qualité. Elle est arrivée plus vite que prévu.\",\"date\":\"3 octobre 2025\",\"note\":5}]"
+   }
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/16037393924426",
+  "handle": "epingle-55-applique-murale-double-tube-55-cm",
+  "descriptionHtml": "<p>Une tige fine en <strong>fer plaqué doré</strong> qui se replie en épingle, et deux tubes de <strong>verre dépoli</strong> posés à deux hauteurs : l'un éclaire vers le haut, l'autre vers le bas. Une <strong>applique murale</strong> graphique, belle allumée comme éteinte.</p>\n<h2>Une double lumière</h2>\n<p>Ses deux tubes éclairent le mur vers le haut et vers le bas, et le verre dépoli adoucit la lumière. Parfaite de part et d'autre d'un lit, d'un miroir ou d'un canapé.</p>\n<h2>Ampoules incluses</h2>\n<p>Elle fonctionne avec des ampoules à culot <strong>G9</strong>, et <strong>nous les ajoutons au colis</strong> : elle s'allume dès la pose.</p>\n<h2>Dimensions</h2>\n<ul>\n<li>Hauteur : 55 cm, largeur vue de face : 10 cm</li>\n<li>Tubes : 7 cm de haut, 3 cm de large</li>\n<li>Bras court : 34,5 cm, du haut de la platine au bas du tube supérieur</li>\n<li>Tension : 90 à 260 V (données constructeur)</li>\n<li>Pour les pièces sèches : chambre, salon, couloir, entrée</li>\n</ul>",
+  "productType": "Appliques murales",
+  "category": "gid://shopify/TaxonomyCategory/hg-13-9-4",
+  "seo": {
+   "title": null,
+   "description": null
+  },
+  "metafields": [
+   {
+    "namespace": "custom",
+    "key": "puces",
+    "type": "list.single_line_text_field",
+    "value": "[\"Belle seule, meilleure à deux\",\"Ampoules G9 incluses\",\"Installation facile, en quelques minutes\",\"Verre dépoli, pour une lumière douce\"]"
+   }
+  ],
+  "metafieldsDelete": [
+   {
+    "namespace": "custom",
+    "key": "installation_etapes"
+   }
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/16022602776906",
+  "handle": "atelier-27-abat-jour-metal",
+  "descriptionHtml": "<p>Une suspension au charme industriel : un <strong>abat-jour en métal</strong> coloré, évasé, au bord légèrement relevé. Trois petites ouvertures en haut laissent filer un peu de lumière vers le plafond. Ø 26 cm, 20 cm de haut.</p>\n<h2>Six coloris qui réveillent une pièce</h2>\n<p>Jaune moutarde, rose, blanc, bleu ciel, vert sauge ou noir. Seule au-dessus d'un îlot, ou à deux ou trois au-dessus de la table, elle apporte la <strong>touche de couleur</strong> qui change une cuisine.</p>\n<h2>Tout est dans le colis</h2>\n<p>La suspension arrive <strong>complète, prête à poser</strong> : abat-jour en métal, <strong>douille en laiton E27</strong>, <strong>fil tressé de 100 cm</strong>, rosace de plafond et <strong>ampoule LED incluse</strong>. Rien à acheter à côté.</p>\n<h2>À la hauteur que vous voulez</h2>\n<p>Le fil se raccourcit au montage : vous réglez la suspension <strong>pile au-dessus de votre table</strong>. Sa forme ouverte laisse voir l'ampoule sous certains angles, pour un esprit atelier assumé.</p>",
+  "productType": "Suspension",
+  "category": "gid://shopify/TaxonomyCategory/hg-13-9-2",
+  "seo": {
+   "title": "Abat-jour en métal Ø 27 cm, six coloris — Atelier 27 | Estrora",
+   "description": "Abat-jour en métal de 27 cm de diamètre, six coloris, compatible douille E27. Livraison offerte en France et en Belgique."
+  },
+  "metafields": [
+   {
+    "namespace": "custom",
+    "key": "diametre_cm",
+    "type": "number_integer",
+    "value": "27"
+   },
+   {
+    "namespace": "custom",
+    "key": "cote",
+    "type": "single_line_text_field",
+    "value": "Ø 27 cm · douille E27"
+   },
+   {
+    "namespace": "custom",
+    "key": "nom_carte",
+    "type": "single_line_text_field",
+    "value": "Atelier 27 — Abat-jour en métal"
+   },
+   {
+    "namespace": "custom",
+    "key": "puces",
+    "type": "list.single_line_text_field",
+    "value": "[\"Ampoule LED E27 incluse\",\"Douille laiton et fil tressé de 100 cm fournis\",\"Installation facile, en quelques minutes\",\"Une lumière chaude, tournée vers la table\"]"
+   }
+  ],
+  "metafieldsDelete": [
+   {
+    "namespace": "custom",
+    "key": "installation_etapes"
+   }
+  ]
+ }
+]

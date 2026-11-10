@@ -1,0 +1,23 @@
+Bonjour{% if first_name %} {{ first_name }}{% endif %},
+
+Merci pour votre commande. Comme promis sur la page de votre sac, voici vos deux cadeaux.
+
+1. Votre ebook « 5 étapes simples pour garder votre chat calme pendant le voyage »
+17 pages pour préparer votre chat, du premier essai du sac au jour du départ.
+
+Télécharger mon ebook : https://le-sac-chat.com/ebook-offert
+
+2. Votre carte cadeau de 20 €
+
+Votre code : {% coupon_code 'CARTE20' %}
+Carte cadeau Le Sac Chat de 20 €, sans date de fin
+
+Saisissez ce code au moment du paiement, dans le champ « Code de réduction ou carte-cadeau ». Si vous ne dépensez pas tout, le reste du solde reste sur la carte pour une prochaine commande.
+
+La livraison de votre commande est offerte, comme pour toutes nos commandes.
+
+L'équipe Le Sac Chat
+
+--
+Le Sac Chat · Rue des Eburons 66, 4000 Liège, Belgique · chatsacofficiel@gmail.com
+{% unsubscribe %}

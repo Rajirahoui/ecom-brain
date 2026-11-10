@@ -1,0 +1,41 @@
+{%- comment -%}
+  FAQ de l'accueil. Refonte du 2026-10-04 (Raji : « trop IA ») : chaque question est
+  séparée par un filet fin et porte un signe plus qui pivote à l'ouverture, au lieu
+  d'une liste de lignes nues. La question « Pourquoi certaines caractéristiques ne
+  sont-elles pas indiquées ? » est retirée : un texte client ne parle pas de ce qu'il
+  ne sait pas. Elle laisse la place au choix du diamètre, la question du guide.
+{%- endcomment -%}
+{%- assign s = block.settings -%}
+<section class="estrora estrora-faq" {{ block.shopify_attributes }}>
+  <div class="estrora-wrap">
+    <h2>{{ s.titre }}</h2>
+    {%- for i in (1..5) -%}
+      {%- assign kq = 'q' | append: i -%}{%- assign kr = 'r' | append: i -%}
+      {%- if s[kq] != blank and s[kr] != blank -%}
+        <details class="estrora-faq__item">
+          <summary><span>{{ s[kq] }}</span><span class="estrora-faq__plus" aria-hidden="true"></span></summary>
+          <div class="estrora-faq__rep">{{ s[kr] }}</div>
+        </details>
+      {%- endif -%}
+    {%- endfor -%}
+  </div>
+</section>
+{% schema %}
+{
+  "name": "Estrora — FAQ",
+  "settings": [
+    {"type":"text","id":"titre","label":"Titre","default":"Vos questions"},
+    {"type":"text","id":"q1","label":"Question 1","default":"Sous quel délai serai-je livré ?"},
+    {"type":"textarea","id":"r1","label":"Réponse 1","default":"Nous expédions sous 1 à 2 jours ouvrés, puis l'acheminement prend de 1 à 7 jours ouvrés. Comptez 2 à 9 jours ouvrés au total."},
+    {"type":"text","id":"q2","label":"Question 2","default":"Puis-je retourner ma commande ?"},
+    {"type":"textarea","id":"r2","label":"Réponse 2","default":"Oui, sous 14 jours après réception, sans justification. Le retour est à nos frais."},
+    {"type":"text","id":"q3","label":"Question 3","default":"Vos luminaires sont-ils garantis ?"},
+    {"type":"textarea","id":"r3","label":"Réponse 3","default":"Oui, toutes nos pièces sont garanties 2 ans."},
+    {"type":"text","id":"q4","label":"Question 4","default":"Comment choisir le diamètre d'une suspension ?"},
+    {"type":"textarea","id":"r4","label":"Réponse 4","default":"Prenez une suspension dont le diamètre fait entre le tiers et la moitié de la largeur de votre table. Pour une table de 140 cm, visez entre 46 et 70 cm."},
+    {"type":"text","id":"q5","label":"Question 5","default":"D'où viennent les pièces ?"},
+    {"type":"textarea","id":"r5","label":"Réponse 5","default":"Nos luminaires sont fabriqués par des ateliers partenaires hors de l'Union européenne et expédiés sur commande."}
+  ],
+  "presets": [{"name":"Estrora — FAQ"}]
+}
+{% endschema %}

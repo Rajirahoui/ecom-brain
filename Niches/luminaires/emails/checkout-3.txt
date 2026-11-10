@@ -1,0 +1,17 @@
+Bonjour,
+
+Votre panier est toujours en attente. Si c'est le prix qui vous retient, voici 10 % :
+
+BIENVENUE10
+
+Il s'applique à l'étape du paiement, une fois par client.
+
+Si c'est autre chose, la place, la hauteur ou le montage, dites-le-nous en répondant à ce mail. On vous répondra franchement.
+
+Reprendre ma commande : {{ event.extra.checkout_url }}
+
+L'équipe Estrora
+
+--
+Estrora · Rue des Eburons, 4000 Liège, Belgique · contact@estrora.com
+{% unsubscribe %}

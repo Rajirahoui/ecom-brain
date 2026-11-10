@@ -1,0 +1,139 @@
+{%- comment -%}
+  Donnees structurees. Le thema n'en emettait aucune : ni Product, ni BreadcrumbList,
+  ni Organization. Rendu depuis layout/theme.liquid, avant la fermeture du head.
+
+  Deux abstentions volontaires, toutes deux au titre du gate :
+  1. `aggregateRating` n'est PAS emis. Les notes affichees viennent des fiches
+     fournisseur, pas de commandes Estrora. Les declarer en schema demanderait a
+     Google d'afficher des etoiles sur une preuve qui n'est pas la notre.
+  2. `offers` n'est emis que si le prix est superieur a zero. Les 7 produits sont a
+     0,00 EUR : une offre a zero est refusee par Google et polluerait le rapport.
+{%- endcomment -%}
+{%- liquid
+  assign origine = request.origin
+  assign logo = settings.favicon | default: settings.logo
+-%}
+{%- if request.page_type == 'index' -%}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": {{ origine | append: '/#organisation' | json }},
+        "name": {{ shop.name | json }},
+        "url": {{ origine | json }}{% if logo != blank %},
+        "logo": {{ logo | image_url: width: 512 | prepend: 'https:' | json }}{% endif %},
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "BE"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": {{ origine | append: '/#site' | json }},
+        "url": {{ origine | json }},
+        "name": {{ shop.name | json }},
+        "inLanguage": "fr-FR",
+        "publisher": { "@id": {{ origine | append: '/#organisation' | json }} },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "{{ origine }}/search?q={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      }
+    ]
+  }
+  </script>
+{%- endif -%}
+
+{%- if request.page_type == 'product' and product != blank -%}
+  {%- assign v = product.selected_or_first_available_variant -%}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "@id": {{ product.url | prepend: origine | append: '#produit' | json }},
+    "name": {{ product.title | json }},
+    "description": {{ product.description | strip_html | truncate: 400 | json }},
+    "url": {{ product.url | prepend: origine | json }},
+    "sku": {{ v.sku | default: v.id | json }},
+    "brand": { "@type": "Brand", "name": {{ shop.name | json }} }{% if product.images.size > 0 %},
+    "image": [
+      {%- for im in product.images limit: 5 -%}
+        {{ im | image_url: width: 1200 | prepend: 'https:' | json }}{% unless forloop.last %},{% endunless %}
+      {%- endfor -%}
+    ]{% endif %}{% if v.price > 0 %},
+    {%- comment -%}
+      Une offre par variante. Une offre unique annoncait le prix de la premiere
+      variante pour tout le produit : sur Macaron, trois tailles a trois prix, Google
+      lisait 114,99 € la ou le client paie 139,99 €. Un prix faux dans le balisage,
+      c'est un prix faux pour Merchant Center. Corrige le 2026-09-16.
+    {%- endcomment -%}
+    "offers": [
+      {%- for var in product.variants -%}
+        {
+          "@type": "Offer",
+          "name": {{ var.title | json }},
+          "sku": {{ var.sku | json }},
+          "price": {{ var.price | divided_by: 100.0 | json }},
+          "priceCurrency": {{ cart.currency.iso_code | json }},
+          "availability": {% if var.available %}"https://schema.org/InStock"{% else %}"https://schema.org/OutOfStock"{% endif %},
+          "url": {{ var.url | default: product.url | prepend: origine | json }}
+        }{% unless forloop.last %},{% endunless %}
+      {%- endfor -%}
+    ]{% endif %}
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Accueil", "item": {{ origine | json }} },
+      {%- if collection != blank -%}
+      { "@type": "ListItem", "position": 2, "name": {{ collection.title | json }}, "item": {{ collection.url | prepend: origine | json }} },
+      { "@type": "ListItem", "position": 3, "name": {{ product.title | json }} }
+      {%- else -%}
+      { "@type": "ListItem", "position": 2, "name": {{ product.title | json }} }
+      {%- endif -%}
+    ]
+  }
+  </script>
+{%- endif -%}
+
+{%- if request.page_type == 'collection' and collection != blank -%}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "@id": {{ collection.url | prepend: origine | append: '#collection' | json }},
+    "name": {{ collection.title | json }},
+    "description": {{ collection.description | strip_html | truncate: 300 | json }},
+    "url": {{ collection.url | prepend: origine | json }},
+    "isPartOf": { "@id": {{ origine | append: '/#site' | json }} }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Accueil", "item": {{ origine | json }} },
+      { "@type": "ListItem", "position": 2, "name": {{ collection.title | json }} }
+    ]
+  }
+  </script>
+{%- endif -%}
+
+{%- comment -%}
+  L'accueil n'avait aucune meta description : `page_description` y est vide et le
+  thema n'emet la balise que s'il est rempli. On ne l'ajoute que dans ce cas, pour
+  ne jamais en produire deux.
+{%- endcomment -%}
+{%- if page_description == blank and request.page_type == 'index' -%}
+  <meta name="description" content="Table basse relevable et extensible avec coffre de rangement : le plateau monte à 61,7 cm pour dîner depuis le canapé. Livraison offerte en France et en Belgique.">
+{%- endif -%}

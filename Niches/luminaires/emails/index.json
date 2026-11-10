@@ -1,0 +1,56 @@
+[
+ {
+  "slug": "welcome-1",
+  "nom": "Bienvenue 1",
+  "objet": "Votre code de bienvenue : BIENVENUE10",
+  "preheader": "10 % sur votre table, et deux choses à savoir avant de commander."
+ },
+ {
+  "slug": "welcome-2",
+  "nom": "Bienvenue 2",
+  "objet": "Une table basse qui devient table à manger",
+  "preheader": "Pour qui elle est faite, et les deux mesures à prendre avant de commander."
+ },
+ {
+  "slug": "welcome-3",
+  "nom": "Bienvenue 3",
+  "objet": "Le montage de votre table, en trois étapes",
+  "preheader": "Comment elle se monte, et comment fonctionne le plateau."
+ },
+ {
+  "slug": "checkout-1",
+  "nom": "Abandon 1",
+  "objet": "Votre table vous attend",
+  "preheader": "Votre panier est toujours enregistré. Un clic pour reprendre là où vous en étiez."
+ },
+ {
+  "slug": "checkout-2",
+  "nom": "Abandon 2",
+  "objet": "Trois questions avant de vous décider",
+  "preheader": "Livraison, retours, montage : les réponses, sans petites lignes."
+ },
+ {
+  "slug": "checkout-3",
+  "nom": "Abandon 3",
+  "objet": "10 %, si ça peut vous aider à trancher",
+  "preheader": "Le code s'applique à l'étape du paiement, une fois par client."
+ },
+ {
+  "slug": "postachat-1",
+  "nom": "Post-achat 1",
+  "objet": "Merci. Voici ce qui se passe maintenant",
+  "preheader": "Préparation, expédition, suivi : le calendrier de votre table."
+ },
+ {
+  "slug": "postachat-2",
+  "nom": "Post-achat 2",
+  "objet": "Avant l'arrivée de votre table",
+  "preheader": "Le montage en trois étapes, et ce qu'il faut regarder à la réception."
+ },
+ {
+  "slug": "postachat-3",
+  "nom": "Post-achat 3",
+  "objet": "Un entretien simple, et une question",
+  "preheader": "Comment garder votre table comme au premier jour, et ce qu'on aimerait savoir."
+ }
+]

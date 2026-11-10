@@ -1,0 +1,169 @@
+{%- comment -%}SEO JSON-LD Schema — Le Sac Chat{%- endcomment -%}
+
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "{{ shop.url }}/#organization",
+    "name": {{ shop.name | json }},
+    "url": "{{ shop.url }}",
+    "foundingDate": "2026",
+    "founder": {"@type": "Person", "name": "Reda Tahraoui"},
+    "logo": {
+      "@type": "ImageObject",
+      "url": "{{ settings.logo | image_url: width: 300 | prepend: 'https:' }}"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": "{{ shop.url }}/#website",
+    "url": "{{ shop.url }}",
+    "name": {{ shop.name | json }},
+    "inLanguage": "fr-FR",
+    "publisher": {"@id": "{{ shop.url }}/#organization"},
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "{{ shop.url }}/search?q={search_term_string}"
+      },
+      "query-input": "required name=search_term_string"
+    }
+  }
+]
+</script>
+
+{%- if request.page_type == 'product' -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "@id": "{{ shop.url }}{{ product.url }}#product",
+  "name": {{ product.title | json }},
+  "url": "{{ shop.url }}{{ product.url }}",
+  "description": {{ product.description | strip_html | truncate: 500 | json }},
+  "image": [{% for image in product.images limit: 5 %}"https:{{ image | image_url: width: 1200 }}"{% unless forloop.last %},{% endunless %}{% endfor %}],
+  "brand": {"@type": "Brand", "name": {{ shop.name | json }}},
+  "sku": {{ product.selected_or_first_available_variant.sku | default: product.id | json }},
+  "offers": {
+    "@type": "Offer",
+    "url": "{{ shop.url }}{{ product.url }}",
+    "priceCurrency": "EUR",
+    "price": "{{ product.selected_or_first_available_variant.price | divided_by: 100.0 }}",
+    "priceValidUntil": "2027-12-31",
+    "availability": "https://schema.org/{% if product.available %}InStock{% else %}OutOfStock{% endif %}",
+    "itemCondition": "https://schema.org/NewCondition",
+    "seller": {"@type": "Organization", "@id": "{{ shop.url }}/#organization"},
+    "shippingDetails": {
+      "@type": "OfferShippingDetails",
+      "shippingRate": {"@type": "MonetaryAmount", "value": "0", "currency": "EUR"},
+      "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "FR"}
+    },
+    "hasMerchantReturnPolicy": {
+      "@type": "MerchantReturnPolicy",
+      "applicableCountry": "FR",
+      "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+      "merchantReturnDays": 30
+    }
+  }{% if product.metafields.reviews.rating.value != blank %},
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "{{ product.metafields.reviews.rating.value }}",
+    "reviewCount": "{{ product.metafields.reviews.rating_count.value }}",
+    "bestRating": "5",
+    "worstRating": "1"
+  }{% endif %}
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Accueil", "item": "{{ shop.url }}"},
+    {%- if collection -%}
+    {"@type": "ListItem", "position": 2, "name": {{ collection.title | json }}, "item": "{{ shop.url }}{{ collection.url }}"},
+    {"@type": "ListItem", "position": 3, "name": {{ product.title | json }}, "item": "{{ shop.url }}{{ product.url }}"}
+    {%- else -%}
+    {"@type": "ListItem", "position": 2, "name": {{ product.title | json }}, "item": "{{ shop.url }}{{ product.url }}"}
+    {%- endif -%}
+  ]
+}
+</script>
+{%- endif -%}
+
+{%- if request.page_type == 'article' -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "@id": "{{ shop.url }}{{ article.url }}#article",
+  "headline": {{ article.title | json }},
+  "url": "{{ shop.url }}{{ article.url }}",
+  "datePublished": "{{ article.published_at | date: '%Y-%m-%dT%H:%M:%S+02:00' }}",
+  "dateModified": "{{ article.updated_at | date: '%Y-%m-%dT%H:%M:%S+02:00' }}",
+  "description": {{ article.excerpt_or_content | strip_html | truncate: 300 | json }},
+  "author": {"@type": "Person", "name": {{ article.author | json }}},
+  "publisher": {
+    "@type": "Organization",
+    "@id": "{{ shop.url }}/#organization",
+    "name": {{ shop.name | json }}
+  },{% if article.image %}
+  "image": {"@type": "ImageObject", "url": "https:{{ article.image | image_url: width: 1200 }}", "width": 1200},{% endif %}
+  "mainEntityOfPage": {"@type": "WebPage", "@id": "{{ shop.url }}{{ article.url }}"},
+  "inLanguage": "fr-FR"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Accueil", "item": "{{ shop.url }}"},
+    {"@type": "ListItem", "position": 2, "name": {{ blog.title | json }}, "item": "{{ shop.url }}{{ blog.url }}"},
+    {"@type": "ListItem", "position": 3, "name": {{ article.title | json }}, "item": "{{ shop.url }}{{ article.url }}"}
+  ]
+}
+</script>
+{%- endif -%}
+
+{%- if request.page_type == 'collection' -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "@id": "{{ shop.url }}{{ collection.url }}#collection",
+  "name": {{ collection.title | json }},
+  "url": "{{ shop.url }}{{ collection.url }}",
+  "description": {{ collection.description | strip_html | truncate: 300 | default: collection.title | json }},
+  "isPartOf": {"@type": "WebSite", "@id": "{{ shop.url }}/#website"}
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Accueil", "item": "{{ shop.url }}"},
+    {"@type": "ListItem", "position": 2, "name": {{ collection.title | json }}, "item": "{{ shop.url }}{{ collection.url }}"}
+  ]
+}
+</script>
+{%- endif -%}
+
+{%- if request.page_type == 'page' -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "{{ shop.url }}{{ page.url }}#webpage",
+  "name": {{ page.title | json }},
+  "url": "{{ shop.url }}{{ page.url }}",
+  "description": {{ page.content | strip_html | truncate: 300 | json }},
+  "isPartOf": {"@type": "WebSite", "@id": "{{ shop.url }}/#website"},
+  "inLanguage": "fr-FR"
+}
+</script>
+{%- endif -%}

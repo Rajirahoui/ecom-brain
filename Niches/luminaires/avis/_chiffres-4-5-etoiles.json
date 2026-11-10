@@ -1,0 +1,30 @@
+{
+  "atelier-27-abat-jour-metal": {
+    "nombre_45": 196,
+    "note_45": 5.0,
+    "carrousel": 3,
+    "en_bas": 39,
+    "exclus": 16
+  },
+  "colonne-183-lampadaire-led-variation": {
+    "nombre_45": 14,
+    "note_45": 5.0,
+    "carrousel": 2,
+    "en_bas": 5,
+    "exclus": 0
+  },
+  "macaron-suspension-deux-coques": {
+    "nombre_45": 13,
+    "note_45": 4.8,
+    "carrousel": 2,
+    "en_bas": 3,
+    "exclus": 0
+  },
+  "epingle-55-applique-murale-double-tube-55-cm": {
+    "nombre_45": 49,
+    "note_45": 4.9,
+    "carrousel": 3,
+    "en_bas": 8,
+    "exclus": 15
+  }
+}

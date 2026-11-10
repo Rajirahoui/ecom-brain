@@ -1,0 +1,22 @@
+{
+ "avis_liste": {
+  "key": "avis_liste",
+  "type": "json",
+  "value": "[{\"texte\":\"Table sublime, elle est super belle et pratique. Facile à monter : les explications sont extrêmement bien faites, en suivant les instructions tout était vraiment facile. La qualité est au top.\",\"note\":5,\"date\":\"5 septembre 2026\",\"nom\":\"S***R\",\"carrousel\":true,\"photo\":\"https://cdn.shopify.com/s/files/1/1077/5065/4282/files/avis-table-basse-v4-01.jpg?v=1792619565\"},{\"texte\":\"Excellente table, livrée rapidement et très stable. Aucun outil en plus n'est nécessaire et le montage a été facile. Je la recommande vivement !\",\"note\":5,\"date\":\"10 août 2025\",\"pays\":\"Allemagne\",\"nom\":\"su***89\",\"carrousel\":true,\"photo\":\"https://cdn.shopify.com/s/files/1/1077/5065/4282/files/avis-table-basse-v4-02.jpg?v=1792619566\"},{\"texte\":\"Mon mari l'a montée sans difficulté : les instructions sont très claires et il y a même plus de vis que nécessaire. J'aime bien le matériau, il est vraiment robuste.\",\"note\":5,\"date\":\"22 août 2025\",\"pays\":\"Allemagne\",\"nom\":\"st***33\",\"carrousel\":true,\"photo\":\"https://cdn.shopify.com/s/files/1/1077/5065/4282/files/avis-table-basse-v4-03.jpg?v=1792619567\"}]"
+ },
+ "avis_source": {
+  "key": "avis_source",
+  "type": "single_line_text_field",
+  "value": "Avis d'acheteurs vérifiés de ce modèle, relevés le 21 octobre 2026"
+ },
+ "avis_nombre": {
+  "key": "avis_nombre",
+  "type": "number_integer",
+  "value": "224"
+ },
+ "avis_note": {
+  "key": "avis_note",
+  "type": "number_decimal",
+  "value": "4.7"
+ }
+}

@@ -1,0 +1,984 @@
+{% comment %}
+  Section: Accordéons avec icônes et fonctionnalités
+  Pour l'utiliser : Copier ce fichier dans sections/ de votre thème Shopify
+{% endcomment %}
+
+<style>
+  .accordion-section-{{ section.id }} {
+    padding: {{ section.settings.section_padding_top }}px {{ section.settings.section_padding_horizontal }}px {{ section.settings.section_padding_bottom }}px;
+    background: {{ section.settings.bg_color }};
+  }
+
+  .accordion-section-{{ section.id }} .accordion-container {
+    max-width: {{ section.settings.max_width }}px;
+    margin: 0 auto;
+  }
+
+  .accordion-section-{{ section.id }} .section-header {
+    text-align: {{ section.settings.header_alignment }};
+    margin-bottom: {{ section.settings.header_spacing }}px;
+  }
+
+  .accordion-section-{{ section.id }} .section-title {
+    font-size: {{ section.settings.title_size }}px;
+    font-weight: {{ section.settings.title_weight }};
+    color: {{ section.settings.title_color }};
+    margin: 0 0 {{ section.settings.title_bottom_margin }}px 0;
+    letter-spacing: {{ section.settings.title_letter_spacing }}px;
+    line-height: {{ section.settings.title_line_height }};
+  }
+
+  .accordion-section-{{ section.id }} .section-subtitle {
+    font-size: {{ section.settings.subtitle_size }}px;
+    font-weight: {{ section.settings.subtitle_weight }};
+    color: {{ section.settings.subtitle_color }};
+    margin: 0;
+    line-height: {{ section.settings.subtitle_line_height }};
+  }
+
+  .accordion-section-{{ section.id }} .accordion-item {
+    background: {{ section.settings.item_bg_color }};
+    border: {{ section.settings.item_border_width }}px solid {{ section.settings.item_border_color }};
+    border-radius: {{ section.settings.item_border_radius }}px;
+    margin-bottom: {{ section.settings.item_spacing }}px;
+    overflow: hidden;
+    transition: all {{ section.settings.animation_speed }}s ease;
+    box-shadow: {{ section.settings.item_shadow }};
+  }
+
+  .accordion-section-{{ section.id }} .accordion-item:hover {
+    box-shadow: {{ section.settings.item_shadow_hover }};
+    transform: translateY({{ section.settings.item_hover_lift }}px);
+    border-color: {{ section.settings.item_border_hover_color }};
+  }
+
+  .accordion-section-{{ section.id }} .accordion-item.active {
+    border-color: {{ section.settings.item_border_active_color }};
+    background: {{ section.settings.item_bg_active_color }};
+  }
+
+  .accordion-section-{{ section.id }} .accordion-header {
+    display: flex;
+    align-items: center;
+    gap: {{ section.settings.header_icon_gap }}px;
+    padding: {{ section.settings.header_padding_vertical }}px {{ section.settings.header_padding_horizontal }}px;
+    cursor: pointer;
+    user-select: none;
+    transition: all {{ section.settings.animation_speed }}s ease;
+  }
+
+  .accordion-section-{{ section.id }} .accordion-header:hover {
+    background: {{ section.settings.header_hover_bg }};
+  }
+
+  .accordion-section-{{ section.id }} .accordion-item.active .accordion-header {
+    background: {{ section.settings.header_active_bg }};
+  }
+
+  .accordion-section-{{ section.id }} .accordion-icon {
+    width: {{ section.settings.icon_size }}px;
+    height: {{ section.settings.icon_size }}px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: {{ section.settings.icon_bg_color }};
+    border-radius: {{ section.settings.icon_border_radius }}px;
+    padding: {{ section.settings.icon_padding }}px;
+  }
+
+  .accordion-section-{{ section.id }} .accordion-icon svg,
+  .accordion-section-{{ section.id }} .accordion-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  .accordion-section-{{ section.id }} .accordion-title {
+    flex: 1;
+    font-size: {{ section.settings.accordion_title_size }}px;
+    font-weight: {{ section.settings.accordion_title_weight }};
+    color: {{ section.settings.accordion_title_color }};
+    margin: 0;
+    line-height: {{ section.settings.accordion_title_line_height }};
+    letter-spacing: {{ section.settings.accordion_title_letter_spacing }}px;
+  }
+
+  .accordion-section-{{ section.id }} .accordion-item.active .accordion-title {
+    color: {{ section.settings.accordion_title_active_color }};
+  }
+
+  .accordion-section-{{ section.id }} .accordion-arrow {
+    width: {{ section.settings.arrow_size }}px;
+    height: {{ section.settings.arrow_size }}px;
+    flex-shrink: 0;
+    transition: transform {{ section.settings.animation_speed }}s ease;
+    color: {{ section.settings.arrow_color }};
+  }
+
+  .accordion-section-{{ section.id }} .accordion-item.active .accordion-arrow {
+    transform: rotate(180deg);
+    color: {{ section.settings.arrow_active_color }};
+  }
+
+  .accordion-section-{{ section.id }} .accordion-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height {{ section.settings.animation_speed }}s ease, padding {{ section.settings.animation_speed }}s ease;
+    padding: 0 {{ section.settings.content_padding_horizontal }}px;
+  }
+
+  .accordion-section-{{ section.id }} .accordion-item.active .accordion-content {
+    max-height: {{ section.settings.content_max_height }}px;
+    padding: {{ section.settings.content_padding_vertical }}px {{ section.settings.content_padding_horizontal }}px;
+  }
+
+  .accordion-section-{{ section.id }} .accordion-text {
+    font-size: {{ section.settings.content_text_size }}px;
+    font-weight: {{ section.settings.content_text_weight }};
+    color: {{ section.settings.content_text_color }};
+    line-height: {{ section.settings.content_line_height }};
+    margin: 0;
+  }
+
+  .accordion-section-{{ section.id }} .accordion-badge {
+    display: inline-block;
+    background: {{ section.settings.badge_bg_color }};
+    color: {{ section.settings.badge_text_color }};
+    font-size: {{ section.settings.badge_font_size }}px;
+    font-weight: {{ section.settings.badge_font_weight }};
+    padding: {{ section.settings.badge_padding_vertical }}px {{ section.settings.badge_padding_horizontal }}px;
+    border-radius: {{ section.settings.badge_border_radius }}px;
+    margin-left: {{ section.settings.badge_margin_left }}px;
+  }
+
+  @media (max-width: 768px) {
+    .accordion-section-{{ section.id }} .section-title {
+      font-size: {{ section.settings.title_size | times: 0.75 }}px;
+    }
+
+    .accordion-section-{{ section.id }} .accordion-title {
+      font-size: {{ section.settings.accordion_title_size | times: 0.9 }}px;
+    }
+
+    .accordion-section-{{ section.id }} .accordion-header {
+      padding: {{ section.settings.header_padding_vertical | times: 0.8 }}px {{ section.settings.header_padding_horizontal | times: 0.8 }}px;
+    }
+
+    .accordion-section-{{ section.id }} .accordion-icon {
+      width: {{ section.settings.icon_size | times: 0.85 }}px;
+      height: {{ section.settings.icon_size | times: 0.85 }}px;
+    }
+  }
+</style>
+
+<section class="accordion-section-{{ section.id }}">
+  <div class="accordion-container">
+    {% if section.settings.show_header %}
+      <div class="section-header">
+        {% if section.settings.section_title != blank %}
+          <h2 class="section-title">{{ section.settings.section_title }}</h2>
+        {% endif %}
+        {% if section.settings.section_subtitle != blank %}
+          <p class="section-subtitle">{{ section.settings.section_subtitle }}</p>
+        {% endif %}
+      </div>
+    {% endif %}
+
+    <div class="accordion-list">
+      {% for block in section.blocks %}
+        <div class="accordion-item {% if block.settings.default_open %}active{% endif %}" data-accordion-item {{ block.shopify_attributes }}>
+          <div class="accordion-header" data-accordion-trigger>
+            {% if block.settings.icon %}
+              <div class="accordion-icon">
+                {{ block.settings.icon | image_url: width: 100 | image_tag: alt: block.settings.title }}
+              </div>
+            {% elsif block.settings.icon_svg != blank %}
+              <div class="accordion-icon">
+                {{ block.settings.icon_svg }}
+              </div>
+            {% endif %}
+
+            <h3 class="accordion-title">
+              {{ block.settings.title }}
+              {% if block.settings.show_badge and block.settings.badge_text != blank %}
+                <span class="accordion-badge">{{ block.settings.badge_text }}</span>
+              {% endif %}
+            </h3>
+
+            <div class="accordion-arrow">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </div>
+          </div>
+
+          <div class="accordion-content">
+            {% if block.settings.content != blank %}
+              <div class="accordion-text">{{ block.settings.content }}</div>
+            {% endif %}
+          </div>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<script>
+  (function() {
+    const accordionItems = document.querySelectorAll('.accordion-section-{{ section.id }} .accordion-item');
+    
+    accordionItems.forEach(item => {
+      const trigger = item.querySelector('[data-accordion-trigger]');
+      
+      trigger.addEventListener('click', function() {
+        const isActive = item.classList.contains('active');
+        
+        {% if section.settings.close_others %}
+          // Fermer tous les autres accordéons
+          accordionItems.forEach(otherItem => {
+            if (otherItem !== item) {
+              otherItem.classList.remove('active');
+            }
+          });
+        {% endif %}
+        
+        // Toggle l'accordéon actuel
+        item.classList.toggle('active');
+      });
+    });
+  })();
+</script>
+
+{% schema %}
+{
+  "name": "Accordéons avec Icônes",
+  "settings": [
+    {
+      "type": "header",
+      "content": "⚙️ COMPORTEMENT"
+    },
+    {
+      "type": "checkbox",
+      "id": "close_others",
+      "label": "Fermer les autres accordéons à l'ouverture",
+      "default": true,
+      "info": "Si activé, un seul accordéon peut être ouvert à la fois"
+    },
+    {
+      "type": "range",
+      "id": "animation_speed",
+      "min": 0.1,
+      "max": 1,
+      "step": 0.1,
+      "unit": "s",
+      "label": "Vitesse d'animation",
+      "default": 0.3
+    }
+  ],
+  "blocks": [
+    {
+      "type": "accordion_item",
+      "name": "Item d'accordéon",
+      "settings": [
+        {
+          "type": "header",
+          "content": "Contenu de l'accordéon"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Titre",
+          "default": "Emportez 60 % de vêtements en plus"
+        },
+        {
+          "type": "textarea",
+          "id": "content",
+          "label": "Contenu",
+          "default": "Grâce à notre système de compression innovant, vous pouvez emporter beaucoup plus de vêtements dans le même espace. Parfait pour les longs voyages."
+        },
+        {
+          "type": "header",
+          "content": "Icône"
+        },
+        {
+          "type": "image_picker",
+          "id": "icon",
+          "label": "Image de l'icône",
+          "info": "Recommandé : 100x100px, fond transparent"
+        },
+        {
+          "type": "html",
+          "id": "icon_svg",
+          "label": "Code SVG de l'icône (optionnel)",
+          "info": "Si vous préférez utiliser un SVG personnalisé au lieu d'une image"
+        },
+        {
+          "type": "header",
+          "content": "Badge optionnel"
+        },
+        {
+          "type": "checkbox",
+          "id": "show_badge",
+          "label": "Afficher un badge",
+          "default": false
+        },
+        {
+          "type": "text",
+          "id": "badge_text",
+          "label": "Texte du badge",
+          "default": "NOUVEAU"
+        },
+        {
+          "type": "header",
+          "content": "État par défaut"
+        },
+        {
+          "type": "checkbox",
+          "id": "default_open",
+          "label": "Ouvert par défaut",
+          "default": false
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Accordéons avec Icônes",
+      "blocks": [
+        {
+          "type": "accordion_item",
+          "settings": {
+            "title": "Emportez 60 % de vêtements en plus",
+            "content": "Grâce à notre système de compression innovant, vous pouvez emporter beaucoup plus de vêtements dans le même espace. Parfait pour les longs voyages.",
+            "icon_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 24 24' fill='none' stroke='#6b7280' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M9 11l3 3L22 4'/><path d='M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11'/></svg>"
+          }
+        },
+        {
+          "type": "accordion_item",
+          "settings": {
+            "title": "Économise 50 à 100 € par vol",
+            "content": "Évitez les frais de bagages en soute coûteux. Notre sac cabine optimisé respecte les dimensions autorisées tout en maximisant votre capacité de rangement.",
+            "icon_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 24 24' fill='none' stroke='#6b7280' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><line x1='12' y1='1' x2='12' y2='23'/><path d='M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6'/></svg>"
+          }
+        },
+        {
+          "type": "accordion_item",
+          "settings": {
+            "title": "Gagnez 30 minutes à chaque vol",
+            "content": "Plus besoin d'attendre vos bagages au carrousel. Embarquez et débarquez rapidement avec votre bagage cabine. Gagnez un temps précieux lors de vos voyages.",
+            "icon_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 24 24' fill='none' stroke='#6b7280' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><circle cx='12' cy='12' r='10'/><polyline points='12 6 12 12 16 14'/></svg>"
+          }
+        },
+        {
+          "type": "accordion_item",
+          "settings": {
+            "title": "Section pour ordinateur portable jusqu'à 17 pouces",
+            "content": "Compartiment rembourré spécialement conçu pour protéger votre ordinateur portable jusqu'à 17 pouces. Accès facile lors des contrôles de sécurité à l'aéroport.",
+            "icon_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 24 24' fill='none' stroke='#6b7280' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><rect x='2' y='3' width='20' height='14' rx='2' ry='2'/><line x1='8' y1='21' x2='16' y2='21'/><line x1='12' y1='17' x2='12' y2='21'/></svg>"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}type": "header",
+      "content": "⚙️ EN-TÊTE DE SECTION"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_header",
+      "label": "Afficher l'en-tête",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "section_title",
+      "label": "Titre de la section",
+      "default": "Nos Avantages"
+    },
+    {
+      "type": "text",
+      "id": "section_subtitle",
+      "label": "Sous-titre"
+    },
+    {
+      "type": "select",
+      "id": "header_alignment",
+      "label": "Alignement de l'en-tête",
+      "options": [
+        { "value": "left", "label": "Gauche" },
+        { "value": "center", "label": "Centre" },
+        { "value": "right", "label": "Droite" }
+      ],
+      "default": "left"
+    },
+    {
+      "type": "range",
+      "id": "header_spacing",
+      "min": 10,
+      "max": 80,
+      "step": 5,
+      "unit": "px",
+      "label": "Espacement sous l'en-tête",
+      "default": 40
+    },
+    {
+      "type": "header",
+      "content": "📝 STYLE DU TITRE PRINCIPAL"
+    },
+    {
+      "type": "range",
+      "id": "title_size",
+      "min": 20,
+      "max": 60,
+      "step": 2,
+      "unit": "px",
+      "label": "Taille du titre",
+      "default": 32
+    },
+    {
+      "type": "select",
+      "id": "title_weight",
+      "label": "Épaisseur du titre",
+      "options": [
+        { "value": "300", "label": "Light" },
+        { "value": "400", "label": "Normal" },
+        { "value": "500", "label": "Medium" },
+        { "value": "600", "label": "Semi-Bold" },
+        { "value": "700", "label": "Bold" },
+        { "value": "800", "label": "Extra-Bold" }
+      ],
+      "default": "700"
+    },
+    {
+      "type": "range",
+      "id": "title_letter_spacing",
+      "min": -2,
+      "max": 5,
+      "step": 0.5,
+      "unit": "px",
+      "label": "Espacement des lettres",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "title_line_height",
+      "min": 1,
+      "max": 2,
+      "step": 0.1,
+      "label": "Hauteur de ligne",
+      "default": 1.2
+    },
+    {
+      "type": "range",
+      "id": "title_bottom_margin",
+      "min": 0,
+      "max": 40,
+      "step": 5,
+      "unit": "px",
+      "label": "Marge en dessous du titre",
+      "default": 15
+    },
+    {
+      "type": "color",
+      "id": "title_color",
+      "label": "Couleur du titre",
+      "default": "#000000"
+    },
+    {
+      "type": "header",
+      "content": "📄 STYLE DU SOUS-TITRE"
+    },
+    {
+      "type": "range",
+      "id": "subtitle_size",
+      "min": 12,
+      "max": 28,
+      "step": 1,
+      "unit": "px",
+      "label": "Taille du sous-titre",
+      "default": 16
+    },
+    {
+      "type": "select",
+      "id": "subtitle_weight",
+      "label": "Épaisseur du sous-titre",
+      "options": [
+        { "value": "300", "label": "Light" },
+        { "value": "400", "label": "Normal" },
+        { "value": "500", "label": "Medium" },
+        { "value": "600", "label": "Semi-Bold" }
+      ],
+      "default": "400"
+    },
+    {
+      "type": "range",
+      "id": "subtitle_line_height",
+      "min": 1,
+      "max": 2,
+      "step": 0.1,
+      "label": "Hauteur de ligne",
+      "default": 1.5
+    },
+    {
+      "type": "color",
+      "id": "subtitle_color",
+      "label": "Couleur du sous-titre",
+      "default": "#666666"
+    },
+    {
+      "type": "header",
+      "content": "📐 DIMENSIONS GÉNÉRALES"
+    },
+    {
+      "type": "range",
+      "id": "max_width",
+      "min": 600,
+      "max": 1400,
+      "step": 50,
+      "unit": "px",
+      "label": "Largeur maximale",
+      "default": 800
+    },
+    {
+      "type": "range",
+      "id": "section_padding_top",
+      "min": 0,
+      "max": 150,
+      "step": 10,
+      "unit": "px",
+      "label": "Espacement haut",
+      "default": 60
+    },
+    {
+      "type": "range",
+      "id": "section_padding_bottom",
+      "min": 0,
+      "max": 150,
+      "step": 10,
+      "unit": "px",
+      "label": "Espacement bas",
+      "default": 60
+    },
+    {
+      "type": "range",
+      "id": "section_padding_horizontal",
+      "min": 10,
+      "max": 60,
+      "step": 5,
+      "unit": "px",
+      "label": "Espacement horizontal",
+      "default": 20
+    },
+    {
+      "type": "color",
+      "id": "bg_color",
+      "label": "Couleur de fond de la section",
+      "default": "#ffffff"
+    },
+    {
+      "type": "header",
+      "content": "🎴 STYLE DES CARTES D'ACCORDÉON"
+    },
+    {
+      "type": "range",
+      "id": "item_spacing",
+      "min": 5,
+      "max": 40,
+      "step": 5,
+      "unit": "px",
+      "label": "Espacement entre les items",
+      "default": 15
+    },
+    {
+      "type": "range",
+      "id": "item_border_width",
+      "min": 0,
+      "max": 5,
+      "step": 1,
+      "unit": "px",
+      "label": "Épaisseur de bordure",
+      "default": 1
+    },
+    {
+      "type": "color",
+      "id": "item_border_color",
+      "label": "Couleur de bordure",
+      "default": "#e5e5e5"
+    },
+    {
+      "type": "color",
+      "id": "item_border_hover_color",
+      "label": "Couleur de bordure au survol",
+      "default": "#cccccc"
+    },
+    {
+      "type": "color",
+      "id": "item_border_active_color",
+      "label": "Couleur de bordure quand ouvert",
+      "default": "#3b82f6"
+    },
+    {
+      "type": "range",
+      "id": "item_border_radius",
+      "min": 0,
+      "max": 30,
+      "step": 2,
+      "unit": "px",
+      "label": "Arrondi des coins",
+      "default": 12
+    },
+    {
+      "type": "color",
+      "id": "item_bg_color",
+      "label": "Couleur de fond",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "item_bg_active_color",
+      "label": "Couleur de fond quand ouvert",
+      "default": "#f8fafc"
+    },
+    {
+      "type": "text",
+      "id": "item_shadow",
+      "label": "Ombre de la carte",
+      "default": "0 1px 3px rgba(0,0,0,0.1)"
+    },
+    {
+      "type": "text",
+      "id": "item_shadow_hover",
+      "label": "Ombre au survol",
+      "default": "0 4px 12px rgba(0,0,0,0.15)"
+    },
+    {
+      "type": "range",
+      "id": "item_hover_lift",
+      "min": -5,
+      "max": 0,
+      "step": 1,
+      "unit": "px",
+      "label": "Élévation au survol",
+      "default": -2
+    },
+    {
+      "type": "header",
+      "content": "🎯 EN-TÊTE D'ACCORDÉON (zone cliquable)"
+    },
+    {
+      "type": "range",
+      "id": "header_padding_vertical",
+      "min": 10,
+      "max": 40,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding vertical",
+      "default": 20
+    },
+    {
+      "type": "range",
+      "id": "header_padding_horizontal",
+      "min": 10,
+      "max": 50,
+      "step": 5,
+      "unit": "px",
+      "label": "Padding horizontal",
+      "default": 25
+    },
+    {
+      "type": "range",
+      "id": "header_icon_gap",
+      "min": 10,
+      "max": 40,
+      "step": 5,
+      "unit": "px",
+      "label": "Espacement entre les éléments",
+      "default": 20
+    },
+    {
+      "type": "color",
+      "id": "header_hover_bg",
+      "label": "Fond au survol",
+      "default": "#f9fafb"
+    },
+    {
+      "type": "color",
+      "id": "header_active_bg",
+      "label": "Fond quand ouvert",
+      "default": "#f1f5f9"
+    },
+    {
+      "type": "header",
+      "content": "🖼️ ICÔNES"
+    },
+    {
+      "type": "range",
+      "id": "icon_size",
+      "min": 30,
+      "max": 80,
+      "step": 5,
+      "unit": "px",
+      "label": "Taille de l'icône",
+      "default": 60
+    },
+    {
+      "type": "range",
+      "id": "icon_padding",
+      "min": 0,
+      "max": 20,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding de l'icône",
+      "default": 10
+    },
+    {
+      "type": "range",
+      "id": "icon_border_radius",
+      "min": 0,
+      "max": 30,
+      "step": 2,
+      "unit": "px",
+      "label": "Arrondi de l'icône",
+      "default": 8
+    },
+    {
+      "type": "color",
+      "id": "icon_bg_color",
+      "label": "Couleur de fond de l'icône",
+      "default": "#f3f4f6"
+    },
+    {
+      "type": "header",
+      "content": "✏️ TITRE D'ACCORDÉON"
+    },
+    {
+      "type": "range",
+      "id": "accordion_title_size",
+      "min": 14,
+      "max": 28,
+      "step": 1,
+      "unit": "px",
+      "label": "Taille du titre",
+      "default": 18
+    },
+    {
+      "type": "select",
+      "id": "accordion_title_weight",
+      "label": "Épaisseur du titre",
+      "options": [
+        { "value": "400", "label": "Normal" },
+        { "value": "500", "label": "Medium" },
+        { "value": "600", "label": "Semi-Bold" },
+        { "value": "700", "label": "Bold" }
+      ],
+      "default": "600"
+    },
+    {
+      "type": "range",
+      "id": "accordion_title_letter_spacing",
+      "min": -1,
+      "max": 3,
+      "step": 0.5,
+      "unit": "px",
+      "label": "Espacement des lettres",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "accordion_title_line_height",
+      "min": 1,
+      "max": 2,
+      "step": 0.1,
+      "label": "Hauteur de ligne",
+      "default": 1.4
+    },
+    {
+      "type": "color",
+      "id": "accordion_title_color",
+      "label": "Couleur du titre",
+      "default": "#000000"
+    },
+    {
+      "type": "color",
+      "id": "accordion_title_active_color",
+      "label": "Couleur du titre quand ouvert",
+      "default": "#3b82f6"
+    },
+    {
+      "type": "header",
+      "content": "➡️ FLÈCHE"
+    },
+    {
+      "type": "range",
+      "id": "arrow_size",
+      "min": 16,
+      "max": 40,
+      "step": 2,
+      "unit": "px",
+      "label": "Taille de la flèche",
+      "default": 24
+    },
+
+    {
+      "type": "color",
+      "id": "arrow_color",
+      "label": "Couleur de la flèche",
+      "default": "#6b7280"
+    },
+    {
+      "type": "color",
+      "id": "arrow_active_color",
+      "label": "Couleur de la flèche quand ouvert",
+      "default": "#3b82f6"
+    },
+    {
+      "type": "header",
+      "content": "📝 CONTENU DE L'ACCORDÉON"
+    },
+    {
+      "type": "range",
+      "id": "content_padding_vertical",
+      "min": 10,
+      "max": 50,
+      "step": 5,
+      "unit": "px",
+      "label": "Padding vertical du contenu",
+      "default": 20
+    },
+    {
+      "type": "range",
+      "id": "content_padding_horizontal",
+      "min": 10,
+      "max": 60,
+      "step": 5,
+      "unit": "px",
+      "label": "Padding horizontal du contenu",
+      "default": 25
+    },
+    {
+      "type": "range",
+      "id": "content_max_height",
+      "min": 200,
+      "max": 1000,
+      "step": 50,
+      "unit": "px",
+      "label": "Hauteur maximale du contenu",
+      "default": 500
+    },
+    {
+      "type": "range",
+      "id": "content_text_size",
+      "min": 12,
+      "max": 20,
+      "step": 1,
+      "unit": "px",
+      "label": "Taille du texte",
+      "default": 15
+    },
+    {
+      "type": "select",
+      "id": "content_text_weight",
+      "label": "Épaisseur du texte",
+      "options": [
+        { "value": "300", "label": "Light" },
+        { "value": "400", "label": "Normal" },
+        { "value": "500", "label": "Medium" }
+      ],
+      "default": "400"
+    },
+    {
+      "type": "range",
+      "id": "content_line_height",
+      "min": 1.2,
+      "max": 2,
+      "step": 0.1,
+      "label": "Hauteur de ligne",
+      "default": 1.6
+    },
+    {
+      "type": "color",
+      "id": "content_text_color",
+      "label": "Couleur du texte",
+      "default": "#4b5563"
+    },
+    {
+      "type": "header",
+      "content": "🏷️ BADGES"
+    },
+    {
+      "type": "range",
+      "id": "badge_font_size",
+      "min": 10,
+      "max": 16,
+      "step": 1,
+      "unit": "px",
+      "label": "Taille du texte",
+      "default": 12
+    },
+    {
+      "type": "select",
+      "id": "badge_font_weight",
+      "label": "Épaisseur du texte",
+      "options": [
+        { "value": "500", "label": "Medium" },
+        { "value": "600", "label": "Semi-Bold" },
+        { "value": "700", "label": "Bold" }
+      ],
+      "default": "600"
+    },
+    {
+      "type": "range",
+      "id": "badge_padding_vertical",
+      "min": 2,
+      "max": 10,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding vertical",
+      "default": 4
+    },
+    {
+      "type": "range",
+      "id": "badge_padding_horizontal",
+      "min": 6,
+      "max": 20,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding horizontal",
+      "default": 10
+    },
+    {
+      "type": "range",
+      "id": "badge_border_radius",
+      "min": 0,
+      "max": 20,
+      "step": 2,
+      "unit": "px",
+      "label": "Arrondi",
+      "default": 4
+    },
+    {
+      "type": "range",
+      "id": "badge_margin_left",
+      "min": 0,
+      "max": 20,
+      "step": 2,
+      "unit": "px",
+      "label": "Marge à gauche",
+      "default": 10
+    },
+    {
+      "type": "color",
+      "id": "badge_bg_color",
+      "label": "Couleur de fond",
+      "default": "#fef3c7"
+    },
+    {
+      "type": "color",
+      "id": "badge_text_color",
+      "label": "Couleur du texte",
+      "default": "#92400e"
+    },
+    {
+      "

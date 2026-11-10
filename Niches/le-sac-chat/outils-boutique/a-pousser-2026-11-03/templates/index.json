@@ -1,0 +1,882 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "global_css_tpstyle": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "<style id=\"tp-style-override\">\n\n/* ====== EYEBROW LABELS ====== */\n[id*=\"texte_image_hfVdEd\"] .tiv2-text-inner h2::before,\n[id*=\"texte_image_hfVdEd\"] .tiv2-mobile-title h2::before {\n  content: \"SAC \\00C0 DOS \\2022 GRAND CHAT\";\n  display: block;\n  font-size: 11px;\n  letter-spacing: 3px;\n  text-transform: uppercase;\n  color: #c4888a;\n  font-weight: 600;\n  margin-bottom: 12px;\n}\n\n[id*=\"texte_image_7yqLta\"] .tiv2-text-inner h2::before,\n[id*=\"texte_image_7yqLta\"] .tiv2-mobile-title h2::before {\n  content: \"NOTRE HISTOIRE\";\n  display: block;\n  font-size: 11px;\n  letter-spacing: 3px;\n  text-transform: uppercase;\n  color: #888;\n  font-weight: 600;\n  margin-bottom: 12px;\n}\n\n/* ====== TITRES non-uppercase ====== */\n[id*=\"texte_image_hfVdEd\"] .tiv2-text-inner h2,\n[id*=\"texte_image_hfVdEd\"] .tiv2-mobile-title h2,\n[id*=\"texte_image_7yqLta\"] .tiv2-text-inner h2,\n[id*=\"texte_image_7yqLta\"] .tiv2-mobile-title h2 {\n  text-transform: none !important;\n  letter-spacing: -0.5px;\n  line-height: 1.15;\n  margin-bottom: 20px !important;\n}\n\n/* ====== COINS ARRONDIS â€” wrapper en carte ====== */\n[id*=\"texte_image_hfVdEd\"],\n[id*=\"texte_image_7yqLta\"] {\n  overflow: visible !important;\n}\n\n[id*=\"texte_image_hfVdEd\"] .tiv2-wrapper,\n[id*=\"texte_image_7yqLta\"] .tiv2-wrapper {\n  border-radius: 24px !important;\n  overflow: hidden !important;\n  max-width: 1260px !important;\n  box-shadow: 0 4px 24px rgba(0,0,0,0.07) !important;\n}\n\n/* ====== BOUTONS PILULE COMPACTS ====== */\n.tiv2-btn {\n  border-radius: 50px !important;\n  letter-spacing: 0.5px !important;\n  padding: 13px 28px !important;\n  font-size: 13px !important;\n}\n\n[id*=\"hero_image_texte_XxEzCX\"] .cta-button {\n  border-radius: 50px !important;\n  padding: 13px 28px !important;\n  font-size: 13px !important;\n  letter-spacing: 0.5px !important;\n  text-transform: none !important;\n}\n\n/* ====== CARROUSEL COLLECTIONS : GRILLE T&P ====== */\n[class*=\"carrousel_sacs\"] .carousel-container {\n  overflow: visible !important;\n  max-width: 1260px !important;\n}\n[class*=\"carrousel_sacs\"] .carousel-wrapper {\n  display: grid !important;\n  grid-template-columns: repeat(4, 1fr) !important;\n  overflow-x: visible !important;\n  gap: 20px !important;\n  padding: 10px 0 !important;\n  scroll-snap-type: none !important;\n}\n[class*=\"carrousel_sacs\"] .bag-card {\n  min-width: unset !important;\n  flex: unset !important;\n  width: 100% !important;\n  height: auto !important;\n  overflow: visible !important;\n  box-shadow: none !important;\n  background: transparent !important;\n}\n[class*=\"carrousel_sacs\"] .bag-card .card-image-wrapper {\n  width: 100% !important;\n  position: relative !important;\n  padding-bottom: 100% !important;\n  height: 0 !important;\n  overflow: hidden !important;\n  border-radius: 14px !important;\n}\n[class*=\"carrousel_sacs\"] .bag-card img {\n  position: absolute !important;\n  top: 0 !important; left: 0 !important;\n  width: 100% !important; height: 100% !important;\n  object-fit: cover !important;\n  border-radius: 14px !important;\n  transition: transform 0.4s ease !important;\n}\n[class*=\"carrousel_sacs\"] .bag-card:hover {\n  transform: none !important;\n  box-shadow: none !important;\n}\n[class*=\"carrousel_sacs\"] .bag-card:hover img {\n  transform: scale(1.04) !important;\n}\n[class*=\"carrousel_sacs\"] .bag-overlay {\n  position: static !important;\n  background: none !important;\n  padding: 14px 4px 0 !important;\n  display: flex !important;\n  align-items: center !important;\n  justify-content: space-between !important;\n}\n[class*=\"carrousel_sacs\"] .bag-card {\n  text-decoration: none !important;\n}\n[class*=\"carrousel_sacs\"] .bag-title {\n  color: #111 !important;\n  font-size: 15px !important;\n  font-weight: 600 !important;\n  max-width: 82% !important;\n  text-decoration: none !important;\n}\n[class*=\"carrousel_sacs\"] .bag-arrow {\n  background: none !important;\n  border: none !important;\n  color: #333 !important;\n  font-size: 20px !important;\n  width: auto !important;\n  height: auto !important;\n  border-radius: 0 !important;\n  padding: 0 !important;\n  transition: transform 0.2s ease !important;\n}\n[class*=\"carrousel_sacs\"] .bag-card:hover .bag-arrow {\n  transform: translateX(5px) !important;\n  background: none !important;\n  border-color: transparent !important;\n}\n[class*=\"carrousel_sacs\"] .pagination-container {\n  display: none !important;\n}\n@media (max-width: 768px) {\n  [class*=\"carrousel_sacs\"] .carousel-wrapper {\n    grid-template-columns: repeat(2, 1fr) !important;\n    gap: 14px !important;\n  }\n}\n\n\n/* ====== SECTION CONFORT (hero_image_texte_XxEzCX) ====== */\n\n/* Eyebrow label au-dessus du titre */\n[id*=\"hero_image_texte_XxEzCX\"] .text-content h2::before {\n  content: \"CONFORT \\2022 VENTILATION\";\n  display: block;\n  font-size: 11px;\n  letter-spacing: 3px;\n  text-transform: uppercase;\n  color: #c4888a;\n  font-weight: 600;\n  margin-bottom: 12px;\n}\n\n/* Titre : casse normale, aligné à gauche */\n[id*=\"hero_image_texte_XxEzCX\"] .text-content h2 {\n  text-transform: none !important;\n  letter-spacing: 0 !important;\n  line-height: 1.15 !important;\n  text-align: left !important;\n}\n\n/* Alignement texte */\n[id*=\"hero_image_texte_XxEzCX\"] .text-content {\n  text-align: left !important;\n}\n\n/* Supprimer les puces auto sur <p> */\n[id*=\"hero_image_texte_XxEzCX\"] .text-description p {\n  padding-left: 0 !important;\n}\n[id*=\"hero_image_texte_XxEzCX\"] .text-description p::before {\n  display: none !important;\n}\n\n/* Masquer les pattes décoratives */\n[id*=\"hero_image_texte_XxEzCX\"] .cat-paw {\n  display: none !important;\n}\n\n/* MOBILE : afficher l'image au-dessus du texte */\n@media screen and (max-width: 768px) {\n  [id*=\"hero_image_texte_XxEzCX\"] .image-text-row {\n    flex-direction: column !important;\n  }\n  [id*=\"hero_image_texte_XxEzCX\"] .image-column {\n    display: block !important;\n    height: 280px !important;\n    flex: none !important;\n    width: 100% !important;\n  }\n  [id*=\"hero_image_texte_XxEzCX\"] .text-column {\n    padding-top: 36px !important;\n    padding-bottom: 36px !important;\n  }\n  [id*=\"hero_image_texte_XxEzCX\"] .text-content {\n    text-align: left !important;\n  }\n}\n\n\n/* ====== COMPACT MOBILE texte_image_hfVdEd ====== */\n@media(max-width:768px){\n  [id*=\"texte_image_hfVdEd\"] .tiv2-mobile-title{padding-top:14px!important;padding-bottom:8px!important;}\n  [id*=\"texte_image_hfVdEd\"] .tiv2-text-inner{padding-top:14px!important;padding-left:16px!important;padding-right:16px!important;}\n}\n</style>",
+        "color_scheme": "background-1",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "herodepro_ggnqFd": {
+      "type": "herodepro",
+      "name": "Hero PRO Premium",
+      "settings": {
+        "image_desktop": "shopify://shop_images/1769649493107.webp",
+        "image_mobile": "shopify://shop_images/Banniere_Mobile_Chat.webp",
+        "image_position_desktop": "center center",
+        "image_position_mobile": "center bottom",
+        "image_opacity_desktop": 80,
+        "image_opacity_mobile": 55,
+        "fallback_color": "#1a1a2e",
+        "section_height_desktop": 550,
+        "section_height_mobile": 550,
+        "header_height_desktop": 80,
+        "header_height_mobile": 60,
+        "overlay_style": "solid",
+        "overlay_style_mobile": "gradient-bottom",
+        "overlay_color": "#000000",
+        "overlay_opacity": 45,
+        "show_trust_badge": true,
+        "trust_badge_text": "Livraison gratuite",
+        "trust_badge_icon": "truck",
+        "badge_bg_color": "#ffffff26",
+        "badge_text_color": "#ffffff",
+        "badge_font_size_mobile": 12,
+        "badge_margin_mobile": 16,
+        "title": "Sac de transport pour chat",
+        "title_line1": "Sac de transport pour chat",
+        "title_highlight": "confortable, ventilé et sécurisé",
+        "title_line2": "",
+        "highlight_style": "underline",
+        "highlight_text_on_bg": "#000000",
+        "title_size_desktop": 44,
+        "title_size_mobile": 24,
+        "title_weight": "800",
+        "title_line_height": "1.3",
+        "title_line_height_mobile": "1.2",
+        "title_letter_spacing": -1,
+        "title_letter_spacing_mobile": 0,
+        "title_spacing": 20,
+        "title_spacing_mobile": 15,
+        "title_color": "#ffffff",
+        "title_highlight_color": "#ffffff",
+        "subtitle": "Du chaton au gros chat",
+        "subtitle_size_desktop": 20,
+        "subtitle_size_mobile": 16,
+        "subtitle_weight": "500",
+        "subtitle_spacing": 30,
+        "subtitle_spacing_mobile": 20,
+        "subtitle_color": "#e5e5e5",
+        "button_text": "Découvrir nos sacs pour chat",
+        "button_link": "shopify://collections/sac-a-dos-pour-chat",
+        "button_show_arrow": true,
+        "button_font_size": 16,
+        "button_font_size_mobile": 14,
+        "button_weight": "600",
+        "button_padding_v": 16,
+        "button_padding_h": 40,
+        "button_padding_v_mobile": 12,
+        "button_padding_h_mobile": 30,
+        "button_radius": 8,
+        "button_border_width": 0,
+        "button_full_width_mobile": true,
+        "buttons_direction_mobile": "row",
+        "button_bg_color": "#f7888a",
+        "button_bg_hover": "#faedeb",
+        "button_text_color": "#ffffff",
+        "button_text_hover": "#d1d1d1",
+        "button_border_color": "#fbbf24",
+        "button_shadow": "0 4px 15px rgba(251, 191, 36, 0.4)",
+        "button_shadow_hover": "0 8px 25px rgba(251, 191, 36, 0.5)",
+        "button2_text": "",
+        "button2_show_arrow": false,
+        "button2_bg_color": "rgba(0,0,0,0)",
+        "button2_bg_hover": "#ffffff1a",
+        "button2_text_color": "#ffffff",
+        "button2_text_hover": "#ffffff",
+        "button2_border_width": 2,
+        "button2_border_color": "#ffffff",
+        "show_rating": true,
+        "rating_style": "badge",
+        "rating_stars": 5,
+        "rating_score": "4.8",
+        "rating_count": "",
+        "rating_text": "4.8/5 -",
+        "rating_label_reviews": "",
+        "rating_label_clients": "clients satisfaits",
+        "rating_label_verified": "avis vérifiés",
+        "rating_social_text": "Rejoint par",
+        "rating_premium_text": "Basé sur",
+        "rating_margin_top": 15,
+        "rating_margin_top_mobile": 10,
+        "star_size": 18,
+        "star_color": "#fbbf24",
+        "rating_font_size": 15,
+        "rating_text_color": "#ffffff",
+        "rating_badge_bg": "#ffffff1a",
+        "rating_card_bg": "#ffffff",
+        "rating_card_text_color": "#333333",
+        "rating_card_radius": 12,
+        "avatar_initial_1": "M",
+        "avatar_initial_2": "S",
+        "avatar_initial_3": "J",
+        "avatar_initial_4": "C",
+        "content_position_horizontal": "flex-start",
+        "vertical_alignment": "center",
+        "text_alignment": "left",
+        "content_max_width": 650,
+        "content_padding_vertical": 60,
+        "content_padding_horizontal": 50,
+        "vertical_alignment_mobile": "flex-end",
+        "text_alignment_mobile": "left",
+        "content_padding_x_mobile": 20,
+        "content_padding_top_mobile": 30,
+        "content_padding_bottom_mobile": 50,
+        "animation_type": "slide-up",
+        "animation_speed": 0.8,
+        "animation_delay": 0.2,
+        "enable_parallax": true,
+        "text_shadow": "0 2px 10px rgba(0,0,0,0.3)"
+      }
+    },
+    "carrousel_sacs_fVB9eR": {
+      "type": "carrousel-sacs",
+      "blocks": {
+        "collection_JFbmnw": {
+          "type": "collection",
+          "settings": {
+            "collection": "sac-de-transport-pour-chaton",
+            "custom_title": "",
+            "image_focal_point": "center center"
+          }
+        },
+        "collection_qepRPN": {
+          "type": "collection",
+          "settings": {
+            "collection": "sac-transport-chat-extensible",
+            "custom_title": "",
+            "image_focal_point": "center center"
+          }
+        },
+        "collection_qDRqDB": {
+          "type": "collection",
+          "settings": {
+            "collection": "sac-de-transport-pour-2-chats",
+            "custom_title": "",
+            "image_focal_point": "center center"
+          }
+        },
+        "collection_6N87Hy": {
+          "type": "collection",
+          "settings": {
+            "collection": "caisse-de-transport-pour-chat",
+            "custom_title": "",
+            "image_focal_point": "center center"
+          }
+        }
+      },
+      "block_order": [
+        "collection_JFbmnw",
+        "collection_qepRPN",
+        "collection_qDRqDB",
+        "collection_6N87Hy"
+      ],
+      "name": "Carrousel Collections",
+      "settings": {
+        "show_header": true,
+        "section_title": "Sac de transport pour chat",
+        "section_subtitle": "Extensible, XXL, avion, sac à dos – trouvez le sac idéal pour votre félin",
+        "header_alignment": "center",
+        "header_spacing": 20,
+        "title_size": 36,
+        "title_weight": "700",
+        "title_letter_spacing": 0,
+        "title_color": "#000000",
+        "subtitle_size": 16,
+        "subtitle_color": "#666666",
+        "max_width": 1400,
+        "section_padding_top": 20,
+        "section_padding_bottom": 20,
+        "bg_color": "#ffffff",
+        "card_width": 320,
+        "card_width_mobile": 280,
+        "card_gap": 20,
+        "border_radius": 20,
+        "card_shadow": "0 4px 15px rgba(0,0,0,0.1)",
+        "card_shadow_hover": "0 8px 30px rgba(0,0,0,0.2)",
+        "overlay_gradient": "linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 100%)",
+        "overlay_padding": 30,
+        "card_title_size": 20,
+        "card_title_weight": "600",
+        "card_title_color": "#ffffff",
+        "arrow_size": 40,
+        "arrow_border_width": 2,
+        "arrow_color": "#ffffff",
+        "arrow_hover_bg": "#f7888a",
+        "arrow_hover_color": "#ffffff",
+        "hover_lift": -5,
+        "hover_scale": 1,
+        "image_zoom": 1.1,
+        "hover_animation_speed": 0.3,
+        "pagination_style": "dots",
+        "dots_spacing": 10,
+        "dot_size": 12,
+        "dots_gap": 10,
+        "dot_color": "#d1d1d1",
+        "dot_active_color": "#f7888a",
+        "dot_active_width": 30,
+        "dot_active_radius": 5,
+        "nav_arrow_bg": "#f7888a",
+        "nav_arrow_color": "#fbbf24",
+        "nav_arrow_hover_bg": "#e06a6c",
+        "nav_arrow_hover_color": "#ffffff",
+        "enable_autoplay": true,
+        "autoplay_speed": 5
+      }
+    },
+    "quiz_sac_001": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "<style>.lsc-quiz{background:#f9f4f3;padding:60px 20px}.lsc-quiz-inner{max-width:680px;margin:0 auto;text-align:center}.lsc-quiz h2{font-size:30px;font-weight:700;color:#111;margin:0 0 8px}.lsc-quiz-sub{font-size:15px;color:#777;margin:0 0 36px}.lsc-quiz-progress{display:flex;gap:6px;justify-content:center;margin-bottom:28px}.lsc-qd{width:8px;height:8px;border-radius:4px;background:#ddd;transition:all .3s}.lsc-qd.on{background:#f7888a;width:24px}.lsc-quiz-step{display:none}.lsc-quiz-step.on{display:block}.lsc-quiz-q{font-size:18px;font-weight:600;color:#222;margin-bottom:20px}.lsc-quiz-opts{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:480px;margin:0 auto 24px}.lsc-qo{background:#fff;border:2px solid #e8e0de;border-radius:10px;padding:15px 12px;font-size:14px;font-weight:500;cursor:pointer;transition:all .2s;color:#333}.lsc-qo:hover{border-color:#f7888a;color:#f7888a;transform:translateY(-2px)}.lsc-quiz-result{display:none;background:#fff;border-radius:16px;padding:28px;box-shadow:0 4px 30px rgba(0,0,0,.07)}.lsc-quiz-result.on{display:block}.lsc-qr-tag{display:inline-block;background:#faedeb;color:#f7888a;font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:4px 14px;border-radius:20px;margin-bottom:14px}.lsc-quiz-result .lsc-qr-h{font-size:22px;font-weight:700;color:#111;margin:0 0 8px}.lsc-quiz-result p{font-size:14px;color:#666;margin:0 0 22px}.lsc-qr-cta{display:inline-block;background:#f7888a;color:#fff;padding:13px 32px;border-radius:8px;font-size:14px;font-weight:600;text-decoration:none;transition:background .2s}.lsc-qr-cta:hover{background:#e06a6c;color:#fff}.lsc-qr-restart{display:block;margin-top:14px;font-size:12px;color:#bbb;cursor:pointer;background:none;border:none;text-decoration:underline}@media(max-width:480px){.lsc-quiz-opts{grid-template-columns:1fr}.lsc-quiz h2{font-size:24px}}</style><div class=\"lsc-quiz\"><div class=\"lsc-quiz-inner\"><h2>Quel sac est fait pour votre chat ?</h2><p class=\"lsc-quiz-sub\">3 questions pour trouver le modele ideal</p><div class=\"lsc-quiz-progress\"><div class=\"lsc-qd on\" id=\"qd1\"></div><div class=\"lsc-qd\" id=\"qd2\"></div><div class=\"lsc-qd\" id=\"qd3\"></div></div><div class=\"lsc-quiz-step on\" id=\"qs1\"><div class=\"lsc-quiz-q\">Quel est le poids de votre chat ?</div><div class=\"lsc-quiz-opts\"><div class=\"lsc-qo\" onclick=\"qa(1,'chaton')\">Chaton moins de 3 kg</div><div class=\"lsc-qo\" onclick=\"qa(1,'petit')\">Petit 3 a 5 kg</div><div class=\"lsc-qo\" onclick=\"qa(1,'moyen')\">Moyen 5 a 7 kg</div><div class=\"lsc-qo\" onclick=\"qa(1,'grand')\">Grand 7 a 10 kg</div></div></div><div class=\"lsc-quiz-step\" id=\"qs2\"><div class=\"lsc-quiz-q\">Usage principal ?</div><div class=\"lsc-quiz-opts\"><div class=\"lsc-qo\" onclick=\"qa(2,'veto')\">Veterinaire</div><div class=\"lsc-qo\" onclick=\"qa(2,'avion')\">Avion</div><div class=\"lsc-qo\" onclick=\"qa(2,'rando')\">Randonnee</div><div class=\"lsc-qo\" onclick=\"qa(2,'quotidien')\">Quotidien</div></div></div><div class=\"lsc-quiz-step\" id=\"qs3\"><div class=\"lsc-quiz-q\">Combien de chats ?</div><div class=\"lsc-quiz-opts\"><div class=\"lsc-qo\" onclick=\"qa(3,'un')\">1 chat</div><div class=\"lsc-qo\" onclick=\"qa(3,'deux')\">2 chats</div></div></div><div class=\"lsc-quiz-result\" id=\"qr\"><div class=\"lsc-qr-tag\" id=\"qr-tag\"></div><p class=\"lsc-qr-h\" id=\"qr-title\"></p><p id=\"qr-desc\"></p><a class=\"lsc-qr-cta\" id=\"qr-cta\">Voir ce sac</a><button class=\"lsc-qr-restart\" onclick=\"qreset()\">Recommencer</button></div></div></div><script>var qd={};function qa(s,v){qd[\"s\"+s]=v;if(s<3){document.getElementById(\"qs\"+s).classList.remove(\"on\");document.getElementById(\"qs\"+(s+1)).classList.add(\"on\");document.getElementById(\"qd\"+s).classList.remove(\"on\");document.getElementById(\"qd\"+(s+1)).classList.add(\"on\");}else{qshow();}}function qshow(){document.getElementById(\"qs3\").classList.remove(\"on\");var r=qget();document.getElementById(\"qr-tag\").textContent=r.t;document.getElementById(\"qr-title\").textContent=r.h;document.getElementById(\"qr-desc\").textContent=r.d;document.getElementById(\"qr-cta\").href=r.u;document.getElementById(\"qr\").classList.add(\"on\");}function qget(){var p=qd.s1,u=qd.s2,n=qd.s3;if(n===\"deux\")return{t:\"Pour 2 chats\",h:\"Sac de transport pour 2 chats\",d:\"Deux compartiments, ventilation 360.\",u:\"/collections/sac-de-transport-pour-2-chats\"};if(u===\"avion\")return{t:\"Certifie IATA\",h:\"Sac cabine avion\",d:\"Normes IATA respectees, accepte en cabine.\",u:\"/collections/sac-de-transport-avion-pour-chat\"};if(p===\"grand\")return{t:\"Grand chat 7-10 kg\",h:\"Sac XXL pour grand chat\",d:\"Fond rigide double couche, certifie 10 kg.\",u:\"/collections/sac-de-transport-pour-chat-7-kg\"};if(p===\"chaton\")return{t:\"Special chaton\",h:\"Sac pour chaton\",d:\"Taille adaptee, ultra-douillet.\",u:\"/collections/sac-de-transport-pour-chaton\"};if(u===\"rando\")return{t:\"Randonnee\",h:\"Sac a dos extensible\",d:\"Bretelles ergonomiques, fenetre de ventilation.\",u:\"/collections/sac-a-dos-pour-chat\"};return{t:\"Le plus populaire\",h:\"Sac a dos extensible\",d:\"Notre bestseller, respirant, extensible.\",u:\"/collections/sac-transport-chat-extensible\"};}function qreset(){qd={};[\"qs1\",\"qs2\",\"qs3\",\"qr\"].forEach(function(i){document.getElementById(i).classList.remove(\"on\");});document.getElementById(\"qs1\").classList.add(\"on\");[\"qd1\",\"qd2\",\"qd3\"].forEach(function(i){document.getElementById(i).classList.remove(\"on\");});document.getElementById(\"qd1\").classList.add(\"on\");}</script>",
+        "color_scheme": "background-1",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "texte_image_hfVdEd": {
+      "type": "texte-image",
+      "name": "Texte & Image V2",
+      "settings": {
+        "layout_desktop": "image_first",
+        "section_width": 1400,
+        "min_height": 550,
+        "section_padding_top": 60,
+        "section_padding_bottom": 60,
+        "text_padding_top": 70,
+        "text_padding_sides": 70,
+        "border_radius": 0,
+        "add_shadow": false,
+        "image": "shopify://shop_images/Sac_a_Chat_Sans_Filtre_Rose_800x800_242e301d-1281-4b78-bd2d-6bb870de919d.webp",
+        "title": "Sac de transport pour grand chat : 7 kg, 10 kg et XXL",
+        "description": "<p style=\"color:#555;font-size:15px;line-height:1.8;margin:0 0 24px;\">Votre <strong>Maine Coon</strong>, <strong>Ragdoll</strong> ou Norvégien dépasse les <strong>7 kg</strong> ? Un sac standard cède rapidement. Nos modèles sont certifiés jusqu’à <strong>10 kg</strong>.</p><ul style=\"list-style:none;padding:0;margin:0 0 8px;\">\n<li style=\"display:flex;align-items:flex-start;gap:14px;margin-bottom:18px;\">\n<span style=\"width:24px;height:24px;background:#2c2c2c;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:3px;\"><svg width=\"12\" height=\"9\" viewbox=\"0 0 12 9\" fill=\"none\"><path d=\"M1 4.5l3 3 7-7\" stroke=\"#fff\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg></span><span><strong>Fond rigide double couche</strong><br><span style=\"font-size:14px;color:#666;\">Aucun affaissement, même pour un chat de 10 kg.</span></span>\n</li>\n<li style=\"display:flex;align-items:flex-start;gap:14px;margin-bottom:18px;\">\n<span style=\"width:24px;height:24px;background:#2c2c2c;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:3px;\"><svg width=\"12\" height=\"9\" viewbox=\"0 0 12 9\" fill=\"none\"><path d=\"M1 4.5l3 3 7-7\" stroke=\"#fff\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg></span><span><strong>Bretelles mousse haute densité</strong><br><span style=\"font-size:14px;color:#666;\">Portage sur 2 épaules, dos protégé sur les longs trajets.</span></span>\n</li>\n<li style=\"display:flex;align-items:flex-start;gap:14px;margin-bottom:18px;\">\n<span style=\"width:24px;height:24px;background:#2c2c2c;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:3px;\"><svg width=\"12\" height=\"9\" viewbox=\"0 0 12 9\" fill=\"none\"><path d=\"M1 4.5l3 3 7-7\" stroke=\"#fff\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg></span><span><strong>Laisse intérieure métal</strong><br><span style=\"font-size:14px;color:#666;\">Anneau soudé, jamais plastique. Votre chat reste à l’abri.</span></span>\n</li>\n</ul>",
+        "button_text": "DÉCOUVREZ NOS SACS CHAT",
+        "button_url": "shopify://collections/sac-de-transport-pour-chat-xxl",
+        "title_font_size": 38,
+        "text_font_size": 16,
+        "btn_font_size": 14,
+        "btn_padding_top": 18,
+        "btn_padding_left": 45,
+        "btn_border_radius": 0,
+        "bg_color": "#faedeb",
+        "title_color": "#000000",
+        "text_color": "#333333",
+        "button_bg_color": "#ff7e8d",
+        "button_text_color": "#ffffff",
+        "section_padding_top_mobile": 10,
+        "section_padding_bottom_mobile": 10,
+        "image_border_radius_mobile": 6,
+        "image_min_height_mobile": 200,
+        "mobile_title_padding_top": 25,
+        "mobile_title_padding_bottom": 15,
+        "text_padding_top_mobile": 30,
+        "text_padding_sides_mobile": 20,
+        "border_radius_mobile": 0,
+        "add_shadow_mobile": false,
+        "title_font_size_mobile": 20,
+        "text_font_size_mobile": 15,
+        "btn_font_size_mobile": 10,
+        "btn_padding_top_mobile": 15,
+        "btn_padding_left_mobile": 35,
+        "btn_border_radius_mobile": 0,
+        "bg_color_mobile": "#faedeb",
+        "title_color_mobile": "#000000",
+        "text_color_mobile": "#333333",
+        "button_bg_color_mobile": "#f7888a",
+        "button_text_color_mobile": "#ffffff"
+      }
+    },
+    "grille_produit_iVKwpw": {
+      "type": "grille-produit",
+      "blocks": {
+        "product_3CGtCP": {
+          "type": "product",
+          "settings": {
+            "product": "sac-a-dos-pliable-ventile-pour-chat",
+            "manual_rating": 5,
+            "manual_count": "",
+            "badge_selling_fast": false,
+            "badge_bestseller": false,
+            "badge_new": false,
+            "custom_description": "41 cm x 28 cm  x 32 cm",
+            "show_features": true,
+            "feature_1": "Respirant",
+            "feature_2": "Extensible",
+            "feature_3": "Tapis amovible"
+          }
+        },
+        "product_Dy3Uaq": {
+          "type": "product",
+          "settings": {
+            "product": "sac-de-transport-ergonomique-pour-chaton",
+            "manual_rating": 5,
+            "manual_count": "",
+            "badge_selling_fast": false,
+            "badge_bestseller": false,
+            "badge_new": false,
+            "custom_description": "35 cm x 32 cm x 21 cm",
+            "show_features": true,
+            "feature_1": "Respirant",
+            "feature_2": "Confortable",
+            "feature_3": "Tapis amovible"
+          }
+        },
+        "product_a7b6Ej": {
+          "type": "product",
+          "settings": {
+            "product": "sac-a-dos-randonnee-spacieux-pour-chat",
+            "manual_rating": 5,
+            "manual_count": "",
+            "badge_selling_fast": false,
+            "badge_bestseller": false,
+            "badge_new": false,
+            "custom_description": "33 cm x 27 cm  x 42 cm",
+            "show_features": true,
+            "feature_1": "Respirant",
+            "feature_2": "Extensible",
+            "feature_3": "Tapis amovible"
+          }
+        },
+        "product_AKbbMz": {
+          "type": "product",
+          "settings": {
+            "product": "sac-de-transport-zippe-pour-chaton",
+            "manual_rating": 5,
+            "manual_count": "",
+            "badge_selling_fast": false,
+            "badge_bestseller": false,
+            "badge_new": false,
+            "custom_description": "34 cm x 25 cm x 37 cm",
+            "show_features": true,
+            "feature_1": "Respirant",
+            "feature_2": "Grand capacité",
+            "feature_3": "Tapis amovible"
+          }
+        }
+      },
+      "block_order": [
+        "product_3CGtCP",
+        "product_Dy3Uaq",
+        "product_a7b6Ej",
+        "product_AKbbMz"
+      ],
+      "name": "Grille de Produits",
+      "settings": {
+        "section_title": "Nos sacs bestsellers",
+        "cards_per_row": 4,
+        "card_gap": 24,
+        "max_width": 1400,
+        "padding_top": 40,
+        "padding_bottom": 60,
+        "padding_horizontal": 20,
+        "bg_color": "#f8f8f8",
+        "primary_color": "#f7888a",
+        "card_bg_color": "#ffffff",
+        "star_color": "#f7888a",
+        "color_product_title": "#111111",
+        "color_product_subtitle": "#333333",
+        "color_product_price": "#111111",
+        "color_product_price_original": "#888888",
+        "color_rating_count": "#555555",
+        "text_primary": "#2c3e50",
+        "text_secondary": "#7f8c8d",
+        "btn_label": "Voir le sac",
+        "btn_color": "#f7888a",
+        "btn_hover_color": "#2e2b55",
+        "btn_text_color": "#ffffff",
+        "selling_fast_text": "Vente rapide",
+        "color_feature_tag": "#111111",
+        "color_feature_tag_bg": "#f0f0f0",
+        "border_radius": 16
+      }
+    },
+    "hero_image_texte_XxEzCX": {
+      "type": "hero-image-texte",
+      "name": "Hero Split-Screen",
+      "settings": {
+        "image": "shopify://shop_images/2_chats_qui_regarde_un_couch_de_soleil.webp",
+        "image_position_desktop": "left",
+        "image_position_mobile": "bottom",
+        "paw_color": "#48456e",
+        "paw_opacity": 60,
+        "show_paw_1": false,
+        "paw_size": 60,
+        "paw1_bottom": 20,
+        "paw1_left": 20,
+        "paw1_rotation": -20,
+        "show_paw_2": false,
+        "paw_size_2": 45,
+        "paw2_top": 15,
+        "paw2_right": 15,
+        "paw2_rotation": 30,
+        "show_paw_3": false,
+        "paw_size_3": 35,
+        "paw3_bottom": 60,
+        "paw3_right": 200,
+        "paw3_rotation": 15,
+        "show_review": false,
+        "review_score": 4.8,
+        "review_score_text": "4.8",
+        "review_count_text": "",
+        "review_star_color": "#f5a623",
+        "review_star_empty_color": "#dddddd",
+        "review_star_size": 20,
+        "review_score_color": "#000000",
+        "review_score_size": 16,
+        "review_score_weight": "700",
+        "review_count_color": "#000000",
+        "review_count_size": 14,
+        "review_margin_top": 20,
+        "container_max_width": 1200,
+        "container_margin_desktop": 40,
+        "container_margin_mobile": 15,
+        "border_radius_desktop": 18,
+        "border_radius_mobile": 14,
+        "section_height_desktop": 450,
+        "block_padding_top_desktop": 60,
+        "block_padding_bottom_desktop": 60,
+        "block_padding_top_mobile": 40,
+        "block_padding_bottom_mobile": 40,
+        "title": "Sac de transport pour chat : confort et ventilation",
+        "title_tag": "h2",
+        "description": "<p>Nos <strong>sacs de transport pour chat</strong> sont conçus pour que votre félin reste <strong>confortable et bien ventilé</strong> à chaque trajet.</p><ul>\n<li>\n<strong>Tissu respirant 360°</strong><br>Mesh sur 3 côtés pour un maximum d'air frais.</li>\n<li>\n<strong>Armature rigide intégrée</strong><br>Structure solide, aucun affaissement sur les longs trajets.</li>\n<li>\n<strong>Laisse de sécurité métal</strong><br>Anneau soudé intégré, votre chat reste toujours protégé.</li>\n</ul>",
+        "button_label": "DÉCOUVREZ LES SACS POUR CHAT",
+        "button_url": "shopify://collections/tous-nos-sacs",
+        "bullet_char_desktop": "•",
+        "bullet_color_desktop": "#ffffff",
+        "bullet_size_desktop": 18,
+        "bullet_weight_desktop": "700",
+        "bullet_indent_desktop": 25,
+        "bullet_char_mobile": "•",
+        "bullet_color_mobile": "#ffffff",
+        "bullet_size_mobile": 16,
+        "bullet_weight_mobile": "700",
+        "bullet_indent_mobile": 20,
+        "text_align": "left",
+        "text_max_width": 500,
+        "text_align_mobile": "left",
+        "text_max_width_mobile": 400,
+        "title_size": 36,
+        "title_weight": "700",
+        "title_transform": "none",
+        "title_line_height": 1.2,
+        "title_letter_spacing": 0,
+        "title_margin_bottom": 20,
+        "title_color": "#000000",
+        "title_size_mobile": 26,
+        "title_letter_spacing_mobile": 0,
+        "title_margin_bottom_mobile": 15,
+        "desc_size": 16,
+        "desc_weight": "400",
+        "desc_line_height": 1.6,
+        "desc_letter_spacing": 0,
+        "desc_margin_bottom": 30,
+        "description_color": "#000000",
+        "bold_weight": "700",
+        "bold_color": "#000000",
+        "desc_size_mobile": 14,
+        "desc_letter_spacing_mobile": 0,
+        "desc_margin_bottom_mobile": 25,
+        "btn_size": 13,
+        "button_weight": "600",
+        "button_transform": "uppercase",
+        "button_letter_spacing": 1,
+        "btn_pad_vertical": 15,
+        "btn_pad_horizontal": 40,
+        "btn_rounded": 50,
+        "button_border_width": 2,
+        "btn_size_mobile": 10,
+        "button_letter_spacing_mobile": 1,
+        "btn_pad_vertical_mobile": 12,
+        "btn_pad_horizontal_mobile": 30,
+        "btn_rounded_mobile": 50,
+        "bg_color": "#faedeb",
+        "text_color": "#ffffff",
+        "button_bg": "#f7888a",
+        "button_text_color": "#ffffff",
+        "button_border_color": "#ffffff",
+        "button_bg_hover": "#ffffff",
+        "button_text_color_hover": "#ff7e8d",
+        "button_border_color_hover": "#ff7e8d"
+      }
+    },
+    "texte_image_7yqLta": {
+      "type": "texte-image",
+      "name": "Texte & Image V2",
+      "settings": {
+        "layout_desktop": "text_first",
+        "section_width": 1400,
+        "min_height": 550,
+        "section_padding_top": 60,
+        "section_padding_bottom": 60,
+        "text_padding_top": 70,
+        "text_padding_sides": 70,
+        "border_radius": 0,
+        "add_shadow": false,
+        "image": "shopify://shop_images/chat_position_736x981_1.webp",
+        "title": "Le meilleur sac de transport pour chat : extensible, avion, sac à dos",
+        "description": "<p style=\"color:#555;font-size:15px;line-height:1.8;margin:0 0 18px;\">Que vous partiez en <strong>avion</strong>, en train ou chez le <strong>vétérinaire</strong>, notre gamme couvre tous les usages. La version <strong>cabine avion</strong> respecte les normes IATA. Le modéle <strong>extensible</strong> offre 40% d’espace en plus en quelques secondes.</p><p style=\"color:#555;font-size:15px;line-height:1.8;margin:0;\">Tissu respirant, fenêtres de ventilation latérales, tapis amovible lavable en machine. Tout est pensé pour votre <strong>félin</strong>.</p>",
+        "button_text": "Notre Histoire",
+        "button_url": "shopify://pages/notre-histoire",
+        "title_font_size": 38,
+        "text_font_size": 16,
+        "btn_font_size": 14,
+        "btn_padding_top": 18,
+        "btn_padding_left": 45,
+        "btn_border_radius": 0,
+        "bg_color": "#ffffff",
+        "title_color": "#000000",
+        "text_color": "#333333",
+        "button_bg_color": "#ff7e8d",
+        "button_text_color": "#ffffff",
+        "section_padding_top_mobile": 20,
+        "section_padding_bottom_mobile": 20,
+        "image_border_radius_mobile": 11,
+        "image_min_height_mobile": 300,
+        "mobile_title_padding_top": 25,
+        "mobile_title_padding_bottom": 15,
+        "text_padding_top_mobile": 30,
+        "text_padding_sides_mobile": 20,
+        "border_radius_mobile": 0,
+        "add_shadow_mobile": false,
+        "title_font_size_mobile": 24,
+        "text_font_size_mobile": 15,
+        "btn_font_size_mobile": 10,
+        "btn_padding_top_mobile": 15,
+        "btn_padding_left_mobile": 45,
+        "btn_border_radius_mobile": 8,
+        "bg_color_mobile": "#ffffff",
+        "title_color_mobile": "#000000",
+        "text_color_mobile": "#333333",
+        "button_bg_color_mobile": "#f7888a",
+        "button_text_color_mobile": "#ffffff"
+      }
+    },
+    "grille_produit_UVQLxD": {
+      "type": "grille-produit",
+      "blocks": {
+        "product_UdDPVj": {
+          "type": "product",
+          "settings": {
+            "product": "sac-de-transport-pour-chat-7kg-noir",
+            "manual_rating": 5,
+            "manual_count": "",
+            "badge_selling_fast": false,
+            "badge_bestseller": false,
+            "badge_new": false,
+            "custom_description": "18 cm x 30 cm x 30 cm",
+            "show_features": true,
+            "feature_1": "Respirant",
+            "feature_2": "Souple",
+            "feature_3": "Tapis amovible"
+          }
+        },
+        "product_ee7bkN": {
+          "type": "product",
+          "settings": {
+            "product": "sac-de-transport-cabine-extensible-pour-chat",
+            "manual_rating": 5,
+            "manual_count": "",
+            "badge_selling_fast": false,
+            "badge_bestseller": false,
+            "badge_new": false,
+            "custom_description": "40 cm x 25 cm x 25 cm",
+            "show_features": true,
+            "feature_1": "Extensible",
+            "feature_2": "Respirant",
+            "feature_3": "Tapis amovible"
+          }
+        },
+        "product_nHcfXz": {
+          "type": "product",
+          "settings": {
+            "product": "sac-de-transport-ventile-pour-chat-7kg",
+            "manual_rating": 5,
+            "manual_count": "",
+            "badge_selling_fast": false,
+            "badge_bestseller": false,
+            "badge_new": false,
+            "custom_description": "48 x 30 x 31 cm",
+            "show_features": true,
+            "feature_1": "Respirant",
+            "feature_2": "Extensible",
+            "feature_3": "Tapis amovible"
+          }
+        },
+        "product_DwhHRd": {
+          "type": "product",
+          "settings": {
+            "product": "sac-transport-avion-chat-ventile-bleu",
+            "manual_rating": 5,
+            "manual_count": "",
+            "badge_selling_fast": false,
+            "badge_bestseller": false,
+            "badge_new": false,
+            "custom_description": "50 cm x 30 cm x 30 cm",
+            "show_features": true,
+            "feature_1": "Grande capacité",
+            "feature_2": "Respirant",
+            "feature_3": "Tapis amovible"
+          }
+        }
+      },
+      "block_order": [
+        "product_UdDPVj",
+        "product_ee7bkN",
+        "product_nHcfXz",
+        "product_DwhHRd"
+      ],
+      "name": "Grille de Produits",
+      "settings": {
+        "section_title": "Pour les grands chats (7-10 kg)",
+        "cards_per_row": 4,
+        "card_gap": 24,
+        "max_width": 1400,
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "padding_horizontal": 20,
+        "bg_color": "#ffffff",
+        "primary_color": "#f7888a",
+        "card_bg_color": "#ffffff",
+        "star_color": "#f7888a",
+        "color_product_title": "#111111",
+        "color_product_subtitle": "#333333",
+        "color_product_price": "#111111",
+        "color_product_price_original": "#888888",
+        "color_rating_count": "#555555",
+        "text_primary": "#2c3e50",
+        "text_secondary": "#7f8c8d",
+        "btn_label": "Voir le sac",
+        "btn_color": "#f7888a",
+        "btn_hover_color": "#2e2b55",
+        "btn_text_color": "#ffffff",
+        "selling_fast_text": "Vente rapide",
+        "color_feature_tag": "#111111",
+        "color_feature_tag_bg": "#f0f0f0",
+        "border_radius": 16
+      }
+    },
+    "testimonials_jTfJiY": {
+      "type": "testimonials",
+      "blocks": {
+        "testimonial_VaNyJf": {
+          "type": "testimonial",
+          "settings": {
+            "customer_name": "Claire B.",
+            "review_date": "15/11/25",
+            "rating": 5,
+            "review_title": "Excellent produit !",
+            "review_text": "Wow !!! C'est tout simplement génial ! Spacieux et confortable à porter sur les épaules. Une fois déplié, il est très grand pour un gros chat. Mon chat pèse sept kilos, et il y a suffisamment d'espace pour qu'il puisse s'étendre dans le sac à dos. Très bien fait. Les fermoirs sont tous cousus avec qualité. Poches pratiques. Achetez-le, vous ne le regretterez pas surtout si vous voyagez avec un chat. JE RECOMMANDE",
+            "product_tag": "Sac à dos extensible pour chat"
+          }
+        },
+        "testimonial_6GYRKB": {
+          "type": "testimonial",
+          "settings": {
+            "customer_name": "Tameika K.",
+            "review_date": "11/12/25",
+            "rating": 5,
+            "review_title": "Parfait pour mon chat",
+            "review_text": "C'est le deuxième que j'achète. Le premier est neuf et sans aucun signe d'utilisation. Les chats sont très à l'aise, et c'est facile de transporter les deux en même temps. Fortement recommandé !",
+            "product_tag": "Sac à dos pour chat"
+          }
+        },
+        "testimonial_fVTj9M": {
+          "type": "testimonial",
+          "settings": {
+            "customer_name": "Marc D.",
+            "review_date": "06/11/25",
+            "rating": 5,
+            "review_title": "Excellent rapport qualité-prix",
+            "review_text": "Un transporteur très bien pensé ! Il possède des poches pratiques, est facile à déplier et à replier, et de plus, toutes les fermetures éclair ont une protection supplémentaire contre l'ouverture par un chat ! Un produit exceptionnel !",
+            "product_tag": "Sac à dos pour chat"
+          }
+        },
+        "testimonial_b3Wpjt": {
+          "type": "testimonial",
+          "settings": {
+            "customer_name": "Sophie L.",
+            "review_date": "21/07/25",
+            "rating": 5,
+            "review_title": "Très bon produit",
+            "review_text": "Le sac est vraiment très quali. Louna n'a pas trop compris le concept elle découvre encore mais n'ose pas rentrer dedans mais c'est très prometteur je recommande et je l'ai reçu très rapidement",
+            "product_tag": "Sac à dos pour chat"
+          }
+        }
+      },
+      "block_order": [
+        "testimonial_VaNyJf",
+        "testimonial_6GYRKB",
+        "testimonial_fVTj9M",
+        "testimonial_b3Wpjt"
+      ],
+      "name": "Avis Clients (Carousel)",
+      "settings": {
+        "heading": "Ce que nos clients aiment",
+        "show_overall_rating": true,
+        "overall_rating": 5,
+        "overall_rating_number": "4.8",
+        "review_count": "127 avis",
+        "title_size_desktop": 3,
+        "title_size_mobile": 2,
+        "cards_per_view": 3,
+        "card_padding": 30,
+        "card_gap": 30,
+        "card_radius": 18,
+        "card_shadow": "0 2px 8px rgba(0, 0, 0, 0.08)",
+        "name_font_size": 1.1,
+        "review_title_size": 1.1,
+        "review_text_size": 1,
+        "background_color": "#fafafa",
+        "heading_color": "#000000",
+        "text_color": "#000000",
+        "card_background": "#ffffff",
+        "star_color": "#ffd700",
+        "dot_active_color": "#000000",
+        "show_dots": true,
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "featured_blog_JAkwzT": {
+      "type": "featured-blog",
+      "name": "t:sections.featured-blog.presets.name",
+      "settings": {
+        "heading": "Notre blog sur les sacs pour chats",
+        "heading_size": "h1",
+        "collection_text_alignment": "left",
+        "blog": "actualites",
+        "post_limit": 4,
+        "columns_desktop": 4,
+        "navigation_show": false,
+        "color_scheme": "",
+        "show_image": true,
+        "show_date": false,
+        "show_author": false,
+        "show_view_all": false,
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "article_1": "actualites/comment-choisir-un-sac-de-transport-pour-chat",
+        "article_2": "actualites/sac-de-transport-avion-pour-chat-guide",
+        "article_3": "actualites/voyager-avec-son-chat-en-voiture",
+        "article_4": "actualites/combien-de-temps-un-chat-peut-rester-dans-une-cage-de-transport"
+      }
+    },
+    "collapsible_content_pfMnBq": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_xMTM4z": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Mon chat peut-il s'échapper du sac de transport pour chat ?",
+            "icon": "none",
+            "row_content": "<p><br/>Non. La sécurité est totale grâce aux <strong>zips auto-bloquants</strong> (impossibles à ouvrir de l'intérieur) et à la <strong>laisse de sécurité</strong> intégrée. Votre chat reste à l'abri, même s'il est très malin.<br/><br/></p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_CYc3QN": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Le filet du sac résiste-t-il aux coups de griffes ?",
+            "icon": "none",
+            "row_content": "<p><br/>Absolument. Nous utilisons une <strong>maille résistante anti-griffures</strong>. Elle est conçue pour supporter les griffes et la panique sans jamais se déchirer, garantissant la protection de votre animal.<br/><br/></p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_JJPVWQ": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Vos sacs supportent-ils un chat lourd de 7 à 10 kg ?",
+            "icon": "none",
+            "row_content": "<p><br/>Oui. Nos sacs sont certifiés pour des chats jusqu’à <strong>10 kg</strong>, avec un <strong>fond rigide double couche</strong>, des <strong>coutures renforcées</strong> sur tous les points de tension et des <strong>bretelles à mousse haute densité</strong>. L’armature maintient la forme du sac sans affaissement, même pour un Maine Coon adulte.<br/><br/></p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_h9ifVk": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Quels sont les délais de livraison",
+            "icon": "none",
+            "row_content": "<p>Les délais de livraison peuvent varier d’un produit à un autre. Avant de commander, merci de vérifier le délai indiqué dans l’onglet<strong>« Expéditions et retours »</strong>de chaque article.<br/><br/></p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_ATeECc": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Comment suivre ma commande après l'achat",
+            "icon": "none",
+            "row_content": "<p>Dès que la commande est expédiée, un e-mail de confirmation contenant le numéro de suivi est envoyé automatiquement. Il suffit de cliquer sur le lien pour suivre l’acheminement du colis en temps réel.<br/><br/></p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_jwKBqY": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Proposez-vous des retours en cas d'erreur de commande ?",
+            "icon": "none",
+            "row_content": "<p>Oui, les retours sont <strong>gratuits pendant 14 jours </strong>à compter de la réception. Pour connaître la procédure complète et les conditions à respecter, consultez simplement notre page de retours.<br/><br/></p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_xMTM4z",
+        "collapsible_row_CYc3QN",
+        "collapsible_row_JJPVWQ",
+        "collapsible_row_h9ifVk",
+        "collapsible_row_ATeECc",
+        "collapsible_row_jwKBqY"
+      ],
+      "name": "t:sections.collapsible_content.presets.name",
+      "settings": {
+        "caption": "",
+        "heading": "Questions fréquentes",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "color_scheme": "",
+        "container_color_scheme": "",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "seo_text_univers_001": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "<style>\n.seo-univers-wrapper{max-width:900px;margin:0 auto;padding:0 20px 40px;text-align:center;}\n.seo-univers-btn{display:inline-flex;align-items:center;gap:6px;background:#f7888a;color:#fff;border:none;padding:7px 16px;font-size:11px;font-weight:500;cursor:pointer;border-radius:20px;transition:background .2s;font-family:inherit;letter-spacing:.3px;}\n.seo-univers-btn:hover{background:#e06a6c;}\n.seo-univers-btn .arrow{transition:transform .3s;font-size:9px;}\n.seo-univers-wrapper.open .seo-univers-btn .arrow{transform:rotate(180deg);}\n.seo-univers-content{display:none;padding:25px 10px 0;color:#444;line-height:1.75;font-size:15px;text-align:left;}\n.seo-univers-wrapper.open .seo-univers-content{display:block;}\n.seo-univers-content h2{font-size:17px;font-weight:600;margin:18px 0 8px;color:#222;}\n.seo-univers-content p{margin:0 0 12px;}\n</style>\n<div class=\"seo-univers-wrapper\" id=\"seo-univers-toggle\">\n  <button class=\"seo-univers-btn\" onclick=\"document.getElementById('seo-univers-toggle').classList.toggle('open')\">\n    En savoir plus sur l’univers du sac de transport pour chat &nbsp;<span class=\"arrow\">&#9660;</span>\n  </button>\n  <div class=\"seo-univers-content\">\n    <h2>Sac de transport pour chat : guide complet 2026</h2>\n    <p>Un <strong>sac de transport pour chat</strong> de qualité est l’accessoire indispensable pour tout propriétaire de félin. Que ce soit pour une visite chez le <strong>vétérinaire</strong>, un déplacement en <strong>avion</strong> ou simplement une promenade, votre chat mérite de voyager dans un sac <strong>confortable et bien ventilé</strong>.</p>\n    <h2>Quel sac choisir pour un grand chat ?</h2>\n    <p>Si votre chat est un <strong>Maine Coon</strong>, un <strong>Ragdoll</strong> ou un <strong>Norvégien</strong>, il vous faut un sac prévu pour les <strong>grands chats</strong>. Un <a href=\"/collections/sac-de-transport-pour-chat-7-kg\"><strong>sac de transport pour chat 7 kg</strong></a> doit avoir un fond rigide renforcé, des coutures doubles et des bretelles larges. Pour les chats encore plus imposants, nos modèles certifiés jusqu’à <a href=\"/collections/sac-de-transport-pour-chat-10-kg\"><strong>10 kg</strong></a> intègrent une armature métallique et un fond double couche ABS.</p>\n    <h2>Sac transport chat XXL : pour les plus grands félins</h2>\n    <p>Le <strong>sac transport chat XXL</strong> offre les dimensions intérieures nécessaires (minimum 55 x 32 x 32 cm) pour qu’un grand chat puisse s’allonger et se retourner librement. C’est le meilleur moyen de <strong>transporter un chat</strong> de grande race sur de longs trajets sans stress lié à l’espace réduit.</p>\n    <h2>Sac de transport pour chat en avion</h2>\n    <p>Le <a href=\"/collections/sac-de-transport-avion-pour-chat\"><strong>sac transport avion chat</strong></a> doit respecter les dimensions IATA (généralement 55 x 40 x 20 cm) pour être accepté en cabine. Nos modèles sont conçus pour passer sous le siège tout en offrant une <strong>ventilation optimale</strong> et un espace suffisant pour que votre félin reste serein pendant le vol.</p>\n    <h2>Sac transport chat extensible : la flexibilité en plus</h2>\n    <p>Le <strong>sac transport chat extensible</strong> dispose d’un compartiment latéral dépliable qui agrandit l’espace intérieur de 30 à 50 %. Idéal pour les longs trajets où votre chat a besoin de plus de place pour s’étirer, tout en restant compact pour les déplacements du quotidien.</p>\n    <h2>Sac à dos pour chat : le portage sans les mains</h2>\n    <p>Le <strong>sac à dos pour chat</strong> est recommandé dès que votre chat dépasse 5 kg. En répartissant le poids sur les deux épaules, il préserve votre dos lors des trajets à pied, en transports en commun ou dans les escaliers. La sangle poitrine stabilisatrice évite les oscillations et rassure votre félin.</p>\n  </div>\n</div>",
+        "color_scheme": "background-1",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    }
+  },
+  "order": [
+    "global_css_tpstyle",
+    "herodepro_ggnqFd",
+    "carrousel_sacs_fVB9eR",
+    "quiz_sac_001",
+    "texte_image_hfVdEd",
+    "grille_produit_iVKwpw",
+    "hero_image_texte_XxEzCX",
+    "grille_produit_UVQLxD",
+    "texte_image_7yqLta",
+    "testimonials_jTfJiY",
+    "featured_blog_JAkwzT",
+    "collapsible_content_pfMnBq",
+    "seo_text_univers_001"
+  ]
+}

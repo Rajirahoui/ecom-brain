@@ -1,0 +1,258 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_text_conditional_FepTQt": {
+      "type": "image-text-conditional",
+      "name": "Image & Texte",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/sac_ferme_chat_ferme_1080x1080_b82b1c77-681f-40ae-ad0a-5dc5c1497e9f.webp",
+        "image_position_desktop": "left",
+        "image_position_mobile": "top",
+        "paw_color": "#f4a0a0",
+        "paw_opacity": 60,
+        "show_paw_1": true,
+        "paw_size": 60,
+        "paw1_bottom": 20,
+        "paw1_left": 20,
+        "paw1_rotation": -20,
+        "show_paw_2": true,
+        "paw_size_2": 45,
+        "paw2_top": 15,
+        "paw2_right": 15,
+        "paw2_rotation": 30,
+        "show_paw_3": false,
+        "paw_size_3": 35,
+        "paw3_bottom": 10,
+        "paw3_right": 80,
+        "paw3_rotation": 15,
+        "show_review": false,
+        "review_score": 4.8,
+        "review_score_text": "4.8",
+        "review_count_text": "(5k d'avis)",
+        "review_star_color": "#f5a623",
+        "review_star_empty_color": "#dddddd",
+        "review_star_size": 20,
+        "review_score_color": "#ffffff",
+        "review_score_size": 16,
+        "review_score_weight": "700",
+        "review_count_color": "#dddddd",
+        "review_count_size": 14,
+        "review_margin_top": 20,
+        "container_max_width": 1200,
+        "container_margin_desktop": 40,
+        "container_margin_mobile": 15,
+        "border_radius_desktop": 18,
+        "border_radius_mobile": 14,
+        "section_height_desktop": 500,
+        "block_padding_top_desktop": 60,
+        "block_padding_bottom_desktop": 60,
+        "block_padding_top_mobile": 40,
+        "block_padding_bottom_mobile": 40,
+        "title": "Panier transport chat",
+        "title_tag": "h1",
+        "description": "",
+        "button_label": "DÉCOUVREZ NOS SACS",
+        "button_url": "",
+        "bullet_char_desktop": "•",
+        "bullet_color_desktop": "#ffffff",
+        "bullet_size_desktop": 18,
+        "bullet_weight_desktop": "700",
+        "bullet_indent_desktop": 25,
+        "bullet_char_mobile": "•",
+        "bullet_color_mobile": "#ffffff",
+        "bullet_size_mobile": 16,
+        "bullet_weight_mobile": "700",
+        "bullet_indent_mobile": 20,
+        "text_align": "center",
+        "text_max_width": 500,
+        "text_align_mobile": "center",
+        "text_max_width_mobile": 400,
+        "title_size": 40,
+        "title_weight": "700",
+        "title_transform": "uppercase",
+        "title_line_height": 1.2,
+        "title_letter_spacing": 0,
+        "title_margin_bottom": 20,
+        "title_color": "#000000",
+        "title_size_mobile": 26,
+        "title_letter_spacing_mobile": 0,
+        "title_margin_bottom_mobile": 15,
+        "desc_size": 16,
+        "desc_weight": "400",
+        "desc_line_height": 1.6,
+        "desc_letter_spacing": 0,
+        "desc_margin_bottom": 30,
+        "description_color": "#ffffff",
+        "bold_weight": "700",
+        "bold_color": "#ffffff",
+        "desc_size_mobile": 14,
+        "desc_letter_spacing_mobile": 0,
+        "desc_margin_bottom_mobile": 25,
+        "btn_size": 14,
+        "button_weight": "600",
+        "button_transform": "uppercase",
+        "button_letter_spacing": 1,
+        "btn_pad_vertical": 15,
+        "btn_pad_horizontal": 40,
+        "btn_rounded": 0,
+        "button_border_width": 2,
+        "btn_size_mobile": 13,
+        "button_letter_spacing_mobile": 1,
+        "btn_pad_vertical_mobile": 12,
+        "btn_pad_horizontal_mobile": 30,
+        "btn_rounded_mobile": 0,
+        "bg_color": "#faedeb",
+        "text_color": "#ffffff",
+        "button_bg": "#ffffff",
+        "button_text_color": "#3a4f5c",
+        "button_border_color": "#ffffff",
+        "button_bg_hover": "#3a4f5c",
+        "button_text_color_hover": "#ffffff",
+        "button_border_color_hover": "#ffffff"
+      }
+    },
+    "breadcrumbs_ygjyYf": {
+      "type": "breadcrumbs",
+      "settings": {
+        "color_scheme": "",
+        "title_home": "Accueil",
+        "padding_top": 12,
+        "padding_bottom": 12,
+        "margin_top": 0,
+        "margin_bottom": 0
+      }
+    },
+    "product-grid": {
+      "type": "main-collection-product-grid",
+      "settings": {
+        "collection": "panier-transport-chat",
+        "products_to_show": 8,
+        "columns_desktop": "4",
+        "columns_mobile": "2",
+        "show_quick_add": false,
+        "show_add_to_cart": false,
+        "add_to_cart_text": "Ajouter",
+        "show_wishlist": false,
+        "show_vendor": false,
+        "show_swatches": false,
+        "show_view_all": true,
+        "view_all_text": "Voir toute la collection",
+        "view_all_url": "",
+        "button_bg_color": "#c8956c",
+        "button_text_color": "#ffffff",
+        "button_hover_color": "#b07a52",
+        "accent_color": "#c8956c",
+        "badge_color": "#c8956c",
+        "section_bg_color": "#fdf8f3",
+        "card_bg_color": "#ffffff",
+        "title_color": "#1a1208",
+        "text_color": "#6b5c4a"
+      }
+    },
+    "banner": {
+      "type": "main-collection-banner",
+      "settings": {
+        "show_collection_description": true,
+        "show_collection_image": false,
+        "color_scheme": "background-1"
+      }
+    },
+    "collapsible_content_YXz6rF": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_aVTche": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Mon chat peut-il s'échapper du sac de transport pour chat ?",
+            "icon": "none",
+            "row_content": "<p>Non. La sécurité est totale grâce aux <strong>zips auto-bloquants<\/strong>(impossibles à ouvrir de l'intérieur) et à la <strong>laisse de sécurité <\/strong>intégrée. Votre chat reste à l'abri, même s'il est très malin.<br\/><br\/><\/p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_3rxHc8": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Le filet du sac résiste-t-il aux coups de griffes ?",
+            "icon": "none",
+            "row_content": "<p>Absolument. Nous utilisons une <strong>maille résistante anti-griffures<\/strong>. Elle est conçue pour supporter les griffes et la panique sans jamais se déchirer, garantissant la protection de votre animal.<\/p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_kygFX4": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Le sac risque-t-il de s'écraser sur mon chat ?",
+            "icon": "none",
+            "row_content": "<p>Pas du tout. L'<strong>armature rigide <\/strong>maintient parfaitement la forme du sac, même pour un chat lourd. Votre compagnon profite d'un espace stable, sans jamais se sentir compressé.<br\/><\/p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_g4jiBc": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Quels sont les délais de livraison ?",
+            "icon": "none",
+            "row_content": "<p>Les délais de livraison peuvent varier d’un produit à un autre. Avant de commander, merci de vérifier le délai indiqué dans l’onglet<strong>« Expéditions et retours »<\/strong>de chaque article.<br\/><br\/><br\/><\/p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_yCtbDX": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Comment suivre ma commande après l'achat",
+            "icon": "none",
+            "row_content": "<p>Dès que la commande est expédiée, un e-mail de confirmation contenant le numéro de suivi est envoyé automatiquement. Il suffit de cliquer sur le lien pour suivre l’acheminement du colis en temps réel.<br\/><br\/><\/p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_hwkAje": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Proposez-vous des retours en cas d'erreur de commande ?",
+            "icon": "none",
+            "row_content": "<p>Oui, les retours sont <strong>gratuits pendant 14 jours <\/strong>à compter de la réception. Pour connaître la procédure complète et les conditions à respecter, consultez simplement notre page de retours.<\/p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_aVTche",
+        "collapsible_row_3rxHc8",
+        "collapsible_row_kygFX4",
+        "collapsible_row_g4jiBc",
+        "collapsible_row_yCtbDX",
+        "collapsible_row_hwkAje"
+      ],
+      "name": "t:sections.collapsible_content.presets.name",
+      "settings": {
+        "caption": "",
+        "heading": "",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "color_scheme": "",
+        "container_color_scheme": "",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "image_text_conditional_FepTQt",
+    "breadcrumbs_ygjyYf",
+    "product-grid",
+    "banner",
+    "collapsible_content_YXz6rF"
+  ]
+}

@@ -1,0 +1,65 @@
+{%- comment -%}
+  Bloc SEO dépliable — accueil. Modèle relevé sur le-sac-chat.com : un bouton
+  ouvre un pavé de texte optimisé, en bas de page.
+
+  Deux écarts assumés par rapport au modèle :
+  1. `<details>/<summary>` natif au lieu d'un bouton + classe togglée en JS.
+     Même geste pour le visiteur, mais clavier, lecteur d'écran et Ctrl+F du
+     navigateur fonctionnent sans une ligne de script.
+  2. Le texte est TOUJOURS dans le DOM, seulement replié. C'est la condition
+     pour qu'il soit indexé : Google explore le contenu caché derrière un
+     `details`, il le déclasse seulement s'il est absent du HTML.
+
+  Mots-clés portés, tous relevés Ubersuggest FR (locId 2250) les 08 et 10/09/2026 :
+  applique murale 74 000 · suspension luminaire 49 500 · abat jour 49 500 ·
+  abat jour de suspension 5 400 · applique murale salon 14 700 ·
+  applique murale salle de bain 5 400 · abat jour en métal 1 300 · douille E27.
+  Aucun lien vers `plafonnier` ni `lampadaire` : ces deux collections sont vides,
+  et l'accueil ne pousse pas son autorité vers une page à zéro produit.
+{%- endcomment -%}
+{%- comment -%}
+  Réécrit le 2026-10-04 (Raji : retirer tout ce qui fait IA) : mêmes mots-clés et
+  mêmes liens, sans tirets longs, sans « fabricant », sans le paragraphe sur ce que
+  la boutique n'écrit pas. Le bouton perd sa pilule arrondie pour un filet fin et le
+  même signe plus que la FAQ.
+{%- endcomment -%}
+{%- assign s = block.settings -%}
+<section class="estrora estrora-seotexte" {{ block.shopify_attributes }}>
+  <div class="estrora-wrap">
+    <details class="estrora-seotexte__bloc">
+      <summary class="estrora-seotexte__btn">
+        <span>{{ s.libelle }}</span>
+        <span class="estrora-faq__plus estrora-seotexte__plus" aria-hidden="true"></span>
+      </summary>
+
+      <div class="estrora-seotexte__corps">
+        <h2>{{ s.titre }}</h2>
+        <p>Un <strong>luminaire design</strong> se choisit d'abord sur ses dimensions&nbsp;: la hauteur, la largeur, la profondeur, et la distance qui le sépare de ce qu'il éclaire. C'est pour cela que chaque fiche Estrora publie un schéma coté.</p>
+        <h3>Applique murale&nbsp;: au mur, sans encombrer</h3>
+        <p>Une <strong>applique murale</strong> libère la table de chevet et le plan de travail. Sa hauteur de pose fait toute la différence&nbsp;: trop haute, elle éclaire le plafond, trop basse, elle éblouit une personne assise. Repérez la hauteur des yeux plutôt que celle du mur.</p>
+        <p>Dans un salon, une <strong>applique murale de salon</strong> se pose souvent par paire, de chaque côté d'un canapé ou d'un miroir, pour effacer les ombres. En <strong>salle de bain</strong>, choisissez un indice de protection adapté à l'endroit de la pose, et préférez une barre horizontale au-dessus de la glace&nbsp;: elle éclaire le visage de face. À l'extérieur, une <strong>applique murale d'extérieur</strong> se choisit sur son indice de protection et sur l'orientation de sa lumière, vers le bas pour une allée, orientable pour une façade.</p>
+        <p><a href="/collections/applique-murale">Voir les appliques murales</a></p>
+        <h3>Suspension luminaire&nbsp;: la hauteur avant le modèle</h3>
+        <p>Une <strong>suspension luminaire</strong> se règle en hauteur. Au-dessus d'une table, elle doit laisser deux convives assis face à face se voir. Au-dessus d'un îlot de cuisine, deux ou trois suspensions alignées éclairent mieux qu'une seule grande, et l'écart entre elles compte. Le diamètre se choisit selon la table&nbsp;: trop étroite pour un grand plateau, une suspension laisse les bords dans l'ombre.</p>
+        <p><a href="/collections/suspension">Voir les suspensions</a></p>
+        <h3>Abat-jour&nbsp;: un habillage pour votre suspension</h3>
+        <p>Un <strong>abat-jour</strong> se livre sans câble, sans rosace, sans douille et sans ampoule. Il habille une <strong>suspension</strong> que vous avez déjà, ou un kit acheté à part. Nous le précisons sur chaque fiche, au-dessus du bouton d'achat.</p>
+        <p>Trois dimensions comptent&nbsp;: le diamètre, la hauteur et le trou de fixation. Les deux premières donnent la proportion dans la pièce, la troisième indique si l'abat-jour se monte sur votre douille. Un <strong>abat-jour en métal</strong> dirige la lumière vers le bas, idéal au-dessus d'un plan de travail. Un <strong>abat-jour blanc</strong> la diffuse et éclaire toute la pièce. La plupart de nos modèles se montent sur une <strong>douille E27</strong>, la plus courante en France&nbsp;: sa référence est inscrite sur le culot de votre ampoule.</p>
+        <p><a href="/collections/abat-jour">Voir les abat-jour</a></p>
+        <h3>Nos engagements</h3>
+        <p>Aucune note inventée, aucun compte à rebours, aucun stock trompeur. Les avis affichés sur nos fiches précisent leur origine. Nos délais distinguent la préparation de l'acheminement, pour que vous sachiez quand votre colis arrive.</p>
+        <p><a href="/collections/luminaires">Parcourir tous les luminaires</a> · <a href="/pages/plan-du-site">Plan du site</a></p>
+      </div>
+    </details>
+  </div>
+</section>
+{% schema %}
+{
+  "name": "Estrora — Texte SEO",
+  "settings": [
+    {"type":"text","id":"libelle","label":"Libellé du bouton","default":"En savoir plus sur l'univers du luminaire design"},
+    {"type":"text","id":"titre","label":"Titre à l'intérieur","default":"Bien choisir son luminaire : applique murale, suspension, abat-jour"}
+  ],
+  "presets": [{"name":"Estrora — Texte SEO"}]
+}
+{% endschema %}

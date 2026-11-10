@@ -1,0 +1,240 @@
+{% comment %}
+  Section: Hero Sac à dos de voyage
+  Pour l'utiliser : Copier ce fichier dans sections/ de votre thème Shopify
+{% endcomment %}
+
+<style>
+  .travel-bag-hero-{{ section.id }} {
+    position: relative;
+    min-height: {{ section.settings.section_height }}px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+  }
+
+  .travel-bag-hero-{{ section.id }} .hero-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+    min-height: {{ section.settings.section_height }}px;
+  }
+
+  .travel-bag-hero-{{ section.id }} .hero-image {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .travel-bag-hero-{{ section.id }} .hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .travel-bag-hero-{{ section.id }} .hero-text {
+    background: {{ section.settings.text_bg_color }};
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 40px;
+    text-align: center;
+  }
+
+  .travel-bag-hero-{{ section.id }} .hero-title {
+    font-size: {{ section.settings.title_size }}px;
+    font-weight: 700;
+    color: {{ section.settings.title_color }};
+    margin: 0 0 20px 0;
+    letter-spacing: 2px;
+    line-height: 1.2;
+  }
+
+  .travel-bag-hero-{{ section.id }} .hero-subtitle {
+    font-size: {{ section.settings.subtitle_size }}px;
+    color: {{ section.settings.subtitle_color }};
+    margin: 0 0 40px 0;
+    opacity: 0.9;
+  }
+
+  .travel-bag-hero-{{ section.id }} .hero-button {
+    display: inline-block;
+    padding: 16px 40px;
+    background: {{ section.settings.button_bg_color }};
+    color: {{ section.settings.button_text_color }};
+    text-decoration: none;
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+    border: 2px solid {{ section.settings.button_bg_color }};
+  }
+
+  .travel-bag-hero-{{ section.id }} .hero-button:hover {
+    background: transparent;
+    color: {{ section.settings.button_bg_color }};
+    transform: translateY(-2px);
+  }
+
+  @media (max-width: 768px) {
+    .travel-bag-hero-{{ section.id }} .hero-content {
+      grid-template-columns: 1fr;
+    }
+
+    .travel-bag-hero-{{ section.id }} .hero-image {
+      min-height: 300px;
+    }
+
+    .travel-bag-hero-{{ section.id }} .hero-text {
+      padding: 40px 20px;
+    }
+
+    .travel-bag-hero-{{ section.id }} .hero-title {
+      font-size: {{ section.settings.title_size | times: 0.7 }}px;
+    }
+
+    .travel-bag-hero-{{ section.id }} .hero-subtitle {
+      font-size: {{ section.settings.subtitle_size | times: 0.85 }}px;
+    }
+  }
+</style>
+
+<section class="travel-bag-hero-{{ section.id }}">
+  <div class="hero-content">
+    <div class="hero-image">
+      {% if section.settings.image %}
+        {{ section.settings.image | image_url: width: 1200 | image_tag: loading: 'lazy', alt: section.settings.image.alt }}
+      {% else %}
+        {{ 'lifestyle-1' | placeholder_svg_tag: 'placeholder-svg' }}
+      {% endif %}
+    </div>
+    
+    <div class="hero-text">
+      {% if section.settings.title != blank %}
+        <h1 class="hero-title">{{ section.settings.title }}</h1>
+      {% endif %}
+      
+      {% if section.settings.subtitle != blank %}
+        <p class="hero-subtitle">{{ section.settings.subtitle }}</p>
+      {% endif %}
+      
+      {% if section.settings.button_text != blank and section.settings.button_link != blank %}
+        <a href="{{ section.settings.button_link }}" class="hero-button">
+          {{ section.settings.button_text }}
+        </a>
+      {% endif %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Hero Sac à dos",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Image"
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Image du hero"
+    },
+    {
+      "type": "header",
+      "content": "Contenu"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Titre",
+      "default": "SAC À DOS DE VOYAGE"
+    },
+    {
+      "type": "text",
+      "id": "subtitle",
+      "label": "Sous-titre",
+      "default": "Découvrez nos produits parfait pour vos voyages !"
+    },
+    {
+      "type": "text",
+      "id": "button_text",
+      "label": "Texte du bouton",
+      "default": "DÉCOUVREZ NOS SACS"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "Lien du bouton"
+    },
+    {
+      "type": "header",
+      "content": "Style"
+    },
+    {
+      "type": "range",
+      "id": "section_height",
+      "min": 400,
+      "max": 800,
+      "step": 50,
+      "unit": "px",
+      "label": "Hauteur de la section",
+      "default": 600
+    },
+    {
+      "type": "range",
+      "id": "title_size",
+      "min": 24,
+      "max": 72,
+      "step": 2,
+      "unit": "px",
+      "label": "Taille du titre",
+      "default": 56
+    },
+    {
+      "type": "range",
+      "id": "subtitle_size",
+      "min": 12,
+      "max": 28,
+      "step": 1,
+      "unit": "px",
+      "label": "Taille du sous-titre",
+      "default": 18
+    },
+    {
+      "type": "color",
+      "id": "text_bg_color",
+      "label": "Couleur de fond du texte",
+      "default": "#2c4a5a"
+    },
+    {
+      "type": "color",
+      "id": "title_color",
+      "label": "Couleur du titre",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "subtitle_color",
+      "label": "Couleur du sous-titre",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "button_bg_color",
+      "label": "Couleur du bouton",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "button_text_color",
+      "label": "Couleur du texte du bouton",
+      "default": "#2c4a5a"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Hero Sac à dos"
+    }
+  ]
+}
+{% endschema %}

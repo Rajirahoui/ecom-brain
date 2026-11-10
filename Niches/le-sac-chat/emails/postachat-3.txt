@@ -1,0 +1,15 @@
+Bonjour{% if first_name %} {{ first_name }}{% endif %},
+
+Votre sac est arrivé depuis quelques jours. Pour qu'il reste propre et solide :
+
+- Si votre modèle a un coussin amovible, lavez-le en suivant son étiquette.
+- Passez un chiffon humide sur le tissu et les filets, puis laissez sécher le sac ouvert.
+- Rangez-le ouvert, à la portée de votre chat : il reste un endroit familier pour lui.
+
+Et vous, le sac fait-il ce que vous attendiez ? Répondez à ce mail, surtout si la réponse est non.
+
+L'équipe Le Sac Chat
+
+--
+Le Sac Chat · Rue des Eburons 66, 4000 Liège, Belgique · chatsacofficiel@gmail.com
+{% unsubscribe %}

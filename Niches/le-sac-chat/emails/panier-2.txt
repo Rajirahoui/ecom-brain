@@ -1,0 +1,17 @@
+Bonjour{% if first_name %} {{ first_name }}{% endif %},
+
+Voici les réponses aux trois questions qu'on nous pose le plus souvent avant une commande.
+
+La livraison. Elle est offerte. Votre commande est préparée et expédiée sous 2 jours ouvrés, puis vous recevez un numéro de suivi par e-mail. Le délai de livraison est indiqué sur notre page Livraison (https://le-sac-chat.com/policies/shipping-policy).
+
+Les retours. Vous avez 14 jours après la réception pour nous retourner le sac. Nous vous envoyons l'étiquette de retour.
+
+La taille. Votre chat doit pouvoir se tenir debout, se retourner et s'allonger sans toucher les parois. Mesurez-le du museau à la base de la queue, ajoutez 10 cm, puis comparez avec les dimensions de la fiche.
+
+Reprendre ma commande : {{ event.extra.checkout_url }}
+
+L'équipe Le Sac Chat
+
+--
+Le Sac Chat · Rue des Eburons 66, 4000 Liège, Belgique · chatsacofficiel@gmail.com
+{% unsubscribe %}

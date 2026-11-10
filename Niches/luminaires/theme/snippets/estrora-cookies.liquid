@@ -8,6 +8,12 @@
   Le bandeau natif a été désactivé le 2026-09-16 par la mutation
   `privacyFeaturesDisable(featuresToDisable: [COOKIE_BANNER])`. La règle CSS
   `shopify-privacy-banner` plus bas reste comme filet, au cas où il reviendrait.
+
+  Version courte du 2026-10-01, à la demande de Raji : sur mobile, l'ancien bandeau
+  (titre, paragraphe sur la vie privée, panneau de réglages) prenait la moitié de
+  l'écran et faisait fuir. Il reste une ligne et deux boutons. « Refuser » est gardé
+  à côté de « Accepter » : la CNIL exige que refuser soit aussi simple qu'accepter,
+  un bandeau à bouton unique n'est pas conforme.
 {%- endcomment -%}
 
 <style>
@@ -15,206 +21,153 @@
   #shopify-pc__banner,
   #shopify-pc__prefs { display: none !important; }
 
+  /* Collé au bas de l'écran, pleine largeur, mobile et PC, depuis le 2026-10-04
+     (Raji : « il doit toucher le bas, pas être en survol, c'est bizarre »). Sur la fiche,
+     la bande couvre la barre d'achat fixe (`.estrora-barre`) jusqu'au choix du visiteur,
+     puis disparaît et la rend. */
   .e-ck {
     position: fixed;
-    inset: auto 0 0 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
     z-index: 2147483000;
     display: none;
-    padding: 0 24px 24px;
     font-family: var(--e-sans, Jost, 'Helvetica Neue', sans-serif);
     color: var(--e-texte, #241F19);
   }
   .e-ck[data-ouvert] { display: block; }
+
+  /* WCAG 2.2 (2.4.11) : tant que la bande est là, un élément atteint au clavier
+     s'arrête au-dessus d'elle au lieu de passer dessous. */
+  html:has(.e-ck[data-ouvert]) { scroll-padding-bottom: 280px; }
+
+  /* Le popup Klaviyo passe AU-DESSUS de ce bandeau (2026-09-27). Il s'ouvrait dessous
+     (z-index 90000 contre 2147483000) : sur mobile, le bandeau couvrait son champ et
+     son bouton. Pire, le toucher sur un bouton du bandeau comptait pour Klaviyo comme
+     un clic hors du popup : il le fermait, et une fermeture le fait taire 30 jours.
+     Le visiteur traite maintenant le popup, puis le bandeau, qui reste en place dessous.
+     Le cacher tant que le bandeau etait ouvert ne suffisait pas : un toucher sur la
+     page le fermait aussi, sans qu'il ait ete vu. */
+  [data-kl-scroll-locking-modal] { z-index: 2147483001 !important; }
+
+  /* « Luxe discret », version du 2026-10-04 (Raji : « plus luxueux dans ma DA »).
+     La bande reprend la langue du site au lieu de crier : crème translucide et flou
+     de la barre d'achat, filet laiton d'un pixel (il en faisait 3), ombre à peine
+     posée, boutons à angles droits en petites capitales espacées comme le bandeau
+     d'en-tête, « Accepter » au brun des CTA du site. L'ancienne bande sable à bouton
+     laiton plein pesait plus lourd que la page. Sur ordinateur, la bande s'aligne sur
+     la colonne du site (1280 px, marges de 24 px), comme la fiche produit, et prend
+     environ 180 px de haut (Raji : « plus grand, comme sur les sites normaux ») :
+     proportions du bandeau de Caravane, titre serif 28 px, phrase sur deux lignes,
+     boutons de 56 px, mais en bande collée au bas, pas en carte flottante. */
   .e-ck__boite {
-    max-width: 1060px;
-    margin: 0 auto;
-    background: #F3EDE2;
-    border: 1px solid var(--e-trait, rgba(36, 31, 25, .18));
-    box-shadow: 0 24px 60px rgba(36, 31, 25, .14);
-    padding: 32px 36px;
-    animation: e-ck-monte .5s cubic-bezier(.2, .7, .3, 1) both;
+    display: flex;
+    align-items: center;
+    gap: 64px;
+    background: rgba(250, 246, 239, .96);
+    -webkit-backdrop-filter: blur(14px) saturate(1.1);
+    backdrop-filter: blur(14px) saturate(1.1);
+    border-top: 1px solid rgba(138, 98, 32, .45);
+    box-shadow: 0 -18px 48px rgba(36, 31, 25, .07);
+    padding: 38px max(24px, calc((100vw - 1280px) / 2 + 24px));
+    animation: e-ck-monte .6s var(--e-courbe, cubic-bezier(.22, .61, .36, 1)) both;
   }
-  @keyframes e-ck-monte { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+  @keyframes e-ck-monte { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
   @media (prefers-reduced-motion: reduce) { .e-ck__boite { animation: none; } }
 
-  .e-ck__sur {
-    font-size: 12px;
-    letter-spacing: .16em;
-    text-transform: uppercase;
-    color: var(--e-laiton, #8A6220);
-    margin: 0 0 10px;
-  }
+  /* Bloc de texte : un titre en Marcellus, une phrase qui dit à quoi servent les
+     cookies, le lien vers la politique. Ton accueillant, pas juridique (Raji,
+     2026-10-04) : un surtitre « Confidentialité » a été essayé puis retiré, il
+     inquiétait au lieu de rassurer. La phrase garde les deux usages (améliorer le
+     site, personnaliser la publicité) : la CNIL exige qu'ils soient dits. */
+  .e-ck__corps { flex: 1 1 auto; min-width: 0; max-width: 760px; }
   .e-ck__titre {
+    margin: 0 0 10px;
     font-family: var(--e-serif, Marcellus, Georgia, serif);
-    font-weight: 400;
     font-size: 28px;
-    line-height: 1.15;
-    margin: 0 0 12px;
+    font-weight: 400;
+    line-height: 1.3;
+    color: var(--e-texte, #241F19);
   }
   .e-ck__texte {
-    font-size: 15px;
-    font-weight: 300;
-    line-height: 1.65;
-    color: #554C41;
     margin: 0;
-    max-width: 62ch;
+    max-width: 640px;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.6;
+    letter-spacing: .01em;
+    color: rgba(36, 31, 25, .8);
   }
-  .e-ck__texte a { color: var(--e-laiton, #8A6220); text-decoration: none; border-bottom: 1px solid currentColor; }
-  .e-ck__texte a:hover { color: var(--e-laiton-fonce, #5E4214); }
+  .e-ck__texte a {
+    color: var(--e-laiton-fonce, #5E4214);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-decoration-color: rgba(138, 98, 32, .5);
+    text-underline-offset: 4px;
+    white-space: nowrap;
+    transition: text-decoration-color .25s ease;
+  }
+  .e-ck__texte a:hover { text-decoration-color: var(--e-laiton, #8A6220); }
+  .e-ck__texte a:focus-visible { outline: 2px solid var(--e-laiton, #8A6220); outline-offset: 3px; }
 
-  .e-ck__actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+  /* Refuser et Accepter : même taille, même police, même cadre. La CNIL exige que
+     refuser soit aussi simple qu'accepter ; seul le fond les distingue. */
+  .e-ck__actions { display: flex; flex: 0 0 auto; gap: 14px; margin-left: auto; }
   .e-ck__btn {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    height: 50px;
-    padding: 0 30px;
+    min-width: 200px;
+    height: 56px;
+    padding: 0 32px;
     font-family: inherit;
-    font-size: 14px;
-    letter-spacing: .06em;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: .16em;
+    text-transform: uppercase;
     border: 1px solid var(--e-texte, #241F19);
-    background: none;
+    border-radius: 0;
+    background: transparent;
     color: var(--e-texte, #241F19);
     cursor: pointer;
-    transition: background .25s ease, color .25s ease, border-color .25s ease;
+    -webkit-tap-highlight-color: transparent;
+    transition: background .25s ease, border-color .25s ease, color .25s ease;
   }
   .e-ck__btn--plein { background: var(--e-texte, #241F19); color: #FAF6EF; }
-  .e-ck__btn--plein:hover { background: #3E362B; }
+  .e-ck__btn--plein:hover { background: #3E362B; border-color: #3E362B; }
   .e-ck__btn--vide:hover { background: rgba(36, 31, 25, .06); }
-  .e-ck__btn--nu {
-    border-color: transparent;
-    padding: 0 8px;
-    color: #6E655A;
-    text-decoration: underline;
-    text-underline-offset: 4px;
-  }
-  .e-ck__btn--nu:hover { color: var(--e-texte, #241F19); }
+  .e-ck__btn:focus-visible { outline: 2px solid var(--e-laiton, #8A6220); outline-offset: 3px; }
 
-  .e-ck__choix { display: none; margin-top: 28px; border-top: 1px solid var(--e-trait, rgba(36, 31, 25, .18)); }
-  .e-ck[data-choix] .e-ck__choix { display: block; }
-  .e-ck__ligne {
-    display: flex;
-    align-items: flex-start;
-    gap: 18px;
-    padding: 20px 0;
-    border-bottom: 1px solid var(--e-trait, rgba(36, 31, 25, .18));
-  }
-  .e-ck__ligne:last-child { border-bottom: none; }
-  .e-ck__nom { font-family: var(--e-serif, Marcellus, Georgia, serif); font-size: 18px; margin: 0 0 4px; }
-  .e-ck__note { font-size: 14px; font-weight: 300; line-height: 1.55; color: #6E655A; margin: 0; }
-  .e-ck__fige { font-size: 13px; letter-spacing: .06em; text-transform: uppercase; color: #8A8073; white-space: nowrap; padding-top: 4px; }
-
-  .e-ck__bascule {
-    position: relative;
-    flex: 0 0 auto;
-    width: 46px;
-    height: 26px;
-    margin-top: 2px;
-    border: 1px solid var(--e-trait, rgba(36, 31, 25, .18));
-    border-radius: 26px;
-    background: #E4DCCE;
-    cursor: pointer;
-    transition: background .25s ease, border-color .25s ease;
-  }
-  .e-ck__bascule::after {
-    content: '';
-    position: absolute;
-    top: 3px;
-    left: 3px;
-    width: 18px;
-    height: 18px;
-    border-radius: 50%;
-    background: #FAF6EF;
-    box-shadow: 0 1px 3px rgba(36, 31, 25, .25);
-    transition: transform .25s cubic-bezier(.2, .7, .3, 1);
-  }
-  .e-ck__bascule[aria-checked='true'] { background: var(--e-laiton, #8A6220); border-color: var(--e-laiton, #8A6220); }
-  .e-ck__bascule[aria-checked='true']::after { transform: translateX(20px); }
-  .e-ck__bascule:focus-visible { outline: 2px solid var(--e-laiton, #8A6220); outline-offset: 3px; }
-
+  /* Mobile : une vraie feuille en bas d'écran, comme sur les sites des grandes
+     maisons (Raji, 2026-10-04 : « plus haut, il est beaucoup trop petit, le client
+     ne fait pas attention »). Titre, phrase, puis les deux boutons à parts
+     égales, 52 px de haut. Environ un quart d'écran : la version du 2026-10-01, qui
+     en prenait la moitié, faisait fuir. Le bas recule de la barre système de l'iPhone. */
   @media (max-width: 720px) {
-    .e-ck { padding: 0; }
     .e-ck__boite {
-      max-height: 86svh;
-      overflow-y: auto;
-      overscroll-behavior: contain;
-      -webkit-overflow-scrolling: touch;
-      padding: 24px 20px calc(24px + env(safe-area-inset-bottom));
-      border-left: none;
-      border-right: none;
-      border-bottom: none;
-      box-shadow: 0 -18px 44px rgba(36, 31, 25, .18);
+      flex-direction: column;
+      align-items: stretch;
+      gap: 22px;
+      padding: 32px 24px calc(26px + env(safe-area-inset-bottom));
+      text-align: center;
     }
-    .e-ck__sur { margin-bottom: 8px; }
-    .e-ck__titre { font-size: 22px; line-height: 1.2; }
-    .e-ck__texte { font-size: 14px; line-height: 1.6; }
-    .e-ck__actions { flex-direction: column; align-items: stretch; gap: 10px; margin-top: 20px; }
-    .e-ck__btn { width: 100%; height: 52px; }
-    .e-ck__btn--nu { height: 44px; }
-    .e-ck__choix { margin-top: 20px; }
-    .e-ck__ligne { padding: 16px 0; gap: 14px; }
-    .e-ck__nom { font-size: 17px; }
-    .e-ck__note { font-size: 13px; }
-    .e-ck__ligne:first-child { flex-direction: column-reverse; align-items: flex-start; gap: 6px; }
-    .e-ck__fige { font-size: 11px; padding-top: 0; }
-    .e-ck__bascule { width: 52px; height: 30px; }
-    .e-ck__bascule::after { width: 22px; height: 22px; }
-    .e-ck__bascule[aria-checked='true']::after { transform: translateX(22px); }
+    .e-ck__corps { max-width: none; }
+    .e-ck__titre { margin-bottom: 8px; font-size: 23px; }
+    .e-ck__texte { font-size: 15px; max-width: 34em; margin: 0 auto; }
+    .e-ck__actions { gap: 10px; margin-left: 0; }
+    .e-ck__btn { flex: 1 1 0; min-width: 0; height: 52px; padding: 0 12px; letter-spacing: .14em; }
   }
 </style>
 
-<div class="e-ck" id="e-ck" role="dialog" aria-modal="false" aria-labelledby="e-ck-titre" aria-describedby="e-ck-texte">
+<div class="e-ck" id="e-ck" role="dialog" aria-modal="false" aria-labelledby="e-ck-titre">
   <div class="e-ck__boite">
-    <p class="e-ck__sur">Votre vie privée</p>
-    <h2 class="e-ck__titre" id="e-ck-titre">Vous choisissez ce que nous mesurons</h2>
-    <p class="e-ck__texte" id="e-ck-texte">
-      Certains cookies font marcher la boutique : votre panier, votre commande. Les autres nous
-      disent ce qui vous intéresse. Vous gardez la main, et vous pouvez changer d'avis quand vous
-      voulez depuis notre <a href="/policies/privacy-policy">politique de confidentialité</a>.
-    </p>
-
-    <div class="e-ck__actions">
-      <button type="button" class="e-ck__btn e-ck__btn--plein" data-ck="tout">Tout accepter</button>
-      <button type="button" class="e-ck__btn e-ck__btn--vide" data-ck="rien">Tout refuser</button>
-      <button type="button" class="e-ck__btn e-ck__btn--nu" data-ck="ouvrir">Choisir</button>
+    <div class="e-ck__corps">
+      <p class="e-ck__titre" id="e-ck-titre">Cookies</p>
+      <p class="e-ck__texte">Avec votre accord, nos cookies améliorent le site et nous aident à vous proposer des luminaires qui vous ressemblent. <a href="/policies/privacy-policy">En savoir plus</a></p>
     </div>
-
-    <div class="e-ck__choix">
-      <div class="e-ck__ligne">
-        <span class="e-ck__fige">Toujours actifs</span>
-        <div>
-          <h3 class="e-ck__nom">Nécessaires</h3>
-          <p class="e-ck__note">Panier, connexion, paiement, sécurité. Sans eux, la commande ne passe pas.</p>
-        </div>
-      </div>
-
-      <div class="e-ck__ligne">
-        <span class="e-ck__bascule" role="switch" tabindex="0" aria-checked="false" data-ck-cat="analytics" aria-labelledby="e-ck-nom-mesure"></span>
-        <div>
-          <h3 class="e-ck__nom" id="e-ck-nom-mesure">Mesure d'audience</h3>
-          <p class="e-ck__note">Les pages vues, le temps passé, ce qui bloque. C'est ce qui nous dit quoi corriger.</p>
-        </div>
-      </div>
-
-      <div class="e-ck__ligne">
-        <span class="e-ck__bascule" role="switch" tabindex="0" aria-checked="false" data-ck-cat="preferences" aria-labelledby="e-ck-nom-prefs"></span>
-        <div>
-          <h3 class="e-ck__nom" id="e-ck-nom-prefs">Préférences</h3>
-          <p class="e-ck__note">Votre langue, votre pays de livraison, ce que vous avez déjà regardé.</p>
-        </div>
-      </div>
-
-      <div class="e-ck__ligne">
-        <span class="e-ck__bascule" role="switch" tabindex="0" aria-checked="false" data-ck-cat="marketing" aria-labelledby="e-ck-nom-pub"></span>
-        <div>
-          <h3 class="e-ck__nom" id="e-ck-nom-pub">Publicité</h3>
-          <p class="e-ck__note">Nous permet de ne pas vous montrer deux fois la même annonce, et de savoir si elle a servi.</p>
-        </div>
-      </div>
-
-      <div class="e-ck__actions">
-        <button type="button" class="e-ck__btn e-ck__btn--plein" data-ck="enregistrer">Enregistrer mes choix</button>
-      </div>
+    <div class="e-ck__actions">
+      <button type="button" class="e-ck__btn e-ck__btn--vide" data-ck="rien">Refuser</button>
+      <button type="button" class="e-ck__btn e-ck__btn--plein" data-ck="tout">Accepter</button>
     </div>
   </div>
 </div>
@@ -224,7 +177,6 @@
     var boite = document.getElementById('e-ck');
     if (!boite) return;
 
-    var bascules = boite.querySelectorAll('[data-ck-cat]');
     var api = null;
     var CATEGORIES = ['analytics', 'marketing', 'preferences', 'sale_of_data'];
     var MEMOIRE = 'estrora_cookies_v1';
@@ -234,54 +186,41 @@
     var dejaRepondu = false;
     try { dejaRepondu = localStorage.getItem(MEMOIRE) === '1'; } catch (e) {}
 
-    function etat(cat) {
-      var b = boite.querySelector('[data-ck-cat="' + cat + '"]');
-      return b ? b.getAttribute('aria-checked') === 'true' : false;
+    // Un toucher sur ce bandeau ne doit pas atteindre Klaviyo : son popup se ferme a
+    // tout clic hors de lui, et une fermeture le fait taire 30 jours. Mesure du
+    // 2026-09-27 : sans ce garde, le choix des cookies inscrivait le popup dans
+    // `disabledForms` et il ne revenait plus. Les ecouteurs du bandeau lui-meme
+    // (plus bas, sur `boite`) tournent toujours : seule la remontee est coupee.
+    ['pointerdown', 'pointerup', 'mousedown', 'mouseup', 'touchstart', 'touchend', 'click'].forEach(function (t) {
+      boite.addEventListener(t, function (e) { e.stopPropagation(); }, { passive: true });
+    });
+
+    // Le bandeau est réglé : le visiteur a choisi, ou il ne le verra pas sur cette page.
+    // Le popup Klaviyo (snippets/estrora-popup-klaviyo.liquid) part 20 s après ce signal,
+    // jamais pendant que le bandeau attend une réponse. Demande de Raji, 2026-10-04.
+    function regle() {
+      window.estroraCookiesRegles = true;
+      document.dispatchEvent(new Event('estrora:cookies-regles'));
     }
 
-    function poser(consentement) {
+    function poser(oui) {
       // sale_of_data suit la publicité : c'est la catégorie que Shopify utilise
       // pour les régions qui distinguent la revente de données.
-      var charge = {
-        analytics: consentement.analytics,
-        marketing: consentement.marketing,
-        preferences: consentement.preferences,
-        sale_of_data: consentement.marketing
-      };
+      var charge = { analytics: oui, marketing: oui, preferences: oui, sale_of_data: oui };
       if (api && typeof api.setTrackingConsent === 'function') {
         api.setTrackingConsent(charge, function () {});
       }
       try { localStorage.setItem(MEMOIRE, '1'); } catch (e) {}
       boite.removeAttribute('data-ouvert');
-      boite.removeAttribute('data-choix');
+      regle();
     }
 
     boite.addEventListener('click', function (e) {
       var cible = e.target.closest('[data-ck]');
-      if (cible) {
-        var action = cible.getAttribute('data-ck');
-        if (action === 'tout') return poser({ analytics: true, marketing: true, preferences: true });
-        if (action === 'rien') return poser({ analytics: false, marketing: false, preferences: false });
-        if (action === 'ouvrir') return boite.setAttribute('data-choix', '');
-        if (action === 'enregistrer') {
-          return poser({ analytics: etat('analytics'), marketing: etat('marketing'), preferences: etat('preferences') });
-        }
-      }
-      var bascule = e.target.closest('[data-ck-cat]');
-      if (bascule) basculer(bascule);
-    });
-
-    function basculer(b) {
-      b.setAttribute('aria-checked', b.getAttribute('aria-checked') === 'true' ? 'false' : 'true');
-    }
-
-    Array.prototype.forEach.call(bascules, function (b) {
-      b.addEventListener('keydown', function (e) {
-        if (e.key === ' ' || e.key === 'Enter') {
-          e.preventDefault();
-          basculer(b);
-        }
-      });
+      if (!cible) return;
+      var action = cible.getAttribute('data-ck');
+      if (action === 'tout') poser(true);
+      if (action === 'rien') poser(false);
     });
 
     // Rouvrir depuis un lien « Gérer les cookies » posé n'importe où dans le thème.
@@ -289,17 +228,16 @@
       if (e.target.closest('[data-e-ck-ouvrir]')) {
         e.preventDefault();
         boite.setAttribute('data-ouvert', '');
-        boite.setAttribute('data-choix', '');
       }
     });
 
     function demarrer() {
-      if (dejaRepondu) return;
-      if (!window.Shopify || !window.Shopify.loadFeatures) return;
+      if (dejaRepondu) return regle();
+      if (!window.Shopify || !window.Shopify.loadFeatures) return regle();
       window.Shopify.loadFeatures([{ name: 'consent-tracking-api', version: '0.1' }], function (erreur) {
-        if (erreur) return; // l'API n'a pas chargé : on n'affiche rien plutôt que de mentir
+        if (erreur) return regle(); // l'API n'a pas chargé : on n'affiche rien plutôt que de mentir
         api = window.Shopify.customerPrivacy;
-        if (!api) return;
+        if (!api) return regle();
         // `shouldShowBanner()` reste à true même après un choix : il décrit la
         // région du visiteur, pas sa décision. S'y fier faisait réapparaître le
         // bandeau à chaque page. La décision se lit dans currentVisitorConsent :
@@ -308,11 +246,8 @@
         var decide = CATEGORIES.some(function (k) { return actuel[k] === 'yes' || actuel[k] === 'no'; });
         if (decide) {
           try { localStorage.setItem(MEMOIRE, '1'); } catch (e) {}
-          return;
+          return regle();
         }
-        Array.prototype.forEach.call(bascules, function (b) {
-          if (actuel[b.getAttribute('data-ck-cat')] === 'yes') b.setAttribute('aria-checked', 'true');
-        });
         boite.setAttribute('data-ouvert', '');
       });
     }

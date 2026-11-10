@@ -1,0 +1,159 @@
+{%- comment -%}
+  Choix du pack sous le titre d'une fiche de sac (modèle la-fontaine-chat.com, validé par Raji le 2026-11-02).
+  - Le sac seul : prix du sac (son prix barré reste celui de la fiche).
+  - Sac + harnais : le harnais à 10 € au lieu de 19,99 €.
+  - Kit voyage : harnais et spray calmant à 10 € chacun.
+  Les 10 € sont appliqués au panier par trois remises automatiques Shopify (« Pack sac : … », « Kit voyage : … »),
+  qui demandent un sac dans le panier. Les prix barrés des packs sont la somme des prix vendus séparément.
+  Au clic sur « Ajouter au panier », le script ajoute les accessoires du pack, puis laisse le bouton ajouter le sac.
+{%- endcomment -%}
+{%- liquid
+  assign h_prod = all_products['harnais-pour-chat']
+  assign s_prod = all_products['spray-calmant-pour-chat']
+  assign sac = product.selected_or_first_available_variant
+  assign prix_sac = sac.price
+  assign packs_ok = false
+  if h_prod.variants.size > 0 and s_prod.variants.size > 0 and h_prod.available and s_prod.available
+    assign packs_ok = true
+  endif
+  assign prix_acc = 1000
+  assign h_prix = h_prod.variants.first.price
+  assign s_prix = s_prod.variants.first.price
+  assign prix_p2 = prix_sac | plus: prix_acc
+  assign prix_kit = prix_p2 | plus: prix_acc
+  assign barre_p2 = prix_sac | plus: h_prix
+  assign barre_kit = barre_p2 | plus: s_prix
+-%}
+<style>
+  variant-radios{display:none !important;}
+  .lsc-pack{max-width:600px;margin:14px 0;color:#2A2320;font-family:inherit;}
+  .lsc-pack *{box-sizing:border-box;letter-spacing:normal;}
+  .lsc-pack__titre{margin:0 0 10px;font-size:14px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;}
+  .lsc-pack__liste{display:flex;flex-direction:column;gap:10px;}
+  .lsc-pack__choix{position:relative;display:flex;align-items:center;gap:12px;width:100%;text-align:left;cursor:pointer;background:#fff;border:2px solid #EEDCD8;border-radius:14px;padding:14px 14px;font:inherit;color:inherit;transition:border-color .15s,background .15s,box-shadow .15s;}
+  .lsc-pack__choix:hover{border-color:#F7888A;}
+  .lsc-pack__choix[aria-checked="true"]{border-color:#F7888A;background:#FFF1EF;box-shadow:0 12px 30px -20px rgba(232,93,104,.6);}
+  .lsc-pack__choix:focus-visible{outline:3px solid rgba(247,136,138,.5);outline-offset:2px;}
+  .lsc-pack__rond{flex:0 0 auto;width:20px;height:20px;border-radius:50%;border:2px solid #D9C3BE;background:#fff;position:relative;}
+  .lsc-pack__choix[aria-checked="true"] .lsc-pack__rond{border-color:#F7888A;}
+  .lsc-pack__choix[aria-checked="true"] .lsc-pack__rond::after{content:"";position:absolute;inset:3px;border-radius:50%;background:#F7888A;}
+  .lsc-pack__texte{flex:1 1 auto;min-width:0;}
+  .lsc-pack__nom{display:block;font-size:16px;font-weight:700;line-height:1.25;}
+  .lsc-pack__detail{display:block;margin-top:3px;font-size:13px;line-height:1.35;color:#6E625D;}
+  .lsc-pack__vignettes{display:flex;gap:6px;margin-top:8px;}
+  .lsc-pack__vignettes img{width:38px;height:38px;object-fit:cover;border-radius:8px;border:1px solid #EEDCD8;background:#fff;display:block;}
+  .lsc-pack__prix{flex:0 0 auto;text-align:right;}
+  .lsc-pack__prix strong{display:block;font-size:18px;font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap;}
+  .lsc-pack__prix s{display:block;font-size:12px;color:#9A8D89;font-variant-numeric:tabular-nums;white-space:nowrap;}
+  .lsc-pack__badge{position:absolute;top:-11px;right:14px;background:#2A2320;color:#fff;font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:20px;white-space:nowrap;}
+  @media screen and (max-width:420px){
+    .lsc-pack__choix{padding:13px 12px;gap:10px;}
+    .lsc-pack__nom{font-size:15px;}
+    .lsc-pack__prix strong{font-size:17px;}
+  }
+</style>
+<div class="lsc-pack" role="radiogroup" aria-labelledby="lsc-pack-titre-{{ section.id }}">
+  <p class="lsc-pack__titre" id="lsc-pack-titre-{{ section.id }}">Choisissez votre pack</p>
+  <div class="lsc-pack__liste">
+    <button type="button" class="lsc-pack__choix" role="radio" aria-checked="{% if packs_ok %}false{% else %}true{% endif %}" data-pack="seul">
+      <span class="lsc-pack__rond" aria-hidden="true"></span>
+      <span class="lsc-pack__texte">
+        <span class="lsc-pack__nom">Le sac seul</span>
+        <span class="lsc-pack__detail">Votre sac, prêt à partir</span>
+      </span>
+      <span class="lsc-pack__prix">
+        <strong>{{ prix_sac | money }}</strong>
+        {%- if sac.compare_at_price > prix_sac -%}<s>{{ sac.compare_at_price | money }}</s>{%- endif -%}
+      </span>
+    </button>
+    {%- if packs_ok -%}
+      <button type="button" class="lsc-pack__choix" role="radio" aria-checked="false" data-pack="harnais">
+        <span class="lsc-pack__rond" aria-hidden="true"></span>
+        <span class="lsc-pack__texte">
+          <span class="lsc-pack__nom">Sac + harnais</span>
+          <span class="lsc-pack__detail">Le harnais à {{ prix_acc | money_without_trailing_zeros }} au lieu de {{ h_prix | money }}</span>
+          <span class="lsc-pack__vignettes">
+            {{ h_prod.featured_image | image_url: width: 120 | image_tag: loading: 'lazy', alt: h_prod.title, width: 38, height: 38 }}
+          </span>
+        </span>
+        <span class="lsc-pack__prix">
+          <strong>{{ prix_p2 | money }}</strong>
+          <s>{{ barre_p2 | money }}</s>
+        </span>
+      </button>
+      <button type="button" class="lsc-pack__choix" role="radio" aria-checked="true" data-pack="kit">
+        <span class="lsc-pack__badge">Meilleure offre</span>
+        <span class="lsc-pack__rond" aria-hidden="true"></span>
+        <span class="lsc-pack__texte">
+          <span class="lsc-pack__nom">Kit voyage</span>
+          <span class="lsc-pack__detail">Harnais et spray calmant à {{ prix_acc | money_without_trailing_zeros }} chacun au lieu de {{ h_prix | money }}</span>
+          <span class="lsc-pack__vignettes">
+            {{ h_prod.featured_image | image_url: width: 120 | image_tag: loading: 'lazy', alt: h_prod.title, width: 38, height: 38 }}
+            {{ s_prod.featured_image | image_url: width: 120 | image_tag: loading: 'lazy', alt: s_prod.title, width: 38, height: 38 }}
+          </span>
+        </span>
+        <span class="lsc-pack__prix">
+          <strong>{{ prix_kit | money }}</strong>
+          <s>{{ barre_kit | money }}</s>
+        </span>
+      </button>
+    {%- endif -%}
+  </div>
+</div>
+{%- if packs_ok -%}
+<script>
+  (function () {
+    var bloc = document.querySelector('.lsc-pack');
+    if (!bloc || bloc.dataset.pret) return;
+    bloc.dataset.pret = '1';
+    var choix = bloc.querySelectorAll('.lsc-pack__choix');
+    var HARNAIS = { id: {{ h_prod.variants.first.id }}, quantity: 1 };
+    var SPRAY = { id: {{ s_prod.variants.first.id }}, quantity: 1 };
+    var CONTENU = { seul: [], harnais: [HARNAIS], kit: [HARNAIS, SPRAY] };
+
+    function choisir(c) {
+      for (var i = 0; i < choix.length; i++) choix[i].setAttribute('aria-checked', 'false');
+      c.setAttribute('aria-checked', 'true');
+    }
+    for (var i = 0; i < choix.length; i++) {
+      (function (c) {
+        c.addEventListener('click', function () { choisir(c); });
+      })(choix[i]);
+    }
+    function packChoisi() {
+      var c = bloc.querySelector('.lsc-pack__choix[aria-checked="true"]');
+      return c ? c.getAttribute('data-pack') : 'seul';
+    }
+
+    // Au clic sur « Ajouter au panier » : on ajoute d'abord les accessoires du pack (une seule fois par panier),
+    // puis le formulaire de la fiche ajoute le sac et ouvre le panier comme d'habitude.
+    document.addEventListener('click', function (e) {
+      var bouton = e.target.closest ? e.target.closest('.product-form__submit,button[name="add"],[type="submit"]') : null;
+      if (!bouton) return;
+      var form = bouton.closest ? bouton.closest('form[action*="/cart/add"]') : null;
+      if (!form) return;
+      var items = CONTENU[packChoisi()] || [];
+      if (!items.length) return;
+      e.preventDefault();
+      e.stopImmediatePropagation();
+      fetch('/cart.js')
+        .then(function (r) { return r.json(); })
+        .then(function (panier) {
+          var deja = {};
+          (panier.items || []).forEach(function (l) { deja[l.variant_id] = 1; });
+          var aAjouter = items.filter(function (it) { return !deja[it.id]; });
+          if (!aAjouter.length) return;
+          return fetch('/cart/add.js', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ items: aAjouter })
+          });
+        })
+        .then(function () {
+          if (form.requestSubmit) { form.requestSubmit(bouton); } else { window.location.href = '/cart'; }
+        })
+        .catch(function () { window.location.href = '/cart'; });
+    }, true);
+  })();
+</script>
+{%- endif -%}

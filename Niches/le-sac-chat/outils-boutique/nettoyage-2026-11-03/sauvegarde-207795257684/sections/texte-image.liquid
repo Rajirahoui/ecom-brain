@@ -1,0 +1,713 @@
+{% comment %}
+  Section Texte & Image V2 - styles scopés par section.id
+  Desktop et Mobile sont 100% indépendants
+{% endcomment %}
+
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+  /* ===== DESKTOP UNIQUEMENT ===== */
+  @media screen and (min-width: 769px) {
+    #section-tiv2-{{ section.id }} {
+      width: 100%;
+      overflow: hidden;
+      padding-top: {{ section.settings.section_padding_top }}px;
+      padding-bottom: {{ section.settings.section_padding_bottom }}px;
+      padding-left: 20px;
+      padding-right: 20px;
+      box-sizing: border-box;
+    }
+
+    #section-tiv2-{{ section.id }} .tiv2-wrapper {
+      max-width: {{ section.settings.section_width }}px;
+      margin: 0 auto;
+      border-radius: {{ section.settings.border_radius }}px;
+      overflow: hidden;
+      box-shadow: {% if section.settings.add_shadow %}0 4px 20px rgba(0,0,0,0.1){% else %}none{% endif %};
+    }
+
+    #section-tiv2-{{ section.id }} .tiv2-mobile-title {
+      display: none;
+    }
+
+    #section-tiv2-{{ section.id }} .tiv2-container {
+      display: flex;
+      flex-direction: row;
+      min-height: {{ section.settings.min_height }}px;
+    }
+
+    #section-tiv2-{{ section.id }} .tiv2-container.reverse-desktop {
+      flex-direction: row-reverse;
+    }
+
+    #section-tiv2-{{ section.id }} .tiv2-image-col {
+      flex: 1;
+      min-width: 0;
+      position: relative;
+      overflow: hidden;
+    }
+
+    #section-tiv2-{{ section.id }} .tiv2-image-col img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    #section-tiv2-{{ section.id }} .tiv2-text-col {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: {{ section.settings.text_padding_top }}px {{ section.settings.text_padding_sides }}px;
+      background-color: {{ section.settings.bg_color }};
+      box-sizing: border-box;
+    }
+
+    #section-tiv2-{{ section.id }} .tiv2-text-inner {
+      max-width: 600px;
+      width: 100%;
+    }
+
+    #section-tiv2-{{ section.id }} .tiv2-text-inner h2 {
+      font-size: {{ section.settings.title_font_size }}px;
+      font-weight: 700;
+      margin: 0 0 30px;
+      line-height: 1.2;
+      text-transform: uppercase;
+      color: {{ section.settings.title_color }};
+      font-family: 'Quicksand', sans-serif;
+    }
+
+    #section-tiv2-{{ section.id }} .tiv2-text-inner .tiv2-description {
+      font-size: {{ section.settings.text_font_size }}px;
+      margin: 0 0 40px;
+      line-height: 1.8;
+      color: {{ section.settings.text_color }};
+      font-family: 'Quicksand', sans-serif;
+    }
+
+    #section-tiv2-{{ section.id }} .tiv2-text-inner .tiv2-description strong {
+      font-weight: 700;
+    }
+
+    #section-tiv2-{{ section.id }} .tiv2-btn {
+      display: inline-block;
+      padding: {{ section.settings.btn_padding_top }}px {{ section.settings.btn_padding_left }}px;
+      background-color: {{ section.settings.button_bg_color }};
+      color: {{ section.settings.button_text_color }};
+      text-decoration: none;
+      text-transform: uppercase;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      transition: all 0.3s ease;
+      border: 2px solid {{ section.settings.button_bg_color }};
+      font-size: {{ section.settings.btn_font_size }}px;
+      font-family: 'Quicksand', sans-serif;
+      border-radius: {{ section.settings.btn_border_radius }}px;
+    }
+
+    #section-tiv2-{{ section.id }} .tiv2-btn:hover {
+      background-color: transparent;
+      color: {{ section.settings.button_bg_color }};
+    }
+  }
+
+  /* ===== MOBILE UNIQUEMENT ===== */
+  @media screen and (max-width: 768px) {
+    #section-tiv2-{{ section.id }} {
+      width: 100%;
+      overflow: hidden;
+      padding-top: {{ section.settings.section_padding_top_mobile }}px;
+      padding-bottom: {{ section.settings.section_padding_bottom_mobile }}px;
+      padding-left: 15px;
+      padding-right: 15px;
+      box-sizing: border-box;
+    }
+
+    #section-tiv2-{{ section.id }} .tiv2-wrapper {
+      max-width: 100%;
+      margin: 0 auto;
+      border-radius: {{ section.settings.border_radius_mobile }}px;
+      overflow: hidden;
+      box-shadow: {% if section.settings.add_shadow_mobile %}0 4px 20px rgba(0,0,0,0.1){% else %}none{% endif %};
+    }
+
+    #section-tiv2-{{ section.id }} .tiv2-mobile-title {
+      display: block;
+      background-color: {{ section.settings.bg_color_mobile }};
+      padding: {{ section.settings.mobile_title_padding_top }}px 20px {{ section.settings.mobile_title_padding_bottom }}px;
+    }
+
+    #section-tiv2-{{ section.id }} .tiv2-mobile-title h2 {
+      font-size: {{ section.settings.title_font_size_mobile }}px;
+      font-weight: 700;
+      margin: 0;
+      line-height: 1.2;
+      text-transform: uppercase;
+      color: {{ section.settings.title_color_mobile }};
+      font-family: 'Quicksand', sans-serif;
+    }
+
+    #section-tiv2-{{ section.id }} .tiv2-text-inner h2 {
+      display: none;
+    }
+
+    #section-tiv2-{{ section.id }} .tiv2-container {
+      display: flex;
+      flex-direction: column;
+      min-height: auto;
+    }
+
+    #section-tiv2-{{ section.id }} .tiv2-image-col {
+      min-height: {{ section.settings.image_min_height_mobile }}px;
+      width: 100%;
+      position: relative;
+      overflow: hidden;
+      border-radius: {{ section.settings.image_border_radius_mobile }}px;
+    }
+
+    #section-tiv2-{{ section.id }} .tiv2-image-col img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    #section-tiv2-{{ section.id }} .tiv2-text-col {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: {{ section.settings.text_padding_top_mobile }}px {{ section.settings.text_padding_sides_mobile }}px;
+      background-color: {{ section.settings.bg_color_mobile }};
+      box-sizing: border-box;
+    }
+
+    #section-tiv2-{{ section.id }} .tiv2-text-inner {
+      width: 100%;
+    }
+
+    #section-tiv2-{{ section.id }} .tiv2-text-inner .tiv2-description {
+      font-size: {{ section.settings.text_font_size_mobile }}px;
+      margin: 0 0 30px;
+      line-height: 1.8;
+      color: {{ section.settings.text_color_mobile }};
+      font-family: 'Quicksand', sans-serif;
+    }
+
+    #section-tiv2-{{ section.id }} .tiv2-text-inner .tiv2-description strong {
+      font-weight: 700;
+    }
+
+    #section-tiv2-{{ section.id }} .tiv2-btn {
+      display: inline-block;
+      padding: {{ section.settings.btn_padding_top_mobile }}px {{ section.settings.btn_padding_left_mobile }}px;
+      background-color: {{ section.settings.button_bg_color_mobile }};
+      color: {{ section.settings.button_text_color_mobile }};
+      text-decoration: none;
+      text-transform: uppercase;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      transition: all 0.3s ease;
+      border: 2px solid {{ section.settings.button_bg_color_mobile }};
+      font-size: {{ section.settings.btn_font_size_mobile }}px;
+      font-family: 'Quicksand', sans-serif;
+      border-radius: {{ section.settings.btn_border_radius_mobile }}px;
+    }
+
+    #section-tiv2-{{ section.id }} .tiv2-btn:hover {
+      background-color: transparent;
+      color: {{ section.settings.button_bg_color_mobile }};
+    }
+  }
+</style>
+
+<section id="section-tiv2-{{ section.id }}">
+  <div class="tiv2-wrapper">
+
+    {% if section.settings.title != blank %}
+      <div class="tiv2-mobile-title">
+        <h2>{{ section.settings.title }}</h2>
+      </div>
+    {% endif %}
+
+    <div class="tiv2-container {% if section.settings.layout_desktop == 'text_first' %}reverse-desktop{% endif %}">
+
+      <div class="tiv2-image-col">
+        {% if section.settings.image %}
+          {{ section.settings.image | image_url: width: 1200 | image_tag: loading: 'lazy' }}
+        {% else %}
+          {{ 'lifestyle-1' | placeholder_svg_tag: 'placeholder-svg' }}
+        {% endif %}
+      </div>
+
+      <div class="tiv2-text-col">
+        <div class="tiv2-text-inner">
+          {% if section.settings.title != blank %}
+            <h2>{{ section.settings.title }}</h2>
+          {% endif %}
+
+          {% if section.settings.description != blank %}
+            <div class="tiv2-description">{{ section.settings.description }}</div>
+          {% endif %}
+
+          {% if section.settings.button_text != blank and section.settings.button_url != blank %}
+            <a href="{{ section.settings.button_url }}" class="tiv2-btn">
+              {{ section.settings.button_text }}
+            </a>
+          {% endif %}
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Texte & Image V2",
+  "settings": [
+    {
+      "type": "header",
+      "content": "━━━━ DESKTOP ━━━━"
+    },
+    {
+      "type": "header",
+      "content": "Mise en page Desktop"
+    },
+    {
+      "type": "select",
+      "id": "layout_desktop",
+      "label": "Disposition",
+      "options": [
+        { "value": "image_first", "label": "Image à gauche, Texte à droite" },
+        { "value": "text_first", "label": "Texte à gauche, Image à droite" }
+      ],
+      "default": "image_first"
+    },
+    {
+      "type": "range",
+      "id": "section_width",
+      "min": 800,
+      "max": 1600,
+      "step": 50,
+      "unit": "px",
+      "label": "Largeur maximale",
+      "default": 1400
+    },
+    {
+      "type": "range",
+      "id": "min_height",
+      "min": 300,
+      "max": 800,
+      "step": 50,
+      "unit": "px",
+      "label": "Hauteur minimale",
+      "default": 500
+    },
+    {
+      "type": "range",
+      "id": "section_padding_top",
+      "min": 0,
+      "max": 150,
+      "step": 5,
+      "unit": "px",
+      "label": "Espacement haut",
+      "default": 40
+    },
+    {
+      "type": "range",
+      "id": "section_padding_bottom",
+      "min": 0,
+      "max": 150,
+      "step": 5,
+      "unit": "px",
+      "label": "Espacement bas",
+      "default": 40
+    },
+    {
+      "type": "range",
+      "id": "text_padding_top",
+      "min": 20,
+      "max": 100,
+      "step": 5,
+      "unit": "px",
+      "label": "Padding vertical colonne texte",
+      "default": 50
+    },
+    {
+      "type": "range",
+      "id": "text_padding_sides",
+      "min": 20,
+      "max": 120,
+      "step": 5,
+      "unit": "px",
+      "label": "Padding horizontal colonne texte",
+      "default": 60
+    },
+    {
+      "type": "range",
+      "id": "border_radius",
+      "min": 0,
+      "max": 50,
+      "step": 1,
+      "unit": "px",
+      "label": "Rondeur des coins",
+      "default": 0
+    },
+    {
+      "type": "checkbox",
+      "id": "add_shadow",
+      "label": "Ajouter une ombre",
+      "default": false
+    },
+    {
+      "type": "header",
+      "content": "Contenu"
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Image"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Titre",
+      "default": "LE SAC CABINE PRATIQUE ACCEPTÉ PARTOUT"
+    },
+    {
+      "type": "html",
+      "id": "description",
+      "label": "Description (HTML libre)",
+      "default": "<p>Découvrez le <strong>sac à dos cabine parfait</strong> pour vos escapades en avion ! Compact, pratique et conforme aux normes des compagnies comme EasyJet ou Ryanair, il vous permet de voyager léger sans compromis.</p>"
+    },
+    {
+      "type": "text",
+      "id": "button_text",
+      "label": "Texte du bouton",
+      "default": "DÉCOUVREZ NOS SACS"
+    },
+    {
+      "type": "url",
+      "id": "button_url",
+      "label": "Lien du bouton"
+    },
+    {
+      "type": "header",
+      "content": "Typographie Desktop"
+    },
+    {
+      "type": "range",
+      "id": "title_font_size",
+      "min": 24,
+      "max": 80,
+      "step": 2,
+      "unit": "px",
+      "label": "Taille du titre",
+      "default": 48
+    },
+    {
+      "type": "range",
+      "id": "text_font_size",
+      "min": 12,
+      "max": 24,
+      "step": 1,
+      "unit": "px",
+      "label": "Taille du texte",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "btn_font_size",
+      "min": 10,
+      "max": 24,
+      "step": 1,
+      "unit": "px",
+      "label": "Taille police bouton",
+      "default": 14
+    },
+    {
+      "type": "header",
+      "content": "Bouton Desktop"
+    },
+    {
+      "type": "range",
+      "id": "btn_padding_top",
+      "min": 5,
+      "max": 35,
+      "step": 1,
+      "unit": "px",
+      "label": "Espacement vertical bouton",
+      "default": 18
+    },
+    {
+      "type": "range",
+      "id": "btn_padding_left",
+      "min": 20,
+      "max": 80,
+      "step": 5,
+      "unit": "px",
+      "label": "Espacement horizontal bouton",
+      "default": 45
+    },
+    {
+      "type": "range",
+      "id": "btn_border_radius",
+      "min": 0,
+      "max": 50,
+      "step": 1,
+      "unit": "px",
+      "label": "Rondeur coins bouton",
+      "default": 0
+    },
+    {
+      "type": "header",
+      "content": "Couleurs Desktop"
+    },
+    {
+      "type": "color",
+      "id": "bg_color",
+      "label": "Couleur de fond",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "title_color",
+      "label": "Couleur du titre",
+      "default": "#000000"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Couleur du texte",
+      "default": "#333333"
+    },
+    {
+      "type": "color",
+      "id": "button_bg_color",
+      "label": "Couleur fond bouton",
+      "default": "#000000"
+    },
+    {
+      "type": "color",
+      "id": "button_text_color",
+      "label": "Couleur texte bouton",
+      "default": "#ffffff"
+    },
+    {
+      "type": "header",
+      "content": "━━━━ MOBILE ━━━━"
+    },
+    {
+      "type": "header",
+      "content": "Mise en page Mobile"
+    },
+    {
+      "type": "range",
+      "id": "section_padding_top_mobile",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "unit": "px",
+      "label": "Espacement haut",
+      "default": 20
+    },
+    {
+      "type": "range",
+      "id": "section_padding_bottom_mobile",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "unit": "px",
+      "label": "Espacement bas",
+      "default": 20
+    },
+    {
+      "type": "range",
+      "id": "image_border_radius_mobile",
+      "min": 0,
+      "max": 50,
+      "step": 1,
+      "unit": "px",
+      "label": "Rondeur des coins de l'image",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "image_min_height_mobile",
+      "min": 150,
+      "max": 600,
+      "step": 10,
+      "unit": "px",
+      "label": "Hauteur minimale image",
+      "default": 300
+    },
+    {
+      "type": "range",
+      "id": "mobile_title_padding_top",
+      "min": 0,
+      "max": 60,
+      "step": 5,
+      "unit": "px",
+      "label": "Espacement haut du titre",
+      "default": 25
+    },
+    {
+      "type": "range",
+      "id": "mobile_title_padding_bottom",
+      "min": 0,
+      "max": 60,
+      "step": 5,
+      "unit": "px",
+      "label": "Espacement bas du titre",
+      "default": 15
+    },
+    {
+      "type": "range",
+      "id": "text_padding_top_mobile",
+      "min": 10,
+      "max": 80,
+      "step": 5,
+      "unit": "px",
+      "label": "Padding vertical colonne texte",
+      "default": 30
+    },
+    {
+      "type": "range",
+      "id": "text_padding_sides_mobile",
+      "min": 10,
+      "max": 60,
+      "step": 5,
+      "unit": "px",
+      "label": "Padding horizontal colonne texte",
+      "default": 20
+    },
+    {
+      "type": "range",
+      "id": "border_radius_mobile",
+      "min": 0,
+      "max": 50,
+      "step": 1,
+      "unit": "px",
+      "label": "Rondeur des coins",
+      "default": 0
+    },
+    {
+      "type": "checkbox",
+      "id": "add_shadow_mobile",
+      "label": "Ajouter une ombre",
+      "default": false
+    },
+    {
+      "type": "header",
+      "content": "Typographie Mobile"
+    },
+    {
+      "type": "range",
+      "id": "title_font_size_mobile",
+      "min": 20,
+      "max": 60,
+      "step": 2,
+      "unit": "px",
+      "label": "Taille du titre",
+      "default": 32
+    },
+    {
+      "type": "range",
+      "id": "text_font_size_mobile",
+      "min": 12,
+      "max": 20,
+      "step": 1,
+      "unit": "px",
+      "label": "Taille du texte",
+      "default": 15
+    },
+    {
+      "type": "range",
+      "id": "btn_font_size_mobile",
+      "min": 10,
+      "max": 20,
+      "step": 1,
+      "unit": "px",
+      "label": "Taille police bouton",
+      "default": 13
+    },
+    {
+      "type": "header",
+      "content": "Bouton Mobile"
+    },
+    {
+      "type": "range",
+      "id": "btn_padding_top_mobile",
+      "min": 5,
+      "max": 30,
+      "step": 1,
+      "unit": "px",
+      "label": "Espacement vertical bouton",
+      "default": 15
+    },
+    {
+      "type": "range",
+      "id": "btn_padding_left_mobile",
+      "min": 20,
+      "max": 60,
+      "step": 5,
+      "unit": "px",
+      "label": "Espacement horizontal bouton",
+      "default": 35
+    },
+    {
+      "type": "range",
+      "id": "btn_border_radius_mobile",
+      "min": 0,
+      "max": 50,
+      "step": 1,
+      "unit": "px",
+      "label": "Rondeur coins bouton",
+      "default": 0
+    },
+    {
+      "type": "header",
+      "content": "Couleurs Mobile"
+    },
+    {
+      "type": "color",
+      "id": "bg_color_mobile",
+      "label": "Couleur de fond",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "title_color_mobile",
+      "label": "Couleur du titre",
+      "default": "#000000"
+    },
+    {
+      "type": "color",
+      "id": "text_color_mobile",
+      "label": "Couleur du texte",
+      "default": "#333333"
+    },
+    {
+      "type": "color",
+      "id": "button_bg_color_mobile",
+      "label": "Couleur fond bouton",
+      "default": "#000000"
+    },
+    {
+      "type": "color",
+      "id": "button_text_color_mobile",
+      "label": "Couleur texte bouton",
+      "default": "#ffffff"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Texte & Image V2"
+    }
+  ]
+}
+{% endschema %}

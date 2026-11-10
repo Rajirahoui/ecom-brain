@@ -1,0 +1,9 @@
+{
+  "sections": {
+    "main": {
+      "type": "estrora-page",
+      "settings": {}
+    }
+  },
+  "order": ["main"]
+}

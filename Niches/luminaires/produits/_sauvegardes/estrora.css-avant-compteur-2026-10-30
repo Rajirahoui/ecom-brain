@@ -1,0 +1,2477 @@
+:root{
+  --e-fond:#E9E3D8; --e-texte:#241F19; --e-laiton:#8A6220; --e-laiton-fonce:#5E4214;
+  --e-serif:Marcellus,Georgia,serif; --e-sans:Jost,'Helvetica Neue',sans-serif;
+  --e-max:1280px; --e-trait:rgba(36,31,25,.18);
+}
+.estrora{color:var(--e-texte);font-family:var(--e-sans);font-weight:300;line-height:1.6}
+.estrora h2,.estrora h3{font-family:var(--e-serif);font-weight:400;letter-spacing:.01em;margin:0}
+.estrora a{color:var(--e-laiton);text-decoration:none}
+.estrora a:hover{color:var(--e-laiton-fonce)}
+.estrora-wrap{max-width:var(--e-max);margin:0 auto;padding:0 24px}
+.estrora-sur{font-size:12px;letter-spacing:.16em;text-transform:uppercase;opacity:.65;margin:0 0 12px}
+
+/* ============ ANIMATIONS DE LA MAQUETTE ============ */
+@keyframes e-rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@keyframes e-breathe{0%,100%{opacity:.82}50%{opacity:1}}
+@keyframes e-drop{from{opacity:0;transform:translateY(-10px)}to{opacity:1;transform:none}}
+@keyframes e-slide{from{transform:translateX(100%)}to{transform:none}}
+@keyframes e-fade{from{opacity:0}to{opacity:1}}
+.e-rise{animation:e-rise .8s cubic-bezier(.2,.7,.3,1) both}
+.e-halo{animation:e-breathe 7s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.e-rise,.e-halo{animation:none}}
+
+/* ============ BANDEAU ============ */
+.estrora-bandeau{display:flex;justify-content:center;align-items:center;gap:40px;min-height:44px;
+  background:var(--e-texte);color:#EFE7DA;font-family:var(--e-sans);font-size:13px;
+  letter-spacing:.06em;text-transform:uppercase;padding:8px 16px;text-align:center;flex-wrap:wrap}
+.estrora-bandeau i{opacity:.35;font-style:normal}
+
+/* ============ HERO ============ */
+.estrora-hero{position:relative;min-height:720px;background:#F3EDE2;overflow:hidden;display:flex;align-items:center}
+.estrora-hero__halo{position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(circle at 68% 34%,rgba(212,166,92,.42) 0%,rgba(212,166,92,.10) 34%,rgba(243,237,226,0) 62%)}
+.estrora-hero__lampe{position:absolute;right:8%;top:0;animation-delay:.1s;max-width:42%;height:auto}
+.estrora-hero__texte{position:relative;z-index:2;display:flex;flex-direction:column;gap:30px;max-width:560px;padding:120px 0}
+.estrora-hero__sur{font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--e-laiton)}
+.estrora-hero h1{margin:0;font-family:var(--e-serif);font-weight:400;font-size:clamp(38px,5vw,66px);
+  line-height:1.08;letter-spacing:-.01em;text-wrap:pretty}
+.estrora-hero p{margin:0;font-size:19px;line-height:1.65;color:#554C41;max-width:490px}
+.e-btn{display:inline-flex;align-items:center;justify-content:center;height:54px;padding:0 38px;
+  font-family:var(--e-sans);font-size:15px;letter-spacing:.06em;cursor:pointer;
+  transition:background .25s ease,color .25s ease,border-color .25s ease}
+.e-btn--dark{background:var(--e-texte);color:#FAF6EF}
+.e-btn--dark:hover{background:#3E362B;color:#FAF6EF}
+@media (max-width:900px){
+  .estrora-hero__lampe{opacity:.35;right:-10%;max-width:70%}
+  .estrora-hero__texte{padding:80px 0}
+}
+
+/* ============ NOS UNIVERS ============ */
+.estrora-univers{padding:96px 0}
+.estrora-univers__tete{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:44px}
+.estrora-univers__tete h2{font-size:40px}
+.estrora-univers__lien{border-bottom:1px solid #B3A288;padding-bottom:4px;transition:color .22s ease}
+.estrora-univers__grille{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px}
+.e-card{display:flex;flex-direction:column;gap:18px;cursor:pointer;text-decoration:none;color:inherit}
+.e-card__cadre{position:relative;overflow:hidden;aspect-ratio:4/5;background:#F3EDE2;transition:background .3s ease}
+.e-card__glow{position:absolute;left:50%;top:38%;width:60%;aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%);
+  background:radial-gradient(circle,rgba(212,166,92,.55),rgba(212,166,92,0) 68%);opacity:.7;
+  transition:opacity .45s ease,transform .45s ease}
+.e-card__art{position:absolute;left:50%;top:0;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;
+  transition:transform .5s cubic-bezier(.2,.7,.3,1)}
+.e-card__cordon{width:1.4px;height:42%;background:#8A7A63}
+.e-card__dome{width:132px;height:66px;border-radius:132px 132px 0 0;background:#E4D8C3;border:1px solid #B3A288;border-bottom:none}
+.e-card__levre{width:150px;height:12px;border-radius:0 0 50% 50%;background:#D4A65C;opacity:.55}
+.e-card:hover .e-card__art{transform:translateX(-50%) translateY(-10px) scale(1.05)}
+.e-card:hover .e-card__glow{opacity:1;transform:translate(-50%,-50%) scale(1.25)}
+.e-card__label{font-family:var(--e-serif);font-size:21px;transition:color .22s ease}
+.e-card:hover .e-card__label{color:var(--e-laiton)}
+.e-card__note{font-size:14px;color:#6E655A}
+
+/* ============ INTEGRATION DANS LE CONTENEUR HORIZON ============
+   sections/section.liquid est un flex column avec horizontal_alignment:flex-start
+   et aucune option « étirer ». Sans ces deux règles, chaque bloc se rétracte à la
+   largeur de son contenu et la page s'écrase dans la colonne de gauche. */
+.estrora{width:100%;align-self:stretch;box-sizing:border-box}
+.estrora *,.estrora *::before,.estrora *::after{box-sizing:border-box}
+
+
+/* `.section` de Horizon est une grille 3 colonnes (marge | centre | marge) et le
+   placement automatique n'y met pas nos blocs dans la colonne centrale : les sections
+   se retrouvaient à des largeurs différentes, écrasées à gauche. On sort simplement
+   nos sections de la grille — `.estrora-wrap` assure déjà le centrage et la largeur max.
+   Constaté et corrigé le 2026-09-08. */
+.section:has(> * > * > .estrora),
+.section:has(> * > .estrora),
+.section:has(.estrora){display:block !important;grid-template-columns:none !important}
+.section:has(.estrora) > *,
+.section:has(.estrora) .custom-section-content,
+.section:has(.estrora) .shopify-block{width:100% !important;max-width:none !important;margin-inline:0 !important}
+
+/* ============ BUYBOX : puces, badges, garantie, accordéons ============ */
+.estrora-bb{display:flex;flex-direction:column;gap:26px;margin-top:22px}
+.estrora-bb__puces{list-style:none;margin:0;padding:0;display:grid;gap:11px}
+.estrora-bb__puces li{position:relative;padding-left:20px;font-size:15px;line-height:1.55}
+.estrora-bb__puces li::before{content:"";position:absolute;left:2px;top:9px;width:6px;height:6px;border-radius:50%;background:var(--e-laiton)}
+.estrora-bb__badges{display:flex;flex-wrap:wrap;gap:8px}
+.estrora-bb__badge{border:1px solid var(--e-trait);padding:7px 13px;font-size:13px;letter-spacing:.02em;white-space:nowrap}
+.estrora-bb__garantie{display:flex;gap:14px;background:#F3EDE2;border:1px solid rgba(138,98,32,.25);padding:16px 18px}
+.estrora-bb__garantie svg{flex:0 0 auto;margin-top:2px}
+.estrora-bb__garantie strong{display:block;font-family:var(--e-serif);font-weight:400;font-size:16px;margin-bottom:5px}
+.estrora-bb__garantie span{font-size:14px;line-height:1.55;opacity:.85}
+.estrora-bb__cartes{border-top:1px solid var(--e-trait)}
+.estrora-bb__carte{border-bottom:1px solid var(--e-trait)}
+.estrora-bb__carte summary{cursor:pointer;list-style:none;padding:15px 0;font-size:15px;display:flex;justify-content:space-between;gap:12px}
+.estrora-bb__carte summary::-webkit-details-marker{display:none}
+.estrora-bb__carte summary::after{content:"+";color:var(--e-laiton)}
+.estrora-bb__carte[open] summary::after{content:"\2013"}
+.estrora-bb__carte div{padding:0 0 18px;font-size:14px;line-height:1.7;opacity:.85;max-width:62ch}
+
+/* ============ LES DÉTAILS QUI SE VOIENT À L'USAGE ============ */
+.estrora-det{padding:80px 0}
+.estrora-det h2{font-size:32px;margin-bottom:12px}
+.estrora-det__intro{max-width:62ch;margin:0 0 40px;opacity:.85}
+.estrora-det__grille{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.estrora-det__carte{border:1px solid var(--e-trait);background:#FBF8F2;padding:22px;display:flex;flex-direction:column;gap:10px}
+.estrora-det__carte b{font-family:var(--e-serif);font-weight:400;font-size:18px}
+.estrora-det__carte span{font-size:14px;line-height:1.6;opacity:.82}
+
+/* ============ CARACTÉRISTIQUES / CARTON / INSTALLATION ============ */
+.estrora-spec{padding:80px 0}
+.estrora-spec__grille{display:grid;gap:56px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.estrora-spec h2{font-size:26px;margin-bottom:22px}
+.estrora-spec__ligne{display:flex;justify-content:space-between;gap:20px;border-bottom:1px solid var(--e-trait);padding:11px 0;font-size:14px}
+.estrora-spec__ligne span:last-child{opacity:.8;text-align:right}
+.estrora-spec ol,.estrora-spec ul{margin:0;padding:0;list-style:none;display:grid;gap:14px}
+.estrora-spec ol li{counter-increment:e;position:relative;padding-left:34px;font-size:14px;line-height:1.6}
+.estrora-spec ol li::before{content:counter(e);position:absolute;left:0;top:-1px;width:23px;height:23px;border:1px solid var(--e-laiton);
+  border-radius:50%;display:grid;place-items:center;font-size:12px;color:var(--e-laiton)}
+.estrora-spec ol{counter-reset:e}
+.estrora-spec ul li{position:relative;padding-left:18px;font-size:14px;line-height:1.6}
+.estrora-spec ul li::before{content:"\2014";position:absolute;left:0;color:var(--e-laiton)}
+.estrora-spec__note{margin-top:18px;font-size:13px;opacity:.65}
+
+/* ============ CE QUE VOUS NE VERREZ JAMAIS ============ */
+.estrora-jamais{padding:80px 0;background:var(--e-texte);color:var(--e-fond)}
+.estrora-jamais__grille{display:grid;gap:56px;grid-template-columns:minmax(260px,.8fr) 1.2fr}
+.estrora-jamais h2{font-size:30px;color:var(--e-fond);margin-bottom:18px;max-width:16ch}
+.estrora-jamais p{opacity:.75;font-size:15px;max-width:46ch}
+.estrora-jamais ul{list-style:none;margin:0;padding:0;display:grid;gap:22px}
+.estrora-jamais li{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start}
+.estrora-jamais li b{font-weight:400;font-family:var(--e-sans);font-size:15px;white-space:nowrap;opacity:.95;
+  display:flex;align-items:center;gap:9px}
+.estrora-jamais li b::before{content:"\2715";color:var(--e-laiton);font-size:13px}
+.estrora-jamais li span{font-size:14px;line-height:1.6;opacity:.7}
+@media (max-width:820px){.estrora-jamais__grille{grid-template-columns:1fr}.estrora-jamais li{grid-template-columns:1fr;gap:6px}}
+
+/* ============ AVIS : ÉTAT VIDE ASSUMÉ ============ */
+.estrora-avis{padding:80px 0;text-align:center}
+.estrora-avis h2{font-size:30px;margin-bottom:16px}
+.estrora-avis p{max-width:60ch;margin:0 auto;opacity:.85}
+.estrora-avis__cadre{margin-top:28px;border:1px dashed var(--e-trait);padding:26px;font-size:13px;letter-spacing:.1em;
+  text-transform:uppercase;opacity:.55}
+
+/* ============ HAUT DE FICHE — galerie + buybox ============ */
+.estrora-fiche{padding:34px 0 76px}
+.estrora-fiche__grille{display:grid;grid-template-columns:minmax(0,1.32fr) minmax(340px,.68fr);gap:56px;align-items:start}
+
+.estrora-gal{position:relative;padding-left:86px}
+.estrora-gal__vignettes{position:absolute;left:0;top:0;bottom:0;width:72px;display:flex;flex-direction:column;gap:10px;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none}
+.estrora-gal__vignettes::-webkit-scrollbar{display:none}
+.estrora-gal__vig{flex:0 0 auto;padding:0;border:1px solid var(--e-trait);background:#FAF6EF;cursor:pointer;
+  aspect-ratio:1;overflow:hidden;transition:border-color .22s ease,opacity .22s ease;opacity:.72}
+.estrora-gal__vig img{width:100%;height:100%;object-fit:cover;display:block}
+.estrora-gal__vig:hover{opacity:1}
+.estrora-gal__vig.est-actif{border-color:var(--e-laiton);opacity:1}
+.estrora-gal__scene{position:relative;background:#FAF6EF;aspect-ratio:1;overflow:hidden}
+
+.estrora-gal__legende{position:absolute;left:18px;bottom:18px;max-width:58%;font-size:12px;line-height:1.4;
+  color:#554C41;background:rgba(250,246,239,.86);padding:7px 11px;backdrop-filter:blur(3px)}
+.estrora-gal__outils{position:absolute;right:18px;bottom:18px;display:flex;align-items:center;gap:10px}
+.estrora-gal__compteur{font-size:12px;letter-spacing:.08em;color:#554C41;background:rgba(250,246,239,.86);padding:7px 10px}
+.estrora-gal__zoom{width:34px;height:34px;display:grid;place-items:center;border:none;cursor:pointer;
+  background:rgba(250,246,239,.92);color:#554C41;transition:background .22s ease}
+.estrora-gal__zoom:hover{background:#FAF6EF}
+.estrora-zoom{border:none;padding:0;max-width:94vw;max-height:94vh;background:transparent}
+.estrora-zoom::backdrop{background:rgba(36,31,25,.86)}
+.estrora-zoom img{display:block;max-width:94vw;max-height:94vh;object-fit:contain}
+.estrora-zoom button{position:fixed;top:24px;right:28px;width:42px;height:42px;border:none;cursor:pointer;
+  background:transparent;color:#FAF6EF;font-size:30px;line-height:1}
+
+.estrora-buy{display:flex;flex-direction:column;gap:20px;position:sticky;top:24px}
+.estrora-buy__titre{margin:0;font-family:var(--e-serif);font-weight:400;font-size:30px;line-height:1.22;letter-spacing:-.005em}
+.estrora-buy__avis{display:flex;align-items:flex-start;gap:8px;margin:-10px 0 0;font-size:13px;color:#6E655A}
+.estrora-buy__avis svg{flex:0 0 auto;margin-top:1px;color:#B3A288}
+.estrora-buy__prix{display:flex;align-items:baseline;gap:9px}
+.estrora-buy__prix span{font-family:var(--e-serif);font-size:29px}
+.estrora-buy__prix small{font-size:12px;letter-spacing:.08em;opacity:.6}
+.estrora-buy__avant{font-size:17px;opacity:.5}
+.estrora-buy__accroche{margin:0;font-size:15px;line-height:1.65;color:#554C41;max-width:52ch}
+
+
+
+.estrora-buy__badges{display:flex;flex-wrap:wrap;gap:8px}
+.estrora-buy__badges span{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--e-trait);
+  padding:7px 13px;font-size:12.5px;white-space:nowrap}
+.estrora-buy__badges i{width:7px;height:7px;border-radius:50%;background:var(--e-laiton);display:block}
+
+.estrora-opt{display:flex;flex-direction:column;gap:9px}
+.estrora-opt__nom{font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;opacity:.6}
+.estrora-opt__choix{display:flex;flex-wrap:wrap;gap:8px}
+.estrora-opt__val{cursor:pointer;border:1px solid var(--e-trait);padding:10px 16px;font-size:14px;
+  transition:border-color .2s ease,background .2s ease}
+.estrora-opt__val input{position:absolute;opacity:0;width:0;height:0}
+.estrora-opt__val:hover{border-color:#B3A288}
+.estrora-opt__val.est-actif{border-color:var(--e-laiton);background:#F3EDE2}
+.estrora-buy__variantes{position:absolute;opacity:0;pointer-events:none;width:0;height:0}
+.estrora-buy__form{display:flex;flex-direction:column;gap:18px;position:relative}
+.estrora-buy__ligne{display:flex;gap:10px}
+/* Le bloc quantite de la maquette vivait ici : cadre autour du tout, et des selecteurs
+   par element (`.estrora-qte button`, `.estrora-qte input`) plus specifiques que les
+   classes de la refonte. Ils gagnaient donc en silence — le cadre revenait et le filet
+   sous le chiffre sautait. Le dessin courant est plus bas, sous « QUANTITE ». */
+.estrora-buy__cta{flex:1;height:52px;border:none;cursor:pointer;background:var(--e-texte);color:#FAF6EF;
+  font-family:var(--e-sans);font-size:14.5px;letter-spacing:.05em;transition:background .25s ease}
+.estrora-buy__cta:hover{background:#3E362B}
+.estrora-buy__cta:disabled{opacity:.45;cursor:not-allowed}
+.estrora-buy__paiement{margin:-8px 0 0;font-size:12px;text-align:center;opacity:.6}
+.estrora-buy__garantie{display:flex;gap:14px;background:#F3EDE2;border:1px solid rgba(138,98,32,.25);padding:16px 18px}
+.estrora-buy__garantie svg{flex:0 0 auto;margin-top:2px}
+.estrora-buy__garantie strong{display:block;font-family:var(--e-serif);font-weight:400;font-size:16px;margin-bottom:5px}
+.estrora-buy__garantie span{font-size:13.5px;line-height:1.55;opacity:.85}
+.estrora-buy__cartes{border-top:1px solid var(--e-trait);margin-top:4px}
+.estrora-buy__carte{border-bottom:1px solid var(--e-trait)}
+.estrora-buy__carte summary{cursor:pointer;list-style:none;padding:15px 0;font-size:14.5px;display:flex;justify-content:space-between;gap:12px}
+.estrora-buy__carte summary::-webkit-details-marker{display:none}
+.estrora-buy__carte summary::after{content:"+";color:var(--e-laiton)}
+.estrora-buy__carte[open] summary::after{content:"\2013"}
+.estrora-buy__carte > div{padding:0 0 18px;font-size:14px;line-height:1.7;opacity:.85}
+
+@media (max-width:1000px){
+  .estrora-fiche__grille{grid-template-columns:1fr;gap:36px}
+  .estrora-buy{position:static}
+}
+
+
+/* La description produit contient des h3 que le thème rend en 30 px : dans une carte
+   déroulante de buybox, ça écrase tout. On la ramène à l'échelle du bloc. */
+.estrora-buy__carte > div :is(h1,h2,h3,h4){font-family:var(--e-serif);font-weight:400;font-size:16px;
+  line-height:1.35;margin:18px 0 7px;letter-spacing:0}
+.estrora-buy__carte > div :is(h1,h2,h3,h4):first-child{margin-top:0}
+.estrora-buy__carte > div p{margin:0 0 11px;font-size:14px;line-height:1.7}
+.estrora-buy__carte > div ul{margin:0 0 11px;padding-left:18px}
+.estrora-buy__carte > div li{font-size:14px;line-height:1.7}
+.estrora-buy__carte > div > :last-child{margin-bottom:0}
+
+/* Mobile — la maquette validée garde la colonne de vignettes À GAUCHE, elle ne la
+   bascule pas en rangée sous l'image. On la rétrécit, on ne la déplace pas. */
+@media (max-width:620px){
+  .estrora-fiche{padding:18px 0 92px}
+  .estrora-gal{padding-left:63px}
+  .estrora-gal__vignettes{width:54px;gap:7px}
+  .estrora-gal__legende{left:10px;bottom:10px;max-width:64%;font-size:11px;padding:5px 8px}
+  .estrora-gal__outils{right:10px;bottom:10px;gap:7px}
+  .estrora-gal__zoom{width:30px;height:30px}
+  .estrora-buy__titre{font-size:24px}
+  .estrora-buy__prix span{font-size:25px}
+}
+
+/* Barre d'achat collante en bas — mobile uniquement, comme la maquette. */
+/* Barre collante : le bouton d'ajout et rien d'autre, a pleine largeur, prix compris.
+   Elle alignait un nom tronque, un prix et un bouton court — trois informations pour un
+   seul geste. Le bouton reprend exactement le dessin de celui de la fiche : meme noir,
+   meme graisse, meme lettrage. Refondu avec Raji le 2026-09-16. */
+.estrora-barre{position:fixed;left:0;right:0;bottom:0;z-index:30;display:none;
+  padding:12px 16px calc(12px + env(safe-area-inset-bottom));
+  background:rgba(250,246,239,.94);border-top:1px solid var(--e-trait);
+  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.estrora-barre[hidden]{display:none}
+.estrora-barre__cta{width:100%;height:56px;border:none;cursor:pointer;background:var(--e-texte);
+  color:#FAF6EF;font-family:var(--e-sans);font-size:15px;letter-spacing:.06em;
+  transition:background .25s ease}
+.estrora-barre__cta:hover{background:#3E362B}
+.estrora-barre__cta:disabled{opacity:.45;cursor:not-allowed}
+@media (max-width:620px){.estrora-barre:not([hidden]){display:block}}
+
+/* Débordement horizontal en mobile : un enfant de grille a `min-width:auto` par défaut
+   et refuse de descendre sous la largeur de son contenu. Sans ces règles, l'image, le
+   titre et les boutons de variante sortaient de l'écran à 390 px. Corrigé le 2026-09-08. */
+.estrora-fiche__grille > *,
+.estrora-gal > *,
+.estrora-gal__scene,
+.estrora-buy > *,
+.estrora-buy__form > *,
+.estrora-buy__ligne > *{min-width:0}
+.estrora-fiche{overflow-x:clip}
+.estrora-buy__titre{overflow-wrap:break-word;hyphens:auto}
+.estrora-gal__scene{width:100%}
+.estrora-gal__img{max-width:100%}
+.estrora-buy__cta{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:0 12px}
+.estrora-opt__choix{width:100%}
+.estrora-opt__val{flex:0 1 auto}
+
+/* La colonne de vignettes imposait la hauteur de la rangée : huit vignettes descendaient
+   bien sous l'image. Elle est maintenant positionnée en absolu, bornée à la hauteur de la
+   scène et défilante. Constaté sur la maquette mobile le 2026-09-08. */
+.estrora-gal__vignettes{mask-image:linear-gradient(to bottom,#000 calc(100% - 22px),transparent)}
+
+/* ============ PIED DE PAGE ============ */
+.estrora-pied{background:var(--e-texte);color:var(--e-fond);padding:66px 0 26px;margin-top:0}
+.estrora-pied__haut{display:grid;gap:44px;grid-template-columns:1.5fr repeat(3,1fr);align-items:start}
+.estrora-pied__logo{font-family:var(--e-serif);font-size:19px;letter-spacing:.24em;display:block;margin-bottom:14px}
+.estrora-pied__marque p{margin:0;font-size:14px;line-height:1.65;opacity:.7;max-width:34ch}
+.estrora-pied__col h2{font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;opacity:.55;
+  margin:0 0 16px;font-family:var(--e-sans);font-weight:400}
+.estrora-pied__col ul{list-style:none;margin:0;padding:0;display:grid;gap:11px}
+.estrora-pied__col a,.estrora-pied__col span{font-size:14px;color:var(--e-fond);opacity:.82;
+  text-decoration:none;transition:opacity .2s ease,color .2s ease}
+.estrora-pied__col a:hover{opacity:1;color:var(--e-laiton)}
+.estrora-pied__bas{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;
+  margin-top:52px;padding-top:22px;border-top:1px solid rgba(233,227,216,.14);font-size:12.5px;opacity:.55}
+@media (max-width:900px){
+  .estrora-pied{padding:48px 0 22px}
+  .estrora-pied__haut{grid-template-columns:1fr 1fr;gap:32px}
+  .estrora-pied__marque{grid-column:1/-1}
+}
+@media (max-width:620px){
+  .estrora-pied__haut{grid-template-columns:1fr}
+  .estrora-pied__bas{margin-top:34px;flex-direction:column;gap:8px}
+}
+
+/* Carrousel à accrochage : glissement au doigt natif sur mobile, clic sur vignette
+   ailleurs. Remplace l'ancien empilement en opacité, qui ne se glissait pas.
+   Vignettes carrées, conformes à la maquette. */
+.estrora-gal__piste{position:absolute;inset:0;display:flex;overflow-x:auto;overflow-y:hidden;
+  scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;
+  overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch}
+.estrora-gal__piste::-webkit-scrollbar{display:none}
+.estrora-gal__img{flex:0 0 100%;width:100%;height:100%;object-fit:cover;scroll-snap-align:center;
+  scroll-snap-stop:always;user-select:none;-webkit-user-drag:none}
+.estrora-gal__vig{border-radius:0;-webkit-tap-highlight-color:transparent}
+@media (max-width:620px){
+  .estrora-gal{padding-left:70px}
+  .estrora-gal__vignettes{width:60px}
+  .estrora-gal__vig{min-height:60px}
+}
+@media (prefers-reduced-motion:reduce){.estrora-gal__piste{scroll-behavior:auto}}
+
+/* Les vignettes portent width="72" height="90" en attributs HTML : dans un conteneur
+   flex, cette hauteur intrinsèque l'emporte sur `aspect-ratio` et les rend rectangulaires.
+   On fixe la hauteur et on détache l'image. Vignettes carrées, comme la maquette. */
+.estrora-gal__vig{position:relative;height:72px;aspect-ratio:auto}
+.estrora-gal__vig img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+@media (max-width:620px){
+  .estrora-gal__vig{height:60px;min-height:0}
+}
+
+/* Titre et prix en Jost, pas en Marcellus : le serif rend les chiffres en style ancien
+   et « 0,00€ » se lit comme des lettres O. Demande de Raji, 2026-09-08. */
+.estrora-buy__titre{font-family:var(--e-sans);font-weight:400;letter-spacing:-.01em;line-height:1.25}
+.estrora-buy__prix span{font-family:var(--e-sans);font-weight:400;letter-spacing:0}
+
+/* ============ TIROIR PANIER ============ */
+.estrora-panier{position:fixed;inset:0;z-index:80}
+.estrora-panier[hidden]{display:none}
+.estrora-panier__voile{position:absolute;inset:0;background:rgba(36,31,25,.5);animation:e-fade .3s ease both}
+.estrora-panier__tiroir{position:absolute;top:0;right:0;bottom:0;width:min(430px,100%);background:#FAF6EF;
+  display:flex;flex-direction:column;animation:e-slide .3s cubic-bezier(.2,.7,.3,1) both}
+.estrora-panier__tete{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;
+  padding:24px 24px 18px;border-bottom:1px solid var(--e-trait)}
+.estrora-panier__tete h2{font-family:var(--e-serif);font-weight:400;font-size:21px;margin:0 0 5px}
+.estrora-panier__tete p{margin:0;font-size:12.5px;opacity:.65}
+.estrora-panier__fermer{border:none;background:none;cursor:pointer;font-size:26px;line-height:1;color:var(--e-texte);padding:0 4px}
+.estrora-panier__corps{flex:1;overflow-y:auto;padding:20px 24px}
+/* Compteur de 10 minutes du tiroir (demande de Raji, 2026-09-27) : a zero, le panier
+   est vraiment vide, et le message d'expiration le dit dans l'etat vide. */
+.estrora-panier__delai{display:flex;align-items:center;gap:8px;margin:0;padding:11px 24px;
+  background:#F3EDE2;border-bottom:1px solid var(--e-trait);font-size:13px;color:var(--e-texte)}
+.estrora-panier__delai[hidden]{display:none}
+.estrora-panier__delai svg{flex:0 0 auto;color:var(--e-laiton,#8A6220)}
+.estrora-panier__delai b{font-weight:500;font-variant-numeric:tabular-nums;color:var(--e-laiton,#8A6220)}
+.estrora-panier__vide .estrora-panier__expire{margin:0 0 6px;padding:12px 14px;border-left:2px solid var(--e-laiton,#8A6220);
+  background:#F3EDE2;font-family:var(--e-sans);font-size:13.5px;line-height:1.5}
+.estrora-panier__lignes{list-style:none;margin:0;padding:0;display:grid;gap:22px}
+.estrora-panier__ligne{display:grid;grid-template-columns:72px 1fr auto;gap:14px;align-items:start}
+.estrora-panier__ligne img,.estrora-panier__vignette{width:72px;height:72px;object-fit:cover;background:#F5F0E7;display:block}
+.estrora-panier__infos{display:flex;flex-direction:column;gap:4px;min-width:0}
+.estrora-panier__infos a{font-size:14px;color:var(--e-texte);text-decoration:none}
+.estrora-panier__infos > span{font-size:12.5px;opacity:.6}
+.estrora-panier__qte{display:flex;align-items:center;gap:10px;margin-top:6px;font-size:13px}
+.estrora-panier__qte a{width:26px;height:26px;display:grid;place-items:center;border:1px solid var(--e-trait);
+  color:var(--e-texte);text-decoration:none}
+.estrora-panier__retirer{width:auto !important;border:none !important;font-size:12px;opacity:.55;
+  text-decoration:underline !important;margin-left:4px}
+.estrora-panier__prix{font-size:14px;white-space:nowrap}
+.estrora-panier__vide{display:flex;flex-direction:column;gap:12px;align-items:flex-start;padding:34px 0}
+.estrora-panier__vide p{margin:0;font-family:var(--e-serif);font-size:19px}
+.estrora-panier__vide span{font-size:14px;opacity:.75;max-width:34ch;line-height:1.6}
+.estrora-panier__vide .e-btn{margin-top:10px;height:46px;padding:0 26px}
+.estrora-panier__pied{border-top:1px solid var(--e-trait);padding:20px 24px calc(20px + env(safe-area-inset-bottom))}
+.estrora-panier__total{display:flex;justify-content:space-between;font-size:16px;margin-bottom:6px}
+.estrora-panier__note{margin:0 0 14px;font-size:12px;opacity:.6}
+.estrora-panier__commander{width:100%;height:52px;border:none;cursor:pointer;background:var(--e-texte);
+  color:#FAF6EF;font-family:var(--e-sans);font-size:14.5px;letter-spacing:.05em;transition:background .25s ease}
+.estrora-panier__commander:hover{background:#3E362B}
+/* Moyens de paiement sous « Commander » (2026-09-27). Logos officiels, en couleurs
+   d'origine : Raji les veut en couleur (un essai en tons chauds a ete refuse le jour
+   meme). Seuls les moyens actives sur la boutique sont rendus (Liquid). */
+.estrora-panier__paie{margin-top:14px;display:flex;flex-direction:column;align-items:center;gap:9px}
+.estrora-panier__securise{margin:0;display:flex;align-items:center;gap:6px;font-size:11px;
+  letter-spacing:.08em;text-transform:uppercase;opacity:.6}
+.estrora-panier__paie ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;
+  justify-content:center;gap:6px}
+.estrora-panier__paie li{display:flex}
+.estrora-panier__paie-icone{height:22px;width:auto;display:block;border-radius:3px;
+  box-shadow:0 0 0 1px rgba(36,31,25,.10)}
+@media (max-width:620px){
+  .estrora-panier__tiroir{width:100%;top:auto;height:92vh;border-radius:14px 14px 0 0;
+    animation:e-monte .3s cubic-bezier(.2,.7,.3,1) both}
+  @keyframes e-monte{from{transform:translateY(100%)}to{transform:none}}
+}
+
+/* ============ AJUSTEMENTS DEMANDÉS PAR RAJI — 2026-09-08 ============
+   Sélecteur de finition, stepper de quantité, mention « TTC », mention d'avis,
+   légende et compteur de galerie : retirés de la fiche. */
+.estrora-buy__ligne{display:block}
+.estrora-buy__cta{width:100%;height:56px;font-size:15px;letter-spacing:.06em;
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  transition:background .25s ease,transform .18s cubic-bezier(.2,.7,.3,1)}
+.estrora-buy__cta:active{transform:scale(.985)}
+.estrora-gal__outils{right:16px;bottom:16px}
+
+/* La loupe n'apparaît qu'en mobile : sur desktop l'image est déjà grande. */
+.estrora-gal__zoom{display:none}
+@media (max-width:820px){.estrora-gal__zoom{display:grid;width:38px;height:38px}}
+
+/* Zoom mobile : la galerie s'ouvre en colonne, on la parcourt verticalement. */
+.estrora-zoom{width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;padding:0;border:none;background:#FAF6EF}
+.estrora-zoom::backdrop{background:rgba(36,31,25,.92)}
+.estrora-zoom__piste{height:100dvh;overflow-y:auto;overscroll-behavior:contain;
+  scroll-snap-type:y proximity;-webkit-overflow-scrolling:touch;
+  display:flex;flex-direction:column;gap:10px;padding:56px 10px calc(24px + env(safe-area-inset-bottom))}
+.estrora-zoom__piste img{width:100%;height:auto;display:block;scroll-snap-align:start;background:#FAF6EF}
+.estrora-gal__img{cursor:zoom-in}
+/* Croix du zoom : gris fonce sur pastille creme, lisible sur toute photo (demande de Raji,
+   2026-09-27). Deux classes, pour passer devant `.estrora-zoom button` qui l'effacait. */
+.estrora-zoom .estrora-zoom__fermer{top:12px;right:12px;border-radius:50%;background:rgba(250,246,239,.92);
+  color:#3A3632;font-size:26px;line-height:1;box-shadow:0 1px 6px rgba(36,31,25,.18)}
+.estrora-zoom__fermer{position:fixed;top:12px;right:12px;z-index:2;width:42px;height:42px;border:none;
+  border-radius:50%;cursor:pointer;background:rgba(36,31,25,.9);color:#FAF6EF;font-size:24px;line-height:1}
+
+/* ============ EN-TÊTE ============ */
+.estrora-entete{position:sticky;top:0;z-index:60;background:#FAF6EF;border-bottom:1px solid #E6DED1;
+  transition:box-shadow .28s ease}
+.estrora-entete.est-ancre{box-shadow:0 1px 18px rgba(36,31,25,.07)}
+/* minmax(0,1fr) : deux colonnes laterales egales quel que soit leur contenu, le logo reste
+   au centre exact. Avec 1fr, la colonne de gauche s'elargissait a ses liens et poussait le
+   logo a droite. Demande de Raji, 2026-10-07. */
+.estrora-entete__barre{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:20px;height:84px}
+.estrora-entete__gauche{display:flex;align-items:center;gap:18px}
+.estrora-entete__burger{width:40px;height:40px;display:grid;place-items:center;border:none;background:none;
+  cursor:pointer;color:var(--e-texte);margin-left:-10px;-webkit-tap-highlight-color:transparent}
+.estrora-entete__burger svg path{transition:d .3s ease,opacity .2s ease,transform .3s cubic-bezier(.2,.7,.3,1);
+  transform-origin:center}
+.estrora-entete__burger.est-ouvert svg{transform:rotate(90deg);transition:transform .3s cubic-bezier(.2,.7,.3,1)}
+.estrora-entete__logo{font-family:var(--e-serif);font-size:19px;letter-spacing:.24em;color:var(--e-texte);
+  text-decoration:none;white-space:nowrap}
+.estrora-entete__logo:hover{color:var(--e-texte)}
+.estrora-entete__liens{display:flex;align-items:center;gap:26px;font-size:15px}
+/* Liens utiles de la barre : suivi, contact, histoire. Type secondaire pour qu'ils se
+   lisent sans voler la vedette aux collections. */
+.estrora-entete__filet{width:1px;height:15px;background:var(--e-trait,rgba(36,31,25,.18));flex:none}
+.estrora-entete__lien--util{font-size:13.5px;color:#6E655A}
+.estrora-entete__lien--util:hover{color:var(--e-texte,#241F19)}
+/* Depuis le 2026-10-07, plus dans la barre a aucune largeur : avec le logo au centre, la
+   colonne de gauche ne tient que les trois collections. Ils restent dans le panneau. */
+.estrora-entete__filet,.estrora-entete__lien--util{display:none}
+.estrora-entete__lien{position:relative;color:var(--e-texte);text-decoration:none;padding-bottom:4px;
+  transition:color .22s ease;white-space:nowrap}
+.estrora-entete__lien::after{content:"";position:absolute;left:0;bottom:0;width:0;height:1px;
+  background:var(--e-laiton);transition:width .28s ease}
+.estrora-entete__lien:hover{color:var(--e-laiton)}
+.estrora-entete__lien:hover::after{width:100%}
+.estrora-entete__droite{display:flex;align-items:center;justify-content:flex-end;gap:18px}
+.estrora-entete__recherche{display:flex;align-items:center;gap:9px;border:1px solid var(--e-trait);
+  padding:0 13px;height:40px;min-width:236px;transition:border-color .22s ease}
+.estrora-entete__recherche:focus-within{border-color:var(--e-laiton)}
+.estrora-entete__recherche input{border:none;background:none;outline:none;font-family:var(--e-sans);
+  font-size:14px;font-weight:300;width:100%;color:var(--e-texte)}
+.estrora-entete__icone{position:relative;width:40px;height:40px;display:grid;place-items:center;border:none;
+  background:none;cursor:pointer;color:var(--e-texte);text-decoration:none;transition:color .22s ease}
+.estrora-entete__icone:hover{color:var(--e-laiton)}
+.estrora-entete__pastille{position:absolute;top:4px;right:2px;min-width:17px;height:17px;padding:0 4px;
+  border-radius:9px;background:var(--e-laiton);color:#FAF6EF;font-size:11px;display:grid;place-items:center}
+.estrora-entete__panneau{border-top:1px solid #E6DED1;background:#FAF6EF;animation:e-drop .26s cubic-bezier(.2,.7,.3,1) both}
+.estrora-entete__panneau[hidden]{display:none}
+.estrora-entete__panneau-grille{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:44px;padding:34px 24px 40px}
+.estrora-entete__panneau-grille > div{display:flex;flex-direction:column;gap:14px}
+.estrora-entete__gros{font-family:var(--e-serif);font-size:19px;color:var(--e-texte);text-decoration:none;
+  transition:color .22s ease}
+.estrora-entete__petit{font-size:16px;color:var(--e-texte);text-decoration:none;opacity:.85;transition:color .22s ease}
+.estrora-entete__gros:hover,.estrora-entete__petit:hover{color:var(--e-laiton)}
+@media (max-width:1100px){.estrora-entete__liens{display:none}.estrora-entete__recherche{min-width:0;width:180px}}
+@media (max-width:760px){
+  .estrora-entete__barre{height:64px;gap:12px}
+  .estrora-entete__recherche{display:none}
+  .estrora-entete__logo{font-size:17px;letter-spacing:.2em}
+  .estrora-entete__panneau-grille{padding:24px 24px 30px;gap:28px}
+}
+
+/* Retouches demandées par Raji — 2026-09-08 : croix de zoom noire, en-tête plus fin,
+   mot-symbole en noir. */
+.estrora-zoom__fermer{background:var(--e-texte);color:#FAF6EF}
+.estrora-entete__barre{height:64px}
+.estrora-entete__logo{color:var(--e-texte);font-size:18px}
+.estrora-entete__burger,.estrora-entete__icone{width:36px;height:36px}
+.estrora-entete__recherche{height:36px;min-width:210px}
+.estrora-bandeau{min-height:38px;font-size:12px}
+@media (max-width:760px){.estrora-entete__barre{height:56px}}
+
+/* ============ NUANCIER DE COULEURS (façon Körven) ============ */
+.estrora-nuancier{display:flex;flex-direction:column;gap:11px}
+.estrora-nuancier__label{font-size:14px;opacity:.75}
+.estrora-nuancier__label b{font-weight:400;opacity:1;color:var(--e-texte)}
+.estrora-nuancier__choix{display:flex;flex-wrap:wrap;gap:8px}
+.estrora-nuancier__pastille{position:relative;width:56px;height:56px;cursor:pointer;overflow:hidden;
+  border:1px solid var(--e-trait);background:#F3EDE2;
+  transition:border-color .2s ease,box-shadow .2s ease,transform .18s cubic-bezier(.2,.7,.3,1)}
+.estrora-nuancier__pastille input{position:absolute;opacity:0;width:0;height:0}
+.estrora-nuancier__pastille img,.estrora-nuancier__vide{position:absolute;inset:0;width:100%;height:100%;
+  object-fit:cover;display:block}
+.estrora-nuancier__pastille:hover{border-color:#B3A288}
+.estrora-nuancier__pastille.est-actif{border-color:var(--e-texte);box-shadow:inset 0 0 0 1px var(--e-texte)}
+.estrora-nuancier__pastille:has(input:disabled){opacity:.35;cursor:not-allowed}
+.estrora-nuancier__pastille:has(input:focus-visible){outline:2px solid var(--e-laiton);outline-offset:2px}
+@media (max-width:620px){.estrora-nuancier__pastille{width:52px;height:52px}}
+
+/* ============ BANDEAU DÉFILANT — plus fin, une seule ligne ============ */
+/* flex-shrink:0 : sur PC, .page-wrapper (flex en colonne) a la hauteur de l'ecran, et le
+   bandeau, seul element a overflow:hidden, retrecissait jusqu'a 0 px. Corrige le 2026-10-07. */
+.estrora-bandeau{min-height:0;height:30px;padding:0;overflow:hidden;display:block;flex-shrink:0;
+  background:var(--e-texte);color:#EFE7DA}
+.estrora-bandeau__piste{display:flex;width:max-content;height:30px;align-items:center;
+  animation:e-defile 38s linear infinite;will-change:transform}
+.estrora-bandeau__groupe{display:flex;align-items:center;gap:26px;padding-right:26px;white-space:nowrap;
+  font-size:11px;letter-spacing:.14em;text-transform:uppercase}
+.estrora-bandeau__groupe i{font-style:normal;opacity:.35}
+@keyframes e-defile{from{transform:translateX(0)}to{transform:translateX(-33.333%)}}
+.estrora-bandeau:hover .estrora-bandeau__piste{animation-play-state:paused}
+@media (prefers-reduced-motion:reduce){.estrora-bandeau__piste{animation:none}}
+@media (max-width:620px){.estrora-bandeau,.estrora-bandeau__piste{height:28px}
+  .estrora-bandeau__groupe{font-size:10px;letter-spacing:.12em;gap:20px;padding-right:20px}}
+/* Bandeau fixe, une seule mention centree. Hauteur libre : sur mobile, la phrase peut
+   passer sur deux lignes plutot que d'etre coupee. 2026-10-07. */
+.estrora-bandeau--fixe{height:auto;min-height:30px;display:flex;align-items:center;justify-content:center;padding:6px 16px}
+.estrora-bandeau__seul{margin:0;text-align:center;font-size:11px;line-height:1.5;letter-spacing:.16em;text-transform:uppercase}
+@media (max-width:620px){.estrora-bandeau--fixe{height:auto;min-height:28px}
+  .estrora-bandeau__seul{font-size:10px;letter-spacing:.1em}}
+
+
+
+/* ============ SOUS-TITRE DE SPEC ============
+   Le rôle que Körven donne à sa ligne « Verre & Aluminium Premium | Diffuseur LED » :
+   amener le produit en une ligne, sous le titre, avant le prix. */
+.estrora-buy__spec{margin:-12px 0 0;font-size:14px;letter-spacing:.02em;color:#6E655A;font-weight:300}
+
+
+/* Puces rétablies telles que validées : coche laiton, une ligne chacune. */
+.estrora-buy__puces{list-style:none;margin:0;padding:0;display:grid;gap:15px}
+.estrora-buy__puces li{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:center;
+  font-size:16.5px;line-height:1.3}
+.estrora-buy__puces li span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.estrora-buy__puces svg{width:19px;height:19px;color:var(--e-laiton);margin-top:0}
+@media (max-width:620px){
+  .estrora-buy__puces{gap:13px}
+  .estrora-buy__puces li{font-size:15px;gap:10px}
+  .estrora-buy__puces svg{width:17px;height:17px}
+}
+
+/* ============ BUNDLE — version A, épurée ============
+   Plus de cadre extérieur ni de titre sur deux lignes : trois cartes posées
+   directement dans la buybox, plus grandes et plus aérées. Un seul niveau de bordure. */
+.estrora-bundle{--b-bord:#DED3BE;--b-actif:var(--e-texte);
+  display:flex;flex-direction:column;gap:10px;padding:0;background:none;border:none}
+.estrora-bundle__sur{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;
+  color:#8C8373;margin-bottom:2px}
+.estrora-bundle__cartes{display:flex;flex-direction:column;gap:10px}
+
+.estrora-bundle__carte{border:1px solid var(--b-bord);background:#FDFBF7;overflow:hidden;
+  transition:border-color .24s ease,box-shadow .24s ease}
+.estrora-bundle__carte:hover{border-color:#C3B49A}
+.estrora-bundle__carte.est-actif{border-color:var(--b-actif);box-shadow:0 0 0 1px var(--b-actif)}
+
+.estrora-bundle__entete{display:grid;grid-template-columns:auto 1fr auto;align-items:center;
+  gap:16px;padding:20px 22px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.estrora-bundle__entete input{position:absolute;opacity:0;width:0;height:0}
+.estrora-bundle__coche{width:20px;height:20px;border-radius:50%;border:1.5px solid #C6BBA6;background:#FDFBF7;
+  transition:border-color .2s ease,box-shadow .2s ease}
+.est-actif .estrora-bundle__coche{border-color:var(--b-actif);
+  box-shadow:inset 0 0 0 3.5px #FDFBF7,inset 0 0 0 11px var(--b-actif)}
+
+/* Pastille d'apercu (images rondes du produit) retiree le 2026-10-07 : coche, texte, prix. */
+
+.estrora-bundle__texte{display:flex;flex-direction:column;gap:4px;min-width:0}
+.estrora-bundle__ligne1{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.estrora-bundle__nom{font-family:var(--e-serif);font-size:18px;line-height:1.2}
+.estrora-bundle__badge{font-size:9.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--e-laiton);
+  border:1px solid var(--e-laiton);padding:2px 7px;white-space:nowrap}
+.estrora-bundle__usage{font-size:13px;line-height:1.45;opacity:.65;max-width:34ch}
+
+.estrora-bundle__prix{display:flex;flex-direction:column;align-items:flex-end;gap:1px;white-space:nowrap}
+.estrora-bundle__total{font-size:19px}
+.estrora-bundle__avant{font-size:13px;opacity:.5}
+.estrora-bundle__eco{font-size:12px;color:var(--e-laiton)}
+.estrora-bundle__eco b{font-weight:600}
+.estrora-bundle__unite{font-size:11px;opacity:.5}
+
+.estrora-bundle__finitions{display:grid;grid-template-rows:0fr;opacity:0;
+  transition:grid-template-rows .34s cubic-bezier(.2,.7,.3,1),opacity .24s ease}
+.estrora-bundle__replie{overflow:hidden;min-height:0}
+.est-actif .estrora-bundle__finitions{grid-template-rows:1fr;opacity:1}
+.estrora-bundle__unite-bloc{display:flex;flex-direction:column;gap:9px;padding:0 22px 18px}
+.estrora-bundle__unite-bloc:first-child{padding-top:16px;border-top:1px solid var(--b-bord)}
+.estrora-bundle__rang{display:flex;align-items:baseline;gap:9px;font-size:10.5px;letter-spacing:.15em;
+  text-transform:uppercase;opacity:.5}
+.estrora-bundle__rang b{font-weight:400;font-size:13px;letter-spacing:0;text-transform:none;opacity:1;
+  color:var(--e-texte);font-family:var(--e-serif)}
+.estrora-bundle__pastilles{display:flex;flex-wrap:wrap;gap:8px}
+.estrora-bundle__pastille{position:relative;width:46px;height:46px;overflow:hidden;cursor:pointer;
+  border:1px solid var(--b-bord);background:#F3EDE2;
+  transition:border-color .2s ease,box-shadow .2s ease,transform .18s cubic-bezier(.2,.7,.3,1)}
+.estrora-bundle__pastille input{position:absolute;opacity:0;width:0;height:0}
+.estrora-bundle__pastille img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.estrora-bundle__pastille:hover{border-color:#B3A288;transform:translateY(-1px)}
+.estrora-bundle__pastille.est-actif{border-color:var(--b-actif);box-shadow:inset 0 0 0 1.5px var(--b-actif)}
+.estrora-bundle__pastille:has(input:disabled){opacity:.34;cursor:not-allowed}
+
+@media (prefers-reduced-motion:reduce){.estrora-bundle__finitions,.estrora-bundle__pastille{transition:none}}
+@media (max-width:620px){
+  .estrora-bundle__entete{grid-template-columns:auto 1fr auto;gap:13px;padding:16px 16px}
+  .estrora-bundle__nom{font-size:16.5px}
+  .estrora-bundle__usage{font-size:12.5px}
+  .estrora-bundle__unite-bloc{padding:0 16px 16px}
+  .estrora-bundle__pastille{width:42px;height:42px}
+}
+
+/* Logo noir. La règle générique `.estrora a` reprenait le dessus après mes purges
+   de sections CSS — on remonte la spécificité et on la place en fin de feuille. */
+.estrora .estrora-entete__logo,
+.estrora .estrora-entete__logo:link,
+.estrora .estrora-entete__logo:visited,
+.estrora .estrora-entete__logo:hover,
+.estrora .estrora-entete__logo:focus{color:var(--e-texte)}
+
+/* Voile du menu : rend la page inerte tant que le panneau est ouvert. */
+.estrora-entete__voile{position:fixed;inset:0;z-index:55;background:rgba(36,31,25,.34);
+  animation:e-fade .26s ease both}
+.estrora-entete__voile[hidden]{display:none}
+.estrora-entete{z-index:60}
+.estrora-entete__panneau{position:relative;z-index:61}
+
+/* ============ BANDE DE RÉASSURANCE — port de la maquette validée ============
+   Fond clair, filets haut et bas, icône laiton 30 px, deux lignes par mention,
+   séparateurs verticaux, défilement en boucle. Remplace ma bande sombre à points. */
+.estrora-reass{overflow:hidden;max-width:100%;background:#FAF6EF;
+  border-top:1px solid #E6DED1;border-bottom:1px solid #E6DED1;padding:30px 0}
+.estrora-reass__piste{display:flex;width:max-content;animation:e-defile 46s linear infinite}
+.estrora-reass__groupe{display:flex;align-items:center;flex-shrink:0}
+.estrora-reass__item{display:flex;align-items:center;gap:15px;padding:0 44px;
+  border-right:1px solid #E6DED1;white-space:nowrap;color:var(--e-laiton)}
+.estrora-reass__item svg{flex-shrink:0}
+.estrora-reass__texte{display:flex;flex-direction:column;gap:2px}
+.estrora-reass__titre{font-size:16px;font-weight:500;color:var(--e-texte)}
+.estrora-reass__note{font-size:14px;color:#9C9182}
+.estrora-reass:hover .estrora-reass__piste{animation-play-state:paused}
+@media (prefers-reduced-motion:reduce){.estrora-reass__piste{animation:none}}
+@media (max-width:620px){
+  .estrora-reass{padding:22px 0}
+  .estrora-reass__item{gap:12px;padding:0 26px}
+  .estrora-reass__item svg{width:25px;height:25px}
+  .estrora-reass__titre{font-size:14.5px}
+  .estrora-reass__note{font-size:12.5px}
+}
+
+/* Le bas de fiche collait de trop près à la bande. */
+.estrora-fiche{padding-bottom:34px}
+@media (max-width:620px){.estrora-fiche{padding-bottom:24px}}
+
+/* Bande de réassurance — échelle revue : plus fine, plus aérée, moins appuyée.
+   La maquette était dessinée pour 1440 px pleine largeur ; à l'usage les 30 px
+   d'icône et le gras 500 pèsent trop. Demande de Raji, 2026-09-09. */
+.estrora-reass{padding:20px 0}
+.estrora-reass__item{gap:13px;padding:0 62px;border-right-color:#EDE6D9}
+.estrora-reass__item svg{width:21px;height:21px;stroke-width:1.15}
+.estrora-reass__titre{font-size:13.5px;font-weight:400;letter-spacing:.01em}
+.estrora-reass__note{font-size:12px;color:#A69B8B}
+.estrora-reass__texte{gap:3px}
+@media (max-width:900px){
+  .estrora-reass__item{padding:0 40px}
+}
+@media (max-width:620px){
+  .estrora-reass{padding:16px 0}
+  .estrora-reass__item{gap:11px;padding:0 26px}
+  .estrora-reass__item svg{width:19px;height:19px}
+  .estrora-reass__titre{font-size:12.5px}
+  .estrora-reass__note{font-size:11px}
+}
+
+/* ============ SIMULATEUR D'ÉCHELLE ============
+   Réécrit le 2026-09-09 : le bloc d'origine avait été effacé par une purge trop large
+   lors d'une réécriture du bundle. Le simulateur rendait sans hauteur ni mise en page. */
+.estrora-simu{padding:76px 0 84px}
+.estrora-simu h2{font-size:32px;margin:0 0 10px}
+.estrora-simu__intro{max-width:58ch;margin:0 0 44px;opacity:.7;font-size:15px}
+.estrora-simu__scene{position:relative;display:flex;flex-direction:column;align-items:center;
+  justify-content:flex-end;min-height:240px;max-width:760px;margin:0 auto}
+.estrora-simu__objet{aspect-ratio:1;border-radius:50%;min-width:26px;max-width:210px;
+  background:radial-gradient(circle at 50% 42%,#F7E6C4,var(--e-laiton));
+  box-shadow:0 10px 40px rgba(212,166,92,.28)}
+.estrora-simu__table{position:relative;width:100%;height:13px;border-radius:3px;
+  background:var(--e-texte);margin-top:44px}
+.estrora-simu__table span{position:absolute;top:20px;left:50%;transform:translateX(-50%);
+  font-size:12.5px;letter-spacing:.06em;color:#6E655A;white-space:nowrap}
+.estrora-simu__verdict{max-width:60ch;margin:66px auto 0;text-align:center;font-size:16.5px;line-height:1.65}
+@media (max-width:620px){
+  .estrora-simu{padding:52px 0 60px}
+  .estrora-simu h2{font-size:24px}
+  .estrora-simu__scene{min-height:170px}
+  .estrora-simu__objet{max-width:140px}
+  .estrora-simu__verdict{margin-top:48px;font-size:15px;text-align:left}
+}
+
+
+/* ============ IMAGES ARRONDIES EN MOBILE — 2026-09-09 ============
+   Référence donnée par Raji : universabatjour.com. Mesuré au CDP à 390 px de
+   viewport : l'image fait 350 px, décalée de 20 px à gauche, et le rayon de 16 px
+   est porté par le PARENT (`li` en overflow:hidden), pas par l'`img` elle-même.
+   On garde notre colonne de vignettes à gauche, qui n'existe pas chez eux. */
+@media (max-width:620px){
+  .estrora-gal__scene{border-radius:16px}
+  .estrora-gal__vig{border-radius:8px;overflow:hidden}
+  .estrora-gal__vig img{border-radius:8px}
+  .estrora-zoom__piste img{border-radius:16px}
+  .estrora-panier__ligne img,.estrora-panier__vignette{border-radius:8px}
+}
+
+/* ============ ÉCHELLE UNIQUE DES TITRES DE SECTION — 2026-09-09 ============
+   Cinq tailles cohabitaient : 26 px (specs), 30 px (jamais, avis), 32 px (détails,
+   simulateur), 40 px (univers) et 48 px (engagements, FAQ, guide de tailles,
+   manifeste — hérités du h2 par défaut de Horizon, aucune règle Estrora).
+   Demande de Raji : un seul corps pour tous les h2 de section.
+   Restent hors de la règle : le pied de page (11,5 px) et le tiroir panier (21 px),
+   qui sont des étiquettes de colonne et un titre de panneau, pas des titres de section. */
+:root{--e-h2:32px}
+@media (max-width:620px){:root{--e-h2:24px}}
+.estrora-univers__tete h2,
+.estrora-det h2,
+.estrora-spec h2,
+.estrora-jamais h2,
+.estrora-avis h2,
+.estrora-simu h2,
+.estrora-eng h2,
+.estrora-faq h2,
+.estrora-tailles h2,
+.estrora-manifeste h2,
+.estrora-mes h2,
+.estrora-plan__bloc h2,
+.estrora-rendu h2,
+.estrora-temo h2{font-size:var(--e-h2);line-height:1.2}
+
+/* ============ SECTION MESURES — 2026-09-09 ============
+   Remplace le simulateur d'échelle. Le schéma coté du fournisseur est déjà dans le
+   carrousel de chaque produit : on l'affiche en grand, encadré, plutôt que de
+   redessiner un disque au-dessus d'une table imaginaire. Aucun chiffre en dur. */
+.estrora-mes{padding:76px 0 84px}
+.estrora-mes__intro{max-width:58ch;margin:10px 0 44px;opacity:.7;font-size:15px;line-height:1.65}
+/* Le schéma coté porte déjà son propre fond clair : un cadre blanc bordé par-dessus
+   dessinait un double liseré. On laisse l'image seule, simplement centrée. */
+.estrora-mes__cadre{margin:0 auto;max-width:720px;padding:0;overflow:hidden;
+  display:flex;align-items:center;justify-content:center}
+.estrora-mes__img{display:block;width:100%;height:auto;max-width:100%}
+@media (max-width:900px){
+  .estrora-mes{padding:60px 0 66px}
+}
+@media (max-width:620px){
+  .estrora-mes{padding:46px 0 52px}
+  .estrora-mes__intro{margin-bottom:26px;font-size:14px}
+  .estrora-mes__cadre{border-radius:16px}
+}
+
+/* ============ PLAN DU SITE — 2026-09-09 ============
+   Page lisible par un humain, distincte du /sitemap.xml de Shopify qui, lui, est
+   généré automatiquement et s'adresse aux robots. Sert aussi de maillage interne :
+   chaque collection y pointe vers ses produits. */
+.estrora-plan{padding:64px 0 88px}
+.estrora-plan__titre{font-family:var(--e-serif);font-weight:400;font-size:clamp(30px,4vw,44px);
+  line-height:1.15;margin:0}
+.estrora-plan__intro{max-width:58ch;margin:12px 0 0;opacity:.7;font-size:15px;line-height:1.65}
+.estrora-plan__grille{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:52px;margin-top:48px;
+  align-items:start}
+.estrora-plan__bloc h2{margin:0 0 18px;padding-bottom:12px;border-bottom:1px solid var(--e-trait)}
+.estrora-plan__liste,.estrora-plan__sous{list-style:none;margin:0;padding:0}
+.estrora-plan__liste > li{margin-bottom:20px}
+.estrora-plan__liste > li:last-child{margin-bottom:0}
+.estrora-plan a{color:var(--e-texte);text-decoration:none;border-bottom:1px solid transparent;
+  transition:border-color .2s ease,color .2s ease}
+.estrora-plan a:hover{color:var(--e-laiton);border-bottom-color:currentColor}
+.estrora-plan__liste > li > a{font-size:15.5px}
+.estrora-plan__cpt{margin-left:8px;font-size:12px;opacity:.45;font-variant-numeric:tabular-nums}
+.estrora-plan__sous{margin-top:9px;padding-left:14px;border-left:1px solid var(--e-trait);
+  display:grid;gap:7px}
+.estrora-plan__sous a{font-size:14px;opacity:.78}
+.estrora-plan__sous a:hover{opacity:1}
+@media (max-width:900px){
+  .estrora-plan__grille{grid-template-columns:1fr 1fr;gap:40px}
+  .estrora-plan__bloc:first-child{grid-column:1/-1}
+}
+@media (max-width:620px){
+  .estrora-plan{padding:40px 0 60px}
+  .estrora-plan__grille{grid-template-columns:1fr;gap:34px;margin-top:32px}
+  .estrora-plan__liste > li > a{font-size:15px}
+}
+
+/* ============ SECTION RENDU — 2026-09-09 ============
+   Grille éditoriale : la première scène tient deux colonnes sur deux rangs, les
+   suivantes s'alignent à droite puis en bas. En mobile la grille devient un
+   carrousel qui se glisse au doigt, comme la galerie de la fiche — empiler six
+   photos pleine largeur allongeait la page sans rien apporter. */
+.estrora-rendu{padding:76px 0 20px}
+.estrora-rendu__intro{max-width:56ch;margin:10px 0 0;opacity:.7;font-size:15px;line-height:1.65}
+.estrora-rendu__grille{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px}
+.estrora-rendu__vue{margin:0;background:#FAF6EF;overflow:hidden;aspect-ratio:1}
+.estrora-rendu__vue--large{grid-column:span 2;grid-row:span 2}
+.estrora-rendu__vue img{width:100%;height:100%;object-fit:cover;display:block;
+  transition:transform .6s cubic-bezier(.2,.7,.3,1)}
+.estrora-rendu__vue:hover img{transform:scale(1.035)}
+.estrora-rendu__note{max-width:62ch;margin:34px 0 0;font-size:15px;line-height:1.7;
+  padding-left:16px;border-left:2px solid var(--e-laiton)}
+@media (max-width:900px){
+  .estrora-rendu{padding:60px 0 16px}
+  .estrora-rendu__grille{grid-template-columns:repeat(2,1fr)}
+  .estrora-rendu__vue--large{grid-column:span 2;grid-row:auto;aspect-ratio:16/10}
+}
+@media (max-width:620px){
+  .estrora-rendu{padding:46px 0 12px}
+  .estrora-rendu__intro{font-size:14px}
+  .estrora-rendu__grille{display:flex;gap:10px;margin-top:28px;
+    overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;
+    overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;
+    margin-right:-24px;padding-right:24px}
+  .estrora-rendu__grille::-webkit-scrollbar{display:none}
+  .estrora-rendu__vue,.estrora-rendu__vue--large{flex:0 0 78%;aspect-ratio:1;
+    scroll-snap-align:start;border-radius:16px}
+  .estrora-rendu__note{margin-top:26px;font-size:14px}
+}
+@media (prefers-reduced-motion:reduce){.estrora-rendu__vue img{transition:none}
+  .estrora-rendu__vue:hover img{transform:none}}
+
+/* ============ NOTE ÉTOILÉE & TÉMOIGNAGES — 2026-09-09 ============
+   Jetons de composant, dérivés des jetons sémantiques du thème : aucune valeur
+   brute ici, la palette reste pilotable depuis :root. */
+:root{
+  --e-etoile:var(--e-laiton);
+  --e-etoile-vide:rgba(36,31,25,.20);
+  --e-carte-fond:#FFFFFF;
+  --e-carte-trait:rgba(36,31,25,.10);
+}
+
+/* Barre d'étoiles : deux couches identiques superposées, celle du dessus rognée à
+   la largeur de la note. Une demi-étoile se rend donc au pixel près, sans
+   demi-glyphe ni image. */
+.estrora-note__etoiles{position:relative;display:inline-block;line-height:0;vertical-align:middle;
+  flex:0 0 auto}
+.estrora-note__couche{display:flex;gap:2px;white-space:nowrap}
+.estrora-note__couche svg{width:15px;height:15px;flex:0 0 auto;fill:var(--e-etoile-vide)}
+.estrora-note__couche--plein{position:absolute;inset:0 auto 0 0;overflow:hidden}
+.estrora-note__couche--plein svg{fill:var(--e-etoile)}
+
+.estrora-note{display:inline-flex;align-items:center;gap:9px;margin:0 0 10px;
+  color:var(--e-texte);text-decoration:none;font-size:13px;line-height:1;
+  transition:opacity .2s ease}
+.estrora-note:hover{opacity:.72;color:var(--e-texte)}
+.estrora-note__chiffre{font-weight:400;letter-spacing:.01em}
+.estrora-note__nb{opacity:.6;border-bottom:1px solid rgba(36,31,25,.28);padding-bottom:1px}
+@media (max-width:620px){
+  .estrora-note{font-size:12.5px;gap:8px}
+  .estrora-note__couche svg{width:14px;height:14px}
+}
+
+/* ---- Carrousel de témoignages ---- */
+.estrora-temo{padding:70px 0 6px}
+.estrora-temo__tete{display:flex;align-items:flex-end;justify-content:space-between;gap:24px}
+.estrora-temo__note{display:flex;align-items:center;gap:9px;margin:12px 0 0;font-size:14px;opacity:.72}
+.estrora-temo__note strong{font-weight:400}
+.estrora-temo__fleches{display:flex;gap:8px;flex:0 0 auto}
+.estrora-temo__fleche{width:42px;height:42px;display:grid;place-items:center;cursor:pointer;
+  background:none;border:1px solid var(--e-trait);border-radius:50%;color:var(--e-texte);
+  transition:border-color .2s ease,background .2s ease}
+.estrora-temo__fleche:hover{border-color:var(--e-laiton);background:rgba(138,98,32,.06)}
+.estrora-temo__fleche svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.6;
+  stroke-linecap:round;stroke-linejoin:round}
+
+.estrora-temo__piste{list-style:none;margin:32px 0 0;padding:0;display:flex;gap:16px;
+  overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;
+  overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch}
+.estrora-temo__piste::-webkit-scrollbar{display:none}
+.estrora-temo__carte{flex:1 1 0;min-width:0;scroll-snap-align:start;
+  background:var(--e-carte-fond);border:1px solid var(--e-carte-trait);
+  padding:28px 26px 24px;display:flex;flex-direction:column;gap:16px}
+.estrora-temo__etoiles{align-self:flex-start}
+.estrora-temo__carte blockquote{margin:0;font-family:var(--e-serif);font-weight:400;
+  font-size:18px;line-height:1.5;letter-spacing:.005em}
+.estrora-temo__pied{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:6px;
+  font-size:12.5px;opacity:.55}
+.estrora-temo__pied span + span::before{content:"·";margin-right:8px;opacity:.7}
+
+.estrora-temo__points{display:none;gap:7px;justify-content:center;margin-top:18px}
+.estrora-temo__point{width:7px;height:7px;padding:0;border:none;border-radius:50%;cursor:pointer;
+  background:rgba(36,31,25,.22);transition:background .25s ease,transform .25s ease}
+.estrora-temo__point.est-actif{background:var(--e-laiton);transform:scale(1.35)}
+.estrora-temo__source{margin:26px 0 0;font-size:12.5px;line-height:1.6;opacity:.55;max-width:70ch}
+
+@media (max-width:900px){
+  .estrora-temo{padding:56px 0 4px}
+  .estrora-temo__carte{flex:0 0 68%}
+  .estrora-temo__points{display:flex}
+}
+@media (max-width:620px){
+  .estrora-temo{padding:44px 0 0}
+  .estrora-temo__tete{align-items:flex-start}
+  .estrora-temo__fleches{display:none}
+  .estrora-temo__piste{margin-top:24px;gap:12px;margin-right:-24px;padding-right:24px}
+  .estrora-temo__carte{flex:0 0 82%;padding:22px 20px 20px;border-radius:16px}
+  .estrora-temo__carte blockquote{font-size:16.5px}
+}
+@media (prefers-reduced-motion:reduce){
+  .estrora-temo__piste{scroll-behavior:auto}
+  .estrora-temo__point{transition:none}
+}
+
+/* Deux corrections constatées au rendu, 2026-09-09.
+   1. Dans une carte la note est toujours pleine : la couche superposée n'a plus
+      lieu d'être positionnée en absolu, sinon elle sort du flux et la barre
+      d'étoiles se rend sans hauteur.
+   2. `display:flex` sur les flèches l'emportait sur l'attribut `hidden` : elles
+      restaient affichées alors que la piste ne déborde pas. */
+.estrora-temo__etoiles .estrora-note__couche--plein{position:static;width:auto;overflow:visible}
+.estrora-temo__fleches[hidden]{display:none}
+
+/* Étoiles en jaune, pas en laiton : le brun de la marque se lit comme une icône
+   éteinte à 15 px. Demande de Raji, 2026-09-09. */
+:root{--e-etoile:#F2B01E}
+
+/* La grille des spécifications est en `auto-fit` : réduite à une seule colonne, elle
+   étalait les étapes d'installation sur toute la largeur. On la borne. */
+.estrora-spec__grille:has(> div:only-child){grid-template-columns:minmax(0,640px)}
+
+/* ============ ÉTAPES DE POSE EN IMAGES — 2026-09-09 ============
+   Posées juste sous « L'installation ». L'écart avec la section du dessus est
+   resserré : les deux blocs disent la même chose, ils doivent se lire d'un bloc.
+   Sur mobile la rangée devient une piste glissable, comme les autres carrousels. */
+.estrora-spec{padding:76px 0 26px}
+.estrora-inst{padding:0 0 78px}
+.estrora-inst__piste{list-style:none;margin:0;padding:0;display:grid;gap:16px;
+  grid-template-columns:repeat(3,1fr)}
+.estrora-inst__etape{margin:0;overflow:hidden;background:#FAF6EF;aspect-ratio:1}
+.estrora-inst__etape img{width:100%;height:100%;object-fit:cover;display:block}
+@media (max-width:900px){
+  .estrora-spec{padding:60px 0 22px}
+  .estrora-inst{padding:0 0 60px}
+}
+@media (max-width:620px){
+  .estrora-spec{padding:48px 0 18px}
+  .estrora-inst{padding:0 0 46px}
+  .estrora-inst__piste{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;
+    scrollbar-width:none;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;
+    margin-right:-24px;padding-right:24px}
+  .estrora-inst__piste::-webkit-scrollbar{display:none}
+  .estrora-inst__etape{flex:0 0 78%;scroll-snap-align:start;border-radius:16px}
+}
+
+/* Mesuré au CDP le 2026-09-09 : entre le bas du schéma coté et le titre
+   « L'installation », 160 px en desktop (84 + 76) et 100 px en mobile (52 + 48).
+   Le croquis porte déjà une large marge blanche à l'intérieur de l'image, donc les
+   deux vides se cumulaient. On resserre des deux côtés. */
+.estrora-mes{padding-bottom:16px}
+.estrora-spec{padding-top:48px}
+@media (max-width:900px){
+  .estrora-mes{padding-bottom:14px}
+  .estrora-spec{padding-top:40px}
+}
+@media (max-width:620px){
+  .estrora-mes{padding-bottom:10px}
+  .estrora-spec{padding-top:30px}
+}
+
+/* Moyens de paiement en logos, sous le bouton d'ajout au panier. Les SVG viennent de
+   `payment_type_svg_tag` : ce sont les marques officielles, a leurs proportions, et
+   seuls les moyens actives sur la boutique sont rendus. Hauteur fixe, largeur libre,
+   pour que Visa et Shop Pay ne se deforment pas l'un par rapport a l'autre. */
+.estrora-buy__paie{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-wrap:wrap;
+  align-items:center;justify-content:center;gap:8px}
+.estrora-buy__paie li{display:flex}
+.estrora-buy__paie-icone{height:26px;width:auto;display:block;border-radius:4px;
+  box-shadow:0 0 0 1px rgba(36,31,25,.10)}
+@media (max-width:620px){
+  .estrora-buy__paie{gap:7px;margin-top:12px}
+  .estrora-buy__paie-icone{height:24px}
+}
+
+/* Pastille sans photo : la valeur de la variante s'écrit dans le carré. Largeur
+   libre, sinon « 100 cm » déborde d'un carré de 46 px. Hauteur conservée pour que
+   les pastilles texte et photo s'alignent quand un produit mélange les deux. */
+.estrora-bundle__pastille:has(.estrora-bundle__valeur){width:auto;min-width:52px;padding:0 12px}
+.estrora-bundle__valeur{display:grid;place-items:center;height:100%;white-space:nowrap;
+  font-family:var(--e-sans);font-size:13px;letter-spacing:.01em;color:var(--e-texte)}
+.estrora-bundle__pastille:has(input:checked) .estrora-bundle__valeur{font-weight:500}
+@media (max-width:620px){
+  .estrora-bundle__pastille:has(.estrora-bundle__valeur){min-width:48px;padding:0 10px}
+  .estrora-bundle__valeur{font-size:12.5px}
+}
+
+/* Série de cinq scènes : la grille en trois colonnes laissait un trou en bas à
+   droite (1 grande + 2 + 2). La quatrième prend alors deux colonnes et s'étire à la
+   hauteur de la rangée, ce qui referme la ligne sans rogner personne.
+   Trait n'a que cinq décors, contre six pour l'applique en verre. */
+.estrora-rendu__grille:has(> :nth-child(5):last-child) > :nth-child(4){
+  grid-column:span 2;aspect-ratio:2.04}
+@media (max-width:900px){
+  .estrora-rendu__grille:has(> :nth-child(5):last-child) > :nth-child(4){
+    grid-column:auto;aspect-ratio:1}
+}
+
+/* L'ecart titre -> image de la section mesures etait porte par le sous-titre et sa
+   marge de 44 px. Le sous-titre retire, l'image collait au titre : 0 px mesure au
+   CDP le 2026-09-09. La marge passe sur l'image, et seulement quand elle suit
+   directement le titre — un sous-titre remis garde alors la sienne. */
+.estrora-mes h2 + .estrora-mes__cadre{margin-top:40px}
+@media (max-width:620px){
+  .estrora-mes h2 + .estrora-mes__cadre{margin-top:28px}
+}
+
+/* Badge « Avis vérifié », a cote des etoiles de chaque carte. Discret : c'est une
+   mention de statut, pas un argument. Le libelle vient du reglage du bloc. */
+.estrora-temo__entete{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.estrora-temo__badge{display:inline-flex;align-items:center;gap:5px;
+  padding:3px 9px 3px 7px;border-radius:999px;
+  background:rgba(138,98,32,.08);color:var(--e-laiton);
+  font-size:11px;letter-spacing:.03em;white-space:nowrap;line-height:1.5}
+.estrora-temo__badge svg{width:11px;height:11px;flex:0 0 auto;fill:none;stroke:currentColor;
+  stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+@media (max-width:620px){
+  .estrora-temo__entete{gap:8px}
+  .estrora-temo__badge{font-size:10.5px;padding:2px 8px 2px 6px}
+}
+
+/* Badge plein, pas une mention. Fond laiton, texte creme, coche dans un disque
+   blanc : il se lit comme un badge a distance, ce que la version translucide ne
+   faisait pas. Demande de Raji, 2026-09-09. */
+.estrora-temo__badge{background:var(--e-laiton);color:#FAF6EF;
+  padding:5px 12px 5px 6px;gap:7px;font-size:11.5px;font-weight:500;letter-spacing:.04em}
+.estrora-temo__badge-coche{display:grid;place-items:center;flex:0 0 auto;
+  width:16px;height:16px;border-radius:50%;background:#FAF6EF}
+.estrora-temo__badge-coche svg{width:9px;height:9px;fill:none;stroke:var(--e-laiton);
+  stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round}
+@media (max-width:620px){
+  .estrora-temo__badge{font-size:11px;padding:4px 11px 4px 5px;gap:6px}
+  .estrora-temo__badge-coche{width:15px;height:15px}
+}
+
+/* Retour au texte simple, aligne sur les etoiles : ni pastille, ni coche, ni fond.
+   Demande de Raji, 2026-09-09. On neutralise l'habillage precedent plutot que de
+   le decouper dans la feuille — regle du fichier : on ajoute a la fin. */
+.estrora-temo__badge{background:none;padding:0;border-radius:0;gap:0;
+  color:#6E655A;font-size:12.5px;font-weight:400;letter-spacing:.01em;line-height:1}
+.estrora-temo__badge-coche{display:none}
+.estrora-temo__entete{align-items:center;gap:9px}
+@media (max-width:620px){
+  .estrora-temo__badge{font-size:12px;padding:0}
+}
+
+/* Série de quatre scènes : 1 grande + 2 en colonne laissaient deux trous en bas.
+   La quatrième prend toute la largeur, en bandeau. Ratio calé sur trois colonnes
+   plus deux gouttieres, pour que sa hauteur egale celle d'une case carree. */
+.estrora-rendu__grille:has(> :nth-child(4):last-child) > :nth-child(4){
+  grid-column:1/-1;aspect-ratio:3.07}
+@media (max-width:900px){
+  .estrora-rendu__grille:has(> :nth-child(4):last-child) > :nth-child(4){
+    grid-column:1/-1;aspect-ratio:2.04}
+}
+@media (max-width:620px){
+  .estrora-rendu__grille:has(> :nth-child(4):last-child) > :nth-child(4){
+    grid-column:auto;aspect-ratio:1}
+}
+
+
+/* ============ MENU MOBILE : PANNEAU EN SURCOUCHE — 2026-09-09 ============
+   Le panneau etait en `position:relative`, donc dans le flux du document. A
+   l'ouverture, le JS pose `overflow:hidden` sur body ; ca casse le `position:sticky`
+   de l'entete, qui retombe a sa position statique en haut du document — et le
+   panneau part avec elle. Mesure au CDP : page defilee a 1884 px, le haut du
+   panneau se trouvait a -1800 px. Le voile assombrissait l'ecran et le menu
+   restait invisible deux ecrans plus haut.
+   Le panneau devient une vraie surcouche. Son ancrage vient de `--e-menu-haut`,
+   pose par le JS depuis la position de la barre, releve avant le blocage. */
+.estrora-entete__panneau{position:fixed;left:0;right:0;
+  top:var(--e-menu-haut,84px);
+  max-height:calc(100dvh - var(--e-menu-haut,84px));
+  overflow-y:auto;overscroll-behavior:contain}
+
+/* L'entete est declaree `position:sticky; top:0`, mais elle ne collait jamais : son
+   parent, le conteneur de section genere par Shopify, fait exactement sa hauteur —
+   85 px mesures au CDP. Un element collant ne glisse que dans son bloc contenant,
+   elle n'avait donc aucune course et disparaissait des le premier defilement.
+   On efface la boite des deux conteneurs : le bloc contenant devient la page. */
+div:has(> .estrora-entete),
+div:has(> div > .estrora-entete){display:contents}
+
+
+/* ============ HAMBURGER : CROIX A L'OUVERTURE — 2026-09-10 ============
+   L'etat ouvert appliquait `transform:rotate(90deg)` au SVG entier : trois lignes
+   horizontales tournees d'un quart de tour donnent trois lignes verticales, « ||| ».
+   La regle voisine transitionnait `d`, l'attribut de trace, mais aucun `d` de
+   remplacement n'etait jamais defini : la croix n'a jamais existe.
+   Les deux traces extremes basculent maintenant en croix, celui du milieu s'efface.
+   L'ordre compte : `rotate(...) translateY(...)` translate d'abord, puis pivote
+   autour du centre du viewBox — l'inverse decalerait la croix. */
+.estrora-entete__burger svg{transition:none}
+.estrora-entete__burger.est-ouvert svg{transform:none}
+.estrora-entete__burger svg path{transition:transform .3s cubic-bezier(.2,.7,.3,1),opacity .18s ease;
+  transform-origin:center}
+.estrora-entete__burger.est-ouvert .e-burger-haut{transform:rotate(45deg) translateY(5px)}
+.estrora-entete__burger.est-ouvert .e-burger-milieu{opacity:0}
+.estrora-entete__burger.est-ouvert .e-burger-bas{transform:rotate(-45deg) translateY(-5px)}
+@media (prefers-reduced-motion:reduce){.estrora-entete__burger svg path{transition:none}}
+
+/* ============ BARRE AU-DESSUS DU VOILE — 2026-09-10 ============
+   Le voile est un enfant de l'entete, qui porte `z-index:60` et cree donc un
+   contexte d'empilement. A l'interieur, le voile (55) se peignait au-dessus du fond
+   de l'entete ET de la barre, restee sans `z-index`. Resultat mesure au CDP :
+   `elementFromPoint` au centre de la croix renvoyait le voile — la croix etait
+   assombrie de 34 % et ne recevait aucun clic. La barre passe donc au-dessus, avec
+   son propre fond opaque : sans lui, le voile transparaitrait au travers.
+   Le liseré du panneau est retire : l'entete en porte deja un, les deux se
+   cumulaient en une couture de 2 px juste sous la barre. */
+.estrora-entete__barre{position:relative;z-index:62;background:#FAF6EF}
+.estrora-entete__panneau{border-top:0}
+
+/* ============ TEXTE SEO DÉPLIABLE — ACCUEIL — 2026-09-10 ============
+   Modèle demandé par Raji, relevé sur le-sac-chat.com : un bouton en bas de page
+   ouvre un pavé de texte optimisé. Rendu ici avec `<details>` natif — clavier,
+   lecteur d'écran et Ctrl+F fonctionnent sans JS, et le texte reste dans le DOM
+   donc indexable, replié ou non.
+   Le marqueur natif du `summary` est retiré des deux côtés (WebKit et standard),
+   sinon Safari dessine son triangle EN PLUS de la flèche du libellé. */
+.estrora-seotexte{padding:8px 0 72px}
+.estrora-seotexte__bloc{border-top:1px solid var(--e-trait);padding-top:28px}
+.estrora-seotexte__btn{display:flex;align-items:center;justify-content:space-between;
+  gap:16px;cursor:pointer;list-style:none;
+  font-family:var(--e-sans);font-size:15px;line-height:1.4;
+  padding:16px 20px;border:1px solid var(--e-trait);border-radius:999px;
+  background:var(--e-carte-fond);color:var(--e-texte);
+  transition:border-color .2s ease,background .2s ease}
+.estrora-seotexte__btn::-webkit-details-marker{display:none}
+.estrora-seotexte__btn:hover{border-color:var(--e-laiton);background:#fff}
+.estrora-seotexte__btn:focus-visible{outline:2px solid var(--e-laiton);outline-offset:3px}
+.estrora-seotexte__fleche{flex:none;font-size:11px;opacity:.55;transition:transform .25s ease}
+.estrora-seotexte__bloc[open] .estrora-seotexte__fleche{transform:rotate(180deg)}
+
+.estrora-seotexte__corps{padding:32px 4px 0;max-width:74ch;
+  animation:e-rise .4s ease both}
+.estrora-seotexte__corps h2{font-size:var(--e-h2);line-height:1.2;margin:0 0 20px}
+.estrora-seotexte__corps h3{font-size:19px;line-height:1.3;margin:32px 0 10px}
+.estrora-seotexte__corps p{margin:0 0 14px;font-size:15px;line-height:1.7;opacity:.82}
+.estrora-seotexte__corps strong{font-weight:600;opacity:1}
+.estrora-seotexte__corps a{border-bottom:1px solid rgba(0,0,0,.14)}
+
+@media (max-width:620px){
+  .estrora-seotexte{padding:4px 0 56px}
+  .estrora-seotexte__btn{font-size:14px;padding:14px 18px;text-align:left}
+  .estrora-seotexte__corps{padding-top:26px}
+  .estrora-seotexte__corps h3{font-size:17px}
+}
+@media (prefers-reduced-motion:reduce){
+  .estrora-seotexte__corps{animation:none}
+  .estrora-seotexte__fleche{transition:none}
+}
+
+/* Colonne de lecture centree — 2026-09-10.
+   Mesuree a 74ch, la colonne laissait la moitie droite du bandeau vide a 1280 px et
+   le pave paraissait tomber du bouton. Centree, la meme largeur de lecture se lit
+   comme un choix. Le bouton, lui, reste pleine largeur : c'est lui qui porte le geste. */
+.estrora-seotexte__corps{margin-left:auto;margin-right:auto}
+
+/* ============ ACCUEIL — OSSATURE MODELE le-sac-chat.com — 2026-09-10 ============
+   Structure relevee au CDP aux deux largeurs : 12 sections identiques en PC et en
+   mobile, seules les hauteurs changent. Il n'y a donc qu'une ossature, responsive,
+   et aucune section n'est masquee d'un cote ou de l'autre. */
+
+/* ---- Bloc image + texte -------------------------------------------------- */
+.estrora-duo{padding:56px 0}
+.estrora-duo__grille{display:grid;grid-template-columns:1fr;gap:0;
+  border-radius:20px;overflow:hidden;background:var(--e-carte-fond);
+  border:1px solid var(--e-trait)}
+.estrora-duo__media{margin:0;line-height:0;background:var(--e-fond)}
+.estrora-duo__img{display:block;width:100%;height:100%;object-fit:cover;aspect-ratio:1/1}
+.estrora-duo__panneau{padding:32px 24px 36px}
+.estrora-duo__sur{margin:0 0 10px}
+.estrora-duo__titre{font-size:var(--e-h2);line-height:1.18;margin:0 0 16px;max-width:20ch}
+.estrora-duo__texte{font-size:15px;line-height:1.7;opacity:.82;max-width:52ch}
+.estrora-duo__texte p{margin:0 0 12px}
+.estrora-duo__texte strong{font-weight:600;opacity:1}
+
+.estrora-duo__puces{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:16px}
+.estrora-duo__puces li{display:grid;grid-template-columns:20px 1fr;gap:12px;align-items:start}
+.estrora-duo__coche{color:var(--e-laiton);line-height:0;margin-top:2px}
+.estrora-duo__puces strong{display:block;font-size:15px;font-weight:600;line-height:1.4}
+.estrora-duo__detail{display:block;font-size:14px;line-height:1.6;opacity:.7;margin-top:2px}
+
+.estrora-duo__cta{display:inline-block;margin-top:28px;padding:14px 26px;
+  border-radius:999px;background:var(--e-texte);color:var(--e-fond);
+  font-family:var(--e-sans);font-size:13px;letter-spacing:.08em;text-transform:uppercase;
+  transition:opacity .2s ease}
+.estrora-duo__cta:hover{color:var(--e-fond);opacity:.86}
+
+@media (min-width:900px){
+  .estrora-duo{padding:64px 0}
+  .estrora-duo__grille{grid-template-columns:minmax(0,46fr) minmax(0,54fr);align-items:stretch}
+  .estrora-duo__panneau{padding:52px 48px}
+  /* L'inversion se fait ici, pas dans le balisage : le DOM garde l'ordre image puis
+     texte, qui reste le bon une fois rempile en mobile. */
+  .estrora-duo--inverse .estrora-duo__media{order:2}
+  .estrora-duo--inverse .estrora-duo__panneau{order:1}
+}
+
+/* ---- Grille produits ----------------------------------------------------- */
+.estrora-grille{padding:56px 0}
+.estrora-grille__tete{display:flex;align-items:baseline;justify-content:space-between;
+  gap:20px;flex-wrap:wrap}
+.estrora-grille__titre{font-size:var(--e-h2);line-height:1.2;margin:0}
+.estrora-grille__tout{font-size:14px;border-bottom:1px solid currentColor;padding-bottom:2px}
+.estrora-grille__intro{margin:12px 0 0;max-width:58ch;font-size:15px;line-height:1.65;opacity:.7}
+
+.estrora-grille__liste{list-style:none;margin:32px 0 0;padding:0;
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 16px}
+.estrora-grille__lien{display:block;color:inherit}
+.estrora-grille__lien:hover{color:inherit}
+.estrora-grille__vignette{display:block;border-radius:14px;overflow:hidden;
+  background:var(--e-carte-fond);line-height:0}
+.estrora-grille__vignette img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;
+  transition:transform .45s ease}
+.estrora-grille__lien:hover .estrora-grille__vignette img{transform:scale(1.03)}
+.estrora-grille__nom{font-size:16px;line-height:1.35;margin:14px 0 0}
+/* La cote remplace le prix : decision de Raji du 2026-09-10, les 7 produits sont a
+   0,00 EUR et afficher « 0,00 € » sur l'accueil aurait ete pire que de ne rien dire. */
+.estrora-grille__cote{margin:5px 0 0;font-size:13px;line-height:1.5;opacity:.62}
+.estrora-grille__voir{display:inline-block;margin-top:10px;font-size:13px;
+  color:var(--e-laiton);border-bottom:1px solid rgba(0,0,0,.14);padding-bottom:1px}
+
+@media (min-width:760px){
+  .estrora-grille{padding:64px 0}
+  .estrora-grille__liste{grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+}
+@media (prefers-reduced-motion:reduce){
+  .estrora-grille__vignette img{transition:none}
+  .estrora-grille__lien:hover .estrora-grille__vignette img{transform:none}
+}
+
+/* Photo de collection dans la tuile d'univers — 2026-09-10.
+   Le cadre est en `position:relative` et porte deja son ratio 4/5 : la photo se pose
+   en absolu par-dessus, sans changer la hauteur de la tuile. Sans cette regle l'image
+   sortait a sa taille naturelle et cassait la grille. Le dessin CSS reste le repli
+   quand une collection n'a pas d'image. */
+.e-card__photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+  transition:transform .5s cubic-bezier(.22,.61,.36,1)}
+.e-card:hover .e-card__photo{transform:scale(1.045)}
+@media (prefers-reduced-motion:reduce){
+  .e-card__photo{transition:none}
+  .e-card:hover .e-card__photo{transform:none}
+}
+
+/* Nombre de colonnes = nombre de pieces — 2026-09-10.
+   `repeat(4, 1fr)` en dur laissait une colonne vide sur la grille des trois appliques,
+   et la rangee paraissait tomber a gauche. Le bloc ecrit son propre compte dans `--n`,
+   la grille s'y adapte. Repli a 4 si la variable manque. */
+@media (min-width:760px){
+  .estrora-grille__liste{grid-template-columns:repeat(var(--n,4),minmax(0,1fr))}
+}
+/* Le H2 des blocs image + texte respirait trop peu au-dessus du paragraphe. */
+.estrora-duo__titre{margin-bottom:20px}
+
+/* Specificite — correctif du 2026-09-10.
+   `.estrora h2, .estrora h3 { margin:0 }` vaut 0,1,1 (une classe + un element) et
+   battait `.estrora-duo__titre` qui ne vaut que 0,1,0. Les marges des titres de ces
+   nouveaux blocs tombaient donc a zero, mesure a 0px au CDP. On requalifie avec
+   l'element, meme poids que la regle generale, et on gagne par l'ordre du fichier. */
+h2.estrora-duo__titre{margin:0 0 22px}
+h2.estrora-grille__titre{margin:0}
+h3.estrora-grille__nom{margin:14px 0 0}
+h3.e-card__label{margin:0}
+
+/* ============ ACCUEIL — BANNIÈRE PHOTO ET RESPIRATION MOBILE — 2026-09-13 ============
+   Demande de Raji : une vraie bannière photographique en tête de page, et un mobile
+   qui ne fait plus 10 563 px de haut. Deux chantiers, un seul ajout en fin de fichier
+   — jamais de découpe au milieu, règle du vault après deux purges par regex.
+
+   Le texte de la bannière reste du HTML posé par-dessus la photo : Google le lit, il
+   reste net à tous les écrans, et il se change sans regénérer l'image. */
+
+/* ---- Bannière photo ------------------------------------------------------ */
+.estrora-hero--photo{min-height:clamp(440px,62vh,640px);background:#1A1613;
+  display:flex;align-items:flex-end;isolation:isolate}
+.estrora-hero__photo{position:absolute;inset:0;z-index:0}
+.estrora-hero__photo img{width:100%;height:100%;object-fit:cover;display:block}
+
+/* Voile en dégradé plutôt qu'un noir uniforme : la photo garde ses matières à
+   droite, le texte gagne son contraste à gauche. Le côté du dégradé suit celui du
+   texte, donc il bascule en bas sur mobile, où le texte passe sous le sujet. */
+.estrora-hero--photo .estrora-hero__voile{position:absolute;inset:0;z-index:1;
+  background:linear-gradient(180deg,rgba(20,16,13,.10) 0%,rgba(20,16,13,.24) 38%,rgba(20,16,13,.74) 100%)}
+.estrora-hero--photo .estrora-hero__texte{position:relative;z-index:2;
+  padding:0 0 clamp(36px,6vw,72px);color:#F7F2E8;max-width:600px;gap:18px}
+.estrora-hero--photo .estrora-hero__sur{color:#E8CFA0}
+.estrora-hero--photo h1{color:#FBF7EF;text-shadow:0 1px 26px rgba(0,0,0,.32)}
+.estrora-hero--photo p{color:rgba(247,242,232,.88);max-width:46ch}
+.estrora-hero--photo .e-btn--dark{background:#F7F2E8;color:#1A1613;border-color:#F7F2E8}
+.estrora-hero--photo .e-btn--dark:hover{background:#fff;color:#1A1613}
+
+@media (min-width:900px){
+  /* En paysage, le tiers gauche de l'image est laissé calme à la génération :
+     le voile devient donc latéral et le texte se cale en milieu de hauteur. */
+  .estrora-hero--photo{align-items:center}
+  .estrora-hero--photo .estrora-hero__voile{
+    background:linear-gradient(90deg,rgba(20,16,13,.72) 0%,rgba(20,16,13,.48) 38%,rgba(20,16,13,.06) 72%,rgba(20,16,13,0) 100%)}
+  .estrora-hero--photo .estrora-hero__texte{padding:clamp(72px,8vh,112px) 0}
+}
+
+/* ---- Respiration mobile -------------------------------------------------- */
+/* La page mesurait 10 563 px à 390 px de large pour seize références. Les sections
+   gardent toutes leur place — aucune n'est masquée, la structure validée le 2026-09-10
+   tient — mais leurs marges verticales étaient calées sur le desktop. */
+@media (max-width:749px){
+  .estrora-duo{padding:34px 0}
+  .estrora-duo__grille{border-radius:16px}
+  .estrora-duo__panneau{padding:24px 20px 28px}
+  .estrora-duo__puces{margin-top:18px;gap:12px}
+  .estrora-duo__cta{margin-top:20px}
+  /* La photo carrée mangeait un écran entier avant le moindre mot. En 4/3 elle
+     montre la même scène et rend 25 % de hauteur au texte. */
+  .estrora-duo__img{aspect-ratio:4/3}
+
+  .estrora-grille{padding:34px 0}
+  .estrora-grille__liste{margin-top:20px;gap:16px 12px}
+  .estrora-grille__nom{font-size:15px;margin-top:10px}
+
+  .estrora-hero--photo{min-height:clamp(420px,72vh,560px)}
+  .estrora-hero--photo .estrora-hero__texte{gap:14px}
+}
+
+/* ---- Univers : deux tuiles par ligne en mobile — 2026-09-13 --------------
+   Mesuré au CDP à 390 px : la section pesait 2 370 px à elle seule, soit près du
+   quart de la page, parce que `minmax(260px,1fr)` retombe à une colonne sous 300 px
+   utiles et que chaque tuile porte un ratio 4/5. Deux par ligne, la section tombe
+   à environ 1 100 px sans qu'aucune tuile disparaisse. Le libellé reste lisible :
+   c'est le cadre qui rétrécit, pas le texte. */
+@media (max-width:749px){
+  .estrora-univers{padding:40px 0}
+  .estrora-univers__grille{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+  .estrora-univers__tete{margin-bottom:22px;gap:12px}
+  .estrora-univers__tete h2{font-size:var(--e-h2)}
+  .e-card{gap:10px}
+  .e-card__label{font-size:15px;line-height:1.3}
+  .e-card__sous{font-size:13px;line-height:1.45}
+
+  /* Le hero dessiné garde 720 px de haut alors que la lampe SVG y est à 35 %
+     d'opacité : on rend 200 px au premier écran tant que la photo n'est pas posée. */
+  .estrora-hero:not(.estrora-hero--photo){min-height:520px}
+  .estrora-hero:not(.estrora-hero--photo) .estrora-hero__texte{padding:56px 0}
+}
+
+/* ---- Guide de tailles : les cartes n'avaient aucun style — 2026-09-13 -----
+   Le bloc `estrora-guide-tailles` sort un `<b>` suivi d'un `<span>`, tous deux en
+   ligne par défaut : à 390 px le rendu donnait « Table de 180 cmSuspension de 60 à
+   90 cm », les deux valeurs soudées. Aucune règle `.estrora-tailles__grille` ni
+   `.estrora-tailles__carte` n'existait dans la feuille. On les écrit ici. */
+.estrora-tailles__grille{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+  gap:14px;margin-top:26px}
+.estrora-tailles__carte{display:flex;flex-direction:column;gap:6px;
+  padding:20px 22px;border:1px solid var(--e-trait);border-radius:16px;
+  background:var(--e-carte-fond)}
+.estrora-tailles__carte b{font-family:var(--e-serif);font-weight:400;font-size:18px;line-height:1.25}
+.estrora-tailles__carte span{font-size:14px;line-height:1.6;opacity:.72}
+.estrora-tailles__intro{margin:10px 0 0;max-width:60ch;font-size:15px;line-height:1.65;opacity:.78}
+@media (max-width:749px){
+  .estrora-tailles{padding:34px 0}
+  .estrora-tailles__grille{grid-template-columns:1fr;gap:10px;margin-top:20px}
+  .estrora-tailles__carte{padding:16px 18px}
+  .estrora-tailles__carte b{font-size:17px}
+}
+
+/* ---- Bannière : contraste du texte sur la photo — correctif du 2026-09-14 ----
+   Mesuré au rendu réel à 1440 px : la colonne de lecture de `.estrora-wrap` commence
+   à l'intérieur du tiers calme, donc le sous-titre tombait sur le miroir et la console.
+   Deux corrections, aucune sur l'image : la colonne de texte est raccourcie pour rester
+   dans la zone calme, et le dégradé porte plus loin vers la droite. */
+@media (min-width:900px){
+  .estrora-hero--photo .estrora-hero__voile{
+    background:linear-gradient(90deg,rgba(20,16,13,.80) 0%,rgba(20,16,13,.64) 26%,
+      rgba(20,16,13,.34) 52%,rgba(20,16,13,.04) 78%,rgba(20,16,13,0) 100%)}
+  .estrora-hero--photo .estrora-hero__texte{max-width:520px}
+  .estrora-hero--photo p{max-width:38ch}
+}
+/* Le sous-titre restait le maillon faible : il porte l'argument, il doit se lire
+   d'un coup d'œil. Poids et ombre légers plutôt qu'un aplat qui salirait la photo. */
+.estrora-hero--photo p{color:rgba(250,246,238,.94);text-shadow:0 1px 14px rgba(0,0,0,.42)}
+.estrora-hero--photo .estrora-hero__sur{text-shadow:0 1px 10px rgba(0,0,0,.4)}
+
+/* ============ ACCUEIL — PASSE ÉDITORIALE — 2026-09-14 ============
+   Retour de Raji sur le rendu en ligne : « ça fait trop débutant, ça fait trop IA ».
+   Le défaut n'était pas dans les photos mais dans l'habillage : carte arrondie +
+   bordure + panneau teinté + pastilles à coche + bouton pilule, tous les tics d'un
+   gabarit générique empilés dans le même bloc. On enlève l'habillage, on garde la
+   photo, le titre et l'air. Rien n'est supprimé côté contenu. */
+
+/* ---- Bloc image + texte : sans cadre, sans pastille, sans pilule ---------- */
+.estrora-duo__grille{border:0;border-radius:0;background:transparent;gap:0}
+.estrora-duo__media{border-radius:2px;overflow:hidden}
+.estrora-duo__panneau{background:transparent}
+.estrora-duo__sur{font-size:11px;letter-spacing:.26em;text-transform:uppercase;
+  color:var(--e-laiton);opacity:.9}
+h2.estrora-duo__titre{font-size:clamp(26px,2.6vw,38px);line-height:1.14;
+  letter-spacing:-.01em;max-width:16ch;margin:0 0 18px}
+.estrora-duo__texte{font-size:16px;line-height:1.72;opacity:.78;max-width:46ch}
+
+/* Les puces : un filet et un titre, plus de rond coché. Une liste se lit à la
+   typographie, pas à l'icône. */
+.estrora-duo__puces{margin-top:30px;gap:0;border-top:1px solid var(--e-trait)}
+.estrora-duo__puces li{grid-template-columns:1fr;gap:2px;
+  padding:16px 0;border-bottom:1px solid var(--e-trait)}
+.estrora-duo__coche{display:none}
+.estrora-duo__puces strong{font-size:15px;font-weight:500;letter-spacing:.01em}
+.estrora-duo__detail{font-size:14px;opacity:.62;margin-top:3px}
+
+/* Tous les boutons d'action portent le noir de marque, celui du bouton d'ajout au
+   panier. Celui-ci etait un lien souligne : sur une page ou tout le reste est un bloc
+   noir plein, il se lisait comme une note de bas de page. Le rond a saute avec, le
+   theme n'a d'angles vifs nulle part ailleurs. Arrete avec Raji le 2026-09-16. */
+.estrora-duo__cta{display:inline-flex;align-items:center;justify-content:center;
+  height:54px;padding:0 38px;margin-top:26px;border:none;border-radius:0;
+  background:var(--e-texte);color:#FAF6EF;
+  font-family:var(--e-sans);font-size:13px;letter-spacing:.08em;text-transform:uppercase;
+  transition:background .25s ease,color .25s ease}
+.estrora-duo__cta:hover{background:#3E362B;color:#FAF6EF;opacity:1}
+
+@media (min-width:900px){
+  .estrora-duo{padding:76px 0}
+  .estrora-duo__grille{grid-template-columns:minmax(0,54fr) minmax(0,46fr);
+    gap:clamp(40px,5vw,80px);align-items:center}
+  .estrora-duo__panneau{padding:0}
+  .estrora-duo__img{aspect-ratio:4/3}
+}
+
+/* ---- Grille produits : une rangée qui défile ----------------------------- */
+/* Demande de Raji : « je veux pouvoir tourner vers la droite ». Défilement
+   horizontal natif, calé au point d'arrêt, sans JavaScript — donc rien à charger,
+   et le clavier comme le trackpad marchent déjà. La dernière carte garde sa marge
+   pour qu'on voie qu'il y a une suite. */
+.estrora-grille__liste{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(230px,1fr);
+  grid-template-columns:none;overflow-x:auto;scroll-snap-type:x mandatory;
+  scroll-padding-left:var(--e-gouttiere,20px);
+  gap:18px;padding-bottom:6px;
+  scrollbar-width:thin;scrollbar-color:var(--e-trait) transparent}
+.estrora-grille__liste::-webkit-scrollbar{height:3px}
+.estrora-grille__liste::-webkit-scrollbar-thumb{background:var(--e-trait);border-radius:3px}
+.estrora-grille__carte{scroll-snap-align:start}
+.estrora-grille__vignette{border-radius:2px}
+.estrora-grille__nom{font-size:16px;font-weight:400}
+.estrora-grille__voir{border-bottom-color:rgba(0,0,0,.2)}
+
+@media (min-width:760px){
+  /* Quatre cartes pleines dans la vue, la cinquième dépasse : c'est ce dépassement
+     qui dit qu'on peut faire défiler. */
+  .estrora-grille__liste{grid-auto-columns:minmax(0,calc((100% - 3*18px)/4));gap:18px}
+}
+@media (max-width:749px){
+  .estrora-grille__liste{grid-auto-columns:minmax(0,64%);gap:12px}
+}
+
+/* ---- Guide des tailles : schéma dessiné plutôt qu'image d'ambiance -------- */
+/* Retour de Raji du 2026-09-14 : la section faisait « trop IA ». Elle dit une règle
+   de proportion : un trait coté la démontre, une photo ne ferait que l'illustrer. */
+.estrora-tailles__haut{display:grid;grid-template-columns:1fr;gap:28px;align-items:center}
+.estrora-tailles__intro-bloc h2{font-size:clamp(26px,2.6vw,38px);line-height:1.14;margin:10px 0 14px}
+.estrora-tailles__schema{margin:0;padding:22px 18px 16px;border:1px solid var(--e-trait);
+  border-radius:2px;background:var(--e-carte-fond);color:var(--e-texte)}
+.estrora-tailles__schema svg{display:block;width:100%;height:auto}
+.estrora-tailles__cote{font-family:var(--e-sans);font-size:11px;letter-spacing:.12em;
+  text-transform:uppercase;fill:currentColor;opacity:.62}
+.estrora-tailles__schema figcaption{margin-top:14px;font-size:13px;line-height:1.55;
+  opacity:.6;text-align:center}
+@media (min-width:900px){
+  .estrora-tailles__haut{grid-template-columns:minmax(0,44fr) minmax(0,56fr);gap:56px}
+  .estrora-tailles__schema{padding:30px 28px 22px}
+}
+
+/* ---- Cartes produit plus grandes, défilement qui se voit — 2026-09-14 ------
+   Retour de Raji : « mets-les en plus grand, et sur mobile on doit pouvoir slider,
+   on en voit deux et un à moitié ». Deux réglages, une même logique : la largeur de
+   carte est fixée pour qu'une carte soit toujours COUPÉE au bord droit. C'est ce
+   morceau visible qui dit qu'il y a une suite — une rangée qui tombe juste laisse
+   croire qu'on a tout vu. */
+@media (min-width:760px){
+  /* Trois cartes pleines au lieu de quatre : l'image gagne un tiers de surface. */
+  .estrora-grille__liste{grid-auto-columns:minmax(0,calc((100% - 2.6*22px)/3.35));gap:22px}
+}
+@media (max-width:749px){
+  /* 40 % de la largeur utile : deux cartes entières et le début de la troisième. */
+  .estrora-grille__liste{grid-auto-columns:minmax(0,40%);gap:14px}
+  .estrora-grille__nom{font-size:14px;line-height:1.3;margin-top:9px}
+  .estrora-grille__cote{font-size:12px}
+  .estrora-grille__voir{font-size:12px;margin-top:7px}
+}
+/* Le débord doit rester visible jusqu'au bord de l'écran, sinon la carte coupée
+   s'arrête sur la gouttière et le geste ne se devine plus. */
+.estrora-grille__liste{scroll-padding-inline:0}
+
+/* ---- Correctif du 2026-09-14 : les cartes refusaient de déborder ----------
+   Mesuré au CDP à 390 px : conteneur 342 px, défilement 342 px, cartes 105 px.
+   `grid-auto-columns:minmax(0,40%)` laisse un minimum de zéro : plutôt que de
+   déborder, la grille écrasait les trois cartes pour les faire tenir. Résultat
+   inverse de la demande — plus petites, et aucun geste de défilement possible.
+   Une largeur ferme force le débordement, donc le défilement, donc la carte
+   coupée au bord qui annonce la suite. */
+@media (min-width:760px){
+  .estrora-grille__liste{grid-auto-columns:calc((100% - 44px)/3.15)}
+}
+@media (max-width:749px){
+  .estrora-grille__liste{grid-auto-columns:44%}
+}
+
+/* ---- Guide des tailles : la photo d'exemple ------------------------------ */
+.estrora-tailles__exemple{margin:0}
+.estrora-tailles__exemple img{display:block;width:100%;height:auto;border-radius:2px}
+.estrora-tailles__exemple figcaption{margin-top:12px;font-size:13px;line-height:1.55;opacity:.62}
+
+/* ============ MOUVEMENT — 2026-09-14 ============
+   Relevé chez le concurrent modèle : entête collant, apparitions au défilement sur
+   une trentaine d'éléments, transitions sur `opacity` et `transform` en cubic-bezier.
+   Même grammaire ici, en plus sobre : une seule courbe, une seule distance, un seul
+   décalage. Le mouvement sert à guider l'œil, pas à se faire remarquer.
+
+   L'état de départ n'existe QUE si le script a tourné (`.e-motion-on` sur <html>) :
+   si le JavaScript échoue ou qu'il est bloqué, la page reste entièrement lisible. */
+:root{--e-courbe:cubic-bezier(.22,.61,.36,1);--e-montee:18px}
+
+.e-motion-on .estrora-duo__media,
+.e-motion-on .estrora-duo__panneau,
+.e-motion-on .estrora-tailles__intro-bloc,
+.e-motion-on .estrora-tailles__exemple,
+.e-motion-on .estrora-tailles__schema,
+.e-motion-on .estrora-tailles__carte,
+.e-motion-on .estrora-grille__tete,
+.e-motion-on .estrora-grille__carte,
+.e-motion-on .estrora-univers__tete,
+.e-motion-on .e-card,
+.e-motion-on .estrora-manifeste,
+.e-motion-on .estrora-faq{
+  opacity:0;transform:translateY(var(--e-montee));
+  transition:opacity .62s var(--e-courbe) var(--e-retard,0ms),
+             transform .62s var(--e-courbe) var(--e-retard,0ms)}
+.e-motion-on .e-vu{opacity:1;transform:none}
+
+/* Survols : une seule amplitude partout, sinon chaque bloc semble venir d'un site
+   différent. 3 % sur les images, 1 px sur les liens, rien de plus. */
+.estrora-grille__vignette img,.e-card__photo,.estrora-duo__img{
+  transition:transform .6s var(--e-courbe)}
+.estrora-duo__media{overflow:hidden}
+.estrora-duo__media:hover .estrora-duo__img{transform:scale(1.02)}
+.estrora-duo__cta,.estrora-grille__voir,.estrora-grille__tout,.estrora-univers__lien{
+  transition:color .25s ease,border-color .25s ease,opacity .25s ease}
+.e-btn{transition:transform .25s var(--e-courbe),background .25s ease,color .25s ease,opacity .25s ease}
+.e-btn:hover{transform:translateY(-1px)}
+
+/* Rangée produits : ombre de bord qui dit qu'il reste des pièces à droite. */
+.estrora-grille__liste{position:relative;
+  -webkit-mask-image:linear-gradient(90deg,#000 0,#000 100%);mask-image:linear-gradient(90deg,#000 0,#000 100%);
+  transition:-webkit-mask-image .3s ease,mask-image .3s ease}
+.estrora-grille__liste.e-suite{
+  -webkit-mask-image:linear-gradient(90deg,#000 0,#000 90%,rgba(0,0,0,.35) 100%);
+  mask-image:linear-gradient(90deg,#000 0,#000 90%,rgba(0,0,0,.35) 100%)}
+.estrora-grille__liste.e-suite.e-debut{
+  -webkit-mask-image:linear-gradient(90deg,rgba(0,0,0,.35) 0,#000 6%,#000 90%,rgba(0,0,0,.35) 100%);
+  mask-image:linear-gradient(90deg,rgba(0,0,0,.35) 0,#000 6%,#000 90%,rgba(0,0,0,.35) 100%)}
+
+/* Le défilement calé rendait le geste sec au doigt : `proximity` laisse s'arrêter
+   entre deux cartes quand l'élan le veut, tout en recalant les petits gestes. */
+.estrora-grille__liste{scroll-snap-type:x proximity;scroll-behavior:smooth}
+
+@media (prefers-reduced-motion:reduce){
+  .e-motion-on .estrora-duo__media,.e-motion-on .estrora-duo__panneau,
+  .e-motion-on .estrora-tailles__intro-bloc,.e-motion-on .estrora-tailles__exemple,
+  .e-motion-on .estrora-tailles__schema,.e-motion-on .estrora-tailles__carte,
+  .e-motion-on .estrora-grille__tete,.e-motion-on .estrora-grille__carte,
+  .e-motion-on .estrora-univers__tete,.e-motion-on .e-card,
+  .e-motion-on .estrora-manifeste,.e-motion-on .estrora-faq{
+    opacity:1;transform:none;transition:none}
+  .estrora-grille__liste{scroll-behavior:auto}
+  .e-btn:hover,.estrora-duo__media:hover .estrora-duo__img{transform:none}
+}
+
+/* ---- Rangée produits : remplir quand il y a peu de pièces — 2026-09-14 ----
+   Mesuré à 1440 px : trois cartes de 377 px dans un conteneur de 1232 laissaient
+   57 px de vide à droite, ce qui se lit comme une quatrième carte manquante.
+   Le bloc écrit déjà son nombre de pièces dans `--n`. On prend la plus grande des
+   deux largeurs : celle qui remplit exactement la rangée, ou celle qui laisse
+   dépasser une carte. Trois pièces remplissent, quatre débordent — sans script,
+   et sans condition en CSS. */
+@media (min-width:760px){
+  .estrora-grille__liste{
+    grid-auto-columns:max(
+      calc((100% - 44px)/3.15),
+      calc((100% - (var(--n,4) - 1) * 22px)/var(--n,4))
+    )}
+}
+
+/* ============ TEXTE SEO DE COLLECTION — SOUS LA GRILLE — 2026-09-14 ============
+   Décision Raji : ouvert, sans bouton, contrairement au pavé d'accueil.
+   Aligné à gauche sur le h1 et sur la grille produits : un pavé centré sous une
+   page alignée à gauche se lit comme un morceau rapporté. Ne porte pas la classe
+   `estrora`, donc porte sa propre typographie. */
+.estrora-seocol{padding:48px 0 8px;color:var(--e-texte);font-family:var(--e-sans);font-weight:300}
+.estrora-seocol__corps{max-width:74ch;border-top:1px solid var(--e-trait);padding-top:40px}
+.estrora-seocol__corps h2{font-family:var(--e-serif);font-weight:400;letter-spacing:.01em;
+  font-size:var(--e-h2);line-height:1.2;margin:40px 0 16px}
+.estrora-seocol__corps h2:first-child{margin-top:0}
+.estrora-seocol__corps h3{font-family:var(--e-serif);font-weight:400;
+  font-size:19px;line-height:1.3;margin:28px 0 10px}
+.estrora-seocol__corps p{margin:0 0 14px;font-size:15px;line-height:1.7;opacity:.82}
+.estrora-seocol__corps ul{margin:0 0 16px;padding-left:20px}
+.estrora-seocol__corps li{margin:0 0 8px;font-size:15px;line-height:1.7;opacity:.82}
+.estrora-seocol__corps strong{font-weight:500;opacity:1}
+.estrora-seocol__corps a{color:var(--e-laiton);text-decoration:none;
+  border-bottom:1px solid rgba(0,0,0,.14)}
+.estrora-seocol__corps a:hover{color:var(--e-laiton-fonce)}
+@media (max-width:620px){
+  .estrora-seocol{padding:32px 0 8px}
+  .estrora-seocol__corps{padding-top:32px}
+  .estrora-seocol__corps h2{margin:32px 0 14px}
+  .estrora-seocol__corps h3{font-size:17px}
+}
+
+/* Chapô de collection — le seul texte qui reste au-dessus de la grille. */
+.estrora-chapo{max-width:74ch;color:var(--e-texte);font-family:var(--e-sans);font-weight:300}
+.estrora-chapo p{margin:0 0 12px;font-size:15px;line-height:1.7;opacity:.82}
+.estrora-chapo p:last-child{margin-bottom:0}
+.estrora-chapo strong{font-weight:500;opacity:1}
+
+@media (max-width:620px){
+  .estrora-seocol{padding:40px 0 56px}
+  .estrora-seocol__corps{padding-top:32px}
+  .estrora-seocol__corps h2{margin:32px 0 14px}
+  .estrora-seocol__corps h3{font-size:17px}
+}
+
+
+
+/* ============ CHOIX DE VARIANTE — vignette photo + nom dessous ============
+   Pose le 2026-09-16. Reprend la grammaire du nuancier : carre photo, filet fin,
+   bord encre quand c'est choisi. Le nom passe sous la vignette, a la demande de Raji. */
+.estrora-choix{margin:24px 0 6px}
+.estrora-choix__titre{font-size:12px;letter-spacing:.16em;text-transform:uppercase;
+  color:#6E655A;margin:0 0 14px}
+.estrora-choix__titre b{font-weight:400;letter-spacing:.02em;text-transform:none;
+  font-size:14px;color:var(--e-texte,#241F19);margin-left:8px}
+.estrora-choix__liste{display:flex;flex-wrap:wrap;gap:14px}
+.estrora-choix__option{appearance:none;background:none;border:none;padding:0;cursor:pointer;
+  display:flex;flex-direction:column;align-items:center;gap:7px;width:74px}
+.estrora-choix__vignette{display:block;width:64px;height:64px;overflow:hidden;
+  background:#F3EDE2;border:1px solid var(--e-trait,rgba(36,31,25,.18));
+  transition:border-color .2s ease,box-shadow .2s ease}
+.estrora-choix__vignette img{width:100%;height:100%;object-fit:cover;display:block}
+.estrora-choix__nom{font-family:var(--e-sans,Jost,sans-serif);font-size:12px;line-height:1.3;
+  text-align:center;color:#6E655A;transition:color .2s ease}
+.estrora-choix__option:hover .estrora-choix__vignette{border-color:#B3A288}
+.estrora-choix__option.est-actif .estrora-choix__vignette{border-color:var(--e-texte,#241F19);
+  box-shadow:inset 0 0 0 1px var(--e-texte,#241F19)}
+.estrora-choix__option.est-actif .estrora-choix__nom{color:var(--e-texte,#241F19)}
+.estrora-choix__option:disabled{opacity:.35;cursor:not-allowed}
+.estrora-choix__option:focus-visible{outline:2px solid var(--e-laiton,#8A6220);outline-offset:3px}
+/* Variantes sans image : le nom seul, en pastille lisible. */
+.estrora-choix__option:not(:has(.estrora-choix__vignette)){width:auto}
+.estrora-choix__option:not(:has(.estrora-choix__vignette)) .estrora-choix__nom{
+  border:1px solid var(--e-trait,rgba(36,31,25,.18));padding:12px 18px;min-height:44px;
+  display:flex;align-items:center;font-size:14px}
+.estrora-choix__option:not(:has(.estrora-choix__vignette)).est-actif .estrora-choix__nom{
+  background:var(--e-texte,#241F19);color:#FAF6EF;border-color:var(--e-texte,#241F19)}
+@media (max-width:620px){.estrora-choix__option{width:66px}
+  .estrora-choix__vignette{width:58px;height:58px}}
+
+/* ============ QUANTITE — sans cadre, un simple filet bas ============ */
+/* Quantite : le cadre entoure TOUT le bloc, libelle compris. Le cadre serre autour
+   des seuls signes se voyait mal ; celui-ci se lit d'un coup d'oeil. Filet d'un pixel
+   en var(--e-trait), angles vifs, aucun arrondi — le cadre du theme, celui des
+   vignettes de coloris. Hauteur 52 px, alignee sur le bouton d'ajout juste dessous.
+   Arrete avec Raji le 2026-09-16. */
+.estrora-qte{display:inline-flex;align-items:center;gap:0;height:52px;
+  border:1px solid var(--e-trait,rgba(36,31,25,.18));border-radius:0;
+  margin:22px 0 14px;
+  transition:border-color .2s ease,box-shadow .2s ease}
+.estrora-qte:hover{border-color:#B3A288}
+.estrora-qte:focus-within{border-color:var(--e-texte,#241F19);
+  box-shadow:inset 0 0 0 1px var(--e-texte,#241F19)}
+.estrora-qte__titre{font-size:12px;letter-spacing:.16em;text-transform:uppercase;
+  color:#6E655A;font-family:var(--e-sans,Jost,sans-serif);padding:0 16px 0 18px}
+.estrora-qte__boite{display:inline-flex;align-items:center;height:100%;border:0;
+  border-left:1px solid var(--e-trait,rgba(36,31,25,.18))}
+.estrora-qte__pas{appearance:none;background:none;border:0;cursor:pointer;
+  width:44px;height:100%;font-size:18px;line-height:1;color:#8A8073;
+  display:flex;align-items:center;justify-content:center;transition:color .2s ease}
+.estrora-qte__pas:hover{color:var(--e-laiton,#8A6220)}
+.estrora-qte__pas:focus-visible{outline:2px solid var(--e-laiton,#8A6220);outline-offset:-2px}
+.estrora-qte__champ{width:44px;height:100%;background:none;text-align:center;
+  border:0;border-radius:0;
+  font-family:var(--e-serif,Marcellus,Georgia,serif);font-size:18px;
+  color:var(--e-texte,#241F19);-moz-appearance:textfield}
+.estrora-qte__champ::-webkit-outer-spin-button,
+.estrora-qte__champ::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.estrora-qte__champ:focus-visible{outline:none}
+@media (max-width:620px){
+  /* Le cadre prend toute la largeur : le reglage se pose a droite, le libelle a gauche,
+     et rien ne flotte au milieu d'une ligne vide. */
+  .estrora-qte{display:flex;justify-content:space-between;width:100%;margin:18px 0 12px}
+  .estrora-qte__pas{width:46px}
+  .estrora-qte__champ{width:48px}
+}
+
+
+/* ============ SECTION RENDU — BANDEAU QUI DEFILE — 2026-09-16 ============
+   La mosaique etirait les vues pour combler la grille : selon leur nombre, une scene
+   passait en 3:1 et la piece cessait d'etre lisible. Toutes les vues ont maintenant le
+   meme cadre carre, sur tous les ecrans, et le bandeau defile. Ces regles viennent
+   apres les correctifs :has() plus haut, qui reglaient les cas 4 et 5 vues ; elles les
+   remplacent. Demande de Raji. */
+.estrora-rendu__bandeau{position:relative;margin-top:40px}
+.estrora-rendu__grille{display:flex;gap:14px;margin-top:0;
+  overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;
+  overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;
+  scroll-padding-left:0}
+.estrora-rendu__grille::-webkit-scrollbar{display:none}
+.estrora-rendu__vue,
+.estrora-rendu__vue--large,
+.estrora-rendu__grille:has(> :nth-child(4):last-child) > :nth-child(4),
+.estrora-rendu__grille:has(> :nth-child(5):last-child) > :nth-child(4){
+  flex:0 0 calc((100% - 28px) / 3);grid-column:auto;grid-row:auto;
+  aspect-ratio:1;scroll-snap-align:start}
+.estrora-rendu__fleche{position:absolute;top:50%;transform:translateY(-50%);z-index:2;
+  width:44px;height:44px;border-radius:50%;cursor:pointer;
+  display:flex;align-items:center;justify-content:center;
+  background:var(--e-fond,#FAF6EF);color:var(--e-texte,#241F19);
+  border:1px solid var(--e-trait,rgba(36,31,25,.18));
+  box-shadow:0 2px 14px rgba(36,31,25,.12);
+  transition:background .2s ease,border-color .2s ease}
+.estrora-rendu__fleche:hover{background:#fff;border-color:var(--e-texte,#241F19)}
+.estrora-rendu__fleche:focus-visible{outline:2px solid var(--e-laiton,#8A6220);outline-offset:3px}
+.estrora-rendu__fleche[hidden]{display:none}
+.estrora-rendu__fleche--prec{left:-22px}
+.estrora-rendu__fleche--suiv{right:-22px}
+@media (max-width:900px){
+  .estrora-rendu__bandeau{margin-top:32px}
+  .estrora-rendu__vue,
+  .estrora-rendu__vue--large,
+  .estrora-rendu__grille:has(> :nth-child(4):last-child) > :nth-child(4),
+  .estrora-rendu__grille:has(> :nth-child(5):last-child) > :nth-child(4){
+    flex:0 0 calc((100% - 14px) / 2)}
+  /* Les fleches tombent hors du cadre sur un ecran etroit : on les rentre. */
+  .estrora-rendu__fleche--prec{left:8px}
+  .estrora-rendu__fleche--suiv{right:8px}
+}
+@media (max-width:620px){
+  .estrora-rendu__bandeau{margin-top:28px}
+  .estrora-rendu__grille{gap:10px;margin-right:-24px;padding-right:24px}
+  .estrora-rendu__vue,
+  .estrora-rendu__vue--large,
+  .estrora-rendu__grille:has(> :nth-child(4):last-child) > :nth-child(4),
+  .estrora-rendu__grille:has(> :nth-child(5):last-child) > :nth-child(4){
+    flex:0 0 78%;border-radius:16px}
+  /* Au doigt, les fleches ne servent a rien et mangent l'image. */
+  .estrora-rendu__fleche{display:none}
+}
+
+
+/* ============ PAGES DE CONTENU — 2026-09-16 ============
+   Notre histoire, Contact, pages légales. Elles tournaient sur la section générique du
+   thème : titres en police de corps, ligne non bornée, aucun rythme. Ici, la grammaire
+   du reste du site — Marcellus pour les titres, Jost pour le texte, une colonne de
+   lecture qui s'arrête avant que l'oeil ne se perde. */
+.estrora-page{padding:72px 0 88px}
+.estrora-page__colonne{max-width:760px}
+.estrora-page__tete{margin-bottom:38px}
+.estrora-page__tete h1{font-family:var(--e-serif,Marcellus,Georgia,serif);font-weight:400;
+  font-size:clamp(30px,4.6vw,44px);line-height:1.14;letter-spacing:.01em;margin:0}
+.estrora-page__corps{font-size:16.5px;line-height:1.78}
+.estrora-page__corps > p:first-child.chapo,
+.estrora-page__corps .chapo{font-size:19px;line-height:1.62;color:var(--e-texte,#241F19);
+  padding-left:18px;border-left:2px solid var(--e-laiton,#8A6220);margin:0 0 34px}
+.estrora-page__corps h2{font-family:var(--e-serif,Marcellus,Georgia,serif);font-weight:400;
+  font-size:clamp(21px,2.6vw,26px);line-height:1.25;margin:46px 0 14px}
+.estrora-page__corps h3{font-family:var(--e-sans,Jost,sans-serif);font-weight:500;
+  font-size:16px;letter-spacing:.02em;margin:32px 0 10px}
+.estrora-page__corps p{margin:0 0 18px}
+.estrora-page__corps a{color:var(--e-laiton,#8A6220);text-decoration:none;
+  border-bottom:1px solid rgba(138,98,32,.34);transition:border-color .2s ease}
+.estrora-page__corps a:hover{border-bottom-color:var(--e-laiton,#8A6220)}
+.estrora-page__corps strong{font-weight:500}
+.estrora-page__corps img{width:100%;height:auto;display:block;margin:0 0 40px}
+.estrora-page__corps ul,.estrora-page__corps ol{margin:0 0 20px;padding-left:20px}
+.estrora-page__corps li{margin:0 0 8px}
+.estrora-page__corps table{width:100%;border-collapse:collapse;margin:0 0 24px;font-size:15px}
+.estrora-page__corps th,.estrora-page__corps td{text-align:left;padding:10px 12px 10px 0;
+  border-bottom:1px solid var(--e-trait,rgba(36,31,25,.18))}
+/* L'image d'ouverture d'un récit sort de la colonne de lecture : elle porte la page. */
+.estrora-page__corps > p:first-child > img{margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);
+  width:100vw;max-width:100vw}
+
+/* ---- Formulaire de contact ---- */
+.estrora-page__form{margin-top:62px;padding-top:44px;border-top:1px solid var(--e-trait,rgba(36,31,25,.18))}
+.estrora-page__form h2{font-family:var(--e-serif,Marcellus,Georgia,serif);font-weight:400;
+  font-size:clamp(21px,2.6vw,26px);margin:0 0 10px}
+.estrora-page__form-intro{font-size:15.5px;line-height:1.7;opacity:.75;margin:0 0 28px}
+.estrora-form{display:flex;flex-direction:column;gap:18px}
+.estrora-form__duo{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.estrora-form__champ{display:flex;flex-direction:column;gap:7px}
+.estrora-form__champ > span{font-family:var(--e-sans,Jost,sans-serif);font-size:12px;
+  letter-spacing:.16em;text-transform:uppercase;color:#6E655A}
+.estrora-form__champ em{font-style:normal;text-transform:none;letter-spacing:.02em;opacity:.7}
+.estrora-form__champ input,.estrora-form__champ textarea{
+  font-family:var(--e-sans,Jost,sans-serif);font-size:15px;color:var(--e-texte,#241F19);
+  background:none;border:1px solid var(--e-trait,rgba(36,31,25,.18));border-radius:0;
+  padding:14px 16px;transition:border-color .2s ease,box-shadow .2s ease}
+.estrora-form__champ input{height:52px}
+.estrora-form__champ textarea{resize:vertical;min-height:140px;line-height:1.6}
+.estrora-form__champ input:hover,.estrora-form__champ textarea:hover{border-color:#B3A288}
+.estrora-form__champ input:focus,.estrora-form__champ textarea:focus{outline:none;
+  border-color:var(--e-texte,#241F19);box-shadow:inset 0 0 0 1px var(--e-texte,#241F19)}
+.estrora-form__envoi{align-self:flex-start;height:54px;padding:0 38px;border:none;cursor:pointer;
+  background:var(--e-texte,#241F19);color:#FAF6EF;border-radius:0;
+  font-family:var(--e-sans,Jost,sans-serif);font-size:14px;letter-spacing:.06em;
+  transition:background .25s ease}
+.estrora-form__envoi:hover{background:#3E362B}
+.estrora-form__note{font-size:13px;opacity:.6;margin:0}
+.estrora-form__ok,.estrora-form__erreur{font-size:15px;padding:14px 16px;margin:0;
+  border-left:2px solid var(--e-laiton,#8A6220);background:#F3EDE2}
+.estrora-form__erreur{border-left-color:#8C3A2B}
+
+@media (max-width:620px){
+  .estrora-page{padding:44px 0 62px}
+  .estrora-page__tete{margin-bottom:26px}
+  .estrora-page__corps{font-size:16px;line-height:1.75}
+  .estrora-page__corps .chapo{font-size:17.5px;margin-bottom:26px}
+  .estrora-page__corps h2{margin:36px 0 12px}
+  .estrora-page__corps img{margin-bottom:28px}
+  /* Pleine largeur au doigt : l'image d'ouverture reprend les marges du contenu. */
+  .estrora-page__corps > p:first-child > img{margin-left:-24px;margin-right:-24px;
+    width:calc(100% + 48px);max-width:none}
+  .estrora-page__form{margin-top:44px;padding-top:34px}
+  .estrora-form__duo{grid-template-columns:1fr}
+  .estrora-form__envoi{align-self:stretch;width:100%}
+}
+
+/* ============ FICHE PRODUIT SUR TOUS LES ÉCRANS — 2026-10-03 ============
+   Demande de Raji : « adaptée à tout type d'appareil, ne change pas la forme ».
+   Le téléphone (≤ 620 px) et l'ordinateur (≥ 1280 px) étaient bons : rien n'y bouge.
+   Audit en ligne sur 17 tailles d'écran, de 320 à 2560 px : trois trous, trois règles. */
+
+/* 1. Portable et tablette à l'horizontale (1001 à 1279 px). La colonne d'achat tombait
+   à son plancher de 340 px : les variantes s'empilaient une par ligne (huit boutons
+   pour Pivot 350) et le titre se coupait en « mu-rale ». À 392 px, deux variantes
+   tiennent côte à côte, comme sur ordinateur. Au-delà de 1280 px la colonne dépasse
+   déjà 392 px : la règle n'y change rien. */
+@media (min-width:1001px) and (max-width:1279px){
+  .estrora-fiche__grille{grid-template-columns:minmax(0,1.32fr) minmax(392px,.68fr);gap:40px}
+}
+
+/* 2. Téléphone à l'horizontale. L'image carrée prenait toute la largeur : 710 px de
+   haut sur un écran de 390, le titre et le prix arrivaient deux écrans plus bas.
+   L'image et l'achat passent côte à côte, comme sur ordinateur. */
+@media (min-width:621px) and (max-width:1000px) and (orientation:landscape) and (max-height:540px){
+  .estrora-fiche__grille{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+}
+
+/* 3. Tablette en portrait, et toute fenêtre rangée en une colonne (621 à 1000 px). La
+   fiche s'y range comme sur téléphone, mais sans la barre d'achat collante : sur iPad,
+   « Ajouter au panier » tombait sous l'écran et rien ne le rappelait. La barre du
+   téléphone vaut désormais jusqu'à 1000 px, avec la même logique d'apparition. */
+@media (min-width:621px) and (max-width:1000px){
+  .estrora-barre:not([hidden]){display:block}
+}
+
+/* ============ PAGES COLLECTION — 2026-10-04 ============
+   Demande de Raji : sur mobile, la collection ne suivait pas la marque. Le titre
+   était dans la police grasse de Horizon, le prix en gras, et les cartes collaient
+   au bord. En-tête : `blocks/estrora-chapo.liquid`. Texte de carte :
+   `blocks/estrora-carte-texte.liquid`. Photo fond blanc :
+   `custom.photo_carte`, lue par `snippets/card-gallery.liquid`. */
+.estrora-tetecol{display:flex;flex-direction:column;gap:14px;color:var(--e-texte);font-family:var(--e-sans)}
+.estrora-tetecol__sur{margin:0;font-size:11.5px;font-weight:400;letter-spacing:.2em;text-transform:uppercase;color:var(--e-laiton)}
+.estrora-tetecol__titre{margin:0;font-family:var(--e-serif);font-weight:400;font-size:clamp(34px,4.4vw,52px);
+  line-height:1.08;letter-spacing:.005em;color:var(--e-texte);text-wrap:balance}
+.estrora-tetecol .estrora-chapo p{font-size:15px;line-height:1.7;color:#554C41;opacity:1}
+.estrora-tetecol .estrora-chapo strong{font-weight:500;color:var(--e-texte)}  /* Jost n'est chargé qu'en 300/400/500 : un 600 serait un faux gras */
+.estrora-tetecol .estrora-chapo{margin-top:4px}
+
+/* Barre « Filtrer » : petites capitales espacées entre deux traits fins. */
+collection-component .facets-toggle{border-top:1px solid var(--e-trait);border-bottom:1px solid var(--e-trait)}
+collection-component .facets-toggle__button,
+collection-component .facets__label,
+collection-component .facets__summary,
+collection-component .sorting-filter__label{font-family:var(--e-sans);font-size:12px;font-weight:400;
+  letter-spacing:.16em;text-transform:uppercase;color:var(--e-texte)}
+
+/* Cartes : image carrée sur blanc pur, texte de marque dessous. */
+collection-component .card-gallery{background:#fff}
+.estrora-carte{display:flex;flex-direction:column;gap:5px;font-family:var(--e-sans);color:var(--e-texte)}
+.estrora-carte__nom{margin:0;font-family:var(--e-serif);font-weight:400;font-size:19px;line-height:1.2;letter-spacing:.01em}
+.estrora-carte__type{margin:0;font-size:13.5px;font-weight:300;line-height:1.45;color:#6E655A}
+.estrora-carte__prix{margin:4px 0 0;font-size:14.5px;font-weight:400;letter-spacing:.02em;font-variant-numeric:tabular-nums}
+.estrora-carte__prix s{color:#8C8378;font-weight:300;margin-right:6px}
+.estrora-carte__des{font-weight:300;color:#6E655A}
+collection-component .product-card:hover .estrora-carte__nom{color:var(--e-laiton)}
+@media (max-width:749px){
+  .estrora-carte__nom{font-size:17px}
+  .estrora-carte__type{font-size:12.5px}
+  .estrora-carte__prix{font-size:13.5px}
+}
+
+/* ============ REFONTE ACCUEIL — 2026-10-04 ============
+   Demande de Raji : « la page d'accueil fait trop IA, tout dans la DA, mobile puis
+   PC ». Cette couche passe en dernier et l'emporte sur les reglages empiles plus haut.
+   Trois regles : un seul bouton d'action, des filets fins plutot que des cartes
+   arrondies, des colonnes de lecture etroites. */
+
+/* 1. Un seul bouton d'action, celui de l'ajout au panier : brun de marque plein,
+   texte creme, Jost 15 px, sans capitales, angles vifs. Le bouton des blocs image +
+   texte s'affichait en lettres laiton presque illisibles : la regle `.estrora a`
+   (0,1,1) battait `.estrora-duo__cta` (0,1,0). On requalifie par `.estrora`. Le
+   bouton du hero etait creme sur la photo, seul de son espece. */
+.estrora .estrora-duo__cta,
+.estrora .estrora-tailles__cta,
+.estrora-hero--photo .e-btn--dark{
+  display:inline-flex;align-items:center;justify-content:center;
+  height:54px;padding:0 38px;border:1px solid var(--e-texte);border-radius:0;
+  background:var(--e-texte);color:#FAF6EF;
+  font-family:var(--e-sans);font-size:15px;font-weight:400;letter-spacing:.06em;text-transform:none;
+  transition:background .25s ease,border-color .25s ease,color .25s ease}
+.estrora .estrora-duo__cta:hover,
+.estrora .estrora-tailles__cta:hover,
+.estrora-hero--photo .e-btn--dark:hover{background:#3E362B;border-color:#3E362B;color:#FAF6EF;opacity:1}
+.estrora .estrora-duo__cta:focus-visible,
+.estrora .estrora-tailles__cta:focus-visible,
+.estrora-hero--photo .e-btn--dark:focus-visible{outline:2px solid var(--e-laiton);outline-offset:3px}
+/* Sur la photo du hero, le brun se detache par un filet creme a peine marque. */
+.estrora-hero--photo .e-btn--dark{border-color:rgba(247,242,232,.35)}
+
+/* 2. Guide des tailles : tableau a filets fins, comme une fiche technique. */
+.estrora-tailles__table{margin:32px 0 0;padding:0;border-top:1px solid var(--e-trait)}
+.estrora-tailles__ligne{display:flex;align-items:baseline;justify-content:space-between;gap:20px;
+  padding:18px 0;border-bottom:1px solid var(--e-trait)}
+.estrora-tailles__ligne dt{margin:0;font-family:var(--e-serif);font-weight:400;font-size:19px;line-height:1.3;
+  color:var(--e-texte);white-space:nowrap}
+.estrora-tailles__ligne dd{margin:0;font-size:15px;line-height:1.5;text-align:right;color:rgba(36,31,25,.72)}
+.estrora .estrora-tailles__cta{margin-top:32px}
+.estrora-tailles__exemple img{border-radius:0}
+
+/* 3. Manifeste : colonne centree et etroite, on lit un texte, pas une ligne de 1200 px. */
+.estrora-manifeste{padding:72px 0}
+.estrora-manifeste .estrora-wrap{max-width:720px;text-align:center}
+.estrora-manifeste .estrora-sur{color:var(--e-laiton);opacity:1}
+.estrora-manifeste h2{margin:0 0 22px}
+.estrora-manifeste p:not(.estrora-sur){margin:0 auto 14px;max-width:58ch;font-size:16px;line-height:1.75;color:rgba(36,31,25,.8)}
+
+/* 4. FAQ : un filet par question, un signe plus qui pivote a l'ouverture. */
+.estrora-faq{padding:56px 0}
+.estrora-faq .estrora-wrap{max-width:820px}
+.estrora-faq h2{margin:0 0 24px}
+.estrora-faq__item{border-top:1px solid var(--e-trait)}
+.estrora-faq__item:last-of-type{border-bottom:1px solid var(--e-trait)}
+.estrora-faq__item summary{display:flex;align-items:center;justify-content:space-between;gap:20px;
+  padding:20px 0;cursor:pointer;list-style:none;font-size:16px;line-height:1.45;color:var(--e-texte)}
+.estrora-faq__item summary::-webkit-details-marker{display:none}
+.estrora-faq__item summary:focus-visible{outline:2px solid var(--e-laiton);outline-offset:3px}
+.estrora-faq__plus{position:relative;flex:none;width:14px;height:14px;transition:transform .3s var(--e-courbe)}
+.estrora-faq__plus::before,.estrora-faq__plus::after{content:"";position:absolute;left:0;right:0;top:50%;
+  height:1px;margin-top:-.5px;background:currentColor}
+.estrora-faq__plus::after{transform:rotate(90deg)}
+.estrora-faq__item[open] .estrora-faq__plus,
+.estrora-seotexte__bloc[open] .estrora-seotexte__plus{transform:rotate(45deg)}
+.estrora-faq__rep{padding:0 34px 22px 0;font-size:15px;line-height:1.7;color:rgba(36,31,25,.75)}
+
+/* 5. Texte SEO : la pilule arrondie devient une ligne entre deux filets. */
+.estrora-seotexte__bloc{border-top:none;padding-top:0}
+.estrora-seotexte__btn{padding:20px 0;border:none;border-top:1px solid var(--e-trait);
+  border-bottom:1px solid var(--e-trait);border-radius:0;background:transparent;font-size:15px}
+.estrora-seotexte__btn:hover{background:transparent;border-color:var(--e-trait);color:var(--e-laiton)}
+
+/* 6. Grilles produits : nom puis description, sans le tiret du titre produit. */
+.estrora-grille__desc{margin:4px 0 0;font-size:13px;line-height:1.45;color:rgba(36,31,25,.62)}
+
+@media (max-width:760px){
+  /* Sur mobile, les boutons prennent toute la largeur, comme l'ajout au panier. */
+  .estrora .estrora-duo__cta,
+  .estrora .estrora-tailles__cta,
+  .estrora-hero--photo .e-btn--dark{display:flex;width:100%;height:56px;padding:0 20px}
+  .estrora-hero--photo .estrora-hero__texte > div:last-child{width:100%}
+  /* Le texte des blocs image + texte s'aligne sur la photo, a la marge de la page. */
+  .estrora-duo__panneau{padding:28px 0 0}
+  .estrora-tailles__ligne{padding:16px 0}
+  .estrora-tailles__ligne dt{font-size:18px}
+  .estrora-tailles__ligne dd{font-size:14px}
+  .estrora-manifeste{padding:56px 0}
+  .estrora-faq{padding:44px 0}
+  .estrora-faq__item summary{padding:18px 0;font-size:15.5px}
+}
+
+/* Angles vifs partout : quelques photos gardaient un arrondi de 2 a 6 px. */
+.estrora-duo__img,.estrora-duo__media,.estrora-grille__vignette,.estrora-grille__vignette img,
+.e-card__cadre,.e-card__photo{border-radius:0}
+
+@media (max-width:760px){
+  /* Le lien « Voir tout le catalogue » se cassait sur deux lignes a cote du titre :
+     il passe dessous, comme dans les grilles produits. */
+  .estrora-univers__tete{flex-direction:column;align-items:flex-start;gap:12px}
+}
+
+/* Hero : le texte se cale a gauche, sur le tiers calme de la photo. Le conteneur
+   `.estrora-wrap` est un enfant flex du hero : sans largeur imposee, il prenait celle
+   de son texte et `margin:auto` le centrait, le texte tombait au milieu de la photo,
+   sur le miroir. A 620 px, le titre tient en trois lignes au lieu de quatre. */
+.estrora-hero > .estrora-wrap{width:100%}
+@media (min-width:900px){
+  .estrora-hero--photo .estrora-hero__texte{max-width:620px}
+  .estrora-hero--photo p{max-width:44ch}
+}
+
+/* Guide des tailles, ordinateur : intro, tableau et bouton dans la colonne de gauche,
+   photo a droite sur toute la hauteur. Mobile : intro, photo, tableau, bouton. */
+.estrora-tailles__haut > .estrora-tailles__table{margin:0}
+.estrora .estrora-tailles__haut > .estrora-tailles__cta{margin:0}
+@media (min-width:900px){
+  .estrora-tailles__haut{grid-template-columns:minmax(0,44fr) minmax(0,56fr);
+    grid-template-areas:"intro image" "table image" "cta image";
+    grid-template-rows:auto auto 1fr;column-gap:72px;row-gap:0;align-items:start}
+  .estrora-tailles__intro-bloc{grid-area:intro}
+  .estrora-tailles__exemple,.estrora-tailles__schema{grid-area:image}
+  .estrora-tailles__haut > .estrora-tailles__table{grid-area:table;margin-top:34px}
+  .estrora .estrora-tailles__haut > .estrora-tailles__cta{grid-area:cta;justify-self:start;margin-top:34px}
+}
+
+/* Univers : `auto-fit` a 260 px donnait trois colonnes entre 1000 et 1150 px, et la
+   quatrieme carte restait seule sur sa ligne. Deux par deux sur tablette, quatre de
+   front sur ordinateur, jamais d'orpheline. */
+@media (min-width:750px) and (max-width:999px){
+  .estrora-univers__grille{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (min-width:1000px){
+  .estrora-univers__grille{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+
+/* ============ AVIS CLIENTS, EN BAS DE FICHE — 2026-10-07 ============
+   Module d'avis classique, demande de Raji : note moyenne, nombre d'avis, bouton
+   « Écrire un avis », puis la liste. Angles vifs, filets fins, et le style du bouton
+   d'ajout au panier pour chaque bouton. Bloc : blocks/estrora-avis-liste.liquid. */
+.estrora-ac{padding:76px 0 90px}
+.estrora-ac [hidden]{display:none!important}
+.estrora-ac h2{font-size:var(--e-h2);line-height:1.2;margin:0}
+.estrora-ac__tete{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;
+  padding-bottom:28px;border-bottom:1px solid var(--e-trait)}
+.estrora-ac__note{display:flex;align-items:center;gap:12px;margin:16px 0 0}
+.estrora-ac__chiffre{font-family:var(--e-serif);font-size:34px;line-height:1}
+.estrora-ac__note .estrora-note__couche svg{width:19px;height:19px}
+.estrora-ac__nb{font-size:14px;opacity:.65}
+.estrora-ac__ecrire,.estrora-ac__envoyer,.estrora-ac__plus{height:56px;padding:0 30px;border:none;border-radius:0;
+  cursor:pointer;background:var(--e-texte);color:#FAF6EF;font-family:var(--e-sans);font-size:15px;
+  letter-spacing:.06em;transition:background .25s ease,transform .18s cubic-bezier(.2,.7,.3,1)}
+.estrora-ac__ecrire:active,.estrora-ac__envoyer:active,.estrora-ac__plus:active{transform:scale(.985)}
+.estrora-ac__ecrire:hover,.estrora-ac__envoyer:hover,.estrora-ac__plus:hover{background:#3E362B}
+.estrora-ac__ecrire{flex:0 0 auto}
+
+/* Le retour du formulaire (merci ou erreur) arrive sur cette ancre : on la décale
+   sous l'en-tête collant (57 px mobile, 65 px ordinateur). */
+.estrora-ac__form{margin:0;scroll-margin-top:96px}
+.estrora-ac__champs{display:grid;gap:18px;max-width:720px;padding:30px 0 34px;border-bottom:1px solid var(--e-trait)}
+.estrora-ac__etoiles-choix{border:0;margin:0;padding:0}
+.estrora-ac__etoiles-choix legend,.estrora-ac__champ > span{display:block;margin:0 0 8px;font-size:13px;
+  letter-spacing:.04em;opacity:.75}
+.estrora-ac__champ small{font-size:12px;opacity:.8}
+.estrora-ac__radios{display:inline-flex;gap:6px}
+.estrora-ac__radios input{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}
+.estrora-ac__radios label{cursor:pointer;line-height:0}
+.estrora-ac__radios label svg{width:28px;height:28px;fill:var(--e-etoile-vide);transition:fill .15s ease}
+/* Étoiles dans l'ordre du clavier : dorées jusqu'à la note cochée, et jusqu'à l'étoile
+   survolée. */
+.estrora-ac__radios label:has(~ input:checked) svg,
+.estrora-ac__radios input:checked + label svg{fill:var(--e-etoile)}
+.estrora-ac__radios:has(label:hover) label svg{fill:var(--e-etoile)}
+.estrora-ac__radios label:hover ~ label svg{fill:var(--e-etoile-vide)}
+.estrora-ac__radios input:focus-visible + label{outline:2px solid var(--e-laiton);outline-offset:3px}
+.estrora-ac__champ{display:block}
+.estrora-ac__champ input,.estrora-ac__champ textarea{width:100%;box-sizing:border-box;border:1px solid var(--e-trait);
+  border-radius:0;background:#FFFFFF;padding:12px 14px;font-family:var(--e-sans);font-size:16px;color:var(--e-texte)}
+.estrora-ac__champ input:focus,.estrora-ac__champ textarea:focus{outline:none;border-color:var(--e-laiton)}
+.estrora-ac__champ textarea{resize:vertical;min-height:110px}
+.estrora-ac__ligne{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.estrora-ac__envoyer{justify-self:start}
+.estrora-ac__mention{margin:0;font-size:12.5px;opacity:.6}
+.estrora-ac__mention a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.estrora-ac__erreur{margin:0;color:#8A2D20;font-size:14px}
+.estrora-ac__erreur ul{list-style:none;margin:0;padding:0}
+.estrora-ac__erreur:focus{outline:none}
+.estrora-ac__merci{margin:0;padding:26px 0;border-bottom:1px solid var(--e-trait);font-size:15px}
+
+.estrora-ac__liste{list-style:none;margin:0;padding:0}
+.estrora-ac__avis{display:grid;gap:12px;padding:28px 0;border-bottom:1px solid var(--e-trait)}
+.estrora-ac__auteur{display:flex;align-items:center;gap:12px}
+.estrora-ac__pastille{display:grid;place-items:center;width:38px;height:38px;flex:0 0 auto;
+  background:#F3EDE2;color:var(--e-laiton);font-family:var(--e-serif);font-size:17px}
+.estrora-ac__nom{margin:0;display:flex;align-items:center;gap:10px;font-size:15px}
+/* Même dessin que la mention du carrousel : texte simple gris (décision du 2026-09-09). */
+.estrora-ac__badge{color:#6E655A;font-size:12.5px;font-weight:400;letter-spacing:.01em}
+.estrora-ac__date{margin:2px 0 0;font-size:12.5px;opacity:.55}
+.estrora-ac__texte{margin:0;font-family:var(--e-serif);font-size:17px;line-height:1.55;max-width:75ch}
+/* La grille étirait la rangée d'étoiles sur toute la largeur : la couche dorée (80 % pour
+   un 4 étoiles) couvrait alors les cinq. Elle garde sa largeur propre. */
+.estrora-ac__avis > .estrora-note__etoiles{justify-self:start}
+.estrora-ac__plus{display:block;margin:30px auto 0}
+
+@media (max-width:620px){
+  .estrora-ac{padding:48px 0 64px}
+  .estrora-ac__tete{flex-direction:column;align-items:stretch;gap:20px}
+  .estrora-ac__ecrire,.estrora-ac__envoyer,.estrora-ac__plus{width:100%}
+  .estrora-ac__ligne{grid-template-columns:1fr}
+  .estrora-ac__avis{padding:22px 0}
+  .estrora-ac__texte{font-size:16px}
+  .estrora-ac__badge{font-size:12px}
+}
+/* Cartes d'avis (carrousel et « Avis clients ») : chaque carte porte la note de son avis,
+   rangée grise dessous, rangée dorée rognée par-dessus, comme la note du haut de fiche.
+   La règle `.estrora-temo__etoiles .estrora-note__couche--plein{position:static}` ne vaut
+   que pour une carte sans rangée grise. 2026-10-07. */
+.estrora-temo__etoiles .estrora-note__couche + .estrora-note__couche--plein{position:absolute;overflow:hidden}
+
+/* ============ TABLE BASSE — 2026-10-21 ============
+   Estrora passe en boutique à un seul produit, la table basse relevable.
+   Retenu par Raji : la nouvelle police et la nouvelle loupe. Les couleurs d'avant restent
+   (essai noir + olive refusé le même jour).
+   - Police : Newsreader (titres, serif éditoriale de magazine déco) + Albert Sans (texte,
+     lisible en 400 là où Jost 300 pâlissait sur mobile).
+   - Garantie sans encadré beige (« gros carré qui fait IA »), loupe sans pastille. */
+:root{--e-serif:'Newsreader',Georgia,serif; --e-sans:'Albert Sans','Helvetica Neue',sans-serif}
+.estrora{font-weight:400}
+.estrora h2,.estrora h3{font-weight:400;letter-spacing:-.005em}
+.estrora-entete__logo{font-weight:500}
+
+/* Boutique à un seul produit : plus de liens vers les collections de luminaires (vides) ni
+   de recherche « une pièce » dans la barre. */
+.estrora-entete__barre .estrora-entete__liens,.estrora-entete__barre .estrora-entete__recherche{display:none}
+
+/* Titre produit en serif éditoriale, sans coupure de mot ; prix en sans lisible. */
+.estrora-buy__titre{font-family:var(--e-serif);font-weight:400;font-size:31px;line-height:1.14;letter-spacing:-.012em;
+  -webkit-hyphens:manual;hyphens:manual;text-wrap:balance}
+.estrora-buy__prix span{font-family:var(--e-sans);font-weight:500;font-size:25px;letter-spacing:0}
+@media (max-width:620px){.estrora-buy__titre{font-size:28px}}
+.estrora-buy__cta{font-weight:500}
+
+/* Garantie : plus d'encadré. Une icône laiton, un titre, une phrase. */
+.estrora-buy__garantie{background:none;border:none;padding:2px 0;gap:14px;align-items:flex-start;color:var(--e-laiton)}
+.estrora-buy__garantie svg{width:24px;height:24px;margin-top:1px}
+.estrora-buy__garantie strong{font-family:var(--e-serif);font-weight:500;font-size:19px;line-height:1.25;
+  color:var(--e-texte);margin-bottom:4px}
+.estrora-buy__garantie span{font-size:14px;line-height:1.55;color:#5A5148;opacity:1}
+
+/* Loupe : l'icône seule, blanche, sans pastille, une ombre douce pour rester lisible sur une
+   photo claire. Zone de toucher de 44 px. */
+.estrora-gal__outils .estrora-gal__zoom,.estrora-gal__outils .estrora-gal__zoom:hover{
+  background:transparent;color:#FFFFFF;width:44px;height:44px;
+  filter:drop-shadow(0 1px 2px rgba(0,0,0,.55)) drop-shadow(0 0 6px rgba(0,0,0,.25))}
+.estrora-gal__zoom svg{width:24px;height:24px}
+
+/* Coins arrondis du mobile, aussi sur ordinateur (Raji, 2026-10-21 : « les carrousels et les
+   images, je veux les coins arrondis comme sur format mobile »). Mêmes rayons que la règle mobile
+   du 2026-09-09 : 16 px pour les grandes images, 8 px pour les vignettes. */
+.estrora-gal__scene,.estrora-zoom__piste img,.estrora-mes__cadre,
+.estrora-rendu__vue,.estrora-rendu__vue--large{border-radius:16px}
+.estrora-gal__vig,.estrora-gal__vig img,.estrora-panier__ligne img,.estrora-panier__vignette{border-radius:8px}
+.estrora-gal__vig{overflow:hidden}
+
+/* Puce ajoutée en bloc depuis l'éditeur (« + Ajouter un bloc » → « Puce ») : Shopify enveloppe chaque
+   bloc dans un div.shopify-block, enfant de la colonne d'achat (écart 20 px). Un bloc vide (l'offre,
+   sans données sur cette fiche) ne doit pas prendre d'écart, et la puce remonte de 5 px pour
+   retrouver l'écart de 15 px des puces du métachamp. 2026-10-21. */
+.estrora-buy > .shopify-block:not(:has(*)){display:none}
+.estrora-buy > .shopify-block:has(> .estrora-buy__puces--bloc){margin-top:-5px}
+
+/* ============ AVIS — 2026-10-21 ============
+   Section « épurée et pro, elle doit donner confiance » (Raji). Plus de boîte autour
+   des avis : chaque avis est une colonne, séparée de la suivante par un filet. Étoiles
+   à 19 px, texte en serif, photo carrée aux coins arrondis sous le texte. La photo est
+   poussée en bas (margin-top:auto) : les trois s'alignent quelle que soit la longueur
+   du texte. Sur tablette et mobile, carrousel sans filet. */
+.estrora-temo__piste{gap:0;margin-top:38px}
+.estrora-temo__carte{background:none;border:none;border-radius:0;padding:0 34px;gap:14px}
+.estrora-temo__carte:first-child{padding-left:0}
+.estrora-temo__carte:last-child{padding-right:0}
+.estrora-temo__carte + .estrora-temo__carte{border-left:1px solid var(--e-carte-trait)}
+.estrora-temo__etoiles .estrora-note__couche{gap:3px}
+.estrora-temo__etoiles .estrora-note__couche svg{width:19px;height:19px}
+.estrora-temo__entete{gap:12px}
+.estrora-temo__badge{font-size:13px}
+.estrora-temo__carte blockquote{font-size:19px;line-height:1.55;margin:2px 0 10px}
+.estrora-temo__photo{margin:auto 0 0}
+.estrora-temo__photo img{display:block;width:100%;height:auto;aspect-ratio:1/1;
+  object-fit:cover;object-position:center;border-radius:14px;background:var(--e-fond)}
+@media (max-width:900px){
+  .estrora-temo__piste{gap:28px}
+  .estrora-temo__carte,.estrora-temo__carte:first-child,.estrora-temo__carte:last-child{
+    padding:0;border:none;border-radius:0;background:none}
+}
+@media (max-width:620px){
+  .estrora-temo__piste{gap:20px}
+  .estrora-temo__etoiles .estrora-note__couche svg{width:18px;height:18px}
+  .estrora-temo__carte blockquote{font-size:17.5px}
+  .estrora-temo__photo img{border-radius:12px}
+}
+
+/* ============ SECTION VIDÉO — 2026-10-21 ============
+   Vidéo 16:9 de la table (fermée, levée, dépliée), sous la réassurance. Même largeur et
+   mêmes coins de 16 px que les grandes images de la fiche. Un seul bouton, pause/lecture,
+   en icône blanche sans pastille comme la loupe : pas un deuxième style de bouton. */
+.estrora-video{padding:76px 0 20px}
+.estrora-video h2{font-size:var(--e-h2);line-height:1.2}
+.estrora-video__intro{max-width:56ch;margin:10px 0 0;opacity:.7;font-size:15px;line-height:1.65}
+.estrora-video__cadre{position:relative;margin-top:40px;aspect-ratio:16/9;overflow:hidden;
+  border-radius:16px;background:#1E1A15}
+.estrora-video__lecteur{display:block;width:100%;height:100%;object-fit:cover}
+.estrora-video__bouton{position:absolute;right:12px;bottom:12px;width:44px;height:44px;padding:0;
+  display:grid;place-items:center;border:none;background:transparent;color:#FFFFFF;cursor:pointer;
+  opacity:.82;transition:opacity .2s ease;
+  filter:drop-shadow(0 1px 2px rgba(0,0,0,.55)) drop-shadow(0 0 6px rgba(0,0,0,.25))}
+.estrora-video__bouton:hover,.estrora-video__bouton:focus-visible{opacity:1}
+.estrora-video__bouton:focus-visible{outline:2px solid #FFFFFF;outline-offset:-4px;border-radius:50%}
+.estrora-video__lecture{display:none}
+.estrora-video__cadre.est-en-pause .estrora-video__pause{display:none}
+.estrora-video__cadre.est-en-pause .estrora-video__lecture{display:block}
+@media (max-width:900px){.estrora-video{padding:60px 0 16px}}
+@media (max-width:620px){
+  .estrora-video{padding:46px 0 12px}
+  .estrora-video__intro{font-size:14px}
+  .estrora-video__cadre{margin-top:28px}
+  .estrora-video__bouton{right:6px;bottom:6px}
+}
+
+/* ============ AVANT / APRÈS — 2026-10-21 ============
+   Dernière section de la fiche table basse : la photo fermée posée sur la photo
+   dépliée, découpée par `--pos` (clip-path), avec une ligne blanche et une poignée
+   ronde à la position du curseur. Titre centré : c'est la section qui clôt la page.
+   Les photos sont carrées ; le cadre est en 4:3, calé vers le bas (85 %) pour garder
+   la table entière, pieds compris. */
+.estrora-aa{padding:80px 0 72px}
+.estrora-aa .estrora-wrap{max-width:968px;text-align:center}
+.estrora-aa h2{font-size:var(--e-h2);line-height:1.2}
+.estrora-aa__intro{max-width:52ch;margin:10px auto 0;opacity:.7;font-size:15px;line-height:1.65}
+.estrora-aa__cadre{--pos:50%;position:relative;margin-top:36px;aspect-ratio:4/3;overflow:hidden;
+  border-radius:16px;background:var(--e-fond);user-select:none;-webkit-user-select:none;
+  cursor:ew-resize;touch-action:pan-y;-webkit-tap-highlight-color:transparent}
+.estrora-aa__img{position:absolute;inset:0;display:block;width:100%;height:100%;
+  object-fit:cover;object-position:50% 85%;pointer-events:none}
+.estrora-aa__dessus{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--pos)) 0 0)}
+.estrora-aa__ligne{position:absolute;top:0;bottom:0;left:var(--pos);width:2px;margin-left:-1px;
+  background:#FFFFFF;box-shadow:0 0 6px rgba(0,0,0,.18);pointer-events:none}
+.estrora-aa__poignee{position:absolute;top:50%;left:50%;width:46px;height:46px;
+  transform:translate(-50%,-50%);display:grid;place-items:center;border-radius:50%;
+  background:#FFFFFF;color:var(--e-laiton);box-shadow:0 2px 10px rgba(36,31,25,.22)}
+.estrora-aa__poignee svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;
+  stroke-linejoin:round}
+.estrora-aa__libelle{position:absolute;bottom:16px;padding:6px 11px;border-radius:4px;
+  background:rgba(250,246,239,.92);color:var(--e-texte);font-size:12.5px;line-height:1.2;
+  letter-spacing:.04em;pointer-events:none}
+.estrora-aa__libelle--avant{left:16px}
+.estrora-aa__libelle--apres{right:16px}
+.estrora-aa__curseur{position:absolute;inset:0;width:100%;height:100%;margin:0;padding:0;
+  opacity:0;-webkit-appearance:none;appearance:none;background:transparent;
+  pointer-events:none}
+.estrora-aa__curseur::-webkit-slider-thumb{-webkit-appearance:none;width:46px;height:100%}
+.estrora-aa__curseur::-moz-range-thumb{width:46px;height:100%;border:none}
+.estrora-aa__cadre:has(.estrora-aa__curseur:focus-visible) .estrora-aa__poignee{
+  outline:2px solid var(--e-laiton);outline-offset:3px}
+@media (max-width:900px){.estrora-aa{padding:64px 0 56px}}
+@media (max-width:620px){
+  .estrora-aa{padding:48px 0 40px}
+  .estrora-aa__intro{font-size:14px}
+  .estrora-aa__cadre{margin-top:26px;aspect-ratio:1/1;border-radius:12px}
+  .estrora-aa__img{object-position:50% 50%}
+  .estrora-aa__poignee{width:40px;height:40px}
+  .estrora-aa__libelle{bottom:10px;font-size:11.5px;padding:5px 9px}
+  .estrora-aa__libelle--avant{left:10px}
+  .estrora-aa__libelle--apres{right:10px}
+}
+
+/* ============ ACCUEIL TABLE BASSE — 2026-10-22 ============
+   Accueil d'une boutique à un seul produit (demande de Raji : « épuré et beau, les 2 vidéos,
+   des photos bien zoomées, texturées »). Couleurs, police et coins de 16 px inchangés.
+   - Hero : sur mobile, la photo passe au-dessus du texte. Posé sur la photo, le texte
+     recouvrait la table, qui est dans le bas du cadre ; le voile la noircissait.
+   - Vidéo en disposition « vidéo + texte » : elle reprend la grille du bloc image + texte.
+   - Gros plans : trois carrés, défilement aimanté sur mobile. */
+@media (max-width:749px){
+  .estrora-hero--photo{display:block;min-height:0;background:transparent}
+  .estrora-hero--photo .estrora-hero__photo{position:relative;inset:auto;aspect-ratio:4/5;overflow:hidden;
+    border-radius:0 0 16px 16px}
+  .estrora-hero--photo .estrora-hero__voile{display:none}
+  .estrora-hero--photo .estrora-hero__texte{padding:26px 0 34px;gap:14px;color:var(--e-texte)}
+  .estrora-hero--photo h1{color:var(--e-texte);text-shadow:none;font-size:31px;line-height:1.14;
+    letter-spacing:-.012em;text-wrap:balance}
+  .estrora-hero--photo p{color:#5A5148;text-shadow:none;font-size:16px;line-height:1.6}
+  .estrora-hero--photo .estrora-hero__sur{color:var(--e-laiton);text-shadow:none;font-size:11px}
+  .estrora-hero--photo .e-btn--dark{border-color:var(--e-texte)}
+}
+
+.estrora-video--duo .estrora-video__cadre{margin-top:0}
+.estrora-video--duo .estrora-duo__media{background:transparent;border-radius:16px}
+@media (min-width:900px){
+  .estrora-video--duo .estrora-duo__grille{align-items:center}
+}
+
+.estrora-gp{padding:76px 0 40px}
+h2.estrora-gp__h2{font-size:var(--e-h2);line-height:1.2;margin:8px 0 0}
+.estrora-gp__intro{max-width:56ch;margin:10px 0 0;opacity:.7;font-size:15px;line-height:1.65}
+.estrora-gp__liste{list-style:none;margin:36px 0 0;padding:0;display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.estrora-gp__img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;
+  border-radius:16px;background:var(--e-fond)}
+h3.estrora-gp__titre{font-family:var(--e-serif);font-weight:400;font-size:21px;line-height:1.25;margin:20px 0 6px}
+.estrora-gp__texte{margin:0;font-size:14.5px;line-height:1.6;opacity:.72}
+@media (max-width:900px){.estrora-gp{padding:60px 0 32px}}
+@media (max-width:620px){
+  .estrora-gp{padding:46px 0 24px}
+  .estrora-gp__intro{font-size:14px}
+  .estrora-gp__liste{display:flex;gap:14px;margin-top:26px;overflow-x:auto;scroll-snap-type:x mandatory;
+    -webkit-overflow-scrolling:touch;scrollbar-width:none;padding-bottom:4px}
+  .estrora-gp__liste::-webkit-scrollbar{display:none}
+  .estrora-gp__item{flex:0 0 80%;scroll-snap-align:start}
+  .estrora-gp__img{border-radius:12px}
+  h3.estrora-gp__titre{font-size:19px;margin-top:12px}
+}
+
+/* ============ AVIS CLIENTS, MISE EN PAGE PRO — 2026-10-22 ============
+   Demande de Raji : « une section pro, épurée, qui donne confiance », tout en bas de la fiche.
+   Deux colonnes sur ordinateur : la note en grand à gauche, qui reste à l'écran pendant la
+   lecture, et les avis à droite, séparés par des filets. Pas de cartes, pas de pastilles
+   d'initiale. Étoiles plus grandes : 24 px sous la note, 17 px sur chaque avis. */
+.estrora-ac{padding:84px 0 96px;border-top:1px solid var(--e-trait)}
+.estrora-ac__grille{display:grid;grid-template-columns:minmax(250px,300px) minmax(0,1fr);gap:80px;align-items:start}
+.estrora-ac__resume{position:sticky;top:96px}
+.estrora-ac__note{display:grid;justify-items:start;gap:12px;margin:26px 0 0}
+.estrora-ac__score{margin:0;display:flex;align-items:baseline;gap:8px}
+.estrora-ac__chiffre{font-family:var(--e-serif);font-size:68px;line-height:.85;letter-spacing:-.02em}
+.estrora-ac__sur{font-size:15px;color:#6E655A}
+.estrora-ac__etoiles .estrora-note__couche{gap:3px}
+.estrora-ac__note .estrora-ac__etoiles .estrora-note__couche svg{width:24px;height:24px}
+.estrora-ac__nb{margin:0;font-size:14px;opacity:1;color:#5A5148}
+.estrora-ac__source{margin:22px 0 0;padding-top:18px;border-top:1px solid var(--e-trait);
+  font-size:13px;line-height:1.55;color:#6E655A}
+.estrora-ac__ecrire{width:100%;margin-top:26px}
+
+.estrora-ac__liste{border-top:1px solid var(--e-trait)}
+.estrora-ac__avis{gap:14px;padding:30px 0}
+.estrora-ac__haut{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.estrora-ac__haut .estrora-note__couche{gap:2px}
+.estrora-ac__haut .estrora-note__couche svg{width:17px;height:17px}
+.estrora-ac__date{margin:0;font-size:13px;opacity:1;color:#8A8177}
+.estrora-ac__texte{font-size:18px;line-height:1.6;max-width:66ch}
+.estrora-ac__nom{gap:12px;font-size:14px;font-weight:500;letter-spacing:.01em}
+.estrora-ac__badge{display:inline-flex;align-items:center;gap:5px;font-size:12.5px;font-weight:400;color:#6E655A}
+.estrora-ac__badge svg{color:var(--e-laiton);flex:0 0 auto}
+.estrora-ac__champs{max-width:none}
+.estrora-ac__plus{margin:36px 0 0;padding:0 40px}
+
+@media (max-width:900px){
+  .estrora-ac{padding:60px 0 72px}
+  .estrora-ac__grille{grid-template-columns:1fr;gap:34px}
+  .estrora-ac__resume{position:static}
+  /* La note à gauche, les étoiles et le nombre à côté : un bloc compact au lieu d'une colonne. */
+  .estrora-ac__note{grid-template-columns:auto 1fr;align-items:center;column-gap:18px;row-gap:6px;margin-top:20px}
+  .estrora-ac__score{grid-row:span 2}
+  .estrora-ac__chiffre{font-size:56px}
+  .estrora-ac__note .estrora-ac__etoiles{align-self:end}
+  .estrora-ac__nb{align-self:start}
+}
+@media (max-width:620px){
+  .estrora-ac{padding:48px 0 60px}
+  .estrora-ac__note .estrora-ac__etoiles .estrora-note__couche svg{width:21px;height:21px}
+  .estrora-ac__avis{padding:24px 0}
+  .estrora-ac__texte{font-size:16.5px}
+  .estrora-ac__plus{width:100%;padding:0 30px}
+}
+
+/* ============ NOTE DU HAUT DE FICHE — 2026-10-22 ============
+   Demande de Raji : « les étoiles au-dessus du titre, plus grandes et pro, comme sur les
+   autres sites ». Étoiles de 15 à 20 px, chiffre en gras, nombre d'avis souligné comme un
+   lien (il descend vers « Avis clients »), un filet fin entre les deux. */
+.estrora-note{gap:10px;margin:0 0 14px;font-size:14px}
+.estrora-note .estrora-note__couche{gap:2px}
+.estrora-note .estrora-note__couche svg{width:20px;height:20px}
+.estrora-note__chiffre{font-weight:600;font-size:15px;letter-spacing:0}
+.estrora-note__nb{opacity:1;color:#5A5148;border-bottom:none;padding:0 0 0 11px;
+  border-left:1px solid var(--e-trait);text-decoration:underline;text-decoration-color:rgba(36,31,25,.35);
+  text-underline-offset:3px}
+.estrora-note:hover{opacity:1}
+.estrora-note:hover .estrora-note__nb{color:var(--e-texte);text-decoration-color:currentColor}
+@media (max-width:620px){
+  .estrora-note{gap:9px;font-size:13.5px}
+  .estrora-note .estrora-note__couche svg{width:18px;height:18px}
+  .estrora-note__chiffre{font-size:14.5px}
+}
+
+/* ============ KLARNA 3 FOIS — 2026-10-22 ============
+   Encart sous le prix, au-dessus des puces (ordre de Raji), copié sur l'exemple v3clean.fr :
+   fond blanc, filet gris, coins de 6 px, ombre légère ; « K. » noir à gauche ; phrase en
+   14 px avec le montant et « Klarna » en gras ; ligne grise de 12 px dessous. */
+.estrora-buy__klarna{display:flex;align-items:center;gap:16px;margin:-4px 0 0;padding:13px 18px;
+  background:#FFFFFF;border:1px solid #E6E3DE;border-radius:6px;box-shadow:0 1px 3px rgba(36,31,25,.05)}
+.estrora-buy__klarna-k{flex:0 0 auto;font-family:'Albert Sans','Helvetica Neue',Arial,sans-serif;
+  font-weight:800;font-size:23px;line-height:1;letter-spacing:-.04em;color:#17120F}
+.estrora-buy__klarna-ligne{margin:0;font-size:14px;line-height:1.4;letter-spacing:.01em;color:var(--e-texte)}
+.estrora-buy__klarna-ligne strong{font-weight:700}
+.estrora-buy__klarna-sous{margin:2px 0 0;font-size:12px;line-height:1.35;letter-spacing:.02em;color:#6E655A}
+@media (max-width:620px){
+  .estrora-buy__klarna{gap:14px;padding:12px 15px}
+  .estrora-buy__klarna-ligne{font-size:13.5px}
+}
+
+/* ============ SUIVI DE LIVRAISON EN SCHÉMA — 2026-10-22 ============
+   Sous le bouton d'ajout. Troisième version du soir, entre les deux premières : sans
+   encadré (Raji : « plus premium, moins site de drop »), mais lisible (« là on voit rien
+   du tout »). Pastilles beige clair avec icône laiton ; la maison cerclée de laiton, sans
+   aplat. Filet laiton continu entre les étapes. Mot en petites capitales, date en texte
+   foncé, date d'arrivée en gras laiton foncé. Tailles propres au PC et au mobile. */
+.estrora-suivi{margin:4px 0 2px;padding:0}
+.estrora-suivi__etapes{display:grid;grid-template-columns:repeat(3,1fr);margin:0;padding:0;list-style:none}
+.estrora-suivi__etape{position:relative;display:flex;flex-direction:column;align-items:center;gap:3px;text-align:center}
+.estrora-suivi__etape + .estrora-suivi__etape::before{content:"";position:absolute;top:20px;right:calc(50% + 28px);
+  width:calc(100% - 56px);height:1px;background:rgba(138,98,32,.38)}
+.estrora-suivi__icone{display:grid;place-items:center;width:40px;height:40px;margin-bottom:8px;border-radius:50%;
+  background:#F3EDE2;color:var(--e-laiton)}
+.estrora-suivi__icone svg{width:20px;height:20px;stroke-width:1.4}
+.estrora-suivi__etape--fin .estrora-suivi__icone{background:#FFFFFF;box-shadow:inset 0 0 0 1.25px var(--e-laiton)}
+.estrora-suivi__mot{font-size:11.5px;font-weight:600;line-height:1.2;letter-spacing:.12em;text-transform:uppercase;color:#5A5148}
+.estrora-suivi__date{font-size:14.5px;line-height:1.35;color:#3F3830}
+.estrora-suivi__etape--fin .estrora-suivi__date{font-weight:600;color:var(--e-laiton-fonce)}
+@media (max-width:620px){
+  .estrora-suivi__etape + .estrora-suivi__etape::before{top:18px;right:calc(50% + 25px);width:calc(100% - 50px)}
+  .estrora-suivi__icone{width:36px;height:36px;margin-bottom:7px}
+  .estrora-suivi__icone svg{width:18px;height:18px}
+  .estrora-suivi__mot{font-size:10.5px;letter-spacing:.1em}
+  .estrora-suivi__date{font-size:13.5px}
+}
+
+/* ============ PC : MENU, VIDÉO, PHOTOS ARRONDIES — 2026-10-24 ============
+   Menu ouvert : la barre garde son fond sur toute la largeur de l'écran.
+   La barre est un `.estrora-wrap` (1280 px au plus) posé au-dessus du voile, avec son
+   propre fond. Au-delà, le voile assombrissait le fond de l'entête : sur un écran de
+   1470 px, deux blocs gris encadraient la barre claire (signalé par Raji). L'ombre
+   pleine prolonge le fond sur les côtés, le clip-path la coupe à la hauteur de la barre. */
+.estrora-entete__barre{box-shadow:0 0 0 100vmax #FAF6EF;clip-path:inset(0 -100vmax)}
+
+/* Vidéo pleine largeur : sur PC, elle prenait toute la largeur du contenu (1232 px sur
+   un écran de 1470 px) et presque toute la hauteur de l'écran. Raji la trouvait « trop
+   proche ». Elle passe à 960 px au plus, centrée, avec son titre et son sous-titre.
+   La vidéo + texte (`.estrora-video--duo`) ne porte pas `.estrora-video` : elle ne bouge pas. */
+@media (min-width:1000px){
+  .estrora-video .estrora-wrap{max-width:1008px;text-align:center}
+  .estrora-video .estrora-video__intro{margin-inline:auto}
+}
+
+/* Photos des blocs image + texte : coins arrondis à 16 px, comme les gros plans et les
+   vidéos. Annule pour elles la règle « Angles vifs partout » (demande de Raji). */
+.estrora-duo__media{border-radius:16px;overflow:hidden}
+.estrora-duo__img{border-radius:16px}

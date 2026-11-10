@@ -1,0 +1,101 @@
+{%- comment -%}
+  Page de suivi (`/apps/track123`) — normalisation du contenu rendu par l'application.
+
+  Track123 traduit son interface : « En transit », « Livré », « Transporteur » sortent
+  déjà en français. Ce qui reste brut, c'est le **texte des scans du transporteur**, qui
+  arrive tel que le réseau l'a écrit : caractères chinois, anglais approximatif, noms de
+  villes et de plateformes de départ. Le client lit alors sa page de suivi dans une langue
+  qu'il ne parle pas.
+
+  Ce snippet fait trois choses, côté navigateur, après le rendu de l'application :
+   1. retire la mention « Powered by Track123 » ;
+   2. réécrit chaque ligne d'événement en français, sur un vocabulaire fixe ;
+   3. neutralise les mentions de plateformes et de villes de départ.
+
+  Ce qui n'est PAS caché : l'origine des produits reste écrite en toutes lettres sur
+  chaque fiche et sur la page « Notre histoire » (« ateliers partenaires hors Union
+  européenne, expédiés sur commande »). On normalise un libellé de transport, on ne
+  retire aucune information due au client — le numéro de suivi et le transporteur final
+  restent affichés. Demande de Raji, 2026-09-16.
+{%- endcomment -%}
+<style>
+  /* Marque de l'application, sous la frise. */
+  .track123-powered-by,
+  .track123_powered_by,
+  [class*="powered-by"],
+  [class*="poweredBy"],
+  a[href*="track123.com"]:not([href*="estrora"]) { display: none !important; }
+
+  /* La page reprend la respiration du site. */
+  .track123_track_wrapper { max-width: 1100px; padding: 0 24px; }
+  body.track123-body { background: #FAF6EF; }
+</style>
+<script>
+(function(){
+  // Vocabulaire d'arrivée : un mot par étape, toujours le même, du départ à la remise.
+  var REGLES = [
+    [/livr[ée]|deliver(ed|y complete)|signed for|投递成功|已签收|派件成功/i, 'Livré'],
+    [/out for delivery|en cours de livraison|派送中|派件中/i,               'En cours de livraison'],
+    [/arriv(ed|é).*(delivery|destination|local|facility)|arrival at|到达.*派送/i, 'Arrivé dans votre région'],
+    [/customs|douane|clearance|海关|清关/i,                                  'Dédouanement'],
+    [/depart|départ|in transit|transit|transport|运输中|已发出|已离开/i,       'En transit'],
+    [/(picked up|collect|accept|揽收|已收取)/i,                              'Colis pris en charge'],
+    [/(info|information).*(received|receiv)|label created|电子信息已收到/i,    'Expédition enregistrée'],
+    [/exception|retard|delay|异常/i,                                         'Incident de livraison'],
+    [/return|retour|退回/i,                                                  'Retour en cours'],
+    [/pickup|point relais|自提/i,                                            'Disponible en point relais']
+  ];
+  // Plateformes et villes de départ : jamais affichées telles quelles.
+  var LIEUX = /(shenzhen|guangzhou|shanghai|yiwu|hangzhou|beijing|dongguan|hong\s*kong|china|chine|\bcn\b|shen\s*zhen|guang\s*zhou)/ig;
+  var RESEAUX = /(china\s*post|yanwen|yun\s*express|yunexpress|4px|cainiao|sunyou|jiayou|winit|ems\s*china|sf\s*express|anjun|buylogic)/ig;
+  var CJK = /[⺀-鿿豈-﫿＀-￯]/;
+
+  function traduire(txt){
+    var t = (txt || '').trim();
+    if (!t) return t;
+    for (var i = 0; i < REGLES.length; i++) {
+      if (REGLES[i][0].test(t)) return REGLES[i][1];
+    }
+    // Rien de reconnu : on nettoie plutôt que d'inventer une étape.
+    var propre = t.replace(RESEAUX, 'transporteur partenaire').replace(LIEUX, '').trim();
+    propre = propre.replace(/[⺀-鿿豈-﫿＀-￯]+/g, '').replace(/\s{2,}/g, ' ').trim();
+    propre = propre.replace(/^[,;:\-–—•·\s]+|[,;:\-–—•·\s]+$/g, '');
+    // Un reste illisible ou trop court ne dit rien au client : on pose l'étape neutre.
+    return propre.length < 4 ? 'Colis en cours d’acheminement' : propre;
+  }
+
+  function nettoyer(racine){
+    var noeuds = document.createTreeWalker(racine, NodeFilter.SHOW_TEXT);
+    var aTraiter = [], n;
+    while ((n = noeuds.nextNode())) {
+      var v = n.nodeValue;
+      if (!v || !v.trim()) continue;
+      if (CJK.test(v) || RESEAUX.test(v) || LIEUX.test(v) || /\b(in transit|delivered|out for delivery|picked up|customs|exception|departed|arrived)\b/i.test(v)) {
+        aTraiter.push(n);
+      }
+      RESEAUX.lastIndex = 0; LIEUX.lastIndex = 0;
+    }
+    aTraiter.forEach(function(x){
+      var neuf = traduire(x.nodeValue);
+      if (neuf !== x.nodeValue) x.nodeValue = neuf;
+    });
+  }
+
+  function demarrer(){
+    var app = document.getElementById('track123-app') || document.body;
+    nettoyer(app);
+    // L'application rend en React : le contenu arrive et change après le chargement.
+    new MutationObserver(function(mutations){
+      mutations.forEach(function(m){
+        m.addedNodes.forEach(function(x){
+          if (x.nodeType === 1) nettoyer(x);
+          else if (x.nodeType === 3) { var v = traduire(x.nodeValue); if (v !== x.nodeValue) x.nodeValue = v; }
+        });
+      });
+    }).observe(app, { childList: true, subtree: true, characterData: true });
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', demarrer);
+  else demarrer();
+})();
+</script>

@@ -1,0 +1,463 @@
+{%- comment -%}
+  Coupe-circuit par produit. `custom.sans_offre` retire le bundle d'une fiche precise :
+  sans promotion reelle, un lot n'apporte rien, et le selecteur de variante du bloc
+  fiche prend le relais. Demande de Raji, 2026-09-16.
+{%- endcomment -%}
+{%- unless product.metafields.custom.sans_offre -%}
+{%- comment -%} Bundle par usage, avec choix de finition pour CHAQUE exemplaire.
+  Aucune remise annoncée tant qu'un prix dégressif réel n'est pas paramétré :
+  le gate HALAL interdit un prix de référence jamais pratiqué. {%- endcomment -%}
+{%- assign s = block.settings -%}
+{%- comment -%}
+  Copie de l'offre, par produit. Le metachamp `custom.offre` prime sur les reglages
+  de section : « Une applique / Deux appliques » est ecrit pour l'applique en verre
+  et n'a aucun sens sur un abat-jour ou une suspension. Cles reconnues :
+  mot_unite, nom1..3, usage1..3, badge1..3. Absent, la fiche garde les
+  reglages partages du theme.
+{%- endcomment -%}
+{%- comment -%}
+  Coupe-circuit par produit. `custom.sans_offre` retire le bundle d'une fiche precise :
+  sans promotion reelle, un lot n'apporte rien et le selecteur de variante du bloc
+  fiche prend le relais. Demande de Raji, 2026-09-16.
+{%- endcomment -%}
+{%- assign o = product.metafields.custom.offre.value -%}
+{%- assign rl = product.metafields.custom.remise_lot.value -%}
+{%- assign v = product.selected_or_first_available_variant -%}
+{%- comment -%}
+  Index, dans la galerie, de l'image qui porte les cotes. Sert de repli quand une
+  variante n'a pas d'image : cliquer « 60 cm » ne montrait rien puisque la position
+  retombait a zero. On envoie alors la galerie sur le schema des longueurs, la seule
+  image qui repond a la question posee par le clic. Meme detection que le bloc mesures.
+{%- endcomment -%}
+{%- assign media_cotes = 0 -%}
+{%- assign a_cotes = false -%}
+{%- assign motifs_cotes = 'dimension,longueurs,tailles,formats' | split: ',' -%}
+{%- for m in product.images -%}
+  {%- assign alt_m = m.alt | default: '' | downcase -%}
+  {%- for mot in motifs_cotes -%}
+    {%- if alt_m contains mot -%}
+      {%- assign media_cotes = forloop.parentloop.index0 -%}
+      {%- assign a_cotes = true -%}
+      {%- break -%}
+    {%- endif -%}
+  {%- endfor -%}
+  {%- if a_cotes -%}{%- break -%}{%- endif -%}
+{%- endfor -%}
+{%- comment -%}
+  Offre presélectionnée : `defaut` du metachamp s'il existe, sinon l'offre qui porte le
+  badge, sinon le réglage du bloc. Avant le 2026-10-07, Trait et Waveline portaient
+  leur badge sur l'offre 1 alors que l'offre 2 était cochée.
+{%- endcomment -%}
+{%- assign defaut = s.defaut -%}
+{%- if o != blank -%}
+  {%- if o.defaut -%}
+    {%- assign defaut = o.defaut | plus: 0 -%}
+  {%- elsif o.badge1 != blank -%}
+    {%- assign defaut = 1 -%}
+  {%- elsif o.badge2 != blank -%}
+    {%- assign defaut = 2 -%}
+  {%- elsif o.badge3 != blank -%}
+    {%- assign defaut = 3 -%}
+  {%- endif -%}
+{%- endif -%}
+<div class="estrora estrora-bundle" data-bundle {{ block.shopify_attributes }}>
+  {%- if s.surtitre != blank -%}<span class="estrora-bundle__sur">{{ s.surtitre }}</span>{%- endif -%}
+
+  <div class="estrora-bundle__cartes">
+    {%- for i in (1..3) -%}
+      {%- assign kq = 'q' | append: i -%}{%- assign kn = 'nom' | append: i -%}
+      {%- assign ku = 'usage' | append: i -%}{%- assign kb = 'badge' | append: i -%}
+      {%- assign qte = s[kq] | default: i -%}
+      {%- comment -%}
+        Remplacement exclusif : un produit qui definit son offre la definit en entier.
+        Omettre `nom3` masque donc la troisieme offre — trois appliques de miroir ou
+        trois suspensions lineaires n'ont aucun sens, contrairement a trois appliques
+        alignees dans un couloir.
+      {%- endcomment -%}
+      {%- if o != blank -%}
+        {%- assign nom_o = o[kn] -%}{%- assign usage_o = o[ku] -%}{%- assign badge_o = o[kb] -%}
+      {%- else -%}
+        {%- assign nom_o = s[kn] -%}{%- assign usage_o = s[ku] -%}{%- assign badge_o = s[kb] -%}
+      {%- endif -%}
+      {%- if nom_o != blank -%}
+        {%- comment -%}
+          Remise lot par piece, en centimes : le palier `q<N>` le plus haut atteint par la
+          quantite. Le metachamp `custom.remise_lot` est ecrit par build-media/poser_remise_lot.py
+          en meme temps que la remise automatique Shopify : le total affiche est celui du panier.
+        {%- endcomment -%}
+        {%- assign remise = 0 -%}
+        {%- if rl != blank -%}
+          {%- for n in (2..qte) -%}
+            {%- assign kr = 'q' | append: n -%}
+            {%- if rl[kr] -%}{%- assign remise = rl[kr] | plus: 0 -%}{%- endif -%}
+          {%- endfor -%}
+        {%- endif -%}
+        {%- assign total = v.price | minus: remise | times: qte -%}
+        {%- comment -%} Prix barre de l'offre : prix de comparaison (sinon prix) x quantite, seulement s'il depasse le total (2026-10-07). {%- endcomment -%}
+        {%- assign base = v.price -%}
+        {%- if v.compare_at_price > v.price -%}{%- assign base = v.compare_at_price -%}{%- endif -%}
+        {%- assign total_avant = base | times: qte -%}
+        {%- if total_avant <= total -%}{%- assign total_avant = 0 -%}{%- endif -%}
+        {%- assign choisi = false -%}{%- if i == defaut -%}{%- assign choisi = true -%}{%- endif -%}
+        <div class="estrora-bundle__carte{% if choisi %} est-actif{% endif %}" data-carte data-qte="{{ qte }}" data-remise="{{ remise }}">
+          <label class="estrora-bundle__entete">
+            <input type="radio" name="estrora-bundle" value="{{ qte }}" data-i="{{ i }}"{% if choisi %} checked{% endif %}>
+            <span class="estrora-bundle__coche" aria-hidden="true"></span>
+
+            {%- comment -%}
+              Plus de pastille d'apercu (images rondes du produit) a cote de l'offre : les
+              finitions se choisissent juste en dessous. Retiree a la demande de Raji, 2026-10-07.
+            {%- endcomment -%}
+            <span class="estrora-bundle__texte">
+              <span class="estrora-bundle__ligne1">
+                <span class="estrora-bundle__nom">{{ nom_o }}</span>
+                {%- if badge_o != blank -%}<span class="estrora-bundle__badge">{{ badge_o }}</span>{%- endif -%}
+              </span>
+              <span class="estrora-bundle__usage">{{ usage_o }}</span>
+            </span>
+
+            <span class="estrora-bundle__prix">
+              <s class="estrora-bundle__avant" data-total-avant{% if total_avant == 0 %} hidden{% endif %}>{{ total_avant | money }}</s>
+              <span class="estrora-bundle__total">{{ total | money }}</span>
+              {%- comment -%} L'economie ne s'ecrit que sur une offre lot : la piece seule n'a que son prix barre. {%- endcomment -%}
+              <span class="estrora-bundle__eco" data-eco{% if remise == 0 or total_avant == 0 %} hidden{% endif %}>Vous économisez <b>{{ total_avant | minus: total | money }}</b></span>
+              {%- comment -%} Plus de prix « l'unité » sous le total : une friction, retiré à la demande de Raji, 2026-10-07. {%- endcomment -%}
+            </span>
+          </label>
+
+          {%- unless product.has_only_default_variant -%}
+            <div class="estrora-bundle__finitions" data-finitions>
+              <div class="estrora-bundle__replie">
+              {%- for n in (1..qte) -%}
+                <div class="estrora-bundle__unite-bloc">
+                  <span class="estrora-bundle__rang">
+                    {{ o.mot_unite | default: s.mot_unite }} {{ n }}<b data-nom-unite="{{ n }}">{{ v.title }}</b>
+                  </span>
+                  <div class="estrora-bundle__pastilles">
+                    {%- for var in product.variants -%}
+                      <label class="estrora-bundle__pastille{% if var.id == v.id %} est-actif{% endif %}"
+                             title="{{ var.title | escape }}">
+                        <input type="radio" name="bundle-{{ i }}-{{ n }}" value="{{ var.id }}"
+                               data-unite="{{ n }}" data-nom="{{ var.title | escape }}"
+                               data-prix="{{ var.price }}"
+                               data-avant="{{ var.compare_at_price | default: 0 }}"
+                               data-media="{% if var.featured_media %}{{ var.featured_media.position | minus: 1 }}{% else %}{{ media_cotes }}{% endif %}"
+                               {% if var.id == v.id %}checked{% endif %}
+                               {% unless var.available %}disabled{% endunless %}>
+                        {%- comment -%}
+                          Pastille photo quand la variante porte une image — c'est le cas
+                          des finitions de l'applique en verre. Sinon on écrit la valeur :
+                          les longueurs de Trait et de Pivot 350 n'ont pas d'image, et le
+                          carré restait vide. Constaté le 2026-09-09.
+                        {%- endcomment -%}
+                        {%- if var.featured_media -%}
+                          <img src="{{ var.featured_media | image_url: width: 120, height: 120, crop: 'center' }}"
+                               alt="{{ var.title | escape }}" width="40" height="40" loading="lazy">
+                        {%- else -%}
+                          <span class="estrora-bundle__valeur">{{ var.title }}</span>
+                        {%- endif -%}
+                      </label>
+                    {%- endfor -%}
+                  </div>
+                </div>
+              {%- endfor -%}
+              </div>
+            </div>
+          {%- endunless -%}
+        </div>
+      {%- endif -%}
+    {%- endfor -%}
+  </div>
+</div>
+<script>
+(function(){
+  function demarrer(){
+    var b = document.querySelector('[data-bundle]');
+    var f = document.querySelector('.estrora-buy__form');
+    if (!b || !f) return;
+    var cta = f.querySelector('.estrora-buy__cta');
+    // On ecrit dans le <span> du bouton, pas dans le bouton : l'ecraser detachait ce
+    // <span>. Sans <span> (piece indisponible), le bouton garde « Indisponible ».
+    // La barre collante du mobile affiche la meme somme que le bouton.
+    var ctaTexte = cta ? cta.querySelector('[data-cta-texte]') : null;
+    var barreTexte = document.querySelector('[data-barre-texte]');
+    var prixHaut = document.querySelectorAll('[data-prix-variante]');
+    var prixAvant = document.querySelectorAll('[data-prix-avant]');
+
+    function carteActive(){ return b.querySelector('.estrora-bundle__carte.est-actif'); }
+
+    // Le total d'une offre suit les finitions cochees. Les modeles de Macaron n'ont pas
+    // tous le meme prix (114,99 / 129,99 / 139,99 €) : le total calcule par Liquid ne
+    // connait que la finition affichee au chargement.
+    var devise = new Intl.NumberFormat('fr-FR', { style: 'currency', currency: '{{ cart.currency.iso_code }}' });
+    function majTotal(carte){
+      var choisis = carte.querySelectorAll('.estrora-bundle__pastille input:checked');
+      if (!choisis.length) return;
+      // Remise lot par piece (centimes), la meme que la remise automatique du panier.
+      var remise = parseInt(carte.dataset.remise, 10) || 0;
+      var somme = 0, avant = 0;
+      choisis.forEach(function(x){
+        var p = parseInt(x.dataset.prix, 10) || 0;
+        somme += p - remise;
+        avant += Math.max(p, parseInt(x.dataset.avant, 10) || 0);
+      });
+      var t = carte.querySelector('.estrora-bundle__total');
+      if (t) t.textContent = devise.format(somme / 100);
+      var s = carte.querySelector('[data-total-avant]');
+      if (s) { s.hidden = !(avant > somme); s.textContent = devise.format(avant / 100); }
+      var eco = carte.querySelector('[data-eco]');
+      if (eco) {
+        eco.hidden = !(remise > 0 && avant > somme);
+        var b = eco.querySelector('b');
+        if (b) b.textContent = devise.format((avant - somme) / 100);
+      }
+    }
+
+    function majCta(){
+      var c = carteActive(); if (!c) return;
+      // Le prix du haut de fiche est celui du premier exemplaire de l'offre cochee :
+      // il suit le modele choisi, comme le faisait le selecteur de variante.
+      var premier = c.querySelector('.estrora-bundle__pastille input:checked');
+      if (premier) {
+        var p1 = parseInt(premier.dataset.prix, 10), a1 = parseInt(premier.dataset.avant, 10) || 0;
+        prixHaut.forEach(function(e){ e.textContent = devise.format(p1 / 100); });
+        prixAvant.forEach(function(e){ e.hidden = !(a1 > p1); if (a1 > p1) e.textContent = devise.format(a1 / 100); });
+      }
+      if (!ctaTexte) return;
+      var t = c.querySelector('.estrora-bundle__total');
+      var texte = 'Ajouter au panier — ' + (t ? t.textContent.trim() : '');
+      ctaTexte.textContent = texte;
+      if (barreTexte) barreTexte.textContent = texte;
+    }
+
+    // choix de l'offre
+    b.querySelectorAll('input[name="estrora-bundle"]').forEach(function(r){
+      r.addEventListener('change', function(){
+        b.querySelectorAll('.estrora-bundle__carte').forEach(function(c){
+          c.classList.toggle('est-actif', c.contains(r) && r.checked);
+        });
+        majCta();
+      });
+    });
+
+    // choix de finition, par exemplaire
+    b.querySelectorAll('.estrora-bundle__pastille input').forEach(function(inp){
+      inp.addEventListener('change', function(){
+        var bloc = inp.closest('.estrora-bundle__unite-bloc');
+        bloc.querySelectorAll('.estrora-bundle__pastille').forEach(function(l){
+          l.classList.toggle('est-actif', l.contains(inp) && inp.checked);
+        });
+        var nom = bloc.querySelector('[data-nom-unite]');
+        if (nom) nom.textContent = inp.dataset.nom;
+        var carte = inp.closest('.estrora-bundle__carte');
+        majTotal(carte);
+        if (carte === carteActive()) majCta();
+        // la galerie affiche la finition qu'on vient de choisir
+        var im = parseInt(inp.dataset.media, 10);
+        if (!isNaN(im) && window.estroraGalerie) window.estroraGalerie.aller(im);
+      });
+    });
+
+    // Un seul ajout a la fois : la barre collante soumet le formulaire meme quand le
+    // bouton principal est desactive.
+    var enCours = false;
+    var barreCta = document.querySelector('[data-barre-cta]');
+    var erreur = null;
+    function direErreur(message){
+      if (!erreur) {
+        erreur = document.createElement('p');
+        erreur.className = 'estrora-bundle__erreur';
+        erreur.setAttribute('role', 'alert');
+        b.appendChild(erreur);
+      }
+      erreur.textContent = message;
+      erreur.hidden = !message;
+    }
+
+    // l'ajout au panier envoie une ligne par exemplaire, avec sa finition
+    f.addEventListener('submit', function(e){
+      var c = carteActive(); if (!c) return;
+      e.preventDefault();
+      e.stopImmediatePropagation();
+      if (enCours) return;
+      enCours = true;
+      direErreur('');
+      var choisis = c.querySelectorAll('.estrora-bundle__pastille input:checked');
+      var items = [];
+      if (choisis.length) {
+        var compte = {};
+        choisis.forEach(function(x){ compte[x.value] = (compte[x.value] || 0) + 1; });
+        Object.keys(compte).forEach(function(id){ items.push({ id: Number(id), quantity: compte[id] }); });
+      } else {
+        var seul = f.querySelector('[name="id"]');
+        items.push({ id: Number(seul.value), quantity: Number(c.dataset.qte || 1) });
+      }
+      if (cta) cta.disabled = true;
+      if (barreCta) barreCta.disabled = true;
+      if (ctaTexte) ctaTexte.textContent = 'Ajout…';
+      if (barreTexte) barreTexte.textContent = 'Ajout…';
+      // Bouton et barre recalcules sur l'offre cochee, pas remis a un texte garde en memoire.
+      function rendre(){
+        enCours = false;
+        if (cta) cta.disabled = false;
+        if (barreCta) barreCta.disabled = false;
+        majCta();
+      }
+      // Le tiroir du panier s'ouvre, comme pour une piece seule. Sans lui, on recharge.
+      var panier = window.estroraPanier;
+      var ajout = panier && panier.ajouter
+        ? panier.ajouter(items)
+        : fetch('/cart/add.js', {
+            method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+            body: JSON.stringify({ items: items })
+          }).then(function(r){
+            if (!r.ok) return r.json().then(function(j){ throw new Error(j.description || ''); });
+            window.location.reload();
+          });
+      // Un refus de Shopify (stock, limite) s'affiche sous l'offre, avec sa raison.
+      ajout.then(rendre, function(err){
+        rendre();
+        direErreur((err && err.message) || "L'ajout au panier n'a pas abouti. Réessayez dans un instant.");
+      });
+    }, true);
+
+    // Une offre toujours cochee : si l'offre presélectionnée n'existe pas sur ce produit
+    // (deux offres seulement, `defaut` a 3), on coche la premiere.
+    if (!carteActive()) {
+      var c0 = b.querySelector('.estrora-bundle__carte');
+      var r0 = c0 ? c0.querySelector('input[name="estrora-bundle"]') : null;
+      if (c0) c0.classList.add('est-actif');
+      if (r0) r0.checked = true;
+    }
+    b.querySelectorAll('.estrora-bundle__carte').forEach(majTotal);
+    majCta();
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', demarrer);
+  else demarrer();
+})();
+</script>
+{%- endunless -%}
+
+{% schema %}
+{
+  "name": "Estrora — bundle",
+  "settings": [
+    {
+      "type": "text",
+      "id": "surtitre",
+      "label": "Surtitre",
+      "default": "Notre offre"
+    },
+    {
+      "type": "text",
+      "id": "titre",
+      "label": "Titre",
+      "default": "Une seule, ou la série entière ?"
+    },
+    {
+      "type": "text",
+      "id": "mot_unite",
+      "label": "Mot pour un exemplaire",
+      "default": "Applique"
+    },
+    {
+      "type": "range",
+      "id": "defaut",
+      "label": "Offre mise en avant",
+      "min": 1,
+      "max": 3,
+      "step": 1,
+      "default": 2
+    },
+    {
+      "type": "header",
+      "content": "Offre 1"
+    },
+    {
+      "type": "number",
+      "id": "q1",
+      "label": "Quantité",
+      "default": 1
+    },
+    {
+      "type": "text",
+      "id": "nom1",
+      "label": "Nom",
+      "default": "Une applique"
+    },
+    {
+      "type": "text",
+      "id": "usage1",
+      "label": "Usage",
+      "default": "Pour un point précis : une entrée, un miroir."
+    },
+    {
+      "type": "text",
+      "id": "badge1",
+      "label": "Badge"
+    },
+    {
+      "type": "header",
+      "content": "Offre 2"
+    },
+    {
+      "type": "number",
+      "id": "q2",
+      "label": "Quantité",
+      "default": 2
+    },
+    {
+      "type": "text",
+      "id": "nom2",
+      "label": "Le duo",
+      "default": "Deux appliques"
+    },
+    {
+      "type": "text",
+      "id": "usage2",
+      "label": "Usage",
+      "default": "De chaque côté du lit ou du miroir."
+    },
+    {
+      "type": "text",
+      "id": "badge2",
+      "label": "Badge",
+      "default": "Notre conseil"
+    },
+    {
+      "type": "header",
+      "content": "Offre 3"
+    },
+    {
+      "type": "number",
+      "id": "q3",
+      "label": "Quantité",
+      "default": 3
+    },
+    {
+      "type": "text",
+      "id": "nom3",
+      "label": "Nom",
+      "default": "Trois appliques"
+    },
+    {
+      "type": "text",
+      "id": "usage3",
+      "label": "Usage",
+      "default": "Alignées le long d'un couloir."
+    },
+    {
+      "type": "text",
+      "id": "badge3",
+      "label": "Badge"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Estrora — bundle"
+    }
+  ]
+}
+{% endschema %}
+
+

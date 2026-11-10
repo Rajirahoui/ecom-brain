@@ -147,8 +147,24 @@ en `h2.estrora-duo__titre`, même poids, et l'ordre du fichier tranche. Même co
 > Shopify servait la feuille précédente. Toujours relire les règles appliquées
 > (`CSS.getMatchedStylesForNode`) avant de conclure qu'un correctif ne prend pas.
 
+## Refonte du 2026-10-04 — « trop IA »
+
+Raji a jugé la page « dégueulasse, trop IA » sur mobile et sur PC. Les 12 sections et leur ordre ne changent pas. Seuls la forme et les textes changent. Validé sur une copie non publiée du thème (`208991322442`, mobile puis PC), puis publié fichier par fichier sur le thème en ligne.
+
+- **Un seul style de bouton**, celui de l'ajout au panier : brun `#241F19` plein, texte crème, Jost 15 px, sans capitales, angles vifs, pleine largeur sur mobile. Les trois boutons des blocs image + texte avaient un texte laiton presque illisible, parce que la règle `.estrora a` (0,1,1) battait `.estrora-duo__cta` (0,1,0). Le bouton du héros était crème.
+- **Textes sans signature IA** : aucun tiret long, aucune tournure « pas X, c'est Y », aucun « c'est pourquoi nous l'écrivons ». Les mots-clés SEO sont gardés. La question FAQ « Pourquoi certaines caractéristiques ne sont-elles pas indiquées ? » est remplacée par le choix du diamètre.
+- **Guide des tailles** : un tableau à filets fins remplace les quatre cartes arrondies, suivi du bouton « Voir les suspensions ». La légende de la photo est retirée. Sur PC, l'introduction, le tableau et le bouton sont dans la colonne de gauche, la photo à droite.
+- **Filets plutôt que cartes** : FAQ avec un signe +, texte SEO sans pilule, photos à angles vifs.
+- **Héros PC** : le texte est calé à gauche. `.estrora-wrap`, enfant flex sans largeur, se centrait et posait le texte sur le miroir.
+- **Univers** : 4 colonnes dès 1000 px. `auto-fit` à 260 px laissait « Tous nos luminaires » seul sur sa ligne entre 1000 et 1150 px.
+- **Grilles produits** : un titre « Trait — Applique… » s'affiche en nom puis description, sans tiret. Le titre du produit ne change pas.
+- **Vignette de remplacement** (`image1` à `image4` du bloc grille) : elle ne change que la grille, jamais la fiche produit. Elle sert pour Nébuleuse 32, dont le packshot est sur fond beige. La version sur fond blanc est détourée avec le framework Vision de macOS, avec une ombre grise neutre et des bords nettoyés de leur teinte beige. Fichier : `accueil/vignettes/nebuleuse-32-fond-blanc.png`.
+
+Captures avant et après : `screenshots/accueil-refonte-2026-10-04/`. Toutes les nouvelles règles CSS sont dans la dernière couche de `theme/assets/estrora.css` (« REFONTE ACCUEIL — 2026-10-04 »). Aucune autre page n'utilise ces classes, sauf `.e-btn--dark` dans le tiroir panier, que le sélecteur ne touche pas.
+
 ## Ce qui reste ouvert
 
+- **Packshot beige de Nébuleuse 32** sur sa fiche et dans les collections. Seule la grille de l'accueil utilise la version sur fond blanc.
 - **`0,00€` dans le tiroir panier.** Horizon y rend des cartes produit avec prix. Ce n'est pas
   une section de l'accueil et rien de ce document ne l'a introduit, mais le chiffre s'affiche
   dès que le tiroir s'ouvre. Il disparaîtra avec de vrais prix.

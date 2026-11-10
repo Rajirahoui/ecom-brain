@@ -1,0 +1,252 @@
+<style>
+  .section-ils-parlent {
+    width: 100%;
+    padding: {{ section.settings.padding_top }}px 40px {{ section.settings.padding_bottom }}px;
+    background: {{ section.settings.bg_color }};
+    text-align: center;
+    overflow: hidden;
+  }
+
+  .section-ils-parlent h2 {
+    font-size: 28px;
+    font-weight: 600;
+    color: #1a1a1a;
+    margin-bottom: 56px;
+    letter-spacing: -0.3px;
+    font-family: inherit;
+  }
+
+  .logos-track-wrapper {
+    overflow: hidden;
+    position: relative;
+    width: 100%;
+  }
+
+  .logos-track-wrapper::before,
+  .logos-track-wrapper::after {
+    content: '';
+    position: absolute;
+    top: 0; bottom: 0;
+    width: 80px;
+    z-index: 2;
+    pointer-events: none;
+  }
+  .logos-track-wrapper::before {
+    left: 0;
+    background: linear-gradient(to right, {{ section.settings.bg_color }}, transparent);
+  }
+  .logos-track-wrapper::after {
+    right: 0;
+    background: linear-gradient(to left, {{ section.settings.bg_color }}, transparent);
+  }
+
+  .logos-track {
+    display: flex;
+    align-items: center;
+    gap: 64px;
+    width: max-content;
+    will-change: transform;
+  }
+
+  .logo-item {
+    flex-shrink: 0;
+  }
+
+  .logo-item img {
+    height: {{ section.settings.logo_height }}px;
+    width: auto;
+    max-width: 160px;
+    object-fit: contain;
+    display: block;
+  }
+</style>
+
+<section class="section-ils-parlent">
+  {% if section.settings.title != blank %}
+    <h2>{{ section.settings.title }}</h2>
+  {% endif %}
+
+  <div class="logos-track-wrapper">
+    <div class="logos-track" id="logos-track-{{ section.id }}">
+
+      {%- comment -%}
+        Logos hardcodés depuis les assets du thème.
+        Pour ajouter/modifier un logo :
+        1. Upload ton image dans Thème > Assets (ex: media-1.png)
+        2. Modifie le nom du fichier ci-dessous
+        3. Pour masquer un logo, commente ou supprime son bloc
+      {%- endcomment -%}
+
+      {% assign logo_opacity = section.settings.logo_opacity | divided_by: 100.0 %}
+
+      <div class="logo-item" style="opacity: {{ logo_opacity }};">
+        <img src="https://le-sac-chat.com/cdn/shop/files/Capture_d_ecran_2026-03-07_193154_b4b3aea8-fcce-4b82-8280-e277b6067fc9.png?v=1772908414&width=320" alt="Logo média 1" loading="eager" />
+      </div>
+
+      <div class="logo-item" style="opacity: {{ logo_opacity }};">
+        <img src="https://le-sac-chat.com/cdn/shop/files/Capture_d_ecran_2026-03-07_193357_216715ed-da19-4b2e-ab90-396e528f4bae.png?v=1772908552&width=320" alt="Logo média 2" loading="eager" />
+      </div>
+
+      <div class="logo-item" style="opacity: {{ logo_opacity }};">
+        <img src="https://le-sac-chat.com/cdn/shop/files/Capture_d_ecran_2026-03-07_193604.png?v=1772908574&width=320" alt="Logo média 3" loading="eager" />
+      </div>
+
+      <div class="logo-item" style="opacity: {{ logo_opacity }};">
+        <img src="https://le-sac-chat.com/cdn/shop/files/Capture_d_ecran_2026-03-09_135438_800x.png?v=1773061065" alt="Shifaa.fr" loading="eager" />
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<script>
+(function() {
+  var GAP = 64;
+  var SPEED = {{ section.settings.speed }};
+
+  function initTrack(track) {
+    var originalItems = Array.from(track.children);
+
+    function run() {
+      var setWidth = 0;
+      originalItems.forEach(function(item, i) {
+        setWidth += item.getBoundingClientRect().width;
+        if (i < originalItems.length - 1) setWidth += GAP;
+      });
+      setWidth += GAP;
+
+      var wrapperWidth = track.parentElement.offsetWidth;
+      var needed = Math.ceil((wrapperWidth * 3) / setWidth) + 1;
+
+      for (var c = 0; c < needed; c++) {
+        originalItems.forEach(function(item) {
+          var clone = item.cloneNode(true);
+          clone.setAttribute('aria-hidden', 'true');
+          track.appendChild(clone);
+        });
+      }
+
+      var pxPerMs = 1000 / (SPEED * 300);
+      var offset = 0;
+      var last = null;
+
+      function tick(ts) {
+        if (last === null) last = ts;
+        var delta = ts - last;
+        last = ts;
+
+        offset += pxPerMs * delta;
+
+        if (offset >= setWidth) {
+          offset -= setWidth;
+        }
+
+        track.style.transform = 'translateX(-' + offset + 'px)';
+        requestAnimationFrame(tick);
+      }
+
+      requestAnimationFrame(tick);
+    }
+
+    var imgs = track.querySelectorAll('img');
+    var toLoad = imgs.length;
+
+    if (toLoad === 0) { run(); return; }
+
+    imgs.forEach(function(img) {
+      function check() { if (--toLoad === 0) run(); }
+      if (img.complete && img.naturalWidth > 0) { check(); }
+      else {
+        img.addEventListener('load', check, { once: true });
+        img.addEventListener('error', check, { once: true });
+      }
+    });
+  }
+
+  function ready(fn) {
+    if (document.readyState !== 'loading') fn();
+    else document.addEventListener('DOMContentLoaded', fn);
+  }
+
+  ready(function() {
+    var track = document.getElementById('logos-track-{{ section.id }}');
+    if (track) initTrack(track);
+  });
+})();
+</script>
+
+{% schema %}
+{
+  "name": "Ils parlent de nous",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Titre",
+      "default": "Ils parlent de nous"
+    },
+    {
+      "type": "color",
+      "id": "bg_color",
+      "label": "Couleur de fond",
+      "default": "#ffffff"
+    },
+    {
+      "type": "range",
+      "id": "logo_height",
+      "min": 20,
+      "max": 80,
+      "step": 4,
+      "unit": "px",
+      "label": "Hauteur des logos",
+      "default": 40
+    },
+    {
+      "type": "range",
+      "id": "logo_opacity",
+      "min": 10,
+      "max": 100,
+      "step": 5,
+      "unit": "%",
+      "label": "Opacité des logos",
+      "default": 100
+    },
+    {
+      "type": "range",
+      "id": "speed",
+      "min": 20,
+      "max": 100,
+      "step": 4,
+      "unit": "s",
+      "label": "Vitesse du défilement",
+      "default": 40
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Espacement haut",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Espacement bas",
+      "default": 0
+    }
+  ],
+  "blocks": [],
+  "presets": [
+    {
+      "name": "Ils parlent de nous"
+    }
+  ]
+}
+{% endschema %}

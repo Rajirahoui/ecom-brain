@@ -1,0 +1,293 @@
+{
+  "sections": {
+    "e_hero": {
+      "type": "section",
+      "blocks": {
+        "b_hero": {
+          "type": "estrora-hero",
+          "settings": {
+            "image": "shopify://shop_images/estrora-accueil-hero-pc.jpg",
+            "image_mobile": "shopify://shop_images/estrora-accueil-hero-mobile.jpg",
+            "surtitre": "Table basse relevable",
+            "titre": "Table basse relevable et extensible avec rangement",
+            "sous_titre": "Elle se lève pour dîner depuis le canapé, se déplie pour recevoir et garde tout dans son coffre.",
+            "cta_texte": "Découvrir la table",
+            "cta_lien": "/products/table-basse-relevable-extensible-rangement"
+          }
+        }
+      },
+      "block_order": [
+        "b_hero"
+      ],
+      "settings": {
+        "gap": 0,
+        "section_width": "full-width",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    },
+    "e_reassurance": {
+      "type": "section",
+      "blocks": {
+        "b_reassurance": {
+          "type": "estrora-reassurance",
+          "settings": {
+            "n3": "Sur toute la table",
+            "t4": "Livraison en 2 à 6 jours",
+            "n4": "Expédition sous 2 jours"
+          }
+        }
+      },
+      "block_order": [
+        "b_reassurance"
+      ],
+      "settings": {
+        "gap": 0,
+        "section_width": "full-width",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    },
+    "e_video": {
+      "type": "section",
+      "blocks": {
+        "b_video": {
+          "type": "estrora-video",
+          "settings": {
+            "produit": "table-basse-relevable-extensible-rangement",
+            "source": "section",
+            "disposition": "large",
+            "titre": "Fermée, levée, dépliée",
+            "intro": "Une seule table pour le café du matin, le dîner devant la télé et les soirs où vous recevez."
+          }
+        }
+      },
+      "block_order": [
+        "b_video"
+      ],
+      "settings": {
+        "gap": 0,
+        "section_width": "full-width",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    },
+    "e_canape": {
+      "type": "section",
+      "blocks": {
+        "b_canape": {
+          "type": "estrora-bloc-image-texte",
+          "settings": {
+            "image": "shopify://shop_images/estrora-accueil-canape.jpg",
+            "image_droite": false,
+            "surtitre": "Plateau relevable",
+            "titre": "Table basse relevable : dîner depuis le canapé",
+            "texte": "<p>Le plateau monte à <strong>61,7 cm du sol</strong>, juste devant vos genoux. Vous dînez devant la télé, l'assiette devant vous, puis vous le rabaissez quand c'est fini. Il sert aussi de petit bureau le temps d'un appel.</p>",
+            "cta_texte": "Voir la table",
+            "cta_lien": "/products/table-basse-relevable-extensible-rangement",
+            "puce1_titre": "Plateau levé à 61,7 cm",
+            "puce1_detail": "Pour manger ou travailler depuis le canapé.",
+            "puce2_titre": "Deux bras de levage en métal",
+            "puce2_detail": "Le plateau monte vers vous, au-dessus du coffre.",
+            "puce3_titre": "46 cm une fois rabaissée",
+            "puce3_detail": "Elle retrouve sa place de table basse."
+          }
+        }
+      },
+      "block_order": [
+        "b_canape"
+      ],
+      "settings": {
+        "gap": 0,
+        "section_width": "full-width",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    },
+    "e_recevoir": {
+      "type": "section",
+      "blocks": {
+        "b_recevoir": {
+          "type": "estrora-bloc-image-texte",
+          "settings": {
+            "image": "shopify://shop_images/estrora-accueil-recevoir.jpg",
+            "image_droite": true,
+            "surtitre": "Plateau dépliable",
+            "titre": "Table basse extensible : elle s'agrandit pour recevoir",
+            "texte": "<p>Le plateau est fait de <strong>deux panneaux reliés par des charnières</strong>. Déplié, il agrandit la surface pour un apéritif ou un repas à plusieurs, puis il se replie sur la table basse.</p>",
+            "cta_texte": "Voir la table",
+            "cta_lien": "/products/table-basse-relevable-extensible-rangement",
+            "puce1_titre": "Deux panneaux, trois charnières",
+            "puce1_detail": "Le plateau s'ouvre comme un livre.",
+            "puce2_titre": "Une seule table dans la pièce",
+            "puce2_detail": "Aucun meuble de plus à caser dans le salon.",
+            "puce3_titre": "Repliée après le repas",
+            "puce3_detail": "Elle redevient une table basse de 90 cm."
+          }
+        }
+      },
+      "block_order": [
+        "b_recevoir"
+      ],
+      "settings": {
+        "gap": 0,
+        "section_width": "full-width",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    },
+    "e_rangement": {
+      "type": "section",
+      "blocks": {
+        "b_rangement": {
+          "type": "estrora-bloc-image-texte",
+          "settings": {
+            "image": "shopify://shop_images/estrora-accueil-rangement.jpg",
+            "image_droite": false,
+            "surtitre": "Rangement",
+            "titre": "Table basse avec rangement : tout sous le plateau",
+            "texte": "<p>Quand le plateau se lève, le <strong>coffre</strong> apparaît : plaids, télécommandes, magazines, jeux de société. En dessous, une étagère et un tiroir en tissu gardent le reste à portée de main.</p>",
+            "cta_texte": "Voir la table",
+            "cta_lien": "/products/table-basse-relevable-extensible-rangement",
+            "puce1_titre": "Un coffre à compartiments",
+            "puce1_detail": "Caché sous le plateau.",
+            "puce2_titre": "Une étagère basse",
+            "puce2_detail": "Pour les paniers et les livres.",
+            "puce3_titre": "Un tiroir en tissu",
+            "puce3_detail": "Pour les petites choses du quotidien."
+          }
+        }
+      },
+      "block_order": [
+        "b_rangement"
+      ],
+      "settings": {
+        "gap": 0,
+        "section_width": "full-width",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    },
+    "e_gros_plans": {
+      "type": "section",
+      "blocks": {
+        "b_gros_plans": {
+          "type": "estrora-gros-plans",
+          "settings": {
+            "surtitre": "Les détails",
+            "titre": "De près",
+            "intro": "Panneau de bois d'ingénierie au décor brun, bras de levage et pieds en métal noir.",
+            "image1": "shopify://shop_images/estrora-accueil-gros-plan-bois.jpg",
+            "titre1": "Le décor bois brun",
+            "texte1": "Un brun chaud aux veines marquées.",
+            "image2": "shopify://shop_images/estrora-accueil-gros-plan-bras.jpg",
+            "titre2": "Les bras de levage",
+            "texte2": "En métal noir, de chaque côté du coffre.",
+            "image3": "shopify://shop_images/estrora-accueil-gros-plan-tiroir.jpg",
+            "titre3": "Le tiroir en tissu",
+            "texte3": "Il se glisse sur l'étagère basse."
+          }
+        }
+      },
+      "block_order": [
+        "b_gros_plans"
+      ],
+      "settings": {
+        "gap": 0,
+        "section_width": "full-width",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    },
+    "e_mesures": {
+      "type": "section",
+      "blocks": {
+        "b_mesures": {
+          "type": "estrora-video",
+          "settings": {
+            "produit": "table-basse-relevable-extensible-rangement",
+            "source": "galerie",
+            "disposition": "duo",
+            "video_droite": false,
+            "titre": "Les mesures de la table",
+            "intro": "Avant de commander, vérifiez la place devant votre canapé.",
+            "puce1": "Fermée : 90 × 47,8 × 46 cm",
+            "puce2": "Plateau levé : 61,7 cm du sol",
+            "puce3": "Livrée en kit avec sa notice, à monter de préférence à deux",
+            "puce4": "Garantie 2 ans, retours sous 14 jours",
+            "cta_texte": "Voir la table",
+            "cta_lien": "/products/table-basse-relevable-extensible-rangement"
+          }
+        }
+      },
+      "block_order": [
+        "b_mesures"
+      ],
+      "settings": {
+        "gap": 0,
+        "section_width": "full-width",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    },
+    "e_faq": {
+      "type": "section",
+      "blocks": {
+        "b_faq": {
+          "type": "estrora-faq",
+          "settings": {
+            "titre": "Vos questions",
+            "q1": "Quelles sont les dimensions de la table ?",
+            "r1": "Fermée, elle mesure 90 cm de long, 47,8 cm de profondeur et 46 cm de haut. Plateau levé, le dessus est à 61,7 cm du sol. Pour passer en table à manger, le grand plateau, plié en deux, s'ouvre comme un livre.",
+            "q2": "Le plateau se lève-t-il facilement ?",
+            "r2": "Oui. Un mécanisme assisté accompagne le plateau quand vous le levez et le tient en position haute. Pour le redescendre, appuyez au centre du plateau et gardez les doigts loin des bras de levage.",
+            "q3": "Quels rangements a-t-elle ?",
+            "r3": "Sous les deux plateaux, un coffre en trois compartiments. En bas, une étagère ouverte avec un tiroir en tissu noir. Le tiroir se retire si vous préférez une étagère de plus.",
+            "q4": "En quelle matière est-elle ?",
+            "r4": "Plateaux et caisson en panneau de bois, au décor bois brun rustique. Pieds carrés en métal noir.",
+            "q5": "Existe-t-elle dans d'autres couleurs ?",
+            "r5": "Non, elle existe en une seule finition : décor bois brun rustique et pieds noirs.",
+            "q6": "La table arrive-t-elle montée ?",
+            "r6": "Non, elle arrive en kit, avec sa visserie et sa notice illustrée. Les pièces sont numérotées. Comptez environ une heure de montage. C'est plus simple à deux, et une visseuse fait gagner du temps.",
+            "q7": "Comment l'entretenir ?",
+            "r7": "Un chiffon doux légèrement humide suffit, puis essuyez. Évitez les produits abrasifs et les éponges qui grattent.",
+            "q8": "Sous quel délai serai-je livré ?",
+            "r8": "Votre table est préparée sur commande. Expédition sous 2 jours, puis livraison en 2 à 4 jours, soit 2 à 6 jours en tout. Dès l'expédition, vous recevez un e-mail avec votre numéro de suivi.",
+            "q9": "La livraison est-elle payante ?",
+            "r9": "Non, elle est offerte en France et en Belgique.",
+            "q10": "Puis-je retourner ma table ?",
+            "r10": "Oui. Vous avez 14 jours après réception pour changer d'avis, sans avoir à vous justifier. La table doit revenir complète et en bon état. Le renvoi est à nos frais, et nous vous remboursons sous 14 jours au plus.",
+            "q11": "La table est-elle garantie ?",
+            "r11": "Oui, 2 ans contre les défauts de fabrication : une pièce, le mécanisme de levage ou une charnière qui ne fonctionne pas comme prévu en usage normal. Les rayures, les chocs et l'usure apparus après la livraison, comme les dégâts dus au montage ou à l'usage, ne sont pas couverts.",
+            "q12": "Et si ma table arrive abîmée ?",
+            "r12": "Écrivez-nous dès réception à contact@estrora.com, avec une photo du colis et de la pièce abîmée. La pièce ou la table est alors remplacée, sans frais pour vous.",
+            "q13": "Quels moyens de paiement acceptez-vous ?",
+            "r13": "Carte bancaire (Visa, Mastercard), PayPal, Apple Pay, Google Pay, Shop Pay, et Klarna pour payer en 3 fois sans frais. Le paiement est sécurisé.",
+            "q14": "Comment vous contacter ?",
+            "r14": "Écrivez-nous à contact@estrora.com ou passez par la page Contact du site."
+          }
+        }
+      },
+      "block_order": [
+        "b_faq"
+      ],
+      "settings": {
+        "gap": 0,
+        "section_width": "full-width",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    }
+  },
+  "order": [
+    "e_hero",
+    "e_reassurance",
+    "e_video",
+    "e_canape",
+    "e_recevoir",
+    "e_rangement",
+    "e_gros_plans",
+    "e_mesures",
+    "e_faq"
+  ]
+}

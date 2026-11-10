@@ -1,0 +1,864 @@
+{%- comment -%} Haut de fiche produit — port de la maquette validée le 2026-09-07.
+  Galerie à vignettes verticales + buybox. Aucune donnée inventée : chaque zone
+  se masque si le contenu n'existe pas. {%- endcomment -%}
+{%- assign s = section.settings -%}
+{%- assign v = product.selected_or_first_available_variant -%}
+{%- comment -%}
+  Vignettes du tiroir panier, une par image de variante (repli : image principale),
+  a la meme adresse que celle du tiroir. Le script les precharge : a l'ajout au
+  panier, la vignette sort du cache au lieu d'etre fabriquee par le CDN (2026-09-27).
+{%- endcomment -%}
+{%- capture vignettes_panier -%}
+  {%- for var in product.variants -%}
+    {%- assign im = var.image | default: product.featured_image -%}
+    {%- if im -%}{{ im | image_url: width: 220, height: 220, crop: 'center' }} {% endif -%}
+  {%- endfor -%}
+{%- endcapture -%}
+{%- assign vignettes_panier = vignettes_panier | strip | split: ' ' | uniq | join: ' ' -%}
+
+<section class="estrora estrora-fiche" data-vignettes-panier="{{ vignettes_panier }}">
+  {%- comment -%}
+    Les vignettes de coloris sont des medias du produit, rangees a la FIN de la
+    galerie. Elles y restent visibles : cliquer un coloris amene le carrousel sur
+    la piece exacte, ce qu'aucune vue de decor ne sait faire — un decor montre deux
+    ou trois coloris a la fois. Demande de Raji, 2026-09-16.
+  {%- endcomment -%}
+
+  <div class="estrora-wrap estrora-fiche__grille">
+
+    <div class="estrora-gal">
+      {%- if product.media.size > 1 -%}
+        <div class="estrora-gal__vignettes" role="tablist" aria-label="Vues du produit">
+          {%- for m in product.media -%}
+            <button type="button" class="estrora-gal__vig{% if forloop.first %} est-actif{% endif %}"
+                    data-i="{{ forloop.index0 }}" role="tab"
+                    aria-selected="{% if forloop.first %}true{% else %}false{% endif %}"
+                    aria-label="Vue {{ forloop.index }} sur {{ product.media.size }}">
+              <img src="{{ m | image_url: width: 240, height: 240, crop: 'center' }}" alt="" loading="lazy" width="72" height="72">
+            </button>
+          {%- endfor -%}
+        </div>
+      {%- endif -%}
+
+      <div class="estrora-gal__scene">
+        <div class="estrora-gal__piste" data-piste>
+          {%- for m in product.media -%}
+            {%- comment -%}
+              Taille servie selon l'ecran (2026-09-27) : un telephone recevait du 1400 px
+              pour une piste de 400 px. Les deux premieres vues partent tout de suite ;
+              les suivantes sont prechargees par le script (voisines, puis toutes),
+              sinon le fond du cadre apparaissait a chaque glissement.
+              Deux tailles seulement, 800 et 1400 : le CDN de Shopify fabrique chaque
+              taille a la demande et met pres d'une seconde a sortir une taille que
+              personne n'a demandee. Moins de tailles, plus de chances qu'elle soit deja
+              prete. 600 et 1000 n'etaient presque jamais choisies (mesure du 2026-09-27).
+              Pas de `decoding="async"` : il laissait passer une image a vide au
+              glissement, le temps de la decoder, meme deja chargee.
+            {%- endcomment -%}
+            {%- if m.media_type == 'video' -%}
+              {%- comment -%}
+                Video du carrousel (2026-10-19, demande de Raji) : elle demarre seule, muette et
+                en boucle, des qu'elle entre dans la piste, et s'arrete quand on la quitte. Rien
+                n'est telecharge avant : `preload="none"`, c'est le script qui lance la lecture.
+                Source mp4 la plus grande sans depasser 1080 px.
+              {%- endcomment -%}
+              {%- assign mp4s = m.sources | where: 'format', 'mp4' | sort: 'height' -%}
+              {%- assign src_video = mp4s | first -%}
+              {%- for s in mp4s -%}{%- if s.height <= 1080 -%}{%- assign src_video = s -%}{%- endif -%}{%- endfor -%}
+              <video class="estrora-gal__img estrora-gal__video" data-i="{{ forloop.index0 }}"
+                     muted loop playsinline preload="none" disablepictureinpicture
+                     {% if forloop.first %}poster{% else %}data-poster{% endif %}="{{ m.preview_image | image_url: width: 1400 }}"
+                     aria-label="{{ m.alt | escape }}" width="1400" height="1400">
+                <source src="{{ src_video.url }}" type="video/mp4">
+              </video>
+            {%- else -%}
+            <img class="estrora-gal__img" data-i="{{ forloop.index0 }}"
+                 src="{{ m | image_url: width: 800 }}"
+                 srcset="{{ m | image_url: width: 800 }} 800w,
+                         {{ m | image_url: width: 1400 }} 1400w"
+                 sizes="(max-width: 1000px) 100vw, 780px"
+                 alt="{{ m.alt | escape }}"
+                 {% if forloop.first %}fetchpriority="high"{% elsif forloop.index0 > 1 %}loading="lazy"{% endif %}
+                 width="1400" height="1400" draggable="false">
+            {%- endif -%}
+          {%- endfor -%}
+        </div>
+        <div class="estrora-gal__outils">
+          <button type="button" class="estrora-gal__zoom" aria-label="Agrandir l'image">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                 stroke-linecap="round" aria-hidden="true">
+              <circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.4 15.4 20.5 20.5M10.5 8v5M8 10.5h5"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="estrora-buy">
+      {%- comment -%}
+        Note etoilee, au-dessus du titre comme sur la reference envoyee par Raji.
+        Les deux chiffres viennent des metachamps produit et sont ceux releves a la
+        source : rien n'est arrondi a la hausse, rien n'est ecrit en dur. Sans
+        metachamp, la ligne n'existe pas — on n'affiche jamais « 0 avis ».
+        Le lien descend vers le carrousel, ou l'origine des avis est ecrite en clair.
+      {%- endcomment -%}
+      {%- assign a_note = product.metafields.custom.avis_note.value -%}
+      {%- assign a_nb = product.metafields.custom.avis_nombre.value -%}
+      {%- if a_note and a_nb and a_nb > 0 -%}
+        {%- assign a_pct = a_note | times: 20.0 -%}
+        {%- comment -%}
+          Le lien descend vers « Avis clients » en bas de fiche quand cette section existe
+          (des avis hors carrousel), sinon vers le carrousel. 2026-10-22.
+        {%- endcomment -%}
+        {%- assign a_cible = '#estrora-temoignages' -%}
+        {%- assign a_liste = product.metafields.custom.avis_liste.value -%}
+        {%- if a_liste -%}
+          {%- assign a_haut = a_liste | where: 'carrousel' -%}
+          {%- assign a_haut_nb = a_haut.size | default: 0 -%}
+          {%- if a_haut_nb == 0 -%}{%- assign a_haut_nb = 3 -%}{%- endif -%}
+          {%- if a_liste.size > a_haut_nb -%}{%- assign a_cible = '#estrora-avis-clients' -%}{%- endif -%}
+        {%- endif -%}
+        <a class="estrora-note" href="{{ a_cible }}">
+          <span class="estrora-note__etoiles" role="img"
+                aria-label="{{ a_note }} sur 5, {{ a_nb }} avis">
+            <span class="estrora-note__couche">
+              {%- for i in (1..5) -%}{% render 'estrora-etoile' %}{%- endfor -%}
+            </span>
+            <span class="estrora-note__couche estrora-note__couche--plein" style="width:{{ a_pct }}%">
+              {%- for i in (1..5) -%}{% render 'estrora-etoile' %}{%- endfor -%}
+            </span>
+          </span>
+          <span class="estrora-note__chiffre">{{ a_note | replace: ".", "," }}</span>
+          <span class="estrora-note__nb">{{ a_nb }} avis vérifiés</span>
+        </a>
+      {%- endif -%}
+      <h1 class="estrora-buy__titre">{{ product.title }}</h1>
+      {%- comment -%}
+        Le sous-titre est propre a chaque produit : « Verre soufflé & aluminium ·
+        Cinq finitions » ne vaut que pour l'applique en verre. Il vit donc dans
+        `custom.sous_titre`, et le reglage de section ne sert plus que de repli.
+        Retire du reglage le 2026-09-09 : sans metachamp, aucun sous-titre.
+      {%- endcomment -%}
+      {%- assign st = product.metafields.custom.sous_titre | default: s.sous_titre -%}
+      {%- if st != blank -%}
+        <p class="estrora-buy__spec">{{ st }}</p>
+      {%- endif -%}
+
+
+      {%- comment -%}
+        Le prix suit la variante choisie. Sur Macaron, trois tailles et trois prix :
+        un prix fige en haut de fiche annoncait 114,99 € pendant que le bouton
+        demandait 139,99 €. Constate le 2026-09-16.
+      {%- endcomment -%}
+      {%- comment -%}
+        Prix barre : le prix de comparaison de la variante, affiche seulement s'il depasse
+        le prix. Promo -10 % d'Epingle 55, demande de Raji le 2026-10-07.
+      {%- endcomment -%}
+      <div class="estrora-buy__prix">
+        <span data-prix-variante>{{ v.price | money }}</span>
+        <s class="estrora-buy__avant" data-prix-avant{% unless v.compare_at_price > v.price %} hidden{% endunless %}>{{ v.compare_at_price | money }}</s>
+      </div>
+
+      {%- if product.metafields.custom.accroche -%}
+        <p class="estrora-buy__accroche">{{ product.metafields.custom.accroche }}</p>
+      {%- endif -%}
+
+      {%- comment -%}
+        Paiement en 3 fois avec Klarna, au-dessus des puces. Ordre de Raji du 2026-10-22,
+        contre le gate HALAL §6 (paiement intégral) qui reste en place pour le reste du vault.
+        Klarna France via Shopify Payments ne propose que 3 fois sans frais (pas 2 fois) : la
+        ligne ne promet que ce qui existe. Elle n'apparaît que si Klarna est activé dans les
+        paiements, et le montant d'une échéance seulement quand le produit a un prix.
+      {%- endcomment -%}
+      {%- comment -%}
+        Mise en forme copiée sur l'exemple envoyé par Raji (v3clean.fr, 2026-10-22) : un encart
+        blanc bordé, le « K. » de Klarna à gauche, la phrase en gras sur le montant et le nom,
+        une ligne grise dessous.
+      {%- endcomment -%}
+      {%- if shop.enabled_payment_types contains 'klarna' -%}
+        <div class="estrora-buy__klarna">
+          <span class="estrora-buy__klarna-k" aria-hidden="true">K.</span>
+          <div>
+            <p class="estrora-buy__klarna-ligne">
+              {%- if v.price > 0 -%}
+                Ou 3 paiements de <strong>{{ v.price | divided_by: 3 | money }}</strong> à 0 % d'intérêts avec <strong>Klarna</strong>
+              {%- else -%}
+                Ou 3 paiements à 0 % d'intérêts avec <strong>Klarna</strong>
+              {%- endif -%}
+            </p>
+            <p class="estrora-buy__klarna-sous">Sélectionner à l'étape du paiement.</p>
+          </div>
+        </div>
+      {%- endif -%}
+
+      {%- comment -%}
+        Puces benefice. Le metachamp `custom.puces` prime sur les reglages de section.
+        Sans metachamp, la fiche prend les cases « Puce 1 » a « Puce 6 » de la section. C'est le cas
+        de la table basse depuis le 2026-10-21 : Raji voit et modifie ses puces dans l'editeur du
+        theme, et en ajoute sous « + Ajouter une puce » (Puce 5 et Puce 6, vides par defaut).
+        Les luminaires gardent chacun leur metachamp.
+      {%- endcomment -%}
+      {%- assign puces = product.metafields.custom.puces.value -%}
+      {%- if puces == blank or puces.size == 0 -%}
+        {%- assign liste = '' -%}
+        {%- for i in (1..6) -%}
+          {%- assign k = 'puce' | append: i -%}
+          {%- if s[k] != blank -%}{%- assign liste = liste | append: s[k] | append: '||' -%}{%- endif -%}
+        {%- endfor -%}
+        {%- assign puces = liste | split: '||' -%}
+      {%- endif -%}
+      {%- if puces.size > 0 -%}
+        <ul class="estrora-buy__puces">
+          {%- for p in puces -%}
+            {%- if p != blank -%}
+              <li>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 12.5 9.5 18 20 7"/></svg>
+                <span>{{ p }}</span>
+              </li>
+            {%- endif -%}
+          {%- endfor -%}
+        </ul>
+      {%- endif -%}
+
+      {% content_for 'blocks' %}
+
+      {%- comment -%}
+        Choix de variante, seulement sur une fiche sans bloc d'offre (`custom.sans_offre`).
+        Le bloc d'offre (« une / deux / trois ») porte deja le choix de finition, par
+        exemplaire : deux endroits pour choisir la meme finition, le client ne sait plus
+        lequel compte. Le bloc d'offre, retire du modele le 2026-09-16 pour le controle
+        Merchant Center, est remis le 2026-10-07 a la demande de Raji.
+      {%- endcomment -%}
+      {%- if product.metafields.custom.sans_offre and product.variants.size > 1 -%}
+        <div class="estrora-choix" data-choix-variante>
+          <p class="estrora-choix__titre">
+            {{ product.options_with_values[0].name }}
+            <b data-choix-nom>{{ v.title }}</b>
+          </p>
+          <div class="estrora-choix__liste">
+            {%- for var in product.variants -%}
+              {%- comment -%}
+                Cliquer un coloris amene la galerie sur la vignette de ce coloris,
+                rangee en fin de carrousel. C'est le seul endroit ou la piece se voit
+                seule, dans sa couleur.
+              {%- endcomment -%}
+              {%- assign img_var = '' -%}
+              {%- if var.featured_media -%}
+                {%- assign img_var = var.featured_media.position | minus: 1 -%}
+              {%- endif -%}
+              <button type="button"
+                      class="estrora-choix__option{% if var.id == v.id %} est-actif{% endif %}"
+                      data-variante="{{ var.id }}"
+                      data-nom="{{ var.title | escape }}"
+                      data-prix="{{ var.price }}"
+                      data-avant="{{ var.compare_at_price | default: 0 }}"
+                      data-image="{{ img_var }}"
+                      aria-pressed="{% if var.id == v.id %}true{% else %}false{% endif %}"
+                      {% unless var.available %}disabled{% endunless %}>
+                {%- comment -%}
+                  Vignette photo quand la variante porte une image. Sinon on ecrit la
+                  valeur : les longueurs de Trait et de Pivot 350 n'ont pas d'image et
+                  le carre resterait vide.
+                {%- endcomment -%}
+                {%- if var.featured_media -%}
+                  <span class="estrora-choix__vignette">
+                    <img src="{{ var.featured_media | image_url: width: 160, height: 160, crop: 'center' }}"
+                         alt="{{ var.title | escape }}" width="64" height="64" loading="lazy" decoding="async">
+                  </span>
+                {%- endif -%}
+                <span class="estrora-choix__nom">{{ var.title }}</span>
+              </button>
+            {%- endfor -%}
+          </div>
+        </div>
+      {%- endif -%}
+
+      <form method="post" action="{{ routes.cart_add_url }}" class="estrora-buy__form">
+        <input type="hidden" name="form_type" value="product">
+        <input type="hidden" name="utf8" value="✓">
+
+        {%- comment -%} La variante choisie ci-dessus, portée au formulaire par le JS. {%- endcomment -%}
+        <input type="hidden" name="id" value="{{ v.id }}" data-champ-variante>
+
+        {%- comment -%}
+          Sélecteur de quantité. Il multiplie la variante choisie ; prendre deux
+          finitions differentes se fait toujours en deux ajouts, un par variante.
+          Remis a la demande de Raji, 2026-09-16. Depuis le retour du bloc d'offre
+          (2026-10-07), il ne s'affiche que sur une fiche sans offre : l'offre fixe
+          deja le nombre d'exemplaires, et le champ, ignore a l'ajout, remettait le
+          bouton au prix d'une piece au chargement.
+        {%- endcomment -%}
+        {%- if product.metafields.custom.sans_offre -%}
+        <div class="estrora-qte">
+          <span class="estrora-qte__titre">Quantité</span>
+          <div class="estrora-qte__boite">
+            <button type="button" class="estrora-qte__pas" data-qte="-1" aria-label="Retirer un exemplaire">−</button>
+            <input type="number" name="quantity" value="1" min="1" max="20" inputmode="numeric"
+                   class="estrora-qte__champ" data-qte-champ aria-label="Quantité">
+            <button type="button" class="estrora-qte__pas" data-qte="1" aria-label="Ajouter un exemplaire">+</button>
+          </div>
+        </div>
+        {%- endif -%}
+        <div class="estrora-buy__ligne">
+          <button type="submit" class="estrora-buy__cta"{% unless v.available %} disabled{% endunless %}>
+            {%- if v.available -%}<span data-cta-texte>Ajouter au panier — {{ v.price | money }}</span>{%- else -%}Indisponible{%- endif -%}
+          </button>
+        </div>
+      </form>
+
+      {%- comment -%}
+        Suivi de livraison en schéma, sous le bouton (Raji, 2026-10-22 : « pas trop de texte, un
+        schéma avec le colis qui arrive à la maison et des petits mots »). Trois étapes :
+        Commande (aujourd'hui), Expédition (d'ici N jours), Chez vous (fourchette de dates).
+        Jours calendaires depuis la commande, heure de Paris : réglages « Expédition sous » et
+        « Date affichée » de la section. La même chose s'écrit en phrase dans « Expédition et
+        retours » et dans la FAQ : « Expédition sous 2 jours, puis livraison en 2 à 4 jours,
+        soit 2 à 6 jours en tout. » Sans JavaScript, les étapes gardent leurs petits mots.
+      {%- endcomment -%}
+      {%- if s.date_max > 0 -%}
+        <div class="estrora-suivi" data-date-livraison data-exp="{{ s.exp_jours }}" data-cal-min="{{ s.date_min }}" data-cal-max="{{ s.date_max }}"
+             aria-label="Livraison : expédition sous {{ s.exp_jours }} jours, chez vous en {{ s.date_min }} à {{ s.date_max }} jours">
+          <ol class="estrora-suivi__etapes">
+            <li class="estrora-suivi__etape">
+              <span class="estrora-suivi__icone" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1 12H6L5 8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
+              </span>
+              <span class="estrora-suivi__mot">Commande</span>
+              <span class="estrora-suivi__date">Aujourd'hui</span>
+            </li>
+            <li class="estrora-suivi__etape">
+              <span class="estrora-suivi__icone" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 6.5h11v9h-11zM13.5 9.5h4.5l3.5 3.5v2.5h-8"/><circle cx="6.5" cy="17.5" r="1.8"/><circle cx="17.5" cy="17.5" r="1.8"/></svg>
+              </span>
+              <span class="estrora-suivi__mot">Expédition</span>
+              <span class="estrora-suivi__date" data-suivi-exp>Sous {{ s.exp_jours }} jours</span>
+            </li>
+            <li class="estrora-suivi__etape estrora-suivi__etape--fin">
+              <span class="estrora-suivi__icone" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 11 12 4l8.5 7"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5.5h4V20"/></svg>
+              </span>
+              <span class="estrora-suivi__mot">Chez vous</span>
+              <span class="estrora-suivi__date" data-suivi-fin>En {{ s.date_min }} à {{ s.date_max }} jours</span>
+            </li>
+          </ol>
+        </div>
+        <script>
+        (function(){
+          var el = document.querySelector('[data-date-livraison]');
+          if (!el || !window.Intl) return;
+          var exp = +el.dataset.exp, cmin = +el.dataset.calMin, cmax = +el.dataset.calMax, jour = 864e5;
+          var p = {}; new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Paris',year:'numeric',month:'2-digit',day:'2-digit'})
+            .formatToParts(new Date()).forEach(function(x){ p[x.type]=x.value; });
+          var auj = Date.UTC(+p.year, +p.month-1, +p.day);
+          var f = function(o){ return new Intl.DateTimeFormat('fr-FR', Object.assign({timeZone:'UTC'}, o)); };
+          var court = f({day:'numeric', month:'short'}), num = f({day:'numeric'});
+          var d1 = new Date(auj + cmin*jour), d2 = new Date(auj + cmax*jour);
+          var fin = d1.getUTCMonth() === d2.getUTCMonth() ? num.format(d1) + ' – ' + court.format(d2)
+                                                         : court.format(d1) + ' – ' + court.format(d2);
+          el.querySelector('[data-suivi-exp]').textContent = 'D\u2019ici le ' + court.format(new Date(auj + exp*jour));
+          el.querySelector('[data-suivi-fin]').textContent = fin;
+        })();
+        </script>
+      {%- endif -%}
+
+      {%- comment -%}
+        Moyens de paiement en logos, sous le bouton d'ajout au panier.
+        La liste est fixee dans le reglage `paie_types` a la demande de Raji, le
+        2026-09-09. `shop.enabled_payment_types` ne renvoyait que PayPal, seul moyen
+        active sur la boutique : Shopify Payments n'est pas encore branche, donc
+        Visa, Mastercard, Apple Pay, Google Pay et Shop Pay ne sont pas encaissables
+        a ce jour. La liste doit etre reduite a ce qui est reellement accepte des que
+        l'encaissement est arrete, sinon la fiche annonce des moyens que le checkout
+        ne propose pas.
+        Vider le reglage fait retomber le bloc sur les moyens reellement actives.
+      {%- endcomment -%}
+      {%- if s.paie_types != blank -%}
+        {%- assign paie_liste = s.paie_types | split: ',' -%}
+      {%- else -%}
+        {%- assign paie_liste = shop.enabled_payment_types -%}
+      {%- endif -%}
+      {%- if paie_liste.size > 0 -%}
+        <ul class="estrora-buy__paie" aria-label="Moyens de paiement acceptes">
+          {%- for type in paie_liste -%}
+            {%- assign t = type | strip -%}
+            {%- if t != blank -%}
+              <li>{{ t | payment_type_svg_tag: class: 'estrora-buy__paie-icone' }}</li>
+            {%- endif -%}
+          {%- endfor -%}
+        </ul>
+      {%- endif -%}
+      {%- if s.paiements != blank -%}<p class="estrora-buy__paiement">{{ s.paiements }}</p>{%- endif -%}
+
+      {%- if s.garantie_titre != blank -%}
+        <div class="estrora-buy__garantie">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M10 1.5 3 4.3v5c0 4.3 2.9 8.2 7 9.2 4.1-1 7-4.9 7-9.2v-5L10 1.5Z" stroke="currentColor" stroke-width="1.1"/>
+            <path d="m6.9 9.9 2.2 2.2 4-4.4" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/>
+          </svg>
+          <div><strong>{{ s.garantie_titre }}</strong><span>{{ s.garantie_texte }}</span></div>
+        </div>
+      {%- endif -%}
+
+      <div class="estrora-buy__cartes">
+        {%- if product.description != blank -%}
+          <details class="estrora-buy__carte"><summary>Description</summary><div>{{ product.description }}</div></details>
+        {%- endif -%}
+        {%- for i in (2..3) -%}
+          {%- assign kt = 'carte_titre' | append: i -%}{%- assign kc = 'carte_texte' | append: i -%}
+          {%- if s[kt] != blank -%}
+            <details class="estrora-buy__carte"><summary>{{ s[kt] }}</summary><div>{{ s[kc] }}</div></details>
+          {%- endif -%}
+        {%- endfor -%}
+      </div>
+    </div>
+  </div>
+
+
+  {%- comment -%}
+    Barre collante : le bouton d'ajout, rien d'autre, prix compris. Elle portait aussi
+    le nom du produit et son prix a cote d'un bouton court — trois informations pour un
+    seul geste, alors que le titre est deja a l'ecran. Elle s'efface des que le vrai
+    bouton est visible : deux boutons d'ajout en meme temps, on ne sait plus lequel est
+    le bon. Demande de Raji, 2026-09-16.
+  {%- endcomment -%}
+  <div class="estrora-barre" data-barre hidden>
+    <button type="button" class="estrora-barre__cta" data-barre-cta{% unless v.available %} disabled{% endunless %}>
+      {%- if v.available -%}
+        <span data-barre-texte>Ajouter au panier — {{ v.price | money }}</span>
+      {%- else -%}Indisponible{%- endif -%}
+    </button>
+  </div>
+
+  <dialog class="estrora-zoom" data-zoom>
+    <button type="button" class="estrora-zoom__fermer" data-zoom-fermer aria-label="Fermer">×</button>
+    <div class="estrora-zoom__piste" data-zoom-piste>
+      {%- for m in product.media -%}
+        {%- comment -%}
+          width/height reserves : sans eux, les vues pas encore chargees mesuraient 0 px et
+          l'ouverture du zoom tombait sur une autre image que celle regardee (2026-09-27).
+        {%- endcomment -%}
+        {%- comment -%}
+          Memes adresses que la galerie : l'image deja affichee sort du cache, le zoom est
+          instantane. Les originaux font 1254 px, donc 1600 ou 2000 renvoyaient la meme
+          image sous une autre adresse, retelechargee a chaque ouverture (2026-09-27).
+        {%- endcomment -%}
+        {%- if m.media_type == 'video' -%}
+          {%- assign mp4s = m.sources | where: 'format', 'mp4' | sort: 'height' -%}
+          {%- assign src_video = mp4s | first -%}
+          {%- for s in mp4s -%}{%- if s.height <= 1080 -%}{%- assign src_video = s -%}{%- endif -%}{%- endfor -%}
+          <video class="estrora-zoom__video" muted loop playsinline controls preload="none" data-zi="{{ forloop.index0 }}"
+                 data-poster="{{ m.preview_image | image_url: width: 1400 }}"
+                 width="{{ m.preview_image.width | default: 1400 }}" height="{{ m.preview_image.height | default: 1400 }}"
+                 aria-label="{{ m.alt | escape }}">
+            <source src="{{ src_video.url }}" type="video/mp4">
+          </video>
+        {%- else -%}
+        <img src="{{ m | image_url: width: 800 }}"
+             srcset="{{ m | image_url: width: 800 }} 800w,
+                     {{ m | image_url: width: 1400 }} 1400w"
+             sizes="100vw"
+             width="{{ m.preview_image.width | default: 1400 }}" height="{{ m.preview_image.height | default: 1400 }}"
+             alt="{{ m.alt | escape }}" loading="lazy" data-zi="{{ forloop.index0 }}">
+        {%- endif -%}
+      {%- endfor -%}
+    </div>
+  </dialog>
+  <style>
+    .estrora-gal__video{background:#FAF6EF}
+    .estrora-zoom__video{display:block;width:100%;height:auto;max-width:94vw;max-height:94vh;
+      object-fit:contain;scroll-snap-align:start;background:#FAF6EF}
+  </style>
+</section>
+
+<script>
+(function(){
+  function demarrer(){
+  // La balise <script> est placée APRÈS </section> : `currentScript.closest()` renvoyait
+  // null et tout le comportement (vignettes, zoom, stepper) était mort. On cible la
+  // section directement. Constaté et corrigé le 2026-09-08.
+  var r = document.querySelector('.estrora-fiche');
+  if (!r) return;
+  var vigs  = r.querySelectorAll('.estrora-gal__vig');
+  var piste = r.querySelector('[data-piste]');
+  var imgs  = r.querySelectorAll('.estrora-gal__img');
+  var actif = 0;
+
+  // Videos de la piste (2026-10-19) : lecture automatique, muette, des qu'une video est
+  // visible aux deux tiers ; pause des qu'on passe a une autre vue ou qu'on descend la page.
+  var videos = r.querySelectorAll('.estrora-gal__video');
+  if (videos.length && 'IntersectionObserver' in window) {
+    var vues = new IntersectionObserver(function(entrees){
+      entrees.forEach(function(e){
+        var v = e.target;
+        if (e.isIntersecting && e.intersectionRatio >= 0.6) {
+          v.preload = 'auto';
+          var lecture = v.play();
+          if (lecture && lecture.catch) lecture.catch(function(){});
+        } else {
+          v.pause();
+        }
+      });
+    }, { threshold: [0, 0.6] });
+    videos.forEach(function(v){ vues.observe(v); });
+  }
+
+  // Une vue en chargement differe n'est demandee qu'une fois entree dans la piste :
+  // on demande d'avance ses voisines, pour qu'elles soient pretes avant le glissement.
+  function charger(i){
+    var im = imgs[i];
+    if (im && im.loading === 'lazy') im.loading = 'eager';
+  }
+  function voisines(i){ charger(i + 1); charger(i + 2); charger(i - 1); }
+  function marquer(i){
+    voisines(i);
+    actif = i;
+    vigs.forEach(function(b){
+      var a = b.dataset.i === String(i);
+      b.classList.toggle('est-actif', a);
+      b.setAttribute('aria-selected', a);
+    });
+  }
+  function aller(i){
+    if (!piste || !imgs[i]) return;
+    charger(i);
+    piste.scrollTo({ left: imgs[i].offsetLeft, behavior: 'smooth' });
+    marquer(i);
+  }
+  vigs.forEach(function(b){
+    b.addEventListener('click', function(){ aller(+b.dataset.i); });
+  });
+
+  // le glissement au doigt met à jour vignette, légende et compteur
+  var minuteur;
+  if (piste) piste.addEventListener('scroll', function(){
+    clearTimeout(minuteur);
+    minuteur = setTimeout(function(){
+      var i = Math.round(piste.scrollLeft / piste.clientWidth);
+      if (i !== actif) marquer(Math.max(0, Math.min(imgs.length - 1, i)));
+    }, 90);
+  }, { passive: true });
+
+  // Puis toutes les autres vues et les vignettes du panier. Le CDN de Shopify fabrique
+  // une taille jamais demandee en 0,5 a 1,2 s (mesure du 2026-09-27) : attendre le
+  // glissement pour la demander, c'est montrer le fond vide pendant ce temps. Rien
+  // n'est demande si le telephone est en mode economie de donnees.
+  function toutPrecharger(){
+    if (navigator.connection && navigator.connection.saveData) return;
+    for (var k = 0; k < imgs.length; k++) charger(k);
+    (r.getAttribute('data-vignettes-panier') || '').split(' ').forEach(function(u){
+      if (u) new Image().src = u;
+    });
+  }
+
+  // Des que la page a fini de charger, on prepare les voisines de la premiere vue,
+  // puis le reste ; au premier contact avec la piste, on prend un temps d'avance.
+  var repos = window.requestIdleCallback || function(f){ return setTimeout(f, 800); };
+  function apresChargement(){ repos(function(){ voisines(0); repos(toutPrecharger); }); }
+  if (document.readyState === 'complete') apresChargement();
+  else window.addEventListener('load', apresChargement);
+  if (piste) piste.addEventListener('touchstart', function(){ voisines(actif); }, { passive: true, once: true });
+
+  // Les bandes a glisser plus bas (rendu chez vous, installation) : une image hors
+  // champ dans une bande n'etait demandee qu'au glissement, et le fond apparaissait.
+  // On les demande toutes des que la bande approche de l'ecran.
+  if ('IntersectionObserver' in window) {
+    var bandes = new IntersectionObserver(function(entrees){
+      entrees.forEach(function(e){
+        if (!e.isIntersecting) return;
+        e.target.querySelectorAll('img[loading="lazy"]').forEach(function(im){ im.loading = 'eager'; });
+        bandes.unobserve(e.target);
+      });
+    }, { rootMargin: '700px 0px' });
+    document.querySelectorAll('.estrora-rendu, .estrora-inst').forEach(function(b){ bandes.observe(b); });
+  }
+
+  // Exposé pour le bloc d'offre : choisir une finition doit changer l'image affichée.
+  window.estroraGalerie = { aller: aller, nombre: imgs.length };
+
+  var dlg = r.querySelector('[data-zoom]');
+  var btn = r.querySelector('.estrora-gal__zoom');
+  if (dlg) {
+    var zpiste = dlg.querySelector('[data-zoom-piste]');
+    var zimgs = zpiste ? zpiste.querySelectorAll('img, video') : [];
+    // Une video du zoom ne joue que pendant qu'il est ouvert.
+    dlg.addEventListener('close', function(){
+      zpiste.querySelectorAll('video').forEach(function(v){ v.pause(); });
+    });
+    // Dans le zoom aussi, la video tourne en boucle des qu'elle est aux deux tiers a
+    // l'ecran, et s'arrete quand on la quitte (Raji, 2026-10-21). Avant, elle ne partait
+    // que si le zoom s'ouvrait sur elle : en y descendant depuis une photo, on ne voyait
+    // que son affiche.
+    var zvideos = zpiste ? zpiste.querySelectorAll('video') : [];
+    if (zvideos.length && 'IntersectionObserver' in window) {
+      var zvues = new IntersectionObserver(function(entrees){
+        entrees.forEach(function(e){
+          var v = e.target;
+          if (dlg.open && e.isIntersecting && e.intersectionRatio >= 0.6) {
+            v.preload = 'auto';
+            var lecture = v.play();
+            if (lecture && lecture.catch) lecture.catch(function(){});
+          } else {
+            v.pause();
+          }
+        });
+      }, { root: zpiste, threshold: [0, 0.6] });
+      zvideos.forEach(function(v){ zvues.observe(v); });
+    }
+    // La vue regardee se lit sur la position de la piste au moment du clic : `actif`
+    // n'est mis a jour qu'apres la fin du glissement.
+    function vueCourante(){
+      if (!piste || !piste.clientWidth) return actif;
+      return Math.max(0, Math.min(imgs.length - 1, Math.round(piste.scrollLeft / piste.clientWidth)));
+    }
+    function zoomer(i){
+      [i, i + 1, i - 1].forEach(function(k){
+        if (zimgs[k] && zimgs[k].loading === 'lazy') zimgs[k].loading = 'eager';
+      });
+      dlg.showModal();
+      var cible = zimgs[i];
+      // La galerie de zoom est verticale : on amene la vue choisie en haut. Les images ont
+      // leurs dimensions reservees, la position est donc juste avant meme leur chargement.
+      if (cible) requestAnimationFrame(function(){
+        zpiste.scrollTop += cible.getBoundingClientRect().top - zpiste.getBoundingClientRect().top;
+      });
+      if (cible && cible.tagName === 'VIDEO') {
+        var lecture = cible.play();
+        if (lecture && lecture.catch) lecture.catch(function(){});
+      }
+    }
+    if (btn) btn.addEventListener('click', function(){ zoomer(vueCourante()); });
+    // Un clic sur la photo elle-meme ouvre le zoom sur cette photo, loupe ou pas.
+    imgs.forEach(function(im){
+      im.addEventListener('click', function(){ zoomer(+im.dataset.i); });
+    });
+    dlg.querySelector('[data-zoom-fermer]').addEventListener('click', function(){ dlg.close(); });
+    dlg.addEventListener('click', function(e){ if (e.target === dlg) dlg.close(); });
+  }
+
+  // Le bouton d'ajout porte le prix de la variante choisie, sans quantite a
+  // multiplier. Changer de longueur changeait le nom mais pas la somme affichee.
+  var ctaTexte = r.querySelector('[data-cta-texte]');
+  var deviseFmt = new Intl.NumberFormat('fr-FR', { style: 'currency', currency: '{{ cart.currency.iso_code }}' });
+  var prixAffiches = r.querySelectorAll('[data-prix-variante]');
+  var barreTexte = r.querySelector('[data-barre-texte]');
+  var qte = r.querySelector('[data-qte-champ]');
+  var prixUnite = {{ v.price | default: 0 }};
+
+  function nombre(){
+    if (!qte) return 1;
+    var n = Math.max(1, Math.min(20, parseInt(qte.value, 10) || 1));
+    qte.value = n;
+    return n;
+  }
+  // Le prix affiche reste le prix a l'unite ; seul le bouton porte le total, sinon
+  // une quantite de 3 ferait croire que la piece coute trois fois son prix.
+  function majCta(prix){
+    if (!isNaN(prix)) prixUnite = prix;
+    var unite = deviseFmt.format(prixUnite / 100);
+    prixAffiches.forEach(function(e){ e.textContent = unite; });
+    var total = 'Ajouter au panier — ' + deviseFmt.format(prixUnite * nombre() / 100);
+    if (ctaTexte) ctaTexte.textContent = total;
+    if (barreTexte) barreTexte.textContent = total;
+  }
+
+  if (qte) {
+    // `.estrora-qte` seulement : les cartes du bloc d'offre portent aussi `data-qte`.
+    r.querySelectorAll('.estrora-qte [data-qte]').forEach(function(b){
+      b.addEventListener('click', function(){
+        qte.value = (parseInt(qte.value, 10) || 1) + parseInt(b.getAttribute('data-qte'), 10);
+        majCta(NaN);
+      });
+    });
+    qte.addEventListener('change', function(){ majCta(NaN); });
+    majCta(NaN);
+  }
+
+  // Selecteur de variante, present seulement quand le bloc d'offre est retire.
+  var choix = r.querySelector('[data-choix-variante]');
+  var champ = r.querySelector('[data-champ-variante]');
+  if (choix && champ) choix.addEventListener('click', function(e){
+    var b = e.target.closest('[data-variante]');
+    if (!b || b.disabled) return;
+    champ.value = b.getAttribute('data-variante');
+    choix.querySelectorAll('[data-variante]').forEach(function(x){
+      x.classList.toggle('est-actif', x === b);
+      x.setAttribute('aria-pressed', x === b ? 'true' : 'false');
+    });
+    var nom = choix.querySelector('[data-choix-nom]');
+    if (nom) nom.textContent = b.getAttribute('data-nom');
+    var p = parseInt(b.getAttribute('data-prix'), 10);
+    majCta(p);
+    var av = parseInt(b.getAttribute('data-avant'), 10) || 0;
+    r.querySelectorAll('[data-prix-avant]').forEach(function(e){
+      e.hidden = !(av > p);
+      if (av > p) e.textContent = deviseFmt.format(av / 100);
+    });
+    var i = parseInt(b.getAttribute('data-image'), 10);
+    if (!isNaN(i) && window.estroraGalerie) window.estroraGalerie.aller(i);
+  });
+
+
+  var bcta = r.querySelector('[data-barre-cta]');
+  if (bcta) bcta.addEventListener('click', function(){ r.querySelector('.estrora-buy__form').requestSubmit(); });
+
+  // La barre ne double jamais le bouton principal : elle n'apparait qu'une fois celui-ci
+  // sorti de l'ecran. Sans IntersectionObserver, elle reste cachee — le bouton de la
+  // fiche suffit, mieux vaut pas de barre qu'une barre par-dessus le bouton.
+  var barre = r.querySelector('[data-barre]');
+  var cta = r.querySelector('.estrora-buy__cta');
+  // Demande de Raji (2026-09-27) : la barre est cachee UNIQUEMENT au premier affichage,
+  // en haut de fiche, pour que le client voie tout. Des qu'il a depasse le bouton
+  // principal une fois, elle revient partout, meme en remontant tout en haut ; elle ne
+  // s'efface que tant que le bouton principal est lui-meme a l'ecran.
+  var arme = false;
+  if (barre && cta && 'IntersectionObserver' in window) {
+    new IntersectionObserver(function(entrees){
+      entrees.forEach(function(e){
+        if (!e.isIntersecting && e.boundingClientRect.top < 0) arme = true;
+        barre.hidden = e.isIntersecting || !arme;
+      });
+    }, { rootMargin: '0px 0px -10% 0px' }).observe(cta);
+  }
+
+
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', demarrer);
+  else demarrer();
+})();
+</script>
+
+{% schema %}
+{
+  "name": "Estrora — fiche",
+  "settings": [
+    {
+      "type": "text",
+      "id": "mention_avis",
+      "label": "Mention d'avis",
+      "default": "Pas encore d'avis — nous ouvrons la boutique, et nous n'en achetons pas."
+    },
+    {
+      "type": "text",
+      "id": "sous_titre",
+      "label": "Sous-titre"
+    },
+    {
+      "type": "text",
+      "id": "puce1",
+      "label": "Puce 1",
+      "default": "Une lumière douce et chaleureuse"
+    },
+    {
+      "type": "text",
+      "id": "puce2",
+      "label": "Puce 2",
+      "default": "Installation facile, en quelques minutes"
+    },
+    {
+      "type": "text",
+      "id": "puce3",
+      "label": "Puce 3",
+      "default": "Une lumière qui ne pique pas les yeux"
+    },
+    {
+      "type": "text",
+      "id": "puce4",
+      "label": "Puce 4",
+      "default": "Belle seule, meilleure à deux"
+    },
+    {
+      "type": "header",
+      "content": "+ Ajouter une puce"
+    },
+    {
+      "type": "text",
+      "id": "puce5",
+      "label": "Puce 5",
+      "placeholder": "Écris ici une nouvelle puce"
+    },
+    {
+      "type": "text",
+      "id": "puce6",
+      "label": "Puce 6",
+      "placeholder": "Écris ici une nouvelle puce"
+    },
+    {
+      "type": "text",
+      "id": "badge2",
+      "label": "Badge 2"
+    },
+    {
+      "type": "text",
+      "id": "badge3",
+      "label": "Badge 3"
+    },
+    {
+      "type": "text",
+      "id": "paiements",
+      "label": "Moyens de paiement (texte)"
+    },
+    {
+      "type": "text",
+      "id": "paie_types",
+      "label": "Logos de paiement",
+      "info": "Types separes par des virgules. Vide : ceux actives sur la boutique.",
+      "default": "visa,master,paypal,apple_pay,shopify_pay,google_pay"
+    },
+    {
+      "type": "text",
+      "id": "garantie_titre",
+      "label": "Titre garantie",
+      "default": "Pas la bonne taille ? On la reprend"
+    },
+    {
+      "type": "textarea",
+      "id": "garantie_texte",
+      "label": "Texte garantie",
+      "default": "Vous avez 14 jours pour changer d'avis, et les frais de renvoi sont pour nous."
+    },
+    {
+      "type": "text",
+      "id": "carte_titre2",
+      "label": "Carte 2",
+      "default": "Expédition et retours"
+    },
+    {
+      "type": "textarea",
+      "id": "carte_texte2",
+      "label": "Texte 2",
+      "default": "Préparation sous 1 à 2 jours ouvrés, acheminement de 1 à 7 jours, soit 2 à 9 jours au total. Livraison offerte en France et en Belgique. Retour sous 14 jours, frais de renvoi à notre charge."
+    },
+    {
+      "type": "text",
+      "id": "carte_titre3",
+      "label": "Carte 3",
+      "default": "Garantie"
+    },
+    {
+      "type": "textarea",
+      "id": "carte_texte3",
+      "label": "Texte 3",
+      "default": "Garantie 2 ans sur toutes nos pièces."
+    },
+    {"type":"header","content":"Délai de livraison"},
+    {"type":"number","id":"exp_jours","label":"Expédition sous (jours ouvrés)","default":2},
+    {"type":"number","id":"liv_min","label":"Livraison, au plus tôt (jours ouvrés)","default":2},
+    {"type":"number","id":"liv_max","label":"Livraison, au plus tard (jours ouvrés)","default":4,
+     "info":"Sans « Date affichée » ci-dessous, la date sous le bouton additionne l'expédition et la livraison. Changer ici change aussi la phrase : reprendre la même dans « Expédition et retours », la FAQ et la politique d'expédition."},
+    {"type":"number","id":"date_min","label":"Date affichée : au plus tôt (jours calendaires après la commande)",
+     "info":"Choix de Raji du 2026-10-22 : 2. Vide = calcul en jours ouvrés avec l'expédition."},
+    {"type":"number","id":"date_max","label":"Date affichée : au plus tard (jours calendaires après la commande)",
+     "info":"Choix de Raji du 2026-10-22 : 6 (un intervalle de 4 jours, du 24 au 28 pour une commande le 22)."}
+  ],
+  "blocks": [
+    {
+      "type": "@theme"
+    },
+    {
+      "type": "@app"
+    }
+  ]
+}
+{% endschema %}
+
+

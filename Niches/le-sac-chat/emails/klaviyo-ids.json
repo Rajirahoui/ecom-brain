@@ -1,0 +1,26 @@
+{
+ "logo": {
+  "id": "392233431",
+  "url": "https://cdn.klaviyomail.com/company/VWbHT8/images/2d38b3a6-d4db-4cdb-87eb-fef15f1412d8.png"
+ },
+ "templates": {
+  "panier-1": "YirpJu",
+  "panier-2": "R46Bma",
+  "panier-3": "SQwuRD",
+  "postachat-1": "YdN9p6",
+  "postachat-2": "VbkaDm",
+  "postachat-3": "WXL49Q",
+  "cadeaux": "QXtkZL"
+ },
+ "metriques": {
+  "Placed Order": "Xq6A23",
+  "Checkout Started": "WM5xpq"
+ },
+ "flows": {
+  "Le Sac Chat · Abandon de panier": "TXF5zx",
+  "Le Sac Chat · Post-achat": "RtAT73",
+  "Le Sac Chat · Vos cadeaux (ebook + code 20 €)": "Y7KnT2",
+  "Le Sac Chat · Abandon de panier v2": "UfQAwz",
+  "Le Sac Chat · Vos cadeaux (ebook + code 20 €) v2": "X4qNe8"
+ }
+}

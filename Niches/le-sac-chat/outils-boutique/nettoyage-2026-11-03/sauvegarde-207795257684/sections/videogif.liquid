@@ -1,0 +1,611 @@
+<style>
+  .video-section-{{ section.id }} {
+    padding-top: {{ section.settings.padding_top }}px;
+    padding-bottom: {{ section.settings.padding_bottom }}px;
+    background-color: {{ section.settings.background_color }};
+  }
+  
+  .video-section-{{ section.id }} .video-container {
+    display: flex;
+    justify-content: {{ section.settings.alignment }};
+    align-items: center;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+  }
+  
+  .video-section-{{ section.id }} .video-wrapper {
+    width: {{ section.settings.video_width }}%;
+    max-width: {{ section.settings.video_max_width }}px;
+    min-width: {{ section.settings.video_min_width }}px;
+    {% if section.settings.fixed_height %}
+      height: {{ section.settings.video_height }}px;
+    {% endif %}
+    border-radius: {{ section.settings.border_radius }}px;
+    overflow: hidden;
+    position: relative;
+    {% if section.settings.show_shadow %}
+      box-shadow: 0 4px 25px rgba(0,0,0,0.2);
+    {% endif %}
+  }
+  
+  .video-section-{{ section.id }} .video-wrapper video {
+    width: 100%;
+    {% if section.settings.fixed_height %}
+      height: 100%;
+    {% else %}
+      height: auto;
+      aspect-ratio: {{ section.settings.aspect_ratio }};
+    {% endif %}
+    display: block;
+    object-fit: {{ section.settings.object_fit }};
+    object-position: {{ section.settings.object_position_x }}% {{ section.settings.object_position_y }}%;
+  }
+  
+  .video-section-{{ section.id }} .video-wrapper iframe {
+    width: 100%;
+    {% if section.settings.fixed_height %}
+      height: 100%;
+    {% else %}
+      aspect-ratio: {{ section.settings.aspect_ratio }};
+    {% endif %}
+    display: block;
+    border: none;
+    object-fit: {{ section.settings.object_fit }};
+  }
+  
+  .video-section-{{ section.id }} .video-placeholder {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 60px 20px;
+    text-align: center;
+    border-radius: {{ section.settings.border_radius }}px;
+    {% if section.settings.fixed_height %}
+      height: {{ section.settings.video_height }}px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    {% endif %}
+  }
+  
+  .video-section-{{ section.id }} .video-placeholder svg {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 15px;
+    color: white;
+    opacity: 0.9;
+  }
+  
+  .video-section-{{ section.id }} .video-placeholder p {
+    color: white;
+    margin: 0;
+    font-size: 14px;
+    opacity: 0.9;
+  }
+  
+  @media screen and (max-width: 749px) {
+    .video-section-{{ section.id }} .video-wrapper {
+      width: {{ section.settings.video_width_mobile }}%;
+      max-width: 100%;
+      {% if section.settings.fixed_height_mobile %}
+        height: {{ section.settings.video_height_mobile }}px;
+      {% else %}
+        height: auto;
+      {% endif %}
+    }
+    
+    .video-section-{{ section.id }} .video-wrapper video,
+    .video-section-{{ section.id }} .video-wrapper iframe {
+      {% if section.settings.fixed_height_mobile %}
+        height: 100%;
+      {% else %}
+        height: auto;
+        aspect-ratio: {{ section.settings.aspect_ratio_mobile }};
+      {% endif %}
+    }
+  }
+</style>
+
+<section class="video-section-{{ section.id }}">
+  <div class="video-container">
+    <div class="video-wrapper">
+      {% if section.settings.video_hosted != blank %}
+        {{ section.settings.video_hosted | video_tag: 
+          autoplay: section.settings.autoplay, 
+          loop: section.settings.loop, 
+          muted: section.settings.muted, 
+          controls: section.settings.show_controls,
+          playsinline: true
+        }}
+        
+      {% elsif section.settings.video_url != blank %}
+        {% assign video_url = section.settings.video_url %}
+        
+        {% if video_url contains 'youtube.com' or video_url contains 'youtu.be' %}
+          {% if video_url contains 'youtu.be' %}
+            {% assign youtube_id = video_url | split: 'youtu.be/' | last | split: '?' | first %}
+          {% else %}
+            {% assign youtube_id = video_url | split: 'v=' | last | split: '&' | first %}
+          {% endif %}
+          <iframe 
+            src="https://www.youtube.com/embed/{{ youtube_id }}?autoplay={% if section.settings.autoplay %}1{% else %}0{% endif %}&loop={% if section.settings.loop %}1{% else %}0{% endif %}&mute={% if section.settings.muted %}1{% else %}0{% endif %}&controls={% if section.settings.show_controls %}1{% else %}0{% endif %}&playsinline=1{% if section.settings.loop %}&playlist={{ youtube_id }}{% endif %}"
+            allow="autoplay; encrypted-media; picture-in-picture"
+            allowfullscreen
+            loading="lazy"
+          ></iframe>
+          
+        {% elsif video_url contains 'vimeo.com' %}
+          {% assign vimeo_id = video_url | split: 'vimeo.com/' | last | split: '?' | first | split: '/' | first %}
+          <iframe 
+            src="https://player.vimeo.com/video/{{ vimeo_id }}?autoplay={% if section.settings.autoplay %}1{% else %}0{% endif %}&loop={% if section.settings.loop %}1{% else %}0{% endif %}&muted={% if section.settings.muted %}1{% else %}0{% endif %}&controls={% if section.settings.show_controls %}1{% else %}0{% endif %}&playsinline=1&background={% if section.settings.autoplay and section.settings.muted and section.settings.loop %}1{% else %}0{% endif %}"
+            allow="autoplay; encrypted-media; picture-in-picture"
+            allowfullscreen
+            loading="lazy"
+          ></iframe>
+          
+        {% else %}
+          <video 
+            {% if section.settings.autoplay %}autoplay{% endif %}
+            {% if section.settings.loop %}loop{% endif %}
+            {% if section.settings.muted %}muted{% endif %}
+            {% if section.settings.show_controls %}controls{% endif %}
+            playsinline
+          >
+            <source src="{{ video_url }}" type="video/mp4">
+            Votre navigateur ne supporte pas la vidéo.
+          </video>
+        {% endif %}
+        
+      {% else %}
+        <div class="video-placeholder">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" />
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+          <p>Ajoutez une vidéo dans les paramètres</p>
+        </div>
+      {% endif %}
+    </div>
+  </div>
+</section>
+
+{% if section.settings.autoplay or section.settings.play_on_scroll %}
+<script>
+  (function() {
+    var section = document.querySelector('.video-section-{{ section.id }}');
+    var video = section ? section.querySelector('video') : null;
+    var iframe = section ? section.querySelector('iframe') : null;
+    var hasPlayed = false;
+    
+    // Fonction pour lancer la vidéo
+    function playVideo() {
+      if (hasPlayed && !{{ section.settings.play_on_scroll | json }}) return;
+      
+      if (video) {
+        // Force le mute pour permettre l'autoplay sur tous les navigateurs
+        video.muted = true;
+        video.playsInline = true;
+        
+        var playPromise = video.play();
+        
+        if (playPromise !== undefined) {
+          playPromise.then(function() {
+            hasPlayed = true;
+            console.log('Vidéo lancée');
+          }).catch(function(error) {
+            console.log('Autoplay bloqué:', error);
+            // Si autoplay bloqué, lance au premier scroll ou clic
+            document.addEventListener('scroll', function() { video.play(); }, { once: true });
+            document.addEventListener('click', function() { video.play(); }, { once: true });
+            document.addEventListener('touchstart', function() { video.play(); }, { once: true });
+          });
+        }
+      }
+      
+      if (iframe) {
+        var src = iframe.getAttribute('src');
+        if (src && src.indexOf('autoplay=1') === -1) {
+          iframe.setAttribute('src', src.replace('autoplay=0', 'autoplay=1'));
+        }
+        hasPlayed = true;
+      }
+    }
+    
+    // Fonction pour mettre en pause la vidéo
+    function pauseVideo() {
+      if (video && !video.paused) {
+        video.pause();
+      }
+    }
+    
+    {% if section.settings.autoplay %}
+    // Autoplay au chargement de la page
+    function autoPlayOnLoad() {
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', playVideo);
+      } else {
+        playVideo();
+      }
+      window.addEventListener('load', playVideo);
+    }
+    autoPlayOnLoad();
+    {% endif %}
+    
+    {% if section.settings.play_on_scroll %}
+    // Lancer quand la vidéo devient visible à l'écran
+    if ('IntersectionObserver' in window && section) {
+      var observer = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+          if (entry.isIntersecting) {
+            playVideo();
+          } else {
+            // Optionnel : met en pause quand hors écran
+            pauseVideo();
+          }
+        });
+      }, {
+        threshold: 0.3 // Lance quand 30% de la vidéo est visible
+      });
+      
+      observer.observe(section.querySelector('.video-wrapper'));
+    }
+    {% endif %}
+    
+    // Pour Shopify avec navigation AJAX
+    document.addEventListener('shopify:section:load', function(event) {
+      if (event.detail.sectionId === '{{ section.id }}') {
+        hasPlayed = false;
+        {% if section.settings.autoplay %}
+        playVideo();
+        {% endif %}
+      }
+    });
+  })();
+</script>
+{% endif %}
+
+{% schema %}
+{
+  "name": "Vidéo Personnalisable",
+  "tag": "section",
+  "class": "video-section",
+  "settings": [
+    {
+      "type": "header",
+      "content": "🎬 Source Vidéo"
+    },
+    {
+      "type": "video",
+      "id": "video_hosted",
+      "label": "Vidéo hébergée Shopify"
+    },
+    {
+      "type": "text",
+      "id": "video_url",
+      "label": "OU URL de la vidéo",
+      "info": "YouTube, Vimeo ou lien direct .mp4",
+      "placeholder": "https://www.youtube.com/watch?v=..."
+    },
+    {
+      "type": "header",
+      "content": "📐 Taille Desktop"
+    },
+    {
+      "type": "range",
+      "id": "video_width",
+      "min": 5,
+      "max": 100,
+      "step": 1,
+      "unit": "%",
+      "label": "Largeur",
+      "default": 50
+    },
+    {
+      "type": "range",
+      "id": "video_max_width",
+      "min": 100,
+      "max": 1200,
+      "step": 20,
+      "unit": "px",
+      "label": "Largeur maximale",
+      "default": 600
+    },
+    {
+      "type": "range",
+      "id": "video_min_width",
+      "min": 50,
+      "max": 400,
+      "step": 10,
+      "unit": "px",
+      "label": "Largeur minimale",
+      "default": 200
+    },
+    {
+      "type": "checkbox",
+      "id": "fixed_height",
+      "label": "Utiliser une hauteur fixe",
+      "default": false,
+      "info": "Permet de recadrer la vidéo à une hauteur spécifique"
+    },
+    {
+      "type": "range",
+      "id": "video_height",
+      "min": 100,
+      "max": 800,
+      "step": 10,
+      "unit": "px",
+      "label": "Hauteur fixe",
+      "default": 400
+    },
+    {
+      "type": "header",
+      "content": "📱 Taille Mobile"
+    },
+    {
+      "type": "range",
+      "id": "video_width_mobile",
+      "min": 10,
+      "max": 100,
+      "step": 1,
+      "unit": "%",
+      "label": "Largeur",
+      "default": 90
+    },
+    {
+      "type": "checkbox",
+      "id": "fixed_height_mobile",
+      "label": "Utiliser une hauteur fixe",
+      "default": false
+    },
+    {
+      "type": "range",
+      "id": "video_height_mobile",
+      "min": 100,
+      "max": 700,
+      "step": 10,
+      "unit": "px",
+      "label": "Hauteur fixe",
+      "default": 300
+    },
+    {
+      "type": "header",
+      "content": "✂️ Cadrage & Format"
+    },
+    {
+      "type": "select",
+      "id": "object_fit",
+      "label": "Mode de cadrage",
+      "options": [
+        {
+          "value": "contain",
+          "label": "Contenir - Vidéo entière visible"
+        },
+        {
+          "value": "cover",
+          "label": "Couvrir - Remplit le cadre (peut rogner)"
+        },
+        {
+          "value": "fill",
+          "label": "Remplir - Étire pour remplir"
+        },
+        {
+          "value": "none",
+          "label": "Aucun - Taille originale"
+        },
+        {
+          "value": "scale-down",
+          "label": "Réduire si nécessaire"
+        }
+      ],
+      "default": "cover",
+      "info": "Contrôle comment la vidéo s'adapte au cadre"
+    },
+    {
+      "type": "range",
+      "id": "object_position_x",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "unit": "%",
+      "label": "Position horizontale",
+      "default": 50,
+      "info": "0% = gauche, 50% = centre, 100% = droite"
+    },
+    {
+      "type": "range",
+      "id": "object_position_y",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "unit": "%",
+      "label": "Position verticale",
+      "default": 50,
+      "info": "0% = haut, 50% = centre, 100% = bas"
+    },
+    {
+      "type": "select",
+      "id": "aspect_ratio",
+      "label": "Format desktop (si pas de hauteur fixe)",
+      "options": [
+        {
+          "value": "9/16",
+          "label": "Vertical TikTok/Reels (9:16)"
+        },
+        {
+          "value": "2/3",
+          "label": "Vertical Portrait (2:3)"
+        },
+        {
+          "value": "3/4",
+          "label": "Vertical (3:4)"
+        },
+        {
+          "value": "1/1",
+          "label": "Carré (1:1)"
+        },
+        {
+          "value": "4/3",
+          "label": "Standard (4:3)"
+        },
+        {
+          "value": "16/9",
+          "label": "Paysage HD (16:9)"
+        },
+        {
+          "value": "21/9",
+          "label": "Cinéma Ultra-large (21:9)"
+        }
+      ],
+      "default": "16/9"
+    },
+    {
+      "type": "select",
+      "id": "aspect_ratio_mobile",
+      "label": "Format mobile (si pas de hauteur fixe)",
+      "options": [
+        {
+          "value": "9/16",
+          "label": "Vertical TikTok/Reels (9:16)"
+        },
+        {
+          "value": "2/3",
+          "label": "Vertical Portrait (2:3)"
+        },
+        {
+          "value": "3/4",
+          "label": "Vertical (3:4)"
+        },
+        {
+          "value": "1/1",
+          "label": "Carré (1:1)"
+        },
+        {
+          "value": "4/3",
+          "label": "Standard (4:3)"
+        },
+        {
+          "value": "16/9",
+          "label": "Paysage HD (16:9)"
+        }
+      ],
+      "default": "9/16"
+    },
+    {
+      "type": "header",
+      "content": "▶️ Lecture"
+    },
+    {
+      "type": "checkbox",
+      "id": "autoplay",
+      "label": "Lecture automatique au chargement",
+      "default": true,
+      "info": "Lance la vidéo dès que la page se charge (muet requis)"
+    },
+    {
+      "type": "checkbox",
+      "id": "play_on_scroll",
+      "label": "Lancer quand visible à l'écran",
+      "default": false,
+      "info": "Lance la vidéo quand elle apparaît dans la fenêtre"
+    },
+    {
+      "type": "checkbox",
+      "id": "loop",
+      "label": "Boucle infinie",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "muted",
+      "label": "Muet",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "show_controls",
+      "label": "Afficher les contrôles",
+      "default": false
+    },
+    {
+      "type": "header",
+      "content": "📍 Position"
+    },
+    {
+      "type": "select",
+      "id": "alignment",
+      "label": "Alignement horizontal",
+      "options": [
+        {
+          "value": "flex-start",
+          "label": "Gauche"
+        },
+        {
+          "value": "center",
+          "label": "Centre"
+        },
+        {
+          "value": "flex-end",
+          "label": "Droite"
+        }
+      ],
+      "default": "center"
+    },
+    {
+      "type": "header",
+      "content": "🎨 Style"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Couleur de fond",
+      "default": "#ffffff"
+    },
+    {
+      "type": "range",
+      "id": "border_radius",
+      "min": 0,
+      "max": 50,
+      "step": 1,
+      "unit": "px",
+      "label": "Coins arrondis",
+      "default": 0
+    },
+    {
+      "type": "checkbox",
+      "id": "show_shadow",
+      "label": "Afficher une ombre",
+      "default": false
+    },
+    {
+      "type": "header",
+      "content": "↕️ Espacement"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 150,
+      "step": 5,
+      "unit": "px",
+      "label": "Marge supérieure",
+      "default": 40
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 150,
+      "step": 5,
+      "unit": "px",
+      "label": "Marge inférieure",
+      "default": 40
+    }
+  ],
+  "presets": [
+    {
+      "name": "Vidéo Personnalisable"
+    }
+  ]
+}
+{% endschema %}

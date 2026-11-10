@@ -1,0 +1,100 @@
+{
+  "plateforme": "temu",
+  "id": "601102233034991",
+  "titre": "Table Basse à Hauteur Réglable avec Plateau Relevable, Table à Manger Extensible et Rangement Caché - Table Multifonctionnelle Économiseuse d'Espace pour Salon, Montage Facile, Style (Bois)",
+  "prix": "74,14€",
+  "vendus": 758,
+  "vendeur": null,
+  "specs": [
+    {
+      "nom": "Style",
+      "valeurs": [
+        "Classique"
+      ]
+    },
+    {
+      "nom": "Matériau du dessus de table",
+      "valeurs": [
+        "Bois d'ingénierie"
+      ]
+    },
+    {
+      "nom": "Caractéristiques",
+      "valeurs": [
+        "Hauteur réglable"
+      ]
+    },
+    {
+      "nom": "Matériau",
+      "valeurs": [
+        "Bois",
+        "Panneau à base de bois"
+      ]
+    },
+    {
+      "nom": "Mode d'alimentation",
+      "valeurs": [
+        "Utilisation sans électricité"
+      ]
+    },
+    {
+      "nom": "Contenir des matériaux en bois ou non",
+      "valeurs": [
+        "Oui"
+      ]
+    },
+    {
+      "nom": "Espèces d'arbres",
+      "valeurs": [
+        "Bois dur"
+      ]
+    },
+    {
+      "nom": "Type de formation de bois",
+      "valeurs": [
+        "Autre"
+      ]
+    },
+    {
+      "nom": "Marque",
+      "valeurs": [
+        "YITAHOME"
+      ]
+    },
+    {
+      "nom": "Assemblé ou non",
+      "valeurs": [
+        "Oui"
+      ]
+    },
+    {
+      "nom": "Référence",
+      "valeurs": [
+        "LL4867343"
+      ]
+    },
+    {
+      "nom": "Origine",
+      "valeurs": [
+        "Guangdong, China"
+      ]
+    }
+  ],
+  "variantes": [
+    {
+      "specs": [
+        "Couleur: 【Brun】"
+      ],
+      "prix": "74,14€",
+      "stock": 30,
+      "image": "https://img.kwcdn.com/product/fancy/fc8e2d1b-e91f-4566-b7b3-6d634b88cd9e.jpg"
+    }
+  ],
+  "url_source": "https://www.temu.com/fr/table-basse-%C3%A0-hauteur-r%C3%A9glable-avec-plateau-relevable-table-%C3%A0-manger-extensible-et-rangement--table-multifonctionnelle-%C3%A9conomiseuse-d-espace-pour-salon-montage-facile-style-bois-g-601102233034991.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2F2a0c44ae-956b-4b95-ac36-5abfbc5c0a31.jpg&spec_gallery_id=321308",
+  "recupere_le": "2026-10-19",
+  "images": {
+    "galerie": 6,
+    "variantes": 1,
+    "description": 0
+  }
+}

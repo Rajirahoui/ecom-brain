@@ -104,3 +104,6 @@ node _Scripts/reddit_relire.mjs raw/reddit-vie-de-chat-<date> 400 --vie
 - `raw/instagram-hugo_and_nemo_the_mainecoons-2026-09-11/` — 80 légendes, 569 images
 - `raw/reddit-transport-chat-2026-09-11/` — 5 649 fils, 533 lus, 42 490 commentaires
 - `raw/reddit-vie-de-chat-2026-09-11/` — 2 723 fils
+
+> [!warning] Famille `fatigue-de-l-humain` — constat du 2026-10-04
+> Poids 13, mais **3 moments seulement** dans `moments.json`, et aucun n'est utilisable : un chat abandonné au déménagement (triste, pas de chute), un anxiolytique conseillé entre propriétaires (santé : renvoi vétérinaire obligatoire), un chat caché dans le train pour ne pas payer (fraude, refusée au GATE HALAL). Si cette famille sort au tirage : reprendre d'abord un sujet **déjà tiré et jamais publié** (`sorties/*-brief.md` sans images), sinon retirer la famille et retirer au sort. Enrichir la banque sur cette famille reste à faire.

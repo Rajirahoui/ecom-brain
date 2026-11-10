@@ -1,0 +1,82 @@
+{%- comment -%}
+  Hero de l'accueil.
+
+  Deux régimes, décidés par la présence d'une image :
+  — avec image, la bannière photographique passe en fond, le texte se pose dessus,
+    et un voile dégradé garantit le contraste sans assombrir toute la photo ;
+  — sans image, on retombe sur la lampe dessinée en SVG, qui reste le repli.
+
+  Deux fichiers d'image, pas un seul recadrage : en portrait le sujet d'une bannière
+  paysage sort du cadre et il ne reste que du mur. `image_mobile` sert sous 750 px.
+  Décision de Raji du 2026-09-13 : AUCUN texte gravé dans l'image — le titre est
+  écrit ici, en HTML, donc lisible par Google, net sur tous les écrans et modifiable
+  sans refaire la photo.
+{%- endcomment -%}
+{%- comment -%}
+  Le hero ouvre la page : c'est le seul bloc garanti présent une fois et une seule,
+  donc c'est lui qui charge la couche de mouvement. `defer` pour ne pas retarder le
+  premier rendu — l'animation n'a de sens qu'une fois la page peinte.
+{%- endcomment -%}
+<script src="{{ 'estrora-motion.js' | asset_url }}" defer></script>
+{%- assign s = block.settings -%}
+{%- assign a_image = false -%}
+{%- if s.image != blank -%}{%- assign a_image = true -%}{%- endif -%}
+
+<section class="estrora estrora-hero{% if a_image %} estrora-hero--photo{% endif %}" {{ block.shopify_attributes }}>
+  {%- if a_image -%}
+    <picture class="estrora-hero__photo">
+      {%- if s.image_mobile != blank -%}
+        <source media="(max-width: 749px)"
+                srcset="{{ s.image_mobile | image_url: width: 780 }} 780w,
+                        {{ s.image_mobile | image_url: width: 1080 }} 1080w,
+                        {{ s.image_mobile | image_url: width: 1440 }} 1440w"
+                sizes="100vw">
+      {%- endif -%}
+      <img src="{{ s.image | image_url: width: 1800 }}"
+           srcset="{{ s.image | image_url: width: 1200 }} 1200w,
+                   {{ s.image | image_url: width: 1800 }} 1800w,
+                   {{ s.image | image_url: width: 2560 }} 2560w"
+           sizes="100vw"
+           width="{{ s.image.width }}" height="{{ s.image.height }}"
+           alt="{{ s.image.alt | default: s.titre | escape }}"
+           fetchpriority="high" decoding="async">
+    </picture>
+    <div class="estrora-hero__voile" aria-hidden="true"></div>
+  {%- else -%}
+    <div class="estrora-hero__halo e-halo" aria-hidden="true"></div>
+    <svg class="estrora-hero__lampe e-rise" width="420" height="470" viewBox="0 0 420 470" fill="none" aria-hidden="true">
+      <path d="M210 0V196" stroke="#8A7A63" stroke-width="1.4"/>
+      <path d="M210 196c-62 0-112 44-118 100h236c-6-56-56-100-118-100Z" fill="#E4D8C3"/>
+      <path d="M210 196c-62 0-112 44-118 100h236c-6-56-56-100-118-100Z" stroke="#B3A288" stroke-width="1.2"/>
+      <ellipse cx="210" cy="296" rx="118" ry="15" fill="#D4A65C" opacity="0.55"/>
+      <ellipse cx="210" cy="300" rx="88" ry="10" fill="#F6E4C1"/>
+      <path d="M122 306 74 462h272l-48-156" stroke="#D4A65C" stroke-width="0.9" opacity="0.35"/>
+    </svg>
+  {%- endif -%}
+
+  <div class="estrora-wrap">
+    <div class="estrora-hero__texte e-rise">
+      {%- if s.surtitre != blank -%}<div class="estrora-hero__sur">{{ s.surtitre }}</div>{%- endif -%}
+      {%- if s.titre != blank -%}<h1>{{ s.titre }}</h1>{%- endif -%}
+      {%- if s.sous_titre != blank -%}<p>{{ s.sous_titre }}</p>{%- endif -%}
+      {%- if s.cta_texte != blank -%}
+        <div><a class="e-btn e-btn--dark" href="{{ s.cta_lien | default: '/collections/luminaires' }}">{{ s.cta_texte }}</a></div>
+      {%- endif -%}
+    </div>
+  </div>
+</section>
+{% schema %}
+{
+  "name": "Estrora — hero",
+  "settings": [
+    {"type":"image_picker","id":"image","label":"Bannière (paysage, PC)","info":"2560 × 1280 px. Sans texte : le titre est écrit par le thème par-dessus."},
+    {"type":"image_picker","id":"image_mobile","label":"Bannière (portrait, mobile)","info":"1080 × 1440 px. Utilisée sous 750 px."},
+    {"type":"text","id":"surtitre","label":"Surtitre","default":"Luminaires d'intérieur"},
+    {"type":"text","id":"titre","label":"Titre","default":"La bonne taille avant tout le reste"},
+    {"type":"textarea","id":"sous_titre","label":"Sous-titre","default":"Une suspension trop petite disparaît au-dessus d'une table. Commencez par le diamètre, nous vous aidons à le trouver."},
+    {"type":"text","id":"cta_texte","label":"Texte du bouton","default":"Trouver mon diamètre"},
+    {"type":"url","id":"cta_lien","label":"Lien du bouton"}
+  ],
+  "presets": [{"name":"Estrora — hero"}]
+}
+{% endschema %}

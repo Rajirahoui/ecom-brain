@@ -1,0 +1,176 @@
+{%- comment -%} En-tête — port de la maquette : hamburger 3 traits, mot-symbole ESTRORA,
+  liens, recherche, compte, panier à pastille, et panneau déroulant. {%- endcomment -%}
+{%- assign s = section.settings -%}
+{%- comment -%}
+  Une seule mention (Bandeau 2 et 3 vides) : bandeau fixe, centre, sans defilement, sur le
+  modele de l'offre d'automne de Luminaire Essenza. Demande de Raji, 2026-10-07.
+{%- endcomment -%}
+{%- if s.bandeau1 != blank and s.bandeau2 == blank and s.bandeau3 == blank -%}
+  <div class="estrora estrora-bandeau estrora-bandeau--fixe">
+    <p class="estrora-bandeau__seul">{{ s.bandeau1 }}</p>
+  </div>
+{%- elsif s.bandeau1 != blank -%}
+  <div class="estrora estrora-bandeau">
+    <div class="estrora-bandeau__piste">
+      {%- for i in (1..3) -%}
+        <span class="estrora-bandeau__groupe"{% if forloop.index > 1 %} aria-hidden="true"{% endif %}>
+          {%- comment -%} Deux mentions seulement depuis le 2026-10-01 : un groupe ne
+             couvrait plus la largeur d'un grand ecran et la piste montrait un vide a
+             droite. Chaque groupe repete donc ses mentions deux fois ; la boucle de
+             l'animation (-33,333 % pour trois groupes) reste juste. {%- endcomment -%}
+          {%- for r in (1..2) -%}
+            <span>{{ s.bandeau1 }}</span><i>·</i>
+            {%- if s.bandeau2 != blank -%}<span>{{ s.bandeau2 }}</span><i>·</i>{%- endif -%}
+            {%- if s.bandeau3 != blank -%}<span>{{ s.bandeau3 }}</span><i>·</i>{%- endif -%}
+          {%- endfor -%}
+        </span>
+      {%- endfor -%}
+    </div>
+  </div>
+{%- endif -%}
+<header class="estrora estrora-entete" data-entete>
+  <div class="estrora-wrap estrora-entete__barre">
+    <div class="estrora-entete__gauche">
+      <button type="button" class="estrora-entete__burger" data-burger aria-expanded="false" aria-label="Ouvrir le menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+          {%- comment -%} Trois traces separes : les deux extremes basculent en croix,
+             celui du milieu s'efface. Un seul trace ne permettait aucune animation. {%- endcomment -%}
+          <path class="e-burger-haut" d="M3.5 7h17"/>
+          <path class="e-burger-milieu" d="M3.5 12h17"/>
+          <path class="e-burger-bas" d="M3.5 17h17"/>
+        </svg>
+      </button>
+      <nav class="estrora-entete__liens" aria-label="Navigation principale">
+        {%- for l in linklists[s.menu].links limit: 3 -%}
+          <a class="estrora-entete__lien" href="{{ l.url }}">{{ l.title }}</a>
+        {%- endfor -%}
+        {%- comment -%}
+          Suivi de commande, contact et histoire, visibles sans ouvrir le panneau : ce
+          sont les trois raisons pour lesquelles on cherche un menu apres l'achat. Type
+          secondaire, derriere un filet, pour qu'ils ne concurrencent pas le catalogue.
+          Sous 1280 px ils retournent dans le panneau, ou ils figurent deja.
+          Demande de Raji, 2026-09-16.
+        {%- endcomment -%}
+        {%- assign utiles = linklists[s.menu3].links -%}
+        {%- if utiles.size > 0 -%}
+          <span class="estrora-entete__filet" aria-hidden="true"></span>
+          {%- for l in utiles limit: 3 -%}
+            <a class="estrora-entete__lien estrora-entete__lien--util" href="{{ l.url }}">{{ l.title }}</a>
+          {%- endfor -%}
+        {%- endif -%}
+      </nav>
+    </div>
+
+    <a class="estrora-entete__logo" href="{{ routes.root_url }}">{{ s.logo }}</a>
+
+    <div class="estrora-entete__droite">
+      <form class="estrora-entete__recherche" action="{{ routes.search_url }}" method="get" role="search">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#8A7A63" stroke-width="1.4" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"/><path d="M16.2 16.2 21 21"/>
+        </svg>
+        <input type="search" name="q" placeholder="{{ s.placeholder }}" aria-label="Rechercher une pièce">
+      </form>
+      <a class="estrora-entete__icone" href="{{ routes.account_url }}" aria-label="Mon compte">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true">
+          <circle cx="12" cy="8" r="4"/><path d="M4.5 20c1.4-3.6 4.2-5.4 7.5-5.4s6.1 1.8 7.5 5.4"/>
+        </svg>
+      </a>
+      <button type="button" class="estrora-entete__icone estrora-entete__panier" data-ouvre-panier aria-label="Ouvrir le panier">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true">
+          <path d="M6 8h12l-1.1 12H7.1L6 8Z"/><path d="M9 8V6.2A3 3 0 0 1 15 6.2V8"/>
+        </svg>
+        {%- if cart.item_count > 0 -%}<span class="estrora-entete__pastille">{{ cart.item_count }}</span>{%- endif -%}
+      </button>
+    </div>
+  </div>
+
+  <div class="estrora-entete__voile" data-voile hidden></div>
+
+  <div class="estrora-entete__panneau" data-panneau hidden>
+    <div class="estrora-wrap estrora-entete__panneau-grille">
+      <div>
+        <span class="estrora-sur">{{ s.col1_titre }}</span>
+        {%- for l in linklists[s.menu].links -%}
+          <a class="estrora-entete__gros" href="{{ l.url }}">{{ l.title }}</a>
+        {%- endfor -%}
+      </div>
+      <div>
+        <span class="estrora-sur">{{ s.col2_titre }}</span>
+        {%- for l in linklists[s.menu2].links -%}
+          <a class="estrora-entete__petit" href="{{ l.url }}">{{ l.title }}</a>
+        {%- endfor -%}
+      </div>
+    </div>
+  </div>
+</header>
+<script>
+(function(){
+  function demarrer(){
+    var e = document.querySelector('[data-entete]');
+    if (!e) return;
+    var b = e.querySelector('[data-burger]'), p = e.querySelector('[data-panneau]');
+    var voile = e.querySelector('[data-voile]');
+    // Le panneau est modal : tant qu'il est ouvert, la page derrière n'est plus cliquable.
+    // Il ne se ferme que par le hamburger, par le voile, ou par Échap — jamais par un
+    // clic accidentel sur le contenu en dessous. Demande de Raji, 2026-09-09.
+    // Le panneau est une surcouche ancree sous la barre. On releve la position de
+    // la barre AVANT de bloquer le defilement : `overflow:hidden` sur body casse
+    // le `position:sticky` de l'entete, et la barre retomberait en haut du document.
+    function ancrer(){
+      var barre = e.querySelector('.estrora-entete__barre');
+      if (!barre) return;
+      var bas = Math.max(0, Math.round(barre.getBoundingClientRect().bottom));
+      p.style.setProperty('--e-menu-haut', bas + 'px');
+    }
+    function bascule(ouvrir){
+      if (ouvrir) ancrer();
+      p.hidden = !ouvrir;
+      if (voile) voile.hidden = !ouvrir;
+      document.body.style.overflow = ouvrir ? 'hidden' : '';
+      b.setAttribute('aria-expanded', ouvrir ? 'true' : 'false');
+      b.setAttribute('aria-label', ouvrir ? 'Fermer le menu' : 'Ouvrir le menu');
+      b.classList.toggle('est-ouvert', ouvrir);
+    }
+    b.addEventListener('click', function(ev){ ev.stopPropagation(); bascule(p.hidden); });
+    // Fenetre redimensionnee menu ouvert (passage en plein ecran, barre d'outils qui
+    // apparait) : le panneau garde la position mesuree a l'ouverture et une bande
+    // assombrie s'ouvrait sous la barre (vu par Raji en plein ecran, 2026-10-24). On
+    // remesure.
+    addEventListener('resize', function(){ if (!p.hidden) ancrer(); });
+    if (voile) voile.addEventListener('click', function(){ bascule(false); });
+    document.addEventListener('keydown', function(ev){ if (ev.key === 'Escape') bascule(false); });
+    var cp = e.querySelector('[data-ouvre-panier]');
+    if (cp) cp.addEventListener('click', function(){
+      if (window.estroraPanier) window.estroraPanier.ouvrir();
+      else window.location.href = '/cart';
+    });
+    // ombre à l'ancrage, pour détacher l'en-tête du contenu au défilement
+    var y = 0;
+    addEventListener('scroll', function(){
+      var n = window.scrollY > 8;
+      if (n !== y) { e.classList.toggle('est-ancre', n); y = n; }
+    }, { passive: true });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', demarrer);
+  else demarrer();
+})();
+</script>
+{% schema %}
+{
+  "name": "Estrora — entête",
+  "settings": [
+    {"type":"text","id":"bandeau1","label":"Bandeau 1","default":"Livraison offerte"},
+    {"type":"text","id":"bandeau2","label":"Bandeau 2","default":"Retour gratuit sous 14 jours"},
+    {"type":"text","id":"bandeau3","label":"Bandeau 3"},
+    {"type":"text","id":"logo","label":"Mot-symbole","default":"ESTRORA"},
+    {"type":"link_list","id":"menu","label":"Menu principal","default":"main-menu"},
+    {"type":"link_list","id":"menu2","label":"Menu secondaire","default":"footer"},
+    {"type":"link_list","id":"menu3","label":"Liens utiles (barre, bureau)"},
+    {"type":"text","id":"placeholder","label":"Champ de recherche","default":"Rechercher une pièce"},
+    {"type":"text","id":"col1_titre","label":"Panneau — colonne 1","default":"Le catalogue"},
+    {"type":"text","id":"col2_titre","label":"Panneau — colonne 2","default":"La maison"}
+  ]
+}
+{% endschema %}
+
+

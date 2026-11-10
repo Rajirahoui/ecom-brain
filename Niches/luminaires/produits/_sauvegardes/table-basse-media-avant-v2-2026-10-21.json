@@ -1,0 +1,98 @@
+[
+ {
+  "id": "gid://shopify/MediaImage/72544996131146",
+  "alt": "Table basse relevable Estrora fermée devant un canapé crème, avec deux livres, une tasse, une plante et une télécommande, panier en osier et tiroir noir sur l'étagère basse.",
+  "mediaContentType": "IMAGE",
+  "status": "READY",
+  "image": {
+   "url": "https://cdn.shopify.com/s/files/1/1077/5065/4282/files/02-fermee-meme-cadrage.png?v=1792447920"
+  }
+ },
+ {
+  "id": "gid://shopify/Video/72546417672522",
+  "alt": "Vidéo de la table basse relevable Estrora dans un salon clair : fermée, puis les deux plateaux levés au-dessus du coffre de rangement, puis dépliée en table à manger devant le canapé.",
+  "mediaContentType": "VIDEO",
+  "status": "READY"
+ },
+ {
+  "id": "gid://shopify/MediaImage/72544996098378",
+  "alt": "Table basse relevable Estrora en finition bois brun rustique, plateau levé et déplié en table à manger devant un canapé crème, avec ordinateur, carnet, tasse et plante côté canapé.",
+  "mediaContentType": "IMAGE",
+  "status": "READY",
+  "image": {
+   "url": "https://cdn.shopify.com/s/files/1/1077/5065/4282/files/01-levee-depliee.png?v=1792447920"
+  }
+ },
+ {
+  "id": "gid://shopify/MediaImage/72546974794058",
+  "alt": "Table basse relevable Estrora vue de face, grand plateau levé vers le canapé et petit plateau levé au milieu, coffre ouvert rangé avec plaid, télécommandes, livres et jeux.",
+  "mediaContentType": "IMAGE",
+  "status": "READY",
+  "image": {
+   "url": "https://cdn.shopify.com/s/files/1/1077/5065/4282/files/03-levee-face-canape-v2.png?v=1792460185"
+  }
+ },
+ {
+  "id": "gid://shopify/MediaImage/72546974826826",
+  "alt": "Vue de dessus du coffre ouvert de la table basse relevable Estrora, avec ses trois compartiments rangés sous les deux plateaux levés.",
+  "mediaContentType": "IMAGE",
+  "status": "READY",
+  "image": {
+   "url": "https://cdn.shopify.com/s/files/1/1077/5065/4282/files/04-rangement-coffre-v2.png?v=1792460186"
+  }
+ },
+ {
+  "id": "gid://shopify/MediaImage/72544996229450",
+  "alt": "Vue depuis le canapé sur la table basse relevable Estrora levée devant les genoux, face au meuble télé, coffre rangé sous le plateau.",
+  "mediaContentType": "IMAGE",
+  "status": "READY",
+  "image": {
+   "url": "https://cdn.shopify.com/s/files/1/1077/5065/4282/files/05-vue-canape-tele.png?v=1792447924"
+  }
+ },
+ {
+  "id": "gid://shopify/MediaImage/72546974859594",
+  "alt": "Dimensions de la table basse relevable Estrora levée : plateau de 90 cm sur 47,8 cm, à 61,7 cm du sol.",
+  "mediaContentType": "IMAGE",
+  "status": "READY",
+  "image": {
+   "url": "https://cdn.shopify.com/s/files/1/1077/5065/4282/files/06-dimensions-levee-v2.png?v=1792460186"
+  }
+ },
+ {
+  "id": "gid://shopify/MediaImage/72544996294986",
+  "alt": "Dimensions de la table basse relevable Estrora fermée : 90 cm de long, 47,8 cm de profondeur, 46 cm de haut.",
+  "mediaContentType": "IMAGE",
+  "status": "READY",
+  "image": {
+   "url": "https://cdn.shopify.com/s/files/1/1077/5065/4282/files/07-dimensions-fermee_b23742f2-105e-4cff-886a-6271465dc861.png?v=1792447921"
+  }
+ },
+ {
+  "id": "gid://shopify/MediaImage/72544996327754",
+  "alt": "Gros plan sur l'angle avant gauche de la table basse Estrora fermée : décor bois brun rustique, double épaisseur du plateau, charnière argentée et pied carré en acier noir.",
+  "mediaContentType": "IMAGE",
+  "status": "READY",
+  "image": {
+   "url": "https://cdn.shopify.com/s/files/1/1077/5065/4282/files/08-matiere-gros-plan_8509ba1f-5f1e-4728-a30b-a4b043ed777b.png?v=1792447921"
+  }
+ },
+ {
+  "id": "gid://shopify/MediaImage/72544996360522",
+  "alt": "Vue de côté de la table basse relevable Estrora, les deux plateaux levés sur leurs bras à ressorts, coffre ouvert et étagère basse avec panier.",
+  "mediaContentType": "IMAGE",
+  "status": "READY",
+  "image": {
+   "url": "https://cdn.shopify.com/s/files/1/1077/5065/4282/files/09-vue-de-cote-levee.png?v=1792447920"
+  }
+ },
+ {
+  "id": "gid://shopify/MediaImage/72544996393290",
+  "alt": "Étagère basse de la table basse relevable Estrora avec tiroir en tissu noir ouvert, serviettes et sous-verres rangés, panier en osier et boîte beige.",
+  "mediaContentType": "IMAGE",
+  "status": "READY",
+  "image": {
+   "url": "https://cdn.shopify.com/s/files/1/1077/5065/4282/files/10-tiroir-etagere.png?v=1792447920"
+  }
+ }
+]

@@ -1,0 +1,199 @@
+{%- comment -%}
+  « Avis clients », en bas de fiche, comme un module d'avis classique : note moyenne,
+  nombre d'avis, bouton « Écrire un avis », puis les avis de `custom.avis_liste` qui ne
+  sont pas dans le carrousel « Ce qu'en disent les acheteurs », six d'abord, dix de plus
+  à chaque « Voir plus d'avis ». Demande de Raji, 2026-10-07.
+  Mise en page du 2026-10-22 (« une section pro, qui donne confiance ») : la note en grand
+  dans une colonne à gauche, qui reste à l'écran pendant qu'on lit ; les avis à droite,
+  séparés par des filets, sans cartes ni pastilles. La phrase `custom.avis_source` dit
+  d'où viennent les avis, sous la note.
+  Nom : l'initiale du nom relevé à la source (`nom`), jamais un nom inventé. Acheteur
+  anonyme, ou nom hors alphabet latin : « Client ». Note de chaque avis : `note`, 5 par
+  défaut. Date : telle que relevée.
+  « Écrire un avis » envoie un message par le formulaire de contact Shopify : l'avis
+  arrive par e-mail, et il n'est publié qu'après lecture. Rien n'est publié tout seul.
+  Un avis venu de ce formulaire entre dans la liste avec `"verifie": false` (pas de mention
+  « Avis vérifié »), sauf si son e-mail correspond à une commande Estrora : la décision HALAL
+  du 2026-10-07 ne couvre que les avis relevés sur la fiche du fournisseur.
+  Sans avis, la section n'existe pas (l'emplacement vide a été retiré le 2026-09-09).
+{%- endcomment -%}
+{%- assign avis = product.metafields.custom.avis_liste.value -%}
+{%- comment -%}
+  Jamais les avis du carrousel : ceux marqués `carrousel`, ou les trois premiers si
+  aucun n'est marqué. Demande de Raji, 2026-10-07.
+{%- endcomment -%}
+{%- assign n_bas = 0 -%}
+{%- assign saut = 0 -%}
+{%- if avis -%}
+  {%- assign haut = avis | where: 'carrousel' -%}
+  {%- assign n_haut = haut.size | default: 0 -%}
+  {%- if n_haut == 0 -%}{%- assign saut = 3 -%}{%- endif -%}
+  {%- assign n_bas = avis.size | minus: n_haut | minus: saut -%}
+{%- endif -%}
+{%- assign a_note = product.metafields.custom.avis_note.value -%}
+{%- assign a_nb = product.metafields.custom.avis_nombre.value -%}
+{%- assign premiers = 6 -%}
+{%- if n_bas > 0 -%}
+  <section class="estrora estrora-ac" id="estrora-avis-clients" {{ block.shopify_attributes }}>
+    <div class="estrora-wrap estrora-ac__grille">
+      <div class="estrora-ac__resume">
+        <h2>{{ block.settings.titre }}</h2>
+        {%- if a_note and a_nb -%}
+          <div class="estrora-ac__note">
+            <p class="estrora-ac__score"><span class="estrora-ac__chiffre">{{ a_note | replace: '.', ',' }}</span><span class="estrora-ac__sur">/ 5</span></p>
+            <span class="estrora-note__etoiles estrora-ac__etoiles" role="img" aria-label="{{ a_note }} sur 5">
+              <span class="estrora-note__couche">
+                {%- for i in (1..5) -%}{% render 'estrora-etoile' %}{%- endfor -%}
+              </span>
+              <span class="estrora-note__couche estrora-note__couche--plein" style="width:{{ a_note | times: 20.0 }}%">
+                {%- for i in (1..5) -%}{% render 'estrora-etoile' %}{%- endfor -%}
+              </span>
+            </span>
+            <p class="estrora-ac__nb">{{ a_nb }} avis</p>
+          </div>
+        {%- endif -%}
+        {%- assign a_source = product.metafields.custom.avis_source.value -%}
+        {%- if a_source != blank -%}
+          <p class="estrora-ac__source">{{ a_source | escape }}</p>
+        {%- endif -%}
+        <button type="button" class="estrora-ac__ecrire" data-ac-ouvrir aria-expanded="false" aria-controls="estrora-avis-form">
+          {{ block.settings.bouton }}
+        </button>
+      </div>
+
+      <div class="estrora-ac__corps">
+      {%- form 'contact', id: 'estrora-avis-form', class: 'estrora-ac__form' -%}
+        {%- if form.posted_successfully? -%}
+          <p class="estrora-ac__merci" role="status">{{ block.settings.merci }}</p>
+        {%- else -%}
+          <div class="estrora-ac__champs" data-ac-champs{% unless form.errors %} hidden{% endunless %}>
+            {%- if form.errors -%}
+              <div class="estrora-ac__erreur" role="alert" tabindex="-1">{{ form.errors | default_errors }}</div>
+            {%- endif -%}
+            <input type="hidden" name="contact[Sujet]" value="Avis client : {{ product.title | escape }}">
+            <input type="hidden" name="contact[Produit]" value="{{ shop.url }}{{ product.url }}">
+            <fieldset class="estrora-ac__etoiles-choix">
+              <legend>Votre note</legend>
+              <div class="estrora-ac__radios">
+                {%- for i in (1..5) -%}
+                  <input type="radio" id="ac-note-{{ i }}" name="contact[Note]" value="{{ i }} / 5" required>
+                  <label for="ac-note-{{ i }}">{% render 'estrora-etoile' %}<span class="visually-hidden">{{ i }} sur 5</span></label>
+                {%- endfor -%}
+              </div>
+            </fieldset>
+            <label class="estrora-ac__champ">
+              <span>Votre avis</span>
+              <textarea name="contact[body]" rows="4" required maxlength="2000">{{ form.body | escape }}</textarea>
+            </label>
+            <div class="estrora-ac__ligne">
+              <label class="estrora-ac__champ">
+                <span>Votre prénom</span>
+                <input type="text" name="contact[name]" autocomplete="given-name" required maxlength="60">
+              </label>
+              <label class="estrora-ac__champ">
+                <span>Votre e-mail <small>(jamais affiché)</small></span>
+                <input type="email" name="contact[email]" autocomplete="email" required value="{{ form.email | escape }}">
+              </label>
+            </div>
+            <button type="submit" class="estrora-ac__envoyer">Envoyer mon avis</button>
+            <p class="estrora-ac__mention">{{ block.settings.mention }}{% if shop.privacy_policy %} <a href="{{ shop.privacy_policy.url }}">Politique de confidentialité</a>{% endif %}</p>
+          </div>
+        {%- endif -%}
+      {%- endform -%}
+
+      <ul class="estrora-ac__liste">
+        {%- assign k = 0 -%}
+        {%- for a in avis -%}
+          {%- if a.carrousel -%}{%- continue -%}{%- endif -%}
+          {%- if forloop.index <= saut -%}{%- continue -%}{%- endif -%}
+          {%- assign k = k | plus: 1 -%}
+          {%- assign n = a.note | default: 5 -%}
+          {%- assign ini = a.nom | default: '' | slice: 0 | upcase -%}
+          {%- assign latin = false -%}
+          {%- if ini != '' and 'ABCDEFGHIJKLMNOPQRSTUVWXYZÀÁÂÄÆÇÈÉÊËÎÏÔÖŒÙÚÛÜŸÑ' contains ini -%}{%- assign latin = true -%}{%- endif -%}
+          <li class="estrora-ac__avis"{% if k > premiers %} hidden data-ac-plus{% endif %}>
+            <div class="estrora-ac__haut">
+              <span class="estrora-note__etoiles" role="img" aria-label="{{ n }} sur 5">
+                <span class="estrora-note__couche">
+                  {%- for i in (1..5) -%}{% render 'estrora-etoile' %}{%- endfor -%}
+                </span>
+                <span class="estrora-note__couche estrora-note__couche--plein" style="width:{{ n | times: 20 }}%">
+                  {%- for i in (1..5) -%}{% render 'estrora-etoile' %}{%- endfor -%}
+                </span>
+              </span>
+              {%- if a.date != blank -%}<p class="estrora-ac__date">{{ a.date | escape }}</p>{%- endif -%}
+            </div>
+            <p class="estrora-ac__texte">{{ a.texte | escape }}</p>
+            <p class="estrora-ac__nom">
+              {%- if latin -%}{{ ini }}.{%- else -%}Client{%- endif -%}
+              {%- if block.settings.badge != blank and a.verifie != false -%}
+                <span class="estrora-ac__badge">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                       stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>
+                  {{- block.settings.badge -}}
+                </span>
+              {%- endif -%}
+            </p>
+          </li>
+        {%- endfor -%}
+      </ul>
+      {%- if n_bas > premiers -%}
+        <button type="button" class="estrora-ac__plus" data-ac-voir>Voir plus d'avis</button>
+      {%- endif -%}
+      </div>
+    </div>
+  </section>
+
+  <script>
+  (function(){
+    var sec = document.getElementById('estrora-avis-clients');
+    if (!sec) return;
+    var ouvrir = sec.querySelector('[data-ac-ouvrir]');
+    var champs = sec.querySelector('[data-ac-champs]');
+    if (ouvrir && champs) {
+      ouvrir.setAttribute('aria-expanded', champs.hidden ? 'false' : 'true');
+      ouvrir.addEventListener('click', function(){
+        champs.hidden = !champs.hidden;
+        ouvrir.setAttribute('aria-expanded', champs.hidden ? 'false' : 'true');
+        if (!champs.hidden) { var t = champs.querySelector('input[type="radio"]'); if (t) t.focus(); }
+      });
+    } else if (ouvrir) {
+      // Avis envoye : le bouton n'a plus d'objet, et l'adresse perd `contact_posted`
+      // pour qu'un rechargement ou un lien partage ne reaffiche pas le merci.
+      ouvrir.hidden = true;
+      addEventListener('load', function(){
+        try {
+          var u = new URL(location.href);
+          u.searchParams.delete('contact_posted');
+          history.replaceState(null, '', u.pathname + u.search);
+        } catch (e) {}
+      });
+    }
+    var erreur = sec.querySelector('.estrora-ac__erreur');
+    if (erreur) erreur.focus();
+    var voir = sec.querySelector('[data-ac-voir]');
+    // Dix avis de plus a chaque clic.
+    if (voir) voir.addEventListener('click', function(){
+      var caches = [].slice.call(sec.querySelectorAll('[data-ac-plus][hidden]'));
+      var montres = caches.slice(0, 10);
+      montres.forEach(function(li){ li.hidden = false; });
+      // Le focus va au premier avis revele : sans ca, il tombait sur la page.
+      if (montres[0]) { montres[0].setAttribute('tabindex', '-1'); montres[0].focus(); }
+      if (caches.length <= 10) voir.hidden = true;
+    });
+  })();
+  </script>
+{%- endif -%}
+{% schema %}
+{
+  "name": "Estrora — avis clients",
+  "settings": [
+    {"type":"text","id":"titre","label":"Titre","default":"Avis clients"},
+    {"type":"text","id":"bouton","label":"Bouton","default":"Écrire un avis"},
+    {"type":"text","id":"badge","label":"Mention sur chaque avis","default":"Avis vérifié"},
+    {"type":"text","id":"merci","label":"Message après envoi","default":"Merci, votre avis nous est bien parvenu. Il sera publié après lecture."},
+    {"type":"text","id":"mention","label":"Mention sous le formulaire","default":"Estrora publie votre avis et l'initiale de votre prénom après lecture. Votre e-mail sert seulement à vous répondre et n'est jamais affiché. Pour consulter vos données ou retirer votre avis, écrivez à contact@estrora.com."}
+  ],
+  "presets": [{"name":"Estrora — avis clients"}]
+}
+{% endschema %}

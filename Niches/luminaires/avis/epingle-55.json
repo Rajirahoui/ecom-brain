@@ -1,0 +1,68 @@
+[
+  {
+    "texte": "Elle est superbe, je l'adore. Elle fait merveille dans notre salle à manger.",
+    "pays": "États-Unis",
+    "date": "31 octobre 2025",
+    "nom": "U***r",
+    "carrousel": true
+  },
+  {
+    "texte": "Des appliques très élégantes, en métal, et très bien finies.",
+    "pays": "Espagne",
+    "date": "16 décembre 2025",
+    "nom": "M***a",
+    "carrousel": true
+  },
+  {
+    "texte": "Des appliques murales robustes et solides, et en plus très belles.",
+    "pays": "Kenya",
+    "date": "12 septembre 2026",
+    "carrousel": true
+  },
+  {
+    "texte": "Très jolie, et l'effet est spectaculaire. Je pense que c'est un bon achat.",
+    "date": "13 septembre 2026",
+    "note": 5
+  },
+  {
+    "texte": "Je l'adore !",
+    "date": "1er mai 2026",
+    "note": 5,
+    "nom": "G***r"
+  },
+  {
+    "texte": "La lampe est conforme à la photo, merci.",
+    "date": "23 décembre 2025",
+    "note": 5,
+    "nom": "I***o"
+  },
+  {
+    "texte": "Arrivée intacte, elle est très jolie et vraiment solide.",
+    "date": "1er décembre 2025",
+    "note": 5,
+    "nom": "K***M"
+  },
+  {
+    "texte": "Exactement ce que j'avais commandé. Merci beaucoup, je suis ravi !",
+    "date": "28 novembre 2025",
+    "note": 5
+  },
+  {
+    "texte": "De très bonne qualité, un achat réussi. Elle est arrivée très vite.",
+    "date": "16 novembre 2025",
+    "note": 5,
+    "nom": "r***n"
+  },
+  {
+    "texte": "De très jolies lampes, exactement comme sur la photo.",
+    "date": "11 novembre 2025",
+    "note": 5,
+    "nom": "h***r"
+  },
+  {
+    "texte": "Magnifique.",
+    "date": "30 octobre 2025",
+    "note": 5,
+    "nom": "E***o"
+  }
+]

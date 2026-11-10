@@ -1,0 +1,46 @@
+https://app.pushrank.io/fr/settings/mcp
+
+10
+2
+Accès MCP & API
+
+Choisissez votre assistant : Pushrank affiche uniquement la configuration dont vous avez besoin.
+
+Lire la documentation
+Choisissez votre assistant
+
+La configuration s'adapte au client sélectionné. Les clients compatibles OAuth se connectent sans token manuel.
+
+OpenAI
+Claude
+Cursor
+API / manuel
+ChatGPT
+
+Ouvrez Plugins → Nouveau plugin, collez cette URL, choisissez OAuth, puis lancez Analyser les outils. Le bouton « Nouveau plugin » n'apparaît pas ?
+
+Tutoriel vidéo
+URL du connecteur
+Copier
+https://ai.pushrank.io/mcp
+Codex
+
+Exécutez ces trois commandes depuis votre terminal. La dernière lance la connexion OAuth. Pourquoi supprimer d'abord ?
+
+Tutoriel vidéo
+Terminal
+Copier
+codex mcp remove pushrank
+codex mcp add pushrank --url \
+  https://ai.pushrank.io/mcp
+codex mcp login pushrank
+
+Aucun token manuel nécessaire
+
+Votre assistant ouvre Pushrank pour la connexion et l'autorisation. Vous pouvez révoquer l'accès depuis votre assistant.
+
+Applications MCP connectées
+
+La révocation désactive immédiatement les jetons d'accès et de renouvellement Pushrank de l'application. Vous pourrez l'autoriser à nouveau plus tard.
+
+Aucune application connectée.

@@ -1,0 +1,180 @@
+{%- comment -%}
+  « Estrora — vidéo » : une vidéo 16:9 en grand, sans son, qui tourne en boucle.
+
+  Faite pour la table basse relevable (2026-10-21) : trois plans, fermée, plateaux
+  levés, dépliée. Elle montre en quinze secondes ce que dix photos racontent pièce
+  par pièce.
+
+  Source : le métachamp produit `custom.video_section` (fichier vidéo), posé par
+  `build-media/poser_video_section.py`. Le gabarit produit est commun à toutes les
+  fiches : une vidéo choisie dans les réglages du bloc s'imposerait à tout le
+  catalogue. Une fiche sans métachamp n'affiche rien.
+
+  Chargement : rien n'est téléchargé avant que la section approche de l'écran. Le
+  Liquid ne donne que deux sources (mp4 720p et flux HLS), pas la 480p que l'Admin
+  API liste : un navigateur qui lit le HLS (iPhone, Safari) le prend et adapte la
+  qualité au réseau, les autres prennent le mp4. La vidéo se met en pause hors de
+  l'écran. Avec « réduire les animations » activé, elle ne part pas seule :
+  l'image d'ouverture reste, et le bouton lecture la lance.
+{%- endcomment -%}
+{%- comment -%}
+  Accueil (2026-10-22) : la page n'a pas d'objet `product`. Le réglage `produit` le donne,
+  et `source` choisit la vidéo de section (métachamp) ou la vidéo de la galerie, qui est
+  carrée. Le cadre prend le ratio de la vidéo : la carrée n'est jamais rognée en 16:9.
+  `disposition: duo` reprend le balisage du bloc image + texte, la vidéo à la place de
+  la photo. Sans réglage, le bloc se comporte comme avant sur la fiche.
+{%- endcomment -%}
+{%- assign s = block.settings -%}
+{%- assign p = s.produit | default: product -%}
+{%- if s.source == 'galerie' -%}
+  {%- assign video = p.media | where: 'media_type', 'video' | first -%}
+{%- else -%}
+  {%- assign video = p.metafields.custom.video_section.value -%}
+{%- endif -%}
+{%- if video != blank and video.media_type == 'video' -%}
+  {%- liquid
+    assign hls = ''
+    assign mp4 = ''
+    for s in video.sources
+      if s.format == 'm3u8'
+        assign hls = s.url
+      elsif s.format == 'mp4' and s.height <= 1080
+        assign mp4 = s.url
+      endif
+    endfor
+    assign libelle = video.alt | default: product.title
+  -%}
+  {%- capture cadre -%}
+      <div class="estrora-video__cadre" data-video style="aspect-ratio: {{ video.aspect_ratio | default: 1.7778 }}">
+        <video class="estrora-video__lecteur" muted loop playsinline preload="none"
+               data-poster="{{ video.preview_image | image_url: width: 1280 }}"
+               data-hls="{{ hls }}" data-mp4="{{ mp4 }}"
+               aria-label="{{ libelle | escape }}"></video>
+        <button type="button" class="estrora-video__bouton" data-video-bouton
+                aria-label="Mettre en pause" aria-pressed="false">
+          <svg class="estrora-video__pause" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/>
+          </svg>
+          <svg class="estrora-video__lecture" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.4-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5Z"/>
+          </svg>
+        </button>
+      </div>
+  {%- endcapture -%}
+  {%- if s.disposition == 'duo' -%}
+  <section class="estrora estrora-duo estrora-video--duo{% if s.video_droite %} estrora-duo--inverse{% endif %}" {{ block.shopify_attributes }}>
+    <div class="estrora-wrap">
+      <div class="estrora-duo__grille">
+        <div class="estrora-duo__media">{{ cadre }}</div>
+        <div class="estrora-duo__panneau">
+          {%- if s.titre != blank -%}<h2 class="estrora-duo__titre">{{ s.titre }}</h2>{%- endif -%}
+          {%- if s.intro != blank -%}<div class="estrora-duo__texte"><p>{{ s.intro }}</p></div>{%- endif -%}
+          {%- if s.puce1 != blank -%}
+            <ul class="estrora-duo__puces">
+              {%- for i in (1..4) -%}
+                {%- assign k = 'puce' | append: i -%}
+                {%- if s[k] != blank -%}<li><span><strong>{{ s[k] }}</strong></span></li>{%- endif -%}
+              {%- endfor -%}
+            </ul>
+          {%- endif -%}
+          {%- if s.cta_texte != blank and s.cta_lien != blank -%}
+            <a class="estrora-duo__cta" href="{{ s.cta_lien }}">{{ s.cta_texte }}</a>
+          {%- endif -%}
+        </div>
+      </div>
+    </div>
+  </section>
+  {%- else -%}
+  <section class="estrora estrora-video" {{ block.shopify_attributes }}>
+    <div class="estrora-wrap">
+      {%- if s.titre != blank -%}
+        <h2>{{ s.titre }}</h2>
+      {%- endif -%}
+      {%- if s.intro != blank -%}
+        <p class="estrora-video__intro">{{ s.intro }}</p>
+      {%- endif -%}
+      {{ cadre }}
+    </div>
+  </section>
+  {%- endif -%}
+  <script>
+  (function(){
+    function demarrer(){
+      document.querySelectorAll('[data-video]').forEach(function(cadre){
+        if (cadre.dataset.pret) return;
+        cadre.dataset.pret = '1';
+        var v = cadre.querySelector('video');
+        var bouton = cadre.querySelector('[data-video-bouton]');
+        var calme = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        // Pause choisie par le visiteur : elle tient, même quand la vidéo revient à l'écran.
+        var enPause = calme;
+        var visible = false;
+
+        function charger(){
+          if (v.src) return;
+          var hls = v.dataset.hls && v.canPlayType('application/vnd.apple.mpegurl');
+          v.src = hls ? v.dataset.hls : v.dataset.mp4;
+        }
+        function majBouton(){
+          var lit = !v.paused;
+          bouton.setAttribute('aria-pressed', lit ? 'false' : 'true');
+          bouton.setAttribute('aria-label', lit ? 'Mettre en pause' : 'Lire la vidéo');
+          cadre.classList.toggle('est-en-pause', !lit);
+        }
+        function lire(){
+          charger();
+          var p = v.play();
+          if (p && p.catch) p.catch(function(){ majBouton(); });
+        }
+
+        v.addEventListener('play', majBouton);
+        v.addEventListener('pause', majBouton);
+        bouton.addEventListener('click', function(){
+          if (v.paused) { enPause = false; lire(); }
+          else { enPause = true; v.pause(); }
+        });
+
+        if (!('IntersectionObserver' in window)) {
+          if (!enPause) lire();
+          majBouton();
+          return;
+        }
+        new IntersectionObserver(function(entrees){
+          entrees.forEach(function(e){
+            visible = e.isIntersecting;
+            if (visible && !enPause) lire();
+            else if (!visible && !v.paused) v.pause();
+          });
+        }, { rootMargin: '200px 0px', threshold: 0 }).observe(cadre);
+        majBouton();
+      });
+    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', demarrer);
+    else demarrer();
+  })();
+  </script>
+{%- endif -%}
+{% schema %}
+{
+  "name": "Estrora — vidéo",
+  "settings": [
+    {"type":"paragraph","content":"La vidéo vient du métachamp produit « Vidéo de section » (custom.video_section) ou de la galerie. Une fiche sans vidéo n'affiche pas ce bloc."},
+    {"type":"product","id":"produit","label":"Produit (accueil)","info":"Vide sur une fiche : le produit de la page."},
+    {"type":"select","id":"source","label":"Vidéo","default":"section",
+     "options":[{"value":"section","label":"Vidéo de section (métachamp)"},{"value":"galerie","label":"Vidéo de la galerie"}]},
+    {"type":"select","id":"disposition","label":"Disposition","default":"large",
+     "options":[{"value":"large","label":"Pleine largeur"},{"value":"duo","label":"Vidéo + texte"}]},
+    {"type":"checkbox","id":"video_droite","label":"Vidéo à droite (disposition vidéo + texte)","default":false},
+    {"type":"text","id":"titre","label":"Titre","default":"Basse, levée ou dépliée"},
+    {"type":"textarea","id":"intro","label":"Sous-titre",
+     "default":"Le plateau se lève pour manger devant le canapé, puis se déplie pour recevoir."},
+    {"type":"text","id":"puce1","label":"Puce 1 (vidéo + texte)"},
+    {"type":"text","id":"puce2","label":"Puce 2"},
+    {"type":"text","id":"puce3","label":"Puce 3"},
+    {"type":"text","id":"puce4","label":"Puce 4"},
+    {"type":"text","id":"cta_texte","label":"Bouton (vidéo + texte)"},
+    {"type":"url","id":"cta_lien","label":"Lien du bouton"}
+  ],
+  "presets": [{"name":"Estrora — vidéo"}]
+}
+{% endschema %}

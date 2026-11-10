@@ -1,0 +1,693 @@
+{% comment %}
+  Section: Hero Banner Harnais Chien
+  Description: Bannière hero entièrement personnalisable pour produits pour chiens
+{% endcomment %}
+
+<style>
+  .hero-harnais-{{ section.id }} {
+    position: relative;
+    width: 100%;
+    min-height: {{ section.settings.section_height }}px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background-color: {{ section.settings.overlay_color }};
+  }
+
+  .hero-harnais-{{ section.id }} .hero-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: {{ section.settings.image_position }};
+  }
+
+  .hero-harnais-{{ section.id }} .hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: {{ section.settings.overlay_color }};
+    opacity: {{ section.settings.overlay_opacity | divided_by: 100.0 }};
+  }
+
+  .hero-harnais-{{ section.id }} .hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: {{ section.settings.content_width }}px;
+    padding: {{ section.settings.content_padding_vertical }}px {{ section.settings.content_padding_horizontal }}px;
+    margin-left: {{ section.settings.content_alignment }};
+    text-align: {{ section.settings.text_alignment }};
+  }
+
+  .hero-harnais-{{ section.id }} .hero-title {
+    font-family: {{ section.settings.title_font }};
+    font-size: {{ section.settings.title_size }}px;
+    font-weight: {{ section.settings.title_weight }};
+    color: {{ section.settings.title_color }};
+    margin: 0 0 {{ section.settings.title_margin }}px 0;
+    line-height: 1.2;
+    text-shadow: {{ section.settings.text_shadow }};
+  }
+
+  .hero-harnais-{{ section.id }} .hero-subtitle {
+    font-family: {{ section.settings.subtitle_font }};
+    font-size: {{ section.settings.subtitle_size }}px;
+    font-weight: {{ section.settings.subtitle_weight }};
+    color: {{ section.settings.subtitle_color }};
+    margin: 0 0 {{ section.settings.subtitle_margin }}px 0;
+    line-height: 1.4;
+    text-shadow: {{ section.settings.text_shadow }};
+  }
+
+  .hero-harnais-{{ section.id }} .hero-button {
+    display: inline-block;
+    padding: {{ section.settings.button_padding_vertical }}px {{ section.settings.button_padding_horizontal }}px;
+    background-color: {{ section.settings.button_bg_color }};
+    color: {{ section.settings.button_text_color }};
+    font-family: {{ section.settings.button_font }};
+    font-size: {{ section.settings.button_size }}px;
+    font-weight: {{ section.settings.button_weight }};
+    text-decoration: none;
+    border-radius: {{ section.settings.button_radius }}px;
+    border: {{ section.settings.button_border_width }}px solid {{ section.settings.button_border_color }};
+    transition: all 0.3s ease;
+    margin-bottom: {{ section.settings.button_margin }}px;
+    box-shadow: {{ section.settings.button_shadow }};
+  }
+
+  .hero-harnais-{{ section.id }} .hero-button:hover {
+    background-color: {{ section.settings.button_bg_hover }};
+    color: {{ section.settings.button_text_hover }};
+    transform: translateY(-2px);
+    box-shadow: {{ section.settings.button_shadow_hover }};
+  }
+
+  .hero-harnais-{{ section.id }} .hero-rating {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: {{ section.settings.text_alignment }};
+    margin-top: {{ section.settings.rating_margin }}px;
+  }
+
+  .hero-harnais-{{ section.id }} .stars {
+    display: flex;
+    gap: 3px;
+    font-size: {{ section.settings.star_size }}px;
+  }
+
+  .hero-harnais-{{ section.id }} .star {
+    color: {{ section.settings.star_color }};
+  }
+
+  .hero-harnais-{{ section.id }} .rating-text {
+    font-family: {{ section.settings.rating_font }};
+    font-size: {{ section.settings.rating_text_size }}px;
+    color: {{ section.settings.rating_text_color }};
+    font-weight: {{ section.settings.rating_text_weight }};
+    text-shadow: {{ section.settings.text_shadow }};
+  }
+
+  /* Responsive */
+  @media (max-width: 768px) {
+    .hero-harnais-{{ section.id }} {
+      min-height: {{ section.settings.mobile_height }}px;
+    }
+
+    .hero-harnais-{{ section.id }} .hero-title {
+      font-size: {{ section.settings.title_size | times: 0.7 }}px;
+    }
+
+    .hero-harnais-{{ section.id }} .hero-subtitle {
+      font-size: {{ section.settings.subtitle_size | times: 0.8 }}px;
+    }
+
+    .hero-harnais-{{ section.id }} .hero-content {
+      padding: 30px 20px;
+      margin-left: 0;
+      text-align: center;
+    }
+
+    .hero-harnais-{{ section.id }} .hero-rating {
+      justify-content: center;
+    }
+  }
+</style>
+
+<section class="hero-harnais-{{ section.id }}">
+  {% if section.settings.background_image %}
+    <img 
+      class="hero-background" 
+      src="{{ section.settings.background_image | image_url: width: 1920 }}"
+      srcset="{{ section.settings.background_image | image_url: width: 768 }} 768w,
+              {{ section.settings.background_image | image_url: width: 1024 }} 1024w,
+              {{ section.settings.background_image | image_url: width: 1920 }} 1920w"
+      sizes="100vw"
+      alt="{{ section.settings.background_image.alt | escape }}"
+      loading="lazy"
+    >
+  {% endif %}
+  
+  <div class="hero-overlay"></div>
+
+  <div class="hero-content">
+    {% if section.settings.title != blank %}
+      <h1 class="hero-title">{{ section.settings.title }}</h1>
+    {% endif %}
+
+    {% if section.settings.subtitle != blank %}
+      <p class="hero-subtitle">{{ section.settings.subtitle }}</p>
+    {% endif %}
+
+    {% if section.settings.button_text != blank %}
+      <a href="{{ section.settings.button_link }}" class="hero-button">
+        {{ section.settings.button_text }}
+      </a>
+    {% endif %}
+
+    {% if section.settings.show_rating %}
+      <div class="hero-rating">
+        <div class="stars">
+          {% for i in (1..5) %}
+            <span class="star">{{ section.settings.star_icon }}</span>
+          {% endfor %}
+        </div>
+        <span class="rating-text">{{ section.settings.rating_text }}</span>
+      </div>
+    {% endif %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Hero Harnais Chien",
+  "settings": [
+    {
+      "type": "header",
+      "content": "🖼️ IMAGE DE FOND"
+    },
+    {
+      "type": "image_picker",
+      "id": "background_image",
+      "label": "Image de fond",
+      "info": "Recommandé: 1920x600px minimum"
+    },
+    {
+      "type": "select",
+      "id": "image_position",
+      "label": "Position de l'image",
+      "options": [
+        { "value": "center center", "label": "Centre" },
+        { "value": "top center", "label": "Haut" },
+        { "value": "bottom center", "label": "Bas" },
+        { "value": "left center", "label": "Gauche" },
+        { "value": "right center", "label": "Droite" },
+        { "value": "bottom left", "label": "Bas gauche" }
+      ],
+      "default": "bottom left"
+    },
+    {
+      "type": "header",
+      "content": "📐 DIMENSIONS"
+    },
+    {
+      "type": "range",
+      "id": "section_height",
+      "min": 300,
+      "max": 900,
+      "step": 50,
+      "unit": "px",
+      "label": "Hauteur de la section (desktop)",
+      "default": 500
+    },
+    {
+      "type": "range",
+      "id": "mobile_height",
+      "min": 250,
+      "max": 700,
+      "step": 50,
+      "unit": "px",
+      "label": "Hauteur de la section (mobile)",
+      "default": 400
+    },
+    {
+      "type": "header",
+      "content": "🎨 OVERLAY / FILTRE"
+    },
+    {
+      "type": "color",
+      "id": "overlay_color",
+      "label": "Couleur de l'overlay",
+      "default": "#000000"
+    },
+    {
+      "type": "range",
+      "id": "overlay_opacity",
+      "min": 0,
+      "max": 80,
+      "step": 5,
+      "unit": "%",
+      "label": "Opacité de l'overlay",
+      "default": 20
+    },
+    {
+      "type": "header",
+      "content": "📝 TITRE"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Titre",
+      "default": "Harnais chien :"
+    },
+    {
+      "type": "color",
+      "id": "title_color",
+      "label": "Couleur du titre",
+      "default": "#FFFFFF"
+    },
+    {
+      "type": "range",
+      "id": "title_size",
+      "min": 24,
+      "max": 120,
+      "step": 2,
+      "unit": "px",
+      "label": "Taille du titre",
+      "default": 64
+    },
+    {
+      "type": "select",
+      "id": "title_font",
+      "label": "Police du titre",
+      "options": [
+        { "value": "inherit", "label": "Police du thème" },
+        { "value": "'Arial', sans-serif", "label": "Arial" },
+        { "value": "'Helvetica Neue', sans-serif", "label": "Helvetica" },
+        { "value": "'Georgia', serif", "label": "Georgia" },
+        { "value": "'Montserrat', sans-serif", "label": "Montserrat" },
+        { "value": "'Playfair Display', serif", "label": "Playfair Display" },
+        { "value": "'Roboto', sans-serif", "label": "Roboto" }
+      ],
+      "default": "inherit"
+    },
+    {
+      "type": "select",
+      "id": "title_weight",
+      "label": "Épaisseur du titre",
+      "options": [
+        { "value": "300", "label": "Light (300)" },
+        { "value": "400", "label": "Regular (400)" },
+        { "value": "500", "label": "Medium (500)" },
+        { "value": "600", "label": "Semi-Bold (600)" },
+        { "value": "700", "label": "Bold (700)" },
+        { "value": "800", "label": "Extra-Bold (800)" },
+        { "value": "900", "label": "Black (900)" }
+      ],
+      "default": "700"
+    },
+    {
+      "type": "range",
+      "id": "title_margin",
+      "min": 0,
+      "max": 50,
+      "step": 5,
+      "unit": "px",
+      "label": "Marge sous le titre",
+      "default": 15
+    },
+    {
+      "type": "header",
+      "content": "📄 SOUS-TITRE"
+    },
+    {
+      "type": "text",
+      "id": "subtitle",
+      "label": "Sous-titre",
+      "default": "confort et contrôle immédiats."
+    },
+    {
+      "type": "color",
+      "id": "subtitle_color",
+      "label": "Couleur du sous-titre",
+      "default": "#FFFFFF"
+    },
+    {
+      "type": "range",
+      "id": "subtitle_size",
+      "min": 12,
+      "max": 48,
+      "step": 2,
+      "unit": "px",
+      "label": "Taille du sous-titre",
+      "default": 20
+    },
+    {
+      "type": "select",
+      "id": "subtitle_font",
+      "label": "Police du sous-titre",
+      "options": [
+        { "value": "inherit", "label": "Police du thème" },
+        { "value": "'Arial', sans-serif", "label": "Arial" },
+        { "value": "'Helvetica Neue', sans-serif", "label": "Helvetica" },
+        { "value": "'Georgia', serif", "label": "Georgia" },
+        { "value": "'Montserrat', sans-serif", "label": "Montserrat" },
+        { "value": "'Roboto', sans-serif", "label": "Roboto" }
+      ],
+      "default": "inherit"
+    },
+    {
+      "type": "select",
+      "id": "subtitle_weight",
+      "label": "Épaisseur du sous-titre",
+      "options": [
+        { "value": "300", "label": "Light (300)" },
+        { "value": "400", "label": "Regular (400)" },
+        { "value": "500", "label": "Medium (500)" },
+        { "value": "600", "label": "Semi-Bold (600)" }
+      ],
+      "default": "400"
+    },
+    {
+      "type": "range",
+      "id": "subtitle_margin",
+      "min": 0,
+      "max": 50,
+      "step": 5,
+      "unit": "px",
+      "label": "Marge sous le sous-titre",
+      "default": 25
+    },
+    {
+      "type": "header",
+      "content": "🔘 BOUTON"
+    },
+    {
+      "type": "text",
+      "id": "button_text",
+      "label": "Texte du bouton",
+      "default": "Trouvez le harnais parfait"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "Lien du bouton"
+    },
+    {
+      "type": "color",
+      "id": "button_bg_color",
+      "label": "Couleur de fond du bouton",
+      "default": "#FFFFFF"
+    },
+    {
+      "type": "color",
+      "id": "button_bg_hover",
+      "label": "Couleur de fond (survol)",
+      "default": "#F0F0F0"
+    },
+    {
+      "type": "color",
+      "id": "button_text_color",
+      "label": "Couleur du texte",
+      "default": "#000000"
+    },
+    {
+      "type": "color",
+      "id": "button_text_hover",
+      "label": "Couleur du texte (survol)",
+      "default": "#000000"
+    },
+    {
+      "type": "range",
+      "id": "button_size",
+      "min": 12,
+      "max": 28,
+      "step": 1,
+      "unit": "px",
+      "label": "Taille du texte",
+      "default": 16
+    },
+    {
+      "type": "select",
+      "id": "button_font",
+      "label": "Police du bouton",
+      "options": [
+        { "value": "inherit", "label": "Police du thème" },
+        { "value": "'Arial', sans-serif", "label": "Arial" },
+        { "value": "'Helvetica Neue', sans-serif", "label": "Helvetica" },
+        { "value": "'Montserrat', sans-serif", "label": "Montserrat" },
+        { "value": "'Roboto', sans-serif", "label": "Roboto" }
+      ],
+      "default": "inherit"
+    },
+    {
+      "type": "select",
+      "id": "button_weight",
+      "label": "Épaisseur du bouton",
+      "options": [
+        { "value": "400", "label": "Regular (400)" },
+        { "value": "500", "label": "Medium (500)" },
+        { "value": "600", "label": "Semi-Bold (600)" },
+        { "value": "700", "label": "Bold (700)" }
+      ],
+      "default": "600"
+    },
+    {
+      "type": "range",
+      "id": "button_padding_vertical",
+      "min": 8,
+      "max": 30,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding vertical",
+      "default": 14
+    },
+    {
+      "type": "range",
+      "id": "button_padding_horizontal",
+      "min": 20,
+      "max": 80,
+      "step": 5,
+      "unit": "px",
+      "label": "Padding horizontal",
+      "default": 40
+    },
+    {
+      "type": "range",
+      "id": "button_radius",
+      "min": 0,
+      "max": 50,
+      "step": 2,
+      "unit": "px",
+      "label": "Arrondissement des coins",
+      "default": 4
+    },
+    {
+      "type": "range",
+      "id": "button_border_width",
+      "min": 0,
+      "max": 5,
+      "step": 1,
+      "unit": "px",
+      "label": "Épaisseur de la bordure",
+      "default": 0
+    },
+    {
+      "type": "color",
+      "id": "button_border_color",
+      "label": "Couleur de la bordure",
+      "default": "#000000"
+    },
+    {
+      "type": "text",
+      "id": "button_shadow",
+      "label": "Ombre du bouton",
+      "default": "0 4px 6px rgba(0,0,0,0.1)",
+      "info": "Ex: 0 4px 6px rgba(0,0,0,0.1)"
+    },
+    {
+      "type": "text",
+      "id": "button_shadow_hover",
+      "label": "Ombre du bouton (survol)",
+      "default": "0 6px 12px rgba(0,0,0,0.15)",
+      "info": "Ex: 0 6px 12px rgba(0,0,0,0.15)"
+    },
+    {
+      "type": "range",
+      "id": "button_margin",
+      "min": 0,
+      "max": 50,
+      "step": 5,
+      "unit": "px",
+      "label": "Marge sous le bouton",
+      "default": 20
+    },
+    {
+      "type": "header",
+      "content": "⭐ ÉVALUATION"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_rating",
+      "label": "Afficher l'évaluation",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "star_icon",
+      "label": "Icône d'étoile",
+      "default": "★",
+      "info": "Symbole Unicode: ★ ☆ ✦ ✧"
+    },
+    {
+      "type": "color",
+      "id": "star_color",
+      "label": "Couleur des étoiles",
+      "default": "#FFD700"
+    },
+    {
+      "type": "range",
+      "id": "star_size",
+      "min": 12,
+      "max": 36,
+      "step": 2,
+      "unit": "px",
+      "label": "Taille des étoiles",
+      "default": 20
+    },
+    {
+      "type": "text",
+      "id": "rating_text",
+      "label": "Texte d'évaluation",
+      "default": "4.7/5 · 10 000 utilisateurs satisfaits"
+    },
+    {
+      "type": "color",
+      "id": "rating_text_color",
+      "label": "Couleur du texte d'évaluation",
+      "default": "#FFFFFF"
+    },
+    {
+      "type": "range",
+      "id": "rating_text_size",
+      "min": 10,
+      "max": 24,
+      "step": 1,
+      "unit": "px",
+      "label": "Taille du texte d'évaluation",
+      "default": 14
+    },
+    {
+      "type": "select",
+      "id": "rating_font",
+      "label": "Police de l'évaluation",
+      "options": [
+        { "value": "inherit", "label": "Police du thème" },
+        { "value": "'Arial', sans-serif", "label": "Arial" },
+        { "value": "'Helvetica Neue', sans-serif", "label": "Helvetica" },
+        { "value": "'Roboto', sans-serif", "label": "Roboto" }
+      ],
+      "default": "inherit"
+    },
+    {
+      "type": "select",
+      "id": "rating_text_weight",
+      "label": "Épaisseur du texte",
+      "options": [
+        { "value": "300", "label": "Light (300)" },
+        { "value": "400", "label": "Regular (400)" },
+        { "value": "500", "label": "Medium (500)" },
+        { "value": "600", "label": "Semi-Bold (600)" }
+      ],
+      "default": "400"
+    },
+    {
+      "type": "range",
+      "id": "rating_margin",
+      "min": 0,
+      "max": 50,
+      "step": 5,
+      "unit": "px",
+      "label": "Marge au-dessus de l'évaluation",
+      "default": 0
+    },
+    {
+      "type": "header",
+      "content": "📍 POSITIONNEMENT DU CONTENU"
+    },
+    {
+      "type": "range",
+      "id": "content_width",
+      "min": 300,
+      "max": 1200,
+      "step": 50,
+      "unit": "px",
+      "label": "Largeur max du contenu",
+      "default": 600
+    },
+    {
+      "type": "select",
+      "id": "content_alignment",
+      "label": "Alignement horizontal du bloc",
+      "options": [
+        { "value": "0", "label": "Gauche" },
+        { "value": "auto", "label": "Centre" },
+        { "value": "0 0 0 auto", "label": "Droite" }
+      ],
+      "default": "0"
+    },
+    {
+      "type": "select",
+      "id": "text_alignment",
+      "label": "Alignement du texte",
+      "options": [
+        { "value": "left", "label": "Gauche" },
+        { "value": "center", "label": "Centre" },
+        { "value": "right", "label": "Droite" }
+      ],
+      "default": "left"
+    },
+    {
+      "type": "range",
+      "id": "content_padding_vertical",
+      "min": 20,
+      "max": 100,
+      "step": 10,
+      "unit": "px",
+      "label": "Padding vertical",
+      "default": 60
+    },
+    {
+      "type": "range",
+      "id": "content_padding_horizontal",
+      "min": 20,
+      "max": 100,
+      "step": 10,
+      "unit": "px",
+      "label": "Padding horizontal",
+      "default": 50
+    },
+    {
+      "type": "header",
+      "content": "🎭 EFFETS TEXTE"
+    },
+    {
+      "type": "text",
+      "id": "text_shadow",
+      "label": "Ombre du texte",
+      "default": "2px 2px 4px rgba(0,0,0,0.3)",
+      "info": "Ex: 2px 2px 4px rgba(0,0,0,0.3)"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Hero Harnais Chien",
+      "category": "Image"
+    }
+  ]
+}
+{% endschema %}

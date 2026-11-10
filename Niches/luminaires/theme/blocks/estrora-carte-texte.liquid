@@ -1,0 +1,35 @@
+{%- comment -%}
+  Texte de la carte produit des pages collection — 2026-10-04.
+  Remplace les blocs natifs « titre » et « prix » de Horizon, dont la police
+  et le prix en gras ne suivaient pas la marque.
+
+  Nom en Marcellus, type en petit gris, prix en Jost. Source : le métachamp
+  `custom.nom_carte` (« Nom — Type »). S'il est vide, le bloc prend le titre
+  produit, coupé au premier « — ». Le titre produit n'est jamais modifié, car
+  il sert à Google Shopping.
+
+  Prix : « Dès » quand les variantes n'ont pas le même prix. Un prix barré
+  s'affiche seulement si un vrai prix comparé existe (gate HALAL : aucune
+  fausse réduction).
+{%- endcomment -%}
+{%- assign p = closest.product -%}
+{%- assign source = p.metafields.custom.nom_carte.value | default: p.title -%}
+{%- assign nom = source | split: ' — ' | first -%}
+{%- assign type = source | remove_first: nom | remove_first: ' — ' | strip -%}
+<div class="estrora-carte" {{ block.shopify_attributes }}>
+  <h3 class="estrora-carte__nom">{{ nom }}</h3>
+  {%- if type != blank -%}
+    <p class="estrora-carte__type">{{ type }}</p>
+  {%- endif -%}
+  <p class="estrora-carte__prix">
+    {%- if p.price_varies -%}<span class="estrora-carte__des">Dès</span> {% endif -%}
+    {%- if p.compare_at_price > p.price -%}<s>{{ p.compare_at_price | money }}</s> {% endif -%}
+    {{- p.price | money -}}
+  </p>
+</div>
+{% schema %}
+{
+  "name": "Estrora — Texte de carte",
+  "settings": []
+}
+{% endschema %}

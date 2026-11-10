@@ -1,0 +1,44 @@
+{%- comment -%}
+  Chapô de collection — rendu EN HAUT, sous le h1.
+
+  Ne rend QUE ce qui précède le premier `<h2>` de la description. Le reste
+  part en bas de page via `estrora-seo-collection`.
+
+  Remplace l'ancien bloc de texte natif, qui rendait
+  `{{ closest.collection.description }}` en entier et poussait les quatre h2
+  et ~1 400 caractères de pavé SEO au-dessus de la grille produits.
+
+  Pourquoi un bloc et pas un réglage dynamique : Shopify n'autorise qu'UN
+  filtre par source dynamique, et le découpage en demande deux
+  (`split` puis `first`).
+
+  NE PAS lui remettre la classe `estrora` : `assets/estrora.css` neutralise la
+  grille page-width de Horizon sur toute section qui contient un `.estrora`
+  (règle écrite pour les sections pleine largeur, qui posent leur marge avec
+  `.estrora-wrap`). Le chapô, lui, vit DANS la section native, à côté du h1 —
+  s'il porte la classe, le h1 perd sa marge gauche avec lui. Constaté au
+  rendu le 2026-09-14.
+
+  Depuis le 2026-10-04, le bloc porte aussi le surtitre et le h1. L'ancien bloc
+  texte natif rendait le titre dans la police grasse de Horizon, hors de la
+  marque. Le h1 est en Marcellus, et le surtitre doré donne le nombre de modèles.
+{%- endcomment -%}
+{%- assign col = closest.collection | default: collection -%}
+{%- assign chapo = col.description | split: '<h2>' | first -%}
+<header class="estrora-tetecol" {{ block.shopify_attributes }}>
+  <p class="estrora-tetecol__sur">
+    Collection · {{ col.products_count }}
+    {% if col.products_count > 1 %}modèles{% else %}modèle{% endif %}
+  </p>
+  <h1 class="estrora-tetecol__titre">{{ col.title }}</h1>
+  {%- if chapo != blank -%}
+    <div class="estrora-chapo">{{ chapo }}</div>
+  {%- endif -%}
+</header>
+{% schema %}
+{
+  "name": "Estrora — Chapô",
+  "settings": [],
+  "presets": [{"name": "Estrora — Chapô"}]
+}
+{% endschema %}

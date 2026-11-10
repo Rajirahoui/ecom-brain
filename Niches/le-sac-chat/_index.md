@@ -8,7 +8,7 @@ etape_suivante: "brancher le robot Instagram sur moments.json"
 store: le-sac-chat.com
 pilote_operationnel: "vault Obsidian Google (robot quotidien : article, backlink, Pinterest, Instagram)"
 marche: FR
-updated: 2026-09-11
+updated: 2026-10-19
 tags: [niche, chat, instagram, contenu]
 ---
 

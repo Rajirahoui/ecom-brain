@@ -1,0 +1,145 @@
+{%- comment -%}
+  Carrousel d'avis, posé juste au-dessus de « Le rendu, chez vous ».
+  Tout vient des métachamps produit : sans `custom.avis_liste`, la section n'existe
+  pas. Aucun avis n'est écrit dans le thème.
+  La ligne d'origine des avis a ete retiree sur demande de Raji le 2026-09-09.
+  Le metachamp `custom.avis_source` existe toujours et porte le texte : il suffit
+  de remettre le paragraphe pour la reafficher.
+  Ni pays ni date sur les cartes, et pas de rappel de la note : les deux chiffres
+  sont déjà au-dessus du titre, en haut de fiche. Demande de Raji, 2026-09-09.
+  Trois avis au plus, les trois premiers de la liste : les suivants vont dans
+  « Avis clients », en bas de fiche (blocks/estrora-avis-liste). Chaque carte porte la
+  note de son avis (`note`, 5 par défaut). Demande de Raji, 2026-10-07.
+{%- endcomment -%}
+{%- comment -%}
+  Les avis marqués `"carrousel": true` dans la liste ; sans marque, les trois premiers.
+  Les autres vont dans « Avis clients », en bas de fiche (2026-10-07).
+{%- endcomment -%}
+{%- assign avis_tous = product.metafields.custom.avis_liste.value -%}
+{%- assign avis = avis_tous | where: 'carrousel' -%}
+{%- if avis.size == 0 -%}{%- assign avis = avis_tous -%}{%- endif -%}
+{%- if avis and avis.size > 0 -%}
+  <section class="estrora estrora-temo" id="estrora-temoignages" {{ block.shopify_attributes }}>
+    <div class="estrora-wrap">
+      <div class="estrora-temo__tete">
+        <div>
+          <h2>{{ block.settings.titre }}</h2>
+        </div>
+        {%- if avis.size > 1 -%}
+          <div class="estrora-temo__fleches" hidden>
+            <button type="button" class="estrora-temo__fleche" data-pas="-1" aria-label="Avis précédent">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4 7 12l8 8"/></svg>
+            </button>
+            <button type="button" class="estrora-temo__fleche" data-pas="1" aria-label="Avis suivant">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l8 8-8 8"/></svg>
+            </button>
+          </div>
+        {%- endif -%}
+      </div>
+
+      <ul class="estrora-temo__piste">
+        {%- for a in avis limit: 3 -%}
+          {%- assign n = a.note | default: 5 -%}
+          <li class="estrora-temo__carte">
+            <div class="estrora-temo__entete">
+              <span class="estrora-note__etoiles estrora-temo__etoiles" role="img" aria-label="{{ n }} sur 5">
+                <span class="estrora-note__couche">
+                  {%- for i in (1..5) -%}{% render 'estrora-etoile' %}{%- endfor -%}
+                </span>
+                <span class="estrora-note__couche estrora-note__couche--plein" style="width:{{ n | times: 20 }}%">
+                  {%- for i in (1..5) -%}{% render 'estrora-etoile' %}{%- endfor -%}
+                </span>
+              </span>
+              {%- if block.settings.badge != blank and a.verifie != false -%}
+                <span class="estrora-temo__badge">{{ block.settings.badge }}</span>
+              {%- endif -%}
+            </div>
+            <blockquote>{{ a.texte | escape }}</blockquote>
+            {%- comment -%} Photo d'un acheteur, carree, sous l'avis, sans legende (Raji :
+              « on le sait deja »). URL des Fichiers Shopify posee par
+              build-media/preparer_avis_photos.py. 2026-10-21. {%- endcomment -%}
+            {%- if a.photo != blank -%}
+              {%- assign p = a.photo | escape -%}
+              <div class="estrora-temo__photo">
+                <img src="{{ p }}&width=600"
+                     srcset="{{ p }}&width=400 400w, {{ p }}&width=600 600w, {{ p }}&width=800 800w"
+                     sizes="(max-width: 620px) 82vw, (max-width: 900px) 68vw, 380px"
+                     width="600" height="600" loading="lazy" alt="Photo d'un acheteur">
+              </div>
+            {%- endif -%}
+          </li>
+        {%- endfor -%}
+      </ul>
+
+      {%- if avis.size > 1 -%}
+        <div class="estrora-temo__points" role="tablist" aria-label="Avis">
+          {%- for a in avis limit: 3 -%}
+            <button type="button" class="estrora-temo__point" data-i="{{ forloop.index0 }}"
+                    aria-label="Avis {{ forloop.index }}"></button>
+          {%- endfor -%}
+        </div>
+      {%- endif -%}
+
+    </div>
+  </section>
+
+  <script>
+  (function(){
+    var sec = document.getElementById('estrora-temoignages');
+    if (!sec) return;
+    var piste = sec.querySelector('.estrora-temo__piste');
+    var points = [].slice.call(sec.querySelectorAll('.estrora-temo__point'));
+    var fleches = sec.querySelector('.estrora-temo__fleches');
+    var cartes = [].slice.call(sec.querySelectorAll('.estrora-temo__carte'));
+    if (!piste || !cartes.length) return;
+
+    // Les fleches ne servent que si la piste deborde. A trois cartes sur un grand
+    // ecran elles ne debordent pas : on les laisse cachees plutot que d'offrir un
+    // bouton qui ne fait rien.
+    function debordement(){ return piste.scrollWidth - piste.clientWidth > 4; }
+    function majFleches(){ if (fleches) fleches.hidden = !debordement(); }
+
+    function actif(){
+      var g = piste.scrollLeft, best = 0, ecart = Infinity;
+      cartes.forEach(function(c, i){
+        var d = Math.abs(c.offsetLeft - piste.offsetLeft - g);
+        if (d < ecart) { ecart = d; best = i; }
+      });
+      return best;
+    }
+    function majPoints(){
+      var i = actif();
+      points.forEach(function(p, j){
+        p.classList.toggle('est-actif', j === i);
+        p.setAttribute('aria-current', j === i ? 'true' : 'false');
+      });
+    }
+    function aller(i){
+      i = Math.max(0, Math.min(cartes.length - 1, i));
+      piste.scrollTo({ left: cartes[i].offsetLeft - piste.offsetLeft, behavior: 'smooth' });
+    }
+
+    points.forEach(function(p){ p.addEventListener('click', function(){ aller(+p.dataset.i); }); });
+    sec.querySelectorAll('.estrora-temo__fleche').forEach(function(b){
+      b.addEventListener('click', function(){ aller(actif() + (+b.dataset.pas)); });
+    });
+
+    var tempo;
+    piste.addEventListener('scroll', function(){
+      clearTimeout(tempo); tempo = setTimeout(majPoints, 80);
+    }, { passive: true });
+    addEventListener('resize', function(){ majFleches(); majPoints(); }, { passive: true });
+    majFleches(); majPoints();
+  })();
+  </script>
+{%- endif -%}
+{% schema %}
+{
+  "name": "Estrora — témoignages",
+  "settings": [
+    {"type":"text","id":"titre","label":"Titre","default":"Ce que les acheteurs en pensent"},
+    {"type":"text","id":"badge","label":"Badge de carte","default":"Avis vérifié"}
+  ],
+  "presets": [{"name":"Estrora — témoignages"}]
+}
+{% endschema %}

@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>5 étapes simples pour garder votre chat calme pendant le voyage | Le Sac Chat</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&family=Poppins:wght@400;500;600&display=block" rel="stylesheet">
+<style>
+  /* Palette relevée sur le-sac-chat.com le 2026-11-01 */
+  :root {
+    --nuit: #48456e;      /* bandeau du haut du site */
+    --corail: #f7888a;    /* boutons */
+    --corail-fonce: #e06a6c;
+    --rose: #faedeb;      /* fonds de section */
+    --creme: #f9f4f3;
+    --encre: #1f1d24;     /* texte du site */
+    --gris: #6b6875;
+  }
+  @page { size: 6in 9in; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #fff; }
+  body {
+    font-family: "Poppins", sans-serif;
+    font-size: 9.6pt;
+    line-height: 1.6;
+    color: var(--encre);
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .page {
+    width: 6in; height: 9in;
+    position: relative;
+    overflow: hidden;
+    page-break-after: always;
+    break-after: page;
+    padding: 0.62in 0.6in 0.7in;
+  }
+  .page:last-child { page-break-after: auto; break-after: auto; }
+  h1, h2, h3, .titre { font-family: "Quicksand", sans-serif; font-weight: 700; line-height: 1.2; }
+  h2 { font-size: 20pt; color: var(--nuit); margin-bottom: 0.14in; }
+  h3 { font-size: 11.5pt; color: var(--nuit); margin: 0.2in 0 0.06in; }
+  p { margin-bottom: 0.1in; }
+  strong { font-weight: 600; }
+  ul, ol { margin: 0 0 0.1in 0.2in; }
+  li { margin-bottom: 0.055in; padding-left: 0.03in; }
+  ol li::marker { color: var(--corail-fonce); font-weight: 600; }
+  ul li::marker { color: var(--corail); }
+
+  /* Pied de page */
+  .pied {
+    position: absolute; left: 0.6in; right: 0.6in; bottom: 0.32in;
+    display: flex; justify-content: space-between; align-items: center;
+    font-family: "Quicksand", sans-serif; font-size: 7.5pt; color: var(--gris);
+    border-top: 0.5pt solid #e6dcda; padding-top: 0.07in;
+  }
+  .pied img { height: 0.17in; }
+
+  /* Couverture */
+  .couverture { padding: 0; }
+  .couverture img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+  /* Encadrés : un filet, pas de carte arrondie */
+  .encadre {
+    border-left: 2.5pt solid var(--corail);
+    background: var(--rose);
+    padding: 0.11in 0.15in;
+    margin: 0.14in 0;
+  }
+  .encadre .titre { font-size: 9pt; text-transform: uppercase; letter-spacing: 0.06em; color: var(--corail-fonce); margin-bottom: 0.04in; }
+  .encadre p:last-child, .encadre ul:last-child { margin-bottom: 0; }
+  .alerte { border-left-color: var(--nuit); background: #efeef4; }
+  .alerte .titre { color: var(--nuit); }
+
+  /* Ouverture d'étape */
+  .ouverture { padding: 0; background: var(--rose); }
+  .ouverture .photo { height: 4.85in; width: 100%; object-fit: cover; display: block; }
+  .ouverture .texte { padding: 0.32in 0.6in 0; }
+  .ouverture .num {
+    font-family: "Quicksand", sans-serif; font-weight: 700; font-size: 8.5pt;
+    letter-spacing: 0.16em; text-transform: uppercase; color: var(--corail-fonce);
+  }
+  .ouverture h2 { font-size: 23pt; margin: 0.06in 0 0.12in; }
+  .ouverture .quand { font-size: 9pt; color: var(--gris); margin-bottom: 0.1in; }
+  .ouverture .chapo { font-size: 10.2pt; }
+
+  /* Pages intérieures */
+  .rubrique { font-family: "Quicksand", sans-serif; font-weight: 700; font-size: 8pt; letter-spacing: 0.14em; text-transform: uppercase; color: var(--corail-fonce); margin-bottom: 0.08in; }
+
+  /* Sommaire */
+  .sommaire { list-style: none; margin: 0.12in 0 0; }
+  .sommaire li { display: flex; align-items: baseline; gap: 0.12in; padding: 0.075in 0; border-bottom: 0.5pt solid #e6dcda; margin: 0; }
+  .sommaire .n { font-family: "Quicksand", sans-serif; font-weight: 700; color: var(--corail-fonce); width: 0.28in; font-size: 13pt; }
+  .sommaire .t { flex: 1; font-family: "Quicksand", sans-serif; font-weight: 600; font-size: 11pt; color: var(--nuit); }
+  .sommaire .p { color: var(--gris); font-size: 9pt; }
+
+  /* Checklist */
+  .check { list-style: none; margin: 0 0 0.14in 0; }
+  .check li { position: relative; padding-left: 0.24in; margin-bottom: 0.05in; }
+  .check li::before { content: ""; position: absolute; left: 0; top: 0.035in; width: 0.12in; height: 0.12in; border: 1pt solid var(--nuit); border-radius: 2pt; }
+  .check-bloc h3 { margin-top: 0.12in; padding-bottom: 0.04in; border-bottom: 1pt solid var(--corail); }
+
+  /* Tableau des règles */
+  table { width: 100%; border-collapse: collapse; font-size: 8.6pt; margin: 0.1in 0 0.12in; }
+  th { font-family: "Quicksand", sans-serif; text-align: left; color: #fff; background: var(--nuit); padding: 0.06in 0.08in; font-size: 8.8pt; }
+  td { padding: 0.07in 0.08in; vertical-align: top; border-bottom: 0.5pt solid #e6dcda; }
+  td:first-child { font-weight: 600; color: var(--nuit); width: 1.15in; }
+
+  /* Dernière page */
+  .fin { background: var(--nuit); color: #fff; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 0.9in 0.75in; }
+  .fin .logo-blanc { width: 2.6in; margin-bottom: 0.35in; }
+  .fin p { color: #e9e7f2; font-size: 10pt; }
+  .fin .bouton { display: inline-block; margin: 0.25in 0 0.4in; background: var(--corail); color: #fff; font-family: "Quicksand", sans-serif; font-weight: 700; font-size: 11pt; padding: 0.12in 0.32in; border-radius: 999px; text-decoration: none; }
+  .fin .mentions { font-size: 7.4pt; color: #bdbad0; line-height: 1.55; max-width: 4.2in; }
+</style>
+</head>
+<body>
+
+<!-- 1. Couverture -->
+<section class="page couverture">
+  <img src="images/couverture.jpg" alt="5 étapes simples pour garder votre chat calme pendant le voyage">
+</section>
+
+<!-- 2. Avant de commencer -->
+<section class="page">
+  <div class="rubrique">Avant de commencer</div>
+  <h2>Un voyage, ça se prépare avec lui</h2>
+  <p>Votre chat aime ses habitudes. Un voyage les bouscule toutes d'un coup : un sac fermé, des bruits, des odeurs inconnues, un trajet qui dure.</p>
+  <p>La bonne nouvelle, c'est qu'un chat s'habitue. Avec quelques jours de préparation et les bons gestes le jour du départ, la plupart des trajets se passent dans le calme.</p>
+  <p>Ce guide suit l'ordre du voyage, de la maison à l'arrivée. Il répond aux questions que les propriétaires de chats se posent le plus souvent avant de partir :</p>
+  <ul>
+    <li>comment le faire entrer dans son sac sans se faire griffer ;</li>
+    <li>que faire s'il miaule ou vomit en voiture ;</li>
+    <li>peut-on lui donner un calmant ;</li>
+    <li>comment lui mettre un harnais ;</li>
+    <li>quelles règles en train, en avion et à l'étranger.</li>
+  </ul>
+  <div class="encadre">
+    <div class="titre">À garder sous la main</div>
+    <p>La checklist de la page 15 s'imprime : cochez chaque ligne la veille du départ, rien ne sera oublié.</p>
+  </div>
+  <ol class="sommaire">
+    <li><span class="n">1</span><span class="t">Faire du sac son endroit à lui</span><span class="p">p. 3</span></li>
+    <li><span class="n">2</span><span class="t">Le faire entrer sans bagarre</span><span class="p">p. 5</span></li>
+    <li><span class="n">3</span><span class="t">Préparer le trajet</span><span class="p">p. 7</span></li>
+    <li><span class="n">4</span><span class="t">Pendant le trajet</span><span class="p">p. 10</span></li>
+    <li><span class="n">5</span><span class="t">L'arrivée</span><span class="p">p. 13</span></li>
+  </ol>
+  <div class="pied"><img src="images/logo-noir.png" alt="Le Sac Chat"><span>2</span></div>
+</section>
+
+<!-- 3. Étape 1 : ouverture -->
+<section class="page ouverture">
+  <img class="photo" src="images/etape-1.jpg" alt="">
+  <div class="texte">
+    <div class="num">Étape 1</div>
+    <h2>Faire du sac son endroit à lui</h2>
+    <div class="quand">À commencer 2 à 3 semaines avant le départ</div>
+    <p class="chapo">Un chat qui ne voit son sac que le jour du vétérinaire l'associe vite à un mauvais moment. Le but de cette étape : qu'il y entre de lui-même, comme dans un coin de la maison.</p>
+  </div>
+</section>
+
+<!-- 4. Étape 1 : contenu -->
+<section class="page">
+  <div class="rubrique">Étape 1 · Faire du sac son endroit à lui</div>
+  <h3>Les cinq gestes, dans l'ordre</h3>
+  <ol>
+    <li><strong>Laissez le sac ouvert</strong> dans une pièce où votre chat passe du temps, à hauteur du sol. Rangé au garage, il redevient un objet étranger.</li>
+    <li><strong>Mettez dedans un plaid ou un vieux pull</strong> qui porte votre odeur. C'est le premier repère rassurant.</li>
+    <li><strong>Glissez-y une friandise ou son jouet préféré</strong>, puis laissez-le explorer seul, à son rythme.</li>
+    <li><strong>Quand il y entre facilement, fermez la porte quelques secondes</strong>, donnez une friandise, rouvrez. Allongez la durée jour après jour.</li>
+    <li><strong>Portez le sac dans la maison</strong>, puis faites un tour de voiture de 5 minutes, sans destination. Au retour, rouvrez et récompensez.</li>
+  </ol>
+  <div class="encadre">
+    <div class="titre">Le bon réflexe</div>
+    <p>Récompensez chaque petit progrès : une friandise quand il entre, une autre quand il se couche dans le sac. Il retient que le sac annonce de bonnes choses.</p>
+  </div>
+  <h3>Bien choisir son sac</h3>
+  <ul>
+    <li><strong>La bonne taille :</strong> il doit pouvoir se tenir debout et se retourner. Trop grand, il glisse à chaque virage.</li>
+    <li><strong>De l'air de plusieurs côtés :</strong> des aérations en filet évitent qu'il ait trop chaud.</li>
+    <li><strong>Un fond rigide :</strong> il ne s'affaisse pas sous son poids, votre chat se sent stable.</li>
+    <li><strong>Une ouverture par le dessus :</strong> c'est la plus simple pour un chat qui résiste (voir étape 2).</li>
+    <li><strong>Une attache intérieure :</strong> elle se fixe au harnais et l'empêche de s'échapper quand vous ouvrez.</li>
+  </ul>
+  <div class="pied"><img src="images/logo-noir.png" alt="Le Sac Chat"><span>4</span></div>
+</section>
+
+<!-- 5. Étape 2 : ouverture -->
+<section class="page ouverture">
+  <img class="photo" src="images/etape-2.jpg" alt="">
+  <div class="texte">
+    <div class="num">Étape 2</div>
+    <h2>Le faire entrer sans bagarre</h2>
+    <div class="quand">Le jour du départ</div>
+    <p class="chapo">Votre chat lit votre tension. Des gestes lents, une voix basse et une pièce fermée font plus que la force. Voici trois méthodes, de la plus douce à celle pour les chats qui griffent.</p>
+  </div>
+</section>
+
+<!-- 6. Étape 2 : contenu -->
+<section class="page">
+  <div class="rubrique">Étape 2 · Le faire entrer sans bagarre</div>
+  <h3>Avant tout : fermez la pièce</h3>
+  <p>Sortez le sac et fermez les portes avant d'aller chercher votre chat. Vous évitez la course-poursuite sous le lit, qui stresse tout le monde pour le reste de la journée.</p>
+  <h3>Méthode 1 : il entre seul</h3>
+  <p>Si l'étape 1 a été faite, posez une friandise au fond du sac ouvert et attendez. Fermez calmement quand il est entré.</p>
+  <h3>Méthode 2 : le sac debout</h3>
+  <p>Posez le sac à la verticale, ouverture vers le haut. Prenez votre chat d'une main sous le torse, de l'autre sous l'arrière-train, et faites-le descendre <strong>les pattes arrière en premier</strong>. Dans ce sens, il n'a aucune prise pour se retenir aux bords. Refermez, puis reposez le sac à plat doucement.</p>
+  <h3>Méthode 3 : la serviette, pour le chat qui griffe</h3>
+  <p>Enveloppez votre chat dans une grande serviette, tête dehors, pattes à l'intérieur. Posez-le ainsi dans le sac par l'ouverture du dessus, puis retirez la serviette ou laissez-la dedans s'il s'y blottit.</p>
+  <div class="encadre alerte">
+    <div class="titre">S'il se débat</div>
+    <p>Arrêtez. Laissez-le se calmer dix minutes seul dans la pièce fermée, puis recommencez avec la méthode suivante. Un passage en force marque le chat pour les prochains voyages.</p>
+  </div>
+  <div class="encadre">
+    <div class="titre">Astuce</div>
+    <p>Mettez-lui son harnais <strong>avant</strong> de le faire entrer, et accrochez-le à l'attache intérieure du sac. À l'ouverture, il ne peut pas filer.</p>
+  </div>
+  <div class="pied"><img src="images/logo-noir.png" alt="Le Sac Chat"><span>6</span></div>
+</section>
+
+<!-- 7. Étape 3 : ouverture -->
+<section class="page ouverture">
+  <img class="photo" src="images/etape-3.jpg" alt="">
+  <div class="texte">
+    <div class="num">Étape 3</div>
+    <h2>Préparer le trajet</h2>
+    <div class="quand">La veille et le matin du départ</div>
+    <p class="chapo">Un repas bien placé, un harnais qu'il connaît, les bons papiers et un sac bien garni : c'est ce qui évite la plupart des mauvaises surprises en route.</p>
+  </div>
+</section>
+
+<!-- 8. Étape 3 : repas, litière, calmants -->
+<section class="page">
+  <div class="rubrique">Étape 3 · Préparer le trajet</div>
+  <h3>Le repas : léger, et quelques heures avant</h3>
+  <p>Un chat qui voyage l'estomac plein risque davantage de vomir. Donnez-lui un repas léger quelques heures avant le départ, et laissez l'eau à disposition jusqu'au bout. Pour un chaton, un chat âgé ou malade, demandez à votre vétérinaire le bon délai.</p>
+  <h3>La litière : juste avant de partir</h3>
+  <p>Proposez-lui sa litière avant de le mettre dans le sac. Garnissez le fond du sac d'une alèse absorbante sous son plaid : en cas de petit accident, il reste au sec.</p>
+  <h3>Les calmants : jamais sans votre vétérinaire</h3>
+  <p>Ne donnez jamais à votre chat un médicament prévu pour les humains : plusieurs sont toxiques pour lui, même en petite quantité. Si votre chat est très anxieux en voyage, parlez-en à votre vétérinaire : lui seul peut prescrire ce qui convient à son âge et à sa santé.</p>
+  <p>Les sprays aux phéromones apaisantes, vendus en animalerie et en pharmacie, aident certains chats à se détendre. Vaporisez-les dans le sac un quart d'heure avant d'y installer votre chat, jamais sur lui.</p>
+  <div class="encadre">
+    <div class="titre">Le plus efficace reste gratuit</div>
+    <p>Un sac qu'il connaît (étape 1), son plaid, votre voix. Ce sont ses repères qui le calment le plus durablement.</p>
+  </div>
+  <div class="pied"><img src="images/logo-noir.png" alt="Le Sac Chat"><span>8</span></div>
+</section>
+
+<!-- 9. Étape 3 : harnais, papiers, sac -->
+<section class="page">
+  <div class="rubrique">Étape 3 · Préparer le trajet</div>
+  <h3>Comment mettre un harnais à son chat</h3>
+  <ol>
+    <li>Choisissez un harnais pour chat, en H ou en gilet. Un collier seul ne le retient pas : il peut s'en dégager.</li>
+    <li>Passez la boucle autour du cou, puis la sangle sous le ventre, juste derrière les pattes avant, et clipsez.</li>
+    <li>Réglez : vous devez pouvoir glisser deux doigts sous chaque sangle, pas plus.</li>
+    <li>Habituez-le à la maison plusieurs jours avant : quelques minutes à la fois, avec une friandise, en le surveillant.</li>
+  </ol>
+  <p>Pendant le voyage, il garde son harnais dans le sac. Vous pouvez ainsi le tenir en laisse à chaque fois que vous ouvrez.</p>
+  <h3>Les papiers</h3>
+  <ul>
+    <li><strong>En France :</strong> son carnet de santé, et votre chat doit être identifié (puce électronique).</li>
+    <li><strong>Pour l'Union européenne :</strong> puce, vaccin contre la rage valide et passeport européen pour animal, délivré par le vétérinaire. La puce doit être posée <strong>avant</strong> le vaccin. Prévoyez ces démarches plusieurs semaines à l'avance.</li>
+    <li><strong>Hors Union européenne :</strong> chaque pays a ses règles, souvent plus longues. Renseignez-vous auprès de son ambassade.</li>
+  </ul>
+  <h3>Ce qu'on met dans son sac à lui</h3>
+  <p>Son plaid, une alèse de rechange, quelques friandises, une gamelle pliable et une petite bouteille d'eau, des sachets et des lingettes, sa laisse.</p>
+  <div class="pied"><img src="images/logo-noir.png" alt="Le Sac Chat"><span>9</span></div>
+</section>
+
+<!-- 10. Étape 4 : ouverture -->
+<section class="page ouverture">
+  <img class="photo" src="images/etape-4.jpg" alt="">
+  <div class="texte">
+    <div class="num">Étape 4</div>
+    <h2>Pendant le trajet</h2>
+    <div class="quand">En voiture, en train, en avion</div>
+    <p class="chapo">Un sac bien fixé, un peu de pénombre et une voix calme : votre chat se sent à l'abri. Voici les gestes et les règles pour chaque moyen de transport.</p>
+  </div>
+</section>
+
+<!-- 11. Étape 4 : voiture -->
+<section class="page">
+  <div class="rubrique">Étape 4 · Pendant le trajet</div>
+  <h2>En voiture</h2>
+  <ul>
+    <li><strong>Le sac est toujours attaché.</strong> Passez la ceinture de sécurité dans les sangles du sac, ou calez-le au sol derrière le siège passager. Un chat libre dans l'habitacle peut se glisser sous les pédales.</li>
+    <li><strong>Couvrez une partie du sac</strong> d'un linge léger. Il voit moins de mouvement et se sent caché. Gardez toujours des aérations dégagées.</li>
+    <li><strong>Une température douce</strong>, pas de courant d'air sur lui, la musique basse.</li>
+    <li><strong>S'il miaule,</strong> parlez-lui doucement et ne le sortez pas du sac. Les miaulements du départ s'arrêtent souvent une fois la route bien installée.</li>
+    <li><strong>Sur un long trajet,</strong> faites une pause toutes les deux heures environ. Fermez portes et fenêtres avant d'ouvrir le sac, proposez-lui de l'eau.</li>
+  </ul>
+  <div class="encadre alerte">
+    <div class="titre">Jamais seul dans une voiture garée</div>
+    <p>Même par temps doux, l'habitacle d'une voiture au soleil chauffe très vite. Même pour cinq minutes, votre chat vient avec vous.</p>
+  </div>
+  <div class="encadre">
+    <div class="titre">Les signes qui doivent vous faire arrêter</div>
+    <p>Il halète bouche ouverte, bave beaucoup ou vomit plusieurs fois ? Arrêtez-vous à l'ombre, aérez, proposez de l'eau. Si ça ne passe pas, appelez un vétérinaire.</p>
+  </div>
+  <div class="pied"><img src="images/logo-noir.png" alt="Le Sac Chat"><span>11</span></div>
+</section>
+
+<!-- 12. Étape 4 : train et avion -->
+<section class="page">
+  <div class="rubrique">Étape 4 · Pendant le trajet</div>
+  <h2>En train</h2>
+  <ul>
+    <li>Avec la SNCF, un chat de <strong>moins de 6 kg</strong> voyage dans un sac fermé de <strong>45 x 30 x 25 cm maximum</strong>. Il reste dans son sac pendant tout le trajet.</li>
+    <li>Il lui faut son propre billet. Le prix change selon le train : vérifiez-le dans l'application SNCF Connect au moment de réserver. Au-delà de 6 kg, les conditions sont différentes : renseignez-vous avant.</li>
+    <li>Choisissez une place en bout de voiture, plus calme, et gardez le sac à vos pieds, loin du passage.</li>
+  </ul>
+  <h2 style="margin-top:0.22in">En avion</h2>
+  <ul>
+    <li>Air France accepte un chat en cabine jusqu'à <strong>8 kg, sac compris</strong>. Le sac, souple et fermé, reste sous le siège devant vous pendant tout le vol.</li>
+    <li><strong>Réservez sa place tôt :</strong> le nombre d'animaux par vol est limité. Certaines compagnies à bas prix n'acceptent pas les chats en cabine.</li>
+    <li>Chaque compagnie fixe ses dimensions de sac et son tarif. <strong>Vérifiez-les avant d'acheter le sac.</strong></li>
+    <li>Au contrôle de sûreté, le sac passe aux rayons X sans lui : vous traversez le portique avec votre chat dans les bras. Son harnais et sa laisse sont alors indispensables.</li>
+  </ul>
+  <div class="pied"><img src="images/logo-noir.png" alt="Le Sac Chat"><span>12</span></div>
+</section>
+
+<!-- 13. Étape 5 : ouverture -->
+<section class="page ouverture">
+  <img class="photo" src="images/etape-5.jpg" alt="">
+  <div class="texte">
+    <div class="num">Étape 5</div>
+    <h2>L'arrivée</h2>
+    <div class="quand">Les premières heures sur place</div>
+    <p class="chapo">Un lieu inconnu, c'est des centaines d'odeurs nouvelles d'un coup. Donnez-lui une seule pièce pour commencer, et laissez-le décider quand il sort du sac.</p>
+  </div>
+</section>
+
+<!-- 14. Étape 5 : contenu + checklist -->
+<section class="page">
+  <div class="rubrique">Étape 5 · L'arrivée</div>
+  <ol>
+    <li><strong>Préparez une pièce calme</strong> avant de le libérer : litière, eau, gamelle, une cachette.</li>
+    <li><strong>Posez le sac au sol et ouvrez-le.</strong> Laissez-le sortir seul, même si ça prend une heure.</li>
+    <li><strong>Gardez portes et fenêtres fermées</strong> les premiers jours. Dans un lieu qu'il ne connaît pas, un chat peut chercher à fuir.</li>
+    <li><strong>Ouvrez le reste du logement petit à petit</strong>, pièce par pièce.</li>
+    <li><strong>Laissez le sac ouvert dans un coin.</strong> Il sent la maison : beaucoup de chats y retournent pour dormir.</li>
+  </ol>
+  <div class="encadre">
+    <div class="titre">S'il mange peu</div>
+    <p>C'est courant le premier jour. S'il ne mange rien du tout pendant plus de 24 heures, appelez un vétérinaire.</p>
+  </div>
+  <p>Pour le retour, même routine : sac sorti la veille, repas léger, litière avant de partir.</p>
+  <div class="pied"><img src="images/logo-noir.png" alt="Le Sac Chat"><span>14</span></div>
+</section>
+
+<!-- 15. Checklist -->
+<section class="page check-bloc">
+  <div class="rubrique">À imprimer</div>
+  <h2>La checklist du départ</h2>
+  <h3>2 à 3 semaines avant</h3>
+  <ul class="check">
+    <li>Sac ouvert dans une pièce de vie, avec son plaid</li>
+    <li>Premiers essais porte fermée, avec friandises</li>
+    <li>Un petit tour de voiture de 5 minutes</li>
+    <li>Harnais essayé à la maison, quelques minutes par jour</li>
+    <li>Vétérinaire : passeport et vaccin si voyage à l'étranger</li>
+  </ul>
+  <h3>La veille</h3>
+  <ul class="check">
+    <li>Billet de votre chat réservé, règles de la compagnie vérifiées</li>
+    <li>Sac garni : alèse, plaid, friandises</li>
+    <li>Son sac à lui : gamelle pliable, eau, sachets, lingettes, laisse</li>
+    <li>Carnet de santé ou passeport dans votre bagage à main</li>
+  </ul>
+  <h3>Le jour du départ</h3>
+  <ul class="check">
+    <li>Repas léger quelques heures avant</li>
+    <li>Litière proposée juste avant de partir</li>
+    <li>Portes fermées, harnais mis, chat dans le sac</li>
+    <li>Sac attaché dans la voiture ou à vos pieds</li>
+  </ul>
+  <h3>À l'arrivée</h3>
+  <ul class="check">
+    <li>Une pièce calme prête, fenêtres fermées</li>
+    <li>Sac ouvert au sol, il sort quand il veut</li>
+  </ul>
+  <div class="pied"><img src="images/logo-noir.png" alt="Le Sac Chat"><span>15</span></div>
+</section>
+
+<!-- 16. Règles en bref -->
+<section class="page">
+  <div class="rubrique">Mémo</div>
+  <h2>Les règles en bref</h2>
+  <table>
+    <tr><th>Transport</th><th>Ce qu'il faut savoir</th></tr>
+    <tr><td>Voiture</td><td>Sac toujours attaché. Pause toutes les 2 heures environ. Jamais seul dans la voiture garée.</td></tr>
+    <tr><td>Train SNCF</td><td>Moins de 6 kg, sac fermé de 45 x 30 x 25 cm maximum. Billet animal à acheter, prix selon le train.</td></tr>
+    <tr><td>Avion, cabine</td><td>Air France : 8 kg maximum sac compris, sac souple sous le siège. Dimensions et tarif propres à chaque compagnie. Réserver tôt.</td></tr>
+    <tr><td>Union européenne</td><td>Puce, vaccin contre la rage valide, passeport européen. La puce avant le vaccin.</td></tr>
+    <tr><td>Hors UE</td><td>Règles propres à chaque pays. Se renseigner auprès de l'ambassade, plusieurs mois avant.</td></tr>
+  </table>
+  <div class="encadre alerte">
+    <div class="titre">Les règles changent</div>
+    <p>Ces informations ont été vérifiées en novembre 2026. Les transporteurs les modifient parfois : confirmez-les auprès de la SNCF ou de votre compagnie avant chaque voyage.</p>
+  </div>
+  <p style="font-size:8.4pt;color:var(--gris)">Ce guide donne des conseils généraux. Pour un chaton, un chat âgé, malade ou très anxieux, demandez l'avis de votre vétérinaire.</p>
+  <div class="pied"><img src="images/logo-noir.png" alt="Le Sac Chat"><span>16</span></div>
+</section>
+
+<!-- 17. Fin -->
+<section class="page fin">
+  <img class="logo-blanc" src="images/logo-blanc.png" alt="Le Sac Chat">
+  <p>Des sacs de transport ventilés, à fond rigide, pensés pour que votre chat voyage au calme, du chaton au grand chat de 10 kg.</p>
+  <a class="bouton" href="https://le-sac-chat.com/">Trouver le sac de mon chat</a>
+  <p class="mentions">le-sac-chat.com<br>Livraison gratuite · Retours gratuits</p>
+</section>
+
+</body>
+</html>

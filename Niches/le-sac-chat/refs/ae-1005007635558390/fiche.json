@@ -1,0 +1,112 @@
+{
+  "plateforme": "aliexpress",
+  "id": "1005007635558390",
+  "titre": "Valise de chariot portative Extra Large pour animaux de compagnie, boîtier de chariot détachable pour chien, grand sac pliable pour animaux de compagnie, sac de transport de voyage pour chat",
+  "prix": "63,39€",
+  "prix_barre": "",
+  "vendeur": "",
+  "specs": [
+    {
+      "nom": "Taille de race",
+      "valeurs": [
+        "Grandes races"
+      ]
+    },
+    {
+      "nom": "Étape de vie",
+      "valeurs": [
+        "Toutes les étapes"
+      ]
+    },
+    {
+      "nom": "Produit chimique à haute préoccupation",
+      "valeurs": [
+        "Aucun"
+      ]
+    },
+    {
+      "nom": "Type d'article",
+      "valeurs": [
+        "Poussettes"
+      ]
+    },
+    {
+      "nom": "Matériau",
+      "valeurs": [
+        "nylon"
+      ]
+    },
+    {
+      "nom": "Type de fermeture",
+      "valeurs": [
+        "Fermeture éclair"
+      ]
+    },
+    {
+      "nom": "Nom de marque",
+      "valeurs": [
+        "JTPAWS"
+      ]
+    },
+    {
+      "nom": "Type D'article",
+      "valeurs": [
+        "Poussettes"
+      ]
+    },
+    {
+      "nom": "Origine",
+      "valeurs": [
+        "CN (Origine)"
+      ]
+    },
+    {
+      "nom": "CN",
+      "valeurs": [
+        "Zhejiang"
+      ]
+    },
+    {
+      "nom": "Type",
+      "valeurs": [
+        "les chats"
+      ]
+    },
+    {
+      "nom": "Color",
+      "valeurs": [
+        "Pink/Blue/Black/Grey"
+      ]
+    },
+    {
+      "nom": "Cage Size",
+      "valeurs": [
+        "44x60x39cm"
+      ]
+    },
+    {
+      "nom": "Length of Tie Rods",
+      "valeurs": [
+        "85cm"
+      ]
+    }
+  ],
+  "variantes": [
+    {
+      "nom": "Couleur",
+      "valeurs": [
+        "Grey",
+        "Black",
+        "Blue",
+        "Pink"
+      ]
+    }
+  ],
+  "url_source": "https://fr.aliexpress.com/item/1005007635558390.html",
+  "recupere_le": "2026-10-06",
+  "images": {
+    "galerie": 6,
+    "variantes": 4,
+    "description": 5
+  }
+}

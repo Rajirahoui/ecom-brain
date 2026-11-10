@@ -1,0 +1,55 @@
+{%- assign s = section.settings -%}
+<footer class="estrora estrora-pied">
+  <div class="estrora-wrap estrora-pied__haut">
+    <div class="estrora-pied__marque">
+      <span class="estrora-pied__logo">{{ s.marque }}</span>
+      <p>{{ s.baseline }}</p>
+    </div>
+    {%- for n in (1..3) -%}
+      {%- assign kt = 'col' | append: n | append: '_titre' -%}
+      {%- assign km = 'col' | append: n | append: '_menu' -%}
+      {%- assign menu = linklists[s[km]] -%}
+      {%- if s[kt] != blank -%}
+        <nav class="estrora-pied__col" aria-label="{{ s[kt] }}">
+          <h2>{{ s[kt] }}</h2>
+          <ul>
+            {%- if menu.links.size > 0 -%}
+              {%- for l in menu.links -%}<li><a href="{{ l.url }}">{{ l.title }}</a></li>{%- endfor -%}
+            {%- else -%}
+              {%- assign kl = 'col' | append: n | append: '_liens' -%}
+              {%- assign lignes = s[kl] | newline_to_br | split: '<br />' -%}
+              {%- for ligne in lignes -%}
+                {%- assign txt = ligne | strip -%}
+                {%- if txt != blank -%}<li><span>{{ txt }}</span></li>{%- endif -%}
+              {%- endfor -%}
+            {%- endif -%}
+          </ul>
+        </nav>
+      {%- endif -%}
+    {%- endfor -%}
+  </div>
+  <div class="estrora-wrap estrora-pied__bas">
+    <span>{{ s.service }}</span>
+    <span>{{ s.mentions }}</span>
+  </div>
+</footer>
+{% schema %}
+{
+  "name": "Estrora — pied",
+  "settings": [
+    {"type":"text","id":"marque","label":"Marque","default":"ESTRORA"},
+    {"type":"textarea","id":"baseline","label":"Baseline","default":"Des luminaires choisis pour leur matière, livrés en France et en Belgique."},
+    {"type":"text","id":"col1_titre","label":"Colonne 1 — titre","default":"Boutique"},
+    {"type":"link_list","id":"col1_menu","label":"Colonne 1 — menu"},
+    {"type":"textarea","id":"col1_liens","label":"Colonne 1 — texte de repli","default":"Suspensions\nAppliques murales\nLampes à poser\nPlafonniers"},
+    {"type":"text","id":"col2_titre","label":"Colonne 2 — titre","default":"Aide"},
+    {"type":"link_list","id":"col2_menu","label":"Colonne 2 — menu"},
+    {"type":"textarea","id":"col2_liens","label":"Colonne 2 — texte de repli","default":"Suivre ma commande\nPolitique d'expédition\nRetours et remboursement\nCoordonnées\nFAQ"},
+    {"type":"text","id":"col3_titre","label":"Colonne 3 — titre","default":"Informations"},
+    {"type":"link_list","id":"col3_menu","label":"Colonne 3 — menu"},
+    {"type":"textarea","id":"col3_liens","label":"Colonne 3 — texte de repli","default":"Notre maison\nConditions générales de vente\nConditions de service\nPolitique de confidentialité\nMentions légales"},
+    {"type":"text","id":"service","label":"Ligne service","default":"Service client du lundi au vendredi, de 9 h à 18 h · contact@estrora.com"},
+    {"type":"text","id":"mentions","label":"Ligne légale","default":"© 2026 Estrora · Rue des Eburons 66, Boîte 01, 4000 Liège, Belgique"}
+  ]
+}
+{% endschema %}

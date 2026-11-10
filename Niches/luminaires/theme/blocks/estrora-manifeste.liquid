@@ -1,0 +1,22 @@
+<section class="estrora estrora-manifeste" {{ block.shopify_attributes }}>
+  <div class="estrora-wrap">
+    <p class="estrora-sur">{{ block.settings.surtitre }}</p>
+    <h2>{{ block.settings.titre }}</h2>
+    <p>{{ block.settings.p1 }}</p>
+    <p>{{ block.settings.p2 }}</p>
+  </div>
+</section>
+{% schema %}
+{
+  "name": "Estrora — manifeste",
+  "settings": [
+    {"type":"text","id":"surtitre","label":"Surtitre","default":"Notre parti pris"},
+    {"type":"text","id":"titre","label":"Titre","default":"Tout commence par le format"},
+    {"type":"textarea","id":"p1","label":"Paragraphe 1",
+     "default":"Sur une photo, toutes les suspensions semblent avoir la même taille. On ne s'en rend compte qu'une fois la lampe accrochée au-dessus de sa table : trop petite, elle disparaît, trop grande, elle écrase la pièce."},
+    {"type":"textarea","id":"p2","label":"Paragraphe 2",
+     "default":"C'est pourquoi chaque fiche Estrora donne les dimensions exactes de la pièce, avec un schéma coté. La matière et la finition viennent ensuite."}
+  ],
+  "presets": [{"name":"Estrora — manifeste"}]
+}
+{% endschema %}

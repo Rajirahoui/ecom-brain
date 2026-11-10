@@ -1,0 +1,74 @@
+{%- comment -%}
+  Tuiles d'univers. Trois changements le 2026-09-10, sur le modele le-sac-chat.com :
+  1. Quatre emplacements au lieu de trois — la collection `abat-jour` est nee le meme
+     jour et n'avait pas de place.
+  2. Le libelle passe en `h3`. Le modele porte le mot-cle de chaque univers en h3 sous
+     un h2 de tete ; c'etait un `div` ici, donc invisible pour la structure de la page.
+  3. La vignette prend l'image de la collection quand elle en a une. Sans image, on
+     retombe sur le dessin CSS d'origine — les quatre tuiles montraient sinon la meme
+     lampe dessinee, ce qui ne distingue rien.
+{%- endcomment -%}
+{%- assign s = block.settings -%}
+<section class="estrora estrora-univers" {{ block.shopify_attributes }}>
+  <div class="estrora-wrap">
+    <div class="estrora-univers__tete">
+      <h2>{{ s.titre }}</h2>
+      {%- if s.lien_texte != blank -%}
+        <a class="estrora-univers__lien" href="{{ s.lien_url | default: '/collections/luminaires' }}">{{ s.lien_texte }}</a>
+      {%- endif -%}
+    </div>
+    <div class="estrora-univers__grille">
+      {%- for i in (1..4) -%}
+        {%- assign kc = 'collection' | append: i -%}
+        {%- assign kn = 'note' | append: i -%}
+        {%- assign col = collections[s[kc]] -%}
+        {%- if col != blank and col.handle -%}
+          <a class="e-card" href="{{ col.url }}">
+            <div class="e-card__cadre">
+              {%- if col.image -%}
+                <img class="e-card__photo"
+                     src="{{ col.image | image_url: width: 700 }}"
+                     srcset="{{ col.image | image_url: width: 400 }} 400w,
+                             {{ col.image | image_url: width: 700 }} 700w"
+                     sizes="(max-width: 760px) 45vw, 23vw"
+                     width="{{ col.image.width }}" height="{{ col.image.height }}"
+                     alt="{{ col.image.alt | default: col.title | escape }}"
+                     loading="lazy" decoding="async">
+              {%- else -%}
+                <div class="e-card__glow" aria-hidden="true"></div>
+                <div class="e-card__art" aria-hidden="true">
+                  <div class="e-card__cordon"></div>
+                  <div class="e-card__dome"></div>
+                  <div class="e-card__levre"></div>
+                </div>
+              {%- endif -%}
+            </div>
+            <div>
+              <h3 class="e-card__label">{{ col.title }}</h3>
+              {%- if s[kn] != blank -%}<div class="e-card__note">{{ s[kn] }}</div>{%- endif -%}
+            </div>
+          </a>
+        {%- endif -%}
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+{% schema %}
+{
+  "name": "Estrora — univers",
+  "settings": [
+    {"type":"text","id":"titre","label":"Titre","default":"Nos univers"},
+    {"type":"text","id":"lien_texte","label":"Lien","default":"Voir tout le catalogue"},
+    {"type":"url","id":"lien_url","label":"URL du lien"},
+    {"type":"collection","id":"collection1","label":"Collection 1"},
+    {"type":"text","id":"note1","label":"Note 1","default":"Au mur, sans encombrer"},
+    {"type":"collection","id":"collection2","label":"Collection 2"},
+    {"type":"text","id":"note2","label":"Note 2","default":"Au-dessus de la table"},
+    {"type":"collection","id":"collection3","label":"Collection 3"},
+    {"type":"text","id":"note3","label":"Note 3","default":"Vendu seul, sans douille"},
+    {"type":"collection","id":"collection4","label":"Collection 4"},
+    {"type":"text","id":"note4","label":"Note 4","default":"Tout le catalogue"}
+  ],
+  "presets": [{"name":"Estrora — univers"}]
+}
+{% endschema %}

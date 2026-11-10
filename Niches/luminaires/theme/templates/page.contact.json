@@ -1,0 +1,11 @@
+{
+  "sections": {
+    "main": {
+      "type": "estrora-page",
+      "settings": {
+        "surtitre": "Service client"
+      }
+    }
+  },
+  "order": ["main"]
+}

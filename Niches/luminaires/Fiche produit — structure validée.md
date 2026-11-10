@@ -41,8 +41,9 @@ Copie de contrôle du gabarit : `Niches/luminaires/theme/product.json`.
 | 5 | `e_mesures` | `estrora-mesures` | « Combien de place elle prend » — schéma coté. |
 | 6 | `e_specs` | `estrora-specs` | « L'installation » — 3 étapes numérotées. |
 | 7 | `e_installation` | `estrora-installation` | Les 3 mêmes étapes en images. |
+| 8 | `e_avis_clients` | `estrora-avis-liste` | « Avis clients », module d'avis classique : note moyenne, nombre d'avis, bouton « Écrire un avis » (formulaire de contact Shopify, l'avis arrive par e-mail et n'est publié qu'après lecture), puis les avis qui ne sont pas dans le carrousel, 5 d'abord et 10 de plus à chaque « Voir plus d'avis ». Chaque avis : initiale du nom relevé ou « Client », date, note. Ajouté le 2026-10-07. |
 
-Puis le pied de page. **Rien après** — retiré le 2026-09-09 sur demande de Raji :
+Puis le pied de page. Retiré le 2026-09-09 sur demande de Raji :
 `e_jamais`, `e_engagements`, `e_faq`, `e_avis`, `product_recommendations`.
 Conséquences assumées et dites : plus de FAQ indexable, et plus aucun lien d'une
 fiche vers les autres hormis le menu et le pied.
@@ -53,10 +54,24 @@ fiche vers les autres hormis le menu et le pied.
 |---|---|---|---|
 | `custom.avis_note` | `number_decimal` | Étoiles au-dessus du titre | Ligne masquée |
 | `custom.avis_nombre` | `number_integer` | « N avis vérifiés » | Ligne masquée |
-| `custom.avis_liste` | `json` — `[{texte, pays, date}]` | Carrousel de témoignages | Section masquée |
+| `custom.avis_liste` | `json` — `[{texte, date, note, nom, carrousel, verifie}]` | Avis marqués `carrousel: true` (sinon les 3 premiers) : carrousel « Ce qu'en disent les acheteurs ». Tous les autres : module « Avis clients » en bas de fiche, jamais les mêmes. `note` (5 par défaut) donne les étoiles de chaque avis ; `nom` = nom masqué relevé à la source, seule l'initiale s'affiche (jamais de nom inventé) ; `verifie: false` retire « Avis vérifié » (avis venu du formulaire) | Sections masquées |
 | `custom.avis_source` | `text` | Origine des avis | Non affiché (paragraphe retiré du bloc le 2026-09-09) |
 | `custom.photos_design` | `list.file_reference` | « Le rendu, chez vous » | **Repli** : les mises en situation du carrousel |
 | `custom.photos_installation` | `list.file_reference` | Images de pose | Section masquée |
+| `custom.installation_etapes` | `list.single_line_text_field` | Étapes de pose propres au produit (lampe qui se branche) | Texte par défaut : pose d'un luminaire câblé, au disjoncteur |
+| `custom.offre` | `json` | Textes du bundle : `mot_unite`, `nom1`..`nom3`, `usage1`..`usage3`, `badge1`..`badge3`, `defaut` | Textes du thème (« Une applique / Deux appliques / Trois appliques ») |
+| `custom.sans_offre` | `boolean` | `true` retire le bundle de la fiche, et affiche à sa place le choix de variante (vignettes) et la quantité | Bundle affiché |
+
+## Bundle — remis le 2026-10-07
+
+Retiré le 2026-09-16 pour le contrôle Merchant Center, remis à la demande de Raji sur toutes les fiches. Le bloc `estrora-offre` est dans `main`, sous les puces.
+
+- **Une, deux ou trois pièces**, avec une finition à choisir pour chaque pièce. Pas de pastille d'aperçu (images rondes du produit) à côté de l'offre : retirée le 2026-10-07 à la demande de Raji, les finitions sont juste en dessous. Le choix de variante et la quantité de la fiche ne s'affichent pas en même temps que le bundle : deux endroits pour le même choix, le client ne sait plus lequel compte.
+- **Offre cochée à l'ouverture** : `defaut` du métachamp, sinon l'offre qui porte le badge, sinon la deuxième. Colonne 183 coche « Un lampadaire ».
+- **Le total suit les finitions choisies.** Les modèles de Macaron n'ont pas tous le même prix. Le bouton, la barre collante du mobile et le prix sous le titre suivent l'offre cochée.
+- **L'ajout ouvre le tiroir du panier**, une ligne par finition (`window.estroraPanier.ajouter`). Un refus de Shopify s'affiche sous l'offre.
+- **Badge « Notre conseil »**, jamais « Le plus choisi » tant qu'aucune vente ne le prouve : gate HALAL §3.
+- Textes posés par `build-media/poser_offres.py` depuis `produits/offres-bundle-2026-10-07.json`. Contrôle en ligne : `build-theme/test_bundle.mjs` (`SANS_PANIER=1` pour ne pas toucher au panier).
 
 La section mesures n'a pas de métachamp : elle choisit seule, dans le carrousel
 produit, l'image dont le texte alternatif contient `dimension`, `longueurs`,
@@ -90,6 +105,20 @@ rendu et mesures seulement.
 - **Étoiles** : jeton `--e-etoile` en `#F2B01E`. Deux couches superposées, celle du dessus rognée à la largeur de la note, pour une demi-étoile exacte.
 - **Mobile** : images de section arrondies à 16 px avec marge latérale, modèle relevé au CDP sur universabatjour.com (350 px de large dans 390, rayon porté par le parent).
 - **Logos de paiement** : liste fixée dans le réglage `paie_types` de la section fiche. Vider le champ fait retomber sur `shop.enabled_payment_types`.
+
+## Tailles d'écran — ajouté le 2026-10-03
+
+Les cinq rangements du haut de fiche, d'après `theme/assets/estrora.css` (bloc « Fiche produit sur tous les écrans ») :
+
+| Largeur | Rangement |
+|---|---|
+| ≤ 620 px (téléphone) | une colonne, images arrondies, barre d'achat collante |
+| 621 à 1000 px (tablette en portrait) | une colonne, barre d'achat collante |
+| 621 à 1000 px, écran de 540 px de haut ou moins (téléphone à l'horizontale) | image et achat côte à côte, moitié-moitié |
+| 1001 à 1279 px (portable, tablette à l'horizontale) | deux colonnes, colonne d'achat d'au moins 392 px |
+| ≥ 1280 px (ordinateur) | deux colonnes, contenu limité à 1280 px |
+
+Une colonne d'achat sous 392 px empile les variantes une par ligne. Vérifier un changement de la fiche sur ces cinq rangements, pas seulement sur téléphone et sur ordinateur.
 
 ## Points ouverts, non résolus par cette structure
 

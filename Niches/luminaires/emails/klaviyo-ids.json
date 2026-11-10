@@ -1,0 +1,41 @@
+{
+ "templates": {
+  "welcome-1": "Yrudew",
+  "welcome-2": "Srbw6s",
+  "welcome-3": "W23h7q",
+  "checkout-1": "XNtaBT",
+  "checkout-2": "TAAkYi",
+  "checkout-3": "Vp2euM",
+  "postachat-1": "YkQWT8",
+  "postachat-2": "U8Y9fx",
+  "postachat-3": "XHPUgv"
+ },
+ "image_popup": {
+  "id": "387318814",
+  "url": "https://cdn.klaviyomail.com/company/RKxHmY/images/9cfb1ed5-3c99-4ace-b1f6-9d12954be624.jpeg"
+ },
+ "metriques": {
+  "Placed Order": "TKQmL8",
+  "Checkout Started": "T8Pj9v"
+ },
+ "flows": {
+  "Estrora — Bienvenue (popup 10 %)": "TDcBbb",
+  "Estrora — Abandon de checkout": "XLsatn",
+  "Estrora — Post-achat": "U6X972",
+  "Estrora — Bienvenue (popup 10 %) — v2": "WNzkdF",
+  "Estrora — Abandon de checkout — v2": "RkErkQ",
+  "Estrora — Post-achat — v2": "VtTYD3",
+  "Estrora — Bienvenue (10 %) — table basse": "V6gXYA",
+  "Estrora — Abandon de checkout — table basse": "UhZqFb",
+  "Estrora — Post-achat — table basse": "VnLZdD"
+ },
+ "popup": "VRC2kS",
+ "logo_mail": {
+  "id": "375966964",
+  "url": "https://d3k81ch9hvuctc.cloudfront.net/company/RKxHmY/images/840e7194-ea07-4b3c-9b66-ec001a7f5577.png"
+ },
+ "image_popup_ancienne": {
+  "id": "375954887",
+  "url": "https://d3k81ch9hvuctc.cloudfront.net/company/RKxHmY/images/c0e66558-15dd-4f95-b536-4e3fedfe0717.jpeg"
+ }
+}

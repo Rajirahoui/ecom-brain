@@ -1,0 +1,749 @@
+[
+ {
+  "product_id": "gid://shopify/Product/12451802054996",
+  "handle": "sac-a-dos-extensible-confort-pour-chat",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53320421966164",
+  "variant": "Default Title",
+  "price": "69.99",
+  "compareAtPrice": "87.49"
+ },
+ {
+  "product_id": "gid://shopify/Product/12451807887700",
+  "handle": "sac-a-dos-extensible-ventile-pour-chat",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53330815484244",
+  "variant": "Sac seul",
+  "price": "69.99",
+  "compareAtPrice": "87.49"
+ },
+ {
+  "product_id": "gid://shopify/Product/12451807887700",
+  "handle": "sac-a-dos-extensible-ventile-pour-chat",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/56448419463508",
+  "variant": "Kit Voyage",
+  "price": "84.99",
+  "compareAtPrice": "106.24"
+ },
+ {
+  "product_id": "gid://shopify/Product/12451811393876",
+  "handle": "sac-a-dos-extensible-spacieux-pour-chat",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53330886721876",
+  "variant": "Default Title",
+  "price": "69.99",
+  "compareAtPrice": "87.49"
+ },
+ {
+  "product_id": "gid://shopify/Product/12451812802900",
+  "handle": "sac-a-dos-extensible-zippe-pour-chat",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53330908741972",
+  "variant": "Default Title",
+  "price": "69.99",
+  "compareAtPrice": "87.49"
+ },
+ {
+  "product_id": "gid://shopify/Product/12451925164372",
+  "handle": "sac-a-dos-randonnee-spacieux-pour-chat",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53330931614036",
+  "variant": "Default Title",
+  "price": "99.99",
+  "compareAtPrice": "124.99"
+ },
+ {
+  "product_id": "gid://shopify/Product/12452502634836",
+  "handle": "sac-a-dos-ventile-pour-chat",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53331007144276",
+  "variant": "Default Title",
+  "price": "59.99",
+  "compareAtPrice": "74.99"
+ },
+ {
+  "product_id": "gid://shopify/Product/12452510237012",
+  "handle": "sac-a-dos-zippe-pour-chat",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53331040436564",
+  "variant": "Default Title",
+  "price": "59.99",
+  "compareAtPrice": "74.99"
+ },
+ {
+  "product_id": "gid://shopify/Product/12452510859604",
+  "handle": "sac-a-dos-vision-aere-pour-chat",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53331065733460",
+  "variant": "Default Title",
+  "price": "59.99",
+  "compareAtPrice": "74.99"
+ },
+ {
+  "product_id": "gid://shopify/Product/12453681856852",
+  "handle": "sac-a-dos-zippe-respirant-pour-chat",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53331433947476",
+  "variant": "Default Title",
+  "price": "59.99",
+  "compareAtPrice": "74.99"
+ },
+ {
+  "product_id": "gid://shopify/Product/12453681889620",
+  "handle": "sac-a-dos-panoramique-robuste-pour-chat",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53331433980244",
+  "variant": "Default Title",
+  "price": "59.99",
+  "compareAtPrice": "74.99"
+ },
+ {
+  "product_id": "gid://shopify/Product/12453921390932",
+  "handle": "sac-a-dos-pliable-ventile-pour-chat",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53332700266836",
+  "variant": "Noir",
+  "price": "69.99",
+  "compareAtPrice": "87.49"
+ },
+ {
+  "product_id": "gid://shopify/Product/12453921423700",
+  "handle": "sac-a-dos-compact-robuste-pour-chat",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53332700332372",
+  "variant": "Gris",
+  "price": "69.99",
+  "compareAtPrice": "87.49"
+ },
+ {
+  "product_id": "gid://shopify/Product/12453921456468",
+  "handle": "sac-a-dos-pliable-zippe-pour-chat",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53332700365140",
+  "variant": "Beige",
+  "price": "69.99",
+  "compareAtPrice": "87.49"
+ },
+ {
+  "product_id": "gid://shopify/Product/12453921489236",
+  "handle": "sac-a-dos-pliable-aere-pour-chat",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53332700397908",
+  "variant": "Rose",
+  "price": "69.99",
+  "compareAtPrice": "87.49"
+ },
+ {
+  "product_id": "gid://shopify/Product/12454193398100",
+  "handle": "sac-a-dos-impermeable-pour-chaton",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53338411467092",
+  "variant": "Brun",
+  "price": "69.99",
+  "compareAtPrice": "87.49"
+ },
+ {
+  "product_id": "gid://shopify/Product/12454193430868",
+  "handle": "sac-a-dos-zippe-compact-pour-chaton",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53338411499860",
+  "variant": "Beige",
+  "price": "69.99",
+  "compareAtPrice": "87.49"
+ },
+ {
+  "product_id": "gid://shopify/Product/12454193463636",
+  "handle": "sac-a-dos-ergonomique-pour-chaton",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53338411532628",
+  "variant": "Blanc",
+  "price": "69.99",
+  "compareAtPrice": "87.49"
+ },
+ {
+  "product_id": "gid://shopify/Product/12454544146772",
+  "handle": "sac-a-dos-extensible-pour-chat-adulte",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53341044277588",
+  "variant": "Gris",
+  "price": "99.99",
+  "compareAtPrice": "124.99"
+ },
+ {
+  "product_id": "gid://shopify/Product/12454551945556",
+  "handle": "sac-a-dos-pour-chat-adulte-zippe-noir",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53341827924308",
+  "variant": "Default Title",
+  "price": "69.99",
+  "compareAtPrice": "87.49"
+ },
+ {
+  "product_id": "gid://shopify/Product/12454552043860",
+  "handle": "sac-a-dos-pliable-zippe-pour-chat-adulte",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53341829726548",
+  "variant": "Default Title",
+  "price": "69.99",
+  "compareAtPrice": "87.49"
+ },
+ {
+  "product_id": "gid://shopify/Product/12454552174932",
+  "handle": "sac-a-dos-robuste-pour-chat-adulte",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53341834838356",
+  "variant": "Default Title",
+  "price": "69.99",
+  "compareAtPrice": "87.49"
+ },
+ {
+  "product_id": "gid://shopify/Product/12454552240468",
+  "handle": "sac-a-dos-respirant-zippe-pour-chat-adulte",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53341837656404",
+  "variant": "Default Title",
+  "price": "69.99",
+  "compareAtPrice": "87.49"
+ },
+ {
+  "product_id": "gid://shopify/Product/12454556238164",
+  "handle": "sac-a-dos-pour-chat-adulte-a-fermeture-gris",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53342030332244",
+  "variant": "Default Title",
+  "price": "69.99",
+  "compareAtPrice": "87.49"
+ },
+ {
+  "product_id": "gid://shopify/Product/12454559187284",
+  "handle": "sac-a-dos-zippe-pour-chat-adulte",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53342091280724",
+  "variant": "Default Title",
+  "price": "69.99",
+  "compareAtPrice": "87.49"
+ },
+ {
+  "product_id": "gid://shopify/Product/12454559547732",
+  "handle": "sac-a-dos-respirant-pour-chat-adulte",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53342105108820",
+  "variant": "Default Title",
+  "price": "69.99",
+  "compareAtPrice": "87.49"
+ },
+ {
+  "product_id": "gid://shopify/Product/12455275725140",
+  "handle": "sac-de-transport-souple-pour-chat",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53347495084372",
+  "variant": "Default Title",
+  "price": "99.99",
+  "compareAtPrice": "124.99"
+ },
+ {
+  "product_id": "gid://shopify/Product/12455275757908",
+  "handle": "sac-de-transport-aerien-ventile-pour-chat",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53347495117140",
+  "variant": "Default Title",
+  "price": "99.99",
+  "compareAtPrice": "124.99"
+ },
+ {
+  "product_id": "gid://shopify/Product/12455275856212",
+  "handle": "sac-de-transport-robuste-pour-chat",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53347495182676",
+  "variant": "Default Title",
+  "price": "99.99",
+  "compareAtPrice": "124.99"
+ },
+ {
+  "product_id": "gid://shopify/Product/12455275954516",
+  "handle": "sac-de-transport-transit-souple-pour-chat",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53347495444820",
+  "variant": "Default Title",
+  "price": "99.99",
+  "compareAtPrice": "124.99"
+ },
+ {
+  "product_id": "gid://shopify/Product/12455662649684",
+  "handle": "sac-de-transport-cabine-extensible-pour-chat",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53348922163540",
+  "variant": "Default Title",
+  "price": "69.99",
+  "compareAtPrice": "87.49"
+ },
+ {
+  "product_id": "gid://shopify/Product/12455662682452",
+  "handle": "sac-de-transport-extensible-ventile-pour-chat",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53348922261844",
+  "variant": "Default Title",
+  "price": "69.99",
+  "compareAtPrice": "87.49"
+ },
+ {
+  "product_id": "gid://shopify/Product/12455662747988",
+  "handle": "sac-de-transport-modulable-securise-pour-chat",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53348922392916",
+  "variant": "Default Title",
+  "price": "69.99",
+  "compareAtPrice": "87.49"
+ },
+ {
+  "product_id": "gid://shopify/Product/12455662780756",
+  "handle": "sac-de-transport-grand-espace-ventile-pour-chat",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53348922458452",
+  "variant": "Default Title",
+  "price": "69.99",
+  "compareAtPrice": "87.49"
+ },
+ {
+  "product_id": "gid://shopify/Product/12455662813524",
+  "handle": "sac-de-transport-depliable-robuste-pour-chat",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53348922523988",
+  "variant": "Default Title",
+  "price": "69.99",
+  "compareAtPrice": "87.49"
+ },
+ {
+  "product_id": "gid://shopify/Product/12455829045588",
+  "handle": "sac-de-voyage-souple-pour-chat",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53349386912084",
+  "variant": "Default Title",
+  "price": "69.99",
+  "compareAtPrice": "87.49"
+ },
+ {
+  "product_id": "gid://shopify/Product/12455829078356",
+  "handle": "sac-de-voyage-aere-pour-chat",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53349386977620",
+  "variant": "Default Title",
+  "price": "69.99",
+  "compareAtPrice": "87.49"
+ },
+ {
+  "product_id": "gid://shopify/Product/12455829111124",
+  "handle": "sac-de-voyage-securise-pour-chat",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53349387075924",
+  "variant": "Default Title",
+  "price": "69.99",
+  "compareAtPrice": "87.49"
+ },
+ {
+  "product_id": "gid://shopify/Product/12455887929684",
+  "handle": "sac-de-transport-souple-bleu-pour-chat",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53350130975060",
+  "variant": "Default Title",
+  "price": "89.99",
+  "compareAtPrice": "112.49"
+ },
+ {
+  "product_id": "gid://shopify/Product/12455887962452",
+  "handle": "sac-de-transport-aero-modulable-pour-chat",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53350131040596",
+  "variant": "Default Title",
+  "price": "99.99",
+  "compareAtPrice": "124.99"
+ },
+ {
+  "product_id": "gid://shopify/Product/12455887995220",
+  "handle": "sac-de-transport-spacieux-pour-chat",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53350131106132",
+  "variant": "Default Title",
+  "price": "99.99",
+  "compareAtPrice": "124.99"
+ },
+ {
+  "product_id": "gid://shopify/Product/12456985330004",
+  "handle": "sac-transport-avion-chat-ventile-bleu",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53355379196244",
+  "variant": "Default Title",
+  "price": "69.99",
+  "compareAtPrice": "87.49"
+ },
+ {
+  "product_id": "gid://shopify/Product/12456985362772",
+  "handle": "sac-de-transport-confort-pour-chat",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53355379229012",
+  "variant": "Default Title",
+  "price": "69.99",
+  "compareAtPrice": "87.49"
+ },
+ {
+  "product_id": "gid://shopify/Product/12457128362324",
+  "handle": "sac-de-transport-pour-2-chats-espace-robuste-noir",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53356166250836",
+  "variant": "Default Title",
+  "price": "129.99",
+  "compareAtPrice": "162.49"
+ },
+ {
+  "product_id": "gid://shopify/Product/12457128395092",
+  "handle": "sac-de-transport-pour-2-chats-grand-volume-gris",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53356166316372",
+  "variant": "Default Title",
+  "price": "129.99",
+  "compareAtPrice": "162.49"
+ },
+ {
+  "product_id": "gid://shopify/Product/12457314058580",
+  "handle": "sac-de-transport-en-maille-pour-2-chats",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53356648268116",
+  "variant": "Default Title",
+  "price": "129.99",
+  "compareAtPrice": "162.49"
+ },
+ {
+  "product_id": "gid://shopify/Product/12457314091348",
+  "handle": "sac-de-transport-2-chats-noir",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53356648300884",
+  "variant": "Default Title",
+  "price": "129.99",
+  "compareAtPrice": "162.49"
+ },
+ {
+  "product_id": "gid://shopify/Product/12457314124116",
+  "handle": "sac-de-transport-zippe-pour-2-chats",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53356648366420",
+  "variant": "Default Title",
+  "price": "129.99",
+  "compareAtPrice": "162.49"
+ },
+ {
+  "product_id": "gid://shopify/Product/12459095294292",
+  "handle": "sac-de-transport-pour-chaton-ventile-rose",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53367735583060",
+  "variant": "Default Title",
+  "price": "59.99",
+  "compareAtPrice": "74.99"
+ },
+ {
+  "product_id": "gid://shopify/Product/12459139170644",
+  "handle": "sac-a-dos-ventile-pour-chaton",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53367960797524",
+  "variant": "Default Title",
+  "price": "59.99",
+  "compareAtPrice": "74.99"
+ },
+ {
+  "product_id": "gid://shopify/Product/12459142054228",
+  "handle": "sac-de-transport-zippe-pour-chaton",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53368010211668",
+  "variant": "Default Title",
+  "price": "59.99",
+  "compareAtPrice": "74.99"
+ },
+ {
+  "product_id": "gid://shopify/Product/12459144741204",
+  "handle": "sac-de-transport-a-r-pour-chaton",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53368044224852",
+  "variant": "Default Title",
+  "price": "59.99",
+  "compareAtPrice": "74.99"
+ },
+ {
+  "product_id": "gid://shopify/Product/12459145822548",
+  "handle": "sac-de-transport-robuste-pour-chaton",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53368050712916",
+  "variant": "Default Title",
+  "price": "59.99",
+  "compareAtPrice": "74.99"
+ },
+ {
+  "product_id": "gid://shopify/Product/12459147886932",
+  "handle": "sac-de-transport-impermeable-pour-chaton",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53368148066644",
+  "variant": "Default Title",
+  "price": "69.99",
+  "compareAtPrice": "87.49"
+ },
+ {
+  "product_id": "gid://shopify/Product/12459148706132",
+  "handle": "sac-de-transport-zippe-compact-pour-chaton",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53368183062868",
+  "variant": "Default Title",
+  "price": "69.99",
+  "compareAtPrice": "87.49"
+ },
+ {
+  "product_id": "gid://shopify/Product/12459152703828",
+  "handle": "sac-de-transport-ergonomique-pour-chaton",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53368318099796",
+  "variant": "Default Title",
+  "price": "69.99",
+  "compareAtPrice": "87.49"
+ },
+ {
+  "product_id": "gid://shopify/Product/12459657757012",
+  "handle": "sac-de-transport-xxl-resistant-pour-chat",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53372064760148",
+  "variant": "Default Title",
+  "price": "69.99",
+  "compareAtPrice": "87.49"
+ },
+ {
+  "product_id": "gid://shopify/Product/12459662639444",
+  "handle": "sac-de-transport-aere-xxl-pour-chat",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53372089467220",
+  "variant": "Default Title",
+  "price": "69.99",
+  "compareAtPrice": "87.49"
+ },
+ {
+  "product_id": "gid://shopify/Product/12459667685716",
+  "handle": "sac-de-transport-solide-xxl-pour-chat",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53372110176596",
+  "variant": "Default Title",
+  "price": "129.99",
+  "compareAtPrice": "162.49"
+ },
+ {
+  "product_id": "gid://shopify/Product/12459684135252",
+  "handle": "sac-de-transport-espace-xxl-pour-chat",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53372185641300",
+  "variant": "Default Title",
+  "price": "129.99",
+  "compareAtPrice": "162.49"
+ },
+ {
+  "product_id": "gid://shopify/Product/12459690197332",
+  "handle": "sac-de-transport-confortable-xxl-pour-chat",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53372259631444",
+  "variant": "Default Title",
+  "price": "129.99",
+  "compareAtPrice": "162.49"
+ },
+ {
+  "product_id": "gid://shopify/Product/12459692327252",
+  "handle": "sac-de-transport-pour-chat-xxl-gris",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53372281389396",
+  "variant": "Default Title",
+  "price": "129.99",
+  "compareAtPrice": "162.49"
+ },
+ {
+  "product_id": "gid://shopify/Product/12459694817620",
+  "handle": "sac-de-voyage-xxl-zippe-pour-chat",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53372301836628",
+  "variant": "Default Title",
+  "price": "69.99",
+  "compareAtPrice": "87.49"
+ },
+ {
+  "product_id": "gid://shopify/Product/12459697078612",
+  "handle": "sac-voyage-chat-xxl-mauve",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53372341420372",
+  "variant": "Default Title",
+  "price": "69.99",
+  "compareAtPrice": "87.49"
+ },
+ {
+  "product_id": "gid://shopify/Product/12459698422100",
+  "handle": "sac-voyage-chat-xxl-noir",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53372370977108",
+  "variant": "Default Title",
+  "price": "69.99",
+  "compareAtPrice": "87.49"
+ },
+ {
+  "product_id": "gid://shopify/Product/12460413387092",
+  "handle": "sac-de-transport-pour-chat-7kg-noir",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53378196013396",
+  "variant": "Default Title",
+  "price": "69.99",
+  "compareAtPrice": "87.49"
+ },
+ {
+  "product_id": "gid://shopify/Product/12460417483092",
+  "handle": "sac-de-transport-robuste-pour-chat-7kg",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53378250309972",
+  "variant": "Default Title",
+  "price": "69.99",
+  "compareAtPrice": "87.49"
+ },
+ {
+  "product_id": "gid://shopify/Product/12460429902164",
+  "handle": "sac-de-transport-spacieux-pour-chat-7kg",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53378448884052",
+  "variant": "Default Title",
+  "price": "69.99",
+  "compareAtPrice": "87.49"
+ },
+ {
+  "product_id": "gid://shopify/Product/12460434358612",
+  "handle": "sac-de-transport-en-maille-pour-chat-7kg",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53378463727956",
+  "variant": "Default Title",
+  "price": "69.99",
+  "compareAtPrice": "87.49"
+ },
+ {
+  "product_id": "gid://shopify/Product/12460436128084",
+  "handle": "sac-de-transport-ventile-pour-chat-7kg",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53378471362900",
+  "variant": "Default Title",
+  "price": "69.99",
+  "compareAtPrice": "87.49"
+ },
+ {
+  "product_id": "gid://shopify/Product/12460443074900",
+  "handle": "sac-de-transport-respirant-pour-chat-7kg",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53378567012692",
+  "variant": "Default Title",
+  "price": "69.99",
+  "compareAtPrice": "87.49"
+ },
+ {
+  "product_id": "gid://shopify/Product/12463627469140",
+  "handle": "sac-de-transport-vert-extensible-pour-chat-7kg",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53398888546644",
+  "variant": "Default Title",
+  "price": "69.99",
+  "compareAtPrice": "87.49"
+ },
+ {
+  "product_id": "gid://shopify/Product/12463735603540",
+  "handle": "sac-de-transport-pour-chat-10kg-bleu",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53399055237460",
+  "variant": "Default Title",
+  "price": "129.99",
+  "compareAtPrice": "162.49"
+ },
+ {
+  "product_id": "gid://shopify/Product/12463777972564",
+  "handle": "sac-de-transport-ventile-pour-chat-10kg",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/53399178674516",
+  "variant": "Default Title",
+  "price": "129.99",
+  "compareAtPrice": "162.49"
+ },
+ {
+  "product_id": "gid://shopify/Product/12481760624980",
+  "handle": "harnais-pour-chat",
+  "status": "UNLISTED",
+  "variant_id": "gid://shopify/ProductVariant/53472226738516",
+  "variant": "Default Title",
+  "price": "19.99",
+  "compareAtPrice": "34.99"
+ },
+ {
+  "product_id": "gid://shopify/Product/12537615614292",
+  "handle": "harnais-pour-chat-copie",
+  "status": "UNLISTED",
+  "variant_id": "gid://shopify/ProductVariant/53844005454164",
+  "variant": "Default Title",
+  "price": "0.00",
+  "compareAtPrice": "19.99"
+ },
+ {
+  "product_id": "gid://shopify/Product/12537615614292",
+  "handle": "harnais-pour-chat-copie",
+  "status": "UNLISTED",
+  "variant_id": "gid://shopify/ProductVariant/56890756792660",
+  "variant": "Tarif normal",
+  "price": "19.99",
+  "compareAtPrice": "24.99"
+ },
+ {
+  "product_id": "gid://shopify/Product/15608739889492",
+  "handle": "spray-calmant-pour-chat",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/56445859103060",
+  "variant": "Default Title",
+  "price": "19.99",
+  "compareAtPrice": "24.99"
+ },
+ {
+  "product_id": "gid://shopify/Product/15610284573012",
+  "handle": "harnais-pour-chat-offert-avec-le-kit-voyage",
+  "status": "DRAFT",
+  "variant_id": "gid://shopify/ProductVariant/56452453368148",
+  "variant": "Default Title",
+  "price": "0.00",
+  "compareAtPrice": "34.99"
+ },
+ {
+  "product_id": "gid://shopify/Product/15610284736852",
+  "handle": "spray-calmant-pour-chat-offert-avec-le-kit-voyage",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/56452453794132",
+  "variant": "Default Title",
+  "price": "0.00",
+  "compareAtPrice": "19.99"
+ },
+ {
+  "product_id": "gid://shopify/Product/15633446601044",
+  "handle": "sac-bandouliere-mains-libres-pour-chat-bleu",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/56543540085076",
+  "variant": "Lot de 1",
+  "price": "59.99",
+  "compareAtPrice": "71.99"
+ },
+ {
+  "product_id": "gid://shopify/Product/15633446601044",
+  "handle": "sac-bandouliere-mains-libres-pour-chat-bleu",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/56543580717396",
+  "variant": "Lot de 2",
+  "price": "99.99",
+  "compareAtPrice": "119.99"
+ },
+ {
+  "product_id": "gid://shopify/Product/15633446601044",
+  "handle": "sac-bandouliere-mains-libres-pour-chat-bleu",
+  "status": "ACTIVE",
+  "variant_id": "gid://shopify/ProductVariant/56543580750164",
+  "variant": "Lot de 3",
+  "price": "119.99",
+  "compareAtPrice": "143.99"
+ }
+]

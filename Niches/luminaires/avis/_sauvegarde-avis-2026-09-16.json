@@ -1,0 +1,177 @@
+{
+  "_note": "Avis en ligne le 2026-09-16 a 10h44, juste avant leur retrait pour le contrôle Merchant Center. Reconstitué le 2026-10-07 depuis les écritures des sessions du 09 au 16-09 et vérifié contre l'état relevé le 16-09 à 06h21. Rejouer : python3 Niches/luminaires/build-media/remettre_avis.py --dry-run Le 2026-10-07, `note: 4` ajouté aux deux avis notés 4 étoiles à la source (Macaron, Nébuleuse 32) : chaque carte affiche désormais sa vraie note. Le 2026-10-07, `nom` ajouté : nom masqué relevé à la source (le module « Avis clients » n'en affiche que l'initiale) ; absent quand l'acheteur était anonyme.",
+  "produits": {
+    "galet-applique-murale-verre-aluminium": {
+      "avis_note": "4.5",
+      "avis_nombre": "40",
+      "avis_source": "Avis laissés sur la fiche du fabricant pour ce modèle, relevés le 9 septembre 2026. Estrora n'a pas encore vendu cette pièce.",
+      "avis_liste": [
+        {
+          "texte": "Très pratique, et la lumière est magnifique. En cas de problème, le vendeur répond tout de suite.",
+          "pays": "Royaume-Uni",
+          "date": "7 octobre 2025",
+          "nom": "7***r"
+        },
+        {
+          "texte": "Excellentes lampes. Le matériau est bien du verre, et l'éclairage est en LED.",
+          "pays": "Russie",
+          "date": "1er octobre 2025",
+          "nom": "З***а"
+        },
+        {
+          "texte": "Des lampes élégantes, et d'une très belle qualité.",
+          "pays": "Russie",
+          "date": "1er octobre 2025",
+          "nom": "З***а"
+        }
+      ]
+    },
+    "trait-applique-miroir-salle-de-bain-noir": {
+      "avis_note": "4.5",
+      "avis_nombre": "345",
+      "avis_source": "Avis laissés sur la fiche du fabricant pour ce modèle, relevés le 9 septembre 2026.",
+      "avis_liste": [
+        {
+          "texte": "Cette lampe est parfaite : elle donne une belle lumière chaude au-dessus du miroir de la salle de bain. Je la recommande vivement.",
+          "pays": "Pays-Bas",
+          "date": "16 mars 2026"
+        },
+        {
+          "texte": "Idéal pour la salle de bain : bonne qualité, et facile à assembler.",
+          "pays": "Espagne",
+          "date": "26 septembre 2025",
+          "nom": "F***a"
+        },
+        {
+          "texte": "C'est la deuxième fois que j'achète ces lampes ; au total, j'en ai acheté six.",
+          "pays": "Mexique",
+          "date": "30 juin 2026"
+        }
+      ]
+    },
+    "atelier-27-abat-jour-metal": {
+      "avis_note": "4.7",
+      "avis_nombre": "226",
+      "avis_liste": [
+        {
+          "texte": "Très faciles à installer sur n'importe quel luminaire à cadre. Métal massif, finition peinte impeccable.",
+          "pays": "",
+          "date": "2 décembre 2025"
+        },
+        {
+          "texte": "De jolis abat-jour, nous en sommes très satisfaits. La taille est parfaite, pas trop petite.",
+          "pays": "",
+          "date": "19 janvier 2026"
+        },
+        {
+          "texte": "Ces abat-jour s'harmonisent parfaitement avec la couleur de ma cuisine.",
+          "pays": "",
+          "date": "25 novembre 2025"
+        }
+      ]
+    },
+    "nebuleuse-32-abat-jour-sculptural-blanc": {
+      "avis_note": "4.9",
+      "avis_nombre": "57",
+      "avis_liste": [
+        {
+          "texte": "Elle est magnifique, et elle diffuse une belle lumière.",
+          "pays": "",
+          "date": "22 juin 2026"
+        },
+        {
+          "texte": "Très jolie pour une chambre d'enfant.",
+          "pays": "",
+          "date": "10 janvier 2026",
+          "note": 4
+        },
+        {
+          "texte": "Très joli, exactement ce qu'il me fallait. Il faut acheter le fil séparément. Je suis satisfaite.",
+          "pays": "",
+          "date": "10 avril 2026"
+        }
+      ]
+    },
+    "nuage-abat-jour-a-deplier": {
+      "avis_note": "4.9",
+      "avis_nombre": "64",
+      "avis_liste": [
+        {
+          "texte": "Étonnant, et encore plus beau que sur les photos.",
+          "pays": "Arabie saoudite",
+          "date": "15 novembre 2025",
+          "nom": "R***i"
+        },
+        {
+          "texte": "Une lampe originale et pleine de charme, facile à assembler.",
+          "pays": "Grèce",
+          "date": "14 mai 2026"
+        },
+        {
+          "texte": "Très satisfait. C'était déjà ma troisième commande, et tout le monde les apprécie.",
+          "pays": "Belgique",
+          "date": "20 mai 2026"
+        }
+      ]
+    },
+    "waveline-suspension-lineaire-led-noire": {
+      "avis_note": "4.9",
+      "avis_nombre": "124",
+      "avis_liste": [
+        {
+          "texte": "WOW, absolument magnifique ! Cette lampe pour îlot de cuisine est incroyable, vraiment belle et différente des modèles ennuyeux que l'on trouve localement. Elle a vraiment du style. Je la recommande vivement.",
+          "pays": "Royaume-Uni",
+          "date": "26 août 2026"
+        },
+        {
+          "texte": "Il a totalement répondu à mes attentes. Sans aucun doute, c'est un excellent produit.",
+          "pays": "",
+          "date": "9 décembre 2025"
+        },
+        {
+          "texte": "Léger, facile à installer. Je le recommande vivement.",
+          "pays": "",
+          "date": "17 octobre 2025"
+        }
+      ]
+    },
+    "colonne-183-lampadaire-led-variation": {
+      "avis_note": "5.0",
+      "avis_nombre": "14",
+      "avis_source": "Avis laissés sur la fiche du fabricant pour ce modèle, relevés le 16 septembre 2026. Estrora n'a pas encore vendu cette pièce.",
+      "avis_liste": [
+        {
+          "texte": "La lampe est excellente, dimmable, avec de nombreux réglages.",
+          "pays": "Allemagne",
+          "date": "29 octobre 2025",
+          "nom": "l***r"
+        },
+        {
+          "texte": "Parfait, donne beaucoup de lumière et est réglable en intensité.",
+          "pays": "Espagne",
+          "date": "17 novembre 2025"
+        }
+      ]
+    },
+    "macaron-suspension-deux-coques": {
+      "avis_note": "4.6",
+      "avis_nombre": "16",
+      "avis_source": "Avis laissés sur la fiche du fabricant pour ce modèle, relevés le 16 septembre 2026. Estrora n'a pas encore vendu cette pièce.",
+      "avis_liste": [
+        {
+          "texte": "Très beau, bien fait et arrivé intact. La luminosité est idéale pour l'installer au-dessus de la table à manger.",
+          "pays": "Allemagne",
+          "date": "12 novembre 2025",
+          "nom": "R***t"
+        },
+        {
+          "texte": "Esthétiquement, c'est agréable.",
+          "pays": "Allemagne",
+          "date": "18 mai 2026",
+          "note": 4,
+          "nom": "v***k"
+        }
+      ]
+    }
+  }
+}

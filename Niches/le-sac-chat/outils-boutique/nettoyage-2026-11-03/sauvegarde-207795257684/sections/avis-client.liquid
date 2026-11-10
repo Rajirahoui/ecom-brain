@@ -1,0 +1,140 @@
+{% comment %}
+  Section Shopify : Témoignage style "Acheteur Vérifié"
+  Mise à jour : Badge redimensionné à 18px pour un rendu plus naturel
+{% endcomment %}
+
+<div class="avis-container" style="background-color: {{ section.settings.section_bg_color }};">
+  <div class="avis-box" style="background-color: {{ section.settings.card_bg_color }};">
+    
+    <div class="avis-text" style="color: {{ section.settings.text_color }};">
+      "{{ section.settings.review_text }}"
+    </div>
+
+    <div class="avis-footer">
+      <span class="avis-author" style="color: {{ section.settings.text_color }};">{{ section.settings.author_name }}</span>
+      
+      <span class="avis-badge">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 2L9.75 3.44L7.19 2.84L5.57 4.77L3.06 5.53L2.41 8.13L0.5 10.29L1.09 12.89L0.5 15.5L2.41 17.66L3.06 20.26L5.57 21.02L7.19 22.95L9.75 22.35L12 23.79L14.25 22.35L16.81 22.95L18.43 21.02L20.94 20.26L21.59 17.66L23.5 15.5L22.91 12.89L23.5 10.29L21.59 8.13L20.94 5.53L18.43 4.77L16.81 2.84L14.25 3.44L12 2Z" fill="{{ section.settings.icon_color }}"/>
+          <path d="M10 17L5 12L6.41 10.59L10 14.17L17.59 6.58L19 8L10 17Z" fill="#FFFFFF"/>
+        </svg>
+      </span>
+
+      <span class="avis-verified" style="color: {{ section.settings.text_color }};">{{ section.settings.verified_text }}</span>
+    </div>
+
+  </div>
+</div>
+
+<style>
+  /* Le style CSS */
+  .avis-container {
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+  }
+
+  .avis-box {
+    border-radius: 12px;
+    padding: 24px;
+    max-width: 600px;
+    width: 100%;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+
+  .avis-text {
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+    font-weight: 400;
+  }
+
+  .avis-footer {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .avis-author {
+    font-weight: 800;
+    font-size: 16px;
+    /* Petit ajustement pour que le texte soit bien calé avec l'icone */
+    line-height: 1; 
+  }
+
+  .avis-badge {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .avis-verified {
+    font-weight: 700;
+    font-size: 14px;
+    opacity: 0.9; /* Un tout petit peu moins noir pour le contraste visuel */
+  }
+</style>
+
+{% schema %}
+{
+  "name": "Avis Client",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Contenu"
+    },
+    {
+      "type": "textarea",
+      "id": "review_text",
+      "label": "Texte de l'avis",
+      "default": "Wow ! Moi qui voyage souvent pour le travail, j’avais toujours des soucis avec mes bagages. Avec ce sac, j’ai pu emporter 10 tenues et mon ordinateur 17 pouces pour une semaine entière."
+    },
+    {
+      "type": "text",
+      "id": "author_name",
+      "label": "Nom du client",
+      "default": "Patrick L."
+    },
+    {
+      "type": "text",
+      "id": "verified_text",
+      "label": "Texte de vérification",
+      "default": "Acheteur vérifié"
+    },
+    {
+      "type": "header",
+      "content": "Couleurs"
+    },
+    {
+      "type": "color",
+      "id": "section_bg_color",
+      "label": "Couleur de fond (Section)",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "card_bg_color",
+      "label": "Couleur de fond (Carte)",
+      "default": "#F8F9FA"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Couleur du texte",
+      "default": "#000000"
+    },
+    {
+      "type": "color",
+      "id": "icon_color",
+      "label": "Couleur du badge",
+      "default": "#3ba1f2"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Avis Client"
+    }
+  ]
+}
+{% endschema %}

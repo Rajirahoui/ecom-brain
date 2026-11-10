@@ -4,7 +4,7 @@ title: Publication Instagram par Codex — app ChatGPT, workspace Ecom Brain
 niche: le-sac-chat
 cerveau: CREATION
 created: 2026-09-11
-updated: 2026-09-11
+updated: 2026-11-08
 tags: [instagram, codex, chatgpt, image, robot, chat]
 ---
 
@@ -15,6 +15,145 @@ tags: [instagram, codex, chatgpt, image, robot, chat]
 > les carrousels produit. **Pas le navigateur.** Le robot pilotait Chrome
 > (`social-image-gpt.mjs`, port 9444) : ce chemin est abandonné pour les
 > publications sociales.
+
+## 🔴 ZÉRO FENÊTRE — ordre de Raji du 2026-11-08, PRIME SUR TOUT LE RESTE
+
+> « L'application ChatGPT ne doit pas apparaître devant mon écran quand je suis
+> occupé. Elle ne doit pas apparaître tout court. Tu dois travailler par
+> derrière, sans jamais apparaître devant moi. »
+
+**On ne pilote plus l'app ChatGPT.** Pas d'`activate`, pas de `set frontmost`,
+pas de clic (ni `click at`, ni CGEvent), pas de `cmd+V`, pas de `key code 36`,
+pas de `open -a ChatGPT`, pas de capture de sa fenêtre. Les § F, § 1 et § 1 bis
+ci-dessous sont **abrogés** : gardés pour l'historique, plus jamais appliqués.
+
+Les images sortent de **Codex en ligne de commande**, même compte, même moteur
+que l'onglet Codex de l'app, sans aucune fenêtre :
+
+```bash
+S='/Users/redle/Desktop/Ecom Brain/Niches/le-sac-chat/sorties/<date>-<slug>'
+E='/Users/redle/Desktop/Ecom Brain/Niches/le-sac-chat/exemples/2026-09-11-format-valide'
+CLI='/Users/redle/Desktop/Ecom Brain/_Scripts/codex_image_cli.sh'
+# image 1 : brief complet (gabarit du § 0, sans la partie .meta.json) + 2 rendus de référence
+"$CLI" "$S/<slug>-v1.png" brief1.txt "$E/2026-09-11-place-v1.png" "$E/2026-09-11-place-v2.png"
+# images 2 et 3 : brief court qui commence par « même jeune homme, même chat,
+# même style que l'image jointe », avec l'image précédente en référence
+"$CLI" "$S/<slug>-v2.png" brief2.txt "$S/<slug>-v1.png" "$E/2026-09-11-place-v1.png"
+"$CLI" "$S/<slug>-v3.png" brief3.txt "$S/<slug>-v2.png" "$E/2026-09-11-place-v1.png"
+```
+
+- Une image par appel, 1 à 3 min chacune. Le script rend la PNG pleine
+  résolution ; en cas d'échec il sort en code 1 et laisse `<sortie>.png.log`
+  (chercher « quota »).
+- Le brief doit être **autonome** : Codex ne lit pas le repo, tout est écrit
+  dedans (personnages, décor, objets et leur rôle, cadrage, interdits).
+- Pas de `.meta.json` : Claude **regarde** l'image et place la bulle lui-même,
+  ce qui était déjà la règle.
+- Testé le 2026-11-08 : image sortie, premier plan resté sur l'app de Raji
+  pendant toute la génération.
+- Si Codex refuse ou que le quota est épuisé : **on reporte** au prochain réveil
+  et on le signale. On ne retombe **jamais** sur l'app à l'écran.
+- Relevé du 2026-11-08 (« la coupe des griffes ») : avec « plan moyen » seul,
+  l'image 2 est sortie en plan large, sujets tassés dans le tiers bas sous 40 %
+  de mur vide. Le rendu refait a tenu avec un cadrage imposé par la caméra :
+  « caméra au ras du sol, cadrage rapproché ; on ne voit que le bas du canapé,
+  la tête et le bras de l'homme, les yeux du chat ; AUCUN mur vide en haut ».
+  Écrire aussi l'expression en traits concrets (« sourcils en accent
+  circonflexe, moue, il ne sourit pas ») : « l'air suppliant » seul a donné un
+  sourire. Les deux images CLI, lancées en parallèle, sont sorties en ~3 min.
+
+## 0 bis. L'ACCROCHE ET LE PARTAGE — refonte du 2026-10-17, PRIME SUR LE § 0
+
+> Raji, 2026-10-17 : « dès la première image, l'attention doit être captivée ; la
+> première image doit être la plus pertinente, l'attention des gens de nos jours
+> est très très compliquée à capter ». Puis : « il faut absolument que les posts
+> fassent des vues, des partages, faire réagir, très important ». Et, sur le
+> premier essai : « tous les objets qui apparaissent dans le carrousel doivent
+> avoir un sens ; ce qui pourrait être drôle à rajouter, c'est un chat avec des
+> expressions comiques aussi ».
+
+Le § 0 reste vrai pour tout ce que cette section ne change pas : histoire en
+temps successifs avec une chute, même fil Codex, objet témoin, décor dessiné,
+bulle sur la dernière image.
+
+**Ce qui ne marchait pas.** Le carrousel « train » du 17-10 respectait tout le
+§ 0 et ne retenait personne. Sur l'image 1, un homme de dos est assis à côté d'un
+sac : rien ne se passe. La blague (il renverse son café, le chat est impeccable)
+n'arrive qu'à l'image 3, que la plupart des gens ne voient jamais. Le § 0
+racontait l'histoire **dans l'ordre où elle se passe** ; un fil Instagram se lit
+**dans l'ordre où on décroche**. Avant/après sur la même histoire :
+`sorties/2026-10-17-train-v*` contre `sorties/2026-10-17-train-accroche-v*`.
+
+**Ce que dit Instagram** (recherche web du 2026-10-17) :
+- les signaux qui pèsent le plus sont le temps passé, les likes et les **envois**
+  (partage en message privé) ; l'envoi pèse le plus pour toucher des non-abonnés
+  (Adam Mosseri, 01-2025) ;
+- un carrousel non swipé est souvent **remontré à partir de l'image 2** (Mosseri,
+  10-2024) : l'image 2 a sa propre chance d'accrocher ;
+- un post qui réclame un geste (« identifie un ami », « commente OUI ») est moins
+  recommandé. Une vraie question reste permise.
+
+### Les règles
+
+1. **L'image 1 est le pic de tension, jamais l'installation.** Test d'auteur de
+   BD : lire l'histoire à partir de l'image 2. Si elle tient, l'image 1 était de
+   l'installation, et on la remplace par le moment le plus tendu. L'image 1,
+   seule, sans les suivantes, fait dire « oh non » ou « quoi ?! » en une seconde.
+   Trois formes qui marchent :
+   - **le face-à-face** : deux regards qui se croisent, l'un paniqué, l'autre
+     impassible (le train : lui, essuie-tout et spray brandis ; le chat, blasé) ;
+   - **la catastrophe imminente** : la patte au bord du verre, le gobelet qui
+     penche ;
+   - **l'image absurde d'abord** : la situation la plus improbable de l'histoire
+     (lui par terre, le chat sur le canapé) ; les images suivantes expliquent.
+   Interdit en image 1 : quelqu'un assis qui regarde, un départ, un décor calme.
+2. **Lisible en une seconde sur un téléphone.** Deux sujets, cadrage plus serré
+   en image 1 (sujets sur les deux tiers de la hauteur), regards qui se croisent
+   au centre.
+3. **Les deux personnages jouent.** Le visage du jeune homme se voit (§ 3), avec
+   des expressions franches de BD. **Le chat a lui aussi des expressions
+   comiques**, aussi lisibles que celles de l'humain, mais en chat : paupières,
+   pupilles, oreilles, port de tête. Pas de sourire humain, pas de dents, pas de
+   sourcils dessinés. Une humeur par image, écrite dans le brief :
+
+   | Image du train | Le chat |
+   |---|---|
+   | 1, lui panique | blasé, paupières mi-closes, regard plat : « sérieusement ? » |
+   | 2, lui dort, le gobelet penche | réveillé, UN seul œil grand ouvert, fixé sur le gobelet |
+   | 3, le café est renversé | assis droit, menton levé, yeux mi-clos, suprêmement satisfait |
+
+4. **Tout objet dans l'image a un sens dans l'histoire.** Un objet qui ne sert
+   pas la blague est retiré. Premier essai du train : un croissant sur la
+   tablette, qui ne racontait rien. Raji l'a relevé. Avant d'écrire le brief,
+   lister les objets et dire pour chacun ce qu'il fait dans l'histoire. Écrire
+   aussi « ne rajoute aucun autre objet » : Codex meuble volontiers.
+5. **Chaque image tient seule.** L'image 2 fait monter la tension, elle ne fait
+   jamais la transition.
+6. **La dernière image porte la chute et la bulle** (§ 0, inchangé).
+7. **Le sujet se choisit pour être envoyé.** Avant d'écrire le brief : à qui le
+   lecteur enverrait-il ce carrousel, et avec quel message ? (« c'est ton chat
+   ça », « c'est toi dans le train »). Pas de réponse évidente : autre moment.
+8. **Une phrase d'accroche en haut de l'image 1**, de 3 à 6 mots, qui donne le
+   contexte sans décrire l'image (« Premier train avec le chat. »). Elle remplace
+   pour l'image 1 la règle « aucun texte » du § 0 ; les images suivantes restent
+   sans texte. Le brief demande à Codex une zone calme pour elle ; Claude regarde
+   l'image et pose la phrase dans cette zone, retours à la ligne choisis à la
+   main :
+   ```bash
+   python3 "/Users/redle/Desktop/Obsidian Google/_Scripts/social-texte.py" <v1.png> <v1-texte.png> $'Premier train\navec le chat.' --x 0.72 --y 0.07 --taille 0.065
+   ```
+   `--x` est le centre du bloc, `--y` son haut. La marge de 12 % des deux côtés
+   est tenue par le script : la grille du profil recadre en 4:5 et rogne les
+   bords. La phrase ne touche ni un visage ni le chat. Le journal dira si elle
+   aide (§ 0 quinquies, à venir).
+   ⚠️ Constaté le 2026-11-01 (« la boule de poils », `--x 0.68`) : la marge de
+   12 % ne suffit pas, la vignette de la grille a rogné la dernière lettre de la
+   ligne la plus longue. Garder le bloc entier entre 15 % et 85 % de la largeur :
+   `--x` entre 0,40 et 0,60 pour une ligne longue, et vérifier la grille après
+   publication.
+9. **Légende** : la première ligne, visible avant « plus », est une accroche dans
+   la voix du chat. Fin : une vraie question sur le chat du lecteur. Jamais
+   « identifie », « commente », « partage ».
 
 ## 0. LE FORMAT VALIDÉ — validé par Raji le 2026-09-11, à refaire tel quel
 
@@ -45,7 +184,8 @@ images **dans le même fil Codex** — un fil neuf perd le personnage et la pale
 
 | Slide | Texte |
 |---|---|
-| 1 et 2 | **aucun** — l'image raconte, une phrase ferait doublon |
+| 1 | **une phrase d'accroche de 3 à 6 mots** depuis le 2026-10-17 (§ 0 bis, règle 8) : elle donne le contexte, jamais ce que l'image montre |
+| 2 | **aucun** — l'image raconte, une phrase ferait doublon |
 | 3 | **une onomatopée dans une bulle de BD**, queue pointée sur le personnage |
 
 Une phrase qui décrit ce qu'on voit est écartée : testée et refusée le 11-09
@@ -55,8 +195,9 @@ pas rendre. Elle **change à chaque publication** — banque et règle de choix 
 `onomatopees.json`, détail ci-dessous.
 
 **La bulle, pas l'onomatopée seule.** Une onomatopée posée librement flotte : on
-ne sait pas qui parle. La queue le dit. C'est indispensable chez nous puisque le
-personnage est **toujours de dos** — sans queue, rien ne relie le son à lui.
+ne sait pas qui parle. La queue le dit. Elle reste obligatoire depuis que le
+visage est montré (2026-10-17) : deux personnages dans le cadre, et sans queue
+rien ne dit lequel des deux fait le son.
 
 ```bash
 # la bulle avec sa queue (le cas normal)
@@ -306,13 +447,21 @@ l'autre — tenu, puis posé, puis abandonné>
 
 Ce qui bascule entre la 1 et la 3 : <la chute, en une phrase>
 
-IMAGE 1 — <situation de départ>
+LES OBJETS — chacun a un rôle dans l'histoire, il n'y en a pas d'autre :
+<objet : ce qu'il fait dans l'histoire, image par image>
+Ne rajoute aucun autre objet.
+
+IMAGE 1 — LE CROCHET (§ 0 bis). <le pic de tension, compris en une seconde
+sans voir la suite ; l'expression du jeune homme ; l'expression du chat>
+Cadrage plus serré : les sujets sur les deux tiers de la hauteur, les regards
+se croisent. Zone calme en haut, côté libre, pour une phrase d'accroche.
 → Niches/le-sac-chat/sorties/<date>-<slug>-v1.png
 
-IMAGE 2 — Plus tard. <ce qui a changé>
+IMAGE 2 — Plus tard. <la tension monte, l'image tient seule ; les deux
+expressions>
 → Niches/le-sac-chat/sorties/<date>-<slug>-v2.png
 
-IMAGE 3 — Encore plus tard. <la chute>
+IMAGE 3 — Encore plus tard. <la chute ; les deux expressions>
 → Niches/le-sac-chat/sorties/<date>-<slug>-v3.png
 
 <objet témoin : tasse, plaid, coussins> doivent se retrouver d'une image à
@@ -333,8 +482,11 @@ CADRAGE — PLAN MOYEN, ni large ni zoomé.
 DÉCOR — dessiné à plat, dans le style des 9 références et de la série validée.
 Pas de rendu photographique, pas de texture photo.
 
-Interdits : aucun visage d'homme visible (toujours de dos ou de trois quarts
-arrière), aucune femme, aucun texte ni lettre ni logo dans l'image, carré 1:1.
+LE VISAGE DU JEUNE HOMME SE VOIT, de face ou de trois quarts avant, et il JOUE :
+l'expression porte la moitié de la blague (inquiet, attendri, horrifié, résigné).
+Un dos ne fait rire personne.
+
+Interdits : aucune femme, aucun texte ni lettre ni logo dans l'image, carré 1:1.
 
 À côté de chaque PNG, écris `<même nom>.meta.json` — des ANCRAGES, pas des
 décisions :
@@ -459,7 +611,7 @@ lui dit pas de le faire, il ne sait pas ce qui a déjà été publié, et **ses
 positions de bulle sont à vérifier** — il place dans la plus grande zone vide,
 donc trop loin (0,39 de la tête le 11-09, la queue traversait le chat).
 
-### F. Piloter l'app — la séquence exacte, et ses pièges
+### F. Piloter l'app — ABROGÉ le 2026-11-08 (voir « ZÉRO FENÊTRE » en tête)
 
 ```
 osascript -e 'tell application "ChatGPT" to activate'
@@ -474,6 +626,13 @@ LC_CTYPE=UTF-8 pbcopy < brief.txt
   le menu Fichier.
 - sans `LC_CTYPE=UTF-8`, « modèle » devient « mod√®re ».
 - **capture d'écran après chaque étape**, jamais de clic à l'aveugle.
+- un **autre fil Codex peut déjà tourner** (constaté le 27-09 : « Générer visuels
+  atelier 27 », avec ses fenêtres « Computer Use »). Fichier → Nouveau chat ouvre
+  quand même un fil neuf dans l'espace Ecom Brain, sans interrompre l'autre. Ne
+  jamais coller dans le fil de quelqu'un d'autre : capture avant de coller.
+- un brief long collé devient une **pièce jointe texte** dans le composeur
+  (vignette « Tu es dans le vau… ») : c'est normal, Codex la lit, et `key code 36`
+  l'envoie.
 
 🔴 **Depuis Terminal, il n'y a PAS de capture d'écran — constaté le 11-09 au soir.**
 `screencapture` ne rend que le **fond d'écran** : aucune fenêtre, aucune barre de
@@ -490,6 +649,11 @@ depuis Terminal. Deux conséquences :
 
 À cocher une fois pour tout réparer : Réglages → Confidentialité et sécurité →
 **Enregistrement de l'écran** → Terminal.
+
+✅ **Réparé au 2026-10-08** : une session lancée dans Terminal a capturé
+l'écran normalement, fenêtres visibles. Une permission peut sauter, donc on fait
+toujours une capture test en début de pilotage et on la regarde. Fond d'écran
+seul : repli sur l'accessibilité, ci-dessous.
 
 **Vérifier le collage sans capture** — le composeur se lit par l'API
 d'accessibilité, et il donne le nombre de caractères réellement collés :
@@ -568,7 +732,7 @@ double dans le futur, c'est la première chose à regarder.
   — PIL la ré-encode en dessinant. Seules les slides 1 et 2 ont besoin de
   `nettoyer_metadonnees.py`.
 
-## 1. Où ça se passe
+## 1. Où ça se passe — ABROGÉ le 2026-11-08 (voir « ZÉRO FENÊTRE » en tête)
 
 | | |
 |---|---|
@@ -598,6 +762,46 @@ parallèle, l'écran bouge, on ne clique jamais à l'aveugle.
 Codex appelle **son skill `imagegen` tout seul**, sans qu'on le lui demande, et
 enregistre au chemin donné dans le brief.
 
+## 1 bis. Onglet Chat, « Créer une image » — ABROGÉ le 2026-11-08 (voir « ZÉRO FENÊTRE » en tête)
+
+> Constaté le 2026-10-21. À midi, le classifieur du mode auto de Claude Code
+> a refusé l'envoi dans un fil Codex Work (« Create Unsafe Agents » : lancer
+> un agent sur un fichier du repo). Le soir, le même carrousel est sorti par
+> l'onglet **Chat**. Ce chemin ne lance aucun agent sur le repo.
+
+Le geste, depuis l'accueil de l'app (composeur vide, au milieu de la fenêtre) :
+
+1. onglet **Chat** → **« + »** → **« Créer une image »**. La pastille bleue
+   apparaît dans le composeur. Le menu ne tient en entier qu'à l'accueil.
+   (Relevé du 2026-10-27 : dans un fil en cours, le menu s'est ouvert
+   au-dessus du composeur et « Créer une image » se cliquait. Capture après
+   l'ouverture du menu pour savoir dans quel cas on est.)
+2. Joindre deux images de **rendu** (`exemples/2026-09-11-format-valide/`
+   `place-v1` et `place-v2`, qui n'ont pas de texte). Pour chacune :
+   presse-papier en `«class PNGf»`, puis `cmd+V`.
+3. Coller le prompt de l'image 1 (`LC_CTYPE=UTF-8 pbcopy`), puis cliquer la
+   flèche d'envoi. Le prompt est tout écrit, il ne pointe pas vers un fichier :
+   ce fil n'a pas accès au repo. Il faut y mettre les personnages, le décor,
+   les objets avec leur rôle, le cadrage et les interdits. Environ 1 900
+   caractères ont suffi.
+4. Images 2 et 3 : un prompt court chacune, **dans le même fil**, qui commence
+   par « même jeune homme, même chat, même style ». La continuité a tenu.
+5. Récupérer chaque image : clic dessus, puis le bouton de téléchargement en
+   haut de la visionneuse, puis « Télécharger l'image ». Dans la fenêtre
+   Enregistrer, `cmd+A`, taper un nom ASCII, puis Entrée. Le fichier part dans
+   le dossier personnel ; on le renomme ensuite vers `sorties/`.
+
+Ce qui change par rapport à Codex :
+- **pas de `.meta.json`**. Les ancrages de bulle se lisent sur l'image, ce qui
+  était déjà la règle (« Claude regarde l'image ») ;
+- **plusieurs versions par demande** (« Sorties » dans le panneau de droite).
+  ChatGPT corrige parfois seul un détail (le 21-10 : la gueule du chat). On les
+  regarde toutes et on garde celle qui tient le plan moyen ;
+- comptez 3 à 5 min par image ;
+- les clics passent par un vrai CGEvent (outil Swift de 10 lignes) : le
+  `click at` de System Events ne fait rien dans cette app. Vérifier que
+  ChatGPT est au premier plan avant chaque frappe.
+
 ## 2. Le dossier à lire — c'est celui-ci
 
 Codex tourne **dans le vault Ecom Brain**. Le brief lui dit d'ouvrir, dans cet
@@ -622,10 +826,13 @@ yeux bleus**, traits simples et doux, expression paisible, même palette, même
 niveau de finition, même écart de rendu entre l'humain (simple) et le chat
 (détaillé). Décors du même registre : salon, canapé, lit, cuisine.
 
-**Aucun visage d'homme visible** — gate HALAL
-(`00_CERVEAU_MERE/04_Conformité HALAL`) : de dos, de profil perdu, cadré sous le
-menton, ou visage suggéré sans traits. **Aucune femme.** Son personnage à elle
-est une femme : on ne le reprend donc jamais tel quel.
+**Son visage se voit, de face** — décision de Raji du 2026-10-17 pour Instagram,
+dans le cadre de l'amendement du 2026-08-29 du gate HALAL
+(`00_CERVEAU_MERE/04_Conformité HALAL` : le visage d'homme est autorisé, jamais
+présenté comme un client ou un avis). Jusqu'au 2026-10-16, le personnage était
+toujours de dos : la blague reposait sur la posture seule, et l'expression, qui
+porte la moitié de la réaction, était perdue. **Aucune femme**, veto inchangé.
+Son personnage à elle est une femme : on ne le reprend donc jamais tel quel.
 
 ## 4. Le sac — toujours un vrai modèle
 

@@ -1,0 +1,98 @@
+{%- comment -%}
+  Bloc image + texte — ossature relevee sur le-sac-chat.com le 2026-09-10.
+  Une image en carte arrondie d'un cote, un panneau teinte de l'autre : surtitre,
+  H2 mot-cle, paragraphe, trois puces titre + sous-texte, un bouton.
+
+  `image_droite` inverse les deux colonnes. C'est l'alternance qui donne le rythme :
+  sur le modele, les deux premiers blocs ont l'image a gauche et le troisieme la
+  passe a droite. L'inversion se fait en CSS (`order`), jamais en dupliquant le
+  balisage — l'ordre de lecture du DOM reste image puis texte dans les deux cas,
+  ce qui est aussi l'ordre correct une fois rempile en mobile.
+
+  Une puce sans titre ne s'affiche pas. Une section sans donnee ne se remplit
+  jamais au juge — meme regle que les fiches produit.
+{%- endcomment -%}
+{%- assign s = block.settings -%}
+<section class="estrora estrora-duo{% if s.image_droite %} estrora-duo--inverse{% endif %}" {{ block.shopify_attributes }}>
+  <div class="estrora-wrap">
+    <div class="estrora-duo__grille">
+
+      <div class="estrora-duo__media">
+        {%- if s.image != blank -%}
+          <img class="estrora-duo__img"
+               src="{{ s.image | image_url: width: 1100 }}"
+               srcset="{{ s.image | image_url: width: 600 }} 600w,
+                       {{ s.image | image_url: width: 900 }} 900w,
+                       {{ s.image | image_url: width: 1400 }} 1400w"
+               sizes="(max-width: 900px) 100vw, 46vw"
+               width="{{ s.image.width }}" height="{{ s.image.height }}"
+               alt="{{ s.image.alt | default: s.titre | escape }}" loading="lazy" decoding="async">
+        {%- endif -%}
+      </div>
+
+      <div class="estrora-duo__panneau">
+        {%- if s.surtitre != blank -%}
+          <p class="estrora-sur estrora-duo__sur">{{ s.surtitre }}</p>
+        {%- endif -%}
+        {%- if s.titre != blank -%}<h2 class="estrora-duo__titre">{{ s.titre }}</h2>{%- endif -%}
+        {%- if s.texte != blank -%}<div class="estrora-duo__texte">{{ s.texte }}</div>{%- endif -%}
+
+        {%- assign a_des_puces = false -%}
+        {%- for i in (1..3) -%}
+          {%- assign kt = 'puce' | append: i | append: '_titre' -%}
+          {%- if s[kt] != blank -%}{%- assign a_des_puces = true -%}{%- endif -%}
+        {%- endfor -%}
+
+        {%- if a_des_puces -%}
+          <ul class="estrora-duo__puces">
+            {%- for i in (1..3) -%}
+              {%- assign kt = 'puce' | append: i | append: '_titre' -%}
+              {%- assign kd = 'puce' | append: i | append: '_detail' -%}
+              {%- if s[kt] != blank -%}
+                <li>
+                  <span class="estrora-duo__coche" aria-hidden="true">
+                    <svg viewBox="0 0 20 20" width="20" height="20" fill="none">
+                      <circle cx="10" cy="10" r="10" fill="currentColor" opacity=".12"/>
+                      <path d="M6 10.5l2.6 2.6L14.5 7.2" stroke="currentColor" stroke-width="1.7"
+                            stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </span>
+                  <span>
+                    <strong>{{ s[kt] }}</strong>
+                    {%- if s[kd] != blank -%}<span class="estrora-duo__detail">{{ s[kd] }}</span>{%- endif -%}
+                  </span>
+                </li>
+              {%- endif -%}
+            {%- endfor -%}
+          </ul>
+        {%- endif -%}
+
+        {%- if s.cta_texte != blank and s.cta_lien != blank -%}
+          <a class="estrora-duo__cta" href="{{ s.cta_lien }}">{{ s.cta_texte }}</a>
+        {%- endif -%}
+      </div>
+
+    </div>
+  </div>
+</section>
+{% schema %}
+{
+  "name": "Estrora — Image + texte",
+  "settings": [
+    {"type":"image_picker","id":"image","label":"Image"},
+    {"type":"checkbox","id":"image_droite","label":"Image à droite","default":false},
+    {"type":"text","id":"surtitre","label":"Surtitre"},
+    {"type":"text","id":"titre","label":"Titre (H2)"},
+    {"type":"richtext","id":"texte","label":"Paragraphe"},
+    {"type":"text","id":"puce1_titre","label":"Puce 1 — titre"},
+    {"type":"text","id":"puce1_detail","label":"Puce 1 — détail"},
+    {"type":"text","id":"puce2_titre","label":"Puce 2 — titre"},
+    {"type":"text","id":"puce2_detail","label":"Puce 2 — détail"},
+    {"type":"text","id":"puce3_titre","label":"Puce 3 — titre"},
+    {"type":"text","id":"puce3_detail","label":"Puce 3 — détail"},
+    {"type":"text","id":"cta_texte","label":"Bouton — libellé"},
+    {"type":"url","id":"cta_lien","label":"Bouton — lien"}
+  ],
+  "presets": [{"name":"Estrora — Image + texte"}]
+}
+{% endschema %}

@@ -1,0 +1,15 @@
+Bonjour{% if first_name %} {{ first_name }}{% endif %},
+
+Votre panier est toujours enregistré.
+
+Vous hésitez entre deux modèles ? Répondez à ce mail avec le poids de votre chat et l'usage prévu : voiture, train, avion ou vétérinaire. Nous vous indiquons le sac qui lui convient.
+
+Reprendre ma commande : {{ event.extra.checkout_url }}
+
+Pour chaque sac : livraison offerte, ebook offert et carte cadeau de 20 €.
+
+L'équipe Le Sac Chat
+
+--
+Le Sac Chat · Rue des Eburons 66, 4000 Liège, Belgique · chatsacofficiel@gmail.com
+{% unsubscribe %}

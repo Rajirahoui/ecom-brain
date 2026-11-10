@@ -1,0 +1,118 @@
+{
+  "plateforme": "temu",
+  "id": "601105158617610",
+  "titre": "Table Basse, Table de Salon en Bois, Style Moderne, Hauteur Réglable, Table de Salon Multifonctionnelle Quatre-en-Un, Table Basse avec Espace de Rangement Caché, Extensible et Réglable en Hauteur, Convient pour Salon, Chambre, Bureau",
+  "prix": "110,41€",
+  "vendus": 280,
+  "vendeur": null,
+  "specs": [
+    {
+      "nom": "Style",
+      "valeurs": [
+        "Contemporain"
+      ]
+    },
+    {
+      "nom": "Matériau du cadre de table",
+      "valeurs": [
+        "Métal"
+      ]
+    },
+    {
+      "nom": "Matériau du dessus de table",
+      "valeurs": [
+        "Bois d'ingénierie"
+      ]
+    },
+    {
+      "nom": "Caractéristiques",
+      "valeurs": [
+        "Hauteur réglable"
+      ]
+    },
+    {
+      "nom": "Matériau",
+      "valeurs": [
+        "Bois",
+        "Panneau à base de bois"
+      ]
+    },
+    {
+      "nom": "Mode d'alimentation",
+      "valeurs": [
+        "Utilisation sans électricité"
+      ]
+    },
+    {
+      "nom": "Contenir des matériaux en bois ou non",
+      "valeurs": [
+        "Oui"
+      ]
+    },
+    {
+      "nom": "Espèces d'arbres",
+      "valeurs": [
+        "Bois dur"
+      ]
+    },
+    {
+      "nom": "Type de formation de bois",
+      "valeurs": [
+        "Autre"
+      ]
+    },
+    {
+      "nom": "Marque",
+      "valeurs": [
+        "MSFE"
+      ]
+    },
+    {
+      "nom": "Propriétés de la batterie",
+      "valeurs": [
+        "Sans batterie"
+      ]
+    },
+    {
+      "nom": "Assemblé ou non",
+      "valeurs": [
+        "Oui"
+      ]
+    },
+    {
+      "nom": "Hauteur après assemblage",
+      "valeurs": [
+        "<27 pouces"
+      ]
+    },
+    {
+      "nom": "Référence",
+      "valeurs": [
+        "CV10794241"
+      ]
+    },
+    {
+      "nom": "Origine",
+      "valeurs": [
+        "Shanghai, China"
+      ]
+    }
+  ],
+  "variantes": [
+    {
+      "specs": [
+        "Couleur: Couleur Du Bois"
+      ],
+      "prix": "110,41€",
+      "stock": 156,
+      "image": "https://img.kwcdn.com/product/fancy/5fa4ae6b-ad9c-408c-abb0-cfac3b895a48.jpg"
+    }
+  ],
+  "url_source": "https://www.temu.com/goods.html?goods_id=601105158617610",
+  "recupere_le": "2026-10-18",
+  "images": {
+    "galerie": 8,
+    "variantes": 1,
+    "description": 0
+  }
+}

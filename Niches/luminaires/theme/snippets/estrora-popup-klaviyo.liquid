@@ -1,0 +1,135 @@
+{%- comment -%}
+  Popup Klaviyo : quand il s'ouvre, et comment il se ferme.
+
+  1. Ouverture : 20 s après le choix des cookies. Demande de Raji, 2026-10-04.
+  Klaviyo l'ouvrait à 10 s ou à 35 % de défilement. Sur mobile, 35 % d'une fiche
+  produit se parcourt en quelques secondes : le popup tombait juste après le bandeau
+  cookies, deux panneaux d'affilée. Le formulaire est réglé dans Klaviyo sur « Only
+  show on custom trigger » (l'API ne sait pas poser ce réglage, il se fait dans
+  l'interface) et c'est ce script qui l'ouvre.
+  - Le compte part du signal `estrora:cookies-regles` du bandeau
+    (snippets/estrora-cookies.liquid) : choix fait, ou bandeau qui ne s'affiche pas.
+    Un visiteur qui a déjà répondu lors d'une visite précédente le voit donc 20 s
+    après son arrivée.
+  - Le départ est gardé en sessionStorage : changer de page ne relance pas le compte.
+    Si l'heure est passée pendant le changement de page, le popup attend 5 s sur la
+    nouvelle page, le temps qu'elle s'affiche.
+  - Un déclencheur personnalisé passe outre le ciblage du formulaire (doc Klaviyo).
+    Le script refait donc lui-même ce que Klaviyo faisait : rien si le popup a été
+    fermé ou rempli il y a moins de 30 jours (`klaviyoOnsite`, lu le 2026-10-04),
+    rien si Klaviyo connaît déjà le visiteur (cookie `__kla_id`), rien sur le panier,
+    et une seule ouverture par session.
+  - Tiroir panier ouvert à l'heure dite : le popup attend qu'il se ferme. On ne
+    coupe pas un achat.
+  - Zoom de la fiche ouvert (une `<dialog>` modale) : le popup attend aussi. Il
+    s'ouvrait dessous, invisible, et la garde du point 2 avalait alors les clics :
+    la croix du zoom ne fermait plus rien (signale par Raji le 2026-10-21, fiche
+    table basse). Toute `dialog[open]` passe donc devant la garde.
+
+  2. Fermeture : à la croix seulement. Demande de Raji, 2026-09-27.
+  Klaviyo le fermait au moindre toucher hors de sa carte, malgre le reglage
+  `click_outside_to_close: []` du formulaire. Sur mobile, un geste pour faire defiler
+  la page suffisait, et le client ne l'avait parfois meme pas vu. Une fermeture le
+  fait taire 30 jours (`after_close_or_submit_timeout`).
+  Tant que le popup est ouvert, un toucher hors de sa carte (`[data-testid="POPUP"]`)
+  est arrete avant d'atteindre Klaviyo. La croix, le champ et le bouton sont dans la
+  carte et marchent normalement. Echap ferme toujours le popup au clavier.
+  Si Klaviyo change sa structure, la garde ne trouve plus la carte et s'efface : le
+  popup retrouve alors son comportement d'origine, rien ne casse.
+
+  3. Image : la table basse dressée pour quatre, à la place du salon au lampadaire
+  (Raji, 2026-10-22). Remplacée dans la page, parce que l'API Klaviyo ne modifie pas
+  un formulaire publié. Détail dans le script plus bas.
+{%- endcomment -%}
+<script>
+  (function () {
+    var FORMULAIRE = 'VRC2kS'; // « Estrora — Popup bienvenue 10 % (v2) », publié
+    var DELAI = 20000;
+    var MINIMUM = 5000;
+    var DEPART = 'estrora_popup_depart';
+    var FAIT = 'estrora_popup_fait';
+
+    function lire(cle) { try { return sessionStorage.getItem(cle); } catch (e) { return null; } }
+    function ecrire(cle, v) { try { sessionStorage.setItem(cle, v); } catch (e) {} }
+
+    function dejaFerme() {
+      try {
+        var o = JSON.parse(localStorage.getItem('klaviyoOnsite') || '{}');
+        var f = o.viewedForms && o.viewedForms.modal && o.viewedForms.modal.disabledForms &&
+          o.viewedForms.modal.disabledForms[FORMULAIRE];
+        if (!f) return false;
+        if (!f.lastCloseTime) return true;
+        return Date.now() / 1000 - f.lastCloseTime < 30 * 86400;
+      } catch (e) { return false; }
+    }
+
+    function connu() {
+      var m = document.cookie.match(/(?:^|;\s*)__kla_id=([^;]+)/);
+      if (!m) return false;
+      try {
+        var o = JSON.parse(atob(decodeURIComponent(m[1])));
+        return !!(o.$exchange_id || o.$email || o.$phone_number);
+      } catch (e) { return false; }
+    }
+
+    function ouvrir() {
+      if (lire(FAIT) || dejaFerme() || connu() || /^\/cart/.test(location.pathname)) return;
+      var tiroir = document.querySelector('[data-panier]');
+      if (tiroir && !tiroir.hidden) return setTimeout(ouvrir, 3000);
+      var bandeau = document.querySelector('#e-ck[data-ouvert]'); // rouvert par « Gérer les cookies »
+      if (bandeau) return setTimeout(ouvrir, 3000);
+      var chat = document.querySelector('[data-lk]'); // Luckas ouvert : on n'interrompt pas une conversation
+      if (chat && !chat.hidden) return setTimeout(ouvrir, 3000);
+      if (document.querySelector('dialog[open]')) return setTimeout(ouvrir, 3000); // zoom de la fiche
+      ecrire(FAIT, '1');
+      window._klOnsite = window._klOnsite || [];
+      window._klOnsite.push(['openForm', FORMULAIRE]);
+    }
+
+    var arme = false;
+    function armer() {
+      if (arme) return;
+      arme = true;
+      var depart = parseInt(lire(DEPART), 10);
+      if (!depart) { depart = Date.now(); ecrire(DEPART, String(depart)); }
+      setTimeout(ouvrir, Math.max(depart + DELAI - Date.now(), MINIMUM));
+    }
+
+    if (window.estroraCookiesRegles) armer();
+    else document.addEventListener('estrora:cookies-regles', armer);
+  })();
+
+  (function () {
+    function garde(e) {
+      var modal = document.querySelector('[data-kl-scroll-locking-modal]');
+      if (!modal) return;
+      var carte = modal.querySelector('[data-testid="POPUP"]');
+      if (!carte || carte.contains(e.target)) return;
+      // Une dialog modale ouverte passe au-dessus du popup : ses clics sont les siens.
+      if (e.target.closest && e.target.closest('dialog[open]')) return;
+      e.stopPropagation();
+    }
+    ['pointerdown', 'pointerup', 'mousedown', 'mouseup', 'touchstart', 'touchend', 'click'].forEach(function (t) {
+      window.addEventListener(t, garde, { capture: true, passive: true });
+    });
+  })();
+
+  (function () {
+    // 3. Image : la table basse à la place du salon au lampadaire (Raji, 2026-10-22).
+    // L'API Klaviyo ne modifie pas un formulaire publié : le formulaire VRC2kS garde l'ancienne
+    // image, et on la remplace ici dès que le popup entre dans la page. Si l'image est changée un
+    // jour dans l'interface Klaviyo, l'ancienne adresse ne se trouve plus et ce bloc ne fait rien.
+    var ANCIENNE = 'c0e66558-15dd-4f95-b536-4e3fedfe0717';
+    var NOUVELLE = 'https://cdn.klaviyomail.com/company/RKxHmY/images/9cfb1ed5-3c99-4ace-b1f6-9d12954be624.jpeg';
+    var TEXTE = 'Table basse relevable Estrora dépliée et dressée pour quatre devant un canapé';
+    function remplacer() {
+      var imgs = document.querySelectorAll('img[src*="' + ANCIENNE + '"]');
+      for (var i = 0; i < imgs.length; i++) {
+        imgs[i].removeAttribute('srcset');
+        imgs[i].src = NOUVELLE;
+        imgs[i].alt = TEXTE;
+      }
+    }
+    new MutationObserver(remplacer).observe(document.documentElement, { childList: true, subtree: true });
+  })();
+</script>

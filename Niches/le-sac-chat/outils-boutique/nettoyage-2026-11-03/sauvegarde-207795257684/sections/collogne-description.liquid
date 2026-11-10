@@ -1,0 +1,647 @@
+{% comment %}
+  Section: FAQ Accordéon
+  Auteur: Personnalisé
+{% endcomment %}
+
+<div class="faq-section">
+  <div class="faq-container">
+    {% if section.settings.faq_heading != blank %}
+      <h2 class="faq-heading">{{ section.settings.faq_heading }}</h2>
+    {% endif %}
+
+    <div class="faq-list">
+      {% for block in section.blocks %}
+        <div class="faq-item" {{ block.shopify_attributes }}>
+          <button class="faq-question" type="button" aria-expanded="false">
+            <span class="faq-question-text">{{ block.settings.faq_question }}</span>
+            <svg class="faq-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M19 9l-7 7-7-7"/>
+            </svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              {{ block.settings.faq_answer }}
+            </div>
+          </div>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+
+<style>
+  .faq-section {
+    padding: {{ section.settings.faq_section_padding_top }}px 0 {{ section.settings.faq_section_padding_bottom }}px;
+    background-color: {{ section.settings.faq_background_color }};
+  }
+
+  .faq-container {
+    max-width: {{ section.settings.faq_container_width }}px;
+    margin: 0 auto;
+    padding: 0 {{ section.settings.faq_container_padding }}px;
+  }
+
+  .faq-heading {
+    font-size: {{ section.settings.faq_heading_font_size }}px;
+    font-weight: {{ section.settings.faq_heading_font_weight }};
+    color: {{ section.settings.faq_heading_color }};
+    text-align: {{ section.settings.faq_heading_alignment }};
+    margin-bottom: {{ section.settings.faq_heading_margin_bottom }}px;
+    line-height: 1.2;
+  }
+
+  .faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: {{ section.settings.faq_item_gap }}px;
+  }
+
+  .faq-item {
+    background: {{ section.settings.faq_item_background }};
+    border: {{ section.settings.faq_item_border_width }}px solid {{ section.settings.faq_item_border_color }};
+    border-radius: {{ section.settings.faq_item_border_radius }}px;
+    overflow: hidden;
+    transition: all {{ section.settings.faq_transition_speed }}ms ease;
+    box-shadow: {{ section.settings.faq_item_shadow }};
+  }
+
+  {% if section.settings.faq_enable_hover_effect %}
+  .faq-item:hover {
+    border-color: {{ section.settings.faq_item_hover_border_color }};
+    box-shadow: {{ section.settings.faq_item_hover_shadow }};
+    transform: translateY({{ section.settings.faq_hover_lift }}px);
+  }
+  {% endif %}
+
+  .faq-item.active {
+    border-color: {{ section.settings.faq_item_active_border_color }};
+    background: {{ section.settings.faq_item_active_background }};
+  }
+
+  .faq-question {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: {{ section.settings.faq_question_padding_vertical }}px {{ section.settings.faq_question_padding_horizontal }}px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    text-align: left;
+    transition: all {{ section.settings.faq_transition_speed }}ms ease;
+  }
+
+  .faq-question:hover {
+    background: {{ section.settings.faq_question_hover_background }};
+  }
+
+  .faq-question-text {
+    font-size: {{ section.settings.faq_question_font_size }}px;
+    font-weight: {{ section.settings.faq_question_font_weight }};
+    color: {{ section.settings.faq_question_color }};
+    line-height: {{ section.settings.faq_question_line_height }};
+    flex: 1;
+    padding-right: 20px;
+  }
+
+  .faq-item.active .faq-question-text {
+    color: {{ section.settings.faq_question_active_color }};
+  }
+
+  .faq-icon {
+    flex-shrink: 0;
+    color: {{ section.settings.faq_icon_color }};
+    transition: transform {{ section.settings.faq_transition_speed }}ms ease;
+    width: {{ section.settings.faq_icon_size }}px;
+    height: {{ section.settings.faq_icon_size }}px;
+  }
+
+  .faq-item.active .faq-icon {
+    transform: rotate(180deg);
+    color: {{ section.settings.faq_icon_active_color }};
+  }
+
+  .faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height {{ section.settings.faq_transition_speed }}ms ease;
+  }
+
+  .faq-item.active .faq-answer {
+    max-height: 1000px;
+  }
+
+  .faq-answer-content {
+    padding: 0 {{ section.settings.faq_answer_padding_horizontal }}px {{ section.settings.faq_answer_padding_bottom }}px;
+    font-size: {{ section.settings.faq_answer_font_size }}px;
+    font-weight: {{ section.settings.faq_answer_font_weight }};
+    color: {{ section.settings.faq_answer_color }};
+    line-height: {{ section.settings.faq_answer_line_height }};
+  }
+
+  @media (max-width: 768px) {
+    .faq-heading {
+      font-size: {{ section.settings.faq_heading_font_size | minus: 10 }}px;
+    }
+    
+    .faq-question-text {
+      font-size: {{ section.settings.faq_question_font_size | minus: 2 }}px;
+    }
+    
+    .faq-answer-content {
+      font-size: {{ section.settings.faq_answer_font_size | minus: 1 }}px;
+    }
+  }
+</style>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    const faqItems = document.querySelectorAll('.faq-item');
+    
+    faqItems.forEach(item => {
+      const question = item.querySelector('.faq-question');
+      
+      question.addEventListener('click', function() {
+        const isActive = item.classList.contains('active');
+        
+        {% if section.settings.faq_close_others %}
+        // Fermer tous les autres items
+        faqItems.forEach(otherItem => {
+          if (otherItem !== item) {
+            otherItem.classList.remove('active');
+            otherItem.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+          }
+        });
+        {% endif %}
+        
+        // Toggle l'item actuel
+        if (isActive) {
+          item.classList.remove('active');
+          question.setAttribute('aria-expanded', 'false');
+        } else {
+          item.classList.add('active');
+          question.setAttribute('aria-expanded', 'true');
+        }
+      });
+    });
+
+    {% if section.settings.faq_open_first %}
+    // Ouvrir le premier item par défaut
+    if (faqItems.length > 0) {
+      faqItems[0].classList.add('active');
+      faqItems[0].querySelector('.faq-question').setAttribute('aria-expanded', 'true');
+    }
+    {% endif %}
+  });
+</script>
+
+{% schema %}
+{
+  "name": "FAQ Accordéon",
+  "settings": [
+    {
+      "type": "header",
+      "content": "⚙️ Configuration Générale"
+    },
+    {
+      "type": "text",
+      "id": "faq_heading",
+      "label": "Titre de la section",
+      "default": "Questions fréquentes"
+    },
+    {
+      "type": "range",
+      "id": "faq_container_width",
+      "label": "Largeur du conteneur",
+      "min": 800,
+      "max": 1600,
+      "step": 50,
+      "unit": "px",
+      "default": 1000
+    },
+    {
+      "type": "range",
+      "id": "faq_container_padding",
+      "label": "Padding du conteneur",
+      "min": 0,
+      "max": 60,
+      "step": 5,
+      "unit": "px",
+      "default": 20
+    },
+    {
+      "type": "color",
+      "id": "faq_background_color",
+      "label": "Couleur de fond de la section",
+      "default": "#ffffff"
+    },
+    {
+      "type": "range",
+      "id": "faq_section_padding_top",
+      "label": "Espacement haut",
+      "min": 0,
+      "max": 150,
+      "step": 10,
+      "unit": "px",
+      "default": 60
+    },
+    {
+      "type": "range",
+      "id": "faq_section_padding_bottom",
+      "label": "Espacement bas",
+      "min": 0,
+      "max": 150,
+      "step": 10,
+      "unit": "px",
+      "default": 60
+    },
+    {
+      "type": "header",
+      "content": "📝 Titre de la Section"
+    },
+    {
+      "type": "range",
+      "id": "faq_heading_font_size",
+      "label": "Taille du titre",
+      "min": 24,
+      "max": 80,
+      "step": 2,
+      "unit": "px",
+      "default": 48
+    },
+    {
+      "type": "select",
+      "id": "faq_heading_font_weight",
+      "label": "Épaisseur du titre",
+      "options": [
+        { "value": "400", "label": "Normal" },
+        { "value": "500", "label": "Medium" },
+        { "value": "600", "label": "Semi-Bold" },
+        { "value": "700", "label": "Bold" }
+      ],
+      "default": "400"
+    },
+    {
+      "type": "select",
+      "id": "faq_heading_alignment",
+      "label": "Alignement du titre",
+      "options": [
+        { "value": "left", "label": "Gauche" },
+        { "value": "center", "label": "Centre" },
+        { "value": "right", "label": "Droite" }
+      ],
+      "default": "center"
+    },
+    {
+      "type": "color",
+      "id": "faq_heading_color",
+      "label": "Couleur du titre",
+      "default": "#000000"
+    },
+    {
+      "type": "range",
+      "id": "faq_heading_margin_bottom",
+      "label": "Espace sous le titre",
+      "min": 20,
+      "max": 100,
+      "step": 5,
+      "unit": "px",
+      "default": 60
+    },
+    {
+      "type": "header",
+      "content": "📋 Items FAQ"
+    },
+    {
+      "type": "range",
+      "id": "faq_item_gap",
+      "label": "Espace entre les items",
+      "min": 0,
+      "max": 40,
+      "step": 2,
+      "unit": "px",
+      "default": 0
+    },
+    {
+      "type": "color",
+      "id": "faq_item_background",
+      "label": "Fond des items",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "faq_item_active_background",
+      "label": "Fond de l'item actif",
+      "default": "#ffffff"
+    },
+    {
+      "type": "range",
+      "id": "faq_item_border_width",
+      "label": "Épaisseur de bordure",
+      "min": 0,
+      "max": 5,
+      "step": 1,
+      "unit": "px",
+      "default": 1
+    },
+    {
+      "type": "color",
+      "id": "faq_item_border_color",
+      "label": "Couleur de bordure",
+      "default": "#e5e5e5"
+    },
+    {
+      "type": "color",
+      "id": "faq_item_hover_border_color",
+      "label": "Bordure au survol",
+      "default": "#cccccc"
+    },
+    {
+      "type": "color",
+      "id": "faq_item_active_border_color",
+      "label": "Bordure de l'item actif",
+      "default": "#000000"
+    },
+    {
+      "type": "range",
+      "id": "faq_item_border_radius",
+      "label": "Arrondi des items",
+      "min": 0,
+      "max": 30,
+      "step": 2,
+      "unit": "px",
+      "default": 0
+    },
+    {
+      "type": "select",
+      "id": "faq_item_shadow",
+      "label": "Ombre des items",
+      "options": [
+        { "value": "none", "label": "Aucune" },
+        { "value": "0 1px 3px rgba(0,0,0,0.05)", "label": "Très légère" },
+        { "value": "0 2px 5px rgba(0,0,0,0.08)", "label": "Légère" },
+        { "value": "0 2px 10px rgba(0,0,0,0.1)", "label": "Moyenne" }
+      ],
+      "default": "none"
+    },
+    {
+      "type": "checkbox",
+      "id": "faq_enable_hover_effect",
+      "label": "Activer l'effet de survol",
+      "default": false
+    },
+    {
+      "type": "select",
+      "id": "faq_item_hover_shadow",
+      "label": "Ombre au survol",
+      "options": [
+        { "value": "0 2px 5px rgba(0,0,0,0.08)", "label": "Légère" },
+        { "value": "0 2px 10px rgba(0,0,0,0.1)", "label": "Moyenne" },
+        { "value": "0 4px 15px rgba(0,0,0,0.15)", "label": "Forte" }
+      ],
+      "default": "0 2px 10px rgba(0,0,0,0.1)"
+    },
+    {
+      "type": "range",
+      "id": "faq_hover_lift",
+      "label": "Élévation au survol",
+      "min": -5,
+      "max": 0,
+      "step": 1,
+      "unit": "px",
+      "default": -2
+    },
+    {
+      "type": "header",
+      "content": "❓ Questions"
+    },
+    {
+      "type": "range",
+      "id": "faq_question_padding_vertical",
+      "label": "Padding vertical",
+      "min": 10,
+      "max": 50,
+      "step": 2,
+      "unit": "px",
+      "default": 24
+    },
+    {
+      "type": "range",
+      "id": "faq_question_padding_horizontal",
+      "label": "Padding horizontal",
+      "min": 10,
+      "max": 60,
+      "step": 5,
+      "unit": "px",
+      "default": 20
+    },
+    {
+      "type": "range",
+      "id": "faq_question_font_size",
+      "label": "Taille du texte",
+      "min": 14,
+      "max": 28,
+      "step": 1,
+      "unit": "px",
+      "default": 18
+    },
+    {
+      "type": "select",
+      "id": "faq_question_font_weight",
+      "label": "Épaisseur du texte",
+      "options": [
+        { "value": "400", "label": "Normal" },
+        { "value": "500", "label": "Medium" },
+        { "value": "600", "label": "Semi-Bold" }
+      ],
+      "default": "400"
+    },
+    {
+      "type": "color",
+      "id": "faq_question_color",
+      "label": "Couleur du texte",
+      "default": "#000000"
+    },
+    {
+      "type": "color",
+      "id": "faq_question_active_color",
+      "label": "Couleur du texte actif",
+      "default": "#000000"
+    },
+    {
+      "type": "color",
+      "id": "faq_question_hover_background",
+      "label": "Fond au survol",
+      "default": "rgba(0,0,0,0.02)"
+    },
+    {
+      "type": "range",
+      "id": "faq_question_line_height",
+      "label": "Hauteur de ligne",
+      "min": 1.2,
+      "max": 2.0,
+      "step": 0.1,
+      "default": 1.4
+    },
+    {
+      "type": "header",
+      "content": "💬 Réponses"
+    },
+    {
+      "type": "range",
+      "id": "faq_answer_padding_horizontal",
+      "label": "Padding horizontal",
+      "min": 10,
+      "max": 60,
+      "step": 5,
+      "unit": "px",
+      "default": 20
+    },
+    {
+      "type": "range",
+      "id": "faq_answer_padding_bottom",
+      "label": "Padding bas",
+      "min": 10,
+      "max": 50,
+      "step": 2,
+      "unit": "px",
+      "default": 24
+    },
+    {
+      "type": "range",
+      "id": "faq_answer_font_size",
+      "label": "Taille du texte",
+      "min": 13,
+      "max": 22,
+      "step": 1,
+      "unit": "px",
+      "default": 16
+    },
+    {
+      "type": "select",
+      "id": "faq_answer_font_weight",
+      "label": "Épaisseur du texte",
+      "options": [
+        { "value": "300", "label": "Light" },
+        { "value": "400", "label": "Normal" }
+      ],
+      "default": "400"
+    },
+    {
+      "type": "color",
+      "id": "faq_answer_color",
+      "label": "Couleur du texte",
+      "default": "#666666"
+    },
+    {
+      "type": "range",
+      "id": "faq_answer_line_height",
+      "label": "Hauteur de ligne",
+      "min": 1.4,
+      "max": 2.0,
+      "step": 0.1,
+      "default": 1.6
+    },
+    {
+      "type": "header",
+      "content": "🔽 Icônes"
+    },
+    {
+      "type": "range",
+      "id": "faq_icon_size",
+      "label": "Taille de l'icône",
+      "min": 16,
+      "max": 36,
+      "step": 2,
+      "unit": "px",
+      "default": 24
+    },
+    {
+      "type": "color",
+      "id": "faq_icon_color",
+      "label": "Couleur de l'icône",
+      "default": "#666666"
+    },
+    {
+      "type": "color",
+      "id": "faq_icon_active_color",
+      "label": "Couleur de l'icône active",
+      "default": "#000000"
+    },
+    {
+      "type": "header",
+      "content": "⚡ Comportement"
+    },
+    {
+      "type": "range",
+      "id": "faq_transition_speed",
+      "label": "Vitesse de transition",
+      "min": 200,
+      "max": 600,
+      "step": 50,
+      "unit": "ms",
+      "default": 300
+    },
+    {
+      "type": "checkbox",
+      "id": "faq_close_others",
+      "label": "Fermer les autres items en ouvrant un",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "faq_open_first",
+      "label": "Ouvrir le premier item par défaut",
+      "default": false
+    }
+  ],
+  "blocks": [
+    {
+      "type": "faq_item",
+      "name": "Question/Réponse",
+      "settings": [
+        {
+          "type": "text",
+          "id": "faq_question",
+          "label": "Question",
+          "default": "Votre question ici ?"
+        },
+        {
+          "type": "richtext",
+          "id": "faq_answer",
+          "label": "Réponse",
+          "default": "<p>Votre réponse détaillée ici.</p>"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "FAQ Accordéon",
+      "blocks": [
+        {
+          "type": "faq_item",
+          "settings": {
+            "faq_question": "Qu'est-ce qu'un sac cabine et pourquoi en choisir un ?",
+            "faq_answer": "<p>Un sac cabine est un bagage conçu pour respecter les dimensions autorisées en cabine d'avion.</p>"
+          }
+        },
+        {
+          "type": "faq_item",
+          "settings": {
+            "faq_question": "Comment savoir si le sac est compatible avec ma compagnie aérienne ?",
+            "faq_answer": "<p>Consultez les dimensions autorisées sur le site de votre compagnie aérienne.</p>"
+          }
+        },
+        {
+          "type": "faq_item",
+          "settings": {
+            "faq_question": "Le sac cabine passe-t-il sous le siège ou dans le compartiment au-dessus ?",
+            "faq_answer": "<p>Nos sacs cabine sont conçus pour passer dans le compartiment au-dessus.</p>"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

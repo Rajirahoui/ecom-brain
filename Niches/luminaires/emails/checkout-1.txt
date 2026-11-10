@@ -1,0 +1,15 @@
+Bonjour,
+
+Vous étiez en train de commander votre table basse sur estrora.com, et quelque chose vous a interrompu. Ça arrive.
+
+Votre panier est toujours enregistré :
+
+Reprendre ma commande : {{ event.extra.checkout_url }}
+
+Une question avant de valider ? Répondez simplement à ce mail, ou écrivez à contact@estrora.com.
+
+L'équipe Estrora
+
+--
+Estrora · Rue des Eburons, 4000 Liège, Belgique · contact@estrora.com
+{% unsubscribe %}

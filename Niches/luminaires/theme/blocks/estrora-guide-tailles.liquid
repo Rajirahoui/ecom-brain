@@ -1,0 +1,133 @@
+{%- comment -%}
+  Guide des tailles. Règle de proportion, pas une caractéristique produit.
+
+  Refonte du 2026-09-14, sur retour de Raji : « cette section est beaucoup trop
+  iatisée, j'aimerais une image qui représente ça ». L'image est un SCHÉMA DESSINÉ
+  ici, en SVG, pas une photo générée : c'est une règle de proportion, donc un trait
+  et une cote la disent mieux qu'une image d'ambiance — et un schéma ne vieillit pas,
+  ne se pixellise pas, pèse deux kilo-octets et reste juste au pixel près.
+
+  Refonte du 2026-10-04 (Raji : « dégueulasse, trop IA ») : les quatre cartes à coins
+  arrondis deviennent un tableau à filets fins, comme une fiche technique. Table à
+  gauche en Marcellus, diamètre conseillé à droite, puis un bouton au style de l'ajout
+  au panier. La légende sous la photo est retirée : elle redisait l'introduction.
+{%- endcomment -%}
+{%- assign s = block.settings -%}
+<section class="estrora estrora-tailles" {{ block.shopify_attributes }}>
+  <div class="estrora-wrap">
+    <div class="estrora-tailles__haut">
+      <div class="estrora-tailles__intro-bloc">
+        {%- if s.surtitre != blank -%}<p class="estrora-sur">{{ s.surtitre }}</p>{%- endif -%}
+        {%- if s.titre != blank -%}<h2>{{ s.titre }}</h2>{%- endif -%}
+        {%- if s.intro != blank -%}<p class="estrora-tailles__intro">{{ s.intro }}</p>{%- endif -%}
+      </div>
+
+      {%- if s.image != blank -%}
+        {%- comment -%}
+          Demande de Raji du 2026-09-14 : montrer la règle sur une vraie pièce du
+          catalogue plutôt que de la dessiner. La photo est prise de face, table
+          entière dans le cadre, suspension centrée : la proportion se lit d'un
+          coup d'œil, sans cote à tracer. Le schéma reste en repli si l'image est
+          retirée — la section ne se vide jamais.
+        {%- endcomment -%}
+        <figure class="estrora-tailles__exemple">
+          <img src="{{ s.image | image_url: width: 1400 }}"
+               srcset="{{ s.image | image_url: width: 700 }} 700w,
+                       {{ s.image | image_url: width: 1000 }} 1000w,
+                       {{ s.image | image_url: width: 1600 }} 1600w"
+               sizes="(max-width: 900px) 100vw, 56vw"
+               width="{{ s.image.width }}" height="{{ s.image.height }}"
+               alt="{{ s.image.alt | default: "Suspension centrée au-dessus d'une table de salle à manger" | escape }}"
+               loading="lazy" decoding="async">
+        </figure>
+      {%- else -%}
+      <figure class="estrora-tailles__schema">
+        <svg viewBox="0 0 520 300" role="img" aria-labelledby="e-schema-titre">
+          <title id="e-schema-titre">Schéma : le diamètre de la suspension vaut du tiers à la moitié de la largeur de la table</title>
+          <defs>
+            <marker id="e-fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+              <path d="M0 0 L10 5 L0 10 z" fill="currentColor"/>
+            </marker>
+            <marker id="e-fl-d" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+              <path d="M10 0 L0 5 L10 10 z" fill="currentColor"/>
+            </marker>
+          </defs>
+
+          <!-- plafond -->
+          <line x1="40" y1="26" x2="480" y2="26" stroke="currentColor" stroke-width="1" opacity=".28"/>
+          <!-- suspension : câble, dôme, halo -->
+          <line x1="260" y1="26" x2="260" y2="86" stroke="currentColor" stroke-width="1.2" opacity=".6"/>
+          <path d="M188 132c0-32 32-46 72-46s72 14 72 46z" fill="currentColor" opacity=".12"/>
+          <path d="M188 132c0-32 32-46 72-46s72 14 72 46z" fill="none" stroke="currentColor" stroke-width="1.4" opacity=".75"/>
+          <ellipse cx="260" cy="132" rx="72" ry="7" fill="currentColor" opacity=".2"/>
+          <path d="M196 146 L164 214 M324 146 L356 214" stroke="currentColor" stroke-width="1" opacity=".22"/>
+
+          <!-- cote du diamètre -->
+          <line x1="188" y1="160" x2="332" y2="160" stroke="currentColor" stroke-width="1"
+                marker-start="url(#e-fl-d)" marker-end="url(#e-fl)" opacity=".85"/>
+          <text x="260" y="152" text-anchor="middle" class="estrora-tailles__cote">Ø suspension</text>
+
+          <!-- table -->
+          <rect x="112" y="216" width="296" height="9" rx="2" fill="currentColor" opacity=".78"/>
+          <line x1="132" y1="225" x2="132" y2="272" stroke="currentColor" stroke-width="2" opacity=".55"/>
+          <line x1="388" y1="225" x2="388" y2="272" stroke="currentColor" stroke-width="2" opacity=".55"/>
+          <line x1="96" y1="272" x2="424" y2="272" stroke="currentColor" stroke-width="1" opacity=".28"/>
+
+          <!-- cote de la table -->
+          <line x1="112" y1="292" x2="408" y2="292" stroke="currentColor" stroke-width="1"
+                marker-start="url(#e-fl-d)" marker-end="url(#e-fl)" opacity=".85"/>
+          <text x="260" y="286" text-anchor="middle" class="estrora-tailles__cote">largeur de la table</text>
+
+          <!-- rappels d'aplomb -->
+          <line x1="188" y1="132" x2="188" y2="160" stroke="currentColor" stroke-width=".8" opacity=".4"/>
+          <line x1="332" y1="132" x2="332" y2="160" stroke="currentColor" stroke-width=".8" opacity=".4"/>
+          <line x1="112" y1="225" x2="112" y2="292" stroke="currentColor" stroke-width=".8" opacity=".4"/>
+          <line x1="408" y1="225" x2="408" y2="292" stroke="currentColor" stroke-width=".8" opacity=".4"/>
+        </svg>
+        <figcaption>Le diamètre se lit sur la largeur de la table, jamais sur la surface de la pièce.</figcaption>
+      </figure>
+      {%- endif -%}
+
+      {%- comment -%}
+        Le tableau et le bouton sont enfants de la grille, comme l'intro et la photo :
+        sur mobile ils suivent la photo, sur ordinateur ils passent sous l'intro, dans
+        la colonne de gauche (2026-10-04). Avant, ils couraient sur toute la largeur et
+        laissaient un grand blanc sous l'intro.
+      {%- endcomment -%}
+      <dl class="estrora-tailles__table">
+        {%- for i in (1..4) -%}
+          {%- assign kd = 'd' | append: i -%}{%- assign kn = 'n' | append: i -%}
+          {%- if s[kd] != blank -%}
+            <div class="estrora-tailles__ligne"><dt>{{ s[kd] }}</dt><dd>{{ s[kn] }}</dd></div>
+          {%- endif -%}
+        {%- endfor -%}
+      </dl>
+      {%- if s.cta_texte != blank and s.cta_lien != blank -%}
+        <a class="estrora-tailles__cta" href="{{ s.cta_lien }}">{{ s.cta_texte }}</a>
+      {%- endif -%}
+    </div>
+  </div>
+</section>
+{% schema %}
+{
+  "name": "Estrora — tailles",
+  "settings": [
+    {"type":"image_picker","id":"image","label":"Photo d'exemple","info":"Une pièce du catalogue centrée au-dessus d'une table, vue de face. Sans elle, le schéma dessiné prend le relais."},
+    {"type":"text","id":"surtitre","label":"Surtitre","default":"Guide des tailles"},
+    {"type":"text","id":"titre","label":"Titre","default":"Quel diamètre pour votre table ?"},
+    {"type":"textarea","id":"intro","label":"Introduction",
+     "default":"Choisissez une suspension dont le diamètre fait entre le tiers et la moitié de la largeur de votre table. C'est la proportion la plus courante en décoration."},
+    {"type":"text","id":"d1","label":"Repère 1","default":"Table de 100 cm"},
+    {"type":"text","id":"n1","label":"Détail 1","default":"Suspension de 33 à 50 cm"},
+    {"type":"text","id":"d2","label":"Repère 2","default":"Table de 140 cm"},
+    {"type":"text","id":"n2","label":"Détail 2","default":"Suspension de 46 à 70 cm"},
+    {"type":"text","id":"d3","label":"Repère 3","default":"Table de 180 cm"},
+    {"type":"text","id":"n3","label":"Détail 3","default":"Suspension de 60 à 90 cm, ou deux alignées"},
+    {"type":"text","id":"d4","label":"Repère 4"},
+    {"type":"text","id":"n4","label":"Détail 4"},
+    {"type":"text","id":"cta_texte","label":"Bouton — libellé","default":"Voir les suspensions"},
+    {"type":"url","id":"cta_lien","label":"Bouton — lien"}
+  ],
+  "presets": [{"name":"Estrora — tailles"}]
+}
+{% endschema %}

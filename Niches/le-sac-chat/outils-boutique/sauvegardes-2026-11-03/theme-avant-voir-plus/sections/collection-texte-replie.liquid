@@ -1,0 +1,120 @@
+{%- comment -%}
+  Texte SEO d'une collection, replié pour ne pas faire un mur de texte.
+  L'introduction (avant le premier titre) reste visible. Chaque titre <h2> de la
+  description devient un bouton qui déplie sa partie. Tout le texte reste dans la
+  page : Google le lit en entier.
+{%- endcomment -%}
+{%- liquid
+  assign source = collection
+  if section.settings.collection != blank
+    assign source = section.settings.collection
+  endif
+  assign texte = source.description
+-%}
+{%- if texte != blank -%}
+  {{ 'component-accordion.css' | asset_url | stylesheet_tag }}
+  {{ 'collapsible-content.css' | asset_url | stylesheet_tag }}
+  {%- style -%}
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+      padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+    }
+    @media screen and (min-width: 750px) {
+      .section-{{ section.id }}-padding {
+        padding-top: {{ section.settings.padding_top }}px;
+        padding-bottom: {{ section.settings.padding_bottom }}px;
+      }
+    }
+    .texte-replie__intro {
+      margin-bottom: 2rem;
+    }
+    .texte-replie .accordion__content {
+      padding-bottom: 1.5rem;
+    }
+  {%- endstyle -%}
+  <div class="texte-replie color-{{ section.settings.color_scheme }} gradient">
+    <div class="collapsible-content collapsible-none-layout isolate content-container content-container--full-width">
+      <div class="collapsible-content__wrapper section-{{ section.id }}-padding">
+        <div class="collapsible-content-wrapper-narrow">
+          {%- assign morceaux = texte | split: '<h2' -%}
+          {%- assign intro = morceaux | first | strip -%}
+          {%- if intro != blank -%}
+            <div class="texte-replie__intro rte">{{ intro }}</div>
+          {%- endif -%}
+          {%- for morceau in morceaux offset: 1 -%}
+            {%- assign tete = morceau | split: '</h2>' | first -%}
+            {%- assign titre = '<h2' | append: tete | append: '</h2>' | strip_html | strip -%}
+            {%- assign corps = morceau | remove_first: tete | remove_first: '</h2>' -%}
+            <div class="accordion">
+              <details id="Details-{{ section.id }}-{{ forloop.index }}">
+                <summary id="Summary-{{ section.id }}-{{ forloop.index }}">
+                  <h2 class="accordion__title">{{ titre }}</h2>
+                  {%- render 'icon-caret' -%}
+                </summary>
+                <div
+                  class="accordion__content rte"
+                  id="Contenu-{{ section.id }}-{{ forloop.index }}"
+                  role="region"
+                  aria-labelledby="Summary-{{ section.id }}-{{ forloop.index }}"
+                >
+                  {{ corps }}
+                </div>
+              </details>
+            </div>
+          {%- endfor -%}
+        </div>
+      </div>
+    </div>
+  </div>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Texte collection replié",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "collection",
+      "id": "collection",
+      "label": "Collection",
+      "info": "Vide : la collection de la page."
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.all.colors.label",
+      "default": "background-1"
+    },
+    {
+      "type": "header",
+      "content": "t:sections.all.padding.section_padding_heading"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_top",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_bottom",
+      "default": 36
+    }
+  ],
+  "presets": [
+    {
+      "name": "Texte collection replié"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,15 @@
+Bonjour{% if first_name %} {{ first_name }}{% endif %},
+
+Votre sac arrive bientôt. Un chat l'accepte mieux quand il le découvre sans contrainte. Dès qu'il est là :
+
+- Posez-le ouvert dans la pièce où votre chat passe ses journées, et laissez-le l'explorer 2 à 3 jours.
+- Glissez à l'intérieur un tee-shirt qui porte votre odeur, et une friandise.
+- Fermez-le 5 minutes avec votre chat dedans, puis récompensez-le à la sortie. Faites un premier trajet court, dans un endroit calme.
+
+Toutes les étapes, jusqu'au jour du départ, sont dans notre guide gratuit : lire le guide (https://le-sac-chat.com/ebook-offert).
+
+L'équipe Le Sac Chat
+
+--
+Le Sac Chat · Rue des Eburons 66, 4000 Liège, Belgique · chatsacofficiel@gmail.com
+{% unsubscribe %}

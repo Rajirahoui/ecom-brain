@@ -1,0 +1,44 @@
+[
+ {
+  "slug": "panier-1",
+  "nom": "Abandon 1",
+  "objet": "Votre sac vous attend",
+  "preheader": "Votre panier est gardé, vous pouvez reprendre où vous en étiez."
+ },
+ {
+  "slug": "panier-2",
+  "nom": "Abandon 2",
+  "objet": "Livraison, retours, taille : nos réponses",
+  "preheader": "Les trois questions qu'on nous pose le plus avant de commander."
+ },
+ {
+  "slug": "panier-3",
+  "nom": "Abandon 3",
+  "objet": "Besoin d'aide pour choisir ?",
+  "preheader": "Donnez-nous le poids de votre chat, on vous répond."
+ },
+ {
+  "slug": "postachat-1",
+  "nom": "Post-achat 1",
+  "objet": "Merci pour votre commande",
+  "preheader": "Voici ce qui se passe maintenant."
+ },
+ {
+  "slug": "postachat-2",
+  "nom": "Post-achat 2",
+  "objet": "Préparer votre chat à son sac",
+  "preheader": "Trois gestes simples à faire dès l'arrivée du sac."
+ },
+ {
+  "slug": "postachat-3",
+  "nom": "Post-achat 3",
+  "objet": "Votre sac vous convient ?",
+  "preheader": "Dites-nous ce qui va, et surtout ce qui ne va pas."
+ },
+ {
+  "slug": "cadeaux",
+  "nom": "Cadeaux",
+  "objet": "Vos cadeaux : l'ebook et votre carte cadeau de 20 €",
+  "preheader": "Merci pour votre commande, voici ce qui l'accompagne."
+ }
+]

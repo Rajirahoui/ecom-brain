@@ -6,17 +6,58 @@
   lang="{{ request.locale.iso_code }}"
 >
   <head>
+    {%- comment -%}
+      Safari n'a pas requestIdleCallback : predictive-search.js (Horizon) plantait sur
+      chaque page ouverte sur iPhone (« Can't find variable: requestIdleCallback »,
+      releve le 2026-10-22). Equivalent minimal, pose avant tout autre script.
+    {%- endcomment -%}
+    <script>
+      if (!window.requestIdleCallback) {
+        window.requestIdleCallback = function(cb){
+          var debut = Date.now();
+          return setTimeout(function(){ cb({ didTimeout: false, timeRemaining: function(){ return Math.max(0, 50 - (Date.now() - debut)); } }); }, 1);
+        };
+        window.cancelIdleCallback = function(id){ clearTimeout(id); };
+      }
+    </script>
+    {%- comment -%}
+      Images d'apercu des videos (galerie, zoom, section video) : un `poster` est
+      telecharge des la lecture de la page, meme avec preload="none". Lighthouse
+      mobile du 2026-10-22 en voyait 220 Ko partir avant la grande photo. Elles sont
+      donc posees en `data-poster` et ne sont demandees qu'une fois la page chargee.
+    {%- endcomment -%}
+    <script>
+      window.addEventListener('load', function(){
+        requestIdleCallback(function(){
+          document.querySelectorAll('video[data-poster]').forEach(function(v){ v.poster = v.getAttribute('data-poster'); });
+        });
+      });
+    </script>
     {%- if settings.favicon != blank -%}
       <link
         rel="icon"
         type="image/png"
-        href="{{ settings.favicon | image_url: width: 32, height: 32 }}"
+        href="{{ settings.favicon | image_url: width: 96, height: 96 }}"
       >
     {%- endif -%}
 
     {%- render 'view-transition-opt-in' -%}
 
     {%- render 'meta-tags' -%}
+    {%- comment -%}
+      Fiche produit : la premiere vue de la galerie est l'element le plus grand de l'ecran.
+      Annoncee ici, elle se telecharge en meme temps que les CSS au lieu d'attendre qu'ils
+      soient lus (1,2 a 2,6 s de decouverte tardive mesurees par Lighthouse le 2026-09-27).
+      Memes tailles que la galerie de sections/estrora-fiche.liquid.
+    {%- endcomment -%}
+    {%- if template.name == 'product' and product.media.size > 0 -%}
+      {%- assign vue = product.media.first -%}
+      <link rel="preload" as="image" fetchpriority="high"
+            href="{{ vue | image_url: width: 800 }}"
+            imagesrcset="{{ vue | image_url: width: 800 }} 800w, {{ vue | image_url: width: 1400 }} 1400w"
+            imagesizes="(max-width: 1000px) 100vw, 780px">
+    {%- endif -%}
+    <link rel="preload" as="font" type="font/woff2" href="{{ 'albert-sans-latin.woff2' | asset_url }}" crossorigin>
     {%- render 'stylesheets' -%}
     {%- render 'card-hover-effect-styles' -%}
     {%- render 'fonts' -%}
@@ -29,8 +70,18 @@
     {% endif %}
 
     {{ content_for_header }}
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Jost:wght@300;400;500&display=swap">
+  {%- comment -%}
+    Polices hebergees sur la boutique (2026-10-22) : Lighthouse mobile comptait 1 s de
+    blocage pour la feuille de Google Fonts (deux domaines de plus a joindre avant
+    d'afficher). Memes fichiers que Google (sous-ensemble latin, accents francais
+    compris), dans assets/. Albert Sans, le texte courant, est prechargee ; Newsreader
+    (titres) part des la lecture de ces regles.
+  {%- endcomment -%}
+  <style>
+@font-face{font-family:'Albert Sans';font-style:normal;font-weight:400 600;font-display:swap;src:url({{ 'albert-sans-latin.woff2' | asset_url }}) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Newsreader';font-style:italic;font-weight:400;font-display:swap;src:url({{ 'newsreader-italic-latin.woff2' | asset_url }}) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Newsreader';font-style:normal;font-weight:400 600;font-display:swap;src:url({{ 'newsreader-latin.woff2' | asset_url }}) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+  </style>
   {{ 'estrora.css' | asset_url | stylesheet_tag }}
   {%- render 'estrora-schema' -%}
 </head>
@@ -178,6 +229,14 @@
     {% endif %}
     {% section 'estrora-panier' %}
     {% render 'estrora-cookies' %}
+    {%- comment -%} Luckas retiré le 2026-10-21 à la demande de Raji (boutique à un seul produit).
+      Le snippet reste dans le thème : remettre la ligne `render 'estrora-luckas'` suffit. {%- endcomment -%}
+    {%- render 'estrora-popup-klaviyo' -%}
+    {%- comment -%}
+      La page de suivi est rendue par Track123 dans notre gabarit : ce snippet normalise
+      ce que l'application affiche. Il ne se charge que sur cette page.
+    {%- endcomment -%}
+    {%- if request.path contains '/apps/track123' -%}{% render 'estrora-suivi' %}{%- endif -%}
 </body>
 </html>
 

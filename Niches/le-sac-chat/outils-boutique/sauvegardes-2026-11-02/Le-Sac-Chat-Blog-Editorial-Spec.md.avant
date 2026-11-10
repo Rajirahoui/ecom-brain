@@ -1,0 +1,175 @@
+---
+status: current
+type: editorial-spec
+tags:
+  - seo
+  - blog
+  - sac-chat
+  - shopify
+  - claude-code-import
+created: 2026-07-04
+updated: 2026-07-09
+source: "C:/Users/redle/.claude/projects/C--Users-redle/memory/blog_spec_le_sac_chat.md"
+---
+
+# Le Sac Chat - Blog Editorial Spec
+
+Cette note recupere la regle qui etait dans l'ancienne memoire Claude Code connectee a VS Code : `C:/Users/redle/.claude/projects/C--Users-redle/memory/blog_spec_le_sac_chat.md`.
+
+Elle s'applique a tout article de blog pour `le-sac-chat.com`, en complement de [[Blog-SEO-Creation-Workflow]].
+
+## Regles absolues
+
+- Ne pas utiliser de tiret long dans les articles HTML.
+- Ne pas laisser d'artefacts de generation dans le texte : `lead`, `h3s`, `title`, `content`.
+- Ne pas mettre de markdown `**` dans le HTML.
+
+## Ton humain
+
+- Ecrire comme un blogueur passionne qui parle franchement.
+- Alterner phrases courtes et phrases plus longues.
+- Partir de situations concretes avec un chat : veterinaire, voiture, avion, attente, stress, fermeture du sac, ventilation.
+- Supprimer le remplissage : chaque phrase doit aider le lecteur.
+- Lire les phrases a voix haute : si ca sonne artificiel, reecrire.
+
+## Structure article complet
+
+- Intro courte, percutante et pas longue : environ 80 mots maximum, moins si possible.
+- L'intro repond directement au sujet du H1 des les premieres phrases.
+- L'intro ne doit pas tourner autour du sujet : elle donne tout de suite la reponse, puis annonce ce que le lecteur va comprendre.
+- L'intro contient naturellement le lien d'ancre principal.
+- H2 centres sur le H1, pas des questions generiques.
+- Les H2 doivent parler du meme sujet principal que le H1 : ils ne doivent pas seulement contenir le mot-cle, ils doivent repondre a l'intention exacte de l'article.
+- Environ 6 H2 par article complet, sauf besoin different de la SERP.
+- Chaque H2 doit apporter un angle different du sujet.
+- FAQ finale avec 5 vraies questions d'acheteurs.
+
+## H2 et H3
+
+Chaque section H2 peut contenir :
+
+- une courte phrase d'introduction en italique ;
+- 2 a 3 H3 concrets ;
+- un conseil expert une section sur deux ;
+- un tableau comparatif une section sur deux si utile ;
+- une courte phrase de conclusion en italique.
+
+Chaque H3 doit :
+
+- etre descriptif et concret ;
+- contenir le mot-cle principal de l'article ou une variation naturelle decoupee de ce mot-cle ;
+- contenir des informations pratiques ;
+- eviter le blabla ;
+- mentionner des vrais produits du site quand c'est pertinent.
+
+Pour Le Sac Chat, quand le mot-cle principal impose par l'utilisateur est `sac de transport pour chat`, chaque H1, H2 et H3 doit contenir une variation naturelle issue de ce mot-cle. Variations acceptees : `sac de transport chat`, `sac pour chat`, `transport pour chat`, `sac pour transporter son chat`, `sac de voyage pour chat`, `sac chat`, `sac de transport pour chaton`, `sac de transport pour deux chats`. Varier les formulations pour eviter une repetition artificielle.
+- Ne pas commencer tous les H2 par le mot-cle exact suivi de deux-points, par exemple `Sac de transport pour chat : ...`. Alterner avec des formulations naturelles comme `Quel sac de transport chat...`, `Les criteres d'un bon sac pour transporter son chat`, `Un sac pour chat bien ventile...`, `Les erreurs avant d'acheter un sac de voyage pour chat`.
+
+## Emphase SEO
+
+- Les mots en `<strong>` doivent alimenter le SEO : mot-cle principal, variante semantique, longue traine, critere d'achat ou benefice important.
+- Les `<strong>` doivent etre bien repartis dans l'article : intro, bloc produit, sections H2 importantes, FAQ ou conclusion. Ne pas les concentrer uniquement en haut de page.
+- Il doit y en avoir assez pour avoir un impact SEO visible : viser 2 a 3 expressions fortes par grande section quand c'est naturel, sans rendre le texte artificiel.
+- Ne pas mettre en `<strong>` des mots generiques comme `important`, `meilleur`, `simple` ou `conseil` sauf s'ils font partie d'une expression utile.
+- Ne pas forcer le mot `chat` dans chaque `<strong>` : l'expression doit rester naturelle et utile pour le lecteur.
+
+## Conseils expert
+
+Les tips expert utilisent la couleur de marque :
+
+```html
+<blockquote style="border-left:4px solid #F7888A;padding:12px 16px;margin:16px 0;background:#fef2f2;border-radius:0 8px 8px 0">
+  <p style="margin:0"><strong>Conseil :</strong> Texte concret et actionnable.</p>
+</blockquote>
+```
+
+Le conseil doit etre actionnable, pas une banalite.
+
+## Maillage interne
+
+- Le lien d'ancre doit fonctionner grammaticalement dans la phrase.
+- Le lien doit etre un objet naturel de la phrase, pas un lien pose apres `sur`, `chez` ou `via`.
+- La phrase autour du lien doit donner envie de cliquer.
+- Le lien principal apparait dans l'intro.
+- Par defaut : 1 lien dans le corps.
+- Maximum absolu : 3 liens cliquables au total par blog, en comptant les liens produit, les liens collection, les liens externes, les boutons et les images cliquables.
+- Si 2 produits sont mis en evidence, garder uniquement les boutons produit cliquables et ajouter au maximum 1 autre lien interne, idealement vers la collection mere.
+- Pour Le Sac Chat, privilegier les liens internes vers `le-sac-chat.com`.
+
+## Sources publiques
+
+- Ne jamais ajouter de section visible `Ressources`, `Sources` ou equivalent en fin d'article.
+- Les sources servent a verifier et enrichir la redaction, mais elles ne doivent pas etre affichees sous forme de liste publique dans le blog sauf demande explicite.
+- Si une information issue d'une source est importante, l'integrer naturellement dans le texte sans creer de bloc de liens externes.
+
+Format couleur marque :
+
+```html
+<a href="URL" title="TEXTE_ANCRE" style="color:#F7888A;font-weight:bold;text-decoration:underline">TEXTE_ANCRE</a>
+```
+
+## Produits
+
+- Ne jamais inventer un produit.
+- Utiliser uniquement des produits reels du site.
+- Pour les nouveaux standards Codex : mettre en avant 1 produit minimum et 2 produits maximum dans un article blog e-commerce.
+- Les promotions ou mises en avant produit doivent etre placees au debut de l'article, juste apres l'intro courte et avant les sections informatives denses.
+- Ne pas placer les produits au milieu du blog sauf demande explicite.
+- Le bloc produit doit arriver a un moment ou il donne envie de decouvrir la selection : probleme compris, benefice clair, choix simple.
+- Chaque produit mis en avant doit avoir : image, alt text, benefice court et CTA. Le lien doit etre porte par le CTA, pas par l'image, si cela fait depasser le budget de 3 liens.
+- Sur desktop / PC, les CTA des cartes produit doivent etre alignes sur la meme ligne visuelle. Utiliser des cartes de meme hauteur, un layout en colonne et pousser le CTA en bas de carte si necessaire.
+- Ne pas transformer l'article en catalogue.
+
+## Couleurs
+
+- Liens : `#F7888A`
+- Tips expert : bordure `#F7888A`
+- Fond des tips : `#fef2f2`
+- Boutons produit : `#F7888A`, sauf si une direction premium plus sobre est explicitement choisie.
+- Eviter le vert sur les elements de contenu.
+
+## Images
+
+- Maximum 3 images par article.
+- Format WebP obligatoire pour les images principales de blog Le Sac Chat, sauf blocage technique Shopify explicite.
+- Pour les demandes actuelles de l'utilisateur : generer une image principale attractive pour chaque blog.
+- Si un humain apparait, ne pas montrer son visage.
+- Pour Le Sac Chat, privilegier les scenes produit/chat, sans personne visible.
+- Reference visuelle durable Le Sac Chat : `_Generated/Images/le-sac-chat-style-reference-20260709.png`. Pour toutes les images et infographies de sacs pour chat, reprendre ce langage visuel : fond interieur lumineux creme, ambiance douce et premium, lumiere naturelle, decor minimal, sac gris/noir realiste, chat gris calme installe dans le sac, typographie titre serif elegante en gros, texte court sans surcharge, petit accent rose/saumon `#F7888A`.
+- Pour les infographies produit Le Sac Chat, garder la meme direction graphique que la reference : grand visuel produit a droite ou au centre, zone texte respirante, 1 message par image, pas de template trop charge, pas de style technique froid. Les images sans texte doivent quand meme montrer un benefice visible : chat apaise, espace, aeration, ouverture, fond stable, harnais ou usage transport.
+- Pour Le Sac Chat, le sac visible dans une image generee doit ressembler au vrai sac vendu sur la boutique, d'apres les images produit du shop. Ne pas inventer un nouveau modele, une nouvelle forme, des couleurs absentes ou un design qui ne correspond pas au produit reel.
+- Pour Le Sac Chat, l'image principale generee doit montrer un chat clairement installe dans le sac. Ne pas generer une image principale avec un sac vide, meme si le sac est joli ou bien cadre.
+- Pour Le Sac Chat, le chat dans l'image principale doit avoir l'air rassure, apaise et en securite dans le sac. Eviter les expressions tristes, apeurees, crispees ou trop alertees : yeux doux, posture detendue, repos, slow blink ou sommeil calme sont preferables.
+- Pour Le Sac Chat, ne pas utiliser l'image produit brute comme image principale de blog quand l'utilisateur demande une image generee. Generer un visuel lifestyle/editorial en reprenant l'image produit comme reference : meme forme generale, meme couleur, memes zones de maille, memes fermetures et proportions. L'image produit brute peut rester dans le bloc produit, mais le hero du blog doit etre une image generee a partir de cette reference.
+- Alt text descriptif obligatoire pour chaque image de blog Shopify, avec le mot-cle principal quand naturel.
+
+## Shopify
+
+- Ne pas mettre de markdown dans le HTML final.
+- Ne pas mettre de meta tags dans le body Shopify.
+- Remplir title, meta description, slug, excerpt si possible.
+- FAQ visible = schema FAQPage coherent si le theme ou les metafields le permettent.
+- Publier le blog directement sur le shop quand il est pret. Ne pas programmer une date de publication future sauf demande explicite de l'utilisateur.
+- Regle active depuis le 2026-07-07 : ne pas utiliser d'automatisation Codex pour les blogs Le Sac Chat. A la demande de l'utilisateur, preparer les articles SEO des 20 prochains jours sur le sac de transport pour chat et les programmer dans Shopify a raison de 1 article par jour.
+- Pour cette serie de 20 jours, chaque article doit etre programme dans Shopify avec une date future distincte, sauf correction explicite de l'utilisateur.
+- Pour une programmation Shopify fiable, utiliser GraphQL Admin : `publishDate` avec la date future et `isPublished=false`, puis verifier dans Shopify que l'article reste non publie jusqu'a la date prevue. Le champ REST `published_at` ne suffit pas comme preuve de programmation future.
+- Ne pas ajouter, afficher ni relier de compte TikTok pour Le Sac Chat, sauf demande explicite de l'utilisateur.
+
+## Rendu mobile (regles ajoutees le 2026-07-11)
+
+- Ne jamais utiliser une grille inline a 2 colonnes fixes (`grid-template-columns:minmax(180px,260px) 1fr`) pour un bloc produit : le texte est ecrase sur mobile. Utiliser soit `repeat(auto-fit,minmax(240px,1fr))`, soit la classe `.lsc-pcard` avec un bloc `<style>` en tete d'article contenant `@media (max-width:600px){.lsc-pcard{grid-template-columns:1fr}}`.
+- Tout `<table>` doit etre enveloppe dans `<div style="overflow-x:auto;-webkit-overflow-scrolling:touch">`. Un tableau de 4 colonnes non enveloppe force la page entiere hors du viewport mobile (bug constate le 2026-07-11 sur l'article train : layout force a 477px au lieu de 390px). Ajouter `min-width:560px` au tableau si 4 colonnes, `430px` si 3 colonnes.
+- Les rangees de cartes produit en flex doivent avoir `flex-wrap:wrap` et un `min-width` d'environ 210px par carte.
+
+## Optimisation recherches IA / GEO (standard ajoute le 2026-07-11)
+
+- Chaque article recoit un encadre `L'essentiel à retenir` place juste apres le bloc produit : 3 puces factuelles, phrases completes et autonomes, 1 a 2 `<strong>` maximum au total (variations du mot-cle), aucun lien, aucun chiffre invente. C'est la capsule citable pour ChatGPT/Perplexity.
+- Chaque article avec FAQ visible recoit un schema `FAQPage` JSON-LD en fin de body, genere depuis les paires H3/reponse de la section FAQ.
+- Chaque article recoit les metafields `global.title_tag` (≤ 55 caracteres, mot-cle au debut) et `global.description_tag` (130-155 caracteres, reponse directe a la question du titre).
+- Les reponses FAQ doivent repondre dans la premiere phrase (extraction locale par les IA : H2/H3 + premieres phrases).
+
+## A appliquer avec
+
+- [[Blog-SEO-Creation-Workflow]]
+- [[SEO-Ubersuggest-Workflow]]
+- [[Maillage-Interne-Silo-SEO]]

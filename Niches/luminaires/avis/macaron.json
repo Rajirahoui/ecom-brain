@@ -2,11 +2,32 @@
   {
     "texte": "Très beau, bien fait et arrivé intact. La luminosité est idéale pour l'installer au-dessus de la table à manger.",
     "pays": "Allemagne",
-    "date": "12 novembre 2025"
+    "date": "12 novembre 2025",
+    "nom": "R***t",
+    "carrousel": true
   },
   {
     "texte": "Esthétiquement, c'est agréable.",
     "pays": "Allemagne",
-    "date": "18 mai 2026"
+    "date": "18 mai 2026",
+    "note": 4,
+    "nom": "v***k",
+    "carrousel": true
+  },
+  {
+    "texte": "Parfait, je le recommande.",
+    "date": "10 décembre 2025",
+    "note": 5
+  },
+  {
+    "texte": "Tout est bon : très bien emballée et protégée, la lampe est conforme à la description. Merci !",
+    "date": "13 novembre 2025",
+    "note": 5,
+    "nom": "D***c"
+  },
+  {
+    "texte": "Très contente de cette belle lampe, vraiment de bonne qualité. Elle est arrivée plus vite que prévu.",
+    "date": "3 octobre 2025",
+    "note": 5
   }
 ]

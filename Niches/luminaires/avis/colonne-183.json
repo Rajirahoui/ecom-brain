@@ -2,11 +2,40 @@
   {
     "texte": "La lampe est excellente, dimmable, avec de nombreux réglages.",
     "pays": "Allemagne",
-    "date": "29 octobre 2025"
+    "date": "29 octobre 2025",
+    "nom": "l***r",
+    "carrousel": true
   },
   {
     "texte": "Parfait, donne beaucoup de lumière et est réglable en intensité.",
     "pays": "Espagne",
-    "date": "17 novembre 2025"
+    "date": "17 novembre 2025",
+    "carrousel": true
+  },
+  {
+    "texte": "Elle fonctionne et semble identique à la photo.",
+    "date": "9 décembre 2025",
+    "note": 5
+  },
+  {
+    "texte": "Très complète, et soignée dans les détails.",
+    "date": "1er décembre 2025",
+    "note": 5,
+    "nom": "E***r"
+  },
+  {
+    "texte": "Super lampe.",
+    "date": "12 novembre 2025",
+    "note": 5
+  },
+  {
+    "texte": "Super, très bien.",
+    "date": "8 novembre 2025",
+    "note": 5
+  },
+  {
+    "texte": "Excellente qualité et livraison très rapide.",
+    "date": "29 octobre 2025",
+    "note": 5
   }
 ]

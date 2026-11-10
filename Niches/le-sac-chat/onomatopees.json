@@ -116,6 +116,15 @@
     "Pfff.",
     "Hmpf."
    ]
+  },
+  "recherche": {
+   "humain": [
+    "Minou ?",
+    "Psst… ?"
+   ],
+   "chat": [
+    "Mrrp ?"
+   ]
   }
  },
  "derniers_usages": [
@@ -158,6 +167,307 @@
    "date": "2026-09-16",
    "publication": "la litiere",
    "texte": "Mouais…",
+   "locuteur": "humain",
+   "emotion": "resignation"
+  },
+  {
+   "date": "2026-09-17",
+   "publication": "le lit",
+   "texte": "C'est ça.",
+   "locuteur": "humain",
+   "emotion": "resignation"
+  },
+  {
+   "date": "2026-09-18",
+   "publication": "le bureau",
+   "texte": "Zzz…",
+   "locuteur": "chat",
+   "emotion": "fatigue"
+  },
+  {
+   "date": "2026-09-19",
+   "publication": "la bouderie",
+   "texte": "Oh…",
+   "locuteur": "humain",
+   "emotion": "attendrissement"
+  },
+  {
+   "date": "2026-09-20",
+   "publication": "les poils",
+   "texte": "Hein ?!",
+   "locuteur": "humain",
+   "emotion": "surprise"
+  },
+  {
+   "date": "2026-09-21",
+   "publication": "l'escorte de 3 h",
+   "texte": "Voilà.",
+   "locuteur": "humain",
+   "emotion": "resignation"
+  },
+  {
+   "date": "2026-09-22",
+   "publication": "la caisse a la verticale",
+   "texte": "Haaan…",
+   "locuteur": "humain",
+   "emotion": "fatigue"
+  },
+  {
+   "date": "2026-09-23",
+   "publication": "la main",
+   "texte": "D'accord.",
+   "locuteur": "humain",
+   "emotion": "resignation"
+  },
+  {
+   "date": "2026-09-24",
+   "publication": "le griffoir",
+   "texte": "Très bien.",
+   "locuteur": "humain",
+   "emotion": "vexation"
+  },
+  {
+   "date": "2026-09-25",
+   "publication": "le sac ouvert",
+   "texte": "Minou ?",
+   "locuteur": "humain",
+   "emotion": "recherche"
+  },
+  {
+   "date": "2026-09-26",
+   "publication": "le regime",
+   "texte": "Hmpf.",
+   "locuteur": "chat",
+   "emotion": "vexation"
+  },
+  {
+   "date": "2026-09-27",
+   "publication": "le coton-tige",
+   "texte": "Ah bon.",
+   "locuteur": "humain",
+   "emotion": "vexation"
+  },
+  {
+   "date": "2026-09-28",
+   "publication": "le jaloux",
+   "texte": "Prrr…",
+   "locuteur": "chat",
+   "emotion": "satisfaction"
+  },
+  {
+   "date": "2026-09-29",
+   "publication": "la valise",
+   "texte": "Bon, d'accord.",
+   "locuteur": "humain",
+   "emotion": "attendrissement"
+  },
+  {
+   "date": "2026-09-30",
+   "publication": "les chips",
+   "texte": "Hein ?!",
+   "locuteur": "humain",
+   "emotion": "surprise"
+  },
+  {
+   "date": "2026-10-01",
+   "publication": "la mue",
+   "texte": "Pfff…",
+   "locuteur": "humain",
+   "emotion": "resignation"
+  },
+  {
+   "date": "2026-10-05",
+   "publication": "le carnet",
+   "texte": "Miaaaou !",
+   "locuteur": "chat",
+   "emotion": "reclamation"
+  },
+  {
+   "date": "2026-10-07",
+   "publication": "le prenom",
+   "texte": "Mrrrp ?!",
+   "locuteur": "chat",
+   "emotion": "surprise"
+  },
+  {
+   "date": "2026-10-08",
+   "publication": "les croquettes",
+   "texte": "Ah bon.",
+   "locuteur": "humain",
+   "emotion": "vexation"
+  },
+  {
+   "date": "2026-10-09",
+   "publication": "la chaussette",
+   "texte": "Prrr…",
+   "locuteur": "chat",
+   "emotion": "satisfaction"
+  },
+  {
+   "date": "2026-10-10",
+   "publication": "le nouveau sac",
+   "texte": "D'accord.",
+   "locuteur": "humain",
+   "emotion": "resignation"
+  },
+  {
+   "date": "2026-10-11",
+   "publication": "les zoomies",
+   "texte": "Mrrrp ?",
+   "locuteur": "chat",
+   "emotion": "reclamation"
+  },
+  {
+   "date": "2026-10-12",
+   "publication": "la snob",
+   "texte": "…",
+   "locuteur": "chat",
+   "emotion": "gene"
+  },
+  {
+   "date": "2026-10-13",
+   "publication": "la chute",
+   "texte": "Mrrp.",
+   "locuteur": "chat",
+   "emotion": "satisfaction"
+  },
+  {
+   "date": "2026-10-14",
+   "publication": "la corbeille",
+   "texte": "Oh…",
+   "locuteur": "humain",
+   "emotion": "attendrissement"
+  },
+  {
+   "date": "2026-10-15",
+   "publication": "l'hotel",
+   "texte": "Hein ?!",
+   "locuteur": "humain",
+   "emotion": "surprise"
+  },
+  {
+   "date": "2026-10-16",
+   "publication": "les cartons",
+   "texte": "Prrr…",
+   "locuteur": "chat",
+   "emotion": "satisfaction"
+  },
+  {
+   "date": "2026-10-18",
+   "publication": "le jugement",
+   "texte": "Mouais…",
+   "locuteur": "humain",
+   "emotion": "resignation"
+  },
+  {
+   "date": "2026-10-19",
+   "publication": "l'oreiller",
+   "texte": "Mrrrr…",
+   "locuteur": "chat",
+   "emotion": "satisfaction"
+  },
+  {
+   "date": "2026-10-20",
+   "publication": "le poker face",
+   "texte": "Minou… ?",
+   "locuteur": "humain",
+   "emotion": "recherche"
+  },
+  {
+   "date": "2026-10-21",
+   "publication": "le concert",
+   "texte": "MIAOU !",
+   "locuteur": "humain",
+   "emotion": "vengeance"
+  },
+  {
+   "date": "2026-10-22",
+   "publication": "le poilu",
+   "texte": "Miaou ?!",
+   "locuteur": "chat",
+   "emotion": "surprise"
+  },
+  {
+   "date": "2026-10-27",
+   "publication": "le deuxieme chat",
+   "texte": "Très bien.",
+   "locuteur": "humain",
+   "emotion": "vexation"
+  },
+  {
+   "date": "2026-10-28",
+   "publication": "le metro",
+   "texte": "…",
+   "locuteur": "chat",
+   "emotion": "resignation"
+  },
+  {
+   "date": "2026-10-30",
+   "publication": "la chatiere",
+   "texte": "Miaou.",
+   "locuteur": "chat",
+   "emotion": "reclamation"
+  },
+  {
+   "date": "2026-10-31",
+   "publication": "les draps",
+   "texte": "Oh…",
+   "locuteur": "humain",
+   "emotion": "attendrissement"
+  },
+  {
+   "date": "2026-11-01",
+   "publication": "la boule de poils",
+   "texte": "Voilà.",
+   "locuteur": "humain",
+   "emotion": "resignation"
+  },
+  {
+   "date": "2026-11-04",
+   "publication": "le parapluie",
+   "texte": "Prrr…",
+   "locuteur": "chat",
+   "emotion": "satisfaction"
+  },
+  {
+   "date": "2026-11-05",
+   "publication": "la suiveuse",
+   "texte": "Bon, d'accord.",
+   "locuteur": "humain",
+   "emotion": "attendrissement"
+  },
+  {
+   "date": "2026-11-06",
+   "publication": "le premier vaccin",
+   "texte": "Haaan…",
+   "locuteur": "humain",
+   "emotion": "fatigue"
+  },
+  {
+   "date": "2026-11-07",
+   "publication": "la gamelle de 3 h",
+   "texte": "Mrrrr…",
+   "locuteur": "chat",
+   "emotion": "satisfaction"
+  },
+  {
+   "date": "2026-11-08",
+   "publication": "la coupe des griffes",
+   "texte": "Zzz…",
+   "locuteur": "chat",
+   "emotion": "fatigue"
+  },
+  {
+   "date": "2026-11-09",
+   "publication": "les trois stations",
+   "texte": "Hein ?!",
+   "locuteur": "humain",
+   "emotion": "surprise"
+  },
+  {
+   "date": "2026-11-10",
+   "publication": "la gamelle du voisin",
+   "texte": "Pfff…",
    "locuteur": "humain",
    "emotion": "resignation"
   }

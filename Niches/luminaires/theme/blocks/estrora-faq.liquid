@@ -1,0 +1,68 @@
+{%- comment -%}
+  FAQ de l'accueil. Refonte du 2026-10-04 (Raji : « trop IA ») : chaque question est
+  séparée par un filet fin et porte un signe plus qui pivote à l'ouverture, au lieu
+  d'une liste de lignes nues. La question « Pourquoi certaines caractéristiques ne
+  sont-elles pas indiquées ? » est retirée : un texte client ne parle pas de ce qu'il
+  ne sait pas. Elle laisse la place au choix du diamètre, la question du guide.
+  2026-10-22 : seize questions au lieu de cinq (Raji : « une FAQ sur la fiche et sur
+  l'accueil, qui répond à toutes les questions qu'on peut se poser »). Le même bloc sert
+  sur la fiche produit, avant les avis. Une question sans réponse ne s'affiche pas.
+  Valeurs par défaut = la FAQ de la table (build-theme/poser_faq_table.py) : un bloc ajouté
+  dans l'éditeur ne montre plus les questions des luminaires.
+{%- endcomment -%}
+{%- assign s = block.settings -%}
+<section class="estrora estrora-faq" {{ block.shopify_attributes }}>
+  <div class="estrora-wrap">
+    <h2>{{ s.titre }}</h2>
+    {%- for i in (1..16) -%}
+      {%- assign kq = 'q' | append: i -%}{%- assign kr = 'r' | append: i -%}
+      {%- if s[kq] != blank and s[kr] != blank -%}
+        <details class="estrora-faq__item">
+          <summary><span>{{ s[kq] }}</span><span class="estrora-faq__plus" aria-hidden="true"></span></summary>
+          <div class="estrora-faq__rep">{{ s[kr] }}</div>
+        </details>
+      {%- endif -%}
+    {%- endfor -%}
+  </div>
+</section>
+{% schema %}
+{
+  "name": "Estrora — FAQ",
+  "settings": [
+    {"type":"text","id":"titre","label":"Titre","default":"Vos questions"},
+    {"type":"text","id":"q1","label":"Question 1","default":"Quelles sont les dimensions de la table ?"},
+    {"type":"textarea","id":"r1","label":"Réponse 1","default":"Fermée, elle mesure 90 cm de long, 47,8 cm de profondeur et 46 cm de haut. Plateau levé, le dessus est à 61,7 cm du sol. Pour passer en table à manger, le grand plateau, plié en deux, s'ouvre comme un livre."},
+    {"type":"text","id":"q2","label":"Question 2","default":"Le plateau se lève-t-il facilement ?"},
+    {"type":"textarea","id":"r2","label":"Réponse 2","default":"Oui. Un mécanisme assisté accompagne le plateau quand vous le levez et le tient en position haute. Pour le redescendre, appuyez au centre du plateau et gardez les doigts loin des bras de levage."},
+    {"type":"text","id":"q3","label":"Question 3","default":"Quels rangements a-t-elle ?"},
+    {"type":"textarea","id":"r3","label":"Réponse 3","default":"Sous les deux plateaux, un coffre en trois compartiments. En bas, une étagère ouverte avec un tiroir en tissu noir. Le tiroir se retire si vous préférez une étagère de plus."},
+    {"type":"text","id":"q4","label":"Question 4","default":"En quelle matière est-elle ?"},
+    {"type":"textarea","id":"r4","label":"Réponse 4","default":"Plateaux et caisson en panneau de bois, au décor bois brun rustique. Pieds carrés en métal noir."},
+    {"type":"text","id":"q5","label":"Question 5","default":"Existe-t-elle dans d'autres couleurs ?"},
+    {"type":"textarea","id":"r5","label":"Réponse 5","default":"Non, elle existe en une seule finition : décor bois brun rustique et pieds noirs."},
+    {"type":"text","id":"q6","label":"Question 6","default":"La table arrive-t-elle montée ?"},
+    {"type":"textarea","id":"r6","label":"Réponse 6","default":"Non, elle arrive en kit, avec sa visserie et sa notice illustrée. Les pièces sont numérotées. Comptez environ une heure de montage. C'est plus simple à deux, et une visseuse fait gagner du temps."},
+    {"type":"text","id":"q7","label":"Question 7","default":"Comment l'entretenir ?"},
+    {"type":"textarea","id":"r7","label":"Réponse 7","default":"Un chiffon doux légèrement humide suffit, puis essuyez. Évitez les produits abrasifs et les éponges qui grattent."},
+    {"type":"text","id":"q8","label":"Question 8","default":"Sous quel délai serai-je livré ?"},
+    {"type":"textarea","id":"r8","label":"Réponse 8","default":"Votre table est préparée sur commande et expédiée sous 2 jours ouvrés, puis la livraison prend de 1 à 6 jours ouvrés. Dès l'expédition, vous recevez un e-mail avec votre numéro de suivi."},
+    {"type":"text","id":"q9","label":"Question 9","default":"La livraison est-elle payante ?"},
+    {"type":"textarea","id":"r9","label":"Réponse 9","default":"Non, elle est offerte en France et en Belgique."},
+    {"type":"text","id":"q10","label":"Question 10","default":"Puis-je retourner ma table ?"},
+    {"type":"textarea","id":"r10","label":"Réponse 10","default":"Oui. Vous avez 14 jours après réception pour changer d'avis, sans avoir à vous justifier. La table doit revenir complète et en bon état. Le renvoi est à nos frais, et nous vous remboursons sous 14 jours au plus."},
+    {"type":"text","id":"q11","label":"Question 11","default":"La table est-elle garantie ?"},
+    {"type":"textarea","id":"r11","label":"Réponse 11","default":"Oui, 2 ans contre les défauts de fabrication : une pièce, le mécanisme de levage ou une charnière qui ne fonctionne pas comme prévu en usage normal. Les rayures, les chocs et l'usure apparus après la livraison, comme les dégâts dus au montage ou à l'usage, ne sont pas couverts."},
+    {"type":"text","id":"q12","label":"Question 12","default":"Et si ma table arrive abîmée ?"},
+    {"type":"textarea","id":"r12","label":"Réponse 12","default":"Écrivez-nous dès réception à contact@estrora.com, avec une photo du colis et de la pièce abîmée. La pièce ou la table est alors remplacée, sans frais pour vous."},
+    {"type":"text","id":"q13","label":"Question 13","default":"Quels moyens de paiement acceptez-vous ?"},
+    {"type":"textarea","id":"r13","label":"Réponse 13","default":"Carte bancaire (Visa, Mastercard), PayPal, Apple Pay, Google Pay et Shop Pay. Le paiement est sécurisé et se règle en une fois."},
+    {"type":"text","id":"q14","label":"Question 14","default":"Comment vous contacter ?"},
+    {"type":"textarea","id":"r14","label":"Réponse 14","default":"Écrivez-nous à contact@estrora.com ou passez par la page Contact du site."},
+    {"type":"text","id":"q15","label":"Question 15"},
+    {"type":"textarea","id":"r15","label":"Réponse 15"},
+    {"type":"text","id":"q16","label":"Question 16"},
+    {"type":"textarea","id":"r16","label":"Réponse 16"}
+  ],
+  "presets": [{"name":"Estrora — FAQ"}]
+}
+{% endschema %}

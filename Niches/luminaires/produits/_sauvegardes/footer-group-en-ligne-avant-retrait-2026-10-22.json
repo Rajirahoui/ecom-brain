@@ -1,0 +1,26 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "type": "footer",
+  "name": "t:names.footer",
+  "sections": {
+    "estrora_pied": {
+      "type": "estrora-pied",
+      "settings": {
+        "col1_menu": "pied-boutique",
+        "col2_menu": "pied-aide",
+        "col3_menu": "pied-informations"
+      }
+    }
+  },
+  "order": [
+    "estrora_pied"
+  ]
+}

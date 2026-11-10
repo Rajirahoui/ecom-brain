@@ -1,0 +1,2225 @@
+{% comment %}
+  Section: Hero Banner PRO - Premium E-commerce
+  Description: Bannière hero ultra-professionnelle avec animations, styles d'avis multiples, 
+               adaptation parfaite mobile/desktop, et positionnement optimal du contenu
+  Version: 2.0 - Mobile Pro Edition
+{% endcomment %}
+
+<style>
+  /* ==================== VARIABLES & BASE ==================== */
+  .hero-pro-{{ section.id }} {
+    --hero-title-desktop: {{ section.settings.title_size_desktop }}px;
+    --hero-title-mobile: {{ section.settings.title_size_mobile }}px;
+    --hero-subtitle-desktop: {{ section.settings.subtitle_size_desktop }}px;
+    --hero-subtitle-mobile: {{ section.settings.subtitle_size_mobile }}px;
+    --animation-duration: {{ section.settings.animation_speed }}s;
+    --animation-delay: {{ section.settings.animation_delay }}s;
+    --header-height-desktop: {{ section.settings.header_height_desktop }}px;
+    --header-height-mobile: {{ section.settings.header_height_mobile }}px;
+    
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    min-height: {{ section.settings.section_height_desktop }}px;
+    display: flex;
+    align-items: {{ section.settings.vertical_alignment }};
+    overflow: hidden;
+    background-color: {{ section.settings.fallback_color }};
+  }
+
+  /* ==================== H1 SEO CACHÉ ==================== */
+  .hero-pro-{{ section.id }} .hero-title-seo {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  /* ==================== IMAGES RESPONSIVES ==================== */
+  .hero-pro-{{ section.id }} .hero-bg-desktop {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: {{ section.settings.image_position_desktop }};
+    display: block;
+    opacity: {{ section.settings.image_opacity_desktop | divided_by: 100.0 }};
+  }
+
+  .hero-pro-{{ section.id }} .hero-bg-mobile {
+    display: none;
+  }
+
+  /* ==================== OVERLAY GRADIENT PRO ==================== */
+  .hero-pro-{{ section.id }} .hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+  }
+
+  .hero-pro-{{ section.id }} .hero-overlay.gradient-left {
+    background: linear-gradient(90deg, 
+      {{ section.settings.overlay_color }} 0%, 
+      {{ section.settings.overlay_color | color_modify: 'alpha', 0.7 }} 35%,
+      {{ section.settings.overlay_color | color_modify: 'alpha', 0.3 }} 60%,
+      transparent 100%);
+  }
+
+  .hero-pro-{{ section.id }} .hero-overlay.gradient-right {
+    background: linear-gradient(270deg, 
+      {{ section.settings.overlay_color }} 0%, 
+      {{ section.settings.overlay_color | color_modify: 'alpha', 0.7 }} 35%,
+      {{ section.settings.overlay_color | color_modify: 'alpha', 0.3 }} 60%,
+      transparent 100%);
+  }
+
+  .hero-pro-{{ section.id }} .hero-overlay.gradient-center {
+    background: radial-gradient(ellipse at center, 
+      transparent 0%, 
+      {{ section.settings.overlay_color | color_modify: 'alpha', 0.5 }} 70%,
+      {{ section.settings.overlay_color }} 100%);
+  }
+
+  .hero-pro-{{ section.id }} .hero-overlay.gradient-bottom {
+    background: linear-gradient(0deg, 
+      {{ section.settings.overlay_color }} 0%, 
+      {{ section.settings.overlay_color | color_modify: 'alpha', 0.6 }} 40%,
+      transparent 100%);
+  }
+
+  .hero-pro-{{ section.id }} .hero-overlay.gradient-top {
+    background: linear-gradient(180deg, 
+      {{ section.settings.overlay_color }} 0%, 
+      {{ section.settings.overlay_color | color_modify: 'alpha', 0.6 }} 40%,
+      transparent 100%);
+  }
+
+  .hero-pro-{{ section.id }} .hero-overlay.solid {
+    background: {{ section.settings.overlay_color }};
+    opacity: {{ section.settings.overlay_opacity | divided_by: 100.0 }};
+  }
+
+  .hero-pro-{{ section.id }} .hero-overlay.none {
+    display: none;
+  }
+
+  /* ==================== LIEN IMAGE CLIQUABLE ==================== */
+  {% if section.settings.button_link != blank %}
+  .hero-pro-{{ section.id }} .hero-image-link {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 3;
+    cursor: pointer;
+    display: block;
+  }
+  {% endif %}
+
+  /* ==================== CONTAINER & CONTENT ==================== */
+  .hero-pro-{{ section.id }} .hero-container {
+    position: relative;
+    z-index: 4;
+    pointer-events: none;
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: {{ section.settings.content_padding_vertical }}px {{ section.settings.content_padding_horizontal }}px;
+    padding-top: calc({{ section.settings.content_padding_vertical }}px + var(--header-height-desktop));
+    display: flex;
+    justify-content: {{ section.settings.content_position_horizontal }};
+  }
+
+  .hero-pro-{{ section.id }} .hero-content {
+    max-width: {{ section.settings.content_max_width }}px;
+    text-align: {{ section.settings.text_alignment }};
+    pointer-events: none;
+  }
+
+  /* Les boutons laissent passer les clics au lien global en dessous */
+  .hero-pro-{{ section.id }} .hero-cta {
+    pointer-events: none;
+    cursor: pointer;
+  }
+
+  /* ==================== BADGE DE CONFIANCE ==================== */
+  .hero-pro-{{ section.id }} .trust-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 18px;
+    background: {{ section.settings.badge_bg_color }};
+    border-radius: 50px;
+    margin-bottom: 24px;
+    font-size: 14px;
+    font-weight: 600;
+    color: {{ section.settings.badge_text_color }};
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.2);
+  }
+
+  .hero-pro-{{ section.id }} .trust-badge svg {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+  }
+
+  /* ==================== TITRE DÉCORATIF (p tag) ==================== */
+  .hero-pro-{{ section.id }} .hero-title {
+    font-size: var(--hero-title-desktop);
+    font-weight: {{ section.settings.title_weight }};
+    color: {{ section.settings.title_color }};
+    margin: 0 0 {{ section.settings.title_spacing }}px 0;
+    line-height: {{ section.settings.title_line_height }};
+    letter-spacing: {{ section.settings.title_letter_spacing }}px;
+    text-shadow: {{ section.settings.text_shadow }};
+  }
+
+  .hero-pro-{{ section.id }} .hero-title .highlight {
+    color: {{ section.settings.title_highlight_color }};
+    position: relative;
+    white-space: nowrap;
+  }
+
+  {% if section.settings.highlight_style == "underline" %}
+  .hero-pro-{{ section.id }} .hero-title .highlight::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: {{ section.settings.title_highlight_color }};
+    border-radius: 2px;
+    opacity: 0.6;
+  }
+  {% elsif section.settings.highlight_style == "background" %}
+  .hero-pro-{{ section.id }} .hero-title .highlight {
+    background: {{ section.settings.title_highlight_color }};
+    color: {{ section.settings.highlight_text_on_bg }};
+    padding: 2px 12px;
+    border-radius: 4px;
+  }
+  {% elsif section.settings.highlight_style == "glow" %}
+  .hero-pro-{{ section.id }} .hero-title .highlight {
+    text-shadow: 0 0 20px {{ section.settings.title_highlight_color }}, 0 0 40px {{ section.settings.title_highlight_color }};
+  }
+  {% endif %}
+
+  /* ==================== SOUS-TITRE / SLOGAN ==================== */
+  .hero-pro-{{ section.id }} .hero-subtitle {
+    font-size: var(--hero-subtitle-desktop);
+    font-weight: {{ section.settings.subtitle_weight }};
+    color: {{ section.settings.subtitle_color }};
+    margin: 0 0 {{ section.settings.subtitle_spacing }}px 0;
+    line-height: 1.6;
+    opacity: 0.95;
+    text-shadow: {{ section.settings.text_shadow }};
+  }
+
+  /* ==================== BOUTONS CTA ==================== */
+  .hero-pro-{{ section.id }} .hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    justify-content: {{ section.settings.text_alignment }};
+    margin-bottom: 10px;
+  }
+
+  .hero-pro-{{ section.id }} .hero-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: {{ section.settings.button_padding_v }}px {{ section.settings.button_padding_h }}px;
+    font-size: {{ section.settings.button_font_size }}px;
+    font-weight: {{ section.settings.button_weight }};
+    color: {{ section.settings.button_text_color }};
+    background: {{ section.settings.button_bg_color }};
+    border: {{ section.settings.button_border_width }}px solid {{ section.settings.button_border_color }};
+    border-radius: {{ section.settings.button_radius }}px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    position: relative;
+    overflow: hidden;
+    box-shadow: {{ section.settings.button_shadow }};
+  }
+
+  .hero-pro-{{ section.id }} .hero-cta::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+    transition: left 0.6s ease;
+  }
+
+  .hero-pro-{{ section.id }} .hero-cta:hover::before {
+    left: 100%;
+  }
+
+  .hero-pro-{{ section.id }} .hero-cta:hover {
+    background: {{ section.settings.button_bg_hover }};
+    color: {{ section.settings.button_text_hover }};
+    transform: translateY(-3px);
+    box-shadow: {{ section.settings.button_shadow_hover }};
+  }
+
+  .hero-pro-{{ section.id }} .hero-cta svg {
+    width: 20px;
+    height: 20px;
+    transition: transform 0.3s ease;
+  }
+
+  .hero-pro-{{ section.id }} .hero-cta:hover svg {
+    transform: translateX(5px);
+  }
+
+  /* Bouton secondaire */
+  .hero-pro-{{ section.id }} .hero-cta-secondary {
+    background: {{ section.settings.button2_bg_color }};
+    color: {{ section.settings.button2_text_color }};
+    border: {{ section.settings.button2_border_width }}px solid {{ section.settings.button2_border_color }};
+    box-shadow: none;
+  }
+
+  .hero-pro-{{ section.id }} .hero-cta-secondary:hover {
+    background: {{ section.settings.button2_bg_hover }};
+    color: {{ section.settings.button2_text_hover }};
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  }
+
+  /* ==================== STYLES AVIS - MINIMAL ==================== */
+  .hero-pro-{{ section.id }} .rating-minimal {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: {{ section.settings.rating_margin_top }}px;
+    justify-content: {{ section.settings.text_alignment }};
+  }
+
+  .hero-pro-{{ section.id }} .rating-minimal .stars {
+    display: flex;
+    gap: 2px;
+  }
+
+  .hero-pro-{{ section.id }} .rating-minimal .star {
+    font-size: {{ section.settings.star_size }}px;
+    color: {{ section.settings.star_color }};
+  }
+
+  .hero-pro-{{ section.id }} .rating-minimal .rating-text {
+    font-size: {{ section.settings.rating_font_size }}px;
+    color: {{ section.settings.rating_text_color }};
+    font-weight: 500;
+    text-shadow: {{ section.settings.text_shadow }};
+  }
+
+  /* ==================== STYLES AVIS - BADGE ==================== */
+  .hero-pro-{{ section.id }} .rating-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: {{ section.settings.rating_badge_bg }};
+    padding: 12px 20px;
+    border-radius: 60px;
+    margin-top: {{ section.settings.rating_margin_top }}px;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.15);
+  }
+
+  .hero-pro-{{ section.id }} .rating-badge .stars {
+    display: flex;
+    gap: 2px;
+  }
+
+  .hero-pro-{{ section.id }} .rating-badge .star {
+    font-size: {{ section.settings.star_size }}px;
+    color: {{ section.settings.star_color }};
+  }
+
+  .hero-pro-{{ section.id }} .rating-badge .rating-info {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+  }
+
+  .hero-pro-{{ section.id }} .rating-badge .rating-score {
+    font-size: 16px;
+    font-weight: 700;
+    color: {{ section.settings.rating_text_color }};
+  }
+
+  .hero-pro-{{ section.id }} .rating-badge .rating-count {
+    font-size: 12px;
+    color: {{ section.settings.rating_text_color }};
+    opacity: 0.8;
+  }
+
+  /* ==================== STYLES AVIS - CARD ==================== */
+  .hero-pro-{{ section.id }} .rating-card {
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+    background: {{ section.settings.rating_card_bg }};
+    padding: 16px 24px;
+    border-radius: {{ section.settings.rating_card_radius }}px;
+    margin-top: {{ section.settings.rating_margin_top }}px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+    border: 1px solid rgba(255,255,255,0.1);
+  }
+
+  .hero-pro-{{ section.id }} .rating-card .rating-icon {
+    width: 48px;
+    height: 48px;
+    background: {{ section.settings.star_color }};
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    color: white;
+  }
+
+  .hero-pro-{{ section.id }} .rating-card .rating-content {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .hero-pro-{{ section.id }} .rating-card .stars {
+    display: flex;
+    gap: 2px;
+  }
+
+  .hero-pro-{{ section.id }} .rating-card .star {
+    font-size: 16px;
+    color: {{ section.settings.star_color }};
+  }
+
+  .hero-pro-{{ section.id }} .rating-card .rating-details {
+    font-size: 14px;
+    color: {{ section.settings.rating_card_text_color }};
+    font-weight: 500;
+  }
+
+  /* ==================== STYLES AVIS - SOCIAL PROOF ==================== */
+  .hero-pro-{{ section.id }} .rating-social {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-top: {{ section.settings.rating_margin_top }}px;
+    justify-content: {{ section.settings.text_alignment }};
+    flex-wrap: wrap;
+  }
+
+  .hero-pro-{{ section.id }} .rating-social .avatars {
+    display: flex;
+  }
+
+  .hero-pro-{{ section.id }} .rating-social .avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: 3px solid {{ section.settings.title_color }};
+    margin-left: -10px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    font-weight: 600;
+    color: white;
+    overflow: hidden;
+  }
+
+  .hero-pro-{{ section.id }} .rating-social .avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .hero-pro-{{ section.id }} .rating-social .avatar:first-child {
+    margin-left: 0;
+  }
+
+  .hero-pro-{{ section.id }} .rating-social .social-text {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .hero-pro-{{ section.id }} .rating-social .social-stars {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .hero-pro-{{ section.id }} .rating-social .stars {
+    display: flex;
+    gap: 1px;
+  }
+
+  .hero-pro-{{ section.id }} .rating-social .star {
+    font-size: 14px;
+    color: {{ section.settings.star_color }};
+  }
+
+  .hero-pro-{{ section.id }} .rating-social .score {
+    font-size: 14px;
+    font-weight: 700;
+    color: {{ section.settings.rating_text_color }};
+  }
+
+  .hero-pro-{{ section.id }} .rating-social .count {
+    font-size: 13px;
+    color: {{ section.settings.rating_text_color }};
+    opacity: 0.85;
+  }
+
+  /* ==================== STYLES AVIS - PREMIUM ==================== */
+  .hero-pro-{{ section.id }} .rating-premium {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-top: {{ section.settings.rating_margin_top }}px;
+    justify-content: {{ section.settings.text_alignment }};
+    flex-wrap: wrap;
+  }
+
+  .hero-pro-{{ section.id }} .rating-premium .big-score {
+    font-size: 48px;
+    font-weight: 800;
+    color: {{ section.settings.title_color }};
+    line-height: 1;
+    text-shadow: {{ section.settings.text_shadow }};
+  }
+
+  .hero-pro-{{ section.id }} .rating-premium .score-details {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .hero-pro-{{ section.id }} .rating-premium .stars {
+    display: flex;
+    gap: 3px;
+  }
+
+  .hero-pro-{{ section.id }} .rating-premium .star {
+    font-size: 20px;
+    color: {{ section.settings.star_color }};
+  }
+
+  .hero-pro-{{ section.id }} .rating-premium .review-count {
+    font-size: 14px;
+    color: {{ section.settings.rating_text_color }};
+    opacity: 0.9;
+  }
+
+  /* ==================== ANIMATIONS ==================== */
+  
+  /* Fade In */
+  .hero-pro-{{ section.id }}.animation-fade .hero-content > * {
+    opacity: 0;
+    animation: heroFadeIn-{{ section.id }} var(--animation-duration) ease forwards;
+  }
+
+  @keyframes heroFadeIn-{{ section.id }} {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+
+  /* Slide Up */
+  .hero-pro-{{ section.id }}.animation-slide-up .hero-content > * {
+    opacity: 0;
+    transform: translateY(40px);
+    animation: heroSlideUp-{{ section.id }} var(--animation-duration) ease forwards;
+  }
+
+  @keyframes heroSlideUp-{{ section.id }} {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* Slide Left */
+  .hero-pro-{{ section.id }}.animation-slide-left .hero-content > * {
+    opacity: 0;
+    transform: translateX(-40px);
+    animation: heroSlideLeft-{{ section.id }} var(--animation-duration) ease forwards;
+  }
+
+  @keyframes heroSlideLeft-{{ section.id }} {
+    from { opacity: 0; transform: translateX(-40px); }
+    to { opacity: 1; transform: translateX(0); }
+  }
+
+  /* Slide Right */
+  .hero-pro-{{ section.id }}.animation-slide-right .hero-content > * {
+    opacity: 0;
+    transform: translateX(40px);
+    animation: heroSlideRight-{{ section.id }} var(--animation-duration) ease forwards;
+  }
+
+  @keyframes heroSlideRight-{{ section.id }} {
+    from { opacity: 0; transform: translateX(40px); }
+    to { opacity: 1; transform: translateX(0); }
+  }
+
+  /* Zoom */
+  .hero-pro-{{ section.id }}.animation-zoom .hero-content > * {
+    opacity: 0;
+    transform: scale(0.9);
+    animation: heroZoom-{{ section.id }} var(--animation-duration) ease forwards;
+  }
+
+  @keyframes heroZoom-{{ section.id }} {
+    from { opacity: 0; transform: scale(0.9); }
+    to { opacity: 1; transform: scale(1); }
+  }
+
+  /* Blur In */
+  .hero-pro-{{ section.id }}.animation-blur .hero-content > * {
+    opacity: 0;
+    filter: blur(10px);
+    animation: heroBlur-{{ section.id }} var(--animation-duration) ease forwards;
+  }
+
+  @keyframes heroBlur-{{ section.id }} {
+    from { opacity: 0; filter: blur(10px); }
+    to { opacity: 1; filter: blur(0); }
+  }
+
+  /* Bounce */
+  .hero-pro-{{ section.id }}.animation-bounce .hero-content > * {
+    opacity: 0;
+    transform: translateY(-20px);
+    animation: heroBounce-{{ section.id }} var(--animation-duration) cubic-bezier(0.68, -0.55, 0.265, 1.55) forwards;
+  }
+
+  @keyframes heroBounce-{{ section.id }} {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* Animation Delays */
+  .hero-pro-{{ section.id }}[class*="animation-"] .hero-content > *:nth-child(1) { animation-delay: 0s; }
+  .hero-pro-{{ section.id }}[class*="animation-"] .hero-content > *:nth-child(2) { animation-delay: calc(var(--animation-delay) * 1); }
+  .hero-pro-{{ section.id }}[class*="animation-"] .hero-content > *:nth-child(3) { animation-delay: calc(var(--animation-delay) * 2); }
+  .hero-pro-{{ section.id }}[class*="animation-"] .hero-content > *:nth-child(4) { animation-delay: calc(var(--animation-delay) * 3); }
+  .hero-pro-{{ section.id }}[class*="animation-"] .hero-content > *:nth-child(5) { animation-delay: calc(var(--animation-delay) * 4); }
+  .hero-pro-{{ section.id }}[class*="animation-"] .hero-content > *:nth-child(6) { animation-delay: calc(var(--animation-delay) * 5); }
+
+  /* ==================== RESPONSIVE MOBILE - PRO EDITION ==================== */
+  @media (max-width: 768px) {
+    .hero-pro-{{ section.id }} {
+      min-height: {{ section.settings.section_height_mobile }}px;
+      align-items: {{ section.settings.vertical_alignment_mobile }};
+    }
+
+    /* Image mobile avec opacité spécifique */
+    .hero-pro-{{ section.id }} .hero-bg-desktop {
+      display: none;
+    }
+    
+    .hero-pro-{{ section.id }} .hero-bg-mobile {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: {{ section.settings.image_position_mobile }};
+      display: block;
+      opacity: {{ section.settings.image_opacity_mobile | divided_by: 100.0 }};
+    }
+
+    /* Overlay mobile spécifique - Style pro */
+    .hero-pro-{{ section.id }} .hero-overlay-mobile {
+      display: block;
+    }
+    
+    .hero-pro-{{ section.id }} .hero-overlay-desktop {
+      display: none;
+    }
+
+    /* Container mobile optimisé */
+    .hero-pro-{{ section.id }} .hero-container {
+      padding: {{ section.settings.content_padding_top_mobile }}px {{ section.settings.content_padding_x_mobile }}px {{ section.settings.content_padding_bottom_mobile }}px;
+      padding-top: calc({{ section.settings.content_padding_top_mobile }}px + var(--header-height-mobile));
+      justify-content: center;
+    }
+
+    .hero-pro-{{ section.id }} .hero-content {
+      text-align: {{ section.settings.text_alignment_mobile }};
+      max-width: 100%;
+      width: 100%;
+    }
+
+    /* Titre décoratif mobile */
+    .hero-pro-{{ section.id }} .hero-title {
+      font-size: var(--hero-title-mobile);
+      letter-spacing: {{ section.settings.title_letter_spacing_mobile }}px;
+      margin-bottom: {{ section.settings.title_spacing_mobile }}px;
+      line-height: {{ section.settings.title_line_height_mobile }};
+    }
+
+    .hero-pro-{{ section.id }} .hero-title .highlight {
+      white-space: normal;
+    }
+
+    {% if section.settings.highlight_style == "underline" %}
+    .hero-pro-{{ section.id }} .hero-title .highlight::after {
+      height: 3px;
+    }
+    {% endif %}
+
+    /* Sous-titre mobile */
+    .hero-pro-{{ section.id }} .hero-subtitle {
+      font-size: var(--hero-subtitle-mobile);
+      margin-bottom: {{ section.settings.subtitle_spacing_mobile }}px;
+      line-height: 1.5;
+    }
+
+    /* Badge mobile compact */
+    .hero-pro-{{ section.id }} .trust-badge {
+      font-size: {{ section.settings.badge_font_size_mobile }}px;
+      padding: 8px 14px;
+      margin-bottom: {{ section.settings.badge_margin_mobile }}px;
+      gap: 6px;
+    }
+
+    .hero-pro-{{ section.id }} .trust-badge svg {
+      width: 16px;
+      height: 16px;
+    }
+
+    /* Boutons mobile */
+    .hero-pro-{{ section.id }} .hero-buttons {
+      flex-direction: {{ section.settings.buttons_direction_mobile }};
+      gap: 12px;
+      justify-content: {{ section.settings.text_alignment_mobile }};
+      width: 100%;
+    }
+
+    .hero-pro-{{ section.id }} .hero-cta {
+      {% if section.settings.button_full_width_mobile %}
+      width: 100%;
+      justify-content: center;
+      {% else %}
+      width: auto;
+      {% endif %}
+      padding: {{ section.settings.button_padding_v_mobile }}px {{ section.settings.button_padding_h_mobile }}px;
+      font-size: {{ section.settings.button_font_size_mobile }}px;
+    }
+
+    .hero-pro-{{ section.id }} .hero-cta svg {
+      width: 18px;
+      height: 18px;
+    }
+
+    .hero-pro-{{ section.id }} .hero-cta:hover {
+      transform: none;
+    }
+
+    /* Avis mobile */
+    .hero-pro-{{ section.id }} .rating-minimal,
+    .hero-pro-{{ section.id }} .rating-social,
+    .hero-pro-{{ section.id }} .rating-premium {
+      justify-content: {{ section.settings.text_alignment_mobile }};
+      margin-top: {{ section.settings.rating_margin_top_mobile }}px;
+    }
+
+    .hero-pro-{{ section.id }} .rating-premium .big-score {
+      font-size: 36px;
+    }
+
+    .hero-pro-{{ section.id }} .rating-card {
+      padding: 12px 16px;
+      margin-top: {{ section.settings.rating_margin_top_mobile }}px;
+    }
+
+    .hero-pro-{{ section.id }} .rating-card .rating-icon {
+      width: 40px;
+      height: 40px;
+      font-size: 20px;
+    }
+
+    .hero-pro-{{ section.id }} .rating-badge {
+      margin-top: {{ section.settings.rating_margin_top_mobile }}px;
+      padding: 10px 16px;
+    }
+
+    .hero-pro-{{ section.id }} .rating-social .avatar {
+      width: 32px;
+      height: 32px;
+      font-size: 12px;
+      margin-left: -8px;
+    }
+
+    /* Animations réduites sur mobile pour performance */
+    @media (prefers-reduced-motion: reduce) {
+      .hero-pro-{{ section.id }}[class*="animation-"] .hero-content > * {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+        filter: none !important;
+      }
+    }
+  }
+
+  /* ==================== TRÈS PETITS ÉCRANS ==================== */
+  @media (max-width: 375px) {
+    .hero-pro-{{ section.id }} .hero-title {
+      font-size: calc(var(--hero-title-mobile) * 0.9);
+    }
+
+    .hero-pro-{{ section.id }} .hero-subtitle {
+      font-size: calc(var(--hero-subtitle-mobile) * 0.95);
+    }
+
+    .hero-pro-{{ section.id }} .hero-cta {
+      padding: {{ section.settings.button_padding_v_mobile | minus: 2 }}px {{ section.settings.button_padding_h_mobile | minus: 5 }}px;
+    }
+
+    .hero-pro-{{ section.id }} .rating-premium .big-score {
+      font-size: 32px;
+    }
+  }
+
+  /* ==================== SAFE AREA IOS ==================== */
+  @supports (padding-bottom: env(safe-area-inset-bottom)) {
+    .hero-pro-{{ section.id }} .hero-container {
+      padding-bottom: calc({{ section.settings.content_padding_bottom_mobile }}px + env(safe-area-inset-bottom));
+    }
+  }
+
+  /* ==================== EFFET PARALLAX ==================== */
+  {% if section.settings.enable_parallax %}
+  .hero-pro-{{ section.id }} .hero-bg-desktop,
+  .hero-pro-{{ section.id }} .hero-bg-mobile {
+    transform: scale(1.1);
+    will-change: transform;
+  }
+  
+  @media (max-width: 768px) {
+    .hero-pro-{{ section.id }} .hero-bg-desktop,
+    .hero-pro-{{ section.id }} .hero-bg-mobile {
+      transform: none;
+    }
+  }
+  {% endif %}
+</style>
+
+<section class="hero-pro-{{ section.id }} animation-{{ section.settings.animation_type }}" 
+         {% if section.settings.enable_parallax %}data-parallax="true"{% endif %}>
+  
+  {%- comment -%} IMAGE DESKTOP {%- endcomment -%}
+  {% if section.settings.image_desktop %}
+    <img 
+      class="hero-bg-desktop" 
+      src="{{ section.settings.image_desktop | image_url: width: 1920 }}"
+      srcset="{{ section.settings.image_desktop | image_url: width: 1200 }} 1200w,
+              {{ section.settings.image_desktop | image_url: width: 1600 }} 1600w,
+              {{ section.settings.image_desktop | image_url: width: 1920 }} 1920w,
+              {{ section.settings.image_desktop | image_url: width: 2400 }} 2400w"
+      sizes="100vw"
+      alt="{{ section.settings.image_desktop.alt | default: section.settings.title | escape }}"
+      loading="eager"
+      fetchpriority="high"
+    >
+  {% else %}
+    <div class="hero-bg-desktop" style="background: linear-gradient(135deg, {{ section.settings.fallback_color }} 0%, {{ section.settings.fallback_color | color_lighten: 20 }} 100%);"></div>
+  {% endif %}
+
+  {%- comment -%} IMAGE MOBILE {%- endcomment -%}
+  {% if section.settings.image_mobile %}
+    <img 
+      class="hero-bg-mobile" 
+      src="{{ section.settings.image_mobile | image_url: width: 800 }}"
+      srcset="{{ section.settings.image_mobile | image_url: width: 400 }} 400w,
+              {{ section.settings.image_mobile | image_url: width: 600 }} 600w,
+              {{ section.settings.image_mobile | image_url: width: 800 }} 800w,
+              {{ section.settings.image_mobile | image_url: width: 1000 }} 1000w"
+      sizes="100vw"
+      alt="{{ section.settings.image_mobile.alt | default: section.settings.title | escape }}"
+      loading="eager"
+      fetchpriority="high"
+    >
+  {% elsif section.settings.image_desktop %}
+    <img 
+      class="hero-bg-mobile" 
+      src="{{ section.settings.image_desktop | image_url: width: 800 }}"
+      srcset="{{ section.settings.image_desktop | image_url: width: 600 }} 600w,
+              {{ section.settings.image_desktop | image_url: width: 800 }} 800w,
+              {{ section.settings.image_desktop | image_url: width: 1000 }} 1000w"
+      sizes="100vw"
+      alt="{{ section.settings.image_desktop.alt | default: section.settings.title | escape }}"
+      loading="eager"
+    >
+  {% else %}
+    <div class="hero-bg-mobile" style="background: linear-gradient(135deg, {{ section.settings.fallback_color }} 0%, {{ section.settings.fallback_color | color_lighten: 20 }} 100%);"></div>
+  {% endif %}
+
+  {%- comment -%} OVERLAY DESKTOP {%- endcomment -%}
+  <div class="hero-overlay hero-overlay-desktop {{ section.settings.overlay_style }}"></div>
+
+  {%- comment -%} OVERLAY MOBILE (séparé pour plus de contrôle) {%- endcomment -%}
+  <div class="hero-overlay hero-overlay-mobile {{ section.settings.overlay_style_mobile }}" style="display:none;"></div>
+
+  {%- comment -%} LIEN CLIQUABLE SUR TOUTE LA BANNIÈRE (image + contenu) {%- endcomment -%}
+  {% if section.settings.button_link != blank %}
+    <a href="{{ section.settings.button_link }}" 
+       class="hero-image-link" 
+       aria-label="{{ section.settings.button_text | default: 'En savoir plus' }}"></a>
+  {% endif %}
+
+  {%- comment -%} CONTAINER {%- endcomment -%}
+  <div class="hero-container">
+    <div class="hero-content">
+
+      {%- comment -%} BADGE DE CONFIANCE {%- endcomment -%}
+      {% if section.settings.show_trust_badge and section.settings.trust_badge_text != blank %}
+        <div class="trust-badge">
+          {% case section.settings.trust_badge_icon %}
+            {% when "check" %}
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+            {% when "star" %}
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            {% when "shield" %}
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg>
+            {% when "truck" %}
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 8h-3V4H3c-1.1 0-2 .9-2 2v11h2c0 1.66 1.34 3 3 3s3-1.34 3-3h6c0 1.66 1.34 3 3 3s3-1.34 3-3h2v-5l-3-4zM6 18.5c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm13.5-9l1.96 2.5H17V9.5h2.5zm-1.5 9c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"/></svg>
+            {% when "heart" %}
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+            {% when "fire" %}
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 23c-4.97 0-9-3.03-9-7 0-2.47 1.52-4.77 3.34-6.62l1.41 1.41C6.2 12.34 5 14.17 5 16c0 2.76 2.69 5 7 5s7-2.24 7-5c0-1.83-1.2-3.66-2.75-5.21l1.41-1.41C19.48 11.23 21 13.53 21 16c0 3.97-4.03 7-9 7zm0-18c-1.1 0-2 .9-2 2 0 .74.4 1.39 1 1.73V14h2V8.73c.6-.34 1-.99 1-1.73 0-1.1-.9-2-2-2z"/></svg>
+            {% when "sparkle" %}
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L9.19 8.63 2 9.24l5.46 4.73L5.82 21 12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2z"/></svg>
+          {% endcase %}
+          <span>{{ section.settings.trust_badge_text }}</span>
+        </div>
+      {% endif %}
+
+      {%- comment -%} H1 SEO - Invisible visuellement, indexé par Google {%- endcomment -%}
+      {% if section.settings.title != blank %}
+        <h1 class="hero-title-seo">{{ section.settings.title }}</h1>
+      {% endif %}
+
+      {%- comment -%} TITRE DÉCORATIF - Visible, avec highlight et mise en forme {%- endcomment -%}
+      {% if section.settings.title != blank %}
+        <p class="hero-title" aria-hidden="true">
+          {{ section.settings.title_line1 }}{% if section.settings.title_highlight != blank %} <span class="highlight">{{ section.settings.title_highlight }}</span>{% endif %}{% if section.settings.title_line2 != blank %} {{ section.settings.title_line2 }}{% endif %}
+        </p>
+      {% endif %}
+
+      {%- comment -%} SOUS-TITRE / SLOGAN {%- endcomment -%}
+      {% if section.settings.subtitle != blank %}
+        <p class="hero-subtitle">{{ section.settings.subtitle }}</p>
+      {% endif %}
+
+      {%- comment -%} BOUTONS CTA - div au lieu de <a> car le lien est déjà sur toute la bannière {%- endcomment -%}
+      {% if section.settings.button_text != blank or section.settings.button2_text != blank %}
+        <div class="hero-buttons">
+          {% if section.settings.button_text != blank %}
+            <div class="hero-cta">
+              <span>{{ section.settings.button_text }}</span>
+              {% if section.settings.button_show_arrow %}
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+              {% endif %}
+            </div>
+          {% endif %}
+          {% if section.settings.button2_text != blank %}
+            <div class="hero-cta hero-cta-secondary">
+              <span>{{ section.settings.button2_text }}</span>
+              {% if section.settings.button2_show_arrow %}
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+              {% endif %}
+            </div>
+          {% endif %}
+        </div>
+      {% endif %}
+
+      {%- comment -%} SECTION AVIS {%- endcomment -%}
+      {% if section.settings.show_rating %}
+        {% case section.settings.rating_style %}
+
+          {% when "minimal" %}
+            <div class="rating-minimal">
+              <div class="stars">
+                {%- for i in (1..5) -%}
+                  {%- if i <= section.settings.rating_stars -%}
+                    <span class="star">★</span>
+                  {%- else -%}
+                    <span class="star" style="opacity:0.3">★</span>
+                  {%- endif -%}
+                {%- endfor -%}
+              </div>
+              <span class="rating-text">{{ section.settings.rating_text }}</span>
+            </div>
+
+          {% when "badge" %}
+            <div class="rating-badge">
+              <div class="stars">
+                {%- for i in (1..5) -%}
+                  {%- if i <= section.settings.rating_stars -%}
+                    <span class="star">★</span>
+                  {%- else -%}
+                    <span class="star" style="opacity:0.3">★</span>
+                  {%- endif -%}
+                {%- endfor -%}
+              </div>
+              <div class="rating-info">
+                <span class="rating-score">{{ section.settings.rating_score }}</span>
+                <span class="rating-count">{{ section.settings.rating_count }} {{ section.settings.rating_label_reviews }}</span>
+              </div>
+            </div>
+
+          {% when "card" %}
+            <div class="rating-card">
+              <div class="rating-icon">★</div>
+              <div class="rating-content">
+                <div class="stars">
+                  {%- for i in (1..5) -%}
+                    {%- if i <= section.settings.rating_stars -%}
+                      <span class="star">★</span>
+                    {%- else -%}
+                      <span class="star" style="opacity:0.3">★</span>
+                    {%- endif -%}
+                  {%- endfor -%}
+                </div>
+                <span class="rating-details">{{ section.settings.rating_score }} · {{ section.settings.rating_count }} {{ section.settings.rating_label_clients }}</span>
+              </div>
+            </div>
+
+          {% when "social" %}
+            <div class="rating-social">
+              <div class="avatars">
+                {% if section.settings.avatar_1 %}
+                  <div class="avatar"><img src="{{ section.settings.avatar_1 | image_url: width: 80 }}" alt=""></div>
+                {% else %}
+                  <div class="avatar">{{ section.settings.avatar_initial_1 | default: "M" }}</div>
+                {% endif %}
+                {% if section.settings.avatar_2 %}
+                  <div class="avatar"><img src="{{ section.settings.avatar_2 | image_url: width: 80 }}" alt=""></div>
+                {% else %}
+                  <div class="avatar">{{ section.settings.avatar_initial_2 | default: "S" }}</div>
+                {% endif %}
+                {% if section.settings.avatar_3 %}
+                  <div class="avatar"><img src="{{ section.settings.avatar_3 | image_url: width: 80 }}" alt=""></div>
+                {% else %}
+                  <div class="avatar">{{ section.settings.avatar_initial_3 | default: "J" }}</div>
+                {% endif %}
+                {% if section.settings.avatar_4 %}
+                  <div class="avatar"><img src="{{ section.settings.avatar_4 | image_url: width: 80 }}" alt=""></div>
+                {% else %}
+                  <div class="avatar">{{ section.settings.avatar_initial_4 | default: "C" }}</div>
+                {% endif %}
+                <div class="avatar">+</div>
+              </div>
+              <div class="social-text">
+                <div class="social-stars">
+                  <div class="stars">
+                    {%- for i in (1..5) -%}
+                      {%- if i <= section.settings.rating_stars -%}
+                        <span class="star">★</span>
+                      {%- else -%}
+                        <span class="star" style="opacity:0.3">★</span>
+                      {%- endif -%}
+                    {%- endfor -%}
+                  </div>
+                  <span class="score">{{ section.settings.rating_score }}</span>
+                </div>
+                <span class="count">{{ section.settings.rating_social_text }} {{ section.settings.rating_count }} clients</span>
+              </div>
+            </div>
+
+          {% when "premium" %}
+            <div class="rating-premium">
+              <span class="big-score">{{ section.settings.rating_score }}</span>
+              <div class="score-details">
+                <div class="stars">
+                  {%- for i in (1..5) -%}
+                    {%- if i <= section.settings.rating_stars -%}
+                      <span class="star">★</span>
+                    {%- else -%}
+                      <span class="star" style="opacity:0.3">★</span>
+                    {%- endif -%}
+                  {%- endfor -%}
+                </div>
+                <span class="review-count">{{ section.settings.rating_premium_text }} {{ section.settings.rating_count }} {{ section.settings.rating_label_verified }}</span>
+              </div>
+            </div>
+
+        {% endcase %}
+      {% endif %}
+
+    </div>
+  </div>
+</section>
+
+{% if section.settings.enable_parallax %}
+<script>
+(function() {
+  const section = document.querySelector('.hero-pro-{{ section.id }}[data-parallax]');
+  if (!section || window.innerWidth <= 768) return;
+  
+  const images = section.querySelectorAll('.hero-bg-desktop');
+  let ticking = false;
+  
+  function handleScroll() {
+    if (!ticking) {
+      requestAnimationFrame(function() {
+        const rect = section.getBoundingClientRect();
+        const scrolled = window.pageYOffset;
+        const rate = scrolled * 0.3;
+        
+        if (rect.bottom > 0 && rect.top < window.innerHeight) {
+          images.forEach(img => {
+            img.style.transform = `scale(1.1) translateY(${rate}px)`;
+          });
+        }
+        ticking = false;
+      });
+      ticking = true;
+    }
+  }
+  
+  window.addEventListener('scroll', handleScroll, { passive: true });
+})();
+</script>
+{% endif %}
+
+{% schema %}
+{
+  "name": "Hero PRO Premium",
+  "tag": "section",
+  "class": "hero-pro-section",
+  "settings": [
+    {
+      "type": "header",
+      "content": "═══════════════════════════",
+      "info": "🖼️ IMAGES"
+    },
+    {
+      "type": "image_picker",
+      "id": "image_desktop",
+      "label": "Image Desktop",
+      "info": "Recommandé: 1920x800px minimum"
+    },
+    {
+      "type": "image_picker",
+      "id": "image_mobile",
+      "label": "Image Mobile",
+      "info": "Recommandé: 800x1200px. Si vide, utilise l'image desktop"
+    },
+    {
+      "type": "select",
+      "id": "image_position_desktop",
+      "label": "Position image (Desktop)",
+      "options": [
+        { "value": "center center", "label": "Centre" },
+        { "value": "top center", "label": "Haut" },
+        { "value": "bottom center", "label": "Bas" },
+        { "value": "left center", "label": "Gauche" },
+        { "value": "right center", "label": "Droite" },
+        { "value": "left top", "label": "Haut gauche" },
+        { "value": "right top", "label": "Haut droite" },
+        { "value": "left bottom", "label": "Bas gauche" },
+        { "value": "right bottom", "label": "Bas droite" }
+      ],
+      "default": "center center"
+    },
+    {
+      "type": "select",
+      "id": "image_position_mobile",
+      "label": "Position image (Mobile)",
+      "options": [
+        { "value": "center center", "label": "Centre" },
+        { "value": "top center", "label": "Haut (visage)" },
+        { "value": "bottom center", "label": "Bas" },
+        { "value": "left center", "label": "Gauche" },
+        { "value": "right center", "label": "Droite" },
+        { "value": "center top", "label": "Haut centré" },
+        { "value": "center bottom", "label": "Bas centré" }
+      ],
+      "default": "top center"
+    },
+    {
+      "type": "range",
+      "id": "image_opacity_desktop",
+      "min": 30,
+      "max": 100,
+      "step": 5,
+      "unit": "%",
+      "label": "Opacité image Desktop",
+      "default": 100
+    },
+    {
+      "type": "range",
+      "id": "image_opacity_mobile",
+      "min": 30,
+      "max": 100,
+      "step": 5,
+      "unit": "%",
+      "label": "Opacité image Mobile",
+      "default": 85,
+      "info": "Réduire pour mieux lire le texte"
+    },
+    {
+      "type": "color",
+      "id": "fallback_color",
+      "label": "Couleur de fond (fallback)",
+      "default": "#1a1a2e"
+    },
+    {
+      "type": "header",
+      "content": "═══════════════════════════",
+      "info": "📐 DIMENSIONS"
+    },
+    {
+      "type": "range",
+      "id": "section_height_desktop",
+      "min": 400,
+      "max": 1000,
+      "step": 50,
+      "unit": "px",
+      "label": "Hauteur Desktop",
+      "default": 650
+    },
+    {
+      "type": "range",
+      "id": "section_height_mobile",
+      "min": 300,
+      "max": 900,
+      "step": 25,
+      "unit": "px",
+      "label": "Hauteur section Mobile (= hauteur image)",
+      "default": 550,
+      "info": "Modifie directement la hauteur visible de l'image sur mobile"
+    },
+    {
+      "type": "header",
+      "content": "═══════════════════════════",
+      "info": "🔝 ESPACE POUR L'EN-TÊTE"
+    },
+    {
+      "type": "range",
+      "id": "header_height_desktop",
+      "min": 0,
+      "max": 200,
+      "step": 10,
+      "unit": "px",
+      "label": "Hauteur header Desktop",
+      "default": 80,
+      "info": "Espace réservé pour éviter que le texte passe sous l'en-tête"
+    },
+    {
+      "type": "range",
+      "id": "header_height_mobile",
+      "min": 0,
+      "max": 150,
+      "step": 10,
+      "unit": "px",
+      "label": "Hauteur header Mobile",
+      "default": 60,
+      "info": "Généralement plus petit sur mobile"
+    },
+    {
+      "type": "header",
+      "content": "═══════════════════════════",
+      "info": "🎨 OVERLAY DESKTOP"
+    },
+    {
+      "type": "select",
+      "id": "overlay_style",
+      "label": "Style d'overlay Desktop",
+      "options": [
+        { "value": "none", "label": "Aucun" },
+        { "value": "solid", "label": "Couleur unie" },
+        { "value": "gradient-left", "label": "Dégradé vers droite" },
+        { "value": "gradient-right", "label": "Dégradé vers gauche" },
+        { "value": "gradient-bottom", "label": "Dégradé vers haut" },
+        { "value": "gradient-top", "label": "Dégradé vers bas" },
+        { "value": "gradient-center", "label": "Vignette" }
+      ],
+      "default": "gradient-left"
+    },
+    {
+      "type": "header",
+      "content": "═══════════════════════════",
+      "info": "📱 OVERLAY MOBILE"
+    },
+    {
+      "type": "select",
+      "id": "overlay_style_mobile",
+      "label": "Style d'overlay Mobile",
+      "options": [
+        { "value": "none", "label": "Aucun" },
+        { "value": "solid", "label": "Couleur unie" },
+        { "value": "gradient-bottom", "label": "Dégradé du bas (recommandé)" },
+        { "value": "gradient-top", "label": "Dégradé du haut" },
+        { "value": "gradient-center", "label": "Vignette" }
+      ],
+      "default": "gradient-bottom",
+      "info": "Le dégradé du bas est idéal pour le texte en bas"
+    },
+    {
+      "type": "color",
+      "id": "overlay_color",
+      "label": "Couleur overlay",
+      "default": "#000000"
+    },
+    {
+      "type": "range",
+      "id": "overlay_opacity",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "unit": "%",
+      "label": "Opacité overlay (couleur unie)",
+      "default": 50
+    },
+    {
+      "type": "header",
+      "content": "═══════════════════════════",
+      "info": "🏷️ BADGE DE CONFIANCE"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_trust_badge",
+      "label": "Afficher badge",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "trust_badge_text",
+      "label": "Texte du badge",
+      "default": "Livraison gratuite dès 50€"
+    },
+    {
+      "type": "select",
+      "id": "trust_badge_icon",
+      "label": "Icône du badge",
+      "options": [
+        { "value": "check", "label": "✓ Check" },
+        { "value": "star", "label": "★ Étoile" },
+        { "value": "shield", "label": "🛡 Bouclier" },
+        { "value": "truck", "label": "🚚 Camion" },
+        { "value": "heart", "label": "❤ Cœur" },
+        { "value": "fire", "label": "🔥 Feu" },
+        { "value": "sparkle", "label": "✨ Étincelle" }
+      ],
+      "default": "truck"
+    },
+    {
+      "type": "color",
+      "id": "badge_bg_color",
+      "label": "Couleur fond badge",
+      "default": "rgba(255,255,255,0.15)"
+    },
+    {
+      "type": "color",
+      "id": "badge_text_color",
+      "label": "Couleur texte badge",
+      "default": "#ffffff"
+    },
+    {
+      "type": "range",
+      "id": "badge_font_size_mobile",
+      "min": 10,
+      "max": 14,
+      "step": 1,
+      "unit": "px",
+      "label": "Taille badge Mobile",
+      "default": 12
+    },
+    {
+      "type": "range",
+      "id": "badge_margin_mobile",
+      "min": 12,
+      "max": 30,
+      "step": 2,
+      "unit": "px",
+      "label": "Marge badge Mobile",
+      "default": 16
+    },
+    {
+      "type": "header",
+      "content": "═══════════════════════════",
+      "info": "📝 TITRE"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Titre H1 SEO (invisible, pour Google)",
+      "default": "Harnais Premium pour votre compagnon",
+      "info": "Ce texte est indexé par Google mais non visible. Rédigez-le librement pour le SEO."
+    },
+    {
+      "type": "text",
+      "id": "title_line1",
+      "label": "Titre décoratif - Ligne 1",
+      "default": "Harnais Premium pour"
+    },
+    {
+      "type": "text",
+      "id": "title_highlight",
+      "label": "Titre décoratif - Mot mis en valeur",
+      "default": "votre compagnon",
+      "info": "Ce texte sera souligné/coloré"
+    },
+    {
+      "type": "text",
+      "id": "title_line2",
+      "label": "Titre décoratif - Ligne 2 (optionnel)"
+    },
+    {
+      "type": "select",
+      "id": "highlight_style",
+      "label": "Style du mot en valeur",
+      "options": [
+        { "value": "color", "label": "Couleur seule" },
+        { "value": "underline", "label": "Souligné" },
+        { "value": "background", "label": "Fond coloré" },
+        { "value": "glow", "label": "Effet lueur" }
+      ],
+      "default": "underline"
+    },
+    {
+      "type": "color",
+      "id": "highlight_text_on_bg",
+      "label": "Couleur texte sur fond",
+      "default": "#000000",
+      "info": "Utilisé si style = Fond coloré"
+    },
+    {
+      "type": "range",
+      "id": "title_size_desktop",
+      "min": 32,
+      "max": 90,
+      "step": 2,
+      "unit": "px",
+      "label": "Taille titre Desktop",
+      "default": 56
+    },
+    {
+      "type": "range",
+      "id": "title_size_mobile",
+      "min": 24,
+      "max": 48,
+      "step": 2,
+      "unit": "px",
+      "label": "Taille titre Mobile",
+      "default": 32
+    },
+    {
+      "type": "select",
+      "id": "title_weight",
+      "label": "Épaisseur titre",
+      "options": [
+        { "value": "500", "label": "Medium" },
+        { "value": "600", "label": "Semi-Bold" },
+        { "value": "700", "label": "Bold" },
+        { "value": "800", "label": "Extra-Bold" },
+        { "value": "900", "label": "Black" }
+      ],
+      "default": "800"
+    },
+    {
+      "type": "select",
+      "id": "title_line_height",
+      "label": "Interligne titre Desktop",
+      "options": [
+        { "value": "1", "label": "Serré (1)" },
+        { "value": "1.1", "label": "Compact (1.1)" },
+        { "value": "1.2", "label": "Normal (1.2)" },
+        { "value": "1.3", "label": "Aéré (1.3)" }
+      ],
+      "default": "1.1"
+    },
+    {
+      "type": "select",
+      "id": "title_line_height_mobile",
+      "label": "Interligne titre Mobile",
+      "options": [
+        { "value": "1.1", "label": "Compact (1.1)" },
+        { "value": "1.2", "label": "Normal (1.2)" },
+        { "value": "1.3", "label": "Aéré (1.3)" },
+        { "value": "1.4", "label": "Très aéré (1.4)" }
+      ],
+      "default": "1.2"
+    },
+    {
+      "type": "range",
+      "id": "title_letter_spacing",
+      "min": -2,
+      "max": 5,
+      "step": 1,
+      "unit": "px",
+      "label": "Espacement lettres Desktop",
+      "default": -1
+    },
+    {
+      "type": "range",
+      "id": "title_letter_spacing_mobile",
+      "min": -1,
+      "max": 2,
+      "step": 1,
+      "unit": "px",
+      "label": "Espacement lettres Mobile",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "title_spacing",
+      "min": 10,
+      "max": 60,
+      "step": 5,
+      "unit": "px",
+      "label": "Espace sous le titre Desktop",
+      "default": 20
+    },
+    {
+      "type": "range",
+      "id": "title_spacing_mobile",
+      "min": 10,
+      "max": 40,
+      "step": 5,
+      "unit": "px",
+      "label": "Espace sous le titre Mobile",
+      "default": 15
+    },
+    {
+      "type": "color",
+      "id": "title_color",
+      "label": "Couleur titre",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "title_highlight_color",
+      "label": "Couleur mot en valeur",
+      "default": "#fbbf24"
+    },
+    {
+      "type": "header",
+      "content": "═══════════════════════════",
+      "info": "📄 SLOGAN / SOUS-TITRE"
+    },
+    {
+      "type": "textarea",
+      "id": "subtitle",
+      "label": "Sous-titre / Slogan",
+      "default": "Confort exceptionnel et contrôle optimal pour des promenades parfaites. Qualité premium, satisfaction garantie."
+    },
+    {
+      "type": "range",
+      "id": "subtitle_size_desktop",
+      "min": 14,
+      "max": 28,
+      "step": 1,
+      "unit": "px",
+      "label": "Taille sous-titre Desktop",
+      "default": 20
+    },
+    {
+      "type": "range",
+      "id": "subtitle_size_mobile",
+      "min": 14,
+      "max": 20,
+      "step": 1,
+      "unit": "px",
+      "label": "Taille sous-titre Mobile",
+      "default": 15
+    },
+    {
+      "type": "select",
+      "id": "subtitle_weight",
+      "label": "Épaisseur sous-titre",
+      "options": [
+        { "value": "300", "label": "Light" },
+        { "value": "400", "label": "Regular" },
+        { "value": "500", "label": "Medium" }
+      ],
+      "default": "400"
+    },
+    {
+      "type": "range",
+      "id": "subtitle_spacing",
+      "min": 15,
+      "max": 60,
+      "step": 5,
+      "unit": "px",
+      "label": "Espace sous le slogan Desktop",
+      "default": 30
+    },
+    {
+      "type": "range",
+      "id": "subtitle_spacing_mobile",
+      "min": 15,
+      "max": 40,
+      "step": 5,
+      "unit": "px",
+      "label": "Espace sous le slogan Mobile",
+      "default": 20
+    },
+    {
+      "type": "color",
+      "id": "subtitle_color",
+      "label": "Couleur sous-titre",
+      "default": "#e5e5e5"
+    },
+    {
+      "type": "header",
+      "content": "═══════════════════════════",
+      "info": "🔘 BOUTON PRINCIPAL"
+    },
+    {
+      "type": "text",
+      "id": "button_text",
+      "label": "Texte du bouton",
+      "default": "Découvrir nos harnais"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "Lien de la bannière (bouton + image)",
+      "info": "Ce lien s'applique à toute la bannière"
+    },
+    {
+      "type": "checkbox",
+      "id": "button_show_arrow",
+      "label": "Afficher flèche",
+      "default": true
+    },
+    {
+      "type": "range",
+      "id": "button_font_size",
+      "min": 14,
+      "max": 22,
+      "step": 1,
+      "unit": "px",
+      "label": "Taille texte bouton Desktop",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "button_font_size_mobile",
+      "min": 14,
+      "max": 18,
+      "step": 1,
+      "unit": "px",
+      "label": "Taille texte bouton Mobile",
+      "default": 15
+    },
+    {
+      "type": "select",
+      "id": "button_weight",
+      "label": "Épaisseur texte",
+      "options": [
+        { "value": "500", "label": "Medium" },
+        { "value": "600", "label": "Semi-Bold" },
+        { "value": "700", "label": "Bold" }
+      ],
+      "default": "600"
+    },
+    {
+      "type": "range",
+      "id": "button_padding_v",
+      "min": 10,
+      "max": 25,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding vertical Desktop",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "button_padding_h",
+      "min": 20,
+      "max": 60,
+      "step": 5,
+      "unit": "px",
+      "label": "Padding horizontal Desktop",
+      "default": 40
+    },
+    {
+      "type": "range",
+      "id": "button_padding_v_mobile",
+      "min": 12,
+      "max": 20,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding vertical Mobile",
+      "default": 14
+    },
+    {
+      "type": "range",
+      "id": "button_padding_h_mobile",
+      "min": 24,
+      "max": 50,
+      "step": 2,
+      "unit": "px",
+      "label": "Padding horizontal Mobile",
+      "default": 32
+    },
+    {
+      "type": "range",
+      "id": "button_radius",
+      "min": 0,
+      "max": 50,
+      "step": 2,
+      "unit": "px",
+      "label": "Arrondi bouton",
+      "default": 8
+    },
+    {
+      "type": "range",
+      "id": "button_border_width",
+      "min": 0,
+      "max": 4,
+      "step": 1,
+      "unit": "px",
+      "label": "Épaisseur bordure",
+      "default": 0
+    },
+    {
+      "type": "checkbox",
+      "id": "button_full_width_mobile",
+      "label": "Boutons pleine largeur (mobile)",
+      "default": true,
+      "info": "Recommandé pour une meilleure ergonomie"
+    },
+    {
+      "type": "select",
+      "id": "buttons_direction_mobile",
+      "label": "Direction boutons Mobile",
+      "options": [
+        { "value": "row", "label": "Côte à côte" },
+        { "value": "column", "label": "Empilés" }
+      ],
+      "default": "column"
+    },
+    {
+      "type": "color",
+      "id": "button_bg_color",
+      "label": "Couleur fond",
+      "default": "#fbbf24"
+    },
+    {
+      "type": "color",
+      "id": "button_bg_hover",
+      "label": "Couleur fond (survol)",
+      "default": "#f59e0b"
+    },
+    {
+      "type": "color",
+      "id": "button_text_color",
+      "label": "Couleur texte",
+      "default": "#000000"
+    },
+    {
+      "type": "color",
+      "id": "button_text_hover",
+      "label": "Couleur texte (survol)",
+      "default": "#000000"
+    },
+    {
+      "type": "color",
+      "id": "button_border_color",
+      "label": "Couleur bordure",
+      "default": "#fbbf24"
+    },
+    {
+      "type": "text",
+      "id": "button_shadow",
+      "label": "Ombre bouton",
+      "default": "0 4px 15px rgba(251, 191, 36, 0.4)"
+    },
+    {
+      "type": "text",
+      "id": "button_shadow_hover",
+      "label": "Ombre survol",
+      "default": "0 8px 25px rgba(251, 191, 36, 0.5)"
+    },
+    {
+      "type": "header",
+      "content": "═══════════════════════════",
+      "info": "🔘 BOUTON SECONDAIRE"
+    },
+    {
+      "type": "text",
+      "id": "button2_text",
+      "label": "Texte bouton secondaire"
+    },
+    {
+      "type": "checkbox",
+      "id": "button2_show_arrow",
+      "label": "Afficher flèche",
+      "default": false
+    },
+    {
+      "type": "color",
+      "id": "button2_bg_color",
+      "label": "Couleur fond",
+      "default": "transparent"
+    },
+    {
+      "type": "color",
+      "id": "button2_bg_hover",
+      "label": "Couleur fond (survol)",
+      "default": "rgba(255,255,255,0.1)"
+    },
+    {
+      "type": "color",
+      "id": "button2_text_color",
+      "label": "Couleur texte",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "button2_text_hover",
+      "label": "Couleur texte (survol)",
+      "default": "#ffffff"
+    },
+    {
+      "type": "range",
+      "id": "button2_border_width",
+      "min": 0,
+      "max": 3,
+      "step": 1,
+      "unit": "px",
+      "label": "Épaisseur bordure",
+      "default": 2
+    },
+    {
+      "type": "color",
+      "id": "button2_border_color",
+      "label": "Couleur bordure",
+      "default": "#ffffff"
+    },
+    {
+      "type": "header",
+      "content": "═══════════════════════════",
+      "info": "⭐ AVIS & SOCIAL PROOF"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_rating",
+      "label": "Afficher les avis",
+      "default": true
+    },
+    {
+      "type": "select",
+      "id": "rating_style",
+      "label": "Style d'affichage",
+      "options": [
+        { "value": "minimal", "label": "Minimal - Étoiles + texte" },
+        { "value": "badge", "label": "Badge - Compact arrondi" },
+        { "value": "card", "label": "Carte - Avec icône" },
+        { "value": "social", "label": "Social - Avec avatars" },
+        { "value": "premium", "label": "Premium - Grande note" }
+      ],
+      "default": "social"
+    },
+    {
+      "type": "range",
+      "id": "rating_stars",
+      "min": 1,
+      "max": 5,
+      "step": 1,
+      "label": "Nombre d'étoiles",
+      "default": 5
+    },
+    {
+      "type": "text",
+      "id": "rating_score",
+      "label": "Note (chiffre)",
+      "default": "4.9"
+    },
+    {
+      "type": "text",
+      "id": "rating_count",
+      "label": "Nombre d'avis",
+      "default": "2,847"
+    },
+    {
+      "type": "text",
+      "id": "rating_text",
+      "label": "Texte (style minimal)",
+      "default": "4.9/5 basé sur 2,847 avis"
+    },
+    {
+      "type": "text",
+      "id": "rating_label_reviews",
+      "label": "Label: avis",
+      "default": "avis"
+    },
+    {
+      "type": "text",
+      "id": "rating_label_clients",
+      "label": "Label: clients satisfaits",
+      "default": "clients satisfaits"
+    },
+    {
+      "type": "text",
+      "id": "rating_label_verified",
+      "label": "Label: avis vérifiés",
+      "default": "avis vérifiés"
+    },
+    {
+      "type": "text",
+      "id": "rating_social_text",
+      "label": "Texte social",
+      "default": "Rejoint par"
+    },
+    {
+      "type": "text",
+      "id": "rating_premium_text",
+      "label": "Texte premium",
+      "default": "Basé sur"
+    },
+    {
+      "type": "range",
+      "id": "rating_margin_top",
+      "min": 10,
+      "max": 50,
+      "step": 5,
+      "unit": "px",
+      "label": "Espace au-dessus Desktop",
+      "default": 25
+    },
+    {
+      "type": "range",
+      "id": "rating_margin_top_mobile",
+      "min": 10,
+      "max": 40,
+      "step": 5,
+      "unit": "px",
+      "label": "Espace au-dessus Mobile",
+      "default": 20
+    },
+    {
+      "type": "range",
+      "id": "star_size",
+      "min": 14,
+      "max": 28,
+      "step": 2,
+      "unit": "px",
+      "label": "Taille des étoiles",
+      "default": 18
+    },
+    {
+      "type": "color",
+      "id": "star_color",
+      "label": "Couleur des étoiles",
+      "default": "#fbbf24"
+    },
+    {
+      "type": "range",
+      "id": "rating_font_size",
+      "min": 12,
+      "max": 20,
+      "step": 1,
+      "unit": "px",
+      "label": "Taille texte avis",
+      "default": 15
+    },
+    {
+      "type": "color",
+      "id": "rating_text_color",
+      "label": "Couleur texte avis",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "rating_badge_bg",
+      "label": "Fond badge avis",
+      "default": "rgba(255,255,255,0.1)"
+    },
+    {
+      "type": "color",
+      "id": "rating_card_bg",
+      "label": "Fond carte avis",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "rating_card_text_color",
+      "label": "Texte carte avis",
+      "default": "#333333"
+    },
+    {
+      "type": "range",
+      "id": "rating_card_radius",
+      "min": 0,
+      "max": 24,
+      "step": 2,
+      "unit": "px",
+      "label": "Arrondi carte",
+      "default": 12
+    },
+    {
+      "type": "header",
+      "content": "👤 Avatars (style Social)"
+    },
+    {
+      "type": "image_picker",
+      "id": "avatar_1",
+      "label": "Avatar 1 (image)"
+    },
+    {
+      "type": "text",
+      "id": "avatar_initial_1",
+      "label": "Initiale 1 (si pas d'image)",
+      "default": "M"
+    },
+    {
+      "type": "image_picker",
+      "id": "avatar_2",
+      "label": "Avatar 2 (image)"
+    },
+    {
+      "type": "text",
+      "id": "avatar_initial_2",
+      "label": "Initiale 2 (si pas d'image)",
+      "default": "S"
+    },
+    {
+      "type": "image_picker",
+      "id": "avatar_3",
+      "label": "Avatar 3 (image)"
+    },
+    {
+      "type": "text",
+      "id": "avatar_initial_3",
+      "label": "Initiale 3 (si pas d'image)",
+      "default": "J"
+    },
+    {
+      "type": "image_picker",
+      "id": "avatar_4",
+      "label": "Avatar 4 (image)"
+    },
+    {
+      "type": "text",
+      "id": "avatar_initial_4",
+      "label": "Initiale 4 (si pas d'image)",
+      "default": "C"
+    },
+    {
+      "type": "header",
+      "content": "═══════════════════════════",
+      "info": "📍 POSITIONNEMENT DESKTOP"
+    },
+    {
+      "type": "select",
+      "id": "content_position_horizontal",
+      "label": "Position horizontale",
+      "options": [
+        { "value": "flex-start", "label": "Gauche" },
+        { "value": "center", "label": "Centre" },
+        { "value": "flex-end", "label": "Droite" }
+      ],
+      "default": "flex-start"
+    },
+    {
+      "type": "select",
+      "id": "vertical_alignment",
+      "label": "Position verticale",
+      "options": [
+        { "value": "flex-start", "label": "Haut" },
+        { "value": "center", "label": "Centre" },
+        { "value": "flex-end", "label": "Bas" }
+      ],
+      "default": "center"
+    },
+    {
+      "type": "select",
+      "id": "text_alignment",
+      "label": "Alignement texte",
+      "options": [
+        { "value": "left", "label": "Gauche" },
+        { "value": "center", "label": "Centre" },
+        { "value": "right", "label": "Droite" }
+      ],
+      "default": "left"
+    },
+    {
+      "type": "range",
+      "id": "content_max_width",
+      "min": 400,
+      "max": 900,
+      "step": 50,
+      "unit": "px",
+      "label": "Largeur max contenu",
+      "default": 650
+    },
+    {
+      "type": "range",
+      "id": "content_padding_vertical",
+      "min": 30,
+      "max": 120,
+      "step": 10,
+      "unit": "px",
+      "label": "Padding vertical",
+      "default": 60
+    },
+    {
+      "type": "range",
+      "id": "content_padding_horizontal",
+      "min": 20,
+      "max": 100,
+      "step": 10,
+      "unit": "px",
+      "label": "Padding horizontal",
+      "default": 50
+    },
+    {
+      "type": "header",
+      "content": "═══════════════════════════",
+      "info": "📱 POSITIONNEMENT MOBILE"
+    },
+    {
+      "type": "select",
+      "id": "vertical_alignment_mobile",
+      "label": "Position verticale Mobile",
+      "options": [
+        { "value": "flex-start", "label": "Haut" },
+        { "value": "center", "label": "Centre" },
+        { "value": "flex-end", "label": "Bas (recommandé)" }
+      ],
+      "default": "flex-end",
+      "info": "En bas = meilleure lisibilité avec overlay gradient-bottom"
+    },
+    {
+      "type": "select",
+      "id": "text_alignment_mobile",
+      "label": "Alignement texte Mobile",
+      "options": [
+        { "value": "left", "label": "Gauche" },
+        { "value": "center", "label": "Centre (recommandé)" },
+        { "value": "right", "label": "Droite" }
+      ],
+      "default": "center"
+    },
+    {
+      "type": "range",
+      "id": "content_padding_x_mobile",
+      "min": 16,
+      "max": 40,
+      "step": 4,
+      "unit": "px",
+      "label": "Padding horizontal Mobile",
+      "default": 20
+    },
+    {
+      "type": "range",
+      "id": "content_padding_top_mobile",
+      "min": 20,
+      "max": 80,
+      "step": 10,
+      "unit": "px",
+      "label": "Padding haut Mobile",
+      "default": 40
+    },
+    {
+      "type": "range",
+      "id": "content_padding_bottom_mobile",
+      "min": 30,
+      "max": 100,
+      "step": 10,
+      "unit": "px",
+      "label": "Padding bas Mobile",
+      "default": 50,
+      "info": "Espace en bas pour safe area iOS"
+    },
+    {
+      "type": "header",
+      "content": "═══════════════════════════",
+      "info": "✨ ANIMATIONS"
+    },
+    {
+      "type": "select",
+      "id": "animation_type",
+      "label": "Type d'animation",
+      "options": [
+        { "value": "none", "label": "Aucune" },
+        { "value": "fade", "label": "Fondu" },
+        { "value": "slide-up", "label": "Glisser vers haut" },
+        { "value": "slide-left", "label": "Glisser depuis gauche" },
+        { "value": "slide-right", "label": "Glisser depuis droite" },
+        { "value": "zoom", "label": "Zoom" },
+        { "value": "blur", "label": "Flou" },
+        { "value": "bounce", "label": "Rebond" }
+      ],
+      "default": "slide-up"
+    },
+    {
+      "type": "range",
+      "id": "animation_speed",
+      "min": 0.3,
+      "max": 1.5,
+      "step": 0.1,
+      "unit": "s",
+      "label": "Vitesse animation",
+      "default": 0.8
+    },
+    {
+      "type": "range",
+      "id": "animation_delay",
+      "min": 0,
+      "max": 0.5,
+      "step": 0.1,
+      "unit": "s",
+      "label": "Délai entre éléments",
+      "default": 0.2
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_parallax",
+      "label": "Activer effet parallax (Desktop)",
+      "default": false,
+      "info": "Désactivé automatiquement sur mobile"
+    },
+    {
+      "type": "header",
+      "content": "═══════════════════════════",
+      "info": "🎭 EFFETS TEXTE"
+    },
+    {
+      "type": "text",
+      "id": "text_shadow",
+      "label": "Ombre du texte",
+      "default": "0 2px 10px rgba(0,0,0,0.3)",
+      "info": "Ex: 0 2px 10px rgba(0,0,0,0.3)"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Hero PRO Premium",
+      "category": "Image"
+    }
+  ]
+}
+{% endschema %}

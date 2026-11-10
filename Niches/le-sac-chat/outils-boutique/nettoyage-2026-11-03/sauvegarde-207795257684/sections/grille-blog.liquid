@@ -1,0 +1,811 @@
+{% comment %}
+  Section: Articles de Blog avec Slider
+  Auteur: Personnalisé
+{% endcomment %}
+
+<div class="blog-articles-section">
+  <div class="container">
+    {% if section.settings.heading != blank %}
+      <h2 class="section-heading">{{ section.settings.heading }}</h2>
+    {% endif %}
+
+    <div class="slider-wrapper">
+      <button class="slider-nav slider-prev" aria-label="Article précédent">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M15 18l-6-6 6-6"/>
+        </svg>
+      </button>
+
+      <div class="articles-slider">
+        <div class="articles-track">
+          {% for block in section.blocks %}
+            <div class="article-card" {{ block.shopify_attributes }}>
+              {% if block.settings.image != blank %}
+                <div class="article-image">
+                  <img 
+                    src="{{ block.settings.image | img_url: '800x' }}" 
+                    alt="{{ block.settings.title }}"
+                    loading="lazy"
+                  >
+                </div>
+              {% endif %}
+
+              <div class="article-content">
+                {% if block.settings.title != blank %}
+                  <h3 class="article-title">{{ block.settings.title }}</h3>
+                {% endif %}
+
+                {% if block.settings.excerpt != blank %}
+                  <p class="article-excerpt">{{ block.settings.excerpt }}</p>
+                {% endif %}
+
+                {% if block.settings.link != blank %}
+                  <a href="{{ block.settings.link }}" class="article-link">
+                    {{ block.settings.link_text | default: 'Lire la suite' }}
+                  </a>
+                {% endif %}
+              </div>
+            </div>
+          {% endfor %}
+        </div>
+      </div>
+
+      <button class="slider-nav slider-next" aria-label="Article suivant">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M9 18l6-6-6-6"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="slider-dots"></div>
+  </div>
+</div>
+
+<style>
+  .blog-articles-section {
+    padding: {{ section.settings.section_padding_top }}px 0 {{ section.settings.section_padding_bottom }}px;
+    background-color: {{ section.settings.background_color }};
+  }
+
+  .blog-articles-section .container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  .section-heading {
+    font-size: {{ section.settings.heading_font_size }}px;
+    font-weight: 700;
+    margin-bottom: 40px;
+    color: {{ section.settings.heading_color }};
+    text-align: {{ section.settings.heading_alignment }};
+  }
+
+  .slider-wrapper {
+    position: relative;
+    padding: 0;
+  }
+
+  .articles-slider {
+    overflow: hidden;
+    cursor: grab;
+    user-select: none;
+  }
+
+  .articles-slider:active {
+    cursor: grabbing;
+  }
+
+  .articles-track {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: {{ section.settings.card_gap }}px;
+    transition: transform 0.3s ease;
+    width: max-content;
+  }
+
+  .article-card {
+    width: 450px;
+    background: {{ section.settings.card_background }};
+    border-radius: {{ section.settings.card_border_radius }}px;
+    overflow: hidden;
+    box-shadow: {{ section.settings.card_shadow }};
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  @media (max-width: 1400px) {
+    .article-card {
+      width: 380px;
+    }
+  }
+
+  @media (max-width: 1024px) {
+    .article-card {
+      width: 320px;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .articles-track {
+      grid-template-columns: repeat(3, 1fr);
+    }
+    
+    .article-card {
+      width: 280px;
+    }
+  }
+
+  .article-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  }
+
+  .article-image {
+    width: 100%;
+    height: {{ section.settings.image_height }}px;
+    overflow: hidden;
+    position: relative;
+  }
+
+  .article-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+  }
+
+  .article-card:hover .article-image img {
+    transform: scale(1.05);
+  }
+
+  .article-content {
+    padding: {{ section.settings.card_padding }}px;
+    background: {{ section.settings.content_background }};
+    min-height: 200px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .article-title {
+    font-size: {{ section.settings.title_font_size }}px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: {{ section.settings.title_color }};
+    line-height: 1.3;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .article-excerpt {
+    font-size: {{ section.settings.excerpt_font_size }}px;
+    color: {{ section.settings.excerpt_color }};
+    line-height: 1.5;
+    margin-bottom: 15px;
+    flex-grow: 1;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .article-link {
+    display: inline-block;
+    color: {{ section.settings.link_color }};
+    background: {{ section.settings.link_background }};
+    padding: {{ section.settings.link_padding_vertical }}px {{ section.settings.link_padding_horizontal }}px;
+    border-radius: {{ section.settings.link_border_radius }}px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: {{ section.settings.link_font_size }}px;
+    transition: all 0.3s ease;
+  }
+
+  .article-link:hover {
+    color: {{ section.settings.link_hover_color }};
+    background: {{ section.settings.link_hover_background }};
+  }
+
+  .slider-nav {
+    display: none;
+  }
+
+  .slider-dots {
+    display: flex;
+    justify-content: center;
+    gap: {{ section.settings.dots_gap }}px;
+    margin-top: 30px;
+  }
+
+  .slider-dot {
+    width: {{ section.settings.dots_size }}px;
+    height: {{ section.settings.dots_size }}px;
+    border-radius: {{ section.settings.dots_border_radius }}%;
+    background: {{ section.settings.dots_color }};
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+
+  .slider-dot:hover {
+    background: {{ section.settings.dots_hover_color }};
+  }
+
+  .slider-dot.active {
+    background: {{ section.settings.dots_active_color }};
+    width: {{ section.settings.dots_active_width }}px;
+  }
+</style>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    const slider = document.querySelector('.articles-slider');
+    const track = document.querySelector('.articles-track');
+    const cards = document.querySelectorAll('.article-card');
+    const prevBtn = document.querySelector('.slider-prev');
+    const nextBtn = document.querySelector('.slider-next');
+    const dotsContainer = document.querySelector('.slider-dots');
+
+    if (!slider || !track || cards.length === 0) return;
+
+    let currentIndex = 0;
+    let isDragging = false;
+    let startPos = 0;
+    let currentTranslate = 0;
+    let prevTranslate = 0;
+
+    const totalSlides = Math.ceil(cards.length / 3); // Nombre de groupes de 3
+
+    // Créer les dots
+    function createDots() {
+      dotsContainer.innerHTML = '';
+      for (let i = 0; i < totalSlides; i++) {
+        const dot = document.createElement('div');
+        dot.classList.add('slider-dot');
+        if (i === 0) dot.classList.add('active');
+        dot.addEventListener('click', () => goToSlide(i));
+        dotsContainer.appendChild(dot);
+      }
+    }
+
+    // Mettre à jour les dots
+    function updateDots() {
+      const dots = document.querySelectorAll('.slider-dot');
+      dots.forEach((dot, index) => {
+        dot.classList.toggle('active', index === currentIndex);
+      });
+    }
+
+    // Aller à un slide
+    function goToSlide(index) {
+      currentIndex = Math.max(0, Math.min(index, totalSlides - 1));
+      updateSlider();
+    }
+
+    // Mettre à jour le slider
+    function updateSlider() {
+      const cardWidth = cards[0].offsetWidth;
+      const gap = parseInt(getComputedStyle(track).gap) || 30;
+      // Calcul pour déplacer par groupe de 3 cartes
+      const slideWidth = (cardWidth * 3) + (gap * 3);
+      const offset = currentIndex * slideWidth;
+      track.style.transform = `translateX(-${offset}px)`;
+      updateDots();
+    }
+
+    // Drag sur desktop et mobile
+    track.addEventListener('mousedown', dragStart);
+    track.addEventListener('touchstart', dragStart);
+    track.addEventListener('mouseup', dragEnd);
+    track.addEventListener('touchend', dragEnd);
+    track.addEventListener('mouseleave', dragEnd);
+    track.addEventListener('mousemove', drag);
+    track.addEventListener('touchmove', drag);
+
+    function dragStart(e) {
+      isDragging = true;
+      startPos = getPositionX(e);
+      slider.style.cursor = 'grabbing';
+    }
+
+    function drag(e) {
+      if (isDragging) {
+        const currentPosition = getPositionX(e);
+        currentTranslate = prevTranslate + currentPosition - startPos;
+      }
+    }
+
+    function dragEnd() {
+      if (!isDragging) return;
+      isDragging = false;
+      
+      const movedBy = currentTranslate - prevTranslate;
+      
+      if (movedBy < -100 && currentIndex < totalSlides - 1) {
+        currentIndex += 1;
+      }
+      
+      if (movedBy > 100 && currentIndex > 0) {
+        currentIndex -= 1;
+      }
+      
+      updateSlider();
+      currentTranslate = 0;
+      prevTranslate = 0;
+      slider.style.cursor = 'grab';
+    }
+
+    function getPositionX(e) {
+      return e.type.includes('mouse') ? e.pageX : e.touches[0].clientX;
+    }
+
+    // Resize handler
+    window.addEventListener('resize', () => {
+      updateSlider();
+    });
+
+    // Navigation au clavier
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowLeft') goToSlide(currentIndex - 1);
+      if (e.key === 'ArrowRight') goToSlide(currentIndex + 1);
+    });
+
+    // Initialisation
+    createDots();
+    updateSlider();
+  });
+</script>
+
+{% schema %}
+{
+  "name": "Articles de Blog (Slider)",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Général"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Titre de la section",
+      "default": "Nos derniers articles de blog"
+    },
+    {
+      "type": "range",
+      "id": "heading_font_size",
+      "label": "Taille du titre",
+      "min": 20,
+      "max": 60,
+      "step": 2,
+      "unit": "px",
+      "default": 40
+    },
+    {
+      "type": "select",
+      "id": "heading_alignment",
+      "label": "Alignement du titre",
+      "options": [
+        { "value": "left", "label": "Gauche" },
+        { "value": "center", "label": "Centre" },
+        { "value": "right", "label": "Droite" }
+      ],
+      "default": "center"
+    },
+    {
+      "type": "color",
+      "id": "heading_color",
+      "label": "Couleur du titre",
+      "default": "#000000"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Couleur de fond de la section",
+      "default": "#f8f8f8"
+    },
+    {
+      "type": "range",
+      "id": "section_padding_top",
+      "label": "Espacement haut",
+      "min": 0,
+      "max": 120,
+      "step": 10,
+      "unit": "px",
+      "default": 60
+    },
+    {
+      "type": "range",
+      "id": "section_padding_bottom",
+      "label": "Espacement bas",
+      "min": 0,
+      "max": 120,
+      "step": 10,
+      "unit": "px",
+      "default": 60
+    },
+    {
+      "type": "header",
+      "content": "Configuration du Slider"
+    },
+    {
+      "type": "range",
+      "id": "slides_per_view_desktop",
+      "label": "Largeur des cartes (Desktop)",
+      "min": 250,
+      "max": 500,
+      "step": 10,
+      "unit": "px",
+      "default": 400
+    },
+    {
+      "type": "range",
+      "id": "slides_per_view_tablet",
+      "label": "Largeur des cartes (Tablette)",
+      "min": 250,
+      "max": 450,
+      "step": 10,
+      "unit": "px",
+      "default": 350
+    },
+    {
+      "type": "range",
+      "id": "slides_per_view_mobile",
+      "label": "Largeur des cartes (Mobile)",
+      "min": 250,
+      "max": 400,
+      "step": 10,
+      "unit": "px",
+      "default": 300
+    },
+    {
+      "type": "range",
+      "id": "card_gap",
+      "label": "Espace entre les cartes",
+      "min": 10,
+      "max": 50,
+      "step": 5,
+      "unit": "px",
+      "default": 30
+    },
+    {
+      "type": "header",
+      "content": "Style des Cartes"
+    },
+    {
+      "type": "color",
+      "id": "card_background",
+      "label": "Fond des cartes",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "content_background",
+      "label": "Fond du contenu texte",
+      "default": "#ffffff"
+    },
+    {
+      "type": "range",
+      "id": "card_border_radius",
+      "label": "Arrondi des cartes",
+      "min": 0,
+      "max": 30,
+      "step": 2,
+      "unit": "px",
+      "default": 8
+    },
+    {
+      "type": "range",
+      "id": "card_padding",
+      "label": "Espacement intérieur",
+      "min": 10,
+      "max": 50,
+      "step": 5,
+      "unit": "px",
+      "default": 25
+    },
+    {
+      "type": "select",
+      "id": "card_shadow",
+      "label": "Ombre des cartes",
+      "options": [
+        { "value": "none", "label": "Aucune" },
+        { "value": "0 2px 5px rgba(0,0,0,0.1)", "label": "Légère" },
+        { "value": "0 2px 10px rgba(0,0,0,0.1)", "label": "Moyenne" },
+        { "value": "0 4px 15px rgba(0,0,0,0.15)", "label": "Forte" }
+      ],
+      "default": "0 2px 10px rgba(0,0,0,0.1)"
+    },
+    {
+      "type": "range",
+      "id": "image_height",
+      "label": "Hauteur des images",
+      "min": 150,
+      "max": 400,
+      "step": 10,
+      "unit": "px",
+      "default": 250
+    },
+    {
+      "type": "header",
+      "content": "Typographie"
+    },
+    {
+      "type": "range",
+      "id": "title_font_size",
+      "label": "Taille du titre",
+      "min": 14,
+      "max": 32,
+      "step": 2,
+      "unit": "px",
+      "default": 22
+    },
+    {
+      "type": "color",
+      "id": "title_color",
+      "label": "Couleur du titre",
+      "default": "#333333"
+    },
+    {
+      "type": "range",
+      "id": "excerpt_font_size",
+      "label": "Taille du texte",
+      "min": 12,
+      "max": 20,
+      "step": 1,
+      "unit": "px",
+      "default": 15
+    },
+    {
+      "type": "color",
+      "id": "excerpt_color",
+      "label": "Couleur du texte",
+      "default": "#666666"
+    },
+    {
+      "type": "header",
+      "content": "Boutons des liens"
+    },
+    {
+      "type": "range",
+      "id": "link_font_size",
+      "label": "Taille du texte",
+      "min": 12,
+      "max": 20,
+      "step": 1,
+      "unit": "px",
+      "default": 14
+    },
+    {
+      "type": "color",
+      "id": "link_color",
+      "label": "Couleur du texte",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "link_background",
+      "label": "Couleur de fond",
+      "default": "#0066cc"
+    },
+    {
+      "type": "color",
+      "id": "link_hover_color",
+      "label": "Couleur du texte (survol)",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "link_hover_background",
+      "label": "Couleur de fond (survol)",
+      "default": "#004499"
+    },
+    {
+      "type": "range",
+      "id": "link_padding_vertical",
+      "label": "Padding vertical",
+      "min": 5,
+      "max": 20,
+      "step": 1,
+      "unit": "px",
+      "default": 10
+    },
+    {
+      "type": "range",
+      "id": "link_padding_horizontal",
+      "label": "Padding horizontal",
+      "min": 10,
+      "max": 40,
+      "step": 2,
+      "unit": "px",
+      "default": 20
+    },
+    {
+      "type": "range",
+      "id": "link_border_radius",
+      "label": "Arrondi du bouton",
+      "min": 0,
+      "max": 30,
+      "step": 2,
+      "unit": "px",
+      "default": 4
+    },
+    {
+      "type": "header",
+      "content": "Flèches de navigation"
+    },
+    {
+      "type": "range",
+      "id": "arrow_size",
+      "label": "Taille des flèches",
+      "min": 30,
+      "max": 70,
+      "step": 5,
+      "unit": "px",
+      "default": 50
+    },
+    {
+      "type": "color",
+      "id": "arrow_background",
+      "label": "Fond des flèches",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "arrow_color",
+      "label": "Couleur des flèches",
+      "default": "#333333"
+    },
+    {
+      "type": "color",
+      "id": "arrow_border_color",
+      "label": "Couleur de bordure",
+      "default": "#dddddd"
+    },
+    {
+      "type": "range",
+      "id": "arrow_border_width",
+      "label": "Épaisseur de bordure",
+      "min": 0,
+      "max": 5,
+      "step": 1,
+      "unit": "px",
+      "default": 0
+    },
+    {
+      "type": "color",
+      "id": "arrow_hover_background",
+      "label": "Fond des flèches (survol)",
+      "default": "#0066cc"
+    },
+    {
+      "type": "color",
+      "id": "arrow_hover_color",
+      "label": "Couleur des flèches (survol)",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "arrow_hover_border_color",
+      "label": "Bordure (survol)",
+      "default": "#0066cc"
+    },
+    {
+      "type": "header",
+      "content": "Points de navigation"
+    },
+    {
+      "type": "range",
+      "id": "dots_size",
+      "label": "Taille des points",
+      "min": 6,
+      "max": 20,
+      "step": 2,
+      "unit": "px",
+      "default": 12
+    },
+    {
+      "type": "range",
+      "id": "dots_active_width",
+      "label": "Largeur du point actif",
+      "min": 12,
+      "max": 40,
+      "step": 2,
+      "unit": "px",
+      "default": 24
+    },
+    {
+      "type": "range",
+      "id": "dots_border_radius",
+      "label": "Arrondi des points",
+      "min": 0,
+      "max": 50,
+      "step": 10,
+      "unit": "%",
+      "default": 50
+    },
+    {
+      "type": "range",
+      "id": "dots_gap",
+      "label": "Espace entre les points",
+      "min": 5,
+      "max": 20,
+      "step": 1,
+      "unit": "px",
+      "default": 10
+    },
+    {
+      "type": "color",
+      "id": "dots_color",
+      "label": "Couleur des points",
+      "default": "#dddddd"
+    },
+    {
+      "type": "color",
+      "id": "dots_hover_color",
+      "label": "Couleur (survol)",
+      "default": "#bbbbbb"
+    },
+    {
+      "type": "color",
+      "id": "dots_active_color",
+      "label": "Couleur du point actif",
+      "default": "#0066cc"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "article",
+      "name": "Article",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image de l'article"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Titre de l'article",
+          "default": "Titre de l'article"
+        },
+        {
+          "type": "textarea",
+          "id": "excerpt",
+          "label": "Extrait de l'article",
+          "default": "Description courte de l'article..."
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "Lien de l'article"
+        },
+        {
+          "type": "text",
+          "id": "link_text",
+          "label": "Texte du lien",
+          "default": "Lire la suite"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Articles de Blog (Slider)",
+      "blocks": [
+        {
+          "type": "article"
+        },
+        {
+          "type": "article"
+        },
+        {
+          "type": "article"
+        },
+        {
+          "type": "article"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

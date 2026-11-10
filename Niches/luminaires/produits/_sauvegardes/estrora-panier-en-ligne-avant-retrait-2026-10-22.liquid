@@ -1,0 +1,311 @@
+{%- comment -%} Tiroir panier — port de la maquette. Tiroir à droite en desktop,
+  feuille quasi plein écran en mobile. État vide travaillé. {%- endcomment -%}
+{%- assign s = section.settings -%}
+<div class="estrora estrora-panier" data-panier hidden>
+  <div class="estrora-panier__voile" data-fermer></div>
+  <aside class="estrora-panier__tiroir" role="dialog" aria-modal="true" aria-label="Votre panier">
+    <header class="estrora-panier__tete">
+      <div>
+        <h2>{{ s.titre }}</h2>
+        <p>{{ s.mention }}</p>
+      </div>
+      <button type="button" class="estrora-panier__fermer" data-fermer aria-label="Fermer le panier">×</button>
+    </header>
+    {%- comment -%}
+      Compteur de 10 minutes, demande de Raji du 2026-09-27 (decision consignee au gate
+      HALAL, 00_CERVEAU_MERE/04_Conformité HALAL §4). A zero, le panier est REELLEMENT
+      vide. Le texte dit ce qui se passe, rien de plus : ni reservation, ni stock, ni prix.
+    {%- endcomment -%}
+    <p class="estrora-panier__delai" data-delai role="timer" hidden>
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+        <circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.6 2.2M9.5 3h5"/>
+      </svg>
+      <span>Votre panier est conservé encore <b data-delai-reste>10:00</b></span>
+    </p>
+
+    <div class="estrora-panier__contenu" data-contenu>
+    <div class="estrora-panier__corps" data-corps data-compte="{{ cart.item_count }}">
+      {%- if cart.item_count > 0 -%}
+        <ul class="estrora-panier__lignes">
+          {%- for l in cart.items -%}
+            <li class="estrora-panier__ligne">
+              {%- comment -%}
+                Pas de chargement differe : le tiroir est cache, une image `lazy` n'y partait
+                qu'a l'ouverture et le client voyait un carre vide. L'adresse est la meme que
+                celle que la fiche precharge (vignette 220 recadree), elle sort donc du cache.
+              {%- endcomment -%}
+              {%- if l.image -%}
+                <img src="{{ l.image | image_url: width: 220, height: 220, crop: 'center' }}" alt="{{ l.title | escape }}" width="72" height="72">
+              {%- else -%}<span class="estrora-panier__vignette"></span>{%- endif -%}
+              <div class="estrora-panier__infos">
+                <a href="{{ l.url }}">{{ l.product.title }}</a>
+                {%- unless l.variant.title contains 'Default' -%}<span>{{ l.variant.title }}</span>{%- endunless -%}
+                <div class="estrora-panier__qte">
+                  <a href="{{ routes.cart_change_url }}?line={{ forloop.index }}&quantity={{ l.quantity | minus: 1 }}" aria-label="Retirer un exemplaire">−</a>
+                  <span>{{ l.quantity }}</span>
+                  <a href="{{ routes.cart_change_url }}?line={{ forloop.index }}&quantity={{ l.quantity | plus: 1 }}" aria-label="Ajouter un exemplaire">+</a>
+                  <a class="estrora-panier__retirer" href="{{ routes.cart_change_url }}?line={{ forloop.index }}&quantity=0">Retirer</a>
+                </div>
+              </div>
+              <span class="estrora-panier__prix">{{ l.final_line_price | money }}</span>
+            </li>
+          {%- endfor -%}
+        </ul>
+      {%- else -%}
+        <div class="estrora-panier__vide">
+          <p>{{ s.vide_titre }}</p>
+          <span>{{ s.vide_texte }}</span>
+          <a class="e-btn e-btn--dark" href="/collections/luminaires">{{ s.vide_cta }}</a>
+        </div>
+      {%- endif -%}
+    </div>
+
+    {%- if cart.item_count > 0 -%}
+      <footer class="estrora-panier__pied">
+        <div class="estrora-panier__total"><span>Sous-total</span><span>{{ cart.total_price | money }}</span></div>
+        <p class="estrora-panier__note">{{ s.note_pied }}</p>
+        <form action="{{ routes.cart_url }}" method="post">
+          <button type="submit" name="checkout" class="estrora-panier__commander">Commander</button>
+        </form>
+        {%- comment -%}
+          Moyens de paiement sous le bouton, demande de Raji du 2026-09-27. La boutique en
+          active onze : tous affiches, ils prenaient deux lignes. Le reglage `paie_types`
+          choisit lesquels et dans quel ordre, et chaque code est recoupe avec
+          `shop.enabled_payment_types` : un moyen desactive disparait de lui-meme, jamais
+          de logo que le checkout ne propose pas.
+        {%- endcomment -%}
+        {%- assign paie_actifs = shop.enabled_payment_types -%}
+        {%- assign paie_liste = s.paie_types | split: ',' -%}
+        {%- capture paie_logos -%}
+          {%- for type in paie_liste -%}
+            {%- assign t = type | strip -%}
+            {%- if t != blank and paie_actifs contains t -%}
+              <li>{{ t | payment_type_svg_tag: class: 'estrora-panier__paie-icone' }}</li>
+            {%- endif -%}
+          {%- endfor -%}
+        {%- endcapture -%}
+        {%- if paie_logos != blank -%}
+          <div class="estrora-panier__paie">
+            <p class="estrora-panier__securise">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                <rect x="5" y="10.5" width="14" height="10" rx="1.5"/><path d="M8.5 10.5V7.5a3.5 3.5 0 0 1 7 0v3"/>
+              </svg>
+              Paiement sécurisé
+            </p>
+            <ul aria-label="Moyens de paiement acceptés">{{ paie_logos }}</ul>
+          </div>
+        {%- endif -%}
+      </footer>
+    {%- endif -%}
+    </div>
+  </aside>
+</div>
+<script>
+(function(){
+  function demarrer(){
+    var p = document.querySelector('[data-panier]');
+    if (!p) return;
+    function ouvrir(){ p.hidden = false; document.body.style.overflow = 'hidden'; }
+    function fermer(){ p.hidden = true; document.body.style.overflow = ''; }
+    p.addEventListener('click', function(e){ if (e.target.closest('[data-fermer]')) fermer(); });
+    document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && !p.hidden) fermer(); });
+
+    // Le formulaire de la fiche poste en AJAX, puis le tiroir se recharge et
+    // s'ouvre. Il rechargeait la page : l'ajout marchait, mais rien ne le montrait
+    // et le client repartait de zero pour prendre une deuxieme piece. Corrige le
+    // 2026-09-16 a la demande de Raji.
+    function remplacer(html, depuisAjout){
+      var frais = new DOMParser().parseFromString(html, 'text/html').querySelector('[data-contenu]');
+      var ici = p.querySelector('[data-contenu]');
+      if (frais && ici) ici.innerHTML = frais.innerHTML;
+      // La pastille de l'en-tete n'est pas dans ce tiroir : on la recale sur le panier.
+      var n = compte();
+      var bouton = document.querySelector('[data-ouvre-panier]');
+      var pastille = bouton ? bouton.querySelector('.estrora-entete__pastille') : null;
+      if (bouton && n > 0 && !pastille) {
+        pastille = document.createElement('span');
+        pastille.className = 'estrora-entete__pastille';
+        bouton.appendChild(pastille);
+      }
+      if (pastille) { if (n > 0) pastille.textContent = n; else pastille.remove(); }
+      suivre(depuisAjout);
+    }
+    function rafraichir(depuisAjout){
+      return fetch('/?section_id=estrora-panier', { headers: { 'X-Requested-With': 'XMLHttpRequest' } })
+        .then(function(r){ return r.text(); })
+        .then(function(html){ remplacer(html, depuisAjout); });
+    }
+    function compte(){
+      var c = p.querySelector('[data-corps]');
+      return c ? (parseInt(c.getAttribute('data-compte'), 10) || 0) : 0;
+    }
+
+    // Compteur de 10 minutes, demande de Raji du 2026-09-27 (decision consignee au gate
+    // HALAL, 00_CERVEAU_MERE/04_Conformité HALAL §4). Trois conditions l'empechent d'etre
+    // un compte a rebours bidon :
+    //  - a zero, le panier est vide pour de vrai (/cart/clear.js) et le tiroir le dit ;
+    //  - l'echeance est gardee dans le navigateur : recharger ou changer de page ne remet
+    //    pas les 10 minutes. Sans stockage possible (navigation privee bloquee), pas de
+    //    compteur du tout, plutot qu'un compteur qui repartirait a chaque page ;
+    //  - le texte dit ce qui se passe, rien de plus.
+    // L'echeance part du premier article ajoute et s'efface quand le panier est vide.
+    // Elle porte le jeton du panier (cookie `cart`) : un nouveau panier, apres une
+    // commande ou un lien de panier, repart sur 10 minutes au lieu d'heriter d'une
+    // echeance perimee qui le viderait sur-le-champ.
+    var DUREE = 10 * 60 * 1000;
+    var CLE = 'estrora-panier-echeance';
+    var bandeau = p.querySelector('[data-delai]');
+    var reste = p.querySelector('[data-delai-reste]');
+    var tic = null;
+    var videParDelai = false;
+    var stockage = (function(){
+      try { localStorage.setItem(CLE + '-essai', '1'); localStorage.removeItem(CLE + '-essai'); return true; }
+      catch (e) { return false; }
+    })();
+    function jeton(){ var m = document.cookie.match(/(?:^|;\s*)cart=([^;]+)/); return m ? m[1] : ''; }
+    // Echeance du panier courant, ou 0 si elle manque ou appartient a un autre panier.
+    function lire(){
+      try {
+        var e = JSON.parse(localStorage.getItem(CLE) || 'null');
+        return e && e.jeton === jeton() ? (e.fin || 0) : 0;
+      } catch (err) { return 0; }
+    }
+    function ecrire(fin){
+      try {
+        if (fin) localStorage.setItem(CLE, JSON.stringify({ fin: fin, jeton: jeton() }));
+        else localStorage.removeItem(CLE);
+      } catch (err) {}
+    }
+
+    function montrerExpire(){
+      var vide = p.querySelector('.estrora-panier__vide');
+      if (!videParDelai || !vide || vide.querySelector('.estrora-panier__expire')) return;
+      var m = document.createElement('p');
+      m.className = 'estrora-panier__expire';
+      m.textContent = 'Les 10 minutes sont écoulées : votre panier a été vidé.';
+      vide.insertBefore(m, vide.firstChild);
+    }
+    // L'echeance relue a chaque seconde : un autre onglet a pu vider ou remplir le panier.
+    function battre(){
+      var fin = lire();
+      if (!fin) { clearInterval(tic); tic = null; return; }
+      var s = Math.max(0, Math.ceil((fin - Date.now()) / 1000));
+      if (reste) reste.textContent = ('0' + Math.floor(s / 60)).slice(-2) + ':' + ('0' + (s % 60)).slice(-2);
+      if (s === 0) expirer();
+    }
+    function suivre(depuisAjout){
+      clearInterval(tic); tic = null;
+      if (!stockage || !bandeau) return;
+      if (!compte()) { ecrire(0); bandeau.hidden = true; montrerExpire(); return; }
+      videParDelai = false;
+      var fin = lire();
+      if (!fin || (depuisAjout && fin <= Date.now())) ecrire(Date.now() + DUREE);
+      bandeau.hidden = false;
+      battre();
+      if (lire()) tic = setInterval(battre, 1000);
+    }
+    function expirer(){
+      clearInterval(tic); tic = null;
+      var fin = lire();
+      if (fin && fin > Date.now()) { suivre(false); return; }
+      ecrire(0);
+      videParDelai = true;
+      fetch('/cart/clear.js', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify({ sections: 'estrora-panier' })
+      })
+        .then(function(r){ return r.json(); })
+        .then(function(rep){
+          var html = rep && rep.sections && rep.sections['estrora-panier'];
+          return html ? remplacer(html) : rafraichir();
+        })
+        // La page panier de Shopify n'est pas ce tiroir : on la recharge, vide.
+        .then(function(){ if (/^\/cart\/?$/.test(location.pathname)) location.reload(); })
+        .catch(function(){});
+    }
+    // Onglet en arriere-plan : les minuteries y ralentissent, on se recale au retour.
+    document.addEventListener('visibilitychange', function(){ if (!document.hidden) suivre(false); });
+    // Le tiroir s'ouvre avec ses vignettes deja peintes, pas un carre vide qui se
+    // remplit ensuite. Elles sortent du cache (prechargees par la fiche) ; au pire
+    // on n'attend pas plus de 250 ms.
+    function peint(){
+      var ims = p.querySelectorAll('[data-contenu] img');
+      var decodes = Array.prototype.map.call(ims, function(im){
+        return im.decode ? im.decode().catch(function(){}) : null;
+      });
+      return Promise.race([Promise.all(decodes), new Promise(function(ok){ setTimeout(ok, 250); })]);
+    }
+
+    // Une seule requete : `sections` fait renvoyer le tiroir deja rendu avec la reponse
+    // de l'ajout. Avant (2026-09-27), l'ajout puis le rechargement du tiroir faisaient
+    // deux allers-retours l'un apres l'autre avant que rien ne s'affiche.
+    var f = document.querySelector('.estrora-buy__form');
+    if (f) f.addEventListener('submit', function(e){
+      e.preventDefault();
+      var cta = f.querySelector('.estrora-buy__cta');
+      // On ecrit dans le <span> du prix, pas dans le bouton : ecraser le bouton detachait
+      // ce <span>, et apres un premier ajout le prix ne suivait plus la quantite.
+      var libelle = cta ? (cta.querySelector('[data-cta-texte]') || cta) : null;
+      var texte = libelle ? libelle.textContent : '';
+      if (cta) { cta.disabled = true; libelle.textContent = 'Ajout\u2026'; }
+      var donnees = new FormData(f);
+      donnees.append('sections', 'estrora-panier');
+      fetch('/cart/add.js', { method: 'POST', body: donnees, headers: { 'Accept': 'application/json' } })
+        .then(function(r){ if (!r.ok) throw new Error('ajout refuse'); return r.json(); })
+        .then(function(rep){
+          var html = rep && rep.sections && rep.sections['estrora-panier'];
+          return html ? remplacer(html, true) : rafraichir(true);
+        })
+        .then(peint)
+        .then(ouvrir)
+        .catch(function(){ f.submit(); })
+        .finally(function(){ if (cta) { cta.disabled = false; libelle.textContent = texte; } });
+    });
+
+    document.querySelectorAll('a[href$="/cart"], a[href*="/cart?"]').forEach(function(a){
+      a.addEventListener('click', function(e){ e.preventDefault(); ouvrir(); });
+    });
+    // Ajout de plusieurs lignes d'un coup, pour le bloc d'offre (une ligne par finition).
+    // Meme chemin que le formulaire : le tiroir revient avec la reponse et s'ouvre.
+    // Bundle remis le 2026-10-07 ; avant, il rechargeait la page sans ouvrir le tiroir.
+    function ajouter(items){
+      return fetch('/cart/add.js', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify({ items: items, sections: 'estrora-panier' })
+      })
+        // Refus de Shopify (stock, limite) : sa raison remonte au bloc d'offre, qui l'affiche.
+        .then(function(r){
+          if (r.ok) return r.json();
+          return r.json().catch(function(){ return {}; })
+            .then(function(j){ throw new Error(j.description || ''); });
+        })
+        .then(function(rep){
+          var html = rep && rep.sections && rep.sections['estrora-panier'];
+          return html ? remplacer(html, true) : rafraichir(true);
+        })
+        .then(peint)
+        .then(ouvrir);
+    }
+    window.estroraPanier = { ouvrir: ouvrir, fermer: fermer, ajouter: ajouter };
+    suivre(false);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', demarrer);
+  else demarrer();
+})();
+</script>
+{% schema %}
+{
+  "name": "Estrora — panier",
+  "settings": [
+    {"type":"text","id":"titre","label":"Titre","default":"Votre panier"},
+    {"type":"text","id":"mention","label":"Mention","default":"Livraison offerte en France et en Belgique"},
+    {"type":"text","id":"vide_titre","label":"Panier vide — titre","default":"Votre panier est vide."},
+    {"type":"text","id":"vide_texte","label":"Panier vide — texte","default":"Nos pièces sont choisies pour leur matière et leur format. Commencez par le diamètre."},
+    {"type":"text","id":"vide_cta","label":"Panier vide — bouton","default":"Voir les luminaires"},
+    {"type":"text","id":"note_pied","label":"Note du pied","default":"Livraison offerte · Retours gratuits sous 14 jours"},
+    {"type":"text","id":"paie_types","label":"Moyens de paiement affichés (codes Shopify, dans l'ordre)","info":"Un moyen non activé sur la boutique n'est jamais affiché, même listé ici.","default":"visa,master,american_express,paypal,apple_pay,google_pay,bancontact,klarna"}
+  ]
+}
+{% endschema %}

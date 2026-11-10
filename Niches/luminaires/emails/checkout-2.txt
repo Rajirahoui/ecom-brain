@@ -1,0 +1,20 @@
+Bonjour,
+
+Votre panier vous attend toujours. Avant de trancher, voici les réponses aux trois questions qu'on se pose avant d'acheter une table basse relevable.
+
+« Quand vais-je la recevoir ? »
+Votre table est préparée sur commande. Expédition sous 2 jours, puis livraison en 2 à 4 jours, soit 2 à 6 jours en tout. La livraison est offerte en France et en Belgique, et le numéro de suivi vous arrive par mail dès l'expédition. Le détail est sur notre page Livraison (https://estrora.com/policies/shipping-policy).
+
+« Et si elle ne me convient pas ? »
+Vous avez 14 jours après réception pour changer d'avis, sans avoir à vous justifier. Le retour est à nos frais. La table revient complète, dans son emballage d'origine, et vous êtes remboursé sous 14 jours au plus après sa réception.
+
+« Le montage est-il compliqué ? »
+La table arrive en kit avec sa notice, et se monte en suivant ses étapes, de préférence à deux. Elle est garantie 2 ans.
+
+Reprendre ma commande : {{ event.extra.checkout_url }}
+
+L'équipe Estrora
+
+--
+Estrora · Rue des Eburons, 4000 Liège, Belgique · contact@estrora.com
+{% unsubscribe %}

@@ -1,0 +1,352 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "e_reassurance": {
+      "type": "section",
+      "blocks": {
+        "b_reassurance": {
+          "type": "estrora-reassurance",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "b_reassurance"
+      ],
+      "settings": {
+        "gap": 0,
+        "section_width": "full-width",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    },
+    "e_tailles": {
+      "type": "section",
+      "blocks": {
+        "b_guide-tailles": {
+          "type": "estrora-guide-tailles",
+          "settings": {
+            "image": "shopify://shop_images/estrora-section-diametre.png",
+            "surtitre": "Guide des tailles",
+            "titre": "Quel diamètre pour votre table ?",
+            "intro": "Choisissez une suspension dont le diamètre fait entre le tiers et la moitié de la largeur de votre table. C'est la proportion la plus courante en décoration.",
+            "d1": "Table de 100 cm",
+            "n1": "Suspension de 33 à 50 cm",
+            "d2": "Table de 140 cm",
+            "n2": "Suspension de 46 à 70 cm",
+            "d3": "Table de 180 cm",
+            "n3": "Suspension de 60 à 90 cm, ou deux alignées",
+            "d4": "",
+            "n4": "",
+            "cta_texte": "Voir les suspensions",
+            "cta_lien": "/collections/suspension"
+          }
+        }
+      },
+      "block_order": [
+        "b_guide-tailles"
+      ],
+      "settings": {
+        "gap": 0,
+        "section_width": "full-width",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    },
+    "e_manifeste": {
+      "type": "section",
+      "blocks": {
+        "b_manifeste": {
+          "type": "estrora-manifeste",
+          "settings": {
+            "surtitre": "Notre parti pris",
+            "titre": "Tout commence par le format",
+            "p1": "Sur une photo, toutes les suspensions semblent avoir la même taille. On ne s'en rend compte qu'une fois la lampe accrochée au-dessus de sa table : trop petite, elle disparaît, trop grande, elle écrase la pièce.",
+            "p2": "C'est pourquoi chaque fiche Estrora donne les dimensions exactes de la pièce, avec un schéma coté. La matière et la finition viennent ensuite."
+          }
+        }
+      },
+      "block_order": [
+        "b_manifeste"
+      ],
+      "settings": {
+        "gap": 0,
+        "section_width": "full-width",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    },
+    "e_faq": {
+      "type": "section",
+      "blocks": {
+        "b_faq": {
+          "type": "estrora-faq",
+          "settings": {
+            "titre": "Vos questions",
+            "q1": "Sous quel délai serai-je livré ?",
+            "r1": "Nous expédions sous 1 à 2 jours ouvrés, puis l'acheminement prend de 1 à 7 jours ouvrés. Comptez 2 à 9 jours ouvrés au total.",
+            "q2": "Puis-je retourner ma commande ?",
+            "r2": "Oui, sous 14 jours après réception, sans justification. Le retour est à nos frais.",
+            "q3": "Vos luminaires sont-ils garantis ?",
+            "r3": "Oui, toutes nos pièces sont garanties 2 ans.",
+            "q4": "Comment choisir le diamètre d'une suspension ?",
+            "r4": "Prenez une suspension dont le diamètre fait entre le tiers et la moitié de la largeur de votre table. Pour une table de 140 cm, visez entre 46 et 70 cm.",
+            "q5": "D'où viennent les pièces ?",
+            "r5": "Nos luminaires sont fabriqués par des ateliers partenaires hors de l'Union européenne et expédiés sur commande."
+          }
+        }
+      },
+      "block_order": [
+        "b_faq"
+      ],
+      "settings": {
+        "gap": 0,
+        "section_width": "full-width",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    },
+    "e_hero": {
+      "type": "section",
+      "blocks": {
+        "b_hero": {
+          "type": "estrora-hero",
+          "settings": {
+            "titre": "Luminaires design : la bonne taille avant tout le reste",
+            "image": "shopify://shop_images/estrora-banniere-accueil-pc.png",
+            "image_mobile": "shopify://shop_images/estrora-banniere-accueil-mobile.png",
+            "surtitre": "Luminaires d'intérieur",
+            "sous_titre": "Une suspension trop petite disparaît au-dessus d'une table. Commencez par le diamètre, nous vous aidons à le trouver.",
+            "cta_texte": "Trouver mon diamètre"
+          }
+        }
+      },
+      "block_order": [
+        "b_hero"
+      ],
+      "settings": {
+        "gap": 0,
+        "section_width": "full-width",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    },
+    "e_univers": {
+      "type": "section",
+      "blocks": {
+        "b_univers": {
+          "type": "estrora-univers",
+          "settings": {
+            "titre": "Appliques murales, suspensions et abat-jour",
+            "collection1": "applique-murale",
+            "note1": "Au mur, sans encombrer",
+            "collection2": "suspension",
+            "note2": "Au-dessus de la table",
+            "collection3": "abat-jour",
+            "note3": "Vendu seul, sans douille",
+            "collection4": "luminaires",
+            "note4": "Tout le catalogue"
+          }
+        }
+      },
+      "block_order": [
+        "b_univers"
+      ],
+      "settings": {
+        "gap": 0,
+        "section_width": "full-width",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    },
+    "e_seotexte": {
+      "type": "section",
+      "blocks": {
+        "b_seotexte": {
+          "type": "estrora-seo-univers",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "b_seotexte"
+      ],
+      "settings": {
+        "gap": 0,
+        "section_width": "full-width",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    },
+    "e_bloc_sdb": {
+      "type": "section",
+      "blocks": {
+        "b_sdb": {
+          "type": "estrora-bloc-image-texte",
+          "settings": {
+            "image": "shopify://shop_images/estrora-section-salle-de-bain.png",
+            "image_droite": false,
+            "surtitre": "Salle de bain · Miroir",
+            "titre": "Applique murale de salle de bain, au-dessus du miroir",
+            "texte": "<p>Un spot au plafond projette des ombres sous les yeux et sous le menton. Posée au-dessus de la glace, une <strong>applique murale de salle de bain</strong> éclaire votre visage de face, pour vous raser ou vous maquiller avec précision.</p>",
+            "puce1_titre": "Quatre longueurs, de 40 à 100 cm",
+            "puce1_detail": "Choisissez-la selon la largeur de votre miroir.",
+            "puce2_titre": "Noir mat, lumière diffusée",
+            "puce2_detail": "Une lumière douce, qui n'éblouit pas dans le reflet.",
+            "puce3_titre": "Indice de protection",
+            "puce3_detail": "Vérifiez l'indice exigé à l'endroit où vous la posez.",
+            "cta_texte": "Voir l'applique Trait",
+            "cta_lien": "/products/trait-applique-miroir-salle-de-bain-noir"
+          }
+        }
+      },
+      "block_order": [
+        "b_sdb"
+      ],
+      "settings": {
+        "gap": 0,
+        "section_width": "full-width",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    },
+    "e_grille_appliques": {
+      "type": "section",
+      "blocks": {
+        "b_ga": {
+          "type": "estrora-grille-produits",
+          "settings": {
+            "titre": "Applique murale : nos trois modèles",
+            "intro": "Une pour le salon, une pour la salle de bain, une pour l'extérieur. Chaque fiche publie son schéma coté.",
+            "produit1": "galet-applique-murale-verre-aluminium",
+            "produit2": "trait-applique-miroir-salle-de-bain-noir",
+            "produit3": "pivot-350-applique-murale-led-orientable",
+            "lien_texte": "Toute la collection",
+            "lien_url": "/collections/applique-murale"
+          }
+        }
+      },
+      "block_order": [
+        "b_ga"
+      ],
+      "settings": {
+        "gap": 0,
+        "section_width": "full-width",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    },
+    "e_bloc_exterieur": {
+      "type": "section",
+      "blocks": {
+        "b_ext": {
+          "type": "estrora-bloc-image-texte",
+          "settings": {
+            "image": "shopify://shop_images/estrora-section-exterieur.png",
+            "image_droite": false,
+            "surtitre": "Extérieur · Orientable",
+            "titre": "Applique murale d'extérieur orientable sur 350°",
+            "texte": "<p>À l'extérieur, tout se joue sur la direction de la lumière. Orientée vers le bas, une <strong>applique murale d'extérieur</strong> éclaire une allée sans éblouir. Tournée vers le mur, elle met une façade en valeur. La tête de Pivot 350 pivote pour faire les deux.</p>",
+            "puce1_titre": "Rotation de 350°",
+            "puce1_detail": "Vous réglez le faisceau après la pose, en voyant le résultat.",
+            "puce2_titre": "Quatre longueurs, de 20 à 50 cm",
+            "puce2_detail": "Plus elle est longue, plus la lumière s'étale.",
+            "puce3_titre": "Avec ou sans détecteur",
+            "puce3_detail": "Le même corps en aluminium, en deux versions selon votre passage.",
+            "cta_texte": "Voir Pivot 350",
+            "cta_lien": "/products/pivot-350-applique-murale-led-orientable"
+          }
+        }
+      },
+      "block_order": [
+        "b_ext"
+      ],
+      "settings": {
+        "gap": 0,
+        "section_width": "full-width",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    },
+    "e_bloc_abatjour": {
+      "type": "section",
+      "blocks": {
+        "b_aj": {
+          "type": "estrora-bloc-image-texte",
+          "settings": {
+            "image": "shopify://shop_images/estrora-section-abat-jour.png",
+            "image_droite": true,
+            "surtitre": "Abat-jour · Douille E27",
+            "titre": "Abat-jour de suspension vendu seul, pour douille E27",
+            "texte": "<p>Un <strong>abat-jour</strong> se livre sans câble, sans rosace, sans douille et sans ampoule. Il vient habiller une <strong>suspension</strong> que vous avez déjà. Nous le précisons sur chaque fiche, juste au-dessus du bouton d'achat.</p>",
+            "puce1_titre": "Trois dimensions à vérifier",
+            "puce1_detail": "Le diamètre, la hauteur et le trou de fixation.",
+            "puce2_titre": "Métal ou blanc",
+            "puce2_detail": "Le métal dirige la lumière vers le bas, le blanc la diffuse dans toute la pièce.",
+            "puce3_titre": "Douille E27",
+            "puce3_detail": "La plus courante en France. Sa référence est inscrite sur le culot de votre ampoule.",
+            "cta_texte": "Voir les abat-jour",
+            "cta_lien": "/collections/abat-jour"
+          }
+        }
+      },
+      "block_order": [
+        "b_aj"
+      ],
+      "settings": {
+        "gap": 0,
+        "section_width": "full-width",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    },
+    "e_grille_abatjour": {
+      "type": "section",
+      "blocks": {
+        "b_gaj": {
+          "type": "estrora-grille-produits",
+          "settings": {
+            "titre": "Abat-jour et suspension",
+            "intro": "Trois abat-jour vendus seuls et une suspension complète, avec toutes leurs dimensions avant l'achat.",
+            "produit1": "atelier-27-abat-jour-metal",
+            "produit2": "nebuleuse-32-abat-jour-sculptural-blanc",
+            "produit3": "nuage-abat-jour-a-deplier",
+            "produit4": "waveline-suspension-lineaire-led-noire",
+            "lien_texte": "Toute la collection",
+            "lien_url": "/collections/abat-jour",
+            "image2": "shopify://shop_images/nebuleuse-32-fond-blanc.png"
+          }
+        }
+      },
+      "block_order": [
+        "b_gaj"
+      ],
+      "settings": {
+        "gap": 0,
+        "section_width": "full-width",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    }
+  },
+  "order": [
+    "e_hero",
+    "e_reassurance",
+    "e_univers",
+    "e_tailles",
+    "e_bloc_sdb",
+    "e_grille_appliques",
+    "e_bloc_exterieur",
+    "e_manifeste",
+    "e_bloc_abatjour",
+    "e_grille_abatjour",
+    "e_faq",
+    "e_seotexte"
+  ]
+}

@@ -1,0 +1,32 @@
+{%- comment -%}
+  Une puce de la fiche produit, ajoutée depuis l'éditeur du thème : « + Ajouter un bloc » → « Puce »
+  (demande de Raji, 2026-10-21). Même dessin que les puces du métachamp `custom.puces`.
+  Dans l'éditeur, une puce encore vide affiche « Nouvelle puce » pour qu'on la voie.
+{%- endcomment -%}
+{%- assign texte = block.settings.texte | strip -%}
+{%- if texte != blank or request.design_mode -%}
+  <ul class="estrora-buy__puces estrora-buy__puces--bloc" {{ block.shopify_attributes }}>
+    <li>
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 12.5 9.5 18 20 7"/></svg>
+      <span>{%- if texte != blank -%}{{ texte }}{%- else -%}Nouvelle puce{%- endif -%}</span>
+    </li>
+  </ul>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Puce",
+  "settings": [
+    {
+      "type": "text",
+      "id": "texte",
+      "label": "Texte de la puce"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Puce"
+    }
+  ]
+}
+{% endschema %}

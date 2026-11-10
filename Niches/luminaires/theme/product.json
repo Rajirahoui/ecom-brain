@@ -12,7 +12,12 @@
         "b_offre"
       ],
       "settings": {
-        "paiements": ""
+        "sous_titre": "",
+        "paiements": "",
+        "puce1": "Table basse, bureau et table à manger",
+        "puce2": "Se lève à hauteur de repas, devant le canapé",
+        "puce3": "Coffre caché, étagère et tiroir",
+        "puce4": "Pieds carrés en métal noir"
       }
     },
     "e_reassurance": {
@@ -41,7 +46,8 @@
           "settings": {
             "t_carac": "",
             "note_carac": "",
-            "t_carton": ""
+            "t_carton": "",
+            "t_install": ""
           }
         }
       },
@@ -51,47 +57,6 @@
       "settings": {
         "gap": 0,
         "section_width": "full-width",
-        "padding-block-start": 0,
-        "padding-block-end": 0
-      }
-    },
-    "e_mesures": {
-      "type": "section",
-      "blocks": {
-        "b_mesures": {
-          "type": "estrora-mesures",
-          "settings": {
-            "intro": ""
-          }
-        }
-      },
-      "block_order": [
-        "b_mesures"
-      ],
-      "settings": {
-        "gap": 0,
-        "section_width": "full-width",
-        "padding-block-start": 0,
-        "padding-block-end": 0
-      }
-    },
-    "e_rendu": {
-      "type": "section",
-      "blocks": {
-        "b_rendu": {
-          "type": "estrora-rendu",
-          "settings": {
-            "intro": "",
-            "note": ""
-          }
-        }
-      },
-      "block_order": [
-        "b_rendu"
-      ],
-      "settings": {
-        "section_width": "full-width",
-        "gap": 0,
         "padding-block-start": 0,
         "padding-block-end": 0
       }
@@ -108,26 +73,62 @@
         "b_temo"
       ],
       "settings": {
+        "gap": 0,
+        "section_width": "full-width",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    },
+    "e_avis_clients": {
+      "type": "section",
+      "blocks": {
+        "b_avis_clients": {
+          "type": "estrora-avis-liste",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "b_avis_clients"
+      ],
+      "settings": {
         "section_width": "full-width",
         "gap": 0,
         "padding-block-start": 0,
         "padding-block-end": 0
       }
     },
-    "e_installation": {
+    "e_video": {
       "type": "section",
       "blocks": {
-        "b_inst": {
-          "type": "estrora-installation",
+        "b_video": {
+          "type": "estrora-video",
           "settings": {}
         }
       },
       "block_order": [
-        "b_inst"
+        "b_video"
       ],
       "settings": {
-        "section_width": "full-width",
         "gap": 0,
+        "section_width": "full-width",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    },
+    "e_avant_apres": {
+      "type": "section",
+      "blocks": {
+        "b_avant_apres": {
+          "type": "estrora-avant-apres",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "b_avant_apres"
+      ],
+      "settings": {
+        "gap": 0,
+        "section_width": "full-width",
         "padding-block-start": 0,
         "padding-block-end": 0
       }
@@ -137,9 +138,9 @@
     "main",
     "e_reassurance",
     "e_temoignages",
-    "e_rendu",
-    "e_mesures",
+    "e_video",
     "e_specs",
-    "e_installation"
+    "e_avis_clients",
+    "e_avant_apres"
   ]
 }

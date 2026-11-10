@@ -1,0 +1,198 @@
+{
+ "sac-a-dos-pour-chat": {
+  "sortOrder": "MANUAL",
+  "ordre": [
+   "sac-a-dos-ventile-pour-chat",
+   "sac-a-dos-zippe-pour-chat",
+   "sac-a-dos-vision-aere-pour-chat",
+   "sac-a-dos-zippe-respirant-pour-chat",
+   "sac-a-dos-panoramique-robuste-pour-chat",
+   "sac-a-dos-pliable-ventile-pour-chat",
+   "sac-a-dos-compact-robuste-pour-chat",
+   "sac-a-dos-pliable-zippe-pour-chat",
+   "sac-a-dos-pliable-aere-pour-chat",
+   "sac-a-dos-impermeable-pour-chaton",
+   "sac-a-dos-zippe-compact-pour-chaton",
+   "sac-a-dos-ergonomique-pour-chaton",
+   "sac-a-dos-extensible-pour-chat-adulte",
+   "sac-a-dos-pour-chat-adulte-zippe-noir",
+   "sac-a-dos-pliable-zippe-pour-chat-adulte",
+   "sac-a-dos-robuste-pour-chat-adulte",
+   "sac-a-dos-respirant-zippe-pour-chat-adulte",
+   "sac-a-dos-pour-chat-adulte-a-fermeture-gris",
+   "sac-a-dos-zippe-pour-chat-adulte",
+   "sac-a-dos-respirant-pour-chat-adulte"
+  ]
+ },
+ "tous-nos-sacs": {
+  "sortOrder": "MANUAL",
+  "ordre": [
+   "sac-de-transport-souple-pour-chat",
+   "sac-de-transport-aerien-ventile-pour-chat",
+   "sac-de-transport-robuste-pour-chat",
+   "sac-de-transport-transit-souple-pour-chat",
+   "sac-de-voyage-souple-pour-chat",
+   "sac-de-voyage-aere-pour-chat",
+   "sac-de-voyage-securise-pour-chat",
+   "sac-de-transport-souple-bleu-pour-chat",
+   "sac-de-transport-aero-modulable-pour-chat",
+   "sac-de-transport-spacieux-pour-chat",
+   "sac-transport-avion-chat-ventile-bleu",
+   "sac-de-transport-confort-pour-chat",
+   "sac-de-transport-pour-2-chats-espace-robuste-noir",
+   "sac-de-transport-pour-2-chats-grand-volume-gris",
+   "sac-de-transport-en-maille-pour-2-chats",
+   "sac-de-transport-2-chats-noir",
+   "sac-de-transport-zippe-pour-2-chats",
+   "valise-de-transport-a-roulettes-pour-chat"
+  ]
+ },
+ "sac-de-transport-avion-pour-chat": {
+  "sortOrder": "MANUAL",
+  "ordre": [
+   "sac-de-transport-souple-bleu-pour-chat",
+   "sac-de-transport-aero-modulable-pour-chat",
+   "sac-de-transport-spacieux-pour-chat",
+   "sac-transport-avion-chat-ventile-bleu",
+   "sac-de-transport-confort-pour-chat",
+   "sac-de-transport-aerien-ventile-pour-chat",
+   "sac-de-transport-robuste-pour-chat",
+   "sac-de-transport-souple-pour-chat",
+   "sac-de-transport-transit-souple-pour-chat"
+  ]
+ },
+ "sac-de-transport-pour-2-chats": {
+  "sortOrder": "MANUAL",
+  "ordre": [
+   "sac-de-transport-pour-2-chats-espace-robuste-noir",
+   "sac-de-transport-pour-2-chats-grand-volume-gris",
+   "sac-de-transport-en-maille-pour-2-chats",
+   "sac-de-transport-2-chats-noir",
+   "sac-de-transport-zippe-pour-2-chats"
+  ]
+ },
+ "par-taille": {
+  "sortOrder": "MANUAL",
+  "ordre": [
+   "sac-de-transport-pour-chaton-ventile-rose",
+   "sac-a-dos-ventile-pour-chaton",
+   "sac-de-transport-zippe-pour-chaton",
+   "sac-de-transport-a-r-pour-chaton",
+   "sac-de-transport-robuste-pour-chaton",
+   "sac-de-transport-impermeable-pour-chaton",
+   "sac-de-transport-zippe-compact-pour-chaton",
+   "sac-de-transport-ergonomique-pour-chaton",
+   "sac-transport-chat-xxl-noir",
+   "sac-transport-chat-xxl-beige",
+   "sac-transport-chat-xxl-gris",
+   "sac-transport-chat-xxl-rose",
+   "sac-de-transport-xxl-resistant-pour-chat",
+   "sac-de-transport-aere-xxl-pour-chat",
+   "sac-de-transport-solide-xxl-pour-chat",
+   "sac-de-transport-confortable-xxl-pour-chat",
+   "sac-de-transport-pour-chat-xxl-gris",
+   "sac-de-voyage-xxl-zippe-pour-chat",
+   "sac-voyage-chat-xxl-mauve",
+   "sac-voyage-chat-xxl-noir"
+  ]
+ },
+ "sac-de-transport-pour-chaton": {
+  "sortOrder": "MANUAL",
+  "ordre": [
+   "sac-de-transport-pour-chaton-ventile-rose",
+   "sac-a-dos-ventile-pour-chaton",
+   "sac-de-transport-zippe-pour-chaton",
+   "sac-de-transport-a-r-pour-chaton",
+   "sac-de-transport-robuste-pour-chaton",
+   "sac-de-transport-impermeable-pour-chaton",
+   "sac-de-transport-zippe-compact-pour-chaton",
+   "sac-de-transport-ergonomique-pour-chaton"
+  ]
+ },
+ "sac-de-transport-pour-chat-xxl": {
+  "sortOrder": "MANUAL",
+  "ordre": [
+   "sac-transport-chat-xxl-noir",
+   "sac-transport-chat-xxl-beige",
+   "sac-transport-chat-xxl-gris",
+   "sac-transport-chat-xxl-rose",
+   "sac-de-transport-xxl-resistant-pour-chat",
+   "sac-de-transport-aere-xxl-pour-chat",
+   "sac-de-transport-solide-xxl-pour-chat",
+   "sac-de-transport-espace-xxl-pour-chat",
+   "sac-de-transport-confortable-xxl-pour-chat",
+   "sac-de-transport-pour-chat-xxl-gris",
+   "sac-de-voyage-xxl-zippe-pour-chat",
+   "sac-voyage-chat-xxl-mauve",
+   "sac-voyage-chat-xxl-noir",
+   "valise-de-transport-a-roulettes-pour-chat"
+  ]
+ },
+ "sac-transport-chat-extensible": {
+  "sortOrder": "MANUAL",
+  "ordre": [
+   "sac-de-transport-cabine-extensible-pour-chat",
+   "sac-de-transport-extensible-ventile-pour-chat",
+   "sac-de-transport-modulable-securise-pour-chat",
+   "sac-de-transport-grand-espace-ventile-pour-chat",
+   "sac-de-transport-depliable-robuste-pour-chat",
+   "sac-a-dos-extensible-confort-pour-chat",
+   "sac-a-dos-extensible-ventile-pour-chat",
+   "sac-a-dos-extensible-spacieux-pour-chat",
+   "sac-a-dos-extensible-zippe-pour-chat",
+   "sac-a-dos-randonnee-spacieux-pour-chat"
+  ]
+ },
+ "par-capacite": {
+  "sortOrder": "MANUAL",
+  "ordre": [
+   "sac-de-transport-pour-chat-7kg-noir",
+   "sac-de-transport-robuste-pour-chat-7kg",
+   "sac-de-transport-spacieux-pour-chat-7kg",
+   "sac-de-transport-en-maille-pour-chat-7kg",
+   "sac-de-transport-ventile-pour-chat-7kg",
+   "sac-de-transport-respirant-pour-chat-7kg",
+   "sac-de-transport-vert-extensible-pour-chat-7kg",
+   "sac-de-transport-pour-chat-10kg-bleu",
+   "sac-de-transport-ventile-pour-chat-10kg"
+  ]
+ },
+ "sac-de-transport-pour-chat-7-kg": {
+  "sortOrder": "MANUAL",
+  "ordre": [
+   "sac-de-transport-pour-chat-7kg-noir",
+   "sac-de-transport-robuste-pour-chat-7kg",
+   "sac-de-transport-spacieux-pour-chat-7kg",
+   "sac-de-transport-en-maille-pour-chat-7kg",
+   "sac-de-transport-ventile-pour-chat-7kg"
+  ]
+ },
+ "sac-de-transport-pour-chat-10-kg": {
+  "sortOrder": "MANUAL",
+  "ordre": [
+   "sac-de-transport-pour-chat-10kg-bleu",
+   "sac-de-transport-ventile-pour-chat-10kg"
+  ]
+ },
+ "caisse-de-transport-pour-chat": {
+  "sortOrder": "MOST_RELEVANT",
+  "ordre": [
+   "sac-de-voyage-securise-pour-chat",
+   "sac-de-transport-vert-extensible-pour-chat-7kg",
+   "sac-de-transport-respirant-pour-chat-7kg",
+   "sac-de-voyage-aere-pour-chat",
+   "sac-de-voyage-souple-pour-chat"
+  ]
+ },
+ "panier-transport-chat": {
+  "sortOrder": "MOST_RELEVANT",
+  "ordre": [
+   "sac-de-voyage-securise-pour-chat",
+   "sac-de-transport-spacieux-pour-chat",
+   "sac-de-transport-respirant-pour-chat-7kg",
+   "sac-de-voyage-souple-pour-chat",
+   "sac-de-transport-extensible-ventile-pour-chat",
+   "sac-de-transport-robuste-pour-chat"
+  ]
+ }
+}

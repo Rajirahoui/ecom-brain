@@ -1,0 +1,21 @@
+FF_TRAINING [launch-guard, default off, PUSHR-779]: Expose le module Formation : routes, entrée de menu, progression.
+FF_SHOPIFY_CONNECTION [launch-guard, default off, -]: Propose la connexion Shopify dans le sélecteur de CMS et son guide.
+FF_FRAMER_CONNECTION [launch-guard, default off, PUSHR-1722]: Propose la connexion Framer dans le sélecteur de CMS, son guide et le MCP.
+FF_AI_VISIBILITY [kill-switch, default on, PUSHR-668]: Module Visibilité IA : page, menu, carte du tableau de bord, routes internes.
+FF_CRAWL_INTERNAL_LINK_RECOMMENDATIONS [kill-switch, default on, PUSHR-1542]: Production des recommandations de maillage interne pendant les analyses de site.
+FF_CREDITS [kill-switch, default off, PUSHR-654]: Système de crédits : gating, décompte et vente de packs.
+FF_KEYWORD_PAID_OVERAGE [kill-switch, default off, PUSHR-1167]: Autorise le dépassement payant de mots-clés (verrou d’environnement).
+FF_CHAT_COPILOT [rollout, default off, PUSHR-1987]: Chat copilote : bouton, panneau et routes `/api/copilot/*`.
+FF_SEO_ACTION_DIMENSIONS [kill-switch, default on, PUSHR-959]: Tri, gravité et badges des actions SEO par santé / opportunité / effort.
+FF_SEO_SIGNAL_CONVERGENCE [kill-switch, default off, PUSHR-952]: Identité (projet, portée, entité, règle) et signaux multi-sources des actions SEO.
+FF_SEO_WORKING_SET_CAP [kill-switch, default off, -]: Restaure le plafond de pages proposées dans la file de travail SEO.
+FF_CRAWL_PROGRESSIVE_ACTIONS [rollout, default off, PUSHR-1546]: Publier les constats admissibles pendant le crawl, sans enrichissement IA.
+FF_REVENUE_PROJECTION [kill-switch, default off, PUSHR-1045]: Projection de revenus du dashboard, appel DataForSEO compris.
+FF_SEO_ACTION_FEEDBACK_V5 [kill-switch, default off, PUSHR-1444]: Boucle de feedback V5 sur les recommandations SEO (contrat V5, exclusions par preuve).
+FF_SEO_ACTIONS_FROM_COMPLETE_AUDIT_ONLY [kill-switch, default off, PUSHR-838]: L’onboarding ne crée plus d’actions SEO ; seul l’audit complet en crée.
+FF_CONTENT_QUALITY_STEP [rollout, default off, PUSHR-451]: Étape S1 « qualité de contenu » dans l’analyse de site.
+FF_GENERATION_FAILURE_ALERT [kill-switch, default on, -]: Alerte sur le taux d’échec de génération d’articles.
+FF_LIFECYCLE_EMAILS [launch-guard, default off, -]: Autorise le balayage des e-mails lifecycle ; rien ne part sans LIFECYCLE_EMAILS_KINDS.
+FF_KEYWORD_DISCOVERY_EXPANDED_LIMITS [rollout, default off, -]: Limites élargies de seeds et de concurrents pour la découverte de mots-clés.
+FF_AUTO_GENERATION_SKIP_NOTICES [kill-switch, default on, -]: Notifications client quand une génération automatique est refusée.
+TOTAL 20 | FF_ mentions: 37

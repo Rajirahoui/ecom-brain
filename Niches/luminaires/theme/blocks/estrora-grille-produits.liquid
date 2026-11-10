@@ -1,0 +1,97 @@
+{%- comment -%}
+  Grille produits — ossature relevee sur le-sac-chat.com le 2026-09-10.
+  Ecart assume et decide par Raji : la carte n'affiche PAS de prix. Les sept
+  produits sont a 0,00 EUR, et « 0,00 € » sur l'accueil aurait ete pire que rien.
+  A la place, la cote : `product.metafields.custom.cote`. Si le metachamp est vide,
+  la ligne disparait — la carte n'invente aucune dimension.
+
+  Le modele porte deux grilles generiques parce qu'il a des dizaines de references.
+  Estrora en a sept : les grilles sont donc scindees par univers, pour qu'aucun
+  produit n'apparaisse deux fois sur la meme page.
+{%- endcomment -%}
+{%- assign s = block.settings -%}
+{%- comment -%}
+  On ne construit PAS de tableau : `concat` attend un tableau en argument, pas un
+  objet produit, et echoue en silence si on lui en passe un. On compte d'abord les
+  emplacements remplis, puis on boucle sur les quatre reglages.
+{%- endcomment -%}
+{%- assign nb = 0 -%}
+{%- for i in (1..4) -%}
+  {%- assign k = 'produit' | append: i -%}
+  {%- if s[k] != blank -%}{%- assign nb = nb | plus: 1 -%}{%- endif -%}
+{%- endfor -%}
+
+{%- if nb > 0 -%}
+<section class="estrora estrora-grille" {{ block.shopify_attributes }}>
+  <div class="estrora-wrap">
+    <div class="estrora-grille__tete">
+      {%- if s.titre != blank -%}<h2 class="estrora-grille__titre">{{ s.titre }}</h2>{%- endif -%}
+      {%- if s.lien_texte != blank and s.lien_url != blank -%}
+        <a class="estrora-grille__tout" href="{{ s.lien_url }}">{{ s.lien_texte }}</a>
+      {%- endif -%}
+    </div>
+    {%- if s.intro != blank -%}<p class="estrora-grille__intro">{{ s.intro }}</p>{%- endif -%}
+
+    <ul class="estrora-grille__liste" role="list" style="--n:{{ nb }}">
+      {%- for i in (1..4) -%}
+        {%- assign k = 'produit' | append: i -%}
+        {%- assign p = s[k] -%}
+        {%- if p == blank -%}{%- continue -%}{%- endif -%}
+        {%- assign cote = p.metafields.custom.cote -%}
+        {%- comment -%}
+          Vignette de remplacement, facultative : elle ne change que cette grille, jamais
+          la fiche produit. Ajoutee le 2026-10-04 pour Nebuleuse 32, dont le packshot est
+          sur fond beige au milieu de trois produits sur fond blanc (Raji).
+        {%- endcomment -%}
+        {%- assign ki = 'image' | append: i -%}
+        {%- assign vignette = s[ki] | default: p.featured_image -%}
+        <li class="estrora-grille__carte">
+          <a class="estrora-grille__lien" href="{{ p.url }}">
+            <span class="estrora-grille__vignette">
+              {%- if vignette -%}
+                <img src="{{ vignette | image_url: width: 700 }}"
+                     srcset="{{ vignette | image_url: width: 400 }} 400w,
+                             {{ vignette | image_url: width: 700 }} 700w"
+                     sizes="(max-width: 700px) 45vw, 23vw"
+                     width="{{ vignette.width }}" height="{{ vignette.height }}"
+                     alt="{{ vignette.alt | default: p.title | escape }}"
+                     loading="lazy" decoding="async">
+              {%- endif -%}
+            </span>
+            {%- comment -%}
+              Un titre produit en deux parties (« Trait — Applique de miroir… ») s'affiche
+              en nom puis description, sans le tiret (Raji, 2026-10-04). Le titre du
+              produit ne change pas : Google Shopping et le référencement le gardent.
+            {%- endcomment -%}
+            {%- assign parts = p.title | split: ' — ' -%}
+            <h3 class="estrora-grille__nom">{{ parts[0] }}</h3>
+            {%- if parts.size > 1 -%}<p class="estrora-grille__desc">{{ parts[1] }}</p>{%- endif -%}
+            {%- if cote != blank -%}<p class="estrora-grille__cote">{{ cote }}</p>{%- endif -%}
+            <span class="estrora-grille__voir">Voir la pièce</span>
+          </a>
+        </li>
+      {%- endfor -%}
+    </ul>
+  </div>
+</section>
+{%- endif -%}
+{% schema %}
+{
+  "name": "Estrora — Grille produits",
+  "settings": [
+    {"type":"text","id":"titre","label":"Titre (H2)"},
+    {"type":"text","id":"intro","label":"Intro"},
+    {"type":"product","id":"produit1","label":"Produit 1"},
+    {"type":"product","id":"produit2","label":"Produit 2"},
+    {"type":"product","id":"produit3","label":"Produit 3"},
+    {"type":"product","id":"produit4","label":"Produit 4"},
+    {"type":"image_picker","id":"image1","label":"Produit 1 — vignette de remplacement","info":"Facultatif. Ne change que cette grille, pas la fiche produit."},
+    {"type":"image_picker","id":"image2","label":"Produit 2 — vignette de remplacement"},
+    {"type":"image_picker","id":"image3","label":"Produit 3 — vignette de remplacement"},
+    {"type":"image_picker","id":"image4","label":"Produit 4 — vignette de remplacement"},
+    {"type":"text","id":"lien_texte","label":"Lien d'en-tête — libellé"},
+    {"type":"url","id":"lien_url","label":"Lien d'en-tête — URL"}
+  ],
+  "presets": [{"name":"Estrora — Grille produits"}]
+}
+{% endschema %}
