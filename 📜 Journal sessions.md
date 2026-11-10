@@ -8,6 +8,14 @@ updated: 2026-11-10
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-10] — le-sac-chat : lien payant pas acheté, solde e-Referer toujours 15 € (soir)
+
+- **Tâche confiée** : backlink-paye seul, ouverte par le robot à 20h59. Le témoin du 09-11 (21h42) avait passé ses 20 h. Écart de 22 jours depuis le dernier lien (dxefrance.fr, 19-10), maximum de 9 jours dépassé.
+- **e-Referer** : `/bo/exchange-order` lu en lecture seule par le Chrome du robot (port 9444). Session encore ouverte, pas de reconnexion. 26 commandes, toutes « Accepté et publié », aucune « Expiré » : rien à remplacer.
+- **Solde réel : 15,00 €**, sous le plancher de 18 €. Pas d'achat moins cher, pas de rechargement. Témoin `~/.claude/lesacchat/solde-ereferer-insuffisant.txt` réécrit : `2026-11-10 15,00 EUR`. Relevé ajouté à la recette netlinking du vault Obsidian Google. Sorties : `~/.claude/lesacchat/ereferer-sorties/2026-11-10/`.
+- **Compteurs** : novembre 0/5, semaine 0/2. Aucune dépense.
+- **Prochaine étape** : Raji recharge le compte e-Referer. Le robot reconfiera le lien après les 20 h du témoin.
+
 ## [2026-11-10] — Obsidian Meta fusionné dans le cerveau 05 ; Ecom Brain synchronisé entre le Mac et le PC Windows
 
 - **Demande de Raji** : remplacer le cerveau META par le vault « Obsidian Meta », et faire suivre les modifications d'Ecom Brain entre ses deux ordinateurs. Recherche Early Market arrêtée sur le PC Windows avant le transfert.
