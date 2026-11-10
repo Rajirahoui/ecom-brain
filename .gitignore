@@ -27,3 +27,20 @@ __pycache__/
 .claude/settings.local.json
 
 .firecrawl/
+
+.superpowers/
+
+_Scripts/luckas/node_modules/
+
+# Cerveau 05 (ex-Obsidian Meta, fusionne le 2026-11-10) : liens Mux temporaires et audios
+# de la transcription Qamar v2, fichiers de travail jetables
+05_CERVEAU_META_ADS/_Scripts/qamar-v2/*.json
+05_CERVEAU_META_ADS/_Scripts/qamar-v2/*.txt
+05_CERVEAU_META_ADS/_Scripts/qamar-v2/*.log
+05_CERVEAU_META_ADS/_Scripts/qamar-v2/dl/
+scratchpad/
+node_modules/
+
+# Captures HTML brutes des pages Google (SERP) : lourdes (440 Mo au 2026-11-10), re-téléchargeables,
+# et elles embarquent des clés publiques de Google. Restent sur le PC qui les a faites.
+04_CERVEAU_NICHE_ET_SOURCING/Recherches/_donnees-*/serp_*/

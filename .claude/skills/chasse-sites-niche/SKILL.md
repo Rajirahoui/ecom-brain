@@ -32,7 +32,7 @@ Tout passe par les scripts de `_Scripts/chasse_niche/`, en appels API (Transpare
    - sa niche tient en un mot (miroirs, horloges murales, poufs) ;
    - c'est un petit vendeur, pas une marque connue, une enseigne ou une place de marché ;
    - il vend des produits, des objets, pas de la nourriture. Un fournisseur pour professionnels, un fabricant, un artisan ou un revendeur de marques se garde aussi : Raji a retiré la règle « sites de drop » le 2026-11-01 ;
-   - la niche est licite et se montre sans femme (gate HALAL) ;
+   - la niche est licite ;
    - sa niche n'est pas dans `niches_exclues` du registre (au singulier comme au pluriel) ;
    - sinon, s'il a 3 produits ou moins, il est noté « mono-produit » dans `niche`.
 

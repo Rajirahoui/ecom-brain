@@ -1,7 +1,7 @@
 // Collecte des fils Reddit francophones sur le transport du chat.
 //
 // POURQUOI : les posts Instagram doivent raconter un moment que le lecteur a
-// vraiment vécu. Le gate HALAL interdit d'inventer une anecdote. Il faut donc
+// vraiment vécu. On n'invente pas d'anecdote. Il faut donc
 // des phrases réelles de propriétaires — Reddit est la seule source où le
 // moment est raconté au présent, avec l'émotion et les mots exacts.
 //

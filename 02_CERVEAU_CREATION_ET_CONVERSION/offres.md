@@ -52,7 +52,7 @@ Chaque ligne cite le champ du BRIEF qu'elle applique (ex. `prix: 34,90 € — b
 2. **Prix plancher** (en dessous → on abandonne le produit, pas la marge) :
    `plancher = COGS + port + frais paiement + coût pub estimé/vente + marge minimale acceptable`. Le prix retenu doit tenir même avec la promo de lancement appliquée.
 3. **Positionnement vs concurrents du BRIEF (§8)** : au-dessus, au niveau ou en dessous — décision explicite et justifiée par la faiblesse exploitable notée dans la table. Se positionner au-dessus exige que le stack (§3.c) porte la différence.
-4. **Ancrage HONNÊTE** — 04_Conformité HALAL :
+4. **Ancrage HONNÊTE** :
    - Prix barré **uniquement si ce prix a réellement existé** (prix de lancement passé, prix catalogue réellement pratiqué). Un compare-at inventé pour créer une fausse remise = mensonge + illégal (droit conso EU : le prix de référence doit être le plus bas des 30 derniers jours).
    - Ancrage licite : comparer au coût du problème non résolu, au prix du concurrent (vrai, vérifiable), à un bundle vs unités séparées (les unités séparées étant réellement vendues à ce prix).
 5. Finition : prix en x4,90 / x9 selon les codes de la niche (le BRIEF §7 dit si la niche est "premium" — un prix cassé fait fuir un persona premium). TTC, marché FR.
@@ -67,7 +67,7 @@ Monter chaque levier **sans mentir** :
 |---|---|---|
 | Résultat rêvé | verbaliser le désir du BRIEF (l'état final, pas le produit) — travail de [[02_CERVEAU_CREATION_ET_CONVERSION/copy]], l'offre le rend crédible | promettre un résultat que le produit ne donne pas |
 | Probabilité perçue | garantie forte (§3.e), démonstration honnête, transparence totale, specs vérifiées | avis inventés, chiffres bidons, "prouvé par" sans preuve |
-| Délai | annoncer le délai RÉEL de livraison (≤ 30 j, HALAL §6) et le premier bénéfice dès réception ; réduire le vrai délai (fournisseur plus rapide) plutôt que le maquiller | annoncer 7 j quand c'est 20 |
+| Délai | annoncer le délai RÉEL de livraison et le premier bénéfice dès réception ; réduire le vrai délai (fournisseur plus rapide) plutôt que le maquiller | annoncer 7 j quand c'est 20 |
 | Effort | guide d'utilisation inclus, produit prêt à l'emploi, retours simples (14 j EU) | minimiser un effort réel ("aucun montage" quand il y en a un) |
 
 ### c. Stack de valeur
@@ -91,11 +91,11 @@ L'AOV se construit à l'offre, pas au checkout à coups de popups agressives (de
 
 ### e. Garantie (risk reversal)
 
-**Principe : un store neuf n'a pas d'avis. La garantie remplace la preuve sociale absente** (HALAL §3 : on compense par la garantie et la transparence, pas par la fraude). Choisir selon la niche et la **preuve disponible à J0** (BRIEF §5) :
+**Principe : un store neuf n'a pas d'avis. La garantie remplace la preuve sociale absente** (on compense par la garantie et la transparence, pas par la fraude). Choisir selon la niche et la **preuve disponible à J0** (BRIEF §5) :
 
 | Garantie | Quand | Condition |
 |---|---|---|
-| Satisfait ou remboursé 30 j | défaut : produit dont la qualité est vérifiée (échantillon testé) | on rembourse VRAIMENT, sans manœuvre (HALAL §7) |
+| Satisfait ou remboursé 30 j | défaut : produit dont la qualité est vérifiée (échantillon testé) | on rembourse VRAIMENT, sans manœuvre |
 | 60-90 j étendue | niche sceptique / sophistication haute / prix au-dessus des concurrents | taux de retour estimé soutenable au prix plancher |
 | Garantie de résultat conditionnelle | seulement si le résultat est objectivement mesurable | conditions écrites claires, pas de piège |
 | Retour 14 j seul (minimum légal EU) | produit à marge trop fine pour plus | ne jamais le présenter comme un avantage — c'est la loi |
@@ -104,7 +104,7 @@ La garantie choisie est un **coût** : l'intégrer au calcul du prix plancher (�
 
 ### f. Urgence — RÉELLE ou aucune
 
-Réf. 04_Conformité HALAL §4. L'urgence n'est pas obligatoire : **"aucune" est une réponse valide** et souvent la bonne pour un store neuf.
+L'urgence n'est pas obligatoire : **"aucune" est une réponse valide** et souvent la bonne pour un store neuf.
 
 **Mécanismes autorisés (réels) :**
 - Promo de lancement avec **date de fin vraie, annoncée, et respectée** — le code expire réellement à cette date (`create-discount` avec `endsAt`), et le prix remonte vraiment après.
@@ -167,7 +167,7 @@ Les offres en volume ne fonctionnent que sur des produits **réellement** consom
 | cadeau + e-book | — | — |
 
 > [!warning] « Valeur perçue » n'autorise pas « valeur affichée »
-> La source recommande l'e-book parce que son « coût de production est quasi nul, mais la valeur perçue élevée ». La valeur perçue est un effet légitime d'une bonne offre. Elle devient un mensonge dès qu'on **chiffre** cette valeur sans qu'elle ait été pratiquée : annoncer « e-book d'une valeur de 47 € » alors qu'il n'a jamais été vendu 47 € est un prix de référence fictif, veto de `00_CERVEAU_MERE/04_Conformité HALAL`. Un cadeau s'annonce **offert**, sans prix inventé.
+> La source recommande l'e-book parce que son « coût de production est quasi nul, mais la valeur perçue élevée ». La valeur perçue est un effet légitime d'une bonne offre. Elle devient un mensonge dès qu'on **chiffre** cette valeur sans qu'elle ait été pratiquée : annoncer « e-book d'une valeur de 47 € » alors qu'il n'a jamais été vendu 47 € est un prix de référence fictif. Un cadeau s'annonce **offert**, sans prix inventé.
 
 ### Upsells post-achat
 
@@ -184,7 +184,7 @@ Deux formats, au moment où la carte est déjà sortie :
 
 Un catalogue à plusieurs bundles **n'a pas un seul seuil de rentabilité**. Le COGS et le prix moyens deviennent des **moyennes pondérées** par la répartition réelle des ventes. Deux cerveaux s'en servent et doivent utiliser la même pondération :
 
-- média — `05_CERVEAU_META_ADS/Strategies_Achat_Media/Regles_Scaling_et_Budgets` § 2 bis ;
+- média — `05_CERVEAU_META_ADS/_Archives/Ancien cerveau 05 (2026-11-10)/Strategies_Achat_Media/Regles_Scaling_et_Budgets` § 2 bis ;
 - CRO — `03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Design_et_UX/CRO_Panier_et_AB_Tests` § 2.
 
 Une offre conçue ici sans transmettre sa structure de bundles rend les deux calculs faux en aval.
@@ -194,21 +194,21 @@ Une offre conçue ici sans transmettre sa structure de bundles rend les deux cal
 | Skill / outil (nom exact) | Quand |
 |---|---|
 | `marketing-skills:pricing-strategy` | §3.a — construction du prix, positionnement, plancher |
-| `marketing-skills:marketing-psychology` | §3.b-c — leviers de valeur perçue, ancrage, aversion à la perte (dans les limites HALAL) |
+| `marketing-skills:marketing-psychology` | §3.b-c — leviers de valeur perçue, ancrage, aversion à la perte |
 | `marketing-skills:lead-magnets` | capture email pré-achat : le bonus d'entrée (guide, remise de bienvenue réelle) qui alimente la séquence de [[02_CERVEAU_CREATION_ET_CONVERSION/copy]] §3.i |
 | `marketing-skills:referral-program` | post-achat : parrainage à récompense réelle — préparé ici, activé à l'étape 9 |
 | `marketing-skills:ab-test-setup` | §3.g — cadrage des variantes (exécution étape 9 par marketing) |
 | MCP Shopify `create-discount` | codes promo réels avec date de fin réelle (§3.h) |
 
-## 5. Anti-patterns halal
+## 5. Anti-patterns
 
-Réf. 04_Conformité HALAL — un cerveau qui propose une fausse urgence ou une fausse valeur a tort par définition. Chacun = NO-GO :
+Un cerveau qui propose une fausse urgence ou une fausse valeur a tort par définition. Chacun = NO-GO :
 
-1. **Faux prix barré** : `compareAtPrice` jamais pratiqué (HALAL §4 + droit conso EU prix de référence 30 j).
-2. **Fausse valeur de stack** : "valeur 297 €" qu'aucun marché ne justifie (HALAL §3 — chiffre sorti de nulle part).
-3. **Faux compteur / fausse rareté** : liste complète §3.f (HALAL §4).
+1. **Faux prix barré** : `compareAtPrice` jamais pratiqué (droit conso EU prix de référence 30 j).
+2. **Fausse valeur de stack** : "valeur 297 €" qu'aucun marché ne justifie (chiffre sorti de nulle part).
+3. **Faux compteur / fausse rareté** : liste complète §3.f.
 4. **"Gratuit" qui n'en est pas un** : "livraison gratuite" absorbée par un prix gonflé et présentée comme un cadeau, bonus "offert" facturé ailleurs, essai "gratuit" qui engage. Gratuit = réellement sans contrepartie cachée.
-5. **Garantie vitrine** : garantie affichée qu'on n'a pas les moyens ou l'intention d'honorer (HALAL §7 — mensonge différé).
+5. **Garantie vitrine** : garantie affichée qu'on n'a pas les moyens ou l'intention d'honorer (mensonge différé).
 6. **Bump à l'insu** : produit ajouté au panier sans case cochée par le client.
 
 ## 6. Definition of done

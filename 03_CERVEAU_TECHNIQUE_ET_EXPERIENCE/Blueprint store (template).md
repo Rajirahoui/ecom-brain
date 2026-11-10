@@ -48,10 +48,10 @@ Anti-références du BRIEF respectées : lister ce qu'on s'interdit (ex : néons
 | Home | Prouver la marque + router vers collections/produit héros | oui |
 | Page produit ×N | Convertir (une page = un objectif — SHIP GATE CRO) | oui |
 | Collection(s) | Landing SEO + navigation catalogue | oui |
-| Livraison | Délai ≤ 30 j + transparence sur-commande (GATE HALAL §6) | oui |
+| Livraison | Délai réel annoncé + transparence sur-commande | oui |
 | FAQ | Objections du BRIEF (§1) traitées globalement | oui |
 | À propos | Confiance : qui vend, pourquoi | oui |
-| Contact | SAV joignable (HALAL §7) | oui |
+| Contact | SAV joignable | oui |
 | Mentions légales · CGV · Retours (14 j) · Confidentialité (RGPD) | Légal EU — SHIP GATE Brand | oui |
 | (Blog / guide) | Optionnel — seulement si mots-clés SEO du BRIEF le justifient | non |
 
@@ -66,7 +66,7 @@ Structure de détail : Page produit (template) (copy la remplit à l'étape 5). 
 | 3 | Bénéfices (3-5) | Bénéfice → caractéristique preuve, vocabulaire du persona | persona.désirs + vocabulaire |
 | 4 | Preuve réelle | Garantie, démo, transparence (jamais d'avis inventé) | preuve |
 | 5 | Objections | Une réponse par objection listée | persona.objections |
-| 6 | Description longue | Scannable, specs réelles | persona.douleurs + HALAL §2 |
+| 6 | Description longue | Scannable, specs réelles | persona.douleurs |
 | 7 | FAQ produit | Longue traîne SEO + objections restantes | seo.questions + objections |
 | 8 | Cross-sell | Produits liés de la même collection | offre.bundle |
 
@@ -108,9 +108,9 @@ Règle CRO : sur la page produit, la navigation ne fuit pas hors du funnel (pas 
 
 ## 7. Plan images
 
-Génération : nanobanana (`gemini_generate_image` / `gemini_edit_image`), partir du **vrai produit fournisseur**. Rappel halal (veto — 04_Conformité HALAL §5) : **zéro visage d'homme visible · aucune femme dans le cadre · produit fidèle, jamais déformé, zéro caractéristique visuelle inventée**.
+Génération : nanobanana (`gemini_generate_image` / `gemini_edit_image`), partir du **vrai produit fournisseur**. Rappel : **produit fidèle, jamais déformé, zéro caractéristique visuelle inventée**.
 
-| Produit | Nb visuels | Mise en scène | Consignes nanobanana (prompt/edit) | Check halal |
+| Produit | Nb visuels | Mise en scène | Consignes nanobanana (prompt/edit) | Check fidélité |
 |---|---|---|---|---|
 | | 5-8 | (fond studio / décor intérieur / porté cropé / détail matière / échelle) | | ⬜ |
 
@@ -152,9 +152,9 @@ Mini-checklist à valider AVANT de passer le blueprint à l'étape 5 (copy) :
 - [ ] Above-the-fold produit : photo + promesse + prix + CTA sans scroll (mobile)
 - [ ] Chaque objection du BRIEF a une section/réponse mappée
 - [ ] Aucune section qui exige une preuve inexistante à J0 (pas de bloc « avis clients » sur store neuf)
-- [ ] Aucun mécanisme d'urgence/rareté non réel dans le plan (GATE HALAL §4)
+- [ ] Aucun mécanisme d'urgence/rareté non réel dans le plan
 - [ ] Pages légales EU toutes prévues (§2)
-- [ ] Plan images 100 % conforme halal (§7, colonne check cochée)
+- [ ] Plan images 100 % fidèle au produit (§7, colonne check cochée)
 - [ ] Budget perf tenable avec le nombre de visuels prévu
 
 Blueprint validé → statut `design` → `copy` dans 🗂️ DASHBOARD.

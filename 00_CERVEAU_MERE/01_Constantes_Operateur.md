@@ -9,7 +9,7 @@ tags: [operateur, legal, refus, constantes, conformite]
 # 🪪 Constantes opérateur
 
 > **Mission.** Fixer ce qui ne change **jamais**, quelle que soit la marque du store : l'entité juridique qui édite, les refus non négociables, les planchers légaux et de service. Aucun autre cerveau ne redéfinit ces champs — ils les consomment.
-> **Entrées** : documents légaux réels (immatriculation, TVA), arbitrages déjà rendus par Raji, gate religieux.
+> **Entrées** : documents légaux réels (immatriculation, TVA), arbitrages déjà rendus par Raji.
 > **Sorties** : mentions légales, CGV et politique de confidentialité de **chaque** store ; refus opposables à toute niche. Contrôle final : [[00_CERVEAU_MERE/05_SHIP GATE]] § Brand.
 > **Hub du cerveau** : [[00_CERVEAU_MERE/00_Orchestrateur]].
 
@@ -33,8 +33,8 @@ Ce fichier contient des **données de Raji**, pas des hypothèses. Un champ inco
 |---|---|---|---|
 | Raison sociale, forme juridique, SIREN/SIRET, TVA intracom, adresse de l'éditeur | extrait d'immatriculation, avis INSEE, espace pro | administratif, aucune interprétation | bloquant : pas de mentions légales conformes → pas de live |
 | Hébergeur, directeur de la publication, contact client, responsable RGPD | contrat Shopify, décision Raji | Raji | bloquant pour les mentions légales |
-| Refus propres | arbitrages déjà rendus — un produit refusé, une pratique écartée | gate religieux d'abord, Raji ensuite | les refus issus du gate sont déjà remplis (§2), ils ne se négocient pas |
-| Planchers de service (délai, retour, garantie) | ce que le fournisseur tient **réellement** aujourd'hui | contrainte fournisseur, jamais envie marketing | plancher non tenable = plancher interdit ([[00_CERVEAU_MERE/04_Conformité HALAL]] §2) |
+| Refus propres | arbitrages déjà rendus — un produit refusé, une pratique écartée | Raji | les refus déjà remplis (§2) ne se négocient pas |
+| Planchers de service (délai, retour, garantie) | ce que le fournisseur tient **réellement** aujourd'hui | contrainte fournisseur, jamais envie marketing | plancher non tenable = plancher interdit |
 
 ### c. Cadence de mise à jour
 
@@ -84,14 +84,11 @@ Vrai sur tous les stores, toutes les marques, toutes les niches. Colonnes rempli
 
 | Pratique refusée | Motif | Alternative licite appliquée |
 |---|---|---|
-| Faux avis, notes ou témoignages | mensonge ([[00_CERVEAU_MERE/04_Conformité HALAL]] §3) | garantie réelle, démonstration produit honnête, transparence sur l'absence d'avis |
-| Compteur d'urgence ou de rareté non adossé à un fait | mensonge (HALAL §4) | promotion à date de fin réelle et tenue, stock réellement limité annoncé tel quel |
+| Faux avis, notes ou témoignages | mensonge | garantie réelle, démonstration produit honnête, transparence sur l'absence d'avis |
+| Compteur d'urgence ou de rareté non adossé à un fait | mensonge | promotion à date de fin réelle et tenue, stock réellement limité annoncé tel quel |
 | Prix barré n'ayant jamais été pratiqué | mensonge + pratique commerciale trompeuse (droit conso EU) | prix barré uniquement s'il a réellement été appliqué, avec la période d'application |
-| Visage d'homme visible sur une image ou une créa | interdit (HALAL §5) | produit seul, mains, plans d'objets, silhouette de dos sans visage, voix off, texte animé |
-| Présence d'une femme sur une image ou une créa | interdit (HALAL §5) | mêmes alternatives ; toute banque d'images est filtrée avant usage |
-| Délai annoncé au-delà de 30 jours, ou non tenu | contraire au modèle Salam (HALAL §6) | ne pas référencer le produit tant que le fournisseur ne tient pas le délai |
-| Dissimulation du fonctionnement dropshipping / sur-commande | opacité (HALAL §6) | mention explicite en page produit, page livraison, FAQ et email de confirmation |
-| Contrefaçon, « inspiré de », logo imité | interdit (HALAL §1) + illégal | sourcing sans marque tierce |
+| Délai annoncé non tenu | mensonge | ne pas référencer le produit tant que le fournisseur ne tient pas le délai |
+| Contrefaçon, « inspiré de », logo imité | illégal | sourcing sans marque tierce |
 | Allégation santé ou financière non étayée | interdit par les politiques Meta/Google et par le droit conso | bénéfice d'usage descriptif et vérifiable |
 | `<refus propre à Raji>` | `<…>` | `<…>` |
 
@@ -154,7 +151,7 @@ S'inspirer d'un **format**, d'un angle, d'une structure qui marche : légitime, 
 3. **Documenter les paris.** Un BM loué ou une réouverture se notent dans le dossier de la niche avec la raison et ce qu'on perd si ça tombe. Un risque assumé est un risque écrit.
 
 > [!note] Ce que ce fichier ne tranche pas
-> La qualification religieuse de ces pratiques appartient à Raji. Ce fichier n'en fait pas une question de licéité : il sépare ce qui trompe un client (veto), ce qui prend le bien d'un tiers (refusé), et ce qui est un **arbitrage commercial** entre le coût d'une contrainte et le risque d'une sanction.
+> Ce fichier sépare ce qui trompe un client (veto), ce qui prend le bien d'un tiers (refusé), et ce qui est un **arbitrage commercial** entre le coût d'une contrainte et le risque d'une sanction.
 
 ## 3. Planchers de service
 
@@ -162,14 +159,14 @@ Ce sont des **planchers**, pas des promesses. La promesse d'une marque se formul
 
 | Plancher | Valeur | Ce qui le rend tenable |
 |---|---|---|
-| Délai de livraison | plafond absolu **30 jours**, annoncé avant achat | délai **constaté sur une commande test**, jamais délai annoncé par le fournisseur seul |
+| Délai de livraison | délai réel, annoncé avant achat et tenu | délai **constaté sur une commande test**, jamais délai annoncé par le fournisseur seul |
 | Prix | **TTC** affiché, frais de port annoncés avant le checkout | obligation FR/EU + [[00_CERVEAU_MERE/05_SHIP GATE]] § CRO |
 | Retour | rétractation **14 jours** (droit conso EU) | politique de retour réellement appliquée : délai, procédure, qui paie, délai de remboursement |
 | Transparence dropshipping | fonctionnement expliqué avant achat | **mêmes emplacements** sur tous les stores, formulation propre à chacun — l'identité littérale vaut à l'intérieur d'un store, la variation est exigée entre stores (`01_CERVEAU_INTENTION_ET_VEILLE/Referencement_Semantique/Netlinking_et_Autorite.md` § 4) |
-| Preuve admise | la liste unique du gate (HALAL §3), sans variante locale ni recopie ici — rien hors de cette liste | contrôlé en fiche produit |
-| Paiement du fournisseur | **différé autorisé** (arbitrage Raji du 2026-08-27) : acompte puis solde, jusqu'à 100 % à 60 jours après réception du stock. C'est une transaction d'**achat**, distincte de la vente régie par le modèle Salam (`04_Conformité HALAL` § 6) | l'échéance négociée se tient à la date convenue ; le retard délibéré n'est pas couvert par cette ouverture. Escalier et chaîne documentaire : `04_CERVEAU_NICHE_ET_SOURCING/Sourcing_et_Fournisseurs/Contacts_Agents_et_Logistique.md` § A5 |
-| Conformité produit (CE & co) | **le vendeur français est l'importateur, donc le responsable** — blessure client, arrêt en douane. Catégorie à marquage (électrique, électronique, jouets, EPI) : rapport de test d'un **laboratoire accrédité** exigé, vérifié sur trois points (référence exacte, date récente, organisme reconnu) — le logo CE d'une fiche AliExpress ne prouve rien. **La conformité ne s'arrête pas au produit** : le **packaging**, la **notice** et les **mentions obligatoires** relèvent de la même exposition (blocage en douane, inspection) et varient par pays de vente — se renseigner auprès de l'usine si elle vend déjà sur le marché visé, du transitaire, ou des services de l'État. Distinguer les certifications **obligatoires** par catégorie (électronique → CE et ROHS, batteries → MSDS) des **bonus de confiance** non obligatoires (OEKO-TEX sur le textile), ces derniers n'étant affichables **que s'ils sont réellement détenus** — sinon c'est une preuve invérifiable au sens du § 3 | **vérification documentaire AVANT sourcing** (critère d'intake, grille NICHE § 5) ; le SHIP GATE revérifie avant publication. Afficher une conformité non documentée = description fausse (tadlis), HALAL §2 |
-| Ce qu'on ne promet jamais | résultat individuel, effet santé, gain financier, délai plus court que le délai constaté | règles Meta/Google sur allégations santé et finance + HALAL §2 |
+| Preuve admise | garantie réelle · badges de paiement réels · avis réels quand ils existent · démonstration honnête du produit, photo comprise · chiffre mesuré sur nos propres données et traçable jusqu'au relevé · spécification fournisseur citée avec sa référence · texte réglementaire cité avec son article — rien hors de cette liste | contrôlé en fiche produit |
+| Paiement du fournisseur | **différé autorisé** (arbitrage Raji du 2026-08-27) : acompte puis solde, jusqu'à 100 % à 60 jours après réception du stock. C'est une transaction d'**achat**, distincte de la vente | l'échéance négociée se tient à la date convenue ; le retard délibéré n'est pas couvert par cette ouverture. Escalier et chaîne documentaire : `04_CERVEAU_NICHE_ET_SOURCING/Sourcing_et_Fournisseurs/Contacts_Agents_et_Logistique.md` § A5 |
+| Conformité produit (CE & co) | **le vendeur français est l'importateur, donc le responsable** — blessure client, arrêt en douane. Catégorie à marquage (électrique, électronique, jouets, EPI) : rapport de test d'un **laboratoire accrédité** exigé, vérifié sur trois points (référence exacte, date récente, organisme reconnu) — le logo CE d'une fiche AliExpress ne prouve rien. **La conformité ne s'arrête pas au produit** : le **packaging**, la **notice** et les **mentions obligatoires** relèvent de la même exposition (blocage en douane, inspection) et varient par pays de vente — se renseigner auprès de l'usine si elle vend déjà sur le marché visé, du transitaire, ou des services de l'État. Distinguer les certifications **obligatoires** par catégorie (électronique → CE et ROHS, batteries → MSDS) des **bonus de confiance** non obligatoires (OEKO-TEX sur le textile), ces derniers n'étant affichables **que s'ils sont réellement détenus** — sinon c'est une preuve invérifiable au sens du § 3 | **vérification documentaire AVANT sourcing** (critère d'intake, grille NICHE § 5) ; le SHIP GATE revérifie avant publication. Afficher une conformité non documentée = description fausse |
+| Ce qu'on ne promet jamais | résultat individuel, effet santé, gain financier, délai plus court que le délai constaté | règles Meta/Google sur allégations santé et finance |
 
 > [!check] Décision du 2026-08-15 — le retour est dû, l'échange est une facilité, la page est unique
 > Les 14 jours de rétractation sont un droit de l'acheteur : aucun store ne les présente comme un geste commercial ni ne les met en avant comme un avantage concurrentiel. L'échange, lui, est une facilité que le store accorde ou refuse — refusable, à condition de l'écrire tel quel plutôt que de le laisser deviner. Les deux vivent sur une seule page « Conditions de retour », à URL stable, rédigée **avant** l'ouverture du compte publicitaire puisque son adresse est demandée à la configuration, et recopiée à l'identique dans la déclaration Merchant Center : même règle d'identité et même sanction que pour le délai de livraison. Cinq points ne sont tranchés par aucune source du vault et se vérifient contre le texte en vigueur avant toute publication — le point de départ du délai et le formalisme de son exercice, la répartition des frais de retour, le délai de remboursement à la charge du vendeur, les exceptions par catégorie de produit, et **ce que le vendeur encourt s'il n'a pas informé l'acheteur de ce droit avant la commande**, qui est de loin l'exposition la plus lourde des cinq et la plus facile à oublier puisqu'elle ne se voit pas tant que personne ne réclame. Tant qu'un de ces points n'est pas vérifié, la page n'écrit rien dessus : un silence est réparable, une affirmation fausse sur un droit ne l'est pas. Sources et divergences : `wiki/concepts/Rétractation 14 jours`.
@@ -183,15 +180,13 @@ La colonne « conséquence opérationnelle » est ce que chaque store exécute s
 
 | Constante | Conséquence opérationnelle | Vérifiée par |
 |---|---|---|
-| Le gate religieux prime sur toute considération commerciale | aucune section, aucune créa, aucune promo ne passe si elle ment | [[00_CERVEAU_MERE/04_Conformité HALAL]], veto |
-| Ordre d'arbitrage HALAL > Brand > CRO > SEO > Perf | un conflit se tranche par le plus haut, sans négociation | [[00_CERVEAU_MERE/00_Orchestrateur]] § arbitrage |
-| Vérité de chaque chiffre affiché | tout chiffre publié trace vers une source réelle (fournisseur, commande, analytics) | [[00_CERVEAU_MERE/05_SHIP GATE]] § HALAL |
+| Ordre d'arbitrage Brand > CRO > SEO > Perf | un conflit se tranche par le plus haut, sans négociation | [[00_CERVEAU_MERE/00_Orchestrateur]] § arbitrage |
+| Vérité de chaque chiffre affiché | tout chiffre publié trace vers une source réelle (fournisseur, commande, analytics) | [[00_CERVEAU_MERE/05_SHIP GATE]] |
 | Absence de pression fabriquée | zéro compteur artificiel, zéro rareté non vérifiée, zéro prix barré fictif | idem |
-| Règle image | zéro visage d'homme visible, aucune femme, produit fidèle | idem |
-| Transparence dropshipping + délai ≤ 30 j | **mêmes emplacements** sur tous les stores : dans un store, le délai s'écrit une fois et se recopie au mot près partout où il en est question ; d'un store à l'autre, la formulation varie, hygiène d'empreinte (`01_CERVEAU_INTENTION_ET_VEILLE/Referencement_Semantique/Netlinking_et_Autorite.md` § 4) | idem |
+| Délai annoncé | **mêmes emplacements** sur tous les stores : dans un store, le délai s'écrit une fois et se recopie au mot près partout où il en est question ; d'un store à l'autre, la formulation varie, hygiène d'empreinte (`01_CERVEAU_INTENTION_ET_VEILLE/Referencement_Semantique/Netlinking_et_Autorite.md` § 4) | idem |
 | Socle légal FR/EU | mentions légales, CGV, rétractation 14 j, politique de confidentialité RGPD, bannière cookies conforme, prix TTC | [[00_CERVEAU_MERE/05_SHIP GATE]] § Brand |
 | Identité de l'éditeur §1 | mêmes coordonnées légales sur tous les stores | pages légales |
-| Qualité de preuve admise | la liste unique du gate (HALAL §3), sans variante locale ; toute preuve documentaire d'un tiers porte sa référence à côté de l'affirmation | fiche produit |
+| Qualité de preuve admise | garantie réelle · badges de paiement réels · avis réels quand ils existent · démonstration honnête du produit, photo comprise · chiffre mesuré sur nos propres données et traçable jusqu'au relevé · spécification fournisseur citée avec sa référence · texte réglementaire cité avec son article — rien hors de cette liste ; toute preuve documentaire d'un tiers porte sa référence à côté de l'affirmation | fiche produit |
 
 ## 5. Ce qui se décide par niche — hors périmètre de ce fichier
 
@@ -214,16 +209,16 @@ Ce fichier ne recopie aucun de ces éléments.
 
 1. **Remonter une décision de marque ici** — mission, valeurs ou ton écrits dans ce fichier « parce que ça vaudra sûrement pour les prochains stores ». Avec une marque par niche, c'est faux par construction, et ça contamine la niche suivante.
 2. **Entité inventée pour combler un vide** — une raison sociale ou un SIREN de remplissage rend les mentions légales fausses. Un champ vide est un état valide.
-3. **Refus repris comme « bonne pratique » optionnelle** — les refus du §2 issus du gate ne se négocient pas.
-4. **Plancher confondu avec promesse** — annoncer 30 jours parce que c'est le plafond, alors que le fournisseur livre en 12. Le plancher borne, il ne fixe pas.
+3. **Refus repris comme « bonne pratique » optionnelle** — les refus du §2 ne se négocient pas.
+4. **Plancher confondu avec promesse** — annoncer un délai large par commodité, alors que le fournisseur livre en 12. Le plancher borne, il ne fixe pas.
 5. **Délai déclaré au lieu de constaté** — reprendre le délai annoncé par le fournisseur sans commande test. C'est le défaut n°1 du dropshipping et il se paie en suspension Merchant Center et en manquement au gate.
 6. **Mise à jour silencieuse** — modifier un refus ou un plancher sans toucher `updated`, alors que les stores en ligne appliquent l'ancienne version.
 
 ## 7. Definition of done
 
 - [ ] §1 complet — les mentions légales de n'importe quel store peuvent être générées à partir de ce seul tableau.
-- [ ] §2 : refus du gate conservés intacts, refus propres à Raji ajoutés avec leur alternative licite.
-- [ ] §3 : chaque plancher adossé à un fait fournisseur ou logistique, délai ≤ 30 jours constaté sur commande test.
+- [ ] §2 : refus du §2 conservés intacts, refus propres à Raji ajoutés avec leur alternative licite.
+- [ ] §3 : chaque plancher adossé à un fait fournisseur ou logistique, délai constaté sur commande test.
 - [ ] §4 : chaque ligne passe le test d'appartenance (violation sur un store = problème sur tous).
 - [ ] Aucun champ `À REMPLIR` restant, ou liste des manques explicitement assumée en tête de session.
 - [ ] `updated` en frontmatter à la date de la dernière modification réelle.

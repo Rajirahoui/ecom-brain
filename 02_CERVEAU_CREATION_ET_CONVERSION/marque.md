@@ -21,12 +21,12 @@ tags: [marque, identite, positionnement, tonalite, naming]
 |---|---|
 | nom de la marque, domaine, promesse en une phrase | raison sociale, SIREN, TVA, adresse de l'éditeur |
 | mission de **cette** marque | refus non négociables (gate) |
-| valeurs de **cette** marque (au-delà des 3 issues du gate) | plafond de délai 30 j, rétractation 14 j, prix TTC |
-| positionnement, anti-positionnement, niveau de prix | règle image (zéro visage d'homme, aucune femme) |
-| tonalité de voix, mots signature, mots bannis | ordre d'arbitrage HALAL > Brand > CRO > SEO > Perf |
+| valeurs de **cette** marque (au-delà des 3 issues du gate) | rétractation 14 j, prix TTC |
+| positionnement, anti-positionnement, niveau de prix | ordre d'arbitrage Brand > CRO > SEO > Perf |
+| tonalité de voix, mots signature, mots bannis | — |
 
 > [!danger] Trois valeurs sont déjà arrêtées, sur toutes les marques
-> Vérité de l'information · refus de la pression fabriquée · transparence sur la transaction. Elles descendent du gate (`00_CERVEAU_MERE/04_Conformité HALAL` §2-4-6), elles se recopient telles quelles dans le BRIEF et ne se rediscutent pas. Les valeurs propres à la marque viennent **en plus**, dans la limite de 5 au total.
+> Vérité de l'information · refus de la pression fabriquée · transparence sur la transaction. Elles descendent des refus non négociables (`00_CERVEAU_MERE/01_Constantes_Operateur`), elles se recopient telles quelles dans le BRIEF et ne se rediscutent pas. Les valeurs propres à la marque viennent **en plus**, dans la limite de 5 au total.
 
 ## 2. Ordre d'exécution
 
@@ -132,12 +132,12 @@ La promesse se formule ici, **sous** les planchers de l'opérateur (`00_CERVEAU_
 | Champ | Contenu | Ce qui la rend tenable |
 |---|---|---|
 | Promesse principale, une phrase | `<…>` | `<contrainte fournisseur / logistique qui la garantit>` |
-| Promesse de délai | `<X jours ouvrés>` — sous le plafond de 30 j | délai **constaté sur commande test**, décomposé (traitement + acheminement) |
+| Promesse de délai | `<X jours ouvrés>` | délai **constaté sur commande test**, décomposé (traitement + acheminement) |
 | Promesse de retour | `<14 j minimum, ou mieux>` | politique réellement appliquée |
 | Promesse de garantie | `<durée et périmètre réels>` | garantie réellement honorée, jamais décorative |
 
 > [!danger] Le délai décomposé n'est pas un détail de forme
-> Google Merchant Center exige que les délais affichés sur le site soient **identiques et décomposés** comme ceux déclarés : « traitement 2-4 j » + « acheminement 7-10 j ». Annoncer « environ 15 jours » ou le total seul expose au blocage du compte. Contrainte de plateforme et contrainte religieuse disent ici la même chose. Détail dans le cerveau INTENTION, fichier Google Merchant Center.
+> Google Merchant Center exige que les délais affichés sur le site soient **identiques et décomposés** comme ceux déclarés : « traitement 2-4 j » + « acheminement 7-10 j ». Annoncer « environ 15 jours » ou le total seul expose au blocage du compte. Détail dans le cerveau INTENTION, fichier Google Merchant Center.
 
 ## 9. Anti-patterns
 

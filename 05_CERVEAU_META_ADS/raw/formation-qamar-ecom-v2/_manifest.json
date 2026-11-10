@@ -1,0 +1,652 @@
+[
+ {
+  "n": 1,
+  "module": "Intro",
+  "title": "Comment bien aborder la formation ?",
+  "video_slug": "comment-bien-aborder-la-formation",
+  "duration": 1083,
+  "statut": "identique v1",
+  "transcription": "../formation-qamar-ecom/001-comment-bien-aborder-la-formation.md",
+  "v1_slug": "001-comment-bien-aborder-la-formation"
+ },
+ {
+  "n": 2,
+  "module": "Intro",
+  "title": "Créez votre micro entreprise (2026)",
+  "video_slug": "creez-votre-micro-entreprise-2026",
+  "duration": 707,
+  "statut": "identique v1",
+  "transcription": "../formation-qamar-ecom/004-creez-votre-micro-entreprise-2026.md",
+  "v1_slug": "004-creez-votre-micro-entreprise-2026"
+ },
+ {
+  "n": 3,
+  "module": "Live",
+  "title": "Live Création d'entreprise & fiscalité.",
+  "video_slug": "live-creation-d-entreprise-fiscalite",
+  "duration": 7452,
+  "statut": "identique v1",
+  "transcription": "../formation-qamar-ecom/005-live-creation-d-entreprise.md",
+  "v1_slug": "005-live-creation-d-entreprise"
+ },
+ {
+  "n": 4,
+  "module": "Module Mindset",
+  "title": "1 - L'élément indispensable pour réussir",
+  "video_slug": "1-l-element-indispensable-pour-reussir",
+  "duration": 417,
+  "statut": "identique v1",
+  "transcription": "../formation-qamar-ecom/006-1-l-element-indispensable-pour-reussir.md",
+  "v1_slug": "006-1-l-element-indispensable-pour-reussir"
+ },
+ {
+  "n": 5,
+  "module": "Module Mindset",
+  "title": "2 - Mindset - Les habitudes",
+  "video_slug": "2-mindset-les-habitudes",
+  "duration": 889,
+  "statut": "identique v1",
+  "transcription": "../formation-qamar-ecom/007-2-mindset-les-habitudes.md",
+  "v1_slug": "007-2-mindset-les-habitudes"
+ },
+ {
+  "n": 6,
+  "module": "Module Mindset",
+  "title": "3 - Comprendre sa mission",
+  "video_slug": "3-comprendre-sa-mission",
+  "duration": 833,
+  "statut": "identique v1",
+  "transcription": "../formation-qamar-ecom/008-3-comprendre-sa-mission.md",
+  "v1_slug": "008-3-comprendre-sa-mission"
+ },
+ {
+  "n": 7,
+  "module": "Module Mindset",
+  "title": "4 - Se transformer en winner",
+  "video_slug": "4-se-transformer-en-winner",
+  "duration": 675,
+  "statut": "identique v1",
+  "transcription": "../formation-qamar-ecom/009-4-se-transformer-en-winner.md",
+  "v1_slug": "009-4-se-transformer-en-winner"
+ },
+ {
+  "n": 8,
+  "module": "1 - Recherche de produit",
+  "title": "1 - La stratégie de recherche produit",
+  "video_slug": "1-la-strategie-de-recherche-produit",
+  "duration": 1034,
+  "statut": "NOUVEAU v2",
+  "transcription": "008-1-la-strategie-de-recherche-produit.md",
+  "v1_slug": null
+ },
+ {
+  "n": 9,
+  "module": "1 - Recherche de produit",
+  "title": "2- les 7 critères d'un produit qui scale",
+  "video_slug": "2-les-7-criteres-d-un-produit-qui-scale",
+  "duration": 882,
+  "statut": "NOUVEAU v2",
+  "transcription": "009-2-les-7-criteres-d-un-produit-qui-scale.md",
+  "v1_slug": null
+ },
+ {
+  "n": 10,
+  "module": "1 - Recherche de produit",
+  "title": "3 - Présentation de Trendtrack",
+  "video_slug": "3-presentation-de-trendtrack",
+  "duration": 333,
+  "statut": "NOUVEAU v2",
+  "transcription": "010-3-presentation-de-trendtrack.md",
+  "v1_slug": null
+ },
+ {
+  "n": 11,
+  "module": "1 - Recherche de produit",
+  "title": "4 - Installation de l'extension",
+  "video_slug": "4-installation-de-l-extension",
+  "duration": 248,
+  "statut": "NOUVEAU v2",
+  "transcription": "011-4-installation-de-l-extension.md",
+  "v1_slug": null
+ },
+ {
+  "n": 12,
+  "module": "1 - Recherche de produit",
+  "title": "5 - Classez vos produits",
+  "video_slug": "5-classez-vos-produits",
+  "duration": 546,
+  "statut": "NOUVEAU v2",
+  "transcription": "012-5-classez-vos-produits.md",
+  "v1_slug": null
+ },
+ {
+  "n": 13,
+  "module": "1 - Recherche de produit",
+  "title": "6 - Méthode Early Market",
+  "video_slug": "6-methode-early-market",
+  "duration": 1633,
+  "statut": "NOUVEAU v2",
+  "transcription": "013-6-methode-early-market.md",
+  "v1_slug": null
+ },
+ {
+  "n": 14,
+  "module": "1 - Recherche de produit",
+  "title": "7 - Méthode Proof Market",
+  "video_slug": "7-methode-proof-market",
+  "duration": 948,
+  "statut": "NOUVEAU v2",
+  "transcription": "014-7-methode-proof-market.md",
+  "v1_slug": null
+ },
+ {
+  "n": 15,
+  "module": "1 - Recherche de produit",
+  "title": "8 - Méthode Angle Switch",
+  "video_slug": "8-methode-angle-switch",
+  "duration": 1072,
+  "statut": "NOUVEAU v2",
+  "transcription": "015-8-methode-angle-switch.md",
+  "v1_slug": null
+ },
+ {
+  "n": 16,
+  "module": "1 - Recherche de produit",
+  "title": "9 - Méthode Seasonal Launch",
+  "video_slug": "9-methode-seasonal-launch",
+  "duration": 998,
+  "statut": "NOUVEAU v2",
+  "transcription": "016-9-methode-seasonal-launch.md",
+  "v1_slug": null
+ },
+ {
+  "n": 17,
+  "module": "1 - Recherche de produit",
+  "title": "10 - Choisir ces 3 produits",
+  "video_slug": "10-choisir-ces-3-produits",
+  "duration": 946,
+  "statut": "NOUVEAU v2",
+  "transcription": "017-10-choisir-ces-3-produits.md",
+  "v1_slug": null
+ },
+ {
+  "n": 18,
+  "module": "1 - Recherche de produit",
+  "title": "11 - Envoyer ses tops 3 produits au coach",
+  "video_slug": "11-envoyer-ses-tops-3-produits-au-coach",
+  "duration": 191,
+  "statut": "NOUVEAU v2",
+  "transcription": "018-11-envoyer-ses-tops-3-produits-au-coach.md",
+  "v1_slug": null
+ },
+ {
+  "n": 19,
+  "module": "Rediffusion live coaching recherche produit",
+  "title": "Coaching- Recherche produits - 15 mai 2026",
+  "video_slug": "coaching-recherche-produits-15-mai-2026",
+  "duration": 7090,
+  "statut": "identique v1",
+  "transcription": "../formation-qamar-ecom/019-coaching-recherche-produits-15-mai-2026.md",
+  "v1_slug": "019-coaching-recherche-produits-15-mai-2026"
+ },
+ {
+  "n": 20,
+  "module": "Rediffusion live coaching recherche produit",
+  "title": "Coaching - Recherche produit (9 Janvier 2026)",
+  "video_slug": "coaching-recherche-produit-9-janvier-2026",
+  "duration": 3435,
+  "statut": "identique v1",
+  "transcription": "../formation-qamar-ecom/020-coaching-recherche-produit-9-janvier-2026.md",
+  "v1_slug": "020-coaching-recherche-produit-9-janvier-2026"
+ },
+ {
+  "n": 21,
+  "module": "Rediffusion live coaching recherche produit",
+  "title": "Coaching : Recherche produit Q4",
+  "video_slug": "coaching-recherche-produit-q4",
+  "duration": 6137,
+  "statut": "identique v1",
+  "transcription": "../formation-qamar-ecom/022-coaching-recherche-produit-q4.md",
+  "v1_slug": "022-coaching-recherche-produit-q4"
+ },
+ {
+  "n": 22,
+  "module": "2 - Analyse concurrentielle",
+  "title": "1 - La clé de la réussite",
+  "video_slug": "1-la-cle-de-la-reussite",
+  "duration": 740,
+  "statut": "NOUVEAU v2",
+  "transcription": "022-1-la-cle-de-la-reussite.md",
+  "v1_slug": null
+ },
+ {
+  "n": 23,
+  "module": "2 - Analyse concurrentielle",
+  "title": "2 - Analyse avec Meta ads library",
+  "video_slug": "2-analyse-avec-meta-ads-library",
+  "duration": 3112,
+  "statut": "NOUVEAU v2",
+  "transcription": "023-2-analyse-avec-meta-ads-library.md",
+  "v1_slug": null
+ },
+ {
+  "n": 24,
+  "module": "2 - Analyse concurrentielle",
+  "title": "3 - Analyse de marché avec Trendtrack",
+  "video_slug": "3-analyse-de-marche-avec-trendtrack",
+  "duration": 713,
+  "statut": "NOUVEAU v2",
+  "transcription": "024-3-analyse-de-marche-avec-trendtrack.md",
+  "v1_slug": null
+ },
+ {
+  "n": 25,
+  "module": "2 - Analyse concurrentielle",
+  "title": "5 - Analyse VPN",
+  "video_slug": "5-analyse-vpn",
+  "duration": 288,
+  "statut": "identique v1",
+  "transcription": "../formation-qamar-ecom/028-5-analyse-vpn.md",
+  "v1_slug": "028-5-analyse-vpn"
+ },
+ {
+  "n": 26,
+  "module": "Rediffusion live coaching Analyse de marché & persona",
+  "title": "Coaching : Analyse & persona (16/01/2026)",
+  "video_slug": "coaching-analyse-persona-16-01-2026",
+  "duration": 5865,
+  "statut": "identique v1",
+  "transcription": "../formation-qamar-ecom/030-coaching-analyse-persona-16-01-2026.md",
+  "v1_slug": "030-coaching-analyse-persona-16-01-2026"
+ },
+ {
+  "n": 27,
+  "module": "Rediffusion live coaching Analyse de marché & persona",
+  "title": "Coaching : Analyse et Persona - 22/05/26",
+  "video_slug": "coaching-analyse-et-persona-22-05-26",
+  "duration": null,
+  "statut": "identique v1",
+  "transcription": "../formation-qamar-ecom/031-coaching-analyse-et-persona-22-05-26.md",
+  "v1_slug": "031-coaching-analyse-et-persona-22-05-26"
+ },
+ {
+  "n": 28,
+  "module": "3 : Définir son persona",
+  "title": "1 - Les bases d'un bon marketing",
+  "video_slug": "1-les-bases-d-un-bon-marketing",
+  "duration": 504,
+  "statut": "identique v1",
+  "transcription": "../formation-qamar-ecom/032-1-les-bases-d-un-bon-marketing.md",
+  "v1_slug": "032-1-les-bases-d-un-bon-marketing"
+ },
+ {
+  "n": 29,
+  "module": "3 : Définir son persona",
+  "title": "2 - Présentation du document",
+  "video_slug": "2-presentation-du-document",
+  "duration": 205,
+  "statut": "identique v1",
+  "transcription": "../formation-qamar-ecom/033-2-presentation-du-document.md",
+  "v1_slug": "033-2-presentation-du-document"
+ },
+ {
+  "n": 30,
+  "module": "3 : Définir son persona",
+  "title": "3 - Utiliser les leaders",
+  "video_slug": "3-utiliser-les-leaders",
+  "duration": 1164,
+  "statut": "identique v1",
+  "transcription": "../formation-qamar-ecom/034-3-utiliser-les-leaders.md",
+  "v1_slug": "034-3-utiliser-les-leaders"
+ },
+ {
+  "n": 31,
+  "module": "3 : Définir son persona",
+  "title": "4 - Utiliser les avis Amazon",
+  "video_slug": "4-utiliser-les-avis-amazon",
+  "duration": 441,
+  "statut": "identique v1",
+  "transcription": "../formation-qamar-ecom/035-4-utiliser-les-avis-amazon.md",
+  "v1_slug": "035-4-utiliser-les-avis-amazon"
+ },
+ {
+  "n": 32,
+  "module": "3 : Définir son persona",
+  "title": "5 - Utiliser les forums",
+  "video_slug": "5-utiliser-les-forums",
+  "duration": 468,
+  "statut": "identique v1",
+  "transcription": "../formation-qamar-ecom/036-5-utiliser-les-forums.md",
+  "v1_slug": "036-5-utiliser-les-forums"
+ },
+ {
+  "n": 33,
+  "module": "4 : Création de la boutique",
+  "title": "1 - Intro L'objectif de la boutique en testing",
+  "video_slug": "1-intro-l-objectif-de-la-boutique-en-testing",
+  "duration": 196,
+  "statut": "NOUVEAU v2",
+  "transcription": "033-1-intro-l-objectif-de-la-boutique-en-testing.md",
+  "v1_slug": null
+ },
+ {
+  "n": 34,
+  "module": "4 : Création de la boutique",
+  "title": "2 - Ouverture et paramétrage",
+  "video_slug": "2-ouverture-et-parametrage",
+  "duration": 1073,
+  "statut": "NOUVEAU v2",
+  "transcription": "034-2-ouverture-et-parametrage.md",
+  "v1_slug": null
+ },
+ {
+  "n": 35,
+  "module": "4 : Création de la boutique",
+  "title": "3 - Création de la page produit partie 1.",
+  "video_slug": "3-creation-de-la-page-produit-partie-1",
+  "duration": 1196,
+  "statut": "NOUVEAU v2",
+  "transcription": "035-3-creation-de-la-page-produit-partie-1.md",
+  "v1_slug": null
+ },
+ {
+  "n": 36,
+  "module": "4 : Création de la boutique",
+  "title": "3 - Création de la page produit partie 2",
+  "video_slug": "3-creation-de-la-page-produit-partie-2",
+  "duration": 2560,
+  "statut": "NOUVEAU v2",
+  "transcription": "036-3-creation-de-la-page-produit-partie-2.md",
+  "v1_slug": null
+ },
+ {
+  "n": 37,
+  "module": "4 : Création de la boutique",
+  "title": "4 - Finalisations.",
+  "video_slug": "4-finalisations",
+  "duration": 949,
+  "statut": "NOUVEAU v2",
+  "transcription": "037-4-finalisations.md",
+  "v1_slug": null
+ },
+ {
+  "n": 38,
+  "module": "4 : Création de la boutique",
+  "title": "5 - Avis clients",
+  "video_slug": "5-avis-clients",
+  "duration": 663,
+  "statut": "NOUVEAU v2",
+  "transcription": "038-5-avis-clients.md",
+  "v1_slug": null
+ },
+ {
+  "n": 39,
+  "module": "4 : Création de la boutique",
+  "title": "6 - Mise en place du bundle",
+  "video_slug": "6-mise-en-place-du-bundle",
+  "duration": 1103,
+  "statut": "NOUVEAU v2",
+  "transcription": "039-6-mise-en-place-du-bundle.md",
+  "v1_slug": null
+ },
+ {
+  "n": 40,
+  "module": "4 : Création de la boutique",
+  "title": "7 - Création d'articles de blog.",
+  "video_slug": "7-creation-d-articles-de-blog",
+  "duration": 673,
+  "statut": "NOUVEAU v2",
+  "transcription": "040-7-creation-d-articles-de-blog.md",
+  "v1_slug": null
+ },
+ {
+  "n": 41,
+  "module": "4 : Création de la boutique",
+  "title": "8 - Les différentes méthodes de sourcing",
+  "video_slug": "8-les-differentes-methodes-de-sourcing",
+  "duration": 683,
+  "statut": "NOUVEAU v2",
+  "transcription": "041-8-les-differentes-methodes-de-sourcing.md",
+  "v1_slug": null
+ },
+ {
+  "n": 42,
+  "module": "5.1 : Créative",
+  "title": "1 - Le facteur principal de reussite",
+  "video_slug": "1-le-facteur-principal-de-reussite",
+  "duration": 201,
+  "statut": "identique v1",
+  "transcription": "../formation-qamar-ecom/052-1-le-facteur-principal-de-reussite.md",
+  "v1_slug": "052-1-le-facteur-principal-de-reussite"
+ },
+ {
+  "n": 43,
+  "module": "5.1 : Créative",
+  "title": "2 - Comprendre l'algorithme",
+  "video_slug": "2-comprendre-l-algorithme",
+  "duration": 635,
+  "statut": "identique v1",
+  "transcription": "../formation-qamar-ecom/053-2-comprendre-l-algorithme.md",
+  "v1_slug": "053-2-comprendre-l-algorithme"
+ },
+ {
+  "n": 44,
+  "module": "5.1 : Créative",
+  "title": "3 - Les differents formats de créative",
+  "video_slug": "3-les-differents-formats-de-creative",
+  "duration": 1797,
+  "statut": "identique v1",
+  "transcription": "../formation-qamar-ecom/054-3-les-differents-formats-de-creative.md",
+  "v1_slug": "054-3-les-differents-formats-de-creative"
+ },
+ {
+  "n": 45,
+  "module": "5.1 : Créative",
+  "title": "4 - Creatives statics IA",
+  "video_slug": "4-creatives-statics-ia",
+  "duration": 1731,
+  "statut": "identique v1",
+  "transcription": "../formation-qamar-ecom/055-4-creatives-statics-ia.md",
+  "v1_slug": "055-4-creatives-statics-ia"
+ },
+ {
+  "n": 46,
+  "module": "5.1 : Créative",
+  "title": "5 - Les 3 options pour produire du contenu",
+  "video_slug": "5-les-3-options-pour-produire-du-contenu",
+  "duration": 857,
+  "statut": "identique v1",
+  "transcription": "../formation-qamar-ecom/056-5-les-3-options-pour-produire-du-contenu.md",
+  "v1_slug": "056-5-les-3-options-pour-produire-du-contenu"
+ },
+ {
+  "n": 47,
+  "module": "5.1 : Créative",
+  "title": "6 - Rédiger un script qui convertit",
+  "video_slug": "6-rediger-un-script-qui-convertit",
+  "duration": 1590,
+  "statut": "identique v1",
+  "transcription": "../formation-qamar-ecom/057-6-rediger-un-script-qui-convertit.md",
+  "v1_slug": "057-6-rediger-un-script-qui-convertit"
+ },
+ {
+  "n": 48,
+  "module": "5.1 : Créative",
+  "title": "7.1- Monter correctement ses créatives",
+  "video_slug": "7-1-monter-correctement-ses-creatives",
+  "duration": 3357,
+  "statut": "identique v1",
+  "transcription": "../formation-qamar-ecom/058-7-1-monter-correctement-ses-creatives.md",
+  "v1_slug": "058-7-1-monter-correctement-ses-creatives"
+ },
+ {
+  "n": 49,
+  "module": "5.1 : Créative",
+  "title": "7.2- Monter correctement ses créatives",
+  "video_slug": "7-2-monter-correctement-ses-creatives",
+  "duration": 476,
+  "statut": "identique v1",
+  "transcription": "../formation-qamar-ecom/059-7-2-monter-correctement-ses-creatives.md",
+  "v1_slug": "059-7-2-monter-correctement-ses-creatives"
+ },
+ {
+  "n": 50,
+  "module": "5.2 : Créative IA",
+  "title": "Intro",
+  "video_slug": "intro",
+  "duration": 468,
+  "statut": "identique v1",
+  "transcription": "../formation-qamar-ecom/066-2-intro.md",
+  "v1_slug": "066-2-intro"
+ },
+ {
+  "n": 51,
+  "module": "5.2 : Créative IA",
+  "title": "1 - Crea statiques",
+  "video_slug": "1-crea-statiques",
+  "duration": 514,
+  "statut": "NOUVEAU v2",
+  "transcription": "051-1-crea-statiques.md",
+  "v1_slug": null
+ },
+ {
+  "n": 52,
+  "module": "5.2 : Créative IA",
+  "title": "2 - Prompt",
+  "video_slug": "2-prompt",
+  "duration": null,
+  "statut": "identique v1",
+  "transcription": "../formation-qamar-ecom/068-4-prompt.md",
+  "v1_slug": "068-4-prompt"
+ },
+ {
+  "n": 53,
+  "module": "5.2 : Créative IA",
+  "title": "3 - Mashup",
+  "video_slug": "3-mashup",
+  "duration": 1381,
+  "statut": "identique v1",
+  "transcription": "../formation-qamar-ecom/069-5-mashup.md",
+  "v1_slug": "069-5-mashup"
+ },
+ {
+  "n": 54,
+  "module": "5.2 : Créative IA",
+  "title": "4 - cartoon IA",
+  "video_slug": "4-cartoon-ia",
+  "duration": 799,
+  "statut": "identique v1",
+  "transcription": "../formation-qamar-ecom/070-6-cartoon-ia.md",
+  "v1_slug": "070-6-cartoon-ia"
+ },
+ {
+  "n": 55,
+  "module": "5.2 : Créative IA",
+  "title": "5 - Head talking",
+  "video_slug": "5-head-talking",
+  "duration": 469,
+  "statut": "identique v1",
+  "transcription": "../formation-qamar-ecom/071-7-head-talking.md",
+  "v1_slug": "071-7-head-talking"
+ },
+ {
+  "n": 56,
+  "module": "6 : Testing - meta ads",
+  "title": "1 - Intro",
+  "video_slug": "1-intro-6",
+  "duration": 221,
+  "statut": "NOUVEAU v2",
+  "transcription": "056-1-intro-6.md",
+  "v1_slug": null
+ },
+ {
+  "n": 57,
+  "module": "6 : Testing - meta ads",
+  "title": "2 - Ouverture du compte",
+  "video_slug": "2-ouverture-du-compte-2",
+  "duration": 1410,
+  "statut": "NOUVEAU v2",
+  "transcription": "057-2-ouverture-du-compte-2.md",
+  "v1_slug": null
+ },
+ {
+  "n": 58,
+  "module": "6 : Testing - meta ads",
+  "title": "2.1 - Campagne d'interaction",
+  "video_slug": "2-1-campagne-d-interaction",
+  "duration": 542,
+  "statut": "NOUVEAU v2",
+  "transcription": "058-2-1-campagne-d-interaction.md",
+  "v1_slug": null
+ },
+ {
+  "n": 59,
+  "module": "6 : Testing - meta ads",
+  "title": "3 - Structure du testing",
+  "video_slug": "3-structure-du-testing",
+  "duration": 793,
+  "statut": "NOUVEAU v2",
+  "transcription": "059-3-structure-du-testing.md",
+  "v1_slug": null
+ },
+ {
+  "n": 60,
+  "module": "6 : Testing - meta ads",
+  "title": "4 - Lancement des publicités",
+  "video_slug": "4-lancement-des-publicites",
+  "duration": 1663,
+  "statut": "NOUVEAU v2",
+  "transcription": "060-4-lancement-des-publicites.md",
+  "v1_slug": null
+ },
+ {
+  "n": 61,
+  "module": "6 : Testing - meta ads",
+  "title": "5 - Calculer son ROAS Breakeven",
+  "video_slug": "5-calculer-son-roas-breakeven",
+  "duration": 265,
+  "statut": "NOUVEAU v2",
+  "transcription": "061-5-calculer-son-roas-breakeven.md",
+  "v1_slug": null
+ },
+ {
+  "n": 62,
+  "module": "6 : Testing - meta ads",
+  "title": "6 - Configurer ses colonnes KPI",
+  "video_slug": "6-configurer-ses-colonnes-kpi",
+  "duration": 265,
+  "statut": "NOUVEAU v2",
+  "transcription": "062-6-configurer-ses-colonnes-kpi.md",
+  "v1_slug": null
+ },
+ {
+  "n": 63,
+  "module": "6 : Testing - meta ads",
+  "title": "7 - Analyse du testing Partie 1",
+  "video_slug": "7-analyse-du-testing-partie-1",
+  "duration": 921,
+  "statut": "NOUVEAU v2",
+  "transcription": "063-7-analyse-du-testing-partie-1.md",
+  "v1_slug": null
+ },
+ {
+  "n": 64,
+  "module": "6 : Testing - meta ads",
+  "title": "8 - Benchmark KPI",
+  "video_slug": "8-benchmark-kpi",
+  "duration": 780,
+  "statut": "NOUVEAU v2",
+  "transcription": "064-8-benchmark-kpi.md",
+  "v1_slug": null
+ },
+ {
+  "n": 65,
+  "module": "6 : Testing - meta ads",
+  "title": "9 - Analyse de testing Partie 2",
+  "video_slug": "9-analyse-de-testing-partie-2",
+  "duration": 977,
+  "statut": "NOUVEAU v2",
+  "transcription": "065-9-analyse-de-testing-partie-2.md",
+  "v1_slug": null
+ }
+]

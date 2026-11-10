@@ -24,7 +24,7 @@ tags: [ecom, index]
 ## La colonne vertébrale (à ne jamais oublier)
 
 1. **[[02_CERVEAU_CREATION_ET_CONVERSION/BRIEF NICHE (template)|BRIEF NICHE]]** = artefact racine. `02_CERVEAU_CREATION_ET_CONVERSION/persona` le produit, tous les autres cerveaux le consomment.
-2. **SHIP GATE** = HALAL (veto) → Brand → CRO → SEO → Perf. 5/5 GO + validation Raji = live.
+2. **SHIP GATE** = Brand → CRO → SEO → Perf. 4/4 GO + validation Raji = live.
 3. **Le wiki compose** : chaque store lancé nourrit [[wiki/index]] → le store N+1 part plus intelligent.
 
 ## Le Cerveau Mère + les 5 cerveaux
@@ -34,7 +34,7 @@ tags: [ecom, index]
 
 | Cerveau | Ce qu'il fait | Étapes | Entrer par |
 |---|---|---|---|
-| 🧭 **00 MÈRE** | contexte global · HALAL (veto) · SHIP GATE · le chef qui route | 8 + transverse | [[00_CERVEAU_MERE/00_Orchestrateur]] |
+| 🧭 **00 MÈRE** | contexte global · SHIP GATE · le chef qui route | 8 + transverse | [[00_CERVEAU_MERE/00_Orchestrateur]] |
 | 🔍 **01 INTENTION** | capte la demande **qui existe déjà** — SEO, GEO, Google Ads, veille | 7 | [[01_CERVEAU_INTENTION_ET_VEILLE/00_Cerveau INTENTION]] |
 | 🧠 **02 CRÉATION** | persona (**RACINE** — produit le BRIEF) · offre · copy · angles | 2 · 3 · 5 | [[02_CERVEAU_CREATION_ET_CONVERSION/00_Cerveau CREATION]] |
 | 🎨 **03 TECHNIQUE** | blueprint · build Shopify MCP · tokens · vitesse & mobile | 4 · 6 | [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/00_Cerveau TECHNIQUE]] |

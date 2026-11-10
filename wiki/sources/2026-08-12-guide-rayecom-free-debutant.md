@@ -101,7 +101,7 @@ Le guide est **techniquement précis sur l'achat média** et **frontalement inco
 ## Contradictions repérées
 
 > [!danger] Quatre recommandations de cette source sont interdites par le gate
-> Elles sont consignées ici parce que la règle du wiki est de **garder ce que la source affirme**, jamais parce qu'elles seraient applicables. Le cerveau META les refuse — voir `05_CERVEAU_META_ADS/Creatives_et_Briefs/Hooks_et_Angles_Creatifs` §9, qui les interdisait déjà avant cette ingestion.
+> Elles sont consignées ici parce que la règle du wiki est de **garder ce que la source affirme**, jamais parce qu'elles seraient applicables. Le cerveau META les refuse — voir `05_CERVEAU_META_ADS/_Archives/Ancien cerveau 05 (2026-11-10)/Creatives_et_Briefs/Hooks_et_Angles_Creatifs` §9, qui les interdisait déjà avant cette ingestion.
 
 | # | Ce que la source recommande | Ce que le gate impose |
 |---|---|---|

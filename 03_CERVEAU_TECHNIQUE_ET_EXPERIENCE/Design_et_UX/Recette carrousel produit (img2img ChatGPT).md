@@ -69,10 +69,10 @@ Adaptations vs Vinted : nombre d'images calqué sur le concurrent (pas la règle
 
 Chaque slide comparée à :
 1. **la vraie photo produit** — coupe, couleur, proportions, logo identiques ? infidèle → régénérer ;
-2. **le régime visuel** — continu : même environnement, palette et lumière que la cover ; varié : décor réellement distinct, mais même niveau de gamme, format et qualité photographique ;
-3. **la checklist halal** — 0 visage d'homme, 0 femme, 0 élément de marque concurrent, 0 chiffre/claim inventé sur les infographies, dimensions = fiche fournisseur au mm.
+2. **le régime visuel** — continu : même environnement, palette et lumière que la cover ; varié : décor réellement distinct, mais même niveau de gamme, format et qualité photographique. Une image refaite d'après une référence (angle d'un concurrent, par exemple) garde la lumière du carrousel, jamais celle de la référence : le 2026-10-19, l'image 3 de la table basse refaite « style Homary » est sortie en plein jour au milieu de neuf images du soir, et Raji l'a rejetée. Contrôle : la poser à côté de l'image 1, même pièce, même heure, même lampe ;
+3. **la checklist de fidélité** — 0 élément de marque concurrent, 0 chiffre/claim inventé sur les infographies, dimensions = fiche fournisseur au mm.
 
-Gate : carrousel complet (même nombre de slides que la structure décidée au teardown), direction visuelle continue, toute valeur affichée sourcée fiche fournisseur. Un critère rate → on n'intègre pas au store (`00_CERVEAU_MERE/04_Conformité HALAL` a veto, comme partout). Les visuels validés vont dans `Niches/<niche>/assets/` et sont branchés à l'étape 6 (voir `📖 PLAYBOOK`).
+Gate : carrousel complet (même nombre de slides que la structure décidée au teardown), direction visuelle continue, toute valeur affichée sourcée fiche fournisseur. Un critère rate → on n'intègre pas au store. Les visuels validés vont dans `Niches/<niche>/assets/` et sont branchés à l'étape 6 (voir `📖 PLAYBOOK`).
 
 ## 5. Scripts
 
@@ -117,7 +117,7 @@ Pas de carrousel qui tourne en desktop. **Une grande photo pleine largeur en 4:5
 
 ### Gate sur les avis
 
-Reprendre des avis fournisseur **mot pour mot** est licite (cadre du 27/08). Mais l'habillage doit être aussi vrai que le texte : on garde la **forme masquée d'origine** (`N***a`, la date, la variante) et **aucune photo de profil**. Inventer un nom complet ou un visage serait de la fabrication, et le visage tombe en plus sous la règle halal.
+Reprendre des avis fournisseur **mot pour mot** est licite (cadre du 27/08). Mais l'habillage doit être aussi vrai que le texte : on garde la **forme masquée d'origine** (`N***a`, la date, la variante) et **aucune photo de profil**. Inventer un nom complet ou un visage serait de la fabrication.
 
 ### Le piège de génération à connaître
 
@@ -386,7 +386,7 @@ minérale et chambre parisienne feutrée.
 - lancer quatre générations distinctes, une par décor ;
 - conserver exactement un produit par scène, sans texte, marque, watermark ni
   personnage ;
-- appliquer le gate HALAL aux quatre images ;
+- appliquer le contrôle de fidélité aux quatre images ;
 - ouvrir chaque rendu en grand et rejeter toute dérive de géométrie ou
   d'échelle, même si le décor est réussi ;
 - enregistrer les quatre finales dans
@@ -533,7 +533,7 @@ Le contrôle de fin le vérifie : `ls *.png | wc -l` doit rendre 10, et chaque f
 | **Bannière d'accueil**, images de collection, visuels de marque | **Décor luxueux** — appartement haussmannien, villa contemporaine, matières nobles, lumière travaillée | C'est la première image du site. Elle dit le niveau de la marque, pas le quotidien du client. On vend une promesse avant de vendre un objet. |
 | **Carrousels produit**, images de fiches | **Décor du quotidien** — T2/T3, plinthes, prises, radiateur, mobilier de grande surface | Le client compare, il doit se projeter chez lui. Une villa fait admirer, pas acheter. |
 
-Le produit reste verrouillé de la même façon dans les deux régimes : géométrie, finition, échelle, gate HALAL. Ce qui change, c'est **le lieu et le niveau de gamme**, rien d'autre.
+Le produit reste verrouillé de la même façon dans les deux régimes : géométrie, finition, échelle. Ce qui change, c'est **le lieu et le niveau de gamme**, rien d'autre.
 
 Test rapide : *est-ce que cette image doit faire rêver, ou faire se reconnaître ?* Rêver → vitrine. Se reconnaître → projection.
 
@@ -620,3 +620,49 @@ enter as an off-frame source only. No exterior reflected in any mirror.
 ```
 
 Le QC de chaque série reprend la ligne : **aucun extérieur visible**.
+
+## 14. Les objets du décor — ni personnage, ni alcool (2026-09-27)
+
+Le moteur habille la pièce avec ses propres objets, et le contrôle de fidélité passe aussi par eux. Sur deux passes du 2026-09-27, le QC a trouvé un dessin de personnage encadré sur une crédence, un buste blanc sur une étagère, deux bouteilles façon vin sur un plan de travail, et des cartes photo à contenu douteux. Aucun de ces objets ne figurait dans le brief.
+
+Le QC zoome donc, image par image, sur **les cadres, les bibelots et les bouteilles**. Un personnage, même dessiné ou sculpté, et une bouteille qui se lit comme de l'alcool font retoucher l'image. La retouche est locale et ne touche pas au produit.
+
+À coller dans chaque prompt de décor :
+
+```text
+Decor objects only: plants in pots, ceramics, books, kitchenware, abstract
+or landscape art without any figure. No human or human-like figure in any
+frame, poster, sculpture, bust or figurine. No wine, beer or spirits bottle;
+kitchen bottles are clear olive oil or water only.
+```
+
+## 15. L'animal tient debout physiquement (2026-10-06)
+
+> Règle de Raji du 2026-10-06, posée sur la fiche test « Valise de transport à roulettes pour chat » (le-sac-chat). Sur l'image « Ouverture par le dessus », la tête du chat sortait par le haut, alors qu'à travers le filet de la face avant, le sac était vide. **« Je veux pas que ça se passe. »** Valable sur tous les produits où un animal apparaît dans ou contre le produit.
+
+Le moteur dessine souvent un animal qui ne tient pas dans l'espace. L'image est jolie en vignette et fausse en grand. Un client qui le voit ne fait plus confiance au produit. Une image qui casse l'une des règles ci-dessous est refusée, même si tout le reste est réussi.
+
+- **Un seul corps, entier et continu.** Si la tête sort d'une ouverture, le corps se voit à l'intérieur, dans le prolongement exact de la tête, à travers les filets ou les parois transparentes. Une tête au-dessus d'un sac vide est rejetée.
+- **Un filet ou une paroi ne se traverse pas.** Aucune patte, oreille, moustache ou queue ne passe à travers les mailles. L'animal est derrière le filet, le filet passe devant lui.
+- **L'animal sort seulement par une ouverture réellement ouverte** sur le produit.
+- **Le compte des membres est juste** : une tête, une queue, pas de patte en double, aucun membre qui disparaît dans le tissu ou qui est coupé net par une paroi.
+- **L'échelle est juste** par rapport aux cotes du produit.
+- **La tête et le corps sont ceux du même animal, aux mêmes proportions.** Défaut vu à la reprise de la même image : le corps est réapparu derrière le filet, mais massif sous une tête normale. Raji : « on dirait un chat balèze ». Rejeté.
+- **L'animal a la corpulence de sa référence et paraît réel.** Quand une série reprend un animal de référence (le chat du gabarit de le-sac-chat), il garde sa taille et sa finesse : petit, fin, photographique. Raji, sur la même image : « le chat ne paraît pas réel… il est beaucoup plus fin ». Joindre l'image de référence de l'animal à chaque demande où il apparaît, et comparer sa corpulence avant de valider.
+- **Une pose simple vaut mieux qu'une pose risquée.** Quand l'animal sort par une ouverture, choisir une scène où le reste du corps est caché par une paroi opaque (rideau baissé sur le filet, panneau plein) plutôt que de le montrer en deux morceaux, dehors et à travers le filet. Le moteur raccorde mal deux parties d'un même corps.
+- **Ce que montre un filet est vrai** : l'animal s'il est à cet endroit, sinon l'intérieur vide du produit.
+- **Pelage et matière naturels.** Aucune texture en relief, tourbillonnée ou gaufrée sur le pelage ou sur le tissu. Défaut vu sur la même série : le moteur a recopié le grain du tissu chiné sur le chat.
+
+À coller dans chaque prompt où l'animal apparaît :
+
+```text
+The cat is one real, whole, continuous animal occupying real volume inside the
+carrier. If its head comes out of an opening, its body must be visible inside,
+in exact continuation of the head, through the mesh. Nothing passes through the
+mesh: the mesh is a wall in front of the cat. The cat only comes out where the
+carrier is actually open. One head, one tail, no extra or missing limbs, no
+limb merging into fabric. Realistic cat size versus the carrier dimensions.
+Natural smooth fur and plain heather fabric, no embossed or swirl texture.
+```
+
+**QC** : ouvrir chaque image en grand et zoomer sur l'animal, puis regarder à travers chaque filet et se demander ce qu'on doit y voir. Une incohérence se corrige dans le même fil, en nommant le défaut exact : « la tête sort par le dessus mais le sac est vide derrière le filet avant ».

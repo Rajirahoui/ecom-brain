@@ -65,7 +65,7 @@ Le cashflow s'arrête avec eux. Un blocage peut geler des fonds plusieurs mois.
 | **Le délai d'encaissement conditionne la trésorerie** | on avance publicité, produit et livraison **avant** d'encaisser ; le décalage va de quelques jours à plusieurs semaines selon le processeur |
 
 > [!important] Ce qui déclenche vraiment les blocages
-> Les vérifications automatiques regardent la croissance, mais les blocages durables viennent surtout des **litiges et des remboursements**. Or ceux-ci descendent presque toujours d'une cause en amont : délai non tenu, produit non conforme à la description, promesse invérifiable. Le meilleur outil de protection du processeur n'est pas une astuce de paramétrage, c'est le gate — voir `00_CERVEAU_MERE/04_Conformité HALAL`.
+> Les vérifications automatiques regardent la croissance, mais les blocages durables viennent surtout des **litiges et des remboursements**. Or ceux-ci descendent presque toujours d'une cause en amont : délai non tenu, produit non conforme à la description, promesse invérifiable. Le meilleur outil de protection du processeur n'est pas une astuce de paramétrage, c'est de dire vrai dès la fiche produit.
 
 ## 5. Thème — ce qui compte et ce qui n'en vaut pas la peine
 

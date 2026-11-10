@@ -19,7 +19,7 @@ tags: [ecom, build, shopify, mcp, recette]
 | 1 | `Niches/<niche>/BRIEF NICHE.md` statut `validé` (persona + offre remplis) | [[02_CERVEAU_CREATION_ET_CONVERSION/BRIEF NICHE (template)]] rempli |
 | 2 | `Niches/<niche>/Blueprint store.md` complet (pages, sections, tokens) | [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Blueprint store (template)]] |
 | 3 | `Niches/<niche>/Copy.md` complet — chaque bloc mappé à une section du blueprint | sortie étape 5 |
-| 4 | Images produit générées via nanobanana (`gemini_generate_image` / `gemini_edit_image`) et conformes 04_Conformité HALAL : zéro visage d'homme, aucune femme, produit fidèle jamais déformé | `Niches/<niche>/assets/` |
+| 4 | Images produit générées via nanobanana (`gemini_generate_image` / `gemini_edit_image`) et fidèles : produit fidèle jamais déformé | `Niches/<niche>/assets/` |
 | 5 | Ligne DASHBOARD à jour, statut `build` | 🗂️ DASHBOARD |
 
 Un pré-requis manque → retour à l'étape correspondante du 📖 PLAYBOOK. On ne « comblera pas pendant le build ».
@@ -47,9 +47,9 @@ Pour chaque produit du blueprint, `create-product` avec :
 |---|---|---|
 | statut | — | **DRAFT, toujours.** Jamais ACTIVE au build. |
 | titre | Copy.md | mot-clé principal du BRIEF inclus |
-| description | Copy.md | 100 % vraie (matière, dimensions, origine réelles) — GATE HALAL |
+| description | Copy.md | 100 % vraie (matière, dimensions, origine réelles) |
 | prix | BRIEF section offre | prix psychologique validé étape 3 |
-| compare-at (prix barré) | BRIEF `prix_barre_justifie` | **uniquement si le prix barré est vrai** (prix réellement pratiqué avant) — sinon champ vide. GATE HALAL. |
+| compare-at (prix barré) | BRIEF `prix_barre_justifie` | **uniquement si le prix barré est vrai** (prix réellement pratiqué avant) — sinon champ vide. |
 | variantes | BRIEF/blueprint | tailles/couleurs réelles du fournisseur uniquement |
 | SKU | convention `<NICHE>-<PROD>-<VAR>` | unique, traçable au fournisseur |
 | images | `Niches/<niche>/assets/` | URLs si hébergées ; ordre = blueprint |
@@ -79,7 +79,7 @@ Pas d'outil dédié → `graphql_mutation`. **RÈGLE ABSOLUE : jamais deviner un
 
 À créer :
 
-- **Pages légales FR/EU** (contenu = Copy.md) : mentions légales · CGV · politique de retour (rétractation 14 j EU) · politique de confidentialité (RGPD) · page livraison (délai ≤ 30 j + transparence sur-commande — GATE HALAL).
+- **Pages légales FR/EU** (contenu = Copy.md) : mentions légales · CGV · politique de retour (rétractation 14 j EU) · politique de confidentialité (RGPD) · page livraison (délai réel).
 - **Pages contenu** du blueprint (à propos, FAQ, guide).
 - **Menus** : menu principal + footer selon le blueprint (le footer porte les liens légaux).
 - **Blog** si le blueprint en prévoit un (articles = étape 7/9, pas ici).
@@ -96,15 +96,15 @@ Les lectures de contrôle passent par `graphql_query` (même règle de validatio
 
 | Réglage | Valeur | Règle |
 |---|---|---|
-| Livraison | délai affiché ≤ 30 j ET tenable | GATE HALAL — affiché page livraison + page produit |
+| Livraison | délai affiché tenable | affiché page livraison + page produit |
 | Zones d'expédition | France d'abord, EU selon BRIEF | tarifs = coûts réels fournisseur + marge port |
 | TVA / prix | prix TTC, taxes incluses (marché FR/EU) | vérifier le réglage « inclure la TVA dans les prix » |
 | Paiement | Shopify Payments + PayPal + paiement express | si activation manuelle requise → checklist datée pour Raji dans `Build — reste manuel.md` |
-| Inventaire | `set-inventory` : **stock réel uniquement** | jamais de stock gonflé ni de fausse rareté — GATE HALAL. `get-inventory-levels` pour contrôler. |
+| Inventaire | `set-inventory` : **stock réel uniquement** | jamais de stock gonflé ni de fausse rareté. `get-inventory-levels` pour contrôler. |
 
 ## 6.8 — Promo de lancement
 
-- `create-discount` : code réel (ex. `LANCEMENT10`), pourcentage tiré de la section offre du BRIEF, **date de fin réelle et respectée** (mécanisme `urgence_reelle` du BRIEF — jamais de compte à rebours bidon, GATE HALAL).
+- `create-discount` : code réel (ex. `LANCEMENT10`), pourcentage tiré de la section offre du BRIEF, **date de fin réelle et respectée** (mécanisme `urgence_reelle` du BRIEF — jamais de compte à rebours bidon).
 - Le code et sa date de fin partent dans Copy.md/annonce ET dans le DASHBOARD (pour que la date soit tenue).
 
 ## 6.9 — Mode brouillon (état de sortie de l'étape 6)
@@ -115,7 +115,7 @@ Les lectures de contrôle passent par `graphql_query` (même règle de validatio
 - [ ] Store **sous mot de passe** (protection storefront active)
 - [ ] Rien d'indexable, rien d'achetable publiquement
 
-**Bascule live — étape 8 uniquement, APRÈS SHIP GATE 5/5 GO + GO explicite de Raji :**
+**Bascule live — étape 8 uniquement, APRÈS SHIP GATE 4/4 GO + GO explicite de Raji :**
 
 1. `bulk-update-product-status` → ACTIVE sur les produits validés.
 2. Retirer le mot de passe du store.
@@ -153,8 +153,8 @@ Compléter par `list-orders` / `get-order` (détail commandes) et `list-customer
 | Écrire sur le mauvais store | produits de la niche A pollués chez B, nettoyage pénible | `get-shop-info` avant toute écriture + après chaque `switch-shop` ; croiser avec le mapping 🗂️ DASHBOARD |
 | Schéma GraphQL deviné | mutation qui échoue ou écrit à moitié, `userErrors` ignorées | toujours `search_docs_chunks` → `graphql_schema` → `validate_graphql_codeblocks` avant `graphql_mutation` |
 | Produit créé ACTIVE par accident | produit visible/achetable avant SHIP GATE | statut DRAFT explicite à chaque `create-product` + contrôle `search_products` en fin de passe |
-| Compare-at fictif | prix barré mensonger = GATE HALAL violé | compare-at seulement si `prix_barre_justifie` du BRIEF est rempli et vrai |
-| Stock inventé | fausse rareté = GATE HALAL violé | `set-inventory` = stock réel fournisseur uniquement |
+| Compare-at fictif | prix barré mensonger = interdit | compare-at seulement si `prix_barre_justifie` du BRIEF est rempli et vrai |
+| Stock inventé | fausse rareté = interdit | `set-inventory` = stock réel fournisseur uniquement |
 | Oubli du mapping DASHBOARD | session suivante ne sait plus quel store = quelle niche | noter store + domaine dans le DASHBOARD dès 6.1, avant tout build |
 | Doublon de produit au lieu d'update | catalogue incohérent | `search_products` avant création ; correction = `update-product` |
 
@@ -165,5 +165,5 @@ Compléter par `list-orders` / `get-order` (détail commandes) et `list-customer
 1. Store en mode brouillon : passer le mot de passe via le navigateur (skill `playwright-cli`).
 2. Parcours complet : home → collection → page produit → ajout panier → checkout jusqu'à l'écran de paiement (commande test Shopify si activée — puis l'annuler).
 3. Screenshots à chaque écran (mobile + desktop) → `Niches/<niche>/screenshots/` — ils servent de pièces au 05_SHIP GATE (étape 8).
-4. Contrôler pendant le parcours : frais de port annoncés avant checkout, délai ≤ 30 j visible, pages légales accessibles depuis le footer, zéro lien mort, zéro placeholder.
+4. Contrôler pendant le parcours : frais de port annoncés avant checkout, délai réel visible, pages légales accessibles depuis le footer, zéro lien mort, zéro placeholder.
 5. MAJ 🗂️ DASHBOARD (statut `build` → `seo`) + entrée 📜 Journal sessions. Étape suivante : passe SEO (📖 PLAYBOOK étape 7).

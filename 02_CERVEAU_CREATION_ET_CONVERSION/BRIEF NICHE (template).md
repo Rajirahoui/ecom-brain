@@ -49,7 +49,7 @@ date:
 
 **Voix** — registre, tutoiement/vouvoiement, personne, humour, emoji, mots signature (tirés du vocabulaire exact du persona), mots bannis. Reportée ensuite dans la [[02_CERVEAU_CREATION_ET_CONVERSION/Copywriting_Usine/Charte_Editoriale]] de la niche :
 
-**Promesse** — sous les planchers opérateur (délai ≤ 30 j, rétractation 14 j, prix TTC) :
+**Promesse** — sous les planchers opérateur (délai réel et tenu, rétractation 14 j, prix TTC) :
 
 | Promesse principale | Délai annoncé (décomposé : traitement + acheminement) | Retour | Garantie | Ce qui rend chaque ligne tenable |
 |---|---|---|---|---|
@@ -109,7 +109,7 @@ prix_barre_justifie:      # uniquement si le prix barré est vrai
 stack_valeur:             # produit + bonus + garantie, valeur perçue de chaque bloc
 bundle: 
 garantie: 
-urgence_reelle:           # mécanisme RÉEL uniquement (date de fin vraie, stock vrai) — GATE HALAL
+urgence_reelle:           # mécanisme RÉEL uniquement (date de fin vraie, stock vrai)
 variantes_ab: 
 ```
 

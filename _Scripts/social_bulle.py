@@ -6,7 +6,7 @@ POURQUOI CE SCRIPT EXISTE — retour de Raji, 2026-09-11. Une onomatopée posée
 librement dans l'image (`social_onomatopee.py`) flotte : on ne sait pas qui la
 prononce. Une BULLE avec une queue qui pointe le personnage le dit sans
 ambiguïté. C'est d'autant plus nécessaire chez nous que le personnage est
-TOUJOURS DE DOS (gate HALAL : aucun visage d'homme visible) — sans la queue,
+TOUJOURS DE DOS — sans la queue,
 rien ne relie le son à lui.
 
 USAGE :

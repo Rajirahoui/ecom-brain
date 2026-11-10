@@ -105,7 +105,7 @@ Mapping mood → style (choisir via `ui-ux-pro-max:ui-ux-pro-max`, 50+ styles) :
 
 - **Traitement uniforme** : même lumière, même type de fond, même ratio sur toutes les photos produit (1:1 pour les grilles produit, 4:5 ou 16:9 pour le hero — choisi une fois, tenu partout). Le gate Brand vérifie "photos cohérentes entre elles".
 - **Poids (perf)** : produit ≤ 200 Ko, hero ≤ 400 Ko, dimensionnées à l'usage (pas de 4000 px pour une vignette), lazy-loading actif — alimente le gate Perf.
-- **Règles halal** (04_Conformité HALAL, veto) : zéro visage d'homme visible · aucune femme dans le cadre · produit fidèle jamais déformé · génération nanobanana = partir du vrai produit, jamais inventer de caractéristiques visuelles.
+- **Règles images** : produit fidèle jamais déformé · génération nanobanana = partir du vrai produit, jamais inventer de caractéristiques visuelles.
 - Alt text descriptif sur chaque image (SHIP GATE SEO).
 
 ## 7. Mapping Shopify
@@ -167,7 +167,7 @@ Où chaque token atterrit ([[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Configuration_Sh
 - [ ] Contraste AA validé (4.5:1 texte, 3:1 grands textes), mesuré — y compris texte sur accent
 - [ ] Toute marge/padding appartient à l'échelle spacing
 - [ ] UN style (radius/ombres) identique sur bouton, carte, input, badge
-- [ ] Images : ratio uniforme, traitement uniforme, poids dans les limites, règles halal respectées
+- [ ] Images : ratio uniforme, traitement uniforme, poids dans les limites, produit fidèle
 - [ ] Color schemes Shopify nommés et mappés dans le blueprint (scheme ↔ token)
 - [ ] Chaque choix de token cite le champ `direction_art` (ou l'anti-référence) du BRIEF qu'il applique
 

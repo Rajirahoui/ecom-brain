@@ -1,0 +1,20 @@
+Recherche produit EARLY MARKET EN CONTINU (cerveau Meta, méthode Qamar v2, stratégie débutant, 1er shop = France). Tourner SANS T'ARRÊTER sauf si je le demande ; répondre à mes messages et continuer. Reprendre là où le passage précédent s'est arrêté : lire la FIN du fichier C:\Users\redle\OneDrive\Bureau\Obsidian Meta 1\Obsidian-Meta-1\Campagnes\_Recherche-produit\2026-11-04 - Early Market v2 (lot 2).md (sections « ÉTAT DES VALIDÉS APRÈS REVALIDATION SUR META » et suivantes) et la mémoire reprise-session. PAS de Seasonal, PAS de Proof. Navigateur playwright-meta ; annoncer en une ligne chaque action navigateur. Si TrendTrack est déconnecté : ne pas contourner, le noter et s'arrêter pour ce passage.
+
+RÈGLES (mémoire early-date-lancement-pubs-et-validation-meta) :
+(a) « moins de 3 mois » = depuis le LANCEMENT DES PUBS (courbe des pubs actives partie de ~0), JAMAIS la date de la fiche produit.
+(b) VALIDATION uniquement sur la BIBLIOTHÈQUE META. TrendTrack sert à trouver et pré-trier. Non vérifié sur Meta = « pré-validé TT ».
+
+TRENDTRACK (recherche) : API POST /api/shops/trending via browser_evaluate dans l'onglet app.trendtrack.io, body {searchParams:{tab:null,…}, tab:'websites', skipCount:false, workspaceId:'2e2c00c6-4ff6-4c01-8e59-5c2a0b6c495c'}, 30 boutiques par page, 40 pages max, découpage par tranches de nombre d'ads (minAds/maxAds) si le total dépasse 1 150. Paramètres : mémoire trendtrack-api-shops-trending-filtres. À chaque passage, une NOUVELLE combinaison, à noter dans le fichier. Jamais de filtre trafic. Pays des pubs = US, GB, CA, AU, DE, FR, NL (ads_country_stats ≥ 50 %). Filtrer les exports avec `python -I -X utf8 ftrend4.py <export>`, lancé depuis le dossier Campagnes\_Recherche-produit\_outils-early\ (il lit deja-vus2.txt et ftrend3.py dans ce dossier). Ajouter les domaines examinés à deja-vus2.txt.
+Balayage delta (boutiques réindexées) : garder les lignes avec indexed_at > seuil. Prochain delta n°13 : 1-10 fiches ≥ 10 ads ET 11-30 fiches ≥ 20 ads, seuil '2026-11-05T19:18' (UTC). Le lancer quand environ 10 % d'un échantillon a été réindexé.
+
+META (validation) : charger normalement la page https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=<domaine> avec browser_run_code_unsafe. LIRE les réponses d'API que la page reçoit (page.on('response') sur /api/graphql et le document) : search_results_connection.count, puis par pub ad_archive_id, start_date (unix), link_url, page_name. Défiler 2-3 fois. Ne JAMAIS forger d'appel à l'API interne de Meta (refusé comme contournement). Page témoin baxtertail.com = 46 en début et en fin de lot ; au plus 10 pages par lot, 7-8 s entre les pages ; en cas de bridage (1675004 avec des pages vides), pause de 30 min.
+Pour chaque candidat :
+- plus d'1 mois = au moins 1 pub active lancée avant J-30 ;
+- moins de 3 mois = 0 pub active diffusée avant J-90 (filtre &start_date[min]=2016-01-01&start_date[max]=AAAA-MM-JJ) ;
+- inactives (active_status=inactive) ≤ 3 × actives ;
+- liens des pubs → ce produit ;
+- France : country=FR, search_type=keyword_exact_phrase, 2-3 expressions. GO si 0 vendeur direct, ou 1-2 directs de moins d'1 mois, ou seulement des indirects.
+
+AUTRES CRITÈRES : mono-produit (~5 fiches) ; pas de labo, médical, mode, bijoux ou personnalisé ; saison compatible avec la France ; sourcing AliExpress (fr.aliexpress.com/w/wholesale-<mots>.html?sortType=total_tranpro_desc), marge x3 visée (< x3 = ⚠️).
+
+ÉCRIRE au fil de l'eau dans le fichier du lot 2. Finir chaque passage par un point d'étape TRÈS court en français, avec les liens (produit, AliExpress, pubs Meta) des nouveaux produits validés.

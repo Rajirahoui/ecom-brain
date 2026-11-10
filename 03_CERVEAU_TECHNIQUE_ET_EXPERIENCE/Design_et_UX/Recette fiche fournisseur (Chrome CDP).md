@@ -106,4 +106,4 @@ Les **photos clients des avis**. Ce ne sont pas des visuels produit et leur stat
 
 > [!danger] Statut de ces fichiers
 > Photos fournisseur = **référence de travail** : vérifier les specs réelles et servir de source img2img. Jamais publiées telles quelles.
-> Les specs de `fiche.json` sont **déclaratives** — ce que le vendeur affirme, pas ce qui est vrai. Le gate HALAL impose une description vraie (état, matière, origine, dimensions) : toute caractéristique reprise dans une fiche produit doit avoir été recoupée, et un chiffre invérifiable ne s'écrit pas.
+> Les specs de `fiche.json` sont **déclaratives** — ce que le vendeur affirme, pas ce qui est vrai. Une description vraie s'impose (état, matière, origine, dimensions) : toute caractéristique reprise dans une fiche produit doit avoir été recoupée, et un chiffre invérifiable ne s'écrit pas.

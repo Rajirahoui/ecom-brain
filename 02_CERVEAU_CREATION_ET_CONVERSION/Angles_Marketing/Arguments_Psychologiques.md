@@ -3,7 +3,7 @@ type: methode
 title: Arguments psychologiques — leviers de persuasion licites
 cerveau: CREATION
 updated: 2026-08-08
-tags: [persuasion, angles, halal, conversion]
+tags: [persuasion, angles, conversion]
 ---
 
 # 🎯 Arguments psychologiques
@@ -68,7 +68,7 @@ Deuxième principe, moins évident : **on ne cumule pas les leviers**. Une page 
 | Stock réel limité, inventaire Shopify réglé sur la quantité vraie | ✅ | l'affichage « il reste N » lit l'inventaire réel ; quand c'est vide, c'est vide |
 | Série réellement finie (production arrêtée, lot unique) | ✅ | et on ne « recharge » pas la série finie le mois suivant sous un autre nom |
 | Promotion avec date de fin vraie, annoncée, et respectée | ✅ | le code expire réellement, le prix remonte réellement |
-| Précommande à fenêtre fermée pour une production groupée | ✅ | à condition que le délai annoncé reste ≤ 30 jours et soit tenu |
+| Précommande à fenêtre fermée pour une production groupée | ✅ | à condition que le délai annoncé soit réel et tenu |
 | Compte à rebours qui se réinitialise au rechargement, par visiteur ou par session | ⛔ | mensonge par construction, quel que soit l'habillage |
 | « Plus que 3 en stock » décoratif, déconnecté de l'inventaire | ⛔ | interdit même si le stock est effectivement bas — si c'est vrai, on branche le vrai chiffre |
 | « Offre limitée » sans date de fin écrite | ⛔ | une limite non datée n'est pas une limite |
@@ -229,9 +229,9 @@ Règles de déclinaison :
 
 ## 7. Contraintes créatives et publicitaires
 
-**Images et vidéos — règle du système, veto absolu :** aucun visage d'homme visible, aucune femme dans le cadre. Ce n'est pas une préférence esthétique, c'est une condition de publication.
+**Images et vidéos — formats possibles :**
 
-| Format autorisé | Usage |
+| Format | Usage |
 |---|---|
 | Produit seul, fond neutre ou contextuel | fiche produit, catalogue, publicité statique |
 | Mains en action (gestes, manipulation, démonstration) | montrer l'usage réel, l'échelle, la texture |
@@ -281,7 +281,6 @@ Les politiques des régies changent régulièrement : **vérifier la version en 
 5. **Angle sans preuve attachée** — une affirmation nue tombera au premier examen, et coûte une réécriture complète après le build.
 6. **Chiffre d'estimation traité comme un fait** — tout ordre de grandeur est un repère à vérifier, jamais une donnée publiable telle quelle.
 7. **Angle qui n'existe qu'en slogan** — s'il ne produit ni fiche produit ni publicité, ce n'est pas un angle, c'est une formule.
-8. **Créatif contraire à la règle images** — visage d'homme, présence féminine : le contenu est refusé quelle que soit sa performance attendue.
 
 ## 10. Definition of done
 

@@ -2,8 +2,8 @@
 type: cerveau
 title: Cerveau META ADS — créer la demande par interruption
 cerveau: META
-updated: 2026-09-26
-tags: [meta-ads, paid-social, creative, interruption]
+updated: 2026-11-10
+tags: [meta-ads, paid-social, creative, interruption, qamar-v2]
 aliases:
   - META
   - Cerveau 05
@@ -11,150 +11,76 @@ aliases:
 
 # 📢 Cerveau META ADS
 
-> **Mission** — créer la demande là où elle n'existe pas encore. Sur Meta et TikTok, personne ne cherche le produit : le fil défile, et c'est la créa qui arrête le pouce. Ce cerveau décide **quelle créa interrompt**, **quelle structure de compte la diffuse**, **quel budget la juge** et **quand on coupe ou on monte**.
-> **Entrées** — BRIEF NICHE rempli (angle, vocabulaire exact, où traîne le client, offre, preuve) · store live avec GO du SHIP GATE · tracking vérifié · calcul de marge de la niche (CPA max acceptable).
-> **Sorties** — structure de campagne nommée et lancée · lot de créas conformes · règles de décision chiffrées et datées · verdicts par créa et par audience qui repartent au feedback loop.
+> **Mission** — créer la demande là où elle n'existe pas encore. Sur Meta, personne ne cherche le produit : le fil défile, et c'est la créa qui arrête le pouce. Ce cerveau trouve le produit, monte la boutique de testing, produit les créas, structure le testing, décide quand couper et quand monter.
+> **Depuis le 2026-11-10, ce cerveau est l'ancien vault « Obsidian Meta »**, fusionné ici à la demande de Raji. Méthode en vigueur : **formation Qamar Ecom v2** (la v1 reste la référence pour ce que la v2 ne couvre pas). L'ancien contenu du 05 est archivé, rien n'est supprimé.
 
 ---
 
-## 1. Position dans le pipeline
+## 1. Où aller
 
-Ce cerveau s'active à l'**étape 9 (lancement)**, **après le GO du SHIP GATE** — jamais avant.
-
-| Règle | Raison |
+| Je veux… | Fichier |
 |---|---|
-| Aucun euro de trafic payé sur un store non validé | Le paid amplifie ce qui existe. Un store qui ne convertit pas en organique ne convertira pas mieux avec du budget : on paie pour constater le même échec, plus cher. |
-| Tracking vérifié par commande test AVANT le premier euro | Sans mesure, il n'y a pas de décision, seulement une opinion qui coûte de l'argent. |
-| Marge et CPA max acceptable calculés AVANT le premier euro | Sans plafond, aucun seuil de coupe n'est défendable. Le calcul de marge appartient au cerveau NICHE ET SOURCING ; ce cerveau le consomme, il ne le refait pas. |
-| Le GO final de mise en ligne des campagnes appartient à Raji | Même logique que le SHIP GATE : la dépense engage. |
+| savoir par où commencer | [[05_CERVEAU_META_ADS/🚀 START HERE Meta]] |
+| la méthode, étape par étape (recherche produit, analyse de marché, persona, boutique de testing, offre, warm-up du compte, créas, testing, lecture des KPI, scaling) | [[05_CERVEAU_META_ADS/📖 PLAYBOOK Meta]] |
+| l'état courant et la prochaine action | [[05_CERVEAU_META_ADS/🗂️ DASHBOARD Meta]] |
+| l'historique des sessions Meta | [[05_CERVEAU_META_ADS/📜 Journal Meta]] |
+| les règles complètes, dont le schéma du wiki Meta (ingest, query, lint) | [[05_CERVEAU_META_ADS/Règles du cerveau Meta]] |
+| les constantes du compte pub | [[05_CERVEAU_META_ADS/_Ressources/Constantes compte]] |
+| monter une boutique de testing | [[05_CERVEAU_META_ADS/_Ressources/Checklist - Création boutique testing]] |
+| la connaissance Meta accumulée (concepts, outils, sources Qamar) | [[05_CERVEAU_META_ADS/wiki/index]] |
 
-Amont : le BRIEF NICHE fournit l'angle, le vocabulaire et les canaux. Aval : chaque verdict (créa gagnante, audience morte, angle qui ne prend pas) part en `raw/` puis au wiki — la niche N+1 démarre avec les enseignements de la N.
+Les autres dossiers du cerveau :
 
-## 2. Interruption vs intention — l'opposition qui structure tout
+- `_Ressources/` — recettes et setups : recherche produit (Q4, fichier pour les coachs), vérification d'un concurrent, production et montage des créas, visuels Photoshop, flows Klaviyo (méthode Qamar), transcription de la formation v2, compte et accès.
+- `_Templates/` — brief campagne, brief créa, analyse concurrent.
+- `Campagnes/` — un dossier par produit (Kit compression voyage, créas Rhona) et `Campagnes/_Recherche-produit/` : catalogues TrendTrack, validations Meta, recherche Early Market en continu et ses outils (`_outils-early/`).
+- `raw/` — transcriptions Qamar v1 (`raw/formation-qamar-ecom/`) et v2 (`raw/formation-qamar-ecom-v2/`). Immuable.
+- `_Scripts/qamar-v2/` — transcription de la formation v2.
+- `_Archives/` — PLAYBOOK v1, checklist v1, ancien AGENTS.md, et l'ancien contenu du 05 (§ 6).
 
-Ce cerveau est l'**opposé volontaire** du cerveau INTENTION ET VEILLE (Google, SEO, recherche). Confondre les deux produit des ads qui ne marchent pas.
+## 2. Deux usages
 
-| | **INTENTION** (Google, SEO) | **INTERRUPTION** (Meta, TikTok) |
-|---|---|---|
-| État mental | l'internaute cherche, il a déjà formulé un besoin | l'internaute ne cherche rien, il se distrait |
-| Qui parle en premier | lui (sa requête) | nous (la créa) |
-| Ce qu'on doit gagner | la comparaison — être le meilleur choix | l'**attention** — exister avant d'être jugé |
-| Unité de travail | le mot-clé et la page qui y répond | le **hook** et les 3 premières secondes |
-| Awareness typique | solution-aware / product-aware | unaware / problem-aware |
-| Rôle du prix | argument de comparaison, tôt | argument de conversion, tard |
-| Ce qui tue la performance | mauvaise correspondance requête ↔ page | mauvais hook — le reste de la vidéo n'est jamais vu |
+1. **La méthode Qamar complète** (cas par défaut) : recherche produit TrendTrack, analyse de marché, boutique de testing, créas, testing, scaling. Le [[05_CERVEAU_META_ADS/📖 PLAYBOOK Meta]] pilote.
+2. **Le lancement payant d'un store Ecom Brain** (étape 9 du pipeline) : on applique les étapes créas, testing et scaling du PLAYBOOK Meta, **après le GO du SHIP GATE** (aucun euro sur un store sans GO, règle inchangée). Le BRIEF NICHE de la niche fournit l'angle, le vocabulaire et l'offre.
 
-**Ce que ça implique pour le message :**
+## 3. Règles du cerveau
 
-1. **Ne jamais ouvrir par le produit.** Personne n'attendait ce produit. On ouvre par la douleur, le résultat ou la rupture visuelle. Le produit arrive comme réponse, pas comme annonce.
-2. **Le message doit créer le problème dans la tête avant de vendre la solution.** En intention, le problème est déjà posé par la requête ; ici, il faut le poser soi-même — avec les mots exacts du persona (champ `vocabulaire` du BRIEF).
-3. **La créa est la variable dominante.** Le ciblage compte moins qu'on ne le croit ; la créa est le vrai ciblage — elle sélectionne son audience en parlant à ceux qu'elle concerne.
-4. **Le volume de créas n'est pas du gaspillage, c'est le protocole.** En intention, on optimise une page. En interruption, on produit des angles et on laisse la diffusion trancher.
-5. **La promesse doit rester tenable.** L'interruption pousse à la surenchère : c'est exactement là que les interdits HALAL et les politiques publicitaires mordent le plus fort. Un hook plus fort ne justifie jamais un mensonge.
+Reprises de l'ex-CLAUDE.md d'Obsidian Meta. Le détail est dans [[05_CERVEAU_META_ADS/Règles du cerveau Meta]].
 
-## 3. Entrées / Sorties
+- **💸 GATE BUDGET** — aucune dépense (lancement, hausse de budget, duplication d'ad set) sans OK explicite de Raji **avec le montant**. Tout se crée en PAUSE ou en brouillon, Raji active lui-même.
+- **📚 Qamar v2 > v1** — sur tout sujet que la v2 traite, c'est elle qui fait foi. Une règle v1 contredite est marquée « remplacée par la v2 », jamais effacée. Les données opérationnelles (Campagnes, recherches, DASHBOARD, Journal) ne sont jamais réécrites après coup.
+- **⚖️ Politiques Meta et droit FR/UE** — pas de faux avis, de faux avant/après, de claims santé, de prix barré fictif ni de fausse urgence. Risque : rejet des pubs, compte pub restreint. Les points où la v2 pose un risque sont marqués ⚖️ dans le PLAYBOOK : Raji tranche.
+- **Mesure d'abord** — pixel et CAPI vérifiés avant le premier euro, ROAS break-even calculé par produit.
+- **🧭 Navigateur** — toute tâche navigateur de ce cerveau passe par le serveur MCP `playwright-meta` (profil Chrome dédié `pw-meta-profile`), jamais par un autre serveur Playwright.
+- **Gate halal supprimé** (décision de Raji, 2026-07-29). Ne pas le réintroduire sans demande explicite.
+- **Recherche Early Market en continu** — elle tourne sur le PC Windows. Son prompt : `Campagnes/_Recherche-produit/_outils-early/cron-recherche-early.txt`, avec des chemins relatifs à la racine d'Ecom Brain. C'est une tâche opérationnelle : pas de pré-vol de méthode à chaque passage.
+- **Wiki Meta** — il garde son propre schéma et vit dans le 05 (`wiki/`). Il n'est pas encore fusionné avec le wiki racine : 7 sources Qamar existent dans les deux, en versions différentes.
+- **Deux PC** — Ecom Brain se synchronise par GitHub entre le Mac et le PC Windows. Fonctionnement et mise en route : `_Systeme/Synchro multi-PC (GitHub)`.
 
-**Entrées obligatoires — si l'une manque, stop, remonter au cerveau responsable :**
+## 4. Rétention (rattachée par adjacence)
 
-| Entrée | Provenance | Champs consommés |
-|---|---|---|
-| BRIEF NICHE rempli | `Niches/<niche>/BRIEF NICHE.md` | angle + angles secondaires · vocabulaire exact (verbatims) · douleurs classées · objections · où il traîne · offre (prix, garantie, urgence réelle) · preuve · direction artistique |
-| Copy du store | `Niches/<niche>/Copy.md` | table de voix — les ads parlent avec la MÊME voix que le store, sinon le clic déçoit |
-| Verdict SHIP GATE | dossier de la niche | GO daté (5/5) |
-| Économie de la niche | travail de sourcing/marge | coût produit, frais, marge unitaire → CPA max acceptable, ROAS seuil |
-| Tracking | Shopify + plateformes | Pixel/CAPI posés, événements e-commerce vérifiés, UTM conventionnés, commande test passée |
-| Mémoire wiki | `wiki/` | hooks, angles, audiences et formats déjà testés sur d'autres niches |
+Le vault n'a pas de cerveau rétention : la base que la publicité a payée se monétise ici.
 
-**Sorties :**
+| Fichier | Ce qu'il possède |
+|---|---|
+| [[05_CERVEAU_META_ADS/Retention_Email_et_SMS]] | flows panier abandonné et post-achat, SMS, cadre RGPD, condition de graduation en cerveau à part |
+| [[05_CERVEAU_META_ADS/Recette montage flows email Klaviyo]] | le montage rejoué d'Olyvor (compte, domaine d'envoi, 3 flows, popup, 9 mails, pièges de l'API). **Utilisée par le-sac-chat et luminaires** |
 
-| Sortie | Où | Quoi |
-|---|---|---|
-| Structure de compte | plateforme + `Niches/<niche>/Plan lancement.md` | campagnes/ensembles/pubs nommés selon la convention, budgets posés |
-| Lot de créas | `Niches/<niche>/Creas/` | chaque créa avec son hook, son angle du BRIEF (`brief_applique:`) et son verdict de conformité |
-| Règles de décision | plan de lancement | budget de test, durée minimale, seuils de coupe et de montée, dates de revue |
-| Verdicts | plan + `raw/` → wiki | ce qui a marché, ce qui a échoué, **et pourquoi** |
+## 5. Skills
 
-## 4. Carte du cerveau
-
-| Fichier | Type | Ce qu'il possède |
-|---|---|---|
-| [[05_CERVEAU_META_ADS/marketing]] | cerveau exécutant | plan de lancement 30 jours, choix des canaux, organique, email, promos, A/B, boucle J+7/J+30, analytics |
-| [[05_CERVEAU_META_ADS/Plan lancement (template)]] | gabarit | le réceptacle du plan 30 jours à copier dans le dossier de la niche |
-| [[05_CERVEAU_META_ADS/Strategies_Achat_Media/Structures_Campagnes_Meta]] | méthode | objectifs, CBO/ABO, audiences, protocole de test créa, attribution, Pixel + API de conversions, consentement RGPD, nomenclature, diagnostic, politiques Meta |
-| [[05_CERVEAU_META_ADS/Strategies_Achat_Media/Regles_Scaling_et_Budgets]] | méthode | budget de test, durée minimale de jugement, seuils de coupe/montée, scaling vertical vs horizontal, fatigue créative, saisonnalité |
-| [[05_CERVEAU_META_ADS/Retention_Email_et_SMS]] | méthode | monétiser la base que la publicité a payée : flows panier abandonné et post-achat, SMS, cadre RGPD. **Rattaché ici par adjacence — le vault n'a pas de cerveau rétention** |
-| [[05_CERVEAU_META_ADS/Recette montage flows email Klaviyo]] | recette | le montage complet rejoué d'Olyvor : compte et clé API, domaine d'envoi, code de bienvenue, 3 flows, popup, les 9 mails, pièges de l'API, contrôle halal. **À lire dès qu'on remonte les mails d'un store** |
-| [[05_CERVEAU_META_ADS/Creatives_et_Briefs/Funnel_Creatif_et_Natives]] | méthode | **quoi produire et en quelle proportion** : TOFU/MOFU/BOFU adossé à l'awareness du BRIEF, structure de native et sa ligne licite, statics, structure d'ad copy |
-| [[05_CERVEAU_META_ADS/Creatives_et_Briefs/Hooks_et_Angles_Creatifs]] | méthode | typologie de hooks, dérivation depuis l'angle du BRIEF, structure de vidéo courte, formats, TikTok vs Reels, répertoire de tournage conforme |
-| [[05_CERVEAU_META_ADS/Creatives_et_Briefs/Briefs_UGC_et_Editeurs]] | méthode + gabarit | brief créateur/monteur prêt à copier, sélection, recette de livraison, droits d'usage, alternatives sans UGC |
+| Skill (nom exact) | Quand |
+|---|---|
+| `marketing-skills:paid-ads` | structure de testing, budgets, logique d'achat média |
+| `marketing-skills:ad-creative` | déclinaisons d'un angle, variantes de hooks |
+| `marketing-skills:ab-test-setup` | une variable, une durée, un seuil décidés d'avance |
+| `marketing-skills:analytics-tracking` | pixel, CAPI, événements, UTM, commande test (bloquant avant le premier euro) |
+| `marketing-skills:launch-strategy` | séquencement d'un lancement de store Ecom Brain |
 
 Dispatch, arbitrage entre cerveaux et fil de session appartiennent à [[00_CERVEAU_MERE/00_Orchestrateur]].
 
-## 5. Ordre d'exécution
+## 6. Archive de l'ancien cerveau 05
 
-| # | Étape | Fichier de référence | Sortie |
-|---|---|---|---|
-| 1 | Vérifier le GO SHIP GATE + le tracking + le CPA max | ce fichier §1 | feu vert ou stop |
-| 2 | Poser la structure de compte et la nomenclature | [[05_CERVEAU_META_ADS/Strategies_Achat_Media/Structures_Campagnes_Meta]] | campagnes/ensembles créés, non lancés |
-| 3 | Dériver les hooks et angles depuis le BRIEF | [[05_CERVEAU_META_ADS/Creatives_et_Briefs/Hooks_et_Angles_Creatifs]] | liste de hooks × angles à produire |
-| 4 | Produire les créas (interne, créateur ou monteur) | [[05_CERVEAU_META_ADS/Creatives_et_Briefs/Briefs_UGC_et_Editeurs]] | fichiers livrés + recette faite |
-| 5 | Filtre de conformité créa (HALAL + politiques plateforme) | ce fichier §7 | créas retenues / rejetées, motif écrit |
-| 6 | Fixer budget de test, durée minimale, seuils, dates de revue | [[05_CERVEAU_META_ADS/Strategies_Achat_Media/Regles_Scaling_et_Budgets]] | règles écrites AVANT le lancement |
-| 7 | Lancer, ne pas toucher jusqu'à la date de revue | idem | campagnes actives |
-| 8 | Revue : couper, itérer, monter | idem | décisions datées et motivées |
-| 9 | Bilan et remontée au wiki | [[05_CERVEAU_META_ADS/marketing]] | verdicts ingérés |
-
-## 6. Skills
-
-| Skill (nom exact) | Quand | Ce qu'on en attend |
-|---|---|---|
-| `marketing-skills:paid-ads` | étapes 2, 6, 7 | structure de campagne, budgets, logique d'achat média |
-| `marketing-skills:ad-creative` | étapes 3-4 | déclinaisons créatives d'un angle, variantes de hooks |
-| `marketing-skills:social-content` | étape 3, en parallèle | contenus organiques natifs qui valident les angles à coût zéro avant de payer |
-| `marketing-skills:ab-test-setup` | étapes 6-8 | protocole de test propre : une variable, une durée, un seuil décidés d'avance |
-| `marketing-skills:analytics-tracking` | étape 1, bloquant | Pixel, API de conversions, événements, UTM, commande test |
-| `marketing-skills:launch-strategy` | amont, avec le plan 30 jours | séquencement lancement, ordre des canaux |
-
-Génération d'images produit (fonds, déclinaisons de formats) : `mcp nanobanana` — soumis aux mêmes règles d'image que tout le reste.
-
-## 7. Filtre de conformité — aucune créa ne sort sans
-
-Deux filtres se cumulent : la conformité religieuse (veto absolu, référence : la fiche Conformité HALAL du cerveau mère) et les politiques des plateformes. Une créa qui passe l'une et échoue l'autre ne part pas.
-
-| Interdit | Ce que ça couvre | Alternative licite |
-|---|---|---|
-| Visage d'homme visible | acteur face caméra, plan poitrine, regard caméra | mains seules, plan objet, surplomb, voix off, silhouette de dos hors visage |
-| Toute présence féminine à l'image | figurante, mannequin, main féminine, silhouette, photo d'ambiance | même répertoire que ci-dessus, produit seul |
-| Faux témoignage, faux avis | « une cliente raconte… » écrit par nous, avis générés | démonstration filmée du produit réel, garantie, transparence sur l'absence d'avis à J0 |
-| Faux avant/après | mise en scène trompeuse, retouche, résultat non obtenu avec le produit | avant/après **réel** et **sur un objet ou une surface uniquement, jamais sur une personne** : filmé en continuité, même cadrage, même lumière, sans coupe suspecte |
-| Chiffre inventé | « 10 000 clients », « 98 % de satisfaction » sortis de nulle part | dire ce qu'on sait vraiment, ou ne rien dire |
-| Fausse urgence / fausse rareté | compte à rebours qui se réinitialise, « plus que 3 en stock » non vérifié | date de fin de promo réelle, programmée et tenue |
-| Prix barré fictif | prix de référence jamais pratiqué | prix barré uniquement s'il a réellement existé, sur la durée légale |
-| Délai flou ou > 30 jours | « expédition rapide » sans chiffre, délais réels dépassés | délai réel annoncé, ≤ 30 jours, tenu ; sur-commande dite explicitement |
-| Allégation santé/finance non prouvée | « soigne », « guérit », « fait perdre X kg », « gagnez de l'argent » | bénéfice fonctionnel vérifiable et descriptible |
-
-Cadre FR/EU applicable aux ads : prix TTC affichés, droit de rétractation de 14 jours mentionné sur le store, mentions légales et politique de confidentialité accessibles, bannière de consentement conforme au RGPD avant tout dépôt de traceur, transparence publicitaire au titre du DSA (une publicité doit être identifiable comme telle), et respect des politiques Meta/Google sur les allégations santé, les catégories spéciales et les attributs personnels.
-
-## 8. Anti-patterns (chacun = stop)
-
-1. **Envoyer du paid sur un store sans GO** — on paie pour découvrir un problème que le SHIP GATE aurait trouvé gratuitement.
-2. **Traiter Meta comme Google** — écrire une ad qui répond à une requête que personne n'a formulée. Sans hook, il n'y a pas de message, seulement une dépense.
-3. **Juger une créa au bout de quelques heures** — l'erreur la plus fréquente et la plus coûteuse. Les seuils et la durée se fixent avant, pas pendant.
-4. **Lancer sans plafond de CPA** — sans le calcul de marge, « ça marche » n'a pas de définition.
-5. **Copier la créa d'un concurrent** — on copie sa promesse sans connaître sa marge, son fournisseur ni sa véracité. On s'inspire de la structure, jamais de la claim.
-6. **Muscler le hook en mentant** — une créa qui ment est retirée quelle que soit sa performance. Il n'existe aucun arbitrage possible sur ce point.
-7. **Changer trois choses à la fois** puis conclure — plus aucun apprentissage n'est attribuable.
-8. **Décider sur le tableau de bord de la plateforme seul** — l'attribution des régies se flatte. La vente Shopify tranche.
-
-## 9. Definition of done
-
-- [ ] GO SHIP GATE daté, tracking vérifié par commande test, CPA max acceptable écrit — les trois avant le premier euro.
-- [ ] Structure de compte créée et nommée selon la convention de [[05_CERVEAU_META_ADS/Strategies_Achat_Media/Structures_Campagnes_Meta]].
-- [ ] Chaque créa porte son `brief_applique:` (angle + douleur/objection du BRIEF) et son type de hook.
-- [ ] Chaque créa a passé le filtre §7, verdict écrit (retenue / rejetée + motif).
-- [ ] Budget de test, durée minimale, seuils de coupe et de montée, dates de revue : écrits AVANT le lancement, pas ajustés en cours de route sans décision datée.
-- [ ] Revues tenues aux dates prévues, décisions motivées et consignées.
-- [ ] Verdicts (gagnants ET perdants, avec le pourquoi) versés en `raw/` pour ingestion wiki.
+`_Archives/Ancien cerveau 05 (2026-11-10)/` garde la méthode d'avant la fusion : ancien hub (dont l'opposition interruption/intention et le filtre politiques), plan de lancement 30 jours (`marketing`), gabarit de plan de lancement, structures de campagne, règles de scaling, funnel créatif, hooks et angles, briefs UGC. Consultable, plus en vigueur.
 
 ## Passage de relais
 

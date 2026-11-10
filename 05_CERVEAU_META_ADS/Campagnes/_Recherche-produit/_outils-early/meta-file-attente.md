@@ -1,0 +1,380 @@
+# File d'attente Meta (créée le 07/11/2026 vers 15h10)
+> Rythme : 50 pages par heure de travail, puis 10 min de pause, jour et nuit (garde-fou `meta-rythme.js`).
+> Chaque lot (passage du cron) = `ctx.__metaStatus().prochainLot` pages au plus (9 maximum).
+> Ordre de priorité : **A** (valider) → **B** (découvrir). Cocher `[x]` avec la date et l'heure du contrôle, puis noter le résultat dans le fichier du lot 2.
+
+## A. Validation (4 pages par candidat : actives, J-30, J-90, inactives ; puis 1 page FR si le reste passe)
+- [x] 07/11 14h53 ❌ (0 active, pubs coupées) — woolu.store — « Quiet Paw Trimmer », ponceuse à griffes silencieuse, 2e vendeur du produit de getprimaldog
+- [x] 07/11 14h55 ❌ (7 au compteur, 0 affichable) — baxtertail.com — gamelle orthopédique : le vendeur a-t-il relancé ses pubs ? (1 page, actives)
+- [x] 07/11 14h57 ⏳ 22/11 (pubs depuis le 22/10) — forjgrip.com — boules de force pour les mains, 49,90 €, 3 fiches (en réserve)
+- [x] 07/11 20h03 ✅ VALIDÉ — dolceva.it — bâtonnets adhésifs pour oreilles (IT), 1re pub 01/10, 128 actives, FR 0 direct
+- [x] 07/11 20h00 ❌ 8 pubs avant J-90 (dès le 05/08) — brightitalia.com — réveil « impossible à reporter » (IT)
+- [x] 07/11 20h55 ✅ VALIDÉ — clawval.com (précurseur, 05/10) + tryarleo.com (186 actives) + mjauva.com + koolpets.co — bâtonnets de silvervine pour chat
+- [x] 07/11 22h40 ❌ Proof (Kickstarter 05/2026) — tapmora.net — magnet photo à encre électronique sans pile (NFC), 95 $, 19 actives depuis le 18/10
+- [x] 07/11 22h40 ❌ Proof (Temu 12/2025) — thescribblebot.com.au — robot qui dessine (AU), 18 actives depuis le 30/10 — bâtons de silvervine pour chat (US + DK), boutiques créées le 26/10
+- [x] 07/11 20h08 ✅ suiveur de Dolceva — ørepinden.dk — bâtonnet adhésif pour oreilles (DK), 55 actives depuis le 04/11
+- [x] 07/11 22h40 ❌ Proof (fitsleeps 11/2025) — svegliaband.com — bracelet réveil à vibration (IT, créé le 21/10), 0 pub au nom du domaine le 07/11 → revoir avec pulsoralarm
+- 🚨 **PRIORITÉ (Coach-8 Weekly Gems, 07/11 19h52)** :
+- [x] 07/11 19h55 ⬇️ PAS le ruban : « Scandi Hold » = crochet mural sans perçage (lot de 4, 299 DKK), boutique généraliste DK (9 fiches), 1re pub le 17/09, 30 actives ; « scandi hold » 5 pubs depuis le 11/10 → produit banal, priorité basse — thenordictech.dk — « Scandi Hold 4 pak » (DK), 53 pubs TT depuis le 10/08 → même ruban que Holdster ? (date de la 1re pub)
+- 🚨🚨 **PRIORITÉ ABSOLUE (Coach-6, 07/11 19h30)** — contrôles qui touchent des VALIDÉS :
+- [x] 07/11 19h40 ✅ concurrent FR de Kalyo, 68 pubs depuis le 27/09 (preuve, pas installé) — trackely.fr — « Trackely® Carte Traceur Ultra-Fine » (**FR**), 68 pubs TT depuis le 10/08 → concurrent français de **Kalyo** ? (actives, 1re pub)
+- [x] 07/11 19h40 Holdster DK depuis le 19/08 → limite le 17/11 — holdsterdanmark.com — Holdster (DK), 71 pubs TT depuis le 17/08 → date de la 1re pub Holdster (limite des 3 mois)
+- ⭐ **Passe TT « Coach-6 »** (langues de boutique sv, da, nb, fi, de, nl, fr × créées depuis moins de 6 mois × ≥ 15 pubs × 1-20 fiches ; 860 lignes) :
+- [x] 07/11 19h45 ❌ vêtements de travail — domea-shop.com — « Tapis Patte'Clean », tapis nettoyant pour pattes (**FR**), 66 pubs TT depuis le 14/09
+- [x] 07/11 19h45 ❌ poêle en titane = Proof (longwellco.com depuis mai, 1 495 pubs) — rentitan.eu — « RENTITAN » (titane, SE), 68 pubs TT depuis le 28/09
+- [x] 07/11 19h45 ⏳ 28/11 — doerano.com — « Doera Trygghelten » (NO), 76 pubs TT depuis le 05/10
+- 🚨 **PRIORITÉ (Coach-3, 07/11 17h12)** — contrôles qui peuvent changer des verdicts :
+- [x] 07/11 17h20 ✅ 1re pub le 21/08, 0 avant J-90 → Holdster reste Early (3 mois vers le 19/11) — tryholdster.com — **même ruban Holdster** (NO), boutique créée le 03/08, 123 pubs TT → si ses pubs ont démarré avant le 09/08, Holdster a plus de 3 mois ⚠️
+- [x] 07/11 17h20 ❌ pubs depuis le 08/12/2025 → chiffon magique = Proof en France — maison-orbaal.com — « 5 MAGIC-CHIFFONS » (**FR**), boutique créée en juillet, 169 pubs TT → la tendance du chiffon magique est-elle déjà installée en France ?
+- ⭐ **Passe TT « Coach-3 »** (créées entre le 07/05 et le 06/08 × ≥ 60 pubs × 1-30 fiches ; 793 lignes, 156 objets) :
+- [x] 07/11 17h30 ❌ depuis juin — bebysh.com — « Dissolvant de poils d'animaux » pour le linge (FR ?), 237 pubs TT
+- [x] 07/11 17h30 ✅ âge, ⚠️ fort biocide (dioxyde de chlore) — smellslayer.com — système anti-odeurs pour la maison (US), 234 pubs TT
+- [x] 07/11 17h30 ✅ âge, 804 actives = même souffleur que Bullseye (tendance confirmée) — shopaeryon.com — « AERYON 2.0 », 149,95 $, 754 pubs TT (produit à identifier)
+- [x] 07/11 17h30 ❌ depuis juillet — heynori.com — « Nori Family Hub », calendrier familial (avec planpal → tendance), 186 pubs TT
+- [x] 07/11 17h30 ❌ marque installée — hero-pet.com — « NailHero », coupe-griffes qui montre la veine, 103 pubs TT
+- [x] 07/11 17h35 ❌ depuis juillet — scandicbeam.fi — « ScandicBeam » (caméra d'inspection ?), 87 pubs TT
+- [x] 07/11 17h35 ⏳ 09/11 — pulsoralarm.com — réveil à vibration (SE), 113 pubs TT
+- [x] 07/11 17h42 ✅ VALIDÉ (×10 iPhone, France vide, ⚠️ 0 inactive) → Kalyo ne diffuse pas en France (0 pub FR) — kalyo-home.com — « SmartCard KALYO » (CH), 173 pubs TT
+- ⭐ **Passe TT « Coach-1 »** (07/11 15h45 : boutiques créées depuis moins de 3 mois, au moins 60 pubs, 1-30 fiches ; 714 boutiques, dont 642 rejetées jusqu'ici par le seul script). 1re lecture = 1 page « actives » par boutique, puis J-90 et inactives pour celles qui passent :
+- [x] 07/11 15h48 ⏳ page J-90 (164 pubs vers une poignée d'entraînement) — aurorashop.se — lampe à reflets d'eau (« Vattenvågslampa »), 152 pubs TT depuis le 07/09, 5 fiches
+- [x] 07/11 15h48 ⏳ 10/11 — knitla.com — métier à repriser (darning loom), 255 pubs TT depuis le 14/09, 4 fiches
+- [x] 07/11 15h48 ⏳ 26/11 — pestzero.store — répulsif anti-nuisibles à ultrasons, 144 pubs TT depuis le 07/09, 1 fiche
+- [x] 07/11 15h48 ⏳ 09/11 — try-nuvex.com — couette 2-en-1 « CloudWrap », 206 pubs TT depuis le 28/09, 1 fiche
+- [x] 07/11 15h48 ✅ âge → inactives, FR, sourcing — lantliv.eu — sacs à pain en cire d'abeille, 126 pubs TT depuis le 17/08, 2 fiches
+- [x] 07/11 15h48 ✅ âge → inactives, sourcing — lupavo.fr — harnais anti-traction (boutique FR), 104 pubs TT depuis le 17/08, 5 fiches
+- [x] 07/11 15h48 ✅ âge → produit à identifier — halmerehome.com — « Halmere Mist » (pulvérisateur ménager à recharges) et brosse électrique rotative, 118 pubs TT depuis le 21/09
+- [x] 07/11 15h48 ✅ âge → produit à identifier — holdstersverige.se — « Holdster », 299 SEK, 1 fiche, 87 pubs TT depuis le 17/08
+- [x] 07/11 15h48 ⏳ 11/11 — officialorelia.de — répulsif à ultrasons « Heimfrieden », 87 pubs TT depuis le 17/08
+- [x] 07/11 17h40 ⚠️ 0 inactive, produit ancien (Proof) — norevesa.com — répulsif à ultrasons (AU), 191 pubs TT depuis le 10/08
+- [x] 07/11 17h35 ❌ ratio 4,2 et puricat.fr installé en France — kocie-krolestwo.pl — fontaine à eau pour chat (PL), 159 pubs TT depuis le 21/09
+- ✅ 07/11 16h15 France faite (lot 117) : Holdster ✅ VALIDÉ, Halmere ✅ (⚠️ sourcing), lupavo ⚠️ et lantliv ⚠️ (France chargée). — Rattrapage Coach-1 fait (lot 116) : lupavo, holdster, lantliv et halmere passent l'âge et le ratio → **France à faire (lot 117)** : « harnais anti-traction », « ruban double face », « sac à pain », « spray enzymatique ».
+- ⭐ **Passe TT « Coach-2 »** (07/11 15h55 : créées depuis moins de 3 mois × 10-59 pubs × 1-30 fiches ; 3 111 boutiques, 844 objets après tri par titre, devise et ≤ 5 fiches ; les 110 premiers sont lus à la main). 1re lecture = 1 page « actives » :
+- [x] 07/11 16h15 ⏳ 22/11 — aniloa.com — gamelle orthopédique surélevée (boutique FR, même produit que baxtertail), 55 pubs TT depuis le 31/08
+- [x] 07/11 16h25 ✅ VALIDÉ (×6, France vide, ⚠️ 0 inactive) — vaxloco.com — « Magic Crack Filler », rebouche-fissures (béton et asphalte), 58 pubs TT depuis le 21/09
+- [x] 07/11 16h30 ✅ VALIDÉ (×5,8, France vide) — unfogged.co — tableau blanc électrostatique (et minuteurs), 46 + 55 pubs TT depuis le 31/08
+- [x] 07/11 16h15 ⏳ 18/11 — getawallop.com — aspirateur à matelas sans fil UV-C (AU), 41 pubs TT depuis le 05/10
+- [x] 07/11 16h15 ⏳ 19/11 — tinatitanium.se — poêle en titane pur (SE, DK, NO), 57 pubs TT depuis le 21/09
+- [x] 07/11 16h30 ⏳ 27/11 — eversill.com — gamelle pour animaux avec tapis et insert anti-glouton, 46 pubs TT depuis le 31/08
+- [x] 07/11 16h30 ❌ produit ancien (pubs depuis avril) — pest-shield.shop — répulsif à ultrasons (punaises de lit…), 53 pubs TT depuis le 17/08
+- [x] 07/11 16h48 ✅ VALIDÉ (×10, France vide, ⚠️ 0 inactive) — shoptravio.com — « GoPee », urinoir portable et kit d'urgence pour la chasse et le voyage, 48 pubs TT depuis le 17/08
+- ⭐ **Coach-2, objets n°100 à 260** (10-40 pubs TT), lus le 07/11 à 16h35 :
+- [x] 07/11 16h40 ❌ ratio 5,6 et woofylife.fr installé en France depuis juin — luperzo.com — balle de troupeau pour chien (« Herdersbal »), 28 pubs TT depuis le 14/09
+- [x] 07/11 16h40 ❌ balle de troupeau = Proof (woofylife.fr installé en France) — gianttuffroller.com — balle de troupeau géante 12" pour chien, 27 pubs TT depuis le 28/09 (2e vendeur du même produit)
+- [x] 07/11 16h35 ❌ 0 pub sous ce domaine — clickblockss.myshopify.com — blocs de construction magnétiques (150 pièces), 38 pubs TT depuis le 31/08
+- [x] 07/11 16h35 ⏳ 21/11 (cache-robinet extérieur) — varnk.com — parapluie à mousqueton, 35 pubs TT depuis le 07/09
+- [x] 07/11 16h35 ❌ beauté — shop.officialshopalure.com — feutres de coloriage par numéros, 36 pubs TT depuis le 24/08
+- [x] 07/11 16h45 ⚠️ France saturée (monflotty, steameo…) et 0 inactive — maveroa.net — nettoyeur vapeur à main, 32 pubs TT depuis le 24/08
+- [x] 07/11 16h45 ⏳ 29/11 — fiutopad.it — alèse lavable qui attire le chien (« FiutoPad »), 27 pubs TT depuis le 31/08
+- [x] 07/11 16h52 ✅ VALIDÉ (×7, France vide, limite le 19/11) — furello.se — brosse à poils pour animaux, 29 pubs TT depuis le 17/08
+- [x] 07/11 16h50 ⏳ 09/11 — tryvelnaro.com — kit de stylisme pour enfants, 38 pubs TT depuis le 05/10
+- [x] 07/11 16h50 ❌ 0 pub — thestickerbox.shop — « StickerBox » (AU), 38 pubs TT depuis le 05/10
+- [x] 07/11 16h50 ❌ inexploitable — rullat.se — cuillère à boulettes (« Köttbulleskeden »), 29 pubs TT depuis le 14/09
+- ⭐ **Coach-2, objets n°255 à 420** (17-25 pubs TT), lus le 07/11 à 16h58 :
+- [x] 07/11 17h25 ⏳ 02/12 — skisupply.se — « SkiLock », support de téléphone pour le ski (saison qui démarre), 18 pubs TT depuis le 28/09
+- [x] 07/11 17h25 ⏳ 16/11 — declicfocus.com — « Minuteur Déclic » (boutique FR, minuteur de concentration), 25 pubs TT depuis le 24/08
+- [x] 07/11 17h25 ⏳ 09/11 — baskclean.com — « Chaussures propres sans frotter » (FR ?), 24 pubs TT depuis le 21/09
+- [x] 07/11 18h10 ❌ preuve mince et brouillée — loopies.shop — « Sfæreballen », sphère flottante (jouet, NO), 23 pubs TT depuis le 14/09
+- [x] 07/11 18h05 ⏳ 10/11 — salvafresco.com — appareil de mise sous vide compact (IT), 23 pubs TT depuis le 28/09
+- [x] 07/11 17h20 ❌ chiffon magique installé en France (maison-orbaal depuis 12/2025) — pannivio.com — chiffon pour vitres et surfaces lisses (IT), 18 pubs TT depuis le 21/09
+- [x] 07/11 18h05 ❌ 0 pub — getlavyra.com — aspirateur « Lavyra One » (FR ?), 18 pubs TT depuis le 07/09
+- [x] 07/11 18h05 ⏳ 26/11 — anchrgolf.com — porte-tee de golf (AU), 19 pubs TT depuis le 07/09
+- [x] 07/11 18h10 ❌ ratio ≈ 11 — mamasdaily.shop — lot de 4 rangements pour frigo, 21 pubs TT depuis le 10/08
+- [x] 07/11 18h10 ✅ Holdster lancé en FI le 04/11 — holdstersuomi.com — **même ruban Holdster en Finlande**, 20 pubs TT depuis le 17/08 (pour confirmer la tendance)
+- ⭐ **Coach-2, objets n°410 à 620** (10-17 pubs TT, lancées avant le 08/10), lus le 07/11 à 17h02 :
+- [x] 07/11 17h20 ❌ chiffon magique installé en France (maison-orbaal depuis 12/2025) — aureveshop.fr — « ZéroTrace », chiffon sans traces (boutique FR), 16 pubs TT depuis le 21/09 — **tendance chiffon magique** (avec pannivio IT, startpropre FR, veona-home FR)
+- [x] 07/11 17h20 ❌ chiffon magique installé en France (maison-orbaal depuis 12/2025) — startpropre.com — « PropreMax », nettoie tout sans rayer (FR), 12 pubs TT depuis le 24/08
+- [x] 07/11 18h10 ❌ 0 pub — nenukids.com — « NenuPen 3D », stylo 3D pour enfants, 16 pubs TT depuis le 07/10
+- [x] 07/11 19h45 ❌ inexploitable (pollué) — writeon.store — « WriteOn », crayon infini (IT), 12 pubs TT depuis le 21/09
+- [x] 07/11 18h40 ❌ cèdres de Noël — tryzelloo.com — détecteur de caméras cachées, 12 pubs TT depuis le 28/09
+- [x] 07/11 18h45 ❌ radiateurs — yonova.es — aspirateur anti-acariens UV portable (ES), 16 pubs TT depuis le 31/08
+- [x] 07/11 18h40 ❌ 0 pub — umbrellita.com — parapluie pliant à crochet pour sac (IT), 16 pubs TT depuis le 05/10
+- [x] 07/11 18h45 ⏳ 14/11 — spelectshop.com — brosse électrique multifonction 8-en-1 (IT), 14 pubs TT depuis le 05/10
+- [x] 07/11 18h45 ❌ 3 pubs — theeverythingmount.com.au — « The Everything Mount » (AU), 13 pubs TT depuis le 21/09
+- [x] 07/11 18h45 ❌ depuis mars — nova-nordic.com — « NovaClean » (SE), 16 pubs TT depuis le 28/09
+- ⭐ **Coach-2, objets n°600 à 808** (10-12 pubs TT, lancées avant le 08/10), lus le 07/11 à 17h06 :
+- [x] 07/11 17h25 ❌ lingerie — foyrane.com — aspirateur à main UV pour matelas (**boutique FR**), 12 pubs TT depuis le 21/09 — tendance UV matelas (avec yonova ES, getawallop AU)
+- [x] 07/11 18h45 ❌ 0 pub — zestrove.com — « FocusCube », minuteur pomodoro, 10 pubs TT depuis le 05/10 — tendance minuteur (avec declicfocus FR, unfogged)
+- [x] 07/11 17h25 ❌ généraliste — novalivingg.com — « PetSteam », brosse vapeur 3-en-1 pour animaux (ES), 12 pubs TT depuis le 14/09
+- [x] 07/11 17h45 ⏳ 01/12 — elarune.store — défroisseur-fer 2-en-1 « SteamPress », 12 pubs TT depuis le 28/09
+- [x] 07/11 17h45 ❌ pubs vers un gilet de portage — tryaxivo.com — « EasyDrain », 11 pubs TT depuis le 28/09 — tendance déboucheur (avec relievevibe)
+- [x] 07/11 17h45 ⏳ 30/11 — relievevibe.com — « Drain Train Pro », 10 pubs TT depuis le 28/09
+- [x] 07/11 17h45 ⏳ 09/11 — ancorafit.it — « Reformer tascabile », barre de Pilates de poche (IT), 11 pubs TT depuis le 18/09
+- [x] 07/11 18h50 ❌ 5 pubs — planpal.co — calendrier familial connecté (AU), 10 pubs TT depuis le 21/09
+- [x] 07/11 18h50 ❌ 1 pub — noomico.com — « Compression Pod » (AU), 11 pubs TT depuis le 05/10
+- [x] 07/11 18h50 ⏳ 28/11 — flipjetpros.com — « FlipJetPro » (GB), 10 pubs TT depuis le 05/10
+- [x] 07/11 18h55 ⏳ 11/11 — alezani.store — « LEO-Cam », 11 pubs TT depuis le 09/09
+- ⭐ **Delta n°27** (07/11 17h58) :
+- [x] 07/11 18h01 ⏳ 12/11 — likelparis.com — diffuseur de brume parfumée de luxe (**boutique FR**), 54 pubs TT depuis le 28/09
+- [x] 07/11 18h01 ❌ compléments pour animaux — aurapet.ch — boutique animalière (CH), 202 pubs TT depuis le 21/09 (produit à identifier)
+- [x] 07/11 18h01 ❌ santé animale — blythepets.com — « clear. » (animaux), 103 pubs TT depuis le 28/09 (produit à identifier)
+- [x] 07/11 18h01 ⏳ 16/11 — clubmera.com — « CLUBMERA_001 » (GB), 99 pubs TT depuis le 14/09 (produit à identifier)
+- ⭐ **Passe TT « Coach-4 »** (07/11 18h20 : pubs en croissance de plus de 100 % sur 1 mois × 1-10 fiches × ≥ 30 pubs, toutes dates de création) :
+- [x] 07/11 18h15 ⏳ 18/11 — shop.scriben.ai — « Scriben », stylo de prise de notes à IA (99 $), 49 pubs TT depuis le 14/09
+- [x] 07/11 18h15 ❌ depuis 2024 — bebe-lux.de — « BebeWarm V2 », chauffe-biberon sans fil, 33 pubs TT depuis le 07/09
+- [x] 07/11 18h15 ❌ pastilles à la caféine — takelsc.com — « LSC100 » (29,98 $), 267 pubs TT depuis le 21/09 (produit à identifier)
+- [x] 07/11 18h36 ✅ VALIDÉ (France vide, ⚠️ sourcing) — getsnuglo.com — « Snuglo » (27 $), 87 pubs TT depuis le 24/08 (déjà vu le 04/11 : 0 pub de plus d'1 mois à l'époque)
+- [x] 07/11 18h35 ⏳ 17/11 — mummio.com — « The Portable Safe Space » (166 AUD), 33 pubs TT depuis le 10/08
+- [x] 07/11 18h35 ❌ chimie et chiffon — renhjalte.se — « RenHjälte MagicWand » (SE), 98 pubs TT depuis le 05/10
+- ⭐ **Passe TT « Coach-3b »** (07/11 18h25 : créées entre le 07/05 et le 06/08 × 20-59 pubs × 1-10 fiches ; 876 lignes) :
+- [x] 07/11 18h30 ⚠️ copie du HORL (ancien), non poursuivi — shop-curent.com — aiguiseur de couteaux à rouleau « Diamond », 44 pubs TT depuis le 31/08 — **tendance aiguiseur à rouleau** (avec maitre-lame.com FR et stenolab.fr FR) → vérifier l'âge de la tendance (avant J-90)
+- [x] 07/11 18h30 ⚠️ copie du HORL (ancien), non poursuivi — maitre-lame.com — aiguiseur à rouleau magnétique (**FR**), 24 pubs TT depuis le 28/09
+- [x] 07/11 18h30 ⏳ 22/11 (tendance poêle en titane : tout revoir vers le 20/11) — foyercuisine.com — « Poêle Titane Pro » (**FR**), 20 pubs TT depuis le 24/08 — tendance poêle en titane
+- [x] 07/11 18h43 ✅ VALIDÉ (×20+, ⚠️ France : généralistes chinois) — tinnysnip.com — ouvre-boîte « TinnySnip » (GB), 37 pubs TT depuis le 07/09
+- [x] 07/11 18h35 ⏳ 02/12 — drivore.es — casque anti-bruit pour chien « PetMute » (ES), 25 pubs TT depuis le 24/08
+- [x] 07/11 18h22 ⬇️ priorité basse (moule à barres de céréales + recettes numériques) — ohmyblock.com — « OH MY BLOCK » collection + Bar Maker, 32 pubs TT depuis le 31/08 (produit à identifier)
+- ⭐ **Ouverture du nombre de fiches (Coach-1 relu pour 11-20 fiches, 07/11 18h48)** :
+- [x] 07/11 18h55 ⏳ 251 pubs lancées le 05/11 (test fin août) → revoir vers le 20/11 — bausteinblaster.com — « Baustein Blaster », lanceur de briques de construction (jouet, DE), 122 pubs TT depuis le 24/08, 13 fiches
+- [x] 07/11 18h50 ❌ soin des pieds (santé) — biluks.com — « Biluks FlexDock », 82 pubs TT depuis le 17/08, 15 fiches (produit à identifier)
+- [x] 07/11 19h07 ✅ VALIDÉ (×3,1-3,7, France vide, ⚠️ panier élevé) — kountr.shop — « Kountr », compteur de billets mixtes (249,95 $), 143 pubs TT depuis le 19/10
+- ⭐ **Passe TT « Coach-5 »** (07/11 18h58 : boutiques créées **il y a 6 à 12 mois** (07/11/2025 → 06/05/2026) × ≥ 60 pubs × 1-10 fiches ; 804 lignes) :
+- [x] 07/11 19h00 ❌ harnais — olypet.fr — « Tondeuse à pattes » pour chien (**boutique FR**), 77 pubs TT depuis le 28/09
+- [x] 07/11 19h00 ⏳ 13/11 (cheminée de table au bioéthanol) — maisonfonde.com — « Spatule & allumeur » (52 €), 270 pubs TT depuis le 24/08 (produit à identifier)
+- [x] 07/11 19h00 ❌ 1 pub — nobleliterary.com — « Magnetic Cars », 67 pubs TT depuis le 21/09
+- [x] 07/11 19h00 ❌ santé — tryairovine.com — « Airovine » (9,99 $), 484 pubs TT depuis le 07/09 (produit à identifier)
+- [x] 07/11 19h00 ❌ complément — muves.co — « Müves » (66,65 $), 150 pubs TT depuis le 14/09 (produit à identifier)
+- [x] 07/11 19h04 ⚠️ âge OK, catégorie ancienne (répulsif à ultrasons) — silentguardhome.com — « SilentGuard Pro, Plug in. Go quiet » (29,90 $), 220 pubs TT depuis le 24/08
+- [x] 07/11 19h07 fait — kountr.shop (suite)
+- ⭐ **Ouverture du nombre de fiches sur Coach-2 et Coach-3 (6-15 fiches, 07/11 19h10)** :
+- [x] 07/11 19h10 ⏳ 10/11 — eu.flowtica.ai — « Flowtica Scribe », stylo à IA (179 €), 150 pubs TT depuis le 14/09 — **tendance stylo à IA** (avec scriben)
+- [x] 07/11 19h10 ❌ généraliste (chausse-pied → homescandicdk.se) — noordello.no — chausse-pied magnétique (NO), 48 pubs TT depuis le 31/08 — **2 vendeurs** (avec homescandicdk.se, DK, 28/09)
+- [x] 07/11 19h18 ✅ VALIDÉ (×6,4, France vide) — scandicworks.com — « NordRivet », outil à écrous à river pour visseuse (DK), 52 pubs TT depuis le 07/09
+- [x] 07/11 19h10 ⏳ 23/11 — leklycka.se — « Prinsessan Stella », poupée magique à habiller avec 3 tenues (SE), 37 pubs TT depuis le 14/09
+- [x] 07/11 19h10 ⏳ 26/11 (mini caméra) — vitivieshop.com — traceur GPS sans abonnement (GB), 64 pubs TT depuis le 14/09
+- [x] 07/11 19h15 ❌ marque (peluche IA) — fuzozo.net — « Fuzozo » (199 $), 89 pubs TT depuis le 24/08 (produit à identifier)
+- [x] 07/11 19h15 ❌ généraliste animaux — pawlusso.com — « Lima Silenziosa Pro », lime à griffes silencieuse (IT), 96 pubs TT depuis le 10/08 (même famille que la ponceuse getprimaldog)
+- [x] 07/11 19h15 ⏳ chausse-pied magnétique à suivre (généraliste) — homescandicdk.se — chausse-pied magnétique (DK), 77 pubs TT depuis le 28/09
+- ⭐ **Ouverture du nombre de fiches sur Coach-3b et Coach-4 (6-10 fiches, 07/11 19h22)** :
+- [x] 07/11 19h18 ⏳ 19/11 (136 actives depuis le 19/10, aussi en FR) — slopevault.se — « Skilock », support de téléphone pour le ski (SE), 49 pubs TT depuis le 07/09 — **tendance ski** (avec skisupply.se, depuis le 02/11)
+- [x] 07/11 19h25 ❌ marque (jeux Pindaloo) — pindaloo.com — « Red Pindaloo », jeu d'adresse de jonglage, 114 pubs TT depuis le 21/09
+- [x] 07/11 19h25 ❌ généraliste lampes sans fil — scandilights.de — « Kattkulan », balle pour chat (DE, CH), 97 pubs TT depuis le 17/08
+- [x] 07/11 19h25 ❌ bien-être (ceinture menstruelle, coussin) — cabellia.com — « MindPods », écouteurs invisibles légers (EUR), 89 pubs TT depuis le 07/09
+- [x] 07/11 19h25 ❌ entretien auto multi-produits — shopsolarguard.com — « SolarGuard » (103 AUD), 49 pubs TT depuis le 21/09 (produit à identifier)
+- [x] 07/11 19h45 ⏳ chausse-pied (31/10) — homescandicpl.se — chausse-pied magnétique (PL), 23 pubs TT depuis le 28/09 (3e domaine du groupe homescandic)
+- ⭐ **Passe TT « Coach-7 »** (07/11 19h48 : onglet **Top Scaling** × 1-10 fiches ; 776 lignes, peu d'objets) :
+- [x] 07/11 19h48 ❌ marque (Snowbob, Miniski) — onefoot.com — « Miniski », mini-skis (NO), 9 pubs TT depuis le 28/09
+- [x] 07/11 19h48 ⬇️ 21 pubs depuis le 19/08 (NZ), priorité basse — whollyshrink.co.nz — « Shrinker! » (NZ), 21 pubs TT depuis le 10/08 (produit à identifier)
+- Datés, à ne pas passer avant : forjgrip.com le 22/11 · paperboatstore.com, thesensoryclub.com.au et kriskompaniet.se (delta n°26) le 26/11 · miloubo.com le 11/11 · flexontools.com le 13/11 · pawlow.store et lomly-shop.com le 16/11 · homnelia.com le 19/11 · uk.kleine-genies.com le 26/11 · makeafort.fun, getmeditone.com, getdoodledoor.com, getvelquo fin novembre · gamyka.com le 03/12
+- Les candidats sortis des deltas TrendTrack ou de la partie B s'ajoutent ici.
+
+## B. ~~Découverte par type de produit sur Meta~~ → SUPPRIMÉE le 07/11 15h50 sur ordre du user : « la méthode de recherche, c'est via TrendTrack via les filtres, pas via les pubs ». Meta = validation seulement. Les nouvelles boutiques à valider viennent des passes de filtres TT (Coach-1, Coach-2…) et des deltas.
+
+- [x] 07/11 21h30 🔧 fournisseurs trouvés : Snuglo (1005010688151048, 16,89 €, modèle exact, ⚠️ marge < ×3) et Halmere (pistolet nano 1005008644866528, 4,99-15,59 €)
+- [x] 07/11 21h41 ❌ Holdster retiré (Proof) : butikfix.com « GripNet », même ruban en SE depuis le 01/06 (772 pubs avant J-90) ; France vide → le user tranche
+- [x] 07/11 21h44 ❌ silvervine retiré (Proof : purriq.com depuis le 29/09/2025) ; ✅ Dolceva maintenu (⚠️ tests de généralistes depuis 03/2026, scaling dédié depuis le 01/10)
+
+## C. 🛡️ CONTRÔLE ANTI-PROOF DES VALIDÉS (ajouté le 07/11 à 21h50, après Holdster et silvervine)
+Pour chaque produit : 1 page, nom générique en expression exacte, tous pays, `status:'all'`, `max:'J90'`. Si une **boutique dédiée** le pousse avant le 09/08 → ❌ Proof. Si ce ne sont que des généralistes isolés → ⚠️ toléré.
+- [x] 07/11 22h04 ❌ Proof (shopellox 11/2025) — Joint bas de porte (protodor) — « draft stopper »
+- [x] 07/11 22h04 ❌ Proof (rowgins, vyjoy 01/2026) — Boîte à mouchoirs sensorielle (tuggly) — « sensory tissue box »
+- [x] 07/11 22h04 ❌ Proof (furrve 09/2025) — Ponceuse à griffes silencieuse (getprimaldog) — « silent nail grinder »
+- [x] 07/11 22h04 ❌ Proof (blackoutwater 04/2026, terrapore 10/2025) — Kit de survie / paille filtrante (aquasurvie) — « survival straw » (standbysupplyco depuis mai : déjà ⚠️)
+- [x] 07/11 22h09 ❌ Proof (flextail, quick4shop, newbeny) — Souffleur turbo (trybullseyeblower) — « turbo blower »
+- [x] 07/11 22h09 ❌ Proof (getuvlizer 10/2025) — Purificateur d'air enfichable (purepawsair) — « plug in air purifier »
+- [x] 07/11 22h14 ❌ Proof (ecdf-usa 07/2026) — Lampe anti-odeurs à lumière bleue (trycalor) — « blue light odor »
+- [x] 07/11 22h09 ❌ Proof (kaliteas 08/2025) — Sac de lavage de chaussures (truror) — « shoe wash bag »
+- [x] 07/11 22h09 ❌ Proof (blissal 08/2025) — Serviette de douche exfoliante (dechalet) — « exfoliating towel »
+- [x] 07/11 22h34 ❌ Seasonal / Proof — Radiateurs (copeaks, officialrive) — « wall mounted heater » (de toute façon Seasonal ⚠️)
+- [x] 07/11 22h14 ❌ Proof (Temu 2024, cenroshop) — Parapluie automatique (umbremo) — « automatic umbrella »
+- [x] 07/11 22h14 ❌ Proof (pulseofpotential 07/2025) — Peluche lestée (getvelle) — « weighted stuffed animal »
+- [x] 07/11 22h14 ❌ Proof (virtueas 11/2025) — Jets RC (trylumnix, skyraiders) — « rc stunt jet »
+- [x] 07/11 22h14 ❌ Proof (humorousty 05/2026) — Avion en papier RC (paperflightshop) — « rc paper airplane »
+- [x] 07/11 22h19 ❌ Proof (pawtique 10/2025) ⚠️ commandée par le user — Balle interactive chien (bennyandbailey, catchzoomi) — « interactive dog ball »
+- [x] 07/11 22h19 ❌ Proof limite (vague de généralistes du 27/07) — Kit de sommeil de voyage (dodomine) et JetNod — « travel sleep kit » / « head support strap »
+- [x] 07/11 22h19 ❌ Proof (creostop, kiddo-world) — Kit squishy (willowwander, squishme) — « squishy kit »
+- [x] 07/11 22h24 ❌ Proof (catégorie : Govee) — Orbie thermo-hygromètre bébé — « hygrometer »
+- [x] 07/11 22h19 ⚠️ précurseur lui-même depuis le 07/08 (3 mois maintenant) — Doodlebox
+- [x] 07/11 22h24 ❌ Proof (steadystepp 07/2026) — Coussin d'équilibre seniors (trysteadystride) — « balance pad »
+- [x] 07/11 22h24 ❌ Proof (ecomealbox 01/2026) — Passoires pliables (volenci) — « collapsible colander »
+- [x] 07/11 22h24 ❌ Proof (nidoro.nl 11/2025) — Lampe Câlino — « white noise lamp »
+- [x] 07/11 22h24 ❌ Proof (Ridge, code-wallets 10/2025) — Kalyo — « tracker card »
+- [x] 07/11 22h29 ❌ Proof (elderlyfy 11/2025) — GoPee — « portable urinal »
+- [x] 07/11 22h29 ❌ Proof (bullybillows 11/2025) — Furello — « deshedding comb »
+- [x] 07/11 22h29 ❌ Proof (tornadocrackfiller 03/2026) — Rebouche-fissures (vaxloco) — « crack filler »
+- [x] 07/11 22h29 ❌ Proof (grbstore 02/2026) — Tableau blanc électrostatique (unfogged) — « electrostatic whiteboard »
+- [x] 07/11 22h29 ❌ Proof (trylumist 06/2026) — Halmere — « enzyme mist »
+- [x] 07/11 22h34 ❌ Proof (fantasticfinds 11/2025) — Snuglo — « tablet pillow »
+- [x] 07/11 22h34 ⚠️ maintenu (tests isolés) — TinnySnip — « can opener » (trop large → « tab opener »)
+- [x] 07/11 22h34 ❌ Proof (catégorie) — Kountr — « money counter »
+- [x] 07/11 22h34 ⚠️ maintenu (tests de généralistes) — NordRivet — « rivet nut »
+- 🛡️ CONTRÔLE ANTI-PROOF TERMINÉ le 07/11 à 22h35 : 4 validés restants (Dolceva, TinnySnip, NordRivet, Doodlebox), tous ⚠️
+- [x] 07/11 22h40 ❌ Proof : pulsoralarm (fitsleeps 11/2025), knitla (knitpatch 04/2026), scriben et flowtica (vettaflo 09/2025)
+
+## D. Remise à jour des 4 validés restants (prévue pour l'heure de 23h12)
+- [x] 07/11 23h14 ⚠️ 60 actives ; la marque diffuse en FR depuis le 26/10 — Doodlebox : actives actuelles + France (« boîte à dessin ») + sourcing (×2,3 à ×2,9 noté)
+- [x] 07/11 23h14 ✅ 45 actives ; France vide — TinnySnip : actives actuelles + France (« ouvre-canette »)
+- [x] 07/11 23h18 ✅ 52 actives ; France vide — NordRivet : actives actuelles + France (« écrou à river »)
+- [x] 07/11 23h18 ✅ 128 actives — Dolceva : actives actuelles (déjà vu à 20h03)
+- [ ] ⏳ 15/11 — cornercrisp.com — tapis de cuisson à coins clipsables (« Snap Tray »), 1re pub le 30/09, sans précurseur, France vide ; ⚠️ 24 actives, images IA, modèle introuvable
+- [x] 08/11 02h11 ✅ RÉHABILITÉE — balle interactive à queue (Benny & Bailey, actives depuis le 18/09) ; veona-home a coupé ; seul direct FR = Zoomi (4 pubs depuis le 03/11). L'anti-Proof de 22h19 était trop large (balles YOBENSUN sans queue)
+- [x] 08/11 02h50 ⏳ SURVEILLANCE (revoir le 22/11) — (Coach-29) **trainheft.com** — « The Cuff », poignée de poulie avec maintien du poignet intégré (56,95 $). Boutique du 24/08, 53 actives. À faire : anti-Proof « cable handle » avant J-90, puis la boutique (J-30 et J-90).
+- [x] 08/11 11h20 ❌ Proof — (passe « Maturité ») couette 2-en-1 sans housse : straight-to-bed.com, get-nuvex.com (pubs depuis le 16/10) ; Night Lark / Fine Bedding et onlinehomeshop depuis 2025
+- [x] 08/11 13h05 ✅ VALIDÉ #7 — (passe « Maturité ») irongrab.com + lullandroot.com — poignée « pistolet » 5-165 kg à compteur (France ⚠️ réseau de boutiques jetables)
+- [x] 08/11 11h26 ⏳ SURVEILLANCE (revoir le 24/11) — novarinco.com, bandeau LED de devinettes, pubs depuis le 24/10
+- [x] 08/11 13h10 ❌ Proof et saison — cactusridge.co — verre à whisky en bois flambé : déjà poussé pour Noël 2025 par le réseau (luckinwish 27/11/2025, sunnygo, eigoods…)
+- [x] 08/11 11h45 ❌ Proof — (delta n°38) shopflayo.com — « Reflex+ Challenge » (actives depuis le 10/10) ; toysofkingdom vend le jeu des bâtons depuis le 02/12/2025
+- [x] 08/11 11h36 ❌ pas Early — (delta n°38) nidarya.com — « Cocon » : pubs depuis le 14/04, 1 seule active aujourd'hui
+- [x] 08/11 11h50 ❌ Proof — (Coach-38) fureli.store — dinosaure squelette en peluche à porter : Star Helio depuis le 24/09/2025, Cuddleberry, Delpaine, Onrelia…
+- [x] 08/11 11h50 ⏳ SURVEILLANCE (revoir le 07/12) — (Coach-38) sadelio.com — selle de vélo 3D : 3 pubs, toutes du 07/11
+- [x] 08/11 12h05 ✅ VALIDÉ #6 (réserves : marge ×2, 1 vendeur, photos IA) — (Coach-39) crevily.com « SpringUp » — France vide (seul indirect : planche Toneo)
+
+## E. 08/11 17h46 — Nouvelle règle (Early = la boutique copiée) : anciens « Proof » et delta n°43
+- [x] 08/11 18h06 ⚠️ VALIDÉ AVEC RÉSERVE FRANCE — pulsoralarm.com — bracelet réveil à vibration, pubs depuis le 08/10, ×7-8 ; France : TaqaVibe depuis le 18/04 (~140 pubs), PulseOn depuis le 26/10
+- [x] 08/11 17h48 ❌ pas Early — fureli.store — 92 inactives dès le 26/02 (boutique de tests) ; dinosaure : 42 inactives pour 9 actives
+- [x] 08/11 18h14 ✅ VALIDÉ #8 (⏳ 3 mois le 15/11) — knitla.se — mini métier à repriser : 196 actives, 345 inactives (ratio 1,8), lancé vers le 17/08 ; France : Qenoria (31/10) et Ropov (23/10) = preuve ; ×5
+- [x] 08/11 18h34 ⚠️ EARLY AVEC RÉSERVES — biopetsco.com — fontaine à eau en inox pour chats (ES) : 271 actives depuis le 08/10, 11 inactives ; ×2,7 ; France : Puricat installé (28 pubs depuis le 16/05, angle vétérinaire)
+- [x] 08/11 18h33 ⚠️ EARLY, À TRANCHER PAR LE USER — casoriahome.ch — sac de voyage 3-en-1 (fourre-tout cabine pour femme) : 141 actives depuis le 07/10, 0 inactive ; FR : Casoria elle-même depuis le 26/10 (12 pubs) ; modèle AliExpress identique introuvable ; proche de la mode
+- [x] 08/11 18h44 ⚠️ France prise — balle de troupeau : gianttuffroller Early (27 actives, 0 inactive) ; luperzo ❌ ratio 5,6 ; France : woofylife.fr ~180 pubs depuis le 17/06
+- [x] 08/11 19h04 ⚠️ petit et France installée — hilandmo.com — peluches vache : Early (18 actives, 0 inactive) ; France : Ma Peluche depuis le 17/04
+- [ ] ⬇️ svenskskadedjursbekampning.com — répulsif, 17 actives TT depuis le 21/09
+- Datés : shopflayo.com 09/11 · eu.flowtica.ai 10/11 · rentitan.eu, glowpad.se, trostis.store, polygoa.com, traclyco.com 11/11 · svegliaband.com 14/11 · straight-to-bed.com et get-nuvex.com 15/11 · tapmora.net et shop.scriben.ai 18/11 · thescribblebot.com.au 30/11
+- [x] 08/11 18h29 ✅ VALIDÉ #9 (⚠️ marge ×2,1-3, saison) — pressureaus.com — nettoyeur haute pression sans fil 48 V : 531 actives depuis le 30/09, 0 inactive ; France vide (2 expressions à 0) ; AliExpress 37,91 €
+- [x] 08/11 18h34 ⏳ 30/11 — bladeorbit.com — aiguiseur à rouleau : 124 actives, toutes depuis le 31/10, 0 inactive → trop jeune sur Meta
+- [x] 08/11 18h34 ❌ ratio 3,3 — prettypaw.de — fontaine pour chat : 84 actives toutes depuis le 02/11, 276 inactives depuis le 09/09, 2 produits
+- [x] 09/11 01h26 casoriahome.com — 263 actives depuis le 03/10, toutes pour le sac de voyage 3-en-1 (FR, IT, DE) → 🟡 Early, sourcing introuvable (voir journal)
+- [x] 08/11 18h39 ❌ trop jeune et personnalisé — tailoharness.com — 288 actives toutes depuis le 22/10, 0 inactive, harnais personnalisé
+- [x] 08/11 18h39 ❌ muviiot.com (vend désormais un appareil d'étirement « santé », pubs depuis le 31/10)
+- [x] 08/11 18h49 ❌ ratio ≈ 4,7 — antira.pl — répulsif à ultrasons : 84 actives, 434 inactives depuis le 19/08
+- [x] 08/11 18h54 ⏳ 01/12 — olenvya-house.com (livre éducatif sonore, boutique FR) : 80 actives toutes depuis le 01/11
+- [x] 08/11 19h04 ⚠️ France installée — anteku.co — traducteur vocal : Early (165 actives, 0 inactive) ; France : Vasco (marque) + applis
+- [ ] ⬇️ avlivo.se (bonde anti-cheveux, saturée)
+- Datés (delta n°44) : autrix-shop.com 11/11 (comble-espace de siège auto) · the-stravon.store à identifier (« Precision Strap ») · ⬇️ velmias.com (portefeuille intelligent, boutique FR, proche de la mode)
+- Daté (Coach-47) : bbed.shop 15/11 (couette 2-en-1 sans housse, 147 actives depuis le 12/10 ; même tendance que straight-to-bed.com et get-nuvex.com)
+- [x] 08/11 21h33 ⏳ 12/11 — orbitaus.com (AU) — 2e vendeur du nettoyeur haute pression sans fil (même prix que PressureAus) : 47 actives toutes depuis le 13/10, 0 inactive, 2 produits
+- [x] 08/11 23h38 ⚠️ EARLY, FRANCE EN COURSE — suomenkomppania.com (FI) — radio d'urgence : Early (depuis le 04/09, ratio 2,2) ; France : 8 vendeurs ou plus depuis octobre (Swiss LifeBox 44 pubs depuis le 01/10, Narvelio, Copensunny, Colody…)
+- [x] 08/11 23h35 ⏳ 21/11 — grizzlock.co — sangles de musculation : 98 actives toutes depuis le 22/10
+- [x] 09/11 00h10 ✅ VALIDÉ #10 (⚠️ jeune, sourcing à confirmer) — shopflayo.com — jeu de réflexes « Flayo Reflex+ » : 57 actives depuis le 10/10, 0 inactive ; France : indirects seulement ; AliExpress dès 7,69 € (×4)
+- [x] 09/11 00h22 ✅ VALIDÉ #11 — usetethr.co — cordon anti-vol rétractable pour téléphone : 272 actives, 265 inactives, depuis le 22/09 ; France vide (3 expressions) ; AliExpress 2,99 € (×8)
+- Datés (Coach-49) : irond-en.com et judgyjarco.store 25/11 · tryhearthguard.com et autarka-shop.com 02/12 · try-nuvex.com 15/11
+- Daté (Coach-51) : bryngrill.com 11/11 (panier de barbecue roulant, campagne énorme depuis le 12/10 ; ⚠️ saison)
+- Daté (Coach-50) : rideminibiker.com 16/11 (siège de vélo pour enfant, 55 pubs depuis le 17/10)
+
+## Datés ajoutés le 09/11 (nuit, Coach-52 à 59)
+- ka-zori.com (aiguiseur KAZORI + planche titane, pubs relancées le 04/11) → revoir le **25/11**
+- pilatellastudio.com 🇫🇷 (planche Pilates 5-en-1, 10 actives depuis le 22/10) → **22/11**
+- wallcore-athletics.com 🇫🇷 (station murale tractions/dips, 10 actives depuis le 23/10) → **23/11**
+- velomorph.com (selle 3D, 12 actives depuis le 23/10) → **23/11**
+- mais0n-nova.com 🇫🇷 (canapé « nuage » à 99,99 €, pubs depuis le 19/10) → 19/11, signal seulement
+- motoplay.co (écran CarPlay pour moto, pubs depuis le 19/10) → 19/11
+- justmylight.com (lampes spirales, 26/10) → 26/11 ; aolives.com 🇫🇷 (tuyau extensible, 02/11) → 02/12 ; chirppie.us (mangeoire connectée, 02/11) → 02/12
+- [x] balvena.ch → ✅ VALIDÉ #12 ; [x] cocinainoxidable.cl → ✅ VALIDÉ #13 ; [x] splooshshop.co, thermalboxstore.com, forbereddeg.com, curnat.co.uk → 🟡 réserves (journal du 09/11)
+- 09/11 02h00 — datés (passes Coach-66 à 71) : lunden.shop (ustensiles en bois NO, 85 actives depuis le 21/10) → **21/11** ; animaux jeunes (twardziaki.pl, shoppetheaven.com, katzenliebling.shop, getcanineassist.com, wetnoseofficial.com, pubs du 19 au 26/10) → **fin novembre** ; réveil vibrant au poignet (zeusband.com, zenmaxplus.com, myraevo.com) → **début décembre** ; voltrachile.com (aspirateur à main), todohogarguate (hachoir électrique) → **fin novembre**.
+- [x] 09/11 02h00 sniffpad.shop → ✅ VALIDÉ #14
+- 09/11 02h20 — datés : **twardziaki.pl** (peluche en corde tressée pour chiens destructeurs, 35 actives depuis le 16/10, France vide) → **16/11** ; paw-besties.com → **22/11** ; junzo.eu (CZ, même produit, 18/10) → **18/11**.
+- [x] 09/11 02h27 datés du 09-10/11 revus : **shopflayo.com** (#10 confirmé, 57 actives depuis le 10/10) · **tryvelnaro.com** (40 actives depuis le 08/10, France vide → 🟡 sourcing à trouver hors AliExpress) · ancorafit.it (11 actives, trop petit) · **baskclean.com** (27 actives depuis le 08/10 ; France : BagIt installé depuis mai → ⚠️) · salvafresco.com (23 actives, advertorial, Proof)
+- [x] 09/11 02h44 snugglebuddy.co → ✅ VALIDÉ #15 (peluche à battement de cœur, 61 actives depuis le 05/10, France libre) · curlscaper.com ❌ (vend des affiches) · zorentis.com = 2e vendeur de la laisse antivol (#11 Tethr), pubs depuis le 25/09
+- [x] 09/11 02h48 **numia.pet → ✅ VALIDÉ #16, puis ⚠️ à 02h54 (mongrosmatou.com installé en France depuis le 15/06)** (panier tressé Instinct, 56 actives depuis le 11/10 ; stimulicat.com 1 427 actives depuis le 28/05 ; France : miow.fr depuis le 08/11) · natraline.com (FR, marionnette pour chat, 120 actives depuis le 20/09) · thickr.se ❌
+- Datés : numia.pet re-contrôle **11/11** (1 mois) ; arcaezampette.com (IT, peluche anti-anxiété = produit du #15) à vérifier
+- [x] 09/11 03h08 — **eavenest.com** → 54 actives depuis le 19/10, page /en-fr/planche-crochet = 3e vendeur FR du #13 ⚠️ — (planche inox « à crochet », titre en français, 54 pubs TT depuis le 27/07) → domaine sur Meta = situation France du #13
+- [x] 09/11 03h09 — **volleylift.com** → ✅ VALIDÉ #17 (55 actives depuis le 23/09, France libre) — (entraîneur de volley en solo, US, 55 pubs TT depuis le 21/09) → actives + France
+- [x] 09/11 03h52 — **almapureritual.com** → ⚠️ VALIDÉ #18 (101 actives depuis le 29/09, 0 avant J-90 ; France : mytamra.com installé depuis le 15/05 avec 341 actives → copie déconseillée, le user tranche) — (gourde en cuivre martelé, US, delta n°53)
+- [x] 09/11 04h21 — **bobbyandwillow.com** → ✅ VALIDÉ #19 (108 actives depuis le 14/09, 0 avant J-90 ; France : 0 direct, indirects seulement) — attrape-soleil en cristal « The Light Remains », cadeau de condoléances (US, 2 fiches, 96 pubs TT, courbe 6 → 110 depuis le 07/09 ; Coach-95)
+- [x] 09/11 04h49 — **orvannashop.com** → ✅ VALIDÉ #20 (⚠️ petit volume : 19 actives depuis le 07/10, 0 avant J-90 ; France libre) — (kit de broderie « Bordazen », PT, Coach-100)
+- [x] 09/11 05h09 — **smoothpet.com** → ✅ VALIDÉ #21 (97 actives depuis le 19/09, 0 avant J-90 ; France : 0 direct) — (boutons parlants pour chats « PawsButton », US, delta n°55)
+- [ ] ⏳ 19/11 — pootle.nl — harnais pour corgi « Corgi-tuig » (NL, 31 pubs depuis le 19/10) ; le vendeur US littledogco.store (1 405 pubs depuis le 27/07) prouve la demande (Coach-108)
+- [x] 09/11 06h13 — **velova.fr** → ⚠️ VALIDÉ #22 (scanner : 623 actives depuis le 31/08, 0 avant J-90 ; mais velova.fr EST le direct FR qui scale → copie déconseillée en France, autre pays possible ; marge ~×2,7) — (scanner de diapositives et négatifs, FR/ES/IT, Coach-115)
+- [x] 09/11 07h23 — **qickbackball.com** → ✅ VALIDÉ #23 (preuve, aller vite : 36 actives depuis le 02/10, relance ; FR : 5 petites boutiques généralistes « kick trainer » depuis le 20/10) — entraîneur de foot en solo « QickBackBall » (SE/DE, 35 pubs depuis le 28/09, variante foot du #17 ; Coach-125)
+- [x] 09/11 08h19 — **flicks.se** → ❌ marque installée : flicks.dk diffuse depuis le 31/01 (inactives de mars) — (appareil photo numérique « jetable pour la vie », SE, Coach-131)
+- [x] 09/11 08h32 — **nordconnectdk.com** → ⚠️ VALIDÉ #24 (38 actives depuis le 29/09, pivot : 76 inactives d'avril à juillet pour l'ancien produit ; France : dailynestbarn.com, 118 pubs depuis le 27/08 → copie déconseillée telle quelle) — (kit de connecteurs à souder + pistolet thermique, DK, Coach-131)
+- [x] 09/11 08h37 — **retrovisiontech.com** → ✅ VALIDÉ #25 (⚠️ marge ×2,3-2,7 en AliExpress : 50 actives depuis le 22/09, 0 avant J-90, 0 inactive ; France : 0 direct, services de numérisation seulement) — (convertisseur VHS autonome « Digitizer 3.0 Pro », US, Coach-131)
+- [x] 09/11 08h37 — **hidrive.store** → ❌ même balise « Trace » en pub depuis le 10/01 (57 inactives avant J-90) ; France saturée (vitivie.com depuis mars) — (Coach-131)
+- [ ] ⏳ 19/11 — tinatitanium.se (couvercle en verre « Glaslock », SE/NO/DK, pubs depuis le 19/10) et hemvika.com (cuiseur à œufs au micro-ondes « Ägglätt », SE, depuis le 19/10) ; + tovalya.com (même cuiseur à œufs, CZ, depuis le 12/10, delta n°62) ; + ana-miyo.fr (FR, « pocheur à œufs micro-ondes » 22,90 €, 16 pubs TT depuis le 26/10 = concurrent français, Coach-168) — (Coach-133)
+- [ ] ⏳ 25/11 — peekaboopal.com — éléphant en peluche qui chante « PeekabooPal Ellie » (US, 49,95 $, fiche du 24/10) — (Coach-132)
+- [ ] ⏳ 26/11 — frisca.se / petlune.se — recharges d'enzymes anti-odeurs (SE, depuis le 26/10 et le 02/11 ; version nordique de trycalor ?) — (Coach-133)
+- [ ] ⏳ 02/12 — halfri.myshopify.com (fixation adhésive « fort comme une vis »), flexiscope.se (caméra endoscope), mjaucompany.com (peluche de soin dentaire pour chat) — tous lancés le 02/11 — (Coach-133)
+- [x] 09/11 10h00 — **houndsandwaves.co.uk** → ❌ trop jeune (22 actives depuis le 17/10, 0 avant J-30) et thème d'été (chiens nageurs) — (peignoir de séchage pour chien, GB, Coach-143)
+- [x] 09/11 10h52 — **smartsnakegame.com** (+ copie shopfenzie.com) → ⚠️ VALIDÉ #26 (44 actives depuis le 04/09 ; shopfenzie 104 depuis le 16/09 ; France 0 ; AliExpress 34,19 € la pièce = marge ×1, à chiffrer avec l'agent) — jeu du serpent grandeur nature télécommandé (US/GB/AU, Coach-148)
+- [x] 09/11 11h08 — **blumiful.com** → ✅ VALIDÉ #27 (65 actives depuis le 22/08, 0 avant J-90 ; France : maisonodelis.fr et jardindemamie.com récents = preuve ; AE 14,99 € le lot de 15 = ×3,5 ; 3 mois le 20/11) — bouquet de tulipes lumineuses (Coach-150, lot 1)
+- [x] **voltalit.com** — lampe de travail COB « The Voltalit » : 81 actives depuis le 01/10, 0 avant J-90 ; France 0 direct (« lampe de travail » = indirects) ; AE 1005008715900185 à 27,39 € → ✅ **VALIDÉ #28** (11h14) — (Coach-150)
+- [ ] ⏳ 01/12 — emberandeve.co.uk — alarme personnelle 130 dB « Ember Alert » (GB, 36,95 £) : 51 actives toutes lancées le 01/11 ; en France, 6 boutiques ont lancé des pubs « alarme personnelle » du 05 au 09/11 (sonekla, flanerr, myguardian, aurafri, oya-alert, panbasin) → revoir l'ancienneté chez Ember ET la vague française — (Coach-162) ; + tryshesafe.com (US, « SheSafe » 44,95 $, pubs depuis environ le 10/08, pic à 170 en septembre, Coach-197) = vendeur plus ancien du même produit
+- [ ] ⏳ 26/11 — lumoshades.com — moteur connecté pour store existant « Lumo Smart Blind Motor » (NZ, 164,99 NZD, 22 pubs TT depuis le 26/10) — (Coach-167)
+- [ ] ⏳ 02/12 — core-skin.com — ruban isolant anti-courant d'air « Draft Guard™ Anti-Draft Seal Tape » (US, 29 $, pubs depuis environ le 02/11, produit d'hiver compatible avec la saison française) — (Coach-169)
+- [ ] ⏳ 19/11 — koramodo.com — boîtier à ultrasons contre les souris « Koramodo » (199 $, 1re pub le 19/10, 40 pubs TT) ; même saison que le #32 (Kelisya) et que pestzero.store — (Coach-208)
+- [ ] ⏳ 02/12 — glowleaf.se — lampe de lecture « GlowLeaf » (SE, 249 SEK, 1re pub le 02/11, 30 pubs TT ; idée cadeau de Noël) — (Coach-208)
+- [ ] ⏳ 19/11 — respeno.nl — oreiller ergonomique pour enfants de 2 à 10 ans « Rustige Slaap » (NL, 49,90 €, 1re pub le 19/10, 44 pubs TT ; à la limite du « santé », le user tranche) — (Coach-209)
+- [ ] ⏳ 26/11 — nasennest.de — casque anti-bruit pour chien « Ruhige Ohren » (DE, 39,95 €, 1re pub le 26/10) ; **2e vendeur** après drivore.es (« PetMute », ES, en file pour le 02/12) ; demande de pic au Nouvel An (pétards), à vérifier ensemble — (delta n°64)
+- [x] 09/11 17h16 — kleenau.com (KleenMop) ✅ cap du mois (21 actives avant J-30, depuis le 08/10) → reste ⚠️ marge ×2,3 — lot 283
+- [x] 09/11 17h16 — bitenibs.com (« Bite Pops ») ✅ cap du mois (4 actives avant J-30) → ✅ avec réserves — lot 283
+- [x] 09/11 17h16 — moto-pods.com ❌ (arteviveearplugs.com pousse le même produit depuis le 26/11/2025) — lot 283
+- [x] 09/11 17h19 — pawsonboardofficial.com — France 0 / 0, 0 inactive → ⚠️ VALIDÉ #33 (lot 284)
+- [x] 10/11 00h02 doublon de la ligne du 09/11 17h27 — tobfun (pelleteuse RC, pubs depuis le 09/10) — revue datée restée dans le journal
+- [x] ❌ 10/11 10h40 (a basculé sur une ceinture « Neuro Belt » pour sténose spinale = médical) — omnisleepno1.com — masque de sommeil lesté (plus ancienne pub le 12/10 ; France : aucun direct) — revue datée restée dans le journal
+- [ ] ⏳ 15/11 — pocket-sound.com (baladeur MP3), stickflip, minomake.com (kit squishy, GB), kinvo.co (aspirateur UV) — revues datées restées dans le journal
+- [x] 09/11 17h27 — comiababy.com (coussin d'allaitement connecté) : cap du mois ✅ (5 actives depuis le 07/10) mais ❌ marque de 2023 à 279 $, balance + application, non sourçable — lot 285
+- [x] 09/11 17h27 — tobfun.com (pelleteuse RC 1/20, 11 canaux) : cap du mois ✅ (2 actives depuis le 09/10) mais ❌ jouet RC connu (Proof), petit annonceur — lot 285
+- [x] 10/11 00h02 ❌ (mode : chaussures de running KM5 / CP2 / Pasadena, 79-150 USD) hiracers.com (« HiWings Max / Pro », ES/DE, 66 actives depuis le 10/10) — revue datée restée dans le journal
+- [ ] ⏳ 18/11 — sealnook.com (mise sous vide, pubs depuis le 18/10) — revue datée restée dans le journal
+- [ ] ⏳ 19/11 — firstflip.net (« Backflip Trainer », harnais d'apprentissage du salto arrière, 199,99 $, depuis le 19/10) — revue datée restée dans le journal
+- [ ] ⏳ 27/11 — tendance « tambour à langue » : resonest.us (US) + melotherapia.de (DE, depuis le 27/10) — revue datée restée dans le journal
+- [ ] ⏳ 20/11 — trycrunchy.com (fontaine sans filtre pour animaux, 979 pubs TT) : le 09/11, 0 pub active avant J-30 et 0 avant J-90 (créas renouvelées sans cesse) → recontrôler le 20/11 (avancé du 06/12) — lot 286
+- [ ] ⏳ 19/11 — **tendance ski** (slopevault.se « Skilock », skisupply.se) : **France = maison-neige.fr** « Le Mousqueton — sécurisez votre téléphone sur les pistes » (19,99 €, 3 fiches, pubs depuis le 12/10, 24 pubs TT) → preuve française récente à décrire lors de la revue — (Coach-227)
+- [ ] ⏳ 26/11 — shelfpike.com — kit de petit train à installer sur une étagère « The Shelf Railroad Builder's Kit » (32 €, 5 fiches, pubs depuis le 26/10, 23 pubs TT ; idée cadeau loisir, à vérifier : licence ou produit maison ?) — (Coach-237)
+- [ ] ⏳ 19/11 — (à joindre à la revue hemvika / tovalya) **homelyst.se** = 3e vendeur du cuiseur à œufs au micro-ondes (SE, 299 SEK, pubs depuis le 12/10) — (Coach-240)
+- [x] 09/11 20h16 (lots 287-288, voir le journal) — 🐱 **Niche tondeuse pour chat (#29, retenue par le user le 09/11 à 20h10)** — vérifier sur Meta : pfotenherz.shop (DE, « Fellflüsterer », 137 pubs TT depuis le 19/10 → âge le 19/11), flitterfur.com (US, depuis le 31/08), woolu.store (US) ; France : olypet.fr (tondeuse à pattes, depuis le 28/09), elyvenza.com (« SilentPaw », depuis fin juin), chatinou.com (depuis le 04/11)
+- [ ] ⏳ 22/11 — pfotenherz.shop (DE, tondeuse « Fellflüsterer », 132 actives depuis le 22/10, advertorial) — niche #29 retenue par le user
+- [ ] ⏳ **01/12** aquabeats.com.au — enceinte de douche étanche à ventouse (mono-produit, 43,99 AUD) ; Meta 09/11 : 35 actives toutes du 31/10, 0 inactive ; FR « enceinte de douche » 0 → revoir J30 (Coach-252)
+- [ ] ⏳ **26/11** mivnex.com — vase-puzzle 3D 160 pièces étanche (1 fiche, 25,99 USD), 1re pub TT 26/10 (delta n°68)
+- [ ] ⏳ **26/11** shopatnorthandgold.co — jeu de fête « Wack-A-Balloon » (9 fiches, 19,99 USD), 1re pub TT 26/10 (delta n°68)
+- [ ] ⏳ **02/12** getdeepfizz.com — nettoyant WC en mousse (3 fiches, 34,90 CAD), 1re pub TT 02/11 (delta n°68)
+- [ ] ⏳ **02/12** heddakok.se — poêle sans PFAS (1 fiche, 1 299 SEK), 1re pub TT 02/11 (delta n°68)
+- [ ] ⏳ **06/12** boinkers.com.au — peluches sauteuses à chevaucher (3 fiches, ~90 AUD) ; Meta 09/11 : 11 actives toutes du 06/11, 0 inactive ; FR « peluche sauteuse » 0 (delta n°68)
+- [ ] ⏳ **26/11** omawave-paris.fr — « LumiLight Lampe 230° » (1 fiche, 29,99 €, boutique française), 1re pub TT 26/10 (Coach-256)
+- [x] 09/11 23h14 ⚠️ **#34** norramaison.com — Fraîcheur™ appareil sous vide sans fil ; 171 actives (renouvelées) / 176 inactives depuis le 06/10 ; FR 3 directs récents (Coach-259)
+- [x] 09/11 23h14 ❌ (saison, volume) shopatamberstandard.co — rampes de nivellement camping-car ; 46 actives / 74 inactives depuis le 02/09 ; FR « cale de nivellement » 0 (Coach-259)
+- [x] 09/11 23h18 ❌ (connu depuis 2025) brrrrt.com — set d'engins de chantier RC 1/64 (« desktop construction »), 53,98 USD, 48 fiches, pubs TT 5 → 33 depuis le 07/09 (Coach-260)
+- [ ] ⏳ **12/11** shop.themindclay.com — « MindClay Mini Wheel » mini tour de potier (39 fiches, 149,95 USD, app Kaching), 1re pub TT 12/10 (Coach-272)
+- [ ] ⏳ **24/11** getampd.co.nz — « AMPD Roam Pod », chargeur de voyage 5 en 1 (1 fiche, 139,90 NZD), pubs TT depuis le 24/08 mais **0 pub trouvée sur Meta** le 10/11 (domaine et marque) (Coach-276)
+- [ ] ⏳ **02/12** pajareva.com — lampe oiseau sans fil à variateur tactile (2 fiches, 34,95 €, ES), 1re pub TT 02/11 (delta n°69)
+- [ ] ⏳ **02/12** aeyzwa.com — « Foldee » embout d'aspirateur pliable pour les coins (2 fiches, 69,99 USD), 1re pub TT 02/11 (delta n°69)
+- [ ] ⏳ **02/12** tenrivo.co — « TenRivo 360° ChargeMount » support de recharge (3 fiches, 42 USD), 1re pub TT 02/11 (delta n°71)
+- [ ] ⏳ **19/11** thedailyswish.com — « The Daily Swish » distributeur automatique de bain de bouche (2 fiches, 44,99 USD), 1re pub TT 19/10 (delta n°72)
+- [ ] ⏳ **20/11** jambuvi.com — « DualRay Sonic Brush » brosse à dents sonique lumière rouge/bleue (5 fiches, 99 USD), 13 actives, plus ancienne le 21/10 (delta n°73, lot n°301)
+- [ ] ⏳ **02/12** wonderfulkids.es — « Máquina boxeo musical » pour enfants (1 fiche, 44,99 €, ES), 1re pub TT 26/10-02/11 (delta n°73) ; ⚠️ produit très diffusé en 2024 → anti-Proof
+- [ ] ⏳ **23/11** awne.com.br — « Quantum Pro » bracelet de suivi sportif sans écran (6 fiches, 399 BRL, BR), 16 actives, plus ancienne le 24/10 (delta n°73, lot n°302) ; France : pulsevie.com 3 pubs depuis le 09/11
+- [ ] ⏳ **dès que possible** shopmypicasso.com — « MyPicasso Magnetic Art Frame » cadre magnétique à dessins d'enfants (5 fiches, 36 USD, US), 7 pubs selon TT mais **0 par le domaine** sur Meta → chercher « MyPicasso » (nom de marque), puis actives/inactives/J-90 (Coach-316, lot n°303)
+- [x] ❌ shopmypicasso.com — « MyPicasso » cherché le 10/11 : pubs introuvables sur Meta (domaine 0, marque = bruit) → abandonné (lot n°304)
+- [ ] ⏳ **29/11** thescribblebot.com.au — « The Scribble Bot » robot dessinateur à cartes pour enfants (7 fiches, 109,95 AUD, AU), 17 actives depuis le 30/10, 1 inactive du 13/09 (Coach-317, lot n°305)
+- [ ] ⏳ **04/12** (doublon de l'entrée « revoir le 25/11 » plus haut : garder la plus proche) ka-zori.com — aiguiseur de couteaux à rouleau « KAZORI Premium Messerschärfer » (DE, 59,90 €) : 1res pubs le 20/09, actives relancées le 04/11 (lot n°306) ; FR : maison-karvo.com (Karvo, pubs depuis le 16/02 = plus de 3 mois), lecoinduchef.fr 03/11, filtenu.fr 06/11 — corrigé le 10/11 09h40 (n'est pas « Proof » au sens du user)
+- [ ] ⏳ **22/11** (12 actives depuis le 23/10, lot n°307) wallcore-athletics.com — « Wallcore Station » station murale de musculation (5 fiches, 159-179 €, boutique en français, BE), 1re pub TT 28/09 (Coach-318)
+- [ ] ⏳ **02/12** sneaklean.fr — « Sneaklean » sac de lavage pour baskets en machine (3 fiches, 39,90 €, FR), 1re pub TT 02/11 (Coach-318)
+- [ ] ⏳ **25/11** veille « plaid / couverture à colorier » — maisoncolori.fr, creacado.fr (FR, 26/10), tadlio.com (IT), thescribblebot.com.au (AU, 27/10) ; ⚠️ vague portée par Noël (Coach-318)
+- [x] ⚠️ **#35 VALIDÉ 10/11 08h36, rétabli à 09h40** (saison Noël + vague FR en cours ; marché US chaud : bonatale 1 129 pubs) kuschelbunt.de — « Kuschelbunt Maldecke – Komplett-Set » plaid à colorier (2 fiches, 54,90 €, DE), 1re pub TT 14/09 = origine probable de la vague « plaid à colorier » (Coach-319) → actives, inactives, J-90 + France « plaid à colorier » (exact, FR)
+- [ ] ⏳ **19/11** lightlyliving.shop — « Fiksjonsfølgeren » lampe de lecture tour de cou (1 fiche, 349 NOK, NO), 3 actives depuis le 20/10, 0 inactive (lot n°310) ; France : malampedelecture.com depuis le 08/11 ; ⚠️ faible
+- [x] ⚠️ **#36 VALIDÉ 10/11 08h51** (petit annonceur, valeur perçue faible) vevellae.com — trousse de toilette en filet qui tient debout (Coach-323, lot n°311)
+- [ ] ⏳ **03/12** (4 actives depuis le 03/11, 22 inactives depuis le 28/09 = ratio dépassé, lot n°312) czystyfotel.pl — « Ochronny Ręcznik na Fotel » serviette de protection pour siège de voiture (1 fiche, 189 PLN, PL), 1re pub TT vers le 12/10 (Coach-325) → actives, inactives, J-90 + France « housse serviette siège voiture »
+- [ ] ⏳ **17/11** (boutique fermée par mot de passe le 10/11 ; Bloomie Blankets US ne compte pas, règle du 08/11) floreal.site — « Floréal™ – le bouquet qui devient plaid » (couverture roulée en bouquet de roses, 64,99 €, BE), 8 actives depuis le 07/10, 0 avant J-90, anti-Proof 0, FR : plaidamour.com 1 pub depuis le 09/10 ; AE 14,89 € (×4,4) ; **⚠️ boutique fermée par mot de passe le 10/11** → vérifier la réouverture (lots n°314-315)
+- [x] ⚠️ **#37 VALIDÉ 10/11 09h47** (France : Karvo installé depuis le 16/02 = copie déconseillée) shop-curent.com — aiguiseur de couteaux à rouleau diamant (Coach-334, lots n°317-318)
+- [ ] ⏳ **05/12** thesnoovie.com — plaid à colorier premium (149,95 USD), 45 actives depuis le 05/11, 224 inactives depuis le 09/09 (lot n°317)
+- [x] ✅ **#38 VALIDÉ 10/11 09h52** zarvanti.com — selle de vélo imprimée en 3D carbone, 179,90 € (Coach-335, lots n°319-320)
+- [ ] ⏳ **20/11** patapow.fr — « Le Harnais Anti-Traction spécial Golden » (89 €, FR), 682 actives depuis le 21/10 via advertoriaux par race, 611 inactives depuis le 07/10 (lot n°319)
+- [ ] ⏳ **07/12** kedino.com — tableau à dessin lumineux pour enfants (mono-produit, site FR /fr-fr/), 48 actives toutes du 07/11, 11 inactives depuis le 22/09 (lot n°322)
+- [ ] ⏳ **15/11** 3dpenofficial.com — stylo 3D enfants, 27 actives depuis le 16/10, 170 inactives depuis le 09/10 (ratio dépassé, lot n°322)
+- [ ] ⏳ **02/12** prettypaw.de — « Aqua Sense » fontaine sans fil à détecteur pour chat (59,99 €, DE, gamme de 8 fiches), 94 actives toutes du 02/11, 277 inactives depuis le 09/09 (Coach-337, lot n°323)
+- [ ] ⏳ **17/11** miyego.com — « The Weighted Sleep Mask » masque de sommeil lesté (29,90 €, mono-produit, HU / CZ / SK), 73 actives depuis le 12/10, 274 inactives depuis le 20/09 (ratio 3,75 ×, lot n°324) → revoir le ratio + France « masque de sommeil lesté »
+- [x] ⚠️ **#39 VALIDÉ 10/11 10h16** (marge ×2,5 au prix UK) honie.co.uk — coussin de selle de moto en gel alvéolé (Coach-339, lot n°325)
+- [x] ❌ 10/11 10h31 (16 actives depuis le 28/10, 128 inactives) uniquelyshopped.shop — « LifeGrip™ » poignée d'appui pour sortir de la voiture (33,95 USD, 3 fiches), 21 pubs TT (Coach-340) ; ⚠️ faible
+- [x] (traité le 10/11, lot n°326) benchmarkgolf.com — « Golf At Home » simulateur d'entraînement au swing sans balle (107,95 USD), 3 223 pubs TT (Coach-341)
+- [x] (traité le 10/11, lot n°326) stixofficial.com — refroidisseur de vin en inox (29,99 €, IT, 3 fiches), 28 pubs TT (Coach-341)
+- [x] ❌ **#40 RETIRÉ 10/11 12h10** (même page « Golf Daddy » que golfdaddy.com, pubs depuis le 15/11/2024 = pas Early) — ex-VALIDÉ 10/11 10h30** (appli propriétaire, concurrent arrivé en FR le 09/11) benchmarkgolf.com — tapis de golf à trace de swing (Coach-341, lots n°326-327)
+- [ ] ⏳ **25/11** stixofficial.com — refroidisseur de vin en inox (IT), 30 actives depuis le 26/10 (lot n°326)
+- [ ] ⏳ **20/11** voltamoves.com — corde à sauter à perles (39,95 €, NL), 15 actives depuis le 09/10, 52 inactives depuis le 26/09 (ratio 3,5 ×), France 0 (delta n°74, lot n°331)
+- [ ] ⏳ **21/11** lilliespetshop.com — peluches de fouille pour chien « Jam » (NL), 21 actives depuis le 22/10, 42 inactives depuis le 07/10 (Coach-343, lot n°332)
+- [x] ℹ️ 10/11 11h05 mikagitools.com — aiguiseur à rouleau (NL, 59,95 €), 18 actives depuis le 17/09 = alternative en euros au #37 shop-curent.com (lot n°332)
+- [ ] ⏳ **17/11** flayo.co.uk — « Flayo Reflex+ Challenge » (24,99 GBP, 1 fiche, produit à identifier), 21 actives depuis le 11/10 (lot n°333) → inactives + J-90 + photo
+- [x] ⚠️ **#41 VALIDÉ 10/11 11h15** (petit annonceur, sourcing à préciser) thetechcollective-store.myshopify.com — 4×4 RC caméra FPV « TrailView » (Coach-343, lots n°334-335)
+- [x] ❌ 10/11 11h44 (pubs depuis le 13/07 = > 3 mois, ratio dépassé, marge < ×3) thermalboxstore.com — « The Self-Heating Lunch Box » boîte repas chauffante sans fil (49,99 GBP, UK, 2 fiches) (Coach-344)
+- [ ] ⏳ **08/12** trysteadystep.com — bandes antidérapantes pour escaliers « SteadyStep SoftGrip » (99,95 AUD), 11 actives depuis le 08/11 (delta n°75, lot n°338)
+- [x] ⚠️ **#42 VALIDÉ 10/11 12h30** (marge ×2,3-2,5, hiver en France) pressureaus.com — nettoyeur haute pression sans fil 48V (Coach-348, lots n°342-343)
+- [ ] ⏳ **21/11** eclire.com — siège auto pour chien (FR), 4 pubs depuis le 22/10 (lot n°345)
+- [ ] ⏳ **28/11** staey.fr — siège auto pour chien (FR), 9 pubs depuis le 29/10 (lot n°345)
+- [x] 10/11 12h37 ❌ waggingrightsshop.com (marque WaggingRights en pub depuis le 25/09/2025) · ❌ agebay.com (généraliste, pubs coupées)
+- [ ] ⏳ **24/11** taciti.store — pommeau de douche filtrant (ES, 59,99 €), 89 actives toutes depuis le 25/10, 0 active avant J-30 au 10/11 (Coach-349)
+- [x] 10/11 12h45 ❌ kylsson.com (hiver neigeux) · ❌ braciaberek.pl (livres de marque PL)
+- [x] 10/11 12h58 ⚠️ **VALIDÉ #43** barbaras-laden.de — pot de versets bibliques (DE, 34,90 €), 389 actives depuis le 05/10 ; FR : leboria.com (09/11) = preuve ; ⚠️ version française à faire imprimer
+- [ ] ⏳ **09/12** leboria.com — bocal de versets bibliques (FR), 5 pubs depuis le 09/11 (lot n°347)
+- [x] 10/11 13h05 ⚠️ **VALIDÉ #44** filmoco.com — appareil photo rétro porte-clés (GB), 10 actives depuis le 05/10, FR vide, ⚠️ marge ×2,3 et petit annonceur
+- [ ] 🟡 kolyoklab.hu — jeu d'engrenages électrique pour enfants (HU) : Meta OK le 10/11 (18 actives depuis le 30/09, 41 inactives, FR vide) → **sourcing à trouver** (recherche par image)
+- [x] 10/11 13h05 ❌ waveatmos.com · oddhand.shop · hantino.se · carvature-automotive.com · ⏳ renergias.es (pubs trop récentes)
+- [ ] ⏳ **29/11** relvay.com — coussin de siège gel en nid d'abeille pour la voiture, 29 actives depuis le 30/10 (Coach-353)
+- [ ] ⏳ **02/12** kovairo.com — « AirMini Pro », 8 actives depuis le 02/11 (Coach-353)
+- [ ] ⏳ **06/12** thedeltagrip.com — poignée de tirage pour poulie de musculation, 10 actives depuis le 06/11 (Coach-353)
+- [x] 10/11 13h16 ❌ shinebright.au (3 pubs) · yakamire.com (4 pubs) — trop petits

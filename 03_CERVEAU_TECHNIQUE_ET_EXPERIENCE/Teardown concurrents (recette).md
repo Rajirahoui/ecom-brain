@@ -21,7 +21,7 @@ aliases:
 
 ## 0. Règles transverses (avant de scraper quoi que ce soit)
 
-1. **On adapte des structures, on ne contrefait pas.** Ordre de sections, mécanique d'offre, concept de carousel = adaptables. Textes copiés mot à mot, images d'autrui, logo/nom approchant = contrefaçon, gate HALAL, interdit.
+1. **On adapte des structures, on ne contrefait pas.** Ordre de sections, mécanique d'offre, concept de carousel = adaptables. Textes copiés mot à mot, images d'autrui, logo/nom approchant = contrefaçon, interdit.
 2. **On note les patterns de preuve sociale, on n'en invente jamais.** Voir 10 concurrents afficher 4,8★ ne nous autorise aucun avis tant qu'on n'en a pas de vrais.
 3. **Mécaniques d'urgence relevées ≠ adoptées.** Compteurs et stocks mensongers sont notés comme pattern marché puis rejetés — seule l'urgence réelle passe le gate.
 4. **Anti-ban Playwright** (soft-ban Google déjà subi) : 8-15 s entre requêtes SERP · max ~10 requêtes SERP par pays par session · consentement accepté une fois par session · arrêt immédiat si captcha → on repasse plus tard, on ne force pas.
@@ -86,7 +86,7 @@ Sur l'ensemble FR (10 complets) + international (≤15 légers) :
 
 | Fréquence du pattern | Statut | Décision |
 |---|---|---|
-| ≥ 6/10 FR | **standard marché** | adopté au blueprint (sauf conflit HALAL/Brand) |
+| ≥ 6/10 FR | **standard marché** | adopté au blueprint (sauf conflit Brand) |
 | 3-5/10 FR | courant | arbitré au blueprint selon le BRIEF |
 | ≤ 2/10 FR | différenciateur | évalué : avantage réel ou bizarrerie ? |
 | International `<10% FR` uniquement | **inédit en France** | candidat prioritaire à l'adaptation |
@@ -106,7 +106,7 @@ Même logique pour les carousels : structures récurrentes (ex. hook problème �
 - `Brief carousels.md` — structures gagnantes + textes types + angles, consommé à l'étape 9.
 - `screenshots/` — preuves datées.
 
-**Génération des carousels de NOTRE produit (étape 9, pas ici)** : Raji choisit 2-3 concepts dans `Brief carousels.md` → génération `nanobanana` avec notre produit, slide par slide selon la structure choisie — **gate HALAL sur chaque image : zéro visage d'homme visible, aucune femme, produit fidèle**, zéro claim inventé sur les textes. Rien ne se génère avant le choix de Raji.
+**Génération des carousels de NOTRE produit (étape 9, pas ici)** : Raji choisit 2-3 concepts dans `Brief carousels.md` → génération `nanobanana` avec notre produit, slide par slide selon la structure choisie — **contrôle sur chaque image : produit fidèle**, zéro claim inventé sur les textes. Rien ne se génère avant le choix de Raji.
 
 ## 7. Definition of done
 

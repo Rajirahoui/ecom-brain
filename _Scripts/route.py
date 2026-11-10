@@ -36,7 +36,7 @@ LONGUEUR_MIN = 3
 # Au-dela, on noie la reponse au lieu de la router.
 MAX_ROUTES = 3
 
-MODES = {"3A": "OPERATIONNEL", "3B": "INTELLIGENCE", "3C": "ATELIER"}
+MODES = {"3A": "OPERATIONNEL", "3B": "INTELLIGENCE", "3C": "ATELIER", "3D": "ETUDES"}
 
 PRE_VOL = (
     "construire ce qui n'existe pas -> `superpowers:brainstorming` "
@@ -92,7 +92,7 @@ def charger_routes(chemin: Path | None = None) -> list[Route]:
     entetes: list[str] = []
 
     for ligne in bloc.splitlines():
-        titre = re.match(r"^###\s+(3[ABC])\.", ligne)
+        titre = re.match(r"^###\s+(3[A-D])\.", ligne)
         if titre:
             mode = MODES[titre.group(1)]
             entetes = []
@@ -180,7 +180,7 @@ def depuis_hook(charge: str) -> str:
 def lint() -> int:
     routes = charger_routes()
     print(f"{len(routes)} routes chargees depuis {SOURCE.name}")
-    for mode in ("OPERATIONNEL", "INTELLIGENCE", "ATELIER"):
+    for mode in ("OPERATIONNEL", "INTELLIGENCE", "ATELIER", "ETUDES"):
         n = sum(1 for r in routes if r.mode == mode)
         print(f"  {mode:<13} {n:>2} routes")
 

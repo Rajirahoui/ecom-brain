@@ -55,7 +55,7 @@ def main(chemin: str):
     bloc.append("")
     bloc.append("> OCR automatique : lecture machine, non relue. Les valeurs restent "
                 "**declaratives** — ce que le vendeur affirme. Rien ne passe dans une "
-                "fiche produit sans recoupement (gate HALAL).")
+                "fiche produit sans recoupement.")
     (d / "fiche.md").write_text(md.rstrip() + "\n" + "\n".join(bloc) + "\n", encoding="utf-8")
     print(f"{d.name}: {len(textes)} image(s) avec texte, {len(mesures)} mesure(s)")
 

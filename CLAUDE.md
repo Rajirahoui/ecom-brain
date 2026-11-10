@@ -22,19 +22,20 @@ Deux gestes, dans cet ordre, avant toute action : **réfléchir** (pré-vol), pu
 
 Détail et cas limites : `00_CERVEAU_MERE/00_Orchestrateur` § 2. **Un gate ne rattrape jamais un pré-vol sauté.**
 
-### 2. Mode — trois, jamais plus
+### 2. Mode — quatre, jamais plus
 
 | Mode | Quand | Piloté par | Touche |
 |---|---|---|---|
 | **OPÉRATIONNEL** (défaut) | un store avance : "nouvelle niche", brief, offre, design, copy, build, SEO, ship, lancement, "où en sommes-nous" | `00_CERVEAU_MERE/00_Orchestrateur.md` § 3A → `📖 PLAYBOOK.md` + le cerveau de l'étape | Niches/, DASHBOARD, Shopify (MCP) |
 | **INTELLIGENCE** (wiki) | une connaissance entre ou sort : ingest · query · lint · transcribe · concept-extract · une URL ou un fichier déposé · "qu'est-ce qu'on sait sur X" | § 3B → **[[wiki/_SCHEMA]]** (couches, conventions, opérations, règles) + `wiki/index.md` | wiki/, raw/ |
 | **ATELIER** (outillage) | ni l'un ni l'autre : un script, le graph, une permission, le routage lui-même, la mémoire, un commit | § 3C → `_Systeme/00_Outillage` + `_Scripts/` | `_Scripts/`, `_Systeme/`, `.claude/`, racine |
+| **ÉTUDES** (cours) | un cours de Raji entre ou se révise : notes déposées, "apprends-moi", "fais-moi réviser", un examen approche | § 3D → `06_ETUDES/00_Cerveau ETUDES.md` + `06_ETUDES/01_Methode.md` | `06_ETUDES/`, `raw/cours/` |
 
-**Règle de routing :** *crée / optimise / lance un store* → OPÉRATIONNEL · *capture / synthétise / rappelle une connaissance* → INTELLIGENCE · *répare ou améliore la machine qui fait les deux* → ATELIER. Si ambigu entre les deux premiers : faire la tâche opé, puis **déposer passivement** une note dans le wiki.
+**Règle de routing :** *crée / optimise / lance un store* → OPÉRATIONNEL · *capture / synthétise / rappelle une connaissance* → INTELLIGENCE · *répare ou améliore la machine qui fait les deux* → ATELIER · *un cours, des notes, une révision* → ÉTUDES. Si ambigu entre les deux premiers : faire la tâche opé, puis **déposer passivement** une note dans le wiki.
 
 ### 3. Ligne de route — l'unique table de dispatch
 
-Signal → étape → pilote → **skills exacts** → gate : `00_CERVEAU_MERE/00_Orchestrateur` § 3 (trois tables, une par mode). Elle est aussi lue par `_Scripts/route.py`, qui injecte la ligne qui matche au début de chaque prompt. Aucune route ne s'écrit ailleurs.
+Signal → étape → pilote → **skills exacts** → gate : `00_CERVEAU_MERE/00_Orchestrateur` § 3 (quatre tables, une par mode). Elle est aussi lue par `_Scripts/route.py`, qui injecte la ligne qui matche au début de chaque prompt. Aucune route ne s'écrit ailleurs.
 
 > [!note] Lire [[wiki/_SCHEMA]] dès qu'on entre en mode INTELLIGENCE
 > Tout le mode y vit — layout, frontmatter, les 7 opérations, labels de confiance, formats. Il est hors de ce fichier exprès : une session opérationnelle ne le charge jamais.
@@ -46,7 +47,7 @@ Les cerveaux ne sont **pas des pairs à plat**. Un cerveau mère au-dessus, cinq
 ```
                     CLAUDE.md  ← constitution (ce fichier)
                         │
-              00_CERVEAU_MERE  ← contexte global + gates (HALAL, SHIP GATE)
+              00_CERVEAU_MERE  ← contexte global + SHIP GATE
        [[00_CERVEAU_MERE/00_Orchestrateur]]  ← CHEF : route, arbitre, tient le fil
                         │  délègue selon l'étape (PLAYBOOK)
    ┌──────────┬─────────┼─────────┬──────────┐
@@ -57,8 +58,8 @@ INTENTION  CRÉATION  TECHNIQUE  NICHE     META ADS
            d'artefact : produit le BRIEF, que les autres CONSOMMENT)
 ```
 
-- **[[00_CERVEAU_MERE/00_Orchestrateur]]** = le chef opérationnel. Il ne produit aucun livrable : il route la demande (mode + étape + cerveau), pose les gates au bon moment, arbitre les conflits (ordre d'autorité **HALAL > Brand > CRO > SEO > Perf**) et tient le fil de session. Il **pointe**, il ne récite pas.
-- **Le Cerveau Mère porte ce qui ne change pas d'une niche à l'autre** : identité de marque, catalogue consolidé, stratégie, et les deux gates. Un cerveau spécialisé qui contredit le Cerveau Mère a tort par définition.
+- **[[00_CERVEAU_MERE/00_Orchestrateur]]** = le chef opérationnel. Il ne produit aucun livrable : il route la demande (mode + étape + cerveau), pose les gates au bon moment, arbitre les conflits (ordre d'autorité **Brand > CRO > SEO > Perf**) et tient le fil de session. Il **pointe**, il ne récite pas.
+- **Le Cerveau Mère porte ce qui ne change pas d'une niche à l'autre** : identité de marque, catalogue consolidé, stratégie, et le SHIP GATE. Un cerveau spécialisé qui contredit le Cerveau Mère a tort par définition.
 - **persona** (dans `02`) reste la **racine d'artefact** (produit le BRIEF) — distinct du contrôle : la racine dit *quoi*, le chef dit *qui agit quand*.
 - **Contexte confiné** : chaque cerveau travaille avec ses propres fichiers. Une donnée ultra-spécifique reste dans son cerveau, elle ne remonte pas alourdir le Cerveau Mère. C'est ce qui évite qu'une session doive tout charger pour agir.
 - **Skills propres vs partagés** : un skill peut appartenir à un seul cerveau (`ui-ux-pro-max` → `03`) ou être partagé (`marketing-skills:marketing-psychology` → `02` + `04`). Répartition dans `_Systeme/Skills — carte d'intégration` ; pour un partagé, on passe le contexte du cerveau appelant.
@@ -71,7 +72,7 @@ INTENTION  CRÉATION  TECHNIQUE  NICHE     META ADS
 | La route d'une demande (signal → étape → pilote → skills → gate) | `00_CERVEAU_MERE/00_Orchestrateur` § 3 | ici, la carte skills, le PLAYBOOK |
 | La méthode (le pipeline usine, l'ordre des étapes) | `📖 PLAYBOOK.md` | wiki |
 | L'expertise ET les recettes d'un cerveau (construire un persona, une offre, un design, une campagne…) | le dossier du **cerveau concerné** | PLAYBOOK/wiki |
-| Ce qui est vrai sur toutes les niches (entité juridique, refus, planchers, catalogue, stratégie, gates) | `00_CERVEAU_MERE/` | les cerveaux spécialisés |
+| Ce qui est vrai sur toutes les niches (entité juridique, refus, planchers, catalogue, stratégie, SHIP GATE) | `00_CERVEAU_MERE/` | les cerveaux spécialisés |
 | L'identité d'**une** marque (nom, mission, valeurs, positionnement, voix, promesse) | `BRIEF NICHE` § 0, méthode dans `02_CERVEAU_CREATION_ET_CONVERSION/marque.md` | 00_CERVEAU_MERE |
 | Outillage qui ne sert aucun cerveau en particulier (carte skills, recettes wiki/vidéo) | `_Systeme/` | cerveaux |
 | Intelligence cumulative (personas construits, teardowns concurrents, offres gagnantes, swipe copy, fournisseurs, patterns CRO) | `wiki/` | les cerveaux |
@@ -79,6 +80,7 @@ INTENTION  CRÉATION  TECHNIQUE  NICHE     META ADS
 | État d'une niche (statut, étape, store, métriques) | frontmatter de `Niches/<niche>/_index.md` (rendu live par `Niches/Niches.base`) | table markdown recopiée |
 | Tracker vivant (vue d'ensemble + Prochaine action + log) | `🗂️ DASHBOARD.md` (embarque la Base) | wiki/log |
 | Artefacts par niche (BRIEF NICHE rempli, blueprint, copy finale) | `Niches/<niche>/` | les cerveaux |
+| Un cours de Raji (notes reconstituées, fiche, par cœur) | `06_ETUDES/<matiere>/` | wiki, cerveaux |
 | Routeur cross-session (pointeurs) | mémoire `~/.claude/.../memory/` | — |
 
 Test : *"quand est-ce que je fais ça ?"* → PLAYBOOK. *"comment je fais ça ?"* → le cerveau qui l'exécute. *"vrai sur toutes les niches ?"* → 00_CERVEAU_MERE. *"connaissance qui grandit à mesure qu'on apprend"* → wiki. *"produit d'une niche précise"* → Niches/.
@@ -96,7 +98,7 @@ Schéma (template complet : [[02_CERVEAU_CREATION_ET_CONVERSION/BRIEF NICHE (tem
 
 ```yaml
 niche / produit
-marque:         nom + domaine, mission (étroite), valeurs (5 max, 3 viennent du gate),
+marque:         nom + domaine, mission (étroite), valeurs (5 max),
                 positionnement + anti-positionnement, voix, promesse (délai DÉCOMPOSÉ)
 persona:        démo, psycho, journée type, douleurs, désirs, objections, vocabulaire exact, où il traîne
 awareness:      niveau de conscience (Schwartz) + sophistication du marché
@@ -121,18 +123,8 @@ Une niche = une passe complète du pipeline. Reprise de session : "où en sommes
 ## 🚦 SHIP GATE (transverse, obligatoire)
 
 > [!warning] Aucun store ne passe live sans la checklist `00_CERVEAU_MERE/05_SHIP GATE`, dans cet ordre
-> **HALAL (veto) → Brand (confiance) → CRO (convertit) → SEO (trafic) → Perf (vitesse).**
+> **Brand (confiance) → CRO (convertit) → SEO (trafic) → Perf (vitesse).**
 > Un critère rate → on ne publie pas. Le gate est **intégré au build** (étapes 4-7), pas seulement vérifié à la fin. C'est aussi l'ordre d'arbitrage du chef ([[00_CERVEAU_MERE/00_Orchestrateur]] §4).
-
-## ☪️ GATE HALAL — Bai Salam (transverse, veto absolu)
-
-> [!danger] Veto absolu — une condition manque, on ne publie pas
-> Tout store/produit passe `00_CERVEAU_MERE/04_Conformité HALAL` :
-> - produit licite · pas de contrefaçon · description vraie (état, matière, origine)
-> - **zéro chiffre/avis/témoignage inventé**
-> - **zéro fausse urgence ni fausse rareté** (compteurs bidons, stocks mensongers = mensonge = interdit)
-> - **zéro visage d'homme visible** + **aucune femme** sur les images
-> - délai annoncé ≤ 30 j + respecté · transparence dropshipping/sur-commande · paiement intégral · fournisseur fiable
 
 ## 🔁 ANTI-DOUBLON (transverse)
 
@@ -157,22 +149,26 @@ Ecom Brain/
 │   ├── 01_Constantes_Operateur.md ← entité juridique, refus, planchers — ce qui ne change JAMAIS
 │   ├── 02_Catalogue_Produits.md ← catalogue consolidé toutes niches
 │   ├── 03_Strategie_Generale.md ← objectifs, marchés, critères d'arrêt d'une niche
-│   ├── 04_Conformité HALAL.md   ← VETO ABSOLU (transverse)
-│   └── 05_SHIP GATE.md          ← aucun store live sans 5/5 (transverse)
+│   └── 05_SHIP GATE.md          ← aucun store live sans 4/4 (transverse)
 │
 ├── 01_CERVEAU_INTENTION_ET_VEILLE/   ← capte la demande QUI EXISTE (SEO · GEO · Google Ads)
 ├── 02_CERVEAU_CREATION_ET_CONVERSION/← persona (RACINE : produit le BRIEF) · offres · copy
 ├── 03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/← design · build Shopify MCP · tokens · perf
 ├── 04_CERVEAU_NICHE_ET_SOURCING/     ← FILTRE AMONT : valide par canal · sourcing · marges
-├── 05_CERVEAU_META_ADS/              ← crée la demande par INTERRUPTION (Meta/TikTok)
+├── 05_CERVEAU_META_ADS/              ← crée la demande par INTERRUPTION (Meta) · ex-vault Obsidian Meta, méthode Qamar v2 (fusion du 2026-11-10)
+├── 06_ETUDES/                        ← HORS PIPELINE : les cours de Raji, un dossier par matière
 │
-├── _Systeme/                ← ne sert aucun cerveau en particulier (carte skills, recettes wiki/vidéo)
+├── _Systeme/                ← ne sert aucun cerveau en particulier (carte skills, recettes wiki/vidéo, synchro multi-PC)
 ├── _Scripts/                ← automatisation versionnée (transcribe.sh, srt2md.py, relink.py)
 ├── Niches/                  ← un dossier par niche + Niches.base (tracker live)
 │   └── <niche>/_index.md    ← record card (frontmatter = source de l'état, lu par la Base)
 ├── raw/                     ← sources immuables (intelligence) · `raw/transcripts/` = vidéos transcrites
+│   └── cours/               ← dépôts bruts des cours — IMMUABLE
 └── wiki/                    ← base de connaissance générée (intelligence) + `wiki/_gabarits/`
 ```
+
+> [!note] Deux PC, un vault — depuis le 2026-11-10
+> Le Mac et le PC Windows travaillent tous les deux dans Ecom Brain. Synchro automatique par GitHub (hooks → `_Scripts/sync-git.sh`) : pull à l'ouverture de session, push en fin de réponse. Jamais le même passage du même fichier sur les deux PC en même temps. Détail et mise en route : `_Systeme/Synchro multi-PC (GitHub)`.
 
 **Deux axes, pas un seul.** Les dossiers disent **QUI** agit (le cerveau) ; le `📖 PLAYBOOK.md` dit **QUAND** (l'étape). Les deux se croisent :
 
@@ -213,7 +209,7 @@ Ecom Brain/
 Ces quatre-là valent sur **tous** les stores, à toutes les étapes. Le reste de la manœuvre MCP (outils dédiés puis GraphQL, création du store, thème, analytics) vit dans `03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Configuration_Shopify/Recette build Shopify (MCP)` et se lit au moment du build.
 
 - **Une niche = un store.** `switch-shop` puis `get-shop-info` **avant toute écriture** — le mapping niche ↔ store vit dans `🗂️ DASHBOARD.md`, nulle part ailleurs.
-- **Mode brouillon par défaut.** Produits en `DRAFT`, store sous mot de passe. Le passage en `ACTIVE` se fait à l'étape 8, après SHIP GATE 5/5 et GO de Raji.
+- **Mode brouillon par défaut.** Produits en `DRAFT`, store sous mot de passe. Le passage en `ACTIVE` se fait à l'étape 8, après SHIP GATE 4/4 et GO de Raji.
 - **Marché FR/EU.** Français, prix TTC, mentions légales, CGV, rétractation 14 j, RGPD.
 - **Tout retour d'expérience remonte au wiki.** `run-analytics-query` après lancement → `raw/` → ingest. Le store N+1 part plus intelligent que le N.
 
@@ -224,4 +220,4 @@ Chaque cerveau **orchestre des skills existants** au lieu de réinventer. Deux f
 - **Skills de méthode** (`superpowers:*`) — ils décident *comment* on travaille, et passent **avant** l'étape. Table de pré-vol ci-dessus, détail dans `00_CERVEAU_MERE/00_Orchestrateur` § 2.
 - **Skills d'exécution** (marketing, seo, shopify, ui-ux, obsidian…) — ils font le travail spécialisé *dans* une étape. Quel skill à quelle étape : les tables `00_Orchestrateur` § 3 · pourquoi et comment l'appeler : `_Systeme/Skills — carte d'intégration`.
 
-Constante quel que soit le skill : **carrousels produit** via `03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Design_et_UX/Recette carrousel produit (img2img ChatGPT)` (réf concurrent + produit réel, 1 chat par produit) ; **autres visuels** (bannières, sections, créas ads) via `mcp nanobanana`. Dans les deux cas **règles halal appliquées** (zéro visage d'homme visible, aucune femme). Tout output d'un skill passe le gate HALAL avant d'entrer dans un livrable — les skills marketing génériques proposent volontiers fausse urgence et faux avis.
+Constante quel que soit le skill : **carrousels produit** via `03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Design_et_UX/Recette carrousel produit (img2img ChatGPT)` (réf concurrent + produit réel, 1 chat par produit) ; **autres visuels** (bannières, sections, créas ads) via `mcp nanobanana`.

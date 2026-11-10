@@ -66,9 +66,9 @@ Ceux-là ne se devinent pas — ils viennent du moteur, pas du style.
 7. **`include` est déprécié** — `{% render %}` uniquement.
 8. **Un seul `{% stylesheet %}` et un seul `{% javascript %}` par fichier** — le second lève une erreur.
 
-## 4. HALAL dans le code — où le mensonge s'écrit physiquement
+## 4. Interdits dans le code — où le mensonge s'écrit physiquement
 
-C'est la section qui justifie ce fichier. Les interdits du gate ne sont pas abstraits : ils ont une forme en Liquid, et c'est presque toujours la solution la plus facile à écrire.
+C'est la section qui justifie ce fichier. Les interdits ne sont pas abstraits : ils ont une forme en Liquid, et c'est presque toujours la solution la plus facile à écrire.
 
 | Interdit | La forme qu'il prend en code | Ce qu'on fait à la place |
 |---|---|---|
@@ -76,7 +76,7 @@ C'est la section qui justifie ce fichier. Les interdits du gate ne sont pas abst
 | **Fausse rareté** | `{% assign stock = 7 %}` codé en dur ; « plus que X en stock » affiché sans lire `variant.inventory_quantity` | afficher l'inventaire **réel** via `variant.inventory_quantity`, ou ne rien afficher |
 | **Prix barré fictif** | `compare_at_price` renseigné dans l'admin sans que ce prix ait été pratiqué | `{% if variant.compare_at_price > variant.price %}` **seulement** si le prix de référence a réellement été appliqué, avec sa période |
 | **Faux avis** | metafield `reviews` peuplé à la main, `{% for review in section.settings.fake_reviews %}` | pas de bloc avis sur un store neuf. Assumer l'absence : c'est licite et ça se dit |
-| **Image interdite** | `image_picker` dont le visuel par défaut montre un visage ; `placeholder_svg_tag` figuratif | produit seul, mains, plans d'objet. **Zéro visage d'homme, aucune femme** — filtrer avant l'upload, pas après |
+| **Image trompeuse** | `image_picker` dont le visuel par défaut ne montre pas le produit ; `placeholder_svg_tag` figuratif | produit réel, plans d'objet — filtrer avant l'upload, pas après |
 | **Délai flou** | `{{ 'shipping.fast' | t }}` = « livraison rapide » | délai **décomposé** et constaté : traitement + acheminement. Voir `01_CERVEAU_INTENTION_ET_VEILLE/Google_Ads_Search_PMax/Merchant_Center_et_Flux_Produit` |
 
 > [!danger] Le test du code
@@ -104,7 +104,7 @@ La documentation officielle le dit mot pour mot : « **These variations aren't i
 1. **Mention dropshipping / sur-commande** présente dans l'e-mail de confirmation.
 2. **Délai annoncé décomposé** (traitement + acheminement), identique au mot près à la page Livraison et au flux Merchant Center.
 3. **Zéro promesse ajoutée** par l'e-mail que le store ne fait pas — un « livraison express » de template par défaut est une promesse que personne n'a validée.
-4. **Aucune image interdite** dans les en-têtes d'e-mail : mêmes règles que partout, zéro visage d'homme, aucune femme.
+4. **Aucune image trompeuse** dans les en-têtes d'e-mail : mêmes règles que partout.
 
 Les templates par défaut de Shopify sont rédigés pour un marchand qui expédie lui-même. Ils sont donc **faux par défaut** dans un modèle dropshipping : ils se relisent et se réécrivent, ils ne se laissent pas tels quels.
 

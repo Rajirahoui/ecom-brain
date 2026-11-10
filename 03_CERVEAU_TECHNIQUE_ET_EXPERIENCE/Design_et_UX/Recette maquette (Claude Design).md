@@ -63,7 +63,7 @@ Il impose une racine fluide : `width: 100%; max-width: 1440px; margin: 0 auto` e
 Un teardown sert à prendre une **structure**, pas un texte ni une pratique. Deux lignes rouges, dans les deux cas non négociables :
 
 - **Le texte d'un autre.** Une reformulation trop proche compte. Repéré et réécrit sur luminaires : un hero disait « pour ce que le temps leur fait » quand la référence écrivait « des matériaux que le temps sublime ». Motif : `00_CERVEAU_MERE/01_Constantes_Operateur` § 2 bis axe 2 — c'est le travail d'un autre, que ça se voie ou non.
-- **Les leviers interdits**, même quand ils font la conversion du modèle : prix barré et « Économisez X € », badge de remise permanent, compte à rebours, notes et témoignages sans client. Ils tombent sous `00_CERVEAU_MERE/04_Conformité HALAL` et sous la directive Omnibus.
+- **Les leviers interdits**, même quand ils font la conversion du modèle : prix barré et « Économisez X € », badge de remise permanent, compte à rebours, notes et témoignages sans client. Ils tombent sous la directive Omnibus.
 
 Ce qui les remplace, et qui a tenu : une section **Engagements** qui écrit les pratiques qu'on s'interdit, un emplacement d'avis **vide et assumé**, et la **garantie légale de conformité** (2 ans, France comme Belgique) au lieu d'une garantie commerciale non souscrite.
 

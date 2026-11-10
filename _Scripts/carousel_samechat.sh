@@ -18,7 +18,7 @@
 #         (setFiles d'abord ; refus Chrome -> drag & drop depuis le Finder, secours validé Vinted).
 #      b. Envoyer le prompt double LOCK (gabarit dans la recette) — cover validée en 3e réf si dérive décor.
 #      c. Attendre la fin de génération, télécharger le rendu dans <dossier_sortie>.
-#      d. PAUSE QC : fidélité produit + continuité décor + halal. Rejet -> régénérer, on n'avance pas.
+#      d. PAUSE QC : fidélité produit + continuité décor. Rejet -> régénérer, on n'avance pas.
 #   3. Cadence humaine (pas de rafale), un seul compte, jamais deux produits en parallèle.
 #
 # GARDE-FOUS (repris de la recette, à coder, pas seulement à lire) :

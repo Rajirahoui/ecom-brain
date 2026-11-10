@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vocab séries</title>
+  <link rel="stylesheet" href="sidepanel.css">
+</head>
+<body>
+  <header>
+    <h1>Vocab séries</h1>
+    <p id="statut">Démarrage…</p>
+  </header>
+  <button id="activer" type="button" hidden>⚡ Activer la traduction instantanée (une seule fois)</button>
+  <p id="bandeau" hidden></p>
+  <main>
+    <section id="courantes" aria-live="polite"></section>
+    <h2 id="titre-avant" hidden>Avant</h2>
+    <section id="avant"></section>
+  </main>
+  <footer>
+    <button id="exporter" type="button" disabled>Exporter l'épisode</button>
+    <p id="export"></p>
+  </footer>
+  <script src="lib/playback.js"></script>
+  <script src="lib/soustitres.js"></script>
+  <script src="lib/affichage.js"></script>
+  <script src="lib/voix.js"></script>
+  <script src="sidepanel.js"></script>
+</body>
+</html>

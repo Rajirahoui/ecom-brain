@@ -22,7 +22,7 @@ Une page lente ne se répare pas à la fin : elle se prévient au blueprint. Cha
 Deux règles de cadrage :
 
 1. **Mesurer, jamais supposer.** « Ça a l'air rapide » sur une fibre et un ordinateur récent ne dit rien de l'expérience réelle. Toute affirmation de performance dans ce système s'appuie sur une mesure datée.
-2. **La vitesse sert la vente, pas le score.** Optimiser le chiffre d'un outil en dégradant la lisibilité ou en supprimant une information légale est un échec, quel que soit le score obtenu. L'ordre d'arbitrage reste HALAL > Brand > CRO > SEO > Perf.
+2. **La vitesse sert la vente, pas le score.** Optimiser le chiffre d'un outil en dégradant la lisibilité ou en supprimant une information légale est un échec, quel que soit le score obtenu. L'ordre d'arbitrage reste Brand > CRO > SEO > Perf.
 
 ## 2. Core Web Vitals, traduits en langage boutique
 
@@ -111,7 +111,7 @@ Erreur classique à bannir : appliquer le chargement différé à l'image princi
 
 **Cohérence.** Les ratios et le traitement visuel sont ceux fixés dans [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Design_et_UX/Design tokens]] §images. Une image conforme au poids mais hors ratio casse le gate Brand.
 
-**Règles halal, rappelées ici parce qu'elles se vérifient au même moment** : aucun visage d'homme visible, aucune femme dans le cadre, produit jamais déformé ni embelli mensongèrement — y compris sur les images décoratives et les compressions agressives qui modifient la couleur réelle du produit.
+**Règle images, rappelée ici parce qu'elle se vérifie au même moment** : produit jamais déformé ni embelli mensongèrement — y compris sur les images décoratives et les compressions agressives qui modifient la couleur réelle du produit.
 
 ## 7. Polices
 
@@ -147,7 +147,7 @@ Tout se décide à **375 px de large**. Le desktop est une extension.
 | **Longueur de ligne** | 35 à 45 caractères sur mobile | au-delà, l'œil perd la ligne |
 | **Zone du pouce** | les actions principales dans la moitié basse de l'écran ; la navigation secondaire peut rester en haut | ce qui est en haut à gauche d'un grand téléphone est hors d'atteinte à une main |
 | **Barre d'achat collante** | sur la page produit, barre basse persistante : nom court + prix + bouton d'ajout. Hauteur réservée dès le rendu | le bouton d'achat reste accessible sans remonter, quel que soit le point de lecture |
-| **Contenu de la barre collante** | prix réel, variante sélectionnée, disponibilité vraie. **Aucun compteur, aucune mention de rareté non vérifiée** | interdit absolu : voir `00_CERVEAU_MERE/04_Conformité HALAL` |
+| **Contenu de la barre collante** | prix réel, variante sélectionnée, disponibilité vraie. **Aucun compteur, aucune mention de rareté non vérifiée** | interdit absolu : information non prouvable |
 | **Galerie produit** | défilement horizontal simple avec indicateur de position, sans lecture automatique | l'automatisme empêche de regarder l'image voulue |
 | **Menu** | cinq entrées maximum, accessible en un tap | un menu à tiroirs sur mobile est un menu qu'on n'ouvre pas |
 | **Formulaires** | une colonne, libellés visibles (jamais uniquement à l'intérieur du champ), remplissage automatique activé, clavier adapté au type de champ (numérique pour le code postal, courriel pour l'adresse) | chaque champ mal typé coûte une manipulation de clavier |
@@ -229,6 +229,6 @@ Un échec à l'une de ces six étapes est un correctif, pas une remarque.
 - [ ] Test au pouce §9 passé sur les six étapes, sur téléphone réel, bannière de consentement affichée puis refusée.
 - [ ] Barre d'achat collante en place, contenu strictement véridique, hauteur réservée.
 - [ ] Formulaires en une colonne, champs à 16 px minimum, remplissage automatique et clavier adaptés.
-- [ ] Frais de port et délai (≤ 30 jours) visibles avant l'écran de paiement.
+- [ ] Frais de port et délai réel visibles avant l'écran de paiement.
 - [ ] Console propre : aucune ressource cassée, aucune requête vers un domaine d'app absente.
 - [ ] Captures mobile et desktop archivées comme pièces du gate Perf ; écarts résiduels au budget documentés avec leur raison.

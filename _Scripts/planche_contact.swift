@@ -1,7 +1,6 @@
 // planche_contact.swift — assemble les images d'un dossier en une seule planche.
 //
-// Pourquoi : le gate HALAL impose de REGARDER chaque visuel avant publication
-// (aucune femme, aucun visage d'homme visible). Sept produits x six photos = 42
+// Pourquoi : on regarde chaque visuel avant publication. Sept produits x six photos = 42
 // lectures. Une planche par produit ramene ca a sept, sans rien sauter.
 //
 // Usage : swift _Scripts/planche_contact.swift <dossier> <sortie.png> [colonnes] [vignette]

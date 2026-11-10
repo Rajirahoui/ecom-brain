@@ -50,7 +50,7 @@ Ce cerveau **n'écrit pas la copy, ne fixe pas les prix, ne choisit pas la niche
 | BRIEF NICHE | `Niches/<niche>/BRIEF NICHE.md` | `direction_art` (mood, palette, références, **anti-références**) · objections · preuve disponible à J0 · angle · offre · prix psychologique |
 | Blueprint store | `Niches/<niche>/Blueprint store.md` | pages, sections ordonnées avec ID `[BP-...]`, tokens, mapping Shopify, budget perf |
 | Copy validée | `Niches/<niche>/Copy.md` | un bloc de texte par section du blueprint |
-| Visuels | `Niches/<niche>/assets/` | images conformes aux règles halal (voir `00_CERVEAU_MERE/04_Conformité HALAL`) |
+| Visuels | `Niches/<niche>/assets/` | images fidèles au produit réel |
 | Specs fournisseur | dossier niche | dimensions, matières, poids, délais **réels** — jamais arrondis vers le haut |
 
 **Sorties :**
@@ -74,13 +74,13 @@ Ce cerveau **n'écrit pas la copy, ne fixe pas les prix, ne choisit pas la niche
 | [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Design_et_UX/Design tokens]] | méthode | système de tokens 3 couches, dérivation palette 60-30-10, typo, spacing, mapping color schemes | pendant le blueprint, avant tout choix de couleur |
 | [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Design_et_UX/Recette maquette (Claude Design)]] | méthode | maquette cliquable avant tout Liquid : artboards `.dc.html`, rendu de contrôle et capture headless, les 5 pièges de mise en page qui coûtent une session, l'ordre de fiche validé, ce qu'on ne copie jamais à un concurrent |
 | [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Design_et_UX/Recette fiche fournisseur (Chrome CDP)]] | méthode | aspirer une fiche fournisseur AliExpress/Temu : toutes les photos en résolution max (galerie, variantes, description) **et** les specs en texte (`fiche.json` + `fiche.md`), un dossier par produit — Chrome réel piloté en CDP, `dl_product_images.mjs` | juste avant la recette carrousel : c'est elle qui fournit les vraies photos et les vraies caractéristiques |
-| [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Design_et_UX/Recette carrousel produit (img2img ChatGPT)]] | méthode | galerie produit calquée sur le carrousel du concurrent gagnant (nombre, ordre, types de slides — via teardown) : réfs téléchargées (`dl_gallery.sh`) + vraie photo produit, régénération ChatGPT img2img (1 produit = 1 chat, double LOCK), QC fidélité + halal | dès que le teardown a désigné les carrousels de référence, avant le build |
+| [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Design_et_UX/Recette carrousel produit (img2img ChatGPT)]] | méthode | galerie produit calquée sur le carrousel du concurrent gagnant (nombre, ordre, types de slides — via teardown) : réfs téléchargées (`dl_gallery.sh`) + vraie photo produit, régénération ChatGPT img2img (1 produit = 1 chat, double LOCK), QC fidélité | dès que le teardown a désigné les carrousels de référence, avant le build |
 | [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Design_et_UX/Optimisations_Vitesse_et_Mobile]] | méthode | Core Web Vitals appliqués à une boutique, budget de poids, méthode d'optimisation ordonnée, ergonomie mobile, mesure | au blueprint (budget) **et** avant le gate Perf (vérification) |
 | [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Configuration_Shopify/Recette build Shopify (MCP)]] | méthode | la recette d'exécution étape 6 : produits, collections, pages GraphQL, thème, réglages commerce, mode brouillon | étape 6, du début à la fin |
 | [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Configuration_Shopify/Compte_Shopify_et_Paiements]] | méthode | décisions de compte prises une fois et chères à défaire : plan, domaine, **paramétrage TVA**, processeurs de paiement et ce qui déclenche un blocage | à l'ouverture du store, avant tout build |
 | [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Design_et_UX/CRO_Panier_et_AB_Tests]] | méthode | panier (barre de progression, bumps, badges — **zéro compteur**), protocole d'A/B test valide, score Z, décision sur la **marge nette par visiteur**, lecture du parcours | après le lancement, dès qu'il y a du trafic |
 | [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Configuration_Shopify/Code_Theme_Liquid]] | méthode | écrire du `.liquid` sans casser le gate : anatomie du thème, les 8 pièges du moteur, **où le mensonge s'écrit physiquement en code**, tokens → CSS, budget de poids, a11y opposable, traductions | dès qu'une section ou un snippet sur mesure est décidé au blueprint |
-| [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Configuration_Shopify/Integrations_Apps]] | méthode | politique d'applications : coût caché, ordre de décision, catégories, interdits halal, désinstallation propre | dès qu'une fonctionnalité manque et que le réflexe « il y a une app » apparaît |
+| [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Configuration_Shopify/Integrations_Apps]] | méthode | politique d'applications : coût caché, ordre de décision, catégories, interdits, désinstallation propre | dès qu'une fonctionnalité manque et que le réflexe « il y a une app » apparaît |
 
 Ordre de lecture pour une niche neuve : `design` → `Design tokens` → `Blueprint store (template)` → `Optimisations_Vitesse_et_Mobile` (budget) → `Recette build Shopify (MCP)` → `Integrations_Apps` (uniquement si un besoin résiste au natif).
 
@@ -96,13 +96,13 @@ Rien de ce que ce cerveau construit n'est public avant validation. L'état de so
 | Domaine personnalisé | non branché tant que le store n'est pas validé | réglages domaines |
 | Codes promo | créés, avec date de fin réelle, non communiqués | date reportée au tracker |
 
-**Bascule live : étape 8 uniquement, après SHIP GATE 5/5 GO et GO explicite de Raji.** L'ordre d'arbitrage en cas de conflit reste HALAL > Brand > CRO > SEO > Perf : une optimisation de vitesse ne justifie jamais de retirer une mention légale, et un gain de conversion ne justifie jamais un mécanisme mensonger. La checklist complète vit dans `00_CERVEAU_MERE/05_SHIP GATE` ; les interdits absolus dans `00_CERVEAU_MERE/04_Conformité HALAL`.
+**Bascule live : étape 8 uniquement, après SHIP GATE 4/4 GO et GO explicite de Raji.** L'ordre d'arbitrage en cas de conflit reste Brand > CRO > SEO > Perf : une optimisation de vitesse ne justifie jamais de retirer une mention légale, et un gain de conversion ne justifie jamais un mécanisme mensonger. La checklist complète vit dans `00_CERVEAU_MERE/05_SHIP GATE` .
 
 Trois interdits permanents, applicables à tout ce que ce cerveau installe, code ou configure :
 
-1. **Zéro faux signal** : compteur de visiteurs, stock gonflé, compte à rebours qui se réinitialise, avis importés ou générés — techniquement triviaux, religieusement interdits, donc absents.
-2. **Zéro visage d'homme visible et aucune femme** sur les visuels du store, y compris les images de thème, les bannières et les favicons.
-3. **Zéro délai fantaisiste** : le délai affiché est celui que le fournisseur tient, ≤ 30 jours, visible avant l'achat.
+1. **Zéro faux signal** : compteur de visiteurs, stock gonflé, compte à rebours qui se réinitialise, avis importés ou générés — techniquement triviaux, mensongers, donc absents.
+2. **Zéro visuel trompeur** sur le store, y compris les images de thème, les bannières et les favicons.
+3. **Zéro délai fantaisiste** : le délai affiché est celui que le fournisseur tient, visible avant l'achat.
 
 ## 5. Contraintes FR/EU intégrées au build
 
@@ -112,7 +112,7 @@ Trois interdits permanents, applicables à tout ce que ce cerveau installe, code
 | Rétractation 14 jours | page politique de retour publiée et liée au footer + page produit | étape 6, pages GraphQL |
 | RGPD | bannière de consentement cookies fonctionnelle (refus aussi simple que l'acceptation), politique de confidentialité publiée, scripts de tracking conditionnés au consentement | étape 6 + gate Brand |
 | Mentions légales | identité de l'éditeur, hébergeur, contact — page dédiée | étape 6, pages GraphQL |
-| Transparence sur-commande | fonctionnement expliqué en clair sur la page livraison **et** la page produit | gate HALAL |
+| Transparence sur-commande | fonctionnement expliqué en clair sur la page livraison **et** la page produit | transparence acheteur |
 
 La bannière de consentement est aussi un sujet de performance : voir [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Design_et_UX/Optimisations_Vitesse_et_Mobile]] § dédié.
 

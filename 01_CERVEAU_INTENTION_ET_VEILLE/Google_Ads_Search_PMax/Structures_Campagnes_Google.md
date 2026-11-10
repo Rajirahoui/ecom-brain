@@ -183,7 +183,6 @@ Règles de patience :
 | Finance / revenus | aucune promesse de gain | « gagnez <n> € par mois » |
 | Cohérence annonce ↔ page | même offre, même prix, même délai des deux côtés | annonce qui promet ce que la page ne montre pas |
 | Assets / extensions | liens annexes vers des pages **réelles** (livraison, retours, guides) | extension pointant vers une page inexistante |
-| Visuels (Shopping, PMax) | produit seul, plan objet, mains, silhouette de dos sans visage | tout visage d'homme, toute présence féminine |
 
 > [!danger] Annonces responsives : le piège de la combinaison
 > Les annonces responsives assemblent automatiquement les titres et descriptions fournis. **Si une combinaison possible produit une phrase fausse, l'un des éléments ne doit pas exister.** Épingler ce qui doit toujours s'afficher (prix, délai réel), tester les combinaisons, et ne jamais laisser l'algorithme composer une promesse que le store ne tient pas. Une machine qui assemble n'excuse pas un mensonge.
@@ -236,7 +235,7 @@ Règles de patience :
 - [ ] Arborescence écrite : une campagne = un budget = une décision ; un groupe = une intention = une page de destination.
 - [ ] Marque et générique séparés ; marque exclue de PMax si les deux coexistent.
 - [ ] Listes de négatifs de compte et de campagne en place dès le premier jour.
-- [ ] Flux Merchant Center validé : prix TTC identiques au centime, disponibilité réelle, images conformes (aucun visage), catégorisation correcte.
+- [ ] Flux Merchant Center validé : prix TTC identiques au centime, disponibilité réelle, images conformes, catégorisation correcte.
 - [ ] Pages légales complètes et publiées : mentions légales, CGV, retour 14 j, livraison, confidentialité.
 - [ ] Consentement conforme (refus aussi simple qu'accepter, aucun dépôt avant choix) et Consent Mode v2 câblé.
 - [ ] Déduplication des conversions vérifiée ; valeur de conversion = valeur réelle de commande en EUR.

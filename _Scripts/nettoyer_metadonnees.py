@@ -15,8 +15,8 @@ USAGE :
 
 ⚠️ CE QUE ÇA NE FAIT PAS. Ça retire des métadonnées, pas la nature de l'image :
 un classifieur qui regarde les pixels voit toujours une image générée. Et rien
-ici n'autorise à AFFIRMER qu'une image est une photo réelle — le gate HALAL
-l'interdit, et une illustration dessinée n'a de toute façon jamais prétendu
+ici n'autorise à AFFIRMER qu'une image est une photo réelle — c'est
+interdit, et une illustration dessinée n'a de toute façon jamais prétendu
 l'être.
 """
 

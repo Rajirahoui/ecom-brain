@@ -9,7 +9,7 @@
 //
 // Sortie : un tableau d'avis bruts, champs d'origine conservés (buyerName masqué
 // par AliExpress, buyerFeedback, buyerTranslationFeedback, evalDate, skuInfo...).
-// On ne réécrit rien ici : le gate HALAL impose de citer mot pour mot.
+// On ne réécrit rien ici : on cite mot pour mot.
 
 import { spawn } from 'node:child_process';
 import { mkdtempSync, writeFileSync } from 'node:fs';

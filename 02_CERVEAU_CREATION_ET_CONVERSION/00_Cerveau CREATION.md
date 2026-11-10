@@ -113,15 +113,14 @@ Rien ne traverse par la conversation. Ce qui n'est pas écrit dans le BRIEF ou d
 
 ## 7. Contraintes transverses appliquées ici, pas au gate final
 
-Le gate d'expédition et la conformité halal vivent dans le cerveau mère ; ce cerveau les applique **en amont**, parce qu'un angle mensonger ou une offre invérifiable coûtent une passe complète s'ils sont découverts à la fin.
+Le gate d'expédition vit dans le cerveau mère ; ce cerveau l'applique **en amont**, parce qu'un angle mensonger ou une offre invérifiable coûtent une passe complète s'ils sont découverts à la fin.
 
 | Contrainte | Où elle mord dans ce cerveau |
 |---|---|
 | Zéro chiffre, avis ou témoignage inventé | persona (preuve disponible à J0), offres (valeur du stack justifiable ou pas de chiffre), copy (aucun compteur, aucun avis fabriqué) |
 | Zéro fausse urgence, zéro fausse rareté | offres §urgence réelle : mécanisme daté et vrai, ou « aucune » — jamais flou |
 | Prix barré seulement s'il a réellement existé | offres : `compareAtPrice` renseigné uniquement si le prix a été pratiqué (droit conso EU : référence = plus bas des 30 derniers jours) |
-| Délai annoncé ≤ 30 jours et tenu, transparence sur-commande | copy : FAQ livraison et emails transactionnels disent le délai réel |
-| Images : aucun visage d'homme visible, aucune femme | persona (DA et références visuelles), et toute recommandation créative des angles |
+| Délai annoncé réel et tenu | copy : FAQ livraison et emails transactionnels disent le délai réel |
 | FR/EU | prix TTC, rétractation 14 jours, RGPD, mentions légales — rédigés à l'étape 5, factuels, jamais « vendus » |
 
 Un livrable de ce cerveau qui viole une de ces lignes est refusé ici. On ne le transmet pas en espérant que le gate le rattrape.

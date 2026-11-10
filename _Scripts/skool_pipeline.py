@@ -76,7 +76,7 @@ AMORCE = (
     "Shopify, Liquid, thème, collection, checkout, dropshipping, sourcing, "
     "AliExpress, Alibaba, fournisseur, marge, persona, tunnel de vente, "
     "closer, upsell, cross-sell, retargeting, pixel, audience, Pinterest, "
-    "Meta, TikTok, halal, licite."
+    "Meta, TikTok, licite."
 )
 
 

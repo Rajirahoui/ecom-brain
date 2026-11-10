@@ -345,7 +345,7 @@ const md = [
   ),
   '',
   '> Specs relevées sur la fiche fournisseur. À vérifier avant toute reprise dans une fiche produit :',
-  '> le gate HALAL impose une description vraie (état, matière, origine, dimensions réelles).',
+  '> on exige une description vraie (état, matière, origine, dimensions réelles).',
 ].filter((l) => l !== null).join('\n');
 writeFileSync(join(out, 'fiche.md'), md + '\n');
 console.log(`fiche: ${(fiche.specs || []).length} specs · ${(fiche.variantes || []).length} variantes`);

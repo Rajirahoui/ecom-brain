@@ -103,7 +103,7 @@ Ces mécanismes sont des mensonges. Ils sont interdits, y compris s'ils sont pro
 | Roue de la fortune / loterie de remise | mécanisme d'aléa monnayé et incitation artificielle | offre de bienvenue claire, identique pour tous, si l'offre a été décidée en amont |
 | Popup impossible à fermer, refus caché derrière un texte culpabilisant | contrainte et manipulation | popup à sortie d'intention avec fermeture visible, un seul objectif : la capture d'email |
 
-Le principe général vaut au-delà de cette liste : **si une fonctionnalité affiche à l'acheteur une information que le store ne peut pas prouver, elle est interdite.** Référence : `00_CERVEAU_MERE/04_Conformité HALAL`.
+Le principe général vaut au-delà de cette liste : **si une fonctionnalité affiche à l'acheteur une information que le store ne peut pas prouver, elle est interdite.**
 
 ## 7. RGPD, consentement et transparence
 

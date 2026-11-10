@@ -72,7 +72,7 @@ Squelette standard — chaque page reste conditionnée à une justification BRIE
 | À propos | preuve BRIEF §5 : l'histoire VRAIE de la marque crée la confiance qu'un store neuf n'a pas | contenu : copy §3.h |
 | FAQ | objections BRIEF §1 | 1 objection = 1 entrée, + livraison + retours |
 | Contact | confiance (un store joignable = un store réel) | formulaire simple — `marketing-skills:form-cro` |
-| Livraison | GATE HALAL : délai ≤ 30 j + transparence sur-commande AVANT achat | linkée depuis chaque page produit |
+| Livraison | délai réel + transparence sur-commande AVANT achat | linkée depuis chaque page produit |
 | Légales FR/EU | obligation : mentions légales, CGV, retour/rétractation 14 j, confidentialité RGPD (+ bannière cookies) | jamais optionnelles |
 
 Navigation : menu principal ≤ 5 entrées (collections + à propos + contact), footer porte le légal + réassurance. Un persona perdu est un persona parti.
@@ -84,7 +84,7 @@ Ordre fixe, chaque position justifiée. Vérifier avec `marketing-skills:page-cr
 | # | Section | Contenu | Pourquoi ici |
 |---|---|---|---|
 | 1 | **Above-the-fold mobile** | photo produit + promesse (angle du BRIEF décliné) + prix + CTA — visibles **sans scroll à 375 px** | 100 % des visiteurs le voient ; c'est le critère n°1 du gate CRO |
-| 2 | Preuve RÉELLE | garantie, badges paiement vrais, avis réels s'ils existent — sinon transparence (sur-commande, qui nous sommes) | la première question post-promesse est "c'est fiable ?" ; jamais de preuve inventée (HALAL §3) |
+| 2 | Preuve RÉELLE | garantie, badges paiement vrais, avis réels s'ils existent — sinon transparence (sur-commande, qui nous sommes) | la première question post-promesse est "c'est fiable ?" ; jamais de preuve inventée |
 | 3 | Bénéfices | 3-5 bénéfices dans le **vocabulaire du BRIEF**, chacun adossé à une caractéristique | maintenant qu'il fait confiance, il veut savoir ce qu'il y gagne |
 | 4 | Démonstration / visuels | produit en situation (images §f), mesures réelles, zoom matière | voir = croire ; remplace l'essayage en magasin |
 | 5 | Objections, une par une | chaque objection de la table BRIEF §1 traitée là où elle surgit (prix → près du CTA de rappel ; taille → près du guide ; durabilité → près des specs) | l'objection non traitée est la vente perdue ; critère gate CRO |
@@ -112,7 +112,7 @@ Génération via MCP nanobanana (`gemini_generate_image` / `gemini_edit_image`).
 
 1. **Partir du VRAI produit** : `gemini_edit_image` sur la photo fournisseur réelle — jamais générer le produit de zéro, jamais inventer une caractéristique visuelle (couleur, matière, forme).
 2. **Cohérence catalogue** : définir UNE scène type (décor, lumière, angle) dans le blueprint ; tous les produits la suivent — critère gate Brand "photos cohérentes entre elles".
-3. **RÈGLES HALAL images** (04_Conformité HALAL §5) : **zéro visage d'homme visible** (cropé/de dos/hors-champ), **aucune femme dans le cadre**, produit **jamais déformé ni embelli mensongèrement**. Écrire ces contraintes dans chaque prompt, vérifier chaque sortie.
+3. **Règles images** : produit **jamais déformé ni embelli mensongèrement**. Écrire ces contraintes dans chaque prompt, vérifier chaque sortie.
 4. Mise en scène cohérente avec la direction_art (mood, palette des tokens dans le décor) et les anti-références.
 5. **Formats/poids (prépare le gate Perf)** : produit 2048 px max côté long, vignettes ≤ 1024 px, WebP/JPEG compressé, < 300 Ko par image visée, ratio constant sur tout le catalogue (carré ou 4:5), alt text prévu par image (rempli par copy/SEO).
 
@@ -140,21 +140,21 @@ Le gate Perf se gagne au blueprint, pas en optimisation après coup :
 | `ui-ux-pro-max:ui-ux-pro-max` | §3.b — style, palette 60-30-10, font pairing, revue layout |
 | `marketing-skills:page-cro` | §3.d/e — audit de l'ordre des sections home + produit |
 | `marketing-skills:form-cro` | formulaire contact + champs checkout (friction minimale) |
-| `marketing-skills:popup-cro` | popup exit-intent = **capture email uniquement**, jamais de faux compteur ni fausse urgence (HALAL §4) |
+| `marketing-skills:popup-cro` | popup exit-intent = **capture email uniquement**, jamais de faux compteur ni fausse urgence |
 | `marketing-skills:signup-flow-cro` | flow inscription newsletter/compte client si prévu au blueprint |
 | `claude-seo:seo-visual` | screenshots above-the-fold — vérifier photo+promesse+prix+CTA sans scroll mobile |
 | `playwright-cli` | screenshots du store DRAFT + test parcours (home → produit → panier → checkout) |
 | `shopify-plugin:shopify-liquid` | §3.g — sections/snippets custom quand le thème natif ne suffit pas |
 | MCP Figma (`generate_design`) | §3.g — maquettes home/produit avant build si arbitrage nécessaire |
-| MCP nanobanana (`gemini_generate_image` / `gemini_edit_image`) | §3.f — images produit et scènes, règles HALAL dans chaque prompt |
+| MCP nanobanana (`gemini_generate_image` / `gemini_edit_image`) | §3.f — images produit et scènes, produit fidèle dans chaque prompt |
 
 ## 5. Règles & anti-patterns (chacun = NO-GO ou refonte de la section)
 
 1. **Thème Shopify par défaut non touché** : couleurs stock, sections démo, images placeholder → gate Brand NO-GO ("le store pourrait passer pour une marque, pas un dropship monté en 2 h").
 2. **Section sans justification BRIEF** : `brief_applique:` vide → la section saute, pas de "au cas où".
 3. **Anti-référence violée** : le blueprint reproduit un pattern listé "ça fait arnaque" par le persona (BRIEF §7) → refonte.
-4. **Dark patterns interdits** (HALAL + confiance) : faux compteurs, fausse rareté, cases pré-cochées, coûts cachés jusqu'au checkout, popup impossible à fermer, confirmshaming ("Non, je préfère payer plein tarif") — un cerveau qui propose un dark pattern a tort par définition.
-5. **Preuve surdimensionnée** : section "avis clients" sur un store à zéro client → HALAL §3 ; on met la garantie et la transparence à la place.
+4. **Dark patterns interdits** (confiance) : faux compteurs, fausse rareté, cases pré-cochées, coûts cachés jusqu'au checkout, popup impossible à fermer, confirmshaming ("Non, je préfère payer plein tarif") — un cerveau qui propose un dark pattern a tort par définition.
+5. **Preuve surdimensionnée** : section "avis clients" sur un store à zéro client = preuve inventée ; on met la garantie et la transparence à la place.
 6. **Accent partout** : plus d'une couleur CTA, ou CTA de même couleur que la déco → retour aux tokens.
 7. **Design validé sur desktop seulement** : tout écran se valide d'abord à 375 px (screenshot mobile obligatoire).
 8. **App installée pour un besoin qu'une section Liquid couvre** : budget perf §3.h.
@@ -166,7 +166,7 @@ Le gate Perf se gagne au blueprint, pas en optimisation après coup :
 - [ ] Tokens définis (palette 60-30-10, typo, espacements), contraste AA vérifié, filtre anti-références passé.
 - [ ] Ordre CRO page produit conforme au §3.d ; above-the-fold mobile spécifié (photo + promesse + prix + CTA sans scroll).
 - [ ] Chaque objection du BRIEF a un emplacement désigné dans le blueprint (section 5 produit, FAQ, ou garantie).
-- [ ] Consignes images prêtes : scène type, prompts nanobanana avec règles HALAL, formats/poids fixés.
+- [ ] Consignes images prêtes : scène type, prompts nanobanana avec produit fidèle, formats/poids fixés.
 - [ ] Mapping Shopify complet : chaque section → section/block du thème ou spec Liquid custom ; settings thème = tokens.
 - [ ] Budget perf écrit (poids pages, apps ≈ 0, pas de carrousels lourds).
 - [ ] Pré-validation gates : les checklists Brand, CRO et Perf du 05_SHIP GATE sont satisfaisables telles quelles par ce blueprint.

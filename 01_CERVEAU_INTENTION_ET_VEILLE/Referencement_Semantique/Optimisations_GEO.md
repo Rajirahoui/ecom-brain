@@ -95,7 +95,7 @@ Le balisage ne fait pas ranker à lui seul : il **désambiguïse**. Il dit à la
 **Règle unique :** le balisage décrit **ce que la page affiche**. Un schema qui dit autre chose que la page est une donnée trompeuse — pour le moteur comme pour le client.
 
 > [!info] Auteur et contrainte visuelle
-> Un `author` réel est nécessaire à la crédibilité d'un guide, mais aucune photo de visage n'est publiée. La page auteur est **factuelle et sans portrait** : nom réel, rôle, ce sur quoi la personne travaille, depuis quand. Cela suffit à identifier une entité ; un portrait n'est jamais requis par le balisage.
+> Un `author` réel est nécessaire à la crédibilité d'un guide. La page auteur est **factuelle** : nom réel, rôle, ce sur quoi la personne travaille, depuis quand. Cela suffit à identifier une entité ; un portrait n'est jamais requis par le balisage.
 
 ## 5. llms.txt et accessibilité aux crawlers IA
 
@@ -159,7 +159,7 @@ Construction :
 
 Interdit : comparer avec un concurrent inventé ; remplir une colonne concurrent avec des valeurs non vérifiées ; présenter comme un test ce qui n'a pas été testé.
 
-## 8. ☪️ Avertissement HALAL — la ligne rouge du GEO
+## 8. Avertissement — la ligne rouge du GEO
 
 > [!danger] La tentation propre au GEO
 > Un moteur génératif récompense la **preuve chiffrée et structurée**. La pente naturelle est donc de **fabriquer** cette preuve : avis synthétiques pour déclencher un `aggregateRating`, chiffres de ventes inventés, faux comparatifs, FAQ de questions jamais posées. C'est un mensonge, donc **interdit sans exception** — indépendamment de tout gain de visibilité, et indépendamment de ce que font les concurrents.
@@ -173,7 +173,7 @@ Interdit : comparer avec un concurrent inventé ; remplir une colonne concurrent
 | FAQ de questions jamais posées, écrite pour occuper l'espace | contenu trompeur, et inutile au client | partir des vraies questions : SAV, commentaires, objections du BRIEF |
 | Compte à rebours, « stock limité » pour paraître urgent | fausse rareté, fausse urgence | rien — ou une échéance réelle, datée, qui ne se réinitialise pas |
 | Prix barré permanent pour afficher une remise | prix de référence fictif ; trompeur et refusable en flux produit | prix juste, affiché TTC ; promotion seulement si le prix antérieur a réellement été pratiqué |
-| Faux auteur expert, avec photo de portrait | usurpation + visage interdit | auteur réel nommé, page auteur factuelle **sans portrait** |
+| Faux auteur expert, avec photo de portrait | usurpation | auteur réel nommé, page auteur factuelle |
 | Générer des centaines de pages vides pour occuper l'index | doorway : manipulation, sanctionnable | une page par cas réellement distinct, portant une donnée propre et vraie |
 | Textes rédigés en recopiant le concurrent | vol de contenu et duplication | source propre : fiches fournisseur, questions SAV, tests réels |
 
@@ -223,7 +223,7 @@ Outillage complémentaire : MCP `ubersuggest` (`brand_visibility_overview`, `bra
 **Entité**
 - [ ] Une seule orthographe de marque partout ; NAP identique sur toutes les surfaces.
 - [ ] Page « À propos » factuelle et datée ; mentions légales complètes.
-- [ ] Aucune photo de visage ; aucune femme sur les visuels ; auteur réel sans portrait.
+- [ ] Auteur réel nommé, page auteur factuelle.
 
 **Mesure**
 - [ ] Liste de prompts figée, premier relevé effectué et daté, consigné dans le wiki.

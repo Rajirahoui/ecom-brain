@@ -2,8 +2,8 @@
 """Fabrique la banque de moments à partir des corpus bruts.
 
 POURQUOI : le robot Instagram écrit une publication par jour. Il lui faut un
-sujet, et ce sujet doit être une scène que le lecteur a vraiment vécue — le
-gate HALAL interdit d'inventer une anecdote. Ce script transforme les corpus
+sujet, et ce sujet doit être une scène que le lecteur a vraiment vécue — on
+n'invente pas d'anecdote. Ce script transforme les corpus
 Reddit en une liste de moments, chacun adossé à au moins un verbatim réel.
 
 ENTRÉE  : raw/reddit-transport-chat-<date>/fils.json
@@ -49,8 +49,8 @@ FAMILLES = {
 }
 
 # Ce qu'on ne raconte jamais : la mort, la maladie grave, la maltraitance.
-# Un compte qui divertit ne s'installe pas là-dessus, et le gate halal
-# interdit d'exploiter la détresse pour vendre.
+# Un compte qui divertit ne s'installe pas là-dessus, et on
+# n'exploite pas la détresse pour vendre.
 INTERDIT = re.compile(
     r"euthanas|put (him|her|them) down|cadavre|dead|died|dying|mort|d[ée]c[ée]d|"
     r"tumeur|tumor|cancer|abus|maltrait|abuse|cruel|écras|hit by (a )?car|"
@@ -171,7 +171,7 @@ def main() -> None:
         "# Banque de moments",
         "",
         "> Chaque ligne est une scène **réellement vécue par quelqu'un**, avec sa source.",
-        "> Elles servent de sujet de publication. Le gate HALAL interdit de les présenter",
+        "> Elles servent de sujet de publication. On ne les présente pas",
         "> comme vécues par nous : on raconte le moment que **le lecteur** reconnaît.",
         "> Version lisible de `moments.json`, que le robot consomme.",
         "",

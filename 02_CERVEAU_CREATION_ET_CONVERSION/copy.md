@@ -97,14 +97,14 @@ Règle transversale : **bénéfice AVANT caractéristique ; la caractéristique 
 
 1. **Scannables** : blocs de 2-3 lignes max, listes à puces, intertitres. Mobile d'abord — un mur de texte = un retour arrière.
 2. Ordre : promesse (angle décliné produit) → bénéfices en liste (chacun prouvé par une caractéristique) → **objection du BRIEF traitée là où elle surgit** (prix → près du CTA ; durabilité → près des specs ; taille → près du guide des tailles) → specs.
-3. **Specs = données fournisseur réelles**, jamais arrondies vers le haut, jamais embellies — 04_Conformité HALAL §2. Un doute sur une mesure → vérifier, pas estimer.
+3. **Specs = données fournisseur réelles**, jamais arrondies vers le haut, jamais embellies. Un doute sur une mesure → vérifier, pas estimer.
 4. Structure détaillée : [[02_CERVEAU_CREATION_ET_CONVERSION/Copywriting_Usine/Page produit (template)]].
 
 ### f. FAQ
 
 - **Chaque objection de la table du BRIEF = une entrée FAQ**, formulée comme LUI la poserait (verbatim), réponse honnête et courte. Zéro objection orpheline (critère SHIP GATE CRO).
 - Entrées obligatoires en plus :
-  - **Livraison** : délai réel annoncé ≤ 30 j, transparence sur-commande ("votre commande est préparée/expédiée après achat") — GATE HALAL §6.
+  - **Livraison** : délai réel annoncé.
   - **Retours** : rétractation 14 j EU, procédure réelle, qui paie le retour.
 - Jamais de question plantée pour caser un argument marketing déguisé.
 
@@ -120,14 +120,14 @@ Règle transversale : **bénéfice AVANT caractéristique ; la caractéristique 
 
 ### h. Pages
 
-- **À propos** : l'histoire VRAIE de la marque — qui, pourquoi cette niche, comment on travaille (sur-commande assumée). Pas de storytelling fabriqué, pas d'équipe fictive.
-- **Livraison** : délais réels par zone, transporteur, le fonctionnement sur-commande expliqué sans euphémisme.
+- **À propos** : l'histoire VRAIE de la marque — qui, pourquoi cette niche, comment on travaille. Pas de storytelling fabriqué, pas d'équipe fictive.
+- **Livraison** : délais réels par zone, transporteur.
 - **Retours / CGV / mentions légales / confidentialité** : français juridiquement propre — rétractation 14 j EU, RGPD, identité de l'éditeur. Le contenu légal est factuel ; seule l'intro peut porter la voix.
 
 ### i. Emails transactionnels + séquence bienvenue
 
 - Skill : `marketing-skills:email-sequence`.
-- Transactionnels (confirmation commande, expédition, livraison) : mêmes règles de voix, rappel du délai annoncé, zéro surprise. La confirmation répète la transparence sur-commande.
+- Transactionnels (confirmation commande, expédition, livraison) : mêmes règles de voix, rappel du délai annoncé, zéro surprise.
 - Séquence bienvenue (3-5 emails) : même voix, même angle, objections du BRIEF une par email. Remise de bienvenue seulement si [[02_CERVEAU_CREATION_ET_CONVERSION/offres]] l'a prévue (mécanisme réel).
 - Le contenu part dans `Copy.md` (section emails) ; marketing gère l'envoi/le séquencement à l'étape 9.
 
@@ -149,7 +149,7 @@ Règle transversale : **bénéfice AVANT caractéristique ; la caractéristique 
 | Skill (nom exact) | Quand |
 |---|---|
 | `marketing-skills:copywriting` | rédaction de tous les blocs (hero, produits, FAQ, pages) |
-| `marketing-skills:marketing-psychology` | choix des leviers par bloc (preuve, projection, aversion à la perte — dans les limites HALAL) |
+| `marketing-skills:marketing-psychology` | choix des leviers par bloc (preuve, projection, aversion à la perte) |
 | `marketing-skills:email-sequence` | transactionnels + séquence bienvenue (§3.i) |
 | `humanizer:humanizer` | passe anti-odeur IA obligatoire (§3.j) — sur tout, y compris emails et microcopy |
 | `marketing-skills:copy-editing` | passe finale de resserrage après humanizer |
@@ -158,12 +158,12 @@ Règle transversale : **bénéfice AVANT caractéristique ; la caractéristique 
 
 ## 5. Anti-patterns (chacun = NO-GO ou réécriture)
 
-Réf. : 04_Conformité HALAL — un cerveau qui propose un faux avis ou une fausse urgence a tort par définition.
+Un cerveau qui propose un faux avis ou une fausse urgence a tort par définition.
 
 1. **Superlatif invérifiable** : "le meilleur", "n°1", "révolutionnaire" sans preuve → remplacer par un fait spécifique.
-2. **Promesse fausse** : promettre ce que le produit ne fait pas, ou un délai qu'on ne tient pas (HALAL §2, §6).
-3. **Avis / témoignage / chiffre inventé** : "2 847 clients satisfaits" sans clients = mensonge (HALAL §3). Store neuf = pas d'avis, on compense par garantie + transparence.
-4. **Urgence copiée sans mécanisme réel** : compte à rebours qui se réinitialise, "plus que 3 en stock" non vérifié (HALAL §4). Urgence = uniquement celle définie dans `urgence_reelle` du BRIEF.
+2. **Promesse fausse** : promettre ce que le produit ne fait pas, ou un délai qu'on ne tient pas.
+3. **Avis / témoignage / chiffre inventé** : "2 847 clients satisfaits" sans clients = mensonge. Store neuf = pas d'avis, on compense par garantie + transparence.
+4. **Urgence copiée sans mécanisme réel** : compte à rebours qui se réinitialise, "plus que 3 en stock" non vérifié. Urgence = uniquement celle définie dans `urgence_reelle` du BRIEF.
 5. **Jargon interne** : mots de la table "interdits" (§3.a) — si le persona ne le dit pas, on ne l'écrit pas.
 6. **Mur de texte** : paragraphe > 4 lignes sur une page de vente → découper (§3.e).
 7. **Voix qui dérive** : tutoiement ici, vouvoiement là ; ton qui change entre page produit et email → retour à la table de voix.
@@ -176,5 +176,5 @@ Réf. : 04_Conformité HALAL — un cerveau qui propose un faux avis ou une faus
 - [ ] Lu à voix haute : ça sonne comme le persona parle (table de voix respectée, zéro mot interdit).
 - [ ] Zéro claim invérifiable : chaque chiffre, spec, délai, badge est vrai et sourcé (fournisseur / offre réelle).
 - [ ] Passe `humanizer:humanizer` puis `marketing-skills:copy-editing` faites — sur tout, emails et microcopy inclus.
-- [ ] FAQ contient livraison (≤ 30 j + sur-commande) et retours (14 j EU).
+- [ ] FAQ contient livraison (délai réel) et retours (14 j EU).
 - [ ] `Niches/<niche>/Copy.md` écrit, 🗂️ DASHBOARD passé à `copy` fait → étape 6 (build).

@@ -73,9 +73,6 @@ délai total annoncé    9-14 jours ouvrés
 
 Source : `wiki/sources/2025-01-16-guide-complet-google-ads-2025-comment-lancer-des-publicites` @00:22:31, label `asserted`. Concept : `wiki/concepts/Délai de livraison annoncé`. Catalogue du wiki : `wiki/index`.
 
-> [!warning] Convergence gate HALAL × plateforme
-> L'exigence Google (délai exact, décomposé, tenu) dit **exactement la même chose** que le gate religieux : annoncer un délai vrai et tenable, ≤ 30 jours. Contrainte commerciale et contrainte religieuse convergent ici. Il n'y a donc aucun arbitrage à faire — et aucune excuse à ne pas la respecter.
-
 > [!important] L'identité littérale vaut à l'intérieur d'un store, pas d'un store à l'autre
 > La règle ci-dessus exige que la formulation du délai soit **recopiée au mot près** entre la page Livraison, le paramétrage du compte marchand et le champ du flux. Elle ne dit rien de ce qui se passe entre deux stores du vault, et la formule standard du modèle sur-commande est précisément le genre de phrase qui les relie tous. Les deux exigences sont compatibles et la règle est écrite dans [[01_CERVEAU_INTENTION_ET_VEILLE/Referencement_Semantique/Netlinking_et_Autorite|Netlinking & autorité]] § 4 : **identité littérale dans un store, formulation propre à chaque store.** Chacun rédige la sienne à partir de ses propres délais constatés — la décomposition reste obligatoire, le total nu et l'approximation restent refusés.
 
@@ -154,7 +151,7 @@ Le § 4 dit ce que l'image ne doit pas contenir. Il ne disait pas quelle taille 
 
 **Piège du produit vertical.** Un arbre à chat de 165 cm laisse beaucoup de vide latéral dans un carré. Le 4:5 le sert mieux à l'écran, mais le flux reste carré : deux jeux d'images, pas un. Le constat vaut pour toute niche à produit haut et étroit.
 
-Règles de contenu inchangées, elles priment sur tout réglage de taille : produit seul, aucun visage d'homme, aucune femme, aucun filigrane ni texte incrusté (§ 4 et `00_CERVEAU_MERE/04_Conformité HALAL`).
+Règles de contenu inchangées, elles priment sur tout réglage de taille : produit seul, aucun filigrane ni texte incrusté (§ 4).
 
 ### Source du flux : natif ou application
 
@@ -179,7 +176,7 @@ Dans une application tierce, deux réglages commandent tout le reste et se posen
 | Politique de retour manquante ou vague | page absente ou générique | page dédiée : délai, procédure, qui paie, délai de remboursement |
 | Délai de livraison incohérent | site et GMC ne disent pas la même chose, ou total sans décomposition | aligner au mot près, décomposer traitement + acheminement |
 | Représentation trompeuse | promesse invérifiable, prix barré fictif, avis fabriqués | supprimer la pratique, refondre la page, demander un réexamen — jamais contourner |
-| Image non conforme | filigrane, texte promo incrusté, visuel générique | image produit propre (produit seul, plan objet, mains ; aucun visage) |
+| Image non conforme | filigrane, texte promo incrusté, visuel générique | image produit propre (produit seul, plan objet, mains) |
 | Produit interdit ou restreint | catégorie sensible, allégation santé | vérifier la politique en vigueur **avant** de lister |
 | Site incomplet | checkout cassé, page produit inaccessible, frais de port non annoncés | corriger avant re-soumission |
 
@@ -220,7 +217,7 @@ Un compte GMC approuvé rend le catalogue éligible aux **fiches produit gratuit
 - [ ] Délais **décomposés**, identiques au mot près entre la page Livraison, le paramétrage GMC et le champ `shipping` du flux.
 - [ ] Chaque produit du flux a un délai issu d'une **commande test reçue**, pas d'une annonce fournisseur.
 - [ ] Prix TTC identiques au centime entre flux et pages produit ; disponibilité réelle.
-- [ ] Images conformes : produit seul, aucun visage d'homme, aucune femme, aucun filigrane ni texte incrusté.
+- [ ] Images conformes : produit seul, aucun filigrane ni texte incrusté.
 - [ ] Images au format : carrées, 800 × 800 px minimum, produit sur 75 à 90 % du cadre.
 - [ ] Aucun `sale_price` sans prix de référence réellement pratiqué, avec sa période.
 - [ ] Titre de flux issu de la carte de mots-clés, envoyé par le champ SEO, libellé recherché placé en tête et longueur vérifiée sur l'aperçu réel — la fiche visible par le client n'a pas été modifiée pour autant.

@@ -41,11 +41,11 @@ Tout visible sans scroll sur mobile (SHIP GATE CRO).
 **Badges réassurance** (3 max, tous VRAIS) :
 - ⬜ Paiement sécurisé (badges des moyens réellement activés)
 - ⬜ Garantie : `…` (celle du BRIEF §4)
-- ⬜ Livraison : `délai réel, ≤ 30 j` (jamais un délai embelli)
+- ⬜ Livraison : `délai réel` (jamais un délai embelli)
 
 ## Galerie
 
-Visuels générés selon le plan images du blueprint (§7) — halal vérifié (zéro visage d'homme, aucune femme, produit fidèle).
+Visuels générés selon le plan images du blueprint (§7) — produit fidèle.
 
 | # | Visuel | Alt text (descriptif + mot-clé si naturel) |
 |---|---|---|
@@ -70,11 +70,11 @@ Vocabulaire EXACT du persona (BRIEF §1 — jamais notre jargon). Chaque bénéf
 
 ## Bloc preuve (RÉELLE, disponible à J0)
 
-Store neuf = pas d'avis. Interdit d'en inventer (04_Conformité HALAL §3). On compense :
+Store neuf = pas d'avis. Interdit d'en inventer. On compense :
 
 - **Garantie** (texte exact, conditions honnêtes) :
 - **Démonstration honnête** (visuel/vidéo du produit réel, gros plan matière) :
-- **Transparence** (sur-commande/dropshipping annoncé, délai réel, qui nous sommes) :
+- **Transparence** (délai réel, qui nous sommes) :
 - *(Plus tard : avis réels via l'app d'avis quand ils existent — jamais avant.)*
 
 Champ BRIEF : preuve.j0.
@@ -91,7 +91,7 @@ Reprendre la table objections du BRIEF §1 — chaque objection a sa réponse SU
 
 ## Description longue
 
-Structure scannable (paragraphes courts, sous-titres, listes) — specs 100 % réelles (HALAL §2) :
+Structure scannable (paragraphes courts, sous-titres, listes) — specs 100 % réelles :
 
 1. **Accroche** — reformule la douleur n°1 (BRIEF §1) dans ses mots :
 2. **Le mécanisme** — pourquoi ce produit règle le problème (angle §3) :
@@ -100,7 +100,7 @@ Structure scannable (paragraphes courts, sous-titres, listes) — specs 100 % r�
    |---|---|
    | | |
 4. **Ce qu'il n'est pas** — cadrer honnêtement (pas de promesse non tenue) :
-5. **Livraison & retours** — délai réel ≤ 30 j, sur-commande annoncé, rétractation 14 j :
+5. **Livraison & retours** — délai réel, rétractation 14 j :
 
 ## FAQ produit
 
@@ -127,25 +127,24 @@ Règle CRO : cross-sell en bas de page uniquement — rien ne détourne du CTA p
 - **Schema Product** (JSON-LD) à valider avant SHIP GATE :
   - [ ] name, description, image, sku
   - [ ] offers : prix, devise EUR, availability réelle
-  - [ ] PAS de aggregateRating/review tant qu'il n'existe aucun avis réel (schema mensonger = HALAL §3 + pénalité Google)
+  - [ ] PAS de aggregateRating/review tant qu'il n'existe aucun avis réel (schema mensonger + pénalité Google)
 - **Maillage** : lien vers la collection parente + 1-2 pages contenu si existantes.
 
 Validation finale à l'étape 7 (passe SEO) puis 05_SHIP GATE §3.
 
-## ☪️ Checklist HALAL du produit
+## Checklist du produit
 
-Extrait de 04_Conformité HALAL — à cocher AVANT le build (étape 6). Un item rate → le produit ne se crée pas.
+À cocher AVANT le build (étape 6). Un item rate → le produit ne se crée pas.
 
 - [ ] Produit licite, pas de contrefaçon ni marque copiée
 - [ ] Description 100 % vraie : matière, origine, dimensions, poids = mesures fournisseur vérifiées
 - [ ] Aucune promesse sur ce que le produit ne fait pas
 - [ ] Zéro avis/témoignage/chiffre inventé sur la page (texte, badges, schema)
 - [ ] Zéro fausse urgence/rareté (compare-at vrai, pas de compteur bidon, stock affiché = stock vrai)
-- [ ] Images : zéro visage d'homme visible · aucune femme dans le cadre · produit fidèle jamais déformé
-- [ ] Délai affiché ≤ 30 j ET tenable, visible avant l'achat
-- [ ] Transparence sur-commande/dropshipping présente sur la page
-- [ ] Fournisseur fiable identifié, paiement intégral à la commande
+- [ ] Images : produit fidèle jamais déformé
+- [ ] Délai affiché tenable, visible avant l'achat
+- [ ] Fournisseur fiable identifié
 
 ---
 
-Page validée (copy + halal) → statut `buildé` après `create-product` en DRAFT → suivi dans 🗂️ DASHBOARD.
+Page validée (copy) → statut `buildé` après `create-product` en DRAFT → suivi dans 🗂️ DASHBOARD.

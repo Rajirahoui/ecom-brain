@@ -54,7 +54,7 @@ Outil cité : **Klaviyo**, intégré nativement à Shopify.
 | 3 | **24 h** | réduction 20 %, ton personnel, « comme si c'était le fondateur » | ⚠️ voir encadré |
 
 > [!danger] Deux corrections sur ce flow
-> **L'urgence de stock** (email 2) n'est licite que si elle est **vraie** — inventaire réellement bas, lu dans Shopify. Une mention de rareté générée par un template est un mensonge, veto HALAL §4. Un rappel sans rareté fonctionne : le panier abandonné est déjà un signal d'intérêt, il n'a pas besoin d'être forcé.
+> **L'urgence de stock** (email 2) n'est licite que si elle est **vraie** — inventaire réellement bas, lu dans Shopify. Une mention de rareté générée par un template est un mensonge. Un rappel sans rareté fonctionne : le panier abandonné est déjà un signal d'intérêt, il n'a pas besoin d'être forcé.
 >
 > **« Comme si c'était le fondateur »** (email 3) : si le fondateur écrit réellement, c'est licite — et c'est même la meilleure version. Si c'est une persona simulée, c'est une tromperie. La formulation de la source dit « comme si », ce qui trahit exactement le problème. Ici : **c'est le fondateur ou ce n'est personne.**
 >

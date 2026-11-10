@@ -30,6 +30,7 @@ tags: [shopify, admin-api, fiche-produit, estrora, scripts]
 | `_Scripts/avis_aliexpress.mjs <productId> <sortie.json> [pages]` | aspire les avis d'une fiche AliExpress, JSON brut, rien de réécrit. |
 | `_Scripts/dl_product_images.mjs <url> <dossier>` | aspire la fiche fournisseur : galerie, variantes, description, specs. |
 | `build-theme/push_theme_file.py --lire\|--ecrire` | lit ou écrit un fichier du thème publié. |
+| `_Scripts/rechauffer_cdn_images.py <https://domaine> [--dry-run]` | fait fabriquer d'avance, par le CDN, chaque taille d'image que le thème demande. |
 
 ## L'ordre des opérations, pour un produit neuf
 
@@ -41,6 +42,7 @@ tags: [shopify, admin-api, fiche-produit, estrora, scripts]
 6. **Brancher les sections** — `poser_sections.py`, qui pose aussi la collection.
 7. **Poser les avis** — `avis_aliexpress.mjs` puis `poser_avis.py`.
 8. **Vérifier le rendu réel**, pas le gabarit : `curl` la page et compter `estrora-rendu__vue`, `estrora-inst__etape`, `estrora-note__chiffre`.
+9. **Préchauffer le CDN** — `rechauffer_cdn_images.py`, après tout changement d'images ou de tailles dans le thème. Voir le piège ci-dessous.
 
 ## Les pièges, relevés en production
 
@@ -67,13 +69,28 @@ La ligne au-dessus du titre ne s'affiche que si `custom.avis_note` **et** `custo
 
 Les quatre puces vivent dans les réglages de `sections/estrora-fiche`, et le gabarit est **commun aux sept produits** : les modifier là les change partout. Le métachamp `custom.puces` (`list.single_line_text_field`) prime, et lui est par produit.
 
+### Le texte d'installation par défaut parle de disjoncteur
+
+Les trois étapes de « L'installation » sont les réglages par défaut du bloc `blocks/estrora-specs`, communs à toutes les fiches : couper au disjoncteur, fixer la platine, raccorder les fils. C'est juste pour un luminaire câblé, faux pour un produit qui se pose et se branche. Depuis le 2026-09-27, le métachamp `custom.installation_etapes` (`list.single_line_text_field`, une ligne par étape) prime sur ces réglages. Il est posé sur Colonne 183. Toute lampe à poser ou tout lampadaire doit recevoir le sien : sans lui, la fiche affiche la pose d'un plafonnier.
+
 ### Deux planches de cotes se contredisent vite
 
 Quand une nouvelle planche remplace l'ancienne, retirer l'ancienne dans la même passe. Vu sur Atelier 27 : `27 cm` d'un côté, `Ø 26 cm` de l'autre, les deux en ligne.
 
+### Une taille d'image jamais demandée met une seconde à sortir
+
+Le CDN de Shopify fabrique chaque taille (`&width=…`) à la première demande, depuis les États-Unis (`x-dc: gcp-us-east1`). Mesures du 2026-09-27 sur estrora.com : 0,5 à 1,2 s pour une taille froide, 0,1 s une fois en cache Cloudflare (`cf-cache-status: HIT`). Le cache est séparé par famille de navigateurs : Chrome et Firefox partagent le leur, Safari a le sien. Sur un store peu visité, la plupart des tailles sont froides (79 % sur Estrora ce jour-là), et le client voit le fond du cadre avant la photo. Trois parades, dans cet ordre :
+
+1. **Peu de tailles.** Chaque largeur d'un `srcset` est une image de plus à fabriquer. La galerie d'Estrora sert 800 et 1400 seulement ; le zoom et le préchargement de `theme.liquid` reprennent les mêmes adresses.
+2. **Précharger dans le thème.** Ça protège tous les clients, où qu'ils soient. Après le chargement de la page, la fiche demande toutes les vues de sa galerie et les vignettes du tiroir panier ; les bandes « rendu » et « installation » partent à l'approche de l'écran.
+3. **Préchauffer au script** après un changement. Un `HEAD` suffit à remplir le cache. Limite : seul le nœud Cloudflare le plus proche de la machine qui lance le script est réchauffé (Bruxelles depuis le Mac de Raji).
+
+> [!warning] Le préchauffage peut faire bloquer la connexion de Raji
+> Le 2026-09-27, la première version du script (8 requêtes en parallèle, 3 468 en 4 min 30) a fait limiter l'IP de la maison par Shopify. Réponse : `503` avec `Retry-After` d'environ 2 minutes, page « Un problème est survenu lors du chargement de ce site ». Raji ne voyait plus son site sur son téléphone en wifi. Depuis six autres pays, la même page répondait `200` (vérifié sur check-host.net). Le script va maintenant à une requête par seconde et s'arrête au premier `503` ou `429`. Le site entier prend près d'une heure : le lancer quand Raji ne travaille pas sur le store depuis la même connexion. Si le message revient, couper le wifi du téléphone : en 4G, le site doit s'afficher.
+
 ## Le contrat de vérité, produit par produit
 
-C'est là que le gate HALAL se joue, et c'est ce qui a coûté le plus de reprises.
+C'est là que la vérité de la fiche se joue, et c'est ce qui a coûté le plus de reprises.
 
 - **Les cotes viennent du fournisseur**, pas du concurrent. Sur Atelier 27, la fiche Temu donnait `Ø 27 × 12,5 cm` ; le vrai fournisseur AliExpress donne `Ø 26 × 20 cm`. Le titre du produit portait encore l'ancienne valeur.
 - **Le contenu du colis se lit sur l'éclaté du fournisseur**, pas sur son titre. Sur Macaron, l'éclaté liste `Lamp Holder` — la **douille**, pas l'ampoule. Confusion facile, et elle change une fiche entière.

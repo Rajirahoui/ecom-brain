@@ -1,0 +1,5 @@
+# Fichiers ou l'on ne fait qu'ajouter des lignes (journaux, logs du wiki) :
+# quand le Mac et le PC Windows ecrivent en meme temps, git garde les deux versions
+# au lieu de s'arreter sur un conflit. Voir _Scripts/sync-git.sh.
+*Journal*.md merge=union
+log.md merge=union

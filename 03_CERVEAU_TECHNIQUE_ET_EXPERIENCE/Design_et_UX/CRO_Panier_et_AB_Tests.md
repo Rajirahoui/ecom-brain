@@ -25,7 +25,7 @@ tags: [cro, panier, ab-test, clarity, conversion, marge]
 | **Compte à rebours de 5 à 10 min** | crée l'urgence pour réduire l'abandon | ❌ **interdit** |
 
 > [!danger] Le timer de panier est une fausse urgence
-> La source le recommande explicitement — « un compte à rebours affiché en haut du panier… durée recommandée 5 à 10 minutes » (`wiki/sources/2026-08-12-guide-rayecom-free-debutant` §6.C) `asserted`. **Le panier n'expire pas** à la fin du compteur : rien ne se passe, le prix ne change pas, le stock ne part pas. C'est un mensonge affiché, veto de `00_CERVEAU_MERE/04_Conformité HALAL` §4.
+> La source le recommande explicitement — « un compte à rebours affiché en haut du panier… durée recommandée 5 à 10 minutes » (`wiki/sources/2026-08-12-guide-rayecom-free-debutant` §6.C) `asserted`. **Le panier n'expire pas** à la fin du compteur : rien ne se passe, le prix ne change pas, le stock ne part pas. C'est un mensonge affiché, interdit.
 >
 > **Ce qui remplace, et qui marche** : la barre de progression vers un seuil réel. Elle crée exactement la même tension — « il me manque 8 € pour la livraison offerte » — mais elle est **vraie**, et elle augmente le panier au lieu de simplement l'accélérer.
 
@@ -69,7 +69,7 @@ Exemple donné par la source (`asserted`) :
 
 **B convertit moins et gagne quand même.** C'est elle qu'on scale.
 
-Le calcul suppose un **COGS moyen pondéré par offre**, en tenant compte de la répartition réelle des ventes entre bundles — même mécanique que celle utilisée côté média dans `05_CERVEAU_META_ADS/Strategies_Achat_Media/Regles_Scaling_et_Budgets` § 2 bis. Les deux cerveaux doivent utiliser **la même pondération**, sinon ils prennent des décisions contradictoires sur les mêmes données.
+Le calcul suppose un **COGS moyen pondéré par offre**, en tenant compte de la répartition réelle des ventes entre bundles — même mécanique que celle utilisée côté média dans `05_CERVEAU_META_ADS/_Archives/Ancien cerveau 05 (2026-11-10)/Strategies_Achat_Media/Regles_Scaling_et_Budgets` § 2 bis. Les deux cerveaux doivent utiliser **la même pondération**, sinon ils prennent des décisions contradictoires sur les mêmes données.
 
 ## 3. Regarder avant d'optimiser
 

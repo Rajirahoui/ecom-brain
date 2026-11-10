@@ -102,7 +102,7 @@ Règle d'usage : un skill produit une proposition, pas une décision. L'arbitrag
 | Zéro fausse preuve | pas de `aggregateRating` sans avis réels affichés, pas de "n°1", pas de "+X clients" |
 | Zéro fausse urgence | pas de compte à rebours ni de "stock limité" dans les annonces, les titles ou les extensions |
 | Prix barré | uniquement si le prix de référence a réellement été pratiqué — sinon le flux Merchant est trompeur et refusable |
-| Images | produit seul, mains, plans objets, silhouettes de dos sans visage. Aucune femme, aucun visage d'homme — y compris dans les visuels Shopping et les pages auteur |
+| Images | produit seul, mains, plans objets, silhouettes de dos |
 | FR/EU | prix TTC · rétractation 14 j · mentions légales et coordonnées complètes · RGPD (bannière conforme, politique de confidentialité) · publicité comparative encadrée |
 
 ## 6. Anti-patterns du cerveau

@@ -136,10 +136,10 @@ Flux (high-touch — règle [[CLAUDE.md]] § Operations) :
 | tournure de vente, hook, angle | swipe file `wiki/concepts/` → `02_CERVEAU_CREATION_ET_CONVERSION/copy` |
 | démontage d'un store concurrent | `04_CERVEAU_NICHE_ET_SOURCING/Teardown concurrent (template)` → `wiki/syntheses/` |
 | pattern CRO, layout, section qui convertit | `wiki/concepts/` → `03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/design` |
-| canal d'acquisition, format d'ads | `05_CERVEAU_META_ADS/marketing` |
+| canal d'acquisition, format d'ads | `05_CERVEAU_META_ADS/00_Cerveau META` |
 
 > [!danger] Un chiffre entendu dans une vidéo n'est pas un fait
-> Rien de ce qui sort d'un transcript ne part tel quel sur un store. « 87 % des clients… » entendu chez un YouTubeur reste `asserted` : impubliable sur une page produit sans source vérifiable — `00_CERVEAU_MERE/04_Conformité HALAL`, zéro chiffre inventé. Le wiki mémorise la claim ; le `00_CERVEAU_MERE/05_SHIP GATE` décide si elle peut être affichée.
+> Rien de ce qui sort d'un transcript ne part tel quel sur un store. « 87 % des clients… » entendu chez un YouTubeur reste `asserted` : impubliable sur une page produit sans source vérifiable : zéro chiffre inventé. Le wiki mémorise la claim ; le `00_CERVEAU_MERE/05_SHIP GATE` décide si elle peut être affichée.
 
 ---
 
@@ -163,7 +163,7 @@ L'état d'ingestion **ne se marque pas** dans `raw/` (immuable) : il se déduit 
 |---|---|---|
 | Coller le transcript brut dans `wiki/` | wiki noyé, requêtes inutilisables | passer par la grille §3.4 — le wiki ne reçoit que du synthétisé |
 | Takeaway sans timestamp | claim invérifiable 3 mois plus tard | `@HH:MM:SS` obligatoire sur chaque takeaway |
-| Chiffre d'une vidéo repris comme vérité | risque GATE HALAL sur le store | label `asserted` + jamais publié sans source |
+| Chiffre d'une vidéo repris comme vérité | risque de chiffre inventé sur le store | label `asserted` + jamais publié sans source |
 | Ingérer 10 vidéos d'affilée sans OK | 10 pages moyennes, contradictions non vues | une vidéo = une passe = un OK (§3.3) |
 | Corriger/annoter un fichier de `raw/` | perte de la traçabilité | relancer avec un autre slug, garder les deux |
 | Wildcard de langue (`fr.*`) | traduction auto bas de gamme prise pour l'original | langues exactes, `--lang` explicite |

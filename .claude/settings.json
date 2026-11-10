@@ -19,7 +19,9 @@
       "Bash(curl -s -m 3 http://127.0.0.1:*)",
       "Read",
       "Bash(node /Users/redle/Desktop/Obsidian Google/_Scripts/*)",
-      "Bash(python3 /Users/redle/Desktop/Ecom Brain/_Scripts/*)"
+      "Bash(python3 /Users/redle/Desktop/Ecom Brain/_Scripts/*)",
+      "Edit(~/.claude/lesacchat/ereferer-acheter.mjs)",
+      "Bash(node /Users/redle/.claude/lesacchat/ereferer-acheter.mjs:*)"
     ]
   },
   "enableAllProjectMcpServers": true,
@@ -30,6 +32,41 @@
           {
             "type": "command",
             "command": "python3 \"$CLAUDE_PROJECT_DIR/_Scripts/route.py\" --hook"
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"$CLAUDE_PROJECT_DIR/_Scripts/sync-git.sh\" pull",
+            "timeout": 90,
+            "statusMessage": "Synchro Ecom Brain (récupère l'autre PC)…"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"$CLAUDE_PROJECT_DIR/_Scripts/sync-git.sh\" push",
+            "timeout": 120,
+            "async": true
+          }
+        ]
+      }
+    ],
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"$CLAUDE_PROJECT_DIR/_Scripts/sync-git.sh\" push",
+            "timeout": 120
           }
         ]
       }

@@ -144,7 +144,7 @@ Décision globale : `<sobre — aucun emoji / parcimonieux — liste ci-dessus /
 | Frais de livraison | `<...>` | annoncés avant le tunnel de paiement, jamais découverts au dernier écran |
 | Unités de mesure | `<cm / mm / g / kg>` | unité collée à la valeur avec une espace insécable, jamais arrondie vers le haut |
 | Dimensions | `<L × l × H>` | ordre unique sur tout le catalogue, valeurs mesurées |
-| Délais de livraison | `<ex. 5 à 12 jours ouvrés>` | délai **réel**, ≤ 30 jours, identique en fiche, en FAQ et en email |
+| Délais de livraison | `<ex. 5 à 12 jours ouvrés>` | délai **réel**, identique en fiche, en FAQ et en email |
 | Dates | `<ex. 12 septembre 2026>` | dates absolues, jamais « bientôt », « prochainement », « dans quelques jours » |
 | Quantités et volumes de vente | `<affiché / jamais>` | uniquement des chiffres réellement comptés, avec leur date de comptage |
 | Estimations | `<...>` | signalées comme estimations, avec la méthode de calcul — un ordre de grandeur n'est jamais présenté comme un fait |
@@ -210,11 +210,9 @@ Cette section n'est pas à remplir : elle s'applique à toutes les niches.
 | Compte à rebours qui se réinitialise, « offre limitée » sans date de fin | date de fin réelle écrite, ou aucune urgence |
 | « Plus que N en stock » non branché sur l'inventaire réel | affichage lu sur l'inventaire, ou rien |
 | Prix barré jamais pratiqué | prix de lancement annoncé, avec la date à laquelle il montera |
-| Délai annoncé plus court que le délai réel, ou supérieur à 30 jours | délai réel, identique partout |
-| Dissimulation de la préparation sur commande ou de l'approvisionnement | explication en clair en FAQ et en confirmation de commande |
+| Délai annoncé plus court que le délai réel | délai réel, identique partout |
 | Allégation de santé ou de gain financier non démontrée | bénéfice concret et vérifiable |
 | Rétractation 14 jours présentée comme une faveur commerciale | mention factuelle : c'est un droit |
-| Image comportant un visage d'homme visible ou une présence féminine | produit seul, mains, plans d'objets, silhouette de dos sans visage, texte animé, voix off |
 
 ---
 

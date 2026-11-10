@@ -85,7 +85,7 @@ Invoquer `marketing-skills:marketing-psychology` sur la matière de 3b-3c.
 1. **Jobs-to-be-done** — le « job » pour lequel le client embauche le produit (fonctionnel + émotionnel + social). Formuler : « quand [situation], je veux [motivation], pour [résultat] ».
 2. **Douleurs classées par intensité** — la n°1 est celle qui revient le plus souvent ET avec le plus d'émotion dans les verbatims. **La douleur n°1 porte l'angle (3h) et le hero (copy).** Ne pas classer à l'intuition : compter les occurrences dans le mining.
 3. **Désirs = état final rêvé**, jamais le produit. « Un couteau plus aiguisé » est un produit ; « découper sans forcer et sans se sentir nul en cuisine » est un désir. C'est le désir qu'on vend.
-4. **Objections** — chaque objection du mining reçoit sa réponse prévue DÈS le BRIEF (tableau objection → réponse). Le SHIP GATE CRO vérifiera que chaque réponse existe sur la page (05_SHIP GATE). Contrainte HALAL : les réponses sont vraies — on ne neutralise pas « livraison lente » avec un mensonge, on l'annonce et on la compense (04_Conformité HALAL).
+4. **Objections** — chaque objection du mining reçoit sa réponse prévue DÈS le BRIEF (tableau objection → réponse). Le SHIP GATE CRO vérifiera que chaque réponse existe sur la page (05_SHIP GATE). Les réponses sont vraies — on ne neutralise pas « livraison lente » avec un mensonge, on l'annonce et on la compense.
 
 ### 3e. Awareness (Schwartz) & sophistication
 
@@ -121,7 +121,7 @@ Lister plateformes, comptes suivis, communautés, hashtags — d'après le minin
 2. **Test de solidité** (les deux doivent passer) :
    - Attaque-t-il la douleur n°1 (celle du comptage 3d), pas une douleur secondaire plus confortable ?
    - Les concurrents peuvent-ils le copier en changeant une ligne de leur page ? Si oui, l'angle est trop faible — il doit s'appuyer sur quelque chose qu'on tient vraiment (transparence radicale, mécanisme produit, preuve spécifique, positionnement qu'ils ne peuvent pas assumer).
-3. Contrainte HALAL : l'angle est une promesse VRAIE. Un angle qui exige d'exagérer le produit est rejeté ici, pas au SHIP GATE.
+3. L'angle est une promesse VRAIE. Un angle qui exige d'exagérer le produit est rejeté ici, pas au SHIP GATE.
 4. Noter 2-3 angles secondaires (A/B ads, étape 9).
 
 ### 3i. Direction artistique dérivée du persona
@@ -166,7 +166,7 @@ design transforme ça en Blueprint store (template) + Design tokens ; il ne choi
 - **Pas de mining = pas de BRIEF.** On ne « complète » pas un BRIEF au feeling pour aller plus vite ; un BRIEF faux coûte un store entier.
 - **La section offre reste vide.** La remplir ici = empiéter sur [[02_CERVEAU_CREATION_ET_CONVERSION/offres]] et casser la chaîne de responsabilité.
 - **Les recherches alimentent le wiki après.** Dumps de verbatims, rapports deep-research, teardowns → `raw/` puis proposer l'ingest (mode INTELLIGENCE, cf CLAUDE.md). La niche suivante part avec cette avance. Lister le tout en section 9 du BRIEF.
-- **HALAL en amont** : angle, réponses aux objections et preuves prévues passent 04_Conformité HALAL dès leur formulation — pas au gate final.
+- **Vérité en amont** : angle, réponses aux objections et preuves prévues sont vraies dès leur formulation — pas seulement au gate final.
 
 ## 6. Definition of done
 

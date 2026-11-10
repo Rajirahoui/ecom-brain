@@ -181,5 +181,5 @@ Sept vérifications, dans cet ordre. Elles reprennent le check-up d'incohérence
 6. La liste des pays livrés est la même sur la page Livraison et dans le paramétrage du compte marchand.
 7. Aucune mention de livraison gratuite qui ne corresponde pas à ce que le checkout facture réellement. C'est le blocage le plus fréquent et le plus bête.
 
-> [!check] Convergence avec le gate HALAL
-> Chacun de ces sept points dit la même chose que `00_CERVEAU_MERE/04_Conformité HALAL` : annoncer ce qui est vrai, tenir ce qui est annoncé. Il n'y a aucun arbitrage à faire entre la contrainte marchande et la contrainte religieuse sur ces pages, elles convergent point par point.
+> [!check] Convergence avec la règle de vérité
+> Chacun de ces sept points dit la même chose : annoncer ce qui est vrai, tenir ce qui est annoncé. Il n'y a aucun arbitrage à faire sur ces pages entre la contrainte marchande et la vérité, elles convergent point par point.

@@ -8,24 +8,9 @@ tags: [ecom, gate, cro, seo, perf, brand]
 # 🚦 SHIP GATE — checklist GO/NO-GO
 
 > Aucun store ne passe live sans dérouler cette checklist **dans l'ordre**. Un critère rate → NO-GO, on corrige, on repasse le gate. Le GO final appartient à Raji (après présentation screenshots + checklist).
-> Ordre = logique de confiance : un store halal mais moche ne convertit pas ; un store beau mais lent perd le trafic qu'il a gagné.
+> Ordre = logique de confiance : un store moche ne convertit pas ; un store beau mais lent perd le trafic qu'il a gagné.
 
 ---
-
-## 0. ☪️ HALAL — veto absolu
-
-Checklist complète : [[00_CERVEAU_MERE/04_Conformité HALAL]]. Résumé :
-
-- [ ] Produit licite, pas de contrefaçon ni marque copiée
-- [ ] Descriptions 100 % vraies (matière, origine, état, dimensions réelles)
-- [ ] Zéro avis/témoignage/chiffre inventé (pas de faux compteurs de ventes, pas de « 2 847 clients satisfaits » sorti de nulle part)
-- [ ] **Passe de relecture du contenu rédigé**, avant publication, sur trois questions : chaque **affirmation chiffrée est-elle sourcée** dans la fiche technique ou un relevé · une affirmation a-t-elle été **inventée** pour combler un vide · une **promesse de résultat** expose-t-elle juridiquement ? (méthode reprise du corpus le 27/08 — elle s'automatise avec un assistant)
-- [ ] Zéro fausse urgence / fausse rareté (pas de compte à rebours bidon, pas de « plus que 3 en stock » mensonger)
-- [ ] Images : zéro visage d'homme visible, aucune femme dans le cadre, produit fidèle (jamais déformé)
-- [ ] Délai de livraison annoncé ≤ 30 j ET tenable ; transparence sur-commande/dropshipping
-- [ ] Fournisseur fiable identifié, paiement intégral à la commande
-
-**Un seul item rate → NO-GO immédiat. Pas de discussion.**
 
 ## 1. 🎨 BRAND — le store inspire confiance
 
@@ -36,7 +21,7 @@ Checklist complète : [[00_CERVEAU_MERE/04_Conformité HALAL]]. Résumé :
 - [ ] Zéro texte lorem/placeholder, zéro lien mort, zéro page vide
 - [ ] Pages légales complètes : mentions légales, CGV, politique de retour (rétractation 14 j EU), confidentialité (RGPD), livraison
 - [ ] Le store pourrait passer pour une marque, pas pour un dropship monté en 2 h
-- [ ] **Collecte d'avis réelle en place** (app d'avis ou avis vérifiés Merchant Center) : la procédure existe avant le premier client — 90 % des concurrents n'exploitent pas la rubrique, mais un avis non collecté ne s'invente jamais (HALAL § 3)
+- [ ] **Collecte d'avis réelle en place** (app d'avis ou avis vérifiés Merchant Center) : la procédure existe avant le premier client — 90 % des concurrents n'exploitent pas la rubrique, mais un avis non collecté ne s'invente jamais
 
 ## 2. 💰 CRO — chaque écran pousse vers l'achat
 
@@ -46,7 +31,7 @@ Checklist complète : [[00_CERVEAU_MERE/04_Conformité HALAL]]. Résumé :
 > Deux réglages de back-office restent souvent aux valeurs par défaut et se vérifient ici : la **zone d'expédition** (souvent États-Unis) et les **paliers de franco de port**. Sources : `wiki/sources/2026-08-27-la-meute-app-creer-sa-boutique-01-09-fondations-et-contenu`.
 
 - [ ] Above-the-fold page produit : photo + promesse (angle du BRIEF) + prix + CTA visibles sans scroll (mobile d'abord)
-- [ ] Preuve présente et prise **exclusivement dans la liste unique** du gate — [[00_CERVEAU_MERE/04_Conformité HALAL]] § 3, aucune variante recopiée ici — chaque preuve documentaire d'un tiers portant sa référence à côté de l'affirmation
+- [ ] Preuve présente et réelle, prise **exclusivement** dans cette liste : garantie réelle · badges de paiement réels · avis réels quand ils existent · démonstration honnête du produit · chiffre mesuré sur nos propres données et traçable · spécification fournisseur citée avec sa référence · texte réglementaire cité avec son article. Chaque preuve d'un tiers porte sa référence à côté de l'affirmation
 - [ ] Offre claire : prix psychologique + stack de valeur + garantie visibles (section offre du BRIEF)
 - [ ] Objections du BRIEF traitées : chaque objection listée a sa réponse sur la page (FAQ, section dédiée, garantie)
 - [ ] Friction checkout minimale : paiement express activé, frais de port annoncés avant le checkout
@@ -83,10 +68,9 @@ Checklist complète : [[00_CERVEAU_MERE/04_Conformité HALAL]]. Résumé :
 
 | Gate | Résultat | Notes |
 |---|---|---|
-| HALAL | ⬜ GO / ⬜ NO-GO | |
 | Brand | ⬜ GO / ⬜ NO-GO | |
 | CRO | ⬜ GO / ⬜ NO-GO | |
 | SEO | ⬜ GO / ⬜ NO-GO | |
 | Perf | ⬜ GO / ⬜ NO-GO | |
 
-**Live = 5/5 GO + validation Raji.** Copier ce verdict rempli dans `Niches/<niche>/` + noter la date dans 🗂️ DASHBOARD.
+**Live = 4/4 GO + validation Raji.** Copier ce verdict rempli dans `Niches/<niche>/` + noter la date dans 🗂️ DASHBOARD.

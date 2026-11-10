@@ -112,7 +112,7 @@ Phase 2 ajoutera une passe embeddings *avant* le jugement Claude (pour préséle
 
 Chaîne obligatoire, jamais rompue : **concept → claim → source → timestamp**.
 
-Toute ligne ajoutée dans `## Chiffres`, `## Contradictions` ou `## Sources` d'une page concept/entity porte : `(source: [[slug-source]] @HH:MM:SS)` + le label `cited`/`asserted`/`speculation` recopié tel quel depuis la claim d'origine. **Le label ne s'améliore jamais automatiquement** : une claim `asserted` dans la source reste `asserted` sur la page concept — c'est le garde-fou GATE HALAL existant (rien d'`asserted`/`speculation` ne devient publiable sans vérification humaine).
+Toute ligne ajoutée dans `## Chiffres`, `## Contradictions` ou `## Sources` d'une page concept/entity porte : `(source: [[slug-source]] @HH:MM:SS)` + le label `cited`/`asserted`/`speculation` recopié tel quel depuis la claim d'origine. **Le label ne s'améliore jamais automatiquement** : une claim `asserted` dans la source reste `asserted` sur la page concept — c'est le garde-fou (rien d'`asserted`/`speculation` ne devient publiable sans vérification humaine).
 
 Quand une claim de la source utilise un synonyme du nom canonique (ex. la source dit `[[Coût d'Acquisition Client]]` mais la page canonique est `CAC.md`), corriger le lien dans la page source en lien pointé avec libellé préservé : `[[CAC|Coût d'Acquisition Client]]` — jamais un lien orphelin vers un synonyme qui a déjà une maison.
 
@@ -188,4 +188,4 @@ Filtre qualité (ce qui N'EST PAS un concept) : détail spécifique à une seule
 | Lien vers un synonyme au lieu du nom canonique | page orpheline dupliquée plus tard | toujours réécrire en `[[Canonique|Libellé original]]` |
 | Remplacer une claim contredite | perte de traçabilité, contradiction invisible | ajouter + lier, jamais remplacer |
 | Créer un topic par sujet | topics = doublons de concepts | topic seulement pour grandes catégories stables, rare |
-| Améliorer silencieusement un label `asserted` → `cited` | viole le garde-fou HALAL en aval | le label suit la claim d'origine, jamais réévalué automatiquement |
+| Améliorer silencieusement un label `asserted` → `cited` | fait passer pour vérifié un chiffre qui ne l'est pas | le label suit la claim d'origine, jamais réévalué automatiquement |

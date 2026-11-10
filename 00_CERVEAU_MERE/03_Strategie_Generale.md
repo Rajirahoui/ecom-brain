@@ -81,11 +81,11 @@ Ordre imposé par cette doctrine dans le pipeline : **sourcing constaté → ana
 |---|---|---|---|---|---|---|
 | France | `<principal / secondaire / hors périmètre>` | français | EUR | `<taux et régime à confirmer>` | `<…>` | prix **TTC** affichés · rétractation **14 j** · mentions légales · CGV · RGPD (bannière cookies conforme, politique de confidentialité) · médiateur de la consommation à désigner |
 | `<autre pays UE>` | `<…>` | `<…>` | EUR | `<régime OSS ou seuil de vente à distance à confirmer>` | `<…>` | mêmes droits consommateurs UE · traduction complète des pages légales, pas seulement de la vitrine |
-| `<hors UE>` | `<…>` | `<…>` | `<…>` | `<…>` | `<…>` | droits de douane et taxes à l'import annoncés avant achat · délai souvent > 30 j → vérifier la compatibilité avec le plafond de délai |
+| `<hors UE>` | `<…>` | `<…>` | `<…>` | `<…>` | `<…>` | droits de douane et taxes à l'import annoncés avant achat · délai souvent long → vérifier que le délai réel reste tenable |
 
 Règles fixes, indépendantes du marché :
 
-- Un marché n'est ouvert que si le **délai réel** vers ce pays reste ≤ 30 jours et que les pages légales y sont conformes et lisibles dans la langue locale.
+- Un marché n'est ouvert que si le **délai réel** vers ce pays est constaté et tenu, et que les pages légales y sont conformes et lisibles dans la langue locale.
 - Frais de port et taxes annoncés **avant** le checkout.
 - Publicité : allégations santé et finance encadrées par les politiques Meta et Google ; transparence publicitaire (DSA) — toute annonce reste identifiable comme telle.
 
@@ -130,15 +130,15 @@ Une décision prise sur trop peu de données est un tirage au sort. Aucune déci
 | Marge nette par commande après acquisition | calcul §5 | `< 0` durablement | `<…>` | `<…>` |
 | Taux d'ajout au panier | analytics | `<… %>` | `<… %>` | `<… %>` |
 | Taux de retour / réclamation | SAV | `> <… %>` | `<…>` | `<…>` |
-| Fiabilité fournisseur (délai constaté) | commandes réelles | `> 30 j` ou promesse non tenue | `<…>` | `<…>` |
+| Fiabilité fournisseur (délai constaté) | commandes réelles | promesse non tenue | `<…>` | `<…>` |
 | Trafic organique après `<… mois>` | Search Console | `<…>` | `<…>` | `<…>` |
 
 ### c. Motifs d'arrêt immédiat (sans attendre la fenêtre)
 
 | Motif | Décision |
 |---|---|
-| Non-conformité au gate religieux impossible à corriger (produit illicite, contrefaçon, images non conformes sans alternative) | arrêt immédiat, [[00_CERVEAU_MERE/04_Conformité HALAL]] |
-| Impossibilité de tenir un délai ≤ 30 jours | arrêt ou changement de fournisseur avant toute publicité |
+| Produit illicite ou contrefaçon impossible à corriger | arrêt immédiat |
+| Impossibilité de tenir le délai annoncé | arrêt ou changement de fournisseur avant toute publicité |
 | Marge brute réelle sous le minimum acceptable après recalcul complet du COGS | arrêt, le volume ne rattrape pas une marge négative |
 | Obligation légale intenable (produit réglementé, allégation nécessaire mais interdite) | arrêt |
 | Fournisseur unique devenu injoignable ou en rupture prolongée | passage des SKU en `test`, store en pause |
@@ -197,7 +197,7 @@ Bloc à dupliquer et à dater à chaque revue.
 | Marge nette après acquisition | <…> | <…> | <…> |
 | Commandes | <…> | <…> | <…> |
 | Taux de retour / réclamation | <…> | <…> | <…> |
-| Délai moyen réellement constaté | <… j> | <…> | plafond 30 j : <tenu / non tenu> |
+| Délai moyen réellement constaté | <… j> | <…> | délai annoncé : <tenu / non tenu> |
 
 ### 2. Revue niche par niche
 | Niche | Étape | Fenêtre §4.a atteinte ? | Verdict (ARRÊT / ITÉRER / ACCÉLÉRER) | Motif chiffré |
@@ -208,7 +208,6 @@ Bloc à dupliquer et à dater à chaque revue.
 - [ ] Aucun délai annoncé dépassé ; tout dépassement listé avec la mesure prise
 - [ ] Aucun chiffre, avis ou témoignage non sourcé publié
 - [ ] Aucune urgence ou rareté non adossée à un fait réel
-- [ ] Images et créas conformes (zéro visage d'homme, aucune femme)
 - [ ] Pages légales à jour sur tous les stores (mentions, CGV, rétractation 14 j, confidentialité, cookies)
 
 ### 4. Capacité
@@ -236,13 +235,13 @@ Bloc à dupliquer et à dater à chaque revue.
 7. **Arrêt commercial confondu avec arrêt des obligations** — les commandes en cours restent dues, livrées ou remboursées dans les délais annoncés.
 8. **Revue mensuelle sans décision** — une revue qui ne produit ni arrêt, ni itération, ni accélération n'est qu'un rapport.
 9. **Objectif sans source de mesure** — impossible à contredire, donc impossible à piloter.
-10. **Marché ouvert avant vérification du délai et des pages légales locales** — le plafond de 30 jours et la conformité priment sur l'opportunité commerciale.
+10. **Marché ouvert avant vérification du délai et des pages légales locales** — le délai réel et la conformité priment sur l'opportunité commerciale.
 
 ## 9. Definition of done
 
 - [ ] §1 : objectifs à 3, 6 et 12 mois chiffrés et datés, chacun avec sa source de mesure identifiée.
 - [ ] §1 : marge brute minimale acceptable et CPA plafond renseignés, dérivés des marges réelles du catalogue.
-- [ ] §2 : chaque marché ouvert a un délai vérifié ≤ 30 jours, un régime de TVA confirmé et des pages légales conformes dans sa langue.
+- [ ] §2 : chaque marché ouvert a un délai réel vérifié, un régime de TVA confirmé et des pages légales conformes dans sa langue.
 - [ ] §3 : plafond d'encours fixé en nombre de niches, et respecté au moment de la lecture.
 - [ ] §4 : grille de décision remplie **avant** la première dépense publicitaire de chaque niche, et recopiée dans la fiche de la niche.
 - [ ] §4.a : fenêtre minimale (budget + volume + durée) définie, aucune décision d'arrêt prise avant qu'elle soit atteinte.

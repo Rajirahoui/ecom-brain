@@ -11,7 +11,7 @@ tags: [angle, google-ads, copy, fiche-produit, teardown, verbatims]
 > **Mission.** Transformer une fiche produit concurrente en angle défendable, en annonces Google et en copy de fiche.
 > **Entrées** : les URL des fiches concurrentes, un corpus de verbatims clients, et le sourcing quand il existe.
 > **Sorties** : une fiche d'angle par produit — angle, douleur, promesse, objection, annonces, copy. Alimente [[02_CERVEAU_CREATION_ET_CONVERSION/copy]] et [[02_CERVEAU_CREATION_ET_CONVERSION/Copywriting_Usine/Page produit (template)]].
-> **Étape du pipeline** : 3 offre et 5 copy. Gate HALAL sur chaque chiffre publié.
+> **Étape du pipeline** : 3 offre et 5 copy. Chaque chiffre publié est vrai.
 > **Hub du cerveau** : [[02_CERVEAU_CREATION_ET_CONVERSION/00_Cerveau CREATION]].
 
 ---

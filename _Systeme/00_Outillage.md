@@ -35,6 +35,7 @@ Exemple d'application : `Niche — index (template)` a quitté ce dossier le 202
 |---|---|---|---|
 | [[_Systeme/Skills — carte d'intégration]] | carte | quel skill / MCP à quelle étape du pipeline, invoqué comment, produit quoi | dès qu'une étape demande un outil externe |
 | [[_Systeme/Recette transcription vidéo]] | recette | couche 1 du mode INTELLIGENCE : vidéo → transcript horodaté → page source avec claims | à chaque dépôt de vidéo ou de formation |
+| [[_Systeme/Synchro multi-PC (GitHub)]] | recette | Ecom Brain synchronisé entre le Mac et le PC Windows par GitHub : hooks, protections, mise en route du PC Windows | à l'installation d'un PC, ou quand la synchro affiche « CONFLIT » |
 | [[_Systeme/Recette Knowledge Brain]] | recette | couche 2 : claims → concepts et entités durables, résolus contre l'existant, tracés jusqu'à la source | après une ingestion, quand les claims doivent devenir de la connaissance |
 
 Les deux recettes s'enchaînent : transcription d'abord, Knowledge Brain ensuite. Ne jamais lancer l'une au milieu d'un build de store — c'est un mode différent.
