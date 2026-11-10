@@ -1,0 +1,2 @@
+{%- comment -%} Montant en centimes -> « 59,00 € ». Usage : {% render 'tdl-euros', m: 5900 %} {%- endcomment -%}
+{%- assign c = m | modulo: 100 | plus: 100 | append: '' | slice: 1, 2 -%}{{ m | divided_by: 100 }},{{ c }}&nbsp;€

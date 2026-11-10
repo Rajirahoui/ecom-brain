@@ -1,0 +1,79 @@
+{%- comment -%}
+  Contenu du tiroir panier Tildane (copie du tiroir de bennyandbailey.com, traduit).
+  Rendu dans la section tdl-panier, et rechargé par /cart?view=tdl-tiroir après chaque changement.
+{%- endcomment -%}
+{%- liquid
+  assign economie = 0
+  for item in cart.items
+    assign cmp = item.variant.compare_at_price | default: 0
+    if cmp > item.final_price
+      assign e = cmp | minus: item.final_price | times: item.quantity
+      assign economie = economie | plus: e
+    endif
+  endfor
+-%}
+<div class="tdl-panier__tete">
+  <h2>Votre panier • {{ cart.item_count }} article{% if cart.item_count > 1 %}s{% endif %}</h2>
+  <button type="button" class="tdl-panier__fermer" aria-label="Fermer" data-tdl-panier-fermer><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+</div>
+{%- if cart.item_count == 0 -%}
+  <div class="tdl-panier__vide">
+    <p>Votre panier est vide</p>
+    <a href="{{ routes.all_products_collection_url }}" class="tdl-panier__commander">Continuer mes achats</a>
+  </div>
+{%- else -%}
+  <div class="tdl-panier__corps">
+    <div class="tdl-panier__minuteur"><strong>Stock limité, panier réservé pendant <span data-tdl-minuteur>05:00</span></strong></div>
+    <div class="tdl-panier__progression">
+      <p>Bravo ! Vous bénéficiez de la livraison express OFFERTE !</p>
+      <div class="tdl-panier__barre"><div class="tdl-panier__rempli" style="width: 100%"><span class="tdl-panier__camion">{% render 'tdl-icone', nom: 'camion' %}</span></div></div>
+    </div>
+    <ul class="tdl-panier__articles">
+      {%- for item in cart.items -%}
+        {%- liquid
+          assign cmp = item.variant.compare_at_price | default: 0
+          assign nb = item.variant.title | remove: 'Pack de ' | plus: 0
+          if nb < 1
+            assign nb = 1
+          endif
+          assign unite = item.final_price | divided_by: nb
+          assign unite_cmp = cmp | divided_by: nb
+          assign ligne_cmp = cmp | times: item.quantity
+        -%}
+        <li class="tdl-ligne">
+          <a href="{{ item.url }}" class="tdl-ligne__img">{%- if item.image -%}{{ item.image | image_url: width: 300 | image_tag: alt: item.product.title, loading: 'lazy' }}{%- endif -%}</a>
+          <div class="tdl-ligne__droite">
+            <div class="tdl-ligne__haut">
+              <h4>{{ item.product.title }}</h4>
+              <button type="button" class="tdl-ligne__suppr" aria-label="Retirer {{ item.product.title }}" data-tdl-ligne="{{ forloop.index }}" data-tdl-qte="0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></svg></button>
+            </div>
+            <div class="tdl-ligne__unite">
+              {%- if unite_cmp > unite -%}<s>{% render 'tdl-euros', m: unite_cmp %}</s>{%- endif -%}
+              <strong>{% render 'tdl-euros', m: unite %}</strong>
+              {%- unless item.product.has_only_default_variant -%}<span class="tdl-ligne__badge"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.4 11.6 12.4 2.6A2 2 0 0 0 11 2H4a2 2 0 0 0-2 2v7c0 .6.2 1.1.6 1.4l9 9a2 2 0 0 0 2.8 0l7-7a2 2 0 0 0 0-2.8zM6.5 8A1.5 1.5 0 1 1 6.5 5a1.5 1.5 0 0 1 0 3z"/></svg>{{ item.variant.title }} + livraison OFFERTE</span>{%- endunless -%}
+            </div>
+            <div class="tdl-ligne__bas">
+              <div class="tdl-qte">
+                <button type="button" aria-label="Diminuer la quantité" data-tdl-ligne="{{ forloop.index }}" data-tdl-qte="{{ item.quantity | minus: 1 }}">−</button>
+                <input type="number" value="{{ item.quantity }}" min="0" aria-label="Quantité" data-tdl-ligne-input="{{ forloop.index }}">
+                <button type="button" aria-label="Augmenter la quantité" data-tdl-ligne="{{ forloop.index }}" data-tdl-qte="{{ item.quantity | plus: 1 }}">+</button>
+              </div>
+              <div class="tdl-ligne__totaux">
+                <div>{%- if ligne_cmp > item.final_line_price -%}<s>{% render 'tdl-euros', m: ligne_cmp %}</s> {% endif -%}<span>{% render 'tdl-euros', m: item.final_line_price %}</span></div>
+                {%- if ligne_cmp > item.final_line_price -%}{%- assign eco = ligne_cmp | minus: item.final_line_price -%}<strong>(Économie de {{ eco | divided_by: 100 }}&nbsp;€)</strong>{%- endif -%}
+              </div>
+            </div>
+          </div>
+        </li>
+      {%- endfor -%}
+    </ul>
+  </div>
+  <div class="tdl-panier__pied">
+    {%- if economie > 0 -%}<p class="tdl-panier__eco"><strong>Vos économies :</strong><strong>-{% render 'tdl-euros', m: economie %}</strong></p>{%- endif -%}
+    <form action="{{ routes.cart_url }}" method="post">
+      <button type="submit" name="checkout" class="tdl-panier__commander">Commander • {% render 'tdl-euros', m: cart.total_price %}</button>
+    </form>
+    <p class="tdl-panier__garantie">{% render 'tdl-icone', nom: 'coche-plein' %}<strong>Satisfait ou remboursé 90 jours</strong></p>
+    <p class="tdl-panier__garantie">{% render 'tdl-icone', nom: 'avion' %}<strong>Livraison express OFFERTE</strong></p>
+  </div>
+{%- endif -%}

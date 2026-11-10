@@ -1,0 +1,72 @@
+<div class="tdl-panier tdl-scope" hidden data-tdl-panier>
+  <div class="tdl-panier__fond" data-tdl-panier-fermer></div>
+  <div class="tdl-panier__panneau" role="dialog" aria-modal="true" aria-label="Votre panier" data-tdl-panier-contenu>
+    {% render 'tdl-panier-contenu' %}
+  </div>
+</div>
+<script>
+  (function () {
+    var tiroir = document.querySelector('[data-tdl-panier]');
+    if (!tiroir || window.tdlPanier) return;
+    var contenu = tiroir.querySelector('[data-tdl-panier-contenu]');
+    var minuteur = null;
+    function demarrerMinuteur() {
+      var el = contenu.querySelector('[data-tdl-minuteur]');
+      if (!el) return;
+      var fin = +sessionStorage.getItem('tdlPanierFin');
+      if (!fin || fin < Date.now()) { fin = Date.now() + 5 * 60 * 1000; sessionStorage.setItem('tdlPanierFin', fin); }
+      clearInterval(minuteur);
+      function maj() { var s = Math.max(0, Math.round((fin - Date.now()) / 1000)); el.textContent = String(Math.floor(s / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0'); }
+      maj(); minuteur = setInterval(maj, 1000);
+    }
+    function majBulle(n) {
+      document.querySelectorAll('.tdl-header__panier').forEach(function (a) {
+        var b = a.querySelector('.tdl-header__bulle');
+        if (n > 0) { if (!b) { b = document.createElement('span'); b.className = 'tdl-header__bulle'; a.appendChild(b); } b.textContent = n; }
+        else if (b) b.remove();
+      });
+    }
+    function rafraichir() {
+      return fetch('{{ routes.cart_url }}?view=tdl-tiroir', { credentials: 'same-origin' }).then(function (r) { return r.text(); }).then(function (html) {
+        contenu.innerHTML = html; demarrerMinuteur();
+        return fetch('{{ routes.cart_url }}.js').then(function (r) { return r.json(); }).then(function (c) { majBulle(c.item_count); });
+      });
+    }
+    function ouvrir() { tiroir.hidden = false; requestAnimationFrame(function () { tiroir.classList.add('is-ouvert'); }); document.documentElement.classList.add('tdl-bloque'); demarrerMinuteur(); }
+    function fermer() { tiroir.classList.remove('is-ouvert'); document.documentElement.classList.remove('tdl-bloque'); setTimeout(function () { tiroir.hidden = true; }, 250); }
+    function changer(ligne, qte) {
+      contenu.classList.add('is-chargement');
+      fetch('{{ routes.cart_change_url }}.js', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ line: +ligne, quantity: Math.max(0, +qte) }) })
+        .then(rafraichir).finally(function () { contenu.classList.remove('is-chargement'); });
+    }
+    tiroir.addEventListener('click', function (e) {
+      if (e.target.closest('[data-tdl-panier-fermer]')) { fermer(); return; }
+      var b = e.target.closest('[data-tdl-ligne]');
+      if (b) changer(b.dataset.tdlLigne, b.dataset.tdlQte);
+    });
+    tiroir.addEventListener('change', function (e) {
+      var i = e.target.closest('[data-tdl-ligne-input]');
+      if (i) changer(i.dataset.tdlLigneInput, i.value);
+    });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !tiroir.hidden) fermer(); });
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest('.tdl-header__panier');
+      if (a) { e.preventDefault(); rafraichir().then(ouvrir); }
+    });
+    document.addEventListener('submit', function (e) {
+      var f = e.target.closest('form[data-tdl-form]');
+      if (!f) return;
+      e.preventDefault();
+      var bouton = f.querySelector('[type=submit]'); if (bouton) bouton.disabled = true;
+      fetch('{{ routes.cart_add_url }}.js', { method: 'POST', body: new FormData(f), headers: { 'Accept': 'application/json' } })
+        .then(function (r) { if (!r.ok) throw new Error('ajout'); return rafraichir(); })
+        .then(ouvrir)
+        .catch(function () { f.submit(); })
+        .finally(function () { if (bouton) bouton.disabled = false; });
+    });
+    window.tdlPanier = { ouvrir: ouvrir, rafraichir: rafraichir };
+  })();
+</script>
+{% schema %}
+{ "name": "Tildane · Panier", "settings": [] }
+{% endschema %}

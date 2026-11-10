@@ -638,3 +638,68 @@ h1, h2, h3, h4, h5, h6 { letter-spacing: .06rem; }
 .tdl-footer__grid--3 { grid-template-columns: .8fr 1.2fr 1fr; padding-left: 24px; max-width: 1300px; }
 .tdl-footer__logo img { display: block; width: 100%; max-width: 230px; height: auto; }
 @media (max-width: 749px) { .tdl-footer__grid--3 { grid-template-columns: 1fr; } .tdl-footer__logo img { max-width: 180px; } }
+
+/* ---------- Tiroir panier (copie du concurrent) ---------- */
+html.tdl-bloque, html.tdl-bloque body { overflow: hidden; }
+.tdl-panier { position: fixed; inset: 0; z-index: 120; }
+.tdl-panier__fond { position: absolute; inset: 0; background: rgba(44,44,44,.5); opacity: 0; transition: opacity .25s; }
+.tdl-panier__panneau { position: absolute; top: 0; right: 0; bottom: 0; width: min(100vw, 400px); background: #fff; display: flex; flex-direction: column; transform: translateX(100%); transition: transform .28s ease; font-family: 'Poppins', sans-serif; color: #2C2C2C; }
+.tdl-panier.is-ouvert .tdl-panier__fond { opacity: 1; }
+.tdl-panier.is-ouvert .tdl-panier__panneau { transform: none; }
+.tdl-panier__panneau.is-chargement { opacity: .6; pointer-events: none; }
+.tdl-panier__tete { display: flex; align-items: center; justify-content: space-between; padding: 12px 15px 10px; }
+.tdl-panier__tete h2 { margin: 0; font: 700 clamp(21px, 6.4vw, 28px)/1.2 'Poppins', sans-serif; letter-spacing: .04rem; white-space: nowrap; }
+.tdl-panier__fermer { background: none; border: 0; padding: 4px; cursor: pointer; color: #2C2C2C; }
+.tdl-panier__fermer svg { width: 30px; height: 30px; }
+.tdl-panier__corps { flex: 1; overflow-y: auto; }
+.tdl-panier__minuteur { background: #2C2C2C; color: #fff; text-align: center; font-size: 14px; padding: 13px 10px; letter-spacing: .06rem; }
+.tdl-panier__progression { padding: 15px 15px 6px; text-align: center; }
+.tdl-panier__progression p { margin: 0 0 12px; font-weight: 600; font-size: 14px; letter-spacing: .06rem; }
+.tdl-panier__barre { position: relative; height: 9px; border-radius: 9px; background: #eee; margin-right: 22px; }
+.tdl-panier__rempli { position: relative; height: 100%; border-radius: 9px; background: repeating-linear-gradient(-45deg, #2C2C2C 0 6px, #777 6px 12px); animation: tdlRayures 1s linear infinite; background-size: 17px 100%; }
+@keyframes tdlRayures { to { background-position: 17px 0; } }
+.tdl-panier__camion { position: absolute; right: -24px; top: 50%; transform: translateY(-50%); width: 30px; height: 30px; border: 2px solid #2C2C2C; border-radius: 50%; background: #fff; display: grid; place-items: center; }
+.tdl-panier__camion svg { width: 18px; height: 18px; }
+.tdl-panier__articles { list-style: none; margin: 0; padding: 18px 15px; }
+.tdl-ligne { display: flex; gap: 12px; padding-bottom: 18px; }
+.tdl-ligne__img { flex: 0 0 20%; }
+.tdl-ligne__img img { display: block; width: 100%; height: auto; box-shadow: 0 2px 8px rgba(0,0,0,.12); }
+.tdl-ligne__droite { flex: 1; min-width: 0; }
+.tdl-ligne__haut { display: flex; justify-content: space-between; gap: 8px; }
+.tdl-ligne__haut h4 { margin: 0; font: 600 17px/1.25 'Poppins', sans-serif; letter-spacing: .06rem; }
+.tdl-ligne__suppr { background: none; border: 0; padding: 2px; cursor: pointer; color: #2C2C2C; }
+.tdl-ligne__suppr svg { width: 18px; height: 18px; }
+.tdl-ligne__unite { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 4px 0 8px; font-size: 14px; }
+.tdl-ligne__unite s { color: #777; }
+.tdl-ligne__unite strong { color: #EF5C57; }
+.tdl-ligne__badge { display: inline-flex; align-items: center; gap: 4px; background: #eee; border-radius: 4px; padding: 2px 6px; font-size: 10px; font-weight: 600; letter-spacing: .04rem; }
+.tdl-ligne__badge svg { width: 10px; height: 10px; }
+.tdl-ligne__bas { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+.tdl-qte { display: inline-flex; align-items: stretch; border: 1px solid #787878; border-radius: 6px; overflow: hidden; }
+.tdl-qte button { width: 28px; background: #fff; border: 0; font-size: 18px; cursor: pointer; color: #2C2C2C; }
+.tdl-qte input { width: 34px; border: 0; border-left: 1px solid rgba(120,120,120,.25); border-right: 1px solid rgba(120,120,120,.25); text-align: center; font: 500 14px 'Poppins', sans-serif; padding: 5px 0; -moz-appearance: textfield; }
+.tdl-qte input::-webkit-outer-spin-button, .tdl-qte input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+.tdl-ligne__totaux { text-align: right; font-size: 15px; }
+.tdl-ligne__totaux s { color: #888; }
+.tdl-ligne__totaux span { color: #EF5C57; font-weight: 700; }
+.tdl-ligne__totaux strong { display: block; }
+.tdl-panier__pied { border-top: 1px solid rgba(44,44,44,.12); padding: 14px 15px 10px; }
+.tdl-panier__eco { display: flex; justify-content: space-between; margin: 0 0 12px; font-size: 20px; letter-spacing: .06rem; }
+.tdl-panier__commander { display: block; width: 100%; text-align: center; text-decoration: none; background: #EF5C57; color: #fff; border: 0; border-radius: 6px; padding: 13px; font: 700 19px/1.2 'Poppins', sans-serif; letter-spacing: .06rem; cursor: pointer; }
+.tdl-panier__garantie { display: flex; align-items: center; justify-content: center; gap: 10px; margin: 12px 0 0; font-size: 16px; letter-spacing: .06rem; }
+.tdl-panier__garantie svg { width: 22px; height: 22px; }
+.tdl-panier__vide { padding: 60px 20px; text-align: center; }
+.tdl-panier__vide p { font-size: 22px; font-weight: 600; margin: 0 0 24px; }
+
+/* ---------- Vagues animées ---------- */
+.tdl-onde { position: relative; overflow: hidden; display: block; width: 100%; }
+.tdl-onde svg { position: absolute; left: 0; width: 200%; height: 100%; animation: tdlOnde 14s linear infinite; }
+.tdl-onde svg + svg { animation-duration: 9s; animation-direction: reverse; opacity: .9; }
+@keyframes tdlOnde { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .tdl-onde svg, .tdl-panier__rempli { animation: none; } }
+.tdl-faq__vague.tdl-onde { position: absolute; left: 0; right: 0; bottom: -1px; height: 70px; }
+.tdl-sep.tdl-onde { height: 110px; }
+.tdl-footer__vague.tdl-onde { height: 70px; background: #fff; }
+
+/* ---------- Paiements ---------- */
+.tdl-footer__paiements svg { width: 44px; height: 28px; }

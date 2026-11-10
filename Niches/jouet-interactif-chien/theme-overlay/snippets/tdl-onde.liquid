@@ -1,0 +1,16 @@
+{%- comment -%}
+  Vague animée : deux couches SVG qui défilent en boucle (motif répété deux fois sur 200 % de large).
+  Usage : {% render 'tdl-onde', classe: 'tdl-faq__vague', fond: '#fff', couche1: '#f4bdbb', couche2: '#fff', sens: 'bas' %}
+  sens 'bas' = la couleur « fond » remplit le bas (sortie d'une section colorée) ; 'haut' = remplit le haut.
+{%- endcomment -%}
+{%- if sens == 'haut' -%}
+  {%- assign d1 = 'M0 40 C 180 10 540 10 720 40 S 1260 70 1440 40 S 1980 10 2160 40 S 2700 70 2880 40 V0 H0 Z' -%}
+  {%- assign d2 = 'M0 52 C 240 22 480 22 720 52 S 1200 82 1440 52 S 1920 22 2160 52 S 2640 82 2880 52 V0 H0 Z' -%}
+{%- else -%}
+  {%- assign d1 = 'M0 30 C 180 60 540 60 720 30 S 1260 0 1440 30 S 1980 60 2160 30 S 2700 0 2880 30 V70 H0 Z' -%}
+  {%- assign d2 = 'M0 44 C 240 70 480 70 720 44 S 1200 18 1440 44 S 1920 70 2160 44 S 2640 18 2880 44 V70 H0 Z' -%}
+{%- endif -%}
+<div class="tdl-onde {{ classe }}" aria-hidden="true" style="background: {{ fond | default: 'transparent' }}">
+  <svg viewBox="0 0 2880 70" preserveAspectRatio="none"><path d="{{ d1 }}" fill="{{ couche1 }}"/></svg>
+  <svg viewBox="0 0 2880 70" preserveAspectRatio="none"><path d="{{ d2 }}" fill="{{ couche2 }}"/></svg>
+</div>

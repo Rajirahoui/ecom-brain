@@ -8,7 +8,7 @@
     {%- endfor -%}
   </div>
   {%- if section.settings.fond == 'corail' -%}
-    <svg class="tdl-faq__vague" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 C 300 70, 700 70, 1000 50 S 1300 20, 1440 22 V70 H0 Z" fill="#f4bdbb"/><path d="M0 52 C 320 80, 760 70, 1080 54 S 1360 36, 1440 40 V70 H0 Z" fill="#fff"/></svg>
+    {% render 'tdl-onde', classe: 'tdl-faq__vague', fond: 'transparent', couche1: '#f4bdbb', couche2: '#ffffff', sens: 'bas' %}
   {%- endif -%}
 </section>
 {% schema %}

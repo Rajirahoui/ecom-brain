@@ -54,14 +54,15 @@ hg_p = BUILD / 'sections/header-group.json'; hg = lire_json(hg_p)
 hdr = hg['sections']['header_section']['settings']
 hdr.update({'show_search': False, 'show_country': False, 'show_language': False})
 hg['sections'] = {'tdl_annonce': {'type': 'tdl-annonce', 'settings': {'texte': "VENTE FLASH - 50 % DE RÉDUCTION AUJOURD'HUI", 'lien': ''}},
-                  'tdl_header': {'type': 'tdl-header', 'settings': {'menu': 'main-menu', 'logo_hauteur': 30, 'marque': 'Tildane', 'facebook': '', 'instagram': ''}}}
-hg['order'] = ['tdl_annonce', 'tdl_header']
+                  'tdl_header': {'type': 'tdl-header', 'settings': {'menu': 'main-menu', 'logo_hauteur': 30, 'marque': 'Tildane', 'facebook': '', 'instagram': ''}},
+                  'tdl_panier': {'type': 'tdl-panier', 'settings': {}}}
+hg['order'] = ['tdl_annonce', 'tdl_header', 'tdl_panier']
 ecrire_json(hg_p, hg)
 fg_p = BUILD / 'sections/footer-group.json'; fg = lire_json(fg_p)
 fg['sections'] = {'tdl_footer': {'type': 'tdl-footer', 'settings': {
   'mission': "Notre mission est simple : apporter calme, jeu et stimulation dans la journée de chaque chien.",
   'texte': "Un chien stimulé est un chien heureux, et les chiens heureux font des foyers heureux.",
-  'email': 'contact@tildane.com', 'titre_menu': 'Service client', 'menu': 'footer', 'facebook': '', 'instagram': ''}}}
+  'email': 'contact@tildane.com', 'titre_menu': 'Service client', 'menu': 'footer', 'facebook': '', 'instagram': '', 'paiements': 'cartes_bancaires,visa,master,maestro,bancontact,paypal,apple_pay,google_pay,klarna'}}}
 fg['order'] = ['tdl_footer']
 ecrire_json(fg_p, fg)
 

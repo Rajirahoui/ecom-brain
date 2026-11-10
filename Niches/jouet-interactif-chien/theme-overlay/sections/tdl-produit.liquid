@@ -59,7 +59,7 @@
       </ul>
       {%- if section.settings.separateur != blank -%}<p class="tdl-pdp__sep">{{ section.settings.separateur }}</p>{%- endif -%}
 
-      {%- form 'product', p, class: 'tdl-pdp__form', data-tdl-form: '' -%}
+      {%- form 'product', p, class: 'tdl-pdp__form', data-tdl-form: 'oui' -%}
         <input type="hidden" name="id" value="{{ choisie.id }}" data-tdl-id>
         <div class="tdl-offers">
           {%- for v in p.variants -%}
