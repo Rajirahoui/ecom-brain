@@ -28,8 +28,8 @@ tags: [ecom, niche]
 - [[BRIEF NICHE]] — racine, produite par `02_CERVEAU_CREATION_ET_CONVERSION/persona`
 - [[Blueprint store]] — `03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/design`
 - [[Copy]] — `02_CERVEAU_CREATION_ET_CONVERSION/copy`
-- [[Plan lancement]] — `05_CERVEAU_META_ADS/marketing`
-- `assets/` — visuels (règles halal)
+- [[Plan lancement]] — `05_CERVEAU_META_ADS/00_Cerveau META`
+- `assets/` — visuels
 
 ## Notes de session
 

@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Planning de révision janvier</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* Layout: summary first (today + phases), then one week at a time as 7 day columns; subjects carry a colored stripe plus their name. */
+:root{
+  --bg:#f3f5f8; --surface:#ffffff; --ink:#17202d; --muted:#5b6879; --line:#dce2ea;
+  --accent:#2c56e0; --accent-soft:#e7edfd; --warn:#a84f00; --warn-soft:#fff0dd;
+  --font-display:"Bricolage Grotesque", "Avenir Next", system-ui, sans-serif;
+  --font-body:"Atkinson Hyperlegible", "Helvetica Neue", Arial, sans-serif;
+  --maths:#2c56e0; --stats:#0b8f80; --mkt:#d24a10; --distrib:#6c47e0; --ang:#c0245a;
+  --ndl:#d98200; --droit:#56677a; --actu:#2a8a3c; --exp:#0b95ab; --fr:#8b5a2b; --pf:#8a939e;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#10151d; --surface:#18202b; --ink:#e7ecf3; --muted:#9caabb; --line:#2a3442;
+    --accent:#86a2ff; --accent-soft:#1d2846; --warn:#ffb468; --warn-soft:#3a2614;
+    --maths:#86a2ff; --stats:#4fd1c0; --mkt:#ff8a50; --distrib:#a98bff; --ang:#ff6f9f;
+    --ndl:#ffbf47; --droit:#9fb0c4; --actu:#6bd17e; --exp:#5ad0e3; --fr:#d6a46f; --pf:#a3acb7;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#10151d; --surface:#18202b; --ink:#e7ecf3; --muted:#9caabb; --line:#2a3442;
+  --accent:#86a2ff; --accent-soft:#1d2846; --warn:#ffb468; --warn-soft:#3a2614;
+  --maths:#86a2ff; --stats:#4fd1c0; --mkt:#ff8a50; --distrib:#a98bff; --ang:#ff6f9f;
+  --ndl:#ffbf47; --droit:#9fb0c4; --actu:#6bd17e; --exp:#5ad0e3; --fr:#d6a46f; --pf:#a3acb7;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:16px;line-height:1.45}
+.wrap{max-width:1320px;margin:0 auto;padding:24px 20px 48px;display:flex;flex-direction:column;gap:20px}
+h1,h2,h3{font-family:var(--font-display);margin:0;text-wrap:balance;letter-spacing:-.01em}
+h1{font-size:30px}
+h2{font-size:21px}
+.sub{color:var(--muted);margin:4px 0 0}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px}
+.today{border-left:5px solid var(--accent)}
+.today h2{font-size:19px;margin-bottom:8px}
+.today-list{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;background:var(--bg);border:1px solid var(--line);font-weight:700}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--sc);flex:none}
+.hint{color:var(--muted);margin:10px 0 0;font-size:15px}
+.hint code{font-family:inherit;background:var(--accent-soft);color:var(--ink);padding:1px 7px;border-radius:6px}
+.alert{background:var(--warn-soft);color:var(--warn);border-radius:8px;padding:8px 12px;font-weight:700;margin:10px 0 0}
+/* phases */
+.phases{display:flex;flex-direction:column;gap:8px}
+.bar{position:relative;display:flex;height:34px;border-radius:8px;overflow:hidden;border:1px solid var(--line)}
+.seg{display:flex;align-items:center;padding:0 10px;font-size:13px;font-weight:700;white-space:nowrap;overflow:hidden;color:var(--ink)}
+.seg:nth-child(1){background:color-mix(in srgb,var(--accent) 16%,var(--surface))}
+.seg:nth-child(2){background:color-mix(in srgb,var(--exp) 20%,var(--surface))}
+.seg:nth-child(3){background:color-mix(in srgb,var(--mkt) 18%,var(--surface))}
+.seg:nth-child(4){background:color-mix(in srgb,var(--ang) 16%,var(--surface))}
+.marker{position:absolute;top:-4px;bottom:-4px;width:3px;background:var(--ink);border-radius:2px}
+.bar-legend{display:flex;justify-content:space-between;color:var(--muted);font-size:13px;font-variant-numeric:tabular-nums}
+.stats-row{display:flex;flex-wrap:wrap;gap:24px;font-variant-numeric:tabular-nums}
+.stat b{font-family:var(--font-display);font-size:24px;display:block}
+.stat span{color:var(--muted);font-size:14px}
+/* week nav */
+.nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.nav button{font:inherit;font-size:14px;cursor:pointer;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:7px 13px}
+.nav button:hover{border-color:var(--accent)}
+.nav button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--surface);font-weight:700}
+.nav .now{position:relative}
+.nav .now::after{content:"";position:absolute;top:3px;right:4px;width:7px;height:7px;border-radius:50%;background:var(--warn)}
+.arrow{font-weight:700;min-width:40px}
+button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.week-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px}
+.phase-tag{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.progress{font-variant-numeric:tabular-nums;color:var(--muted)}
+.progress b{color:var(--ink)}
+/* week grid */
+.week{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:10px}
+.day{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.day.is-today{border:2px solid var(--accent);box-shadow:0 0 0 4px var(--accent-soft)}
+.day.is-off{background:transparent;border-style:dashed}
+.day header{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px}
+.dname{font-family:var(--font-display);font-weight:700;font-size:17px}
+.ddate{color:var(--muted);font-variant-numeric:tabular-nums}
+.tag{font-size:12px;font-weight:700;padding:2px 8px;border-radius:999px;background:var(--accent-soft);color:var(--accent)}
+.tag.today-tag{background:var(--accent);color:var(--surface)}
+.note{font-size:14px;color:var(--warn);background:var(--warn-soft);border-radius:8px;padding:6px 8px;margin:0}
+.items{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.item label{display:flex;gap:8px;align-items:flex-start;cursor:pointer;padding:7px 8px 7px 10px;border-radius:8px;background:var(--bg);border-left:4px solid var(--sc)}
+.item input{margin:3px 0 0;width:17px;height:17px;flex:none;accent-color:var(--accent)}
+.item .txt{display:flex;flex-direction:column;min-width:0}
+.item .sn{font-weight:700;font-size:15px}
+.item .det{font-size:13.5px;color:var(--muted);overflow-wrap:break-word}
+.item input:checked + .txt{opacity:.5;text-decoration:line-through}
+.item.vocab label{background:transparent;border:1px dashed var(--line);border-left:4px solid var(--pf)}
+.offtxt{color:var(--muted);font-size:14px;margin:0}
+.janvier p{margin:0 0 10px;max-width:68ch}
+.ask ul{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-direction:column;gap:6px}
+.ask label{display:flex;gap:10px;align-items:flex-start;cursor:pointer}
+.ask input{margin-top:3px;width:17px;height:17px;accent-color:var(--accent);flex:none}
+.ask input:checked + span{text-decoration:line-through;color:var(--muted)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+@media (prefers-reduced-motion: no-preference){ .day{transition:border-color .15s} }
+@media (max-width:420px){ .wrap{padding:16px 16px 40px} h1{font-size:25px} }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Mon planning de révision</h1>
+    <p class="sub">Examens de janvier 2027 · 10 matières · Recherche d'information mise de côté</p>
+  </header>
+
+  <section class="panel today" id="today" aria-live="polite"></section>
+
+  <section class="panel phases" aria-label="Les 4 phases">
+    <div class="stats-row" id="stats"></div>
+    <div class="bar" id="bar"></div>
+    <div class="bar-legend"><span>9 nov</span><span>7 déc</span><span>19 déc</span><span>4 jan</span><span>fin jan (à confirmer)</span></div>
+  </section>
+
+  <nav class="nav" id="nav" aria-label="Choisir la semaine"></nav>
+
+  <section aria-live="polite">
+    <div class="week-head">
+      <div>
+        <div class="phase-tag" id="phase"></div>
+        <h2 id="wtitle"></h2>
+      </div>
+      <div class="progress" id="progress"></div>
+    </div>
+    <div class="week" id="week" style="margin-top:12px"></div>
+  </section>
+
+  <div class="legend" id="legend" aria-label="Couleurs des matières"></div>
+
+  <section class="panel ask">
+    <h2>À demander cette semaine</h2>
+    <p class="sub">Sans ces dates, la défense, le blocus et la session restent des estimations. Envoie-les à Claude, il recale tout.</p>
+    <ul id="ask"></ul>
+  </section>
+</div>
+
+<script>
+const SUBJ = {
+  maths:{n:"Mathématiques",c:"--maths"}, stats:{n:"Statistiques",c:"--stats"}, mkt:{n:"Marketing",c:"--mkt"},
+  distrib:{n:"Distribution",c:"--distrib"}, ang:{n:"Anglais",c:"--ang"}, ndl:{n:"Néerlandais",c:"--ndl"},
+  droit:{n:"Droit",c:"--droit"}, actu:{n:"Actualité éco",c:"--actu"}, exp:{n:"Expérience client",c:"--exp"},
+  fr:{n:"Français",c:"--fr"}, pf:{n:"Points faibles",c:"--pf"}
+};
+const EXAM = {
+  maths:"exercices du syllabus, calculs + interprétation", stats:"formules par cœur, sans formulaire",
+  mkt:"quiz Learn + classer macro / micro, offre / demande", distrib:"classer un produit et justifier",
+  ang:"dialogue : comparer, conseiller, poser des questions", ndl:"phrases annoncées : pays, aan het, geen, est-ce que",
+  droit:"exercices d'examen, slides 53 à 72", actu:"analyse de texte sans IA (type SHEIN)",
+  exp:"le concept derrière chaque question d'entretien", fr:"exercices Learn, natures et fonctions"
+};
+const B = (k, moment) => [k, moment + " · 2 séances · " + EXAM[k]];
+const OFF = {off:true};
+const WEEKS = [
+  {id:"s1", start:[2026,10,9], label:"9 – 15 nov", phase:"Phase 1 · Rattrapage", title:"Semaine 1", days:[
+    {s:[["maths","01 · fonction linéaire"],["mkt","01 + 02 · les optiques"]], note:"Vidéo d'anglais d'abord si elle n'est pas faite"},
+    {s:[["stats","01 · introduction"],["distrib","00 lexique + 01 introduction"]], note:"Dernier jour pour finir la vidéo d'anglais"},
+    {s:[["ang","03 · poser une question"],["droit","01 · notion de droit et sources"]], tag:"Férié", note:"Rendre la vidéo d'anglais (jeu de rôle)"},
+    {s:[["ndl","02 · présent et orthographe"],["actu","00 · introduction à l'économie"]]},
+    {s:[["exp","Séance 1 · processus de décision"],["fr","01 + 02 · natures des mots"]]},
+    {s:[["ang","05 · recommandations"],["pf","matière au choix"]]},
+    OFF ]},
+  {id:"s2", start:[2026,10,16], label:"16 – 22 nov", phase:"Phase 1 · Rattrapage", title:"Semaine 2", days:[
+    {s:[["maths","01 · exponentielle"],["mkt","03 + 04 · l'environnement"]]},
+    {s:[["stats","02 · séries et graphiques"],["distrib","02 · typologie de produit"]]},
+    {s:[["ang","06 · comparatif et superlatif"],["droit","02 · les trois codes"]]},
+    {s:[["ndl","03 + 04 · structure de la phrase"],["actu","01 · PESTEL"]]},
+    {s:[["exp","Séance 2 · influences internes"],["fr","02 · fonctions"]]},
+    {s:[["ang","présent : le S à l'envers"],["pf","matière au choix"]]},
+    OFF ]},
+  {id:"s3", start:[2026,10,23], label:"23 – 29 nov", phase:"Phase 1 · Rattrapage", title:"Semaine 3", days:[
+    {s:[["maths","01 · point mort"],["mkt","05 + 06 · offre, demande, 4 niveaux de marché"]]},
+    {s:[["stats","03 · la médiane"],["distrib","03 · circuits direct, court, long"]]},
+    {s:[["ang","07 · simple past, past continuous"],["droit","03 · personnalité juridique, filiation"]]},
+    {s:[["ndl","05 · les langues, aan het"],["actu","02 · agents et circuit économique"]]},
+    {s:[["exp","Séance 3 · influences externes"],["fr","exercices Learn, points faibles"]]},
+    {s:[["ang","01 + 02 · vocabulaire bloquant"],["pf","matière au choix"]]},
+    OFF ]},
+  {id:"s4", start:[2026,10,30], label:"30 nov – 6 déc", phase:"Phase 1 · Rattrapage", title:"Semaine 4", days:[
+    {s:[["maths","ROI / ROMI + cours récents"],["mkt","07 + 08 · marchés, SWOT"]]},
+    {s:[["stats","04 · moyenne + formules par cœur"],["distrib","04 + 05 · choix du circuit, canaux"]]},
+    {s:[["ang","03 + 06 + 07 mélangés"],["droit","04 · nom, autorité parentale, couple"]]},
+    {s:[["ndl","06 + 07 · chiffres, téléphone, âge, prix"],["actu","exercice SHEIN (type examen)"]]},
+    {s:[["exp","Séance 4 · entretien + prépa défense"],["fr","QCM d'entraînement + parcours guidé"]]},
+    {s:[["ang","04 · final task, situation complète"],["pf","matière au choix"]]},
+    OFF ]},
+  {id:"s5", start:[2026,11,7], label:"7 – 13 déc", phase:"Phase 2 · Défense", title:"Semaine 5", days:[
+    {s:[["exp","prépa défense : vidéo + ton interview"],["maths","2e passage, page fermée"]], note:"Vidéo de groupe : à déposer 48 h avant ta défense"},
+    {s:[["exp","prépa défense"],["stats","2e passage, page fermée"]], note:"Défenses du 8 au 17 déc : date de ton groupe à confirmer"},
+    {s:[["ang","2e passage, page fermée"],["mkt","2e passage, page fermée"]]},
+    {s:[["ndl","2e passage, page fermée"],["distrib","2e passage, page fermée"]]},
+    {s:[["exp","prépa défense"],["droit","2e passage, page fermée"]]},
+    {s:[["ang","phrases en situation"],["actu","2e passage, page fermée"]]},
+    OFF ]},
+  {id:"s6", start:[2026,11,14], label:"14 – 20 déc", phase:"Phase 2 · Défense, puis blocus", title:"Semaine 6", days:[
+    {s:[["maths","2e passage, page fermée"],["fr","2e passage, page fermée"]]},
+    {s:[["stats","2e passage, page fermée"],["exp","défense, si pas encore passée"]]},
+    {s:[["ang","2e passage, page fermée"],["mkt","2e passage, page fermée"]]},
+    {s:[["ndl","2e passage, page fermée"],["droit","2e passage, page fermée"]], note:"Dernier jour des défenses"},
+    {s:[["distrib","2e passage, page fermée"],["actu","2e passage, page fermée"]], note:"Fin des cours (à confirmer)"},
+    {s:[B("maths","Matin"),B("ndl","Après-midi")], tag:"Blocus"},
+    {s:[B("stats","Matin"),B("mkt","Après-midi")], tag:"Blocus"} ]},
+  {id:"s7", start:[2026,11,21], label:"21 – 27 déc", phase:"Phase 3 · Blocus", title:"Semaine 7", days:[
+    {s:[B("ang","Matin"),B("distrib","Après-midi")], tag:"Blocus"},
+    {s:[B("droit","Matin"),B("actu","Après-midi")], tag:"Blocus"},
+    {s:[B("exp","Matin"),B("fr","Après-midi")], tag:"Blocus"},
+    {off:true, tag:"Réveillon"},
+    {off:true, tag:"Noël"},
+    {s:[B("maths","Matin"),B("ang","Après-midi")], tag:"Blocus"},
+    {s:[B("stats","Matin"),B("ndl","Après-midi")], tag:"Blocus"} ]},
+  {id:"s8", start:[2026,11,28], label:"28 déc – 3 jan", phase:"Phase 3 · Blocus", title:"Semaine 8", days:[
+    {s:[B("mkt","Matin"),B("droit","Après-midi")], tag:"Blocus"},
+    {s:[B("distrib","Matin"),B("actu","Après-midi")], tag:"Blocus"},
+    {s:[B("ang","Matin"),B("fr","Après-midi")], tag:"Blocus"},
+    {off:true, tag:"Réveillon"},
+    {off:true, tag:"Nouvel an"},
+    {s:[B("maths","Matin"),B("stats","Après-midi")], tag:"Blocus"},
+    {s:[B("ndl","Matin"),B("exp","Après-midi")], tag:"Blocus"} ]},
+  {id:"jan", label:"Janvier", phase:"Phase 4 · Session", title:"Session de janvier", janvier:true}
+];
+const ASK = [
+  "Horaire de la session de janvier, toutes les matières (Learn ou secrétariat)",
+  "Expérience client : date de la défense de ton groupe + date du QCM",
+  "Marketing : date de la défense orale (macro-environnement)",
+  "Anglais : date d'examen + chapitre gardé ou retiré",
+  "Français : date limite du parcours guidé (30 %)",
+  "Mathématiques et droit : dates d'examen"
+];
+const DAYN = ["Lundi","Mardi","Mercredi","Jeudi","Vendredi","Samedi","Dimanche"];
+const MON = ["jan","fév","mars","avr","mai","juin","juil","août","sept","oct","nov","déc"];
+const MONL = ["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"];
+const KEY = "raji-planning-janvier-v1";
+let done = {};
+try { done = JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch(e) { done = {}; }
+function save(){ try { localStorage.setItem(KEY, JSON.stringify(done)); } catch(e) {} }
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const dayDate = (w,i) => new Date(w.start[0], w.start[1], w.start[2] + i, 12);
+const sameDay = (a,b) => a.getFullYear()===b.getFullYear() && a.getMonth()===b.getMonth() && a.getDate()===b.getDate();
+const now = new Date(); const today = new Date(now.getFullYear(), now.getMonth(), now.getDate(), 12);
+
+function findToday(){
+  for (const w of WEEKS){ if (w.janvier) continue;
+    for (let i=0;i<7;i++){ if (sameDay(dayDate(w,i), today)) return {w,i}; } }
+  return null;
+}
+function currentWeekId(){
+  const t = findToday(); if (t) return t.w.id;
+  return today < dayDate(WEEKS[0],0) ? WEEKS[0].id : "jan";
+}
+function itemsOf(w,i){
+  const d = w.days[i]; const list = [];
+  (d.s || []).forEach((s,k) => list.push({id:`${w.id}-${i}-${k}`, k:s[0], det:s[1]}));
+  list.push({id:`${w.id}-${i}-v`, k:"pf", vocab:true, det:"10 anglais + 10 néerlandais, avec Claude"});
+  return list;
+}
+function itemHTML(it){
+  const name = it.vocab ? "Vocab" : SUBJ[it.k].n;
+  return `<li class="item${it.vocab?" vocab":""}" style="--sc:var(${SUBJ[it.k].c})"><label><input type="checkbox" id="${it.id}" data-id="${it.id}"${done[it.id]?" checked":""}><span class="txt"><span class="sn">${esc(name)}</span><span class="det">${esc(it.det)}</span></span></label></li>`;
+}
+
+function renderToday(){
+  const el = document.getElementById("today"); const t = findToday();
+  if (!t){ el.innerHTML = `<h2>Le planning démarre le lundi 9 novembre</h2>`; return; }
+  const d = t.w.days[t.i]; const date = dayDate(t.w,t.i);
+  const title = `Aujourd'hui, ${DAYN[t.i].toLowerCase()} ${date.getDate()} ${MONL[date.getMonth()]}`;
+  let body;
+  if (d.off){ body = `<p class="sub">Repos. Seulement le vocab.</p>`; }
+  else {
+    body = `<ul class="today-list">` + d.s.map(s => `<li class="pill" style="--sc:var(${SUBJ[s[0]].c})"><span class="dot"></span>${esc(SUBJ[s[0]].n)} <span style="font-weight:400;color:var(--muted)">${esc(s[1])}</span></li>`).join("") + `<li class="pill" style="--sc:var(--pf)"><span class="dot"></span>Vocab</li></ul>`;
+  }
+  el.innerHTML = `<h2>${esc(title)}</h2>${body}${d.note?`<p class="alert">${esc(d.note)}</p>`:""}<p class="hint">Pour commencer, écris à Claude <code>fais-moi réviser maths</code> ou <code>vocab</code>.</p>`;
+}
+
+function renderStats(){
+  const start = new Date(2026,10,9,12), blocus = new Date(2026,11,19,12), jan = new Date(2027,0,4,12), end = new Date(2027,0,31,12);
+  const day = 86400000;
+  const toBlocus = Math.round((blocus - today)/day), toJan = Math.round((jan - today)/day);
+  let total=0, n=0;
+  WEEKS.forEach(w => { if (w.janvier) return; w.days.forEach((d,i) => itemsOf(w,i).forEach(it => { if (!it.vocab){ total++; if (done[it.id]) n++; } })); });
+  document.getElementById("stats").innerHTML =
+    `<div class="stat"><b>${toBlocus>0?toBlocus:0} jours</b><span>avant le blocus</span></div>`+
+    `<div class="stat"><b>${toJan>0?toJan:0} jours</b><span>avant la session (début janvier, à confirmer)</span></div>`+
+    `<div class="stat"><b>${n} / ${total}</b><span>séances faites</span></div>`;
+  const segs = [["Rattrapage",start,new Date(2026,11,7,12)],["Défense",new Date(2026,11,7,12),blocus],["Blocus",blocus,jan],["Session",jan,end]];
+  const span = end - start;
+  let html = segs.map(s => `<div class="seg" style="width:${((s[2]-s[1])/span*100).toFixed(2)}%">${s[0]}</div>`).join("");
+  const pos = Math.min(Math.max((today - start)/span, 0), 1)*100;
+  html += `<div class="marker" style="left:calc(${pos.toFixed(2)}% - 1px)" title="Aujourd'hui"></div>`;
+  document.getElementById("bar").innerHTML = html;
+}
+
+let current = currentWeekId();
+function renderNav(){
+  const cw = currentWeekId(); const idx = WEEKS.findIndex(w => w.id===current);
+  let html = `<button class="arrow" data-go="${idx-1}" aria-label="Semaine précédente"${idx===0?" disabled":""}>←</button>`;
+  html += WEEKS.map(w => `<button data-week="${w.id}" aria-pressed="${w.id===current}" class="${w.id===cw?"now":""}">${esc(w.label)}</button>`).join("");
+  html += `<button class="arrow" data-go="${idx+1}" aria-label="Semaine suivante"${idx===WEEKS.length-1?" disabled":""}>→</button>`;
+  document.getElementById("nav").innerHTML = html;
+}
+function renderWeek(){
+  const w = WEEKS.find(x => x.id===current);
+  document.getElementById("phase").textContent = w.phase;
+  document.getElementById("wtitle").textContent = w.janvier ? w.title : `${w.title} · ${w.label}`;
+  const box = document.getElementById("week"); const prog = document.getElementById("progress");
+  if (w.janvier){
+    prog.textContent = "";
+    box.innerHTML = `<div class="panel janvier" style="grid-column:1/-1"><p><b>L'horaire HELMo n'est pas encore connu.</b> Dès que tu l'as, envoie-le à Claude : il place chaque examen ici.</p><p>La règle : les 2 jours avant un examen, seulement cette matière. Tout « À retenir par cœur », les points faibles, un exercice type examen.</p><p>Le soir d'un examen : une séance légère sur le suivant, puis repos. Le vocab continue jusqu'aux examens d'anglais et de néerlandais.</p></div>`;
+    return;
+  }
+  let total=0, n=0;
+  box.innerHTML = w.days.map((d,i) => {
+    const date = dayDate(w,i); const isToday = sameDay(date,today);
+    const items = itemsOf(w,i); items.forEach(it => { if (!it.vocab){ total++; if (done[it.id]) n++; } });
+    const tags = (isToday?`<span class="tag today-tag">Aujourd'hui</span>`:"") + (d.tag?`<span class="tag">${esc(d.tag)}</span>`:"");
+    const body = d.off ? `<p class="offtxt">Repos. Seulement le vocab.</p><ul class="items">${items.map(itemHTML).join("")}</ul>`
+                       : `${d.note?`<p class="note">${esc(d.note)}</p>`:""}<ul class="items">${items.map(itemHTML).join("")}</ul>`;
+    return `<article class="day${isToday?" is-today":""}${d.off?" is-off":""}"><header><span class="dname">${DAYN[i]}</span><span class="ddate">${date.getDate()} ${MON[date.getMonth()]}</span>${tags}</header>${body}</article>`;
+  }).join("");
+  prog.innerHTML = `<b>${n} / ${total}</b> séances faites cette semaine`;
+}
+function renderLegend(){
+  document.getElementById("legend").innerHTML = Object.keys(EXAM).map(k => `<span style="--sc:var(${SUBJ[k].c})"><span class="dot"></span>${esc(SUBJ[k].n)}</span>`).join("");
+}
+function renderAsk(){
+  document.getElementById("ask").innerHTML = ASK.map((a,i) => `<li><label><input type="checkbox" id="ask-${i}" data-id="ask-${i}"${done["ask-"+i]?" checked":""}><span>${esc(a)}</span></label></li>`).join("");
+}
+function renderAll(){ renderToday(); renderStats(); renderNav(); renderWeek(); }
+
+document.addEventListener("change", e => {
+  const id = e.target && e.target.dataset && e.target.dataset.id; if (!id) return;
+  if (e.target.checked) done[id] = 1; else delete done[id];
+  save(); renderStats(); if (!id.startsWith("ask-")) renderWeekProgressOnly();
+});
+function renderWeekProgressOnly(){
+  const w = WEEKS.find(x => x.id===current); if (w.janvier) return;
+  let total=0,n=0; w.days.forEach((d,i) => itemsOf(w,i).forEach(it => { if (!it.vocab){ total++; if (done[it.id]) n++; } }));
+  document.getElementById("progress").innerHTML = `<b>${n} / ${total}</b> séances faites cette semaine`;
+}
+document.getElementById("nav").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  if (b.dataset.week) current = b.dataset.week;
+  else if (b.dataset.go !== undefined){ const i = +b.dataset.go; if (WEEKS[i]) current = WEEKS[i].id; }
+  renderNav(); renderWeek();
+});
+renderLegend(); renderAsk(); renderAll();
+</script>
+</body>
+</html>

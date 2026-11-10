@@ -1,0 +1,375 @@
+<title>Carte de l'environnement marketing</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&display=swap">
+<style>
+/* Layout: the prof's three nested circles up top, then one band per zone (macro, marché, entreprise), leaves in a grid under each band, traps at the end. Zone colours follow the prof's slide: blue macro, orange marché, pink entreprise. */
+:root {
+  --bg: #f5f6f8;
+  --surface: #ffffff;
+  --ink: #1b2230;
+  --muted: #5a6475;
+  --rule: #d9dde5;
+  --macro: #2f6db5;
+  --macro-tint: #e6eef8;
+  --marche: #c4630f;
+  --marche-tint: #fbebdd;
+  --ent: #b83c62;
+  --ent-tint: #f8e3ea;
+  --warn: #8a5a00;
+  --warn-tint: #fff4d6;
+  --display: "Bricolage Grotesque", "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  --body: "Atkinson Hyperlegible", "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #12161d; --surface: #1a2029; --ink: #e7eaf0; --muted: #a3acbb; --rule: #2e3644;
+    --macro: #86b5ec; --macro-tint: #18263a;
+    --marche: #f2a65f; --marche-tint: #33231a;
+    --ent: #ef93ae; --ent-tint: #34202a;
+    --warn: #f3c969; --warn-tint: #2f2814;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #12161d; --surface: #1a2029; --ink: #e7eaf0; --muted: #a3acbb; --rule: #2e3644;
+  --macro: #86b5ec; --macro-tint: #18263a;
+  --marche: #f2a65f; --marche-tint: #33231a;
+  --ent: #ef93ae; --ent-tint: #34202a;
+  --warn: #f3c969; --warn-tint: #2f2814;
+  color-scheme: dark;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--body);
+  font-size: 15px;
+  line-height: 1.5;
+}
+.wrap {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding-block: 28px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid;
+  gap: 32px;
+}
+h1, h2, h3 { font-family: var(--display); text-wrap: balance; margin: 0; }
+p { margin: 0; }
+strong { font-weight: 700; }
+
+/* Header */
+.top { display: flex; flex-wrap: wrap; gap: 16px; align-items: end; justify-content: space-between; }
+.eyebrow { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+h1 { font-size: clamp(28px, 4.6vw, 44px); font-weight: 800; line-height: 1.05; letter-spacing: -.01em; }
+.lede { color: var(--muted); max-width: 62ch; margin-top: 6px; }
+.quiz-btn {
+  font: 700 14px/1 var(--body);
+  color: var(--ink); background: var(--surface);
+  border: 1.5px solid var(--ink); border-radius: 999px;
+  padding: 10px 16px; cursor: pointer;
+}
+.quiz-btn[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+.quiz-btn:focus-visible, .def:focus-visible { outline: 3px solid var(--macro); outline-offset: 2px; }
+
+/* Intro: rings + method */
+.intro { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 28px; align-items: start; }
+.rings { margin: 0; display: grid; gap: 10px; }
+.rings svg { width: 100%; max-width: 440px; height: auto; display: block; }
+.rings svg text { font-family: var(--body); }
+.c-macro { fill: var(--macro-tint); stroke: var(--macro); stroke-width: 2; }
+.c-marche { fill: var(--marche-tint); stroke: var(--marche); stroke-width: 2; }
+.c-ent { fill: var(--ent-tint); stroke: var(--ent); stroke-width: 2; }
+.rings svg .t-disp { font-family: var(--display); font-weight: 800; }
+.t-macro { fill: var(--macro); } .t-marche { fill: var(--marche); } .t-ent { fill: var(--ent); }
+.t-ink { fill: var(--ink); } .t-muted { fill: var(--muted); } .t-b { font-weight: 700; }
+.l-ink { stroke: var(--ink); fill: none; }
+.note { font-size: 13px; color: var(--muted); font-style: italic; }
+.rings figcaption { font-size: 13px; color: var(--muted); }
+.method { display: grid; gap: 18px; }
+.method h2 { font-size: 22px; font-weight: 800; }
+.steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; counter-reset: s; }
+.steps li { display: grid; grid-template-columns: 32px minmax(0, 1fr); gap: 12px; align-items: start; counter-increment: s; }
+.steps li::before {
+  content: counter(s);
+  font: 800 18px/32px var(--display); text-align: center;
+  width: 32px; height: 32px; border-radius: 50%;
+  background: var(--ink); color: var(--bg);
+}
+.steps b { display: block; }
+.steps span { color: var(--muted); font-size: 14px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { font-size: 13px; padding: 3px 10px; border-radius: 999px; border: 1px solid var(--rule); background: var(--surface); }
+.keydefs { display: grid; gap: 8px; border-top: 1px solid var(--rule); padding-top: 14px; font-size: 14px; }
+
+/* Zones */
+.zone { display: grid; gap: 14px; }
+.zone-head {
+  display: grid; grid-template-columns: minmax(0, 15rem) minmax(0, 1fr); gap: 8px 24px;
+  padding: 16px 18px; border-radius: 6px;
+}
+.zone-head h2 { font-size: 26px; font-weight: 800; line-height: 1.05; }
+.zone-head .tag { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; font-weight: 700; display: block; margin-top: 6px; }
+.zone-head .text { display: grid; gap: 6px; }
+.out { font-weight: 700; }
+.z-macro .zone-head { background: var(--macro-tint); }
+.z-macro h2, .z-macro .tag, .z-macro .out, .z-macro .letter { color: var(--macro); }
+.z-marche .zone-head { background: var(--marche-tint); }
+.z-marche h2, .z-marche .tag, .z-marche .out, .z-marche .letter { color: var(--marche); }
+.z-ent .zone-head { background: var(--ent-tint); }
+.z-ent h2, .z-ent .tag, .z-ent .out, .z-ent .letter { color: var(--ent); }
+
+.leaves { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px 22px; }
+.leaf { display: grid; gap: 6px; align-content: start; border-top: 2px solid var(--rule); padding-top: 10px; min-width: 0; }
+.z-macro .leaf { border-top-color: var(--macro); }
+.z-marche .leaf { border-top-color: var(--marche); }
+.z-ent .leaf { border-top-color: var(--ent); }
+.leaf h3 { font-size: 18px; font-weight: 800; display: flex; align-items: baseline; gap: 8px; }
+.letter { font: 800 26px/1 var(--display); min-width: 1.2em; }
+.leaf p, .leaf li { font-size: 14px; }
+.leaf ul { margin: 0; padding-left: 18px; display: grid; gap: 2px; }
+.ex { color: var(--muted); }
+.ex::before { content: "Café · "; font-weight: 700; color: var(--ink); }
+.trap { font-size: 13.5px; background: var(--warn-tint); color: var(--ink); padding: 6px 9px; border-radius: 4px; }
+.trap::before { content: "Piège · "; font-weight: 700; color: var(--warn); }
+.ind { font-size: 13.5px; }
+.ind::before { content: "Indicateurs · "; font-weight: 700; }
+
+/* Traps */
+.traps h2 { font-size: 26px; font-weight: 800; margin-bottom: 12px; }
+.trap-table-wrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; min-width: 560px; font-size: 14px; }
+th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+th { font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); font-weight: 700; }
+td:first-child { font-style: italic; }
+.foot { font-size: 12.5px; color: var(--muted); border-top: 1px solid var(--rule); padding-top: 12px; }
+
+/* Quiz mode: blur the definitions, tap one to reveal it */
+body.quiz .def { filter: blur(6px); cursor: pointer; user-select: none; transition: filter .15s; }
+body.quiz .def.shown { filter: none; }
+@media (prefers-reduced-motion: reduce) { body.quiz .def { transition: none; } }
+
+@media (max-width: 760px) {
+  .intro { grid-template-columns: minmax(0, 1fr); }
+  .zone-head { grid-template-columns: minmax(0, 1fr); }
+}
+@media print {
+  @page { size: A4; margin: 12mm; }
+  :root, :root:not([data-theme="light"]), :root[data-theme="dark"] {
+    --bg: #ffffff; --surface: #ffffff; --ink: #1b2230; --muted: #5a6475; --rule: #d9dde5;
+    --macro: #2f6db5; --macro-tint: #e6eef8; --marche: #c4630f; --marche-tint: #fbebdd;
+    --ent: #b83c62; --ent-tint: #f8e3ea; --warn: #8a5a00; --warn-tint: #fff4d6;
+    color-scheme: light;
+  }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { font-size: 11.5px; background: #fff; }
+  .wrap { padding: 0; gap: 18px; max-width: none; }
+  .quiz-btn { display: none; }
+  .zone, .traps, .intro { break-inside: avoid; }
+  .leaf { break-inside: avoid; }
+}
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <div>
+      <p class="eyebrow">Marketing · HELMo · Autoformation 3 · fil rouge Café Liégeois</p>
+      <h1>L'environnement de l'entreprise</h1>
+      <p class="lede">Macro, micro externe, micro interne, PESTELD, influence publique, intermédiaires, offre, demande. Chaque notion avec sa définition et un exemple sur le café en grains.</p>
+    </div>
+  </header>
+
+  <section class="intro" aria-label="Le schéma et la méthode">
+    <figure class="rings">
+      <svg viewBox="0 0 420 300" role="img" aria-labelledby="rings-title">
+        <title id="rings-title">Trois cercles emboîtés : le macro autour du marché, le marché autour de l'entreprise</title>
+        <defs>
+          <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+            <path d="M0,0 L10,5 L0,10 z" class="t-ink"/>
+          </marker>
+        </defs>
+        <circle cx="150" cy="150" r="140" class="c-macro"/>
+        <circle cx="150" cy="150" r="92" class="c-marche"/>
+        <circle cx="150" cy="150" r="46" class="c-ent"/>
+        <text x="150" y="36" text-anchor="middle" class="t-disp t-macro" font-size="17">MACRO</text>
+        <text x="150" y="52" text-anchor="middle" font-size="11" class="t-ink">PESTELD · facteurs</text>
+        <text x="150" y="84" text-anchor="middle" class="t-disp t-marche" font-size="14">MARCHÉ</text>
+        <text x="150" y="98" text-anchor="middle" font-size="10" class="t-ink">micro externe</text>
+        <text x="81" y="146" text-anchor="middle" font-size="10" class="t-ink">offre</text>
+        <text x="81" y="160" text-anchor="middle" font-size="9" class="t-ink">interm.</text>
+        <text x="219" y="146" text-anchor="middle" font-size="10" class="t-ink">demande</text>
+        <text x="219" y="160" text-anchor="middle" font-size="9" class="t-ink">public</text>
+        <text x="150" y="146" text-anchor="middle" class="t-disp t-ent" font-size="11">ENTREPRISE</text>
+        <text x="150" y="160" text-anchor="middle" font-size="9.5" class="t-ink">micro interne</text>
+        <text x="150" y="276" text-anchor="middle" font-size="10.5" class="t-macro t-b">→ opportunités · menaces</text>
+        <path d="M236,62 Q285,92 243,130" fill="none" class="l-ink" stroke-width="1.8" marker-end="url(#arr)"/>
+        <text x="296" y="74" font-size="11" class="t-ink t-b">influence</text>
+        <text x="296" y="88" font-size="11" class="t-ink t-b">unilatérale</text>
+        <text x="296" y="102" font-size="10" class="t-muted">le marché ne change</text>
+        <text x="296" y="115" font-size="10" class="t-muted">pas le macro</text>
+        <line x1="150" y1="200" x2="150" y2="236" class="l-ink" stroke-width="1.8" marker-start="url(#arr)" marker-end="url(#arr)"/>
+        <text x="158" y="216" font-size="10.5" class="t-ink t-b">bilatérale</text>
+        <text x="158" y="229" font-size="9.5" class="t-muted">(réciproque)</text>
+        <text x="296" y="190" font-size="10.5" class="t-ent t-b">entreprise</text>
+        <text x="296" y="204" font-size="10.5" class="t-ent t-b">→ forces · faiblesses</text>
+      </svg>
+      <figcaption>Le schéma de la slide 2 du prof : la flèche part du macro vers le marché. Analyse externe = macro + marché. Analyse interne = l'entreprise.</figcaption>
+    </figure>
+
+    <div class="method">
+      <h2>Classer un extrait en 3 questions</h2>
+      <ol class="steps">
+        <li><div><b>Ça parle de mon marché ?</b><span>Le produit, ses substituts, ses concurrents. Non : <strong>macro</strong>. Oui : <strong>micro externe</strong>.</span></div></li>
+        <li><div><b>Qui agit ?</b><span>Les ventes, les concurrents : <strong>offre</strong>. Les consommateurs : <strong>demande</strong>. Fournisseurs, distributeurs : <strong>intermédiaires</strong>. Un groupe libre, non payé : <strong>influence publique</strong>. L'entreprise elle-même : <strong>micro interne</strong>.</span></div></li>
+        <li><div><b>Quelle case, et quel mot le prouve ?</b><span>Réponse en 3 temps : zone · case · pourquoi.</span></div></li>
+      </ol>
+      <div>
+        <p style="font-weight:700;margin-bottom:6px">Recontextualiser chaque extrait</p>
+        <div class="chips"><span class="chip">qui</span><span class="chip">quoi</span><span class="chip">où</span><span class="chip">quand (après 2023)</span><span class="chip">combien</span><span class="chip">source APA</span></div>
+      </div>
+      <div class="keydefs">
+        <p><strong>Environnement</strong> · <span class="def">ensemble des acteurs et forces externes à l'entreprise susceptibles d'avoir un impact sur elle.</span></p>
+        <p><strong>Macro</strong> · <span class="def">des facteurs qui affectent l'ensemble du marché analysé. Influence unilatérale.</span></p>
+        <p><strong>Micro</strong> · <span class="def">des acteurs qui interviennent dans l'entourage immédiat de l'entreprise. Influence bilatérale.</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="zone z-macro" aria-labelledby="h-macro">
+    <div class="zone-head">
+      <div><h2 id="h-macro">Macro-environnement</h2><span class="tag">PESTELD · on s'adapte sans contrôler</span></div>
+      <div class="text">
+        <p class="def">Trois conditions, toutes les trois : <strong>externe au marché</strong> + <strong>influence le marché</strong> (sinon pas pertinent) + <strong>unilatéral</strong> (l'entreprise ne peut pas le changer).</p>
+        <p class="out">Donne des opportunités et des menaces.</p>
+      </div>
+    </div>
+    <div class="leaves">
+      <article class="leaf">
+        <h3><span class="letter">P+L</span>Politico-légal</h3>
+        <p class="def">Les décisions politiques et les lois que subissent les entreprises <strong>et</strong> les consommateurs. Des lois, mais aussi des politiques de soutien (un budget, une campagne).</p>
+        <p class="ex">une loi impose l'origine du produit sur l'emballage.</p>
+        <p class="trap">l'État qui dit que le café est mauvais pour le cœur, c'est politico-légal, pas l'influence publique.</p>
+      </article>
+      <article class="leaf">
+        <h3><span class="letter">E</span>Économique</h3>
+        <p class="def">Ce qui touche le <strong>pouvoir d'achat</strong> des consommateurs et les <strong>coûts de production</strong> de l'entreprise (+ travail, chômage, loisirs).</p>
+        <p class="ex">l'inflation ; le cours du café qui varie.</p>
+        <p class="trap">le prix d'une marque concurrente, c'est l'offre, pas l'économique.</p>
+      </article>
+      <article class="leaf">
+        <h3><span class="letter">S</span>Socioculturel</h3>
+        <p class="def">Modes de vie, habitudes, tendances, valeurs et normes, qui viennent des <strong>groupes</strong> auxquels on appartient.</p>
+        <p class="ex">le télétravail : on boit son café à la maison.</p>
+        <p class="trap">une tendance <em>en général</em> = socioculturel. La même tendance <em>sur le café</em> = demande.</p>
+      </article>
+      <article class="leaf">
+        <h3><span class="letter">T</span>Technologique</h3>
+        <p class="def">Les innovations, progrès et automatisations qui changent la <strong>production</strong>, la <strong>distribution</strong> et l'<strong>utilisation</strong> des produits.</p>
+        <p class="ex">des machines de torréfaction automatique ; des capsules recyclables qui gardent la pression.</p>
+      </article>
+      <article class="leaf">
+        <h3><span class="letter">E</span>Écologique · naturel</h3>
+        <p class="def">La nature, le climat, l'environnement, l'état de pollution.</p>
+        <p class="ex">une sécheresse au Brésil détruit des récoltes.</p>
+        <p class="trap">la chaleur = naturel. Le prix qui monte à cause d'elle = économique.</p>
+      </article>
+      <article class="leaf">
+        <h3><span class="letter">D</span>Démographique</h3>
+        <p class="def">La description <strong>objective</strong> de la population dans son évolution : on <strong>compte</strong> (âge, sexe, ménages, naissances).</p>
+        <p class="ex">968 000 couples mariés avec un enfant en Belgique.</p>
+        <p class="trap">jamais ce que les gens consomment ou veulent (« les filles mangent plus de fraises en hiver » n'est pas démographique).</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="zone z-marche" aria-labelledby="h-marche">
+    <div class="zone-head">
+      <div><h2 id="h-marche">Micro externe</h2><span class="tag">le marché · 4 cases</span></div>
+      <div class="text">
+        <p class="def">Les intervenants de l'<strong>entourage immédiat</strong> de l'entreprise, sur le <strong>même marché</strong> qu'elle. Influence <strong>bilatérale</strong> : il faut deux interlocuteurs qui s'influencent.</p>
+        <p class="out">Donne des opportunités et des menaces.</p>
+      </div>
+    </div>
+    <div class="leaves">
+      <article class="leaf">
+        <h3>Offre</h3>
+        <p class="def">Les <strong>chiffres globaux</strong> du marché et la description des <strong>concurrents</strong>.</p>
+        <p class="ind">ventes en valeur, en volume, parts de marché, taux de croissance, distribution.</p>
+        <p class="ex">Grand-Mère lance des capsules un peu moins chères.</p>
+      </article>
+      <article class="leaf">
+        <h3>Demande</h3>
+        <p class="def">Le comportement du consommateur <strong>sur le marché</strong> : quoi, combien, qui, quand, où.</p>
+        <p class="ind">nombre d'acheteurs, quantité achetée par consommateur, taux de pénétration, indice de consommation.</p>
+        <p class="ex">les 35-45 ans boivent en moyenne 4 cafés par jour.</p>
+        <p class="trap">un seul consommateur (« Jean-Luc aime… ») n'est pas pertinent.</p>
+      </article>
+      <article class="leaf">
+        <h3>Intermédiaires</h3>
+        <p class="def">Les <strong>fournisseurs</strong> et sous-traitants (sources d'approvisionnement) et les <strong>distributeurs</strong>.</p>
+        <p class="ex">la distribution réclame des objets promo avec le café (mug, casquette).</p>
+        <p class="note">Fiche Environnement : deux cases, fournisseurs et distributeurs.</p>
+      </article>
+      <article class="leaf">
+        <h3>Influence publique</h3>
+        <p class="def">Des <strong>groupes de pression</strong>, pas des clients, <strong>non payés</strong>, à qui on n'a rien demandé, qui pèsent sur l'image.</p>
+        <p class="ex">une association de médecins publie que Café Liégeois est le meilleur pour la digestion.</p>
+        <p class="trap">un influenceur payé par l'entreprise = micro interne. Spontané = influence publique.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="zone z-ent" aria-labelledby="h-ent">
+    <div class="zone-head">
+      <div><h2 id="h-ent">Micro interne</h2><span class="tag">l'entreprise · analyse interne</span></div>
+      <div class="text">
+        <p class="def">Ce que l'entreprise <strong>décide et fait elle-même</strong>. Ici, pas de case offre ou demande : on dit force ou faiblesse.</p>
+        <p class="out">Donne des forces et des faiblesses, jamais une opportunité.</p>
+      </div>
+    </div>
+    <div class="leaves">
+      <article class="leaf">
+        <h3>Ce qu'on analyse</h3>
+        <ul>
+          <li>mission, objectifs, stratégies, valeurs</li>
+          <li>avantages concurrentiels défendables</li>
+          <li>marketing-mix</li>
+          <li>organisation, structure, culture</li>
+          <li>ressources, compétences</li>
+        </ul>
+      </article>
+      <article class="leaf">
+        <h3>Exemples Café Liégeois</h3>
+        <p class="ex">investit dans une torréfaction qui ne casse pas les grains : une force.</p>
+        <p class="ex">paie une influenceuse pour vanter ses capsules : sa stratégie.</p>
+      </article>
+      <article class="leaf">
+        <h3>Vers le SWOT</h3>
+        <p class="def">Forces + faiblesses (l'entreprise) + opportunités + menaces (macro et marché) donnent le diagnostic, puis les stratégies.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="traps" aria-labelledby="h-traps">
+    <h2 id="h-traps">Les pièges déjà rencontrés</h2>
+    <div class="trap-table-wrap">
+      <table>
+        <thead><tr><th>La phrase</th><th>Le réflexe faux</th><th>La bonne réponse</th></tr></thead>
+        <tbody>
+          <tr><td>Les Belges aiment le praliné (en général)</td><td>demande</td><td>macro socioculturel. « Au niveau du chocolat, les Belges aiment… » = demande.</td></tr>
+          <tr><td>40 % des Belges veulent manger moins de sucre</td><td>démographique (il y a un chiffre)</td><td>socioculturel : une envie, pas un comptage</td></tr>
+          <tr><td>Belvita baisse son prix de 2,59 € à 2,29 €</td><td>macro économique</td><td>micro externe, offre : une marque concurrente</td></tr>
+          <tr><td>Une association publie un test : Café Liégeois est le moins amer</td><td>micro interne (le nom apparaît)</td><td>micro externe, influence publique : c'est l'association qui agit</td></tr>
+          <tr><td>Café Liégeois paie une influenceuse</td><td>offre</td><td>micro interne, une force ou une faiblesse</td></tr>
+          <tr><td>Eloise boit 3 L de boissons végétales par semaine</td><td>demande</td><td>pas pertinent : un seul consommateur</td></tr>
+          <tr><td>En 2003, les consos boivent dans des gobelets plastifiés</td><td>demande</td><td>pas pertinent : trop ancien</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <p class="foot">Sources : slides du chapitre 2 (Boland – Gribomont, HELMo), cours oral du 6 octobre, vidéos compétences clés 1 et 2, PDF drill café. Les exemples de café viennent du cours et des exercices de la classe.</p>
+</div>

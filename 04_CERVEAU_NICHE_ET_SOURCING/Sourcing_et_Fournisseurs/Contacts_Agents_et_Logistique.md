@@ -19,7 +19,7 @@ tags: [fournisseurs, logistique, delais, echantillons]
 ## A1. Pourquoi le délai RÉEL est la donnée maîtresse
 
 > [!danger] La règle qui remonte jusqu'à la boutique
-> Le délai affiché en boutique doit être **≤ 30 jours et tenu**. Il ne se déduit pas du délai annoncé par le fournisseur : un fournisseur annonce un délai commercial, il ne garantit pas un délai constaté. Annoncer en boutique un délai fondé sur une promesse non vérifiée revient à **promettre au client quelque chose qu'on ne sait pas tenir** — c'est-à-dire à mentir, même sans intention.
+> Le délai affiché en boutique doit être **réel, annoncé et tenu**. Il ne se déduit pas du délai annoncé par le fournisseur : un fournisseur annonce un délai commercial, il ne garantit pas un délai constaté. Annoncer en boutique un délai fondé sur une promesse non vérifiée revient à **promettre au client quelque chose qu'on ne sait pas tenir** — c'est-à-dire à mentir, même sans intention.
 > Conséquence : **le délai affichable est une conclusion du sourcing, pas une décision marketing.** Tant que le délai réel n'est pas mesuré sur au moins un envoi complet, la niche reste en GO conditionnel.
 
 Composition du délai réel, poste par poste — c'est la somme qui compte, pas le maillon le plus visible :
@@ -38,7 +38,7 @@ Méthode de fixation du délai affiché :
 1. Mesurer le délai **de bout en bout** sur chaque envoi (date de commande → date de livraison réelle), jamais segment par segment estimé.
 2. Retenir le **pire cas observé** (ou le délai en dessous duquel tombent au moins 9 envois sur 10), **jamais la moyenne** : la moyenne déçoit la moitié des clients.
 3. Ajouter une marge de sécurité explicite (jours fériés, pointe saisonnière, douane).
-4. Comparer à 30 jours. Au-dessus → **veto**, changement de fournisseur, de mode de transport, ou constitution de stock.
+4. Comparer le délai réel au délai que la boutique pourrait annoncer. S'il n'est pas tenable → **veto**, changement de fournisseur, de mode de transport, ou constitution de stock.
 5. Ré-mesurer à chaque envoi et corriger le délai affiché **à la hausse comme à la baisse**. Un délai affiché qui ne bouge jamais est un délai qu'on ne mesure plus.
 
 ## A1 bis. Marketplace ou agent — le seuil de bascule
@@ -95,7 +95,7 @@ Le fournisseur ne se qualifie pas seulement sur son délai : il se qualifie auss
 **Ce qui ne compte pas**, et chacun de ces cas se rencontre :
 
 - une référence qu'**aucun fournisseur identifié ne tient** — une idée de produit n'est pas une référence ;
-- une référence dont le seul fournisseur annonce un **délai supérieur à 30 jours** : elle échoue déjà la première condition de l'étage, elle ne peut pas servir à passer la seconde ;
+- une référence dont le seul fournisseur annonce un **délai que l'on ne sait pas tenir** : elle échoue déjà la première condition de l'étage, elle ne peut pas servir à passer la seconde ;
 - une couleur ou une taille **affichée sur une fiche mais indisponible** au palier retenu — l'affichage d'une place de sourcing n'engage rien.
 
 **Le seuil : 15 références.** En dessous, l'étage 5 s'arrête et la niche part au registre des écartées **avec le compte relevé**, pas avec la mention « catalogue insuffisant ».
@@ -111,12 +111,12 @@ Le fournisseur ne se qualifie pas seulement sur son délai : il se qualifie auss
 
 > [!check] Décision du 2026-08-15 — on source en **AliExpress Choice**, pas en AliExpress ordinaire, pas en Alibaba
 > **Le modèle est l'achat à l'unité, sans stock.** AliExpress vend à la pièce, Alibaba vend du stock avec des minimums de 100 à 500 unités. Une boutique qui vise 50 à 200 références pour ranker en SEO ne peut pas les stocker toutes : c'est AliExpress qui porte le catalogue, et Alibaba qui prendra le relais produit par produit quand un gagnant se dégagera. Sources et divergences : `wiki/entities/AliExpress`, `wiki/entities/Alibaba`.
-> **Pourquoi Choice et pas l'AliExpress ordinaire.** Le programme Choice garantit une livraison de **7 à 10 jours** là où l'expédition ordinaire est longue et imprévisible — c'est ce qui rend le délai compatible avec le plafond de 30 jours du gate HALAL, et sans lui le dropshipping AliExpress ne l'est pas. Il porte en plus quatre protections qui déplacent le risque hors de nous : remboursement si le colis est endommagé, remboursement s'il est perdu, remboursement s'il n'est pas livré sous 35 jours, et **retour garanti 90 jours**. Un client mécontent renvoie à leur adresse, pas à la nôtre.
+> **Pourquoi Choice et pas l'AliExpress ordinaire.** Le programme Choice garantit une livraison de **7 à 10 jours** là où l'expédition ordinaire est longue et imprévisible. Il porte en plus quatre protections qui déplacent le risque hors de nous : remboursement si le colis est endommagé, remboursement s'il est perdu, remboursement s'il n'est pas livré sous 35 jours, et **retour garanti 90 jours**. Un client mécontent renvoie à leur adresse, pas à la nôtre.
 > **Ce qu'on refuse, sans exception.** Un produit vendu **uniquement en bundle** : on achète à l'unité ou on passe. Un produit Choice dont les frais de livraison ne sont pas nuls sans que ces frais aient été intégrés au prix de vente. Un produit à livraison gratuite mais dont le délai affiché dépasse le plafond — la gratuité s'achète souvent en semaines.
 > **Ce qu'on vérifie à chaque relevé** : présence du badge Choice · frais de livraison (zéro, ou intégrés au prix) · **délai affiché**, lu et daté · absence d'obligation de bundle · nombre de ventes et d'avis. Un relevé sans le délai n'est pas un relevé.
 > **Viser un maximum de références en Choice** dans le catalogue : c'est ce qui rend la promesse de livraison tenable sur l'ensemble de la boutique, et pas seulement sur le produit d'appel.
 
-> [!check] Décision de Raji du 2026-08-17 — le modèle est confirmé et il est exclusif : **drop halal via AliExpress, jamais de stock**
+> [!check] Décision de Raji du 2026-08-17 — le modèle est confirmé et il est exclusif : **dropshipping via AliExpress, jamais de stock**
 > Posée face au cas concret qui aurait justifié le conteneur (lit cabane : 60 500/mois, meilleur Trends de sa campagne, mais unité AliExpress au prix du détail FR). Raji tranche : **on ne passe pas au stock/conteneur, même quand l'arithmétique de l'unité est serrée** — le modèle reste l'achat à l'unité AliExpress (Choice de préférence), zéro stock, zéro MOQ. Conséquences mécaniques, appliquées le jour même : une niche dont la catégorie est **bloquée sur AliExpress** est morte définitivement dans ce modèle (couteau japonais, catégorie lames — rejet définitif) ; une niche dont l'unité ne marge pas se retravaille **à l'intérieur d'AliExpress** (autres réfs, autre segment de taille, accessoires margés autour du héros) ou meurt — jamais par un devis Alibaba. Ce que la décision ne ferme pas : Alibaba reste l'étape de **relais produit par produit quand un gagnant est prouvé** (A2 ter) — c'est l'entrée en stock *spéculatif* avant preuve qui est refusée.
 > **Priorité d'instruction ajoutée par Raji le même jour** : ce qui compte le plus dans une niche validée, ce sont **les produits best-sellers des concurrents** — les fiches TrendTrack les donnent boutique par boutique (section Best Seller). À l'étape teardown (grille complète), le relevé des best-sellers concurrents devient un livrable obligatoire.
 
@@ -137,7 +137,7 @@ Le fournisseur ne se qualifie pas seulement sur son délai : il se qualifie auss
 | Quelle est votre capacité si la demande est multipliée ? | ordre de grandeur honnête | promesse illimitée = promesse creuse |
 
 > [!warning] Sur les visuels fournisseur
-> Les visuels du fournisseur sont réutilisables **seulement** s'ils montrent le produit réellement livré, sans visage d'homme visible et sans aucune femme dans le cadre, et sans marque tierce. Dans les faits, la majorité des packs fournisseurs comporte des visuels non conformes : **prévoir dès le sourcing une production visuelle propre** (produit seul, mains, macro) — c'est un coût du modèle, à intégrer dans la fiche de marge.
+> Les visuels du fournisseur sont réutilisables **seulement** s'ils montrent le produit réellement livré, et sans marque tierce. Dans les faits, la majorité des packs fournisseurs comporte des visuels non conformes : **prévoir dès le sourcing une production visuelle propre** (produit seul, mains, macro) — c'est un coût du modèle, à intégrer dans la fiche de marge.
 
 ### A3 bis. Les leviers de négociation (2026-08-27)
 
@@ -145,7 +145,7 @@ Le § A3 dit **quoi demander** ; il ne disait pas **comment obtenir**. Cinq levi
 
 1. ⭐ **La projection de ventes documentée** — un fichier montrant la courbe mensuelle, les unités et le CA attendu. Double effet : il prouve le professionnalisme, et il donne à l'usine — qui porte des coûts fixes — la visibilité dont elle a besoin pour s'engager.
 2. **La chaîne de valeur explicitée** — de meilleurs prix → plus de budget d'acquisition → plus de ventes → commandes plus grosses et plus fréquentes chez eux. On parle de « nous », jamais de « moi ».
-3. ⭐ **Négocier en basse saison, juste après le Nouvel An chinois** — les usines sortent d'un creux d'activité et sont plus souples sur les MOQ, les lead times et les prix. **Même calendrier que le risque de délai** (`00_CERVEAU_MERE/04_Conformité HALAL` § 6), deux usages opposés : on relève les dates une fois, on s'en sert deux fois.
+3. ⭐ **Négocier en basse saison, juste après le Nouvel An chinois** — les usines sortent d'un creux d'activité et sont plus souples sur les MOQ, les lead times et les prix. **Même calendrier que le risque de délai**, deux usages opposés : on relève les dates une fois, on s'en sert deux fois.
 4. **La « test order »** — quand le MOQ est trop élevé, formuler la commande comme un test suivi de commandes plus grosses. **À condition que ce soit l'intention réelle** : la source pose elle-même l'interdit de mentir.
 5. **Demander le prix à plusieurs paliers** (50 / 500 / 1 000 pièces) dès le premier message : connaître le prix des gros volumes permet de tenter de l'obtenir plus bas. Le taux de change se négocie aussi.
 
@@ -174,7 +174,7 @@ Sources et divergences : `wiki/concepts/Négociation fournisseur`, `wiki/concept
 
 > Cette section ne s'ouvre qu'au **passage en marque** : elle suppose une niche qui tourne et un fournisseur déjà qualifié par A1-A4. En dropshipping, rien ici ne s'applique.
 
-**L'escalier des payment terms.** Le paiement différé au fournisseur est **autorisé** — arbitrage de Raji du 2026-08-27, consigné dans `00_CERVEAU_MERE/04_Conformité HALAL` § 6 : ce paragraphe régit la vente au client, pas l'achat à l'usine. L'escalier se gagne avec la confiance et ne se demande pas au premier échange : **30 % d'acompte / 70 % après contrôle qualité** au départ, puis 20/80, 10/90, 100 % en fin de production, 70 % + 30 % à un mois, 50/50, jusqu'à **100 % à 60 jours après réception du stock**. À ce dernier palier la marchandise est vendue et encaissée avant d'être payée — c'est le levier de trésorerie que le dropshipping ne donne pas. Ce que l'ouverture ne couvre pas : **l'échéance négociée se tient à la date convenue**, le retard délibéré n'en fait pas partie.
+**L'escalier des payment terms.** Le paiement différé au fournisseur est **autorisé** — arbitrage de Raji du 2026-08-27. L'escalier se gagne avec la confiance et ne se demande pas au premier échange : **30 % d'acompte / 70 % après contrôle qualité** au départ, puis 20/80, 10/90, 100 % en fin de production, 70 % + 30 % à un mois, 50/50, jusqu'à **100 % à 60 jours après réception du stock**. À ce dernier palier la marchandise est vendue et encaissée avant d'être payée — c'est le levier de trésorerie que le dropshipping ne donne pas. Ce que l'ouverture ne couvre pas : **l'échéance négociée se tient à la date convenue**, le retard délibéré n'en fait pas partie.
 
 **Le contrôle qualité se paie avant le solde, jamais après.** Produits fabriqués : acompte → production → **contrôle qualité** → solde. Produits déjà en stock chez l'usine : **contrôle qualité** → paiement. L'ordre est le point entier : une fois la marchandise payée et sortie, aucune clause ne se fait respecter à distance. Le contrôle est délégué à un tiers (SGS, Intertek, QIMA), **200 à 300 USD par production**, partiel ou complet — négligeable rapporté à une production, et c'est ce qui rend opposable tout le reste.
 
@@ -240,7 +240,7 @@ raison_si_ecarte:   <une phrase factuelle>
 |---|---|---|---|---|---|---|---|
 | `<#1>` | `<YYYY-MM-DD>` | `<n j>` | `<YYYY-MM-DD>` | `<n>` | `<mode>` | `<+/- n>` | `<douane / production / transport>` |
 
-> Synthèse à recalculer après chaque envoi : `délai réel médian : <n> j` · `pire cas observé : <n> j` · `délai affichable retenu : <n> j` · `≤ 30 j : oui / non`.
+> Synthèse à recalculer après chaque envoi : `délai réel médian : <n> j` · `pire cas observé : <n> j` · `délai affichable retenu : <n> j` · `délai tenu : oui / non`.
 
 **Qualité & réactivité**
 
@@ -327,7 +327,7 @@ Le motif est explicite : depuis la France, « vous sortez beaucoup plus de cash 
 
 **La cotation se demande deux fois** : une première **approximative, avant tout achat**, pour calculer la marge — « beaucoup oublient le shipping, achètent du stock et se rendent compte après » — puis une seconde à la commande réelle. Elle exige une **packing list** fournie par l'usine : détail de la commande, **dimensions et poids des cartons, poids volumique, adresse de pick-up**. Sans elle, aucun transitaire ne peut chiffrer.
 
-⛔ **Un point du corpus est écarté par le gate** : la source évoque des « astuces pour éviter que le client sache que ça vient de Chine ». Dissimuler l'origine de l'expédition contredit `00_CERVEAU_MERE/04_Conformité HALAL` § 6 et `01_Constantes_Operateur` § 2. **On donne un numéro de suivi lisible parce que c'est un bon service, jamais pour masquer quoi que ce soit.** Le « stock en France » affiché suit la même règle : légitime tant qu'il est vrai, allégation fausse dès qu'une partie du catalogue part encore de Chine.
+⛔ **Un point du corpus est écarté** : la source évoque des « astuces pour éviter que le client sache que ça vient de Chine ». Dissimuler l'origine de l'expédition contredit `01_Constantes_Operateur` § 2. **On donne un numéro de suivi lisible parce que c'est un bon service, jamais pour masquer quoi que ce soit.** Le « stock en France » affiché suit la même règle : légitime tant qu'il est vrai, allégation fausse dès qu'une partie du catalogue part encore de Chine.
 
 Sources et divergences : `wiki/concepts/3PL`, `wiki/concepts/Transitaire`, `wiki/concepts/Incoterm`.
 
@@ -356,9 +356,8 @@ delai_reel_median:    <n j>
 delai_reel_pire_cas:  <n j>
 marge_securite:       <n j>          # jours fériés, pointe saisonnière, douane
 DELAI_AFFICHE:        <n j>          # pire cas + marge, arrondi vers le haut
-conforme_30j:         oui | non      # non → veto, remonter au hub
+delai_tenu:           oui | non      # non → veto, remonter au hub
 mention_boutique:     "<phrase exacte affichée au client>"
-transparence:         "<mention sur-commande / fabrication après achat, si applicable>"
 revu_le:              <YYYY-MM-DD>
 ```
 
@@ -372,7 +371,7 @@ La `mention_boutique` écrite ici est celle qui sera reprise telle quelle dans l
 2. **Afficher la moyenne des délais.** Un client sur deux sera déçu, et la promesse sera fausse pour lui.
 3. **Commander un échantillon par un mode d'expédition plus rapide que la production.** On mesure alors un délai qui n'existera jamais en réel.
 4. **Publier les specs du fournisseur sans les avoir vérifiées.** Poids, dimensions et matière se mesurent soi-même.
-5. **Réutiliser le pack visuel du fournisseur** sans contrôle : visages, femmes à l'image, marques tierces, produits retouchés — non conformes.
+5. **Réutiliser le pack visuel du fournisseur** sans contrôle : marques tierces, produits retouchés — non conformes.
 6. **Négocier sur un canal non archivé.** Sans trace écrite, aucun recours en cas de litige.
 7. **Laisser une case du tableau des délais vide en la comblant de mémoire.** Une case inventée ici devient un mensonge publié en boutique.
 8. **N'avoir aucun plan B.** Un fournisseur unique sur un produit héros est un point de rupture unique.
@@ -384,7 +383,7 @@ La `mention_boutique` écrite ici est celle qui sera reprise telle quelle dans l
 - [ ] Au moins un échantillon commandé, payé et reçu dans les conditions réelles d'expédition (B4).
 - [ ] Specs mesurées soi-même et comparées aux specs annoncées ; écarts écrits.
 - [ ] Tableau des délais B1 rempli sur au moins un envoi complet ; médian et pire cas calculés.
-- [ ] Fiche B6 remplie : délai affiché dérivé du **pire cas + marge**, conformité ≤ 30 j tranchée, mention boutique rédigée.
+- [ ] Fiche B6 remplie : délai affiché dérivé du **pire cas + marge**, délai tenu tranché, mention boutique rédigée.
 - [ ] Options logistiques B3 renseignées avec **délais constatés** et traitement douane/TVA import.
 - [ ] Signaux d'alerte de la §A4 passés en revue ; aucun signal grave ouvert.
 - [ ] Production visuelle propre budgétée (produit seul / mains / macro), visuels fournisseur non conformes écartés.

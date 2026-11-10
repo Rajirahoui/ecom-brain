@@ -173,16 +173,14 @@ Verdict du stress test : si **deux scénarios sur quatre** rendent la contributi
 ## 8. Ce qui se décide ICI — et nulle part ailleurs
 
 > [!danger] Deux contraintes se tranchent au sourcing, jamais à la rédaction de la fiche produit
-> **1. Le délai affiché.** Le délai annoncé en boutique doit être ≤ 30 jours **et tenu**. Il se calcule sur le délai **réellement constaté** (préparation fournisseur + transport + dédouanement + acheminement final), pas sur le délai commercial promis par le fournisseur. Détail du relevé : [[04_CERVEAU_NICHE_ET_SOURCING/Sourcing_et_Fournisseurs/Contacts_Agents_et_Logistique|contacts, agents & logistique]]. Un délai réel supérieur à 30 jours est un veto d'entrée, pas un problème de formulation.
+> **1. Le délai affiché.** Le délai annoncé en boutique doit être réel, annoncé **et tenu**. Il se calcule sur le délai **réellement constaté** (préparation fournisseur + transport + dédouanement + acheminement final), pas sur le délai commercial promis par le fournisseur. Détail du relevé : [[04_CERVEAU_NICHE_ET_SOURCING/Sourcing_et_Fournisseurs/Contacts_Agents_et_Logistique|contacts, agents & logistique]]. Un délai réel non tenable est un veto d'entrée, pas un problème de formulation.
 > **2. Le prix barré.** Un prix barré n'est licite que s'il correspond à un prix **réellement pratiqué antérieurement** (mensonge sinon — et la règle d'affichage des réductions en France/UE impose un prix de référence réel : vérifier le texte en vigueur avant toute promotion). Concrètement : si l'on veut pouvoir faire une promotion plus tard, il faut **avoir vendu au prix plein d'abord**, ce qui se planifie ici, dans la structure de prix — pas en inventant un prix de départ le jour de la promo.
 
-Trois autres décisions à verrouiller à cette étape :
+Une autre décision à verrouiller à cette étape :
 
 | Décision | Règle |
 |---|---|
 | Frais de port | soit intégrés au prix, soit annoncés **avant** le checkout — jamais de coût qui apparaît au dernier écran |
-| Transparence sur-commande / dropshipping | si le produit est fabriqué ou expédié après commande, le modèle doit supporter que ce soit **dit clairement** ; si l'économie ne tient que parce que le client l'ignore, l'économie ne tient pas |
-| Paiement | intégral à la commande (condition du cadre Bai Salam retenu par le système) — à intégrer dans le plan de trésorerie |
 
 > [!note] Il existe une version rapide de ce calcul — elle est en amont, et elle ne décide rien d'ici
 > L'étage 3c de l'entonnoir rend un verdict économique avant qu'un fournisseur soit contacté, sur des estimations gratuites : un prix relevé sur la page de résultats, un prix catalogue affiché, un CPC d'outil. Elle vit en [[04_CERVEAU_NICHE_ET_SOURCING/Sourcing_et_Fournisseurs/Epreuve_Economique_Amont|épreuve économique amont]]. Ce qu'elle épargne à ce fichier-ci : les candidats dont l'économie ne pouvait pas tenir n'arrivent plus jusqu'au tableau du § 6, où chaque ligne demande un devis, un poids de colis et un barème de prestataire.
@@ -215,7 +213,7 @@ Sur les retours : en cas de rétractation dans le délai légal de 14 jours, le 
 - [ ] Contribution unitaire, taux de contribution, CAC maximum supportable, ROAS de point mort et point mort mensuel calculés.
 - [ ] Stress test §7 joué sur les quatre scénarios, résultat écrit.
 - [ ] Politique de retour décidée et son coût intégré à la provision retours.
-- [ ] Délai **réel** constaté connu et ≤ 30 j — sinon veto remonté au hub.
+- [ ] Délai **réel** constaté connu et tenable — sinon veto remonté au hub.
 - [ ] Position sur le prix barré tranchée : prix plein réellement pratiqué avant toute promotion future, ou aucune promotion annoncée.
 - [ ] Frais de port : intégrés ou annoncés avant checkout — décision écrite.
 - [ ] Chaque chiffre porte sa source et sa date ; aucune case « environ » ne subsiste dans une fiche marquée GO ferme.

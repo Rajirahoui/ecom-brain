@@ -1,0 +1,53 @@
+---
+type: matiere
+title: Recherche d'information
+cerveau: ETUDES
+matiere: recherche-d-information
+prof: Géraldine Senterre (cours « Technique d'apprentissage — Recherche documentaire », 8 h)
+examen: travail à déposer sur la plateforme (recherche documentaire selon la méthode) · bibliographie APA 7 parfaite = prérequis, sinon 1/20 · ⚠️ date de remise non connue
+created: 2026-10-23
+updated: 2026-11-08
+tags: [etudes, recherche-d-information]
+---
+
+# Recherche d'information
+
+> Hub : [[06_ETUDES/00_Cerveau ETUDES]] · Méthode : [[06_ETUDES/01_Methode]]
+
+## Chapitres
+
+| NN | Chapitre | Déposé le | Support prof | Doutes ⚠️ |
+|---|---|---|---|---|
+| 01 | [[06_ETUDES/recherche-d-information/01-recadrer-la-recherche-documentaire\|1. Recadrer : comment on fait une recherche documentaire]] | 2026-10-23 | non — notes seules | 3 |
+| 02 | [[06_ETUDES/recherche-d-information/02-recherche-documentaire-methodologie-seances-1-a-4\|2. La recherche documentaire, séances 1 à 4 (Senterre)]] | 2026-11-08 | oui — slides séances 1-3 et 4 + tableau du Learning Centre | 1 |
+
+## Ce que le prof attend
+
+Le cours apprend à **faire une recherche documentaire** (« c'est ça le taff »). Méthode en 5 étapes : comprendre la demande, définir le sujet, brainstorming, mind map, questions de recherche. Le tableau de concepts sert à enrichir la recherche.
+
+**Prof : Géraldine Senterre.** Le cours s'appelle « Technique d'apprentissage — Recherche documentaire » (8 h, Bac 1 Marketing 2026-2027). Il couvre aussi les techniques d'apprentissage (mémoire, stratégies actives, cartes heuristiques), pas encore reçues.
+
+**Évaluation** : un travail déposé sur la plateforme, recherche documentaire selon la méthode, **TOUS** les critères. **Bibliographie APA 7 parfaite = prérequis** : ratée, c'est 1/20 et le travail est à représenter. Cas fil rouge de la prof : le marché des déodorants en Belgique.
+
+**Évaluer une source** : pertinence + 6 critères (fiabilité de la source, crédibilité de l'auteur, validité, objectivité, exactitude, actualité), test rapide, méthode SIFT (chapitre 02).
+
+⚠️ Date de remise du travail non connue.
+
+## Travaux
+
+| Date | Travail | Fichier | Statut |
+|---|---|---|---|
+| 2026-11-02 | Recherche documentaire « les déodorants » : 5 étapes du cours, tableau de concepts, réponses sourcées (11 sources), évaluation des sources | `travaux/ML8 - Tahraoui - Reda - Recherche documentaire deodorants.docx` | fait par Claude à la demande de Raji (« fais-en à ma place ») · ⚠️ consigne écrite jamais reçue : sujet seul donné par Raji, format, date et lieu de remise inconnus · Raji a précisé ensuite : pour l'instant, seulement la recherche sur le marché |
+| 2026-11-02 | Sources sur **le marché du déodorant** (la vraie demande) : 11 sources vérifiées une par une, classées en 6 thèmes, plus la liste des sources écartées | `travaux/ML8 - Tahraoui - Reda - Sources marche du deodorant.docx` | fait par Claude · chiffres relus sur chaque source le 2026-11-02 |
+| 2026-11-02 | **Version finale** : recherche documentaire « le marché du déodorant », toutes les étapes du cours (définitions Kotler et Armstrong + cours de marketing + Académie, brainstorming, mind map, 7 questions de recherche, tableau de concepts) + réponses sourcées + évaluation + 15 sources | `travaux/ML8 - Tahraoui - Reda - Recherche documentaire marche du deodorant.docx` | **à redonner à Raji quand il le redemande** · pas encore rendu |
+| 2026-11-08 | **Consigne reçue** : le marché du déodorant **en Belgique en 2026**, avec les bases payantes de l'école. Extraits copiés mot pour mot, source sous chacun, classés par indicateurs du cours de marketing (ch. 3) : Passport (rapport « Deodorants in Belgium », juin 2026), Statista (Market Insights Belgique, en €), Belga.press (9 articles 2026), LSA (accroches seules) | `travaux/ML8 - Tahraoui - Reda - Extraits et sources marche du deodorant Belgique 2026.docx` | fait par Claude · ⚠️ LSA : articles « Réservé aux abonnés » avec le compte de Raji, seul le début est lisible · Statista (40,5 % en ligne) contredit Passport (9 %) : signalé dans le fichier |
+| 2026-11-08 | **Version à remettre**, refaite avec la méthode du cours (chapitre 02) : nature du travail, définitions sourcées (Académie française, Statista), brainstorming, mind map QQOQCP, c'est / ce n'est pas, question de recherche (modèle de la prof) découpée en 9 sous-questions, catégories de sources, tableau de concepts FR/EN/NL, requêtes + bruit/silence. Extraits mot pour mot classés par indicateurs du chapitre 3 de marketing (définir le marché, taille, structure de l'offre, parts de marché, accessibilité, prix, quantifier/qualifier la demande, macro). Évaluation : pertinence + 6 critères par source, sources écartées, SIFT sur Passport vs Statista. Bibliographie APA 7 (15 références) | `travaux/ML8 - Tahraoui - Reda - Recherche documentaire marche du deodorant Belgique 2026.docx` | fait par Claude · toutes les citations Passport et Belga revérifiées le 08-11 · ajout : règlement (UE) 2026/909 (EUR-Lex, aluminium) et Le Soir/AFP 29/04 (CMR) · ⚠️ remplace le fichier « Extraits et sources … » du même jour · ⚠️ date de remise inconnue |
+| 2026-11-08 | Aide personnelle (**ne pas rendre**) : les 15 sources du devoir en français simple, une fiche chacune (qui, quand, où la retrouver, fiable ?, ce qu'elle dit, partie du devoir), classées en 5 groupes + tableau « je cherche… je vais voir… » | `travaux/POUR MOI - Mes sources en clair (ne pas rendre).docx` | fait par Claude à la demande de Raji |
+
+## Points faibles
+
+_Alimenté à chaque session d'apprentissage._
+
+| Notion | Chapitre | Raté le | Revu le |
+|---|---|---|---|
+| | | | |

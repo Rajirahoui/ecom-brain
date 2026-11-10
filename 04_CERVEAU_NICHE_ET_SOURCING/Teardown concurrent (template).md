@@ -80,7 +80,7 @@ statut: en cours | complet | ingéré wiki
 
 **Ce qui fait cheap** — éléments concrets qui trahissent (stock photos, popups agressifs, faux compteurs, incohérences) :
 
-⚠️ Faux compteurs / fausse urgence repérés chez eux = à documenter ici mais **jamais à copier** — 04_Conformité HALAL.
+⚠️ Faux compteurs / fausse urgence repérés chez eux = à documenter ici mais **jamais à copier**.
 
 ## 6. Preuve sociale — MINE D'OR persona
 

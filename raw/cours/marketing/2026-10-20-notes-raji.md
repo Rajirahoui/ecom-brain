@@ -1,0 +1,17 @@
+- Marché principal
+- Produit étudié 
+- Café 
+- Donc le marché pro ncipal dans ce cas c le prod
+- Donc c bien un marché qui est défini selon des caractéristiques objective plage 
+- Le marché picniapl va répondre a un besoin a quelle demande ? Hydraté plus énergie
+- Marché substitué , du thé
+- Marché générique déplacement électrique a une seule route ça rit répondre au femme besoin 
+- Marché complemente : obligatoire, machine eau , contenant 
+- non obligatoire un biscuit , sucre , lait 
+- Marché principal,Gyroroue marché des moyenne de déplacement électrique 
+- Marché substitue : overboard
+- Complementaire: protection genoux, casque pas obligatoire obligatoire 
+- Generaique : vélo voiture tronittet . 
+- Le marché générique il dois tjrs avoir le besoin 
+- Toujours une une question sur la définition application 
+- Branson rafreaichisante petitallante a base de cola c la def des 3 poison mise coca red bull et pepsi

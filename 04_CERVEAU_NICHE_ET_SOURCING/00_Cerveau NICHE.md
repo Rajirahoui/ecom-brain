@@ -77,18 +77,18 @@ Règle : **un verdict sans `raison` factuelle n'est pas un verdict.** « Ça me 
 | Étage | Question tranchée | Fichier / outil | Coût typique | Sortie si échec |
 |---|---|---|---|---|
 | **0** | La niche est-elle déjà en usine, ou déjà écartée ? | registre `Niches/` + `🗂️ DASHBOARD` | minutes | **DOUBLON** → stop, on rouvre l'existant |
-| **1** | Le produit est-il licite et démontrable dans nos règles ? | checklist `00_CERVEAU_MERE/04_Conformité HALAL.md` | minutes | **ILLICITE / INDÉMONTRABLE** → stop définitif |
+| **1** | Le produit est-il légal à la vente et démontrable ? | — | minutes | **ILLICITE / INDÉMONTRABLE** → stop définitif |
 | **2** | Quel canal ce produit vise-t-il ? | §4 (carrefour) | minutes | **AUCUN canal identifiable** → stop |
 | **3a** | Passe-t-il la grille impulsion ? | [[04_CERVEAU_NICHE_ET_SOURCING/Validation_Niche_Meta_TikTok/Criteres_Effet_Wow_et_Impulsion\|Grille Meta / TikTok]] | 1-3 h | score < seuil → stop ou bascule 3b |
 | **3b.0** | Que pratique réellement le marché ? | [[04_CERVEAU_NICHE_ET_SOURCING/Validation_Niche_Google_SEO/Criteres_Volumes_et_Intention\|Grille Google / SEO]] § 4 (protocole G8) | ~10 min | médiane sous le plancher → **stop sans notation** |
 | **3b** | Passe-t-il la grille demande existante ? | [[04_CERVEAU_NICHE_ET_SOURCING/Validation_Niche_Google_SEO/Criteres_Volumes_et_Intention\|Grille Google / SEO]] — vetos en § 2, score en § 3 | 1-3 h | un des sept vetos tombé → stop · score < seuil → stop ou bascule 3a |
 | **3c** | L'économie tient-elle avec des données gratuites ? | [[04_CERVEAU_NICHE_ET_SOURCING/Sourcing_et_Fournisseurs/Epreuve_Economique_Amont\|Épreuve économique amont]] | ~30 min | échec aux deux bornes **et** après leviers → stop |
 | **4** | L'économie unitaire tient-elle ? | [[04_CERVEAU_NICHE_ET_SOURCING/Sourcing_et_Fournisseurs/Fiches_Calcul_Marges\|Fiches calcul marges]] | 1 h | contribution insuffisante → stop (ou re-sourcing) |
-| **5** | Un fournisseur réel tient-il le délai ≤ 30 j, et la niche porte-t-elle 15 références ? | [[04_CERVEAU_NICHE_ET_SOURCING/Sourcing_et_Fournisseurs/Contacts_Agents_et_Logistique\|Contacts, agents & logistique]] | jours (échantillon) | délai réel > 30 j → stop · moins de 15 références sourçables → stop |
+| **5** | Un fournisseur réel tient-il un délai réel annonçable, et la niche porte-t-elle 15 références ? | [[04_CERVEAU_NICHE_ET_SOURCING/Sourcing_et_Fournisseurs/Contacts_Agents_et_Logistique\|Contacts, agents & logistique]] | jours (échantillon) | délai réel non tenable ou non constaté → stop · moins de 15 références sourçables → stop |
 | **6** | Le terrain est-il prenable face aux concurrents ? | [[04_CERVEAU_NICHE_ET_SOURCING/Teardown concurrent (template)\|Teardown concurrent]] ×2-4 | 2-4 h | terrain verrouillé sans angle → stop |
 | **7** | Verdict + ouverture du dossier | §7 | minutes | — |
 
-**Étage 1 en détail** (le seul veto qui ne se négocie jamais) : produit licite · pas de contrefaçon ni marque copiée · description vraie possible (état, matière, origine connus) · **le produit peut être montré sans visage d'homme visible et sans aucune femme à l'image** · délai annonçable ≤ 30 j · transparence sur-commande possible · paiement intégral à la commande. Un seul item impossible → l'idée meurt ici, avant toute recherche de volume.
+**Étage 1 en détail** (le seul veto qui ne se négocie jamais) : produit licite · pas de contrefaçon ni marque copiée · description vraie possible (état, matière, origine connus) · délai réel annonçable et tenu. Un seul item impossible → l'idée meurt ici, avant toute recherche de volume.
 
 **Étage 3b, précision** : la grille Google porte **sept** vetos et non cinq — V6 (charge émotionnelle non établie) et V7 (niche saisonnière sur ce canal) se posent avec V1-V5, avant toute notation. Et le panier passe **avant** le score : un panier réalisable sous le plancher arrête la niche ici, sans fiche de marge et sans note. Ce que 3b.0 change : ce panier ne s'estime plus, il se **mesure** — un relevé de prix concurrents, daté et portant sa requête, dont la médiane est le nombre qu'on oppose au plancher. Tant que le relevé n'existait pas, le plancher s'opposait à une impression ; il s'oppose maintenant à un nombre que n'importe qui peut rejouer. Seuils, tests de relevé et protocole : `04_CERVEAU_NICHE_ET_SOURCING/Validation_Niche_Google_SEO/Criteres_Volumes_et_Intention.md` § 2 (les sept vetos), § 3 (G8, panier) et § 4 (la méthode de relevé). Le hub oriente, il ne redonne aucun chiffre.
 
@@ -122,7 +122,7 @@ Un produit peut être **rerouté** : score faible en impulsion mais volume de re
 
 | Fichier | Type | Ce qu'il tranche |
 |---|---|---|
-| [[04_CERVEAU_NICHE_ET_SOURCING/Validation_Niche_Meta_TikTok/Criteres_Effet_Wow_et_Impulsion\|Critères effet wow & impulsion]] | méthode | grille de validation canal payant social — démonstrabilité, surprise, faisabilité créative sous contrainte HALAL, marge/CAC |
+| [[04_CERVEAU_NICHE_ET_SOURCING/Validation_Niche_Meta_TikTok/Criteres_Effet_Wow_et_Impulsion\|Critères effet wow & impulsion]] | méthode | grille de validation canal payant social — démonstrabilité, surprise, faisabilité créative, marge/CAC |
 | [[04_CERVEAU_NICHE_ET_SOURCING/Validation_Niche_Google_SEO/Criteres_Volumes_et_Intention\|Critères volumes & intention]] | méthode | grille de validation demande existante — volume FR, intention, difficulté, SERP, silo · **+ tableau comparatif des deux grilles** |
 | [[04_CERVEAU_NICHE_ET_SOURCING/Validation_Niche_Meta_TikTok/Lecture_Signaux_Concurrents\|Lecture des signaux concurrents]] | méthode | valider par la dépense des autres : 4 critères de produit testable (marge ×4,5, demande 3 mois, time-to-market, contenu disponible), 3 patterns de courbe d'ads, choix du marché |
 | [[04_CERVEAU_NICHE_ET_SOURCING/Methode — Chasse sites de niche Google Shopping\|Chasse sites de niche Google Shopping]] | méthode | trouver, en appels API, les sites de niche dont une même annonce Shopping tourne en France depuis 90 jours avec des affichages (règle de Raji, skill `chasse-sites-niche`) |
@@ -145,10 +145,9 @@ Aval : le verdict GO part vers l'étape 2 du pipeline (persona), qui produit le 
 | Raison du NO-GO initial | Donnée nouvelle qui autorise un ré-examen |
 |---|---|
 | Marge insuffisante | nouveau fournisseur / nouveau palier de prix / nouveau mode d'expédition chiffré |
-| Délai fournisseur > 30 j | délai réel constaté ≤ 30 j sur un envoi test documenté |
+| Délai fournisseur réel non tenable ou non constaté | délai réel constaté sur un envoi test documenté |
 | Pas de volume de recherche | relevé de volume FR daté montrant une demande apparue |
 | SERP verrouillée | disparition/recul d'un acteur, ou nouvelle grappe sémantique libre |
-| Démonstration impossible sans visage/femme à l'image | plan de tournage alternatif validé (mains, objet, dos, voix off) |
 | Produit réglementé / allégations impossibles | évolution réglementaire ou certification obtenue, sourcée |
 | Charge émotionnelle non établie (**V6**) | les traces manquantes relevées et datées — au moins deux des trois du test, jamais une note compensatoire ailleurs |
 | Saisonnalité sur le canal Google (**V7**) | **on n'attend pas la fenêtre** : le veto est un veto de canal, ses seules issues sont la grille impulsion ou un marché géographique où la même niche est annuelle, relevé Google Trends de ce pays à l'appui ([[04_CERVEAU_NICHE_ET_SOURCING/Validation_Niche_Google_SEO/Criteres_Volumes_et_Intention\|grille Google / SEO]] § 2) |
@@ -161,7 +160,7 @@ Aval : le verdict GO part vers l'étape 2 du pipeline (persona), qui produit le 
 
 | Verdict | Condition | Ce qu'on fait dans la minute |
 |---|---|---|
-| **GO** | tous les vetos passés + score canal ≥ seuil + contribution unitaire positive après CAC repère + fournisseur avec délai réel ≤ 30 j | créer `Niches/<niche>/` + `_index.md` (frontmatter : statut `intake fait`, étape suivante `persona`) + y déposer la fiche de validation |
+| **GO** | tous les vetos passés + score canal ≥ seuil + contribution unitaire positive après CAC repère + fournisseur avec délai réel constaté et tenable | créer `Niches/<niche>/` + `_index.md` (frontmatter : statut `intake fait`, étape suivante `persona`) + y déposer la fiche de validation |
 | **GO conditionnel** | tout passe sauf **une** donnée non encore mesurée (ex. délai réel en attente d'échantillon) | ouvrir le dossier en statut `bloqué`, écrire la condition et sa date limite ; aucune dépense d'acquisition avant levée |
 | **NO-GO** | un veto tombé, ou score < seuil, ou économie négative | ligne au registre des écartées : niche, date, raison factuelle, donnée qui autoriserait le ré-examen |
 
@@ -201,10 +200,10 @@ Le verdict est **daté**. Un verdict de plus de 6 mois sur une niche non lancée
 ## 10. Definition of done
 
 - [ ] Étage 0 fait : aucune niche existante ni écartée ne correspond (vérification tracée).
-- [ ] Étage 1 fait : les sept conditions HALAL amont sont réalisables, la démonstration visuelle licite est possible.
+- [ ] Étage 1 fait : le produit est légal à la vente et démontrable.
 - [ ] Canal tranché (§4), grille correspondante déroulée **en entier**, score noté avec le détail par critère.
 - [ ] Contribution unitaire calculée avec la fiche marges — chiffres sourcés, pas estimés de tête.
-- [ ] Délai fournisseur **réel** documenté (source + date), ≤ 30 j, ou verdict conditionnel avec date limite.
+- [ ] Délai fournisseur **réel** documenté (source + date), tenable, ou verdict conditionnel avec date limite.
 - [ ] 2 à 4 teardowns concurrents remplis, avec au moins une faiblesse exploitable identifiée.
 - [ ] Fiche de validation complète (bloc YAML §2), datée, avec `raison` factuelle.
 - [ ] Si GO : `Niches/<niche>/_index.md` créé, statut et étape suivante renseignés dans le frontmatter — jamais dans une table recopiée.

@@ -1,0 +1,21 @@
+import { createRequire } from 'node:module';
+const require = createRequire('/Users/redle/.local/node/lib/node_modules/');
+const { chromium } = require('playwright-core');
+const fs = require('node:fs');
+const b = await chromium.connectOverCDP('http://127.0.0.1:9225');
+const ctx = await b.newContext({locale: 'fr-FR'});
+const p = await ctx.newPage();
+const out = {};
+// laboutiqueduchapeau : Shopify products.json via la page
+await p.goto('https://laboutiqueduchapeau.com/', {waitUntil: 'domcontentloaded', timeout: 60000});
+await p.waitForTimeout(4000);
+out.lbc = await p.evaluate(async () => { const all = []; for (let i = 1; i <= 6; i++) { const r = await fetch('/products.json?limit=250&page=' + i); if (!r.ok) { all.push({err: r.status}); break; } const j = await r.json(); if (!j.products.length) break; for (const x of j.products) all.push({t: x.title, type: x.product_type, tags: x.tags, h: x.handle, p: x.variants.map(v => +v.price), c: x.variants.map(v => +(v.compare_at_price || 0))}); await new Promise(r => setTimeout(r, 3000)); } return all; });
+console.log('lbc', out.lbc.length);
+fs.writeFileSync(process.argv[2], JSON.stringify(out)); process.exit(0);
+await p.goto('https://www.monbeauberet.com/boutique/', {waitUntil: 'domcontentloaded', timeout: 60000});
+await p.waitForTimeout(5000);
+out.mb_url = p.url();
+out.mb = await p.evaluate(async () => { const r = await fetch('/wp-json/wc/store/v1/products?per_page=100'); if (!r.ok) return {err: r.status, txt: document.body.innerText.slice(0, 1500)}; return (await r.json()).map(x => ({t: x.name, p: +x.prices.price / 10 ** x.prices.currency_minor_unit, reg: +x.prices.regular_price / 10 ** x.prices.currency_minor_unit, cat: (x.categories || []).map(c => c.name)})); });
+console.log('mb', Array.isArray(out.mb) ? out.mb.length : JSON.stringify(out.mb).slice(0, 300));
+fs.writeFileSync(process.argv[2], JSON.stringify(out));
+await p.close(); await ctx.close(); process.exit(0);

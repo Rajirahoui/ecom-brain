@@ -1,0 +1,15 @@
+- Autoformation sur le indicateur a faire 
+- Indicatuer de l’offre et la demande c pour l’étape 2 et 3 
+- Aok mtn pour le marché du snalikng 
+- 1 on définie le marché donc quelle besoin doit etre satisfait 
+- Puis on se demande dans quel marché générique on est 
+- Puis quelle sont les marché substitue et coiplementzire 
+- 2 donc l’offre donc la taille du marché donc on analyse les indicateur puis p’ »évolution des conçurent et la structure de l’offre. Et la demande 
+- Quantifier et la qualifier 
+- Et donc en gros l’analyse de l’offre demande ect égale moicroenvirnnement qui st lié principal 
+- Tjrs faire d’abord la macro puis le micro 
+- Puis on conclu avec les force et faiblesse donc analyse swot
+- Il manque la distribution c très important
+- Et l’environnement publoi influenceur 
+- 
+-

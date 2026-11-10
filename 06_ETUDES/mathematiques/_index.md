@@ -1,0 +1,89 @@
+---
+type: matiere
+title: Mathématiques pour marketeurs
+cerveau: ETUDES
+matiere: mathematiques
+etablissement: HELMo, 1ʳᵉ Marketing (BAC 1) 2026-2027
+prof: Gilles Gribomont
+examen: écrit individuel pour chaque partie (Q1 et Q2) — ⚠️ dates non données
+created: 2026-10-01
+updated: 2026-10-01
+tags: [etudes, mathematiques]
+---
+
+# Mathématiques pour marketeurs
+
+> Hub : [[06_ETUDES/00_Cerveau ETUDES]] · Méthode : [[06_ETUDES/01_Methode]]
+
+**Syllabus complet (Q1 + Q2) archivé** : `raw/cours/mathematiques/2026-10-01-syllabus-Q1-Q2.pdf` (+ `.docx`). **Slides du prof** : `raw/cours/mathematiques/2026-10-01-slides-ch4-fonctions.pdf` (chapitre 4, fonctions). Clés d'inscription HELMo Learn : **MATHQ1** (1ʳᵉ partie) et **MATHQ2** (2ᵉ partie). Les chapitres ci-dessous se créent au fur et à mesure que le prof les donne en classe.
+
+## Chapitres
+
+| NN | Chapitre | Déposé le | Support prof | Doutes ⚠️ |
+|---|---|---|---|---|
+| 01 | [[06_ETUDES/mathematiques/01-fonctions-lineaires-et-exponentielles\|B. Fonctions — fonctions linéaires et exponentielles]] | 2026-10-01 | oui (syllabus p. 5, 7-16 + slides « Chapitre 4 ») | 7 |
+
+**Cours manquant** : la partie **A. Rappels** (calcul algébrique, géométrie analytique — syllabus p. 4-5) a été donnée environ deux semaines avant ce cours. Elle n'a pas été déposée. Le cours 01 ne contient que la correction finale du tracé des droites.
+
+## Programme (plan du syllabus)
+
+**1ʳᵉ partie (Q1)**
+- A. Rappels : I Calcul algébrique · II Géométrie analytique ← non déposé
+- B. Fonctions : I Généralités · II Fonctions linéaires · III Fonctions exponentielles ← **cours 01** (tout B, « contenu réduit par rapport au syllabus » ; l'équilibre du marché p. 11 est **barré** sur les slides — ⚠️ à confirmer hors matière)
+- C. Le retour sur investissement en marketing (ROI, payback, ROMI)
+- D. Indicateurs de marché : I La notion d'indicateur · II Indicateurs de l'offre · III Indicateurs de la demande
+- E. Programmation linéaire
+
+**2ᵉ partie (Q2)**
+- A. Théorie de l'intérêt : intérêt, types d'intérêt, valeur actuelle, escompte
+- B. Placements échelonnés : annuités (immédiate ou différée, à terme échu ou anticipative)
+- C. Opérations de prêt : à terme fixe, par tranches égales, par annuité constante
+- D. Carte perceptuelle
+
+## Ce que le prof attend
+
+**Note de l'UE = moyenne géométrique** de la 1ʳᵉ partie (50 %) et de la 2ᵉ partie (50 %). Une moyenne géométrique pénalise fort une partie ratée.
+
+**Évaluation** (syllabus) : une **épreuve écrite individuelle** pour chaque partie. Pour la 1ʳᵉ partie, une **interrogation formative** a lieu à la fin du chapitre Programmation linéaire, pour voir si la matière est comprise.
+
+**Critères de correction** (syllabus) :
+- identification des données du problème ;
+- choix des outils mathématiques adéquats ;
+- application correcte de ces outils ;
+- exactitude **et interprétation** des résultats ;
+- démarche de résolution précise (**présence de tous les calculs**) et ordonnée.
+
+**Acquis d'apprentissage** (syllabus) : résoudre un problème de maths appliquées avec **méthode** et **rigueur** · **restituer une formule** relative à un sujet donné · connaître et appliquer les principaux indicateurs de marché · calculer un ROI et un payback · réaliser une carte perceptuelle.
+
+**Son esprit.** Les maths du secondaire, appliquées à des problématiques économiques. Il insiste sur la démarche : poser X et Y, écrire la formule, remplacer, calculer. Il veut qu'on se mette en action : faire les exercices **sans** regarder les correctifs d'abord.
+
+**Supports.** Syllabus (réponses finales en fin de syllabus) · slides du prof (correction des exemples faits en classe) · **correctif détaillé des exercices sur HELMo Learn** · vidéos YouTube non répertoriées avec l'explication audio des exercices (lien sur les slides).
+
+**Sa façon d'écrire une copie** (correctifs des slides) : il note d'abord « b ? » / « a ? » ou « X = …, Y = … », écrit chaque formule avant de remplacer, surligne la fonction trouvée, et **finit toujours par une phrase** (« La population aura doublé après 28,4 ans. »).
+
+**Organisation.** Alternance cours / séances d'exercices. Après le cours 01 : séance d'exercices sur les fonctions.
+
+## Points faibles
+
+_Alimenté à chaque session d'apprentissage._
+
+| Notion | Chapitre | Raté le | Revu le |
+|---|---|---|---|
+| Prend la **variation** pour une valeur : écrit y₂ = 500 (le « +500 » de l'énoncé). y₂ = la valeur au 2ᵉ moment (10 500) ; 500 = y₂ − y₁ | 01 | 2026-10-01 | |
+| Croit que m = y ÷ x. Non : m = Δy ÷ Δx = **de combien** Y bouge ÷ **en combien de temps** | 01 | 2026-10-01 | |
+| Confond **la relation** et la pente m. Relation = la formule entière y = m·(x − x₁) + y₁, avec x dedans — pas un nombre | 01 | 2026-10-01 | |
+| Ne voit pas pourquoi diviser 500 par 2 : m doit être **pour 1 an** (X compte les années une par une) | 01 | 2026-10-01 | |
+| Donne le résultat sans calcul ni phrase, ni la relation demandée — 3 exercices de suite. Le prof note tous les calculs + l'interprétation | 01 | 2026-10-01 | |
+| Arrondi : coupe (−1,388 → −1,38) au lieu d'arrondir (→ −1,39). Regarder le 3ᵉ chiffre : 5 ou plus → +1 | 01 | 2026-10-01 | |
+| Point mort : écrit CV = 0,4 (le % seul). « 40 % du revenu » = 0,4 · R = 0,4 · 50x = 20x → il faut un x dans CV | 01 | 2026-10-01 | |
+| Point mort : a trouvé x = 100 et l'a appelé « CT ». x = la **quantité** ; CT et R sont des **euros** (5 000) | 01 | 2026-10-01 | |
+| Isoler x : bloque sur 30x = 3 000. Règle : nombre · x = résultat → x = résultat ÷ nombre, puis vérifier en remultipliant | 01 | 2026-10-01 | |
+| Mélange les données de deux exercices (prix 50 de l'ex. 2 utilisé dans l'ex. 5) — relire p, a, b dans l'énoncé en cours | 01 | 2026-10-01 | |
+| Graphique du point mort : R et CT inversés ; CV tracée plus raide que R (doit être la plus plate) ; CF tracée à 2 000 au lieu de 3 000 ; échelle Y irrégulière | 01 | 2026-10-01 | |
+| Exponentielle : +5 % → écrit facteur 1,1 au lieu de 1,05. Un % = 2 chiffres après la virgule (5 % = 0,05). La démarche a² = facteur → a = facteur^(1/2) → b · facteur^(x/2) est acquise | 01 | 2026-11-08 | |
+| Exponentielle (ex. 10) : remplace x par l'année (2010) au lieu de l'écart depuis le départ. x = année demandée − première année (2010 − 2002 = 8) | 01 | 2026-11-08 | |
+| Exponentielle (ex. 10) : calcule 2⁸ au lieu de 2^(8/2) — oublie de diviser l'exposant. Vérifier avec le tableau (256 en 2008 → ×2 → 512) | 01 | 2026-11-08 | |
+| Croit que a = le facteur même quand c'est « tous les 2 ans ». a = facteur seulement si c'est chaque année | 01 | 2026-11-08 | |
+| ROMI : écrit « 0,40 % » / « 0,75 % » pour 40 % / 75 % (2 fois). 0,75 = 75 % ; 0,75 % = 0,0075 | ROI | 2026-11-08 | |
+| ROMI : met le coût de la pub à la place des ventes devant × CM, puis veut soustraire le coût avant × CM (coût retiré 2 fois). Ordre : ventes × CM, puis − coût, une seule fois | ROI | 2026-11-08 | |
+| Croit qu'un tableau de valeurs est toujours exponentiel. Faire les 2 tests : soustraction constante → linéaire ; division constante → exponentielle (quiz 40-55-70-85) | 01 | 2026-11-08 | |

@@ -38,7 +38,7 @@ Conséquence pratique : **un score bas sur l'une des grilles n'est pas une conda
 | **V1** | **Mot-clé principal sous 15 000 recherches/mois** en France (Ubersuggest, relevé daté) — ou aucun volume mesurable sur la grappe | pas de demande à capter, le canal n'existe pas | rerouter vers la [[04_CERVEAU_NICHE_ET_SOURCING/Validation_Niche_Meta_TikTok/Criteres_Effet_Wow_et_Impulsion\|grille impulsion]] |
 | **V2** | SERP saturée : les résultats organiques utiles sont **intégralement** occupés par marketplaces et grandes marques, aucun site indépendant, aucune longue traîne libre | un site neuf n'a aucune porte d'entrée | chercher une grappe latérale (usage, problème, compatibilité) ; sinon NO-GO |
 | **V3** | Produit dont la promotion est restreinte (santé, médical, compléments, finance) et dont la vente exige une allégation interdite | refus des régies + mensonge si non prouvé | reformuler sur un bénéfice matériel vérifiable ; sinon NO-GO |
-| **V4** | Délai fournisseur **réel** > 30 j | condition non négociable | autre fournisseur / stock local, documenté |
+| **V4** | Délai fournisseur **réel** non tenable ou non constaté | condition non négociable | autre fournisseur / stock local, documenté |
 | **V5** | Contribution unitaire négative après coût d'acquisition réaliste du canal | on paierait pour vendre | re-sourcing / prix / bundle, puis re-calcul ([[04_CERVEAU_NICHE_ET_SOURCING/Sourcing_et_Fournisseurs/Fiches_Calcul_Marges\|fiches marges]]) |
 | **V6** | **Charge émotionnelle non établie** : moins de deux traces relevées sur les trois du test ci-dessous | on n'achète pas en ligne ce à quoi on ne tient pas ; une grille verte posée sur un objet sans désir produit un store techniquement irréprochable qui ne vend rien | aucune sur la niche telle quelle. Descendre sur une sous-niche ou un produit héros qui, eux, portent les traces — jamais compenser par une note ailleurs |
 | **V7** | **Niche saisonnière sur le canal Google** : ligne de base Google Trends ≤ 25 hors pic | l'organique met des mois à monter, donc il finance un contenu pour une fenêtre qu'il rate ; le canal est structurellement inadapté | rerouter vers la [[04_CERVEAU_NICHE_ET_SOURCING/Validation_Niche_Meta_TikTok/Criteres_Effet_Wow_et_Impulsion\|grille impulsion]], qui se rallume en quelques jours ; ou viser un pays où la même niche est annuelle, relevé Trends de ce pays à l'appui |
@@ -211,7 +211,7 @@ Ces points ne sont pas des détails de fin de build : ils changent la faisabilit
 |---|---|---|
 | Prix TTC affiché | le prix affiché aux particuliers est TTC, toutes taxes comprises, frais annoncés avant le checkout | modèle de marge à refaire (cf fiches marges) |
 | Rétractation 14 jours | le produit supporte-t-il un retour ? (personnalisé, périssable, scellé/hygiène : régimes particuliers à vérifier) | taux de retour et coût de retour à intégrer avant le GO |
-| Produit réglementé | marquage CE, DEEE, sécurité, étiquetage, notice en français, garanties légales. **Le vendeur français est l'importateur, donc le responsable** (blessure, douane) : le logo CE d'une fiche AliExpress ne prouve rien — seul un rapport de test d'un laboratoire accrédité prouve, vérifié sur trois points (référence exacte du produit, date récente, organisme reconnu). Catégorie à marquage (électrique, électronique, jouets, EPI) → **vérification documentaire AVANT sourcing** (décision du 27/08) | souvent un veto V1/V3 ; conformité affichée sans document = description fausse (tadlis), gate HALAL |
+| Produit réglementé | marquage CE, DEEE, sécurité, étiquetage, notice en français, garanties légales. **Le vendeur français est l'importateur, donc le responsable** (blessure, douane) : le logo CE d'une fiche AliExpress ne prouve rien — seul un rapport de test d'un laboratoire accrédité prouve, vérifié sur trois points (référence exacte du produit, date récente, organisme reconnu). Catégorie à marquage (électrique, électronique, jouets, EPI) → **vérification documentaire AVANT sourcing** (décision du 27/08) | souvent un veto V1/V3 ; conformité affichée sans document = description fausse |
 | Allégations | toute allégation santé/bien-être/performance doit être vraie et documentable — et reste restreinte côté régies | reformuler ou abandonner |
 | RGPD | bannière cookies conforme, politique de confidentialité, mesure d'audience | contrainte de build, pas de veto |
 | Transparence publicitaire (DSA) | les annonces sont identifiables comme telles ; les archives publicitaires sont publiques (ce qui rend la veille possible, dans les deux sens) | rien à cacher = rien à craindre |
@@ -263,14 +263,13 @@ raison:           <une phrase factuelle>
 | Intention de départ | nulle | déjà formée |
 | Critère roi | démonstrabilité visuelle | intention transactionnelle + place dans la SERP |
 | Le produit doit être | surprenant, hors rayon, visuel | trouvable, nommable, comparable |
-| Tue le produit | rien à voir à l'écran ; démonstration impossible sans visage/femme | zéro volume ; SERP verrouillée |
+| Tue le produit | rien à voir à l'écran ; démonstration impossible | zéro volume ; SERP verrouillée |
 | Vitesse de validation | jours (test payant) | semaines à mois (organique) — jours si test payant Search |
 | Coût d'entrée | budget média immédiat | temps de contenu, ou budget Search |
 | Exige une marge | élevée en valeur absolue (le CAC est immédiat) | plus tolérante en organique, tendue en payant |
 | Sensibilité à la saison | réelle mais rattrapable : une fenêtre ratée tue la campagne, la suivante se rallume en quelques jours | **plus forte, et éliminatoire** — le référencement met des mois à monter, donc il paie un contenu pour un pic qu'il rate ; niche saisonnière = **V7** |
 | Risque principal | dépendance à la plateforme et au coût média | lenteur, et concurrence installée |
 | Type de store qui en découle | offre resserrée autour d'un héros | catalogue structuré en silos |
-| Contrainte d'image (visage/femme) | **critère de sélection éliminatoire** — sans plan licite, pas de produit | contrainte réelle mais moins bloquante : fiches produit, photos objet, guides |
 | Livrable supplémentaire exigé | plan de tournage en 3 lignes | grappe sémantique + arbre de silo |
 
 ### Décision selon le croisement

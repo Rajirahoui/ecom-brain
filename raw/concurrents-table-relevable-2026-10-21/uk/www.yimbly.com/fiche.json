@@ -1,0 +1,84 @@
+{
+ "domaine": "www.yimbly.com",
+ "motcle": "lift top coffee table",
+ "base": "https://www.yimbly.com",
+ "suggest_status": 200,
+ "candidats": [
+  {
+   "title": "HOMCOM Lift Top Coffee Table With Hidden Storage, Shelf",
+   "handle": "homcom-lift-top-coffee-table-with-hidden-storage-shelf",
+   "price": "71.99"
+  },
+  {
+   "title": "HOMCOM Industrial Lift Top Coffee Table With Storage Shelf Rustic Brown",
+   "handle": "homcom-industrial-lift-top-coffee-table-with-storage-shelf-rustic-brown",
+   "price": "59.99"
+  },
+  {
+   "title": "HOMCOM Lift Top Coffee Table Hidden Storage 75 Cm Rustic Brown",
+   "handle": "homcom-lift-top-coffee-table-hidden-storage-75-cm-rustic-brown",
+   "price": "51.99"
+  },
+  {
+   "title": "HOMCOM Stacking Coffee Tables Set, Marble Effect",
+   "handle": "homcom-stacking-coffee-tables-set-marble-effect",
+   "price": "57.99"
+  },
+  {
+   "title": "Breeins Wooden Oval Lift-top Coffee Table With Hidden Compartment",
+   "handle": "breeins-wooden-oval-lift-top-coffee-table-with-hidden-compartment",
+   "price": "104.00"
+  },
+  {
+   "title": "HOMCOM Two-tier Coffee Table, Marble Effect",
+   "handle": "homcom-two-tier-coffee-table-marble-effect",
+   "price": "39.99"
+  },
+  {
+   "title": "HOMCOM Coffee Table Sintered Stone Top White And Black",
+   "handle": "homcom-coffee-table-sintered-stone-top-white-and-black",
+   "price": "71.99"
+  },
+  {
+   "title": "HOMCOM Industrial Coffee Table With 3-tier Storage",
+   "handle": "homcom-industrial-coffee-table-with-3-tier-storage",
+   "price": "69.99"
+  },
+  {
+   "title": "HOMCOM Modern Coffee Table With Storage Shelves, 2 Drawers",
+   "handle": "homcom-modern-coffee-table-with-storage-shelves-2-drawers",
+   "price": "51.99"
+  },
+  {
+   "title": "HOMCOM Coffee Table With Storage Shelf, Rectangular Centre Table, Natural",
+   "handle": "homcom-coffee-table-with-storage-shelf-rectangular-centre-table-natural",
+   "price": "46.99"
+  }
+ ],
+ "handle": "homcom-lift-top-coffee-table-with-hidden-storage-shelf",
+ "url": "https://www.yimbly.com/products/homcom-lift-top-coffee-table-with-hidden-storage-shelf",
+ "title": "HOMCOM Lift Top Coffee Table With Hidden Storage, Shelf",
+ "vendor": "HOMCOM",
+ "type": "Other",
+ "price": 71.99,
+ "compare_at": null,
+ "tags": [
+  "Accent Tables",
+  "Coffee Tables",
+  "Furniture",
+  "other",
+  "Tables"
+ ],
+ "variantes": [
+  "MH Star"
+ ],
+ "images": [
+  "https://cdn.shopify.com/s/files/1/0850/7857/3361/files/1594ea82d1bd41b8a3ebe4aa35c07a96.jpg?v=1780592874",
+  "https://cdn.shopify.com/s/files/1/0850/7857/3361/files/5fec1771dbe148edba8c1de9dbfacb09_44d09a29-3473-46bb-bc5d-5122b44d69cd.jpg?v=1780592876",
+  "https://cdn.shopify.com/s/files/1/0850/7857/3361/files/d7a942c16ee6490e887d1b093adcde18_5c823de7-938b-4b5a-bb7e-38181c758035.jpg?v=1780592875",
+  "https://cdn.shopify.com/s/files/1/0850/7857/3361/files/127f422fb5f94a78966d5be85579100f_a15b0e4a-8ab7-4b8c-b75b-8b5c5b080138.jpg?v=1780592875",
+  "https://cdn.shopify.com/s/files/1/0850/7857/3361/files/695b16bf3c7f4a85ae157250e89023ce_a4f9fb26-56c2-49e5-83a9-a9fb4d208726.jpg?v=1780592875"
+ ],
+ "description": "Keep your home clutter-free with this lift-top coffee table from homcom. With a hidden compartment underneath the tabletop and two lower shelves, you're able to place books, magazines and documents neatly in a place. The tabletop can be lifted towards you, creating a comfortable workstation. Don't worry about spilt coffee, the particle board surface with melamine covering can easily be cleaned.your items will rest securely on this table, thanks to the thick frame and tapered square legs. Material: particleboard dimensions: 49h x 105l x 50wcm. Unfolding: 61.5h x 105l x 74wcm. Hidden compartment: 13.5h x 87l x 40w. Lower shelf: 18h x 42.5l x 42.5wcm weight capacity: 100kg. Lifted tabletop: 5kg. Storage compartment 10kg item label: 839-135ak",
+ "erreur": "Error: page.evaluate: TypeError: Cannot read properties of null (reading 'scrollHeight')\n    at eval (eval at evaluate (:311:30), <anonymous>:1:49)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+}

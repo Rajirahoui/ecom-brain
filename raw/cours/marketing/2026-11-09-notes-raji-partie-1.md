@@ -1,0 +1,7 @@
+- Aalyuse de marché, 
+- Definir démarché : sous l’angle de la demande entre le client ou sous l’angle de l’offre 
+- Pour définir le cadre du marché ce qui va nous intéresserressé le point de départ est le besoin  qui est zappé satisfaire 
+- Apres on leur s’intéresse au marché principal au substitue  et au marché com^lementaire 
+- Le tout forme un marché générique le marché principal est le des a bille dans ce cas
+- Dans l’offre on regarde les caractéristiquesritique du marché princial
+- Puis la structure de l’offre , puis tout les chiffre en regardant de sin dicztuer, donc des info chiffré qui permet avec précision et objectivement de définir le marché on a de l’indicateur au niveaux de l’offre et de la demande

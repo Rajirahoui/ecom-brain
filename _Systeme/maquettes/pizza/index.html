@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PIZZA — Pizzeria napoletana</title>
+<meta name="description" content="PIZZA — pâte maturée 72 heures, four à bois 480 °C, cuisson 90 secondes. Maquette de démonstration.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Chivo:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+<script>
+  document.documentElement.classList.add('js');
+  // Verrou de défilement posé AVANT tout rendu. Sans lui : le navigateur restaure
+  // la position du chargement précédent, et la molette passée pendant le loader
+  // fait démarrer la page au milieu.
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+  document.documentElement.classList.add('is-loading');
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="is-loading">
+
+<!-- ================= SPRITE ================= -->
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="ic-basil" viewBox="0 0 100 100">
+      <path d="M50 6C24 16 8 38 10 62c1 17 12 28 27 31 21 4 41-13 48-38C91 32 77 14 50 6Z" fill="#2F6B2A"/>
+      <path d="M50 6C33 26 24 50 24 76c0 6 .7 12 2 17 21 4 41-13 48-38C91 32 77 14 50 6Z" fill="#43892F"/>
+      <path d="M50 8C42 30 38 56 37 93" stroke="#8FC85F" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+      <path d="M40 34 62 26M38 50 68 44M36 66 66 64" stroke="#8FC85F" stroke-width="2.2" fill="none" stroke-linecap="round" opacity=".7"/>
+    </symbol>
+    <symbol id="ic-tomato" viewBox="0 0 100 100">
+      <circle cx="50" cy="56" r="40" fill="#D4160F"/>
+      <circle cx="50" cy="56" r="40" fill="url(#g-tom)"/>
+      <path d="M50 22c-4-8-14-10-22-8 3 7 9 12 16 13-8-1-16 2-21 8 8 5 18 5 25 0-5 5-8 12-7 19 8-3 13-10 14-18 2 8 7 15 15 17 1-7-2-14-7-19 8 5 18 5 26 0-5-6-13-9-21-8 7-1 13-6 16-13-8-2-18 0-22 8Z" fill="#2F6B2A"/>
+      <ellipse cx="36" cy="42" rx="9" ry="6" fill="#fff" opacity=".3" transform="rotate(-24 36 42)"/>
+    </symbol>
+    <symbol id="ic-mozza" viewBox="0 0 100 100">
+      <circle cx="50" cy="52" r="40" fill="#F6F0E0"/>
+      <circle cx="50" cy="52" r="40" fill="url(#g-moz)"/>
+      <ellipse cx="36" cy="36" rx="12" ry="8" fill="#fff" opacity=".9" transform="rotate(-28 36 36)"/>
+    </symbol>
+    <symbol id="ic-chili" viewBox="0 0 100 100">
+      <path d="M44 14c6-4 13-2 15 4 8 24 14 44 6 58-8 14-28 16-38 6-9-9-6-24 6-33 11-9 16-21 11-35Z" fill="#A81109"/>
+      <path d="M46 20c4-2 8-1 9 3 7 22 12 40 6 51-6 11-21 13-28 6" fill="#E01B13"/>
+      <path d="M44 14c-7-3-12-8-12-8s9-2 14 2c4-4 12-4 12-4s-3 8-8 11Z" fill="#2F6B2A"/>
+    </symbol>
+    <symbol id="ic-olive" viewBox="0 0 100 100">
+      <ellipse cx="50" cy="52" rx="28" ry="34" fill="#23301C"/>
+      <ellipse cx="41" cy="34" rx="7" ry="10" fill="#8FC85F" opacity=".3" transform="rotate(-18 41 34)"/>
+    </symbol>
+    <symbol id="ic-flour" viewBox="0 0 100 100">
+      <circle cx="42" cy="54" r="26" fill="#EFE6D0"/>
+      <circle cx="64" cy="44" r="18" fill="#FBF4E4"/>
+      <circle cx="58" cy="66" r="14" fill="#E2D6BB"/>
+      <circle cx="30" cy="36" r="9" fill="#FBF4E4"/>
+    </symbol>
+
+    <!-- Mascotte : part de pizza au trait, façon autocollant découpé -->
+    <symbol id="mascotte" viewBox="0 0 200 240">
+      <path d="M100 6 186 168a14 14 0 0 1-12 21H26a14 14 0 0 1-12-21Z" fill="#FFF3DC" stroke="#FFF3DC" stroke-width="18" stroke-linejoin="round"/>
+      <path d="M100 18 175 164a8 8 0 0 1-7 12H32a8 8 0 0 1-7-12Z" fill="#F2B33D"/>
+      <path d="M100 30 166 158H34Z" fill="#E01B13"/>
+      <path d="M30 176h140" stroke="#C9952E" stroke-width="0" />
+      <path d="M25 176q75-26 150 0" fill="none" stroke="#B9812A" stroke-width="7" stroke-linecap="round"/>
+      <circle cx="78" cy="118" r="11" fill="#F6F0E0"/><circle cx="124" cy="112" r="13" fill="#F6F0E0"/>
+      <circle cx="100" cy="150" r="10" fill="#F6F0E0"/>
+      <g fill="#0D0C0A">
+        <ellipse cx="84" cy="84" rx="9" ry="11"/><ellipse cx="118" cy="84" rx="9" ry="11"/>
+      </g>
+      <g fill="#FFF3DC"><circle cx="87" cy="80" r="3"/><circle cx="121" cy="80" r="3"/></g>
+      <path d="M86 102q15 14 30 0" fill="none" stroke="#0D0C0A" stroke-width="5" stroke-linecap="round"/>
+      <g stroke="#0D0C0A" stroke-width="7" stroke-linecap="round" fill="none">
+        <path d="M32 132q-20 6-24 26"/><path d="M168 126q20 8 22 28"/>
+        <path d="M74 190v26"/><path d="M126 190v26"/>
+      </g>
+      <g fill="#0D0C0A">
+        <ellipse cx="66" cy="222" rx="18" ry="9"/><ellipse cx="134" cy="222" rx="18" ry="9"/>
+        <circle cx="6" cy="162" r="9"/><circle cx="192" cy="158" r="9"/>
+      </g>
+    </symbol>
+
+    <linearGradient id="g-tom" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset=".55" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".22"/></linearGradient>
+    <linearGradient id="g-moz" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".5"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#8A7A5C" stop-opacity=".26"/></linearGradient>
+  </defs>
+</svg>
+
+<!-- ================= LOADER ================= -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader__panel loader__panel--l"></div>
+  <div class="loader__panel loader__panel--r"></div>
+  <div class="loader__inner">
+    <div class="loader__word" id="loaderWord">PIZZA</div>
+    <div class="loader__sub">Napoletana · forno a legna</div>
+    <div class="loader__drag" id="loaderDrag">
+      <div class="loader__track"><span class="loader__fill" id="loaderFill"></span></div>
+      <button class="loader__knob" id="loaderKnob" type="button" aria-label="Descendez pour charger la page"
+              role="slider" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+        <svg viewBox="0 0 200 240"><use href="#mascotte"/></svg>
+      </button>
+      <span class="loader__hint" id="loaderHint">Descendez pour entrer</span>
+    </div>
+  </div>
+  <div class="loader__count"><span id="loaderNum">0</span><i>%</i></div>
+</div>
+
+<div class="cursor" id="cursor" aria-hidden="true"><span class="cursor__dot"></span><span class="cursor__ring"><span class="cursor__label"></span></span></div>
+<div class="trail" id="trail" aria-hidden="true"></div>
+<div class="peek" id="peek" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+<!-- ================= HEADER ================= -->
+<header class="head" id="head">
+  <a class="head__logo" href="#top" data-cursor="Haut">PIZZA<i>.</i></a>
+  <nav class="head__nav" aria-label="Principale">
+    <a href="#assembly"><span>Le geste</span></a>
+    <a href="#chiffres"><span>Le procédé</span></a>
+    <a href="#carte"><span>La carte</span></a>
+    <a href="#four"><span>Le four</span></a>
+    <a href="#lieu"><span>Le lieu</span></a>
+  </nav>
+  <a class="btn btn--sm magnet" href="#reserver" data-cursor="Table"><span class="btn__fill"></span><span class="btn__txt">Réserver</span></a>
+  <button class="head__burger" id="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i></button>
+</header>
+
+<div class="drawer" id="drawer" aria-hidden="true">
+  <a href="#assembly">Le geste</a><a href="#chiffres">Le procédé</a><a href="#carte">La carte</a><a href="#four">Le four</a><a href="#lieu">Le lieu</a><a href="#reserver">Réserver</a>
+</div>
+
+<main id="top">
+
+  <!-- ========== 1. HERO ========== -->
+  <section class="hero" id="hero" data-tone="cream">
+    <div class="hero__pin">
+      <div class="hero__deco" aria-hidden="true">
+        <svg viewBox="0 0 400 200" class="doodle doodle--l"><path d="M10 150C60 40 150 10 260 30" pathLength="1"/><path d="M40 178C90 70 175 38 285 58" pathLength="1"/></svg>
+        <svg viewBox="0 0 400 200" class="doodle doodle--r"><path d="M390 150C340 40 250 10 140 30" pathLength="1"/><path d="M360 178C310 70 225 38 115 58" pathLength="1"/></svg>
+      </div>
+
+      <h1 class="hero__title">
+        <span class="hero__line hero__line--up outline" data-split>Napoli</span>
+        <span class="hero__stage" id="heroStage" data-slot="pizza-hero"></span>
+        <span class="hero__line hero__line--dn" id="heroScramble">brucia</span>
+      </h1>
+
+      <p class="hero__lede" data-reveal>Pâte vivante, maturée soixante-douze heures. Quatre-vingt-dix secondes sous la voûte à 480 °C. Rien d'autre.</p>
+
+      <a class="mascotte mascotte--hero" href="#assembly" data-cursor="Le geste" aria-label="Aller au geste">
+        <svg viewBox="0 0 200 240"><use href="#mascotte"/></svg>
+      </a>
+
+      <div class="hero__foot">
+        <a class="btn magnet" href="#carte" data-cursor="Voir"><span class="btn__fill"></span><span class="btn__txt">Voir la carte</span></a>
+        <span class="hero__cue"><i></i>Descendez</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 2. MANIFESTE — surlignage mot par mot ========== -->
+  <section class="mani" id="mani" data-tone="cream">
+    <div class="mani__pin">
+      <span class="eyebrow">Ce qu'on fait</span>
+      <p class="mani__txt" id="maniTxt">On ne fait pas de la pizza rapide. On fait de la pizza qui a pris son temps : trois jours de <b data-peek="pate">pâte</b>, quatre-vingt-dix secondes de <b data-peek="cuisson">four</b>, et rien entre les deux qui ne se justifie.</p>
+    </div>
+  </section>
+
+  <div class="wave wave--down" aria-hidden="true"><svg viewBox="0 0 1440 120" preserveAspectRatio="none"><path class="wave__p" d="M0 60Q180 0 360 60T720 60T1080 60T1440 60V120H0Z"/></svg></div>
+
+  <!-- ========== 2. ASSEMBLAGE ========== -->
+  <section class="asm" id="assembly" data-tone="green">
+    <div class="asm__pin">
+      <canvas class="asm__dust" id="dust" aria-hidden="true"></canvas>
+      <svg class="asm__path" viewBox="0 0 60 400" preserveAspectRatio="none" aria-hidden="true">
+        <path class="asm__line" d="M30 8V392" pathLength="1"/>
+        <path class="asm__line asm__line--on" id="asmLine" d="M30 8V392" pathLength="1"/>
+      </svg>
+      <div class="asm__dots" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+      <div class="asm__stage" id="asmStage">
+        <div class="asm__fly" data-fly="1"><svg><use href="#ic-tomato"/></svg></div>
+        <div class="asm__fly" data-fly="2"><svg><use href="#ic-mozza"/></svg></div>
+        <div class="asm__fly" data-fly="3"><svg><use href="#ic-basil"/></svg></div>
+        <div class="asm__fly" data-fly="4"><svg><use href="#ic-chili"/></svg></div>
+        <div class="asm__fly" data-fly="5"><svg><use href="#ic-olive"/></svg></div>
+        <div class="asm__fly" data-fly="6"><svg><use href="#ic-flour"/></svg></div>
+      </div>
+
+      <div class="asm__steps">
+        <article class="asm__step"><span class="asm__n">01</span><h2>La pâte</h2><p>Farine type 00, eau, sel, levure. Soixante-douze heures de maturation en chambre froide : le gluten se détend, la pâte devient digeste.</p><b>72 heures</b></article>
+        <article class="asm__step"><span class="asm__n">02</span><h2>La sauce</h2><p>Tomates San Marzano écrasées à la main, jamais cuites avant le four. Une pincée de sel marin, rien de plus.</p><b>Crue, écrasée main</b></article>
+        <article class="asm__step"><span class="asm__n">03</span><h2>Le lait</h2><p>Fior di latte égoutté douze heures pour qu'il fonde sans noyer la pâte. Basilic posé à la sortie, jamais avant.</p><b>Fior di latte</b></article>
+        <article class="asm__step"><span class="asm__n">04</span><h2>Le four</h2><p>Voûte en brique réfractaire, bois de chêne et hêtre. La sole monte à 480 °C. Le cornicione gonfle et se tache.</p><b>480 °C · 90 s</b></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 3. BANDEAUX CROISÉS ========== -->
+  <div class="marq marq--red" aria-hidden="true"><div class="marq__row" id="marq1"><span>Pâte 72 h</span><em>◆</em><span>Four à bois 480 °C</span><em>◆</em><span>Farine type 00</span><em>◆</em><span>San Marzano</span><em>◆</em></div></div>
+  <div class="marq marq--gold" aria-hidden="true"><div class="marq__row" id="marq2"><span>Fior di latte</span><em>◆</em><span>Chêne et hêtre</span><em>◆</em><span>28 couverts</span><em>◆</em><span>Six pizzas, pas une de plus</span><em>◆</em></div></div>
+
+  <!-- ========== 4. LE PROCÉDÉ (3 tuiles photo) ========== -->
+  <section class="proc" id="chiffres" data-tone="char">
+    <header class="proc__head">
+      <span class="eyebrow eyebrow--gold" data-reveal>Le procédé</span>
+      <h2 class="h2 h2--cream" data-split>Trois chiffres</h2>
+      <p data-reveal>Ils ne sont pas là pour décorer. Chacun se relève, se mesure, et change ce que vous avez dans l'assiette.</p>
+    </header>
+    <div class="stack" id="stack">
+      <article class="tile" data-slot="chambre-froide">
+        <div class="tile__media" data-scene="chambre"></div>
+        <div class="tile__body">
+          <b class="tile__n"><span class="odo" data-to="72"></span><i>h</i></b>
+          <h3>En chambre froide</h3>
+          <p>Les pâtons attendent trois jours à 4 °C. C'est long, c'est encombrant, et c'est la seule raison pour laquelle la pâte ne pèse pas sur l'estomac.</p>
+        </div>
+      </article>
+      <article class="tile" data-slot="braises">
+        <div class="tile__media" data-scene="braises"><canvas class="tile__spark" data-spark></canvas></div>
+        <div class="tile__body">
+          <b class="tile__n"><span class="odo" data-to="480"></span><i>°C</i></b>
+          <h3>Relevé à la sole</h3>
+          <p>Mesuré au laser avant chaque service. En dessous, la pâte sèche au lieu de gonfler. Au-dessus, la mozzarella brûle avant que le fond ne cuise.</p>
+        </div>
+      </article>
+      <article class="tile" data-slot="pizza-four">
+        <div class="tile__media" data-scene="cuisson"></div>
+        <div class="tile__body">
+          <b class="tile__n"><span class="odo" data-to="90"></span><i>s</i></b>
+          <h3>Dans le four</h3>
+          <p>Le cornicione se lève, se tache de noir, et on la sort. Une pizza qui reste deux minutes n'est plus napolitaine, c'est autre chose.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ========== 5. LA CARTE ========== -->
+  <div class="wave wave--up wave--cream" aria-hidden="true"><svg viewBox="0 0 1440 120" preserveAspectRatio="none"><path class="wave__p" d="M0 60Q180 120 360 60T720 60T1080 60T1440 60V0H0Z"/></svg></div>
+  <section class="carte" id="carte" data-tone="cream">
+    <header class="carte__head">
+      <span class="eyebrow" data-reveal>La carte</span>
+      <h2 class="h2 outline" data-split>Six pizzas</h2>
+      <p data-reveal>Six, parce qu'au-delà on ne fait plus attention à aucune. Elles changent deux fois l'an, au rythme des tomates.</p>
+      <div class="filters" id="filters">
+        <span class="filters__pill" id="pill"></span>
+        <button class="is-on" data-f="all">Toutes</button>
+        <button data-f="rossa">Rosse</button>
+        <button data-f="bianca">Bianche</button>
+      </div>
+    </header>
+    <div class="rail" id="rail">
+      <div class="rail__view"><div class="rail__track" id="carteGrid"></div></div>
+      <span class="rail__hint" aria-hidden="true">Continuez à descendre</span>
+    </div>
+  </section>
+
+  <!-- ========== 6. LE FOUR ========== -->
+  <section class="four" id="four" data-tone="char">
+    <div class="four__media" aria-hidden="true">
+      <div class="four__img" id="fourImg" data-slot="four-bouche">
+        <img src="img/four-bouche.jpg" alt="" loading="lazy" decoding="async">
+        <canvas class="four__spark" data-spark></canvas>
+      </div>
+    </div>
+    <div class="four__txt">
+      <span class="eyebrow eyebrow--gold" data-reveal>Le four</span>
+      <h2 class="h2 h2--serif h2--cream" data-split-words>Monté brique par brique par un fumiste de Naples, en 1962.</h2>
+      <p data-reveal>Il n'a jamais été éteint plus d'une semaine. La voûte garde la chaleur, la sole la restitue. On n'y cuit rien d'autre que du pain le matin et des pizzas le soir.</p>
+      <ul class="four__list">
+        <li data-reveal><span>Brique réfractaire de Sorrente</span><i>1962</i></li>
+        <li data-reveal><span>Chêne et hêtre, jamais de résineux</span><i>bois sec 18 mois</i></li>
+        <li data-reveal><span>Température relevée avant chaque service</span><i>480 °C</i></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ========== 7. GALERIE ÉPARPILLÉE ========== -->
+  <section class="gal" id="gal" data-tone="green">
+    <div class="gal__word" aria-hidden="true"><span>NAPOLI</span><span>NAPOLI</span></div>
+    <div class="gal__drag" id="galDrag">
+      <div class="gal__set" id="galSet">
+      <figure class="shot shot--1" data-slot="mains-pate"><div data-scene="pate"></div><figcaption>L'abaisse, à la main, jamais au rouleau</figcaption></figure>
+      <figure class="shot shot--2" data-slot="sauce-bol"><div data-scene="sauce"></div><figcaption>San Marzano écrasées le matin même</figcaption></figure>
+      <figure class="shot shot--3" data-slot="mozza-lait"><div data-scene="mozza"></div><figcaption>Fior di latte, égoutté douze heures</figcaption></figure>
+      <figure class="shot shot--4" data-slot="comptoir"><div data-scene="comptoir"></div><figcaption>Le comptoir fait face au four</figcaption></figure>
+      </div>
+    </div>
+    <span class="gal__hint" aria-hidden="true">Tirez la rangée</span>
+  </section>
+
+  <!-- ========== 8. LE LIEU ========== -->
+  <section class="lieu" id="lieu" data-tone="cream">
+    <div class="lieu__col">
+      <span class="eyebrow" data-reveal>Le lieu</span>
+      <h2 class="h2" data-split>Vingt-huit couverts</h2>
+      <p data-reveal>Un comptoir face au four, six tables, une terrasse de quatre places l'été. On ne prend pas de groupe au-delà de six.</p>
+      <div class="lieu__addr" data-reveal><b>14 rue des Lavandières</b><span>75001 Paris</span></div>
+      <div class="hours" id="hours">
+        <div class="hours__state" id="hoursState"><i></i><span>—</span></div>
+        <ul id="hoursList"></ul>
+      </div>
+    </div>
+    <div class="lieu__map" aria-hidden="true">
+      <svg viewBox="0 0 400 400" class="map">
+        <rect width="400" height="400" fill="#0B4B2C"/>
+        <g class="map__blocks" fill="#0A3E24">
+          <rect x="24" y="30" width="120" height="86" rx="3"/><rect x="168" y="22" width="92" height="66" rx="3"/>
+          <rect x="286" y="34" width="92" height="120" rx="3"/><rect x="30" y="148" width="86" height="104" rx="3"/>
+          <rect x="150" y="122" width="106" height="92" rx="3"/><rect x="26" y="286" width="118" height="92" rx="3"/>
+          <rect x="176" y="248" width="94" height="130" rx="3"/><rect x="300" y="190" width="78" height="86" rx="3"/>
+          <rect x="298" y="306" width="80" height="72" rx="3"/>
+        </g>
+        <g class="map__roads" stroke="#FFF3DC" stroke-opacity=".82" stroke-linecap="square" fill="none">
+          <path d="M0 132h400" stroke-width="16"/><path d="M0 232h400" stroke-width="10"/>
+          <path d="M158 0v400" stroke-width="14"/><path d="M280 0v400" stroke-width="9"/>
+        </g>
+        <g class="map__pin"><circle cx="158" cy="232" r="38" class="map__halo"/><circle cx="158" cy="232" r="10" fill="#E01B13"/></g>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ========== 9. RÉSERVER ========== -->
+  <section class="resa" id="reserver" data-tone="red">
+    <div class="resa__in">
+      <h2 class="h2 h2--xl outline outline--cream" data-split>Une table</h2>
+      <p data-reveal>Le service du soir part vite. Deux couverts et plus, on garde la table vingt minutes.</p>
+      <form class="form" id="form" novalidate>
+        <div class="field"><input id="f-date" type="date" required><label for="f-date">Date</label></div>
+        <div class="field"><select id="f-time" required><option value="" selected disabled></option><option>19:00</option><option>19:30</option><option>20:00</option><option>20:30</option><option>21:00</option><option>21:30</option></select><label for="f-time">Heure</label></div>
+        <div class="field"><select id="f-n" required><option value="" selected disabled></option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select><label for="f-n">Couverts</label></div>
+        <div class="field field--w"><input id="f-name" type="text" required autocomplete="name" placeholder=" "><label for="f-name">Nom</label></div>
+        <button class="btn btn--big magnet" type="submit" data-cursor="Envoyer"><span class="btn__fill"></span><span class="btn__txt">Demander la table</span></button>
+        <p class="form__note" id="formNote" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot" id="foot" data-tone="char">
+  <div class="foot__in">
+    <div class="foot__cols">
+      <div><span>Adresse</span><p>14 rue des Lavandières<br>75001 Paris</p></div>
+      <div><span>Service</span><p>Mardi au dimanche<br>12h–14h30 · 19h–23h</p></div>
+      <div><span>Contact</span><p>01 40 00 00 00<br>bonjour@pizza.example</p></div>
+      <div><span>Suivre</span><p>Instagram<br>Google Maps</p></div>
+    </div>
+    <div class="foot__word" aria-hidden="true">PIZZA</div>
+    <div class="foot__bar"><span>© 2026 PIZZA · maquette de démonstration</span><span>Mentions légales · Confidentialité</span></div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1/dist/lenis.min.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>

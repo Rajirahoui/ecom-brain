@@ -1,0 +1,79 @@
+---
+type: matiere
+title: Basis Nederlands — néerlandais pour débutants
+cerveau: ETUDES
+matiere: neerlandais
+etablissement: HELMo Campus Guillemins — B1-MKT-NL (Q1, 2026-2027)
+prof: B. Nyssen & C. Luthers
+examen: écrit en janvier (fin Q1) + oral au Q2
+created: 2026-09-24
+updated: 2026-11-06
+tags: [etudes, neerlandais]
+---
+
+# Basis Nederlands — néerlandais pour débutants
+
+> Hub : [[06_ETUDES/00_Cerveau ETUDES]] · Méthode : [[06_ETUDES/01_Methode]]
+
+Cours : **Basis Nederlands**, Bachelor Marketing, B1-MKT-NL voor beginners. Profs : **Brigitte Nyssen** et **Cédric Luthers**.
+Support : syllabus de 216 pages, 6 chapitres (`raw/cours/neerlandais/2026-09-24-basis-nederlands-q1-syllabus.pdf`).
+Avancement en classe au 2026-09-24 : **page 20**, fin des exercices du chapitre 1.
+Théorie reçue au 2026-09-26 : **indicatif présent et règles d'orthographe** (syllabus p. 27 à 41, parties B et C). Notes de Raji écrites sur la p. 28.
+Cours du 2026-10-06 : correction du devoir (Oefening 4), **structure de la phrase** (syllabus p. 43 à 46, partie D), exercice Zinsbouw 1 à 10, puis début de la partie F *Vragen stellen* (p. 63-64).
+Cours suivant (déposé le 2026-10-09) : synthèse de la structure en 4 règles, **Zinsbouw 2** phrases 1-12 (p. 48) et **Zinsbouw 3** (p. 49), puis *Waar kom je vandaan?* : Oefenen 3, Luisteren 4, Oefenen 5 (p. 65-66).
+Cours du 2026-10-20 : fin de *Waar kom je vandaan?* (Oefenen 6, p. 66), **Spreek je Nederlands?** (Luisteren 7, ZIJN + AAN HET + infinitif, Oefenen 8, p. 67-68), **Welke talen spreek je?** (Luisteren 9, Oefenen 10, p. 68-69), le questionnaire de Lien (Lezen 11-12, p. 69-70). Prochain chapitre annoncé : les mots interrogatifs (p. 70-71).
+Cours du 2026-11-03 : **les mots interrogatifs** (structure de la question, p. 70-71), les 4 conjonctions de coordination (p. 55), **Oefenen 13** et **14** (p. 71-73), Spreken 15 (p. 73), puis **Hoofdstuk 3 — les chiffres** : Luisteren 1 et 2 (âge, enfants, p. 85), les nombres de 0 à 10.000 (p. 86-87), Spreken 4 et 5 par deux (p. 88-90).
+Cours déposé le 2026-11-06 (notes seules) : **au téléphone** (*U spreekt met*, *Mag ik*, *Natuurlijk*, dialogue p. 80-81), **l'âge** (*Hoe oud ben je?*, p. 94-95), **Hoeveel kost het?** (théorie du prix p. 96, Oefenen 1 p. 96-97, Luisteren 2 p. 97). ⚠️ pages retrouvées par Claude, tes notes n'en donnent aucune.
+Page d'entraînement (vocabulaire p. 1-20, avec le son) : https://claude.ai/artifact/LY3h9ZYmLmAQ2q9VB8GcSU
+10 mots par jour (voix belge, un pack par jour) : https://claude.ai/artifact/31qmLwpJ92tpaZigmGia3y · mots donnés et file d'attente : [[06_ETUDES/neerlandais/mots-du-jour]]
+
+## Chapitres
+
+| NN | Chapitre | Déposé le | Support prof | Doutes ⚠️ |
+|---|---|---|---|---|
+| 01 | [[06_ETUDES/neerlandais/01-vocabulaire-hoofdstuk-1-p1-20\|Vocabulaire — Hoofdstuk 1, iemand begroeten (p. 1-20)]] | 2026-09-24 | oui (syllabus) | ajouts hors syllabus marqués ⚠️ (E1, E2, E4) |
+| 02 | [[06_ETUDES/neerlandais/02-indicatif-present-et-orthographe\|Indicatif présent et règles d'orthographe (p. 27-41)]] | 2026-09-26 | oui (slides + syllabus) | 2 |
+| 03 | [[06_ETUDES/neerlandais/03-structure-de-la-phrase\|Structure de la phrase : verbe en 2e position, T-M-L (p. 43-46) + correction du devoir]] | 2026-10-06 | oui (syllabus ; PowerPoint du prof manquant) | 9 doutes + 8 phrases néerlandaises reconstruites (⚠️) |
+| 04 | [[06_ETUDES/neerlandais/04-synthese-zinsbouw-et-waar-kom-je-vandaan\|Synthèse de la structure, Zinsbouw 2-3 (p. 48-49), Waar kom je vandaan ? (p. 64-66)]] | 2026-10-09 | oui (syllabus) | 18 doutes · réponses du Luisteren 4 inaudibles |
+| 05 | [[06_ETUDES/neerlandais/05-spreek-je-nederlands-les-langues-et-aan-het\|Spreek je Nederlands ? Pays et langues, ZIJN + AAN HET + infinitif, Welke talen spreek je ?, questionnaire de Lien (p. 66-70)]] | 2026-10-20 | oui (syllabus) | 22 doutes + 24 réponses ou articles reconstruits (⚠️) · réponses de l'Oefenen 6 par Claude · Luisteren 7 et 9 en partie inaudibles |
+| 06 | [[06_ETUDES/neerlandais/06-mots-interrogatifs-et-les-chiffres\|Les mots interrogatifs (p. 70-73), les 4 conjonctions (p. 55), Hoofdstuk 3 : les chiffres et l'âge (p. 84-90)]] | 2026-11-03 | oui (syllabus) | 27 doutes · réponses des Oefenen 13-14 d'après tes notes (n° 18 et n° 9 par Claude) · Luisteren 1-2 reconstruits |
+| 07 | [[06_ETUDES/neerlandais/07-telephone-age-et-prix\|Au téléphone (U spreekt met, Mag ik), l'âge, Hoeveel kost het ? — le prix (p. 16, 81, 94-97)]] | 2026-11-06 | oui (syllabus) · notes seules | 8 doutes · pages retrouvées par Claude · traductions de l'Oefenen 3 et prix en chiffres de l'Oefenen 1 par Claude · Luisteren 2 non rempli (pas d'audio) |
+
+## Ce que le prof attend
+
+- **Évaluation** : une épreuve écrite en janvier (fin du premier quadrimestre), puis un oral au deuxième quadrimestre. L'examen est « le reflet exact et fidèle de ce qui aura été pratiqué en classe, tant sur la forme que sur le fond » (p. 5).
+- **Inscription aux oraux sur Learn.** Deadlines strictes : une inscription oubliée renvoie à la session de rattrapage (p. 5-6). Directives et grilles d'évaluation aussi sur Learn.
+- Le travail commence dès aujourd'hui, pas la veille de l'examen. Les profs n'ont « pas de formule magique » à donner juste avant les évaluations (p. 5).
+- Chapitre 1 : les phrases s'apprennent **par cœur, comme des formules fixes** (p. 8).
+- Chaque nom s'apprend **avec son article** (*de* ou *het*), par cœur (p. 14).
+- Niveau visé : A1 à A1+ (p. 3).
+- ~~Devoir à remettre le mardi 2026-10-06~~ — corrigé en classe le 2026-10-06 (chapitre 03, § 1) : Oefening 4, **stap 1 uniquement** (p. 36 à 38). Conjuguer un maximum de verbes pour les phrases proposées, travail écrit sur papier. Consigne : `raw/cours/neerlandais/2026-09-29-consigne-devoir-oefening-4.md`.
+- **Structure de la phrase** : « si vous devez sortir d'ici avec une seule chose à retenir : le verbe conjugué toujours en deuxième position ». L'ordre des mots doit se **justifier** par une règle, sinon « je sanctionne ».
+- À faire : relire la théorie p. 43-44, prendre le **PowerPoint du prof** et faire sa propre synthèse. Faire les **exercices en bleu** par écrit (⚠️ pages non dites).
+- S'entraîner un maximum sur la grammaire vue (règles d'orthographe et présent) avec le matériel de HelmoLearn. « Il s'agit d'arriver à comprendre le mécanisme ! »
+- **Avoir tout retravaillé jusqu'à la p. 54** : exercices bleus en autonomie, faits et corrigés soi-même (⚠️ date limite non dite). Exercices en ligne HelmoLearn : prononciation, règles d'orthographe, grammaire p. 16 avec correctif (chapitre 04, § 4).
+- **vandaan / naartoe** : « c'est primordial, ces deux-là changent la signification ». *op vakantie* : expression à mémoriser (chapitre 04).
+- **Examen, « certain à 1000 % »** : une phrase sur les pays et les langues, une phrase avec *aan het* (être en train de), et savoir lire la négation *geen* (chapitre 05).
+- **Examen, « certainement »** : une question avec « est-ce que » → entre parenthèses, puis inversion. Et « que fais-tu dans la vie ? » = *Wat ben je van beroep?* (pas mot à mot) (chapitre 06).
+- **À partir du 2026-11-03** : à une question avec *waarom*, répondre *want* + structure normale. Savoir compter jusqu'à 12 minimum, s'entraîner aux chiffres à l'oral (Spreken 4-5, p. 88-90) (chapitre 06).
+- **À faire** : une petite fiche des mots interrogatifs · réécouter chez soi les tracks 9 et 10 · travailler le vocabulaire du chapitre 05 (⚠️ « une semaine et demie » avant le prochain cours).
+
+## Points faibles
+
+_Ce que Raji a raté en session d'apprentissage. Alimenté à chaque test. C'est ce qu'on révise en priorité._
+
+| Notion | Chapitre | Raté le | Revu le |
+|---|---|---|---|
+| Découpe en syllabes : une consonne seule entre deux voyelles part dans la syllabe suivante (a coupé *won-en* au lieu de *wo-nen*) | 02 | 2026-09-29 | |
+| Longueur du son : croit que retirer une voyelle rend le son court (*naam → namen*) ; a pris *man* pour un son long | 02 | 2026-09-29 | |
+| e muet non repéré : *proper* → ~~properre~~ (propere) | 02 | 2026-09-29 | |
+| Z → S en fin de syllabe oublié : *kiezen* → ~~kiez~~ (kies) | 02 | 2026-09-29 | |
+| Son long en syllabe fermée = deux voyelles : *telefoneren* → ~~telefoner~~ (telefoneer). Confond ce *e* long (accentué, « é ») avec le *e* muet de *luisteren*. Même erreur sur *vernemen* → ~~vernem~~ (verneem) et *lezen* → ~~hij lest~~ (hij leest) : s'arrête après avoir enlevé -en | 02 | 2026-09-29 | |
+| Garde la double consonne avant le -t : *uitleggen* → ~~hij leggt~~ (legt). Le radical se fait d'abord (*leg*), le -t s'ajoute ensuite | 02 | 2026-09-29 | |
+| Diphtongue : double la voyelle alors que *ie* échappe aux règles (*versieren* → ~~versieer~~, versier) | 02 | 2026-09-29 | |
+| Laisse l'infinitif au lieu de conjuguer pour le sujet : E3 *vertellen jullie?* → ~~vertellen~~ (vertel je?) ; E5 *Daarom … (gaan) ik* → ~~gaan~~ (ga). Ne repère pas le sujet placé après le verbe (inversion, verbe en 2e position) | 02 | 2026-09-29 | |
+| Écoute des nombres : confond *veertig* (40) et *vijftig* (50) : piste 17 n°5 (46 → 56) et n°7 (40 → 50), test voix flamande n°4 (6 045 → 6 550). Corrigé à la réécoute | 06 | 2026-11-07 | |
+| Écoute des grands nombres : *duizend* seul au début non lu comme 1 000 (*duizend vijfennegentig* → ~~5 099~~ 1 095) ; *elf* / *twaalf* (412 → 411) ; *honderdvijftigduizend* → ~~500 000~~ puis ~~105 000~~ (150 000) : applique « de droite à gauche » là où il n'y a pas de *en*. Décroche sur les nombres longs à vitesse normale, comprend à vitesse lente | 06 | 2026-11-07 | |
+| Écoute des nombres, test 3 (8 grands nombres, voix flamande) : 2/8 au 1er passage, 8/8 nombre par nombre. Reste : *veertig* / *vijftig* (140 000 → ~~1 500~~ ; 7 540 → ~~7 550~~), *-tien* / *-tig* (*honderdvijftienduizend* → ~~152 000~~), *duizend* seul au début (1 250 → ~~2 500~~). Une fois l'erreur pointée, retrouve seul | 06 | 2026-11-07 | |
+| Écoute des GSM (format 0465/53.29.02, voix flamande, un numéro à la fois, 3 écoutes) : 4/5 du premier coup, 5/5 après. Seule erreur : *achttien* (18) entendu « 0 80 » → confusion *achttien* / *tachtig*. Les pièges 14/15/40/50 sont passés sans faute dans les numéros. Façon de dicter (bloc de 4 chiffre par chiffre, puis paires) = usage courant, pas dit par la prof | 06 | 2026-11-07 | |
+| Écoute des GSM, format piste de la prof (5 numéros, 3 passages : normal, coupures, longues coupures) : 3/5. Faux : 0486/50.15.21 et 0473/13.30.48, les deux numéros où *-tig* et *-tien* se suivent (50 puis 15 ; 13 puis 30), avec 48 *achtenveertig*. Détail des chiffres faux non donné. Série suivante centrée sur ces paires | 06 | 2026-11-09 | |

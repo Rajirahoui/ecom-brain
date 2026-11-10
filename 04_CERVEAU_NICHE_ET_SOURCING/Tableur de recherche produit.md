@@ -10,7 +10,7 @@ tags: [validation, intake, recherche-produit, outil]
 
 > [!abstract] Ce qu'il est, ce qu'il n'est pas
 > Le tableur déposé par Raji le 2026-08-15 — conservé intact en `04_CERVEAU_NICHE_ET_SOURCING/Recherches/_Template ECOM BOSS (original de Raji, intact).xlsx` — est une **couche d'intake** : le format de saisie de la phase où l'on brasse vingt à trente idées et où la grille coûterait trois heures par candidate.
-> **Il ne remplace pas la grille.** Il n'a ni les sept vetos, ni le gate HALAL, et il ne rend aucun verdict daté. Il dégrossit ; la [[04_CERVEAU_NICHE_ET_SOURCING/Validation_Niche_Google_SEO/Criteres_Volumes_et_Intention|grille Google / SEO]] tranche les survivants.
+> **Il ne remplace pas la grille.** Il n'a pas les sept vetos et il ne rend aucun verdict daté. Il dégrossit ; la [[04_CERVEAU_NICHE_ET_SOURCING/Validation_Niche_Google_SEO/Criteres_Volumes_et_Intention|grille Google / SEO]] tranche les survivants.
 > **Hub du cerveau** : [[04_CERVEAU_NICHE_ET_SOURCING/00_Cerveau NICHE]].
 
 ---
@@ -43,7 +43,7 @@ Le tableur porte cinq critères. Aucun ne se perd, aucun ne décide seul.
 
 **La colonne « Note /10 ».** C'est une appréciation sans grille sous-jacente. L'anti-pattern n° 1 du hub interdit une décision qui ne s'adosse pas à une grille, et c'est exactement le défaut que la réconciliation du 2026-08-15 avait corrigé en remplaçant des notes « à dire d'expert » par des seuils mesurés. La colonne peut servir de tri de confort à l'intérieur du tableur ; elle ne décide rien, elle n'entre dans aucune fiche de validation, et un verdict ne la cite jamais.
 
-**L'exemple d'offre du tableur** — « -50 % + 1 acheté 1 offert » — ne passe pas le gate HALAL tel quel. Un prix barré n'est licite que s'il correspond à un prix réellement pratiqué avant, ce qui se planifie dans la structure de prix et ne s'invente pas le jour de la promotion. Le tableur le donne comme illustration de remplissage ; il ne vaut pas modèle d'offre.
+**L'exemple d'offre du tableur** — « -50 % + 1 acheté 1 offert » — ne passe pas tel quel. Un prix barré n'est licite que s'il correspond à un prix réellement pratiqué avant, ce qui se planifie dans la structure de prix et ne s'invente pas le jour de la promotion. Le tableur le donne comme illustration de remplissage ; il ne vaut pas modèle d'offre.
 
 ## 4. Ce qu'il apporte que la grille n'avait pas
 
@@ -59,7 +59,7 @@ Un format ligne-à-ligne pour la phase amont. Jusqu'ici le cerveau savait tranch
 ## 6. Definition of done de l'intake
 
 - [ ] Vingt à trente candidates saisies, une ligne chacune.
-- [ ] Chaque candidate passée à l'anti-doublon (étage 0) et au gate HALAL amont (étage 1) **avant** toute recherche de volume.
+- [ ] Chaque candidate passée à l'anti-doublon (étage 0) et à l'étage 1 **avant** toute recherche de volume.
 - [ ] Colonnes non relevées laissées vides — aucune estimation de tête.
 - [ ] Cinq candidates reportées dans l'onglet « Top 5 à lancer », chacune avec son motif de sélection écrit.
 - [ ] La shortlist remontée à Raji avant d'engager les heures d'instruction.

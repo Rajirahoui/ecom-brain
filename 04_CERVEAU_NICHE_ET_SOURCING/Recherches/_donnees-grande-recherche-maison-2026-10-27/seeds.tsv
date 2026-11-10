@@ -1,0 +1,180 @@
+carrelage adhésif	L	p	revetement
+dalle adhésive sol	L	m	revetement
+lambris pvc	L	g	revetement
+panneau mural pvc	L	g	revetement
+revêtement mural adhésif	L	p	revetement
+panneau mural décoratif	L	m	revetement
+dalle murale	L	m	revetement
+mosaïque adhésive	L	p	revetement
+film adhésif meuble	L	p	revetement
+adhésif plan de travail	L	p	revetement
+papier peint	L	p	revetement
+papier peint adhésif	L	p	revetement
+sticker mural	P	p	revetement
+dalle de moquette	L	m	revetement
+dalle liège	L	m	revetement
+dalle clipsable	L	g	revetement
+tapis puzzle	L	m	revetement
+miroir adhésif	L	p	revetement
+miroir hexagonal	L	p	revetement
+film occultant fenêtre	L	p	revetement
+film dépoli fenêtre	L	p	revetement
+pierre de parement	L	m	revetement
+moulure murale	L	g	revetement
+plinthe	L	g	revetement
+frise murale	L	p	revetement
+sticker escalier	L	p	revetement
+contremarche	L	m	revetement
+tapis escalier	L	p	revetement
+nez de marche	L	p	revetement
+parquet adhésif	L	m	revetement
+lino	L	g	revetement
+gazon synthétique	L	g	revetement
+bocal en verre	L	m	cuisine
+pot à épices	L	p	cuisine
+boîte de conservation verre	L	m	cuisine
+verre à vin	L	m	cuisine
+verre à eau	L	m	cuisine
+service de vaisselle	L	g	cuisine
+assiette	L	m	cuisine
+ménagère couverts	L	p	cuisine
+couverts	L	p	cuisine
+couteau de cuisine	L	p	cuisine
+couteau japonais	L	p	cuisine
+bloc couteaux	L	p	cuisine
+batterie de cuisine	L	m	cuisine
+poêle	P	m	cuisine
+casserole	P	m	cuisine
+mug	L	m	cuisine
+tasse à café	L	m	cuisine
+planche à découper	P	p	cuisine
+torchon	L	p	cuisine
+nappe	P	p	cuisine
+set de table	L	p	cuisine
+sous verre	L	p	cuisine
+range couverts	U	p	cuisine
+égouttoir vaisselle	U	m	cuisine
+organisateur placard	L	m	cuisine
+boîte de rangement cuisine	L	m	cuisine
+bouteille en verre	L	m	cuisine
+carafe	U	m	cuisine
+plat à four	L	m	cuisine
+moule à gâteau	L	p	cuisine
+ustensiles de cuisine	L	p	cuisine
+poignée de meuble	L	p	cuisine
+serviette de bain	L	m	sdb
+drap de bain	L	m	sdb
+linge de bain	L	m	sdb
+peignoir	U	m	sdb
+tapis de bain	P	p	sdb
+accessoire salle de bain	L	p	sdb
+distributeur savon	P	p	sdb
+rideau de douche	U	p	sdb
+pommeau de douche	U	p	sdb
+porte serviette	U	m	sdb
+organisateur salle de bain	L	p	sdb
+parure de lit	L	m	chambre
+housse de couette	P	m	chambre
+drap housse	L	p	chambre
+taie d'oreiller	L	p	chambre
+oreiller	L	m	chambre
+couette	U	g	chambre
+protège matelas	U	m	chambre
+plaid	P	m	chambre
+couvre lit	U	m	chambre
+rideau	L	m	chambre
+rideau occultant	L	m	chambre
+voilage	L	p	chambre
+housse de coussin	L	p	chambre
+coussin	L	m	chambre
+cintre	L	m	chambre
+cintre velours	L	m	chambre
+boîte de rangement	L	m	chambre
+sac sous vide	L	p	chambre
+organisateur tiroir	L	p	chambre
+panier de rangement	L	m	chambre
+range chaussures	U	g	chambre
+tringle à rideau	L	m	chambre
+embrasse rideau	L	p	chambre
+cadre photo	L	p	salon
+pêle mêle	U	p	salon
+tableau déco	L	m	salon
+affiche murale	L	p	salon
+poster	L	p	salon
+tableau triptyque	L	m	salon
+vase	P	m	salon
+fleur artificielle	L	p	salon
+plante artificielle	L	m	salon
+bougie parfumée	L	p	salon
+bougie	L	p	salon
+bougeoir	L	p	salon
+photophore	L	p	salon
+miroir rond	U	m	salon
+miroir mural	U	m	salon
+étagère murale	L	m	salon
+patère	L	p	salon
+crochet mural	L	p	salon
+pouf	U	m	salon
+tapis	U	g	salon
+diffuseur de parfum	L	p	salon
+cache pot	L	m	salon
+pot de fleur intérieur	L	m	salon
+jardinière intérieur	U	m	salon
+range bouteille	U	m	salon
+objet déco	L	p	salon
+statue déco	U	m	salon
+corbeille	U	m	salon
+applique murale	L	p	luminaire
+spot led encastrable	L	p	luminaire
+spot led	L	p	luminaire
+ampoule led	L	p	luminaire
+ruban led	L	p	luminaire
+guirlande lumineuse	L	p	luminaire
+suspension luminaire	U	m	luminaire
+lampe de chevet	L	p	luminaire
+lampe sans fil	L	p	luminaire
+veilleuse	L	p	luminaire
+chaise salle à manger	L	g	mobilier
+lot de 4 chaises	L	g	mobilier
+lot de 6 chaises	L	g	mobilier
+chaise scandinave	L	g	mobilier
+chaise velours	L	g	mobilier
+tabouret de bar	L	g	mobilier
+tabouret	L	m	mobilier
+banc	U	g	mobilier
+fauteuil	U	g	mobilier
+table de chevet	L	m	mobilier
+étagère	U	g	mobilier
+cube de rangement	L	m	mobilier
+housse de chaise	L	p	mobilier
+galette de chaise	L	p	mobilier
+housse de canapé	U	p	mobilier
+porte manteau	U	m	mobilier
+détecteur de fumée	L	p	entretien
+prise connectée	L	p	entretien
+multiprise	P	p	entretien
+lingette microfibre	L	p	entretien
+chiffon microfibre	L	p	entretien
+filtre douche	P	p	entretien
+désodorisant	L	p	entretien
+anti moustique	P	p	entretien
+cale porte	L	p	entretien
+bas de porte	L	p	entretien
+boudin de porte	L	p	entretien
+joint fenêtre	L	p	entretien
+poubelle	U	m	entretien
+panier à linge	U	m	entretien
+étendoir linge	U	g	entretien
+paillasson	U	p	sol
+tapis de couloir	U	m	sol
+tapis de cuisine	P	p	sol
+tapis antidérapant	L	p	sol
+tapis lavable	P	m	sol
+plaque de protection murale	L	p	revetement
+crédence	U	m	cuisine
+store enrouleur	L	m	fenetre
+store bateau	L	m	fenetre
+store vénitien	L	m	fenetre
+moustiquaire	L	p	fenetre
+voilage brise vue	L	p	fenetre
+brise vue	L	g	jardin

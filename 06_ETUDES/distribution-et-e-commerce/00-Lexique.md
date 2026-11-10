@@ -1,0 +1,354 @@
+---
+type: lexique
+matiere: distribution-et-e-commerce
+title: Lexique — tous les mots théoriques du cours
+chapitres_couverts: [01, 02, 03, 04, 05]
+updated: 2026-11-06
+tags: [etudes, distribution-et-e-commerce, lexique]
+---
+
+# Lexique — distribution et e-commerce
+
+> Matière : [[06_ETUDES/distribution-et-e-commerce/_index]]
+> Couvre les chapitres 01 à 05. À compléter à chaque cours.
+
+Chaque entrée : **le mot** · sa définition utilisable telle quelle en copie · le piège associé.
+
+---
+
+## Bloc 1 — les mots de base
+
+| Mot | Définition | Piège |
+|---|---|---|
+| **Distribution** | La relation et tout ce qui se passe entre le producteur et le consommateur. | Ni la production ni la consommation n'en font partie. |
+| **Offre** | Synonyme économique de **producteur** (celui qui fabrique). | — |
+| **Demande** | Synonyme économique de **consommateur** (celui qui achète). | — |
+| **Intermédiaire** | Un acteur situé entre le producteur et le consommateur. Noté **[D]** au tableau. | Le producteur et le consommateur ne sont jamais des intermédiaires. |
+| **Distributeur** | Un intermédiaire. Il ne fabrique rien : il achemine et ajoute des utilités. | Transformer ≠ fabriquer. |
+| **Grossiste** | Intermédiaire qui achète en grande quantité au producteur et revend aux détaillants. | C'est un **acteur**, pas un canal. |
+| **Détaillant** | Intermédiaire qui vend au consommateur final. | Acteur, pas canal. |
+
+### Les 3 définitions formelles (par cœur)
+
+1. La distribution est **l'ensemble des opérations nécessaires pour que le produit soit mis à la disposition des consommateurs — ou des entreprises constituant la cible de clientèle visée — et pour que ceux-ci soient incités à les acheter.**
+2. **Distribuer, c'est faire passer les produits de l'état de production à l'état de consommation.** → introduit l'utilité économique.
+3. La **distribution commerciale** est **l'ensemble des opérations et des intermédiaires qui permettent d'acheminer un produit jusqu'au consommateur en lui apportant des utilités économiques.**
+
+---
+
+## Bloc 2 — le marketing mix
+
+| Mot | Définition |
+|---|---|
+| **Marketing mix (4 P)** | Les quatre décisions à prendre pour vendre un produit ou un service. |
+| **Produit** | La conception : aspects, taille, caractéristiques techniques. |
+| **Place** | Comment on rend le produit disponible. **= la distribution. L'objet du cours.** |
+| **Prix** | À quel prix on vend, selon quelle logique. |
+| **Promotion** | Faire connaître : publicité en ligne et hors ligne, placement de produit, sponsoring. |
+
+**Les 3 leviers du prix** — un prix ne se fixe jamais sur le seul coût :
+1. **le coût** de production
+2. **la volonté de payer** des consommateurs
+3. **la concurrence**
+
+**Piège n°1 du cours :** faire *connaître* = Promotion. Faire *arriver* = Place. Une action de promo peut s'intégrer à une stratégie de distribution, mais ce n'est pas la même chose.
+
+---
+
+## Bloc 3 — pourquoi des intermédiaires (les 3 écarts)
+
+| Axe | Offre (producteur) | Demande (consommateur) |
+|---|---|---|
+| **Quantité** | grande quantité **industrielle** | au **détail** |
+| **Gamme / besoins** | gamme **restreinte** | besoins **illimités** |
+| **Localisation** | production **locale** (centralisée) | consommation **éparpillée** |
+
+Ce sont ces trois écarts qui **justifient l'existence des circuits de distribution**. Toute la chaîne existe pour transformer « beaucoup / une seule chose / un seul endroit » en « un peu / plein de choses / partout ».
+
+---
+
+## Bloc 4 — CIRCUIT
+
+> **Circuit de distribution = le NOMBRE d'intermédiaires entre le producteur et le consommateur.**
+
+| Circuit | Nombre de [D] |
+|---|---|
+| **Direct** (= ultra-court) | **0** |
+| **Indirect court** | **1** |
+| **Indirect long** | **2 ou plus** |
+
+- **direct = ultra-court**, même chose. Le prof préfère « direct ».
+- Le circuit répond à **COMBIEN**, jamais à *comment*.
+- On ne compte **ni** le producteur **ni** le consommateur.
+- Orthographe : indirect **long** (longueur de chaîne), pas « lent ».
+
+---
+
+## Bloc 5 — CANAL
+
+> **Canal de distribution = la MÉTHODE DE VENTE employée. Sous-ensemble du circuit.**
+
+Chaque intermédiaire — et même le producteur — utilise un canal pour vendre. Un même acteur peut employer **plusieurs canaux**.
+
+### 5.1 Les canaux par MÉTHODE
+
+| Canal | Définition |
+|---|---|
+| **Cash & carry** | « payer et emporter ». Vente directe par le grossiste : le client vient chercher de grosses quantités, paie, repart avec. Pas de livraison. |
+| **E-commerce** | Toute vente en ligne : boutique en ligne, marketplace (Amazon, Fnac), Facebook Marketplace. |
+| **VPC** — vente par correspondance | L'ancêtre de l'e-commerce : catalogue papier, bon de commande, envoi par la poste. Devenu rare. |
+| **Vente traditionnelle** | Magasin physique **avec** service et conseil. |
+| **Libre-service** | Magasin physique **sans** conseil : on se sert seul, on passe en caisse. |
+| **Commerce ambulant** | Le vendeur s'installe un moment à un endroit, puis repart ailleurs. |
+| **Vente automatique** | Le distributeur automatique : la machine **est** le magasin. |
+| **Télévente** | Vente par **téléphone**. Forme de vente à distance. |
+| **VAD** — **vente à domicile** | Le vendeur vient chez le client : porte-à-porte, ou vente par démonstration chez un hôte qui touche une commission. |
+
+**Sigles à ne pas mélanger** (le prof s'est trompé en direct puis corrigé) :
+- **VAD = vente à DOMICILE** (pas « à distance »)
+- **VPC = vente par correspondance**
+
+### 5.2 Les canaux par FORMAT
+
+Classement selon la **taille** et la **spécificité** du magasin :
+
+petit magasin → supérette / supermarché de proximité → supermarché → hypermarché → discount → grand magasin → magasin populaire → magasin spécialisé → magasin hyper-spécialisé
+
+(« discount » figure dans le schéma des slides du cours 02, pas dans la liste orale du cours 01.)
+
+Le format se choisit selon la cible : consommateurs urbains → libre-service de proximité ; village à la campagne → épicerie.
+
+---
+
+## Bloc 6 — le critère qui tranche tous les pièges
+
+> **Où passe la transaction ?** Si la commande et l'argent passent par l'acteur → c'est un **canal**. Sinon → c'est de la **promotion**.
+
+| Cas | Verdict |
+|---|---|
+| Google Shopping | ❌ promotion — Google redirige, il ne vend pas |
+| Amazon / Fnac marketplace | ✅ canal — e-commerce, la transaction s'y fait |
+| Caisse automatique en magasin | ❌ pas vente automatique — **libre-service** (elle change le paiement, pas la vente) |
+| Bouche-à-oreille | ❌ promotion |
+| Pub télé + numéro à appeler | ✅ **télévente**, parce que la commande passe par téléphone — pas parce que la pub est à la télé |
+| Collect & Go (Colruyt) | ⚠️ relève de l'**omnicanal**, vu plus tard |
+
+---
+
+## Bloc 7 — stratégie
+
+> **Stratégie de distribution = le choix du CIRCUIT + du CANAL + du FORMAT.**
+
+Les trois stratégies (détaillées plus tard dans le cours) :
+
+| Stratégie | Principe |
+|---|---|
+| **intensive** | vendre dans le plus grand nombre d'endroits possible |
+| **sélective** | vendre dans un nombre limité de points de vente choisis |
+| **exclusive** | vendre dans très peu de points, pour garder le contrôle total |
+
+Le curseur qui les sépare : **diffusion maximale** ↔ **contrôle de la distribution**.
+
+Formule du prof : « S'il n'y a pas de Ferrari dans les supermarchés, c'est qu'il y a une règle. »
+
+---
+
+## Bloc 8 — utilité économique
+
+> **Utilité économique** = la valeur que le distributeur ajoute au produit **sans le fabriquer**.
+
+C'est ce que veut dire la définition 2 : faire passer de l'état de production à l'état de consommation, c'est ajouter des utilités.
+
+- **utilité de temps** — le produit est disponible au moment où le client le veut
+- **utilité d'état** — le produit brut devient consommable ou prêt à l'emploi
+- (utilité de lieu, de quantité : annoncées, à confirmer sur les slides)
+
+⚠️ Le passage sur les utilités est **coupé dans le transcript**. Les slides du cours 02 confirment qu'il y en a **3** (« La distribution a 3 utilités économiques »), sans les nommer. Liste à compléter avec les slides de la partie 1.
+
+**Conséquence :** un acteur qui transforme un produit reste un **distributeur**, pas un producteur. Un McDo assemble le burger → utilité d'état → il reste distributeur (et franchisé).
+
+---
+
+## Bloc 9 — mots annoncés, pas encore vus
+
+À compléter au fil des cours :
+
+- **franchise** — vue plus loin (citée au chapitre 03 : les showrooms Tesla ne sont pas des franchises ; les franchisés Carrefour ou Delhaize achètent 80 à 90 % de leur catalogue, voire plus, à l'enseigne et choisissent librement le reste)
+- **omnicanal** — vu plus loin
+- ~~**typologie des produits**~~ — vue au chapitre 02 (Bloc 10)
+- **fonctions de la distribution**, **modes de distribution**, **zone de chalandise** — parties 3, 4 et 6 du cours (la **fonction expérientielle** est déjà citée au chapitre 05, Bloc 14)
+- **multi-canal**, **cross-canal** — 2.3, avec l'omnicanal
+- **5+1 bons**, **ATAWADAC**, **Pareto** — donnés « pour rappel » sur les slides, contenu pas encore capté
+- **besoin / désir** — vu dans le cours de marketing
+- **stratégie canal** — partie dédiée du cours
+
+---
+
+## Bloc 10 — typologie de produit (chapitre 02)
+
+> **4 façons de classer un produit :** durée de vie · habitude d'achat (Copeland) · rythme d'achat · marque.
+
+### 10.1 Durée de vie — chaque famille impose une contrainte logistique
+
+| Mot | Définition | Contrainte |
+|---|---|---|
+| **Bien périssable** | Bien de consommation, surtout alimentaire, à période de consommation courte (date imprimée ou nature). | rotation ultra-rapide des stocks, chaîne du froid, DLC courtes |
+| **Bien semi-durable** | Durée de vie moyenne, dépend des saisons et tendances (habillement, chaussures, linge de maison). | dépréciation → soldes |
+| **Bien durable** | Cycle long, investissement lourd (voiture, électroménager, informatique, mobilier). | SAV + garantie légale |
+| **Service marchand** | Bien immatériel : on achète une prestation, pas un objet (fitness, billetterie, banque, coiffeur, train). | non stockable, distribution dématérialisée ou en agence |
+
+Piège : semi-durable ≠ durable → **saisonnalité** et **pas de SAV** côté semi-durable.
+
+### 10.2 Habitude d'achat — le modèle de Melvin Copeland
+
+> **Copeland mesure l'effort consenti** (variable psychologique). **Jamais le prix.**
+
+| Mot | Définition | Piège |
+|---|---|---|
+| **Convenience goods** (achat courant / banals) | Peu coûteux, fréquents, effort minimal. Marque absente = on prend la voisine. | — |
+| ↳ **Staples** | Première nécessité, achat planifié : lait, pain, dentifrice, fromage. | — |
+| ↳ **Impulse** | Impulsion, près des caisses : chewing-gum, boissons, piles. | — |
+| ↳ **Emergency** | Dépannage, pas le choix : ampoule, parapluie sous l'averse, médicament. | acheté rarement, mais reste convenience |
+| **Shopping goods** (achat réfléchi / semi-banals) | On accepte de comparer prix, styles, avis entre magasins ou sites. | — |
+| **Speciality goods** (spécialité / anomaux) | Image ou caractéristiques uniques : on **refuse toute substitution**, on se déplace, on attend. | le critère, c'est le refus de substitution, pas seulement le luxe |
+| **Unsought goods** (non recherchés) | On ignore le produit ou on n'en a aucun désir, jusqu'à ce qu'un événement l'impose : assurance, serrurier à 2h du matin, extincteur. | — |
+
+Règle : **c'est la situation qui classe.** Montre de sport = shopping ; Rolex = speciality.
+
+### 10.3 Rythme d'achat
+
+> **Le rythme mesure la fréquence d'acquisition** (variable temporelle observable).
+
+| Mot | Fréquence | ≈ Copeland |
+|---|---|---|
+| **Produit banal** | hebdomadaire, routinier | convenience |
+| **Produit semi-banal** | quelques fois par an | shopping |
+| **Produit anomal** | rare, voire unique dans une vie | speciality |
+
+Piège : ne jamais fusionner « shopping good semi-banal » en une catégorie → deux classifications, deux réponses.
+
+### 10.4 Marques
+
+| Mot | Définition | Piège |
+|---|---|---|
+| **Marque nationale** (de fabricant) | Créée et détenue par un industriel qui maîtrise la fabrication. Génère le trafic en magasin (notoriété, budgets média). | marge plus faible pour le distributeur (pouvoir de négociation) |
+| **MDD** — marque de distributeur | Cahier des charges et commercialisation pilotés par le distributeur, fabrication sous-traitée. | marge supérieure, mais aucun budget média national |
+| **Cahier des charges** | Le document par lequel le distributeur fixe au producteur les caractéristiques et le prix du produit MDD. | — |
+| **Intégration verticale** | Le distributeur rachète un producteur (sous-traitant) : la production entre dans le groupe. | — |
+| **Marque blanche** | MDD entrée de gamme, premier prix, contre le hard discount. Ex. 365 (Delhaize), Everyday (Colruyt). | ne porte en général pas le nom de l'enseigne |
+| **Marque générique** | MDD cœur de gamme, nom non associé à l'enseigne, −15 à −25 % face aux marques nationales. Ex. Boni (Colruyt), Classic (Carrefour). | concurrence les marques nationales, pas le hard discount |
+| **Marque distributeur** | MDD haute valeur ajoutée, au nom de l'enseigne, terroir / gastronomie / écologie. Ex. Taste of Inspirations, Bio-Planet, Filière Qualité. | — |
+
+---
+
+## Bloc 11 — circuits, niveaux et choix (chapitre 02)
+
+| Mot | Définition |
+|---|---|
+| **Niveau 0 — circuit direct** | 0 intermédiaire. Physique (rencontre) ou e-distribution (webshop du producteur). |
+| **Niveau 1 — circuit court** | 1 intermédiaire (le détaillant). Coûts logistiques réduits, flexible, local ou spécialisé. |
+| **Niveau 2+ — circuit long** | Au moins 1 grossiste + 1 détaillant. |
+| **Grossiste** (définition slide) | Revend à des professionnels, d'autres commerçants ou des collectivités des marchandises achetées en son nom propre, pour son propre compte. Rôles : sélection des fournisseurs et négociation · assortiment de produits complémentaires. |
+| **Marketing industriel (B2B)** | La chaîne en amont : fournisseurs → agents / courtiers → distributeurs → fabricant. |
+| **Marketing de consommation (B2C)** | La chaîne en aval : fabricant → grossistes → détaillants → consommateur final. Le cours se concentre ici. |
+| **Grille de Lambin** | Tableau qui dit quel circuit convient selon les caractéristiques des **clients**, du **produit** et de l'**entreprise** (Lambin & De Moerloose, 2016). |
+
+**Les 3 contraintes du choix de circuit :** le marché et ses habitudes d'achat · le produit · l'entreprise et ses moyens.
+
+**L'arbitrage :** direct = marge, contrôle du prix et connaissance client maximaux, mais couverture restreinte et coûts lourds · long = couverture massive et coûts externalisés, mais marge minimale, contrôle nul, banalisation.
+
+---
+
+## Bloc 12 — avantages et inconvénients des circuits (chapitre 03)
+
+| Mot | Définition |
+|---|---|
+| **Point de contact** | Chaque relation à gérer entre le producteur et un acheteur : une commande, une transaction financière, une ligne de comptabilité. Chacun coûte (logistique, comptabilité, SAV). |
+| **Démultiplication des points de contact** | Grâce aux intermédiaires, le producteur a moins de contacts et atteint pourtant plus de consommateurs. Direct = producteurs × consommateurs ; avec un intermédiaire = producteurs + consommateurs. |
+| **Coopérative de consommateurs** | Forme rare de circuit direct : des consommateurs se regroupent pour acheter directement aux producteurs et obtenir de meilleures conditions (exemples en Suisse). |
+| **Frais fixes** (direct) | Ce qu'on paie avant la première vente : loyer, personnel, charges, site web. S'oppose au coût **proportionnel aux ventes** de la marge laissée à un intermédiaire. |
+| **Grossiste-répartiteur** | Le grossiste qui reçoit des palettes de chaque producteur et compose des palettes mixtes pour chaque détaillant. |
+| **Économies d'échelle** (long) | Le grossiste achète de grandes quantités aux fabricants et assure le stockage. |
+| **Disparités de fonctionnement** | L'écart entre ce qui arrange le producteur (envoyer des palettes entières) et ce qui arrange le distributeur (recevoir de petites quantités variées). Le circuit long les diminue. |
+
+| Circuit | ✅ Avantages | ❌ Inconvénients |
+|---|---|---|
+| **Direct** | contrôle de l'expérience client · réduction des coûts liés aux intermédiaires (marge) | couverture géographique difficile · investissements importants |
+| **Court** | cœur de métier · coûts logistiques réduits · contrôle de l'image · négociation directe avec le distributeur | couverture limitée · moins de contrôle sur le service · coûts des intermédiaires |
+| **Long** | démultiplication · économies d'échelle · couverture géographique · moins de disparités · assortiment complet · transport amorti | pas de contrôle sur l'image ni la relation client · marge diminuée · coordination complexe |
+
+## Bloc 13 — choisir le circuit (chapitre 04)
+
+> **Choisir un circuit = trois dimensions mises ensemble : le produit · le marché · les capacités de l'entreprise.**
+
+| Mot | Définition | Piège |
+|---|---|---|
+| **Périssabilité** (contrainte produit) | Le produit a-t-il une date limite ? Si oui → plutôt court ou direct. | Exception : un circuit long marche grâce aux intermédiaires spécialisés (grossistes fruits et légumes, chaîne du froid) — la pomme de terre. |
+| **Valeur unitaire** (contrainte produit) | Élevée → on amortit le coût d'un réseau propre (direct). Faible → long, coût proportionnel au volume. | — |
+| **Technicité** (contrainte produit) | Plus le produit est technique, plus il demande de conseil, de contact client, de SAV. | — |
+| **Volume et poids** (contrainte produit) | Changent totalement les coûts de logistique et de transport. | — |
+| **Clientèle dispersée / concentrée** (facteur du marché) | La répartition géographique de la clientèle. | Les deux seuls mots à employer à l'examen. |
+| **Habitudes d'achat** (facteur du marché) | Le comportement du consommateur : implication, efforts de recherche (Copeland). | C'est un facteur du **marché**, pas du produit. |
+| **Structure de la concurrence** (facteur du marché) | Comment la concurrence est installée dans le circuit ; on peut s'en différencier ou s'aligner sur elle. | — |
+| **Surface financière** (capacité de l'entreprise) | Peut-elle financer en son nom entrepôt, logistique, point de vente ? | Des moyens limités **n'obligent pas** au direct : l'indirect évite d'ajouter des coûts. |
+| **Capacité logistique** (capacité de l'entreprise) | Sait-elle assurer le transport et l'acheminement au détail ? | — |
+| **Compétences managériales / force de vente** (capacité de l'entreprise) | A-t-elle assez de personnel pour vendre en direct ? | — |
+| **Volonté de contrôle** (capacité de l'entreprise) | Veut-elle contrôler son image ? Oui → direct. Grosse notoriété, image installée → indirect. | — |
+| **Indicateurs de gestion** (slide 25) | Marge conservée par le producteur · couverture géographique · contrôle du prix final · connaissance du client final · coûts d'infrastructure · risque dominant · produits adaptés. | — |
+| **Produit d'appel** | Produit à petite marge sur lequel le distributeur est agressif, parce qu'il fait venir les clients dans ce point de vente plutôt qu'un autre. | Les marges de distribution tournent souvent autour de 50 %, mais ce n'est pas une règle. |
+| **Dépendance économique** | Risque dominant du circuit court : dépendre d'un grand distributeur ou de quelques petits. | — |
+| **Banalisation** | Risque du circuit long : le produit devient banal, « il se noie dans la masse ». | — |
+| **B2B** | Une entreprise vend à une autre entreprise. Une entreprise peut être un distributeur, pas seulement un fabricant. | — |
+| **D2C** — direct-to-consumer | Le producteur vend directement au consommateur. Une forme de business. | — |
+
+**Le critère de Copeland, en trois termes acceptés :** l'investissement · l'implication dans l'achat · les efforts de recherche.
+
+**La stratégie évolue :** nouveau produit → direct ou court → court sélectif → long. Certains restent en direct.
+
+## Bloc 14 — les canaux en détail (chapitre 05)
+
+> **Canal = sous-ensemble du circuit, constitué par des magasins d'un même format, ou caractérisé par une méthode de vente particulière.** Dans un canal se passe une **transaction**. ⚠️ formule à confirmer sur les slides 2.2.
+
+| Mot | Définition | Piège |
+|---|---|---|
+| **Transaction** | L'acte de passer le produit d'un acteur à l'autre : le distributeur achète et vend. C'est ce qui se passe dans un canal. | — |
+| **Grossiste-détaillant** | Grossiste qui vend aussi au consommateur final. Seul cas de grossiste en circuit indirect court. | Relativement rare : le grossiste est normalement en circuit long. |
+| **Vente traditionnelle = vente assistée** | Le plus vieux modèle de point de vente. Trois éléments : le conseil, la vitrine (la présentation, même un simple comptoir), voir / toucher / essayer. | À la boulangerie et à la boucherie, on ne touche pas : c'est quand même de la vente traditionnelle. |
+| **Libre-service** | Autonomie du client : il va chercher les produits, les amène lui-même à la caisse, paie et part. Moins de personnel → prix plus bas → économies d'échelle → grande distribution. | Caisse automatique et scannette = libre-service poussé jusqu'au paiement, pas vente automatique. |
+| **Fonction expérientielle** | Associer la distribution à une expérience d'achat, plus ou moins développée selon la perception qu'on veut créer (le parcours Ikea, le foot au fond du Decathlon). | Le libre-service n'est pas qu'une affaire de rapidité : le parcours fait acheter plus. |
+| **Vente automatique** | Les distributeurs automatiques (repas, pain, fleurs, œufs, or). Avantages : couverture géographique, disponibilité, moins de personnel. | Distributeur automatique (canal) ≠ distributeur (acteur). |
+| **Grossiste traditionnel = grossiste-répartiteur** | Grossiste qui fonctionne sur commande et livraison ; il répartit la marchandise. Exemple : les grossistes en pharmacie (environ 4 en Belgique). | — |
+| **Cash & carry** | « Payer et emporter » : le professionnel se déplace, se sert, paie et repart avec la marchandise. Un libre-service réservé aux pros : gros conditionnements, palettes, présentation sommaire. | Pas de commande, pas de livraison. Système hybride possible (Makro). |
+| **Commerce ambulant** | La rencontre entre le producteur et le consommateur sur un lieu qui n'est pas un emplacement fixe (salon du vin, salon bio, marchés). | — |
+| **Vente à domicile** | Démonstration chez un particulier qui invite ses proches ; réseau de démonstrateurs payés au fixe ou à la commission ; achat direct ou bon de commande. | Les produits ont changé : du ménage vers le plaisir (bijoux, sexo, dégustation de vin). |
+
+**Les 6 questions pour choisir un canal :** l'appareil commercial · la réglementation · la couverture de marché suffisante · la capacité d'adaptation du canal · le contrôle du canal · les coûts.
+
+**Les trois méthodes de vente :** vente traditionnelle (assistée) · libre-service · vente automatique.
+
+---
+
+## Confusions à ne jamais faire
+
+1. circuit (**combien** d'étapes) ≠ canal (**comment** on vend à chaque étape)
+2. grossiste / détaillant = **acteurs**, pas des méthodes de vente
+3. faire connaître = **promotion**, jamais distribution
+4. caisse automatique = libre-service, pas vente automatique
+5. **transformer ≠ fabriquer** — le distributeur ajoute une utilité, il ne produit pas
+6. VAD = domicile, pas distance
+7. la production et la consommation ne font **pas** partie de la distribution
+8. Copeland ≠ prix — c'est l'effort consenti, un modèle comportemental
+9. Copeland (effort) ≠ rythme (fréquence) — deux classifications, deux réponses
+10. marque blanche (contre le hard discount) ≠ marque générique (contre les marques nationales)
+11. court ou long = le nombre de **niveaux**, pas le nombre d'intermédiaires sur un même niveau
+12. circuit court ≠ plus rapide (les fruits passent par un grossiste et arrivent vite)
+13. périssable ≠ fragile — la carafe se casse, elle ne pourrit pas
+14. anomal ≠ une fois dans une vie — semi-banal et anomal se séparent par la **récurrence**
+15. « récurrence » n'est pas une catégorie de fréquence — on répond banal / semi-banal / anomal
+16. cadeau ≠ speciality good
+17. aller au marché avec sa camionnette = toujours du **direct** (se déplacer ne crée pas d'intermédiaire)
+18. capacités financières limitées ≠ obligé au direct — en indirect, le coût est proportionnel aux ventes
+19. le grossiste **répartit**, il ne transforme pas (mettre une étiquette, c'est déjà transformer)
+20. un produit ≠ un canal — un même produit passe par plusieurs canaux (la pâtisserie : 4)
+21. distributeur (**acteur** du circuit) ≠ distributeur automatique (**canal**) — jamais le raccourci dans une copie
+22. cash & carry ≠ libre-service ordinaire — clients professionnels, gros conditionnements ; une présentation sur palettes ne suffit pas à en faire un cash & carry

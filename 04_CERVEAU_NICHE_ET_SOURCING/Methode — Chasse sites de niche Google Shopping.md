@@ -28,7 +28,7 @@ La règle ne se vérifie que dans l'Union européenne. Au Royaume-Uni et aux Ét
 
 ## Le site de niche
 
-Un site de niche vend une seule famille de produits, qu'on dit en un mot : miroirs, horloges murales, poufs, carillons. Il propose plusieurs modèles de la même chose. C'est un petit vendeur, pas une grande enseigne, une place de marché ou une marque connue. Une boutique de 1 à 3 produits reste dans la liste, avec la mention « mono-produit ». La niche doit être licite et pouvoir se montrer sans femme (gate HALAL), sinon elle sort dès la recherche.
+Un site de niche vend une seule famille de produits, qu'on dit en un mot : miroirs, horloges murales, poufs, carillons. Il propose plusieurs modèles de la même chose. C'est un petit vendeur, pas une grande enseigne, une place de marché ou une marque connue. Une boutique de 1 à 3 produits reste dans la liste, avec la mention « mono-produit ». La niche doit être licite, sinon elle sort dès la recherche.
 
 Le site vend un produit, un objet, et pas de la nourriture (Raji, 2026-11-01). Du 2026-10-31 au 2026-11-01, Raji avait demandé seulement des sites de drop, et Claude en avait tiré des exclusions : fournisseurs pour professionnels, fabricants et artisans, revendeurs de marques, pièces par référence, matière au mètre. Les passes 10 à 12 n'ont plus livré que 4 à 13 sites. Raji a retiré ces exclusions (« retire ta règle qui écarte des sites, je crois que tu le fais mal ; le site doit vendre un produit, pas de la nourriture ») et veut beaucoup plus de sites par passe, avec beaucoup plus de mots de produits.
 

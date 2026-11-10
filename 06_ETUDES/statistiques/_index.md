@@ -1,0 +1,75 @@
+---
+type: matiere
+title: Statistiques pour marketeurs
+cerveau: ETUDES
+matiere: statistiques
+etablissement: HELMo — Campus Guillemins, BLOC 1 Marketing 2026-2027
+prof: titulaire du cours 01 (enseignant à temps partiel, a déjà donné le cours l'an dernier) + ⚠️ une seconde enseignante pour la suite (nom brouillé dans le transcript : « Madame Spney » / « Madame Curban » / « Katia Ur » — à confirmer)
+examen: janvier (Q1). Réussi = dispensé pour l'année. Sinon juin, puis août.
+created: 2026-09-17
+updated: 2026-11-05
+tags: [etudes, statistiques]
+---
+
+# Statistiques pour marketeurs
+
+> Hub : [[06_ETUDES/00_Cerveau ETUDES]] · Méthode : [[06_ETUDES/01_Methode]]
+
+**Syllabus complet du Q1 archivé** : `raw/cours/statistiques/2026-09-17-syllabus-Q1.md` (texte) + `raw/cours/statistiques/2026-09-17-syllabus-Q1.pdf` (fichier d'origine, archivé le 2026-09-24). Il couvre tout le quadrimestre — les chapitres ci-dessous se créent au fur et à mesure que le prof les donne en classe.
+
+## Chapitres
+
+| NN | Chapitre | Déposé le | Support prof | Doutes ⚠️ |
+|---|---|---|---|---|
+| 01 | [[06_ETUDES/statistiques/01-introduction-a-la-statistique\|Introduction à la statistique]] | 2026-09-17 | oui (syllabus) | 3 |
+| 02 | [[06_ETUDES/statistiques/02-series-distribuees-graphiques-et-mediane\|Séries distribuées, graphiques et début de la médiane]] | 2026-09-24 | oui (syllabus p. 8-33) | 3 |
+| 03 | [[06_ETUDES/statistiques/03-la-mediane-brute-discrete-continue\|La médiane : brute, discrète, continue (interpolation)]] | 2026-10-01 | oui (syllabus p. 31-36) | 8 |
+| 04 | [[06_ETUDES/statistiques/04-la-moyenne-arithmetique\|La moyenne arithmétique : brute, discrète, continue · quel graphique pour quel paramètre]] | 2026-11-05 | oui (syllabus Ch. I § 3 + tableau de synthèse) | 7 |
+
+## Programme du Q1 (table des matières du syllabus)
+
+**PARTIE 1 — Statistique descriptive**
+1. Introduction à la statistique : I Généralités · II Présentation des résultats ← **cours 01** (I, II.1-II.2) · **cours 02** (II.3 à VI : classes, séries distribuées, exercices III.1-III.2, graphiques, pièges)
+2. Chapitre I — Les paramètres de l'ordre de grandeur (médiane, quartiles/déciles/centiles, mode, moyennes arithmétique / géométrique / pondérée / quadratique) ← **cours 02** : médiane, série brute + série discrète · **cours 03** (l'enseignante) : médiane reprise en entier — brute, discrète, continue par interpolation, détermination graphique, propriété. ⚠️ quartiles / déciles / centiles et mode : vus en classe entre le cours 03 et le cours 04, **pas déposés** (le cours 04 ne fait que rappeler le mode). · **cours 04** (2026-11-05) : moyenne arithmétique (brute, discrète, continue), graphique, propriété Σ(xᵢ − x̄) = 0. Reste à voir : relation Mé / Mo / x̄ (peut-être entamée), moyennes géométrique / pondérée / quadratique.
+3. Chapitre II — Les paramètres de la dispersion (étendue, étendue réduite, interquartile, écart moyen, variance et écart-type, coefficient de variation, boîtes à moustaches)
+
+**PARTIE 2 — Statistique stochastique** (Q2)
+4. Éléments de probabilités : analyse combinatoire · notions élémentaires de probabilité
+5. Statistique stochastique : loi binomiale · loi normale
+6. Séries statistiques doubles
+
+## Ce que le prof attend
+
+**⚠️ PAS DE FORMULAIRE À L'EXAMEN.** Les formules doivent être connues par cœur. Le prof l'a redit explicitement en classe, le syllabus l'écrit aussi.
+
+**Note de l'UE = moyenne géométrique du Q1 et du Q2.** (Pas une moyenne arithmétique — ça pénalise fort un quadrimestre raté.)
+
+**Sessions.** Le Q1 donne droit à un examen en **janvier**. Réussi → dispensé pour l'année. Raté → repassable en juin, et encore en août. **Conseil insistant du prof** : ne pas reporter à juin, la session de juin est déjà très chargée ; être dispensé d'un cours ou l'autre change tout.
+
+**Syllabus.** Disponible sur HELMo Learn. **À annoter et à compléter** — il est volontairement à trous (« Calcul – démarche », interprétations à remplir). Le prof précise qu'il a **très peu changé** par rapport à l'année dernière : un ancien syllabus reste utilisable. La présence au cours est donnée comme indispensable, à la fois pour comprendre les exercices et pour l'examen.
+
+**Ouvrage de référence** (bibliothèque du Campus Guillemins) : Wannacott and Wannacott, *Statistique : Economie, gestion, sciences, médecine*.
+
+**Son esprit.** « On est là pour comprendre des notions », pas pour faire de la calculatrice. Cours participatif, avec mise en pratique sur des données produites par la classe.
+
+**Objectifs annoncés par le syllabus** (ce sur quoi l'étudiant est jugé — complétude, exactitude, précision des réponses) : calculer les paramètres · **choisir les paramètres les plus pertinents dans une situation donnée** · les représenter graphiquement · les **interpréter** · les **analyser sous l'angle marketing** · construire des tableaux à simple et double entrées · présenter par écrit sous forme de tableaux et graphiques · comprendre et appliquer certaines lois statistiques.
+
+**Graphique imposé par le paramètre (cours 04)** : l'enseignante ne dira pas quel graphique faire. Il faut savoir, pour chaque paramètre, quel graphique tracer (tableau de synthèse du syllabus : médiane → fréquences cumulées · mode → bâtonnets / histogramme · moyenne → polygone des effectifs, verticale à x̄).
+
+**Forme d'exercice annoncée en classe (cours 02)** : on reçoit les deux premières colonnes d'un tableau (xᵢ, nᵢ) et on calcule le reste (Nᵢ, fᵢ, Fᵢ, centres, amplitudes, densités). Fréquences en %, deux décimales.
+
+→ Conséquence pour les révisions : savoir calculer ne suffit pas. Chaque résultat doit être **interprété en une phrase** (le syllabus donne le gabarit de ces phrases dans chaque corrigé).
+
+## Points faibles
+
+_Alimenté à chaque session d'apprentissage._
+
+| Notion | Chapitre | Raté le | Revu le |
+|---|---|---|---|
+| Oublie de **nommer le caractère étudié** (3 exercices de suite) — commencer toujours par « Le caractère étudié est… » | 01 | 2026-09-24 | |
+| Laisse une sous-question sans réponse (nombre de classes k) — relire toutes les questions avant de rendre | 02 | 2026-09-24 | |
+| Justifie « qualitatif » par « on ne peut pas compter » — la bonne raison : la réponse est un libellé, la moyenne n'a pas de sens | 01 | 2026-09-24 | |
+| Ne voyait pas que la **classe** = la tranche de valeurs (colonne de gauche) et **nᵢ** = combien de personnes dedans — compris après l'image du tiroir (étiquette / contenu) | 02 | 2026-09-26 | |
+| Compte mal les classes (8 au lieu de 7) — compter les lignes du tableau **sans** l'en-tête ni le Total | 02 | 2026-09-26 | |
+| Croit que la longueur de référence = « la première classe en général » — c'est le **PGCD**, ni la première ni forcément la plus petite, et **pas forcément une longueur du tableau** (énoncé 3 voitures : 500, aucune classe ne fait 500) | 02 | 2026-09-26 | |
+| Raisonne « continue **car** quantitatif » — quantitatif ne dit pas continu : un quantitatif est discret OU continu. Continu = infinité de valeurs dans un intervalle (son image « il peut y avoir des virgules » est juste, mais écrire la définition en copie) | 01 | 2026-09-26 | |

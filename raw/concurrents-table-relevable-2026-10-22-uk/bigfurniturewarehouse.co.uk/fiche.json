@@ -1,0 +1,6 @@
+{
+ "nom": "bigfurniturewarehouse.co.uk",
+ "recherche": "https://www.bigfurniturewarehouse.co.uk/search?q=lift+up+coffee+table",
+ "url": null,
+ "erreur": "Error: page.goto: net::ERR_SSL_PROTOCOL_ERROR at https://www.bigfurniturewarehouse.co.uk/search?q=lift+up+coffee+table\nCall log:\n  - navigating to \"https://www.bigfurniturewarehouse.co.uk/search?q=lift+up+coffee+table\", waiting until \"domcontentloaded\"\n"
+}
