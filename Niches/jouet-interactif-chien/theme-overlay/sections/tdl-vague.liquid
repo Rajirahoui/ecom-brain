@@ -1,0 +1,27 @@
+{% render 'tdl-vague',
+  id: section.id,
+  forme: section.settings.forme,
+  fond: section.settings.fond,
+  retourner: section.settings.retourner,
+  haut_m: section.settings.haut_m, haut_d: section.settings.haut_d, haut_couleur: section.settings.haut_couleur,
+  bas_m: section.settings.bas_m, bas_d: section.settings.bas_d, bas_couleur: section.settings.bas_couleur,
+  cacher_mobile: section.settings.cacher_mobile
+%}
+{% schema %}
+{
+  "name": "Tildane · Vagues",
+  "settings": [
+    { "type": "color", "id": "forme", "label": "Couleur des vagues", "default": "#EF5C57" },
+    { "type": "color", "id": "fond", "label": "Couleur du fond", "default": "#FFFFFF" },
+    { "type": "checkbox", "id": "retourner", "label": "Retourner (vagues vers le bas)", "default": false },
+    { "type": "range", "id": "haut_m", "label": "Marge haute mobile", "min": 0, "max": 100, "step": 1, "unit": "px", "default": 0 },
+    { "type": "range", "id": "haut_d", "label": "Marge haute ordinateur", "min": 0, "max": 100, "step": 1, "unit": "px", "default": 0 },
+    { "type": "color", "id": "haut_couleur", "label": "Couleur de la marge haute", "default": "#FFFFFF" },
+    { "type": "range", "id": "bas_m", "label": "Marge basse mobile", "min": 0, "max": 100, "step": 1, "unit": "px", "default": 0 },
+    { "type": "range", "id": "bas_d", "label": "Marge basse ordinateur", "min": 0, "max": 100, "step": 1, "unit": "px", "default": 0 },
+    { "type": "color", "id": "bas_couleur", "label": "Couleur de la marge basse", "default": "#FFFFFF" },
+    { "type": "checkbox", "id": "cacher_mobile", "label": "Masquer sur mobile", "default": false }
+  ],
+  "presets": [{ "name": "Tildane · Vagues" }]
+}
+{% endschema %}

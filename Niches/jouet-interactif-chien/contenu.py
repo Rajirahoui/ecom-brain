@@ -109,6 +109,7 @@ PRODUIT = template(
         ('question', {'question': 'Que contient le colis ?',
                       'reponse': "<p>Dans votre commande Tildane, vous recevrez :</p><p><strong>2</strong> jouets de stimulation interactifs (rouge et bleu)<br><strong>2</strong> câbles de charge USB<br><strong>1</strong> notice d'utilisation<br><strong>1</strong> cadeau OFFERT (d'une valeur de 19 €)<br><strong>1</strong> garantie complète de 3 ans</p>"}),
     ])),
+    ('vague_faq', section('tdl-vague', {'forme': '#EF5C57', 'fond': '#FFFFFF', 'retourner': True, 'bas_m': 27, 'bas_d': 36, 'bas_couleur': '#FFFFFF'})),
     ('it_1', section('tdl-image-texte', {'asset': 'tdl-galerie-2.jpg', 'position': 'gauche',
         'titre': 'Du jeu sans culpabiliser',
         'texte': "<p>Il garde votre chien occupé, actif et heureux... sans que vous ayez rien à faire !</p>"})),
@@ -136,7 +137,8 @@ PRODUIT = template(
         ('avis', {'titre': '« Elle en est obsédée »', 'auteur': 'Zara L.',
                   'texte': "D'habitude elle ignore ses jouets au bout de cinq minutes, mais pas celui-ci. Il bouge tout seul et la garde curieuse et occupée."}),
     ])),
-    ('separateur', section('tdl-separateur', {'style': 'lentille'})),
+    ('vague_lentille_1', section('tdl-vague', {'forme': '#EF5C57', 'fond': '#FFFFFF', 'retourner': False, 'cacher_mobile': True})),
+    ('vague_lentille_2', section('tdl-vague', {'forme': '#EF5C57', 'fond': '#FFFFFF', 'retourner': True, 'cacher_mobile': True})),
     ('resultats', section('tdl-resultats', {
         'titre': 'Ce que disent les maîtres comme vous…',
         'note': "D'après les retours de plus de 70 000 clients Tildane !",

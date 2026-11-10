@@ -1,0 +1,29 @@
+{%- comment -%}
+  Séparateur à vagues animées, copié du site du concurrent (code « gentle-wave » : 4 couches, 10/8/6/4 s).
+  Usage : {% render 'tdl-vague', id: 'x', forme: '#EF5C57', fond: '#FFFFFF', retourner: false,
+                     haut_m: 0, haut_d: 0, haut_couleur: '#FFFFFF', bas_m: 0, bas_d: 0, bas_couleur: '#FFFFFF', cacher_mobile: false %}
+{%- endcomment -%}
+<style>
+  .tdl-vague-{{ id }} .tdl-div { transform: scaleX(1) scaleY({% if retourner %}-1{% else %}1{% endif %}); }
+  .tdl-vague-{{ id }} .tdl-div__haut { height: {{ haut_m | default: 0 }}px; background: {{ haut_couleur | default: fond }}; }
+  .tdl-vague-{{ id }} .tdl-div__bas { height: {{ bas_m | default: 0 }}px; background: {{ bas_couleur | default: fond }}; }
+  @media screen and (min-width: 750px) {
+    .tdl-vague-{{ id }} .tdl-div__haut { height: {{ haut_d | default: 0 }}px; }
+    .tdl-vague-{{ id }} .tdl-div__bas { height: {{ bas_d | default: 0 }}px; }
+  }
+</style>
+<div class="tdl-vague-{{ id }}{% if cacher_mobile %} tdl-cache-mobile{% endif %}" aria-hidden="true">
+  <div class="tdl-div__haut"></div>
+  <div class="tdl-div" style="--fond: {{ fond }}">
+    <div class="tdl-div__svg" style="color: {{ forme }}">
+      <svg class="tdl-waves-animated-1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 24 150 28" preserveAspectRatio="none">
+        <defs><path id="tdl-gentle-wave-{{ id }}" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z"/></defs>
+        <g class="tdl-parallax1"><use xlink:href="#tdl-gentle-wave-{{ id }}" href="#tdl-gentle-wave-{{ id }}" x="50" y="3" fill="currentColor"/></g>
+        <g class="tdl-parallax2"><use xlink:href="#tdl-gentle-wave-{{ id }}" href="#tdl-gentle-wave-{{ id }}" x="50" y="0" fill="currentColor"/></g>
+        <g class="tdl-parallax3"><use xlink:href="#tdl-gentle-wave-{{ id }}" href="#tdl-gentle-wave-{{ id }}" x="50" y="9" fill="currentColor"/></g>
+        <g class="tdl-parallax4"><use xlink:href="#tdl-gentle-wave-{{ id }}" href="#tdl-gentle-wave-{{ id }}" x="50" y="6" fill="currentColor"/></g>
+      </svg>
+    </div>
+  </div>
+  <div class="tdl-div__bas"></div>
+</div>

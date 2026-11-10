@@ -703,3 +703,21 @@ html.tdl-bloque, html.tdl-bloque body { overflow: hidden; }
 
 /* ---------- Paiements ---------- */
 .tdl-footer__paiements svg { width: 44px; height: 28px; }
+
+/* ---------- Vagues : copie exacte du concurrent (base.css de Shrine PRO) ---------- */
+.tdl-div { position: relative; background: var(--fond); }
+.tdl-div:before { content: ""; display: block; position: absolute; left: 0; bottom: calc(100% - 1px); top: -1px; z-index: -1; width: 100%; background: var(--fond); }
+.tdl-div__svg { --max-height: 150px; background: none; position: relative; overflow: hidden; transform: translateY(1px); }
+.tdl-div__svg svg { display: block; width: 100%; height: auto; overflow: hidden; max-height: var(--max-height); }
+.tdl-waves-animated-1 { --max-height: 3rem; margin: 0; }
+.tdl-parallax1 > use { animation: tdl-move-forever1 10s linear infinite; }
+.tdl-parallax2 > use { animation: tdl-move-forever2 8s linear infinite; opacity: .4; }
+.tdl-parallax3 > use { animation: tdl-move-forever3 6s linear infinite; opacity: .3; }
+.tdl-parallax4 > use { animation: tdl-move-forever4 4s linear infinite; opacity: .2; }
+@keyframes tdl-move-forever1 { 0% { transform: translate(85px); } to { transform: translate(-90px); } }
+@keyframes tdl-move-forever2 { 0% { transform: translate(-90px); } to { transform: translate(85px); } }
+@keyframes tdl-move-forever3 { 0% { transform: translate(85px); } to { transform: translate(-90px); } }
+@keyframes tdl-move-forever4 { 0% { transform: translate(-90px); } to { transform: translate(85px); } }
+@media screen and (min-width: 1000px) { .tdl-waves-animated-1 { --max-height: 6rem; } }
+@media screen and (max-width: 749px) { .tdl-cache-mobile { display: none !important; } }
+.tdl-faq--corail { padding-bottom: 40px; }
