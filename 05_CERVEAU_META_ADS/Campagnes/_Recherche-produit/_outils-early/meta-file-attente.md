@@ -330,7 +330,7 @@ Pour chaque produit : 1 page, nom générique en expression exacte, tous pays, `
 - [ ] ⏳ **20/11** jambuvi.com — « DualRay Sonic Brush » brosse à dents sonique lumière rouge/bleue (5 fiches, 99 USD), 13 actives, plus ancienne le 21/10 (delta n°73, lot n°301)
 - [ ] ⏳ **02/12** wonderfulkids.es — « Máquina boxeo musical » pour enfants (1 fiche, 44,99 €, ES), 1re pub TT 26/10-02/11 (delta n°73) ; ⚠️ produit très diffusé en 2024 → anti-Proof
 - [ ] ⏳ **23/11** awne.com.br — « Quantum Pro » bracelet de suivi sportif sans écran (6 fiches, 399 BRL, BR), 16 actives, plus ancienne le 24/10 (delta n°73, lot n°302) ; France : pulsevie.com 3 pubs depuis le 09/11
-- [ ] ⏳ **dès que possible** shopmypicasso.com — « MyPicasso Magnetic Art Frame » cadre magnétique à dessins d'enfants (5 fiches, 36 USD, US), 7 pubs selon TT mais **0 par le domaine** sur Meta → chercher « MyPicasso » (nom de marque), puis actives/inactives/J-90 (Coach-316, lot n°303)
+- [x] (traité le 10/11, résultat dans la ligne cochée suivante ou le journal) ⏳ **dès que possible** shopmypicasso.com — « MyPicasso Magnetic Art Frame » cadre magnétique à dessins d'enfants (5 fiches, 36 USD, US), 7 pubs selon TT mais **0 par le domaine** sur Meta → chercher « MyPicasso » (nom de marque), puis actives/inactives/J-90 (Coach-316, lot n°303)
 - [x] ❌ shopmypicasso.com — « MyPicasso » cherché le 10/11 : pubs introuvables sur Meta (domaine 0, marque = bruit) → abandonné (lot n°304)
 - [ ] ⏳ **29/11** thescribblebot.com.au — « The Scribble Bot » robot dessinateur à cartes pour enfants (7 fiches, 109,95 AUD, AU), 17 actives depuis le 30/10, 1 inactive du 13/09 (Coach-317, lot n°305)
 - [ ] ⏳ **04/12** (doublon de l'entrée « revoir le 25/11 » plus haut : garder la plus proche) ka-zori.com — aiguiseur de couteaux à rouleau « KAZORI Premium Messerschärfer » (DE, 59,90 €) : 1res pubs le 20/09, actives relancées le 04/11 (lot n°306) ; FR : maison-karvo.com (Karvo, pubs depuis le 16/02 = plus de 3 mois), lecoinduchef.fr 03/11, filtenu.fr 06/11 — corrigé le 10/11 09h40 (n'est pas « Proof » au sens du user)
@@ -378,3 +378,45 @@ Pour chaque produit : 1 page, nom générique en expression exacte, tous pays, `
 - [ ] ⏳ **02/12** kovairo.com — « AirMini Pro », 8 actives depuis le 02/11 (Coach-353)
 - [ ] ⏳ **06/12** thedeltagrip.com — poignée de tirage pour poulie de musculation, 10 actives depuis le 06/11 (Coach-353)
 - [x] 10/11 13h16 ❌ shinebright.au (3 pubs) · yakamire.com (4 pubs) — trop petits
+- [x] 10/11 13h25 ⚠️ **VALIDÉ #45** trynilpoint.com — coussin d'assise orthopédique (AU), 89 actives depuis le 04/10, 0 inactive ; ⚠️ FR : cellsius-shop.com 30 pubs depuis le 17/07
+- [x] 10/11 13h25 ⚠️ **VALIDÉ #46** trackmybike.au — porte-bidon avec traceur caché (AU/NZ), 13 actives depuis le 23/09, 0 inactive, FR vide
+- [ ] ⏳ **03/12** sovaia.shop — panneau mural acoustique à lamelles, 22 pubs depuis le 03/11 (Coach-354)
+- [x] 10/11 13h25 ❌ valeriamontt.com · trynorthvale · nuveofficial.com · straponusa.com (devenu catalogue quad)
+- [x] 10/11 13h28 🟡 micro-annonceurs non retenus : thecatparade.com (8) · mamagic.com (5) · verdanum.com (4) · catfitharness.com (5, 23/10) · allumerous.com (4, 27/10)
+- [ ] ⏳ **13/11** corzen.ch — chiffons « CZ Clean » en fibre abrasive (CH), 500 actives toutes après le 11/10, 191 inactives depuis le 29/08 ; FR = corzen seule (8 depuis le 13/10) ; AE 1005010089093913 (2,94 €). Refus du 07/11 « concurrent FR » annulé (contraire à la grille).
+- [ ] ⏳ **13/11** velorahealthco.com — surmatelas en bambou (US), 509 actives depuis le 13/10, 0 inactive ; FR : douvea.com 16 pubs depuis le 06/10 (lot n°358)
+- [ ] ⏳ **17/11** tryridgecraft.com — clé à rallonge déportée, 85 actives depuis le 17/10, FR vide (lot n°357)
+- [ ] ⏳ **25/11** zefyr-off.com — marqueur à pneus + bande de jantes (FR), pubs depuis le 26/10 (Coach-358)
+- [ ] ⏳ 18/11 lullasmile.com — « Feather Guard » gouttière de sommeil (⚠️ proche du médical), 102 actives TT depuis le 19/10 (Coach-358)
+- [x] (traité le 10/11, résultat dans la ligne cochée suivante ou le journal) 🔥 **PRIORITÉ (reprise Meta ~14h06)** klaast.com — souffleur turbo sans fil (US), 1 691 actives, 26 avant J-30, 0 avant J-90 → inactives + « KLAAST » exact J90 + FR (« souffleur turbo », « souffleur sans fil »)
+- [x] (traité le 10/11, résultat dans la ligne cochée suivante ou le journal) respeno.pl — oreiller profilé enfant (PL), 421 actives depuis le 10/08 → inactives + FR (« oreiller enfant ») ; ⚠️ 3 mois pile, argumentaire médical
+- [x] (traité le 10/11, résultat dans la ligne cochée suivante ou le journal) shopverva.com — masques à gaz d'urgence + filtres (US), 591 actives TT depuis le 16/08 → actives + J90
+- [x] (traité le 10/11, résultat dans la ligne cochée suivante ou le journal) ferguard.com — masque anti-poussière chaud (CA), 89 actives TT depuis le 07/09 (Coach-360)
+- [x] (traité le 10/11, résultat dans la ligne cochée suivante ou le journal) tovelle.co — couverture chauffante à porter (US), 80 actives TT depuis le 24/08 (Coach-360)
+- [x] (traité le 10/11, résultat dans la ligne cochée suivante ou le journal) srihome.com — calendrier familial numérique 350 $ (US), 73 actives TT depuis le 07/09 (Coach-360)
+- [x] (traité le 10/11, résultat dans la ligne cochée suivante ou le journal) dreamlynight.com — oreiller « Dreamly » (IT), 68 actives TT depuis le 21/09 (Coach-360)
+- [x] (traité le 10/11, résultat dans la ligne cochée suivante ou le journal) (basse) micromatesaus.com — microscope numérique enfant (AU), 25 TT depuis le 21/09 · macrostackers.com — boîtes repas empilables (US), 25 TT depuis le 10/08 · mylumiflex.com — lampe LED flexible (EU), 22 TT (Coach-361)
+- [x] (traité le 10/11, résultat dans la ligne cochée suivante ou le journal) (basse, ⚠️ hiver) musher-antiglisse.com — chaussettes neige pour pneus (FR), 130 actives TT depuis le 05/10 (Coach-362)
+- [x] 10/11 14h09 ⚠️ **VALIDÉ #47** klaast.com — souffleur turbo sans fil (US), 1 691 actives depuis le 05/10, 0 inactive ; FR : 5-6 directs récents (Nordix 35 depuis le 17/10) = marché qui se remplit
+- [ ] ⏳ **02/12** dreamlynight.com — oreiller « Dreamly » (IT), 81 actives depuis le 02/11 (lot n°361)
+- [x] (traité le 10/11, résultat dans la ligne cochée suivante ou le journal) ferguard.com → inactives + FR · shopverva.com → inactives + FR · respeno.pl → FR (lot n°361 fait le 14h15)
+- [x] 10/11 14h19 ✅ **VALIDÉ #48** ferguard.com — masque chaud anti-poussière (CA), 89 actives depuis le 18/09, FR : timatoo (10 depuis le 14/10) = preuve
+- [x] 10/11 14h19 ⚠️ **VALIDÉ #49** shopverva.com — masque à gaz d'urgence (US), 641 actives depuis le 06/10, FR vide ; ⚠️ EPI cat. III (certification CE obligatoire)
+- [x] 10/11 14h19 🟡 respeno.pl non validé (92 jours, FR : 5 oreillers enfant dont belleenfance depuis le 05/09)
+- [x] 10/11 14h25 ❌ musher-antiglisse.com (neige, saisonnier) · tovelle.co (hiver + marge ×1,7) · lumhus.com (devenue boutique de cosmétiques)
+- [x] (traité le 10/11, résultat dans la ligne cochée suivante ou le journal) (basse) homesport.shop — tapis de course pliable (FR), 50 TT depuis le 28/09 (Coach-365)
+- [x] 10/11 14h29 ❌ homesport.shop (marque Gymform) · micromatesaus.com (0 pub) · ⏳ macrostackers.com (25 depuis le 15/10)
+- [x] (traité le 10/11, résultat dans la ligne cochée suivante ou le journal) savr.me (TPMS caravane, 33 actives depuis le 10/09) + sunfilms.com.au (appareil photo rétro 4K, 41 actives depuis le 01/09) → inactives + FR (lot n°366)
+- [ ] ⏳ **25/11** tosorohome.com — tapis de bain en diatomée, 27 depuis le 26/10 · ⏳ **30/11** alarmiko.com — détecteur CO/gaz (⚠️ certification), 21 depuis le 31/10
+- [x] 10/11 14h39 ⚠️ **VALIDÉ #50** savr.me — TPMS caravane (AU), 33 actives depuis le 10/09, FR vide · ⚠️ **VALIDÉ #51** sunfilms.com.au — appareil photo rétro 4K (AU), 41 actives depuis le 01/09, FR : timelens.fr (26/10)
+- [x] (traité le 10/11, résultat dans la ligne cochée suivante ou le journal) hungryartisan.com — moulin à légumes (US), 31 actives depuis le 14/08 → inactives + FR (lot n°368)
+- [ ] ⏳ **13/11** mynurvik.com — kit kintsugi · ⏳ **14/11** roughridgestove.com — réchaud de camping
+- [x] (traité le 10/11, résultat dans la ligne cochée suivante ou le journal) revheria.com (ampoule de secours) · sanvorie.com (sécheur corporel) · boatevolution.org (enrouleur d'amarre) · adiosatascos.com (déboucheur, ES) · gomodovita.com (détecteur CO, FR) → actives (Coach-368)
+- [x] 10/11 14h50 🟡 hungryartisan.com (Early ✅, FR vide, mais pas de fournisseur AliExpress et produit banal en France) · ❌ revheria.com (0) · ❌ adiosatascos.com (chimie)
+- [ ] ⏳ **22/11** sanvorie.com — sécheur corporel « BreezeStep » · ⏳ **23/11** boatevolution.org — accessoires bateau · ⏳ **30/11** gomodovita.com — détecteur CO (FR)
+- [x] (traité le 10/11, résultat dans la ligne cochée suivante ou le journal) 🔥 kopilot.id — plaque d'identité d'urgence numérique, 133 actives depuis le 09/09 → inactives + J90 + FR (reprise après 15h17)
+- [ ] ⏳ **13/11** waykind.shop — sécheur corporel « Halo », 113 actives depuis le 14/10 (+ halodryer.co, + sanvorie.com = tendance) · ⏳ **28/11** calmeden.com — parapluie automatique, 120 depuis le 29/10
+- [ ] ⏳ **18/11** nocwell.com — gigoteuse adulte / oreiller de voyage (US), 57 pubs TT depuis le 19/10 · ⏳ **02/12** tinyguardband.com — bracelet traceur enfant, nightsaverglasses.com — lunettes de nuit, trysleepyotter.com — oreiller, aquietlinen.com — linge en lin (pubs depuis la semaine du 02/11) (Coach-371)
+- [x] 10/11 15h19 🟡 kopilot.id non validé (service en ligne à monter, ski / moto, contrôle J-90 « suspect »)
+- [x] 10/11 15h42 ❌ smoosh.cz (sèche-cheveux enfant : 1 194 inactives depuis le 06/11/2025 = boutique installée)
+- [ ] ⏳ **07/12** thewinterwarmth.com — châle chauffant USB « Toasty Blanki » (AU, 94,99 AUD), 19 actives toutes du 07/11, 0 avant J-90 (lot n°375, Coach-381)
