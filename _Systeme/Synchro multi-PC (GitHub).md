@@ -12,7 +12,7 @@ tags: [outillage, git, synchro, multi-pc]
 
 ## Le dépôt
 
-- **URL** : `https://github.com/Rajirahoui/ecom-brain` (compte GitHub `Rajirahoui`).
+- **URL** : `https://github.com/Rajirahoui/ecom-brain`. Les deux PC y accèdent avec le compte GitHub **`gvyjijjj`** (compte de Reda), qui a déjà accès au dépôt.
 - **Visibilité : privé**, non négociable. Le vault contient des formations payantes (Qamar, La Meute), des données de boutiques et des jetons d'outils.
 - L'ancien dépôt `gvyjijjj/Obsidian-Meta` n'est plus utilisé depuis la fusion. Il reste en ligne comme sauvegarde, comme le dossier `Obsidian Meta` sur le Bureau du Mac.
 
@@ -55,7 +55,7 @@ sh "_Scripts/sync-git.sh" push     # envoyer ce PC
 
 À faire par Claude Code sur le PC Windows, dans l'ordre. La recherche Early Market doit être arrêtée pendant ces étapes.
 
-1. **Accès au dépôt.** Le PC Windows est connecté à GitHub avec le compte `gvyjijjj`, mais le dépôt appartient à `Rajirahoui`. Deux solutions : se connecter avec `Rajirahoui` quand Git le demande au clonage, ou inviter `gvyjijjj` comme collaborateur du dépôt (GitHub, Settings, Collaborators).
+1. **Accès au dépôt.** Rien à faire : le PC Windows est connecté à GitHub avec `gvyjijjj`, qui a déjà accès au dépôt (vérifié le 2026-11-10 : le Mac envoie avec ce même compte).
 2. **Cloner Ecom Brain** à côté de l'ancien vault :
    ```sh
    git clone https://github.com/Rajirahoui/ecom-brain.git "C:\Users\redle\OneDrive\Bureau\Ecom Brain"
