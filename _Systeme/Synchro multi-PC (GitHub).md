@@ -66,3 +66,10 @@ sh "_Scripts/sync-git.sh" push     # envoyer ce PC
 5. **Navigateur `playwright-meta`.** Vérifier avec `claude mcp list` qu'il est disponible dans le nouveau projet. S'il était déclaré seulement pour l'ancien dossier, le redéclarer pour celui-ci, avec le même profil Chrome (`pw-meta-profile`) : la connexion Meta et TrendTrack est gardée.
 6. **Relancer la recherche Early Market** depuis le nouveau dossier, avec le prompt `05_CERVEAU_META_ADS/Campagnes/_Recherche-produit/_outils-early/cron-recherche-early.txt`. Ses chemins sont maintenant relatifs à la racine d'Ecom Brain.
 7. **Ne plus travailler dans l'ancien dossier `Obsidian Meta 1`.** Le renommer en « Obsidian Meta (ancien) » pour éviter de s'y tromper.
+8. **Installer les skills (plugins).** Les plugins Claude Code (superpowers, marketing-skills, claude-seo, ui-ux-pro-max, Shopify, etc.) s'installent par PC, dans `%USERPROFILE%\.claude`, hors du vault. La synchro ne les transporte donc pas. Depuis le 2026-11-10, la liste est déclarée dans `.claude/settings.json` du vault (`extraKnownMarketplaces` + `enabledPlugins`). Fermer puis rouvrir Claude Code dans Ecom Brain : il propose d'installer les marketplaces puis les plugins, accepter tout. S'il ne propose rien, taper `/plugin`, ajouter chaque marketplace de la liste et installer chaque plugin à la main. Contrôle : `/plugin` doit lister les 10 plugins.
+
+## Ajouter un plugin
+
+Un plugin installé sur un seul PC n'existe pas pour l'autre. Après une installation, recopier sa ligne dans `.claude/settings.json` du vault (`enabledPlugins`, et la marketplace dans `extraKnownMarketplaces` si elle est nouvelle). L'autre PC le proposera à sa prochaine ouverture.
+
+Les skills du vault (`.claude/skills/`) sont des dossiers réels, jamais des liens symboliques : Git pour Windows remplace un lien par un petit fichier texte, et le skill disparaît.

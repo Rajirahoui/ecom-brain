@@ -25,6 +25,27 @@
     ]
   },
   "enableAllProjectMcpServers": true,
+  "extraKnownMarketplaces": {
+    "marketingskills": { "source": { "source": "github", "repo": "coreyhaines31/marketingskills" } },
+    "agricidaniel-claude-seo": { "source": { "source": "github", "repo": "AgriciDaniel/claude-seo" } },
+    "agricidaniel-blog": { "source": { "source": "github", "repo": "AgriciDaniel/claude-blog" } },
+    "ui-ux-pro-max-skill": { "source": { "source": "github", "repo": "nextlevelbuilder/ui-ux-pro-max-skill" } },
+    "humanizer": { "source": { "source": "github", "repo": "blader/humanizer" } },
+    "caveman": { "source": { "source": "github", "repo": "JuliusBrussee/caveman" } },
+    "aaron": { "source": { "source": "github", "repo": "aaron-he-zhu/aaron-marketing-skills" } }
+  },
+  "enabledPlugins": {
+    "superpowers@claude-plugins-official": true,
+    "liquid-skills@claude-plugins-official": true,
+    "shopify-ai-toolkit@claude-plugins-official": true,
+    "claude-seo@agricidaniel-claude-seo": true,
+    "claude-blog@agricidaniel-blog": true,
+    "caveman@caveman": true,
+    "humanizer@humanizer": true,
+    "marketing-skills@marketingskills": true,
+    "ui-ux-pro-max@ui-ux-pro-max-skill": true,
+    "aaron-marketing@aaron": true
+  },
   "hooks": {
     "UserPromptSubmit": [
       {
