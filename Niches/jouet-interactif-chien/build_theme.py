@@ -67,8 +67,15 @@ ecrire_json(fg_p, fg)
 
 # 5. templates
 sys.path.insert(0, str(ICI)); import contenu
-ecrire_json(BUILD / 'templates/index.json', contenu.ACCUEIL)
-ecrire_json(BUILD / 'templates/product.json', contenu.PRODUIT)
+def typo(x):
+    # espaces insécables de la typographie française (avant ? ! : ; et dans les guillemets), jamais dans les liens
+    if isinstance(x, dict): return {k: (v if k in ('lien', 'asset', 'asset_mobile', 'assets_galerie') else typo(v)) for k, v in x.items()}
+    if isinstance(x, list): return [typo(v) for v in x]
+    if isinstance(x, str):
+        for a, b in ((' ?', '\u00a0?'), (' !', '\u00a0!'), (' :', '\u00a0:'), (' ;', '\u00a0;'), ('« ', '«\u00a0'), (' »', '\u00a0»')): x = x.replace(a, b)
+    return x
+ecrire_json(BUILD / 'templates/index.json', typo(contenu.ACCUEIL))
+ecrire_json(BUILD / 'templates/product.json', typo(contenu.PRODUIT))
 
 # 6. zip
 if SORTIE.exists(): SORTIE.unlink()

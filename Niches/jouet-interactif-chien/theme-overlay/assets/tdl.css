@@ -454,7 +454,7 @@
 .tdl-offer__badge { position: absolute; top: -12px; right: -10px; background: #EF5C57; color: #fff; font: 800 15px/1 'Poppins', sans-serif; letter-spacing: .05em; padding: 5px 8px 4px; transform: rotate(3deg); border-radius: 2px; }
 .tdl-pdp__atc { width: 100%; border: 0; border-radius: 4px; background: #EF5C57; color: #fff; font: 800 20px/1 'Poppins', sans-serif; letter-spacing: .06em; text-transform: uppercase; padding: 15px; cursor: pointer; transition: background .15s; }
 .tdl-pdp__atc:hover { background: #e2453f; }
-.tdl-pdp__stock { display: flex; align-items: center; justify-content: center; gap: 8px; margin: 14px 0 22px; font-size: 14px; font-weight: 600; letter-spacing: .04em; }
+.tdl-pdp__stock { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; text-align: center; gap: 8px; margin: 14px 0 22px; font-size: 14px; font-weight: 600; letter-spacing: .04em; }
 .tdl-dot--rouge { background: #e1251b; opacity: 1; width: 9px; height: 9px; box-shadow: 0 0 0 3px rgba(225,37,27,.18); }
 .tdl-pdp__stock em { font-style: normal; color: #EF5C57; font-weight: 700; }
 .tdl-pdp__livraison { display: flex; align-items: center; gap: 12px; font-size: 17px; letter-spacing: .03em; margin: 0; }
@@ -466,6 +466,7 @@
 @media (max-width: 749px) {
   .tdl-pdp__benefits li, .tdl-pdp__rating { font-size: 15px; }
   .tdl-pdp__livraison { font-size: 15px; }
+  .tdl-pdp__stock { font-size: 12.5px; letter-spacing: .01em; }
   .tdl-offer__nom { font-size: 16px; }
   .tdl-offer__sous { font-size: 13px; }
 }
