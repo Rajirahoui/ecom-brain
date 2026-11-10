@@ -1,4 +1,4 @@
-<section class="tdl-it tdl-scope{% if section.settings.position == 'droite' %} tdl-it--droite{% endif %}">
+<section class="tdl-it tdl-scope{% if section.settings.position == 'droite' %} tdl-it--droite{% endif %}{% if section.settings.arrondi %} tdl-it--arrondi{% endif %}">
   <div class="tdl-wrap tdl-it__grid">
     <div class="tdl-it__media">
       {% render 'tdl-image', image: section.settings.image, asset: section.settings.asset, alt: section.settings.titre, largeur: 1400 %}
@@ -16,6 +16,7 @@
     { "type": "image_picker", "id": "image", "label": "Image" },
     { "type": "text", "id": "asset", "label": "Fichier du thème (si aucune image)" },
     { "type": "select", "id": "position", "label": "Image", "options": [ { "value": "gauche", "label": "À gauche" }, { "value": "droite", "label": "À droite" } ], "default": "gauche" },
+    { "type": "checkbox", "id": "arrondi", "label": "Coins arrondis et ombre", "default": false },
     { "type": "text", "id": "titre", "label": "Titre" },
     { "type": "richtext", "id": "texte", "label": "Texte" }
   ],

@@ -1,0 +1,97 @@
+{%- liquid
+  assign menu = linklists[section.settings.menu]
+  assign logo_h = section.settings.logo_hauteur
+-%}
+<header class="tdl-header tdl-scope" data-tdl-header>
+  <div class="tdl-header__inner">
+    <button type="button" class="tdl-header__burger" aria-label="Menu" aria-controls="tdl-tiroir" data-tdl-ouvrir>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <a href="{{ routes.root_url }}" class="tdl-header__logo" aria-label="{{ shop.name }}">
+      <img src="{{ 'tdl-logo.png' | asset_url }}" alt="{{ shop.name | escape }}" width="1141" height="280" style="height: {{ logo_h }}px">
+    </a>
+    <nav class="tdl-header__nav" aria-label="Menu principal">
+      <ul>
+        {%- for link in menu.links -%}
+          <li>
+            {%- if link.links.size > 0 -%}
+              <details class="tdl-dd">
+                <summary class="tdl-header__lien{% if link.child_active %} is-actif{% endif %}">{{ link.title }}<svg viewBox="0 0 10 6" width="10" height="6" fill="none" stroke="currentColor" stroke-width="1.4"><path d="m1 1 4 4 4-4"/></svg></summary>
+                <ul class="tdl-dd__panneau">
+                  {%- for sub in link.links -%}<li><a href="{{ sub.url }}" class="tdl-dd__lien{% if sub.active %} is-actif{% endif %}">{{ sub.title }}</a></li>{%- endfor -%}
+                </ul>
+              </details>
+            {%- else -%}
+              <a href="{{ link.url }}" class="tdl-header__lien{% if link.active %} is-actif{% endif %}"{% if link.active %} aria-current="page"{% endif %}>{{ link.title }}</a>
+            {%- endif -%}
+          </li>
+        {%- endfor -%}
+      </ul>
+    </nav>
+    <a href="{{ routes.cart_url }}" class="tdl-header__panier" aria-label="Panier ({{ cart.item_count }})">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 8h12l-1 13H7L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+      {%- if cart.item_count > 0 -%}<span class="tdl-header__bulle">{{ cart.item_count }}</span>{%- endif -%}
+    </a>
+  </div>
+</header>
+
+<div class="tdl-tiroir tdl-scope" id="tdl-tiroir" hidden data-tdl-tiroir>
+  <div class="tdl-tiroir__fond" data-tdl-fermer></div>
+  <div class="tdl-tiroir__panneau" role="dialog" aria-modal="true" aria-label="Menu">
+    <div class="tdl-tiroir__tete">
+      <h3 class="tdl-tiroir__marque">{{ section.settings.marque | default: shop.name }}</h3>
+      <button type="button" class="tdl-tiroir__fermer" aria-label="Fermer" data-tdl-fermer><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+    </div>
+    <ul class="tdl-tiroir__liste">
+      {%- for link in menu.links -%}
+        <li>
+          {%- if link.links.size > 0 -%}
+            <button type="button" class="tdl-tiroir__item" data-tdl-sous="tdl-sous-{{ forloop.index }}">{{ link.title }}<svg viewBox="0 0 16 10" width="16" height="10" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M0 5h14M10 1l4 4-4 4"/></svg></button>
+            <div class="tdl-tiroir__sous" id="tdl-sous-{{ forloop.index }}" hidden>
+              <button type="button" class="tdl-tiroir__retour" data-tdl-retour><svg viewBox="0 0 16 10" width="16" height="10" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M16 5H2M6 1 2 5l4 4"/></svg>{{ link.title }}</button>
+              <ul>{%- for sub in link.links -%}<li><a href="{{ sub.url }}" class="tdl-tiroir__item">{{ sub.title }}</a></li>{%- endfor -%}</ul>
+            </div>
+          {%- else -%}
+            <a href="{{ link.url }}" class="tdl-tiroir__item{% if link.active %} is-actif{% endif %}">{{ link.title }}</a>
+          {%- endif -%}
+        </li>
+      {%- endfor -%}
+    </ul>
+    <div class="tdl-tiroir__social">
+      {%- if section.settings.facebook != blank -%}<a href="{{ section.settings.facebook }}" aria-label="Facebook">{% render 'tdl-icone', nom: 'facebook' %}</a>{%- endif -%}
+      {%- if section.settings.instagram != blank -%}<a href="{{ section.settings.instagram }}" aria-label="Instagram">{% render 'tdl-icone', nom: 'instagram' %}</a>{%- endif -%}
+    </div>
+  </div>
+</div>
+
+<script>
+  (function () {
+    var tiroir = document.querySelector('[data-tdl-tiroir]');
+    if (!tiroir) return;
+    function ouvrir() { tiroir.hidden = false; requestAnimationFrame(function () { tiroir.classList.add('is-ouvert'); }); document.documentElement.style.overflow = 'hidden'; }
+    function fermer() { tiroir.classList.remove('is-ouvert'); document.documentElement.style.overflow = ''; setTimeout(function () { tiroir.hidden = true; tiroir.querySelectorAll('.tdl-tiroir__sous').forEach(function (s) { s.hidden = true; }); }, 250); }
+    document.querySelectorAll('[data-tdl-ouvrir]').forEach(function (b) { b.addEventListener('click', ouvrir); });
+    tiroir.querySelectorAll('[data-tdl-fermer]').forEach(function (b) { b.addEventListener('click', fermer); });
+    tiroir.querySelectorAll('[data-tdl-sous]').forEach(function (b) { b.addEventListener('click', function () { document.getElementById(b.dataset.tdlSous).hidden = false; }); });
+    tiroir.querySelectorAll('[data-tdl-retour]').forEach(function (b) { b.addEventListener('click', function () { b.closest('.tdl-tiroir__sous').hidden = true; }); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !tiroir.hidden) fermer(); });
+    document.querySelectorAll('.tdl-dd').forEach(function (d) {
+      d.addEventListener('mouseenter', function () { if (matchMedia('(hover:hover)').matches) d.open = true; });
+      d.addEventListener('mouseleave', function () { if (matchMedia('(hover:hover)').matches) d.open = false; });
+    });
+    document.addEventListener('click', function (e) { document.querySelectorAll('.tdl-dd[open]').forEach(function (d) { if (!d.contains(e.target)) d.open = false; }); });
+  })();
+</script>
+
+{% schema %}
+{
+  "name": "Tildane · En-tête",
+  "settings": [
+    { "type": "link_list", "id": "menu", "label": "Menu", "default": "main-menu" },
+    { "type": "range", "id": "logo_hauteur", "label": "Hauteur du logo", "min": 20, "max": 60, "step": 1, "unit": "px", "default": 30 },
+    { "type": "text", "id": "marque", "label": "Nom affiché en haut du menu mobile", "default": "Tildane" },
+    { "type": "url", "id": "facebook", "label": "Facebook" },
+    { "type": "url", "id": "instagram", "label": "Instagram" }
+  ]
+}
+{% endschema %}

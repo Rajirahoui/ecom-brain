@@ -54,8 +54,8 @@ hg_p = BUILD / 'sections/header-group.json'; hg = lire_json(hg_p)
 hdr = hg['sections']['header_section']['settings']
 hdr.update({'show_search': False, 'show_country': False, 'show_language': False})
 hg['sections'] = {'tdl_annonce': {'type': 'tdl-annonce', 'settings': {'texte': "VENTE FLASH - 50 % DE RÉDUCTION AUJOURD'HUI", 'lien': ''}},
-                  'header_section': hg['sections']['header_section']}
-hg['order'] = ['tdl_annonce', 'header_section']
+                  'tdl_header': {'type': 'tdl-header', 'settings': {'menu': 'main-menu', 'logo_hauteur': 30, 'marque': 'Tildane', 'facebook': '', 'instagram': ''}}}
+hg['order'] = ['tdl_annonce', 'tdl_header']
 ecrire_json(hg_p, hg)
 fg_p = BUILD / 'sections/footer-group.json'; fg = lire_json(fg_p)
 fg['sections'] = {'tdl_footer': {'type': 'tdl-footer', 'settings': {
@@ -76,6 +76,8 @@ def typo(x):
     return x
 ecrire_json(BUILD / 'templates/index.json', typo(contenu.ACCUEIL))
 ecrire_json(BUILD / 'templates/product.json', typo(contenu.PRODUIT))
+ecrire_json(BUILD / 'templates/page.notre-histoire.json', typo(contenu.PAGE_HISTOIRE))
+ecrire_json(BUILD / 'templates/page.contact-tdl.json', typo(contenu.PAGE_CONTACT))
 
 # 6. zip
 if SORTIE.exists(): SORTIE.unlink()

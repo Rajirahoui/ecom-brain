@@ -146,3 +146,36 @@ PRODUIT = template(
         ('ligne', {'pourcentage': 99, 'texte': "Se sentaient plus détendus en sachant leur chien heureux et stimulé pendant qu'ils étaient occupés."}),
     ])),
 )
+
+HISTOIRE_TEXTE = ("<p>Les deux chiens à l'origine de tout.</p>"
+                  "<p>Dana, notre adorable teckel miniature à poil long.</p>"
+                  "<p>Tilou, notre magnifique golden retriever.</p>"
+                  "<p>Chaque jour avec eux était différent : certains jours pleins d'énergie, d'autres pleins de siestes, d'autres où ils voulaient seulement rester près de nous.</p>"
+                  "<p>Nous avons créé Tildane grâce à eux. Voir deux chiens si différents s'épanouir chacun à leur manière nous a appris que chaque chien mérite d'être vu tel qu'il est, et de recevoir ce dont il a vraiment besoin pour s'épanouir.</p>"
+                  "<p>Alors quand vous voyez le nom Tildane, sachez que c'est une promesse, la même que nous leur avons faite, aujourd'hui faite à chaque chien et à chaque maître qui fait partie de cette famille.</p>")
+
+PAGE_HISTOIRE = template(
+    ('intro', section('tdl-texte', {
+        'titre': 'Notre histoire',
+        'accroche': '« Parce que chaque chien mérite plus »',
+        'alignement': 'center',
+        'texte': ("<p>Chez Tildane, nous pensons que nos chiens sont bien plus que des animaux de compagnie… ils font partie de la famille.</p>"
+                  "<p>Ils ressentent la joie, l'ennui, la solitude et l'amour.</p>"
+                  "<p>C'est pour cela que nous voulons offrir à chaque chien bien plus que l'essentiel.</p>"
+                  "<p>Nous sommes là pour aider les chiens à recevoir la stimulation mentale, la joie et la compagnie qu'ils méritent vraiment… même quand leurs maîtres sont occupés.</p>")})),
+    ('histoire', section('tdl-image-texte', {'asset': 'tdl-tilou-et-dana.jpg', 'position': 'gauche', 'arrondi': True,
+                                            'titre': 'Voici Tilou et Dana', 'texte': HISTOIRE_TEXTE})),
+)
+
+PAGE_CONTACT = template(
+    ('texte', section('tdl-texte', {
+        'titre': 'Contactez Tildane',
+        'alignement': 'left',
+        'texte': ("<p>Une question sur votre commande, besoin d'aide pour utiliser votre jouet Tildane, ou simplement envie de nous dire bonjour : nous sommes là pour vous.</p>"
+                  "<p>Pour toute demande, écrivez-nous à :<br><strong>contact@tildane.com</strong><br>Notre équipe répond en général sous <strong>24 heures</strong> (hors week-ends et jours fériés).</p>"
+                  "<p>Si votre question concerne une commande, indiquez votre <strong>numéro de commande</strong> dans l'e-mail pour que nous puissions vous aider plus vite.</p>"
+                  "<p><strong>🕒 Horaires du service client</strong></p>"
+                  "<p><strong>Du lundi au vendredi :</strong> 9 h – 18 h.</p>"
+                  "<p>Merci de votre confiance, nous ferons tout pour que vous adoriez votre expérience Tildane.</p>")})),
+    ('formulaire', section('tdl-contact', {'titre': 'Écrivez-nous directement 👇'})),
+)

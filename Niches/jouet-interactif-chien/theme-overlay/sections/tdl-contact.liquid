@@ -1,0 +1,21 @@
+<div class="tdl-form tdl-scope">
+  {%- if section.settings.titre != blank -%}<h2>{{ section.settings.titre }}</h2>{%- endif -%}
+  {%- form 'contact', id: 'tdl-contact' -%}
+    {%- if form.posted_successfully? -%}<p class="tdl-form__ok" role="status">Merci, votre message est bien envoyé. Nous vous répondons au plus vite.</p>{%- endif -%}
+    {%- if form.errors -%}<div class="tdl-form__err" role="alert">{{ form.errors | default_errors }}</div>{%- endif -%}
+    <div class="tdl-form__ligne">
+      <input type="text" name="contact[name]" placeholder="Nom" aria-label="Nom" autocomplete="name" value="{{ form.name }}">
+      <input type="email" name="contact[email]" placeholder="E-mail *" aria-label="E-mail" autocomplete="email" required value="{{ form.email }}">
+    </div>
+    <input type="tel" name="contact[phone]" placeholder="Numéro de téléphone" aria-label="Numéro de téléphone" autocomplete="tel" value="{{ form.phone }}">
+    <textarea name="contact[body]" placeholder="Message" aria-label="Message">{{ form.body }}</textarea>
+    <button type="submit">Envoyer</button>
+  {%- endform -%}
+</div>
+{% schema %}
+{
+  "name": "Tildane · Contact",
+  "settings": [ { "type": "text", "id": "titre", "label": "Titre", "default": "Écrivez-nous directement 👇" } ],
+  "presets": [{ "name": "Tildane · Contact" }]
+}
+{% endschema %}

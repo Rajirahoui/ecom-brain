@@ -1,0 +1,17 @@
+<div class="tdl-txt tdl-scope" style="--align: {{ section.settings.alignement }}">
+  {%- if section.settings.titre != blank -%}<h1>{{ section.settings.titre }}</h1>{%- endif -%}
+  {%- if section.settings.accroche != blank -%}<p class="tdl-txt__accroche">{{ section.settings.accroche }}</p>{%- endif -%}
+  {{ section.settings.texte }}
+</div>
+{% schema %}
+{
+  "name": "Tildane · Texte",
+  "settings": [
+    { "type": "text", "id": "titre", "label": "Titre" },
+    { "type": "text", "id": "accroche", "label": "Accroche en italique" },
+    { "type": "richtext", "id": "texte", "label": "Texte" },
+    { "type": "select", "id": "alignement", "label": "Alignement", "options": [ { "value": "center", "label": "Centré" }, { "value": "left", "label": "À gauche" } ], "default": "center" }
+  ],
+  "presets": [{ "name": "Tildane · Texte" }]
+}
+{% endschema %}
