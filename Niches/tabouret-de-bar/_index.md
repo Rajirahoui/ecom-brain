@@ -39,4 +39,13 @@ tags: [ecom, niche]
   - FAQ par thème ;
   - vignettes sous la galerie sur mobile.
   
-  Écartés : prix barré, avis importés, compteur de clients, date de livraison (délai décomposé à la place), logos de paiement. Les `[crochets]` sont à remplir au sourcing : éco-participation, charge admise, mousse, pays d'expédition, frais de retour, pièces de rechange.
+  Écartés : prix barré, avis importés, compteur de clients, date de livraison (délai décomposé à la place), logos de paiement.
+  - Retouches de Raji le même jour :
+    - couleurs en pastilles ;
+    - premier écran mobile resserré (photo, titre, prix et puces visibles, bouton à environ 100 px de défilement) ;
+    - prix seul, sans détail ni éco-participation, à remettre au build car c'est une obligation légale en France ;
+    - ligne des cotes retirée ;
+    - délai de livraison déplacé dans le bandeau du haut ;
+    - accordéons en cartes juste sous la réassurance ;
+    - retirés : « Poser une question », « Le produit en détail », les avis, « Complétez votre sélection » et « Découvrez la collection ».
+  - **Logo et pied de page communs aux deux pages** : logo en 3 étages sur le modèle de Maison Pavane (« LE » / « Tabouret » en Gloock / « DE BAR ») ; pied de page sur le modèle de harnais-chien-expert.fr, en palette A. Les `[crochets]` sont à remplir au sourcing : éco-participation, charge admise, mousse, pays d'expédition, frais de retour, pièces de rechange.

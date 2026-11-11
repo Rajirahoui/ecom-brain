@@ -7,7 +7,7 @@
 <meta name="description" content="Maquette v2 : sections calquées sur maisonpavane.com, couleurs Kave Home (palette A). Photos provisoires des concurrents.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&family=Tenor+Sans&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&family=Tenor+Sans&family=Gloock&display=swap" rel="stylesheet">
 <style>
 /* ===== Palette A (Kave Home) : 3 couleurs — remplace les bruns de Maison Pavane =====
    MP #281C12 (texte)        -> noir  #171717
@@ -322,6 +322,52 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 /* ===== Repère maquette ===== */
 .repere{position:fixed;right:12px;bottom:12px;z-index:60;background:var(--noir);color:var(--blanc);font-size:12px;padding:8px 12px;max-width:270px;line-height:1.4;border-radius:4px}
 @media (max-width:767px){ .repere{display:none} }
+
+/* ===== Logo en 3 étages (modèle Maison Pavane) ===== */
+.logo2{display:inline-flex;flex-direction:column;align-items:center;line-height:1;color:var(--noir);min-height:44px;justify-content:center}
+.logo2 .l1{font-family:var(--texte);font-size:10px;font-weight:400;letter-spacing:.32em;text-transform:uppercase;margin-left:.32em}
+.logo2 .l2{font-family:'Gloock',var(--titre);font-size:31px;font-weight:400;letter-spacing:-.01em;margin:1px 0 0}
+.logo2 .l3{font-family:var(--texte);font-size:11px;font-weight:500;letter-spacing:.08em;text-transform:uppercase}
+.logo2.clair{color:var(--blanc)}
+.logo2.clair .l1{font-size:13px}.logo2.clair .l2{font-size:46px}.logo2.clair .l3{font-size:15px}
+@media (max-width:1023px){ .entete .logo2 .l2{font-size:26px} .entete .logo2 .l1{font-size:9px} .entete .logo2 .l3{font-size:10px} }
+
+/* ===== Pied de page (modèle harnais-chien-expert.fr) ===== */
+.pied2{background:var(--noir);color:rgba(242,241,231,.8);font-size:14px;line-height:1.6}
+.p2-wrap{max-width:1216px;margin:0 auto;padding:72px 24px 28px}
+.p2-haut{padding-bottom:36px;border-bottom:1px solid rgba(242,241,231,.16)}
+.p2-haut .logo2{align-items:flex-start}
+.p2-haut .logo2 .l1,.p2-haut .logo2 .l3{margin-left:2px}
+.p2-note{color:var(--creme);font-weight:500;margin-top:14px}
+.p2-desc{max-width:500px;margin:8px 0 20px;line-height:1.75}
+.p2-pilules{display:flex;gap:10px;flex-wrap:wrap}
+.p2-pilules a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid var(--creme);border-radius:999px;color:var(--creme);font-size:15px;font-weight:500}
+.p2-pilules a:hover{background:var(--creme);color:var(--noir)}
+.p2-milieu{display:grid;grid-template-columns:1.25fr 1fr 1fr 1fr;gap:40px;padding:44px 0;border-bottom:1px solid rgba(242,241,231,.16)}
+.p2-milieu .t{font-size:18px;font-weight:500;color:var(--blanc);margin-bottom:12px}
+.p2-news .t{font-size:22px;font-weight:600}
+.p2-news .d{margin-bottom:20px;font-size:15px;max-width:330px}
+.p2-news label{position:absolute;left:-9999px}
+.p2-news input{width:100%;max-width:350px;height:44px;background:transparent;border:0;border-bottom:1px solid rgba(242,241,231,.35);color:var(--creme);font:inherit;font-size:16px;padding:0}
+.p2-news input::placeholder{color:rgba(242,241,231,.6)}
+.p2-news button{display:block;margin-top:18px;min-height:44px;padding:0 32px;border-radius:999px;background:var(--creme);color:var(--noir);font-weight:500;font-size:15px}
+.p2-milieu ul{list-style:none}
+.p2-milieu li a{display:inline-flex;align-items:center;min-height:30px;color:rgba(242,241,231,.92)}
+.p2-milieu li a:hover{color:var(--blanc);text-decoration:underline}
+.p2-bas{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:20px;padding-top:28px;font-size:12.5px}
+.p2-bas p{text-align:center}
+.p2-social{display:flex;gap:4px}
+.p2-social a{width:44px;height:44px;display:flex;align-items:center;justify-content:center;color:var(--creme)}
+.p2-social svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.p2-pay{display:flex;gap:6px;justify-content:flex-end;flex-wrap:wrap}
+.p2-pay span{background:var(--blanc);color:var(--noir);border-radius:3px;padding:3px 7px;font-size:10px;font-weight:700}
+@media (max-width:1023px){
+  .p2-wrap{padding:40px 22px 28px}
+  .p2-milieu{grid-template-columns:1fr;gap:30px;padding:30px 0}
+  .p2-milieu li a{min-height:44px}
+  .p2-bas{grid-template-columns:1fr;justify-items:center;gap:14px}
+  .p2-pay{justify-content:center}
+}
 </style>
 </head>
 <body>
@@ -347,7 +393,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 
 <!-- En-tête -->
 <header class="entete">
-  <div style="display:flex;align-items:center"><button class="burger" aria-label="Ouvrir le menu"><svg class="ico"><use href="#i-menu"/></svg></button><a class="logo" href="#"><small>Le</small><b>Tabouret de Bar</b><i>Spécialiste de la hauteur</i></a></div>
+  <div style="display:flex;align-items:center"><button class="burger" aria-label="Ouvrir le menu"><svg class="ico"><use href="#i-menu"/></svg></button><a class="logo2" href="accueil-v2.html" aria-label="Le Tabouret de Bar, accueil"><span class="l1">Le</span><span class="l2">Tabouret</span><span class="l3">de Bar</span></a></div>
   <nav class="menu" aria-label="Menu principal">
     <a href="#">Tabourets de bar <svg class="ico"><use href="#i-chev"/></svg></a>
     <a href="#">Chaises de bar <svg class="ico"><use href="#i-chev"/></svg></a>
@@ -580,24 +626,47 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   </div>
 </section>
 
-<!-- Pied de page -->
-<footer class="pied">
-  <div class="pied-haut">
-    <a class="logo" href="#"><small>Le</small><b>Tabouret de Bar</b><i>Spécialiste de la hauteur</i></a>
-    <div class="social"><p class="t-titre">Suivez-nous ! #letabouretdebar</p><div style="display:flex">
-      <a href="#" aria-label="Instagram"><svg class="ico"><use href="#i-insta"/></svg></a>
-      <a href="#" aria-label="Facebook"><svg class="ico"><use href="#i-fb"/></svg></a>
-      <a href="#" aria-label="Pinterest"><svg class="ico"><use href="#i-pin"/></svg></a>
-      <a href="#" aria-label="TikTok"><svg class="ico"><use href="#i-tiktok"/></svg></a></div></div>
-    <div class="aide"><a href="#">Besoin d'aide ? Écrivez-nous !</a><div>Une question sur la hauteur ?<b>contact@le-tabouret-de-bar.com</b>Réponse sous 1 jour ouvré</div></div>
+<!-- Pied de page sur le modèle de harnais-chien-expert.fr, en palette A -->
+<footer class="pied2">
+  <div class="p2-wrap">
+    <div class="p2-haut">
+      <a class="logo2 clair" href="accueil-v2.html" aria-label="Le Tabouret de Bar, accueil"><span class="l1">Le</span><span class="l2">Tabouret</span><span class="l3">de Bar</span></a>
+      <p class="p2-note">Livraison offerte en France et en Belgique</p>
+      <p class="p2-desc">Spécialiste du tabouret de bar et de la chaise d'îlot. Chaque modèle est choisi pour sa hauteur, son confort et sa solidité, et décrit avec de vraies mesures.</p>
+      <div class="p2-pilules">
+        <a href="#">? FAQ</a>
+        <a href="mailto:contact@le-tabouret-de-bar.com">✉ contact@le-tabouret-de-bar.com</a>
+        <a href="#">Guide des hauteurs</a>
+      </div>
+    </div>
+    <div class="p2-milieu">
+      <form class="p2-news" onsubmit="return false">
+        <p class="t">Recevez le guide des hauteurs</p>
+        <p class="d">Mesures, conseils et nouveaux modèles. Pas de spam.</p>
+        <label for="email-pied">Adresse e-mail</label>
+        <input id="email-pied" type="email" placeholder="Adresse e-mail" autocomplete="email">
+        <button type="submit">S'inscrire</button>
+      </form>
+      <div><p class="t">La boutique</p><ul>
+        <li><a href="#">Tabourets de bar</a></li><li><a href="#">Chaises de bar</a></li><li><a href="#">Tabourets réglables</a></li>
+        <li><a href="#">Tabourets pivotants</a></li><li><a href="#">Tabourets avec dossier</a></li><li><a href="#">Tabourets 65 cm</a></li><li><a href="#">Tabourets 75 cm</a></li></ul></div>
+      <div><p class="t">Aide</p><ul>
+        <li><a href="#">Contact</a></li><li><a href="#">Livraison</a></li><li><a href="#">Retours et remboursements</a></li>
+        <li><a href="#">Suivre votre commande</a></li><li><a href="#">FAQ</a></li></ul></div>
+      <div><p class="t">La marque</p><ul>
+        <li><a href="#">Qui sommes-nous ?</a></li><li><a href="#">Guide des hauteurs</a></li><li><a href="#">Mentions légales</a></li>
+        <li><a href="#">Conditions générales de vente</a></li><li><a href="#">Politique de confidentialité</a></li><li><a href="#">Politique de remboursement</a></li></ul></div>
+    </div>
+    <div class="p2-bas">
+      <div class="p2-social">
+        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6"/></svg></a>
+        <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M15 3.5h-2.5A3.5 3.5 0 0 0 9 7v3H6.5v3.5H9V21h3.5v-7.5H15l.5-3.5h-3V7.5c0-.6.4-1 1-1h1.5z"/></svg></a>
+        <a href="#" aria-label="Pinterest"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M11 9.5c2.5-1 5 .5 4 3s-3 2-3.5 1M11.5 12l-2 7"/></svg></a>
+      </div>
+      <p>© 2026 Le Tabouret de Bar. Tous droits réservés<br>Prix TTC · 14 jours pour changer d'avis · Livraison offerte</p>
+      <div class="p2-pay"><span>CB</span><span>Visa</span><span>Mastercard</span><span>PayPal</span><span>Apple Pay</span></div>
+    </div>
   </div>
-  <div class="pied-cols">
-    <div class="place-note">Badge de note des avis réels — à venir</div>
-    <div><p class="t">À propos</p><ul><li><a href="#">Qui sommes-nous ?</a></li><li><a href="#">Avis clients</a></li><li><a href="#">Blog</a></li><li><a href="#">Espace pro</a></li></ul></div>
-    <div><p class="t">Services</p><ul><li><a href="#">Livraison</a></li><li><a href="#">Retours</a></li><li><a href="#">Paiement</a></li><li><a href="#">Nous contacter</a></li></ul></div>
-    <div><p class="t">Pratique</p><ul><li><a href="#">Mon compte</a></li><li><a href="#">Mes commandes</a></li><li><a href="#">Questions / Réponses</a></li><li><a href="#">Guide des hauteurs</a></li></ul></div>
-  </div>
-  <div class="pied-bas"><span>Français · © 2026 Le Tabouret de Bar</span><span>Mentions légales · Politique de confidentialité · CGV</span><span class="paiements"><span>CB</span><span>Visa</span><span>Mastercard</span><span>PayPal</span><span>Apple Pay</span></span></div>
 </footer>
 
 <div class="repere">Maquette v2 · sections calquées sur Maison Pavane · photos provisoires (Maison Pavane, Monde du Tabouret) · prix et noms fictifs</div>
