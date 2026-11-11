@@ -479,5 +479,62 @@
    "COMMENT ENLEVER LES POILS D'ANIMAUX DANS LA MACHINE À LAVER ET LE SÈCHE-LINGE ?"
   ],
   "assoc": []
+ },
+ "chaise de bar velours || Comment entretenir une chaise de bar en velours": {
+  "paa": [
+   "Comment nettoyer un meuble en velours ?",
+   "Comment protéger un meuble en velours ?",
+   "QUEL MODÈLE DE CANAPÉ CHOISIR ?",
+   "QUELS STYLE DE CANAPÉ CHOISIR ?",
+   "QUELLE COULEUR CHOISIR POUR MON FAUTEUIL ?"
+  ],
+  "assoc": []
+ },
+ "tabouret de bar bois || Quel bois résiste le mieux en cuisine": {
+  "paa": [
+   "Quel type de bois choisir pour votre cuisine ?",
+   "Quelles essences de bois choisir pour vos façades ?",
+   "Quel bois choisir pour le plan de travail ?",
+   "Quel bois pour un meuble sur mesure ?",
+   "Quel type de bois choisir pour votre cuisine ?"
+  ],
+  "assoc": []
+ },
+ "tabouret de bar industriel || Le style industriel convient-il à une petite cuisine": {
+  "paa": [
+   "Quelle est la superficie approximative de votre cuisine ?",
+   "Est-ce une cuisine ouverte sur le salon ou une pièce fermée ?"
+  ],
+  "assoc": [
+   "Cuisine style industriel IKEA",
+   "Cuisine style industriel vintage",
+   "Appartement style industriel",
+   "Idée pour relooker une cuisine",
+   "Cuisine avant/après",
+   "Loft industriel moderne",
+   "Cuisine rénovée",
+   "Cuisine repeinte",
+   "Navigation par pages"
+  ]
+ },
+ "tabouret de bar industriel || Métal brut ou thermolaqué : lequel rouille le moins": {
+  "paa": [
+   "Quel est l'objet métallique concerné (mobilier, portail, garde-corps...) ?",
+   "Les revêtements des métaux et finitions : Comment choisir?"
+  ],
+  "assoc": []
+ },
+ "tabouret de bar rotin || Le rotin est-il solide pour un tabouret de bar": {
+  "paa": [],
+  "assoc": [
+   "Rotin plante",
+   "Chaise en rotin",
+   "Maison du Monde",
+   "Navigation par pages"
+  ]
+ },
+ "tabouret de bar rotin || Comment nettoyer un tabouret en rotin": {
+  "paa": [],
+  "assoc": []
  }
 }
