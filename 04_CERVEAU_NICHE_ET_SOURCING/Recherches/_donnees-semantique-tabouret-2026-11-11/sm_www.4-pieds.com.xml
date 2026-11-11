@@ -1,0 +1,2091 @@
+<!doctype html>
+<html lang="fr-FR">
+
+  <head>
+    
+      
+
+  <meta charset="utf-8">
+
+
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+
+
+
+  <title>Erreur 404</title>
+  
+    
+  
+  <meta name="description" content="Impossible de trouver la page">
+  <meta name="keywords" content="">
+      
+      
+  
+  
+    <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name" : "4-Pieds.com",
+    "url" : "https://www.4-pieds.com/"
+         ,"logo": {
+        "@type": "ImageObject",
+        "url":"https://www.4-pieds.com/img/logo-1687264354.jpg"
+      }
+      }
+</script>
+
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "isPartOf": {
+      "@type": "WebSite",
+      "url":  "https://www.4-pieds.com/",
+      "name": "4-Pieds.com"
+    },
+    "name": "Erreur 404",
+    "url":  "https://www.4-pieds.com/sitemap.xml"
+  }
+</script>
+
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+                  {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Accueil",
+            "item": "https://www.4-pieds.com/"
+          },                  {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Erreur 404 : Page introuvable",
+            "item": "https://www.4-pieds.com/page-introuvable"
+          }              ]
+    }
+  </script>
+  
+  
+  
+  
+  
+    
+  
+
+  
+    <meta property="og:title" content="Erreur 404" />
+    <meta property="og:description" content="Impossible de trouver la page" />
+    <meta property="og:url" content="https://www.4-pieds.com/sitemap.xml" />
+    <meta property="og:site_name" content="4-Pieds.com" />
+    <meta property="og:type" content="website" />    
+
+
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+
+  <link rel="icon" type="image/vnd.microsoft.icon" href="https://www.4-pieds.com/img/favicon.ico?1695044901">
+  <link rel="shortcut icon" type="image/x-icon" href="https://www.4-pieds.com/img/favicon.ico?1695044901">
+
+
+
+    <link rel="stylesheet" href="https://www.4-pieds.com/themes/mdweb_theme/assets/cache/theme-a408091954.css" type="text/css" media="all">
+
+
+
+
+
+  <!-- Google Tag Manager -->
+  
+    <script type="bfd0f53ae959a5444d7c6912-text/javascript">(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://tagging.4-pieds.com/f8f0ouzs5q9rmgy.js?aw='+i.replace(/^GTM-/, '')+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-NCPPMX');</script>
+  
+  <!-- End Google Tag Manager -->
+
+    
+  <script type="bfd0f53ae959a5444d7c6912-text/javascript">
+    window.sentryOnLoad = function () {
+      Sentry.init({
+        tracesSampleRate: 0.05,
+        replaysSessionSampleRate: 0.05,
+        replaysOnErrorSampleRate: 1.0,
+        environment: 'production'
+      });
+    };
+  </script>
+  
+  <script src="https://sentry.gladhost.cloud/js-sdk-loader/5a0ea1d950dcdc4a2d767b6638d41243.min.js" crossorigin="anonymous" type="bfd0f53ae959a5444d7c6912-text/javascript"></script>
+
+      <script src="https://www.gstatic.com/firebasejs/7.4.0/firebase-app.js" type="bfd0f53ae959a5444d7c6912-text/javascript"></script>
+    <script src="https://www.gstatic.com/firebasejs/7.4.0/firebase-messaging.js" type="bfd0f53ae959a5444d7c6912-text/javascript"></script>
+    <script src="https://wpn.mydialoginsight.com/T/OFC4/WPS/17355215/224/AiDOZ9xVsS7XJWKbL7ki0SBCq98iMgq7/DI.WebPush-min.js" type="bfd0f53ae959a5444d7c6912-text/javascript"></script>
+  
+  
+
+
+<script type="bfd0f53ae959a5444d7c6912-text/javascript">
+  (function(d, id) {
+    if (!window.flowbox) { var f = function () { f.q.push(arguments); }; f.q = []; window.flowbox = f; }
+    if (d.getElementById(id)) {return;}
+    var s = d.createElement('script'), fjs = d.scripts[d.scripts.length - 1]; s.id = id; s.async = true;
+    s.src = 'https://connect.getflowbox.com/flowbox.js';
+    fjs.parentNode.insertBefore(s, fjs);
+  })(document, 'flowbox-js-embed');
+</script>
+
+
+  <script type="bfd0f53ae959a5444d7c6912-text/javascript">
+        var addProductToWishList = "https:\/\/www.4-pieds.com\/module\/blockwishlist\/action?action=addProductToWishList";
+        var blockwishlistController = "https:\/\/www.4-pieds.com\/module\/blockwishlist\/action";
+        var cartId = -1;
+        var checkoutPaymentStepUrl = "https:\/\/www.4-pieds.com\/commande?step=3";
+        var createNewWishList = "https:\/\/www.4-pieds.com\/module\/blockwishlist\/action?action=createNewWishList";
+        var currentCarrierId = 0;
+        var deleteProductFromWishListAction = "https:\/\/www.4-pieds.com\/module\/blockwishlist\/action?action=deleteProductFromWishList";
+        var deleteWishlistUrl = "https:\/\/www.4-pieds.com\/module\/blockwishlist\/action?action=deleteWishList";
+        var getAllWishlists = "https:\/\/www.4-pieds.com\/module\/blockwishlist\/action?action=getAllWishList";
+        var getProductsByWishlists = "https:\/\/www.4-pieds.com\/module\/blockwishlist\/action?action=getProductsByWishlists";
+        var md_refresh_url = "\/\/www.4-pieds.com\/module\/ps_shoppingcart\/ajax";
+        var mdcapencyFrontControllerUrl = "https:\/\/www.4-pieds.com\/module\/mdcapency\/ajax";
+        var mdgiftcardFrontControllerUrl = "https:\/\/www.4-pieds.com\/module\/mdgiftcard\/ajax";
+        var mdstockAjaxUrl = "https:\/\/www.4-pieds.com\/module\/mdstock\/ajax";
+        var mdtagcenterFrontControllerUrl = "https:\/\/www.4-pieds.com\/module\/mdtagcenter\/ga4";
+        var mdzendeskFrontControllerUrl = "https:\/\/www.4-pieds.com\/module\/mdzendesk\/ajax";
+        var popupNewsletterTimeout = "30000";
+        var prestashop = {"cart":{"products":[],"totals":{"total":{"type":"total","label":"Total","amount":0,"value":"0,00\u00a0\u20ac"},"total_including_tax":{"type":"total","label":"Total TTC","amount":0,"value":"0,00\u00a0\u20ac"},"total_excluding_tax":{"type":"total","label":"Total HT :","amount":0,"value":"0,00\u00a0\u20ac"}},"subtotals":{"products":{"type":"products","label":"Sous-total","amount":0,"value":"0,00\u00a0\u20ac"},"discounts":null,"shipping":{"type":"shipping","label":"Livraison","amount":0,"value":"gratuit"},"tax":null},"products_count":0,"summary_string":"0 articles","vouchers":{"allowed":1,"added":[]},"discounts":[],"minimalPurchase":0,"minimalPurchaseRequired":""},"currency":{"id":1,"name":"Euro","iso_code":"EUR","iso_code_num":"978","sign":"\u20ac"},"customer":{"lastname":null,"firstname":null,"email":null,"birthday":null,"newsletter":null,"newsletter_date_add":null,"optin":null,"website":null,"company":null,"siret":null,"ape":null,"is_logged":false,"gender":{"type":null,"name":null},"addresses":[]},"language":{"name":"Fran\u00e7ais (French)","iso_code":"fr","locale":"fr-FR","language_code":"fr","is_rtl":0,"date_format_lite":"d\/m\/Y","date_format_full":"d\/m\/Y H:i:s","id":1},"page":{"title":"La page que vous cherchez n'a pas \u00e9t\u00e9 trouv\u00e9e.","canonical":null,"meta":{"title":"Erreur 404","description":"Impossible de trouver la page","keywords":"","robots":"index"},"page_name":"pagenotfound","body_classes":{"lang-fr":true,"lang-rtl":false,"country-FR":true,"currency-EUR":true,"layout-full-width":true,"page-pagenotfound":true,"tax-display-enabled":true,"page-customer-account":false},"admin_notifications":[],"password-policy":{"feedbacks":{"0":"Tr\u00e8s faible","1":"Faible","2":"Moyenne","3":"Fort","4":"Tr\u00e8s fort","Straight rows of keys are easy to guess":"Les suites de touches sur le clavier sont faciles \u00e0 deviner","Short keyboard patterns are easy to guess":"Les mod\u00e8les courts sur le clavier sont faciles \u00e0 deviner.","Use a longer keyboard pattern with more turns":"Utilisez une combinaison de touches plus longue et plus complexe.","Repeats like \"aaa\" are easy to guess":"Les r\u00e9p\u00e9titions (ex. : \"aaa\") sont faciles \u00e0 deviner.","Repeats like \"abcabcabc\" are only slightly harder to guess than \"abc\"":"Les r\u00e9p\u00e9titions (ex. : \"abcabcabc\") sont seulement un peu plus difficiles \u00e0 deviner que \"abc\".","Sequences like abc or 6543 are easy to guess":"Sequences like \"abc\" or \"6543\" are easy to guess","Recent years are easy to guess":"Les ann\u00e9es r\u00e9centes sont faciles \u00e0 deviner.","Dates are often easy to guess":"Les dates sont souvent faciles \u00e0 deviner.","This is a top-10 common password":"Ce mot de passe figure parmi les 10 mots de passe les plus courants.","This is a top-100 common password":"Ce mot de passe figure parmi les 100 mots de passe les plus courants.","This is a very common password":"Ceci est un mot de passe tr\u00e8s courant.","This is similar to a commonly used password":"Ce mot de passe est similaire \u00e0 un mot de passe couramment utilis\u00e9.","A word by itself is easy to guess":"Un mot seul est facile \u00e0 deviner.","Names and surnames by themselves are easy to guess":"Les noms et les surnoms seuls sont faciles \u00e0 deviner.","Common names and surnames are easy to guess":"Les noms et les pr\u00e9noms courants sont faciles \u00e0 deviner.","Use a few words, avoid common phrases":"Utilisez quelques mots, \u00e9vitez les phrases courantes.","No need for symbols, digits, or uppercase letters":"Pas besoin de symboles, de chiffres ou de majuscules.","Avoid repeated words and characters":"\u00c9viter de r\u00e9p\u00e9ter les mots et les caract\u00e8res.","Avoid sequences":"\u00c9viter les s\u00e9quences.","Avoid recent years":"\u00c9vitez les ann\u00e9es r\u00e9centes.","Avoid years that are associated with you":"\u00c9vitez les ann\u00e9es qui vous sont associ\u00e9es.","Avoid dates and years that are associated with you":"\u00c9vitez les dates et les ann\u00e9es qui vous sont associ\u00e9es.","Capitalization doesn't help very much":"Les majuscules ne sont pas tr\u00e8s utiles.","All-uppercase is almost as easy to guess as all-lowercase":"Un mot de passe tout en majuscules est presque aussi facile \u00e0 deviner qu'un mot de passe tout en minuscules.","Reversed words aren't much harder to guess":"Les mots invers\u00e9s ne sont pas beaucoup plus difficiles \u00e0 deviner.","Predictable substitutions like '@' instead of 'a' don't help very much":"Predictable substitutions like \"@\" instead of \"a\" don't help very much","Add another word or two. Uncommon words are better.":"Ajoutez un autre mot ou deux. Pr\u00e9f\u00e9rez les mots peu courants."}}},"shop":{"name":"4-Pieds.com","logo":"https:\/\/www.4-pieds.com\/img\/logo-1687264354.jpg","stores_icon":"https:\/\/www.4-pieds.com\/img\/logo_stores.png","favicon":"https:\/\/www.4-pieds.com\/img\/favicon.ico"},"core_js_public_path":"\/themes\/","urls":{"base_url":"https:\/\/www.4-pieds.com\/","current_url":"https:\/\/www.4-pieds.com\/sitemap.xml","shop_domain_url":"https:\/\/www.4-pieds.com","img_ps_url":"https:\/\/www.4-pieds.com\/img\/","img_cat_url":"https:\/\/www.4-pieds.com\/img\/c\/","img_lang_url":"https:\/\/www.4-pieds.com\/img\/l\/","img_prod_url":"https:\/\/www.4-pieds.com\/img\/p\/","img_manu_url":"https:\/\/www.4-pieds.com\/img\/m\/","img_sup_url":"https:\/\/www.4-pieds.com\/img\/su\/","img_ship_url":"https:\/\/www.4-pieds.com\/img\/s\/","img_store_url":"https:\/\/www.4-pieds.com\/img\/st\/","img_col_url":"https:\/\/www.4-pieds.com\/img\/co\/","img_url":"https:\/\/www.4-pieds.com\/themes\/mdweb_theme\/assets\/img\/","css_url":"https:\/\/www.4-pieds.com\/themes\/mdweb_theme\/assets\/css\/","js_url":"https:\/\/www.4-pieds.com\/themes\/mdweb_theme\/assets\/js\/","pic_url":"https:\/\/www.4-pieds.com\/upload\/","theme_assets":"https:\/\/www.4-pieds.com\/themes\/mdweb_theme\/assets\/","pages":{"address":"https:\/\/www.4-pieds.com\/adresse","addresses":"https:\/\/www.4-pieds.com\/adresses","authentication":"https:\/\/www.4-pieds.com\/connexion","manufacturer":"https:\/\/www.4-pieds.com\/brands","cart":"https:\/\/www.4-pieds.com\/panier","category":"https:\/\/www.4-pieds.com\/index.php?controller=category","cms":"https:\/\/www.4-pieds.com\/index.php?controller=cms","contact":"https:\/\/www.4-pieds.com\/contactez-nous","discount":"https:\/\/www.4-pieds.com\/reduction","guest_tracking":"https:\/\/www.4-pieds.com\/suivi-commande-invite","history":"https:\/\/www.4-pieds.com\/historique-commandes","identity":"https:\/\/www.4-pieds.com\/identite","index":"https:\/\/www.4-pieds.com\/","my_account":"https:\/\/www.4-pieds.com\/mon-compte","order_confirmation":"https:\/\/www.4-pieds.com\/confirmation-commande","order_detail":"https:\/\/www.4-pieds.com\/index.php?controller=order-detail","order_follow":"https:\/\/www.4-pieds.com\/suivi-commande","order":"https:\/\/www.4-pieds.com\/commande","order_return":"https:\/\/www.4-pieds.com\/index.php?controller=order-return","order_slip":"https:\/\/www.4-pieds.com\/avoirs","pagenotfound":"https:\/\/www.4-pieds.com\/page-introuvable","password":"https:\/\/www.4-pieds.com\/recuperation-mot-de-passe","pdf_invoice":"https:\/\/www.4-pieds.com\/index.php?controller=pdf-invoice","pdf_order_return":"https:\/\/www.4-pieds.com\/index.php?controller=pdf-order-return","pdf_order_slip":"https:\/\/www.4-pieds.com\/index.php?controller=pdf-order-slip","prices_drop":"https:\/\/www.4-pieds.com\/promotions","product":"https:\/\/www.4-pieds.com\/index.php?controller=product","registration":"https:\/\/www.4-pieds.com\/inscription","search":"https:\/\/www.4-pieds.com\/recherche","sitemap":"https:\/\/www.4-pieds.com\/plan-site","stores":"https:\/\/www.4-pieds.com\/magasins","supplier":"https:\/\/www.4-pieds.com\/fournisseur","brands":"https:\/\/www.4-pieds.com\/brands","register":"https:\/\/www.4-pieds.com\/inscription","order_login":"https:\/\/www.4-pieds.com\/commande?login=1"},"alternative_langs":[],"actions":{"logout":"https:\/\/www.4-pieds.com\/?mylogout="},"no_picture_image":{"bySize":{"small_default":{"url":"https:\/\/www.4-pieds.com\/img\/p\/fr-default-small_default.jpg","width":98,"height":98},"cart_default":{"url":"https:\/\/www.4-pieds.com\/img\/p\/fr-default-cart_default.jpg","width":125,"height":125},"home_default":{"url":"https:\/\/www.4-pieds.com\/img\/p\/fr-default-home_default.jpg","width":250,"height":250},"medium_default":{"url":"https:\/\/www.4-pieds.com\/img\/p\/fr-default-medium_default.jpg","width":452,"height":452},"large_default":{"url":"https:\/\/www.4-pieds.com\/img\/p\/fr-default-large_default.jpg","width":800,"height":800}},"small":{"url":"https:\/\/www.4-pieds.com\/img\/p\/fr-default-small_default.jpg","width":98,"height":98},"medium":{"url":"https:\/\/www.4-pieds.com\/img\/p\/fr-default-home_default.jpg","width":250,"height":250},"large":{"url":"https:\/\/www.4-pieds.com\/img\/p\/fr-default-large_default.jpg","width":800,"height":800},"legend":""}},"configuration":{"display_taxes_label":true,"display_prices_tax_incl":true,"is_catalog":false,"show_prices":true,"opt_in":{"partner":true},"quantity_discount":{"type":"discount","label":"Remise sur prix unitaire"},"voucher_enabled":1,"return_enabled":0},"field_required":[],"breadcrumb":{"links":[{"title":"Accueil","url":"https:\/\/www.4-pieds.com\/"},{"title":"Erreur 404 : Page introuvable","url":"https:\/\/www.4-pieds.com\/page-introuvable"}],"count":2},"link":{"protocol_link":"https:\/\/","protocol_content":"https:\/\/"},"time":1794405694,"static_token":"23bc96f44dd7856d0346bdeb8c8eb639","token":"fecef9b6b5d49aacf5354930ba93b049","debug":false,"modules":{"mdsmarty":{"checkout":"https:\/\/www.4-pieds.com\/checkout","global":"https:\/\/www.4-pieds.com\/global"},"mddevisproduct":{"devis":"https:\/\/www.4-pieds.com\/devis"}},"ga4_last_order":{"transaction_id":112806,"value":306.15,"tax":51.01999999999998,"shipping":19.95,"currency":"EUR","coupon":"","shipping_tier":"","items":[{"item_id":13944,"item_name":"Chaise scandinave noire avec pieds bois naturel - Doris - Coloris: Finition unique","item_brand":"","item_category":"","item_category2":"","item_list_name":"Purchase","item_variant":"","price":143.1,"quantity":2}],"order_id":112806,"date":"2021-07-05 23:00:32"}};
+        var productsAlreadyTagged = [];
+        var psemailsubscription_subscription = "https:\/\/www.4-pieds.com\/module\/ps_emailsubscription\/subscription";
+        var psr_icon_color = "#F19D76";
+        var removeFromWishlistUrl = "https:\/\/www.4-pieds.com\/module\/blockwishlist\/action?action=deleteProductFromWishlist";
+        var renameWishList = "https:\/\/www.4-pieds.com\/module\/blockwishlist\/action?action=renameWishList";
+        var storeModalAjaxUrl = "https:\/\/www.4-pieds.com\/store-modal";
+        var wishlistAddProductToCartUrl = "https:\/\/www.4-pieds.com\/module\/blockwishlist\/action?action=addProductToCart";
+        var wishlistUrl = "https:\/\/www.4-pieds.com\/module\/blockwishlist\/view";
+        var woopActionUrl = "https:\/\/www.4-pieds.com\/action";
+        var woopEligibilityUrl = "https:\/\/www.4-pieds.com\/eligibility";
+      </script>
+  
+    <script type="bfd0f53ae959a5444d7c6912-text/javascript">
+      dataLayer.push({
+        'event': 'generic',
+        'page_type': 'pagenotfound',
+        'user': {
+            'id': '',
+            'email': '',
+            'phone': '',
+            'name': '',
+            'lastName': '',
+            'birthday': '',
+            'gender': '',
+            'country': '',
+            'city': '',
+            'street': '',
+            'zipcode': '',
+            'type': '1',
+            'connexion': '0'
+        }
+      });
+      console.log(dataLayer);
+    </script>
+
+
+
+  
+  <!-- START OF DOOFINDER ADD TO CART SCRIPT -->
+  <script type="bfd0f53ae959a5444d7c6912-text/javascript">
+    document.addEventListener('doofinder.cart.add', function(event) {
+
+      const checkIfCartItemHasVariation = (cartObject) => {
+        return (cartObject.item_id === cartObject.grouping_id) ? false : true;
+      }
+
+      /**
+      * Returns only ID from string
+      */
+      const sanitizeVariationID = (variationID) => {
+        return variationID.replace(/\D/g, "")
+      }
+
+      doofinderManageCart({
+        cartURL          : "https://www.4-pieds.com/panier",  //required for prestashop 1.7, in previous versions it will be empty.
+        cartToken        : "23bc96f44dd7856d0346bdeb8c8eb639",
+        productID        : checkIfCartItemHasVariation(event.detail) ? event.detail.grouping_id : event.detail.item_id,
+        customizationID  : checkIfCartItemHasVariation(event.detail) ? sanitizeVariationID(event.detail.item_id) : 0,   // If there are no combinations, the value will be 0
+        quantity         : event.detail.amount,
+        statusPromise    : event.detail.statusPromise,
+        itemLink         : event.detail.link,
+        group_id         : event.detail.group_id
+      });
+    });
+  </script>
+  <!-- END OF DOOFINDER ADD TO CART SCRIPT -->
+
+  <!-- START OF DOOFINDER INTEGRATIONS SUPPORT -->
+  <script data-keepinline type="bfd0f53ae959a5444d7c6912-text/javascript">
+    var dfKvCustomerEmail;
+    if ('undefined' !== typeof klCustomer && "" !== klCustomer.email) {
+      dfKvCustomerEmail = klCustomer.email;
+    }
+  </script>
+  <!-- END OF DOOFINDER INTEGRATIONS SUPPORT -->
+
+  <!-- START OF DOOFINDER UNIQUE SCRIPT -->
+  <script data-keepinline type="bfd0f53ae959a5444d7c6912-text/javascript">
+    
+    (function(w, k) {w[k] = window[k] || function () { (window[k].q = window[k].q || []).push(arguments) }})(window, "doofinderApp")
+    
+
+    // Custom personalization:
+    doofinderApp("config", "language", "fr");
+    doofinderApp("config", "currency", "EUR");
+  </script>
+  <script src="https://eu1-config.doofinder.com/2.x/e1ee171e-210a-4bff-bf6b-c263c9a41e47.js" async type="bfd0f53ae959a5444d7c6912-text/javascript"></script>
+  <!-- END OF DOOFINDER UNIQUE SCRIPT -->
+<script type="bfd0f53ae959a5444d7c6912-text/javascript">
+  var by_data = by_data || {};
+  by_data.bjs_urltype = 'G';
+  by_data.bjs_urlid = '';
+  by_data.bjs_urlval1 = '';
+      by_data.bjs_urlval2 = '';
+    by_data.bjs_urlval3 = '';
+  by_data.bjs_urlval4 = "";
+  by_data.bjs_urlval5 = "";
+  by_data.bjs_urlstock = '';
+
+  by_data.storage = {
+    cookie: [],
+    localStorage: []
+  };
+
+  
+  
+  by_data.storage.cookie.push({
+    key: 'beyable-cart',
+    value: '0',
+    days: 1 / 48
+  });
+
+  by_data.storage.localStorage.push({
+      key: 'beyable-cartd',
+      value: ''
+  });
+  by_data.storage.localStorage.push({
+      key: 'beyable-cartdexp',
+      value: new Date().getTime()
+  });
+	
+  var beYableKey = 'aaaaaaaaaed18c87b668a40a4a5f738f12be508ff';
+  </script>
+
+
+
+
+    
+  </head>
+
+  <body id="pagenotfound" class="lang-fr country-fr currency-eur layout-full-width page-pagenotfound tax-display-enabled">
+
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://tagging.4-pieds.com/ns.html?id=GTM-NCPPMX"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
+    
+    
+      
+    
+
+    <main>
+      
+              
+
+      <header id="header">
+        
+          
+
+      <div class="mdc_header_headline mdj_header_headline">
+              <div class="mdc_header_headline_container">
+          <p style="font-size: 0.8rem; text-align: center;">⌛<strong>Mercredi 11 nov. :</strong> votre Service Client et tous nos magasins sont ouverts.<a style="padding-left: 15px; font-size: 0.8rem;" href="https://www.4-pieds.com/contenu/jour-ferie-magasins-meubles-4-pieds-ouverts/">→ Consulter nos horaires</a></p>
+        </div> 
+          </div>
+  
+
+
+  <div class="mdc_header_banner mdj_header_banner">
+    <div class="mdc_header_banner_container">
+            <div class="mdc_header_help mdj_header_help" href="">
+        Aide et contact
+        <div class="mdc_header_help_more mdj_header_help_more">
+          <a class="mdc_header_help_close mdj_header_help" href="#"></a>
+          <div class="mdc_header_help_more_block">
+            <p class="h3">Une question ?</p>
+            <p class="h3">Un conseil ?</p>
+            <a href="https://www.4-pieds.com/4-pieds-questions-reponses" class="mdc_btn_primary">Voir la FAQ</a>
+          </div>
+          <div class="mdc_header_help_more_block">
+            <p class="h3">Contactez-nous</p>
+            <p>Nous conseillers sont à votre écoute</p>
+            <a class="mdc_header_contact_tel" href="tel:0299053700">02 99 05 37 00</a>
+            <small><em>Du lun. au ven. 9h - 18h.</em></small>
+            <p class="h6">Ou contactez-nous ici :</p>
+            <a class="mdc_btn_primary mdj_modal_trigger mdj_tag_discuter" data-position="header" href="#" data-modal-target="modal-contact">
+              <img src="https://www.4-pieds.com/themes/mdweb_theme/assets/img/ic_chat.svg" alt="Discuter" loading="lazy" height="24" width="32">
+              Discuter
+            </a>
+          </div>
+        </div>
+      </div>
+      <a href="/mobilier-professionnel" class="mdc_header_pro">
+        <span class="mdc_header_pro_desktop">Vous êtes un Professionnel ?</span>
+        <span class="mdc_header_pro_mobile">Vous êtes un Pro ?</span>
+      </a>
+          </div>
+  </div>
+
+
+
+
+  <div class="mdc_header_top mdj_header_top">
+    <div class="mdc_search_input_container">
+      <form>
+        <input id="search-box" class="mdc_search_input" type="search" placeholder="Je recherche un produit">
+      </form>
+    </div>
+
+    <div id="mobile-header" class="only-small mdc_mobile_header mdj_focus_search">
+      <a href="#" class="btn-menu">
+        <img src="/themes/mdweb_theme/assets/img/ic_search.svg" alt="Faire une recherche" width="20" height="20" >
+      </a>
+    </div>
+
+    <div class="mdc_header_logo" id="logo">
+      <a href="https://www.4-pieds.com/" title="4-Pieds.com">
+        <img loading="lazy" class="logo img-responsive" src="https://www.4-pieds.com/themes/mdweb_theme/assets/img//4piedsInfiniesPossibilites.svg" alt="4-Pieds.com" width="250" height="60"/>
+      </a>
+    </div>
+    <!-- Tablette & Desktop -->
+      <nav id="desktop-menu" class="no-small mdc_header_icons_group">
+        <a  href="#"  class="mdc_fav_icon mdj_modal_trigger mdj_modal_account" data-modal-target="modal-connexion" data-source="wishlist">
+          <img class="mdc_icon_display_init" src="/themes/mdweb_theme/assets/img/ic_heart.svg" width="25" heigt="25">
+          <span class="mdc_fav_notification mdc_fav_notification_empty">0</span>
+          <span class="mdc_icon_label">Favoris</span>
+        </a>
+        <a href="https://magasin.4-pieds.com/" class="mdc_store_icon mdj_store_icon mdj_modal_trigger" data-modal-target="modal-shop">
+          <img class="mdc_icon_display_init" src="/themes/mdweb_theme/assets/img/ic_position.svg" height="25" width="25">
+          <span class="mdc_icon_label">Magasins</span>
+        </a>  
+        
+        <a  href="#" data-menu="identification" data-modal-target="modal-connexion" class="mdc_user_icon mdj_modal_trigger  mdj_user_icon mdj_modal_account">
+          <img class="mdc_icon_display_init" src="/themes/mdweb_theme/assets/img/ic_user.svg" height="25" width="25">
+          <span class="mdc_icon_label">Compte</span>
+        </a>
+        <a href="https://www.4-pieds.com/panier?action=show" class="mdc_cart_icon mdj_cart_icon mdj_modal_trigger"  data-modal-target="modal-cart">
+          <img class="mdc_icon_display_init" src="/themes/mdweb_theme/assets/img/ic_cart.svg" height="25" width="25">
+          <span class="mdc_icon_label">Panier</span>
+                  </a>
+      </nav>
+  </div>
+
+
+
+  <div class="mdc_header_nav mdj_header_nav">
+        <nav id="menu" class="mdj_sticky_menu_display">
+        <a href="#" class="btn-menu mdc_tablet_menu_btn">
+                        <span>Menu</span>
+        </a>
+        <ul class="mdc_menu_list">
+            <li class="only-small">
+                <a href="#" class="btn-menu">
+                    <span class="icon-menu"><span>menu</span></span>
+                </a>
+            </li>	
+			  <li>
+                <a href="/prix-en-baisse-1035" class="mdj_tag_menu">
+                    <span class="mdc_menu_news mdc_menu_prixbaisse">Prix en baisse</span>
+                </a>
+            </li>
+			<li>
+                <a href="/nouveautes-produits-38" class="mdj_tag_menu">
+                    <span class="mdc_menu_news mdc_menu_nouveautes" >Nouveautés</span>
+                </a>
+            </li>
+            <li class="menu-item" data-menu="tables">
+                <a href="/table-2" onclick="if (!window.__cfRLUnblockHandlers) return false; event.preventDefault();" class="mdj_tag_menu" data-menu="tables" data-cf-modified-bfd0f53ae959a5444d7c6912-=""> 
+                                                            <span class="menu-item-title mdc_menu_table" data-menu="tables">Tables</span>
+                </a>
+            </li>
+            <li class="menu-item" data-menu="chaises">
+                <a href="/chaise-5" onclick="if (!window.__cfRLUnblockHandlers) return false; event.preventDefault();" class="mdj_tag_menu" data-menu="chaises" data-cf-modified-bfd0f53ae959a5444d7c6912-="">
+                                                            <span class="menu-item-title mdc_menu_chair" data-menu="chaises">Chaises</span>
+                </a>
+            </li>
+            <li class="menu-item" data-menu="tabourets">
+                <a href="/tabouret-3" onclick="if (!window.__cfRLUnblockHandlers) return false; event.preventDefault();" class="mdj_tag_menu" data-menu="tabourets" data-cf-modified-bfd0f53ae959a5444d7c6912-="">
+                                                            <span class="menu-item-title mdc_menu_stool" data-menu="tabourets">Tabourets</span>
+                </a>
+            </li>
+            <li class="menu-item" data-menu="fauteuils">
+                <a href="/fauteuil-30" onclick="if (!window.__cfRLUnblockHandlers) return false; event.preventDefault();" class="mdj_tag_menu" data-menu="fauteuils" data-cf-modified-bfd0f53ae959a5444d7c6912-="">
+                                                        <span class="mdc_menu_armchair" data-menu="fauteuils" >Fauteuils</span>
+                </a>  
+                <ul class="submenu">
+                    <li></li>
+                </ul>          
+            </li>
+            <li class="menu-item" data-menu="style">
+                <a href="#" class="btn-submenu mdj_tag_menu" onclick="if (!window.__cfRLUnblockHandlers) return false; event.preventDefault();" data-menu="style" data-cf-modified-bfd0f53ae959a5444d7c6912-="">
+                                        <span class="mdc_menu_style" data-menu="style">Styles</span>
+                </a> 
+                <ul class="submenu">
+                    <li></li>
+                </ul>  
+            </li>
+            <li>
+                <a href="/mobilier-en-stock-398" class="mdj_tag_menu">
+                                                        <span class="mdc_menu_in_stock">En stock</span>
+                </a>
+            </li>  
+            
+                                    <li class="mdc_menu_list_element_mag_deco">
+                <a href="//www.4-pieds.com/blog/" class="mdj_tag_menu">
+                    <span class="mdc_menu_mag_deco">Magazine déco</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+  </div>
+
+
+
+      <div class="mdc_header_promotion mdj_header_promotion">
+              <div class="mdc_header_promotion_container">
+          <p style="font-size: 0.85rem; text-align: center; padding: 0 8px;">🎁 5 % offerts sur votre 1<sup>ère</sup> commande à partir de 150 € <a class="mdj_modal_trigger" href="#" data-modal-target="modal-newsletter" style="padding-left: 15px; font-size: 0.85rem;">→ Je m'inscris</a><span style="padding-left: 15px;">(</span><a style="text-decoration: none;" class="mdfancy_link_offrebievenue" href="#mdfancy_offrebievenue">cond.</a>)</p>
+        </div> 
+              <div class="mdc_header_promotion_container">
+          <p style="font-size: 0.85rem; text-align: center; padding: 0 8px;">💳 Paiement en plusieurs fois sans frais avec Alma ! <a href="https://www.4-pieds.com/contenu/paiement-en-plusieurs-fois-meubles-avec-alma/" target="_blank" rel="noopener noreferrer" style="padding-left: 15px; font-size: 0.85rem;">→ Je découvre Alma</a></p>
+        </div> 
+              <div class="mdc_header_promotion_container">
+          <p style="font-size: 0.85rem; text-align: center; padding: 0 8px;">⭐ 4,8/5 sur +44 000 avis clients certifiés par Avis Vérifiés<a href="https://www.avis-verifies.com/avis-clients/4-pieds.com" target="_blank" rel="noopener noreferrer" style="padding-left: 15px; font-size: 0.85rem;">→ Voir les avis</a></p>
+        </div> 
+              <div class="mdc_header_promotion_container">
+          <p style="font-size: 0.85rem; text-align: center; padding: 0 8px;"><span style="font-size: 0.85rem;">📦 Retrait gratuit</span> dans tous nos magasins 4 PIEDS<a href="https://magasin.4-pieds.com/" target="_blank" rel="noopener noreferrer" style="padding-left: 15px; font-size: 0.85rem;">→ Trouvez mon magasin</a></p>
+        </div> 
+          </div>
+  
+
+<div class="mdc_mobile_bottom_fix">
+  <a href="#" class="btn-menu mdc_mobile_bottom_element mdj_menu_btn_mobile">
+    <img class="lazy" src="/themes/mdweb_theme/assets/img/ic_menu_white.svg" alt="Menu" height="25" width="25" loading="lazy">
+    <span>Menu</span>
+  </a>
+  <a href="//www.4-pieds.com/module/blockwishlist/lists" class="mdc_mobile_bottom_element mdj_mobile_favoris">
+    <img class="lazy" src="/themes/mdweb_theme/assets/img/ic_heart_white.svg" alt="Favoris" height="25" width="25" loading="lazy">
+    <span>Favoris</span>
+  </a>
+  <a href="" class="mdc_mobile_bottom_element mdj_store_icon mdj_modal_trigger" data-modal-target="modal-shop">
+    <img class="lazy" src="/themes/mdweb_theme/assets/img/ic_position_white.svg" alt="Magasins" height="25" width="25" loading="lazy">
+    <span>Magasins</span>
+  </a>
+    <a  href="" data-menu="identification" data-modal-target="modal-connexion" class="mdc_mobile_bottom_element mdc_user_icon  mdj_user_icon mdj_modal_trigger mdj_modal_account">
+        <img class="lazy" src="/themes/mdweb_theme/assets/img/ic_user_white.svg" alt="Compte" height="25" width="25" loading="lazy">
+    <span>Compte</span>
+  </a>
+  <a href="" class="mdc_mobile_bottom_element mdj_cart_icon mdj_modal_trigger" data-modal-target="modal-cart">
+    <img class="lazy" src="/themes/mdweb_theme/assets/img/ic_cart_white.svg" alt="Panier" height="25" width="25" loading="lazy">
+    <span>Panier</span>
+  </a>
+</div>        
+      </header>
+
+      <section id="wrapper">
+        
+          
+<aside id="notifications">
+  <div class="notifications-container">
+      
+    
+    
+    
+      </div>
+</aside>
+        
+
+        
+        <div class="container">
+          
+            
+<nav data-depth="2" class="breadcrumb mdc_breadcrumb">
+  <ol>
+    
+              
+          <li>
+                          <a href="https://www.4-pieds.com/"><span>Accueil</span></a>
+                      </li>
+        
+              
+          <li>
+                          <span>Erreur 404 : Page introuvable</span>
+                      </li>
+        
+          
+  </ol>
+</nav>
+          
+
+          <div class="row mdc_page_container">
+            
+
+            
+  <div id="content-wrapper" class="js-content-wrapper col-xs-12">
+    
+    
+
+  <section id="main">
+
+    
+      
+    
+
+    
+  
+<section id="content" class="page-content page-not-found">
+  
+    
+                <section id="content" class="page-content page-404 mdc_404">
+    <div class="mdc_404_deco">
+      <img src="https://www.4-pieds.com/themes/mdweb_theme/assets/img/404.png" alt="Image de la page 404">
+    </div>
+    <div class="mdc_404_info">
+      <h1 class="h2">404 ? Eh non, ce n’est pas le nom d’une nouvelle tendance déco. </h1>
+      <p>
+        Nous ne pouvons pas trouver la page que vous demandez car elle n’existe pas ou plus…
+        <br /> <br />
+        Nous vous invitions à faire une nouvelle recherche ou à retourner à l’accueil.
+      </p>
+      <a href="https://www.4-pieds.com/" class="mdc_btn_primary">Je retourne à l'accueil</a>
+    </div>
+  </section>
+
+  <section class="mdc_collection_meubles my-5">
+    <h2 class="h1">Notre collection</h2>
+    <h3>Pensée et fabriquée pour vous !</h3>
+    <div class="mdc_collection_meubles_container">
+      <a href="https://www.4-pieds.com/category-1" class="mdc_collection_meubles_el">
+        <div class="mdc_collection_meubles_img"><img src="https://www.4-pieds.com/themes/mdweb_theme/assets/img/collection_tables.png" alt="Tables" loading="lazy" widht="40" height="400"></div>
+        <p>Tables</p>
+        <img class="mdc_collection_meubles_arrow" src="https://www.4-pieds.com/themes/mdweb_theme/assets/img/arrow_right_grey.svg" alt="Découvrir la catégorie" loading="lazy" widht="28" height="18">
+      </a>
+      <a href="https://www.4-pieds.com/table-2" class="mdc_collection_meubles_el">
+        <div class="mdc_collection_meubles_img"><img src="https://www.4-pieds.com/themes/mdweb_theme/assets/img/collection_chaises.png" alt="Chaises" loading="lazy" widht="40" height="400"></div>
+        <p>Chaises</p>
+        <img class="mdc_collection_meubles_arrow" src="https://www.4-pieds.com/themes/mdweb_theme/assets/img/arrow_right_grey.svg" alt="Découvrir la catégorie" loading="lazy" widht="28" height="18">
+      </a>
+      <a href="https://www.4-pieds.com/tabouret-3" class="mdc_collection_meubles_el">
+        <div class="mdc_collection_meubles_img"><img src="https://www.4-pieds.com/themes/mdweb_theme/assets/img/collection_tabourets.png" alt="Tabourets" loading="lazy" widht="40" height="400"></div>
+        <p>Tabourets</p>
+        <img class="mdc_collection_meubles_arrow" src="https://www.4-pieds.com/themes/mdweb_theme/assets/img/arrow_right_grey.svg" alt="Découvrir la catégorie" loading="lazy" widht="28" height="18">
+      </a>
+      <a href="https://www.4-pieds.com/-4" class="mdc_collection_meubles_el">
+        <div class="mdc_collection_meubles_img"><img src="https://www.4-pieds.com/themes/mdweb_theme/assets/img/collection_fauteuils.png" alt="Fauteuils" loading="lazy" widht="40" height="400"></div>
+        <p>Fauteuils</p>
+        <img class="mdc_collection_meubles_arrow" src="https://www.4-pieds.com/themes/mdweb_theme/assets/img/arrow_right_grey.svg" alt="Découvrir la catégorie" loading="lazy" widht="28" height="18">
+      </a>
+    </div>
+  </section>
+
+	<section class="block_newsletter mdc_newsletter_presentation" id="blockEmailSubscription_">
+		<div class="mdc_newsletter_presentation_container">
+			<img class="mdc_newsletter_bandeau_mobile"src="https://www.4-pieds.com/themes/mdweb_theme/assets/img/bandeau_newsletter_mobile.svg" alt="Bandeau d'icones tables, chaises tabourets" loading="lazy" height="50" width="1000">
+			<img class="mdc_newsletter_bandeau_desktop"src="https://www.4-pieds.com/themes/mdweb_theme/assets/img/bandeau_newsletter_desktop.svg" alt="Bandeau d'icones tables, chaises tabourets" loading="lazy" height="50" width="1000">
+			<h2 class="mdc_newsletter_newsletter_title">La newsletter que vous allez adorer !</h2>
+    		<p class="mdc_newsletter_newsletter_label"><strong>5 % OFFERTS* </strong>  dès 150 € d’achat en vous abonnant à notre newsletter 100 % déco.</p>
+			<form action="https://www.4-pieds.com/sitemap.xml#blockEmailSubscription_" method="post">
+				<div class="mdc_newsletter_presentation_inputs">
+					<input name="email" type="email" value="" placeholder="E-mail" required>
+					<input class="mdc_btn_primary" name="submitNewsletter" type="submit" value="Je m'inscris">
+
+					<input type="hidden" name="blockHookName" value="" />
+					<input type="hidden" name="action" value="0">
+				</div>
+
+				<label class="mdc_newsletter_tracking_consent">
+					<input type="checkbox" name="email_tracking_consent" value="1">
+					J'accepte que 4 PIEDS suive l'ouverture de mes e-mails, pour mesurer la performance et personnaliser mes contenus.
+				</label>
+
+				<a class="mdc_newsletter_condition mdfancy_link_offrebievenue" href="#md_offrebienvenue">*voir conditions</p>
+
+				
+				<div class="col-xs-12 pull-right">
+            <input type="hidden" id="captcha-box-newsletter" name="g-recaptcha-response"/>
+        <script src="https://www.google.com/recaptcha/api.js?render=6LdseiwsAAAAANgujfg8oRBJeaqtsvzK0zmaR4t6" type="bfd0f53ae959a5444d7c6912-text/javascript"></script>
+        <script type="bfd0f53ae959a5444d7c6912-text/javascript">
+            grecaptcha.ready(function () {
+                grecaptcha.execute('6LdseiwsAAAAANgujfg8oRBJeaqtsvzK0zmaR4t6', {action: 'contact'}).then(function (token) {
+                    var recaptchaResponse = document.getElementById('captcha-box-newsletter');
+                    recaptchaResponse.value = token;
+                    });
+                });
+        </script>
+    </div>
+
+
+									
+							</form>
+		</div>
+	</section>
+
+
+
+          
+
+    
+      
+    
+  
+</section>
+
+
+    
+      <footer class="page-footer">
+        
+          <!-- Footer content -->
+        
+      </footer>
+    
+
+  </section>
+
+
+    
+  </div>
+
+
+            
+          </div>
+        </div>
+        
+      </section>
+
+      <footer id="footer" class="js-footer">
+        
+          <script type="application/ld+json">{"@context":"https://schema.org/","@type":"AggregateRating","itemReviewed":{"@type":"Organization","name":"4 PIEDS","url":"https://www.4-pieds.com","logo":"https://www.4-pieds.com/themes/mdweb_theme/assets/img/4piedsInfiniesPossibilites.svg","telephone":"+33299053700"},"ratingValue":4.8,"bestRating":5,"worstRating":1,"ratingCount":44743}</script>
+
+<div class="mdc_footer_before">
+	
+			<div id="block-reassurance" class="mdc_reassurance_full">
+
+		<h2>6 bonnes raisons de nous dire « oui ! »</h2>
+
+		<div class="blockreassurance_product mdc_reassurance">
+							<div class="mdc_reassurance_el">
+											<img src="/modules/blockreassurance/views/img/img_perso/satisfaitOuRemboursé.png" height="105px" width="105px" loading="lazy" />
+																						<p class="block-title" style="color:#000000;">SATISFAIT OU REMBOURSÉ*</p>
+																										<p class="block-subdescription" style="color:#000000;">*Hors produits personnalisables</p>
+									</div>
+							<div class="mdc_reassurance_el">
+											<img src="/modules/blockreassurance/views/img/img_perso/retraitEnMagasin.png" height="105px" width="105px" loading="lazy" />
+																						<p class="block-title" style="color:#000000;">RETRAIT GRATUIT EN MAGASIN</p>
+																								</div>
+							<div class="mdc_reassurance_el">
+											<img src="/modules/blockreassurance/views/img/img_perso/paiementSecurisé.png" height="105px" width="105px" loading="lazy" />
+																						<p class="block-title" style="color:#000000;">DES SOLUTIONS DE PAIEMENT ADAPTÉES</p>
+																								</div>
+							<div class="mdc_reassurance_el">
+											<img src="/modules/blockreassurance/views/img/img_perso/livraisonADomicile.png" height="105px" width="105px" loading="lazy" />
+																						<p class="block-title" style="color:#000000;">LIVRAISON À DOMICILE</p>
+																								</div>
+							<div class="mdc_reassurance_el">
+											<img src="/modules/blockreassurance/views/img/img_perso/echantillonSurDemande.png" height="105px" width="105px" loading="lazy" />
+																						<p class="block-title" style="color:#000000;">ÉCHANTILLONS SUR DEMANDE</p>
+																								</div>
+							<div class="mdc_reassurance_el">
+											<img src="/modules/blockreassurance/views/img/img_perso/desExpertsAVotreEcoute.png" height="105px" width="105px" loading="lazy" />
+																						<p class="block-title" style="color:#000000;">DES EXPERTS <img src='https://www.4-pieds.com/themes/mdweb_theme/assets/img/french_flag.svg' alt='FR' style='height:1em;vertical-align:middle;'> <br> À VOTRE ÉCOUTE</p>
+																					<p class="block-description" style="color:#000000;">02 99 05 37 00</p>
+														</div>
+			
+            	</div>
+
+
+
+  <div class="block-social mdc_social_block">
+    <h4>J'aime, je m'inspire ! #4PIEDS</h4>
+    <ul>
+              <li class="facebook">
+          <span onclick="if (!window.__cfRLUnblockHandlers) return false; window.open('https://www.facebook.com/4Pieds/?locale=fr_FR', '_blank', 'noopener,noreferrer')" data-cf-modified-bfd0f53ae959a5444d7c6912-="">Facebook</span>
+        </li>
+              <li class="twitter">
+          <span onclick="if (!window.__cfRLUnblockHandlers) return false; window.open('https://twitter.com/4PIEDS', '_blank', 'noopener,noreferrer')" data-cf-modified-bfd0f53ae959a5444d7c6912-="">Twitter</span>
+        </li>
+              <li class="youtube">
+          <span onclick="if (!window.__cfRLUnblockHandlers) return false; window.open('https://www.youtube.com/@4pieds', '_blank', 'noopener,noreferrer')" data-cf-modified-bfd0f53ae959a5444d7c6912-="">YouTube</span>
+        </li>
+              <li class="pinterest">
+          <span onclick="if (!window.__cfRLUnblockHandlers) return false; window.open('https://www.pinterest.fr/4pieds/', '_blank', 'noopener,noreferrer')" data-cf-modified-bfd0f53ae959a5444d7c6912-="">Pinterest</span>
+        </li>
+              <li class="instagram">
+          <span onclick="if (!window.__cfRLUnblockHandlers) return false; window.open('https://www.instagram.com/4pieds/?hl=fr', '_blank', 'noopener,noreferrer')" data-cf-modified-bfd0f53ae959a5444d7c6912-="">Instagram</span>
+        </li>
+          </ul>
+  </div>
+
+
+	
+</div>
+<div class="mdc_footer_container">
+	<div class="mdc_footer_left">
+		<div class="mdc_footer_brand">
+			<a href="https://www.4-pieds.com/" class="mdc_footer_brand_logo">
+				<img src="https://www.4-pieds.com/themes/mdweb_theme/assets/img/4piedsInfiniesPossibilites.svg" loading="lazy" alt="4 PIEDS, infinies possibilités"/>
+			</a>
+			<p>
+				<img src="https://www.4-pieds.com/themes/mdweb_theme/assets/img/french_flag.svg" loading="lazy" alt="Drapeau de la France"/>
+				Enseigne familiale et indépendante depuis 1982
+				<img src="https://www.4-pieds.com/themes/mdweb_theme/assets/img/french_flag.svg" loading="lazy" alt="Drapeau de la France"/>
+			</p>
+		</div>
+		
+			<div class="mdc_footer_linkblock">
+      <div class="mdc_footer_linkblock_col">
+      <p class="mdc_footer_linkblock_title mdj_footer_linkblock_title">Aide et contact</p>
+      <ul id="footer_sub_menu_1">
+                  <li>
+            <a class="custom-page-link" href="https://www.4-pieds.com/contactez-nous" title="" >
+              Contactez-nous
+            </a>
+          </li>
+                  <li>
+            <a class="custom-page-link" href="https://www.4-pieds.com/4-pieds-questions-reponses" title="" >
+              FAQ
+            </a>
+          </li>
+                  <li>
+            <a class="custom-page-link" href="https://www.4-pieds.com/contenu/dictionnaire-meuble-lexique-vocabulaire-mobilier/" title="" >
+              Vocabulaire du meuble
+            </a>
+          </li>
+                  <li>
+            <a class="custom-page-link" href="https://www.4-pieds.com/contenu/jour-ferie-magasins-meubles-4-pieds-ouverts/" title="" >
+              Jours fériés
+            </a>
+          </li>
+              </ul>
+    </div>
+      <div class="mdc_footer_linkblock_col">
+      <p class="mdc_footer_linkblock_title mdj_footer_linkblock_title">Nos services</p>
+      <ul id="footer_sub_menu_2">
+                  <li>
+            <a class="custom-page-link" href="https://www.4-pieds.com/mobilier-professionnel" title="" >
+              4 PIEDS pro
+            </a>
+          </li>
+                  <li>
+            <a class="custom-page-link" href="https://www.4-pieds.com/contenu/catalogue-meubles-deco-4-pieds/" title="" >
+              Catalogues
+            </a>
+          </li>
+                  <li>
+            <a class="custom-page-link" href="https://www.4-pieds.com/blog/" title="" >
+              Magazine déco
+            </a>
+          </li>
+                  <li>
+            <a class="custom-page-link" href="https://www.4-pieds.com/contenu/marques-meubles/" title="" >
+              Espace des marques
+            </a>
+          </li>
+                  <li>
+            <a class="custom-page-link" href="https://ecomaison.com/particuliers/reparer/" title=""  target="_blank" >
+              Bonus réparation
+            </a>
+          </li>
+              </ul>
+    </div>
+      <div class="mdc_footer_linkblock_col">
+      <p class="mdc_footer_linkblock_title mdj_footer_linkblock_title">À propos</p>
+      <ul id="footer_sub_menu_3">
+                  <li>
+            <a class="custom-page-link" href="https://www.4-pieds.com/contenu/qui-sommes-nous/" title="" >
+              Qui sommes-nous ?
+            </a>
+          </li>
+                  <li>
+            <a class="custom-page-link" href="https://www.4-pieds.com/contenu/les-engagements-4-pieds/" title="" >
+              Nos engagements
+            </a>
+          </li>
+                  <li>
+            <a class="custom-page-link" href="https://magasin.4-pieds.com/" title=""  target="_blank" >
+              Nos magasins
+            </a>
+          </li>
+                  <li>
+            <a class="custom-page-link" href="https://www.avis-verifies.com/avis-clients/4-pieds.com" title=""  target="_blank" >
+              Avis client
+            </a>
+          </li>
+              </ul>
+    </div>
+  
+  <div class="mdc_footer_linkblock_av">
+    <div id="61681461-4cd3-47c2-ab8b-5dc67785107b"></div>
+    <script src="https://widgets.rr.skeepers.io/generated/0245e720-b568-47f4-35b7-371a8e0b4290/61681461-4cd3-47c2-ab8b-5dc67785107b.js" type="bfd0f53ae959a5444d7c6912-text/javascript"></script>
+  </div>
+</div>   <div class="mdc_modal mdj_modal wishlist-add-to" id="modal-wishlist-add-to" data-url="https://www.4-pieds.com/module/blockwishlist/action?action=getAllWishlist">
+    <div class="mdc_modal_background"></div>
+    <div class="wishlist-modal mdc_modal_content" tabindex="-1" role="dialog" aria-modal="true">
+    <a href="" class="mdc_modal_close mdj_modal_close">
+    </a>
+    <h3 class="modal-title">
+      Mes favoris
+    </h3>
+    <div class="modal-body">
+      <div class="mdc_create_list">
+        <h5 class="text-uppercase">
+          Créer une liste
+        </h5>
+      
+        <div class="form-group form-group-lg">
+          <input type="text" id="mdj_input_create_list" class="form-control form-control-lg" placeholder="Nom de la liste"/>
+        </div>
+
+        <button type="button" class="mdj_wishlist_new mdc_btn_primary" >
+          Créer ma liste
+        </button>
+      </div>
+
+      <h5 class="text-uppercase">
+        Selectionner une liste
+      </h5>
+      <ul id="mdj_wishlist_lists" class="mdc_wishlist_lists">
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="mdc_modal mdj_modal mdc_modal_wishlist_auth" id="mdc_modal_wishlist_auth">
+    <div class="mdc_modal_background"></div>
+    <div class="wishlist-modal mdc_modal_content" tabindex="-1" role="dialog" aria-modal="true">
+        <a href="" class="mdc_modal_close mdj_modal_close"></a>
+
+        <h3 class="modal-title">
+            Mes favoris
+        </h3>
+
+        <div class="modal-body">
+            <span>
+                Pour voir ou ajouter un produit à vos favoris, merci de bien vouloir vous connecter ou créer un compte.
+            </span>
+
+            <div class="mdc_modal_body_buttons">
+                <button type="button" class="mdc_btn_primary mdj_login_btn">
+                    Je me connecte
+                </button>
+
+                <button type="button" class="mdc_btn_primary_outline mdc_btn_primary_outline_black_hover mdj_register_btn">
+                    Je crée mon compte
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+  <div
+  class="wishlist-delete"
+      data-delete-list-url="https://www.4-pieds.com/module/blockwishlist/action?action=deleteWishlist"
+        data-delete-product-url="https://www.4-pieds.com/module/blockwishlist/action?action=deleteProductFromWishlist"
+    data-title="Retirer le produit de la liste d'envies "
+  data-title-list="Supprimer la liste d'envies"
+  data-placeholder='Le produit sera retiré de "%nameofthewishlist%".'
+  data-cancel-text="Annuler"
+  data-delete-text="Retirer"
+  data-delete-text-list="Supprimer"
+>
+  <div
+    class="wishlist-modal modal fade"
+    
+      :class="{show: !isHidden}"
+    
+    tabindex="-1"
+    role="dialog"
+    aria-modal="true"
+  >
+    <div class="modal-dialog modal-dialog-centered" role="document">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">((modalTitle))</h5>
+          <button
+            type="button"
+            class="close"
+            @click="toggleModal"
+            data-dismiss="modal"
+            aria-label="Close"
+          >
+            <span aria-hidden="true">×</span>
+          </button>
+        </div>
+        <div class="modal-body" v-if="productId">
+          <p class="modal-text">((confirmMessage))</p> 
+        </div>
+        <div class="modal-footer">
+          <button
+            type="button"
+            class="modal-cancel btn btn-secondary"
+            data-dismiss="modal"
+            @click="toggleModal"
+          >
+            ((cancelText))
+          </button>
+
+          <button
+            type="button"
+            class="btn btn-primary"
+            @click="deleteWishlist"
+          >
+            ((modalDeleteText))
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div 
+    class="modal-backdrop fade"
+    
+      :class="{in: !isHidden}"
+    
+  >
+  </div>
+</div>
+
+  <div
+  class="wishlist-create"
+  data-url="https://www.4-pieds.com/module/blockwishlist/action?action=createNewWishlist"
+  data-title="Créer une liste d'envies"
+  data-label="Nom de la liste d'envies"
+  data-placeholder="Ajouter un nom"
+  data-cancel-text="Annuler"
+  data-create-text="Créer une liste d'envies"
+  data-length-text="Le titre de la liste est trop court"
+>
+  <div
+    class="wishlist-modal modal fade"
+    
+      :class="{show: !isHidden}"
+    
+    tabindex="-1"
+    role="dialog"
+    aria-modal="true"
+  >
+    <div class="modal-dialog modal-dialog-centered" role="document">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">((title))</h5>
+          <button
+            type="button"
+            class="close"
+            @click="toggleModal"
+            data-dismiss="modal"
+            aria-label="Close"
+          >
+            <span aria-hidden="true">×</span>
+          </button>
+        </div>
+        <div class="modal-body">
+          <div class="form-group form-group-lg">
+            <label class="form-control-label" for="input2">((label))</label>
+            <input
+              type="text"
+              class="form-control form-control-lg"
+              v-model="value"
+              id="input2"
+              :placeholder="placeholder"
+            />
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button
+            type="button"
+            class="modal-cancel btn btn-secondary"
+            data-dismiss="modal"
+            @click="toggleModal"
+          >
+            ((cancelText))
+          </button>
+
+          <button
+            type="button"
+            class="btn btn-primary"
+            @click="createWishlist"
+          >
+            ((createText))
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div 
+    class="modal-backdrop fade"
+    
+      :class="{in: !isHidden}"
+    
+  >
+  </div>
+</div>
+
+  <div
+  class="wishlist-login"
+  data-login-text="Connexion"
+  data-cancel-text="Annuler"
+>
+  <div
+    class="wishlist-modal modal fade"
+    
+      :class="{show: !isHidden}"
+    
+    tabindex="-1"
+    role="dialog"
+    aria-modal="true"
+  >
+    <div class="modal-dialog modal-dialog-centered" role="document">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Connexion</h5>
+          <button
+            type="button"
+            class="close"
+            @click="toggleModal"
+            data-dismiss="modal"
+            aria-label="Close"
+          >
+            <span aria-hidden="true">×</span>
+          </button>
+        </div>
+        <div class="modal-body">
+          <p class="modal-text">Vous devez être connecté pour ajouter des produits à votre liste d'envies.</p>
+        </div>
+        <div class="modal-footer">
+          <button
+            type="button"
+            class="modal-cancel btn btn-secondary"
+            data-dismiss="modal"
+            @click="toggleModal"
+          >
+            ((cancelText))
+          </button>
+
+          <a
+            type="button"
+            class="btn btn-primary"
+            :href="prestashop.urls.pages.authentication"
+          >
+            ((loginText))
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div
+    class="modal-backdrop fade"
+    
+      :class="{in: !isHidden}"
+    
+  >
+  </div>
+</div>
+
+  <div
+    class="wishlist-toast"
+    data-rename-wishlist-text="Nom de la liste d'envies modifié !"
+    data-added-wishlist-text="Produit ajouté à la liste d'envies !"
+    data-create-wishlist-text="Liste d'envies créée !"
+    data-delete-wishlist-text="Liste d'envies supprimée !"
+    data-copy-text="Lien de partage copié !"
+    data-delete-product-text="Produit supprimé !"
+  ></div>
+<nav id="menu-float-desktop" class="no-small">
+  </nav><div class="mdc_modal mdc_modal_newsletter mdj_modal" id="modal-newsletter">
+    <div class="mdc_modal_background"></div>
+    <div class="mdc_modal_content">
+        <a href="" class="mdc_modal_close mdj_modal_close" id="mdj_close_popup_newsletter"></a>
+        <div class="mdc_modal_newsletter_content">
+            <div class="mdc_newsletter_modal_img">
+                <img src="/themes/mdweb_theme/assets/img/newsletter_image.jpg" alt="La newsletter" loading="lazy"/>
+            </div>
+            <div class="mdc_newsletter_modal_inside">
+                <h2>La newsletter</h2>
+                <p>
+                    <strong>5 % OFFERTS*</strong> dès 150 € d'achat en vous abonnant à notre newsletter 100 % déco.
+                </p>
+                <form method="POST" id="mdj_newsletter_form_dialoginsight">
+                    <input type="mail" placeholder="E-mail" class="mdj_newsletter_dialoginsight_input_email">
+                    
+                    <input type="hidden" name="place" value="popup" class="mdj_newsletter_dialoginsight_place">
+                    <label class="mdc_newsletter_tracking_consent">
+                    <input type="checkbox" class="mdj_newsletter_dialoginsight_tracking_consent" value="1">
+                    J'accepte que 4 PIEDS suive l'ouverture de mes e-mails, pour mesurer la performance et personnaliser mes contenus.
+                    </label>
+                    <input type="submit" value="Je m'inscris">
+
+                    <a href="" class="mdc_newsletter_presentation_condition mdfancy_link_offrebievenue" href="#md_offrebienvenue"></small>*Voir conditions</small></a>
+                </form>
+            </div>
+            <div class="mdc_newsletter_footer">
+                
+  <div class="block-social mdc_social_block">
+    <h4>J'aime, je m'inspire ! #4PIEDS</h4>
+    <ul>
+              <li class="facebook">
+          <span onclick="if (!window.__cfRLUnblockHandlers) return false; window.open('https://www.facebook.com/4Pieds/?locale=fr_FR', '_blank', 'noopener,noreferrer')" data-cf-modified-bfd0f53ae959a5444d7c6912-="">Facebook</span>
+        </li>
+              <li class="twitter">
+          <span onclick="if (!window.__cfRLUnblockHandlers) return false; window.open('https://twitter.com/4PIEDS', '_blank', 'noopener,noreferrer')" data-cf-modified-bfd0f53ae959a5444d7c6912-="">Twitter</span>
+        </li>
+              <li class="youtube">
+          <span onclick="if (!window.__cfRLUnblockHandlers) return false; window.open('https://www.youtube.com/@4pieds', '_blank', 'noopener,noreferrer')" data-cf-modified-bfd0f53ae959a5444d7c6912-="">YouTube</span>
+        </li>
+              <li class="pinterest">
+          <span onclick="if (!window.__cfRLUnblockHandlers) return false; window.open('https://www.pinterest.fr/4pieds/', '_blank', 'noopener,noreferrer')" data-cf-modified-bfd0f53ae959a5444d7c6912-="">Pinterest</span>
+        </li>
+              <li class="instagram">
+          <span onclick="if (!window.__cfRLUnblockHandlers) return false; window.open('https://www.instagram.com/4pieds/?hl=fr', '_blank', 'noopener,noreferrer')" data-cf-modified-bfd0f53ae959a5444d7c6912-="">Instagram</span>
+        </li>
+          </ul>
+  </div>
+
+
+            </div>
+        </div>
+    </div>
+</div><div class="mdc_modal mdj_modal" id="modal-shop">
+	<div class="mdc_modal_background"></div>
+	<div class="mdc_modal_content">
+		<a href="javascript:void(0);" class="mdc_modal_close mdj_modal_close"></a>
+		<div class="mdc_modal_form_content mdc_modal_shop">
+			<h3>4 PIEDS un réseau de magasins partout en France</h3>
+			
+			<br>
+
+			<p>Je choisis mon magasin préféré pour connaître la disponibilité des produits</p>
+
+			<form method="post" id="store-search-form">
+				<div class="mdc_input_group">
+					<div class="mdc_input_group mdc_search_store_proximity_input">
+						<label for="search_store_proximity">Merci d'indiquer votre localisation</label>
+						<input type="text" id="mdj_search_store_proximity" name="search_store_proximity" placeholder="Votre code postal ou votre ville">
+					</div>
+				</div>
+			</form>
+
+			<div id="store-loader" class="store-loader" style="display: none;">
+				<div class="spinner-border" role="status">
+					<span class="sr-only">Chargement...</span>
+				</div>
+			</div>
+
+			<div id="stores-container" class="stores-container">
+																			<div class="mdc_shop_info " data-id-store="7">
+							<div class="mdc_shop_info_text">
+								<h5 class="mb-0">
+									4 PIEDS METZ - AUGNY
+																										</h5>
+								936 rue du bois d&#039;orly<br/>
+																57685 Augny
+							</div>
+
+																								<div class="mdc_shop_info_note">
+										<p class="mdc_shop_info_strong">OUVERTURE EXCEPTIONNELLE</p>
+										<ul>
+																							<li>
+																																							<small>Mercredi 11 nov. : 10h - 13h et 14h - 18h</small>
+												</li>
+																					</ul>
+									</div>
+																							
+							<div class="mdc_shop_info_cta_main">
+								<a href="javascript:void(0);" class="mdc_shop_btn_primary btn-choose-store" data-id-store="7">
+									Je choisis
+								</a>
+								<a href="https://magasin.4-pieds.com/18-4-pieds-metz-augny" class="mdc_shop_btn_primary_outline">
+									Je découvre
+								</a>
+							</div>
+							<div class="mdc_shop_info_cta">
+								<a href="javascript:void(0);" class="mdc_shop_btn_primary btn-choose-store" data-id-store="7">
+									Je choisis
+								</a>
+								<a href="https://magasin.4-pieds.com/18-4-pieds-metz-augny" class="mdc_shop_btn_primary_outline">
+									Je découvre
+								</a>
+							</div>
+						</div>
+											<div class="mdc_shop_info " data-id-store="8">
+							<div class="mdc_shop_info_text">
+								<h5 class="mb-0">
+									4 PIEDS RENNES
+																										</h5>
+								245 rue Saint-Malo<br/>
+																35000 Rennes
+							</div>
+
+																								<div class="mdc_shop_info_note">
+										<p class="mdc_shop_info_strong">OUVERTURE EXCEPTIONNELLE</p>
+										<ul>
+																							<li>
+																																							<small>Mercredi 11 nov. : 10h - 13h et 14h - 18h</small>
+												</li>
+																					</ul>
+									</div>
+																							
+							<div class="mdc_shop_info_cta_main">
+								<a href="javascript:void(0);" class="mdc_shop_btn_primary btn-choose-store" data-id-store="8">
+									Je choisis
+								</a>
+								<a href="https://magasin.4-pieds.com/9-4-pieds-rennes" class="mdc_shop_btn_primary_outline">
+									Je découvre
+								</a>
+							</div>
+							<div class="mdc_shop_info_cta">
+								<a href="javascript:void(0);" class="mdc_shop_btn_primary btn-choose-store" data-id-store="8">
+									Je choisis
+								</a>
+								<a href="https://magasin.4-pieds.com/9-4-pieds-rennes" class="mdc_shop_btn_primary_outline">
+									Je découvre
+								</a>
+							</div>
+						</div>
+											<div class="mdc_shop_info " data-id-store="9">
+							<div class="mdc_shop_info_text">
+								<h5 class="mb-0">
+									4 PIEDS STRASBOURG
+																										</h5>
+								5 Rte de la Wantzenau<br/>
+																	Face à la jardinerie Issler<br/>
+																67550 Vendenheim
+							</div>
+
+																								<div class="mdc_shop_info_note">
+										<p class="mdc_shop_info_strong">OUVERTURE EXCEPTIONNELLE</p>
+										<ul>
+																							<li>
+																																							<small>Mercredi 11 nov. : 10h - 13h et 14h - 18h</small>
+												</li>
+																					</ul>
+									</div>
+																							
+							<div class="mdc_shop_info_cta_main">
+								<a href="javascript:void(0);" class="mdc_shop_btn_primary btn-choose-store" data-id-store="9">
+									Je choisis
+								</a>
+								<a href="https://magasin.4-pieds.com/27-4-pieds-strasbourg-vendenheim" class="mdc_shop_btn_primary_outline">
+									Je découvre
+								</a>
+							</div>
+							<div class="mdc_shop_info_cta">
+								<a href="javascript:void(0);" class="mdc_shop_btn_primary btn-choose-store" data-id-store="9">
+									Je choisis
+								</a>
+								<a href="https://magasin.4-pieds.com/27-4-pieds-strasbourg-vendenheim" class="mdc_shop_btn_primary_outline">
+									Je découvre
+								</a>
+							</div>
+						</div>
+												</div>
+
+			<div id="no-stores-message" style="display: none; text-align: center; padding: 20px;">
+				<p>Aucun magasin trouvé pour cette recherche.</p>
+			</div>
+
+			<a href="javascript:void(0);" id="show-all-stores" class="mdc_shop_see_all">
+				Voir tous nos magasins
+			</a>
+		</div>
+	</div>
+</div><div style="display:none;" id="mdfancy-contents">
+				<div id="mdfancy_offrebievenue">
+				    <span style="color:#D50032;font-family:Playfair Display;font-size:1.375rem;font-weight:800;">Conditions de l'offre</span>
+
+<span style="color:#D5B690;font-size:1rem;font-weight:700;">Offre de bienvenue</span>
+<p style="font-size:0.8rem;">Bénéficiez de 5 % de remise sur votre 1ère commande à partir de 150 € d'achat. Offre valable sur notre boutique en ligne et dans l'ensemble de nos magasins 4 PIEDS. Le code de remise est valable 10 jours à partir de la date d'inscritption.
+L'offre n'est pas applicable sur l’achat de bons cadeaux, sur les frais de transport, sur l’éco-participation et <b>non cumulable</b> avec les devis en cours, <u>codes avantages et autres promotions ou soldes en cours</u>.</p>
+<span style="font-weight:600;font-size:0.8rem;">Comment s'inscrire ?</span>
+<span style="font-size:0.8rem;">Pour vous inscrire à notre newsletter, il vous suffit de renseigner votre adresse e-mail dans l’un des formulaires d’inscription disponibles sur notre site :<ul style="font-size:0.8rem;"><li>• Dans la section « La newsletter que vous allez adorer » sur la page d’accueil ;</li><li>• Depuis la vignette « Cadeau » accessible sur tout notre site ;</li><li>• Ou en bas de page, dans la rubrique « Newsletter ».</li></ul></span>
+				</div>
+			
+				<div id="mdfancy_offreanniversaire">
+				    <span style="color:#D50032;font-family:Playfair Display;font-size:1.375rem;font-weight:800;">Conditions de l'offre</span>
+
+<span style="color:#D5B690;font-size:1rem;font-weight:700;">Offre de anniversaire</span>
+<p style="font-size:0.8rem;">Bénéficiez de 20€ de remise à partir de 150€ d'achat. Pour bénéficier de l'offre anniversaire, rendez-vous dans votre espace compte et renseignez votre date d’anniversaire pour recevoir votre code avantage quelques jours avant le jour J !
+L'offre n'est pas applicable sur l’achat de bons cadeaux, sur les frais de transport, sur l’éco-participation et <b>non cumulable</b> avec les devis en cours, <u>codes avantages et autres promotions ou soldes en cours</u>. </p>
+				</div>
+			
+				<div id="mdfancy_modeles_expo">
+				    <span style="color:#D50032;font-family:Playfair Display;font-size:1.375rem;font-weight:800;">Conditions de l'offre</span>
+
+<span style="color:#D5B690;font-size:1rem;font-weight:700;">Remise modèles Expo</span>
+<p style="font-size:0.8rem;">Offres valables du 01/09/2026 au 30/09/2026 inclus dans les magasins 4 PIEDS (hors site internet 4-pieds.com). Remises valables uniquement sur une sélection de meubles en exposition signalée en magasin et valable dans la limite des stocks disponibles. Certains modèles peuvent présenter de légères imperfections dues à leur utilisation en magasin (ex: légères rayures, etc.). Les articles sont non échangeables et non remboursables. Les références remisées peuvent être différentes entre les magasins. Le montant des remises peut également varier en fonction des magasins. L'offre est non applicable sur les frais de transport, sur l’éco-participation et non cumulable avec les devis en cours, codes avantages et autres promotions en cours. Tout achat passé en dehors de ces dates ne pourra plus bénéficier de l’offre.</p>
+
+				</div>
+			
+				<div id="mdfancy_table_octobre">
+				    <span style="color:#D50032;font-family:Playfair Display;font-size:1.375rem;font-weight:800;">Conditions de l'offre</span>
+
+<span style="color:#D5B690;font-size:1rem;font-weight:700;">Promotion d'automne</span>
+<p style="font-size:0.8rem;">Offre valable du 02/10/2026 au 19/10/2026 inclus dans les magasins 4 PIEDS et sur 4-pieds.com. Remise de -15 % sur les tables. Sur 4-pieds.com la remise est appliquée sur le produit via un prix barré. En magasin, la remise est applicable en caisse. Promotion non applicable sur l’achat de bons cadeaux, sur les articles « Les essentiels », les articles de la marque Sovet, sur les frais de transport, sur l’éco-participation et non cumulable avec les devis en cours, code avantage et autres promotions en cours. Tout achat passé en dehors de ces dates ne pourra plus bénéficier de l’offre.</p>
+				</div>
+			</div>
+<style>
+	#modal-mdfancy .mdc_modal_content {
+		height: 100vh;
+		max-height: 100vh;
+		display: flex;
+		flex-direction: column;
+	}
+	#mdfancy-modal-content {
+		overflow-y: auto;
+		flex: 1;
+		padding-top: 1rem;
+		white-space: pre-line;
+	}
+	#mdfancy-modal-content h1,
+	#mdfancy-modal-content h2,
+	#mdfancy-modal-content h3,
+	#mdfancy-modal-content h4 {
+		margin-top: 1rem;
+		margin-bottom: 0.75rem;
+		line-height: 1.3;
+	}
+	#mdfancy-modal-content p {
+		margin-bottom: 1rem;
+		line-height: 1.6;
+	}
+	#mdfancy-modal-content ul,
+	#mdfancy-modal-content ol {
+		margin-bottom: 1rem;
+		padding-left: 1.5rem;
+	}
+	#mdfancy-modal-content li {
+		margin-bottom: 0.5rem;
+		line-height: 1.5;
+	}
+	#mdfancy-modal-content br {
+		display: block;
+		margin-bottom: 0.5rem;
+		content: "";
+	}
+</style>
+<div class="mdc_modal mdj_modal" id="modal-mdfancy">
+	<div class="mdc_modal_background"></div>
+	<div class="mdc_modal_content">
+		<a href="" class="mdc_modal_close mdj_modal_close"></a>
+		<div id="mdfancy-modal-content"></div>
+	</div>
+</div>
+<script type="bfd0f53ae959a5444d7c6912-text/javascript">
+(function() {
+	'use strict';
+
+	document.addEventListener('DOMContentLoaded', function() {
+		var modal = document.getElementById('modal-mdfancy');
+		var modalContent = document.getElementById('mdfancy-modal-content');
+		var closeBtn = modal.querySelector('.mdc_modal_close');
+		var background = modal.querySelector('.mdc_modal_background');
+
+		function openModal(content) {
+			modalContent.innerHTML = content;
+			modal.classList.add('active');
+			document.body.style.overflow = 'hidden';
+		}
+
+		function closeModal(e) {
+			if (e) {
+				e.preventDefault();
+			}
+			modal.classList.remove('active');
+			document.body.style.overflow = '';
+		}
+
+		document.addEventListener('click', function(e) {
+			var target = e.target;
+
+			while (target && target !== document) {
+				if (target.classList) {
+					var classes = target.className.split(' ');
+					for (var i = 0; i < classes.length; i++) {
+						if (classes[i].indexOf('mdfancy_link_') === 0) {
+							e.preventDefault();
+
+							var trigger = classes[i].replace('mdfancy_link_', '');
+							var contentDiv = document.getElementById('mdfancy_' + trigger);
+
+							if (contentDiv) {
+								openModal(contentDiv.innerHTML);
+							}
+							return;
+						}
+					}
+				}
+				target = target.parentElement;
+			}
+		});
+
+		closeBtn.addEventListener('click', closeModal);
+		background.addEventListener('click', closeModal);
+
+		document.addEventListener('keydown', function(e) {
+			if (e.key === 'Escape' && modal.classList.contains('active')) {
+				closeModal();
+			}
+		});
+	});
+})();
+</script>
+		
+
+		</div>
+	<div class="mdc_footer_right">
+		<img class="mdc_footer_right_banner" src="https://www.4-pieds.com/themes/mdweb_theme/assets/img/footer_banner.svg" alt="Bandeau d&#039;icones de meubles" loading="lazy" height="30" width="30">
+		<img class="mdc_footer_right_banner mdc_footer_right_banner_mobile" src="https://www.4-pieds.com/themes/mdweb_theme/assets/img/footer_banner_mobile.svg" alt="Bandeau d&#039;icones de meubles" loading="lazy" height="30" width="30">
+		
+				<div class="block_newsletter mdc_footer_newsletter" id="blockEmailSubscription_displayFooterAfter">
+		<p class="mdc_footer_newsletter_title">La newsletter</p>
+		<p class="mdc_footer_newsletter_label">
+			<strong>5 % OFFERTS*</strong> 
+			dès 150 € d’achat en vous abonnant à notre newsletter 100 % déco.
+			</p>
+		<form action="https://www.4-pieds.com/sitemap.xml#blockEmailSubscription_displayFooterAfter" method="post">
+			<div class="mdc_footer_newsletter_inputs">
+				<input name="email" type="email" value="" placeholder="E-mail" required>
+
+				<input type="hidden" name="blockHookName" value="displayFooterAfter" />
+				<input type="hidden" name="action" value="0">
+			</div>
+
+			<label class="mdc_newsletter_tracking_consent">
+				<input type="checkbox" name="email_tracking_consent" value="1">
+				J'accepte que 4 PIEDS suive l'ouverture de mes e-mails, pour mesurer la performance et personnaliser mes contenus.
+			</label>
+
+			<input class="mdc_btn_primary" name="submitNewsletter" type="submit" value="Je m'inscris">
+
+
+			<a class="mdc_newsletter_condition mdfancy_link_offrebievenue" href="#md_offrebienvenue">*voir conditions</p>
+
+			
+			<div class="col-xs-12 pull-right">
+            <input type="hidden" id="captcha-box-newsletter" name="g-recaptcha-response"/>
+        <script src="https://www.google.com/recaptcha/api.js?render=6LdseiwsAAAAANgujfg8oRBJeaqtsvzK0zmaR4t6" type="bfd0f53ae959a5444d7c6912-text/javascript"></script>
+        <script type="bfd0f53ae959a5444d7c6912-text/javascript">
+            grecaptcha.ready(function () {
+                grecaptcha.execute('6LdseiwsAAAAANgujfg8oRBJeaqtsvzK0zmaR4t6', {action: 'contact'}).then(function (token) {
+                    var recaptchaResponse = document.getElementById('captcha-box-newsletter');
+                    recaptchaResponse.value = token;
+                    });
+                });
+        </script>
+    </div>
+
+
+							
+					</form>
+	</div>
+
+		
+	</div>
+</div>
+
+<div class="mdc_footer_after">
+	<a href="https://www.4-pieds.com/contenu/conditions-generales-de-vente/">Conditions générales de vente</a>
+	-
+	<a href="https://www.4-pieds.com/contenu/conditions-generales-dutilisation-galerie/">Conditions générales d'utilisation</a>
+	-
+	<a href="https://www.4-pieds.com/contenu/politique-de-confidentialite/">Politique de confidentialité</a>
+	-
+	<a href="https://www.4-pieds.com/contenu/declaration-relative-aux-cookies/">Déclaration relative aux cookies</a>
+	-
+	<a href="https://www.4-pieds.com/contenu/mentions-legales/">Mentions légales</a>
+	-
+	<a href="javascript:Didomi.preferences.show()">Paramétrer vos cookies</a>
+</div>
+
+<!-- Sticky bottom Newsletter gift & contact -->
+<div class="mdc_sticky_bottom_icons">
+	<a class="mdj_modal_trigger" href="#" data-modal-target="modal-newsletter">
+		<img src="https://www.4-pieds.com/themes/mdweb_theme/assets/img/ic_gift.svg" loading="lazy" alt="Gift Newsletter">
+	</a>
+	<a class="mdj_modal_trigger" href="#" data-modal-target="modal-contact">
+		<img src="https://www.4-pieds.com/themes/mdweb_theme/assets/img/ic_chat.svg" loading="lazy" alt="Gift Newsletter">
+	</a>
+</div>
+
+<!-- Sticky Menu -->
+<div id="sticky-menu">
+	<div class="mdc_sticky_menu_display">
+		<div id="sticky-menu-left">
+			<div class="mdc_search_input_container">
+				<form>
+					<input id="search-box" class="mdc_search_input" type="search" placeholder="Je recherche un produit">
+				</form>
+			</div>
+
+			    <nav id="menu" class="mdj_sticky_menu_display">
+        <a href="#" class="btn-menu mdc_tablet_menu_btn">
+            <span>Menu</span>
+        </a>
+        <ul class="mdc_menu_list">
+            <li class="only-small">
+                <a href="#" class="btn-menu">
+                    <span class="icon-menu"><span>menu</span></span>
+                </a>
+            </li>
+
+            <li>
+                <a href="/prix-en-baisse-1035" class="mdj_tag_menu">
+                    <span class="mdc_menu_news mdc_menu_prixbaisse">Prix en baisse</span>
+                </a>
+            </li>
+			  <li>
+                <a href="/nouveautes-produits-38" class="mdj_tag_menu">
+                    <span class="mdc_menu_news mdc_menu_nouveautes">Nouveautés</span>
+                </a>
+            </li> 
+			<li class="menu-item" data-menu="tables">
+                <a href="/table-2" onclick="if (!window.__cfRLUnblockHandlers) return false; event.preventDefault();" class="mdj_tag_menu" data-menu="tables" data-cf-modified-bfd0f53ae959a5444d7c6912-=""> 
+                    <span class="menu-item-title mdc_menu_table" data-menu="tables">Tables</span>
+                </a>
+            </li>
+            <li class="menu-item" data-menu="chaises">
+                <a href="/chaise-5" onclick="if (!window.__cfRLUnblockHandlers) return false; event.preventDefault();" class="mdj_tag_menu" data-menu="chaises" data-cf-modified-bfd0f53ae959a5444d7c6912-="">
+                    <span class="menu-item-title mdc_menu_chair" data-menu="chaises">Chaises</span>
+                </a>
+            </li>
+            <li class="menu-item" data-menu="tabourets">
+                <a href="/tabouret-3" onclick="if (!window.__cfRLUnblockHandlers) return false; event.preventDefault();" class="mdj_tag_menu" data-menu="tabourets" data-cf-modified-bfd0f53ae959a5444d7c6912-="">
+                    <span class="menu-item-title mdc_menu_stool" data-menu="tabourets">Tabourets</span>
+                </a>
+            </li>
+            <li class="menu-item" data-menu="fauteuils">
+                <a href="/fauteuil-30" onclick="if (!window.__cfRLUnblockHandlers) return false; event.preventDefault();" class="mdj_tag_menu" data-menu="fauteuils" data-cf-modified-bfd0f53ae959a5444d7c6912-="">
+                    <span class="mdc_menu_armchair" data-menu="fauteuils" >Fauteuils</span>
+                </a>  
+                <ul class="submenu">
+                    <li></li>
+                </ul>          
+            </li>
+            <li>
+                <a href="/mobilier-en-stock-398" class="mdj_tag_menu">
+                    <span class="mdc_menu_in_stock">En stock</span>
+                </a>
+            </li>  
+        </ul>
+    </nav>
+
+		</div>
+
+		<div class="mdj_sticky_search_display mdc_sticky_search_display">
+			
+			<span class="mdj_sticky_search_close mdc_sticky_search_close">X</span>
+		</div>
+
+		<div id="sticky-menu-right" class="mdc_mobile_header">
+			<nav id="desktop-menu" class="no-small mdc_header_icons_group">
+								<a href="//www.4-pieds.com/module/blockwishlist/lists" class="mdc_fav_icon">
+					<img class="mdc_icon_display_init" src="/themes/mdweb_theme/assets/img/ic_heart.svg" width="25" height="25" loading="lazy">
+					<span class="mdc_fav_notification mdc_fav_notification_empty">0</span>
+				</a>
+				<a href="https://magasin.4-pieds.com/" class="mdc_store_icon mdj_store_icon mdj_modal_trigger" data-modal-target="modal-shop">
+					<img class="mdc_icon_display_init" src="/themes/mdweb_theme/assets/img/ic_position.svg" height="25" width="25" loading="lazy">
+				</a>  
+				<a  href="#" data-menu="identification" data-modal-target="modal-connexion" class="mdc_user_icon mdj_modal_trigger  mdj_user_icon mdj_modal_account">
+										<img class="mdc_icon_display_init" src="/themes/mdweb_theme/assets/img/ic_user.svg" height="25" width="25" loading="lazy">
+				</a>
+				<a href="https://www.4-pieds.com/panier?action=show" class="mdc_cart_icon mdj_cart_icon mdj_modal_trigger"  data-modal-target="modal-cart">
+					<img class="mdc_icon_display_init" src="/themes/mdweb_theme/assets/img/ic_cart.svg" height="25" width="25" loading="lazy">
+									</a>
+			</nav>
+			<a href="#" class="btn-menu mdc_mobile_sticky_search">
+				<img src="/themes/mdweb_theme/assets/img/ic_search.svg" alt="Faire une recherche" width="20" height="25" loading="lazy">
+			</a>
+		</div>
+	</div>
+</div>
+
+
+
+<div class="mdfancy_link_offrebievenue" href="#md_offrebienvenue">
+	<div class="mdc_modal_background"></div>
+	<div class="mdc_modal_content">
+	</div>
+</div>
+
+<div class="mdc_modal mdj_modal" id="modal-cart">
+	<div class="mdc_modal_background"></div>
+	<div class="mdc_modal_content">
+		<a href="" class="mdc_modal_close mdj_modal_close"></a>
+		<h3>Mon panier</h3>
+		<div class="mdc_cart_modal_content">
+							Votre panier est vide
+					</div>
+	</div>
+</div>
+
+<div class="mdc_modal mdj_modal" id="modal-contact">
+  	<div class="mdc_modal_background"></div>
+	<div class="mdc_modal_content">
+		<a href="" class="mdc_modal_close mdj_modal_close"></a>
+		<h3>Échangez avec un conseiller</h3>
+		<div class="mdc_modal_contact_content">
+			<ul class="mdc_modal_contact_solutions">
+				<li class="mdc_modal_contact_solution">
+					<a href="tel:0299053700">
+						<img class="mdc_modal_contact_solution_logo" src="https://www.4-pieds.com/themes/mdweb_theme/assets/img/ic_contact_phone.svg" loading="lazy" alt="Discutez par téléphone">
+						<div class="mdc_modal_contact_solution_desc">
+							<h6>Discutez par téléphone</h6>
+							<p class="mdc_modal_contact_solution_detail">
+								Une question ou besoin d’aide ? Nos conseillers auront le plaisir de vous accompagner ! 
+								<br>
+								Contactez-nous au :
+								<strong>02 99 05 37 00</strong>
+								du lundi au vendredi 9h - 18h.
+								<br>
+								<span class="mdc_modal_contact_solution_detail_important">
+									Pas envie de téléphoner ? Contactez-nous par message.
+									Réponse assurée sous 48 heures ouvrées !
+								</span>
+							</p>
+						</div>
+					</a>
+				</li>
+				<li class="mdc_modal_contact_solution">
+					<a href="#" class="mdj_zendesk_trigger">
+						<img class="mdc_modal_contact_solution_logo" src="https://www.4-pieds.com/themes/mdweb_theme/assets/img/ic_contact_chat.svg" loading="lazy" alt="Chattez en direct">
+						<div class="mdc_modal_contact_solution_desc">
+							<h6>Chattez en direct</h6>
+							<p class="mdc_modal_contact_solution_detail">
+								Échangez en direct avec un conseiller. Si aucun conseiller n’est disponible, laissez un message, nous vous répondrons dans les meilleurs délais.
+							</p>
+						</div>
+					</a>
+				</li>
+								<li class="mdc_modal_contact_solution">
+					<a href="https://m.me/4PIEDS" target="_blank">
+						<img class="mdc_modal_contact_solution_logo" src="https://www.4-pieds.com/themes/mdweb_theme/assets/img/ic_contact_messenger.svg" loading="lazy" alt="Contactez-nous par Messenger">
+						<div class="mdc_modal_contact_solution_desc">
+							<h6>Contactez-nous par Messenger</h6>
+							<p class="mdc_modal_contact_solution_detail">
+								Adepte de la messagerie Facebook ? Ça tombe bien, notre équipe l’adore aussi !
+							</p>
+						</div>
+					</a>
+				</li>
+				<li class="mdc_modal_contact_solution">
+					<a href="https://wa.me/33970260836" target="_blank">
+						<img class="mdc_modal_contact_solution_logo" src="https://www.4-pieds.com/themes/mdweb_theme/assets/img/ic_contact_whatsapp.svg" loading="lazy" alt="Contactez-nous par WhatsApp">
+						<div class="mdc_modal_contact_solution_desc">
+							<h6>Contactez-nous par WhatsApp</h6>
+							<p class="mdc_modal_contact_solution_detail">
+								Avec WhatsApp, échangez facilement avec nos conseillers : envoyez vos messages et photos en toute simplicité !
+							</p>
+						</div>
+					</a>
+				</li>
+				<li class="mdc_modal_contact_solution">
+					<a href="https://www.4-pieds.com/contactez-nous">
+						<img class="mdc_modal_contact_solution_logo" src="https://www.4-pieds.com/themes/mdweb_theme/assets/img/ic_contact_mail.svg" loading="lazy" alt="Envoyez-nous un e-mail">
+						<div class="mdc_modal_contact_solution_desc">
+							<h6>Envoyez-nous un e-mail</h6>
+							<p class="mdc_modal_contact_solution_detail">
+								Avec notre formulaire de contact, envoyez votre message comme une lettre à la poste.
+							</p>
+						</div>
+					</a>
+				</li>
+			</ul>
+		</div>
+	</div>
+</div>
+
+<div class="mdc_modal mdj_modal" id="modal-connexion">
+	<div class="mdc_modal_background"></div>
+	<div class="mdc_modal_content">
+		<a href="" class="mdc_modal_close mdj_modal_close"></a>
+		<div class="mdc_modal_form_content">
+							<div class="mdc_auth_form_modal ">
+    <h3 id="modal-auth-title">Me connecter | m’inscrire</h3>
+    <p id="modal-auth-subtitle">Saisissez votre e-mail pour vous connecter, créer votre compte ou le finaliser suite à un achat ou une demande de devis effectué en magasin.</p>    
+    <form action="#" id="customer-form" class="js-customer-form" method="post">
+        <div>
+            <div class="mdc_input_group">
+                <label for="email">Votre e-mail</label>
+                <input type="email" name="email" id="mdj_input_email">
+                <span class="mdc_form_email_error"></span>
+            </div>
+        </div>
+        <footer class="form-footer text-sm-center clearfix">
+            <input type="hidden" name="submitAuth" value="1">
+            <button id="mdj_submit_auth" class="mdc_btn_primary" type="submit" class="form-control-submit">
+                Je me connecte | Je m’inscris
+            </button>
+        </footer>
+    </form>
+    
+</div>
+<div class="mdc_login_form_modal mdc_display_none">
+    <h3>Me connecter</h3>
+    <p>Saisissez votre mot de passe pour vous connecter.<p>
+
+        <form action="https://www.4-pieds.com/connexion" id="customer-form" class="js-customer-form" method="post">
+        <div>
+        
+                            
+                                            <div class="mdc_input_group">
+                            <label for="back"></label>
+                            <input type="hidden" name="back">
+        
+                                                    </div>
+                                    
+                            
+                                            <div class="mdc_input_group">
+                            <label for="email">E-mail</label>
+                            <input type="email" name="email" id="mdj_input_email_2">
+        
+                                                    </div>
+                                    
+                            
+                                        <div class="mdc_input_group field-password-policy">
+                        <label for="password">
+                            Votre mot de passe
+                            <div class="mdc_tooltip">
+                                <div class="mdc_tooltip_action">i</div>
+                                <div class="mdc_tooltip_text">
+                                    Besoin de conseils pour créer un mot de passe sécurisé ? Rendez-vous sur le site web de l’ANSSI (Agence Nationale de la Sécurité des Systèmes d’Information) : SSI.gouv.fr
+                                </div>
+                            </div>
+                        </label>
+                        <input type="password" name="password">
+                        
+
+                                            </div>
+                                    
+                    
+        <input type="hidden" name="back" value="https://www.4-pieds.com/sitemap.xml"/>
+        <div class="mdc_forgot_password mb-2">
+            <a href="https://www.4-pieds.com/recuperation-mot-de-passe" rel="nofollow">
+            Mot de passe oublié ?
+            </a>
+        </div>
+        </div>
+
+        
+        <footer class="form-footer text-sm-center clearfix">
+            <input type="hidden" name="submitLogin" value="1">
+            
+            <button id="submit-login" class="mdc_btn_primary" data-link-action="sign-in" type="submit" class="form-control-submit">
+                Je me connecte
+            </button>
+            
+        </footer>
+        
+
+    </form>
+</div>
+<div class="mdc_register_form_modal mdc_display_none">
+    <h3>Créer mon compte</h3>
+    <p>Il ne vous reste plus qu'à renseigner vos informations<p>
+    <form action="https://www.4-pieds.com/inscription" id="customer-form" class="js-customer-form" method="post">
+    <div>
+      
+                    
+                            <div class="mdc_input_group">
+                    <label for="email">Votre e-mail</label>
+                    <input list="capency_email_datalist" type="email" name="email" id="mdj_capency_email" value="">
+                    <datalist id="capency_email_datalist">
+                    </datalist>
+
+                                    </div>
+                        
+                    
+                            <div class="mdc_input_group field-password-policy">
+                    <label for="">
+                        Votre mot de passe
+                        <div class="mdc_tooltip">
+                            <div class="mdc_tooltip_action">i</div>
+                            <div class="mdc_tooltip_text">Besoin de conseils pour créer un mot de passe sécurisé ? Rendez-vous sur le site web de l’ANSSI (Agence Nationale de la Sécurité des Systèmes d’Information) : <a href="https://cyber.gouv.fr/" target="_blank"><u>SSI.gouv.fr</u></a></div>
+                        </div>
+                    </label>
+                    <input type="password" name="password">
+
+                                    </div>
+                        
+                    
+                            <div class="mdc_input_group mdc_switch mdc_switch_modal">
+                    <label class="switch">
+                        <input type="checkbox" name="is_pro" id="is_pro" class="is_pro"  value="1">
+                        <span class="slider"></span>
+                    </label>
+                    <span class="switch-label">Si vous êtes un professionnel, merci de cocher cette case</span>
+                </div>
+                 
+                        
+                    
+                            <div class="mdc_input_group mdc_radio_container">
+                    <div class="mdc_radio_container mdc_radio_container_spaced">
+                                                    <label class="mdc_radio mdc_radio_left">
+                                <input type="radio" name="id_gender" value="1" >
+                                <span class="mdc_radio_style"></span>
+                                M
+                            </label>
+                                                    <label class="mdc_radio mdc_radio_left">
+                                <input type="radio" name="id_gender" value="2" >
+                                <span class="mdc_radio_style"></span>
+                                Mme
+                            </label>
+                                            </div>
+
+                                    </div>
+                         
+                    
+                            <div class="mdc_input_group">
+                    <label for="firstname">Votre prénom</label>
+                    <input type="text" name="firstname" value="">
+
+                                    </div>
+                        
+                    
+                            <div class="mdc_input_group">
+                    <label for="lastname">Votre nom</label>
+                    <input type="text" name="lastname" value="">
+
+                                    </div>
+                        
+                    
+                            <div class="divPro" id="divPro">
+                        
+                    
+                            <div class="mdc_input_group">
+                    <label for="company">Société</label>
+                    <input type="text" name="company" value="">
+
+                                    </div>
+                        
+                    
+                            <div class="mdc_input_group">
+                    <label for="siret">Numéro de Siret ou de Siren (facultatif)</label>
+                    <input type="text" name="siret" value="">
+
+                                    </div>
+                        
+                    
+                            <div class="mdc_input_group">
+                    <label for="tva_intracom">Numéro de TVA intracommunautaire (facultatif)</label>
+                    <input type="text" name="tva_intracom" value="">
+
+                                    </div>
+                        
+                    
+                            </div>
+                        
+                    
+                          <div class="mdc_input_group mdc_checkbox_group">
+                  <div style="display: flex; align-items: flex-start; gap: 8px;">
+                      <label class="mdc_checkbox" style="flex: 1; min-width: 0;">
+                          <input type="checkbox" name="consent_email" value="1"                               data-consent-channel="email"
+                              >
+                          <span class="mdc_checkbox_style"></span>
+                          J'accepte de recevoir par e-mail les actualités 4-PIEDS (promotions, nouveautés, etc)
+                      </label>
+                                                <span class="mdc_tooltip mdc_consent_tooltip" style="display: none; flex: none; margin-top: 1px;">
+                              <span class="mdc_tooltip_action">?</span>
+                              <span class="mdc_tooltip_text" style="left: auto; right: 20px;">
+                                                                        Cette case est pré-cochée car vous êtes déjà abonné à nos communications e-mails.
+                                                                </span>
+                          </span>
+                                        </div>
+
+                                </div>
+                        
+                    
+                          <div class="mdc_input_group mdc_checkbox_group">
+                  <div style="display: flex; align-items: flex-start; gap: 8px;">
+                      <label class="mdc_checkbox" style="flex: 1; min-width: 0;">
+                          <input type="checkbox" name="consent_sms" value="1"                               data-consent-channel="sms"
+                              >
+                          <span class="mdc_checkbox_style"></span>
+                          J'accepte de recevoir par SMS les actualités 4-PIEDS (promotions, nouveautés, etc)
+                      </label>
+                                                <span class="mdc_tooltip mdc_consent_tooltip" style="display: none; flex: none; margin-top: 1px;">
+                              <span class="mdc_tooltip_action">?</span>
+                              <span class="mdc_tooltip_text" style="left: auto; right: 20px;">
+                                                                        Cette case est pré-cochée car vous êtes déjà abonné à nos communications SMS.
+                                                                </span>
+                          </span>
+                                        </div>
+
+                                </div>
+                        
+                    
+                          <div class="mdc_input_group mdc_checkbox_group">
+                  <div style="display: flex; align-items: flex-start; gap: 8px;">
+                      <label class="mdc_checkbox" style="flex: 1; min-width: 0;">
+                          <input type="checkbox" name="newsletter" value="1"                               >
+                          <span class="mdc_checkbox_style"></span>
+                          Recevoir notre newsletter<br><em>Vous pouvez vous d&eacute;sinscrire &agrave; tout moment. Vous trouverez pour cela nos informations de contact dans les conditions d&#039;utilisation du site.</em>
+                      </label>
+                                        </div>
+
+                                </div>
+                        
+                    
+                          <div class="mdc_input_group mdc_checkbox_group">
+                  <div style="display: flex; align-items: flex-start; gap: 8px;">
+                      <label class="mdc_checkbox" style="flex: 1; min-width: 0;">
+                          <input type="checkbox" name="email_tracking_consent" value="1"                               data-consent-channel="pixel">
+                          <span class="mdc_checkbox_style"></span>
+                          J'accepte que 4 PIEDS suive l'ouverture de ses e-mails.
+                      </label>
+                                                <span class="mdc_tooltip mdc_consent_tooltip" style="display: none; flex: none; margin-top: 1px;">
+                              <span class="mdc_tooltip_action">?</span>
+                              <span class="mdc_tooltip_text" style="left: auto; right: 20px;">
+                                                                        Cette case est pré-cochée car vous avez déjà accepté le suivi de nos e-mails.
+                                                                </span>
+                          </span>
+                                        </div>
+
+                                </div>
+                        
+                    
+                            <div class="mdc_input_group">
+                    <label for="phone">Votre numéro de téléphone</label>
+                    <div class="mdc_phone_container">
+                        <select name="phone_country" id="mdj_phone_country" class="mdc_phone_country_select">
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    <option value="3" >
+                                    BE
+                                </option>
+                                                            <option value="245" >
+                                    AA
+                                </option>
+                                                            <option value="8" selected>
+                                    FR
+                                </option>
+                                                            <option value="12" >
+                                    LU
+                                </option>
+                                                            <option value="19" >
+                                    CH
+                                </option>
+                                                    </select>
+                        <input type="text" name="phone" id="mdj_capency_phone" value="" class="mdc_phone_input">
+                    </div>
+
+                                    </div>
+                        
+                    
+                        
+                <div class="form-group row">
+            <input type="hidden" id="captcha-box" name="g-recaptcha-response"/>
+        <script src="https://www.google.com/recaptcha/api.js?render=6LdseiwsAAAAANgujfg8oRBJeaqtsvzK0zmaR4t6" type="bfd0f53ae959a5444d7c6912-text/javascript"></script>
+        <script type="bfd0f53ae959a5444d7c6912-text/javascript">
+            grecaptcha.ready(function () {
+                grecaptcha.execute('6LdseiwsAAAAANgujfg8oRBJeaqtsvzK0zmaR4t6', {action: 'contact'}).then(function (token) {
+                    var recaptchaResponse = document.getElementById('captcha-box');
+                    recaptchaResponse.value = token;
+                    });
+                });
+        </script>
+    </div>
+<input type="hidden" id="mdcapency_quality_code" name="mdcapency_quality_code" value="">
+      
+      <input type="hidden" name="back" value="https://www.4-pieds.com/sitemap.xml"/>
+    </div>
+  
+    
+      <footer class="form-footer clearfix mdc_customer_modal_footer">
+        <input type="hidden" name="submitCreate" value="1">
+        
+          <button id="submit-register" class="btn mdc_btn_primary form-control-submit float-xs-right" data-link-action="save-customer" type="submit">
+            Enregistrer
+          </button>
+        
+        <p class="mdc_data_privacy_notice">
+          Conformément aux dispositions de la loi du n°78-17 du 6 janvier 1978, vous disposez d'un droit d'accès, de rectification et d'opposition sur les données nominatives vous concernant. Pour plus d'informations, vous pouvez consulter notre
+          <a href="https://www.4-pieds.com/contenu/politique-de-confidentialite/" target="_blank" rel="noopener">politique de confidentialité</a>.
+        </p>
+      </footer>
+    
+  
+  </form>
+
+
+</div>					</div>
+	</div>
+</div>
+
+
+        
+      </footer>
+
+    </main>
+
+    
+      <template id="password-feedback">
+  <div
+    class="password-strength-feedback mt-1"
+    style="display: none;"
+  >
+    <div class="progress-container">
+      <div class="progress mb-1">
+        <div class="progress-bar" role="progressbar" value="50" aria-valuemin="0" aria-valuemax="100"></div>
+      </div>
+    </div>
+    <script type="bfd0f53ae959a5444d7c6912-text/javascript" class="js-hint-password">
+              {"0":"Tr\u00e8s faible","1":"Faible","2":"Moyenne","3":"Fort","4":"Tr\u00e8s fort","Straight rows of keys are easy to guess":"Les suites de touches sur le clavier sont faciles \u00e0 deviner","Short keyboard patterns are easy to guess":"Les mod\u00e8les courts sur le clavier sont faciles \u00e0 deviner.","Use a longer keyboard pattern with more turns":"Utilisez une combinaison de touches plus longue et plus complexe.","Repeats like \"aaa\" are easy to guess":"Les r\u00e9p\u00e9titions (ex. : \"aaa\") sont faciles \u00e0 deviner.","Repeats like \"abcabcabc\" are only slightly harder to guess than \"abc\"":"Les r\u00e9p\u00e9titions (ex. : \"abcabcabc\") sont seulement un peu plus difficiles \u00e0 deviner que \"abc\".","Sequences like abc or 6543 are easy to guess":"Sequences like \"abc\" or \"6543\" are easy to guess","Recent years are easy to guess":"Les ann\u00e9es r\u00e9centes sont faciles \u00e0 deviner.","Dates are often easy to guess":"Les dates sont souvent faciles \u00e0 deviner.","This is a top-10 common password":"Ce mot de passe figure parmi les 10 mots de passe les plus courants.","This is a top-100 common password":"Ce mot de passe figure parmi les 100 mots de passe les plus courants.","This is a very common password":"Ceci est un mot de passe tr\u00e8s courant.","This is similar to a commonly used password":"Ce mot de passe est similaire \u00e0 un mot de passe couramment utilis\u00e9.","A word by itself is easy to guess":"Un mot seul est facile \u00e0 deviner.","Names and surnames by themselves are easy to guess":"Les noms et les surnoms seuls sont faciles \u00e0 deviner.","Common names and surnames are easy to guess":"Les noms et les pr\u00e9noms courants sont faciles \u00e0 deviner.","Use a few words, avoid common phrases":"Utilisez quelques mots, \u00e9vitez les phrases courantes.","No need for symbols, digits, or uppercase letters":"Pas besoin de symboles, de chiffres ou de majuscules.","Avoid repeated words and characters":"\u00c9viter de r\u00e9p\u00e9ter les mots et les caract\u00e8res.","Avoid sequences":"\u00c9viter les s\u00e9quences.","Avoid recent years":"\u00c9vitez les ann\u00e9es r\u00e9centes.","Avoid years that are associated with you":"\u00c9vitez les ann\u00e9es qui vous sont associ\u00e9es.","Avoid dates and years that are associated with you":"\u00c9vitez les dates et les ann\u00e9es qui vous sont associ\u00e9es.","Capitalization doesn't help very much":"Les majuscules ne sont pas tr\u00e8s utiles.","All-uppercase is almost as easy to guess as all-lowercase":"Un mot de passe tout en majuscules est presque aussi facile \u00e0 deviner qu'un mot de passe tout en minuscules.","Reversed words aren't much harder to guess":"Les mots invers\u00e9s ne sont pas beaucoup plus difficiles \u00e0 deviner.","Predictable substitutions like '@' instead of 'a' don't help very much":"Predictable substitutions like \"@\" instead of \"a\" don't help very much","Add another word or two. Uncommon words are better.":"Ajoutez un autre mot ou deux. Pr\u00e9f\u00e9rez les mots peu courants."}
+          </script>
+
+    <div class="password-strength-text"></div>
+    <div class="password-requirements">
+      <p class="password-requirements-length" data-translation="Entrez un mot de passe entre %s et %s caractères.">
+        <i class="material-icons">check_circle</i>
+        <span></span>
+      </p>
+      <p class="password-requirements-score" data-translation="Le score minimum doit être: %s.">
+        <i class="material-icons">check_circle</i>
+        <span></span>
+      </p>
+    </div>
+  </div>
+</template>
+        <script type="bfd0f53ae959a5444d7c6912-text/javascript" src="https://www.4-pieds.com/themes/mdweb_theme/assets/cache/bottom-e3f0e01953.js"></script>
+
+
+
+<script type="bfd0f53ae959a5444d7c6912-text/javascript">
+  (function(d, id) {
+    if (!window.flowbox) { var f = function () { f.q.push(arguments); }; f.q = []; window.flowbox = f; }
+    if (d.getElementById(id)) {return;}
+    var s = d.createElement('script'), fjs = d.scripts[d.scripts.length - 1]; s.id = id; s.async = true;
+    s.src = 'https://connect.getflowbox.com/flowbox.js';
+    fjs.parentNode.insertBefore(s, fjs);
+  })(document, 'flowbox-js-embed');
+</script>
+
+
+    
+
+    
+      
+    
+  <script src="/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js" data-cf-settings="bfd0f53ae959a5444d7c6912-|49" defer></script></body>
+
+</html>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- This is the parent sitemap linking to additional sitemaps for products, collections and pages as shown below. The sitemap can not be edited manually, but is kept up to date in real time. -->
+  <sitemap>
+    <loc>https://dimehouse.fr/sitemap_agentic_discovery.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://dimehouse.fr/sitemap_products_1.xml?from=7950023000258&amp;to=7976815788226</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://dimehouse.fr/sitemap_products_2.xml?from=7976817721538&amp;to=7991167811778</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://dimehouse.fr/sitemap_products_3.xml?from=7991167844546&amp;to=14930673664376</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://dimehouse.fr/sitemap_products_4.xml?from=14930673729912&amp;to=15023355658616</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://dimehouse.fr/sitemap_products_5.xml?from=15023355789688&amp;to=15073426506104</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://dimehouse.fr/sitemap_pages_1.xml?from=105710944450&amp;to=689871585656</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://dimehouse.fr/sitemap_collections_1.xml?from=303533260994&amp;to=671853511032</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://dimehouse.fr/sitemap_blogs_1.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://dimehouse.fr/sitemap_articles_1.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://dimehouse.fr/sitemap_metaobject_pages_1.xml</loc>
+  </sitemap>
+</sitemapindex>

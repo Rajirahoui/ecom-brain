@@ -1,0 +1,487 @@
+{
+ "domaine": "chaisier.fr",
+ "collecte": "2026-11-11T13:55:31.873Z",
+ "total_annonce": 50,
+ "avis": [
+  {
+   "id": "6adfd262be3486a815276e79",
+   "note": 5,
+   "titre": "Satisfait",
+   "texte": "J'ai acheté à ce vendeur deux chaises en bois dont je suis très content. C'est de la bonne qualité et le produit est arrivé rapidement. Je recommande.",
+   "date": "2026-10-27T00:21:22.000Z",
+   "experience": "2026-09-07T00:00:00.000Z",
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "6ac7bad8338eaece68ba8f8b",
+   "note": 5,
+   "titre": "excellent service commercial",
+   "texte": "excellent service commercial, très beaux produits, envoi soigné, grande classe, à conseiller sans réserve.",
+   "date": "2026-10-08T17:46:32.000Z",
+   "experience": "2026-10-08T00:00:00.000Z",
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "6aa02bb0e516553b00e8dcce",
+   "note": 5,
+   "titre": "Réactivité et disponibilité ",
+   "texte": "Je suis ravie de ma table et de mes chaises, les conseils de Clarisse m’ont été profitables, la qualité est au rendez-vous, je recommande 👍",
+   "date": "2026-09-08T17:37:20.000Z",
+   "experience": "2026-07-10T00:00:00.000Z",
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "6a4e1c9e24975332d67c23d8",
+   "note": 5,
+   "titre": "Super   magasin  ",
+   "texte": "Excellent magasin avec un très beau choix de chaises. Un grand merci à Clarisse pour son accueil, sa gentillesse et son professionnalisme. Elle a pris le temps de me conseiller et de m’aider à trouver la chaise idéale selon mes besoins. Son sourire et sa disponibilité ont rendu mon expérience d’achat très agréable. Je recommande ce magasin sans hésiter !\nGuillaume.   ",
+   "date": "2026-07-08T11:47:10.000Z",
+   "experience": "2026-07-02T00:00:00.000Z",
+   "pays": "FR",
+   "reponse": "Bonjour Monsieur Muratore, merci beaucoup pour ce retour sur votre expérience dans notre magasin Chaisier à Andrézieux-Bouthéon, ce fut un plaisir de vous accompagner dans votre projet, et à bientôt nous l'espérons pour de nouvelles réalisations !"
+  },
+  {
+   "id": "6a4e0f1ce2d4d3aca58ee9cf",
+   "note": 5,
+   "titre": "Chaisier",
+   "texte": "Les vendeurs sont au top : gentils, professionnels et de très bon conseil. Le matériel est également d’excellente qualité. Je recommande sans hésiter !",
+   "date": "2026-07-08T10:49:32.000Z",
+   "experience": "2026-07-08T00:00:00.000Z",
+   "pays": "FR",
+   "reponse": "Bonjour Monsieur Mathevet, merci beaucoup pour ce bel avis, nous espérons vous retrouver bientôt pour de nouveaux projets sur Chaisier.fr !"
+  },
+  {
+   "id": "6a4d46c678d24ad5e3ea4013",
+   "note": 1,
+   "titre": "déconseille fortement de commander sur…",
+   "texte": "déconseille fortement de commander sur ce site. J’ai demandé l’annulation de ma commande n° Z9HQ25JTU il y a maintenant 5 jours et je n’ai absolument aucune nouvelle de leur part. Le service client est totalement inexistant, cela s'apparente à une véritable arnaque.\nNe vous faites pas avoir et ne commandez surtout pas chez eux. Devant ce manque total de professionnalisme et de transparence, je vais saisir sans plus attendre les juridictions nécessaires afin de faire valoir mes droits et obtenir l’annulation ainsi que le remboursement de ma commande. À fuir !",
+   "date": "2026-07-07T20:34:46.000Z",
+   "experience": "2026-07-02T00:00:00.000Z",
+   "pays": "FR",
+   "reponse": "Bonjour Madame Azemar,\n\nVous nous avez adressé une demande de remboursement le Samedi 04/07/26 et avez reçu une confirmation d'annulation de notre part le 08/07/26, sachant que nous sommes fermé le dimanche et lundi matin.\n\nUn délai de traitement peut être nécessaire pour les demandes d’annulation reçues durant cette période. Nous vous remercions de votre compréhension.\n\nPour toute demande urgente ou pour obtenir une confirmation plus rapide, notre équipe reste joignable par téléphone au 04 77 10 08 57 pendant nos horaires d’ouverture.\n\nNous vous confirmons que votre commande a bien été annulée et que le remboursement a été effectué via PayPal ce jour.\n\nLa satisfaction de nos clients et la qualité de nos échanges sont au cœur de nos priorités. Nous restons à votre disposition pour toute question complémentaire.\n\nCordialement,\nL’équipe du Chaisier"
+  },
+  {
+   "id": "69aff98e2dca56e633b1d817",
+   "note": 5,
+   "titre": "Que dire",
+   "texte": "Que dire, sinon que tout est bien pour l'instant, réponse aux mails, livraison précise, produit de qualité, personnellement j'ai commandé ce produit très confortable.\nJe recommande.\n  \t\t\t\t \t\t\tCHAISE DE SALLE À MANGER CONTEMPORAINE MARGOT - Coloris Tissu : VERT",
+   "date": "2026-03-10T12:59:26.000Z",
+   "experience": "2026-03-09T00:00:00.000Z",
+   "pays": "FR",
+   "reponse": "Bonjour Monsieur Noel, merci beaucoup pour ce retour d'expérience avec nous, nous sommes ravis que votre mobilier vous apporte satisfaction et espérons vous retrouver bientôt pour de nouveau projets sur Chaisier.fr !"
+  },
+  {
+   "id": "69160629bfd23e61464934bb",
+   "note": 5,
+   "titre": "J'ai fais l'achat de six chaises…",
+   "texte": "J'ai fais l'achat de six chaises régences en merisier et je ne suis pas déçu ! C'est la deuxième fois que je commande avec ce revendeur et tout c'est bien déroulé",
+   "date": "2025-11-13T18:24:09.000Z",
+   "experience": "2025-10-15T00:00:00.000Z",
+   "pays": "FR",
+   "reponse": "Bonjour Monsieur Murot, merci énormément pour ce bel avis et votre fidélité, votre satisfaction compte beaucoup pour nous, à très bientôt nous l'espérons sur Chaisier.fr !"
+  },
+  {
+   "id": "68fb189ad5f365986654bf0d",
+   "note": 1,
+   "titre": "Transport nul",
+   "texte": "Transport nul. Il opte pour un créneau de livraison à la journée, alors que c'est possible de choisir l'option demie journée. Certes un peu plus chère, mais ça permet au client de ne pas se bloquer une journée entière. Ne transmettent pas votre numéro de téléphone au transporteur,  le moindre souci pour livrer; le camion repart avec votre colis et vous êtes bon pour vous rebloquer une nouvelle journée à attendre.\nJ'attends toujours leur ressenti sur mon expérience, je suis curieux de savoir si pour eux c'est normal cette manière de faire.\nOn parle d'une commande à 1500€",
+   "date": "2025-10-24T08:11:38.000Z",
+   "experience": "2025-10-24T00:00:00.000Z",
+   "pays": "FR",
+   "reponse": "Bonjour Monsieur Baradel,\n\nNous sommes sincèrement désolés d'apprendre que votre expérience sur Chaisier.fr n'ait pas été à la hauteur de vos attentes. Cependant, il nous semble important de clarifier certains points.\n\nTout d'abord, il est bien indiqué de manière claire sur notre site que les livraisons s'effectuent sur rendez-vous, à la journée, et en bas de l'immeuble, conformément à l'option que vous avez choisie. Nous vous avons également proposé une autre solution, certes plus onéreuse, mais qui semblait mieux correspondre à vos besoins, livraison sur horaires précis, à l'étage dans la pièce de votre choix, et que vous n'avez pas retenue.\n\nConcernant le numéro de téléphone, il est vrai qu'il n'avait pas été communiqué lors de la commande. Toutefois, dès que nous l'avons reçu de votre part, nous avons immédiatement transmis l'information au livreur afin de faciliter la livraison.\n\nSoyez assuré que nous mettons tout en œuvre pour offrir à nos clients une expérience aussi agréable et fluide que possible, et nous regrettons que cela n'ait pas été le cas dans votre situation.\n\nCordialement,\nL'équipe du Chaisier"
+  },
+  {
+   "id": "68d95cd5b237db6d165169cc",
+   "note": 5,
+   "titre": "Parfait ",
+   "texte": "Très belles chaises qui complètent parfaitement à ma salle à manger. J’ai attendu deux mois et demi pour les recevoir mais cela valait « le coup ». Sans le chaisier je n’aurais jamais trouvé de si belles chaises.\n",
+   "date": "2025-09-28T18:05:41.000Z",
+   "experience": "2025-09-20T00:00:00.000Z",
+   "pays": "FR",
+   "reponse": "Bonjour, merci beaucoup pour ces cinq étoiles et cet avis positif, nous sommes ravis que vos chaises vous apportent satisfaction ! Au plaisir de vous assister sur de futurs projets !\nL'équipe du Chaisier"
+  },
+  {
+   "id": "68779e45bb68e57f882a2f9d",
+   "note": 5,
+   "titre": "Je recommande ! Bonne expérience de A à Z",
+   "texte": "J’ai vraiment adoré mon expérience avec le chaisier. La sélection est vraiment top, hyper personnalisable (les articles que j’ai sélectionnés sont fabriqués en France !!!). Le catalogue est très complet j’ai pu commander pour plusieurs pièces de la maison sans problème, tout était très rapide. \n\nLe service client est vraiment professionnel, merci à la jeune fille qui a fait le suivi de ma commande, elle a rendu le tout vraiment fluide! \n\nJe recommande ",
+   "date": "2025-07-16T14:42:45.000Z",
+   "experience": "2025-06-19T00:00:00.000Z",
+   "pays": "CA",
+   "reponse": "Bonjour Madame Mébarkia, merci beaucoup pour ce bel avis ! Au plaisir de vous retrouver pour de nouveaux projets sur Chaisier.fr !"
+  },
+  {
+   "id": "68619a5680a62f2336db2445",
+   "note": 5,
+   "titre": "Parfait !",
+   "texte": "De bon conseil, excellent service, je recommande !",
+   "date": "2025-06-29T21:56:06.000Z",
+   "experience": "2025-06-27T00:00:00.000Z",
+   "pays": "FR",
+   "reponse": "Bonjour,\nMerci beaucoup pour votre retour ! Nous sommes ravis que nos conseils et notre service aient été à la hauteur de vos attentes.\nUn grand merci également pour votre recommandation, cela compte beaucoup pour nous.\nAu plaisir de vous accompagner à nouveau !"
+  },
+  {
+   "id": "6861611285c3bfce0c0a2f2a",
+   "note": 5,
+   "titre": "Achat de deux fauteuils",
+   "texte": "Achat de deux fauteuils, très bon accueil en magasin ou j’ai reçu de précieux conseils pour m’aider à choisir. L’équipe est très agréable et réactive aux demandes, les délais ont été respectés, la marchandise est arrivée en bon état et correspondait à mon achat je suis ravie !\nJe recommande fortement. ",
+   "date": "2025-06-29T17:51:46.000Z",
+   "experience": "2025-06-27T00:00:00.000Z",
+   "pays": "FR",
+   "reponse": "Bonjour,\nUn grand merci pour votre retour si positif ! Nous sommes ravis d’apprendre que votre expérience en magasin et l’accompagnement de notre équipe vous ont pleinement satisfaite.\nSavoir que vous êtes ravie de vos fauteuils est notre plus belle récompense.\nMerci également pour votre recommandation, cela nous touche beaucoup.\nAu plaisir de vous revoir pour de futurs projets !"
+  },
+  {
+   "id": "685fe77f2c494bcbf9723751",
+   "note": 5,
+   "titre": "J’ai commander récemment un ensemble de…",
+   "texte": "J’ai commander récemment un ensemble de table et 8 chaises sur le chaisier.fr \nPersonnel de très bon conseil, les produits ont été livrés rapidement et en parfait état. Je recommande fortement ce magasin ",
+   "date": "2025-06-28T15:00:47.000Z",
+   "experience": "2025-06-24T00:00:00.000Z",
+   "pays": "FR",
+   "reponse": "Bonjour Juliette,\nMerci pour votre avis, cela nous va droit au cœur !\nNous espérons pouvoir vous accompagner à nouveau pour de futurs projets !"
+  },
+  {
+   "id": "685fb320bd006e47c4aa63c5",
+   "note": 5,
+   "titre": "Nous avons récemment commandé un…",
+   "texte": "Nous avons récemment commandé un ensemble pour le jardin. La personne du magasin était charmante et nous a précieusement orienté vers cette gamme de produits. Les meubles sont arrivés en avance sur les délais annoncés et la qualité du mobilier est vraiment remarquable. Je repasserai commande chez eux. ",
+   "date": "2025-06-28T11:17:20.000Z",
+   "experience": "2025-06-20T00:00:00.000Z",
+   "pays": "FR",
+   "reponse": "Bonjour Madame Voute,\nMerci beaucoup d'avoir pris le temps de partager votre expérience. Nous sommes ravis que votre mobilier vous convienne!\nAu plaisir de vous retrouver bientôt sur Chaisier.fr."
+  },
+  {
+   "id": "685c54e726b7f4c8eb8c376e",
+   "note": 1,
+   "titre": "Assez décue en règle générale",
+   "texte": "Assez décue. Commande très longue à livrer et la qualité et le maintient des tables commandées n'est pas à la hauteur de nos attentes. Aucune possibilité de retour donc c'est soit ça plait soit débrouillez vous avec c'est écrit sur le site :(",
+   "date": "2025-06-25T21:58:31.000Z",
+   "experience": "2025-06-20T00:00:00.000Z",
+   "pays": "FR",
+   "reponse": "Bonjour Madame Glemot,\n\nNous vous remercions pour votre message et sommes sincèrement désolés que votre expérience n’ait pas été à la hauteur de vos attentes. Chez Le Chaisier, nous mettons un point d’honneur à accompagner au mieux chacun de nos clients, en veillant à fournir toutes les informations nécessaires avant l’achat.\n\nC’est pourquoi les délais de fabrication, les matériaux ainsi que la provenance de nos produits sont précisés dans chaque fiche article. De même, les éléments liés à la personnalisation sont clairement indiqués, avec la mention :\n« Produit personnalisable fabriqué selon vos choix de coloris et de taille. Ni repris, ni échangé. »\nNos produits étant réalisés à la commande selon les préférences de chaque client, il n’est malheureusement pas possible pour nos fabricants d’accepter les retours sur ces pièces uniques.\n\nNous avons fait de notre mieux pour répondre rapidement à vos différentes demandes, que ce soit concernant la livraison ou les éventuelles modifications souhaitées. Si, malgré tout, vous avez rencontré un souci de fabrication ou un défaut, n’hésitez pas à nous contacter : notre équipe SAV se tient à votre disposition pour trouver une solution adaptée.\n\nEnfin, nous comprenons parfaitement que certains clients recherchent des produits disponibles immédiatement et échangeables. Dans ce cas, notre boutique, qui privilégie le travail sur mesure et la fabrication à la demande, ne répond peut-être pas aux besoins les plus urgents.\n\nNotre priorité reste votre satisfaction, et nous restons bien entendu disponibles pour toute question ou demande de conseil en amont d’un futur achat.\n\nBien cordialement,\nL’équipe du Chaisier"
+  },
+  {
+   "id": "6771b8bc0e5e9c67ee5e5158",
+   "note": 2,
+   "titre": "Produit conforme mais livraison lamentable ",
+   "texte": "Produit conforme , mais société de livraison Geodis , catastrophique +++++\nRDV non respecté, annulé sans voir prévenu , insulte les personnes qui réceptionnent les livraisons \nNon seulement ne dépose pas le produit sur le devant de porte , mais demande l’ aide d’ une jeune fille pour déplacer le meuble \nA fuir ++++\nDommage pour le marchand ",
+   "date": "2024-12-29T23:01:48.000Z",
+   "experience": "2024-12-10T00:00:00.000Z",
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nMerci pour votre retour. Nous sommes ravis que le produit corresponde à vos attentes. Cependant, nous regrettons sincèrement que votre expérience avec la société de livraison Geodis n'ait pas été à la hauteur.\n\nNous souhaitons souligner que nous n'avons pas été informés de cette situation. Afin de mieux comprendre ce qui s'est passé, nous vous invitons à nous contacter avec votre nom et numéro de commande, ce qui nous permettra de retracer votre achat et de transmettre votre commentaire au service concerné, GEODIS.\n\nBien que nous n'ayons aucune influence directe sur les services de livraison, nous comprenons parfaitement votre mécontentement. Cependant, nous tenons à préciser que cet avis négatif ne concerne pas le travail que nous fournissons sur Chaisier.fr, mais plutôt le comportement d'un livreur de la société de transport, ce qui ne reflète en rien la qualité de notre service.\nCordialement, L'équipe du Chaisier"
+  },
+  {
+   "id": "662fc80762e43a549a3655a3",
+   "note": 5,
+   "titre": "Service satisfaisant",
+   "texte": "Produit (petite table) conforme au descriptif, livré rapidement et en bon état.",
+   "date": "2024-04-29T18:17:12.000Z",
+   "experience": "2024-04-29T00:00:00.000Z",
+   "pays": "FR",
+   "reponse": "Bonjour, un grand merci pour ces cinq étoiles ! À bientôt sur Chaisier.fr\nL'équipe Chaisier.fr"
+  },
+  {
+   "id": "659e4f4a9e1202b49691ca5c",
+   "note": 4,
+   "titre": "très professionel",
+   "texte": "j'ai acheté des chaises ref bakita en polypropylène \nà réception elles présentaient des taches de fabrication\nles chaises m'ont été reprises et j'ai pu choisir un nouveau modèle\néquipes professionnelles et commerçantes\nbon accueil et bon suivi je recommande",
+   "date": "2024-01-10T10:03:22.000Z",
+   "experience": "2023-12-10T00:00:00.000Z",
+   "pays": "FR",
+   "reponse": "Bonjour Mr Largeron, nous faisons toujours notre maximum afin de satisfaire notre clientèle en lui proposant des solutions! \nNous vous remercions pour votre avis! Très belle journée et à bientôt sur Chaisier.fr\nL'équipe Chaisier.fr"
+  },
+  {
+   "id": "654f5d2dafdd4e2adf8b86b9",
+   "note": 5,
+   "titre": "Très bonne relations et services ",
+   "texte": "Nous sommes très contents d'avoir commandé des sièges au Chaisier\nBonne relation, bon service et qualité des produits au top \nA recommander sans hesiter",
+   "date": "2023-11-11T12:53:33.000Z",
+   "experience": "2023-10-05T00:00:00.000Z",
+   "pays": "FR",
+   "reponse": "Bonjour Christian, nous vous remercions pour ce chaleureux avis! Nous faisons le maximum afin d'être à l'écoutes et de satisfaire notre clientèle! Au plaisir de vous revoir sur Chaisier.fr !\nL'équipe Chaisier.fr"
+  },
+  {
+   "id": "642014c880c0674000dc4ad7",
+   "note": 3,
+   "titre": "Le 23/03/2023 j'ai commandé des chaises…",
+   "texte": "Le 23/03/2023 j'ai commandé des chaises bois rustique valaisanne. Le prix est correct, la structure bois est nickel en revanche le paillage est à peine moyen : gros paillage, tension et finition douteuses, le dessous est un peu brouillon. Par contre livraison super sonique le 25/03/2023, difficile de faire mieux.",
+   "date": "2023-03-26T11:47:52.000Z",
+   "experience": "2023-03-23T00:00:00.000Z",
+   "pays": "FR",
+   "reponse": "Bonjour, nous vous remercions pour votre remarque constructive! En espérant que votre commande vous apporte tout de même satisfaction! À bientôt sur Chaisier.fr\nL'équipe Chaisier.fr "
+  },
+  {
+   "id": "63884ef8b84cc27618fca2ec",
+   "note": 5,
+   "titre": "Excellent conseils prix corrects. Délai de livraison conforme au délai annoncé. Tout esst parfait. Je recommande !!!",
+   "texte": "Excellent conseils. Prix corrects. Livraison conforme aux délais donnés. Je recommande !!!",
+   "date": "2022-12-01T08:51:36.000Z",
+   "experience": "2022-11-24T00:00:00.000Z",
+   "pays": "FR",
+   "reponse": "Bonjour Chrystelle! Nous sommes ravis que votre expérience chez nous vous donne entière satisfaction! À bientôt sur Chaisier.fr !"
+  },
+  {
+   "id": "6387941a252cba2c02e8f400",
+   "note": 5,
+   "titre": "Rapide efficace",
+   "texte": "Rapide efficace",
+   "date": "2022-11-30T19:34:18.000Z",
+   "experience": "2022-11-22T00:00:00.000Z",
+   "pays": "FR",
+   "reponse": "Bonjour, nous vous remercions pour votre avis ! À bientôt sur Chaisier.fr !"
+  },
+  {
+   "id": "6356d7a7276a7fd30bd95c1c",
+   "note": 5,
+   "titre": "Expérience réussie",
+   "texte": "Disponible au téléphone pour nous renseigner et très agréable.\nLivraison très rapide et sans souci avec DPD.",
+   "date": "2022-10-24T20:21:27.000Z",
+   "experience": "2022-10-20T00:00:00.000Z",
+   "pays": "FR",
+   "reponse": "Bonjour, merci beaucoup pour votre avis ! Au plaisir de vous revoir bientôt sur Chaisier.fr !"
+  },
+  {
+   "id": "635690eb276a7fd30bd9076e",
+   "note": 5,
+   "titre": "OKOK",
+   "texte": "les chaises correspondent à ce que je voulais",
+   "date": "2022-10-24T15:19:39.000Z",
+   "experience": "2022-10-01T00:00:00.000Z",
+   "pays": "FR",
+   "reponse": "Bonjour, merci beaucoup pour votre avis, nous sommes ravis que les chaises vous conviennent !\nBien cordialement, L'équipe du Chaisier"
+  },
+  {
+   "id": "6353935b8056669a30a805a0",
+   "note": 5,
+   "titre": "Tres bon produit de bonne qualité",
+   "texte": "Tres bon produit de bonne qualité livré dans les délais et bien emballé. Chaises faciles à monter.\nNous avons été très satisfaits de ce premier achat et n'hésiterons pas à recommander si besoin.",
+   "date": "2022-10-22T08:53:15.000Z",
+   "experience": "2022-07-18T00:00:00.000Z",
+   "pays": "FR",
+   "reponse": "Bonjour, merci beaucoup pour ce bel avis, au plaisir également de vous retrouver à nouveau sur Chaisier.fr ! "
+  },
+  {
+   "id": "63530c59276a7fd30bd71bea",
+   "note": 5,
+   "titre": "Ravie",
+   "texte": "Ravie des chaises qui sont arrivées plus tôt que prévu",
+   "date": "2022-10-21T23:17:13.000Z",
+   "experience": "2022-08-18T00:00:00.000Z",
+   "pays": "FR",
+   "reponse": "Bonjour, nous faisons toujours notre maximum pour que vos commandes vous arrivent au plus vite, merci beaucoup pour votre avis ! \nBien cordialement, L'équipe du Chaisier"
+  },
+  {
+   "id": "6352a3a2276a7fd30bd6b481",
+   "note": 5,
+   "titre": "Commande parfaitement exécutée",
+   "texte": "Commande parfaitement exécutée, transport rapide.\nBonne qualité des chaises de salle à manger Valaisanne 48. Accueil sympathique du commercial.\nA recommander",
+   "date": "2022-10-21T15:50:26.000Z",
+   "experience": "2022-07-21T00:00:00.000Z",
+   "pays": "FR",
+   "reponse": "Bonjour, merci beaucoup pour cet avis qui nous fait chaud au coeur, au plaisir de vous retrouver bientôt sur Chaisier.fr ! "
+  },
+  {
+   "id": "63529b398056669a30a76e91",
+   "note": 5,
+   "titre": "Très satisfait de la qualité et la…",
+   "texte": "Très satisfait de la qualité et la finition des chaises\nLe délai a été respecté et tout était bien emballé \nFournisseur a recommander",
+   "date": "2022-10-21T15:14:33.000Z",
+   "experience": "2022-07-13T00:00:00.000Z",
+   "pays": "FR",
+   "reponse": "Bonjour, un grand merci pour cet avis, à très bientôt nous l'espérons sur Chaisier.fr !"
+  },
+  {
+   "id": "635170f78056669a30a6948e",
+   "note": 2,
+   "titre": "j'ai commandé des chaises le 16/07",
+   "texte": "j'ai commandé des chaises le 16/07, avec un délai de livraison de 5 à 6 semaines.Ma carte bleue a été débitée le jour même.A ce jour , toujours pas livré.Suite à deux mails de relance, on m'a annoncé qu'on me tiendrait au courant, mais rien.C'est dommage car les produits présentés sont excellent, mais je me demande toujours quand je serai livré.",
+   "date": "2022-10-20T18:01:59.000Z",
+   "experience": "2022-10-20T00:00:00.000Z",
+   "pays": "FR",
+   "reponse": "Bonjour Monsieur, vos chaises vous ont été expédiées avec un peu de retard et nous nous en excusons. Notre fabricant a fermé pour tout le mois d'aout et n'à repris son activité que la première semaine de septembre. Nous avons eu du mal à obtenir une réponse quant à la date de livraison, ce qui explique nos retours tardifs à vos mails. Nous sommes cependant heureux que vous ayez reçu votre commande et espérons que les chaises sont à la hauteurs de vos attentes. \nEn nous excusant pour les désagréments engendrés et en vous remerciant pour votre patience, \nBien cordialement, L'équipe du Chaisier"
+  },
+  {
+   "id": "62372d6b924ebaa0caf171af",
+   "note": 2,
+   "titre": "Très bien servi rapide et très jolies…",
+   "texte": "Très bien servi rapide et très jolies chaises seul défaut elles ont toutes 10 cm qui ne sont pas poncées et vernies \nCertainement l’endroit de l’accroche je peux vous envoyer une photo si vous me contacter. \nMr PETIT Yvon 5 route de la cardinauderie 16230 Mansle \nTel 06 07 30 22 67",
+   "date": "2022-03-20T13:34:35.000Z",
+   "experience": "2022-03-20T00:00:00.000Z",
+   "pays": "FR",
+   "reponse": "Bonjour Mr Petit, nous vous avons contacté afin de régler ce problème. Nous vous avons proposé un échange des chaises, solution que malheureusement vous avez refusé. Vous avez bénéficiez lors de votre commande initiale d'une remise de 15% ainsi que de la livraison offerte. Nous ne pouvons malheureusement pas vous accorder de remise supplémentaire.\nEn nous excusant pour les désagréments engendrés, \nL'équipe du Chaisier"
+  },
+  {
+   "id": "6234d28c924ebaa0caf036d4",
+   "note": 5,
+   "titre": "Produit à priori de qualité et délai…",
+   "texte": "Produit à priori de qualité et délai respecté.",
+   "date": "2022-03-18T18:42:20.000Z",
+   "experience": "2022-03-18T00:00:00.000Z",
+   "pays": "FR",
+   "reponse": "Bonjour, merci beaucoup pour cet avis ! A très bientôt nous l'espérons !\nL'équipe du Chaisier"
+  },
+  {
+   "id": "6233466d924ebaa0caeef0e8",
+   "note": 5,
+   "titre": "juste parfait",
+   "texte": "juste parfait",
+   "date": "2022-03-17T14:32:13.000Z",
+   "experience": "2022-03-17T00:00:00.000Z",
+   "pays": "FR",
+   "reponse": "Bonjour, merci beaucoup pour ces belles étoiles et ce commentaire, nous essayons toujours de faire au mieux pour que nos clients soient satisfait ! A bientôt sur Chaisier.fr !"
+  },
+  {
+   "id": "622d96740e5829d9e2a61d1a",
+   "note": 5,
+   "titre": "Bonjour",
+   "texte": "Bonjour, suis arrivé pas sur de ce que je voulais pour mon salon , je suis reparti avec une table pas vu et des chaises d’excellentes qualités merci pour vos conseils top des que les autres projets aboutissent et je cours chez vous !!!!",
+   "date": "2022-03-13T07:00:04.000Z",
+   "experience": "2022-02-16T00:00:00.000Z",
+   "pays": "FR",
+   "reponse": "Bonjour, merci beaucoup pour votre retour sur votre expérience magasin à Andrézieux-Bouthéon ! Nous faisons notre possible pour orienter nos clients au mieux, à très bientôt nous l'espérons !\nL'équipe du Chaisier"
+  },
+  {
+   "id": "6210abc0441cb9c2473dc472",
+   "note": 5,
+   "titre": "Commande expédiée des qu’elle a été…",
+   "texte": "Commande expédiée des qu’elle a été disponible chez le fabriquant, petit soucis à la livraison( un pied cassé), produit immédiatement remplacé sans frais en 24h, excellente réactivité et communication",
+   "date": "2022-02-19T08:35:12.000Z",
+   "experience": "2022-02-19T00:00:00.000Z",
+   "pays": "FR",
+   "reponse": "Bonjour Monsieur Grizon, merci beaucoup pour cet avis ! En espérant vous revoir bientôt sur Chaisier.fr :)"
+  },
+  {
+   "id": "61c42e9b9f60695a25fe0f35",
+   "note": 5,
+   "titre": "Parfait de la commande à la livraison…",
+   "texte": "Parfait de la commande à la livraison avec un produit de qualité d'une esthétique rare.",
+   "date": "2021-12-23T08:08:59.000Z",
+   "experience": "2021-12-23T00:00:00.000Z",
+   "pays": "FR",
+   "reponse": "Bonjour, merci beaucoup pour ce bel avis ! Nous sommes ravis que votre expérience sur Chaisier.fr vous ai apportée satisfaction, à très bientôt nous l'espérons sur Chaisier.fr !"
+  },
+  {
+   "id": "61c1a2629f60695a25fbb53a",
+   "note": 4,
+   "titre": "Article conforme a la commande",
+   "texte": "Article conforme a la commande. Article bien protégé lors de la livraison. Livraison pas très rapide, 6 semaines minimum.",
+   "date": "2021-12-21T09:46:10.000Z",
+   "experience": "2021-12-21T00:00:00.000Z",
+   "pays": "FR",
+   "reponse": "Bonjour, effectivement nous proposons des meubles personnalisables, fabriqués selon vos choix de couleurs et de dimensions. Chaque commande est réalisée sur demande et vous retrouvez les délais de fabrications sur chacune de nos fiches produits. Ces délais sont souvent compris entre 4 et 6 semaines. Nous sommes ravis que votre achat vous apporte satisfaction, à très bientôt sur Chaisier.fr ! \nBien cordialement,\nL'équipe du Chaisier"
+  },
+  {
+   "id": "61c0e3c49f60695a25fb442c",
+   "note": 4,
+   "titre": "Entreprise à recommander",
+   "texte": "le chaisier m a donne entiere satisfaction.                                         la livraison a ete tres rapide.                                                    facilite de paiement.                                                                          marchandise conforme a la commande.                            je conseillerai le chaisier aux amis.                                          Mr ATTAL",
+   "date": "2021-12-20T20:12:52.000Z",
+   "experience": "2021-10-11T00:00:00.000Z",
+   "pays": "FR",
+   "reponse": "Bonjour Monsieur Attal, merci pour votre avis Le Chaisier, en espérant vous revoir bientôt ! \nBien cordialement,\nL'équipe du Chaisier"
+  },
+  {
+   "id": "61c0bf3e0430e828ebd93b96",
+   "note": 5,
+   "titre": "Commande conforme à nos attente",
+   "texte": "Commande conforme à nos attentes. Délai respecté",
+   "date": "2021-12-20T17:37:02.000Z",
+   "experience": "2021-10-20T00:00:00.000Z",
+   "pays": "FR",
+   "reponse": "Bonjour Madame Zago, merci pour votre avis Le Chaisier ! \nBien cordialement,\nL'équipe du Chaisier"
+  },
+  {
+   "id": "61c0bddb0430e828ebd93905",
+   "note": 5,
+   "titre": "Tabourets",
+   "texte": "Très bons meubles, beaux tabourets.",
+   "date": "2021-12-20T17:31:07.000Z",
+   "experience": "2021-12-20T00:00:00.000Z",
+   "pays": "FR",
+   "reponse": "Bonjour, merci pour votre avis, à bientôt sur Chaisier.fr !\nBien cordialement,\nL'équipe du Chaisier"
+  },
+  {
+   "id": "61c0b2e69f60695a25faf71f",
+   "note": 5,
+   "titre": "Très bonne prestation",
+   "texte": "Ras. Chaise de qualité livrée dans les délais bien emballée",
+   "date": "2021-12-20T16:44:22.000Z",
+   "experience": "2021-12-20T00:00:00.000Z",
+   "pays": "FR",
+   "reponse": "Bonjour Monsieur Chenard, merci beaucoup d'avoir pris le temps de partager votre avis ! À bientôt nous l'espérons !\nBien cordialement,\nL'équipe Chaisier.fr"
+  },
+  {
+   "id": "61c0b1170430e828ebd9226d",
+   "note": 5,
+   "titre": "Réactif",
+   "texte": "Réactif. Produit d excellente facture. Délai respecté. Que du bonheur.... C est tellement rare de nos jours que cela mérite d être souligné. \nUne mention particulière pour le livreur également.",
+   "date": "2021-12-20T16:36:39.000Z",
+   "experience": "2021-12-20T00:00:00.000Z",
+   "pays": "FR",
+   "reponse": "Bonjour Monsieur Robert, merci beaucoup pour cet avis ! Nous tâchons toujours de faire au mieux pour satisfaire nos clients, nous ne manquerons pas de faire passer le mot à la compagnie de transport ! À bientôt nous l'espérons !\nBien cordialement,\nL'équipe Chaisier.fr"
+  },
+  {
+   "id": "61bdb93c0430e828ebd6f180",
+   "note": 5,
+   "titre": "parfait",
+   "texte": "parfait, rien à dire, livraison comme prévue, chaise conforme à la description",
+   "date": "2021-12-18T10:34:36.000Z",
+   "experience": "2021-12-18T00:00:00.000Z",
+   "pays": "FR",
+   "reponse": "Bonjour Madame Bard, merci beaucoup pour votre avis, en espérant vous revoir bientôt !\nBien cordialement, \nL'équipe Chaisier.fr\n"
+  },
+  {
+   "id": "61bb7e490430e828ebd53bcf",
+   "note": 5,
+   "titre": "GLOBALEMENT SATISFAITS DU CHAISIER",
+   "texte": "Nous avons pour la première fois fait un achat chez le CHAISIER.\nDélai respecté, livraison correspondant parfaitement à notre commande. Nous n'hésitons pas à vous conseiller. C'est ce que nous avons fait auprès de Mme THOMAS NATHALIE qui a fait le même achat que nous.",
+   "date": "2021-12-16T17:58:33.000Z",
+   "experience": "2021-12-16T00:00:00.000Z",
+   "pays": "FR",
+   "reponse": "Bonjour Monsieur, merci beaucoup d'avoir pris le temps de partager votre expérience ainsi que pour la recommandation ! En espérant vous revoir bientôt chez nous,\nBien cordialement,\nL'équipe Chaisier.fr"
+  },
+  {
+   "id": "61bb70959f60695a25f6fae8",
+   "note": 5,
+   "titre": "Grand professionnalisme et surtout bien…",
+   "texte": "Grand professionnalisme et surtout bien servi top chaise \"Valentinette\" 👍👍",
+   "date": "2021-12-16T17:00:05.000Z",
+   "experience": "2021-12-16T00:00:00.000Z",
+   "pays": "FR",
+   "reponse": "Bonjour Monsieur Roland, un grand merci pour votre avis ! \nBien cordialement, \nL'équipe Chaisier.fr"
+  },
+  {
+   "id": "61bb03149f60695a25f666e8",
+   "note": 5,
+   "titre": "Très satisfaite des produit et du…",
+   "texte": "Très satisfaite des produit et du Service",
+   "date": "2021-12-16T09:12:52.000Z",
+   "experience": "2021-12-16T00:00:00.000Z",
+   "pays": "FR",
+   "reponse": "Bonjour Madame Ohayon, merci pour ce commentaire, c'est avec plaisir que nous vous accueillerons de nouveau sur Chaisier.fr ! \nBien cordialement,\nL'équipe Chaisier.fr"
+  },
+  {
+   "id": "612f5de7cc0087e8ef6af9d1",
+   "note": 2,
+   "titre": "Matériel non conforme",
+   "texte": "J'ai reçu une table angles droits alors que la commande était stipulée angles arrondis délais 4 semaines, après réclamation on me retourne un plateau avec angles arrondis après 2 semaines, mais celle ci n'a pas de fixation sous plateau. Il faut récupérer la fixation sur l'ancien plateau et la remonter sur le nouveau (moins épais) avec des vis envoyées sans explication... Il n'y avait aucun schéma de montage, ce qui fait que le pied n'était pas dans le même axe. Je trouve que celle ci est très chère payée pour un travail incomplet, le fixation aurait dû être installée comme pour une table livrée complète. Ce n'est pas au client de jouer les menuisiers!!!!!",
+   "date": "2021-09-01T11:03:03.000Z",
+   "experience": "2021-09-01T00:00:00.000Z",
+   "pays": "FR",
+   "reponse": "Bonjour Monsieur Lemarié, avant tout nous tenons à nous excuser pour cet expérience qui n'est pas représentative du service que nous tachons d'apporter à nos clients. Une faute de référence s'est glissée dans votre commande, ce qui explique la forme non conforme du premier plateau reçu. Nous travaillons sur un système de mobilier personnalisable, ce qui entraine forcément un délais de fabrication, nous avons tâché de le raccourcir au maximum afin que cette erreur soit réparée au plus rapide. Nous avons transmis au fabricant votre remarque par rapport à la fixation du plateau et sur l'absence de notice dans les pièces de SAV afin que cet incident ne se reproduise plus.\nEn nous excusant pour la gène occasionnée, \nBien cordialement,\nL'équipe Chaisier.fr"
+  },
+  {
+   "id": "602b550f679d9708b4d77836",
+   "note": 3,
+   "titre": "A l'évidence ce site a des difficultés…",
+   "texte": "A l'évidence ce site a des difficultés de délais avec ses fournisseurs. Pour ma part commande le 06/11/20, délais 6 s soit avant noël. Malgré plusieurs relances commande reçue le 09/02/2021 (réponses à mes demandes). Ce que je reproche c'est de ne pas annoncer les délais réels avant la commande, l'excuse du COVID est bidon. Dommage car communication rapide avant la cde, reçu 2 échantillons pour coloris (à renvoyer bien sur).\nLes 6 chaises LIZA sont de très bonne qualité et très belles, un bémol l'assise aurait mérité une épaisseur. un peu supérieure.",
+   "date": "2021-02-16T05:15:59.000Z",
+   "experience": "2021-02-16T00:00:00.000Z",
+   "pays": "FR",
+   "reponse": "Bonjour Mr Roussel, avant tout nous tenons à nous excuser pour ces délais anormalement long. Nous tâchons d'être à jour sur les délais de fabrications que nous annonçons à nos client, mais parfois les fabricants eux-mêmes ne nous tiennent pas toujours informés. Cette année a été particulièrement difficile avec de nombreux manquent de matières premières qui ont fortement impacté la production de nos fournisseurs. Malgré ce désagrément, nous sommes heureux que les chaises LIZA vous apportent satisfaction. Nous ferons également remonter votre remarque quant à l'assise.\nBien cordialement,\nL'équipe Chaisier.fr"
+  }
+ ]
+}

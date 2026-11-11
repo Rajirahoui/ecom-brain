@@ -1,0 +1,11 @@
+import { createRequire } from 'node:module';
+const require = createRequire('C:/Users/redle/.claude/tools/chatgpt-auto/node_modules/');
+const { chromium } = require('playwright-core');
+const b = await chromium.connectOverCDP('http://127.0.0.1:9251');
+const ctx = b.contexts()[0];
+console.log('onglets:', ctx.pages().map(p => p.url().slice(0, 70)));
+const page = await ctx.newPage();
+await page.goto('https://www.amazon.fr/', { waitUntil: 'domcontentloaded', timeout: 60000 });
+await new Promise(r => setTimeout(r, 2500));
+console.log('compte:', await page.evaluate(() => document.querySelector('#nav-link-accountList-nav-line-1')?.innerText || document.title));
+await page.close(); await b.close();
