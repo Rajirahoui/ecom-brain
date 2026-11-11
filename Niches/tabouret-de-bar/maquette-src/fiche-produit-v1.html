@@ -99,17 +99,20 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .opt{margin-top:12px}
 .opt .lib{font-size:13px;margin-bottom:6px}
 .opt .lib b{font-weight:700}
-.coul{display:flex;gap:10px}
-.coul button{width:44px;height:44px;border-radius:4px;overflow:hidden;border:1px solid var(--trait);padding:2px}
-.coul button[aria-pressed="true"]{border:2px solid var(--noir)}
-.coul img{width:100%;height:100%;object-fit:cover;border-radius:2px}
+/* Pastilles de couleur : zone cliquable 44 px, rond de couleur 30 px, anneau noir sur la couleur choisie */
+.coul{display:flex;gap:4px;margin-left:-7px}
+.coul button{width:44px;height:44px;border-radius:50%;padding:0;display:flex;align-items:center;justify-content:center}
+.coul i{width:30px;height:30px;border-radius:50%;display:block;box-shadow:inset 0 0 0 1px rgba(0,0,0,.15)}
+.coul button[aria-pressed="true"] i{box-shadow:0 0 0 2px var(--blanc),0 0 0 3.5px var(--noir)}
+.duo{display:flex;gap:24px;flex-wrap:nowrap}
 .choix{display:flex;gap:10px;flex-wrap:wrap}
-.choix button{min-height:44px;padding:0 18px;border:1px solid var(--trait);border-radius:4px;font-size:14px;font-weight:600}
+.choix button{min-height:44px;padding:0 12px;border:1px solid var(--trait);border-radius:4px;font-size:14px;font-weight:600}
 .choix button[aria-pressed="true"]{border:2px solid var(--noir)}
+.choix .court{display:none}
 .conseil{display:flex;gap:8px;align-items:center;font-size:13px;margin-top:8px;background:var(--creme);padding:8px 12px;border-radius:4px}
 .conseil a{text-decoration:underline;font-weight:600;white-space:nowrap;padding:12px 0;margin:-12px 0;display:inline-block}
-.livraison{display:flex;gap:10px;align-items:flex-start;margin-top:12px;font-size:12px}
-.livraison b{font-size:13px;text-decoration:underline;font-weight:600}
+.message{display:flex;gap:8px;align-items:center;margin-top:12px;font-size:13px}
+.message .ico{width:20px;height:20px}
 .ajouter{width:100%;margin-top:12px;min-height:52px;font-size:16px}
 .paiements{display:flex;gap:6px;justify-content:center;margin-top:10px}
 .paiements span{border:1px solid var(--trait);border-radius:3px;padding:2px 6px;font-size:10px}
@@ -136,6 +139,35 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   .vignettes img{width:100%;height:100%;object-fit:cover}
   .achat{position:static;padding:8px 16px 0}
   .dims{gap:10px;justify-content:space-between}
+}
+/* ===== Mobile : ligne de flottaison (La Meute) =====
+   1er écran = 1re photo + titre + prix + puces ; bouton atteint presque sans défiler. */
+@media (max-width:767px){
+  .ariane{display:none}
+  .galerie img{aspect-ratio:auto;height:280px}
+  .vignettes{padding:6px 12px}
+  .vignettes button{flex:0 0 44px;height:44px}
+  .achat{padding-top:4px}
+  .ach-avis{font-size:11px}
+  .ach-nom{font-size:21px;margin-top:0;line-height:1.15}
+  .achat h1{font-size:14.5px;line-height:1.35}
+  .prix{margin-top:6px}
+  .prix b{font-size:24px}
+  .prix span{font-size:13px}
+  .ecopart{margin-top:0}
+  .puces{margin-top:8px;gap:2px;font-size:13px}
+  .puces .ico{width:18px;height:18px}
+  .message{margin-top:8px;font-size:12px}
+  .dims{display:none}
+  .opt{margin-top:8px}
+  .opt .lib{margin-bottom:2px;font-size:12.5px}
+  .duo{gap:14px;flex-wrap:nowrap}
+  .choix{gap:6px;flex-wrap:nowrap}
+  .choix button{padding:0 12px}
+  .choix .long{display:none}
+  .choix .court{display:inline}
+  .conseil{background:none;padding:0;margin-top:4px;font-size:12px}
+  .ajouter{margin-top:10px}
 }
 
 /* ===== 02 « Vous hésitez sur la hauteur d'assise ? » (MP) ===== */
@@ -362,17 +394,19 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
     <p class="ach-nom">Henrik</p>
     <h1>Tabouret de bar Henrik, assise 65 cm, simili cuir marron (lot de 2)</h1>
 
-    <div class="prix"><b id="prix-haut">119 €</b><span>le lot de 2 · 59,50 € le tabouret</span></div>
+    <div class="prix"><b id="prix-haut">119 €</b><span>lot de 2 · 59,50 € l'unité</span></div>
     <p class="ecopart">dont éco-participation : <span class="ph">[à calculer]</span></p>
-
 
     <!-- 4 puces (La Meute : 4 idéal, icône devant, 1 ligne sur mobile, la 1re = promesse + objection n° 1) -->
     <ul class="puces">
-      <li><svg class="ico"><use href="#i-assise"/></svg>Assise de 65 cm mesurée : pour plan de 87 à 95 cm</li>
+      <li><svg class="ico"><use href="#i-assise"/></svg>Assise de 65 cm mesurée : plan de 87 à 95 cm</li>
       <li><svg class="ico"><use href="#i-dos"/></svg>Dossier + repose-pieds : on y mange tous les jours</li>
       <li><svg class="ico"><use href="#i-goutte"/></svg>Simili cuir : un coup d'éponge suffit</li>
       <li><svg class="ico"><use href="#i-cle"/></svg>Monté en <span class="ph">[10]</span> min, outils fournis</li>
     </ul>
+
+    <!-- Petit message avant les variantes (La Meute) : délai décomposé, pas de date estimée -->
+    <p class="message"><svg class="ico"><use href="#i-camion"/></svg><span><b>Livraison offerte</b> · expédiée sous 2 jours ouvrés, livrée en 2 à 4 jours <span class="ph">[à confirmer]</span></span></p>
 
     <div class="dims">
       <div><svg class="ico"><use href="#i-assise"/></svg><span>Assise<b>65 cm</b></span></div>
@@ -381,36 +415,36 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
       <div><svg class="ico"><use href="#i-prof"/></svg><span>Profondeur<b>42,5 cm</b></span></div>
     </div>
 
+    <!-- Couleur en pastilles (La Meute : « variantes en pastilles ») -->
     <div class="opt">
-      <p class="lib">Couleur : <b>Marron cognac</b></p>
+      <p class="lib">Couleur : <b id="c-choisie">Marron cognac</b></p>
       <div class="coul">
-        <button aria-pressed="true" aria-label="Marron cognac"><img src="https://www.maisonpavane.com/cdn/shop/files/chaise-de-bar-henrik-encuir-synthetique-marron.jpg?width=120" alt=""></button>
-        <button aria-pressed="false" aria-label="Camel doré"><img src="https://www.maisonpavane.com/cdn/shop/files/chaise-de-bar-henrik-en-cuir-synthetique-camel-65-cm.jpg?width=120" alt=""></button>
-        <button aria-pressed="false" aria-label="Gris anthracite"><img src="https://www.maisonpavane.com/cdn/shop/files/chaise-pour-ilot-central-henrik-synthetique-grise-noire-65-cm.jpg?width=120" alt=""></button>
-        <button aria-pressed="false" aria-label="Marron vintage"><img src="https://www.maisonpavane.com/cdn/shop/files/malrik-chaise-marron-effet-veilli_1.jpg?width=120" alt=""></button>
+        <button aria-pressed="true" aria-label="Marron cognac"><i style="background:#5b3926"></i></button>
+        <button aria-pressed="false" aria-label="Camel doré"><i style="background:#a8703f"></i></button>
+        <button aria-pressed="false" aria-label="Gris anthracite"><i style="background:#3a3c3f"></i></button>
+        <button aria-pressed="false" aria-label="Marron vintage"><i style="background:#7d5a42"></i></button>
       </div>
     </div>
 
-    <div class="opt">
-      <p class="lib">Hauteur d'assise : <b id="h-choisie">65 cm</b></p>
-      <div class="choix" data-groupe="h">
-        <button aria-pressed="true" data-v="65 cm" data-plan="87 à 95 cm">65 cm</button>
-        <button aria-pressed="false" data-v="75 cm" data-plan="100 à 110 cm">75 cm</button>
+    <!-- Hauteur et quantité côte à côte sur mobile, pour remonter le bouton -->
+    <div class="duo">
+      <div class="opt">
+        <p class="lib">Hauteur d'assise : <b id="h-choisie">65 cm</b></p>
+        <div class="choix" data-groupe="h">
+          <button aria-pressed="true" data-v="65 cm" data-plan="87 à 95 cm">65 cm</button>
+          <button aria-pressed="false" data-v="75 cm" data-plan="100 à 110 cm">75 cm</button>
+        </div>
       </div>
-      <p class="conseil">Pour un plan de <b id="h-plan">87 à 95 cm</b> de haut. <a href="#hauteur">Vérifier ma hauteur</a></p>
-    </div>
-
-    <div class="opt">
-      <p class="lib">Quantité : <b id="q-choisie">Lot de 2</b></p>
-      <div class="choix" data-groupe="q">
-        <button aria-pressed="false" data-v="À l'unité" data-prix="65 €">À l'unité</button>
-        <button aria-pressed="true" data-v="Lot de 2" data-prix="119 €">Lot de 2</button>
-        <button aria-pressed="false" data-v="Lot de 4" data-prix="229 €">Lot de 4</button>
+      <div class="opt">
+        <p class="lib">Quantité : <b id="q-choisie">Lot de 2</b></p>
+        <div class="choix" data-groupe="q">
+          <button aria-pressed="false" data-v="À l'unité" data-prix="65 €"><span class="long">À l'unité</span><span class="court">×1</span></button>
+          <button aria-pressed="true" data-v="Lot de 2" data-prix="119 €"><span class="long">Lot de 2</span><span class="court">×2</span></button>
+          <button aria-pressed="false" data-v="Lot de 4" data-prix="229 €"><span class="long">Lot de 4</span><span class="court">×4</span></button>
+        </div>
       </div>
     </div>
-
-    <!-- Délai décomposé plutôt qu'une date (La Meute : pas de date estimée si la livraison dépasse 2-3 jours) -->
-    <div class="livraison"><svg class="ico"><use href="#i-camion"/></svg><div><b>Livraison offerte</b><br>Expédiée sous 2 jours ouvrés, livrée en 2 à 4 jours <span class="ph">[à confirmer]</span></div></div>
+    <p class="conseil">Pour un plan de <b id="h-plan">87 à 95 cm</b> de haut. <a href="#hauteur">Vérifier ma hauteur</a></p>
 
     <!-- Un seul bouton, noir (La Meute) -->
     <button class="btn btn-noir ajouter" id="btn-ajouter">Ajouter au panier · <span id="prix-btn">119 €</span></button>
@@ -638,10 +672,8 @@ document.querySelectorAll('.coul button').forEach(function(b){
 });
 // Barre d'achat collante : visible quand le bouton principal est sorti de l'écran par le haut
 var btn=document.getElementById('btn-ajouter'),bar=document.getElementById('collante');
-// Ordinateur : la barre apparaît une fois le bouton dépassé (MP). Mobile : visible dès l'arrivée tant que le vrai bouton
-// n'est pas à l'écran, pour qu'on puisse acheter sans défiler (La Meute).
-var mobile=window.matchMedia('(max-width:767px)');
-new IntersectionObserver(function(e){var hors=!e[0].isIntersecting&&(mobile.matches||e[0].boundingClientRect.top<0);bar.classList.toggle('visible',hors);bar.setAttribute('aria-hidden',hors?'false':'true');}).observe(btn);
+// La barre apparaît seulement une fois le vrai bouton dépassé (La Meute 1/4 00:22:59, MP), sur ordinateur comme sur mobile.
+new IntersectionObserver(function(e){var hors=!e[0].isIntersecting&&e[0].boundingClientRect.top<0;bar.classList.toggle('visible',hors);bar.setAttribute('aria-hidden',hors?'false':'true');}).observe(btn);
 // Galerie mobile : flèches
 function glisser(s){var g=document.getElementById('galerie');g.scrollBy({left:s*g.clientWidth,behavior:'smooth'});}
 document.querySelectorAll('.vignettes button').forEach(function(v,i){v.addEventListener('click',function(){var g=document.getElementById('galerie');g.scrollTo({left:i*g.clientWidth,behavior:'smooth'});});});
