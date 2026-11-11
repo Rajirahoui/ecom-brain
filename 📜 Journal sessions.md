@@ -8,6 +8,28 @@ updated: 2026-11-11
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-11] — Store n°4 « Le Tabouret de Bar » configuré comme Estrora et Tildane (OVH + Shopify, PC Windows)
+
+**Contexte.** Raji a créé la boutique `nkzpcw-1y.myshopify.com`, le Gmail `tabouretofficial@gmail.com` et le domaine `le-tabouret-de-bar.com` (OVH). Consigne : « tout créer comme Estrora ou le site de chien ». Pilotage par un Chrome debug dédié (port 9260, profil `~/.claude/pw-shopify-profile`), où Raji s'est connecté.
+
+**Fait.**
+- **OVH, e-mail** : redirection `contact@le-tabouret-de-bar.com` vers `tabouretofficial@gmail.com`, sans copie conservée. Testée : le mail de vérification Shopify est arrivé dans le Gmail.
+- **OVH, DNS** (zone importée en mode textuel) : `A @` 23.227.38.65 ; `A www` et `TXT www "3|welcome"` supprimés ; `CNAME www` vers `shops.myshopify.com.` ; `_dmarc` `v=DMARC1; p=none` ; les 6 CNAME d'envoi Shopify (`mailerxq6`, `xq6._domainkey`, `xq62._domainkey`, `mailer8zv`, `pdk1/pdk2._domainkey.mailer8zv`). MX et SPF OVH gardés. Propagation vérifiée par DNS-over-HTTPS.
+- **Shopify, domaine** : `le-tabouret-de-bar.com` connecté et principal, HTTPS actif, `www` redirigé en 301. Authentification du domaine d'envoi : « Propagation en cours », elle passera seule à « Authentifié ».
+- **Shopify, Général** : nom « Le Tabouret de Bar », e-mail de la boutique `contact@le-tabouret-de-bar.com` **vérifié**, téléphone 0467079575.
+- **Marché** : « France » renommé « France & Belgique », Belgique ajoutée. Une seule option : « Livraison offerte », 0 €, sans minimum, 2 à 4 jours ouvrés. Standard (7,99 €, offerte dès 65 €) et Express (10,99 €) ont été remplacées ou supprimées. Raji confirme : la livraison est gratuite dans tous les pays livrés.
+- **Emplacement** : « Le Tabouret de Bar — Liège », Rue des Eburons 66, Boîte 01, 4000 Liège, +32 467 07 95 75. L'autocomplétion avait mis « 1000 Bruxelles », c'est corrigé.
+- **Textes légaux** : repris des textes en ligne d'estrora.com (version « politiques », la plus récente). Remplacements : Estrora par Le Tabouret de Bar (« au/du Tabouret de Bar » pour les contractions), et estrora.com par le-tabouret-de-bar.com, adresse contact@ comprise. Écarts voulus : les deux paragraphes Klaviyo et la section « Avis clients » de la confidentialité sont retirés (ni Klaviyo ni avis sur ce store) ; l'article 2 des CGV devient générique ; la ligne en double « 4000 Liège France, Belgique » est retirée. BCE, TVA et médiateur restent absents, comme sur Estrora.
+- **Pages (7, visibles)** : contact (déjà là, remplie), mentions-legales, conditions-generales-de-vente, conditions-de-service, politique-de-confidentialite, politique-d-expedition, politique-de-retour-et-remboursement. Contenu vérifié au caractère près.
+- **Politiques publiées (6)** : retour et remboursement, confidentialité (gestion automatique coupée), conditions de service, expédition, coordonnées, mention légale. Même texte que les pages.
+- **Menu du pied de page** : Rechercher, Nous contacter, Politique d'expédition, Retours et remboursement, CGV, Conditions de service, Politique de confidentialité, Mentions légales (ordre du pied d'Estrora).
+- **Accès API** : sur demande de Raji, app Dev Dashboard « Claude API Tabouret de Bar » avec toutes les portées (177 demandées, 102 accordées par l'Admin API), installée sur la boutique. Jeton `client_credentials` de 24 h. Identifiants dans `~/.shopify-tabouret.env` sur le PC Windows, hors vault.
+- **Contrôlés** : français par défaut et publié, EUR, bandeau cookies actif sur le marché, vitrine sous mot de passe (302 vers `/password`).
+
+**Pas touché, par consigne** : carte bancaire, pièce d'identité, Shopify Payments, forfait.
+
+**Reste.** BRIEF NICHE (marque, angle, offre), produit, thème. Les délais de livraison (2 jours puis 2 à 4 jours) sont ceux d'Estrora : à revoir quand le fournisseur des tabourets sera connu. Un tabouret est lourd, le transport peut être plus long.
+
 ## [2026-11-11] — Tabouret de bar : persona et verbatims, sémantique des 59 pages du méga menu (PC Windows, Raji absent)
 
 **Contexte.** Demande de Raji : récolter la sémantique (la nôtre et celle des concurrents), faire l'analyse du persona avec le verbatim client (Amazon, Reddit, forums, Trustpilot des concurrents, surtout Monde du Tabouret), puis sélectionner le meilleur selon la formation. Chrome de débogage neuf sur le port 9251 (profil `pw-tabouret-profile`, VPN France), compte Amazon de Raji connecté dedans.
