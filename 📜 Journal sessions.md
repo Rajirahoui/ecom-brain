@@ -8,6 +8,14 @@ updated: 2026-11-11
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-11] — le-sac-chat : lien payant pas acheté, solde e-Referer toujours 15 € (soir)
+
+- **Tâche confiée** : backlink-paye seul, ouverte par le robot à 19h41 en arrière-plan (`screen robot-claude`). Le témoin du 10-11 (21h00) avait passé ses 20 h. Écart de 23 jours depuis le dernier lien (dxefrance.fr, 19-10), maximum de 9 jours dépassé.
+- **e-Referer** : `/bo/exchange-order` lu en lecture seule par le Chrome du robot (port 9444). Session encore ouverte, pas de reconnexion. 26 commandes, toutes « Accepté et publié », aucune « Expiré » : rien à remplacer.
+- **Solde réel : 15,00 €**, sous le plancher de 18 €. Pas d'achat moins cher, pas de rechargement. Témoin `~/.claude/lesacchat/solde-ereferer-insuffisant.txt` réécrit : `2026-11-11 15,00 EUR`. Relevé ajouté à la recette netlinking du vault Obsidian Google. Sorties : `~/.claude/lesacchat/ereferer-sorties/2026-11-11/`.
+- **Compteurs** : novembre 0/5, semaine 0/2. Aucune dépense, aucun registre d'achat touché.
+- **Prochaine étape** : Raji recharge le compte e-Referer. Le robot reconfiera le lien après les 20 h du témoin (pas avant le 12-11 vers 15h45).
+
 ## [2026-11-11] — Store n°4 « Le Tabouret de Bar » configuré comme Estrora et Tildane (OVH + Shopify, PC Windows)
 
 **Contexte.** Raji a créé la boutique `nkzpcw-1y.myshopify.com`, le Gmail `tabouretofficial@gmail.com` et le domaine `le-tabouret-de-bar.com` (OVH). Consigne : « tout créer comme Estrora ou le site de chien ». Pilotage par un Chrome debug dédié (port 9260, profil `~/.claude/pw-shopify-profile`), où Raji s'est connecté.
