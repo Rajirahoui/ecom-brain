@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tabourets de bar à la bonne hauteur | Le Tabouret de Bar — maquette v1</title>
+<meta name="description" content="Maquette de la page d'accueil. Photos provisoires empruntées aux concurrents (Monde du Tabouret, Maison Pavane), à remplacer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* ===== Tokens — palette A (Kave pur), 3 couleurs ===== */
+:root{
+  --blanc:#FFFFFF; --creme:#F2F1E7; --noir:#171717;
+  --texte-2:rgba(23,23,23,.72);   /* 6,5:1 sur blanc, 5,8:1 sur crème */
+  --trait:rgba(23,23,23,.14);
+  --font:'Hanken Grotesk',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --page:1440px; --gouttiere:48px;
+  --section:96px;               /* respiration entre sections, ordinateur */
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+@media (max-width:767px){ :root{ --gouttiere:20px; --section:56px; } }
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--font);font-size:16px;line-height:1.5;color:var(--noir);background:var(--blanc);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--noir);outline-offset:3px}
+.wrap{max-width:var(--page);margin:0 auto;padding:0 var(--gouttiere)}
+.sec{padding:var(--section) 0}
+.creme{background:var(--creme)}
+.label{font-size:13px;letter-spacing:.08em;text-transform:uppercase;font-weight:500}
+.h2{font-size:clamp(28px,3vw,40px);line-height:1.12;font-weight:500;letter-spacing:-.02em}
+.lead{font-size:18px;color:var(--texte-2);max-width:620px}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:40px}
+.sec-head p{margin-top:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 28px;font-size:15px;font-weight:500;border:1px solid var(--noir);transition:background .2s var(--ease),color .2s var(--ease)}
+.btn-noir{background:var(--noir);color:var(--blanc)}
+.btn-noir:hover{background:#000}
+.btn-ligne{background:transparent;color:var(--noir)}
+.btn-ligne:hover{background:var(--noir);color:var(--blanc)}
+.lien{font-size:15px;font-weight:500;border-bottom:1px solid currentColor;padding-bottom:2px;display:inline-flex;align-items:center;gap:8px;min-height:44px}
+.ico{width:24px;height:24px;flex:none;stroke:currentColor;fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.cache{position:relative}
+.tag-cache{position:absolute;top:16px;right:var(--gouttiere);z-index:3;font-size:12px;background:var(--noir);color:var(--blanc);padding:4px 10px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* ===== 1. Bandeau ===== */
+.bandeau{background:var(--creme);font-size:13px;text-align:center;padding:9px var(--gouttiere)}
+
+/* ===== 2. En-tête ===== */
+.entete{position:sticky;top:0;z-index:20;background:var(--blanc);border-bottom:1px solid var(--trait)}
+.entete .wrap{display:flex;align-items:center;height:72px;gap:40px}
+.logo{font-size:21px;font-weight:600;letter-spacing:-.03em;white-space:nowrap;min-height:44px;display:flex;align-items:center}
+.nav{display:flex;gap:28px;font-size:15px;font-weight:500}
+.nav a{min-height:44px;display:flex;align-items:center;border-bottom:1px solid transparent}
+.nav a:hover{border-color:var(--noir)}
+.outils{margin-left:auto;display:flex;gap:4px}
+.outils a,.burger{width:44px;height:44px;display:flex;align-items:center;justify-content:center}
+.burger{display:none}
+@media (max-width:1023px){ .nav{display:none} .burger{display:flex;margin-left:-10px} .entete .wrap{gap:8px;height:60px} .logo{font-size:18px} }
+
+/* ===== 3. Héros ===== */
+.heros{position:relative;height:clamp(560px,82vh,760px);overflow:hidden;background:var(--creme)}
+.heros img{width:100%;height:100%;object-fit:cover}
+.heros-boite{position:absolute;left:var(--gouttiere);bottom:48px;max-width:580px;background:var(--blanc);padding:40px 40px 32px}
+.place-avis{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--texte-2);border:1px dashed var(--trait);padding:4px 10px;margin-bottom:18px}
+.heros h1{font-size:clamp(34px,4.2vw,56px);line-height:1.04;font-weight:500;letter-spacing:-.03em}
+.heros p.sous{margin:16px 0 24px;font-size:17px;color:var(--texte-2)}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.reass{display:flex;gap:20px;flex-wrap:wrap;margin-top:24px;padding-top:20px;border-top:1px solid var(--trait);font-size:14px}
+.reass li{list-style:none;display:flex;align-items:center;gap:8px}
+.reass .ico{width:20px;height:20px}
+@media (max-width:767px){
+  .heros{height:auto}
+  .heros img{height:44vh;min-height:300px}
+  .heros-boite{position:static;max-width:none;padding:28px var(--gouttiere) 8px}
+  .ctas .btn{flex:1 1 100%}
+  .reass{gap:10px 18px}
+}
+
+/* ===== 4. Phrase de marque ===== */
+.phrase{text-align:center;padding:56px var(--gouttiere);font-size:clamp(20px,2vw,26px);letter-spacing:-.01em;max-width:900px;margin:0 auto}
+
+/* ===== 5. Catégories ===== */
+.cats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.cat img{aspect-ratio:4/5;width:100%;object-fit:cover;background:var(--creme);transition:transform .5s var(--ease)}
+.cat .cadre{overflow:hidden}
+.cat:hover img{transform:scale(1.03)}
+.cat .nom{display:flex;justify-content:space-between;align-items:center;margin-top:14px;font-size:18px;font-weight:500;min-height:44px}
+.cat .nom small{display:block;font-size:14px;font-weight:400;color:var(--texte-2)}
+@media (max-width:767px){
+  .cats{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin:0 calc(-1 * var(--gouttiere));padding:0 var(--gouttiere)}
+  .cat{flex:0 0 82%;scroll-snap-align:start}
+}
+
+/* ===== 6. Produits ===== */
+.onglets{display:flex;gap:8px;margin-bottom:28px;flex-wrap:wrap}
+.onglet{min-height:44px;padding:0 18px;border:1px solid var(--trait);font-size:15px}
+.onglet[aria-selected="true"]{background:var(--noir);color:var(--blanc);border-color:var(--noir)}
+.grille{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 20px}
+.carte{position:relative}
+.carte .img{position:relative;aspect-ratio:1/1;background:var(--creme);overflow:hidden}
+.carte .img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .35s var(--ease)}
+.carte .img img+img{opacity:0}
+.carte:hover .img img+img{opacity:1}
+.badge{position:absolute;top:12px;left:12px;z-index:2;background:var(--blanc);font-size:12px;font-weight:500;padding:4px 9px}
+.carte .infos{padding-top:12px;display:grid;gap:4px}
+.carte .nomp{font-size:16px;font-weight:500}
+.carte .mesure{font-size:14px;color:var(--texte-2)}
+.carte .bas{display:flex;justify-content:space-between;align-items:center;margin-top:4px}
+.prix{font-size:16px;font-weight:500}
+.pastilles{display:flex;gap:6px}
+.pastilles i{width:14px;height:14px;border-radius:50%;border:1px solid var(--trait);display:block}
+.panneau[hidden]{display:none}
+.voir-tout{text-align:center;margin-top:40px}
+@media (max-width:767px){ .grille{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px} .carte .nomp,.prix{font-size:15px} .carte .mesure{font-size:13px} }
+
+/* ===== 7. Choisir par hauteur ===== */
+.hauteur{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:64px;align-items:center}
+.regle{margin:20px 0 28px;font-size:17px}
+.regle b{font-weight:600}
+.choix{display:grid;gap:10px}
+.choix a{display:grid;grid-template-columns:1fr auto;align-items:center;gap:16px;background:var(--blanc);padding:18px 20px;min-height:64px;border:1px solid transparent;transition:border-color .2s}
+.choix a:hover{border-color:var(--noir)}
+.choix .t{font-size:17px;font-weight:500}
+.choix .d{font-size:14px;color:var(--texte-2)}
+.schema{background:var(--blanc);padding:32px}
+.schema svg{width:100%;height:auto}
+@media (max-width:1023px){ .hauteur{grid-template-columns:1fr;gap:32px} }
+
+/* ===== 8. Manifeste ===== */
+.manif{position:relative;min-height:520px;display:flex;align-items:center;justify-content:center;text-align:center;color:var(--blanc);overflow:hidden}
+.manif img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.manif::after{content:"";position:absolute;inset:0;background:rgba(23,23,23,.52)}
+.manif .txt{position:relative;z-index:1;max-width:920px;padding:0 var(--gouttiere)}
+.manif .h2{font-size:clamp(30px,3.6vw,48px)}
+.manif p{margin-top:18px;font-size:18px;opacity:.92}
+@media (max-width:767px){ .manif{min-height:440px} }
+
+/* ===== 9. Styles ===== */
+.styles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.style{position:relative;overflow:hidden;display:block}
+.style img{aspect-ratio:3/4;width:100%;object-fit:cover;transition:transform .5s var(--ease)}
+.style:hover img{transform:scale(1.03)}
+.style span{position:absolute;left:0;right:0;bottom:0;padding:48px 20px 18px;color:var(--blanc);font-size:19px;font-weight:500;background:linear-gradient(transparent,rgba(23,23,23,.7))}
+@media (max-width:767px){ .styles{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px} .style span{font-size:16px;padding:36px 14px 14px} }
+
+/* ===== 10. Différence ===== */
+.diff{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}
+.diff div{border-top:1px solid var(--noir);padding-top:24px}
+.diff .ico{width:32px;height:32px;margin-bottom:18px}
+.diff p.t{font-size:18px;font-weight:500;margin-bottom:8px}
+.diff p.d{font-size:15px;color:var(--texte-2)}
+.note{margin-top:32px;font-size:13px;color:var(--texte-2)}
+@media (max-width:1023px){ .diff{grid-template-columns:repeat(2,minmax(0,1fr))} }
+@media (max-width:540px){ .diff{grid-template-columns:1fr;gap:24px} }
+
+/* ===== 11. Avis (caché au lancement) ===== */
+.avis-vide{border:1px dashed rgba(23,23,23,.35);padding:56px 32px;text-align:center;background:var(--blanc)}
+.avis-vide p{color:var(--texte-2);max-width:560px;margin:12px auto 0}
+
+/* ===== 12. Notre histoire ===== */
+.histoire{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:center}
+.histoire img{aspect-ratio:4/5;width:100%;object-fit:cover}
+.histoire .photo{position:relative}
+.histoire .photo em{position:absolute;left:16px;bottom:16px;background:var(--blanc);font-style:normal;font-size:13px;padding:5px 10px}
+.histoire .txt p{margin-top:16px;color:var(--texte-2);font-size:17px}
+.histoire .txt .btn{margin-top:28px}
+@media (max-width:1023px){ .histoire{grid-template-columns:1fr;gap:28px} }
+
+/* ===== 13. Engagements ===== */
+.eng{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.eng div{background:var(--blanc);padding:28px 24px}
+.eng .ico{width:30px;height:30px;margin-bottom:16px}
+.eng p.t{font-weight:500;font-size:17px}
+.eng p.d{font-size:15px;color:var(--texte-2);margin-top:6px}
+@media (max-width:1023px){ .eng{grid-template-columns:repeat(2,minmax(0,1fr))} }
+@media (max-width:540px){ .eng{grid-template-columns:1fr} }
+
+/* ===== 14. Inspirez-vous ===== */
+.insta{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.insta img{aspect-ratio:1/1;width:100%;object-fit:cover}
+@media (max-width:767px){ .insta{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 calc(-1 * var(--gouttiere));padding:0 var(--gouttiere)} .insta img{flex:0 0 70%;scroll-snap-align:start} }
+
+/* ===== 15. FAQ (sans balises Hn — règle La Meute 9.13) ===== */
+.faq{max-width:820px;margin:0 auto}
+.faq details{border-bottom:1px solid var(--trait)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:64px;font-size:17px;font-weight:500}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:24px;font-weight:400;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 0 22px;color:var(--texte-2);max-width:700px}
+
+/* ===== 16. Texte SEO ===== */
+.seo{max-width:820px;margin:0 auto}
+.seo .corps{color:var(--texte-2);font-size:15px;margin-top:16px}
+.seo .corps p+p{margin-top:12px}
+.seo details summary{list-style:none;cursor:pointer;margin-top:12px}
+.seo details summary::-webkit-details-marker{display:none}
+
+/* ===== 17. Réassurance + pied ===== */
+.barre{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;padding:32px 0}
+.barre div{display:flex;gap:12px;align-items:center;font-size:14px}
+@media (max-width:767px){ .barre{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 12px} }
+.pied{background:var(--noir);color:var(--blanc);padding:72px 0 32px}
+.pied .haut{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:40px}
+.pied .titre{font-size:13px;letter-spacing:.08em;text-transform:uppercase;opacity:.75;margin-bottom:16px}
+.pied ul{list-style:none;display:grid;gap:4px}
+.pied ul a{min-height:44px;display:inline-flex;align-items:center;font-size:15px;opacity:.9}
+.pied ul a:hover{opacity:1;text-decoration:underline}
+.news label{display:block;font-size:22px;font-weight:500;letter-spacing:-.01em;margin-bottom:8px}
+.news p{opacity:.8;font-size:15px;margin-bottom:18px}
+.news .champ{display:flex;border:1px solid rgba(255,255,255,.5)}
+.news input{flex:1;min-height:48px;background:transparent;border:0;color:var(--blanc);font:inherit;padding:0 16px}
+.news input::placeholder{color:rgba(255,255,255,.7)}
+.news button{min-height:48px;padding:0 20px;background:var(--blanc);color:var(--noir);font-weight:500}
+.pied .bas{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:56px;padding-top:24px;border-top:1px solid rgba(255,255,255,.18);font-size:13px;opacity:.8}
+@media (max-width:1023px){ .pied .haut{grid-template-columns:1fr 1fr} .news{grid-column:1/-1} }
+@media (max-width:540px){ .pied .haut{grid-template-columns:1fr} }
+
+/* ===== Menu mobile ===== */
+.tiroir{position:fixed;inset:0;z-index:50;background:var(--blanc);padding:20px var(--gouttiere);transform:translateX(-100%);transition:transform .3s var(--ease);overflow:auto}
+.tiroir.ouvert{transform:none}
+.tiroir nav a{display:flex;justify-content:space-between;align-items:center;min-height:56px;border-bottom:1px solid var(--trait);font-size:19px;font-weight:500}
+.tiroir .fermer{width:44px;height:44px;display:flex;align-items:center;justify-content:center;margin:-8px 0 12px -10px}
+
+/* ===== Repère maquette ===== */
+.repere{position:fixed;right:16px;bottom:16px;z-index:60;background:var(--noir);color:var(--blanc);font-size:12px;padding:8px 12px;max-width:260px;line-height:1.4}
+@media (max-width:767px){ .repere{display:none} .bandeau .long{display:none} }
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-camion" viewBox="0 0 24 24"><path d="M3 6h11v10H3zM14 9h4l3 3v4h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></symbol>
+  <symbol id="i-retour" viewBox="0 0 24 24"><path d="M4 9h11a5 5 0 0 1 0 10H9"/><path d="M8 5 4 9l4 4"/></symbol>
+  <symbol id="i-bouclier" viewBox="0 0 24 24"><path d="M12 3 5 6v5c0 4.5 3 8.2 7 10 4-1.8 7-5.5 7-10V6z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-regle" viewBox="0 0 24 24"><path d="M3 17 17 3l4 4L7 21z"/><path d="m7 13 2 2M10 10l2 2M13 7l2 2"/></symbol>
+  <symbol id="i-poids" viewBox="0 0 24 24"><path d="M6 8h12l2 12H4z"/><circle cx="12" cy="5.5" r="2.5"/></symbol>
+  <symbol id="i-couches" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5z"/><path d="m3 13 9 5 9-5"/></symbol>
+  <symbol id="i-cle" viewBox="0 0 24 24"><path d="M14.5 6.5a4 4 0 0 0-5.3 5.3L3 18v3h3l6.2-6.2a4 4 0 0 0 5.3-5.3l-2.6 2.6-2.4-.6-.6-2.4z"/></symbol>
+  <symbol id="i-colis" viewBox="0 0 24 24"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9z"/><path d="m4 7.5 8 4.5 8-4.5M12 12v9"/></symbol>
+  <symbol id="i-message" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></symbol>
+  <symbol id="i-fleche" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-recherche" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></symbol>
+  <symbol id="i-compte" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></symbol>
+  <symbol id="i-panier" viewBox="0 0 24 24"><path d="M5 8h14l-1 13H6z"/><path d="M9 8a3 3 0 0 1 6 0"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-croix" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+</svg>
+
+<!-- 1. Bandeau d'annonce -->
+<div class="bandeau">Livraison offerte en France et en Belgique<span class="long"> · Expédition sous 2 jours ouvrés</span></div>
+
+<!-- 2. En-tête : logo et menu à gauche (La Meute 9.10) -->
+<header class="entete">
+  <div class="wrap">
+    <button class="burger" aria-label="Ouvrir le menu" onclick="document.getElementById('tiroir').classList.add('ouvert')"><svg class="ico"><use href="#i-menu"/></svg></button>
+    <a class="logo" href="#">Le Tabouret de Bar</a>
+    <nav class="nav" aria-label="Menu principal">
+      <a href="#">Tabourets de bar</a>
+      <a href="#">Chaises de bar</a>
+      <a href="#hauteur">Par hauteur</a>
+      <a href="#styles">Par style</a>
+      <a href="#hauteur">Guide des hauteurs</a>
+    </nav>
+    <div class="outils">
+      <a href="#" aria-label="Rechercher"><svg class="ico"><use href="#i-recherche"/></svg></a>
+      <a href="#" aria-label="Mon compte"><svg class="ico"><use href="#i-compte"/></svg></a>
+      <a href="#" aria-label="Panier, 0 article"><svg class="ico"><use href="#i-panier"/></svg></a>
+    </div>
+  </div>
+</header>
+
+<div class="tiroir" id="tiroir" aria-label="Menu">
+  <button class="fermer" aria-label="Fermer le menu" onclick="document.getElementById('tiroir').classList.remove('ouvert')"><svg class="ico"><use href="#i-croix"/></svg></button>
+  <nav>
+    <a href="#">Tabourets de bar <svg class="ico"><use href="#i-fleche"/></svg></a>
+    <a href="#">Chaises de bar <svg class="ico"><use href="#i-fleche"/></svg></a>
+    <a href="#hauteur">Par hauteur <svg class="ico"><use href="#i-fleche"/></svg></a>
+    <a href="#styles">Par style <svg class="ico"><use href="#i-fleche"/></svg></a>
+    <a href="#hauteur">Guide des hauteurs <svg class="ico"><use href="#i-fleche"/></svg></a>
+  </nav>
+</div>
+
+<main>
+
+<!-- 3. Héros — seul H1 de la page, avec le mot-clé -->
+<section class="heros">
+  <picture>
+    <source media="(max-width:767px)" srcset="https://mondedutabouret.fr/cdn/shop/files/diablo-oak-bar-stool-tan-our-story.jpg?width=900">
+    <img src="https://mondedutabouret.fr/cdn/shop/files/banner-1-hamilton-grey.jpg?width=2200" alt="Trois tabourets de bar gris devant un îlot de cuisine en pierre" fetchpriority="high">
+  </picture>
+  <div class="heros-boite">
+    <span class="place-avis">Emplacement de la note des avis réels — vide au lancement</span>
+    <h1>Tabourets de bar à la bonne hauteur, faits pour durer</h1>
+    <p class="sous">Chaque fiche donne la hauteur d'assise mesurée et la hauteur de plan conseillée. Vous choisissez sans vous tromper.</p>
+    <div class="ctas">
+      <a class="btn btn-noir" href="#hauteur">Trouver ma hauteur</a>
+      <a class="btn btn-ligne" href="#coups-de-coeur">Voir les tabourets</a>
+    </div>
+    <ul class="reass">
+      <li><svg class="ico"><use href="#i-camion"/></svg>Livraison offerte FR et BE</li>
+      <li><svg class="ico"><use href="#i-retour"/></svg>14 jours pour changer d'avis</li>
+      <li><svg class="ico"><use href="#i-bouclier"/></svg>Garantie légale 2 ans</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 4. Phrase de marque -->
+<p class="phrase">Des tabourets choisis pour votre plan de travail, et décrits avec de vraies mesures.</p>
+
+<!-- 5. Trois catégories (La Meute : « 3, c'est plus stylé ») -->
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><h2 class="h2">Par où commencer ?</h2></div>
+    <div class="cats">
+      <a class="cat" href="#"><div class="cadre"><img loading="lazy" src="https://mondedutabouret.fr/cdn/shop/files/diablo-oak-bar-stool-tan-our-story.jpg?width=900" alt="Deux tabourets de bar en bois et simili cuir camel devant un îlot"></div><p class="nom"><span>Tabourets de bar<small>Pour îlot et bar, assise 75-80 cm</small></span><svg class="ico"><use href="#i-fleche"/></svg></p></a>
+      <a class="cat" href="#"><div class="cadre"><img loading="lazy" src="https://mondedutabouret.fr/cdn/shop/files/knightsbridge-oak-stool-tweed-fabric-get-inspired.jpg?width=900" alt="Chaises de bar en tissu beige autour d'un îlot blanc"></div><p class="nom"><span>Chaises de bar<small>Avec dossier, pour manger dessus</small></span><svg class="ico"><use href="#i-fleche"/></svg></p></a>
+      <a class="cat" href="#"><div class="cadre"><img loading="lazy" src="https://mondedutabouret.fr/cdn/shop/files/banner-3-madrid-gaslift-tan.jpg?width=900" alt="Tabourets de bar réglables en cuir cognac sur pied central"></div><p class="nom"><span>Tabourets réglables<small>Une hauteur pour chacun</small></span><svg class="ico"><use href="#i-fleche"/></svg></p></a>
+    </div>
+  </div>
+</section>
+
+<!-- 6. Coups de cœur — un seul badge par produit -->
+<section class="sec creme" id="coups-de-coeur">
+  <div class="wrap">
+    <div class="sec-head"><h2 class="h2">Nos coups de cœur</h2></div>
+    <div class="onglets" role="tablist">
+      <button class="onglet" role="tab" aria-selected="true" data-p="p1">Coups de cœur</button>
+      <button class="onglet" role="tab" aria-selected="false" data-p="p2">Nouveautés</button>
+      <button class="onglet" role="tab" aria-selected="false" data-p="p3">Réglables</button>
+    </div>
+
+    <div class="panneau" id="p1"><div class="grille">
+      <a class="carte" href="#"><div class="img"><img loading="lazy" src="https://www.maisonpavane.com/cdn/shop/files/2-tabourets-de-bar-cuir-synthetique-marron-fonce-pieds-noirs.jpg?width=600" alt="Tabouret de bar Henrik, simili cuir marron"><img loading="lazy" src="https://www.maisonpavane.com/cdn/shop/files/chaise-de-bar-henrik-encuir-synthetique-marron.jpg?width=600" alt=""></div><div class="infos"><p class="nomp">Henrik</p><p class="mesure">Assise 65 cm · plan de 90 cm</p><div class="bas"><span class="prix">89 €</span><span class="pastilles"><i style="background:#5a3a26"></i><i style="background:#171717"></i></span></div></div></a>
+      <a class="carte" href="#"><div class="img"><span class="badge">Réglable</span><img loading="lazy" src="https://www.maisonpavane.com/cdn/shop/files/chaise-de-bar-cuir-blanc-baudoin-pivotante.jpg?width=600" alt="Chaise de bar Baudoin pivotante blanche"><img loading="lazy" src="https://www.maisonpavane.com/cdn/shop/files/achat-chaise-de-bar-blanche-pivotante-et-rembourr_e-en-pu-avec-hauteur-reglable.jpg?width=600" alt=""></div><div class="infos"><p class="nomp">Baudoin pivotante</p><p class="mesure">Assise 60 à 80 cm · tous plans</p><div class="bas"><span class="prix">119 €</span><span class="pastilles"><i style="background:#f4f1ea"></i><i style="background:#3b2a1f"></i></span></div></div></a>
+      <a class="carte" href="#"><div class="img"><span class="badge">Nouveau</span><img loading="lazy" src="https://mondedutabouret.fr/cdn/shop/files/sierra-bar-stool-cream-focal.jpg?width=600" alt="Tabouret de bar Sierra crème"><img loading="lazy" src="https://mondedutabouret.fr/cdn/shop/files/BS6493_02.jpg?width=600" alt=""></div><div class="infos"><p class="nomp">Sierra</p><p class="mesure">Assise 66 cm · plan de 90 cm</p><div class="bas"><span class="prix">139 €</span><span class="pastilles"><i style="background:#ece6d8"></i><i style="background:#8d8d8d"></i></span></div></div></a>
+      <a class="carte" href="#"><div class="img"><img loading="lazy" src="https://mondedutabouret.fr/cdn/shop/files/tetbury-oak-bar-stool-cream-leather-focal.jpg?width=600" alt="Tabouret de bar Tetbury chêne et cuir crème"><img loading="lazy" src="https://mondedutabouret.fr/cdn/shop/files/tetbury-oak-bar-stool-cream-leather-bs4750-tag1_ed4726d1-958d-474f-b110-1932a750828e.jpg?width=600" alt=""></div><div class="infos"><p class="nomp">Tetbury</p><p class="mesure">Assise 76 cm · plan de 105 cm</p><div class="bas"><span class="prix">189 €</span><span class="pastilles"><i style="background:#efe7d6"></i><i style="background:#6b4a2f"></i></span></div></div></a>
+    </div></div>
+
+    <div class="panneau" id="p2" hidden><div class="grille">
+      <a class="carte" href="#"><div class="img"><span class="badge">Nouveau</span><img loading="lazy" src="https://mondedutabouret.fr/cdn/shop/files/stitch-bar-stool-grey-focal.jpg?width=600" alt="Tabouret de bar Stitch gris"><img loading="lazy" src="https://mondedutabouret.fr/cdn/shop/files/stitch-bar-stool-grey-bs4552-tag1_d50be3ab-5f4a-4303-a44b-d9b1e6b4cf56.jpg?width=600" alt=""></div><div class="infos"><p class="nomp">Stitch</p><p class="mesure">Assise 75 cm · plan de 105 cm</p><div class="bas"><span class="prix">99 €</span><span class="pastilles"><i style="background:#8d8d8d"></i></span></div></div></a>
+      <a class="carte" href="#"><div class="img"><span class="badge">Nouveau</span><img loading="lazy" src="https://mondedutabouret.fr/cdn/shop/files/knightsbridge-oak-stool-grey-fabric-focal.jpg?width=600" alt="Tabouret Knightsbridge chêne et tissu"><img loading="lazy" src="https://mondedutabouret.fr/cdn/shop/files/knightsbridge-oak-stool-tweed-fabric-focal.jpg?width=600" alt=""></div><div class="infos"><p class="nomp">Knightsbridge</p><p class="mesure">Assise 66 cm · plan de 90 cm</p><div class="bas"><span class="prix">159 €</span><span class="pastilles"><i style="background:#9a958b"></i><i style="background:#c9b99c"></i></span></div></div></a>
+      <a class="carte" href="#"><div class="img"><img loading="lazy" src="https://www.maisonpavane.com/cdn/shop/collections/chaise-pour-ilot-central-misty-effet-laine-bouclette-blanche-65-cm.jpg?width=600" alt="Chaise d'îlot Misty bouclette blanche"></div><div class="infos"><p class="nomp">Misty bouclette</p><p class="mesure">Assise 65 cm · plan de 90 cm</p><div class="bas"><span class="prix">109 €</span><span class="pastilles"><i style="background:#f1ede4"></i></span></div></div></a>
+      <a class="carte" href="#"><div class="img"><img loading="lazy" src="https://www.maisonpavane.com/cdn/shop/collections/ensemble-chaises-ilot-central-alia-cannage-teck-64cm.jpg?width=600" alt="Chaise d'îlot Alia en teck et cannage"></div><div class="infos"><p class="nomp">Alia cannage</p><p class="mesure">Assise 64 cm · plan de 90 cm</p><div class="bas"><span class="prix">149 €</span><span class="pastilles"><i style="background:#9a6a3e"></i></span></div></div></a>
+    </div></div>
+
+    <div class="panneau" id="p3" hidden><div class="grille">
+      <a class="carte" href="#"><div class="img"><span class="badge">Réglable</span><img loading="lazy" src="https://www.maisonpavane.com/cdn/shop/files/achat-chaise-de-bar-blanche-pivotante-et-rembourr_e-en-pu-avec-hauteur-reglable.jpg?width=600" alt="Chaise de bar blanche réglable"></div><div class="infos"><p class="nomp">Baudoin blanc</p><p class="mesure">Assise 60 à 80 cm</p><div class="bas"><span class="prix">119 €</span><span class="pastilles"><i style="background:#f4f1ea"></i></span></div></div></a>
+      <a class="carte" href="#"><div class="img"><span class="badge">Réglable</span><img loading="lazy" src="https://www.maisonpavane.com/cdn/shop/files/acheetr-chaise-de-bar-baudoin-en-bois-fonce-avec-cuir-en-pu-synthetique.jpg?width=600" alt="Chaise de bar Baudoin bois foncé"></div><div class="infos"><p class="nomp">Baudoin bois</p><p class="mesure">Assise 60 à 80 cm</p><div class="bas"><span class="prix">129 €</span><span class="pastilles"><i style="background:#3b2a1f"></i></span></div></div></a>
+      <a class="carte" href="#"><div class="img"><span class="badge">Réglable</span><img loading="lazy" src="https://mondedutabouret.fr/cdn/shop/files/mustang-gas-lift-bar-stool-antique-slate-bs5617-tag1.jpg?width=600" alt="Tabouret Mustang à vérin, ardoise"></div><div class="infos"><p class="nomp">Mustang</p><p class="mesure">Assise 62 à 83 cm</p><div class="bas"><span class="prix">149 €</span><span class="pastilles"><i style="background:#4b4f52"></i></span></div></div></a>
+      <a class="carte" href="#"><div class="img"><span class="badge">Réglable</span><img loading="lazy" src="https://www.maisonpavane.com/cdn/shop/collections/acheter-chaise-de-bar-bois-clair-et-noir-reglable-60-80-cm-clem.jpg?width=600" alt="Chaise de bar Clem bois clair réglable"></div><div class="infos"><p class="nomp">Clem</p><p class="mesure">Assise 60 à 80 cm</p><div class="bas"><span class="prix">99 €</span><span class="pastilles"><i style="background:#c9a77c"></i><i style="background:#171717"></i></span></div></div></a>
+    </div></div>
+
+    <div class="voir-tout"><a class="btn btn-ligne" href="#">Voir tous les tabourets</a></div>
+  </div>
+</section>
+
+<!-- 7. Choisir par hauteur — le cœur de l'angle -->
+<section class="sec" id="hauteur">
+  <div class="wrap hauteur">
+    <div>
+      <p class="label">Guide des hauteurs</p>
+      <h2 class="h2" style="margin-top:10px">Quelle hauteur pour votre plan ?</h2>
+      <p class="regle">Mesurez du sol jusqu'au dessus de votre plan, puis retirez <b>25 à 30 cm</b>. Vous obtenez la hauteur d'assise qu'il vous faut.</p>
+      <div class="choix">
+        <a href="#"><span><span class="t">Plan de cuisine, environ 90 cm</span><br><span class="d">Assise de 60 à 65 cm · tabouret de cuisine</span></span><svg class="ico"><use href="#i-fleche"/></svg></a>
+        <a href="#"><span><span class="t">Îlot haut ou bar, environ 105 cm</span><br><span class="d">Assise de 75 à 80 cm · tabouret de bar</span></span><svg class="ico"><use href="#i-fleche"/></svg></a>
+        <a href="#"><span><span class="t">Hauteur à part, ou plusieurs plans</span><br><span class="d">Tabouret réglable à vérin</span></span><svg class="ico"><use href="#i-fleche"/></svg></a>
+      </div>
+      <p style="margin-top:24px"><a class="lien" href="#">Lire le guide complet <svg class="ico" style="width:18px;height:18px"><use href="#i-fleche"/></svg></a></p>
+    </div>
+    <div class="schema creme" aria-hidden="true">
+      <svg viewBox="0 0 520 390" fill="none" stroke="#171717" stroke-width="1.5" font-family="Hanken Grotesk, sans-serif">
+        <!-- sol -->
+        <line x1="10" y1="360" x2="510" y2="360"/>
+        <!-- îlot : plateau + caisson -->
+        <rect x="270" y="130" width="230" height="16" fill="#171717"/>
+        <rect x="290" y="146" width="200" height="214" fill="#FFFFFF"/>
+        <!-- tabouret -->
+        <rect x="150" y="220" width="100" height="14" rx="3" fill="#FFFFFF"/>
+        <path d="M160 234 144 360M240 234 256 360M146 310h108"/>
+        <!-- cote : hauteur du plan -->
+        <path d="M40 130v230M34 138l6-8 6 8M34 352l6 8 6-8"/>
+        <line x1="40" y1="130" x2="270" y2="130" stroke-dasharray="4 4"/>
+        <text x="40" y="94" fill="#171717" stroke="none" font-size="20" text-anchor="middle">Plan</text>
+        <text x="44" y="118" fill="#171717" stroke="none" font-size="22" font-weight="600" text-anchor="middle">105 cm</text>
+        <!-- cote : hauteur d'assise -->
+        <path d="M105 220v140M99 228l6-8 6 8M99 352l6 8 6-8"/>
+        <line x1="105" y1="220" x2="150" y2="220" stroke-dasharray="4 4"/>
+        <text x="110" y="182" fill="#171717" stroke="none" font-size="20" text-anchor="middle">Assise</text>
+        <text x="110" y="206" fill="#171717" stroke="none" font-size="22" font-weight="600" text-anchor="middle">75-80 cm</text>
+        <!-- espace pour les jambes -->
+        <path d="M262 146v74M256 154l6-8 6 8M256 212l6 8 6-8" stroke-width="2"/>
+        <line x1="268" y1="183" x2="306" y2="183" stroke-dasharray="3 3"/>
+        <text x="312" y="188" fill="#171717" stroke="none" font-size="22" font-weight="600">25 à 30 cm</text>
+        <text x="312" y="214" fill="#171717" stroke="none" font-size="19">pour les jambes</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- 8. Manifeste — pleine largeur, texte centré, sans bouton (La Meute 9.10) -->
+<section class="manif">
+  <img loading="lazy" src="https://mondedutabouret.fr/cdn/shop/files/tetbury-cream-get-inspired.jpg?width=2200" alt="">
+  <div class="txt">
+    <h2 class="h2">Tout le monde promet la qualité.<br>Nous, on écrit les mesures.</h2>
+    <p>Hauteur d'assise, charge admise, mousse, pièces de rechange : tout ce qui fait qu'un tabouret tient est écrit sur la fiche.</p>
+  </div>
+</section>
+
+<!-- 9. Trouvez votre style -->
+<section class="sec" id="styles">
+  <div class="wrap">
+    <div class="sec-head"><h2 class="h2">Trouvez votre style</h2></div>
+    <div class="styles">
+      <a class="style" href="#"><img loading="lazy" src="https://www.maisonpavane.com/cdn/shop/files/tabouret-bar-cuir-industriel-marron-maison-pavane.jpg?width=800" alt="Tabourets de bar en cuir marron, style industriel"><span>Industriel</span></a>
+      <a class="style" href="#"><img loading="lazy" src="https://mondedutabouret.fr/cdn/shop/files/jive-wooden-stool-black-get-inspired.jpg?width=800" alt="Tabourets en bois clair et assise noire, style scandinave"><span>Scandinave</span></a>
+      <a class="style" href="#"><img loading="lazy" src="https://www.maisonpavane.com/cdn/shop/collections/ensemble-chaises-ilot-central-alia-cannage-teck-64cm.jpg?width=800" alt="Chaise d'îlot en teck et cannage"><span>Bois et cannage</span></a>
+      <a class="style" href="#"><img loading="lazy" src="https://mondedutabouret.fr/cdn/shop/files/lusso-bar-stool-cream-velvet-at-kitchen-island.jpg?width=800" alt="Tabourets en velours crème devant un îlot en marbre"><span>Velours et douceur</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- 10. Ce qui fait la différence -->
+<section class="sec creme">
+  <div class="wrap">
+    <div class="sec-head"><div><h2 class="h2">Ce qui fait la différence</h2><p class="lead">Ce que les autres résument par « qualité », nous l'écrivons en chiffres.</p></div></div>
+    <div class="diff">
+      <div><svg class="ico"><use href="#i-regle"/></svg><p class="t">Hauteur mesurée</p><p class="d">La hauteur d'assise réelle, prise sur le tabouret, et la hauteur de plan qui va avec.</p></div>
+      <div><svg class="ico"><use href="#i-poids"/></svg><p class="t">Charge admise écrite</p><p class="d">Le poids supporté est indiqué sur chaque fiche, pas seulement « robuste ».</p></div>
+      <div><svg class="ico"><use href="#i-couches"/></svg><p class="t">Vérin et mousse détaillés</p><p class="d">La classe du vérin et la densité de l'assise, pour savoir ce qui dure.</p></div>
+      <div><svg class="ico"><use href="#i-cle"/></svg><p class="t">Pièces de rechange</p><p class="d">Vérin, assise, patins : remplaçables, même après la garantie.</p></div>
+    </div>
+    <p class="note">Maquette : n'écrire que ce que le fournisseur prouve. Chiffres à valider au sourcing.</p>
+  </div>
+</section>
+
+<!-- 11. Avis — caché au lancement, puis seulement de vrais avis -->
+<section class="sec cache">
+  <span class="tag-cache">Caché au lancement</span>
+  <div class="wrap">
+    <div class="avis-vide">
+      <h2 class="h2">Ils ont trouvé leur hauteur</h2>
+      <p>Emplacement des avis clients. Il s'affiche dès les premiers avis réels, avec leur nombre exact. Aucun avis inventé.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 12. Notre histoire → page À propos -->
+<section class="sec" style="padding-top:0">
+  <div class="wrap histoire">
+    <div class="photo"><img loading="lazy" src="https://www.maisonpavane.com/cdn/shop/files/001-2456-MA_tabouretsdebar_henrik_lamaison.des2amants_1.jpg?width=1000" alt="Cuisine en noyer avec trois tabourets de bar marron"><em>Ta photo ici : la Meute conseille de s'incarner</em></div>
+    <div class="txt">
+      <p class="label">Qui sommes-nous</p>
+      <h2 class="h2" style="margin-top:10px">Pourquoi des tabourets, et seulement des tabourets</h2>
+      <p>[Ton histoire en quelques lignes : ce que tu as vu chez les autres, des hauteurs approximatives et des vérins qui lâchent, et pourquoi tu as décidé de tout mesurer.]</p>
+      <p>[Ta promesse, en une phrase.]</p>
+      <a class="btn btn-ligne" href="#">Découvrir notre histoire</a>
+    </div>
+  </div>
+</section>
+
+<!-- 13. Nos engagements -->
+<section class="sec creme">
+  <div class="wrap">
+    <div class="sec-head"><h2 class="h2">Commander l'esprit tranquille</h2></div>
+    <div class="eng">
+      <div><svg class="ico"><use href="#i-camion"/></svg><p class="t">Livraison offerte</p><p class="d">En France et en Belgique, sans minimum d'achat.</p></div>
+      <div><svg class="ico"><use href="#i-colis"/></svg><p class="t">Expédié sous 2 jours ouvrés</p><p class="d">Puis livré en 2 à 4 jours. Le délai est écrit avant le paiement.</p></div>
+      <div><svg class="ico"><use href="#i-retour"/></svg><p class="t">14 jours pour changer d'avis</p><p class="d">Les conditions de retour sont écrites clairement, frais compris.</p></div>
+      <div><svg class="ico"><use href="#i-message"/></svg><p class="t">Une vraie personne répond</p><p class="d">Par e-mail, sous un jour ouvré, pour vous aider à choisir la hauteur.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 14. Inspirez-vous — caché tant qu'il n'y a pas de photos clients -->
+<section class="sec cache">
+  <span class="tag-cache">Caché au lancement</span>
+  <div class="wrap">
+    <div class="sec-head"><div><h2 class="h2">Chez vous</h2><p class="lead">Vos cuisines, vos tabourets. Partagez la vôtre avec #letabouretdebar.</p></div></div>
+    <div class="insta">
+      <img loading="lazy" src="https://www.maisonpavane.com/cdn/shop/files/001-4685-BC_Tabourets_de_bar_Groom_oksana.flamingo_1.jpg?width=600" alt="Photo client : tabourets de bar dans une cuisine">
+      <img loading="lazy" src="https://www.maisonpavane.com/cdn/shop/files/001-4836-BE_Tabourets_de_bar_Pipo_gute.studiodinterieur_1.jpg?width=600" alt="Photo client : tabourets de bar devant un îlot">
+      <img loading="lazy" src="https://mondedutabouret.fr/cdn/shop/files/BS4552_40.jpg?width=600" alt="Photo : tabourets gris devant un bar">
+      <img loading="lazy" src="https://mondedutabouret.fr/cdn/shop/files/bravo-bar-table-antique-oak-get-inspired-2.jpg?width=600" alt="Photo : table haute et tabourets en chêne">
+    </div>
+  </div>
+</section>
+
+<!-- 15. FAQ classique — questions en texte simple, sans Hn -->
+<section class="sec creme">
+  <div class="wrap">
+    <div class="sec-head" style="justify-content:center;text-align:center"><h2 class="h2">Questions fréquentes</h2></div>
+    <div class="faq">
+      <details open><summary>Quelle hauteur de tabouret pour un îlot central ?</summary><p>Mesurez la hauteur de votre îlot et retirez 25 à 30 cm. Pour un îlot de 90 cm, prenez une assise de 60 à 65 cm. Pour un îlot de 105 cm, prenez une assise de 75 à 80 cm.</p></details>
+      <details><summary>Quelle différence entre un tabouret de bar et un tabouret de cuisine ?</summary><p>Seulement la hauteur d'assise : environ 65 cm pour un plan de cuisine, environ 75 cm pour un bar.</p></details>
+      <details><summary>Combien de tabourets mettre sur mon plan ?</summary><p>Comptez environ 60 cm de largeur par tabouret, pour que chacun ait la place de bouger les coudes.</p></details>
+      <details><summary>Les tabourets arrivent-ils montés ?</summary><p>[À confirmer avec le fournisseur : montage, outils fournis, temps de montage.]</p></details>
+      <details><summary>Combien coûte la livraison et sous quel délai ?</summary><p>La livraison est offerte en France et en Belgique. Expédition sous 2 jours ouvrés, puis livraison en 2 à 4 jours.</p></details>
+      <details><summary>Comment retourner un tabouret ?</summary><p>[À écrire avec les vraies conditions : adresse de retour, frais, délai de remboursement.]</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- 16. Texte SEO repliable -->
+<section class="sec">
+  <div class="wrap seo">
+    <h2 class="h2" style="font-size:24px">Tabourets de bar : bien choisir pour votre cuisine</h2>
+    <div class="corps">
+      <p>Un tabouret de bar se choisit d'abord par sa hauteur. Pour un plan de cuisine standard autour de 90 cm, une assise de 60 à 65 cm laisse la place aux jambes. Pour un îlot haut ou un bar autour de 105 cm, il faut une assise de 75 à 80 cm.</p>
+      <details><summary class="lien">Voir plus</summary>
+        <p style="margin-top:12px">Viennent ensuite le confort, avec ou sans dossier, avec ou sans repose-pieds, puis la matière : bois, métal, velours, cuir ou rotin. Un tabouret réglable à vérin s'adapte à plusieurs hauteurs de plan. [Texte SEO à compléter avec les mots-clés de la carte sémantique du 2026-11-11.]</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- 17. Réassurance, newsletter, pied de page -->
+<div class="creme"><div class="wrap barre">
+  <div><svg class="ico"><use href="#i-camion"/></svg>Livraison offerte FR et BE</div>
+  <div><svg class="ico"><use href="#i-regle"/></svg>Hauteurs mesurées</div>
+  <div><svg class="ico"><use href="#i-retour"/></svg>14 jours pour changer d'avis</div>
+  <div><svg class="ico"><use href="#i-bouclier"/></svg>Garantie légale 2 ans</div>
+</div></div>
+
+<footer class="pied">
+  <div class="wrap">
+    <div class="haut">
+      <form class="news" onsubmit="return false">
+        <label for="email">Recevez nos nouveautés</label>
+        <p>Un e-mail quand un nouveau modèle arrive. Rien de plus.</p>
+        <div class="champ"><input id="email" type="email" placeholder="Votre adresse e-mail" autocomplete="email"><button type="submit">S'inscrire</button></div>
+      </form>
+      <div><p class="titre">Boutique</p><ul><li><a href="#">Tabourets de bar</a></li><li><a href="#">Chaises de bar</a></li><li><a href="#">Tabourets réglables</a></li><li><a href="#">Guide des hauteurs</a></li></ul></div>
+      <div><p class="titre">Aide</p><ul><li><a href="#">Questions fréquentes</a></li><li><a href="#">Livraison</a></li><li><a href="#">Retours</a></li><li><a href="#">Contact</a></li></ul></div>
+      <div><p class="titre">Informations</p><ul><li><a href="#">Notre histoire</a></li><li><a href="#">Conditions générales de vente</a></li><li><a href="#">Mentions légales</a></li><li><a href="#">Confidentialité</a></li></ul></div>
+    </div>
+    <div class="bas"><span>© 2026 Le Tabouret de Bar</span><span>Paiement sécurisé</span><span>contact@le-tabouret-de-bar.com</span></div>
+  </div>
+</footer>
+
+<div class="repere">Maquette v1 · photos provisoires de Monde du Tabouret et Maison Pavane, prix et noms fictifs</div>
+
+<script>
+document.querySelectorAll('.onglet').forEach(function(b){
+  b.addEventListener('click',function(){
+    document.querySelectorAll('.onglet').forEach(function(o){o.setAttribute('aria-selected','false');document.getElementById(o.dataset.p).hidden=true;});
+    b.setAttribute('aria-selected','true');document.getElementById(b.dataset.p).hidden=false;
+  });
+});
+</script>
+</body>
+</html>
