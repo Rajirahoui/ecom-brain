@@ -161,7 +161,10 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   .cc-tete{flex-direction:column;gap:6px;padding:24px 10px 10px}
   .onglets{gap:22px}
   .onglet{font-size:13px}
-  .grille{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px var(--g)}
+  /* Mobile : carrousel horizontal, 2 produits visibles + l'amorce du 3e pour inviter à glisser */
+  .grille{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:8px;padding:0 12px 24px;scroll-padding-left:12px;scrollbar-width:none}
+  .grille::-webkit-scrollbar{display:none}
+  .grille .pc{flex:0 0 43%;scroll-snap-align:start}
   .pc-nom{font-size:15px}.pc-prix{font-size:14px}
 }
 
@@ -183,7 +186,13 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .styles-tete{padding:28px 10px 18px}
 .styles{display:grid;grid-template-columns:1fr 1fr;gap:var(--g);padding:0 var(--g)}
 .styles .tuile img{aspect-ratio:1/1}
-@media (max-width:767px){ .styles{grid-template-columns:1fr} .styles-tete{text-align:center} }
+@media (max-width:767px){
+  /* Mobile : carrousel horizontal, une tuile + l'amorce de la suivante */
+  .styles{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:8px;padding:0 12px;scroll-padding-left:12px;scrollbar-width:none}
+  .styles::-webkit-scrollbar{display:none}
+  .styles .tuile{flex:0 0 80%;scroll-snap-align:start}
+  .styles-tete{text-align:center}
+}
 
 /* ===== 09 Avis (MP « Des clients heureux ») — caché au lancement ===== */
 .avis-sec{background:var(--creme);padding:28px 10px 34px;margin-top:40px}
@@ -596,7 +605,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 document.querySelectorAll('.onglet').forEach(function(b){
   b.addEventListener('click',function(){
     document.querySelectorAll('.onglet').forEach(function(o){o.setAttribute('aria-selected','false');document.getElementById(o.dataset.p).hidden=true;});
-    b.setAttribute('aria-selected','true');document.getElementById(b.dataset.p).hidden=false;
+    b.setAttribute('aria-selected','true');var p=document.getElementById(b.dataset.p);p.hidden=false;var g=p.querySelector('.grille');if(g)g.scrollLeft=0;
   });
 });
 </script>
