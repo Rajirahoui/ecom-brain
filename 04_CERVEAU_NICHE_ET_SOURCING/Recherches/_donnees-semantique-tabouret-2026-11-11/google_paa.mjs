@@ -12,6 +12,7 @@ const res = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, 'utf8')) : {};
 const b = await chromium.connectOverCDP('http://127.0.0.1:9251');
 const ctx = await b.newContext({ locale: 'fr-FR', viewport: { width: 1280, height: 900 } });
 const page = await ctx.newPage();
+await page.bringToFront();
 const log = (...a) => console.log(new Date().toTimeString().slice(0, 8), ...a);
 async function consent() { for (const t of ['Tout refuser', 'Reject all', 'Tout accepter']) { const x = page.locator(`button:has-text("${t}")`).first(); if (await x.count() && await x.isVisible().catch(() => false)) { await x.click(); await sleep(2000); return; } } }
 for (const q of Q) {
@@ -19,7 +20,7 @@ for (const q of Q) {
   await page.goto('https://www.google.fr/search?hl=fr&gl=fr&q=' + encodeURIComponent(q), { waitUntil: 'domcontentloaded', timeout: 60000 }).catch(() => {});
   await sleep(2500); await consent();
   if (page.url().includes('/sorry/') || await page.locator('#captcha-form').count()) {
-    log('CAPTCHA sur', q, '— attente 10 min max');
+    log('CAPTCHA sur', q, '— attente 10 min max'); await page.bringToFront();
     let ok = false; for (let i = 0; i < 120; i++) { await sleep(5000); if (!page.url().includes('/sorry/')) { ok = true; break; } }
     if (!ok) { log('STOP captcha'); break; }
     await sleep(3000);
