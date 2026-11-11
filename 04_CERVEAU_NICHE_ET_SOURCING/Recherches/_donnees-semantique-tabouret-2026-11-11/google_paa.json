@@ -376,5 +376,72 @@
    "Taille TV 65 pouces",
    "Navigation par pages"
   ]
+ },
+ "chaise de bar 65 cm || Comment mesurer la bonne hauteur d’assise": {
+  "paa": [
+   "Quel type de meuble vous souhaitez équiper (chaise de salle à manger, tabouret de bar, chaise de bureau...) ?",
+   "Quelle est la taille de la personne qui l'utilisera le plus ?",
+   "Quelle hauteur d'assise pour une chaise ?",
+   "Comment bien prendre les dimensions d'une chaise ?",
+   "Quelle est la hauteur d'assise idéale pour une personne âgée ?",
+   "Quelle hauteur d'assise pour une table de 75 cm ?",
+   "Quelle hauteur assise pour table 80 cm ?",
+   "Quelle est la hauteur d'assise idéale pour les chaises ?"
+  ],
+  "assoc": [
+   "Hauteur assise chaise pour table 90 cm",
+   "Hauteur assise chaise standard",
+   "Hauteur assise banquette",
+   "Hauteur assise chaise pour table 75 cm",
+   "Hauteur assise fauteuil",
+   "Hauteur assise chaise pour table 80 cm",
+   "Quelle hauteur de chaise pour table 85 cm",
+   "Hauteur d'assise canapé",
+   "Navigation par pages"
+  ]
+ },
+ "chaise de bar terracotta || Avec quelles couleurs associer le terracotta": {
+  "paa": [],
+  "assoc": [
+   "Quelle couleur va avec le terracotta vêtement",
+   "Couleur terracotta et vert sauge",
+   "Couleur terracotta et beige",
+   "Quelle couleur avec terracotta salon",
+   "Association couleur terracotta et bleu",
+   "Couleur complémentaire terracotta",
+   "Couleur terracotta et gris",
+   "Quelle couleur avec terracotta chambre",
+   "Navigation par pages"
+  ]
+ },
+ "chaise de bar terracotta || Terracotta en velours ou en tissu": {
+  "paa": [
+   "Quel style recherchez-vous (plutôt moderne, bohème, vintage ou épuré) ?"
+  ],
+  "assoc": [
+   "Tissu ameublement velours terracotta",
+   "Terracotta velours Peinture",
+   "Tissu ameublement Terracotta",
+   "Tissus terracotta motif",
+   "Tissus velours côtelé ameublement",
+   "Velours Huggy rose",
+   "Tissu velours",
+   "Velours huggy ocre",
+   "Navigation par pages"
+  ]
+ },
+ "chaise de bar terracotta || Le terracotta passe-t-il de mode": {
+  "paa": [],
+  "assoc": [
+   "Quelle couleur va avec le terracotta vêtement",
+   "Vêtement terracotta femme",
+   "Association couleur terracotta et bleu",
+   "Ensemble Terracotta Mariage",
+   "Kaki et terracotta",
+   "Terracotta et gris clair",
+   "Terracotta et beige sable",
+   "Couleur terracotta et beige",
+   "Navigation par pages"
+  ]
  }
 }
