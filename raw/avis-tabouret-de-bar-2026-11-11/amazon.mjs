@@ -13,7 +13,9 @@ const CLICS = +(process.env.CLICS || 5), MAXP = +(process.env.MAXP || 32);
 const b = await chromium.connectOverCDP('http://127.0.0.1:9251');
 const page = await b.contexts()[0].newPage();
 const prods = new Map();
-for (const q of REQ) {
+const REPRISE = fs.existsSync('amazon-produits.json');
+if (REPRISE) for (const p of JSON.parse(fs.readFileSync('amazon-produits.json', 'utf8')).tous) prods.set(p.asin, p);
+for (const q of (REPRISE ? [] : REQ)) {
   await page.goto('https://www.amazon.fr/s?k=' + encodeURIComponent(q), { waitUntil: 'domcontentloaded', timeout: 60000 }); await sleep(2200 + Math.random() * 1500);
   const r = await page.evaluate(() => [...document.querySelectorAll('[data-asin][data-component-type="s-search-result"]')].map(e => {
     const raw = e.querySelector('a[href*="customerReviews"] span, [aria-label*="évaluations"]')?.innerText || '';
@@ -24,22 +26,27 @@ for (const q of REQ) {
   console.log(q, '->', prods.size);
 }
 // Par requête, les 2 plus commentés, puis compléter par les plus gros volumes.
-const all = [...prods.values()];
+const PERT = /bar|comptoir|[iî]lot|cuisine|snack/i;
+const all = [...prods.values()].filter(p => PERT.test(p.titre) && !/pliant portable|camping|pêche|marchepied|escabeau/i.test(p.titre));
 const pick = new Map();
 for (const q of REQ) all.filter(p => p.requete === q && p.n >= 15).sort((a, b) => b.n - a.n).slice(0, 2).forEach(p => pick.set(p.asin, p));
 all.filter(p => p.n >= 30).sort((a, b) => b.n - a.n).forEach(p => { if (pick.size < MAXP) pick.set(p.asin, p); });
-fs.writeFileSync('amazon-produits.json', JSON.stringify({ tous: all, retenus: [...pick.values()] }, null, 1));
+if (!REPRISE) fs.writeFileSync('amazon-produits.json', JSON.stringify({ tous: [...prods.values()], retenus: [...pick.values()] }, null, 1));
 console.log('retenus', pick.size);
-const avis = [], seen = new Set();
+const avis = fs.existsSync('amazon-avis.json') ? JSON.parse(fs.readFileSync('amazon-avis.json', 'utf8')) : [];
+const seen = new Set(avis.map(v => v.id || v.texte.slice(0, 80)));
+const FAITS = new Set(avis.map(v => v.asin));
 const STARS = ['one_star', 'two_star', 'three_star', 'four_star', 'five_star'];
 let k = 0;
 for (const p of pick.values()) {
+  if (FAITS.has(p.asin)) { k++; continue; }
   for (const s of STARS) {
+    const clics = ['one_star', 'two_star', 'three_star'].includes(s) ? CLICS : 2;
     try {
       await page.goto(`https://www.amazon.fr/product-reviews/${p.asin}/?filterByStar=${s}&reviewerType=all_reviews&sortBy=helpful`, { waitUntil: 'domcontentloaded', timeout: 60000 });
       await sleep(2000 + Math.random() * 1200);
       if (/signin/.test(page.url())) { console.log('DÉCONNECTÉ'); process.exit(3); }
-      for (let c = 0; c < CLICS; c++) {
+      for (let c = 0; c < clics; c++) {
         const sm = page.locator('[data-hook="show-more-button"], a:has-text("commentaires supplémentaires"), span:has-text("commentaires supplémentaires")').last();
         if (!(await sm.count()) || !(await sm.isVisible().catch(() => false))) break;
         const before = await page.locator('[data-hook="review"]').count();

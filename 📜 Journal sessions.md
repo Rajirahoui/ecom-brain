@@ -8,6 +8,19 @@ updated: 2026-11-11
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-11] — Tabouret de bar : persona et verbatims, sémantique des 59 pages du méga menu (PC Windows, Raji absent)
+
+**Contexte.** Demande de Raji : récolter la sémantique (la nôtre et celle des concurrents), faire l'analyse du persona avec le verbatim client (Amazon, Reddit, forums, Trustpilot des concurrents, surtout Monde du Tabouret), puis sélectionner le meilleur selon la formation. Chrome de débogage neuf sur le port 9251 (profil `pw-tabouret-profile`, VPN France), compte Amazon de Raji connecté dedans.
+
+**Fait.**
+- **Collecte** (`raw/avis-tabouret-de-bar-2026-11-11/`, README) : Trustpilot Monde du Tabouret 3 713 avis sur 8 056 (sans compte, Trustpilot coupe à la page 10 : 200 avis par note, puis filtres période et mot cherché), 6 autres vendeurs en entier ; Amazon 3 427 avis dont 1 506 de France sur 30 tabourets ; 16 fils de forums (10 Forum Construire) ; Reddit 448 fils, presque rien en français.
+- **Persona** : `Niches/tabouret-de-bar/Persona et verbatims (2026-11-11).md`. Concurrents qui chiffrent (persona et angle de chacun), comptage des plaintes, persona, douleurs classées par comptage, désirs, objections et réponses, vocabulaire, prix psychologique (≈ 50 € l'unité payé, « hors prix » vers 200-300 €, « jetable » sous 25-30 €), awareness, angle proposé, 39 verbatims bruts sourcés.
+- **Découverte** : Monde du Tabouret expédie du Royaume-Uni ; retours de 35 à 300 € à la charge du client et douane sont la 1re source de 1★ « je garde un produit défectueux ».
+- **Sémantique** : onglet « Sémantique » du tableur des mots-clés, 59 pages, 178 questions sans doublon (G suggestion Google, S SEMrush, C client, I proposée), noms propres réels, mots des clients. Sources : 5 218 suggestions Google, 503 pages de concurrents et guides, 5 700 avis. Fiche de validation mise à jour (point 6 fait, V6 avancé : 10 traces de parole à valider).
+- **Pas fait** : les « Autres questions posées » de Google (captcha dès la 1re recherche, personne pour le résoudre). Script prêt : `_donnees-semantique-tabouret-2026-11-11/google_paa.mjs`.
+
+**À faire par Raji.** Valider l'angle proposé (§ 5 du persona) et les 10 traces de parole (V6). Se connecter à Trustpilot dans le Chrome 9251 pour récupérer les 4 300 avis restants de Monde du Tabouret (`node tp_collect2.mjs mondedutabouret.fr`). Rester devant l'écran pour le relevé des questions Google.
+
 ## [2026-11-11] — le-sac-chat : article « B&M », Pinterest et Instagram « le chargeur » publiés ; Search Console toujours déconnecté
 
 **Contexte.** Réveil de 14h20 sur quatre tâches en retard : article, Pinterest, Instagram, correction. La conversation du robot ouverte le matin était figée depuis 416 min : le robot l’a fermée et a purgé le verrou. Lien payant non confié (heure tirée au sort 17h24, témoin de solde du 10-11 à 15,00 €).

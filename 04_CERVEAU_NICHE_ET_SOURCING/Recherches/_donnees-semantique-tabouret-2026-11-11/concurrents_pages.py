@@ -5,7 +5,7 @@ import re, json, gzip, time, random, sys, threading, requests, concurrent.future
 from bs4 import BeautifulSoup
 sys.stdout.reconfigure(encoding='utf-8')
 UA = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36', 'Accept-Language': 'fr-FR,fr;q=0.9'}
-SITES = {'mondedutabouret.fr': 'https://mondedutabouret.fr/sitemap.xml', 'www.tabouret.fr': 'https://www.tabouret.fr/sitemap.xml', 'www.chaisier.fr': 'https://www.chaisier.fr/sitemap.xml',
+SITES = {'www.tabouret.fr': 'https://www.tabouret.fr/sitemap.xml', 'www.chaisier.fr': 'https://www.chaisier.fr/sitemap.xml',
          'dimehouse.fr': 'https://dimehouse.fr/sitemap.xml', 'www.heth.fr': 'https://www.heth.fr/sitemap.xml', 'www.maisonpavane.com': 'https://www.maisonpavane.com/sitemap.xml'}
 KEEP = re.compile(r'tabouret|chaises?-(de-)?bar|chaises?-haute|ilot|snack|comptoir|bar-', re.I)
 GUIDE = re.compile(r'/blogs?/|/guide|/conseil|/magazine|/journal|/pages/|/inspiration|guide-de-choix|hauteur', re.I)
@@ -14,7 +14,7 @@ def get(u, binary=False):
     for t in range(3):
         try:
             r = requests.get(u, headers=UA, timeout=25)
-            if r.status_code == 429: time.sleep(20 * (t + 1)); continue
+            if r.status_code == 429: time.sleep(8 * (t + 1)); continue
             return (r.content if binary else r.text) if r.ok else None
         except Exception: time.sleep(5)
     return None
@@ -51,14 +51,17 @@ def texte(u, dom):
 def site(dom, sm):
     L = locs(sm)
     cand = [u for u in L if KEEP.search(u) and not PROD.search(u)] + [u for u in L if GUIDE.search(u) and not PROD.search(u) and not KEEP.search(u)]
-    cand = list(dict.fromkeys(cand))[:180]
+    cand = list(dict.fromkeys(cand))[:130]
     print(dom, 'sitemap', len(L), 'retenues', len(cand), flush=True)
     out = []
     for u in cand:
         r = texte(u, dom)
         if r and (KEEP.search(u) or re.search(r'tabouret|chaise de bar|îlot', r['texte'], re.I)):
             r['type'] = 'guide' if GUIDE.search(u) else 'collection'; out.append(r)
-        time.sleep(2 + random.random() * 2)
+        time.sleep(1.2 + random.random() * 1.5)
+        if len(out) % 10 == 0 and out:
+            json.dump(out, open(f'pages_{dom}.json', 'w', encoding='utf-8'), ensure_ascii=False)
+    json.dump(out, open(f'pages_{dom}.json', 'w', encoding='utf-8'), ensure_ascii=False)
     print(dom, 'pages lues', len(out), flush=True)
     return out
 res = []
