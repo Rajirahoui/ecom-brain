@@ -29,3 +29,14 @@ args = [
 
 [mcp_servers.ubersuggest]
 url = "https://ubersuggest-mcp.neilpatelapi.com/mcp"
+
+[mcp_servers.chrome-raji]
+command = "npx"
+args = [
+    "-y",
+    "@playwright/mcp@latest",
+    "--extension",
+]
+
+[mcp_servers.chrome-raji.env]
+PLAYWRIGHT_MCP_EXTENSION_TOKEN = "zuFgbXjinogYwntfCtfc4d01S7e1VpPcr41j06mtisI"

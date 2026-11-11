@@ -87,3 +87,11 @@ _Alimenté à chaque session d'apprentissage._
 | ROMI : écrit « 0,40 % » / « 0,75 % » pour 40 % / 75 % (2 fois). 0,75 = 75 % ; 0,75 % = 0,0075 | ROI | 2026-11-08 | |
 | ROMI : met le coût de la pub à la place des ventes devant × CM, puis veut soustraire le coût avant × CM (coût retiré 2 fois). Ordre : ventes × CM, puis − coût, une seule fois | ROI | 2026-11-08 | |
 | Croit qu'un tableau de valeurs est toujours exponentiel. Faire les 2 tests : soustraction constante → linéaire ; division constante → exponentielle (quiz 40-55-70-85) | 01 | 2026-11-08 | |
+| Pose X et Y avec des chiffres (Y = 40 000, X = 3 ans). X et Y sont des **noms** : X = les années, Y = le CA ; les chiffres vont dedans | 01 | 2026-11-11 | |
+| Bloque sur m quand l'énoncé ne donne qu'un point (2018 ; 40 000) + « +6 000 € tous les 3 ans ». Fabriquer le 2ᵉ point : (2021 ; 46 000), puis m = Δy / Δx | 01 | 2026-11-11 | |
+| Confond le p de y = m·x + p (le départ) et le p de R = p·x (le prix). p seul à la fin = départ ; p collé au x = prix | 01 | 2026-11-11 | |
+| Point mort : après x = 200, ne sait pas pourquoi remplacer x dans R (écrit « 200 fois x ») ; calcule 30 × 200 = 3 000. Une fois x trouvé, x **devient** 200 ; les euros du point mort = R seulement (CT pour vérifier) | 01 | 2026-11-11 | |
+| Couverture des frais fixes : redonne la quantité du point mort (200). R = **CF**, pas R = CT : on paie moins de choses → moins de pièces (100) | 01 | 2026-11-11 | |
+| Exponentielle, doublé : remplace y par **2** et divise b par 2. Non : y = 2 × b (3 600), puis on divise **les deux côtés** par b → 2 = facteur^(x/n) | 01 | 2026-11-12 | |
+| log 1,1 recopié 0,414 / 0,4139 / 0,41 : oublie le **0 juste après la virgule** (0,0414). Contrôle : log 1,1 < log 2 = 0,301. Taper log(2) ÷ log(1.1) d'un coup | 01 | 2026-11-12 | |
+| Isoler x dans log 2 = (x/2)·log 1,1 : veut soustraire les logs puis diviser par 2. Opération contraire : × devient ÷, ÷ 2 devient × 2 (comme 30x = 3 000) | 01 | 2026-11-12 | |

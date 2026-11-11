@@ -305,6 +305,14 @@ Le chiffre d'affaires d'une entreprise augmente de 30 % tous les 4 ans. Donner l
 - **x = année demandée − première année du tableau** (2010 − 2002 = 8). Jamais l'année elle-même.
 - Vérifier le résultat avec le tableau : en 2004, x = 2 → 32 · 2¹ = 64 ✓.
 
+**Trucs de Raji (session du 2026-11-11, linéaire guidée)**
+- **Partir de la question, pas des chiffres.** « Donner la relation » → j'écris y − y₁ = m·(x − x₁) → elle a 3 trous (y₁, x₁, m) → je les cherche dans l'énoncé.
+- **Formule 1 = l'outil, formule 2 = le résultat.** m = Δy / Δx fabrique m ; y − y₁ = m·(x − x₁) utilise m et donne la relation.
+- **Il manque le 2ᵉ point ? Fabrique-le.** « +6 000 € tous les 3 ans » depuis (2018 ; 40 000) → (2021 ; 46 000). Le haut et le bas de m sont les deux chiffres de la phrase : m = 6 000 / 3.
+- **X et Y sont des tiroirs** avec une étiquette (les années, le CA) ; les chiffres vont dedans.
+- **p seul à la fin = départ** (y = m·x + p) ; **p collé au x = prix** (R = p·x).
+- « Estimer le CA en 2027 » = combien d'euros en 2027 → 2027 remplace x, le montant trouvé est y.
+
 ## À retenir par cœur
 
 - **Fonction linéaire** : f(x) = m·x + p, m = pente (coefficient angulaire), p = ordonnée à l'origine. Croissante si m > 0, décroissante si m < 0.
@@ -330,6 +338,7 @@ Le chiffre d'affaires d'une entreprise augmente de 30 % tous les 4 ans. Donner l
 - **Calculer le break-even point avant de faire le graphique** : sans lui sur l'échelle, le graphique ne sert à rien.
 - **La semaine prochaine : séance d'exercices sur les fonctions** (syllabus p. 15-16, exercices 1 à 14, réponses en fin de syllabus p. 83-84). Le prof conseille d'avoir ces pages sous la main ce jour-là (« deux ou trois pages par chapitre »). ⚠️ [doute : il a demandé qui avait imprimé — mot mal transcrit (« confirmé le de ») — probablement le syllabus.]
 - **Correctifs.** Les slides corrigent les exemples faits en classe, dont l'exercice 2 (point mort) et l'exercice 9 (CA qui triple). Le **correctif des exercices du syllabus est sur HELMo Learn** ; les réponses finales sont en fin de syllabus (slide « Place aux exercices »). Il demande d'essayer **sans** regarder : « l'idée, c'est de se mettre en action ».
+- **Exercice 12 (p. 16), correction du prof rapportée par Raji le 2026-11-11** : le PNB de 1 800 « $USD » est une erreur du syllabus, c'est **1 800 €**. La réponse finale (3 344,45) s'écrit donc en euros.
 - **Contenu réduit** : les slides des fonctions linéaires précisent « contenu réduit par rapport au syllabus », et « Équilibre du marché (O/D) » est barré.
 - **Vidéos** : le prof a enregistré des vidéos YouTube **non répertoriées** avec l'explication audio des exercices et de leur résolution, pour ce chapitre et deux autres (pas pour les rappels). Le lien est sur les slides (un petit triangle). Il conseille de les réécouter.
 - **Attitude en classe** : celui qui est là fait les exercices et se tait ; ceux qui préfèrent leur téléphone peuvent sortir.
