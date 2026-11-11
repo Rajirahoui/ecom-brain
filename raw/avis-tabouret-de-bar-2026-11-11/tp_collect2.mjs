@@ -17,7 +17,15 @@ await sleep(2000);
 const build = await page.evaluate(() => JSON.parse(document.querySelector('#__NEXT_DATA__').textContent).buildId);
 const n = await page.evaluate(() => JSON.parse(document.querySelector('#__NEXT_DATA__').textContent).props.pageProps.businessUnit?.numberOfReviews);
 const all = [...prev], seen = new Set(prev.map(v => v.id));
-const save = () => fs.writeFileSync(out, JSON.stringify({ domaine: DOM, collecte: new Date().toISOString(), total_annonce: n, avis: all }, null, 1));
+// OneDrive verrouille parfois le fichier pendant sa synchro (erreur UNKNOWN -4094) : on réessaie au lieu de planter.
+const save = () => {
+  const data = JSON.stringify({ domaine: DOM, collecte: new Date().toISOString(), total_annonce: n, avis: all }, null, 1);
+  for (let t = 0; t < 10; t++) {
+    try { fs.writeFileSync(out, data); return; }
+    catch (e) { const until = Date.now() + 2000; while (Date.now() < until) {} }
+  }
+  console.log('écriture impossible, on continue');
+};
 async function get(p, stars, extra = {}) {
   return page.evaluate(async ({ build, dom, p, stars, extra }) => {
     const q = new URLSearchParams({ businessUnit: dom, languages: 'all', ...extra });
