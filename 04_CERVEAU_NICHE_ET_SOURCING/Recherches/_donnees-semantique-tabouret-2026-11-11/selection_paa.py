@@ -59,6 +59,11 @@ PATCH = [
   ('chaise de bar avec accoudoir', 'Accoudoirs ou pas : que choisir pour les enfants ?', 'Chaise de bar avec ou sans accoudoirs ?', 'Les chaises avec ou sans accoudoirs ?'),
   ('chaise de bar cuir', 'Le cuir craquelle-t-il avec le temps ?', 'Comment réparer un cuir craquelé ?', 'Comment réparer un cuir craquelé ?'),
   ('tabouret de bar cuir', 'Le cuir est-il vraiment plus durable que le simili ?', 'Comment reconnaître le cuir véritable ?', 'Comment reconnaître le cuir véritable ?'),
+  ('tabouret de bar tissu', 'Le tissu est-il plus confortable que le simili ?', 'Quels sont les inconvénients du similicuir ?', 'Quels sont les inconvénients du similicuir ?'),
+  ('tabouret de bar pivotant', 'Pivotant et réglable : est-ce plus fragile ?', 'Pourquoi choisir un tabouret de bar pivotant ?', 'Pourquoi choisir un fauteuil ou une chaise pivotant(e) ?'),
+  ('tabouret de bar avec dossier', 'Dossier bas ou haut : que choisir pour manger ?', 'Tabouret avec dossier haut ou bas : lequel choisir ?', 'Quelle chaise choisir, avec un dossier haut ou bas ?'),
+  ('tabouret de bar sans dossier', 'Sans dossier, est-ce confortable pour manger ?', 'Comment appelle-t-on une chaise sans dossier ?', 'Comment appelle-t-on une chaise sans dossier ?'),
+  ('tabouret de bar blanc', 'Comment garder un tabouret blanc propre ?', 'Quel est le meilleur nettoyant pour le cuir blanc ?', 'Quel est le meilleur nettoyant pour le cuir blanc ?'),
 ]
 
 def appliquer(S):

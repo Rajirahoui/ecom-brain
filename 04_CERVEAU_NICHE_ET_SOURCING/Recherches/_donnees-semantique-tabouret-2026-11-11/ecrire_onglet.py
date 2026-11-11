@@ -27,7 +27,7 @@ if 'Sémantique' in wb.sheetnames: del wb['Sémantique']
 ws = wb.create_sheet('Sémantique', index=2)
 ws.append(['Sémantique par page · mots proches (LSI), questions H2/H3, noms propres, mots des clients'])
 ws.append(['Relevé du 2026-11-11. Méthode La Meute 9.7 et leçon 14 : mots proches mais pas synonymes, glissés naturellement ; 3 ou 4 questions par page, chacune utilisée une seule fois sur le site ; noms propres réels. '
-           'Source des questions : P = « Autres questions » de Google FR (relevé du 2026-11-11, 75 recherches sur 127), G = suggestion Google FR, S = requête réelle SEMrush (base du 2026-11-02), C = question d’un client (avis, forum), I = proposée, pas encore confirmée par Google. '
+           'Source des questions : P = « Autres questions » de Google FR (relevé du 2026-11-11, 127 recherches), G = suggestion Google FR, S = requête réelle SEMrush (base du 2026-11-02), C = question d’un client (avis, forum), I = proposée, pas encore confirmée par Google. '
            'Mots en italique dans la colonne E : proposés, absents des 5 218 suggestions, 19 633 mots SEMrush, 503 pages concurrentes et 5 700 avis lus.'])
 ws.append([])
 hdr = ['N°', 'Colonne du menu', 'Page (H1)', 'Mots sémantiques à placer', 'dont proposés (pas vus dans les données)', 'Questions H2/H3 (source)', 'Noms propres', 'Mots des clients (à reprendre tels quels)', 'Pages concurrentes lues']

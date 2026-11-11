@@ -12,5 +12,5 @@ Sortie : onglet « Sémantique » du tableur `../2026-11-02 — Mots-clés tabou
 | `distinctifs.txt` | Les mêmes candidats, classés par ce qu'ils ont de propre à la page. |
 | `selection.py` | **La sélection finale**, faite à la main sur ces données (règles de la formation en tête de fichier). |
 | `ecrire_onglet.py` | Écrit l'onglet. |
-| `google_paa2.mjs` → `google_paa.json` | « Autres questions » de Google, sur les requêtes-questions (Google ne les affiche pas sur les requêtes de collection). Liste des requêtes : `selection_questions.json`. 75 sur 127 faites le 2026-11-11 ; relancer pour finir (reprise sans doublon), captcha à cocher à la main. Les questions de relance de l'aperçu IA (« votre cuisine… ») sont à écarter. |
+| `google_paa2.mjs` → `google_paa.json` | « Autres questions » de Google, sur les requêtes-questions (Google ne les affiche pas sur les requêtes de collection). Liste des requêtes : `selection_questions.json`. 127 faites le 2026-11-11 (reprise sans doublon possible), captcha à cocher à la main. Les questions de relance de l'aperçu IA (« votre cuisine… ») sont à écarter. |
 | `selection_paa.py` | Les questions de l'onglet remplacées par des questions Google (source P). Lu par `ecrire_onglet.py`. |
