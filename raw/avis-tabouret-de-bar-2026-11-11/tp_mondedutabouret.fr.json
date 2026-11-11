@@ -1,6 +1,6 @@
 {
  "domaine": "mondedutabouret.fr",
- "collecte": "2026-11-11T14:52:15.487Z",
+ "collecte": "2026-11-11T14:52:19.175Z",
  "total_annonce": 8056,
  "avis": [
   {
@@ -63769,6 +63769,76 @@
    "titre": "Correct mais livraison peu commode",
    "texte": "Livraison rapide mais obligation d'être présent une journée entière pour attendre la réception.",
    "date": "2013-10-24T19:40:08.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "5241fedd00006400025b706f",
+   "note": 3,
+   "titre": "quelques rayures et impacts sur ma marchandise",
+   "texte": "marchandises mal protégés dans les colis. Des petites rayures sur les socles et un petit trou sur le garnissage d' un des tabourets.",
+   "date": "2013-09-24T21:06:37.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nIl est très difficile pour nous de répondre à votre avis sur les défauts que vous semblez constater sur nos produits, puisque nous ne retrouvons pas de traces d'éventuels échanges avec notre Service après-vente.\n\nNous sommes joignables gratuitement depuis la France au 08 05 11 12 32 et par mail à l'adresse contact@mondedutabouret.fr.\n\nCordialement,\n\nEmma\nService Client"
+  },
+  {
+   "id": "5232eafc0000640002594974",
+   "note": 3,
+   "titre": "Tabourets de bar.",
+   "texte": "Problème de livraison: délais non respectés, un emballage abimé. \r\nPour le reste, les produits sont conformes à mes attentes.",
+   "date": "2013-09-13T10:37:48.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nMerci pour votre message.\n\nJe viens de vérifier le suivi de votre colis sur le site de Chronopost et il est vrai que Chronopost semble avoir eu des difficultés à vous trouver.\nVeuillez nous excuser pour la gêne occasionnée.\n\nNous sommes heureux que les produits vous plaisent.\n\nCordialement.\n\nLudovic\nService Client.\n08 05 11 12 32"
+  },
+  {
+   "id": "5230a046000064000258f056",
+   "note": 3,
+   "titre": "case pour cas particulier : SVP LIRE ET VERIFIER !",
+   "texte": "Dans la commande passée, j'ai précisé dans la case destinée à cet effet de ne pas effectuer la livraison avant le 10/09. Cela n'a pas été tenu en compte et chrono poste a présenté la livraison deux fois chez\r\nmoi & J'ai du me faire accompagner pour récupérer ces deux gros  paquets :\r\ntravail inutile pour la poste (charmants), supplément de travail et perte de temps pour moi !  Traiter les questions un peu plus humainement si possible\r\nC'est dommage car les produits sont très satisfaisants.",
+   "date": "2013-09-11T16:54:30.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNormalement nous respectons les demandes des clients. Dans votre cas une erreur humaine a fait que votre commande a été expédiée directement.\n\nLe principal est que les produits vous plaisent, encore toutes nos excuses pour le désagrément.\n\nCordialement.\n\nLudovic\nService Client.\n08 05 11 12 32"
+  },
+  {
+   "id": "522256fb000064000257106b",
+   "note": 3,
+   "titre": "Disponibilité... mais sous 3 mois minimum !",
+   "texte": "Après avoir passé commande, nous sommes rappelés téléphoniquement le jour ouvré suivant pour :\r\n1) nous indiquer que le modèle commandé n'est pas disponible avant au moins 3 mois,\r\n2) nous proposer de choisir éventuellement un autre modèle pour être livrés plus rapidement,\r\n3) nous répondre que le montant de la commande était encaissé au moment de la commande et non à l'expédition de celle-ci.\r\nEspérons que nous obtiendrons les articles commandés",
+   "date": "2013-08-31T20:50:03.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous avons riens a ajouter à votre avis.\n\nMerci de votre compréhension, encore toutes nos excuses pour ce délais.\n\nNous vous assurons que vous obtiendrez vos produits.\n\nBien Cordialement.\n\nLe Service Client"
+  },
+  {
+   "id": "51c4c3b900006400024bd706",
+   "note": 3,
+   "titre": "Livraison ultra rapide, coi lis bien protégé",
+   "texte": "Livraison rapide mais sans avertissement. Mail reçu la veille indiquant qu'il fallait attendre 2jours avant de contacter le livreur pour convenir d'une date de livraison. Soit un désaccord entre le courriel et la rêalité de la livraison. Une chance qu'il y avait qqun à  la maison  pour réceptionner le colis!!",
+   "date": "2013-06-21T21:20:57.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "519f34a90000640002474f0e",
+   "note": 3,
+   "titre": "Livraison laissant à désirer",
+   "texte": "Les colis ont été livrés et laissés sans que personne ne soit présent... je n'ai reçu aucun appel m'informant de la date de livraison et encore moins de mes disponibilités....",
+   "date": "2013-05-24T09:36:41.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous sommes désolés d'entendre vos soucis de livraison avec notre prestataire Chronopost.\n\nNous vous prions de nous excuser pour le non professionnalisme de ce livreur.\n\nNous espérons toute fois que nos produits vous plaisent.\n\nA bientôt.\n\nLudovic\nService Client.\n08.05.11.12.32"
+  },
+  {
+   "id": "513f6f5400006400023cdf91",
+   "note": 3,
+   "titre": "En bonne voie",
+   "texte": "Problèmes à la commande, ensuite un accueil très arrangeant pour arranger le manque de produits... Et là très mauvaise coordination entre le transporteur et le client, puisque j'ai réceptionné les tabourets par hasard, je sortais de chez moi !!!! et je n'ai pas été averti de leur arrivée.",
+   "date": "2013-03-12T18:09:24.000Z",
    "experience": null,
    "pays": "FR",
    "reponse": null
