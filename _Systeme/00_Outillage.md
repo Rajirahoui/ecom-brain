@@ -55,6 +55,7 @@ Le code vit dans `_Scripts/`, pas ici. Les recettes ci-dessus s'y adossent :
 | `_Scripts/delink.py` | applique la discipline : dégrade en chemin code-inline tout wikilink qui la viole |
 | `_Scripts/relink.py` | réécrit les wikilinks après un déplacement de fichiers |
 | `_Scripts/chrome_invisible.sh` | lance un Chrome pilotable par CDP sans aucune fenêtre (headless, sessions gardées) · tests : `_Scripts/test_chrome_invisible.py` |
+| `_Scripts/playwright_mcp_invisible.sh` | serveur MCP `playwright` branché sur ce Chrome invisible (portée locale) · tests : `_Scripts/test_playwright_mcp_invisible.py` |
 
 ## Zéro fenêtre — ordre de Raji du 2026-11-11
 
@@ -65,7 +66,7 @@ Le code vit dans `_Scripts/`, pas ici. Les recettes ci-dessus s'y adossent :
 |---|---|
 | Un Chrome pilotable par CDP | `sh _Scripts/chrome_invisible.sh <port> <dossier-profil>` : Chrome en mode headless, qui garde les sessions du profil. Jamais lancer le binaire Chrome à la main, jamais `open -a`. |
 | Un site où Raji doit se connecter | `chrome_invisible.sh --visible <port> <profil>` le relance en fenêtre, **sur sa demande seulement**. Le robot le repasse invisible à son réveil suivant. |
-| Naviguer avec le MCP | le serveur `playwright` lance un Chrome headless avec son propre profil. `chrome-raji` pilote le vrai Chrome de Raji par l'extension et ouvre un onglet devant lui : seulement s'il le demande. Il est déclaré en portée locale (`claude mcp add -s local`, dans `~/.claude.json`), jeton compris, donc hors git. |
+| Naviguer avec le MCP | le serveur `playwright` passe par `_Scripts/playwright_mcp_invisible.sh` : Chrome invisible du lanceur commun, port 9450, profil `~/.claude/pw-mcp-invisible`. Sur un profil neuf, Google peut répondre par sa page de vérification : on ne la contourne pas. `chrome-raji` pilote le vrai Chrome de Raji par l'extension et ouvre un onglet devant lui : seulement s'il le demande. Il est déclaré en portée locale (`claude mcp add -s local`, dans `~/.claude.json`), jeton compris, donc hors git. |
 | Une image | `_Scripts/codex_image_cli.sh`. Jamais piloter l'app ChatGPT (activate, clic, cmd+V). |
 | La conversation du robot Google | elle tourne dans `screen robot-claude` (la voir : `screen -r robot-claude`). Mécanique et historique : `Obsidian Google/_Scripts/robot-google.sh`, bloc « ZERO FENETRE ». |
 
