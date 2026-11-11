@@ -443,5 +443,41 @@
    "Couleur terracotta et beige",
    "Navigation par pages"
   ]
+ },
+ "chaise de bar velours || Le velours est-il adapté à une cuisine": {
+  "paa": [
+   "UNE QUESTION ?",
+   "Quel blanc choisir ?",
+   "Quelles couleurs pour un couloir ?",
+   "Comment valider mon choix couleurs ?",
+   "Comment calculer ma quantité de peinture ?",
+   "Comment peindre sur une ancienne peinture ?",
+   "Quand enlever le scotch ou l'adhésif ?",
+   "Quelle peinture appliquer dans une cuisine ?",
+   "Quelle peinture lessivable pour les murs de la cuisine et meubles ?",
+   "Quelle est la meilleure couleur pour peindre sa cuisine ?",
+   "Quelle peinture choisir pour les meubles de cuisine ?",
+   "Comment peindre une cuisine et son carrelage ?",
+   "Comment nettoyer la peinture d'une cuisine ?"
+  ],
+  "assoc": []
+ },
+ "chaise de bar velours || Velours côtelé ou velours ras": {
+  "paa": [
+   "QUELS SONT LES DIFFÉRENTS TYPES DE VELOURS ?",
+   "Comment comprendre les différents programmes de lavage en machine ?",
+   "Comment avoir un linge tout doux sans adoucissant ?",
+   "COMMENT ENLEVER RAPIDEMENT LES MAUVAISES ODEURS DE SA MACHINE À LAVER ?",
+   "COMMENT ENLEVER UNE TACHE DE DÉCOLORATION SUR UN VÊTEMENT ?",
+   "COMMENT FIXER LA COULEUR D’UN VÊTEMENT ?",
+   "Comment bien utiliser un adoucissant pour un linge encore plus doux et résistant ?",
+   "Comment éviter les mauvaises odeurs de linge après un lavage ?",
+   "COMMENT LAVER, RAVIVER ET BLANCHIR SES TORCHONS ?",
+   "COMMENT ASSOUPLIR UN TISSU TROP RAIDE ?",
+   "QUELLES HUILES ESSENTIELLES POUR PARFUMER LE LINGE ?",
+   "COMMENT BLANCHIR SON LINGE NATURELLEMENT ?",
+   "COMMENT ENLEVER LES POILS D'ANIMAUX DANS LA MACHINE À LAVER ET LE SÈCHE-LINGE ?"
+  ],
+  "assoc": []
  }
 }
