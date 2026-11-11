@@ -1,6 +1,6 @@
 {
  "domaine": "mondedutabouret.fr",
- "collecte": "2026-11-11T14:52:19.175Z",
+ "collecte": "2026-11-11T14:52:47.078Z",
  "total_annonce": 8056,
  "avis": [
   {
@@ -63841,6 +63841,106 @@
    "date": "2013-03-12T18:09:24.000Z",
    "experience": null,
    "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "5ec23d0525e5d20a88987757",
+   "note": 4,
+   "titre": "Livraison un peu lente mais je…",
+   "texte": "Livraison un peu lente mais je comprends les circonstances",
+   "date": "2020-05-18T07:45:09.000Z",
+   "experience": "2020-05-18T07:45:09.000Z",
+   "pays": "BE",
+   "reponse": null
+  },
+  {
+   "id": "5c54130b97afa10bf07566c5",
+   "note": 4,
+   "titre": "Bon produit. À recommander",
+   "texte": "Bon produit. Livraison top",
+   "date": "2019-02-01T09:36:11.000Z",
+   "experience": "2019-02-01T09:36:11.000Z",
+   "pays": "BE",
+   "reponse": null
+  },
+  {
+   "id": "5c2623fc9d37800a105817d0",
+   "note": 4,
+   "titre": "Top. Super",
+   "texte": "Top. No problemo. A conseiller",
+   "date": "2018-12-28T13:24:12.000Z",
+   "experience": "2018-12-28T13:24:12.000Z",
+   "pays": "BE",
+   "reponse": null
+  },
+  {
+   "id": "5c0518139d37800a687f8b35",
+   "note": 4,
+   "titre": "Très bon choix",
+   "texte": "Les tabourets sont conformes au descriptif que nous avions pu lire sur le site. Aucun regret. Ils correspondent tout à fait à ce que nous voulions.",
+   "date": "2018-12-03T11:48:35.000Z",
+   "experience": "2018-12-03T11:48:35.000Z",
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "5bbf20d89d378009b0c613fd",
+   "note": 4,
+   "titre": "À conseiller",
+   "texte": "Bien - bon traitement de commande sans problème particulier.",
+   "date": "2018-10-11T10:07:20.000Z",
+   "experience": "2018-10-11T10:07:20.000Z",
+   "pays": "BE",
+   "reponse": null
+  },
+  {
+   "id": "5ba8d41b8c83fd0b58db8cc6",
+   "note": 4,
+   "titre": "À recommander",
+   "texte": "À recommander. Bon produit",
+   "date": "2018-09-24T12:10:03.000Z",
+   "experience": "2018-09-24T12:10:03.000Z",
+   "pays": "BE",
+   "reponse": null
+  },
+  {
+   "id": "5b3f748f6d33bc0e8415f199",
+   "note": 4,
+   "titre": "Livraison des articles en stock rapide.",
+   "texte": "Livraison des articles en stock rapide.\nBelle finition des tabourets recus.",
+   "date": "2018-07-06T13:54:23.000Z",
+   "experience": "2018-07-06T13:54:23.000Z",
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "5b2e035b6d33bc0c94acd172",
+   "note": 4,
+   "titre": "Transaction sans problème.",
+   "texte": "Transaction sans problème.",
+   "date": "2018-06-23T08:22:50.000Z",
+   "experience": "2018-06-23T08:22:50.000Z",
+   "pays": "BE",
+   "reponse": null
+  },
+  {
+   "id": "5ae59c036d33bc032094bdd7",
+   "note": 4,
+   "titre": "Bonne réactivité et bon traitement de…",
+   "texte": "Bonne réactivité et bon traitement de commande;",
+   "date": "2018-04-29T10:18:42.000Z",
+   "experience": "2018-04-29T10:18:42.000Z",
+   "pays": "BE",
+   "reponse": null
+  },
+  {
+   "id": "5a607e1c6116dd0f1078f302",
+   "note": 4,
+   "titre": "Livraison parfaite",
+   "texte": "Livraison parfaite. A recommander",
+   "date": "2018-01-18T10:59:39.000Z",
+   "experience": "2018-01-18T10:59:39.000Z",
+   "pays": "BE",
    "reponse": null
   }
  ]
