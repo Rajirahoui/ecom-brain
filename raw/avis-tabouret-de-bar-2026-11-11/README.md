@@ -6,7 +6,7 @@ Toutes les collectes passent par le Chrome de débogage du port **9251** (profil
 
 | Fichier | Source | Contenu |
 |---|---|---|
-| `tp_mondedutabouret.fr.json` | Trustpilot | 3 713 avis sur 8 056. Les **1 000 premiers** = 200 par note (1 à 5★), sans filtre de mot : c'est l'échantillon des comptages. Les suivants viennent des filtres par période et par mot cherché (hauteur, vérin, confort…). |
+| `tp_mondedutabouret.fr.json` | Trustpilot | 6 837 avis sur 8 056 (compte de Raji connecté à partir de 15h45). Les **1 000 premiers** = 200 par note (1 à 5★), sans filtre de mot : échantillon des comptages de satisfaits. Tous les 1 à 3★ sont présents. |
 | `tp_tabouret.fr.json`, `tp_www.4-pieds.com.json`, `tp_chaisier.fr.json`, `tp_dimehouse.fr.json`, `tp_drawer.fr.json`, `tp_heth.fr.json` | Trustpilot | Tous les avis publiés (11, 27, 48, 61, 271, 320). |
 | `amazon-produits.json` | Amazon.fr, 18 recherches | Produits trouvés, prix, nombre d'avis, sélection retenue. |
 | `amazon-avis.json` | Amazon.fr, compte de Raji connecté | Avis des tabourets de bar les plus commentés, par note (`filtre`). Le champ `date` dit le pays (« Avis laissé en France le… ») : l'analyse ne garde que la France. |

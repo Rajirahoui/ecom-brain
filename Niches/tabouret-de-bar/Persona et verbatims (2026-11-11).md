@@ -18,14 +18,14 @@ tags: [tabouret-de-bar, persona, verbatims, mining, objections, concurrents]
 
 | Source | Volume | Ce qu'elle apporte |
 |---|---|---|
-| Trustpilot, **Monde du Tabouret** | 3 713 avis sur 8 056 (2013-2026) | Le n° 1 du SEO français. Sans compte, Trustpilot s'arrête à la page 10 : j'ai pris 200 avis par note (échantillon sans biais, sert aux comptages) puis élargi par période et par mot cherché (« hauteur », « vérin », « bancal »…). |
+| Trustpilot, **Monde du Tabouret** | 6 837 avis sur 8 056 (2013-2026), dont tous les 1 à 3★ | Le n° 1 du SEO français. Récolte complète une fois le compte Trustpilot de Raji connecté (sans compte, Trustpilot s'arrête à la page 10). |
 | Trustpilot, autres vendeurs | tabouret.fr 11, 4 Pieds 27, Chaisier 48, Dimehouse 61, Drawer 271, H&H 320 | Les 3 spécialistes du top 10 Google, plus 3 généralistes qui vendent des chaises de bar. |
 | Amazon.fr | 1 506 avis laissés en France sur 30 tabourets de bar (3 427 au total avec les autres pays) | Les produits les plus commentés sur 18 recherches (« tabouret de bar », « … réglable », « … velours », « … îlot central »…). Compte de Raji connecté. |
 | Forums | 16 fils (10 sur Forum Construire, jusqu'à 55 000 lectures ; Doctissimo, aufeminin, PC Astuces, Système D, Bricoleur du dimanche), 2008-2018 | La langue de l'acheteur **avant** l'achat : « Manger sur des tabourets bar, votre avis ? », « Tabourets pour ilot?? », « Ilot central ou table avec des enfants? »… |
 | Reddit | 448 fils (69 en français, peu sur le sujet) | Le Reddit français parle îlot et cuisine, presque jamais tabouret. Sert peu. |
 | Suggestions Google FR | 5 218 suggestions, 260 questions sur le sujet | Ce que les gens tapent : la hauteur écrase tout. |
 
-Les chiffres des tableaux qui suivent comptent les **mentions** (un avis peut parler de plusieurs choses). Ils portent sur les vendeurs de tabourets seulement (Monde du Tabouret échantillon, tabouret.fr, Chaisier, 4 Pieds, Amazon) : 1 118 avis de 1 à 3★ et 1 357 avis de 4 à 5★.
+Les chiffres des tableaux qui suivent comptent les **mentions** (un avis peut parler de plusieurs choses). Ils portent sur les vendeurs de tabourets seulement (Monde du Tabouret, tabouret.fr, Chaisier, 4 Pieds, Amazon) : les 1 583 avis de 1 à 3★, et un échantillon de 1 357 avis de 4 à 5★ (200 par note pour Monde du Tabouret, plus Amazon).
 
 ## 1. Les concurrents qui chiffrent (étape 1 de la formation)
 
@@ -41,21 +41,21 @@ Ce que ça dit : les spécialistes vendent tous **le choix**. Aucun ne vend **la
 
 ## 2. Ce qui fait écrire un client
 
-### Mécontent (1 118 avis de 1 à 3★)
+### Mécontent (1 583 avis de 1 à 3★)
 
 | Sujet | Part | Ce que ça recouvre |
 |---|---|---|
-| Livraison et délai | 34 % | Délai annoncé faux, livraison en plusieurs fois, colis attendu des mois. |
+| Livraison et délai | 44 % | Délai annoncé faux, livraison en plusieurs fois, colis attendu des mois. |
 | Qualité, solidité | 34 % | « qualité bas de gamme », finitions, rouille, soudures. |
-| Confort | 26 % | Assise dure, on glisse, dossier trop bas, mal aux fesses. |
-| Montage | 24 % | Trous qui ne tombent pas en face, vis manquantes, notice en anglais. |
+| Montage | 27 % | Trous qui ne tombent pas en face, vis manquantes, notice en anglais. |
+| Confort | 23 % | Assise dure, on glisse, dossier trop bas, mal aux fesses. |
 | Arrivé abîmé | 22 % | Rayures, chocs, dossier frotté contre le pied dans le carton. |
 | Service client | 21 % | Pas de réponse, gestes commerciaux de 5 à 20 €. |
 | Revêtement (simili, tissu) | 9 % | Tache, pèle, craquelle, se déchire au bout de 4 mois à 6 ans. |
-| Stabilité, bancal | 8 % | Pieds tordus, 5 mm d'écart, « je me balance ». |
-| Hauteur | 7 % | Trop haut, trop bas, dimensions du site fausses. |
+| Stabilité, bancal | 7 % | Pieds tordus, 5 mm d'écart, « je me balance ». |
+| Hauteur | 6 % | Trop haut, trop bas, dimensions du site fausses. |
 | Vérin, réglage | 4 % | Descend tout seul, ne tient pas en position haute, manette cassée. |
-| Origine cachée (Royaume-Uni, Chine) | 4 % | Douane, retours hors de prix. |
+| Origine cachée (Royaume-Uni, Chine) | 3 % | Douane, retours hors de prix. |
 
 ### Satisfait (1 357 avis de 4 à 5★)
 
@@ -73,13 +73,13 @@ Solidité (41 %), montage facile (32 %), **beauté et rendu dans la cuisine (32 
 
 ### Douleurs (classées par comptage dans les avis de 1 à 3★)
 
-1. **Le tabouret qui ne tient pas** — qualité et solidité 34 %, revêtement 9 %, bancal 8 %, vérin 4 %. Vérin qui redescend, pied bancal, assise qui grince, simili qui pèle. Vécu comme une trahison du prix (« A 130€ le tabouret On peut espérer du zéro défaut »).
-2. **L'inconfort pour manger** — 26 %. Assise dure ou glissante, dossier trop bas, repose-pieds trop bas en position haute.
-3. **Le montage raté** — 24 %. Trous mal percés, vis manquantes, « 3 h pour monter un tabouret ».
-4. **Le colis abîmé et la livraison** — 22 % et 34 %. Délai annoncé faux, livraison en plusieurs fois, rayures et chocs à l'ouverture.
-5. **Se tromper de hauteur sans pouvoir essayer, puis payer le retour** — 7 % des avis seulement, mais c'est **la première question avant l'achat** : près de la moitié des questions Google (126 sur 260) et un tiers des fils de forum portent sur la hauteur. Le retour d'un colis encombrant (35 à 300 €) fait garder un produit qui ne va pas.
+1. **Le tabouret qui ne tient pas** — qualité et solidité 34 %, revêtement 9 %, bancal 7 %, vérin 4 %. Vérin qui redescend, pied bancal, assise qui grince, simili qui pèle. Vécu comme une trahison du prix (« A 130€ le tabouret On peut espérer du zéro défaut »).
+2. **Le montage raté** — 27 %. Trous mal percés, vis manquantes, « 3 h pour monter un tabouret ».
+3. **L'inconfort pour manger** — 23 %. Assise dure ou glissante, dossier trop bas, repose-pieds trop bas en position haute.
+4. **Le colis abîmé et la livraison** — 22 % et 44 %. Délai annoncé faux, livraison en plusieurs fois, rayures et chocs à l'ouverture.
+5. **Se tromper de hauteur sans pouvoir essayer, puis payer le retour** — 6 % des avis seulement, mais c'est **la première question avant l'achat** : près de la moitié des questions Google (126 sur 260) et un tiers des fils de forum portent sur la hauteur. Le retour d'un colis encombrant (35 à 300 €) fait garder un produit qui ne va pas.
 
-La douleur n° 4 tient au vendeur (stock, transporteur, emballage) : elle se règle par l'exploitation, pas par l'angle. Les n° 1, 2 et 5 tiennent au produit et au choix : c'est là que se joue l'angle.
+La douleur n° 4 tient au vendeur (stock, transporteur, emballage) : elle se règle par l'exploitation, pas par l'angle. Les n° 1, 2, 3 et 5 tiennent au produit et au choix : c'est là que se joue l'angle.
 
 ### Désirs (l'état rêvé, dans leurs mots)
 
@@ -128,7 +128,7 @@ Zone de confiance : 80 à 150 € l'unité, à condition de prouver la solidité
 ## 5. Angle (hypothèses à valider, pas encore le BRIEF)
 
 - **Principal** `speculation` : *le bon tabouret pour votre plan, et qui tient.* Deux mécanismes, tous les deux **mesurés** et écrits sur chaque fiche : la hauteur (hauteur d'assise réelle, pas « 54-74 cm » quand c'est 62-80 ; conseil par hauteur de plan) et la tenue (classe du vérin, charge admise, densité de la mousse, épaisseur du piètement, pièces détachées vendues après la garantie). Il attaque la douleur n° 1 (« qualité » est le mot que tout le monde emploie ; personne ne le chiffre) et la question n° 1 avant l'achat (la hauteur). Test de copie : copiable en une ligne de texte, **pas** en chiffres vérifiés sur chaque fiche. À confirmer avec le fournisseur : on n'écrit que ce qu'il prouve.
-- **Secondaires** : « pour manger dessus tous les jours, pas pour poser un verre » (confort, dossier, repose-pieds — douleur n° 2) ; « la touche finale de votre cuisine » (assorti, peu courant — le désir) ; « expédié depuis … , retour simple » si le sourcing le permet (contre Monde du Tabouret).
+- **Secondaires** : « pour manger dessus tous les jours, pas pour poser un verre » (confort, dossier, repose-pieds — douleur n° 3) ; « la touche finale de votre cuisine » (assorti, peu courant — le désir) ; « expédié depuis … , retour simple » si le sourcing le permet (contre Monde du Tabouret).
 
 ## 6. Ce qui crée la confiance dans cette niche
 
@@ -234,8 +234,8 @@ Texte brut, fautes comprises (règle du mining : on ne réécrit pas le client).
 
 ## 8. Limites
 
-- Monde du Tabouret : 3 713 avis sur 8 056. Trustpilot exige un compte au-delà de la page 10 ; avec un compte connecté dans le Chrome 9251, `tp_collect2.mjs` reprend tout sans doublon.
-- Les comptages de §2 portent sur l'échantillon de 200 avis par note, pas sur les avis tirés par mot cherché (ceux-là grossiraient artificiellement le thème cherché).
+- Monde du Tabouret : 6 837 avis sur 8 056 ; Trustpilot n'en a pas servi davantage, même avec le compte connecté. Les 1 à 3★ sont complets.
+- Les satisfaits (§2) sont comptés sur un échantillon de 200 avis par note pour Monde du Tabouret, pour ne pas noyer les comptages sous ses 4 312 avis 5★.
 - Les avis Trustpilot de Monde du Tabouret datent surtout de 2013-2018 : le site a pu changer depuis (le Royaume-Uni et la douane restent cités en 2024).
 - Les avis servent à **comprendre** les objections. Aucun n'est republiable sur le store (gate : jamais d'avis importé).
 - Âge et revenus non mesurés : aucune source fiable dans ce corpus.
