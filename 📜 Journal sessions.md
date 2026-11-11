@@ -8,6 +8,21 @@ updated: 2026-11-10
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-11] — Tildane : favicon, page Facebook, portefeuille Meta, compte pub, pixel, appli Shopify ; avis chien AliExpress ; état SEMrush et tabouret de bar (Mac, avant passage sur le PC Windows)
+
+- **Favicon Tildane** (10-11 au soir) : patte rouge à contour blanc, comme le concurrent mais avec notre propre patte. Réglé dans les deux thèmes. Fichiers : `Niches/jouet-interactif-chien/facebook/`.
+- **Facebook, au Chrome « Default » de Raji** (profil « Red Pro », vers 2019). Statut du compte : « Votre compte a l'air de bien fonctionner », mais 2 comptes pub restreints (« Red Pro », « Luxe ») et 2 portefeuilles à éléments restreints (Bubellia Official, Bubellia TM).
+  - Page **Tildane** créée : https://www.facebook.com/profile.php?id=61596109395212
+  - Création d'un 5e portefeuille refusée par Meta. Le portefeuille vide « Shopify: nzuy3ush » (boutique disparue) est devenu **Tildane** (2121995444960358). Il contient la page, le compte pub « Tildane Ad Account » 979626014755647 (EUR, Bruxelles, carte Visa ···· 3823 ajoutée par Raji) et le pixel « Tildane Pixel » 1112450508168555. Double authentification sur « Administrateurs uniquement ».
+  - Appli Shopify « Facebook & Instagram » installée et branchée : catalogue synchronisé, partage de données Maximum, Tildane Pixel.
+  - « Bubellia TM » ne peut pas être supprimé (Meta interdit de supprimer un portefeuille qui contient un pixel). Rien n'a été supprimé.
+  - Détail et IDs : `Niches/jouet-interactif-chien/_index.md`.
+- **Produit Tildane sur AliExpress** : https://fr.aliexpress.com/item/1005009425311548.html. 76 avis chien sur 3 000 lus : 58 positifs, 18 négatifs (balle d'environ 6 cm, fragile pour les chiens qui mâchent). Détail dans `_index.md`.
+- **SEMrush** : aucun compte payant en ligne. 9230 (payant) et 9232 (compte 2) sont déconnectés ; 9225 et le Chrome « Default » de Raji sont en gratuit (10 lignes). Raji doit se reconnecter lui-même.
+- **Tabouret de bar** : les mots-clés sont déjà tous extraits (2026-11-02). Restent les mots sémantiques et les questions par collection (sans SEMrush payant), plus l'autorité des concurrents (avec SEMrush payant). Liste à jour dans `04_CERVEAU_NICHE_ET_SOURCING/Recherches/2026-11-02 — Validation tabouret de bar (grille Google SEO).md`, § « Reste à faire ».
+- **Ce qui ne suit pas sur le PC Windows** : la mémoire Claude du Mac, le jeton API Tildane (`~/.shopify-tildane.env`), les Chrome du robot et de SEMrush (profils dans `~/.claude/` du Mac), le relais Playwright vers le Chrome de Raji.
+- **Prochaine étape** : sur le PC Windows, les mots sémantiques du tabouret de bar ; pour Tildane, 2 posts par jour pendant 3 jours sur la page, puis le SHIP GATE avant toute pub de vente.
+
 ## [2026-11-10] — le-sac-chat : lien payant pas acheté, solde e-Referer toujours 15 € (soir)
 
 - **Tâche confiée** : backlink-paye seul, ouverte par le robot à 20h59. Le témoin du 09-11 (21h42) avait passé ses 20 h. Écart de 22 jours depuis le dernier lien (dxefrance.fr, 19-10), maximum de 9 jours dépassé.
