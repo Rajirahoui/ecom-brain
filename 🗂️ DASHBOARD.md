@@ -1,7 +1,7 @@
 ---
 type: dashboard
 title: DASHBOARD — Usine à stores
-updated: 2026-11-11
+updated: 2026-11-12
 tags: [ecom, dashboard]
 ---
 
@@ -91,6 +91,7 @@ tags: [ecom, dashboard]
 ![[Niches.base#⚫ Abandonnées]]
 
 ## 📜 Log usine (dernières opérations — historique complet : [[📜 Journal sessions]])
+- **2026-11-12 (00h44 → 00h56)** : `le-sac-chat` — **Pinterest `/pin/1146306911443616356/` (XXL, Maine Coon) ; Instagram « le panier » `/p/DfntXO4jM5N/`, sans mention IA ; correction bloquée** (trois tâches en retard, session précédente figée 302 min et purgée par le robot). Search Console toujours déconnectée sur le Chrome du robot (9444) à 00h53. Article attendu après 7 h, lien payant non confié (heure tirée 11h43, solde 15 € le 11-11). **Raji** : reconnecter chatsacofficiel@ dans le Chrome du robot (9444), puis indexations dues (B&M, occasion, Angleterre, étranger) et `scan-gsc` ; recharger e-Referer.
 - **2026-11-11 (19h41 → 19h50)** : `le-sac-chat` — **lien payant pas acheté (solde e-Referer 15 €)** (seule tâche en retard : backlink-paye, confiée une fois les 20 h du témoin du 10-11 écoulées). `/bo/exchange-order` relu par le Chrome du robot (9444), session encore ouverte : 26 commandes « Accepté et publié », aucune « Expiré ». Solde réel **15,00 €** < plancher 18 € : témoin réécrit (`2026-11-11 15,00 EUR`), relevé dans la recette netlinking. Écart de 23 jours depuis le 19-10, **novembre 0/5**. Aucune dépense. **Raji** : recharger e-Referer.
 - **2026-11-11 (14h20 → 14h50)** : `le-sac-chat` — **article « Caisse ou sac de transport chat B&M : notre relevé » publié à 14h34 (id 624412819796, QC 5/5, verif-blog 18/18) mais PAS indexé ; Pinterest `/pin/1146306911443570149/` ; Instagram « le chargeur » `/p/Dfmnj0TAGg0/`, sans mention IA ; correction bloquée** (quatre tâches en retard, session précédente figée 416 min et purgée par le robot). Capture d’enseigne B&M : relevé de bmstores.fr le 11-11 (197 produits Animalerie, 3 sacs Petshop à 8,99, 14,99 et 19,99 €, aucune caisse, achat en magasin seulement) ; `caisse de transport chat b&m` 20/mois. Piège nouveau : le « & » casse le `<title>` comme l’apostrophe, `title_tag` écrit « B et M ». Lien payant non confié (heure tirée 17h24, solde 15 € la veille). **Raji** : reconnecter chatsacofficiel@ dans le Chrome du robot (9444), puis indexations dues (B&M, occasion, Angleterre, étranger) et `scan-gsc` ; recharger e-Referer.
 - **2026-11-10 (20h59 → 21h05)** : `le-sac-chat` — **lien payant pas acheté (solde e-Referer 15 €)** (seule tâche en retard : backlink-paye, confiée une fois les 20 h du témoin du 09-11 écoulées). `/bo/exchange-order` relu par le Chrome du robot (9444), session encore ouverte : 26 commandes « Accepté et publié », aucune « Expiré ». Solde réel **15,00 €** < plancher 18 € : témoin réécrit (`2026-11-10 15,00 EUR`), relevé dans la recette netlinking. Écart de 22 jours depuis le 19-10, **novembre 0/5**. Aucune dépense. **Raji** : recharger e-Referer.

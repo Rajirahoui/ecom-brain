@@ -477,6 +477,13 @@
    "texte": "Bon.",
    "locuteur": "humain",
    "emotion": "resignation"
+  },
+  {
+   "date": "2026-11-12",
+   "publication": "le panier",
+   "texte": "Voilà voilà.",
+   "locuteur": "humain",
+   "emotion": "satisfaction"
   }
  ]
 }

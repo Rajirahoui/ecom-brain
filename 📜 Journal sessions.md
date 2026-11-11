@@ -1,12 +1,23 @@
 ---
 type: journal
 title: Journal sessions
-updated: 2026-11-11
+updated: 2026-11-12
 ---
 
 # 📜 Journal sessions
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
+
+## [2026-11-12] — le-sac-chat : Pinterest et Instagram « le panier » publiés ; correction toujours bloquée (nuit)
+
+**Contexte.** Réveil de 00h44 sur trois tâches en retard : Pinterest, Instagram, correction. La conversation du robot précédente était figée depuis 302 min : le robot l'a fermée et a purgé le verrou. Article non dû avant 7 h, lien payant non confié (heure tirée au sort 11h43, témoin de solde du 11-11 à 15,00 €).
+
+**Fait.**
+- **Pinterest** : thème `xxl`, sac de transport espace XXL gris (deux compartiments), Maine Coon adulte brun tabby (exception du thème : adulte obligatoire) assis à côté du sac, il renifle le compartiment du bas ouvert, mètre ruban jaune au sol (« mesurez votre chat »). Scène par `social-image-gpt.mjs`, regardée et zoomée (pattes, mètre ruban). Épingle `/pin/1146306911443616356/`, tableau « sac de transport pour chat », vérifiée en tête de `_created/`, sans prix.
+- **Instagram** : tirage `random.Random('2026-11-12-ig')`, familles des 09, 10 et 11-11 écartées, famille `sommeil-et-territoire`, moment r/chats 1qpceg9 (« Laissez-vous votre chat monter sur votre lit ? »). « Le lit » du 17-09 finissait déjà l'humain par terre : chute neuve, la règle est respectée à la lettre et le panier finit SUR le lit. Chaton crème à poil mi-long (absent des 8 dernières publications). Images par `codex_image_cli.sh`, toutes du premier coup : 1) il pointe le panier vide au sol, le chaton blasé sur l'oreiller ; 2) la nuit, le chaton boude dans le panier, lui penché au bord du matelas, coupable ; 3) le matin, panier entre les oreillers, tapis vide, lui content de lui. Accroche « Nouvelle règle : pas sur le lit. » (x 0,65, entière sur la grille), bulle « Voilà voilà. » de l'humain. Légende 170 mots, 9 paragraphes, 14 hashtags, narrateur le chaton (« le Chef »). Métadonnées nettoyées (C2PA sur l'image 2), essai à blanc lu, « Terminé » cliqué. `/p/DfntXO4jM5N/` en tête de grille, légende présente, aucune mention IA. `social-etat.json` et `onomatopees.json` consignés, images copiées dans `Niches/le-sac-chat/sorties/2026-11-12-panier-*`.
+- **Correction** : `scan-gsc` seul élément dû. Chrome du robot (9444) toujours déconnecté de Google (`/search-console/about` à 00h53). Laissé `A_FAIRE`, note ajoutée à la file, témoin `correction-2026-11-12.txt` écrit avec la cause.
+
+**À faire par Raji.** Reconnecter chatsacofficiel@ à Google dans le Chrome du robot (port 9444). Ensuite : indexation de B&M, occasion, Angleterre et étranger, puis `scan-gsc`. Recharger e-Referer (15 € le 11-11, novembre 0/5, écart de 24 jours : l'achat est dû).
 
 ## [2026-11-11] — le-sac-chat : lien payant pas acheté, solde e-Referer toujours 15 € (soir)
 
