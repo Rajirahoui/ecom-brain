@@ -536,5 +536,73 @@
  "tabouret de bar rotin || Comment nettoyer un tabouret en rotin": {
   "paa": [],
   "assoc": []
+ },
+ "tabouret de bar rotin || Rotin naturel ou synthétique : que choisir": {
+  "paa": [
+   "Quelle largeur de meuble TV pour une TV 55, 65 ou 75 pouces ?",
+   "Quelle est la différence entre le rotin et le polyrotin ?"
+  ],
+  "assoc": []
+ },
+ "tabouret de bar bois et métal || Bois et métal : quelle couleur de pied choisir": {
+  "paa": [
+   "Quelle est l'essence ou la teinte de votre bois (clair, moyen ou foncé) ?",
+   "Quel est le style général de votre pièce (industriel, scandinave, moderne, rustique) ?",
+   "Quel est le meuble concerné (table à manger, table basse, bureau) ?",
+   "Comment choisir les pieds de table adaptés à votre plateau ?",
+   "Comment choisir son pied de table ?"
+  ],
+  "assoc": []
+ },
+ "tabouret de bar bois et métal || Le bois d’assise se raye-t-il": {
+  "paa": [],
+  "assoc": [
+   "Enlever tache sur bois brut",
+   "Tache eau sur bois vernis",
+   "Navigation par pages"
+  ]
+ },
+ "tabouret de bar velours || Velours et chat : bonne idée": {
+  "paa": [
+   "Quel type de meuble vous envisagez (canapé, tête de lit, fauteuil) ?",
+   "La couleur de votre intérieur (pour voir l'effet avec les poils de chat) ?",
+   "Quel tissu choisir quand on a un chat ou un chien ?"
+  ],
+  "assoc": [
+   "Canapé anti griffe chat Conforama",
+   "Canapé anti griffe de chat poltronesofà",
+   "Canapé anti griffe chat BUT",
+   "Tissu anti griffe de chat",
+   "Canapé tissu anti griffe de chat",
+   "Canapé microfibre",
+   "Canapé velours",
+   "Canapé velours ras",
+   "Navigation par pages"
+  ]
+ },
+ "tabouret de bar velours || Le velours se tache-t-il facilement": {
+  "paa": [
+   "COMMENT NETTOYER DU VELOURS ?",
+   "Comment nettoyer le velours ?",
+   "Quels produits utiliser ?",
+   "Quelles sont les étapes à suivre pour nettoyer le velours ?"
+  ],
+  "assoc": []
+ },
+ "tabouret de bar osier || Comment retaper un tabouret en osier": {
+  "paa": [
+   "Quelle partie du tabouret est abîmée (l'assise tressée, un pied, ou toute la structure) ?"
+  ],
+  "assoc": [
+   "Comment nettoyer du rotin vernis",
+   "Réparer rotin cassé",
+   "Nettoyer rotin noirci",
+   "Comment nettoyer du rotin tressé",
+   "Entretien rotin extérieur",
+   "Ou trouver du rotin pour réparer un fauteuil",
+   "Comment réparer une chaise en rotin",
+   "Nettoyer rotin moisi",
+   "Navigation par pages"
+  ]
  }
 }
