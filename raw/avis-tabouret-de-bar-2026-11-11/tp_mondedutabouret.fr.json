@@ -1,6 +1,6 @@
 {
  "domaine": "mondedutabouret.fr",
- "collecte": "2026-11-11T14:50:15.123Z",
+ "collecte": "2026-11-11T14:51:20.742Z",
  "total_annonce": 8056,
  "avis": [
   {
@@ -59979,6 +59979,3366 @@
    "titre": "Parfait",
    "texte": "Super rapide la livraison\r\ngrand choix tous les prix\r\net service client tres bien\r\nquoi dire de plus....",
    "date": "2015-07-10T14:25:29.347Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "559ea11f0000ff0002f4eb27",
+   "note": 5,
+   "titre": "article en tous points conforme",
+   "texte": "De la présentation sur le site à la réception, tout s'est parfaitement déroulé et l'article correspond à nos souhaits.\r\nLa livraison a été rapide, l'article est arrivé en bon état; son montage a été facile a réalisé.\r\nTrès bon choix de fournisseur et d'article. \r\nMerci.",
+   "date": "2015-07-09T16:28:15.200Z",
+   "experience": null,
+   "pays": "BE",
+   "reponse": null
+  },
+  {
+   "id": "559e6a250000ff0002f4dad4",
+   "note": 5,
+   "titre": "Super",
+   "texte": "Bonjour, je ne connaissais pas votre site et vraiment je suis ravie mes deux tabourets sont de très bonne qualité et à un bon prix.\r\nLivraison rapide, tabouret bien emballé, je recommande vivement ce site sans hésiter.\r\nMerci !",
+   "date": "2015-07-09T12:33:41.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions pour vos cinq étoiles ainsi que de nous avoir fait confiance. \nNous sommes ravis de voir une nouvelle cliente satisfaite et vous souhaitons un bon week-end.\n\nBien Cordialement,\n\nZoé\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "559bec130000ff0002f4437c",
+   "note": 5,
+   "titre": "Excellent !",
+   "texte": "Livraison extrêmement rapide !\r\nProduit conforme à mes attentes !\r\nSi besoin, je ferai à nouveau appel à ce site",
+   "date": "2015-07-07T15:11:15.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions pour votre retour et sommes ravis de vous voir satisfaite de votre achat.\nProfitez-en bien !\nNous vous souhaitons une bonne continuation,\n\nBien Cordialement,\n\nZoé\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "559bc53b0000ff0002f43526",
+   "note": 5,
+   "titre": "Très réactifs et professionnels",
+   "texte": "Une partie de la commande était indisponible dans l'immédiat, service client nous a contacté pour propositions. Nous avons été remboursés très rapidement. \r\nL'autre partie de la commande nous a été envoyée sans dommages.\r\nTrès bon site je recommande!",
+   "date": "2015-07-07T12:25:31.786Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "559b83c70000ff0002f42216",
+   "note": 5,
+   "titre": "rapide et efficace",
+   "texte": "notre commande est fidèle au descriptif et le service rapide et efficace.",
+   "date": "2015-07-07T07:46:15.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nC'est avec grand plaisir que nous lisons ce commentaire positif. \nNous sommes ravis de voir un nouveau client satisfait de nos services et vous souhaitons une bonne continuation.\n\nBien Cordialement,\n\nZoé\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "559af71b0000ff0002f410bc",
+   "note": 4,
+   "titre": "Efficace",
+   "texte": "Site tres facile a utiliser. Produit de bon qualite. Information au niveau de livraison un peu confusant.",
+   "date": "2015-07-06T21:46:03.324Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "5596a2a20000ff0002f3435f",
+   "note": 5,
+   "titre": "Très satisfait",
+   "texte": "Colis en parfait état dans le délais prévu avec un excellent produit.\r\nParfait!",
+   "date": "2015-07-03T14:56:34.739Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "5591b1290000ff0002f23354",
+   "note": 5,
+   "titre": "tres bonne prestation",
+   "texte": "commande aisée, rapidité de la livraison, produit conforme au descriptif, totale satisfaction",
+   "date": "2015-06-29T20:57:13.444Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "559116f60000ff0002f1ff7c",
+   "note": 4,
+   "titre": "Très bon service",
+   "texte": "Depuis l'achat jusqu'à la livraison, tout s'est très bien passé. Je recommande le site",
+   "date": "2015-06-29T09:59:18.686Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "5590d6180000ff0002f1ef3f",
+   "note": 5,
+   "titre": "Topissime",
+   "texte": "Commande rapide et simple\r\nLivraison rapide et dans les délais\r\nService après vente un tabouret défectueux sur seize commandés, pièces de rechange livrées dans les 48 h, \r\nBravo",
+   "date": "2015-06-29T05:22:32.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions pour votre retour positif et sommes contents que vous ayez choisi notre site afin d'acquerir vos nouvelles chaises de bar.\nNous vous souhaitons de passer une excellente semaine.\n\nBien Cordialement,\n\nZoé\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "558ef0120000ff0002f1a87c",
+   "note": 5,
+   "titre": "Super !!",
+   "texte": "Envoi rapide et soigné. Les tabourets sont top, confortables et élégants. Le montage se fait facilement, merci mondedutabouret !!",
+   "date": "2015-06-27T18:48:50.587Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "558e42ff0000ff0002f1868b",
+   "note": 5,
+   "titre": "livraison tabouret",
+   "texte": "ma commande a été livrée très rapidement et malgré une erreur de colori, très bien gérée. totalement satisfaite",
+   "date": "2015-06-27T06:30:23.281Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "558db0ad0000ff0002f1766d",
+   "note": 5,
+   "titre": "incroyable",
+   "texte": "pas très habitué de commander sur internet ....mais pour une première fois c'est un coup de maitre !\r\nMa commande correspond a mes attentes et au descriptif, et surtout est arrivée en 2 jours et en très bon état\r\nJe recommande ce site",
+   "date": "2015-06-26T20:06:05.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions de vos précieux conseils pour nos autres utilisateurs ainsi que pour vos compliments.\nNous vous souhaitons de passer un excellent week-end.\n\nBien cordialement,\n\nZoé\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "558c1ec10000ff0002f119c8",
+   "note": 5,
+   "titre": "excellent",
+   "texte": "Commande rapide et efficace. Super rien à redire.",
+   "date": "2015-06-25T15:31:13.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions pour ce commentaire positif et vous souhaitons une belle continuation.\n\nBien cordialement,\n\nZoé\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "558bf17a0000ff0002f10b34",
+   "note": 4,
+   "titre": "Merci.",
+   "texte": "J'ai eu vite le produit auquel je m'attendais, et le livreur était sympa.\r\nMerci",
+   "date": "2015-06-25T12:18:02.052Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "558b90820000ff0002f0f289",
+   "note": 3,
+   "titre": "Le plexiglass, c'est pas top !",
+   "texte": "Nous sommes déçus par notre choix. Les tabourets en plexiglass  prennent beaucoup trop de place et ils demandent beaucoup d'entretien. Nous passons notre temps à les nettoyer car les traces de doigts se voient énormément et le plexi accroche la poussière en permanence.\r\nDommage, nous n'avons pas fait le bon choix.\r\nPar contre, la livraison a été effectuée rapidement (4 jours). Un seul petit bémol : deux petites rayures sur deux des articles.",
+   "date": "2015-06-25T05:24:18.580Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "558b19fa0000ff0002f0e5bc",
+   "note": 4,
+   "titre": "commande 3 tabourets",
+   "texte": "livraison arrivée le jour souhaité, merci ! tabourets installés aussitôt.",
+   "date": "2015-06-24T20:58:34.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions pour votre avis très court mais très élogieux.\nNous vous souhaitons de passer un bon samedi.\n\nBien cordialement,\n\nZoé\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "558b10290000ff0002f0e2e9",
+   "note": 5,
+   "titre": "Très satisfaite",
+   "texte": "Jolis tabourets, design moderne. \r\nBon rapport qualité prix. Livraison rapide.\r\nJe suis très contente de mon achat.",
+   "date": "2015-06-24T20:16:41.371Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "558afa090000ff0002f0dba2",
+   "note": 5,
+   "titre": "Efficace et fiable",
+   "texte": "Lors de ma première commande les tabourets n'étaient pas disponibles chez le fournisseur. On m'a aussitôt proposé de me rembourser, ce qui a été fait immédiatement sans accroc.\r\nPour ma deuxième commande, rien à dire, colis livrés en bon état et dans les délais.\r\nA recommander",
+   "date": "2015-06-24T18:42:17.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions d'avoir partagé votre commentaire avec les autres internautes et sommes ravis de vous voir satisfait de votre achat.\nNous vous souhaitons de passer un bon week-end.\n\nCordialement,\n\nZoé\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "558a70f60000ff0002f0b0a7",
+   "note": 4,
+   "titre": "Bon produit,  mais livraison galère",
+   "texte": "Les tabourets correspondent à mes attentes. Mais la livraison par chronopost est à deconseiller. Le colis n'a jamais été livré à domicile.  Il a fallu chercher où il avait été déposé. Pour finalement atterrir à la poste!",
+   "date": "2015-06-24T08:57:26.702Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "5589b4a40000ff0002f091b0",
+   "note": 5,
+   "titre": "Livraison top niveau sous 48 heures pour un produit de qualité.",
+   "texte": "Efficacité, rapidité,et  qualité sont les maîtres mots pour ce site.",
+   "date": "2015-06-23T19:33:56.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions pour votre commentaire amusant et sommes ravis de vous voir satisfait de votre commande.\nNous vous souhaitons de passer une bonne semaine.\n\nCordialement,\n\nZoé\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "558840130000ff0002f030ea",
+   "note": 5,
+   "titre": "Super, vous pouvez commander les yeux fermés",
+   "texte": "Bon rapport qualité prix et service client au top +++",
+   "date": "2015-06-22T17:04:19.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions pour ce commentaire positif ainsi que pour la mention du bon service client.\nNous sommes ravis de vous voir satisfait de votre achat et vous souhaitons de passer une bonne semaine.\n\nCordialement,\n\nZoé\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "5588137e0000ff0002f0213c",
+   "note": 5,
+   "titre": "site sérieux",
+   "texte": "une livraison plus que bien menée, beaux produit, bonne qualité !!!\r\nMerci,  je recommanderais sur ce site !!!!!",
+   "date": "2015-06-22T13:54:06.488Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "5587d88b0000ff0002f00dd0",
+   "note": 5,
+   "titre": "Super !!!",
+   "texte": "Très beau choix de tabourets, livraison super rapide et tabourets de super qualité!!! Nous sommes ravis et conseillons vivement ce site.",
+   "date": "2015-06-22T09:42:35.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nC'est avec grand plaisir que nous lisons votre commentaire positif et nous vous remercions pour ce dernier. \nNous vous remercions également pour la recommandation et vous souhaitons de passer un bon lundi.\n\nCordialement,\n\nZoé\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "5587a2780000ff0002efffa1",
+   "note": 5,
+   "titre": "Sérieux",
+   "texte": "Suivi sérieux. Bons échanges",
+   "date": "2015-06-22T05:51:52.707Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "5586deb30000ff0002efe534",
+   "note": 5,
+   "titre": "Que du bien !",
+   "texte": "Objets correspondants à notre commande. Aucune surprise. Livraison très rapide et conformément aux messages reçus. Le livreur est passé dans le créneau horaire annoncé.",
+   "date": "2015-06-21T15:56:35.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions pour votre avis et sommes ravis de voir que vous n'avez eu aucune surprise au niveau de votre commande.\nNous vous souhaitons une excellente continuation.\n\nCordialement,\n\nZoé\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "5585a3cd0000ff0002efbb85",
+   "note": 5,
+   "titre": "rapidite et conformite des objets",
+   "texte": "Commande rapide et efficace suivi correct objets conformes",
+   "date": "2015-06-20T17:33:01.080Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "558568f30000ff0002efafde",
+   "note": 4,
+   "titre": "Satisfait",
+   "texte": "Élégants tabourets, confortables",
+   "date": "2015-06-20T13:21:55.098Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "55812a7d0000ff0002eec6d7",
+   "note": 5,
+   "titre": "Un site fiable",
+   "texte": "Rapide et efficace, un site fiable",
+   "date": "2015-06-17T08:06:21.581Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "557fa5970000ff0002ee69bf",
+   "note": 5,
+   "titre": "Tabouret de bar",
+   "texte": "Commande et livraison parfait . À recommander.",
+   "date": "2015-06-16T04:27:03.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous tenons à vous remercier d'avoir laissé votre avis ainsi que pour la recommandation.\nBonne continuation à vous.\n\nBien Cordialement;\n\nZoé\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "557f23370000ff0002ee54a9",
+   "note": 5,
+   "titre": "Excellent fournisseur!!",
+   "texte": "Je suis professionnel.J’achète plusieurs fois par an, toujours satisfait, livraison 48heures!\r\nDommage que l'offre soit un peu pauvre en table et guéridon!",
+   "date": "2015-06-15T19:10:47.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions d'avoir partagé votre avis avec les autres internautes.\nNous vous remercions également pour votre fidélité chez nous.\n\nNous vous souhaitons de passer une bonne semaine,\n\nBien Cordialement,\n\nZoé\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "557eb98f0000ff0002ee2eb9",
+   "note": 5,
+   "titre": "Excellent !",
+   "texte": "Livraison ultra rapide, produits conformes et parfaits, service client joignable et aimable. Extraordinaire !",
+   "date": "2015-06-15T11:39:59.100Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "557e76fa0000ff0002ee197b",
+   "note": 5,
+   "titre": "Vraiment super",
+   "texte": "Je suis vraiment contente de cet achat, la livraison est faite dans un temps record et les tabouret sont tout à fait conforme à l'image de plus ils sont vraiment magnifiques. Je ne connaissais pas ce site mais maintenant je le recommande sans aucun problème.",
+   "date": "2015-06-15T06:55:54.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous tenons à vous remercier pour votre avis et sommes ravis de vous voir satisfaite de votre commande.\nNous vous remercions également pour la recommandation et vous souhaitons une bonne continuation,\n\nBien Cordialement,\n\nZoé\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "557de0eb0000ff0002ee0972",
+   "note": 4,
+   "titre": "Rapidité",
+   "texte": "J'ai reçu les articles très rapidement le seul bémol c'est que le livreur ne m'avait pas prévenu de son heure d'arrivée et qu'il a fallu que je l'organise pour rentrer vite chez moi.",
+   "date": "2015-06-14T20:15:39.500Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "557c8eed0000ff0002edd48b",
+   "note": 5,
+   "titre": "Excelent",
+   "texte": "Commande le dimanche apres midi, livré le mercredi matin! \r\nUn très bon rapport qualité prix, facile de montage! \r\nA recommandé!!!!",
+   "date": "2015-06-13T20:13:33.936Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "557bf9090000ff0002edb4c6",
+   "note": 5,
+   "titre": "Suivi de commande",
+   "texte": "Tout s'est trés bien passé concernant notre commande au \" Monde du tabouret \" et pas de probléme concernant l' expédition qui s'est faite dans les délais prévus . Je recommande ce site .",
+   "date": "2015-06-13T09:34:01.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions d'avoir partagé votre avis ainsi que de nous recommander.\nNous sommes ravis de voir un nouveau client satisfait et vous souhaitons de passer un bon week-end.\n\nBien cordialement,\n\nZoé\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "55793aab0000ff0002ed1e96",
+   "note": 5,
+   "titre": "Tres bien",
+   "texte": "Suivi et sav au top rien à reprocher, partant du principe que le parfait n'existe pas, la réactivité de cette entreprise est parfaite.",
+   "date": "2015-06-11T07:37:15.861Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "557856af0000ff0002eceffc",
+   "note": 5,
+   "titre": "parfait",
+   "texte": "commande parfaite, envoi très rapide et une très belle qualité des chaises de bar. je recommande.",
+   "date": "2015-06-10T15:24:31.676Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "5578441e0000ff0002ece9b6",
+   "note": 5,
+   "titre": "Très beaux !",
+   "texte": "Achat de 2 tabourets de bar.  Livraison rapide.  Montage facile.  Très bon rapport qualité prix.  Excellent achat.  Je recommande.    Produits modernes et surtout originaux.",
+   "date": "2015-06-10T14:05:18.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\n Nous vous remercions d'avoir partagé votre avis avec les autres internautes et vous remercions pour la recommandation. \nNous vous souhaitons une bonne continuation,\n\nBien cordialement,  \n\nZoé\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "5575e0c70000ff0002ec5ab7",
+   "note": 5,
+   "titre": "Super tabourets",
+   "texte": "Très bon site ,sérieux,envoi rapide,je vous recommande vivement ce site si vous voulez de beaux tabourets de très belle qualité.\r\nEn résumé PARFAIT.",
+   "date": "2015-06-08T18:36:55.033Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "5575c8540000ff0002ec516c",
+   "note": 5,
+   "titre": "rapidité éficacité",
+   "texte": "aucun problème et très rapide",
+   "date": "2015-06-08T16:52:36.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\n Nous vous remercions d'avoir laissé votre avis et sommes ravis de vous voir satisfaite.\nNous vous souhaitons une excellente continuation,\n\nBien Cordialement, \n\nZoé\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "557545540000ff0002ec22cc",
+   "note": 5,
+   "titre": "tres satisfaite pour tout délai livraison et confiance",
+   "texte": "Très satisfaite site de confiance pour délai livraison",
+   "date": "2015-06-08T07:33:40.108Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "557405dd0000ff0002ebed9a",
+   "note": 5,
+   "titre": "Chaises hautes",
+   "texte": "Entre la commande et la livraison 5 jours.vraiment exceptionnel.je n'ai pas encore vérifié la livraison n' habitant pas sur place.je vous ferai un nouveau commentaire lors de la vérification.bien cordialement",
+   "date": "2015-06-07T08:50:37.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous tenons à vous remercier pour votre avis ainsi que pour votre commande. Nous sommes ravis de voir un nouveau client satisfait. N'hésitez pas à nous contacter si vous rencontrez quelconque problème.\n\nNous vous souhaitons de bien profiter de votre dimanche,\n\nBien Cordialement, \n\nZoé\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "557372e70000ff0002ebe03d",
+   "note": 5,
+   "titre": "Rapidité",
+   "texte": "Livraison très rapide et bien emballée",
+   "date": "2015-06-06T22:23:35.425Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "5572031c0000ff0002eba3e8",
+   "note": 5,
+   "titre": "Ravis",
+   "texte": "Rapidité d'envoi,  génial !!",
+   "date": "2015-06-05T20:14:20.355Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "557088ac0000ff0002eb4c8b",
+   "note": 5,
+   "titre": "bonne prestation",
+   "texte": "bon produit livré dans les délais",
+   "date": "2015-06-04T17:19:40.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous tenons à vous remercier pour vos cinq étoiles ainsi que pour votre achat. Nous sommes ravis de vous voir satisfait de nos services. Nous vous souhaitons de passer un bon week-end,\n\nBien Cordialement, \n\nZoé\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "556f0c7b0000ff0002eaf337",
+   "note": 5,
+   "titre": "Délais, emballage, produit, montage tout a été conforme à mes attentes",
+   "texte": "Je recommande vivement cette Société, le délai a été remarquable et le produit parfait",
+   "date": "2015-06-03T14:17:31.245Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "556ea6420000ff0002ead3f9",
+   "note": 5,
+   "titre": "Aucun soucis",
+   "texte": "Produits de qualité, acheminement sans problème",
+   "date": "2015-06-03T07:01:22.965Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "556db5460000ff0002ea9a4f",
+   "note": 5,
+   "titre": "entreprise serieuse",
+   "texte": "livraison rapide , bonne qualite",
+   "date": "2015-06-02T13:53:10.163Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "556d7a580000ff0002ea8621",
+   "note": 5,
+   "titre": "Aucun problème à signaler",
+   "texte": "La livraison s'est déroulée comme prévu, dans les temps. Les tabourets de bar sont arrivés en bon état.",
+   "date": "2015-06-02T09:41:44.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions pour votre avis et sommes ravis de vous voir satisfaite de votre achat ainsi que de nos services.\nProfitez-bien de vos tabourets.\n\nBien Cordialement,\n\nZoé\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "556d6e500000ff0002ea8212",
+   "note": 5,
+   "titre": "Tres satisfait!",
+   "texte": "Tabourets de bar de bonne qualité et très esthétiques, livraison rapide! Je recommande!!",
+   "date": "2015-06-02T08:50:24.587Z",
+   "experience": null,
+   "pays": "GB",
+   "reponse": null
+  },
+  {
+   "id": "556826940000ff0002e9772f",
+   "note": 3,
+   "titre": "je n'ai pas encore reçu les tabourets",
+   "texte": "COSTA J4ATTENDS LES TABOURETS",
+   "date": "2015-05-29T08:43:00.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nVous avez passé une PRE-COMMANDE sur notre site, c'est à dire que les produits que vous avez choisis n'étaient pas en stock lors de votre commande, par ailleurs la date de réapprovisionnement du 03/06/15 était clairement indiquée sur notre site.\nNous vous avons également envoyé un mail de confirmation de pré-commande le mardi 19 mai 2015. \nSachez que nous vous ferons parvenir vos numéros de suivi le jour de l'expédition de vos articles.\n\n\nBien cordialement,\n\nMarion\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "5567f23f0000ff0002e96c48",
+   "note": 5,
+   "titre": "très contente",
+   "texte": "très contente de la livraison de mes tabourets qui fut rapide \r\nje suis entièrement satisfaite de la qualité du produit\r\nadresse à conserver et à conseillé",
+   "date": "2015-05-29T04:59:43.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions d'avoir partagé votre expérience d'achat et sommes heureux de votre satisfaction.\n\nTrès bonne continuation,\n\nBien cordialement,\n\nMarion\nService Clientèle\nMonde du tabouret"
+  },
+  {
+   "id": "556787b20000ff0002e96160",
+   "note": 5,
+   "titre": "Excellent",
+   "texte": "Bon Suivi de la commande et les 3 tabourets commandes a 109€ pieces sont de belle qualite!\r\n\r\nJe recommande",
+   "date": "2015-05-28T21:25:06.371Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "556615b00000ff0002e90ab1",
+   "note": 5,
+   "titre": "Super",
+   "texte": "Produit conforme , très bonne qualité . Délai  de commande rapide",
+   "date": "2015-05-27T19:06:24.724Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "556581780000ff0002e8dd2c",
+   "note": 5,
+   "titre": "Excellent !",
+   "texte": "Je suis très satisfaite ! Délais de livraison très rapides, matériel bien protégé par l'emballage et mes chaises sont superbes, un bon rapport qualité/prix  !!!!! Je recommande  très vivement Le Monde du Tabouret",
+   "date": "2015-05-27T08:34:00.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions pour votre avis et sommes ravis de vous voir satisfaite de votre achat. \nNous vous remercions également pour la recommandation.\n\nNous vous souhaitons une excellente continuation,\n\nZoé\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "55656c830000ff0002e8d7ed",
+   "note": 5,
+   "titre": "GRANDE SATISFACTION",
+   "texte": "UNE EXPÉRIENCE A RECOMMANDER VIVEMENT\r\nSITE TRES SERIEUX\r\nRAPIDE - DELAIS DE LIVRAISON RESPECTES\r\nPRODUIT A L IMAGE D INTERNET\r\nTRES TRES CONTENTS",
+   "date": "2015-05-27T07:04:35.511Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "5564ded50000ff0002e8c5c7",
+   "note": 5,
+   "titre": "Super tabourets de bar",
+   "texte": "Commande simple délai livraison respecté . Très beaux tabourets faciles à monter et à utiliser . Très bien. Sommes très satisfaits.",
+   "date": "2015-05-26T21:00:05.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous sommes ravis de vous voir satisfait de votre expérience avec nous et vous remercions pour votre avis.\nProfitez-bien de vos tabourets,\n\nBien à vous,\n\nZoé\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "5564b5100000ff0002e8b6d4",
+   "note": 4,
+   "titre": "RAPIDE LIVRAISON",
+   "texte": "LIVRAISON RAPIDE EMBALLAGE CORRECT",
+   "date": "2015-05-26T18:01:52.929Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "55648dda0000ff0002e8a7f6",
+   "note": 5,
+   "titre": "très bien",
+   "texte": "livraison dans les délais (très rapide) \r\nbiens conformes au descriptif. \r\npas de mauvaise surprise\r\ntrès satisfait de cet achat en tout point",
+   "date": "2015-05-26T15:14:34.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions pour votre avis positif ainsi que pour vos cinq étoiles.\nNous sommes ravis de vous voir satisfaite de nos services.\n\nNous vous souhaitons une bonne continuation,\n\nBien Cordialement, \n\nZoé\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "556461480000ff0002e898d5",
+   "note": 5,
+   "titre": "TRES SATISFAIT",
+   "texte": "Gîte l'Atelier Jacques Coeur 18160 LIGNIERES\r\nContact téléphonique, suite à notre commande, excellent. Il n'était pas possible de mettre une information écrite sur notre commande pour différer la livraison en raison du nombre insuffisant de caractères autorisés;\r\nLe suivi a été impeccable, l'information sur la livraison idem.\r\nL'emballage du tabouret a été fait minutieusement et le livreur nous a permis de vérifier le produit avec gentillesse, l'horaire a été respecté..\r\nLe Monde du Tabouret est à recommander.\r\nPour une première commande la satisfaction est totale.",
+   "date": "2015-05-26T12:04:24.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions pour votre avis positif et sommes ravis de vous voir satisfaite de votre commande.\nNous sommes contents de vous voir totalement satisfaite de nos services.\n\nNous vous souhaitons une excellente continuation,\n\nBien Cordialement, \n\nZoé\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "5562ed990000ff0002e845a3",
+   "note": 5,
+   "titre": "Parfait",
+   "texte": "Site sérieux \r\nLivraison rapide\r\nBons conseils\r\nSAV compétent\r\nA recommander",
+   "date": "2015-05-25T09:38:33.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions pour votre avis très positif et sommes ravis de vous voir satisfaite de votre commande.\nNous vous souhaitons une bonne continuation, \n\nBien cordialement,\n\nZoé\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "5561fd170000ff0002e8232d",
+   "note": 5,
+   "titre": "Très beau produit d'aspect et de fonctionnement",
+   "texte": "La livraison s'est effectuée sans problème, le montage idem, reste à voir dans le temps les coutures de l'assise qui ont tendance à \"tirer\"",
+   "date": "2015-05-24T16:32:23.194Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "5560708e0000ff0002e7e9bd",
+   "note": 5,
+   "titre": "parfait .. respect fidèle de la commande",
+   "texte": "rapidité, qualité et conditions respectées !\r\nbravo  !  je conserve vos coordonnées .... merci",
+   "date": "2015-05-23T12:20:30.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions pour votre avis et sommes ravis de vous voir satisfaite de votre achat chez nous.\n\nNous vous souhaitons une excellente continuation,\n\nBien cordialement,\n\nZoé\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "555ecaf40000ff0002e795e7",
+   "note": 4,
+   "titre": "Site sérieux",
+   "texte": "Satisfaite de ce site, envoi rapide. Tabourets très jolis, à voir dans le temps.....",
+   "date": "2015-05-22T06:21:40.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions d'avoir partagé votre avis avec les autres internautes et sommes ravis de vous voir satisfaite de votre achat.\nNous vous souhaitons une bonne continuation,\n\nBien Cordialement,\n\nZoé\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "555e25ed0000ff0002e77e63",
+   "note": 5,
+   "titre": "exellante",
+   "texte": "livraison rapide, produit tres bien pour le prix, j'adore..",
+   "date": "2015-05-21T18:37:33.193Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "555e11880000ff0002e77846",
+   "note": 5,
+   "titre": "réception commande et livraison",
+   "texte": "choix et qualité ainsi que livraison parfait",
+   "date": "2015-05-21T17:10:32.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions pour cet avis positif et sommes ravis de vous avoir apporté satisfaction.\n\nNous vous souhaitons une bonne continuation.\n\nBien cordialement,\n\nDiana\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "555cdb910000ff0002e73750",
+   "note": 5,
+   "titre": "rapidité, bon rapport qualité prix",
+   "texte": "produit avec design sympa pas trouvé en boutique\r\nintéressant niveau prix\r\nenvoi plus que rapide\r\nmails de suivi de la commande de l'envoi\r\npour titiller : quelques petits défauts de finition mais si on vient avec la loupe\r\nnous avons commandé 1 tabouret pour voir le sérieux et voir si le produit convenait, aussitôt reçu et monté nous en avons commandé 3 autres. Merci la livraison gratuite (prix qui monte vite avec ce genre de produit \"volumineux\")",
+   "date": "2015-05-20T19:08:01.855Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "555b49de0000ff0002e6c9fa",
+   "note": 5,
+   "titre": "Ravie",
+   "texte": "Délai de livraison très rapide, produit impeccable, je suis très contente.",
+   "date": "2015-05-19T14:34:06.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "5559e7b00000ff0002e66e9a",
+   "note": 4,
+   "titre": "Assez efficace",
+   "texte": "Choix important de chaises et tabourets, commande aisée, paiement également.\r\nSeul bémol, le suivi de livraison est assez confus.\r\nDans l'ensemble bonne expérience de ce site et bonne qualité des produits reçus.",
+   "date": "2015-05-18T13:22:56.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "555988bd0000ff0002e64ff8",
+   "note": 3,
+   "titre": "pas recu cm",
+   "texte": "Tjs pas reçu le reste de ma commande donc je verrai des que j aurai ete livre",
+   "date": "2015-05-18T06:37:49.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nLa commande que vous avez effectuée était une PRE-COMMANDE avec une date de réapprovisionnement indiquée au 10/06 pour une des références que vous avez commandé.\n\nL'email vous invitant à laisser votre avis est envoyé automatiquement 10 jours après la commande.\n\nBien cordialement,\n\nDiana\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "5559835c0000ff0002e64ee3",
+   "note": 5,
+   "titre": "tabourets de bar",
+   "texte": "très contents :rapidité de l'expédition,colis très bien emballés et beaux produits conformes à l'attente.\r\nJe commanderai à nouveau et le recommande à mon entourage",
+   "date": "2015-05-18T06:14:52.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "555891980000ff0002e628e9",
+   "note": 5,
+   "titre": "très très satisfaite",
+   "texte": "Nous recommandons votre maison - sérieux - diligence - livraison  - tout est parfait - merci encore.",
+   "date": "2015-05-17T13:03:20.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour, \n\nNous vous remercions pour votre avis et sommes ravis de vous voir satisfait.\nProfitez-bien de vos tabourets.\n\nNous vous souhaitons une bonne continuation,\n\nZoé\nService Clientèle \nMonde du Tabouret"
+  },
+  {
+   "id": "5556519c0000ff0002e5d224",
+   "note": 5,
+   "titre": "Livraison rapide",
+   "texte": "Bonne qualité et livraison rapide",
+   "date": "2015-05-15T20:05:48.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour, \n\nNous sommes ravis de vous voir satisfait et vous remercions pour vos cinq étoiles ainsi que pour votre positif avis.\nNous vous souhaitons une excellente continuation,\n\nBien cordialement, \n\nZoé\nService Clientèle \nMonde du Tabouret"
+  },
+  {
+   "id": "55564fd70000ff0002e5d1ac",
+   "note": 5,
+   "titre": "Parfait",
+   "texte": "Produit conforme au descriptif et livraison d'une rapidité inespérée (48h)\r\nSite à retenir !",
+   "date": "2015-05-15T19:58:15.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "55562e390000ff0002e5c823",
+   "note": 5,
+   "titre": "Que du bonheur !!!!",
+   "texte": "Tout à fait ce que nous cherchions la qualité est au rendez-vous livraison ultra rapide je vais même en recommander deux autres",
+   "date": "2015-05-15T17:34:49.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour, \n\nNous sommes ravis de vous voir satisfait et vous remercions pour vos cinq étoiles ainsi que pour votre positif avis.\nNous vous souhaitons une excellente continuation,\n\nBien cordialement, \n\nZoé\nService Clientèle \nMonde du Tabouret"
+  },
+  {
+   "id": "555487530000ff0002e567e5",
+   "note": 3,
+   "titre": "Parfait pour la livraison, mais...",
+   "texte": "Nous déplorons le manque d'un sachet de fixation pour une des deux chaises commandées.",
+   "date": "2015-05-14T11:30:27.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions de nous avoir fait part de votre opinion.\n\nNous vous prions de nous excuser de la gêne occasionnée par sachet de vis manquant.\n\nNous vous informons que notre service clientèle reste à votre disposition. \n\nBien cordialement\n\nLinda.\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "55542d600000ff0002e55373",
+   "note": 5,
+   "titre": "Excellent !",
+   "texte": "Parfait en tous points.\r\nCommande conforme, délai de livraison ultra rapide.\r\nNous sommes ravis de nos tabourets. Très bon rapport qualité/prix. Design très sympa et tabourets robustes.\r\nUn site de qualité, merci et bravo.",
+   "date": "2015-05-14T05:06:40.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour, \n\nNous vous remercions de nous avoir fait partager votre expérience d'achat sur notre site, et nous sommes ravis de vous avoir apporté satisfaction. \n\nNous vous souhaitons une bonne continuation. \n\nBien cordialement, \n\nLinda \nService Clientèle \nMonde du Tabouret"
+  },
+  {
+   "id": "55539d0d0000ff0002e53e12",
+   "note": 5,
+   "titre": "Réactif",
+   "texte": "Je recommande le site",
+   "date": "2015-05-13T18:50:53.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour, \n\nNous vous remercions de nous avoir fait partager votre expérience d'achat ainsi que pour votre recommandation, et nous sommes ravis de vous avoir apporté satisfaction. \n\nNous vous souhaitons une bonne continuation. \n\nBien cordialement, \n\nLinda \nService Clientèle \nMonde du Tabouret"
+  },
+  {
+   "id": "55533a5c0000ff0002e51ecc",
+   "note": 4,
+   "titre": "très satisfait",
+   "texte": "très content du produit acheté , transport bien suivi sur internet et bien prévenu sur portable 2 h à avant la livraison , très satisfait.\r\nProduit bien emballé pour le transport\r\nTrès satisfait",
+   "date": "2015-05-13T11:49:48.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour, \n\nNous vous remercions de nous avoir fait partager votre expérience d'achat sur notre site, et nous sommes ravis de vous avoir apporté satisfaction. \n\nNous vous souhaitons une bonne continuation. \n\nBien cordialement, \n\nLinda \nService Clientèle \nMonde du Tabouret"
+  },
+  {
+   "id": "5552c35b0000ff0002e504ad",
+   "note": 5,
+   "titre": "Excellente prestation",
+   "texte": "Achat de 2 tabourets- \r\nsite convivial, livraison rapide et conditionnement nikel...\r\nmatériel facile à assembler;\r\nsuis donc très satisfait.",
+   "date": "2015-05-13T03:22:03.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "5551e77b0000ff0002e4cae6",
+   "note": 5,
+   "titre": "Parfait",
+   "texte": "Les sièges correspondent exactement à ce que je recherchais. Envoi rapide,avec un suivi remarquable.Je recommande vivement le site.",
+   "date": "2015-05-12T11:43:55.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions pour cet avis très positif et sommes ravis de vous avoir apporté satisfaction tant au niveau des produits que de nos services.\n\nLe tabouret Rochelle que vous avez choisi fait partie de notre sélection grand confort et nous sommes enchantés qu'il vous plaise autant qu'à nous!\n\nNous vous souhaitons une excellente continuation, bien assis sur vos tabourets!\n\nBien cordialement,\n\nDiana\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "55510f0b0000ff0002e4a0a9",
+   "note": 4,
+   "titre": "Bon rapport qualité / prix",
+   "texte": "Commande facile, livraison rapide, bon rapport qualité prix du matériel.\r\nUn seul problème rencontré avec Chronopost pour la livraison. \r\nJe conseille ces tabourets.",
+   "date": "2015-05-11T20:20:27.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "5550ea360000ff0002e493b1",
+   "note": 5,
+   "titre": "Je recommande se site avec grand plaisir",
+   "texte": "Commande reçu tres rapidement tres content de la livraison la qualité et a la auteur de mes attentes franchement rien à dire",
+   "date": "2015-05-11T17:43:18.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions pour cet avis positif et pour votre recommandation.\n\nNous sommes ravis de vous avoir apporté satisfaction et vous souhaitons une bonne continuation.\n\nBien cordialement,\n\nDiana \nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "5550e2710000ff0002e490cc",
+   "note": 5,
+   "titre": "Bon achat",
+   "texte": "Livraison rapide et chaises de bar simples à monter! Elles semblent de qualité, elles sont vo nfortables, design... Donc bon achat pour ma part!",
+   "date": "2015-05-11T17:10:09.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "55506abc0000ff0002e468d7",
+   "note": 5,
+   "titre": "TRES BIEN",
+   "texte": "Délai respecté, information de la livraison afin de convenir d'un rdv.\r\nProduits de bonne qualité.",
+   "date": "2015-05-11T08:39:24.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "554fc4b70000ff0002e452c0",
+   "note": 5,
+   "titre": "Totale satisfaction",
+   "texte": "Colis reçu avec délais raisonnable, montage facile et chaises qui répondent à nos attentes - notamment concernant la stabilité. Par contre, il manque un \"guide d'entretien\" (pour des chaises de ce prix - 139 euros)",
+   "date": "2015-05-10T20:51:03.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions d'avoir partagé votre expérience d'achat et sommes ravis de vous voir satisfait.\n\nConcernant l'entretien, un chiffon humide suffit, vous pouvez également utiliser de l'eau savonneuse, ou pour les taches difficiles une crème nettoyante pour le cuir.\n\nNous restons à votre disposition si besoin.\n\nBien cordialement,\n\nDiana\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "554f7e5c0000ff0002e44144",
+   "note": 4,
+   "titre": "Livraison rapide , par contre Chronopost est nul.",
+   "texte": "La livraison est à revoir chronopost ne savent pas parler Français quand on dit \"votre colis est livré\"  ce n'est pas \"votre colis va être livré\" ce qui fait que j'ai attendu depuis 8 h le matin , à 11h je téléphone à chronopost qui me dit non ce n'est pas aujourd'hui alors que j'avais un mail me disant le jour exact (mais pas l'heure) je suis donc partie et à 500m de là j'ai un sms qui me dit votre colis est livré je retourne chez moi et pas de colis , en fait il a été livré 4 h plus tard donc ils ne savent pas parler Français service livraison chronopost nul.",
+   "date": "2015-05-10T15:50:52.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous sommes désolés des problèmes que vous avez rencontré avec le transporteur, et espérons que vous êtes tout de même satisfait de vos produits.\n\nNous vous souhaitons une bonne continuation.\n\nBien cordialement,\n\nDiana\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "554e20a60000ff0002e40b04",
+   "note": 5,
+   "titre": "tabouret conforme à mes attentes",
+   "texte": "j'ai commandé 4 tabouret de bar et je suis ravie de mon achat, la commande a été très rapide, le montage facile et je recommande ces sièges.",
+   "date": "2015-05-09T14:58:46.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions pour votre email et sommes ravis de vous voir satisfaite de votre achat.\nNous vous remercions également pour la recommandation.\n\nBien Cordialement,\n\nZoé\nService clientèle\nMonde du tabouret"
+  },
+  {
+   "id": "554cc83b0000ff0002e3c97c",
+   "note": 5,
+   "titre": "Très rapide",
+   "texte": "Une commande effectuée le mardi, et le matériel reçu le jeudi sans encombre.\r\nLes chaises sont faciles à monter soi-même et semblent solides.",
+   "date": "2015-05-08T14:29:15.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "554ca0a90000ff0002e3be38",
+   "note": 5,
+   "titre": "Au TOP! Hyper satisfait de mon achat!",
+   "texte": "J'ai mis longtemps à choisir chez qui j'allais acheter les tabourets de ma nouvelle maison. Je me suis lancé sur des produits en stock sur le monde du tabouret, et là, rien à dire :\r\n==> Paiement Sécurisé par Paypal\r\n==> Mail de confirmation de commande et suivi de l'envoi\r\n==> Reception en 48h! (Commandé le samedi aprem, reçu le mardi matin!)\r\n\r\nBref, rien à redire, vous pouvez y aller les yeux fermés, c'est du top le monde du tabouret. Je recommande!",
+   "date": "2015-05-08T11:40:25.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions pour votre avis très élogieux ainsi que pour vos cinq étoiles.\nNous sommes ravis de vous voir satisfait et vous souhaitons une excellente continuation.\n\nBien cordialement,\n\nZoé\nService clientèle\nMonde du tabouret"
+  },
+  {
+   "id": "554a3ec90000ff0002e334ac",
+   "note": 4,
+   "titre": "Bon rapport qualité-prix",
+   "texte": "Rapidité dans la commande et matériel correspondant à ce que j'espérais. Malheureusement la livraison par Chronopost n'a pas été effectuée à mon domicile sans avis et j'ai du aller chercher moi-même les colis à la poste. Envisager une livraison par un prestataire plus sérieux et tout sera parfait.",
+   "date": "2015-05-06T16:18:17.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions d'avoir partager votre expérience d'achat sur notre site, et nous sommes ravis d'avoir répondu à vos attentes concernant nos produits.\n\nCependant nous sommes désolés des difficultés que vous avez rencontrées avec les services de Chronopost. \n\nNous vous souhaitons une très bonne continuation.\n\nBien cordialement,\n\nLinda\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "554921af0000ff0002e2f43b",
+   "note": 5,
+   "titre": "RAPIDE",
+   "texte": "Aussitôt commandé, aussitôt livré. Service rapide, efficace à recommander vivement.",
+   "date": "2015-05-05T20:01:51.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour, \n\nNous vous remercions de nous avoir fait partager votre expérience d'achat sur notre site, et nous sommes ravis de vous avoir apporté satisfaction. \n\nNous vous souhaitons une bonne continuation. \n\nBien cordialement, \n\nLinda \nService Clientèle \nMonde du Tabouret"
+  },
+  {
+   "id": "5548f9360000ff0002e2e40d",
+   "note": 5,
+   "titre": "Parfait en tout point",
+   "texte": "Excellent . Bonne communication rapidité de livraison",
+   "date": "2015-05-05T17:09:10.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "5548d22b0000ff0002e2d4e4",
+   "note": 5,
+   "titre": "sérieux et rapide",
+   "texte": "description précise, envoi rapide, aucun souci !",
+   "date": "2015-05-05T14:22:35.000Z",
+   "experience": null,
+   "pays": "IE",
+   "reponse": null
+  },
+  {
+   "id": "554864230000ff0002e2b19a",
+   "note": 5,
+   "titre": "Presque parfait",
+   "texte": "Livraison très rapide,commande le jeudi livrée samedi par chronopost apres etre prévenue,très contente de mes tabourets",
+   "date": "2015-05-05T06:33:07.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour, \n\nNous vous remercions de nous avoir fait partager votre expérience d'achat sur notre site, et nous sommes ravis de vous avoir apporté satisfaction. \n\nNous vous souhaitons une bonne continuation. \n\nBien cordialement, \n\nLinda \nService Clientèle \nMonde du Tabouret"
+  },
+  {
+   "id": "5547ba140000ff0002e294ed",
+   "note": 5,
+   "titre": "satisfaite",
+   "texte": "tres contente de mon achat correspondant a mes attentes,parfait en temps de livraison ,rien a dire ravie de mon achat.",
+   "date": "2015-05-04T18:27:32.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "5547b5880000ff0002e29336",
+   "note": 5,
+   "titre": "Très professionnel",
+   "texte": "La livraison a été très rapide et très bien suivi par chrono post. Les tabourets sont totalement conformes aux images. Ils sont très simples à monter et les instructions sont très bien écrites.",
+   "date": "2015-05-04T18:08:08.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour, \n\nNous vous remercions de nous avoir fait partager votre expérience d'achat sur notre site, et nous sommes ravis de vous avoir apporté satisfaction. \n\nNous vous souhaitons une bonne continuation. \n\nBien cordialement, \n\nLinda \nService Clientèle \nMonde du Tabouret"
+  },
+  {
+   "id": "554660d20000ff0002e24a53",
+   "note": 5,
+   "titre": "très satisfaite",
+   "texte": "Je suis très satisfaite de cet achat, livrés et emballés avec soin, sans mauvaise surprise, et livrés en 5 jours, rien à rajouter si ce n est que je recommande ce site pour la variété des produits ....",
+   "date": "2015-05-03T17:54:26.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "5545e4380000ff0002e2308f",
+   "note": 1,
+   "titre": "Pas encore livré!",
+   "texte": "Toujours pas livré!",
+   "date": "2015-05-03T09:02:48.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nVous n'avez toujours pas été livré car au moment de passer commande, les produits n'étaient pas en stock et vous avez donc effectué une PRE-COMMANDE. La date de réapprovisionnement du 27/05/15 était clairement indiquée sur notre site.\nNous vous avons également envoyé un email de confirmation de précommande le 23/04/15.\n\nVous serez alerté par email dès expédition de votre commande.\n\nNous restons à votre disposition,\n\nBien cordialement, \n\nZoé\nService Clientèle \nMonde du Tabouret"
+  },
+  {
+   "id": "5545ae110000ff0002e228ce",
+   "note": 5,
+   "titre": "Efficacité !",
+   "texte": "Beaucoup de choix, des articles de qualité et un service rapide et efficace ! Ravie de mon achat !",
+   "date": "2015-05-03T05:11:45.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "5545022e0000ff0002e215c4",
+   "note": 5,
+   "titre": "livré ne temps rapide et bien emballé.",
+   "texte": "bonne qualité des tabourets et robustesse.",
+   "date": "2015-05-02T16:58:22.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour, \n\nNous vous remercions pour avis positif et sommes ravis de vous voir satisfait de votre nouvelle acquisition.\nProfitez bien de vos tabourets.\n\nNous vous souhaitons une bonne continuation,\n\nBien cordialement,\n\nZoé\nService Clientèle \nMonde du Tabouret"
+  },
+  {
+   "id": "5544f2500000ff0002e2122f",
+   "note": 5,
+   "titre": "Site super bien",
+   "texte": "Excellent servive, super rapide , tabourets livrés en 2 jours.\r\nPas déçue,3  livraisons impeccables.",
+   "date": "2015-05-02T15:50:40.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "554299cb0000ff0002e1abe4",
+   "note": 5,
+   "titre": "pas de mauvaises surprises",
+   "texte": "Colis livré en bon état et rapidement.",
+   "date": "2015-04-30T21:08:27.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "5541e76d0000ff0002e17834",
+   "note": 4,
+   "titre": "Expédition très rapide",
+   "texte": "Expé très rapide petit soucis car manque visserie Mais traitement et communication très correct. Malgré cette petite erreur qui peut arriver je recommande ce site ainsi que les chaises achetés.\r\nAG",
+   "date": "2015-04-30T08:27:25.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions d'avoir donné votre avis concernant votre achat au Monde du Tabouret.\n\nNous vous prions de nous excuser encore pour le manque de vis et vous souhaitons une bonne continuation.\n\nBien cordialement\n\nDiana\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "5540fc550000ff0002e14ac5",
+   "note": 5,
+   "titre": "choix, prix , efficacité",
+   "texte": "Grand choix, rapport qualité prix excellent, livraison rapide sans surcout. Bravo",
+   "date": "2015-04-29T15:44:21.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "553fd5ed0000ff0002e10c00",
+   "note": 5,
+   "titre": "Très satisfaite de mon achat.",
+   "texte": "Mes tabourets sont super, très originaux. Je n'avais rien trouvé ailleurs qui me plaise autant. Toute la famille les aime .",
+   "date": "2015-04-28T18:48:13.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "553f6ad20000ff0002e0e601",
+   "note": 4,
+   "titre": "PRODUIT CORRESPONDANT AU DESCRIPTIF.",
+   "texte": "BON CHOIX.BON CONSEIL.\r\nPROBLÈME AVEC LA LIVRAISON (retard)",
+   "date": "2015-04-28T11:11:14.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "553cc37a0000ff0002e054c9",
+   "note": 1,
+   "titre": "Livraison incomplete",
+   "texte": "Pour l'instant mon experience est tres mauvaise. En effet deux des trois tabourets que j'ai achetes et payes sont inutilisables car il manquait les socles dans le colis. A suivre mais j'espere rapidement recevoir ces elements manquants",
+   "date": "2015-04-26T10:52:42.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "553a1bd90000ff0002dfe0c9",
+   "note": 5,
+   "titre": "Site très sérieux",
+   "texte": "Un service après-vente et très à l'écoute. Rien à redire site à recommander.",
+   "date": "2015-04-24T10:32:57.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "5539fb0a0000ff0002dfd7bb",
+   "note": 5,
+   "titre": "Parfait !",
+   "texte": "Un choix de tabouret de bar exceptionnel dans de nombreux coloris, des produits de qualité (comparé à ce que l'on peut trouver chez certaines enseignes de meubles ou grandes surfaces) et faciles à monter, une livraison express avec avis avant la livraison... que demander de plus ?\r\nMa mère avait déjà commandé ses tabourets de bar sur \"Le monde du tabouret\" et me l'avait conseillé. Je ne suis pas déçue.\r\nEn un mot un EXCELLENT rapport qualité/prix.",
+   "date": "2015-04-24T08:12:58.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions pour cet avis très positif et sommes ravis de vous avoir apporté satisfaction tant au niveau de la qualité de nos produits que de nos services.\n\nNous vous souhaitons une excellente continuation...bien assise sur vos tabourets!\n\nBien cordialement,\n\nDiana\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "553960880000ff0002dfc560",
+   "note": 5,
+   "titre": "Site super",
+   "texte": "envoi très rapide",
+   "date": "2015-04-23T21:13:44.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "5538b3580000ff0002df938d",
+   "note": 5,
+   "titre": "parfait",
+   "texte": "Rien à redire : livré en temps et heure et marchandise très bien emballée.",
+   "date": "2015-04-23T08:54:48.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions pour ce commentaire positif et sommes ravis de vous voir satisfait de votre achat.\n\nNous vous souhaitons une bonne continuation.\n\nBien cordialement\n\nDiana\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "5537eb790000ff0002df7199",
+   "note": 5,
+   "titre": "Professionnalisme",
+   "texte": "Site très professionnel ! Je recommande",
+   "date": "2015-04-22T18:42:01.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "5537c1820000ff0002df636f",
+   "note": 5,
+   "titre": "A recommander !!!!",
+   "texte": "Site vraiment sérieux, livraison rapide et nous sommes très satisfait de nos chaises de bar que nous avons commander et la qualité est au rendez-vous.",
+   "date": "2015-04-22T15:42:58.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions pour ce commentaire positif et sommes ravis de vous avoir apporté satisfaction.\n\nNous vous souhaitons une bonne continuation.\n\nBien cordialement,\n\nDiana\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "553762f90000ff0002df466e",
+   "note": 4,
+   "titre": "tres bonne commande",
+   "texte": "pour notre 2eme èxpérience qui s'est passée aussi bien que la première. Tres bon article correspond parfaitement a la description ,et livraison super rapide .  je vous conseil  vivement ce  site .",
+   "date": "2015-04-22T08:59:37.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "553678bf0000ff0002df15a1",
+   "note": 5,
+   "titre": "parfait!",
+   "texte": "livraison rapide, cartons en bon état, montage facile de mes tabourets de bar. à ce jour je suis très satisfaite de cette commande",
+   "date": "2015-04-21T16:20:15.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "5534ed550000ff0002deaf67",
+   "note": 5,
+   "titre": "EXCELLENT",
+   "texte": "Ravie de ma commande et livraison en 3 jours",
+   "date": "2015-04-20T12:13:09.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "5534ad090000ff0002de9b68",
+   "note": 4,
+   "titre": "Commande et livraison ok mais défaut sur un des produits",
+   "texte": "Nous avons commandé 2 tabourets de bar Drift, la commande et la livraison se sont très bien passées. Le report de livraison que nous avions demandé a bien été pris en compte.\r\nLes tabourets sont jolis et confortables mais un gros défaut sur l'un d'entre eux : sur l'assise, on voit 4 petites \"bosses\" à l'emplacement des vis alors que sur l'autre l'assise est biee lisse. Dommage..",
+   "date": "2015-04-20T07:38:49.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "5533ec9a0000ff0002de80ef",
+   "note": 5,
+   "titre": "parfait",
+   "texte": "j'ai commandé 3 fois, même si pour certaines commandes les délais de livraison avaient été long (annoncés) nous sommes très satisfaits.\r\nemballages ok, suivi du colis aussi.\r\nnous avons aussi un jour reçu de la marchandise qui ne nous concernait pas, la prise en charge a été immédiate avec toute la procédure pour échanger.",
+   "date": "2015-04-19T17:57:46.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour, \n\nNous vous remercions de nous avoir fait partager votre expérience d'achat sur notre site, et nous sommes ravis de vous avoir apporté satisfaction. \n\nNous vous souhaitons une bonne continuation. \n\nBien cordialement, \n\nLinda \nService Clientèle \nMonde du Tabouret"
+  },
+  {
+   "id": "5533b1d70000ff0002de742f",
+   "note": 5,
+   "titre": "TABOURETS DE BAR",
+   "texte": "EXCELLENT RAPPORT QUALITE- PRIX. Produits emballés avec soin.\r\nTout est parfait.",
+   "date": "2015-04-19T13:47:03.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "553378c40000ff0002de69fb",
+   "note": 5,
+   "titre": "Tabouret de bar",
+   "texte": "Service impeccable et article de très très bonne qualité!",
+   "date": "2015-04-19T09:43:32.000Z",
+   "experience": null,
+   "pays": "BE",
+   "reponse": "Bonjour,\n\nNous vous remercions pour cet avis très simple et très positif.\nNous sommes ravis de vous voir satisfait de votre achat.\n\nBien à vous,\n\nZoé\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "553359010000ff0002de63a3",
+   "note": 5,
+   "titre": "SERVICE IRREPROCHABLE",
+   "texte": "En amont, tout est parfait (commande et prise de RV de livraison).\r\nAvec un petit effort, le chauffeur aurait pu m'aider à franchir un petit seuil de porte car le meuble a été déposé dehors mais ceci ne devait pas intégrer l'offre de service.\r\nL'emballage était très protecteur et le produit de qualité.",
+   "date": "2015-04-19T07:28:01.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions d'avoir partagé votre avis avec les autres internautes et sommes ravis de vous voir satisfait de nos services.\nNous sommes toutefois désolés que le colis fût laissé dehors.\n\nNous vous souhaitons une bonne continuation,\n\nZoé\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "55334a290000ff0002de616f",
+   "note": 4,
+   "titre": "Ravi",
+   "texte": "Le site est sérieux et la livraison est rapide. \r\nJe conseille ce site.",
+   "date": "2015-04-19T06:24:41.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "553212f90000ff0002de34b4",
+   "note": 5,
+   "titre": "J'ai recommandé ce site à des amis",
+   "texte": "Qualité du produit conforme à mes attentes, livraison rapide, service après vente disponible et très efficace.\r\nJe suis très satisfait.",
+   "date": "2015-04-18T08:16:57.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "553164ab0000ff0002de1fa8",
+   "note": 5,
+   "titre": "Très rapide et pas déçu par la qualitée",
+   "texte": "J'ai été très surprise de la rapidité de livraison et bonne qualité prix",
+   "date": "2015-04-17T19:53:15.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\n Nous tenons à vous remercier pour votre avis positif ainsi que pour vos cinq étoiles.\nNous sommes ravis de vous voir satisfait de votre achat.\n\nNous vous souhaitons une excellente continuation,\n\nBien cordialement,  \n\nZoé\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "553113010000ff0002de0782",
+   "note": 5,
+   "titre": "SERIEUX",
+   "texte": "J'ai juste eu un problème de livraison, erreur d'envoi au niveau du dépôt, 1 colis sur 2, mais l'erreur a très vite été réparée.\r\nJusque là site sérieux.",
+   "date": "2015-04-17T14:04:49.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "552d6c320000ff0002dd3638",
+   "note": 1,
+   "titre": "livraison",
+   "texte": "j'attends toujours la livraison",
+   "date": "2015-04-14T19:36:18.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous informons qu'au moment au vous avez passé commande sur notre site les produits n'étaient pas disponibles, car vous avez effectué une PRE-COMMANDE avec une date indiquant clairement le réapprovisionnement.\n\nA réception de notre réassort, nous vous expédierons votre commande.\net vous serez donc alerté par email.\n\n\nNous restons à votre disposition\n\nBien cordialement, \n\nLinda \nService Clientèle \nMonde du Tabouret"
+  },
+  {
+   "id": "552d5f3c0000ff0002dd3157",
+   "note": 5,
+   "titre": "Parfait!",
+   "texte": "Les articles correspondent à la description.\r\nBon rapport qualité-prix.\r\nDélais rapides.",
+   "date": "2015-04-14T18:41:00.000Z",
+   "experience": null,
+   "pays": "BE",
+   "reponse": null
+  },
+  {
+   "id": "552d268b0000ff0002dd1ab9",
+   "note": 5,
+   "titre": "Achat réussi",
+   "texte": "Achat de qualité\r\nLivraison rapide",
+   "date": "2015-04-14T14:39:07.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "552bc8a30000ff0002dcc51c",
+   "note": 5,
+   "titre": "fiabilite",
+   "texte": "Il n'y a eu aucun retard ni décalage sur la livraison. Je recommande ce site. de plus les produits sont moins chers que sur d'autres sites et sont conformes aux photos",
+   "date": "2015-04-13T13:46:11.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions pour ce commentaire positif et sommes ravis de vous avoir apporté satisfaction.\n\nNous vous souhaitons une bonne continuation.\n\nBien cordialement\n\nDiana\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "5528d3150000ff0002dc3cf6",
+   "note": 5,
+   "titre": "Site très sérieux qui a tenu tous ses engagements.",
+   "texte": "Aucune mauvaise surprise. Livraison dans les temps. Produits peu ou pas vus sur d'autres sites et de qualité.",
+   "date": "2015-04-11T07:53:57.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "55276f440000ff0002dbf346",
+   "note": 5,
+   "titre": "Parfait!",
+   "texte": "Produit superbe, livraison plus que rapide! Je suis très satisfaite de ma commande et de son traitement. Site à recommander.",
+   "date": "2015-04-10T06:35:48.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour, \n\nNous vous remercions de nous avoir fait partager votre expérience d'achat sur notre site, ainsi que pour votre recommandation.\n\nNous vous souhaitons une bonne continuation. \n\nBien cordialement, \n\nLinda \nService Clientèle \nMonde du Tabouret"
+  },
+  {
+   "id": "5526bcf20000ff0002dbd65f",
+   "note": 5,
+   "titre": "Livraison rapide et conforme",
+   "texte": "Commande livrée 3 jours après la commande et tout à fait conforme à nos attentes",
+   "date": "2015-04-09T17:54:58.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "55263f7f0000ff0002dbad5d",
+   "note": 5,
+   "titre": "excellent produit, service et livraison.",
+   "texte": "Le choix que nous avons fait est super, la livraison très rapide et les produits sont bien protégés.",
+   "date": "2015-04-09T08:59:43.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions pour cet avis positif et sommes ravis de vous avoir apporté satisfaction.\n\nProfitez-bien de vos tabourets.\n\nBien cordialement,\n\nDiana\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "5525275d0000ff0002db70c2",
+   "note": 5,
+   "titre": "Parfait",
+   "texte": "Conforme à ma commande;livraison très rapide",
+   "date": "2015-04-08T13:04:29.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "5524294f0000ff0002db3e41",
+   "note": 5,
+   "titre": "Au top!",
+   "texte": "Aussitôt commandé, aussitôt livré, produit integre et conforme aux photos.\r\nAgreablement satisfaite!\r\nMerci!",
+   "date": "2015-04-07T19:00:31.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour, \n\nNous vous remercions de nous avoir fait partager votre expérience d'achat sur notre site, et nous sommes ravis de vous avoir apporté satisfaction. \n\nNous vous souhaitons une bonne continuation. \n\nBien cordialement, \n\nLinda \nService Clientèle \nMonde du Tabouret"
+  },
+  {
+   "id": "552423470000ff0002db3bf6",
+   "note": 5,
+   "titre": "Super site",
+   "texte": "Commande conforme,expédiée dans les plus brefs délais.tout est parfait,rien a redire.",
+   "date": "2015-04-07T18:34:47.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "5523e77e0000ff0002db257e",
+   "note": 5,
+   "titre": "à recommander",
+   "texte": "Grand choix, traitement et réception rapide, bon produit conforme au catalogue en ligne, je recommanderai sans problème cette adresse",
+   "date": "2015-04-07T14:19:42.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions d'avoir partagé votre expérience d'achat sur notre site et sommes ravis que vous soyez satisfait de vos tabourets.\n\nNous vous souhaitons une bonne continuation.\n\nBien cordialement \n\nDiana\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "55222a340000ff0002dac1d5",
+   "note": 5,
+   "titre": "Satisfaits à 100%",
+   "texte": "Nous avons été livrés dans les temps et le produit est conforme à notre commande ainsi qu'aux photos sur le site",
+   "date": "2015-04-06T06:39:48.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "551d9f2e0000ff0002da12e0",
+   "note": 5,
+   "titre": "CONFORME A LACOMMANDE TRES BON SITE",
+   "texte": "LIVRAISON  RAPIDE TRES BEAU SIEGES BELLE FINITION",
+   "date": "2015-04-02T19:57:34.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "551d743e0000ff0002da05da",
+   "note": 5,
+   "titre": "Chaises eames hyper rapide",
+   "texte": "Je vous félicite de la qualité et la rapidité express de votre livraison. J'ai commandé mes chaises le dimanche 29/03 et le mercredi 01/04 mes chaises étaient chez moi!!!!! Le livreur a monté au deuxième étage les colis.\r\n\r\nUn grand merci à vous.\r\nImpeccable",
+   "date": "2015-04-02T16:54:22.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions pour cet avis positif et sommes ravis de vous savoir satisfaits de nos produits. Votre livreur a été très sympathique, il n'est en effet pas tenu de livré à l'étage.\n\nNous vous souhaitons une très bonne continuation avec vos tabourets.\n\nBien cordialement,\n\nMarion\nService clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "551d5eb50000ff0002d9fef9",
+   "note": 5,
+   "titre": "excellent",
+   "texte": "Je suis très satisfaite de ce site le monde du tabouret.  Les interlocutrices que j'ai eu en ligne sont compétentes. Ma commande est arrivé au délai prévu.  Rien à redire. Je recommande ! D'ailleurs je vais repasser une commande.",
+   "date": "2015-04-02T15:22:29.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "551c58d80000ff0002d9ce6f",
+   "note": 5,
+   "titre": "N'hésitez pas à commander sur mondedutabouret.fr !",
+   "texte": "Commande reçue rapidement. Les chaises de bar étaient très bien protégées, et correspondent tout à fait à ce que nous souhaitions. Nous recommandons vivement ce site.",
+   "date": "2015-04-01T20:45:12.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions pour cet avis positif et sommes ravis de vous savoir satisfaits de nos produits.\n\nNous vous souhaitons une très bonne continuation avec vos tabourets.\n\nBien cordialement,\n\nMarion\nService clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "551c3e010000ff0002d9c615",
+   "note": 5,
+   "titre": "Très bon",
+   "texte": "réceptif, attentionné rare de nos jours, continuer",
+   "date": "2015-04-01T18:50:41.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "551c25630000ff0002d9bda6",
+   "note": 5,
+   "titre": "Très bon.",
+   "texte": "Très bien ...la qualité du produit est parfaite .",
+   "date": "2015-04-01T17:05:39.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "551be72c0000ff0002d9a9b2",
+   "note": 5,
+   "titre": "excellent",
+   "texte": "ravie mes  tabourets sont  beaux et d' une  très  bonne qualité \r\nmon bar a gagné  beauté",
+   "date": "2015-04-01T12:40:12.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions pour cet avis positif et sommes ravis de vous savoir satisfaits de nos produits.\n\nNous vous souhaitons une très bonne continuation avec vos tabourets.\n\nBien cordialement,\n\nMarion\nService clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "551b9e0f0000ff0002d99516",
+   "note": 5,
+   "titre": "Très satisfaite",
+   "texte": "Large choix. Qualité des tabourets au rdv. Rapidité de l'expédition. 2 jours après nous avions nos tabourets. Je recommande !!!",
+   "date": "2015-04-01T07:28:15.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "551aaf9a0000ff0002d9625b",
+   "note": 3,
+   "titre": "Bien au niveau délais",
+   "texte": "Au niveau délais c'est ok mais pour la livraison - le livreur n'a pas daigné nous apporter le colis il l'a livré directement au bureau de Poste alors que nous attendions la livraison à la maison où nous sommes restés toute la journée !!! pas cool du tout",
+   "date": "2015-03-31T14:30:50.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous sommes désolés d'apprendre cela, d'après Chronopost la livraison été prévue pour le mardi 24/03/15, constatant votre absence ils ont donc déposé votre colis à la poste.\n\nSachez que nous mettons tout en œuvre pour que nos livraisons se déroulent dans les meilleurs conditions.\n\nNous espérons tout de même que vous soyez satisfait de votre achat.\n\nBien cordialement, \n\nLinda \nService Clientèle \nMonde du Tabouret"
+  },
+  {
+   "id": "5519a1f00000ff0002d9287d",
+   "note": 5,
+   "titre": "PAS UNE PHRASE,  MAIS UN MOT.......\" EFFICACITE \"",
+   "texte": "- commande facile\r\n - livraison rapide\r\npour l'instant que du bonheur !!!.",
+   "date": "2015-03-30T19:20:16.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour, \n\nNous vous remercions de nous avoir fait partager votre expérience d'achat sur notre site, et nous sommes ravis de vous avoir apporté satisfaction.\n \nNous vous souhaitons une bonne continuation. \n\nBien cordialement, \n\nLinda \nService Clientèle \nMonde du Tabouret"
+  },
+  {
+   "id": "55191acc0000ff0002d8f8bf",
+   "note": 5,
+   "titre": "A recommander",
+   "texte": "Commande  très rapidement reçue-Possibilité de téléphoner pour avoir des infos-Produit de bonne qualité correspondant au descriptif",
+   "date": "2015-03-30T09:43:40.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "5516a3570000ff0002d8938d",
+   "note": 5,
+   "titre": "Parfait",
+   "texte": "Qualité et délai super",
+   "date": "2015-03-28T12:49:27.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "551689720000ff0002d88dca",
+   "note": 5,
+   "titre": "Parfait - Très PRO",
+   "texte": "Achat de 2 tabourets\r\n\r\nLivraison rapide\r\n\r\nUne pièce défectueuse remplacée dans la semaine - SAV réactif et efficace - Merci",
+   "date": "2015-03-28T10:58:58.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "55165a460000ff0002d88417",
+   "note": 5,
+   "titre": "très content",
+   "texte": "C'est la première fois que nous passons commande sur ce site et nous sommes très content  : la livraison était rapide et les tabourets étaient conformes à la description et très bien emballés . Bref du travail sérieux !",
+   "date": "2015-03-28T07:37:42.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions pour cet avis positif et sommes ravis de vous avoir apporté satisfaction.\n\nProfitez bien de vous tabourets.\n\nDiana \nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "5515cb4f0000ff0002d87682",
+   "note": 5,
+   "titre": "Total confiance",
+   "texte": "La livraison est rapide, les sièges sont bien emballés et très faciles de montage.\r\nSatisfaite de mon achat.",
+   "date": "2015-03-27T21:27:43.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "5515982c0000ff0002d8693b",
+   "note": 5,
+   "titre": "Impeccable",
+   "texte": "Entièrement satisfait de ma commande, livraison super rapide.",
+   "date": "2015-03-27T17:49:32.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "551588870000ff0002d86459",
+   "note": 5,
+   "titre": "rapidité , choix, livraison ultra rapide,le monde parfait dans un tabouret",
+   "texte": "j'ai trouvé un site génial, avec les mêmes produit que dans les magasins d'ameublement,avec une très grande différence,l'important choix de produits et la rapidité d'expédition ,avec le même prix que des grands magasin. \r\nBravo à toute l'équipe du site le monde du tabouret .et aussi au service de livraison.\r\nUn grand merci pour votre travail.",
+   "date": "2015-03-27T16:42:47.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "551464cb0000ff0002d82952",
+   "note": 5,
+   "titre": "Commande parfaitement honorée",
+   "texte": "Articles commandés livrés très rapidement et en parfait état",
+   "date": "2015-03-26T19:58:03.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "5513d4740000ff0002d7fb26",
+   "note": 5,
+   "titre": "excellent avec un rappel telephonique",
+   "texte": "un tabouret n’était disponible tout de suite j'ai eu un appel téléphonique pour bien savoir si j avais compris que je n'aurai l’intégralité de ma commande et si je confirmais ma commande\r\nils m'ont envoyé très rapidement ceux disponible j'attends le dernier prevu dans quelques semaines\r\ndonc bon service client et rapidité",
+   "date": "2015-03-26T09:42:12.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "55138ead0000ff0002d7ef15",
+   "note": 5,
+   "titre": "commande au top",
+   "texte": "Top,  choix des produits,  commande,  livraison en 2 jours,  qualité des tabourets,  rapport qualité prix, bref très satisfait,  je recommande vivement.",
+   "date": "2015-03-26T04:44:29.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "5513203c0000ff0002d7e15f",
+   "note": 4,
+   "titre": "Très rapide . très satisfaits.",
+   "texte": "Notre colis correspondait bien à ce que nous avions commandé.La livraison a été très rapide.",
+   "date": "2015-03-25T20:53:16.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "551313190000ff0002d7dd11",
+   "note": 5,
+   "titre": "Je suis tellement content que je souhaite 10% de remise sur ma prochaine commande",
+   "texte": "Essayez et vous serez comme nous 100 pour 100 satisfait.",
+   "date": "2015-03-25T19:57:13.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "5512f4410000ff0002d7d2d9",
+   "note": 5,
+   "titre": "Achat de tabouret",
+   "texte": "Rien a dire c est parfait",
+   "date": "2015-03-25T17:45:37.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions d'avoir partagé votre expérience d'achat sur notre site et sommes ravis de vous avoir apporté satisfaction.\n\nNous vous souhaitons une bonne continuation.\n\nBien cordialement,\n\nDiana \nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "5512d8c00000ff0002d7c87f",
+   "note": 5,
+   "titre": "COMMANDE TABOURET BAR",
+   "texte": "COMMANDE CONFORME, PAS DE MAUVAISE SURPRISE ,RAPIDE \r\nBON RAPPORT QUALITEE PRIX",
+   "date": "2015-03-25T15:48:16.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "5512d7830000ff0002d7c816",
+   "note": 5,
+   "titre": "Rien à redire : tout est parfait !!!!",
+   "texte": "Vous pouvez acheter chez monde du tabouret les yeux fermés !\r\n\r\nEnooooorme choix de modèles et de coloris\r\nLivraison ultra rapide (moins de 36 heures en le pasage de la commande et la livraison !!!!!!!)\r\nTabourets de qualité ultra simple à assembler\r\nMails de confirmation une fois commande expédiée et mail reguliers de chronopost avec livraison á l'heure dite\r\n\r\nRien à redire\r\n\r\nEncore merci !!!!!!😊",
+   "date": "2015-03-25T15:42:59.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions pour cet avis très positif et détaillé!\n\nNous sommes ravis de vous avoir apporté satisfaction tant au niveau du choix et de la qualité des produits que des services de livraison et de suivi client.\n\nNous vous souhaitons une excellente continuation, bien assis sur vos tabourets!\n\nBien cordialement,\n\nDiana\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "5511e2110000ff0002d79aea",
+   "note": 3,
+   "titre": "Léger sur les finitions",
+   "texte": "Je ne peux pas dire que je sois déçue car les tabourets sont très beaux et conforment à l'image présentée . Il paraissent aussi solides (ils sont tres lourds). Cependant pour des tabourets à 170€ de mémoire, les finitions vues de près sont un peu légère (soudures ...) et j aurais aimé savoir que les coussins étaient ´scratchés' et espère que ca tiendra dans le temps",
+   "date": "2015-03-24T22:15:45.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions d'avoir partagé votre expérience d'achat sur notre site.\n\nConcernant les tabourets Quartz que vous avez choisi, les coussins du tabourets sont effectivement scratchés, les clients  trouvent en général que c'est pratique pour le nettoyage. Nous n'avons à ce jour pas rencontré de problème de qualité sur cette référence.\n\nNotre service client se tient à votre disposition 7/7 si besoin au 0805 11 12 32.\n\nNous vous souhaitons une bonne continuation.\n\nBien cordialement,\n\nDiana\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "5511689e0000ff0002d7734a",
+   "note": 5,
+   "titre": "tabouret",
+   "texte": "tres satisfaite de ma commande avec  un de delais rapide cordialement milesi antoine",
+   "date": "2015-03-24T13:37:34.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "55114e290000ff0002d76ab8",
+   "note": 5,
+   "titre": "Très bon rapport qualité/prix, livraison rapide, parfait !",
+   "texte": "Très bon rapport qualité/prix, livraison rapide, parfait !",
+   "date": "2015-03-24T11:44:41.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions pour cet avis positif et sommes ravis de vous avoir apporté satisfaction.\n\nNous vous souhaitons une bonne continuation.\n\nBien cordialement,\n\nDiana\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "551022ac0000ff0002d7238a",
+   "note": 5,
+   "titre": "EXCELLENTE REACTIVITE",
+   "texte": "S.A.V. compétent et ultra rapide en cas de problème.",
+   "date": "2015-03-23T14:26:52.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "550ea41d0000ff0002d6d9e2",
+   "note": 5,
+   "titre": "parfait",
+   "texte": "Choix important- prix intéressants- livraison rapide et efficace",
+   "date": "2015-03-22T11:14:37.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "550bf0f00000ff0002d65fc4",
+   "note": 3,
+   "titre": "dispnibilité incorrect",
+   "texte": "Produit non disponible (delai 2 mois) bien que marqué disponible sur le site",
+   "date": "2015-03-20T10:05:36.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour, \n\nNous sommes désolés de ne pas avoir pu vous apporter satisfaction. \n\nMalheureusement nous n'avons pas encore de système informatisé qui permet une mise à jour de nos stocks en temps réels.\n\nDans ce cas là nous proposons une alternative pour un produit similaire et disponible, ou bien le remboursement total de votre commande.\n\nNous restons à votre disposition, \n\nBien cordialement, \n\nLinda\nService Clientèle \nMonde du Tabouret"
+  },
+  {
+   "id": "550beafe0000ff0002d65e58",
+   "note": 4,
+   "titre": "parfait",
+   "texte": "Nous sommes très contents de nos chaises !! Conformes aux photos du site, design et pratiques !\r\nenvoi rapide !",
+   "date": "2015-03-20T09:40:14.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "550aae4c0000ff0002d6198e",
+   "note": 5,
+   "titre": "Très bien !",
+   "texte": "Livraison très rapide, tabourets design et confortables très joli sur l'îlot de ma cusine !",
+   "date": "2015-03-19T11:09:00.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "550a8ed70000ff0002d61042",
+   "note": 5,
+   "titre": "Efficacité!",
+   "texte": "Produit répondant à mes attentes, rapidité du service",
+   "date": "2015-03-19T08:54:47.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "5509ee570000ff0002d5fcca",
+   "note": 5,
+   "titre": "efficace, rapide et bon rapport qualité/prix",
+   "texte": "J'ai pris contact par téléphone où j'ai été bien conseillée. J'ai fait confiance en leurs remarques et conseils et je ne suis pas déçue. J'ai passé ma commande sur le net le samedi après-midi et j'ai reçu ma livraison le mardi suivant. Tout était bien emballé et conforme à mes attentes.",
+   "date": "2015-03-18T21:29:59.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "5509b96f0000ff0002d5eb7b",
+   "note": 5,
+   "titre": "achat de 6 tabourets",
+   "texte": "vraiment satisfait de mon achat, site très sérieux, livraison super rapide ,je recommanderai le monde du tabouret .",
+   "date": "2015-03-18T17:44:15.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "55097c2b0000ff0002d5d819",
+   "note": 5,
+   "titre": "Monde du tabouret",
+   "texte": "Super site, super service et service client très efficace qui répond meme le dimanche aux mails.\r\nCommande passée un samedi, le mardi j'étais livrée.\r\nje recommande donc !",
+   "date": "2015-03-18T13:22:51.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour, \n\nNous sommes ravis que vous soyez satisfait de votre expérience d'achat sur notre site, et nous vous remercions pour votre recommandation. \n\nNous vous souhaitons une bonne continuation. \n\nBien cordialement, \n\nLinda \nService Clientèle \nMonde du Tabouret"
+  },
+  {
+   "id": "55096d490000ff0002d5d3f6",
+   "note": 5,
+   "titre": "Très bien",
+   "texte": "Produit conforme a mes attentes, livraison rapide",
+   "date": "2015-03-18T12:19:21.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "55087ba80000ff0002d5a553",
+   "note": 5,
+   "titre": "Parfait",
+   "texte": "Qualité, fidélité à la description, livraison, tout est parfait 10/10",
+   "date": "2015-03-17T19:08:24.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "55085b6a0000ff0002d59862",
+   "note": 5,
+   "titre": "Envoi très rapide de l objet conforme",
+   "texte": "Très bien \r\nEnvoi rapide et objets conformes",
+   "date": "2015-03-17T16:50:50.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "5508216b0000ff0002d58421",
+   "note": 5,
+   "titre": "avis sur 3 tabourets  bar",
+   "texte": "avons commandé 3 tabourets bar.sommes tres contents d'une part de la livraison (tenus au courant regulierement par mail ou téléphone) que de la qualité du produit et du montage qui est tres facile.tres bon site",
+   "date": "2015-03-17T12:43:23.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour, \n\nNous vous remercions de nous avoir fait partager votre expérience d'achat sur notre site, et nous sommes ravis de vous avoir apporté satisfaction. \n\nNous vous souhaitons une bonne continuation. \n\nBien cordialement, \n\nLinda \nService Clientèle \nMonde du Tabouret"
+  },
+  {
+   "id": "550801860000ff0002d57847",
+   "note": 5,
+   "titre": "Très bon rapport qualité prix",
+   "texte": "service rapide et très bon rapport qualité prix",
+   "date": "2015-03-17T10:27:18.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "550730200000ff0002d55102",
+   "note": 5,
+   "titre": "Très satisfaite",
+   "texte": "Beaux produits faciles à monter\r\nLivraison rapide",
+   "date": "2015-03-16T19:33:52.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "5506b6f90000ff0002d51ef8",
+   "note": 5,
+   "titre": "pour moi c'est 5 étoiles",
+   "texte": "Nous avons commandé deux chaises de bar le mardi, réception le vendredi que dire de plus pour la rapidité excellent accueil aussi au téléphone, et rapport qualité prix, bien, les produits sont bien décrit sur le site dimensions etc.. nous avons été très satisfait.",
+   "date": "2015-03-16T10:56:57.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour, \n\nNous vous remercions de nous avoir fait partager votre expérience d'achat sur notre site, et nous sommes ravis de vous avoir apporté satisfaction.\n\nNous vous souhaitons une bonne continuation. \n\nBien cordialement, \n\nMarion\nService Clientèle \nMonde du Tabouret"
+  },
+  {
+   "id": "55069e590000ff0002d51530",
+   "note": 5,
+   "titre": "Parfait!",
+   "texte": "Excellent service and quality!",
+   "date": "2015-03-16T09:11:53.000Z",
+   "experience": null,
+   "pays": "MC",
+   "reponse": null
+  },
+  {
+   "id": "550698540000ff0002d5133a",
+   "note": 4,
+   "titre": "excellent service, très belle offre",
+   "texte": "J'ai passé une commande un jeudi. Choix très large.\r\nJ'ai reçu le colis dès le mardi. Tabourets magnifiques, très belle qualité.\r\nUne petite remarque : dommage que la livraison ne m'ait pas été communiquée",
+   "date": "2015-03-16T08:46:12.000Z",
+   "experience": null,
+   "pays": "BE",
+   "reponse": null
+  },
+  {
+   "id": "550692490000ff0002d5115b",
+   "note": 5,
+   "titre": "PRODUIT & LIVRAISON",
+   "texte": "Je ne connaissais pas ce site et j'avoue avoir été bluffée. Le produit est identique à ce que j'attendais et la livraison s'est faite très très rapidement.\r\nA conseiller",
+   "date": "2015-03-16T08:20:25.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour, \n\nNous vous remercions de nous avoir fait partager votre expérience d'achat sur notre site, et nous sommes ravis de vous avoir apporté satisfaction.\n\nNous vous souhaitons une bonne continuation. \n\nBien cordialement, \n\nMarion\nService Clientèle \nMonde du Tabouret"
+  },
+  {
+   "id": "5505dcea0000ff0002d4f84d",
+   "note": 5,
+   "titre": "excellent",
+   "texte": "RAS  service excellent, rapidité de livraison produit de bonne qualité",
+   "date": "2015-03-15T19:26:34.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "5505da510000ff0002d4f778",
+   "note": 5,
+   "titre": "service parfait et produit conforme à la commande",
+   "texte": "le délai est très rapide et le produit très bien emballé. très facile à monter donc aucun souci.",
+   "date": "2015-03-15T19:15:29.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "550543d50000ff0002d4d07c",
+   "note": 4,
+   "titre": "correspond à mes attentes",
+   "texte": "Correspond à mes attentes",
+   "date": "2015-03-15T08:33:25.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "5504821a0000ff0002d4bab5",
+   "note": 5,
+   "titre": "Simple, rapide, efficace.",
+   "texte": "Communication très facile par mail et également par téléphone. Délai de livraison respecté. La marchandise correspond à l'image, pas de déception sur la qualité. Je recommande ce site.",
+   "date": "2015-03-14T18:46:50.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour, \n\nNous vous remercions de nous avoir fait partager votre expérience d'achat sur notre site, et nous sommes ravis de vous avoir apporté satisfaction.\n\nNous vous souhaitons une bonne continuation. \n\nBien cordialement, \n\nMarion\nService Clientèle \nMonde du Tabouret"
+  },
+  {
+   "id": "550458610000ff0002d4b10f",
+   "note": 5,
+   "titre": "Bon produit",
+   "texte": "Très bien\r\nLivraison rapide",
+   "date": "2015-03-14T15:48:49.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "550446e70000ff0002d4ad51",
+   "note": 5,
+   "titre": "In love de mes chaises !",
+   "texte": "Envoi rapide et réception avec prise de rendez-vous bien conforme. Les chaises se montent facilement. Elles sont confortables et très élégantes. J'en suis ravie !",
+   "date": "2015-03-14T14:34:15.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour, \n\nNous vous remercions de nous avoir fait partager votre expérience d'achat sur notre site, et nous sommes ravis de vous avoir apporté satisfaction.\n\nNous vous souhaitons une bonne continuation. \n\nBien cordialement, \n\nMarion\nService Clientèle \nMonde du Tabouret"
+  },
+  {
+   "id": "5502a9550000ff0002d449f0",
+   "note": 5,
+   "titre": "Satisfaite du produit et de la livraison",
+   "texte": "Livraison rapide sur idf",
+   "date": "2015-03-13T09:09:41.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "5500b9610000ff0002d3e6d0",
+   "note": 4,
+   "titre": "satisfaite",
+   "texte": "rapidité de la livraison  en trois jours comme prévu bravo!",
+   "date": "2015-03-11T21:53:37.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour, \n\nNous vous remercions de nous avoir fait partager votre expérience d'achat sur notre site. \n\nNous vous souhaitons une bonne continuation. \n\nBien cordialement, \n\nLinda \nService Clientèle \nMonde du Tabouret"
+  },
+  {
+   "id": "55008d7b0000ff0002d3d88e",
+   "note": 3,
+   "titre": "moyen",
+   "texte": "livraison du produit ok mais déçus par les produits à leur réception",
+   "date": "2015-03-11T18:46:19.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "550041f30000ff0002d3beb5",
+   "note": 5,
+   "titre": "Site à recommander.",
+   "texte": "livraison très rapide et produits conforme aux attentes.",
+   "date": "2015-03-11T13:24:03.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour, \n\nNous vous remercions de nous avoir fait partager votre expérience d'achat sur notre site, et nous sommes ravis de vous avoir apporté satisfaction.\n\nNous vous souhaitons une bonne continuation. \n\nBien cordialement, \n\nLinda \nService Clientèle \nMonde du Tabouret"
+  },
+  {
+   "id": "550041420000ff0002d3be7e",
+   "note": 4,
+   "titre": "Très satisfait",
+   "texte": "Commande traitée  rapidement.\r\nInfo par tel, et télex d'un report de livraison cause rupture de stock.\r\n Info d'une nouvelle date de livraison , cette dernière respectée et commande livree dans les temps donnés!",
+   "date": "2015-03-11T13:21:06.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "550022be0000ff0002d3b50f",
+   "note": 5,
+   "titre": "rapport qualité prix au rendez vous le service en plus!",
+   "texte": "Le coup de cœur était là! la commande rapide et la satisfaction au rendez-vous!!!",
+   "date": "2015-03-11T11:10:54.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "55000fe90000ff0002d3af3d",
+   "note": 5,
+   "titre": "correcte serieux bonne marchandises prix correcte",
+   "texte": "Parfait a tout point vue",
+   "date": "2015-03-11T09:50:33.000Z",
+   "experience": null,
+   "pays": "BE",
+   "reponse": null
+  },
+  {
+   "id": "54ff481f0000ff0002d38e13",
+   "note": 5,
+   "titre": "enchantée de ma commande, à recommander",
+   "texte": "Commande passée dimanche matin, mardi matin chronospost livre.\r\nTabourets au design superbe, d' une qualité et d' une finition irréprochables et au prix raisonnable.  Emballage plus que bien fait, livraison en 2 jours...\r\nje suis enchantée et recommande ce site qui est vraiment sérieux...\r\nDommage que chronopost ne prévienne pas la veille de la livraison...",
+   "date": "2015-03-10T19:38:07.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour, \n\nNous vous remercions de nous avoir fait partager votre expérience d'achat sur notre site, ainsi que pour votre recommandation.\n\nNous vous souhaitons une bonne continuation. \n\nBien cordialement, \n\nLinda \nService Clientèle \nMonde du Tabouret"
+  },
+  {
+   "id": "54fea7810000ff0002d35798",
+   "note": 5,
+   "titre": "Je suis très satisfaite de ce service je ferais de nouveau appel à monde du tabouret",
+   "texte": "Très bon service",
+   "date": "2015-03-10T08:12:49.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54fe05040000ff0002d34091",
+   "note": 5,
+   "titre": "efficacité",
+   "texte": "l'entreprise surnommée \"speedy\" et de façon impéccable",
+   "date": "2015-03-09T20:39:32.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54fdd4cc0000ff0002d32e1f",
+   "note": 5,
+   "titre": "bien",
+   "texte": "bon produit  livraison dans les temps",
+   "date": "2015-03-09T17:13:48.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54fdd0840000ff0002d32ca2",
+   "note": 5,
+   "titre": "A RECOMMANDER",
+   "texte": "Que ce soit pour moi personnellement ou le magasin , je peux dire que le service est irréprochable ainsi que les échanges téléphonique que j'ai pu avoir.\r\nRien à dire non plus sur la qualité du produit et de son emballage ,ni sur la rapidité de la  livraison  .\r\nMERCI",
+   "date": "2015-03-09T16:55:32.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour, \n\nNous vous remercions de nous avoir fait partager votre expérience d'achat sur notre site, et nous sommes ravis de vous avoir apporté entière satisfaction. \n\nNous vous souhaitons une bonne continuation. \n\nBien cordialement, \n\nLinda \nService Clientèle \nMonde du Tabouret"
+  },
+  {
+   "id": "54fd9a100000ff0002d31990",
+   "note": 5,
+   "titre": "Parfait",
+   "texte": "Livraison rapide, très bon rapport qualité prix.",
+   "date": "2015-03-09T13:03:12.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54f9f9380000ff0002d281ed",
+   "note": 5,
+   "titre": "Parfait",
+   "texte": "Nickel. Délais et produit ok. Bonne surprise",
+   "date": "2015-03-06T19:00:08.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54f8072e0000ff0002d20460",
+   "note": 5,
+   "titre": "Rapide,conforme à ma commande",
+   "texte": "Je suis ravie de ma commande chez monde du tabouret . Très rapide au niveau livraison, j'ai déballé un des cartons et c'est nikel ! Je recommande très fortement !",
+   "date": "2015-03-05T07:35:10.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54f7070a0000ff0002d1d0ac",
+   "note": 5,
+   "titre": "Satisfaction totale.",
+   "texte": "Qualité des produits, délai de livraison, conditionnement parfaits : rien à dire.",
+   "date": "2015-03-04T13:22:18.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54f6af580000ff0002d1b9b2",
+   "note": 4,
+   "titre": "Très bon service .",
+   "texte": "Nous avons reçu tous ce que nous avions commandé et dans les délais bien respectés  de plus est très vite .Bon site .",
+   "date": "2015-03-04T07:08:08.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour, \n\nNous vous remercions de nous avoir fait partager votre expérience d'achat sur notre site. \n\nNous vous souhaitons une bonne continuation. \n\nBien cordialement, \n\nLinda \nService Clientèle \nMonde du Tabouret"
+  },
+  {
+   "id": "54f6075f0000ff0002d1a12e",
+   "note": 4,
+   "titre": "Je suis satisfaite",
+   "texte": "Rapidité, efficacité :bravo",
+   "date": "2015-03-03T19:11:27.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54f5a9720000ff0002d1819c",
+   "note": 5,
+   "titre": "Confiance",
+   "texte": "Bonjour, j'ai effectué ma première commande a cette société. Tout c'est très bien passé. La marchandise est conforme à la description, la livraison très rapide. Une société sérieuse.",
+   "date": "2015-03-03T12:30:42.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54f4671b0000ff0002d13548",
+   "note": 5,
+   "titre": "rapide, efficace et très  professionnel",
+   "texte": "Nous venons de commander 2 tabourets de bar, choix très important tant en modèles  qu'en coloris.\r\nlivraison rapide pour une commande passée le jeudi' nous avons été livré le mardi  suivant.\r\nlors du montage' j'ai constaté qu'une coupelle était fendue, j'ai passé un mail demandant la pièce en sav: j'ai reçu un mail de confirmation suite a ma demande eht la piece moins d'une semaine plus tard.\r\nBref et en conclusion, je suis satisfait de ma commande et plus encore du sav.",
+   "date": "2015-03-02T13:35:23.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54f36fc90000ff0002d10b03",
+   "note": 5,
+   "titre": "GENIAL",
+   "texte": "ENFIN UN SITE SERIEUX, livré 48 heures après. Marchandise de qualité. Merci ! ca change...",
+   "date": "2015-03-01T20:00:09.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54f2099e0000ff0002d0d540",
+   "note": 5,
+   "titre": "tabouret",
+   "texte": "commande reçu très vite. Très contente de mes tabourets. Montage facile. Je recommande se site.",
+   "date": "2015-02-28T18:31:58.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions pour votre avis très positif et sommes ravis de vous voir satisfaite de votre achat.\n\nNous vous souhaitons une bonne continuation,\n\nBien cordialement,\n\nZoé\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "54f1b7ac0000ff0002d0c376",
+   "note": 5,
+   "titre": "très bon rapport qualité/prix",
+   "texte": "J'ai reçu rapidement ma commande, six sièges de bar, faciles à monter, très confortables et correspondants en tout point au descriptif sur le site.",
+   "date": "2015-02-28T12:42:20.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54f0bfe50000ff0002d09fb5",
+   "note": 5,
+   "titre": "Impeccable",
+   "texte": "Rien à redire…Je recommande",
+   "date": "2015-02-27T19:05:09.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54f07f3f0000ff0002d08bc6",
+   "note": 5,
+   "titre": "Parfait",
+   "texte": "Première expérience sur ce site spécialisé !! Tout est parfait.. La commande, le suivi ( sans trop) le délai l emballage et enfin le produit !! Ces deux tabourets de bar sont très sympas et de bonne qualité.. Je recommande vivement",
+   "date": "2015-02-27T14:29:19.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions pour votre avis, pour votre confiance ainsi que pour la recommandation.\nNous sommes ravis de vous voir satisfaite de votre commande.\n\nNous vous souhaitons une bonne continuation,\n\nBien cordialement,\n\nZoé\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "54ef89d10000ff0002d060f9",
+   "note": 4,
+   "titre": "Satisfait",
+   "texte": "Satisfait, bon rapport qualité prix",
+   "date": "2015-02-26T21:02:09.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54ef5f560000ff0002d0537b",
+   "note": 5,
+   "titre": "très satisfait",
+   "texte": "conforme à ce que j'attendais, bon produit,  bon rendu et très satisfait du délai de livraison.\r\nJe recommande ce produit sans problème.",
+   "date": "2015-02-26T18:00:54.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54ef4c090000ff0002d04d1d",
+   "note": 5,
+   "titre": "Impressionnant",
+   "texte": "Livraison ultra rapide! Tabouret de qualité et service client hyper réactif! Bravo!",
+   "date": "2015-02-26T16:38:33.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions pour cet avis positif et sommes ravis de vous avoir apporté satisfaction.\n\nProfitez bien de vos tabourets.\n\nBien cordialement,\n\nDiana\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "54ef126d0000ff0002d03c4b",
+   "note": 5,
+   "titre": "Tout est parfait !!!",
+   "texte": "Tabourets commandés le lundi à 10h30  reçus  le mercredi à 10h30 !!!!           Pour une livraison en Bretagne ...  Suivi de la commande pas à pas...          très bon suivi de l'acheminement  par les services de transports ....                  Je  recommande ++++++",
+   "date": "2015-02-26T12:32:45.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54ee426d0000ff0002d01bae",
+   "note": 5,
+   "titre": "UN CLIC ET VOTRE TABOURET RAPLIQUE",
+   "texte": "Je ne connaissais pas le site, j'ai donc contacté par téléphone une personne pour faire ma commande, réglé par CB. Et j'étais encore septique sur les délais de livraison. Et 3 jours après, j'ai reçu mes 4 tabourets en très bon état, à l'identique de ce que j'avais vu sur le site. Je recommande cette société les yeux fermés, j'en fait peut être un peu trop, mais en plus vous pouvez suivre votre colis, un mail de confirmation vous est envoyé lors du départ, et un appel sur votre portable lors de la livraison, si cela ce n'est pas le top du top.",
+   "date": "2015-02-25T21:45:17.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions pour ce commentaire qu'il nous fut plus qu'agréable à lire.\n\nNous sommes ravis de vous voir apporté satisfaction au niveau de la qualité des produits et de nos services.\n\nNous vous souhaitons une excellente continuation, bien assis sur vos tabourets.\n\nBien cordialement \n\nDiana\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "54ee18120000ff0002d00e12",
+   "note": 5,
+   "titre": "Impeccable et rapide",
+   "texte": "choix convaincant, livraison très rapide et contact avec hotline immédiat.",
+   "date": "2015-02-25T18:44:34.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54ee0efc0000ff0002d00ae0",
+   "note": 5,
+   "titre": "Satisfaite",
+   "texte": "Une livraison très rapide, une bonne qualité des produits",
+   "date": "2015-02-25T18:05:48.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54ecbc230000ff0002cfc00c",
+   "note": 5,
+   "titre": "Les tabourets ont été livrés très vite et sans aucun soucis !",
+   "texte": "Les tabourets \"MIDAS\" sont conformes à ceux, choisis sur le site. Ils sont confortables et esthétiques .... reste à voir s'ils ne se dégradent pas (dans la durée).",
+   "date": "2015-02-24T18:00:03.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour, \n\nNous sommes ravis que vous soyez satisfait de votre expérience d'achat sur notre site. \n\nNous vous souhaitons une bonne continuation. \n\nBien cordialement, \n\nLinda \nService Clientèle \nMonde du Tabouret"
+  },
+  {
+   "id": "54ea36aa0000ff0002cf2e77",
+   "note": 5,
+   "titre": "Excellent, tout s'est passé à la perfection",
+   "texte": "Commande reçue au bout de 4 jours. Suivi tout au long, livraison sans problème et article de bonne qualité. Nous vous recommandons ce site",
+   "date": "2015-02-22T20:06:02.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54ea148f0000ff0002cf2676",
+   "note": 5,
+   "titre": "rapide comme souhaité",
+   "texte": "Produit commandé de qualité comme annoncé\r\nlivraison gratuite en 48h  top\r\nmerci",
+   "date": "2015-02-22T17:40:31.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour, \n\nNous vous remercions de nous avoir fait partager votre expérience d'achat et de nous avoir fait ainsi confiance. \n\nNous vous souhaitons une bonne continuation. \n\nBien cordialement, \n\nLinda \nService Clientèle \nMonde du Tabouret"
+  },
+  {
+   "id": "54ea08700000ff0002cf2388",
+   "note": 5,
+   "titre": "service rapide comme annoncé trés bon produit",
+   "texte": "je ne connaissais pas le monde du tabouret, mais je le conseille pour sa rapidité, son serieux et sa qualité",
+   "date": "2015-02-22T16:48:48.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54e9a77a0000ff0002cf0f24",
+   "note": 5,
+   "titre": "Le Monde du Tabouret, parfait - Chronopost NUL",
+   "texte": "Très satisfaite des services et des produits du Monde du Tabouret.\r\n\r\nPar contre, au niveau de la livraison, pas du tout, mais cela est dû à Chronopost qui ne fait pas son travail : vous recevez des messages annonçant leur passage et ils ne passent jamais. Vous devez aller à la poste chercher votre colis.Ce n'est pas la première fois en ce qui me concerne et j'ai reçu d'autres témoignages identiques lors de mon passage à la poste.\r\nInutile d'engager des frais élevés chez Chronopost.",
+   "date": "2015-02-22T09:55:06.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour, \n\nNous vous remercions pour votre message et nous sommes désolés pour les problèmes que vous avez rencontré avec le transporteur Chronopost. \n\nNous mettons tout en œuvre pour que les livraisons se passent dans les meilleurs conditions, mais malheureusement nous ne sommes pas à l'abri de quelques petits soucis logistiques. \n\nNous restons à votre disposition, \n\nBien cordialement \n\nLinda \nService Clientèle \nMonde du Tabouret"
+  },
+  {
+   "id": "54e8f8400000ff0002cefe79",
+   "note": 5,
+   "titre": "Accueil et sav tres pro chaises de qualité",
+   "texte": "J'ai telephone pour avoir des renseignements sur un produit avant de passer commande et j'ai eu des renseignements tres complets. Le produit était de qualité et confirme aux indications \r\nLe sav pour passer commande d'une piece détachée  tres sérieux \r\nLes chaises sont tres jolies et  j'ai recommande le site",
+   "date": "2015-02-21T21:27:28.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions pour votre avis élogieux et sommes ravis de vous voir satisfaite de votre commande.\n\nNous tenons également à vous remercier pour votre confiance.\n\nBonne continuation à vous,\n\nZoé\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "54e8e9be0000ff0002cefc0c",
+   "note": 5,
+   "titre": "Très bon service - livraison très rapide",
+   "texte": "Produit tout à fait conforme à l'image du site.\r\nLivraison moins d'une semaine après la commande.\r\nRavie. Je conseille!",
+   "date": "2015-02-21T20:25:34.000Z",
+   "experience": null,
+   "pays": "BE",
+   "reponse": null
+  },
+  {
+   "id": "54e8b2e60000ff0002cef07a",
+   "note": 5,
+   "titre": "Site de confiance. Délai respecte. article conforme au descriptif",
+   "texte": "Tabourets de bar et chaises conforme aux descriptifs.\r\nLe délai est respecté et l'information avant livraison effectuée par mail.\r\nJe recommande le site sans hésitations.",
+   "date": "2015-02-21T16:31:34.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54e855cd0000ff0002cedba6",
+   "note": 5,
+   "titre": "Satisafaite",
+   "texte": "Dans l'ensemble très satisfaite par cette commande. Les délais de livraison ont été respecté. La table basse parfaite celle que j'attendais et super bien emballée.\r\nJe recommande ce site car tout s'est super bien passé.",
+   "date": "2015-02-21T09:54:21.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous tenons à vous remercier pour votre avis très positif et sommes ravis de vous voir satisfaite.\nNous vous remercions également pour la recommandation ! \n\nBonne continuation à vous,\n\nZoé\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "54e851800000ff0002cedab0",
+   "note": 5,
+   "titre": "très contente de vos services",
+   "texte": "Commande reçue très rapidement, matériel super. Je recommande vivement.",
+   "date": "2015-02-21T09:36:00.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions pour votre avis élogieux, pour vos cinq étoiles ainsi que pour la recommandation.\n\nNous sommes ravis de vous voir satisfaite de votre commande.\n\nNous vous souhaitons une bonne continuation,\n\nZoé\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "54e761b50000ff0002ceb4e5",
+   "note": 5,
+   "titre": "commande chaises de bar",
+   "texte": "Commande de 5 chaises de bar faite le samedi, livraison le mardi matin. Articles conformes à nos attentes.",
+   "date": "2015-02-20T16:32:53.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54e71a340000ff0002ce9f5f",
+   "note": 5,
+   "titre": "parfait",
+   "texte": "rien a dire que tout s'est très bien déroulé pour une premiere ce fut impeccable",
+   "date": "2015-02-20T11:27:48.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous tenons à vous remercier pour votre avis et sommes ravis de vous voir satisfait de votre achat.\n\nBien cordialement,\n\nZoé\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "54e6f45c0000ff0002ce94d8",
+   "note": 5,
+   "titre": "bon service bon suivit",
+   "texte": "rien a dire bon service rapide et clair\r\nmerci encore",
+   "date": "2015-02-20T08:46:20.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54e61c1c0000ff0002ce6ee9",
+   "note": 5,
+   "titre": "TRÈS BON SITE",
+   "texte": "nous sommes très satisfait du Monde du Tabouret: choix, rapport qualité / prix, service, livraison...\r\nVraiment très bien.",
+   "date": "2015-02-19T17:23:40.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions d'avoir pris le temps de partager votre expérience d'achat sur notre site et sommes ravis de vous voir satisfaite de votre achat.\n\nIl ne vous reste plus qu'à profiter de vos tabourets.\n\nBien cordialement,\n\nDiana\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "54e59df70000ff0002ce481f",
+   "note": 5,
+   "titre": "livraison express et beaux produits",
+   "texte": "Livraison super rapide avec bonne communication avec le service de livraison.  Les tabourets sont très beaux.  Entreprise de confiance. Merci!",
+   "date": "2015-02-19T08:25:27.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions pour ce commentaire positif et sommes ravis de vous avoir apporté satisfaction tant au niveau des produits que de nos services.\n\nNous vous souhaitons une bonne continuation.\n\nBien cordialement,\n\nDiana\nService clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "54e59ad10000ff0002ce4752",
+   "note": 5,
+   "titre": "EXCELLENT",
+   "texte": "J'achète 4 chaises eames en blanc et tout simplement excellent! Les prix la qualité et le rapide service! Bonne experience!très recommandable!",
+   "date": "2015-02-19T08:12:01.000Z",
+   "experience": null,
+   "pays": "BE",
+   "reponse": "Bonjour,\n\nNous vous remercions pour cet avis positif et sommes ravis de vous avoir apporté satisfaction.\n\nProfitez bien de vos tabourets.\n\nBien cordialement,\n\nMarion\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "54e599170000ff0002ce46fd",
+   "note": 5,
+   "titre": "livraison tres rapide et soigné site sérieux",
+   "texte": "J'ai reçu mes 6 tabourets qui étaient très bien emballés soigneusement,72h après avoir commandé avec livraison gratuite,en résumé bon rapport qualité/prix, site serieux à recommandé",
+   "date": "2015-02-19T08:04:39.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54e4f4830000ff0002ce3097",
+   "note": 5,
+   "titre": "Très pro je recommanderai les yeux ferme",
+   "texte": "Excellent site marchand respect des délais et livraison conforme",
+   "date": "2015-02-18T20:22:27.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54e4bd1b0000ff0002ce1c43",
+   "note": 4,
+   "titre": "satisfaite",
+   "texte": "réception rapide après commande comme indiqué. satisfaction par rapport au produit.",
+   "date": "2015-02-18T16:26:03.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions pour cet avis positif et sommes ravis de vous avoir apporté satisfaction.\n\nProfitez bien de vos tabourets.\n\nBien cordialement,\n\nMarion\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "54e47c520000ff0002ce06d4",
+   "note": 4,
+   "titre": "je recommande",
+   "texte": "aucun problème à signaler mis à part l'état d'un des deux colis qui était un peu endommagé pendant le transport mais rien de grave à l'intérieur car bien protégé.",
+   "date": "2015-02-18T11:49:38.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54e4676c0000ff0002cdff35",
+   "note": 5,
+   "titre": "Excellent",
+   "texte": "Tabourets reçus rapidement et très bien emballés. Les différentes parties du tabouret sont emballées individuellement. Ils sont magnifiques.",
+   "date": "2015-02-18T10:20:28.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions pour cet avis positif et sommes ravis de vous avoir apporté satisfaction.\n\nProfitez bien de vos tabourets.\n\nBien cordialement,\n\nDiana\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "54e44ffa0000ff0002cdf7ec",
+   "note": 5,
+   "titre": "Site à recommander",
+   "texte": "Sans problème, livraison et produit conformes",
+   "date": "2015-02-18T08:40:26.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour, \n\nNous vous remercions de nous avoir fait partager votre expérience d'achat, ainsi que pour votre recommandation.\n\nNous vous souhaitons une bonne continuation. \n\nBien cordialement, \n\nLinda \nService Clientèle \nMonde du Tabouret"
+  },
+  {
+   "id": "54e3b49c0000ff0002cde40b",
+   "note": 5,
+   "titre": "Tout nickel!",
+   "texte": "2 tabourets commandés, 5 jours entre la commande et la livraison, bien emballé, parfait état. Rien à redire!",
+   "date": "2015-02-17T21:37:32.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54e3202f0000ff0002cdac41",
+   "note": 5,
+   "titre": "tres bon service et conforme a la commande",
+   "texte": "société sérieuse commande conforme a la livraison et délais livraison respéctés",
+   "date": "2015-02-17T11:04:15.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54e311f40000ff0002cda713",
+   "note": 5,
+   "titre": "que dire excellent",
+   "texte": "site sérieux et compétent.commande effectuée un vendredi soir et reçu le mardi.donc très rapide.tabouret d une belle finition a voir dans le temps.site a recommander sans hésitation",
+   "date": "2015-02-17T10:03:32.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions de votre avis positif et sommes ravis de votre satisfaction.\n\nNous vous souhaitons une très bonne continuation.\n\nBien cordialement,\n\nMarion\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "54e2084c0000ff0002cd6e3e",
+   "note": 5,
+   "titre": "Etablissement très serieux",
+   "texte": "Je recommande cet Etablissement \r\nProduits de très bonne qualité\r\nSuivi des commandes très sérieux.",
+   "date": "2015-02-16T15:10:04.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions de votre avis positif et sommes ravis de votre satisfaction.\n\nNous vous souhaitons une très bonne continuation.\n\nBien cordialement,\n\nMarion\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "54e1c1750000ff0002cd55ea",
+   "note": 5,
+   "titre": "PAS DE PROBLEME",
+   "texte": "COMMANDE RECU DANS DES DELAIS CORRECT",
+   "date": "2015-02-16T10:07:49.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54e1a5b30000ff0002cd4cd8",
+   "note": 5,
+   "titre": "excellent",
+   "texte": "Prestation parfaite.\r\nRien à signaler.",
+   "date": "2015-02-16T08:09:23.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions de votre avis positif et sommes ravis de vous savoir satisfait.\n\nNous vous souhaitons une très bonne continuation.\n\nBien cordialement,\n\nMarion\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "54e1a5500000ff0002cd4cc4",
+   "note": 4,
+   "titre": "Maîtrise des Prix",
+   "texte": "Très satisfait de la qualité du matériel commandé et livré dans les temps\r\nJ'ai donc passé une nouvelle commande pour un deuxième exemplaire\r\nMauvais point pour le prix qui avait augmenté de 5€ en 2 jours pour exactement la même référence",
+   "date": "2015-02-16T08:07:44.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54e092a10000ff0002cd212d",
+   "note": 4,
+   "titre": "livraison tres rapide et emballage impeccable",
+   "texte": "Revêtement des sièges un peu fragile c'est dommage.",
+   "date": "2015-02-15T12:35:45.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54e086ff0000ff0002cd1e6b",
+   "note": 5,
+   "titre": "Tout s'est passé comme prévu !!",
+   "texte": "Très bon renseignements par tel\r\ncommande arrivée dans les délais !!\r\nrien à redire !!",
+   "date": "2015-02-15T11:46:07.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54e07d970000ff0002cd1be9",
+   "note": 5,
+   "titre": "TOUT EST PARFAIT",
+   "texte": "Commande très facile sur le site, communication par téléphone excellente, suivi de commande parfait, Le Monde du tabouret prenant même la peine de téléphoner pour vous informer d'un retard de livraison.\r\nMieux encore, il m'a été proposé d'annuler ma commande lorsque j'ai fait part de mon mécontentement en apprenant que la livraison devait être effectuée par Chronopost.\r\nSite à recommander d'autant que le rapport qualité/prix est très bon.",
+   "date": "2015-02-15T11:05:59.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour, \n\nNous vous remercions de nous avoir fait partager votre expérience d'achat et de nous avoir fait ainsi confiance. \n\nNous vous souhaitons une bonne continuation. \n\nBien cordialement, \n\nLinda \nService Clientèle \nMonde du Tabouret"
+  },
+  {
+   "id": "54e058400000ff0002cd1367",
+   "note": 5,
+   "titre": "Des Professionnels à notre service",
+   "texte": "Bien que commander en ligne, provoque toujours une petite  inquiétude.\r\nJe dois avouer que nous avons été ravi du début à la fin.\r\nSuivi très sérieux, matériel d'une rare qualité, transport effectué dans les temps. Vraiment rien à dire ou plutôt si...un grand merci.",
+   "date": "2015-02-15T08:26:40.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour, \n\nNous vous remercions de nous avoir fait partager votre expérience d'achat et de nous avoir fait ainsi confiance.\n\nNous vous souhaitons une bonne continuation. \n\nBien cordialement, \n\nLinda \nService Clientèle \nMonde du Tabouret"
+  },
+  {
+   "id": "54e056230000ff0002cd130e",
+   "note": 4,
+   "titre": "Site sérieux",
+   "texte": "Très bon suivi client.\r\nNous avons été informé par téléphone d'un retard d'approvisionnement avec plusieurs propositions possibles.\r\nFinalement nous avons maintenu notre commande, et la livraison s'est faite à la date convenue.\r\nRien à redire.",
+   "date": "2015-02-15T08:17:39.000Z",
+   "experience": null,
+   "pays": "DE",
+   "reponse": null
+  },
+  {
+   "id": "54df6b540000ff0002ccf71c",
+   "note": 5,
+   "titre": "parfait",
+   "texte": "Tres bon produit et délai de livraison",
+   "date": "2015-02-14T15:35:48.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54df2ebb0000ff0002cce9c1",
+   "note": 5,
+   "titre": "RAPIDITE",
+   "texte": "livraison en - d'1 semaine c'est vraiment top,merci!\r\nproduit  correspondant bien au visuel du site marchant,parfait",
+   "date": "2015-02-14T11:17:15.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions de votre avis positif et sommes ravis de votre satisfaction quant à nos produits et nos services.\n\nNous vous souhaitons une bonne continuation.\n\nBien cordialement,\n\nMarion\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "54de65cd0000ff0002ccd06f",
+   "note": 5,
+   "titre": "commande facile et livraison conforme et rapide. Bravo !",
+   "texte": "Après une erreur dans le mode de paiement, nous avons été contraint d'envoyer un mail pour expliquer notre situation, situation qui a été réglée un dimanche en fin de matinée avec un coup de téléphone du monde du tabouret.\r\nBref, excellent service !",
+   "date": "2015-02-13T20:59:57.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54de5a550000ff0002cccdb4",
+   "note": 5,
+   "titre": "Site super",
+   "texte": "N'hésitz pas à commander vous ne serez pas déçu. Tabourets conformes à la commande, très bien finis de belle qualité; Livraison rapide : 3jours. Très bien emballé et emballage soigné. Très bon site.",
+   "date": "2015-02-13T20:11:01.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions de votre avis positif et sommes ravis de votre satisfaction quant à nos produits et nos services.\n\nNous vous souhaitons une bonne continuation.\n\nBien cordialement,\n\nMarion\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "54de56280000ff0002cccca8",
+   "note": 5,
+   "titre": "beau et de bonne qualite",
+   "texte": "commande reçue rapidement , bonne qualité ,et très joli",
+   "date": "2015-02-13T19:53:12.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54dde4440000ff0002cca8fc",
+   "note": 5,
+   "titre": "A recommander",
+   "texte": "Aucun soucis, délai de livraison respecté, commande complète.",
+   "date": "2015-02-13T11:47:16.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54ddcff10000ff0002cca340",
+   "note": 5,
+   "titre": "très bien",
+   "texte": "délai respecté, aucune déception quant aux produits.",
+   "date": "2015-02-13T10:20:33.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54ddce490000ff0002cca2c9",
+   "note": 5,
+   "titre": "EXCELLENTE SOCIETE",
+   "texte": "J'ai été très satisfait du produit commandé qui était conforme à la description donnée sur le site.\r\nLes délais de livraison ont été très courts.\r\nLes personnes affectées au service \"client\" sont très qualifiées, accueillantes et efficaces.\r\nVraiment un site excellent géré par des professionnels qui font preuve de sérieux et de compétence au service du client.",
+   "date": "2015-02-13T10:13:29.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour, \n\nNous vous remercions au nom de toute l'équipe pour votre message, lequel fût très agréable à lire.\n\nDe plus nous sommes ravis que vous soyez pleinement satisfait de votre commande,\n\nNous vous souhaitons une bonne continuation. \n\nBien cordialement, \n\nLinda \nService Clientèle \nMonde du Tabouret"
+  },
+  {
+   "id": "54ddbc840000ff0002cc9e3d",
+   "note": 3,
+   "titre": "tabourets superbes. livraison a revoir",
+   "texte": "Tabourets mieux que sur les photos. Par contre 2 tabourets livrés à un endroit et les 2 autres à un autre... a revoir",
+   "date": "2015-02-13T08:57:40.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour, \n\nNous sommes désolés pour les problèmes que vous avez rencontré avec le transporteur Chronopost. \n\nNous mettons tout en œuvre pour que les livraisons se passent dans les meilleurs conditions, mais malheureusement nous ne sommes pas à l'abri de quelques petits soucis logistiques. \n\nNous restons à votre disposition, \n\nBien cordialement \n\nLinda \nService Clientèle \nMonde du Tabouret"
+  },
+  {
+   "id": "54dda70b0000ff0002cc99b6",
+   "note": 5,
+   "titre": "produit de grande qualité,",
+   "texte": "les chaises sont trés belles, grande qualité, délais d'envoi trés courts",
+   "date": "2015-02-13T07:26:03.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54dd277a0000ff0002cc8dbe",
+   "note": 5,
+   "titre": "Ravie de cette première commande",
+   "texte": "J'ai testé ce site pour des tabourets de bar ajustable et j'en suis très satisfaite : site ergonomique permettant de comparer des produits , commande passée le dimanche soir reçue le mardi, facilité de montage en 10' Max et rendu parfait \r\n\r\nJe recommande à 200%",
+   "date": "2015-02-12T22:21:46.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour, \n\nNous vous remercions de nous avoir fait partager votre expérience d'achat sur notre site.\n\nNous sommes ravis que vous soyez pleinement satisfait de votre commande. \n\nNous vous souhaitons une bonne continuation. \n\nBien cordialement, \n\nLinda \nService Clientèle \nMonde du Tabouret"
+  },
+  {
+   "id": "54dcf5a10000ff0002cc8096",
+   "note": 5,
+   "titre": "Conforme et rapide !",
+   "texte": "Commande passée le dimanche, reçue le mercredi !\r\nProduits tout à fait conforme à mes attentes\r\nRien à redire ! Vous pouvez y aller sans risque.",
+   "date": "2015-02-12T18:49:05.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour, \n\nNous vous remercions de nous avoir fait partagé votre expérience d'achat sur notre site, ainsi que pour votre recommandation.\n\nNous sommes ravis que vous soyez pleinement satisfait de votre commande. \n\nNous vous souhaitons une bonne continuation. \n\nBien cordialement, \n\nLinda \nService Clientèle \nMonde du Tabouret"
+  },
+  {
+   "id": "54dccd2f0000ff0002cc7371",
+   "note": 5,
+   "titre": "Produit conforme à ce que j'en attendais",
+   "texte": "Tabourets jolis et confortables, ils correspondent à la présentation du site. Livraison sans problème.",
+   "date": "2015-02-12T15:56:31.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54dc99810000ff0002cc64c4",
+   "note": 5,
+   "titre": "Bon produit, bon service",
+   "texte": "Produit de bonne qualité (tabourets très confortables et esthétiques), service et service après vente de bonne qualité : réponse rapide aux demandes par courriels, expédition et livraison rapide et PRATIQUE (la poste) - résolution du problème (pièce manquante) rapide et efficace.",
+   "date": "2015-02-12T12:16:01.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour, \n\nNous vous remercions de nous avoir fait partagé votre expérience d'achat sur notre site. \n\nNous sommes ravis que vous soyez pleinement satisfait de votre commande, ainsi que de nos services.\n\nNous vous souhaitons une bonne continuation. \n\nBien cordialement, \n\nLinda \nService Clientèle \nMonde du Tabouret"
+  },
+  {
+   "id": "54dc919f0000ff0002cc62b6",
+   "note": 3,
+   "titre": "rapide mais matériel abimé",
+   "texte": "site bien fait , livraison rapide , mais article abimé .",
+   "date": "2015-02-12T11:42:23.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54dc8cc20000ff0002cc6157",
+   "note": 5,
+   "titre": "Génial très pro!",
+   "texte": "Choix large et varie ! Prix abordable ! Traitement de la commande et livraison très rapide. Je vous le recommande vivement",
+   "date": "2015-02-12T11:21:38.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54dc6a4f0000ff0002cc57a9",
+   "note": 5,
+   "titre": "parfait",
+   "texte": "Tout parfait ! \r\nMerci",
+   "date": "2015-02-12T08:54:39.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54db48830000ff0002cc1b53",
+   "note": 5,
+   "titre": "avis parfait",
+   "texte": "Grand choix d'articles, livraison très rapide et pas de mauvaise surprise\r\nTrès satisfait",
+   "date": "2015-02-11T12:18:11.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54db2e840000ff0002cc1378",
+   "note": 5,
+   "titre": "tres satîsfaitfe. tres rapide. il manquait 4 vis et 1 clé le service  client prévenu a fait le necessaire tres rapidement",
+   "texte": "Tres tres satisfaite. Tres très rapide.  Service client très compètent. aussi. \r\nA recommander a 300%",
+   "date": "2015-02-11T10:27:16.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions d'avoir partagé votre expérience d'achat sur notre site et sommes ravis que vous soyez satisfaite de nos produits et de nos services.\n\nProfitez bien de vos tabourets.\n\nBien cordialement,\n\nDiana\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "54daf39f0000ff0002cc055f",
+   "note": 5,
+   "titre": "PARFAIT",
+   "texte": "RAPIDITE QUALITE PRIX",
+   "date": "2015-02-11T06:15:59.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54da9b1a0000ff0002cbfee7",
+   "note": 5,
+   "titre": "FABULEUX DE A À Z",
+   "texte": "Tabourets de très belle qualité. Livraison en un temps record. Achat 100% satisfait.",
+   "date": "2015-02-10T23:58:18.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions pour ce commentaire positif et sommes ravis de vous avoir apporté satisfaction.\n\nNous vous souhaitons une excellente continuation.\n\nDiana \nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "54da50bd0000ff0002cbe8b2",
+   "note": 5,
+   "titre": "je recommande ce site",
+   "texte": "je recommande vivement ce site, marchandise conforme à ma commande et surtout livraison ultra rapide et en très bon état.",
+   "date": "2015-02-10T18:41:01.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54da43880000ff0002cbe2b1",
+   "note": 5,
+   "titre": "Livraison rapide",
+   "texte": "Ns avons été livré en 72h. Matériel de qualité qui répond parfaitement à notre commande.\r\nMerci",
+   "date": "2015-02-10T17:44:40.000Z",
+   "experience": null,
+   "pays": "RE",
+   "reponse": null
+  },
+  {
+   "id": "54d8aa8f0000ff0002cb785b",
+   "note": 5,
+   "titre": "Site sérieux / belle marchandise",
+   "texte": "Rien à dire tout s'est très bien passé, les produits commandés sont très beaux et la livraison rapide comme prévu !",
+   "date": "2015-02-09T12:39:43.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions de votre avis positif et sommes ravis de vous savoir satisfaits.\nNous vous souhaitons une très bonne continuation.\n\nBien cordialement,\n\nMarion\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "54d86ce90000ff0002cb65c6",
+   "note": 5,
+   "titre": "Excellent !!!!!!!!!!!!! Rien à dire",
+   "texte": "site que je ne connaissais pas du tout .\r\nCommande passer le jeudi le samedi j'ai recu mes tabourets ils sont parfait , vous pouvez commandé les yeux fermé .\r\nSite que je recommande vivement !!!!!",
+   "date": "2015-02-09T08:16:41.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54d671430000ff0002cb1bd9",
+   "note": 5,
+   "titre": "Très satisfaite",
+   "texte": "Première expérience très concluante. Ravie de la qualité des produits et de la rapidité d'envoi. Je recommande !",
+   "date": "2015-02-07T20:10:43.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54d6539c0000ff0002cb159a",
+   "note": 5,
+   "titre": "SUPERBE",
+   "texte": "QUE DU BONHEUR !!! SI TOUT LE MONDE ÉTAIT AUSSI SÉRIEUX  CELA SERRAIS UN  VRAI PLAISIR ...\r\n2 TABOURETS SUPERBE , TRÈS BELLE QUALITÉ, ON NE PEU MIEUX EMBALLES,EXPÉDITION SANS SOUCIS . QUE DU PLUS PLUS.\r\nMERCIIIIII",
+   "date": "2015-02-07T18:04:12.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour, \n\nNous tenons à vous remercier pour cet avis très élogieux et très positif.\nNous sommes ravis de vous voir satisfaite de votre nouvel achat et vous souhaitons une excellente continuation.\n\nProfitez bien de vos nouveaux tabourets :)\n\nZoé\nService Clientèle \nMonde du Tabouret"
+  },
+  {
+   "id": "54d3d9fe0000ff0002ca9bf7",
+   "note": 5,
+   "titre": "super",
+   "texte": "j'ai commandé 4 tabourets  Leah, superbes correspondent parfaitement au descriptif (du coup j'en ai commandé 2 de +). Livraisons ultra rapides en 3 jours à chaque fois. rien à dire!",
+   "date": "2015-02-05T21:00:46.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54d352910000ff0002ca6c66",
+   "note": 5,
+   "titre": "a recommander",
+   "texte": "Commandé le dimanche à 23h00 reçu le mardi à 11h30! Livraison rapide et prix qualité très bon!",
+   "date": "2015-02-05T11:22:57.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54d26ed50000ff0002ca446a",
+   "note": 5,
+   "titre": "Parfait",
+   "texte": "Site très serieux. Livraison complète et rapide. Merci pour votre professionnalisme",
+   "date": "2015-02-04T19:11:17.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54d1133a0000ff0002c9f65b",
+   "note": 5,
+   "titre": "Parfait",
+   "texte": "Produit conforme au descriptif, livraison rapide.\r\nRien a dire si ce n'est parfait",
+   "date": "2015-02-03T18:28:10.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour, \n\nNous vous remercions de votre avis très positif et nous sommes ravis de vous avoir ainsi apporté satisfaction. \n\nNous vous souhaitons une très bonne continuation. \n\nBien cordialement, \n\nLinda\nService Clientèle \nMonde du Tabouret"
+  },
+  {
+   "id": "54d10e5b0000ff0002c9f44b",
+   "note": 5,
+   "titre": "super achat",
+   "texte": "Produit totalement conforme. Livraison incroyablement rapide. qques difficultés à visser les trous n'étaient pas tout à fait en face mais avec un peu deforce et patience j'y suis arrivee !",
+   "date": "2015-02-03T18:07:23.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54d0e28e0000ff0002c9e17f",
+   "note": 5,
+   "titre": "Magnifique, dynamique et sérieux",
+   "texte": "Bonjour,\r\n J 'ai bien reçu mes chaises Carlo noyer/crème ce matin à 11h. J'en suis excessivement contente, tant au niveau de la qualité/prix que du sérieux de l'envoi et de l'information permanente du trajet de l'envoi. J'en suis épatée, je n'avais jamais fait cette expérience, c'est exactement ce que je recherchais! Satisfaite à 100 %! Commande le jeudi soir, arrivée en Belgique mardi matin. super!\r\n Encore merci pour le sérieux , l'efficacité, l'écoute, les réponses rapides à toute question, c'est très rare de nos jours.\r\n Je recontacterai en cas de besoin et  recommanderai sans aucun doute.\r\nMary-Paule",
+   "date": "2015-02-03T15:00:30.000Z",
+   "experience": null,
+   "pays": "BE",
+   "reponse": "Bonjour, \n\nNous vous remercions d'avoir pris le temps de nous faire part de votre expérience d'achat sur notre site, ainsi que pour votre recommandation.\n\nLa lecture de votre commentaire fut très agréable.\n\nNous sommes ravis de vous avoir ainsi apporté entière satisfaction. \n\nNous vous souhaitons une bonne continuation. \n\nBien cordialement,\n\nLinda \nService Clientèle \nMonde du Tabouret"
+  },
+  {
+   "id": "54d0cb0d0000ff0002c9d9fa",
+   "note": 4,
+   "titre": "très bien rien à dire",
+   "texte": "Livraison très rapide correspond bien aux photos",
+   "date": "2015-02-03T13:20:13.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54d068b30000ff0002c9c2ef",
+   "note": 5,
+   "titre": "Contente de macontente",
+   "texte": "J ai commandé 4 tabourets de bonne qualité  et j ai recu ma comande 2 jours aprés.. Je recommande ce site",
+   "date": "2015-02-03T06:20:35.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour, \n\nNous vous remercions d'avoir pris le temps de nous faire part de votre expérience d'achat sur notre site, ainsi que pour votre recommandation. \n\nNous sommes ravis de savoir que vous ayez trouvé satisfaction parmi notre sélection de produits. \n\nNous vous souhaitons une bonne continuation. \n\nBien cordialement, \n\nLinda\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "54cfd4620000ff0002c9ae9b",
+   "note": 4,
+   "titre": "rapide et efficace",
+   "texte": "Tabourets d'un très bon rapport qualité prix !!! En plus possibilité de les commander à l'unité et non en lot de 2 !\r\n\r\nLivraison super rapide. Le seul bémol c'est qu'on ne peut pas fixer de RDV pour la livraison.... Pas facile quand on travail !",
+   "date": "2015-02-02T19:47:46.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54cf7c8c0000ff0002c98ef5",
+   "note": 5,
+   "titre": "Ravis",
+   "texte": "Contente du délais de livraison et Trés contente des tabourets",
+   "date": "2015-02-02T13:33:00.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54cf24b40000ff0002c97665",
+   "note": 5,
+   "titre": "Commande livrée rapidement, et en très bon état, merci à vous.",
+   "texte": "Site sérieux et efficace !!!",
+   "date": "2015-02-02T07:18:12.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour, \n\nNous vous remercions d'avoir pris le temps de nous faire part de votre expérience d'achat sur notre site, ainsi que pour votre recommandation. \n\nNous sommes ravis de savoir que vous ayez trouvé satisfaction parmi notre sélection de produits. \n\nNous vous souhaitons une bonne continuation. \n\nBien cordialement, \n\nLinda \nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "54cd78ea0000ff0002c93bbd",
+   "note": 5,
+   "titre": "Bon site, très sérieux",
+   "texte": "j'ai recu mes tabourets 2 jours après les avoir commandé.\r\nTres bon site que je recommande",
+   "date": "2015-02-01T00:52:58.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54cd2e430000ff0002c931a2",
+   "note": 5,
+   "titre": "tabouret alicia",
+   "texte": "super tabouret, livraison rapide",
+   "date": "2015-01-31T19:34:27.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour, \n\nNous vous remercions pour cet avis simple, court et très élogieux.\n\nMaintenant, il ne vous reste plus qu'à profiter de vos tabourets.\n\nBien cordialement, \n\nZoé\nService Clientèle \nMonde du Tabouret"
+  },
+  {
+   "id": "54cbd3570000ff0002c8fa12",
+   "note": 4,
+   "titre": "Satisfait !",
+   "texte": "Après une commande de 2 tabourets, j en avais 1 qui avait un défaut, ils se sont très bien occupé du sav et cela dans les plus brefs délais donc pour ma part, je recommande ce site.",
+   "date": "2015-01-30T18:54:15.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour, \n\nNous tenons à vous remercier d'avoir partagé votre avis et sommes ravis de vous voir satisfait de votre commande ainsi que de notre service client.\n\nNous vous souhaitons une bonne continuation,\n\nBien cordialement, \n\nZoé\nService Clientèle \nMonde du Tabouret"
+  },
+  {
+   "id": "54cab11f0000ff0002c8bd8c",
+   "note": 5,
+   "titre": "simple, clair et rapide",
+   "texte": "tout est dans le titre",
+   "date": "2015-01-29T22:15:59.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54caa39f0000ff0002c8ba51",
+   "note": 5,
+   "titre": "Commande livrée très rapidement",
+   "texte": "Je suis très satisfaite. les tabourets ont été livrés moins de 48 heures après la commande. Les livreurs étaient très professionnels. le matériel très bien emballé, en parfait état. Bref je n'hésiterai pas à recommander sur ce site si j'en ai besoin !",
+   "date": "2015-01-29T21:18:23.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour, \n\nNous vous remercions d'avoir pris le temps de nous faire part de votre expérience d'achat sur notre site, ainsi que pour votre recommandation. \n\nNous sommes ravis de savoir que vous ayez trouvé satisfaction parmi notre sélection de produits. \n\nNous vous souhaitons une bonne continuation. \n\nBien cordialement, \n\nLinda \nService Clientèle \nMonde du Tabouret"
+  },
+  {
+   "id": "54ca916c0000ff0002c8b4a0",
+   "note": 5,
+   "titre": "Très bonne prestation !!!",
+   "texte": "Le produit correspond parfaitement à la description faite sur le site, le rapport qualité prix est juste.",
+   "date": "2015-01-29T20:00:44.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54ca725d0000ff0002c8aa33",
+   "note": 5,
+   "titre": "tabouret de bar",
+   "texte": "Bravo ! excellentes prestations : qualité du produit- livraison dans le délai annoncé - emballage soigné(le produit venait de GB). Pour résumer, tout était parfait.\r\nje recommande vivement ce site d'achat.",
+   "date": "2015-01-29T17:48:13.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54c9446b0000ff0002c86b34",
+   "note": 5,
+   "titre": "Excellent !",
+   "texte": "Beaucoup de choix sur le site, un système de livraison par Chronopost rapide super efficace ( on peut choisir son jour, y compris le samedi) et des tabourets super !",
+   "date": "2015-01-28T20:19:55.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54c7c6210000ff0002c80eef",
+   "note": 5,
+   "titre": "Produits de bonne qualité et livraison rapide",
+   "texte": "J'ai commandé un samedi des chaises de Bar Deluxe High Back et des chaises de bar Zars. Le mardi matin j'étais livrée et très satisfaite, les produits correspondent tout à fait aux photos, pas de suprises  et un suivi très régulier de la commande !\r\nMerci !",
+   "date": "2015-01-27T17:08:49.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions d'avoir pris le temps de nous faire part de votre expérience d'achat sur notre site, ainsi que pour votre recommandation. \n\nNous sommes ravis de savoir que vous ayez trouvé satisfaction parmi notre sélection de produits. Nous vous souhaitons une bonne continuation. \n\nBien cordialement, \n\nLinda \nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "54c7a0040000ff0002c801d8",
+   "note": 5,
+   "titre": "Parfait.",
+   "texte": "Que dire de plus que tout a été parfait",
+   "date": "2015-01-27T14:26:12.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54c69ff50000ff0002c7d0b8",
+   "note": 3,
+   "titre": "heure de livraison non communiquée",
+   "texte": "J'aurais souhaité être informée de l'horaire de la livraison et non du jour uniquement .Au lieu de cela, ne pouvant pas être chez moi toute la journée pour raison professionnelle,  j'ai demandé par mail que mon colis soit livré à ma gardienne . J'ai laissé un mot sur ma boîte aux lettres pour donner de plus amples indications au livreur sur l'heure de pause de la gardienne , lui signifiant que j'étais chez moi pendant ce temps .\r\nMalheureusement , le livreur est passé pendant la pause de la gardienne et n'a pas lu mon mot : sur le colis ,ni mon nom , ni mon numéro de téléphone n'étaient indiqués , seulement le prénom de la gardienne ! Il est reparti alors que j'attendais chez moi .\r\nDu temps perdu , de l'énergie gaspillée , et , de plus , n'importe qui aurait pu le récupérer chez la gardienne puisqu'il n'y avait pas mon nom . Le  2ème passage a été plus efficace : le livreur m'a appelée , c'était tellement simple !",
+   "date": "2015-01-26T20:13:41.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous nous excusons au nom du transporteur pour les problèmes de livraison que vous avez rencontré. Il semblerait que le colis ait été reétiqueté par ce dernier, car après vérification, le colis que nous avons envoyé contenait bien votre nom et toutes vos coordonnées lors de son expédition. \n\nNous espérons que malgré tout vous êtes satisfaite de votre tabouret.\n\nNous vous souhaitons une bonne continuation.\n\nBien cordialement\n\nDiana\nService clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "54c69cd70000ff0002c7cfb1",
+   "note": 5,
+   "titre": "BRAVO!!!",
+   "texte": "Commande passée le dimanche, 4 magnifiques tabourets reçus le mercredi!!! Des prix très intéressants, beaucoup de choix,  une grande facilité de commande sur le site, un excellent suivi de la coommande et du tracking, une livraison dans les délais et bien très bien emballé et enfin un produit de qualité.\r\nNous sommes absolument ravi. Vous pouvez leur faire confiance, c'est du sérieux.\r\nMERCI!",
+   "date": "2015-01-26T20:00:23.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nToute l'équipe du Monde du Tabouret tient à vous remercier pour ce commentaire plus qu'élogieux, nous sommes ravis de vous avoir apporté satisfaction tant au niveau de nos produits que de nos services.\n\nIl ne nous reste plus qu'à vous souhaiter une bonne continuation, bien assise sur vos tabourets!\n\nBien cordialement,\n\nDiana\nService Clientèle\nmonde du Tabouret"
+  },
+  {
+   "id": "54c628ee0000ff0002c7a766",
+   "note": 4,
+   "titre": "Livraison rapide",
+   "texte": "Le produit me paraît  de bonne qualité.\r\nJé recommande vivement.",
+   "date": "2015-01-26T11:45:50.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54c627960000ff0002c7a700",
+   "note": 5,
+   "titre": "Parfait.",
+   "texte": "Excellente transaction. Livraison très rapide et parfaite.",
+   "date": "2015-01-26T11:40:06.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54c612580000ff0002c7a012",
+   "note": 5,
+   "titre": "impeccable",
+   "texte": "la commande a été très simple, le paiement aussi. le suivi de la commande parfait avec de nombreux avertssiements pour me tenir au coirant. la date est l'heure de lalivraison respectée. le produit conforme à mes spuhaitais,. le montage très facile. Bref : \"un Monde (du tabouret) parfait ! \"",
+   "date": "2015-01-26T10:09:28.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions pour ce commentaire très positif et sommes ravis de vous avoir apporté satisfaction.\n\nNous vous souhaitons une excellente continuation.\n\nBien cordialement,\n\nDiana\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "54c5fc9e0000ff0002c799a9",
+   "note": 3,
+   "titre": "bien mais aucune info sur la livraison",
+   "texte": "J'ai passé commande il y a 2 semaines et je n'ai pas encore reçu 1 seule info sur la suite et la date prévisible de livraison. Nous ne sommes pas forcément habitué à cela lorsqu'on passe commande sur internet, ce qui me ferait presque douter pour la suite.",
+   "date": "2015-01-26T08:36:46.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nVous avez passé commande le 14/01/15 pour un produit n'étant pas en stock, comme indiqué sur notre site internet au moment de votre commande.\nLe 15/01/15 nous vous avons envoyé un e-mail confirmant votre pré-commande et vous indiquant la date prévue de réapprovisionnement.\nSi vous n'avez pas reçu cet e-mail, nous vous invitons à consulter votre courrier indésirable ou Spam.\n\nBien cordialement,\n\nMarion\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "54c5424f0000ff0002c78060",
+   "note": 4,
+   "titre": "satisfaction suite à une commande",
+   "texte": "de très bon produite et une livraison rapide",
+   "date": "2015-01-25T19:21:51.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54c522c60000ff0002c77818",
+   "note": 4,
+   "titre": "Livraison rapide et correcte.",
+   "texte": "livraison rapide et correcte malgré une information non prise en compte.\r\nSuite absence, déposer au bureau de poste : le livreur s'est quand même\r\nprésenté au domicile, par chance une personne était présente pour réceptionner .  \r\n.",
+   "date": "2015-01-25T17:07:18.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54c3e8b60000ff0002c74c79",
+   "note": 4,
+   "titre": "tres bon site à conseiller",
+   "texte": "bon rapport qualité prix avec une livraison rapide",
+   "date": "2015-01-24T18:47:18.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour, \n\nNous sommes ravis de vous voir satisfaite de votre expérience avec nous et vous remercions pour votre avis.\n\nBien cordialement,\n\nZoé\nService Clientèle \nMonde du Tabouret"
+  },
+  {
+   "id": "54c3c0780000ff0002c7433a",
+   "note": 5,
+   "titre": "Très bien",
+   "texte": "Livraison rapide et pas dessus de la marchandise. ..je recommande",
+   "date": "2015-01-24T15:55:36.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54c3b0170000ff0002c73fa8",
+   "note": 5,
+   "titre": "TRES SATISFAITE",
+   "texte": "J'ai commandé des tabourets qui répondaient à mes attentes (qualité++,prix corrects,les photos sur le site sont très représentatives de l'article\r\nLes délais de livraisons sont courts \r\nJe recommande!",
+   "date": "2015-01-24T14:45:43.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour, \n\nNous vous remercions pour votre avis et vous remercions également pour la recommandation.\n\nNous vous souhaitons une excellente continuation.\n\nZoé\nService Clientèle \nMonde du Tabouret"
+  },
+  {
+   "id": "54c3ab000000ff0002c73e99",
+   "note": 4,
+   "titre": "Pas de surprise,",
+   "texte": "Exactement ce que l'on en attend, bon emballage, livraison comme prévue.",
+   "date": "2015-01-24T14:24:00.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54c356370000ff0002c72ccd",
+   "note": 5,
+   "titre": "Excellent site",
+   "texte": "Je viens de passer commande et tous c'est très bien déroulé .\r\nColis bien emballé et en bon état .\r\nRapide et efficace.",
+   "date": "2015-01-24T08:22:15.000Z",
+   "experience": null,
+   "pays": "BE",
+   "reponse": "Bonjour, \n\nNous vous remercions pour votre avis et sommes ravis de voir que tout s'est bien déroulé.\n\nBien cordialement,\n\nZoé\nService Clientèle \nMonde du Tabouret"
+  },
+  {
+   "id": "54c348c20000ff0002c72af2",
+   "note": 5,
+   "titre": "Parfait",
+   "texte": "Je peux même dire plus que parfait. \r\nSite agréable et facile de navigation.\r\nLivraison ultra rapide. J'ai beaucoup apprécié que l'on m'appelle pour être sur que je ne m'étais pas trompée dans ma commande.\r\nLes produits étaient bien emballés et sont exactement comme je les attendais.\r\nMerci beaucoup, dès que j'en aurais l'occasion, je reviendrai passer commande chez vous.",
+   "date": "2015-01-24T07:24:50.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54c2a83d0000ff0002c71a25",
+   "note": 5,
+   "titre": "EXCELLENT !",
+   "texte": "Achat conforme à sa description.\r\n\r\nDe très bonne qualité une belle esthétique.\r\nCommande facile et livraison très rapide, je félicite aussi les soins particuliers à l'emballage du produit.\r\n\r\nÀ RECOMMANDER",
+   "date": "2015-01-23T19:59:57.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour, \n\nNous tenons à vous remercier pour cet élogieux commentaire. \nNous sommes ravis de vous voir satisfait de votre commande.\n\nBonne continuation à vous,\n\nZoé\nService Clientèle \nMonde du Tabouret"
+  },
+  {
+   "id": "54c259c30000ff0002c701ff",
+   "note": 5,
+   "titre": "Très satisfaite",
+   "texte": "Chaises de bar de bonne qualité, faciles à monter, livraison très rapide. Aucun problème et pour un prix très abordable",
+   "date": "2015-01-23T14:25:07.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54c0fad60000ff0002c6b0b4",
+   "note": 5,
+   "titre": "Commande de 4 tabourets de bar",
+   "texte": "Je suis entièrement satisfait de ma commande, averti par SMS et par email de l'évolution de l'acheminement de mon  colis, livré dans les temps et emballage OK",
+   "date": "2015-01-22T13:27:50.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54c090c80000ff0002c697a2",
+   "note": 5,
+   "titre": "le monde du tabouret assayez vous en toute tranquillité",
+   "texte": "Un site remarquable. Un large choix et une qualité de services qu'on ne trouve plus dans le commerce en ville. Une rapidité d'exécution extraordinaire. Un service après vente incomparable tellement efficace.",
+   "date": "2015-01-22T05:55:20.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour, \n\nNous vous remercions d'avoir pris le temps de nous faire part de votre expérience d'achat sur notre site.\n\nLa lecture de votre commentaire fut très agréable.\n\nNous sommes ravis de vous avoir ainsi apporté entière satisfaction.\n\nNous vous souhaitons une bonne continuation. \n\nBien cordialement, \n\nLinda \nService Clientèle \nMonde du Tabouret"
+  },
+  {
+   "id": "54bffa850000ff0002c68118",
+   "note": 5,
+   "titre": "Excellent. Je recommande ce site.",
+   "texte": "Très satisfait du service et de la qualité du produit.",
+   "date": "2015-01-21T19:14:13.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54bfecb70000ff0002c67c6e",
+   "note": 5,
+   "titre": "Belles chaises",
+   "texte": "Un peu d'appréhension car commande sur le net, mais apres grand\r\nprofessionnalisme quand à la livraison",
+   "date": "2015-01-21T18:15:19.000Z",
+   "experience": null,
+   "pays": "DE",
+   "reponse": null
+  },
+  {
+   "id": "54bfe6640000ff0002c67a03",
+   "note": 5,
+   "titre": "Top !",
+   "texte": "J'ai commandé 4 tabourets de bar je les ai reçus rapidement et ils sont super !",
+   "date": "2015-01-21T17:48:20.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54bfab2d0000ff0002c66586",
+   "note": 5,
+   "titre": "très bien",
+   "texte": "articles disponibles, de bonnes qualités, commande livrée rapidement et correctement. très bon site !!",
+   "date": "2015-01-21T13:35:41.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54bf814f0000ff0002c658a1",
+   "note": 5,
+   "titre": "Exellent",
+   "texte": "livraison rapide, qualité produit correspondant à mes attentes.",
+   "date": "2015-01-21T10:37:03.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54bf30760000ff0002c64950",
+   "note": 5,
+   "titre": "Excellente qualité de service et produit conforme",
+   "texte": "Livraison rapide et tes bonne qualité du produit",
+   "date": "2015-01-21T04:52:06.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54becfd00000ff0002c63f3c",
+   "note": 5,
+   "titre": "livraison ultra rapide",
+   "texte": "Les articles m'ont apporté entière satisfaction.\r\nJ'ai été surprise par le court délai de livraison\r\net par la bonne idée du créneau précisé la veile par texto.",
+   "date": "2015-01-20T21:59:44.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour, \n\nNous vous remercions d'avoir pris le temps de nous faire part de votre expérience d'achat sur notre site. \n\nNous sommes ravis de savoir que vous ayez trouvé entière satisfaction parmi notre sélection de produits. \n\nNous vous souhaitons une bonne continuation.\n\nBien cordialement, \n\nLinda \nService Clientèle \nMonde du Tabouret"
+  },
+  {
+   "id": "54beba610000ff0002c638f4",
+   "note": 5,
+   "titre": "Tout à fait conforme",
+   "texte": "Réception tres rapide. Éléments de qualité. Tres bien.",
+   "date": "2015-01-20T20:28:17.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54be9d880000ff0002c62f0c",
+   "note": 5,
+   "titre": "Très bon site",
+   "texte": "Produit conforme \r\nLivraison rapide\r\nService après-vente excellent",
+   "date": "2015-01-20T18:25:12.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": null
+  },
+  {
+   "id": "54be81270000ff0002c6246f",
+   "note": 5,
+   "titre": "Sans problème",
+   "texte": "Livraison, délais, qualité, impeccable",
+   "date": "2015-01-20T16:24:07.000Z",
+   "experience": null,
+   "pays": "FR",
+   "reponse": "Bonjour,\n\nNous vous remercions de votre avis positif et sommes ravis de vous avoir apporté satisfaction.\n\nNous vous souhaitons une très bonne continuation.\n\nBien cordialement,\n\nMarion\nService Clientèle\nMonde du Tabouret"
+  },
+  {
+   "id": "54be43a80000ff0002c60fd2",
+   "note": 5,
+   "titre": "Aucun problème.",
+   "texte": "Délais et produit nickel.",
+   "date": "2015-01-20T12:01:44.000Z",
    "experience": null,
    "pays": "FR",
    "reponse": null
