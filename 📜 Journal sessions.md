@@ -17,9 +17,9 @@ updated: 2026-11-11
 - **Persona** : `Niches/tabouret-de-bar/Persona et verbatims (2026-11-11).md`. Concurrents qui chiffrent (persona et angle de chacun), comptage des plaintes, persona, douleurs classées par comptage, désirs, objections et réponses, vocabulaire, prix psychologique (≈ 50 € l'unité payé, « hors prix » vers 200-300 €, « jetable » sous 25-30 €), awareness, angle proposé, 39 verbatims bruts sourcés.
 - **Découverte** : Monde du Tabouret expédie du Royaume-Uni ; retours de 35 à 300 € à la charge du client et douane sont la 1re source de 1★ « je garde un produit défectueux ».
 - **Sémantique** : onglet « Sémantique » du tableur des mots-clés, 59 pages, 178 questions sans doublon (G suggestion Google, S SEMrush, C client, I proposée), noms propres réels, mots des clients. Sources : 5 218 suggestions Google, 503 pages de concurrents et guides, 5 700 avis. Fiche de validation mise à jour (point 6 fait, V6 avancé : 10 traces de parole à valider).
-- **Pas fait** : les « Autres questions posées » de Google (captcha dès la 1re recherche, personne pour le résoudre). Script prêt : `_donnees-semantique-tabouret-2026-11-11/google_paa.mjs`.
+- **Retour de Raji (fin d'après-midi)** : compte Trustpilot connecté → Monde du Tabouret complété à 6 837 avis sur 8 056 (tous les 1-3★), persona recalculé (le montage passe 2e douleur). « Autres questions » de Google relevées sur les requêtes-questions (Google ne les affiche pas sur « tabouret de bar velours ») : 75 recherches sur 127, 1 captcha résolu, arrêt sur le 2e ; 28 questions de l'onglet remplacées par des questions Google (P), 72 restent proposées (I).
 
-**À faire par Raji.** Valider l'angle proposé (§ 5 du persona) et les 10 traces de parole (V6). Se connecter à Trustpilot dans le Chrome 9251 pour récupérer les 4 300 avis restants de Monde du Tabouret (`node tp_collect2.mjs mondedutabouret.fr`). Rester devant l'écran pour le relevé des questions Google.
+**À faire par Raji.** Valider l'angle proposé (§ 5 du persona) et les 10 traces de parole (V6). Finir le relevé des questions Google devant l'écran (`node google_paa2.mjs` dans `_donnees-semantique-tabouret-2026-11-11/`, 52 recherches restantes, puis appliquer dans `selection_paa.py`).
 
 ## [2026-11-11] — le-sac-chat : article « B&M », Pinterest et Instagram « le chargeur » publiés ; Search Console toujours déconnecté
 

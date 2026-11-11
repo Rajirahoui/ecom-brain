@@ -1,0 +1,31 @@
+---
+type: niche
+niche: "Tabouret de bar"
+statut: build
+etape_suivante: "Boutique « Le Tabouret de Bar » configurée comme Estrora (domaine, mail, marché, livraison, pages légales, menu du pied). Reste : BRIEF NICHE (marque, angle, offre), produit, thème. Carte, identité, Shopify Payments et forfait : Raji."
+store_url: "nkzpcw-1y.myshopify.com"
+live_depuis: ""
+conv_pct: ""
+aov: ""
+dernier_feedback: ""
+raison_abandon: ""
+created: 2026-11-11
+updated: 2026-11-11
+tags: [ecom, niche]
+---
+
+# 🎯 Tabouret de bar — Le Tabouret de Bar
+
+> [!abstract] Record card — source de l'état
+> Le frontmatter ci-dessus est la source unique de l'état de cette niche.
+
+## Boutique
+
+- Shopify : `nkzpcw-1y.myshopify.com`, nom « Le Tabouret de Bar », domaine principal `le-tabouret-de-bar.com` (OVH). Le `www` redirige en 301 vers le domaine principal. Vitrine sous mot de passe.
+- E-mail : `contact@le-tabouret-de-bar.com`, redirection OVH gratuite vers `tabouretofficial@gmail.com`, sans copie conservée.
+- Accès API : app Dev Dashboard « Claude API Tabouret de Bar », toutes les portées, jeton `client_credentials` (24 h). Les identifiants sont dans `~/.shopify-tabouret.env` sur le PC Windows, jamais dans le vault. Renouvellement : `SHOPIFY_ENV_FILE=~/.shopify-tabouret.env _Scripts/shopify_token.sh`.
+
+## Notes de session
+
+- 2026-11-11 — Configuration complète « comme Estrora et Tildane » sur demande de Raji. Détail dans le `📜 Journal sessions` du même jour. Livraison offerte en France et en Belgique, sans minimum : expédition sous 2 jours, puis livraison en 2 à 4 jours, comme les pages légales d'Estrora. Ces délais sont à revoir quand le fournisseur des tabourets sera choisi.
+- Persona et verbatims : [[Persona et verbatims (2026-11-11)]].
