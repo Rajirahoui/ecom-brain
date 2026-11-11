@@ -470,6 +470,13 @@
    "texte": "Pfff…",
    "locuteur": "humain",
    "emotion": "resignation"
+  },
+  {
+   "date": "2026-11-11",
+   "publication": "le chargeur",
+   "texte": "Bon.",
+   "locuteur": "humain",
+   "emotion": "resignation"
   }
  ]
 }

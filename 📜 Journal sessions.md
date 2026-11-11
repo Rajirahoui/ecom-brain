@@ -1,12 +1,26 @@
 ---
 type: journal
 title: Journal sessions
-updated: 2026-11-10
+updated: 2026-11-11
 ---
 
 # 📜 Journal sessions
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
+
+## [2026-11-11] — le-sac-chat : article « B&M », Pinterest et Instagram « le chargeur » publiés ; Search Console toujours déconnecté
+
+**Contexte.** Réveil de 14h20 sur quatre tâches en retard : article, Pinterest, Instagram, correction. La conversation du robot ouverte le matin était figée depuis 416 min : le robot l’a fermée et a purgé le verrou. Lien payant non confié (heure tirée au sort 17h24, témoin de solde du 10-11 à 15,00 €).
+
+**Fait.**
+- **Article** : « Caisse ou sac de transport chat B&M : notre relevé », publié à 14h34 (id 624412819796, `/blogs/actualites/sac-de-transport-pour-chat-b-m`, 21 746 c, 8 H2 + 21 H3 tous avec « sac », 3 liens, FAQ 5 Q + JSON-LD). QC final 5/5, `verif-blog.py` 18/18, hero juste après le H1, 0 mojibake. Mot-clé : file §6 vide, Search Console indisponible ; autocomplétion Google sur les enseignes (`caisse`, `cage`, `boite`, `sac de transport chat b&m`) ; Ubersuggest FR `caisse de transport chat b&m` 20/mois SD 32 ; `B&M` absent des 158 articles ; dernière enseigne le 07-11. Relevé de bmstores.fr par le Chrome du robot : 197 produits Animalerie, trois sacs Petshop (19,99 € à extension, 8 kg sur la boîte ; sac à dos 14,99 €, 44 x 36 x 12 sur la fiche contre 21 cm de profondeur sur la boîte ; cabas bandoulière 8,99 €, affiché 12,99 € dans un bloc d’une autre fiche), aucune caisse ni cage, ni achat ni livraison en ligne, retours 30 jours contre échange ou avoir. Vitrine regardée fiche et photo : sac à dos pliable ventilé noir (hero) et sac extensible ventilé. Juge et partie et nos points faibles dits dans le texte. Hero neuf par `codex_image_cli.sh` (coffre de voiture, parking de zone commerciale), WebP par Pillow.
+- **Piège nouveau** : le « & » du `title_tag` sortait `B&amp;amp;M` dans le `<title>` (même ré-échappement du thème que l’apostrophe) ; title_tag réécrit « B et M », H1 et meta propres. Et `verif-blog.py` lisait « B&M est / ou » comme une élision manquée : tournures reformulées. Les deux notés dans la recette blog (QC point 7, ligne 78 de la file §6).
+- **Indexation : PAS FAITE.** Chrome du robot (9444) toujours déconnecté de Google (`/search-console/about` à 14h25). Note ajoutée à la file de correction : B&M en tête des indexations dues.
+- **Pinterest** : thème `mains-libres`, sac à dos zippé bleu pour chat adulte, chaton gris tigré couché sur le coussin à l’entrée du sac, baskets et clés dans une entrée. Scène par `social-image-gpt.mjs`, regardée et zoomée (clés sans lettrage, chaton entier). Épingle `/pin/1146306911443570149/`, tableau « Sac à dos extensible pour chat adulte », vérifiée en tête de `_created/`, sans prix.
+- **Instagram** : tirage `random.Random('2026-11-11-ig')`, familles des 08, 09 et 10-11 écartées, famille `lien-et-calins`, moment r/chats 1u6dgji (le chat qui mange les câbles et les doigts). Chat du plan : chaton smoking. Images par `codex_image_cli.sh`, toutes du premier coup : 1) il plonge par-dessus l’accoudoir, le chaton tient le câble du chargeur ; 2) câble mordillé tenu à bout de bras, le chaton lui mordille un doigt ; 3) les deux moitiés du câble, le chaton dort sur ses genoux. Accroche « Troisième chargeur ce mois-ci. », bulle « Bon. » de l’humain. Métadonnées nettoyées (C2PA sur l’image 2), essai à blanc lu, « Terminé » cliqué. `/p/Dfmnj0TAGg0/` en tête de grille, légende présente, aucune mention IA. `social-etat.json` et `onomatopees.json` consignés.
+- **Correction** : `scan-gsc` seul élément dû, bloqué par la déconnexion. Laissé `A_FAIRE`, témoin `correction-2026-11-11.txt` écrit avec la cause.
+
+**À faire par Raji.** Reconnecter chatsacofficiel@ à Google dans le Chrome du robot (port 9444). Ensuite : indexation de B&M, occasion, Angleterre et étranger, puis `scan-gsc`. Recharger e-Referer (15 € le 10-11, novembre 0/5).
 
 ## [2026-11-11] — Tildane : favicon, page Facebook, portefeuille Meta, compte pub, pixel, appli Shopify ; avis chien AliExpress ; état SEMrush et tabouret de bar (Mac, avant passage sur le PC Windows)
 

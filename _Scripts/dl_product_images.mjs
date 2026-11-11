@@ -21,12 +21,12 @@
 // Sortie : <dossier>/galerie/ , <dossier>/variantes/ , <dossier>/description/
 // Les photos clients des avis ne sont PAS téléchargées (ce n'est pas le produit).
 
-import { spawn } from 'node:child_process';
+import { spawnSync } from 'node:child_process';
 import { mkdirSync, writeFileSync } from 'node:fs';
-import { join } from 'node:path';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
 
 const PORT = 9222;
-const CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
 const UA_HEADERS = {
   'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36',
 };
@@ -38,14 +38,10 @@ async function ensureChrome() {
     await fetch(`http://127.0.0.1:${PORT}/json/version`);
     return;
   } catch {}
-  spawn(CHROME, [
-    `--remote-debugging-port=${PORT}`,
-    '--user-data-dir=/tmp/chrome-dl-product',
-    '--no-first-run',
-    '--no-default-browser-check',
-    '--window-size=1400,1000',
-    'about:blank',
-  ], { detached: true, stdio: 'ignore' }).unref();
+  // Chrome INVISIBLE (ordre de Raji du 2026-11-11 : aucune fenêtre des robots à l'écran).
+  // Le lanceur commun pose le mode headless et un User-Agent de Chrome normal.
+  spawnSync('sh', [join(dirname(fileURLToPath(import.meta.url)), 'chrome_invisible.sh'),
+    String(PORT), '/tmp/chrome-dl-product'], { stdio: 'ignore' });
   for (let i = 0; i < 20; i++) {
     await sleep(500);
     try { await fetch(`http://127.0.0.1:${PORT}/json/version`); return; } catch {}
