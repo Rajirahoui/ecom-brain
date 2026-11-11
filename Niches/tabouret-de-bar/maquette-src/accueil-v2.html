@@ -45,7 +45,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 
 /* ===== Bandeau d'annonce (MP : barre noire « 4,8/5 Avis Vérifiés ») ===== */
-.annonce{background:var(--noir);color:var(--blanc);height:32px;display:flex;align-items:center;justify-content:center;gap:28px;font-size:13px}
+.annonce{background:var(--noir);color:var(--blanc);min-height:32px;padding:4px 12px;display:flex;align-items:center;justify-content:center;gap:28px;font-size:13px;text-align:center}
+@media (max-width:767px){ .annonce{gap:0;font-size:12px;line-height:1.35;text-wrap:balance} .annonce button{display:none} }
 .annonce button{color:var(--blanc);width:32px;height:32px;opacity:.8}
 
 /* ===== En-tête (MP : logo à gauche, menu centré, recherche soulignée) ===== */
@@ -342,7 +343,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 </svg>
 
 <!-- Bandeau d'annonce -->
-<div class="annonce"><button aria-label="Message précédent">‹</button><span>Livraison offerte en France et en Belgique</span><button aria-label="Message suivant">›</button></div>
+<div class="annonce"><button aria-label="Message précédent">‹</button><span>Livraison offerte · expédiée sous 2 jours ouvrés, livrée en 2 à 4 jours</span><button aria-label="Message suivant">›</button></div>
 
 <!-- En-tête -->
 <header class="entete">
