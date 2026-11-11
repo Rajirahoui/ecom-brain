@@ -38,9 +38,9 @@ for (const [pg, reqs] of Object.entries(sel)) {
       if (!ok) { log('STOP captcha non résolu'); process.exit(2); }
       log('captcha passé'); await sleep(3000);
     }
-    let r = await lire();
+    let r = await lire().catch(() => ({ paa: [], assoc: [] }));
     for (const pq of r.paa.slice(0, 2)) { await page.getByText(pq, { exact: true }).first().click({ timeout: 3000 }).catch(() => {}); await sleep(1500); }
-    if (r.paa.length) r = await lire();
+    if (r.paa.length) { if (!/google\./.test(page.url())) { await page.goBack().catch(() => {}); await sleep(1500); } r = await lire().catch(() => r); }
     res[key] = r; fs.writeFileSync(OUT, JSON.stringify(res, null, 1));
     log(pg, '|', q, '| PAA', r.paa.length, '|', r.paa.slice(0, 2).join(' / '));
     await sleep(8000 + Math.random() * 6000);
