@@ -111,7 +111,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .choix button[aria-pressed="true"]{border:2px solid var(--noir)}
 .choix .court{display:none}
 .conseil{display:flex;gap:8px;align-items:center;font-size:13px;margin-top:8px;background:var(--creme);padding:8px 12px;border-radius:4px}
-.conseil a{text-decoration:underline;font-weight:600;white-space:nowrap;padding:12px 0;margin:-12px 0;display:inline-block}
+.conseil a{text-decoration:underline;font-weight:600;white-space:nowrap;padding:13px 0;margin:-13px 0;display:inline-block}
 .message{display:flex;gap:8px;align-items:center;margin-top:12px;font-size:13px}
 .message .ico{width:20px;height:20px}
 .ajouter{width:100%;margin-top:12px;min-height:52px;font-size:16px}
@@ -392,7 +392,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   <symbol id="i-dos" viewBox="0 0 24 24"><path d="M7 3v10h10M7 13l-1 8M17 13l1 8M8 17h9"/></symbol>
   <symbol id="i-goutte" viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></symbol>
   <symbol id="i-cle" viewBox="0 0 24 24"><path d="M14.5 6.5a4 4 0 0 0-5.3 5.3L3 18v3h3l6.2-6.2a4 4 0 0 0 5.3-5.3l-2.6 2.6-2.4-.6-.6-2.4z"/></symbol>
-  <symbol id="i-metre" viewBox="0 0 24 24"><rect x="2.5" y="8" width="19" height="8" rx="1"/><path d="M6 8v3M9 8v4M12 8v3M15 8v4M18 8v3"/></symbol>
+  <symbol id="i-poids" viewBox="0 0 24 24"><path d="M8.5 10V7.5a3.5 3.5 0 0 1 7 0V10"/><circle cx="12" cy="15" r="6"/><path d="M10 15h4"/></symbol>
+<symbol id="i-metre" viewBox="0 0 24 24"><rect x="2.5" y="8" width="19" height="8" rx="1"/><path d="M6 8v3M9 8v4M12 8v3M15 8v4M18 8v3"/></symbol>
   <symbol id="i-coche" viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></symbol>
   <symbol id="i-croix" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
   <symbol id="i-question" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5v.7M12 17h.01"/></symbol>
@@ -450,12 +451,14 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 
     <div class="prix"><b id="prix-haut">119 €</b></div>
 
-    <!-- 4 puces (La Meute : 4 idéal, icône devant, 1 ligne sur mobile, la 1re = promesse + objection n° 1) -->
+    <!-- 4 puces (La Meute : 4 idéal, icône devant, 1 ligne sur mobile, la 1re = promesse + objection n° 1).
+         Ordre = douleurs du persona : hauteur (question n° 1 avant l'achat), tenue (douleur n° 1), confort pour manger, montage.
+         Texte et sources : Niches/tabouret-de-bar/Copy.md § Puces. La puce 1 suit le choix de hauteur. -->
     <ul class="puces">
-      <li><svg class="ico"><use href="#i-assise"/></svg>Assise de 65 cm mesurée : plan de 87 à 95 cm</li>
-      <li><svg class="ico"><use href="#i-dos"/></svg>Dossier + repose-pieds : on y mange tous les jours</li>
-      <li><svg class="ico"><use href="#i-goutte"/></svg>Simili cuir : un coup d'éponge suffit</li>
-      <li><svg class="ico"><use href="#i-cle"/></svg>Monté en <span class="ph">[10]</span> min, outils fournis</li>
+      <li><svg class="ico"><use href="#i-metre"/></svg><span><b id="p1-assise">Assise 65 cm</b>, pile pour un <span id="p1-lieu">îlot de 87 à 95 cm</span></span></li>
+      <li><svg class="ico"><use href="#i-poids"/></svg><span><b>Tient <span class="ph">[120]</span> kg</b> sur 4 pieds en acier</span></li>
+      <li><svg class="ico"><use href="#i-dos"/></svg><span><b>Pour manger midi et soir</b>, dossier et repose-pieds</span></li>
+      <li><svg class="ico"><use href="#i-cle"/></svg><span><b>Monté en <span class="ph">[10]</span> min</b>, outils et notice en français</span></li>
     </ul>
 
 
@@ -476,8 +479,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
       <div class="opt">
         <p class="lib">Hauteur d'assise : <b id="h-choisie">65 cm</b></p>
         <div class="choix" data-groupe="h">
-          <button aria-pressed="true" data-v="65 cm" data-plan="87 à 95 cm">65 cm</button>
-          <button aria-pressed="false" data-v="75 cm" data-plan="100 à 110 cm">75 cm</button>
+          <button aria-pressed="true" data-v="65 cm" data-lieu="îlot de 87 à 95 cm">65 cm</button>
+          <button aria-pressed="false" data-v="75 cm" data-lieu="bar de 100 à 110 cm">75 cm</button>
         </div>
       </div>
       <div class="opt">
@@ -489,7 +492,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
         </div>
       </div>
     </div>
-    <p class="conseil">Pour un plan de <b id="h-plan">87 à 95 cm</b> de haut. <a href="#hauteur">Vérifier ma hauteur</a></p>
+    <p class="conseil">Pas sûr de votre hauteur ? <a href="#hauteur">Mesurer mon plan</a></p>
 
     <!-- Un seul bouton, noir (La Meute) -->
     <button class="btn btn-noir ajouter" id="btn-ajouter">Ajouter au panier · <span id="prix-btn">119 €</span></button>
@@ -687,7 +690,7 @@ document.querySelectorAll('.choix').forEach(function(g){
     b.addEventListener('click',function(){
       g.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed','false')});
       b.setAttribute('aria-pressed','true');
-      if(g.dataset.groupe==='h'){document.getElementById('h-choisie').textContent=b.dataset.v;document.getElementById('h-plan').textContent=b.dataset.plan;}
+      if(g.dataset.groupe==='h'){document.getElementById('h-choisie').textContent=b.dataset.v;document.getElementById('p1-assise').textContent='Assise '+b.dataset.v;document.getElementById('p1-lieu').textContent=b.dataset.lieu;}
       if(g.dataset.groupe==='q'){document.getElementById('q-choisie').textContent=b.dataset.v;document.getElementById('prix-btn').textContent=b.dataset.prix;document.getElementById('prix-collant').textContent=b.dataset.prix;document.getElementById('prix-haut').textContent=b.dataset.prix;}
     });
   });
