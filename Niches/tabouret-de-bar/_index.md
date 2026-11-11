@@ -31,3 +31,12 @@ tags: [ecom, niche]
 - Persona et verbatims : [[Persona et verbatims (2026-11-11)]].
 - 2026-11-11 — Maquette d'accueil v1 : `maquette-src/accueil-v1.html` (captures `accueil-v1-ordinateur.jpg` et `accueil-v1-mobile.jpg`). Choix de Raji : structure des sections de Maison Pavane, couleurs de Kave Home, **palette A** = blanc `#FFFFFF`, crème `#F2F1E7`, noir `#171717`. Police provisoire : Hanken Grotesk. 17 sections, croisées avec la leçon « Page d'accueil » de La Meute (un seul H1, 3 catégories, un badge par produit, FAQ sans Hn). Photos empruntées à Monde du Tabouret et Maison Pavane, prix et noms fictifs : tout est à remplacer avant le build.
 - 2026-11-11 — **Maquette v2 (celle qui compte)** : `maquette-src/accueil-v2.html`. Sur demande de Raji, les 17 sections de maisonpavane.com sont calquées à l'identique, dans le même ordre et aux mêmes dimensions, y compris la carte produit et les polices (Tenor Sans + DM Sans). Les bruns de Maison Pavane sont remplacés par la palette A. Ajouts La Meute : un seul H1 dans le héros, une FAQ sans Hn. Retraits par conformité : pas de prix barrés ni de badges de remise, avis et photos clients prévus mais cachés au lancement. Les textes sont les nôtres, pas ceux de Maison Pavane. La v1 reste en archive.
+- 2026-11-11 — **Fiche produit v1** : `maquette-src/fiche-produit-v1.html`, sur l'exemple du tabouret Henrik. Structure calquée sur la fiche Henrik de Maison Pavane : galerie en mosaïque avec colonne d'achat collante, « Vous hésitez sur la hauteur d'assise ? », Vous aimerez aussi, Le produit en détail, photos clients, avis, Complétez votre sélection, Découvrez la collection, barre d'achat collante. Ajouts tirés des 4 leçons La Meute « page produit qui convertit » :
+  - 4 puces avec icônes ;
+  - un seul bouton noir, avec livraison, retours et garantie dessous ;
+  - bandeau défilant, bloc « 3 étapes », tableau comparatif sans concurrent nommé ;
+  - 4 accordéons (Caractéristiques ouvert) ;
+  - FAQ par thème ;
+  - vignettes sous la galerie sur mobile.
+  
+  Écartés : prix barré, avis importés, compteur de clients, date de livraison (délai décomposé à la place), logos de paiement. Les `[crochets]` sont à remplir au sourcing : éco-participation, charge admise, mousse, pays d'expédition, frais de retour, pièces de rechange.

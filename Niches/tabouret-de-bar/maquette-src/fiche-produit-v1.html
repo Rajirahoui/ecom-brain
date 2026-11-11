@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tabouret de bar Henrik, assise 65 cm, simili cuir marron (lot de 2) | Le Tabouret de Bar — maquette</title>
+<meta name="description" content="Maquette de fiche produit calquée sur maisonpavane.com, palette A. Photos provisoires des concurrents, prix fictifs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&family=Tenor+Sans&display=swap" rel="stylesheet">
+<style>
+/* ===== Palette A (Kave Home) — mêmes jetons que accueil-v2 ===== */
+:root{
+  --blanc:#FFFFFF; --creme:#F2F1E7; --noir:#171717;
+  --gris:rgba(23,23,23,.62); --trait:rgba(23,23,23,.16);
+  --titre:'Tenor Sans',Georgia,serif;
+  --texte:'DM Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --g:4px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--texte);font-size:15px;line-height:1.5;color:var(--noir);background:var(--blanc);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--noir);outline-offset:2px}
+.t-titre{font-family:var(--titre);font-weight:400;line-height:1.2}
+.h30{font-size:30px}.h32{font-size:32px}
+.sur{font-size:15px;font-weight:300;text-transform:uppercase;letter-spacing:1.05px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 24px;border-radius:4px;font-size:15px;font-weight:600;transition:background .2s,color .2s}
+.btn-noir{background:var(--noir);color:var(--blanc)}
+.btn-noir:hover{background:#000}
+.btn-ligne{border:1px solid var(--noir);background:var(--blanc)}
+.btn-ligne:hover{background:var(--noir);color:var(--blanc)}
+.ico{width:22px;height:22px;flex:none;stroke:currentColor;fill:none;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.cache{position:relative}
+.tag-cache{position:absolute;top:12px;right:12px;z-index:5;font-size:12px;background:var(--noir);color:var(--blanc);padding:4px 10px;border-radius:4px}
+.ph{background:rgba(23,23,23,.06);border-radius:3px;padding:0 3px}
+@media (max-width:767px){ .tag-cache{position:static;display:table;margin:0 auto 10px} }
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* ===== Bandeau + en-tête (identiques à l'accueil) ===== */
+.annonce{background:var(--noir);color:var(--blanc);height:32px;display:flex;align-items:center;justify-content:center;gap:28px;font-size:13px}
+.annonce button{color:var(--blanc);width:32px;height:32px;opacity:.8}
+.entete{position:sticky;top:0;z-index:30;background:var(--blanc);height:74px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:0 45px;border-bottom:1px solid var(--trait)}
+.logo{display:flex;flex-direction:column;line-height:1;min-height:44px;justify-content:center}
+.logo small{font-size:10px;letter-spacing:3px;text-transform:uppercase;margin-left:2px}
+.logo b{font-family:var(--titre);font-weight:400;font-size:27px;letter-spacing:-.5px}
+.logo i{font-style:normal;font-size:9px;letter-spacing:.6px;text-transform:uppercase;margin-top:2px}
+.menu{display:flex;gap:46px;font-size:14px;letter-spacing:.28px}
+.menu a{display:flex;align-items:center;gap:4px;min-height:44px}
+.menu a svg{width:10px;height:10px}
+.menu a.fort{border-bottom:1px solid var(--noir);min-height:auto;padding:12px 0 2px}
+.droite{display:flex;justify-content:flex-end;align-items:center;gap:14px}
+.recherche{display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--noir);font-size:12px;padding:4px 0;min-width:150px;justify-content:space-between;min-height:30px}
+.droite a.i{width:44px;height:44px;display:flex;align-items:center;justify-content:center}
+.burger{display:none;width:44px;height:44px;align-items:center;justify-content:center}
+@media (max-width:1023px){
+  .entete{grid-template-columns:auto 1fr auto;padding:0 8px;height:60px}
+  .menu,.recherche{display:none}
+  .burger{display:flex}
+  .logo{align-items:center}
+  .logo b{font-size:22px}
+  .droite{gap:0}
+}
+
+/* ===== Fil d'Ariane (MP 13 px) ===== */
+.ariane{font-size:13px;font-weight:500;padding:0 10px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.ariane a{min-height:44px;display:inline-flex;align-items:center}
+.ariane span{opacity:.6}
+
+/* ===== 01 Bloc produit : galerie mosaïque (59 %) + colonne d'achat collante (MP) ===== */
+.produit{display:grid;grid-template-columns:minmax(0,850px) minmax(0,1fr);gap:50px;padding:0 50px 40px 0}
+.galerie{display:grid;grid-template-columns:1fr 1fr;gap:var(--g)}
+.galerie img{width:100%;aspect-ratio:1/1;object-fit:cover;background:var(--creme)}
+.galerie .grand{grid-column:span 2}
+.galerie .video{position:relative;grid-column:span 2}
+.galerie .video span{position:absolute;left:16px;bottom:16px;background:var(--blanc);font-size:12px;padding:4px 10px;border-radius:4px}
+.galerie .plus{grid-column:span 2;text-align:center;padding:14px 0}
+.vignettes,.gal-fleche{display:none}
+
+.achat{position:sticky;top:90px;align-self:start;padding-top:0}
+.ach-avis{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--gris)}
+.etoiles{letter-spacing:2px;color:rgba(23,23,23,.25);font-size:13px}
+.ach-nom{font-family:var(--titre);font-size:24px;margin-top:4px}
+.achat h1{font-family:var(--titre);font-weight:400;font-size:16px;line-height:1.4;margin-top:2px}
+.prix{display:flex;align-items:baseline;gap:12px;margin-top:10px}
+.prix b{font-size:28px;font-weight:700;white-space:nowrap}
+.prix span{font-size:14px;color:var(--gris)}
+.ecopart{font-size:11px;color:var(--gris);text-decoration:underline;margin-top:2px}
+.puces{list-style:none;margin-top:12px;display:grid;gap:5px;font-size:14px}
+.puces li{display:flex;gap:10px;align-items:center}
+.puces .ico{width:20px;height:20px}
+@media (max-width:767px){ .puces{font-size:13.5px} .puces li{white-space:nowrap} }
+.dims{display:flex;gap:18px;margin-top:12px;padding:8px 0;border-top:1px solid var(--trait);border-bottom:1px solid var(--trait)}
+.dims div{display:flex;align-items:center;gap:8px;font-size:12px;line-height:1.3}
+.dims b{display:block;font-size:13px}
+.dims .ico{width:26px;height:26px;padding:4px;border-radius:50%;background:var(--creme)}
+.opt{margin-top:12px}
+.opt .lib{font-size:13px;margin-bottom:6px}
+.opt .lib b{font-weight:700}
+.coul{display:flex;gap:10px}
+.coul button{width:44px;height:44px;border-radius:4px;overflow:hidden;border:1px solid var(--trait);padding:2px}
+.coul button[aria-pressed="true"]{border:2px solid var(--noir)}
+.coul img{width:100%;height:100%;object-fit:cover;border-radius:2px}
+.choix{display:flex;gap:10px;flex-wrap:wrap}
+.choix button{min-height:44px;padding:0 18px;border:1px solid var(--trait);border-radius:4px;font-size:14px;font-weight:600}
+.choix button[aria-pressed="true"]{border:2px solid var(--noir)}
+.conseil{display:flex;gap:8px;align-items:center;font-size:13px;margin-top:8px;background:var(--creme);padding:8px 12px;border-radius:4px}
+.conseil a{text-decoration:underline;font-weight:600;white-space:nowrap;padding:12px 0;margin:-12px 0;display:inline-block}
+.livraison{display:flex;gap:10px;align-items:flex-start;margin-top:12px;font-size:12px}
+.livraison b{font-size:13px;text-decoration:underline;font-weight:600}
+.ajouter{width:100%;margin-top:12px;min-height:52px;font-size:16px}
+.paiements{display:flex;gap:6px;justify-content:center;margin-top:10px}
+.paiements span{border:1px solid var(--trait);border-radius:3px;padding:2px 6px;font-size:10px}
+.reass{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:16px;font-size:12px;text-align:center}
+.reass div{display:flex;flex-direction:column;align-items:center;gap:6px}
+.onglets-bas{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}
+.onglets-bas a{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border:1px solid var(--noir);border-radius:4px;font-size:14px}
+.question{display:flex;gap:8px;align-items:center;min-height:44px;margin-top:8px;font-size:14px}
+
+@media (max-width:1023px){
+  .produit{grid-template-columns:1fr;gap:0;padding:0 0 24px}
+  /* Galerie mobile : carrousel + vignettes (La Meute : les vignettes font slider davantage) */
+  .gal-zone{position:relative}
+  .galerie{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:0;scrollbar-width:none}
+  .galerie::-webkit-scrollbar{display:none}
+  .galerie>*{flex:0 0 100%;scroll-snap-align:start}
+  .galerie .plus{display:none}
+  .gal-fleche{display:flex;position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;align-items:center;justify-content:center;z-index:3}
+  .gal-fleche span{width:30px;height:30px;border-radius:50%;background:var(--blanc);box-shadow:0 1px 4px rgba(0,0,0,.2);display:flex;align-items:center;justify-content:center}
+  .gal-fleche.g{left:4px}.gal-fleche.d{right:4px}
+  .vignettes{display:flex;gap:6px;overflow-x:auto;padding:8px 12px;scrollbar-width:none}
+  .vignettes button{flex:0 0 56px;height:56px;border:1px solid var(--trait);border-radius:4px;overflow:hidden;padding:0}
+  .vignettes button:first-child{border:2px solid var(--noir)}
+  .vignettes img{width:100%;height:100%;object-fit:cover}
+  .achat{position:static;padding:8px 16px 0}
+  .dims{gap:10px;justify-content:space-between}
+}
+
+/* ===== 02 « Vous hésitez sur la hauteur d'assise ? » (MP) ===== */
+.hauteur{display:grid;grid-template-columns:480px 1fr;gap:50px;align-items:center;background:var(--creme);padding:40px 50px}
+.hauteur svg{width:100%;height:auto;background:var(--blanc);padding:16px;border-radius:4px}
+.hauteur .t-titre{margin-bottom:16px}
+.hauteur p+p,.hauteur ul{margin-top:10px}
+.hauteur ul{padding-left:20px}
+.hauteur li+li{margin-top:4px}
+@media (max-width:1023px){ .hauteur{grid-template-columns:1fr;gap:20px;padding:28px 16px} .hauteur .h32{font-size:24px} }
+
+/* ===== Bandeau défilant (La Meute) ===== */
+.defile{overflow:hidden;background:var(--noir);color:var(--blanc);font-size:13px;height:40px;display:flex;align-items:center}
+.piste{display:flex;gap:56px;white-space:nowrap;animation:defile 30s linear infinite;padding-left:56px}
+.piste span::before{content:"✦";margin-right:14px;opacity:.6}
+@keyframes defile{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){ .piste{animation:none} }
+
+/* ===== 3 étapes (La Meute) ===== */
+.etapes{padding:44px 50px;text-align:center}
+.etapes-grille{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:28px;max-width:1100px;margin-left:auto;margin-right:auto}
+.etapes .ico{width:40px;height:40px;margin:0 auto 12px}
+.etapes .t{font-size:18px;font-weight:600;margin-bottom:4px}
+@media (max-width:767px){ .etapes{padding:30px 16px} .etapes-grille{grid-template-columns:1fr;gap:20px} .etapes .h32{font-size:24px} }
+
+/* ===== Tableau comparatif (La Meute) ===== */
+.compare{background:var(--creme);padding:44px 20px}
+.compare .t-titre{text-align:center;margin-bottom:24px}
+.compare table{width:100%;max-width:900px;margin:0 auto;border-collapse:collapse;background:var(--blanc);font-size:15px}
+.compare th{font-size:14px;font-weight:600;padding:14px 10px;border-bottom:1px solid var(--trait)}
+.compare th:nth-child(2){background:var(--noir);color:var(--blanc)}
+.compare td{padding:12px 10px;border-bottom:1px solid var(--trait)}
+.compare td:not(:first-child){text-align:center;width:22%}
+.compare td .ico{margin:0 auto}
+.compare .x{opacity:.45}
+@media (max-width:767px){ .compare{padding:30px 8px} .compare .h32{font-size:24px} .compare table{font-size:13px} .compare th{font-size:12px} }
+
+/* ===== Carte produit + carrousels (MP) ===== */
+.pc{display:block}
+.pc-img{position:relative;aspect-ratio:1/1;overflow:hidden;background:var(--creme)}
+.pc-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .35s}
+.pc-img img+img{opacity:0}
+.pc:hover .pc-img img+img{opacity:1}
+.pc-txt{padding:10px 6px 4px}
+.pc-ligne{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.pc-nom{font-size:18px;font-weight:500}
+.pc-prix{font-size:16px;font-weight:700;white-space:nowrap}
+.pc-desc{font-size:12px;margin-top:6px;line-height:1.45}
+.pc-avis{display:flex;align-items:center;gap:8px;font-size:12px;margin-top:8px;color:var(--gris)}
+.sec-tete{padding:30px 10px 16px}
+.grille{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px var(--g);padding:0 var(--g) 24px}
+@media (max-width:767px){
+  .sec-tete{text-align:center;padding:26px 10px 12px}
+  .sec-tete .h32,.sec-tete .h30{font-size:24px}
+  .grille{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:8px;padding:0 12px 24px;scroll-padding-left:12px;scrollbar-width:none}
+  .grille::-webkit-scrollbar{display:none}
+  .grille .pc{flex:0 0 43%;scroll-snap-align:start}
+  .pc-nom{font-size:15px}.pc-prix{font-size:14px}
+}
+
+/* ===== 04 Le produit en détail : schéma + accordéons (MP) ===== */
+.detail{display:grid;grid-template-columns:692px 1fr;gap:50px;padding:20px 50px 40px var(--g);align-items:start}
+.detail img{width:100%;aspect-ratio:1/1;object-fit:contain;background:var(--blanc)}
+.acc details{border-bottom:1px solid var(--trait)}
+.acc details:first-child{border-top:1px solid var(--trait)}
+.acc summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;min-height:60px;font-size:18px;font-weight:600}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary::after{content:"+";font-size:22px;font-weight:300}
+.acc details[open] summary::after{content:"−"}
+.acc .corps{padding-bottom:20px}
+.acc .corps p+p,.acc .corps ul{margin-top:8px}
+.acc .corps ul{padding-left:18px}
+.acc table{border-collapse:collapse;width:100%;font-size:14px}
+.acc td{padding:7px 0;border-bottom:1px solid var(--trait)}
+.acc td:last-child{text-align:right;font-weight:600}
+@media (max-width:1023px){ .detail{grid-template-columns:1fr;gap:12px;padding:10px 16px 30px} .acc summary{font-size:16px} }
+
+/* ===== 05 Photos clients (MP) ===== */
+.ugc-tete{display:flex;justify-content:space-between;align-items:center;padding:30px 10px 16px}
+.ugc-tete .fl{display:flex;gap:4px}
+.ugc-tete .fl button{width:44px;height:44px;display:flex;align-items:center;justify-content:center}
+.ugc-tete .fl span{width:26px;height:26px;border-radius:50%;border:1px solid var(--noir);display:flex;align-items:center;justify-content:center;font-size:13px}
+.ugc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--g);padding:0 var(--g)}
+.ugc a{position:relative}
+.ugc img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.ugc span{position:absolute;left:0;right:0;bottom:10px;text-align:center;color:var(--blanc);font-size:13px;font-weight:300;text-transform:uppercase;letter-spacing:1px;text-shadow:0 1px 6px rgba(0,0,0,.5)}
+@media (max-width:767px){ .ugc{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 12px;gap:8px;scrollbar-width:none} .ugc a{flex:0 0 70%;scroll-snap-align:start} .ugc-tete .fl{display:none} .ugc-tete{justify-content:center} }
+
+/* ===== 06 Avis (MP « Des clients heureux ») — caché au lancement ===== */
+.avis-sec{background:var(--creme);padding:28px 10px 34px;margin-top:40px}
+.avis-corps{display:grid;grid-template-columns:150px 1fr;gap:20px;align-items:center;margin-top:18px}
+.note-bloc{text-align:center;font-size:12px}
+.note-bloc b{display:block;font-size:33px;font-weight:700}
+.avis-cartes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.avis-carte{background:var(--blanc);border:1px dashed rgba(23,23,23,.35);padding:16px;min-height:118px;font-size:13px;color:var(--gris)}
+@media (max-width:767px){ .avis-corps{grid-template-columns:1fr} .avis-cartes{grid-template-columns:1fr} .avis-cartes .avis-carte:nth-child(n+2){display:none} .avis-sec .t-titre{text-align:center} }
+
+/* ===== 07 FAQ produit (ajout La Meute : paquets de questions, sans Hn) ===== */
+.faq{padding:40px 20px}
+.faq .t-titre{text-align:center;margin-bottom:20px}
+.faq-liste{max-width:900px;margin:0 auto}
+.faq .groupe{font-size:13px;text-transform:uppercase;letter-spacing:1px;font-weight:600;margin:22px 0 4px}
+.faq details{border-bottom:1px solid var(--trait)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:56px;font-size:16px;font-weight:400}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:22px;font-weight:300}
+.faq details[open] summary::after{content:"−"}
+.faq details p{padding-bottom:16px;color:var(--gris)}
+
+/* ===== 09 Découvrez la collection (MP « Un look parfait ») ===== */
+.look{display:grid;grid-template-columns:1fr 1fr;gap:var(--g);padding:0 var(--g) var(--g);margin-top:20px}
+.look>img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.look .txt{background:var(--creme);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:30px}
+.look .mini{display:grid;grid-template-columns:repeat(3,160px);gap:8px;margin:22px 0 26px;text-align:left}
+.look .mini img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.look .mini p{font-size:12px;margin-top:4px}
+.look .mini b{font-size:14px}
+@media (max-width:767px){ .look{grid-template-columns:1fr} .look .mini{grid-template-columns:repeat(3,1fr)} .look .h30{font-size:24px} }
+
+/* ===== Barre d'achat collante (MP) ===== */
+.collante{position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--blanc);box-shadow:0 -2px 10px rgba(0,0,0,.08);display:flex;align-items:center;gap:14px;padding:10px 50px;transform:translateY(110%);transition:transform .3s}
+.collante.visible{transform:none}
+.collante img{width:56px;height:56px;object-fit:cover}
+.collante .t{font-size:12px}
+.collante .p{font-size:15px;font-weight:700}
+.collante .btn{margin-left:auto}
+@media (max-width:767px){ .collante{padding:8px 12px} .collante .t{display:none} .collante img{width:44px;height:44px} .collante .btn{flex:1} }
+
+/* ===== Réassurance, lettre, pied (identiques à l'accueil) ===== */
+.barre{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:center;height:150px;padding:0 50px;border-top:1px solid var(--trait)}
+.barre div{display:flex;align-items:center;gap:22px;font-size:13px;line-height:1.5}
+.barre svg{width:50px;height:50px;stroke-width:1.1}
+@media (max-width:767px){ .barre{grid-template-columns:1fr 1fr;height:auto;padding:24px 12px;gap:22px 10px} .barre div{flex-direction:column;text-align:center;gap:8px;font-size:12px} .barre svg{width:40px;height:40px} }
+.pied{background:var(--noir);color:var(--blanc);padding:38px 50px 90px}
+.pied-haut{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:30px}
+.pied .logo b{font-size:40px}
+.pied .logo small{font-size:13px}
+.social .t-titre{font-size:25px}
+.aide{display:flex;flex-direction:column;align-items:flex-end;gap:12px}
+.aide a,.aide div{border:1px solid var(--blanc);border-radius:4px;width:320px;text-align:center;font-size:13px;padding:10px}
+.aide a{font-weight:600;font-size:15px;min-height:44px}
+.aide div b{display:block;font-size:14px;margin:2px 0;white-space:nowrap}
+.pied-bas{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;margin-top:40px;font-size:12px;opacity:.75}
+@media (max-width:1023px){ .pied{padding:30px 16px 90px} .pied-haut{grid-template-columns:1fr;justify-items:center;text-align:center} .aide{align-items:center} }
+
+.repere{position:fixed;right:12px;top:120px;z-index:60;background:var(--noir);color:var(--blanc);font-size:12px;padding:8px 12px;max-width:250px;line-height:1.4;border-radius:4px}
+@media (max-width:1023px){ .repere{display:none} }
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-bas" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></symbol>
+  <symbol id="i-recherche" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></symbol>
+  <symbol id="i-compte" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></symbol>
+  <symbol id="i-sac" viewBox="0 0 24 24"><path d="M6 8h12l1 13H5z"/><path d="M9 8a3 3 0 0 1 6 0"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-camion" viewBox="0 0 24 24"><path d="M2.5 6h11v10h-11zM13.5 9h4l3 3v4h-7"/><circle cx="6.5" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></symbol>
+  <symbol id="i-retour" viewBox="0 0 24 24"><path d="M4 9h11a5 5 0 0 1 0 10H9"/><path d="M8 5 4 9l4 4"/></symbol>
+  <symbol id="i-bouclier" viewBox="0 0 24 24"><path d="M12 3 5 6v5c0 4.5 3 8.2 7 10 4-1.8 7-5.5 7-10V6z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-casque" viewBox="0 0 24 24"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="1"/><rect x="17" y="14" width="4" height="6" rx="1"/><path d="M19 20c0 1-2 2-5 2"/></symbol>
+  <symbol id="i-carte" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="1.5"/><path d="M2.5 9.5h19M6 15h4"/></symbol>
+  <symbol id="i-assise" viewBox="0 0 24 24"><path d="M6 10h12M8 10l-2 11M16 10l2 11M7 16h10"/><path d="M12 2v6M10 4l2-2 2 2"/></symbol>
+  <symbol id="i-haut" viewBox="0 0 24 24"><path d="M12 3v18M8 7l4-4 4 4M8 17l4 4 4-4"/></symbol>
+  <symbol id="i-larg" viewBox="0 0 24 24"><path d="M3 12h18M7 8l-4 4 4 4M17 8l4 4-4 4"/></symbol>
+  <symbol id="i-prof" viewBox="0 0 24 24"><path d="M5 19 19 5M5 13v6h6M13 5h6v6"/></symbol>
+  <symbol id="i-dos" viewBox="0 0 24 24"><path d="M7 3v10h10M7 13l-1 8M17 13l1 8M8 17h9"/></symbol>
+  <symbol id="i-goutte" viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></symbol>
+  <symbol id="i-cle" viewBox="0 0 24 24"><path d="M14.5 6.5a4 4 0 0 0-5.3 5.3L3 18v3h3l6.2-6.2a4 4 0 0 0 5.3-5.3l-2.6 2.6-2.4-.6-.6-2.4z"/></symbol>
+  <symbol id="i-metre" viewBox="0 0 24 24"><rect x="2.5" y="8" width="19" height="8" rx="1"/><path d="M6 8v3M9 8v4M12 8v3M15 8v4M18 8v3"/></symbol>
+  <symbol id="i-coche" viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></symbol>
+  <symbol id="i-croix" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-question" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5v.7M12 17h.01"/></symbol>
+</svg>
+
+<div class="annonce"><button aria-label="Message précédent">‹</button><span>Livraison offerte en France et en Belgique</span><button aria-label="Message suivant">›</button></div>
+
+<header class="entete">
+  <div style="display:flex;align-items:center"><button class="burger" aria-label="Ouvrir le menu"><svg class="ico"><use href="#i-menu"/></svg></button><a class="logo" href="accueil-v2.html"><small>Le</small><b>Tabouret de Bar</b><i>Spécialiste de la hauteur</i></a></div>
+  <nav class="menu" aria-label="Menu principal">
+    <a href="#">Tabourets de bar <svg class="ico"><use href="#i-chev"/></svg></a>
+    <a href="#">Chaises de bar <svg class="ico"><use href="#i-chev"/></svg></a>
+    <a href="#">Hauteurs <svg class="ico"><use href="#i-chev"/></svg></a>
+    <a href="#">Styles <svg class="ico"><use href="#i-chev"/></svg></a>
+    <a class="fort" href="#hauteur">Guide des hauteurs</a>
+  </nav>
+  <div class="droite">
+    <a class="recherche" href="#"><span>Rechercher un produit</span><svg class="ico" style="width:16px;height:16px"><use href="#i-recherche"/></svg></a>
+    <a class="i" href="#" aria-label="Mon compte"><svg class="ico"><use href="#i-compte"/></svg></a>
+    <a class="i" href="#" aria-label="Panier"><svg class="ico"><use href="#i-sac"/></svg></a>
+  </div>
+</header>
+
+<main>
+<nav class="ariane" aria-label="Fil d'Ariane"><a href="accueil-v2.html">Accueil</a><span>›</span><a href="#">Tabourets de bar</a><span>›</span><span style="opacity:1">Henrik, assise 65 cm, simili cuir marron (lot de 2)</span></nav>
+
+<!-- 01 Bloc produit -->
+<section class="produit">
+  <div class="gal-zone">
+    <div class="galerie" id="galerie">
+      <img class="grand" src="https://www.maisonpavane.com/cdn/shop/files/2-tabourets-de-bar-cuir-synthetique-marron-fonce-pieds-noirs.jpg?width=1200" alt="Deux tabourets Henrik marron devant un îlot blanc" fetchpriority="high">
+      <img loading="lazy" src="https://www.maisonpavane.com/cdn/shop/files/chaise-de-bar-henrik-encuir-synthetique-marron.jpg?width=700" alt="Tabouret Henrik de face">
+      <img loading="lazy" src="https://www.maisonpavane.com/cdn/shop/files/vue-du-dessus-chaise-de-bar-cuir-marron.jpg?width=700" alt="Assise du tabouret Henrik vue du dessus">
+      <div class="video"><img loading="lazy" src="https://www.maisonpavane.com/cdn/shop/files/preview_images/assise-tabouret-de-bar-cuir-synthetique-marron-femme-assise.jpg?width=1200" alt="Personne assise sur le tabouret Henrik"><span>Vidéo : une personne assise au plan (à tourner)</span></div>
+      <img loading="lazy" src="https://www.maisonpavane.com/cdn/shop/files/zoom-cuir-synthetique-marron-fonce.jpg?width=700" alt="Zoom sur le simili cuir marron">
+      <img loading="lazy" src="https://www.maisonpavane.com/cdn/shop/files/zoom-matiere-cuir-marron-synthetique.jpg?width=700" alt="Zoom sur la couture de l'assise">
+      <div class="plus"><a class="btn btn-ligne" href="#">Voir + d'images</a></div>
+    </div>
+    <button class="gal-fleche g" aria-label="Photo précédente" onclick="glisser(-1)"><span>‹</span></button>
+    <button class="gal-fleche d" aria-label="Photo suivante" onclick="glisser(1)"><span>›</span></button>
+    <div class="vignettes">
+      <button aria-label="Photo 1"><img src="https://www.maisonpavane.com/cdn/shop/files/2-tabourets-de-bar-cuir-synthetique-marron-fonce-pieds-noirs.jpg?width=150" alt=""></button>
+      <button aria-label="Photo 2"><img src="https://www.maisonpavane.com/cdn/shop/files/chaise-de-bar-henrik-encuir-synthetique-marron.jpg?width=150" alt=""></button>
+      <button aria-label="Photo 3"><img src="https://www.maisonpavane.com/cdn/shop/files/vue-du-dessus-chaise-de-bar-cuir-marron.jpg?width=150" alt=""></button>
+      <button aria-label="Photo 4"><img src="https://www.maisonpavane.com/cdn/shop/files/preview_images/assise-tabouret-de-bar-cuir-synthetique-marron-femme-assise.jpg?width=150" alt=""></button>
+      <button aria-label="Photo 5"><img src="https://www.maisonpavane.com/cdn/shop/files/zoom-cuir-synthetique-marron-fonce.jpg?width=150" alt=""></button>
+      <button aria-label="Photo 6"><img src="https://www.maisonpavane.com/cdn/shop/files/zoom-matiere-cuir-marron-synthetique.jpg?width=150" alt=""></button>
+    </div>
+  </div>
+
+  <div class="achat" id="achat">
+    <p class="ach-avis"><span class="etoiles">★★★★★</span>Pas encore d'avis</p>
+    <p class="ach-nom">Henrik</p>
+    <h1>Tabouret de bar Henrik, assise 65 cm, simili cuir marron (lot de 2)</h1>
+
+    <div class="prix"><b id="prix-haut">119 €</b><span>le lot de 2 · 59,50 € le tabouret</span></div>
+    <p class="ecopart">dont éco-participation : <span class="ph">[à calculer]</span></p>
+
+
+    <!-- 4 puces (La Meute : 4 idéal, icône devant, 1 ligne sur mobile, la 1re = promesse + objection n° 1) -->
+    <ul class="puces">
+      <li><svg class="ico"><use href="#i-assise"/></svg>Assise de 65 cm mesurée : pour plan de 87 à 95 cm</li>
+      <li><svg class="ico"><use href="#i-dos"/></svg>Dossier + repose-pieds : on y mange tous les jours</li>
+      <li><svg class="ico"><use href="#i-goutte"/></svg>Simili cuir : un coup d'éponge suffit</li>
+      <li><svg class="ico"><use href="#i-cle"/></svg>Monté en <span class="ph">[10]</span> min, outils fournis</li>
+    </ul>
+
+    <div class="dims">
+      <div><svg class="ico"><use href="#i-assise"/></svg><span>Assise<b>65 cm</b></span></div>
+      <div><svg class="ico"><use href="#i-haut"/></svg><span>Hauteur<b>88,5 cm</b></span></div>
+      <div><svg class="ico"><use href="#i-larg"/></svg><span>Largeur<b>40,5 cm</b></span></div>
+      <div><svg class="ico"><use href="#i-prof"/></svg><span>Profondeur<b>42,5 cm</b></span></div>
+    </div>
+
+    <div class="opt">
+      <p class="lib">Couleur : <b>Marron cognac</b></p>
+      <div class="coul">
+        <button aria-pressed="true" aria-label="Marron cognac"><img src="https://www.maisonpavane.com/cdn/shop/files/chaise-de-bar-henrik-encuir-synthetique-marron.jpg?width=120" alt=""></button>
+        <button aria-pressed="false" aria-label="Camel doré"><img src="https://www.maisonpavane.com/cdn/shop/files/chaise-de-bar-henrik-en-cuir-synthetique-camel-65-cm.jpg?width=120" alt=""></button>
+        <button aria-pressed="false" aria-label="Gris anthracite"><img src="https://www.maisonpavane.com/cdn/shop/files/chaise-pour-ilot-central-henrik-synthetique-grise-noire-65-cm.jpg?width=120" alt=""></button>
+        <button aria-pressed="false" aria-label="Marron vintage"><img src="https://www.maisonpavane.com/cdn/shop/files/malrik-chaise-marron-effet-veilli_1.jpg?width=120" alt=""></button>
+      </div>
+    </div>
+
+    <div class="opt">
+      <p class="lib">Hauteur d'assise : <b id="h-choisie">65 cm</b></p>
+      <div class="choix" data-groupe="h">
+        <button aria-pressed="true" data-v="65 cm" data-plan="87 à 95 cm">65 cm</button>
+        <button aria-pressed="false" data-v="75 cm" data-plan="100 à 110 cm">75 cm</button>
+      </div>
+      <p class="conseil">Pour un plan de <b id="h-plan">87 à 95 cm</b> de haut. <a href="#hauteur">Vérifier ma hauteur</a></p>
+    </div>
+
+    <div class="opt">
+      <p class="lib">Quantité : <b id="q-choisie">Lot de 2</b></p>
+      <div class="choix" data-groupe="q">
+        <button aria-pressed="false" data-v="À l'unité" data-prix="65 €">À l'unité</button>
+        <button aria-pressed="true" data-v="Lot de 2" data-prix="119 €">Lot de 2</button>
+        <button aria-pressed="false" data-v="Lot de 4" data-prix="229 €">Lot de 4</button>
+      </div>
+    </div>
+
+    <!-- Délai décomposé plutôt qu'une date (La Meute : pas de date estimée si la livraison dépasse 2-3 jours) -->
+    <div class="livraison"><svg class="ico"><use href="#i-camion"/></svg><div><b>Livraison offerte</b><br>Expédiée sous 2 jours ouvrés, livrée en 2 à 4 jours <span class="ph">[à confirmer]</span></div></div>
+
+    <!-- Un seul bouton, noir (La Meute) -->
+    <button class="btn btn-noir ajouter" id="btn-ajouter">Ajouter au panier · <span id="prix-btn">119 €</span></button>
+
+    <!-- Sous le bouton, « obligatoire » : livraison, retours, garantie -->
+    <div class="reass">
+      <div><svg class="ico"><use href="#i-camion"/></svg>Livraison offerte FR et BE</div>
+      <div><svg class="ico"><use href="#i-retour"/></svg>14 jours pour changer d'avis</div>
+      <div><svg class="ico"><use href="#i-bouclier"/></svg>Garantie légale 2 ans</div>
+    </div>
+
+    <div class="onglets-bas">
+      <a href="#detail">Caractéristiques <svg class="ico" style="width:14px;height:14px"><use href="#i-bas"/></svg></a>
+      <a href="#detail">Garantie <svg class="ico" style="width:14px;height:14px"><use href="#i-bas"/></svg></a>
+      <a href="#detail">Livraison et retours <svg class="ico" style="width:14px;height:14px"><use href="#i-bas"/></svg></a>
+    </div>
+    <a class="question" href="#faq"><svg class="ico"><use href="#i-question"/></svg>Poser une question</a>
+  </div>
+</section>
+
+<!-- Bandeau défilant pleine largeur, juste sous le bloc d'achat (La Meute) — aucun chiffre de clients tant qu'il n'y en a pas -->
+<div class="defile" aria-hidden="true"><div class="piste">
+  <span>Livraison offerte FR et BE</span><span>Hauteur d'assise mesurée</span><span>14 jours pour changer d'avis</span><span>Garantie légale 2 ans</span><span>Une vraie personne répond</span>
+  <span>Livraison offerte FR et BE</span><span>Hauteur d'assise mesurée</span><span>14 jours pour changer d'avis</span><span>Garantie légale 2 ans</span><span>Une vraie personne répond</span>
+</div></div>
+
+<!-- 02 Vous hésitez sur la hauteur d'assise ? (MP) = texte + image n° 1 de La Meute : la promesse -->
+
+<section class="hauteur" id="hauteur">
+  <svg viewBox="0 0 520 300" fill="none" stroke="#171717" stroke-width="1.5" font-family="DM Sans, sans-serif" aria-hidden="true">
+    <line x1="10" y1="270" x2="250" y2="270"/>
+    <rect x="130" y="110" width="110" height="10" fill="#171717"/><rect x="140" y="120" width="100" height="150" fill="#F2F1E7"/>
+    <rect x="62" y="160" width="56" height="9" rx="2" fill="#fff"/><path d="M68 169 58 270M112 169 122 270M60 225h60"/>
+    <path d="M30 110v160M25 116l5-6 5 6M25 264l5 6 5-6"/><text x="30" y="98" text-anchor="middle" fill="#171717" stroke="none" font-size="15">90 cm</text>
+    <text x="90" y="292" text-anchor="middle" fill="#171717" stroke="none" font-size="14" font-weight="700">Îlot · assise 65 cm</text>
+    <line x1="270" y1="270" x2="510" y2="270"/>
+    <rect x="390" y="70" width="110" height="10" fill="#171717"/><rect x="400" y="80" width="100" height="190" fill="#F2F1E7"/>
+    <rect x="322" y="128" width="56" height="9" rx="2" fill="#fff"/><path d="M328 137 316 270M372 137 384 270M318 215h64"/>
+    <path d="M290 70v200M285 76l5-6 5 6M285 264l5 6 5-6"/><text x="290" y="58" text-anchor="middle" fill="#171717" stroke="none" font-size="15">105 cm</text>
+    <text x="350" y="292" text-anchor="middle" fill="#171717" stroke="none" font-size="14" font-weight="700">Bar · assise 75 cm</text>
+  </svg>
+  <div>
+    <h2 class="t-titre h32">Vous hésitez sur la hauteur d'assise ?</h2>
+    <p>Tout part de la hauteur de votre plan. Prenez un mètre et mesurez du sol jusqu'au-dessus du plateau.</p>
+    <ul>
+      <li>Plan de cuisine ou îlot entre 87 et 95 cm : choisissez l'assise de <b>65 cm</b>.</li>
+      <li>Bar ou îlot haut entre 100 et 110 cm : choisissez l'assise de <b>75 cm</b>.</li>
+    </ul>
+    <p>Gardez 25 à 30 cm entre l'assise et le dessous du plateau : c'est la place des jambes. Un doute ? Écrivez-nous votre hauteur, on vous répond sous un jour ouvré.</p>
+  </div>
+</section>
+
+<!-- Texte + image n° 2 (La Meute : « comment ça marche » en 3 étapes, reprend la puce 1) -->
+<section class="etapes">
+  <h2 class="t-titre h32">Le bon tabouret en 3 étapes</h2>
+  <div class="etapes-grille">
+    <div><svg class="ico"><use href="#i-metre"/></svg><p class="t">1. Mesurez votre plan</p><p>Du sol jusqu'au-dessus du plateau. Un mètre suffit.</p></div>
+    <div><svg class="ico"><use href="#i-assise"/></svg><p class="t">2. Choisissez l'assise</p><p>Retirez 25 à 30 cm : c'est la hauteur d'assise qu'il vous faut.</p></div>
+    <div><svg class="ico"><use href="#i-camion"/></svg><p class="t">3. Recevez-le chez vous</p><p>Livraison offerte, et 14 jours pour changer d'avis.</p></div>
+  </div>
+</section>
+
+<!-- Tableau comparatif (La Meute : 5-6 arguments). Aucun concurrent nommé ; chaque ligne doit être vraie au lancement -->
+<section class="compare">
+  <h2 class="t-titre h32">Ce que vous trouvez chez nous</h2>
+  <table>
+    <thead><tr><th></th><th>Le Tabouret de Bar</th><th>Un tabouret pris au hasard</th></tr></thead>
+    <tbody>
+      <tr><td>Hauteur d'assise mesurée et écrite</td><td><svg class="ico"><use href="#i-coche"/></svg></td><td><svg class="ico x"><use href="#i-croix"/></svg></td></tr>
+      <tr><td>Hauteur de plan conseillée sur chaque fiche</td><td><svg class="ico"><use href="#i-coche"/></svg></td><td><svg class="ico x"><use href="#i-croix"/></svg></td></tr>
+      <tr><td>Hauteur d'assise, totale et du dossier séparées</td><td><svg class="ico"><use href="#i-coche"/></svg></td><td><svg class="ico x"><use href="#i-croix"/></svg></td></tr>
+      <tr><td>Charge admise indiquée <span class="ph">[à prouver]</span></td><td><svg class="ico"><use href="#i-coche"/></svg></td><td><svg class="ico x"><use href="#i-croix"/></svg></td></tr>
+      <tr><td>Pays d'expédition dit avant l'achat</td><td><svg class="ico"><use href="#i-coche"/></svg></td><td><svg class="ico x"><use href="#i-croix"/></svg></td></tr>
+      <tr><td>Pièces de rechange disponibles <span class="ph">[à prouver]</span></td><td><svg class="ico"><use href="#i-coche"/></svg></td><td><svg class="ico x"><use href="#i-croix"/></svg></td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- 03 Vous aimerez aussi -->
+<section>
+  <div class="sec-tete"><p class="sur">Collection tabourets de bar</p><h2 class="t-titre h32">Vous aimerez aussi</h2></div>
+  <div class="grille">
+    <a class="pc" href="#"><div class="pc-img"><img loading="lazy" src="https://www.maisonpavane.com/cdn/shop/files/chaise-de-bar-cuir-blanc-baudoin-pivotante.jpg?width=700" alt="Chaise de bar Baudoin"><img loading="lazy" src="https://www.maisonpavane.com/cdn/shop/files/achat-chaise-de-bar-blanche-pivotante-et-rembourr_e-en-pu-avec-hauteur-reglable.jpg?width=700" alt=""></div><div class="pc-txt"><div class="pc-ligne"><p class="pc-nom">Baudoin</p><p class="pc-prix">119 €</p></div><p class="pc-desc">Chaise de bar pivotante à vérin, assise 60 à 80 cm</p><p class="pc-avis"><span class="etoiles">★★★★★</span>Pas encore d'avis</p></div></a>
+    <a class="pc" href="#"><div class="pc-img"><img loading="lazy" src="https://www.maisonpavane.com/cdn/shop/files/acheter-chaise-de-bar-lot-de-2-tissu-beige-pieds-metal.jpg?width=700" alt="Chaise de bar Pipo beige"><img loading="lazy" src="https://www.maisonpavane.com/cdn/shop/files/chaise-de-bar-pipo-en-tissu-beige.jpg?width=700" alt=""></div><div class="pc-txt"><div class="pc-ligne"><p class="pc-nom">Pipo</p><p class="pc-prix">139 €</p></div><p class="pc-desc">Lot de 2 chaises d'îlot en tissu beige, assise 65 cm</p><p class="pc-avis"><span class="etoiles">★★★★★</span>Pas encore d'avis</p></div></a>
+    <a class="pc" href="#"><div class="pc-img"><img loading="lazy" src="https://www.maisonpavane.com/cdn/shop/files/2-chaises-de-bar-velours-noir-penelope-65-cm.jpg?width=700" alt="Chaise de bar Pénélope velours noir"><img loading="lazy" src="https://www.maisonpavane.com/cdn/shop/files/chaise-de-bar-peneloppe-en-velours-noir-mi-hauteur-lot-de-2.jpg?width=700" alt=""></div><div class="pc-txt"><div class="pc-ligne"><p class="pc-nom">Pénélope</p><p class="pc-prix">139 €</p></div><p class="pc-desc">Lot de 2 chaises d'îlot en velours noir, assise 65 cm</p><p class="pc-avis"><span class="etoiles">★★★★★</span>Pas encore d'avis</p></div></a>
+    <a class="pc" href="#"><div class="pc-img"><img loading="lazy" src="https://www.maisonpavane.com/cdn/shop/files/ambiance-cuisine-2-chaises-de-bar-terracotta-et-bois-fonce-pieds-metal-noir.jpg?width=700" alt="Chaise d'îlot Jade terracotta"><img loading="lazy" src="https://www.maisonpavane.com/cdn/shop/files/lot-de-2-chaises-ilot-central-jade-velours-cotele-terracotta.jpg?width=700" alt=""></div><div class="pc-txt"><div class="pc-ligne"><p class="pc-nom">Jade</p><p class="pc-prix">149 €</p></div><p class="pc-desc">Lot de 2 chaises d'îlot en velours côtelé terracotta</p><p class="pc-avis"><span class="etoiles">★★★★★</span>Pas encore d'avis</p></div></a>
+  </div>
+</section>
+
+<!-- 04 Le produit en détail -->
+<section id="detail">
+  <div class="sec-tete"><h2 class="t-titre h32">Le produit en détail</h2></div>
+  <div class="detail">
+    <img loading="lazy" src="https://www.maisonpavane.com/cdn/shop/files/chaise-de-bar-mi-hauteur-henrik-marron-65-cm.jpg?width=1000" alt="Schéma coté du tabouret Henrik">
+    <div class="acc">
+      <!-- Les 4 accordéons de La Meute : Caractéristiques ouvert par défaut, puis Garantie, Expédition et retours, Description -->
+      <details open><summary>Caractéristiques</summary><div class="corps"><table>
+        <tr><td>Hauteur d'assise</td><td>65 cm</td></tr>
+        <tr><td>Hauteur totale (haut du dossier)</td><td>88,5 cm</td></tr>
+        <tr><td>Hauteur du dossier au-dessus de l'assise</td><td>26 cm</td></tr>
+        <tr><td>Hauteur du repose-pieds</td><td>21 cm</td></tr>
+        <tr><td>Largeur · profondeur</td><td>40,5 × 42,5 cm</td></tr>
+        <tr><td>Plan conseillé</td><td>87 à 95 cm</td></tr>
+        <tr><td>Revêtement · piètement</td><td>Simili cuir · métal noir</td></tr>
+        <tr><td>Charge admise</td><td><span class="ph">[à confirmer]</span></td></tr>
+        <tr><td>Densité de la mousse</td><td><span class="ph">[à confirmer]</span></td></tr>
+        <tr><td>Entretien</td><td>Éponge humide, savon doux</td></tr>
+      </table></div></details>
+      <details><summary>Garanties</summary><div class="corps"><p>Garantie légale de conformité de 2 ans, en France comme en Belgique.</p><p>Pièces de rechange (assise, patins) : <span class="ph">[disponibilité à confirmer]</span>.</p></div></details>
+      <details><summary>Livraison et retours</summary><div class="corps"><p>Livraison offerte en France et en Belgique. Expédition sous 2 jours ouvrés, puis livraison en 2 à 4 jours. Le colis part de <span class="ph">[pays d'expédition]</span>.</p><p>Vous avez 14 jours après réception pour changer d'avis. Frais de retour : <span class="ph">[à écrire en clair]</span>.</p></div></details>
+      <details><summary>Description</summary><div class="corps"><p>[Description longue : pour qui, pour quel usage (petit-déj, apéro, repas midi et soir), comment il se monte, avec quoi l'assortir.]</p></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- 05 Photos clients — caché au lancement -->
+<section class="cache">
+  <span class="tag-cache">Caché au lancement</span>
+  <div class="ugc-tete"><h2 class="t-titre h30">Chez vous, avec Henrik</h2><div class="fl"><button aria-label="Précédent"><span>‹</span></button><button aria-label="Suivant"><span>›</span></button></div></div>
+  <div class="ugc">
+    <a href="#"><img loading="lazy" src="https://www.maisonpavane.com/cdn/shop/files/001-2456-MA_Tabourets_de_bar_Henrik_frenchie.cristogatin_1.jpg?width=700" alt="Photo client"><span>@votre.cuisine</span></a>
+    <a href="#"><img loading="lazy" src="https://www.maisonpavane.com/cdn/shop/files/001-2456-MA_tabouretsdebar_henrik_lamaison.des2amants_1.jpg?width=700" alt="Photo client"><span>@votre.cuisine</span></a>
+    <a href="#"><img loading="lazy" src="https://www.maisonpavane.com/cdn/shop/files/001-2456-MA_tabouretsdebar_henrik_lamaison.des2amants_3.jpg?width=700" alt="Photo client"><span>@votre.cuisine</span></a>
+    <a href="#"><img loading="lazy" src="https://www.maisonpavane.com/cdn/shop/files/001-2456-MA_tabouretsdebar_henrik_lamaison.des2amants_2.jpg?width=700" alt="Photo client"><span>@votre.cuisine</span></a>
+  </div>
+</section>
+
+<!-- 06 Avis — caché au lancement -->
+<section class="avis-sec cache" id="avis">
+  <span class="tag-cache">Caché au lancement</span>
+  <h2 class="t-titre h32">Ils ont trouvé leur hauteur</h2>
+  <div class="avis-corps">
+    <div class="note-bloc"><b>— /5</b><span class="etoiles" style="font-size:20px">★★★★★</span><p>Note des avis réels, nombre exact</p></div>
+    <div class="avis-cartes">
+      <div class="avis-carte"><span class="etoiles">★★★★★</span><p>Emplacement d'un avis client réel.</p></div>
+      <div class="avis-carte"><span class="etoiles">★★★★★</span><p>Emplacement d'un avis client réel.</p></div>
+      <div class="avis-carte"><span class="etoiles">★★★★★</span><p>Emplacement d'un avis client réel.</p></div>
+      <div class="avis-carte"><span class="etoiles">★★★★★</span><p>Emplacement d'un avis client réel.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 07 FAQ produit (La Meute : paquets de questions par thème) -->
+<section class="faq" id="faq">
+  <h2 class="t-titre h32">Vos questions sur Henrik</h2>
+  <div class="faq-liste">
+    <p class="groupe">Le produit</p>
+    <details><summary>Henrik convient-il à mon îlot ?</summary><p>En 65 cm, il va avec un plan de 87 à 95 cm. Au-delà de 100 cm, prenez la version 75 cm.</p></details>
+    <details><summary>Est-il confortable pour manger dessus tous les jours ?</summary><p>[Réponse à écrire avec les vraies mesures : profondeur d'assise, épaisseur de mousse, dossier, repose-pieds.]</p></details>
+    <details><summary>Peut-on l'utiliser avec des enfants ?</summary><p>[Réponse honnête à écrire : à partir de quel âge, repose-pieds, stabilité.]</p></details>
+    <p class="groupe">Livraison et retour</p>
+    <details><summary>D'où part le colis et quand arrive-t-il ?</summary><p>[Pays d'expédition à écrire.] Expédition sous 2 jours ouvrés, puis livraison en 2 à 4 jours.</p></details>
+    <details><summary>Combien coûte un retour ?</summary><p>[Frais réels à écrire en clair.]</p></details>
+    <p class="groupe">Garantie</p>
+    <details><summary>Que se passe-t-il si une pièce casse ?</summary><p>Garantie légale de conformité de 2 ans. [Disponibilité des pièces de rechange après la garantie à confirmer.]</p></details>
+  </div>
+</section>
+
+<!-- 08 Complétez votre sélection (autres coloris) -->
+<section>
+  <div class="sec-tete"><h2 class="t-titre h32">Complétez votre sélection</h2></div>
+  <div class="grille">
+    <a class="pc" href="#"><div class="pc-img"><img loading="lazy" src="https://www.maisonpavane.com/cdn/shop/files/henrik-chaise-bar-camel-ilot.jpg?width=700" alt="Henrik camel"><img loading="lazy" src="https://www.maisonpavane.com/cdn/shop/files/chaise-de-bar-henrik-en-cuir-synthetique-camel-65-cm.jpg?width=700" alt=""></div><div class="pc-txt"><div class="pc-ligne"><p class="pc-nom">Henrik camel</p><p class="pc-prix">119 €</p></div><p class="pc-desc">Lot de 2, simili cuir camel, assise 65 cm</p><p class="pc-avis"><span class="etoiles">★★★★★</span>Pas encore d'avis</p></div></a>
+    <a class="pc" href="#"><div class="pc-img"><img loading="lazy" src="https://www.maisonpavane.com/cdn/shop/files/chaise-pour-ilot-central-grise-foncee-henrik.jpg?width=700" alt="Henrik gris foncé"><img loading="lazy" src="https://www.maisonpavane.com/cdn/shop/files/chaise-de-bar-henrik-cuir-synthetique-gris-fonce-noir-rdv-deco.jpg?width=700" alt=""></div><div class="pc-txt"><div class="pc-ligne"><p class="pc-nom">Henrik gris</p><p class="pc-prix">119 €</p></div><p class="pc-desc">Lot de 2, simili cuir gris foncé, assise 65 cm</p><p class="pc-avis"><span class="etoiles">★★★★★</span>Pas encore d'avis</p></div></a>
+    <a class="pc" href="#"><div class="pc-img"><img loading="lazy" src="https://www.maisonpavane.com/cdn/shop/files/chaise-de-bar-henrik-marron-75-cm-lot-de-2.jpg?width=700" alt="Henrik 75 cm"><img loading="lazy" src="https://www.maisonpavane.com/cdn/shop/files/chaise-de-bar-henrik-en-cuir-synthetique-marron-75-cm.jpg?width=700" alt=""></div><div class="pc-txt"><div class="pc-ligne"><p class="pc-nom">Henrik 75 cm</p><p class="pc-prix">129 €</p></div><p class="pc-desc">Lot de 2, simili cuir marron, pour bar de 105 cm</p><p class="pc-avis"><span class="etoiles">★★★★★</span>Pas encore d'avis</p></div></a>
+    <a class="pc" href="#"><div class="pc-img"><img loading="lazy" src="https://www.maisonpavane.com/cdn/shop/files/malrik-chaise-marron-effet-veilli_1.jpg?width=700" alt="Henrik marron vieilli"><img loading="lazy" src="https://www.maisonpavane.com/cdn/shop/files/acheter-chaise-vintage-marron-vieilli.jpg?width=700" alt=""></div><div class="pc-txt"><div class="pc-ligne"><p class="pc-nom">Henrik vieilli</p><p class="pc-prix">65 €</p></div><p class="pc-desc">À l'unité, simili cuir marron effet vieilli</p><p class="pc-avis"><span class="etoiles">★★★★★</span>Pas encore d'avis</p></div></a>
+  </div>
+</section>
+
+<!-- 09 Découvrez la collection (MP « Un look parfait ») -->
+<section class="look">
+  <img loading="lazy" src="https://www.maisonpavane.com/cdn/shop/files/2-chaises-en-cuir-synthetique-camel-cuisine-blanche.jpg?width=1200" alt="Deux tabourets Henrik camel dans une cuisine blanche">
+  <div class="txt">
+    <p class="sur">Un îlot assorti</p>
+    <h2 class="t-titre h30">Découvrez la collection Henrik</h2>
+    <div class="mini">
+      <a href="#"><img loading="lazy" src="https://www.maisonpavane.com/cdn/shop/files/chaise-pour-ilot-central-grise-foncee-henrik.jpg?width=400" alt="Henrik gris"><b>Henrik</b><p>Gris foncé · 65 cm</p><b>119 €</b></a>
+      <a href="#"><img loading="lazy" src="https://www.maisonpavane.com/cdn/shop/files/henrik-chaise-bar-camel-ilot.jpg?width=400" alt="Henrik camel"><b>Henrik</b><p>Camel · 65 cm</p><b>119 €</b></a>
+      <a href="#"><img loading="lazy" src="https://www.maisonpavane.com/cdn/shop/files/chaise-de-bar-henrik-marron-75-cm-lot-de-2.jpg?width=400" alt="Henrik 75 cm"><b>Henrik</b><p>Marron · 75 cm</p><b>129 €</b></a>
+    </div>
+    <a class="btn btn-ligne" href="#">Découvrir</a>
+  </div>
+</section>
+</main>
+
+<div class="barre">
+  <div><svg class="ico"><use href="#i-camion"/></svg><span>Livraison offerte<br>France et Belgique</span></div>
+  <div><svg class="ico"><use href="#i-bouclier"/></svg><span>Garantie légale<br>2 ans</span></div>
+  <div><svg class="ico"><use href="#i-casque"/></svg><span>Une vraie personne<br>répond sous 1 jour ouvré</span></div>
+  <div><svg class="ico"><use href="#i-carte"/></svg><span>Paiement sécurisé<br>par carte</span></div>
+</div>
+
+<footer class="pied">
+  <div class="pied-haut">
+    <a class="logo" href="accueil-v2.html"><small>Le</small><b>Tabouret de Bar</b><i>Spécialiste de la hauteur</i></a>
+    <div class="social"><p class="t-titre">Suivez-nous ! #letabouretdebar</p></div>
+    <div class="aide"><a href="#">Besoin d'aide ? Écrivez-nous !</a><div>Une question sur la hauteur ?<b>contact@le-tabouret-de-bar.com</b>Réponse sous 1 jour ouvré</div></div>
+  </div>
+  <div class="pied-bas"><span>Français · © 2026 Le Tabouret de Bar</span><span>Mentions légales · Politique de confidentialité · CGV</span></div>
+</footer>
+
+<!-- Barre d'achat collante (MP) -->
+<div class="collante" id="collante" aria-hidden="true">
+  <img src="https://www.maisonpavane.com/cdn/shop/files/2-tabourets-de-bar-cuir-synthetique-marron-fonce-pieds-noirs.jpg?width=150" alt="">
+  <div><p class="t">Tabouret de bar Henrik, assise 65 cm, simili cuir marron (lot de 2)</p><p class="p" id="prix-collant">119 €</p></div>
+  <button class="btn btn-noir" tabindex="-1">Ajouter au panier</button>
+</div>
+
+<div class="repere">Fiche produit v1 · calquée sur Maison Pavane · photos provisoires · prix fictifs · <span class="ph" style="background:rgba(255,255,255,.2)">[crochets]</span> = à remplir au sourcing</div>
+
+<script>
+// Choix d'options (hauteur, quantité) : un seul bouton actif par groupe, mise à jour des libellés et du prix
+document.querySelectorAll('.choix').forEach(function(g){
+  g.querySelectorAll('button').forEach(function(b){
+    b.addEventListener('click',function(){
+      g.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed','false')});
+      b.setAttribute('aria-pressed','true');
+      if(g.dataset.groupe==='h'){document.getElementById('h-choisie').textContent=b.dataset.v;document.getElementById('h-plan').textContent=b.dataset.plan;}
+      if(g.dataset.groupe==='q'){document.getElementById('q-choisie').textContent=b.dataset.v;document.getElementById('prix-btn').textContent=b.dataset.prix;document.getElementById('prix-collant').textContent=b.dataset.prix;document.getElementById('prix-haut').textContent=b.dataset.prix;}
+    });
+  });
+});
+document.querySelectorAll('.coul button').forEach(function(b){
+  b.addEventListener('click',function(){document.querySelectorAll('.coul button').forEach(function(x){x.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true');document.querySelector('.coul').previousElementSibling.querySelector('b').textContent=b.getAttribute('aria-label');});
+});
+// Barre d'achat collante : visible quand le bouton principal est sorti de l'écran par le haut
+var btn=document.getElementById('btn-ajouter'),bar=document.getElementById('collante');
+// Ordinateur : la barre apparaît une fois le bouton dépassé (MP). Mobile : visible dès l'arrivée tant que le vrai bouton
+// n'est pas à l'écran, pour qu'on puisse acheter sans défiler (La Meute).
+var mobile=window.matchMedia('(max-width:767px)');
+new IntersectionObserver(function(e){var hors=!e[0].isIntersecting&&(mobile.matches||e[0].boundingClientRect.top<0);bar.classList.toggle('visible',hors);bar.setAttribute('aria-hidden',hors?'false':'true');}).observe(btn);
+// Galerie mobile : flèches
+function glisser(s){var g=document.getElementById('galerie');g.scrollBy({left:s*g.clientWidth,behavior:'smooth'});}
+document.querySelectorAll('.vignettes button').forEach(function(v,i){v.addEventListener('click',function(){var g=document.getElementById('galerie');g.scrollTo({left:i*g.clientWidth,behavior:'smooth'});});});
+</script>
+</body>
+</html>
