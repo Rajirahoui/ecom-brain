@@ -6,11 +6,10 @@
       "args": [
         "-y",
         "@playwright/mcp@latest",
-        "--extension"
-      ],
-      "env": {
-        "PLAYWRIGHT_MCP_EXTENSION_TOKEN": "zuFgbXjinogYwntfCtfc4d01S7e1VpPcr41j06mtisI"
-      }
+        "--headless",
+        "--browser",
+        "chrome"
+      ]
     },
     "reactbits": {
       "type": "stdio",

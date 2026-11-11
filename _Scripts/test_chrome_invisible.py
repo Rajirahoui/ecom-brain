@@ -95,6 +95,20 @@ def test_second_appel_reutilise_le_meme_chrome():
         b.fin()
 
 
+def test_ne_touche_jamais_un_processus_qui_n_est_pas_chrome():
+    # Bug du 2026-11-11 : une commande shell dont le TEXTE contenait « Google Chrome »
+    # et « --remote-debugging-port=<port> » etait prise pour le Chrome du port, et tuee.
+    b = Banc()
+    leurre = subprocess.Popen(["perl", "-e", f'$0 = "zsh -c echo Google Chrome --remote-debugging-port={b.port}"; sleep 30'])
+    try:
+        e = lancer("--etat", b.port)
+        assert e.stdout.strip() == "absent", e.stdout
+        lancer("--arreter", b.port)
+        assert leurre.poll() is None, "le leurre a ete tue"
+    finally:
+        leurre.kill()
+
+
 def test_mode_visible_retire_headless_de_la_commande():
     b = Banc()
     r = lancer("--montrer-commande", "--visible", b.port, b.profil)

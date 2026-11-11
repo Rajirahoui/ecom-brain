@@ -44,12 +44,15 @@ done
 PORT="$1"; PROFIL="$2"
 [ -n "$PORT" ] || { echo "usage : chrome_invisible.sh [--visible|--forcer] <port> <dossier-profil>" >&2; exit 1; }
 
-# PID et ligne de commande du processus principal de Chrome sur ce port.
+# PID du processus principal de Chrome sur ce port. La commande doit COMMENCER par
+# le binaire de Chrome : une ligne shell qui contient seulement ce texte (une session
+# Claude, un script) n'est pas Chrome. Bug du 2026-11-11 : elle etait prise pour lui.
 pid_du_port() {
-  ps -eo pid=,command= | awk -v p="--remote-debugging-port=$PORT" '
-    index($0, "Google Chrome") && index($0, "--type=") == 0 {
-      for (i = 2; i <= NF; i++) if ($i == p) { print $1; exit }
-    }'
+  ps -eo pid=,command= | awk -v p="--remote-debugging-port=$PORT" -v b="$CHROME " '{
+    pid = $1; ligne = $0; sub(/^ *[0-9]+ +/, "", ligne)
+    if (index(ligne, b) != 1 || index(ligne, "--type=")) next
+    n = split(ligne, f, " "); for (i = 1; i <= n; i++) if (f[i] == p) { print pid; exit }
+  }'
 }
 
 etat() {
