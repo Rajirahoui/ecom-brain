@@ -40,20 +40,32 @@ for n in range(N):
     jouet = (np.array(Image.open(jo_p)) > 127) if os.path.exists(jo_p) else np.zeros((H, W), bool)
     k = min(2 * n, nb_wan - 1)
     wan = np.array(Image.open(f"{WF}/{k:05d}.png").convert("RGB"))
-    # rouge vif de Wan, hors chien, et seulement près du jouet d'origine (pas de jouet ajouté ailleurs)
+    chien_d = ndi.binary_dilation(chien, iterations=2)
+    # étalonnage : Wan ramené aux couleurs de l'original (régression par canal hors chien et hors jouet)
+    ref_zone = ~chien_d & ~ndi.binary_dilation(jouet, iterations=8) if jouet.any() else ~chien_d
+    orig = np.array(Image.open(f"{EX}/frames-gif/{n:05d}.jpg").convert("RGB")).astype(np.float32)
+    wanf = wan.astype(np.float32)
+    for c in range(3):
+        a_, b_ = np.polyfit(wanf[..., c][ref_zone], orig[..., c][ref_zone], 1)
+        wanf[..., c] = a_ * wanf[..., c] + b_
+    wanf = np.clip(wanf, 0, 255)
+    # rouge vif de Wan, seulement près du jouet d'origine (pas de jouet ajouté ailleurs)
     pres = ndi.binary_dilation(jouet, iterations=25) if jouet.any() else np.zeros_like(jouet)
-    rouge = rouge_vif(wan) & ~ndi.binary_dilation(chien, iterations=2) & pres
-    lab, nl = ndi.label(rouge)
+    rouge_tout = rouge_vif(wan) & pres
+    lab, nl = ndi.label(rouge_tout)
     if nl:
-        tailles = ndi.sum(rouge, lab, range(1, nl + 1))
-        rouge = np.isin(lab, [i + 1 for i, t in enumerate(tailles) if t >= 4])
+        tailles = ndi.sum(rouge_tout, lab, range(1, nl + 1))
+        rouge_tout = np.isin(lab, [i + 1 for i, t in enumerate(tailles) if t >= 4])
+    rouge = rouge_tout & ~chien_d
     zone = doux(jouet | rouge, 4, 1.5)
     garde_chien = doux(chien, 1, 0.8)
-    a = (zone * (1 - garde_chien))[..., None]
-    out = creme * (1 - a) + wan.astype(np.float32) * a
+    # jouet rouge de Wan devant la gueule : affiché même dans le masque du chien
+    zone_chien = doux(rouge_tout & chien_d, 1, 0.7)
+    a = (zone * (1 - garde_chien) + zone_chien * garde_chien)[..., None]
+    out = creme * (1 - a) + wanf * a
     Image.fromarray(np.clip(out + 0.5, 0, 255).astype(np.uint8)).save(f"{AS}/{n:05d}.png")
     Image.fromarray((zone * 255).astype(np.uint8)).save(f"{ZO}/{n:05d}.png")
-    stats.append((n, int(jouet.sum()), int(rouge.sum())))
+    stats.append((n, int(jouet.sum()), int(rouge_tout.sum())))
 
 json.dump(stats, open(f"{TR}/stats-zones.json", "w"))
 durees = json.load(open(f"{EX}/durees.json"))
