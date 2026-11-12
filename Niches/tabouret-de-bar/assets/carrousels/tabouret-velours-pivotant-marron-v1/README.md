@@ -31,7 +31,7 @@ statut: brouillon (non branché sur Shopify)
 | 7 | `07-confort.png` | Le confort | « Pour manger / midi et soir » · « Dossier enveloppant » · « Accoudoirs » · « Repose-pieds » | studio crème |
 | 9 | `09-pivote-360.png` | Le pivot | « Pivote à 360° » · « Manette de hauteur » | même cuisine |
 | 10 | `10-cotes.png` | Les cotes | « Toutes les cotes » + 41 · 51 · 38 · 37 · 53 à 73 · Ø 41 cm | studio crème |
-| 11 | `11-avis-client.png` | Dernière slide : l'avis, au centre, entre les 2 tabourets (le lot de 2) | 5 étoiles · avis de Chirine D. mot pour mot · « Coloris marron, lot de 2 » | même cuisine |
+| 11 | `11-avis-client.png` | Dernière slide : l'avis, au centre, entre les 2 tabourets (le lot de 2) | 5 étoiles · avis de Chirine D. mot pour mot, coupe marquée « […] » · prénom seul | même cuisine |
 
 ### Slide 11 — avis client (2026-11-12, soir)
 
@@ -43,6 +43,10 @@ statut: brouillon (non branché sur Shopify)
   - Carte crème `#F7F5EE` avec une ombre douce, 5 étoiles jaune or.
   - Texte contrôlé en zoom : exact, accents compris.
   - Velours mesuré à 14,5° de teinte, contre 14,2° sur la cover.
+- **Version finale (2026-11-12, 21h55), sur demande de Raji.** Même carte, texte raccourci : « Vraiment très doux et couleur identique aux photos. […] la qualité est là ! très satisfaite ! », signé Chirine D. seul.
+  - La phrase retirée, « Pour le prix, j'étais un peu dubitative mais », parlait du doute sur le prix avant l'achat, pas du produit. La coupe est marquée par « […] » : le reste est bien de la cliente, mot pour mot.
+  - Image fournie par Raji depuis l'app ChatGPT (1254 × 1254). Texte relu : exact, accents compris.
+  - La version précédente (texte complet, avec « Coloris marron, lot de 2 ») est archivée : `archive/11-avis-client--chirine-texte-complet-avec-coloris.png`.
 - **Archive.** Dans `archive/` :
   - la première version, carte posée en Python (`compose_avis.py`) avec des étoiles noires, refusée par Raji ;
   - sa variante en carte blanche ;
