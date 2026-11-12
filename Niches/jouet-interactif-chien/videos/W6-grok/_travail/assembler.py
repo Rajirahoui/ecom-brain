@@ -35,10 +35,11 @@ for s in SEG:
     fr = frames_clip(clip); n = len(fr)
     i0, i1 = s.get("plage", [0, n - 1])
     ka, kb = charge(f"{ICI}/cles/cle-{s['ka']:05d}.png"), charge(f"{ICI}/cles/cle-{s['kb']:05d}.png")
-    g0, g1 = charge(fr[i0]), charge(fr[i1])
+    # géométrie et couleurs de départ mesurées sur l'image 0 du clip (celle qui part de la clé), même si la plage commence plus loin
+    g0, g1 = charge(fr[0]), charge(fr[i1])
     p0, r0 = trouver(g0, ka)
     p1, r1 = trouver(g1, kb, depart=p0)
-    if r1 < 0.5: p1 = p0
+    if r1 < 0.5 or s.get("sans_recalage_fin"): p1 = p0  # fin de plan sur une coupure : pas de glissement vers la clé
     ca, cb = coefs(appliquer(g0, p0), ka), coefs(appliquer(g1, p1), kb)
     journal.append(f"{s['id']}: {n} images, plage {i0}-{i1}, debut corr {r0:.2f}, fin corr {r1:.2f}, "
                    f"decalage fin {np.round(p1 - p0, 2).tolist()}")
@@ -71,6 +72,6 @@ with open(liste, "w") as fh:
     for k in range(N): fh.write(f"file '{AS}/{k:05d}.png'\nduration {DUR[k]/1000:.3f}\n")
     fh.write(f"file '{AS}/{N-1:05d}.png'\n")
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", liste,
-                "-vf", "pad=400:712:0:0,fps=100", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "16",
+                "-vf", "pad=400:712:0:0,fillborders=bottom=1:mode=smear,fps=100", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "16",
                 "-t", f"{sum(DUR)/1000:.2f}", "-movflags", "+faststart", os.path.join(ICI, "../tdl-video-W6-grok.mp4")], check=True)
 print("ok", webp)

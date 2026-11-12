@@ -10,7 +10,7 @@ def grad(img):
 
 def echant(img, p, ys, xs, ordre=1):
     sx, sy, tx, ty = p
-    return ndi.map_coordinates(img, [sy * ys + ty, sx * xs + tx], order=ordre, mode="nearest")
+    return ndi.map_coordinates(img, [sy * ys + ty, sx * xs + tx], order=ordre, mode="mirror")  # W6 : miroir au bord, pas de bande étirée
 
 def trouver(C, S, exclure=None, depart=None):
     h, w = C.shape[:2]

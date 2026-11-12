@@ -1,0 +1,122 @@
+[
+ {
+  "id": "A1",
+  "a": 0,
+  "b": 9,
+  "ka": 0,
+  "kb": 9,
+  "km": 5,
+  "prompt": "Handheld smartphone video, one continuous shot, no cuts, no zoom, no camera rotation, no reframing. The same red long-haired dachshund and the same red ball toy with its thin red rope as in the first frame. @image1 is the exact last frame of this clip. @image2 is the exact frame reached halfway through the clip. Looking down at a gray-blue rug in a sunny living room, the camera pans slowly to the LEFT, following the dog. Start: the red dachshund stands in the middle of the rug in profile, facing left, head low; the red ball lies on the rug just in front of its nose on the left, its thin red rope trailing to the right. The dog walks slowly to the LEFT behind the ball, nose down, and the ball rolls slowly to the left in front of it. Halfway, the tan plush toy appears at the left edge, as in @image2. End: the dog's head over the ball, next to the tan plush toy at the left. The red ball stays a solid round ball at the end of a thin red rope, never stretches, never merges into the rope; the rope stays thin; same red long-haired dachshund, coat entirely red. End exactly on @image1. Real dog, natural fast motion, no morphing, no new objects, no text, no captions.",
+  "clip": "clips/A1.mp4"
+ },
+ {
+  "id": "A2",
+  "a": 9,
+  "b": 19,
+  "ka": 9,
+  "kb": 19,
+  "km": 14,
+  "prompt": "Handheld smartphone video, one continuous shot, no cuts, no zoom, no camera rotation, no reframing. The same red long-haired dachshund and the same red ball toy with its thin red rope as in the first frame. @image1 is the exact last frame of this clip. @image2 is the exact frame reached halfway through the clip. Camera: one small, slow pan to the left over the whole clip, smooth, no swing, no tilt, no zoom; the scene only shifts a little to the right. The person's legs, the rollator wheels and the armchair stay along the top edge of the frame; the brown armchair shows only as a small corner at the very top-left, as in @image1, and never grows or comes down into the frame. The gray-blue rug with its sunlit white patches fills the middle and lower part of the frame the whole time, as in the first frame, @image2 and @image1. The red dachshund stays in profile facing left, nose down against the tan plush toy, tail up and wagging; it only shuffles a few centimetres forward. The red ball lies on the sunlit floor just in front of the plush toy, its thin rope running right under the dog's nose. End: the dog's head against the plush toy, the ball in front of it. The red ball stays a solid round ball at the end of a thin red rope, never stretches, never merges into the rope; the rope stays thin; same red long-haired dachshund, coat entirely red. End exactly on @image1. Real dog, natural fast motion, no morphing, no new objects, no text, no captions.",
+  "clip": "clips/A2.mp4",
+  "essai": 2,
+  "motif": "passe de correction omar v1 : camera partie trop a gauche"
+ },
+ {
+  "id": "A3",
+  "a": 19,
+  "b": 28,
+  "ka": 19,
+  "kb": 28,
+  "km": 24,
+  "dernier": true,
+  "prompt": "Handheld smartphone video, one continuous shot, no cuts, no zoom, no camera rotation, no reframing. The same red long-haired dachshund and the same red ball toy with its thin red rope as in the first frame. @image1 is the exact last frame of this clip. @image2 is the exact frame reached halfway through the clip. The camera keeps panning slowly to the LEFT; the tan plush toy slides toward the center-left. The red dachshund stands in profile next to the tan plush toy, sniffing it, then lifts its head a little and steps slightly back to the right, as in @image2 halfway. The red ball and its thin rope stay on the wood floor at the left of the plush toy. The red ball stays a solid round ball at the end of a thin red rope, never stretches, never merges into the rope; the rope stays thin; same red long-haired dachshund, coat entirely red. End exactly on @image1. Real dog, natural fast motion, no morphing, no new objects, no text, no captions.",
+  "clip": "clips/A3.mp4",
+  "sans_recalage_fin": true
+ },
+ {
+  "id": "B1a",
+  "a": 29,
+  "b": 32,
+  "ka": 29,
+  "kb": 32,
+  "prompt": "Handheld smartphone video, one continuous shot, no cuts, no zoom, no camera rotation, no reframing. The same red long-haired dachshund and the same red ball toy with its thin red rope as in the first frame. @image1 is the exact last frame of this clip. Camera still. Start: the red dachshund in a low lunge toward the red ball in the middle of the rug, as in the first frame. At once the dog springs BACK, up and to the RIGHT, away from the ball, without touching it. End: the dog crouched at the right edge of the frame, only its head and front visible, facing left toward the ball, exactly @image1. The red ball stays in the middle of the rug, its thin rope looping beside it. The red ball stays fully visible, never in the dog's mouth, never hidden under its head; the tail stays attached to the body, no loose tufts of fur. The red ball stays a solid round ball at the end of a thin red rope, never stretches, never merges into the rope; the rope stays thin; same red long-haired dachshund, coat entirely red. End exactly on @image1. Real dog, natural fast motion, no morphing, no new objects, no text, no captions.",
+  "clip": "clips/B1a.mp4",
+  "essai": 1,
+  "motif": "passe de correction omar v1 : B1 coupe en deux (chien avancait au lieu de reculer)"
+ },
+ {
+  "id": "B1b",
+  "a": 32,
+  "b": 36,
+  "ka": 32,
+  "kb": 36,
+  "prompt": "Handheld smartphone video, one continuous shot, no cuts, no zoom, no camera rotation, no reframing. The same red long-haired dachshund and the same red ball toy with its thin red rope as in the first frame. @image1 is the exact last frame of this clip. Camera still. The red dachshund stays crouched at the right edge of the frame, only its head and front visible, facing left; it never steps toward the ball and never gets bigger. The red ball rolls slowly up and slightly right on the rug, its thin rope rising into a standing loop above it. End: the ball in the upper middle of the rug with its rope loop above it, the dog's head at the right edge, exactly @image1. The red ball stays fully visible, never in the dog's mouth, never hidden under its head; the tail stays attached to the body, no loose tufts of fur. The red ball stays a solid round ball at the end of a thin red rope, never stretches, never merges into the rope; the rope stays thin; same red long-haired dachshund, coat entirely red. End exactly on @image1. Real dog, natural fast motion, no morphing, no new objects, no text, no captions.",
+  "clip": "clips/B1b.mp4",
+  "essai": 1,
+  "motif": "passe de correction omar v1 : B1 coupe en deux"
+ },
+ {
+  "id": "B2",
+  "a": 36,
+  "b": 43,
+  "ka": 36,
+  "kb": 43,
+  "km": 39,
+  "prompt": "Handheld smartphone video, one continuous shot, no cuts, no zoom, no camera rotation, no reframing. The same red long-haired dachshund and the same red ball toy with its thin red rope as in the first frame. @image1 is the exact last frame of this clip. @image2 is the exact frame reached halfway through the clip. Camera almost still, only a slight handheld drift to the right. Start: the red dachshund crouches at the right edge, head facing left toward the red ball in the upper middle of the rug. The ball rolls to the RIGHT toward the dog, its thin rope trailing to its left; the dog opens its mouth toward the ball, as in @image2 halfway, then dips its head down over the rope. End: the dog's head down at the right edge, the thin rope under its muzzle. The red ball stays a solid round ball at the end of a thin red rope, never stretches, never merges into the rope; the rope stays thin; same red long-haired dachshund, coat entirely red. End exactly on @image1. Real dog, natural fast motion, no morphing, no new objects, no text, no captions.",
+  "clip": "clips/B2.mp4"
+ },
+ {
+  "id": "B3a",
+  "a": 43,
+  "b": 46,
+  "ka": 43,
+  "kb": 46,
+  "prompt": "Handheld smartphone video, one continuous shot, no cuts, no zoom, no camera rotation, no reframing. The same red long-haired dachshund and the same red ball toy with its thin red rope as in the first frame. @image1 is the exact last frame of this clip. Camera almost still. The red dachshund stays at the right edge of the frame the whole time; it never comes toward the center or the camera and never gets bigger. Start: its head down over the thin rope. It nips at the red ball, then lifts its head up and to the right. End: the dog crouched in the upper right looking down at the ball, which lies on the rug just left of its front paws, its thin rope trailing to the lower left, exactly @image1. The red ball stays fully visible, never in the dog's mouth, never hidden under its head; the tail stays attached to the body, no loose tufts of fur. The red ball stays a solid round ball at the end of a thin red rope, never stretches, never merges into the rope; the rope stays thin; same red long-haired dachshund, coat entirely red. End exactly on @image1. Real dog, natural fast motion, no morphing, no new objects, no text, no captions.",
+  "clip": "clips/B3a.mp4",
+  "essai": 1,
+  "motif": "passe de correction omar v1 : B3 coupe en deux (chien trop gros, balle cachee)"
+ },
+ {
+  "id": "B3b",
+  "a": 46,
+  "b": 49,
+  "ka": 46,
+  "kb": 49,
+  "dernier": true,
+  "prompt": "Handheld smartphone video, one continuous shot, no cuts, no zoom, no camera rotation, no reframing. The same red long-haired dachshund and the same red ball toy with its thin red rope as in the first frame. @image1 is the exact last frame of this clip. Camera almost still. Start: the red dachshund crouched in the upper right, the red ball on the rug just left of its front paws. The dog backs away up into the top-right corner, getting smaller, until only its head and front paws show; the ball rolls a little up and to the right after it, its thin rope trailing to the lower left. The dog never comes toward the center or the camera. The red ball stays fully visible, never in the dog's mouth, never hidden under its head; the tail stays attached to the body, no loose tufts of fur. The red ball stays a solid round ball at the end of a thin red rope, never stretches, never merges into the rope; the rope stays thin; same red long-haired dachshund, coat entirely red. End exactly on @image1. Real dog, natural fast motion, no morphing, no new objects, no text, no captions.",
+  "clip": "clips/B3b.mp4",
+  "essai": 1,
+  "motif": "passe de correction omar v1 : B3 coupe en deux"
+ },
+ {
+  "id": "C1",
+  "a": 50,
+  "b": 57,
+  "ka": 50,
+  "kb": 29,
+  "km": 53,
+  "prompt": "Handheld smartphone video, one continuous shot, no cuts, no zoom, no camera rotation, no reframing. The same red long-haired dachshund and the same red ball toy with its thin red rope as in the first frame. @image1 is the exact last frame of this clip. @image2 is the exact frame reached halfway through the clip. Camera almost still, only a slight handheld drift. Start: the red dachshund peeks in from the right edge, head low, looking at the red ball lying on the rug just left of it, its thin rope making a loop to the right. The ball rolls slowly to the LEFT toward the middle of the rug; the dog steps in from the right after it, head down, as in @image2 halfway, then lunges at it with its long ears flying. End: the dog's body in the right half of the frame, head low over the ball in the middle of the rug. The red ball stays a solid round ball at the end of a thin red rope, never stretches, never merges into the rope; the rope stays thin; same red long-haired dachshund, coat entirely red. End exactly on @image1. Real dog, natural fast motion, no morphing, no new objects, no text, no captions.",
+  "clip": "clips/C1.mp4"
+ },
+ {
+  "id": "C2",
+  "a": 77,
+  "b": 82,
+  "ka": 49,
+  "kb": 82,
+  "km": 80,
+  "dernier": true,
+  "prompt": "Handheld smartphone video, one continuous shot, no cuts, no zoom, no camera rotation, no reframing. The same red long-haired dachshund and the same red ball toy with its thin red rope as in the first frame. @image1 is the exact last frame of this clip. @image2 is the exact frame reached halfway through the clip. The camera pans slowly and steadily up and to the right, no jump. Start exactly as the first frame: the red dachshund crouched at the upper right, the red ball on the rug just below-left of its head, its thin rope trailing to the lower left. From the very first frame the ball stays in the right part of the rug close to the dog and only rolls a little up and to the right after it; it never jumps toward the center or the left. The dog backs away toward the top-right corner until only its head and front paws show, as in @image2. The rope stays a thin round cord hanging down-left from the ball, never a flat ribbon, never a bow or a double loop; the ball stays round, never squashed. The red ball stays a solid round ball at the end of a thin red rope, never stretches, never merges into the rope; the rope stays thin; same red long-haired dachshund, coat entirely red. End exactly on @image1. Real dog, natural fast motion, no morphing, no new objects, no text, no captions.",
+  "clip": "clips/C2.mp4",
+  "essai": 2,
+  "motif": "passe de correction omar v1 : balle qui saute au centre, corde en ruban",
+  "force": {
+   "78": 1,
+   "79": 13,
+   "80": 16,
+   "81": 20,
+   "82": 24
+  },
+  "note": "essai 2 : images 2-12 du clip = chien qui revient au centre + bout de corde parasite en bas a gauche ; on saute ces images"
+ }
+]

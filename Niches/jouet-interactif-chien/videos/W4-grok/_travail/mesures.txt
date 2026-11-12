@@ -1,0 +1,19 @@
+ecart image->image (moyenne) hors raccords et coupures : nous 8.2 / GIF 7.3
+raccord 9 : nous 8.0 / GIF 4.8
+raccord 18 : nous 10.4 / GIF 5.1
+raccord 27 : nous 10.1 / GIF 5.4
+raccord 45 : nous 8.6 / GIF 5.6
+raccord 54 : nous 7.8 / GIF 4.5
+raccord 86 : nous 9.8 / GIF 12.7
+raccord 94 : nous 26.5 / GIF 14.8
+raccord 112 : nous 10.5 / GIF 9.9
+raccord 122 : nous 8.7 / GIF 8.3
+raccord 141 : nous 11.6 / GIF 5.9
+raccord 150 : nous 9.6 / GIF 6.2
+coupure 37 (voulue) : nous 29.0 / GIF 29.3
+coupure 63 (voulue) : nous 53.3 / GIF 50.3
+coupure 78 (voulue) : nous 37.8 / GIF 34.8
+coupure 103 (voulue) : nous 44.1 / GIF 45.7
+coupure 134 (voulue) : nous 21.6 / GIF 21.1
+6 plus gros sauts (nous - GIF) : img 94 +11.7, img 100 +10.5, img 97 +9.2, img 135 +8.5, img 101 +6.4, img 139 +6.0
+TEXTE : blanc pur dans la zone pastille, max sur 161 images 0.85 % (img 54), GIF 56.7 %
