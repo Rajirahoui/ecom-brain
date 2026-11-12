@@ -49,4 +49,11 @@ tags: [ecom, niche]
     - accordéons en cartes juste sous la réassurance ;
     - retirés : « Poser une question », « Le produit en détail », les avis, « Complétez votre sélection » et « Découvrez la collection ».
   - 2026-11-12 — **Puces réécrites** depuis le persona : hauteur, tenue, confort pour manger, montage, dans cet ordre. Chiffre en tête, mots du client, une ligne chacune sur mobile (vérifié à 360 et 390 px). La puce 1 suit le choix 65/75 cm. Texte, sources et variantes : `Copy.md`. **Plan du carrousel en dix images** (leçon 12 de Ramzi, ordre des puces de Mimine, recette du vault, 42 photos concurrentes analysées) : `Carrousel — plan fiche type (2026-11-12).md`. Planches d'analyse dans `refs/galeries-concurrents/`. Décision ouverte pour Raji : cover fond blanc ou scène d'îlot.
+  - 2026-11-12, la nuit — **Premier carrousel produit livré** : `assets/carrousels/tabouret-velours-pivotant-marron-v1/`, 10 images.
+    - **Produit :** tabouret velours pivotant marron, Temu `601101906944196`. Fiche et photos dans `refs/temu-601101906944196/`.
+    - **Fabrication :** dans l'app ChatGPT de bureau, onglet Chat, « Créer une image », une seule conversation, à la demande de Raji. Pilote : `_Scripts/chatgpt_app_windows.ps1`.
+    - **Cotes :** valeurs du fournisseur, pas de mesure sur échantillon. 150 kg ; assise de 53 à 73 cm ; pivot à 360° ; assise 41 × 38 cm, 51 cm accoudoirs compris ; dossier 37 cm ; socle Ø 41 cm.
+    - **Décor :** un seul logement Houzz, dont les droits restent à trancher.
+    - **Coloris :** le marron n'est vendu qu'en lot de 4 chez le fournisseur.
+    - **Puces de `Copy.md` :** à réaligner sur ce modèle (hauteur réglable, 150 kg, manger midi et soir, pivot).
   - **Logo et pied de page communs aux deux pages** : logo en 3 étages sur le modèle de Maison Pavane (« LE » / « Tabouret » en Gloock / « DE BAR ») ; pied de page sur le modèle de harnais-chien-expert.fr, en palette A. Les `[crochets]` sont à remplir au sourcing : éco-participation, charge admise, mousse, pays d'expédition, frais de retour, pièces de rechange.

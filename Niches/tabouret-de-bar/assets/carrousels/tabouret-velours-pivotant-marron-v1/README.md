@@ -49,6 +49,17 @@ Images refaites :
 | 04 | Des jambes sans corps sous le plan | Refaite avec l'homme vu de dos. Raji accepte qu'on voie sa tête de dos. |
 | 02 | Buste blanc et verre à pied sur l'étagère (§ 14 de la recette) | Retouché localement : l'app n'a pas renvoyé d'image corrigée. Seule la zone de l'étagère est touchée. |
 
+### Deuxième passe, sur retour de Raji (soir du 2026-11-12)
+
+| Slide | Retour ou défaut | Ce qui a été fait |
+|---|---|---|
+| 04 | Tête coupée, ça fait bizarre | Refaite avec la tête entière vue de dos |
+| 04 | Trop proche de la slide 2 : même angle, petit-déjeuner, tabourets orangés | Refaite en déjeuner : pâtes, eau, salade, angle trois-quarts arrière plus serré, velours chocolat |
+| 07, 09, 10 | Tabouret infidèle (assise trop ronde, dossier trop bas) | Refaites en joignant la cover et la photo fournisseur, avec un verrou de forme : dossier large aux coins arrondis, accoudoirs qui redescendent, grands losanges, pied fin. Comparaison côte à côte avec le fournisseur : conforme. |
+| 02 | Velours trop orange au soleil (teinte 19°, saturation 0,72 ; fournisseur 13°, 0,44) | Correction locale de couleur sur les tabourets seulement (−22 % de saturation, −4° de teinte), sans artefact |
+
+Contrôle final : 10 PNG en 1254 × 1254, 10 hash distincts. Les zooms sur les étagères ne montrent aucun buste, aucune figure ni aucun verre à vin. Planche : `planche-contact.jpg`.
+
 ## Écarts au plan de la fiche type
 
 `Carrousel — plan fiche type (2026-11-12).md` visait un tabouret en simili cuir à quatre pieds. Pour celui-ci :

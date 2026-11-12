@@ -163,3 +163,131 @@ PRODUCT: exactly the same brown velvet bar stools as the cover you just generate
 Square 1:1. No logo, no watermark.
 ```
 
+## 04c
+
+Pièces jointes : `01-cover-fond-blanc.png` (cover validée) et `refs/temu-601101906944196/galerie/01-duo-marron-fond-blanc.jpg`
+
+```text
+Génère une image : refais la slide 4 (le déjeuner). Même cuisine, même lumière, mêmes 3 tabourets, même homme assis sur celui du milieu, vu de dos en trois-quarts. Cette fois on voit TOUTE SA TÊTE de dos : cheveux courts bruns, nuque, oreilles, cadrage un peu plus large en haut pour qu'il ne soit pas coupé. Son visage reste invisible car il est de dos. Corps entier et crédible, pieds sur le repose-pieds. Une seule personne, aucune femme, aucun texte. Carré 1:1.
+
+THE STOOL MUST BE EXACTLY THE ONE OF THE TWO ATTACHED PHOTOS — copy its shape, do not invent:
+- backrest wide, with a nearly straight top edge and rounded corners, as wide as the armrests;
+- the two armrests start from the sides of the backrest, run almost horizontally, then curve down to the front edge of the seat with a rounded end;
+- diamond quilting with LARGE diamonds (about 6 cm) inside the backrest and on the armrests; thick plain velvet seat cushion with a straight front edge;
+- warm chocolate-brown velvet, same colour as the photos;
+- one SLIM matte black gas-lift column, a short black lever with a rubber end sticking out sideways under the seat, one round black tubular footrest ring fixed to the column by a small bracket, a wide flat round matte black disc base;
+- same proportions: backrest about 37 cm above the seat, seat 41 cm wide, 51 cm wide with the armrests.
+```
+
+## 04d
+
+Pièces jointes : `01-cover-fond-blanc.png` (cover validée) et `refs/temu-601101906944196/galerie/01-duo-marron-fond-blanc.jpg`
+
+```text
+Génère une image : nouvelle version de la slide 4 (le déjeuner). Elle doit être nettement DIFFÉRENTE de la slide 2 (petit-déjeuner vu de loin) :
+- moment : midi. Sur le plan, une assiette de pâtes, une fourchette, un verre d'eau, une petite salade. AUCUN élément de petit-déjeuner : pas de jus d'orange, pas de pain, pas de bol de céréales, pas de viennoiseries.
+- angle : vue de trois-quarts arrière prise depuis le bout droit de l'îlot, plus serrée, à hauteur de hanche. On voit 2 tabourets entiers et l'amorce d'un 3e.
+- personne : le même homme, vu de dos, tête entière visible de dos (cheveux courts bruns, nuque), visage invisible. Pull bleu marine uni, jean, baskets blanches. Il est assis bien au fond de l'assise, dos contre le dossier matelassé, avant-bras sur le plan, les deux pieds sur le repose-pieds rond. Corps entier, continu, proportions justes.
+- même cuisine : façades blanches laquées sans poignées, crédence anthracite, plan d'îlot en stratifié chêne clair, parquet chêne.
+- lumière de midi douce et neutre venue de la gauche, sans soleil rasant orangé.
+- couleur : velours marron chocolat EXACTEMENT comme la cover jointe, pas orange, pas cognac.
+
+THE STOOL MUST BE EXACTLY THE ONE OF THE TWO ATTACHED PHOTOS — copy its shape, do not invent:
+- backrest wide, with a nearly straight top edge and rounded corners, as wide as the armrests;
+- the two armrests start from the sides of the backrest, run almost horizontally, then curve down to the front edge of the seat with a rounded end;
+- diamond quilting with LARGE diamonds (about 6 cm) inside the backrest and on the armrests; thick plain velvet seat cushion with a straight front edge;
+- warm chocolate-brown velvet, same colour as the photos;
+- one SLIM matte black gas-lift column, a short black lever with a rubber end sticking out sideways under the seat, one round black tubular footrest ring fixed to the column by a small bracket, a wide flat round matte black disc base;
+- same proportions: backrest about 37 cm above the seat, seat 41 cm wide, 51 cm wide with the armrests.
+
+Interior only, curtains closed, nothing outside visible. No woman, no face, no logo, no text, no wine glass, no figurine. Real photograph, slight grain. Square 1:1.
+```
+
+## 07b
+
+Pièces jointes : `01-cover-fond-blanc.png` (cover validée) et `refs/temu-601101906944196/galerie/01-duo-marron-fond-blanc.jpg`
+
+```text
+Génère une image : refais la slide 7. Même mise en page, même mur crème et même parquet, mêmes textes EXACTS : titre « Pour manger / midi et soir » ; annotations « Dossier enveloppant », « Accoudoirs », « Repose-pieds ». Un seul tabouret de trois-quarts face, entier. Le tabouret de la version précédente n'était pas fidèle : corrige-le.
+
+THE STOOL MUST BE EXACTLY THE ONE OF THE TWO ATTACHED PHOTOS — copy its shape, do not invent:
+- backrest wide, with a nearly straight top edge and rounded corners, as wide as the armrests;
+- the two armrests start from the sides of the backrest, run almost horizontally, then curve down to the front edge of the seat with a rounded end;
+- diamond quilting with LARGE diamonds (about 6 cm) inside the backrest and on the armrests; thick plain velvet seat cushion with a straight front edge;
+- warm chocolate-brown velvet, same colour as the photos;
+- one SLIM matte black gas-lift column, a short black lever with a rubber end sticking out sideways under the seat, one round black tubular footrest ring fixed to the column by a small bracket, a wide flat round matte black disc base;
+- same proportions: backrest about 37 cm above the seat, seat 41 cm wide, 51 cm wide with the armrests.
+```
+
+## 09b
+
+Pièces jointes : `01-cover-fond-blanc.png` (cover validée) et `refs/temu-601101906944196/galerie/01-duo-marron-fond-blanc.jpg`
+
+```text
+Génère une image : refais la slide 9. Même cuisine floue en fond, même texte EXACT : titre « Pivote à 360° » et annotation « Manette de hauteur » ; même flèche circulaire fine autour de l'assise ; une main d'homme sur la manette sous l'assise. Le tabouret de la version précédente n'était pas fidèle (assise trop ronde, dossier trop bas) : corrige-le.
+
+THE STOOL MUST BE EXACTLY THE ONE OF THE TWO ATTACHED PHOTOS — copy its shape, do not invent:
+- backrest wide, with a nearly straight top edge and rounded corners, as wide as the armrests;
+- the two armrests start from the sides of the backrest, run almost horizontally, then curve down to the front edge of the seat with a rounded end;
+- diamond quilting with LARGE diamonds (about 6 cm) inside the backrest and on the armrests; thick plain velvet seat cushion with a straight front edge;
+- warm chocolate-brown velvet, same colour as the photos;
+- one SLIM matte black gas-lift column, a short black lever with a rubber end sticking out sideways under the seat, one round black tubular footrest ring fixed to the column by a small bracket, a wide flat round matte black disc base;
+- same proportions: backrest about 37 cm above the seat, seat 41 cm wide, 51 cm wide with the armrests.
+```
+
+## 10b
+
+Pièces jointes : `01-cover-fond-blanc.png` (cover validée) et `refs/temu-601101906944196/galerie/01-duo-marron-fond-blanc.jpg`
+
+```text
+Génère une image : refais la slide 10 (planche de cotes). Même fond crème uni, même titre « Toutes les cotes », mêmes valeurs et seulement celles-ci : 51 cm (largeur avec accoudoirs, vue de face), 41 cm (largeur d'assise, vue de face), 38 cm (profondeur d'assise, vue de profil), 37 cm (hauteur du dossier au-dessus de l'assise, vue de profil), 53 à 73 cm (hauteur d'assise, du sol à l'assise), Ø 41 cm (socle). Un tabouret de face et un de profil, même échelle. Les tabourets de la version précédente n'étaient pas fidèles : corrige-les.
+
+THE STOOL MUST BE EXACTLY THE ONE OF THE TWO ATTACHED PHOTOS — copy its shape, do not invent:
+- backrest wide, with a nearly straight top edge and rounded corners, as wide as the armrests;
+- the two armrests start from the sides of the backrest, run almost horizontally, then curve down to the front edge of the seat with a rounded end;
+- diamond quilting with LARGE diamonds (about 6 cm) inside the backrest and on the armrests; thick plain velvet seat cushion with a straight front edge;
+- warm chocolate-brown velvet, same colour as the photos;
+- one SLIM matte black gas-lift column, a short black lever with a rubber end sticking out sideways under the seat, one round black tubular footrest ring fixed to the column by a small bracket, a wide flat round matte black disc base;
+- same proportions: backrest about 37 cm above the seat, seat 41 cm wide, 51 cm wide with the armrests.
+```
+
+## 02b
+
+```text
+Génère une image : garde exactement cette dernière image (les 4 tabourets au petit-déjeuner), avec une seule retouche sur l'étagère du fond : remplace le buste blanc par un vase en céramique blanc uni, et le verre à pied à côté par une petite plante en pot. Aucune figure humaine, aucun verre à pied. Rien d'autre ne change : cadrage, lumière, tabourets, table. Carré 1:1.```
+
+## 03b
+
+```text
+Celle-ci a repris la composition de la slide précédente (petit-déjeuner, deux tabourets de dos). Ce n'est pas ce que je demande. Refais complètement différemment :
+
+Same kitchen as slide 2 (the attached photo). ONE of our stools in pure side profile, standing at the island, seat about 25 to 30 cm below the worktop. A thin vertical double arrow along the gas-lift column shows the height adjustment.
+Text, exactly, top left, two lines:
+« Assise de 53 à 73 cm
+pour un plan de 80 à 100 cm »
+TYPOGRAPHY: titles in a classic serif with sharp serifs (Gloock / Young Serif style), regular weight, each title line about 9 % of the image height; labels in a clean sans serif (DM Sans style), with a small dot on the part and a thin straight line to the word. Black #171717 on light areas, left aligned, at least 6 % margin, no frame, no banner, no shadow. Exact French spelling and accents, no other word.
+
+PRODUCT: exactly the same brown velvet bar stools as the cover you just generated (and the supplier photos above): warm chocolate-brown velvet, rounded bucket shell with armrests, diamond quilting inside and outside, plain velvet seat, one matte black gas-lift column with a black lever under the seat, one round black footrest ring, a flat round matte black disc base. Do not redesign or recolour anything.
+
+RULES: real photograph, not a render, slight grain, light with a coherent source. Interior only: every window or glazed door is covered by a closed curtain or opaque sheer, nothing outside visible, no rooftops, no sky. No human figure in any frame, poster or figurine. No wine glass, no bottle of alcohol. No woman, no visible face. No logo, no brand, no watermark, no stray text. Square 1:1.
+
+No breakfast, no tableware: the worktop is almost empty. The stool is seen strictly from the side, the island edge visible, and the French text MUST appear exactly as written.
+```
+
+## 03c
+
+```text
+Génère une image : reprends exactement l'image de la slide 3 (le tabouret de profil devant l'îlot, titre « Assise de 53 à 73 cm / pour un plan de 80 à 100 cm »), avec une seule correction : garde seulement le titre en haut et la flèche verticale le long du vérin. Supprime toutes les autres annotations (« Dossier matelassé », « Réglage de la hauteur », « Repose-pieds », « Base stable ») et le texte à côté de la flèche. Même cadrage, même lumière, même tabouret. Carré 1:1.
+```
+
+## 04b
+
+```text
+Génère une image : la slide 4 ne va pas. On ne voit que des jambes qui sortent de sous le plan, sans corps crédible, et la cuisine n'est plus la même. Refais-la complètement :
+
+Same kitchen as slides 2 and 3: white gloss cabinets without handles, dark grey splashback, light oak laminate island, oak parquet, pendant lamps. EXACTLY THREE of our brown velvet stools in a row at the island.
+One adult man sits on the middle stool, seen from BEHIND at a three-quarter angle: we see his whole back, his shoulders and arms resting on the worktop, his seat on the stool, his legs and his white sneakers on the round footrest ring. The top of the frame cuts just above his shoulders, so his head is out of frame. Plain navy sweater, dark jeans. A real, complete, continuous human body with correct proportions: hips on the seat, knees bent under the worktop overhang.
+On the worktop in front of him: a plate of pasta and a glass of water. The two other stools are empty.
+Midday daylight from off-frame left. Real photograph, slight grain. One man only, no woman, no face. Interior only, curtains closed. No logo, no text. Square 1:1.
+```
+
