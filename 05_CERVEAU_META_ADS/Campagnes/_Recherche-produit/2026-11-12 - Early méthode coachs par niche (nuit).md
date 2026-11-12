@@ -48,4 +48,7 @@ statut: en cours (nuit du 12 au 13/11)
   - kavels.se (châle chauffant USB + chausse-pied magnétique, SE/NO) : 61 actives depuis le 11/10, deux produits → petit ;
   - vitrez-cz.com (robot aspirateur) : pubs depuis le 08/11 ⏳ ; inia-suomi.com, loftino.pl : 4 et 8 au compteur, 0 lue ; friskby.com : 0 → ❌.
 - Meta : 42/50 (heure 23h17-00h17).
-Prochaine passe : vues PÉPITES DE LA SEMAINE (shopPreset weekly-gems) et PLUS FORTES CROISSANCES (top-scaling) × niches d'objets, puis « Ads actives moyenne 7 j » (adsTimePeriod last7d) × créées depuis le 14/08.
+### 13/11 00h40 — Passe C-8 « VUES » Pépites de la semaine (weekly-gems), Plus fortes croissances (top-scaling), Pics publicitaires (highest-weekly-ad-count) × niches d'objets et Bébé × ≤ 15 fiches
+- Relevé `early-travail/coach-vues.json` (89 + 7 + 288 + 33 + 288 + 95 boutiques) : **toutes déjà vues** ; objets restants = karuya.com (friteuse, 15 ads TT), resteva (oreiller, Égypte, local) → rien pour Meta.
+- Constat : sur les niches d'objets, les passes départ / ouverture / resserrage / langues / vues de cette nuit retombent sur des boutiques déjà examinées par les balayages des 4-11/11 ; les nouveautés de la nuit (getsofthour, kokoon, sona ring, kidream) sont sorties du DÉPART par niche et de l'OUVERTURE 2 (courbe repartie de zéro).
+Prochaine passe : nouveaux signaux v3 jamais utilisés — CA estimé ≥ 30 k$/mois (minMonthlySales) × créées depuis le 14/08 × ≤ 10 fiches × niches d'objets ; puis unités vendues ≥ 1 000/mois ; puis réseaux sociaux TikTok × créées depuis le 14/08 ; puis pixel TikTok / AppLovin × créées depuis le 14/08 (petit nombre de pubs Meta, la vente vient d'ailleurs).
