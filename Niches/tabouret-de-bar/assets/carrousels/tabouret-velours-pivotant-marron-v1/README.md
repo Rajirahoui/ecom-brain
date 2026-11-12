@@ -38,11 +38,16 @@ statut: brouillon (non branché sur Shopify)
 - **L'avis est réel et reproduit mot pour mot.** Il vient de `raw/avis-temu-601101906944196-2026-11-12/avis.json` : Chirine Desmit, Belgique, 5★, 1er octobre 2025, achat « Brown / 2pcs ».
 - **Le texte proposé par Raji n'a pas été utilisé.** Il était signé « Marie M. », mais ChatGPT l'avait rédigé en fondant trois avis : Marie Martin (qui a acheté le coloris gris), Beatrice Lopee et Chirine Desmit. Afficher un avis recomposé sous un nom est une pratique commerciale trompeuse, sur la liste noire de la directive Omnibus.
 - **Provenance à déclarer avant la mise en ligne.** C'est l'avis d'une acheteuse du même modèle chez le fournisseur, pas d'une cliente de la boutique. La fiche doit donc dire d'où il vient et comment il a été contrôlé (Code de la consommation, art. L.111-7-2). La décision appartient à Raji : au lancement, les avis importés avaient été écartés.
-- **Fabrication.** Le fond, avec 2 tabourets et aucun texte, a été fait dans l'app ChatGPT, onglet Chat. La carte a été posée ensuite par `compose_avis.py`, avec les vraies polices du site :
-  - Gloock pour la citation, DM Sans pour la signature ;
-  - fond crème `#F2F1E7`, texte et étoiles `#171717` ;
-  - velours corrigé sur les coques seules : −2° de teinte, −8 % de saturation. Mesure médiane : cover 14,2°, fond 16,2° avant correction.
-- **Archive.** Le fond brut, le premier fond (tabouret de droite trop central) et la variante en carte blanche sont dans `archive/`.
+- **Fabrication (version retenue).** L'image entière vient de l'app ChatGPT, onglet Chat, carte d'avis comprise : c'est la demande de Raji, « l'avis en même temps sur ChatGPT, étoiles jaunes, fond pro ». Prompt `11c`.
+  - Le fond brut a été joint pour verrouiller la scène.
+  - Carte crème `#F7F5EE` avec une ombre douce, 5 étoiles jaune or.
+  - Texte contrôlé en zoom : exact, accents compris.
+  - Velours mesuré à 14,5° de teinte, contre 14,2° sur la cover.
+- **Archive.** Dans `archive/` :
+  - la première version, carte posée en Python (`compose_avis.py`) avec des étoiles noires, refusée par Raji ;
+  - sa variante en carte blanche ;
+  - le fond brut ;
+  - le premier fond, où le tabouret de droite était trop central.
 
 ## Contrôle du 2026-11-12
 

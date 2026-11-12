@@ -430,3 +430,25 @@ Le tabouret reste identique à la cover et à la photo fournisseur : dossier lar
 
 No person, no hand, no logo, no text, no letters, no stars, no card. Real photograph, slight grain. Square 1:1.
 ```
+## 11c — avis client, RETENUE (carte générée dans l'app, étoiles jaunes)
+
+Pièce jointe : `archive/11-avis-client--fond-brut-app.png`. Demande de Raji : avis fait dans ChatGPT, étoiles jaunes, fond de carte pro. Texte contrôlé en zoom : exact. Velours 14,5° (cover 14,2°).
+
+```text
+Génère une image : reprends EXACTEMENT la photo jointe (la cuisine avec les 2 tabourets en velours marron, un à gauche, un à droite). Ne change rien à la photo : même cadrage, mêmes tabourets, même lumière, même couleur. Ajoute seulement, AU CENTRE de l'image, entre les deux tabourets, une carte d'avis client professionnelle, comme sur la fiche produit d'une marque de mobilier haut de gamme.
+
+LA CARTE :
+- rectangle vertical aux coins légèrement arrondis, fond blanc cassé crème (#F7F5EE), ombre portée douce et diffuse qui la détache de la photo, aucune bordure épaisse ;
+- elle tient entre les deux tabourets SANS toucher ni cacher aucun tabouret (environ 34 % de la largeur de l'image, centrée horizontalement et verticalement) ;
+- marges intérieures généreuses, tout est centré.
+
+CONTENU DE LA CARTE, de haut en bas, textes EXACTS, rien d'autre :
+1. cinq étoiles pleines JAUNE OR (#F5B301), alignées, bien nettes ;
+2. la citation, en serif classique élégant (style Gloock), noir #171717, sur 6 ou 7 lignes :
+« Vraiment très doux et couleur identique aux photos. Pour le prix, j'étais un peu dubitative mais la qualité est là ! très satisfaite ! »
+3. un petit trait fin horizontal ;
+4. en sans-serif moderne (style DM Sans), gras : Chirine D.
+5. dessous, plus petit, gris : Coloris marron, lot de 2
+
+Orthographe française exacte, avec tous les accents (très, j'étais, qualité, là). Aucun autre mot, aucun logo, aucune icône, aucun badge « vérifié ». Square 1:1.
+```
