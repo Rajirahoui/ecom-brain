@@ -3,3 +3,4 @@ réf    : https://tempfile.redpandaai.co/kieai/12308702/images/usine/35c4a64710d
 solde avant : {"code":200,"msg":"success","data":736.0}
 réponse : {"code":200,"msg":"success","data":{"taskId":"f431fe94a062c86f53cced24013236e2","recordId":"f431fe94a062c86f53cced24013236e2"}}
 tâche : f431fe94a062c86f53cced24013236e2
+REFUSÉ — Connexion à kie.ai impossible : [Errno 8] nodename nor servname provided, or not known
