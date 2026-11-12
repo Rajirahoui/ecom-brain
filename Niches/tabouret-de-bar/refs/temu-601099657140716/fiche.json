@@ -1,0 +1,109 @@
+{
+  "plateforme": "temu",
+  "id": "601099657140716",
+  "titre": "2pcs Bar Stool - Height-Adjustable Swivel Bar Stool with Linen Upholstery",
+  "prix": "72,16€-76,57€",
+  "vendus": 853,
+  "vendeur": null,
+  "specs": [
+    {
+      "nom": "Material",
+      "valeurs": [
+        "Linen"
+      ]
+    },
+    {
+      "nom": "Item Shape",
+      "valeurs": [
+        "Other"
+      ]
+    },
+    {
+      "nom": "Style",
+      "valeurs": [
+        "Modern"
+      ]
+    },
+    {
+      "nom": "Power Supply",
+      "valeurs": [
+        "Use Without Electricity"
+      ]
+    },
+    {
+      "nom": "Contain Wooden Materials",
+      "valeurs": [
+        "No"
+      ]
+    },
+    {
+      "nom": "Assembled or not",
+      "valeurs": [
+        "Yes"
+      ]
+    },
+    {
+      "nom": "Gas Spring Level",
+      "valeurs": [
+        "Level 2"
+      ]
+    },
+    {
+      "nom": "Item ID",
+      "valeurs": [
+        "UN291445"
+      ]
+    },
+    {
+      "nom": "Origin",
+      "valeurs": [
+        "Guangdong, China"
+      ]
+    }
+  ],
+  "variantes": [
+    {
+      "specs": [
+        "Color: Black",
+        "Quantity: 2pcs"
+      ],
+      "prix": "76,57€",
+      "stock": 70,
+      "image": "https://img.kwcdn.com/product/fancy/93e300cd-92ed-4104-8193-41e300e383e2.jpg"
+    },
+    {
+      "specs": [
+        "Color: Milky White",
+        "Quantity: 2pcs"
+      ],
+      "prix": "76,41€",
+      "stock": 70,
+      "image": "https://img.kwcdn.com/product/fancy/904785fc-4030-4a61-befd-14c8a7cca50e.jpg"
+    },
+    {
+      "specs": [
+        "Color: Light Grey",
+        "Quantity: 2pcs"
+      ],
+      "prix": "72,16€",
+      "stock": 100,
+      "image": "https://img.kwcdn.com/product/fancy/0521a774-be3b-4515-8062-e16e90bf9781.jpg"
+    },
+    {
+      "specs": [
+        "Color: Dark Gray",
+        "Quantity: 2pcs"
+      ],
+      "prix": "73,13€",
+      "stock": 200,
+      "image": "https://img.kwcdn.com/product/fancy/2dedd68c-d9d9-454d-bb76-370ed21460ed.jpg"
+    }
+  ],
+  "url_source": "https://www.temu.com/fr-en/2pcs-bar-stool-height-adjustable-swivel-bar-stool-with-linen-upholstery-g-601099657140716.html",
+  "recupere_le": "2026-11-12",
+  "images": {
+    "galerie": 11,
+    "variantes": 4,
+    "description": 0
+  }
+}
