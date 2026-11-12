@@ -34,6 +34,21 @@ statut: brouillon (non branché sur Shopify)
 | 9 | `09-pivote-360.png` | Le pivot | « Pivote à 360° » · « Manette de hauteur » | même cuisine |
 | 10 | `10-cotes.png` | Les cotes | « Toutes les cotes » + 41 · 51 · 38 · 37 · 53 à 73 · Ø 41 cm | studio crème |
 
+## Contrôle du 2026-11-12
+
+Les 10 PNG sont en 1254 × 1254, avec 10 hash distincts. Chaque image a été ouverte et contrôlée avant de passer à la suivante.
+
+**Demande de Raji en cours de passe : « mets plus de chaises ».** Les scènes d'îlot passent donc à 4 tabourets (slides 2 et 8). Le déjeuner (slide 4) en montre 3.
+
+Images refaites :
+
+| Slide | Défaut | Ce qui a été fait |
+|---|---|---|
+| 01 | Flanc lisse sur le tabouret de profil | Refaite dans le même chat |
+| 03 | 1er essai : copie du petit-déjeuner. 2e essai : quatre annotations en trop | Corrigée deux fois |
+| 04 | Des jambes sans corps sous le plan | Refaite avec l'homme vu de dos. Raji accepte qu'on voie sa tête de dos. |
+| 02 | Buste blanc et verre à pied sur l'étagère (§ 14 de la recette) | Retouché localement : l'app n'a pas renvoyé d'image corrigée. Seule la zone de l'étagère est touchée. |
+
 ## Écarts au plan de la fiche type
 
 `Carrousel — plan fiche type (2026-11-12).md` visait un tabouret en simili cuir à quatre pieds. Pour celui-ci :
