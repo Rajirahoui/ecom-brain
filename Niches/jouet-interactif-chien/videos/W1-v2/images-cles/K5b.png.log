@@ -1,9 +1,4 @@
 Reading additional input from stdin...
-{"type":"thread.started","thread_id":"01a1cee4-9200-72d2-bb0f-399d80e0acc3"}
+{"type":"thread.started","thread_id":"01a1cef3-efef-7c90-9abb-1bbef1f3ec46"}
 {"type":"turn.started"}
 {"type":"item.completed","item":{"id":"item_0","type":"error","message":"Exceeded skills context budget. All skill descriptions were removed and 175 additional skills were not included in the model-visible skills list."}}
-{"type":"error","message":"Reconnecting... 2/5 (stream disconnected before completion: IO error: Broken pipe (os error 32))"}
-{"type":"error","message":"Reconnecting... 3/5 (stream disconnected before completion: IO error: Broken pipe (os error 32))"}
-{"type":"error","message":"Reconnecting... 4/5 (stream disconnected before completion: IO error: Broken pipe (os error 32))"}
-{"type":"error","message":"Reconnecting... 5/5 (stream disconnected before completion: IO error: Broken pipe (os error 32))"}
-{"type":"item.completed","item":{"id":"item_1","type":"error","message":"Falling back from WebSockets to HTTPS transport. stream disconnected before completion: IO error: Broken pipe (os error 32)"}}
