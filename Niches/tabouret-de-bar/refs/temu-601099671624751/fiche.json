@@ -1,0 +1,113 @@
+{
+  "plateforme": "temu",
+  "id": "601099671624751",
+  "titre": "Bar Stools Set Of 2, PU Leather Steel, Height-Adjustable, Adjustable 360° Swivel With Backrest, Kitchen Chairs With Footrest, Padded Seat, For Counter Stools, Kitchens",
+  "prix": "80,84€",
+  "vendus": 673,
+  "vendeur": null,
+  "specs": [
+    {
+      "nom": "Material",
+      "valeurs": [
+        "Metal",
+        "Velvet",
+        "Memory Foam"
+      ]
+    },
+    {
+      "nom": "Item Shape",
+      "valeurs": [
+        "Other"
+      ]
+    },
+    {
+      "nom": "Style",
+      "valeurs": [
+        "Classic"
+      ]
+    },
+    {
+      "nom": "Power Supply",
+      "valeurs": [
+        "Use Without Electricity"
+      ]
+    },
+    {
+      "nom": "Contain Wooden Materials",
+      "valeurs": [
+        "No"
+      ]
+    },
+    {
+      "nom": "Brand",
+      "valeurs": [
+        "NALUPATIO"
+      ]
+    },
+    {
+      "nom": "Assembled or not",
+      "valeurs": [
+        "Yes"
+      ]
+    },
+    {
+      "nom": "Gas Spring Level",
+      "valeurs": [
+        "Level 2"
+      ]
+    },
+    {
+      "nom": "Item ID",
+      "valeurs": [
+        "QU320723"
+      ]
+    },
+    {
+      "nom": "Origin",
+      "valeurs": [
+        "Zhejiang, China"
+      ]
+    }
+  ],
+  "variantes": [
+    {
+      "specs": [
+        "Color: Classic Beige"
+      ],
+      "prix": "80,84€",
+      "stock": 21,
+      "image": "https://img.kwcdn.com/product/fancy/1b20d62e-2a37-4a62-bd9a-d18be5501646.jpg"
+    },
+    {
+      "specs": [
+        "Color: Dark Gray"
+      ],
+      "prix": "80,84€",
+      "stock": 25,
+      "image": "https://img.kwcdn.com/product/fancy/c9591291-12fa-4763-8d13-8cd449d091fd.jpg"
+    },
+    {
+      "specs": [
+        "Color: Brown"
+      ],
+      "prix": "80,84€",
+      "stock": 17,
+      "image": "https://img.kwcdn.com/product/fancy/03328758-8dbf-42c5-b4a3-fd8b3e0786bf.jpg"
+    },
+    {
+      "specs": [
+        "Color: Classic Black"
+      ],
+      "prix": "80,84€",
+      "stock": 24,
+      "image": "https://img.kwcdn.com/product/fancy/18fc2512-be23-436f-bdcf-16b4f62b868c.jpg"
+    }
+  ],
+  "url_source": "https://www.temu.com/fr-en/bar-stools-set-of-2-pu-leather-steel-height-adjustable-adjustable-360-swivel-with-backrest-kitchen-chairs-with-footrest-padded-seat-for-counter-stools-kitchens-g-601099671624751.html",
+  "recupere_le": "2026-11-12",
+  "images": {
+    "galerie": 11,
+    "variantes": 4,
+    "description": 0
+  }
+}
