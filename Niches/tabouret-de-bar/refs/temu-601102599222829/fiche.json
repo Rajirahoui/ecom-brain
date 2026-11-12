@@ -1,0 +1,101 @@
+{
+  "plateforme": "temu",
+  "id": "601102599222829",
+  "titre": "Bar Stool Set Of 2, Modern Imitation Faux Leather Bar Stool, 360° Swivel Bar Stool With Footrest, Load Capacity 150 Kg, Brown Black",
+  "prix": "119,38€",
+  "vendus": 210,
+  "vendeur": null,
+  "specs": [
+    {
+      "nom": "Material",
+      "valeurs": [
+        "Faux leather"
+      ]
+    },
+    {
+      "nom": "Item Shape",
+      "valeurs": [
+        "Other"
+      ]
+    },
+    {
+      "nom": "Style",
+      "valeurs": [
+        "Modern"
+      ]
+    },
+    {
+      "nom": "Power Supply",
+      "valeurs": [
+        "Use Without Electricity"
+      ]
+    },
+    {
+      "nom": "Contain Wooden Materials",
+      "valeurs": [
+        "No"
+      ]
+    },
+    {
+      "nom": "Brand",
+      "valeurs": [
+        "RIKNUXI"
+      ]
+    },
+    {
+      "nom": "Battery Properties",
+      "valeurs": [
+        "Without Battery"
+      ]
+    },
+    {
+      "nom": "Assembled or not",
+      "valeurs": [
+        "Yes"
+      ]
+    },
+    {
+      "nom": "Gas Spring Level",
+      "valeurs": [
+        "Without Lifting Gas Rod"
+      ]
+    },
+    {
+      "nom": "Item ID",
+      "valeurs": [
+        "BH5604639"
+      ]
+    },
+    {
+      "nom": "Origin",
+      "valeurs": [
+        "Zhejiang, China"
+      ]
+    }
+  ],
+  "variantes": [
+    {
+      "specs": [
+        "Color: Brown"
+      ],
+      "prix": "119,38€",
+      "stock": 17,
+      "image": "https://img.kwcdn.com/product/fancy/e961b809-1471-442e-b722-69beb6a7abe1.jpg"
+    },
+    {
+      "specs": [
+        "Color: Black"
+      ],
+      "prix": "119,38€",
+      "stock": 25,
+      "image": "https://img.kwcdn.com/product/fancy/5c350696-bcfb-47a0-9193-454d3d0dfcdd.jpg"
+    }
+  ],
+  "url_source": "https://www.temu.com/fr-en/bar-stool-set-of-2-modern-imitation-faux-leather-bar-stool-360-swivel-bar-stool-with-footrest-load-capacity-150-kg--g-601102599222829.html",
+  "recupere_le": "2026-11-12",
+  "images": {
+    "galerie": 13,
+    "variantes": 2,
+    "description": 0
+  }
+}
