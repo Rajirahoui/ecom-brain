@@ -363,7 +363,7 @@ THE STOOL MUST BE EXACTLY THE ONE OF THE TWO ATTACHED PHOTOS — copy its shape,
 Real photograph, shallow depth of field, slight grain. Interior only. No person, no hand, no face, no logo, no text, no watermark. Square 1:1.
 ```
 
-## 02c — retenue (îlot en trois-quarts, tabourets mis en valeur)
+## 02c — REFUSÉE (îlot en trois-quarts) : archive `02-ilot-matin--v3-trois-quarts-refusee.png`. La slide 2 retenue est la vue de dos avec petit-déjeuner (prompts 02 puis 02b).
 
 Pièces jointes : cover + `01-duo-marron-fond-blanc.jpg`. Puis correction locale de couleur (`desat.py`, facteur 0,85 sur le velours seul).
 

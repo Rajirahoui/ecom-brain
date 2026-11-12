@@ -225,3 +225,35 @@ THE STOOL MUST BE EXACTLY THE ONE OF THE ATTACHED SUPPLIER PHOTOS — copy its s
 
 ```
 
+
+## 02b — retenue (tabourets de dos, face à l'îlot)
+
+Pièces jointes : cover, `09.jpg`, l'ancienne slide 2 (pour la cuisine), et la slide 2 du carrousel velours (pour la composition seulement). Raji : les tabourets doivent être « complètement retournés, comme sur le carrousel original ». La version en trois-quarts est archivée : `archive/02-ilot-matin--trois-quarts-refusee.png`.
+
+```text
+Génère une image : slide 2 du carrousel, aucun texte sur l'image.
+
+COMPOSITION : reprends EXACTEMENT la composition de la photo d'exemple (quatrième image jointe, une autre cuisine avec d'autres tabourets) :
+- vue large de la cuisine depuis le salon, appareil à hauteur de hanche, de face par rapport à la longueur de l'îlot ;
+- EXACTEMENT 4 de nos tabourets alignés le long de l'îlot, COMPLÈTEMENT TOURNÉS VERS L'ÎLOT : on les voit entièrement DE DOS, assise rangée face au plan, comme prêts pour le petit-déjeuner. On voit le dos lisse des dossiers avec leur passepoil, les quatre pieds en acier noir, l'anneau repose-pieds et les patins sur le parquet. Aucun tabouret n'est pivoté vers l'appareil, on ne voit pas les boutons de l'intérieur du dossier ;
+- tabourets bien espacés, aucun ne chevauche le suivant, le premier à droite un peu plus grand dans le cadre ;
+- petit-déjeuner servi sur le plan : bols blancs, mugs blancs, une carafe de jus d'orange, des verres, du pain tranché sur une planche en bois, une coupe de fruits ;
+- lumière du matin venue de la gauche, ombres longues des tabourets sur le parquet.
+De l'exemple, ne reprends QUE la composition : la cuisine et les tabourets ne sont pas les siens.
+
+CUISINE : la MÊME cuisine que la troisième image jointe : îlot blanc avec un épais plan en chêne clair, façades blanches laquées sans poignées, crédence anthracite, parquet chêne clair à bâtons rompus, suspensions noires, voilages blancs fermés.
+
+ÉCHELLE : l'assise à environ 25 à 30 cm sous le plan de l'îlot, les dossiers ne traversent jamais le plan.
+
+COULEUR : simili cuir cognac EXACTEMENT comme la cover jointe (première image) : pas orange vif, pas rouge, pas chocolat.
+
+RULES: real photograph, not a render, slight grain, light with a coherent source. Interior only: every window or glazed door is covered by a closed curtain or opaque sheer, nothing outside visible, no rooftops, no sky. No human figure in any frame, poster or figurine. No wine glass, no bottle of alcohol. No woman, no visible face. No logo, no brand, no watermark, no stray text. Square 1:1.
+
+THE STOOL MUST BE EXACTLY THE ONE OF THE ATTACHED SUPPLIER PHOTOS — copy its shape, do not invent:
+- upholstery: matte faux leather (PU) in warm cognac / caramel brown, with a subtle vintage grain (slightly lighter mottling), exactly the colour of the supplier photos — not orange, not red, not dark chocolate;
+- backrest: one wide panel, slightly curved to hug the back, nearly straight top edge with rounded corners, its sides tapering slightly down toward the seat; NO armrests;
+- the inside of the backrest is button-tufted: covered buttons in four staggered rows (4, 3, 4, 3) linked by diagonal stitched creases forming diamonds; the outside of the backrest is smooth, with a piped edge;
+- seat: a thick square cushion (9 cm) with slightly rounded front corners, smooth, with a stitched welt along its edges, no buttons on the seat;
+- frame: a black square swivel plate under the seat, then FOUR square-section matte black steel legs, slightly splayed, one round black tubular footrest ring fixed inside the four legs at about one third of their height, small black floor pads; NO central column, NO gas lift, NO lever;
+- proportions: seat height 66.5 cm, total height 98 cm, seat 46 cm wide, backrest 43 cm wide, footprint 41 x 41 cm.
+```

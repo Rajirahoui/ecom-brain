@@ -22,7 +22,7 @@ Même schéma que le carrousel validé `tabouret-velours-pivotant-marron-v1` : 9
 | # | Fichier | Rôle | Texte gravé |
 |---|---|---|---|
 | 1 | `01-cover-fond-blanc.png` | Cover, lot de 2 sur fond blanc | aucun |
-| 2 | `02-ilot-matin.png` | 4 tabourets à l'îlot, le matin | aucun |
+| 2 | `02-ilot-matin.png` | 4 tabourets de dos, rangés face à l'îlot, petit-déjeuner servi | aucun |
 | 3 | `03-hauteur.png` | La bonne hauteur | « Assise à 66,5 cm / pour un îlot de 90 à 95 cm » |
 | 4 | `04-macro-simili.png` | La matière : une éponge essuie du café sur l'assise | aucun |
 | 5 | `05-tient-150-kg.png` | La tenue | « Tient 150 kg » · « Pieds en acier » · « Patins de protection » |
@@ -32,6 +32,9 @@ Même schéma que le carrousel validé `tabouret-velours-pivotant-marron-v1` : 9
 | 11 | `11-avis-client.png` | L'avis, entre les 2 tabourets | 5 étoiles · « super beau confortable matière » · Nathalie V. |
 
 ## Adaptations au modèle
+
+- **Slide 2, refaite sur demande de Raji** : les tabourets sont complètement de dos, rangés face à l'îlot, comme la slide 2 retenue du velours. La première version (trois-quarts, tabourets tournés vers l'appareil) reprenait la recette `02c` du velours, qui avait été refusée : elle est archivée.
+- **Pivot (9)** : gardé, parce que ce modèle pivote (titre fournisseur « 360° Swivel », planche « 360° rotatable », platine pivotante sous l'assise). Sur un modèle qui ne pivote pas, la slide disparaît et une autre caractéristique réelle la remplace.
 
 - **Hauteur (3)** : l'assise est fixe. La slide donne donc une hauteur unique, et la plage d'îlot vient de l'écart habituel de 25 à 30 cm entre l'assise et le plan (66,5 + 25 à 30 cm).
 - **Matière (4)** : le velours se montrait sous la main ; le simili se montre sous l'éponge. C'est le plan de la fiche type (« une main passe une éponge sur une goutte ») et l'argument du fournisseur.
