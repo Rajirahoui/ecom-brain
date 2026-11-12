@@ -66,15 +66,17 @@ for s in SEG:
         im = images[k]; R_, G_, B_ = im[..., 0], im[..., 1], im[..., 2]
         m = (R_ - G_ > 40) & (R_ - B_ > 45) & (R_ > 95)
         zone = np.zeros_like(m); zone[y0:y1, x0:x1] = True; m &= zone
-        lab, n = ndi.label(m); garde = np.zeros_like(m)
+        # ouverture par un disque : la corde fine (<= 3 px) disparaît du masque, seule la balle ronde reste
+        disque = np.hypot(*np.mgrid[-2:3, -2:3]) <= 2.2
+        coeur = ndi.binary_opening(m, structure=disque)
+        lab, n = ndi.label(coeur); garde = np.zeros_like(m)
         for j in range(1, n + 1):
-            c = lab == j; ys, xs = np.where(c)
-            h, w = np.ptp(ys) + 1, np.ptp(xs) + 1
-            if 12 <= c.sum() <= 400 and max(h, w) <= 2.2 * min(h, w): garde |= c
-            elif xs.min() <= 6 and c.sum() >= 3: garde |= c  # balle coupée par le bord gauche
+            c = lab == j
+            if c.sum() >= 6: garde |= c
+        garde = ndi.binary_dilation(garde, iterations=1) & m | garde
         if not garde.any():
             journal.append(f"sans_balle img {k}: rien"); continue
-        zone_p = ndi.binary_dilation(garde, iterations=4)
+        zone_p = ndi.binary_dilation(garde, iterations=3)
         # recalage local de la clé sur l'image (fenêtre autour de la tache, tache exclue) pour éviter une plinthe fantôme
         ys, xs = np.where(zone_p)
         fy = slice(max(0, ys.min() - 35), min(711, ys.max() + 35)); fx = slice(max(0, xs.min() - 35), min(400, xs.max() + 35))

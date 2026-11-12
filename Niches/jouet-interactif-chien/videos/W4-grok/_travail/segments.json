@@ -229,7 +229,12 @@
    "cles/cle-00136.png"
   ],
   "essai": 2,
-  "motif": "contrôle omar essai 1 : prompt corrigé d'omar, passe de correction unique"
+  "motif": "contrôle omar essai 1 : prompt corrigé d'omar, passe de correction unique",
+  "force": {
+   "138": 16,
+   "139": 19,
+   "140": 21
+  }
  },
  {
   "id": "F2",

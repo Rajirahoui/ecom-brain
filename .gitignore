@@ -44,3 +44,12 @@ node_modules/
 # Captures HTML brutes des pages Google (SERP) : lourdes (440 Mo au 2026-11-10), re-téléchargeables,
 # et elles embarquent des clés publiques de Google. Restent sur le PC qui les a faites.
 04_CERVEAU_NICHE_ET_SOURCING/Recherches/_donnees-*/serp_*/
+
+# Vidéos refaites (Tildane, 2026-11-12) : images intermédiaires de travail (frames, clés, masques,
+# segments, morceaux), régénérables. Seuls les fichiers finaux (.mp4/.webp) et les scripts voyagent.
+Niches/*/videos/**/_travail/
+Niches/*/videos/**/_source/
+Niches/*/videos/**/_retire-*/
+Niches/*/videos/**/morceaux/tmp/
+Niches/*/videos/**/morceaux/tmp-*/
+Niches/*/videos/**/png/
