@@ -38,7 +38,16 @@ for r in "$@"; do
   REFS+=(-i "$r")
 done
 
-TRAVAIL=$(mktemp -d "${TMPDIR:-/tmp}/codex-image.XXXXXX")
+# Options du PC Windows (2026-11-12), toutes facultatives :
+#   CODEX_CWD=<dossier>  la conversation travaille dans ce dossier (le cerveau
+#                        Ecom Brain Reda) et se range sous ce projet dans l'app ;
+#   CODEX_PERSIST=1      conversation gardée (pas --ephemeral), donc visible dans l'app ;
+#   CODEX_MODEL=config   garde le modèle du config.toml au lieu de forcer gpt-5.6-terra.
+if [ -n "${CODEX_CWD:-}" ]; then TRAVAIL="$CODEX_CWD"; GARDER_DOSSIER=1
+else TRAVAIL=$(mktemp -d "${TMPDIR:-/tmp}/codex-image.XXXXXX"); GARDER_DOSSIER=0; fi
+EPHEMERE=(--ephemeral); [ "${CODEX_PERSIST:-0}" = 1 ] && EPHEMERE=()
+MODELE=(-m gpt-5.6-terra -c service_tier=default)
+[ "${CODEX_MODEL:-}" = config ] && MODELE=(-c model_reasoning_effort=low)
 JOURNAL="${SORTIE}.log"
 mkdir -p "$(dirname "$SORTIE")"
 
@@ -48,12 +57,12 @@ BRIEF :
 $TEXTE"
 
 set +e
-"$CODEX" exec --json --skip-git-repo-check --ephemeral -s read-only -C "$TRAVAIL" \
-  -m gpt-5.6-terra -c service_tier=default -c 'notify=[]' \
+"$CODEX" exec --json --skip-git-repo-check ${EPHEMERE[@]+"${EPHEMERE[@]}"} -s read-only -C "$TRAVAIL" \
+  "${MODELE[@]}" -c 'notify=[]' \
   ${REFS[@]+"${REFS[@]}"} -- "$CONSIGNE" < /dev/null > "$JOURNAL" 2>&1
 CODE=$?
 set -e
-rmdir "$TRAVAIL" 2>/dev/null || true
+[ "$GARDER_DOSSIER" = 1 ] || rmdir "$TRAVAIL" 2>/dev/null || true
 
 THREAD=$(grep -o '"thread_id":"[^"]*"' "$JOURNAL" | head -1 | cut -d'"' -f4 || true)
 DOSSIER="$HOME/.codex/generated_images/$THREAD"

@@ -1,0 +1,63 @@
+---
+type: carrousel
+niche: "Tabouret de bar"
+produit: "Tabouret de bar velours pivotant marron, lot de 2"
+fournisseur: "Temu 601101906944196"
+created: 2026-11-12
+statut: brouillon (non branché sur Shopify)
+---
+
+# Carrousel — tabouret de bar velours pivotant marron, v1
+
+**Où les images ont été faites.** Dans l'app ChatGPT du PC Windows, onglet **Chat**, avec « Créer une image » activé, dans **une seule conversation**. C'est la demande de Raji du 2026-11-12. Les prompts viennent de l'ordre écrit dans le cerveau, `PROMPT-CODEX.md`. Je les ai collés slide par slide : en mode Chat, l'app ne lit pas le vault.
+
+**Sources :**
+- **Produit** : `Niches/tabouret-de-bar/refs/temu-601101906944196/galerie/`. La couleur vient de `01-duo-marron-fond-blanc.jpg`, les cotes de `03.jpg`.
+- **Cotes fournisseur, non mesurées** :
+  - charge 150 kg ;
+  - assise réglable de 53 à 73 cm, pivot 360° ;
+  - assise 41 × 38 cm, 51 cm accoudoirs compris ;
+  - dossier 37 cm, socle Ø 41 cm ;
+  - outils de montage fournis.
+- **Décor** : un seul logement réel (Houzz, Paris), détaillé dans `RECHERCHE-DECORS.md`.
+
+| # | Fichier | Rôle | Texte gravé | Base décor |
+|---|---|---|---|---|
+| 1 | `01-cover-fond-blanc.png` | Cover, lot de 2 sur fond blanc | aucun | — |
+| 2 | `02-ilot-matin.png` | La touche finale, le matin | aucun | `tabouret-velours-v1--ilot-paris-vue-courte.jpg` |
+| 3 | `03-hauteur.png` | La bonne hauteur | « Assise de 53 à 73 cm / pour un plan de 80 à 100 cm » | vue courte |
+| 4 | `04-dejeuner.png` | L'usage réel, homme assis sans visage | aucun | `…-plongee.jpg` |
+| 5 | `05-tient-150-kg.png` | La tenue | « Tient 150 kg » · « Vérin à gaz » · « Socle Ø 41 cm » | même cuisine, floue |
+| 6 | `06-macro-velours.png` | La matière | aucun | même cuisine, floue |
+| 7 | `07-confort.png` | Le confort | « Pour manger / midi et soir » · « Dossier enveloppant » · « Accoudoirs » · « Repose-pieds » | studio crème |
+| 8 | `08-soir.png` | Le soir | aucun | `…-vue-large.jpg` |
+| 9 | `09-pivote-360.png` | Le pivot | « Pivote à 360° » · « Manette de hauteur » | même cuisine |
+| 10 | `10-cotes.png` | Les cotes | « Toutes les cotes » + 41 · 51 · 38 · 37 · 53 à 73 · Ø 41 cm | studio crème |
+
+## Écarts au plan de la fiche type
+
+`Carrousel — plan fiche type (2026-11-12).md` visait un tabouret en simili cuir à quatre pieds. Pour celui-ci :
+
+- **Image 3 :** la hauteur réglable remplace la hauteur fixe. La plage de plan, 80 à 100 cm, est une déduction : assise de 53 à 73 cm, plus les 25 à 30 cm d'écart d'usage.
+- **Image 5 :** 150 kg est la valeur du fournisseur, à la place du `[120]` en attente.
+- **Image 9 :** le pivot à 360° remplace le montage. Le fournisseur ne donne ni temps de montage ni notice en français, ces deux promesses sont donc interdites. Le montage reste couvert par « outils fournis » dans le texte de la fiche.
+- **Les puces de `Copy.md`** ont été écrites pour l'autre modèle. Pour celui-ci, elles devront suivre cet ordre :
+  1. hauteur 53 à 73 cm ;
+  2. tenue 150 kg ;
+  3. « Pour manger midi et soir » ;
+  4. pivot 360°.
+
+## Archive
+
+Dans `archive/` :
+- les covers d'essai : web, puis moteur de l'app, flanc lisse ;
+- la cover de l'app avant correction ;
+- `cli-hors-app/` : six images faites par Codex en ligne de commande avant la consigne « dans l'app ». Elles ne font pas partie du carrousel.
+
+## Reste à faire avant la mise en ligne
+
+- Raji valide les dix images.
+- Conversion en WebP, avec des noms SEO : la cover devient `tabouret-de-bar-velours-marron-pivotant.webp`.
+- Test Google Lens, image par image.
+- Droits sur la base Houzz : voir `RECHERCHE-DECORS.md`.
+- Coloris marron vendu par 4 seulement chez le fournisseur au 2026-11-12. À vérifier avant de vendre le lot de 2.

@@ -26,7 +26,9 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const PORT = 9222;
+// CDP_PORT : réutiliser un Chrome déjà ouvert (PC Windows, où chrome_invisible.sh,
+// écrit pour macOS, ne lance rien). Défaut 9222.
+const PORT = Number(process.env.CDP_PORT || 9222);
 const UA_HEADERS = {
   'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36',
 };
