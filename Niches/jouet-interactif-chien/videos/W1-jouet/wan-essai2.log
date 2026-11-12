@@ -3,3 +3,5 @@ réf    : https://tempfile.redpandaai.co/kieai/12308702/images/usine/35c4a64710d
 solde avant : {"code":200,"msg":"success","data":928.0}
 réponse : {"code":200,"msg":"success","data":{"taskId":"246022968eba6989def7354f98127a30","recordId":"246022968eba6989def7354f98127a30"}}
 tâche : 246022968eba6989def7354f98127a30
+état : waiting
+solde après : {"code":200,"msg":"success","data":800.0}
