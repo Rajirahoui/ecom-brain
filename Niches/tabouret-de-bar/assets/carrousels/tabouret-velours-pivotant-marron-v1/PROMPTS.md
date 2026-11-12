@@ -387,3 +387,46 @@ THE STOOL MUST BE EXACTLY THE ONE OF THE TWO ATTACHED PHOTOS — copy its shape,
 
 Interior only, curtains closed, nothing outside visible. No person, no hand, no face, no logo, no text, no food, no drink, no wine glass, no figurine, no human figure in any object. Real photograph, slight grain. Square 1:1.
 ```
+
+## 11 — avis client (fond seul, carte posée ensuite)
+
+Pièces jointes : cover + `01-duo-marron-fond-blanc.jpg` + `02-ilot-matin.png` (décor). Premier fond refait : le tabouret de droite mordait sur la zone centrale (`archive/11-avis-client--fond-v1-refait-tabouret-droit-trop-central.png`).
+
+```text
+Génère une image : nouvelle slide, la DERNIÈRE du carrousel. C'est uniquement la PHOTO DE FOND d'une slide « avis client » : j'ajouterai moi-même la carte avec le texte par-dessus, au centre. Donc AUCUN texte, aucune étoile, aucune carte, aucun cadre dans l'image. Complètement différente des slides précédentes.
+
+- scène : la même cuisine que la slide 2 (troisième pièce jointe) : façades blanches laquées sans poignées, crédence anthracite, plan d'îlot en stratifié chêne clair, parquet chêne, suspensions noires.
+- tabourets : EXACTEMENT 2 de nos tabourets (le lot de 2), un à GAUCHE et un à DROITE du cadre, symétriques, entiers du haut du dossier jusqu'au socle rond posé sur le parquet. Ils sont sortis un peu de l'îlot et pivotés d'environ 35° vers le centre de l'image, l'un vers l'autre, comme pour accueillir : on voit l'assise, l'intérieur du dossier matelassé et l'accoudoir côté centre. Le tabouret de gauche occupe environ de 4 % à 30 % de la largeur, celui de droite de 70 % à 96 %.
+- centre de l'image (de 30 % à 70 % de la largeur, de 20 % à 80 % de la hauteur) : zone CALME et vide, seulement la façade de l'îlot en chêne clair et le fond de cuisine flou. Aucun objet, aucune lampe, aucun vase dans cette zone : c'est là que je poserai l'avis.
+- plan de l'îlot : presque vide, seulement un petit vase en céramique blanc uni avec une branche verte tout à gauche, derrière le tabouret de gauche.
+- appareil : face à l'îlot, à hauteur d'assise, objectif 50 mm, légère profondeur de champ : tabourets nets, cuisine du fond légèrement floue.
+- lumière de jour douce et neutre venue de la gauche, ombres douces des socles sur le parquet, balance des blancs neutre, sans soleil orangé.
+- couleur : velours marron chocolat EXACTEMENT comme la cover jointe, pas orange, pas cognac.
+
+THE STOOL MUST BE EXACTLY THE ONE OF THE TWO FIRST ATTACHED PHOTOS — copy its shape, do not invent:
+- backrest wide, with a nearly straight top edge and rounded corners, as wide as the armrests;
+- the two armrests start from the sides of the backrest, run almost horizontally, then curve down to the front edge of the seat with a rounded end;
+- diamond quilting with LARGE diamonds (about 6 cm) inside the backrest and on the armrests; thick plain velvet seat cushion with a straight front edge;
+- warm chocolate-brown velvet, same colour as the photos;
+- one SLIM matte black gas-lift column, a short black lever with a rubber end sticking out sideways under the seat, one round black tubular footrest ring fixed to the column by a small bracket, a wide flat round matte black disc base;
+- same proportions: backrest about 37 cm above the seat, seat 41 cm wide, 51 cm wide with the armrests.
+
+Interior only, curtains closed, nothing outside visible. No person, no hand, no face, no logo, no text, no letters, no stars, no card, no food, no drink, no wine glass, no figurine, no human figure in any object. Real photograph, slight grain. Square 1:1.
+```
+
+## 11b — avis client, retenue (tabourets écartés, symétriques)
+
+Pièce jointe : cover. Fond brut : `archive/11-avis-client--fond-brut-app.png`. Puis `compose_avis.py` (teinte du velours −2°, saturation −8 % sur les coques seules ; carte crème #F2F1E7, Gloock 34 px, DM Sans 600/400, étoiles #171717).
+
+```text
+Génère une image : presque parfait. Refais EXACTEMENT la même photo (même cuisine, même îlot, même vase, même lumière, mêmes 2 tabourets, aucun texte), avec seulement ces corrections :
+
+1. ÉCARTEMENT : les deux tabourets sont plus petits et plus écartés, collés aux bords du cadre, en miroir parfait l'un de l'autre. Le tabouret de gauche tient ENTIÈREMENT entre 3 % et 27 % de la largeur de l'image (accoudoir compris), celui de droite ENTIÈREMENT entre 73 % et 97 %. Même taille pour les deux : chacun mesure environ 68 % de la hauteur de l'image, du haut du dossier au socle.
+2. ORIENTATION : chacun est tourné d'environ 20° seulement vers le centre (presque de face), pour qu'aucun accoudoir ne dépasse vers le milieu.
+3. CENTRE : toute la bande centrale, de 28 % à 72 % de la largeur et du haut du plan de l'îlot jusqu'au parquet, est libre : seulement la façade lisse de l'îlot en chêne clair et le parquet. Rien d'autre.
+4. COULEUR : velours marron chocolat plus profond, EXACTEMENT comme la cover jointe (brun chocolat, pas orange, pas cognac, pas caramel).
+
+Le tabouret reste identique à la cover et à la photo fournisseur : dossier large aux coins arrondis, accoudoirs qui redescendent vers l'avant de l'assise, grands losanges matelassés, assise épaisse lisse, vérin noir fin, manette noire, repose-pieds rond, socle disque noir mat.
+
+No person, no hand, no logo, no text, no letters, no stars, no card. Real photograph, slight grain. Square 1:1.
+```

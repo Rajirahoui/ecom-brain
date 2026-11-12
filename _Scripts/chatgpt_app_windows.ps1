@@ -1,10 +1,10 @@
-# chatgpt_app_windows.ps1 — pilote l'app ChatGPT de bureau (Windows, paquet OpenAI.Codex) par UI Automation.
+﻿# chatgpt_app_windows.ps1 — pilote l'app ChatGPT de bureau (Windows, paquet OpenAI.Codex) par UI Automation.
 # Écrit le 2026-11-12 pour le carrousel tabouret-velours-pivotant-marron-v1 (onglet Chat, « Créer une image », une conversation).
 # Les fonctions sont redéfinies plusieurs fois en bas du fichier : c'est la DERNIÈRE définition qui s'applique (Run-Slide, Send-Slide v5, Copy-Last, Attach-Keys v2).
 # Usage : . .\_Scripts\chatgpt_app_windows.ps1 ; Run-Slide <brief.txt> @(<pièces jointes>) <sortie.png>
 # Pièges : voir la mémoire chatgpt-app-windows-pilotage.
 
-﻿# app.ps1 â€” pilote la fenÃªtre de l'app ChatGPT (Windows) par UI Automation.
+# (ancien app.ps1) pilote la fenêtre de l'app ChatGPT (Windows) par UI Automation.
 Add-Type -AssemblyName UIAutomationClient, UIAutomationTypes, System.Windows.Forms, System.Drawing
 Add-Type @"
 using System; using System.Runtime.InteropServices;
