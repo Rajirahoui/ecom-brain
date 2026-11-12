@@ -1,0 +1,13 @@
+{%- comment -%} Vous aimerez aussi (vrais produits) — repris de fiche-produit-v1.html. {%- endcomment -%}
+{%- assign n = 0 -%}
+<section>
+  <div class="sec-tete"><p class="sur">Collection tabourets de bar</p><h2 class="t-titre h32">Vous aimerez aussi</h2></div>
+  <div class="grille">
+    {%- for p in collections.all.products -%}
+      {%- if p.id != product.id and n < 4 -%}{%- assign n = n | plus: 1 -%}{% render 'tb-carte-produit', produit: p %}{%- endif -%}
+    {%- endfor -%}
+  </div>
+</section>
+{% schema %}
+{"name": "Vous aimerez aussi", "settings": []}
+{% endschema %}

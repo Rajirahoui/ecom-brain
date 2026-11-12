@@ -1,0 +1,42 @@
+{
+  "layout": "tb",
+  "sections": {
+    "main": {
+      "type": "tb-produit",
+      "settings": {}
+    },
+    "hauteur": {
+      "type": "tb-p-hauteur",
+      "settings": {}
+    },
+    "etapes": {
+      "type": "tb-p-etapes",
+      "settings": {}
+    },
+    "compare": {
+      "type": "tb-p-compare",
+      "settings": {}
+    },
+    "aimerez": {
+      "type": "tb-p-aimerez",
+      "settings": {}
+    },
+    "faq": {
+      "type": "tb-p-faq",
+      "settings": {}
+    },
+    "barre": {
+      "type": "tb-reassurance",
+      "settings": {}
+    }
+  },
+  "order": [
+    "main",
+    "hauteur",
+    "etapes",
+    "compare",
+    "aimerez",
+    "faq",
+    "barre"
+  ]
+}

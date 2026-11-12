@@ -13,7 +13,8 @@
 .tb .tb-mega-col{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}
 .tb .tb-col-t{font-family:var(--titre);font-size:17px;line-height:1.2;margin-bottom:12px;color:var(--noir)}
 .tb .tb-col ul{list-style:none}
-.tb .tb-mega a{display:inline;min-height:0;font-size:14px;line-height:2.05;color:var(--gris);letter-spacing:0}
+.tb .tb-col li{padding:4px 0}
+.tb .tb-mega a{display:inline;min-height:0;font-size:14px;line-height:1.35;color:var(--gris);letter-spacing:0}
 .tb .tb-mega a:hover,.tb .tb-mega a:focus-visible{color:var(--noir);text-decoration:underline;text-underline-offset:4px}
 .tb .tb-mega a.tb-mega-tout{grid-column:1/-1;flex-basis:100%;color:var(--noir);font-weight:600;line-height:1.4;padding-top:16px;border-top:1px solid var(--trait)}
 

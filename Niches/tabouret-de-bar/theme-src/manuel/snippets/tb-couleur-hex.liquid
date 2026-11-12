@@ -1,0 +1,18 @@
+{%- comment -%} Couleur d'une pastille d'après le nom du coloris (FR ou EN, du fournisseur). Paramètre : nom. {%- endcomment -%}
+{%- assign n = nom | downcase | strip -%}
+{%- case n -%}
+  {%- when 'marron', 'brown', 'marron chocolat', 'chocolat' -%}#5b3926
+  {%- when 'cognac', 'camel', 'marron cognac' -%}#a8622f
+  {%- when 'noir', 'black' -%}#171717
+  {%- when 'gris', 'grey', 'gray' -%}#8d8d8d
+  {%- when 'gris clair', 'light grey', 'light gray' -%}#c4c4c2
+  {%- when 'gris foncé', 'gris anthracite', 'dark gray', 'dark grey', 'deep gray', 'deep grey' -%}#4a4b4d
+  {%- when 'vert', 'green', 'vert sapin' -%}#24432f
+  {%- when 'beige', 'crème', 'creme', 'cream' -%}#d9c9ad
+  {%- when 'blanc', 'white', 'milky white', 'blanc crème' -%}#f1ede4
+  {%- when 'bleu', 'blue', 'navy' -%}#2d4466
+  {%- when 'rose', 'pink' -%}#d6a4a1
+  {%- when 'orange', 'terracotta' -%}#b8572e
+  {%- when 'jaune', 'yellow', 'moutarde' -%}#d4a63a
+  {%- else -%}#8d8d8d
+{%- endcase -%}

@@ -1,0 +1,162 @@
+{%- comment -%}
+  Bloc produit de la maquette fiche-produit-v1 (galerie mosaïque, colonne d'achat, accordéons,
+  bandeau défilant, barre d'achat collante), branché sur le vrai produit.
+  Metafields lus (namespace tb, remplis depuis Niches/tabouret-de-bar/fiches-produits/*.md) :
+    tb.nom (nom du modèle), tb.puces (4 lignes « gras|suite »), tb.caracteristiques (lignes « libellé|valeur »),
+    tb.couleur, tb.couleur_hex (si le produit n'a qu'un coloris).
+  Aucun avis, aucun compteur, aucun prix barré.
+{%- endcomment -%}
+{%- assign v = product.selected_or_first_available_variant -%}
+<section class="produit">
+  <div class="gal-zone">
+    <div class="galerie" id="galerie">
+      {%- for m in product.media -%}
+        {%- assign alt = m.alt | default: product.title -%}
+        {%- if forloop.first -%}
+          {{ m | image_url: width: 1600 | image_tag: class: 'grand', alt: alt, fetchpriority: 'high', widths: '600, 900, 1200, 1600' }}
+        {%- else -%}
+          {{ m | image_url: width: 1000 | image_tag: alt: alt, loading: 'lazy', widths: '400, 700, 1000' }}
+        {%- endif -%}
+      {%- else -%}
+        <div class="tb-vide grand" style="aspect-ratio:1/1"></div>
+      {%- endfor -%}
+    </div>
+    {%- if product.media.size > 1 -%}
+      <button type="button" class="gal-fleche g" aria-label="Photo précédente" onclick="tbGlisser(-1)"><span>‹</span></button>
+      <button type="button" class="gal-fleche d" aria-label="Photo suivante" onclick="tbGlisser(1)"><span>›</span></button>
+      <div class="vignettes">
+        {%- for m in product.media -%}<button type="button" aria-label="Photo {{ forloop.index }}">{{ m | image_url: width: 120 | image_tag: alt: '' }}</button>{%- endfor -%}
+      </div>
+    {%- endif -%}
+  </div>
+
+  <div class="achat" id="achat">
+    {%- if product.metafields.tb.nom != blank -%}<p class="ach-nom">{{ product.metafields.tb.nom }}</p>{%- endif -%}
+    <h1>{{ product.title }}</h1>
+    <div class="prix"><b id="prix-haut">{{ v.price | money }}</b></div>
+
+    {%- assign puces = product.metafields.tb.puces.value | newline_to_br | split: '<br />' -%}
+    {%- if product.metafields.tb.puces != blank -%}
+      <ul class="puces">
+        {%- assign icones = 'i-metre,i-poids,i-dos,i-assise' | split: ',' -%}
+        {%- for ligne in puces -%}
+          {%- assign l = ligne | strip -%}
+          {%- if l != blank -%}
+            {%- assign morceaux = l | split: '|' -%}
+            <li><svg class="ico"><use href="#{{ icones[forloop.index0] | default: 'i-coche' }}"/></svg><span><b>{{ morceaux[0] }}</b>{{ morceaux[1] }}</span></li>
+          {%- endif -%}
+        {%- endfor -%}
+      </ul>
+    {%- endif -%}
+
+    {%- form 'product', product, id: 'tb-form-produit' -%}
+      <input type="hidden" name="id" value="{{ v.id }}" id="tb-variante">
+      {%- assign a_couleur = false -%}
+      {%- for opt in product.options_with_values -%}
+        {%- assign nom_opt = opt.name | downcase -%}
+        {%- if nom_opt contains 'couleur' or nom_opt contains 'color' -%}{%- assign a_couleur = true -%}{%- endif -%}
+        {%- if opt.values.size > 1 -%}
+          {%- if nom_opt contains 'couleur' or nom_opt contains 'color' -%}
+            <div class="opt">
+              <p class="lib">Couleur : <b>{{ opt.selected_value }}</b></p>
+              <div class="coul" data-tb-option="{{ forloop.index0 }}">
+                {%- for val in opt.values -%}
+                  <button type="button" data-v="{{ val | escape }}" aria-pressed="{% if val == opt.selected_value %}true{% else %}false{% endif %}" aria-label="{{ val | escape }}"><i style="background:{% render 'tb-couleur-hex', nom: val %}"></i></button>
+                {%- endfor -%}
+              </div>
+            </div>
+          {%- else -%}
+            <div class="opt">
+              <p class="lib">{{ opt.name }} : <b>{{ opt.selected_value }}</b></p>
+              <div class="choix" data-tb-option="{{ forloop.index0 }}">
+                {%- for val in opt.values -%}<button type="button" data-v="{{ val | escape }}" aria-pressed="{% if val == opt.selected_value %}true{% else %}false{% endif %}">{{ val }}</button>{%- endfor -%}
+              </div>
+            </div>
+          {%- endif -%}
+        {%- endif -%}
+      {%- endfor -%}
+      {%- unless a_couleur -%}
+        {%- if product.metafields.tb.couleur != blank -%}
+          <div class="opt"><p class="lib">Couleur : <b>{{ product.metafields.tb.couleur }}</b></p>
+            <div class="coul"><button type="button" aria-pressed="true" aria-label="{{ product.metafields.tb.couleur | escape }}"><i style="background:{{ product.metafields.tb.couleur_hex | default: '#8d8d8d' }}"></i></button></div></div>
+        {%- endif -%}
+      {%- endunless -%}
+      <p class="conseil">Pas sûr de votre hauteur ? <a href="#hauteur">Mesurer mon plan</a></p>
+      <button class="btn btn-noir ajouter" id="btn-ajouter" type="submit" {% unless v.available %}disabled{% endunless %}>
+        {%- if v.available -%}Ajouter au panier · <span id="prix-btn">{{ v.price | money }}</span>{%- else -%}Bientôt disponible{%- endif -%}
+      </button>
+    {%- endform -%}
+
+    <div class="reass">
+      <div><svg class="ico"><use href="#i-camion"/></svg>Livraison offerte FR et BE</div>
+      <div><svg class="ico"><use href="#i-retour"/></svg>14 jours pour changer d'avis</div>
+      <div><svg class="ico"><use href="#i-bouclier"/></svg>Garantie légale 2 ans</div>
+    </div>
+
+    <div class="acc acc-achat">
+      {%- if product.metafields.tb.caracteristiques != blank -%}
+        <details open><summary>Caractéristiques</summary><div class="corps"><table>
+          {%- assign lignes = product.metafields.tb.caracteristiques.value | newline_to_br | split: '<br />' -%}
+          {%- for ligne in lignes -%}{%- assign l = ligne | strip -%}{%- if l != blank -%}{%- assign c = l | split: '|' -%}<tr><td>{{ c[0] }}</td><td>{{ c[1] }}</td></tr>{%- endif -%}{%- endfor -%}
+        </table></div></details>
+      {%- endif -%}
+      <details><summary>Garanties</summary><div class="corps"><p>Garantie légale de conformité de 2 ans, en France comme en Belgique.</p></div></details>
+      <details><summary>Livraison et retours</summary><div class="corps"><p>Livraison offerte en France et en Belgique.</p><p>Vous avez 14 jours après réception pour changer d'avis.</p></div></details>
+      {%- if product.description != blank -%}
+        <details><summary>Description</summary><div class="corps rte">{{ product.description }}</div></details>
+      {%- endif -%}
+    </div>
+  </div>
+</section>
+
+<div class="defile" aria-hidden="true"><div class="piste">
+  <span>Livraison offerte FR et BE</span><span>Hauteur d'assise écrite sur la fiche</span><span>14 jours pour changer d'avis</span><span>Garantie légale 2 ans</span><span>Une vraie personne répond</span>
+  <span>Livraison offerte FR et BE</span><span>Hauteur d'assise écrite sur la fiche</span><span>14 jours pour changer d'avis</span><span>Garantie légale 2 ans</span><span>Une vraie personne répond</span>
+</div></div>
+
+<div class="collante" id="collante" aria-hidden="true">
+  {%- if product.featured_media -%}{{ product.featured_media | image_url: width: 120 | image_tag: alt: '' }}{%- endif -%}
+  <div><p class="t">{{ product.title }}</p><p class="p" id="prix-collant">{{ v.price | money }}</p></div>
+  <button class="btn btn-noir" type="button" tabindex="-1" onclick="document.getElementById('tb-form-produit').requestSubmit()">Ajouter au panier</button>
+</div>
+
+<script type="application/json" id="tb-produit-json">{{ product | json }}</script>
+<script>
+  (function () {
+    var p = JSON.parse(document.getElementById('tb-produit-json').textContent);
+    var choisi = (p.variants.find(function (x) { return x.id == document.getElementById('tb-variante').value; }) || p.variants[0]).options.slice();
+    function argent(c) { return (c / 100).toLocaleString('fr-FR', { style: 'currency', currency: 'EUR' }); }
+    function maj() {
+      var v = p.variants.find(function (x) { return x.options.every(function (o, i) { return o === choisi[i]; }); });
+      var btn = document.getElementById('btn-ajouter');
+      if (!v) { btn.disabled = true; btn.textContent = 'Combinaison indisponible'; return; }
+      document.getElementById('tb-variante').value = v.id;
+      ['prix-haut', 'prix-collant'].forEach(function (id) { var e = document.getElementById(id); if (e) e.textContent = argent(v.price); });
+      btn.disabled = !v.available;
+      btn.innerHTML = v.available ? 'Ajouter au panier · <span id="prix-btn">' + argent(v.price) + '</span>' : 'Bientôt disponible';
+      var u = new URL(location.href); u.searchParams.set('variant', v.id); history.replaceState(null, '', u);
+    }
+    document.querySelectorAll('[data-tb-option]').forEach(function (g) {
+      var i = +g.dataset.tbOption;
+      g.querySelectorAll('button').forEach(function (b) {
+        b.addEventListener('click', function () {
+          g.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', 'false'); });
+          b.setAttribute('aria-pressed', 'true');
+          choisi[i] = b.dataset.v;
+          var lib = g.previousElementSibling && g.previousElementSibling.querySelector('b'); if (lib) lib.textContent = b.dataset.v;
+          maj();
+        });
+      });
+    });
+    var btn = document.getElementById('btn-ajouter'), bar = document.getElementById('collante');
+    if (btn && bar && 'IntersectionObserver' in window) {
+      new IntersectionObserver(function (e) { var hors = !e[0].isIntersecting && e[0].boundingClientRect.top < 0; bar.classList.toggle('visible', hors); bar.setAttribute('aria-hidden', hors ? 'false' : 'true'); }).observe(btn);
+    }
+    window.tbGlisser = function (s) { var g = document.getElementById('galerie'); g.scrollBy({ left: s * g.clientWidth, behavior: 'smooth' }); };
+    document.querySelectorAll('.vignettes button').forEach(function (v, i) { v.addEventListener('click', function () { var g = document.getElementById('galerie'); g.scrollTo({ left: i * g.clientWidth, behavior: 'smooth' }); }); });
+  })();
+</script>
+
+{% schema %}
+{ "name": "Produit (maquette)", "settings": [] }
+{% endschema %}
