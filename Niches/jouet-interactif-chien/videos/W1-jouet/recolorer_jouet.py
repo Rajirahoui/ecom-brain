@@ -40,7 +40,7 @@ def hsv2rgb(h, s, v):
         out[m] = np.stack([a[m], b[m], c[m]], -1)
     return out
 
-def recolorer(rgb, masque, chien):
+def recolorer(rgb, masque, chien, remplir_balle=True):
     x = rgb.astype(np.float64) / 255
     # tramage du GIF lissé avant de décider (sinon rouge moucheté)
     lisse = np.stack([ndi.gaussian_filter(x[..., c], 0.9) for c in range(3)], -1)
@@ -61,13 +61,23 @@ def recolorer(rgb, masque, chien):
     rougeatre = np.clip((28 - hd) / 10, 0, 1) * np.clip((s - 0.22) / 0.1, 0, 1)
     # partie épaisse du masque = la balle : remplie en rouge plein (la palette du GIF l'a souvent rendue couleur parquet)
     yy, xx = np.mgrid[-3:4, -3:4]; disque = (xx ** 2 + yy ** 2) <= 10
-    balle = ndi.binary_opening(masque, structure=disque)
+    balle = ndi.binary_opening(masque, structure=disque) if remplir_balle else np.zeros_like(masque)
+    lab, nb = ndi.label(balle)                       # une balle est ronde : on écarte les morceaux de corde allongés
+    for k in range(1, nb + 1):
+        ys, xs = np.where(lab == k)
+        if len(ys) < 5: balle[lab == k] = False; continue
+        val = np.linalg.eigvalsh(np.cov(np.stack([xs, ys])))
+        if np.sqrt(val[1] / max(val[0], 1e-6)) > 2.0: balle[lab == k] = False
     w_balle = np.clip(ndi.gaussian_filter(balle.astype(float), 0.6) * 1.3, 0, 1) * md
     w_cap_b = np.clip((v - 0.68) / 0.08, 0, 1) * np.clip((0.40 - s) / 0.08, 0, 1)
     a_r = np.maximum(w * t * r * (1 - w_capot), w_balle * (1 - w_cap_b))
     a_r = np.where(chien_d, w * t * r * rougeatre, a_r)
     a_c = np.where(chien_d, 0, np.maximum(w * w_capot, w_balle * w_cap_b))
     a_r = np.clip(ndi.gaussian_filter(a_r, 0.5) * 1.15, 0, 1)
+    # balle vue en anneau (centre couleur parquet dans le GIF) : on bouche le trou
+    sel = (a_r > 0.4) | (a_c > 0.4)
+    trous = ndi.binary_fill_holes(sel) & ~sel & md
+    a_r = np.maximum(a_r, np.clip(ndi.gaussian_filter(trous.astype(float), 0.5) * 1.3, 0, 1) * md)
     v_rouge = np.clip(v * 1.10, 0.30, 0.78)
     rouge_rgb = hsv2rgb(np.full_like(h, H_CIBLE), np.full_like(s, S_CIBLE), v_rouge)
     capot_rgb = hsv2rgb(h, s * 0.15, np.clip(v * 1.03, 0, 1))
@@ -75,14 +85,18 @@ def recolorer(rgb, masque, chien):
     out = out * (1 - a_c[..., None]) + capot_rgb * a_c[..., None]
     return (np.clip(out, 0, 1) * 255 + 0.5).astype(np.uint8), float(a_r.sum())
 
+# relevé à l'œil sur les planches de contrôle (zoom x3, toutes les images du jouet)
+ECLAIRS = {11, 89}          # jouet presque invisible, seul sur sa séquence : on garde l'origine
+FUITE_PARQUET = {37}        # le masque SAM2 déborde sur le parquet : pas de remplissage de balle
 stats = []
 for n in range(N):
     base = np.array(Image.open(f"{EX}/creme-png/{n:05d}.png").convert("RGB"))
     p = f"{TR}/masques-jouet/{n:05d}.png"
     masque = (np.array(Image.open(p)) > 127) if os.path.exists(p) else np.zeros(base.shape[:2], bool)
     chien = np.array(Image.open(f"{EX}/masques-chien/{n:05d}.png")) > 127
+    if n in ECLAIRS: masque = np.zeros_like(masque)        # jouet quasi invisible sur 1 image : pas d'éclair rouge
     if masque.any():
-        out, poids = recolorer(base, masque, chien)
+        out, poids = recolorer(base, masque, chien, remplir_balle=n not in FUITE_PARQUET)
     else:
         out, poids = base, 0.0
     Image.fromarray(out).save(f"{AS}/{n:05d}.png")
