@@ -56,6 +56,39 @@ for s in SEG:
             pa, pb = ca[c], cb[c]
             out[..., c] = ((1 - f) * pa[0] + f * pb[0]) * g[..., c] + ((1 - f) * pa[1] + f * pb[1])
         images[k] = out
+# balle en trop (Grok) : petite tache ronde rouge-brun dans une zone, remplacée par la moquette de la clé
+from scipy import ndimage as ndi
+for s in SEG:
+    nb = s.get("sans_balle")
+    if not nb: continue
+    x0, y0, x1, y1 = nb["zone"]; ref = charge(f"{ICI}/cles/cle-{nb['cle']:05d}.png")
+    for k in nb["images"]:
+        im = images[k]; R_, G_, B_ = im[..., 0], im[..., 1], im[..., 2]
+        m = (R_ - G_ > 40) & (R_ - B_ > 45) & (R_ > 95)
+        zone = np.zeros_like(m); zone[y0:y1, x0:x1] = True; m &= zone
+        lab, n = ndi.label(m); garde = np.zeros_like(m)
+        for j in range(1, n + 1):
+            c = lab == j; ys, xs = np.where(c)
+            h, w = np.ptp(ys) + 1, np.ptp(xs) + 1
+            if 12 <= c.sum() <= 400 and max(h, w) <= 2.2 * min(h, w): garde |= c
+            elif xs.min() <= 6 and c.sum() >= 3: garde |= c  # balle coupée par le bord gauche
+        if not garde.any():
+            journal.append(f"sans_balle img {k}: rien"); continue
+        zone_p = ndi.binary_dilation(garde, iterations=4)
+        # recalage local de la clé sur l'image (fenêtre autour de la tache, tache exclue) pour éviter une plinthe fantôme
+        ys, xs = np.where(zone_p)
+        fy = slice(max(0, ys.min() - 35), min(711, ys.max() + 35)); fx = slice(max(0, xs.min() - 35), min(400, xs.max() + 35))
+        hors = ~zone_p[fy, fx]
+        meil = None
+        for dy in range(-6, 7):
+            for dx in range(-6, 7):
+                sh = np.roll(np.roll(ref, dy, 0), dx, 1)
+                e = float(np.abs(sh[fy, fx] - im[fy, fx]).mean(axis=2)[hors].mean())
+                if meil is None or e < meil[0]: meil = (e, dy, dx)
+        sh = np.roll(np.roll(ref, meil[1], 0), meil[2], 1)
+        a = np.clip(ndi.gaussian_filter(zone_p.astype(np.float32), 1.5) * 1.5, 0, 1)[..., None]
+        images[k] = im * (1 - a) + sh * a
+        journal.append(f"sans_balle img {k}: {int(garde.sum())} px, decalage cle {meil[1]},{meil[2]}")
 print("\n".join(journal))
 manque = [k for k in range(N) if k not in images]
 assert not manque, f"images sans segment : {manque}"

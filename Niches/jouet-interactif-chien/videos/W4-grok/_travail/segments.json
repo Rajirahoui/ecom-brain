@@ -37,7 +37,18 @@
    "cles/cle-00022.png"
   ],
   "essai": 2,
-  "motif": "contrôle omar essai 1 : prompt corrigé d'omar, passe de correction unique"
+  "motif": "contrôle omar essai 1 : prompt corrigé d'omar, passe de correction unique",
+  "force": {
+   "18": 0,
+   "19": 2,
+   "20": 4,
+   "21": 6,
+   "22": 8,
+   "23": 11,
+   "24": 14,
+   "25": 22,
+   "26": 23
+  }
  },
  {
   "id": "A4",
@@ -92,7 +103,26 @@
    "cles/cle-00058.png"
   ],
   "essai": 2,
-  "motif": "contrôle omar essai 1 : prompt corrigé d'omar, passe de correction unique"
+  "motif": "contrôle omar essai 1 : prompt corrigé d'omar, passe de correction unique",
+  "sans_balle": {
+   "images": [
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62
+   ],
+   "zone": [
+    0,
+    250,
+    200,
+    420
+   ],
+   "cle": 62
+  }
  },
  {
   "id": "C1",
