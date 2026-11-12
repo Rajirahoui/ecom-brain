@@ -258,6 +258,8 @@ Généré par `_Scripts/tb_carrousel.py` depuis `fiches-produits/{f['slug']}.jso
 
 Contrôle : {c.get('controle', 'voir le journal de nuit du 13/11')}
 """, encoding="utf-8")
+    import shutil
+    shutil.rmtree(w, ignore_errors=True)  # prompts dans PROMPTS.md ; pas de doublons PNG dans le dépôt
     print(len(fichiers), "images rangées dans", d)
 
 
@@ -270,7 +272,7 @@ if __name__ == "__main__":
         print(generer(f, "01"))
     elif action == "reste":
         nums = sys.argv[3:] or ORDRE[1:]
-        with ThreadPoolExecutor(max_workers=8) as ex:
+        with ThreadPoolExecutor(max_workers=5) as ex:
             for r in ex.map(lambda n: generer(f, n), nums):
                 print(r)
     elif action == "ranger":

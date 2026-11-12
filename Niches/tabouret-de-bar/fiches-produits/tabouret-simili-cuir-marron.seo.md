@@ -1,0 +1,100 @@
+---
+type: fiche-produit
+niche: "Tabouret de bar"
+produit: "Tabouret de bar simili cuir marron, 4 pieds acier — lot de 2"
+fournisseur: "Temu 601102599222829"
+carrousel: "assets/carrousels/tabouret-simili-cuir-marron-v1/"
+statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
+source_donnees: "tabouret-simili-cuir-marron.json"
+---
+
+# Fiche produit — Tabouret de bar simili cuir marron, 4 pieds acier — lot de 2
+
+> Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-simili-cuir-marron.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
+> Chiffres = fournisseur (`refs/temu-601102599222829/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
+
+## SEO
+
+| Champ | Valeur |
+|---|---|
+| Titre (H1) | Tabouret de bar simili cuir marron, 4 pieds acier — lot de 2 |
+| Titre SEO (50 car.) | Tabouret de bar simili cuir marron 65 cm, lot de 2 |
+| Meta description (155 car.) | Lot de 2 tabourets de bar en simili cuir cognac : assise à 66,5 cm pour îlot de 90 à 95 cm, dossier capitonné, 4 pieds en acier, 150 kg. Livraison offerte. |
+| URL | `/products/tabouret-de-bar-simili-cuir-marron-65-cm-lot-de-2` |
+| Collections (tags) | tabouret-de-bar-marron, tabouret-de-bar-65-cm, tabouret-de-bar-avec-dossier, tabouret-de-bar-vintage, tabouret-de-bar-industriel, tabouret-de-bar-cuisine, chaise-de-bar, chaise-de-bar-65-cm, chaise-de-bar-cuisine, chaise-de-bar-confortable |
+
+## Prix
+
+Provisoire : **299.90 €** le lot de 2 (fournisseur 119.38 € × 2,5, arrondi à ,90). Tag `prix-provisoire`. Le vrai prix se fixe à l'étape 3.
+
+## Puces
+
+- **Assise à 66,5 cm**, pile pour un îlot de 90 à 95 cm
+- **Tient 150 kg** sur 4 pieds en acier
+- **Pour manger midi et soir**, dossier capitonné et assise de 9 cm
+- **S'essuie d'un coup d'éponge**, même après un café renversé
+
+## Description
+
+**Ce tabouret de bar ne se règle pas : son assise est à 66,5 cm du sol.** Sous un plan de travail ou un îlot standard de 90 à 95 cm, il laisse 25 à 30 cm pour les jambes, l'écart qu'il faut pour être bien installé. Mesurez votre plan avant de commander : au-delà de 95 cm, choisissez un tabouret réglable.
+
+### Un tabouret de bar avec dossier, fait pour manger
+
+- Un coussin de 9 cm d'épaisseur sur une assise de 46 cm de large.
+- Un dossier capitonné de 43 cm de large, qui tient le bas du dos pendant le repas.
+- Un repose-pieds rond, fixé aux quatre pieds.
+
+### Quatre pieds en acier et des patins
+
+Quatre pieds carrés en acier noir, reliés par le repose-pieds, avec des patins dessous pour ne pas rayer le sol. Le fabricant annonce une charge maximale de 150 kg.
+
+### Un simili cuir cognac qui se nettoie à l'éponge
+
+Un simili cuir marron cognac au grain légèrement vieilli, l'esprit bistrot sans l'entretien du cuir. Le fabricant le donne comme facile à nettoyer : une éponge humide suffit, même après un café renversé.
+
+Par lot de 2. Hauteur totale 98 cm : il ne se range pas sous un plan de 90 cm.
+
+## Caractéristiques
+
+| | |
+|---|---|
+| Revêtement | simili cuir (PU), marron cognac |
+| Hauteur d'assise | 66,5 cm, fixe |
+| Plan conseillé | 90 à 95 cm |
+| Hauteur totale | 98 cm |
+| Assise | 46 × 39,5 cm, coussin de 9 cm |
+| Dossier | 43 cm de large, capitonné |
+| Piètement | 4 pieds en acier, repose-pieds, patins |
+| Emprise au sol | 41 × 41 cm |
+| Poids | 8,5 kg par tabouret |
+| Charge maximale | 150 kg (donnée du fabricant) |
+| Contenu | 2 tabourets |
+
+## FAQ
+
+| Question | Réponse |
+|---|---|
+| Quelle hauteur de tabouret pour un îlot de 90 cm ? | Retirez 25 à 30 cm à la hauteur de votre plan. Avec son assise à 66,5 cm, ce tabouret va aux plans de 90 à 95 cm. |
+| Est-ce qu'il est bancal ? | Il repose sur 4 pieds en acier reliés par le repose-pieds, avec des patins dessous. |
+| Le simili cuir tache-t-il ? | Le fabricant le donne comme facile à nettoyer : une éponge humide suffit, même après un verre renversé. |
+| Le dossier passe-t-il sous le plan de travail ? | Non : avec 98 cm de haut, il ne se range pas sous un plan de 90 cm. Prévoyez la place autour de l'îlot. |
+| Et si la hauteur ne va pas ? | Vous avez 14 jours après réception pour nous le retourner. |
+
+## Textes alternatifs des images (ordre du carrousel)
+
+1. Lot de 2 tabourets de bar en simili cuir marron sur fond blanc
+2. Quatre tabourets de bar simili cuir marron devant un îlot de cuisine
+3. Tabouret de bar simili cuir, assise à 66,5 cm pour îlot de 90 à 95 cm
+4. Simili cuir cognac du tabouret de bar nettoyé à l'éponge
+5. Pieds en acier et patins du tabouret de bar, 150 kg
+6. Tabouret de bar simili cuir avec dossier capitonné et repose-pieds
+7. Dossier capitonné du tabouret de bar simili cuir
+8. Cotes du tabouret de bar simili cuir marron
+9. Avis client, tabouret de bar velours marron
+
+## À valider avant la mise en ligne
+
+- [ ] Prix réel (étape 3).
+- [ ] Délai de livraison et frais de retour.
+- [ ] Cotes et charge mesurées sur un échantillon.
+- [ ] Provenance de l'avis de la slide 11 (Chirine D., tabouret velours) déclarée sur la fiche.

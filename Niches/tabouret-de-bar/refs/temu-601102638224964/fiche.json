@@ -1,0 +1,139 @@
+{
+  "plateforme": "temu",
+  "id": "601102638224964",
+  "titre": "Contemporary Bar Stool Collection of 2 Or 3, Adjustable Height Faux PU Leather Bar Stool, 360° Rotating, Backrest-Free, Hydraulic Kitchen Counter Stool, Supports Up to 136.08 KG, Available in Black And Brown",
+  "prix": "77,84€-119,83€",
+  "vendus": 416,
+  "vendeur": null,
+  "specs": [
+    {
+      "nom": "Material",
+      "valeurs": [
+        "Fabric"
+      ]
+    },
+    {
+      "nom": "Item Shape",
+      "valeurs": [
+        "Other"
+      ]
+    },
+    {
+      "nom": "Seat Material",
+      "valeurs": [
+        "Fabric"
+      ]
+    },
+    {
+      "nom": "Barstool Features",
+      "valeurs": [
+        "Swivel-feature"
+      ]
+    },
+    {
+      "nom": "Frame Material",
+      "valeurs": [
+        "Metal"
+      ]
+    },
+    {
+      "nom": "Style",
+      "valeurs": [
+        "Modern"
+      ]
+    },
+    {
+      "nom": "Power Supply",
+      "valeurs": [
+        "Use Without Electricity"
+      ]
+    },
+    {
+      "nom": "Contain Wooden Materials",
+      "valeurs": [
+        "No"
+      ]
+    },
+    {
+      "nom": "Brand",
+      "valeurs": [
+        "RIKNUXI"
+      ]
+    },
+    {
+      "nom": "Battery Properties",
+      "valeurs": [
+        "Without Battery"
+      ]
+    },
+    {
+      "nom": "Assembled or not",
+      "valeurs": [
+        "Yes"
+      ]
+    },
+    {
+      "nom": "Gas Spring Level",
+      "valeurs": [
+        "Level 2"
+      ]
+    },
+    {
+      "nom": "Item ID",
+      "valeurs": [
+        "WT5682447"
+      ]
+    },
+    {
+      "nom": "Origin",
+      "valeurs": [
+        "Zhejiang, China"
+      ]
+    }
+  ],
+  "variantes": [
+    {
+      "specs": [
+        "Color: Black",
+        "Quantity: 2pcs"
+      ],
+      "prix": "79,33€",
+      "stock": 39,
+      "image": "https://img.kwcdn.com/product/fancy/e94bc82e-bd82-4a2d-bb1f-1542c540bb75.jpg"
+    },
+    {
+      "specs": [
+        "Color: Black",
+        "Quantity: 3pcs"
+      ],
+      "prix": "119,83€",
+      "stock": 35,
+      "image": "https://img.kwcdn.com/product/fancy/19782677-9f23-4cfe-8098-3f15e4d290a7.jpg"
+    },
+    {
+      "specs": [
+        "Color: Brown",
+        "Quantity: 2pcs"
+      ],
+      "prix": "77,84€",
+      "stock": 33,
+      "image": "https://img.kwcdn.com/product/fancy/abb245be-6980-406b-bb9d-f63ee35ed7f6.jpg"
+    },
+    {
+      "specs": [
+        "Color: Brown",
+        "Quantity: 3pcs"
+      ],
+      "prix": "119,83€",
+      "stock": 45,
+      "image": "https://img.kwcdn.com/product/fancy/db4b7f6a-4e6e-416a-8e40-33f9c535548c.jpg"
+    }
+  ],
+  "url_source": "https://www.temu.com/goods.html?goods_id=601102638224964",
+  "recupere_le": "2026-11-12",
+  "images": {
+    "galerie": 16,
+    "variantes": 4,
+    "description": 0
+  }
+}
