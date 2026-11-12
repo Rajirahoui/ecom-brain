@@ -24,7 +24,7 @@ Tout a été fait avec Codex en ligne de commande. Prompts exacts : `PROMPTS.md`
 | # | Fichier | Rôle | Texte gravé |
 |---|---|---|---|
 | 1 | `01-cover-fond-blanc.png` | Cover, lot de 2 sur fond blanc | aucun |
-| 2 | `02-ilot-matin.png` | 4 tabourets de dos, face à l'îlot, petit-déjeuner servi | aucun |
+| 2 | `02-ilot-matin.png` | 4 tabourets de dos face à l'îlot, vus de trois-quarts arrière, petit-déjeuner servi | aucun |
 | 3 | `03-hauteur.png` | La bonne hauteur | « Assise de 62 à 84 cm / pour un plan de 90 à 110 cm » |
 | 4 | `04-macro-tissu.png` | La matière : une main sur les carrés matelassés | aucun |
 | 5 | `05-tient-150-kg.png` | La tenue | « Tient 150 kg » · « Vérin à gaz » · « Socle Ø 39 cm » |

@@ -301,3 +301,28 @@ Change seulement le CONTENU de la carte, de haut en bas, textes EXACTS, rien d'a
 
 La citation est plus longue : agrandis la carte en hauteur, toujours centrée entre les deux tabourets, sans toucher ni cacher aucun tabouret. Orthographe française exacte avec tous les accents (très, qualité, là, satisfaite, velours). Aucun autre mot, aucun badge, aucune icône. Carré 1:1.
 ```
+
+## 02 — retenue (de dos, angle trois-quarts arrière)
+
+Raji : de dos, mais avec un angle qui laisse voir les tabourets, comme sur l'original. Pièces jointes : cover, photo fournisseur, ancienne slide 2 (cuisine), slide 2 du velours (angle seulement). La vue de face plate est archivée.
+
+```text
+Génère une image : slide 2 du carrousel, aucun texte sur l'image.
+
+- CUISINE et PETIT-DÉJEUNER : exactement ceux de la troisième image jointe (îlot blanc avec un épais plan en chêne clair, façades blanches laquées, crédence anthracite, parquet chêne clair à bâtons rompus, suspensions noires, voilages blancs fermés ; sur le plan : bols, mugs, carafe de jus d'orange, verres, pain sur une planche, coupe de fruits).
+- ANGLE : celui de la quatrième image jointe (un exemple : autre cuisine, autres tabourets, n'en reprends QUE l'angle et la composition). Vue de TROIS-QUARTS, appareil placé en diagonale par rapport à l'îlot, environ 35 à 40° de son axe, à hauteur de hanche, derrière les tabourets. Ce n'est PAS une vue de face plate.
+- TABOURETS : EXACTEMENT 4 des nôtres, rangés DE DOS, face à l'îlot, comme prêts pour le petit-déjeuner, en une ligne qui s'éloigne en diagonale le long de l'îlot. Grâce à l'angle, on voit bien leur forme : l'arrière lisse du dossier avec son passepoil, le côté du dossier qui descend vers l'assise, l'épaisseur du coussin, la platine pivotante, les quatre pieds carrés en acier noir, l'anneau repose-pieds et les patins. Le plus proche est grand dans le cadre et entier jusqu'au sol, les suivants diminuent avec la perspective, aucun ne chevauche le suivant. Aucun tabouret n'est pivoté vers l'appareil.
+- échelle : l'assise à environ 25 à 30 cm sous le plan, les dossiers ne traversent jamais le plan.
+- lumière du matin venue de la gauche, ombres longues des tabourets sur le parquet.
+- couleur : simili cuir cognac EXACTEMENT comme la cover jointe (première image) : pas orange vif, pas rouge, pas chocolat.
+
+RULES: real photograph, not a render, slight grain, light with a coherent source. Interior only: every window or glazed door is covered by a closed curtain or opaque sheer, nothing outside visible, no rooftops, no sky. No human figure in any frame, poster or figurine. No wine glass, no bottle of alcohol. No woman, no visible face. No logo, no brand, no watermark, no stray text. Square 1:1.
+
+THE STOOL MUST BE EXACTLY THE ONE OF THE ATTACHED SUPPLIER PHOTOS — copy its shape, do not invent:
+- upholstery: matte faux leather (PU) in warm cognac / caramel brown, with a subtle vintage grain (slightly lighter mottling), exactly the colour of the supplier photos — not orange, not red, not dark chocolate;
+- backrest: one wide panel, slightly curved to hug the back, nearly straight top edge with rounded corners, its sides tapering slightly down toward the seat; NO armrests;
+- the inside of the backrest is button-tufted: covered buttons in four staggered rows (4, 3, 4, 3) linked by diagonal stitched creases forming diamonds; the outside of the backrest is smooth, with a piped edge;
+- seat: a thick square cushion (9 cm) with slightly rounded front corners, smooth, with a stitched welt along its edges, no buttons on the seat;
+- frame: a black square swivel plate under the seat, then FOUR square-section matte black steel legs, slightly splayed, one round black tubular footrest ring fixed inside the four legs at about one third of their height, small black floor pads; NO central column, NO gas lift, NO lever;
+- proportions: seat height 66.5 cm, total height 98 cm, seat 46 cm wide, backrest 43 cm wide, footprint 41 x 41 cm.
+```

@@ -204,3 +204,27 @@ THE STOOL MUST BE EXACTLY THE ONE OF THE ATTACHED SUPPLIER PHOTOS — copy its s
 - proportions: seat 44 cm wide and 37 cm deep, backrest 32 cm above the seat, seat height adjustable from 62 to 84 cm.
 ```
 
+
+## 02 — retenue (de dos, angle trois-quarts arrière)
+
+Raji : de dos, mais avec un angle qui laisse voir les tabourets, comme sur l'original. Pièces jointes : cover, photo fournisseur, ancienne slide 2 (cuisine), slide 2 du velours (angle seulement). La vue de face plate est archivée.
+
+```text
+Génère une image : slide 2 du carrousel, aucun texte sur l'image.
+
+- CUISINE et PETIT-DÉJEUNER : exactement ceux de la troisième image jointe (îlot blanc avec un épais plan en chêne clair, façades blanches laquées, crédence anthracite, parquet chêne clair à bâtons rompus, suspensions noires, voilages blancs fermés ; sur le plan : bols, mugs, carafe de jus d'orange, verres, pain sur une planche, coupe de fruits).
+- ANGLE : celui de la quatrième image jointe (un exemple : autre cuisine, autres tabourets, n'en reprends QUE l'angle et la composition). Vue de TROIS-QUARTS, appareil placé en diagonale par rapport à l'îlot, environ 35 à 40° de son axe, à hauteur de hanche, derrière les tabourets. Ce n'est PAS une vue de face plate.
+- TABOURETS : EXACTEMENT 4 des nôtres, rangés DE DOS, face à l'îlot, comme prêts pour le petit-déjeuner, en une ligne qui s'éloigne en diagonale le long de l'îlot. Grâce à l'angle, on voit bien leur forme : l'arrière uni du dossier en tissu, le côté du dossier qui descend vers l'assise, l'épaisseur de l'assise, la manette, le vérin chromé, le repose-pieds chromé et le socle disque chromé. Le plus proche est grand dans le cadre et entier jusqu'au sol, les suivants diminuent avec la perspective, aucun ne chevauche le suivant. Aucun tabouret n'est pivoté vers l'appareil.
+- échelle : l'assise à environ 25 à 30 cm sous le plan, les dossiers ne traversent jamais le plan.
+- lumière du matin venue de la gauche, ombres longues des tabourets sur le parquet.
+- couleur : tissu gris clair EXACTEMENT comme la cover jointe (première image), chromes brillants : pas beige, pas bleuté.
+
+RULES: real photograph, not a render, slight grain, light with a coherent source. Interior only: every window or glazed door is covered by a closed curtain or opaque sheer, nothing outside visible, no rooftops, no sky. No human figure in any frame, poster or figurine. No wine glass, no bottle of alcohol. No woman, no visible face. No logo, no brand, no watermark, no stray text. Square 1:1.
+
+THE STOOL MUST BE EXACTLY THE ONE OF THE ATTACHED SUPPLIER PHOTOS — copy its shape, do not invent:
+- upholstery: light grey linen-look woven fabric with a fine visible weave, exactly the cool light grey of the supplier photos — not beige, not blue, not dark grey;
+- one-piece L-shaped shell, NO armrests: a rectangular backrest with softly rounded corners, slightly curved, whose lower sides flare down into the seat;
+- channel-stitched soft square pads: 3 columns x 2 rows of square pads on the inside of the backrest, 3 columns x 3 rows on the seat; the back of the backrest is plain fabric;
+- base: one slim polished CHROME gas-lift column, a short black height lever under the seat on the right side, a round polished CHROME tubular footrest ring set slightly forward of the column on a small bracket, a wide polished CHROME disc base (diameter 39 cm) with a thin black rubber ring underneath;
+- proportions: seat 44 cm wide and 37 cm deep, backrest 32 cm above the seat, seat height adjustable from 62 to 84 cm.
+```

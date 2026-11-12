@@ -1,0 +1,111 @@
+{
+  "plateforme": "temu",
+  "id": "601101558970824",
+  "titre": "Bar Stools Set Of 2 |Ergonomic Upholstered Wooden Bar Chairs with Backrest |Modern Adjustable Swivel Gas Lift Counter Height Barstools for Kitchen Island Or Breakfast Bar",
+  "prix": "84,51€-94,23€",
+  "vendus": 1000,
+  "vendeur": null,
+  "specs": [
+    {
+      "nom": "Material",
+      "valeurs": [
+        "Metal"
+      ]
+    },
+    {
+      "nom": "Item Shape",
+      "valeurs": [
+        "Square"
+      ]
+    },
+    {
+      "nom": "Style",
+      "valeurs": [
+        "Modern"
+      ]
+    },
+    {
+      "nom": "Power Supply",
+      "valeurs": [
+        "Use Without Electricity"
+      ]
+    },
+    {
+      "nom": "Contain Wooden Materials",
+      "valeurs": [
+        "No"
+      ]
+    },
+    {
+      "nom": "Brand",
+      "valeurs": [
+        "AIVERMEIL"
+      ]
+    },
+    {
+      "nom": "Assembled or not",
+      "valeurs": [
+        "Yes"
+      ]
+    },
+    {
+      "nom": "Gas Spring Level",
+      "valeurs": [
+        "Without Lifting Gas Rod"
+      ]
+    },
+    {
+      "nom": "Item ID",
+      "valeurs": [
+        "MA3505755"
+      ]
+    },
+    {
+      "nom": "Origin",
+      "valeurs": [
+        "Zhejiang, China"
+      ]
+    }
+  ],
+  "variantes": [
+    {
+      "specs": [
+        "Color: Green"
+      ],
+      "prix": "89,40€",
+      "stock": 23,
+      "image": "https://img.kwcdn.com/product/fancy/698a75cf-d5d3-4739-b2de-7212daa67fc8.jpg"
+    },
+    {
+      "specs": [
+        "Color: Deep Gray"
+      ],
+      "prix": "84,51€",
+      "stock": 40,
+      "image": "https://img.kwcdn.com/product/fancy/b583e56c-c6c8-43ae-ada9-d42cb243e965.jpg"
+    },
+    {
+      "specs": [
+        "Color: Gray"
+      ],
+      "prix": "93,14€",
+      "stock": 25,
+      "image": "https://img.kwcdn.com/product/fancy/45568253-ba73-47bc-94d5-85a1fc75dba0.jpg"
+    },
+    {
+      "specs": [
+        "Color: Beige"
+      ],
+      "prix": "94,23€",
+      "stock": 16,
+      "image": "https://img.kwcdn.com/product/fancy/49e6fcea-6a7e-4759-b765-52e2e093c5c2.jpg"
+    }
+  ],
+  "url_source": "https://www.temu.com/fr-en/bar-stools-set-of-2-ergonomic-upholstered-wooden-bar-chairs-with-backrest-modern-adjustable-swivel-gas-lift-counter-height-barstools-for-kitchen-island-or--g-601101558970824.html",
+  "recupere_le": "2026-11-12",
+  "images": {
+    "galerie": 20,
+    "variantes": 4,
+    "description": 0
+  }
+}

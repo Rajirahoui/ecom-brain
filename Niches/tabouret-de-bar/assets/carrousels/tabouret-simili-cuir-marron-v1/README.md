@@ -22,7 +22,7 @@ Même schéma que le carrousel validé `tabouret-velours-pivotant-marron-v1` : 9
 | # | Fichier | Rôle | Texte gravé |
 |---|---|---|---|
 | 1 | `01-cover-fond-blanc.png` | Cover, lot de 2 sur fond blanc | aucun |
-| 2 | `02-ilot-matin.png` | 4 tabourets de dos, rangés face à l'îlot, petit-déjeuner servi | aucun |
+| 2 | `02-ilot-matin.png` | 4 tabourets de dos face à l'îlot, vus de trois-quarts arrière, petit-déjeuner servi | aucun |
 | 3 | `03-hauteur.png` | La bonne hauteur | « Assise à 66,5 cm / pour un îlot de 90 à 95 cm » |
 | 4 | `04-macro-simili.png` | La matière : une éponge essuie du café sur l'assise | aucun |
 | 5 | `05-tient-150-kg.png` | La tenue | « Tient 150 kg » · « Pieds en acier » · « Patins de protection » |
