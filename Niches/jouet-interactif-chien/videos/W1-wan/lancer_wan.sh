@@ -36,7 +36,7 @@ print(json.dumps({
     "resolution": "720p",
     "aspect_ratio": "9:16",
     "duration": 0,
-    "audio_setting": "origin",
+    "audio_setting": "auto",
     "prompt_extend": False,
     "watermark": False,
   }
