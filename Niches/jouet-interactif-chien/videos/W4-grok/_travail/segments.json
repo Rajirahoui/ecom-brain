@@ -37,7 +37,18 @@
    "cles/cle-00022.png"
   ],
   "essai": 3,
-  "motif": "essais 1-2 : jouet gardé dans la gueule ; le chien doit poser le jouet au sol, demande de Raji"
+  "motif": "essais 1-2 : jouet gardé dans la gueule ; le chien doit poser le jouet au sol, demande de Raji",
+  "force": {
+   "18": 0,
+   "19": 3,
+   "20": 15,
+   "21": 16,
+   "22": 17,
+   "23": 18,
+   "24": 19,
+   "25": 21,
+   "26": 23
+  }
  },
  {
   "id": "A4",
@@ -51,7 +62,17 @@
    "cles/cle-00031.png"
   ],
   "essai": 3,
-  "motif": "essai 2 : chien dressé trop haut (tête à mi-store) ; prompt d'omar « short low hop », demande de Raji"
+  "motif": "essai 2 : chien dressé trop haut (tête à mi-store) ; prompt d'omar « short low hop », demande de Raji",
+  "force": {
+   "28": 3,
+   "29": 4,
+   "30": 5,
+   "31": 6,
+   "32": 7,
+   "33": 20,
+   "34": 21,
+   "35": 22
+  }
  },
  {
   "id": "B1",
