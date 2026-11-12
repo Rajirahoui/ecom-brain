@@ -95,7 +95,10 @@ for k in range(N):
     out = images[k]
     for (a, b), m in groupes.items():
         if a <= k <= b:
-            coeur = ndi.binary_dilation(m, iterations=1)
+            src = S[k]
+            mn, mx = src.min(axis=2), src.max(axis=2)
+            # lettres + leurs pixels gris clairs (barre fine des « e ») de CETTE image, sans le crème du chien
+            coeur = ndi.binary_dilation(m, iterations=1) | (ndi.binary_dilation(m, iterations=2) & (mn > 150) & (mx - mn < 35))
             anneau = ndi.binary_dilation(m, iterations=3) & ~coeur
             src = S[k]
             out[coeur] = src[coeur]
