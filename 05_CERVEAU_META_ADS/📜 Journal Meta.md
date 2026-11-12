@@ -106,3 +106,8 @@ Courbes SimilarWeb ajoutées partout (règle du décollage) : rhona 749/6195/144
 - **Ingest** : 7 lecteurs en parallèle → 4 pages sources v2, 7 nouvelles pages (proof-market, angle-switch, seasonal-launch, produit-cash-flow-vs-brand, concurrence-par-marche, carte-des-marches-ecom, product-tracker), 23 pages v1 enrichies d'un encadré « v2 fait foi ».
 - **Bascule** : PLAYBOOK réécrit en v2 (v1 archivé `_Archives/`), checklist boutique v2 (v1 archivée), CLAUDE.md (hiérarchie v2 > v1), START HERE (et retrait des mentions résiduelles du gate halal supprimé le 2026-07-29), DASHBOARD, recette + scripts `_Scripts/qamar-v2/`.
 - **Alertes ⚖️ laissées à l'utilisateur** : suppression du bandeau cookies, avis réécrits sans origine, prix barrés fictifs, achat de BM/comptes, copie des visuels/textes concurrents, faux témoignages en native ads.
+
+## [2026-11-12] Jouet interactif chien (Tildane) — sélection des 8 pubs du testing
+- **Demande de Raji** : sélectionner les pubs du concurrent à mettre en testing, uniquement celles qui renvoient à la fiche du produit seul, pas au pack.
+- **Constat** : la page Meta de Benny & Bailey (703242512866176, ex-TinyFetch) n'a plus aucune pub active ce soir. Les 142 actives du 09-11 (US, CA, AU, NZ) ont disparu de la Bibliothèque ; site toujours en ligne. À revérifier le 13-11.
+- **Sélection** : 3 pubs Benny & Bailey validées (> 1 mois) + 3 pubs TinyFetch validées (même page, même produit, 34 à 56 jours) + 2 pubs Benny & Bailey récentes. Écartées : 2 pubs pack, 1 page spéciale race. Détail, liens et alertes ⚖️ : `Campagnes/Jouet-interactif-chien/2026-11-12 - Sélection des 8 pubs du testing.md`. Vidéos TinyFetch dans `raw/concurrents/tinyfetch-pubs-2026-11-12/`.
