@@ -35,7 +35,7 @@ def coefs(a, b):
     return [np.polyfit(a[..., c].ravel()[::7], b[..., c].ravel()[::7], 1) for c in range(3)]
 
 # image Grok imposée avant un raccord (contrôle omar, essai 2) : se rapprocher de la clé suivante
-FORCE = {45: 23, 97: 23}
+FORCE = {45: 23, 89: 23, 97: 23}
 images, journal = {}, []
 ST = os.path.join(ICI, 'sans-texte'); os.makedirs(ST, exist_ok=True)
 deja = len(glob.glob(f'{ST}/*.png')) == N

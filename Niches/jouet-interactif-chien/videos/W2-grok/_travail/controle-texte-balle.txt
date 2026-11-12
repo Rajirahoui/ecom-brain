@@ -1,11 +1,11 @@
 TEXTE : 5 pires (blanc sur les lettres - blanc autour) :
-  img 84 zone (105, 109) : lettres 0.20 / autour 0.14 -> 0.06
   img 76 zone (105, 109) : lettres 0.34 / autour 0.29 -> 0.05
-  img 89 zone (0, 0) : lettres 0.16 / autour 0.12 -> 0.04
   img 81 zone (105, 109) : lettres 0.10 / autour 0.07 -> 0.03
-  img 84 zone (0, 0) : lettres 0.11 / autour 0.08 -> 0.03
+  img 79 zone (0, 0) : lettres 0.14 / autour 0.11 -> 0.03
+  img 84 zone (105, 109) : lettres 0.06 / autour 0.03 -> 0.03
+  img 85 zone (0, 0) : lettres 0.05 / autour 0.03 -> 0.03
   (dans le GIF, avec texte : environ 1.00)
-BALLE : 29 images signalées
+BALLE : 27 images signalées
   img 4 : balle déplacée de 105 px
   img 5 : balle déplacée de 111 px
   img 6 : balle déplacée de 115 px
@@ -30,8 +30,6 @@ BALLE : 29 images signalées
   img 48 : balle déplacée de 64 px
   img 50 : balle déplacée de 89 px
   img 64 : balle étirée (allongement 3.7 vs GIF 1.1)
-  img 84 : balle déplacée de 180 px
-  img 86 : balle étirée (allongement 2.7 vs GIF 0.0)
-  img 87 : balle étirée (allongement 3.0 vs GIF 1.7)
-  img 88 : balle étirée (allongement 3.6 vs GIF 0.0)
-  img 89 : balle étirée (allongement 2.6 vs GIF 1.3)
+  img 84 : balle déplacée de 182 px
+  img 87 : balle déplacée de 195 px
+  img 89 : balle déplacée de 212 px
