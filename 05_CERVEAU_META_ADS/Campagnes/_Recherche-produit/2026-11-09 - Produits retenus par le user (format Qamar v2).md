@@ -170,3 +170,12 @@ tags: [recherche-produit, early-market, qamar-v2, product-tracker]
 ### Balle interactive : veona-home.com (France), 10/11 08h17
 - Boutique généraliste française (chiffons, nid pour chat, gourde en cuivre…) qui a mis en ligne **« Zoomi™ – Balle Interactive Automatique pour Chien »** à **31,90 €** (fiche du 23/10).
 - Sur Meta au 10/11 : 13 pubs actives, **toutes pour ses chiffons microfibres** → **aucune pub pour la balle**. Ce n'est pas encore un concurrent publicitaire ; à revoir lors du point mensuel du 12/11.
+
+## 3. Tondeuse anti-nœuds pour chat (#29 PelsFin) : les offres comparées (12/11 ~21h45, question du user)
+
+Question du user : « hjemova vend mais n'a pas une bonne offre, y a-t-il de l'argent à faire ? »
+
+- **hjemova.dk (DK)**, fiche créée le 30/09 : 299 DKK (≈ 40 €, barré 449) ; offre 1 / 2 / 3 pièces (299 / 449 / 549 DKK), minuteur « Black November », livraison gratuite, garantie 90 jours, Klarna en 3 fois, 99 avis à 4,8. L'offre existe. Ce qui est faible, c'est la page : texte recopié de leur ancien rasoir pour humains (« Velora », « garder la peau lisse »), mots suédois (« KÖP MER & SPARA MER »), vente croisée d'un rasoir pour humains, faux « 87 % vendu ». Et le lot de 2 ou 3 tondeuses n'a pas de sens pour un propriétaire d'un seul chat.
+- **chatinou.com (FR)**, le concurrent direct en France (84 pubs depuis le 04/11) : 39,95 € (barré 49,95) avec livraison et tête de rechange offertes ; « Pack mue » à 49,95 € avec 3 cadeaux (tête de rechange, gant, brosse) ; essai 30 jours remboursé ; caution d'une vétérinaire « Dre Julie Étienne » (non vérifiée) ; texte fort sur le bruit (35 dB) et la peau ; avant / après ; lot tondeuse + brosse à 58,85 €.
+- **Lecture** : le trou « bonne offre » existe au Danemark, pas en France. En France, chatinou a déjà construit l'offre forte (cadeaux plutôt que quantités, essai, caution). Entrer en France = l'attaquer de face. Pistes : un autre pays européen sans vendeur fort, ou en France un angle que chatinou ne prend pas.
+- Marge : AliExpress 9,89 € ; vente 39,95 € = × 4 ; pack avec brosse et gant reste au-dessus de × 3.
