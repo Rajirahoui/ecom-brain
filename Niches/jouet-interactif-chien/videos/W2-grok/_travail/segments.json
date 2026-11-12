@@ -27,25 +27,40 @@
   "id": "B2",
   "a": 26,
   "b": 36,
-  "prompt": "Handheld smartphone video, one continuous shot, no cuts. The same small short-haired black-and-tan chihuahua and the same blue ball toy with its blue rope as in the first frame. The blue ball rolls off the rug toward the bottom right onto the dark wood floor, dragging its blue rope; the chihuahua lifts its head and steps after it. The phone drifts slightly. Real dog, natural fast motion, no morphing, the dog keeps the same black-and-tan coat, no text, no captions.",
+  "prompt": "Handheld smartphone video, one continuous shot, no cuts, no zoom, no camera rotation unless stated, no reframing. The same small short-haired black-and-tan chihuahua and the same blue ball toy with its blue rope as in the first frame. @image1 is the exact last frame of this clip. @image2 is the exact frame reached halfway through the clip. Camera almost still, looking down at the front edge of the cream rug on the dark wood floor, framing unchanged. Start: the chihuahua stands at the front edge of the rug, right of center, head down, nose on the blue ball. The blue ball rolls slowly to the LEFT along the front edge of the rug and reaches the center-left halfway through, as in @image2. Then it rolls back to the RIGHT along the same edge, its blue rope trailing flat and horizontal to its left, and stops on the wood floor right of center, just below the rug edge. The chihuahua stays at the top center of the rug, takes one small step back and lowers its chest into a play bow, watching the ball. The ball never rolls toward the camera. End exactly on @image1: the dog in a play bow at upper left of center, the ball right of center with its rope lying horizontally to the left. Real dog, natural motion, no morphing, the dog keeps the same black-and-tan coat, no text, no captions.",
   "clip": "clips/B2.mp4",
-  "dernier": false
+  "dernier": false,
+  "refs": [
+   "cles/cle-00036.png",
+   "cles/cle-00031.png"
+  ],
+  "essai": 2
  },
  {
   "id": "B3",
   "a": 36,
   "b": 46,
-  "prompt": "Handheld smartphone video, one continuous shot, no cuts. The same small short-haired black-and-tan chihuahua and the same blue ball toy with its blue rope as in the first frame. The chihuahua runs after the blue ball onto the dark wood floor and pounces on it, head down, close to the camera; the phone moves toward the ball and tilts down. Real dog, natural fast motion, no morphing, the dog keeps the same black-and-tan coat, no text, no captions.",
+  "prompt": "Handheld smartphone video, one continuous shot, no cuts, no zoom, no camera rotation unless stated, no reframing. The same small short-haired black-and-tan chihuahua and the same blue ball toy with its blue rope as in the first frame. @image1 is the exact last frame of this clip. @image2 is the exact frame reached halfway through the clip. Start: the chihuahua in a play bow at the top of the frame, the blue ball on the wood floor at the right with its rope lying to the left. The chihuahua walks to the RIGHT along the front edge of the rug toward the ball, while the ball rolls a little further to the right and down on the wood floor: halfway through, the dog is at the upper right and the ball at the lower right, as in @image2. Then the ball rolls back to the LEFT toward the center and the dog walks down after it and stops over it in the center of the frame, head down, nose on the ball, rope to the right. The dog walks, it never jumps or pounces. The camera follows smoothly and turns slowly so the rug edge ends almost horizontal near the top of the frame. End exactly on @image1. Real dog, natural motion, no morphing, the dog keeps the same black-and-tan coat, no text, no captions.",
   "clip": "clips/B3.mp4",
-  "dernier": false
+  "dernier": false,
+  "refs": [
+   "cles/cle-00046.png",
+   "cles/cle-00041.png"
+  ],
+  "essai": 2
  },
  {
   "id": "B4",
   "a": 46,
   "b": 56,
-  "prompt": "Handheld smartphone video, one continuous shot, no cuts. The same small short-haired black-and-tan chihuahua and the same blue ball toy with its blue rope as in the first frame. The phone pulls back and rises, revealing more of the rug and the sofa; the chihuahua pushes the blue ball along the bottom edge of the rug, head down. Real dog, natural fast motion, no morphing, the dog keeps the same black-and-tan coat, no text, no captions.",
+  "prompt": "Handheld smartphone video, one continuous shot, no cuts, no zoom, no camera rotation unless stated, no reframing. The same small short-haired black-and-tan chihuahua and the same blue ball toy with its blue rope as in the first frame. @image1 is the exact last frame of this clip. @image2 is the exact frame reached halfway through the clip. Start: the chihuahua at the front edge of the rug in the center, head down over the blue ball on the wood floor, rope tangled. The dog stays at the rug edge in the same spot the whole time, nosing and pawing the ball, the rope curling around its front paws; it never walks toward the camera and never backs away. Meanwhile the camera slowly moves back and up in a straight line, so the dog gets smaller and more of the wood floor, the rug and the gray sofa come into view, as in @image2 halfway and @image1 at the end. No rotation. End exactly on @image1. Real dog, natural motion, no morphing, the dog keeps the same black-and-tan coat, no text, no captions.",
   "clip": "clips/B4.mp4",
-  "dernier": false
+  "dernier": false,
+  "refs": [
+   "cles/cle-00056.png",
+   "cles/cle-00051.png"
+  ],
+  "essai": 2
  },
  {
   "id": "B5",
@@ -83,9 +98,14 @@
   "id": "C2",
   "a": 90,
   "b": 98,
-  "prompt": "Handheld smartphone video, one continuous shot, no cuts. The same small short-haired black-and-tan chihuahua and the same blue ball toy with its blue rope as in the first frame. The chihuahua walks to the left across the rug while the blue ball rolls along beside it; the phone moves slightly to the left and back. Real dog, natural fast motion, no morphing, the dog keeps the same black-and-tan coat, no text, no captions.",
+  "prompt": "Handheld smartphone video, one continuous shot, no cuts, no zoom, no camera rotation unless stated, no reframing. The same small short-haired black-and-tan chihuahua and the same blue ball toy with its blue rope as in the first frame. @image1 is the exact last frame of this clip. @image2 is the exact frame reached halfway through the clip. Fixed wide shot from high up: the camera does not move at all, no zoom, no tilt, no pan, the same framing as the first frame from start to end. The small chihuahua stays at the far end of the rug near the gray sofa, pushing the blue ball with its muzzle and walking slowly a short distance to the right, curled tail up; the ball stays against its mouth the whole time, as in @image2 halfway. End exactly on @image1. Real dog, natural motion, no morphing, the dog keeps the same black-and-tan coat, no text, no captions.",
   "clip": "clips/C2.mp4",
-  "dernier": false
+  "dernier": false,
+  "refs": [
+   "cles/cle-00098.png",
+   "cles/cle-00094.png"
+  ],
+  "essai": 2
  },
  {
   "id": "C3",

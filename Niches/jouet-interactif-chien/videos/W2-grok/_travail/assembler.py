@@ -34,6 +34,8 @@ def coefs(a, b):
     """régression par canal a -> b (couleurs du clip ramenées à celles de l'image clé)"""
     return [np.polyfit(a[..., c].ravel()[::7], b[..., c].ravel()[::7], 1) for c in range(3)]
 
+# image Grok imposée avant un raccord (contrôle omar, essai 2) : se rapprocher de la clé suivante
+FORCE = {45: 23, 97: 23}
 images, journal = {}, []
 ST = os.path.join(ICI, 'sans-texte'); os.makedirs(ST, exist_ok=True)
 deja = len(glob.glob(f'{ST}/*.png')) == N
@@ -56,7 +58,7 @@ for s in ([] if deja else SEG):
     dern = s.get("dernier", False)  # dernier segment du plan : on garde aussi l'image b
     for k in range(a, b + 1 if dern else b):
         f = (T[k] - T[a]) / (T[b] - T[a])
-        g = appliquer(charge(fr[int(round(f * (n - 1)))]), (1 - f) * p0 + f * p1)
+        g = appliquer(charge(fr[FORCE.get(k, int(round(f * (n - 1))))]), (1 - f) * p0 + f * p1)
         out = np.empty_like(g)
         for c in range(3):
             pa, pb = ca[c], cb[c]
