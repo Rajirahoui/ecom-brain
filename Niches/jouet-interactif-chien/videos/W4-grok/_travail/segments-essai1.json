@@ -1,0 +1,223 @@
+[
+ {
+  "id": "A1",
+  "a": 0,
+  "b": 9,
+  "prompt": "Handheld smartphone video, one continuous shot, no cuts, no zoom, no camera rotation, no reframing. The same curly chocolate-brown doodle dog and the same small reddish-brown ball toy on its thin brown rope as in the first frame. @image1 is the exact last frame of this clip. @image2 is the exact frame reached halfway through the clip. Living room corner: cream wall with a white window blind at the top left, a green plant on a small dark wooden stand at the right, mauve-beige carpet. Camera almost still. Start: the dog lies curled at the base of the wall right of center, its head at the toy lying against the baseboard to its left. The dog rolls onto its belly and stretches out low toward the LEFT, front paws reaching for the ball, as in @image2, and ends lying flat and stretched, facing left, mouth on the ball, as in @image1. The toy stays a solid round ball at the end of a thin rope, never stretches, never merges into the rope; the rope stays thin. Same chocolate dog, coat entirely chocolate to the tail tip. End exactly on @image1. Real dog, natural fast playful motion, no morphing, no extra dog, no extra toy, no text, no captions.",
+  "clip": "clips/A1.mp4",
+  "dernier": false,
+  "refs": [
+   "cles/cle-00009.png",
+   "cles/cle-00004.png"
+  ],
+  "essai": 1
+ },
+ {
+  "id": "A2",
+  "a": 9,
+  "b": 18,
+  "prompt": "Handheld smartphone video, one continuous shot, no cuts, no zoom, no camera rotation, no reframing. The same curly chocolate-brown doodle dog and the same small reddish-brown ball toy on its thin brown rope as in the first frame. @image1 is the exact last frame of this clip. @image2 is the exact frame reached halfway through the clip. Living room corner: cream wall with a white window blind at the top left, a green plant on a small dark wooden stand at the right, mauve-beige carpet. Camera almost still, drifting very slightly down. Start: the dog lies flat on its belly at the base of the wall, stretched toward the left, mouth on the ball. It wriggles forward and slides to the left and slightly toward the camera, dragging the toy, as in @image2, then swings its hindquarters around and ends crouched left of center, front legs stretched forward, mouth on the ball, as in @image1. The toy stays a solid round ball at the end of a thin rope, never stretches, never merges into the rope; the rope stays thin. Same chocolate dog, coat entirely chocolate to the tail tip. End exactly on @image1. Real dog, natural fast playful motion, no morphing, no extra dog, no extra toy, no text, no captions.",
+  "clip": "clips/A2.mp4",
+  "dernier": false,
+  "refs": [
+   "cles/cle-00018.png",
+   "cles/cle-00013.png"
+  ],
+  "essai": 1
+ },
+ {
+  "id": "A3",
+  "a": 18,
+  "b": 27,
+  "prompt": "Handheld smartphone video, one continuous shot, no cuts, no zoom, no camera rotation, no reframing. The same curly chocolate-brown doodle dog and the same small reddish-brown ball toy on its thin brown rope as in the first frame. @image1 is the exact last frame of this clip. @image2 is the exact frame reached halfway through the clip. Living room corner: cream wall with a white window blind at the top left, a green plant on a small dark wooden stand at the right, mauve-beige carpet. Camera almost still. Start: the dog crouched left of center, front legs stretched forward, mouth on the toy. It springs up and hops to the RIGHT, the toy left on the carpet at its left, as in @image2, then trots back up to the base of the wall and ends hunched low against the baseboard in the center, head down on the toy, as in @image1. The toy stays a solid round ball at the end of a thin rope, never stretches, never merges into the rope; the rope stays thin. Same chocolate dog, coat entirely chocolate to the tail tip. End exactly on @image1. Real dog, natural fast playful motion, no morphing, no extra dog, no extra toy, no text, no captions.",
+  "clip": "clips/A3.mp4",
+  "dernier": false,
+  "refs": [
+   "cles/cle-00027.png",
+   "cles/cle-00022.png"
+  ],
+  "essai": 1
+ },
+ {
+  "id": "A4",
+  "a": 27,
+  "b": 36,
+  "prompt": "Handheld smartphone video, one continuous shot, no cuts, no zoom, no camera rotation, no reframing. The same curly chocolate-brown doodle dog and the same small reddish-brown ball toy on its thin brown rope as in the first frame. @image1 is the exact last frame of this clip. @image2 is the exact frame reached halfway through the clip. Living room corner: cream wall with a white window blind at the top left, a green plant on a small dark wooden stand at the right, mauve-beige carpet. Camera almost still. Start: the dog hunched low against the baseboard in the center, head down on the toy. It rears up on its hind legs, head high, the ball on the carpet between its front legs, as in @image2, twists to the right, drops back down and lunges toward the lower left, ending with front legs stretched forward and back legs splayed in the middle of the carpet, as in @image1. The toy is out of sight at the end. The toy stays a solid round ball at the end of a thin rope, never stretches, never merges into the rope; the rope stays thin. Same chocolate dog, coat entirely chocolate to the tail tip. End exactly on @image1. Real dog, natural fast playful motion, no morphing, no extra dog, no extra toy, no text, no captions.",
+  "clip": "clips/A4.mp4",
+  "dernier": true,
+  "refs": [
+   "cles/cle-00036.png",
+   "cles/cle-00031.png"
+  ],
+  "essai": 1
+ },
+ {
+  "id": "B1",
+  "a": 37,
+  "b": 45,
+  "prompt": "Handheld smartphone video, one continuous shot, no cuts, no zoom, no camera rotation, no reframing. The same curly chocolate-brown doodle dog and the same small reddish-brown ball toy on its thin brown rope as in the first frame. @image1 is the exact last frame of this clip. @image2 is the exact frame reached halfway through the clip. Cream wall with a framed mirror at the top, a wooden shelf and a green plant on a small dark wooden stand at the right, mauve-beige carpet. Camera almost still. Start: the dog lies on its belly right of center, facing left, the toy on the carpet in front of it with its rope stretched to the left. It pulls at the toy and wriggles LEFT and up toward the wall, as in @image2, ending low at the base of the wall left of center, the ball in front of it against the baseboard, as in @image1. The toy stays a solid round ball at the end of a thin rope, never stretches, never merges into the rope; the rope stays thin. Same chocolate dog, coat entirely chocolate to the tail tip. End exactly on @image1. Real dog, natural fast playful motion, no morphing, no extra dog, no extra toy, no text, no captions.",
+  "clip": "clips/B1.mp4",
+  "dernier": false,
+  "refs": [
+   "cles/cle-00045.png",
+   "cles/cle-00041.png"
+  ],
+  "essai": 1
+ },
+ {
+  "id": "B2",
+  "a": 45,
+  "b": 54,
+  "prompt": "Handheld smartphone video, one continuous shot, no cuts, no zoom, no camera rotation, no reframing. The same curly chocolate-brown doodle dog and the same small reddish-brown ball toy on its thin brown rope as in the first frame. @image1 is the exact last frame of this clip. @image2 is the exact frame reached halfway through the clip. Cream wall with a framed mirror at the top, a wooden shelf and a green plant on a small dark wooden stand at the right, mauve-beige carpet. Camera almost still. The dog stays at the base of the wall left of center, below the plant stand, chewing and pawing the toy; it gets up on its legs and turns its back half toward the camera, head against the wooden stand, the thin rope lying on the carpet at its left, as in @image2, ending as in @image1. The toy stays a solid round ball at the end of a thin rope, never stretches, never merges into the rope; the rope stays thin. Same chocolate dog, coat entirely chocolate to the tail tip. End exactly on @image1. Real dog, natural fast playful motion, no morphing, no extra dog, no extra toy, no text, no captions.",
+  "clip": "clips/B2.mp4",
+  "dernier": false,
+  "refs": [
+   "cles/cle-00054.png",
+   "cles/cle-00049.png"
+  ],
+  "essai": 1
+ },
+ {
+  "id": "B3",
+  "a": 54,
+  "b": 62,
+  "prompt": "Handheld smartphone video, one continuous shot, no cuts, no zoom, no camera rotation, no reframing. The same curly chocolate-brown doodle dog and the same small reddish-brown ball toy on its thin brown rope as in the first frame. @image1 is the exact last frame of this clip. @image2 is the exact frame reached halfway through the clip. Cream wall with a framed mirror at the top, a wooden shelf and a green plant on a small dark wooden stand at the right, mauve-beige carpet. Camera almost still. The dog stays at the base of the wall left of center below the plant stand, back to the camera, head down against the stand, chewing the toy between its front paws, only small movements; only the thin rope shows on the carpet at its left. Ends as in @image1. The toy stays a solid round ball at the end of a thin rope, never stretches, never merges into the rope; the rope stays thin. Same chocolate dog, coat entirely chocolate to the tail tip. End exactly on @image1. Real dog, natural fast playful motion, no morphing, no extra dog, no extra toy, no text, no captions.",
+  "clip": "clips/B3.mp4",
+  "dernier": true,
+  "refs": [
+   "cles/cle-00062.png",
+   "cles/cle-00058.png"
+  ],
+  "essai": 1
+ },
+ {
+  "id": "C1",
+  "a": 63,
+  "b": 77,
+  "prompt": "Handheld smartphone video, one continuous shot, no cuts, no zoom, no camera rotation, no reframing. The same curly chocolate-brown doodle dog and the same small reddish-brown ball toy on its thin brown rope as in the first frame. @image1 is the exact last frame of this clip. @image2 is the exact frame reached halfway through the clip. Light grey carpet, white armchairs and a dark sofa in the background. A black wooden chair at the right. Camera almost still, very slight handheld drift. The dog lies in a play bow at the left, front legs stretched forward flat on the carpet, chewing; it slowly settles lower onto its belly, as in @image2, with small head movements only. The small brown toy on the carpet to the right of the dog stays still and unchanged. Ends as in @image1. The toy stays a solid round ball at the end of a thin rope, never stretches, never merges into the rope; the rope stays thin. Same chocolate dog, coat entirely chocolate to the tail tip. End exactly on @image1. Real dog, natural fast playful motion, no morphing, no extra dog, no extra toy, no text, no captions.",
+  "clip": "clips/C1.mp4",
+  "dernier": true,
+  "refs": [
+   "cles/cle-00077.png",
+   "cles/cle-00070.png"
+  ],
+  "essai": 1
+ },
+ {
+  "id": "D1",
+  "a": 78,
+  "b": 86,
+  "prompt": "Handheld smartphone video, one continuous shot, no cuts, no zoom, no camera rotation. The same curly chocolate-brown doodle dog and the same small reddish-brown ball toy on its thin brown rope as in the first frame. @image1 is the exact last frame of this clip. @image2 is the exact frame reached halfway through the clip. Light grey carpet, white armchairs and a dark sofa in the background. The phone moves slowly forward toward the dog. Start: the dog far away in the upper left, crouched, the toy lying on the carpet to its right with the rope curving up. The dog creeps to the RIGHT toward the toy, as in @image2, and stands over it, head down, as in @image1. The toy stays a solid round ball at the end of a thin rope, never stretches, never merges into the rope; the rope stays thin. Same chocolate dog, coat entirely chocolate to the tail tip. End exactly on @image1. Real dog, natural fast playful motion, no morphing, no extra dog, no extra toy, no text, no captions.",
+  "clip": "clips/D1.mp4",
+  "dernier": false,
+  "refs": [
+   "cles/cle-00086.png",
+   "cles/cle-00082.png"
+  ],
+  "essai": 1
+ },
+ {
+  "id": "D2",
+  "a": 86,
+  "b": 94,
+  "prompt": "Handheld smartphone video, one continuous shot, no cuts, no zoom, no camera rotation. The same curly chocolate-brown doodle dog and the same small reddish-brown ball toy on its thin brown rope as in the first frame. @image1 is the exact last frame of this clip. @image2 is the exact frame reached halfway through the clip. Light grey carpet, white armchairs and a dark sofa in the background. The phone moves forward and tilts down quickly toward the dog, with motion blur. The dog stands near the toy in the middle of the frame, head down, steps around it and paws at the ball; the rope lies diagonally to the right of the ball. As the phone gets closer the dog grows larger in the frame, as in @image2, ending head down over the ball, as in @image1. The toy stays a solid round ball at the end of a thin rope, never stretches, never merges into the rope; the rope stays thin. Same chocolate dog, coat entirely chocolate to the tail tip. End exactly on @image1. Real dog, natural fast playful motion, no morphing, no extra dog, no extra toy, no text, no captions.",
+  "clip": "clips/D2.mp4",
+  "dernier": false,
+  "refs": [
+   "cles/cle-00094.png",
+   "cles/cle-00090.png"
+  ],
+  "essai": 1
+ },
+ {
+  "id": "D3",
+  "a": 94,
+  "b": 102,
+  "prompt": "Handheld smartphone video, one continuous shot, no cuts, no zoom, no camera rotation. The same curly chocolate-brown doodle dog and the same small reddish-brown ball toy on its thin brown rope as in the first frame. @image1 is the exact last frame of this clip. @image2 is the exact frame reached halfway through the clip. Light grey carpet, white armchairs and a dark sofa in the background. The phone stays close and pans quickly to the LEFT, a wooden cabinet coming into view at the left edge. The dog grabs the toy and drags it to the LEFT, walking left with long steps, the thin rope trailing to the left, as in @image2, ending as in @image1. The toy stays a solid round ball at the end of a thin rope, never stretches, never merges into the rope; the rope stays thin. Same chocolate dog, coat entirely chocolate to the tail tip. End exactly on @image1. Real dog, natural fast playful motion, no morphing, no extra dog, no extra toy, no text, no captions.",
+  "clip": "clips/D3.mp4",
+  "dernier": true,
+  "refs": [
+   "cles/cle-00102.png",
+   "cles/cle-00098.png"
+  ],
+  "essai": 1
+ },
+ {
+  "id": "E1",
+  "a": 103,
+  "b": 112,
+  "prompt": "Handheld smartphone video, one continuous shot, no cuts, no zoom, no camera rotation, no reframing. The same curly chocolate-brown doodle dog and the same small reddish-brown ball toy on its thin brown rope as in the first frame. @image1 is the exact last frame of this clip. @image2 is the exact frame reached halfway through the clip. Cream wall with a framed mirror at the top, a wooden shelf and a green plant on a small dark wooden stand at the right, mauve-beige carpet. Camera almost still. Start: the dog lies on its side at the base of the wall left of the plant stand, pawing the toy against the baseboard. It rolls up and sits up, facing the toy at the stand, as in @image2, then lowers its chest again, lying low at the wall, as in @image1. The toy stays a solid round ball at the end of a thin rope, never stretches, never merges into the rope; the rope stays thin. Same chocolate dog, coat entirely chocolate to the tail tip. End exactly on @image1. Real dog, natural fast playful motion, no morphing, no extra dog, no extra toy, no text, no captions.",
+  "clip": "clips/E1.mp4",
+  "dernier": false,
+  "refs": [
+   "cles/cle-00112.png",
+   "cles/cle-00107.png"
+  ],
+  "essai": 1
+ },
+ {
+  "id": "E2",
+  "a": 112,
+  "b": 122,
+  "prompt": "Handheld smartphone video, one continuous shot, no cuts, no zoom, no camera rotation, no reframing. The same curly chocolate-brown doodle dog and the same small reddish-brown ball toy on its thin brown rope as in the first frame. @image1 is the exact last frame of this clip. @image2 is the exact frame reached halfway through the clip. Cream wall with a framed mirror at the top, a wooden shelf and a green plant on a small dark wooden stand at the right, mauve-beige carpet. Camera almost still. Start: the dog lies low at the base of the wall left of center, the toy rope along the baseboard. It rolls and jumps up, as in @image2, and bounds to the RIGHT, ending standing right of center facing left, as in @image1. The toy stays a solid round ball at the end of a thin rope, never stretches, never merges into the rope; the rope stays thin. Same chocolate dog, coat entirely chocolate to the tail tip. End exactly on @image1. Real dog, natural fast playful motion, no morphing, no extra dog, no extra toy, no text, no captions.",
+  "clip": "clips/E2.mp4",
+  "dernier": false,
+  "refs": [
+   "cles/cle-00122.png",
+   "cles/cle-00117.png"
+  ],
+  "essai": 1
+ },
+ {
+  "id": "E3",
+  "a": 122,
+  "b": 133,
+  "prompt": "Handheld smartphone video, one continuous shot, no cuts, no zoom, no camera rotation, no reframing. The same curly chocolate-brown doodle dog and the same small reddish-brown ball toy on its thin brown rope as in the first frame. @image1 is the exact last frame of this clip. @image2 is the exact frame reached halfway through the clip. Cream wall with a framed mirror at the top, a wooden shelf and a green plant on a small dark wooden stand at the right, mauve-beige carpet. Camera pans slowly to the left. Start: the dog stands right of center facing left. It pounces forward to the LEFT and lies stretched on the carpet, mouth near the ball against the baseboard, as in @image2, then gets up and creeps toward the toy at the left, ending in a crouch with one front leg raised, as in @image1. The toy stays a solid round ball at the end of a thin rope, never stretches, never merges into the rope; the rope stays thin. Same chocolate dog, coat entirely chocolate to the tail tip. End exactly on @image1. Real dog, natural fast playful motion, no morphing, no extra dog, no extra toy, no text, no captions.",
+  "clip": "clips/E3.mp4",
+  "dernier": true,
+  "refs": [
+   "cles/cle-00133.png",
+   "cles/cle-00126.png"
+  ],
+  "essai": 1
+ },
+ {
+  "id": "F1",
+  "a": 134,
+  "b": 141,
+  "prompt": "Handheld smartphone video, one continuous shot, no cuts, no zoom, no camera rotation, no reframing. The same curly chocolate-brown doodle dog and the same small reddish-brown ball toy on its thin brown rope as in the first frame. @image1 is the exact last frame of this clip. @image2 is the exact frame reached halfway through the clip. Cream wall with a large white window blind at the top and a green plant on a small dark wooden stand at the right, mauve-beige carpet. Camera almost still. Start: the dog lunges low toward the toy against the baseboard. It lies flat, stretched along the wall, mouth on the ball, the thin rope stretched to the left, as in @image2, then pushes up and sits up tall on its haunches near the wall right of center, ending as in @image1. The toy stays a solid round ball at the end of a thin rope, never stretches, never merges into the rope; the rope stays thin. Same chocolate dog, coat entirely chocolate to the tail tip. End exactly on @image1. Real dog, natural fast playful motion, no morphing, no extra dog, no extra toy, no text, no captions.",
+  "clip": "clips/F1.mp4",
+  "dernier": false,
+  "refs": [
+   "cles/cle-00141.png",
+   "cles/cle-00136.png"
+  ],
+  "essai": 1
+ },
+ {
+  "id": "F2",
+  "a": 141,
+  "b": 150,
+  "prompt": "Handheld smartphone video, one continuous shot, no cuts, no zoom, no camera rotation, no reframing. The same curly chocolate-brown doodle dog and the same small reddish-brown ball toy on its thin brown rope as in the first frame. @image1 is the exact last frame of this clip. @image2 is the exact frame reached halfway through the clip. Cream wall with a large white window blind at the top and a green plant on a small dark wooden stand at the right, mauve-beige carpet. Camera almost still. Start: the dog sits up on its haunches near the wall right of center. It drops down and walks to the LEFT across the carpet with long, low stalking steps, as in @image2, ending in the center walking left, as in @image1. The toy lies against the baseboard at the far left. The toy stays a solid round ball at the end of a thin rope, never stretches, never merges into the rope; the rope stays thin. Same chocolate dog, coat entirely chocolate to the tail tip. End exactly on @image1. Real dog, natural fast playful motion, no morphing, no extra dog, no extra toy, no text, no captions.",
+  "clip": "clips/F2.mp4",
+  "dernier": false,
+  "refs": [
+   "cles/cle-00150.png",
+   "cles/cle-00147.png"
+  ],
+  "essai": 1
+ },
+ {
+  "id": "F3",
+  "a": 150,
+  "b": 160,
+  "prompt": "Handheld smartphone video, one continuous shot, no cuts, no zoom, no camera rotation, no reframing. The same curly chocolate-brown doodle dog and the same small reddish-brown ball toy on its thin brown rope as in the first frame. @image1 is the exact last frame of this clip. @image2 is the exact frame reached halfway through the clip. Cream wall with a large white window blind at the top and a green plant on a small dark wooden stand at the right, mauve-beige carpet. Camera almost still. Start: the dog stalks LEFT in the center. It drops onto its belly, lying flat with its head low, as in @image2, then springs back up onto its legs facing left, ending as in @image1. The toy lies against the baseboard at the far left. The toy stays a solid round ball at the end of a thin rope, never stretches, never merges into the rope; the rope stays thin. Same chocolate dog, coat entirely chocolate to the tail tip. End exactly on @image1. Real dog, natural fast playful motion, no morphing, no extra dog, no extra toy, no text, no captions.",
+  "clip": "clips/F3.mp4",
+  "dernier": true,
+  "refs": [
+   "cles/cle-00160.png",
+   "cles/cle-00155.png"
+  ],
+  "essai": 1
+ }
+]

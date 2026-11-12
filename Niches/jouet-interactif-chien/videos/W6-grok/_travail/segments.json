@@ -112,11 +112,11 @@
   "motif": "passe de correction omar v1 : balle qui saute au centre, corde en ruban",
   "force": {
    "78": 1,
-   "79": 13,
-   "80": 16,
-   "81": 20,
+   "79": 15,
+   "80": 18,
+   "81": 21,
    "82": 24
   },
-  "note": "essai 2 : images 2-12 du clip = chien qui revient au centre + bout de corde parasite en bas a gauche ; on saute ces images"
+  "note": "essai 2 : images 2-14 du clip = chien qui revient au centre + bout de corde parasite en bas a gauche (8-14) ; on prend 1,15,18,21,24 (omar v2)"
  }
 ]
