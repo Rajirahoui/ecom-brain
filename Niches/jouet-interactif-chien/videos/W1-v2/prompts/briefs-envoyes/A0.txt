@@ -1,0 +1,26 @@
+TASK
+Recreate image 1 as a new picture: the same single frame of a casual handheld phone video, with exactly the same composition. This picture is a keyframe of a video, so everything must stay at the exact place and size it has in image 1. Do not improve, re-frame, tidy or beautify anything.
+
+ROLE OF EACH ATTACHED IMAGE
+- Image 1 = the master for everything you can see: framing and crop, camera height and angle (an adult standing, the phone pointing down at the floor), lens perspective, horizon and wall lines, the floorboards and their direction, every wall, door frame and piece of furniture, the light, its direction and the colours, the dog's place, size, pose and motion blur, the toy's place and size. Nothing added, nothing removed, nothing moved, nothing cropped.
+- Image 2 = ONLY the dog's coat. A small parti-colour Yorkshire terrier: tan head and ears, a white blaze on the forehead, a black saddle on the back and on top of the tail, white chest, legs and hindquarters, long silky fur. Take nothing else from image 2: not its floor, not its framing, and NOT the white-dotted pink outfit on its left half.
+- Image 3 = ONLY the toy's materials and colours: a red rubber ball, a translucent white (clear) plastic cap on one side that can glow faint pale blue, a thin red braided cord attached at the cap. Ignore the black-and-tan dog and the white rug in image 3. NEVER take the toy's size or the cord's thickness from image 3: size and place come from image 1 and from the line THIS FRAME below.
+- Image 4 (only when attached) = the previous keyframe of the same video, already approved. The dog must be the same dog as in image 4: same coat markings, same dress, same bow. Any furniture or object visible in both image 1 and image 4 must look identical to image 4 (shape, colour, count of parts). Take neither the framing nor the dog's pose from image 4.
+
+THE DOG
+The same small Yorkshire terrier as in image 1, at the same place, same size, same pose, same direction of head and body, same position of each leg, ear and the tail. The only change is the coat, taken from image 2. It wears the outfit of image 1: a light-pink dress covered with small dark-pink polka dots, with soft ruffles around the body, and a small pink bow on top of its head. Real dog anatomy: four legs, real paws, natural eyes, real fur strands, no plastic or painted look. Keep motion blur exactly where image 1 has it (legs, ears, a head turning fast), and nowhere else.
+
+THE TOY (HIGHEST PRIORITY)
+Draw the toy ONLY if the line THIS FRAME says it is visible, exactly where it says, at the size it gives. It is one single small ball, much smaller than the dog's head (about half the width of the head), lying on the floor with a small contact shadow, never floating. Its cord is thin like a shoelace (about one tenth of the ball's width) and about three ball-widths long, attached at the cap. Never a big ball, never a thick rope, never a handle, never a dumbbell shape, never two balls. If THIS FRAME says the toy is hidden or out of frame, there is NO ball, NO cord and NO red object anywhere on the floor.
+
+LOOK
+A frame grabbed from an everyday phone video, not a photo shoot: slightly soft focus, light sensor grain, light video compression, warm natural window daylight, the same honey-coloured wood and the same exposure as image 1. Remove the GIF dithering and colour banding of image 1, but do not make the picture sharper than a phone video frame. No studio light, no HDR, no extra detail, no retouching, no CGI, no 3D look.
+
+NEVER
+Text, letters, numbers, logos, watermark, caption, frame number, border, black bars. A second dog. A person, a hand, feet or a shadow of a person. New furniture or new objects. A different room. A different dress or bow.
+
+OUTPUT
+One image, vertical 9:16, the same proportions as image 1 (about 941 x 1672 pixels), the full frame.
+
+THIS FRAME:
+Different room from image 4 (take only the dog from image 4). Grey-blue painted wall with white wainscoting on the left half; a window with white blinds at the top-left (x 0-50 %, y 0-10 %); a white wall edge at the far left; a grey plastic bin with a white lid against the wall (x 40-57 %, y 25-46 %); a tall honey-coloured wooden secretary desk filling the top-right (x 57-100 %, y 0-51 %) with open shelves: small metal tins and a black wrought-iron decorative piece on the upper shelf, a large galvanised zinc bucket on the lower shelf; a dark rectangular floor vent at the left (x 21-35 %, y 51-56 %). Honey hardwood floor, boards running diagonally from lower-left to upper-right, over the bottom half. DOG: small, galloping to the right, seen from its left side and a little from behind, body from x 26 % to 56 %, y 50 % to 63 % (105-225 x 355-445 px), head at the right end (x 51-56 %, y 51-54 %), legs blurred mid-stride. TOY visible, ahead of the dog on the right: ball centred at x 65.5 %, y 58.4 % (262, 415 px), ball width 2.5 % of the frame width (10 px on 400), the thin cord trailing behind it up-left to x 59.5 %, y 56 % (238, 398 px). Nothing else red in the room.
