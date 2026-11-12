@@ -26,9 +26,8 @@ statut: brouillon (non branché sur Shopify)
 | 1 | `01-cover-fond-blanc.png` | Cover, lot de 2 sur fond blanc | aucun | — |
 | 2 | `02-ilot-matin.png` | La touche finale, le matin | aucun | `tabouret-velours-v1--ilot-paris-vue-courte.jpg` |
 | 3 | `03-hauteur.png` | La bonne hauteur | « Assise de 53 à 73 cm / pour un plan de 80 à 100 cm » | vue courte |
-| 4 | `04-gros-plan-confort.png` | Le confort vu de très près : assise épaisse, dossier et accoudoirs qui enveloppent | aucun | même cuisine, floue |
+| 4 | `04-macro-velours.png` | La matière (ex-slide 6, remontée en 4) | aucun | même cuisine, floue |
 | 5 | `05-tient-150-kg.png` | La tenue | « Tient 150 kg » · « Vérin à gaz » · « Socle Ø 41 cm » | même cuisine, floue |
-| 6 | `06-macro-velours.png` | La matière | aucun | même cuisine, floue |
 | 7 | `07-confort.png` | Le confort | « Pour manger / midi et soir » · « Dossier enveloppant » · « Accoudoirs » · « Repose-pieds » | studio crème |
 | 9 | `09-pivote-360.png` | Le pivot | « Pivote à 360° » · « Manette de hauteur » | même cuisine |
 | 10 | `10-cotes.png` | Les cotes | « Toutes les cotes » + 41 · 51 · 38 · 37 · 53 à 73 · Ø 41 cm | studio crème |
@@ -66,6 +65,8 @@ Le carrousel passe de **10 à 9 images**. La numérotation garde un trou (pas de
 | 02 et 08 | « C'est presque la même chose, choisis-en une » | La 02 (matin) est gardée : lumière du jour, tabourets plus grands, vraie couleur. La 08 (soir, canapé au premier plan) part en `archive/08-soir--doublon-slide-2.png`. |
 | 08 | Remplaçante proposée : « Livré en kit / outils fournis » | Générée puis **refusée** : « je trouve ça nul ». Archive : `08-livre-en-kit--refusee.png`. |
 | 04 | « Pas de nourriture », puis « ne mets pas d'humain assis, c'est bizarre » | Version sans nourriture (homme à l'ordinateur) générée puis **refusée**. **Règle pour ce carrousel : aucune personne assise.** La slide est remplacée par un gros plan confort, sans personne ni main ni texte : `04-gros-plan-confort.png`. |
+
+Puis, toujours le 2026-11-12, Raji : « supprime la 4, remplace-la par la 6 ». Le gros plan confort faisait doublon avec la macro velours : il part en `archive/04-gros-plan-confort--retiree-doublon-slide-6.png`, et `06-macro-velours.png` devient `04-macro-velours.png`. **Le carrousel compte 8 images** (01, 02, 03, 04, 05, 07, 09, 10).
 
 Contrôle final (première et deuxième passes) : 10 PNG en 1254 × 1254, 10 hash distincts. Les zooms sur les étagères ne montrent aucun buste, aucune figure ni aucun verre à vin. Planche : `planche-contact.jpg`.
 
