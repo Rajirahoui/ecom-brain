@@ -257,3 +257,47 @@ THE STOOL MUST BE EXACTLY THE ONE OF THE ATTACHED SUPPLIER PHOTOS — copy its s
 - frame: a black square swivel plate under the seat, then FOUR square-section matte black steel legs, slightly splayed, one round black tubular footrest ring fixed inside the four legs at about one third of their height, small black floor pads; NO central column, NO gas lift, NO lever;
 - proportions: seat height 66.5 cm, total height 98 cm, seat 46 cm wide, backrest 43 cm wide, footprint 41 x 41 cm.
 ```
+
+## 09b — retenue (« Le dos bien calé »), remplace « Pivote à 360° »
+
+Raji a fait retirer la slide pivot (« ne plus jamais faire ça »). Archive : `archive/09-pivote-360--retiree-sur-demande-de-raji.png`.
+
+```text
+Génère une image : slide 9 du carrousel, infographie « dossier ».
+- scène : la MÊME cuisine que la photo d'îlot jointe (troisième image) : îlot blanc avec un épais plan en chêne clair, façades blanches laquées, crédence anthracite, parquet chêne clair à bâtons rompus, suspensions noires, voilages blancs fermés. légèrement floue.
+- UN de nos tabourets de trois-quarts arrière, entier, près de l'îlot : on voit bien la hauteur et la courbe du dossier capitonné qui épouse le dos. AUCUNE flèche de rotation, aucune main, aucune personne.
+- une fine double flèche verticale noire, le long du dossier, va du dessus de l'assise jusqu'au haut du dossier.
+- texte, exactement : titre en haut à gauche « Le dos bien calé » ; une annotation avec un point et un trait fin vers la flèche du dossier : « Dossier de 32,5 cm ». Aucun autre texte.
+- couleur : simili cuir cognac EXACTEMENT comme la cover jointe (première image) : pas orange vif, pas rouge, pas chocolat.
+
+TYPOGRAPHY: titles in a classic serif with sharp serifs (Gloock / Young Serif style), regular weight, each title line about 9 % of the image height; labels in a clean sans serif (DM Sans style), with a small dot on the part and a thin straight line to the word. Black #171717 on light areas, left aligned, at least 6 % margin, no frame, no banner, no shadow. Exact French spelling and accents, no other word.
+
+RULES: real photograph, not a render, slight grain, light with a coherent source. Interior only: every window or glazed door is covered by a closed curtain or opaque sheer, nothing outside visible, no rooftops, no sky. No human figure in any frame, poster or figurine. No wine glass, no bottle of alcohol. No woman, no visible face. No logo, no brand, no watermark, no stray text. Square 1:1.
+
+THE STOOL MUST BE EXACTLY THE ONE OF THE ATTACHED SUPPLIER PHOTOS — copy its shape, do not invent:
+- upholstery: matte faux leather (PU) in warm cognac / caramel brown, with a subtle vintage grain (slightly lighter mottling), exactly the colour of the supplier photos — not orange, not red, not dark chocolate;
+- backrest: one wide panel, slightly curved to hug the back, nearly straight top edge with rounded corners, its sides tapering slightly down toward the seat; NO armrests;
+- the inside of the backrest is button-tufted: covered buttons in four staggered rows (4, 3, 4, 3) linked by diagonal stitched creases forming diamonds; the outside of the backrest is smooth, with a piped edge;
+- seat: a thick square cushion (9 cm) with slightly rounded front corners, smooth, with a stitched welt along its edges, no buttons on the seat;
+- frame: a black square swivel plate under the seat, then FOUR square-section matte black steel legs, slightly splayed, one round black tubular footrest ring fixed inside the four legs at about one third of their height, small black floor pads; NO central column, NO gas lift, NO lever;
+- proportions: seat height 66.5 cm, total height 98 cm, seat 46 cm wide, backrest 43 cm wide, footprint 41 x 41 cm.
+
+```
+
+## 11b — retenue (même avis que le premier carrousel)
+
+Pièces jointes : l'ancienne slide 11 (scène) et la slide 11 du carrousel velours (carte). Archive de la version Nathalie V. : `archive/11-avis-client--nathalie-v-remplacee.png`.
+
+```text
+Génère une image : reprends EXACTEMENT la première image jointe (la cuisine avec nos 2 tabourets en simili cuir cognac, un à gauche, un à droite, et la carte d'avis au centre). Ne change RIEN à la photo : même cadrage, même cuisine, mêmes tabourets, même lumière, même carte crème aux coins arrondis, même ombre, mêmes 5 étoiles jaune or, même police serif centrée, même trait fin, même nom en sans-serif gras. La carte d'avis doit être identique à celle de la deuxième image jointe (même style, même texte).
+
+Change seulement le CONTENU de la carte, de haut en bas, textes EXACTS, rien d'autre :
+1. cinq étoiles pleines jaune or ;
+2. la citation, mot pour mot :
+« Vraiment très doux et couleur identique aux photos. […] la qualité est là ! très satisfaite ! »
+3. un petit trait fin ;
+4. en sans-serif gras : Chirine D.
+5. dessous, en petit, gris : Avis sur le tabouret en velours marron
+
+La citation est plus longue : agrandis la carte en hauteur, toujours centrée entre les deux tabourets, sans toucher ni cacher aucun tabouret. Orthographe française exacte avec tous les accents (très, qualité, là, satisfaite, velours). Aucun autre mot, aucun badge, aucune icône. Carré 1:1.
+```

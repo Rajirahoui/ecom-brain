@@ -27,25 +27,25 @@ Même schéma que le carrousel validé `tabouret-velours-pivotant-marron-v1` : 9
 | 4 | `04-macro-simili.png` | La matière : une éponge essuie du café sur l'assise | aucun |
 | 5 | `05-tient-150-kg.png` | La tenue | « Tient 150 kg » · « Pieds en acier » · « Patins de protection » |
 | 7 | `07-confort.png` | Le confort | « Pour manger / midi et soir » · « Dossier capitonné » · « Assise épaisse de 9 cm » · « Repose-pieds » |
-| 9 | `09-pivote-360.png` | Le pivot | « Pivote à 360° » · « Pieds fixes au sol » |
+| 9 | `09-dossier.png` | Le dossier | « Le dos bien calé » · « Dossier de 32,5 cm » |
 | 10 | `10-cotes.png` | Les cotes | « Toutes les cotes » + 43 · 46 · 39,5 · 66,5 · 98 · 41 cm |
-| 11 | `11-avis-client.png` | L'avis, entre les 2 tabourets | 5 étoiles · « super beau confortable matière » · Nathalie V. |
+| 11 | `11-avis-client.png` | L'avis, entre les 2 tabourets | même avis que le premier carrousel : Chirine D., mot pour mot, + « Avis sur le tabouret en velours marron » |
 
 ## Adaptations au modèle
 
 - **Slide 2, refaite sur demande de Raji** : les tabourets sont complètement de dos, rangés face à l'îlot, comme la slide 2 retenue du velours. La première version (trois-quarts, tabourets tournés vers l'appareil) reprenait la recette `02c` du velours, qui avait été refusée : elle est archivée.
-- **Pivot (9)** : gardé, parce que ce modèle pivote (titre fournisseur « 360° Swivel », planche « 360° rotatable », platine pivotante sous l'assise). Sur un modèle qui ne pivote pas, la slide disparaît et une autre caractéristique réelle la remplace.
+- **Slide 9 : pas de pivot.** Raji a fait retirer « Pivote à 360° » : il la juge fausse pour ce modèle. La fiche Temu l'annonce pourtant (titre « 360° Swivel », photos 02, 03 et 06). Elle est remplacée par le dossier, « Le dos bien calé · Dossier de 32,5 cm », valeur de la photo fournisseur 05. Règle : aucune slide sur une caractéristique que Raji n'a pas validée.
 
 - **Hauteur (3)** : l'assise est fixe. La slide donne donc une hauteur unique, et la plage d'îlot vient de l'écart habituel de 25 à 30 cm entre l'assise et le plan (66,5 + 25 à 30 cm).
 - **Matière (4)** : le velours se montrait sous la main ; le simili se montre sous l'éponge. C'est le plan de la fiche type (« une main passe une éponge sur une goutte ») et l'argument du fournisseur.
-- **Tenue (5) et pivot (9)** : pas de vérin ni de manette sur ce modèle. Les annotations parlent des pieds en acier, des patins et des pieds qui restent fixes quand l'assise tourne.
+- **Tenue (5)** : pas de vérin ni de manette sur ce modèle. Les annotations parlent des pieds en acier et des patins.
 
 ## Slide 11 — avis client
 
-- **Avis réel, mot pour mot** : Nathalie Vanrillaer, 5 étoiles (vérifié dans le DOM : « 5 out of five stars »), 3 novembre 2026, avis d'origine en français.
-- **Elle a acheté le coloris noir**, pas le marron. C'est le même modèle ; le texte ne parle pas de couleur.
-- Les avis en français sur le marron qui sont plus détaillés sont signés d'un pseudo masqué (« ne***ss » : « Très bonne qualité, très bien emballé, très confortable, robuste, et beau design ! »). Faute de vrai prénom, ils n'ont pas été mis sur la carte. On n'invente pas de nom.
-- **Provenance à déclarer avant la mise en ligne**, comme pour le velours : avis d'une acheteuse du même modèle chez le fournisseur, pas d'une cliente de la boutique.
+- **Même avis que le premier carrousel, sur ordre de Raji** : Chirine D., mot pour mot, même coupe « […] », même carte.
+- Chirine a acheté le **tabouret en velours** (Temu `601101906944196`), pas celui-ci. La ligne grise « Avis sur le tabouret en velours marron » le dit sur la carte. Sans elle, ses mots (« très doux », « couleur identique aux photos ») passeraient pour un avis sur ce modèle en simili cuir, ce qui serait un faux avis. Cette ligne ne doit pas disparaître.
+- La version précédente (Nathalie V., acheteuse de ce modèle en noir) est archivée.
+- **Provenance à déclarer avant la mise en ligne**, comme pour le velours.
 
 ## Contrôle du 2026-11-12
 
