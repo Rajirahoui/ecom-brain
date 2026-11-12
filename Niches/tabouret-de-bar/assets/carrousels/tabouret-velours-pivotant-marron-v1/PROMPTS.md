@@ -291,3 +291,74 @@ On the worktop in front of him: a plate of pasta and a glass of water. The two o
 Midday daylight from off-frame left. Real photograph, slight grain. One man only, no woman, no face. Interior only, curtains closed. No logo, no text. Square 1:1.
 ```
 
+
+## 04e — refusée (homme assis à l'ordinateur, sans nourriture)
+
+Pièces jointes : cover + `01-duo-marron-fond-blanc.jpg`. Raji : « ne mets pas d'humain assis, c'est bizarre ». Archive : `archive/04-assis-ordinateur--refusee-humain-assis.png`.
+
+```text
+Génère une image : nouvelle version de la slide 4, complètement différente des précédentes. AUCUNE nourriture et AUCUNE boisson : pas d'assiette, pas de couverts, pas de verre, pas de tasse, pas de carafe, pas de fruit, pas de pain. Sur le plan il n'y a qu'un ordinateur portable gris ouvert, sans logo, et un petit carnet fermé.
+
+- scène : le même homme travaille sur l'ordinateur, assis sur UN de nos tabourets à l'îlot. Un deuxième tabouret vide est à côté, entier dans le cadre.
+- angle : vue de trois-quarts arrière, prise depuis l'arrière gauche de l'homme, à hauteur de hanche, un peu plus large que la slide 4 précédente. On voit le tabouret sur lequel il est assis EN ENTIER, du haut du dossier jusqu'au socle rond posé sur le parquet : dossier matelassé, accoudoir, assise, vérin, repose-pieds, socle.
+- personne : le même homme, vu de dos et un peu de côté, tête entière visible de dos (cheveux courts bruns, nuque, oreille), visage invisible. Pull bleu marine uni, jean, baskets blanches. Assis bien au fond de l'assise, dos appuyé contre le dossier, avant-bras gauche posé sur l'accoudoir, main droite sur le pavé tactile de l'ordinateur, les deux pieds sur le repose-pieds rond, genoux sous le débord du plan. Posture détendue. Corps entier, continu, proportions justes.
+- même cuisine : façades blanches laquées sans poignées, crédence anthracite, plan d'îlot en stratifié chêne clair, parquet chêne, suspensions.
+- lumière de jour douce et neutre venue de la gauche, sans soleil rasant orangé.
+- couleur : velours marron chocolat EXACTEMENT comme la cover jointe, pas orange, pas cognac.
+
+THE STOOL MUST BE EXACTLY THE ONE OF THE TWO ATTACHED PHOTOS — copy its shape, do not invent:
+- backrest wide, with a nearly straight top edge and rounded corners, as wide as the armrests;
+- the two armrests start from the sides of the backrest, run almost horizontally, then curve down to the front edge of the seat with a rounded end;
+- diamond quilting with LARGE diamonds (about 6 cm) inside the backrest and on the armrests; thick plain velvet seat cushion with a straight front edge;
+- warm chocolate-brown velvet, same colour as the photos;
+- one SLIM matte black gas-lift column, a short black lever with a rubber end sticking out sideways under the seat, one round black tubular footrest ring fixed to the column by a small bracket, a wide flat round matte black disc base;
+- same proportions: backrest about 37 cm above the seat, seat 41 cm wide, 51 cm wide with the armrests.
+
+Interior only, curtains closed, nothing outside visible. One man only, no woman, no face, no logo, no text, no food, no drink, no wine glass, no figurine. Real photograph, slight grain. Square 1:1.
+```
+
+## 08b — refusée (montage, « Livré en kit / outils fournis »)
+
+Pièces jointes : cover + `01-duo-marron-fond-blanc.jpg`. Raji : « je trouve ça nul ». Archive : `archive/08-livre-en-kit--refusee.png`.
+
+```text
+Génère une image : nouvelle slide 8, LE MONTAGE. Complètement différente de toutes les slides précédentes : vue de dessus, à plat.
+
+- scène : sur le parquet chêne clair de la même cuisine, les pièces d'UN de nos tabourets, pas encore monté, sont posées à plat et bien rangées, comme quand on vient d'ouvrir le carton : 1) la coque en velours (dossier, accoudoirs et assise d'un seul tenant) posée sur le dos, on voit le dessous de l'assise avec une platine métallique noire et la petite manette noire ; 2) le vérin noir mat avec le repose-pieds rond déjà dessus ; 3) le socle rond noir mat, posé à plat ; 4) un petit sachet de 4 vis et une clé Allen noire. Deux mains d'homme (manches de pull bleu marine) tiennent la clé Allen au-dessus de la platine, prêtes à visser. Seulement les mains et les avant-bras, aucun visage.
+- lumière de jour douce venue de la gauche, ombres courtes et douces sous les pièces.
+- texte, exactement, en haut à gauche, sur le parquet clair, deux lignes :
+« Livré en kit
+outils fournis »
+TYPOGRAPHY: titles in a classic serif with sharp serifs (Gloock / Young Serif style), regular weight, each title line about 9 % of the image height. Black #171717, left aligned, at least 6 % margin, no frame, no banner, no shadow. Exact French spelling, no other word anywhere in the image.
+
+THE STOOL PARTS MUST MATCH THE TWO ATTACHED PHOTOS — copy the shapes, do not invent:
+- the velvet shell: backrest wide with a nearly straight top edge and rounded corners, as wide as the armrests; armrests run almost horizontally then curve down to the front of the seat; diamond quilting with LARGE diamonds (about 6 cm); warm chocolate-brown velvet EXACTLY like the cover, not orange;
+- one SLIM matte black gas-lift column, one round black tubular footrest ring fixed to the column by a small bracket;
+- a wide flat round matte black disc base (Ø 41 cm), as wide as the seat.
+
+Real photograph, slight grain. No logo, no brand, no watermark, no cardboard printing, no instruction leaflet, no woman, no face. Square 1:1.
+```
+
+## 04f — retenue (gros plan confort)
+
+Pièces jointes : cover + `01-duo-marron-fond-blanc.jpg`. Sortie : `04-gros-plan-confort.png`.
+
+```text
+Génère une image : oublie la slide du montage et la slide avec l'homme assis. Nouvelle photo, GROS PLAN SUR LE CONFORT, complètement différente de toutes les slides précédentes. AUCUNE personne, AUCUNE main, AUCUN texte.
+
+- cadrage : UN seul de nos tabourets, cadré TRÈS serré. On ne voit que l'assise, les deux accoudoirs et l'intérieur du dossier ; le vérin et le socle sont hors champ. Le tabouret remplit presque tout le cadre.
+- angle : trois-quarts face, appareil un peu au-dessus de l'assise, légère plongée, comme le regard de quelqu'un qui va s'asseoir.
+- ce qu'on doit ressentir : le confort. Coussin d'assise épais et moelleux, bord avant bien bombé, épaisseur bien visible ; dossier matelassé qui enveloppe et forme un cocon avec les accoudoirs ; velours doux, la lumière rasante fait briller légèrement le duvet du velours et creuse le relief des grands losanges.
+- différent de la slide 6 : ici on voit l'INTÉRIEUR du tabouret (assise + dedans du dossier + accoudoirs), pas le dos du dossier, et il n'y a pas de main.
+- fond : la même cuisine (façades blanches laquées, crédence anthracite, plan chêne clair), très floue.
+- lumière de jour douce venue de la gauche, sans soleil orangé.
+- couleur : velours marron chocolat EXACTEMENT comme la cover jointe, pas orange, pas cognac.
+
+THE STOOL MUST BE EXACTLY THE ONE OF THE TWO ATTACHED PHOTOS — copy its shape, do not invent:
+- backrest wide, with a nearly straight top edge and rounded corners, as wide as the armrests;
+- the two armrests start from the sides of the backrest, run almost horizontally, then curve down to the front edge of the seat with a rounded end;
+- diamond quilting with LARGE diamonds (about 6 cm) inside the backrest and on the armrests; thick plain velvet seat cushion with a straight front edge;
+- warm chocolate-brown velvet, same colour as the photos.
+
+Real photograph, shallow depth of field, slight grain. Interior only. No person, no hand, no face, no logo, no text, no watermark. Square 1:1.
+```
