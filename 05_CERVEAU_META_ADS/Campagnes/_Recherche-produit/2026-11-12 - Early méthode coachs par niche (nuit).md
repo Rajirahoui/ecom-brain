@@ -41,4 +41,11 @@ statut: en cours (nuit du 12 au 13/11)
 - Relevé `early-travail/coach-resserre1.json` (Animaux 66, Bébé 27, Jouets 61, Maison 198, Sport 48, Auto 28 boutiques). Presque tout déjà vu ou jugé ; reste santé, jeux de couple, calendriers squishy, savons au kaki, cosmétique. Seul objet neuf : kenyerke.com (porte-pain en cire d'abeille, HU, 30 ads TT, 1re semaine 07/09 = même famille que lantliv.eu déjà validé) → à passer sur Meta au prochain lot.
 ### 13/11 00h20 — Passe C-6 « MULTI-PAGES » (nouveau filtre v3 : ≥ 3 pages Facebook annonceuses × créées depuis le 14/08 × ≤ 10 fiches × ≥ 20 ads, toutes niches)
 - Relevé `early-travail/coach-multipages.json` (345 boutiques). Les funnels multi-pages sont presque tous des **compléments et de la santé** (ail fermenté, cannelle, nattokinase, NAC…) ; objets : coques d'iPhone (asterrue, rdioment = commodité ❌), machine de boxe musicale (déjà vue). → rien.
-Prochaine passe : kenyerke.com sur Meta, puis LANGUES × niches d'objets (de, nl, it, es, sv/no/da, pl) × créées depuis le 14/08 × ≥ 20 ads, puis vues Pépites de la semaine / Plus fortes croissances × niches.
+- 00h25 — kenyerke.com (porte-pain en cire d'abeille) : **0 pub sur Meta** ❌.
+### 13/11 00h30 — Passe C-7 « LANGUES » (de, nl, it, es, sv, no, da, pl, fi, pt, cs) × toutes les niches d'objets × créées depuis le 14/08 × ≥ 20 ads × ≤ 15 fiches
+- Relevé `early-travail/coach-langues.json` : de 32 · nl 4 · it 19 · es 88 · sv 32 · da 8 · pl 18 · fi 5 · pt 10 · cs 7 boutiques ; **aucune neuve** (toutes déjà vues). Objets vus mais jamais passés sur Meta → lot de 6 pages :
+  - avlivonorge.com (« Avlivo SmartFilter », 249 NOK, + avlivodanmark.com) : 27 actives depuis le 09/10 (10 de plus d'1 mois) → petit, produit non décrit sur la fiche (à identifier sur une pub) ⏳ ;
+  - kavels.se (châle chauffant USB + chausse-pied magnétique, SE/NO) : 61 actives depuis le 11/10, deux produits → petit ;
+  - vitrez-cz.com (robot aspirateur) : pubs depuis le 08/11 ⏳ ; inia-suomi.com, loftino.pl : 4 et 8 au compteur, 0 lue ; friskby.com : 0 → ❌.
+- Meta : 42/50 (heure 23h17-00h17).
+Prochaine passe : vues PÉPITES DE LA SEMAINE (shopPreset weekly-gems) et PLUS FORTES CROISSANCES (top-scaling) × niches d'objets, puis « Ads actives moyenne 7 j » (adsTimePeriod last7d) × créées depuis le 14/08.

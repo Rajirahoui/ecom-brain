@@ -6,7 +6,8 @@ from tb_css import prefix_css  # noqa: E402
 
 
 def norm(s):
-    return " ".join(s.split())
+    import re
+    return re.sub(r"\}\s+", "}", " ".join(s.split()))
 
 
 def test_regle_simple():
