@@ -3,3 +3,7 @@ réf    : https://tempfile.redpandaai.co/kieai/12308702/images/usine/35c4a64710d
 solde avant : {"code":200,"msg":"success","data":928.0}
 réponse : {"code":200,"msg":"success","data":{"taskId":"2c44d1599eadc534d2a6367725b2e86a","recordId":"2c44d1599eadc534d2a6367725b2e86a"}}
 tâche : 2c44d1599eadc534d2a6367725b2e86a
+état : waiting
+solde après : {"code":200,"msg":"success","data":800.0}
+exit 0
+état : fail — 500 Internal Error
