@@ -16,8 +16,10 @@ url_de() {  # téléverse un fichier local chez kie.ai (gratuit) et renvoie son 
 if [ "$DRY" = "--dry-run" ]; then
   VIDEO_URL="https://exemple/source.mp4"; REF_URL="https://exemple/ref-chien.png"
 else
-  VIDEO_URL=$(url_de "$ICI/source-gif-720x1280.mp4")
-  REF_URL=$(url_de "$ICI/ref-chien.png")
+  # URL déjà téléversées : VIDEO_URL=… REF_URL=… ./lancer_wan.sh (le téléversement de la vidéo prend ~2 min 30)
+  VIDEO_URL="${VIDEO_URL:-$(url_de "$ICI/source-gif.mp4")}"
+  REF_URL="${REF_URL:-$(url_de "$ICI/ref-chien.png")}"
+  [ -n "$VIDEO_URL" ] && [ -n "$REF_URL" ] || { echo "téléversement raté (URL vide)" >&2; exit 1; }
   echo "vidéo  : $VIDEO_URL"; echo "réf    : $REF_URL"
 fi
 
