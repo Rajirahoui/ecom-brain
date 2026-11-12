@@ -7862,3 +7862,35 @@ Réserves principales : #35 Noël + France qui se remplit · #36 petit annonceur
 - Relevés et scripts de travail (tt-*.raw, coach-tri.py, lire-courbe.py…) copiés dans `C:\Users\redle\.claude\early-travail\`. ⚠️ Le serveur Playwright n'écrit que dans le dossier Ecom Brain : enregistrer un relevé dans `.playwright-mcp\` (ignoré par git), puis le déplacer vers `early-travail`.
 - Chrome relancé : `meta-check.js` et `meta-rythme.js` rechargés, compteur de l'heure repris de la session précédente (16h39, 5 pages).
 - 17h09 — **Coach-382 (« delta v3 par différence, 1-10 fiches × ≥ 10 pubs »** : balayage complet comparé au relevé du matin Coach-350 + aux nouveautés de Coach-376, script `early-travail\diff-releves.py`) → **20 010 boutiques en 442 appels**, `tt-coach382.raw`, **17 nouvelles** depuis 15h35, dont 12 déjà vues. Jamais citées : trybriskwell.com (livre « From Debt to Wealth »), laonia.com (fond de teint), meritbazaar.top (cadeaux personnalisés), hr.evexia-shop.com (rouge à lèvres) → ❌ ; easeflowhealth.com (2 fiches lues : « EaseFlow Dual-Grip Massager » et masseur vibrant à sangle, 64,99 AUD, boutique « health / wellness ») → ❌ santé. **Rien pour Meta.** Meta : 5/50 (heure 16h39-17h39), file vide jusqu'à la revue du 12/11 (themindclay).
+
+## 12/11 — 20h29-21h29 — 🌍 NOUVELLE CONSIGNE DU USER : la France ne compte plus, seulement « validé Early »
+- Demande du user (12/11 vers 20h25) : « trouve-moi de bons produits Early, pas besoin qu'ils soient bons pour la France » ; puis « ceux que tu avais déjà validés et écartés juste pour la France, donne-les-moi tant qu'ils sont validés Early ».
+- Navigateur playwright-meta débloqué (Chrome de la session « balle chat » du 11/11 fermé, accord du user). Témoin trybullseyeblower.com **600** (pas de bridage). Meta : **50/50** sur l'heure 20h29-21h29, pause jusqu'à 21h39.
+- Contrôle Meta du jour (actives, plus ancienne lue, actives de plus d'1 mois = avant le 13/10, avant J-90 = 14/08) :
+
+| Verdict | Produit (boutique) | Actives (avant) | Plus ancienne | > 1 mois | Inactives | Fin fenêtre Early |
+|---|---|---|---|---|---|---|
+| ✅ NOUVEAU | Surmatelas bambou « Velora » (velorahealthco.com, US, 59,95-69,95 $) | **536** (509 le 10/11) | 13/10 | 34 pubs du 13/10 encore actives | **0** | ~11/01 |
+| ✅ | Lampe anti-odeurs à lumière bleue (trycalor.com) | 236 (213) | 02/09 | 80 | 0 | 01/12 |
+| ✅ | Souffleur turbo sans fil (trybullseyeblower.com) | 600 (553) | 26/08 | oui | 0 | **24/11** |
+| ✅ | Cagoule polaire 3-en-1 (heatwell.store) | **473** (290 le 04/11) | 02/10 | 22 | – | 31/12 |
+| ✅ | Chaussettes de travail 12 h (tryworkproof.com) | **438** | 03/10 | 22 | – | 01/01 |
+| ✅ | Scanner de diapositives (velova.fr, FR + ES + GB) | **705** (623) | 31/08 | 89 | 176 (dont autres produits de la boutique depuis avril) | 29/11 |
+| ✅ | Fontaine inox pour chat (biopetsco.com, ES) | **315** (271) | 08/10 | 5 | 37 | 06/01 |
+| ✅ | Serviette de douche exfoliante (dechalet.com, FR) | 244 (215) | 28/08 | 86 | 47 (autre produit, mai) | 26/11 |
+| ✅ | Parapluie automatique (umbremo.com) | **225** (32 le 06/11) | 23/08 (1 pub isolée le 20/07) | 70 | 81 | ~21/11 |
+| ✅ | Ponceuse à griffes chien (getprimaldog.com) | 154 (153) | 21/08 | 93 | – | **19/11** |
+| ✅ | Bâtonnets adhésifs oreilles (dolceva.it) | 129 (128) | 01/10 | 62 | 3 | 30/12 |
+| ✅ | Jet RC « SkyRaiders » (skyraidersco.com) | 116 (77) | 05/10 | 1 | – | 03/01 |
+| ✅ | Gourde en cuivre (almapureritual.com) | 101 | 29/09 | 21 | – | 28/12 |
+| ✅ | Harnais anti-traction (lupavo.fr, FR) | 96 (103) | 25/08 | 37 | – | 23/11 |
+| ✅ | Coussin orthopédique (trynilpoint.com) | 90 | 04/10 | 16 | – | 02/01 |
+| ✅ | Sacs à pain cire d'abeille (lantliv.eu) | 61 | 03/10 | 17 | – | 01/01 |
+| ✅ | Bracelet réveil à vibration (pulsoralarm.com, ES + NO) | 54 | 08/10 | 4 | – | 06/01 |
+| ✅ petit | Sac de lavage chaussures (truror.com) 52 · Nettoyeur vapeur (maveroa.net) 34 · Panier Instinct (numia.pet) 33 · Stick oreilles (getyourearclear.com, FR) 31 · Balle de troupeau (gianttuffroller.com) 27 · Kit connecteurs (nordconnectdk.com) 25 · DryStep (balvena.ch) 20 | | | | | |
+| ⚠️ | Peluche lestée Percy (getvelle.com) | 39 | 23/08 | 8 | – | 21/11, AE introuvable |
+| ⏳ | Sécheur corporel Halo (waykind.shop) | 108 (113) | 14/10 | 0 | – | 1 mois le 13/11, AE introuvable |
+| 🟡 | corzen.ch (multi-produits : poêle 88, chiffon 50, lunettes 40) · klaast.com (55 actives toutes relancées le 12/11) · shop-curent.com (recherche polluée par d'autres sites « curent ») | | | | | |
+| ❌ | irongrab.com (30 actives du 03/11, 73 inactives) · tuggly.shop (passée à un autre produit) · trylumnix.com (0) · suomenkomppania.com (0) | | | | | |
+
+- Velora, sourcing AliExpress (2 recherches) : pas de surmatelas pillowtop bambou identique ; le plus proche = surmatelas matelassé à jupe profonde https://fr.aliexpress.com/item/1005010156671153.html, surmatelas épais 39,19 € https://fr.aliexpress.com/item/1005008910097264.html, gel 7 cm 59,62 € https://fr.aliexpress.com/item/1005008841895987.html → **⚠️ marge ≤ ×2 et produit volumineux** (fournisseur à chercher sur 1688 / Alibaba ou en entrepôt UE).
