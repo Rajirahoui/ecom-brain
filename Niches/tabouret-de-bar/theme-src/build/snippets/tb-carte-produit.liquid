@@ -11,7 +11,7 @@
     {%- endif -%}
   </div>
   <div class="pc-txt">
-    <div class="pc-ligne"><p class="pc-nom">{{ p.title }}</p><p class="pc-prix">{{ p.price | money }}</p></div>
+    <div class="pc-ligne"><p class="pc-nom">{{ p.title }}</p><p class="pc-prix">{{ p.price | money_without_currency }} €</p></div>
     {%- if p.metafields.tbar.accroche != blank -%}<p class="pc-desc">{{ p.metafields.tbar.accroche }}</p>{%- endif -%}
   </div>
 </a>

@@ -62,3 +62,9 @@
 .tb .rte a{text-decoration:underline}
 .tb .rte table{border-collapse:collapse;width:100%;margin:14px 0}
 .tb .rte td,.tb .rte th{border:1px solid var(--trait);padding:8px 10px;text-align:left}
+
+/* ---- Fiche : une colonne de grille ne doit pas dépasser l'écran (images à attributs width/height) ---- */
+.tb .produit>*{min-width:0}
+.tb .galerie img{max-width:100%}
+.tb .puces li,.tb .puces li span{white-space:normal;min-width:0}
+.tb .achat{max-width:100%}

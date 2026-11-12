@@ -1,13 +1,16 @@
-{%- comment -%} Vous aimerez aussi (vrais produits) — repris de fiche-produit-v1.html. {%- endcomment -%}
+{%- comment -%} Vous aimerez aussi — vrais produits publiés de la boutique (4 au plus, hors produit en cours). Section masquée s'il n'y en a aucun (produits en brouillon avant le lancement). {%- endcomment -%}
 {%- assign n = 0 -%}
+{%- capture cartes -%}
+  {%- for p in collections.all.products -%}
+    {%- if p.id != product.id and n < 4 -%}{%- assign n = n | plus: 1 -%}{% render 'tb-carte-produit', produit: p %}{%- endif -%}
+  {%- endfor -%}
+{%- endcapture -%}
+{%- if n > 0 -%}
 <section>
   <div class="sec-tete"><p class="sur">Collection tabourets de bar</p><h2 class="t-titre h32">Vous aimerez aussi</h2></div>
-  <div class="grille">
-    {%- for p in collections.all.products -%}
-      {%- if p.id != product.id and n < 4 -%}{%- assign n = n | plus: 1 -%}{% render 'tb-carte-produit', produit: p %}{%- endif -%}
-    {%- endfor -%}
-  </div>
+  <div class="grille">{{ cartes }}</div>
 </section>
+{%- endif -%}
 {% schema %}
 {"name": "Vous aimerez aussi", "settings": []}
 {% endschema %}

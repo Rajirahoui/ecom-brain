@@ -33,7 +33,7 @@
   <div class="achat" id="achat">
     {%- if product.metafields.tbar.nom != blank -%}<p class="ach-nom">{{ product.metafields.tbar.nom }}</p>{%- endif -%}
     <h1>{{ product.title }}</h1>
-    <div class="prix"><b id="prix-haut">{{ v.price | money }}</b></div>
+    <div class="prix"><b id="prix-haut">{{ v.price | money_without_currency }} €</b></div>
 
     {%- assign puces = product.metafields.tbar.puces.value | newline_to_br | split: '<br />' -%}
     {%- if product.metafields.tbar.puces != blank -%}
@@ -83,7 +83,7 @@
       {%- endunless -%}
       <p class="conseil">Pas sûr de votre hauteur ? <a href="#hauteur">Mesurer mon plan</a></p>
       <button class="btn btn-noir ajouter" id="btn-ajouter" type="submit" {% unless v.available %}disabled{% endunless %}>
-        {%- if v.available -%}Ajouter au panier · <span id="prix-btn">{{ v.price | money }}</span>{%- else -%}Bientôt disponible{%- endif -%}
+        {%- if v.available -%}Ajouter au panier · <span id="prix-btn">{{ v.price | money_without_currency }} €</span>{%- else -%}Bientôt disponible{%- endif -%}
       </button>
     {%- endform -%}
 
@@ -116,7 +116,7 @@
 
 <div class="collante" id="collante" aria-hidden="true">
   {%- if product.featured_media -%}{{ product.featured_media | image_url: width: 120 | image_tag: alt: '' }}{%- endif -%}
-  <div><p class="t">{{ product.title }}</p><p class="p" id="prix-collant">{{ v.price | money }}</p></div>
+  <div><p class="t">{{ product.title }}</p><p class="p" id="prix-collant">{{ v.price | money_without_currency }} €</p></div>
   <button class="btn btn-noir" type="button" tabindex="-1" onclick="document.getElementById('tb-form-produit').requestSubmit()">Ajouter au panier</button>
 </div>
 
