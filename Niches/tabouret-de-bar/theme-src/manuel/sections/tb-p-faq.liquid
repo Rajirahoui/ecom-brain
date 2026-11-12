@@ -1,8 +1,8 @@
 {%- comment -%} FAQ produit (metafield tb.faq, lignes « question|réponse ») — repris de fiche-produit-v1.html. {%- endcomment -%}
-{%- if product.metafields.tb.faq != blank -%}
-{%- assign lignes = product.metafields.tb.faq.value | newline_to_br | split: '<br />' -%}
+{%- if product.metafields.tbar.faq != blank -%}
+{%- assign lignes = product.metafields.tbar.faq.value | newline_to_br | split: '<br />' -%}
 <section class="faq" id="faq">
-  <h2 class="t-titre h32">Vos questions sur {% if product.metafields.tb.nom != blank %}{{ product.metafields.tb.nom }}{% else %}ce tabouret{% endif %}</h2>
+  <h2 class="t-titre h32">Vos questions sur {% if product.metafields.tbar.nom != blank %}{{ product.metafields.tbar.nom }}{% else %}ce tabouret{% endif %}</h2>
   <div class="faq-liste">
     {%- for ligne in lignes -%}{%- assign l = ligne | strip -%}{%- if l != blank -%}{%- assign q = l | split: '|' -%}
       <details><summary>{{ q[0] }}</summary><p>{{ q[1] }}</p></details>

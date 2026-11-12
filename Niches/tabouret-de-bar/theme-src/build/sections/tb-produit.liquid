@@ -1,8 +1,8 @@
 {%- comment -%}
   Bloc produit de la maquette fiche-produit-v1 (galerie mosaïque, colonne d'achat, accordéons,
   bandeau défilant, barre d'achat collante), branché sur le vrai produit.
-  Metafields lus (namespace tb, remplis depuis Niches/tabouret-de-bar/fiches-produits/*.md) :
-    tb.nom (nom du modèle), tb.puces (4 lignes « gras|suite »), tb.caracteristiques (lignes « libellé|valeur »),
+  Metafields lus (namespace tbar, remplis depuis Niches/tabouret-de-bar/fiches-produits/*.md) :
+    tbar.nom (nom du modèle), tb.puces (4 lignes « gras|suite »), tb.caracteristiques (lignes « libellé|valeur »),
     tb.couleur, tb.couleur_hex (si le produit n'a qu'un coloris).
   Aucun avis, aucun compteur, aucun prix barré.
 {%- endcomment -%}
@@ -31,12 +31,12 @@
   </div>
 
   <div class="achat" id="achat">
-    {%- if product.metafields.tb.nom != blank -%}<p class="ach-nom">{{ product.metafields.tb.nom }}</p>{%- endif -%}
+    {%- if product.metafields.tbar.nom != blank -%}<p class="ach-nom">{{ product.metafields.tbar.nom }}</p>{%- endif -%}
     <h1>{{ product.title }}</h1>
     <div class="prix"><b id="prix-haut">{{ v.price | money }}</b></div>
 
-    {%- assign puces = product.metafields.tb.puces.value | newline_to_br | split: '<br />' -%}
-    {%- if product.metafields.tb.puces != blank -%}
+    {%- assign puces = product.metafields.tbar.puces.value | newline_to_br | split: '<br />' -%}
+    {%- if product.metafields.tbar.puces != blank -%}
       <ul class="puces">
         {%- assign icones = 'i-metre,i-poids,i-dos,i-assise' | split: ',' -%}
         {%- for ligne in puces -%}
@@ -76,9 +76,9 @@
         {%- endif -%}
       {%- endfor -%}
       {%- unless a_couleur -%}
-        {%- if product.metafields.tb.couleur != blank -%}
-          <div class="opt"><p class="lib">Couleur : <b>{{ product.metafields.tb.couleur }}</b></p>
-            <div class="coul"><button type="button" aria-pressed="true" aria-label="{{ product.metafields.tb.couleur | escape }}"><i style="background:{{ product.metafields.tb.couleur_hex | default: '#8d8d8d' }}"></i></button></div></div>
+        {%- if product.metafields.tbar.couleur != blank -%}
+          <div class="opt"><p class="lib">Couleur : <b>{{ product.metafields.tbar.couleur }}</b></p>
+            <div class="coul"><button type="button" aria-pressed="true" aria-label="{{ product.metafields.tbar.couleur | escape }}"><i style="background:{{ product.metafields.tbar.couleur_hex | default: '#8d8d8d' }}"></i></button></div></div>
         {%- endif -%}
       {%- endunless -%}
       <p class="conseil">Pas sûr de votre hauteur ? <a href="#hauteur">Mesurer mon plan</a></p>
@@ -94,9 +94,9 @@
     </div>
 
     <div class="acc acc-achat">
-      {%- if product.metafields.tb.caracteristiques != blank -%}
+      {%- if product.metafields.tbar.caracteristiques != blank -%}
         <details open><summary>Caractéristiques</summary><div class="corps"><table>
-          {%- assign lignes = product.metafields.tb.caracteristiques.value | newline_to_br | split: '<br />' -%}
+          {%- assign lignes = product.metafields.tbar.caracteristiques.value | newline_to_br | split: '<br />' -%}
           {%- for ligne in lignes -%}{%- assign l = ligne | strip -%}{%- if l != blank -%}{%- assign c = l | split: '|' -%}<tr><td>{{ c[0] }}</td><td>{{ c[1] }}</td></tr>{%- endif -%}{%- endfor -%}
         </table></div></details>
       {%- endif -%}
