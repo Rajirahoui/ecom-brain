@@ -1,0 +1,62 @@
+DÉCOUPAGE — TinyFetch_W1.gif (400×711, 15 i/s, 127 images, 8,467 s, muet)
+Temps d'une image : t = (n − 1) / 15. Images extraites : _travail/gif-frames/g_0001.png … g_0127.png
+
+PLAN 1 — 0,000 → 0,267 s (f1–f4, 4 images). COUPE FRANCHE entre f4 et f5 (score de scène 0,24).
+  Décor A : mur gris-bleu avec lambris blanc à gauche, fenêtre à stores blancs en haut à gauche, grand
+  secrétaire en bois miel à droite (étagères ouvertes : seau en zinc, objet noir décoratif), poubelle grise
+  à couvercle blanc contre le mur, bouche d'aération sombre au sol à gauche. Parquet miel en diagonale.
+  Caméra : à la main, plongée (adulte debout), léger panoramique vers la droite.
+  Chien : Yorkshire en robe rose à pois, petit, à gauche du centre, galope vers la droite.
+  Jouet : petite balle rouge + fine queue rouge, à droite du chien (f1 ≈ x 240 y 410 ; f4 ≈ x 385 y 430
+  sur 400×711), roule vite vers la droite.
+
+PLAN 2 — 0,267 → 8,467 s (f5–f127), plan continu, à la main, plongée, la caméra suit le chien.
+  0,27–0,87  f5–f14   Coin de pièce : murs gris clair, plinthes blanches, multiprise blanche + câble blanc au
+                      sol près du coin, fine tige métallique (pied de lampe) en diagonale depuis le haut,
+                      bord d'huisserie blanche à droite. Chien vu de dos, au centre, trotte vers le coin.
+                      Jouet caché devant le chien.
+  0,87–1,13  f14–f18  Le chien pivote, profil tourné vers la droite.
+  1,13–1,53  f18–f24  Il continue sa rotation vers la caméra, tête basse sur le jouet (petit rouge sous le
+                      museau f21–f24) ; la caméra bascule vers le bas et commence un panoramique gauche.
+  1,53–2,27  f24–f35  Panoramique gauche : huisserie blanche à gonds sombres entre à gauche. Chien dans la
+                      moitié basse, face caméra, museau sur le jouet qu'il pousse vers la caméra, queue levée.
+  2,27–3,07  f35–f47  Le chien se retourne et trotte vers le seuil en bois (latte diagonale) en haut à gauche ;
+                      le jouet roule devant lui ; la caméra avance et passe la porte ; au-delà : embrasures
+                      sombres, haut bougeoir noir, fauteuil gris en haut à gauche.
+  3,07–4,27  f47–f65  Salon : chien petit au milieu-droite, joue avec le jouet devant sa patte gauche ; latte
+                      de seuil en diagonale en bas ; fauteuils gris à oreilles (bois cérusé), guéridon rond
+                      noir à pied en fonte, cheminée blanche à pare-feu doré en haut à gauche, murs blancs,
+                      rideaux bruns, lumière de fenêtre.
+  4,27–4,67  f65–f71  Le chien tourne et trotte vers la droite ; panoramique droite.
+  4,67–5,27  f71–f80  La caméra franchit le seuil et avance ; le chien vient vers le bas-gauche, le jouet roule
+                      devant ses pattes avant (bien visible : balle rouge à capuchon blanc translucide, fine
+                      queue rouge qui remonte vers sa gueule).
+  5,27–5,60  f80–f85  Le chien repart vers le fond ; panoramique gauche : grand fauteuil gris-bleu à gauche,
+                      tache de soleil (forme de fenêtre) au sol à gauche.
+  5,60–6,27  f85–f95  Le chien trotte vers le centre puis se tourne vers la gauche.
+  6,27–6,67  f95–f101 Il se retourne vers la droite ; le jouet sort à sa droite (f101 : balle + queue à droite).
+  6,67–7,27  f101–f110 Il poursuit le jouet vers la droite ; panoramique droite ; il atteint le bord droit.
+  7,27–8,00  f110–f121 Chien en partie coupé au bord droit ; la caméra rattrape vers la droite : cheminée,
+                      fauteuils, mur blanc avec miroir encadré à droite.
+  8,00–8,47  f121–f127 Il bondit sur le jouet et s'aplatit dessus ; balle rouge visible à droite de sa tête.
+
+JOUET (identique au produit, voir refs/crop9.jpg et refs/gif-f080-jouet-x4.png)
+  Petite balle rouge en caoutchouc avec un capuchon blanc translucide d'un côté, et une fine queue rouge
+  (cordelette) d'environ 2 à 3 fois le diamètre de la balle. Taille dans le GIF : balle ≈ 18–24 px de large
+  sur 400 px, soit ≈ 0,6 × la largeur de la tête du chien, ≈ 1/5 de la longueur du chien. Il roule tout seul,
+  vite, par à-coups, change de direction. Jamais plus gros, jamais une corde épaisse, jamais un haltère.
+
+CHIEN : Yorkshire miniature. GIF = gris acier et feu. NOTRE chien = pelage PARTI (blanc, noir et feu) du
+  chien de la v1 (refs/chien-pelage-reference.png) : tête et oreilles feu, liste blanche sur le front,
+  selle noire sur le dos et la queue, poitrail, pattes et arrière-train blancs. Même robe que le GIF (rose
+  clair à pois rose foncé, volants), même petit nœud rose sur la tête.
+
+ANCRES (images clés) et SEGMENTS Grok
+  Plan 1 : A0 = f1 (0,000)  A1 = f4 (0,200)                     → S0 : 1 s généré, recalé sur 4 images
+  Plan 2 : K1 f5 (0,267)  K2 f18 (1,133)  K3 f35 (2,267)  K4 f50 (3,267)  K5 f65 (4,267)
+           K6 f80 (5,267)  K7 f95 (6,267)  K8 f109 (7,200)  K9 f127 (8,400)
+     S1 K1→K2 13 im. (0,87 s)   S2 K2→K3 17 im. (1,13 s)   S3 K3→K4 15 im. (1,00 s)   S4 K4→K5 15 im.
+     S5 K5→K6 15 im.            S6 K6→K7 15 im.            S7 K7→K8 14 im. (0,93 s)   S8 K8→K9 18 im. (1,20 s)
+  Chaque segment : Grok 480p 9:16 muet, 1 s, image de début + image de fin. Recalage : chaque image n du GIF
+  entre deux ancres prend l'image Grok au même instant relatif (plus proche voisin) → rythme du GIF exact.
+  Coût : 9 × 1 s × 2,4 = 21,6 crédits. Réserve : 8,4 crédits = 3 reprises de 1 s (7,2). Plafond 30.
