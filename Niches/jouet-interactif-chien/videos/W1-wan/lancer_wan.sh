@@ -1,0 +1,63 @@
+#!/bin/bash
+# lancer_wan.sh — recolore le chien de TinyFetch_W1.gif avec Wan 2.7 Video Edit (kie.ai).
+# La vidéo source garde ses mouvements, sa caméra et son jouet : seul le pelage change.
+# Usage : KIE_API_KEY=... ./lancer_wan.sh            (lancement réel, PAYANT)
+#         KIE_API_KEY=... ./lancer_wan.sh --dry-run  (affiche la requête, rien n'est envoyé)
+set -euo pipefail
+ICI="$(cd "$(dirname "$0")" && pwd)"
+KIE="$HOME/AgentsAds/outils/kie.py"
+: "${KIE_API_KEY:?KIE_API_KEY manquante}"
+DRY="${1:-}"
+
+url_de() {  # téléverse un fichier local chez kie.ai (gratuit) et renvoie son URL
+  python3 "$KIE" televerser "$1" | grep -oE 'https?://[^ ]+' | tail -1
+}
+
+if [ "$DRY" = "--dry-run" ]; then
+  VIDEO_URL="https://exemple/source.mp4"; REF_URL="https://exemple/ref-chien.png"
+else
+  VIDEO_URL=$(url_de "$ICI/source-gif-720x1280.mp4")
+  REF_URL=$(url_de "$ICI/ref-chien.png")
+  echo "vidéo  : $VIDEO_URL"; echo "réf    : $REF_URL"
+fi
+
+CORPS=$(python3 - "$ICI" "$VIDEO_URL" "$REF_URL" <<'EOF'
+import json, sys
+ici, video, ref = sys.argv[1:4]
+print(json.dumps({
+  "model": "wan/2-7-videoedit",
+  "input": {
+    "prompt": open(f"{ici}/prompt-wan.txt", encoding="utf-8").read().strip(),
+    "negative_prompt": open(f"{ici}/negatif-wan.txt", encoding="utf-8").read().strip(),
+    "video_url": video,
+    "reference_image": ref,
+    "resolution": "720p",
+    "aspect_ratio": "9:16",
+    "duration": 0,
+    "audio_setting": "origin",
+    "prompt_extend": False,
+    "watermark": False,
+  }
+}, ensure_ascii=False))
+EOF
+)
+
+if [ "$DRY" = "--dry-run" ]; then echo "$CORPS" | python3 -m json.tool; echo "DRY-RUN : rien envoyé."; exit 0; fi
+
+echo "solde avant : $(curl -s -H "Authorization: Bearer $KIE_API_KEY" https://api.kie.ai/api/v1/chat/credit)"
+REP=$(curl -s -m 60 -X POST https://api.kie.ai/api/v1/jobs/createTask \
+  -H "Authorization: Bearer $KIE_API_KEY" -H "Content-Type: application/json" -d "$CORPS")
+echo "réponse : $REP"
+TACHE=$(echo "$REP" | python3 -c 'import json,sys; print(json.load(sys.stdin)["data"]["taskId"])')
+echo "tâche : $TACHE"
+for i in $(seq 1 180); do   # 15 min max, une vérification toutes les 5 s (appel gratuit)
+  ETAT=$(curl -s -m 30 -H "Authorization: Bearer $KIE_API_KEY" "https://api.kie.ai/api/v1/jobs/recordInfo?taskId=$TACHE" \
+    | python3 -c 'import json,sys; print(json.load(sys.stdin)["data"].get("state",""))' 2>/dev/null || echo "?")
+  case "$ETAT" in
+    success) break ;;
+    fail) echo "ÉCHEC :"; curl -s -H "Authorization: Bearer $KIE_API_KEY" "https://api.kie.ai/api/v1/jobs/recordInfo?taskId=$TACHE"; exit 1 ;;
+  esac
+  sleep 5
+done
+python3 "$KIE" recuperer --sortie "$ICI/sortie" "$TACHE"
+echo "solde après : $(curl -s -H "Authorization: Bearer $KIE_API_KEY" https://api.kie.ai/api/v1/chat/credit)"
