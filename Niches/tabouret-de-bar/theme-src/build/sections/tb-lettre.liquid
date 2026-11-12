@@ -1,0 +1,28 @@
+{%- comment -%} Lettre d'information — généré par _Scripts/tb_theme_build.py depuis accueil-v2.html. Le texte est celui de la maquette ; les photos se changent dans l'éditeur. {%- endcomment -%}
+<section class="news">
+  <div class="img-n">{%- if section.settings.img_1 != blank -%}{{ section.settings.img_1 | image_url: width: 1800 | image_tag: alt: "", loading: "lazy", widths: "400, 700, 1000, 1400, 1800" }}{%- else -%}<div class="tb-vide"></div>{%- endif -%}</div>
+  <div class="droite-n">
+    <p class="gros">Le guide des hauteurs</p>
+    <p class="moyen"><b>offert</b> par e-mail</p>
+    <p class="petit">Inscrivez-vous pour recevoir le guide et nos nouveaux modèles.</p>
+    {%- form 'customer', class: 'tb-form-lettre' -%}<input type="hidden" name="contact[tags]" value="newsletter,guide-hauteurs">{%- if form.posted_successfully? -%}<p class="legal">Merci, c'est noté.</p>{%- endif -%}<label for="email">Votre adresse e-mail</label><input id="email" type="email" name="contact[email]" placeholder="Votre adresse e-mail" autocomplete="email" required><button class="btn btn-noir" type="submit">Je m'inscris</button><p class="legal">Désinscription en un clic, à tout moment.</p>{%- endform -%}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Lettre d'information",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "img_1",
+      "label": "Photo 1"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Lettre d'information"
+    }
+  ]
+}
+{% endschema %}

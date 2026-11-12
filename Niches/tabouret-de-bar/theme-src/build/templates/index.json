@@ -1,0 +1,151 @@
+{
+  "layout": "tb",
+  "sections": {
+    "tb_heros": {
+      "type": "tb-heros",
+      "settings": {
+        "img_1": "shopify://shop_images/provisoire-01-banner-1-hamilton-grey.jpg",
+        "img_2": "shopify://shop_images/provisoire-02-diablo-oak-bar-stool-tan-our-story.jpg"
+      }
+    },
+    "tb_phrase": {
+      "type": "tb-phrase",
+      "settings": {}
+    },
+    "tb_mosaique": {
+      "type": "tb-mosaique",
+      "settings": {
+        "img_1": "shopify://shop_images/provisoire-03-2-chaises-de-bar-bar-en-marbre-et-bois-yuna.jpg",
+        "img_2": "shopify://shop_images/provisoire-04-knightsbridge-oak-stool-tweed-fabric-get-inspired.jpg",
+        "img_3": "shopify://shop_images/provisoire-05-banner-3-madrid-gaslift-tan.jpg",
+        "img_4": "shopify://shop_images/provisoire-06-lusso-bar-stool-cream-velvet-at-kitchen-island.jpg",
+        "img_5": "shopify://shop_images/provisoire-07-tetbury-cream-get-inspired.jpg"
+      }
+    },
+    "tb_ilot": {
+      "type": "tb-ilot",
+      "settings": {
+        "img_1": "shopify://shop_images/provisoire-08-lusso-bar-stool-cream-velvet-focal.jpg",
+        "img_2": "shopify://shop_images/provisoire-09-lusso-bar-stool-cream-velvet-at-kitchen-island.jpg"
+      }
+    },
+    "tb_coups_de_coeur": {
+      "type": "tb-coups-de-coeur",
+      "settings": {
+        "img_1": "shopify://shop_images/provisoire-10-2-tabourets-de-bar-cuir-synthetique-marron-fonce-p.jpg",
+        "img_2": "shopify://shop_images/provisoire-11-chaise-de-bar-henrik-encuir-synthetique-marron.jpg",
+        "img_3": "shopify://shop_images/provisoire-12-chaise-de-bar-cuir-blanc-baudoin-pivotante.jpg",
+        "img_4": "shopify://shop_images/provisoire-13-achat-chaise-de-bar-blanche-pivotante-et-rembourr-.jpg",
+        "img_5": "shopify://shop_images/provisoire-14-sierra-bar-stool-cream-focal.jpg",
+        "img_6": "shopify://shop_images/provisoire-15-bs6493-02.jpg",
+        "img_7": "shopify://shop_images/provisoire-16-tetbury-oak-bar-stool-cream-leather-focal.jpg",
+        "img_8": "shopify://shop_images/provisoire-17-tetbury-oak-bar-stool-cream-leather-bs4750-tag1-ed.jpg",
+        "img_9": "shopify://shop_images/provisoire-18-stitch-bar-stool-grey-focal.jpg",
+        "img_10": "shopify://shop_images/provisoire-19-stitch-bar-stool-grey-bs4552-tag1-d50be3ab-5f4a-43.jpg",
+        "img_11": "shopify://shop_images/provisoire-20-knightsbridge-oak-stool-grey-fabric-focal.jpg",
+        "img_12": "shopify://shop_images/provisoire-21-knightsbridge-oak-stool-tweed-fabric-focal.jpg",
+        "img_13": "shopify://shop_images/provisoire-22-chaise-pour-ilot-central-misty-effet-laine-bouclet.jpg",
+        "img_14": "shopify://shop_images/provisoire-23-ensemble-chaises-ilot-central-alia-cannage-teck-64.jpg",
+        "img_15": "shopify://shop_images/provisoire-24-lusso-bar-stool-black-velvet-card.jpg",
+        "img_16": "shopify://shop_images/provisoire-25-drift-oak-and-white-bar-stool-card-2.jpg",
+        "img_17": "shopify://shop_images/provisoire-26-kanto-bar-stool-light-grey-focal.jpg",
+        "img_18": "shopify://shop_images/provisoire-27-hamilton-bar-stool-oak-and-tan-real-leather-focal.jpg",
+        "img_19": "shopify://shop_images/provisoire-28-pearl-real-leather-stool-blue-bs6143-tag1.jpg",
+        "img_20": "shopify://shop_images/provisoire-29-scout-real-leather-stool-brown-bs6119-tag1.jpg",
+        "img_21": "shopify://shop_images/provisoire-30-opera-bar-stool-walnut-cream-bs6345-tag1.jpg",
+        "img_22": "shopify://shop_images/provisoire-31-mustang-chair-antique-brown-card.jpg",
+        "img_23": "shopify://shop_images/provisoire-13-achat-chaise-de-bar-blanche-pivotante-et-rembourr-.jpg",
+        "img_24": "shopify://shop_images/provisoire-32-acheetr-chaise-de-bar-baudoin-en-bois-fonce-avec-c.jpg",
+        "img_25": "shopify://shop_images/provisoire-33-mustang-gas-lift-bar-stool-antique-slate-bs5617-ta.jpg",
+        "img_26": "shopify://shop_images/provisoire-34-acheter-chaise-de-bar-bois-clair-et-noir-reglable-.jpg"
+      }
+    },
+    "tb_hauteurs": {
+      "type": "tb-hauteurs",
+      "settings": {}
+    },
+    "tb_manifeste": {
+      "type": "tb-manifeste",
+      "settings": {}
+    },
+    "tb_styles": {
+      "type": "tb-styles",
+      "settings": {
+        "img_1": "shopify://shop_images/provisoire-35-tabouret-bar-cuir-industriel-marron-maison-pavane.jpg",
+        "img_2": "shopify://shop_images/provisoire-36-jive-wooden-stool-black-get-inspired.jpg",
+        "img_3": "shopify://shop_images/provisoire-37-bravo-bar-table-antique-oak-get-inspired-2.jpg",
+        "img_4": "shopify://shop_images/provisoire-38-lusso-bar-stool-black-velvet-card.jpg"
+      }
+    },
+    "tb_avis": {
+      "type": "tb-avis",
+      "settings": {},
+      "disabled": true
+    },
+    "tb_annonce_marque": {
+      "type": "tb-annonce-marque",
+      "settings": {}
+    },
+    "tb_promesse": {
+      "type": "tb-promesse",
+      "settings": {
+        "img_1": "shopify://shop_images/provisoire-39-rencontre-pierre-leblond-artisan-usine-maison-pava.jpg"
+      }
+    },
+    "tb_zen": {
+      "type": "tb-zen",
+      "settings": {
+        "img_1": "shopify://shop_images/provisoire-40-expedition-24h.jpg",
+        "img_2": "shopify://shop_images/provisoire-41-avantages-pro-perso-rendez-vous-deco.png",
+        "img_3": "shopify://shop_images/provisoire-42-portrait-fondateurs-bois-interieur-chaleureux-mais.jpg"
+      }
+    },
+    "tb_chez_vous": {
+      "type": "tb-chez-vous",
+      "settings": {
+        "img_1": "shopify://shop_images/provisoire-43-001-2456-ma-tabouretsdebar-henrik-lamaison-des2ama.jpg",
+        "img_2": "shopify://shop_images/provisoire-44-001-4685-bc-tabourets-de-bar-groom-oksana-flamingo.jpg",
+        "img_3": "shopify://shop_images/provisoire-45-001-4836-be-tabourets-de-bar-pipo-gute-studiodinte.jpg",
+        "img_4": "shopify://shop_images/provisoire-46-bs4552-40.jpg"
+      },
+      "disabled": true
+    },
+    "tb_faq": {
+      "type": "tb-faq",
+      "settings": {}
+    },
+    "tb_texte_seo": {
+      "type": "tb-texte-seo",
+      "settings": {}
+    },
+    "tb_reassurance": {
+      "type": "tb-reassurance",
+      "settings": {}
+    },
+    "tb_lettre": {
+      "type": "tb-lettre",
+      "settings": {
+        "img_1": "shopify://shop_images/provisoire-47-drift-oak-and-white-bar-stool-card-2.jpg"
+      }
+    }
+  },
+  "order": [
+    "tb_heros",
+    "tb_phrase",
+    "tb_mosaique",
+    "tb_ilot",
+    "tb_coups_de_coeur",
+    "tb_hauteurs",
+    "tb_manifeste",
+    "tb_styles",
+    "tb_avis",
+    "tb_annonce_marque",
+    "tb_promesse",
+    "tb_zen",
+    "tb_chez_vous",
+    "tb_faq",
+    "tb_texte_seo",
+    "tb_reassurance",
+    "tb_lettre"
+  ]
+}

@@ -1,0 +1,20 @@
+{%- comment -%} Page collection dans le style des maquettes (cartes .pc). Les collections sont automatiques : un produit tagué <handle> y entre. {%- endcomment -%}
+<section class="tb-coll">
+  <div class="tb-coll-tete">
+    <h1>{{ collection.title }}</h1>
+    {%- if collection.description != blank -%}<div class="rte">{{ collection.description }}</div>{%- endif -%}
+  </div>
+  {%- paginate collection.products by 24 -%}
+    {%- if collection.products.size > 0 -%}
+      <div class="tb-coll-grille">
+        {%- for p in collection.products -%}{% render 'tb-carte-produit', produit: p %}{%- endfor -%}
+      </div>
+      {%- if paginate.pages > 1 -%}<nav class="tb-pagination" aria-label="Pages" style="text-align:center;margin-top:32px">{{ paginate | default_pagination }}</nav>{%- endif -%}
+    {%- else -%}
+      <p class="tb-coll-vide">Les modèles de cette collection arrivent bientôt. En attendant, <a href="/collections/all">voir tous nos tabourets</a>.</p>
+    {%- endif -%}
+  {%- endpaginate -%}
+</section>
+{% schema %}
+{ "name": "Collection (maquette)", "settings": [] }
+{% endschema %}

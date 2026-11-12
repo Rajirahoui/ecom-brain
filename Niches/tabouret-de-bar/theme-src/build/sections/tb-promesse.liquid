@@ -1,0 +1,28 @@
+{%- comment -%} Notre promesse — généré par _Scripts/tb_theme_build.py depuis accueil-v2.html. Le texte est celui de la maquette ; les photos se changent dans l'éditeur. {%- endcomment -%}
+<section class="promesse">
+  <div class="photo">{%- if section.settings.img_1 != blank -%}{{ section.settings.img_1 | image_url: width: 1800 | image_tag: alt: "Photo provisoire", loading: "lazy", widths: "400, 700, 1000, 1400, 1800" }}{%- else -%}<div class="tb-vide"></div>{%- endif -%}<em>Ta photo ici (conseil La Meute : s'incarner)</em></div>
+  <div class="txt">
+    <p class="sur">Notre promesse</p>
+    <h2 class="t-titre h30">Mesuré, solide, fait pour durer</h2>
+    <p>[Ton histoire : pourquoi tu as choisi les tabourets, ce que tu as vu chez les autres (des hauteurs approximatives, des vérins qui lâchent) et pourquoi tu as décidé de tout mesurer.]<br>[Ta promesse, en une phrase.]</p>
+    <a class="btn btn-clair" href="/pages/contact">Qui sommes-nous ?</a>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Notre promesse",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "img_1",
+      "label": "Photo 1 — Photo provisoire"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Notre promesse"
+    }
+  ]
+}
+{% endschema %}

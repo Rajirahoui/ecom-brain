@@ -1,0 +1,60 @@
+{%- comment -%}
+  Pied de page de la maquette (modèle harnais-chien-expert.fr, palette A), avec les vraies URL
+  de la boutique. Les icônes de réseaux ne s'affichent que si une adresse est saisie (aucun compte
+  n'existe au 2026-11-12). Jamais de TikTok (règle de Raji).
+{%- endcomment -%}
+<div class="tb">
+<footer class="pied2">
+  <div class="p2-wrap">
+    <div class="p2-haut">
+      <a class="logo2 clair" href="{{ routes.root_url }}" aria-label="{{ shop.name }}, accueil"><span class="l1">Le</span><span class="l2">Tabouret</span><span class="l3">de Bar</span></a>
+      <p class="p2-note">Livraison offerte en France et en Belgique</p>
+      <p class="p2-desc">Spécialiste du tabouret de bar et de la chaise d'îlot. Chaque modèle est choisi pour sa hauteur, son confort et sa solidité, et décrit avec de vraies mesures.</p>
+      <div class="p2-pilules">
+        <a href="/#faq">? FAQ</a>
+        <a href="mailto:contact@le-tabouret-de-bar.com">✉ contact@le-tabouret-de-bar.com</a>
+        <a href="/#hauteurs">Guide des hauteurs</a>
+      </div>
+    </div>
+    <div class="p2-milieu">
+      {%- form 'customer', class: 'p2-news' -%}
+        <input type="hidden" name="contact[tags]" value="newsletter,guide-hauteurs">
+        <p class="t">Recevez le guide des hauteurs</p>
+        <p class="d">{%- if form.posted_successfully? -%}Merci, c'est noté.{%- else -%}Mesures, conseils et nouveaux modèles. Pas de spam.{%- endif -%}</p>
+        <label for="email-pied">Adresse e-mail</label>
+        <input id="email-pied" type="email" name="contact[email]" placeholder="Adresse e-mail" autocomplete="email" required>
+        <button type="submit">S'inscrire</button>
+      {%- endform -%}
+      <div><p class="t">La boutique</p><ul>
+        <li><a href="/collections/all">Tabourets de bar</a></li><li><a href="/collections/chaise-de-bar">Chaises de bar</a></li><li><a href="/collections/tabouret-de-bar-reglable">Tabourets réglables</a></li>
+        <li><a href="/collections/tabouret-de-bar-pivotant">Tabourets pivotants</a></li><li><a href="/collections/tabouret-de-bar-avec-dossier">Tabourets avec dossier</a></li><li><a href="/collections/tabouret-de-bar-65-cm">Tabourets 65 cm</a></li><li><a href="/#hauteurs">Tabourets 75 cm</a></li></ul></div>
+      <div><p class="t">Aide</p><ul>
+        <li><a href="/pages/contact">Contact</a></li><li><a href="/pages/politique-d-expedition">Livraison</a></li><li><a href="/pages/politique-de-retour-et-remboursement">Retours et remboursements</a></li>
+        <li><a href="{{ routes.account_url }}">Suivre votre commande</a></li><li><a href="/#faq">FAQ</a></li></ul></div>
+      <div><p class="t">La marque</p><ul>
+        <li><a href="/pages/contact">Qui sommes-nous ?</a></li><li><a href="/#hauteurs">Guide des hauteurs</a></li><li><a href="/pages/mentions-legales">Mentions légales</a></li>
+        <li><a href="/pages/conditions-generales-de-vente">Conditions générales de vente</a></li><li><a href="/pages/politique-de-confidentialite">Politique de confidentialité</a></li><li><a href="/pages/politique-de-retour-et-remboursement">Politique de remboursement</a></li></ul></div>
+    </div>
+    <div class="p2-bas">
+      <div class="p2-social">
+        {%- if section.settings.instagram != blank -%}<a href="{{ section.settings.instagram }}" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6"/></svg></a>{%- endif -%}
+        {%- if section.settings.facebook != blank -%}<a href="{{ section.settings.facebook }}" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M15 3.5h-2.5A3.5 3.5 0 0 0 9 7v3H6.5v3.5H9V21h3.5v-7.5H15l.5-3.5h-3V7.5c0-.6.4-1 1-1h1.5z"/></svg></a>{%- endif -%}
+        {%- if section.settings.pinterest != blank -%}<a href="{{ section.settings.pinterest }}" aria-label="Pinterest"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M11 9.5c2.5-1 5 .5 4 3s-3 2-3.5 1M11.5 12l-2 7"/></svg></a>{%- endif -%}
+      </div>
+      <p>© {{ 'now' | date: '%Y' }} {{ shop.name }}. Tous droits réservés<br>Prix TTC · 14 jours pour changer d'avis · Livraison offerte</p>
+      <div class="p2-pay"><span>CB</span><span>Visa</span><span>Mastercard</span><span>PayPal</span><span>Apple Pay</span></div>
+    </div>
+  </div>
+</footer>
+</div>
+
+{% schema %}
+{
+  "name": "Pied de page (maquette)",
+  "settings": [
+    { "type": "url", "id": "instagram", "label": "Instagram (vide = icône cachée)" },
+    { "type": "url", "id": "facebook", "label": "Facebook (vide = icône cachée)" },
+    { "type": "url", "id": "pinterest", "label": "Pinterest (vide = icône cachée)" }
+  ]
+}
+{% endschema %}

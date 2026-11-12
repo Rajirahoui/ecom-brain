@@ -1,0 +1,17 @@
+{%- comment -%} Page de contenu (légal, contact) dans le style des maquettes. {%- endcomment -%}
+<section class="tb-page">
+  <h1>{{ page.title }}</h1>
+  <div class="rte">{{ page.content }}</div>
+  {%- if page.handle == 'contact' -%}
+    {%- form 'contact' -%}
+      {%- if form.posted_successfully? -%}<p>Merci, votre message est parti. Nous répondons sous un jour ouvré.</p>{%- endif -%}
+      <p><label for="c-nom">Nom</label><br><input id="c-nom" name="contact[name]" autocomplete="name" style="width:100%;min-height:44px;border:1px solid var(--trait);padding:0 12px"></p>
+      <p><label for="c-mail">E-mail</label><br><input id="c-mail" type="email" name="contact[email]" required autocomplete="email" style="width:100%;min-height:44px;border:1px solid var(--trait);padding:0 12px"></p>
+      <p><label for="c-msg">Message</label><br><textarea id="c-msg" name="contact[body]" rows="6" required style="width:100%;border:1px solid var(--trait);padding:10px 12px;font:inherit"></textarea></p>
+      <p><button class="btn btn-noir" type="submit">Envoyer</button></p>
+    {%- endform -%}
+  {%- endif -%}
+</section>
+{% schema %}
+{ "name": "Page (maquette)", "settings": [] }
+{% endschema %}

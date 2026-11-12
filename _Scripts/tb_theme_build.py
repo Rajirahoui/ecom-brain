@@ -176,6 +176,8 @@ def construire() -> dict[str, str]:
         cle = next(k for k in b if k.startswith(prefixe))
         frag = b[cle].replace("<main>", "").replace("</main>", "")
         frag = remplacer_liens(frag, liens)
+        if fichier == "tb-faq":
+            frag = frag.replace('<section class="faq">', '<section class="faq" id="faq">', 1)
         if fichier == "tb-lettre":
             frag = formulaire_lettre(frag)
         frag, reglages, defauts = images_en_reglages(frag)
@@ -214,5 +216,10 @@ if __name__ == "__main__":
     if "--push" in sys.argv:
         import shopify_admin as sa
         sa.assert_shop()
-        sa.upsert_theme_files(THEME_ID, f)
+        rang = {"assets": 0, "snippets": 1, "layout": 2, "sections": 3, "templates": 4}
+        ordre = sorted(f, key=lambda k: rang.get(k.split("/")[0], 5))
+        for groupe in range(6):
+            lot = {k: f[k] for k in ordre if rang.get(k.split("/")[0], 5) == groupe}
+            if lot:
+                sa.upsert_theme_files(THEME_ID, lot)
         print("poussé sur", THEME_ID)

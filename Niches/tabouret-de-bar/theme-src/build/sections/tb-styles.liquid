@@ -1,0 +1,43 @@
+{%- comment -%} Trouvez votre style — généré par _Scripts/tb_theme_build.py depuis accueil-v2.html. Le texte est celui de la maquette ; les photos se changent dans l'éditeur. {%- endcomment -%}
+<section>
+  <h2 class="t-titre h30 styles-tete">Trouvez votre style</h2>
+  <div class="styles">
+    <a class="tuile" href="/collections/tabouret-de-bar-industriel">{%- if section.settings.img_1 != blank -%}{{ section.settings.img_1 | image_url: width: 1800 | image_tag: alt: "Cuisine vert sauge et tabourets en cuir marron", loading: "lazy", widths: "400, 700, 1000, 1400, 1800" }}{%- else -%}<div class="tb-vide"></div>{%- endif -%}<span>Industriel</span></a>
+    <a class="tuile" href="/collections/tabouret-de-bar-scandinave">{%- if section.settings.img_2 != blank -%}{{ section.settings.img_2 | image_url: width: 1800 | image_tag: alt: "Tabourets en bois clair et assise noire", loading: "lazy", widths: "400, 700, 1000, 1400, 1800" }}{%- else -%}<div class="tb-vide"></div>{%- endif -%}<span>Scandinave</span></a>
+    <a class="tuile" href="/collections/tabouret-de-bar-bois">{%- if section.settings.img_3 != blank -%}{{ section.settings.img_3 | image_url: width: 1800 | image_tag: alt: "Table haute et tabourets en chêne", loading: "lazy", widths: "400, 700, 1000, 1400, 1800" }}{%- else -%}<div class="tb-vide"></div>{%- endif -%}<span>Bois naturel</span></a>
+    <a class="tuile" href="/collections/tabouret-de-bar-velours">{%- if section.settings.img_4 != blank -%}{{ section.settings.img_4 | image_url: width: 1800 | image_tag: alt: "Tabourets de bar en velours noir", loading: "lazy", widths: "400, 700, 1000, 1400, 1800" }}{%- else -%}<div class="tb-vide"></div>{%- endif -%}<span>Velours</span></a>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Trouvez votre style",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "img_1",
+      "label": "Photo 1 — Cuisine vert sauge et tabourets en cuir marron"
+    },
+    {
+      "type": "image_picker",
+      "id": "img_2",
+      "label": "Photo 2 — Tabourets en bois clair et assise noire"
+    },
+    {
+      "type": "image_picker",
+      "id": "img_3",
+      "label": "Photo 3 — Table haute et tabourets en chêne"
+    },
+    {
+      "type": "image_picker",
+      "id": "img_4",
+      "label": "Photo 4 — Tabourets de bar en velours noir"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Trouvez votre style"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,44 @@
+{%- comment -%} Chez vous (caché au lancement) — généré par _Scripts/tb_theme_build.py depuis accueil-v2.html. Le texte est celui de la maquette ; les photos se changent dans l'éditeur. {%- endcomment -%}
+<section class="insta cache">
+  <span class="tag-cache">Caché au lancement</span>
+  <div class="tete"><h2 class="t-titre h32">Chez vous</h2><p>Parce qu'un tabouret se juge dans une vraie cuisine.<br>Partagez la vôtre sur Instagram avec #letabouretdebar !</p></div>
+  <div class="insta-grille">
+    <a href="#">{%- if section.settings.img_1 != blank -%}{{ section.settings.img_1 | image_url: width: 1800 | image_tag: alt: "Photo client", loading: "lazy", widths: "400, 700, 1000, 1400, 1800" }}{%- else -%}<div class="tb-vide"></div>{%- endif -%}<span>@votre.cuisine</span></a>
+    <a href="#">{%- if section.settings.img_2 != blank -%}{{ section.settings.img_2 | image_url: width: 1800 | image_tag: alt: "Photo client", loading: "lazy", widths: "400, 700, 1000, 1400, 1800" }}{%- else -%}<div class="tb-vide"></div>{%- endif -%}<span>@votre.cuisine</span></a>
+    <a href="#">{%- if section.settings.img_3 != blank -%}{{ section.settings.img_3 | image_url: width: 1800 | image_tag: alt: "Photo client", loading: "lazy", widths: "400, 700, 1000, 1400, 1800" }}{%- else -%}<div class="tb-vide"></div>{%- endif -%}<span>@votre.cuisine</span></a>
+    <a href="#">{%- if section.settings.img_4 != blank -%}{{ section.settings.img_4 | image_url: width: 1800 | image_tag: alt: "Photo client", loading: "lazy", widths: "400, 700, 1000, 1400, 1800" }}{%- else -%}<div class="tb-vide"></div>{%- endif -%}<span>@votre.cuisine</span></a>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Chez vous (caché au lance",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "img_1",
+      "label": "Photo 1 — Photo client"
+    },
+    {
+      "type": "image_picker",
+      "id": "img_2",
+      "label": "Photo 2 — Photo client"
+    },
+    {
+      "type": "image_picker",
+      "id": "img_3",
+      "label": "Photo 3 — Photo client"
+    },
+    {
+      "type": "image_picker",
+      "id": "img_4",
+      "label": "Photo 4 — Photo client"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Chez vous (caché au lance"
+    }
+  ]
+}
+{% endschema %}

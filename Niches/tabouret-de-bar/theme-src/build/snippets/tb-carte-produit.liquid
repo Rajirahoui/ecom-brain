@@ -1,0 +1,17 @@
+{%- comment -%} Carte produit au format .pc des maquettes. Paramètre : produit. Pas d'étoiles : aucun avis réel au lancement. {%- endcomment -%}
+{%- assign p = produit -%}
+{%- assign alt1 = p.featured_media.alt | default: p.title -%}
+<a class="pc" href="{{ p.url }}">
+  <div class="pc-img">
+    {%- if p.featured_media -%}
+      {{ p.featured_media | image_url: width: 900 | image_tag: alt: alt1, loading: 'lazy', widths: '400, 600, 900' }}
+      {%- if p.media[1] -%}{{ p.media[1] | image_url: width: 900 | image_tag: alt: '', loading: 'lazy', widths: '400, 600, 900' }}{%- endif -%}
+    {%- else -%}
+      <div class="tb-vide"></div>
+    {%- endif -%}
+  </div>
+  <div class="pc-txt">
+    <div class="pc-ligne"><p class="pc-nom">{{ p.title }}</p><p class="pc-prix">{{ p.price | money }}</p></div>
+    {%- if p.metafields.tb.accroche != blank -%}<p class="pc-desc">{{ p.metafields.tb.accroche }}</p>{%- endif -%}
+  </div>
+</a>
