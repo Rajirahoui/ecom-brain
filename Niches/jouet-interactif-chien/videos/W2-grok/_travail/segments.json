@@ -1,0 +1,98 @@
+[
+ {
+  "id": "A1",
+  "a": 0,
+  "b": 8,
+  "prompt": "Handheld smartphone video, one continuous shot, no cuts. The same small short-haired black-and-tan chihuahua and the same blue ball toy with its blue rope as in the first frame. The phone moves forward over the kitchen tiles and swings right; the gray bench on the left slides out of frame and a person's legs in black pants with bare feet appear at the bottom edge. The chihuahua spins around on the spot next to the blue ball toy, then turns and walks to the right toward the blue ball as it rolls away to the right on the tiles. Real dog, natural fast motion, no morphing, the dog keeps the same black-and-tan coat, no text, no captions.",
+  "clip": "clips/A1.mp4",
+  "dernier": false
+ },
+ {
+  "id": "A2",
+  "a": 8,
+  "b": 15,
+  "prompt": "Handheld smartphone video, one continuous shot, no cuts. The same small short-haired black-and-tan chihuahua and the same blue ball toy with its blue rope as in the first frame. The chihuahua trots to the right after the blue ball, which rolls toward the window at the top right trailing its blue rope; the phone follows with a slow pan to the right. Real dog, natural fast motion, no morphing, the dog keeps the same black-and-tan coat, no text, no captions.",
+  "clip": "clips/A2.mp4",
+  "dernier": true
+ },
+ {
+  "id": "B1",
+  "a": 16,
+  "b": 26,
+  "prompt": "Handheld smartphone video, one continuous shot, no cuts. The same small short-haired black-and-tan chihuahua and the same blue ball toy with its blue rope as in the first frame. Phone looking down at a cream rug on a dark wood floor near a gray sofa. The chihuahua, head down, follows the blue ball toy as it wobbles along the edge of the rug, nosing and pawing at it; slight handheld drift to the right. Real dog, natural fast motion, no morphing, the dog keeps the same black-and-tan coat, no text, no captions.",
+  "clip": "clips/B1.mp4",
+  "dernier": false
+ },
+ {
+  "id": "B2",
+  "a": 26,
+  "b": 36,
+  "prompt": "Handheld smartphone video, one continuous shot, no cuts. The same small short-haired black-and-tan chihuahua and the same blue ball toy with its blue rope as in the first frame. The blue ball rolls off the rug toward the bottom right onto the dark wood floor, dragging its blue rope; the chihuahua lifts its head and steps after it. The phone drifts slightly. Real dog, natural fast motion, no morphing, the dog keeps the same black-and-tan coat, no text, no captions.",
+  "clip": "clips/B2.mp4",
+  "dernier": false
+ },
+ {
+  "id": "B3",
+  "a": 36,
+  "b": 46,
+  "prompt": "Handheld smartphone video, one continuous shot, no cuts. The same small short-haired black-and-tan chihuahua and the same blue ball toy with its blue rope as in the first frame. The chihuahua runs after the blue ball onto the dark wood floor and pounces on it, head down, close to the camera; the phone moves toward the ball and tilts down. Real dog, natural fast motion, no morphing, the dog keeps the same black-and-tan coat, no text, no captions.",
+  "clip": "clips/B3.mp4",
+  "dernier": false
+ },
+ {
+  "id": "B4",
+  "a": 46,
+  "b": 56,
+  "prompt": "Handheld smartphone video, one continuous shot, no cuts. The same small short-haired black-and-tan chihuahua and the same blue ball toy with its blue rope as in the first frame. The phone pulls back and rises, revealing more of the rug and the sofa; the chihuahua pushes the blue ball along the bottom edge of the rug, head down. Real dog, natural fast motion, no morphing, the dog keeps the same black-and-tan coat, no text, no captions.",
+  "clip": "clips/B4.mp4",
+  "dernier": false
+ },
+ {
+  "id": "B5",
+  "a": 56,
+  "b": 66,
+  "prompt": "Handheld smartphone video, one continuous shot, no cuts. The same small short-haired black-and-tan chihuahua and the same blue ball toy with its blue rope as in the first frame. The chihuahua chases the blue ball up the rug toward the gray sofa, moving away from the camera; the phone stays high and steady, slowly rising. Real dog, natural fast motion, no morphing, the dog keeps the same black-and-tan coat, no text, no captions.",
+  "clip": "clips/B5.mp4",
+  "dernier": false
+ },
+ {
+  "id": "B6",
+  "a": 66,
+  "b": 74,
+  "prompt": "Handheld smartphone video, one continuous shot, no cuts. The same small short-haired black-and-tan chihuahua and the same blue ball toy with its blue rope as in the first frame. The chihuahua trots further up the rug toward the sofa, following the blue ball, then turns slightly to the left. Real dog, natural fast motion, no morphing, the dog keeps the same black-and-tan coat, no text, no captions.",
+  "clip": "clips/B6.mp4",
+  "dernier": false
+ },
+ {
+  "id": "B7",
+  "a": 74,
+  "b": 81,
+  "prompt": "Handheld smartphone video, one continuous shot, no cuts. The same small short-haired black-and-tan chihuahua and the same blue ball toy with its blue rope as in the first frame. The chihuahua reaches the far edge of the rug near the base of the gray sofa and sniffs at the blue ball there; the phone tilts up slightly. Real dog, natural fast motion, no morphing, the dog keeps the same black-and-tan coat, no text, no captions.",
+  "clip": "clips/B7.mp4",
+  "dernier": true
+ },
+ {
+  "id": "C1",
+  "a": 82,
+  "b": 90,
+  "prompt": "Handheld smartphone video, one continuous shot, no cuts. The same small short-haired black-and-tan chihuahua and the same blue ball toy with its blue rope as in the first frame. Wider view of the same living room from higher up, windows visible above the sofa. The chihuahua walks from the base of the sofa toward the center of the rug, following the blue ball; slight handheld drift. Real dog, natural fast motion, no morphing, the dog keeps the same black-and-tan coat, no text, no captions.",
+  "clip": "clips/C1.mp4",
+  "dernier": false
+ },
+ {
+  "id": "C2",
+  "a": 90,
+  "b": 98,
+  "prompt": "Handheld smartphone video, one continuous shot, no cuts. The same small short-haired black-and-tan chihuahua and the same blue ball toy with its blue rope as in the first frame. The chihuahua walks to the left across the rug while the blue ball rolls along beside it; the phone moves slightly to the left and back. Real dog, natural fast motion, no morphing, the dog keeps the same black-and-tan coat, no text, no captions.",
+  "clip": "clips/C2.mp4",
+  "dernier": false
+ },
+ {
+  "id": "C3",
+  "a": 98,
+  "b": 107,
+  "prompt": "Handheld smartphone video, one continuous shot, no cuts. The same small short-haired black-and-tan chihuahua and the same blue ball toy with its blue rope as in the first frame. The chihuahua stands on the rug and paws at the blue ball in front of it, wagging its curled tail; the camera stays almost still. Real dog, natural fast motion, no morphing, the dog keeps the same black-and-tan coat, no text, no captions.",
+  "clip": "clips/C3.mp4",
+  "dernier": true
+ }
+]

@@ -43,8 +43,9 @@ cands = [
 ]
 best = min(cands, key=cout)
 res = optimize.minimize(cout, best, method="Nelder-Mead",
-                        options={"xatol": 0.05, "fatol": 1e-4, "maxiter": 600,
-                                 "initial_simplex": None})
+                        options={"xatol": 0.01, "fatol": 1e-5, "maxiter": 800,
+                                 "initial_simplex": np.array(best) + np.array(
+                                     [[0, 0, 0, 0], [0.03, 0, 0, 0], [0, 0.03, 0, 0], [0, 0, 8, 0], [0, 0, 0, 8]])})
 p = res.x
 print(f"depart {[round(v,3) for v in best]} cout {cout(best):.3f} -> {[round(v,3) for v in p]} cout {res.fun:.3f}")
 
