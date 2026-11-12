@@ -33,7 +33,7 @@ Les autres dossiers du cerveau :
 
 - `_Ressources/` — recettes et setups : recherche produit (Q4, fichier pour les coachs), vérification d'un concurrent, production et montage des créas, visuels Photoshop, flows Klaviyo (méthode Qamar), transcription de la formation v2, compte et accès.
 - `_Templates/` — brief campagne, brief créa, analyse concurrent.
-- `Campagnes/` — un dossier par produit (Kit compression voyage, créas Rhona) et `Campagnes/_Recherche-produit/` : catalogues TrendTrack, validations Meta, recherche Early Market en continu et ses outils (`_outils-early/`).
+- `Campagnes/` — un dossier par produit (Kit compression voyage, créas Rhona) et `Campagnes/_Recherche-produit/` : catalogues TrendTrack, validations Meta, recherche Early Market en continu et ses outils (`_outils-early/`). **Avant toute recherche TrendTrack** : lire [[05_CERVEAU_META_ADS/Campagnes/_Recherche-produit/_outils-early/TT-v3-filtres-reference]] (chaque filtre de l'écran = son paramètre API, niches v3 dans `tt-v3-niches.json`).
 - `raw/` — transcriptions Qamar v1 (`raw/formation-qamar-ecom/`) et v2 (`raw/formation-qamar-ecom-v2/`). Immuable.
 - `_Scripts/qamar-v2/` — transcription de la formation v2.
 - `_Archives/` — PLAYBOOK v1, checklist v1, ancien AGENTS.md, et l'ancien contenu du 05 (§ 6).
