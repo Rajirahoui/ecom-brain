@@ -1,1 +1,3 @@
 image -> cles/brut-00090.png (thread 01a1d0f7-36b7-7071-ab38-057b3328e612)
+depart [2.353, 2.352, 0, 0] cout -0.734 -> [np.float64(2.352), np.float64(2.352), np.float64(1.064), np.float64(0.535)] cout -0.747
+ecart moyen decor 4.2
