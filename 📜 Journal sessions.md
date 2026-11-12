@@ -8,6 +8,20 @@ updated: 2026-11-12
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-12] — le-sac-chat : article « sac de contention pour chat » publié ; Search Console toujours déconnectée (matin)
+
+**Contexte.** Réveil de 08h41, seule tâche en retard : l’article (le réveil de 07h47 s’était arrêté sur une API Shopify injoignable, HTTP 000). Conversation du robot figée depuis 477 min, fermée et verrou purgé par le robot. Pinterest, Instagram et correction déjà faits dans la nuit ; lien payant non confié (heure tirée 11h43, témoin de solde du 11-11 à 15,00 €).
+
+**Fait.**
+- **Mot-clé** : aucun article le 12-11 (API, §1). File §6 vide, Search Console inaccessible : réserve SEMrush du 27-10 (25 968 mots) croisée avec les 159 articles publiés, titres et corps. Retenu `sac de contention chat` (Ubersuggest FR 110/mois SD 19, `sac contention chat difficile` 70/mois SD 19, famille ≈ 360/mois, aucune page ni article). Écartés : adaptation après déménagement (210 + 140/mois, mais `demenager-avec-un-chat` a déjà « Que faire dès l’arrivée » et « Quand laisser sortir » : à enrichir en correction), « impossible d’emmener mon chat chez le vétérinaire » (recouvre trois articles existants), train SNCF, calmants, longue distance.
+- **Faits** : recommandations AAFP/ISFM 2022 (J Feline Med Surg) lues sur PMC par un agent, phrases citées vérifiées mot à mot ; fiches Buster/Kruuse inaccessibles (429, 403), donc aucune marque ni cote citée. Aucune dose de médicament. « Nous n’en vendons pas » dans l’intro, l’avis et la FAQ.
+- **Article** : `/blogs/actualites/sac-de-contention-pour-chat` (id 624424845652), 22 846 c, 7 H2 + 20 H3 tous avec « sac », tableau 5 colonnes enveloppé, 2 conseils, FAQ 5 Q + JSON-LD, 3 liens (accueil + 2 fiches), title_tag 47 c, desc 145 c, titre 59 c. Vitrine : Sac de voyage souple pour chat + Sac de transport confort pour chat, fiche et photo regardées (ouverture du dessus visible sur les deux). Deux tournures « X, pas Y » réécrites avant publication.
+- **Hero** : `codex_image_cli.sh`, premier essai retenu : salle d’attente, banquette en bois, sac gris ouvert par le dessus, chat couché en légère plongée, serviette crème. Composition différente des 6 derniers heros (l’inox du 06-11 évité). WebP par Pillow.
+- **QC** : 5 conditions + `verif-blog.py` 18/18 ; `<title>` servi propre, hero entre le H1 et l’intro, 0 mojibake. Fiches produit en 429 au contrôle (frein Shopify par IP), toutes deux `active` dans l’API.
+- **Indexation** : Chrome 9444 renvoie `/search-console/about` à 09h00. Non demandée, note ajoutée en tête de `correction-file.txt`. Ligne 79 ajoutée à la file §6 de la recette blog.
+
+**À faire par Raji.** Reconnecter chatsacofficiel@ à Google dans le Chrome du robot (port 9444). Ensuite : indexation de contention, B&M, occasion, Angleterre et étranger, puis `scan-gsc`. Recharger e-Referer (15 € le 11-11, novembre 0/5, achat dû aujourd’hui).
+
 ## [2026-11-12] — le-sac-chat : Pinterest et Instagram « le panier » publiés ; correction toujours bloquée (nuit)
 
 **Contexte.** Réveil de 00h44 sur trois tâches en retard : Pinterest, Instagram, correction. La conversation du robot précédente était figée depuis 302 min : le robot l'a fermée et a purgé le verrou. Article non dû avant 7 h, lien payant non confié (heure tirée au sort 11h43, témoin de solde du 11-11 à 15,00 €).
