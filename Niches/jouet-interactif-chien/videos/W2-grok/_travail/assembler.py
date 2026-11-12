@@ -93,10 +93,12 @@ for (a, b) in groupes:
         emo = np.zeros_like(m); emo[330:374, 255:300] = True
         m = (m & bande) | ndi.binary_closing(main & emo, iterations=2)
     groupes[(a, b)] = m
+# 12-11 : Raji veut la vidéo SANS texte. Légendes recollées seulement avec TEXTE=1.
+TEXTE = os.environ.get('TEXTE', '0') == '1'
 for k in range(N):
     out = images[k]
     for (a, b), m in groupes.items():
-        if a <= k <= b:
+        if TEXTE and a <= k <= b:
             src = S[k]
             mn, mx = src.min(axis=2), src.max(axis=2)
             # lettres + leurs pixels gris clairs (barre fine des « e ») de CETTE image, sans le crème du chien

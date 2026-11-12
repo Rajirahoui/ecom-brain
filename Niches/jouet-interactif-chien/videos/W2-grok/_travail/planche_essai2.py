@@ -1,5 +1,5 @@
 from PIL import Image, ImageDraw
-segs=[('B2',26,36),('B3',36,46),('B4',46,56),('C2',90,98)]
+segs=[('B3',36,46),('B5',56,66)]
 W,H=130,231
 for c,a,b in segs:
     ids=list(range(a-1,b+2))

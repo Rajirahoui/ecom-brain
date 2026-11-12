@@ -9,6 +9,8 @@ cmd = ["python3", os.path.expanduser("~/AgentsAds/outils/kie.py"), "video", s["p
        "--resolution", "480p", "--ratio", "9:16", "--sans-audio",
        "--image-debut", f"cles/cle-{s['a']:05d}.png", "--image-fin", f"cles/cle-{s['b']:05d}.png", "--duree", "1",
        "--projet", "TDL-W2-GROK", "--plan", sid, "--essai", str(s.get("essai", 1)), "--sortie", f"clips/{sid}"]
+if s.get("motif"):
+    cmd += ["--motif", s["motif"]]
 for r in s.get("refs", []):
     cmd += ["--ref", r]
 r = subprocess.run(cmd + extra, capture_output=True, text=True)

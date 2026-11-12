@@ -40,14 +40,15 @@
   "id": "B3",
   "a": 36,
   "b": 46,
-  "prompt": "Handheld smartphone video, one continuous shot, no cuts, no zoom, no camera rotation unless stated, no reframing. The same small short-haired black-and-tan chihuahua and the same blue ball toy with its blue rope as in the first frame. @image1 is the exact last frame of this clip. @image2 is the exact frame reached halfway through the clip. Start: the chihuahua in a play bow at the top of the frame, the blue ball on the wood floor at the right with its rope lying to the left. The chihuahua walks to the RIGHT along the front edge of the rug toward the ball, while the ball rolls a little further to the right and down on the wood floor: halfway through, the dog is at the upper right and the ball at the lower right, as in @image2. Then the ball rolls back to the LEFT toward the center and the dog walks down after it and stops over it in the center of the frame, head down, nose on the ball, rope to the right. The dog walks, it never jumps or pounces. The camera follows smoothly and turns slowly so the rug edge ends almost horizontal near the top of the frame. End exactly on @image1. Real dog, natural motion, no morphing, the dog keeps the same black-and-tan coat, no text, no captions.",
+  "prompt": "Handheld smartphone video, one continuous shot, no cuts, no zoom, no camera rotation unless stated, no reframing. The same small short-haired black-and-tan chihuahua and the same blue ball toy with its blue rope as in the first frame. @image1 is the exact last frame of this clip. @image2 is the exact frame reached halfway through the clip. Start: the chihuahua in a play bow at the top of the frame, the blue ball on the wood floor at the right with its rope lying to the left. The chihuahua walks to the RIGHT along the front edge of the rug toward the ball, while the ball rolls a little further to the right and down on the wood floor: halfway through, the dog is at the upper right and the ball at the lower right, as in @image2. Then the blue ball rolls back LEFT and ends under the chihuahua's head: the dog walks down after it and stops over it in the center of the frame, head down, nose on the ball, rope to the right. The blue ball stays a solid round sphere at the end of its rope, always visible, never stretches or merges into the rope. The dog walks, it never jumps or pounces. The camera follows smoothly and turns slowly so the rug edge ends almost horizontal near the top of the frame. End exactly on @image1. Real dog, natural motion, no morphing, the dog keeps the same black-and-tan coat, no text, no captions.",
   "clip": "clips/B3.mp4",
   "dernier": false,
   "refs": [
    "cles/cle-00046.png",
    "cles/cle-00041.png"
   ],
-  "essai": 2
+  "essai": 3,
+  "motif": "essai 2 : la balle se fond dans la corde (44-47), complément de prompt d'omar, accord de Raji"
  },
  {
   "id": "B4",
@@ -66,9 +67,14 @@
   "id": "B5",
   "a": 56,
   "b": 66,
-  "prompt": "Handheld smartphone video, one continuous shot, no cuts. The same small short-haired black-and-tan chihuahua and the same blue ball toy with its blue rope as in the first frame. The chihuahua chases the blue ball up the rug toward the gray sofa, moving away from the camera; the phone stays high and steady, slowly rising. Real dog, natural fast motion, no morphing, the dog keeps the same black-and-tan coat, no text, no captions.",
+  "prompt": "Handheld smartphone video, one continuous shot, no cuts, no zoom, no camera rotation, no reframing. The same small short-haired black-and-tan chihuahua and the same blue ball toy with its blue rope as in the first frame. @image1 is the exact last frame of this clip. @image2 is the exact frame reached halfway through the clip. Start: the chihuahua at the front edge of the rug in the center, the blue ball at its mouth, the blue rope loosely coiled on the floor right in front of it. First the dog steps back onto the rug, still facing the camera with the blue ball in its mouth and the short rope hanging down to the right, as in @image2 halfway. Then it turns around and trots up the rug toward the gray sofa, away from the camera, carrying the ball. The rope stays short, slack and coiled close to the ball and the dog; it never stretches out and never reaches the bottom of the frame. The blue ball stays a solid round sphere at the end of its rope, always visible, never stretches or merges into the rope. The camera stays high and steady, rising very slightly. End exactly on @image1: the dog in the upper middle of the rug near the sofa, the ball at its front. Real dog, natural motion, no morphing, the dog keeps the same black-and-tan coat, no text, no captions.",
   "clip": "clips/B5.mp4",
-  "dernier": false
+  "dernier": false,
+  "refs": [
+   "cles/cle-00066.png",
+   "cles/cle-00061.png"
+  ],
+  "essai": 2
  },
  {
   "id": "B6",
