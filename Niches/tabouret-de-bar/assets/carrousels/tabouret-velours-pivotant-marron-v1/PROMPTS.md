@@ -362,3 +362,28 @@ THE STOOL MUST BE EXACTLY THE ONE OF THE TWO ATTACHED PHOTOS — copy its shape,
 
 Real photograph, shallow depth of field, slight grain. Interior only. No person, no hand, no face, no logo, no text, no watermark. Square 1:1.
 ```
+
+## 02c — retenue (îlot en trois-quarts, tabourets mis en valeur)
+
+Pièces jointes : cover + `01-duo-marron-fond-blanc.jpg`. Puis correction locale de couleur (`desat.py`, facteur 0,85 sur le velours seul).
+
+```text
+Génère une image : nouvelle version de la slide 2 (les tabourets à l'îlot, le matin). Le but : METTRE LES TABOURETS EN VALEUR. Complètement différente de l'ancienne slide 2 (vue de dos, de loin, plan couvert de petit-déjeuner) : ne la recopie pas.
+
+- angle : prise depuis le BOUT de l'îlot, en trois-quarts, appareil à hauteur de hanche, assez proche. Les tabourets forment une ligne qui s'éloigne en diagonale le long de l'îlot.
+- tabourets : EXACTEMENT 4 de nos tabourets, bien espacés (une main entre deux accoudoirs), aucun ne chevauche le suivant. Chacun est légèrement pivoté vers l'appareil (environ 30°), comme pour inviter à s'asseoir : on voit le dos matelassé, l'accoudoir côté appareil ET l'assise. Le premier tabouret est grand dans le cadre, entier du dossier au socle. Les tabourets remplissent environ 65 % de l'image ; peu de plafond.
+- plan de l'îlot : presque vide. Seulement un vase en céramique blanc uni avec quelques branches vertes et deux livres empilés. AUCUNE nourriture, AUCUNE boisson, aucune vaisselle.
+- même cuisine : façades blanches laquées sans poignées, crédence anthracite, plan d'îlot en stratifié chêne clair, parquet chêne, suspensions. Le rideau à carreaux rouges reste hors du cadre.
+- lumière du matin venue de la gauche, ombres longues des tabourets sur le parquet, balance des blancs neutre.
+- couleur : velours marron chocolat EXACTEMENT comme la cover jointe, même au soleil : pas orange, pas cognac.
+
+THE STOOL MUST BE EXACTLY THE ONE OF THE TWO ATTACHED PHOTOS — copy its shape, do not invent:
+- backrest wide, with a nearly straight top edge and rounded corners, as wide as the armrests;
+- the two armrests start from the sides of the backrest, run almost horizontally, then curve down to the front edge of the seat with a rounded end;
+- diamond quilting with LARGE diamonds (about 6 cm) inside the backrest and on the armrests; thick plain velvet seat cushion with a straight front edge;
+- warm chocolate-brown velvet, same colour as the photos;
+- one SLIM matte black gas-lift column, a short black lever with a rubber end sticking out sideways under the seat, one round black tubular footrest ring fixed to the column by a small bracket, a wide flat round matte black disc base;
+- same proportions: backrest about 37 cm above the seat, seat 41 cm wide, 51 cm wide with the armrests.
+
+Interior only, curtains closed, nothing outside visible. No person, no hand, no face, no logo, no text, no food, no drink, no wine glass, no figurine, no human figure in any object. Real photograph, slight grain. Square 1:1.
+```
