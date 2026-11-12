@@ -8,6 +8,14 @@ updated: 2026-11-12
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-12] — le-sac-chat : lien payant pas acheté, solde e-Referer toujours 15 € (après-midi)
+
+- **Tâche confiée** : backlink-paye seul, ouverte par le robot à 15h51 en arrière-plan. Le témoin du 11-11 (19h44) avait passé ses 20 h. Écart de 24 jours depuis le dernier lien (dxefrance.fr, 19-10), maximum de 9 jours dépassé.
+- **e-Referer** : `/bo/exchange-order` lu en lecture seule par le Chrome du robot (port 9444, invisible). Session encore ouverte, pas de reconnexion. 26 commandes, toutes « Accepté et publié », aucune « Expiré » : rien à remplacer. Liste identique à celle du 11-11.
+- **Solde réel : 15,00 €**, sous le plancher de 18 €. Pas d'achat moins cher, pas de rechargement. Témoin `~/.claude/lesacchat/solde-ereferer-insuffisant.txt` réécrit : `2026-11-12 15,00 EUR`. Relevé ajouté à la recette netlinking du vault Obsidian Google. Sorties : `~/.claude/lesacchat/ereferer-sorties/2026-11-12/`.
+- **Compteurs** : novembre 0/5, semaine 0/2. Aucune dépense, aucun registre d'achat touché.
+- **Prochaine étape** : Raji recharge le compte e-Referer. Le robot reconfiera le lien après les 20 h du témoin (pas avant le 13-11 vers 11h55).
+
 ## [2026-11-12] — le-sac-chat : article « sac de contention pour chat » publié ; Search Console toujours déconnectée (matin)
 
 **Contexte.** Réveil de 08h41, seule tâche en retard : l’article (le réveil de 07h47 s’était arrêté sur une API Shopify injoignable, HTTP 000). Conversation du robot figée depuis 477 min, fermée et verrou purgé par le robot. Pinterest, Instagram et correction déjà faits dans la nuit ; lien payant non confié (heure tirée 11h43, témoin de solde du 11-11 à 15,00 €).

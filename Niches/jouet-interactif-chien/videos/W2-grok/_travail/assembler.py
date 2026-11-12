@@ -35,7 +35,11 @@ def coefs(a, b):
     return [np.polyfit(a[..., c].ravel()[::7], b[..., c].ravel()[::7], 1) for c in range(3)]
 
 images, journal = {}, []
-for s in SEG:
+ST = os.path.join(ICI, 'sans-texte'); os.makedirs(ST, exist_ok=True)
+deja = len(glob.glob(f'{ST}/*.png')) == N
+if deja:
+    images = {k: charge(f'{ST}/{k:05d}.png') for k in range(N)}
+for s in ([] if deja else SEG):
     a, b, clip = s["a"], s["b"], s["clip"]
     fr = frames_clip(os.path.join(ICI, clip))
     n = len(fr)
@@ -63,12 +67,23 @@ print("\n".join(journal))
 for k in range(N):
     if k not in images:
         images[k] = charge(f"{ICI}/cles/cle-{k:05d}.png")
+if not deja:
+    for k in range(N):
+        Image.fromarray(np.clip(images[k], 0, 255).astype(np.uint8)).save(f'{ST}/{k:05d}.png')
 
 # légendes d'origine : lettres (blanc fixe sur toute leur durée) remplacées, contour sombre en « obscurcir »
 S = {k: charge(f"{SRC}/{k:05d}.jpg") for k in range(N)}
 groupes = {(0, 0): None, (4, 59): None, (60, 104): None, (105, 109): None}
 for (a, b) in groupes:
-    m = np.all([S[k].min(axis=2) > (215 if a == b else 200) for k in range(a, b + 1)], axis=0)
+    tous = np.all([S[k].min(axis=2) > (215 if a == b else 200) for k in range(a, b + 1)], axis=0)
+    m = tous
+    if a != b:
+        ys, xs = np.where(tous); cadre = np.zeros_like(tous)
+        cadre[ys.min() - 3:ys.max() + 4, xs.min() - 3:xs.max() + 4] = True
+        frac = np.mean([S[k].min(axis=2) > 190 for k in range(a, b + 1)], axis=0)
+        m = (tous | (frac >= 0.85)) & cadre
+    if a == 105:  # « 10/10 » : intérieur des zéros repris aussi
+        m = ndi.binary_fill_holes(ndi.binary_dilation(m, iterations=1))
     if a == b:  # « Throws itself » : une seule image, bande de la légende
         bande = np.zeros_like(m); bande[338:372, 100:300] = True
         sk = S[0]
