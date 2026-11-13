@@ -43,4 +43,9 @@ tags: [ecom, niche]
     - remplir ou supprimer les emplacements marqués « [À REMPLIR] » et « [À VÉRIFIER] » : remises des paliers, cartes produits 2 et 3, délais de livraison, taille, âge et CE/EN71, avis ;
     - réécrire la page « Notre histoire » (texte du site chien), vers laquelle pointent les liens « À propos » ;
     - publier le thème lui-même.
+- 2026-11-13 (22h) — **Sur ordre de Raji, le thème « base lekverk » (`201778626904`) est PUBLIÉ.**
+  - « base B&B » (`201567764824`) est dépublié mais gardé dans la bibliothèque : il suffit de le republier pour revenir au site chien. La boutique reste sous mot de passe. Le pixel Meta ne dépend pas du thème (aucun « app embed »).
+  - Le produit reste en BROUILLON. Sur l'accueil, la carte 1 affiche une image et un prix de secours tant qu'il est en brouillon.
+  - Contrôle visuel fait par le domaine d'aperçu `shopifypreview.com` (il rend le thème publié). Captures 1440 et 390 px et planches comparées avec lekverk : `screenshots-lekverk/` (`comparaison-fiche-ordi.jpg`, `comparaison-accueil-ordi.jpg`, versions mobile).
+  - Corrigé après le contrôle : texte noir sur noir du bandeau, accents du titre, icônes de paiement du pied, bouton des avis, carte produit en erreur Liquid.
 - Pas de BRIEF NICHE ni d'anti-doublon formel : c'est une base de travail demandée telle quelle, pas une passe du pipeline.
