@@ -102,4 +102,8 @@ statut: en cours (nuit du 12 au 13/11)
 ### 13/11 01h39 — Lot Meta (heure 01h39-02h39 ; témoin trybullseyeblower **606** ✓) — 8 pages
 - ❌ nabora.ca : la fiche poussée est une « lanière de précision » (pas les cintres), une pub depuis le 15/07 et 339 inactives.
 - ❌ shavepro.eu (« SafePro 4.0 », tondeuse corps homme/femme, IT, 59,99-69,99 €) : 62 actives depuis le 29/09, 25 inactives ✅ Meta, **mais le même produit « SafePro » est vendu en France par safeprotect.eu depuis le 07/05** (54 pubs FR, 258 au total sous ce nom) → direct installé depuis plus de 6 mois = **⚠️ copie déconseillée en France** + produit de soin du corps (proche beauté) → non retenu.
+### 13/11 ≈ 01h45 — Verdict FRANCE des gros validés du soir (contrôle « sans France » de 20h30), 3 pages (11/50)
+- **Surmatelas bambou Velora (velorahealthco.com)** : « surmatelas bambou » FR = **douvea.com seul, 15 pubs depuis le 06/10** (≈ 5 semaines) → 1 direct récent = ✅ **preuve** (à surveiller : il passe le cap du mois).
+- **Cagoule polaire 3-en-1 (heatwell.store)** : « cagoule polaire » FR = 49 pubs, maisonceleste-paris (16, 01/11), ozalune (10, 10/11), shapedful (8, 31/10), sueean (5, 12/10), modevert (2, 29/09) → ⚠️ **France en course** (5 vendeurs récents, aucun installé > 2-3 mois).
+- **Chaussettes de travail 12 h (tryworkproof.com)** : « chaussettes de travail » FR = 52 pubs, kneeplex (26, 06/11), getsokko (4, 26/10), woolville (3, 17/10), **Lidl** → ⚠️ **France en course** + grande enseigne présente.
 Prochaine passe : DELTA du départ vers 02h30 ; vers 05h30 revérification des validés à 0 inactive (thekokoon.co, mynurvik.com, shopmilim.com, waykind.shop) ; rapport du matin à 06h40.
