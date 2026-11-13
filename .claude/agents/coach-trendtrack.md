@@ -58,7 +58,7 @@ Signaux négatifs à noter : pic puis chute des ads, ads en baisse (120 → 50),
 Pour chaque candidat, ajoute à `pipeline-early.json` :
 `{"domaine", "produit", "fiche" (URL), "prix", "niche", "passe" (ex. "départ Pet Supplies"), "tt": {"ads", "fiches", "creation", "w1", "visites", "courbe"}, "statut": "a-valider" | "a-surveiller", "revoir_le": (si a-surveiller), "ajoute_le": ISO, "par": "coach-trendtrack"}`.
 
-Pour lire la fiche réelle d'une boutique (titre, prix, date du produit) : `https://<domaine>/products.json?limit=10` depuis un onglet qui n'est pas celui de TT (le champ `published_at` du produit = âge du produit).
+Pour lire la fiche réelle d'une boutique (titre, prix, date du produit) : `https://<domaine>/products.json?limit=10` depuis un onglet qui n'est pas celui de TT (le champ `published_at` du produit = âge du produit). **Un seul onglet de lecture à la fois, avec un délai max de 30 s par chargement, fermé juste après.** Jamais de boucle qui ouvre des dizaines d'onglets : le 13/11 vers 10h30, une telle boucle a figé tout le navigateur pendant 2 h.
 
 Dans le journal du jour : une ligne par passe = niche, étape, filtres, nombre de boutiques lues, nombre de candidats ajoutés (avec leurs domaines). Puis mets à jour la ligne « Prochaine passe : <niche suivante, étape suivante> ».
 
