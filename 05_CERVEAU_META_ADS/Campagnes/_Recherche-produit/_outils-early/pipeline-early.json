@@ -32976,9 +32976,37 @@
       ]
     },
     "priorite": "moyenne",
-    "statut": "a-valider",
+    "statut": "valide",
     "ajoute_le": "2026-11-13T15:51:51+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 109,
+      "plus_1_mois": 46,
+      "couleur": "vert",
+      "avant_J90": 0,
+      "inactives": 144,
+      "liens_ok": true,
+      "plus_ancienne_pub": "2026-09-21",
+      "liens": "109 lues sur 109 : 63 shop.unfogged.co/products/electrostatic-whiteboard (depuis le 19/10) + 46 unfogged.co/products/electrostatic-whiteboard (depuis le 21/09) ; page Unfogged",
+      "inactives_detail": "144 (moins de 3 x 109) : 88 unfogged.co (dont 16 vers un minuteur « productivity timer »), 8 shop.unfogged.co, 4 bling2o.co.uk (masques de ski, sans rapport) ; 1re pub Unfogged le 03/09/2026",
+      "plus_ancien_vendeur": "Unfogged lui-même : « electrostatic whiteboard » (ALL) = 38 actives, 35 Unfogged depuis le 22/09 + tryuvo.com (UVO, 3 pubs, copie depuis le 05/11) ; « static whiteboard » : 1 pub isolée made-in-china.com le 21/06, le reste sans rapport ; « whiteboard sheets » : Wipebook (cahier/flipchart effaçable, concurrent indirect, 13 pubs depuis le 12/10) ; « magic whiteboard » : murs magnétiques Cherrypick (autre produit)",
+      "autres_domaines_marque": "aucun : « unfogged » (ALL) = les 109 mêmes pubs (unfogged.co + shop.unfogged.co)",
+      "note": "TT voit une baisse (96 puis 46 ads) mais Meta montre 109 actives dont 63 relancées depuis le 19/10 sur shop.unfogged.co ; boutique « productivité » (minuteur, lockbox, bouchons d'oreille, support PC en copies VIP) mais toutes les pubs actives vont vers le tableau ; prix 35 USD ; à revérifier dans 7 j que le nombre d'actives tient",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=unfogged.co",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "france": {
+      "verdict": "✅ libre",
+      "expressions": [
+        "tableau blanc électrostatique [FR]",
+        "tableau blanc statique [FR]",
+        "tableau blanc adhésif [FR]",
+        "feuille tableau blanc [FR]"
+      ],
+      "concurrents": "0 concurrent direct : « tableau blanc électrostatique » FR = 0 pub ; « tableau blanc statique » FR = compteur 1, 0 lue ; « tableau blanc adhésif » FR = 5, 1 lue (produit numérique sans rapport) ; « feuille tableau blanc » FR = 21, 6 lues (apps, mymoodz.co, mino-kids.fr), aucune vers ce produit"
+    },
+    "valide_le": "2026-11-13"
   },
   {
     "domaine": "enilinxtickey.com",
@@ -33286,9 +33314,24 @@
       ]
     },
     "priorite": "moyenne",
-    "statut": "a-valider",
+    "statut": "rejete",
     "ajoute_le": "2026-11-13T15:51:51+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 25,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-11-06",
+      "liens_ok": false,
+      "liens": "25 vers /pages/el-giro-perdido (page Batiato Digital)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=batiato.myshopify.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "raison": "produit numérique : pubs vers « El Giro Perdido » (page Batiato Digital, programmes « Extra · 5 minutos… »), pas un objet",
+    "produit_pubs": "El Giro Perdido (programme numérique de la page Batiato Digital), pas le set de tennis",
+    "rejete_le": "2026-11-13"
   },
   {
     "domaine": "winterpixels.com",
@@ -33386,9 +33429,23 @@
       ]
     },
     "priorite": "moyenne",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T15:51:51+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 17,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-11-09",
+      "liens_ok": null,
+      "liens": "9 /products/powerful (page Thomas Weber), 8 /products/smart-hearing-aids (page PRYXO Atom X Shop)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=songspar.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "revoir_le": "2026-12-09",
+    "produit_pubs": "« smart hearing aids » (appareil auditif, allégation santé : probablement hors règles) + fiche « powerful » (à préciser)"
   },
   {
     "domaine": "zavero.cl",
@@ -33516,9 +33573,21 @@
       ]
     },
     "priorite": "moyenne",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T15:51:51+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 0,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "liens_ok": null,
+      "note": "0 pub active ; products.json ne montre plus qu'une fiche « Fjellskydd »",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=nordrelax.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "revoir_le": "2026-11-20"
   },
   {
     "domaine": "soothelia.com",
@@ -33616,9 +33685,21 @@
       ]
     },
     "priorite": "moyenne",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T15:52:06+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 0,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "liens_ok": null,
+      "note": "compteur 240 pollué par le mot « vaku » (12 lues, annonceurs tchèques sans rapport) : 0 pub VAKU lue",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=vaku.se",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "revoir_le": "2026-11-20"
   },
   {
     "domaine": "ourlittleoutings.com",
@@ -33836,9 +33917,22 @@
       ]
     },
     "priorite": "moyenne",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T15:52:44+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 25,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-11-10",
+      "liens_ok": true,
+      "liens": "25 veloura-glitter-rose-bouquet (page Veloura Roses)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=velouraroses.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "revoir_le": "2026-12-10"
   },
   {
     "domaine": "elvanata.com",
@@ -34013,9 +34107,23 @@
       ]
     },
     "priorite": "moyenne",
-    "statut": "a-valider",
+    "statut": "rejete",
     "ajoute_le": "2026-11-13T15:53:33+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 54,
+      "plus_1_mois": null,
+      "couleur": null,
+      "avant_J90": null,
+      "liens_ok": null,
+      "note": "Meta : compteur 54 mais 0 pub lisible (page isolée suspecte ; témoin et pages suivantes lus normalement)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=kyroera.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "raison": "produit hors règles : la boutique ne vend qu'un complément (« Kyroera Magförsvar – Papayaextrakt »)",
+    "produit_pubs": "Kyroera Magförsvar – extrait de papaye (complément), seul produit de la boutique (products.json)",
+    "rejete_le": "2026-11-13"
   },
   {
     "domaine": "trynestria.com",
@@ -34036,9 +34144,21 @@
       ]
     },
     "priorite": "moyenne",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T15:53:33+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 0,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "liens_ok": null,
+      "note": "0 pub active ; products.json ne montre plus l'avion RC mais des gélules d'huile de pépins de courge (complément) : à écarter si les pubs reprennent vers elles",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=trynestria.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "revoir_le": "2026-11-20"
   },
   {
     "domaine": "zupanko.com",
@@ -34064,9 +34184,24 @@
       ]
     },
     "priorite": "moyenne",
-    "statut": "a-valider",
+    "statut": "rejete",
     "ajoute_le": "2026-11-13T15:53:33+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 82,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-11-08",
+      "liens_ok": false,
+      "liens": "80 lues : 48 accueil zupanko.com/, 32 accueil myzupanko.com/ (page Zupanko) ; 1 date « 1970 » = erreur d'affichage",
+      "autres_domaines_marque": "myzupanko.com (même page Zupanko, 32 pubs vers l'accueil, depuis le 08/11)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=zupanko.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "raison": "liens vers l'accueil : 48 pubs vers zupanko.com/ et 32 vers myzupanko.com/, 0 vers la fiche",
+    "rejete_le": "2026-11-13"
   },
   {
     "domaine": "novavict.pl",
@@ -34088,9 +34223,24 @@
       ]
     },
     "priorite": "moyenne",
-    "statut": "a-valider",
+    "statut": "rejete",
     "ajoute_le": "2026-11-13T15:53:33+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 8,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-11-12",
+      "liens_ok": false,
+      "liens": "8 vers /pages/to-nigdy-nie-byla-silna-wola (page Novavict)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=novavict.pl",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "raison": "produit hors règles : pubs vers un advertorial « to nigdy nie była silna wola » de la gamme Kudzu (complément : gélules, tisane) ; le pilulier n'est qu'un accessoire",
+    "produit_pubs": "gamme Kudzu (gélules 40 mg d'isoflavones, tisane, kit) = complément",
+    "rejete_le": "2026-11-13"
   },
   {
     "domaine": "kinetraarg.myshopify.com",
@@ -34112,9 +34262,22 @@
       ]
     },
     "priorite": "moyenne",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T15:53:33+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 42,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-11-04",
+      "liens_ok": true,
+      "liens": "42 vers /pages/kinetra (page d'annonce ; page Kinetra)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=kinetraarg.myshopify.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "revoir_le": "2026-12-04"
   },
   {
     "domaine": "varnk.com",
@@ -34142,9 +34305,24 @@
       ]
     },
     "priorite": "moyenne",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T15:53:33+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 35,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-10-21",
+      "liens_ok": false,
+      "liens": "35 vers outdoor-spigot-cover (page VARNK)",
+      "note": "trop petit (35) et trop jeune (21/10)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=varnk.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "revoir_le": "2026-11-20",
+    "produit_pubs": "Insulated Outdoor Faucet Cover (housse isolante de robinet extérieur), pas le parapluie mousqueton ; objet valable"
   },
   {
     "domaine": "miri.lt",
@@ -34165,9 +34343,24 @@
       ]
     },
     "priorite": "moyenne",
-    "statut": "a-valider",
+    "statut": "rejete",
     "ajoute_le": "2026-11-13T15:53:33+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 41,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-10-08",
+      "liens_ok": false,
+      "liens": "41 miri-3d-anticeliulitines-tampres (page MIRI.lt) ; compteur 57 avec 7 pubs d'autres annonceurs",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=miri.lt",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "raison": "produit hors règles : 41 pubs MIRI vers des leggings anticellulite (vêtement), 0 vers le gant anti-poils",
+    "produit_pubs": "MIRI™ 3D anticeliulitinės tamprės (leggings anticellulite) ; la boutique vend des gaines et vêtements",
+    "rejete_le": "2026-11-13"
   },
   {
     "domaine": "tryveluno.com",
@@ -34188,9 +34381,21 @@
       ]
     },
     "priorite": "moyenne",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T15:53:33+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 0,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "liens_ok": null,
+      "note": "0 pub active",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=tryveluno.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "revoir_le": "2026-11-20"
   },
   {
     "domaine": "omnisleepno1.com",
@@ -34215,9 +34420,24 @@
       ]
     },
     "priorite": "moyenne",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T15:53:33+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 24,
+      "plus_1_mois": 3,
+      "couleur": "orange",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-10-12",
+      "liens_ok": false,
+      "liens": "18 advertorial /pages/7-reasons-why, 6 /products/neuro-belt (page OmniSleep)",
+      "note": "trop petit (24) ; 3 pubs de plus d'1 mois",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=omnisleepno1.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "revoir_le": "2026-11-20",
+    "produit_pubs": "OMNI™ Neuro Belt – Back Corrective System (ceinture dorsale correctrice), pas le masque de sommeil"
   },
   {
     "domaine": "prendeteblze.com",
@@ -34239,9 +34459,21 @@
       ]
     },
     "priorite": "moyenne",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T15:53:33+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 0,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "liens_ok": null,
+      "note": "0 pub active",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=prendeteblze.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "revoir_le": "2026-11-20"
   },
   {
     "domaine": "lenblu.com",
@@ -34431,9 +34663,24 @@
       ]
     },
     "priorite": "moyenne",
-    "statut": "a-valider",
+    "statut": "rejete",
     "ajoute_le": "2026-11-13T15:53:33+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 32,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-11-08",
+      "liens_ok": false,
+      "liens": "32 vers l'accueil myzupanko.com/ (page Zupanko) ; lu via la page « zupanko.com », pas de page séparée",
+      "autres_domaines_marque": "zupanko.com (48 pubs vers l'accueil)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=myzupanko.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "raison": "liens vers l'accueil : 32 pubs vers myzupanko.com/ (lues dans la recherche zupanko.com, même page Zupanko)",
+    "rejete_le": "2026-11-13"
   },
   {
     "domaine": "cosida.se",
