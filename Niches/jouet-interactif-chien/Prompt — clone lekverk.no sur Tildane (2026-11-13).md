@@ -14,6 +14,7 @@ Ordre de Raji : construire sur la boutique **Tildane** une base de site copiée 
 **La boutique cible**
 - Tildane, `6373wj-0j.myshopify.com` (tildane.com), sous mot de passe.
 - Jeton Admin : `~/.shopify-tildane.env`. Pour le renouveler : `SHOPIFY_ENV_FILE=~/.shopify-tildane.env _Scripts/shopify_token.sh`. Client GraphQL : `gql.py`.
+- ⚠️ **Le fichier `~/.shopify-tildane.env` n'existe pas sur le PC Windows** (vérifié le 13/11 ; il est peut-être sur le Mac). S'il manque : demande à Raji les identifiants de l'application Dev Dashboard de Tildane (client id + secret), à mettre dans ce fichier hors vault. Ne JAMAIS les écrire dans le vault. Sinon, passe par l'admin Shopify dans son Chrome, comme le 10/11.
 - Avant toute écriture, vérifie que tu es bien sur cette boutique (infos de la boutique).
 
 **Règle n° 1 : ne rien casser du site chien.** Le thème actuel, le produit « balle interactive », le catalogue Meta et le pixel restent intacts. Crée un **NOUVEAU thème non publié**, nommé « Tildane — base lekverk (13/11) ». Raji le publiera lui-même. Le nouveau produit est créé en **DRAFT**.
