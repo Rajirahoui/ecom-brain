@@ -1,0 +1,98 @@
+---
+type: fiche-produit
+niche: "Tabouret de bar"
+produit: "Tabouret de bar velours gris foncé avec accoudoirs, réglable — lot de 2"
+fournisseur: "Temu 601099657628589"
+carrousel: "assets/carrousels/tabouret-velours-gris-accoudoirs-v1/"
+statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
+source_donnees: "tabouret-velours-gris-accoudoirs.json"
+---
+
+# Fiche produit — Tabouret de bar velours gris foncé avec accoudoirs, réglable — lot de 2
+
+> Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-velours-gris-accoudoirs.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
+> Chiffres = fournisseur (`refs/temu-601099657628589/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
+
+## SEO
+
+| Champ | Valeur |
+|---|---|
+| Titre (H1) | Tabouret de bar velours gris foncé avec accoudoirs, réglable — lot de 2 |
+| Titre SEO (54 car.) | Tabouret de bar velours gris avec accoudoirs, lot de 2 |
+| Meta description (151 car.) | Lot de 2 tabourets de bar en velours gris foncé avec accoudoirs en métal : assise réglable de 63 à 84 cm, dossier matelassé, 150 kg. Livraison offerte. |
+| URL | `/products/tabouret-de-bar-velours-gris-accoudoirs-reglable-lot-de-2` |
+| Collections (tags) | tabouret-de-bar-velours, tabouret-de-bar-gris, tabouret-de-bar-reglable, tabouret-de-bar-avec-dossier, tabouret-de-bar-avec-accoudoir, tabouret-de-bar-moderne, tabouret-de-bar-cuisine, tabouret-de-bar-professionnel, chaise-de-bar, chaise-de-bar-velours, chaise-de-bar-avec-accoudoir, chaise-de-bar-reglable, chaise-de-bar-confortable |
+
+## Prix
+
+Provisoire : **219.90 €** le lot de 2 (fournisseur 87.14 € × 2,5, arrondi à ,90). Tag `prix-provisoire`. Le vrai prix se fixe à l'étape 3.
+
+## Puces
+
+- **Assise de 63 à 84 cm**, elle se règle sur votre îlot ou votre bar
+- **Tient 150 kg** sur un vérin à gaz et un socle de 41 cm
+- **Pour manger midi et soir**, dossier matelassé et accoudoirs
+- **Les bras bien posés** sur des accoudoirs en métal
+
+## Description
+
+**Un tabouret de bar avec accoudoirs, pour rester assis tout le repas.** La manette sous l'assise règle la hauteur de 63 à 84 cm grâce au vérin à gaz : chacun sa hauteur, autour d'un îlot central de 90 cm comme d'un bar de 110 cm.
+
+### Un tabouret de bar avec accoudoirs et dossier matelassé
+
+- Un dossier matelassé en carrés, qui tient le dos.
+- Deux accoudoirs en métal noir pour poser les bras.
+- Une assise rembourrée de 42 cm de large et 37 cm de profondeur, et un repose-pieds rond.
+
+### Vérin à gaz et socle de 41 cm
+
+Un vérin à gaz noir sur un socle rond en métal de 41 cm, avec un anneau antidérapant dessous. Le fabricant annonce une charge maximale de 150 kg.
+
+### Un velours gris foncé, doux et sobre
+
+Un velours gris foncé, matelassé en carrés, qui va avec une cuisine blanche, en bois ou en béton ciré. Pour l'entretien, une brosse douce suffit.
+
+Par lot de 2.
+
+## Caractéristiques
+
+| | |
+|---|---|
+| Revêtement | velours, gris foncé |
+| Hauteur d'assise | 63 à 84 cm, réglable par vérin à gaz |
+| Plan conseillé | 90 à 110 cm |
+| Hauteur totale | 95 à 116 cm |
+| Assise | 42 × 37 cm |
+| Accoudoirs | métal noir |
+| Socle | rond, Ø 41 cm, métal noir, anneau antidérapant |
+| Charge maximale | 150 kg (donnée du fabricant) |
+| Contenu | 2 tabourets |
+
+## FAQ
+
+| Question | Réponse |
+|---|---|
+| Quelle hauteur de tabouret pour mon îlot ? | Retirez 25 à 30 cm à la hauteur de votre plan. Réglable de 63 à 84 cm, ce tabouret convient aux plans de 90 à 110 cm environ. |
+| Les accoudoirs passent-ils sous le plan ? | Ils dépassent de l'assise : mesurez la hauteur sous votre plan avant de compter les ranger dessous. |
+| Est-ce qu'il est solide ? | Le fabricant annonce 150 kg, sur un vérin à gaz et un socle en métal de 41 cm. |
+| Comment nettoyer un tabouret de bar en velours ? | Une brosse douce dans le sens du poil pour la poussière, un chiffon à peine humide pour une tache fraîche. |
+| Et si la hauteur ne va pas ? | Vous avez 14 jours après réception pour nous le retourner. |
+
+## Textes alternatifs des images (ordre du carrousel)
+
+1. Lot de 2 tabourets de bar en velours gris foncé avec accoudoirs sur fond blanc
+2. Quatre tabourets de bar gris avec accoudoirs rangés devant un îlot
+3. Tabouret de bar velours gris, assise réglable de 63 à 84 cm
+4. Main sur le velours gris matelassé du tabouret de bar
+5. Vérin à gaz et socle de 41 cm du tabouret de bar, 150 kg
+6. Tabouret de bar gris avec dossier matelassé, accoudoirs et repose-pieds
+7. Accoudoirs en métal du tabouret de bar velours gris
+8. Cotes du tabouret de bar velours gris avec accoudoirs
+9. Avis client, tabouret de bar velours marron
+
+## À valider avant la mise en ligne
+
+- [ ] Prix réel (étape 3).
+- [ ] Délai de livraison et frais de retour.
+- [ ] Cotes et charge mesurées sur un échantillon.
+- [ ] Provenance de l'avis de la slide 11 (Chirine D., tabouret velours) déclarée sur la fiche.
