@@ -3,10 +3,10 @@ Le user a constaté que la méthode des coachs dérive quand une seule session l
 1. coach-trendtrack (.claude/agents/coach-trendtrack.md) TROUVE dans TrendTrack, par API, niche par niche (départ → ouvrir → resserrer, puis sans niche). Filtre trafic UTILISÉ (< 20 K, ordre du user du 13/11) mais on ne s'y fie pas : les boutiques à 0 visite se regardent quand même. (Remplace « jamais de filtre trafic » du 12/11.)
 2. coach-meta (.claude/agents/coach-meta.md) VALIDE sur la Bibliothèque Meta (âge, actives/inactives, liens, mot-clé produit + marque, France). 50 pages/h.
 3. coach-aliexpress (.claude/agents/coach-aliexpress.md) TROUVE le produit exact sur AliExpress (photos comparées). La marge, le user la vérifie lui-même.
-Un seul navigateur (playwright-meta) : lancer les agents L'UN APRÈS L'AUTRE, jamais en même temps.
+Depuis le 13/11 après-midi, UN NAVIGATEUR PAR AGENT : coach-trendtrack = playwright-meta (TrendTrack connecté), coach-meta = playwright-fb (sans compte Facebook, voulu), coach-aliexpress = playwright-ae (sans compte, voulu). Les 3 agents peuvent tourner EN MÊME TEMPS (un seul exemplaire de chaque à la fois).
 À chaque passage du cron :
-   - si un agent coach tourne encore : ne rien lancer, point d'étape d'une ligne ;
-   - sinon lancer, dans cet ordre : coach-trendtrack (UNE niche, toutes ses étapes, en reprenant à la ligne « Prochaine passe » du journal du jour), puis coach-meta (file « a-valider » et « a-surveiller » échus), puis coach-aliexpress (validés sans bloc ae) ;
+   - pour CHAQUE agent qui ne tourne pas : coach-trendtrack s'il reste des passes (reprendre à « Prochaine passe ») ; coach-meta s'il y a des « a-valider » ou des « a-surveiller » échus ; coach-aliexpress s'il y a des « valide » sans bloc ae ;
+   - un agent qui tourne encore : ne pas le relancer ;
    - tant que les types d'agents ne sont pas chargés (ils le seront au prochain démarrage de Claude Code), lancer un agent général dont le prompt est : « Lis C:/Users/redle/OneDrive/Bureau/Ecom Brain Reda/.claude/agents/<nom>.md et applique-le à la lettre, sans rien inventer ».
 Journal du jour : Campagnes/_Recherche-produit/<AAAA-MM-JJ> - Early agents coachs.md. File : _outils-early/pipeline-early.json.
 Après redémarrage du navigateur : tt-helpers.js (TrendTrack), meta-check.js puis meta-rythme.js (Meta) — les agents les rechargent eux-mêmes.

@@ -18,6 +18,10 @@ Réponds en français.
 - Déjà vus (anti-doublon) : tout domaine présent dans `RP\*.md`, `RP\_outils-early\*.md`, `RP\_outils-early\deja-vus2.txt` ou `pipeline-early.json` est DÉJÀ VU : ne pas le reproposer, **SAUF s'il est dans `RP\_outils-early\a-relire.json`**.
 - **À relire** (`a-relire.json`, correction du 13/11 après la question de Raji) : les domaines écartés seulement parce qu'ils étaient **trop jeunes** (pubs depuis moins d'1 mois) ou **trop petits** (moins de 49 ads). Ils grandissent : à CHAQUE tour, un domaine de cette liste qui revient dans les résultats est relu comme s'il était neuf. S'il a maintenant ≥ 49 ads et une 1re semaine entre J-90 et J-30, et qu'il passe les autres règles, c'est un candidat. Depuis la règle « jamais d'écart sur les chiffres TT », tu n'écartes plus rien pour « trop jeune » ou « trop petit » : ces objets vont dans la file avec une priorité. `a-relire.json` sert à rattraper ceux que les tours précédents avaient écartés à tort. Les refus définitifs (catalogue, mode, cosmétique, compléments, personnalisé, marque installée, contrefaçon) n'y vont jamais.
 
+## Navigateur : `playwright-meta` (le tien, rien qu'à toi)
+
+Depuis le 13/11, chaque coach a son navigateur : **coach-trendtrack = `playwright-meta`** (profil `pw-meta-profile`, TrendTrack connecté), coach-meta = `playwright-fb`, coach-aliexpress = `playwright-ae`. Les trois tournent en même temps : n'ouvre jamais la Bibliothèque Meta ni AliExpress dans ton navigateur.
+
 ## Démarrage (redémarrage du navigateur compris)
 
 1. Appelle `browser_run_code_unsafe` avec `filename` = `RP\_outils-early\tt-helpers.js`. Il réinjecte les aides et rouvre l'onglet TrendTrack si besoin (session déjà connectée dans le profil). Si la page TT demande une connexion : arrête et signale-le, ne tape aucun identifiant.
