@@ -12,5 +12,8 @@ Une fiche = un carrousel (`assets/carrousels/`) + une description SEO. Source de
 | [Tabouret de bar tissu gris clair, hauteur réglable — lot de 2](tabouret-tissu-lin-gris-clair.md) | Temu 601099657140716 | 189.90 € | `tabouret-de-bar-tissu-gris-clair-reglable-lot-de-2` |
 | [Tabouret de bar velours bleu, dossier haut, réglable — lot de 2](tabouret-velours-bleu-dossier-haut.md) | Temu 601099676112099 | 249.90 € | `tabouret-de-bar-velours-bleu-reglable-lot-de-2` |
 | [Tabouret de bar velours gris foncé avec accoudoirs, réglable — lot de 2](tabouret-velours-gris-accoudoirs.md) | Temu 601099657628589 | 219.90 € | `tabouret-de-bar-velours-gris-accoudoirs-reglable-lot-de-2` |
+| [Tabouret de bar velours gris matelassé, réglable et pivotant — lot de 2](tabouret-velours-pivotant-gris.md) | Temu 601100684549472 | 249.90 € | `tabouret-de-bar-velours-gris-matelasse-pivotant-lot-de-2` |
 | [Tabouret de bar velours marron, réglable et pivotant — lot de 2](tabouret-velours-pivotant-marron.md) | Temu 601101906944196 | 219.90 € | `tabouret-de-bar-velours-marron-reglable-lot-de-2` |
+| [Tabouret de bar velours noir matelassé, réglable et pivotant — lot de 2](tabouret-velours-pivotant-noir.md) | Temu 601100684549472 | 189.90 € | `tabouret-de-bar-velours-noir-matelasse-pivotant-lot-de-2` |
+| [Tabouret de bar velours crème, dossier tressé, pied doré, réglable — lot de 2](tabouret-velours-tresse-creme-dore.md) | Temu 601103039285958 | 259.90 € | `tabouret-de-bar-velours-creme-tresse-dore-lot-de-2` |
 | [Tabouret de bar velours vert, coque matelassée, réglable et pivotant — lot de 2](tabouret-velours-vert-coque-losanges.md) | Temu 601099664204268 | 199.90 € | `tabouret-de-bar-velours-vert-pivotant-lot-de-2` |
