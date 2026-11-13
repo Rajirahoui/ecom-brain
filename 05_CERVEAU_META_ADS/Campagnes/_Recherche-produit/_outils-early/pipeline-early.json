@@ -26048,9 +26048,35 @@
    "courbe": []
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "valide",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 314,
+   "plus_1_mois": 28,
+   "couleur": "vert",
+   "avant_J90": 0,
+   "inactives": 0,
+   "plus_ancienne_pub": "2026-08-23",
+   "liens_ok": true,
+   "liens": "70 lues, toutes vers le drone : 46 fiche saucers-mini-indoor-outdoor-drone (US, 36,95 USD), 22 fiche -au (34,95), 2 saucers-mini-aerobatic-drone ; page Flysaucers ; les 28 pubs de plus d'1 mois vont aussi vers la fiche (22 US, 6 AU)",
+   "plus_ancien_vendeur": "Flysaucers lui-même : marque « Saucers » (mot-clé « saucers drone ») 58 actives, toutes flysaucers.com ; « UFO drone » : autres produits (drones en forme de soucoupe, space.davlana.com depuis le 10/11, shopatshowcaseusa.com hors sujet) ; « mini drone » (3 137) : catégorie très générique (DJI, drones pliables à caméra, AliExpress, Banggood) depuis 2023, aucun vendeur du même modèle repéré parmi les 70 lues",
+   "autres_domaines_marque": "aucun",
+   "note": "314 actives (compteur du domaine, les 70 lues sont toutes Flysaucers), 28 de plus d'1 mois, 0 de plus de 3 mois (1re pub le 23/08 : 3 mois atteints le 23/11), 0 inactive (à revérifier) ; produit = mini quadricoptère classique à arceaux et manette blanche, sans caméra, fiche créée le 11/08 ; aucun chiffre TT (rattrapage)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=flysaucers.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "france": {
+   "verdict": "✅ preuve (provisoire)",
+   "expressions": [
+    "mini drone [FR] : 99 actives",
+    "drone enfant [FR] : 23",
+    "drone ovni [FR] : 0"
+   ],
+   "concurrents": "direct récent : nolyaa.com « Mini LED Drone » (41,90 EUR, même type de mini quadricoptère à arceaux et manette blanche), 5 pubs lues, plus ancienne le 01/11 ; à vérifier : belleenfance.fr + mondeenfants.fr (même boutique, mêmes images) « mini drone RC stunt flyer pour enfants », 8 pubs depuis le 07/11 + 4 depuis le 31/07 : fiche non lue (Shopify bloque les lectures depuis ce poste, erreur 429) ; si c'est le même drone, installé depuis plus de 3 mois → ⚠️ copie déconseillée ; indirects : drone soucoupe volante LED (Belle Enfance), Dronvexa 4K (caméra), DJI, Temu"
+  },
+  "valide_le": "2026-11-13"
  },
  {
   "domaine": "forjgrip.com",
