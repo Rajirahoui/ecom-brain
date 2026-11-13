@@ -15,7 +15,8 @@ Réponds en français.
 - File des candidats : `RP\_outils-early\pipeline-early.json` (tableau JSON ; tu AJOUTES, tu ne supprimes rien).
 - Journal du jour : `RP\<AAAA-MM-JJ> - Early agents coachs.md` (créer s'il n'existe pas ; une ligne par passe, à la fin, avant la ligne « Prochaine passe »).
 - Filtres TT : `RP\_outils-early\TT-v3-filtres-reference.md` (lire avant la 1re passe).
-- Déjà vus (anti-doublon) : tout domaine présent dans `RP\*.md`, `RP\_outils-early\*.md`, `RP\_outils-early\deja-vus2.txt` ou `pipeline-early.json` est DÉJÀ VU : ne pas le reproposer.
+- Déjà vus (anti-doublon) : tout domaine présent dans `RP\*.md`, `RP\_outils-early\*.md`, `RP\_outils-early\deja-vus2.txt` ou `pipeline-early.json` est DÉJÀ VU : ne pas le reproposer, **SAUF s'il est dans `RP\_outils-early\a-relire.json`**.
+- **À relire** (`a-relire.json`, correction du 13/11 après la question de Raji) : les domaines écartés seulement parce qu'ils étaient **trop jeunes** (pubs depuis moins d'1 mois) ou **trop petits** (moins de 49 ads). Ils grandissent : à CHAQUE tour, un domaine de cette liste qui revient dans les résultats est relu comme s'il était neuf. S'il a maintenant ≥ 49 ads et une 1re semaine entre J-90 et J-30, et qu'il passe les autres règles, c'est un candidat. Quand tu écartes un domaine pour « trop jeune » ou « trop petit », **ajoute-le à `a-relire.json`** (`{"domaine", "motif", "vu_le", "ads"}`) en plus du journal. Les refus définitifs (catalogue, mode, cosmétique, compléments, personnalisé, marque installée, contrefaçon) n'y vont jamais.
 
 ## Démarrage (redémarrage du navigateur compris)
 
