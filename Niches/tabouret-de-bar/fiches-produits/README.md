@@ -7,11 +7,14 @@ Une fiche = un carrousel (`assets/carrousels/`) + une description SEO. Source de
 | [Tabouret de bar rond en bois d'acacia, intérieur et extérieur, 75 cm — lot de 2](tabouret-acacia-rond-75-cm.md) | Temu 604085990334732 | 199.90 € | `tabouret-de-bar-acacia-rond-75-cm-lot-de-2` |
 | [Tabouret de bar en bois, assise selle, réglable de 60 à 81 cm — à l'unité](tabouret-bois-assise-selle-reglable.md) | Temu 601099666161500 | 129.90 € | `tabouret-de-bar-bois-assise-selle-reglable` |
 | [Tabouret de bar scandinave en bois et simili cuir blanc, 65 cm — lot de 2](tabouret-bois-simili-blanc-scandinave.md) | Temu 601099677866368 | 209.90 € | `tabouret-de-bar-bois-simili-blanc-scandinave-lot-de-2` |
+| [Tabouret de bar à dossier en cannage, pieds en bois, 66 cm — lot de 2](tabouret-cannage-rotin-bois-66-cm.md) | Temu 605638771992879 | 309.90 € | `tabouret-de-bar-cannage-rotin-bois-66-cm-lot-de-2` |
+| [Tabouret de bar en chenille terracotta, dossier arrondi, pieds en métal noir, 65 cm — lot de 4](tabouret-chenille-terracotta-65-cm-lot-4.md) | Temu 609759910563068 | 359.90 € | `tabouret-de-bar-chenille-terracotta-65-cm-lot-de-4` |
 | [Tabouret de bar beige en tissu, dossier coquille, réglable — lot de 2](tabouret-coque-tissu-beige.md) | Temu 601099671624751 | 209.90 € | `tabouret-de-bar-beige-tissu-reglable-lot-de-2` |
 | [Tabouret de bar à coussins, tissu vert, réglable — lot de 2](tabouret-coussins-tissu-vert.md) | Temu 601101558970824 | 229.90 € | `tabouret-de-bar-vert-confortable-reglable-lot-de-2` |
 | [Tabouret de bar industriel carré sans dossier, bois rustique et métal noir, 72 cm — lot de 4](tabouret-industriel-carre-sans-dossier-lot-4.md) | Temu 603562541170348 | 179.90 € | `tabouret-de-bar-industriel-carre-sans-dossier-lot-de-4` |
 | [Tabouret de bar industriel noir et bois vieilli, sans dossier, 71 cm — lot de 2](tabouret-industriel-noir-bois-sans-dossier.md) | Temu 601099662939845 | 99.90 € | `tabouret-de-bar-industriel-noir-et-bois-lot-de-2` |
 | [Tabouret de bar industriel en métal noir, empilable, 76 cm — lot de 4](tabouret-metal-noir-empilable-76-cm-lot-4.md) | Temu 603976200220155 | 389.90 € | `tabouret-de-bar-metal-noir-empilable-76-cm-lot-de-4` |
+| [Tabouret de bar à dossier tressé, bois clair et lin, 67 cm — lot de 2](tabouret-osier-tresse-bois-lin-67-cm.md) | Temu 606996266883677 | 409.90 € | `tabouret-de-bar-osier-tresse-bois-lin-67-cm-lot-de-2` |
 | [Tabouret de bar en plastique noir à dossier ajouré, pieds en métal, 65 cm — lot de 2](tabouret-plastique-noir-ajoure-65-cm.md) | Temu 601099685252829 | 139.90 € | `tabouret-de-bar-plastique-noir-ajoure-65-cm-lot-de-2` |
 | [Tabouret de bar pliant noir, 80 cm, intérieur et extérieur — lot de 2](tabouret-pliant-noir-80-cm.md) | Temu 608917560108173 | 99.90 € | `tabouret-de-bar-pliant-noir-80-cm-lot-de-2` |
 | [Tabouret de bar en rotin tressé naturel, pieds en acier noir, 66 cm — lot de 2](tabouret-rotin-naturel-66-cm.md) | Temu 604384222104195 | 319.90 € | `tabouret-de-bar-rotin-naturel-66-cm-lot-de-2` |
@@ -22,6 +25,7 @@ Une fiche = un carrousel (`assets/carrousels/`) + une description SEO. Source de
 | [Tabouret de bar réglable en simili cuir rouge matelassé, pied chromé — lot de 2](tabouret-simili-rouge-reglable.md) | Temu 601099625246036 | 199.90 € | `tabouret-de-bar-simili-rouge-reglable-lot-de-2` |
 | [Tabouret de bar tissu gris clair, hauteur réglable — lot de 2](tabouret-tissu-lin-gris-clair.md) | Temu 601099657140716 | 189.90 € | `tabouret-de-bar-tissu-gris-clair-reglable-lot-de-2` |
 | [Tabouret de bar transparent, pieds chromés, 66 cm — lot de 2](tabouret-transparent-pieds-chromes-66-cm.md) | Temu 603524406589858 | 279.90 € | `tabouret-de-bar-transparent-pieds-chromes-66-cm-lot-de-2` |
+| [Tabouret de bar transparent, pieds en métal noir, 65 cm — lot de 2](tabouret-transparent-pieds-noirs-65-cm.md) | Temu 609855205152024 | 229.90 € | `tabouret-de-bar-transparent-pieds-noirs-65-cm-lot-de-2` |
 | [Tabouret de bar velours bleu, dossier haut, réglable — lot de 2](tabouret-velours-bleu-dossier-haut.md) | Temu 601099676112099 | 249.90 € | `tabouret-de-bar-velours-bleu-reglable-lot-de-2` |
 | [Tabouret de bar velours gris foncé avec accoudoirs, réglable — lot de 2](tabouret-velours-gris-accoudoirs.md) | Temu 601099657628589 | 219.90 € | `tabouret-de-bar-velours-gris-accoudoirs-reglable-lot-de-2` |
 | [Tabouret de bar en velours noir matelassé à accoudoirs, pieds en métal, 60 cm — lot de 2](tabouret-velours-noir-accoudoirs-60-cm.md) | Temu 605630802820401 | 209.90 € | `tabouret-de-bar-velours-noir-accoudoirs-60-cm-lot-de-2` |
