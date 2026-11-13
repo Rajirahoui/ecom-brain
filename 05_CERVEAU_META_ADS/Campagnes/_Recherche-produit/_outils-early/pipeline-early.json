@@ -31898,9 +31898,23 @@
       ]
     },
     "priorite": "moyenne",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T15:50:05+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 51,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-11-07",
+      "liens_ok": true,
+      "liens": "34 kedino-light-up-drawing-board + 17 accueil /fr-fr/ (page Kedino)",
+      "note": "trop jeune : toutes les pubs depuis le 07/11",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=kedino.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "revoir_le": "2026-12-07"
   },
   {
     "domaine": "tirravo.com",
@@ -32189,9 +32203,23 @@
       ]
     },
     "priorite": "moyenne",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T15:50:42+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 35,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-11-08",
+      "liens_ok": true,
+      "liens": "35 borcan-handmade (page Suflet Plin)",
+      "note": "compteur 205 pollué par les mots roumains « suflet plin » (Ticketstore, Editura Gold…) : 35 pubs réelles, toutes depuis le 08/11",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=suflet-plin.ro",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "revoir_le": "2026-12-08"
   },
   {
     "domaine": "gloweralight.com",
@@ -32219,9 +32247,21 @@
       ]
     },
     "priorite": "moyenne",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T15:50:42+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 0,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "liens_ok": null,
+      "note": "0 pub active ; products.json ne montre plus le projecteur mais 2 masques LED (appareil de beauté)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=gloweralight.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "revoir_le": "2026-11-20"
   },
   {
     "domaine": "shopsnowjet.com",
@@ -32243,9 +32283,23 @@
       ]
     },
     "priorite": "moyenne",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T15:50:42+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 40,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-11-03",
+      "liens_ok": true,
+      "liens": "40 vers la fiche the-snow-jet® (5 avec lien mal formé, même fiche) ; page The Snow Jet",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=shopsnowjet.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "revoir_le": "2026-12-03",
+    "produit_pubs": "The Snow Jet® (appareil de déneigement sans fil sur batterie 20 V, 290 USD), pas l'extension de garantie ; objet valable"
   },
   {
     "domaine": "9jawastores.myshopify.com",
@@ -32268,9 +32322,23 @@
       ]
     },
     "priorite": "moyenne",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T15:50:42+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 38,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-10-28",
+      "liens_ok": true,
+      "liens": "38 vers /pages/xmas-party-light (page d'annonce de la guirlande ; page 9ja Cart)",
+      "note": "produit de Noël, boutique nigériane",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=9jawastores.myshopify.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "revoir_le": "2026-11-27"
   },
   {
     "domaine": "aito-shop.com",
@@ -32296,9 +32364,25 @@
       ]
     },
     "priorite": "moyenne",
-    "statut": "a-valider",
+    "statut": "rejete",
     "ajoute_le": "2026-11-13T15:50:42+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 15,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-11-06",
+      "liens_ok": false,
+      "liens": "15 pubs Aito : 12 aito-armband (de-de), 3 autres pages aito-shop.com",
+      "note": "compteur 91 pollué par le mot « aito » (Temu, Galartsy, Vyxenor…)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=aito-shop.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "raison": "liens hors produit : pubs vers un bracelet en hématite (bijou), hors règles ; plus de planche à découper",
+    "produit_pubs": "bracelet en hématite AITO (bijou) ; products.json ne montre plus que 2 bracelets",
+    "rejete_le": "2026-11-13"
   },
   {
     "domaine": "diwaligreatindiansale.myshopify.com",
@@ -32376,9 +32460,23 @@
       ]
     },
     "priorite": "moyenne",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T15:51:03+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 47,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-10-24",
+      "liens_ok": true,
+      "liens": "47 kova-thermique (page Kova)",
+      "note": "nature exacte de « KOVA Thermique » à préciser (si vêtement : hors règles) ; la boutique vend aussi des chaussettes thermiques",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=kova-officiel.fr",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "revoir_le": "2026-11-23"
   },
   {
     "domaine": "skihero.com.pl",
@@ -32500,9 +32598,24 @@
       ]
     },
     "priorite": "moyenne",
-    "statut": "a-valider",
+    "statut": "rejete",
     "ajoute_le": "2026-11-13T15:51:23+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 55,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-11-01",
+      "liens_ok": true,
+      "liens": "30 lues sur 55, toutes vers bolura-rust-removal-paste (page Frank Miller)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=trybolura.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "raison": "produit hors règles : les pubs vont vers une pâte anti-rouille (produit chimique, produit de labo)",
+    "produit_pubs": "Bolura Rust Removal Paste (pâte anti-rouille), seul produit de la boutique",
+    "rejete_le": "2026-11-13"
   },
   {
     "domaine": "sauvpro.com",
@@ -32527,9 +32640,23 @@
       ]
     },
     "priorite": "moyenne",
-    "statut": "a-valider",
+    "statut": "rejete",
     "ajoute_le": "2026-11-13T15:51:23+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 38,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-11-01",
+      "liens_ok": false,
+      "liens": "38 vers l'accueil sauvpro.com/ (page Sauvpro)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=sauvpro.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "raison": "liens vers l'accueil : 38 pubs sur 38 vers sauvpro.com/",
+    "rejete_le": "2026-11-13"
   },
   {
     "domaine": "duohold.com",
@@ -32554,9 +32681,24 @@
       ]
     },
     "priorite": "moyenne",
-    "statut": "a-valider",
+    "statut": "rejete",
     "ajoute_le": "2026-11-13T15:51:23+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 21,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-11-06",
+      "liens_ok": false,
+      "liens": "21 duohold.com/products/ski-mask (page Duohold)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=duohold.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "raison": "liens hors produit : 21 pubs vers une cagoule de ski (vêtement), 0 vers la ceinture passager",
+    "produit_pubs": "cagoule de ski (ski-mask), vêtement : hors règles",
+    "rejete_le": "2026-11-13"
   },
   {
     "domaine": "billdaltools.shop",
@@ -32687,9 +32829,23 @@
       ]
     },
     "priorite": "moyenne",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T15:51:23+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 12,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-11-12",
+      "liens_ok": false,
+      "liens": "12 vers leakguard-all-in-one-waterproof-sealing-solution (page Dropdude01), 0 vers le rétroviseur",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=jf4n5k-xm.myshopify.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "revoir_le": "2026-12-12",
+    "produit_pubs": "LeakGuard All-in-One Waterproof Sealing Solution (produit d'étanchéité ; si colle ou spray chimique : hors règles)"
   },
   {
     "domaine": "yourcardryer.com",
@@ -32737,9 +32893,24 @@
       ]
     },
     "priorite": "moyenne",
-    "statut": "a-valider",
+    "statut": "rejete",
     "ajoute_le": "2026-11-13T15:51:51+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 58,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-10-29",
+      "liens_ok": true,
+      "liens": "58 aurelia-weight-loss-ring (page Aurelia Ring)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=uk.aureliaring.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "raison": "produit hors règles : bague « Weight Loss Support » (bijou + allégation minceur)",
+    "produit_pubs": "Aurelia Ring – Weight Loss Support (bague minceur magnétique)",
+    "rejete_le": "2026-11-13"
   },
   {
     "domaine": "dronvexa.com",
@@ -32761,9 +32932,23 @@
       ]
     },
     "priorite": "moyenne",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T15:51:51+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 78,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-10-31",
+      "liens_ok": true,
+      "liens": "78 vers la fiche dronvexa™-mini-4k-camera-drone (page Dronvexa)",
+      "note": "plus de 60 actives mais trop jeune : plus ancienne le 31/10",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=dronvexa.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "revoir_le": "2026-11-30"
   },
   {
     "domaine": "unfogged.co",
@@ -32816,9 +33001,22 @@
       ]
     },
     "priorite": "moyenne",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T15:51:51+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 38,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-11-01",
+      "liens_ok": true,
+      "liens": "35 lues, toutes vers /products/tickey (page Tickey)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=enilinxtickey.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "revoir_le": "2026-12-01"
   },
   {
     "domaine": "declicfocus.com",
@@ -32837,9 +33035,23 @@
       "courbe": []
     },
     "priorite": "moyenne",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T15:51:51+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 35,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-10-16",
+      "liens_ok": false,
+      "liens": "25 vers l'accueil declicfocus.com/, 10 vers la fiche le-minuteur-declic™ (page Déclic FOCUS)",
+      "note": "boutique mono-produit, mais 25 pubs sur 35 vers l'accueil ; trop petit (35) et trop jeune (16/10)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=declicfocus.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "revoir_le": "2026-11-15"
   },
   {
     "domaine": "bzprompt.com",
@@ -32866,9 +33078,23 @@
       ]
     },
     "priorite": "moyenne",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T15:51:51+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 31,
+      "plus_1_mois": 30,
+      "couleur": "vert",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-10-03",
+      "liens_ok": true,
+      "liens": "30 lues sur 31, toutes vers garage-shelter-weatherproof (page Christelle Daruis)",
+      "note": "trop petit : 31 actives, toutes lancées le 03/10 ; courbe TT en baisse (50 → 30)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=bzprompt.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "revoir_le": "2026-11-20"
   },
   {
     "domaine": "sensolights.com",
@@ -32996,9 +33222,23 @@
       ]
     },
     "priorite": "moyenne",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T15:51:51+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 28,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-11-07",
+      "liens_ok": false,
+      "liens": "28 vers console-de-jeux-tv-blanche-20-000-jeux (pages Jo Boutique SN), 0 vers la râpe à pieds",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=joboutiquesn.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "revoir_le": "2026-12-07",
+    "produit_pubs": "console de jeux TV « 20 000 jeux et 2 manettes » (jeux préchargés probablement sous licence de tiers : à écarter si c'est le cas)"
   },
   {
     "domaine": "once.ai",
@@ -34318,9 +34558,24 @@
       ]
     },
     "priorite": "haute",
-    "statut": "a-valider",
+    "statut": "rejete",
     "ajoute_le": "2026-11-13T15:54:08+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 50,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-11-04",
+      "liens_ok": false,
+      "liens": "17 zalmo-boxers-linfaticos (es-us + racine), 7 lymphatic-boxers (en-za), 7 zalmo-nmn-bone-complex (en-za), reste idem ; page Zalmo solutions",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=zalmosolutions.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "raison": "liens hors produit : 0 pub vers le rafraîchisseur à vin ; pubs vers des boxers « lymphatiques » (vêtement à allégation santé) et un complément NMN, hors règles",
+    "produit_pubs": "boxers « lymphatiques » (sous-vêtement à allégation santé) + NMN Bone Complex (complément) ; products.json ne montre plus qu'un brûleur de graisse « Zalmo »",
+    "rejete_le": "2026-11-13"
   },
   {
     "domaine": "varukraft.se",
