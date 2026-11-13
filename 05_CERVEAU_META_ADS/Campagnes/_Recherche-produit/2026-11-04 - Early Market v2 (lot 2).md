@@ -7874,7 +7874,7 @@ Réserves principales : #35 Noël + France qui se remplit · #36 petit annonceur
 | ✅ | Lampe anti-odeurs à lumière bleue (trycalor.com) | 236 (213) | 02/09 | 80 | 0 | 01/12 |
 | ✅ | Souffleur turbo sans fil (trybullseyeblower.com) | 600 (553) | 26/08 | oui | 0 | **24/11** |
 | ✅ | Cagoule polaire 3-en-1 (heatwell.store) | **473** (290 le 04/11) | 02/10 | 22 | – | 31/12 |
-| ✅ | Chaussettes de travail 12 h (tryworkproof.com) | **438** | 03/10 | 22 | – | 01/01 |
+| ❌ 13/11 05h30 : marque néo-zélandaise en pub depuis le 07/12/2025 (workproof.co.nz) → pas Early | Chaussettes de travail 12 h (tryworkproof.com) | **438** | 03/10 | 22 | – | 01/01 |
 | ✅ | Scanner de diapositives (velova.fr, FR + ES + GB) | **705** (623) | 31/08 | 89 | 176 (dont autres produits de la boutique depuis avril) | 29/11 |
 | ✅ | Fontaine inox pour chat (biopetsco.com, ES) | **315** (271) | 08/10 | 5 | 37 | 06/01 |
 | ✅ | Serviette de douche exfoliante (dechalet.com, FR) | 244 (215) | 28/08 | 86 | 47 (autre produit, mai) | 26/11 |
@@ -7886,7 +7886,7 @@ Réserves principales : #35 Noël + France qui se remplit · #36 petit annonceur
 | ✅ | Harnais anti-traction (lupavo.fr, FR) | 96 (103) | 25/08 | 37 | – | 23/11 |
 | ✅ | Coussin orthopédique (trynilpoint.com) | 90 | 04/10 | 16 | – | 02/01 |
 | ✅ | Sacs à pain cire d'abeille (lantliv.eu) | 61 | 03/10 | 17 | – | 01/01 |
-| ✅ | Bracelet réveil à vibration (pulsoralarm.com, ES + NO) | 54 | 08/10 | 4 | – | 06/01 |
+| ❌ 13/11 05h40 : marque Pulsor en pub depuis le 22/07 (pulsor.se) → pas Early | Bracelet réveil à vibration (pulsoralarm.com, ES + NO) | 54 | 08/10 | 4 | – | 06/01 |
 | ✅ petit | Sac de lavage chaussures (truror.com) 52 · Nettoyeur vapeur (maveroa.net) 34 · Panier Instinct (numia.pet) 33 · Stick oreilles (getyourearclear.com, FR) 31 · Balle de troupeau (gianttuffroller.com) 27 · Kit connecteurs (nordconnectdk.com) 25 · DryStep (balvena.ch) 20 | | | | | |
 | ⚠️ | Peluche lestée Percy (getvelle.com) | 39 | 23/08 | 8 | – | 21/11, AE introuvable |
 | ⏳ | Sécheur corporel Halo (waykind.shop) | 108 (113) | 14/10 | 0 | – | 1 mois le 13/11, AE introuvable |
