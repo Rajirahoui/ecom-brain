@@ -34091,5 +34091,60 @@
     "statut": "a-valider",
     "ajoute_le": "2026-11-13T15:53:33+01:00",
     "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "usesanovia.shop",
+    "produit": "ApexDrive - 12-in-1 Trainer Device (appareil d entraînement 12 en 1, à préciser)",
+    "fiche": "https://usesanovia.shop",
+    "prix": 89.9,
+    "devise": "USD",
+    "niche": "SANS niche",
+    "passe": "API mono-produit SANS niche ≥ 60 ads (créées depuis le 15/08, ≤ 5 fiches, tri ads croissant à partir de 60) ; relu depuis a-relire.json",
+    "tt": {
+      "ads": 62,
+      "fiches": 3,
+      "creation": "2026-10-28",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        8,
+        46,
+        56
+      ]
+    },
+    "priorite": "haute",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:54:08+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "zalmosolutions.com",
+    "produit": "ZALMO · Enfriador de vino (rafraîchisseur à vin)",
+    "fiche": "https://zalmosolutions.com",
+    "prix": 50,
+    "devise": "USD",
+    "niche": "SANS niche",
+    "passe": "API mono-produit SANS niche ≥ 60 ads (créées depuis le 15/08, ≤ 5 fiches, tri ads croissant à partir de 60) ; relu depuis a-relire.json",
+    "tt": {
+      "ads": 64,
+      "fiches": 0,
+      "creation": "2026-09-19",
+      "w1": "2026-09-21",
+      "visites": 0,
+      "courbe": [
+        7,
+        13,
+        47,
+        72,
+        23,
+        20,
+        9,
+        40
+      ]
+    },
+    "priorite": "haute",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:54:08+01:00",
+    "par": "coach-trendtrack"
   }
 ]
