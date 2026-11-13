@@ -27981,9 +27981,24 @@
    "courbe": []
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 179,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "plus_ancienne_pub": "2026-10-23",
+   "liens_ok": true,
+   "liens": "130 lues, toutes vers la fiche IRONLINK (74 version CAD, 56 version danoise), page Iron Link ; 0 pub lancée avant le 14/10",
+   "note": "plus de 60 actives mais trop jeune : plus ancienne le 23/10 (1 mois le 22/11) ; piste à relire",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=meetironlink.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-22",
+  "produit_pubs": "IRONLINK (intercom pour casque de moto, 85-119), versions CAD et danoise ; objet valable"
  },
  {
   "domaine": "meinwaldgeist.de",
@@ -28481,9 +28496,23 @@
    "courbe": []
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 9,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "plus_ancienne_pub": "2026-11-05",
+   "liens_ok": false,
+   "liens": "9 vers la fiche nordstig-faste (page Nordstig Outdoor)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=nordstig.se",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-05",
+  "produit_pubs": "Nordstig Fäste (sangle de fusil avec sangle de stabilisation, 469 SEK), pas le rangement suspendu Ordna ; accessoire d'arme de chasse, à juger par Raji"
  },
  {
   "domaine": "nouzo.nl",
@@ -30141,9 +30170,21 @@
    "courbe": []
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": null,
+   "note": "0 pub active sur Meta",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=stayfoundco.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-20"
  },
  {
   "domaine": "stick-flip.com",
@@ -30221,9 +30262,23 @@
    "courbe": []
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 53,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "plus_ancienne_pub": "2026-10-29",
+   "liens_ok": true,
+   "liens": "26 vers la fiche suchus, 23 vers suchus-pro (suchus.pl), 4 vers suchus-pro sur xn--suchu-ycb.pl (page Suchuś)",
+   "note": "trop petit et trop jeune : plus ancienne le 29/10 ; alarme anti-pipi au lit pour enfant",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=suchus.pl",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-28"
  },
  {
   "domaine": "sukunseccade.com",
@@ -30901,9 +30956,22 @@
    "courbe": []
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 18,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "plus_ancienne_pub": "2026-10-31",
+   "liens_ok": true,
+   "liens": "18 vers la fiche ankle-support-adjustable-strap (page Moveo)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=trymoveo.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-30"
  },
  {
   "domaine": "tryrctoy.com",
@@ -31581,9 +31649,22 @@
    "courbe": []
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 4,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "plus_ancienne_pub": "2026-10-30",
+   "liens_ok": true,
+   "liens": "4 vers suchus-pro ; même boutique que suchus.pl (53 pubs en tout, page Suchuś), lue sur la page de suchus.pl",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=suchus.pl",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-28"
  },
  {
   "domaine": "yakamire.com",
@@ -31990,9 +32071,23 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T15:50:05+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 30,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "plus_ancienne_pub": "2026-11-10",
+   "liens_ok": false,
+   "liens": "30 vers la fiche the-unofficial-ghibli-cookbook (page Natalie Claire Bennett)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=tirravo.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-10",
+  "produit_pubs": "The Unofficial Ghibli Cookbook (livre de cuisine non officiel Ghibli, 24,90) ; livre lié à une licence de tiers (Ghibli, Terre du Milieu), probablement hors règles"
  },
  {
   "domaine": "smavardag.se",
@@ -32014,9 +32109,22 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T15:50:05+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 25,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "plus_ancienne_pub": "2026-11-07",
+   "liens_ok": true,
+   "liens": "18 vers la fiche dolda-monster, 4 bygg-monstret, 3 gor-din-egen-penna (pages Småvardag, Freja Jensen)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=smavardag.se",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-07"
  },
  {
   "domaine": "kosmobitwa.pl",
@@ -32038,9 +32146,22 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T15:50:05+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 21,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "plus_ancienne_pub": "2026-11-04",
+   "liens_ok": true,
+   "liens": "21 vers la fiche laser-tag-kosmobitwa (page KosmoBitwa)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=kosmobitwa.pl",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-04"
  },
  {
   "domaine": "leklekjugueteria.store",
