@@ -9,11 +9,16 @@
       {%- for b in section.blocks -%}
         {%- assign p = nil -%}
         {%- if b.settings.produit != blank -%}{%- assign p = all_products[b.settings.produit] -%}{%- endif -%}
-        {%- if p and p.id -%}{%- assign url = p.url -%}{%- else -%}{%- assign url = '#' -%}{%- endif -%}
+        {%- comment -%} Un produit en BROUILLON n'est pas lisible depuis la vitrine : image, prix et lien de secours. {%- endcomment -%}
+        {%- assign visible = false -%}
+        {%- if p.price_min > 0 -%}{%- assign visible = true -%}{%- endif -%}
+        {%- if visible -%}{%- assign url = p.url -%}{%- else -%}{%- assign url = b.settings.lien | default: '#' -%}{%- endif -%}
         <article class="tdn-carte" {{ b.shopify_attributes }}>
           <a class="tdn-carte__image" href="{{ url }}">
-            {%- if p.featured_media -%}
+            {%- if visible and p.featured_media -%}
               {{ p.featured_media | image_url: width: 800 | image_tag: loading: 'lazy', alt: p.title }}
+            {%- elsif b.settings.image != blank -%}
+              <img src="{{ b.settings.image | asset_url }}" alt="{{ b.settings.titre | escape }}" width="760" height="760" loading="lazy">
             {%- else -%}
               {{ 'product-1' | placeholder_svg_tag }}
             {%- endif -%}
@@ -24,8 +29,10 @@
             <h3><a href="{{ url }}">{{ b.settings.titre | default: p.title }}</a></h3>
             <p>{{ b.settings.texte }}</p>
             <div class="tdn-carte__bas">
-              {%- if p and p.id -%}
+              {%- if visible -%}
                 <span>{% if p.price_varies %}À partir de {% endif %}{{ p.price_min | money }}</span>
+              {%- elsif b.settings.prix_texte != blank -%}
+                <span>{{ b.settings.prix_texte }}</span>
               {%- else -%}
                 <span class="tdn-a-remplir">[À REMPLIR] prix</span>
               {%- endif -%}
@@ -50,6 +57,9 @@
       "type": "carte", "name": "Carte produit",
       "settings": [
         { "type": "text", "id": "produit", "label": "Identifiant (handle) du produit" },
+        { "type": "text", "id": "image", "label": "Image si produit en brouillon (fichier du thème)" },
+        { "type": "text", "id": "prix_texte", "label": "Prix affiché si produit en brouillon" },
+        { "type": "text", "id": "lien", "label": "Lien si produit en brouillon" },
         { "type": "text", "id": "age", "label": "Âge" },
         { "type": "text", "id": "surtitre", "label": "Surtitre" },
         { "type": "text", "id": "titre", "label": "Titre (vide = titre du produit)" },

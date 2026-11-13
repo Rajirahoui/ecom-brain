@@ -51,7 +51,7 @@ body{background:var(--tdn-creme)}
 .tdn-hero{background:var(--tdn-ink);color:var(--tdn-creme);overflow:hidden}
 .tdn-hero__grid{display:grid;grid-template-columns:1.02fr .98fr;gap:44px;align-items:center;padding:64px 0 60px;min-height:560px}
 .tdn-hero .tdn-kicker{color:var(--tdn-jaune);letter-spacing:.2em}
-.tdn-hero h1{font-weight:900;font-size:clamp(60px,8.2vw,116px);line-height:.98;letter-spacing:-.055em;margin:0 0 24px}
+.tdn-hero h1{font-weight:900;font-size:clamp(60px,8.2vw,116px);line-height:1.1;letter-spacing:-.055em;margin:0 0 24px}
 .tdn-hero h1 span{display:block}
 .tdn-hero h1 span+span{color:var(--tdn-jaune)}
 .tdn-hero__lead{font-size:clamp(20px,3vw,34px);font-weight:700;line-height:1.2}

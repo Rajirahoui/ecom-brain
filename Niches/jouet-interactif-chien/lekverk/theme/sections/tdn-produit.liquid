@@ -66,7 +66,7 @@
             <input type="checkbox" data-tdn-ajout value="{{ v2.id }}">
             <span class="tdn-ajout__case" aria-hidden="true"></span>
             <span class="tdn-ajout__texte"><strong>{{ s.ajout_titre }}</strong><small>{{ s.ajout_texte }}</small></span>
-            <span class="tdn-ajout__meta"><b>+{{ v2.price | minus: v1.price | money }}</b><span class="tdn-ajout__etat tdn-ajout__etat--non">Ajouter</span><span class="tdn-ajout__etat tdn-ajout__etat--oui">Ajouté</span></span>
+            <span class="tdn-ajout__meta"><b data-tdn-ajout-prix>+{{ v2.price | minus: v1.price | money }}</b><span class="tdn-ajout__etat tdn-ajout__etat--non">Ajouter</span><span class="tdn-ajout__etat tdn-ajout__etat--oui">Ajouté</span></span>
           </label>
         {%- endif -%}
         <button type="submit" class="tdn-acheter"{% unless product.available %} disabled{% endunless %}>{{ s.bouton }}</button>
@@ -100,6 +100,7 @@
         if (r.checked) qte.value = n;
       });
       racine.querySelector('[data-tdn-prix]').textContent = euros(unite);
+      var ap = racine.querySelector('[data-tdn-ajout-prix]'); if (ap) ap.textContent = '+' + euros(prix2 - prix);
     }
     racine.querySelectorAll('input[name="tdn-palier"]').forEach(function (r) { r.addEventListener('change', maj); });
     if (ajout) ajout.addEventListener('change', maj);
