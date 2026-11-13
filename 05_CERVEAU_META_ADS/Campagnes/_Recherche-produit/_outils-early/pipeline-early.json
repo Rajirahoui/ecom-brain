@@ -458,5 +458,6488 @@
       "par": "coach-meta",
       "note": "même produit chez rootrinse.com (note TT) : non vérifié sur Meta, à faire au prochain passage"
     }
+  },
+  {
+    "domaine": "aniloa.com",
+    "produit": "Aniloa — Gamelle orthopédique surélevée (petit chien)",
+    "fiche": "https://aniloa.com/products/aniloa-gamelle-orthopedique-petit-chien",
+    "prix": 32.9,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 101-500 · créée 2026-08-15 → 2026-11-13 · tri activeAds (domaine de a-relire.json, relu comme neuf)",
+    "tt": {
+      "ads": 106,
+      "fiches": 5,
+      "creation": "2026-08-15",
+      "w1": "2026-09-07",
+      "visites": 0,
+      "courbe": [
+        40,
+        52,
+        28,
+        48,
+        23,
+        22,
+        60,
+        82
+      ]
+    },
+    "priorite": "haute",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "lupavo.fr",
+    "produit": "Harnais anti-traction LUPAVO",
+    "fiche": "https://lupavo.fr/products/harnais-anti-traction-lupavo",
+    "prix": 39.9,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée entre J-180 et J-90 (ouvrir b) · ads TT 101-500 · créée 2026-05-17 → 2026-08-14 · tri activeAds (domaine de a-relire.json, relu comme neuf)",
+    "tt": {
+      "ads": 101,
+      "fiches": 5,
+      "creation": "2026-08-09",
+      "w1": "2026-08-17",
+      "visites": 702,
+      "courbe": [
+        34,
+        38,
+        47,
+        70,
+        100,
+        97,
+        101,
+        102
+      ]
+    },
+    "priorite": "haute",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "catchzoomi.com",
+    "produit": "Zoomi 3.0 (jouet pour chat)",
+    "fiche": "https://catchzoomi.com/products/zoomi",
+    "prix": 24.95,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 49-100 · créée 2026-08-15 → 2026-11-13 · tri activeAds (domaine de a-relire.json, relu comme neuf)",
+    "tt": {
+      "ads": 82,
+      "fiches": 1,
+      "creation": "2026-08-20",
+      "w1": "2026-08-31",
+      "visites": 1014,
+      "courbe": [
+        15,
+        15,
+        15,
+        15,
+        23,
+        47,
+        86,
+        80
+      ]
+    },
+    "priorite": "haute",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "catventure.shop",
+    "produit": "Catventure Pop-Up Portable Catio",
+    "fiche": "https://catventure.shop/products/catventure-pop-up-portable-catio",
+    "prix": 64.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 49-100 · créée 2026-08-15 → 2026-11-13 · tri activeAds (domaine de a-relire.json, relu comme neuf)",
+    "tt": {
+      "ads": 52,
+      "fiches": 1,
+      "creation": "2026-10-21",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        36,
+        44,
+        53
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "alfapets.it",
+    "produit": "ALFAPETS™ SteelFlow – Fontana per Gatti 2.2L",
+    "fiche": "https://alfapets.it/products/alfapets%E2%84%A2-steelflow-fontana-per-gatti-2-2l",
+    "prix": 49.9,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée entre J-180 et J-90 (ouvrir b) · ads TT 21-48 · créée 2026-05-17 → 2026-08-14 · tri activeAds (domaine de a-relire.json, relu comme neuf)",
+    "tt": {
+      "ads": 43,
+      "fiches": 3,
+      "creation": "2026-06-20",
+      "w1": "2026-06-29",
+      "visites": 0,
+      "courbe": [
+        4,
+        11,
+        18,
+        28,
+        31,
+        26,
+        28,
+        41
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "clawval.com",
+    "produit": "Clawval Natural Silvervine Dental Sticks",
+    "fiche": "https://clawval.com/products/clawval-natural-silvervine-dental-sticks",
+    "prix": 29.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 21-48 · créée 2026-08-15 → 2026-11-13 · tri activeAds (domaine de a-relire.json, relu comme neuf)",
+    "tt": {
+      "ads": 36,
+      "fiches": 1,
+      "creation": "2026-09-11",
+      "w1": "2026-09-21",
+      "visites": 0,
+      "courbe": [
+        10,
+        11,
+        24,
+        9,
+        7,
+        16,
+        24,
+        36
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "frisca.se",
+    "produit": "FRISCA – diffuseur d'enzymes anti-odeurs + recharges",
+    "fiche": "https://frisca.se/products/frisca-extra-flaskor",
+    "prix": 299,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée entre J-180 et J-90 (ouvrir b) · ads TT 21-48 · créée 2026-05-17 → 2026-08-14 · tri activeAds (domaine de a-relire.json, relu comme neuf)",
+    "tt": {
+      "ads": 35,
+      "fiches": 2,
+      "creation": "2026-07-04",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        8,
+        29,
+        36
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "twardziaki.pl",
+    "produit": "Twardziaki – pluszak dla psa, który niszczy wszystko",
+    "fiche": "https://twardziaki.pl/products/twardziaki-pluszak-dla-psa-ktory-niszczy-wszystko",
+    "prix": 119,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 21-48 · créée 2026-08-15 → 2026-11-13 · tri activeAds (domaine de a-relire.json, relu comme neuf)",
+    "tt": {
+      "ads": 30,
+      "fiches": 1,
+      "creation": "2026-10-16",
+      "w1": "2026-10-12",
+      "visites": 0,
+      "courbe": [
+        16,
+        16,
+        34,
+        43,
+        34
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "furello.se",
+    "produit": "Furello™ Pälsborste - Den smarta lösningen mot löst hundhår",
+    "fiche": "https://furello.se/products/furello-palsborste",
+    "prix": 299,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 21-48 · créée 2026-08-15 → 2026-11-13 · tri activeAds (domaine de a-relire.json, relu comme neuf)",
+    "tt": {
+      "ads": 30,
+      "fiches": 1,
+      "creation": "2026-08-15",
+      "w1": "2026-08-17",
+      "visites": 0,
+      "courbe": [
+        13,
+        16,
+        22,
+        26,
+        26,
+        25,
+        29,
+        30
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "gianttuffroller.com",
+    "produit": "Giant Tuff Roller - 12\" Herding Ball",
+    "fiche": "https://gianttuffroller.com/products/giant-tuff-roller-12-herding-ball",
+    "prix": 44.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 21-48 · créée 2026-08-15 → 2026-11-13 · tri activeAds (domaine de a-relire.json, relu comme neuf)",
+    "tt": {
+      "ads": 27,
+      "fiches": 1,
+      "creation": "2026-08-26",
+      "w1": "2026-09-28",
+      "visites": 0,
+      "courbe": [
+        11,
+        13,
+        10,
+        0,
+        12,
+        25,
+        27
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "tryauvira.shop",
+    "produit": "LED Finger Flashlight Gloves",
+    "fiche": "https://tryauvira.shop/products/led-finger-flashlight-gloves",
+    "prix": 44.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée entre J-180 et J-90 (ouvrir b) · ads TT 21-48 · créée 2026-05-17 → 2026-08-14 · tri activeAds",
+    "tt": {
+      "ads": 23,
+      "fiches": 4,
+      "creation": "2026-06-17",
+      "w1": "2026-10-05",
+      "visites": 0,
+      "courbe": [
+        8,
+        11,
+        5,
+        6,
+        3,
+        16
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "houndsandwaves.co.uk",
+    "produit": "Dog Drying Robe (peignoir de séchage pour chien, fonctionnel)",
+    "fiche": "https://houndsandwaves.co.uk/products/dog-drying-robe",
+    "prix": 27.7,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée entre J-180 et J-90 (ouvrir b) · ads TT 21-48 · créée 2026-05-17 → 2026-08-14 · tri activeAds (domaine de a-relire.json, relu comme neuf)",
+    "tt": {
+      "ads": 23,
+      "fiches": 3,
+      "creation": "2026-07-14",
+      "w1": "2026-09-21",
+      "visites": 0,
+      "courbe": [
+        4,
+        8,
+        14,
+        14,
+        17,
+        31,
+        22,
+        22
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "zampavia.com",
+    "produit": "Koniec z ciąganiem: szelki dla psa",
+    "fiche": "https://zampavia.com/products/szelki-anty-ciagniecie",
+    "prix": 39.72,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 21-48 · créée 2026-08-15 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 22,
+      "fiches": 4,
+      "creation": "2026-11-01",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        17,
+        20
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "tryarleo.com",
+    "produit": "Arleo Natural Silvervine Cat Sticks - Attracts More Than 95% Of The Cats To Chew and Scratch",
+    "fiche": "https://tryarleo.com/products/arleo-natural-silvervine-cat-sticks",
+    "prix": 29,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 21-48 · créée 2026-08-15 → 2026-11-13 · tri activeAds (domaine de a-relire.json, relu comme neuf)",
+    "tt": {
+      "ads": 21,
+      "fiches": 1,
+      "creation": "2026-10-22",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        74,
+        124,
+        138
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "truffe-et-ronron.fr",
+    "produit": "Truffe & Ronron™ Orthopedic Bowl — Small Dogs",
+    "fiche": "https://truffe-et-ronron.fr/products/orthopedic-feeding-bowl-small-dogs",
+    "prix": 37.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 21-48 · créée 2026-08-15 → 2026-11-13 · tri activeAds (domaine de a-relire.json, relu comme neuf)",
+    "tt": {
+      "ads": 21,
+      "fiches": 5,
+      "creation": "2026-08-28",
+      "w1": "2026-09-21",
+      "visites": 0,
+      "courbe": [
+        3,
+        13,
+        36,
+        40,
+        11,
+        18,
+        2,
+        16
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "velnixmalta.com",
+    "produit": "Adjustable Back Stretcher",
+    "fiche": "https://velnixmalta.com/products/glowlift-facial-neck-massager",
+    "prix": 29.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée entre J-180 et J-90 (ouvrir b) · ads TT 11-20 · créée 2026-05-17 → 2026-08-14 · tri activeAds",
+    "tt": {
+      "ads": 20,
+      "fiches": 1,
+      "creation": "2026-06-30",
+      "w1": "2026-07-20",
+      "visites": 0,
+      "courbe": [
+        3,
+        0,
+        0,
+        17,
+        0,
+        5,
+        0,
+        17
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "navarii.es",
+    "produit": "Asta de Ciervo Partida",
+    "fiche": "https://navarii.es/products/adc",
+    "prix": 29,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 11-20 · créée 2026-08-15 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 18,
+      "fiches": 1,
+      "creation": "2026-10-14",
+      "w1": "2026-11-09",
+      "visites": 0,
+      "courbe": [
+        13
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "carrepets.com",
+    "produit": "Carré — Luxury Pet Carrier",
+    "fiche": "https://carrepets.com/products/carre-luxury-pet-carrier",
+    "prix": 99.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 11-20 · créée 2026-08-15 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 18,
+      "fiches": 1,
+      "creation": "2026-09-06",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        18,
+        2,
+        3,
+        11
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "brawlcat.nl",
+    "produit": "BRAWLCAT™ – Speelmouw om met je kat te stoeien",
+    "fiche": "https://brawlcat.nl/products/brawlcat",
+    "prix": 39.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 11-20 · créée 2026-08-15 → 2026-11-13 · tri activeAds (domaine de a-relire.json, relu comme neuf)",
+    "tt": {
+      "ads": 17,
+      "fiches": 1,
+      "creation": "2026-08-19",
+      "w1": "2026-09-21",
+      "visites": 0,
+      "courbe": [
+        3,
+        3,
+        4,
+        1,
+        3,
+        7,
+        8,
+        11
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "wagworthy.co.uk",
+    "produit": "The Wag Dock V2 - Now with ISOFIX Security",
+    "fiche": "https://wagworthy.co.uk/products/the-wag-dock",
+    "prix": 125,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée entre J-180 et J-90 (ouvrir b) · ads TT 11-20 · créée 2026-05-17 → 2026-08-14 · tri activeAds (domaine de a-relire.json, relu comme neuf)",
+    "tt": {
+      "ads": 15,
+      "fiches": 1,
+      "creation": "2026-06-09",
+      "w1": "2026-10-12",
+      "visites": 604,
+      "courbe": [
+        6,
+        6,
+        13,
+        17,
+        14
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "byexovella.com",
+    "produit": "Brosse Exovella – Retirez les poils morts sans douleur",
+    "fiche": "https://byexovella.com/products/deshedding-brush",
+    "prix": 34.9,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée entre J-180 et J-90 (ouvrir b) · ads TT 11-20 · créée 2026-05-17 → 2026-08-14 · tri activeAds",
+    "tt": {
+      "ads": 15,
+      "fiches": 4,
+      "creation": "2026-06-01",
+      "w1": "2026-09-14",
+      "visites": 0,
+      "courbe": [
+        5,
+        9,
+        11,
+        4,
+        11,
+        0,
+        3,
+        14
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "nailo.fr",
+    "produit": "Meuleuse à griffes",
+    "fiche": "https://nailo.fr/products/meuleuse-a-griffes",
+    "prix": 44.9,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 11-20 · créée 2026-08-15 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 14,
+      "fiches": 1,
+      "creation": "2026-09-07",
+      "w1": "2026-11-09",
+      "visites": 0,
+      "courbe": [
+        11
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "mjaucompany.com",
+    "produit": "Tannkos – tannpleie-plysj for katter",
+    "fiche": "https://mjaucompany.com/products/tannkos",
+    "prix": 299,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 11-20 · créée 2026-08-15 → 2026-11-13 · tri activeAds (domaine de a-relire.json, relu comme neuf)",
+    "tt": {
+      "ads": 13,
+      "fiches": 1,
+      "creation": "2026-09-29",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        16,
+        14
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "tryroamstead.com",
+    "produit": "Roamstead™ GPS Wireless Fence Collar",
+    "fiche": "https://tryroamstead.com/products/roamstead-gps-wireless-fence-collar",
+    "prix": 219.95,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 11-20 · créée 2026-08-15 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 12,
+      "fiches": 1,
+      "creation": "2026-09-29",
+      "w1": "2026-11-09",
+      "visites": 0,
+      "courbe": [
+        0,
+        10
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "nightvisionstore.se",
+    "produit": "NightVision Pro (produit à identifier sur la fiche)",
+    "fiche": "https://nightvisionstore.se/products/nightvision-pro",
+    "prix": 349,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 11-20 · créée 2026-08-15 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 11,
+      "fiches": 1,
+      "creation": "2026-10-20",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        12,
+        0,
+        6,
+        11
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "snugoods.com",
+    "produit": "Slow-Feed Dog Bowl Anti-Splash Water & Food Bowl",
+    "fiche": "https://snugoods.com/products/slow-feed-dog-bowl-anti-splash-water-food-bowl",
+    "prix": 29.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 11-20 · créée 2026-08-15 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 11,
+      "fiches": 1,
+      "creation": "2026-10-28",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        3,
+        6
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "pawandplushofficial.com",
+    "produit": "pawandplush - Couch Cover",
+    "fiche": "https://pawandplushofficial.com/products/paw-and-plush-couch-cover",
+    "prix": 59.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 11-20 · créée 2026-08-15 → 2026-11-13 · tri activeAds (domaine de a-relire.json, relu comme neuf)",
+    "tt": {
+      "ads": 11,
+      "fiches": 1,
+      "creation": "2026-09-01",
+      "w1": "2026-09-07",
+      "visites": 0,
+      "courbe": [
+        8,
+        8,
+        13,
+        13,
+        10,
+        12,
+        14,
+        11
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "earbox.store",
+    "produit": "earplugs",
+    "fiche": "https://earbox.store/products/furry-friend%E2%84%A2-hoodie-copy",
+    "prix": 50,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 6-10 · créée 2026-08-15 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 10,
+      "fiches": 1,
+      "creation": "2026-09-05",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        10,
+        10
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "lomitoactivo.store",
+    "produit": "La CazaBola",
+    "fiche": "https://lomitoactivo.store/products/cazabola",
+    "prix": 899,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 6-10 · créée 2026-08-15 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 9,
+      "fiches": 1,
+      "creation": "2026-10-11",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        6,
+        8,
+        10
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "kind-origins.com",
+    "produit": "Kind Origins™ — Fontaine à eau filtrée en acier inoxydable",
+    "fiche": "https://kind-origins.com/products/une-eau-plus-propre-sans-effort-pour-un-chat-qui-boit-enfin-comme-il-aime",
+    "prix": 69,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 6-10 · créée 2026-08-15 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 9,
+      "fiches": 5,
+      "creation": "2026-09-27",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        8,
+        1,
+        0,
+        4
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "fellopia.de",
+    "produit": "HugSling – Ergonomische Hunde-Tragetasche",
+    "fiche": "https://fellopia.de/products/hugsling",
+    "prix": 44.9,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 6-10 · créée 2026-08-15 → 2026-11-13 · tri activeAds (domaine de a-relire.json, relu comme neuf)",
+    "tt": {
+      "ads": 9,
+      "fiches": 4,
+      "creation": "2026-08-31",
+      "w1": "2026-09-07",
+      "visites": 0,
+      "courbe": [
+        2,
+        5,
+        6,
+        6,
+        5,
+        6,
+        10,
+        10
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "buenacompra.cl",
+    "produit": "HAPPYDOG - Botella de agua y bebedero 2 en 1 para perros - 285 ml de acero inoxidable - Tu perro no tomará mas agua de la calle",
+    "fiche": "https://buenacompra.cl/products/botella-agua-2en1-acero-inoxidable-perros",
+    "prix": 26990,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée entre J-180 et J-90 (ouvrir b) · ads TT 6-10 · créée 2026-05-17 → 2026-08-14 · tri activeAds",
+    "tt": {
+      "ads": 9,
+      "fiches": 4,
+      "creation": "2026-07-18",
+      "w1": "2026-09-07",
+      "visites": 0,
+      "courbe": [
+        3,
+        4,
+        5,
+        2,
+        1,
+        2,
+        0,
+        6
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "lespattesblanches.com",
+    "produit": "Brosse Sublim'Poils",
+    "fiche": "https://lespattesblanches.com/products/brosse-sous-poil-douce-mue",
+    "prix": 22.95,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée entre J-180 et J-90 (ouvrir b) · ads TT 6-10 · créée 2026-05-17 → 2026-08-14 · tri activeAds",
+    "tt": {
+      "ads": 9,
+      "fiches": 3,
+      "creation": "2026-07-12",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        7,
+        2,
+        0,
+        6
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "woofmiao.com",
+    "produit": "Peluche Calmante per Cani con Battito Cardiaco – Compagno Anti-Stress",
+    "fiche": "https://woofmiao.com/products/peluche-calmante-per-cani-con-battito-cardiaco-compagno-anti-stress",
+    "prix": 39.9,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée entre J-180 et J-90 (ouvrir b) · ads TT 6-10 · créée 2026-05-17 → 2026-08-14 · tri activeAds",
+    "tt": {
+      "ads": 9,
+      "fiches": 4,
+      "creation": "2026-08-12",
+      "w1": "2026-08-24",
+      "visites": 0,
+      "courbe": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        8
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "koolpets.co",
+    "produit": "Silvervine dental chew sticks for cats",
+    "fiche": "https://koolpets.co/products/silvervine-dental-chew-sticks-for-cats",
+    "prix": 44,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée entre J-180 et J-90 (ouvrir b) · ads TT 6-10 · créée 2026-05-17 → 2026-08-14 · tri activeAds (domaine de a-relire.json, relu comme neuf)",
+    "tt": {
+      "ads": 8,
+      "fiches": 2,
+      "creation": "2026-08-05",
+      "w1": "2026-08-17",
+      "visites": 0,
+      "courbe": [
+        0,
+        0,
+        11,
+        53,
+        80,
+        11,
+        7,
+        8
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "ravelluno.com",
+    "produit": "Fur-Lift Pet Hair Glove + Self-Warming Pet Mat (3 fiches)",
+    "fiche": "https://ravelluno.com/products/self-warming-pet-mat",
+    "prix": 39.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 6-10 · créée 2026-08-15 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 7,
+      "fiches": 3,
+      "creation": "2026-10-11",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        4,
+        6
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "purechew.dk",
+    "produit": "PureChew tyggelegetøj",
+    "fiche": "https://purechew.dk/products/purechew-tyggelegetoej",
+    "prix": 499,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 6-10 · créée 2026-08-15 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 7,
+      "fiches": 1,
+      "creation": "2026-10-20",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        6,
+        7,
+        7
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "luvadom.com",
+    "produit": "Szelki przeciw ciągnięciu Luvadom",
+    "fiche": "https://luvadom.com/products/szelki-przeciw-ciagnieciu",
+    "prix": 64.75,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 6-10 · créée 2026-08-15 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 6,
+      "fiches": 1,
+      "creation": "2026-10-28",
+      "w1": "2026-11-09",
+      "visites": 0,
+      "courbe": [
+        1,
+        4
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "withers.dog",
+    "produit": "WITHERS No-Pull Harness",
+    "fiche": "https://withers.dog/products/withers-no-pull-harness",
+    "prix": 39,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 6-10 · créée 2026-08-15 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 6,
+      "fiches": 4,
+      "creation": "2026-09-01",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        1,
+        9,
+        13
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "tapapaw.com",
+    "produit": "Almohadilla higiénica para animales",
+    "fiche": "https://tapapaw.com/products/tapapaw-pup-pad",
+    "prix": 39.95,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 6-10 · créée 2026-08-15 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 6,
+      "fiches": 1,
+      "creation": "2026-10-30",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        3,
+        6
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "detodountoles.myshopify.com",
+    "produit": "Bebedero portátil para mascotas",
+    "fiche": "https://detodountoles.myshopify.com/products/bebedero-portatil-para-mascotas",
+    "prix": 59900,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 6-10 · créée 2026-08-15 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 6,
+      "fiches": 2,
+      "creation": "2026-10-17",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        11,
+        7,
+        6,
+        7
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "flauschherz.de",
+    "produit": "Flauschherz Wärme-Pad",
+    "fiche": "https://flauschherz.de/products/flauschherz-warme-pad",
+    "prix": 89,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 6-10 · créée 2026-08-15 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 6,
+      "fiches": 2,
+      "creation": "2026-11-01",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        7,
+        10
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "vitaluxshop.es",
+    "produit": "VITALUX™ Cepillo Eléctrico de Limpieza 5 en 1",
+    "fiche": "https://vitaluxshop.es/products/vitalux",
+    "prix": 32.97,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 6-10 · créée 2026-08-15 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 6,
+      "fiches": 1,
+      "creation": "2026-09-26",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        5,
+        1,
+        5
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "revirka.com",
+    "produit": "Revirka Instinktkurv | Et naturlig revir for innekatten – utviklet med utgangspunkt i forskning",
+    "fiche": "https://revirka.com/products/revirka-instinktkurv-et-naturlig-revir-for-innekatten-utviklet-med-utgangspunkt-i-forskning",
+    "prix": 499,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 6-10 · créée 2026-08-15 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 6,
+      "fiches": 1,
+      "creation": "2026-10-26",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        4,
+        3,
+        5
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "pupcruiseco.com",
+    "produit": "The PupCruise Comfort Mattress",
+    "fiche": "https://pupcruiseco.com/products/pupcruise-bed",
+    "prix": 99.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 6-10 · créée 2026-08-15 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 6,
+      "fiches": 2,
+      "creation": "2026-09-15",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        6,
+        6
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "rinopaws.shop",
+    "produit": "Guanti Rimuovi Peli per Cani e Gatti – Doppia Faccia Antistatica",
+    "fiche": "https://rinopaws.shop/products/guanti-per-toelettatura-antistatici-a-doppia-faccia",
+    "prix": 28.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée entre J-180 et J-90 (ouvrir b) · ads TT 6-10 · créée 2026-05-17 → 2026-08-14 · tri activeAds",
+    "tt": {
+      "ads": 6,
+      "fiches": 1,
+      "creation": "2026-07-28",
+      "w1": "2026-08-17",
+      "visites": 0,
+      "courbe": [
+        2,
+        3,
+        6,
+        5,
+        0,
+        0,
+        5,
+        6
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "enliy.shop",
+    "produit": "Wiederverwendbarer Tierhaarentferner",
+    "fiche": "https://enliy.shop/products/tierhaarentferner",
+    "prix": 19.95,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée entre J-180 et J-90 (ouvrir b) · ads TT 6-10 · créée 2026-05-17 → 2026-08-14 · tri activeAds",
+    "tt": {
+      "ads": 6,
+      "fiches": 0,
+      "creation": "2026-07-18",
+      "w1": "2026-08-17",
+      "visites": 0,
+      "courbe": [
+        0,
+        6,
+        7,
+        10,
+        2,
+        1,
+        3,
+        6
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "nestria.shop",
+    "produit": "Emotional Support Blanket",
+    "fiche": "https://nestria.shop/products/emotional-support-blanket",
+    "prix": 34.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 3-5 · créée 2026-08-15 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 5,
+      "fiches": 1,
+      "creation": "2026-10-07",
+      "w1": "2026-11-09",
+      "visites": 0,
+      "courbe": [
+        2,
+        1,
+        2,
+        4
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "pattesereine.com",
+    "produit": "Igloo pour chat en forme de sapin de Noël, doux et chaud",
+    "fiche": "https://pattesereine.com/products/igloo-pour-chat-en-forme-de-sapin-de-noel-doux-et-chaud",
+    "prix": 34.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 3-5 · créée 2026-08-15 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 5,
+      "fiches": 5,
+      "creation": "2026-09-19",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        5,
+        5
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "skyloi.com",
+    "produit": "Skyloi Arnés Anti-jalón",
+    "fiche": "https://skyloi.com/products/skyloi-correa-anti-tirones",
+    "prix": 799,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée entre J-180 et J-90 (ouvrir b) · ads TT 3-5 · créée 2026-05-17 → 2026-08-14 · tri activeAds",
+    "tt": {
+      "ads": 5,
+      "fiches": 2,
+      "creation": "2026-07-09",
+      "w1": "2026-08-10",
+      "visites": 0,
+      "courbe": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        5
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "mellowhaven.it",
+    "produit": "Dispositivo Automatico Neutralizza Odori per Lettiera",
+    "fiche": "https://mellowhaven.it/products/dispositivo-automatico-neutralizza-odori-per-lettiera",
+    "prix": 19.9,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée entre J-180 et J-90 (ouvrir b) · ads TT 3-5 · créée 2026-05-17 → 2026-08-14 · tri activeAds",
+    "tt": {
+      "ads": 5,
+      "fiches": 1,
+      "creation": "2026-05-29",
+      "w1": "2026-06-29",
+      "visites": 0,
+      "courbe": [
+        2,
+        3,
+        1,
+        2,
+        2,
+        2,
+        4,
+        4
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "kulita.ph",
+    "produit": "The Walking Kit (kit de promenade chien, à identifier)",
+    "fiche": "https://kulita.ph/products/the-walking-kit",
+    "prix": 2295,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée entre J-180 et J-90 (ouvrir b) · ads TT 3-5 · créée 2026-05-17 → 2026-08-14 · tri activeAds",
+    "tt": {
+      "ads": 5,
+      "fiches": 4,
+      "creation": "2026-05-20",
+      "w1": "2026-07-13",
+      "visites": 0,
+      "courbe": [
+        2,
+        5,
+        7,
+        9,
+        5,
+        4,
+        4,
+        5
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "klotrimmern.se",
+    "produit": "Klotrimmern™ - Tyst & Säker",
+    "fiche": "https://klotrimmern.se/products/klotrimmern%E2%84%A2-tyst-saker",
+    "prix": 449,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée entre J-180 et J-90 (ouvrir b) · ads TT 3-5 · créée 2026-05-17 → 2026-08-14 · tri activeAds",
+    "tt": {
+      "ads": 5,
+      "fiches": 2,
+      "creation": "2026-05-18",
+      "w1": "2026-07-20",
+      "visites": 0,
+      "courbe": [
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "rockyandmates.com",
+    "produit": "Easy Walk Bundle",
+    "fiche": "https://rockyandmates.com/products/easy-walk-bundle",
+    "prix": 89,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 3-5 · créée 2026-08-15 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 4,
+      "fiches": 4,
+      "creation": "2026-09-10",
+      "w1": "2026-09-21",
+      "visites": 0,
+      "courbe": [
+        24,
+        25,
+        25,
+        11,
+        0,
+        1,
+        3,
+        4
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "fauneto.com",
+    "produit": "Dog Ear Muffs for Noise Protection",
+    "fiche": "https://fauneto.com/products/dog-ear-muffs-for-noise-protection",
+    "prix": 29.9,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 3-5 · créée 2026-08-15 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 4,
+      "fiches": 3,
+      "creation": "2026-09-19",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        7,
+        8,
+        3,
+        8
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "baffolo.com",
+    "produit": "Miaovolo  Set Gioco Interattivo per Gatti con 5 Uccellini a Ventosa",
+    "fiche": "https://baffolo.com/products/miaovolo-com-set-gioco-interattivo-per-gatti-con-5-uccellini-a-ventosa",
+    "prix": 29.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 3-5 · créée 2026-08-15 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 4,
+      "fiches": 1,
+      "creation": "2026-10-07",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        3,
+        1
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "cieplalapa.pl",
+    "produit": "Ciepła Łapa – podgrzewana miska na wodę dla psa i kota z termostatem",
+    "fiche": "https://cieplalapa.pl/products/ciepla-lapa-podgrzewana-miska-na-wode-dla-psa-i-kota-z-termostatem",
+    "prix": 197,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 3-5 · créée 2026-08-15 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 4,
+      "fiches": 1,
+      "creation": "2026-10-21",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        4,
+        4
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "pupflow.com.au",
+    "produit": "PupFlow™ Premium Fountain 7L",
+    "fiche": "https://pupflow.com.au/products/premium-fountain",
+    "prix": 176.9,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 3-5 · créée 2026-08-15 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 4,
+      "fiches": 5,
+      "creation": "2026-10-14",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        12,
+        2,
+        4
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "overlum.com",
+    "produit": "PottyGo™ DryShield Empapador para Orina",
+    "fiche": "https://overlum.com/products/overlum",
+    "prix": 999,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 3-5 · créée 2026-08-15 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 4,
+      "fiches": 3,
+      "creation": "2026-10-09",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        4,
+        2,
+        4
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "19q9pu-fw.myshopify.com",
+    "produit": "KODRIVE™ (produit à identifier)",
+    "fiche": "https://19q9pu-fw.myshopify.com/products/kodrivetm",
+    "prix": 39.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 3-5 · créée 2026-08-15 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 4,
+      "fiches": 1,
+      "creation": "2026-09-14",
+      "w1": "2026-09-14",
+      "visites": 0,
+      "courbe": [
+        6,
+        6,
+        6,
+        6,
+        5,
+        0,
+        1,
+        1
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "chaoolor.com",
+    "produit": "CHAO OLOR PETS™ Nebulizador enzimático",
+    "fiche": "https://chaoolor.com/products/petmizer-enzyme-fogger",
+    "prix": 42990,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 3-5 · créée 2026-08-15 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 4,
+      "fiches": 4,
+      "creation": "2026-09-11",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        7,
+        7,
+        4
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "olijuli.com",
+    "produit": "Mochila MichiGo – Lleva a tu Gato Contigo",
+    "fiche": "https://olijuli.com/products/michigo",
+    "prix": 14990,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 3-5 · créée 2026-08-15 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 4,
+      "fiches": 5,
+      "creation": "2026-10-12",
+      "w1": "2026-11-09",
+      "visites": 0,
+      "courbe": [
+        2,
+        4
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "likirishop.com",
+    "produit": "Orthopädischer Futternapf für Katzen und Hunde",
+    "fiche": "https://likirishop.com/products/gamelle-inclinee",
+    "prix": 29.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 3-5 · créée 2026-08-15 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 4,
+      "fiches": 3,
+      "creation": "2026-08-27",
+      "w1": "2026-09-14",
+      "visites": 0,
+      "courbe": [
+        2,
+        8,
+        7,
+        2,
+        0,
+        0,
+        1,
+        2
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "getkorvina.com",
+    "produit": "EnzyMist (diffuseur d'enzymes anti-odeurs, best-seller TT = recharges)",
+    "fiche": "https://getkorvina.com/products/enzymist-refill-vials-4-pack",
+    "prix": 20,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée entre J-180 et J-90 (ouvrir b) · ads TT 3-5 · créée 2026-05-17 → 2026-08-14 · tri activeAds",
+    "tt": {
+      "ads": 4,
+      "fiches": 5,
+      "creation": "2026-07-12",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        4,
+        2,
+        1,
+        4
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "shoppawcraze.com",
+    "produit": "Mesh Pet Grooming Support Hammock",
+    "fiche": "https://shoppawcraze.com/products/mesh-pet-grooming-support-hammock",
+    "prix": 59.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée entre J-180 et J-90 (ouvrir b) · ads TT 3-5 · créée 2026-05-17 → 2026-08-14 · tri activeAds",
+    "tt": {
+      "ads": 4,
+      "fiches": 4,
+      "creation": "2026-06-19",
+      "w1": "2026-07-20",
+      "visites": 0,
+      "courbe": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        3,
+        4
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "petheaven.cl",
+    "produit": "Cat nest | Su rincón para rascar, descansar y sentirse seguro",
+    "fiche": "https://petheaven.cl/products/cat-nest-su-rincon-para-rascar-descansar-y-sentirse-seguro",
+    "prix": 40990,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée entre J-180 et J-90 (ouvrir b) · ads TT 3-5 · créée 2026-05-17 → 2026-08-14 · tri activeAds",
+    "tt": {
+      "ads": 4,
+      "fiches": 1,
+      "creation": "2026-05-19",
+      "w1": "2026-08-31",
+      "visites": 0,
+      "courbe": [
+        6,
+        10,
+        11,
+        10,
+        6,
+        4,
+        4,
+        4
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "petopiaonlinestores.com",
+    "produit": "Pet Cooling Mat – Advanced 3-Layer Ice Silk Cooling Pad",
+    "fiche": "https://petopiaonlinestores.com/products/pet-cooling-mat-advanced-3-layer-ice-silk-cooling-pad",
+    "prix": 19.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée entre J-180 et J-90 (ouvrir b) · ads TT 3-5 · créée 2026-05-17 → 2026-08-14 · tri activeAds",
+    "tt": {
+      "ads": 4,
+      "fiches": 2,
+      "creation": "2026-07-09",
+      "w1": "2026-11-09",
+      "visites": 0,
+      "courbe": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        4
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "luckytails.it",
+    "produit": "NESTA™️| Cuccia premium in rattan per gatti",
+    "fiche": "https://luckytails.it/products/nesta%E2%84%A2%EF%B8%8F-cuccia-premium-in-rattan-per-gatti",
+    "prix": 29.9,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée entre J-180 et J-90 (ouvrir b) · ads TT 3-5 · créée 2026-05-17 → 2026-08-14 · tri activeAds",
+    "tt": {
+      "ads": 4,
+      "fiches": 4,
+      "creation": "2026-07-04",
+      "w1": "2026-07-13",
+      "visites": 0,
+      "courbe": [
+        7,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        4
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "rovera.co.za",
+    "produit": "Rovera™ Rigid Back Seat Extender & Heavy-Duty Pet Protection Cover",
+    "fiche": "https://rovera.co.za/products/rovera-rigid-back-seat-extender",
+    "prix": 1999,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée entre J-180 et J-90 (ouvrir b) · ads TT 3-5 · créée 2026-05-17 → 2026-08-14 · tri activeAds",
+    "tt": {
+      "ads": 4,
+      "fiches": 1,
+      "creation": "2026-06-10",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        2,
+        2,
+        3,
+        4
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "flashdakes.shop",
+    "produit": "FlashDake™ Cuddle Buddy",
+    "fiche": "https://flashdakes.shop/products/cuddle-buddy",
+    "prix": 89.95,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée entre J-180 et J-90 (ouvrir b) · ads TT 3-5 · créée 2026-05-17 → 2026-08-14 · tri activeAds",
+    "tt": {
+      "ads": 4,
+      "fiches": 5,
+      "creation": "2026-08-06",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        4,
+        4
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "tryzovelle.com",
+    "produit": "FreshPaw™ - Triple Mist Sprayer for Pet Odor Relief",
+    "fiche": "https://tryzovelle.com/products/freshpaw",
+    "prix": 45,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée entre J-180 et J-90 (ouvrir b) · ads TT 3-5 · créée 2026-05-17 → 2026-08-14 · tri activeAds",
+    "tt": {
+      "ads": 4,
+      "fiches": 0,
+      "creation": "2026-06-29",
+      "w1": "2026-07-06",
+      "visites": 0,
+      "courbe": [
+        2,
+        6,
+        0,
+        4,
+        0,
+        0,
+        0,
+        7
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "mancspajti.com",
+    "produit": "MancsPajti™ - Elektromos Mancstisztító és Mancsápoló",
+    "fiche": "https://mancspajti.com/products/mancspajti%E2%84%A2-elektromos-mancstisztito-es-mancsapolo",
+    "prix": 9990,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 3-5 · créée 2026-08-15 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 3,
+      "fiches": 1,
+      "creation": "2026-09-29",
+      "w1": "2026-10-05",
+      "visites": 0,
+      "courbe": [
+        6,
+        0,
+        0,
+        0,
+        3,
+        4
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "ezerjo.store",
+    "produit": "Csendes Háziállat Ápoló Porszívó Készlet",
+    "fiche": "https://ezerjo.store/products/csendes-haziallat-apolo-porszivo-keszlet",
+    "prix": 30890,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 3-5 · créée 2026-08-15 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 3,
+      "fiches": 1,
+      "creation": "2026-10-28",
+      "w1": null,
+      "visites": 0,
+      "courbe": [
+        2,
+        1,
+        2
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "thetailnco.com",
+    "produit": "Automatic Self-Cleaning Cat Litter Box",
+    "fiche": "https://thetailnco.com/products/self-cleaning-cat-litter-sandbox",
+    "prix": 199.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 3-5 · créée 2026-08-15 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 3,
+      "fiches": 5,
+      "creation": "2026-08-17",
+      "w1": "2026-08-31",
+      "visites": 127,
+      "courbe": [
+        4,
+        5,
+        4,
+        2,
+        4,
+        1,
+        0,
+        2
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "vychajda.cz",
+    "produit": "Rámeček s otiskem tlapky pro psa – památka na mazlíčka",
+    "fiche": "https://vychajda.cz/products/r-me-ek-s-otiskem-um-ku-a-tlapky-pro-psa-pam-tka-na-mazl-ka",
+    "prix": 890,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 3-5 · créée 2026-08-15 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 3,
+      "fiches": 1,
+      "creation": "2026-10-25",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        3,
+        3
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "deansy.myshopify.com",
+    "produit": "Hanging Cat Bed - Breathable Open-Woven Rattan Wall-Mounted Pet Hammock with Soft Cushion",
+    "fiche": "https://deansy.myshopify.com/products/hanging-cat-bed-breathable-open-woven-rattan-wall-mounted-pet-hammock-with-soft-cushion",
+    "prix": 34.98,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 3-5 · créée 2026-08-15 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 3,
+      "fiches": 2,
+      "creation": "2026-08-19",
+      "w1": "2026-10-12",
+      "visites": 0,
+      "courbe": [
+        6,
+        4,
+        0,
+        0,
+        1
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "copilotpups.com",
+    "produit": "3-in-1 Water & Food Bottle",
+    "fiche": "https://copilotpups.com/products/3-in-1-water-food-bottle",
+    "prix": 15.74,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 3-5 · créée 2026-08-15 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 3,
+      "fiches": 2,
+      "creation": "2026-10-15",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        5,
+        4
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "tiendaposta.com.ar",
+    "produit": "Bolsa Transportadora de Mascotas",
+    "fiche": "https://tiendaposta.com.ar/products/bolsa-transportadora-de-mascotas",
+    "prix": 44900,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 3-5 · créée 2026-08-15 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 3,
+      "fiches": 2,
+      "creation": "2026-09-02",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        2,
+        3,
+        3,
+        6
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "nekoparis.shop",
+    "produit": "NekoParis™ — Panier Instinct, le Panier Tressé 4-en-1 pour Chat d'Intérieur",
+    "fiche": "https://nekoparis.shop/products/circuit_accordeon",
+    "prix": 39.95,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée entre J-180 et J-90 (ouvrir b) · ads TT 3-5 · créée 2026-05-17 → 2026-08-14 · tri activeAds",
+    "tt": {
+      "ads": 3,
+      "fiches": 1,
+      "creation": "2026-07-13",
+      "w1": "2026-08-31",
+      "visites": 0,
+      "courbe": [
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "herdgy.com",
+    "produit": "Gel Motorcycle Cushion Seat",
+    "fiche": "https://herdgy.com/products/gel-motorcycle-cushion-seat",
+    "prix": 64,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée entre J-180 et J-90 (ouvrir b) · ads TT 3-5 · créée 2026-05-17 → 2026-08-14 · tri activeAds",
+    "tt": {
+      "ads": 3,
+      "fiches": 2,
+      "creation": "2026-07-01",
+      "w1": "2026-08-17",
+      "visites": 0,
+      "courbe": [
+        1,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "novapaw.co.uk",
+    "produit": "3-in-1 Insulated Dog Water Bottle",
+    "fiche": "https://novapaw.co.uk/products/3-in-1-insulated-dog-water-bottle-32-oz-travel-bottle",
+    "prix": 44.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée entre J-180 et J-90 (ouvrir b) · ads TT 3-5 · créée 2026-05-17 → 2026-08-14 · tri activeAds",
+    "tt": {
+      "ads": 3,
+      "fiches": 1,
+      "creation": "2026-06-16",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:14:13+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "africmall.com",
+    "produit": "Sac à Dos Imperméable - UrbanShield™",
+    "fiche": "https://africmall.com/products/urbanshield%E2%84%A2-sac-a-dos-impermeable",
+    "prix": 16000,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-08-15 → 2026-09-06 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 4,
+      "creation": "2026-09-03",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        2,
+        4,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "pfotenruhe-shop.de",
+    "produit": "Pfotenruhe 4-in-1 Pfotenpflege – Leiser Pfotentrimmer & Krallenschleifer für Hunde",
+    "fiche": "https://pfotenruhe-shop.de/products/pfotenruhe-4-in-1",
+    "prix": 69.95,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-08-15 → 2026-09-06 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 5,
+      "creation": "2026-09-02",
+      "w1": "2026-10-12",
+      "visites": 4135,
+      "courbe": [
+        4,
+        5,
+        1,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "vovena.se",
+    "produit": "Vovena™ Ergonomisk 15° Matskål",
+    "fiche": "https://vovena.se/products/vovena",
+    "prix": 399,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-08-15 → 2026-09-06 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 3,
+      "creation": "2026-08-31",
+      "w1": "2026-08-31",
+      "visites": 0,
+      "courbe": [
+        3,
+        0,
+        0,
+        24,
+        0,
+        4,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "venzita.com",
+    "produit": "The Cat Fountain™ Health Bundle - Wireless (fontaine sans fil pour chat)",
+    "fiche": "https://venzita.com/products/the-cat-fountain™-health-bundle-wireless",
+    "prix": 119.0,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-08-15 → 2026-09-06 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 4,
+      "creation": "2026-09-05",
+      "w1": "2026-10-05",
+      "visites": 0,
+      "courbe": [
+        6,
+        10,
+        5,
+        0,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "becwar.myshopify.com",
+    "produit": "Hanging Cat Bed - Breathable Open-Woven Rattan Wall-Mounted Pet Hammock with Soft Cushion",
+    "fiche": "https://becwar.myshopify.com/products/hanging-cat-bed-breathable-open-woven-rattan-wall-mounted-pet-hammock-with-soft-cushion",
+    "prix": 34.98,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-08-15 → 2026-09-06 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 2,
+      "creation": "2026-08-19",
+      "w1": "2026-10-12",
+      "visites": 0,
+      "courbe": [
+        6,
+        6,
+        4,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "pofipet.com",
+    "produit": "Pofipet Kıtık Açıcı Tarak — Kedi & Köpek Tüy Toplama Tarağı",
+    "fiche": "https://pofipet.com/products/kitik-acici-tarak-kedi-kopek-tuy-toplama-taragi",
+    "prix": 699.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-08-15 → 2026-09-06 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-09-06",
+      "w1": "2026-09-07",
+      "visites": 0,
+      "courbe": [
+        2,
+        2,
+        2,
+        5,
+        7,
+        3,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "hiyumiandco.com",
+    "produit": "Spooky Mystery Squishy",
+    "fiche": "https://hiyumiandco.com/products/halloween-dumpling-squishy-blind-box",
+    "prix": 19.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-08-15 → 2026-09-06 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-09-03",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        4,
+        2
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "quiet-rest.com",
+    "produit": "QuietRest Warm Pet Mat for Cats & Dogs",
+    "fiche": "https://quiet-rest.com/products/quiet-rest-com-products-warming-mat",
+    "prix": 52,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-08-15 → 2026-09-06 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-08-23",
+      "w1": "2026-09-14",
+      "visites": 0,
+      "courbe": [
+        10,
+        16,
+        3,
+        2,
+        6,
+        1,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "forgepeakc.myshopify.com",
+    "produit": "Copper Tube Rounder Pliers – 6-Hole",
+    "fiche": "https://forgepeakc.myshopify.com/products/manual-copper-tube-rounder-pliers-6-hole-1732272315012780796",
+    "prix": 29.9,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-08-15 → 2026-09-06 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 5,
+      "creation": "2026-09-02",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        1,
+        3,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "chatetmalice.com",
+    "produit": "La Boîte à Griffes – Jouet qui lime les griffes",
+    "fiche": "https://chatetmalice.com/products/boite-a-griffes-chat",
+    "prix": 39.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-08-15 → 2026-09-06 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 2,
+      "creation": "2026-08-24",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        4,
+        1,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "wittre.myshopify.com",
+    "produit": "Hanging Cat Bed - Breathable Open-Woven Rattan Wall-Mounted Pet Hammock with Soft Cushion",
+    "fiche": "https://wittre.myshopify.com/products/hanging-cat-bed-breathable-open-woven-rattan-wall-mounted-pet-hammock-with-soft-cushion",
+    "prix": 34.98,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-08-15 → 2026-09-06 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 4,
+      "creation": "2026-08-17",
+      "w1": "2026-10-05",
+      "visites": 0,
+      "courbe": [
+        8,
+        1,
+        2,
+        2,
+        0,
+        4
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "piovel.myshopify.com",
+    "produit": "Hanging Cat Bed - Breathable Open-Woven Rattan Wall-Mounted Pet Hammock with Soft Cushion",
+    "fiche": "https://piovel.myshopify.com/products/hanging-cat-bed-breathable-open-woven-rattan-wall-mounted-pet-hammock-with-soft-cushion",
+    "prix": 34.98,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-08-15 → 2026-09-06 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 2,
+      "creation": "2026-08-19",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        6,
+        1,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "zelopet.shop",
+    "produit": "Luva Zelo - Removedora de Pelos de Animais",
+    "fiche": "https://zelopet.shop/products/luva-zelo-removedora-de-pelos-de-animais",
+    "prix": 24.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-08-15 → 2026-09-06 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 3,
+      "creation": "2026-08-27",
+      "w1": "2026-09-28",
+      "visites": 0,
+      "courbe": [
+        1,
+        3,
+        3,
+        3,
+        4,
+        1,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "wevorvex.com",
+    "produit": "The Vorvex™ Feline Heaven",
+    "fiche": "https://wevorvex.com/products/feline-heaven",
+    "prix": 64.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-08-15 → 2026-09-06 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-08-25",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        3,
+        1,
+        1,
+        2
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "thecalmpaws.co",
+    "produit": "CalmPaws Emotional Support Blanket",
+    "fiche": "https://thecalmpaws.co/products/calmpaws-emotional-support-blanket",
+    "prix": 59.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-08-15 → 2026-09-06 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 5,
+      "creation": "2026-08-30",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        8,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "heshlabs.com",
+    "produit": "Dual Dog Leash – Red",
+    "fiche": "https://heshlabs.com/products/heshlabs-com",
+    "prix": 36.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-08-15 → 2026-09-06 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-09-04",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        4,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "mitrenehjem.dk",
+    "produit": "Pelsfjerner Handsken™",
+    "fiche": "https://mitrenehjem.dk/products/pelsfjernerhandsken%E2%84%A2",
+    "prix": 249,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-08-15 → 2026-09-06 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-08-18",
+      "w1": "2026-10-05",
+      "visites": 0,
+      "courbe": [
+        4,
+        7,
+        1,
+        4,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "zenpetstudios.com",
+    "produit": "Fuente de Agua para Gatos y Perros",
+    "fiche": "https://zenpetstudios.com/products/fuente-de-agua-para-gatos-y-perros",
+    "prix": 89900,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-08-15 → 2026-09-06 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-09-02",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        2,
+        0,
+        0,
+        0,
+        1,
+        3,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "flybyfeeder.com.au",
+    "produit": "The Flyby",
+    "fiche": "https://flybyfeeder.com.au/products/smart-bird-feeder-with-solar-camera",
+    "prix": 195,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-08-15 → 2026-09-06 · tri activeAds (domaine de a-relire.json, relu comme neuf)",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-09-05",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        5,
+        20,
+        3
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "mymisona.com",
+    "produit": "Gamelle Surélevée Misona™",
+    "fiche": "https://mymisona.com/products/gamelle-surelevee-misona%E2%84%A2",
+    "prix": 39.9,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-08-15 → 2026-09-06 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-08-20",
+      "w1": "2026-10-12",
+      "visites": 0,
+      "courbe": [
+        5,
+        3,
+        0,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "petly-shop-2.myshopify.com",
+    "produit": "Petly - Adios al pelo de tu mascota!",
+    "fiche": "https://petly-shop-2.myshopify.com/products/guante-quita-pelos-de-mascotas",
+    "prix": 39990,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-08-15 → 2026-09-06 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-08-26",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        0,
+        0,
+        0,
+        4,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "pygott.myshopify.com",
+    "produit": "Hanging Cat Bed - Breathable Open-Woven Rattan Wall-Mounted Pet Hammock with Soft Cushion",
+    "fiche": "https://pygott.myshopify.com/products/hanging-cat-bed-breathable-open-woven-rattan-wall-mounted-pet-hammock-with-soft-cushion",
+    "prix": 34.98,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-08-15 → 2026-09-06 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 2,
+      "creation": "2026-08-19",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        5,
+        0,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "wagginggoods.com",
+    "produit": "Nestling Sherpa Carry Hoodie",
+    "fiche": "https://wagginggoods.com/products/nestling-sherpa-carry-hoodie",
+    "prix": 29.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-08-15 → 2026-09-06 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 2,
+      "creation": "2026-09-06",
+      "w1": "2026-09-28",
+      "visites": 0,
+      "courbe": [
+        2,
+        4,
+        9,
+        12,
+        8,
+        10,
+        14,
+        14
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "get-barbet.com",
+    "produit": "Peignoir Séchant Barbet",
+    "fiche": "https://get-barbet.com/products/peignoir-sechant",
+    "prix": 49,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-08-15 → 2026-09-06 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 2,
+      "creation": "2026-08-24",
+      "w1": "2026-08-24",
+      "visites": 0,
+      "courbe": [
+        0,
+        0,
+        0,
+        3,
+        11,
+        0,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "pawsclaws-3039.myshopify.com",
+    "produit": "Coupe-Griffes 2-en-1 avec LED — Sécurité Maximale pour Chien & Chat",
+    "fiche": "https://pawsclaws-3039.myshopify.com/products/nagelknipper",
+    "prix": 39.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-08-15 → 2026-09-06 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 2,
+      "creation": "2026-08-20",
+      "w1": "2026-09-28",
+      "visites": 0,
+      "courbe": [
+        3,
+        3,
+        3,
+        3,
+        2,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "pilyapets.com",
+    "produit": "Gants PilyaPets™",
+    "fiche": "https://pilyapets.com/products/gants-pilyapets%E2%84%A2",
+    "prix": 19.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-08-15 → 2026-09-06 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 3,
+      "creation": "2026-09-03",
+      "w1": "2026-09-14",
+      "visites": 0,
+      "courbe": [
+        0,
+        3,
+        11,
+        13,
+        14,
+        4,
+        1,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "harnio.fr",
+    "produit": "Harnais anti-traction pour chien",
+    "fiche": "https://harnio.fr/products/harnais-anti-traction-pour-chien",
+    "prix": 35.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-08-15 → 2026-09-06 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 4,
+      "creation": "2026-09-04",
+      "w1": "2026-10-12",
+      "visites": 0,
+      "courbe": [
+        11,
+        3,
+        0,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "aerolis.pl",
+    "produit": "Aerolis™ Jonizator na zapachy zwierząt",
+    "fiche": "https://aerolis.pl/products/aerolis-jonizator-na-zapachy-zwierzat",
+    "prix": 149,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-08-15 → 2026-09-06 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-08-24",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        16,
+        6,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "hushscent.com",
+    "produit": "Hushscent Pro",
+    "fiche": "https://hushscent.com/products/hushscent-litter-air",
+    "prix": 39.95,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-08-15 → 2026-09-06 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-09-02",
+      "w1": "2026-09-07",
+      "visites": 0,
+      "courbe": [
+        2,
+        0,
+        10,
+        18,
+        5,
+        0,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "trypurrsupps.com",
+    "produit": "The Damage Happens Before You See It, Purrsupps Complete Taurine",
+    "fiche": "https://trypurrsupps.com/products/taurine-powder-for-cats",
+    "prix": 29.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-08-15 → 2026-09-06 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 3,
+      "creation": "2026-08-22",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        6,
+        0,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "nukopet.com",
+    "produit": "Jouet interactif automatique pour chat — NUKO",
+    "fiche": "https://nukopet.com/products/jouet-interactif-automatique-pour-chat-nuko",
+    "prix": 29.9,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-08-15 → 2026-09-06 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-08-31",
+      "w1": "2026-10-12",
+      "visites": 0,
+      "courbe": [
+        6,
+        6,
+        1,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "ecomsensestore.com",
+    "produit": "MISTY™ | Cepillo vaporizador para perros y gatos",
+    "fiche": "https://ecomsensestore.com/products/cepillo-vaporizador-para-mascotas-ecom-sense",
+    "prix": 29.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-08-15 → 2026-09-06 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 4,
+      "creation": "2026-08-31",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        6,
+        2,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "aroxxns.com",
+    "produit": "Tumbler cat toy, self-entertainment, relieves boredom, expends energy, feather cat teaser, cross-border kitten toy, pet toy.",
+    "fiche": "https://aroxxns.com/products/tumbler-cat-toy-self-entertainment-relieves-boredom-expends-energy-feather-cat-teaser-cross-border-kitten-toy-pet-toy",
+    "prix": 19.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-07 → 2026-09-29 · tri activeAds",
+    "tt": {
+      "ads": 1,
+      "fiches": 1,
+      "creation": "2026-09-24",
+      "w1": "2026-11-09",
+      "visites": 0,
+      "courbe": [
+        1,
+        4
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "rizesmarket.com",
+    "produit": "Kit Hogar Sin Pelos – Guante Quitapelos Rhino Ben",
+    "fiche": "https://rizesmarket.com/products/kit-hogar-sin-pelos-guante-quitapelos-rhino-ben",
+    "prix": 14990,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-07 → 2026-09-29 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 3,
+      "creation": "2026-09-08",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        6,
+        0,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "trypawpop.com",
+    "produit": "Pawpop™ AIM",
+    "fiche": "https://trypawpop.com/products/pawpop-aim%E2%84%A2",
+    "prix": 28.95,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-07 → 2026-09-29 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-09-28",
+      "w1": "2026-09-28",
+      "visites": 0,
+      "courbe": [
+        9,
+        12,
+        5,
+        8,
+        0,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "divus.com.co",
+    "produit": "Arnés Militar",
+    "fiche": "https://divus.com.co/products/arnes-militar",
+    "prix": 134900,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-07 → 2026-09-29 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 4,
+      "creation": "2026-09-28",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        13,
+        0,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "olpets.es",
+    "produit": "Judocat™",
+    "fiche": "https://olpets.es/products/judocat%E2%84%A2",
+    "prix": 49.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-07 → 2026-09-29 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 5,
+      "creation": "2026-09-11",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        1,
+        1,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "dewpointt.com",
+    "produit": "Scoopsy 500ml Ice Cream Maker",
+    "fiche": "https://dewpointt.com/products/scoopsy",
+    "prix": 49.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-07 → 2026-09-29 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-09-11",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        3,
+        2,
+        2
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "pegeva.com",
+    "produit": "Dog-Loved Deshedding Comb",
+    "fiche": "https://pegeva.com/products/dog-loved-deshedding-comb",
+    "prix": 39.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-07 → 2026-09-29 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 2,
+      "creation": "2026-09-19",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        7,
+        2,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "blubopaw.com",
+    "produit": "No-Stuffing Octopus Plush",
+    "fiche": "https://blubopaw.com/products/octopus-plush",
+    "prix": 34.98,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-07 → 2026-09-29 · tri activeAds (domaine de a-relire.json, relu comme neuf)",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-09-27",
+      "w1": "2026-09-28",
+      "visites": 0,
+      "courbe": [
+        27,
+        26,
+        47,
+        57,
+        63,
+        39,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "getmimopaw.com",
+    "produit": "MimoPaw DryNest™",
+    "fiche": "https://getmimopaw.com/products/mimopaw-drynest%E2%84%A2",
+    "prix": 34.5,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-07 → 2026-09-29 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 4,
+      "creation": "2026-09-21",
+      "w1": "2026-10-12",
+      "visites": 0,
+      "courbe": [
+        5,
+        0,
+        4,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "pawbury.pet",
+    "produit": "Pawbury Pet Calming Ear Muffs – Köpekler İçin Sakinleştirici",
+    "fiche": "https://pawbury.pet/products/pawbury-pet-calming-ear-muffs",
+    "prix": 1599,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-07 → 2026-09-29 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-09-20",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        5,
+        0,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "meowllow.com",
+    "produit": "Hushbox",
+    "fiche": "https://meowllow.com/products/hushbox",
+    "prix": 54.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-07 → 2026-09-29 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 3,
+      "creation": "2026-09-07",
+      "w1": "2026-10-05",
+      "visites": 0,
+      "courbe": [
+        1,
+        5,
+        5,
+        4,
+        7,
+        3,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "minana.ro",
+    "produit": "Deschizător de borcane ajustabil",
+    "fiche": "https://minana.ro/products/deschizator-de-borcane-cu-magnet",
+    "prix": 79,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-07 → 2026-09-29 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 2,
+      "creation": "2026-09-15",
+      "w1": "2026-10-05",
+      "visites": 0,
+      "courbe": [
+        2,
+        3,
+        4,
+        3,
+        0,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "patelia.es",
+    "produit": "Cortaúñas con luz LED para mascotas",
+    "fiche": "https://patelia.es/products/cortaunas-led-para-mascotas",
+    "prix": 49.95,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-07 → 2026-09-29 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-09-23",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        5,
+        0,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "nordrede.com",
+    "produit": "Kloreredet – Flettet katteseng med innebygd klorebrett",
+    "fiche": "https://nordrede.com/products/kloreredet",
+    "prix": 499,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-07 → 2026-09-29 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 3,
+      "creation": "2026-09-25",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        5,
+        0,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "theporvellaco.com",
+    "produit": "Provella™ PureFloss",
+    "fiche": "https://theporvellaco.com/products/water-flosser",
+    "prix": 34.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-07 → 2026-09-29 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-09-25",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        5,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "tierliebelei.de",
+    "produit": "SchleckNapf 2in1 – Anti-Schling mit Leckmatte",
+    "fiche": "https://tierliebelei.de/products/dog-liquid-lick-bowl-2-in-1-solid-liquid-slow-feeding-bowl-for-cats-and-dogs",
+    "prix": 29.95,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-07 → 2026-09-29 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 4,
+      "creation": "2026-09-24",
+      "w1": "2026-10-12",
+      "visites": 0,
+      "courbe": [
+        9,
+        8,
+        0,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "baladesereine.com",
+    "produit": "Mon Chien Ne Tire Plus (à identifier)",
+    "fiche": "https://baladesereine.com/products/mon-chien-ne-tire-plus",
+    "prix": 17,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-07 → 2026-09-29 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-09-22",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        5,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "pawtiques.nl",
+    "produit": "Pawtiques™ Calmvest – Vest met hoofdkap voor honden",
+    "fiche": "https://pawtiques.nl/products/calmvest",
+    "prix": 36.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-07 → 2026-09-29 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-09-22",
+      "w1": "2026-09-28",
+      "visites": 0,
+      "courbe": [
+        4,
+        2,
+        2,
+        1,
+        3,
+        1,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "nydela.com",
+    "produit": "Nido termico para gatos",
+    "fiche": "https://nydela.com/products/nido-termico-para-gatos",
+    "prix": 54.97,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-07 → 2026-09-29 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 0,
+      "creation": "2026-09-17",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        13,
+        12,
+        1,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "bathimo.com",
+    "produit": "BATHIMO — Soporte de baño y aseo para perros",
+    "fiche": "https://bathimo.com/products/bathimo-soporte",
+    "prix": 54.9,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-07 → 2026-09-29 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 4,
+      "creation": "2026-09-20",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        12,
+        2,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "jerobia.es",
+    "produit": "Uñitas Calm – Limador de Uñas Eléctrico Silencioso para Perros y Gatos, Recargable USB-C",
+    "fiche": "https://jerobia.es/products/limador-unas-perros-gatos-unitas-calm",
+    "prix": 34.95,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-07 → 2026-09-29 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 2,
+      "creation": "2026-09-08",
+      "w1": "2026-10-12",
+      "visites": 0,
+      "courbe": [
+        9,
+        5,
+        1,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "pawmino.fr",
+    "produit": "Le harnais 2-en-1",
+    "fiche": "https://pawmino.fr/products/le-harnais-anti-traction-personnalisable",
+    "prix": 49.9,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-07 → 2026-09-29 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-09-16",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        4,
+        4,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "baxtertail.com",
+    "produit": "Baxter & Tail™ Orthopedic Feeding Bowl",
+    "fiche": "https://baxtertail.com/products/baxter-tail-orthopedic-feeding-bowl",
+    "prix": 64.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-07 → 2026-09-29 · tri activeAds (domaine de a-relire.json, relu comme neuf)",
+    "tt": {
+      "ads": 0,
+      "fiches": 5,
+      "creation": "2026-09-08",
+      "w1": "2026-09-07",
+      "visites": 0,
+      "courbe": [
+        13,
+        16,
+        21,
+        30,
+        30,
+        35,
+        29,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "tufftass.eu",
+    "produit": "TuffTass – gosedjuret för hunden som förstör allt",
+    "fiche": "https://tufftass.eu/products/tufftass-gosedjur-for-hunden-som-forstor-allt",
+    "prix": 299,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-07 → 2026-09-29 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-09-20",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        8,
+        0,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "vellon.se",
+    "produit": "Jaktkompisen",
+    "fiche": "https://vellon.se/products/jaktkompisen",
+    "prix": 399,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-07 → 2026-09-29 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-09-18",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        8,
+        3,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "enticea.com",
+    "produit": "Enticea KattRing™",
+    "fiche": "https://enticea.com/products/enticea",
+    "prix": 699.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-07 → 2026-09-29 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 2,
+      "creation": "2026-09-27",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        4,
+        4,
+        1,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "comfypicked.com",
+    "produit": "Extra Fast 45W USB-C Charger & Block",
+    "fiche": "https://comfypicked.com/products/extra-fast-45w-usb-c-charger-block",
+    "prix": 19.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-07 → 2026-09-29 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-09-21",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        6,
+        2
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "rezeliom.com",
+    "produit": "Juguete Interactivo de Persecución para Perros y Gatos",
+    "fiche": "https://rezeliom.com/products/juguete-interactivo-perros-gatos",
+    "prix": 39.9,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-07 → 2026-09-29 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-09-29",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        4,
+        2,
+        2
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "shopnova.world",
+    "produit": "Luces Led Solares Cable Verde 200 Bombillos",
+    "fiche": "https://shopnova.world/products/luces-lineales-cable-verde-200-led-solar",
+    "prix": 79900,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-07 → 2026-09-29 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 3,
+      "creation": "2026-09-25",
+      "w1": "2026-11-09",
+      "visites": 0,
+      "courbe": [
+        1,
+        0,
+        0,
+        0,
+        4
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "husdjursgladje.se",
+    "produit": "SnurrSnack™ – Interaktiv godisleksak för katt och hund",
+    "fiche": "https://husdjursgladje.se/products/snurrsnack",
+    "prix": 249,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-07 → 2026-09-29 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-09-29",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        3,
+        0,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "clearrein.com",
+    "produit": "The Complete Clear Rein System",
+    "fiche": "https://clearrein.com/products/the-complete-clear-rein-system",
+    "prix": 31.7,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-07 → 2026-09-29 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 4,
+      "creation": "2026-09-16",
+      "w1": "2026-10-05",
+      "visites": 0,
+      "courbe": [
+        4,
+        6,
+        6,
+        1,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "maisongrelot.com",
+    "produit": "La Bouillotte® · Tapis auto-chauffant",
+    "fiche": "https://maisongrelot.com/products/tapis-auto-chauffant-la-bouillotte",
+    "prix": 39.9,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-07 → 2026-09-29 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 4,
+      "creation": "2026-09-26",
+      "w1": "2026-10-05",
+      "visites": 0,
+      "courbe": [
+        3,
+        5,
+        6,
+        0,
+        3,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "sofelin.com",
+    "produit": "Bâtonnets dentaires au Matatabi",
+    "fiche": "https://sofelin.com/products/batonnets-dentaires-au-matatabi",
+    "prix": 29.95,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-07 → 2026-09-29 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 3,
+      "creation": "2026-09-23",
+      "w1": "2026-10-12",
+      "visites": 0,
+      "courbe": [
+        9,
+        8,
+        0,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "maisonkanine.com",
+    "produit": "Harnais anti-traction pour chien - KANINE",
+    "fiche": "https://maisonkanine.com/products/harnais-anti-traction",
+    "prix": 39.9,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-07 → 2026-09-29 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 2,
+      "creation": "2026-09-20",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        3,
+        1,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "kucaklo.com",
+    "produit": "Kucaklo Taşıma Kapüşonu",
+    "fiche": "https://kucaklo.com/products/kucaklo-tasima-cantasi",
+    "prix": 1999,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-07 → 2026-09-29 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-09-14",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        9,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "doglivo.de",
+    "produit": "Anti-Zug-Hundegeschirr",
+    "fiche": "https://doglivo.de/products/anti-zug-hundegeschirr",
+    "prix": 35.95,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-07 → 2026-09-29 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 2,
+      "creation": "2026-09-17",
+      "w1": "2026-09-28",
+      "visites": 0,
+      "courbe": [
+        8,
+        3,
+        0,
+        0,
+        0,
+        0,
+        4
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "bigotest.com",
+    "produit": "Comedero Inteligente para mascotas con temporizador y monitoreo remoto",
+    "fiche": "https://bigotest.com/products/comedero-inteligente-para-mascotas-con-temporizador-y-monitoreo-remoto",
+    "prix": 39.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-07 → 2026-09-29 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-09-28",
+      "w1": "2026-10-05",
+      "visites": 0,
+      "courbe": [
+        3,
+        0,
+        3,
+        2,
+        2,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "chameryo.com",
+    "produit": "Chameryo Toddler Hand Cleaner",
+    "fiche": "https://chameryo.com/products/chameryo-itch-relief-dog-spray",
+    "prix": 19.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-07 → 2026-09-29 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-09-27",
+      "w1": "2026-09-28",
+      "visites": 0,
+      "courbe": [
+        7,
+        5,
+        0,
+        0,
+        4,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "cajole.fr",
+    "produit": "Lime à ongles électrique silencieuse (chien & chat)",
+    "fiche": "https://cajole.fr/products/lime-a-ongles-electrique-silencieuse-chien-chat",
+    "prix": 34.9,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-07 → 2026-09-29 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-09-22",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        4,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "hunddin.myshopify.com",
+    "produit": "Lysande hundhalsband med reflexremsor",
+    "fiche": "https://hunddin.myshopify.com/products/959458",
+    "prix": 480,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-07 → 2026-09-29 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-09-17",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        5,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "nitidopro.co",
+    "produit": "Nítido Turbo · Aspiradora inalámbrica que sopla",
+    "fiche": "https://nitidopro.co/products/aspiradora",
+    "prix": 97900,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-07 → 2026-09-29 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 2,
+      "creation": "2026-09-19",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        6,
+        3,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "mernes.store",
+    "produit": "Breathable Soft Mesh Dog Muzzle – Lightweight Adjustable Basket Muzzle for Small Dogs, Comfortable and Durable Design",
+    "fiche": "https://mernes.store/products/breathable-soft-mesh-dog-muzzle-lightweight-adjustable-basket-muzzle-for-small-dogs-comfortable-and-durable-design",
+    "prix": 15.12,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-07 → 2026-09-29 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 5,
+      "creation": "2026-09-18",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        7,
+        0,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "04bxqa-ue.myshopify.com",
+    "produit": "Almohada Original Nubela",
+    "fiche": "https://04bxqa-ue.myshopify.com/products/pregnancy-pillows-for-sleeping-full-body-pillow-large-u-shape-full-body-pillow-ultra-soft-pillow-with-removable-cover-velvet-sleep-comfort-pillow-u-shape-pillow-almohada-001-2790",
+    "prix": 99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-07 → 2026-09-29 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-09-09",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        2,
+        7,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "nuzzopaw.com",
+    "produit": "Nuzzopaw Krallenbox",
+    "fiche": "https://nuzzopaw.com/products/nuzzopaw-krallenbox",
+    "prix": 44.95,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-07 → 2026-09-29 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 2,
+      "creation": "2026-09-18",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        12,
+        2,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "pattebleue.myshopify.com",
+    "produit": "Gamelle anti-débordement 750 ml pour chien et chat – Maison & Voiture",
+    "fiche": "https://pattebleue.myshopify.com/products/gamelle-anti-debordement-chien-voiture",
+    "prix": 24,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 2,
+      "fiches": 5,
+      "creation": "2026-10-09",
+      "w1": "2026-10-12",
+      "visites": 0,
+      "courbe": [
+        19,
+        7,
+        0,
+        0,
+        1
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "keptpaw.store",
+    "produit": "The Forever Paw Kit",
+    "fiche": "https://keptpaw.store/products/pet-paw-print-photo-frame-kit",
+    "prix": 79.9,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 4,
+      "creation": "2026-10-04",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        4,
+        1,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "haf.jardasevcik.cz",
+    "produit": "Interaktivní hračka pro psy",
+    "fiche": "https://haf.jardasevcik.cz/products/interaktivni-hracka-pro-psy-1",
+    "prix": 997,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 2,
+      "creation": "2026-10-18",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        3,
+        0,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "3ucxkx-xv.myshopify.com",
+    "produit": "This Moving Fish Toy Activates Your Cat's Hunting Instincts",
+    "fiche": "https://3ucxkx-xv.myshopify.com/products/fish",
+    "prix": 35,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 2,
+      "creation": "2026-10-09",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        6,
+        6,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "cichusie.pl",
+    "produit": "Cichuś™ – opaska dla psa na petardy i burze",
+    "fiche": "https://cichusie.pl/products/cichus",
+    "prix": 99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-10-23",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        9,
+        1,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "wtulek.pl",
+    "produit": "Wtulek – puszysty śpiworek dla kota i małego psa",
+    "fiche": "https://wtulek.pl/products/wtulek-puszysty-spiworek-dla-kota-i-malego-psa",
+    "prix": 139.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-10-21",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        3,
+        1,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "vitalplen.com",
+    "produit": "Forro Premium para Carro – Protector Impermeable para Perro con Modo Cuna",
+    "fiche": "https://vitalplen.com/products/forro-protector-de-asiento-para-perro-impermeable",
+    "prix": 159900,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 2,
+      "creation": "2026-09-30",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        3,
+        1,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "vovvly.se",
+    "produit": "Vovvly Tvättbollar",
+    "fiche": "https://vovvly.se/products/vovvly-tvattbollar",
+    "prix": 299,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-10-02",
+      "w1": "2026-10-12",
+      "visites": 0,
+      "courbe": [
+        41,
+        10,
+        4,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "pattelume.fr",
+    "produit": "La Frontale 230° Pattelume",
+    "fiche": "https://pattelume.fr/products/frontale-230",
+    "prix": 27.9,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-10-14",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        7,
+        0,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "chompsie.com",
+    "produit": "The Chompsie",
+    "fiche": "https://chompsie.com/products/the-chompsie",
+    "prix": 69.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 5,
+      "creation": "2026-10-17",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        7,
+        0,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "feliano.fr",
+    "produit": "Tapis chauffant auto-chauffant pour animaux de compagnie",
+    "fiche": "https://feliano.fr/products/tapis-auto-chauffant-chat",
+    "prix": 34.9,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-09-30",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        5,
+        0,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "ethugo.shop",
+    "produit": "Fuente de Agua Inalámbrica para Mascotas",
+    "fiche": "https://ethugo.shop/products/bebedero-inalambrico-para-mascotas",
+    "prix": 49.95,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 2,
+      "creation": "2026-10-23",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        3,
+        3,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "mimapatas.com",
+    "produit": "Alfombra Atrapa-Arena para Gatos - OFERTA DE LANZAMIENTO",
+    "fiche": "https://mimapatas.com/products/alfombra-atrapa-arena",
+    "prix": 25.95,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-10-13",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        8,
+        5,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "purewildcat.com",
+    "produit": "Purewild™ Stainless Steel Cat Water Fountain",
+    "fiche": "https://purewildcat.com/products/stainless-steel-water-fountain",
+    "prix": 89.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 2,
+      "creation": "2026-10-05",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        11,
+        15,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "animalverso.store",
+    "produit": "Vaso Limpiapatas para Perros – Patas Limpias en 30 Segundos",
+    "fiche": "https://animalverso.store/products/limpiapatas-portatil-de-silicona-para-perros-y-gatos",
+    "prix": 18.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 3,
+      "creation": "2026-10-29",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        3,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "casaultramar.shop",
+    "produit": "Compresor de Aire Portátil GT",
+    "fiche": "https://casaultramar.shop/products/compresor-de-aire-portatil-gt",
+    "prix": 89900,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 2,
+      "creation": "2026-10-07",
+      "w1": "2026-10-12",
+      "visites": 0,
+      "courbe": [
+        4,
+        4,
+        0,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "tavera.ca",
+    "produit": "Frotto Pro™",
+    "fiche": "https://tavera.ca/products/gant-tavera",
+    "prix": 36.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-10-05",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        5,
+        2,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "cumrigepets.com",
+    "produit": "-Cumrige M2 Self-Cleaning Litter Box",
+    "fiche": "https://cumrigepets.com/products/litter-box-2",
+    "prix": 79.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 2,
+      "creation": "2026-10-13",
+      "w1": "2026-10-12",
+      "visites": 0,
+      "courbe": [
+        3,
+        6,
+        1,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "twopawsome.com",
+    "produit": "Portable Dog Water Bottle – Squeeze-to-Fill Travel Bowl for Walks",
+    "fiche": "https://twopawsome.com/products/portable-dog-water-bottle-squeeze-to-fill-travel-bowl-for-walks",
+    "prix": 24.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 4,
+      "creation": "2026-10-20",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        4,
+        2,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "chaseyco.com.au",
+    "produit": "The Chasey Ball",
+    "fiche": "https://chaseyco.com.au/products/the-chasey-ball",
+    "prix": 49.95,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-10-13",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        6,
+        1,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "patirova.com",
+    "produit": "Patirova Paslanmaz Çelik Kedi ve Köpek Seyahat Suluğu",
+    "fiche": "https://patirova.com/products/patirova-paslanmaz-celik-kedi-ve-kopek-seyahat-sulugu",
+    "prix": 1199.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 2,
+      "creation": "2026-11-01",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        5,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "paworaliving.com",
+    "produit": "Pawora PlushGuard – Sofabeskytter mot dyrehår",
+    "fiche": "https://paworaliving.com/products/halkfritt-plyschoverdrag-for-soffan-husdjursskydd",
+    "prix": 399,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-10-13",
+      "w1": "2026-10-12",
+      "visites": 0,
+      "courbe": [
+        8,
+        3,
+        0,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "furmist.se",
+    "produit": "FurMist - Mer gos, mindre hår",
+    "fiche": "https://furmist.se/products/furmist",
+    "prix": 349,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-10-08",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        6,
+        0,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "stastnypsik.cz",
+    "produit": "Interaktivní hračka pro psy",
+    "fiche": "https://stastnypsik.cz/products/interaktivni-hracka-pro-psy-1",
+    "prix": 997,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 2,
+      "creation": "2026-10-18",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        5,
+        4,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "orabondpets.com",
+    "produit": "OraBond Ultrasonic Dog Tooth Cleaner",
+    "fiche": "https://orabondpets.com/products/ultrasonic-dog-tartar-remover",
+    "prix": 64.45,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-10-31",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        4,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "atlasson.se",
+    "produit": "Atlas",
+    "fiche": "https://atlasson.se/products/atlas",
+    "prix": 249,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-10-16",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        8,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "perrunbo.com",
+    "produit": "Perrunbo, aseo canino 3 en 1 sin pelo por casa",
+    "fiche": "https://perrunbo.com/products/coolpaw",
+    "prix": 105.86,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 2,
+      "creation": "2026-10-09",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        10,
+        0,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "paseopaw.myshopify.com",
+    "produit": "pawpet",
+    "fiche": "https://paseopaw.myshopify.com/products/pawpet",
+    "prix": 60,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 2,
+      "creation": "2026-10-17",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        3,
+        0,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "olijuli13.myshopify.com",
+    "produit": "Cepillo a vapor 3 en 1 para gatos y perros",
+    "fiche": "https://olijuli13.myshopify.com/products/cepillo-a-vapor-3-en-1-para-gatos-y-perros",
+    "prix": 12990,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 5,
+      "creation": "2026-10-12",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        3,
+        2,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "petnex.online",
+    "produit": "Buharlı Tarak",
+    "fiche": "https://petnex.online/products/buharli-tarak",
+    "prix": 549.9,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-10-29",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        8,
+        2,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "dk.petovella.com",
+    "produit": "CleanPaw™ Tar bort päls på några sekunder",
+    "fiche": "https://dk.petovella.com/products/cleanpaw",
+    "prix": 349,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 3,
+      "creation": "2026-10-27",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        3,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "woofli.pl",
+    "produit": "Druga mata Sucha Łapa",
+    "fiche": "https://woofli.pl/products/druga-mata-sucha-lapa",
+    "prix": 99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 2,
+      "creation": "2026-11-01",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        3,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "vertexiago.com",
+    "produit": "cepillo secador para mascotas",
+    "fiche": "https://vertexiago.com/products/cepillo-secador-para-mascotas",
+    "prix": 86990,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 5,
+      "creation": "2026-10-04",
+      "w1": "2026-10-12",
+      "visites": 0,
+      "courbe": [
+        8,
+        0,
+        5,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "primpawscare.com",
+    "produit": "Silent Groom Pro",
+    "fiche": "https://primpawscare.com/products/silent-groom-pro",
+    "prix": 49.95,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-10-18",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        7,
+        1,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "purrlo.de",
+    "produit": "Purrlo Wärmematte",
+    "fiche": "https://purrlo.de/products/waermematte",
+    "prix": 29.9,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 3,
+      "creation": "2026-10-28",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        4,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "herpsteady.com",
+    "produit": "SteadyHeat Set the warmth. See the temperature.",
+    "fiche": "https://herpsteady.com/products/steadyheat-reptile-heat-mat",
+    "prix": 39,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 3,
+      "creation": "2026-10-17",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        4,
+        2,
+        2,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "zenpatte.ca",
+    "produit": "Meuleuse à griffes Zenpatte",
+    "fiche": "https://zenpatte.ca/products/meuleuse-griffes-silencieuse-zenpatte",
+    "prix": 39.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-10-15",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        3,
+        0,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "ottospets.com",
+    "produit": "Otto’s Koppel",
+    "fiche": "https://ottospets.com/products/ottos-koppel",
+    "prix": 0,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 4,
+      "creation": "2026-10-27",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        22,
+        8
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "rgccj1-fa.myshopify.com",
+    "produit": "Sticks de Matatabi para Gatos | Dientes limpios mientras juega",
+    "fiche": "https://rgccj1-fa.myshopify.com/products/sticks-de-matatabi-para-gatos-dientes-limpios-mientras-juega",
+    "prix": 13990,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-11-02",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        6,
+        3
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "luvpaws.com.tr",
+    "produit": "LuvPaws™ Konuşan Peluş Kedi Çantası – Omzunda Taşıdığın Minik Dostun!",
+    "fiche": "https://luvpaws.com.tr/products/luvpaws%E2%84%A2-konusan-pelus-kedi-cantasi-omzunda-tasidigin-minik-dostun",
+    "prix": 1499.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-10-28",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        4,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "xn--sierciomat-77b.pl",
+    "produit": "Sierściomat – skrobak do sierści",
+    "fiche": "https://xn--sierciomat-77b.pl/products/siersciomat",
+    "prix": 129,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-10-24",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        12,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "brosheo.com",
+    "produit": "Brosse Anti-Poils Brosheo",
+    "fiche": "https://brosheo.com/products/brosse-anti-poils-brosheo",
+    "prix": 29.9,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 2,
+      "creation": "2026-10-05",
+      "w1": "2026-10-05",
+      "visites": 0,
+      "courbe": [
+        8,
+        9,
+        4,
+        0,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "steady-leash.com",
+    "produit": "The Run Belt | Hands-Free Dog Running Leash",
+    "fiche": "https://steady-leash.com/products/the-run-belt",
+    "prix": 84.95,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-10-20",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        8,
+        12,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "petly-arg.myshopify.com",
+    "produit": "Chapita QR",
+    "fiche": "https://petly-arg.myshopify.com/products/chapita-qr",
+    "prix": 43990,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 3,
+      "creation": "2026-10-10",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        11,
+        0,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "woolycave.co.uk",
+    "produit": "Hand-Felted Cat Cave",
+    "fiche": "https://woolycave.co.uk/products/cat-caves",
+    "prix": 39.9,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 4,
+      "creation": "2026-09-30",
+      "w1": "2026-10-05",
+      "visites": 9232,
+      "courbe": [
+        5,
+        4,
+        2,
+        7,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "szyjgo.pl",
+    "produit": "SzyjGo™ – Pistolet do Szybkich Poprawek Ubrań",
+    "fiche": "https://szyjgo.pl/products/szyjgo",
+    "prix": 89.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 2,
+      "creation": "2026-10-15",
+      "w1": "2026-10-12",
+      "visites": 0,
+      "courbe": [
+        14,
+        10,
+        0,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "calakanapa.pl",
+    "produit": "Mata Pazurek do drapania dla kota 50×80 cm",
+    "fiche": "https://calakanapa.pl/products/mata-pazurek",
+    "prix": 139,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-10-08",
+      "w1": "2026-10-05",
+      "visites": 0,
+      "courbe": [
+        9,
+        9,
+        4,
+        1,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "celesteuy.myshopify.com",
+    "produit": "Sticks de Matatabi para Gatos",
+    "fiche": "https://celesteuy.myshopify.com/products/sticks-de-matatabi",
+    "prix": 790,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 3,
+      "creation": "2026-09-30",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        4,
+        0,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "toughies.co.uk",
+    "produit": "Toughies – The Plush Dog Toy for Dogs Who Destroy Everything",
+    "fiche": "https://toughies.co.uk/products/toughies-plush-dog-toy",
+    "prix": 24.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 4,
+      "creation": "2026-10-26",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        13,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "tiendazenvar.shop",
+    "produit": "Silla de carro para perros pequeños",
+    "fiche": "https://tiendazenvar.shop/products/silla-de-carro-para-perros-pequenos",
+    "prix": 129900,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-10-24",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        5,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "getaurora.store",
+    "produit": "Orejeras Premium Para Perros y Gatos",
+    "fiche": "https://getaurora.store/products/orejeras-premium",
+    "prix": 39.9,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 3,
+      "creation": "2026-10-18",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        19,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "michitabiuruguay.com",
+    "produit": "Sticks de Matatabi para Gatos",
+    "fiche": "https://michitabiuruguay.com/products/sticks-de-matatabi",
+    "prix": 790,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 3,
+      "creation": "2026-09-30",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        6,
+        0,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "lugnatassar.com",
+    "produit": "Lugna Tassar Trygghetsväst – lugnande väst för oroliga hundar",
+    "fiche": "https://lugnatassar.com/products/dog-anxiety-vest-and-coat-keep-pet-calm-dog-jacket-for-thunder-anti-anxiety-vest-for-dogs-and-cat-body-and-ear",
+    "prix": 649,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-10-14",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        4,
+        0,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "toutouabord.com",
+    "produit": "Canapé Nuage Sécurisé 2-en-1 – Siège Auto & Lit pour Chien",
+    "fiche": "https://toutouabord.com/products/siege-auto-chien",
+    "prix": 97,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 3,
+      "creation": "2026-09-30",
+      "w1": "2026-10-12",
+      "visites": 0,
+      "courbe": [
+        5,
+        3,
+        0,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "silentpaws-animals.com",
+    "produit": "Cache-oreilles apaisant pour chien",
+    "fiche": "https://silentpaws-animals.com/products/cache-oreilles-apaisant-pour-chien",
+    "prix": 39.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-10-14",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        5,
+        0,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "kattportalen.se",
+    "produit": "Bounce-Boy™ Automatic Yo-Yo Cat Toy",
+    "fiche": "https://kattportalen.se/products/bounce-cat-toy",
+    "prix": 19,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 2,
+      "creation": "2026-10-08",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        3,
+        0,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "ollydent.com",
+    "produit": "Ollydent™ Sticks Dentali in Silvervine",
+    "fiche": "https://ollydent.com/products/ollydent-sticks-dentali-silvervine",
+    "prix": 29.95,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-10-01",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        10,
+        3,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "veymonta.com",
+    "produit": "Magnetic Windshield Snow & Frost Cover",
+    "fiche": "https://veymonta.com/products/anti-frost-windshield-cover",
+    "prix": 29.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-10-10",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        7,
+        3,
+        6,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "trymondada.com",
+    "produit": "Le Masseur Mondada",
+    "fiche": "https://trymondada.com/products/masseur-mondada",
+    "prix": 89.9,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-10-12",
+      "w1": "2026-10-12",
+      "visites": 0,
+      "courbe": [
+        26,
+        5,
+        0,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "rudelwerk.com",
+    "produit": "Hunde-Rücksitzverlängerung mit Hartboden",
+    "fiche": "https://rudelwerk.com/products/hunde-autoschutz-hartboden",
+    "prix": 69.9,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-10-18",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        6,
+        0,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "petlune.se",
+    "produit": "Enzymdimma mot djurlukt",
+    "fiche": "https://petlune.se/products/enzymdimma",
+    "prix": 779,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds (domaine de a-relire.json, relu comme neuf)",
+    "tt": {
+      "ads": 0,
+      "fiches": 3,
+      "creation": "2026-11-02",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        22,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "vivocove.com",
+    "produit": "Self-Cleaning Cat Brush",
+    "fiche": "https://vivocove.com/products/self-cleaning-cat-brush",
+    "prix": 29.95,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 2,
+      "creation": "2026-10-10",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        4,
+        4,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "naturalgato.store",
+    "produit": "NaturaGato Pack de Sticks Dentales",
+    "fiche": "https://naturalgato.store/products/naturagato-pack-de-sticks-dentales",
+    "prix": 10,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 2,
+      "creation": "2026-10-19",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        4,
+        0,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "mycozyhomey.com",
+    "produit": "CozyHomey Travel Carrier",
+    "fiche": "https://mycozyhomey.com/products/cozyhomey-travel-carrier",
+    "prix": 69,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds (domaine de a-relire.json, relu comme neuf)",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-10-04",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        57,
+        72,
+        37
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "psitulek.pl",
+    "produit": "Koc Wsparcia Emocjonalnego",
+    "fiche": "https://psitulek.pl/products/koc-wsparcia-emocjonalnego",
+    "prix": 139.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-10-20",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        4,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "dospet.es",
+    "produit": "Kit quitapelos para mascotas: Mini, Pro y Max",
+    "fiche": "https://dospet.es/products/kit-cero-pelos",
+    "prix": 44.9,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 2,
+      "creation": "2026-10-14",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        11,
+        7
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "petmommy.shop",
+    "produit": "PetMommy RoboCam Pro",
+    "fiche": "https://petmommy.shop/products/petmommy-robocam-pro",
+    "prix": 198,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 2,
+      "creation": "2026-10-22",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        9,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "pawvela.shop",
+    "produit": "Expandable Travel Carrier",
+    "fiche": "https://pawvela.shop/products/expandable-travel-carrier",
+    "prix": 139,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-10-03",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        6,
+        0,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "meowsh.com",
+    "produit": "meowsh™ Tırmala & Tara – Fırçalı Tımar Kemerli Kedi Tırmalama Direği",
+    "fiche": "https://meowsh.com/products/meowsh-tirmala-tara",
+    "prix": 1199,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 2,
+      "creation": "2026-10-24",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        5,
+        1,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "whisko.de",
+    "produit": "Whisko FreshPaw Pro",
+    "fiche": "https://whisko.de/products/freshpaw-pro",
+    "prix": 44.9,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-10-27",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        48,
+        2,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "sudspaw.com",
+    "produit": "SudsPaw™ Shampoo Brush",
+    "fiche": "https://sudspaw.com/products/sudspaw-shampoo-brush",
+    "prix": 40.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 2,
+      "creation": "2026-10-21",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        4,
+        2,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "glowshoparg.com",
+    "produit": "Funda Cubre Asiento Para Mascotas + Guante Saca Pelusa De Regalo 🎁",
+    "fiche": "https://glowshoparg.com/products/funda-cubre-asiento-para-mascotas-guante-saca-pelusa-de-regalo-%F0%9F%8E%81",
+    "prix": 59990,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-10-04",
+      "w1": "2026-10-05",
+      "visites": 0,
+      "courbe": [
+        15,
+        0,
+        0,
+        3,
+        4,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "aquamiaou.shop",
+    "produit": "Fontaine à eau inox pour chat 2,2 L, pompe silencieuse",
+    "fiche": "https://aquamiaou.shop/products/fontaine-a-eau-inox-chat",
+    "prix": 49.9,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-10-18",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        3,
+        0,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "wellfitpaws.co.uk",
+    "produit": "Corgi Harness",
+    "fiche": "https://wellfitpaws.co.uk/products/corgi-harness",
+    "prix": 24.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-10-31",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        14,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "poedelnat.nl",
+    "produit": "Droogjas",
+    "fiche": "https://poedelnat.nl/products/droogjas",
+    "prix": 34.95,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-10-14",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        5,
+        4,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "dogidoggy.com",
+    "produit": "Le Chase Buddy - jouet intéractif pour chien",
+    "fiche": "https://dogidoggy.com/products/chase-buddy",
+    "prix": 39.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-10-21",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        6,
+        1,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "v2f3c4-04.myshopify.com",
+    "produit": "ChaseBall",
+    "fiche": "https://v2f3c4-04.myshopify.com/products/chaseball",
+    "prix": 39.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 2,
+      "creation": "2026-10-19",
+      "w1": "2026-09-07",
+      "visites": 0,
+      "courbe": [
+        5,
+        5,
+        3,
+        3,
+        17,
+        6,
+        36,
+        43
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "jzw1kg-r0.myshopify.com",
+    "produit": "NidoLuna – Cuccia calda e morbida per cani e gatti di piccola taglia",
+    "fiche": "https://jzw1kg-r0.myshopify.com/products/nidoluna-cuccia-a-casetta-per-cani-e-gatti",
+    "prix": 42.9,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-10-05",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        4,
+        2,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "nestlepup.com",
+    "produit": "Snuggle Sack Pup Sleeping Bag",
+    "fiche": "https://nestlepup.com/products/snuggle-sack-pup-sleeping-bag",
+    "prix": 29.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 5,
+      "creation": "2026-10-26",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        7,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "snowhavens.shop",
+    "produit": "Red Barn & Horses Christmas Village",
+    "fiche": "https://snowhavens.shop/products/red-barn-horses-christmas-village",
+    "prix": 49.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-11-02",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        4,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "northpawsupply.com",
+    "produit": "NorthPaw Sturdy Leash",
+    "fiche": "https://northpawsupply.com/products/northpaw-sturdy-leash",
+    "prix": 14.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 2,
+      "creation": "2026-10-09",
+      "w1": "2026-10-12",
+      "visites": 0,
+      "courbe": [
+        3,
+        7,
+        0,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "cendalo.shop",
+    "produit": "Cepillo de vapor 3 en 1 para perros y gatos Cendalo",
+    "fiche": "https://cendalo.shop/products/cepillo-de-vapor-3-en-1-para-perros-y-gatos",
+    "prix": 399,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-10-08",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        3,
+        1,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "pativiatr.com.tr",
+    "produit": "Pativia Ödüllü Yalama Oyuncağı",
+    "fiche": "https://pativiatr.com.tr/products/pativia-odullu-yalama-oyuncagi",
+    "prix": 599,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 2,
+      "creation": "2026-10-24",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        5,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "douvelo.com",
+    "produit": "Kit Pattes Propres – Gobelet nettoie-pattes + serviette microfibre",
+    "fiche": "https://douvelo.com/products/kit-pattes-propres-gobelet-nettoie-pattes-serviette-microfibre",
+    "prix": 32.9,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-10-06",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        3,
+        0,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "ruffo.se",
+    "produit": "RUFFO™ Dragfri Hundsele",
+    "fiche": "https://ruffo.se/products/furlo",
+    "prix": 299,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds (domaine de a-relire.json, relu comme neuf)",
+    "tt": {
+      "ads": 0,
+      "fiches": 2,
+      "creation": "2026-10-06",
+      "w1": "2026-10-05",
+      "visites": 0,
+      "courbe": [
+        4,
+        8,
+        1,
+        0,
+        12,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "morfeoshop.com",
+    "produit": "Tensiometro De Muñeca",
+    "fiche": "https://morfeoshop.com/products/tensiometro-de-muneca",
+    "prix": 80131,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 2,
+      "creation": "2026-10-17",
+      "w1": "2026-10-12",
+      "visites": 0,
+      "courbe": [
+        6,
+        5,
+        0,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "itshugoshouse.com",
+    "produit": "HUGO'S BOTTLE",
+    "fiche": "https://itshugoshouse.com/products/hugos-world-bottle",
+    "prix": 45,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 2,
+      "creation": "2026-10-23",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        7,
+        2,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "czystyprog.eu",
+    "produit": "Wycieraczka Chłonka",
+    "fiche": "https://czystyprog.eu/products/wycieraczka-chlonka",
+    "prix": 199,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-10-18",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        4,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "ionfresh.shop",
+    "produit": "Mistery Gift Cat Toy",
+    "fiche": "https://ionfresh.shop/products/mistery-cat-toy",
+    "prix": 15,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 3,
+      "creation": "2026-10-11",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        8,
+        0,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "potivo.no",
+    "produit": "Den Originale Flokefjerneren® For pelsstell",
+    "fiche": "https://potivo.no/products/den-originale-flokefjerneren",
+    "prix": 249,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-10-03",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        7,
+        3,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "revyma.com",
+    "produit": "8-Pk Black Soft Towels",
+    "fiche": "https://revyma.com/products/black-microfiber-cleaning-cloth-8pk-cleaning-rags-12x-16-reusable",
+    "prix": 24.99,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 4,
+      "creation": "2026-10-06",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        4,
+        0,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "dupyd.online",
+    "produit": "Bastón Ortopedico con linterna luz led",
+    "fiche": "https://dupyd.online/products/baston-ortopedico-con-linterna-luz-led",
+    "prix": 89900,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-10-28",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        4,
+        1
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "psiachwila.pl",
+    "produit": "Mrożak, kula z tacką na mrożone smakołyki",
+    "fiche": "https://psiachwila.pl/products/mrozak-kula-na-mrozone-smakolyki",
+    "prix": 109,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 2,
+      "creation": "2026-10-04",
+      "w1": "2026-10-05",
+      "visites": 0,
+      "courbe": [
+        7,
+        12,
+        3,
+        3,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "merdohome.com",
+    "produit": "Chłonna mata pod drzwi dla psa",
+    "fiche": "https://merdohome.com/products/chlonna-mata-dla-psa",
+    "prix": 199,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-10-25",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        7,
+        1,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "ug0pi0-8h.myshopify.com",
+    "produit": "Collar con localizador DualTag para perros y gatos",
+    "fiche": "https://ug0pi0-8h.myshopify.com/products/collar-localizador-perros-gatos",
+    "prix": 63900,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 1,
+      "creation": "2026-10-19",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        4,
+        0,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "puriplex.com",
+    "produit": "Puriplex™-Elektrischer Geruchsentferner",
+    "fiche": "https://puriplex.com/products/puriplex%E2%84%A2-elektrischer-geruchsentferner",
+    "prix": 49.98,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 3,
+      "creation": "2026-10-11",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        4,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "thehappypawsstore.com",
+    "produit": "Happy Paws™ Precision Paw & Fur Trimmer",
+    "fiche": "https://thehappypawsstore.com/products/happy-paws-electric-hair-trimmer",
+    "prix": 59.95,
+    "niche": "Pet Supplies",
+    "passe": "mono-produit Pet Supplies · ≤ 5 fiches · créée depuis J-90 · ads TT 0-2 · créée 2026-09-30 → 2026-11-13 · tri activeAds",
+    "tt": {
+      "ads": 0,
+      "fiches": 2,
+      "creation": "2026-09-30",
+      "w1": "2026-10-05",
+      "visites": 0,
+      "courbe": [
+        11,
+        12,
+        4,
+        1,
+        0,
+        0
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T14:16:21+01:00",
+    "par": "coach-trendtrack"
   }
 ]
