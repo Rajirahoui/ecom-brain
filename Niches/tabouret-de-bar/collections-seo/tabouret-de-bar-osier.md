@@ -1,7 +1,7 @@
 ---
 seo_titre: "Tabouret de bar en osier et cannage | Le Tabouret de Bar"
-seo_description: "Adoptez un tabouret de bar en osier : dossier tressé sur bois clair et lin, ou cannage sur cadre noyer, 66 à 67 cm d'assise pour un îlot standard."
-intro: "Le **tabouret de bar en osier** apporte à la cuisine l'**esprit campagne** et la douceur d'une vannerie. Dossier tressé sur bois clair et lin, ou cannage sur cadre noyer, à 66 et 67 cm d'assise."
+seo_description: "Adoptez un tabouret de bar en osier : dossier tressé sur bois clair et lin, cannage sur cadre noyer, ou résine tressée noire et acacia pour dehors."
+intro: "Le **tabouret de bar en osier** apporte à la cuisine l'**esprit campagne** et la douceur d'une vannerie. Dossier tressé sur bois clair et lin, cannage sur cadre noyer, ou résine tressée pour la terrasse."
 bouton: "Tout savoir sur le tabouret de bar en osier"
 ---
 

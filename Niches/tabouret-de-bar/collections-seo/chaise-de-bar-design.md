@@ -15,8 +15,8 @@ Regardez les jonctions avant la forme. Une **ligne épurée** ne pardonne pas un
 
 ### Chaise de bar design ou confortable : faut-il choisir ?
 
-Non, si le design part de l'usage. Nos seize modèles gardent tous un dossier : tressé en bandes de velours sur cadre doré, en cannage sur bois, en coque blanche ou ajouré en losanges. La **couleur forte** fait le reste, du terracotta au bleu canard.
+Non, si le design part de l'usage. Nos modèles gardent tous un dossier : tressé en bandes de velours sur cadre doré, en cannage sur bois, en coque blanche ou ajouré en losanges. La **couleur forte** fait le reste, du terracotta au bleu canard.
 
 ### Quelle chaise de bar design pour une petite cuisine ?
 
-Le transparent. Une chaise de bar transparente laisse passer la lumière et s'efface dans la pièce ; nous en proposons deux, sur pieds chromés ou noirs, à 65 et 66 cm d'assise. Une teinte claire et un piètement fin produisent le même effet. Pour un contraste franc, voyez nos [chaises de bar noires](/collections/chaise-de-bar-noire).
+Le transparent. Une chaise de bar transparente laisse passer la lumière et s'efface dans la pièce ; nous en proposons sur pieds chromés ou noirs, à 65 et 66 cm d'assise. Une teinte claire et un piètement fin produisent le même effet. Pour un contraste franc, voyez nos [chaises de bar noires](/collections/chaise-de-bar-noire).

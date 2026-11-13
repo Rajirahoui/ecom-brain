@@ -15,7 +15,7 @@ La **course du vérin** dit tout : c'est l'écart entre la **position basse** et
 
 ### Comment baisser une chaise de bar réglable ?
 
-Asseyez-vous, puis tirez la manette sous l'assise : votre poids fait descendre la chaise. Relâchez à la bonne hauteur, le vérin se bloque. Pour la remonter, soulevez-vous légèrement en gardant la manette tirée. Sur une chaise **pivotante**, l'assise tourne en plus sur 360° ; quatre de nos chaises réglables le font.
+Asseyez-vous, puis tirez la manette sous l'assise : votre poids fait descendre la chaise. Relâchez à la bonne hauteur, le vérin se bloque. Pour la remonter, soulevez-vous légèrement en gardant la manette tirée. Sur une chaise **pivotante**, l'assise tourne en plus sur 360° ; plusieurs de nos chaises réglables le font.
 
 ### Quelle chaise de bar réglable pour manger en famille ?
 

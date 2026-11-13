@@ -1,6 +1,6 @@
 ---
 seo_titre: "Tabouret de bar en plastique et résine | Le Tabouret de Bar"
-seo_description: "Optez pour un tabouret de bar en plastique : résine pliante pour la terrasse, coque ajourée noire ou transparent, de 64,5 à 80 cm d'assise."
+seo_description: "Optez pour un tabouret de bar en plastique : résine pliante pour la terrasse, coque ajourée noire ou transparent, de 62 à 80 cm d'assise."
 intro: "Le **tabouret de bar en plastique** est le plus **léger** et le plus simple à vivre : il se lave à l'éponge et ne craint pas l'eau. Résine pliante, coque ajourée ou transparent, du comptoir à la terrasse."
 bouton: "Tout savoir sur le tabouret de bar en plastique"
 ---

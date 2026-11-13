@@ -1,7 +1,7 @@
 ---
 seo_titre: "Chaise de bar pivotante à 360° | Le Tabouret de Bar"
 seo_description: "Tournez-vous sans reculer : chaise de bar pivotante à 360°, en velours, réglable de 53 à 82 cm selon le modèle, avec accoudoirs ou coque matelassée."
-intro: "La **chaise de bar pivotante** tourne sur elle-même : on se lève sans la reculer, on suit la **conversation** sans se tordre. Quatre modèles en velours, réglables en hauteur, dont trois à accoudoirs."
+intro: "La **chaise de bar pivotante** tourne sur elle-même : on se lève sans la reculer, on suit la **conversation** sans se tordre. En velours, réglable en hauteur, avec ou sans accoudoirs."
 bouton: "Tout savoir sur la chaise de bar pivotante"
 ---
 

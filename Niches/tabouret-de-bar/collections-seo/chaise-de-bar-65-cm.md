@@ -1,7 +1,7 @@
 ---
 seo_titre: "Chaise de bar 65 cm pour plan de 90 cm | Le Tabouret de Bar"
 seo_description: "Trouvez votre chaise de bar de 65 cm pour un plan de travail de 90 à 95 cm : bois et simili, chenille, transparent ou simili cognac, avec dossier."
-intro: "La **chaise de bar de 65 cm** est faite pour le **plan de travail à 90 cm**, celui de la plupart des cuisines. Cinq modèles à dossier, de 64,5 à 66,5 cm d'assise, pour un plan de 90 à 95 cm."
+intro: "La **chaise de bar de 65 cm** est faite pour le **plan de travail à 90 cm**, celui de la plupart des cuisines. Nos modèles à dossier, de 64,5 à 66,5 cm d'assise, pour un plan de 90 à 95 cm."
 bouton: "Tout savoir sur la chaise de bar de 65 cm"
 ---
 

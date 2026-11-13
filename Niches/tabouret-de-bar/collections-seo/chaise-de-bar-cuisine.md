@@ -11,7 +11,7 @@ Dans une **cuisine ouverte**, l'îlot a pris la place de la table. On y prend le
 
 ### Quelle chaise de bar de cuisine pour un îlot central ?
 
-Pour un **îlot central** où l'on dîne, prenez un dossier : il soutient le dos le temps du repas et retient les enfants. Le repose-pieds doit tomber sous le pied quand on est assis, pas vingt centimètres plus bas. Côté revêtement, le simili cuir se nettoie d'un coup d'éponge : c'est l'**entretien facile** qu'on attend près des plaques. Nous en proposons en marron cognac, gris, anthracite et rouge.
+Pour un **îlot central** où l'on dîne, prenez un dossier : il soutient le dos le temps du repas et retient les enfants. Le repose-pieds doit tomber sous le pied quand on est assis, pas vingt centimètres plus bas. Côté revêtement, le simili cuir se nettoie d'un coup d'éponge : c'est l'**entretien facile** qu'on attend près des plaques. Nous en proposons notamment en marron cognac, gris, anthracite et rouge.
 
 ### Quelle chaise de bar de cuisine pour un plan snack ?
 

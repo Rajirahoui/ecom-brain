@@ -1,7 +1,7 @@
 ---
 seo_titre: "Chaise de bar en velours à dossier | Le Tabouret de Bar"
 seo_description: "Craquez pour une chaise de bar en velours : vert bouteille, bleu canard, crème et doré, noir matelassé, pivotante ou à accoudoirs, réglable ou fixe."
-intro: "La **chaise de bar en velours** est la plus douce de la collection, et la plus chic. Vert bouteille, bleu canard, crème au dossier tressé doré, noir matelassé : neuf modèles au **toucher doux**."
+intro: "La **chaise de bar en velours** est la plus douce de la collection, et la plus chic. Vert bouteille, bleu canard, crème au dossier tressé doré, noir matelassé : des modèles au **toucher doux**."
 bouton: "Tout savoir sur la chaise de bar en velours"
 ---
 

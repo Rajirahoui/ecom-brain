@@ -1,7 +1,7 @@
 ---
 seo_titre: "Chaise de bar cuir et simili cuir | Le Tabouret de Bar"
 seo_description: "Comparez avant d'acheter : chaise de bar en simili cuir cognac, blanc, gris, anthracite ou rouge, matière écrite en clair sur chaque fiche."
-intro: "La **chaise de bar en cuir** séduit par sa tenue et son toucher. Nos cinq modèles sont en **simili cuir**, et nous l'écrivons : cognac capitonné, blanc sur bois, gris, anthracite ou rouge matelassé."
+intro: "La **chaise de bar en cuir** séduit par sa tenue et son toucher. Nos modèles sont en **simili cuir**, et nous l'écrivons : cognac capitonné, blanc sur bois, gris, rouge matelassé ou noir."
 bouton: "Tout savoir sur la chaise de bar en cuir"
 ---
 

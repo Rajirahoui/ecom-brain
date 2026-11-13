@@ -1,7 +1,7 @@
 ---
 seo_titre: "Chaise de bar noire, métal ou velours | Le Tabouret de Bar"
 seo_description: "Optez pour une chaise de bar noire : métal empilable, velours matelassé ou simili cuir réglable. Le noir qui tient avec une cuisine blanche ou bois."
-intro: "La **chaise de bar noire** va avec tout, et c'est sa force. Métal, velours matelassé, simili cuir ou transparent sur pieds noirs : sept modèles pour un **contraste** net sur un îlot clair."
+intro: "La **chaise de bar noire** va avec tout, et c'est sa force. Métal, velours matelassé, simili cuir ou transparent sur pieds noirs : de quoi créer un **contraste** net sur un îlot clair."
 bouton: "Tout savoir sur la chaise de bar noire"
 ---
 

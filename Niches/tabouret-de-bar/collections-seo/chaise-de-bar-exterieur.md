@@ -1,6 +1,6 @@
 ---
 seo_titre: "Chaise de bar extérieur pour terrasse | Le Tabouret de Bar"
-seo_description: "Installez une chaise de bar d'extérieur sur la terrasse ou le balcon : bois d'acacia ou résine, faits pour dedans comme dehors, de 75 à 80 cm d'assise."
+seo_description: "Installez une chaise de bar d'extérieur sur la terrasse ou le balcon : bois d'acacia ou résine, style Adirondack ou pliants, de 62 à 80 cm d'assise."
 intro: "Une **chaise de bar d'extérieur** doit encaisser la pluie, le soleil et le sable des pieds nus. Nos modèles, en bois d'acacia ou en résine, vont du **mange-debout** de la terrasse à l'îlot de la cuisine."
 bouton: "Tout savoir sur la chaise de bar d'extérieur"
 ---
@@ -11,7 +11,7 @@ Dehors, le bar prend mille formes : une table haute sur la **terrasse**, un comp
 
 ### Quelle hauteur de chaise de bar pour une table haute d'extérieur ?
 
-Une table haute d'extérieur mesure souvent 105 à 110 cm, comme un comptoir. Il faut alors 75 à 80 cm d'assise. Notre tabouret rond en acacia de 75 cm sert un plan de 100 à 105 cm ; notre modèle pliant en résine noire de 80 cm, un plan de 105 à 110 cm. Ces deux sièges sans dossier vont dedans comme dehors.
+Une table haute d'extérieur mesure souvent 105 à 110 cm, comme un comptoir. Il faut alors 75 à 80 cm d'assise. Notre tabouret rond en acacia de 75 cm sert un plan de 100 à 105 cm ; nos modèles pliants en résine, de 77 à 80 cm, un plan de 105 à 110 cm. Pour une table de jardin plus basse, notre modèle style Adirondack s'assoit à 62 cm.
 
 ### Peut-on laisser une chaise de bar d'extérieur dehors toute l'année ?
 

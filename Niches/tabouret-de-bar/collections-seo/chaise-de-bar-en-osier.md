@@ -1,7 +1,7 @@
 ---
 seo_titre: "Chaise de bar en osier tressé | Le Tabouret de Bar"
-seo_description: "Choisissez une chaise de bar en osier ou en cannage : dossier tressé sur bois clair et lin, 66 à 67 cm d'assise pour un îlot de 90 à 97 cm."
-intro: "La **chaise de bar en osier** apporte le charme de la **vannerie** à une cuisine moderne. Dossier tressé sur bois clair et lin, ou cannage sur cadre noyer : deux modèles de 66 et 67 cm d'assise."
+seo_description: "Choisissez une chaise de bar en osier ou en cannage : dossier tressé sur bois clair et lin, cannage sur noyer, ou résine tressée pour dehors."
+intro: "La **chaise de bar en osier** apporte le charme de la **vannerie** à une cuisine moderne. Dossier tressé sur bois clair et lin, cannage sur cadre noyer, ou résine tressée pour la terrasse."
 bouton: "Tout savoir sur la chaise de bar en osier"
 ---
 
@@ -15,6 +15,6 @@ Oui, l'excès d'eau. L'osier se travaille humide, mais une fois sec il n'aime ni
 
 ### Chaise de bar en osier naturel ou en résine tressée ?
 
-L'osier naturel est plus léger, plus doux au toucher et vieillit joliment ; il reste à l'intérieur. La résine tressée imite son tressage en fibre synthétique : elle supporte la pluie et le soleil, mais n'a ni la patine ni l'odeur de la **fibre végétale**. Pour la cuisine, le naturel l'emporte ; pour la terrasse, la résine.
+L'osier naturel est plus léger, plus doux au toucher et vieillit joliment ; il reste à l'intérieur. La résine tressée imite son tressage en fibre synthétique : elle supporte la pluie et le soleil, mais n'a ni la patine ni l'odeur de la **fibre végétale**. Pour la cuisine, le naturel l'emporte ; pour la terrasse, la résine, comme sur notre modèle en résine tressée noire et acacia.
 
 Pour un îlot de 90 cm, voyez nos [chaises de bar de 65 cm](/collections/chaise-de-bar-65-cm) ; pour la fibre de palmier, nos [chaises de bar en rotin](/collections/chaise-de-bar-rotin).

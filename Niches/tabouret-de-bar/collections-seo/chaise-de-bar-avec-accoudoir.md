@@ -1,7 +1,7 @@
 ---
 seo_titre: "Chaise de bar avec accoudoirs | Le Tabouret de Bar"
-seo_description: "Posez les bras au repas : chaise de bar avec accoudoirs, en velours ou simili cuir, fixe ou réglable de 53 à 84 cm, pivotante pour trois modèles."
-intro: "La **chaise de bar avec accoudoirs** est un petit **fauteuil de bar** : on y pose les bras, on s'y cale, on y reste. Six modèles en velours ou simili cuir, dont trois qui pivotent."
+seo_description: "Posez les bras au repas : chaise de bar avec accoudoirs, en velours ou simili cuir, fixe, réglable ou pivotante, et même en résine pour la terrasse."
+intro: "La **chaise de bar avec accoudoirs** est un petit **fauteuil de bar** : on y pose les bras, on s'y cale, on y reste. En velours, en simili cuir ou en résine pour la terrasse, fixe ou pivotante."
 bouton: "Tout savoir sur la chaise de bar avec accoudoirs"
 ---
 

@@ -1,7 +1,7 @@
 ---
 seo_titre: "Chaise de bar en rotin naturel | Le Tabouret de Bar"
-seo_description: "Craquez pour une chaise de bar en rotin : cannage sur cadre bois ou rotin tressé sur acier noir, 66 cm d'assise pour un plan de 89 à 99 cm."
-intro: "La **chaise de bar en rotin** fait entrer l'**esprit bord de mer** dans la cuisine, sans le poids d'un siège massif. Nos deux modèles s'assoient à 66 cm, la hauteur d'un îlot standard."
+seo_description: "Craquez pour une chaise de bar en rotin : cannage sur bois ou rotin tressé sur acier noir à 66 cm, résine effet rotin pour dehors."
+intro: "La **chaise de bar en rotin** fait entrer l'**esprit bord de mer** dans la cuisine, sans le poids d'un siège massif. Cannage ou rotin tressé à 66 cm pour l'îlot, résine effet rotin pour la terrasse."
 bouton: "Tout savoir sur la chaise de bar en rotin"
 ---
 
@@ -9,7 +9,7 @@ bouton: "Tout savoir sur la chaise de bar en rotin"
 
 Le rotin est une liane de palmier, pas un bois. Il pousse surtout dans les forêts d'Indonésie, d'où vient l'essentiel du rotin mondial. Sa tige pleine se courbe à chaud, puis se tresse ou se refend en fines lanières pour le **cannage**. Cette **fibre naturelle** donne à une chaise de bar une grande **légèreté** visuelle et une **teinte miel** qui fonce doucement avec les années.
 
-Nos deux chaises la travaillent de deux façons : un dossier en cannage sur cadre de bois teinte noyer, ou un rotin tressé naturel posé sur une **structure en métal noir**. Le contraste fait tout l'effet : un air de bistrot côté ville, une **ambiance vacances** côté jardin d'hiver, avec ce qu'il faut de bohème.
+Nos chaises la travaillent de plusieurs façons : un dossier en cannage sur cadre de bois teinte noyer, un rotin tressé naturel posé sur une **structure en métal noir**, ou une résine effet rotin pour dehors. Le contraste fait tout l'effet : un air de bistrot côté ville, une **ambiance vacances** côté jardin d'hiver, avec ce qu'il faut de bohème.
 
 ### Chaise de bar en rotin ou en osier : quelle différence ?
 

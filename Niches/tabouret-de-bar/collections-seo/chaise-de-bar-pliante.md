@@ -1,7 +1,7 @@
 ---
 seo_titre: "Chaise de bar pliante, gain de place | Le Tabouret de Bar"
-seo_description: "Gagnez de la place avec une chaise de bar pliante : sortie pour recevoir, rangée à plat le reste du temps. Notre modèle de 80 cm va dedans et dehors."
-intro: "La **chaise de bar pliante** sort quand on reçoit et disparaît le reste du temps. Notre modèle actuel, un tabouret pliant en résine noire, s'assoit à 80 cm pour un bar de 105 à 110 cm."
+seo_description: "Gagnez de la place avec une chaise de bar pliante : sortie pour recevoir, rangée à plat le reste du temps. Plusieurs modèles vont dedans et dehors."
+intro: "La **chaise de bar pliante** sort quand on reçoit et disparaît le reste du temps. Simili bleu à dossier ovale, panneau façon bois ou résine noire à haut dossier, de 60 à 80 cm d'assise."
 bouton: "Tout savoir sur la chaise de bar pliante"
 ---
 
@@ -11,7 +11,7 @@ Dans un **studio** ou une **petite cuisine**, chaque siège en trop gêne le pas
 
 ### Une chaise de bar pliante est-elle stable ?
 
-Oui, si le mécanisme est franc. Vérifiez trois choses : un **verrouillage** qui bloque les pieds en position ouverte, une assise qui ne bouge pas sous le poids, et des embouts qui tiennent au sol. Une fois dépliée, la stabilité dépend surtout de l'écartement des pieds : plus il est large, moins la chaise bascule quand on se tourne. Notre modèle de 80 cm, sans dossier, reste léger et se porte d'une main grâce à la poignée découpée dans l'assise.
+Oui, si le mécanisme est franc. Vérifiez trois choses : un **verrouillage** qui bloque les pieds en position ouverte, une assise qui ne bouge pas sous le poids, et des embouts qui tiennent au sol. Une fois dépliée, la stabilité dépend surtout de l'écartement des pieds : plus il est large, moins la chaise bascule quand on se tourne. Nos modèles en résine restent légers et se portent d'une main grâce à leur poignée découpée.
 
 ### Comment ranger des chaises de bar pliantes ?
 
