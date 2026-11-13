@@ -36,7 +36,7 @@
   "Pourquoi choisir un tabouret de bar pivotant ?|On s'assoit et on se lève sans reculer le tabouret, et on se tourne vers la cuisine ou vers la pièce pour parler.",
   "Et si la hauteur ne va pas ?|Vous avez 14 jours après réception pour nous le retourner."
  ],
- "description_html": "<p><strong>Acheter un tabouret de bar en ligne, c'est deviner la hauteur.</strong> Celui-ci se règle avec la manette sous l'assise, de 53 à 73 cm : chacun sa hauteur, autour d'un îlot central, d'un plan snack ou d'un bar. Pour un îlot de 90 cm, réglez l'assise vers 63 cm : il reste environ 27 cm pour les jambes.</p><h2>Un tabouret de bar en velours noir fait pour les repas</h2><ul><li>Un dossier qui monte à 37 cm au-dessus de l'assise et se prolonge en accoudoirs : on reste adossé du petit-déjeuner au dîner.</li><li>Une assise de 41 cm de large et 38 cm de profondeur.</li><li>Un repose-pieds rond pour ne pas avoir les jambes dans le vide.</li></ul><h2>Vérin à gaz et socle de 41 cm</h2><p>Le tabouret repose sur un vérin à gaz et un socle rond en métal noir de 41 cm de diamètre. Le fabricant annonce une charge maximale de 150 kg. L'assise pivote à 360° : on se tourne vers la cuisine ou vers la pièce sans reculer le tabouret.</p><h2>Un velours noir, matelassé en losanges</h2><p>Un tissu effet velours noir, matelassé en grands losanges sur le dossier et les accoudoirs, sur un piètement noir mat : un tabouret tout noir qui tranche sur une cuisine blanche ou en bois clair. Le poil change de reflet selon le sens où on le caresse : c'est l'aspect normal du velours.</p><p>Par lot de 2.</p>",
+ "description_html": "<p><strong>Acheter un tabouret de bar en ligne, c'est deviner la hauteur.</strong> Celui-ci se règle avec la manette sous l'assise, de 53 à 73 cm : chacun sa hauteur, autour d'un îlot central, d'un plan snack ou d'un bar. Pour un îlot de 90 cm, réglez l'assise vers 63 cm : il reste environ 27 cm pour les jambes.</p><h2>Un tabouret de bar en velours noir fait pour les repas</h2><ul><li>Un dossier qui monte à 37 cm au-dessus de l'assise et se prolonge en accoudoirs : on reste adossé du petit-déjeuner au dîner.</li><li>Une assise de 41 cm de large et 38 cm de profondeur.</li><li>Un repose-pieds rond pour ne pas avoir les jambes dans le vide.</li></ul><h2>Un tabouret de bar stable : vérin à gaz et socle de 41 cm</h2><p>Le tabouret repose sur un vérin à gaz et un socle rond en métal noir de 41 cm de diamètre. Le fabricant annonce une charge maximale de 150 kg. L'assise pivote à 360° : on se tourne vers la cuisine ou vers la pièce sans reculer le tabouret.</p><h2>Le velours noir du tabouret de bar, matelassé en losanges</h2><p>Un tissu effet velours noir, matelassé en grands losanges sur le dossier et les accoudoirs, sur un piètement noir mat : un tabouret tout noir qui tranche sur une cuisine blanche ou en bois clair. Le poil change de reflet selon le sens où on le caresse : c'est l'aspect normal du velours.</p><p>Par lot de 2.</p>",
  "tags": [
   "tabouret-de-bar-velours",
   "tabouret-de-bar-noir",
@@ -120,6 +120,7 @@
    "hauteur du dossier : 37 cm (vue de profil)",
    "hauteur d'assise : 53 à 73 cm (verticale, du sol au-dessus de l'assise)",
    "socle : Ø 41 cm"
-  ]
+  ],
+  "controle": "13/11 : les 9 images ouvertes et relues (forme, couleur, textes) ; carte d'avis contrôlée en zoom, texte exact."
  }
 }

@@ -38,13 +38,13 @@ Provisoire : **259.90 €** le lot de 2 (fournisseur 103.25 € × 2,5, arrondi 
 
 **Un tabouret de bar en velours crème, avec un dossier tressé qui se voit de toute la pièce.** La manette sous l'assise règle la hauteur de 55 à 77 cm : chacun sa hauteur, autour d'un îlot central de 90 cm comme d'un bar de 105 cm.
 
-### Un dossier tressé en velours
+### Le dossier tressé du tabouret de bar en velours
 
 - Des bandes de velours crème tressées entre deux montants dorés : le dossier tient le bas du dos sans alourdir le tabouret.
 - Une assise ronde et rembourrée de 40 cm, cerclée de métal doré.
 - Un repose-pieds doré à 40,5 cm du sol, pour ne pas avoir les jambes dans le vide.
 
-### Un piètement doré, du cerclage au socle
+### Un tabouret de bar doré, du cerclage au socle
 
 Le pied, le cerclage de l'assise, le repose-pieds et le socle rond sont en métal doré : il réchauffe une cuisine blanche, en marbre ou en bois clair. Le fabricant annonce une charge maximale de 113 kg.
 

@@ -44,11 +44,11 @@ Provisoire : **189.90 €** le lot de 2 (fournisseur 73.01 € × 2,5, arrondi �
 - Une assise de 41 cm de large et 38 cm de profondeur.
 - Un repose-pieds rond pour ne pas avoir les jambes dans le vide.
 
-### Vérin à gaz et socle de 41 cm
+### Un tabouret de bar stable : vérin à gaz et socle de 41 cm
 
 Le tabouret repose sur un vérin à gaz et un socle rond en métal noir de 41 cm de diamètre. Le fabricant annonce une charge maximale de 150 kg. L'assise pivote à 360° : on se tourne vers la cuisine ou vers la pièce sans reculer le tabouret.
 
-### Un velours noir, matelassé en losanges
+### Le velours noir du tabouret de bar, matelassé en losanges
 
 Un tissu effet velours noir, matelassé en grands losanges sur le dossier et les accoudoirs, sur un piètement noir mat : un tabouret tout noir qui tranche sur une cuisine blanche ou en bois clair. Le poil change de reflet selon le sens où on le caresse : c'est l'aspect normal du velours.
 
