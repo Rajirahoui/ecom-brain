@@ -8,4 +8,5 @@ Une fiche = un carrousel (`assets/carrousels/`) + une description SEO. Source de
 | [Tabouret de bar à coussins, tissu vert, réglable — lot de 2](tabouret-coussins-tissu-vert.md) | Temu 601101558970824 | 229.90 € | `tabouret-de-bar-vert-confortable-reglable-lot-de-2` |
 | [Tabouret de bar simili cuir marron, 4 pieds acier — lot de 2](tabouret-simili-cuir-marron.md) | Temu 601102599222829 | 299.90 € | `tabouret-de-bar-simili-cuir-marron-65-cm-lot-de-2` |
 | [Tabouret de bar tissu gris clair, hauteur réglable — lot de 2](tabouret-tissu-lin-gris-clair.md) | Temu 601099657140716 | 189.90 € | `tabouret-de-bar-tissu-gris-clair-reglable-lot-de-2` |
+| [Tabouret de bar velours bleu, dossier haut, réglable — lot de 2](tabouret-velours-bleu-dossier-haut.md) | Temu 601099676112099 | 249.90 € | `tabouret-de-bar-velours-bleu-reglable-lot-de-2` |
 | [Tabouret de bar velours marron, réglable et pivotant — lot de 2](tabouret-velours-pivotant-marron.md) | Temu 601101906944196 | 219.90 € | `tabouret-de-bar-velours-marron-reglable-lot-de-2` |

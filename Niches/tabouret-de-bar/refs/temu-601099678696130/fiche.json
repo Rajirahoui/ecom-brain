@@ -1,0 +1,133 @@
+{
+  "plateforme": "temu",
+  "id": "601099678696130",
+  "titre": "2pcs Bar Stools Designer Stool Bistro Stool 360° Rotatable Infinitely Height Adjustable With Backrest Made Of Faux Leather And Steel",
+  "prix": "79,73€",
+  "vendus": 436,
+  "vendeur": null,
+  "specs": [
+    {
+      "nom": "Material",
+      "valeurs": [
+        "Steel"
+      ]
+    },
+    {
+      "nom": "Item Shape",
+      "valeurs": [
+        "Oval"
+      ]
+    },
+    {
+      "nom": "Seat Material",
+      "valeurs": [
+        "Faux leather"
+      ]
+    },
+    {
+      "nom": "Barstool Features",
+      "valeurs": [
+        "Adjustable"
+      ]
+    },
+    {
+      "nom": "Frame Material",
+      "valeurs": [
+        "Metal"
+      ]
+    },
+    {
+      "nom": "Style",
+      "valeurs": [
+        "Modern"
+      ]
+    },
+    {
+      "nom": "Power Supply",
+      "valeurs": [
+        "Use Without Electricity"
+      ]
+    },
+    {
+      "nom": "Contain Wooden Materials",
+      "valeurs": [
+        "No"
+      ]
+    },
+    {
+      "nom": "Battery Properties",
+      "valeurs": [
+        "Without Battery"
+      ]
+    },
+    {
+      "nom": "Assembled or not",
+      "valeurs": [
+        "Yes"
+      ]
+    },
+    {
+      "nom": "Gas Spring Level",
+      "valeurs": [
+        "Level 2"
+      ]
+    },
+    {
+      "nom": "Item ID",
+      "valeurs": [
+        "GJ334371"
+      ]
+    },
+    {
+      "nom": "Origin",
+      "valeurs": [
+        "Guangdong, China"
+      ]
+    }
+  ],
+  "variantes": [
+    {
+      "specs": [
+        "Color: Brown",
+        "Quantity: 2pcs"
+      ],
+      "prix": "79,73€",
+      "stock": 35,
+      "image": "https://img.kwcdn.com/product/fancy/4faf9b43-4bc1-4451-bbfc-9457c5c0b975.jpg"
+    },
+    {
+      "specs": [
+        "Color: Dark Brown",
+        "Quantity: 2pcs"
+      ],
+      "prix": "79,73€",
+      "stock": 20,
+      "image": "https://img.kwcdn.com/product/fancy/6168bb08-3f54-4243-8135-12b887f897df.jpg"
+    },
+    {
+      "specs": [
+        "Color: Anthracite",
+        "Quantity: 2pcs"
+      ],
+      "prix": "79,73€",
+      "stock": 35,
+      "image": "https://img.kwcdn.com/product/fancy/fd35024b-6ac9-4fd0-b6b1-1434bc43c016.jpg"
+    },
+    {
+      "specs": [
+        "Color: Grey",
+        "Quantity: 2pcs"
+      ],
+      "prix": "79,73€",
+      "stock": 20,
+      "image": "https://img.kwcdn.com/product/fancy/952cad8a-2f58-48b1-85e9-f239e93ed323.jpg"
+    }
+  ],
+  "url_source": "https://www.temu.com/fr-en/2pcs-bar-stools-designer-stool-bistro-stool-360-rotatable--height-adjustable-with-backrest-made-of-faux-leather-and-steel-g-601099678696130.html",
+  "recupere_le": "2026-11-12",
+  "images": {
+    "galerie": 9,
+    "variantes": 4,
+    "description": 0
+  }
+}
