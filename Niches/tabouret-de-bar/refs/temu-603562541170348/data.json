@@ -1,0 +1,100 @@
+{
+ "url": "https://www.temu.com/fr-en/set-of-4-bar-stool-set-72-cm-backless-bar-chairs-with-metal-legs-footrest-kitchen-breakfast-stools-industrial-counter-height-stools-for--pub-g-603562541170348.html",
+ "goodsId": 603562541170348,
+ "name": "Set of 4 Bar Stool Set, 72 cm Backless Bar Chairs with Metal Legs & Footrest, Kitchen Breakfast Stools, Industrial Counter Height Stools for Home, Cafe & Pub",
+ "price": "70,54€",
+ "sold": "283 sold",
+ "gallery": [
+  "https://img-eu.kwcdn.com/local-goods-img/2066d91998/47aa3fc6-8d53-4e28-8a81-a7abce5ab3de.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/2066d91998/c52a3b9d-4673-4cc4-8f1f-ffb7bddcb381.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/2066d91998/8fc1793c-d120-4f5f-8201-e638b9265107.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Material",
+   "values": [
+    "Metal",
+    "Wood",
+    "Hardwood"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 0,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Power Supply",
+   "values": [
+    "Use Without Electricity"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 0
+  },
+  {
+   "key": "Contain Wooden Materials",
+   "values": [
+    "Yes"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 0,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Wood Formation Type",
+   "values": [
+    "Fiberboard"
+   ],
+   "refPid": 4098,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 0
+  },
+  {
+   "key": "Brand",
+   "values": [
+    "GOFLAME"
+   ],
+   "refPid": 1960,
+   "referenceId": 110027302676,
+   "enhanceDisplay": 0
+  },
+  {
+   "key": "Item ID",
+   "values": [
+    "1VQX33VGX"
+   ],
+   "copyable": 1,
+   "customProperty": 2,
+   "enhanceDisplay": 0
+  },
+  {
+   "key": "Origin",
+   "values": [
+    "Anhui, China"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "text": "Specifications:\nColor: Rustic Brown & Black\nMaterial: Metal, Engineered Wood\nOverall Dimensions: 12\" x 12\" x 28\"/30 x 30 x 72 cm (L x W x H)\nHeight of Footrests: 9\"/23 cm\nSuitable Table Height: 35\"-39\"/89-99 cm\nMax Load Capacity: 330 lbs/150 kg\nNet Weight: 28.5 lbs/13 kg\nPackage Includes:\n4 x Bar Stools\n1 x User Guide"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/2066d91998/c52a3b9d-4673-4cc4-8f1f-ffb7bddcb381.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Color:color",
+   "price": "70,54€",
+   "stock": 21
+  }
+ ],
+ "review": {},
+ "reviews": []
+}
