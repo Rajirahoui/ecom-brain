@@ -7,9 +7,9 @@ statut: en cours (nuit du 12 au 13/11)
 
 # Recherche Early — méthode des coachs, niche par niche (nuit du 12 au 13/11/2026)
 
-## ☀️ RAPPORT DU MATIN — 13/11, version finale (06h00, relue à 06h40)
+## ☀️ RAPPORT DU MATIN — 13/11, version finale (06h00, relue et mise à jour à 06h33)
 
-**En bref** : 45 passes TrendTrack (C-1 à C-45), 244 pages Meta lues, aucun bridage (témoin stable). **9 produits restent validés.** 2 ont été déclassés au petit matin par la nouvelle règle « mot-clé avant de valider » : N-10 n'est pas Early, N-4 est rétrogradé. Passé 03h, l'univers TT des objets est épuisé. Les 12 dernières passes (sans niche, mono-produit, petits prix, onglet Produits, langues, portée UE, multi-pages, delta) n'ont rien sorti de neuf.
+**En bref** : 48 passes TrendTrack (C-1 à C-48), 257 pages Meta lues, aucun bridage (témoin trybullseyeblower à 608 à 06h20). **9 produits restent validés.** 2 ont été déclassés au petit matin par la nouvelle règle « mot-clé avant de valider » : N-10 n'est pas Early, N-4 est rétrogradé. Passé 03h, l'univers TT des objets est épuisé. Les 15 dernières passes (C-34 à C-48 : sans niche, mono-produit, petits prix, onglet Produits, langues, portée UE, multi-pages, applis, ouvertures sans niche, deltas) n'ont rien sorti de neuf. **France revue à 06h25 : N-2 Kokoon passe « en course »** (6 boutiques FR depuis le 23/10).
 
 **Méthode de la nuit** : les filtres TrendTrack v3 relevés le 12/11 (niche, bébé, croissance des ads, pages Facebook, CA, langues, tris par portée et dépense), joués comme les coachs (vidéo 013), niche par niche.
 - départ : boutiques créées depuis moins de 3 mois, 60 pubs ou plus ;
@@ -275,4 +275,5 @@ Velora surmatelas bambou ✅ preuve (douvea.com seul, 15 pubs depuis le 06/10) �
 - 06h21 — Témoin trybullseyeblower.com = **608** (120 lues) ✓ ; Meta : 244 pages sur la nuit + témoin, aucun bridage. Passe C-48 = DELTA n°7 : 1 seule boutique jamais vue (mykinstone.com, bague, pubs depuis le 02/11) → TT n'a rien indexé d'utile depuis 05h45.
 - 06h26 — France revue sur les validés (6 pages) : **N-2 Kokoon** « couverture chauffante à porter » FR = **18 pubs, 6 boutiques depuis le 23/10** (colody.fr 05/11, eclire.com 09/11, parisells.com 09/11, domea-shop.com 12/11, bonnejourne.fr 23/10, mitoufli.com 28/10) → France passe de « preuve » à **⚠️ en course** ; **N-8** « tableau blanc statique » FR = 1 pub, « tableau blanc sans perçage » FR = 0, expression exacte « tableau blanc électrostatique » FR = 0 ; « film tableau blanc » FR affiche 56 mais une seule pub lisible → à regarder à la main, France libre par ailleurs.
 - 06h30 — wildvineco.com (maisons à papillons, revue le 24/11) : **1 006 actives** (1 199 le 12/11), plus ancienne le 23/10 ; France « maison à papillons » et « maison colibri » = aucun vendeur du produit (homonymes : cosmétiques Colibri, calendrier de l'Avent) → France libre, revue maintenue au 24/11.
-Prochaine passe : 06h40 relecture du rapport (cron d794e7ab) ; à 06h40 relecture du rapport (cron d794e7ab) et mise à jour si une passe d'ici là change quelque chose. (cron d794e7ab) ; d'ici là, contrôles Meta de la liste « à surveiller » échue d'ici le 15/11.
+- 06h33 — Relecture du rapport : chiffres mis à jour (48 passes, 257 pages Meta), France de N-2 corrigée dans le tableau et dans « En bref ». Tableau, trio, idées hors Early, déclassés et prochaines étapes : cohérents avec le journal.
+Prochaine passe : la recherche continue (cron 64107c1c) ; les validés restent ceux du rapport ; prochaines revues datées 14-15/11. (cron d794e7ab) ; à 06h40 relecture du rapport (cron d794e7ab) et mise à jour si une passe d'ici là change quelque chose. (cron d794e7ab) ; d'ici là, contrôles Meta de la liste « à surveiller » échue d'ici le 15/11.
