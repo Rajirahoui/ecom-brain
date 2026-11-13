@@ -26065,16 +26065,17 @@
    "note": "314 actives (compteur du domaine, les 70 lues sont toutes Flysaucers), 28 de plus d'1 mois, 0 de plus de 3 mois (1re pub le 23/08 : 3 mois atteints le 23/11), 0 inactive (à revérifier) ; produit = mini quadricoptère classique à arceaux et manette blanche, sans caméra, fiche créée le 11/08 ; aucun chiffre TT (rattrapage)",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=flysaucers.com",
    "lu_le": "2026-11-13",
-   "par": "coach-meta"
+   "par": "coach-meta",
+   "verif_france_le": "2026-11-13 19h05 : 315 actives ce soir (70 lues, toutes vers les fiches du drone), avantJ30 20 sur les 70 lues"
   },
   "france": {
-   "verdict": "✅ preuve (provisoire)",
+   "verdict": "⚠️ copie déconseillée",
    "expressions": [
     "mini drone [FR] : 99 actives",
-    "drone enfant [FR] : 23",
+    "drone enfant [FR] : 23 (dont 12 vers le même drone chez Monde Enfants / Belle Enfance)",
     "drone ovni [FR] : 0"
    ],
-   "concurrents": "direct récent : nolyaa.com « Mini LED Drone » (41,90 EUR, même type de mini quadricoptère à arceaux et manette blanche), 5 pubs lues, plus ancienne le 01/11 ; à vérifier : belleenfance.fr + mondeenfants.fr (même boutique, mêmes images) « mini drone RC stunt flyer pour enfants », 8 pubs depuis le 07/11 + 4 depuis le 31/07 : fiche non lue (Shopify bloque les lectures depuis ce poste, erreur 429) ; si c'est le même drone, installé depuis plus de 3 mois → ⚠️ copie déconseillée ; indirects : drone soucoupe volante LED (Belle Enfance), Dronvexa 4K (caméra), DJI, Temu"
+   "concurrents": "MÊME DRONE confirmé le 13/11 à 19h05 sur la Bibliothèque (visuels comparés) : drone de poche « BEST » à LED rangé dans une manette blanche façon manette de jeu, hélices orange, sans caméra, identique aux vidéos Flysaucers. mondeenfants.fr (page Monde Enfants) : 4 pubs actives vers /products/mini-drone-rc-stunt-flyer-pour-enfants, toutes lancées le 31/07/2026 (installé depuis plus de 3 mois) ; belleenfance.fr (page Belle Enfance, même boutique) : 8 pubs actives vers /products/mini-drone-rc-stunt-flyer-pour-enfants, lancées du 07/11 au 10/11 (relance récente). Autres : nolyaa.com « Mini LED Drone » (même type, 5 pubs, depuis le 01/11). Indirects : drone soucoupe volante LED et drone UFO à détection de mouvement (Belle Enfance, depuis le 07/09), Dronvexa 4K (caméra), DJI, Temu. « drone enfant » [FR] : 23 actives."
   },
   "valide_le": "2026-11-13"
  },
