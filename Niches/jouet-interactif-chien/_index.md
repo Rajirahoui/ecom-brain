@@ -48,4 +48,5 @@ tags: [ecom, niche]
   - Le produit reste en BROUILLON. Sur l'accueil, la carte 1 affiche une image et un prix de secours tant qu'il est en brouillon.
   - Contrôle visuel fait par le domaine d'aperçu `shopifypreview.com` (il rend le thème publié). Captures 1440 et 390 px et planches comparées avec lekverk : `screenshots-lekverk/` (`comparaison-fiche-ordi.jpg`, `comparaison-accueil-ordi.jpg`, versions mobile).
   - Corrigé après le contrôle : texte noir sur noir du bandeau, accents du titre, icônes de paiement du pied, bouton des avis, carte produit en erreur Liquid.
+- 2026-11-13 (22h40) — Page Facebook Tildane : nouvelle photo de profil, les 3 blocs du logo sur fond blanc (`facebook/photo-profil-tildane-blocs.png`). Le nom « Tildane » est gardé, à la demande de Raji. La bio parle encore de jouets pour chien.
 - Pas de BRIEF NICHE ni d'anti-doublon formel : c'est une base de travail demandée telle quelle, pas une passe du pipeline.
