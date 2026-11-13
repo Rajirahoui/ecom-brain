@@ -99,4 +99,7 @@ statut: en cours (nuit du 12 au 13/11)
 - 01h30 — Fournisseurs : N-4 (oreiller Kidream) trouvé (lien dans la fiche N-4) ; N-6 (sécheur corporel Halo) toujours introuvable sur AliExpress (« full body dryer stand », « body dryer standing platform » → supports de sèche-cheveux) → 1688 / Alibaba.
 ### 13/11 ≈ 01h35 — Passe C-22 « DELTA du départ » (niches d'objets + Bébé + niches exclues ≤ 10 fiches, comparé à tous les relevés de la nuit)
 - Relevé `early-travail/coach-depart-delta2.json` : 4 nouvelles boutiques ; objets : **nabora.ca** (cintres pliables « multipliez votre espace par 9 », CA, 85 ads TT, 1 fiche, 1re semaine 31/08) et shavepro.eu (rasoir « SafePro 4.0 », 60 ads) ; le reste = compléments.
-Prochaine passe : lot Meta après la pause (01h38) = témoin + nabora.ca (actives, inactives, France « cintres gain de place ») + shavepro.eu ; puis DELTA suivant vers 02h30.
+### 13/11 01h39 — Lot Meta (heure 01h39-02h39 ; témoin trybullseyeblower **606** ✓) — 8 pages
+- ❌ nabora.ca : la fiche poussée est une « lanière de précision » (pas les cintres), une pub depuis le 15/07 et 339 inactives.
+- ❌ shavepro.eu (« SafePro 4.0 », tondeuse corps homme/femme, IT, 59,99-69,99 €) : 62 actives depuis le 29/09, 25 inactives ✅ Meta, **mais le même produit « SafePro » est vendu en France par safeprotect.eu depuis le 07/05** (54 pubs FR, 258 au total sous ce nom) → direct installé depuis plus de 6 mois = **⚠️ copie déconseillée en France** + produit de soin du corps (proche beauté) → non retenu.
+Prochaine passe : DELTA du départ vers 02h30 ; vers 05h30 revérification des validés à 0 inactive (thekokoon.co, mynurvik.com, shopmilim.com, waykind.shop) ; rapport du matin à 06h40.
