@@ -1,12 +1,38 @@
 ---
 type: journal
 title: Journal sessions
-updated: 2026-11-12
+updated: 2026-11-13
 ---
 
 # 📜 Journal sessions
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
+
+## [2026-11-13] — Tabouret de bar : build du thème depuis les maquettes, méga-menu, 9 produits avec carrousel + fiche SEO (nuit, PC Windows, Raji absent)
+
+**Contexte.** Raji a demandé de mettre en place la maquette (accueil + fiche, mêmes polices, photos et palette), de faire le méga-menu, puis de sourcer « chaque bon tabouret de Temu » avec photos et description SEO, et de continuer toute la nuit.
+
+**Fait.**
+- Plan d'exécution et décisions prises sans Raji : `docs/superpowers/plans/2026-11-12-tabouret-build-nuit.md`.
+- **Thème** : copie d'Horizon devenue « Le Tabouret de Bar — maquette », **publiée** (boutique toujours sous mot de passe ; Horizon gardé).
+  - Mise en page `tb` avec le CSS des maquettes préfixé `.tb`.
+  - Polices auto-hébergées (Tenor Sans, DM Sans, Gloock).
+  - 17 blocs d'accueil générés par `_Scripts/tb_theme_build.py`, photos provisoires modifiables dans l'éditeur.
+  - Fiche produit branchée sur les metafields `tbar.*`.
+  - Vérifié en 1440 et 390 px. Débordement mobile corrigé (`min-width:0` et puces sur plusieurs lignes).
+- **Méga-menu** : `main-menu` sur 3 niveaux, 58 collections automatiques par tag (`_Scripts/tb_collections_menu.py`).
+- **Sourcing** : 9 produits DRAFT, carrousels générés par Codex CLI avec `_Scripts/tb_carrousel.py`, fiches avec `tb_fiche_md.py`, envoi avec `tb_produits.py`.
+- **Écartés** : 5 fiches Temu aux cotes contradictoires ou doublons de forme.
+
+**Appris.**
+- `codex.exe` à la racine de `%LOCALAPPDATA%/OpenAI/Codex/bin` est ancien (0.130) et plante sur `model_reasoning_effort = "ultra"`. Le bon binaire est dans le sous-dossier en hash (0.167).
+- Lancer 8 Codex en parallèle sature la mémoire (512 Mo chacun) : en lancer 5 au plus.
+- Un onglet Temu en arrière-plan bloque `dl_product_images.mjs` : l'activer d'abord (`/json/activate`).
+- Temu passe en captcha après une quinzaine d'ouvertures de fiches dans la nuit.
+- Le domaine de prévisualisation des brouillons (`shopifypreview.com`) ignore `preview_theme_id` : il rend le thème publié.
+- Les fiches Temu se contredisent souvent sur la hauteur d'assise. La règle tenue : pas de fiche quand les cotes ne concordent pas.
+
+**Prochaine étape.** Raji : `Niches/tabouret-de-bar/Build — reste manuel.md`, puis le captcha Temu (Chrome du port 9251). Ensuite : prix réels (étape 3) et passe SEO des collections (étape 7).
 
 ## [2026-11-12] — le-sac-chat : lien payant pas acheté, solde e-Referer toujours 15 € (après-midi)
 

@@ -2,7 +2,7 @@
 type: niche
 niche: "Tabouret de bar"
 statut: build
-etape_suivante: "Boutique « Le Tabouret de Bar » configurée comme Estrora (domaine, mail, marché, livraison, pages légales, menu du pied). Reste : BRIEF NICHE (marque, angle, offre), produit, thème. Carte, identité, Shopify Payments et forfait : Raji."
+etape_suivante: "Build v1 fait (nuit du 12-13/11) : thème maquette publié, méga-menu, 58 collections, 9 produits DRAFT avec carrousel + fiche SEO. Reste : bloquants de « Build — reste manuel » (photos provisoires, cartes inventées de l'accueil, prix réels, provenance de l'avis), captcha Temu à résoudre pour reprendre le sourcing."
 store_url: "nkzpcw-1y.myshopify.com"
 live_depuis: ""
 conv_pct: ""
@@ -10,7 +10,7 @@ aov: ""
 dernier_feedback: ""
 raison_abandon: ""
 created: 2026-11-11
-updated: 2026-11-11
+updated: 2026-11-13
 tags: [ecom, niche]
 ---
 
@@ -57,3 +57,12 @@ tags: [ecom, niche]
     - **Coloris :** le marron n'est vendu qu'en lot de 4 chez le fournisseur.
     - **Puces de `Copy.md` :** à réaligner sur ce modèle (hauteur réglable, 150 kg, manger midi et soir, pivot).
   - **Logo et pied de page communs aux deux pages** : logo en 3 étages sur le modèle de Maison Pavane (« LE » / « Tabouret » en Gloock / « DE BAR ») ; pied de page sur le modèle de harnais-chien-expert.fr, en palette A. Les `[crochets]` sont à remplir au sourcing : éco-participation, charge admise, mousse, pays d'expédition, frais de retour, pièces de rechange.
+
+- 2026-11-13, nuit (Raji absent, ordre : « continue toute la nuit »). Plan : `docs/superpowers/plans/2026-11-12-tabouret-build-nuit.md`.
+  - **Thème « Le Tabouret de Bar — maquette » publié** (`211229081925`). Horizon d'origine gardé (`211074908485`).
+    - Accueil et fiche produit à l'identique des maquettes : mêmes polices auto-hébergées, palette A, photos provisoires dans Fichiers.
+    - Méga-menu à 3 niveaux et 58 collections automatiques par tag.
+    - Sources : `theme-src/`. Scripts : `_Scripts/tb_*.py`.
+  - **9 produits DRAFT**, chacun avec un carrousel de 9 images (`assets/carrousels/`) et une fiche SEO (`fiches-produits/`) : velours marron, simili cognac, lin gris clair, coussins vert, coque beige, velours bleu, simili noir ajouré, velours gris à accoudoirs, simili gris chromé à accoudoirs.
+  - **Écartés** pour cotes contradictoires ou doublon de forme : 5 fiches Temu (raisons dans le registre `.superpowers/sdd/2026-11-12-tabouret-build-nuit/progress.md`).
+  - **Ce qui bloque le retrait du mot de passe** : `Build — reste manuel.md`. **Temu en captcha** depuis 04h30 environ : à résoudre à la main dans le Chrome du port 9251.
