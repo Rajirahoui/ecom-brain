@@ -33,9 +33,19 @@
       ]
     },
     "statut": "a-surveiller",
-    "revoir_le": "2026-12-13",
+    "revoir_le": "2026-12-06",
     "ajoute_le": "2026-11-13T08:15:50+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 153,
+      "plus_1_mois": 0,
+      "plus_ancienne_pub": "2026-11-06",
+      "liens": "143× coozen.com/discount/COZY = lien code promo, pas la fiche (page Coozen)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=coozen.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta",
+      "note": "143 pubs lues sur 153 ; la recherche avant J-30 affiche un compteur de 8 mais la page dit « Aucune publicité ne correspond » (compteur fantôme, idem avant le 06/11)"
+    }
   },
   {
     "domaine": "tinydiscover.com",
@@ -56,9 +66,19 @@
       ]
     },
     "statut": "a-surveiller",
-    "revoir_le": "2026-12-13",
+    "revoir_le": "2026-11-30",
     "ajoute_le": "2026-11-13T08:21:22+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 39,
+      "plus_1_mois": 0,
+      "plus_ancienne_pub": "2026-10-31",
+      "liens": "39× fiche miniscope (page Tiny Discover)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=tinydiscover.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta",
+      "note": "Meta ne voit que 39 pubs actives (TT : 62)"
+    }
   },
   {
     "domaine": "thecherishcompany.com",
@@ -79,9 +99,18 @@
       ]
     },
     "statut": "a-surveiller",
-    "revoir_le": "2026-12-13",
+    "revoir_le": "2026-11-28",
     "ajoute_le": "2026-11-13T08:36:02+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 149,
+      "plus_1_mois": 0,
+      "plus_ancienne_pub": "2026-10-29",
+      "liens": "137× fiche alticoddle-six-layer-muslin-cotton-blanket | 12× /pages/ltc-muslin-7r (pages : 144× The Cherish Company, 5× AgeAura)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=thecherishcompany.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    }
   },
   {
     "domaine": "getembrely.com",
@@ -102,9 +131,19 @@
       ]
     },
     "statut": "a-surveiller",
-    "revoir_le": "2026-12-13",
+    "revoir_le": "2026-11-15",
     "ajoute_le": "2026-11-13T08:36:02+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 137,
+      "plus_1_mois": 0,
+      "plus_ancienne_pub": "2026-10-16",
+      "liens": "137× fiche embrely-embernest-mat (page Embrely)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=getembrely.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta",
+      "note": "les plus anciennes pubs (16/10) passent le cap d'1 mois le 15/11"
+    }
   },
   {
     "domaine": "7e1yqp-uk.myshopify.com",
@@ -125,10 +164,26 @@
         63
       ]
     },
-    "statut": "a-surveiller",
-    "revoir_le": "2026-12-13",
+    "statut": "rejete",
     "ajoute_le": "2026-11-13T08:36:02+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 0,
+      "plus_1_mois": 0,
+      "liens": "aucune pub trouvée sur Meta au nom du domaine (pubs actives et avant J-30 : 0)",
+      "mot_cle_marque": "orthobed : 675 pubs actives, 240 lues dont 109 lancées avant J-30 et 25 avant J-90 (plus ancienne 2026-06-03)",
+      "plus_ancien_vendeur": "garden-trend.store (page Home & Garden Trend), pubs actives depuis le 2026-06-03",
+      "autres_domaines_marque": [
+        "garden-trend.store (76 pubs lues, depuis 2026-06-03)",
+        "homegardentrend.com (158 pubs lues, depuis 2026-09-17, page OrthoBed)",
+        "garden-deal.myshopify.com (1 pub, 2026-11-08)"
+      ],
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=orthobed",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "raison": "PAS Early : la marque OrthoBed est en pub depuis le 03/06/2026 sur garden-trend.store (25 pubs actives de plus de 3 mois) ; la boutique argentine n'a aucune pub Meta à son nom de domaine",
+    "rejete_le": "2026-11-13"
   },
   {
     "domaine": "trylumora.us",
@@ -149,9 +204,19 @@
       ]
     },
     "statut": "a-surveiller",
-    "revoir_le": "2026-12-13",
+    "revoir_le": "2026-12-05",
     "ajoute_le": "2026-11-13T08:36:02+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 62,
+      "plus_1_mois": 0,
+      "plus_ancienne_pub": "2026-11-05",
+      "liens": "62× fiche merry-glow-christmas-projector (page Lumora)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=trylumora.us",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta",
+      "note": "produit de Noël : au 05/12 la saison sera presque finie"
+    }
   },
   {
     "domaine": "revillow.com",
@@ -172,9 +237,18 @@
       ]
     },
     "statut": "a-surveiller",
-    "revoir_le": "2026-12-13",
+    "revoir_le": "2026-12-02",
     "ajoute_le": "2026-11-13T08:36:02+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 61,
+      "plus_1_mois": 0,
+      "plus_ancienne_pub": "2026-11-02",
+      "liens": "61× fiche contour (page Revillow)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=revillow.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    }
   },
   {
     "domaine": "ferkona.com",
@@ -209,9 +283,19 @@
       ]
     },
     "statut": "a-surveiller",
-    "revoir_le": "2026-12-13",
+    "revoir_le": "2026-12-09",
     "ajoute_le": "2026-11-13T08:36:02+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 20,
+      "plus_1_mois": 0,
+      "plus_ancienne_pub": "2026-11-09",
+      "liens": "11× fiche table à puzzle | 7× christmas-mega-sale | 2× interactive laser (pages : 13× HappyCart, 7× Block-xh)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=ferkona.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta",
+      "note": "Meta ne voit que 20 pubs actives (TT : 77), dont 11 vers la table"
+    }
   },
   {
     "domaine": "safenails.fr",
@@ -232,9 +316,19 @@
       ]
     },
     "statut": "a-surveiller",
-    "revoir_le": "2026-12-13",
+    "revoir_le": "2026-12-11",
     "ajoute_le": "2026-11-13T09:36:12+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 25,
+      "plus_1_mois": 0,
+      "plus_ancienne_pub": "2026-11-11",
+      "liens": "25× fiche stickers-test-boisson-safenails (page Safe Nails)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=safenails.fr",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta",
+      "note": "Meta ne voit que 25 pubs actives (TT : 235), toutes du 11/11"
+    }
   },
   {
     "domaine": "kidipilo.com",
@@ -254,9 +348,19 @@
       ]
     },
     "statut": "a-surveiller",
-    "revoir_le": "2026-12-13",
+    "revoir_le": "2026-12-10",
     "ajoute_le": "2026-11-13T09:36:12+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 47,
+      "plus_1_mois": 0,
+      "plus_ancienne_pub": "2026-11-10",
+      "liens": "15× /fr-fr/products/ziploop | 13× /fr-fr/products/the-magic-water-elf-kidipilo | 10× fluffart (fr) | 9× fluffart (de) (page Kidipilo)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=kidipilo.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta",
+      "note": "seulement 13 pubs vers le Magic Water Elf ; la boutique pousse 3 produits"
+    }
   },
   {
     "domaine": "bylykta.us",
@@ -277,9 +381,19 @@
       ]
     },
     "statut": "a-surveiller",
-    "revoir_le": "2026-12-13",
+    "revoir_le": "2026-11-29",
     "ajoute_le": "2026-11-13T09:36:12+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 80,
+      "plus_1_mois": 0,
+      "plus_ancienne_pub": "2026-10-30",
+      "liens": "22× lykta-b1-iter-candle | 18× lykta-hosting-candle | 18× lykta-black-friday-deal-candle | 6× lykta-b3-nose-blind-candle-2 (page LYKTA)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=bylykta.us",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta",
+      "note": "même marque sur lykta.jp (note TT) : non vérifiée sur Meta, à faire au prochain passage"
+    }
   },
   {
     "domaine": "ehrlichrein.de",
@@ -299,9 +413,19 @@
       ]
     },
     "statut": "a-surveiller",
-    "revoir_le": "2026-12-13",
+    "revoir_le": "2026-12-11",
     "ajoute_le": "2026-11-13T09:36:12+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 179,
+      "plus_1_mois": 0,
+      "plus_ancienne_pub": "2026-11-11",
+      "liens": "67× fiche milben-fangkarten (pages : 36× Janina Baum, 19× Der Naturelle HausHalt, 12× EhrlichRein)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=ehrlichrein.de",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta",
+      "note": "67 pubs lues sur 179 ; contrôle « avant le 11/11 » = 0 pub, donc toutes lancées le 11/11 ou après"
+    }
   },
   {
     "domaine": "try-verdigrove.com",
@@ -321,8 +445,18 @@
       ]
     },
     "statut": "a-surveiller",
-    "revoir_le": "2026-12-13",
+    "revoir_le": "2026-12-10",
     "ajoute_le": "2026-11-13T09:36:12+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 55,
+      "plus_1_mois": 0,
+      "plus_ancienne_pub": "2026-11-10",
+      "liens": "30× /pages/copper-before-the-frost | 25× fiche verdigrove-copper-antenna (pages : 31× Crumbee, 12× The Patient Garden with Nancy Whitfield, 12× Verdigrove)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=try-verdigrove.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta",
+      "note": "même produit chez rootrinse.com (note TT) : non vérifié sur Meta, à faire au prochain passage"
+    }
   }
 ]
