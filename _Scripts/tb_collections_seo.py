@@ -36,6 +36,7 @@ XLSX = RACINE / "04_CERVEAU_NICHE_ET_SOURCING/Recherches/2026-11-02 — Mots-cl�
 INTERDITS = ["livraison", "gratuit", "garantie", "fait main", "[", "data-start"]
 BASES = {"tabouret-de-bar": r"\btabourets?( hauts?)? de bar\b", "chaise-de-bar": r"\bchaises?( hautes?)? de bar\b"}
 MOTS_VIDES = {"et", "en", "avec", "cm"}
+MARQUE = "Le Tabouret de Bar"  # layout/tb.liquid ajoute « · Le Tabouret de Bar » au title qui ne le contient pas
 
 
 @dataclass(frozen=True)
@@ -207,8 +208,9 @@ def controler(src: Source, sem: list[str]) -> list[str]:
         if normaliser(mot) in tout or mot in corps_html:
             err.append(f"texte interdit : {mot}")
 
-    if len(src.seo_titre) > 60 or not porte_mot_cle(src.seo_titre, h):
-        err.append(f"titre SEO : {len(src.seo_titre)} caractères ou mot-clé absent")
+    affiche = len(src.seo_titre) + (0 if MARQUE in src.seo_titre else len(f" · {MARQUE}"))
+    if affiche > 60 or not porte_mot_cle(src.seo_titre, h):
+        err.append(f"titre SEO : {affiche} caractères affichés (60 au plus) ou mot-clé absent")
     if not 110 <= len(src.seo_description) <= 155:
         err.append(f"meta description : {len(src.seo_description)} caractères (110 à 155)")
     if "<" in src.bouton or not porte_mot_cle(src.bouton, h):

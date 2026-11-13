@@ -119,3 +119,10 @@ def test_lire_source(tmp_path):
 def test_hn_accueil_lus_dans_le_build():
     hn = cs.hn_accueil()
     assert "Quelle hauteur de tabouret de bar choisir ?" in hn
+
+
+def test_titre_seo_compte_la_marque_ajoutee_par_le_theme():
+    # tb.liquid ajoute « · Le Tabouret de Bar » quand le titre ne contient pas le nom de la boutique.
+    erreurs = cs.controler(source_ok(seo_titre="Tabouret de bar en bois massif et acacia"), SEM)  # 40 + 21 = 61
+    assert any("titre SEO" in e for e in erreurs), erreurs
+    assert cs.controler(source_ok(seo_titre="Tabouret de bar en bois massif et teck"), SEM) == []  # 38 + 21 = 59
