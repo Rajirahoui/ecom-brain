@@ -97,3 +97,5 @@ Par lot de 2.
 - [ ] Délai de livraison et frais de retour.
 - [ ] Cotes et charge mesurées sur un échantillon.
 - [ ] Provenance de l'avis de la slide 11 (Chirine D., tabouret velours) déclarée sur la fiche.
+- [ ] Même modèle que le velours marron (601101906944196). Autre source du gris : Temu 601101831976753, « Grey » par 2 à 93,76 € (par 3 à 138,49 €).
+- [ ] Conditionnement chez 601100684549472 : gris foncé par 2 (96,72 €), noir par 2 (73,01 €).

@@ -97,3 +97,5 @@ Par lot de 2.
 - [ ] Délai de livraison et frais de retour.
 - [ ] Cotes et charge mesurées sur un échantillon.
 - [ ] Provenance de l'avis de la slide 11 (Chirine D., tabouret velours) déclarée sur la fiche.
+- [ ] Même modèle que le velours marron (601101906944196) et que le gris (fiche séparée, décision de Raji du 13/11).
+- [ ] Conditionnement chez 601100684549472 : noir par 2 (73,01 €), gris foncé par 2 (96,72 €).

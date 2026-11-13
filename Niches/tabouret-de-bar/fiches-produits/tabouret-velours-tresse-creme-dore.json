@@ -119,5 +119,11 @@
    "repose-pieds : 40,5 cm (verticale, du sol au repose-pieds, vue de profil)"
   ],
   "controle": "13/11 : les 9 images ouvertes et relues (forme tressée, doré, cotes 51/40/55-77/98/40,5) ; carte d'avis contrôlée, texte exact. Aucun pivot affiché."
- }
+ },
+ "a_valider": [
+  "Hauteur d'assise : la planche de cotes du fournisseur donne 55 à 77 cm, son texte générique dit « environ 59 à 83 cm ». La fiche suit la planche ; mesurer à réception.",
+  "Vérin : la fiche Temu indique « Without Lifting Gas Rod » alors que les photos montrent une manette de hauteur. À confirmer avant de parler de vérin à gaz.",
+  "Pivot à 360° annoncé par le fournisseur, absent de la fiche et du carrousel tant que Raji ne l'a pas validé.",
+  "Conditionnement chez le fournisseur : crème par 2 (103,25 €) ; noir et gris clair par 4 seulement (217,73 €) ; vert des photos et gris foncé épuisés."
+ ]
 }

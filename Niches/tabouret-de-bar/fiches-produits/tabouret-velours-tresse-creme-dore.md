@@ -98,3 +98,7 @@ Par lot de 2.
 - [ ] Délai de livraison et frais de retour.
 - [ ] Cotes et charge mesurées sur un échantillon.
 - [ ] Provenance de l'avis de la slide 11 (Chirine D., tabouret velours) déclarée sur la fiche.
+- [ ] Hauteur d'assise : la planche de cotes du fournisseur donne 55 à 77 cm, son texte générique dit « environ 59 à 83 cm ». La fiche suit la planche ; mesurer à réception.
+- [ ] Vérin : la fiche Temu indique « Without Lifting Gas Rod » alors que les photos montrent une manette de hauteur. À confirmer avant de parler de vérin à gaz.
+- [ ] Pivot à 360° annoncé par le fournisseur, absent de la fiche et du carrousel tant que Raji ne l'a pas validé.
+- [ ] Conditionnement chez le fournisseur : crème par 2 (103,25 €) ; noir et gris clair par 4 seulement (217,73 €) ; vert des photos et gris foncé épuisés.

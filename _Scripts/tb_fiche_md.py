@@ -28,8 +28,7 @@ def rendre(f: dict) -> str:
     carac = "\n".join(f"| {c.split('|')[0]} | {c.split('|')[1]} |" for c in f["caracteristiques"])
     faq = "\n".join(f"| {q.split('|')[0]} | {q.split('|')[1]} |" for q in f["faq"])
     alts = "\n".join(f"{i}. {a}" for i, a in enumerate(f["alts"], 1))
-    propres = "".join(f"
-- [ ] {x}" for x in f.get("a_valider", []))
+    propres = "".join(f"\n- [ ] {x}" for x in f.get("a_valider", []))
     return f"""---
 type: fiche-produit
 niche: "Tabouret de bar"

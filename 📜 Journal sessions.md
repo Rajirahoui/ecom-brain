@@ -8,6 +8,37 @@ updated: 2026-11-13
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-13] — Tabouret de bar : 3 produits de plus, sourcing de tout le méga-menu (après-midi, PC Windows)
+
+- **3 nouveaux produits DRAFT**, chacun avec un carrousel de 9 images contrôlé image par image et une fiche SEO :
+  - velours gris matelassé (Temu 601100684549472, Deep Gray) ;
+  - velours noir matelassé (même annonce, Black) ;
+  - velours crème à dossier tressé et piètement doré (Temu 601103039285958, crème par 2).
+  - **13 produits DRAFT** au total.
+- **Décisions de Raji.**
+  - Les annonces 601100684549472 et 601101831976753 sont le même modèle que le velours marron : il veut des **fiches séparées** par couleur.
+  - Tressé doré en **crème, lot de 2** : c'est le seul coloris vendu par 2. Le vert des photos est épuisé.
+  - Nouvel ordre (mémoire `sourcing-tabouret-tout-le-menu`) : **sourcer pour toutes les catégories du méga-menu**, même les produits vendus par 4 en le signalant, **sans plus poser de question**.
+- **Refusé** : une slide avis signée « Marie M. » avec un texte qui fusionnait trois avis fournisseur. C'était un faux avis. Les slides avis gardent la carte de Chirine D. mot pour mot.
+- **Méga-menu lu par l'API** : 58 collections. Douze recherches Temu, une par catégorie manquante (bois, rotin et osier, transparent, pliant, sans dossier, rouge, bleu canard, extérieur, pro, terracotta, plastique, scandinave). Les résultats sont dans le scratchpad de session.
+- **14 annonces retenues** pour la suite :
+  - 601099662939845 : bistro en métal ;
+  - 603562541170348 : sans dossier, **par 4** ;
+  - 601099666161500 : selle en bois, **à l'unité** ;
+  - 608917560108173 : pliant ;
+  - 605726634248141 : résine tressée, extérieur ;
+  - 604384222104195 : rotin bohème ;
+  - 601099677866368 : bois et simili ;
+  - 604085990334732 : acacia, extérieur ;
+  - 601099685252829 : plastique ;
+  - 603976200220155 : empilable, **par 4** ;
+  - 603735682040120 : scandinave blanc et bois ;
+  - 601099625246036 : rouge ? ;
+  - 605630802820401 : bleu canard ? ;
+  - 606676593809584 : transparent.
+- **Bloqué** : **vérification Temu** (puzzle de tuyaux) sur les fiches produits depuis 15h05 environ. Les pages de recherche passent. Raji la résout à la main, sans contournement. La reprise est automatique ensuite.
+- Outillage : `_Scripts/tb_fiche_md.py` accepte une liste `a_valider` propre à chaque produit, avec un test dans `_Scripts/test_tb_fiche_md.py`. Les H2 des descriptions contiennent tous « tabouret de bar », règle vérifiée par `tb_produits.py`.
+
 ## [2026-11-13] — Tabouret de bar : texte SEO de l'accueil (à valider) et 10e produit (matin, PC Windows)
 
 - **Demande de Raji** : SEO de l'accueil à fond (H1 à H4, textes, copywriting nourri du persona, des verbatims et de la carte sémantique), puis les collections ; continuer les carrousels.
