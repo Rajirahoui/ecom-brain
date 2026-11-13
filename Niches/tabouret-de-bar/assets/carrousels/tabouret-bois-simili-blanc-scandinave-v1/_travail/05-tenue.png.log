@@ -1,6 +1,0 @@
-Reading additional input from stdin...
-{"type":"thread.started","thread_id":"01a1d58e-ed72-75f3-9724-2bfe9e2615fd"}
-{"type":"turn.started"}
-2026-11-13T15:38:04.414963Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://127.0.0.1:27124/mcp/)")))
-2026-11-13T15:38:06.738067Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://127.0.0.1:27124/mcp/)")))
-2026-11-13T15:38:09.779054Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://127.0.0.1:27124/mcp/)")))
