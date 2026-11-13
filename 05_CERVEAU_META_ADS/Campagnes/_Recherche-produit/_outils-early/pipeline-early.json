@@ -48987,9 +48987,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:04:52+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=boodeco.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-21"
  },
  {
   "domaine": "s3xhiw-05.myshopify.com",
@@ -49036,9 +49048,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:04:52+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub vers retroadvance.com ; le mot-clé ne montre que 3 actives de la page « Retro Advance » vers apply.retroadv.com (formulaire, depuis le 13/05), sans lien avec la fiche",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=retroadvance.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-21"
  },
  {
   "domaine": "squezzly.myshopify.com",
@@ -49087,9 +49111,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:04:52+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=wondereveofficial.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-21"
  },
  {
   "domaine": "beatboxstore-store.myshopify.com",
@@ -57702,6 +57738,442 @@
   "priorite": "basse",
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T00:14:30+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tryrevigor.com",
+  "produit": "32GB Memory Card",
+  "fiche": "https://tryrevigor.com/products/32gb-memory-card-kids-microscope",
+  "prix": 19,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 22/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-08-22",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:19:39+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "markethousee.com",
+  "produit": "The Magic Elf Kit",
+  "fiche": "https://markethousee.com/products/the-magic-elf-kit",
+  "prix": 64.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 22/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-08-21",
+   "w1": "2026-08-17",
+   "visites": 448,
+   "courbe": [
+    3,
+    1,
+    4,
+    5,
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:19:39+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "105 ads TT au total"
+ },
+ {
+  "domaine": "juegalis.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 22/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-08-21",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    2,
+    1,
+    4,
+    3,
+    4,
+    7,
+    8,
+    5,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:19:39+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "assivo.co",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 22/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 3,
+   "creation": "2026-08-21",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    2,
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:19:39+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "briksen.shop",
+  "produit": "24FT Round Winter Pool Cover – Heavy Duty 500D Above Ground Pool Cover with Windproof Straps, Tear & UV Resistant",
+  "fiche": "https://briksen.shop/products/24ft-round-winter-pool-cover-heavy-duty-500d-above-ground-pool-cover-with-windproof-straps-tear-uv-resistant",
+  "prix": 32.21,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 22/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-08-21",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    2,
+    2,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:19:39+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "snowhaven.co",
+  "produit": "Red Barn & Horses Christmas Village",
+  "fiche": "https://snowhaven.co/products/red-barn-horses-christmas-village",
+  "prix": 49.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 22/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-08-21",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    10,
+    2,
+    0
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:19:39+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lumotrek.com",
+  "produit": "LumoTrek Headlamp",
+  "fiche": "https://lumotrek.com/products/lumotrek-headlamp",
+  "prix": 34.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 22/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-08-20",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    18,
+    5,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:19:39+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "thekento.com",
+  "produit": "Kento One | Retro Handheld Game Console",
+  "fiche": "https://thekento.com/products/kento-one",
+  "prix": 69.9,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 22/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-08-20",
+   "w1": "2026-08-24",
+   "visites": 1893,
+   "courbe": [
+    3,
+    6,
+    10,
+    9,
+    10,
+    10,
+    11,
+    14,
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:19:39+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "pokecardrepair.com",
+  "produit": "Renew - Trading Card Cleaner",
+  "fiche": "https://pokecardrepair.com/products/renew-trading-card-cleaner",
+  "prix": 39.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 22/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-08-20",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    2,
+    2,
+    2,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:19:39+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kidootr.com",
+  "produit": "KIDOO™ 72 Parça Manyetik Yapı & Keşif Seti",
+  "fiche": "https://kidootr.com/products/72-parca-manyetik-yapi-kesif-seti",
+  "prix": 1599.99,
+  "devise": "TRY",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 22/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-08-19",
+   "w1": null,
+   "visites": 1104,
+   "courbe": [
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:19:39+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "gigglepal.com",
+  "produit": "GigglePal Pocket: Creative Pack",
+  "fiche": "https://gigglepal.com/products/gigglepal-creative-pack-copy",
+  "prix": 10,
+  "devise": "GBP",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 22/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-08-19",
+   "w1": "2026-08-24",
+   "visites": 0,
+   "courbe": [
+    32,
+    24,
+    18,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:19:39+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "247 ads TT au total (32 → 24 → 18 depuis le 24/08) ; nature du « Pocket Creative Pack » à 10 £ à préciser"
+ },
+ {
+  "domaine": "shaefa-store.myshopify.com",
+  "produit": "Limited Time Offer - 50% Off!   Portable Mini Pickleball Court Set with Net – Indoor & Outdoor",
+  "fiche": "https://shaefa-store.myshopify.com/products/limited-time-offer-50-off-portable-mini-pickleball-court-set-with-net-indoor-outdoor",
+  "prix": 36.98,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 22/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 3,
+   "creation": "2026-08-19",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    5,
+    2,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:19:39+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "squisays.com",
+  "produit": "SquiSays™ Squirrel Talking Flash Cards",
+  "fiche": "https://squisays.com/products/squisays%E2%84%A2-early-education-toy",
+  "prix": 59.99,
+  "devise": "HKD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 22/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 1,
+   "fiches": 2,
+   "creation": "2026-08-18",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    2,
+    2,
+    0,
+    0,
+    1
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:19:39+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tinytoy.hu",
+  "produit": "🐍 Turbó Kígyó - távirányítós Snake játék",
+  "fiche": "https://tinytoy.hu/products/turbo-kigyo-taviranyitos-snake-jatek",
+  "prix": 18990,
+  "devise": "HUF",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 22/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-08-18",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:19:39+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
