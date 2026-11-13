@@ -42,10 +42,15 @@ def images_source():
 def cle_kie():
     return dict(l.split('=', 1) for l in open(os.path.expanduser('~/.kie.env')).read().split('\n') if '=' in l)['KIE_API_KEY'].strip()
 
-def api(url, corps=None):
-    r = urllib.request.Request(url, data=json.dumps(corps).encode() if corps is not None else None,
-                               headers={'Authorization': f'Bearer {cle_kie()}', 'Content-Type': 'application/json'})
-    return json.load(urllib.request.urlopen(r, timeout=300))
+def api(url, corps=None, essais=4):
+    for n in range(essais):   # relance sur coupure réseau (SSL EOF vu le 13/11 avec 8 envois en parallèle)
+        try:
+            r = urllib.request.Request(url, data=json.dumps(corps).encode() if corps is not None else None,
+                                       headers={'Authorization': f'Bearer {cle_kie()}', 'Content-Type': 'application/json'})
+            return json.load(urllib.request.urlopen(r, timeout=300))
+        except OSError:
+            if n == essais - 1: raise
+            time.sleep(4 * (n + 1))
 
 def recolorer(i):
     sortie, brut = CLES / f'kie-{i:02d}.png', CLES / f'codex-{i:02d}.png'
@@ -53,6 +58,22 @@ def recolorer(i):
     orig = CLES / f'orig-{i:02d}.png'
     if i in SANS_MAINS:
         Image.open(orig).resize((720, 720), Image.LANCZOS).save(sortie); return f'{i} : sans mains, original gardé'
+    # 13/11 23h : quota Codex épuisé jusqu'au 14/11 2h28 -> retouche par Kie (Nano Banana Edit, ~4 crédits, ~25 s).
+    u = televerser(orig)
+    rep = api('https://api.kie.ai/api/v1/jobs/createTask', {'model': 'google/nano-banana-edit', 'input': {
+        'prompt': ("Edit this photo: change ONLY the skin color of the hands to medium-dark brown skin with short natural nails, same hand pose "
+                   "and fingers. Keep every other pixel identical: same framing, same white markers, same glowing neon drawings exactly as they are, "
+                   "same board, same table, same light. No text, no logo."),
+        'image_urls': [u], 'output_format': 'png', 'image_size': '1:1'}})
+    t = rep['data']['taskId']
+    for _ in range(90):
+        time.sleep(5)
+        d = api(f'https://api.kie.ai/api/v1/jobs/recordInfo?taskId={t}')['data']
+        if d.get('state') == 'success':
+            urllib.request.urlretrieve(json.loads(d['resultJson'])['resultUrls'][0], brut)
+            Image.open(brut).convert('RGB').resize((720, 720), Image.LANCZOS).save(sortie); return f'{i} : OK (Kie)'
+        if d.get('state') == 'fail': return f"{i} : ÉCHEC Kie {d.get('failMsg')}"
+    return f'{i} : délai dépassé'
     brief = CLES / f'brief-{i:02d}.txt'
     brief.write_text("Recreate this exact video frame as faithfully as possible: same square framing, same camera angle, same light, "
                      "same transparent acrylic LED board, same glowing neon drawings exactly as they are (same strokes, same colors, nothing added "
