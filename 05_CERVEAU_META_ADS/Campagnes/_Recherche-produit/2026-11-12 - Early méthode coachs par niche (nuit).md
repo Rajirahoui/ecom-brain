@@ -152,4 +152,8 @@ Velora surmatelas bambou ✅ preuve (douvea.com seul, 15 pubs depuis le 06/10) �
   - oreiller ergonomique enfant (N-4 Kidream) : aussi sovepute.com (« Sovita », NO) et nubose.cl (oreiller cervical, CL) ;
   - baume cuir et bois (N-7 Milim) : aussi doncera (« Don Cera, cire restauratrice pour bois et cuir », AR, depuis le 05/10) ;
   - cuiseur d'œufs micro-ondes « UovoLampo » (FR/IT, 27 actives, depuis le 05/10) = petit.
+### 13/11 ≈ 02h45 — Passe C-28 « MOYENNE 7 JOURS » ouverte (30-59 ads) et élargie (créées du 16/05 au 14/08, ≥ 60)
+- Relevé `early-travail/coach-m7b.json` : 36 boutiques absentes des relevés, rien de neuf à valider (bracelets personnalisés, bible illustrée, radio météo NOAA américaine). **Deux informations sur des validés** :
+  - **mynurvik.com (N-5 kintsugi)** : TT donne comme best-seller un « Propolis Balm for Eczema & Psoriasis » (70 USD) et une 1re semaine de pubs au 24/08 → la boutique **teste plusieurs produits** ; sur Meta, les 55 pubs actives vont toutes au kit kintsugi (depuis le 14/10). Réserve ajoutée : boutique testeuse.
+  - **getbamboomattress.com** (« Bamboo Mattress Topper », US, 39 ads en moyenne, pubs depuis **juin**) → le surmatelas bambou de Velora existe chez un autre vendeur depuis 5 mois : la tendance est plus ancienne que Velora (Velora reste Early, le produit un peu moins).
 Prochaine passe : DELTA du départ vers 03h00 ; vers 05h30 revérification des validés à 0 inactive (thekokoon.co, mynurvik.com, shopmilim.com, waykind.shop) ; rapport du matin final à 06h40.
