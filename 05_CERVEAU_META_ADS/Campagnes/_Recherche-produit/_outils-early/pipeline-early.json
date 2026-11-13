@@ -3789,9 +3789,21 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T14:16:21+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": null,
+   "note": "0 pub active sur Meta pour le domaine",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=venzita.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-20"
  },
  {
   "domaine": "becwar.myshopify.com",
@@ -3815,9 +3827,21 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T14:16:21+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": null,
+   "note": "0 pub active sur Meta (expression exacte du domaine)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=becwar.myshopify.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-20"
  },
  {
   "domaine": "pofipet.com",
@@ -3844,9 +3868,21 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T14:16:21+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": null,
+   "note": "0 pub active sur Meta pour le domaine",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=pofipet.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-20"
  },
  {
   "domaine": "hiyumiandco.com",
@@ -3867,9 +3903,21 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T14:16:21+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": null,
+   "note": "0 pub active sur Meta pour le domaine",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=hiyumiandco.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-20"
  },
  {
   "domaine": "quiet-rest.com",
@@ -3896,9 +3944,21 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T14:16:21+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": null,
+   "note": "mot-clé pollué (compteur 50 001, 54 lues : aucune vers quiet-rest.com) ; 0 pub active réelle",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=quiet-rest.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-20"
  },
  {
   "domaine": "forgepeakc.myshopify.com",
@@ -3921,9 +3981,21 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T14:16:21+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": null,
+   "note": "0 pub active sur Meta (expression exacte du domaine)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=forgepeakc.myshopify.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-20"
  },
  {
   "domaine": "chatetmalice.com",
@@ -3945,9 +4017,21 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T14:16:21+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": null,
+   "note": "0 pub active sur Meta pour le domaine",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=chatetmalice.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-20"
  },
  {
   "domaine": "wittre.myshopify.com",
@@ -3972,9 +4056,21 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T14:16:21+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": null,
+   "note": "expression exacte : compteur 1, 0 pub lisible ; 0 pub active réelle",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=wittre.myshopify.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-20"
  },
  {
   "domaine": "piovel.myshopify.com",
@@ -36671,7 +36767,7 @@
    "couleur": "rouge",
    "avant_J90": 0,
    "liens_ok": null,
-   "note": "mot-clé du domaine pollué (compteur 355, 5 lues, aucune vers nf0p4u-3e : WhatsApp, autre boutique myshopify) ; 0 pub active réelle ; marque « Boostrelo » relue au lot suivant",
+   "note": "mot-clé du domaine pollué (compteur 355, 5 lues, aucune vers nf0p4u-3e : WhatsApp, autre boutique myshopify) ; marque « Boostrelo » : 0 pub ; 0 pub active réelle",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=nf0p4u-3e.myshopify.com",
    "lu_le": "2026-11-13",
    "par": "coach-meta"
@@ -37084,9 +37180,23 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T16:01:02+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 8,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-12",
+   "liens": "8 vers la fiche the-25-week-learn-build-kit (pages Factor Academy, Teresa Wheeler) ; le reste du compteur 717 = mot-clé pollué (autres « academy »)",
+   "note": "trop jeune et trop petit",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=factor-academy.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-12"
  },
  {
   "domaine": "vexiqa.com",
@@ -37108,9 +37218,23 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T16:01:02+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 13,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-10",
+   "liens": "9 lues sur 13 : 7 vers la fiche elbow-sleeve, 2 vers l'advertorial /pages/elbow-pain-report (pages Joint & Tendon Health Network, Dr. Rachel Moreno)",
+   "note": "trop jeune et trop petit ; angle santé (faux médecin, « rapport douleur du coude »)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=vexiqa.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-10"
  },
  {
   "domaine": "wuffelio.com",
@@ -37129,9 +37253,23 @@
    "courbe": []
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T16:01:02+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 17,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-09",
+   "liens": "17 vers la fiche erhoehter-hundenapf-kleine-hunde (page Wuffelio)",
+   "note": "trop jeune et trop petit",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=wuffelio.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-09"
  },
  {
   "domaine": "nordiskdyne.no",
@@ -37152,9 +37290,23 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T16:01:02+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 33,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-07",
+   "liens": "30 vers la fiche nordisk-dyne-2-i-1-dyne, 3 vers sovepluggene (bouchons d'oreilles) (pages Nordisk Dyne 27, Astrid Solberg 6)",
+   "note": "trop jeune et trop petit",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=nordiskdyne.no",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-07"
  },
  {
   "domaine": "earsy.co",
@@ -37176,9 +37328,23 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T16:01:02+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 15,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-03",
+   "liens": "15 vers la fiche earsy-lift en versions norvégienne (5), danoise (4), polonaise (4), anglaise (2) (page Earsy) ; 1 pub sans rapport (golf, 07/09)",
+   "note": "trop jeune et trop petit",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=earsy.co",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-03"
  },
  {
   "domaine": "camelotflame.com",
@@ -37200,9 +37366,22 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-13T16:01:53+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 10,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": false,
+   "plus_ancienne_pub": "2026-11-05",
+   "liens": "10 vers l'accueil camelotflame.com/ (page CamelotFlame)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=camelotflame.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "raison": "liens vers l'accueil"
  },
  {
   "domaine": "nanomist.se",
@@ -37225,9 +37404,24 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-13T16:01:53+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": null,
+   "plus_ancien_vendeur": "belorna.com (Belorna, Italie : « pistola anti-odori per animali », 95 actives, 1re pub le 02/08/2026)",
+   "autres_domaines_marque": "najboljakupovina.rs (« NanoMist™ dezinfek… », 1 pub, 09/11)",
+   "liens": "0 pub vers nanomist.se ; le mot-clé ramène 95 pubs Belorna vers belorna.com/products/belorna-pistola-anti-odori-per-animali",
+   "note": "compteur 245 ; limite : 3 pubs Belorna seulement avant J-90 (02/08, 08/08, 11/08)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=nanomist.se",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "raison": "PAS Early : le même pistolet anti-odeurs pour animaux est en pub depuis le 02/08 chez belorna.com (95 actives, 89 de plus d'1 mois, 3 de plus de 3 mois)"
  },
  {
   "domaine": "vitrinachile.cl",
@@ -37249,9 +37443,23 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-13T16:01:53+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 23,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": false,
+   "plus_ancienne_pub": "2026-11-10",
+   "liens": "9 foco-neblinero-40-led, 5 mini-afeitadora, 2 base para oxido, 2 malla mosquitera (page Vitrina Chile), aucune vers les lunettes de lecture",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=vitrinachile.cl",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "produit_pubs": "barre LED antibrouillard « foco neblinero 40 LED » (9), mini rasoir (5), base antirouille (2), moustiquaire magnétique (2)",
+  "raison": "boutique généraliste : pubs vers 4 produits sans lien, aucune vers les lunettes"
  },
  {
   "domaine": "kireichile.com",
@@ -37274,8 +37482,22 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T16:01:53+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 13,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-03",
+   "liens": "13 vers la fiche kirei-body-towel (page Kirei Chile)",
+   "note": "trop jeune et trop petit ; serviette exfoliante = soin du corps, à la limite de la cosmétique",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=kireichile.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-03"
  }
 ]
