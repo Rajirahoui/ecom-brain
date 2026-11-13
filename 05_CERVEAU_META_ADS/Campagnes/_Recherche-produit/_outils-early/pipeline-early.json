@@ -34842,9 +34842,23 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T15:52:44+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 15,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-08",
+   "liens": "15 vers la fiche rosa-eterna-collar-flor-preservada-en-cupula-de… (page AgaLuna)",
+   "note": "le produit inclut un collier (bijou) : à juger par Raji",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=hiloluz.store",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-08"
  },
  {
   "domaine": "atesorarecuerdos.es",
@@ -34866,9 +34880,21 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T15:52:44+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": null,
+   "note": "0 pub active sur Meta pour le domaine",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=atesorarecuerdos.es",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-20"
  },
  {
   "domaine": "tgltnstore.com",
@@ -34890,9 +34916,23 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T15:52:44+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 12,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-02",
+   "liens": "12 vers la fiche christmas-3d-illusion-area-rug… (pages Tips From Us 8, SAUNA Co. 4)",
+   "note": "saisonnier (Noël)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=tgltnstore.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-02"
  },
  {
   "domaine": "kyroera.com",
@@ -35798,9 +35838,23 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T16:01:02+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 40,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": false,
+   "plus_ancienne_pub": "2026-11-11",
+   "liens": "40 vers la fiche /products/retroly (page Retroly), aucune vers le microscope MikroMagi",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=varukraft.se",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-11",
+  "produit_pubs": "Retroly (nature non lue : fiche Shopify en 429 ; si console rétro à jeux contrefaits → hors règles)"
  },
  {
   "domaine": "zubique.pk",
@@ -35823,9 +35877,22 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T16:01:02+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 26,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-10-30",
+   "liens": "26 vers la fiche subzero-ice-face-bowl (page Zubique.pk)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=zubique.pk",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-29"
  },
  {
   "domaine": "infinirail.fr",
@@ -35847,9 +35914,23 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T16:01:02+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 27,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-06",
+   "liens": "27 vers la fiche circuit-de-train-magique (page InfiniRail)",
+   "note": "boutique française",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=infinirail.fr",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-06"
  },
  {
   "domaine": "belmorly.com",
@@ -35871,9 +35952,21 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T16:01:02+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": null,
+   "note": "0 pub active sur Meta pour le domaine",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=belmorly.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-20"
  },
  {
   "domaine": "cazanita.com",
@@ -35939,9 +36032,22 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T16:01:02+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 25,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-03",
+   "liens": "25 lues (compteur 27) vers la fiche /products/dispatisi (page Diş Patisi)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=dispatisi.com.tr",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-03"
  },
  {
   "domaine": "felexdance.com",
@@ -35962,9 +36068,21 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T16:01:02+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": null,
+   "note": "0 pub active sur Meta pour le domaine",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=felexdance.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-20"
  },
  {
   "domaine": "vakuva.com",
