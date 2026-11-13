@@ -90,4 +90,6 @@ statut: en cours (nuit du 12 au 13/11)
   - Vu aussi : OrthoBed (surmatelas en bambou, Argentine, 66 ads depuis le 26/10) = même produit que Velora → la tendance du surmatelas bambou se propage.
 ### 13/11 ≈ 01h15 — Passe C-19 « niches EXCLUES × catalogues de 11 à 30 fiches » (≥ 60 ads, créées depuis le 14/08)
 - Relevé `early-travail/coach-exclues2.json` (117 boutiques), lecteur `early-travail/lire-exclues.py` : aucun objet (sèche-cheveux Airshot = beauté, catalogues roumains, jeux de couple, bibles) → rien.
-Prochaine passe : DELTA du départ des coachs (≈ 02h00, `delta-depart.py`) + niches EXCLUES en ouverture 1 (10-59 ads, ≤ 10 fiches) pour les objets cachés.
+### 13/11 ≈ 01h20 — Passe C-20 « niches EXCLUES en ouverture 1 » (20-59 ads × ≤ 10 fiches × créées depuis le 14/08)
+- Relevé `early-travail/coach-exclues3.json` (805 boutiques, 172 sans mot exclu dans les titres) : quasi tout santé (genouillères, chaussettes, compléments), quelques objets minuscules (oreiller de genoux nuvyalabs.com 32 ads, blocs magnétiques magoplanet.com 23, hydropulseur flossora 27) → rien pour Meta.
+Prochaine passe : DELTA du départ des coachs (≈ 02h00, `delta-depart.py coach-depart-delta2.json coach-depart-1.json,coach-depart-2.json,coach-depart-delta1.json`).
