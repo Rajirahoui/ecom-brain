@@ -1,3 +1,12 @@
+MISE À JOUR DU 13/11 22h15 — TRENDTRACK SANS AGENT (ordre de Raji, prime sur les blocs suivants pour TrendTrack)
+« Avant, quand on ne passait pas par des agents, ça tournait très bien en appels API » + « passe par les appels API gratuits ». Donc :
+- la recherche TrendTrack se fait DANS LA SESSION PRINCIPALE, à chaque passage du cron, PAS par l'agent coach-trendtrack (il ne sert plus pour l'instant) ;
+- appels API GRATUITS = l'API interne du site (POST /api/v1/explorer/websites/search par fetch depuis l'onglet app.trendtrack.io, aides tt-helpers.js), JAMAIS l'API publique payante (tt-api.py) ;
+- plus de règle « une fois toutes les 3 heures » : UNE SEULE recherche (1 page de 48, nbPages = 1) à CHAQUE passage du cron, soit 12 par heure. 13/11 22h15 : la 1re recherche, 20 min après les 13 de l'agent (21h45-21h52), a été refusée (retry-after 272 s) : TT a une réserve de recherches qui se recharge lentement, ce n'est pas le mode agent ;
+- au premier RATE_LIMITED : arrêter TT jusqu'à l'heure de reprise (retry-after), noter l'heure dans le journal ;
+- même méthode que le coach (définition .claude/agents/coach-trendtrack.md) : niche par niche, départ / ouvrir / resserrer, pays un par un, jamais d'écart sur les chiffres TT, candidats en a-valider dans pipeline-early.json avec une priorité, une ligne par passe dans le journal du jour et une ligne « Prochaine passe ».
+Les coachs Meta et AliExpress restent des agents (navigateurs playwright-fb et playwright-ae).
+
 MISE À JOUR DU 13/11 08h05 — LA RECHERCHE PASSE PAR 3 AGENTS COACHS (ordre du user, prime sur tout ce qui suit)
 Le user a constaté que la méthode des coachs dérive quand une seule session la tient toute la nuit. Désormais :
 1. coach-trendtrack (.claude/agents/coach-trendtrack.md) TROUVE dans TrendTrack, par API, niche par niche (départ → ouvrir → resserrer, puis sans niche). Filtre trafic UTILISÉ (< 20 K, ordre du user du 13/11) mais on ne s'y fie pas : les boutiques à 0 visite se regardent quand même. (Remplace « jamais de filtre trafic » du 12/11.)
