@@ -17,6 +17,6 @@ Gardez 25 à 30 cm entre l'assise et le dessus du plan. Pour un bar de 110 cm, v
 
 ### Chaise de bar ou tabouret : quelle différence ?
 
-Le dossier, et ce qu'il change à la durée. Un tabouret suffit pour un café au comptoir ; une chaise de bar se garde pour le **confort prolongé**, celui d'un dîner qui s'étire. Avec des **accoudoirs**, elle devient presque un fauteuil : trois de nos modèles en ont. Sur Forum Construire, des acheteurs la comparent aux modèles Calligaris ; chez nous, chaque fiche donne la hauteur d'assise, la hauteur totale et la profondeur, pour comparer à armes égales.
+Le dossier, et ce qu'il change à la durée. Un tabouret suffit pour un café au comptoir ; une chaise de bar se garde pour le **confort prolongé**, celui d'un dîner qui s'étire. Avec des **accoudoirs**, elle devient presque un fauteuil : six de nos modèles en ont. Sur Forum Construire, des acheteurs la comparent aux modèles Calligaris ; chez nous, chaque fiche donne la hauteur d'assise, la hauteur totale et la profondeur, pour comparer à armes égales.
 
 Des **chaises assorties** en bois réchauffent un îlot clair : voyez nos [chaises de bar en bois](/collections/chaise-de-bar-bois), ou nos [chaises de bar réglables](/collections/chaise-de-bar-reglable) si chacun a sa hauteur.

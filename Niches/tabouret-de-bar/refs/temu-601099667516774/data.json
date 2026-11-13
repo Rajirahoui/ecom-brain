@@ -1,0 +1,140 @@
+{
+ "url": "https://www.temu.com/fr-en/2pcs-bar-stool-bistro-stool-designer-stool-with-backrest-made-of-velvet-and-metal-height-adjustable-rotatable-g-601099667516774.html",
+ "goodsId": 601099667516774,
+ "name": "Tabouret de Bar 2pcs Tabouret Bistro Tabouret Design avec Dossier, en Velours et Métal, Hauteur Réglable, Rotatif",
+ "price": "74,27€-76,61€",
+ "sold": "94 ventes",
+ "gallery": [
+  "https://img.kwcdn.com/product/fancy/c2a891d9-3d82-4ebd-b496-983c294aefb5.jpg",
+  "https://img.kwcdn.com/product/fancy/f40c0484-7a18-4833-9999-e2cfe4f2a4fc.jpg",
+  "https://img.kwcdn.com/product/fancy/c2a891d9-3d82-4ebd-b496-983c294aefb5.jpg",
+  "https://img.kwcdn.com/product/fancyalgo/toaster-api/toaster-processor-image-cm2in/e954de36-6e5c-11ef-a50f-0a580a699c58.jpg",
+  "https://img.kwcdn.com/product/fancy/e51cc3d6-f378-4816-b1c0-8d9707d909a7.jpg",
+  "https://img.kwcdn.com/product/fancy/0e24765b-699a-419d-8d2f-cce75a11f1f7.jpg",
+  "https://img.kwcdn.com/product/fancy/0e24765b-699a-419d-8d2f-cce75a11f1f7.jpg",
+  "https://img.kwcdn.com/product/fancy/e51cc3d6-f378-4816-b1c0-8d9707d909a7.jpg",
+  "https://img.kwcdn.com/product/fancy/f40c0484-7a18-4833-9999-e2cfe4f2a4fc.jpg",
+  "https://img.kwcdn.com/product/fancy/228b1280-390d-486a-b517-78d549de654d.jpg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Métal"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Col carré"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Moderne"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Non"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Assemblé ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 6495,
+   "referenceId": 0
+  },
+  {
+   "key": "Niveau de ressort à gaz",
+   "values": [
+    "Niveau 2"
+   ],
+   "refPid": 7973,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "NG311422"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  }
+ ],
+ "detail": [
+  {
+   "img": "https://img.kwcdn.com/product/fancy/c2a891d9-3d82-4ebd-b496-983c294aefb5.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/f40c0484-7a18-4833-9999-e2cfe4f2a4fc.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancyalgo/toaster-api/toaster-processor-image-cm2in/e954de36-6e5c-11ef-a50f-0a580a699c58.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/228b1280-390d-486a-b517-78d549de654d.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/0e24765b-699a-419d-8d2f-cce75a11f1f7.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/e51cc3d6-f378-4816-b1c0-8d9707d909a7.jpg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:Bourgogne / Quantité:2 pièces",
+   "price": "75,91€",
+   "stock": 10
+  },
+  {
+   "spec": "Couleur:Vert profond / Quantité:2 pièces",
+   "price": "76,61€",
+   "stock": 10
+  },
+  {
+   "spec": "Couleur:Gris foncé / Quantité:2 pièces",
+   "price": "74,27€",
+   "stock": 20
+  },
+  {
+   "spec": "Couleur:Noir / Quantité:2 pièces",
+   "price": "74,27€",
+   "stock": 70
+  }
+ ],
+ "review": {},
+ "reviews": []
+}

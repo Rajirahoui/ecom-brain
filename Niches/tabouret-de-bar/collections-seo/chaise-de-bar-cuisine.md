@@ -15,7 +15,7 @@ Pour un **îlot central** où l'on dîne, prenez un dossier : il soutient le dos
 
 ### Quelle chaise de bar de cuisine pour un plan snack ?
 
-Un **plan snack** est souvent posé à hauteur du plan de travail, autour de 90 cm, ou surélevé à 105-110 cm. Mesurez-le avant tout : la bonne assise se trouve 25 à 30 cm plus bas. Sur 90 cm, nos modèles fixes de 64,5 à 67 cm conviennent ; au-delà, choisissez une chaise réglable par vérin à gaz, de 53 à 83,5 cm selon le modèle.
+Un **plan snack** est souvent posé à hauteur du plan de travail, autour de 90 cm, ou surélevé à 105-110 cm. Mesurez-le avant tout : la bonne assise se trouve 25 à 30 cm plus bas. Sur 90 cm, nos modèles fixes de 64,5 à 67 cm conviennent ; au-delà, choisissez une chaise réglable par vérin à gaz, de 53 à 84 cm selon le modèle.
 
 ### Quelle hauteur de chaise de bar de cuisine pour un enfant ?
 

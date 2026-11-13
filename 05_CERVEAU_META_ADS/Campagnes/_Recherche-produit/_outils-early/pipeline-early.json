@@ -55174,5 +55174,606 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T23:54:54+01:00",
   "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "merrymochi.shop",
+  "produit": "MerryMochi™ Mystery Squishy Advent Calendar",
+  "fiche": "https://merrymochi.shop/products/merrymochi%E2%84%A2-mystery-squishy-advent-calendar",
+  "prix": 34.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 08/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-08",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:59:43+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "shopdeskcandy.com",
+  "produit": "Mystery Clicky Fidget",
+  "fiche": "https://shopdeskcandy.com/products/mystrey-clicky-fidget",
+  "prix": 14.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 08/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 3,
+   "creation": "2026-09-08",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    11,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:59:43+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "carzio.pl",
+  "produit": "Gałązka Wierzby LED 96 – Ciepła Biel, USB + Pilot",
+  "fiche": "https://carzio.pl/products/carzio",
+  "prix": 129.99,
+  "devise": "PLN",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 08/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-08",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:59:43+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "halloweensupply.co",
+  "produit": "SkyCar Race, Drift, Fly RC",
+  "fiche": "https://halloweensupply.co/products/rc-flying-car",
+  "prix": 44.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 08/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-08",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    10,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:59:43+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "vycegaming.store",
+  "produit": "Sunset-skal till PS5 DualSense",
+  "fiche": "https://vycegaming.store/products/gta-vi-ps5-controller-cover",
+  "prix": 499.99,
+  "devise": "SEK",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 08/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-08",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    4,
+    4,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:59:43+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "calendriersquishmas.com",
+  "produit": "Calendrier de l'Avent Squishy – 24 surprises de Noël",
+  "fiche": "https://calendriersquishmas.com/products/calendrier-avent-squishy",
+  "prix": 34.99,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 08/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-08",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    1,
+    12,
+    6,
+    0,
+    0
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:59:43+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lootmachine.myshopify.com",
+  "produit": "Bolso de cuero Pro Touch con Ventana Táctil Inteligente",
+  "fiche": "https://lootmachine.myshopify.com/products/bolso-billetera-portacelular-manos-libre",
+  "prix": 80900,
+  "devise": "COP",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 08/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-09-08",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    3,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:59:43+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "rewindnest.shop",
+  "produit": "RewindNest Play — Retro Handheld Console",
+  "fiche": "https://rewindnest.shop/products/rewindnest-play-retro-handheld-console",
+  "prix": 49.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 08/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-07",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    7,
+    0,
+    0
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:59:43+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "bloxyedu.com",
+  "produit": "Bloxy Türkçe Bulmaca Küpleri",
+  "fiche": "https://bloxyedu.com/products/bloxy-turkce-kupler",
+  "prix": 699,
+  "devise": "TRY",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 08/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 3,
+   "fiches": 3,
+   "creation": "2026-09-07",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    3,
+    3,
+    5,
+    5,
+    5,
+    0,
+    5,
+    1,
+    3
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:59:43+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "littleandfun.com",
+  "produit": "Cubix – I Cubetti Magnetici",
+  "fiche": "https://littleandfun.com/products/cubix-i-blocchi-magnetici-delle-mille-creazioni",
+  "prix": 37.9,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 08/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 4,
+   "creation": "2026-09-07",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    1,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:59:43+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "qg0bnm-rs.myshopify.com",
+  "produit": "Adjustable Dumbbells",
+  "fiche": "https://qg0bnm-rs.myshopify.com/products/adjustable-dumbbells",
+  "prix": 39.9,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 08/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 3,
+   "creation": "2026-09-07",
+   "w1": "2026-09-14",
+   "visites": 5294,
+   "courbe": [
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:59:43+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "averale.shop",
+  "produit": "The Singing Snowman",
+  "fiche": "https://averale.shop/products/singing-snowman",
+  "prix": 57.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 08/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-07",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:59:43+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "hallowwinmx.com",
+  "produit": "Hallow Win 2026 · Festival de la Luz",
+  "fiche": "https://hallowwinmx.com/products/hallow-win-2026-festival-de-la-luz",
+  "prix": 280,
+  "devise": "MXN",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 08/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-07",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    4,
+    1,
+    0,
+    0
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:59:43+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tryhalloween.co",
+  "produit": "31 Nights of Fright™ Countdown Box",
+  "fiche": "https://tryhalloween.co/products/31-nights-of-fright%E2%84%A2-halloween-countdown-box",
+  "prix": 49.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 08/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 4,
+   "creation": "2026-09-07",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:59:43+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "pokilonmy.com",
+  "produit": "Pokilon™ LED Drawing Board",
+  "fiche": "https://pokilonmy.com/products/pokilon%E2%84%A2-drawing-board",
+  "prix": 230,
+  "devise": "MYR",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 08/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-06",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:59:43+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "khamsyn.com",
+  "produit": "KHAMSYN Series 001",
+  "fiche": "https://khamsyn.com/products/khamsyn-series-001",
+  "prix": 104.99,
+  "devise": "CAD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 08/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-06",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    4,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:59:43+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "24luckor.se",
+  "produit": "Julgranen i flaskan – med ljus och din egen röst",
+  "fiche": "https://24luckor.se/products/julgranen-i-flaskan-med-ljus-och-din-egen-rost",
+  "prix": 399,
+  "devise": "SEK",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 08/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-09-06",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    2,
+    1,
+    1,
+    2
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:59:43+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lumipen.pl",
+  "produit": "Świecąca akrylowa tablica do pisania-LumiPen",
+  "fiche": "https://lumipen.pl/products/swiecaca-akrylowa-tablica-do-pisania-lumipen%E2%84%A2",
+  "prix": 119.99,
+  "devise": "PLN",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 08/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-06",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:59:43+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "luminoquest.shop",
+  "produit": "Discovery Microscope for Kids – 4K",
+  "fiche": "https://luminoquest.shop/products/discovery-microscope-for-kids-4k",
+  "prix": 45.95,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 08/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 5,
+   "creation": "2026-09-05",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    5,
+    4,
+    2,
+    9,
+    5,
+    4,
+    1,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:59:43+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "wheelsy.eu",
+  "produit": "Wheelsy™ Mini 1:64",
+  "fiche": "https://wheelsy.eu/products/wheelsy-1-64",
+  "prix": 49.99,
+  "devise": "PLN",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 08/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 3,
+   "creation": "2026-09-05",
+   "w1": null,
+   "visites": 1361,
+   "courbe": [
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:59:43+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "cherylecapri.com",
+  "produit": "Bicycle valve cap light，multi-color warning atmosphere light",
+  "fiche": "https://cherylecapri.com/products/bicycle-valve-cap-light-multi-color-warning-atmosphere-light",
+  "prix": 14.9,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 08/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 3,
+   "fiches": 4,
+   "creation": "2026-09-05",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    2,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:59:43+01:00",
+  "par": "session principale (TT sans agent)"
  }
 ]
