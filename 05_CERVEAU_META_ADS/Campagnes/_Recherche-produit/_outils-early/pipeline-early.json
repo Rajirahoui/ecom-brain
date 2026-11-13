@@ -33578,5 +33578,518 @@
     "statut": "a-valider",
     "ajoute_le": "2026-11-13T15:52:44+01:00",
     "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "kyroera.com",
+    "produit": "Kryoera (produit à préciser (écarter si cosmétique))",
+    "fiche": "https://kyroera.com",
+    "prix": 349,
+    "devise": "SEK",
+    "niche": "SANS niche",
+    "passe": "API mono-produit SANS niche (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches, 500 premières par ads) ; relu depuis a-relire.json",
+    "tt": {
+      "ads": 54,
+      "fiches": 1,
+      "creation": "2026-11-06",
+      "w1": "2026-11-09",
+      "visites": 0,
+      "courbe": [
+        30
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:53:33+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "trynestria.com",
+    "produit": "ORBITER RC Fighter Jet (avion de chasse télécommandé)",
+    "fiche": "https://trynestria.com",
+    "prix": 54.99,
+    "devise": "USD",
+    "niche": "SANS niche",
+    "passe": "API mono-produit SANS niche (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches, 500 premières par ads)",
+    "tt": {
+      "ads": 53,
+      "fiches": 4,
+      "creation": "2026-10-06",
+      "w1": "2026-11-09",
+      "visites": 0,
+      "courbe": [
+        53
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:53:33+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "zupanko.com",
+    "produit": "CozyCo – vyhřívaný župan (peignoir chauffant)",
+    "fiche": "https://zupanko.com",
+    "prix": 749,
+    "devise": "CZK",
+    "niche": "SANS niche",
+    "passe": "API mono-produit SANS niche (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches, 500 premières par ads) ; relu depuis a-relire.json",
+    "tt": {
+      "ads": 50,
+      "fiches": 1,
+      "creation": "2026-09-23",
+      "w1": "2026-10-05",
+      "visites": 0,
+      "courbe": [
+        25,
+        30,
+        30,
+        30,
+        40,
+        41
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:53:33+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "novavict.pl",
+    "produit": "Etui Podróżne na Kapsułki (pilulier de voyage)",
+    "fiche": "https://novavict.pl",
+    "prix": 35,
+    "devise": "PLN",
+    "niche": "SANS niche",
+    "passe": "API mono-produit SANS niche (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches, 500 premières par ads) ; relu depuis a-relire.json",
+    "tt": {
+      "ads": 48,
+      "fiches": 5,
+      "creation": "2026-10-30",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        8,
+        46
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:53:33+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "kinetraarg.myshopify.com",
+    "produit": "Tobillera Kinetra™ (chevillère)",
+    "fiche": "https://kinetraarg.myshopify.com",
+    "prix": 9999,
+    "devise": "ARS",
+    "niche": "SANS niche",
+    "passe": "API mono-produit SANS niche (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches, 500 premières par ads)",
+    "tt": {
+      "ads": 42,
+      "fiches": 3,
+      "creation": "2026-10-28",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        34,
+        36
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:53:33+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "varnk.com",
+    "produit": "Carabiner Umbrella (parapluie mousqueton)",
+    "fiche": "https://varnk.com",
+    "prix": 41.86,
+    "devise": "USD",
+    "niche": "SANS niche",
+    "passe": "API mono-produit SANS niche (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches, 500 premières par ads) ; relu depuis a-relire.json",
+    "tt": {
+      "ads": 42,
+      "fiches": 5,
+      "creation": "2026-09-07",
+      "w1": "2026-09-14",
+      "visites": 0,
+      "courbe": [
+        4,
+        11,
+        21,
+        16,
+        3,
+        20,
+        32,
+        39
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:53:33+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "miri.lt",
+    "produit": "MIRI™ Gyvūnų plaukų šalinimo pirštinė (gant anti-poils d animaux)",
+    "fiche": "https://miri.lt",
+    "prix": 29.99,
+    "devise": "EUR",
+    "niche": "SANS niche",
+    "passe": "API mono-produit SANS niche (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches, 500 premières par ads)",
+    "tt": {
+      "ads": 42,
+      "fiches": 5,
+      "creation": "2026-10-01",
+      "w1": "2026-11-09",
+      "visites": 0,
+      "courbe": [
+        24
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:53:33+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "tryveluno.com",
+    "produit": "Dumpling Squishy Christmas Advent Calendar (calendrier de l Avent squishy)",
+    "fiche": "https://tryveluno.com",
+    "prix": 39.99,
+    "devise": "USD",
+    "niche": "SANS niche",
+    "passe": "API mono-produit SANS niche (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches, 500 premières par ads)",
+    "tt": {
+      "ads": 40,
+      "fiches": 4,
+      "creation": "2026-10-09",
+      "w1": "2026-11-09",
+      "visites": 0,
+      "courbe": [
+        40
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:53:33+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "omnisleepno1.com",
+    "produit": "Weighted Sleep Mask – Restful Nights (masque de sommeil lesté)",
+    "fiche": "https://omnisleepno1.com",
+    "prix": 119.99,
+    "devise": "USD",
+    "niche": "SANS niche",
+    "passe": "API mono-produit SANS niche (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches, 500 premières par ads) ; relu depuis a-relire.json",
+    "tt": {
+      "ads": 40,
+      "fiches": 2,
+      "creation": "2026-08-25",
+      "w1": "2026-10-12",
+      "visites": 0,
+      "courbe": [
+        6,
+        13,
+        16,
+        24,
+        34
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:53:33+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "prendeteblze.com",
+    "produit": "BLZE (produit à préciser (briquet ou torche ?))",
+    "fiche": "https://prendeteblze.com",
+    "prix": 84000,
+    "devise": "ARS",
+    "niche": "SANS niche",
+    "passe": "API mono-produit SANS niche (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches, 500 premières par ads)",
+    "tt": {
+      "ads": 39,
+      "fiches": 5,
+      "creation": "2026-08-15",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        12,
+        27
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:53:33+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "lenblu.com",
+    "produit": "LenBlu Pack Dúo (produit à préciser sur la fiche)",
+    "fiche": "https://lenblu.com",
+    "prix": 49.99,
+    "devise": "EUR",
+    "niche": "SANS niche",
+    "passe": "API mono-produit SANS niche (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches, 500 premières par ads)",
+    "tt": {
+      "ads": 37,
+      "fiches": 3,
+      "creation": "2026-09-19",
+      "w1": "2026-11-09",
+      "visites": 0,
+      "courbe": [
+        1,
+        0,
+        12
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:53:33+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "dafwajo.com",
+    "produit": "دفوة | كيس دفا بالقمح الطبيعي (bouillotte sèche au blé)",
+    "fiche": "https://dafwajo.com",
+    "prix": 19.99,
+    "devise": "JOD",
+    "niche": "SANS niche",
+    "passe": "API mono-produit SANS niche (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches, 500 premières par ads)",
+    "tt": {
+      "ads": 35,
+      "fiches": 1,
+      "creation": "2026-10-31",
+      "w1": "2026-11-09",
+      "visites": 0,
+      "courbe": [
+        34
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:53:33+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "yoltut.store",
+    "produit": "YolTut Motosiklet Artçı Tutunma Kemeri (ceinture de maintien passager pour moto)",
+    "fiche": "https://yoltut.store",
+    "prix": 999,
+    "devise": "TRY",
+    "niche": "SANS niche",
+    "passe": "API mono-produit SANS niche (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches, 500 premières par ads)",
+    "tt": {
+      "ads": 35,
+      "fiches": 3,
+      "creation": "2026-10-16",
+      "w1": "2026-11-09",
+      "visites": 0,
+      "courbe": [
+        35
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:53:33+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "escalora.com",
+    "produit": "Sac de voyage Escalora (sac de voyage)",
+    "fiche": "https://escalora.com",
+    "prix": 89.9,
+    "devise": "EUR",
+    "niche": "SANS niche",
+    "passe": "API mono-produit SANS niche (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches, 500 premières par ads) ; relu depuis a-relire.json",
+    "tt": {
+      "ads": 31,
+      "fiches": 1,
+      "creation": "2026-10-17",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        4,
+        4,
+        23,
+        30
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:53:33+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "themystery.fun",
+    "produit": "Shadow War (jeu d enquête, vérifier qu il est physique)",
+    "fiche": "https://themystery.fun",
+    "prix": 59.94,
+    "devise": "USD",
+    "niche": "SANS niche",
+    "passe": "API mono-produit SANS niche (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches, 500 premières par ads)",
+    "tt": {
+      "ads": 31,
+      "fiches": 1,
+      "creation": "2026-09-08",
+      "w1": "2026-11-09",
+      "visites": 0,
+      "courbe": [
+        27
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:53:33+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "trynorthkeep.com",
+    "produit": "Northkeep™ Emergency Radio (radio d urgence)",
+    "fiche": "https://trynorthkeep.com",
+    "prix": 59.99,
+    "devise": "GBP",
+    "niche": "SANS niche",
+    "passe": "API mono-produit SANS niche (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches, 500 premières par ads)",
+    "tt": {
+      "ads": 30,
+      "fiches": 2,
+      "creation": "2026-10-30",
+      "w1": "2026-11-09",
+      "visites": 0,
+      "courbe": [
+        30
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:53:33+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "getmesia.store",
+    "produit": "ZapHunt™ Projector Hunting Game Set (jeu de chasse avec projecteur)",
+    "fiche": "https://getmesia.store",
+    "prix": 49.99,
+    "devise": "USD",
+    "niche": "SANS niche",
+    "passe": "API mono-produit SANS niche (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches, 500 premières par ads)",
+    "tt": {
+      "ads": 30,
+      "fiches": 5,
+      "creation": "2026-10-30",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        8,
+        9,
+        29
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:53:33+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "myzupanko.com",
+    "produit": "CozyCo – Roupão aquecido (peignoir chauffant (même produit que zupanko.com))",
+    "fiche": "https://myzupanko.com",
+    "prix": 19.99,
+    "devise": "EUR",
+    "niche": "SANS niche",
+    "passe": "API mono-produit SANS niche (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches, 500 premières par ads)",
+    "tt": {
+      "ads": 30,
+      "fiches": 1,
+      "creation": "2026-11-07",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        21,
+        26
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:53:33+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "cosida.se",
+    "produit": "Fransböjare med värme – böjda fransar hela dagen (recourbe-cils chauffant)",
+    "fiche": "https://cosida.se",
+    "prix": 489,
+    "devise": "SEK",
+    "niche": "SANS niche",
+    "passe": "API mono-produit SANS niche (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches, 500 premières par ads)",
+    "tt": {
+      "ads": 30,
+      "fiches": 1,
+      "creation": "2026-11-05",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        34,
+        36
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:53:33+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "gudven.shop",
+    "produit": "Gudven Cedar Garland Set (guirlande en cèdre)",
+    "fiche": "https://gudven.shop",
+    "prix": 24.95,
+    "devise": "GBP",
+    "niche": "SANS niche",
+    "passe": "API mono-produit SANS niche (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches, 500 premières par ads)",
+    "tt": {
+      "ads": 30,
+      "fiches": 2,
+      "creation": "2026-10-27",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        14,
+        10,
+        23
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:53:33+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "theralis.pl",
+    "produit": "Opaska grzewcza na biodro i udo Theralis (ceinture chauffante hanche et cuisse (vérifier l absence d allégation santé))",
+    "fiche": "https://theralis.pl",
+    "prix": 179,
+    "devise": "PLN",
+    "niche": "SANS niche",
+    "passe": "API mono-produit SANS niche (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches, 500 premières par ads)",
+    "tt": {
+      "ads": 30,
+      "fiches": 1,
+      "creation": "2026-11-03",
+      "w1": "2026-11-09",
+      "visites": 0,
+      "courbe": [
+        30
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:53:33+01:00",
+    "par": "coach-trendtrack"
   }
 ]
