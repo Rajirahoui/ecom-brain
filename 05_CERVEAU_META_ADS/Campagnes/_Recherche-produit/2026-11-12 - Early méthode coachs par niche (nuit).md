@@ -7,7 +7,31 @@ statut: en cours (nuit du 12 au 13/11)
 
 # Recherche Early — méthode des coachs, niche par niche (nuit du 12 au 13/11/2026)
 
-> RAPPORT DU MATIN : à écrire ici avant 7h00.
+## ☀️ RAPPORT DU MATIN — version provisoire de 02h05 (mise à jour prévue à 06h40)
+
+**Méthode de la nuit** : les filtres TrendTrack v3 relevés le 12/11 (niche, bébé, croissance des ads, pages Facebook, CA…), joués comme les coachs (vidéo 013) niche par niche : départ (créées < 3 mois × ≥ 60 ads) → ouverture 1 (10-59 ads) → ouverture 2 (boutiques plus anciennes dont la courbe repart de zéro) → resserrage (prix, langues, fiches), puis les niches que j'excluais (objets mal classés), l'onglet Produits et les vues TT. Tout candidat validé sur la Bibliothèque Meta (> 1 mois, < 3 mois, inactives ≤ 3 ×, liens vers le produit) + France (grille Qamar v2). 23 passes, ≈ 150 pages Meta, témoin stable (602-606), aucun bridage.
+
+### Validés de la nuit (France libre d'abord)
+| # | Produit | Pubs Meta | France | Fournisseur | Réserves |
+|---|---|---|---|---|---|
+| N-7 | **Baume cuir et bois « Milim's Oath »** (crosses, holsters, selles) — [fiche](https://shopmilim.com/products/milimsoath) · [pubs](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=shopmilim.com) | 473 actives depuis le 11/10, 0 inactive | ✅ libre (0) | [AE baume](https://fr.aliexpress.com/item/1005010018379304.html) ≥ ×5 | produit d'entretien ; 0 inactive à revérifier |
+| N-3 | **Bague connectée « Sona Ring »** — [pubs](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=sonarings.com) | 121 actives depuis le 09/10, 175 inactives | ✅ libre | [AE](https://fr.aliexpress.com/item/1005009087131690.html) ≈ ×2,5 | allégations santé, marge serrée |
+| N-1 | **Polaire maman + panneau zippé pour bébé porté** — [fiche](https://getsofthour.com/products/the-together-fleece) · [pubs](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=getsofthour.com) | 97 actives depuis le 08/10, 77 inactives | ✅ libre | [AE](https://fr.aliexpress.com/item/1005010412782512.html) ≈ ×2-3 | vêtement à tailles |
+| N-6 | **Sécheur corporel à air chaud « Halo »** — [fiche](https://waykind.shop/products/halo-body-dryer) · [pubs](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=waykind.shop) | 108 actives depuis le 14/10 ; 3 boutiques sur le produit | ✅ quasi libre | ⚠️ introuvable sur AE (1688 / Alibaba) | fournisseur |
+| N-2 | **Plaid chauffant à porter « Kokoon »** — [fiche](https://thekokoon.co/products/kokoon-wearable-heated-blanket) · [pubs](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=thekokoon.co) | 122 actives depuis le 09/10, 0 inactive | ✅ preuve (version « à porter » : 3 pubs FR < 10 j ; le plaid classique est en pleine vague) | [AE](https://fr.aliexpress.com/item/1005008533384319.html) ×4-6 | 0 inactive à revérifier ; saison |
+| N-5 | **Kit kintsugi** (réparer la céramique à l'or) — [fiche](https://mynurvik.com/products/kintsugi-repair-kit) · [pubs](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=mynurvik.com) | 55 actives depuis le 14/10, 0 inactive | ✅ preuve (2 boutiques FR lancées le 12/11) | kit à composer (époxy + poudre d'or) | 0 inactive ; petit volume |
+| N-4 | **Oreiller ergonomique enfant par âge « Kidream »** — [fiche](https://kidream.co/products/the-kidream-pillow) · [pubs](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=kidream.co) | 95 actives depuis le 24/09, 69 inactives | ⚠️ en course (lapetitenuit 27 pubs depuis le 01/10 + 3-4 boutiques récentes) | [AE](https://fr.aliexpress.com/item/1005012650087408.html) | France qui se remplit |
+
+### À surveiller (pubs trop récentes)
+- 🔥 **wildvineco.com** — maisons en bois pour papillons et colibris : **1 199 actives toutes depuis le 24/10**, pages « personas » ; France libre → **revue le 24/11**. [pubs](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=wildvineco.com)
+- novexofficial.com (montre GPS robuste) 20/11 · edensfern.com (antenne de jardin en cuivre) 22/11 · rooksafe.com (porte-bébé MX) 18/11 · roughridgestove.com (réchaud) 15/11 · tryproperware.com (ustensiles teck) 18/11 · heldcomfort.co (ours lesté) 25/11 · pawdys.co.uk (accessoires chien) 03/12.
+
+### France des gros validés de la veille (liste « sans France » de 20h30)
+Velora surmatelas bambou ✅ preuve (douvea.com seul, 15 pubs depuis le 06/10) · Cagoule polaire Heatwell ⚠️ en course · Chaussettes de travail Workproof ⚠️ en course (+ Lidl).
+
+> Constat : passé les nouveautés de la nuit, les filtres v3 retombent sur des boutiques déjà examinées les 4-11/11 ; le flux de nouvelles boutiques Early est de quelques-unes par heure (delta horaire).
+
+
 
 ## Journal des passes
 
@@ -109,4 +133,5 @@ statut: en cours (nuit du 12 au 13/11)
 - 01h50 — Passe C-23 : fin de la liste Jouets du départ (rangs 49-52) : thedrawingdaily (numérique), lyrence.com (sans fiche), doomaine.com (supports de pommeau, 67 fiches), pikselandhry.eu (console rétro, déjà vue) → rien.
 - 01h55 — France, 2e expression (2 pages, 13/50) : **N-3 Sona Ring** « anneau connecté » FR = 2 pubs (Speediance, marque de sport) → ✅ France libre confirmée. **N-2 Kokoon** « couverture chauffante à porter » FR = 3 pubs seulement (colody.fr 05/11, lovendishop 10/11, domea-shop 12/11, boutiques généralistes) → sur la version **à porter**, la France est presque vide (la vague française porte sur le plaid classique) → verdict corrigé : ✅ **preuve** (3 directs de moins de 10 jours) avec l'angle « à porter ».
 - 02h00 — France, 2e expression (3 pages, 16/50) : **N-5 kintsugi** « réparation à l'or » FR = 0 → confirme : seulement les 2 boutiques lancées le 12/11 ; **N-7 Milim** « graisse cuir » FR = 0 → France libre confirmée ; **N-4 Kidream** « oreiller ergonomique enfant » FR = lovendishop.com seul (16 pubs depuis le 03/11, boutique généraliste) → s'ajoute aux vendeurs récents (lapetitenuit…), toujours aucun installé.
-Prochaine passe : DELTA du départ vers 02h30 ; vers 05h30 revérification des validés à 0 inactive (thekokoon.co, mynurvik.com, shopmilim.com, waykind.shop) ; rapport du matin à 06h40.
+- 02h05 — Rapport du matin provisoire écrit en tête du journal (sera mis à jour à 06h40).
+Prochaine passe : DELTA du départ vers 02h30 ; vers 05h30 revérification des validés à 0 inactive (thekokoon.co, mynurvik.com, shopmilim.com, waykind.shop) ; rapport du matin final à 06h40.
