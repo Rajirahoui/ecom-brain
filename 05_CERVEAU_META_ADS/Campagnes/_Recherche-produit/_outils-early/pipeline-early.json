@@ -7091,9 +7091,21 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T14:16:21+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta (relecture : la page de 22h55 n'affichait aucun compteur)",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=animalverso.store",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "casaultramar.shop",
@@ -47630,9 +47642,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T22:58:08+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "compteur 1, d'un autre annonceur (A-DIY) : 0 pub vers le domaine",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=bunora.shop",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "plaats-delict.com",
@@ -47679,9 +47703,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T22:58:08+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=littlelightfaith.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "pequelabs.com",
@@ -47704,9 +47740,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T22:58:08+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=pequelabs.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "officialeverly.com",
@@ -47729,9 +47777,24 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T22:58:08+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-12-05",
+  "meta": {
+   "actives": 8,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": false,
+   "plus_ancienne_pub": "2026-11-05",
+   "liens": "8× officialeverly.com/products/p2272_artificial_cedar_garland (page Everly), 0 vers le calendrier de l'Avent squishy",
+   "note": "pubs vers un autre produit, trop petit, trop jeune",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=officialeverly.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "produit_pubs": "Guirlande de cèdre artificielle (décoration de Noël, objet valable)"
  },
  {
   "domaine": "orvumia.com",
@@ -47754,9 +47817,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T22:58:08+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=orvumia.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "miniconstructores.myshopify.com",
@@ -48600,9 +48675,30 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-13T23:04:52+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": null,
+   "note": "0 pub active sur Meta",
+   "plus_ancien_vendeur": "coloringyourown.com (13 actives, depuis le 15/04), elowengifts.uk (5, 26/05), emmafy.com (8, 11/07), mycozytime.com (14, 17/07) ; mot-clé « coloring blanket » : compteur 762, 48 lues de plus d'1 mois, 19 de plus de 3 mois",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=colorarttr.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "france": {
+   "verdict": "⚠️ copie déconseillée (et en course)",
+   "expressions": [
+    "plaid à colorier (FR)",
+    "couverture à colorier (FR)"
+   ],
+   "concurrents": "« couverture à colorier » : compteur 96 — middo-paris.fr 36 actives (03/11), duune.co 26 (08/10), mahozen.com 12 (19/10), pandoreco.com 6 (14/09, version personnalisable), colody.fr (06/09), creacado.fr 2, monpetitcurieux.fr, callie FR… ; « plaid à colorier » : compteur 37 — duune.co 26, monpetitcurieux.fr 6 (30/09) ; installés depuis 2 mois (colody.fr 06/09, pandoreco.com 14/09) et plusieurs directs récents"
+  },
+  "raison": "PAS Early : la couverture à colorier est en pub depuis le 15/04 (coloringyourown.com), puis mycozytime.com, emmafy.com depuis juillet ; 762 actives sur « coloring blanket » ; en France déjà en course (middo-paris.fr, duune.co, mahozen.com, pandoreco.com depuis le 14/09)"
  },
  {
   "domaine": "daymade.store",
@@ -49632,9 +49728,31 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-13T23:09:35+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 6,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-05",
+   "liens": "6× barwiaki.pl/products/barwotulka-koc-do-kolorowania-z-24-markerami (page Barwiaki.pl)",
+   "plus_ancien_vendeur": "coloringyourown.com (13 actives, depuis le 15/04), elowengifts.uk (5, 26/05), emmafy.com (8, 11/07), mycozytime.com (14, 17/07) ; mot-clé « coloring blanket » : compteur 762, 48 lues de plus d'1 mois, 19 de plus de 3 mois",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=barwiaki.pl",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "france": {
+   "verdict": "⚠️ copie déconseillée (et en course)",
+   "expressions": [
+    "plaid à colorier (FR)",
+    "couverture à colorier (FR)"
+   ],
+   "concurrents": "« couverture à colorier » : compteur 96 — middo-paris.fr 36 actives (03/11), duune.co 26 (08/10), mahozen.com 12 (19/10), pandoreco.com 6 (14/09, version personnalisable), colody.fr (06/09), creacado.fr 2, monpetitcurieux.fr, callie FR… ; « plaid à colorier » : compteur 37 — duune.co 26, monpetitcurieux.fr 6 (30/09) ; installés depuis 2 mois (colody.fr 06/09, pandoreco.com 14/09) et plusieurs directs récents"
+  },
+  "raison": "PAS Early : la couverture à colorier est en pub depuis le 15/04 (coloringyourown.com), puis mycozytime.com, emmafy.com depuis juillet ; 762 actives sur « coloring blanket » ; en France déjà en course (middo-paris.fr, duune.co, mahozen.com, pandoreco.com depuis le 14/09)"
  },
  {
   "domaine": "truvola.store",
@@ -50547,9 +50665,30 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-13T23:19:31+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": null,
+   "note": "0 pub active sur Meta (boutique FR)",
+   "plus_ancien_vendeur": "coloringyourown.com (13 actives, depuis le 15/04), elowengifts.uk (5, 26/05), emmafy.com (8, 11/07), mycozytime.com (14, 17/07) ; mot-clé « coloring blanket » : compteur 762, 48 lues de plus d'1 mois, 19 de plus de 3 mois",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=grafitiplaid.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "france": {
+   "verdict": "⚠️ copie déconseillée (et en course)",
+   "expressions": [
+    "plaid à colorier (FR)",
+    "couverture à colorier (FR)"
+   ],
+   "concurrents": "« couverture à colorier » : compteur 96 — middo-paris.fr 36 actives (03/11), duune.co 26 (08/10), mahozen.com 12 (19/10), pandoreco.com 6 (14/09, version personnalisable), colody.fr (06/09), creacado.fr 2, monpetitcurieux.fr, callie FR… ; « plaid à colorier » : compteur 37 — duune.co 26, monpetitcurieux.fr 6 (30/09) ; installés depuis 2 mois (colody.fr 06/09, pandoreco.com 14/09) et plusieurs directs récents"
+  },
+  "raison": "PAS Early : la couverture à colorier est en pub depuis le 15/04 (coloringyourown.com), puis mycozytime.com, emmafy.com depuis juillet ; 762 actives sur « coloring blanket » ; en France déjà en course (middo-paris.fr, duune.co, mahozen.com, pandoreco.com depuis le 14/09)"
  },
  {
   "domaine": "theplaymagic.com",
@@ -52302,9 +52441,30 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-13T23:34:28+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": null,
+   "note": "0 pub active sur Meta",
+   "plus_ancien_vendeur": "coloringyourown.com (13 actives, depuis le 15/04), elowengifts.uk (5, 26/05), emmafy.com (8, 11/07), mycozytime.com (14, 17/07) ; mot-clé « coloring blanket » : compteur 762, 48 lues de plus d'1 mois, 19 de plus de 3 mois",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=malzauber.store",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "france": {
+   "verdict": "⚠️ copie déconseillée (et en course)",
+   "expressions": [
+    "plaid à colorier (FR)",
+    "couverture à colorier (FR)"
+   ],
+   "concurrents": "« couverture à colorier » : compteur 96 — middo-paris.fr 36 actives (03/11), duune.co 26 (08/10), mahozen.com 12 (19/10), pandoreco.com 6 (14/09, version personnalisable), colody.fr (06/09), creacado.fr 2, monpetitcurieux.fr, callie FR… ; « plaid à colorier » : compteur 37 — duune.co 26, monpetitcurieux.fr 6 (30/09) ; installés depuis 2 mois (colody.fr 06/09, pandoreco.com 14/09) et plusieurs directs récents"
+  },
+  "raison": "PAS Early : la couverture à colorier est en pub depuis le 15/04 (coloringyourown.com), puis mycozytime.com, emmafy.com depuis juillet ; 762 actives sur « coloring blanket » ; en France déjà en course (middo-paris.fr, duune.co, mahozen.com, pandoreco.com depuis le 14/09)"
  },
  {
   "domaine": "filskids.com",
@@ -52917,9 +53077,30 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-13T23:39:38+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": null,
+   "note": "compteur 2, toutes de Mintos (autre annonceur) : 0 pub vers le domaine",
+   "plus_ancien_vendeur": "coloringyourown.com (13 actives, depuis le 15/04), elowengifts.uk (5, 26/05), emmafy.com (8, 11/07), mycozytime.com (14, 17/07) ; mot-clé « coloring blanket » : compteur 762, 48 lues de plus d'1 mois, 19 de plus de 3 mois",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=dibuva.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "france": {
+   "verdict": "⚠️ copie déconseillée (et en course)",
+   "expressions": [
+    "plaid à colorier (FR)",
+    "couverture à colorier (FR)"
+   ],
+   "concurrents": "« couverture à colorier » : compteur 96 — middo-paris.fr 36 actives (03/11), duune.co 26 (08/10), mahozen.com 12 (19/10), pandoreco.com 6 (14/09, version personnalisable), colody.fr (06/09), creacado.fr 2, monpetitcurieux.fr, callie FR… ; « plaid à colorier » : compteur 37 — duune.co 26, monpetitcurieux.fr 6 (30/09) ; installés depuis 2 mois (colody.fr 06/09, pandoreco.com 14/09) et plusieurs directs récents"
+  },
+  "raison": "PAS Early : la couverture à colorier est en pub depuis le 15/04 (coloringyourown.com), puis mycozytime.com, emmafy.com depuis juillet ; 762 actives sur « coloring blanket » ; en France déjà en course (middo-paris.fr, duune.co, mahozen.com, pandoreco.com depuis le 14/09)"
  },
  {
   "domaine": "soluneshop.myshopify.com",
@@ -53902,10 +54083,35 @@
    ]
   },
   "priorite": "haute",
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-13T23:49:38+01:00",
   "par": "session principale (TT sans agent)",
-  "note": "couverture sherpa à colorier : 131 ads TT au total, pic 105 (1re semaine 21/09) ; tendance (colormecozy.it, colorarttr.com, barwiaki.pl, grafitiplaid.com FR, dibuva.com, malzauber.store)"
+  "note": "couverture sherpa à colorier : 131 ads TT au total, pic 105 (1re semaine 21/09) ; tendance (colormecozy.it, colorarttr.com, barwiaki.pl, grafitiplaid.com FR, dibuva.com, malzauber.store)",
+  "valide_le": "2026-11-13",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "inactives": 0,
+   "liens_ok": null,
+   "plus_ancien_vendeur": "coloringyourown.com (13 actives, depuis le 15/04), elowengifts.uk (5, 26/05), emmafy.com (8, 11/07), mycozytime.com (14, 17/07) ; mot-clé « coloring blanket » : compteur 762, 48 lues de plus d'1 mois, 19 de plus de 3 mois",
+   "autres_domaines_marque": "mot-clé « cozyful » : 0 active",
+   "note": "0 active et 0 inactive sur Meta pour le domaine ; la boutique vend désormais un détecteur de métaux pour enfant « Kanopi » (6 fiches créées le 09/11, products.json), la couverture n'y est plus",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=cozyfulshop.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "france": {
+   "verdict": "⚠️ copie déconseillée (et en course)",
+   "expressions": [
+    "plaid à colorier (FR)",
+    "couverture à colorier (FR)"
+   ],
+   "concurrents": "« couverture à colorier » : compteur 96 — middo-paris.fr 36 actives (03/11), duune.co 26 (08/10), mahozen.com 12 (19/10), pandoreco.com 6 (14/09, version personnalisable), colody.fr (06/09), creacado.fr 2, monpetitcurieux.fr, callie FR… ; « plaid à colorier » : compteur 37 — duune.co 26, monpetitcurieux.fr 6 (30/09) ; installés depuis 2 mois (colody.fr 06/09, pandoreco.com 14/09) et plusieurs directs récents"
+  },
+  "produit_pubs": "aucune pub ; boutique passée au détecteur de métaux Kanopi le 09/11",
+  "raison": "PAS Early : la couverture à colorier est en pub depuis le 15/04 (coloringyourown.com), puis mycozytime.com, emmafy.com depuis juillet ; 762 actives sur « coloring blanket » ; en France déjà en course (middo-paris.fr, duune.co, mahozen.com, pandoreco.com depuis le 14/09) ; le domaine n'a aucune pub et ne vend plus la couverture"
  },
  {
   "domaine": "colormecozy.it",
@@ -53932,9 +54138,30 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-13T23:49:38+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": null,
+   "note": "0 pub active sur Meta",
+   "plus_ancien_vendeur": "coloringyourown.com (13 actives, depuis le 15/04), elowengifts.uk (5, 26/05), emmafy.com (8, 11/07), mycozytime.com (14, 17/07) ; mot-clé « coloring blanket » : compteur 762, 48 lues de plus d'1 mois, 19 de plus de 3 mois",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=colormecozy.it",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "france": {
+   "verdict": "⚠️ copie déconseillée (et en course)",
+   "expressions": [
+    "plaid à colorier (FR)",
+    "couverture à colorier (FR)"
+   ],
+   "concurrents": "« couverture à colorier » : compteur 96 — middo-paris.fr 36 actives (03/11), duune.co 26 (08/10), mahozen.com 12 (19/10), pandoreco.com 6 (14/09, version personnalisable), colody.fr (06/09), creacado.fr 2, monpetitcurieux.fr, callie FR… ; « plaid à colorier » : compteur 37 — duune.co 26, monpetitcurieux.fr 6 (30/09) ; installés depuis 2 mois (colody.fr 06/09, pandoreco.com 14/09) et plusieurs directs récents"
+  },
+  "raison": "PAS Early : la couverture à colorier est en pub depuis le 15/04 (coloringyourown.com), puis mycozytime.com, emmafy.com depuis juillet ; 762 actives sur « coloring blanket » ; en France déjà en course (middo-paris.fr, duune.co, mahozen.com, pandoreco.com depuis le 14/09)"
  },
  {
   "domaine": "hushhoops.co",
@@ -55774,6 +56001,430 @@
   "priorite": "basse",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T23:59:43+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "rifthaus.com",
+  "produit": "RIFTHAUS GAMING CONSOLE™",
+  "fiche": "https://rifthaus.com/products/open-source-retro-linux-system-3-5-inch-ips-screen-portable-pocket-video-player-64gb-game-gift",
+  "prix": 79.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 04/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 5,
+   "creation": "2026-09-04",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    12,
+    7,
+    16,
+    4,
+    6,
+    2,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:05:19+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "gmztzb-zs.myshopify.com",
+  "produit": "Time Machine Arcade Handheld Console",
+  "fiche": "https://gmztzb-zs.myshopify.com/products/time-machine-arcade-handheld-console",
+  "prix": 79.95,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 04/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-04",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:05:19+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "barnensfantasi.se",
+  "produit": "24 textilpennor",
+  "fiche": "https://barnensfantasi.se/products/24-textilpennor-fargset-till-fantasifilten",
+  "prix": 149,
+  "devise": "SEK",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 04/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-09-04",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    2,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:05:19+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tidytoyco.com",
+  "produit": "The Magic Canvas - Fall Sale",
+  "fiche": "https://tidytoyco.com/products/the-magic-canvas-fall-sale",
+  "prix": 49.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 04/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-09-04",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:05:19+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kickhover.com",
+  "produit": "KickHover – Havada Kayan Işıklı Futbol Topu | Ev İçi Futbol Oyunu",
+  "fiche": "https://kickhover.com/products/havada-kayan-isikli-futbol-topu",
+  "prix": 849,
+  "devise": "TRY",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 04/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 5,
+   "fiches": 1,
+   "creation": "2026-09-04",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    2,
+    3,
+    19,
+    7,
+    9,
+    5,
+    3,
+    5,
+    2
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:05:19+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "theppcup.com",
+  "produit": "PP Laser",
+  "fiche": "https://theppcup.com/products/pp-laser",
+  "prix": 29.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 04/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 5,
+   "creation": "2026-09-03",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:05:19+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "astraimportsac.com",
+  "produit": "Moto electrica recargable para niños tipo Ninja - varios colores",
+  "fiche": "https://astraimportsac.com/products/moto-electrica-recargable-para-ninos-tipo-ninja-varios-colores",
+  "prix": 550,
+  "devise": "PEN",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 04/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-03",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:05:19+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "scipark.store",
+  "produit": "40+ Experiments Science Kit for Kids Chemistry Set STEM Toy",
+  "fiche": "https://scipark.store/products/40-experiments-science-kit-for-kids-chemistry-set-stem-toy",
+  "prix": 38,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 04/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 3,
+   "creation": "2026-09-03",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    4,
+    6,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:05:19+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "gamevice.fr",
+  "produit": "Gamevice R36S Console de Jeux Rétro Portable",
+  "fiche": "https://gamevice.fr/products/gamevice-r36s-console-de-jeux-retro-portable",
+  "prix": 69.99,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 04/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-02",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    5,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:05:19+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "averlo-19.myshopify.com",
+  "produit": "24 Nights of Fright Squishy Halloween Countdown Box",
+  "fiche": "https://averlo-19.myshopify.com/products/24-nights-of-fright-squishy-halloween-countdown-box",
+  "prix": 49.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 04/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-01",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    3,
+    2,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:05:19+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "v2i08p-vg.myshopify.com",
+  "produit": "🎀 Montre Enfant LED Connectée – Tendance & Ludique",
+  "fiche": "https://v2i08p-vg.myshopify.com/products/sans-titre-10sept-_22-57-48",
+  "prix": 5000,
+  "devise": "XOF",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 04/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-01",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:05:19+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "stickpong.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 04/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 3,
+   "creation": "2026-09-01",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    2,
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:05:19+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "calmyhug.store",
+  "produit": "Peluche Térmico para Dormir y Descansar",
+  "fiche": "https://calmyhug.store/products/peluche",
+  "prix": 24.95,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 04/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-01",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:05:19+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "try-taima.com",
+  "produit": "El Set Definitivo de Sartenes de Titanio para Todos los Días (6 Piezas)",
+  "fiche": "https://try-taima.com/products/the-ultimate-everyday-pan-set-6-piece",
+  "prix": 299,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 04/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-09-01",
+   "w1": null,
+   "visites": 253,
+   "courbe": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:05:19+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
