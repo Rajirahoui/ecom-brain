@@ -20,7 +20,7 @@ Compteurs par valeur (pays, thèmes, applis, tranches) : `POST /api/v1/explorer/
 | Pays de la boutique (origine) | `countryCodes` / `excludeCountryCodes` | `countryCodes:['US','GB','CA','AU']` |
 | Pays des visiteurs | `visitorCountryCodes` / `excludedVisitorCountryCodes` | (trafic : ne pas s'en servir) |
 | Langue / devise | `languages` / `currencies` | `languages:['de']`, `currencies:['EUR']` |
-| Applis Shopify | `shopifyApps` / `excludeShopifyApps` | identifiants : `GET /api/v1/explorer/technology-options/apps` |
+| Applis Shopify | `shopifyApps` / `excludeShopifyApps` | identifiants : `GET /api/v1/explorer/technology-options/apps?search=<nom>` (ex. AutoDS `c620a83c-a1a3-4cbe-af25-947f20114a5e`, DSers `a9bea59d-af36-47b8-804e-2bd7fb2c8734`, CJ `0dd8cad8-5f2f-4b52-b151-deefd295f5e2`) ; peu détectées sur les boutiques récentes |
 | Pixels | `pixels` / `excludePixels` | identifiants : `GET /api/v1/explorer/technology-options/pixels` |
 | Thème | `shopifyThemes` | identifiants : facette `shopifyThemes` ou `technology-options/themes` |
 | Nombre d'annonceurs (pages FB) | `minAdvertisersCount` / `maxAdvertisersCount` | |
@@ -68,5 +68,6 @@ Vues prêtes à l'emploi (bandeau du haut) = `shopPreset` dans le corps, hors `f
 Tri (`sort.field`, direction `desc`) : Pertinence `relevance` · Pubs actives `activeAds` · Trafic `monthlyVisits` · Croissance du trafic 30 j `growth30d` · CA / unités `estSales` · Dépense / portée totale `spend` · Dépense / portée 14 j `reach14d` · Nombre de produits `productsCount` · Nombre de pages Meta `advertiserCount` · Date de création `newest`.
 
 ## Onglet Produits (`POST /api/v1/explorer/products/search`) — relevé par clics du 12/11 23h
+Tri : `sort:{key:'active-ads'|'relevance'|'best-selling'|'newest'|'est-sales'|'ad-pressure'|'spend'|'spend-14d', direction:'desc'}` (⚠️ `key`, pas `field`) ; pagination `pagination.nextCursor` + `hasMore` ; chaque produit porte `shop` (domaine, `createdAt`, `productsCount`), `weeks` (pubs actives par semaine), `publishedAt`, `activeAds`, `totalAds`.
 `priceUsd:{max:30}` (Prix) · `estSales:{min,max}` (CA estimé) · `unitsSold:{min,max}` · `sellingCountries:{basis:'adCount', include:['US','GB','CA','AU']}` (Pays de vente, base « pubs actives » ; autre base = dépense et portée) · `published:{from:'AAAA-MM-JJ', to}` (Date de lancement du produit) · `subscription:'one-time'` · `rankRange:{max:50}` (rang best-seller) · `reviews:{rating:{min:5}}` · `adSpend:{max:100}` · `activeAds:{max:20}` · `reach:{max:100000}` · `partnership:true` · `adShare:{max:5}` · `spendShare:{max:5}`. Non relevé : Ads lancées.
 Autres onglets (Ads, Annonceurs, E-mails, Landing pages) : liste des filtres vue, paramètres non relevés (inutiles pour la méthode des coachs).
