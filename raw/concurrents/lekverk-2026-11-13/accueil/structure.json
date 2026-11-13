@@ -1,0 +1,552 @@
+{
+ "titre": "Lekverk",
+ "theme": {
+  "name": "Lekverk - Blogg - forhåndsvisning 5 nov",
+  "id": 211631702346,
+  "schema_name": "ecomplaybook",
+  "schema_version": "1.2.0",
+  "theme_store_id": null,
+  "role": "main",
+  "handle": "null",
+  "style": {
+   "id": null,
+   "handle": null
+  }
+ },
+ "body": {
+  "font": "Poppins, sans-serif",
+  "size": "16px",
+  "weight": "400",
+  "color": "rgba(23, 23, 23, 0.9)",
+  "bg": "rgb(255, 249, 239)"
+ },
+ "vars": 16,
+ "polices": "https://fonts.shopifycdn.com/\n@font-face {\n  font-family: Poppins;\n  font-weight: 400;\n  font-style: normal;\n  font-display: swap;\n  src: url(\"//lekverk.no/cdn/fonts/poppins/poppins_n4.0ba78fa5af9b0e1a374041b3ceaadf0a43b41362.woff2\") format(\"woff2\"),\n       url(\"//lekverk.no/cdn/fonts/poppins/poppins_n4.214741a72ff2596839fc9760ee7a770386cf16ca.woff\") format(\"woff\");\n}\n@font-face {\n  font-family: Poppins;\n  font-weight: 700;\n  font-style: normal;\n  font-display: swap;\n  src: url(\"//lekverk.no/cdn/fonts/poppins/poppins_n7.56758dcf284489feb014a026f3727f2f20a54626.woff2\") format(\"woff2\"),\n       url(\"//lekverk.no/cdn/fonts/poppins/poppins_n7.f34f55d9b3d3205d2cd6f64955ff4b36f0cfd8da.woff\") format(\"woff\");\n}\n@font-face {\n  font-family: Poppins;\n  font-weight: 400;\n  font-style: italic;\n  font-display: swap;\n  src: url(\"//lekverk.no/cdn/fonts/poppins/poppins_i4.846ad1e22474f856bd6b81ba4585a60799a9f5d2.woff2\") format(\"woff2\"),\n       url(\"//lekverk.no/cdn/fonts/poppins/poppins_i4.56b43284e8b52fc64c1fd271f289a39e8477e9ec.woff\") format(\"woff\");\n}\n@font-face {\n  font-family: Poppins;\n  font-weight: 700;\n  font-style: italic;\n  font-display: swap;\n  src: url(\"//lekverk.no/cdn/fonts/poppins/poppins_i7.42fd71da11e9d101e1e6c7932199f925f9eea42d.woff2\") format(\"woff2\"),\n       url(\"//lekverk.no/cdn/fonts/poppins/poppins_i7.ec8499dbd7616004e21155106d13837fff4cf556.woff\") format(\"woff\");\n}\n@font-face {\n  font-family: Poppins;\n  font-weight: 500;\n  font-style: normal;\n  font-display: swap;\n  src: url(\"//lekverk.no/cdn/fonts/poppins/poppins_n5.ad5b4b72b59a00358afc706450c864c3c8323842.woff2\") format(\"woff2\"),\n       url(\"//lekverk.no/cdn/fonts/poppins/poppins_n5.33757fdf985af2d24b32fcd84c9a09224d4b2c39.woff\") format(\"woff\");\n}\n@font-face {\n        font-family: 'Material Symbols Outlined';\n        src: url(https://fonts.gstatic.com/s/materialsymbolsoutlined/v141/kJF4BvYX7BgnkSrUwT8OhrdQw4oELdPIeeII9v6oDMzBwG-RpA6RzaxHMPdY40KH8nGzv3fzfVJU22ZZLsYEpzC_1qmr5Y0.woff2) format('woff2');\n        font-style: normal;\n        font-weight: 300;\n        font-display: block;\n      }\nhttps://lekverk.no/cdn/fonts/poppins/poppins_n4.0ba78fa5af9b0e1a374041b3ceaadf0a43b41362.woff2\nhttps://lekverk.no/cdn/fonts/poppins/poppins_n5.ad5b4b72b59a00358afc706450c864c3c8323842.woff2",
+ "sections": [
+  {
+   "id": "shopify-section-sections--33381315543370__announcement",
+   "classes": "shopify-section shopify-section-group-header-group announcement-bar-section",
+   "hauteur": 37,
+   "texte": "remove\nSkjermfri lek som inspirerer til læring",
+   "titres": [],
+   "boutons": [],
+   "images": [],
+   "sous_blocs": [
+    {
+     "cls": "announcement-bar announcement-bar-sections--33381315543370__announcement section-sections--33381315543370__announcement-",
+     "h": 37,
+     "bg": "rgb(255, 227, 67)"
+    }
+   ]
+  },
+  {
+   "id": "shopify-section-sections--33381315543370__header",
+   "classes": "shopify-section shopify-section-group-header-group section-header",
+   "hauteur": 76,
+   "texte": "Hjem\nLeker\nBlogg\nKontakt\nOm oss\nFrakt og levering\nSpor bestillingen\nLogg inn\nHandlekurv",
+   "titres": [
+    {
+     "tag": "H3",
+     "texte": "Meny",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "21.6px",
+      "weight": "600",
+      "color": "rgb(23, 23, 23)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "tag": "H1",
+     "texte": "",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "36px",
+      "weight": "600",
+      "color": "rgb(23, 23, 23)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    }
+   ],
+   "boutons": [
+    {
+     "texte": "",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "14px",
+      "weight": "400",
+      "color": "rgb(23, 23, 23)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "texte": "",
+     "style": {
+      "font": "Arial",
+      "size": "13.3333px",
+      "weight": "400",
+      "color": "rgba(23, 23, 23, 0.9)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "texte": "",
+     "style": {
+      "font": "Arial",
+      "size": "13.3333px",
+      "weight": "400",
+      "color": "rgba(23, 23, 23, 0.9)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "texte": "",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "14px",
+      "weight": "400",
+      "color": "rgb(23, 23, 23)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    }
+   ],
+   "images": [
+    {
+     "tag": "IMG",
+     "url": "//lekverk.no/cdn/shop/files/lekverk-logo-t.png?v=1788375308&width=500",
+     "alt": "Lekverk",
+     "w": 1440,
+     "h": 475
+    }
+   ],
+   "sous_blocs": []
+  },
+  {
+   "id": "shopify-section-cart-drawer",
+   "classes": "shopify-section",
+   "hauteur": 0,
+   "texte": "",
+   "titres": [
+    {
+     "tag": "H2",
+     "texte": "",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "28.8px",
+      "weight": "600",
+      "color": "rgb(23, 23, 23)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "tag": "H2",
+     "texte": "",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "28.8px",
+      "weight": "600",
+      "color": "rgb(23, 23, 23)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    }
+   ],
+   "boutons": [
+    {
+     "texte": "",
+     "style": {
+      "font": "Arial",
+      "size": "13.3333px",
+      "weight": "400",
+      "color": "rgb(23, 23, 23)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "texte": "",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "16px",
+      "weight": "700",
+      "color": "rgb(255, 249, 239)",
+      "bg": "rgb(23, 23, 23)"
+     }
+    },
+    {
+     "texte": "",
+     "style": {
+      "font": "Arial",
+      "size": "13.3333px",
+      "weight": "400",
+      "color": "rgb(23, 23, 23)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "texte": "",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "16px",
+      "weight": "400",
+      "color": "rgba(23, 23, 23, 0.9)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "texte": "",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "18px",
+      "weight": "700",
+      "color": "rgb(255, 249, 239)",
+      "bg": "rgb(23, 23, 23)"
+     }
+    },
+    {
+     "texte": "",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "18px",
+      "weight": "700",
+      "color": "rgb(255, 249, 239)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "texte": "",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "16px",
+      "weight": "400",
+      "color": "rgba(23, 23, 23, 0.9)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    }
+   ],
+   "images": [],
+   "sous_blocs": []
+  },
+  {
+   "id": "shopify-section-template--33381314855242__lekverk_home",
+   "classes": "shopify-section section",
+   "hauteur": 3686,
+   "texte": "BLACK & PLAY\n\nBLACK\nMONTH\n\nMer plass til lek.\n\nUtforsk lekene\nSlik velger vi leker\nSkjermfri lek\nLæring gjennom lek\nTrygg betaling\n✳\nSmå øyeblikk. Stor lek.✳\nSkjermfri lek\nTydelige læringsmål\nFlere vanskelighetsnivåer\nFor barn 3–10 år\n\nUTVALGTE LEKER\n\nFinn din neste lek\n\nLeker som inviterer barnet til å bygge, teste, tegne og løse problemer på sin egen måte.\n\n3–12 år\nLYS, FARGER OG KREATIVITET\nLekverk Lystavle – tegn, skriv og lys opp\n\nTegn, skriv og eksperimenter med lys på en tavle som kan brukes igjen og igjen.\n\nFra 449,00 kr\nSe produkt\n6+ år\nKREATIV BYGGING OG PROBLEMLØSNING\nLekverk Magnetverden – bygg din egen verden\n\nMagnetiske kuber som klikker sammen til hus, figurer, landskap og barnets helt egne verdener.\n\nFra 499,00 kr\nSe produkt\n3+ år\nFORMER, LOGIKK OG FINMOTORIKK\nLekverk Formbrett – tenk, bygg og løs\n\nVelg et utfordringskort, finn de riktige trebrikkene og løs mønsteret i brettet.\n\n499,00 kr\nSe produkt\n\nLÆRING I LEKEN\n\nHva betyr STEM?\n\nSTEM samler fire fagområder som hjelper barn å forstå hvordan verden virker. Hos Lekverk skjer læringen gjennom fri utforskning, konkrete oppgaver og gleden ved å få noe til.\n\nLes om vår pedagogikk\nV\nVitenskap\n\nObservere, undre seg og teste hva som skjer.\n\nT\nTeknologi\n\nForstå systemer, sekvenser og hvordan ting virker.\n\nI\nIngeniørkunst\n\nBygge, forbedre og finne løsninger som holder.\n\nM\nMatematikk\n\nOppdage mønstre, former, størrelser og retning.\n\nVÅRE PRINSIPPER\n\nFire krav til hver Lekverk-leke.\n01\nÅpen lek\n\nLeken har mer enn én løsning og gir plass til barnets egne ideer.\n\n02\nFeil er en del av leken\n\nBarnet kan prøve, justere og forsøke igjen uten at leken tar over.\n\n03\nSkjermfri\n\nOppmerksomheten ligger på materialene, oppgaven og det barnet lager selv.\n\n04\nRiktig nivå\n\nLeken er enkel å begynne med og har nok dybde til å vokse med barnet.\n\nOM LEKVERK\n\nVi velger leker med en jobb å gjøre.\n\nLekverk ble startet med et enkelt spørsmål: Hvorfor er så mange lærerike leker enten kjedelige eller bare en skjerm i en annen form?\n\nVi gjør det lettere å finne leker som barna faktisk vil bruke, og som samtidig trener nysgjerrighet, tålmodighet og problemløsning.\n\nLes historien vår\n\nOFTE SPURT\n\nGodt å vite før du velger.\n\nFinner du ikke svaret, er du alltid velkommen til å kontakte oss.\n\nHva er STEM-leker?\n+\nHvordan velger jeg riktig leke?\n+\nEr lekene skjermfrie?\n+\nHvor raskt sender dere?\n+\nHvordan kontakter jeg dere?\n+",
+   "titres": [
+    {
+     "tag": "H1",
+     "texte": "BLACK\nMONTH",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "116px",
+      "weight": "900",
+      "color": "rgb(255, 249, 239)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "tag": "H2",
+     "texte": "Finn din neste lek",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "52px",
+      "weight": "600",
+      "color": "rgb(23, 23, 23)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "tag": "H3",
+     "texte": "Lekverk Lystavle – tegn, skriv og lys opp",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "18px",
+      "weight": "600",
+      "color": "rgb(23, 23, 23)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "tag": "H3",
+     "texte": "Lekverk Magnetverden – bygg din egen verden",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "18px",
+      "weight": "600",
+      "color": "rgb(23, 23, 23)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "tag": "H3",
+     "texte": "Lekverk Formbrett – tenk, bygg og løs",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "18px",
+      "weight": "600",
+      "color": "rgb(23, 23, 23)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "tag": "H2",
+     "texte": "Hva betyr STEM?",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "52px",
+      "weight": "600",
+      "color": "rgb(23, 23, 23)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "tag": "H2",
+     "texte": "Fire krav til hver Lekverk-leke.",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "52px",
+      "weight": "600",
+      "color": "rgb(23, 23, 23)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "tag": "H3",
+     "texte": "Åpen lek",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "18px",
+      "weight": "600",
+      "color": "rgb(23, 23, 23)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "tag": "H3",
+     "texte": "Feil er en del av leken",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "18px",
+      "weight": "600",
+      "color": "rgb(23, 23, 23)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "tag": "H3",
+     "texte": "Skjermfri",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "18px",
+      "weight": "600",
+      "color": "rgb(23, 23, 23)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "tag": "H3",
+     "texte": "Riktig nivå",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "18px",
+      "weight": "600",
+      "color": "rgb(23, 23, 23)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "tag": "H2",
+     "texte": "Vi velger leker med en jobb å gjøre.",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "52px",
+      "weight": "600",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "tag": "H2",
+     "texte": "Godt å vite før du velger.",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "52px",
+      "weight": "600",
+      "color": "rgb(23, 23, 23)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    }
+   ],
+   "boutons": [
+    {
+     "texte": "Utforsk lekene",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "16px",
+      "weight": "700",
+      "color": "rgb(23, 23, 23)",
+      "bg": "rgb(255, 227, 67)"
+     }
+    },
+    {
+     "texte": "Les historien vår",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "16px",
+      "weight": "700",
+      "color": "rgb(23, 23, 23)",
+      "bg": "rgb(255, 227, 67)"
+     }
+    }
+   ],
+   "images": [
+    {
+     "tag": "IMG",
+     "url": "//lekverk.no/cdn/shop/files/12-real-produktbilde.png?v=1790696169&width=680",
+     "alt": "Lekverk Lystavle – tegn, skriv og lys opp",
+     "w": 345,
+     "h": 345
+    },
+    {
+     "tag": "IMG",
+     "url": "//lekverk.no/cdn/shop/files/lekverk-magnetverden-barn-bygger_69d40c18-8d65-4b3d-93ce-e7656c3e1faa.png?v=1790718437&width=680",
+     "alt": "Barn bygger sin egen verden med Lekverk Magnetverden",
+     "w": 345,
+     "h": 345
+    },
+    {
+     "tag": "IMG",
+     "url": "//lekverk.no/cdn/shop/files/lekverk-formbrett-produkt.png?v=1790751042&width=680",
+     "alt": "Lekverk Formbrett med fargerike trebrikker og utfordringskort",
+     "w": 345,
+     "h": 345
+    },
+    {
+     "tag": "IMG",
+     "url": "//lekverk.no/cdn/shop/files/12-real-produktbilde.png?v=1790696169&width=800",
+     "alt": "Lekverk Lystavle – tegn, skriv og lys opp",
+     "w": 360,
+     "h": 360
+    },
+    {
+     "tag": "IMG",
+     "url": "//lekverk.no/cdn/shop/files/lekverk-magnetverden-barn-bygger_69d40c18-8d65-4b3d-93ce-e7656c3e1faa.png?v=1790718437&width=800",
+     "alt": "Lekverk Magnetverden – bygg din egen verden",
+     "w": 360,
+     "h": 360
+    },
+    {
+     "tag": "IMG",
+     "url": "//lekverk.no/cdn/shop/files/lekverk-formbrett-produkt.png?v=1790751042&width=800",
+     "alt": "Lekverk Formbrett – tenk, bygg og løs",
+     "w": 360,
+     "h": 360
+    }
+   ],
+   "sous_blocs": [
+    {
+     "cls": "lv-hero",
+     "h": 678,
+     "bg": "rgb(23, 23, 23)"
+    },
+    {
+     "cls": "lv-strip",
+     "h": 55,
+     "bg": "rgb(243, 235, 221)"
+    },
+    {
+     "cls": "lv-section",
+     "h": 883,
+     "bg": "rgba(0, 0, 0, 0)"
+    },
+    {
+     "cls": "lv-section lv-tint",
+     "h": 557,
+     "bg": "rgb(243, 235, 221)"
+    },
+    {
+     "cls": "lv-section",
+     "h": 476,
+     "bg": "rgba(0, 0, 0, 0)"
+    },
+    {
+     "cls": "lv-section lv-about",
+     "h": 410,
+     "bg": "rgb(23, 23, 23)"
+    },
+    {
+     "cls": "lv-section",
+     "h": 518,
+     "bg": "rgba(0, 0, 0, 0)"
+    }
+   ]
+  },
+  {
+   "id": "shopify-section-promo-popup",
+   "classes": "shopify-section",
+   "hauteur": 0,
+   "texte": "",
+   "titres": [],
+   "boutons": [],
+   "images": [],
+   "sous_blocs": []
+  },
+  {
+   "id": "shopify-section-scroll-to-top-btn",
+   "classes": "shopify-section",
+   "hauteur": 0,
+   "texte": "",
+   "titres": [],
+   "boutons": [],
+   "images": [],
+   "sous_blocs": []
+  },
+  {
+   "id": "shopify-section-global-music-player",
+   "classes": "shopify-section",
+   "hauteur": 0,
+   "texte": "",
+   "titres": [],
+   "boutons": [],
+   "images": [],
+   "sous_blocs": []
+  },
+  {
+   "id": "shopify-section-sections--33381315510602__footer",
+   "classes": "shopify-section shopify-section-group-footer-group",
+   "hauteur": 513,
+   "texte": "Lekverk\nSnarveier\nOm Lekverk\nKundeservice\nFrakt og levering\nRetur og angrerett\nKjøpsvilkår\nPersonvernerklæring\nSpor bestillingen\nLek som lærer barn å tenke\n\nSkjermfrie STEM-leker for barn fra 3 til 10 år.\n\nKontakt:\ninfo@lekverk.no\n\nBetalingsmåter\n© 2026, Lekverk \nPersonvernerklæring\nRetningslinjer for angrerett\nVilkår for bruk\nRetningslinjer for frakt\nKontaktinformasjon\nJuridisk merknad",
+   "titres": [
+    {
+     "tag": "H2",
+     "texte": "Snarveier",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "21.6px",
+      "weight": "600",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "tag": "H2",
+     "texte": "Lek som lærer barn å tenke",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "21.6px",
+      "weight": "600",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    }
+   ],
+   "boutons": [],
+   "images": [],
+   "sous_blocs": [
+    {
+     "cls": "footer color-scheme-sections--33381315510602__footer color-custom gradient section-sections--33381315510602__footer-padd",
+     "h": 513,
+     "bg": "rgb(31, 68, 51)"
+    }
+   ]
+  }
+ ]
+}

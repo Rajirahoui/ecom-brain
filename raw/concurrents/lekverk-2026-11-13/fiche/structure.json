@@ -1,0 +1,1341 @@
+{
+ "titre": "Lekverk Lystavle – tegn, skriv og lys opp",
+ "theme": {
+  "name": "Lekverk - Blogg - forhåndsvisning 5 nov",
+  "id": 211631702346,
+  "schema_name": "ecomplaybook",
+  "schema_version": "1.2.0",
+  "theme_store_id": null,
+  "role": "main",
+  "handle": "null",
+  "style": {
+   "id": null,
+   "handle": null
+  }
+ },
+ "body": {
+  "font": "Poppins, sans-serif",
+  "size": "16px",
+  "weight": "400",
+  "color": "rgba(23, 23, 23, 0.9)",
+  "bg": "rgb(255, 249, 239)"
+ },
+ "vars": 20,
+ "polices": "https://fonts.shopifycdn.com/\n@font-face {\n  font-family: Poppins;\n  font-weight: 400;\n  font-style: normal;\n  font-display: swap;\n  src: url(\"//lekverk.no/cdn/fonts/poppins/poppins_n4.0ba78fa5af9b0e1a374041b3ceaadf0a43b41362.woff2\") format(\"woff2\"),\n       url(\"//lekverk.no/cdn/fonts/poppins/poppins_n4.214741a72ff2596839fc9760ee7a770386cf16ca.woff\") format(\"woff\");\n}\n@font-face {\n  font-family: Poppins;\n  font-weight: 700;\n  font-style: normal;\n  font-display: swap;\n  src: url(\"//lekverk.no/cdn/fonts/poppins/poppins_n7.56758dcf284489feb014a026f3727f2f20a54626.woff2\") format(\"woff2\"),\n       url(\"//lekverk.no/cdn/fonts/poppins/poppins_n7.f34f55d9b3d3205d2cd6f64955ff4b36f0cfd8da.woff\") format(\"woff\");\n}\n@font-face {\n  font-family: Poppins;\n  font-weight: 400;\n  font-style: italic;\n  font-display: swap;\n  src: url(\"//lekverk.no/cdn/fonts/poppins/poppins_i4.846ad1e22474f856bd6b81ba4585a60799a9f5d2.woff2\") format(\"woff2\"),\n       url(\"//lekverk.no/cdn/fonts/poppins/poppins_i4.56b43284e8b52fc64c1fd271f289a39e8477e9ec.woff\") format(\"woff\");\n}\n@font-face {\n  font-family: Poppins;\n  font-weight: 700;\n  font-style: italic;\n  font-display: swap;\n  src: url(\"//lekverk.no/cdn/fonts/poppins/poppins_i7.42fd71da11e9d101e1e6c7932199f925f9eea42d.woff2\") format(\"woff2\"),\n       url(\"//lekverk.no/cdn/fonts/poppins/poppins_i7.ec8499dbd7616004e21155106d13837fff4cf556.woff\") format(\"woff\");\n}\n@font-face {\n  font-family: Poppins;\n  font-weight: 500;\n  font-style: normal;\n  font-display: swap;\n  src: url(\"//lekverk.no/cdn/fonts/poppins/poppins_n5.ad5b4b72b59a00358afc706450c864c3c8323842.woff2\") format(\"woff2\"),\n       url(\"//lekverk.no/cdn/fonts/poppins/poppins_n5.33757fdf985af2d24b32fcd84c9a09224d4b2c39.woff\") format(\"woff\");\n}\n@font-face {\n        font-family: 'Material Symbols Outlined';\n        src: url(https://fonts.gstatic.com/s/materialsymbolsoutlined/v141/kJF4BvYX7BgnkSrUwT8OhrdQw4oELdPIeeII9v6oDMzBwG-RpA6RzaxHMPdY40KH8nGzv3fzfVJU22ZZLsYEpzC_1qmr5Y0.woff2) format('woff2');\n        font-style: normal;\n        font-weight: 300;\n        font-display: block;\n      }\nhttps://lekverk.no/cdn/fonts/poppins/poppins_n4.0ba78fa5af9b0e1a374041b3ceaadf0a43b41362.woff2\nhttps://lekverk.no/cdn/fonts/poppins/poppins_n5.ad5b4b72b59a00358afc706450c864c3c8323842.woff2",
+ "sections": [
+  {
+   "id": "shopify-section-sections--33381315543370__announcement",
+   "classes": "shopify-section shopify-section-group-header-group announcement-bar-section",
+   "hauteur": 37,
+   "texte": "remove\nSkjermfri lek som inspirerer til læring",
+   "titres": [],
+   "boutons": [],
+   "images": [],
+   "sous_blocs": [
+    {
+     "cls": "announcement-bar announcement-bar-sections--33381315543370__announcement section-sections--33381315543370__announcement-",
+     "h": 37,
+     "bg": "rgb(255, 227, 67)"
+    }
+   ]
+  },
+  {
+   "id": "shopify-section-sections--33381315543370__header",
+   "classes": "shopify-section shopify-section-group-header-group section-header",
+   "hauteur": 76,
+   "texte": "Hjem\nLeker\nBlogg\nKontakt\nOm oss\nFrakt og levering\nSpor bestillingen\nLogg inn\nHandlekurv",
+   "titres": [
+    {
+     "tag": "H3",
+     "texte": "Meny",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "21.6px",
+      "weight": "600",
+      "color": "rgb(23, 23, 23)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    }
+   ],
+   "boutons": [
+    {
+     "texte": "",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "14px",
+      "weight": "400",
+      "color": "rgb(23, 23, 23)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "texte": "",
+     "style": {
+      "font": "Arial",
+      "size": "13.3333px",
+      "weight": "400",
+      "color": "rgba(23, 23, 23, 0.9)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "texte": "",
+     "style": {
+      "font": "Arial",
+      "size": "13.3333px",
+      "weight": "400",
+      "color": "rgba(23, 23, 23, 0.9)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "texte": "",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "14px",
+      "weight": "400",
+      "color": "rgb(23, 23, 23)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    }
+   ],
+   "images": [
+    {
+     "tag": "IMG",
+     "url": "//lekverk.no/cdn/shop/files/lekverk-logo-t.png?v=1788375308&width=500",
+     "alt": "Lekverk",
+     "w": 1440,
+     "h": 475
+    }
+   ],
+   "sous_blocs": []
+  },
+  {
+   "id": "shopify-section-cart-drawer",
+   "classes": "shopify-section",
+   "hauteur": 0,
+   "texte": "",
+   "titres": [
+    {
+     "tag": "H2",
+     "texte": "",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "28.8px",
+      "weight": "600",
+      "color": "rgb(23, 23, 23)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "tag": "H2",
+     "texte": "",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "28.8px",
+      "weight": "600",
+      "color": "rgb(23, 23, 23)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    }
+   ],
+   "boutons": [
+    {
+     "texte": "",
+     "style": {
+      "font": "Arial",
+      "size": "13.3333px",
+      "weight": "400",
+      "color": "rgb(23, 23, 23)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "texte": "",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "16px",
+      "weight": "700",
+      "color": "rgb(255, 249, 239)",
+      "bg": "rgb(23, 23, 23)"
+     }
+    },
+    {
+     "texte": "",
+     "style": {
+      "font": "Arial",
+      "size": "13.3333px",
+      "weight": "400",
+      "color": "rgb(23, 23, 23)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "texte": "",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "16px",
+      "weight": "400",
+      "color": "rgba(23, 23, 23, 0.9)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "texte": "",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "18px",
+      "weight": "700",
+      "color": "rgb(255, 249, 239)",
+      "bg": "rgb(23, 23, 23)"
+     }
+    },
+    {
+     "texte": "",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "18px",
+      "weight": "700",
+      "color": "rgb(255, 249, 239)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "texte": "",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "16px",
+      "weight": "400",
+      "color": "rgba(23, 23, 23, 0.9)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    }
+   ],
+   "images": [],
+   "sous_blocs": []
+  },
+  {
+   "id": "shopify-section-black-month-product",
+   "classes": "shopify-section",
+   "hauteur": 107,
+   "texte": "BLACK MONTH\n✳\n\nSmå øyeblikk. Stor lek.",
+   "titres": [],
+   "boutons": [],
+   "images": [],
+   "sous_blocs": []
+  },
+  {
+   "id": "shopify-section-template--33381315248458__main",
+   "classes": "shopify-section section",
+   "hauteur": 4761,
+   "texte": "‹\n›\n\nTEGN, SKRIV OG LYS OPP\n\nLekverk Lystavle – tegn, skriv og lys opp\n599,00 kr\n449,00 kr\n\nGjør skjermfri tegnetid litt mer magisk. Barnet tegner direkte på den gjennomsiktige tavlen og ser fargene våkne til liv i LED-lyset.\n\nSkjermfri kreativitet som fanger oppmerksomheten\nTegn med 7 farger som lyser\nTørk av og skap noe nytt igjen og igjen\nUSB-drevet LED-lys\nBlack Month-tilbud\nVelg din pakke – prisene under er våre Black Month-tilbud.\n1x Lystavle –25%\nÉn komplett pakke\n599,00 kr\n449,00 kr\n2x Lystavler –33%\nMest populær\n1 198,00 kr\n799,00 kr\n3x Lystavler –39%\nMest verdi\n1 797,00 kr\n1 099,00 kr\nLegg til 7 ekstra penner\n14 penner totalt\n+49 kr\nLEGG TIL\nLegg i handlekurven\nBetal trygt med\nProduktinformasjon\n+\nFrakt og levering\n+\n\nNÅR SKJERMEN IKKE FRISTER\n\nEn lysende grunn til å tegne igjen.\n\nVanlig papir kan fort bli lagt bort. Her blir hver strek lyst opp med en gang, slik at barnet får lyst til å utforske flere farger, bokstaver og ideer.\n\nTavlen kan også brukes til små beskjeder, en enkel ukeplan eller pynt på barnerommet. Når ideen er ferdig, tørker dere av og begynner på nytt.\n\nKREATIV LEK MED MENING\n\nSmå hender. Store ideer.\n1\nVekker skapergleden\n\nDet myke LED-lyset får hver strek til å gløde og gjør det ekstra spennende å tegne, skrive og finne på egne motiver.\n\n2\nLek som trener hånden\n\nNår barnet former bokstaver, figurer og mønstre, får finmotorikk og hånd-øye-koordinasjon øvelse gjennom lek.\n\n3\nMestring de kan se\n\nLyset løfter frem tegningen med én gang. Det gjør det morsomt å fullføre en idé, vise den frem og prøve på nytt.\n\nEN GAVE SOM BLIR BRUKT\n\nÅpne. Tegn. Se det lyse.\n\nLystavlen på 20 × 20 cm passer for barn som liker å skape og foreldre som ønsker flere rolige, skjermfrie stunder hjemme. De 7 fargepennene gir rom for alt fra fantasidyr til hyggelige beskjeder.\n\nI PAKKEN\n\nAlt barnet trenger for å komme i gang.\nLystavle\n\nTransparent akryltavle med lysende base og justerbar støtte.\n\n7 fargepenner\n\nSju farger som er laget for å tegne og skrive tydelig på lystavlen. Legg til sju ekstra penner i tilbudet hvis du vil ha flere tilgjengelig.\n\nUSB-kabel og klut\n\nKoble til lyset, tørk av tavlen og begynn på nytt.\n\nOFTE SPURT\n\nGodt å vite.\n\nFinner du ikke svaret, kan du kontakte oss på e-post.\n\nHvordan rengjør jeg tavlen?\n+\nKan tavlen brukes om igjen?\n+\nHvordan får tavlen strøm?\n+\nHva kan barnet bruke den til?\n+\nHvilken alder passer lystavlen for?\n+\n\nKLAR FOR MER KREATIV LEK?\n\nSkaff din Lekverk Lystavle nå.\n\nTegn, skriv, tørk av og skap noe nytt – igjen og igjen.\n\nKjøp nå",
+   "titres": [
+    {
+     "tag": "H1",
+     "texte": "Lekverk Lystavle – tegn, skriv og lys opp",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "46px",
+      "weight": "600",
+      "color": "rgb(23, 23, 23)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "tag": "H2",
+     "texte": "En lysende grunn til å tegne igjen.",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "50px",
+      "weight": "600",
+      "color": "rgb(23, 23, 23)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "tag": "H2",
+     "texte": "Små hender. Store ideer.",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "50px",
+      "weight": "600",
+      "color": "rgb(23, 23, 23)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "tag": "H3",
+     "texte": "Vekker skapergleden",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "19px",
+      "weight": "600",
+      "color": "rgb(23, 23, 23)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "tag": "H3",
+     "texte": "Lek som trener hånden",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "19px",
+      "weight": "600",
+      "color": "rgb(23, 23, 23)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "tag": "H3",
+     "texte": "Mestring de kan se",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "19px",
+      "weight": "600",
+      "color": "rgb(23, 23, 23)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "tag": "H2",
+     "texte": "Åpne. Tegn. Se det lyse.",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "50px",
+      "weight": "600",
+      "color": "rgb(23, 23, 23)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "tag": "H2",
+     "texte": "Alt barnet trenger for å komme i gang.",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "50px",
+      "weight": "600",
+      "color": "rgb(23, 23, 23)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "tag": "H3",
+     "texte": "Lystavle",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "19px",
+      "weight": "600",
+      "color": "rgb(23, 23, 23)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "tag": "H3",
+     "texte": "7 fargepenner",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "19px",
+      "weight": "600",
+      "color": "rgb(23, 23, 23)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "tag": "H3",
+     "texte": "USB-kabel og klut",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "19px",
+      "weight": "600",
+      "color": "rgb(23, 23, 23)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "tag": "H2",
+     "texte": "Godt å vite.",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "50px",
+      "weight": "600",
+      "color": "rgb(23, 23, 23)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "tag": "H2",
+     "texte": "Skaff din Lekverk Lystavle nå.",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "44px",
+      "weight": "600",
+      "color": "rgb(23, 23, 23)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    }
+   ],
+   "boutons": [
+    {
+     "texte": "‹",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "25px",
+      "weight": "400",
+      "color": "rgb(23, 23, 23)",
+      "bg": "rgba(255, 255, 255, 0.94)"
+     }
+    },
+    {
+     "texte": "›",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "25px",
+      "weight": "400",
+      "color": "rgb(23, 23, 23)",
+      "bg": "rgba(255, 255, 255, 0.94)"
+     }
+    },
+    {
+     "texte": "",
+     "style": {
+      "font": "Arial",
+      "size": "13.3333px",
+      "weight": "400",
+      "color": "rgb(23, 23, 23)",
+      "bg": "rgb(255, 255, 255)"
+     }
+    },
+    {
+     "texte": "",
+     "style": {
+      "font": "Arial",
+      "size": "13.3333px",
+      "weight": "400",
+      "color": "rgb(23, 23, 23)",
+      "bg": "rgb(255, 255, 255)"
+     }
+    },
+    {
+     "texte": "",
+     "style": {
+      "font": "Arial",
+      "size": "13.3333px",
+      "weight": "400",
+      "color": "rgb(23, 23, 23)",
+      "bg": "rgb(255, 255, 255)"
+     }
+    },
+    {
+     "texte": "",
+     "style": {
+      "font": "Arial",
+      "size": "13.3333px",
+      "weight": "400",
+      "color": "rgb(23, 23, 23)",
+      "bg": "rgb(255, 255, 255)"
+     }
+    },
+    {
+     "texte": "",
+     "style": {
+      "font": "Arial",
+      "size": "13.3333px",
+      "weight": "400",
+      "color": "rgb(23, 23, 23)",
+      "bg": "rgb(255, 255, 255)"
+     }
+    },
+    {
+     "texte": "",
+     "style": {
+      "font": "Arial",
+      "size": "13.3333px",
+      "weight": "400",
+      "color": "rgb(23, 23, 23)",
+      "bg": "rgb(255, 255, 255)"
+     }
+    },
+    {
+     "texte": "",
+     "style": {
+      "font": "Arial",
+      "size": "13.3333px",
+      "weight": "400",
+      "color": "rgb(23, 23, 23)",
+      "bg": "rgb(255, 255, 255)"
+     }
+    },
+    {
+     "texte": "",
+     "style": {
+      "font": "Arial",
+      "size": "13.3333px",
+      "weight": "400",
+      "color": "rgb(23, 23, 23)",
+      "bg": "rgb(255, 255, 255)"
+     }
+    },
+    {
+     "texte": "",
+     "style": {
+      "font": "Arial",
+      "size": "13.3333px",
+      "weight": "400",
+      "color": "rgb(23, 23, 23)",
+      "bg": "rgb(255, 255, 255)"
+     }
+    },
+    {
+     "texte": "Legg i handlekurven",
+     "style": {
+      "font": "Arial",
+      "size": "16px",
+      "weight": "800",
+      "color": "rgb(23, 23, 23)",
+      "bg": "rgb(255, 227, 67)"
+     }
+    }
+   ],
+   "images": [
+    {
+     "tag": "IMG",
+     "url": "//lekverk.no/cdn/shop/files/12-real-produktbilde.png?v=1790696169&width=1600",
+     "alt": "Lekverk Lystavle – tegn, skriv og lys opp",
+     "w": 748,
+     "h": 748
+    },
+    {
+     "tag": "IMG",
+     "url": "//lekverk.no/cdn/shop/files/01-fordeler-norsk.png?v=1790696169&width=1600",
+     "alt": "Lekverk Lystavle – tegn, skriv og lys opp",
+     "w": 748,
+     "h": 748
+    },
+    {
+     "tag": "IMG",
+     "url": "//lekverk.no/cdn/shop/files/exec-92f313c2-8308-4897-be84-cbbfb80d7395.png?v=1790696545&width=1600",
+     "alt": "Lekverk Lystavle – tegn, skriv og lys opp",
+     "w": 748,
+     "h": 748
+    },
+    {
+     "tag": "IMG",
+     "url": "//lekverk.no/cdn/shop/files/exec-37c8da72-7d31-4446-8651-b768329d421c.png?v=1790696542&width=1600",
+     "alt": "Lekverk Lystavle – tegn, skriv og lys opp",
+     "w": 604,
+     "h": 604
+    },
+    {
+     "tag": "IMG",
+     "url": "//lekverk.no/cdn/shop/files/05-real-barn-tegner.png?v=1790696169&width=1600",
+     "alt": "Lekverk Lystavle – tegn, skriv og lys opp",
+     "w": 604,
+     "h": 604
+    },
+    {
+     "tag": "IMG",
+     "url": "//lekverk.no/cdn/shop/files/10-real-mor-og-barn.png?v=1790696169&width=1600",
+     "alt": "Lekverk Lystavle – tegn, skriv og lys opp",
+     "w": 604,
+     "h": 604
+    },
+    {
+     "tag": "IMG",
+     "url": "//lekverk.no/cdn/shop/files/08-real-komplett-pakke.png?v=1790696169&width=1600",
+     "alt": "Lekverk Lystavle – tegn, skriv og lys opp",
+     "w": 604,
+     "h": 604
+    },
+    {
+     "tag": "IMG",
+     "url": "//lekverk.no/cdn/shop/files/03-god-jul-ovenfra.png?v=1790696169&width=1600",
+     "alt": "Lekverk Lystavle – tegn, skriv og lys opp",
+     "w": 604,
+     "h": 604
+    },
+    {
+     "tag": "IMG",
+     "url": "//lekverk.no/cdn/shop/files/07-real-ukeplan.png?v=1790696169&width=1600",
+     "alt": "Lekverk Lystavle – tegn, skriv og lys opp",
+     "w": 604,
+     "h": 604
+    },
+    {
+     "tag": "IMG",
+     "url": "//lekverk.no/cdn/shop/files/12-real-produktbilde.png?v=1790696169&width=180",
+     "alt": "Lekverk Lystavle – tegn, skriv og lys opp",
+     "w": 76,
+     "h": 76
+    },
+    {
+     "tag": "IMG",
+     "url": "//lekverk.no/cdn/shop/files/01-fordeler-norsk.png?v=1790696169&width=180",
+     "alt": "Lekverk Lystavle – tegn, skriv og lys opp",
+     "w": 76,
+     "h": 76
+    },
+    {
+     "tag": "IMG",
+     "url": "//lekverk.no/cdn/shop/files/exec-92f313c2-8308-4897-be84-cbbfb80d7395.png?v=1790696545&width=180",
+     "alt": "Lekverk Lystavle – tegn, skriv og lys opp",
+     "w": 76,
+     "h": 76
+    },
+    {
+     "tag": "IMG",
+     "url": "//lekverk.no/cdn/shop/files/exec-37c8da72-7d31-4446-8651-b768329d421c.png?v=1790696542&width=180",
+     "alt": "Lekverk Lystavle – tegn, skriv og lys opp",
+     "w": 76,
+     "h": 76
+    },
+    {
+     "tag": "IMG",
+     "url": "//lekverk.no/cdn/shop/files/05-real-barn-tegner.png?v=1790696169&width=180",
+     "alt": "Lekverk Lystavle – tegn, skriv og lys opp",
+     "w": 76,
+     "h": 76
+    },
+    {
+     "tag": "IMG",
+     "url": "//lekverk.no/cdn/shop/files/10-real-mor-og-barn.png?v=1790696169&width=180",
+     "alt": "Lekverk Lystavle – tegn, skriv og lys opp",
+     "w": 76,
+     "h": 76
+    },
+    {
+     "tag": "IMG",
+     "url": "//lekverk.no/cdn/shop/files/08-real-komplett-pakke.png?v=1790696169&width=180",
+     "alt": "Lekverk Lystavle – tegn, skriv og lys opp",
+     "w": 76,
+     "h": 76
+    },
+    {
+     "tag": "IMG",
+     "url": "//lekverk.no/cdn/shop/files/03-god-jul-ovenfra.png?v=1790696169&width=180",
+     "alt": "Lekverk Lystavle – tegn, skriv og lys opp",
+     "w": 76,
+     "h": 76
+    },
+    {
+     "tag": "IMG",
+     "url": "//lekverk.no/cdn/shop/files/07-real-ukeplan.png?v=1790696169&width=180",
+     "alt": "Lekverk Lystavle – tegn, skriv og lys opp",
+     "w": 76,
+     "h": 76
+    },
+    {
+     "tag": "IMG",
+     "url": "https://cdn.shopify.com/s/files/1/1076/2053/2554/files/ezgif-1-ca7fbc4885.webp?v=1788512764",
+     "alt": "Lekverk Lystavle i bruk",
+     "w": 599,
+     "h": 599
+    },
+    {
+     "tag": "IMG",
+     "url": "https://lekverk.no/cdn/shop/t/9/assets/lekverk-lystavle-god-jul.png?v=97677100749542223091793863254",
+     "alt": "Lekverk Lystavle med norsk julemotiv",
+     "w": 1254,
+     "h": 1254
+    },
+    {
+     "tag": "IMG",
+     "url": "//lekverk.no/cdn/shop/files/12-real-produktbilde.png?v=1790696169&width=500",
+     "alt": "Lekverk Lystavle – tegn, skriv og lys opp",
+     "w": 170,
+     "h": 170
+    }
+   ],
+   "sous_blocs": [
+    {
+     "cls": "lp-hero",
+     "h": 1489,
+     "bg": "rgb(255, 249, 239)"
+    },
+    {
+     "cls": "lp-section",
+     "h": 734,
+     "bg": "rgba(0, 0, 0, 0)"
+    },
+    {
+     "cls": "lp-section lp-features",
+     "h": 497,
+     "bg": "rgb(243, 235, 221)"
+    },
+    {
+     "cls": "lp-section lp-gift",
+     "h": 734,
+     "bg": "rgb(243, 235, 221)"
+    },
+    {
+     "cls": "lp-section",
+     "h": 465,
+     "bg": "rgba(0, 0, 0, 0)"
+    },
+    {
+     "cls": "lp-section lp-features",
+     "h": 535,
+     "bg": "rgb(243, 235, 221)"
+    },
+    {
+     "cls": "lp-bottom-cta",
+     "h": 306,
+     "bg": "rgb(243, 235, 221)"
+    }
+   ]
+  },
+  {
+   "id": "shopify-section-template--33381315248458__lekverk_product_reviews",
+   "classes": "shopify-section",
+   "hauteur": 1222,
+   "texte": "ERFARINGER FRA HVERDAGEN\n\nOmtaler av Lystavle\nSkriv en omtale\n↗\n4,9/5\n★★★★★\n★★★★★\n\nBasert på 25 omtaler\n\n5 ★\n23\n4 ★\n2\n3 ★\n0\n2 ★\n0\n1 ★\n0\n★★★★★\nVeldig morsom\n\nVeldig morsom tegnetavle! Datteren min bruker den hver kveld.\n\nEmma H. · Oslo\n★★★★★\nSterkt lys\n\nSterkt lys og enkle penner. Anbefales.\n\nLars K. · Bergen\n★★★★★\nPerfekt gave\n\nPerfekt gave til en 5-åring som liker å tegne.\n\nIngrid S. · Trondheim\n★★★★★\nHolder barna opptatt\n\nHolder barna opptatt lenge og gir en fin kreativ aktivitet.\n\nMarius A. · Stavanger\n★★★★★\nLett å rengjøre\n\nGod kvalitet og lett å tørke av etter bruk.\n\nSofie N. · Drammen\n★★★★★\nKreativ leke\n\nKreativ og morsom leke som skiller seg litt fra vanlige tegnesaker.\n\nHenrik L. · Tromsø\nVis flere omtaler\nSkriv en omtale\n+",
+   "titres": [
+    {
+     "tag": "H2",
+     "texte": "Omtaler av Lystavle",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "44px",
+      "weight": "700",
+      "color": "rgb(25, 44, 36)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "tag": "H3",
+     "texte": "Veldig morsom",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "18px",
+      "weight": "700",
+      "color": "rgb(25, 44, 36)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "tag": "H3",
+     "texte": "Sterkt lys",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "18px",
+      "weight": "700",
+      "color": "rgb(25, 44, 36)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "tag": "H3",
+     "texte": "Perfekt gave",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "18px",
+      "weight": "700",
+      "color": "rgb(25, 44, 36)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "tag": "H3",
+     "texte": "Holder barna opptatt",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "18px",
+      "weight": "700",
+      "color": "rgb(25, 44, 36)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "tag": "H3",
+     "texte": "Lett å rengjøre",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "18px",
+      "weight": "700",
+      "color": "rgb(25, 44, 36)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "tag": "H3",
+     "texte": "Kreativ leke",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "18px",
+      "weight": "700",
+      "color": "rgb(25, 44, 36)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "tag": "H3",
+     "texte": "Fine tegninger",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "18px",
+      "weight": "700",
+      "color": "rgb(25, 44, 36)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "tag": "H3",
+     "texte": "Veldig fornøyd",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "18px",
+      "weight": "700",
+      "color": "rgb(25, 44, 36)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "tag": "H3",
+     "texte": "Barna elsker den",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "18px",
+      "weight": "700",
+      "color": "rgb(25, 44, 36)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "tag": "H3",
+     "texte": "Rask levering",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "18px",
+      "weight": "700",
+      "color": "rgb(25, 44, 36)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "tag": "H3",
+     "texte": "Uten skjerm",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "18px",
+      "weight": "700",
+      "color": "rgb(25, 44, 36)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "tag": "H3",
+     "texte": "Enkel å bruke",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "18px",
+      "weight": "700",
+      "color": "rgb(25, 44, 36)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "tag": "H3",
+     "texte": "God gaveidé",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "18px",
+      "weight": "700",
+      "color": "rgb(25, 44, 36)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "tag": "H3",
+     "texte": "Som forventet",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "18px",
+      "weight": "700",
+      "color": "rgb(25, 44, 36)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "tag": "H3",
+     "texte": "Fin kvalitet",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "18px",
+      "weight": "700",
+      "color": "rgb(25, 44, 36)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "tag": "H3",
+     "texte": "Populær hjemme",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "18px",
+      "weight": "700",
+      "color": "rgb(25, 44, 36)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "tag": "H3",
+     "texte": "Mange farger",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "18px",
+      "weight": "700",
+      "color": "rgb(25, 44, 36)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "tag": "H3",
+     "texte": "Solid",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "18px",
+      "weight": "700",
+      "color": "rgb(25, 44, 36)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "tag": "H3",
+     "texte": "Perfekt inneaktivitet",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "18px",
+      "weight": "700",
+      "color": "rgb(25, 44, 36)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "tag": "H3",
+     "texte": "Mye kreativ lek",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "18px",
+      "weight": "700",
+      "color": "rgb(25, 44, 36)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "tag": "H3",
+     "texte": "For små kunstnere",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "18px",
+      "weight": "700",
+      "color": "rgb(25, 44, 36)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "tag": "H3",
+     "texte": "God verdi",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "18px",
+      "weight": "700",
+      "color": "rgb(25, 44, 36)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "tag": "H3",
+     "texte": "Kjøper gjerne igjen",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "18px",
+      "weight": "700",
+      "color": "rgb(25, 44, 36)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "tag": "H3",
+     "texte": "Veldig bra",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "18px",
+      "weight": "700",
+      "color": "rgb(25, 44, 36)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "tag": "H3",
+     "texte": "Flott produkt",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "18px",
+      "weight": "700",
+      "color": "rgb(25, 44, 36)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    }
+   ],
+   "boutons": [
+    {
+     "texte": "Vis flere omtaler",
+     "style": {
+      "font": "Arial",
+      "size": "14px",
+      "weight": "700",
+      "color": "rgb(49, 94, 73)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "texte": "",
+     "style": {
+      "font": "Arial",
+      "size": "14px",
+      "weight": "700",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(49, 94, 73)"
+     }
+    }
+   ],
+   "images": [],
+   "sous_blocs": [
+    {
+     "cls": "lvr",
+     "h": 1222,
+     "bg": "rgb(241, 244, 238)"
+    }
+   ]
+  },
+  {
+   "id": "shopify-section-promo-popup",
+   "classes": "shopify-section",
+   "hauteur": 0,
+   "texte": "",
+   "titres": [],
+   "boutons": [],
+   "images": [],
+   "sous_blocs": []
+  },
+  {
+   "id": "shopify-section-scroll-to-top-btn",
+   "classes": "shopify-section",
+   "hauteur": 0,
+   "texte": "",
+   "titres": [],
+   "boutons": [],
+   "images": [],
+   "sous_blocs": []
+  },
+  {
+   "id": "shopify-section-global-music-player",
+   "classes": "shopify-section",
+   "hauteur": 0,
+   "texte": "",
+   "titres": [],
+   "boutons": [],
+   "images": [],
+   "sous_blocs": []
+  },
+  {
+   "id": "shopify-section-sections--33381315510602__footer",
+   "classes": "shopify-section shopify-section-group-footer-group",
+   "hauteur": 513,
+   "texte": "Lekverk\nSnarveier\nOm Lekverk\nKundeservice\nFrakt og levering\nRetur og angrerett\nKjøpsvilkår\nPersonvernerklæring\nSpor bestillingen\nLek som lærer barn å tenke\n\nSkjermfrie STEM-leker for barn fra 3 til 10 år.\n\nKontakt:\ninfo@lekverk.no\n\nBetalingsmåter\n© 2026, Lekverk \nPersonvernerklæring\nRetningslinjer for angrerett\nVilkår for bruk\nRetningslinjer for frakt\nKontaktinformasjon\nJuridisk merknad",
+   "titres": [
+    {
+     "tag": "H2",
+     "texte": "Snarveier",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "21.6px",
+      "weight": "600",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    },
+    {
+     "tag": "H2",
+     "texte": "Lek som lærer barn å tenke",
+     "style": {
+      "font": "Poppins, sans-serif",
+      "size": "21.6px",
+      "weight": "600",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    }
+   ],
+   "boutons": [],
+   "images": [],
+   "sous_blocs": [
+    {
+     "cls": "footer color-scheme-sections--33381315510602__footer color-custom gradient section-sections--33381315510602__footer-padd",
+     "h": 513,
+     "bg": "rgb(31, 68, 51)"
+    }
+   ]
+  }
+ ],
+ "produit": {
+  "id": 16013697352010,
+  "title": "Lekverk Lystavle – tegn, skriv og lys opp",
+  "handle": "lystavle-led-tegnetavle-med-12-fargepenner",
+  "description": "<p><strong>Tegningen lyser opp. I morgen tegner du en ny.</strong> Lystavlen er en gjennomsiktig akrylplate med LED-lys i kanten. Alt barnet tegner eller skriver med de medfølgende pennene begynner å gløde når lyset slås på – og viskes bort med en klut når det er tid for neste idé.</p>\n<h3>Slik virker den</h3>\n<p>Lyset sendes inn fra bunnen av platen og fanges inne i akrylen. Der det er blank plate går lyset rett gjennom. Der det er tusj, treffer lyset fargen og sprer seg – og streken lyser. Derfor ser en enkel strek ut som neon, og derfor er tavlen nesten usynlig når den er tom. Barnet ser fysikk hver gang det tegner, uten at noen kaller det fysikk.</p>\n<h3>Hva barnet gjør med den</h3>\n<ul>\n<li>\n<strong>Tegner og visker ut, igjen og igjen.</strong> Ingen ark som går tomme, ingen «den ble feil». Feil viskes bort på to sekunder.</li>\n<li>\n<strong>Skriver beskjeder.</strong> «God natt», «Husk gymtøy», dagens plan. En nattlampe som sier noe.</li>\n<li>\n<strong>Eksperimenterer med lys og farge.</strong> Hvilken farge lyser sterkest? Hva skjer når to farger legges oppå hverandre? Hvorfor lyser ikke blyant?</li>\n<li>\n<strong>Øver bokstaver og tall</strong> – på en tavle som gjør det litt mer spennende enn papir.</li>\n</ul>\n<h3>Dette lærer barnet</h3>\n<ul>\n<li>\n<strong>Lys og farger (Vitenskap).</strong> Hvorfor lyser streken? Hvorfor er noen farger sterkere enn andre? Det er optikk, lært med hendene.</li>\n<li>\n<strong>Planlegging.</strong> En tegning på tavlen har begrenset plass. Barnet lærer å tenke før det tegner – og at det går fint å begynne på nytt.</li>\n<li>\n<strong>Finmotorikk og skriving.</strong> Bred, glatt flate og penner med god tykkelse. Fine bokstaver blir tydelige, og tydelige bokstaver lyser.</li>\n<li>\n<strong>Uttrykk uten skjerm.</strong> Det som lyser her, har barnet laget selv.</li>\n</ul>\n<h3>Slik brukes den på ulike alderstrinn</h3>\n<ul>\n<li>\n<strong>3–5 år:</strong> Fri tegning, farger og former. Voksen slår på lyset – reaksjonen er verdt det.</li>\n<li>\n<strong>6–8 år:</strong> Bokstaver, ord, beskjeder, tegneserier. Nattlampe med egen tegning.</li>\n<li>\n<strong>9–12 år:</strong> Detaljerte tegninger, lettering, dagsplaner. Fargeeksperimenter med lyset av og på.</li>\n</ul>\n<h3>Dette får du i esken</h3>\n<ul>\n<li>1 lystavle i akryl, 30 × 20 cm, med LED-list i bunnen</li>\n<li>1 justerbart stativ</li>\n<li>12 fargepenner laget for lystavler (tørrviskbare)</li>\n<li>1 mikrofiberklut</li>\n<li>USB-kabel (drives fra USB-lader, powerbank eller PC)</li>\n</ul>\n<h3>Spesifikasjoner</h3>\n<ul>\n<li>Anbefalt alder: 3–12 år</li>\n<li>STEM-områder: Vitenskap (lys og farger), Kunst</li>\n<li>Størrelse: 30 × 20 cm · Strøm: USB, 5 V</li>\n<li>Materiale: akryl, ABS. CE-merket og EN71-testet</li>\n</ul>\n<p><strong>Fri frakt over 799 kr. 30 dagers åpent kjøp.</strong> Vi pakker og sender innen 1–5 virkedager; leveringstiden er normalt 5–8 virkedager.</p>",
+  "published_at": "2026-09-04T10:39:37+02:00",
+  "created_at": "2026-09-04T10:39:18+02:00",
+  "vendor": "Lekverk",
+  "type": "Kreative leker",
+  "tags": [
+   "3-5 år",
+   "5-8 år",
+   "8-12 år",
+   "kreativitet",
+   "nyhet",
+   "STEM",
+   "vitenskap"
+  ],
+  "price": 44900,
+  "price_min": 44900,
+  "price_max": 49800,
+  "available": true,
+  "price_varies": true,
+  "compare_at_price": 59900,
+  "compare_at_price_min": 59900,
+  "compare_at_price_max": 64800,
+  "compare_at_price_varies": true,
+  "variants": [
+   {
+    "id": 63419910357322,
+    "title": "7 penner",
+    "option1": "7 penner",
+    "option2": null,
+    "option3": null,
+    "sku": "LV-LYS-30",
+    "requires_shipping": true,
+    "taxable": true,
+    "featured_image": null,
+    "available": true,
+    "name": "Lekverk Lystavle – tegn, skriv og lys opp - 7 penner",
+    "public_title": "7 penner",
+    "options": [
+     "7 penner"
+    ],
+    "price": 44900,
+    "weight": 0,
+    "compare_at_price": 59900,
+    "inventory_management": null,
+    "barcode": null,
+    "quantity_rule": {
+     "min": 1,
+     "max": null,
+     "increment": 1
+    },
+    "quantity_price_breaks": [],
+    "requires_selling_plan": false,
+    "selling_plan_allocations": []
+   },
+   {
+    "id": 63747966599498,
+    "title": "14 penner (+7 ekstra)",
+    "option1": "14 penner (+7 ekstra)",
+    "option2": null,
+    "option3": null,
+    "sku": "LV-LYS-20-P14",
+    "requires_shipping": true,
+    "taxable": true,
+    "featured_image": null,
+    "available": true,
+    "name": "Lekverk Lystavle – tegn, skriv og lys opp - 14 penner (+7 ekstra)",
+    "public_title": "14 penner (+7 ekstra)",
+    "options": [
+     "14 penner (+7 ekstra)"
+    ],
+    "price": 49800,
+    "weight": 0,
+    "compare_at_price": 64800,
+    "inventory_management": null,
+    "barcode": null,
+    "quantity_rule": {
+     "min": 1,
+     "max": null,
+     "increment": 1
+    },
+    "quantity_price_breaks": [],
+    "requires_selling_plan": false,
+    "selling_plan_allocations": []
+   }
+  ],
+  "images": [
+   "//cdn.shopify.com/s/files/1/1076/2053/2554/files/12-real-produktbilde.png?v=1790696169",
+   "//cdn.shopify.com/s/files/1/1076/2053/2554/files/01-fordeler-norsk.png?v=1790696169",
+   "//cdn.shopify.com/s/files/1/1076/2053/2554/files/exec-92f313c2-8308-4897-be84-cbbfb80d7395.png?v=1790696545",
+   "//cdn.shopify.com/s/files/1/1076/2053/2554/files/exec-37c8da72-7d31-4446-8651-b768329d421c.png?v=1790696542",
+   "//cdn.shopify.com/s/files/1/1076/2053/2554/files/05-real-barn-tegner.png?v=1790696169",
+   "//cdn.shopify.com/s/files/1/1076/2053/2554/files/10-real-mor-og-barn.png?v=1790696169",
+   "//cdn.shopify.com/s/files/1/1076/2053/2554/files/08-real-komplett-pakke.png?v=1790696169",
+   "//cdn.shopify.com/s/files/1/1076/2053/2554/files/03-god-jul-ovenfra.png?v=1790696169",
+   "//cdn.shopify.com/s/files/1/1076/2053/2554/files/07-real-ukeplan.png?v=1790696169"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/1076/2053/2554/files/12-real-produktbilde.png?v=1790696169",
+  "options": [
+   {
+    "name": "Antall",
+    "position": 1,
+    "values": [
+     "7 penner",
+     "14 penner (+7 ekstra)"
+    ]
+   }
+  ],
+  "url": "/products/lystavle-led-tegnetavle-med-12-fargepenner",
+  "media": [
+   {
+    "alt": null,
+    "id": 72165508481354,
+    "position": 1,
+    "preview_image": {
+     "aspect_ratio": 1,
+     "height": 1254,
+     "width": 1254,
+     "src": "https://cdn.shopify.com/s/files/1/1076/2053/2554/files/12-real-produktbilde.png?v=1790696169"
+    },
+    "aspect_ratio": 1,
+    "height": 1254,
+    "media_type": "image",
+    "src": "https://cdn.shopify.com/s/files/1/1076/2053/2554/files/12-real-produktbilde.png?v=1790696169",
+    "width": 1254
+   },
+   {
+    "alt": null,
+    "id": 72165508055370,
+    "position": 2,
+    "preview_image": {
+     "aspect_ratio": 1,
+     "height": 1254,
+     "width": 1254,
+     "src": "https://cdn.shopify.com/s/files/1/1076/2053/2554/files/01-fordeler-norsk.png?v=1790696169"
+    },
+    "aspect_ratio": 1,
+    "height": 1254,
+    "media_type": "image",
+    "src": "https://cdn.shopify.com/s/files/1/1076/2053/2554/files/01-fordeler-norsk.png?v=1790696169",
+    "width": 1254
+   },
+   {
+    "alt": null,
+    "id": 72165559501130,
+    "position": 3,
+    "preview_image": {
+     "aspect_ratio": 1,
+     "height": 1254,
+     "width": 1254,
+     "src": "https://cdn.shopify.com/s/files/1/1076/2053/2554/files/exec-92f313c2-8308-4897-be84-cbbfb80d7395.png?v=1790696545"
+    },
+    "aspect_ratio": 1,
+    "height": 1254,
+    "media_type": "image",
+    "src": "https://cdn.shopify.com/s/files/1/1076/2053/2554/files/exec-92f313c2-8308-4897-be84-cbbfb80d7395.png?v=1790696545",
+    "width": 1254
+   },
+   {
+    "alt": null,
+    "id": 72165559173450,
+    "position": 4,
+    "preview_image": {
+     "aspect_ratio": 1,
+     "height": 1254,
+     "width": 1254,
+     "src": "https://cdn.shopify.com/s/files/1/1076/2053/2554/files/exec-37c8da72-7d31-4446-8651-b768329d421c.png?v=1790696542"
+    },
+    "aspect_ratio": 1,
+    "height": 1254,
+    "media_type": "image",
+    "src": "https://cdn.shopify.com/s/files/1/1076/2053/2554/files/exec-37c8da72-7d31-4446-8651-b768329d421c.png?v=1790696542",
+    "width": 1254
+   },
+   {
+    "alt": null,
+    "id": 72165508219210,
+    "position": 5,
+    "preview_image": {
+     "aspect_ratio": 1,
+     "height": 1254,
+     "width": 1254,
+     "src": "https://cdn.shopify.com/s/files/1/1076/2053/2554/files/05-real-barn-tegner.png?v=1790696169"
+    },
+    "aspect_ratio": 1,
+    "height": 1254,
+    "media_type": "image",
+    "src": "https://cdn.shopify.com/s/files/1/1076/2053/2554/files/05-real-barn-tegner.png?v=1790696169",
+    "width": 1254
+   },
+   {
+    "alt": null,
+    "id": 72165508415818,
+    "position": 6,
+    "preview_image": {
+     "aspect_ratio": 1,
+     "height": 1254,
+     "width": 1254,
+     "src": "https://cdn.shopify.com/s/files/1/1076/2053/2554/files/10-real-mor-og-barn.png?v=1790696169"
+    },
+    "aspect_ratio": 1,
+    "height": 1254,
+    "media_type": "image",
+    "src": "https://cdn.shopify.com/s/files/1/1076/2053/2554/files/10-real-mor-og-barn.png?v=1790696169",
+    "width": 1254
+   },
+   {
+    "alt": null,
+    "id": 72165508350282,
+    "position": 7,
+    "preview_image": {
+     "aspect_ratio": 1,
+     "height": 1254,
+     "width": 1254,
+     "src": "https://cdn.shopify.com/s/files/1/1076/2053/2554/files/08-real-komplett-pakke.png?v=1790696169"
+    },
+    "aspect_ratio": 1,
+    "height": 1254,
+    "media_type": "image",
+    "src": "https://cdn.shopify.com/s/files/1/1076/2053/2554/files/08-real-komplett-pakke.png?v=1790696169",
+    "width": 1254
+   },
+   {
+    "alt": null,
+    "id": 72165508120906,
+    "position": 8,
+    "preview_image": {
+     "aspect_ratio": 1,
+     "height": 1254,
+     "width": 1254,
+     "src": "https://cdn.shopify.com/s/files/1/1076/2053/2554/files/03-god-jul-ovenfra.png?v=1790696169"
+    },
+    "aspect_ratio": 1,
+    "height": 1254,
+    "media_type": "image",
+    "src": "https://cdn.shopify.com/s/files/1/1076/2053/2554/files/03-god-jul-ovenfra.png?v=1790696169",
+    "width": 1254
+   },
+   {
+    "alt": null,
+    "id": 72165508317514,
+    "position": 9,
+    "preview_image": {
+     "aspect_ratio": 1,
+     "height": 1254,
+     "width": 1254,
+     "src": "https://cdn.shopify.com/s/files/1/1076/2053/2554/files/07-real-ukeplan.png?v=1790696169"
+    },
+    "aspect_ratio": 1,
+    "height": 1254,
+    "media_type": "image",
+    "src": "https://cdn.shopify.com/s/files/1/1076/2053/2554/files/07-real-ukeplan.png?v=1790696169",
+    "width": 1254
+   }
+  ],
+  "requires_selling_plan": false,
+  "selling_plan_groups": []
+ }
+}
