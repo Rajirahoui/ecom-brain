@@ -59,5 +59,158 @@
     "revoir_le": "2026-12-13",
     "ajoute_le": "2026-11-13T08:21:22+01:00",
     "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "thecherishcompany.com",
+    "produit": "AltiCoddle™ Six-Layer Muslin Cotton Blanket (couverture mousseline 6 couches, best-seller TT)",
+    "fiche": "https://thecherishcompany.com/products/alticoddle-six-layer-muslin-cotton-blanket",
+    "prix": 69,
+    "niche": "Home & Garden",
+    "passe": "départ Home & Garden (1re semaine de pubs 2026-11-02 = trop jeune ; même type de produit que coozen.com ; la boutique vend aussi pyjamas et loungewear, 45 fiches)",
+    "tt": {
+      "ads": 188,
+      "fiches": 45,
+      "creation": "2026-10-27",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        52,
+        172
+      ]
+    },
+    "statut": "a-surveiller",
+    "revoir_le": "2026-12-13",
+    "ajoute_le": "2026-11-13T08:36:02+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "getembrely.com",
+    "produit": "Embrely EmberNest™ Mat (tapis auto-chauffant pour chien/chat, mal classé en maison)",
+    "fiche": "https://getembrely.com/products/embrely-embernest%E2%84%A2-mat",
+    "prix": 39.99,
+    "niche": "Home & Garden",
+    "passe": "départ Home & Garden (1re semaine de pubs 2026-11-02 = trop jeune ; mention « soothes stiff joints » sur la fiche, à surveiller)",
+    "tt": {
+      "ads": 130,
+      "fiches": 1,
+      "creation": "2026-10-16",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        97,
+        126
+      ]
+    },
+    "statut": "a-surveiller",
+    "revoir_le": "2026-12-13",
+    "ajoute_le": "2026-11-13T08:36:02+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "7e1yqp-uk.myshopify.com",
+    "produit": "OrthoBed – surmatelas en bambou (topper), boutique argentine mono-produit",
+    "fiche": "https://7e1yqp-uk.myshopify.com/products/orthobed-topper-de-bambu-para-colchon",
+    "prix": 101990,
+    "niche": "Home & Garden",
+    "passe": "départ Home & Garden (1re semaine de pubs 2026-10-26 = trop jeune ; prix en ARS)",
+    "tt": {
+      "ads": 66,
+      "fiches": 1,
+      "creation": "2026-10-28",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        12,
+        43,
+        63
+      ]
+    },
+    "statut": "a-surveiller",
+    "revoir_le": "2026-12-13",
+    "ajoute_le": "2026-11-13T08:36:02+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "trylumora.us",
+    "produit": "Merry Glow Christmas Projector (projecteur de Noël, veilleuse)",
+    "fiche": "https://trylumora.us/products/merry-glow-christmas-projector-magical-christmas-projection-night-light",
+    "prix": 39.95,
+    "niche": "Home & Garden",
+    "passe": "départ Home & Garden (1re semaine de pubs 2026-11-02 = trop jeune ; ⚠️ signaux négatifs : ads en baisse 146 → 106 → 65, produit de Noël, projecteurs de Noël déjà vus)",
+    "tt": {
+      "ads": 65,
+      "fiches": 1,
+      "creation": "2026-10-03",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        146,
+        106
+      ]
+    },
+    "statut": "a-surveiller",
+    "revoir_le": "2026-12-13",
+    "ajoute_le": "2026-11-13T08:36:02+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "revillow.com",
+    "produit": "Revillow™ Deluxe Butterfly Contour (oreiller ergonomique papillon + housse rafraîchissante)",
+    "fiche": "https://revillow.com/products/contour",
+    "prix": 98.0,
+    "niche": "Home & Garden",
+    "passe": "ouvrir a Home & Garden, zone 49-59 courbe qui monte (1re semaine de pubs 2026-11-02 = trop jeune ; prix TT 64,99)",
+    "tt": {
+      "ads": 58,
+      "fiches": 3,
+      "creation": "2026-10-28",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        43,
+        58
+      ]
+    },
+    "statut": "a-surveiller",
+    "revoir_le": "2026-12-13",
+    "ajoute_le": "2026-11-13T08:36:02+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "ferkona.com",
+    "produit": "Adjustable Rolling Puzzle Table (table à puzzle 1500 pièces inclinable, tiroirs + LED)",
+    "fiche": "https://ferkona.com/products/adjustable-rolling-puzzle-table-1500-piece-tilting-jigsaw-table-with-storage-drawers-led-light-protective-cover",
+    "prix": 36.95,
+    "niche": "Home & Garden",
+    "passe": "ouvrir b Home & Garden (pubs reparties de zéro le 2026-11-02 = trop jeune ; boutique de 32 gadgets, la table est le best-seller TT et sort le 01/11)",
+    "tt": {
+      "ads": 77,
+      "fiches": 32,
+      "creation": "2026-06-11",
+      "w1": "2026-07-27",
+      "visites": 0,
+      "courbe": [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        2,
+        18,
+        51
+      ]
+    },
+    "statut": "a-surveiller",
+    "revoir_le": "2026-12-13",
+    "ajoute_le": "2026-11-13T08:36:02+01:00",
+    "par": "coach-trendtrack"
   }
 ]
