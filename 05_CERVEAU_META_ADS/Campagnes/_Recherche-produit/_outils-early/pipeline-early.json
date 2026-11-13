@@ -52448,5 +52448,564 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T23:34:28+01:00",
   "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "dinoglow.shop",
+  "produit": "DinoGlow™ | Convierte su Habitación en un Mundo de Dinosaurios",
+  "fiche": "https://dinoglow.shop/products/dinoglow",
+  "prix": 27.99,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 25/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-25",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    11,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:39:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "trylavora.shop",
+  "produit": "GlowSketch Light-Up Drawing Board",
+  "fiche": "https://trylavora.shop/products/glowsketch-light-up-drawing-board",
+  "prix": 89.95,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 25/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-25",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    7,
+    0,
+    3
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:39:38+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "ardoise / planche à dessin LED = même famille que l'ardoise lekverk (projet Tildane) : concurrent à noter"
+ },
+ {
+  "domaine": "sundaypickco.com",
+  "produit": "The Dip & Delight™ Chocolate Fondue Station",
+  "fiche": "https://sundaypickco.com/products/the-dip-delight%E2%84%A2-chocolate-fondue-station",
+  "prix": 59.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 25/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-25",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    0,
+    0,
+    1,
+    1,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:39:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "velonnor.com",
+  "produit": "LumiDraw™ : Le Tableau Magique Sans Écran ✨",
+  "fiche": "https://velonnor.com/products/le-tableau-led-magique-eloignez-vos-enfants-des-ecrans-tout-en-developpant-leur-creativite-%F0%9F%8C%9F",
+  "prix": 59.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 25/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-09-25",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:39:38+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "ardoise / planche à dessin LED = même famille que l'ardoise lekverk (projet Tildane) : concurrent à noter"
+ },
+ {
+  "domaine": "bubely.fr",
+  "produit": "BUBELY™ | Planche à dessin lumineuse",
+  "fiche": "https://bubely.fr/products/le-louard",
+  "prix": 29.9,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 25/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-25",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    5,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:39:38+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "ardoise / planche à dessin LED = même famille que l'ardoise lekverk (projet Tildane) : concurrent à noter"
+ },
+ {
+  "domaine": "getloudtable.com",
+  "produit": "Loud Table - Hover Shot",
+  "fiche": "https://getloudtable.com/products/loud-table-hover-shot",
+  "prix": 39.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 25/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 5,
+   "creation": "2026-09-25",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    8,
+    0,
+    0
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:39:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kuvelta.com",
+  "produit": "NatureScope - Portable Microscope for Junior Explorers 2.0",
+  "fiche": "https://kuvelta.com/products/mikroskop-fur-kinder-1080p-hd-2-0-bildschirm-taschenmikroskop-ashfly-handy-digital-microscope-led-lights-anschluss-an-pc-mini-mikroskop-draussen-geschenke-fur-4-12-jahrige-orange",
+  "prix": 54.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 25/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-25",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    4,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:39:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "rossity.com",
+  "produit": "NeeDoh Squishmas Advent Calendar - 2026",
+  "fiche": "https://rossity.com/products/nd",
+  "prix": 34.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 25/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 0,
+   "creation": "2026-09-25",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    10,
+    0,
+    27,
+    220,
+    2,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "haute",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:39:38+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "même marque Rossity que tryrossity.com ; 512 ads TT au total (pic 220) ; « NeeDoh » = marque Schylling, marque tierce probable : à vérifier"
+ },
+ {
+  "domaine": "zw2kqu-an.myshopify.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "UAH",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 25/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 3,
+   "creation": "2026-09-24",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    4,
+    6,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:39:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "0078vd-ka.myshopify.com",
+  "produit": "Libro Montessori Mágico 4 en 1",
+  "fiche": "https://0078vd-ka.myshopify.com/products/libro-montessori-magico-4-en-1",
+  "prix": 69,
+  "devise": "PEN",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 25/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 5,
+   "creation": "2026-09-24",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    4,
+    2,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:39:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ctavision.myshopify.com",
+  "produit": "Calendrier de l’Avent Squishy Noël 2026 – 24 Surprises",
+  "fiche": "https://ctavision.myshopify.com/products/calendrier-de-l-avent-squishy-noel-2026-24-surprises",
+  "prix": 15.99,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 25/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 3,
+   "creation": "2026-09-23",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    1,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:39:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "jollysquishco.com",
+  "produit": "JollySquish Dumpling Advent Calendar",
+  "fiche": "https://jollysquishco.com/products/jollysquish-dumpling-advent-calendar",
+  "prix": 39.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 25/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-23",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:39:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "squishchou.com",
+  "produit": "Calendrier de l'Avent Squish Chou – 24 petits choux à découvrir",
+  "fiche": "https://squishchou.com/products/calendrier-de-lavent-squishy-dumpling-24-surprises",
+  "prix": 24.9,
+  "devise": "CHF",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 25/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 4,
+   "fiches": 1,
+   "creation": "2026-09-23",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    4,
+    4
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:39:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "peekandplay.store",
+  "produit": "Christmas Mini Squishies Advent Calendar 2026",
+  "fiche": "https://peekandplay.store/products/christmas-mini-squishies-advent-calendar-2026-24-day-dumpling-squishy-toy-countdown-calendar-with-glitter-squeeze-toys-holiday-gift-for-kids",
+  "prix": 89.95,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 25/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 8,
+   "fiches": 2,
+   "creation": "2026-09-23",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    8,
+    1,
+    0,
+    0,
+    2,
+    0,
+    2,
+    6
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:39:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "dibuva.com",
+  "produit": "Manta para Colorear DIBUVA - Diversión creativa Reutilizable",
+  "fiche": "https://dibuva.com/products/manta-para-colorear",
+  "prix": 29.9,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 25/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-23",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    0,
+    7,
+    8,
+    0
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:39:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "soluneshop.myshopify.com",
+  "produit": "Solune NeoPad LED Drawing Board",
+  "fiche": "https://soluneshop.myshopify.com/products/solune-neopad-led-drawing-board",
+  "prix": 69.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 25/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-23",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    7,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:39:38+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "ardoise / planche à dessin LED = même famille que l'ardoise lekverk (projet Tildane) : concurrent à noter"
+ },
+ {
+  "domaine": "pipzoo.com",
+  "produit": "Christmas Squishy Advent Calendar Blind Box",
+  "fiche": "https://pipzoo.com/products/christmas-squishy-advent-calendar-blind-box",
+  "prix": 59.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 25/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-22",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    4,
+    4,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:39:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "atelier-colore.fr",
+  "produit": "Carnet d'aquarelle | Atelier Coloré",
+  "fiche": "https://atelier-colore.fr/products/carnet-aquarelle",
+  "prix": 22.9,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 25/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-09-22",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    4,
+    1,
+    0,
+    0
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:39:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mookora.com",
+  "produit": "Mookora Book",
+  "fiche": "https://mookora.com/products/mookora%E2%84%A2-kyoto-night",
+  "prix": 49.9,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 25/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-22",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    23,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:39:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ammobricks.co",
+  "produit": "AK-47 KUR ATEŞ ET ( 1366 Parça )",
+  "fiche": "https://ammobricks.co/products/ak-47-kur-ates-et",
+  "prix": 4599,
+  "devise": "TRY",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 25/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-09-22",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    10,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:39:38+01:00",
+  "par": "session principale (TT sans agent)"
  }
 ]

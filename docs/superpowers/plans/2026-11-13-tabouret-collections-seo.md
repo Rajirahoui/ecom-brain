@@ -47,7 +47,7 @@
 
 ---
 
-### Tâche 1 : script de contrôle et d'envoi
+### Task 1: script de contrôle et d'envoi
 
 **Fichiers :**
 - Créer : `_Scripts/tb_collections_seo.py`
@@ -80,7 +80,7 @@
 - [ ] **1.4 Relancer les tests.** Attendu : tout passe.
 - [ ] **1.5 Commit** : `git add _Scripts/tb_collections_seo.py _Scripts/test_tb_collections_seo.py`, message `tabouret : contrôle et envoi des textes SEO de collection`.
 
-### Tâche 2 : bloc du bas dans la section collection
+### Task 2: bloc du bas dans la section collection
 
 **Fichiers :**
 - Modifier : `Niches/tabouret-de-bar/theme-src/manuel/sections/tb-collection.liquid`
@@ -101,7 +101,7 @@
 - [ ] **2.5 Pousser les 2 fichiers seulement.** `python -I _Scripts/tb_theme_build.py` (sans `--push`) reconstruit `build/`. Ensuite, `sa.upsert_theme_files(THEME_ID, {…les 2 fichiers de build/…})`. Ne pas pousser `templates/index.json`.
 - [ ] **2.6 Commit.**
 
-### Tâche 3 : les textes, par lots (6 lots)
+### Task 3: les textes, par lots (6 lots)
 
 Lots, dans l'ordre du menu :
 - L1 : collections 1 à 10 ;
@@ -126,7 +126,7 @@ Pour chaque lot :
   - le rendu à 1440 et 390 px.
 - [ ] **3.x.5 Commit** : sources et journal.
 
-### Tâche 4 : clôture
+### Task 4: clôture
 
 - [ ] **4.1** Écrire `Niches/tabouret-de-bar/SEO — Collections.md` : la méthode, les contrôles, la liste des 58 H2 et H3. Aucun lien wiki hors du cerveau.
 - [ ] **4.2** Mettre à jour le journal `📜 Journal sessions.md` et la mémoire `reprise-session.md`.
