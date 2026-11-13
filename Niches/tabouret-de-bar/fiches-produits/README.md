@@ -5,6 +5,7 @@ Une fiche = un carrousel (`assets/carrousels/`) + une description SEO. Source de
 | Produit | Fournisseur | Prix provisoire | URL |
 |---|---|---|---|
 | [Tabouret de bar en bois, assise selle, réglable de 60 à 81 cm — à l'unité](tabouret-bois-assise-selle-reglable.md) | Temu 601099666161500 | 129.90 € | `tabouret-de-bar-bois-assise-selle-reglable` |
+| [Tabouret de bar scandinave en bois et simili cuir blanc, 65 cm — lot de 2](tabouret-bois-simili-blanc-scandinave.md) | Temu 601099677866368 | 209.90 € | `tabouret-de-bar-bois-simili-blanc-scandinave-lot-de-2` |
 | [Tabouret de bar beige en tissu, dossier coquille, réglable — lot de 2](tabouret-coque-tissu-beige.md) | Temu 601099671624751 | 209.90 € | `tabouret-de-bar-beige-tissu-reglable-lot-de-2` |
 | [Tabouret de bar à coussins, tissu vert, réglable — lot de 2](tabouret-coussins-tissu-vert.md) | Temu 601101558970824 | 229.90 € | `tabouret-de-bar-vert-confortable-reglable-lot-de-2` |
 | [Tabouret de bar industriel carré sans dossier, bois rustique et métal noir, 72 cm — lot de 4](tabouret-industriel-carre-sans-dossier-lot-4.md) | Temu 603562541170348 | 179.90 € | `tabouret-de-bar-industriel-carre-sans-dossier-lot-de-4` |

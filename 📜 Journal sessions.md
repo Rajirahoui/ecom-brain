@@ -8,6 +8,18 @@ updated: 2026-11-13
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-13] — Tabouret de bar : 19 produits DRAFT, sourcing repris sur un nouveau Chrome (fin d'après-midi, PC Windows)
+
+- **Sourcing Temu repris** sur un nouveau Chrome debug ouvert par Raji : `[::1]:9270`, profil `chrome-debug-9270`. Navigation simple, une fiche toutes les 2 à 3 minutes ; chaque puzzle « Vérification de la sécurité » est résolu par Raji, sans contournement.
+  - Lu : 601099677866368 (bois et simili cuir, lot de 2, blanc stock 20, noir stock 3, 81,79 €).
+  - Bloqué depuis 16h08 sur 604085990334732 (acacia, extérieur), en attente du puzzle.
+  - Restent : 604085990334732, 601099685252829, 603976200220155 (par 4), 603735682040120, 601099625246036, 605630802820401, 606676593809584.
+- **4 nouveaux DRAFT** (19 au total), carrousels contrôlés image par image :
+  - selle en bois, à l'unité (601099666161500) ;
+  - rotin naturel 66 cm, lot de 2 (604384222104195) ; matière « Rattan » sans précision, à vérifier à réception ;
+  - pliant noir 80 cm, lot de 2 (608917560108173) ; 6 slides refaites après la limite d'usage de Codex (levée à 16h27) ;
+  - scandinave bois et simili blanc 65 cm, lot de 2 (601099677866368) : nouveau, blanc seulement.
+
 ## [2026-11-13] — Tabouret de bar : 3 produits de plus, sourcing de tout le méga-menu (après-midi, PC Windows)
 
 - **3 nouveaux produits DRAFT**, chacun avec un carrousel de 9 images contrôlé image par image et une fiche SEO :
