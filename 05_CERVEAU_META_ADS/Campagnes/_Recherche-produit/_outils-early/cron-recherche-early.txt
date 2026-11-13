@@ -1,3 +1,17 @@
+MISE À JOUR DU 13/11 08h05 — LA RECHERCHE PASSE PAR 3 AGENTS COACHS (ordre du user, prime sur tout ce qui suit)
+Le user a constaté que la méthode des coachs dérive quand une seule session la tient toute la nuit. Désormais :
+1. coach-trendtrack (.claude/agents/coach-trendtrack.md) TROUVE dans TrendTrack, par API, niche par niche (départ → ouvrir → resserrer, puis sans niche). Filtre trafic UTILISÉ (< 20 K, ordre du user du 13/11) mais on ne s'y fie pas : les boutiques à 0 visite se regardent quand même. (Remplace « jamais de filtre trafic » du 12/11.)
+2. coach-meta (.claude/agents/coach-meta.md) VALIDE sur la Bibliothèque Meta (âge, actives/inactives, liens, mot-clé produit + marque, France). 50 pages/h.
+3. coach-aliexpress (.claude/agents/coach-aliexpress.md) TROUVE le produit exact sur AliExpress (photos comparées). La marge, le user la vérifie lui-même.
+Un seul navigateur (playwright-meta) : lancer les agents L'UN APRÈS L'AUTRE, jamais en même temps.
+À chaque passage du cron :
+   - si un agent coach tourne encore : ne rien lancer, point d'étape d'une ligne ;
+   - sinon lancer, dans cet ordre : coach-trendtrack (UNE niche, toutes ses étapes, en reprenant à la ligne « Prochaine passe » du journal du jour), puis coach-meta (file « a-valider » et « a-surveiller » échus), puis coach-aliexpress (validés sans bloc ae) ;
+   - tant que les types d'agents ne sont pas chargés (ils le seront au prochain démarrage de Claude Code), lancer un agent général dont le prompt est : « Lis C:/Users/redle/OneDrive/Bureau/Ecom Brain Reda/.claude/agents/<nom>.md et applique-le à la lettre, sans rien inventer ».
+Journal du jour : Campagnes/_Recherche-produit/<AAAA-MM-JJ> - Early agents coachs.md. File : _outils-early/pipeline-early.json.
+Après redémarrage du navigateur : tt-helpers.js (TrendTrack), meta-check.js puis meta-rythme.js (Meta) — les agents les rechargent eux-mêmes.
+Point d'étape final : très court, avec les liens (fiche, AliExpress, pubs) des nouveaux validés.
+
 MISE À JOUR DU 12/11 23h15 (ORDRE DU USER, REMPLACE CELLE DE 21h40) : LA FRANCE COMPTE DE NOUVEAU + MÉTHODE DES COACHS PAR NICHE AVEC LES FILTRES v3.
 1. Avant tout : lire _outils-early/TT-v3-filtres-reference.md (paramètre API de chaque filtre) ; niches = _outils-early/tt-v3-niches.json (prendre TOUS les identifiants d'une catégorie ; bébé = nicheSubs:['baby-parenting']). Appel TT : POST /api/v1/explorer/websites/search par fetch depuis l'onglet app.trendtrack.io (en-tête x-trendtrack-workspace-slug), JAMAIS la vue BFCM (seasonalOperation).
 2. TrendTrack sert à TROUVER. Ses pubs, dates et visites sont peu fiables : ne jamais écarter sur ses chiffres de pubs, jamais de filtre trafic. Tout se valide sur la Bibliothèque Meta (règles plus bas : > 1 mois, < 3 mois, inactives ≤ 3 × actives, liens vers le produit) + France avec la grille concurrent-france-preuve (0 direct ou indirects = ✅ ; 1-2 directs < 1 mois = ✅ preuve ; direct installé > 2-3 mois = ⚠️ copie déconseillée, le user tranche).

@@ -160,6 +160,22 @@ def formulaire_lettre(frag: str) -> str:
     return frag[:debut] + vrai + frag[fin:] if debut != -1 else frag
 
 
+def faq_jsonld(frag: str) -> str:
+    """Données structurées FAQPage tirées des accordéons ; une réponse encore entre [crochets] n'y entre pas."""
+    def propre(x: str) -> str:
+        return " ".join(htmlmod.unescape(re.sub(r"<[^>]+>", "", x)).split())
+
+    questions = []
+    for q, r in re.findall(r"<details[^>]*>\s*<summary>(.*?)</summary>\s*<p>(.*?)</p>\s*</details>", frag, re.S):
+        if "[" in r:
+            continue
+        questions.append({"@type": "Question", "name": propre(q),
+                          "acceptedAnswer": {"@type": "Answer", "text": propre(r)}})
+    data = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": questions}
+    corps = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
+    return f'<script type="application/ld+json">{corps}</script>'
+
+
 def construire() -> dict[str, str]:
     accueil = (SRC / "accueil-v2.html").read_text(encoding="utf-8")
     fiche = (SRC / "fiche-produit-v1.html").read_text(encoding="utf-8")
@@ -178,6 +194,7 @@ def construire() -> dict[str, str]:
         frag = remplacer_liens(frag, liens)
         if fichier == "tb-faq":
             frag = frag.replace('<section class="faq">', '<section class="faq" id="faq">', 1)
+            frag = frag + "\n" + faq_jsonld(frag)
         if fichier == "tb-lettre":
             frag = formulaire_lettre(frag)
         frag, reglages, defauts = images_en_reglages(frag)
