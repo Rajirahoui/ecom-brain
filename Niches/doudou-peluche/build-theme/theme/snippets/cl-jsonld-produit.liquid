@@ -13,7 +13,7 @@
   {%- if produit.metafields.cal.reference_modele != blank %}
   "mpn": {{ produit.metafields.cal.reference_modele.value | json }},
   {%- endif %}
-  "sku": {{ v.sku | default: v.id | json }},
+  "sku": {{ v.id | json }},
   "brand": { "@type": "Brand", "name": {{ shop.name | json }} },
   "offers": [
     {%- for variante in produit.variants -%}
