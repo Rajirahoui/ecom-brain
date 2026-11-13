@@ -87,8 +87,20 @@ def construire_entree(f: dict, fichiers: list[dict] | None, existant: dict | Non
     return entree
 
 
+MOT_CLE = re.compile(r"tabourets?(?:\s+\S+){0,2}\s+de\s+bar", re.I)
+
+
+def titres_sans_mot_cle(html: str) -> list[str]:
+    """Règle de Raji (13/11) : chaque Hn contient « tabouret de bar », éventuellement coupé (« tabourets hauts de bar »)."""
+    titres = [" ".join(re.sub(r"<[^>]+>", " ", h).split()) for h in re.findall(r"<h[1-6][^>]*>(.*?)</h[1-6]>", html, re.S)]
+    return [t for t in titres if not MOT_CLE.search(t)]
+
+
 def traiter(slug: str) -> None:
     f = json.loads((FICHES / f"{slug}.json").read_text(encoding="utf-8"))
+    fautifs = titres_sans_mot_cle(f["description_html"])
+    if fautifs:
+        raise ValueError(f"{slug} : titres sans « tabouret de bar » dans la description : {fautifs}")
     existant = produit_existant(f["handle"])
     fichiers = None
     if not existant or not existant["media"]["nodes"]:

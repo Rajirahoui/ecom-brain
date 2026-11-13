@@ -484,9 +484,22 @@
       ]
     },
     "priorite": "haute",
-    "statut": "a-valider",
+    "statut": "rejete",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 114,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-10-22",
+      "liens_ok": false,
+      "liens": "85/90 lues vers aniloa.com/(it|fr)/products/aniloa-horquilla-prestige, 4 vers aniloa-bata-parto-posparto-luna, 0 vers la gamelle (page Aniloa)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=aniloa.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "raison": "liens hors produit : 0 pub vers la gamelle, les pubs poussent une épingle à cheveux (horquilla prestige) et une robe post-partum"
   },
   {
     "domaine": "lupavo.fr",
@@ -513,9 +526,33 @@
       ]
     },
     "priorite": "haute",
-    "statut": "a-valider",
+    "statut": "rejete",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 96,
+      "plus_1_mois": 40,
+      "couleur": "vert",
+      "avant_J90": 0,
+      "inactives": 123,
+      "liens_ok": true,
+      "plus_ancienne_pub": "2026-08-25",
+      "liens": "89 fiche harnais-anti-traction-lupavo, 6 advertorial /pages/harnais-anti-traction-5-raisons, 1 fiche -2 (page Lupavo)",
+      "plus_ancien_vendeur": "plattypaws.com (advertorial « 7 raisons… », pubs depuis le 2026-04-26) ; activ-pet.com depuis le 2026-07-19",
+      "autres_domaines_marque": "aucun (mot-clé « lupavo » : 96 pubs, toutes lupavo.fr)",
+      "note": "tous les critères du domaine sont bons (96 actives, 40 > 1 mois, 0 > 3 mois, inactives 123 < 3×) ; c'est le produit qui est ancien et saturé",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=lupavo.fr",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "france": {
+      "verdict": "⚠️ copie déconseillée",
+      "expressions": [
+        "harnais anti-traction (ALL : annonceurs francophones)"
+      ],
+      "concurrents": "lupavo.fr (96 pubs, 25/08) ; plattypaws.com (24 lues, 26/04) ; canelio.fr (17, 10/09) ; rovena.fr (14, 17/09) ; navoastore.com (11, 08/09) ; olypet.fr (11, 16/10) ; florelya.com (19, 05/11) ; tibazar.re, colody.fr, boopito.com"
+    },
+    "raison": "PAS Early : le produit (harnais anti-traction, même format d'advertorial « N raisons ») est en pub depuis le 26/04 chez PlattyPaws (17 pubs de plus de 3 mois sur le mot-clé) et 1 122 pubs actives sur « harnais anti-traction »"
   },
   {
     "domaine": "catchzoomi.com",
@@ -566,9 +603,23 @@
       ]
     },
     "priorite": "moyenne",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 52,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-10-21",
+      "liens_ok": true,
+      "liens": "52 vers la fiche pop-up portable catio (page Catventure)",
+      "note": "le compteur dit 69 mais 17 pubs sont d'autres annonceurs (Cat Harness Australia vend un sac « Catventure » depuis le 02/12/2025 : autre produit) ; 52 réelles, toutes lancées depuis le 21/10 : trop jeune",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=catventure.shop",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "revoir_le": "2026-11-20"
   },
   {
     "domaine": "alfapets.it",
@@ -624,9 +675,23 @@
       ]
     },
     "priorite": "moyenne",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 30,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-10-19",
+      "liens_ok": true,
+      "liens": "19 fiche, 11 advertorial /pages/7-reasons… (pages Lauren Patterson 25, Clawval 5)",
+      "note": "trop petit et trop jeune ; même produit que tryarleo.com et koolpets.co (bâtonnets de silvervine)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=clawval.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "revoir_le": "2026-11-20"
   },
   {
     "domaine": "frisca.se",
@@ -648,9 +713,23 @@
       ]
     },
     "priorite": "moyenne",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 14,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-10-31",
+      "liens_ok": true,
+      "liens": "14 pubs Frisca lues (8 vers /pages/darfor-luktar-hemmet)",
+      "note": "le compteur 161 est pollué par « frișcă » (crème fouettée en roumain) : seulement 14 pubs Frisca dans les 62 lues, plus ancienne le 31/10",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=frisca.se",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "revoir_le": "2026-11-30"
   },
   {
     "domaine": "twardziaki.pl",
@@ -674,9 +753,23 @@
       ]
     },
     "priorite": "moyenne",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 34,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-10-16",
+      "liens_ok": true,
+      "liens": "34 vers la fiche (page Twardziaki)",
+      "note": "trop petit ; passe le cap d'1 mois le 15/11",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=twardziaki.pl",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "revoir_le": "2026-11-20"
   },
   {
     "domaine": "furello.se",
@@ -703,9 +796,23 @@
       ]
     },
     "priorite": "moyenne",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 33,
+      "plus_1_mois": 24,
+      "couleur": "vert",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-08-21",
+      "liens_ok": true,
+      "liens": "33 vers la fiche furello-palsborste (page Furello)",
+      "note": "trop petit : 33 pubs actives (sous 49) ; âge bon (24 > 1 mois, 0 > 3 mois)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=furello.se",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "revoir_le": "2026-11-20"
   },
   {
     "domaine": "gianttuffroller.com",
@@ -731,9 +838,22 @@
       ]
     },
     "priorite": "moyenne",
-    "statut": "a-valider",
+    "statut": "rejete",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 27,
+      "plus_1_mois": 12,
+      "couleur": "vert",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-10-08",
+      "liens_ok": false,
+      "liens": "27 vers l'accueil gianttuffroller.com/ (page Royal Pet Inc.)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=gianttuffroller.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "raison": "liens vers l'accueil (27 pubs vers gianttuffroller.com/), et petit"
   },
   {
     "domaine": "tryauvira.shop",
@@ -834,9 +954,23 @@
       ]
     },
     "priorite": "moyenne",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 39,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-11-09",
+      "liens_ok": true,
+      "liens": "11 fiche, 6 accueil (pages Vet Visit Diaries 11, Arleo 6) ; 17 lues sur 39",
+      "note": "trop jeune et petit ; même produit que clawval.com",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=tryarleo.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "revoir_le": "2026-12-09"
   },
   {
     "domaine": "truffe-et-ronron.fr",
@@ -939,9 +1073,22 @@
       ]
     },
     "priorite": "moyenne",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 12,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-11-12",
+      "liens_ok": true,
+      "liens": "12 vers la fiche carre-luxury-pet-carrier (page Carre)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=carrepets.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "revoir_le": "2026-12-12"
   },
   {
     "domaine": "brawlcat.nl",
@@ -968,9 +1115,22 @@
       ]
     },
     "priorite": "moyenne",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 3,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-11-05",
+      "liens_ok": true,
+      "liens": "3 vers la fiche (pages Sanne Jansen 2, Brawlcat 1)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=brawlcat.nl",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "revoir_le": "2026-12-05"
   },
   {
     "domaine": "wagworthy.co.uk",
@@ -1023,9 +1183,22 @@
       ]
     },
     "priorite": "moyenne",
-    "statut": "a-valider",
+    "statut": "rejete",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 5,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-11-12",
+      "liens_ok": false,
+      "liens": "5 vers l'accueil (page Exovella)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=byexovella.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "raison": "liens vers l'accueil (5 pubs vers byexovella.com/, lancées le 12/11)"
   },
   {
     "domaine": "nailo.fr",
@@ -1116,9 +1289,22 @@
       ]
     },
     "priorite": "moyenne",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 24,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-10-24",
+      "liens_ok": true,
+      "liens": "24 vers la fiche nightvision-pro (page Nightvisionstore)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=nightvisionstore.se",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "revoir_le": "2026-11-23"
   },
   {
     "domaine": "snugoods.com",
@@ -1215,9 +1401,23 @@
       ]
     },
     "priorite": "moyenne",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 9,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-11-10",
+      "liens_ok": true,
+      "liens": "9 vers l'advertorial /pages/el-trabajo-que-nunca-le-diste (page Lomito Activo)",
+      "note": "advertorial copié de floofypups.com (« finishing a job you never gave it », pubs depuis le 10/09)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=lomitoactivo.store",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "revoir_le": "2026-12-10"
   },
   {
     "domaine": "kind-origins.com",
@@ -1475,9 +1675,22 @@
       ]
     },
     "priorite": "moyenne",
-    "statut": "a-valider",
+    "statut": "rejete",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 9,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-11-09",
+      "liens_ok": false,
+      "liens": "7 vers withers.dog/sv-se/products/withers-storm-jacket (page Withers Dog.) ; le compteur 28 inclut d'autres annonceurs",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=withers.dog",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "raison": "liens hors produit : les 9 pubs Withers vont vers une veste (storm jacket), 0 vers le harnais"
   },
   {
     "domaine": "tapapaw.com",

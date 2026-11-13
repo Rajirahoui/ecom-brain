@@ -23,3 +23,20 @@ def test_listes_en_multiligne_et_poids_du_lot():
     assert puces["type"] == "multi_line_text_field" and puces["value"] == "A|b\nC|d"
     assert e["variants"][0]["inventoryItem"]["measurement"]["weight"]["value"] == 17.0
     assert e["id"] == "gid://x" and e["files"] == [{"originalSource": "u"}]
+
+
+def test_titres_sans_tabouret_de_bar_sont_signales():
+    html = ("<p>x</p><h2>Un tabouret de bar avec dossier</h2><h2>Vérin à gaz et socle de 41 cm</h2>"
+            "<h3>Des tabourets hauts de bar</h3><h2>Un <strong>velours</strong> bleu</h2>")
+    assert tp.titres_sans_mot_cle(html) == ["Vérin à gaz et socle de 41 cm", "Un velours bleu"]
+
+
+def test_traiter_refuse_une_fiche_dont_un_titre_n_a_pas_tabouret_de_bar(tmp_path, monkeypatch):
+    import json as js
+    import pytest
+    f = dict(FICHE, description_html="<h2>Vérin à gaz et socle de 41 cm</h2>")
+    (tmp_path / "x.json").write_text(js.dumps(f), encoding="utf-8")
+    monkeypatch.setattr(tp, "FICHES", tmp_path)
+    monkeypatch.setattr(tp, "produit_existant", lambda h: (_ for _ in ()).throw(AssertionError("ne doit pas appeler Shopify")))
+    with pytest.raises(ValueError, match="tabouret de bar"):
+        tp.traiter("x")

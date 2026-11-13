@@ -188,3 +188,12 @@ def test_chaque_hn_de_l_accueil_contient_tabouret_de_bar():
     _, hn = _hn_accueil()
     sans = [(n, t) for n, t, _ in hn if not re.search(r"tabourets?\b(?:\s+[\wéèêà'-]+){0,2}\s+de\s+bar", t, re.I)]
     assert not sans, sans
+
+
+def test_titres_des_sections_produit_contiennent_tabouret_de_bar():
+    import re
+    f = tb.construire()
+    for nom in ("tb-p-hauteur", "tb-p-etapes", "tb-p-compare", "tb-p-faq", "tb-p-aimerez"):
+        for h in re.findall(r"<h[1-6][^>]*>(.*?)</h[1-6]>", f[f"sections/{nom}.liquid"], re.S):
+            texte = re.sub(r"\{[%{].*?[%}]\}|<[^>]+>", " ", h, flags=re.S)
+            assert re.search(r"tabourets?(?:\s+\S+){0,2}\s+de\s+bar", texte, re.I), (nom, texte)
