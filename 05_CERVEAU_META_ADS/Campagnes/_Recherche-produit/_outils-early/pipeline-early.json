@@ -34454,9 +34454,22 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T15:52:06+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 10,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-11",
+   "liens": "10 vers la fiche mondo™-la-carte-du-monde (carte du monde à gratter, page Globéa)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=getglobea.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-11"
  },
  {
   "domaine": "glamstick.shop",
@@ -34478,9 +34491,23 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T15:52:06+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 12,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-05",
+   "liens": "12 lues (compteur 13) vers la fiche /products/glamstick (page Glamstick)",
+   "note": "nature du produit toujours à préciser (écarter si cosmétique)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=glamstick.shop",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-05"
  },
  {
   "domaine": "theaeronest.com",
@@ -34502,9 +34529,22 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T15:52:06+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 15,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-06",
+   "liens": "15 vers la fiche aeronest-360-travel-neck-pillow-set (page Aeronest)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=theaeronest.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-06"
  },
  {
   "domaine": "antojomarket.myshopify.com",
@@ -34523,9 +34563,21 @@
    "courbe": []
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T15:52:22+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": null,
+   "note": "0 pub active sur Meta pour le domaine",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=antojomarket.myshopify.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-20"
  },
  {
   "domaine": "pureliving-weihnachtsbaum.de",
@@ -34547,9 +34599,23 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T15:52:22+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 48,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": null,
+   "plus_ancienne_pub": "2026-11-09",
+   "liens": "48 vers le lien de remise /discount/XMAS40 (destination finale non lisible, accueil par défaut), page Pure Living-Interior Design ; 2 autres (Familienlieblinge, liens Amazon)",
+   "note": "48 pubs lancées depuis le 09/11 : trop jeune ; saisonnier (sapin artificiel de Noël)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=pureliving-weihnachtsbaum.de",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-09"
  },
  {
   "domaine": "hebjeh-vi.myshopify.com",
@@ -34575,9 +34641,23 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T15:52:22+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 6,
+   "plus_1_mois": 4,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-10-05",
+   "liens": "compteur 11, 6 lues vers la fiche du cache-radiateur console (page Prix choc 2)",
+   "note": "boutique algérienne (DZD) : trop petit",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=hebjeh-vi.myshopify.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-20"
  },
  {
   "domaine": "velouraroses.com",
@@ -34640,9 +34720,22 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T15:52:44+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 14,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-10-29",
+   "liens": "14 vers la fiche electric-scooter (page Elvanata)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=elvanata.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-28"
  },
  {
   "domaine": "gizemlitohumlar.com.tr",
@@ -34669,9 +34762,23 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T15:52:44+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 13,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": false,
+   "plus_ancienne_pub": "2026-10-30",
+   "liens": "11 vers ogretmenler-gunu-tohumlu-kart, 2 vers ogretmenler-gunu-dikey-kart-1 (page Gizemli Tohumlarr) ; aucune vers la carte du 29 Ekim",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=gizemlitohumlar.com.tr",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-29",
+  "produit_pubs": "Öğretmenler Günü Tohumlu Kart (carte ensemencée pour la Journée des enseignants turque du 24/11) ; même type d'objet, saisonnier"
  },
  {
   "domaine": "gravixchile.shop",
@@ -34693,9 +34800,23 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T15:52:44+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 11,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": false,
+   "plus_ancienne_pub": "2026-11-06",
+   "liens": "11 vers la fiche lapiz-grabador-30-puntas-gratis-gravix (page Gravix Chile), aucune vers le kit 182 accessoires",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=gravixchile.shop",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-06",
+  "produit_pubs": "Lápiz grabador Gravix (stylo graveur électrique + 30 pointes offertes) ; objet valable"
  },
  {
   "domaine": "hiloluz.store",
