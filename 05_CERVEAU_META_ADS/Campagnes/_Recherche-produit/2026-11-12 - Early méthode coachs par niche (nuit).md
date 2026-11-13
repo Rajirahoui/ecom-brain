@@ -136,4 +136,5 @@ Velora surmatelas bambou ✅ preuve (douvea.com seul, 15 pubs depuis le 06/10) �
 - 02h05 — Rapport du matin provisoire écrit en tête du journal (sera mis à jour à 06h40).
 - 02h10 — Passe C-24 « DELTA du départ » (`coach-depart-delta3.json`) : 3 nouvelles ; en.purrbite.com (bâtonnets de silvervine pour chat, 66 ads, pubs depuis le 02/11 = copie de clawval.com, validé le 06/11) → ⏳ 02/12 ; calmapetarg (spray) et regialatam (shampooing) ❌.
 - 02h15 — Revue en retard de la file : ❌ shop.themindclay.com (mini tour de potier « MindClay ») = 16 actives depuis le 14/10 sur 2 domaines, 0 inactive → trop petit. File Meta : corzen, velorahealthco, mynurvik, waykind, themindclay cochés. Meta : 19/50.
+- 02h20 — kolyoklab.hu (jeu d'engrenages électrique pour enfants, Meta OK le 10/11) : AliExpress « electric gear building blocks kids », « gear puzzle toy electric motor children » → moteurs et pièces détachées seulement → toujours 🟡 (recherche par image nécessaire).
 Prochaine passe : DELTA du départ vers 03h00 ; vers 05h30 revérification des validés à 0 inactive (thekokoon.co, mynurvik.com, shopmilim.com, waykind.shop) ; rapport du matin final à 06h40.
