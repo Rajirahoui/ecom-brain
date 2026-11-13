@@ -21,7 +21,8 @@ FIN = ' Keep the same camera framing as the first frame, smooth natural hand mot
 
 # Plans continus du GIF source (images incluses), relevés sur la planche des 50 images.
 PLANS = [
-    ('P1', 0, 11, "Close-up of two hands plugging a white USB cable into a small grey power bank in front of a transparent acrylic LED drawing board with neon doodles (butterfly, flower, sun) on a white stand; the LED strip lights up, the doodles glow brightly and the hands move away."),
+    ('P1a', 0, 5, "Close-up of two hands plugging a white USB cable into a small grey power bank in front of a transparent acrylic LED drawing board with neon doodles (butterfly, flower, sun) on a white stand; at the end the LED strip lights up and the doodles glow brightly."),
+    ('P1b', 6, 11, "The transparent LED drawing board glows with neon doodles (butterfly, flower, sun); the two hands slide down and leave the frame at the bottom, the camera stays still."),
     ('P2', 12, 13, "Wide angle: a hand holding a white marker starts a green neon line on a transparent LED board lying flat on a grey marble table."),
     ('P3', 14, 19, "Top-down close-up: a hand draws green neon leaves with a white marker on a glowing transparent LED board on grey marble."),
     ('P4', 20, 27, "A hand draws a small peach neon circle above the green leaves, then lifts the white marker away out of frame."),
@@ -31,7 +32,7 @@ PLANS = [
     ('P8', 42, 46, "A hand draws an orange and yellow neon spiral sun above a purple flower with peach-filled petals."),
     ('P9', 47, 49, "A hand draws orange and yellow neon sun rays around the spiral sun."),
 ]
-SANS_MAINS = {11, 27}   # aucune main visible : l'image d'origine est gardée telle quelle
+SANS_MAINS = {11, 27, 49}   # aucune main visible : l'image d'origine est gardée telle quelle (49 : Nano Banana inventait des mains)
 
 def images_source():
     im = Image.open(SOURCE); out = []
@@ -127,9 +128,12 @@ def assembler():
     for pid, a, b, _ in PLANS:
         with av.open(str(CLIPS / f'{pid}.mp4')) as c:
             imgs = [f.to_image() for f in c.decode(video=0)]
+        # Grok ne respecte pas toujours l'image de fin : le plan commence et finit exactement sur ses clés,
+        # Grok ne fournit que les images intermédiaires (prises à l'intérieur du clip).
         n = b - a + 1
-        idx = [round(k * (len(imgs) - 1) / (n - 1)) for k in range(n)] if n > 1 else [0]
-        finales += [imgs[k].convert('RGB').resize((599, 599), Image.LANCZOS) for k in idx]
+        milieu = [imgs[1 + round(k * (len(imgs) - 3) / max(1, n - 3))] for k in range(n - 2)] if n > 2 else []
+        plan = [Image.open(CLES / f'kie-{a:02d}.png')] + milieu + [Image.open(CLES / f'kie-{b:02d}.png')]
+        finales += [x.convert('RGB').resize((599, 599), Image.LANCZOS) for x in plan]
     assert len(finales) == 50, len(finales)
     finales[0].save(WEBP, save_all=True, append_images=finales[1:], duration=100, loop=0, quality=82, method=6)
     src = images_source(); T = 180

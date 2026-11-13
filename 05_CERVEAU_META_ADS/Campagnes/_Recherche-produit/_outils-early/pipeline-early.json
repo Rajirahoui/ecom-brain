@@ -50793,5 +50793,509 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T23:19:31+01:00",
   "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kidea.se",
+  "produit": "Squishy Julkalender – 24 överraskningar",
+  "fiche": "https://kidea.se/products/squishy-julkalender",
+  "prix": 349,
+  "devise": "SEK",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 06/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 5,
+   "creation": "2026-10-06",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    37,
+    0,
+    0,
+    0,
+    3,
+    5
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:24:33+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "apexgokart.com",
+  "produit": "Apex Go Kart",
+  "fiche": "https://apexgokart.com/products/apex-go-karts",
+  "prix": 599,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 06/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-10-06",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    3,
+    0,
+    0,
+    2
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:24:33+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "dibulin.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 06/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-10-06",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    17,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:24:33+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kitmaestrocarton.com",
+  "produit": "Kit Maestro Cartón | Herramientas para que tu hijo construya con cajas",
+  "fiche": "https://kitmaestrocarton.com/products/kit-maestro-carton",
+  "prix": 35990,
+  "devise": "CLP",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 06/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-10-06",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:24:33+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tcgframe.store",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "AUD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 06/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 5,
+   "creation": "2026-10-06",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    2,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:24:33+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "xn--fiku-o5a.pl",
+  "produit": "Fikuś - bezpieczny długopis 3D",
+  "fiche": "https://xn--fiku-o5a.pl/products/olowek-3d",
+  "prix": 139.9,
+  "devise": "PLN",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 06/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-10-06",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:24:33+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mimitosclub.es",
+  "produit": "Mimito Térmico · Peluche calentito con almohadilla extraíble",
+  "fiche": "https://mimitosclub.es/products/mimito-termico-peluche-calentito-con-almohadilla-extraible",
+  "prix": 44.95,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 06/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-10-06",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:24:33+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "danhique.com",
+  "produit": "Purrfect Scratch Roll: Cut-to-Fit Couch Protector (40cm × 2m)",
+  "fiche": "https://danhique.com/products/purrfect-scratch-roll",
+  "prix": 55.95,
+  "devise": "AUD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 06/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 4,
+   "creation": "2026-10-06",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    5,
+    0,
+    2,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:24:33+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "y2z1tc-kj.myshopify.com",
+  "produit": "Rana Saltarina",
+  "fiche": "https://y2z1tc-kj.myshopify.com/products/pelota-saltarina",
+  "prix": 119,
+  "devise": "PEN",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 06/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 3,
+   "fiches": 1,
+   "creation": "2026-10-06",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    4,
+    1,
+    1,
+    2,
+    4
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:24:33+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "skystrike.co",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 06/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-10-05",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    3,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:24:33+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "amiguchis.com.ar",
+  "produit": "Amiguchis MÁGICO | Kit completo",
+  "fiche": "https://amiguchis.com.ar/products/amiguchis-magico-kit-completo",
+  "prix": 41987,
+  "devise": "ARS",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 06/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-10-05",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    6,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:24:33+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "abrabox.fr",
+  "produit": "Recharge 5 rouleaux de stickers",
+  "fiche": "https://abrabox.fr/products/recharge-papier-blanc",
+  "prix": 19.9,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 06/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-10-05",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    23,
+    29,
+    3,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:24:33+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "vaultoracase.myshopify.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "CAD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 06/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 1,
+   "fiches": 1,
+   "creation": "2026-10-05",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    9,
+    2,
+    1
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:24:33+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "toychile.store",
+  "produit": "Set Woki Toki con Video",
+  "fiche": "https://toychile.store/products/woki-toki",
+  "prix": 36990,
+  "devise": "CLP",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 06/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-10-05",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    2,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:24:33+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "dzg3t2-rs.myshopify.com",
+  "produit": "Set Woki Toki con Video",
+  "fiche": "https://dzg3t2-rs.myshopify.com/products/woki-toki",
+  "prix": 36990,
+  "devise": "CLP",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 06/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-10-05",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    1,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:24:33+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "solvine.store",
+  "produit": "Printly™ - AI Thermal Printer for Kids",
+  "fiche": "https://solvine.store/products/printly",
+  "prix": 109.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 06/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-10-05",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    2,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:24:33+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "gethalohugs.com",
+  "produit": "Jesus By My Side™ | Breathing & Glowing Plush",
+  "fiche": "https://gethalohugs.com/products/breathing-animal-plush-doll-toy",
+  "prix": 34.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 06/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 4,
+   "creation": "2026-10-05",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    6,
+    8,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:24:33+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "chessdelight.myshopify.com",
+  "produit": "AI Robotic Chessboard with Wooden Pieces",
+  "fiche": "https://chessdelight.myshopify.com/products/ai-robotic-chessboard-with-wooden-pieces",
+  "prix": 420,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 06/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-10-04",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    3,
+    4,
+    2,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:24:33+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "taketrusty.com",
+  "produit": "12 Desenli UltraHD Gökyüzü Lambası",
+  "fiche": "https://taketrusty.com/products/12-desenli-ultrahd-gokyuzu_lambasi",
+  "prix": 1379,
+  "devise": "TRY",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 06/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-10-04",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    8,
+    1,
+    4,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:24:33+01:00",
+  "par": "session principale (TT sans agent)"
  }
 ]
