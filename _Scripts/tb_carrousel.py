@@ -70,14 +70,19 @@ def prompts(f: dict) -> dict[str, str]:
     c = f["carrousel_cfg"]
     lock, coul = c["lock"], c["couleur"]
     p = {}
+    if int(f.get("lot", 2)) == 1:
+        composition = ("- ONE single stool only (it is sold by the unit), entirely visible from the top to the floor, centred.\n"
+                       f"- Three-quarter front view, so the seat, {c['cover_profil']} are readable.")
+    else:
+        composition = ("- Two stools side by side, entirely visible from the top of the backrest to the floor, same scale, a small gap between them.\n"
+                       f"- Left stool: pure side profile facing right, so the backrest, the seat, {c['cover_profil']} are readable.\n"
+                       "- Right stool: three-quarter front view, turned slightly toward the left stool, so the front of the backrest and the seat are visible.")
     p["01"] = f"""Génère une image : la photo de couverture d'une fiche produit e-commerce, nouveau produit.
 
 The attached photos are the REAL product (supplier photos): identical bar stools sold as {c.get('lot_en', 'a set of 2')}. Keep the product EXACTLY identical — shape, colour, proportions, stitching, materials. Do not redesign it.
 
 NEW PHOTO (must not look like the attached ones):
-- Two stools side by side, entirely visible from the top of the backrest to the floor, same scale, a small gap between them.
-- Left stool: pure side profile facing right, so the backrest, the seat, {c['cover_profil']} are readable.
-- Right stool: three-quarter front view, turned slightly toward the left stool, so the front of the backrest and the seat are visible.
+{composition}
 - Camera at seat height, 50 mm lens, no distortion.
 - Pure white seamless studio background (#FFFFFF), soft even light from the upper left, only a light natural contact shadow under each stool. No floor line, no props, no décor.
 - Real product photography, not a 3D render: true material texture, real seams.

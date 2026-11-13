@@ -32,3 +32,9 @@ def test_references_par_slide():
     assert r["10"][-2:] == ["03.jpg", "10-cotes.png"]
     assert r["11"][-1] == "11-avis-client.png"
     assert r["07"] == ["01-cover-fond-blanc.png", "01.jpg"]
+
+
+def test_vendu_a_l_unite_la_cover_montre_un_seul_tabouret():
+    p1 = tc.prompts(dict(F, lot=1))["01"]
+    assert "ONE single stool" in p1 and "Two stools side by side" not in p1
+    assert "Two stools side by side" in tc.prompts(F)["01"]
