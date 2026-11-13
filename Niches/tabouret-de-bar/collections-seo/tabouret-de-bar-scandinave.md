@@ -1,5 +1,5 @@
 ---
-seo_titre: "Tabouret de bar scandinave en bois clair | Le Tabouret de Bar"
+seo_titre: "Tabouret de bar scandinave, bois clair | Le Tabouret de Bar"
 seo_description: "Optez pour un tabouret de bar scandinave : coque blanche sur hêtre, assise selle teinte noyer, bois clair et lin, rotin tressé, pour une cuisine claire."
 intro: "Le **tabouret de bar scandinave** apporte à la cuisine la **lumière** du Nord : bois clair, blanc et lignes simples. Coque blanche sur pieds en hêtre, assise selle, dossier tressé en lin ou rotin : l'essentiel, bien fait."
 bouton: "Tout savoir sur le tabouret de bar scandinave"
