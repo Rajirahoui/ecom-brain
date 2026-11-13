@@ -34,13 +34,13 @@ Chaque candidat est validé sur la Bibliothèque Meta :
    - modèle exact sur AliExpress à 19-25 €, vendu 75-117 € ;
    - réserves : colis volumineux, guide des tailles à soigner.
 2. **N-8 — Tableau blanc électrostatique.** France libre, 109 actives depuis le 21/09, AliExpress ×6. Réserve : panier bas (35 USD).
-3. **N-7 — Baume cuir et bois Milim** (crosses, holsters, **selles**). France libre, y compris l'angle équitation, qui pèse lourd en France. AliExpress ×10. Réserves : 0 pub coupée, et l'âge reste à confirmer le 15/11.
+3. **N-7 — Baume cuir et bois Milim** (crosses, holsters, **selles**). France libre, y compris l'angle équitation, qui pèse lourd en France. AliExpress ×10. Âge confirmé : des pubs actives depuis le 11/10. Réserve : 0 pub coupée.
 
 ### Validés de la nuit — France libre d'abord (✅ libre → ✅ quasi libre → ✅ preuve → ⚠️ en course → déclassés)
 | # | Produit | Pubs Meta | France | Fournisseur | Réserves |
 |---|---|---|---|---|---|
 | N-9 | 🔥 **Bâche de toit pour caravane et camping-car « Foyanna »** (hivernage, 5 à 12,5 m) — [fiche](https://foyanna.com/products/toile-toit-roulotte-vr) · [pubs](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=foyanna.com) | **1 404 actives** depuis le 06/10 (revu à 04h55), 0 inactive ; **tendance confirmée** : carashell.com (SE, l'original : 693 actives depuis le 17/09, 103 inactives, page « 5 reasons »), zorchro.com (30/09), getnorvella.com (06/11) | ✅ libre (« bâche camping-car » 0, « housse camping-car » 0) | **modèle exact trouvé** (photos comparées : housse noire à sangles, 5 × 3 / 6,5 × 3 / 7,5 × 3 m) : [AE 1005009554980855](https://fr.aliexpress.com/item/1005009554980855.html) 18,99 € · [AE 1005008021102181](https://fr.aliexpress.com/item/1005008021102181.html) 24,59 € ; Foyanna vend 114,99 à 178,99 CAD (≈ 75-117 €) selon la longueur → **×3-6** | 0 inactive à revérifier ; volumineux ; saison = maintenant |
-| N-7 | **Baume cuir et bois « Milim's Oath »** (crosses, holsters, selles) — [fiche](https://shopmilim.com/products/milimsoath) · [pubs](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=shopmilim.com) | 473 actives, 0 inactive ; ⚠️ à 04h55 la plus ancienne lue (124 sur 473) date du 15/10 → 1 mois atteint le 15/11 | ✅ libre (0) | [AE baume](https://fr.aliexpress.com/item/1005010018379304.html) 3,49 € → ×10 | produit d'entretien ; 0 inactive à revérifier |
+| N-7 | **Baume cuir et bois « Milim's Oath »** (crosses, holsters, selles) — [fiche](https://shopmilim.com/products/milimsoath) · [pubs](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=shopmilim.com) | 473 actives, 0 inactive ; **âge confirmé à 06h45** : 7 actives lancées avant le 14/10, la plus ancienne le 11/10 ✅ | ✅ libre (0) | [AE baume](https://fr.aliexpress.com/item/1005010018379304.html) 3,49 € → ×10 | produit d'entretien ; 0 inactive à revérifier |
 | N-8 | **Tableau blanc électrostatique « Unfogged »** (tient au mur sans colle) — [fiche](https://unfogged.co/products/electrostatic-whiteboard) · [pubs](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=unfogged.co) | 109 actives depuis le 21/09, 86 inactives ; 1er copieur (tryuvo.com, 05/11) | ✅ libre (0, revu à 04h50) | [AE](https://fr.aliexpress.com/item/1005010198713226.html) 4,99 € → ×6 | panier bas (35 USD) |
 | N-3 | **Bague connectée « Sona Ring »** — [fiche](https://sonarings.com/products/sona-ring) · [pubs](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=sonarings.com) | 121 actives depuis le 09/10, 175 inactives | ✅ libre | [AE](https://fr.aliexpress.com/item/1005009087131690.html) 23,39 € → ×2,6 | allégations santé, marge serrée |
 | N-1 | **Polaire maman + panneau zippé pour bébé porté** — [fiche](https://getsofthour.com/products/the-together-fleece) · [pubs](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=getsofthour.com) | 97 actives depuis le 08/10, 77 inactives ; suiveurs : latchedmama (marque, 16/10), raresgrace (07/11), fuzztuck (12/11) | ✅ libre | [AE](https://fr.aliexpress.com/item/1005010412782512.html) 22,39 € → ×2,5-2,7 | vêtement à tailles |
@@ -85,13 +85,12 @@ Niches d'objets jouées une par une : Animaux, Bébé, Jouets, Maison et jardin,
 | **Deltas** (nouvelles boutiques indexées) | C-17, C-22, C-37, C-45, C-48 |
 | **Contrôles Meta** | validation de chaque candidat, revérification des « 0 inactive » (04h55), règle du mot-clé (05h10-05h50), France revue (06h25) |
 
-**Prochaine passe** : la recherche continue (cron 64107c1c). Prochaines revues datées : 14/11 (roambrew, écartée), 15/11 (âge de Milim), 18/11 (kodohome, rooksafe), 20/11 (novex), 22/11 (edensfern), 24/11 (wildvineco). Deltas TT toutes les heures : la nuit, TT n'a presque rien indexé.
+**Prochaine passe** : la recherche continue (cron 64107c1c). Prochaines revues datées : 14/11 (roambrew, écartée), 18/11 (kodohome, rooksafe), 20/11 (novex), 22/11 (edensfern), 24/11 (wildvineco). Deltas TT toutes les heures : la nuit, TT n'a presque rien indexé.
 
 ### Prochaines étapes proposées
 1. Raji choisit 1 à 3 produits. Ma reco : N-9 (housse camping-car), puis N-8 ou N-7.
 2. Pour le produit choisi : intake niche, anti-doublon, puis BRIEF (étapes 0-2 du PLAYBOOK).
 3. Revues datées :
-   - 15/11 : âge de Milim ;
    - 18/11 : kodohome, rooksafe ;
    - 20/11 : novex ;
    - 22/11 : edensfern ;
@@ -294,4 +293,5 @@ Niches d'objets jouées une par une : Animaux, Bébé, Jouets, Maison et jardin,
 - 06h33 — Relecture du rapport : chiffres mis à jour (48 passes, 257 pages Meta), France de N-2 corrigée dans le tableau et dans « En bref ». Tableau, trio, idées hors Early, déclassés et prochaines étapes : cohérents avec le journal.
 - 06h38 — « film tableau blanc » FR regardé à la main (1 page, lue hors compteur du rythme) : les 56 résultats sont des pubs de roman-feuilleton (« Histoires d'amour addictives »), sans rapport → **N-8 : France libre confirmée.**
 - 06h40 — Rapport du matin (cron d794e7ab) vérifié et complété : 11 lignes avec fiche + AliExpress + pubs + France + réserves (fiche ajoutée pour N-3, liens pour N-10), ordre France libre d'abord (N-5 « preuve » avant N-2 « en course »), tableau des passes par étape des coachs et prochaine passe.
-Prochaine passe : la recherche continue (cron 64107c1c) ; les validés restent ceux du rapport ; prochaines revues datées 14-15/11. (cron d794e7ab) ; à 06h40 relecture du rapport (cron d794e7ab) et mise à jour si une passe d'ici là change quelque chose. (cron d794e7ab) ; d'ici là, contrôles Meta de la liste « à surveiller » échue d'ici le 15/11.
+- 06h43 — Âge de N-7 Milim (1 page, `start_date[max]` = J-30) : **7 pubs actives lancées avant le 14/10**, la plus ancienne le 11/10 → règle « ≥ 1 active de plus d'1 mois » remplie ✅ ; réserve retirée du rapport, revue du 15/11 supprimée.
+Prochaine passe : la recherche continue ; delta TT vers 07h20 (cron 64107c1c) ; les validés restent ceux du rapport ; prochaines revues datées 14-15/11. (cron d794e7ab) ; à 06h40 relecture du rapport (cron d794e7ab) et mise à jour si une passe d'ici là change quelque chose. (cron d794e7ab) ; d'ici là, contrôles Meta de la liste « à surveiller » échue d'ici le 15/11.
