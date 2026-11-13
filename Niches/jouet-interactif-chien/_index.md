@@ -10,7 +10,7 @@ aov: ""
 dernier_feedback: ""
 raison_abandon: ""
 created: 2026-11-10
-updated: 2026-11-12
+updated: 2026-11-13
 tags: [ecom, niche]
 ---
 
@@ -30,4 +30,17 @@ tags: [ecom, niche]
 - 2026-11-12 — Vidéo client n°1 de la fiche (`TinyFetch_W1.gif` du concurrent, 400×711, 8,47 s) refaite avec Grok Imagine 1.5 (Kie.ai, 480p, 9 s, 21,6 crédits) : même plan continu, Yorkshire au pelage parti (blanc, noir et feu) au lieu de gris et feu, même robe rose, balle rouge à corde (notre produit). Images de début et de fin recolorées par Codex. Fichiers : `videos/W1/` (`tdl-video-W1.webp` prêt pour le thème, 400×711, 127 images à 67 ms, en boucle). Pas encore poussé sur le thème en ligne.
 - 2026-11-12 (suite) — Raji refuse la v1 Grok (jouet différent, mouvements inventés) et veut la vidéo exacte. Grok 1.5 sur Kie ne sait pas éditer une vidéo existante. Wan 2.7 Video Edit (Kie, 128 crédits, `videos/W1-wan/`) garde les mouvements mais redessine le jouet et la robe : refusé. Version retenue : **recoloration locale du vrai GIF** (`videos/W1-exact/`). Le chien est détouré image par image par SAM2 (`~/.venvs/sam2`, `seg_chien.py`), et seuls ses poils gris sont recolorés (`recolor.py`, tri Lab : la robe rose et la tête feu ne bougent pas). Les pixels du jouet, de la robe et du décor restent ceux d'origine. Deux teintes : `creme/` (la plus naturelle) et `noir/`. Format identique : WebP 400×711, 127 images aux mêmes durées (60/70 ms), 8,47 s. Kie : 1 056 crédits après la recharge de Raji, 928 après Wan.
 - 2026-11-12 (soir) — Testing Meta : 8 pubs du concurrent sélectionnées (fiche produit seule, pas le pack), détail dans `05_CERVEAU_META_ADS/Campagnes/Jouet-interactif-chien/2026-11-12 - Sélection des 8 pubs du testing.md`. Alerte : Benny & Bailey n'a plus aucune pub active ce soir (142 le 09-11), à revérifier le 13-11.
+- 2026-11-13 (soir) — **Base copiée de lekverk.no** (ardoise lumineuse LED), demande de Raji. Plan : [[Plan — clone lekverk (2026-11-13)]]. Captures brutes : `raw/concurrents/lekverk-2026-11-13/` (voir `inventaire.md`). Scripts : `lekverk/` (capture, images, logo, build, produit, aperçu).
+  - **Thème** « Tildane — base lekverk (13/11) », id **`201778626904`**, **non publié** (copie du Horizon vierge, 17 sections `tdn-*`, Poppins, mêmes couleurs et même ordre de sections). Aperçu : https://tildane.com/?preview_theme_id=201778626904 (mot de passe de la vitrine). Thème MAIN « base B&B » et produit balle non modifiés (contrôlé).
+  - **Produit DRAFT** « Ardoise lumineuse LED + 12 feutres » (`gid://shopify/Product/16237701071192`, handle `ardoise-lumineuse-led-12-feutres`, template `ardoise-lumineuse`). Option « Nombre de feutres » : 7 feutres 39,90 € / 14 feutres (+7 en plus) 43,90 €. **Prix provisoires**, aucun prix barré. Galerie : 9 images dans l'ordre de la source.
+  - **Images** : refaites par Codex depuis celles de la source. Consigne de Raji : seule la couleur de peau des personnes change, textes de l'image en français, aucun logo. L'animation (main qui dessine) est devenue une image fixe.
+  - **Logo** Tildane redessiné (pyramide de 3 blocs, Poppins SemiBold, couleurs de la source) : `lekverk/logo/` (fond clair, fond foncé, favicon).
+  - **Menus neufs** `menu-ardoise` et `pied-ardoise` (les menus du site chien sont intacts).
+  - **Fournisseur AliExpress** : `lekverk/fournisseur-aliexpress.md`. Le plus proche est Metoo Toys Store, https://fr.aliexpress.com/item/1005008319378174.html (de 9,99 à 13,29 € selon la taille). Toutes les fiches livrent **7 feutres**, pas 12.
+  - **À faire par Raji** :
+    - fixer les prix ;
+    - trancher « 12 feutres » (titre) contre « 7 feutres » (fournisseur et variantes) ;
+    - remplir ou supprimer les emplacements marqués « [À REMPLIR] » et « [À VÉRIFIER] » : remises des paliers, cartes produits 2 et 3, délais de livraison, taille, âge et CE/EN71, avis ;
+    - réécrire la page « Notre histoire » (texte du site chien), vers laquelle pointent les liens « À propos » ;
+    - publier le thème lui-même.
 - Pas de BRIEF NICHE ni d'anti-doublon formel : c'est une base de travail demandée telle quelle, pas une passe du pipeline.
