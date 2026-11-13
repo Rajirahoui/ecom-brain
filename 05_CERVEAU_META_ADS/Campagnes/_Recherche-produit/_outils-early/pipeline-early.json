@@ -49608,5 +49608,652 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T23:09:35+01:00",
   "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "truvola.store",
+  "produit": "Cubos Magnéticos x312 Piezas · Arma tu mundo de bloques",
+  "fiche": "https://truvola.store/products/cubos-magneticos-312-piezas",
+  "prix": 169900,
+  "devise": "COP",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 14/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 4,
+   "creation": "2026-10-14",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    13,
+    1,
+    0,
+    0
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:14:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mikronauta.com",
+  "produit": "Mikronauta: pierwszy mikroskop Twojego dziecka",
+  "fiche": "https://mikronauta.com/products/zestaw-mikronauty",
+  "prix": 199,
+  "devise": "PLN",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 14/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 3,
+   "fiches": 5,
+   "creation": "2026-10-14",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    6,
+    6,
+    1,
+    2,
+    2
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:14:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "minikasifbebek.com.tr",
+  "produit": "Sihirli Boyama Kitabı",
+  "fiche": "https://minikasifbebek.com.tr/products/minik-kasif-sihirli-boyama-kitabi",
+  "prix": 799,
+  "devise": "TRY",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 14/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-10-14",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    4,
+    0
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:14:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "buypipkin.com",
+  "produit": "Make the wait for Christmas the fun part",
+  "fiche": "https://buypipkin.com/products/festive-diy-dumpling-countdown-toy",
+  "prix": 41.21,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 14/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 4,
+   "creation": "2026-10-14",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    5,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:14:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "squishystudios.myshopify.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 14/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 7,
+   "fiches": 3,
+   "creation": "2026-10-14",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    3,
+    5
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:14:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "zaingadjets.myshopify.com",
+  "produit": "باك ألعاب مونتيسوري للأطفال",
+  "fiche": "https://zaingadjets.myshopify.com/products/%D8%A8%D8%A7%D9%83-%D8%A3%D9%84%D8%B9%D8%A7%D8%A8-%D9%85%D9%88%D9%86%D8%AA%D9%8A%D8%B3%D9%88%D8%B1%D9%8A-%D9%84%D9%84%D8%A3%D8%B7%D9%81%D8%A7%D9%84",
+  "prix": 2790,
+  "devise": "DZD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 14/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 2,
+   "fiches": 2,
+   "creation": "2026-10-13",
+   "w1": null,
+   "visites": 124,
+   "courbe": [
+    2,
+    2,
+    1,
+    1,
+    2
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:14:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lumoraturkey.myshopify.com",
+  "produit": "Lumora Mini Dostum – Çantaya Takılabilen Sevimli Peluş",
+  "fiche": "https://lumoraturkey.myshopify.com/products/lumora-mini-dostum-cantaya-takilabilen-sevimli-pelus",
+  "prix": 489,
+  "devise": "TRY",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 14/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-10-13",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    3,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:14:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "yakala.store",
+  "produit": "Çubuk Yakalama Refleks Oyunu",
+  "fiche": "https://yakala.store/products/cubuk-yakalama-refleks-oyunu",
+  "prix": 790,
+  "devise": "TRY",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 14/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-10-13",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    10,
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:14:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "crealoarg.com",
+  "produit": "Kit Crealo | 143 piezas",
+  "fiche": "https://crealoarg.com/products/kit-crealo-143-piezas",
+  "prix": 98970,
+  "devise": "ARS",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 14/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-10-13",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    12,
+    0,
+    0
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:14:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "csj7qw-n8.myshopify.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "DZD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 14/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 3,
+   "creation": "2026-10-13",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    4,
+    0,
+    2,
+    4,
+    2
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:14:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "happysquishmas.com",
+  "produit": "Happy Squishmas 2026 – Julkalender med 24 mjukisar",
+  "fiche": "https://happysquishmas.com/products/happy-squishmas-2026",
+  "prix": 49.9,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 14/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 7,
+   "fiches": 1,
+   "creation": "2026-10-13",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    9,
+    0,
+    0,
+    0,
+    6
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:14:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tomtesquish.shop",
+  "produit": "TomteSquish Original Dumpling Adventskalender",
+  "fiche": "https://tomtesquish.shop/products/squish",
+  "prix": 399,
+  "devise": "SEK",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 14/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-10-13",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    2,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:14:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "slowchild.hu",
+  "produit": "zsebmikroszkóp",
+  "fiche": "https://slowchild.hu/products/pocket-microscope",
+  "prix": 6465.15,
+  "devise": "HUF",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 14/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-10-13",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    1,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:14:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "squishyclub.fr",
+  "produit": "Calendrier de l'Avent Squishy – 24 Dumplings de Noël",
+  "fiche": "https://squishyclub.fr/products/calendrier-de-lavent-squishy-24-dumplings-de-noel",
+  "prix": 29.9,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 14/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 0,
+   "creation": "2026-10-13",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    2,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:14:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "shopdiscoverygrove.com",
+  "produit": "DiscoveryGrove™ Mini Explorer 4K Microscope",
+  "fiche": "https://shopdiscoverygrove.com/products/miniscope",
+  "prix": 49.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 14/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 8,
+   "fiches": 1,
+   "creation": "2026-10-13",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    4,
+    2,
+    3,
+    8
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:14:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "neotag.pl",
+  "produit": "Laser tag do domu",
+  "fiche": "https://neotag.pl/products/laser-tag-do-domu",
+  "prix": 299.99,
+  "devise": "PLN",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 14/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-10-12",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    6,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:14:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "atelio.se",
+  "produit": "Magiduken",
+  "fiche": "https://atelio.se/products/hello",
+  "prix": 659,
+  "devise": "SEK",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 14/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 0,
+   "creation": "2026-10-12",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    4,
+    0,
+    0
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:14:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "glowstrikerpro.com",
+  "produit": "GlowStriker® -  Lasertag-setti",
+  "fiche": "https://glowstrikerpro.com/products/glowstriker-laser-tag-set",
+  "prix": 59.9,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 14/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-10-12",
+   "w1": "2026-05-18",
+   "visites": 0,
+   "courbe": [
+    28,
+    28,
+    29,
+    18,
+    4,
+    10,
+    19,
+    19,
+    6,
+    0,
+    16,
+    11,
+    0,
+    0,
+    0,
+    14,
+    8,
+    5,
+    0,
+    29,
+    41,
+    44,
+    12,
+    0,
+    10,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:14:38+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "1re semaine de pubs TT le 18/05 (courbe longue) : probablement PAS Early, à confirmer sur Meta"
+ },
+ {
+  "domaine": "bdnrivals.fr",
+  "produit": "BDN RIVALS™ – Coffret Laser Game Lumineux",
+  "fiche": "https://bdnrivals.fr/products/bdn-rivals-coffret-laser-game",
+  "prix": 64.95,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 14/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-10-12",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    2,
+    2,
+    1,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:14:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "izpgvn-cn.myshopify.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 14/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-10-12",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    2,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:14:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "petitneon.myshopify.com",
+  "produit": "Tablette lumineuse Petit Néon – 30×20 cm, 7 feutres néon",
+  "fiche": "https://petitneon.myshopify.com/products/tablette-lumineuse-petit-neon-30-20-cm-7-feutres-neon",
+  "prix": 39.9,
+  "devise": "CHF",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 14/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-10-12",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    2,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:14:38+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "tablette lumineuse 7 feutres néon = même produit que l'ardoise LED lekverk (projet Tildane de Raji) : concurrent à noter"
+ },
+ {
+  "domaine": "smilecubby.com",
+  "produit": "SmileCubby™ - MosolyKocka",
+  "fiche": "https://smilecubby.com/products/smilecubby-mosolykocka",
+  "prix": 10990,
+  "devise": "HUF",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 14/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-10-12",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    5,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:14:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "vayora.pl",
+  "produit": "Cyfrowy mikroskop dla dzieci z ekranem 2\"",
+  "fiche": "https://vayora.pl/products/cyfrowy-mikroskop-dla-dzieci-z-ekranem-2",
+  "prix": 169,
+  "devise": "PLN",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 14/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-10-12",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:14:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "sleuthury.com",
+  "produit": "Case NO.01 The Ravenwood Affair",
+  "fiche": "https://sleuthury.com/products/case-no-01-the-ravenwood-affair",
+  "prix": 39.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 14/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 6,
+   "fiches": 1,
+   "creation": "2026-10-12",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    8,
+    0,
+    6
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:14:38+01:00",
+  "par": "session principale (TT sans agent)"
  }
 ]
