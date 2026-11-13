@@ -20,7 +20,7 @@ NEW PHOTO (must not look like the attached ones):
 - No text, no logo, no watermark, no brand name, no people.
 
 THE STOOL MUST BE EXACTLY THE ONE OF THE ATTACHED SUPPLIER PHOTOS — copy its shape, do not invent:
-- seat: a one-piece moulded glossy WHITE SHELL with a medium-high rounded backrest that wraps the sides, and a thin WHITE padded cushion lying on the seat part of the shell;
+- seat: a one-piece moulded glossy WHITE SHELL with a medium-high rounded backrest that wraps the sides, and a thin WHITE padded cushion in SMOOTH white faux leather (NOT fabric, no woven texture) lying on the seat part of the shell;
 - under the shell: a small BLACK metal connecting piece where each leg meets the shell;
 - legs: four ROUND tapered pale BEECH wood legs, widely splayed (Eiffel-like stance, no X brace), small foot caps;
 - footrest: a single ROUND polished CHROME steel ring linking the four legs about 30 cm above the floor;
@@ -39,7 +39,7 @@ Reprends EXACTEMENT la troisième image jointe : même cuisine, même ANGLE de t
 RULES: real photograph, not a render, slight grain, light with a coherent source. Interior only: every window or glazed door is covered by a closed curtain or opaque sheer, nothing outside visible, no rooftops, no sky. No human figure in any frame, poster or figurine. No wine glass, no bottle of alcohol. No woman, no visible face. No logo, no brand, no watermark, no stray text. Square 1:1.
 
 THE STOOL MUST BE EXACTLY THE ONE OF THE ATTACHED SUPPLIER PHOTOS — copy its shape, do not invent:
-- seat: a one-piece moulded glossy WHITE SHELL with a medium-high rounded backrest that wraps the sides, and a thin WHITE padded cushion lying on the seat part of the shell;
+- seat: a one-piece moulded glossy WHITE SHELL with a medium-high rounded backrest that wraps the sides, and a thin WHITE padded cushion in SMOOTH white faux leather (NOT fabric, no woven texture) lying on the seat part of the shell;
 - under the shell: a small BLACK metal connecting piece where each leg meets the shell;
 - legs: four ROUND tapered pale BEECH wood legs, widely splayed (Eiffel-like stance, no X brace), small foot caps;
 - footrest: a single ROUND polished CHROME steel ring linking the four legs about 30 cm above the floor;
@@ -52,7 +52,7 @@ THE STOOL MUST BE EXACTLY THE ONE OF THE ATTACHED SUPPLIER PHOTOS — copy its s
 ```text
 Génère une image : slide 3 du carrousel, infographie « hauteur ».
 - scène : la MÊME cuisine que la troisième image jointe : îlot blanc avec un épais plan en chêne clair, façades blanches laquées, crédence anthracite, parquet chêne clair à bâtons rompus, suspensions noires, voilages blancs fermés. Le plan de l'îlot est presque vide.
-- UN seul de nos tabourets, de PROFIL STRICT, contre l'îlot, l'assise à environ 25 à 30 cm sous le plan. Une fine double flèche verticale noire le long d'un pied, du sol jusqu'au dessus de l'assise, montre la hauteur d'assise. PROPORTIONS OBLIGATOIRES : le dessus du plan de l'îlot est NETTEMENT plus haut que l'assise, de 25 à 30 cm.
+- UN seul de nos tabourets, de PROFIL STRICT, contre l'îlot, l'assise à environ 25 à 30 cm sous le plan. Une fine double flèche verticale noire le long d'un pied, du sol jusqu'au dessus de l'assise, montre la hauteur d'assise. PROPORTIONS OBLIGATOIRES : le dessus du plan de l'îlot est NETTEMENT plus haut que l'assise, de 25 à 30 cm. Le haut du DOSSIER reste SOUS le plan de l'îlot (hauteur totale 91 cm, plan à 98 cm).
 - texte, exactement, en haut à gauche, sur une zone claire, deux lignes :
 « Assise à 69 cm
 pour un plan de 95 à 100 cm »
@@ -64,7 +64,7 @@ TYPOGRAPHY: titles in a classic serif with sharp serifs (Gloock / Young Serif st
 RULES: real photograph, not a render, slight grain, light with a coherent source. Interior only: every window or glazed door is covered by a closed curtain or opaque sheer, nothing outside visible, no rooftops, no sky. No human figure in any frame, poster or figurine. No wine glass, no bottle of alcohol. No woman, no visible face. No logo, no brand, no watermark, no stray text. Square 1:1.
 
 THE STOOL MUST BE EXACTLY THE ONE OF THE ATTACHED SUPPLIER PHOTOS — copy its shape, do not invent:
-- seat: a one-piece moulded glossy WHITE SHELL with a medium-high rounded backrest that wraps the sides, and a thin WHITE padded cushion lying on the seat part of the shell;
+- seat: a one-piece moulded glossy WHITE SHELL with a medium-high rounded backrest that wraps the sides, and a thin WHITE padded cushion in SMOOTH white faux leather (NOT fabric, no woven texture) lying on the seat part of the shell;
 - under the shell: a small BLACK metal connecting piece where each leg meets the shell;
 - legs: four ROUND tapered pale BEECH wood legs, widely splayed (Eiffel-like stance, no X brace), small foot caps;
 - footrest: a single ROUND polished CHROME steel ring linking the four legs about 30 cm above the floor;
@@ -77,14 +77,14 @@ THE STOOL MUST BE EXACTLY THE ONE OF THE ATTACHED SUPPLIER PHOTOS — copy its s
 ```text
 Génère une image : slide 4 du carrousel, LA MATIÈRE, aucun texte sur l'image.
 - cadrage : macro sur UN de nos tabourets : le bord de la coque blanche brillante et le coussin rembourré posé dedans remplissent environ 60 % du cadre.
-- une main d'homme (dos de la main, manche de pull bleu marine uni, aucun visage) appuie du plat de la main sur le coussin : on voit le rembourrage s'enfoncer légèrement dans la coque.
+- une main d'homme (dos de la main, manche de pull bleu marine uni, aucun visage) appuie du plat de la main sur le coussin en simili cuir blanc LISSE : on voit le rembourrage s'enfoncer légèrement dans la coque.
 - fond : la MÊME cuisine que la troisième image jointe : îlot blanc avec un épais plan en chêne clair, façades blanches laquées, crédence anthracite, parquet chêne clair à bâtons rompus, suspensions noires, voilages blancs fermés. très floue. Lumière du matin venue de la gauche, faible profondeur de champ.
 - couleur : coque BLANC pur, hêtre clair naturel et anneau chromé EXACTEMENT comme la cover jointe (première image) : pas de crème, pas de gris, pas de bois foncé, pas d'anneau doré.
 
 RULES: real photograph, not a render, slight grain, light with a coherent source. Interior only: every window or glazed door is covered by a closed curtain or opaque sheer, nothing outside visible, no rooftops, no sky. No human figure in any frame, poster or figurine. No wine glass, no bottle of alcohol. No woman, no visible face. No logo, no brand, no watermark, no stray text. Square 1:1.
 
 THE STOOL MUST BE EXACTLY THE ONE OF THE ATTACHED SUPPLIER PHOTOS — copy its shape, do not invent:
-- seat: a one-piece moulded glossy WHITE SHELL with a medium-high rounded backrest that wraps the sides, and a thin WHITE padded cushion lying on the seat part of the shell;
+- seat: a one-piece moulded glossy WHITE SHELL with a medium-high rounded backrest that wraps the sides, and a thin WHITE padded cushion in SMOOTH white faux leather (NOT fabric, no woven texture) lying on the seat part of the shell;
 - under the shell: a small BLACK metal connecting piece where each leg meets the shell;
 - legs: four ROUND tapered pale BEECH wood legs, widely splayed (Eiffel-like stance, no X brace), small foot caps;
 - footrest: a single ROUND polished CHROME steel ring linking the four legs about 30 cm above the floor;
@@ -106,7 +106,7 @@ TYPOGRAPHY: titles in a classic serif with sharp serifs (Gloock / Young Serif st
 RULES: real photograph, not a render, slight grain, light with a coherent source. Interior only: every window or glazed door is covered by a closed curtain or opaque sheer, nothing outside visible, no rooftops, no sky. No human figure in any frame, poster or figurine. No wine glass, no bottle of alcohol. No woman, no visible face. No logo, no brand, no watermark, no stray text. Square 1:1.
 
 THE STOOL MUST BE EXACTLY THE ONE OF THE ATTACHED SUPPLIER PHOTOS — copy its shape, do not invent:
-- seat: a one-piece moulded glossy WHITE SHELL with a medium-high rounded backrest that wraps the sides, and a thin WHITE padded cushion lying on the seat part of the shell;
+- seat: a one-piece moulded glossy WHITE SHELL with a medium-high rounded backrest that wraps the sides, and a thin WHITE padded cushion in SMOOTH white faux leather (NOT fabric, no woven texture) lying on the seat part of the shell;
 - under the shell: a small BLACK metal connecting piece where each leg meets the shell;
 - legs: four ROUND tapered pale BEECH wood legs, widely splayed (Eiffel-like stance, no X brace), small foot caps;
 - footrest: a single ROUND polished CHROME steel ring linking the four legs about 30 cm above the floor;
@@ -128,7 +128,7 @@ TYPOGRAPHY: titles in a classic serif with sharp serifs (Gloock / Young Serif st
 RULES: real photograph, not a render, slight grain, light with a coherent source. Interior only: every window or glazed door is covered by a closed curtain or opaque sheer, nothing outside visible, no rooftops, no sky. No human figure in any frame, poster or figurine. No wine glass, no bottle of alcohol. No woman, no visible face. No logo, no brand, no watermark, no stray text. Square 1:1.
 
 THE STOOL MUST BE EXACTLY THE ONE OF THE ATTACHED SUPPLIER PHOTOS — copy its shape, do not invent:
-- seat: a one-piece moulded glossy WHITE SHELL with a medium-high rounded backrest that wraps the sides, and a thin WHITE padded cushion lying on the seat part of the shell;
+- seat: a one-piece moulded glossy WHITE SHELL with a medium-high rounded backrest that wraps the sides, and a thin WHITE padded cushion in SMOOTH white faux leather (NOT fabric, no woven texture) lying on the seat part of the shell;
 - under the shell: a small BLACK metal connecting piece where each leg meets the shell;
 - legs: four ROUND tapered pale BEECH wood legs, widely splayed (Eiffel-like stance, no X brace), small foot caps;
 - footrest: a single ROUND polished CHROME steel ring linking the four legs about 30 cm above the floor;
@@ -150,7 +150,7 @@ TYPOGRAPHY: titles in a classic serif with sharp serifs (Gloock / Young Serif st
 RULES: real photograph, not a render, slight grain, light with a coherent source. Interior only: every window or glazed door is covered by a closed curtain or opaque sheer, nothing outside visible, no rooftops, no sky. No human figure in any frame, poster or figurine. No wine glass, no bottle of alcohol. No woman, no visible face. No logo, no brand, no watermark, no stray text. Square 1:1.
 
 THE STOOL MUST BE EXACTLY THE ONE OF THE ATTACHED SUPPLIER PHOTOS — copy its shape, do not invent:
-- seat: a one-piece moulded glossy WHITE SHELL with a medium-high rounded backrest that wraps the sides, and a thin WHITE padded cushion lying on the seat part of the shell;
+- seat: a one-piece moulded glossy WHITE SHELL with a medium-high rounded backrest that wraps the sides, and a thin WHITE padded cushion in SMOOTH white faux leather (NOT fabric, no woven texture) lying on the seat part of the shell;
 - under the shell: a small BLACK metal connecting piece where each leg meets the shell;
 - legs: four ROUND tapered pale BEECH wood legs, widely splayed (Eiffel-like stance, no X brace), small foot caps;
 - footrest: a single ROUND polished CHROME steel ring linking the four legs about 30 cm above the floor;
@@ -174,7 +174,7 @@ TYPOGRAPHY: titles in a classic serif with sharp serifs (Gloock / Young Serif st
 Carré 1:1. Aucun logo, aucun filigrane.
 
 THE STOOL MUST BE EXACTLY THE ONE OF THE ATTACHED SUPPLIER PHOTOS — copy its shape, do not invent:
-- seat: a one-piece moulded glossy WHITE SHELL with a medium-high rounded backrest that wraps the sides, and a thin WHITE padded cushion lying on the seat part of the shell;
+- seat: a one-piece moulded glossy WHITE SHELL with a medium-high rounded backrest that wraps the sides, and a thin WHITE padded cushion in SMOOTH white faux leather (NOT fabric, no woven texture) lying on the seat part of the shell;
 - under the shell: a small BLACK metal connecting piece where each leg meets the shell;
 - legs: four ROUND tapered pale BEECH wood legs, widely splayed (Eiffel-like stance, no X brace), small foot caps;
 - footrest: a single ROUND polished CHROME steel ring linking the four legs about 30 cm above the floor;
@@ -194,7 +194,7 @@ Avis sur le tabouret en velours marron
 Orthographe française exacte avec tous les accents. Aucun autre mot, aucun badge, aucune icône. Real photograph, slight grain. Square 1:1.
 
 THE STOOL MUST BE EXACTLY THE ONE OF THE ATTACHED SUPPLIER PHOTOS — copy its shape, do not invent:
-- seat: a one-piece moulded glossy WHITE SHELL with a medium-high rounded backrest that wraps the sides, and a thin WHITE padded cushion lying on the seat part of the shell;
+- seat: a one-piece moulded glossy WHITE SHELL with a medium-high rounded backrest that wraps the sides, and a thin WHITE padded cushion in SMOOTH white faux leather (NOT fabric, no woven texture) lying on the seat part of the shell;
 - under the shell: a small BLACK metal connecting piece where each leg meets the shell;
 - legs: four ROUND tapered pale BEECH wood legs, widely splayed (Eiffel-like stance, no X brace), small foot caps;
 - footrest: a single ROUND polished CHROME steel ring linking the four legs about 30 cm above the floor;
