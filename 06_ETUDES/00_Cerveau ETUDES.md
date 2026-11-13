@@ -79,7 +79,7 @@ Une matière n'est **jamais** liée à une autre. Pas de wikilink croisé entre 
 | Anglais | `anglais/` | 8 | ⚠️ non daté · examen plus pratique (plusieurs notions en situation) · vidéo jeu de rôle à deux à rendre ⚠️ le 11/11 · test blanc de grammaire possible | 2026-11-13 |
 | Marketing | `marketing/` | 9 | ⚠️ non daté · défense orale après la Toussaint | 2026-11-09 |
 | Techniques de communication en français | `francais/` | 2 | janvier — QCM sur PC + parcours guidé (30 %) · test 1 natures de mots | 2026-10-09 |
-| Néerlandais (Basis Nederlands) | `neerlandais/` | 8 | janvier (écrit) + oral au Q2 · phrase pays/langues et phrase *aan het* annoncées · une question avec « est-ce que » · phrases avec complément de temps en tête (inversion, sans virgule) · anciens examens bientôt sur la plateforme | 2026-11-13 |
+| Néerlandais (Basis Nederlands) | `neerlandais/` | 9 | janvier (écrit, 1 h 30, au moins une écoute) + oral au Q2 · phrase pays/langues et phrase *aan het* annoncées · une question avec « est-ce que » · *geen* (« pas de ») · phrases avec complément de temps en tête (inversion, sans virgule) · vocabulaire = liste de la plateforme · anciens examens bientôt sur la plateforme | 2026-11-13 |
 | Expérience client | `experience-client/` | 4 | vidéo de groupe + défense orale du 8 au 17 déc. 2026 · QCM écrit annoncé (⚠️ date non donnée) · interview obligatoire à déposer le [2 nov.] | 2026-10-23 |
 | Actualité économique | `actualite-economique/` | 3 | écrit en janvier (⚠️ jour non donné) · rattrapage juin et août · dossier dette publique à rendre le mar. 03/11/2026 23:59 | 2026-10-23 |
 | Mathématiques pour marketeurs | `mathematiques/` | 1 | écrit par partie (Q1, Q2) — ⚠️ dates non données | 2026-10-01 |
