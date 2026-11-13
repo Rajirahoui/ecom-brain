@@ -2,7 +2,7 @@
 type: niche
 niche: "Tabouret de bar"
 statut: build
-etape_suivante: "Build v1 fait (nuit du 12-13/11) : thème maquette publié, méga-menu, 58 collections, 9 produits DRAFT avec carrousel + fiche SEO. Reste : bloquants de « Build — reste manuel » (photos provisoires, cartes inventées de l'accueil, prix réels, provenance de l'avis), captcha Temu à résoudre pour reprendre le sourcing."
+etape_suivante: "Build v1 fait (nuit du 12-13/11) : thème maquette publié, méga-menu, 58 collections, 10 produits DRAFT avec carrousel + fiche SEO. Texte SEO de l'accueil à valider (SEO — Accueil.md), puis collections. Reste : bloquants de « Build — reste manuel » (photos provisoires, cartes inventées de l'accueil, prix réels, provenance de l'avis), captcha Temu à résoudre pour reprendre le sourcing."
 store_url: "nkzpcw-1y.myshopify.com"
 live_depuis: ""
 conv_pct: ""
@@ -63,6 +63,7 @@ tags: [ecom, niche]
     - Accueil et fiche produit à l'identique des maquettes : mêmes polices auto-hébergées, palette A, photos provisoires dans Fichiers.
     - Méga-menu à 3 niveaux et 58 collections automatiques par tag.
     - Sources : `theme-src/`. Scripts : `_Scripts/tb_*.py`.
+  - 2026-11-13 matin — **10e produit** : velours vert à coque en losanges (Temu 601099664204268), données lues dans `window.rawData` de la page Temu. **Texte SEO de l'accueil** écrit pour validation : `SEO — Accueil.md` (1 H1, 8 H2, 13 H3, 3 H4, 14 mots sémantiques sur 14, 4 questions de la carte). Captcha Temu revenu à la 2e navigation.
   - **9 produits DRAFT**, chacun avec un carrousel de 9 images (`assets/carrousels/`) et une fiche SEO (`fiches-produits/`) : velours marron, simili cognac, lin gris clair, coussins vert, coque beige, velours bleu, simili noir ajouré, velours gris à accoudoirs, simili gris chromé à accoudoirs.
   - **Écartés** pour cotes contradictoires ou doublon de forme : 5 fiches Temu (raisons dans le registre `.superpowers/sdd/2026-11-12-tabouret-build-nuit/progress.md`).
   - **Ce qui bloque le retrait du mot de passe** : `Build — reste manuel.md`. **Temu en captcha** depuis 04h30 environ : à résoudre à la main dans le Chrome du port 9251.

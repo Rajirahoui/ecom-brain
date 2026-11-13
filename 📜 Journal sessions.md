@@ -8,6 +8,13 @@ updated: 2026-11-13
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-13] — Tabouret de bar : texte SEO de l'accueil (à valider) et 10e produit (matin, PC Windows)
+
+- **Demande de Raji** : SEO de l'accueil à fond (H1 à H4, textes, copywriting nourri du persona, des verbatims et de la carte sémantique), puis les collections ; continuer les carrousels.
+- **SEO accueil** : `Niches/tabouret-de-bar/SEO — Accueil.md`. Title « Tabouret de bar et tabouret haut d'îlot | Le Tabouret de Bar », meta de 151 caractères, H1 gardé, 8 H2 réécrits avec le mot-clé ou une variante, 13 H3, 3 H4, FAQ sans Hn avec 3 questions nouvelles, bloc texte d'environ 600 mots. Promesses retirées : « qui tient des années », « Mesuré », « Nouveau ». Relevé concurrent : l'accueil de mondedutabouret.fr n'a pas de H1. **Rien n'est en ligne avant le GO de Raji.**
+- **Produit 10** : velours vert à coque en losanges, Temu 601099664204268, DRAFT `gid://shopify/Product/16368338731333`, prix provisoire 199,90 €. Données lues dans `window.rawData.store` de la page, à la demande de Raji (« par l'API »).
+- **Captcha Temu** revenu à la navigation suivante (601103039285958) : en pause jusqu'à ce que Raji le résolve.
+
 ## [2026-11-13] — Tabouret de bar : build du thème depuis les maquettes, méga-menu, 9 produits avec carrousel + fiche SEO (nuit, PC Windows, Raji absent)
 
 **Contexte.** Raji a demandé de mettre en place la maquette (accueil + fiche, mêmes polices, photos et palette), de faire le méga-menu, puis de sourcer « chaque bon tabouret de Temu » avec photos et description SEO, et de continuer toute la nuit.
