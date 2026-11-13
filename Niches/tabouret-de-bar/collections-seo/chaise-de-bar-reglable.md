@@ -17,6 +17,6 @@ La **course du vérin** dit tout : c'est l'écart entre la **position basse** et
 
 Asseyez-vous, puis tirez la manette sous l'assise : votre poids fait descendre la chaise. Relâchez à la bonne hauteur, le vérin se bloque. Pour la remonter, soulevez-vous légèrement en gardant la manette tirée. Sur une chaise **pivotante**, l'assise tourne en plus sur 360° ; quatre de nos chaises réglables le font.
 
-### Pourquoi une chaise de bar réglable ne tient plus en position haute ?
+### Quelle chaise de bar réglable pour manger en famille ?
 
-Le vérin fuit : le gaz s'échappe et l'assise redescend, parfois jusqu'en bas. La norme DIN 4550 range les vérins de siège en classes, de 1 à 4, selon leur robustesse. Vérifiez aussi le **piètement rond** : une embase lestée et large tient la chaise d'aplomb quand on se tourne. Pour le jardin, voyez nos [chaises de bar d'extérieur](/collections/chaise-de-bar-exterieur) ; pour les longs dîners, nos [chaises de bar confortables](/collections/chaise-de-bar-confortable).
+Une chaise avec dossier, d'abord : il tient le dos des grands le temps du dîner et retient les plus jeunes. Vérifiez ensuite le **piètement rond** : une embase lestée et large garde la chaise d'aplomb quand un enfant se tourne. Chacun règle la sienne en un geste avant de s'asseoir, et toute la famille dîne à l'îlot, à sa hauteur. Pour le jardin, voyez nos [chaises de bar d'extérieur](/collections/chaise-de-bar-exterieur) ; pour les longs dîners, nos [chaises de bar confortables](/collections/chaise-de-bar-confortable).

@@ -1,5 +1,5 @@
 ---
-seo_titre: "Tabouret de bar en bois, acacia et hêtre | Le Tabouret de Bar"
+seo_titre: "Tabouret de bar en bois massif ou clair | Le Tabouret de Bar"
 seo_description: "Choisissez un tabouret de bar en bois : acacia rond de 75 cm, assise selle réglable, hêtre et coque blanche, cannage ou lin, de 60 à 81 cm d'assise."
 intro: "Le **tabouret de bar en bois** réchauffe une cuisine comme aucune autre matière : on le touche, il se patine, il dure. Acacia, hêtre, teinte noyer ou bois clair, chaque fiche donne sa **hauteur d'assise** au centimètre."
 bouton: "Tout savoir sur le tabouret de bar en bois"
