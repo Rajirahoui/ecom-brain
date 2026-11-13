@@ -212,5 +212,117 @@
     "revoir_le": "2026-12-13",
     "ajoute_le": "2026-11-13T08:36:02+01:00",
     "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "safenails.fr",
+    "produit": "Kit SafeNails – 10 stickers d'ongle test GHB (test de boisson en 15 secondes)",
+    "fiche": "https://safenails.fr/products/stickers-test-boisson-safenails",
+    "prix": 29.9,
+    "niche": "SANS niche",
+    "passe": "départ SANS niche (1re semaine de pubs 2026-11-02 = trop jeune ; boutique française mono-produit, fiche publiée le 16/10 ; prix TT 24,90)",
+    "tt": {
+      "ads": 235,
+      "fiches": 1,
+      "creation": "2026-10-16",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        122,
+        235
+      ]
+    },
+    "statut": "a-surveiller",
+    "revoir_le": "2026-12-13",
+    "ajoute_le": "2026-11-13T09:36:12+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "kidipilo.com",
+    "produit": "The Magic Water Elf | Kidipilo™ (kit de créatures en « eau magique » pour enfants, jouet)",
+    "fiche": "https://kidipilo.com/products/the-magic-water-elf-kidipilo",
+    "prix": 64.99,
+    "niche": "SANS niche",
+    "passe": "départ SANS niche (1re semaine de pubs 2026-11-09 = trop jeune ; boutique de 9 jouets, fiche publiée le 27/10 ; page FR à 39,99 € ; même type de produit que les figurines « Magic Water » vues chez pandoreco.com le 04/11)",
+    "tt": {
+      "ads": 69,
+      "fiches": 9,
+      "creation": "2026-10-16",
+      "w1": "2026-11-09",
+      "visites": 0,
+      "courbe": [
+        69
+      ]
+    },
+    "statut": "a-surveiller",
+    "revoir_le": "2026-12-13",
+    "ajoute_le": "2026-11-13T09:36:12+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "bylykta.us",
+    "produit": "LYKTA Flameless Candle Diffuser (diffuseur de parfum en forme de bougie, sans flamme ni eau, rechargeable USB-C)",
+    "fiche": "https://bylykta.us/products/lykta-guest-ready-candle",
+    "prix": 79.95,
+    "niche": "SANS niche",
+    "passe": "départ SANS niche (1re semaine de pubs 2026-11-02 = trop jeune ; les fiches = le même diffuseur décliné en pages d'annonce + coffret d'huiles, best-seller TT ; même marque sur lykta.jp, 46 ads, courbe 7 → 30)",
+    "tt": {
+      "ads": 75,
+      "fiches": 48,
+      "creation": "2026-10-26",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        56,
+        76
+      ]
+    },
+    "statut": "a-surveiller",
+    "revoir_le": "2026-12-13",
+    "ajoute_le": "2026-11-13T09:36:12+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "ehrlichrein.de",
+    "produit": "Ehrlichrein Milben-Fangkarten (cartes pièges à acariens pour panier et couverture de chien)",
+    "fiche": "https://ehrlichrein.de/products/milben-fangkarten",
+    "prix": 39.9,
+    "niche": "SANS niche",
+    "passe": "ouvrir a SANS niche, zone 49-59 courbe qui monte (1re semaine de pubs 2026-11-09 = trop jeune ; boutique créée le 05/11, 3 fiches ; ⚠️ vérifier si le produit est un biocide)",
+    "tt": {
+      "ads": 50,
+      "fiches": 3,
+      "creation": "2026-11-05",
+      "w1": "2026-11-09",
+      "visites": 0,
+      "courbe": [
+        36
+      ]
+    },
+    "statut": "a-surveiller",
+    "revoir_le": "2026-12-13",
+    "ajoute_le": "2026-11-13T09:36:12+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "try-verdigrove.com",
+    "produit": "Verdigrove Pure Copper Electroculture Antenna (antenne d'électroculture en cuivre pour potager et pots)",
+    "fiche": "https://try-verdigrove.com/products/verdigrove-copper-antenna",
+    "prix": 29.9,
+    "niche": "SANS niche",
+    "passe": "ouvrir a SANS niche, zone 49-59 (1re semaine de pubs 2026-11-09 = trop jeune ; fiche publiée le 02/11 ; même produit chez rootrinse.com, 49 ads, courbe 15 → 30 → 49, 1re semaine 2026-10-26 : 99 ads à eux deux)",
+    "tt": {
+      "ads": 50,
+      "fiches": 1,
+      "creation": "2026-09-05",
+      "w1": "2026-11-09",
+      "visites": 0,
+      "courbe": [
+        39
+      ]
+    },
+    "statut": "a-surveiller",
+    "revoir_le": "2026-12-13",
+    "ajoute_le": "2026-11-13T09:36:12+01:00",
+    "par": "coach-trendtrack"
   }
 ]
