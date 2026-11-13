@@ -53007,5 +53007,621 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T23:39:38+01:00",
   "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kulmedbus.se",
+  "produit": "Squishy julkalender med 24 överraskningar",
+  "fiche": "https://kulmedbus.se/products/christmas-dumpling",
+  "prix": 399,
+  "devise": "SEK",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 21/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-21",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    1,
+    1,
+    1,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:44:43+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kidsilia.com",
+  "produit": "Kidsilia™   Set Montessori 3 Pezzi: Libri Gioco e Storie per Imparare",
+  "fiche": "https://kidsilia.com/products/kidsilia%E2%84%A2-set-montessori-3-pezzi-libri-gioco-e-storie-per-imparare",
+  "prix": 34.95,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 21/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-09-21",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:44:43+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "blazetech.store",
+  "produit": "Battery Charging Case for iPhone 16, 17 & 18 Series",
+  "fiche": "https://blazetech.store/products/xilecaly-smart-battery-charger-case-for-iphone-18-pro-max-17-16-battery-pack-power-bank-external-charging-cover-for-iphone-17e",
+  "prix": 49.95,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 21/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 4,
+   "creation": "2026-09-21",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    14,
+    2,
+    0,
+    0
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:44:43+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tinkerwisetoys.com",
+  "produit": "Tinkerwise Magnetic Train Set – Climbing Track for Kids 3+",
+  "fiche": "https://tinkerwisetoys.com/products/magnetic-train-set",
+  "prix": 69.95,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 21/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-21",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    3,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:44:43+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "puffmas.com",
+  "produit": "The Puffmas Calendar",
+  "fiche": "https://puffmas.com/products/the-puffmas-calendar",
+  "prix": 34.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 21/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-20",
+   "w1": "2026-09-28",
+   "visites": 2457,
+   "courbe": [
+    8,
+    7,
+    3,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:44:43+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "dumplingowo.pl",
+  "produit": "Kalendarz Adwentowy Mystery Dumpling™",
+  "fiche": "https://dumplingowo.pl/products/kalendarz-adwentowy",
+  "prix": 144.99,
+  "devise": "PLN",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 21/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 3,
+   "creation": "2026-09-20",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    4,
+    5,
+    9,
+    8,
+    5,
+    8,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:44:43+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "switchlyofficial.com",
+  "produit": "Switchly™ Montessori Light-Up Busy Board",
+  "fiche": "https://switchlyofficial.com/products/switchly%E2%84%A2-montessori-light-up-busy-board",
+  "prix": 44.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 21/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-20",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:44:43+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "cozycatofficial.com",
+  "produit": "CozyCat Mat™ Self-Warming Cat Bed",
+  "fiche": "https://cozycatofficial.com/products/cozycat-mat%E2%84%A2-self-warming-cat-bed",
+  "prix": 29.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 21/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-20",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    4,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:44:43+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lapetiteloutre.fr",
+  "produit": "OPALINE – Feutres acryliques double embout",
+  "fiche": "https://lapetiteloutre.fr/products/opaline-feutres-acryliques-double-embout",
+  "prix": 29.9,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 21/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 4,
+   "creation": "2026-09-19",
+   "w1": "2026-09-21",
+   "visites": 338,
+   "courbe": [
+    12,
+    19,
+    22,
+    14,
+    2,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:44:43+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "hoverstack.shop",
+  "produit": "Floating Cash Money Lamp",
+  "fiche": "https://hoverstack.shop/products/floating-cash-money-lamp",
+  "prix": 89,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 21/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-19",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    1,
+    2,
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:44:43+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "bricubia.com",
+  "produit": "Bricubia Mundo a Cubos - Bloques magnéticos de construcción",
+  "fiche": "https://bricubia.com/products/bloques-magneticos-mundo-a-cubos",
+  "prix": 29.95,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 21/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-19",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    6,
+    3,
+    2,
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:44:43+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mahjpracticeroom.com",
+  "produit": "MAHJ BUNDLE",
+  "fiche": "https://mahjpracticeroom.com/products/mahj-bundle",
+  "prix": 39.9,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 21/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 4,
+   "creation": "2026-09-19",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    5,
+    6,
+    7,
+    5,
+    0,
+    3,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:44:43+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tenderpress.co",
+  "produit": "TenderPress™ Instant Meat Tenderizer",
+  "fiche": "https://tenderpress.co/products/tenderpress%E2%84%A2-instant-meat-tenderizer",
+  "prix": 49.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 21/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-19",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    14,
+    8,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:44:43+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "dumplingdays.online",
+  "produit": "Christmas Dumpling Squishy Advent Calendar – 24 Days of Squishy Surprises",
+  "fiche": "https://dumplingdays.online/products/dumpling-days-countdown",
+  "prix": 54.99,
+  "devise": "AUD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 21/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-19",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:44:43+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "amwee0-1m.myshopify.com",
+  "produit": "milo-peluche interactivo",
+  "fiche": "https://amwee0-1m.myshopify.com/products/milo-peluche-interactivo",
+  "prix": 299900,
+  "devise": "COP",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 21/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-18",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    3,
+    2,
+    2,
+    0,
+    1,
+    9,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:44:43+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mercagoco.com",
+  "produit": "Impresora de facturas via celular",
+  "fiche": "https://mercagoco.com/products/impresora-de-facturas-via-celular",
+  "prix": 157500,
+  "devise": "COP",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 21/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 3,
+   "fiches": 4,
+   "creation": "2026-09-18",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    2
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:44:43+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "azrola.com",
+  "produit": "Pawzzle™ Interactive Dog Toy",
+  "fiche": "https://azrola.com/products/pawzzle",
+  "prix": 24.9,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 21/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 5,
+   "creation": "2026-09-18",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:44:43+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mnjnyv-bf.myshopify.com",
+  "produit": "La Peluche Lapin Surprise 2-en-1 🐰🍓  Ventre Respirant & Veilleuse Lumineuse",
+  "fiche": "https://mnjnyv-bf.myshopify.com/products/la-peluche-lapin-surprise-2-en-1-lumineuse-respirante-30-cm",
+  "prix": 19900,
+  "devise": "XOF",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 21/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 3,
+   "creation": "2026-09-18",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:44:43+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "rek06h-1x.myshopify.com",
+  "produit": "Cossio Tools",
+  "fiche": "https://rek06h-1x.myshopify.com/products/cosio",
+  "prix": 2332,
+  "devise": "UAH",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 21/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-09-18",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    1,
+    4,
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:44:43+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tibatoes.pl",
+  "produit": "TibaToes Busy Board — książeczka manipulacyjna",
+  "fiche": "https://tibatoes.pl/products/montessori-busy-board",
+  "prix": 97,
+  "devise": "PLN",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 21/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-18",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    10,
+    2,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:44:43+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "vilenastore.shop",
+  "produit": "☕ TAZA AUTOMEZCLADORA RECARGABLE",
+  "fiche": "https://vilenastore.shop/products/%E2%98%95-taza-automezcladora-recargable",
+  "prix": 99,
+  "devise": "PEN",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 21/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 4,
+   "creation": "2026-09-18",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:44:43+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "neonstrike.fr",
+  "produit": "NeonStrike™ – Set Laser Tag Lumineux",
+  "fiche": "https://neonstrike.fr/products/laser-tag-infrarouge",
+  "prix": 74.9,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 21/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-17",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    3,
+    0
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:44:43+01:00",
+  "par": "session principale (TT sans agent)"
  }
 ]
