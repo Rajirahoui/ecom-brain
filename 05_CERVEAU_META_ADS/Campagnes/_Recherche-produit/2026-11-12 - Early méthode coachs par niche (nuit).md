@@ -106,4 +106,5 @@ statut: en cours (nuit du 12 au 13/11)
 - **Surmatelas bambou Velora (velorahealthco.com)** : « surmatelas bambou » FR = **douvea.com seul, 15 pubs depuis le 06/10** (≈ 5 semaines) → 1 direct récent = ✅ **preuve** (à surveiller : il passe le cap du mois).
 - **Cagoule polaire 3-en-1 (heatwell.store)** : « cagoule polaire » FR = 49 pubs, maisonceleste-paris (16, 01/11), ozalune (10, 10/11), shapedful (8, 31/10), sueean (5, 12/10), modevert (2, 29/09) → ⚠️ **France en course** (5 vendeurs récents, aucun installé > 2-3 mois).
 - **Chaussettes de travail 12 h (tryworkproof.com)** : « chaussettes de travail » FR = 52 pubs, kneeplex (26, 06/11), getsokko (4, 26/10), woolville (3, 17/10), **Lidl** → ⚠️ **France en course** + grande enseigne présente.
+- 01h50 — Passe C-23 : fin de la liste Jouets du départ (rangs 49-52) : thedrawingdaily (numérique), lyrence.com (sans fiche), doomaine.com (supports de pommeau, 67 fiches), pikselandhry.eu (console rétro, déjà vue) → rien.
 Prochaine passe : DELTA du départ vers 02h30 ; vers 05h30 revérification des validés à 0 inactive (thekokoon.co, mynurvik.com, shopmilim.com, waykind.shop) ; rapport du matin à 06h40.
