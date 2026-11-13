@@ -34692,9 +34692,23 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T15:53:33+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 32,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "plus_ancienne_pub": "2026-11-11",
+   "liens_ok": true,
+   "liens": "32 vers la fiche emergency-radio (page Northkeep)",
+   "note": "trop jeune et trop petit : plus ancienne le 11/11",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=trynorthkeep.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-11"
  },
  {
   "domaine": "getmesia.store",
@@ -34717,9 +34731,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T15:53:33+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": null,
+   "note": "0 pub active sur Meta (TT en voyait 30)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=getmesia.store",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-20"
  },
  {
   "domaine": "myzupanko.com",
@@ -34805,9 +34831,24 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T15:53:33+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 16,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "plus_ancienne_pub": "2026-11-13",
+   "liens_ok": false,
+   "liens": "16 vers la fiche reliefgudven-pro-3 (pistolet de massage), page Gudven",
+   "note": "pubs lancées le 13/11, toutes vers un autre produit que celui de TT",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=gudven.shop",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-13",
+  "produit_pubs": "Gudven 16-Head Deep Tissue Massage Gun (pistolet de massage, 30,99), pas la guirlande en cèdre (retirée de la boutique) ; objet valable"
  },
  {
   "domaine": "theralis.pl",
@@ -34828,9 +34869,22 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-13T15:53:33+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 32,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "plus_ancienne_pub": "2026-11-05",
+   "liens_ok": false,
+   "liens": "31 vers l'accueil theralis.pl/, 1 vers la fiche opaska-grzewcza-na-biodro (page Theralis)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=theralis.pl",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "raison": "liens vers l'accueil : 31 pubs sur 32 vers theralis.pl/ (1 vers la fiche)"
  },
  {
   "domaine": "usesanovia.shop",
@@ -34853,9 +34907,23 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-13T15:54:08+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 63,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "plus_ancienne_pub": "2026-10-31",
+   "liens_ok": false,
+   "liens": "63 vers usesanovia.shop/pages/adv1 (advertorial santé sexuelle), page Sanovia",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=usesanovia.shop",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "produit_pubs": "ApexDrive (appareil vendu comme traitement de la dysfonction érectile), via /pages/adv1 ; la boutique vend aussi TESTOVEX",
+  "raison": "pubs vers un advertorial « Erectile Dysfunction Treatment » (ApexDrive) : santé sexuelle à allégation médicale, hors règles ; de toute façon trop jeune (31/10)"
  },
  {
   "domaine": "zalmosolutions.com",
@@ -35025,9 +35093,23 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-13T16:01:02+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 25,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "plus_ancienne_pub": "2026-10-17",
+   "liens_ok": false,
+   "liens": "25 vers la fiche collant-polaire-effet-peau-nue (page Cazanita)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=cazanita.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "produit_pubs": "Collant polaire effet peau nue (49,90 EUR)",
+  "raison": "pubs vers des collants polaires (vêtement, hors règles) ; le chiffon CazaClean n'est plus en vente"
  },
  {
   "domaine": "dispatisi.com.tr",
@@ -35147,9 +35229,23 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T16:01:02+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 61,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "plus_ancienne_pub": "2026-10-18",
+   "liens_ok": true,
+   "liens": "60 lues, toutes vers le Wallop : 26 advertorial /pages/adv1, 16 /pages/listicle, 15 fiche wallop-mattress-vacuum-cleaner, 3 accueil ; pages Karen Davis, The Aussie Dream, GetWallop",
+   "note": "plus de 60 actives mais trop jeune : plus ancienne le 18/10 (1 mois le 17/11) ; piste à relire en priorité",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=getawallop.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-17"
  },
  {
   "domaine": "nitivaa.myshopify.com",
@@ -35432,9 +35528,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T16:01:02+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": null,
+   "note": "0 pub active sur Meta pour le domaine (boutique en espagnol, marque VELORA)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=trymyvelora.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-20"
  },
  {
   "domaine": "nf0p4u-3e.myshopify.com",
