@@ -5330,9 +5330,21 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T14:16:21+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "compteur 2, 0 pub lisible (compteur approximatif)",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=minana.ro",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-20"
  },
  {
   "domaine": "patelia.es",
@@ -5355,9 +5367,21 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T14:16:21+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=patelia.es",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-20"
  },
  {
   "domaine": "nordrede.com",
@@ -5380,9 +5404,21 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T14:16:21+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=nordrede.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-20"
  },
  {
   "domaine": "theporvellaco.com",
@@ -5404,9 +5440,21 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T14:16:21+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=theporvellaco.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-20"
  },
  {
   "domaine": "tierliebelei.de",
@@ -5430,9 +5478,21 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T14:16:21+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=tierliebelei.de",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-20"
  },
  {
   "domaine": "baladesereine.com",
@@ -5453,9 +5513,21 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T14:16:21+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=baladesereine.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-20"
  },
  {
   "domaine": "pawtiques.nl",
@@ -5481,9 +5553,21 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T14:16:21+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=pawtiques.nl",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-20"
  },
  {
   "domaine": "nydela.com",
@@ -5506,9 +5590,21 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T14:16:21+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "compteur 2 : 1 pub lue d'un autre annonceur (Productos Digitales ANT, mitiendanube), 0 pub vers le domaine",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=nydela.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-20"
  },
  {
   "domaine": "bathimo.com",
@@ -5530,9 +5626,21 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T14:16:21+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=bathimo.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-20"
  },
  {
   "domaine": "jerobia.es",

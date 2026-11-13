@@ -1,0 +1,22 @@
+{%- assign s = section.settings -%}
+<section class="tdn tdn-section tdn-fond-noir tdn-apropos">
+  <div class="tdn-shell tdn-duo">
+    <div><p class="tdn-kicker">{{ s.kicker }}</p><h2 class="tdn-h2">{{ s.titre }}</h2></div>
+    <div>
+      <div class="tdn-prose">{{ s.texte }}</div>
+      {%- if s.bouton != blank -%}<a class="tdn-btn" href="{{ s.lien }}">{{ s.bouton }}</a>{%- endif -%}
+    </div>
+  </div>
+</section>
+{% schema %}
+{
+  "name": "Tildane · Bloc noir (à propos)",
+  "settings": [
+    { "type": "text", "id": "kicker", "label": "Surtitre" },
+    { "type": "text", "id": "titre", "label": "Titre" },
+    { "type": "richtext", "id": "texte", "label": "Texte" },
+    { "type": "text", "id": "bouton", "label": "Bouton" },
+    { "type": "text", "id": "lien", "label": "Lien du bouton" }
+  ]
+}
+{% endschema %}

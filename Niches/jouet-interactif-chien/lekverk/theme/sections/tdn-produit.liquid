@@ -1,0 +1,146 @@
+{%- comment -%}
+  Fiche produit Tildane, structure copiée du rendu de lekverk.no (13/11/2026) :
+  galerie à vignettes, surtitre, titre, prix, intro, puces, offre par paliers (quantité 1/2/3),
+  option « feutres en plus » (= 2e variante du produit), bouton, moyens de paiement, onglets.
+  Aucune remise n'est affichée tant que le réglage « remise » d'un palier vaut 0.
+  Une remise > 0 doit exister aussi au paiement (réduction automatique Shopify), sinon elle est fausse.
+{%- endcomment -%}
+{%- assign s = section.settings -%}
+{%- assign v1 = product.variants.first -%}
+{%- assign v2 = nil -%}
+{%- if product.variants.size > 1 -%}{%- assign v2 = product.variants[1] -%}{%- endif -%}
+<section class="tdn tdn-pdp tdn-fond-creme">
+  <div class="tdn-shell tdn-pdp__grille">
+    <div class="tdn-galerie" data-tdn-galerie>
+      <div class="tdn-galerie__vue" data-tdn-vue>
+        {%- for m in product.media -%}
+          <figure>{{ m | image_url: width: 1400 | image_tag: loading: 'eager', widths: '600,900,1200,1400', sizes: '(min-width: 990px) 600px, 100vw', alt: m.alt }}</figure>
+        {%- endfor -%}
+      </div>
+      {%- if product.media.size > 1 -%}
+        <button type="button" class="tdn-galerie__fleche tdn-galerie__fleche--prec" aria-label="Image précédente" data-tdn-prec>&lsaquo;</button>
+        <button type="button" class="tdn-galerie__fleche tdn-galerie__fleche--suiv" aria-label="Image suivante" data-tdn-suiv>&rsaquo;</button>
+        <div class="tdn-galerie__vignettes">
+          {%- for m in product.media -%}
+            <button type="button" aria-label="Image {{ forloop.index }}" aria-current="{% if forloop.first %}true{% else %}false{% endif %}" data-tdn-vignette="{{ forloop.index0 }}">{{ m | image_url: width: 180 | image_tag: loading: 'lazy', alt: '' }}</button>
+          {%- endfor -%}
+        </div>
+      {%- endif -%}
+    </div>
+
+    <div class="tdn-info">
+      {%- if s.kicker != blank -%}<p class="tdn-kicker">{{ s.kicker }}</p>{%- endif -%}
+      <h1>{{ product.title }}</h1>
+      <div class="tdn-prix">
+        {%- if v1.compare_at_price > v1.price -%}<s data-tdn-barre>{{ v1.compare_at_price | money }}</s>{%- endif -%}
+        <span data-tdn-prix>{{ v1.price | money }}</span>
+      </div>
+      <p class="tdn-intro">{{ s.intro }}</p>
+      {%- assign puces = s.puces | newline_to_br | split: '<br />' -%}
+      <ul class="tdn-points">
+        {%- for p in puces -%}{%- assign t = p | strip -%}{%- if t != blank -%}<li>{{ t }}</li>{%- endif -%}{%- endfor -%}
+      </ul>
+
+      {%- form 'product', product, id: 'tdn-achat', class: 'tdn-form', data-tdn-form: '' -%}
+        <input type="hidden" name="id" value="{{ v1.id }}" data-tdn-id>
+        <input type="hidden" name="quantity" value="1" data-tdn-qte>
+        <div class="tdn-offre__tete"><strong>{{ s.offre_titre }}</strong><span>{{ s.offre_texte }}</span></div>
+        <fieldset class="tdn-paliers">
+          <legend class="visually-hidden">{{ s.offre_titre }}</legend>
+          {%- for b in section.blocks -%}
+            {%- if b.type == 'palier' -%}
+              <label class="tdn-palier" {{ b.shopify_attributes }}>
+                <input type="radio" name="tdn-palier" value="{{ b.settings.quantite }}" data-remise="{{ b.settings.remise }}"{% if forloop.first %} checked{% endif %}>
+                <span class="tdn-palier__radio" aria-hidden="true"></span>
+                <span class="tdn-palier__texte">
+                  <strong>{{ b.settings.titre }}{%- if b.settings.badge != blank -%}<em class="{% if b.settings.badge contains '[' %}tdn-a-remplir{% endif %}">{{ b.settings.badge }}</em>{%- endif -%}</strong>
+                  {%- if b.settings.sous_titre != blank -%}<small class="{% if b.settings.sous_titre contains '[' %}tdn-a-remplir{% endif %}">{{ b.settings.sous_titre }}</small>{%- endif -%}
+                </span>
+                <span class="tdn-palier__prix"><s data-tdn-palier-barre hidden></s><span data-tdn-palier-prix></span></span>
+              </label>
+            {%- endif -%}
+          {%- endfor -%}
+        </fieldset>
+        {%- if v2 -%}
+          <label class="tdn-ajout">
+            <input type="checkbox" data-tdn-ajout value="{{ v2.id }}">
+            <span class="tdn-ajout__case" aria-hidden="true"></span>
+            <span class="tdn-ajout__texte"><strong>{{ s.ajout_titre }}</strong><small>{{ s.ajout_texte }}</small></span>
+            <span class="tdn-ajout__meta"><b>+{{ v2.price | minus: v1.price | money }}</b><span class="tdn-ajout__etat tdn-ajout__etat--non">Ajouter</span><span class="tdn-ajout__etat tdn-ajout__etat--oui">Ajouté</span></span>
+          </label>
+        {%- endif -%}
+        <button type="submit" class="tdn-acheter"{% unless product.available %} disabled{% endunless %}>{{ s.bouton }}</button>
+        <div class="tdn-paiement">
+          <span>{{ s.paiement_texte }}</span>
+          <ul>{%- for type in shop.enabled_payment_types -%}<li>{{ type | payment_type_svg_tag }}</li>{%- endfor -%}</ul>
+        </div>
+      {%- endform -%}
+
+      <div class="tdn-onglets">
+        <details><summary>{{ s.onglet_1 }}<span aria-hidden="true">+</span></summary><div>{% if s.onglet_1_texte != blank %}{{ s.onglet_1_texte }}{% else %}{{ product.description }}{% endif %}</div></details>
+        <details><summary>{{ s.onglet_2 }}<span aria-hidden="true">+</span></summary><div>{{ s.onglet_2_texte }}</div></details>
+      </div>
+    </div>
+  </div>
+</section>
+<script>
+  (function () {
+    var racine = document.currentScript.previousElementSibling;
+    var prix = {{ v1.price | json }}, prix2 = {{ v2.price | default: 0 | json }}, id1 = {{ v1.id | json }}, id2 = {{ v2.id | default: 0 | json }};
+    var euros = function (c) { return new Intl.NumberFormat('fr-FR', { style: 'currency', currency: {{ cart.currency.iso_code | json }} }).format(c / 100); };
+    var id = racine.querySelector('[data-tdn-id]'), qte = racine.querySelector('[data-tdn-qte]'), ajout = racine.querySelector('[data-tdn-ajout]');
+    function maj() {
+      var unite = ajout && ajout.checked ? prix2 : prix;
+      id.value = ajout && ajout.checked ? id2 : id1;
+      racine.querySelectorAll('.tdn-palier').forEach(function (l) {
+        var r = l.querySelector('input'), n = +r.value || 1, remise = +r.dataset.remise || 0;
+        var plein = unite * n, net = Math.round(plein * (1 - remise / 100));
+        l.querySelector('[data-tdn-palier-prix]').textContent = euros(net);
+        var s = l.querySelector('[data-tdn-palier-barre]'); s.hidden = !(remise > 0); s.textContent = euros(plein);
+        if (r.checked) qte.value = n;
+      });
+      racine.querySelector('[data-tdn-prix]').textContent = euros(unite);
+    }
+    racine.querySelectorAll('input[name="tdn-palier"]').forEach(function (r) { r.addEventListener('change', maj); });
+    if (ajout) ajout.addEventListener('change', maj);
+    maj();
+    var vue = racine.querySelector('[data-tdn-vue]'), vign = racine.querySelectorAll('[data-tdn-vignette]');
+    if (!vue) return;
+    var aller = function (i) { vue.scrollTo({ left: vue.clientWidth * i, behavior: 'smooth' }); };
+    var courant = function () { return Math.round(vue.scrollLeft / vue.clientWidth); };
+    vign.forEach(function (b) { b.addEventListener('click', function () { aller(+b.dataset.tdnVignette); }); });
+    var p = racine.querySelector('[data-tdn-prec]'), n = racine.querySelector('[data-tdn-suiv]');
+    if (p) p.addEventListener('click', function () { aller(Math.max(0, courant() - 1)); });
+    if (n) n.addEventListener('click', function () { aller(Math.min(vign.length - 1, courant() + 1)); });
+    vue.addEventListener('scroll', function () { var i = courant(); vign.forEach(function (b, k) { b.setAttribute('aria-current', k === i ? 'true' : 'false'); }); }, { passive: true });
+  })();
+</script>
+{% schema %}
+{
+  "name": "Tildane · Fiche produit",
+  "settings": [
+    { "type": "text", "id": "kicker", "label": "Surtitre" },
+    { "type": "textarea", "id": "intro", "label": "Introduction" },
+    { "type": "textarea", "id": "puces", "label": "Puces (une par ligne)" },
+    { "type": "text", "id": "offre_titre", "label": "Titre de l'offre" },
+    { "type": "text", "id": "offre_texte", "label": "Texte de l'offre" },
+    { "type": "text", "id": "ajout_titre", "label": "Option : titre (2e variante)" },
+    { "type": "text", "id": "ajout_texte", "label": "Option : texte" },
+    { "type": "text", "id": "bouton", "label": "Bouton", "default": "Ajouter au panier" },
+    { "type": "text", "id": "paiement_texte", "label": "Texte au-dessus des moyens de paiement" },
+    { "type": "text", "id": "onglet_1", "label": "Onglet 1 : titre" },
+    { "type": "richtext", "id": "onglet_1_texte", "label": "Onglet 1 : texte (vide = description du produit)" },
+    { "type": "text", "id": "onglet_2", "label": "Onglet 2 : titre" },
+    { "type": "richtext", "id": "onglet_2_texte", "label": "Onglet 2 : texte" }
+  ],
+  "blocks": [
+    { "type": "palier", "name": "Palier de quantité", "settings": [
+      { "type": "number", "id": "quantite", "label": "Quantité", "default": 1 },
+      { "type": "text", "id": "titre", "label": "Titre" },
+      { "type": "text", "id": "badge", "label": "Pastille (ex. remise réelle)" },
+      { "type": "text", "id": "sous_titre", "label": "Sous-titre" },
+      { "type": "number", "id": "remise", "label": "Remise en % (0 = aucune ; doit exister aussi au paiement)", "default": 0 }
+    ] }
+  ]
+}
+{% endschema %}

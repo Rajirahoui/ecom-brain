@@ -1,0 +1,15 @@
+<div class="tdn tdn-bandeau tdn-fond-creme">
+  <div class="tdn-shell tdn-bandeau__inner">
+    <p class="tdn-bandeau__titre">{{ section.settings.titre }}<span aria-hidden="true">&#10035;</span></p>
+    <p class="tdn-bandeau__texte">{{ section.settings.texte }}</p>
+  </div>
+</div>
+{% schema %}
+{
+  "name": "Tildane · Bandeau de fiche",
+  "settings": [
+    { "type": "text", "id": "titre", "label": "Titre (pastille noire)" },
+    { "type": "text", "id": "texte", "label": "Texte à droite" }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,23 @@
+{
+  "sections": {
+    "tdn_annonce": {
+      "type": "tdn-annonce",
+      "settings": {
+        "texte": "Le jeu sans écran qui donne envie d'apprendre"
+      }
+    },
+    "tdn_header": {
+      "type": "tdn-header",
+      "settings": {
+        "menu": "menu-ardoise",
+        "logo_hauteur": 40
+      }
+    }
+  },
+  "order": [
+    "tdn_annonce",
+    "tdn_header"
+  ],
+  "name": "Header group",
+  "type": "header"
+}

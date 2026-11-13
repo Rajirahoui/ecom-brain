@@ -1,0 +1,33 @@
+{%- assign s = section.settings -%}
+<section class="tdn tdn-section tdn-cartes-section tdn-fond-{{ s.fond }}">
+  <div class="tdn-shell">
+    <p class="tdn-kicker">{{ s.kicker }}</p>
+    <h2>{{ s.titre }}</h2>
+    <div class="tdn-cartes">
+      {%- for b in section.blocks -%}
+        <div {{ b.shopify_attributes }}>
+          {%- if s.numeros -%}<b>{{ forloop.index }}</b>{%- endif -%}
+          <h3>{{ b.settings.titre }}</h3>
+          <p>{{ b.settings.texte }}</p>
+        </div>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+{% schema %}
+{
+  "name": "Tildane · 3 cartes",
+  "settings": [
+    { "type": "select", "id": "fond", "label": "Fond", "options": [ { "value": "creme", "label": "Crème" }, { "value": "beige", "label": "Beige" } ], "default": "beige" },
+    { "type": "checkbox", "id": "numeros", "label": "Pastilles numérotées", "default": true },
+    { "type": "text", "id": "kicker", "label": "Surtitre" },
+    { "type": "text", "id": "titre", "label": "Titre" }
+  ],
+  "blocks": [
+    { "type": "carte", "name": "Carte", "settings": [
+      { "type": "text", "id": "titre", "label": "Titre" },
+      { "type": "textarea", "id": "texte", "label": "Texte" }
+    ] }
+  ]
+}
+{% endschema %}

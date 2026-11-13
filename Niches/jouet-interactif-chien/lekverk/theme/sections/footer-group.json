@@ -1,0 +1,19 @@
+{
+  "sections": {
+    "tdn_footer": {
+      "type": "tdn-footer",
+      "settings": {
+        "titre_menu": "Raccourcis",
+        "menu": "pied-ardoise",
+        "titre_texte": "Le jeu qui apprend aux enfants à réfléchir",
+        "texte": "Des jouets STIM sans écran pour les enfants de 3 à 12 ans.",
+        "email": "contact@tildane.com"
+      }
+    }
+  },
+  "order": [
+    "tdn_footer"
+  ],
+  "name": "Footer group",
+  "type": "footer"
+}

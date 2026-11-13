@@ -1,0 +1,36 @@
+{%- assign s = section.settings -%}
+<section class="tdn tdn-section tdn-fond-beige">
+  <div class="tdn-shell tdn-duo">
+    <div>
+      <p class="tdn-kicker">{{ s.kicker }}</p>
+      <h2 class="tdn-h2">{{ s.titre }}</h2>
+      <div class="tdn-prose"><p>{{ s.texte }}</p></div>
+      {%- if s.lien_texte != blank -%}<a class="tdn-lien-fort" href="{{ s.lien_url }}">{{ s.lien_texte }}</a>{%- endif -%}
+    </div>
+    <div class="tdn-stem">
+      {%- for b in section.blocks -%}
+        <div {{ b.shopify_attributes }}><b>{{ b.settings.lettre }}</b><strong>{{ b.settings.titre }}</strong><p>{{ b.settings.texte }}</p></div>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+{% schema %}
+{
+  "name": "Tildane · Texte + 4 cartes lettres",
+  "settings": [
+    { "type": "text", "id": "kicker", "label": "Surtitre" },
+    { "type": "text", "id": "titre", "label": "Titre" },
+    { "type": "textarea", "id": "texte", "label": "Texte" },
+    { "type": "text", "id": "lien_texte", "label": "Lien" },
+    { "type": "text", "id": "lien_url", "label": "URL du lien" }
+  ],
+  "max_blocks": 4,
+  "blocks": [
+    { "type": "carte", "name": "Carte", "settings": [
+      { "type": "text", "id": "lettre", "label": "Lettre" },
+      { "type": "text", "id": "titre", "label": "Titre" },
+      { "type": "textarea", "id": "texte", "label": "Texte" }
+    ] }
+  ]
+}
+{% endschema %}

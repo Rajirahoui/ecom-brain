@@ -1,0 +1,28 @@
+<section class="tdn tdn-section tdn-fond-creme">
+  <div class="tdn-shell">
+    <div class="tdn-tete">
+      <div><p class="tdn-kicker">{{ section.settings.kicker }}</p><h2 class="tdn-h2 tdn-h2--etoile">{{ section.settings.titre }}</h2></div>
+    </div>
+    <div class="tdn-principes">
+      {%- for b in section.blocks -%}
+        <div {{ b.shopify_attributes }}><b>0{{ forloop.index }}</b><h3>{{ b.settings.titre }}</h3><p>{{ b.settings.texte }}</p></div>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+{% schema %}
+{
+  "name": "Tildane · 4 principes",
+  "settings": [
+    { "type": "text", "id": "kicker", "label": "Surtitre" },
+    { "type": "text", "id": "titre", "label": "Titre" }
+  ],
+  "max_blocks": 4,
+  "blocks": [
+    { "type": "principe", "name": "Principe", "settings": [
+      { "type": "text", "id": "titre", "label": "Titre" },
+      { "type": "textarea", "id": "texte", "label": "Texte" }
+    ] }
+  ]
+}
+{% endschema %}

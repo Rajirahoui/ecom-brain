@@ -1,0 +1,26 @@
+{%- assign s = section.settings -%}
+<section class="tdn tdn-cta">
+  <div class="tdn-shell tdn-cta__inner">
+    <div class="tdn-cta__media">
+      {%- if product.featured_media -%}{{ product.featured_media | image_url: width: 400 | image_tag: loading: 'lazy', alt: product.title }}{%- endif -%}
+    </div>
+    <div>
+      <p class="tdn-kicker">{{ s.kicker }}</p>
+      <h2>{{ s.titre }}</h2>
+      <p>{{ s.texte }}</p>
+    </div>
+    <a class="tdn-cta__bouton" href="{{ s.lien }}">{{ s.bouton }}</a>
+  </div>
+</section>
+{% schema %}
+{
+  "name": "Tildane · Appel final",
+  "settings": [
+    { "type": "text", "id": "kicker", "label": "Surtitre" },
+    { "type": "text", "id": "titre", "label": "Titre" },
+    { "type": "text", "id": "texte", "label": "Texte" },
+    { "type": "text", "id": "bouton", "label": "Bouton" },
+    { "type": "text", "id": "lien", "label": "Lien du bouton", "default": "#tdn-achat" }
+  ]
+}
+{% endschema %}
