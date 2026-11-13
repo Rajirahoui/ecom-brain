@@ -60276,5 +60276,437 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T00:38:32+01:00",
   "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "cuscinocuneo.myshopify.com",
+  "produit": "Coppia Cuscino a Cuneo – 2 colori a scelta",
+  "fiche": "https://cuscinocuneo.myshopify.com/products/coppia-cuscino-a-cuneo-2-colori-a-scelta",
+  "prix": 49,
+  "devise": "EUR",
+  "niche": "Home & Garden",
+  "passe": "site : Home & Garden 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 3)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-09-02",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    3,
+    4,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:43:40+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "cadeira.tudoparasi.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "EUR",
+  "niche": "Home & Garden",
+  "passe": "site : Home & Garden 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 3)",
+  "tt": {
+   "ads": 0,
+   "fiches": 0,
+   "creation": "2026-09-07",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    10,
+    11,
+    11,
+    11,
+    13,
+    4,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:43:40+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "vaporios.com",
+  "produit": "Ατμοκαθαριστής Vapurio 2500 W + επαγγελματικό σετ 2 σε 1",
+  "fiche": "https://vaporios.com/products/atmokatharistis-vapurio-2500w-set-2-se-1",
+  "prix": 59,
+  "devise": "EUR",
+  "niche": "Home & Garden",
+  "passe": "site : Home & Garden 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 3)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-08-26",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    14,
+    11,
+    13,
+    14,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:43:40+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "nettoyeur vapeur, 103 ads TT au total, 11-14 par semaine depuis le 07/09"
+ },
+ {
+  "domaine": "de.dormalia.com",
+  "produit": "Dormalia Memory-Foam-Kissen",
+  "fiche": "https://de.dormalia.com/products/dormalia-memory-foam-pillow",
+  "prix": 59.9,
+  "devise": "EUR",
+  "niche": "Home & Garden",
+  "passe": "site : Home & Garden 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 3)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-08-15",
+   "w1": "2026-08-17",
+   "visites": 0,
+   "courbe": [
+    16,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:43:40+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "rubanled.shop",
+  "produit": "Ruban LED Multicolore",
+  "fiche": "https://rubanled.shop/products/ruban-led-multicolore",
+  "prix": 24.99,
+  "devise": "EUR",
+  "niche": "Home & Garden",
+  "passe": "site : Home & Garden 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 3)",
+  "tt": {
+   "ads": 1,
+   "fiches": 1,
+   "creation": "2026-08-15",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:43:40+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "8gradi.shop",
+  "produit": "Refrigeratore per vino: mai più vino tiepido",
+  "fiche": "https://8gradi.shop/products/refrigeratore-per-vino-mai-piu-vino-tiepido",
+  "prix": 29.99,
+  "devise": "EUR",
+  "niche": "Home & Garden",
+  "passe": "site : Home & Garden 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 3)",
+  "tt": {
+   "ads": 3,
+   "fiches": 1,
+   "creation": "2026-10-26",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    11,
+    8,
+    3
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:43:40+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "vilone.fi",
+  "produit": "Tuoresuoja Etyleenisuodatin",
+  "fiche": "https://vilone.fi/products/tuoresuoja",
+  "prix": 59.99,
+  "devise": "EUR",
+  "niche": "Home & Garden",
+  "passe": "site : Home & Garden 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 3)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-08-25",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    7,
+    6,
+    9,
+    7,
+    14,
+    15,
+    11,
+    4,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:43:40+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "filtre à éthylène pour frigo, 92 ads TT au total, courbe régulière depuis le 31/08"
+ },
+ {
+  "domaine": "cleariva.es",
+  "produit": "Cabezal de Ducha con Filtro - Elimina Cloro, Cal e Impurezas del Agua",
+  "fiche": "https://cleariva.es/products/cabezal-cleariva",
+  "prix": 8.95,
+  "devise": "EUR",
+  "niche": "Home & Garden",
+  "passe": "site : Home & Garden 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 3)",
+  "tt": {
+   "ads": 3,
+   "fiches": 1,
+   "creation": "2026-09-17",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    2,
+    3,
+    3,
+    5,
+    0,
+    0,
+    3,
+    3
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:43:40+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "domusultra.myshopify.com",
+  "produit": "SalvaErbe: Erbe fresche, zero sprechi.",
+  "fiche": "https://domusultra.myshopify.com/products/erbe-fresche-meno-sprechi",
+  "prix": 52.5,
+  "devise": "EUR",
+  "niche": "Home & Garden",
+  "passe": "site : Home & Garden 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 3)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-08-28",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    7,
+    3,
+    4,
+    0
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:43:40+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tivorashop.es",
+  "produit": "Botella 3 en 1 para perros",
+  "fiche": "https://tivorashop.es/products/botella-2-en-1-para-perros",
+  "prix": 19.99,
+  "devise": "EUR",
+  "niche": "Home & Garden",
+  "passe": "site : Home & Garden 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 3)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-08-19",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:43:40+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "derimela.com",
+  "produit": "Fontän filter",
+  "fiche": "https://derimela.com/products/fontan-filter",
+  "prix": 200,
+  "devise": "SEK",
+  "niche": "Home & Garden",
+  "passe": "site : Home & Garden 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 3)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-12",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    16,
+    5,
+    6,
+    11,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:43:40+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "filtre de fontaine, 84 ads TT au total depuis le 07/09"
+ },
+ {
+  "domaine": "restauramikit.com",
+  "produit": "Rinnova & Rivend",
+  "fiche": "https://restauramikit.com/products/rinnova-rivend",
+  "prix": 29.7,
+  "devise": "EUR",
+  "niche": "Home & Garden",
+  "passe": "site : Home & Garden 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 3)",
+  "tt": {
+   "ads": 0,
+   "fiches": 3,
+   "creation": "2026-08-19",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    1,
+    4,
+    7,
+    6,
+    4,
+    3,
+    1,
+    1,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:43:40+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mygymbro.it",
+  "produit": "GYMBRO™ - Borsa Magnetica da Allenamento",
+  "fiche": "https://mygymbro.it/products/gymbro%E2%84%A2-borsa-magnetica-da-allenamento",
+  "prix": 39.99,
+  "devise": "EUR",
+  "niche": "Home & Garden",
+  "passe": "site : Home & Garden 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 3)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-09-16",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    2,
+    4,
+    6,
+    1,
+    2,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:43:40+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "gudvea.co.uk",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "GBP",
+  "niche": "Home & Garden",
+  "passe": "site : Home & Garden 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 3)",
+  "tt": {
+   "ads": 0,
+   "fiches": 0,
+   "creation": "2026-08-27",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    20,
+    21,
+    38,
+    15,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:43:40+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "pas de fiche dans TT, 57 ads TT au total (pic 38) : nature à préciser"
  }
 ]
