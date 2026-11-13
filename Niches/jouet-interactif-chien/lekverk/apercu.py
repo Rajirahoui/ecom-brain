@@ -21,13 +21,17 @@ SORTIE.mkdir(parents=True, exist_ok=True)
 import os
 from urllib.parse import parse_qs
 ENV = dict(l.split('=', 1) for l in open(os.path.expanduser('~/.shopify-tildane.env')).read().split('\n') if '=' in l)
-assert ENV.get('STOREFRONT_PASSWORD'), 'STOREFRONT_PASSWORD manque dans ~/.shopify-tildane.env'
 BASE = 'https://' + ENV['SHOPIFY_SHOP']
 url_p = gql('query($id:ID!){ product(id:$id){ onlineStorePreviewUrl } }', {'id': PRODUIT})['product']['onlineStorePreviewUrl']
 cle = parse_qs(urlsplit(url_p).query)['preview_key'][0]
-PAGES = {'accueil': f'{BASE}/?preview_theme_id={THEME_ID}', 'fiche': f'{BASE}/products_preview?preview_key={cle}&preview_theme_id={THEME_ID}'}
+if ENV.get('STOREFRONT_PASSWORD'):
+    PAGES = {'accueil': f'{BASE}/?preview_theme_id={THEME_ID}', 'fiche': f'{BASE}/products_preview?preview_key={cle}&preview_theme_id={THEME_ID}'}
+else:  # thème publié (13/11 soir) : le domaine shopifypreview.com le rend sans mot de passe
+    hote = '{0.scheme}://{0.netloc}'.format(urlsplit(url_p))
+    PAGES = {'accueil': f'{hote}/', 'fiche': url_p}
 
 def entrer(page):
+    if not ENV.get('STOREFRONT_PASSWORD'): return
     page.goto(BASE + '/password', wait_until='domcontentloaded', timeout=60000)
     champ = page.locator('input[type=password]')
     if champ.count():

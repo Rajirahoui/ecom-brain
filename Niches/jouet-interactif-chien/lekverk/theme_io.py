@@ -15,7 +15,10 @@ def gid(t): return t if t.startswith('gid://') else f'gid://shopify/OnlineStoreT
 def verifier_non_publie(t):
     th = gql('query($id:ID!){ theme(id:$id){ name role } shop{ myshopifyDomain } }', {'id': gid(t)})
     assert th['shop']['myshopifyDomain'] == '6373wj-0j.myshopify.com', th['shop']
-    assert th['theme']['role'] != 'MAIN', f"refus : {th['theme']['name']} est le thème publié"
+    # 13/11 soir : Raji a fait publier « base lekverk ». On n'écrit que sur lui ou sur un thème non publié,
+    # jamais sur « base B&B » (201567764824) ni sur un autre thème publié.
+    assert not str(t).endswith('201567764824'), 'refus : thème « base B&B » du site chien'
+    assert th['theme']['role'] != 'MAIN' or 'base lekverk' in th['theme']['name'], f"refus : {th['theme']['name']} est le thème publié"
     return th['theme']
 
 def liste(t, motif=''):

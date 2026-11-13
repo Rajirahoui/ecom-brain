@@ -15,9 +15,11 @@ Une fiche = un carrousel (`assets/carrousels/`) + une description SEO. Source de
 | [Tabouret de bar en plastique noir à dossier ajouré, pieds en métal, 65 cm — lot de 2](tabouret-plastique-noir-ajoure-65-cm.md) | Temu 601099685252829 | 139.90 € | `tabouret-de-bar-plastique-noir-ajoure-65-cm-lot-de-2` |
 | [Tabouret de bar pliant noir, 80 cm, intérieur et extérieur — lot de 2](tabouret-pliant-noir-80-cm.md) | Temu 608917560108173 | 99.90 € | `tabouret-de-bar-pliant-noir-80-cm-lot-de-2` |
 | [Tabouret de bar en rotin tressé naturel, pieds en acier noir, 66 cm — lot de 2](tabouret-rotin-naturel-66-cm.md) | Temu 604384222104195 | 319.90 € | `tabouret-de-bar-rotin-naturel-66-cm-lot-de-2` |
+| [Tabouret de bar scandinave à coque blanche, pieds en hêtre, 69 cm — lot de 2](tabouret-scandinave-coque-blanche-69-cm.md) | Temu 603735682040120 | 229.90 € | `tabouret-de-bar-scandinave-coque-blanche-69-cm-lot-de-2` |
 | [Tabouret de bar simili cuir marron, 4 pieds acier — lot de 2](tabouret-simili-cuir-marron.md) | Temu 601102599222829 | 299.90 € | `tabouret-de-bar-simili-cuir-marron-65-cm-lot-de-2` |
 | [Tabouret de bar simili cuir gris, pied chromé et accoudoirs — lot de 2](tabouret-simili-gris-chrome-accoudoirs.md) | Temu 605581544943010 | 209.90 € | `tabouret-de-bar-gris-chrome-accoudoirs-lot-de-2` |
 | [Tabouret de bar noir en simili cuir, dossier ajouré, réglable — lot de 2](tabouret-simili-noir-dossier-ajoure.md) | Temu 601099678696130 | 199.90 € | `tabouret-de-bar-noir-simili-cuir-reglable-lot-de-2` |
+| [Tabouret de bar réglable en simili cuir rouge matelassé, pied chromé — lot de 2](tabouret-simili-rouge-reglable.md) | Temu 601099625246036 | 199.90 € | `tabouret-de-bar-simili-rouge-reglable-lot-de-2` |
 | [Tabouret de bar tissu gris clair, hauteur réglable — lot de 2](tabouret-tissu-lin-gris-clair.md) | Temu 601099657140716 | 189.90 € | `tabouret-de-bar-tissu-gris-clair-reglable-lot-de-2` |
 | [Tabouret de bar velours bleu, dossier haut, réglable — lot de 2](tabouret-velours-bleu-dossier-haut.md) | Temu 601099676112099 | 249.90 € | `tabouret-de-bar-velours-bleu-reglable-lot-de-2` |
 | [Tabouret de bar velours gris foncé avec accoudoirs, réglable — lot de 2](tabouret-velours-gris-accoudoirs.md) | Temu 601099657628589 | 219.90 € | `tabouret-de-bar-velours-gris-accoudoirs-reglable-lot-de-2` |
