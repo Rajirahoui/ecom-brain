@@ -6461,9 +6461,21 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T14:16:21+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "revoir_le": "2026-11-20",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "compteur 5 (3 lues), toutes d'autres annonceurs (Forskerfabrikken, Ohanna Store, ZitA) : 0 pub vers le domaine",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=mernes.store",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "04bxqa-ue.myshopify.com",
@@ -6486,9 +6498,21 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T14:16:21+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "revoir_le": "2026-11-20",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=04bxqa-ue.myshopify.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "nuzzopaw.com",
@@ -6510,9 +6534,21 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T14:16:21+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "revoir_le": "2026-11-20",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=nuzzopaw.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "pattebleue.myshopify.com",
@@ -44154,9 +44190,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T22:24:48+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-20",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=littlenova.store",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "kiddycloud1.myshopify.com",
@@ -44428,9 +44476,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T22:26:54+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-20",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=sovlille.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "nestisip.com",
@@ -44526,9 +44586,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T22:26:54+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-20",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=shoprevely.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "minnesflaska.se",
@@ -44949,9 +45021,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T22:34:46+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-20",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=rediviaskin.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "stepandgomagyarorszag.com",
@@ -44983,7 +45067,7 @@
  },
  {
   "domaine": "mobil-gyerekules.hu",
-  "produit": "nature à préciser",
+  "produit": "Sièges auto Jovikids (3 modèles)",
   "fiche": null,
   "prix": null,
   "devise": "HUF",
@@ -45002,9 +45086,15 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-13T22:34:46+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "raison": "marque tierce (Jovikids) : 3 sièges auto différents (LEON ISOFIX, Ranger 360°, OHHO+), lus sur products.json ; sans page Meta",
+  "meta": {
+   "note": "aucune page Meta (marque tierce, catalogue de sièges auto)",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "mumnest.net",
@@ -45090,9 +45180,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T22:34:46+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-20",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=lubinoo.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "nuzzikids.com",
@@ -45173,9 +45275,23 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-13T22:34:46+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 3,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": false,
+   "plus_ancienne_pub": "2026-11-12",
+   "liens": "compteur 16 (7 lues) : 3 vers cjx90t-x0.myshopify.com/products/pack-eclat (page Mahnoorr, 12/11), le reste d'autres annonceurs ; 0 vers le cactus dansant",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=cjx90t-x0.myshopify.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "produit_pubs": "Pack éclat (duo de soins Medicube + Seoul 1988 : cosmétique, marques tierces)",
+  "raison": "pubs vers un pack cosmétique (Medicube, Seoul 1988 : hors règles), 0 vers le cactus dansant"
  },
  {
   "domaine": "domalune.com",
@@ -45667,6 +45783,491 @@
   "priorite": "basse",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T22:39:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "aprozsenik.hu",
+  "produit": "Apró Zsenik - Újrahasználható Írás- és Tanulókészlet Gyerekeknek",
+  "fiche": "https://aprozsenik.hu/products/apro-zsenik-iras-es-tanulokeszlet-gyerekeknek",
+  "prix": 14990,
+  "devise": "HUF",
+  "niche": "Baby & Parenting",
+  "passe": "site : Baby & Parenting 0 ad (créées du 15/08 au 30/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-08-30",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    12,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T22:45:06+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "buykidocam.com",
+  "produit": "Kidocam™ Baby Car Camera",
+  "fiche": "https://buykidocam.com/products/kidocam-baby-car-camera",
+  "prix": 119.95,
+  "devise": "AUD",
+  "niche": "Baby & Parenting",
+  "passe": "site : Baby & Parenting 0 ad (créées du 15/08 au 30/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-08-30",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    4,
+    2,
+    2,
+    5,
+    5,
+    5,
+    8,
+    6,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T22:45:06+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kidokido.fr",
+  "produit": "Le sac d’Éveil KidoKido",
+  "fiche": "https://kidokido.fr/products/le-sac-d-eveil-kidokido",
+  "prix": 70,
+  "devise": "EUR",
+  "niche": "Baby & Parenting",
+  "passe": "site : Baby & Parenting 0 ad (créées du 15/08 au 30/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-08-29",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    8,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T22:45:06+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mimitostiendainfantil.com",
+  "produit": "Baby Pillow",
+  "fiche": "https://mimitostiendainfantil.com/products/baby-pillow",
+  "prix": 45.99,
+  "devise": "EUR",
+  "niche": "Baby & Parenting",
+  "passe": "site : Baby & Parenting 0 ad (créées du 15/08 au 30/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 3,
+   "creation": "2026-08-28",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    3,
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T22:45:06+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nuvorababy.store",
+  "produit": "Nuvora BabyNest",
+  "fiche": "https://nuvorababy.store/products/nuvora-babynest",
+  "prix": 59.99,
+  "devise": "AUD",
+  "niche": "Baby & Parenting",
+  "passe": "site : Baby & Parenting 0 ad (créées du 15/08 au 30/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-08-28",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    4,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T22:45:06+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "smarthemmet.com",
+  "produit": "Smidig ångstrykjärn",
+  "fiche": "https://smarthemmet.com/products/smarthemmet-strykjarn",
+  "prix": 349,
+  "devise": "SEK",
+  "niche": "Baby & Parenting",
+  "passe": "site : Baby & Parenting 0 ad (créées du 15/08 au 30/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-08-27",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T22:45:06+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nebulastore.es",
+  "produit": "Tira LED Neón RGB Nébula — App, Mando y Sincronización con Música",
+  "fiche": "https://nebulastore.es/products/tira-led-neon-rgb-nebula-app-mando-y-sincronizacion-con-musica",
+  "prix": 34.95,
+  "devise": "EUR",
+  "niche": "Baby & Parenting",
+  "passe": "site : Baby & Parenting 0 ad (créées du 15/08 au 30/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-08-27",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    2,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T22:45:06+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "i1he7d-0m.myshopify.com",
+  "produit": "Popipop™ Portatif Lazımlık",
+  "fiche": "https://i1he7d-0m.myshopify.com/products/portatif-lazimlik",
+  "prix": 849.99,
+  "devise": "TRY",
+  "niche": "Baby & Parenting",
+  "passe": "site : Baby & Parenting 0 ad (créées du 15/08 au 30/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-08-27",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    6,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T22:45:06+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "dreamygalaxystore.com",
+  "produit": "Proyector de Estrellas,Galaxia y océano LED, con Luz de Noche cálida.",
+  "fiche": "https://dreamygalaxystore.com/products/proyector",
+  "prix": 35.99,
+  "devise": "USD",
+  "niche": "Baby & Parenting",
+  "passe": "site : Baby & Parenting 0 ad (créées du 15/08 au 30/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-08-27",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    3,
+    2
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T22:45:06+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "flashelle.fr",
+  "produit": "Simulateur d'Aube",
+  "fiche": "https://flashelle.fr/products/simulateur-daube-flashelle-reveil-lumiere-naturelle",
+  "prix": 59.9,
+  "devise": "EUR",
+  "niche": "Baby & Parenting",
+  "passe": "site : Baby & Parenting 0 ad (créées du 15/08 au 30/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-08-27",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T22:45:06+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "manitosmx.com",
+  "produit": "Peluche Nube",
+  "fiche": "https://manitosmx.com/products/peluche-nube",
+  "prix": 207,
+  "devise": "MXN",
+  "niche": "Baby & Parenting",
+  "passe": "site : Baby & Parenting 0 ad (créées du 15/08 au 30/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 3,
+   "creation": "2026-08-26",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    4,
+    2,
+    0,
+    0,
+    6,
+    6,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T22:45:06+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nevarda.com",
+  "produit": "Christmas Bedtime Projector",
+  "fiche": "https://nevarda.com/products/christmas-bedtime-projector",
+  "prix": 48.99,
+  "devise": "CAD",
+  "niche": "Baby & Parenting",
+  "passe": "site : Baby & Parenting 0 ad (créées du 15/08 au 30/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-08-26",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    5,
+    1,
+    0,
+    0,
+    0,
+    0,
+    6,
+    8,
+    7,
+    2,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T22:45:06+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "littlesnugg.store",
+  "produit": "LittleSnug Fleece",
+  "fiche": "https://littlesnugg.store/products/littlesnug-fleece",
+  "prix": 39.99,
+  "devise": "GBP",
+  "niche": "Baby & Parenting",
+  "passe": "site : Baby & Parenting 0 ad (créées du 15/08 au 30/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 4,
+   "creation": "2026-08-26",
+   "w1": null,
+   "visites": 19121,
+   "courbe": [
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T22:45:06+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "embrea.fr",
+  "produit": "Embréa Adulte",
+  "fiche": "https://embrea.fr/products/embrea-adulte",
+  "prix": 59.9,
+  "devise": "EUR",
+  "niche": "Baby & Parenting",
+  "passe": "site : Baby & Parenting 0 ad (créées du 15/08 au 30/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 3,
+   "creation": "2026-08-25",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    16,
+    15,
+    4,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T22:45:06+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "shopcradlee.com",
+  "produit": "Cradlee Comfort Pillow",
+  "fiche": "https://shopcradlee.com/products/adjustable-washable-cotton-baby-nursing-arm-pillow",
+  "prix": 29.95,
+  "devise": "USD",
+  "niche": "Baby & Parenting",
+  "passe": "site : Baby & Parenting 0 ad (créées du 15/08 au 30/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-08-24",
+   "w1": "2026-08-24",
+   "visites": 0,
+   "courbe": [
+    4,
+    4,
+    1,
+    1,
+    1,
+    2,
+    1,
+    4,
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T22:45:06+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ergolune.fr",
+  "produit": "🧸 Coussin ergonomique pour enfant",
+  "fiche": "https://ergolune.fr/products/coussin-ergonomique-pour-enfant-confort-maintien-optimal",
+  "prix": 39.9,
+  "devise": "EUR",
+  "niche": "Baby & Parenting",
+  "passe": "site : Baby & Parenting 0 ad (créées du 15/08 au 30/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-08-24",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    5,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T22:45:06+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
