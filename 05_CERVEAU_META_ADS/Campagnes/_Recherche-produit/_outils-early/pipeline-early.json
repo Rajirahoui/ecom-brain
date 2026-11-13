@@ -58175,5 +58175,406 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T00:19:39+01:00",
   "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "trywonderkids.com",
+  "produit": "The WonderKids™ Talking Dino",
+  "fiche": "https://trywonderkids.com/products/wonderkids%E2%84%A2-interactive-learning-toy",
+  "prix": 64.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 17/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 3,
+   "creation": "2026-08-17",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    2,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:23:27+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "spookera.com",
+  "produit": "Spookera Rex Rider — Inflatable Ride-On T-Rex Costume for Kids",
+  "fiche": "https://spookera.com/products/spookera-rex-rider-inflatable-ride-on-t-rex-costume-for-kids",
+  "prix": 64.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 17/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-08-17",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    2,
+    1,
+    1,
+    3,
+    2,
+    2,
+    2,
+    2,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:23:27+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "gmpnre.myshopify.com",
+  "produit": "Retro Game Console | Up To 60,000 Pre‑Installed Classic Games, Plug & Play 4K HDMI Retro Gaming Box With 2 Wireless Controllers",
+  "fiche": "https://gmpnre.myshopify.com/products/retro-game-console-up-to-60-000-pre-installed-classic-games-plug-play-4k-hdmi-retro-gaming-box-with-2-wireless-controllers",
+  "prix": 44.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 17/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 3,
+   "creation": "2026-08-17",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    8,
+    0,
+    0,
+    6,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:23:27+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "boombrix.com",
+  "produit": "BoomBrix Speaker — Translucent",
+  "fiche": "https://boombrix.com/products/boombrix-speaker-translucent",
+  "prix": 29.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 17/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 3,
+   "creation": "2026-08-16",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    5,
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:23:27+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "replayarcade.shop",
+  "produit": "REPLAY ARCADE™ Replay Pocket",
+  "fiche": "https://replayarcade.shop/products/replay-arcade%E2%84%A2-replay-pocket",
+  "prix": 89.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 17/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-08-16",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    2,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:23:27+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "legacyplay.fr",
+  "produit": "+20 000 Jeux dans Votre Poche !",
+  "fiche": "https://legacyplay.fr/products/legacy-one-console-de-jeux-retro-portable",
+  "prix": 69.9,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 17/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 3,
+   "creation": "2026-08-16",
+   "w1": "2026-08-24",
+   "visites": 0,
+   "courbe": [
+    6,
+    2,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:23:27+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "onewishofficial.com",
+  "produit": "The One Wish Willow",
+  "fiche": "https://onewishofficial.com/products/the-one-wish-willow",
+  "prix": 13.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 17/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-08-16",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:23:27+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "amalierosen.com",
+  "produit": "Maelia | Skagen Mosaik",
+  "fiche": "https://amalierosen.com/products/maelia-skagen-mosaik",
+  "prix": 411.1,
+  "devise": "DKK",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 17/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 0,
+   "creation": "2026-08-16",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    6,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:23:27+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "infatecinema.com",
+  "produit": "InflataCinema — Backyard Cinema Pod",
+  "fiche": "https://infatecinema.com/products/nchofo",
+  "prix": 119.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 17/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-08-15",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    5,
+    3,
+    5,
+    6,
+    7,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:23:27+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kraba.hr",
+  "produit": "Magične vježbanke, set od 4 magične vježbanke za djecu",
+  "fiche": "https://kraba.hr/products/magicne-vjezbanke-set-od-4-magicne-vjezbanke-za-djecu",
+  "prix": 8.95,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 17/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-08-15",
+   "w1": "2026-08-10",
+   "visites": 93,
+   "courbe": [
+    10,
+    2,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:23:27+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "fitvibe-vip.myshopify.com",
+  "produit": "Badminton Fitness Rebounder",
+  "fiche": "https://fitvibe-vip.myshopify.com/products/badminton-fitness-rebounder",
+  "prix": 34.9,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 17/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-08-15",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:23:27+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "getprynto.com",
+  "produit": "Print Anything From Your Phone in Under 90 Seconds",
+  "fiche": "https://getprynto.com/products/print-anything-from-your-phone-in-under-90-seconds",
+  "prix": 119.95,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 17/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-08-15",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    14,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:23:27+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "yesslordd.myshopify.com",
+  "produit": "Bamboo Mug Tree Holder, Upgraded Screw Type 6 Hooks Coffee Mug Holders",
+  "fiche": "https://yesslordd.myshopify.com/products/bamboo-mug-tree-holder-upgraded-screw-type-6-hooks-coffee-mug-holders",
+  "prix": 1.09,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 17/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-08-15",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:23:27+01:00",
+  "par": "session principale (TT sans agent)"
  }
 ]
