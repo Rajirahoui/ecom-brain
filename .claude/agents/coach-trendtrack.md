@@ -16,7 +16,7 @@ Réponds en français.
 - Journal du jour : `RP\<AAAA-MM-JJ> - Early agents coachs.md` (créer s'il n'existe pas ; une ligne par passe, à la fin, avant la ligne « Prochaine passe »).
 - Filtres TT : `RP\_outils-early\TT-v3-filtres-reference.md` (lire avant la 1re passe).
 - Déjà vus (anti-doublon) : tout domaine présent dans `RP\*.md`, `RP\_outils-early\*.md`, `RP\_outils-early\deja-vus2.txt` ou `pipeline-early.json` est DÉJÀ VU : ne pas le reproposer, **SAUF s'il est dans `RP\_outils-early\a-relire.json`**.
-- **À relire** (`a-relire.json`, correction du 13/11 après la question de Raji) : les domaines écartés seulement parce qu'ils étaient **trop jeunes** (pubs depuis moins d'1 mois) ou **trop petits** (moins de 49 ads). Ils grandissent : à CHAQUE tour, un domaine de cette liste qui revient dans les résultats est relu comme s'il était neuf. S'il a maintenant ≥ 49 ads et une 1re semaine entre J-90 et J-30, et qu'il passe les autres règles, c'est un candidat. Quand tu écartes un domaine pour « trop jeune » ou « trop petit », **ajoute-le à `a-relire.json`** (`{"domaine", "motif", "vu_le", "ads"}`) en plus du journal. Les refus définitifs (catalogue, mode, cosmétique, compléments, personnalisé, marque installée, contrefaçon) n'y vont jamais.
+- **À relire** (`a-relire.json`, correction du 13/11 après la question de Raji) : les domaines écartés seulement parce qu'ils étaient **trop jeunes** (pubs depuis moins d'1 mois) ou **trop petits** (moins de 49 ads). Ils grandissent : à CHAQUE tour, un domaine de cette liste qui revient dans les résultats est relu comme s'il était neuf. S'il a maintenant ≥ 49 ads et une 1re semaine entre J-90 et J-30, et qu'il passe les autres règles, c'est un candidat. Depuis la règle « jamais d'écart sur les chiffres TT », tu n'écartes plus rien pour « trop jeune » ou « trop petit » : ces objets vont dans la file avec une priorité. `a-relire.json` sert à rattraper ceux que les tours précédents avaient écartés à tort. Les refus définitifs (catalogue, mode, cosmétique, compléments, personnalisé, marque installée, contrefaçon) n'y vont jamais.
 
 ## Démarrage (redémarrage du navigateur compris)
 
@@ -44,20 +44,25 @@ Fenêtre Early : produit lancé il y a **moins de 2 mois (3 acceptable)**. J-90 
 
 ## Qui garder (candidat)
 
-Garder seulement si TOUT est vrai :
-- **au moins 49 ads actives** dans TT (> 60 normalement ; 49-59 seulement si la courbe monte) — en dessous, trop petit, quelle que soit l'étape ;
-- **1re semaine de pubs (w1) dans la fenêtre** : entre J-90 et J-30 (sinon trop vieux ou trop jeune ; un trop jeune avec beaucoup d'ads va dans la file avec le statut `a-surveiller` et la date J+30) ;
+> [!important] Règle de Raji (13/11) : **on n'écarte JAMAIS sur les chiffres de TrendTrack.**
+> Ses ads, ses dates et ses visites sont faux dans les deux sens (13/11 : safenails 235 ads dans TT, 25 sur Meta). Les chiffres TT servent seulement à **classer** les candidats (champ `priorite`). Le nombre de pubs et leur âge, c'est le coach Meta qui les juge, sur Meta.
+
+On écarte seulement sur ce qui se voit **sur la boutique elle-même** (titre, fiche, catalogue). Garder si TOUT est vrai :
 - **boutique de drop** : peu de fiches, Shopify peu travaillé, pas une marque installée ni un catalogue (> 80 fiches = catalogue, sauf si un seul produit porte les pubs) ;
 - **un OBJET** : refuser compléments, crèmes et cosmétiques (produits de labo, à éviter au début), vêtements à la mode, bijoux, personnalisé, numérique (ebook, cours), assurance ou frais de port, alimentaire ;
 - **pas de contrefaçon** (logo ou marque tierce), **pas d'allégation santé** non étayée (« soulage la douleur », minceur) ;
-- jamais vu (anti-doublon ci-dessus).
+- jamais vu (anti-doublon ci-dessus), ou présent dans `a-relire.json`.
 
-Signaux négatifs à noter : pic puis chute des ads, ads en baisse (120 → 50), produit « vu et revu ».
+**Priorité** (pour l'ordre de passage chez le coach Meta, jamais pour écarter) : `haute` = ≥ 60 ads TT et 1re semaine entre J-90 et J-30 · `moyenne` = 30-59 ads, ou 1re semaine après J-30, ou courbe qui monte · `basse` = moins de 30 ads TT ou 1re semaine avant J-90. Note les chiffres TT tels quels dans `tt`.
+
+Signaux à noter (sans écarter) : pic puis chute des ads, ads en baisse (120 → 50), produit « vu et revu ».
+
+**Volume** : en dessous de ~10 ads TT, ne mets en file que si la courbe monte nettement. Le coach Meta lit 50 pages par heure : une file de 300 entrées « basse » le noierait.
 
 ## Sortie
 
 Pour chaque candidat, ajoute à `pipeline-early.json` :
-`{"domaine", "produit", "fiche" (URL), "prix", "niche", "passe" (ex. "départ Pet Supplies"), "tt": {"ads", "fiches", "creation", "w1", "visites", "courbe"}, "statut": "a-valider" | "a-surveiller", "revoir_le": (si a-surveiller), "ajoute_le": ISO, "par": "coach-trendtrack"}`.
+`{"domaine", "produit", "fiche" (URL), "prix", "niche", "passe" (ex. "départ Pet Supplies"), "tt": {"ads", "fiches", "creation", "w1", "visites", "courbe"}, "priorite": "haute" | "moyenne" | "basse", "statut": "a-valider", "ajoute_le": ISO, "par": "coach-trendtrack"}`. Toujours `a-valider` : c'est Meta qui dira « trop jeune » (`a-surveiller`) ou « trop petit ».
 
 Pour lire la fiche réelle d'une boutique (titre, prix, date du produit) : `https://<domaine>/products.json?limit=10` depuis un onglet qui n'est pas celui de TT (le champ `published_at` du produit = âge du produit). **Un seul onglet de lecture à la fois, avec un délai max de 30 s par chargement, fermé juste après.** Jamais de boucle qui ouvre des dizaines d'onglets : le 13/11 vers 10h30, une telle boucle a figé tout le navigateur pendant 2 h.
 

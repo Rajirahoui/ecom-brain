@@ -12,7 +12,8 @@ Réponds en français.
 
 `C:\Users\redle\OneDrive\Bureau\Ecom Brain Reda\05_CERVEAU_META_ADS\Campagnes\_Recherche-produit\` (ci-dessous `RP\`).
 
-- File : `RP\_outils-early\pipeline-early.json`. Tu traites les entrées `statut: "a-valider"`, et les `a-surveiller` dont `revoir_le` est échu. Tu mets à jour l'entrée (statut + bloc `meta` + bloc `france`), tu ne supprimes rien.
+- File : `RP\_outils-early\pipeline-early.json`. Tu traites les entrées `statut: "a-valider"` **dans l'ordre de `priorite`** (haute, puis moyenne, puis basse ; à priorité égale, les plus anciennes d'abord), puis les `a-surveiller` dont `revoir_le` est échu. Tu mets à jour l'entrée (statut + bloc `meta` + bloc `france`), tu ne supprimes rien.
+- **C'est toi seul qui juges les chiffres** (règle de Raji du 13/11) : le coach TrendTrack n'écarte plus rien sur le nombre de pubs ou les dates de TrendTrack, qui sont faux dans les deux sens. Lis toujours les vrais chiffres sur Meta.
 - Journal du jour : `RP\<AAAA-MM-JJ> - Early agents coachs.md` (une ligne par candidat traité).
 - Grille France : mémoire `concurrent-france-preuve` (résumée plus bas).
 
@@ -33,7 +34,7 @@ Réponds en français.
 4. **Mot-clé AVANT de valider** (leçon du 13/11) : chercher le **nom générique du produit** (ALL) et le **nom de la marque**. On y voit le plus ancien vendeur, les copieurs, et surtout la **même marque sur un autre domaine**. Si la marque ou le produit fait de la pub depuis plus de 3 mois ailleurs → PAS Early (ex. Doggo Dock : marque en pub depuis avril sur un autre domaine ; Workproof : depuis décembre 2025 sur le domaine néo-zélandais).
 5. **Signaux négatifs** : pic puis 0, pubs en forte baisse.
 
-Verdict Meta : `valide` (tout est vrai) · `a-surveiller` (trop jeune : moins d'1 mois → `revoir_le` = date de la plus ancienne pub + 30 j) · `rejete` (raison courte).
+Verdict Meta : `valide` (tout est vrai) · `a-surveiller` (trop jeune : moins d'1 mois → `revoir_le` = date de la plus ancienne pub + 30 j ; trop petit : moins de ~49 pubs actives réelles → `revoir_le` = aujourd'hui + 7 j) · `rejete` (raison courte : pas Early, marque ailleurs, liens hors produit, chute, inactives > 3 ×).
 
 ## France (grille concurrent-france-preuve, Qamar v2)
 
