@@ -44,11 +44,11 @@ Provisoire : **219.90 €** le lot de 2 (fournisseur 87.14 € × 2,5, arrondi �
 - Deux accoudoirs en métal noir pour poser les bras.
 - Une assise rembourrée de 42 cm de large et 37 cm de profondeur, et un repose-pieds rond.
 
-### Vérin à gaz et socle de 41 cm
+### Un tabouret de bar sur vérin à gaz et socle de 41 cm
 
 Un vérin à gaz noir sur un socle rond en métal de 41 cm, avec un anneau antidérapant dessous. Le fabricant annonce une charge maximale de 150 kg.
 
-### Un velours gris foncé, doux et sobre
+### Un tabouret de bar en velours gris foncé, doux et sobre
 
 Un velours gris foncé, matelassé en carrés, qui va avec une cuisine blanche, en bois ou en béton ciré. Pour l'entretien, une brosse douce suffit.
 

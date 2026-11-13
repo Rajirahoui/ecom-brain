@@ -4,6 +4,7 @@ Le user a constaté que la méthode des coachs dérive quand une seule session l
 2. coach-meta (.claude/agents/coach-meta.md) VALIDE sur la Bibliothèque Meta (âge, actives/inactives, liens, mot-clé produit + marque, France). 50 pages/h.
 3. coach-aliexpress (.claude/agents/coach-aliexpress.md) TROUVE le produit exact sur AliExpress (photos comparées). La marge, le user la vérifie lui-même.
 Depuis le 13/11 après-midi, UN NAVIGATEUR PAR AGENT : coach-trendtrack = playwright-meta (TrendTrack connecté), coach-meta = playwright-fb (sans compte Facebook, voulu), coach-aliexpress = playwright-ae (sans compte, voulu). Les 3 agents peuvent tourner EN MÊME TEMPS (un seul exemplaire de chaque à la fois).
+QUOTA TT : si le journal du jour indique un blocage TrendTrack (RATE_LIMITED) avec une heure de reprise, ne PAS relancer coach-trendtrack avant cette heure (13/11 : bloqué jusqu'à ~21h40). Le coach Meta et le coach AliExpress continuent, ils n'utilisent pas TrendTrack.
 À chaque passage du cron :
    - pour CHAQUE agent qui ne tourne pas : coach-trendtrack s'il reste des passes (reprendre à « Prochaine passe ») ; coach-meta s'il y a des « a-valider » ou des « a-surveiller » échus ; coach-aliexpress s'il y a des « valide » sans bloc ae ;
    - un agent qui tourne encore : ne pas le relancer ;

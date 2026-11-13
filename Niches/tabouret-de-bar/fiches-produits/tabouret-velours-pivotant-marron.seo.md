@@ -44,11 +44,11 @@ Provisoire : **219.90 €** le lot de 2 (fournisseur 85.94 € × 2,5, arrondi �
 - Une assise de 41 cm de large et 38 cm de profondeur.
 - Un repose-pieds rond pour ne pas avoir les jambes dans le vide.
 
-### Vérin à gaz et socle de 41 cm
+### Un tabouret de bar sur vérin à gaz et socle de 41 cm
 
 Le tabouret repose sur un vérin à gaz et un socle rond en métal noir de 41 cm de diamètre. Le fabricant annonce une charge maximale de 150 kg. L'assise pivote à 360° : on se tourne vers la cuisine ou vers la pièce sans reculer le tabouret.
 
-### Un velours marron au toucher doux
+### Un tabouret de bar en velours marron, doux au toucher
 
 Un tissu effet velours marron chocolat, matelassé en losanges sur le dossier et les accoudoirs. Le poil change de reflet selon le sens où on le caresse : c'est l'aspect normal du velours.
 

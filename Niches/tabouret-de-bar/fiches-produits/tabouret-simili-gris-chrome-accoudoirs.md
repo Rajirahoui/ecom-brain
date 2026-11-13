@@ -44,11 +44,11 @@ Provisoire : **209.90 €** le lot de 2 (fournisseur 82.74 € × 2,5, arrondi �
 - Deux accoudoirs en métal chromé, gainés de simili cuir, pour poser les bras pendant le repas.
 - Une assise rembourrée de 43 cm de large et 38 cm de profondeur, et un repose-pieds chromé.
 
-### Vérin à gaz et socle chromé de 41 cm
+### Un tabouret de bar sur vérin à gaz et socle chromé de 41 cm
 
 Un vérin à gaz chromé sur un socle rond de 41 cm, avec un anneau en caoutchouc dessous pour protéger le sol. Le fabricant annonce une charge maximale de 150 kg.
 
-### Un simili cuir gris qui se nettoie à l'éponge
+### Un tabouret de bar en simili cuir gris qui se nettoie à l'éponge
 
 Un simili cuir gris matelassé, avec des chromes brillants : un style net de bistrot moderne. Une éponge humide suffit pour une tache.
 

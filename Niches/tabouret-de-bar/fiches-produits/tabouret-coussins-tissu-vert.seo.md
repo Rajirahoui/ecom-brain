@@ -42,11 +42,11 @@ Provisoire : **229.90 €** le lot de 2 (fournisseur 89.40 € × 2,5, arrondi �
 
 La manette sous l'assise règle la hauteur de 63 à 85 cm grâce au vérin à gaz. Pour un îlot de 90 cm, placez l'assise vers 63 cm ; pour un bar de 110 cm, montez-la au maximum.
 
-### Vérin à gaz et socle de 36 cm
+### Un tabouret de bar sur vérin à gaz et socle de 36 cm
 
 Un vérin à gaz noir sur un socle rond en métal de 36 cm. Le fabricant annonce 300 livres, soit 136 kg.
 
-### Un vert sapin doux au toucher
+### Un tabouret de bar vert sapin, doux au toucher
 
 Un dossier ovale de 50 cm de large, tenu par un arceau en métal noir, et une assise de 48 × 40 cm. Le tissu vert sapin, doux au toucher, apporte une touche végétale à une cuisine blanche ou en bois. Pas d'accoudoirs ; le dossier, bas, tient le bas du dos.
 

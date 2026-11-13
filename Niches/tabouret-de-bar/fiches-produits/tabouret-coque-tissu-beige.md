@@ -38,17 +38,17 @@ Provisoire : **209.90 €** le lot de 2 (fournisseur 80.84 € × 2,5, arrondi �
 
 **Un tabouret de bar beige à dossier coquille, qui suit la hauteur de votre plan.** La manette sous l'assise règle la hauteur de 63 à 85 cm grâce au vérin à gaz : chacun sa hauteur, autour d'un îlot central de 90 cm comme d'un bar de 110 cm.
 
-### Une coque en tissu qui enveloppe le dos
+### Un tabouret de bar à coque en tissu qui enveloppe le dos
 
 - Un dossier en coquille de 45 cm de large et 37 cm de haut, matelassé de nervures verticales.
 - Une assise de 49 cm de large, rembourrée de mousse.
 - Un repose-pieds rond pour ne pas avoir les jambes dans le vide.
 
-### Vérin à gaz et socle de 41,5 cm
+### Un tabouret de bar sur vérin à gaz et socle de 41,5 cm
 
 Un vérin à gaz noir mat sur un socle rond en métal de 41,5 cm. Le fabricant annonce une charge maximale de 120 kg.
 
-### Un beige doux et lumineux
+### Un tabouret de bar beige, doux et lumineux
 
 Un tissu beige doux au toucher, qui éclaire une cuisine blanche comme une cuisine en bois. Un tissu clair marque plus vite qu'un simili : à garder en tête si les enfants y prennent le goûter tous les jours.
 

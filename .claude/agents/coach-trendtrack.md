@@ -46,6 +46,11 @@ Depuis le 13/11, chaque coach a son navigateur : **coach-trendtrack = `playwrigh
 - chaque niche, PUIS sans niche.
 Chaque combinaison qui sort des boutiques jamais vues mérite d'être poussée plus loin (tranches voisines, autres tris).
 
+**QUOTA TrendTrack (13/11 vers 14h20)** : après ~150 recherches en une heure (plus les tours du matin), TT a bloqué toutes les recherches (`RATE_LIMITED`, `retry-after` ≈ 25 000 s, environ 7 h). Règles :
+- **60 recherches au maximum par niche**, avec 1 à 2 s entre deux ;
+- pas de requêtes « juste pour compter » : lire le total sur la 1re page ;
+- au premier `RATE_LIMITED` : ARRÊTER toute recherche TT, écrire dans le journal l'heure de reprise (`retry-after`), finir ce qui peut se faire sans TT, rendre le rapport.
+
 ## La méthode des coachs (013) — dans cet ordre, NICHE PAR NICHE
 
 Ordre des niches : Pet Supplies, Baby & Parenting, Toys & Games, Home & Garden, Sports & Outdoors, Automotive, Electronics & Tech, Travel & Luggage, Arts & Hobbies, Gifts & Events, puis **SANS niche** (obligatoire : beaucoup de produits sont mal classés).

@@ -44,11 +44,11 @@ Provisoire : **249.90 €** le lot de 2 (fournisseur 96.09 € × 2,5, arrondi �
 - Un dossier enveloppant de 37 cm, dont les côtés descendent jusqu'à l'assise.
 - Un repose-pieds de 29 cm de large pour poser les pieds pendant le repas.
 
-### Vérin à gaz et socle de 41 cm
+### Un tabouret de bar sur vérin à gaz et socle de 41 cm
 
 Un vérin à gaz noir mat sur un socle rond en métal de 41 cm. Le fabricant annonce une charge maximale de 150 kg.
 
-### Un velours bleu aux coutures géométriques
+### Un tabouret de bar en velours bleu aux coutures géométriques
 
 Un velours bleu profond, piqué de coutures en losanges et en triangles qui dessinent le dossier et l'assise. Le poil change de reflet selon la lumière : c'est l'aspect normal du velours. Pour l'entretien, une brosse douce suffit.
 

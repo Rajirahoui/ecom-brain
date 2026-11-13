@@ -44,11 +44,11 @@ Provisoire : **189.90 €** le lot de 2 (fournisseur 72.16 € × 2,5, arrondi �
 - Une assise de 44 cm de large et 37 cm de profondeur, matelassée elle aussi.
 - Un repose-pieds rond et chromé.
 
-### Vérin à gaz et socle chromé de 39 cm
+### Un tabouret de bar sur vérin à gaz et socle chromé de 39 cm
 
 Un vérin à gaz chromé sur un large socle rond de 39 cm, avec un anneau en caoutchouc dessous pour qu'il ne glisse pas sur le sol. Le fabricant annonce une charge maximale de 150 kg.
 
-### Un tissu effet lin gris clair
+### Un tabouret de bar en tissu effet lin gris clair
 
 Un tissu effet lin à la trame bien visible, d'un gris clair neutre qui va avec une cuisine blanche comme avec une cuisine en bois. Pas d'accoudoirs : le tabouret se glisse facilement le long de l'îlot.
 

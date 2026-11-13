@@ -44,11 +44,11 @@ Provisoire : **199.90 €** le lot de 2 (fournisseur 76.78 € × 2,5, arrondi �
 - Une assise rembourrée de 47 cm de large et 38 cm de profondeur.
 - Un repose-pieds rond en métal noir pour ne pas avoir les jambes dans le vide.
 
-### Vérin à gaz de classe 2 et socle de 39 cm
+### Un tabouret de bar sur vérin à gaz de classe 2 et socle de 39 cm
 
 Un vérin à gaz de classe 2 sur un socle rond en métal noir de 39 cm, avec un anneau antidérapant dessous pour protéger le sol. Le fabricant annonce une charge maximale de 150 kg.
 
-### Un velours vert bouteille, matelassé en losanges
+### Un tabouret de bar en velours vert bouteille, matelassé en losanges
 
 Un velours doux, piqué en losanges à l'intérieur du dossier, avec un piètement noir mat : il donne du caractère à une cuisine blanche, en bois ou en béton ciré. Pour l'entretien, une brosse douce suffit.
 

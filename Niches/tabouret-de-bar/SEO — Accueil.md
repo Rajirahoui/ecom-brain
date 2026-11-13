@@ -95,7 +95,7 @@ Seuls les libellés changent : un mot de plus dans le lien dit à Google ce que 
 ### 2.5 Nos coups de cœur
 
 - **[H2]** Nos tabourets de bar coups de cœur
-- **[texte]** *(chapeau sous les onglets)* Velours, simili cuir ou tissu, **réglables par vérin à gaz** ou à hauteur fixe : chaque tabouret de bar de la sélection affiche sa **hauteur d'assise** et le plan qui lui convient, au centimètre.
+- Pas de texte sous le H2 : des produits suivent (règle de Raji du 13/11).
 - Les cartes produit restent provisoires et bloquantes avant la mise en ligne.
 
 ### 2.6 Quelle hauteur choisir *(refait le 13/11 : image + texte, plus de pastilles ; ancre `#hauteurs`)*
@@ -120,8 +120,8 @@ Seuls les libellés changent : un mot de plus dans le lien dit à Google ce que 
 
 ### 2.8 Trouvez votre style
 
-- **[H2]** Un tabouret haut pour chaque style de cuisine
-- **[texte]** *(chapeau)* Le **tabouret haut** donne le ton de la pièce : un piètement en métal noir pour l'esprit industriel, du bois clair pour le scandinave, du **velours** pour une cuisine plus chaleureuse. Choisissez le style, puis vérifiez la hauteur d'assise.
+- **[H2]** Un tabouret de bar pour chaque style de cuisine
+- Pas de texte sous le H2 : des tuiles suivent (règle de Raji du 13/11).
 - 4 H3 sur les tuiles : Tabouret de bar industriel · scandinave · en bois · en velours.
 
 ### 2.9 Le guide des hauteurs *(refait le 13/11 : image + vrai texte, bouton gardé)*
@@ -141,7 +141,7 @@ Seuls les libellés changent : un mot de plus dans le lien dit à Google ce que 
 ### 2.10 Notre promesse
 
 - Sur-titre **[texte]** : Notre promesse
-- **[H2]** Des tabourets hauts chiffrés au centimètre
+- **[H2]** Des tabourets de bar chiffrés au centimètre
 - **[texte]** Avant de choisir nos modèles, nous avons lu près de 3 000 avis d'acheteurs de tabourets de bar. Les mêmes regrets reviennent : une hauteur d'assise fausse sur la fiche, un vérin qui descend tout seul, une assise où l'on glisse. Alors chaque fiche donne **la hauteur d'assise, la hauteur totale, la profondeur d'assise et le plan conseillé**, en centimètres.
 - Le paragraphe « [Ton histoire…] » est **retiré du site** (demande de Raji du 13/11).
 - Bouton « Qui sommes-nous ? » passé en noir.
@@ -204,40 +204,35 @@ Environ 600 mots dans ce bloc, titres compris. Tous les chiffres viennent des 10
 
 - **Sans Hn**, inchangées.
 
-## 3. La hiérarchie complète, d'un coup d'œil
+## 3. La hiérarchie complète, d'un coup d'œil *(en ligne, relevée le 13/11)*
+
+Règle de Raji : « tabouret de bar » dans **chaque** Hn, H1 à H4. Tous les titres ci-dessous la respectent.
 
 ```
 H1  Tabourets de bar à la bonne hauteur
   H2  Des tabourets de bar pour votre îlot central
   H2  Nos tabourets de bar coups de cœur
   H2  Quelle hauteur de tabouret de bar choisir ?
-    H3  Tabouret de bar 75-80 cm
-    H3  Tabouret de bar 65 cm
-    H3  Tabouret de bar réglable
-    H3  Tabouret de bar avec dossier
-  H2  Un tabouret haut pour chaque style de cuisine
-    H3  Tabouret de bar industriel
-    H3  Tabouret de bar scandinave
-    H3  Tabouret de bar en bois
-    H3  Tabouret de bar en velours
+    H3  Tabouret de bar 75-80 cm · Tabouret de bar 65 cm · Tabouret de bar réglable · Tabouret de bar avec dossier
+  H2  Un tabouret de bar pour chaque style de cuisine
+    H3  Tabouret de bar industriel · scandinave · en bois · en velours
   H2  Le guide des hauteurs de tabouret de bar
-  H2  Des tabourets hauts chiffrés au centimètre
+  H2  Des tabourets de bar chiffrés au centimètre
   H2  Vos questions sur les tabourets de bar
   H2  Chaise ou tabouret de bar : comment bien choisir
-    H3  La hauteur d'assise selon votre plan de travail
-      H4  Plan de travail ou îlot de 90 cm
-      H4  Bar ou îlot haut de 105 à 110 cm
-      H4  Plusieurs hauteurs à la maison
-    H3  Dossier, assise et repose-pieds : le confort pour manger midi et soir
-    H3  Velours, simili cuir, tissu ou bois : le revêtement
+    H3  La hauteur d'un tabouret de bar selon votre plan de travail
+      H4  Tabouret de bar pour un plan de travail de 90 cm
+      H4  Tabouret de bar pour un bar de 105 à 110 cm
+      H4  Un tabouret de bar réglable pour toute la famille
+    H3  Un tabouret de bar confortable pour manger midi et soir
+    H3  Quel revêtement pour un tabouret de bar ?
     H3  Ce qui fait tenir un tabouret de bar
     H3  Combien mesure un tabouret de bar ?
 ```
 
 - 1 H1, 8 H2, 13 H3, 3 H4. Aucun Hn dans l'en-tête, le pied de page, la réassurance ni la FAQ.
-- Chaque H2 contient « tabouret de bar », « tabourets de bar » ou « tabourets hauts ».
-- Un seul H2 commence par une formule avec deux-points, et il ne commence pas par le mot-clé.
-- Les H3 « styles » et « hauteurs » portent les mots-clés des collections visées, et pointent vers elles : la collection reste la page qui se positionne sur ce mot-clé, l'accueil lui passe la main.
+- Pas de texte d'explication sous les H2 suivis de produits (coups de cœur) ou de tuiles (styles).
+- Fiches produit, même règle : titres des sections du thème réécrits (« Quelle hauteur d'assise pour votre tabouret de bar ? », « Le bon tabouret de bar en 3 étapes », « Pourquoi choisir votre tabouret de bar chez nous », « Vos questions sur ce tabouret de bar », « D'autres tabourets de bar à découvrir »). Les H2 des 10 descriptions sont réécrits aussi, et `tb_produits.py` refuse désormais une fiche dont un titre n'a pas le mot-clé.
 
 ## 4. Contrôles
 

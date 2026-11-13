@@ -44,11 +44,11 @@ Provisoire : **199.90 €** le lot de 2 (fournisseur 79.73 € × 2,5, arrondi �
 - Une assise rembourrée de 42 cm de large et 35 cm de profondeur.
 - Un repose-pieds rond pour ne pas avoir les jambes dans le vide.
 
-### Vérin à gaz et socle de 41,5 cm
+### Un tabouret de bar sur vérin à gaz et socle de 41,5 cm
 
 Un vérin à gaz noir mat sur un socle rond en métal de 41,5 cm de diamètre.
 
-### Un simili cuir anthracite qui se nettoie à l'éponge
+### Un tabouret de bar en simili cuir anthracite qui se nettoie à l'éponge
 
 Un simili cuir anthracite au grain légèrement vieilli. Une éponge humide suffit pour une tache : pratique pour un tabouret sur lequel on mange tous les jours.
 

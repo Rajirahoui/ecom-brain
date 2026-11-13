@@ -44,11 +44,11 @@ Provisoire : **299.90 €** le lot de 2 (fournisseur 119.38 € × 2,5, arrondi 
 - Un dossier capitonné de 43 cm de large, qui tient le bas du dos pendant le repas.
 - Un repose-pieds rond, fixé aux quatre pieds.
 
-### Quatre pieds en acier et des patins
+### Un tabouret de bar sur quatre pieds en acier, avec patins
 
 Quatre pieds carrés en acier noir, reliés par le repose-pieds, avec des patins dessous pour ne pas rayer le sol. Le fabricant annonce une charge maximale de 150 kg.
 
-### Un simili cuir cognac qui se nettoie à l'éponge
+### Un tabouret de bar en simili cuir cognac qui se nettoie à l'éponge
 
 Un simili cuir marron cognac au grain légèrement vieilli, l'esprit bistrot sans l'entretien du cuir. Le fabricant le donne comme facile à nettoyer : une éponge humide suffit, même après un café renversé.
 
