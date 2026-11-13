@@ -26,6 +26,15 @@ Réponds en français.
 4. Témoin au début : `__metaTemoin()` (trybullseyeblower.com, ~600 pubs). S'il lit 0 pub alors qu'il en a : Meta bride → `__metaBridage()` (pause 2 h) et arrêter.
 5. **Interdits** : forger des appels internes à Meta (seulement le chargement normal des pages via `__metaCheck`) ; afficher des en-têtes ou des cookies ; forcer une vérification anti-robot ; toucher l'onglet 0 si c'est un onglet du user.
 
+## Tri rapide d'abord (la file peut compter des centaines de boutiques mono-produit)
+
+**1 page par boutique** : `{q:'<domaine>'}` (actives). Avec le résultat :
+- 0 pub active réelle → `a-surveiller`, `revoir_le` = aujourd'hui + 7 j ;
+- des pubs mais la plus ancienne a moins d'1 mois → `a-surveiller`, `revoir_le` = plus ancienne + 30 j ;
+- pubs vers autre chose que le produit (catalogue, accueil) → `rejete` ;
+- **au moins ~49 pubs actives ET au moins 1 de plus d'1 mois** → validation complète ci-dessous.
+Ainsi, 50 pages par heure = jusqu'à ~40 boutiques triées par heure, et la validation complète (5-8 pages) ne sert qu'aux vraies pistes.
+
 ## Validation d'un candidat (dans cet ordre)
 
 1. **Pubs actives du domaine** : nombre réel (> 60, 49-59 si la courbe monte), **liens vers CE produit** (pas un catalogue, pas l'accueil).

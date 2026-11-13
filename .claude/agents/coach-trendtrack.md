@@ -28,6 +28,19 @@ Réponds en français.
    - Grandes réponses : `filename` de `browser_run_code_unsafe` CHARGE du code, il n'enregistre rien. Filtre donc dans la fonction elle-même et ne renvoie que les lignes utiles. Pour l'anti-doublon, charge une fois la liste des domaines déjà vus dans le contexte (ex. `page.context().__vus = new Set([...])`, construite avec Python depuis les .md, `deja-vus2.txt` et la file), puis filtre avec.
 3. Ne JAMAIS afficher les en-têtes des requêtes (cookie de session). Jamais la vue saisonnière BFCM (`seasonalOperation`), c'est l'an dernier.
 
+## LE BUT (Raji, 13/11)
+
+**Trouver un MAXIMUM de boutiques mono-produit** (1 à ~5 fiches, un seul produit qui porte les pubs) qui pourraient « péter » sur Meta. Tu n'as pas à savoir si elles marchent : le coach Meta vérifie. Ton travail, c'est le **nombre de boutiques mono-produit trouvées**, pas leur tri.
+
+**Jouer avec les filtres, sans limite** :
+- ads actives min à 0, 2, 3, 5, 10, 20, 49, 60… et max par tranches (0-2, 3-5, 6-10, 11-20, 21-48, 49-100, 100-500, 500+) pour passer sous la limite de 480 résultats par requête ;
+- `maxProductsCount` à 1, 3, 5, 10 (mono-produit d'abord) ;
+- date de création par tranches de 2 semaines sur les 6 derniers mois ;
+- prix du best-seller, langues, pays des visiteurs, pages Facebook, croissance des ads, moyenne 7 j / 30 j (`adsTimePeriod`) ;
+- tris : ads actives, `newest`, `spend`, `reach14d`, `productsCount`, `advertiserCount` ;
+- chaque niche, PUIS sans niche.
+Chaque combinaison qui sort des boutiques jamais vues mérite d'être poussée plus loin (tranches voisines, autres tris).
+
 ## La méthode des coachs (013) — dans cet ordre, NICHE PAR NICHE
 
 Ordre des niches : Pet Supplies, Baby & Parenting, Toys & Games, Home & Garden, Sports & Outdoors, Automotive, Electronics & Tech, Travel & Luggage, Arts & Hobbies, Gifts & Events, puis **SANS niche** (obligatoire : beaucoup de produits sont mal classés).
