@@ -263,8 +263,8 @@ Généré par `_Scripts/tb_carrousel.py` depuis `fiches-produits/{f['slug']}.jso
 
 Contrôle : {c.get('controle', 'voir le journal de nuit du 13/11')}
 """, encoding="utf-8")
-    import shutil
-    shutil.rmtree(w, ignore_errors=True)  # prompts dans PROMPTS.md ; pas de doublons PNG dans le dépôt
+    # _travail/ est gardé tel quel (Raji, 2026-11-13 : aucune image ne disparaît sans sa demande).
+    # Les doublons PNG restent hors du dépôt grâce au .gitignore, pas par effacement.
     print(len(fichiers), "images rangées dans", d)
 
 

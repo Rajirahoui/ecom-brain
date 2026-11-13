@@ -34,6 +34,22 @@ def test_references_par_slide():
     assert r["07"] == ["01-cover-fond-blanc.png", "01.jpg"]
 
 
+def test_ranger_copie_sans_rien_effacer(tmp_path, monkeypatch):
+    # Raji, 2026-11-13 : aucune image ne disparaît sans qu'il l'ait demandé.
+    from PIL import Image
+    monkeypatch.setattr(tc, "CARR", tmp_path)
+    w = tmp_path / "s-v1" / "_travail"
+    w.mkdir(parents=True)
+    for n in tc.ORDRE:
+        Image.new("RGB", (8, 8), "white").save(w / f"{tc.NOMS[n]}.png")
+    Image.new("RGB", (8, 8), "red").save(w / "rejet-03-plan-trop-bas.png")
+    tc.ranger(F)
+    for n in tc.ORDRE:
+        assert (w / f"{tc.NOMS[n]}.png").exists()
+        assert (tmp_path / "s-v1" / f"{tc.NOMS[n]}.png").exists()
+    assert (w / "rejet-03-plan-trop-bas.png").exists()
+
+
 def test_vendu_a_l_unite_la_cover_montre_un_seul_tabouret():
     p1 = tc.prompts(dict(F, lot=1))["01"]
     assert "ONE single stool" in p1 and "Two stools side by side" not in p1

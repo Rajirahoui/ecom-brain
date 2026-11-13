@@ -53,3 +53,6 @@ Niches/*/videos/**/_retire-*/
 Niches/*/videos/**/morceaux/tmp/
 Niches/*/videos/**/morceaux/tmp-*/
 Niches/*/videos/**/png/
+# Carrousels tabouret : images de travail Codex gardées sur le disque, hors du dépôt (les finales sont dans le dossier du carrousel)
+Niches/*/assets/carrousels/*/_travail/*.png
+Niches/*/assets/carrousels/*/_travail/*.png.log
