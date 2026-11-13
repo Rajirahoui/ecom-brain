@@ -55,7 +55,10 @@ ACCUEIL = [
      ["/pages/politique-d-expedition", "/pages/contact", "/pages/politique-de-retour-et-remboursement"], False),
     ("13 Chez vous", "tb-chez-vous", "Chez vous (caché au lancement)", [], True),
     ("14 FAQ", "tb-faq", "Questions fréquentes", [], False),
-    ("15 Texte SEO", "tb-texte-seo", "Texte SEO", ["/collections/tabouret-de-bar-reglable"], False),
+    ("15 Texte SEO", "tb-texte-seo", "Texte SEO",
+     ["/collections/tabouret-de-bar-reglable", "/collections/tabouret-de-bar-reglable",
+      "/collections/tabouret-de-bar-avec-dossier", "/collections/tabouret-de-bar-velours",
+      "/collections/chaise-de-bar"], False),
     ("16 Barre", "tb-reassurance", "Barre de réassurance", [], False),
     ("17 Lettre", "tb-lettre", "Lettre d'information", [], False),
 ]
@@ -166,7 +169,7 @@ def faq_jsonld(frag: str) -> str:
         return " ".join(htmlmod.unescape(re.sub(r"<[^>]+>", "", x)).split())
 
     questions = []
-    for q, r in re.findall(r"<details[^>]*>\s*<summary>(.*?)</summary>\s*<p>(.*?)</p>\s*</details>", frag, re.S):
+    for q, r in re.findall(r"<details\b[^>]*>\s*<summary>(.*?)</summary>\s*<p>(.*?)</p>\s*</details>", frag, re.S):
         if "[" in r:
             continue
         questions.append({"@type": "Question", "name": propre(q),

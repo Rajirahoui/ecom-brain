@@ -26,6 +26,34 @@
       {{ 'tb-accueil.css' | asset_url | stylesheet_tag }}
     {%- endif -%}
     {{ 'tb-commun.css' | asset_url | stylesheet_tag }}
+    {%- if template.name == 'index' -%}
+      {%- comment -%} Données structurées de l'accueil (la FAQPage est émise par la section tb-faq). {%- endcomment -%}
+      {%- capture cible_recherche -%}{{ shop.url }}/search?q={search_term_string}{%- endcapture -%}
+      <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "Organization",
+              "name": {{ shop.name | json }},
+              "url": {{ shop.url | append: '/' | json }},
+              "email": "contact@le-tabouret-de-bar.com"
+              {%- if settings.logo != blank -%}, "logo": {{ settings.logo | image_url: width: 600 | prepend: 'https:' | json }}{%- endif %}
+            },
+            {
+              "@type": "WebSite",
+              "name": {{ shop.name | json }},
+              "url": {{ shop.url | append: '/' | json }},
+              "potentialAction": {
+                "@type": "SearchAction",
+                "target": {{ cible_recherche | json }},
+                "query-input": "required name=search_term_string"
+              }
+            }
+          ]
+        }
+      </script>
+    {%- endif -%}
     {{ content_for_header }}
   </head>
   <body class="tb tb-{{ template.name }}">

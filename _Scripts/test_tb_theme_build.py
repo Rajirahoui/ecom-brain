@@ -98,6 +98,13 @@ def test_layout_donnees_structurees_accueil():
     assert '"@type": "Organization"' in layout and '"@type": "WebSite"' in layout
 
 
+def test_layout_title_et_meta_de_l_accueil_depuis_les_metafields():
+    layout = tb.construire()["layout/tb.liquid"]
+    assert "shop.metafields.global.title_tag.value" in layout
+    assert "shop.metafields.global.description_tag.value" in layout
+    assert "<title>{{ titre_page }}" in layout and 'content="{{ description_page | escape }}"' in layout
+
+
 def test_construire_accueil_complet():
     f = tb.construire()
     index = json.loads(f["templates/index.json"])

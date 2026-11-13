@@ -73,10 +73,11 @@
 .tb .tuile img{width:100%;height:100%;object-fit:cover;aspect-ratio:1/1;transition:transform .5s}
 .tb .tuile:hover img{transform:scale(1.03)}
 .tb .tuile.grande{grid-row:span 2}
-.tb .tuile span{position:absolute;left:0;bottom:0;padding:18px 16px;color:var(--blanc);font-size:20px;font-weight:600;text-transform:uppercase;letter-spacing:1px;text-shadow:0 1px 8px rgba(0,0,0,.35)}
+.tb .tuile h3{margin:0;font:inherit}
+.tb .tuile span,.tb .tuile h3{position:absolute;left:0;bottom:0;padding:18px 16px;color:var(--blanc);font-size:20px;font-weight:600;text-transform:uppercase;letter-spacing:1px;text-shadow:0 1px 8px rgba(0,0,0,.35)}
 @media (max-width:767px){.tb .mosaique{grid-template-columns:1fr 1fr}
 .tb .tuile.grande{grid-column:span 2;grid-row:auto}
-.tb .tuile span{font-size:16px;padding:12px}}
+.tb .tuile span,.tb .tuile h3{font-size:16px;padding:12px}}
 .tb .room{display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:24px var(--g)}
 .tb .room .gauche{text-align:center;padding:0 40px}
 .tb .room .gauche .t-titre{margin:6px 0 28px}
@@ -131,6 +132,8 @@
 .tb .puces{display:flex;justify-content:space-around;flex-wrap:wrap;gap:12px;max-width:1300px;margin:0 auto}
 .tb .puces a{display:inline-flex;align-items:center;min-height:44px;padding:0 22px;border:1px solid var(--noir);border-radius:4px;font-size:12px;font-weight:600;background:var(--blanc)}
 .tb .puces a:hover{background:var(--noir);color:var(--blanc)}
+.tb .puces h3{margin:0;font:inherit}
+.tb .recherches .intro{margin:-10px auto 22px;max-width:640px}
 @media (max-width:767px){.tb .puces{flex-direction:column;align-items:center}}
 .tb .manif{display:flex;align-items:center;justify-content:center;gap:56px;padding:36px 20px;min-height:261px}
 .tb .tampon{width:190px;height:190px;flex:none}
@@ -209,6 +212,10 @@
 .tb .seo.ouvert .corps{max-height:none}
 .tb .seo.ouvert .corps::after{display:none}
 .tb .seo .corps a{text-decoration:underline}
+.tb .seo .corps{text-align:left}
+.tb .seo .corps p{margin-bottom:12px}
+.tb .seo .corps h3{font-size:20px;font-weight:600;margin:26px 0 8px}
+.tb .seo .corps h4{font-size:16px;font-weight:600;margin:16px 0 4px}
 .tb .seo button{margin-top:14px;font-weight:600;text-decoration:underline;min-height:44px}
 @media (max-width:767px){.tb .seo .h32{font-size:24px}}
 .tb .barre{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:center;height:150px;padding:0 50px;border-top:1px solid var(--trait)}

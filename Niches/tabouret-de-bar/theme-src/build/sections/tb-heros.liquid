@@ -1,8 +1,8 @@
 {%- comment -%} Héros (deux panneaux) — généré par _Scripts/tb_theme_build.py depuis accueil-v2.html. Le texte est celui de la maquette ; les photos se changent dans l'éditeur. {%- endcomment -%}
 <section class="heros">
-  <div class="pan">{%- if section.settings.img_1 != blank -%}{{ section.settings.img_1 | image_url: width: 1800 | image_tag: alt: "Trois tabourets de bar gris devant un îlot en pierre", loading: "lazy", fetchpriority: "high", widths: "400, 700, 1000, 1400, 1800" }}{%- else -%}<div class="tb-vide"></div>{%- endif -%}</div>
+  <div class="pan">{%- if section.settings.img_1 != blank -%}{{ section.settings.img_1 | image_url: width: 1800 | image_tag: alt: "Tabourets de bar gris devant un îlot central en pierre", loading: "lazy", fetchpriority: "high", widths: "400, 700, 1000, 1400, 1800" }}{%- else -%}<div class="tb-vide"></div>{%- endif -%}</div>
   <div class="pan pan-txt">
-    {%- if section.settings.img_2 != blank -%}{{ section.settings.img_2 | image_url: width: 1800 | image_tag: alt: "Deux tabourets de bar en bois et simili cuir camel", loading: "lazy", fetchpriority: "high", widths: "400, 700, 1000, 1400, 1800" }}{%- else -%}<div class="tb-vide"></div>{%- endif -%}
+    {%- if section.settings.img_2 != blank -%}{{ section.settings.img_2 | image_url: width: 1800 | image_tag: alt: "Chaise de bar avec dossier au comptoir d'une cuisine ouverte", loading: "lazy", fetchpriority: "high", widths: "400, 700, 1000, 1400, 1800" }}{%- else -%}<div class="tb-vide"></div>{%- endif -%}
     <div class="bloc">
       <span class="avis">Note des avis réels — vide au lancement</span>
       <h1>Tabourets de bar<span>à la bonne hauteur</span></h1>
@@ -19,12 +19,12 @@
     {
       "type": "image_picker",
       "id": "img_1",
-      "label": "Photo 1 — Trois tabourets de bar gris devant un îlot en pierre"
+      "label": "Photo 1 — Tabourets de bar gris devant un îlot central en pierre"
     },
     {
       "type": "image_picker",
       "id": "img_2",
-      "label": "Photo 2 — Deux tabourets de bar en bois et simili cuir camel"
+      "label": "Photo 2 — Chaise de bar avec dossier au comptoir d'une cuisine ouverte"
     }
   ],
   "presets": [
