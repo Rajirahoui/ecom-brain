@@ -3596,9 +3596,23 @@
       ]
     },
     "priorite": "basse",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "revoir_le": "2026-11-20",
+    "meta": {
+      "actives": 3,
+      "plus_1_mois": 2,
+      "couleur": "orange",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-09-26",
+      "liens_ok": true,
+      "liens": "3 vers la fiche gel-motorcycle-cushion-seat (page Herdgy.com)",
+      "note": "trop petit : 3 actives (2 de plus d'1 mois)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=herdgy.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    }
   },
   {
     "domaine": "novapaw.co.uk",
@@ -3621,9 +3635,22 @@
       ]
     },
     "priorite": "basse",
-    "statut": "a-valider",
+    "statut": "rejete",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "raison": "liens vers l'accueil : 3 pubs vers novapaw.co.uk/ (03/10-13/10)",
+    "meta": {
+      "actives": 3,
+      "plus_1_mois": 3,
+      "couleur": "orange",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-10-03",
+      "liens_ok": false,
+      "liens": "3 vers l'accueil novapaw.co.uk/ (page Novapaw)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=novapaw.co.uk",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    }
   },
   {
     "domaine": "africmall.com",
@@ -3646,9 +3673,20 @@
       ]
     },
     "priorite": "basse",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:16:21+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "revoir_le": "2026-11-20",
+    "meta": {
+      "actives": 0,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "liens_ok": null,
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=africmall.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    }
   },
   {
     "domaine": "pfotenruhe-shop.de",
@@ -3672,9 +3710,20 @@
       ]
     },
     "priorite": "basse",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:16:21+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "revoir_le": "2026-11-20",
+    "meta": {
+      "actives": 0,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "liens_ok": null,
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=pfotenruhe-shop.de",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    }
   },
   {
     "domaine": "vovena.se",
@@ -3701,9 +3750,21 @@
       ]
     },
     "priorite": "basse",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:16:21+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "revoir_le": "2026-11-20",
+    "meta": {
+      "actives": 0,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "liens_ok": null,
+      "note": "compteur 2 : 1 seule pub lue, d'un autre annonceur (Editora Sagrada Família) ; 0 pub Vovena",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=vovena.se",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    }
   },
   {
     "domaine": "venzita.com",
