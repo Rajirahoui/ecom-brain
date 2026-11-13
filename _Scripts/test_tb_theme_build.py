@@ -61,15 +61,16 @@ def test_accueil_hierarchie_seo():
         "Des tabourets de bar pour votre îlot central",
         "Nos tabourets de bar coups de cœur",
         "Quelle hauteur de tabouret de bar choisir ?",
-        "Un tabouret haut pour chaque style de cuisine",
+        "Un tabouret de bar pour chaque style de cuisine",
         "Le guide des hauteurs de tabouret de bar",
-        "Des tabourets hauts chiffrés au centimètre",
+        "Des tabourets de bar chiffrés au centimètre",
         "Vos questions sur les tabourets de bar",
         "Chaise ou tabouret de bar : comment bien choisir",
     ]
     assert len([1 for n, _, _ in hn if n == "h3"]) == 13
     assert [t for n, t, _ in hn if n == "h4"] == [
-        "Plan de travail ou îlot de 90 cm", "Bar ou îlot haut de 105 à 110 cm", "Plusieurs hauteurs à la maison"]
+        "Tabouret de bar pour un plan de travail de 90 cm", "Tabouret de bar pour un bar de 105 à 110 cm",
+        "Un tabouret de bar réglable pour toute la famille"]
     assert not [1 for n, _, _ in hn if n in ("h5", "h6")]
     sans_hn = {"tb-zen", "tb-reassurance", "tb-lettre", "tb-phrase", "tb-manifeste", "tb-mosaique"}
     assert not [s for _, _, s in hn if s in sans_hn]
@@ -118,12 +119,13 @@ def test_accueil_assez_de_strong_et_chapeaux():
     index = json.loads(f["templates/index.json"])
     total = sum(f[f"sections/{index['sections'][c]['type']}.liquid"].count("<strong>") for c in index["order"]
                 if not index["sections"][c].get("disabled"))
-    assert total >= 35, total
+    assert total >= 30, total
     ilot, n = _corps(f, "tb-ilot")
     assert "etoiles" not in ilot and "pc-avis" not in ilot and 'class="pc"' not in ilot
     assert ilot.count("<strong>") >= 4 and n >= 70 and "btn btn-noir" in ilot, n
+    # règle de Raji (13/11) : pas de texte d'explication sous un H2 suivi de produits ou de tuiles
     for nom in ("tb-coups-de-coeur", "tb-styles"):
-        assert 'class="chapeau' in f[f"sections/{nom}.liquid"] and "<strong>" in f[f"sections/{nom}.liquid"], nom
+        assert 'class="chapeau' not in f[f"sections/{nom}.liquid"], nom
     assert "[Ton histoire" not in f["sections/tb-promesse.liquid"]
 
 
@@ -178,3 +180,11 @@ def test_construire_accueil_complet():
     assert "<img" not in f["sections/tb-heros.liquid"]
     assert "{%- form 'customer'" in f["sections/tb-lettre.liquid"]
     assert ".tb .entete" in f["assets/tb-accueil.css"]
+
+
+def test_chaque_hn_de_l_accueil_contient_tabouret_de_bar():
+    """Règle de Raji (13/11) : « tabouret de bar » dans TOUS les Hn, H1 à H4 ; il peut être coupé (« tabourets hauts de bar »)."""
+    import re
+    _, hn = _hn_accueil()
+    sans = [(n, t) for n, t, _ in hn if not re.search(r"tabourets?\b(?:\s+[\wéèêà'-]+){0,2}\s+de\s+bar", t, re.I)]
+    assert not sans, sans
