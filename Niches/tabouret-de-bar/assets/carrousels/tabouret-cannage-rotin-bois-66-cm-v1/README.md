@@ -1,0 +1,32 @@
+---
+type: carrousel
+niche: "Tabouret de bar"
+produit: "Tabouret de bar à dossier en cannage, pieds en bois, 66 cm — lot de 2"
+fournisseur: "Temu 605638771992879"
+created: 2026-11-13
+statut: brouillon
+---
+
+# Carrousel — Tabouret de bar à dossier en cannage, pieds en bois, 66 cm — lot de 2
+
+Schéma des carrousels retenus (règles de Raji du 2026-11-12) :
+- slide 2 de dos, en trois-quarts arrière ;
+- pas de slide pivot ;
+- cotes en chiffres seuls ;
+- dernière slide : carte de Chirine D. avec « Avis sur le tabouret en velours marron ».
+
+Généré par `_Scripts/tb_carrousel.py` depuis `fiches-produits/tabouret-cannage-rotin-bois-66-cm.json`. Chaque image a été ouverte et relue avant rangement.
+
+**Sources :** `refs/temu-605638771992879/`. Cotes : `galerie/04.jpg`. Cotes du fournisseur, non mesurées.
+
+| # | Fichier |
+|---|---|
+| 1 | `01-cover-fond-blanc.png` |
+| 2 | `02-ilot-matin.png` |
+| 3 | `03-hauteur.png` |
+| 4 | `04-macro-matiere.png` |
+| 5 | `05-tenue.png` |
+| 6 | `07-confort.png` |
+| 7 | `10-cotes.png` |
+
+Contrôle : voir le journal de nuit du 13/11

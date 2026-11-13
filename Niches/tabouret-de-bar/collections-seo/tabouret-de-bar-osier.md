@@ -1,0 +1,22 @@
+---
+seo_titre: "Tabouret de bar en osier et cannage | Le Tabouret de Bar"
+seo_description: "Adoptez un tabouret de bar en osier : dossier tressé sur bois clair et lin, ou cannage sur cadre noyer, 66 à 67 cm d'assise pour un îlot standard."
+intro: "Le **tabouret de bar en osier** apporte à la cuisine l'**esprit campagne** et la douceur d'une vannerie. Dossier tressé sur bois clair et lin, ou cannage sur cadre noyer, à 66 et 67 cm d'assise."
+bouton: "Tout savoir sur le tabouret de bar en osier"
+---
+
+## Le tabouret de bar en osier, une vannerie pour l'îlot
+
+La **vannerie** compte parmi les plus vieux savoir-faire du monde : des tiges de **saule** tressées autour d'un cadre. Sur un tabouret de bar en osier, le tressage dessine le dossier et allège l'ensemble ; la **teinte blonde** du saule, puis sa patine au fil des années, apportent une note bohème à une cuisine de ville comme à une maison de bord de mer. C'est une matière naturelle, légère, qui se répare.
+
+### Pourquoi faire tremper l'osier d'un tabouret de bar ?
+
+Pour lui rendre sa souplesse. Sec, l'osier casse dès qu'on le plie ; trempé de quelques heures à quelques jours selon son épaisseur, il redevient souple et se tresse sans se rompre. C'est ce qui permet au vannier de le travailler, et à vous de réparer un brin cassé : on humidifie la zone, on glisse un brin neuf, on laisse sécher.
+
+### Comment retaper un tabouret de bar en osier ?
+
+Commencez par un dépoussiérage à la brosse, puis lavez à l'eau tiède savonneuse et laissez sécher à l'ombre. Recollez les brins qui dépassent avec une colle à bois, après les avoir assouplis à l'éponge humide. Pour raviver la teinte, une huile de lin diluée suffit ; pour un aspect neuf, une lasure incolore. Un **coussin** sur l'assise protège ensuite le tressage du frottement.
+
+### Osier ou rotin pour un tabouret de bar de cuisine ?
+
+Le rotin, plus épais, supporte mieux les chocs d'un usage intensif ; l'osier, plus fin et plus brut d'aspect, convient aux cuisines où l'on s'assoit le temps d'un café. Dans les deux cas, gardez les tabourets loin de l'évier et de la plaque de cuisson. Pour un effet invisible, voyez nos [tabourets de bar transparents](/collections/tabouret-de-bar-transparent) ; pour la fibre de palmier, nos [tabourets de bar en rotin](/collections/tabouret-de-bar-rotin).
