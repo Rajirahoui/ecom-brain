@@ -1,0 +1,94 @@
+{
+  "plateforme": "temu",
+  "id": "601099656543817",
+  "titre": "2pcs Modern Bar Stool, Swivelling, with Backrest, Height Adjustable, Faux Leather",
+  "prix": "101,17€",
+  "vendus": 379,
+  "vendeur": null,
+  "specs": [
+    {
+      "nom": "Material",
+      "valeurs": [
+        "Faux leather"
+      ]
+    },
+    {
+      "nom": "Item Shape",
+      "valeurs": [
+        "Other"
+      ]
+    },
+    {
+      "nom": "Barstool Features",
+      "valeurs": [
+        "Swivel-feature"
+      ]
+    },
+    {
+      "nom": "Frame Material",
+      "valeurs": [
+        "Metal"
+      ]
+    },
+    {
+      "nom": "Style",
+      "valeurs": [
+        "Modern"
+      ]
+    },
+    {
+      "nom": "Power Supply",
+      "valeurs": [
+        "Use Without Electricity"
+      ]
+    },
+    {
+      "nom": "Contain Wooden Materials",
+      "valeurs": [
+        "No"
+      ]
+    },
+    {
+      "nom": "Assembled or not",
+      "valeurs": [
+        "Yes"
+      ]
+    },
+    {
+      "nom": "Gas Spring Level",
+      "valeurs": [
+        "Level 2"
+      ]
+    },
+    {
+      "nom": "Item ID",
+      "valeurs": [
+        "HD289989"
+      ]
+    },
+    {
+      "nom": "Origin",
+      "valeurs": [
+        "Guangdong, China"
+      ]
+    }
+  ],
+  "variantes": [
+    {
+      "specs": [
+        "Color: Dark Brown",
+        "Quantity: 2pcs"
+      ],
+      "prix": "101,17€",
+      "stock": 35,
+      "image": "https://img.kwcdn.com/product/fancy/49d8f107-8140-463c-acb8-c15990addbff.jpg"
+    }
+  ],
+  "url_source": "https://www.temu.com/fr-en/2pcs-modern-bar-stool-swivelling-with-backrest-height-adjustable-faux-leather-g-601099656543817.html",
+  "recupere_le": "2026-11-13",
+  "images": {
+    "galerie": 5,
+    "variantes": 1,
+    "description": 0
+  }
+}
