@@ -161,4 +161,5 @@ Velora surmatelas bambou ✅ preuve (douvea.com seul, 15 pubs depuis le 06/10) �
 - 02h55 — Passe C-29 « DELTA du départ » (`coach-depart-delta4.json`) : **0 nouvelle boutique** depuis 02h10 (TT ne réindexe presque plus la nuit).
 - 03h00 — Prix AliExpress relevés : polaire kangourou 22,39 € (N-1 → ×2,5-2,7), oreiller enfant 20,19 € (N-4 → ×2,3), tableau blanc électrostatique 4,99 € (N-8 → ×6), bague connectée 23,39 € (N-3 → ×2,6). Rapport provisoire mis à jour (N-8 ajouté, marges).
 - 03h05 — Prix AliExpress : couverture chauffante USB 31,99 € / châle chauffant 21,59 € (N-2 Kokoon 139 USD → ×4-6) ; baume cuir 3,49 € (N-7 Milim 39,95 USD → ×10). Rapport mis à jour.
+- 03h10 — France N-8 (tableau blanc électrostatique), 2e et 3e expressions : « tableau blanc statique » 0, « tableau effaçable » 3 pubs indirectes (jeu Bingmo, bonneidea) → ✅ France libre confirmée.
 Prochaine passe : DELTA du départ vers 04h00 ; vers 05h30 revérification des validés à 0 inactive (thekokoon.co, mynurvik.com, shopmilim.com, waykind.shop) + roambrewofficial.com ; rapport du matin final à 06h40.
