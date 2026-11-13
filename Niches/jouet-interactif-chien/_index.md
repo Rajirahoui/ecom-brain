@@ -49,4 +49,10 @@ tags: [ecom, niche]
   - Contrôle visuel fait par le domaine d'aperçu `shopifypreview.com` (il rend le thème publié). Captures 1440 et 390 px et planches comparées avec lekverk : `screenshots-lekverk/` (`comparaison-fiche-ordi.jpg`, `comparaison-accueil-ordi.jpg`, versions mobile).
   - Corrigé après le contrôle : texte noir sur noir du bandeau, accents du titre, icônes de paiement du pied, bouton des avis, carte produit en erreur Liquid.
 - 2026-11-13 (22h40) — Page Facebook Tildane : nouvelle photo de profil, les 3 blocs du logo sur fond blanc (`facebook/photo-profil-tildane-blocs.png`). Le nom « Tildane » est gardé, à la demande de Raji. La bio parle encore de jouets pour chien.
+- 2026-11-13 (23h30) — **GIF de la fiche refait avec Grok Imagine 1.5 (Kie)**, à la demande de Raji.
+  - Méthode : `lekverk/video/gif_grok.py`. Le GIF source est un montage de 9 plans. Les clés de début et de fin de chaque plan sont recolorées par Nano Banana Edit (Kie, peau des mains en brun), car le quota Codex était épuisé jusqu'au 14/11 à 2h28. Un tirage Grok d'1 s par plan (720p, 1:1), puis le plan est recalé exactement sur ses clés.
+  - Résultat : `tdn-dessin-anime.webp`, au format d'origine (599 × 599, 50 images de 100 ms, en boucle). Il est mis sur la fiche à la place de l'image fixe. Contrôle : `lekverk/video/controle-original-vs-grok.jpg`.
+  - Coût : environ 146 crédits Kie (544 → 398), dont le test et les reprises.
+  - Clé Kie du PC : `~/.kie.env` (hors vault).
+  - Le produit est passé ACTIF le 13/11 à 22h13, par Raji depuis l'admin. Il n'est publié que sur la boutique en ligne, pas sur le canal Facebook.
 - Pas de BRIEF NICHE ni d'anti-doublon formel : c'est une base de travail demandée telle quelle, pas une passe du pipeline.

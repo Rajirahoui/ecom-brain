@@ -117,7 +117,7 @@ PRODUIT = template(
                   "l'enfant a envie d'essayer d'autres couleurs, d'autres lettres, d'autres idées.</p>"
                   "<p>L'ardoise sert aussi aux petits mots, au planning de la semaine ou à décorer la chambre. "
                   "Une fois l'idée terminée, on essuie et on recommence.</p>"),
-        'image': 'tdn-dessin.jpg', 'alt': "Main qui dessine une fleur et un soleil lumineux sur l'ardoise LED"})),
+        'image': 'tdn-dessin-anime.webp', 'alt': "Main qui dessine une fleur et un soleil lumineux sur l'ardoise LED"})),
     ('avantages', section('tdn-cartes', {'fond': 'beige', 'numeros': True, 'kicker': 'Un jeu créatif qui a du sens',
                                          'titre': 'Petites mains. Grandes idées.'}, [
         ('carte', {'titre': "Éveille l'envie de créer",

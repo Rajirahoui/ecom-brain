@@ -51297,5 +51297,762 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T23:24:33+01:00",
   "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tablygen.shop",
+  "produit": "Tablygen™ Game Table",
+  "fiche": "https://tablygen.shop/products/tablygen%E2%84%A2-game-table",
+  "prix": 219.95,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 03/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-10-03",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:29:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "novawink88.com",
+  "produit": "LumyDraw - Pizarra mágica de dibujo",
+  "fiche": "https://novawink88.com/products/pizarra-magica",
+  "prix": 29.99,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 03/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 2,
+   "fiches": 1,
+   "creation": "2026-10-03",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    3,
+    2
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:29:31+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "ardoise magique LED = même famille que l'ardoise lekverk (projet Tildane) : concurrent à noter"
+ },
+ {
+  "domaine": "memoiredavent.fr",
+  "produit": "Calendrier de l'Avent Squishy de Noël",
+  "fiche": "https://memoiredavent.fr/products/calendrier-de-l-avent-squishy-de-noel",
+  "prix": 29.99,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 03/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-10-03",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    3,
+    5,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:29:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "0k3s0n-1n.myshopify.com",
+  "produit": "Yenga Shots",
+  "fiche": "https://0k3s0n-1n.myshopify.com/products/yenga-shots",
+  "prix": 88900,
+  "devise": "COP",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 03/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-10-03",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    2,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:29:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "joyvera.store",
+  "produit": "Printzy™ Voice-to-Sticker AI Printer",
+  "fiche": "https://joyvera.store/products/printzy%E2%84%A2-voice-to-sticker-ai-printer",
+  "prix": 99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 03/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-10-03",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    3,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:29:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "toysplanets.com",
+  "produit": "Toys Planet Build™ – Jeu de construction magnétique géant, 24 panneaux",
+  "fiche": "https://toysplanets.com/products/toys-planet-build%E2%84%A2-jeu-de-construction-magnetique-geant-24-panneaux",
+  "prix": 77.77,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 03/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 2,
+   "fiches": 4,
+   "creation": "2026-10-03",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    5,
+    0,
+    0,
+    0,
+    1
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:29:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "scandivashop.se",
+  "produit": "Magic Trasor - Rengör med bara vatten",
+  "fiche": "https://scandivashop.se/products/magic-trasor",
+  "prix": 299,
+  "devise": "SEK",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 03/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 4,
+   "creation": "2026-10-03",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    6,
+    4,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:29:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "scandivanorge.com",
+  "produit": "Magic Kluter - Rengjør med bare vann",
+  "fiche": "https://scandivanorge.com/products/magic-trasor",
+  "prix": 598,
+  "devise": "NOK",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 03/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 4,
+   "creation": "2026-10-03",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    6,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:29:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "buycastri.store",
+  "produit": "Castri Bait Calendar",
+  "fiche": "https://buycastri.store/products/castri-bait-calendar",
+  "prix": 49.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 03/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 3,
+   "creation": "2026-10-02",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    12,
+    5,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:29:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "cozyloom.org",
+  "produit": "Ultra-Soft Heated Throw Blanket – 10 Heat Settings & Auto Shut-Off",
+  "fiche": "https://cozyloom.org/products/heated-blanket-twin-blanket-fast-heating-electric-blanket-soft-heated-throw-with-4-time-settings-10-heating-settings-warm-gifts-for-women-mom-grandma62-x-84-cow-print-white",
+  "prix": 68.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 03/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 2,
+   "fiches": 3,
+   "creation": "2026-10-02",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    2,
+    1,
+    1,
+    1,
+    2
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:29:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "zigtoys.com",
+  "produit": "AZAVEX™ - Magnetic STEM Construction Building Set",
+  "fiche": "https://zigtoys.com/products/childrens-magnetic-transforming",
+  "prix": 63.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 03/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 5,
+   "creation": "2026-10-02",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    15,
+    3,
+    1,
+    2,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:29:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "giftgrove.store",
+  "produit": "Bubble Cigarette Stress Relief Toy",
+  "fiche": "https://giftgrove.store/products/bubble-cigarette-stress-relief-toy",
+  "prix": 34.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 03/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-10-02",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    1,
+    2,
+    3,
+    3,
+    1,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:29:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "juegosdelmisterio.store",
+  "produit": "El juego misterioso",
+  "fiche": "https://juegosdelmisterio.store/products/el-juego-misterioso",
+  "prix": 14990,
+  "devise": "ARS",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 03/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 4,
+   "fiches": 1,
+   "creation": "2026-10-01",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    4,
+    4
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:29:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "knuddelfreunde.com",
+  "produit": "Gewichtskuscheltier Hund, 1 kg, 65 cm",
+  "fiche": "https://knuddelfreunde.com/products/hund",
+  "prix": 59.99,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 03/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 3,
+   "fiches": 5,
+   "creation": "2026-10-01",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    0,
+    0,
+    1
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:29:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "punchtempo.com",
+  "produit": "Máquina de Boxeo Musical PunchTempo™",
+  "fiche": "https://punchtempo.com/products/maquina-de-boxeo-musical-punchtempo",
+  "prix": 79.99,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 03/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-10-01",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    1,
+    2,
+    3,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:29:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "funmaluch.pl",
+  "produit": "Świeci jak ekran, uczy i bawi jak książka",
+  "fiche": "https://funmaluch.pl/products/led-tablica",
+  "prix": 127,
+  "devise": "PLN",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 03/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-10-01",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    10,
+    7,
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:29:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "cascanueztoys.com",
+  "produit": "Moto Eléctrica de Derrape 360° – Blanco",
+  "fiche": "https://cascanueztoys.com/products/carro-electrico-para-ninos-blanco",
+  "prix": 350000,
+  "devise": "COP",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 03/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 5,
+   "creation": "2026-10-01",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    2,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:29:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "plexyly.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 03/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-10-01",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    1,
+    1,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:29:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "alderandweft.co",
+  "produit": "Leveled Reading Sound Book for Kids 3+",
+  "fiche": "https://alderandweft.co/products/my-little-reader-leveled-reading-sound-book-for-kids-3",
+  "prix": 79.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 03/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 3,
+   "creation": "2026-10-01",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    6,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:29:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "zoomilab.es",
+  "produit": "Microscopio ZoomiLab con pantalla + Kit Explorador",
+  "fiche": "https://zoomilab.es/products/microscopio-zoomilab-con-pantalla-kit-explorador",
+  "prix": 47.99,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 03/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-30",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    4,
+    5,
+    3,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:29:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "wstfgz-yk.myshopify.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "ARS",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 03/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 3,
+   "creation": "2026-09-30",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    10,
+    1,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:29:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "vanikatda.shop",
+  "produit": "ADAPTADOR DE GRIFO PRO 4 EN 1",
+  "fiche": "https://vanikatda.shop/products/adaptador-de-grifo-pro-4-en-1",
+  "prix": 45,
+  "devise": "PEN",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 03/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 5,
+   "creation": "2026-09-30",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    1,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:29:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "noviq-online.com",
+  "produit": "NOVIQ® Pizarra Mágica con Luz LED 20x30 cm",
+  "fiche": "https://noviq-online.com/products/pizarra-magica-con-luz-led-20x30-cm",
+  "prix": 29.95,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 03/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 4,
+   "creation": "2026-09-30",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    4,
+    2,
+    0,
+    0
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:29:31+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "ardoise magique LED = même famille que l'ardoise lekverk (projet Tildane) : concurrent à noter"
+ },
+ {
+  "domaine": "boxpro.store",
+  "produit": "BOXPRO · Гэртээ хэрэглэх боксын төхөөрөмж (120–170 см өндрийн тохируулгатай)",
+  "fiche": "https://boxpro.store/products/boxpro-%D0%B3%D1%8D%D1%80%D1%82%D1%8D%D1%8D-%D1%85%D1%8D%D1%80%D1%8D%D0%B3%D0%BB%D1%8D%D1%85-%D0%B1%D0%BE%D0%BA%D1%81%D1%8B%D0%BD-%D1%82%D3%A9%D1%85%D3%A9%D3%A9%D1%80%D3%A9%D0%BC%D0%B6-120-170-%D1%81%D0%BC-%D3%A9%D0%BD%D0%B4%D1%80%D0%B8%D0%B9%D0%BD-%D1%82%D0%BE%D1%85%D0%B8%D1%80%D1%83%D1%83%D0%BB%D0%B3%D0%B0%D1%82%D0%B0%D0%B9",
+  "prix": 149900,
+  "devise": "MNT",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 03/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 5,
+   "fiches": 1,
+   "creation": "2026-09-30",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    4,
+    3,
+    5,
+    4,
+    5
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:29:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nubra.com.tr",
+  "produit": "Nubra LED Fenerli Şemsiye",
+  "fiche": "https://nubra.com.tr/products/nubra-led-fenerli-semsiye",
+  "prix": 999,
+  "devise": "TRY",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 03/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-30",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    5,
+    0,
+    5,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:29:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "omiseshop.us",
+  "produit": "Game rétro",
+  "fiche": "https://omiseshop.us/products/game-retro",
+  "prix": 29900,
+  "devise": "XOF",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 03/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-09-30",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    2,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:29:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "profeemmacompu.shop",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "ARS",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 03/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-30",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    2,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:29:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "hovershotgame.com",
+  "produit": "Hover Shot - Hovering Target Shooting Game",
+  "fiche": "https://hovershotgame.com/products/hover-shot-hovering-target-shooting-game",
+  "prix": 54.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 03/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 3,
+   "creation": "2026-09-30",
+   "w1": "2026-10-12",
+   "visites": 194,
+   "courbe": [
+    7,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:29:31+01:00",
+  "par": "session principale (TT sans agent)"
  }
 ]
