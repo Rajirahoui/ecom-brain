@@ -3247,9 +3247,20 @@
       ]
     },
     "priorite": "basse",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "revoir_le": "2026-11-20",
+    "meta": {
+      "actives": 0,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "liens_ok": null,
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=tryzovelle.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    }
   },
   {
     "domaine": "mancspajti.com",
@@ -3274,9 +3285,22 @@
       ]
     },
     "priorite": "basse",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "revoir_le": "2026-12-04",
+    "meta": {
+      "actives": 3,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-11-04",
+      "liens_ok": true,
+      "liens": "3 vers la fiche MancsPajti nettoyeur de pattes électrique (page MancsPajti)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=mancspajti.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    }
   },
   {
     "domaine": "ezerjo.store",
@@ -3298,9 +3322,20 @@
       ]
     },
     "priorite": "basse",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "revoir_le": "2026-11-20",
+    "meta": {
+      "actives": 0,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "liens_ok": null,
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=ezerjo.store",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    }
   },
   {
     "domaine": "thetailnco.com",
@@ -3327,9 +3362,20 @@
       ]
     },
     "priorite": "basse",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "revoir_le": "2026-11-20",
+    "meta": {
+      "actives": 0,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "liens_ok": null,
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=thetailnco.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    }
   },
   {
     "domaine": "vychajda.cz",
@@ -3350,9 +3396,22 @@
       ]
     },
     "priorite": "basse",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "revoir_le": "2026-12-03",
+    "meta": {
+      "actives": 3,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-11-03",
+      "liens_ok": true,
+      "liens": "3 vers la fiche cadre à empreinte de patte (page Vychajda)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=vychajda.cz",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    }
   },
   {
     "domaine": "deansy.myshopify.com",
@@ -3376,9 +3435,21 @@
       ]
     },
     "priorite": "basse",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "revoir_le": "2026-11-20",
+    "meta": {
+      "actives": 0,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "liens_ok": null,
+      "note": "domaine myshopify : 0 pub au nom du domaine",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=deansy.myshopify.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    }
   },
   {
     "domaine": "copilotpups.com",
@@ -3399,9 +3470,23 @@
       ]
     },
     "priorite": "basse",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "revoir_le": "2026-12-11",
+    "produit_pubs": "The Window Seat (siège auto de fenêtre pour chien, pas la gourde 3 en 1)",
+    "meta": {
+      "actives": 3,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-11-11",
+      "liens_ok": true,
+      "liens": "3 vers copilotpups.com/products/the-window-seat (page Copilotpupsofficial)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=copilotpups.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    }
   },
   {
     "domaine": "tiendaposta.com.ar",
@@ -3424,9 +3509,24 @@
       ]
     },
     "priorite": "basse",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "revoir_le": "2026-11-22",
+    "produit_pubs": "boutique qui teste 3 produits : sac de plage isotherme (3 pubs), ponceuse à griffes électrique (2), sac de transport (1)",
+    "meta": {
+      "actives": 6,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-10-23",
+      "liens_ok": null,
+      "liens": "3 bolso-de-playa-con-compartimento-termico, 2 molinillo-de-unas-electrico, 1 bolsa-transportadora (page Tienda Posta)",
+      "note": "pubs réparties sur 3 produits, 1 seule vers le produit TT",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=tiendaposta.com.ar",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    }
   },
   {
     "domaine": "nekoparis.shop",
@@ -3453,9 +3553,23 @@
       ]
     },
     "priorite": "basse",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "revoir_le": "2026-12-10",
+    "produit_pubs": "« circuit accordéon » (page d'annonce, pas le panier tressé) — à identifier",
+    "meta": {
+      "actives": 5,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-11-10",
+      "liens_ok": true,
+      "liens": "5 vers nekoparis.shop/pages/circuit-accordeon (page NekoParis)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=nekoparis.shop",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    }
   },
   {
     "domaine": "herdgy.com",
