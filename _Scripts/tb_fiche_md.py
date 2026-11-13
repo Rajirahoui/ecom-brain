@@ -28,6 +28,8 @@ def rendre(f: dict) -> str:
     carac = "\n".join(f"| {c.split('|')[0]} | {c.split('|')[1]} |" for c in f["caracteristiques"])
     faq = "\n".join(f"| {q.split('|')[0]} | {q.split('|')[1]} |" for q in f["faq"])
     alts = "\n".join(f"{i}. {a}" for i, a in enumerate(f["alts"], 1))
+    propres = "".join(f"
+- [ ] {x}" for x in f.get("a_valider", []))
     return f"""---
 type: fiche-produit
 niche: "Tabouret de bar"
@@ -86,7 +88,7 @@ Provisoire : **{f['prix_provisoire']:.2f} €** le lot de 2 (fournisseur {f['pri
 - [ ] Prix réel (étape 3).
 - [ ] Délai de livraison et frais de retour.
 - [ ] Cotes et charge mesurées sur un échantillon.
-- [ ] Provenance de l'avis de la slide 11 (Chirine D., tabouret velours) déclarée sur la fiche.
+- [ ] Provenance de l'avis de la slide 11 (Chirine D., tabouret velours) déclarée sur la fiche.{propres}
 """
 
 
