@@ -88,4 +88,6 @@ statut: en cours (nuit du 12 au 13/11)
   - ⏳🔥 **wildvineco.com** (maisons en bois pour papillons et colibris « Butterfly House », US) : **1 199 actives, toutes depuis le 24/10**, 0 inactive, 4+ pages « personas » (Lucille Adams, Zinnia Prescott…) + advertoriaux → énorme montée mais **moins d'1 mois** → **revue le 24/11** ; France « abri à papillons » 0, « nichoir » 51 (Birdfy, mangeoires connectées, apps) → France libre pour la maison à papillons.
   - ⏳ edensfern.com (antenne de jardin en cuivre « électroculture », AU) : 86 actives depuis le 22/10 → 22/11.
   - Vu aussi : OrthoBed (surmatelas en bambou, Argentine, 66 ads depuis le 26/10) = même produit que Velora → la tendance du surmatelas bambou se propage.
-Prochaine passe : DELTA du départ (≈ 02h00) ; d'ici là, onglet Produits trié « newest » (fiches publiées depuis le 14/08 dans des boutiques ≤ 10 fiches avec ≥ 60 ads boutique).
+### 13/11 ≈ 01h15 — Passe C-19 « niches EXCLUES × catalogues de 11 à 30 fiches » (≥ 60 ads, créées depuis le 14/08)
+- Relevé `early-travail/coach-exclues2.json` (117 boutiques), lecteur `early-travail/lire-exclues.py` : aucun objet (sèche-cheveux Airshot = beauté, catalogues roumains, jeux de couple, bibles) → rien.
+Prochaine passe : DELTA du départ des coachs (≈ 02h00, `delta-depart.py`) + niches EXCLUES en ouverture 1 (10-59 ads, ≤ 10 fiches) pour les objets cachés.
