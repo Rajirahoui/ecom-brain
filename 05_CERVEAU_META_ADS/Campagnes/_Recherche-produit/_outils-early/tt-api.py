@@ -70,7 +70,9 @@ def ligne(x):
     hist = [h.get('value') for h in (adv.get('history') or [])][-8:]
     return {'d': x.get('domain'), 'a': adv.get('activeAds'), 'tot': adv.get('totalAds'), 'p': cat.get('productsCount'),
             'cr': (x.get('createdAt') or '')[:10], 'v': tr.get('monthlyVisits'), 'cc': prof.get('countryCode'),
-            'cur': prof.get('currency'), 't': bs.get('title', ''), 'pr': bs.get('price'), 'courbe': hist}
+            'cur': prof.get('currency'), 't': bs.get('title', ''), 'pr': bs.get('price'), 'courbe': hist,
+            # ajout du 13/11 soir (coach-trendtrack) : best-seller brut (URL de la fiche) et historique daté complet (calcul de w1)
+            'bs': bs, 'hist': adv.get('history') or []}
 
 
 def cmd_shops(params_str, maxn, out):
