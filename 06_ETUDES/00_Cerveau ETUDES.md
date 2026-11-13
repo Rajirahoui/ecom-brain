@@ -73,13 +73,13 @@ Une matière n'est **jamais** liée à une autre. Pas de wikilink croisé entre 
 <!-- MATIERES:START -->
 | Matière | Dossier | Chapitres | Examen | Dernier dépôt |
 |---|---|---|---|---|
-| Distribution et e-commerce | `distribution-et-e-commerce/` | 5 | session de janvier | 2026-11-06 |
-| Statistiques pour marketeurs | `statistiques/` | 4 | janvier (Q1) | 2026-11-05 |
-| Introduction au droit | `droit/` | 4 | ⚠️ non daté | 2026-11-05 |
-| Anglais | `anglais/` | 7 | ⚠️ non daté · examen plus pratique (plusieurs notions en situation) · vidéo jeu de rôle à deux à rendre ⚠️ le 11/11 · test blanc de grammaire possible | 2026-11-05 |
+| Distribution et e-commerce | `distribution-et-e-commerce/` | 6 | session de janvier | 2026-11-13 |
+| Statistiques pour marketeurs | `statistiques/` | 5 | janvier (Q1) | 2026-11-13 |
+| Introduction au droit | `droit/` | 5 | ⚠️ non daté | 2026-11-13 |
+| Anglais | `anglais/` | 8 | ⚠️ non daté · examen plus pratique (plusieurs notions en situation) · vidéo jeu de rôle à deux à rendre ⚠️ le 11/11 · test blanc de grammaire possible | 2026-11-13 |
 | Marketing | `marketing/` | 9 | ⚠️ non daté · défense orale après la Toussaint | 2026-11-09 |
 | Techniques de communication en français | `francais/` | 2 | janvier — QCM sur PC + parcours guidé (30 %) · test 1 natures de mots | 2026-10-09 |
-| Néerlandais (Basis Nederlands) | `neerlandais/` | 7 | janvier (écrit) + oral au Q2 · phrase pays/langues et phrase *aan het* annoncées · une question avec « est-ce que » | 2026-11-06 |
+| Néerlandais (Basis Nederlands) | `neerlandais/` | 8 | janvier (écrit) + oral au Q2 · phrase pays/langues et phrase *aan het* annoncées · une question avec « est-ce que » · phrases avec complément de temps en tête (inversion, sans virgule) · anciens examens bientôt sur la plateforme | 2026-11-13 |
 | Expérience client | `experience-client/` | 4 | vidéo de groupe + défense orale du 8 au 17 déc. 2026 · QCM écrit annoncé (⚠️ date non donnée) · interview obligatoire à déposer le [2 nov.] | 2026-10-23 |
 | Actualité économique | `actualite-economique/` | 3 | écrit en janvier (⚠️ jour non donné) · rattrapage juin et août · dossier dette publique à rendre le mar. 03/11/2026 23:59 | 2026-10-23 |
 | Mathématiques pour marketeurs | `mathematiques/` | 1 | écrit par partie (Q1, Q2) — ⚠️ dates non données | 2026-10-01 |

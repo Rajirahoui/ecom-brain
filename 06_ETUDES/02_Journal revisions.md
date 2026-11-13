@@ -2,7 +2,7 @@
 type: journal
 title: Journal de révisions
 cerveau: ETUDES
-updated: 2026-11-09
+updated: 2026-11-13
 tags: [etudes, revisions]
 ---
 
@@ -58,6 +58,11 @@ tags: [etudes, revisions]
 | Anglais | 07 — Simple past ou past continuous (when / while) + situations au travail (background, unexpected event, consequence) | 2026-11-05 | 1 (J+1) | 2026-11-06 | à faire |
 | Distribution et e-commerce | 05 — Les canaux de distribution (2.2) : définition, choix des canaux, vente assistée, libre-service, vente automatique, grossistes, commerce ambulant, vente à domicile | 2026-11-06 | 1 (J+1) | 2026-11-07 | à faire |
 | Marketing | 09 — Analyse de marché : correction structure de l'offre du café · méthode en 4 étapes · correction du snacking salé 2016 | 2026-11-09 | 1 (J+1) | 2026-11-10 | à faire |
+| Néerlandais | 08 — Hoofdstuk 4 : la date (Oefenen 8, inversion, op / in / thuis / naar) et l'heure (kwart, half, over/voor, prépositions, binnen/over, p. 116-124) | 2026-11-13 | 1 (J+1) | 2026-11-14 | à faire |
+| Droit | 05 — Le testament · le mariage et les régimes matrimoniaux · le divorce | 2026-11-13 | 1 (J+1) | 2026-11-14 | à faire |
+| Anglais | 08 — Partager un logement : obligation, absence d'obligation, interdiction, conseil (must, have to, don't have to, mustn't, should) | 2026-11-13 | 1 (J+1) | 2026-11-14 | à faire |
+| Distribution et e-commerce | 06 — Le canal Internet (2.2, suite) : site en son nom, distributeur en ligne, marketplace et transfert de propriété, B2B/B2C/C2C, avantages de l'intermédiaire, application, commerce d'intention et de découverte, influenceur = promotion, tracking | 2026-11-13 | 1 (J+1) | 2026-11-14 | à faire |
+| Statistiques | 05 — Exercice type examen (SMS, n = 150) : médiane, D7, seuil des 60 % du haut, mode, moyenne | 2026-11-13 | 1 (J+1) | 2026-11-14 | à faire |
 
 ## Examens à venir
 
@@ -72,7 +77,7 @@ tags: [etudes, revisions]
 | Expérience client | interview individuelle à déposer le [lundi 2 novembre 2026] (non cotée, obligatoire) · vidéo 48 h avant la défense · **défense orale du 8 au 17 décembre 2026** selon les groupes · QCM écrit annoncé (⚠️ date non donnée) | tout le cours · QCM : identifier le concept derrière chaque question d'un guide d'entretien · défense : sa propre interview + les concepts |
 | Actualité économique | écrit en janvier (⚠️ jour à demander), rattrapage juin et août — analyse de texte sans IA (type « SHEIN » : agents, rôles, flux) · dossier dette publique « Mission 10 milliards » à rendre le mardi 03/11/2026 23:59 (non coté au Q1) | tout le cours |
 | Mathématiques | ⚠️ dates à demander — écrit par partie (Q1, Q2), moyenne géométrique · interro formative après Programmation linéaire | Q1 : rappels, fonctions, ROI, indicateurs, programmation linéaire |
-| Anglais | ⚠️ date à demander — type d'exercice annoncé le 2026-10-08 : upgrader un texte de recommandations avec des structures (⚠️ examen écrit, à vérifier) · 2026-11-05 : examen plus pratique, plusieurs notions en situation de communication ; un chapitre peut être retiré (décision d'ici deux semaines) · vidéo jeu de rôle à rendre ⚠️ le 11/11 | tout le cours · connecteurs, recommander/conseiller, comparatif et superlatif, simple past et past continuous |
+| Anglais | ⚠️ date à demander — type d'exercice annoncé le 2026-10-08 : upgrader un texte de recommandations avec des structures (⚠️ examen écrit, à vérifier) · 2026-11-05 : examen plus pratique, plusieurs notions en situation de communication ; un chapitre peut être retiré (décision d'ici deux semaines) · vidéo jeu de rôle à rendre ⚠️ le 11/11 | tout le cours · connecteurs, recommander/conseiller, comparatif et superlatif, simple past et past continuous, auxiliaires de mode (obligation, interdiction, conseil) |
 | Recherche d'information | ⚠️ date à demander | tout le cours |
 
 ## Historique

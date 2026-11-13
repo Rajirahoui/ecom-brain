@@ -484,6 +484,13 @@
    "texte": "Voilà voilà.",
    "locuteur": "humain",
    "emotion": "satisfaction"
+  },
+  {
+   "date": "2026-11-13",
+   "publication": "le costume noir",
+   "texte": "Prrr…",
+   "locuteur": "chat",
+   "emotion": "satisfaction"
   }
  ]
 }

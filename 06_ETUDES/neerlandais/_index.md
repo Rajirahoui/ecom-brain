@@ -7,7 +7,7 @@ etablissement: HELMo Campus Guillemins — B1-MKT-NL (Q1, 2026-2027)
 prof: B. Nyssen & C. Luthers
 examen: écrit en janvier (fin Q1) + oral au Q2
 created: 2026-09-24
-updated: 2026-11-06
+updated: 2026-11-13
 tags: [etudes, neerlandais]
 ---
 
@@ -24,6 +24,7 @@ Cours suivant (déposé le 2026-10-09) : synthèse de la structure en 4 règles,
 Cours du 2026-10-20 : fin de *Waar kom je vandaan?* (Oefenen 6, p. 66), **Spreek je Nederlands?** (Luisteren 7, ZIJN + AAN HET + infinitif, Oefenen 8, p. 67-68), **Welke talen spreek je?** (Luisteren 9, Oefenen 10, p. 68-69), le questionnaire de Lien (Lezen 11-12, p. 69-70). Prochain chapitre annoncé : les mots interrogatifs (p. 70-71).
 Cours du 2026-11-03 : **les mots interrogatifs** (structure de la question, p. 70-71), les 4 conjonctions de coordination (p. 55), **Oefenen 13** et **14** (p. 71-73), Spreken 15 (p. 73), puis **Hoofdstuk 3 — les chiffres** : Luisteren 1 et 2 (âge, enfants, p. 85), les nombres de 0 à 10.000 (p. 86-87), Spreken 4 et 5 par deux (p. 88-90).
 Cours déposé le 2026-11-06 (notes seules) : **au téléphone** (*U spreekt met*, *Mag ik*, *Natuurlijk*, dialogue p. 80-81), **l'âge** (*Hoe oud ben je?*, p. 94-95), **Hoeveel kost het?** (théorie du prix p. 96, Oefenen 1 p. 96-97, Luisteren 2 p. 97). ⚠️ pages retrouvées par Claude, tes notes n'en donnent aucune.
+Cours déposé le 2026-11-13 : **Hoofdstuk 4 — De datum & het uur**. Fin de l'**Oefenen 8** (traduire avec un complément de temps : inversion, *op* devant les jours, *in* devant les mois, *'s morgens*, *thuis* / *naar huis*, p. 116-117), **exprimer l'heure** (p. 119), **Spreken 1** et dictée **Luisteren 2** (p. 120), **les prépositions de l'heure** et *binnen* / *over* (p. 123), **Luisteren 3** (track 19) et **Oefenen 4** (p. 123-124).
 Page d'entraînement (vocabulaire p. 1-20, avec le son) : https://claude.ai/artifact/LY3h9ZYmLmAQ2q9VB8GcSU
 10 mots par jour (voix belge, un pack par jour) : https://claude.ai/artifact/31qmLwpJ92tpaZigmGia3y · mots donnés et file d'attente : [[06_ETUDES/neerlandais/mots-du-jour]]
 
@@ -38,6 +39,7 @@ Page d'entraînement (vocabulaire p. 1-20, avec le son) : https://claude.ai/arti
 | 05 | [[06_ETUDES/neerlandais/05-spreek-je-nederlands-les-langues-et-aan-het\|Spreek je Nederlands ? Pays et langues, ZIJN + AAN HET + infinitif, Welke talen spreek je ?, questionnaire de Lien (p. 66-70)]] | 2026-10-20 | oui (syllabus) | 22 doutes + 24 réponses ou articles reconstruits (⚠️) · réponses de l'Oefenen 6 par Claude · Luisteren 7 et 9 en partie inaudibles |
 | 06 | [[06_ETUDES/neerlandais/06-mots-interrogatifs-et-les-chiffres\|Les mots interrogatifs (p. 70-73), les 4 conjonctions (p. 55), Hoofdstuk 3 : les chiffres et l'âge (p. 84-90)]] | 2026-11-03 | oui (syllabus) | 27 doutes · réponses des Oefenen 13-14 d'après tes notes (n° 18 et n° 9 par Claude) · Luisteren 1-2 reconstruits |
 | 07 | [[06_ETUDES/neerlandais/07-telephone-age-et-prix\|Au téléphone (U spreekt met, Mag ik), l'âge, Hoeveel kost het ? — le prix (p. 16, 81, 94-97)]] | 2026-11-06 | oui (syllabus) · notes seules | 8 doutes · pages retrouvées par Claude · traductions de l'Oefenen 3 et prix en chiffres de l'Oefenen 1 par Claude · Luisteren 2 non rempli (pas d'audio) |
+| 08 | [[06_ETUDES/neerlandais/08-la-date-et-l-heure\|Hoofdstuk 4 : la date (Oefenen 8, op / in / thuis / naar, inversion) et l'heure (kwart, half, over/voor, prépositions, binnen/over, p. 116-124)]] | 2026-11-13 | oui (syllabus) + transcription + notes | 27 doutes · Oefenen 8 : 19 phrases par Claude (pas dans la transcription) · heures en mots du Spreken 1 par Claude · Luisteren 3 d'après l'audio · dictée Luisteren 2 incomplète |
 
 ## Ce que le prof attend
 
@@ -57,6 +59,11 @@ Page d'entraînement (vocabulaire p. 1-20, avec le son) : https://claude.ai/arti
 - **Examen, « certainement »** : une question avec « est-ce que » → entre parenthèses, puis inversion. Et « que fais-tu dans la vie ? » = *Wat ben je van beroep?* (pas mot à mot) (chapitre 06).
 - **À partir du 2026-11-03** : à une question avec *waarom*, répondre *want* + structure normale. Savoir compter jusqu'à 12 minimum, s'entraîner aux chiffres à l'oral (Spreken 4-5, p. 88-90) (chapitre 06).
 - **À faire** : une petite fiche des mots interrogatifs · réécouter chez soi les tracks 9 et 10 · travailler le vocabulaire du chapitre 05 (⚠️ « une semaine et demie » avant le prochain cours).
+- **Examen (2026-11-13)** : des phrases qui commencent par un complément de temps → **pas de virgule** et **inversion**. L'heure : « vous devez pouvoir **lire les deux** » façons (⚠️ dire ou seulement comprendre : à demander).
+- **Jamais *om* devant *hoe laat*** · *uur* seulement pour l'heure pile · devant les jours, utiliser *op*, pas le *-s* · dates : lire les chiffres, pas « premier ».
+- **Anciens examens** de la prof déposés « sous peu » sur la plateforme : les **faire vraiment**, pas les survoler, sans attendre sa correction, à plusieurs.
+- **IA** : seulement pour vérifier sa propre traduction (français + sa proposition). Jamais tout l'examen. Un mot pas vu en classe = la prof vérifie tout. **Vocabulaire du cours uniquement.**
+- Prix au meilleur résultat en néerlandais débutant (remise des diplômes). ⚠️ L'oral du Q2 serait peut-être **à deux**.
 
 ## Points faibles
 

@@ -2,15 +2,15 @@
 type: lexique
 matiere: distribution-et-e-commerce
 title: Lexique — tous les mots théoriques du cours
-chapitres_couverts: [01, 02, 03, 04, 05]
-updated: 2026-11-06
+chapitres_couverts: [01, 02, 03, 04, 05, 06]
+updated: 2026-11-13
 tags: [etudes, distribution-et-e-commerce, lexique]
 ---
 
 # Lexique — distribution et e-commerce
 
 > Matière : [[06_ETUDES/distribution-et-e-commerce/_index]]
-> Couvre les chapitres 01 à 05. À compléter à chaque cours.
+> Couvre les chapitres 01 à 06. À compléter à chaque cours.
 
 Chaque entrée : **le mot** · sa définition utilisable telle quelle en copie · le piège associé.
 
@@ -132,6 +132,8 @@ Le format se choisit selon la cible : consommateurs urbains → libre-service de
 | Bouche-à-oreille | ❌ promotion |
 | Pub télé + numéro à appeler | ✅ **télévente**, parce que la commande passe par téléphone — pas parce que la pub est à la télé |
 | Collect & Go (Colruyt) | ⚠️ relève de l'**omnicanal**, vu plus tard |
+| Influenceur, placement de produit avec un lien (Squeezie et Revolut) | ❌ promotion — le lien sert au **tracking** (chapitre 06) |
+| Des Nike vendues sur Amazon | ⚠️ deux possibilités : Amazon distributeur (il a acheté, il est propriétaire) ou marketplace (page vendeur, commission, jamais propriétaire) |
 
 ---
 
@@ -328,6 +330,28 @@ Piège : ne jamais fusionner « shopping good semi-banal » en une catégorie �
 
 ---
 
+## Bloc 15 — le canal Internet (chapitre 06)
+
+> **Trois façons de vendre par Internet :** un site en son propre nom (direct) · vendre à un distributeur (indirect) · la marketplace. Ce qui les sépare : le **transfert de propriété**.
+
+| Mot | Définition | Piège |
+|---|---|---|
+| **Vente par Internet** | Forme particulière de vente par correspondance (la VPC en est l'ancêtre). | Internet n'est pas un circuit : on peut y faire du direct et de l'indirect. |
+| **Site en son propre nom** | Le producteur vend sur son site et gère tout : administration, maintenance du site, facturation, logistique, stock. | C'est du **direct**. |
+| **Distributeur en ligne** | Intermédiaire qui **achète** au producteur, stocke et revend sur son site, en gérant facturation, logistique, livraison (Courir et Nike, Zalando et Levi's). | Il devient propriétaire des produits. |
+| **Marketplace** | Le producteur ouvre une **page vendeur** ; la commande lui est transférée ; il garde le stock, livre, gère la relation client. La plateforme prend une **commission**, gère parfois le paiement. | **Jamais propriétaire** des produits. Livraison par la plateforme possible, contre rétribution. |
+| **Transfert de propriété** | Le produit change de propriétaire : le distributeur qui achète devient propriétaire. ⚠️ (slide manquante) | Pas de transfert entre le producteur et la marketplace. |
+| **C2C** | Consommateur à consommateur, particulier à particulier (Vinted, 2ememain, Leboncoin, Facebook Marketplace). En ligne, une plateforme fait l'intermédiaire. | Un même site peut faire B2C et C2C : l'un n'exclut pas l'autre. |
+| **Application (fidélisation)** | Après le site adapté au smartphone : l'appli garde le client chez soi (Newpharma : favoris, « recommander », livraison automatique prépayée). Le moins d'actions possible. | ⚠️ le nom du site qui s'adapte à l'écran (« responsive » ?) est perdu dans le transcript. |
+| **Commerce d'intention** | Le client cherche, compare les offres, commande (Google). | ⚠️ « intention », pas « attention ». |
+| **Commerce de découverte** | L'algorithme des réseaux sociaux (Insta, TikTok) pousse des contenus qui présentent des produits et génèrent un besoin qui n'existait pas avant ; achat direct depuis le contenu. | — |
+| **Tracking** | Suivre quelle promotion (trafic naturel, Google Ads, lien YouTube) a généré quelle vente, pour adapter le budget. | Suivi de promotion, pas canal de vente. |
+| **Dropshipping** | Exemple d'un élève, validé par le prof : son propre site, pas de stock, le producteur envoie le colis. | — |
+
+**Avantages de passer par un intermédiaire en ligne** (« une réponse qui rapporte des points ») : bénéficier d'une infrastructure existante · la visibilité du site du distributeur · la confiance des clients, qui se répercute sur la marque.
+
+---
+
 ## Confusions à ne jamais faire
 
 1. circuit (**combien** d'étapes) ≠ canal (**comment** on vend à chaque étape)
@@ -352,3 +376,8 @@ Piège : ne jamais fusionner « shopping good semi-banal » en une catégorie �
 20. un produit ≠ un canal — un même produit passe par plusieurs canaux (la pâtisserie : 4)
 21. distributeur (**acteur** du circuit) ≠ distributeur automatique (**canal**) — jamais le raccourci dans une copie
 22. cash & carry ≠ libre-service ordinaire — clients professionnels, gros conditionnements ; une présentation sur palettes ne suffit pas à en faire un cash & carry
+23. marketplace ≠ distributeur en ligne — la marketplace n'achète pas et n'est jamais propriétaire ; le distributeur (Courir) achète et stocke
+24. Amazon = les deux — voir des Nike sur Amazon ne veut pas dire qu'Amazon a du stock
+25. influenceur avec un lien = **promotion** (P de Promotion), pas distribution (P de Place)
+26. tracking = suivi de promotion, pas un canal
+27. commerce d'intention (on cherche un besoin qu'on a) ≠ commerce de découverte (l'algorithme crée le besoin)

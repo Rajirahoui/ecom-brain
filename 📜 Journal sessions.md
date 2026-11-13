@@ -8,6 +8,16 @@ updated: 2026-11-13
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-13] — le-sac-chat : article « pull pour porter son chat », Pinterest, Instagram « le costume noir » ; lien et indexation bloqués (soir, robot)
+
+- **Tâches confiées** : article, backlink-paye, pinterest, instagram, correction, ouvertes par le robot à 17h42 en arrière-plan (`screen robot-claude`). Les sessions de 05h15 et 11h29 s'étaient figées sur « Your computer went to sleep » ; leur travail a été repris (mot-clé et hero de l'article, scène Pinterest).
+- **Article** : « Pull pour porter son chat ou sac de transport ? » (`/blogs/actualites/pull-pour-porter-son-chat-sac-de-transport`, id 624462692692), publié à 20h52. Famille `pull kangourou chat` 90 + `pull pour porter son chat` 70 + `sweat poche chat` 70 par mois (Ubersuggest). Anti-cannibalisation sur 160 articles : `sweat` 0 occurrence. Vitrine : sac à dos extensible confort (hero) et sac à dos pliable ventilé. QC 5/5, verif-blog 18/18, hero servi juste après le titre. **Indexation impossible** : Search Console déconnectée sur 9444.
+- **Lien payant** : `/bo/exchange-order` relu après reconnexion par le bouton (identifiants remplis par Chrome). 26 commandes « Accepté et publié », aucune « Expiré ». Solde réel 15,00 € < plancher 18 € : aucun achat, témoin `2026-11-13 15,00 EUR`, relevé ajouté à la recette netlinking. Novembre 0/5, 25 jours sans lien.
+- **Pinterest** : épingle « Transporter son chat en voiture l'été : éviter le coup de chaleur » (sac ventilé 10 kg, jeune bleu russe), publiée et vue en tête de `_created`. Un onglet `_created` figé bloquait la connexion CDP de 9223 : sondé et fermé par `/json/close`.
+- **Instagram** : carrousel « le costume noir » (r/chats 1vcsnij, chat qui perd ses poils ; famille météo tirée puis rejetée faute de moment exploitable ; moment « buste sur l'oreiller » écarté, trop proche du « panier » du 12-11). Codex CLI sans fenêtre, accroche « Entretien à 9 h. », bulle « Prrr… » du chat, métadonnées nettoyées, essai à blanc relu, publié `/p/DfsdI6kES0R/`, fenêtre « Terminé » fermée, grille vérifiée, aucune mention « Contenu IA ».
+- **Correction** : seul élément disponible = `scan-gsc`, impossible sans Search Console. Témoin écrit (0 élément, 0 indexation, BLOQUÉ), note ajoutée à la file avec les 6 indexations dues.
+- **Prochaine étape (Raji)** : recharger e-Referer ; reconnecter chatsacofficiel@ dans le Chrome du robot (9444, `chrome_invisible.sh --visible`). Tant que le Mac se met en veille, le robot perd ses sessions en cours.
+
 ## [2026-11-13] — Tabouret de bar : 19 produits DRAFT, sourcing repris sur un nouveau Chrome (fin d'après-midi, PC Windows)
 
 - **Sourcing Temu repris** sur un nouveau Chrome debug ouvert par Raji : `[::1]:9270`, profil `chrome-debug-9270`. Navigation simple, une fiche toutes les 2 à 3 minutes ; chaque puzzle « Vérification de la sécurité » est résolu par Raji, sans contournement.

@@ -7,7 +7,7 @@ etablissement: HELMo — Bachelier marketing, BLOC 1
 prof: Julie VANSINA (juriste en exercice — elle se range elle-même parmi « les professionnels du droit » qui écrivent la doctrine)
 examen: non daté ⚠️ — à demander
 created: 2026-09-17
-updated: 2026-11-05
+updated: 2026-11-13
 tags: [etudes, droit]
 ---
 
@@ -21,6 +21,7 @@ tags: [etudes, droit]
 - `raw/cours/droit/2026-10-08-notes-de-cours-2023-2024-poly.md` — les **notes de cours du prof** (« Année académique 2023-2024 »), copie exacte du fichier `Cours_23-24 (1).md`. Couvre tout le cours, avec les articles de loi et les extraits d'arrêts.
 - `raw/cours/droit/2026-10-08-cours-03-transcript.md` + `2026-10-08-cours-03-notes-raji.md` — cours 03 (⚠️ transcript coupé à la fin)
 - `raw/cours/droit/2026-11-05-cours-04-transcript.md` + `2026-11-05-cours-04-notes-raji.md` — cours 04 (⚠️ transcript qui commence au milieu du nom de famille ; date du cours = date du dépôt)
+- `raw/cours/droit/2026-11-12-cours-05-transcript.md` — cours 05 (⚠️ transcript qui commence pendant la recherche sur le testament ; date du cours déduite, dépôt le 2026-11-13)
 - Les **trois codes papier** (volume 1 civil · volume 2 affaires · volume 3 social) ne sont pas archivés : les pages et numéros cités viennent de l'oral.
 
 ## Chapitres
@@ -31,13 +32,14 @@ tags: [etudes, droit]
 | 02 | [[06_ETUDES/droit/02-les-trois-codes-et-la-recherche\|Les trois codes et la recherche d'un article]] | 2026-09-24 | non (transcript seul) | 19 |
 | 03 | [[06_ETUDES/droit/03-code-civil-personnalite-juridique-et-filiation\|Se repérer dans le Code civil · personnalité juridique · filiation]] | 2026-10-08 | oui (notes de cours + transcript + notes de Raji) | 14 |
 | 04 | [[06_ETUDES/droit/04-noms-prenoms-autorite-parentale-et-couple\|Noms et prénoms · autorité parentale · obligations alimentaires · union libre et cohabitation légale]] | 2026-11-05 | oui (notes de cours + transcript + notes de Raji) | 25 |
+| 05 | [[06_ETUDES/droit/05-testament-regimes-matrimoniaux-et-divorce\|Le testament · le mariage et les régimes matrimoniaux · le divorce]] | 2026-11-13 | oui (notes de cours + plan des slides + transcript) | 25 |
 
 ## Programme du cours (plan des slides)
 
 **Chapitre 1** — Notion de droit et typologie des branches du droit ← **cours 01**
 *Hors plan des slides* — séance pratique : les trois codes, recherche d'un article, impératif / supplétif ← **cours 02**
 *Hors plan des slides* — tour de l'ancien et du nouveau Code civil (où se trouve chaque matière) ← **cours 03**
-**TITRE I — Les personnes** : personnalité juridique · filiation ← **cours 03** · noms et prénoms · autorité parentale · obligations alimentaires · le couple : union libre, cohabitation légale ← **cours 04** · mariage, régimes matrimoniaux, divorce
+**TITRE I — Les personnes** : personnalité juridique · filiation ← **cours 03** · noms et prénoms · autorité parentale · obligations alimentaires · le couple : union libre, cohabitation légale ← **cours 04** · mariage, régimes matrimoniaux, divorce ← **cours 05** (+ le testament, recherche de la slide 37)
 **TITRE II — Les biens** : notions de biens · droits réels (servitudes, usufruit, emphytéose, superficie)
 **TITRE III — Acquérir la propriété** : les successions · **les contrats** (conditions de validité, vices du consentement, preuve) · la responsabilité extra-contractuelle
 

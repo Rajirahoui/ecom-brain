@@ -7,7 +7,7 @@ etablissement: MKT B1 UE10 (autumn term)
 prof: ⚠️ non communiqué
 examen: ⚠️ non daté
 created: 2026-09-20
-updated: 2026-11-05
+updated: 2026-11-13
 tags: [etudes, anglais]
 ---
 
@@ -31,6 +31,7 @@ Partie **1. Selling a product** → **1.1 Consumer behaviour**.
 | 05 | [[06_ETUDES/anglais/05-recommandations-et-comparatif\|Upgrader ses recommandations (connecteurs, recommander) + comparatif et superlatif]] | 2026-10-08 | non (audio bruité + notes) | 52 |
 | 06 | [[06_ETUDES/anglais/06-comparatif-superlatif-regle-complete-et-casques\|Comparatif et superlatif, la règle complète (égalité, infériorité, supériorité, dénombrables) + casques audio, overrated / underrated]] | 2026-10-23 (cours du 2026-10-21 ⚠️) | non (audio bruité + notes) | 51 |
 | 07 | [[06_ETUDES/anglais/07-simple-past-past-continuous-et-situations\|Les temps du passé : simple past ou past continuous (when / while) + situations au travail (background, unexpected event, consequence)]] | 2026-11-05 | en partie (syllabus de grammaire p. 15-20 + audio bruité + notes de voc) | 41 |
+| 08 | [[06_ETUDES/anglais/08-partager-logement-obligation-interdiction-conseil\|Partager un logement : les règles en quatre cases (obligation, absence d'obligation, interdiction, conseil) + must, have to, don't have to, mustn't, should]] | 2026-11-13 (cours du 2026-11-12 ⚠️) | en partie (syllabus de grammaire ch. 11, p. 84-87 + audio bruité + 2 notes de voc) | 35 |
 
 ⚠️ Cours du 2026-11-04 (simple past à la forme affirmative, situation 1 avec Leonardo) : pas déposé.
 
