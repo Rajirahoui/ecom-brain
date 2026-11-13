@@ -26077,7 +26077,17 @@
    ],
    "concurrents": "MÊME DRONE confirmé le 13/11 à 19h05 sur la Bibliothèque (visuels comparés) : drone de poche « BEST » à LED rangé dans une manette blanche façon manette de jeu, hélices orange, sans caméra, identique aux vidéos Flysaucers. mondeenfants.fr (page Monde Enfants) : 4 pubs actives vers /products/mini-drone-rc-stunt-flyer-pour-enfants, toutes lancées le 31/07/2026 (installé depuis plus de 3 mois) ; belleenfance.fr (page Belle Enfance, même boutique) : 8 pubs actives vers /products/mini-drone-rc-stunt-flyer-pour-enfants, lancées du 07/11 au 10/11 (relance récente). Autres : nolyaa.com « Mini LED Drone » (même type, 5 pubs, depuis le 01/11). Indirects : drone soucoupe volante LED et drone UFO à détection de mouvement (Belle Enfance, depuis le 07/09), Dronvexa 4K (caméra), DJI, Temu. « drone enfant » [FR] : 23 actives."
   },
-  "valide_le": "2026-11-13"
+  "valide_le": "2026-11-13",
+  "ae": {
+   "lien": "https://fr.aliexpress.com/item/1005008881468489.html",
+   "prix": "14,99 EUR",
+   "commandes": "500+",
+   "note": 4.2,
+   "choice": null,
+   "modele_exact": true,
+   "remarque": "même drone de 6,5 cm (corps bleu, hélices orange/blanches, arceaux blancs, LED) et même manette blanche avec logement de rangement à couvercle transparent ; les visuels Saucers sont des rendus IA faits sur ce modèle. Existe aussi en noir. Prix, note et commandes lus sur la carte de recherche (badge « meilleure vente », Choice non vu) : la fiche a renvoyé un captcha, non forcé, donc contenu du colis et variantes non relus. Annonce sœur à vérifier : 1005012558878205."
+  },
+  "ae_le": "2026-11-13"
  },
  {
   "domaine": "forjgrip.com",
@@ -32940,9 +32950,21 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T15:51:03+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": null,
+   "note": "0 pub active sur Meta pour le domaine",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=tryorlenn.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-20"
  },
  {
   "domaine": "trybolura.com",
@@ -33089,9 +33111,23 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T15:51:23+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 16,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": false,
+   "plus_ancienne_pub": "2026-11-08",
+   "liens": "16 vers la fiche « beamly » (versions nb-no, pt-pt, es-es), page Billdal Tools Shop ; aucune vers le merlin Hamrix",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=billdaltools.shop",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-08",
+  "produit_pubs": "Beamly (nature non lue : fiche Shopify en 429 ; à juger sur la fiche au prochain passage)"
  },
  {
   "domaine": "woodstone-il.com",
@@ -33113,9 +33149,21 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T15:51:23+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": null,
+   "note": "compteur 4, 3 lues, aucune du domaine (Oberson Architects, Accademia 61, dramawave) : 0 pub réelle",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=woodstone-il.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-20"
  },
  {
   "domaine": "karcare.in",
@@ -33143,9 +33191,24 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T15:51:23+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 13,
+   "plus_1_mois": 1,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": false,
+   "plus_ancienne_pub": "2026-09-21",
+   "liens": "13 vers 4 fiches : 5 crochet double d'appui-tête, 4 rétroviseurs d'angle mort, 3 protège-serrure de portière, 1 seule vers les amortisseurs de portière (page KarCare)",
+   "note": "boutique d'accessoires auto à plusieurs produits, 13 pubs : trop petit",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=karcare.in",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-20",
+  "produit_pubs": "Car Seat Headrest Double Hook (crochet double d'appui-tête, 5 pubs) ; objet valable mais pubs dispersées sur 4 produits"
  },
  {
   "domaine": "podmoco12.myshopify.com",
@@ -33167,9 +33230,23 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T15:51:23+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 7,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": false,
+   "plus_ancienne_pub": "2026-11-05",
+   "liens": "7 vers la fiche lampe-led-rgb-multicolore-avec-teleco[mmande] (page Podmoco), aucune vers les projecteurs Angel Wings",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=podmoco12.myshopify.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-05",
+  "produit_pubs": "Lampe LED RGB multicolore avec télécommande ; objet valable"
  },
  {
   "domaine": "jf4n5k-xm.myshopify.com",
@@ -33236,9 +33313,21 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T15:51:23+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": null,
+   "note": "compteur 2, 0 pub lue : 0 pub réelle",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=yourcardryer.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-20"
  },
  {
   "domaine": "uk.aureliaring.com",
