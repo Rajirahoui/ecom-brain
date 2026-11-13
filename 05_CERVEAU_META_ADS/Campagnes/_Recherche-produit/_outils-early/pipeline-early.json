@@ -2883,9 +2883,20 @@
       ]
     },
     "priorite": "basse",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "revoir_le": "2026-11-20",
+    "meta": {
+      "actives": 0,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "liens_ok": null,
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=olijuli.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    }
   },
   {
     "domaine": "likirishop.com",
@@ -2912,9 +2923,20 @@
       ]
     },
     "priorite": "basse",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "revoir_le": "2026-11-20",
+    "meta": {
+      "actives": 0,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "liens_ok": null,
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=likirishop.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    }
   },
   {
     "domaine": "getkorvina.com",
@@ -2937,9 +2959,24 @@
       ]
     },
     "priorite": "basse",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "revoir_le": "2026-12-08",
+    "produit_pubs": "Korvina MelloCollar (collier, pas l'EnzyMist) — si collier aux phéromones = hors règles",
+    "meta": {
+      "actives": 1,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-11-08",
+      "liens_ok": true,
+      "liens": "1 lue vers getkorvina.com/products/korvina-mellocollar (page Amy Williams)",
+      "note": "compteur 5, 1 pub lisible",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=getkorvina.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    }
   },
   {
     "domaine": "shoppawcraze.com",
@@ -2966,9 +3003,23 @@
       ]
     },
     "priorite": "basse",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "revoir_le": "2026-12-04",
+    "produit_pubs": "Cordless Mist Spray Gun (pistolet brumisateur sans fil, pas le hamac de toilettage)",
+    "meta": {
+      "actives": 4,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-11-04",
+      "liens_ok": true,
+      "liens": "4 vers shoppawcraze.com/products/cordless-mist-spray-gun (page PawCraze)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=shoppawcraze.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    }
   },
   {
     "domaine": "petheaven.cl",
@@ -2995,9 +3046,23 @@
       ]
     },
     "priorite": "basse",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "revoir_le": "2026-11-22",
+    "meta": {
+      "actives": 1,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-10-23",
+      "liens_ok": true,
+      "liens": "1 lue vers la fiche cat nest (page Pet Heaven)",
+      "note": "compteur 3, 1 pub lisible",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=petheaven.cl",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    }
   },
   {
     "domaine": "petopiaonlinestores.com",
@@ -3024,9 +3089,23 @@
       ]
     },
     "priorite": "basse",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "revoir_le": "2026-12-12",
+    "produit_pubs": "Pet Grooming Brush (brosse, pas le tapis rafraîchissant)",
+    "meta": {
+      "actives": 1,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-11-12",
+      "liens_ok": true,
+      "liens": "1 vers petopiaonlinestores.com/products/pet-grooming-brush",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=petopiaonlinestores.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    }
   },
   {
     "domaine": "luckytails.it",
@@ -3053,9 +3132,23 @@
       ]
     },
     "priorite": "basse",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "revoir_le": "2026-11-20",
+    "meta": {
+      "actives": 4,
+      "plus_1_mois": 1,
+      "couleur": "orange",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-09-25",
+      "liens_ok": true,
+      "liens": "2 vers NESTA (panier rotin) + 2 vers DREAMY (page LuckyTails)",
+      "note": "trop petit : 4 actives (1 de plus d'1 mois)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=luckytails.it",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    }
   },
   {
     "domaine": "rovera.co.za",
@@ -3078,9 +3171,22 @@
       ]
     },
     "priorite": "basse",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "revoir_le": "2026-12-01",
+    "meta": {
+      "actives": 5,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-11-01",
+      "liens_ok": true,
+      "liens": "5 vers la fiche rigid back seat extender (page Rovera)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=rovera.co.za",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    }
   },
   {
     "domaine": "flashdakes.shop",
@@ -3101,9 +3207,20 @@
       ]
     },
     "priorite": "basse",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "revoir_le": "2026-11-20",
+    "meta": {
+      "actives": 0,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "liens_ok": null,
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=flashdakes.shop",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    }
   },
   {
     "domaine": "tryzovelle.com",
@@ -31578,6 +31695,1707 @@
     "priorite": "basse",
     "statut": "a-valider",
     "ajoute_le": "2026-11-13T14:43:45+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "kedino.com",
+    "produit": "Kedino Light-Up Drawing Board (tableau de dessin lumineux)",
+    "fiche": "https://kedino.com",
+    "prix": 39.99,
+    "devise": "USD",
+    "niche": "Toys & Games",
+    "passe": "API mono-produit Toys & Games (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches) ; relu depuis a-relire.json",
+    "tt": {
+      "ads": 49,
+      "fiches": 5,
+      "creation": "2026-09-09",
+      "w1": "2026-09-21",
+      "visites": 0,
+      "courbe": [
+        8,
+        16,
+        30,
+        0,
+        0,
+        0,
+        5,
+        47
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:50:05+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "tirravo.com",
+    "produit": "Tolk (produit à préciser sur la fiche)",
+    "fiche": "https://tirravo.com",
+    "prix": 19.9,
+    "devise": "USD",
+    "niche": "Toys & Games",
+    "passe": "API mono-produit Toys & Games (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches) ; relu depuis a-relire.json",
+    "tt": {
+      "ads": 29,
+      "fiches": 5,
+      "creation": "2026-10-12",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        7,
+        27,
+        19
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:50:05+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "smavardag.se",
+    "produit": "Dolda mönster – logikspel i trä med 16 klossar och 40 uppgiftskort (jeu de logique en bois, 16 blocs)",
+    "fiche": "https://smavardag.se",
+    "prix": 599,
+    "devise": "SEK",
+    "niche": "Toys & Games",
+    "passe": "API mono-produit Toys & Games (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 27,
+      "fiches": 1,
+      "creation": "2026-08-16",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        8,
+        16
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:50:05+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "kosmobitwa.pl",
+    "produit": "Kosmobitwa Laser Tag – zestaw dla rodziny (laser tag familial)",
+    "fiche": "https://kosmobitwa.pl",
+    "prix": 299,
+    "devise": "PLN",
+    "niche": "Toys & Games",
+    "passe": "API mono-produit Toys & Games (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 20,
+      "fiches": 1,
+      "creation": "2026-10-27",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        11,
+        18
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:50:05+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "leklekjugueteria.store",
+    "produit": "Abejita Bailarina con Luces y Musica (abeille dansante lumineuse et musicale)",
+    "fiche": "https://leklekjugueteria.store",
+    "prix": 88000,
+    "devise": "COP",
+    "niche": "Toys & Games",
+    "passe": "API mono-produit Toys & Games (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 18,
+      "fiches": 3,
+      "creation": "2026-10-28",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        3,
+        7,
+        18
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:50:05+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "ciellune.com",
+    "produit": "Couverture à colorier Ciellune (couverture à colorier)",
+    "fiche": "https://ciellune.com",
+    "prix": 49.9,
+    "devise": "EUR",
+    "niche": "Toys & Games",
+    "passe": "API mono-produit Toys & Games (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 17,
+      "fiches": 4,
+      "creation": "2026-10-19",
+      "w1": "2026-11-09",
+      "visites": 0,
+      "courbe": [
+        1,
+        6
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:50:05+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "lumokidsjatek.com",
+    "produit": "Komplett fejlesztőrendszer (kit d éveil enfant, à préciser)",
+    "fiche": "https://lumokidsjatek.com",
+    "prix": 19990,
+    "devise": "HUF",
+    "niche": "Toys & Games",
+    "passe": "API mono-produit Toys & Games (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 16,
+      "fiches": 3,
+      "creation": "2026-10-15",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        7,
+        12
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:50:05+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "lavishlie.com",
+    "produit": "Lavishlie Wine Tumbler with Removable Stem | Metal Wine Cup with Spill-Proof Lid, 7 Colors (verre à vin en métal à pied amovible)",
+    "fiche": "https://lavishlie.com",
+    "prix": 39.99,
+    "devise": "USD",
+    "niche": "Toys & Games",
+    "passe": "API mono-produit Toys & Games (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 14,
+      "fiches": 1,
+      "creation": "2026-10-21",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        8,
+        13
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:50:05+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "nordliva.se",
+    "produit": "Radiostyrd förvandlingsbil – bil och robot i ett (voiture télécommandée transformable en robot)",
+    "fiche": "https://nordliva.se",
+    "prix": 599,
+    "devise": "SEK",
+    "niche": "Toys & Games",
+    "passe": "API mono-produit Toys & Games (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 12,
+      "fiches": 2,
+      "creation": "2026-11-01",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        3,
+        8
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:50:05+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "jurakids.com",
+    "produit": "DINO BATTLE (jouet dinosaures, à préciser)",
+    "fiche": "https://jurakids.com",
+    "prix": 29.99,
+    "devise": "EUR",
+    "niche": "Toys & Games",
+    "passe": "API mono-produit Toys & Games (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 11,
+      "fiches": 2,
+      "creation": "2026-10-13",
+      "w1": "2026-11-09",
+      "visites": 0,
+      "courbe": [
+        0,
+        7
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:50:05+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "tryblurtbox.com",
+    "produit": "blurtbox – Say It, Print It, Stick It - for Kids 5+ (imprimante à autocollants pour enfants)",
+    "fiche": "https://tryblurtbox.com",
+    "prix": 59.99,
+    "devise": "GBP",
+    "niche": "Toys & Games",
+    "passe": "API mono-produit Toys & Games (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 11,
+      "fiches": 3,
+      "creation": "2026-10-07",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        7,
+        13
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:50:05+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "diaforza.com",
+    "produit": "DiaForza kit de Peinture créatif 3D (kit de peinture 3D)",
+    "fiche": "https://diaforza.com",
+    "prix": 34.99,
+    "devise": "CAD",
+    "niche": "Toys & Games",
+    "passe": "API mono-produit Toys & Games (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 10,
+      "fiches": 2,
+      "creation": "2026-10-11",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        9,
+        12
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:50:05+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "suflet-plin.ro",
+    "produit": "Borcan Handmade❤️ cu versete pentru 120 de zile (bocal de 120 versets, objet cadeau)",
+    "fiche": "https://suflet-plin.ro",
+    "prix": 99,
+    "devise": "RON",
+    "niche": "Home & Garden",
+    "passe": "API mono-produit Home & Garden (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 40,
+      "fiches": 2,
+      "creation": "2026-08-18",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        14,
+        2,
+        32
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:50:42+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "gloweralight.com",
+    "produit": "3-in-1 Galaxy Star Projector & USB Night Light (projecteur étoilé 3 en 1, pubs reparties de zéro)",
+    "fiche": "https://gloweralight.com",
+    "prix": 39.99,
+    "devise": "EUR",
+    "niche": "Home & Garden",
+    "passe": "API mono-produit Home & Garden (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches) ; relu depuis a-relire.json",
+    "tt": {
+      "ads": 39,
+      "fiches": 2,
+      "creation": "2026-08-27",
+      "w1": "2026-09-14",
+      "visites": 0,
+      "courbe": [
+        92,
+        45,
+        0,
+        0,
+        0,
+        0,
+        17,
+        39
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:50:42+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "shopsnowjet.com",
+    "produit": "5-Year Warranty (produit à préciser : le best-seller TT est une extension de garantie)",
+    "fiche": "https://shopsnowjet.com",
+    "prix": 29.99,
+    "devise": "USD",
+    "niche": "Home & Garden",
+    "passe": "API mono-produit Home & Garden (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 39,
+      "fiches": 5,
+      "creation": "2026-11-02",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        28,
+        41
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:50:42+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "9jawastores.myshopify.com",
+    "produit": "Christmas Party Light (1 Pack) (guirlande lumineuse de Noël)",
+    "fiche": "https://9jawastores.myshopify.com",
+    "prix": 24000,
+    "devise": "NGN",
+    "niche": "Home & Garden",
+    "passe": "API mono-produit Home & Garden (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 35,
+      "fiches": 5,
+      "creation": "2026-10-01",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        9,
+        16,
+        27
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:50:42+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "aito-shop.com",
+    "produit": "AITO leikkuulauta (lahja) (planche à découper)",
+    "fiche": "https://aito-shop.com",
+    "prix": 0,
+    "devise": "EUR",
+    "niche": "Home & Garden",
+    "passe": "API mono-produit Home & Garden (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches) ; relu depuis a-relire.json",
+    "tt": {
+      "ads": 34,
+      "fiches": 1,
+      "creation": "2026-09-01",
+      "w1": "2026-10-05",
+      "visites": 0,
+      "courbe": [
+        11,
+        2,
+        3,
+        6,
+        16,
+        29
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:50:42+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "diwaligreatindiansale.myshopify.com",
+    "produit": "Large Clothes Storage Box - Diwali Offer (boîte de rangement pour vêtements, ads en baisse 71 vers 14 puis 39)",
+    "fiche": "https://diwaligreatindiansale.myshopify.com",
+    "prix": 799,
+    "devise": "INR",
+    "niche": "Home & Garden",
+    "passe": "API mono-produit Home & Garden (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 29,
+      "fiches": 2,
+      "creation": "2026-10-01",
+      "w1": "2026-09-28",
+      "visites": 9043,
+      "courbe": [
+        28,
+        71,
+        66,
+        32,
+        39,
+        16,
+        14
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:50:42+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "nordcable.se",
+    "produit": "NordPull™ (produit à préciser sur la fiche)",
+    "fiche": "https://nordcable.se",
+    "prix": 599,
+    "devise": "SEK",
+    "niche": "Home & Garden",
+    "passe": "API mono-produit Home & Garden (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 23,
+      "fiches": 2,
+      "creation": "2026-11-03",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        15,
+        18
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:50:42+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "kova-officiel.fr",
+    "produit": "KOVA Thermique (produit thermique à préciser sur la fiche (vérifier que ce n est pas un vêtement))",
+    "fiche": "https://kova-officiel.fr",
+    "prix": 59.9,
+    "devise": "EUR",
+    "niche": "Sports & Outdoors",
+    "passe": "API mono-produit Sports & Outdoors (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches) ; relu depuis a-relire.json",
+    "tt": {
+      "ads": 47,
+      "fiches": 2,
+      "creation": "2026-09-30",
+      "w1": "2026-10-12",
+      "visites": 0,
+      "courbe": [
+        14,
+        8,
+        15,
+        32,
+        42
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:51:03+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "skihero.com.pl",
+    "produit": "Ochraniacze narciarskie na piszczele SkiHero™ (protège-tibias de ski)",
+    "fiche": "https://skihero.com.pl",
+    "prix": 119.9,
+    "devise": "PLN",
+    "niche": "Sports & Outdoors",
+    "passe": "API mono-produit Sports & Outdoors (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 23,
+      "fiches": 1,
+      "creation": "2026-11-06",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        12,
+        17
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:51:03+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "medinicale.store",
+    "produit": "Medinicale™ Premium Kompresyon Dizlik (genouillère de compression (vérifier l absence d allégation santé))",
+    "fiche": "https://medinicale.store",
+    "prix": 1250,
+    "devise": "TRY",
+    "niche": "Sports & Outdoors",
+    "passe": "API mono-produit Sports & Outdoors (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 21,
+      "fiches": 1,
+      "creation": "2026-11-07",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        21,
+        21
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:51:03+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "homeswingbaseball.com",
+    "produit": "HomeSwing 3-in-1 Indoor Baseball Set (set de baseball d intérieur 3 en 1)",
+    "fiche": "https://homeswingbaseball.com",
+    "prix": 99.99,
+    "devise": "USD",
+    "niche": "Sports & Outdoors",
+    "passe": "API mono-produit Sports & Outdoors (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 17,
+      "fiches": 1,
+      "creation": "2026-09-19",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        10,
+        14,
+        17
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:51:03+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "tryorlenn.com",
+    "produit": "Breadly™ Bread Bow Knife (couteau à pain en arc)",
+    "fiche": "https://tryorlenn.com",
+    "prix": 29.97,
+    "devise": "USD",
+    "niche": "Sports & Outdoors",
+    "passe": "API mono-produit Sports & Outdoors (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 10,
+      "fiches": 5,
+      "creation": "2026-09-23",
+      "w1": "2026-11-09",
+      "visites": 0,
+      "courbe": [
+        2,
+        0,
+        7
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:51:03+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "trybolura.com",
+    "produit": "Bolura Daily Flock Defence (produit à préciser : vérifier que ce n est pas un complément (courbe 2, 21, 62, 77))",
+    "fiche": "https://trybolura.com",
+    "prix": 34.99,
+    "devise": "USD",
+    "niche": "Automotive",
+    "passe": "API mono-produit Automotive (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches) ; relu depuis a-relire.json",
+    "tt": {
+      "ads": 55,
+      "fiches": 1,
+      "creation": "2026-10-18",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        2,
+        21,
+        62,
+        77
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:51:23+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "sauvpro.com",
+    "produit": "brise vitre (brise-vitre de secours)",
+    "fiche": "https://sauvpro.com",
+    "prix": 29.99,
+    "devise": "EUR",
+    "niche": "Automotive",
+    "passe": "API mono-produit Automotive (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches) ; relu depuis a-relire.json",
+    "tt": {
+      "ads": 38,
+      "fiches": 2,
+      "creation": "2026-10-01",
+      "w1": "2026-10-12",
+      "visites": 0,
+      "courbe": [
+        8,
+        9,
+        18,
+        20,
+        38
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:51:23+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "duohold.com",
+    "produit": "Duohold - Safety Passenger Belt (ceinture de sécurité passager)",
+    "fiche": "https://duohold.com",
+    "prix": 29.9,
+    "devise": "EUR",
+    "niche": "Automotive",
+    "passe": "API mono-produit Automotive (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 20,
+      "fiches": 5,
+      "creation": "2026-10-10",
+      "w1": "2026-10-12",
+      "visites": 0,
+      "courbe": [
+        5,
+        0,
+        0,
+        5,
+        17
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:51:23+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "billdaltools.shop",
+    "produit": "Hamrix™ Justerbar kløfthammer (merlin fendeur réglable)",
+    "fiche": "https://billdaltools.shop",
+    "prix": 449,
+    "devise": "DKK",
+    "niche": "Automotive",
+    "passe": "API mono-produit Automotive (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 16,
+      "fiches": 4,
+      "creation": "2026-10-01",
+      "w1": "2026-11-09",
+      "visites": 0,
+      "courbe": [
+        0,
+        0,
+        10
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:51:23+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "woodstone-il.com",
+    "produit": "wood&stone (produit à préciser sur la fiche)",
+    "fiche": "https://woodstone-il.com",
+    "prix": 149.9,
+    "devise": "ILS",
+    "niche": "Automotive",
+    "passe": "API mono-produit Automotive (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 15,
+      "fiches": 1,
+      "creation": "2026-09-03",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        8,
+        14
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:51:23+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "karcare.in",
+    "produit": "Door Shock Absorbers (amortisseurs de portière)",
+    "fiche": "https://karcare.in",
+    "prix": 499,
+    "devise": "INR",
+    "niche": "Automotive",
+    "passe": "API mono-produit Automotive (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 13,
+      "fiches": 5,
+      "creation": "2026-08-20",
+      "w1": "2026-09-07",
+      "visites": 208,
+      "courbe": [
+        8,
+        9,
+        6,
+        5,
+        9,
+        12,
+        11,
+        12
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:51:23+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "podmoco12.myshopify.com",
+    "produit": "Projecteurs LED Angel Wings pour Moto (projecteurs LED ailes d ange pour moto)",
+    "fiche": "https://podmoco12.myshopify.com",
+    "prix": 199,
+    "devise": "MAD",
+    "niche": "Automotive",
+    "passe": "API mono-produit Automotive (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 12,
+      "fiches": 3,
+      "creation": "2026-10-31",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        4,
+        3
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:51:23+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "jf4n5k-xm.myshopify.com",
+    "produit": "3D Wide View Rear View Mirror (rétroviseur intérieur grand angle 3D)",
+    "fiche": "https://jf4n5k-xm.myshopify.com",
+    "prix": 899,
+    "devise": "INR",
+    "niche": "Automotive",
+    "passe": "API mono-produit Automotive (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 11,
+      "fiches": 4,
+      "creation": "2026-09-21",
+      "w1": "2026-09-21",
+      "visites": 0,
+      "courbe": [
+        8,
+        10,
+        9,
+        13,
+        0,
+        1,
+        10,
+        11
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:51:23+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "yourcardryer.com",
+    "produit": "YourCarDryer (séchage de voiture, à préciser)",
+    "fiche": "https://yourcardryer.com",
+    "prix": 69.95,
+    "devise": "EUR",
+    "niche": "Automotive",
+    "passe": "API mono-produit Automotive (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 10,
+      "fiches": 1,
+      "creation": "2026-10-27",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        3,
+        2,
+        5
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:51:23+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "uk.aureliaring.com",
+    "produit": "bague connectée probable, à préciser (écarter si bijou)",
+    "fiche": "https://uk.aureliaring.com",
+    "prix": null,
+    "devise": "GBP",
+    "niche": "Electronics & Tech",
+    "passe": "API mono-produit Electronics & Tech (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches) ; relu depuis a-relire.json",
+    "tt": {
+      "ads": 52,
+      "fiches": 4,
+      "creation": "2026-10-08",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        26,
+        42,
+        57
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:51:51+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "dronvexa.com",
+    "produit": "DRONVEXA™ Mini 4K Camera Drone (Fly More Combo) (mini drone caméra 4K)",
+    "fiche": "https://dronvexa.com",
+    "prix": 79.95,
+    "devise": "USD",
+    "niche": "Electronics & Tech",
+    "passe": "API mono-produit Electronics & Tech (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches) ; relu depuis a-relire.json",
+    "tt": {
+      "ads": 50,
+      "fiches": 3,
+      "creation": "2026-10-12",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        31,
+        44
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:51:51+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "unfogged.co",
+    "produit": "Electrostatic Whiteboard (tableau blanc électrostatique, ads en baisse 96 vers 46)",
+    "fiche": "https://unfogged.co",
+    "prix": 35,
+    "devise": "USD",
+    "niche": "Electronics & Tech",
+    "passe": "API mono-produit Electronics & Tech (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches) ; relu depuis a-relire.json",
+    "tt": {
+      "ads": 46,
+      "fiches": 2,
+      "creation": "2026-08-26",
+      "w1": "2026-08-31",
+      "visites": 10540,
+      "courbe": [
+        75,
+        87,
+        83,
+        96,
+        61,
+        46,
+        46,
+        46
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:51:51+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "enilinxtickey.com",
+    "produit": "TICKEY (produit à préciser sur la fiche)",
+    "fiche": "https://enilinxtickey.com",
+    "prix": 34.99,
+    "devise": "USD",
+    "niche": "Electronics & Tech",
+    "passe": "API mono-produit Electronics & Tech (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches) ; relu depuis a-relire.json",
+    "tt": {
+      "ads": 37,
+      "fiches": 1,
+      "creation": "2026-09-09",
+      "w1": "2026-10-26",
+      "visites": 1457,
+      "courbe": [
+        13,
+        27,
+        35
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:51:51+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "declicfocus.com",
+    "produit": "Le minuteur Déclic™ (minuteur de concentration)",
+    "fiche": "https://declicfocus.com",
+    "prix": 29.9,
+    "devise": "EUR",
+    "niche": "Electronics & Tech",
+    "passe": "API mono-produit Electronics & Tech (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches) ; relu depuis a-relire.json",
+    "tt": {
+      "ads": 35,
+      "fiches": 2,
+      "creation": "2026-08-19",
+      "w1": null,
+      "visites": 0,
+      "courbe": []
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:51:51+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "bzprompt.com",
+    "produit": "Portable Folding Garage Shelter (abri de garage pliable portable)",
+    "fiche": "https://bzprompt.com",
+    "prix": 90,
+    "devise": "USD",
+    "niche": "Electronics & Tech",
+    "passe": "API mono-produit Electronics & Tech (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 30,
+      "fiches": 4,
+      "creation": "2026-10-03",
+      "w1": "2026-09-28",
+      "visites": 0,
+      "courbe": [
+        50,
+        46,
+        30,
+        30,
+        30,
+        26,
+        30
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:51:51+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "sensolights.com",
+    "produit": "SenseGlow™ Wall Lamps (appliques murales lumineuses)",
+    "fiche": "https://sensolights.com",
+    "prix": 34.99,
+    "devise": "USD",
+    "niche": "Electronics & Tech",
+    "passe": "API mono-produit Electronics & Tech (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 22,
+      "fiches": 3,
+      "creation": "2026-10-13",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        12,
+        14,
+        22
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:51:51+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "voltrax.store",
+    "produit": "VOLTRAX WiFi Mini UPS | Wifi During Load Shedding (mini onduleur pour box wifi)",
+    "fiche": "https://voltrax.store",
+    "prix": 2399,
+    "devise": "PKR",
+    "niche": "Electronics & Tech",
+    "passe": "API mono-produit Electronics & Tech (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 21,
+      "fiches": 1,
+      "creation": "2026-09-01",
+      "w1": "2026-08-31",
+      "visites": 22353,
+      "courbe": [
+        17,
+        21,
+        21,
+        24,
+        24,
+        13,
+        17,
+        20
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:51:51+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "cosmostarprojector.com",
+    "produit": "CosmoStar™ Galaxy Projector (projecteur galaxie)",
+    "fiche": "https://cosmostarprojector.com",
+    "prix": 34.99,
+    "devise": "USD",
+    "niche": "Electronics & Tech",
+    "passe": "API mono-produit Electronics & Tech (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 20,
+      "fiches": 1,
+      "creation": "2026-09-30",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        20,
+        7
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:51:51+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "norvaglow.com",
+    "produit": "NorvaGlow™ Ocean Wave & Northern Lights Projector Lamp (lampe projecteur vagues et aurores boréales)",
+    "fiche": "https://norvaglow.com",
+    "prix": 49.99,
+    "devise": "USD",
+    "niche": "Electronics & Tech",
+    "passe": "API mono-produit Electronics & Tech (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 20,
+      "fiches": 1,
+      "creation": "2026-10-12",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        18,
+        20
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:51:51+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "joboutiquesn.com",
+    "produit": "Râpe électrique pour pieds rechargeable (talons doux) (râpe électrique pour les pieds)",
+    "fiche": "https://joboutiquesn.com",
+    "prix": 9900,
+    "devise": "XOF",
+    "niche": "Electronics & Tech",
+    "passe": "API mono-produit Electronics & Tech (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 18,
+      "fiches": 4,
+      "creation": "2026-10-17",
+      "w1": "2026-10-12",
+      "visites": 0,
+      "courbe": [
+        5,
+        7,
+        0,
+        2,
+        14
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:51:51+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "once.ai",
+    "produit": "Once (produit à préciser sur la fiche)",
+    "fiche": "https://once.ai",
+    "prix": 199,
+    "devise": "USD",
+    "niche": "Electronics & Tech",
+    "passe": "API mono-produit Electronics & Tech (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 18,
+      "fiches": 1,
+      "creation": "2026-09-10",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        21,
+        20
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:51:51+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "batiato.myshopify.com",
+    "produit": "Set Listo · Escuelita de tenis (set de tennis pour enfants, à préciser)",
+    "fiche": "https://batiato.myshopify.com",
+    "prix": 16900,
+    "devise": "ARS",
+    "niche": "Electronics & Tech",
+    "passe": "API mono-produit Electronics & Tech (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 17,
+      "fiches": 5,
+      "creation": "2026-10-16",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        4,
+        9,
+        4,
+        16
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:51:51+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "winterpixels.com",
+    "produit": "Winter Pixels™ - Smart Animated Christmas Lights (guirlande de Noël animée connectée)",
+    "fiche": "https://winterpixels.com",
+    "prix": 79,
+    "devise": "USD",
+    "niche": "Electronics & Tech",
+    "passe": "API mono-produit Electronics & Tech (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 15,
+      "fiches": 2,
+      "creation": "2026-09-14",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        38,
+        18,
+        13
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:51:51+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "vanziostore.com",
+    "produit": "Luces ambientales LED para coches (éclairage d ambiance LED pour voiture)",
+    "fiche": "https://vanziostore.com",
+    "prix": 29.99,
+    "devise": "EUR",
+    "niche": "Electronics & Tech",
+    "passe": "API mono-produit Electronics & Tech (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 15,
+      "fiches": 2,
+      "creation": "2026-10-25",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        4,
+        16
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:51:51+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "santiara.store",
+    "produit": "Kit de Pistola de Soldadura Automatica (pistolet à souder automatique)",
+    "fiche": "https://santiara.store",
+    "prix": 79000,
+    "devise": "CLP",
+    "niche": "Electronics & Tech",
+    "passe": "API mono-produit Electronics & Tech (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 14,
+      "fiches": 3,
+      "creation": "2026-10-27",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        14,
+        1,
+        9
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:51:51+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "songspar.com",
+    "produit": "🔥 Nur noch 2 Stunden · Begrenzter Vorrat 🏆 (produit à préciser : titre TT = bandeau promo)",
+    "fiche": "https://songspar.com",
+    "prix": 47.98,
+    "devise": "EUR",
+    "niche": "Electronics & Tech",
+    "passe": "API mono-produit Electronics & Tech (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 14,
+      "fiches": 2,
+      "creation": "2026-10-16",
+      "w1": "2026-10-19",
+      "visites": 0,
+      "courbe": [
+        5,
+        3,
+        2,
+        8
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:51:51+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "zavero.cl",
+    "produit": "Femme Duo Pro™ | Rasuradora Eléctrica Femenina 2 en 1 (rasoir électrique féminin 2 en 1)",
+    "fiche": "https://zavero.cl",
+    "prix": 29990,
+    "devise": "CLP",
+    "niche": "Electronics & Tech",
+    "passe": "API mono-produit Electronics & Tech (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 13,
+      "fiches": 3,
+      "creation": "2026-10-27",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        7,
+        4,
+        9
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:51:51+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "gadgetprotienda.com",
+    "produit": "Kit idiosa 2 en 1 (kit 2 en 1 à préciser)",
+    "fiche": "https://gadgetprotienda.com",
+    "prix": 99999,
+    "devise": "COP",
+    "niche": "Electronics & Tech",
+    "passe": "API mono-produit Electronics & Tech (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 12,
+      "fiches": 1,
+      "creation": "2026-09-23",
+      "w1": "2026-11-09",
+      "visites": 0,
+      "courbe": [
+        1,
+        0,
+        7
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:51:51+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "globalgearco.com",
+    "produit": "Global Gear - Action Camera (caméra d action)",
+    "fiche": "https://globalgearco.com",
+    "prix": 185,
+    "devise": "NZD",
+    "niche": "Electronics & Tech",
+    "passe": "API mono-produit Electronics & Tech (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 11,
+      "fiches": 1,
+      "creation": "2026-08-19",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        4,
+        12
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:51:51+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "trendcity.pk",
+    "produit": "Flexivo™ – Flexible Silicon Multi-Angle Stand (support multi-angle en silicone)",
+    "fiche": "https://trendcity.pk",
+    "prix": 999,
+    "devise": "PKR",
+    "niche": "Electronics & Tech",
+    "passe": "API mono-produit Electronics & Tech (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 11,
+      "fiches": 5,
+      "creation": "2026-08-25",
+      "w1": "2026-09-07",
+      "visites": 0,
+      "courbe": [
+        3,
+        6,
+        9,
+        10,
+        10,
+        10,
+        11,
+        11
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:51:51+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "nordrelax.com",
+    "produit": "Massage stick (bâton de massage)",
+    "fiche": "https://nordrelax.com",
+    "prix": 899,
+    "devise": "NOK",
+    "niche": "Electronics & Tech",
+    "passe": "API mono-produit Electronics & Tech (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 10,
+      "fiches": 1,
+      "creation": "2026-09-27",
+      "w1": "2026-11-09",
+      "visites": 0,
+      "courbe": [
+        2,
+        0,
+        0,
+        6
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:51:51+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "soothelia.com",
+    "produit": "360° Suction Car Phone Holder (support téléphone voiture à ventouse 360°)",
+    "fiche": "https://soothelia.com",
+    "prix": 29.99,
+    "devise": "USD",
+    "niche": "Electronics & Tech",
+    "passe": "API mono-produit Electronics & Tech (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 10,
+      "fiches": 3,
+      "creation": "2026-10-25",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        8,
+        10
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:51:51+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "tryonira.store",
+    "produit": "Onira Wake™ PRO+ - Alarma Silenciosa de Vibración (réveil silencieux à vibration)",
+    "fiche": "https://tryonira.store",
+    "prix": 1095,
+    "devise": "MXN",
+    "niche": "Electronics & Tech",
+    "passe": "API mono-produit Electronics & Tech (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 10,
+      "fiches": 2,
+      "creation": "2026-10-30",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        9,
+        12
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:51:51+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "vihdzw-k7.myshopify.com",
+    "produit": "Máquina de garras (mini machine à pinces)",
+    "fiche": "https://vihdzw-k7.myshopify.com",
+    "prix": 45,
+    "devise": "USD",
+    "niche": "Travel & Luggage",
+    "passe": "API mono-produit Travel & Luggage (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 18,
+      "fiches": 3,
+      "creation": "2026-10-13",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        7,
+        28
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:52:06+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "vaku.se",
+    "produit": "Handbagage väska (sac bagage cabine)",
+    "fiche": "https://vaku.se",
+    "prix": 2700,
+    "devise": "SEK",
+    "niche": "Travel & Luggage",
+    "passe": "API mono-produit Travel & Luggage (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 17,
+      "fiches": 2,
+      "creation": "2026-08-19",
+      "w1": "2026-10-05",
+      "visites": 0,
+      "courbe": [
+        15,
+        11,
+        3,
+        4,
+        3,
+        11
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:52:06+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "ourlittleoutings.com",
+    "produit": "Fold-Out Diaper Backpack (sac à dos à langer dépliable)",
+    "fiche": "https://ourlittleoutings.com",
+    "prix": 85,
+    "devise": "AUD",
+    "niche": "Travel & Luggage",
+    "passe": "API mono-produit Travel & Luggage (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 15,
+      "fiches": 1,
+      "creation": "2026-10-31",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        24,
+        15
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:52:06+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "soveane.com",
+    "produit": "Soveane - L'écrin nomade (étui de voyage, à préciser)",
+    "fiche": "https://soveane.com",
+    "prix": 34.99,
+    "devise": "EUR",
+    "niche": "Travel & Luggage",
+    "passe": "API mono-produit Travel & Luggage (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 14,
+      "fiches": 1,
+      "creation": "2026-10-21",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        6,
+        12
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:52:06+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "getglobea.com",
+    "produit": "Kit de Grattage Premium (kit de grattage (carte à gratter), à préciser)",
+    "fiche": "https://getglobea.com",
+    "prix": 14.9,
+    "devise": "EUR",
+    "niche": "Travel & Luggage",
+    "passe": "API mono-produit Travel & Luggage (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 12,
+      "fiches": 2,
+      "creation": "2026-10-28",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        19,
+        12
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:52:06+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "glamstick.shop",
+    "produit": "GLAMSTICK (perche ou bâton à préciser (écarter si cosmétique))",
+    "fiche": "https://glamstick.shop",
+    "prix": 24990,
+    "devise": "CLP",
+    "niche": "Travel & Luggage",
+    "passe": "API mono-produit Travel & Luggage (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 11,
+      "fiches": 5,
+      "creation": "2026-10-30",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        9,
+        12
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:52:06+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "theaeronest.com",
+    "produit": "AeroNest 360° Travel Neck Pillow Set (coussin de voyage 360°)",
+    "fiche": "https://theaeronest.com",
+    "prix": 149,
+    "devise": "AED",
+    "niche": "Travel & Luggage",
+    "passe": "API mono-produit Travel & Luggage (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 11,
+      "fiches": 2,
+      "creation": "2026-09-10",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        11,
+        13
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:52:06+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "antojomarket.myshopify.com",
+    "produit": "Carpas Para Moto (housse de protection pour moto)",
+    "fiche": "https://antojomarket.myshopify.com",
+    "prix": 36000,
+    "devise": "COP",
+    "niche": "Arts & Hobbies",
+    "passe": "API mono-produit Arts & Hobbies (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 13,
+      "fiches": 2,
+      "creation": "2026-10-06",
+      "w1": null,
+      "visites": 0,
+      "courbe": []
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:52:22+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "pureliving-weihnachtsbaum.de",
+    "produit": "Künstlicher Weihnachtsbaum aus 100 % PE-Spritzguss, naturgetreuer Tannenbaum (sapin de Noël artificiel)",
+    "fiche": "https://pureliving-weihnachtsbaum.de",
+    "prix": 119.95,
+    "devise": "EUR",
+    "niche": "Arts & Hobbies",
+    "passe": "API mono-produit Arts & Hobbies (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 12,
+      "fiches": 4,
+      "creation": "2026-08-17",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        5,
+        9
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:52:22+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "hebjeh-vi.myshopify.com",
+    "produit": "كاش رادياتور طابل كونسول 250 الف فقط 😱✅ (cache-radiateur console)",
+    "fiche": "https://hebjeh-vi.myshopify.com",
+    "prix": 2500,
+    "devise": "DZD",
+    "niche": "Arts & Hobbies",
+    "passe": "API mono-produit Arts & Hobbies (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 11,
+      "fiches": 5,
+      "creation": "2026-10-03",
+      "w1": "2026-10-05",
+      "visites": 0,
+      "courbe": [
+        8,
+        5,
+        5,
+        2,
+        0,
+        7
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:52:22+01:00",
     "par": "coach-trendtrack"
   }
 ]

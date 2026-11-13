@@ -37,6 +37,21 @@ updated: 2026-11-13
   - 605630802820401 : bleu canard ? ;
   - 606676593809584 : transparent.
 - **Bloqué** : **vérification Temu** (puzzle de tuyaux) sur les fiches produits depuis 15h05 environ. Les pages de recherche passent. Raji la résout à la main, sans contournement. La reprise est automatique ensuite.
+- **Sourcing, suite (15h20-15h50)**. Les fiches lues sont 601099662939845, 603562541170348, 601099666161500, 608917560108173, 605726634248141 et 604384222104195 ; une vérification Temu tombe toutes les 2 fiches, Raji les résout.
+  - **Vers 15h50, Temu bride la session** : tout produit s'affiche « sold out », y compris le bistro qui avait 100 pièces en stock 30 minutes plus tôt.
+  - Aspiration arrêtée, à reprendre plus tard au rythme lent. Constat noté dans la mémoire `sourcing-tabouret-tout-le-menu`.
+- **2 nouveaux DRAFT** (15 au total) :
+  - tabouret industriel noir et bois sans dossier, 71 cm (601099662939845) ;
+  - tabouret industriel carré sans dossier, **lot de 4** (603562541170348).
+- **En cours** :
+  - selle en bois, **à l'unité** (601099666161500) ;
+  - rotin naturel 66 cm (604384222104195) ;
+  - pliant noir 80 cm (608917560108173).
+  - 605726634248141 a le même dessin que le rotin, avec 1 seul en stock : gardé comme source de secours.
+- Outillage du sourcing :
+  - `tb_produits.py` et `tb_fiche_md.py` lisent un champ `lot` (1, 2 ou 4), qui nomme la variante « À l'unité » ou « Lot de 4 » ;
+  - `tb_carrousel.py` fait une cover à un seul tabouret si `lot` vaut 1 ;
+  - tests ajoutés.
 - Outillage : `_Scripts/tb_fiche_md.py` accepte une liste `a_valider` propre à chaque produit, avec un test dans `_Scripts/test_tb_fiche_md.py`. Les H2 des descriptions contiennent tous « tabouret de bar », règle vérifiée par `tb_produits.py`.
 
 ## [2026-11-13] — Tabouret de bar : texte SEO de l'accueil (à valider) et 10e produit (matin, PC Windows)
