@@ -36,7 +36,8 @@ Depuis le 13/11, chaque coach a son navigateur : coach-trendtrack = `playwright-
 **1 page par boutique** : `{q:'<domaine>'}` (actives). Avec le résultat :
 - 0 pub active réelle → `a-surveiller`, `revoir_le` = aujourd'hui + 7 j ;
 - des pubs mais la plus ancienne a moins d'1 mois → `a-surveiller`, `revoir_le` = plus ancienne + 30 j ;
-- pubs vers autre chose que le produit (catalogue, accueil) → `rejete` ;
+- pubs vers la page d'accueil ou un catalogue entier → `rejete` ;
+- pubs vers un AUTRE produit que le best-seller vu dans TT (leçon du 13/11 : aniloa faisait 114 pubs pour une épingle à cheveux, pas pour sa gamelle) → noter ce produit dans `produit_pubs` et le juger LUI (objet valable ? alors on continue avec lui) ; rejeter seulement s'il est hors règles (mode, cosmétique, compléments…) ;
 - **plus de 60 pubs actives réelles** (ou 49-60 si leur nombre monte d'une semaine à l'autre) **ET au moins 5 de plus d'1 mois** → validation complète ci-dessous (règle de la formation : « > 60 ads actives », critère technique obligatoire [013 06:54-09:22] ; « regarder aussi les 49-50 ads si la courbe monte » [013 12:30]).
 Ainsi, 50 pages par heure = jusqu'à ~40 boutiques triées par heure, et la validation complète (5-8 pages) ne sert qu'aux vraies pistes.
 
