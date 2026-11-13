@@ -36,5 +36,28 @@
     "revoir_le": "2026-12-13",
     "ajoute_le": "2026-11-13T08:15:50+01:00",
     "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "tinydiscover.com",
+    "produit": "The Pocket Miniscope (microscope de poche pour enfants)",
+    "fiche": "https://tinydiscover.com/products/miniscope",
+    "prix": 27.95,
+    "niche": "Toys & Games",
+    "passe": "départ Toys & Games (1re semaine de pubs 2026-11-02 = trop jeune)",
+    "tt": {
+      "ads": 62,
+      "fiches": 4,
+      "creation": "2026-10-28",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        40,
+        52
+      ]
+    },
+    "statut": "a-surveiller",
+    "revoir_le": "2026-12-13",
+    "ajoute_le": "2026-11-13T08:21:22+01:00",
+    "par": "coach-trendtrack"
   }
 ]
