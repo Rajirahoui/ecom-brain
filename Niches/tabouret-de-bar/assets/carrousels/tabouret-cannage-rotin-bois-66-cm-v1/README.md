@@ -27,6 +27,8 @@ Généré par `_Scripts/tb_carrousel.py` depuis `fiches-produits/tabouret-cannag
 | 4 | `04-macro-matiere.png` |
 | 5 | `05-tenue.png` |
 | 6 | `07-confort.png` |
-| 7 | `10-cotes.png` |
+| 7 | `09-dossier.png` |
+| 8 | `10-cotes.png` |
+| 9 | `11-avis-client.png` |
 
 Contrôle : voir le journal de nuit du 13/11

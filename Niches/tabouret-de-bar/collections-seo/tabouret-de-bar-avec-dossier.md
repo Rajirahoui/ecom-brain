@@ -1,0 +1,20 @@
+---
+seo_titre: "Tabouret de bar à dossier haut ou bas | Le Tabouret de Bar"
+seo_description: "Mangez à l'îlot bien calé : tabouret de bar avec dossier bas ajouré ou dossier haut enveloppant, en velours, tissu, simili, bois ou transparent."
+intro: "Le **tabouret de bar avec dossier** change tout dès que le **repas** dure : le dos se pose, les épaules se relâchent. Du dossier bas ajouré au dossier haut enveloppant, en velours, tissu, simili, bois ou transparent."
+bouton: "Tout savoir sur le tabouret de bar avec dossier"
+---
+
+## Les tabourets de bar avec dossier sont-ils meilleurs ?
+
+Pour les repas, oui. Sans dossier, le dos travaille en permanence pour rester droit, et l'on finit penché sur le plan ; avec un dossier, il se pose. Le **soutien du dos** joue surtout au niveau des reins : un **maintien lombaire**, même modeste, suffit à tenir un dîner. Il y a aussi la **sécurité des enfants**, qu'un dossier retient quand ils se tortillent. Pour un café au comptoir, en revanche, un tabouret sans dossier reste plus simple à glisser sous le plan.
+
+### Tabouret de bar avec dossier haut ou bas : lequel choisir ?
+
+Le **dossier bas**, de 21,5 à 26,5 cm de haut sur nos modèles, tient les reins et reste discret ; un dossier ajouré ou en losanges laisse passer le regard. Le **dossier haut**, de 30 à plus de 40 cm, monte vers les omoplates : c'est le confort des longues soirées, un dossier suffisamment haut pour reposer son dos. Les coques et les assises enveloppantes combinent les deux, en tenant aussi les côtés, avec un repose-pieds pour les jambes.
+
+### Le dossier d'un tabouret de bar passe-t-il sous le plan de travail ?
+
+Rarement, et ce n'est pas un défaut. Sous un plan de 90 cm, il reste une vingtaine de centimètres entre l'assise et le dessous du plan, moins que la hauteur d'un dossier. Un dossier qui passe sous le plan est donc l'exception : le tabouret reste devant, dossier à hauteur du bord, et il faut prévoir 30 à 40 cm de dégagement derrière l'îlot. Pour tout ranger dessous, comparez la hauteur totale de la fiche au dessous de votre plan.
+
+Pour poser aussi les bras, voyez nos [tabourets de bar avec accoudoirs](/collections/tabouret-de-bar-avec-accoudoir) ; pour la version la plus confortable, nos [chaises de bar](/collections/chaise-de-bar).
