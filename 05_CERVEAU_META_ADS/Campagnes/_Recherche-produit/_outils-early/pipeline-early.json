@@ -38363,9 +38363,24 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T21:59:12+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "revoir_le": "2026-12-08",
+  "meta": {
+   "actives": 19,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": false,
+   "plus_ancienne_pub": "2026-11-08",
+   "liens": "19× valrena.com/products/lampe-frontale-230 (page Valrena), 0 vers le porte-bébé",
+   "note": "pubs vers un autre produit (lampe frontale 230°), trop petit et trop jeune",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=valrena.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "produit_pubs": "Lampe frontale 230° (valrena.com/products/lampe-frontale-230), objet valable ; même nom que « La Frontale 230° » de pattelume.fr (dans la file)"
  },
  {
   "domaine": "unap1u-im.myshopify.com",
@@ -38670,9 +38685,23 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T21:59:12+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "revoir_le": "2026-12-09",
+  "meta": {
+   "actives": 3,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-09",
+   "liens": "3× tappie.hu/products/ergonomikus-babraparna (page Tappie Babrapárna)",
+   "note": "trop petit, trop jeune",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=tappie.hu",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "brightkidco.de",
@@ -41124,9 +41153,15 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-13T21:59:12+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "raison": "doppler fœtal : appareil médical, hors règles ; sans page Meta",
+  "meta": {
+   "note": "aucune page Meta (appareil médical)",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "zenorabuy.com",
@@ -43092,9 +43127,23 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-13T21:59:12+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 6,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": false,
+   "plus_ancienne_pub": "2026-10-28",
+   "liens": "5 lues sur 6, toutes vers /products/snakelace-le-collier-serpent-viral (page Coozy), 0 vers le tableau mural",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=sw2uze-3w.myshopify.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "produit_pubs": "Snakelace, collier serpent (bijou de tenue) ; products.json ne contient plus que lui, le tableau mural a disparu",
+  "raison": "pubs vers un collier (bijou, mode : hors règles) ; le tableau mural n'est plus en boutique"
  },
  {
   "domaine": "bambinioco.com",
@@ -43490,9 +43539,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T22:24:48+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-20",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=squishbundle.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "momellebabies.com",
@@ -43543,9 +43604,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T22:24:48+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-20",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=locaro.nl",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "trymamapalm.com",
@@ -43704,9 +43777,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T22:24:48+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-20",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=helloglowmate.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "toastywrap.co",
@@ -43730,9 +43815,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T22:24:48+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-20",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=toastywrap.co",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "ludikoo.fr",
@@ -43756,9 +43853,22 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T22:24:48+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-20",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=ludikoo.fr",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "note_fiche": "livre d'activités à manipuler (quiet book), pas un livre imprimé"
  },
  {
   "domaine": "xn--babakuck-23a.hu",
@@ -43893,9 +44003,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T22:24:48+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-20",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=waverlygoods.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "mothershaven.co.za",
@@ -43924,7 +44046,7 @@
  },
  {
   "domaine": "huskerdu.dk",
-  "produit": "nature à préciser",
+  "produit": "Husker du-bogen (livre imprimé)",
   "fiche": null,
   "prix": null,
   "devise": "DKK",
@@ -43943,10 +44065,16 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-13T22:24:48+01:00",
   "par": "session principale (TT sans agent)",
-  "note": "nature à préciser (titre TT vide ou illisible)"
+  "note": "nature à préciser (titre TT vide ou illisible)",
+  "raison": "livre imprimé (« Husker du-bogen », exemplaire imprimé en plus, pack famille) : hors règles ; jugé sur products.json, sans page Meta",
+  "meta": {
+   "note": "aucune page Meta (hors règles d'après la boutique)",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "palspaus.com",
@@ -45159,6 +45287,386 @@
   "priorite": "basse",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T22:34:46+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "pixeltorch.uk",
+  "produit": "Pixel Torch – From Screen to Reality",
+  "fiche": "https://pixeltorch.uk/products/pixel-torch",
+  "prix": 19.95,
+  "devise": "GBP",
+  "niche": "Baby & Parenting",
+  "passe": "site : Baby & Parenting 0 ad (créées du 15/08 au 06/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-09-06",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    5,
+    5,
+    5,
+    6,
+    16,
+    12,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T22:39:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mamarest.store",
+  "produit": "MamaRest® Baby Feeding Arm Pillow — Soft Support for Mom & Baby",
+  "fiche": "https://mamarest.store/products/mamarest%C2%AE-baby-feeding-arm-pillow-soft-support-for-mom-baby",
+  "prix": 20,
+  "devise": "USD",
+  "niche": "Baby & Parenting",
+  "passe": "site : Baby & Parenting 0 ad (créées du 15/08 au 06/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-05",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T22:39:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tapinou.com",
+  "produit": "Peluche Tapinou ®",
+  "fiche": "https://tapinou.com/products/tapinou",
+  "prix": 109.99,
+  "devise": "EUR",
+  "niche": "Baby & Parenting",
+  "passe": "site : Baby & Parenting 0 ad (créées du 15/08 au 06/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-05",
+   "w1": null,
+   "visites": 6396,
+   "courbe": [
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T22:39:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "fe2gie-au.myshopify.com",
+  "produit": "Calentador de Mamaderas",
+  "fiche": "https://fe2gie-au.myshopify.com/products/calentador-de-mamaderas-copia",
+  "prix": 26990,
+  "devise": "CLP",
+  "niche": "Baby & Parenting",
+  "passe": "site : Baby & Parenting 0 ad (créées du 15/08 au 06/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-05",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T22:39:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "llumera.store",
+  "produit": "Lumera™ Minik Eller Anı Kiti",
+  "fiche": "https://llumera.store/products/lumera%E2%84%A2-minik-eller-ani-kiti",
+  "prix": 1199,
+  "devise": "TRY",
+  "niche": "Baby & Parenting",
+  "passe": "site : Baby & Parenting 0 ad (créées du 15/08 au 06/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-09-03",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    2,
+    2,
+    4,
+    11,
+    12,
+    14,
+    16,
+    3,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T22:39:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "bomae.store",
+  "produit": "Bomae X Pillow",
+  "fiche": "https://bomae.store/products/x-pillow",
+  "prix": 39.99,
+  "devise": "USD",
+  "niche": "Baby & Parenting",
+  "passe": "site : Baby & Parenting 0 ad (créées du 15/08 au 06/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 5,
+   "creation": "2026-09-03",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    2,
+    1,
+    5,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T22:39:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "coconmaternite.com",
+  "produit": "Cocon Absolu · Coussin + Traversin de Maternité Cocon™",
+  "fiche": "https://coconmaternite.com/products/coussin-traversin-maternite-cocon-absolu",
+  "prix": 84.9,
+  "devise": "EUR",
+  "niche": "Baby & Parenting",
+  "passe": "site : Baby & Parenting 0 ad (créées du 15/08 au 06/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-09-02",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    5,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T22:39:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "baby-steps.com.mx",
+  "produit": "Arnés Andador para Caminar",
+  "fiche": "https://baby-steps.com.mx/products/arnes-para-bebes",
+  "prix": 699,
+  "devise": "MXN",
+  "niche": "Baby & Parenting",
+  "passe": "site : Baby & Parenting 0 ad (créées du 15/08 au 06/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-02",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    1,
+    3,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T22:39:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "pillebaby.com",
+  "produit": "PilleKuckó™ - a fekvőhellyé nyitható pelenkázótáska",
+  "fiche": "https://pillebaby.com/products/pille-kucko",
+  "prix": 14900,
+  "devise": "HUF",
+  "niche": "Baby & Parenting",
+  "passe": "site : Baby & Parenting 0 ad (créées du 15/08 au 06/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-02",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    7,
+    5,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T22:39:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "pasyu.com",
+  "produit": "Pasyu Baby Walking Harness — Breathable Learn-to-Walk Support",
+  "fiche": "https://pasyu.com/products/baby-walking-harness-to-help-babies-learn-to-walk",
+  "prix": 39.99,
+  "devise": "USD",
+  "niche": "Baby & Parenting",
+  "passe": "site : Baby & Parenting 0 ad (créées du 15/08 au 06/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-01",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    3,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T22:39:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lolyne.com",
+  "produit": "LolyPorté™ – Porte-bébé compact & léger",
+  "fiche": "https://lolyne.com/products/lolyporte-porte-bebe-compact-leger",
+  "prix": 34.9,
+  "devise": "EUR",
+  "niche": "Baby & Parenting",
+  "passe": "site : Baby & Parenting 0 ad (créées du 15/08 au 06/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 5,
+   "creation": "2026-09-01",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    5,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T22:39:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "petitlune.com",
+  "produit": "NestPack — Le sac à langer qui devient couffin",
+  "fiche": "https://petitlune.com/products/nestpack-le-sac-a-langer-qui-devient-couffin",
+  "prix": 49.99,
+  "devise": "EUR",
+  "niche": "Baby & Parenting",
+  "passe": "site : Baby & Parenting 0 ad (créées du 15/08 au 06/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 4,
+   "creation": "2026-09-01",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    1,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T22:39:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "movifold.com",
+  "produit": "Smart Multicook",
+  "fiche": "https://movifold.com/products/smart-multicook",
+  "prix": 12,
+  "devise": "EUR",
+  "niche": "Baby & Parenting",
+  "passe": "site : Baby & Parenting 0 ad (créées du 15/08 au 06/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-08-31",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    1,
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T22:39:28+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
