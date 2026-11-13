@@ -24,7 +24,7 @@ Réponds en français.
    - boutiques : `async (page) => JSON.stringify(await page.context().__tt({filtres}, {field:'activeAds', direction:'desc'}, nbPages))` ;
    - filtre de niche : `...page.context().__ttNiche('Pet Supplies')` (noms : Pet Supplies, Baby & Parenting, Toys & Games, Home & Garden, Sports & Outdoors, Automotive, Electronics & Tech, Travel & Luggage, Arts & Hobbies, Gifts & Events) ;
    - chaque ligne : d (domaine), a (ads actives), tot, p (fiches), cr (création boutique), w1 (1re semaine à ≥ 3 pubs), v (visites), courbe (ads actives par semaine), t / pr / u (best-seller : titre, prix, URL).
-   - Grandes réponses : passe `filename` (dans `C:\Users\redle\OneDrive\Bureau\Ecom Brain Reda\.playwright-mcp\`) puis lis le fichier avec Python (`python -I`, `sys.stdout.reconfigure(encoding='utf-8')`).
+   - Grandes réponses : `filename` de `browser_run_code_unsafe` CHARGE du code, il n'enregistre rien. Filtre donc dans la fonction elle-même et ne renvoie que les lignes utiles. Pour l'anti-doublon, charge une fois la liste des domaines déjà vus dans le contexte (ex. `page.context().__vus = new Set([...])`, construite avec Python depuis les .md, `deja-vus2.txt` et la file), puis filtre avec.
 3. Ne JAMAIS afficher les en-têtes des requêtes (cookie de session). Jamais la vue saisonnière BFCM (`seasonalOperation`), c'est l'an dernier.
 
 ## La méthode des coachs (013) — dans cet ordre, NICHE PAR NICHE

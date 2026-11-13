@@ -1,1 +1,40 @@
-[]
+[
+  {
+    "domaine": "coozen.com",
+    "produit": "Musselin-Decke aus 100 % Baumwolle (couverture mousseline en coton, best-seller TT)",
+    "fiche": "https://coozen.com/products/musselin-decke",
+    "prix": 39.99,
+    "niche": "Baby & Parenting",
+    "passe": "ouvrir b Baby & Parenting (pubs reparties de zéro le 2026-11-02)",
+    "tt": {
+      "ads": 91,
+      "fiches": 5,
+      "creation": "2026-07-14",
+      "w1": "2026-08-03",
+      "visites": 0,
+      "courbe": [
+        2,
+        1,
+        4,
+        6,
+        2,
+        0,
+        5,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        14,
+        91
+      ]
+    },
+    "statut": "a-surveiller",
+    "revoir_le": "2026-12-13",
+    "ajoute_le": "2026-11-13T08:15:50+01:00",
+    "par": "coach-trendtrack"
+  }
+]
