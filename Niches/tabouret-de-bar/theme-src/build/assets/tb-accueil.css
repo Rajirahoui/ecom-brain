@@ -18,9 +18,9 @@
 .tb .btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 24px;border-radius:4px;font-size:15px;font-weight:600;transition:background .2s,color .2s}
 .tb .btn-noir{background:var(--noir);color:var(--blanc)}
 .tb .btn-noir:hover{background:#000}
-.tb .btn-clair{background:var(--creme);border:1px solid var(--noir)}
-.tb .btn-ligne{border:1px solid var(--noir);background:var(--blanc)}
-.tb .btn-ligne:hover,.tb .btn-clair:hover{background:var(--noir);color:var(--blanc)}
+.tb .btn-clair{background:var(--noir);color:var(--blanc);border:1px solid var(--noir)}
+.tb .btn-ligne{border:1px solid var(--noir);background:var(--noir);color:var(--blanc)}
+.tb .btn-ligne:hover,.tb .btn-clair:hover{background:#000;color:var(--blanc)}
 .tb .ico{width:22px;height:22px;flex:none;stroke:currentColor;fill:none;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
 .tb .cache{position:relative}
 .tb .tag-cache{position:absolute;top:12px;right:12px;z-index:5;font-size:12px;background:var(--noir);color:var(--blanc);padding:4px 10px;border-radius:4px}
@@ -57,7 +57,7 @@
 .tb .heros h1{font-size:42px;font-weight:800;text-transform:uppercase;letter-spacing:5.5px;line-height:1.15}
 .tb .heros h1 span{display:block;font-size:45px;font-weight:400;letter-spacing:1px}
 .tb .heros .avis{font-size:13px;border:1px dashed rgba(255,255,255,.7);padding:3px 10px;border-radius:4px;margin-bottom:22px}
-.tb .heros .btn{background:var(--blanc);color:var(--noir);margin-top:26px}
+.tb .heros .btn{background:var(--noir);color:var(--blanc);margin-top:26px}
 .tb .heros .reass{list-style:none;display:flex;gap:18px;flex-wrap:wrap;justify-content:center;margin-top:22px;font-size:13px}
 @media (max-width:767px){.tb .heros{grid-template-columns:1fr;height:auto}
 .tb .heros .pan{height:300px}
@@ -95,6 +95,33 @@
 .tb .room .pc .pc-img{aspect-ratio:1/1}
 .tb .room .pc .pc-badges{display:none}
 .tb .room .carrousel .fleche{display:none}}
+.tb .chapeau{max-width:720px;margin:0 auto;font-size:15px;line-height:1.6}
+.tb .cc-chapeau{padding:0 10px 18px;margin:0}
+.tb .styles-chapeau{padding:0 10px 22px;margin:0}
+.tb .room .room-txt{max-width:560px;margin:0 auto;text-align:left}
+.tb .room .entete-room{max-width:560px;margin:0 auto;text-align:left}
+.tb .room .room-txt p{margin-top:14px;line-height:1.65}
+.tb .room .room-txt .btn{margin-top:22px}
+.tb .hauteurs-bloc,.tb .guide{display:grid;grid-template-columns:1fr 1fr;gap:var(--g);padding:24px var(--g)}
+.tb .hauteurs-bloc .photo img,.tb .guide .photo img{width:100%;height:100%;aspect-ratio:1/1;object-fit:cover}
+.tb .hauteurs-bloc .txt,.tb .guide .txt{background:var(--creme);display:flex;flex-direction:column;justify-content:center;padding:44px 56px}
+.tb .hauteurs-bloc .txt p,.tb .guide .txt p{margin-top:14px;max-width:580px;line-height:1.65}
+.tb .hauteurs-liste{list-style:none;margin:22px 0 0;padding:0;border-top:1px solid var(--trait);max-width:580px}
+.tb .hauteurs-liste a{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:14px 0;border-bottom:1px solid var(--trait)}
+.tb .hauteurs-liste h3{margin:0;font-size:17px;font-weight:600}
+.tb .hauteurs-liste span{font-size:14px;color:var(--gris);text-align:right}
+.tb .hauteurs-liste a:hover h3{text-decoration:underline}
+.tb .guide .photo{order:2}
+.tb .guide ol{margin:16px 0 0;padding-left:22px;max-width:580px}
+.tb .guide li{margin-bottom:10px;line-height:1.6}
+.tb .guide .btn{margin-top:22px;align-self:flex-start}
+@media (max-width:767px){.tb .hauteurs-bloc,.tb .guide{grid-template-columns:1fr;padding:16px 0}
+.tb .hauteurs-bloc .txt,.tb .guide .txt{padding:24px 16px}
+.tb .guide .photo{order:0}
+.tb .hauteurs-liste a{flex-direction:column;gap:2px}
+.tb .hauteurs-liste span{text-align:left}
+.tb .room .room-txt{order:3;padding:16px 16px 0}
+.tb .chapeau{padding-left:16px;padding-right:16px}}
 .tb .pc{display:block}
 .tb .pc-img{position:relative;aspect-ratio:1/1;overflow:hidden;background:var(--creme)}
 .tb .pc-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .35s}

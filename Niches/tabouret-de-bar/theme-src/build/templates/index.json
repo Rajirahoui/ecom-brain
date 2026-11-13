@@ -25,8 +25,7 @@
     "tb_ilot": {
       "type": "tb-ilot",
       "settings": {
-        "img_1": "shopify://shop_images/provisoire-08-lusso-bar-stool-cream-velvet-focal.jpg",
-        "img_2": "shopify://shop_images/provisoire-09-lusso-bar-stool-cream-velvet-at-kitchen-island.jpg"
+        "img_1": "shopify://shop_images/provisoire-09-lusso-bar-stool-cream-velvet-at-kitchen-island.jpg"
       }
     },
     "tb_coups_de_coeur": {
@@ -62,7 +61,9 @@
     },
     "tb_hauteurs": {
       "type": "tb-hauteurs",
-      "settings": {}
+      "settings": {
+        "img_1": "shopify://shop_images/accueil-ilot-velours-bleu.jpg"
+      }
     },
     "tb_manifeste": {
       "type": "tb-manifeste",
@@ -84,7 +85,9 @@
     },
     "tb_annonce_marque": {
       "type": "tb-annonce-marque",
-      "settings": {}
+      "settings": {
+        "img_1": "shopify://shop_images/accueil-guide-hauteur-lin-gris.jpg"
+      }
     },
     "tb_promesse": {
       "type": "tb-promesse",

@@ -17,8 +17,8 @@
 .tb .btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 24px;border-radius:4px;font-size:15px;font-weight:600;transition:background .2s,color .2s}
 .tb .btn-noir{background:var(--noir);color:var(--blanc)}
 .tb .btn-noir:hover{background:#000}
-.tb .btn-ligne{border:1px solid var(--noir);background:var(--blanc)}
-.tb .btn-ligne:hover{background:var(--noir);color:var(--blanc)}
+.tb .btn-ligne{border:1px solid var(--noir);background:var(--noir);color:var(--blanc)}
+.tb .btn-ligne:hover{background:#000;color:var(--blanc)}
 .tb .ico{width:22px;height:22px;flex:none;stroke:currentColor;fill:none;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
 .tb .cache{position:relative}
 .tb .tag-cache{position:absolute;top:12px;right:12px;z-index:5;font-size:12px;background:var(--noir);color:var(--blanc);padding:4px 10px;border-radius:4px}

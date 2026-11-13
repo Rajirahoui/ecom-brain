@@ -127,6 +127,16 @@ def test_accueil_assez_de_strong_et_chapeaux():
     assert "[Ton histoire" not in f["sections/tb-promesse.liquid"]
 
 
+def test_accueil_aucun_gras_en_double():
+    import re
+    f = tb.construire()
+    index = json.loads(f["templates/index.json"])
+    gras = [re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", g)).strip().lower()
+            for c in index["order"] if not index["sections"][c].get("disabled")
+            for g in re.findall(r"<strong>(.*?)</strong>", f[f"sections/{index['sections'][c]['type']}.liquid"], re.S)]
+    assert len(gras) == len(set(gras)), sorted(g for g in set(gras) if gras.count(g) > 1)
+
+
 def test_tous_les_cta_sont_noirs():
     import re
     f = tb.construire()
