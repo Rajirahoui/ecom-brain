@@ -8,6 +8,7 @@
   </div>
   <div class="wrap hp-txt">
     {%- if section.settings.badge != blank -%}<span class="hp-badge">{{ section.settings.badge | escape }}</span>{%- endif -%}
+    {% render 'cl-etoiles', total: shop.metafields.cal.avis_agregat.value, variante: 'hero' %}
     <h1 class="serif h1" style="font-weight: 600">{{ section.settings.titre | escape }}</h1>
     <p class="hp-chapo">{{ section.settings.texte | escape }}</p>
     <div style="display: flex; gap: 14px; flex-wrap: wrap">

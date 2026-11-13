@@ -4,7 +4,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "outils"))
 import pytest  # noqa: E402
-from avis import charges  # noqa: E402
+from avis import agregat, charges  # noqa: E402
 
 
 def avis(t):
@@ -33,3 +33,13 @@ def test_une_annonce_sans_note_ne_pose_rien():
 def test_un_texte_qui_ne_colle_plus_au_releve_arrete_tout():
     with pytest.raises(SystemExit):
         charges({"R1": [{"index": 1, "texte": "deux, retouche"}]}, RELEVE, {})
+
+
+def test_l_agregat_compte_chaque_annonce_une_fois_et_seulement_si_affichee():
+    rel = {"releve_le": "2026-11-13", "annonces": {
+        "A": {"note": 4.0, "notes": 100, "fiches": ["a1", "a2", "a3"]},
+        "B": {"note": 5.0, "notes": 300, "fiches": ["b1"]},
+        "C": {"note": 1.0, "notes": 999, "fiches": ["c1"]},
+    }}
+    ag = agregat(rel, {"a1", "a2", "a3", "b1"})
+    assert ag == {"note": 4.8, "n": 400, "annonces": 2, "releve_le": "2026-11-13"}

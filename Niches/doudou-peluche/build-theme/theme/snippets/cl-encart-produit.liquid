@@ -30,6 +30,7 @@
     <span class="cl-encart-prod-corps">
       <span class="cl-encart-prod-pastille">Le modèle dont parle ce guide</span>
       <span class="cl-encart-prod-t">{{ p.title }}</span>
+      {% render 'cl-etoiles', produit: p, variante: 'carte' %}
       {%- if benefices != blank -%}
       <span class="cl-encart-prod-b">
         {%- for b in benefices limit: 3 -%}<span>{{ b | strip_html | strip }}</span>{%- endfor -%}

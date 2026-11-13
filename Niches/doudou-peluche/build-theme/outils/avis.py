@@ -118,6 +118,17 @@ def charges(selection, releve_, urls):
     return out
 
 
+def agregat(releve_, affichees):
+    """Note de la boutique pour l'accueil : moyenne ponderee par le nombre de notes,
+    UNE fois par annonce (quatorze fiches kawaii ne comptent pas quatorze fois), et
+    seulement sur les annonces dont au moins une fiche affiche ses avis."""
+    tenues = [a for a in releve_["annonces"].values()
+              if a["notes"] and affichees & set(a["fiches"])]
+    n = sum(a["notes"] for a in tenues)
+    return {"note": round(sum(a["note"] * a["notes"] for a in tenues) / n, 1), "n": n,
+            "annonces": len(tenues), "releve_le": releve_["releve_le"]}
+
+
 M_SET = """mutation($m:[MetafieldsSetInput!]!){ metafieldsSet(metafields:$m){
   metafields{ key } userErrors{ field message } } }"""
 
@@ -146,7 +157,9 @@ def poser(ecrire):
             {"ownerId": ids[h], "namespace": "cal", "key": "avis",
              "type": "json", "value": json.dumps(x["charge"], ensure_ascii=False)},
         ]
+    ag = agregat(rel, {h for h in a_poser if h in ids})
     print(f"\n{len(lot) // 3} fiche(s), {len(lot)} metachamp(s)")
+    print(f"accueil : {ag['note']}/5 sur {ag['n']} notes, {ag['annonces']} annonces")
     if not ecrire:
         print("Essai a blanc. Relancer avec --ecrire.")
         return
@@ -154,6 +167,11 @@ def poser(ecrire):
         r = graphql(env, M_SET, {"m": lot[i:i + 25]})
         if r["data"]["metafieldsSet"]["userErrors"]:
             raise SystemExit(f"ARRET : {r['data']['metafieldsSet']['userErrors']}")
+    shop = graphql(env, "{ shop { id } }")["data"]["shop"]["id"]
+    r = graphql(env, M_SET, {"m": [{"ownerId": shop, "namespace": "cal", "key": "avis_agregat",
+                                     "type": "json", "value": json.dumps(ag)}]})
+    if r["data"]["metafieldsSet"]["userErrors"]:
+        raise SystemExit(f"ARRET : {r['data']['metafieldsSet']['userErrors']}")
     print("Ecrit.")
 
 

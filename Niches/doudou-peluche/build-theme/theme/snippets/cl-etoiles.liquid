@@ -1,0 +1,59 @@
+{%- comment -%}
+  CALINUAGE, la ligne d'étoiles. Copie de `ch-etoiles` (Chateliers).
+
+  Source unique : `produit.metafields.cal.note` et `.avis_n`, écrits par
+  `build-theme/outils/avis.py` depuis un relevé daté chez le fournisseur ; pour
+  l'accueil, `shop.metafields.cal.avis_agregat` (une fois par annonce, jamais
+  une fois par fiche). Ce snippet ne calcule rien, n'arrondit rien.
+
+  Un produit sans note ne rend RIEN : une ligne d'étoiles vide vaudrait aveu.
+  Le mot « fournisseur » reste collé au compteur : sans lui la page attribue à
+  Calinuage les clients d'un autre vendeur (décision de Raji du 2026-09-17).
+
+  Paramètres : produit (sauf si total), variante 'fiche' (défaut) | 'carte' | 'hero',
+  total {note, n} pour l'accueil.
+{%- endcomment -%}
+{%- liquid
+  assign cl_v = variante | default: 'fiche'
+  if total
+    assign cl_note = total.note
+    assign cl_n = total.n
+  else
+    assign cl_note = produit.metafields.cal.note.value
+    assign cl_n = produit.metafields.cal.avis_n.value
+  endif
+-%}
+{%- if cl_note and cl_n and cl_n > 0 -%}
+{%- liquid
+  assign cl_txt = cl_note | replace: '.', ','
+  comment
+    Pas de séparateur de milliers en Liquid : composé à la main, nowrap pour que l'espace ne coupe jamais.
+  endcomment
+  assign cl_aff = cl_n
+  if cl_n >= 1000
+    assign cl_mil = cl_n | divided_by: 1000
+    assign cl_reste = cl_n | modulo: 1000 | prepend: '00' | slice: -3, 3
+    assign cl_aff = cl_mil | append: ' ' | append: cl_reste
+  endif
+  assign cl_pleines = cl_note | round
+  if cl_v == 'carte'
+    assign cl_t = 14
+  else
+    assign cl_t = 16
+  endif
+-%}
+<span class="cl-etoiles cl-etoiles-{{ cl_v }}" style="display: flex; align-items: center; gap: 6px; flex-wrap: wrap;{% if cl_v == 'fiche' %} margin-top: -12px; color: #273444;{% endif %} font-size: {% if cl_v == 'carte' %}13px{% else %}14px{% endif %}">
+  <span style="display: flex; gap: 1px" role="img" aria-label="{{ cl_txt }} sur 5">
+    {%- for i in (1..5) -%}
+      {%- if i <= cl_pleines -%}<svg width="{{ cl_t }}" height="{{ cl_t }}" viewBox="0 0 24 24" fill="#F2B441" stroke="#B97A0B" stroke-width="1.2" aria-hidden="true"><path d="M12 2l3 6.5 7 .8-5.2 4.7 1.4 6.9L12 17.5 5.8 20.9l1.4-6.9L2 9.3l7-.8z"></path></svg>
+      {%- else -%}<svg width="{{ cl_t }}" height="{{ cl_t }}" viewBox="0 0 24 24" fill="none" stroke="#B97A0B" stroke-width="1.4" aria-hidden="true"><path d="M12 2l3 6.5 7 .8-5.2 4.7 1.4 6.9L12 17.5 5.8 20.9l1.4-6.9L2 9.3l7-.8z"></path></svg>{%- endif -%}
+    {%- endfor -%}
+  </span>
+  <strong>{{ cl_txt }}/5</strong>
+  {%- if cl_v == 'fiche' -%}
+    <a href="#avis" style="text-decoration: underline; white-space: nowrap">{{ cl_aff }} avis fournisseur</a>
+  {%- else -%}
+    <span style="white-space: nowrap; opacity: .8">{{ cl_aff }} avis fournisseur</span>
+  {%- endif -%}
+</span>
+{%- endif -%}
