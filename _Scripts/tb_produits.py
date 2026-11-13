@@ -63,18 +63,20 @@ def metafield(cle: str, valeur, typ: str = "single_line_text_field") -> dict:
 
 
 def construire_entree(f: dict, fichiers: list[dict] | None, existant: dict | None) -> dict:
-    variante = {"optionValues": [{"optionName": "Quantité", "name": "Lot de 2"}],
+    lot = int(f.get("lot", 2))
+    nom_lot = "À l'unité" if lot == 1 else f"Lot de {lot}"
+    variante = {"optionValues": [{"optionName": "Quantité", "name": nom_lot}],
                 "price": f"{f['prix_provisoire']:.2f}", "sku": "TB-" + f["temu"],
                 "inventoryPolicy": "CONTINUE",
                 "inventoryItem": {"tracked": False, "requiresShipping": True}}
     if f.get("poids_kg"):
-        variante["inventoryItem"]["measurement"] = {"weight": {"value": round(f["poids_kg"] * 2, 2), "unit": "KILOGRAMS"}}
+        variante["inventoryItem"]["measurement"] = {"weight": {"value": round(f["poids_kg"] * lot, 2), "unit": "KILOGRAMS"}}
     entree = {
         "title": f["titre"], "handle": f["handle"], "descriptionHtml": f["description_html"],
         "vendor": "Le Tabouret de Bar", "productType": "Tabouret de bar", "status": "DRAFT",
         "tags": sorted(set(f["tags"] + ["prix-provisoire", "temu-" + f["temu"]])),
         "seo": {"title": f["seo_titre"], "description": f["seo_description"]},
-        "productOptions": [{"name": "Quantité", "values": [{"name": "Lot de 2"}]}],
+        "productOptions": [{"name": "Quantité", "values": [{"name": nom_lot}]}],
         "variants": [variante],
         "metafields": [metafield("puces", f["puces"]), metafield("caracteristiques", f["caracteristiques"]),
                        metafield("faq", f["faq"]), metafield("couleur", f["couleur"]),

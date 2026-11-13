@@ -6,6 +6,7 @@ Une fiche = un carrousel (`assets/carrousels/`) + une description SEO. Source de
 |---|---|---|---|
 | [Tabouret de bar beige en tissu, dossier coquille, réglable — lot de 2](tabouret-coque-tissu-beige.md) | Temu 601099671624751 | 209.90 € | `tabouret-de-bar-beige-tissu-reglable-lot-de-2` |
 | [Tabouret de bar à coussins, tissu vert, réglable — lot de 2](tabouret-coussins-tissu-vert.md) | Temu 601101558970824 | 229.90 € | `tabouret-de-bar-vert-confortable-reglable-lot-de-2` |
+| [Tabouret de bar industriel carré sans dossier, bois rustique et métal noir, 72 cm — lot de 4](tabouret-industriel-carre-sans-dossier-lot-4.md) | Temu 603562541170348 | 179.90 € | `tabouret-de-bar-industriel-carre-sans-dossier-lot-de-4` |
 | [Tabouret de bar industriel noir et bois vieilli, sans dossier, 71 cm — lot de 2](tabouret-industriel-noir-bois-sans-dossier.md) | Temu 601099662939845 | 99.90 € | `tabouret-de-bar-industriel-noir-et-bois-lot-de-2` |
 | [Tabouret de bar simili cuir marron, 4 pieds acier — lot de 2](tabouret-simili-cuir-marron.md) | Temu 601102599222829 | 299.90 € | `tabouret-de-bar-simili-cuir-marron-65-cm-lot-de-2` |
 | [Tabouret de bar simili cuir gris, pied chromé et accoudoirs — lot de 2](tabouret-simili-gris-chrome-accoudoirs.md) | Temu 605581544943010 | 209.90 € | `tabouret-de-bar-gris-chrome-accoudoirs-lot-de-2` |

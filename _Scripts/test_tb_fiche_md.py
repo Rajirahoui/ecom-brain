@@ -21,3 +21,9 @@ def test_a_valider_propre_au_produit_ajoute_a_la_liste_commune():
 def test_sans_a_valider_la_liste_commune_reste_seule():
     bloc = fm.rendre(FICHE).split("## À valider avant la mise en ligne")[1]
     assert bloc.count("- [ ]") == 4
+
+
+def test_prix_annonce_le_bon_conditionnement():
+    assert "le lot de 4" in fm.rendre(dict(FICHE, lot=4))
+    assert "l'unité" in fm.rendre(dict(FICHE, lot=1))
+    assert "le lot de 2" in fm.rendre(FICHE)

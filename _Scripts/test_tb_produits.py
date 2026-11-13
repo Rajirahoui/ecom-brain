@@ -40,3 +40,13 @@ def test_traiter_refuse_une_fiche_dont_un_titre_n_a_pas_tabouret_de_bar(tmp_path
     monkeypatch.setattr(tp, "produit_existant", lambda h: (_ for _ in ()).throw(AssertionError("ne doit pas appeler Shopify")))
     with pytest.raises(ValueError, match="tabouret de bar"):
         tp.traiter("x")
+
+
+def test_lot_de_4_et_unite_nomment_la_variante_et_multiplient_le_poids():
+    e4 = tp.construire_entree(dict(FICHE, lot=4, poids_kg=5.0), None, None)
+    assert e4["variants"][0]["optionValues"][0]["name"] == "Lot de 4"
+    assert e4["productOptions"][0]["values"][0]["name"] == "Lot de 4"
+    assert e4["variants"][0]["inventoryItem"]["measurement"]["weight"]["value"] == 20.0
+    e1 = tp.construire_entree(dict(FICHE, lot=1), None, None)
+    assert e1["variants"][0]["optionValues"][0]["name"] == "À l'unité"
+    assert tp.construire_entree(FICHE, None, None)["variants"][0]["optionValues"][0]["name"] == "Lot de 2"

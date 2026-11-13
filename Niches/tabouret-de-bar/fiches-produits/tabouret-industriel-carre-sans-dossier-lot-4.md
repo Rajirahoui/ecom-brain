@@ -1,0 +1,98 @@
+---
+type: fiche-produit
+niche: "Tabouret de bar"
+produit: "Tabouret de bar industriel carré sans dossier, bois rustique et métal noir, 72 cm — lot de 4"
+fournisseur: "Temu 603562541170348"
+carrousel: "assets/carrousels/tabouret-industriel-carre-sans-dossier-lot-4-v1/"
+statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
+source_donnees: "tabouret-industriel-carre-sans-dossier-lot-4.json"
+---
+
+# Fiche produit — Tabouret de bar industriel carré sans dossier, bois rustique et métal noir, 72 cm — lot de 4
+
+> Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-industriel-carre-sans-dossier-lot-4.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
+> Chiffres = fournisseur (`refs/temu-603562541170348/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
+
+## SEO
+
+| Champ | Valeur |
+|---|---|
+| Titre (H1) | Tabouret de bar industriel carré sans dossier, bois rustique et métal noir, 72 cm — lot de 4 |
+| Titre SEO (55 car.) | Tabouret de bar industriel sans dossier 72 cm, lot de 4 |
+| Meta description (149 car.) | Lot de 4 tabourets de bar industriels sans dossier : assise carrée décor bois rustique, structure en métal noir, repose-pieds à 23 cm, 72 cm, 150 kg. |
+| URL | `/products/tabouret-de-bar-industriel-carre-sans-dossier-lot-de-4` |
+| Collections (tags) | tabouret-de-bar-industriel, tabouret-de-bar-metal, tabouret-de-bar-noir-et-bois, tabouret-de-bar-sans-dossier, tabouret-de-bar-cuisine, chaise-de-bar, chaise-de-bar-cuisine |
+
+## Prix
+
+Provisoire : **179.90 €** le lot de 4 (fournisseur 70.54 € × 2,5, arrondi à ,90). Tag `prix-provisoire`. Le vrai prix se fixe à l'étape 3.
+
+## Puces
+
+- **Un lot de 4**, pour tout l'îlot d'un coup
+- **Assise à 72 cm**, pour un plan de 89 à 99 cm
+- **Sans dossier**, ils se rangent sous le plan
+- **Tient 150 kg**, sur une structure en métal noir
+
+## Description
+
+**Quatre tabourets de bar industriels, pour tout l'îlot d'un coup.** Une assise carrée au décor bois rustique, un cadre en métal noir et un repose-pieds à 23 cm du sol : le tabouret de bar sans dossier qui se range sous le plan, à 72 cm de haut.
+
+### Un tabouret de bar sans dossier qui se fait oublier
+
+- Rangés sous l'îlot, les quatre tabourets libèrent le passage.
+- Un cadre repose-pieds sur les quatre côtés, à 23 cm du sol.
+- Une assise carrée de 30 × 30 cm, facile à essuyer.
+
+### Le tabouret de bar bois rustique et métal noir
+
+Un décor bois rustique sur l'assise, des tubes carrés en métal noir mat : le style atelier qui va avec un îlot en bois, en béton ou tout blanc.
+
+### Un tabouret de bar solide, livré par 4
+
+Le fabricant annonce 150 kg par tabouret et conseille un plan de 89 à 99 cm. Livrés à monter, par lot de 4.
+
+## Caractéristiques
+
+| | |
+|---|---|
+| Assise | carrée, 30 × 30 cm, panneau de fibres décor bois rustique |
+| Structure | tubes carrés en métal, noir mat |
+| Hauteur d'assise | 72 cm, fixe |
+| Plan conseillé | 89 à 99 cm (donnée du fabricant) |
+| Repose-pieds | cadre en métal à 23 cm du sol |
+| Dossier | sans |
+| Charge maximale | 150 kg par tabouret (donnée du fabricant) |
+| Poids | 13 kg pour les 4 (donnée du fabricant) |
+| Contenu | 4 tabourets à monter |
+
+## FAQ
+
+| Question | Réponse |
+|---|---|
+| Quelle hauteur de plan pour un tabouret de 72 cm ? | Le fabricant conseille un plan de 89 à 99 cm : un îlot de cuisine haut ou un plan snack. |
+| Pourquoi un lot de 4 ? | Pour équiper tout un îlot ou une table haute d'un seul coup, avec quatre tabourets identiques. |
+| L'assise est-elle en bois massif ? | Non : c'est un panneau de fibres au décor bois rustique, facile à essuyer. |
+| Est-ce qu'il est solide ? | Le fabricant annonce 150 kg par tabouret. |
+| Et si la hauteur ne va pas ? | Vous avez 14 jours après réception pour nous le retourner. |
+
+## Textes alternatifs des images (ordre du carrousel)
+
+1. Tabourets de bar industriels carrés sans dossier, bois rustique et métal noir, sur fond blanc
+2. Quatre tabourets de bar carrés sans dossier devant un îlot
+3. Tabouret de bar industriel carré, assise à 72 cm
+4. Gros plan sur l'assise carrée décor bois rustique du tabouret de bar
+5. Cadre en métal noir et repose-pieds du tabouret de bar industriel
+6. Tabouret de bar sans dossier avec cadre repose-pieds
+7. Tabourets de bar carrés rangés sous le plan de l'îlot
+8. Cotes du tabouret de bar industriel carré
+9. Avis client, tabouret de bar velours marron
+
+## À valider avant la mise en ligne
+
+- [ ] Prix réel (étape 3).
+- [ ] Délai de livraison et frais de retour.
+- [ ] Cotes et charge mesurées sur un échantillon.
+- [ ] Provenance de l'avis de la slide 11 (Chirine D., tabouret velours) déclarée sur la fiche.
+- [ ] Vendu par 4 seulement chez le fournisseur (70,54 € les 4, un seul coloris). Offre à construire par Raji.
+- [ ] Assise en panneau de fibres (« fiberboard ») décor bois : ne jamais écrire « bois massif ».
