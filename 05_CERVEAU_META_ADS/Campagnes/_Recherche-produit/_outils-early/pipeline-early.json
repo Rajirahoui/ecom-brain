@@ -61716,5 +61716,151 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T00:53:41+01:00",
   "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kalakumla.com",
+  "produit": "Kalastuskalenteri – 24 ainutlaatuista viehettä",
+  "fiche": "https://kalakumla.com/products/kalastuskalenteri-24-ainutlaatuista-viehetta",
+  "prix": 59.99,
+  "devise": "EUR",
+  "niche": "Sports & Outdoors",
+  "passe": "site : Sports & Outdoors 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 3,
+   "creation": "2026-09-01",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    13,
+    4,
+    4,
+    5,
+    8,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:58:34+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "calendrier de l'Avent pêche (24 leurres), 98 ads TT au total depuis le 31/08"
+ },
+ {
+  "domaine": "fr.tenniix.ai",
+  "produit": "Tenniix Kit de transport",
+  "fiche": "https://fr.tenniix.ai/products/tenniix-transport-kit",
+  "prix": 119,
+  "devise": "EUR",
+  "niche": "Sports & Outdoors",
+  "passe": "site : Sports & Outdoors 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 1)",
+  "tt": {
+   "ads": 6,
+   "fiches": 5,
+   "creation": "2026-10-12",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    11,
+    11
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:58:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "osphero.se",
+  "produit": "Osphero - Handledsstöd 2.0",
+  "fiche": "https://osphero.se/products/osphero-handledsstod-2-0",
+  "prix": 299,
+  "devise": "SEK",
+  "niche": "Sports & Outdoors",
+  "passe": "site : Sports & Outdoors 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 1)",
+  "tt": {
+   "ads": 2,
+   "fiches": 1,
+   "creation": "2026-09-01",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    10,
+    4,
+    1,
+    1,
+    1,
+    2,
+    2
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:58:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "runeet.fr",
+  "produit": "Semelles Padel RUNEET Vert",
+  "fiche": "https://runeet.fr/products/semelles-padel-runeet-vert",
+  "prix": 24.9,
+  "devise": "EUR",
+  "niche": "Sports & Outdoors",
+  "passe": "site : Sports & Outdoors 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 5,
+   "creation": "2026-08-30",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    1,
+    4,
+    3,
+    5,
+    8,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:58:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nl.getpeaklens.com",
+  "produit": "PeakLens",
+  "fiche": "https://nl.getpeaklens.com/products/peaklens-sport-sunglasses",
+  "prix": 64.99,
+  "devise": "EUR",
+  "niche": "Sports & Outdoors",
+  "passe": "site : Sports & Outdoors 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-10-23",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    2,
+    5,
+    1,
+    0
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:58:34+01:00",
+  "par": "session principale (TT sans agent)"
  }
 ]
