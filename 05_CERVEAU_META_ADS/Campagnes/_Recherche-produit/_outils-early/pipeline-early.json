@@ -49397,10 +49397,37 @@
    ]
   },
   "priorite": "haute",
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-13T23:09:35+01:00",
   "par": "session principale (TT sans agent)",
-  "note": "530 ads TT au total, courbe 88 → 217 → 28 (TT dit 0 active) : à voir en premier sur Meta"
+  "note": "530 ads TT au total, courbe 88 → 217 → 28 (TT dit 0 active) : à voir en premier sur Meta",
+  "valide_le": "2026-11-13",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "inactives": 609,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-10-17",
+   "liens": "0 active ; inactives : compteur 609, 70 lues dont 53 vers tryrossity.com/products/ed (pages Silvia Brown 43, Olivia Smith 27), 1re le 17/10",
+   "plus_ancien_vendeur": "la marque elle-même sur rossity.com : pubs vers la même fiche /products/ed dès le 25/09 (21 inactives lues) ; ailleurs, elovna.com (peluche canette bleue, 3 actives depuis le 27/09)",
+   "autres_domaines_marque": "rossity.com (même peluche /products/ed, 0 active, inactives depuis le 25/09) ; mot-clé « rossity » : 0 active",
+   "note": "pic puis 0 : plus aucune pub active (TT disait aussi 0 active), 609 inactives en 4 semaines",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=tryrossity.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "france": {
+   "verdict": "✅ libre (sans objet : candidat rejeté)",
+   "expressions": [
+    "peluche canette (FR)",
+    "peluche boisson énergisante (FR)",
+    "calendrier avent needoh (FR)"
+   ],
+   "concurrents": "aucun direct : « peluche canette » = 1 pub d'un compte Instagram d'éleveur (Platinium Pomsky, sans rapport) ; les deux autres : 0"
+  },
+  "raison": "chute : pic puis 0 pub active (609 inactives depuis le 17/10, 0 active) ; et peluches aux designs Monster, Red Bull, Celsius (marques tierces, lu sur products.json)"
  },
  {
   "domaine": "talkiekids.fr",
@@ -52669,10 +52696,38 @@
    ]
   },
   "priorite": "haute",
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-13T23:39:38+01:00",
   "par": "session principale (TT sans agent)",
-  "note": "même marque Rossity que tryrossity.com ; 512 ads TT au total (pic 220) ; « NeeDoh » = marque Schylling, marque tierce probable : à vérifier"
+  "note": "même marque Rossity que tryrossity.com ; 512 ads TT au total (pic 220) ; « NeeDoh » = marque Schylling, marque tierce probable : à vérifier",
+  "valide_le": "2026-11-13",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "inactives": 802,
+   "liens_ok": false,
+   "plus_ancienne_pub": "2026-09-25",
+   "liens": "0 active ; inactives : compteur 802 pollué (80 lues : 23 short dramas edcikmqazgroup.com…), dont 21 vers rossity.com/products/ed (la peluche canette, pas le calendrier NeeDoh) depuis le 25/09 et 18 vers tryrossity.com",
+   "plus_ancien_vendeur": "NeeDoh Squishmas : seluric.com (12 actives depuis le 18/09), mot-clé « needoh advent calendar » = compteur 718, 25 domaines (shopplushly.store, trycartivostore.com, itsblossom.com en affiliation Schylling, Amazon…)",
+   "autres_domaines_marque": "tryrossity.com (même marque, même peluche canette, 0 active)",
+   "note": "pic puis 0 ; aucune pub lue vers le calendrier NeeDoh (/products/nd)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=rossity.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "france": {
+   "verdict": "✅ libre (sans objet : candidat rejeté)",
+   "expressions": [
+    "peluche canette (FR)",
+    "peluche boisson énergisante (FR)",
+    "calendrier avent needoh (FR)"
+   ],
+   "concurrents": "aucun direct : « peluche canette » = 1 pub d'un compte Instagram d'éleveur (Platinium Pomsky, sans rapport) ; les deux autres : 0"
+  },
+  "produit_pubs": "Energy Drink Plush (rossity.com/products/ed), la même peluche que tryrossity.com",
+  "raison": "chute : 0 pub active ; calendrier NeeDoh = marque tierce (Schylling), déjà vendu partout depuis août (718 actives sur le mot-clé) ; les pubs du domaine allaient vers la peluche canette"
  },
  {
   "domaine": "zw2kqu-an.myshopify.com",
@@ -53622,6 +53677,762 @@
   "priorite": "moyenne",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T23:44:43+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "imaginiapen.com",
+  "produit": "Recambios Bolígrafo 3D Imaginia ™",
+  "fiche": "https://imaginiapen.com/products/recambios-boligrafo-3d-imaginia",
+  "prix": 14.99,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 16/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-09-16",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    9,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:49:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "fixino.com.tr",
+  "produit": "FIXINO™ Çocuk Tamir Seti – Eğlenceli Mini Alet Seti | El Becerisi ve Yaratıcılık Oyuncağı",
+  "fiche": "https://fixino.com.tr/products/fixino%E2%84%A2-cocuk-tamir-seti-eglenceli-mini-alet-seti-el-becerisi-ve-yaraticilik-oyuncagi",
+  "prix": 1739.99,
+  "devise": "TRY",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 16/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-16",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    16,
+    6,
+    1,
+    4,
+    3,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:49:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tn6ynd-ti.myshopify.com",
+  "produit": "Solar Street Light Outdoor 3 Modes LED Motion Sensor Security Wall Lamp IP65",
+  "fiche": "https://tn6ynd-ti.myshopify.com/products/solar-street-light-outdoor-3-modes-led-motion-sensor-security-wall-lamp-ip65",
+  "prix": 25.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 16/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 0,
+   "creation": "2026-09-16",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:49:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "elofertonperu.online",
+  "produit": "FOCO VENTILADOR LED 4 EN 1",
+  "fiche": "https://elofertonperu.online/products/foco-ventilador-led-4-en-1",
+  "prix": 65,
+  "devise": "PEN",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 16/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-16",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:49:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "asherluna.com",
+  "produit": "CozyRest Tablet Pillow Stand – Hands-Free Reading & Viewing",
+  "fiche": "https://asherluna.com/products/resteasy-tablet-pillow-stand-hands-free-reading-viewing",
+  "prix": 39.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 16/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 2,
+   "fiches": 1,
+   "creation": "2026-09-16",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    1,
+    0,
+    2,
+    0,
+    2
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:49:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mydriftkart.com",
+  "produit": "My Drift Kart 24V Electric Drift Go-Kart",
+  "fiche": "https://mydriftkart.com/products/24v-electric-drift-go-kart",
+  "prix": 397,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 16/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-09-16",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    8,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:49:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "getsurgedrift.com",
+  "produit": "Surgedrift W1",
+  "fiche": "https://getsurgedrift.com/products/surgedrift-w1",
+  "prix": 97,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 16/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-09-16",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    8,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:49:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "cozyfulshop.com",
+  "produit": "Cozyful™ - Coloring Sherpa Blanket",
+  "fiche": "https://cozyfulshop.com/products/cozyful%E2%84%A2-coloring-sherpa-blanket",
+  "prix": 69.95,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 16/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-15",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    77,
+    105,
+    12,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "haute",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:49:38+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "couverture sherpa à colorier : 131 ads TT au total, pic 105 (1re semaine 21/09) ; tendance (colormecozy.it, colorarttr.com, barwiaki.pl, grafitiplaid.com FR, dibuva.com, malzauber.store)"
+ },
+ {
+  "domaine": "colormecozy.it",
+  "produit": "Coperta da colorare con 24 pennarelli",
+  "fiche": "https://colormecozy.it/products/coperta-da-colorare-il-tuo-momento-creativo",
+  "prix": 39.95,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 16/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-15",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    7,
+    22,
+    4,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:49:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "hushhoops.co",
+  "produit": "Hush Hoops Quiet Indoor Basketball",
+  "fiche": "https://hushhoops.co/products/hush-hoops-quiet-indoor-basketball",
+  "prix": 59.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 16/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 4,
+   "creation": "2026-09-15",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    4,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:49:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "revivegrow.store",
+  "produit": "Complete Dog Travel Kit — Cleaner Rides, Happier Dogs",
+  "fiche": "https://revivegrow.store/products/god-travel",
+  "prix": 49.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 16/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-15",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    2,
+    5,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:49:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kovarashop.com",
+  "produit": "Taladro Destornillador Inalámbrico Kovara Pro",
+  "fiche": "https://kovarashop.com/products/taladro-inalambrico-percutor",
+  "prix": 29.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 16/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-09-14",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:49:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "veldarimportacion.myshopify.com",
+  "produit": "Veldar™ RetroGo — Consola Retro Portátil con Miles de Juegos 64GB",
+  "fiche": "https://veldarimportacion.myshopify.com/products/veldar%E2%84%A2-retrogo-consola-retro-portatil-con-miles-de-juegos-64gb",
+  "prix": 60000,
+  "devise": "ARS",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 16/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-14",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    6,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:49:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "dreamhug.co",
+  "produit": "Relief Buddy – For Relaxation and a Calmer, More Restful Sleep",
+  "fiche": "https://dreamhug.co/products/reliefbuddy",
+  "prix": 149.99,
+  "devise": "NZD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 16/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-14",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    2,
+    1,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:49:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tryinflatoween.com",
+  "produit": "inflatoween",
+  "fiche": "https://tryinflatoween.com/products/inflatoween",
+  "prix": 54.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 16/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-09-14",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    4,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:49:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "robixrc.com",
+  "produit": "ROBIX Zero Gravity Car",
+  "fiche": "https://robixrc.com/products/robix-zero-gravity-car",
+  "prix": 49,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 16/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-14",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    18,
+    3,
+    1,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:49:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "10qhn8-kr.myshopify.com",
+  "produit": "5 Pack Inflatable Pool Floats Adult, 4-in-1 Water Hammock",
+  "fiche": "https://10qhn8-kr.myshopify.com/products/pack",
+  "prix": 1799,
+  "devise": "UAH",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 16/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 3,
+   "creation": "2026-09-14",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    18,
+    7,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:49:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "magoya.com.tr",
+  "produit": "Magoya Magnetic Tiles: Eğitici Yapı Seti (72 Parça)",
+  "fiche": "https://magoya.com.tr/products/magoya-magnetic-oyuncak",
+  "prix": 1799.99,
+  "devise": "TRY",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 16/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-09-14",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:49:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "klureo.se",
+  "produit": "Klureo Aktivitetsbok För Barn",
+  "fiche": "https://klureo.se/products/klureo-aktivitetsbok-for-barn",
+  "prix": 479,
+  "devise": "SEK",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 16/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-14",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    12,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:49:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "getelvaraworks.com",
+  "produit": "Elvara Works LumaPro™",
+  "fiche": "https://getelvaraworks.com/products/lumapro",
+  "prix": 34.95,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 16/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 5,
+   "fiches": 1,
+   "creation": "2026-09-14",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    8,
+    4,
+    3,
+    3,
+    5
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:49:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "adventi.eu",
+  "produit": "Adventski kalendar 2026 – Squishy knedlice",
+  "fiche": "https://adventi.eu/products/adventski-kalendar-2026-squishy-knedlice",
+  "prix": 44.99,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 16/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 3,
+   "creation": "2026-09-13",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    16,
+    11,
+    8,
+    7,
+    9,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:49:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "dinotarget.com",
+  "produit": "Diana para niños DinosaurGun",
+  "fiche": "https://dinotarget.com/products/diana-para-ninos-dinosaurgun",
+  "prix": 24.99,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 16/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-13",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    1,
+    7,
+    16,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:49:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "furbishshop.com",
+  "produit": "Furbish™ - Pet XL Carpet Cleaner",
+  "fiche": "https://furbishshop.com/products/furbish%E2%84%A2-pet-xl-carpet-cleaner",
+  "prix": 249.95,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 16/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 3,
+   "creation": "2026-09-13",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    10,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:49:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "web-blaster.com",
+  "produit": "Elastic Rope Attachment",
+  "fiche": "https://web-blaster.com/products/elastic-rope-attachment",
+  "prix": 6.95,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 16/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 3,
+   "creation": "2026-09-13",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:49:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "catno.com.tr",
+  "produit": "Catno® Şişirilebilir Boks Torbası",
+  "fiche": "https://catno.com.tr/products/sisirilebilir-boks-torbasi",
+  "prix": 1199,
+  "devise": "TRY",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 16/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 6,
+   "fiches": 1,
+   "creation": "2026-09-13",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    4,
+    6
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:49:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "whiff.com.tr",
+  "produit": "Whiff® Şişirilebilir Boks Torbası",
+  "fiche": "https://whiff.com.tr/products/sisirilebilir-boks-torbasi",
+  "prix": 1199,
+  "devise": "TRY",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 16/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-13",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:49:38+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
