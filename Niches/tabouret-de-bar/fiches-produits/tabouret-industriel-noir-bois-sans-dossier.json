@@ -74,7 +74,7 @@
   "couleur": "couleur : assise décor bois vieilli brun chaud EXACTEMENT comme la cover jointe (première image), acier noir mat : pas de bois clair, pas de noir sur l'assise, pas de chrome.",
   "cover_profil": "the round seat edge, the four splayed square black legs and the two levels of crossbars",
   "vue_dos": "l'assise ronde décor bois vieilli, les quatre pieds carrés en acier noir légèrement évasés et les deux niveaux de barreaux repose-pieds",
-  "fleche_hauteur": "Une fine double flèche verticale noire le long d'un pied, du sol jusqu'au dessus de l'assise, montre la hauteur d'assise.",
+  "fleche_hauteur": "Une fine double flèche verticale noire le long d'un pied, du sol jusqu'au dessus de l'assise, montre la hauteur d'assise. PROPORTIONS OBLIGATOIRES : le dessus du plan de l'îlot est NETTEMENT plus haut que l'assise, d'environ un tiers de la hauteur du tabouret (25 à 30 cm) ; l'assise arrive à peu près au niveau du bas du débord du plan, jamais à sa hauteur.",
   "hauteur": [
    "Assise à 71 cm",
    "pour un plan de 95 à 100 cm"

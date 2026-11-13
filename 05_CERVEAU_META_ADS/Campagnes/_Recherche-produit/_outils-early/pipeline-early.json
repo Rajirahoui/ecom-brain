@@ -1846,9 +1846,23 @@
       ]
     },
     "priorite": "basse",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "revoir_le": "2026-11-27",
+    "meta": {
+      "actives": 8,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-10-28",
+      "liens_ok": true,
+      "liens": "8 vers koolpets.co : 5 advertorial « 7 reasons cats love silvervine », 2 fiche, 1 prelander (pages Dental Purrs, KÖOL PETS, Cora's Cat Care)",
+      "note": "10 pubs du témoin Bullseye remontées dans la même lecture, écartées",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=koolpets.co",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    }
   },
   {
     "domaine": "ravelluno.com",
@@ -1869,9 +1883,23 @@
       ]
     },
     "priorite": "basse",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "revoir_le": "2026-12-08",
+    "produit_pubs": "Self-Warming Pet Mat (tapis auto-chauffant)",
+    "meta": {
+      "actives": 4,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-11-08",
+      "liens_ok": true,
+      "liens": "4 vers ravelluno.com/products/self-warming-pet-mat (pas le gant), page Ravelluno",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=ravelluno.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    }
   },
   {
     "domaine": "purechew.dk",
@@ -1893,9 +1921,22 @@
       ]
     },
     "priorite": "basse",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "revoir_le": "2026-11-27",
+    "meta": {
+      "actives": 7,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-10-28",
+      "liens_ok": true,
+      "liens": "7 vers la fiche purechew-tyggelegetoej (page PureChew)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=purechew.dk",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    }
   },
   {
     "domaine": "luvadom.com",
@@ -1916,9 +1957,20 @@
       ]
     },
     "priorite": "basse",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "revoir_le": "2026-11-20",
+    "meta": {
+      "actives": 0,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "liens_ok": null,
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=luvadom.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    }
   },
   {
     "domaine": "withers.dog",
@@ -1976,9 +2028,22 @@
       ]
     },
     "priorite": "basse",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "revoir_le": "2026-12-07",
+    "meta": {
+      "actives": 5,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-11-07",
+      "liens_ok": true,
+      "liens": "5 vers la fiche tapapaw-pup-pad (page Maria Rodríguez Pérez)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=tapapaw.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    }
   },
   {
     "domaine": "detodountoles.myshopify.com",
@@ -2001,9 +2066,21 @@
       ]
     },
     "priorite": "basse",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "revoir_le": "2026-11-20",
+    "meta": {
+      "actives": 0,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "liens_ok": null,
+      "note": "domaine myshopify : 0 pub au nom du domaine",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=detodountoles.myshopify.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    }
   },
   {
     "domaine": "flauschherz.de",
@@ -2024,9 +2101,22 @@
       ]
     },
     "priorite": "basse",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "revoir_le": "2026-12-05",
+    "meta": {
+      "actives": 1,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-11-05",
+      "liens_ok": true,
+      "liens": "1 vers la fiche flauschherz-warme-pad",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=flauschherz.de",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    }
   },
   {
     "domaine": "vitaluxshop.es",
@@ -2048,9 +2138,22 @@
       ]
     },
     "priorite": "basse",
-    "statut": "a-valider",
+    "statut": "rejete",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "raison": "liens hors produit : 5 pubs vers l'accueil vitaluxshop.es, 2 vers un complément (NAD men's complex) sur vitaluxshop.site",
+    "meta": {
+      "actives": 7,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-10-06",
+      "liens_ok": false,
+      "liens": "5 vers l'accueil vitaluxshop.es (09/11), 2 vers vitaluxshop.site/products/selerb-nad-mens-complex (06/10)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=vitaluxshop.es",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    }
   },
   {
     "domaine": "revirka.com",
