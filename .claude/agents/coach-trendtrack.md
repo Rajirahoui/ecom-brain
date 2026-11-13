@@ -33,6 +33,7 @@ Réponds en français.
 **Trouver un MAXIMUM de boutiques mono-produit** (1 à ~5 fiches, un seul produit qui porte les pubs) qui pourraient « péter » sur Meta. Tu n'as pas à savoir si elles marchent : le coach Meta vérifie. Ton travail, c'est le **nombre de boutiques mono-produit trouvées**, pas leur tri.
 
 **Jouer avec les filtres, sans limite** :
+- pays des visiteurs **un par un** (US, GB, CA, AU, DE, FR, NL — jamais ensemble) ;
 - ads actives min à 0, 2, 3, 5, 10, 20, 49, 60… et max par tranches (0-2, 3-5, 6-10, 11-20, 21-48, 49-100, 100-500, 500+) pour passer sous la limite de 480 résultats par requête ;
 - `maxProductsCount` à 1, 3, 5, 10 (mono-produit d'abord) ;
 - date de création par tranches de 2 semaines sur les 6 derniers mois ;
@@ -51,7 +52,7 @@ Fenêtre Early : produit lancé il y a **moins de 2 mois (3 acceptable)**. J-90 
 2. **Ouvrir** :
    - a) même chose **sans filtre d'ads**, tri par ads (« retirer le filtre d'ads et trier par Ads »), lire en commençant **sous 500 ads**, et regarder les **49-59 ads si la courbe monte** ;
    - b) boutiques plus anciennes (créées entre J-180 et J-90) dont la **courbe d'ads est repartie de zéro** dans la fenêtre (le filtre date porte sur la boutique, le critère est l'âge du PRODUIT).
-3. **Resserrer** : prix du best-seller (≤ 30, 30-100, 100-200), nombre de fiches (≤ 10, boutique de drop), pays des visiteurs (US, GB, CA, AU, DE, FR, NL), langues.
+3. **Resserrer** : prix du best-seller (≤ 30, 30-100, 100-200), nombre de fiches (≤ 10, boutique de drop), langues, et **pays des visiteurs PAYS PAR PAYS** : une requête pour `['US']`, puis `['GB']`, `['CA']`, `['AU']`, `['DE']`, `['FR']`, `['NL']`. **Jamais les 7 pays ensemble dans le même filtre** (règle de Raji, 13/11).
 
 **Le trafic** : le filtre trafic sert à cadrer, mais **on ne s'y fie pas** (TrendTrack sous-estime x10). Une boutique à **0 visite** se regarde quand même. Ne jamais écarter une boutique parce que TT montre peu ou pas de trafic. Le filtre « pays des visiteurs » écarte les boutiques à 0 visite : ne l'utiliser qu'en resserrage, jamais seul.
 

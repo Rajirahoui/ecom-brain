@@ -18,7 +18,7 @@ Compteurs par valeur (pays, thèmes, applis, tranches) : `POST /api/v1/explorer/
 | Prix du best-seller | `minBestSellerPrice` / `maxBestSellerPrice` | tranches de l'écran : ≤ 30, 30-100, 100-200 |
 | Date de création de la boutique | `createdAfter` / `createdBefore` (ISO) | `createdAfter:'2026-08-14T00:00:00.000Z'` |
 | Pays de la boutique (origine) | `countryCodes` / `excludeCountryCodes` | `countryCodes:['US','GB','CA','AU']` |
-| Pays des visiteurs | `visitorCountryCodes` / `excludedVisitorCountryCodes` | (trafic : ne pas s'en servir) |
+| Pays des visiteurs | `visitorCountryCodes` / `excludedVisitorCountryCodes` | méthode 013 : US, GB, CA, AU, DE, FR, NL — **PAYS PAR PAYS, une requête par pays, jamais les 7 ensemble** (Raji, 13/11). Ce filtre ne garde que les boutiques dont TT mesure le trafic : ne jamais l'utiliser seul |
 | Langue / devise | `languages` / `currencies` | `languages:['de']`, `currencies:['EUR']` |
 | Applis Shopify | `shopifyApps` / `excludeShopifyApps` | identifiants : `GET /api/v1/explorer/technology-options/apps?search=<nom>` (ex. AutoDS `c620a83c-a1a3-4cbe-af25-947f20114a5e`, DSers `a9bea59d-af36-47b8-804e-2bd7fb2c8734`, CJ `0dd8cad8-5f2f-4b52-b151-deefd295f5e2`) ; peu détectées sur les boutiques récentes |
 | Pixels | `pixels` / `excludePixels` | identifiants : `GET /api/v1/explorer/technology-options/pixels` |
