@@ -2540,9 +2540,22 @@
       ]
     },
     "priorite": "basse",
-    "statut": "a-valider",
+    "statut": "rejete",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "raison": "PAS Early : les 5 pubs actives tournent depuis le 20/07 (toutes de plus de 3 mois), et seulement 5 pubs",
+    "meta": {
+      "actives": 5,
+      "plus_1_mois": 5,
+      "couleur": "vert",
+      "avant_J90": 5,
+      "plus_ancienne_pub": "2026-07-20",
+      "liens_ok": true,
+      "liens": "5 vers la fiche Klotrimmern (page Klotrimmern)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=klotrimmern.se",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    }
   },
   {
     "domaine": "rockyandmates.com",
@@ -2569,9 +2582,23 @@
       ]
     },
     "priorite": "basse",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "revoir_le": "2026-12-04",
+    "produit_pubs": "harnais « light version » (pas le bundle Easy Walk)",
+    "meta": {
+      "actives": 4,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-11-04",
+      "liens_ok": true,
+      "liens": "4 vers rockyandmates.com/products/light-version-dog-harness (page Rocky & Mates)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=rockyandmates.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    }
   },
   {
     "domaine": "fauneto.com",
@@ -2594,9 +2621,22 @@
       ]
     },
     "priorite": "basse",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "revoir_le": "2026-12-08",
+    "meta": {
+      "actives": 8,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-11-08",
+      "liens_ok": true,
+      "liens": "8 vers la fiche cache-oreilles anti-bruit (page Fauneto)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=fauneto.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    }
   },
   {
     "domaine": "baffolo.com",
@@ -2617,9 +2657,22 @@
       ]
     },
     "priorite": "basse",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "revoir_le": "2026-12-11",
+    "meta": {
+      "actives": 9,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-11-11",
+      "liens_ok": true,
+      "liens": "9 vers la fiche Miaovolo set de jeu interactif (page Baffolo)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=baffolo.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    }
   },
   {
     "domaine": "cieplalapa.pl",
@@ -2640,9 +2693,22 @@
       ]
     },
     "priorite": "basse",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "revoir_le": "2026-12-04",
+    "meta": {
+      "actives": 4,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-11-04",
+      "liens_ok": true,
+      "liens": "4 vers la fiche gamelle chauffante (page Ciepła Łapa)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=cieplalapa.pl",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    }
   },
   {
     "domaine": "pupflow.com.au",
@@ -2664,9 +2730,22 @@
       ]
     },
     "priorite": "basse",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "revoir_le": "2026-12-06",
+    "meta": {
+      "actives": 6,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-11-06",
+      "liens_ok": true,
+      "liens": "6 vers la fiche premium-fountain (page PupFlow)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=pupflow.com.au",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    }
   },
   {
     "domaine": "overlum.com",
@@ -2688,9 +2767,22 @@
       ]
     },
     "priorite": "basse",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "revoir_le": "2026-12-06",
+    "meta": {
+      "actives": 4,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-11-06",
+      "liens_ok": true,
+      "liens": "4 vers la fiche overlum (page Testeo programada)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=overlum.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    }
   },
   {
     "domaine": "19q9pu-fw.myshopify.com",
@@ -2717,9 +2809,23 @@
       ]
     },
     "priorite": "basse",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "revoir_le": "2026-11-20",
+    "meta": {
+      "actives": 7,
+      "plus_1_mois": 5,
+      "couleur": "vert",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-09-19",
+      "liens_ok": true,
+      "liens": "3 vers la fiche kodrivetm + 4 vers WhatsApp (page Kodrive)",
+      "note": "trop petit : 7 actives (5 de plus d'1 mois, 0 de plus de 3 mois)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=19q9pu-fw.myshopify.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    }
   },
   {
     "domaine": "chaoolor.com",
@@ -2741,9 +2847,22 @@
       ]
     },
     "priorite": "basse",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "revoir_le": "2026-12-03",
+    "meta": {
+      "actives": 4,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-11-03",
+      "liens_ok": true,
+      "liens": "4 vers la fiche petmizer-enzyme-fogger (page Chao Olor)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=chaoolor.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    }
   },
   {
     "domaine": "olijuli.com",

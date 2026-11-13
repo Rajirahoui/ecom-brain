@@ -1,0 +1,97 @@
+---
+type: fiche-produit
+niche: "Tabouret de bar"
+produit: "Tabouret de bar pliant noir, 80 cm, intérieur et extérieur — lot de 2"
+fournisseur: "Temu 608917560108173"
+carrousel: "assets/carrousels/tabouret-pliant-noir-80-cm-v1/"
+statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
+source_donnees: "tabouret-pliant-noir-80-cm.json"
+---
+
+# Fiche produit — Tabouret de bar pliant noir, 80 cm, intérieur et extérieur — lot de 2
+
+> Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-pliant-noir-80-cm.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
+> Chiffres = fournisseur (`refs/temu-608917560108173/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
+
+## SEO
+
+| Champ | Valeur |
+|---|---|
+| Titre (H1) | Tabouret de bar pliant noir, 80 cm, intérieur et extérieur — lot de 2 |
+| Titre SEO (43 car.) | Tabouret de bar pliant noir 80 cm, lot de 2 |
+| Meta description (151 car.) | Lot de 2 tabourets de bar pliants noirs : assise en résine avec poignée, cadre en acier, verrouillage par goupille, 80 cm de haut, dedans comme dehors. |
+| URL | `/products/tabouret-de-bar-pliant-noir-80-cm-lot-de-2` |
+| Collections (tags) | tabouret-de-bar-pliant, tabouret-de-bar-exterieur, tabouret-de-bar-plastique, tabouret-de-bar-noir, tabouret-de-bar-sans-dossier, tabouret-de-bar-metal, chaise-de-bar, chaise-de-bar-pliante, chaise-de-bar-exterieur, chaise-de-bar-noire |
+
+## Prix
+
+Provisoire : **99.90 €** le lot de 2 (fournisseur 39.74 € × 2,5, arrondi à ,90). Tag `prix-provisoire`. Le vrai prix se fixe à l'étape 3.
+
+## Puces
+
+- **Se plie à plat**, pour le ranger derrière une porte
+- **Assise à 80 cm**, pour une table haute ou un bar de 105 à 110 cm
+- **Assise en résine avec poignée**, il se transporte d'une main
+- **Dedans comme dehors**, sur la terrasse ou au jardin
+
+## Description
+
+**Le tabouret de bar pliant qu'on sort quand il y a du monde.** Une assise ronde en résine noire avec sa poignée, un cadre en acier en croisillon et une goupille qui le verrouille ouvert : il se déplie en un geste et se range à plat.
+
+### Un tabouret de bar pliant, rangé en un geste
+
+- Plié, il tient à plat contre un mur ou dans un placard.
+- La poignée dans l'assise permet de le porter d'une main.
+- Une goupille de sécurité le bloque ouvert.
+
+### Un tabouret de bar haut de 80 cm
+
+Assise à 80 cm : la hauteur d'un mange-debout ou d'un bar de 105 à 110 cm. Les embouts caoutchoutés protègent le sol.
+
+### Le tabouret de bar pour la terrasse et les fêtes
+
+Assise en résine et cadre en acier : il va sur la terrasse, au jardin ou au salon, pour un apéritif, un anniversaire ou une fête. Par lot de 2.
+
+## Caractéristiques
+
+| | |
+|---|---|
+| Assise | résine noire texturée, 33 × 29 cm, avec poignée |
+| Structure | tubes d'acier noir, pieds en croisillon |
+| Hauteur d'assise | 80 cm, fixe |
+| Plan conseillé | 105 à 110 cm |
+| Pliage | à plat, verrouillage par goupille de sécurité |
+| Pieds | embouts caoutchoutés |
+| Usage | intérieur et extérieur |
+| Contenu | 2 tabourets |
+
+## FAQ
+
+| Question | Réponse |
+|---|---|
+| Quelle table pour un tabouret de 80 cm ? | Une table haute ou un bar de 105 à 110 cm : c'est la hauteur des mange-debout. |
+| Il reste dehors ? | Il s'utilise dehors pour un repas ou une fête ; rentrez-le ensuite, plié, pour qu'il dure. |
+| Est-ce que le pliage est sûr ? | Une goupille de sécurité verrouille le tabouret ouvert : il ne se replie pas sous vous. |
+| Comment le ranger ? | Plié, il tient à plat contre un mur, derrière une porte ou dans un placard. |
+| Et s'il ne convient pas ? | Vous avez 14 jours après réception pour nous le retourner. |
+
+## Textes alternatifs des images (ordre du carrousel)
+
+1. Lot de 2 tabourets de bar pliants noirs sur fond blanc
+2. Quatre tabourets de bar pliants noirs devant un îlot
+3. Tabouret de bar pliant, assise à 80 cm
+4. Gros plan sur l'assise en résine et la poignée du tabouret de bar pliant
+5. Goupille de sécurité et pieds en acier du tabouret de bar pliant
+6. Tabouret de bar pliant noir avec repose-pieds
+7. Tabouret de bar pliant replié à plat contre un mur
+8. Cotes du tabouret de bar pliant noir
+9. Avis client, tabouret de bar velours marron
+
+## À valider avant la mise en ligne
+
+- [ ] Prix réel (étape 3).
+- [ ] Délai de livraison et frais de retour.
+- [ ] Cotes et charge mesurées sur un échantillon.
+- [ ] Provenance de l'avis de la slide 11 (Chirine D., tabouret velours) déclarée sur la fiche.
+- [ ] Coloris et quantité : les variantes Temu s'appellent « Weight:13 » et « As Shown 1 » (39,74 € chacune). Le titre dit « X2 » et le texte parle de blanc ou de noir. Vérifier au panier ce qui part réellement (couleur, 2 tabourets).
+- [ ] Pas de charge maximale dans les données du fournisseur : ne rien promettre.

@@ -46,6 +46,8 @@ Depuis le 13/11, chaque coach a son navigateur : **coach-trendtrack = `playwrigh
 - chaque niche, PUIS sans niche.
 Chaque combinaison qui sort des boutiques jamais vues mérite d'être poussée plus loin (tranches voisines, autres tris).
 
+**API publique TrendTrack (quand le site est bloqué)** : `python -I RP\_outils-early\tt-api.py shops "<paramètres GET /v1/shops>" --max N --out fichier.json` (clé hors vault, jamais affichée). **1 boutique renvoyée = 1 crédit** ; plafond bloquant dans `~/.claude/early-travail/tt-api-budget.json` (2 000 crédits accordés par Raji le 13/11 ; le quota du mois est partagé avec tout le workspace, ~5 000 restants jusqu'au 22/11). Paramètres : `createdAfter`, `minActiveAds`/`maxActiveAds`, `adsTimePeriod`, `minProductsCount`/`maxProductsCount`, `maxMonthlyVisits`, `categoryIds` (ids de niche séparés par virgules), `languages`, `sortBy` (`activeAds`, `createdAt`, `growth30d`…), `order`. Pas de filtre pays des visiteurs en GET. `tt-api.py budget` = crédits utilisés.
+
 **QUOTA TrendTrack (13/11 vers 14h20)** : après ~150 recherches en une heure (plus les tours du matin), TT a bloqué toutes les recherches (`RATE_LIMITED`, `retry-after` ≈ 25 000 s, environ 7 h). Règles :
 - **60 recherches au maximum par niche**, avec 1 à 2 s entre deux ;
 - pas de requêtes « juste pour compter » : lire le total sur la 1re page ;
