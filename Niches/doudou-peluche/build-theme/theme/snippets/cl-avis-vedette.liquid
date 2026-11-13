@@ -1,0 +1,55 @@
+{%- comment -%}
+  CALINUAGE, un avis sous « Ajouter au panier » (Raji, 13/11).
+
+  Lit `produit.metafields.cal.avis`, comme le bloc du bas. Le texte est rendu EN
+  ENTIER : une citation coupée est une fausse citation. Le compteur dit « notes » :
+  la page n'affiche que six avis, « lire les 566 » promettrait ce qu'elle n'a pas. La carte prend donc le
+  premier avis court (120 caractères au plus) qui porte une photo, sinon le
+  premier avis court, sinon rien.
+{%- endcomment -%}
+{%- liquid
+  assign cl_a = produit.metafields.cal.avis.value
+  assign cl_n = produit.metafields.cal.avis_n.value
+  assign cl_ved = nil
+  for a in cl_a.avis
+    if a.texte.size <= 120 and a.photo != blank
+      assign cl_ved = a
+      break
+    endif
+  endfor
+  if cl_ved == nil
+    for a in cl_a.avis
+      if a.texte.size <= 120
+        assign cl_ved = a
+        break
+      endif
+    endfor
+  endif
+-%}
+{%- if cl_ved -%}
+{%- liquid
+  assign cl_pays = 'FR:en France|BE:en Belgique|CH:en Suisse|CA:au Canada|US:aux États-Unis|GB:au Royaume-Uni|IE:en Irlande|ES:en Espagne|PT:au Portugal|IT:en Italie|DE:en Allemagne|NL:aux Pays-Bas|PL:en Pologne|CZ:en Tchéquie|HU:en Hongrie|EE:en Estonie|BG:en Bulgarie|UA:en Ukraine|RU:en Russie|IL:en Israël|SA:en Arabie saoudite|MA:au Maroc|KR:en Corée du Sud|JP:au Japon|AU:en Australie|NZ:en Nouvelle-Zélande|BR:au Brésil|MX:au Mexique|CL:au Chili|PE:au Pérou|CO:en Colombie|AR:en Argentine|PY:au Paraguay' | split: '|'
+  assign cl_lieu = ''
+  for p in cl_pays
+    assign cl_k = p | split: ':'
+    if cl_k[0] == cl_ved.pays
+      assign cl_lieu = cl_k[1]
+    endif
+  endfor
+-%}
+<a href="#avis" class="cl-vedette" style="display: flex; gap: 16px; align-items: flex-start; background: #ffffff; border: 1px solid #E3DDD2; border-radius: 22px; padding: 16px 18px; color: #273444">
+  {%- if cl_ved.photo != blank -%}
+    <img src="{{ cl_ved.photo }}&width=208" alt="Photo d'un acheteur de la même annonce chez notre fournisseur" width="104" height="104" loading="lazy" decoding="async" style="flex: none; width: 104px; height: 104px; border-radius: 14px; object-fit: cover; background: #EAF3FA">
+  {%- endif -%}
+  <span style="display: flex; flex-direction: column; gap: 6px; min-width: 0">
+    <span style="display: flex; gap: 2px" role="img" aria-label="{{ cl_ved.etoiles }} sur 5">
+      {%- for i in (1..5) -%}
+        {%- if i <= cl_ved.etoiles -%}<svg width="16" height="16" viewBox="0 0 24 24" fill="#F2B441" stroke="#B97A0B" stroke-width="1.2" aria-hidden="true"><path d="M12 2l3 6.5 7 .8-5.2 4.7 1.4 6.9L12 17.5 5.8 20.9l1.4-6.9L2 9.3l7-.8z"></path></svg>
+        {%- else -%}<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#B97A0B" stroke-width="1.4" aria-hidden="true"><path d="M12 2l3 6.5 7 .8-5.2 4.7 1.4 6.9L12 17.5 5.8 20.9l1.4-6.9L2 9.3l7-.8z"></path></svg>{%- endif -%}
+      {%- endfor -%}
+    </span>
+    <span style="font-size: 16px; line-height: 1.45; text-decoration: underline; text-underline-offset: 3px">« {{ cl_ved.texte | escape }} »</span>
+    <span style="font-size: 14px; line-height: 1.45; opacity: .75; text-decoration: underline; text-underline-offset: 3px">Acheteur{% if cl_lieu != blank %} {{ cl_lieu }}{% endif %}{% if cl_ved.date != blank %}, {{ cl_ved.date }}{% endif %}{% if cl_ved.traduit %}, avis traduit{% endif %} · {{ cl_n }} notes, lire les avis</span>
+  </span>
+</a>
+{%- endif -%}
