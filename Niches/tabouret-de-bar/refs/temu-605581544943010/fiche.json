@@ -1,0 +1,115 @@
+{
+  "plateforme": "temu",
+  "id": "605581544943010",
+  "titre": "Swivel Counter Height Stool Set of 2 Bar Chairs with Arms Adjustable Modern Island Chairs for Kitchen 360 Degree (White, Black, Grey)",
+  "prix": "82,74€",
+  "vendus": 184,
+  "vendeur": null,
+  "specs": [
+    {
+      "nom": "Material",
+      "valeurs": [
+        "Metal",
+        "Faux leather",
+        "Memory Foam"
+      ]
+    },
+    {
+      "nom": "Item Shape",
+      "valeurs": [
+        "Round"
+      ]
+    },
+    {
+      "nom": "Seat Material",
+      "valeurs": [
+        "Faux leather"
+      ]
+    },
+    {
+      "nom": "Barstool Features",
+      "valeurs": [
+        "Adjustable"
+      ]
+    },
+    {
+      "nom": "Frame Material",
+      "valeurs": [
+        "Metal"
+      ]
+    },
+    {
+      "nom": "Style",
+      "valeurs": [
+        "Modern"
+      ]
+    },
+    {
+      "nom": "Power Supply",
+      "valeurs": [
+        "Use Without Electricity"
+      ]
+    },
+    {
+      "nom": "Contain Wooden Materials",
+      "valeurs": [
+        "No"
+      ]
+    },
+    {
+      "nom": "Battery Properties",
+      "valeurs": [
+        "Without Battery"
+      ]
+    },
+    {
+      "nom": "Assembled or not",
+      "valeurs": [
+        "Yes"
+      ]
+    },
+    {
+      "nom": "Gas Spring Level",
+      "valeurs": [
+        "Level 4"
+      ]
+    },
+    {
+      "nom": "Item ID",
+      "valeurs": [
+        "71MX8545Q7"
+      ]
+    },
+    {
+      "nom": "Origin",
+      "valeurs": [
+        "Zhejiang, China"
+      ]
+    }
+  ],
+  "variantes": [
+    {
+      "specs": [
+        "Color: Black"
+      ],
+      "prix": "82,74€",
+      "stock": 39,
+      "image": "https://img.kwcdn.com/product/fancy/fe57982a-1a89-4ee0-8217-5440cf67cd2d.jpg"
+    },
+    {
+      "specs": [
+        "Color: Grey"
+      ],
+      "prix": "82,74€",
+      "stock": 0,
+      "image": "https://img.kwcdn.com/product/fancy/1401c16f-e5fa-441f-a248-895c47e42b8e.jpg"
+    }
+  ],
+  "url_source": "https://www.temu.com/fr-en/swivel-counter-height-stool-set-of-2-bar-chairs-with--adjustable-modern-island-chairs-for-kitchen-360-degree-white-black-grey-g-605581544943010.html",
+  "recupere_le": "2026-11-13",
+  "images": {
+    "galerie": 14,
+    "variantes": 2,
+    "description": 0
+  }
+}
