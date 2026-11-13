@@ -35,9 +35,9 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 24px;border-radius:4px;font-size:15px;font-weight:600;transition:background .2s,color .2s}
 .btn-noir{background:var(--noir);color:var(--blanc)}
 .btn-noir:hover{background:#000}
-.btn-clair{background:var(--creme);border:1px solid var(--noir)}
-.btn-ligne{border:1px solid var(--noir);background:var(--blanc)}
-.btn-ligne:hover,.btn-clair:hover{background:var(--noir);color:var(--blanc)}
+.btn-clair{background:var(--noir);color:var(--blanc);border:1px solid var(--noir)}
+.btn-ligne{border:1px solid var(--noir);background:var(--noir);color:var(--blanc)}
+.btn-ligne:hover,.btn-clair:hover{background:#000;color:var(--blanc)}
 .ico{width:22px;height:22px;flex:none;stroke:currentColor;fill:none;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
 .cache{position:relative}
 .tag-cache{position:absolute;top:12px;right:12px;z-index:5;font-size:12px;background:var(--noir);color:var(--blanc);padding:4px 10px;border-radius:4px}
@@ -81,7 +81,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .heros h1{font-size:42px;font-weight:800;text-transform:uppercase;letter-spacing:5.5px;line-height:1.15}
 .heros h1 span{display:block;font-size:45px;font-weight:400;letter-spacing:1px}
 .heros .avis{font-size:13px;border:1px dashed rgba(255,255,255,.7);padding:3px 10px;border-radius:4px;margin-bottom:22px}
-.heros .btn{background:var(--blanc);color:var(--noir);margin-top:26px}
+.heros .btn{background:var(--noir);color:var(--blanc);margin-top:26px}
 .heros .reass{list-style:none;display:flex;gap:18px;flex-wrap:wrap;justify-content:center;margin-top:22px;font-size:13px}
 @media (max-width:767px){
   .heros{grid-template-columns:1fr;height:auto}
@@ -130,6 +130,36 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   .room .pc .pc-img{aspect-ratio:1/1}
   .room .pc .pc-badges{display:none}
   .room .carrousel .fleche{display:none}
+}
+
+/* ===== Blocs image + texte SEO (îlot, hauteurs, guide) ===== */
+.chapeau{max-width:720px;margin:0 auto;font-size:15px;line-height:1.6}
+.cc-chapeau{padding:0 10px 18px;margin:0}
+.styles-chapeau{padding:0 10px 22px;margin:0}
+.room .room-txt{max-width:560px;margin:0 auto;text-align:left}
+.room .room-txt p{margin-top:14px;line-height:1.65}
+.room .room-txt .btn{margin-top:22px}
+.hauteurs-bloc,.guide{display:grid;grid-template-columns:1fr 1fr;gap:var(--g);padding:24px var(--g)}
+.hauteurs-bloc .photo img,.guide .photo img{width:100%;height:100%;aspect-ratio:1/1;object-fit:cover}
+.hauteurs-bloc .txt,.guide .txt{background:var(--creme);display:flex;flex-direction:column;justify-content:center;padding:44px 56px}
+.hauteurs-bloc .txt p,.guide .txt p{margin-top:14px;max-width:580px;line-height:1.65}
+.hauteurs-liste{list-style:none;margin:22px 0 0;padding:0;border-top:1px solid var(--trait);max-width:580px}
+.hauteurs-liste a{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:14px 0;border-bottom:1px solid var(--trait)}
+.hauteurs-liste h3{margin:0;font-size:17px;font-weight:600}
+.hauteurs-liste span{font-size:14px;color:var(--gris);text-align:right}
+.hauteurs-liste a:hover h3{text-decoration:underline}
+.guide .photo{order:2}
+.guide ol{margin:16px 0 0;padding-left:22px;max-width:580px}
+.guide li{margin-bottom:10px;line-height:1.6}
+.guide .btn{margin-top:22px;align-self:flex-start}
+@media (max-width:767px){
+  .hauteurs-bloc,.guide{grid-template-columns:1fr;padding:16px 0}
+  .hauteurs-bloc .txt,.guide .txt{padding:24px 16px}
+  .guide .photo{order:0}
+  .hauteurs-liste a{flex-direction:column;gap:2px}
+  .hauteurs-liste span{text-align:left}
+  .room .room-txt{order:3;padding:16px 16px 0}
+  .chapeau{padding-left:16px;padding-right:16px}
 }
 
 /* ===== Carte produit (MP) ===== */
@@ -447,13 +477,10 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 <section class="room">
   <div class="gauche">
     <div class="entete-room"><p class="sur">Votre îlot sur mesure</p><h2 class="t-titre h32">Des tabourets de bar pour votre îlot central</h2></div>
-    <div class="carrousel">
-      <button class="fleche" aria-label="Produit précédent"><span>‹</span></button>
-      <a class="pc" href="#">
-        <div class="pc-img"><img loading="lazy" src="https://mondedutabouret.fr/cdn/shop/files/lusso-bar-stool-cream-velvet-focal.jpg?width=700" alt="Tabouret de bar Lusso en velours crème"></div>
-        <div class="pc-txt"><div class="pc-ligne"><p class="pc-nom">Lusso</p><p class="pc-prix">139 €</p></div><p class="pc-desc">Tabouret de bar pivotant en velours crème, pour plan de 90 cm</p><p class="pc-avis"><span class="etoiles">★★★★★</span>Pas encore d'avis</p></div>
-      </a>
-      <button class="fleche" aria-label="Produit suivant"><span>›</span></button>
+    <div class="room-txt">
+      <p>L'<strong>îlot central</strong> est devenu la pièce où l'on vit : le petit-déjeuner avant l'école, le déjeuner sur le pouce, l'apéritif pendant que le dîner mijote. Les tabourets qui l'entourent apportent <strong>la touche finale</strong> à la cuisine ouverte, et c'est souvent là que tout le monde finit par s'asseoir.</p>
+      <p>Sur un îlot de 240 cm, quatre tabourets tiennent à l'aise : comptez <strong>60 cm par place</strong>. Choisissez-les assortis, à la même hauteur d'assise, avec un <strong>dossier et un repose-pieds</strong> si le coin repas remplace la table. Nos modèles sont vendus <strong>par lot de 2</strong> : deux lots habillent un îlot de quatre places.</p>
+      <a class="btn btn-noir" href="#">Voir les tabourets de bar</a>
     </div>
   </div>
   <div class="droite-img"><img loading="lazy" src="https://mondedutabouret.fr/cdn/shop/files/lusso-bar-stool-cream-velvet-at-kitchen-island.jpg?width=1500" alt="Îlot en marbre avec deux tabourets en velours crème"></div>
@@ -469,6 +496,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
       <button class="onglet" role="tab" aria-selected="false" data-p="p3">Réglables</button>
     </div>
   </div>
+  <p class="chapeau cc-chapeau">Velours, simili cuir ou tissu, <strong>réglables par vérin à gaz</strong> ou à hauteur fixe : chaque tabouret de bar de la sélection affiche sa <strong>hauteur d'assise</strong> et le plan qui lui convient, au centimètre.</p>
 
   <div class="panneau" id="p1"><div class="grille">
     <a class="pc" href="#"><div class="pc-img"><img loading="lazy" src="https://www.maisonpavane.com/cdn/shop/files/2-tabourets-de-bar-cuir-synthetique-marron-fonce-pieds-noirs.jpg?width=700" alt="Lot de 2 chaises d'îlot Henrik"><img loading="lazy" src="https://www.maisonpavane.com/cdn/shop/files/chaise-de-bar-henrik-encuir-synthetique-marron.jpg?width=700" alt=""></div><div class="pc-txt"><div class="pc-ligne"><p class="pc-nom">Henrik</p><p class="pc-prix">119 €</p></div><p class="pc-desc">Lot de 2 chaises d'îlot en simili cuir marron, pour plan de 90 cm</p><p class="pc-avis"><span class="etoiles">★★★★★</span>Pas encore d'avis</p><div class="pc-coul"><i style="background:#8a5a3a"></i><i style="background:#3b2a1f"></i><i style="background:#171717"></i>+2</div></div></a>
@@ -501,14 +529,18 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 </section>
 
 <!-- 06 Les hauteurs les plus recherchées (MP « Les produits les plus recherchés ») -->
-<section class="recherches" id="hauteurs">
-  <h2 class="t">Quelle hauteur de tabouret de bar choisir ?</h2>
-  <p class="intro">Mesurez votre plan et <strong>retirez 25 à 30 cm</strong> : vous avez la hauteur d'assise qu'il vous faut.</p>
-  <div class="puces">
-    <a href="#"><h3>Tabouret de bar 75-80 cm</h3></a>
-    <a href="#"><h3>Tabouret de bar 65 cm</h3></a>
-    <a href="#"><h3>Tabouret de bar réglable</h3></a>
-    <a href="#"><h3>Tabouret de bar avec dossier</h3></a>
+<section class="hauteurs-bloc" id="hauteurs">
+  <div class="photo"><img loading="lazy" src="../assets/carrousels/tabouret-velours-bleu-dossier-haut-v1/02-ilot-matin.png" alt="Quatre tabourets de bar en velours bleu devant un îlot central de cuisine"></div>
+  <div class="txt">
+    <h2 class="t-titre h30">Quelle hauteur de tabouret de bar choisir ?</h2>
+    <p>La bonne <strong>hauteur de tabouret de bar</strong> se lit sur votre plan, pas sur le tabouret. Entre le dessus de l'assise et le dessus du plan, il faut <strong>25 à 30 cm</strong> : assez pour glisser les cuisses dessous, pas assez pour manger le menton dans l'assiette.</p>
+    <p>Un <strong>plan de travail</strong> mesure en général 90 cm. Un îlot central va de 90 à 105 cm, un <strong>comptoir de bar</strong> ou un plan snack de 105 à 110 cm. Trouvez votre cas :</p>
+    <ul class="hauteurs-liste">
+      <li><a href="#"><h3>Tabouret de bar 75-80 cm</h3><span>pour un bar ou un îlot haut de 105 à 110 cm</span></a></li>
+      <li><a href="#"><h3>Tabouret de bar 65 cm</h3><span>pour un plan de travail ou un îlot de 90 cm</span></a></li>
+      <li><a href="#"><h3>Tabouret de bar réglable</h3><span>de 53 à 85 cm d'assise selon le modèle</span></a></li>
+      <li><a href="#"><h3>Tabouret de bar avec dossier</h3><span>pour manger midi et soir</span></a></li>
+    </ul>
   </div>
 </section>
 
@@ -526,6 +558,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 <!-- 08 Trouvez votre style -->
 <section>
   <h2 class="t-titre h30 styles-tete">Un tabouret haut pour chaque style de cuisine</h2>
+  <p class="chapeau styles-chapeau">Le <strong>tabouret haut</strong> donne le ton de la pièce : un piètement en métal noir pour l'esprit industriel, du bois clair pour le scandinave, du <strong>velours</strong> pour une cuisine plus chaleureuse. Choisissez le style, puis vérifiez la hauteur d'assise.</p>
   <div class="styles">
     <a class="tuile" href="#"><img loading="lazy" src="https://www.maisonpavane.com/cdn/shop/files/tabouret-bar-cuir-industriel-marron-maison-pavane.jpg?width=1500" alt="Tabourets de bar industriels en cuir marron dans une cuisine vert sauge"><h3>Tabouret de bar industriel</h3></a>
     <a class="tuile" href="#"><img loading="lazy" src="https://mondedutabouret.fr/cdn/shop/files/jive-wooden-stool-black-get-inspired.jpg?width=1500" alt="Tabourets de bar scandinaves en bois clair, assise noire"><h3>Tabouret de bar scandinave</h3></a>
@@ -552,10 +585,20 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 </section>
 
 <!-- 10 Annonce de marque -->
-<section class="nouvelle">
-  <h2 class="t-titre h30">Le guide des hauteurs de tabouret de bar</h2>
-  <p>Îlot central, plan snack ou comptoir de bar : mesurez du sol au-dessus du plan, <strong>retirez 25 à 30 cm</strong>, et vous tenez votre hauteur d'assise. Le guide vous le montre schéma à l'appui, avant de choisir.</p>
-  <a class="btn btn-noir" href="#">Trouver ma hauteur</a>
+<section class="guide">
+  <div class="photo"><img loading="lazy" src="../assets/carrousels/tabouret-tissu-lin-gris-clair-v1/03-hauteur.png" alt="Tabouret de bar en tissu gris, flèche de la hauteur d'assise réglable de 62 à 84 cm pour un plan de 90 à 110 cm"></div>
+  <div class="txt">
+    <h2 class="t-titre h30">Le guide des hauteurs de tabouret de bar</h2>
+    <p>Choisir un tabouret de bar sans pouvoir l'essayer, c'est d'abord une affaire de mesures. Quatre étapes suffisent :</p>
+    <ol>
+      <li><strong>Mesurez votre plan</strong>, du sol jusqu'au dessus, là où vous vous assiérez : un îlot central, un plan snack et un comptoir n'ont pas la même hauteur.</li>
+      <li><strong>Retirez 25 à 30 cm</strong> : vous obtenez la hauteur d'assise à viser. Plan de 90 cm, assise de 60 à 65 cm. Bar de 105 à 110 cm, assise de 75 à 80 cm.</li>
+      <li><strong>Vérifiez le repose-pieds</strong> : en position haute, il doit rester à portée de pied, sinon on reste les jambes dans le vide.</li>
+      <li><strong>Regardez la hauteur totale</strong>, dossier compris, si vous voulez ranger les tabourets sous le plan.</li>
+    </ol>
+    <p>Plusieurs gabarits autour de l'îlot, des enfants ? Un <strong>tabouret réglable à vérin à gaz</strong> monte et descend d'une vingtaine de centimètres : chacun sa hauteur. Sur chacune de nos fiches, la hauteur d'assise, la hauteur totale et le plan conseillé sont écrits en centimètres.</p>
+    <a class="btn btn-noir" href="#">Trouver ma hauteur</a>
+  </div>
 </section>
 
 <!-- 11 Notre promesse (MP « Notre philosophie ») -->
@@ -565,7 +608,6 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
     <p class="sur">Notre promesse</p>
     <h2 class="t-titre h30">Des tabourets hauts chiffrés au centimètre</h2>
     <p>Avant de choisir nos modèles, nous avons lu près de 3 000 avis d'acheteurs de tabourets de bar. Les mêmes regrets reviennent : une hauteur d'assise fausse sur la fiche, un vérin qui descend tout seul, une assise où l'on glisse. Alors chaque fiche donne <strong>la hauteur d'assise, la hauteur totale, la profondeur d'assise et le plan conseillé</strong>, en centimètres.</p>
-    <p>[Ton histoire, en deux ou trois phrases : pourquoi tu as choisi les tabourets.]</p>
     <a class="btn btn-clair" href="#">Qui sommes-nous ?</a>
   </div>
 </section>
@@ -598,10 +640,10 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   <div class="faq-liste">
     <details open><summary>Quelle hauteur de tabouret pour un îlot central ?</summary><p>Mesurez la hauteur de votre îlot et <strong>retirez 25 à 30 cm</strong>. Pour un îlot de 90 cm, prenez une assise de 60 à 65 cm. Pour un îlot de 105 cm, prenez une assise de 75 à 80 cm.</p></details>
     <details><summary>Pourquoi les tabourets de bar sont-ils hauts ?</summary><p>Parce qu'un bar ou un îlot est plus haut qu'une table : 90 à 110 cm, contre 75 cm environ pour une table de salle à manger. Pour garder 25 à 30 cm entre l'assise et le plan, l'assise monte à 60-80 cm, et le <strong>repose-pieds</strong> évite d'avoir les jambes dans le vide.</p></details>
-    <details><summary>Quelle différence entre un tabouret de bar et un tabouret de cuisine ?</summary><p>Seulement la hauteur d'assise : environ 65 cm pour un plan de cuisine, environ 75 cm pour un bar.</p></details>
+    <details><summary>Quelle différence entre un tabouret de bar et un tabouret de cuisine ?</summary><p>Seulement la hauteur d'assise : <strong>environ 65 cm pour un plan de cuisine</strong>, environ 75 cm pour un bar.</p></details>
     <details><summary>Faut-il un dossier pour manger au bar ?</summary><p>Pour un <strong>petit-déjeuner</strong> ou un <strong>apéritif</strong>, un tabouret sans dossier suffit. Si vous y prenez vos repas midi et soir, choisissez un dossier et un repose-pieds : vous y resterez assis bien plus longtemps.</p></details>
     <details><summary>Combien de tabourets mettre sur mon plan ?</summary><p>Comptez environ 60 cm de largeur par tabouret, pour que chacun ait la place de bouger les coudes : <strong>trois tabourets sur un îlot de 180 cm</strong>.</p></details>
-    <details><summary>Combien coûte un tabouret de bar ?</summary><p>De 25 € à plus de 300 € pièce. Sous 30 €, les acheteurs se plaignent souvent du vérin et du revêtement. Chez un cuisiniste, une chaise de bar dépasse vite 200 €. Chez nous, comptez [95 à 150 €] le tabouret, vendu par lot de 2.</p></details>
+    <details><summary>Combien coûte un tabouret de bar ?</summary><p><strong>De 25 € à plus de 300 € pièce.</strong> Sous 30 €, les acheteurs se plaignent souvent du vérin et du revêtement. Chez un cuisiniste, une chaise de bar dépasse vite 200 €. Chez nous, comptez [95 à 150 €] le tabouret, vendu par lot de 2.</p></details>
     <details><summary>Les tabourets arrivent-ils montés ?</summary><p>[À confirmer avec le fournisseur : montage, outils fournis, temps de montage.]</p></details>
     <details><summary>Combien coûte la livraison et sous quel délai ?</summary><p>[À confirmer avec le fournisseur : frais, pays d'expédition, délai décomposé.]</p></details>
     <details><summary>Comment retourner un tabouret ?</summary><p>Vous avez 14 jours après réception pour changer d'avis. [Adresse de retour, frais et délai de remboursement à écrire.]</p></details>
@@ -616,19 +658,19 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
     <h3>La hauteur d'assise selon votre plan de travail</h3>
     <p>Mesurez du sol au-dessus de votre plan de travail, puis <strong>retirez 25 à 30 cm</strong> : c'est la hauteur d'assise qu'il vous faut. Plus bas, vous mangez le menton dans l'assiette. Plus haut, vos genoux touchent le plan.</p>
     <h4>Plan de travail ou îlot de 90 cm</h4>
-    <p>Une assise de 60 à 65 cm. C'est la hauteur d'une cuisine standard, et celle qu'on appelle aussi tabouret de cuisine.</p>
+    <p>Une <strong>assise de 60 à 65 cm</strong>. C'est la hauteur d'une cuisine standard, et celle qu'on appelle aussi tabouret de cuisine.</p>
     <h4>Bar ou îlot haut de 105 à 110 cm</h4>
-    <p>Une assise de 75 à 80 cm, avec un repose-pieds placé assez haut pour y poser les pieds en position haute.</p>
+    <p>Une <strong>assise de 75 à 80 cm</strong>, avec un repose-pieds placé assez haut pour y poser les pieds en position haute.</p>
     <h4>Plusieurs hauteurs à la maison</h4>
-    <p>Un <a href="#">tabouret de bar réglable</a> monte et descend d'une vingtaine de centimètres grâce à son vérin à gaz. Autour de l'îlot, chacun se positionne selon son envie, les enfants comme les grands.</p>
+    <p>Un <a href="#">tabouret de bar réglable</a> monte et descend d'une vingtaine de centimètres grâce à son <strong>vérin à gaz</strong>. Autour de l'îlot, chacun se positionne selon son envie, les enfants comme les grands.</p>
     <h3>Dossier, assise et repose-pieds : le confort pour manger midi et soir</h3>
-    <p>Pour un café ou un apéritif, un tabouret sans dossier fait l'affaire. Si le coin repas remplace la table, prenez un <strong>dossier</strong> : c'est lui qui vous évite de finir le repas penché sur le plan. Regardez aussi la profondeur de l'assise rembourrée, 35 à 40 cm sur nos modèles : en dessous, on glisse. Et vérifiez la hauteur du repose-pieds, pour ne pas avoir les jambes dans le vide.</p>
+    <p>Pour un café ou un apéritif, un tabouret sans dossier fait l'affaire. Si le coin repas remplace la table, prenez un <strong>dossier</strong> : c'est lui qui vous évite de finir le repas penché sur le plan. Regardez aussi la <strong>profondeur de l'assise rembourrée</strong>, 35 à 40 cm sur nos modèles : en dessous, on glisse. Et vérifiez la hauteur du repose-pieds, pour ne pas avoir les jambes dans le vide.</p>
     <h3>Velours, simili cuir, tissu ou bois : le revêtement</h3>
-    <p>Le <strong>velours</strong> est doux et chaud à l'œil ; une brosse douce suffit à l'entretenir. Le simili cuir se nettoie d'un coup d'éponge, pratique avec des enfants. Le tissu effet lin donne une note scandinave, le bois et le métal un piètement de style industriel ou bistrot. Accordez la couleur à celle de votre cuisine : des tabourets assortis, c'est la touche finale qui fait d'une cuisine ouverte l'endroit où on parle.</p>
+    <p>Le <strong>velours</strong> est doux et chaud à l'œil ; une brosse douce suffit à l'entretenir. Le <strong>simili cuir</strong> se nettoie d'un coup d'éponge, pratique avec des enfants. Le tissu effet lin donne une note scandinave, le bois et le métal un piètement de style industriel ou bistrot. Accordez la couleur à celle de votre cuisine : des tabourets assortis, c'est la touche finale qui fait d'une cuisine ouverte l'endroit où on parle.</p>
     <h3>Ce qui fait tenir un tabouret de bar</h3>
-    <p>Dans les avis d'acheteurs que nous avons lus, un regret sur trois porte sur la solidité : un vérin qui descend tout seul, un pied bancal, un revêtement qui pèle. Avant d'acheter, regardez <strong>la charge admise</strong> (150 kg sur la plupart de nos modèles, selon le fabricant), le diamètre du socle (36 à 41,5 cm chez nous) et l'anneau antidérapant dessous, qui protège aussi le sol.</p>
+    <p>Dans les avis d'acheteurs que nous avons lus, un regret sur trois porte sur la solidité : un vérin qui descend tout seul, un pied bancal, un revêtement qui pèle. Avant d'acheter, regardez <strong>la charge admise</strong> (150 kg sur la plupart de nos modèles, selon le fabricant), le <strong>diamètre du socle</strong> (36 à 41,5 cm chez nous) et l'anneau antidérapant dessous, qui protège aussi le sol.</p>
     <h3>Combien mesure un tabouret de bar ?</h3>
-    <p>Comptez une assise de 60 à 80 cm de haut selon votre plan, de 41 à 50 cm de large, et de 83 à 118 cm de hauteur totale avec le dossier. Si vous voulez ranger vos <strong>tabourets hauts de bar</strong> sous le plan, vérifiez que le dossier passe dessous : chaque fiche donne la hauteur totale.</p>
+    <p>Comptez une assise de 60 à 80 cm de haut selon votre plan, de 41 à 50 cm de large, et de <strong>83 à 118 cm de hauteur totale</strong> avec le dossier. Si vous voulez ranger vos <strong>tabourets hauts de bar</strong> sous le plan, vérifiez que le dossier passe dessous : chaque fiche donne la hauteur totale.</p>
     <p>Pour aller droit au but : nos <a href="#">tabourets de bar réglables</a>, nos <a href="#">tabourets de bar avec dossier</a>, nos <a href="#">tabourets de bar en velours</a> et nos <a href="#">chaises de bar</a>.</p>
   </div>
   <button onclick="document.getElementById('seo').classList.toggle('ouvert');this.textContent=this.textContent==='Voir +'?'Voir -':'Voir +'">Voir +</button>

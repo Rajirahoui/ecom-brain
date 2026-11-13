@@ -92,6 +92,52 @@ def test_accueil_mots_semantiques_et_faq():
     assert "mesuré à la main" not in texte and "qui tient des années" not in texte and "nouveau :" not in texte
 
 
+def _corps(f, nom):
+    import re
+    c = f[f"sections/{nom}.liquid"].split("{% schema %}")[0]
+    texte = re.sub(r"<(h[1-6])\b.*?</\1>", " ", c, flags=re.S)
+    texte = re.sub(r"\{[%{].*?[%}]\}|<[^>]+>", " ", texte, flags=re.S)
+    return c, len(texte.split())
+
+
+def test_hauteurs_et_guide_image_et_vrai_texte():
+    f = tb.construire()
+    for nom, mots_min in (("tb-hauteurs", 60), ("tb-annonce-marque", 110)):
+        c, n = _corps(f, nom)
+        assert "section.settings.img_1" in c, nom
+        assert c.count("<strong>") >= 4, nom
+        assert n >= mots_min, (nom, n)
+        assert 'class="puces"' not in c
+    assert 'btn btn-noir' in f["sections/tb-annonce-marque.liquid"]
+    assert "<ol" in f["sections/tb-annonce-marque.liquid"]
+    assert f["sections/tb-hauteurs.liquid"].count("<h3>") == 4
+
+
+def test_accueil_assez_de_strong_et_chapeaux():
+    f = tb.construire()
+    index = json.loads(f["templates/index.json"])
+    total = sum(f[f"sections/{index['sections'][c]['type']}.liquid"].count("<strong>") for c in index["order"]
+                if not index["sections"][c].get("disabled"))
+    assert total >= 35, total
+    ilot, n = _corps(f, "tb-ilot")
+    assert "etoiles" not in ilot and "pc-avis" not in ilot and 'class="pc"' not in ilot
+    assert ilot.count("<strong>") >= 4 and n >= 70 and "btn btn-noir" in ilot, n
+    for nom in ("tb-coups-de-coeur", "tb-styles"):
+        assert 'class="chapeau' in f[f"sections/{nom}.liquid"] and "<strong>" in f[f"sections/{nom}.liquid"], nom
+    assert "[Ton histoire" not in f["sections/tb-promesse.liquid"]
+
+
+def test_tous_les_cta_sont_noirs():
+    import re
+    f = tb.construire()
+    assert ".tb .btn-ligne{" in f["assets/tb-fiche.css"]
+    for css in (f["assets/tb-accueil.css"], f["assets/tb-fiche.css"]):
+        for sel in (r"\.tb \.btn-clair\{", r"\.tb \.btn-ligne\{", r"\.tb \.heros \.btn\{"):
+            regles = re.findall(sel + r"[^}]*\}", css)
+            assert not regles or any("background:var(--noir)" in r and "color:var(--blanc)" in r for r in regles), sel
+            assert not [r for r in regles if "background:" in r and "background:var(--noir)" not in r], regles
+
+
 def test_layout_donnees_structurees_accueil():
     layout = tb.construire()["layout/tb.liquid"]
     assert "template.name == 'index'" in layout

@@ -333,5 +333,13 @@
   "nom": "provisoire-67-001-2456-ma-tabouretsdebar-henrik-lamaison-des2ama.jpg",
   "id": "gid://shopify/MediaImage/76169767223621",
   "pret": true
+ },
+ "../assets/carrousels/tabouret-velours-bleu-dossier-haut-v1/02-ilot-matin.png": {
+  "nom": "accueil-ilot-velours-bleu.jpg",
+  "local": true
+ },
+ "../assets/carrousels/tabouret-tissu-lin-gris-clair-v1/03-hauteur.png": {
+  "nom": "accueil-guide-hauteur-lin-gris.jpg",
+  "local": true
  }
 }
