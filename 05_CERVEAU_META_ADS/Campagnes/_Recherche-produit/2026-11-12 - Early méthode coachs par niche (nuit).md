@@ -7,33 +7,80 @@ statut: en cours (nuit du 12 au 13/11)
 
 # Recherche Early — méthode des coachs, niche par niche (nuit du 12 au 13/11/2026)
 
-## ☀️ RAPPORT DU MATIN — version provisoire de 02h05 (mise à jour prévue à 06h40)
+## ☀️ RAPPORT DU MATIN — 13/11, version finale (06h00, relue à 06h40)
 
-**Méthode de la nuit** : les filtres TrendTrack v3 relevés le 12/11 (niche, bébé, croissance des ads, pages Facebook, CA…), joués comme les coachs (vidéo 013) niche par niche : départ (créées < 3 mois × ≥ 60 ads) → ouverture 1 (10-59 ads) → ouverture 2 (boutiques plus anciennes dont la courbe repart de zéro) → resserrage (prix, langues, fiches), puis les niches que j'excluais (objets mal classés), l'onglet Produits et les vues TT. Tout candidat validé sur la Bibliothèque Meta (> 1 mois, < 3 mois, inactives ≤ 3 ×, liens vers le produit) + France (grille Qamar v2). 23 passes, ≈ 150 pages Meta, témoin stable (602-606), aucun bridage.
+**En bref** : 45 passes TrendTrack (C-1 à C-45), 244 pages Meta lues, aucun bridage (témoin stable). **9 produits restent validés.** 2 ont été déclassés au petit matin par la nouvelle règle « mot-clé avant de valider » : N-10 n'est pas Early, N-4 est rétrogradé. Passé 03h, l'univers TT des objets est épuisé. Les 12 dernières passes (sans niche, mono-produit, petits prix, onglet Produits, langues, portée UE, multi-pages, delta) n'ont rien sorti de neuf.
 
-### Validés de la nuit (France libre d'abord)
+**Méthode de la nuit** : les filtres TrendTrack v3 relevés le 12/11 (niche, bébé, croissance des ads, pages Facebook, CA, langues, tris par portée et dépense), joués comme les coachs (vidéo 013), niche par niche.
+- départ : boutiques créées depuis moins de 3 mois, 60 pubs ou plus ;
+- ouverture 1 : 10 à 59 pubs ;
+- ouverture 2 : boutiques plus anciennes dont la courbe repart de zéro ;
+- resserrage : prix, langues, nombre de fiches ;
+- puis les mêmes passes SANS niche, l'onglet Produits (date de lancement du produit) et les vues TT.
+
+Chaque candidat est validé sur la Bibliothèque Meta :
+- au moins une pub de plus d'1 mois, et aucune de plus de 3 mois ;
+- pubs coupées au plus 3 fois plus nombreuses que les actives ;
+- liens vers le produit ;
+- **recherche par mot-clé du produit**, pour trouver le plus ancien vendeur et la même marque sur un autre domaine ;
+- France selon la grille Qamar v2.
+
+### 🏁 Si je devais en lancer un ce matin
+1. **N-9 — Housse de toit pour caravane et camping-car.** C'est le plus solide de la nuit :
+   - 1 404 pubs actives chez Foyanna (depuis le 06/10), 0 coupée ;
+   - l'original suédois carashell.com a 693 actives depuis le 17/09, avec 2 autres copieurs ;
+   - **France libre** ;
+   - c'est la saison (hivernage) ;
+   - modèle exact sur AliExpress à 19-25 €, vendu 75-117 € ;
+   - réserves : colis volumineux, guide des tailles à soigner.
+2. **N-8 — Tableau blanc électrostatique.** France libre, 109 actives depuis le 21/09, AliExpress ×6. Réserve : panier bas (35 USD).
+3. **N-7 — Baume cuir et bois Milim** (crosses, holsters, **selles**). France libre, y compris l'angle équitation, qui pèse lourd en France. AliExpress ×10. Réserves : 0 pub coupée, et l'âge reste à confirmer le 15/11.
+
+### Validés de la nuit (du plus solide au plus fragile ; N-4 et N-10 déclassés en bas)
 | # | Produit | Pubs Meta | France | Fournisseur | Réserves |
 |---|---|---|---|---|---|
-| N-7 | **Baume cuir et bois « Milim's Oath »** (crosses, holsters, selles) — [fiche](https://shopmilim.com/products/milimsoath) · [pubs](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=shopmilim.com) | 473 actives, 0 inactive ; ⚠️ à 04h55 la plus ancienne lue (124 sur 473) date du 15/10 → 1 mois atteint le 15/11 | ✅ libre (0) | [AE baume](https://fr.aliexpress.com/item/1005010018379304.html) 3,49 € → ×10 | produit d'entretien ; 0 inactive à revérifier |
 | N-9 | 🔥 **Bâche de toit pour caravane et camping-car « Foyanna »** (hivernage, 5 à 12,5 m) — [fiche](https://foyanna.com/products/toile-toit-roulotte-vr) · [pubs](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=foyanna.com) | **1 404 actives** depuis le 06/10 (revu à 04h55), 0 inactive ; **tendance confirmée** : carashell.com (SE, l'original : 693 actives depuis le 17/09, 103 inactives, page « 5 reasons »), zorchro.com (30/09), getnorvella.com (06/11) | ✅ libre (« bâche camping-car » 0, « housse camping-car » 0) | **modèle exact trouvé** (photos comparées : housse noire à sangles, 5 × 3 / 6,5 × 3 / 7,5 × 3 m) : [AE 1005009554980855](https://fr.aliexpress.com/item/1005009554980855.html) 18,99 € · [AE 1005008021102181](https://fr.aliexpress.com/item/1005008021102181.html) 24,59 € ; Foyanna vend 114,99 à 178,99 CAD (≈ 75-117 €) selon la longueur → **×3-6** | 0 inactive à revérifier ; volumineux ; saison = maintenant |
-| N-10 | ❌ **DÉCLASSÉ à 05h10** — Siège auto ISOFIX pour chien « Doggo Dock » (WaggingRights) — [pubs](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=waggingrights) | la marque fait de la pub depuis le **25/04/2026** (waggingrights.co.uk, 44 pubs) et le 28/05 (waggingrightsusa.com) ; waggingrightsshop.com (14/09) n'est qu'un nouveau domaine → **pas Early** | ⚠️ direct installé : **french-bandit.com** « siège auto chien isofix » depuis le 26/06 (9 pubs) + canapattes.com (07/11) | fabrication maison (170 GBP) | marque installée + France occupée → copie déconseillée |
-| N-11 | **Set d'ustensiles en bois d'acacia** (curnat.co.uk, GB) — [fiche](https://curnat.co.uk/products/small-leaf-acacia-wood-utensil-set) · [pubs](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=curnat.co.uk) | 195 actives depuis le 12/10, 38 inactives | ⚠️ en course (maisonacre.com 90 pubs depuis le 14/10, curova.fr) | [AE set 9 pièces](https://fr.aliexpress.com/item/1005010258760180.html) 38,19 € (110 vendus) · [autre set](https://fr.aliexpress.com/item/1005010061144862.html) 30,59 € → **aucune marge au prix AE** (vendu 34,99 GBP) ; passer par 1688 | France qui démarre ; advertorial « 7 raisons de cuisiner en acacia » |
+| N-7 | **Baume cuir et bois « Milim's Oath »** (crosses, holsters, selles) — [fiche](https://shopmilim.com/products/milimsoath) · [pubs](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=shopmilim.com) | 473 actives, 0 inactive ; ⚠️ à 04h55 la plus ancienne lue (124 sur 473) date du 15/10 → 1 mois atteint le 15/11 | ✅ libre (0) | [AE baume](https://fr.aliexpress.com/item/1005010018379304.html) 3,49 € → ×10 | produit d'entretien ; 0 inactive à revérifier |
 | N-8 | **Tableau blanc électrostatique « Unfogged »** (tient au mur sans colle) — [fiche](https://unfogged.co/products/electrostatic-whiteboard) · [pubs](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=unfogged.co) | 109 actives depuis le 21/09, 86 inactives ; 1er copieur (tryuvo.com, 05/11) | ✅ libre (0, revu à 04h50) | [AE](https://fr.aliexpress.com/item/1005010198713226.html) 4,99 € → ×6 | panier bas (35 USD) |
 | N-3 | **Bague connectée « Sona Ring »** — [pubs](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=sonarings.com) | 121 actives depuis le 09/10, 175 inactives | ✅ libre | [AE](https://fr.aliexpress.com/item/1005009087131690.html) 23,39 € → ×2,6 | allégations santé, marge serrée |
 | N-1 | **Polaire maman + panneau zippé pour bébé porté** — [fiche](https://getsofthour.com/products/the-together-fleece) · [pubs](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=getsofthour.com) | 97 actives depuis le 08/10, 77 inactives ; suiveurs : latchedmama (marque, 16/10), raresgrace (07/11), fuzztuck (12/11) | ✅ libre | [AE](https://fr.aliexpress.com/item/1005010412782512.html) 22,39 € → ×2,5-2,7 | vêtement à tailles |
 | N-6 | **Sécheur corporel à air chaud « Halo »** — [fiche](https://waykind.shop/products/halo-body-dryer) · [pubs](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=waykind.shop) | 108 actives depuis le 14/10 → **66 le 13/11 à 04h55** (baisse) ; 0 inactive à son nom ; 3 boutiques sur le produit | ✅ quasi libre | [AE même plateforme](https://fr.aliexpress.com/item/1005012983610925.html) 129,69 € · [variante](https://fr.aliexpress.com/item/1005013455503582.html) 94,69 € · [plateforme rectangulaire](https://fr.aliexpress.com/item/1005013293429226.html) 45,39 € → marge faible au prix AE (vendu 139,99 USD) | prix d'achat : passer par 1688 ou un agent |
 | N-2 | **Plaid chauffant à porter « Kokoon »** — [fiche](https://thekokoon.co/products/kokoon-wearable-heated-blanket) · [pubs](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=thekokoon.co) | 122 actives depuis le 09/10 (27 de plus d'1 mois), 0 inactive (revu à 04h55) ; vague de 8 boutiques US en oct.-nov. | ✅ preuve (version « à porter » : 3 pubs FR < 10 j ; le plaid classique est en pleine vague) | [AE](https://fr.aliexpress.com/item/1005008533384319.html) 31,99 € / [châle](https://fr.aliexpress.com/item/1005013030714791.html) 21,59 € → ×4-6 | 0 inactive à revérifier ; saison |
 | N-5 | **Kit kintsugi** (réparer la céramique à l'or) — [fiche](https://mynurvik.com/products/kintsugi-repair-kit) · [pubs](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=mynurvik.com) | 55 actives depuis le 14/10, 0 inactive | ✅ preuve (2 boutiques FR lancées le 12/11) | kit à composer : [époxy + 6 poudres de mica](https://fr.aliexpress.com/item/1005006982734528.html) + [mica nacré or](https://fr.aliexpress.com/item/1005007463773401.html) (quelques euros) + pinceaux → marge élevée, mais emballage « kit » à créer | 0 inactive ; petit volume |
+| N-11 | **Set d'ustensiles en bois d'acacia** (curnat.co.uk, GB) — [fiche](https://curnat.co.uk/products/small-leaf-acacia-wood-utensil-set) · [pubs](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=curnat.co.uk) | 195 actives depuis le 12/10, 38 inactives | ⚠️ en course (maisonacre.com 90 pubs depuis le 14/10, curova.fr) | [AE set 9 pièces](https://fr.aliexpress.com/item/1005010258760180.html) 38,19 € (110 vendus) · [autre set](https://fr.aliexpress.com/item/1005010061144862.html) 30,59 € → **aucune marge au prix AE** (vendu 34,99 GBP) ; passer par 1688 | France qui démarre ; advertorial « 7 raisons de cuisiner en acacia » |
 | N-4 | ⚠️ **RÉTROGRADÉ à 05h15 (produit installé depuis mai)** — **Oreiller ergonomique enfant par âge « Kidream »** — [fiche](https://kidream.co/products/the-kidream-pillow) · [pubs](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=kidream.co) | 95 actives depuis le 24/09, 69 inactives | ⚠️ en course (lapetitenuit 27 pubs depuis le 01/10, lovendishop 03/11, **lumnelys.com 25 pubs depuis le 11/11** + 2-3 autres) | [AE](https://fr.aliexpress.com/item/1005012650087408.html) 20,19 € → ×2,3 ⚠️ ; **novarasleep.com vend l'oreiller enfant depuis le 11/05** (61 pubs), suivi de minibrits.uk et kidsaustralia (31/07) | France qui se remplit, marge serrée |
+| N-10 | ❌ **DÉCLASSÉ à 05h10** — Siège auto ISOFIX pour chien « Doggo Dock » (WaggingRights) — [pubs](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=waggingrights) | la marque fait de la pub depuis le **25/04/2026** (waggingrights.co.uk, 44 pubs) et le 28/05 (waggingrightsusa.com) ; waggingrightsshop.com (14/09) n'est qu'un nouveau domaine → **pas Early** | ⚠️ direct installé : **french-bandit.com** « siège auto chien isofix » depuis le 26/06 (9 pubs) + canapattes.com (07/11) | fabrication maison (170 GBP) | marque installée + France occupée → copie déconseillée |
 
 ### À surveiller (pubs trop récentes)
 - 🔥 **wildvineco.com** — maisons en bois pour papillons et colibris : **1 199 actives toutes depuis le 24/10**, pages « personas » ; France libre → **revue le 24/11**. Dossier préparé : maison à papillons « Teardrop » 54,99 USD (barré 83), maison à colibris 49,99, kit de graines, coupelles à nectar ; AliExpress : modèle exact pas trouvé (maisons à oiseaux en bois https://fr.aliexpress.com/item/1005009610308653.html), à affiner par image. [pubs](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=wildvineco.com)
 - novexofficial.com (montre GPS robuste, seul vendeur ✅) 20/11 · kodohome.shop (« The Kodo Burner », mono-produit) 18/11 · edensfern.com (antenne de jardin en cuivre ; meneur kleone-copper.com depuis le 02/09) 22/11 · rooksafe.com (porte-bébé MX) 18/11 · ~~roughridgestove.com (réchaud) 15/11~~ ⬇️ (44 pubs, catégorie « cook system » installée) · tryproperware.com (ustensiles teck ; ⚠️ produit installé : zulaykitchen depuis le 23/07) 18/11 · heldcomfort.co (ours lesté ; ⚠️ produit installé : vermontteddybear 15/07, sensorytoysaustralia 12/10) 25/11 · pawdys.co.uk (accessoires chien) 03/12.
 
+### Idées hors Early (France vide, mais tendance déjà installée ailleurs)
+- **Éponges de toilette sans rinçage** (maneele.com, 86 actives depuis le 02/10) : l'original scrubzz.com pousse depuis le 27/03, et 5 copieurs ont suivi entre septembre et novembre. **France vide.** Réserve : éponge imprégnée de savon, donc produit cosmétique (notification CPNP). [pubs](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=rinse%20free%20bath%20sponge)
+- **Étui isotherme pour médicaments** (stylos d'insuline ou de GLP-1) : tempramed depuis décembre 2025, puis orynwell, mindsparkl et 4allfamily (juillet-septembre). **France quasi vide** (1 pub, colody.fr). Les traitements GLP-1 sont en plein essor. [pubs](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=medication%20cooler%20travel%20case)
+
+### Déclassés au petit matin par la règle « mot-clé avant de valider » (ajoutée à la consigne)
+- **N-10 Doggo Dock** : la marque fait de la pub depuis le 25/04 (waggingrights.co.uk), et french-bandit.com le vend en France depuis juin.
+- **N-4 Kidream** : le produit existe depuis mai (novarasleep.com), et la France est en course.
+- Dans la liste de la veille : **Workproof** (marque NZ en pub depuis le 07/12/2025) et **Pulsor** (pulsor.se depuis le 22/07).
+
 ### France des gros validés de la veille (liste « sans France » de 20h30)
 Velora surmatelas bambou ✅ preuve (douvea.com seul, 15 pubs depuis le 06/10) · Cagoule polaire Heatwell ⚠️ en course · Chaussettes de travail Workproof ❌ **pas Early** (la marque fait de la pub depuis le 07/12/2025 sur workproof.co.nz ; tryworkproof.com n'est qu'un nouveau domaine) + France en course (Lidl). Mot-clé vérifié à 05h30 : Velora et Heatwell n'ont aucun autre domaine ✅.
 
-> Constat : passé les nouveautés de la nuit, les filtres v3 retombent sur des boutiques déjà examinées les 4-11/11 ; le flux de nouvelles boutiques Early est de quelques-unes par heure (delta horaire).
+> Constat : passé les nouveautés de la nuit, les filtres v3 retombent sur des boutiques déjà examinées les 4-11/11. La nuit, TT n'indexe que quelques boutiques par heure (deltas n°5 et 6 : aucun objet).
+> Les nouveautés sont sorties du départ par niche (getsofthour, kokoon, sona, kidream), des niches exclues (wildvineco), de la moyenne 7 j / 30 j (unfogged) et surtout du **départ SANS niche** (foyanna, curnat). L'onglet Produits n'apporte rien de neuf.
+> Leçon : le domaine seul ne suffit pas. Il faut chercher le produit et la marque par mot-clé avant de valider.
+
+### Prochaines étapes proposées
+1. Raji choisit 1 à 3 produits. Ma reco : N-9 (housse camping-car), puis N-8 ou N-7.
+2. Pour le produit choisi : intake niche, anti-doublon, puis BRIEF (étapes 0-2 du PLAYBOOK).
+3. Revues datées :
+   - 15/11 : âge de Milim ;
+   - 18/11 : kodohome, rooksafe ;
+   - 20/11 : novex ;
+   - 22/11 : edensfern ;
+   - 24/11 : wildvineco.
+4. Achat via 1688 ou un agent pour N-6 et N-11 : la marge est nulle au prix AliExpress.
 
 
 
@@ -221,4 +268,5 @@ Velora surmatelas bambou ✅ preuve (douvea.com seul, 15 pubs depuis le 06/10) �
 - 05h42 — Passe C-45 = DELTA n°6 (avancé ; niches d'objets + bébé ≥ 30 ads, sans niche ≥ 60, créées depuis le 15/08) : 1 546 lignes, 33 boutiques jamais vues ; objets dans la fenêtre = console rétro (oraalia, saturé), briques (bricks-fans.nl, catalogue), batterie solaire (BR), sac (JP), patron crochet. Rien.
 - 05h46 — Revues échues d'ici le 15/11 (6 pages) : ⬇️ **roambrewofficial.com** (cafetière portable 3-en-1 : 58 actives toutes du 14/10, marque seule, mais la catégorie est saturée — Temu, Bluetti, Kruve) ; ⬇️ **roughridgestove.com** (« HighCountry Cook System » : 44 actives depuis le 15/10, catégorie réchaud intégré installée — gomilitar, decked) → trop petits, sans angle nouveau ; on ne les garde pas.
 - 05h51 — Mot-clé de MARQUE sur les validés restants (6 pages) : ✅ softhour, kokoon, unfogged, foyanna, nurvik = aucun domaine antérieur (Kokoon : 2 pubs de stoov.com, marque de coussins chauffants, sans rapport) ; « halo body dryer » ne renvoie pas les boutiques du modèle (résultats sans rapport) → non concluant. Meta : 47/50 dans l'heure (pause 06h09-06h19).
-Prochaine passe : rapport du matin final à 06h40 (cron d794e7ab) ; d'ici là, contrôles Meta de la liste « à surveiller » échue d'ici le 15/11.
+- 05h52 — **Rapport du matin final écrit en tête** (version de 06h00) : tableau réordonné du plus solide au plus fragile, trio conseillé, idées hors Early, déclassés, prochaines étapes. Copie du journal avant réécriture : scratchpad `journal-avant-rapport.md`.
+Prochaine passe : 06h19 nouvelle heure Meta ; à 06h40 relecture du rapport (cron d794e7ab) et mise à jour si une passe d'ici là change quelque chose. (cron d794e7ab) ; d'ici là, contrôles Meta de la liste « à surveiller » échue d'ici le 15/11.
