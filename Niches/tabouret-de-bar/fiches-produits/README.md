@@ -29,6 +29,7 @@ Une fiche = un carrousel (`assets/carrousels/`) + une description SEO. Source de
 | [Tabouret de bar simili cuir marron, 4 pieds acier — lot de 2](tabouret-simili-cuir-marron.md) | Temu 601102599222829 | 299.90 € | `tabouret-de-bar-simili-cuir-marron-65-cm-lot-de-2` |
 | [Tabouret de bar simili cuir gris, pied chromé et accoudoirs — lot de 2](tabouret-simili-gris-chrome-accoudoirs.md) | Temu 605581544943010 | 209.90 € | `tabouret-de-bar-gris-chrome-accoudoirs-lot-de-2` |
 | [Tabouret de bar noir en simili cuir, dossier ajouré, réglable — lot de 2](tabouret-simili-noir-dossier-ajoure.md) | Temu 601099678696130 | 199.90 € | `tabouret-de-bar-noir-simili-cuir-reglable-lot-de-2` |
+| [Tabouret de bar en simili cuir noir, pieds dorés — lot de 2](tabouret-simili-noir-pieds-dores.md) | Temu 604251329790160 | 239.90 € | `tabouret-de-bar-simili-noir-pieds-dores-lot-de-2` |
 | [Tabouret de bar réglable en simili cuir rouge matelassé, pied chromé — lot de 2](tabouret-simili-rouge-reglable.md) | Temu 601099625246036 | 199.90 € | `tabouret-de-bar-simili-rouge-reglable-lot-de-2` |
 | [Tabouret de bar tissu gris clair, hauteur réglable — lot de 2](tabouret-tissu-lin-gris-clair.md) | Temu 601099657140716 | 189.90 € | `tabouret-de-bar-tissu-gris-clair-reglable-lot-de-2` |
 | [Tabouret de bar transparent, pieds chromés, 66 cm — lot de 2](tabouret-transparent-pieds-chromes-66-cm.md) | Temu 603524406589858 | 279.90 € | `tabouret-de-bar-transparent-pieds-chromes-66-cm-lot-de-2` |
