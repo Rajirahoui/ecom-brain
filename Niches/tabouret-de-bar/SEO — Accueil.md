@@ -5,13 +5,13 @@ etape: "7a passe SEO"
 page: "Accueil"
 created: 2026-11-13
 updated: 2026-11-13
-statut: "à valider par Raji"
+statut: "en ligne le 2026-11-13 (boutique sous mot de passe)"
 tags: [tabouret-de-bar, seo, accueil, hn, copy]
 ---
 
 # SEO — page d'accueil
 
-> **Ce que c'est** : le texte complet de l'accueil, section par section, avec chaque niveau de titre (H1 à H4), les paragraphes, les `<strong>`, les liens et les textes alternatifs. **Rien n'est encore en ligne** : Raji valide ce texte, puis il est branché dans le thème.
+> **Ce que c'est** : le texte complet de l'accueil, section par section, avec chaque niveau de titre (H1 à H4), les paragraphes, les `<strong>`, les liens et les textes alternatifs. **En ligne depuis le 2026-11-13** sur le thème 211229081925 (vitrine encore sous mot de passe).
 > **Matière** : `04_CERVEAU_NICHE_ET_SOURCING/Recherches/2026-11-02 — Mots-clés tabouret de bar (SEMrush FR).xlsx` (onglets « Accueil (en plus) » et « Sémantique »), `Niches/tabouret-de-bar/Persona et verbatims (2026-11-11).md`, `Niches/tabouret-de-bar/Copy.md`, les 10 fiches de `fiches-produits/`.
 > **Méthode** : `01_CERVEAU_INTENTION_ET_VEILLE/Referencement_Semantique/Mots_Cles_SEO_GEO.md` § 5 bis (title, H1, zones de poids) et § 9 (anti-bourrage) ; leçons La Meute (un seul H1, FAQ sans Hn, une question par page sur tout le site).
 
@@ -247,9 +247,23 @@ H1  Tabourets de bar à la bonne hauteur
 - **WebSite** : nom, URL, recherche interne (`/search?q=`).
 - **FAQPage** : les questions de 2.12 dont la réponse est écrite. Les questions 7 à 9 n'y entrent qu'une fois leurs crochets remplis. Google n'affiche plus l'encart FAQ pour les boutiques, mais les moteurs d'IA lisent ces données.
 
-## 6. Branchement prévu (après validation)
+## 6. Branchement (fait le 2026-11-13)
 
-1. Le générateur `_Scripts/tb_theme_build.py` reçoit ces textes. Chaque titre et chaque paragraphe devient un réglage de section modifiable dans l'éditeur Shopify, avec ce texte par défaut. Le niveau du titre (H2, H3, H4) reste fixé dans le code.
-2. Un test automatique vérifie l'accueil généré : un seul H1, aucun Hn hors des sections prévues, un mot-clé ou une variante dans chaque H2.
-3. Envoi sur le thème, pose du title et de la meta par l'API, JSON-LD dans le gabarit.
-4. Contrôle du rendu à 1440 et 390 px, puis relevé des Hn de la page publiée.
+1. Le texte est écrit dans la maquette `maquette-src/accueil-v2.html`, source du thème. `_Scripts/tb_theme_build.py` le transforme en sections. Les textes restent figés dans le code, comme avant : pour en changer un, on modifie la maquette puis on relance `python -I _Scripts/tb_theme_build.py --push`. Les photos, elles, se changent toujours dans l'éditeur Shopify.
+2. Tests dans `_Scripts/test_tb_theme_build.py`, 26 tests au vert sur la chaîne tabouret. Ils vérifient :
+   - la hiérarchie exacte (1 H1, les 8 H2, 13 H3, les 3 H4) ;
+   - aucun Hn dans la réassurance, la lettre, la phrase, le manifeste, la mosaïque, l'en-tête ou le pied de page ;
+   - les 14 mots sémantiques, les 9 questions de la FAQ et l'absence des promesses retirées ;
+   - le JSON-LD de l'accueil et des fiches.
+3. **Title et meta** : posés dans les metafields `global.title_tag` et `global.description_tag` de la boutique. La vitrine ne les lisait pas d'elle-même pour l'accueil : c'est donc le gabarit `layout/tb.liquid` qui les lit, et il en tire aussi `og:description`.
+4. **Données structurées** :
+   - Organization et WebSite dans le gabarit de l'accueil ;
+   - FAQPage dans la section FAQ de l'accueil (5 questions, les autres attendent leurs crochets) ;
+   - FAQPage dans la FAQ de chaque fiche produit, depuis le metafield `tbar.faq`.
+5. **Contrôlé sur la page publiée** : Hn identiques au § 3, JSON-LD valides, rendu vérifié à 1440 et 390 px.
+
+**Écarts avec le § 2, décidés au branchement**
+- Les pastilles des hauteurs restent sur une ligne, sans phrase sous le H3 : une deuxième ligne aurait changé le dessin des pastilles. La règle des 25 à 30 cm est dite une fois, sous le H2.
+- Le tampon du manifeste disait « HAUTEURS MESURÉES · FAITS POUR DURER » et « mesuré à la main ». Il dit maintenant « HAUTEURS CHIFFRÉES · AU CENTIMÈTRE » et « chiffré au cm » : la mesure à la main n'est pas encore faite.
+- Le bloc texte SEO est aligné à gauche une fois déplié, pour être lisible sur 600 mots.
+- Textes alternatifs posés sur les photos du héros et des styles. Ceux des autres photos provisoires attendent tes vraies photos.

@@ -2,7 +2,7 @@
 type: niche
 niche: "Tabouret de bar"
 statut: build
-etape_suivante: "Build v1 fait (nuit du 12-13/11) : thème maquette publié, méga-menu, 58 collections, 10 produits DRAFT avec carrousel + fiche SEO. Texte SEO de l'accueil à valider (SEO — Accueil.md), puis collections. Reste : bloquants de « Build — reste manuel » (photos provisoires, cartes inventées de l'accueil, prix réels, provenance de l'avis), captcha Temu à résoudre pour reprendre le sourcing."
+etape_suivante: "Build v1 fait (nuit du 12-13/11) : thème maquette publié, méga-menu, 58 collections, 10 produits DRAFT avec carrousel + fiche SEO. SEO de l'accueil en ligne le 13/11 (SEO — Accueil.md) ; prochaine étape : SEO des 58 collections. Reste : bloquants de « Build — reste manuel » (photos provisoires, cartes inventées de l'accueil, prix réels, provenance de l'avis), captcha Temu à résoudre pour reprendre le sourcing."
 store_url: "nkzpcw-1y.myshopify.com"
 live_depuis: ""
 conv_pct: ""
