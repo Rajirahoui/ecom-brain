@@ -2,7 +2,8 @@
 {%- assign base = settings.type_body_font -%}
 {%- if base.family == 'Poppins' -%}
 <style>
-  {%- for g in '500,600,700,800,900' | split: ',' -%}
+  {%- assign graisses = '500,600,700,800,900' | split: ',' -%}
+  {%- for g in graisses -%}
     {%- assign f = base | font_modify: 'weight', g -%}
     {%- if f -%}{{ f | font_face: font_display: 'swap' }}{%- endif -%}
   {%- endfor -%}

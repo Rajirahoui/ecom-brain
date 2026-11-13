@@ -1,0 +1,226 @@
+{
+ "url": "https://www.temu.com/fr-en/1-2pcs-counter-stool-bar-stool-office-stool-easy-to-clean-imitation-leather-seat-height-adjustable-360-swivel-g-601099625246036.html",
+ "goodsId": 601099625246036,
+ "name": "Tabouret de comptoir 1/2 pièces, tabouret de bar, tabouret de bureau, facile à nettoyer, siège en similicuir, hauteur réglable, pivotant à 360°",
+ "price": "48,05€-78,66€",
+ "sold": "482 ventes",
+ "gallery": [
+  "https://img.kwcdn.com/product/fancy/3b1b3456-d10b-45e8-b490-e1a35cd73421.jpg",
+  "https://img.kwcdn.com/product/fancy/f7fb175e-afa8-4b40-8179-6cc4845021d3.jpg",
+  "https://img.kwcdn.com/product/fancy/34337e7e-d991-40ba-8df3-99f17a87baef.jpg",
+  "https://img.kwcdn.com/product/fancy/b52eb59c-5efd-4d19-951b-4fa13c9144eb.jpg",
+  "https://img.kwcdn.com/product/fancy/f80b35d2-3050-4025-8108-bae4da906950.jpg",
+  "https://img.kwcdn.com/product/fancy/034f5e41-91da-484e-85ee-2e7e72468eca.jpg",
+  "https://img.kwcdn.com/product/fancy/93199bdb-4f08-4429-912c-8f120a3eedf2.jpg",
+  "https://img.kwcdn.com/product/fancy/87396413-cdb6-4dbb-9496-a9704e3a6c2a.jpg",
+  "https://img.kwcdn.com/product/fancy/ed0cdc4a-0814-465c-a7e3-1ccb33e5125a.jpg",
+  "https://img.kwcdn.com/product/fancy/2e282a81-d5f9-4d0b-b81a-92df1b6c685b.jpg",
+  "https://img.kwcdn.com/product/fancy/ca7e193b-5192-48fc-80b3-7645864c63fb.jpg",
+  "https://img.kwcdn.com/product/fancy/e4b4584f-419f-4c76-af95-6805c7ee1eaf.jpg",
+  "https://img.kwcdn.com/product/fancy/54bd0007-29e0-4e90-97c5-bb68f1a67881.jpg",
+  "https://img.kwcdn.com/product/fancy/0912483c-b260-42f2-a3fe-e431bb4e2bed.jpg",
+  "https://img.kwcdn.com/product/fancy/a86aa5f5-ac6b-4e98-8894-d3216b6e7734.jpg",
+  "https://img.kwcdn.com/product/fancy/c4f033d4-ee80-4509-9879-2dc571c5d0df.jpg",
+  "https://img.kwcdn.com/product/fancy/fc1d15a9-b1b7-4a31-bea6-1f12b73b7bb6.jpg",
+  "https://img.kwcdn.com/product/fancy/f43b4f80-daf4-4d50-8bde-2d8909dcd8a9.jpg",
+  "https://img.kwcdn.com/product/fancy/88439475-8ba9-40da-bd4f-3cece7888cb9.jpg",
+  "https://img.kwcdn.com/product/fancy/30e2274d-ce5c-45a9-96c3-81c9af4e65ec.jpg",
+  "https://img.kwcdn.com/product/fancy/87559e71-92a8-47d2-8d1b-2647f7db6bef.jpg",
+  "https://img.kwcdn.com/product/fancy/476fc48a-7588-4cd4-8aed-01bbcf17d559.jpg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Métal",
+    "Panneau à base de bois"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Classique"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Espèces d'arbres",
+   "values": [
+    "Bois dur"
+   ],
+   "refPid": 4097,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Type de formation de bois",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 4098,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Assemblé ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 6495,
+   "referenceId": 0
+  },
+  {
+   "key": "Niveau de ressort à gaz",
+   "values": [
+    "Niveau 2"
+   ],
+   "refPid": 7973,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "WJ225235"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "Guangdong, China"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "text": "Veuillez noter :"
+  },
+  {
+   "text": "2. En raison des différents moniteurs et des réglages de résolution, la couleur réelle du produit peut différer légèrement de la couleur visible dans l'image."
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/f06a03ee-2a04-4e9c-9a86-7ba7a166446c.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/87396413-cdb6-4dbb-9496-a9704e3a6c2a.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/034f5e41-91da-484e-85ee-2e7e72468eca.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/e4b4584f-419f-4c76-af95-6805c7ee1eaf.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/2e282a81-d5f9-4d0b-b81a-92df1b6c685b.jpg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:Laiteux / Quantité:1 pc",
+   "price": "49,34€",
+   "stock": 70
+  },
+  {
+   "spec": "Couleur:Gris / Quantité:2 pièces",
+   "price": "78,66€",
+   "stock": 20
+  },
+  {
+   "spec": "Couleur:Gris / Quantité:1 pc",
+   "price": "49,34€",
+   "stock": 35
+  },
+  {
+   "spec": "Couleur:Kaki / Quantité:2 pièces",
+   "price": "68,28€",
+   "stock": 0
+  },
+  {
+   "spec": "Couleur:Kaki / Quantité:1 pc",
+   "price": "49,34€",
+   "stock": 70
+  },
+  {
+   "spec": "Couleur:Rouge vif / Quantité:2 pièces",
+   "price": "78,66€",
+   "stock": 20
+  },
+  {
+   "spec": "Couleur:Rouge vif / Quantité:1 pc",
+   "price": "49,34€",
+   "stock": 35
+  },
+  {
+   "spec": "Couleur:Noir / Quantité:2 pièces",
+   "price": "75,39€",
+   "stock": 70
+  },
+  {
+   "spec": "Couleur:Blanc / Quantité:2 pièces",
+   "price": "78,66€",
+   "stock": 10
+  },
+  {
+   "spec": "Couleur:Blanc / Quantité:1 pc",
+   "price": "48,05€",
+   "stock": 20
+  },
+  {
+   "spec": "Couleur:Rouge / Quantité:2 pièces",
+   "price": "68,36€",
+   "stock": 0
+  },
+  {
+   "spec": "Couleur:Rouge / Quantité:1 pc",
+   "price": "49,34€",
+   "stock": 35
+  },
+  {
+   "spec": "Couleur:Laiteux / Quantité:2 pièces",
+   "price": "86,99€",
+   "stock": 35
+  }
+ ],
+ "review": {},
+ "reviews": []
+}
