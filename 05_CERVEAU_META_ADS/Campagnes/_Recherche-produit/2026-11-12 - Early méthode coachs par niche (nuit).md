@@ -97,4 +97,6 @@ statut: en cours (nuit du 12 au 13/11)
 - 01h20 — aurencure.shop (« Auren Link ») : bracelet en cuivre (bijou à allégations), 91 actives depuis le 22/10 → ❌ bijoux. Meta : 46/50.
 - 01h25 — Fournisseur de N-1 (polaire de portage getsofthour) trouvé sur AliExpress (liens ajoutés dans la fiche N-1).
 - 01h30 — Fournisseurs : N-4 (oreiller Kidream) trouvé (lien dans la fiche N-4) ; N-6 (sécheur corporel Halo) toujours introuvable sur AliExpress (« full body dryer stand », « body dryer standing platform » → supports de sèche-cheveux) → 1688 / Alibaba.
-Prochaine passe : DELTA du départ des coachs (≈ 02h00, `delta-depart.py coach-depart-delta2.json coach-depart-1.json,coach-depart-2.json,coach-depart-delta1.json`).
+### 13/11 ≈ 01h35 — Passe C-22 « DELTA du départ » (niches d'objets + Bébé + niches exclues ≤ 10 fiches, comparé à tous les relevés de la nuit)
+- Relevé `early-travail/coach-depart-delta2.json` : 4 nouvelles boutiques ; objets : **nabora.ca** (cintres pliables « multipliez votre espace par 9 », CA, 85 ads TT, 1 fiche, 1re semaine 31/08) et shavepro.eu (rasoir « SafePro 4.0 », 60 ads) ; le reste = compléments.
+Prochaine passe : lot Meta après la pause (01h38) = témoin + nabora.ca (actives, inactives, France « cintres gain de place ») + shavepro.eu ; puis DELTA suivant vers 02h30.
