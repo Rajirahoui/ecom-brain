@@ -197,3 +197,21 @@ def test_titres_des_sections_produit_contiennent_tabouret_de_bar():
         for h in re.findall(r"<h[1-6][^>]*>(.*?)</h[1-6]>", f[f"sections/{nom}.liquid"], re.S):
             texte = re.sub(r"\{[%{].*?[%}]\}|<[^>]+>", " ", h, flags=re.S)
             assert re.search(r"tabourets?(?:\s+\S+){0,2}\s+de\s+bar", texte, re.I), (nom, texte)
+
+
+COLL_SECTION = Path(__file__).resolve().parent.parent / "Niches/tabouret-de-bar/theme-src/manuel/sections/tb-collection.liquid"
+
+
+def test_section_collection_bloc_bas():
+    s = COLL_SECTION.read_text(encoding="utf-8")
+    assert "collection.metafields.tbar.texte_bas" in s
+    assert '<details class="tb-coll-seo">' in s
+    assert s.index('<details class="tb-coll-seo">') > s.index("endpaginate")
+    summary = s[s.index("<summary"):s.index("</summary>")]
+    assert "<h" not in summary and "texte_bas_bouton" in summary
+
+
+def test_section_sans_metafield_rien():
+    s = COLL_SECTION.read_text(encoding="utf-8")
+    debut = s.index("if collection.metafields.tbar.texte_bas != blank")
+    assert debut < s.index('<details class="tb-coll-seo">') < s.index("endif", debut)

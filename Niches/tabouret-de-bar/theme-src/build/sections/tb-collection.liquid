@@ -14,6 +14,13 @@
       <p class="tb-coll-vide">Les modèles de cette collection arrivent bientôt. En attendant, <a href="/collections/all">voir tous nos tabourets</a>.</p>
     {%- endif -%}
   {%- endpaginate -%}
+  {%- comment -%} Texte SEO du bas (metafields tbar.texte_bas / tbar.texte_bas_bouton, poussés par _Scripts/tb_collections_seo.py). Replié : lu par Google, ouvert au clic. {%- endcomment -%}
+  {%- if collection.metafields.tbar.texte_bas != blank -%}
+    <details class="tb-coll-seo">
+      <summary>{{ collection.metafields.tbar.texte_bas_bouton.value | default: collection.title | escape }}</summary>
+      <div class="tb-coll-seo-corps">{{ collection.metafields.tbar.texte_bas.value }}</div>
+    </details>
+  {%- endif -%}
 </section>
 {% schema %}
 { "name": "Collection (maquette)", "settings": [] }

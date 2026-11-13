@@ -68,3 +68,15 @@
 .tb .galerie img{max-width:100%}
 .tb .puces li,.tb .puces li span{white-space:normal;min-width:0}
 .tb .achat{max-width:100%}
+/* Texte SEO du bas des collections (tb-collection.liquid, metafields tbar.texte_bas) */
+.tb .tb-coll-seo{max-width:760px;margin:56px auto 0;text-align:center}
+.tb .tb-coll-seo>summary{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 24px;border-radius:4px;background:var(--noir);color:var(--blanc);font-weight:600;font-size:15px;cursor:pointer;list-style:none}
+.tb .tb-coll-seo>summary::-webkit-details-marker{display:none}
+.tb .tb-coll-seo>summary::after{content:"+";margin-left:10px;font-size:18px;line-height:1}
+.tb .tb-coll-seo[open]>summary::after{content:"−"}
+.tb .tb-coll-seo-corps{text-align:left;margin-top:28px;line-height:1.65}
+.tb .tb-coll-seo-corps h2{font-family:var(--titre);font-weight:400;font-size:28px;line-height:1.2;margin-bottom:14px}
+.tb .tb-coll-seo-corps h3{font-family:var(--titre);font-weight:400;font-size:21px;line-height:1.25;margin:26px 0 8px}
+.tb .tb-coll-seo-corps p{margin-bottom:12px}
+.tb .tb-coll-seo-corps a{text-decoration:underline;text-underline-offset:3px}
+@media (max-width:767px){.tb .tb-coll-seo{margin-top:40px}.tb .tb-coll-seo>summary{font-size:14px;padding:12px 20px}.tb .tb-coll-seo-corps h2{font-size:23px}.tb .tb-coll-seo-corps h3{font-size:19px}}
