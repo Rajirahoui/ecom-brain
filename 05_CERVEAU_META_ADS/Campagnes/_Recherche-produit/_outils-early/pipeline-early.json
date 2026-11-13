@@ -61301,5 +61301,420 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T00:48:34+01:00",
   "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "brindal.es",
+  "produit": "Quitapelusas Eléctrico Recargable con Pantalla LED",
+  "fiche": "https://brindal.es/products/quitapelusas-electrico-recargable-con-pantalla-led",
+  "prix": 29.24,
+  "devise": "EUR",
+  "niche": "Home & Garden",
+  "passe": "site : Home & Garden 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 5)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-11",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:53:41+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "sit-well.store",
+  "produit": "Doppelwandiges Atmungsaktives Gel-Sitzkissen",
+  "fiche": "https://sit-well.store/products/doppelwandiges-atmungsaktives-gel-sitzkissen",
+  "prix": 41.99,
+  "devise": "CHF",
+  "niche": "Home & Garden",
+  "passe": "site : Home & Garden 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 5)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-10-02",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    2,
+    3,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:53:41+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "thelumekia.com",
+  "produit": "Lumekia™ | Pizarra de Luz Creativa",
+  "fiche": "https://thelumekia.com/products/pizarra-led",
+  "prix": 45,
+  "devise": "EUR",
+  "niche": "Home & Garden",
+  "passe": "site : Home & Garden 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 5)",
+  "tt": {
+   "ads": 2,
+   "fiches": 3,
+   "creation": "2026-10-28",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    4,
+    3
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:53:41+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "ardoise lumineuse = même famille que l'ardoise lekverk (projet Tildane) : concurrent à noter"
+ },
+ {
+  "domaine": "de.bronaro.com",
+  "produit": "Bronaro Waschmaschinenreiniger",
+  "fiche": "https://de.bronaro.com/products/bronaro-washing-machine-cleaner-pro",
+  "prix": 18,
+  "devise": "EUR",
+  "niche": "Home & Garden",
+  "passe": "site : Home & Garden 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 5)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-08-30",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    12,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:53:41+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "oopsy.pl",
+  "produit": "Oopsy! Ściereczki wielorazowe w rolce – 20 szt.",
+  "fiche": "https://oopsy.pl/products/oopsy-sciereczki-z-mikrofibry-w-rolce",
+  "prix": 59.99,
+  "devise": "PLN",
+  "niche": "Home & Garden",
+  "passe": "site : Home & Garden 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 5)",
+  "tt": {
+   "ads": 0,
+   "fiches": 3,
+   "creation": "2026-09-07",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    1,
+    0,
+    0,
+    0,
+    2,
+    10,
+    4,
+    3,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:53:41+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "neolimpio.es",
+  "produit": "Neolimpio™ Kit Limpiador de Baño Multiusos",
+  "fiche": "https://neolimpio.es/products/neolimpio%E2%84%A2-kit-limpiador-de-bano-multiusos",
+  "prix": 34.9,
+  "devise": "EUR",
+  "niche": "Home & Garden",
+  "passe": "site : Home & Garden 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 5)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-05",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    8,
+    7,
+    5,
+    5,
+    11,
+    1,
+    0,
+    0
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:53:41+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "kit de nettoyage salle de bain, 61 ads TT au total"
+ },
+ {
+  "domaine": "sivalto.com",
+  "produit": "Sivalto S1",
+  "fiche": "https://sivalto.com/products/sivalto-s1",
+  "prix": 69.99,
+  "devise": "EUR",
+  "niche": "Home & Garden",
+  "passe": "site : Home & Garden 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 5)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-17",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    2,
+    4,
+    7,
+    3,
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:53:41+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "duteli.com",
+  "produit": "Lámpara Nocturna",
+  "fiche": "https://duteli.com/products/cute-led-night-light-panda-sheep-rabbit-silicone-nightlights-usb-rechargeable-for-bedroom-decoration-kids-birthday-gift",
+  "prix": 24.95,
+  "devise": "EUR",
+  "niche": "Home & Garden",
+  "passe": "site : Home & Garden 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 5)",
+  "tt": {
+   "ads": 2,
+   "fiches": 4,
+   "creation": "2026-10-12",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:53:41+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "cozana-home.com",
+  "produit": "MotionSense 3.0™ | Regleta LED con sensor de movimiento",
+  "fiche": "https://cozana-home.com/products/motionsense-3-0%E2%84%A2-regleta-led-inalambrica-con-sensor-de-movimiento",
+  "prix": 34.99,
+  "devise": "EUR",
+  "niche": "Home & Garden",
+  "passe": "site : Home & Garden 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 5)",
+  "tt": {
+   "ads": 0,
+   "fiches": 3,
+   "creation": "2026-08-22",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    1,
+    4,
+    6,
+    6,
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:53:41+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nysoria.fr",
+  "produit": "Nysoria",
+  "fiche": "https://nysoria.fr/products/nysoria",
+  "prix": 30.9,
+  "devise": "EUR",
+  "niche": "Home & Garden",
+  "passe": "site : Home & Garden 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 5)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-23",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    1,
+    4,
+    6,
+    4,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:53:41+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "xn--purelle-9xa.com",
+  "produit": "Microfibre Épurelle",
+  "fiche": "https://xn--purelle-9xa.com/products/microfibre-epurelle",
+  "prix": 24.99,
+  "devise": "EUR",
+  "niche": "Home & Garden",
+  "passe": "site : Home & Garden 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 5)",
+  "tt": {
+   "ads": 0,
+   "fiches": 3,
+   "creation": "2026-08-27",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    5,
+    3,
+    3,
+    5,
+    9,
+    11,
+    4,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:53:41+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "microfibre Épurelle, FR, 57 ads TT au total, courbe régulière"
+ },
+ {
+  "domaine": "amaroshop.com",
+  "produit": "Amaro japanisches Wolkenkissen",
+  "fiche": "https://amaroshop.com/products/testprodukt",
+  "prix": 49.9,
+  "devise": "EUR",
+  "niche": "Home & Garden",
+  "passe": "site : Home & Garden 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 5)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-08-16",
+   "w1": "2026-08-10",
+   "visites": 0,
+   "courbe": [
+    5,
+    10,
+    5,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:53:41+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "fresito.es",
+  "produit": "Fresito™ – Cocedor de Huevos para Microondas",
+  "fiche": "https://fresito.es/products/fresito%E2%84%A2-cocedor-de-huevos-microondas",
+  "prix": 24.9,
+  "devise": "EUR",
+  "niche": "Home & Garden",
+  "passe": "site : Home & Garden 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 5)",
+  "tt": {
+   "ads": 0,
+   "fiches": 4,
+   "creation": "2026-10-27",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    6,
+    9,
+    7
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:53:41+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "unikatsales.com",
+  "produit": "Mini Aspirator",
+  "fiche": "https://unikatsales.com/products/mini-aspirator",
+  "prix": 85,
+  "devise": "RON",
+  "niche": "Home & Garden",
+  "passe": "site : Home & Garden 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 5)",
+  "tt": {
+   "ads": 2,
+   "fiches": 4,
+   "creation": "2026-09-24",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T00:53:41+01:00",
+  "par": "session principale (TT sans agent)"
  }
 ]
