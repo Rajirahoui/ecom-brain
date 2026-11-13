@@ -57,7 +57,7 @@ On écarte seulement sur ce qui se voit **sur la boutique elle-même** (titre, f
 
 Signaux à noter (sans écarter) : pic puis chute des ads, ads en baisse (120 → 50), produit « vu et revu ».
 
-**Volume** : en dessous de ~10 ads TT, ne mets en file que si la courbe monte nettement. Le coach Meta lit 50 pages par heure : une file de 300 entrées « basse » le noierait.
+**Même à 0 ad dans TT** (Raji, 13/11) : TrendTrack sert à TROUVER des produits, il ne dit pas la vérité sur les pubs. Une boutique à 0 ad TT dont le produit est un objet intéressant va dans la file (priorité `basse`) : c'est Meta qui dira s'il y a des pubs. Aucun seuil d'ads TT, jamais.
 
 ## Sortie
 
