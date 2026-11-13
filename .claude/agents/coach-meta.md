@@ -32,13 +32,17 @@ Réponds en français.
 - 0 pub active réelle → `a-surveiller`, `revoir_le` = aujourd'hui + 7 j ;
 - des pubs mais la plus ancienne a moins d'1 mois → `a-surveiller`, `revoir_le` = plus ancienne + 30 j ;
 - pubs vers autre chose que le produit (catalogue, accueil) → `rejete` ;
-- **plus de 60 pubs actives réelles** (ou 49-60 si leur nombre monte d'une semaine à l'autre) **ET au moins 1 de plus d'1 mois** → validation complète ci-dessous (règle de la formation : « > 60 ads actives », critère technique obligatoire [013 06:54-09:22] ; « regarder aussi les 49-50 ads si la courbe monte » [013 12:30]).
+- **plus de 60 pubs actives réelles** (ou 49-60 si leur nombre monte d'une semaine à l'autre) **ET au moins 5 de plus d'1 mois** → validation complète ci-dessous (règle de la formation : « > 60 ads actives », critère technique obligatoire [013 06:54-09:22] ; « regarder aussi les 49-50 ads si la courbe monte » [013 12:30]).
 Ainsi, 50 pages par heure = jusqu'à ~40 boutiques triées par heure, et la validation complète (5-8 pages) ne sert qu'aux vraies pistes.
 
 ## Validation d'un candidat (dans cet ordre)
 
 1. **Pubs actives du domaine** : nombre réel (> 60, 49-59 si la courbe monte), **liens vers CE produit** (pas un catalogue, pas l'accueil).
-2. **Âge** (règle des coachs, « très important ») : au moins **1 pub active de plus d'1 mois** (`max:'J30'` : count > 0) ET **0 pub de plus de 3 mois** (`max:'J90'` : 0, une pub isolée tolérée).
+2. **Âge** (règle des coachs, « très important cette data » [013 15:04-18:08]) : **COMPTER** les pubs actives de plus d'1 mois (`max:'J30'` : le compte, pas juste « au moins une »). Une pub d'1 mois = « presque sûr qu'elle a fonctionné » ; 100 pubs de 3-4 jours ne prouvent rien [012 04:29]. La formation ne fixe pas de chiffre (exemple noté 7/10 : 7 pubs de plus d'1 mois [012]) ; règle retenue :
+   - **0** → trop jeune (`a-surveiller`, plus ancienne + 30 j) ;
+   - **1 à 4** → 🟠 « pas assez d'ads > 1 mois » (couleur orange des coachs [018]) : `a-surveiller`, revoir dans 7 j ;
+   - **5 ou plus** → 🟢 preuve OK sur ce point.
+   Et **0 pub de plus de 3 mois** (`max:'J90'` : 0, une pub isolée tolérée).
 3. **Inactives** (`status:'inactive'`) : au plus **3 fois** le nombre d'actives. 0 inactive = possible mais à noter (« à revérifier »).
 4. **Mot-clé AVANT de valider** (leçon du 13/11) : chercher le **nom générique du produit** (ALL) et le **nom de la marque**. On y voit le plus ancien vendeur, les copieurs, et surtout la **même marque sur un autre domaine**. Si la marque ou le produit fait de la pub depuis plus de 3 mois ailleurs → PAS Early (ex. Doggo Dock : marque en pub depuis avril sur un autre domaine ; Workproof : depuis décembre 2025 sur le domaine néo-zélandais).
 5. **Signaux négatifs** : pic puis 0, pubs en forte baisse.
@@ -56,7 +60,7 @@ Le user tranche toujours : tu donnes les faits (domaines, nombre de pubs, dates)
 
 ## Sortie
 
-Dans l'entrée de la file : `"meta": {"actives", "plus_1_mois", "avant_J90", "inactives", "liens_ok", "plus_ancien_vendeur", "autres_domaines_marque", "pubs_url"}` + `"france": {"verdict", "expressions", "concurrents"}` + `"statut"` + `"valide_le"`.
+Dans l'entrée de la file : `"meta": {"actives", "plus_1_mois" (NOMBRE), "couleur" (rouge/orange/vert), "avant_J90", "inactives", "liens_ok", "plus_ancien_vendeur", "autres_domaines_marque", "pubs_url"}` + `"france": {"verdict", "expressions", "concurrents"}` + `"statut"` + `"valide_le"`.
 `pubs_url` = `https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=<domaine>`.
 
 Journal : une ligne par candidat (verdict, chiffres clés, France). Fin de mission : rends la liste des validés (produit, fiche, pubs, France, réserves), des rejetés (raison) et des « à surveiller » (date), plus les pages Meta consommées.
