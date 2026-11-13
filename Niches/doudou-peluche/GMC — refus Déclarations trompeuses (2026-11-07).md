@@ -80,6 +80,7 @@ Google ne nomme pas le signal qui a déclenché. Ce qui suit est le relevé de l
 | 4 | `sku` du JSON-LD = id de variante, plus la chaîne AliExpress | fait sur le thème live `Calinuage v3 · pages variantes` (210815746379), relu en ligne : `58921936290123`. Le champ SKU des variantes dans Shopify garde la chaîne fournisseur : il sert au routage DSERS, on n'y touche pas | Claude |
 | 5 | Associer un compte Google Ads | **aucun compte Google Ads n'existe pour Calinuage** (132-037-2327 est Chateliers). En créer un est une décision de Raji, et ce n'est pas ce qui bloque l'examen | Raji |
 | 6 | Les 16 « examen initial », l'image et les 2 prix unitaires | se résorbent seuls, ne pèsent rien tant que le compte est bloqué | personne |
+| 6 bis | Avis sur les fiches (point 2 de Google) : avis **fournisseur** importés tels quels, origine dite sur la pastille et sous les cartes | fait le 13/11 : 75 fiches ACTIVE sur 22 annonces notées, 108 avis choisis à la main, relevé et sélection datés dans `build-theme/avis/`, relu en ligne à 390 px. Sans note chez le fournisseur (16 oies personnalisées, 5 couvertures doudou, trio) : l'encart « premiers avis » reste. Photos d'acheteurs : pas encore, revue à l'œil à faire | Claude |
 | 7 | Demander l'examen | **après le 1**, pas avant : un examen refusé rallonge le délai suivant | Raji |
 
 Les avis ne se fabriquent pas (`00_CERVEAU_MERE/04_Conformité HALAL`). Ils arrivent par les premières livraisons, ou par Google Customer Reviews branché sur les vraies commandes.
