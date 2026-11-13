@@ -579,9 +579,34 @@
       ]
     },
     "priorite": "haute",
-    "statut": "a-valider",
+    "statut": "rejete",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 117,
+      "plus_1_mois": 21,
+      "couleur": "vert",
+      "avant_J90": 0,
+      "inactives": 84,
+      "liens_ok": true,
+      "plus_ancienne_pub": "2026-09-02",
+      "liens": "90 catchzoomi.com vers les pages produit Zoomi 3 (/pages/zoomi-en, -ca, -au, -uk) + 10 reploedge.com/price-test (même page Zoomi)",
+      "plus_ancien_vendeur": "pets-dreams.uk (active rolling ball with tail, depuis le 2024-09-17) ; boujeeflow.com/products/gravity-ball (24 pubs, depuis le 2026-05-31) ; angle « ball that plays back » : rioiocity.com depuis le 2026-08-17 (avant Zoomi)",
+      "autres_domaines_marque": "reploedge.com (page Zoomi, pages price-test ca/au/uk/fr, depuis le 2026-09-30) ; mot-clé « zoomi » : 410 pubs, le reste = autres marques sans rapport",
+      "note": "produit = Zoomi 3, balle pour CHIEN (pas chat) qui roule seule, détecte les obstacles ; courbe TT 15 → 86 ; c'est la plus belle piste du passage côté domaine, rejetée sur la règle « produit en pub depuis plus de 3 mois ailleurs » : à trancher par Raji",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=catchzoomi.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "france": {
+      "verdict": "⚠️ en course",
+      "expressions": [
+        "balle interactive chien [FR]",
+        "balle intelligente chien [FR]"
+      ],
+      "concurrents": "balle interactive chien FR = 18 pubs : colody.fr (5, 13/11), kjokkenhageglede.com (4, 12/11), boutiquefortun.com (3, 09/11), modevert.fr (2, 12/11), petnov.shop (1, 06/02), woofylife.fr (1, 25/05), joybuy.fr, aneedparis.com ; balle intelligente chien FR = 10 pubs dont Zoomi lui-même (reploedge.com/price-test/fr1, 4 pubs depuis le 03/11), colody.fr 3, wedinery.com 1 (29/07)"
+    },
+    "raison": "PAS Early (produit) : la balle auto-mobile pour chien est en pub depuis le 31/05 chez boujeeflow.com (gravity ball, 24 pubs) et depuis 09/2024 chez pets-dreams.uk (balle roulante à queue) ; tous les critères du DOMAINE sont pourtant bons"
   },
   {
     "domaine": "catventure.shop",
@@ -646,9 +671,23 @@
       ]
     },
     "priorite": "basse",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 78,
+      "plus_1_mois": 4,
+      "couleur": "orange",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-09-30",
+      "liens_ok": true,
+      "liens": "40/40 lues vers la fiche SteelFlow (pages vétérinaires fictives : Dott.ssa Simona Tavelli 19, Dott. Michele Andreoli 8, Alfapets 10)",
+      "note": "🟠 pas assez d'ads > 1 mois : 4 (avant le 14/10) ; 78 actives, le reste lancé depuis le 14/10",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=alfapets.it",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "revoir_le": "2026-11-20"
   },
   {
     "domaine": "clawval.com",
@@ -878,9 +917,22 @@
       ]
     },
     "priorite": "basse",
-    "statut": "a-valider",
+    "statut": "rejete",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 9,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-11-02",
+      "liens_ok": false,
+      "liens": "8 vers tryauvira.shop/products/auvira-magic-pop-ball (page Vanessa Brooks), 1 vers tryauvira.com (sérum)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=tryauvira.shop",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "raison": "liens hors produit : les pubs vont vers une « magic pop ball », pas vers les gants lampe LED"
   },
   {
     "domaine": "houndsandwaves.co.uk",
@@ -907,9 +959,22 @@
       ]
     },
     "priorite": "basse",
-    "statut": "a-valider",
+    "statut": "rejete",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 22,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-10-17",
+      "liens_ok": false,
+      "liens": "22 vers l'accueil (page Hounds & Waves)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=houndsandwaves.co.uk",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "raison": "liens vers l'accueil (22 pubs vers houndsandwaves.co.uk/)"
   },
   {
     "domaine": "zampavia.com",
@@ -930,9 +995,20 @@
       ]
     },
     "priorite": "basse",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 0,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "liens_ok": null,
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=zampavia.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "revoir_le": "2026-11-20"
   },
   {
     "domaine": "tryarleo.com",
@@ -997,9 +1073,23 @@
       ]
     },
     "priorite": "basse",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 29,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-11-07",
+      "liens_ok": true,
+      "liens": "advertoriaux gamelle (dog-stiff-legs 7, dog-neck-and-back 5, cat-scarf-and-barf 7) + fiche orthopedic-feeding-bowl-large-dogs 6 (page Truffe & Ronron)",
+      "note": "même produit que aniloa.com (gamelle orthopédique surélevée)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=truffe-et-ronron.fr",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "revoir_le": "2026-12-07"
   },
   {
     "domaine": "velnixmalta.com",
@@ -1026,9 +1116,20 @@
       ]
     },
     "priorite": "basse",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 0,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "liens_ok": null,
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=velnixmalta.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "revoir_le": "2026-11-20"
   },
   {
     "domaine": "navarii.es",
@@ -1048,9 +1149,22 @@
       ]
     },
     "priorite": "basse",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 36,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-11-11",
+      "liens_ok": true,
+      "liens": "21/21 lues vers navarii.es/products/adc (page Salud canina)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=navarii.es",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "revoir_le": "2026-12-11"
   },
   {
     "domaine": "carrepets.com",
@@ -1154,9 +1268,23 @@
       ]
     },
     "priorite": "basse",
-    "statut": "a-valider",
+    "statut": "rejete",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 18,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-11-11",
+      "liens_ok": false,
+      "liens": "18 vers l'accueil (page Wagworthy)",
+      "note": "Wag Dock = même type de produit que Doggo Dock (marque en pub depuis avril ailleurs)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=wagworthy.co.uk",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "raison": "liens vers l'accueil (18 pubs vers wagworthy.co.uk/, lancées le 11/11)"
   },
   {
     "domaine": "byexovella.com",
@@ -1218,9 +1346,21 @@
       ]
     },
     "priorite": "basse",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 0,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "liens_ok": null,
+      "note": "0 pub nailo.fr vue : le compteur 186 est pollué (vernis nails-company.fr, etc.), 3 pubs lues, aucune de Nailo",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=nailo.fr",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "revoir_le": "2026-11-20"
   },
   {
     "domaine": "mjaucompany.com",
@@ -1241,9 +1381,22 @@
       ]
     },
     "priorite": "basse",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 15,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-11-01",
+      "liens_ok": true,
+      "liens": "15 vers la fiche tannkos (page Mjau Company)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=mjaucompany.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "revoir_le": "2026-12-01"
   },
   {
     "domaine": "tryroamstead.com",
@@ -1264,9 +1417,20 @@
       ]
     },
     "priorite": "basse",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 0,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "liens_ok": null,
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=tryroamstead.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "revoir_le": "2026-11-20"
   },
   {
     "domaine": "nightvisionstore.se",
@@ -1325,9 +1489,22 @@
       ]
     },
     "priorite": "basse",
-    "statut": "a-valider",
+    "statut": "rejete",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 9,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-11-11",
+      "liens_ok": false,
+      "liens": "9 vers solenneit.com/products/kit-controllo-glicemia (page Snugoods)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=snugoods.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "raison": "liens hors produit : la page Snugoods pousse un kit de contrôle de glycémie (solenneit.com), pas la gamelle"
   },
   {
     "domaine": "pawandplushofficial.com",
@@ -1354,9 +1531,22 @@
       ]
     },
     "priorite": "basse",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 10,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-11-04",
+      "liens_ok": true,
+      "liens": "10 vers la fiche paw-and-plush-couch-cover (page Pawandplush)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=pawandplushofficial.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "revoir_le": "2026-12-04"
   },
   {
     "domaine": "earbox.store",
@@ -1377,9 +1567,22 @@
       ]
     },
     "priorite": "basse",
-    "statut": "a-valider",
+    "statut": "rejete",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 10,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-11-04",
+      "liens_ok": false,
+      "liens": "10 vers earbox.store/products/furry-friend™-hoodie-copy (page Earbox)",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=earbox.store",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "raison": "liens hors produit : les 10 pubs vont vers un sweat (furry-friend hoodie), pas vers les bouchons d'oreille"
   },
   {
     "domaine": "lomitoactivo.store",
@@ -1440,9 +1643,22 @@
       ]
     },
     "priorite": "basse",
-    "statut": "a-valider",
+    "statut": "rejete",
     "ajoute_le": "2026-11-13T14:14:13+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 6,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "plus_ancienne_pub": "2026-11-12",
+      "liens_ok": false,
+      "liens": "6 vers kind-origins.com/products/kind-origins™-mini-tondeuse-silencieuse ; le compteur 3 811 est pollué par d'autres annonceurs",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=kind-origins.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "raison": "liens hors produit : les 6 pubs Kind Origins vont vers une mini-tondeuse silencieuse, pas vers la fontaine"
   },
   {
     "domaine": "fellopia.de",
@@ -6653,9 +6869,21 @@
       ]
     },
     "priorite": "moyenne",
-    "statut": "a-valider",
+    "statut": "a-surveiller",
     "ajoute_le": "2026-11-13T14:16:21+01:00",
-    "par": "coach-trendtrack"
+    "par": "coach-trendtrack",
+    "meta": {
+      "actives": 0,
+      "plus_1_mois": 0,
+      "couleur": "rouge",
+      "avant_J90": 0,
+      "liens_ok": null,
+      "note": "domaine myshopify : recherche faite sur le nom du produit « chaseball » : 0 pub active",
+      "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=v2f3c4-04.myshopify.com",
+      "lu_le": "2026-11-13",
+      "par": "coach-meta"
+    },
+    "revoir_le": "2026-11-20"
   },
   {
     "domaine": "jzw1kg-r0.myshopify.com",
