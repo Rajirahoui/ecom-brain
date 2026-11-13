@@ -46903,9 +46903,23 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T22:58:08+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-12-10",
+  "meta": {
+   "actives": 3,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-10",
+   "liens": "3× holalupiko.myshopify.com/products/microscopio-digital-ninos (page Lupiko)",
+   "note": "trop petit, trop jeune",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=holalupiko.myshopify.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "epicboard.de",
@@ -46927,9 +46941,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T22:58:08+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-20",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=epicboard.de",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "papierjet.de",
@@ -46951,9 +46977,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T22:58:08+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-20",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=papierjet.de",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "myjesussnuggie.com",
@@ -46975,9 +47013,23 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T22:58:08+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-12-06",
+  "meta": {
+   "actives": 10,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-06",
+   "liens": "compteur 11, 10 lues : 10× myjesussnuggie.com/products/jesus-snuggie (pages Snugmate 6, Jessica Mareclove 2, My Jesus Snuggie 2)",
+   "note": "peluche Jésus qui respire et s'allume (objet) ; trop petit, trop jeune",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=myjesussnuggie.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "njhh03-st.myshopify.com",
@@ -47023,9 +47075,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T22:58:08+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-20",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=pw0edp-gu.myshopify.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "boutiquewad.myshopify.com",
@@ -47047,9 +47111,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T22:58:08+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-20",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=boutiquewad.myshopify.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "getjollysquish.com",
@@ -47071,9 +47147,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T22:58:08+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-20",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=getjollysquish.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "timinou.fr",
@@ -47101,7 +47189,7 @@
  },
  {
   "domaine": "setaily.fi",
-  "produit": "Rinteen Rentut",
+  "produit": "Rinteen Rentut (cagoules à personnages imprimées en 3D)",
   "fiche": "https://setaily.fi/products/rinteen-rentut",
   "prix": 24.99,
   "devise": "EUR",
@@ -47120,9 +47208,15 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-13T22:58:08+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "raison": "cagoule à enfiler sur la tête (« 3D Printed Funny Balaclava Mask », lu sur products.json) : vêtement, hors règles ; sans page Meta",
+  "meta": {
+   "note": "aucune page Meta (vêtement d'après la boutique)",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "i1enzw-n1.myshopify.com",
@@ -47240,9 +47334,23 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T22:58:08+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-12-01",
+  "meta": {
+   "actives": 8,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-01",
+   "liens": "compteur 9 : 8× shop-boumi.com/products/la-peluche-a-battement-de-coeur-pour-chien-et-chiot (page Boumi shop), 1 d'un autre annonceur",
+   "note": "trop petit, trop jeune",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=shop-boumi.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "g50va0-9s.myshopify.com",
@@ -47289,9 +47397,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T22:58:08+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-20",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=retrominiclub.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "dumplinia.com",
@@ -47313,9 +47433,23 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T22:58:08+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-12-04",
+  "meta": {
+   "actives": 5,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-04",
+   "liens": "5× dumplinia.com/products/dumplunia™ (page Lauren Walker)",
+   "note": "trop petit, trop jeune",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=dumplinia.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "daupbt-qn.myshopify.com",
@@ -47386,9 +47520,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T22:58:08+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-20",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=tif0ry-vh.myshopify.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "starlitden.com",
@@ -47410,9 +47556,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T22:58:08+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-20",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=starlitden.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "merrysquishmas.store",
@@ -47435,9 +47593,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T22:58:08+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-20",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=merrysquishmas.store",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "bunora.shop",
@@ -48789,6 +48959,654 @@
   "priorite": "moyenne",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T23:04:52+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "poffilo.shop",
+  "produit": "Crunchy Sensory Squishy Set",
+  "fiche": "https://poffilo.shop/products/crunchy-sensory-squishy-set",
+  "prix": 39.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 18/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-10-18",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    3,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:09:35+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "cubixo.lat",
+  "produit": "CUBIXO",
+  "fiche": "https://cubixo.lat/products/cubomundo-minecraft-magnetico-x200-pz",
+  "prix": 109000,
+  "devise": "COP",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 18/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-10-18",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    8,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:09:35+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "akiloyuncaklari.com",
+  "produit": "Türkçe Bulmaca Küpleri",
+  "fiche": "https://akiloyuncaklari.com/products/bloxy-turkce-kupler",
+  "prix": 699,
+  "devise": "TRY",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 18/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 4,
+   "creation": "2026-10-18",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    4,
+    2,
+    0,
+    0
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:09:35+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "squishworld.uk",
+  "produit": "2026 Dumpling Squishy Advent Calendar",
+  "fiche": "https://squishworld.uk/products/2026-dumpling-squishy-advent-calendar",
+  "prix": 46.65,
+  "devise": "GBP",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 18/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-10-18",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:09:35+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "todocontroles.myshopify.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "CLP",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 18/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 3,
+   "creation": "2026-10-18",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    3,
+    1,
+    3,
+    8
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:09:35+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "airmaze.shop",
+  "produit": "Airmaze Air-Powered Building Tubes",
+  "fiche": "https://airmaze.shop/products/airmaze-air-powered-building-tubes",
+  "prix": 139,
+  "devise": "AUD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 18/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-10-18",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    8,
+    2,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:09:35+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "squishychristmas.com",
+  "produit": "Squishy Christmas Advent Calendar",
+  "fiche": "https://squishychristmas.com/products/squishy-christmas-advent-calendar",
+  "prix": 34.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 18/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-10-18",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    12,
+    6,
+    0,
+    0
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:09:35+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "collectasupply.com",
+  "produit": "Large Classic Structure Model Toy Building Block Set with Mount",
+  "fiche": "https://collectasupply.com/products/p226_building_block_set",
+  "prix": 49.95,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 18/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 3,
+   "creation": "2026-10-17",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    5,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:09:35+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "getmodernnest.com",
+  "produit": "Holographic Illuminated Indoor and Outdoor Display Figure with Remote",
+  "fiche": "https://getmodernnest.com/products/p212_holographic_display_figure",
+  "prix": 99.95,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 18/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-10-17",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    2,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:09:35+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "trylittlewonder.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 18/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-10-17",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    6,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:09:35+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "voru.us",
+  "produit": "Miru Interactive Bag Charm",
+  "fiche": "https://voru.us/products/miru-interactive-bag-charm",
+  "prix": 39.95,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 18/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-10-17",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    2,
+    2
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:09:35+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mikroskopkids.com",
+  "produit": "MikroskopKids – Das Taschenmikroskop für kleine Entdecker",
+  "fiche": "https://mikroskopkids.com/products/mikroskopkids-das-taschenmikroskop-fur-kleine-entdecker",
+  "prix": 34.99,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 18/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 3,
+   "creation": "2026-10-17",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    3,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:09:35+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "risingkid.com",
+  "produit": "Rising Kid™ Cat-Ear Handheld Digital Microscope for Kids",
+  "fiche": "https://risingkid.com/products/childrens-microscope-toy-science-experiment-set",
+  "prix": 35.5,
+  "devise": "GBP",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 18/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 3,
+   "creation": "2026-10-17",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    2,
+    2
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:09:35+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "fabrevo.pl",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "PLN",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 18/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-10-17",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    10,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:09:35+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "magnetikfrance.com",
+  "produit": "Magnetik",
+  "fiche": "https://magnetikfrance.com/products/jeu-magnetik",
+  "prix": 29.9,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 18/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-10-17",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    8,
+    4,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:09:35+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "vexlora.com.tr",
+  "produit": "VexLora LED Işıklı Yazı Tahtası",
+  "fiche": "https://vexlora.com.tr/products/vexlora-led-isikli-yazi-tahtasi-cocuklar-icin",
+  "prix": 799,
+  "devise": "TRY",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 18/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-10-17",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:09:35+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tryrossity.com",
+  "produit": "Energy Drink Plush",
+  "fiche": "https://tryrossity.com/products/ed",
+  "prix": 29.95,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 18/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-10-17",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    88,
+    217,
+    28,
+    0,
+    0
+   ]
+  },
+  "priorite": "haute",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:09:35+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "530 ads TT au total, courbe 88 → 217 → 28 (TT dit 0 active) : à voir en premier sur Meta"
+ },
+ {
+  "domaine": "talkiekids.fr",
+  "produit": "Talkie-walkie vidéo enfant : lot de 2 avec écran et caméra",
+  "fiche": "https://talkiekids.fr/products/talkie-walkie-video-enfant",
+  "prix": 55.99,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 18/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-10-17",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    8,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:09:35+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "playshireofficial.com",
+  "produit": "Wizzle’s Potion Shop: 24-Day Advent Calendar Building Set",
+  "fiche": "https://playshireofficial.com/products/wizzle-s-potion-shop-24-day-advent-calendar-building-set",
+  "prix": 179.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 18/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 3,
+   "creation": "2026-10-17",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    8,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:09:35+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "askx2d-x6.myshopify.com",
+  "produit": "milo-peluche interactivo",
+  "fiche": "https://askx2d-x6.myshopify.com/products/milo-peluche-interactivo",
+  "prix": 229900,
+  "devise": "COP",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 18/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-10-17",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    2,
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:09:35+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "snugglefin.com",
+  "produit": "Hammerhead Shark Blanket",
+  "fiche": "https://snugglefin.com/products/hammerhead-shark-blanket",
+  "prix": 49.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 18/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-10-17",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    4,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:09:35+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "juguetopia.es",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 18/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-10-16",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    6,
+    2,
+    0,
+    0
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:09:35+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "shopninnoli.com",
+  "produit": "Squishy Natale™ Calendario dell'Avvento con 24 Squishy",
+  "fiche": "https://shopninnoli.com/products/squishynatale-calendario-avvento",
+  "prix": 29.99,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 18/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 4,
+   "fiches": 1,
+   "creation": "2026-10-16",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    3,
+    1
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:09:35+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "blocpixel.ca",
+  "produit": "Lanterne Lumineuse Pixel Art – 16 Couleurs | BLOC & PIXEL",
+  "fiche": "https://blocpixel.ca/products/pixel-style-night-light-portable-lantern-tabletop-ornament-16-colors-lantern-diy-interior-decoration-festival-atmosphere-light",
+  "prix": 24.99,
+  "devise": "CAD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 18/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 4,
+   "creation": "2026-10-16",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    2,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:09:35+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "barwiaki.pl",
+  "produit": "Barwotulka, koc do kolorowania",
+  "fiche": "https://barwiaki.pl/products/barwotulka-koc-do-kolorowania-z-24-markerami",
+  "prix": 159.33,
+  "devise": "PLN",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 18/10, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 7,
+   "fiches": 1,
+   "creation": "2026-10-15",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    2,
+    5
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:09:35+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
