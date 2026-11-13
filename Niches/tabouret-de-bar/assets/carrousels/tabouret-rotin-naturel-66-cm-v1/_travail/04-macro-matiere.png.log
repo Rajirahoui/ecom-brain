@@ -1,0 +1,8 @@
+Reading additional input from stdin...
+{"type":"thread.started","thread_id":"01a1d565-64bd-7a53-bbe4-bdf094a5b6ec"}
+{"type":"turn.started"}
+2026-11-13T14:52:43.260920Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://127.0.0.1:27124/mcp/)")))
+2026-11-13T14:52:45.565449Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://127.0.0.1:27124/mcp/)")))
+2026-11-13T14:52:48.592442Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://127.0.0.1:27124/mcp/)")))
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"J’utilise l’outil de génération d’images avec les références fournies, sans créer ni modifier de fichier."}}
+2026-11-13T14:53:11.135533Z ERROR codex_core::tools::router: error=collab spawn failed: Fatal error: failed to load model context for thread 01a1d565-64bd-7a53-bbe4-bdf094a5b6ec: invalid thread-store request: no rollout found for thread id 01a1d565-64bd-7a53-bbe4-bdf094a5b6ec

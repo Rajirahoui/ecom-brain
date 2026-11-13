@@ -33397,5 +33397,186 @@
     "statut": "a-valider",
     "ajoute_le": "2026-11-13T15:52:22+01:00",
     "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "velouraroses.com",
+    "produit": "Veloura Glitter Rose Bouquet (bouquet de roses pailletées)",
+    "fiche": "https://velouraroses.com",
+    "prix": 89.95,
+    "devise": "AUD",
+    "niche": "Gifts & Events",
+    "passe": "API mono-produit Gifts & Events (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 18,
+      "fiches": 4,
+      "creation": "2026-09-15",
+      "w1": "2026-11-09",
+      "visites": 0,
+      "courbe": [
+        1,
+        0,
+        0,
+        2,
+        6
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:52:44+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "elvanata.com",
+    "produit": "Electric Scooter (trottinette électrique à 69,99 (prix à vérifier))",
+    "fiche": "https://elvanata.com",
+    "prix": 69.99,
+    "devise": "USD",
+    "niche": "Gifts & Events",
+    "passe": "API mono-produit Gifts & Events (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 14,
+      "fiches": 5,
+      "creation": "2026-10-27",
+      "w1": "2026-10-26",
+      "visites": 0,
+      "courbe": [
+        7,
+        7,
+        9
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:52:44+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "gizemlitohumlar.com.tr",
+    "produit": "29 Ekim Tohumlu Kart (carte ensemencée (fête nationale turque))",
+    "fiche": "https://gizemlitohumlar.com.tr",
+    "prix": 490,
+    "devise": "TRY",
+    "niche": "Gifts & Events",
+    "passe": "API mono-produit Gifts & Events (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 13,
+      "fiches": 5,
+      "creation": "2026-09-29",
+      "w1": "2026-09-28",
+      "visites": 0,
+      "courbe": [
+        4,
+        8,
+        12,
+        8,
+        3,
+        10,
+        11
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:52:44+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "gravixchile.shop",
+    "produit": "Kit de 182 Accesorios Multifunción - GRAVIX PRO+ (kit 182 accessoires multifonction (outil rotatif))",
+    "fiche": "https://gravixchile.shop",
+    "prix": 49990,
+    "devise": "CLP",
+    "niche": "Gifts & Events",
+    "passe": "API mono-produit Gifts & Events (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 11,
+      "fiches": 2,
+      "creation": "2026-10-30",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        11,
+        6
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:52:44+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "hiloluz.store",
+    "produit": "Rosa Eterna + Collar - Flor Preservada en Cúpula de Cristal (rose éternelle sous cloche (le lot inclut un collier))",
+    "fiche": "https://hiloluz.store",
+    "prix": 39.99,
+    "devise": "EUR",
+    "niche": "Gifts & Events",
+    "passe": "API mono-produit Gifts & Events (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 11,
+      "fiches": 3,
+      "creation": "2026-09-14",
+      "w1": "2026-10-05",
+      "visites": 0,
+      "courbe": [
+        6,
+        3,
+        9,
+        9,
+        0,
+        9
+      ]
+    },
+    "priorite": "basse",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:52:44+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "atesorarecuerdos.es",
+    "produit": "Para Cuando Crezcas · Kit huella de bebé (kit empreinte de bébé)",
+    "fiche": "https://atesorarecuerdos.es",
+    "prix": 39.99,
+    "devise": "EUR",
+    "niche": "Gifts & Events",
+    "passe": "API mono-produit Gifts & Events (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 10,
+      "fiches": 3,
+      "creation": "2026-10-08",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        4,
+        4
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:52:44+01:00",
+    "par": "coach-trendtrack"
+  },
+  {
+    "domaine": "tgltnstore.com",
+    "produit": "Christmas 3D Illusion Area Rug – Festive Holiday Floor Mat for Entryway, Hallway & Living Room (tapis de Noël effet 3D)",
+    "fiche": "https://tgltnstore.com",
+    "prix": 38.99,
+    "devise": "USD",
+    "niche": "Gifts & Events",
+    "passe": "API mono-produit Gifts & Events (créées depuis le 15/08, 10-59 ads TT, ≤ 5 fiches)",
+    "tt": {
+      "ads": 10,
+      "fiches": 2,
+      "creation": "2026-10-28",
+      "w1": "2026-11-02",
+      "visites": 0,
+      "courbe": [
+        4,
+        9
+      ]
+    },
+    "priorite": "moyenne",
+    "statut": "a-valider",
+    "ajoute_le": "2026-11-13T15:52:44+01:00",
+    "par": "coach-trendtrack"
   }
 ]
