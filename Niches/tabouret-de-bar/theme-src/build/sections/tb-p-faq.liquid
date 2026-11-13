@@ -9,6 +9,18 @@
     {%- endif -%}{%- endfor -%}
   </div>
 </section>
+{%- comment -%} Données structurées FAQPage : mêmes questions, sauf les réponses encore entre [crochets]. {%- endcomment -%}
+{%- capture questions_ld -%}
+  {%- for ligne in lignes -%}{%- assign l = ligne | strip -%}{%- if l != blank -%}{%- assign q = l | split: '|' -%}
+    {%- unless q[1] contains '[' or q[1] == blank -%}
+      {"@type": "Question", "name": {{ q[0] | strip | json }}, "acceptedAnswer": {"@type": "Answer", "text": {{ q[1] | strip | json }}}},
+    {%- endunless -%}
+  {%- endif -%}{%- endfor -%}
+{%- endcapture -%}
+{%- assign questions_ld = questions_ld | strip | remove_last: ',' -%}
+{%- if questions_ld != blank -%}
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{{ questions_ld }}]}</script>
+{%- endif -%}
 {%- endif -%}
 {% schema %}
 {"name": "FAQ produit", "settings": []}

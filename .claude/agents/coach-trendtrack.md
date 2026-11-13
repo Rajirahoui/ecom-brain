@@ -44,6 +44,7 @@ Fenêtre Early : produit lancé il y a **moins de 2 mois (3 acceptable)**. J-90 
 ## Qui garder (candidat)
 
 Garder seulement si TOUT est vrai :
+- **au moins 49 ads actives** dans TT (> 60 normalement ; 49-59 seulement si la courbe monte) — en dessous, trop petit, quelle que soit l'étape ;
 - **1re semaine de pubs (w1) dans la fenêtre** : entre J-90 et J-30 (sinon trop vieux ou trop jeune ; un trop jeune avec beaucoup d'ads va dans la file avec le statut `a-surveiller` et la date J+30) ;
 - **boutique de drop** : peu de fiches, Shopify peu travaillé, pas une marque installée ni un catalogue (> 80 fiches = catalogue, sauf si un seul produit porte les pubs) ;
 - **un OBJET** : refuser compléments, crèmes et cosmétiques (produits de labo, à éviter au début), vêtements à la mode, bijoux, personnalisé, numérique (ebook, cours), assurance ou frais de port, alimentaire ;

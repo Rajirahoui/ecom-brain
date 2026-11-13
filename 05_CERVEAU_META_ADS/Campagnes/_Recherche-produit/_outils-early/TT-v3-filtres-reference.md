@@ -24,7 +24,7 @@ Compteurs par valeur (pays, thèmes, applis, tranches) : `POST /api/v1/explorer/
 | Pixels | `pixels` / `excludePixels` | identifiants : `GET /api/v1/explorer/technology-options/pixels` |
 | Thème | `shopifyThemes` | identifiants : facette `shopifyThemes` ou `technology-options/themes` |
 | Nombre d'annonceurs (pages FB) | `minAdvertisersCount` / `maxAdvertisersCount` | |
-| Visites mensuelles | `minMonthlyVisits` / `maxMonthlyVisits` | ⛔ jamais (le user ne fait pas confiance au trafic TT) |
+| Visites mensuelles | `minMonthlyVisits` / `maxMonthlyVisits` | ✅ **depuis le 13/11 (ordre du user)** : `maxMonthlyVisits: 20000` en départ Early (méthode 013), mais on ne s'y fie pas — une boutique à 0 visite se regarde quand même ; jamais `minMonthlyVisits` |
 | Croissance du trafic | `trafficGrowthRules` | ⛔ jamais (même raison) |
 | Préréglages (Pépites, Top Scaling…) | `shopPreset` | `weekly-gems`, `top-scaling`, `highest-weekly-ad-count` |
 | Vue saisonnière Q4 / Black Friday | `seasonalOperation:'bf'`, `seasonFrom`, `seasonTo`, `snapshotDate` | ⚠️ c'est la photo de l'an dernier (2025) : ne pas la laisser active pour l'Early |

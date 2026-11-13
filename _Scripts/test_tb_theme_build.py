@@ -98,6 +98,13 @@ def test_layout_donnees_structurees_accueil():
     assert '"@type": "Organization"' in layout and '"@type": "WebSite"' in layout
 
 
+def test_faq_produit_emet_faqpage():
+    s = tb.construire()["sections/tb-p-faq.liquid"]
+    assert '"@type": "FAQPage"' in s and '"@type": "Question"' in s
+    assert "q[0] | strip | json" in s and "q[1] | strip | json" in s
+    assert "unless q[1] contains '['" in s
+
+
 def test_layout_title_et_meta_de_l_accueil_depuis_les_metafields():
     layout = tb.construire()["layout/tb.liquid"]
     assert "shop.metafields.global.title_tag.value" in layout
