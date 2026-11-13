@@ -94,4 +94,5 @@ statut: en cours (nuit du 12 au 13/11)
 - Relevé `early-travail/coach-exclues3.json` (805 boutiques, 172 sans mot exclu dans les titres) : quasi tout santé (genouillères, chaussettes, compléments), quelques objets minuscules (oreiller de genoux nuvyalabs.com 32 ads, blocs magnétiques magoplanet.com 23, hydropulseur flossora 27) → rien pour Meta.
 ### 13/11 ≈ 01h15 — Passe C-21 « RESSERRER » Électronique, Voyage, Arts, Cadeaux (≤ 10 fiches × prix 20-80 × ≥ 20 ads × créées depuis le 14/08)
 - Relevé `early-travail/coach-resserre2.json` : tout déjà vu (bijoux personnalisés, calendriers, power banks locales, bol tibétain 20 ads) → rien.
+- 01h20 — aurencure.shop (« Auren Link ») : bracelet en cuivre (bijou à allégations), 91 actives depuis le 22/10 → ❌ bijoux. Meta : 46/50.
 Prochaine passe : DELTA du départ des coachs (≈ 02h00, `delta-depart.py coach-depart-delta2.json coach-depart-1.json,coach-depart-2.json,coach-depart-delta1.json`).
