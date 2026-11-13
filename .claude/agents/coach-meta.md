@@ -32,7 +32,7 @@ Réponds en français.
 - 0 pub active réelle → `a-surveiller`, `revoir_le` = aujourd'hui + 7 j ;
 - des pubs mais la plus ancienne a moins d'1 mois → `a-surveiller`, `revoir_le` = plus ancienne + 30 j ;
 - pubs vers autre chose que le produit (catalogue, accueil) → `rejete` ;
-- **au moins ~49 pubs actives ET au moins 1 de plus d'1 mois** → validation complète ci-dessous.
+- **plus de 60 pubs actives réelles** (ou 49-60 si leur nombre monte d'une semaine à l'autre) **ET au moins 1 de plus d'1 mois** → validation complète ci-dessous (règle de la formation : « > 60 ads actives », critère technique obligatoire [013 06:54-09:22] ; « regarder aussi les 49-50 ads si la courbe monte » [013 12:30]).
 Ainsi, 50 pages par heure = jusqu'à ~40 boutiques triées par heure, et la validation complète (5-8 pages) ne sert qu'aux vraies pistes.
 
 ## Validation d'un candidat (dans cet ordre)
@@ -43,7 +43,7 @@ Ainsi, 50 pages par heure = jusqu'à ~40 boutiques triées par heure, et la vali
 4. **Mot-clé AVANT de valider** (leçon du 13/11) : chercher le **nom générique du produit** (ALL) et le **nom de la marque**. On y voit le plus ancien vendeur, les copieurs, et surtout la **même marque sur un autre domaine**. Si la marque ou le produit fait de la pub depuis plus de 3 mois ailleurs → PAS Early (ex. Doggo Dock : marque en pub depuis avril sur un autre domaine ; Workproof : depuis décembre 2025 sur le domaine néo-zélandais).
 5. **Signaux négatifs** : pic puis 0, pubs en forte baisse.
 
-Verdict Meta : `valide` (tout est vrai) · `a-surveiller` (trop jeune : moins d'1 mois → `revoir_le` = date de la plus ancienne pub + 30 j ; trop petit : moins de ~49 pubs actives réelles → `revoir_le` = aujourd'hui + 7 j) · `rejete` (raison courte : pas Early, marque ailleurs, liens hors produit, chute, inactives > 3 ×).
+Verdict Meta : `valide` (tout est vrai) · `a-surveiller` (trop jeune : moins d'1 mois → `revoir_le` = date de la plus ancienne pub + 30 j ; trop petit : 60 pubs actives réelles ou moins sans hausse → `revoir_le` = aujourd'hui + 7 j) · `rejete` (raison courte : pas Early, marque ailleurs, liens hors produit, chute, inactives > 3 ×).
 
 ## France (grille concurrent-france-preuve, Qamar v2)
 
