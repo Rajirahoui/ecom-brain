@@ -36551,9 +36551,24 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T16:01:02+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 57,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": false,
+   "plus_ancienne_pub": "2026-11-10",
+   "liens": "16 lues sur 57 : 7 vers /products/vetmergency, 6 vers /pages/adv, 3 vers /pages/adv-au (pages The Vet's Corner 14, Melissa Thompson 2) ; aucune vers l'alarme personnelle",
+   "note": "recherche avant J-30 (14/10) : 0 pub ; zone 49-60 mais trop jeune ; piste à relire si le nombre tient",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=faithaven.shop",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-10",
+  "produit_pubs": "Vetmergency (fiche /products/vetmergency + advertoriaux /pages/adv et /pages/adv-au, page « The Vet's Corner » ; nature non lue : si guide numérique ou santé animale à allégation → hors règles)"
  },
  {
   "domaine": "properpan.com",
@@ -36647,9 +36662,21 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T16:01:02+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": null,
+   "note": "mot-clé du domaine pollué (compteur 355, 5 lues, aucune vers nf0p4u-3e : WhatsApp, autre boutique myshopify) ; 0 pub active réelle ; marque « Boostrelo » relue au lot suivant",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=nf0p4u-3e.myshopify.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-20"
  },
  {
   "domaine": "wakeforspeed.com",
@@ -36670,9 +36697,21 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T16:01:02+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": null,
+   "note": "0 pub active sur Meta pour le domaine",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=wakeforspeed.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-20"
  },
  {
   "domaine": "novaserin.com",
@@ -36778,9 +36817,23 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T16:01:02+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 17,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-10-28",
+   "liens": "15 vers la fiche dualgrip, 2 vers l'advertorial /pages/getting-off-the-couch (page Hakoria)",
+   "note": "trop jeune et trop petit",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=hakoria.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-27"
  },
  {
   "domaine": "dosraicesarg.com",
@@ -36803,9 +36856,24 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T16:01:02+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 34,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": false,
+   "plus_ancienne_pub": "2026-11-09",
+   "liens": "18 vers semillas-mixtas-de-rosas-trepadoras, 8 vers semillas-de-cana-de-azucar, 8 vers semillas-de-bamboo (page Sofía Recomendaciones)",
+   "note": "toutes depuis le 09/11 : trop jeune",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=dosraicesarg.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-09",
+  "produit_pubs": "Semillas mixtas de rosas trepadoras (graines de rosiers grimpants, 18 pubs) ; aussi graines de canne à sucre (8) et de bambou (8) ; objet valable mais boutique de graines à plusieurs fiches"
  },
  {
   "domaine": "tryjawease.com",
@@ -36827,9 +36895,21 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T16:01:02+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": null,
+   "note": "compteur 1, 0 pub lisible : 0 pub active réelle ; gouttière anti-ronflement = santé (à vérifier)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=tryjawease.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-20"
  },
  {
   "domaine": "coziknit.com",
@@ -36851,9 +36931,23 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T16:01:02+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 20,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-07",
+   "liens": "20 vers la fiche /products/blanket (page Coziknit)",
+   "note": "trop jeune et trop petit",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=coziknit.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-07"
  },
  {
   "domaine": "velnorabrand.com",
@@ -36916,9 +37010,21 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T16:01:02+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": null,
+   "note": "0 pub active sur Meta pour le domaine",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=getbumpsafe.com",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-20"
  },
  {
   "domaine": "clenoa.de",
@@ -36940,9 +37046,24 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T16:01:02+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 27,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": false,
+   "plus_ancienne_pub": "2026-11-04",
+   "liens": "17 vers clenoa-shaping-slip-shapewear, 10 vers clenoa-neckrest-kissen (page Clenoa)",
+   "note": "trop jeune ; la majorité des pubs pousse une gaine (vêtement)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=clenoa.de",
+   "lu_le": "2026-11-13",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-04",
+  "produit_pubs": "Clenoa Shaping Slip (gaine amincissante, 17 pubs = vêtement, hors règles) ; le coussin NeckRest garde 10 pubs"
  },
  {
   "domaine": "factor-academy.com",
