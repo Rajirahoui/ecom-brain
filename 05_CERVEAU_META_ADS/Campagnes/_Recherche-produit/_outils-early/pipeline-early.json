@@ -52054,5 +52054,399 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T23:29:31+01:00",
   "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "timdara.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 29/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 0,
+   "creation": "2026-09-29",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    2,
+    3,
+    3,
+    2,
+    1
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:34:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "atelisse.co",
+  "produit": "Atelisse Tracing Projector™",
+  "fiche": "https://atelisse.co/products/atelisse-tracing-projector",
+  "prix": 899,
+  "devise": "NOK",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 29/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-09-29",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    4,
+    5,
+    3,
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:34:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mysurpriseandco.com",
+  "produit": "Squishy Dumpling Advent Calendar 2026",
+  "fiche": "https://mysurpriseandco.com/products/squishy-dumpling-advent-calendar-2026",
+  "prix": 49,
+  "devise": "GBP",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 29/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 3,
+   "creation": "2026-09-29",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    28,
+    19,
+    0,
+    6,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:34:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tudlishop.com",
+  "produit": "Fürkész",
+  "fiche": "https://tudlishop.com/products/furkesz",
+  "prix": 14990,
+  "devise": "HUF",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 29/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-29",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    6,
+    3,
+    4,
+    3,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:34:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "minibrickschile.com",
+  "produit": "Telescopio Minibricks",
+  "fiche": "https://minibrickschile.com/products/minilab-pocket",
+  "prix": 39990,
+  "devise": "CLP",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 29/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-09-29",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    3,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:34:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kramosaurus.myshopify.com",
+  "produit": "Axolotl – tyngdgosedjur 2,3 kg",
+  "fiche": "https://kramosaurus.myshopify.com/products/tyngdgosedjur-axolotl",
+  "prix": 999,
+  "devise": "SEK",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 29/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 3,
+   "creation": "2026-09-28",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    4,
+    2,
+    1,
+    0,
+    0,
+    2
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:34:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "trygghetsringen.myshopify.com",
+  "produit": "Kulringen – Rullande Kulor",
+  "fiche": "https://trygghetsringen.myshopify.com/products/kulringen",
+  "prix": 329,
+  "devise": "SEK",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 29/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-09-28",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    1,
+    2,
+    0,
+    2,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:34:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "malzauber.store",
+  "produit": "Kreativ-Maldecke zum Ausmalen – inkl. 24 Marker",
+  "fiche": "https://malzauber.store/products/kreativ-maldecke-zum-ausmalen",
+  "prix": 54.9,
+  "devise": "CHF",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 29/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-27",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    2,
+    2,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:34:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "filskids.com",
+  "produit": "FilsKids - Bolígrafo 3D",
+  "fiche": "https://filskids.com/products/filskids-boligrafo-3d",
+  "prix": 29.99,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 29/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-09-27",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    2,
+    3,
+    6,
+    3,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:34:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kinderkucko.hu",
+  "produit": "KinderKuckó Karton Barkács Szett",
+  "fiche": "https://kinderkucko.hu/products/kinderkucko-karton-barkacs-szett",
+  "prix": 13490,
+  "devise": "HUF",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 29/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-27",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    6,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:34:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "klossnalle.com",
+  "produit": "Klossnalle 43 cm",
+  "fiche": "https://klossnalle.com/products/klossnalle-43-cm",
+  "prix": 799,
+  "devise": "SEK",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 29/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-27",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:34:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "calendrinou.myshopify.com",
+  "produit": "Calendrier de l'Avent Squishy – 24 surprises toutes douces jusqu'à Noël",
+  "fiche": "https://calendrinou.myshopify.com/products/calendrier-de-lavent-squishy-24-surprises-toutes-douces-jusqua-noel",
+  "prix": 34.9,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 29/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-27",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    2,
+    7,
+    6,
+    3,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:34:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "bahavira.com",
+  "produit": "PawRide Dog Car Seat",
+  "fiche": "https://bahavira.com/products/pawride-dog-car-seat",
+  "prix": 69.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 29/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-27",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:34:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mundopew.cl",
+  "produit": "Mis Primeras Palabras | Tarjetas que hablan",
+  "fiche": "https://mundopew.cl/products/tarjetas-que-hablan",
+  "prix": 29990,
+  "devise": "CLP",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games 0-9 ads (créées du 15/08 au 29/09, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 4,
+   "creation": "2026-09-27",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    10,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-13T23:34:28+01:00",
+  "par": "session principale (TT sans agent)"
  }
 ]
