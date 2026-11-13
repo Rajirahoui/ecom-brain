@@ -1,0 +1,161 @@
+{
+ "url": "https://www.temu.com/fr-en/one-piece-of-a-height-adjustable-swivel-bar-stool-featuring-a--seat-and-footrest-made-of-solid-wood-and-metal-suitable-for-kitchen-dressing-or-work-use-g-601099666161500.html",
+ "goodsId": 601099666161500,
+ "name": "One Piece of a Height-Adjustable Swivel Bar Stool Featuring a Saddle Seat And Footrest, Made of Solid Wood And Metal, Suitable for Kitchen, Dressing, Or Work Use",
+ "price": "51,77€",
+ "sold": "160 sold",
+ "gallery": [
+  "https://img.kwcdn.com/product/fmket/9be7ca731900cece956f32af738d988c.jpg",
+  "https://img.kwcdn.com/product/fancy/fb2a184c-8e28-4753-a5f2-d6194e775f5e.jpg",
+  "https://img.kwcdn.com/product/fancy/25187ff8-ea6b-4df5-8878-0f35157947cd.jpg",
+  "https://img.kwcdn.com/product/fancyalgo/toaster-api/toaster-processor-image-cm2in/cf7561d2-6f53-11ef-a40f-0a580a665804.jpg",
+  "https://img.kwcdn.com/product/fancy/fb2a184c-8e28-4753-a5f2-d6194e775f5e.jpg",
+  "https://img.kwcdn.com/product/fancy/ef9ac5aa-783e-4b87-a26b-6cffce503bfb.jpg",
+  "https://img.kwcdn.com/product/fancy/d008c979-27a3-4db1-9931-af45423efdf0.jpg",
+  "https://img.kwcdn.com/product/fancy/e12aee0d-9bed-4d50-9a6e-e68bf82923cd.jpg",
+  "https://img.kwcdn.com/product/fancy/25187ff8-ea6b-4df5-8878-0f35157947cd.jpg"
+ ],
+ "props": [
+  {
+   "key": "Material",
+   "values": [
+    "Metal",
+    "Wood",
+    "Artificial board"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Item Shape",
+   "values": [
+    "Oval"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Modern"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Power Supply",
+   "values": [
+    "Use Without Electricity"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contain Wooden Materials",
+   "values": [
+    "Yes"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Tree Species",
+   "values": [
+    "Hardwood"
+   ],
+   "refPid": 4097,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Wood Formation Type",
+   "values": [
+    "Other"
+   ],
+   "refPid": 4098,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Assembled or not",
+   "values": [
+    "Yes"
+   ],
+   "refPid": 6495,
+   "referenceId": 0
+  },
+  {
+   "key": "Gas Spring Level",
+   "values": [
+    "Level 2"
+   ],
+   "refPid": 7973,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Item ID",
+   "values": [
+    "JF308851"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origin",
+   "values": [
+    "Guangdong, China"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "img": "https://img.kwcdn.com/product/fancy/d008c979-27a3-4db1-9931-af45423efdf0.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/25187ff8-ea6b-4df5-8878-0f35157947cd.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancyalgo/toaster-api/toaster-processor-image-cm2in/cf7561d2-6f53-11ef-a40f-0a580a665804.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/ef9ac5aa-783e-4b87-a26b-6cffce503bfb.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/e12aee0d-9bed-4d50-9a6e-e68bf82923cd.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/fb2a184c-8e28-4753-a5f2-d6194e775f5e.jpg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Color:Brown / Quantity:1pc",
+   "price": "51,77€",
+   "stock": 35
+  },
+  {
+   "spec": "Color:Dark Wood Color / Quantity:1pc",
+   "price": "51,77€",
+   "stock": 70
+  },
+  {
+   "spec": "Color:Light Wood Grain / Quantity:1pc",
+   "price": "51,77€",
+   "stock": 0
+  }
+ ],
+ "review": {},
+ "reviews": []
+}
