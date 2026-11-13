@@ -8,6 +8,14 @@ updated: 2026-11-13
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-14] — Tabouret de bar : textes SEO des 58 collections en ligne (nuit du 13 au 14, PC Windows)
+
+- **Demande de Raji** : un petit texte SEO + copywriting sous le H1 de chaque collection, un texte plus long sous les produits, tout ramené au mot-clé du H1 (Hn, `<strong>`, sémantique), avec la formation SEO.
+- **Fait** : les 58 collections ont leur intro sous le H1 (140 à 260 caractères), leur texte du bas replié derrière « Tout savoir sur … » (1 H2, 2 à 4 H3 issus des questions Google de l'onglet Sémantique, mot-clé dans chaque Hn), leur title et leur meta description. Mise en ligne par lots de 10, sur une boutique sous mot de passe.
+- **Outils** : `_Scripts/tb_collections_seo.py` (contrôle de toutes les règles + envoi, tests `test_tb_collections_seo.py`), section `tb-collection.liquid` (bloc `<details>` sous la grille, metafields `tbar.texte_bas` et `tbar.texte_bas_bouton`). Sources : `Niches/tabouret-de-bar/collections-seo/`. Synthèse : `Niches/tabouret-de-bar/SEO — Collections.md`.
+- **Décisions** : angles distincts chaise (dossier, confort, repas) / tabouret (assise, hauteur, usage, matière) ; « le vérin descend tout seul » réservé au tabouret réglable ; aucun nombre de modèles dans les textes (le sourcing ajoute des produits en parallèle) ; simili cuir écrit comme tel, design italien présenté comme une inspiration, aucune norme EN 16139 revendiquée.
+- **Prochaine étape** : relire les plages de hauteur quand le catalogue sera complet (42 produits au 14/11) ; les textes ne servent sur la vitrine qu'une fois les produits sortis de DRAFT.
+
 ## [2026-11-13] — le-sac-chat : article « pull pour porter son chat », Pinterest, Instagram « le costume noir » ; lien et indexation bloqués (soir, robot)
 
 - **Tâches confiées** : article, backlink-paye, pinterest, instagram, correction, ouvertes par le robot à 17h42 en arrière-plan (`screen robot-claude`). Les sessions de 05h15 et 11h29 s'étaient figées sur « Your computer went to sleep » ; leur travail a été repris (mot-clé et hero de l'article, scène Pinterest).
