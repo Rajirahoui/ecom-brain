@@ -20,6 +20,16 @@ updated: 2026-11-13
   - title et meta lus par `layout/tb.liquid` dans les metafields `global.*` (la vitrine ne les lisait pas d'elle-même pour l'accueil) ;
   - Organization et WebSite en JSON-LD ;
   - 26 tests au vert, rendu contrôlé à 1440 et 390 px.
+- **Retours de Raji sur l'accueil (après-midi)**, appliqués :
+  - tous les CTA en noir ;
+  - sections îlot, « Quelle hauteur choisir ? » et guide des hauteurs refaites en image + texte SEO, la carte produit à étoiles est supprimée ;
+  - chapeaux SEO sous les H2 des coups de cœur et des styles ;
+  - « [Ton histoire…] » retiré ;
+  - 39 mots en gras, aucun en double ;
+  - 30 tests au vert. Les deux nouvelles images viennent de nos carrousels (velours bleu, lin gris) et sont envoyées dans Fichiers.
+- **Temu** : Raji demande une navigation humaine (défiler, cliquer les cartes) et un seul scan de `rawData`, sans appel en plus.
+  - Écartés : 601103039285958 (cotes contradictoires, le vert n'est pas en vente), 601101831976753 et 601100684549472 (même modèle que le produit 1, velours marron).
+  - Ouvert, scan à refaire : 605630802820401 (même assise, sur 4 pieds).
 
 ## [2026-11-13] — Tabouret de bar : build du thème depuis les maquettes, méga-menu, 9 produits avec carrousel + fiche SEO (nuit, PC Windows, Raji absent)
 

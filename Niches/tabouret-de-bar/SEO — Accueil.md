@@ -77,65 +77,74 @@ Libellés des tuiles, qui servent aussi de texte de lien :
 
 Seuls les libellés changent : un mot de plus dans le lien dit à Google ce que contient la page visée. Le rendu sur mobile est vérifié au moment du branchement.
 
-### 2.4 Composez votre îlot
+### 2.4 Composez votre îlot *(refait le 13/11 à la demande de Raji : texte + image)*
 
-- Sur-titre **[texte]** : Votre îlot sur mesure *(inchangé)*
+- Sur-titre **[texte]** : Votre îlot sur mesure
 - **[H2]** Des tabourets de bar pour votre îlot central
-- Les cartes produit restent **sans titre Hn** : ce sont encore des cartes inventées (« 139 € ★★★★★ »), bloquantes avant la mise en ligne.
+- La petite carte produit avec ses étoiles est **supprimée**. L'image de droite reste.
+- **[texte]** L'**îlot central** est devenu la pièce où l'on vit : le petit-déjeuner avant l'école, le déjeuner sur le pouce, l'apéritif pendant que le dîner mijote. Les tabourets qui l'entourent apportent **la touche finale** à la cuisine ouverte, et c'est souvent là que tout le monde finit par s'asseoir.
+- **[texte]** Sur un îlot de 240 cm, quatre tabourets tiennent à l'aise : comptez **60 cm par place**. Choisissez-les assortis, à la même hauteur d'assise, avec un **dossier et un repose-pieds** si le coin repas remplace la table. Nos modèles sont vendus **par lot de 2** : deux lots habillent un îlot de quatre places.
+- Bouton noir : Voir les tabourets de bar → /collections/all
+- Ce que porte le bloc :
+  - mots sémantiques : îlot central, petit-déjeuner, apéritif, cuisine ouverte, hauteur d'assise, dossier, repose-pieds, coin repas ;
+  - mot du client : « la touche finale » ;
+  - désir du persona : la cuisine où l'on vit ;
+  - objection traitée : combien de tabourets prendre ;
+  - offre : vendu par lot de 2.
 
 ### 2.5 Nos coups de cœur
 
 - **[H2]** Nos tabourets de bar coups de cœur
-- Cartes produit : même remarque qu'en 2.4.
+- **[texte]** *(chapeau sous les onglets)* Velours, simili cuir ou tissu, **réglables par vérin à gaz** ou à hauteur fixe : chaque tabouret de bar de la sélection affiche sa **hauteur d'assise** et le plan qui lui convient, au centimètre.
+- Les cartes produit restent provisoires et bloquantes avant la mise en ligne.
 
-### 2.6 Les hauteurs *(ancre `#hauteurs`, visée par « Trouver ma hauteur »)*
+### 2.6 Quelle hauteur choisir *(refait le 13/11 : image + texte, plus de pastilles ; ancre `#hauteurs`)*
 
+- Image : nos 4 tabourets en velours bleu devant l'îlot (slide 2 de leur carrousel). Texte alternatif : « Quatre tabourets de bar en velours bleu devant un îlot central de cuisine ».
 - **[H2]** Quelle hauteur de tabouret de bar choisir ?
-- **[texte]** *(une ligne ajoutée sous le titre)* Mesurez votre plan et **retirez 25 à 30 cm** : vous avez la hauteur d'assise qu'il vous faut.
-- Les 4 cartes deviennent des H3, avec une ligne d'explication dessous :
+- **[texte]** La bonne **hauteur de tabouret de bar** se lit sur votre plan, pas sur le tabouret. Entre le dessus de l'assise et le dessus du plan, il faut **25 à 30 cm** : assez pour glisser les cuisses dessous, pas assez pour manger le menton dans l'assiette.
+- **[texte]** Un **plan de travail** mesure en général 90 cm. Un îlot central va de 90 à 105 cm, un **comptoir de bar** ou un plan snack de 105 à 110 cm. Trouvez votre cas :
+- Liste de liens, un H3 chacun :
 
-| [H3] | [texte] sous le titre | Lien |
+| [H3] | Ligne sous le titre | Lien |
 |---|---|---|
-| Tabouret de bar 75-80 cm | Pour un bar ou un îlot haut de 105 à 110 cm. | → /collections/all (pas de collection 75-80 cm sur la carte SEMrush) |
-| Tabouret de bar 65 cm *(au lieu de « Chaises d'îlot 60-65 cm » : le titre reprend le H1 exact de la collection visée)* | Pour un plan de travail ou un îlot de 90 cm. | → /collections/tabouret-de-bar-65-cm |
-| Tabouret de bar réglable | De 53 à 85 cm d'assise selon le modèle. | → /collections/tabouret-de-bar-reglable |
-| Tabouret de bar avec dossier | Pour manger midi et soir. | → /collections/tabouret-de-bar-avec-dossier |
+| Tabouret de bar 75-80 cm | pour un bar ou un îlot haut de 105 à 110 cm | → /collections/all |
+| Tabouret de bar 65 cm | pour un plan de travail ou un îlot de 90 cm | → /collections/tabouret-de-bar-65-cm |
+| Tabouret de bar réglable | de 53 à 85 cm d'assise selon le modèle | → /collections/tabouret-de-bar-reglable |
+| Tabouret de bar avec dossier | pour manger midi et soir | → /collections/tabouret-de-bar-avec-dossier |
 
 ### 2.7 Manifeste *(sans Hn)*
 
 - **[texte]** Un tabouret haut pile à la hauteur de votre plan, avec un dossier pour y manger midi et soir.
-- *Remplace* « Un tabouret pile à la bonne hauteur, et qui tient des années. » : « qui tient des années » ne se prouve pas avant des mois d'usage (même règle que « Ne grince pas », refusé dans `Copy.md`).
+- Tampon : « HAUTEURS CHIFFRÉES · AU CENTIMÈTRE » et « chiffré au cm ».
 
 ### 2.8 Trouvez votre style
 
 - **[H2]** Un tabouret haut pour chaque style de cuisine
-- Les 4 cartes deviennent des H3 :
+- **[texte]** *(chapeau)* Le **tabouret haut** donne le ton de la pièce : un piètement en métal noir pour l'esprit industriel, du bois clair pour le scandinave, du **velours** pour une cuisine plus chaleureuse. Choisissez le style, puis vérifiez la hauteur d'assise.
+- 4 H3 sur les tuiles : Tabouret de bar industriel · scandinave · en bois · en velours.
 
-| [H3] | Lien |
-|---|---|
-| Tabouret de bar industriel | → /collections/tabouret-de-bar-industriel |
-| Tabouret de bar scandinave | → /collections/tabouret-de-bar-scandinave |
-| Tabouret de bar en bois | → /collections/tabouret-de-bar-bois |
-| Tabouret de bar en velours | → /collections/tabouret-de-bar-velours |
+### 2.9 Le guide des hauteurs *(refait le 13/11 : image + vrai texte, bouton gardé)*
 
-Si le libellé long déborde de la carte sur mobile, la carte passe sur deux lignes. Le texte n'est jamais masqué : un texte caché pour Google est une faute.
-
-### 2.9 Le guide des hauteurs *(annonce)*
-
-- **[H2]** Le guide des hauteurs de tabouret de bar *(au lieu de « Nouveau : le guide des hauteurs » : le guide n'existe pas encore en page à part, « Nouveau » serait faux)*
-- **[texte]** Îlot central, plan snack ou comptoir de bar : mesurez du sol au-dessus du plan, **retirez 25 à 30 cm**, et vous tenez votre hauteur d'assise. Le guide vous le montre schéma à l'appui, avant de choisir.
-- Bouton : Trouver ma hauteur *(inchangé)*
-- À faire plus tard : une vraie page « guide des hauteurs » (article de blog pilier), vers laquelle ce bloc pointera.
+- Image : notre tabouret en tissu gris clair avec la flèche « Assise de 62 à 84 cm pour un plan de 90 à 110 cm » (slide 3 de son carrousel).
+- **[H2]** Le guide des hauteurs de tabouret de bar
+- **[texte]** Choisir un tabouret de bar sans pouvoir l'essayer, c'est d'abord une affaire de mesures. Quatre étapes suffisent :
+- **[liste numérotée]**
+  1. **Mesurez votre plan**, du sol jusqu'au dessus, là où vous vous assiérez : un îlot central, un plan snack et un comptoir n'ont pas la même hauteur.
+  2. **Retirez 25 à 30 cm** : vous obtenez la hauteur d'assise à viser. Plan de 90 cm, assise de 60 à 65 cm. Bar de 105 à 110 cm, assise de 75 à 80 cm.
+  3. **Vérifiez le repose-pieds** : en position haute, il doit rester à portée de pied, sinon on reste les jambes dans le vide.
+  4. **Regardez la hauteur totale**, dossier compris, si vous voulez ranger les tabourets sous le plan.
+- **[texte]** Plusieurs gabarits autour de l'îlot, des enfants ? Un **tabouret réglable à vérin à gaz** monte et descend d'une vingtaine de centimètres : chacun sa hauteur. Sur chacune de nos fiches, la hauteur d'assise, la hauteur totale et le plan conseillé sont écrits en centimètres.
+- Bouton noir : Trouver ma hauteur → /#hauteurs
+- La liste numérotée répond à « comment choisir sa hauteur » sous la forme que Google reprend en extrait.
 
 ### 2.10 Notre promesse
 
-- Sur-titre **[texte]** : Notre promesse *(inchangé)*
+- Sur-titre **[texte]** : Notre promesse
 - **[H2]** Des tabourets hauts chiffrés au centimètre
-- **[texte]** *(proposition à compléter par ton histoire)* Avant de choisir nos modèles, nous avons lu près de 3 000 avis d'acheteurs de tabourets de bar. Les mêmes regrets reviennent : une hauteur d'assise fausse sur la fiche, un vérin qui descend tout seul, une assise où l'on glisse. Alors chaque fiche donne **la hauteur d'assise, la hauteur totale, la profondeur d'assise et le plan conseillé**, en centimètres.
-- **[texte]** [Ton histoire, en deux ou trois phrases : pourquoi tu as choisi les tabourets.]
-- Lien : Qui sommes-nous ? *(inchangé)*
-- Texte alternatif de la photo : « [Ton prénom], fondateur du Tabouret de Bar » *(quand ta photo remplacera la photo provisoire)*.
-- Le H2 est vrai dès aujourd'hui : les 10 fiches donnent ces cotes. « Mesuré », dans l'ancien titre, laissait entendre une mesure faite par nous sur échantillon, ce qui n'est pas encore le cas.
+- **[texte]** Avant de choisir nos modèles, nous avons lu près de 3 000 avis d'acheteurs de tabourets de bar. Les mêmes regrets reviennent : une hauteur d'assise fausse sur la fiche, un vérin qui descend tout seul, une assise où l'on glisse. Alors chaque fiche donne **la hauteur d'assise, la hauteur totale, la profondeur d'assise et le plan conseillé**, en centimètres.
+- Le paragraphe « [Ton histoire…] » est **retiré du site** (demande de Raji du 13/11).
+- Bouton « Qui sommes-nous ? » passé en noir.
 
 ### 2.11 Commander l'esprit tranquille
 
@@ -236,7 +245,8 @@ H1  Tabourets de bar à la bonne hauteur
 |---|---|
 | Mots sémantiques (14) | îlot central ✔ · plan de travail ✔ · plan snack ✔ · comptoir ✔ · hauteur d'assise ✔ · repose-pieds ✔ · piètement ✔ · assise rembourrée ✔ · dossier ✔ · vérin à gaz ✔ · coin repas ✔ · cuisine ouverte ✔ · petit-déjeuner ✔ · apéritif ✔ |
 | Questions de la carte (4) | 4 sur 4 placées, une fois chacune |
-| `<strong>` | un ou deux par section, jamais sur le même mot deux fois |
+| `<strong>` | 39 sur l'accueil, répartis dans toutes les sections de texte, **aucun en double** (test `test_accueil_aucun_gras_en_double`) |
+| Boutons (CTA) | tous noirs comme « Ajouter au panier » : héros, îlot, guide, « Qui sommes-nous ? », lettre, et le bouton secondaire de la fiche produit |
 | Promesses invérifiables | aucune : « qui tient des années », « Mesuré » et « Nouveau » retirés ; livraison et montage laissés entre crochets |
 | Cannibalisation | les H3 qui portent un mot-clé de collection pointent vers cette collection ; « tabouret de bar » n'est le H1 d'aucune collection |
 | Avis | aucun avis importé ; les mots des clients sont repris sans guillemets ni attribution |
