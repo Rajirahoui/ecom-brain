@@ -21,8 +21,10 @@ Une fiche = un carrousel (`assets/carrousels/`) + une description SEO. Source de
 | [Tabouret de bar noir en simili cuir, dossier ajouré, réglable — lot de 2](tabouret-simili-noir-dossier-ajoure.md) | Temu 601099678696130 | 199.90 € | `tabouret-de-bar-noir-simili-cuir-reglable-lot-de-2` |
 | [Tabouret de bar réglable en simili cuir rouge matelassé, pied chromé — lot de 2](tabouret-simili-rouge-reglable.md) | Temu 601099625246036 | 199.90 € | `tabouret-de-bar-simili-rouge-reglable-lot-de-2` |
 | [Tabouret de bar tissu gris clair, hauteur réglable — lot de 2](tabouret-tissu-lin-gris-clair.md) | Temu 601099657140716 | 189.90 € | `tabouret-de-bar-tissu-gris-clair-reglable-lot-de-2` |
+| [Tabouret de bar transparent, pieds chromés, 66 cm — lot de 2](tabouret-transparent-pieds-chromes-66-cm.md) | Temu 603524406589858 | 279.90 € | `tabouret-de-bar-transparent-pieds-chromes-66-cm-lot-de-2` |
 | [Tabouret de bar velours bleu, dossier haut, réglable — lot de 2](tabouret-velours-bleu-dossier-haut.md) | Temu 601099676112099 | 249.90 € | `tabouret-de-bar-velours-bleu-reglable-lot-de-2` |
 | [Tabouret de bar velours gris foncé avec accoudoirs, réglable — lot de 2](tabouret-velours-gris-accoudoirs.md) | Temu 601099657628589 | 219.90 € | `tabouret-de-bar-velours-gris-accoudoirs-reglable-lot-de-2` |
+| [Tabouret de bar en velours noir matelassé à accoudoirs, pieds en métal, 60 cm — lot de 2](tabouret-velours-noir-accoudoirs-60-cm.md) | Temu 605630802820401 | 209.90 € | `tabouret-de-bar-velours-noir-accoudoirs-60-cm-lot-de-2` |
 | [Tabouret de bar velours gris matelassé, réglable et pivotant — lot de 2](tabouret-velours-pivotant-gris.md) | Temu 601100684549472 | 249.90 € | `tabouret-de-bar-velours-gris-matelasse-pivotant-lot-de-2` |
 | [Tabouret de bar velours marron, réglable et pivotant — lot de 2](tabouret-velours-pivotant-marron.md) | Temu 601101906944196 | 219.90 € | `tabouret-de-bar-velours-marron-reglable-lot-de-2` |
 | [Tabouret de bar velours noir matelassé, réglable et pivotant — lot de 2](tabouret-velours-pivotant-noir.md) | Temu 601100684549472 | 189.90 € | `tabouret-de-bar-velours-noir-matelasse-pivotant-lot-de-2` |

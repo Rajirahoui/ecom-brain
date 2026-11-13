@@ -71,6 +71,9 @@
           "type": "carte",
           "settings": {
             "produit": "ardoise-lumineuse-led-12-feutres",
+            "image": "tdn-g01.jpg",
+            "prix_texte": "À partir de 39,90 € [prix provisoire]",
+            "lien": "/products/ardoise-lumineuse-led-12-feutres",
             "age": "3-12 ans",
             "surtitre": "Lumière, couleurs et créativité",
             "titre": "Ardoise lumineuse – dessine, écris et illumine",

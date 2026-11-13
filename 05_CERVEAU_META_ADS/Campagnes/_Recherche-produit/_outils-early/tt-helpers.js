@@ -37,7 +37,7 @@ async (page) => {
       total = r.total && r.total.value; rows.push(...r.items.map(ligne));
       cursor = r.pagination && r.pagination.nextCursor;
       if (!cursor || r.items.length < 48) break;
-      await new Promise(z => setTimeout(z, 5000 + Math.random() * 3000));
+      await new Promise(z => setTimeout(z, 60000 + Math.random() * 15000));
     }
     return { total, n: rows.length, rows };
   };
@@ -53,7 +53,7 @@ async (page) => {
         rows.push({ d: s.domain, t: (x.title || '').slice(0, 90), pr: x.priceUsd, pub: (x.publishedAt || '').slice(0, 10), w1: w ? w.from : null, a: x.activeAds, tot: x.totalAds, pc: s.productsCount, cr: s.createdAt, u: x.url }); }
       cursor = r.pagination && r.pagination.nextCursor;
       if (!cursor || !r.pagination.hasMore) break;
-      await new Promise(z => setTimeout(z, 5000 + Math.random() * 3000));
+      await new Promise(z => setTimeout(z, 60000 + Math.random() * 15000));
     }
     return { total, n: rows.length, rows };
   };

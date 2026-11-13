@@ -51,7 +51,11 @@ with sync_playwright() as p:
         ctx = b.new_context(viewport=vp, is_mobile=mobile, has_touch=mobile, device_scale_factor=2 if mobile else 1, locale='fr-FR')
         page = ctx.new_page(); entrer(page)
         for nom, url in PAGES.items():
-            page.goto(url, wait_until='load', timeout=90000); page.wait_for_timeout(2500); defiler(page)
+            page.goto(url, wait_until='load', timeout=90000); page.wait_for_timeout(2500)
+            # Horizon fait défiler .page-wrapper (html et body en overflow:hidden) : on déplie pour la capture pleine page,
+            # et on cache la barre d'aperçu Shopify. Uniquement dans cette capture, pas dans le thème.
+            page.add_style_tag(content='html,body,.page-wrapper{height:auto!important;overflow:visible!important}#PBarNextFrame,#preview-bar-iframe{display:none!important}')
+            defiler(page)
             theme = page.evaluate("window.Shopify && Shopify.theme ? Shopify.theme.id + ' ' + Shopify.theme.role : '?'")
             assert str(THEME_ID) in theme, f'mauvais thème rendu : {theme}'
             page.screenshot(path=str(SORTIE / f'{nom}-{nom_vp}.jpg'), type='jpeg', quality=78, full_page=True)

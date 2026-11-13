@@ -10,7 +10,7 @@ NE JAMAIS S'ARRÊTER (Raji, 13/11 15h50) : même quand le coach TrendTrack n'a p
    - le coach AliExpress traite chaque nouveau validé ;
    - le coach TrendTrack reprend par le SITE dès la fin du blocage (13/11 : ~21h40), avec les règles de quota.
    API TrendTrack : plafond de 2 000 crédits accordé le 13/11 (tt-api.py, plafond bloquant) ; au-delà, ne plus l'utiliser sans un nouvel accord de Raji.
-RYTHME TRENDTRACK LENT (Raji, 13/11 16h) : coach-trendtrack au plus UNE fois toutes les 3 heures, 150 recherches/heure max, 30 par niche, 5-8 s entre deux ; un seul tour complet par jour.
+RYTHME TRENDTRACK LENT (Raji, 13/11 16h) : coach-trendtrack au plus UNE fois toutes les 3 heures, 30 recherches par niche ; un seul tour complet par jour. 13/11 21h52 : nouveau blocage au bout de 11 recherches en 7 min (5-8 s d écart) → désormais 1 recherche par minute au plus (60-75 s, imposé dans tt-helpers.js), 50/heure max.
 À chaque passage du cron :
    - pour CHAQUE agent qui ne tourne pas : coach-trendtrack s'il reste des passes (reprendre à « Prochaine passe ») ; coach-meta s'il y a des « a-valider » ou des « a-surveiller » échus ; coach-aliexpress s'il y a des « valide » sans bloc ae ;
    - un agent qui tourne encore : ne pas le relancer ;

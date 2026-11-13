@@ -50,8 +50,9 @@ Chaque combinaison qui sort des boutiques jamais vues mérite d'être poussée p
 
 **QUOTA TrendTrack (13/11 vers 14h20)** : après ~150 recherches en une heure (plus les tours du matin), TT a bloqué toutes les recherches (`RATE_LIMITED`, `retry-after` ≈ 25 000 s, environ 7 h). Règles :
 - **RYTHME LENT (Raji, 13/11 16h)** : avant ce jour, aucun blocage ; il faut retrouver ce rythme-là.
-  - **30 recherches au maximum par niche**, **5 à 8 s entre deux recherches** (les aides `tt-helpers.js` attendent déjà 5-8 s entre deux pages) ;
-  - **150 recherches au maximum par heure**, tous passages confondus ; au-delà, s'arrêter et rendre le rapport ;
+  - **30 recherches au maximum par niche** ;
+  - **13/11 21h52 : nouveau blocage** (`RATE_LIMITED`, classe « search », `retry-after` 105 s) au bout de **11 recherches en 7 min**, avec 5-8 s d'écart. Le plafond réel est donc bien plus bas. Désormais : **1 recherche par minute au plus** (60-75 s entre deux recherches, y compris entre deux pages d'une même recherche : appeler les aides avec `nbPages = 1` et attendre entre deux appels), soit **50 recherches au maximum par heure** ;
+  - une seule requête par commande : jamais deux requêtes TT enchaînées dans le même appel d'outil après une erreur ;
   - **un seul tour complet par jour** ; entre deux, seulement des tours des nouveautés courts ;
 - pas de requêtes « juste pour compter » : lire le total sur la 1re page ;
 - au premier `RATE_LIMITED` : ARRÊTER toute recherche TT, écrire dans le journal l'heure de reprise (`retry-after`), finir ce qui peut se faire sans TT, rendre le rapport.

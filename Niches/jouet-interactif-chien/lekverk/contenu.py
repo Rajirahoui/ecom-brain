@@ -37,7 +37,7 @@ ACCUEIL = template(
     ('produits', section('tdn-produits', {
         'kicker': 'Jouets sélectionnés', 'titre': 'Trouvez votre prochain jeu',
         'texte': "Des jouets qui invitent l'enfant à construire, tester, dessiner et résoudre des problèmes à sa façon."}, [
-        ('carte', {'produit': HANDLE, 'age': '3-12 ans', 'surtitre': 'Lumière, couleurs et créativité',
+        ('carte', {'produit': HANDLE, 'image': 'tdn-g01.jpg', 'prix_texte': 'À partir de 39,90 € [prix provisoire]', 'lien': f'/products/{HANDLE}', 'age': '3-12 ans', 'surtitre': 'Lumière, couleurs et créativité',
                    'titre': 'Ardoise lumineuse – dessine, écris et illumine',
                    'texte': "Dessinez, écrivez et jouez avec la lumière sur une ardoise réutilisable encore et encore."}),
         ('carte', {'produit': '', 'age': '', 'surtitre': '[À REMPLIR] 2e jouet', 'titre': '[À REMPLIR] Nom du 2e jouet',
