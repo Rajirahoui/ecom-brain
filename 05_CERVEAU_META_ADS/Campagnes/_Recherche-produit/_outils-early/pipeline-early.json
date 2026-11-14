@@ -77518,9 +77518,22 @@
   },
   "priorite": "coachs",
   "rang": 105,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T15:52:06+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 2,
+   "lues": 1,
+   "plus_ancienne": "2026-11-12",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T19:31+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=useceline.com.br"
+  },
+  "revoir_le": "2026-12-12",
+  "note_meta": "2 actives depuis le 12/11 (maquillage capillaire)"
  },
  {
   "domaine": "lambrieshop.com",
@@ -77554,14 +77567,27 @@
   },
   "priorite": "coachs",
   "rang": 106,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T15:52:06+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "lues": 0,
+   "plus_ancienne": null,
+   "plus_1_mois": null,
+   "plus_3_mois": null,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T19:31+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=lambrieshop.com"
+  },
+  "revoir_le": "2026-11-21",
+  "note_meta": "0 pub active"
  },
  {
   "domaine": "lullandroot.com",
-  "produit": "Root – Pumpkin Seed Oil",
-  "fiche": "https://lullandroot.com/products/root-pumpkin-seed-oil",
+  "produit": "Pince de préhension réglable 5-165 kg (hand gripper ergonomique)",
+  "fiche": "https://lullandroot.com/products/ergonomic-hand-gripper-5-165-kg-approx-11-364",
   "prix": 38.99,
   "devise": "USD",
   "niche": "toutes",
@@ -77588,9 +77614,27 @@
   },
   "priorite": "coachs",
   "rang": 107,
-  "statut": "a-valider",
+  "statut": "valide",
   "ajoute_le": "2026-11-14T15:52:06+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 205,
+   "lues": 90,
+   "plus_ancienne": "2026-10-09",
+   "plus_1_mois": 9,
+   "plus_3_mois": 0,
+   "liens": "90× ergonomic-hand-gripper-5-165-kg",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T19:32+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=lullandroot.com"
+  },
+  "note_meta": "✅ VALIDÉ 14/11 19h34 (boutique) : 205 actives, 217 inactives (≤ 3×), 1re pub 01/09 (inactive), 9/90 actives de plus d un mois, 0 de plus de 3 mois, vers la fiche. Pince de préhension réglable 5-165 kg.",
+  "ae": "https://fr.aliexpress.com/item/1005010572765368.html",
+  "ae_autres": [
+   "https://fr.aliexpress.com/item/1005011767921549.html"
+  ],
+  "ae_comparaison": "même plage 5-165 kg ; photo de la boutique non lue (connexion refusée)",
+  "valide_le": "2026-11-14"
  },
  {
   "domaine": "welluna.co",
@@ -77622,9 +77666,21 @@
   },
   "priorite": "coachs",
   "rang": 108,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T15:52:06+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 136,
+   "lues": 77,
+   "plus_ancienne": "2026-09-21",
+   "plus_1_mois": 8,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T19:31+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=welluna.co"
+  },
+  "note_meta": "pubs uniquement vers des listicles / advertoriaux (DeepSleep), pas de fiche"
  },
  {
   "domaine": "beautynordic.com",
@@ -77653,9 +77709,22 @@
   },
   "priorite": "coachs",
   "rang": 109,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T15:52:06+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 407,
+   "lues": 80,
+   "plus_ancienne": "2026-10-15",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "korean-fransserum (SE) + ripsiseerumi (FI) + hiuspohja",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T19:31+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=beautynordic.com"
+  },
+  "revoir_le": "2026-11-16",
+  "note_meta": "sérum cils coréen (SE/FI) : 407 actives, 1re pub pile le 15/10 (J-30) → relire le 16/11 pour valider"
  },
  {
   "domaine": "gamekiddy.com",
@@ -101411,6 +101480,848 @@
   "rang": 913,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:25:42+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ibabyashley.cl",
+  "produit": "Abejita Chiquitita Bailarina",
+  "fiche": "https://ibabyashley.cl/products/abejita-chiquitita-bailarina-2",
+  "prix": 15990,
+  "devise": "CLP",
+  "niche": "Baby & Parenting",
+  "passe": "C31 resserrer Bébé × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h31) p1",
+  "tt": {
+   "ads": 19,
+   "fiches": 383,
+   "creation": "2026-10-15",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    37,
+    29,
+    27,
+    28,
+    36
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 914,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:31:51+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "culladoro.com",
+  "produit": "Culladoro™ - Zaino Fasciatoio 4 in 1",
+  "fiche": "https://culladoro.com/products/culladoro%E2%84%A2-zaino-fasciatoio-4-in-1",
+  "prix": 59.9,
+  "devise": "EUR",
+  "niche": "Baby & Parenting",
+  "passe": "C31 resserrer Bébé × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h31) p1",
+  "tt": {
+   "ads": 26,
+   "fiches": 1,
+   "creation": "2026-10-19",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    10,
+    10,
+    9,
+    22
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 915,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:31:51+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "bebuino.com",
+  "produit": "Fular elástico prearmado Bebuino",
+  "fiche": "https://bebuino.com/products/fular-elastico-prearmado-bebuino",
+  "prix": 1499,
+  "devise": "MXN",
+  "niche": "Baby & Parenting",
+  "passe": "C31 resserrer Bébé × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h31) p1",
+  "tt": {
+   "ads": 10,
+   "fiches": 1,
+   "creation": "2026-09-03",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    3,
+    3,
+    5,
+    11,
+    13,
+    9,
+    12,
+    12,
+    10,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 916,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:31:51+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "maternel.com.tr",
+  "produit": "Gizli Fermuarlı Emzirme Üstü - Geniş Kalıp",
+  "fiche": "https://maternel.com.tr/products/gizli-fermuarli-emzirme-ustu",
+  "prix": 1150,
+  "devise": "TRY",
+  "niche": "Baby & Parenting",
+  "passe": "C31 resserrer Bébé × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h31) p1",
+  "tt": {
+   "ads": 21,
+   "fiches": 36,
+   "creation": "2026-09-14",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    2,
+    3,
+    4,
+    8,
+    9,
+    19
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 917,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:31:51+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "letterbee.co",
+  "produit": "Personalized Pillow",
+  "fiche": "https://letterbee.co/products/personalized-pillow",
+  "prix": 38.5,
+  "devise": "USD",
+  "niche": "Baby & Parenting",
+  "passe": "C31 resserrer Bébé × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h31) p1",
+  "tt": {
+   "ads": 12,
+   "fiches": 1,
+   "creation": "2026-08-28",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    3,
+    3,
+    6,
+    11,
+    12,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 918,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:31:51+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "arrullokids.com",
+  "produit": "Arrullo™ Almohada cómoda, segura y resistente",
+  "fiche": "https://arrullokids.com/products/arrullo",
+  "prix": 39.95,
+  "devise": "USD",
+  "niche": "Baby & Parenting",
+  "passe": "C31 resserrer Bébé × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h31) p1",
+  "tt": {
+   "ads": 14,
+   "fiches": 2,
+   "creation": "2026-09-09",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    5,
+    9,
+    11,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 919,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:31:51+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mossibaby.com",
+  "produit": "first birthday",
+  "fiche": "https://mossibaby.com/products/first-birthday",
+  "prix": 38,
+  "devise": "USD",
+  "niche": "Baby & Parenting",
+  "passe": "C31 resserrer Bébé × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h31) p1",
+  "tt": {
+   "ads": 21,
+   "fiches": 456,
+   "creation": "2026-09-01",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    11,
+    16,
+    20
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 920,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:31:51+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "segora.store",
+  "produit": "Veloura™ Pestañas Magnéticas (Naturales)",
+  "fiche": "https://segora.store/products/veloura",
+  "prix": 349,
+  "devise": "MXN",
+  "niche": "Baby & Parenting",
+  "passe": "C31 resserrer Bébé × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h31) p1",
+  "tt": {
+   "ads": 23,
+   "fiches": 1,
+   "creation": "2026-09-14",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    3,
+    3,
+    8,
+    8,
+    12,
+    13,
+    18,
+    22
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 921,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:31:51+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "joeypod.com",
+  "produit": "Joeypod Toddler Carrier",
+  "fiche": "https://joeypod.com/products/joeypod",
+  "prix": 74.95,
+  "devise": "NZD",
+  "niche": "Baby & Parenting",
+  "passe": "C31 resserrer Bébé × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h31) p1",
+  "tt": {
+   "ads": 15,
+   "fiches": 2,
+   "creation": "2026-10-09",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    12,
+    38,
+    50,
+    5,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 922,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:31:51+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "bubandbloom.store",
+  "produit": "Bub & Bloom Squishy Dumpling Advent Calendar",
+  "fiche": "https://bubandbloom.store/products/bub-bloom-squishy-dumpling-advent-calendar",
+  "prix": 59,
+  "devise": "NZD",
+  "niche": "Baby & Parenting",
+  "passe": "C31 resserrer Bébé × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h31) p1",
+  "tt": {
+   "ads": 10,
+   "fiches": 12,
+   "creation": "2026-10-21",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    4,
+    1,
+    1,
+    5
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 923,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:31:51+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "littlesnugco.store",
+  "produit": "LittleSnug Fleece",
+  "fiche": "https://littlesnugco.store/products/baby-carrier-hoodie",
+  "prix": 49.99,
+  "devise": "GBP",
+  "niche": "Baby & Parenting",
+  "passe": "C31 resserrer Bébé × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h31) p1",
+  "tt": {
+   "ads": 10,
+   "fiches": 4,
+   "creation": "2026-10-04",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    22,
+    3,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 924,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:31:51+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "deogoods.com",
+  "produit": "Solar Rechargeable LED Flood Light",
+  "fiche": "https://deogoods.com/products/solar-emergency-light",
+  "prix": 59.99,
+  "devise": "USD",
+  "niche": "Baby & Parenting",
+  "passe": "C31 resserrer Bébé × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h31) p1",
+  "tt": {
+   "ads": 10,
+   "fiches": 14,
+   "creation": "2026-09-18",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    5,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 925,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:31:51+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "pantsy.nl",
+  "produit": "Pantsy oefenbroekje",
+  "fiche": "https://pantsy.nl/products/pantsy-oefenbroekje",
+  "prix": 19.95,
+  "devise": "EUR",
+  "niche": "Baby & Parenting",
+  "passe": "C31 resserrer Bébé × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h31) p1",
+  "tt": {
+   "ads": 14,
+   "fiches": 4,
+   "creation": "2026-09-07",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    5,
+    4,
+    3,
+    9,
+    8,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 926,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:31:51+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "serebien.com",
+  "produit": "3D Kelebek Desenli 5 Parça Lastikli Çarşaflı, Çocuk Odası Pamuklu Tek Kişilik Pembe Nevresim Takımı",
+  "fiche": "https://serebien.com/products/3d-kelebek-desenli-5-parca-lastikli-carsafli-cocuk-odasi-pamuklu-tek-kisilik-pembe-nevresim-takimi",
+  "prix": 3790,
+  "devise": "TRY",
+  "niche": "Baby & Parenting",
+  "passe": "C31 resserrer Bébé × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h31) p1",
+  "tt": {
+   "ads": 29,
+   "fiches": 377,
+   "creation": "2026-09-22",
+   "w1": "2026-07-06",
+   "visites": 533,
+   "courbe": [
+    3,
+    3,
+    4,
+    9,
+    14,
+    17,
+    22,
+    22,
+    22,
+    22,
+    22,
+    28,
+    28,
+    28,
+    31,
+    24,
+    22,
+    26,
+    29
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 927,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:31:51+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mundopetit.cl",
+  "produit": "CHUPETE ULTRA LIGERO STAYPUT 4X 0-6 M BOY",
+  "fiche": "https://mundopetit.cl/products/chupete-ultra-ligero-stayput-4x-0-6-m-boy",
+  "prix": 16990,
+  "devise": "CLP",
+  "niche": "Baby & Parenting",
+  "passe": "C31 resserrer Bébé × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h31) p1",
+  "tt": {
+   "ads": 10,
+   "fiches": 170,
+   "creation": "2026-08-24",
+   "w1": "2026-11-02",
+   "visites": 766,
+   "courbe": [
+    8,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 928,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:31:51+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "joker.com.tr",
+  "produit": "Doona i Bebek Arabasına Dönüşen Tekerlekli Gr 0 i-Size Ana Kucağı Oto Koltuğu - Nitro Black",
+  "fiche": "https://joker.com.tr/products/doona-i-bebek-arabasina-donusen-tekerlekli-gr-0-i-size-ana-kucagi-oto-koltugu-nitro-black",
+  "prix": 25795.7,
+  "devise": "TRY",
+  "niche": "Baby & Parenting",
+  "passe": "C31 resserrer Bébé × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h31) p1",
+  "tt": {
+   "ads": 22,
+   "fiches": 854,
+   "creation": "2026-09-14",
+   "w1": "2026-11-02",
+   "visites": 3431,
+   "courbe": [
+    17,
+    22
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 929,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:31:51+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "molwayus.com",
+  "produit": "MOLWAY Wood Grain Bedside Bassinet Crib",
+  "fiche": "https://molwayus.com/products/molway-3-in-1-y-shaped-baby-bassinet",
+  "prix": 119.99,
+  "devise": "USD",
+  "niche": "Baby & Parenting",
+  "passe": "C31 resserrer Bébé × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h31) p1",
+  "tt": {
+   "ads": 14,
+   "fiches": 14,
+   "creation": "2026-09-29",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    3,
+    7
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 930,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:31:51+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "oyunorastore.com",
+  "produit": "Pembe Sevimli Piyanolu Sesli Işıklı Aynalı Oyun Halısı Bebek Yenidoğan",
+  "fiche": "https://oyunorastore.com/products/pembe-sevimli-piyanolu-sesli-isikli-aynali-oyun-halisi-bebek-yenidogan",
+  "prix": 740,
+  "devise": "TRY",
+  "niche": "Baby & Parenting",
+  "passe": "C31 resserrer Bébé × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h31) p1",
+  "tt": {
+   "ads": 15,
+   "fiches": 55,
+   "creation": "2026-09-04",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    1,
+    4,
+    6,
+    13,
+    16,
+    14,
+    3,
+    12,
+    15
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 931,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:31:51+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lunebi.store",
+  "produit": "Lunebi Komfort-Babybadewanne",
+  "fiche": "https://lunebi.store/products/zusammenklappbare-babybadewanne-fur-neugeborene-mit-thermometer-und-1-weichem-schwimmendem-kissen-tragbare-reisebadewanne-mit-abflussloch-babywannen",
+  "prix": 54.99,
+  "devise": "EUR",
+  "niche": "Baby & Parenting",
+  "passe": "C31 resserrer Bébé × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h31) p1",
+  "tt": {
+   "ads": 10,
+   "fiches": 4,
+   "creation": "2026-09-17",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    3,
+    12,
+    12,
+    12,
+    8,
+    8,
+    10,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 932,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:31:51+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mamatone.care",
+  "produit": "Coffret Essentiels Bébé",
+  "fiche": "https://mamatone.care/products/coffret",
+  "prix": 3300,
+  "devise": "DZD",
+  "niche": "Baby & Parenting",
+  "passe": "C31 resserrer Bébé × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h31) p1",
+  "tt": {
+   "ads": 14,
+   "fiches": 4,
+   "creation": "2026-09-06",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    4,
+    18
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 933,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:31:51+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "smileatbaby.it",
+  "produit": "Biscotti biologici di farro e frutta",
+  "fiche": "https://smileatbaby.it/products/biscotti-biologici-bambini-farro-frutta",
+  "prix": 3.99,
+  "devise": "EUR",
+  "niche": "Baby & Parenting",
+  "passe": "C31 resserrer Bébé × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h31) p1",
+  "tt": {
+   "ads": 13,
+   "fiches": 21,
+   "creation": "2026-09-09",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    5,
+    11,
+    14
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 934,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:31:51+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "avelo.shop",
+  "produit": "Glow Buddy – Star Projector Night Light Plush",
+  "fiche": "https://avelo.shop/products/glow-buddy",
+  "prix": 39.99,
+  "devise": "USD",
+  "niche": "Baby & Parenting",
+  "passe": "C31 resserrer Bébé × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h31) p1",
+  "tt": {
+   "ads": 12,
+   "fiches": 12,
+   "creation": "2026-10-01",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    8,
+    4,
+    1,
+    3,
+    2,
+    1,
+    4
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 935,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:31:51+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kidnate.com",
+  "produit": "Water Coloring Book",
+  "fiche": "https://kidnate.com/products/water-coloring-book",
+  "prix": 19.98,
+  "devise": "USD",
+  "niche": "Baby & Parenting",
+  "passe": "C31 resserrer Bébé × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h31) p1",
+  "tt": {
+   "ads": 21,
+   "fiches": 1,
+   "creation": "2026-09-15",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    7,
+    10,
+    15,
+    19,
+    19,
+    18,
+    17,
+    21
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 936,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:31:51+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "uczesieprzezzabawe.shop",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Baby & Parenting",
+  "passe": "C31 resserrer Bébé × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h31) p1",
+  "tt": {
+   "ads": 22,
+   "fiches": null,
+   "creation": "2026-10-20",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    15,
+    17
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 937,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:31:51+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "babino.hu",
+  "produit": "Babino Thermo",
+  "fiche": "https://babino.hu/products/babino-thermo",
+  "prix": 9990,
+  "devise": "HUF",
+  "niche": "Baby & Parenting",
+  "passe": "C31 resserrer Bébé × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h31) p1",
+  "tt": {
+   "ads": 17,
+   "fiches": 21,
+   "creation": "2026-08-25",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    5,
+    1,
+    4,
+    6,
+    15,
+    17,
+    18,
+    19,
+    14,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 938,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:31:51+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "minikhatira.myshopify.com",
+  "produit": "NerdMiner V2 – Bitcoin Solo Lottery Miner | 2.8'' Renkli Ekran + Akrilik Kasa",
+  "fiche": "https://minikhatira.myshopify.com/products/nerdminer-v2-bitcoin-solo-lottery-miner-2-8-renkli-ekran-akrilik-kasa",
+  "prix": 2750,
+  "devise": "TRY",
+  "niche": "Baby & Parenting",
+  "passe": "C31 resserrer Bébé × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h31) p1",
+  "tt": {
+   "ads": 11,
+   "fiches": 3,
+   "creation": "2026-09-08",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    20,
+    26,
+    31,
+    43,
+    37,
+    35,
+    21,
+    17,
+    17,
+    9
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 939,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:31:51+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "littlelayerstudio.com",
+  "produit": "Personalised 3D Bubble Letters",
+  "fiche": "https://littlelayerstudio.com/products/personalised-3d-bubble-letters",
+  "prix": 6,
+  "devise": "NZD",
+  "niche": "Baby & Parenting",
+  "passe": "C31 resserrer Bébé × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h31) p1",
+  "tt": {
+   "ads": 16,
+   "fiches": 25,
+   "creation": "2026-09-21",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    5,
+    3,
+    6,
+    12,
+    14
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 940,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:31:51+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "allroomgalaksi.myshopify.com",
+  "produit": "USB GALAKSİ PROJEKTÖRÜ ve GECE LAMBASI 12 KASET",
+  "fiche": "https://allroomgalaksi.myshopify.com/products/usb-galaksi-projektoru-ve-gece-lambasi",
+  "prix": 1799,
+  "devise": "TRY",
+  "niche": "Baby & Parenting",
+  "passe": "C31 resserrer Bébé × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h31) p1",
+  "tt": {
+   "ads": 18,
+   "fiches": 1,
+   "creation": "2026-08-28",
+   "w1": "2026-08-24",
+   "visites": 0,
+   "courbe": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    8,
+    13,
+    15,
+    15,
+    16,
+    18
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 941,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:31:51+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "us.getpalu.com",
+  "produit": "PALU Fitted Sheet",
+  "fiche": "https://us.getpalu.com/products/palu-fitted-sheet",
+  "prix": 79,
+  "devise": "USD",
+  "niche": "Baby & Parenting",
+  "passe": "C31 resserrer Bébé × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h31) p1",
+  "tt": {
+   "ads": 10,
+   "fiches": 18,
+   "creation": "2026-09-17",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    7,
+    9,
+    15,
+    13,
+    20,
+    17,
+    11,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 942,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:31:51+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
