@@ -2,7 +2,7 @@
  "url": "https://www.temu.com/fr-en/-set-of-2-scandinavian--stools-height-70-cm-with-wooden-legs-and-steel-footrest-white-g-603735682040120.html",
  "goodsId": 603735682040120,
  "name": "HOMCOM Lot de 2 tabourets de bar style scandinave hauteur 70 cm avec pieds en bois et repose-pieds en acier - blanc",
- "price": "88,31€",
+ "price": "89,90€",
  "sold": "73 ventes",
  "gallery": [
   "https://img-eu.kwcdn.com/local-goods-img/4bf9d9ea/755ec40a-c9d4-49b2-862f-1303da225425/37e6bd9aaca7960f3000562fd57a36ac.jpeg",
@@ -156,10 +156,58 @@
  "sku": [
   {
    "spec": "Couleur:Blanc",
-   "price": "88,31€",
+   "price": "89,90€",
    "stock": 13
   }
  ],
- "review": {},
- "reviews": []
+ "review": {
+  "num": 16,
+  "score": 4.9,
+  "boutique_num": 62516,
+  "boutique_score": 4.6
+ },
+ "reviews": [
+  {
+   "score": 5,
+   "texte": "Très bon produit rapport qualité prix",
+   "nom": "64*00",
+   "date": "le 22 juil. 2025",
+   "variante": "Blanc",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/2079f62a4e/88e38026-dca8-434e-97b0-6e2a13261415_675x1200.jpeg"
+   ],
+   "goodsId": "603735682040120"
+  },
+  {
+   "score": 5,
+   "texte": "Très bien et beau",
+   "nom": "sa*ey",
+   "date": "le 8 sept. 2025",
+   "variante": "Blanc",
+   "photos": [],
+   "goodsId": "603735682040120"
+  },
+  {
+   "score": 5,
+   "texte": "Super !!!",
+   "nom": "sy***de",
+   "date": "le 29 mai 2026",
+   "variante": "Blanc",
+   "photos": [],
+   "goodsId": "603735682040120"
+  },
+  {
+   "score": 5,
+   "texte": "Encanta con lo recibido. Buenos taburetes. Cómodos, bien empaquetado, fáciles de montar y estéticamente me han encantado.",
+   "nom": "mi**er",
+   "date": "le 5 juin 2025",
+   "variante": "Blanc",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/20237f4610/94c260a6-47ea-4c4f-b14a-81b3d8e23972.jpeg",
+    "https://rewimg-eu.kwcdn.com/review-image/20237f4610/28c502dc-7fc5-48b1-9a33-e9a5e89a957d.jpeg",
+    "https://rewimg-eu.kwcdn.com/review-image/20237f4610/252a42d6-f247-4782-8b32-aa8d96b2c055.jpeg"
+   ],
+   "goodsId": "603468320352381"
+  }
+ ]
 }
