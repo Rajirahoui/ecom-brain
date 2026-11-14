@@ -1,66 +1,68 @@
 ---
-seo_titre: "Tabouret de bar pliant, petit espace | Le Tabouret de Bar"
-seo_description: "Gagnez de la place avec un tabouret de bar pliant : bambou, résine noire ou effet rotin, avec ou sans dossier, pour la cuisine comme le balcon."
-intro: "Le **tabouret de bar pliant** se sort pour l'apéritif et **se range à plat** derrière une porte. Bambou, résine noire, effet rotin ou simili bleu, avec ou sans dossier : pour la cuisine comme pour le balcon."
+seo_titre: "Tabouret de bar pliant gain de place | Le Tabouret de Bar"
+seo_description: "Gagnez de la place avec un tabouret de bar pliant : bambou, résine noire à haut dossier, effet rotin ou simili bleu, de 60 à 80 cm d'assise."
+intro: "Le **tabouret de bar pliant** sort quand on reçoit et disparaît derrière une porte le reste du temps. Bambou, résine noire, effet rotin ou simili bleu, de 60 à 80 cm : le **siège d'appoint** qui ne prend pas de place."
 bouton: "Tout savoir sur le tabouret de bar pliant"
 ---
 
-## Le tabouret de bar pliant, des places d'appoint en un geste
+## Le tabouret de bar pliant, des places en plus sans encombrer
 
-Dans un studio, sur un balcon ou autour d'un îlot déjà complet, le tabouret de bar pliant ajoute des places d'appoint sans encombrer. Un **mécanisme de pliage** simple, des pieds qui se replient contre l'assise, et le tabouret tient dans quelques centimètres : contre un mur, dans un placard, derrière une porte. C'est le **gain de place** à l'état pur, pour recevoir à six quand on vit à deux.
+Dans un **studio** ou une petite cuisine, chaque tabouret à demeure mange un bout de passage. Le tabouret de bar pliant renverse le calcul : il vit plié, se range à plat et ne s'ouvre que pour servir. Le soir où l'on reçoit, l'îlot passe de deux à six places en une minute. C'est le **gain de place** le plus simple qui soit, sans rien sacrifier les jours ordinaires.
 
-Nos modèles couvrent les deux hauteurs. Pour un plan de 85 à 90 cm : bambou à 61 cm, simili cuir bleu à dossier ovale à 62 cm, panneau noir façon bois à 60 cm. Pour un bar de 105 à 110 cm : résine noire ou effet rotin à 80 cm, résine noire à haut dossier à 77 cm, tous donnés pour l'intérieur et l'extérieur.
+## Comment se plie un tabouret de bar pliant ?
 
-## Les matières d'un tabouret de bar pliant
+Presque tous reposent sur le même principe : deux cadres articulés qui se croisent et se referment l'un contre l'autre.
 
-Un pliant se manipule souvent : sa matière doit être légère, solide et facile à essuyer. Elle décide aussi s'il pourra rester dehors ou non. Trois familles se partagent nos modèles.
+### Le tabouret de bar pliant à croisillon
 
-### Tabouret de bar pliant en résine
+Ses **pieds en croisillon** forment un X une fois ouverts, ce qui élargit l'appui au sol.
 
-La **résine** ne craint ni la pluie ni le soleil : c'est la matière des pliants qui vivent dedans comme dehors.
+#### Tabouret de bar pliant sans dossier
 
-#### Tabouret de bar pliant en résine effet rotin
+Résine noire texturée ou effet rotin marron à 80 cm, bambou à 61 cm : l'assise se rabat entre les pieds. L'effet rotin ne pèse que 2,4 kg et tient en 5 cm d'épaisseur une fois plié.
 
-L'aspect du rotin tressé, la tenue d'un plastique : il se rince au jet après un été sur la terrasse.
+#### Tabouret de bar pliant avec dossier
 
-#### Tabouret de bar pliant en résine noire
+Panneau noir veiné façon bois à 60 cm, simili bleu rembourré à 62 cm, ou résine noire à haut dossier à 77 cm : le dossier se replie avec le reste.
 
-Texturée, avec une poignée découpée, elle se porte d'une main et ne marque pas les doigts.
+### Le verrouillage d'un tabouret de bar pliant
 
-### Tabouret de bar pliant en bambou ou en simili
+Ouvert, il ne doit plus pouvoir se refermer sous le poids. Sur notre pliant noir de 80 cm, une **goupille de sécurité** bloque le mécanisme de pliage.
 
-Pour l'intérieur, le **bambou** apporte une note naturelle et légère, le simili cuir bleu une assise rembourrée pour les repas.
+## Un tabouret de bar pliant est-il vraiment stable ?
 
-## Quelle hauteur pour un tabouret de bar pliant ?
+C'est la question qu'on se pose avant d'acheter, et la réponse tient au croisillon. Plus il s'écarte, plus la **stabilité** est grande. Nos pliants annoncent 120 à 150 kg selon le fabricant ; le haut dossier noir monte à 150 kg. Des **embouts caoutchoutés** sous les pieds empêchent le tabouret de glisser sur un carrelage lisse.
 
-La même règle que pour un tabouret fixe : 25 à 30 cm entre l'assise et le dessus du plan. Mesurez donc la table ou le bar où il servira le plus souvent. Un pliant trop haut se remarque vite : les genoux butent sous le plan et les pieds cherchent un appui. Vérifiez aussi la **stabilité** une fois déplié : un **verrouillage** franc des pieds et un écartement large évitent le basculement.
+## Un tabouret de bar pliant pour le balcon ou la terrasse
 
-## Un tabouret de bar pliant peut-il servir de marchepied ?
+Nos modèles noirs de 77 et 80 cm et notre effet rotin marron sont prévus pour l'**intérieur et l'extérieur**. Ils accompagnent une table haute de 105 à 110 cm sur un **balcon**, puis rentrent à l'abri dès que la pluie menace. Un coup de chiffon suffit à les sécher.
 
-Mieux vaut l'éviter. Un tabouret de bar pliant est conçu pour qu'on s'y assoie, pas pour qu'on s'y tienne debout : la charge se concentre alors au centre, et le mécanisme n'est pas fait pour cela. Pour atteindre un placard haut, un vrai **marchepied**, plus bas et plus large, reste plus sûr. Votre tabouret, lui, se range facilement après le dîner.
+## Où ranger un tabouret de bar pliant entre deux dîners ?
 
-Pour une hauteur qui s'adapte, voyez nos [tabourets de bar réglables](/collections/tabouret-de-bar-reglable) ; avec un vrai dossier, nos [chaises de bar pliantes](/collections/chaise-de-bar-pliante).
+**Derrière une porte**, dans un placard à balais, sous un lit ou contre un mur. Notre simili bleu, vendu par quatre, ne fait plus que 3,5 cm d'épaisseur plié. Un **crochet mural** solide permet aussi d'en suspendre un ou deux, assise contre le mur.
+
+Pour régler la hauteur au lieu de plier, voyez nos [tabourets de bar réglables](/collections/tabouret-de-bar-reglable) ; pour dehors, nos [tabourets de bar d'extérieur](/collections/tabouret-de-bar-exterieur).
 
 <!-- faq -->
 
 ## Vos questions sur le tabouret de bar pliant
 
-### Un tabouret de bar pliant est-il stable ?
+### Peut-on monter debout sur un tabouret de bar pliant ?
 
-Oui, une fois déplié et verrouillé : les pieds s'écartent et se bloquent. Posez-le sur un sol plat et vérifiez le verrouillage avant de vous asseoir.
+Non. Il est conçu pour s'asseoir : debout sur l'assise, le poids se décale et le croisillon peut basculer. Prenez un vrai **marchepied**.
 
-### Quelle hauteur de table pour un tabouret de bar pliant de 80 cm ?
+### Un tabouret de bar pliant convient-il pour tous les jours ?
 
-Une table ou un comptoir de 105 à 110 cm. Pour un plan de 90 cm, prenez plutôt un pliant de 60 à 62 cm d'assise.
+Oui, si l'on accepte une assise plus ferme. Une **galette** posée dessus le rend confortable pour un repas ; elle se retire au moment de le plier.
 
-### Un tabouret de bar pliant peut-il aller sur un balcon ?
+### Combien de tabourets de bar pliants pour recevoir à six ?
 
-Oui, c'est l'un de ses usages favoris : il se déplie pour l'apéritif et se range ensuite contre un mur. Choisissez un modèle en résine s'il reste dehors.
+Comptez 60 cm de plan par personne : un îlot de 180 cm reçoit trois personnes par côté. Des pliants vendus par deux ou par quatre complètent les places fixes.
 
-### Comment plier un tabouret de bar pliant sans se pincer ?
+### Un tabouret de bar pliant raye-t-il le parquet ?
 
-Tenez-le par la poignée ou par l'assise, jamais par les articulations. Repliez les pieds d'un geste continu, sans glisser les doigts entre les barres.
+Pas avec des embouts en bon état. Vérifiez-les de temps en temps : un embout perdu laisse le tube d'acier à nu contre le sol.
 
-### Combien de tabourets de bar pliants prévoir pour recevoir ?
+### Un tabouret de bar pliant grince en s'ouvrant, que faire ?
 
-Autant que de places d'appoint dont vous avez besoin : deux suffisent souvent, en plus des sièges du quotidien. Nos modèles se vendent par deux ou par quatre.
+Une goutte de **lubrifiant au silicone** sur les axes d'articulation, puis quelques ouvertures pour le répartir. Resserrez ensuite les vis des charnières.

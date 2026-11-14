@@ -1,64 +1,68 @@
 ---
 seo_titre: "Tabouret de bar avec accoudoirs | Le Tabouret de Bar"
-seo_description: "Calez-vous dans un tabouret de bar avec accoudoirs : velours matelassé, simili gris chromé, pivotant ou fixe, et même un modèle d'extérieur en résine."
-intro: "Le **tabouret de bar avec accoudoirs** offre l'**appui des bras** d'un fauteuil à la hauteur d'un comptoir. Velours matelassé, simili gris sur pied chromé, pivotant ou fixe, jusqu'à la résine pour la terrasse."
+seo_description: "Posez les bras avec un tabouret de bar avec accoudoirs : fauteuil de bar en velours, tissu bouclé, simili ou résine, fixe, réglable ou pivotant."
+intro: "Le **tabouret de bar avec accoudoirs** a tout d'un **fauteuil de bar** : on y pose les bras, on s'y cale pour la soirée. Velours, tissu bouclé, simili ou résine, de 53 à 84 cm, fixe ou réglable."
 bouton: "Tout savoir sur le tabouret de bar avec accoudoirs"
 ---
 
-## Le tabouret de bar avec accoudoirs, un fauteuil de bar
+## Le tabouret de bar avec accoudoirs, un fauteuil à hauteur d'îlot
 
-Avec des accoudoirs, le tabouret haut devient un **fauteuil de bar** : on y pose les avant-bras, on s'y cale pour un **confort de repas** proche de celui de la table, et l'on prend appui pour se relever sans effort. Les seniors l'apprécient pour cette raison. Ajoutez un rembourrage généreux et une **assise enveloppante**, et vous obtenez le siège le plus cocooning de la cuisine, dossier compris.
+Le tabouret classique sert à s'asseoir ; le tabouret de bar avec accoudoirs sert à s'installer. L'**appui des bras** relâche les épaules, le dossier qui se prolonge sur les flancs enveloppe le corps. C'est l'esprit **cocooning** appliqué à la cuisine : on y prend l'apéritif, on y reste pour le dîner, on y finit la soirée.
 
-## Les modèles de tabouret de bar avec accoudoirs
+## Fixe ou réglable : le tabouret de bar avec accoudoirs selon votre plan
 
-Les accoudoirs se retrouvent sur des tabourets de toutes hauteurs, du modèle de cuisine au tabouret de comptoir. La hauteur de votre plan guide le choix, puis la matière fait le reste.
+La hauteur se choisit avant la matière.
 
-### Tabouret de bar avec accoudoirs pour un îlot de 90 cm
+### Tabouret de bar avec accoudoirs à hauteur fixe
 
-Entre 60 et 67,5 cm d'assise, ils servent un plan de 85 à 97 cm.
+Sans vérin, l'assise ne bouge pas et le dossier garde sa ligne.
 
-#### Tabouret de bar avec accoudoirs en velours
+#### Tabouret de bar avec accoudoirs pour un îlot de 90 cm
 
-Terracotta, gris ou beige à 65 cm, ou noir matelassé à 60 cm : le velours rend l'accoudoir doux au toucher.
+Velours noir matelassé à 60 cm, velours à **demi-accoudoirs** à 65 cm, tissu bouclé crème à 67,5 cm : pour un plan de 85 à 97 cm.
 
-#### Tabouret de bar avec accoudoirs en bouclette
+#### Tabouret de bar avec accoudoirs pour un bar haut
 
-La **bouclette crème** aux accoudoirs dorés, sur pieds en bois, à 67,5 cm, joue la carte du petit fauteuil scandinave.
+L'effet rotin à coussin noir s'assoit à 75 cm, le tissu gris sur hêtre à 80 cm : de quoi servir un **bar haut** de 100 à 109 cm.
 
-### Tabouret de bar avec accoudoirs pour un comptoir
+### Tabouret de bar avec accoudoirs réglable
 
-À 75 et 80 cm, l'**effet rotin** à coussin noir et le tissu gris sur pieds en bois servent un plan de 100 à 109 cm ; les modèles réglables couvrent toutes les hauteurs.
+Velours matelassé pivotant de 53 à 73 cm, simili gris de 55 à 76 cm, tissu bleu canard capitonné de 58 à 83 cm, velours gris foncé de 63 à 84 cm : un **vérin à gaz** suit chaque plan.
 
-## Un tabouret de bar à accoudoirs est-il plus sûr pour les enfants ?
+## Accoudoirs et largeur : la place d'un tabouret de bar avec accoudoirs
 
-Oui, à condition de rester stable. Les accoudoirs empêchent un enfant de glisser sur le côté et lui donnent une prise pour monter et descendre ; c'est souvent ce que cherchent les parents. Vérifiez aussi la **stabilité** du piètement : une embase large ou quatre pieds écartés, et une assise qui ne pivote pas trop librement pour les plus petits. Restez à côté tant qu'il ne monte pas seul.
+Les accoudoirs ajoutent de la **largeur** : 51 cm sur nos modèles pivotants, 54,7 cm sur le tissu bouclé crème. Autour d'un îlot, comptez **65 cm par place** au lieu de 60. Un îlot de 240 cm reçoit ainsi trois fauteuils de bar à l'aise, ou quatre en se serrant.
 
-## Quelle est la largeur d'un tabouret de bar à accoudoirs ?
+## Se relever d'un tabouret de bar avec accoudoirs
 
-Comptez quelques centimètres de plus qu'un modèle sans accoudoirs : 51 cm accoudoirs compris sur nos modèles pivotants. Prévoyez donc 60 à 65 cm de largeur par place autour de l'îlot. Les **accoudoirs bas** se glissent plus facilement sous un plan de travail. Pour la terrasse, notre modèle d'extérieur en résine grise reprend le fauteuil Adirondack, dessiné en 1903 dans l'État de New York : dossier à lattes et accoudoirs.
+S'asseoir sur un siège haut demande un appui ; s'en relever, encore plus. Les accoudoirs offrent la prise qui manque : on pousse sur les bras, on pose un pied, on descend. Pour les **seniors**, choisissez une assise de 60 à 65 cm devant un plan de 85 à 95 cm, ou un modèle réglable descendu bas. Il devient plus facile de **se relever** sans aide.
 
-Pour glisser sous le plan, voyez nos [tabourets de bar sans dossier](/collections/tabouret-de-bar-sans-dossier).
+## Un tabouret de bar avec accoudoirs pour le jardin
+
+Notre modèle en **résine** grise, inspiré du fauteuil Adirondack, porte des **accoudoirs larges** et plats où l'on pose un verre. Son assise inclinée, à 62 cm à l'avant, se met devant une table haute de 85 à 90 cm. Avec ses 18,5 kg, il reste en place même par vent fort.
+
+Pour un siège plus compact, voyez nos [tabourets de bar sans dossier](/collections/tabouret-de-bar-sans-dossier) ; pour les chaises, nos [chaises de bar avec accoudoirs](/collections/chaise-de-bar-avec-accoudoir).
 
 <!-- faq -->
 
 ## Vos questions sur le tabouret de bar avec accoudoirs
 
-### Un tabouret de bar avec accoudoirs convient-il aux seniors ?
+### Les accoudoirs d'un tabouret de bar avec accoudoirs gênent-ils pour manger ?
 
-Oui : les accoudoirs servent d'appui pour s'asseoir et se relever d'un siège haut. Choisissez une assise de 60 à 65 cm, plus facile à atteindre qu'un tabouret de comptoir.
+Pas s'ils passent sous le plan ou s'arrêtent à sa hauteur : on avance l'assise jusqu'au bord. Mesurez le **dessous du plan** avant de choisir.
 
-### Un tabouret de bar avec accoudoirs existe-t-il en réglable ?
+### Un tabouret de bar avec accoudoirs convient-il à une personne corpulente ?
 
-Oui : en simili gris sur pied chromé, en velours gris foncé, en tissu bleu canard, et nos velours pivotants. Le vérin règle la hauteur, les accoudoirs restent en place.
+Regardez la largeur entre les accoudoirs et la charge annoncée : **150 kg** pour nos modèles pivotants, gris et bleu canard, selon le fabricant.
 
-### Un tabouret de bar avec accoudoirs est-il confortable pour travailler ?
+### Quel rembourrage pour un tabouret de bar avec accoudoirs ?
 
-Pour quelques heures à l'îlot, oui : on pose les avant-bras et les épaules se relâchent. Vérifiez que les accoudoirs ne butent pas contre le bord du plan.
+Une mousse dense, qui reprend sa forme après chaque repas. Notre tissu gris sur hêtre porte un **coussin épais** ; nos velours sont rembourrés jusqu'aux accoudoirs.
 
-### Comment entretenir un tabouret de bar avec accoudoirs en velours ?
+### Les accoudoirs d'un tabouret de bar avec accoudoirs s'usent-ils ?
 
-Brossez les accoudoirs dans le sens du poil : ce sont eux qui se lustrent en premier, sous les mains et les avant-bras. Tamponnez une tache sans frotter.
+Ce sont les zones les plus frottées. Le métal gainé de simili s'essuie ; le velours se brosse dans le sens du poil pour garder son aspect.
 
-### Quelle largeur prévoir pour quatre tabourets de bar avec accoudoirs ?
+### Tabouret de bar avec accoudoirs pivotant ou fixe ?
 
-Comptez 60 à 65 cm par place, soit 2,40 à 2,60 m pour quatre. En dessous, les accoudoirs se touchent et l'on ne s'assoit plus confortablement.
+Pivotant pour se tourner vers le salon sans bouger le siège ; fixe pour une silhouette plus stable et un îlot toujours aligné.

@@ -27,7 +27,7 @@
 ## Textes de la description
 
 
-## Avis clients (4 lus sur 247, note 4.7 ; boutique 4.8 sur 1082 avis)
+## Avis clients — 247 récupérés sur 247, 45 photos : voir avis.md
 
 - 5★ RIGGS (le 12 nov. 2025, Beige) : « PARFAIT ! GÉNIAL ! EXCELLENT … montage aisé, fonctionnement du vérin nickel, couleur conforme et l’assise est exactement t ce que je cherchais …LE CONFORT pour rester au bar des heures !!!!:))) livraison : emballage costaud, livraison rapide …je recommande sans hésiter ! »
 - 5★ Nathalie Leclercq (le 11 sept. 2026, Vert) : « parfait je recommande,ils sont facile à monté ils sont confortable et beau » [2 photo(s)]

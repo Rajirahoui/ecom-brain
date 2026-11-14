@@ -1,43 +1,47 @@
 ---
-seo_titre: "Tabouret de bar à dossier haut ou bas | Le Tabouret de Bar"
-seo_description: "Mangez à l'îlot bien calé : tabouret de bar avec dossier bas ajouré ou dossier haut enveloppant, en velours, tissu, simili, bois ou transparent."
-intro: "Le **tabouret de bar avec dossier** change tout dès que le **repas** dure : le dos se pose, les épaules se relâchent. Du dossier bas ajouré au dossier haut enveloppant, en velours, tissu, simili, bois ou transparent."
+seo_titre: "Tabouret de bar avec dossier, confort | Le Tabouret de Bar"
+seo_description: "Mangez à l'aise avec un tabouret de bar avec dossier : bas ou haut, enveloppant, canné ou ajouré, fixe ou réglable, de 53 à 85 cm d'assise."
+intro: "Le **tabouret de bar avec dossier** change un siège de passage en vraie place de repas : on s'appuie, on se détend, on reste. Dossier bas ou haut, **enveloppant**, canné ou ajouré, fixe ou réglable."
 bouton: "Tout savoir sur le tabouret de bar avec dossier"
 ---
 
-## Les tabourets de bar avec dossier sont-ils meilleurs ?
+## Pourquoi un tabouret de bar avec dossier pour les repas ?
 
-Pour les repas, oui. Sans dossier, le dos travaille en permanence pour rester droit, et l'on finit penché sur le plan ; avec un dossier, il se pose. Le **soutien du dos** joue surtout au niveau des reins : un **maintien lombaire**, même modeste, suffit à tenir un dîner. Il y a aussi la **sécurité des enfants**, qu'un dossier retient quand ils se tortillent. Pour un café au comptoir, en revanche, un tabouret sans dossier reste plus simple à glisser sous le plan.
+Sans appui, le dos se fatigue au bout d'une vingtaine de minutes : on se tasse, les épaules tombent, on finit accoudé au plan. Un tabouret de bar avec dossier offre ce **soutien du dos** qui manque aux modèles de comptoir. Un dossier qui épouse le creux des reins donne un **maintien lombaire** réel, celui qui permet de rester à table jusqu'au dessert.
 
-## Les formes de dossier d'un tabouret de bar avec dossier
+## Dossier bas ou dossier haut : choisir son tabouret de bar avec dossier
 
-Le dossier ne se résume pas à sa hauteur : sa forme change le confort et l'allure du tabouret. Deux grandes familles se distinguent, le dossier plein et le dossier ajouré.
+La hauteur du dossier change l'allure de l'îlot autant que le confort.
 
-### Tabouret de bar avec dossier plein
+### Le tabouret de bar avec dossier bas
 
-Rembourré ou en coque, il soutient tout le dos et invite à rester à table.
+Un **dossier bas** soutient le bas du dos sans masquer l'îlot, et passe plus facilement sous le plan.
 
-#### Tabouret de bar avec dossier rembourré
+#### Tabouret de bar avec dossier ajouré
 
-Velours, tissu ou simili, souvent **matelassé** : le plus confortable pour les longs repas.
+Losanges de plastique noir de 21,5 cm, simili anthracite ajouré de 25 cm : un **dossier ajouré** laisse passer le regard et allège la rangée.
 
-#### Tabouret de bar avec dossier en coque
+#### Tabouret de bar avec dossier en galette
 
-Moulée d'un seul tenant, la coque enveloppe le dos et les hanches, et s'essuie d'un geste.
+Une galette rembourrée en simili blanc, sur bois clair, cale les lombaires sans encombrer.
 
-### Tabouret de bar avec dossier ajouré ou tressé
+### Le tabouret de bar avec dossier haut
 
-Losanges, cannage, bandes de velours tressées ou **dossier pétale** : il laisse passer la lumière et allège la silhouette autour de l'îlot.
+Le **dossier haut** soutient jusqu'aux omoplates : 37 cm sur notre velours bleu, 120 cm de hauteur totale pour notre pliant noir à haut dossier.
 
-## Tabouret de bar avec dossier haut ou bas : lequel choisir ?
+## Le tabouret de bar avec dossier enveloppant
 
-Le **dossier bas**, de 21,5 à 26,5 cm de haut sur nos modèles, tient les reins et reste discret ; un dossier ajouré ou en losanges laisse passer le regard. Le **dossier haut**, de 30 à plus de 40 cm, monte vers les omoplates : c'est le confort des longues soirées, un dossier suffisamment haut pour reposer son dos. Les coques et les assises enveloppantes combinent les deux, en tenant aussi les côtés, avec un repose-pieds pour les jambes.
+Le dossier se courbe et prend les flancs : c'est l'**assise enveloppante** du velours bordeaux capitonné, du bleu canard surpiqué ou du tissu gris à accoudoirs. La **coque** moulée en est la version d'une seule pièce : coque blanche ou noire sur hêtre, rotin tressé en chevrons, plastique transparent.
 
-## Le dossier d'un tabouret de bar passe-t-il sous le plan de travail ?
+## Un tabouret de bar avec dossier passe-t-il sous le plan ?
 
-Rarement, et ce n'est pas un défaut. Sous un plan de 90 cm, il reste une vingtaine de centimètres entre l'assise et le dessous du plan, moins que la hauteur d'un dossier. Un dossier qui passe sous le plan est donc l'exception : le tabouret reste devant, dossier à hauteur du bord, et il faut prévoir 30 à 40 cm de dégagement derrière l'îlot. Pour tout ranger dessous, comparez la hauteur totale de la fiche au dessous de votre plan.
+L'assise, souvent ; le dossier, rarement en entier. Mesurez le dessous de votre plan et comparez-le à la **hauteur totale** du tabouret : si elle dépasse, le dossier restera au-dessus. Un dossier bas **passe sous le plan** en partie et dégage la circulation ; un dossier haut se laisse en place, contre l'îlot.
 
-Pour poser aussi les bras, voyez nos [tabourets de bar avec accoudoirs](/collections/tabouret-de-bar-avec-accoudoir) ; pour la version la plus confortable, nos [chaises de bar](/collections/chaise-de-bar).
+## Le tabouret de bar avec dossier et la sécurité des enfants
+
+Un enfant bouge, se retourne, se penche. Le dossier le retient et l'empêche de basculer en arrière : c'est la première règle de **sécurité des enfants** à l'îlot. Ajoutez un **repose-pieds bas**, à 20 cm environ, pour qu'il monte seul, et préférez quatre pieds écartés à un pied central qui tourne.
+
+Pour poser les bras, voyez nos [tabourets de bar avec accoudoirs](/collections/tabouret-de-bar-avec-accoudoir) ; pour la version la plus compacte, nos [tabourets de bar sans dossier](/collections/tabouret-de-bar-sans-dossier).
 
 <!-- faq -->
 
@@ -45,20 +49,20 @@ Pour poser aussi les bras, voyez nos [tabourets de bar avec accoudoirs](/collect
 
 ### Un tabouret de bar avec dossier prend-il plus de place ?
 
-En largeur, à peine : le dossier reste au-dessus du plan. En revanche, il ne se glisse pas entièrement dessous ; prévoyez 30 à 40 cm de passage derrière.
+En profondeur, un peu, surtout s'il ne passe pas sous le plan. Prévoyez **90 cm de passage** derrière les assises pour circuler sans se faufiler.
 
-### Un tabouret de bar avec dossier convient-il à un comptoir de 110 cm ?
+### Quelle hauteur de dossier pour un tabouret de bar avec dossier confortable ?
 
-Oui, s'il s'assoit à 75 à 80 cm, ou s'il est réglable jusqu'à cette hauteur. Le dossier rend alors le comptoir agréable, même pour un dîner.
+Entre 25 et 40 cm au-dessus de l'assise : assez pour caler le bas du dos. Au-delà, le dossier soutient les omoplates, ce qui plaît pour les longs dîners.
 
-### Comment recouvrir un tabouret de bar avec dossier ?
+### Un tabouret de bar avec dossier convient-il à un dos sensible ?
 
-Avec une housse extensible qui coiffe l'assise et le dossier, ou en retapissant chaque partie séparément. Pour le dossier, gardez l'ancien tissu comme gabarit.
+Un dossier qui épouse les reins et un **repose-pieds** bien placé soulagent les longues assises. Préférez une hauteur réglable pour garder les pieds à plat.
 
-### Un tabouret de bar avec dossier est-il plus stable ?
+### Peut-on ajouter un coussin à un tabouret de bar avec dossier ?
 
-Le dossier ne change pas la stabilité au sol, mais il évite de basculer en arrière quand on se cale. Un piètement large reste le premier critère.
+Oui, une galette à nouer sur l'assise ou un **coussin lombaire** calé contre le dossier. Choisissez-les lavables, la cuisine se charge du reste.
 
-### Quel tabouret de bar avec dossier pour un style scandinave ?
+### Tabouret de bar avec dossier fixe ou réglable ?
 
-Une coque claire sur pieds en bois, ou un dossier en cannage sur bois clair : lignes simples, matières naturelles et couleurs douces.
+Fixe si toute la famille a la même taille et le plan une hauteur standard ; réglable si les enfants grandissent ou si le plan sort des mesures courantes.

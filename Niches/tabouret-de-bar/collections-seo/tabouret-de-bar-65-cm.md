@@ -1,64 +1,68 @@
 ---
-seo_titre: "Tabouret de bar 65 cm, îlot de 90 cm | Le Tabouret de Bar"
-seo_description: "Choisissez un tabouret de bar de 65 cm pour un îlot ou un plan de travail de 90 à 95 cm : chenille, simili, transparent ou plastique, avec dossier."
-intro: "Le **tabouret de bar de 65 cm** est la bonne hauteur pour un **îlot standard** de 90 cm. Chenille terracotta, simili cognac, bois et simili blanc, transparent ou plastique ajouré : tous à dossier."
+seo_titre: "Tabouret de bar 65 cm pour plan de 90 | Le Tabouret de Bar"
+seo_description: "Trouvez votre tabouret de bar de 65 cm pour un plan de 90 à 95 cm : cannage, chenille, simili cognac, transparent ou plastique, avec dossier."
+intro: "Le **tabouret de bar de 65 cm** est taillé pour le **plan de travail à 90 cm**, le plus courant en cuisine. Cannage, chenille, simili cognac ou transparent : tous nos modèles à cette hauteur ont un dossier."
 bouton: "Tout savoir sur le tabouret de bar de 65 cm"
 ---
 
-## Quel tabouret de bar 65 cm pour un plan de travail de 90 cm ?
+## Le tabouret de bar de 65 cm, la hauteur snack
 
-La règle tient en une soustraction : il faut **25 à 30 cm sous le plan**, entre le dessus de l'assise et le dessus du plan. Pour un **plan de travail à 90 cm**, cela donne une assise de 60 à 65 cm ; à 95 cm, de 65 à 70 cm. Le tabouret de bar de 65 cm se place donc à **mi-hauteur**, entre la chaise de table et le tabouret de comptoir. Si vous êtes grand, visez 65 cm plutôt que 60 : vos genoux garderont leur place sous le plan.
+On l'appelle **hauteur snack** ou mi-hauteur : elle vient des comptoirs de restauration rapide, plus bas qu'un bar mais plus haut qu'une table. Le calcul est simple. Entre l'assise et le dessus du plan, il faut **25 à 30 cm sous le plan** pour glisser les genoux et garder les coudes à bonne hauteur. Un plan de 90 à 95 cm, celui d'un îlot standard, appelle donc 65 cm d'assise.
 
-## Les modèles de tabouret de bar de 65 cm
+## Tous nos tabourets de bar de 65 cm ont un dossier
 
-À 65 cm, tous nos modèles ont un dossier : c'est la hauteur des repas à l'îlot. Ils se distinguent surtout par leur matière, et par le soin qu'ils demandent au quotidien.
+À cette hauteur, on s'installe pour manger, pas pour un café debout : un dossier s'impose.
 
-### Tabouret de bar de 65 cm rembourré
+### Le tabouret de bar de 65 cm en matières naturelles
 
-Pour s'attarder à table, l'assise rembourrée fait la différence et garde le dos détendu.
+Le bois et le rotin donnent un îlot chaleureux.
 
-#### Tabouret de bar de 65 cm en velours à accoudoirs
+#### Tabouret de bar de 65 cm en cannage
 
-Terracotta, gris ou beige, notre velours à accoudoirs s'assoit à 65 cm, pour un plan de 90 à 95 cm.
+Un **dossier ovale** en cannage de rotin, une assise bouclée blanche, un piètement en bois clair : il vient de la maison de campagne.
 
-#### Tabouret de bar de 65 cm à assise bouclée
+#### Tabouret de bar de 65 cm en bois et simili blanc
 
-Bois clair, dossier en cannage et assise **bouclée blanche** : toute la douceur scandinave à hauteur d'îlot.
+Une galette rembourrée au dos, une assise en simili blanc et une **traverse en bois** qui sert de repose-pieds.
 
-### Tabouret de bar de 65 cm facile à vivre
+### Le tabouret de bar de 65 cm en matières modernes
 
-Le **plastique ajouré** à 64,5 cm et le transparent sur pieds noirs s'essuient d'un geste : parfaits avec des enfants.
+Le **plastique ajouré** en losanges sur pieds fuselés, le transparent sur métal noir, la chenille terracotta, le simili cognac capitonné à 66,5 cm ou le velours à demi-accoudoirs : chacun garde la même hauteur.
 
-## Un tabouret de bar de 65 cm convient-il à un bar ?
+## Le repose-pieds d'un tabouret de bar de 65 cm
 
-Non, pas à un vrai bar. Un comptoir de 105 à 110 cm demande 75 à 80 cm d'assise ; à 65 cm, on se retrouve le menton au niveau du plan et les coudes trop hauts. Le 65 cm est fait pour la cuisine : plan de travail, îlot standard, plan snack bas, dit aussi hauteur snack. Il a un autre atout, la sécurité des enfants, qui y montent sans escalader et posent les pieds sur le repose-pieds.
+À 65 cm, les pieds d'un adulte ne touchent pas le sol : sans appui, les jambes pendent et le dos se fatigue. Le **repose-pieds** se place donc bas. Nos traverses en bois sont à 19,5 et **22 cm du sol** ; les autres modèles portent un cadre en métal sur deux ou quatre côtés.
 
-## Où mesurer la hauteur d'un tabouret de bar de 65 cm ?
+## Combien de tabourets de bar de 65 cm autour d'un îlot ?
 
-Faites une mesure au sol, jusqu'au point le plus haut de l'assise, coussin compris : c'est la **hauteur d'assise réelle**, celle qui compte, pas la hauteur totale. Nos fiches donnent les deux, avec un plan conseillé de 90 à 95 cm et une **assise fixe**, sans vérin : la hauteur reste la même d'un jour à l'autre.
+Comptez **60 cm par place**. Un îlot de 120 cm reçoit deux tabourets, un îlot de 180 cm en reçoit trois, un îlot de 240 cm en reçoit quatre. Nos modèles en chenille terracotta et en velours à demi-accoudoirs se vendent en **lot de quatre**, de quoi habiller un grand îlot d'un coup.
 
-Avec un vrai dossier pour les repas, voyez nos [tabourets de bar avec dossier](/collections/tabouret-de-bar-avec-dossier) ; pour un plan de hauteur variable, nos [tabourets de bar réglables](/collections/tabouret-de-bar-reglable).
+## Mesurer avant de choisir un tabouret de bar de 65 cm
+
+Prenez une **mesure au sol** jusqu'au dessus de votre plan, puis retirez 25 à 30 cm. Comparez avec la **hauteur d'assise réelle** de la fiche, coussin compris, et non avec la hauteur totale, dossier compris. Un coussin épais s'écrase d'un ou deux centimètres sous le poids.
+
+Pour plus de modèles à dossier, voyez nos [tabourets de bar avec dossier](/collections/tabouret-de-bar-avec-dossier) ; pour les chaises, nos [chaises de bar de 65 cm](/collections/chaise-de-bar-65-cm).
 
 <!-- faq -->
 
 ## Vos questions sur le tabouret de bar de 65 cm
 
-### Un tabouret de bar de 65 cm est-il assez haut pour un îlot de 92 cm ?
+### Un tabouret de bar de 65 cm convient-il à un plan de 85 cm ?
 
-Oui : il reste 27 cm entre l'assise et le plan, en plein dans la fourchette de confort de 25 à 30 cm.
+Il ne reste que 20 cm sous le plan : les genoux touchent. Pour un plan de 85 cm, une **assise de 60 cm** est plus juste.
 
-### Un tabouret de bar de 65 cm convient-il à un bureau debout ?
+### Un tabouret de bar de 65 cm convient-il à un enfant de six ans ?
 
-Pour un bureau réglé autour de 90 cm, oui. Au-delà, un tabouret réglable suit mieux les changements de hauteur du plateau.
+Oui, avec un dossier et un **repose-pieds bas** pour grimper. Restez à côté les premières fois, le temps qu'il prenne ses repères.
 
-### Un tabouret de bar de 65 cm a-t-il un repose-pieds ?
+### Peut-on raccourcir un tabouret de bar de 65 cm ?
 
-Oui, nos modèles en ont un, sous forme de traverse, de cadre ou d'anneau. À cette hauteur, il tombe sous le pied de la plupart des adultes.
+Sur un piètement en bois, c'est possible en coupant les quatre pieds exactement de la même longueur. Sur du métal ou un pied central, non.
 
-### Un tabouret de bar de 65 cm convient-il à un plan snack ?
+### Un tabouret de bar de 65 ou de 66 cm : une différence ?
 
-Oui, si le plan snack est à hauteur de plan de travail, autour de 90 cm. Un plan snack surélevé à 105 cm demande plutôt 75 à 80 cm d'assise.
+Un centimètre ne se sent pas. Ce qui compte, c'est l'écart avec le plan, entre 25 et 30 cm, et la position du repose-pieds.
 
-### Un tabouret de bar de 65 cm se vend-il à l'unité ?
+### Quel tabouret de bar de 65 cm pour une cuisine noire ?
 
-La plupart de nos modèles de 65 cm se vendent par deux, certains par quatre, comme la chenille terracotta. Deux lots de deux habillent un îlot de quatre places.
+La **chenille terracotta** et le cannage sur bois clair ressortent le mieux. Le transparent sur pieds noirs, lui, se fond dans le décor.

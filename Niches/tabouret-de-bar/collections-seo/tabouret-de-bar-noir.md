@@ -1,64 +1,68 @@
 ---
-seo_titre: "Tabouret de bar noir, mat ou velours | Le Tabouret de Bar"
-seo_description: "Optez pour un tabouret de bar noir : métal empilable, velours matelassé, simili réglable, pliant ou transparent sur pieds noirs, pour tous les styles."
-intro: "Le **tabouret de bar noir** ne se démode pas : il souligne l'îlot d'un trait **graphique** et va avec tout. Métal empilable, velours matelassé, simili réglable, pliant, transparent sur pieds noirs : à vous de choisir."
+seo_titre: "Tabouret de bar noir mat ou velours | Le Tabouret de Bar"
+seo_description: "Jouez le contraste avec un tabouret de bar noir : métal noir mat, velours matelassé, simili sur pieds dorés, coque sur hêtre, pliant ou réglable."
+intro: "Le **tabouret de bar noir** dessine l'îlot d'un trait net, dans une cuisine blanche comme dans une cuisine en bois. Métal **noir mat**, velours matelassé, simili sur pieds dorés ou coque sur hêtre."
 bouton: "Tout savoir sur le tabouret de bar noir"
 ---
 
-## Le tabouret de bar noir, un classique intemporel
+## Le tabouret de bar noir, un classique graphique
 
-Le noir est la couleur la plus intemporelle du mobilier : il traverse les modes sans dater la cuisine. Un tabouret de bar noir crée un **contraste** net avec une cuisine blanche ou un plan en bois clair, et se fond au contraire dans une **cuisine contemporaine** sombre, où seul le laiton d'une suspension le fait briller. De l'acier thermolaqué au velours matelassé, il garde la même élégance sobre.
+Le noir ne se démode pas : il traverse les styles, de l'industriel au chic parisien. Un tabouret de bar noir souligne la ligne de l'îlot et donne du relief à une pièce claire. C'est un choix **intemporel**, qui supporte qu'on change la déco autour de lui. Son effet est **graphique** : les pieds fins dessinent des traits, l'assise pose un point.
 
-## Les modèles de tabouret de bar noir
+## Noir mat ou velours : la finition d'un tabouret de bar noir
 
-Le noir habille presque toutes nos familles de tabourets. Le choix se fait d'abord sur l'usage, repas ou appoint, puis sur la matière qui portera la couleur, mate ou douce.
+Le même noir change selon la matière qui le porte.
 
-### Tabouret de bar noir pour les repas
+### Le tabouret de bar noir en métal
 
-Avec un dossier et une assise douce, il accompagne le dîner sans fatiguer le dos.
+Le noir mat de l'**acier thermolaqué** résiste aux chocs et cache les traces de doigts.
 
-#### Tabouret de bar noir en velours matelassé
+#### Tabouret de bar noir industriel
 
-Pivotant et réglable, ou fixe à accoudoirs à 60 cm : le **velours matelassé** donne du relief au noir.
+Tubes carrés et décor bois vieilli à 71 cm, ou métal noir empilable à 76 cm, vendu par quatre : l'esprit atelier.
 
-#### Tabouret de bar noir à coque
+#### Tabouret de bar noir pliant
 
-La coque noire sur pieds en hêtre, à 69 cm, marie le noir au bois clair dans un esprit scandinave.
+Résine texturée à 80 cm, panneau veiné façon bois à 60 cm, haut dossier à 77 cm : le noir qui se range.
 
-### Tabouret de bar noir pour l'appoint et la terrasse
+### Le tabouret de bar noir rembourré
 
-Pliant en résine, avec ou sans dossier, ou métal **empilable** à 76 cm : il se range quand on n'en a pas besoin.
+Le **velours noir** matelassé, à accoudoirs fixes ou pivotant, absorbe la lumière ; le simili noir sur pieds dorés la renvoie. La chenille noire sous un dossier canné et l'anthracite ajouré réglable complètent la palette.
 
-## Tabouret de bar noir mat ou noir laqué ?
+## Avec quoi associer un tabouret de bar noir ?
 
-Le **noir mat** absorbe la lumière : il donne un aspect doux, moderne, et cache les petites rayures. Le **noir laqué** la renvoie : plus brillant, plus habillé, il agrandit visuellement un petit espace mais montre chaque trace. Sur un piètement en métal, le mat thermolaqué résiste mieux aux chocs du quotidien ; sur une assise, le velours ou le simili noir offrent le meilleur des deux, la profondeur du mat et un toucher doux.
+Dans une **cuisine blanche**, il crée le contraste le plus net, celui des cuisines d'architectes. Avec du bois clair, il durcit juste ce qu'il faut l'esprit scandinave. Avec du **laiton**, sur les pieds dorés de notre simili noir ou sur une suspension, il prend une élégance de bar d'hôtel. Une coque noire sur pieds en hêtre mêle les deux mondes.
 
 ## Un tabouret de bar noir montre-t-il la poussière ?
 
-Oui, plus qu'un gris ou un bois : la **poussière visible** est le revers du noir, surtout sur un mat. Un passage de chiffon microfibre légèrement humide une fois par semaine suffit sur le métal et le plastique ; le velours noir se brosse, le simili s'essuie. Évitez seulement les produits gras, qui laissent des auréoles sur les finitions mates.
+Plus qu'un gris ou un bois, c'est vrai : la **poussière visible** est le prix du noir, surtout sur une finition brillante. Le noir mat la montre moins et ne garde pas les traces de doigts. Un passage de chiffon en **microfibre**, légèrement humide, deux fois par semaine, suffit à le garder net.
 
-Pour un duo plus doux, voyez nos [tabourets de bar blanc et bois](/collections/tabouret-de-bar-blanc-et-bois) ; pour l'association la plus chaleureuse, nos [tabourets de bar noir et bois](/collections/tabouret-de-bar-noir-et-bois).
+## Un tabouret de bar noir dans une cuisine sombre
+
+Noir sur noir, le tabouret disparaît. Pour qu'il existe dans une **cuisine contemporaine** sombre, jouez sur la matière : un velours qui accroche la lumière, un cannage qui laisse voir à travers, ou des **pieds dorés** qui brillent sous l'îlot. Le transparent sur pieds noirs, lui, garde la ligne sans alourdir.
+
+Pour une touche plus douce, voyez nos [tabourets de bar blanc et bois](/collections/tabouret-de-bar-blanc-et-bois) ; pour le duo le plus demandé, nos [tabourets de bar noir et bois](/collections/tabouret-de-bar-noir-et-bois).
 
 <!-- faq -->
 
 ## Vos questions sur le tabouret de bar noir
 
-### Un tabouret de bar noir va-t-il avec un plan en bois ?
+### Un tabouret de bar noir rend-il la cuisine plus petite ?
 
-Très bien : le noir souligne le veinage du bois et le bois réchauffe le noir. C'est l'accord de base du style industriel scandinave.
+Un modèle massif, oui. Des **pieds fins**, un dossier ajouré ou une coque transparente gardent la légèreté, même en noir.
 
-### Un tabouret de bar noir convient-il à une petite cuisine ?
+### Un tabouret de bar noir va-t-il avec un plan en marbre blanc ?
 
-Oui, s'il reste léger visuellement : pieds fins, dossier ajouré ou coque transparente sur pieds noirs. Évitez les volumes pleins et massifs.
+C'est l'un des accords les plus élégants. Le **veinage gris** du marbre fait le lien entre le blanc et le noir.
 
-### Un tabouret de bar noir se marie-t-il avec du doré ?
+### Le noir d'un tabouret de bar noir en métal s'écaille-t-il ?
 
-Parfaitement : le duo noir et or donne une élégance Art déco. Notre simili noir sur pieds dorés en est l'exemple, très réussi devant un plan en marbre blanc.
+Un acier thermolaqué résiste bien aux chocs courants. Sur un éclat, une **retouche de peinture** noire mate pour métal masque la marque et protège l'acier.
 
-### Un tabouret de bar noir se décolore-t-il au soleil ?
+### Quel tabouret de bar noir pour une terrasse ?
 
-Le noir mat peut grisailler au soleil direct avec les années, surtout sur le plastique et le tissu. Le métal thermolaqué et le simili résistent mieux.
+Nos pliants noirs de 77 et 80 cm, prévus pour l'intérieur et l'extérieur. Rentrez-les l'hiver pour garder leur noir profond.
 
-### Un tabouret de bar noir va-t-il avec un sol noir ?
+### Tabouret de bar noir ou anthracite : lequel choisir ?
 
-Oui, mais il s'y fond : les pieds disparaissent et seule l'assise ressort. Choisissez alors une assise en bois, en velours coloré ou un piètement doré pour garder du relief.
+Le noir pour un contraste franc, l'anthracite pour un effet plus doux, qui marque moins la poussière. Les deux vont avec le bois et le blanc.

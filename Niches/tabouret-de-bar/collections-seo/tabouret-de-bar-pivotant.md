@@ -1,64 +1,68 @@
 ---
-seo_titre: "Tabouret de bar pivotant et réglable | Le Tabouret de Bar"
-seo_description: "Tournez sans reculer avec un tabouret de bar pivotant : rotation à 360°, velours gris, marron, noir ou vert, réglable en hauteur, avec dossier."
-intro: "Le **tabouret de bar pivotant** permet de **se lever sans reculer** et de suivre la conversation d'un bout à l'autre de la cuisine ouverte. En velours gris, marron, noir ou vert, réglable en hauteur."
+seo_titre: "Tabouret de bar pivotant à 360° | Le Tabouret de Bar"
+seo_description: "Tournez-vous sans reculer avec un tabouret de bar pivotant : velours matelassé à accoudoirs ou coque vert bouteille, réglable de 53 à 82 cm."
+intro: "Le **tabouret de bar pivotant** tourne sur lui-même : on se lève sans reculer, on suit la conversation sans se tordre. En **velours matelassé**, avec ou sans accoudoirs, réglable de 53 à 82 cm."
 bouton: "Tout savoir sur le tabouret de bar pivotant"
 ---
 
-## Pourquoi choisir un tabouret de bar pivotant ?
+## Le tabouret de bar pivotant, fait pour la cuisine ouverte
 
-Pour la liberté de mouvement. Autour d'un îlot, celui qui veut sortir doit d'ordinaire reculer son siège et racler le sol ; un tabouret de bar pivotant tourne simplement d'un quart de tour. Sa **rotation à 360°** sert aussi la conversation : on se tourne vers le salon, vers les enfants, vers celui qui cuisine. Le mécanisme est une **platine** à roulement fixée au sommet du pied central, sous l'assise.
+Dans une **cuisine ouverte**, l'îlot regarde à la fois la plaque de cuisson et le salon. Un tabouret fixe oblige à choisir ; un tabouret de bar pivotant suit la soirée. Sa **rotation à 360°** permet de se tourner vers les invités, vers la télévision ou vers celui qui cuisine, puis de revenir face à l'assiette. Et pour se lever, un quart de tour suffit, sans racler le sol.
 
-## Les modèles de tabouret de bar pivotant
+## Que se cache-t-il sous l'assise d'un tabouret de bar pivotant ?
 
-Nos tabourets pivotants sont aussi réglables : ils tournent sur 360° et montent ou descendent par vérin à gaz. Ils se distinguent par leur forme, leur largeur et leur hauteur.
+Trois pièces font tout le travail : une platine, un vérin et une embase.
 
-### Tabouret de bar pivotant à accoudoirs
+### Le mécanisme d'un tabouret de bar pivotant
 
-Le dossier se prolonge en accoudoirs : on s'y cale pour le repas, puis l'on pivote vers la conversation.
+C'est lui qui fait la différence entre une rotation fluide et un siège qui accroche.
 
-#### Tabouret de bar pivotant gris, marron ou noir
+#### La platine du tabouret de bar pivotant
 
-En effet velours **matelassé**, il se règle de 53 à 73 cm, pour un plan de 80 à 100 cm.
+Deux plateaux d'acier séparés par un **roulement à billes** : l'assise glisse en tournant, sans jeu ni à-coups.
 
-#### Tabouret de bar pivotant de 51 cm de large
+#### L'embase du tabouret de bar pivotant
 
-Accoudoirs compris, il mesure 51 cm de large : comptez 60 à 65 cm par place autour de l'îlot.
+Le **pied central** repose sur un socle rond de 41 cm en métal noir, sur nos modèles en velours matelassé. Il reste immobile pendant que l'assise tourne.
 
-### Tabouret de bar pivotant à coque
+### Le réglage d'un tabouret de bar pivotant
 
-La **coque vert bouteille** matelassée en losanges pivote elle aussi, et se règle de 61 à 82 cm pour un plan de 90 à 110 cm.
+Le vérin à gaz qui relie la platine à l'embase règle aussi la hauteur : de 53 à 73 cm ou de 61 à 82 cm selon le modèle.
 
-## Comment réparer un tabouret de bar pivotant qui grince ?
+## Accoudoirs ou coque : quel tabouret de bar pivotant choisir ?
 
-Le **grincement** vient presque toujours de la platine ou du vérin, rarement de l'assise. Retournez le tabouret, dépoussiérez la platine, puis glissez une noix de **graisse** au silicone ou au lithium entre les deux plateaux, en faisant tourner l'assise pour la répartir. Resserrez au passage les vis qui fixent l'assise à la platine : un léger jeu suffit à faire couiner. Le **silence** revient en général aussitôt.
+Nos modèles en tissu effet velours gris ardoise, noir ou marron prolongent leur dossier en **accoudoirs**, pour 51 cm de large. Ils conviennent à un plan de 80 à 100 cm. Notre velours vert bouteille, à **coque matelassée** sans accoudoirs, monte plus haut et sert un plan de 90 à 110 cm.
 
-## Comment démonter le pied d'un tabouret de bar pivotant ?
+## Un tabouret de bar pivotant qui grince : la solution
 
-Couchez le tabouret sur une couverture. Le pied central s'emboîte en cône dans l'embase et sous la platine : quelques coups de maillet, à travers un chiffon, le libèrent. Notez l'ordre des pièces, cache-vérin compris, avant de tout séparer. Au remontage, posez l'embase au sol, emboîtez le pied puis l'assise, et asseyez-vous : votre poids verrouille l'ensemble. Certains modèles ont un retour automatique face au plan ; sa fiche le précise.
+Un **grincement** vient presque toujours de la platine. Retournez le tabouret, dépoussiérez le roulement, puis déposez une noisette de **graisse** entre les plateaux. Resserrez les quatre vis qui fixent la platine à l'assise. Le silence revient en quelques tours.
 
-Pour un plan de 90 cm, voyez nos [tabourets de bar de 65 cm](/collections/tabouret-de-bar-65-cm).
+## Quelle place prévoir pour un tabouret de bar pivotant ?
+
+Plus qu'un tabouret fixe : en tournant, les accoudoirs balaient un cercle. Comptez **65 cm par place** autour de l'îlot pour nos modèles à accoudoirs, et un passage d'au moins 90 cm derrière les assises. La **largeur** de 51 cm suffit pour tourner sans toucher son voisin.
+
+Pour la hauteur des îlots standards, voyez nos [tabourets de bar de 65 cm](/collections/tabouret-de-bar-65-cm) ; pour les chaises, nos [chaises de bar pivotantes](/collections/chaise-de-bar-pivotante).
 
 <!-- faq -->
 
 ## Vos questions sur le tabouret de bar pivotant
 
-### Un tabouret de bar pivotant convient-il à un îlot contre un mur ?
+### Un tabouret de bar pivotant use-t-il le sol à force de tourner ?
 
-Oui, c'est même là qu'il rend le plus service : on sort en pivotant au lieu de reculer le siège contre le mur. Laissez seulement la place de tourner les genoux.
+Non : l'assise tourne, l'embase reste en place. Un **anneau antidérapant** sous le socle évite qu'elle ne glisse quand on se lève.
 
-### Un tabouret de bar pivotant tourne-t-il à toutes les hauteurs ?
+### Un tabouret de bar pivotant convient-il pour travailler à l'îlot ?
 
-Oui : la platine de rotation est indépendante du vérin. Le tabouret tourne de la même façon, quelle que soit la hauteur choisie.
+Très bien : on pivote pour attraper un dossier, on revient à l'écran. Les accoudoirs soulagent les épaules pendant les longues séances.
 
-### Quelle place laisser entre deux tabourets de bar pivotants ?
+### Quel poids supporte un tabouret de bar pivotant ?
 
-Une soixantaine de centimètres par place, un peu plus avec des accoudoirs : chacun doit pouvoir tourner sans heurter les genoux de son voisin.
+Nos modèles gris ardoise et marron annoncent **150 kg**, selon le fabricant. La charge est inscrite sur chaque fiche quand elle est connue.
 
-### Le mécanisme d'un tabouret de bar pivotant s'use-t-il ?
+### Un tabouret de bar pivotant se monte-t-il facilement ?
 
-Très lentement, s'il reste propre et graissé. Un roulement fatigué se remplace ; la platine, elle, dure aussi longtemps que le tabouret.
+Oui : l'embase, le vérin et l'assise s'emboîtent, puis se fixent par quelques vis. Notre modèle marron est livré en kit, **outils fournis**.
 
-### Un tabouret de bar pivotant va-t-il avec un style classique ?
+### Un tabouret de bar pivotant tourne-t-il quand on ne le veut pas ?
 
-Oui, en velours matelassé et en teintes sobres : gris, marron ou noir. Le mécanisme se cache sous l'assise, et la silhouette reste celle d'un fauteuil.
+La rotation est libre : l'assise reste où on la laisse, mais tourne au moindre appui. Les jeunes enfants adorent ; restez près d'eux.

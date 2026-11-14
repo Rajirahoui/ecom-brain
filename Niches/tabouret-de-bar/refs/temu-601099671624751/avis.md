@@ -1,6 +1,6 @@
 # Avis clients Temu — 601099671624751
 
-129 avis récupérés sur 132 annoncés (texte original, non traduit).
+129 avis récupérés sur 132 annoncés, dont 61 avec texte (texte original, non traduit).
 
 ## 1. 5★ — Chloe Turquety — le 17 avr. 2026 — Beige Classique
 
@@ -171,7 +171,7 @@ Und sie funktionieren einbandfrei 👍😊. »
 
 ## 36. 5★ — a.***ic — le 15 mai 2026 — Beige Classique
 
-«  »
+(note seule, sans texte)
 
 ![photo](avis-photos/036-1.jpeg)
 
@@ -251,35 +251,35 @@ Und sie funktionieren einbandfrei 👍😊. »
 
 ## 55. 5★ — 67***65 — le 21 oct. 2026 — 【Brun】
 
-«  »
+(note seule, sans texte)
 
 ## 56. 5★ — ks*ri — le 18 sept. 2026 — Noir Classique
 
-«  »
+(note seule, sans texte)
 
 ## 57. 5★ — eu***in — le 4 sept. 2026 — 【Brun】
 
-«  »
+(note seule, sans texte)
 
 ## 58. 5★ — Luc — le 6 août 2026 — 【Brun】
 
-«  »
+(note seule, sans texte)
 
 ## 59. 5★ — me***ie — le 28 juil. 2026 — Gris foncé
 
-«  »
+(note seule, sans texte)
 
 ## 60. 5★ — bo***35 — le 22 avr. 2026 — Beige Classique
 
-«  »
+(note seule, sans texte)
 
 ## 61. 5★ — Na*ie — le 13 mars 2026 — Gris foncé
 
-«  »
+(note seule, sans texte)
 
 ## 62. 5★ — an***st — le 13 nov. 2026 — Gris foncé
 
-«  »
+(note seule, sans texte)
 
 ## 63. 3★ — Siham Nejjar — le 21 sept. 2026 — Beige Classique
 
@@ -294,39 +294,39 @@ Und sie funktionieren einbandfrei 👍😊. »
 
 ## 65. 5★ — ax***03 — le 12 nov. 2026 — Noir Classique
 
-«  »
+(note seule, sans texte)
 
 ## 66. 5★ — 14***05 — le 30 oct. 2026 — 【Brun】
 
-«  »
+(note seule, sans texte)
 
 ## 67. 5★ — Przemek Kozlowski — le 23 sept. 2026 — Gris foncé
 
-«  »
+(note seule, sans texte)
 
 ## 68. 5★ — Al***la — le 15 sept. 2026 — Gris foncé
 
-«  »
+(note seule, sans texte)
 
 ## 69. 5★ — 67***26 — le 2 sept. 2026 — Gris foncé
 
-«  »
+(note seule, sans texte)
 
 ## 70. 5★ — 67***26 — le 24 août 2026 — Gris foncé
 
-«  »
+(note seule, sans texte)
 
 ## 71. 5★ — bo***rt — le 10 août 2026 — 【Brun】
 
-«  »
+(note seule, sans texte)
 
 ## 72. 5★ — Vero Hb — le 7 août 2026 — Beige Classique
 
-«  »
+(note seule, sans texte)
 
 ## 73. 5★ — ma***e1 — le 1 août 2026 — 【Brun】
 
-«  »
+(note seule, sans texte)
 
 ## 74. 4★ — Fer Fernandez — le 7 oct. 2026 — 【Brun】
 
@@ -334,47 +334,47 @@ Und sie funktionieren einbandfrei 👍😊. »
 
 ## 75. 5★ — Aixa Rubinat — le 26 juil. 2026 — Gris foncé
 
-«  »
+(note seule, sans texte)
 
 ## 76. 5★ — Mihaela Parpală — le 23 juin 2026 — Beige Classique
 
-«  »
+(note seule, sans texte)
 
 ## 77. 5★ — Valentina Rillo — le 22 juin 2026 — Gris foncé
 
-«  »
+(note seule, sans texte)
 
 ## 78. 5★ — 17***20 — le 8 juin 2026 — Noir Classique
 
-«  »
+(note seule, sans texte)
 
 ## 79. 5★ — Carlos Pilo — le 6 juin 2026 — Beige Classique
 
-«  »
+(note seule, sans texte)
 
 ## 80. 5★ — Vasil Krcev — le 4 juin 2026 — Beige Classique
 
-«  »
+(note seule, sans texte)
 
 ## 81. 5★ — Vasil Krcev — le 30 mai 2026 — Beige Classique
 
-«  »
+(note seule, sans texte)
 
 ## 82. 5★ — Eleonora Rokkel — le 30 mai 2026 — Beige Classique
 
-«  »
+(note seule, sans texte)
 
 ## 83. 5★ — Heike Kachold — le 25 mai 2026 — Beige Classique
 
-«  »
+(note seule, sans texte)
 
 ## 84. 5★ — ni***la — le 22 mai 2026 — Noir Classique
 
-«  »
+(note seule, sans texte)
 
 ## 85. 5★ — ni***la — le 22 mai 2026 — Noir Classique
 
-«  »
+(note seule, sans texte)
 
 ## 86. 1★ — Ch***92 — le 24 févr. 2026 — Gris foncé
 
@@ -382,27 +382,27 @@ Und sie funktionieren einbandfrei 👍😊. »
 
 ## 87. 5★ — lu***na — le 27 avr. 2026 — Beige Classique
 
-«  »
+(note seule, sans texte)
 
 ## 88. 5★ — Noelia Navarro Fernandez — le 19 avr. 2026 — Noir Classique
 
-«  »
+(note seule, sans texte)
 
 ## 89. 5★ — aj***84 — le 15 avr. 2026 — Gris foncé
 
-«  »
+(note seule, sans texte)
 
 ## 90. 5★ — 39***07 — le 14 avr. 2026 — Gris foncé
 
-«  »
+(note seule, sans texte)
 
 ## 91. 5★ — re***63 — le 8 avr. 2026 — Beige Classique
 
-«  »
+(note seule, sans texte)
 
 ## 92. 5★ — Stephan De Mario — le 28 févr. 2026 — Gris foncé
 
-«  »
+(note seule, sans texte)
 
 ## 93. 4★ — Mi***19 — le 20 avr. 2026 — Beige Classique
 
@@ -410,59 +410,59 @@ Und sie funktionieren einbandfrei 👍😊. »
 
 ## 94. 5★ — gi***77 — le 24 févr. 2026 — Noir Classique
 
-«  »
+(note seule, sans texte)
 
 ## 95. 5★ — Mohammad Ali — le 19 févr. 2026 — Beige Classique
 
-«  »
+(note seule, sans texte)
 
 ## 96. 5★ — Yaroslav Melnikov — le 13 déc. 2025 — Noir Classique
 
-«  »
+(note seule, sans texte)
 
 ## 97. 5★ — st***ts — le 30 nov. 2025 — Beige Classique
 
-«  »
+(note seule, sans texte)
 
 ## 98. 5★ — Zynab zynab — le 16 nov. 2025 — Noir Classique
 
-«  »
+(note seule, sans texte)
 
 ## 99. 5★ — ka***ge — le 14 nov. 2025 — Noir Classique
 
-«  »
+(note seule, sans texte)
 
 ## 100. 5★ — Fatmir Ymeraj — le 6 nov. 2025 — Beige Classique
 
-«  »
+(note seule, sans texte)
 
 ## 101. 5★ — Holger Gettel — le 16 oct. 2025 — 【Brun】
 
-«  »
+(note seule, sans texte)
 
 ## 102. 5★ — Ana Maria Crăciun — le 12 oct. 2025 — Beige Classique
 
-«  »
+(note seule, sans texte)
 
 ## 103. 5★ — пр***ь  — le 7 oct. 2025 — Beige Classique
 
-«  »
+(note seule, sans texte)
 
 ## 104. 5★ — Hassan Bouzid — le 3 oct. 2025 — Gris foncé
 
-«  »
+(note seule, sans texte)
 
 ## 105. 5★ — ul***r7 — le 26 sept. 2025 — Noir Classique
 
-«  »
+(note seule, sans texte)
 
 ## 106. 5★ — sy***ke — le 16 sept. 2025 — 【Brun】
 
-«  »
+(note seule, sans texte)
 
 ## 107. 5★ — Leo Becker — le 13 sept. 2025 — 【Brun】
 
-«  »
+(note seule, sans texte)
 
 ## 108. 4★ — g**a — le 12 juin 2026 — 【Brun】
 
@@ -470,67 +470,67 @@ Und sie funktionieren einbandfrei 👍😊. »
 
 ## 109. 5★ —  nermina — le 11 sept. 2025 — Gris foncé
 
-«  »
+(note seule, sans texte)
 
 ## 110. 5★ — og***la — le 9 sept. 2025 — Beige Classique
 
-«  »
+(note seule, sans texte)
 
 ## 111. 5★ — er***02 — le 31 août 2025 — Noir Classique
 
-«  »
+(note seule, sans texte)
 
 ## 112. 5★ — Anne Bender — le 30 août 2025 — Beige Classique
 
-«  »
+(note seule, sans texte)
 
 ## 113. 5★ — Semina Tataru — le 23 août 2025 — 【Brun】
 
-«  »
+(note seule, sans texte)
 
 ## 114. 5★ — Mecserik Szandra — le 3 mai 2025 — 【Noir】
 
-«  »
+(note seule, sans texte)
 
 ## 115. 5★ — Nicole Lenz — le 9 avr. 2025 — 【Beige】
 
-«  »
+(note seule, sans texte)
 
 ## 116. 5★ — Vana Vini — le 13 janv. 2025 — Noir Classique
 
-«  »
+(note seule, sans texte)
 
 ## 117. 5★ — Natalia Niaborski — le 8 janv. 2025 — Gris foncé
 
-«  »
+(note seule, sans texte)
 
 ## 118. 5★ — Vana Vini — le 22 nov. 2024 — 【Noir】
 
-«  »
+(note seule, sans texte)
 
 ## 119. 5★ — Louna Sassi — le 17 nov. 2024 — 【Noir】
 
-«  »
+(note seule, sans texte)
 
 ## 120. 5★ — se***ib — le 8 nov. 2024 — 【Noir】
 
-«  »
+(note seule, sans texte)
 
 ## 121. 5★ — Valerie Kostitsyn — le 7 nov. 2024 — 【Beige】
 
-«  »
+(note seule, sans texte)
 
 ## 122. 5★ — bo***a7 — le 30 oct. 2024 — 【Noir】
 
-«  »
+(note seule, sans texte)
 
 ## 123. 5★ — Marc Geisler — le 20 oct. 2024 — 【Noir】
 
-«  »
+(note seule, sans texte)
 
 ## 124. 5★ — op***bo — le 17 oct. 2024 — 【Beige】
 
-«  »
+(note seule, sans texte)
 
 ## 125. 1★ — ca***nz — le 1 oct. 2025 — 【Brun】
 
@@ -538,15 +538,15 @@ Und sie funktionieren einbandfrei 👍😊. »
 
 ## 126. 4★ — ja***65 — le 22 août 2026 — Beige Classique
 
-«  »
+(note seule, sans texte)
 
 ## 127. 2★ — Enzo Mistretta — le 26 oct. 2025 — Beige Classique
 
-«  »
+(note seule, sans texte)
 
 ## 128. 3★ — ir***91 — le 10 oct. 2025 — Gris foncé
 
-«  »
+(note seule, sans texte)
 
 ## 129. 5★ — Nina gtz — le 28 sept. 2026 — Noir Classique
 

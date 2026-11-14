@@ -1,64 +1,72 @@
 ---
-seo_titre: "Tabouret de bar sans dossier | Le Tabouret de Bar"
-seo_description: "Gagnez de la place avec un tabouret de bar sans dossier : rond en acacia, selle réglable, industriel, métal empilable ou pliant, pour comptoir et îlot."
-intro: "Le **tabouret de bar sans dossier** **se glisse sous le plan** et disparaît quand on ne l'utilise pas. Rond en acacia, assise selle réglable, industriel, métal empilable ou pliant : l'essentiel, sans rien de trop."
+seo_titre: "Tabouret de bar sans dossier compact | Le Tabouret de Bar"
+seo_description: "Libérez l'espace avec un tabouret de bar sans dossier : rond en acacia, industriel, assise selle réglable ou pliant, qui se glisse sous le plan."
+intro: "Le **tabouret de bar sans dossier** se glisse sous le plan et libère le passage. Acacia rond, industriel, **assise selle** réglable ou pliant : le siège des cafés vite pris et des petites cuisines."
 bouton: "Tout savoir sur le tabouret de bar sans dossier"
 ---
 
-## Le tabouret de bar sans dossier, minimaliste et pratique
+## Le tabouret de bar sans dossier, le roi des petites cuisines
 
-Comment appelle-t-on une chaise sans dossier ? Un tabouret, tout simplement : le mot vient du vieux français tabour, le tambour, pour sa forme ronde. Le tabouret de bar sans dossier en garde l'esprit **minimaliste** : une **assise ronde** ou carrée, un repose-pieds, rien qui dépasse. Dans une petite cuisine, c'est le **gain de place** maximal : il passe entièrement sous le comptoir, se range en colonne quand il est empilable, se plie quand il est pliant. Une place d'appoint toujours prête pour l'apéritif.
+Aucun dossier ne dépasse : le tabouret **se glisse sous le plan** et la cuisine retrouve son passage. Dans une **petite cuisine**, c'est souvent la seule solution pour garder un îlot praticable. La ligne reste nette, minimaliste, et le regard file d'un bout à l'autre de la pièce sans buter sur une rangée de dossiers.
 
-## Les modèles de tabouret de bar sans dossier
+## Rond, carré ou selle : la forme d'un tabouret de bar sans dossier
 
-Sans dossier, le tabouret se résume à l'essentiel : une assise, un piètement, un repose-pieds. La matière et la hauteur font alors toute la différence.
+La forme de l'assise change le confort plus qu'on ne le croit.
 
-### Tabouret de bar sans dossier en bois
+### Le tabouret de bar sans dossier à assise ronde
 
-Le bois apporte la chaleur à une silhouette simple, et vieillit avec la cuisine.
+L'**assise ronde** de 30 cm se prend de tous les côtés, sans chercher l'avant.
 
-#### Tabouret de bar sans dossier rond en acacia
+#### Tabouret de bar sans dossier en acacia
 
-À 75 cm, sur deux niveaux de traverses, il sert un plan de 100 à 105 cm et va aussi dehors.
+Annoncé massif par le fabricant, il s'assoit à 75 cm sur deux niveaux de traverses, et sort aussi sur la terrasse.
 
-#### Tabouret de bar sans dossier à assise selle
+#### Tabouret de bar sans dossier en décor bois vieilli
 
-Teinte noyer, réglable de 60 à 81 cm : l'**assise selle** épouse le bassin et invite à travailler à l'îlot.
+Un décor bois vieilli sur des tubes carrés d'acier noir mat, à 71 cm, avec deux cerclages pour les pieds.
 
-### Tabouret de bar sans dossier en métal
+### Le tabouret de bar sans dossier à assise carrée
 
-Industriel carré ou rond à plateau décor bois, tout métal **empilable** à 76 cm, ou pliant en résine : le plus robuste pour les comptoirs fréquentés.
+L'**assise carrée** s'aligne contre le plan : décor bois rustique à 72 cm, ou métal noir empilable à 76 cm, tous deux vendus par quatre.
 
-## Comment habiller un tabouret de bar sans dossier rond ?
+### Le tabouret de bar sans dossier à assise selle
 
-Avec une galette ronde à nouettes ou à élastique, du diamètre de l'assise : 30 cm sur notre tabouret rond en acacia. Choisissez un tissu épais et lavable, et une mousse fine pour ne pas trop rehausser l'assise. Un tissu enduit se nettoie d'un coup d'éponge ; pour l'hiver, une bouclette ou une peau lainée réchauffent une assise en métal.
+Creusée pour les cuisses, elle tient le bassin ; sur son **pied central**, elle se règle de 60 à 81 cm.
 
-## Comment raccourcir un tabouret de bar sans dossier trop haut ?
+## Un tabouret de bar sans dossier est-il confortable ?
 
-Mesurez d'abord : il faut 25 à 30 cm entre l'assise et le plan. Sur un tabouret en bois à quatre pieds, retirez la même longueur à chaque pied, en guidant la scie sur un ruban de masquage, puis poncez et posez des patins neufs. Sur un **pied central** à vérin, inutile de couper : réglez la hauteur. Le métal soudé, lui, ne se raccourcit pas sans atelier ; mieux vaut alors choisir la bonne **assise fixe** dès l'achat.
+Pour un petit-déjeuner, un apéro ou un coup de main en cuisine, oui. Sans dossier, on garde une **posture** active, le dos droit, comme sur un ballon. Pour un repas qui dure, en revanche, le dos fatigue. Le confort tient alors au **repose-pieds** : bien placé, il soulage les jambes et redresse le bassin.
 
-Pour un tabouret qui se range à plat, voyez nos [tabourets de bar pliants](/collections/tabouret-de-bar-pliant).
+## Le tabouret de bar sans dossier d'appoint
+
+Nos pliants sans dossier, en bambou à 61 cm, en résine noire ou effet rotin à 80 cm, servent de siège d'**appoint**. On les sort pour l'**apéritif** entre amis, on les replie ensuite. Les modèles à 80 cm accompagnent une table haute de 105 à 110 cm, dedans comme dehors.
+
+## Combien de tabourets de bar sans dossier sous un comptoir ?
+
+Plus qu'avec dossier : sans flancs ni accoudoirs, on se serre. Comptez **50 à 55 cm** par tabouret rond et 60 cm pour un repas confortable. Un **comptoir** de 150 cm reçoit ainsi trois tabourets, voire quatre pour un apéro debout.
+
+Pour un siège qui se range à plat, voyez nos [tabourets de bar pliants](/collections/tabouret-de-bar-pliant) ; pour les longs repas, nos [tabourets de bar avec dossier](/collections/tabouret-de-bar-avec-dossier).
 
 <!-- faq -->
 
 ## Vos questions sur le tabouret de bar sans dossier
 
-### Un tabouret de bar sans dossier est-il confortable ?
+### Un tabouret de bar sans dossier convient-il à un jeune enfant ?
 
-Pour un café, un apéritif ou un repas rapide, oui. Pour rester assis longtemps, le dos fatigue : un repose-pieds bien placé aide, un dossier aide davantage.
+Avec prudence : sans dossier, rien ne le retient s'il se penche en arrière. Avant six ou sept ans, un **modèle à dossier** est plus sûr.
 
-### Un tabouret de bar sans dossier convient-il aux enfants ?
+### Un tabouret de bar sans dossier fait-il mal au dos ?
 
-Pour les plus grands, oui. Pour les jeunes enfants, un dossier les retient mieux ; un tabouret sans dossier demande qu'on reste à côté.
+Pas pour une assise courte. Au-delà d'une demi-heure, le dos se fatigue faute d'appui : réservez-le aux cafés et aux **repas rapides**.
 
-### Combien de tabourets de bar sans dossier sous un plan de 120 cm ?
+### Quelle hauteur de tabouret de bar sans dossier pour un comptoir de 100 cm ?
 
-Deux, à raison de 60 cm par place. Comme ils se glissent entièrement dessous, vous pouvez en garder un troisième pour les jours où l'on reçoit.
+Une assise de 71 à 76 cm : nos modèles industriels et notre acacia rond conviennent à un comptoir de 95 à 105 cm.
 
-### Pourquoi choisir un tabouret de bar sans dossier ?
+### Un tabouret de bar sans dossier se range-t-il entièrement sous le plan ?
 
-Pour la place qu'il libère et la ligne qu'il dessine : il disparaît sous le plan, ne coupe pas la vue et convient aux petites cuisines comme aux comptoirs fréquentés.
+Oui, si son assise est plus basse que le dessous du plan. Mesurez l'espace libre sous le plateau, **traverses** de l'îlot comprises.
 
-### Un tabouret de bar sans dossier peut-il être réglable ?
+### Un tabouret de bar sans dossier se déplace-t-il facilement ?
 
-Oui : notre assise selle en bois se règle de 60 à 81 cm par vérin à gaz. Nos autres modèles sans dossier sont à hauteur fixe.
+C'est l'un de ses atouts : il se soulève d'une main. Notre empilable porte même une poignée découpée dans l'assise.

@@ -1,64 +1,68 @@
 ---
-seo_titre: "Tabouret de bar réglable à vérin à gaz | Le Tabouret de Bar"
-seo_description: "Réglez votre tabouret de bar à la hauteur de chacun : vérin à gaz, velours, tissu, simili ou bois, de 53 à 85 cm d'assise selon le modèle."
-intro: "Le **tabouret de bar réglable** monte et descend sous une manette, pour que ce soit **chacun sa hauteur** : l'enfant comme l'adulte, l'îlot comme le bar. Velours, tissu, simili cuir ou bois, sur un vérin à gaz."
+seo_titre: "Tabouret de bar réglable en hauteur | Le Tabouret de Bar"
+seo_description: "Réglez la hauteur d'un geste avec un tabouret de bar réglable : vérin à gaz ou manette, en velours, tissu, simili ou bois, de 53 à 85 cm d'assise."
+intro: "Le **tabouret de bar réglable** s'adapte à tous les plans et à toute la famille : un levier, et l'assise monte ou descend. Par **vérin à gaz** ou par manette, de 53 à 85 cm selon le modèle."
 bouton: "Tout savoir sur le tabouret de bar réglable"
 ---
 
-## Le tabouret de bar réglable, une hauteur pour chacun
+## Le tabouret de bar réglable, chacun sa hauteur
 
-Une même cuisine accueille souvent plusieurs gabarits, et parfois plusieurs plans de travail : un îlot à 90 cm, un bar à 110 cm. Le tabouret de bar réglable règle les deux problèmes d'un geste. Son **vérin à gaz**, caché dans le pied central sous un **cache-vérin**, offre une **hauteur variable** d'une vingtaine de centimètres de course ; sur une **embase ronde**, il reste stable à toutes les hauteurs. Les enfants s'installent en position basse, les adultes en position haute.
+Un enfant de huit ans et un adulte d'un mètre quatre-vingt-dix ne s'assoient pas à la même hauteur. Le tabouret de bar réglable règle ce problème d'un geste : **chacun sa hauteur**, sur le même siège. Il sert aussi quand on hésite sur la mesure du plan, ou quand on déménage : sa **hauteur variable** suit un îlot de 90 cm comme un bar de 110 cm.
 
-## Les modèles de tabouret de bar réglable
+## Vérin à gaz ou manette : comment marche un tabouret de bar réglable ?
 
-Le réglage se retrouve sur des tabourets très différents, du plus simple au plus enveloppant. Deux grandes familles se partagent nos modèles, selon qu'ils ont un dossier ou non.
+Deux mécanismes se partagent nos modèles, et leur geste est le même.
 
-### Tabouret de bar réglable sans dossier
+### Le tabouret de bar réglable par vérin à gaz
 
-Notre **assise selle** en bois teinte noyer se règle de 60 à 81 cm : idéale pour travailler à l'îlot, bien calé sur le bassin.
+Un piston rempli de gaz sous pression porte l'assise. Tirez le levier : assis, vous descendez ; debout, l'assise remonte.
 
-### Tabouret de bar réglable avec dossier
+#### La course d'un tabouret de bar réglable
 
-Velours, tissu ou simili, avec un dossier pour les repas : la famille la plus large, du plus sobre au plus habillé.
+La **course** est l'écart entre la position basse et la position haute : de 20 à 22 cm sur nos modèles, par exemple de 53 à 73 cm ou de 63 à 85 cm.
 
-#### Tabouret de bar réglable et pivotant
+#### La classe du vérin d'un tabouret de bar réglable
 
-La **rotation à 360°** s'ajoute au réglage sur nos velours matelassés gris, marron, noir et vert.
+La norme DIN 4550 classe les vérins de 1 à 4, du plus léger au plus robuste. Notre assise selle en bois annonce un vérin de **classe 2**, selon le fabricant.
 
-#### Tabouret de bar réglable à accoudoirs
+### Le tabouret de bar réglable par manette
 
-En simili gris sur pied chromé, en velours gris foncé ou en tissu bleu canard, il tient les bras comme un fauteuil.
+Nos tabourets en velours bleu et crème, au dossier tressé, se règlent par une **manette** sous l'assise, de 55 ou 56 à 77 cm.
 
-## Pourquoi mon tabouret de bar réglable descend-il tout seul ?
+## Quelle plage choisir pour un tabouret de bar réglable ?
 
-Parce que son vérin perd sa pression. Avec les années, ou dès l'achat sur un vérin bas de gamme, le joint laisse fuir le gaz : l'assise descend de quelques centimètres pendant le repas, puis redescend jusqu'en bas. C'est l'un des regrets qui reviennent le plus dans les avis d'acheteurs. La norme DIN 4550 classe les vérins de siège de 1 à 4 selon leur robustesse : plus la **classe du vérin** est élevée, mieux il tient sous un usage quotidien.
+Partez de votre plan de travail. Pour un plan de 80 à 100 cm, nos modèles de 53 à 73 cm ou de 55 à 76 cm conviennent. Pour un plan de 90 à 110 cm, visez une plage qui monte à 82 cm ou plus : la **position haute** doit laisser 25 à 30 cm sous le plan. Nos fiches donnent le **plan de travail** conseillé pour chaque modèle.
 
-## Comment réparer un vérin de tabouret de bar réglable ?
+## Un tabouret de bar réglable avec des enfants
 
-Un vérin qui fuit ne se répare pas : il se remplace. Retournez le tabouret, retirez le clip ou la vis qui tient l'embase, puis chassez l'ancien vérin au maillet, à travers un chiffon pour ne pas marquer le métal. Le nouveau, de même diamètre et de même course, s'emboîte en force sous le poids de la personne assise. Vérifiez sa longueur avant de commander : c'est elle qui fixe l'écart entre position basse et position haute.
+En **position basse**, l'enfant grimpe seul ; on le remonte ensuite à la bonne hauteur. Il garde ainsi les coudes sur le plan pour dessiner ou faire ses devoirs. Expliquez-lui que le levier n'est pas un jouet, et préférez un modèle à dossier pour les plus jeunes **enfants**.
 
-Pour tourner sans se lever, voyez nos [tabourets de bar pivotants](/collections/tabouret-de-bar-pivotant) ; à hauteur fixe, nos [tabourets de bar de 65 cm](/collections/tabouret-de-bar-65-cm).
+## L'embase d'un tabouret de bar réglable, gage de stabilité
+
+Tout repose sur l'**embase ronde** : de 38,5 à 45 cm de diamètre sur nos modèles. Plus elle est large, plus le tabouret est stable. Un anneau antidérapant dessous protège le sol. Certains modèles ajoutent un **cache-vérin**, une jupe qui masque le piston chromé et le protège des chocs.
+
+Pour une assise qui tourne aussi, voyez nos [tabourets de bar pivotants](/collections/tabouret-de-bar-pivotant) ; pour les chaises, nos [chaises de bar réglables](/collections/chaise-de-bar-reglable).
 
 <!-- faq -->
 
 ## Vos questions sur le tabouret de bar réglable
 
-### Un tabouret de bar réglable convient-il à un enfant ?
+### Un tabouret de bar réglable descend tout seul : est-ce réparable ?
 
-Oui, c'est même son grand avantage : on le baisse pour l'enfant, on le remonte pour l'adulte. Apprenez-lui à ne pas jouer avec la manette en position haute.
+Oui. Un vérin fatigué se remplace : c'est une **pièce standard**, qui se déboîte de l'embase et de l'assise avec un maillet. Vérifiez d'abord sa longueur et sa classe.
 
-### Quel tabouret de bar réglable pour un îlot de 90 cm et un bar de 110 cm ?
+### Un tabouret de bar réglable est-il aussi stable qu'un modèle à quatre pieds ?
 
-Un modèle dont la plage va d'environ 60 à 85 cm : en bas pour l'îlot, en haut pour le bar. Vérifiez les deux bornes sur la fiche avant de choisir.
+Avec une embase large, oui pour un usage normal. Évitez seulement de vous pencher loin sur le côté en position haute, où le **centre de gravité** monte.
 
-### Un tabouret de bar réglable fait-il du bruit ?
+### Un tabouret de bar réglable pivote-t-il forcément ?
 
-Un léger souffle quand le vérin se détend, rien de plus. Un grincement vient plutôt de la platine ou d'une vis desserrée, à resserrer ou à graisser.
+Souvent, parce que le vérin tourne sur lui-même, mais pas toujours. La fiche le précise : nos modèles pivotants annoncent une rotation à 360°.
 
-### Un tabouret de bar réglable peut-il rester toujours en position haute ?
+### Peut-on régler un tabouret de bar réglable sans se lever ?
 
-Oui, le vérin est fait pour tenir à toutes les hauteurs. Évitez seulement de vous laisser tomber dessus : les chocs répétés usent le joint plus vite.
+Pour descendre, oui : restez assis et tirez le levier. Pour monter, soulagez l'assise en vous appuyant sur le repose-pieds, puis relâchez.
 
-### Quelle charge pour un tabouret de bar réglable ?
+### Le vérin d'un tabouret de bar réglable fait-il du bruit ?
 
-Les fabricants annoncent souvent 120 à 150 kg, et la classe du vérin compte aussi. Sur nos fiches, la charge figure quand le fabricant la fournit.
+Un léger souffle au réglage est normal. Un **grincement** à chaque mouvement vient plutôt de la platine ou des vis : resserrez-les avant de penser au vérin.
