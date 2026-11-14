@@ -1,64 +1,68 @@
 ---
 seo_titre: "Tabouret de bar professionnel, CHR | Le Tabouret de Bar"
-seo_description: "Équipez un bar ou un restaurant : tabouret de bar professionnel en métal empilable, résine pliante ou simili lavable, charge et hauteur sur fiche."
-intro: "Le **tabouret de bar professionnel** doit tenir le rythme d'un **usage intensif** : service après service, nettoyage après nettoyage. Métal noir empilable, résine pliante, simili ou velours à accoudoirs, pour le bar comme la maison."
+seo_description: "Équipez un bar ou un restaurant avec un tabouret de bar professionnel : métal empilable, haut dossier, simili ou velours à accoudoirs, charge annoncée."
+intro: "Le **tabouret de bar professionnel** vit en un mois ce qu'un tabouret de maison vit en un an. Métal empilable, haut dossier, simili ou velours à accoudoirs : des modèles retenus pour leur **structure**."
 bouton: "Tout savoir sur le tabouret de bar professionnel"
 ---
 
-## Quelle norme pour un tabouret de bar professionnel ?
+## Le tabouret de bar professionnel, taillé pour l'usage intensif
 
-Dans les cafés, hôtels et restaurants, le secteur **CHR**, les sièges relèvent de la norme européenne **EN 16139**, qui fixe la résistance et la durabilité des sièges à usage non domestique. Les établissements recevant du public ajoutent souvent une exigence de classement au feu pour les garnissages. Nos tabourets sont pensés pour la maison : aucun n'est annoncé conforme à ces normes, et nous ne l'écrirons pas sans certificat du fabricant.
+Dans le secteur **CHR**, cafés, hôtels et restaurants, un tabouret ne se repose jamais. Il est tiré, poussé, empilé, lavé chaque soir, et des centaines de clients s'y assoient chaque semaine. Cet **usage intensif** use d'abord les assemblages, les patins et les revêtements. Un tabouret de bar professionnel se choisit donc sur sa structure avant son style.
 
-## Quel tabouret de bar professionnel pour quel établissement ?
+## Normes et tabouret de bar professionnel : ce que disent nos fiches
 
-Un café, un restaurant et un bar d'hôtel n'imposent pas les mêmes contraintes : rotation de la clientèle, temps passé assis, image du lieu. Nos modèles sont pensés pour la maison ; pour un établissement, vérifiez avec le fabricant la conformité exigée.
+La norme européenne **EN 16139** fixe les essais de résistance et de durabilité des sièges à usage non domestique. Les établissements recevant du public peuvent aussi exiger un **classement au feu** pour les assises rembourrées. Nos fiches ne revendiquent ni l'un ni l'autre. Si votre établissement y est soumis, demandez ces documents avant tout achat et vérifiez auprès de votre commission de sécurité.
 
-### Tabouret de bar professionnel pour un café
+## Nos modèles de tabouret de bar professionnel
 
-Le service est rapide et le passage constant : il faut un tabouret robuste, léger et vite nettoyé.
+Ils ont été retenus pour leur structure, leur entretien et leur charge annoncée.
+
+### Tabouret de bar professionnel pour le comptoir
+
+Au **comptoir**, on s'assoit et on se relève toute la soirée.
 
 #### Tabouret de bar professionnel empilable
 
-Le métal noir **empilable**, à 76 cm, libère la salle pour le ménage du soir.
+En métal noir, vendu par quatre, à 76 cm : un renfort en X sous l'assise, des barreaux sur les quatre côtés et des patins antidérapants. Il s'**empile** en fin de service.
 
-#### Tabouret de bar professionnel pliant
+#### Tabouret de bar professionnel à haut dossier
 
-La résine noire à haut dossier, à 77 cm, se range facilement et va aussi en terrasse.
+En résine noire sur acier, à 77 cm, il monte à 120 cm de haut, se replie et sort sur la terrasse : 150 kg annoncés par le fabricant.
 
-### Tabouret de bar professionnel pour un bar d'hôtel
+### Tabouret de bar professionnel pour la salle
 
-On y reste plus longtemps : un dossier, des accoudoirs et un **revêtement lavable**, simili gris sur pied chromé ou velours gris foncé, réglables en hauteur.
+Simili gris aux accoudoirs chromés, de 55 à 76 cm, ou velours gris foncé aux accoudoirs noirs, de 63 à 84 cm : une **charge maximale** de 150 kg annoncée pour chacun.
 
-## Quel poids peut supporter un tabouret de bar professionnel ?
+## Un tabouret de bar professionnel qui se nettoie entre deux services
 
-Un siège de collectivité est testé pour un usage répété, bien au-delà du poids d'une personne assise une heure. Côté maison, la **charge maximale** annoncée par les fabricants tourne autour de 120 à 150 kg ; sur nos fiches, elle figure quand le fabricant la donne. Pour un restaurant, regardez aussi l'**acier soudé** plutôt que vissé, qui ne prend pas de jeu, et les modèles empilables, qui libèrent la salle le soir.
+Le temps manque en salle : l'**entretien rapide** est un critère d'achat. Le simili et le métal s'essuient d'un chiffon humide **entre deux services**. Le velours se brosse et s'aspire en fin de journée. Bannissez l'eau de Javel pure sur le simili : elle le dessèche et le fait craqueler.
 
-## Quelle hauteur de tabouret de bar professionnel pour un comptoir de 110 cm ?
+## Bar, restaurant ou hôtel : quel tabouret de bar professionnel ?
 
-Une assise de 75 à 80 cm : il faut 25 à 30 cm entre le siège et le dessus du comptoir. Notre tabouret en métal noir empilable, à 76 cm d'assise, vise un plan de 100 à 105 cm ; notre pliant en résine noire à haut dossier, à 77 cm, un plan de 105 à 110 cm. Le métal et la résine assurent un **entretien rapide** entre deux services, au bar comme à la maison.
+Au **bar**, devant un comptoir de 105 à 110 cm, il faut une assise de 75 à 80 cm : nos modèles à 76 et 77 cm conviennent. Au **restaurant**, autour de tables hautes, un modèle réglable s'adapte au mobilier existant. Au bar d'un hôtel, les accoudoirs invitent à rester pour un deuxième verre.
 
-Pour la maison, voyez nos [tabourets de bar de cuisine](/collections/tabouret-de-bar-cuisine).
+Pour la maison, voyez nos [tabourets de bar de cuisine](/collections/tabouret-de-bar-cuisine) ; pour la robustesse du métal, nos [tabourets de bar en métal](/collections/tabouret-de-bar-metal).
 
 <!-- faq -->
 
 ## Vos questions sur le tabouret de bar professionnel
 
-### Un tabouret de bar professionnel doit-il résister au feu ?
+### Vos tabourets de bar professionnels sont-ils certifiés EN 16139 ?
 
-Dans les établissements recevant du public, les garnissages doivent souvent répondre à une exigence de réaction au feu. Demandez le classement au fabricant avant d'équiper une salle.
+Non : nos fiches ne revendiquent pas cette norme. Si votre établissement l'exige, demandez le **rapport d'essai** à votre fournisseur avant d'équiper la salle.
 
-### Combien de tabourets de bar professionnels le long d'un comptoir ?
+### Quelle charge maximale pour un tabouret de bar professionnel ?
 
-Comptez 60 cm par place, un peu moins pour des tabourets sans dossier dans un bar debout. Un comptoir de 3 m accueille ainsi cinq tabourets.
+Nos modèles à haut dossier, simili gris et velours gris foncé annoncent **150 kg**, selon le fabricant. La charge figure sur chaque fiche quand elle est connue.
 
-### Quel tabouret de bar professionnel se nettoie le plus vite ?
+### Un tabouret de bar professionnel doit-il être empilable ?
 
-Le métal thermolaqué, le plastique et le simili : un coup d'éponge entre deux services suffit. Le tissu et le velours demandent plus d'entretien.
+C'est un vrai atout pour nettoyer le sol chaque soir. Notre modèle en métal noir s'empile ; les autres se rangent sous le comptoir.
 
-### Un tabouret de bar professionnel doit-il être fixé au sol ?
+### Comment protéger le sol d'un bar avec un tabouret de bar professionnel ?
 
-Pas forcément : un tabouret lesté et stable suffit dans la plupart des cafés. La fixation se justifie surtout dans les bars très fréquentés ou en extérieur exposé au vent.
+Avec des **patins** adaptés au revêtement et vérifiés chaque mois. Un anneau en caoutchouc sous un socle rond évite aussi les rayures.
 
-### Peut-on acheter des tabourets de bar professionnels en lot ?
+### Combien de tabourets de bar professionnels pour un comptoir de 4 mètres ?
 
-Oui, et c'est conseillé pour avoir des sièges identiques : nos modèles se vendent par deux ou par quatre. Pour une grande salle, contactez-nous avant de commander.
+Six à sept, en comptant 55 à 60 cm par place. Avec accoudoirs, comptez plutôt six.

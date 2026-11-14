@@ -1,66 +1,72 @@
 ---
-seo_titre: "Tabouret de bar extérieur et terrasse | Le Tabouret de Bar"
-seo_description: "Installez un tabouret de bar d'extérieur sur la terrasse : acacia, résine tressée, style Adirondack ou pliant, faits pour le soleil et la pluie."
-intro: "Le **tabouret de bar d'extérieur** prolonge la cuisine sur la **terrasse**, autour d'un mange-debout ou d'une cuisine d'été. Acacia, résine tressée et acacia, style Adirondack ou pliant en résine : faits pour vivre dehors."
+seo_titre: "Tabouret de bar d'extérieur, terrasse | Le Tabouret de Bar"
+seo_description: "Profitez de la terrasse avec un tabouret de bar d'extérieur : résine façon Adirondack, résine tressée et acacia, pliants noirs ou effet rotin."
+intro: "Le **tabouret de bar d'extérieur** transforme une table haute en **mange-debout** où l'on s'assoit. Résine façon Adirondack, résine tressée et acacia, pliants noirs ou effet rotin : faits pour le jardin."
 bouton: "Tout savoir sur le tabouret de bar d'extérieur"
 ---
 
-## Le tabouret de bar d'extérieur, pour la terrasse et le jardin
+## Le tabouret de bar d'extérieur, pour les soirs d'été
 
-Dès les beaux jours, la vie se déplace dehors : apéritif au jardin, barbecue sur la **cuisine d'été**, verre au bord de la piscine. Le tabouret de bar d'extérieur accompagne ces moments autour d'un mange-debout ou d'un comptoir maçonné. Il doit supporter la pluie, le soleil et le vent, sécher vite et rester stable sur une dalle ou un deck.
+L'été, la cuisine sort de la maison. Une **cuisine d'été** sous la pergola, un bar près de la piscine, une table haute sur la **terrasse** : il faut des sièges qui suivent. Le tabouret de bar d'extérieur supporte la pluie, le soleil et les mains mouillées. Il sèche vite, se déplace facilement et reste stable sur une dalle ou une terrasse en bois.
 
-Nos modèles l'abordent de plusieurs façons : un tabouret rond en acacia de 75 cm, un modèle en **résine tressée** noire et acacia à dossier, un fauteuil haut en résine grise inspiré de l'Adirondack, et des pliants en résine, noirs ou effet rotin, de 77 à 80 cm.
+## Résine, acacia ou acier : les matières d'un tabouret de bar d'extérieur
 
-## Où installer un tabouret de bar d'extérieur ?
+Dehors, la matière décide de la durée de vie.
 
-Dehors, le tabouret haut crée des coins de vie là où une table classique prendrait trop de place. Trois endroits s'y prêtent particulièrement bien.
+### Le tabouret de bar d'extérieur en résine
 
-### Tabouret de bar d'extérieur sur la terrasse
+La résine ne craint ni l'eau ni le chlore, et se lave au jet.
 
-Autour d'un mange-debout ou d'un comptoir maçonné, il crée un coin apéritif.
+#### Tabouret de bar d'extérieur façon Adirondack
 
-#### Tabouret de bar d'extérieur au bord de la piscine
+Une résine HDPE grise aspect bois, un dossier à lattes, des accoudoirs larges et une assise inclinée, à 62 cm à l'avant : 150 kg annoncés par le fabricant.
 
-La résine sèche vite et ne craint ni le chlore ni le soleil : idéale entre deux baignades.
+#### Tabouret de bar d'extérieur en résine tressée
 
-#### Tabouret de bar d'extérieur sur un balcon
+Une **résine tressée** noire sur acier, une assise et un dossier en lattes d'acacia, des patins réglables : environ 75 cm d'assise.
 
-Un **pliant** en résine se range contre le mur dès que l'apéritif est fini.
+### Le tabouret de bar d'extérieur en bois
 
-### Tabouret de bar d'extérieur dans une cuisine d'été
+Le **teck**, gorgé d'huile naturelle, reste la référence des bois d'extérieur. Notre acacia rond, annoncé massif, s'assoit à 75 cm et passe de la cuisine à la terrasse.
 
-Sous un auvent ou une pergola, l'**acacia** et la résine tressée accompagnent le barbecue et les dîners dehors.
+### Le tabouret de bar d'extérieur pliant
 
-## Quelle hauteur de tabouret de bar d'extérieur pour un mange-debout ?
+Résine noire à 80 cm, haut dossier à 77 cm, effet rotin marron à 80 cm : ils se rangent à plat. L'**aluminium**, plus léger que l'acier, équipe aussi beaucoup de modèles de jardin.
 
-Un **mange-debout** d'extérieur mesure en général 105 à 110 cm. Il lui faut donc des tabourets de 75 à 80 cm d'assise, pour garder 25 à 30 cm sous le plateau. Nos pliants de 77 et 80 cm visent un plan de 105 à 110 cm ; l'acacia de 75 cm, un plan de 100 à 105 cm. Pour une table de jardin haute de 90 cm, prenez plutôt une assise de 60 à 65 cm, comme notre modèle style Adirondack.
+## Pluie, soleil, gel : protéger un tabouret de bar d'extérieur
 
-## Quel tabouret de bar d'extérieur résiste le mieux aux intempéries ?
+La **pluie** n'abîme pas la résine, mais elle laisse des traces de calcaire : un coup d'éponge les efface. Le soleil décolore les teintes vives au fil des étés ; certains plastiques reçoivent un traitement **anti-UV** qui retarde l'effet. Le gel, enfin, fait éclater le bois humide et grippe les mécanismes : rentrez vos tabourets avant l'hiver.
 
-L'**aluminium** et la résine arrivent en tête : ils ne rouillent pas, ne pourrissent pas et offrent un séchage rapide. Le teck et l'acacia, riches en huiles, tiennent dehors s'ils sont huilés chaque printemps. Un traitement **anti-UV** limite la décoloration des résines et des tissus. Les modèles empilables ou pliants, enfin, se rentrent sans effort l'hiver : c'est la meilleure protection qui soit.
+## Mange-debout ou table haute : la hauteur d'un tabouret de bar d'extérieur
 
-Pour un usage intensif, voyez nos [tabourets de bar professionnels](/collections/tabouret-de-bar-professionnel) ; avec dossier, nos [chaises de bar d'extérieur](/collections/chaise-de-bar-exterieur).
+La règle des 25 à 30 cm sous le plan vaut aussi dehors. Pour une **table haute** de 100 à 105 cm, une assise de 75 cm convient ; pour un mange-debout de **105 à 110 cm**, prenez 77 à 80 cm. Notre modèle façon Adirondack, plus bas, accompagne une table de 85 à 90 cm.
+
+## Ranger un tabouret de bar d'extérieur l'hiver
+
+Les pliants se rangent **à plat** dans un abri ou un garage. Les modèles fixes passent l'hiver au sec, ou dehors sous une **housse respirante**, qui laisse s'échapper l'humidité. Avant de les ranger, lavez-les et laissez-les sécher complètement.
+
+Pour équiper un bar ou un restaurant, voyez nos [tabourets de bar professionnels](/collections/tabouret-de-bar-professionnel) ; pour gagner de la place, nos [tabourets de bar pliants](/collections/tabouret-de-bar-pliant).
 
 <!-- faq -->
 
 ## Vos questions sur le tabouret de bar d'extérieur
 
-### Quelle couleur de tabouret de bar d'extérieur choisir ?
+### Un tabouret de bar d'extérieur peut-il rester dehors toute l'année ?
 
-Les teintes claires chauffent moins au soleil, les foncées cachent mieux la poussière du jardin. Le gris et les tons bois sont un bon compromis.
+La résine le supporte mieux que le bois ou l'acier, mais l'hiver use tout. Rentrer les tabourets ou les couvrir double leur **durée de vie**.
 
-### Un tabouret de bar d'extérieur peut-il aller à l'intérieur ?
+### Comment nettoyer un tabouret de bar d'extérieur en résine ?
 
-Oui : nos pliants en résine et notre tabouret rond en acacia sont donnés pour l'intérieur et l'extérieur. Ils passent de la terrasse à la cuisine selon la saison.
+Au jet d'eau et à la brosse douce, avec un peu de savon noir. Évitez le **nettoyeur haute pression** trop près de la résine tressée, qu'il peut effilocher.
 
-### Un tabouret de bar d'extérieur est-il stable dans le vent ?
+### Un tabouret de bar d'extérieur au bord de la piscine, bonne idée ?
 
-Un modèle léger peut basculer par grand vent. Rangez-le, couchez-le ou attachez-le à la table quand une tempête est annoncée.
+Oui, en résine : elle ne craint ni le chlore ni les maillots mouillés, et son **séchage rapide** évite les assises humides.
 
-### Un tabouret de bar d'extérieur supporte-t-il le gel ?
+### Un tabouret de bar d'extérieur résiste-t-il au vent ?
 
-Le bois huilé et la résine traitée supportent l'hiver sous abri. Au gel, l'eau prise dans les fibres ou les fissures fait éclater les matières : rentrez-les ou couvrez-les.
+Le modèle façon Adirondack, avec ses 18,5 kg, reste en place. Les pliants, plus légers, se rentrent ou se couchent quand le vent forcit.
 
-### Combien de tabourets de bar d'extérieur autour d'un mange-debout ?
+### Faut-il huiler l'acacia d'un tabouret de bar d'extérieur ?
 
-Deux à quatre selon sa taille : un mange-debout rond de 60 cm accueille deux personnes, un modèle de 80 cm en accueille trois ou quatre.
+Oui, une fois par an, au printemps, avec une huile pour bois d'extérieur. Sans huile, l'acacia grise, ce qui n'enlève rien à sa solidité.

@@ -1,66 +1,68 @@
 ---
-seo_titre: "Tabouret de bar design et original | Le Tabouret de Bar"
-seo_description: "Affirmez votre style avec un tabouret de bar design : dossier pétale, tressé sur pied doré, cannage, transparent ou coque, cotes au centimètre."
-intro: "Le **tabouret de bar design** fait de l'îlot une **pièce maîtresse**, celle qu'on remarque en entrant. Dossier pétale en velours, tressé sur pied doré, cannage, transparent ou coque : un objet, avant d'être un siège."
+seo_titre: "Tabouret de bar design, pièce maîtresse | Le Tabouret de Bar"
+seo_description: "Faites de l'îlot une pièce maîtresse avec un tabouret de bar design : dossier pétale, velours tressé sur pied doré, coque transparente, bouclette."
+intro: "Le **tabouret de bar design** ne se contente pas d'asseoir : il signe la cuisine. Dossier en pétales, velours tressé sur pied doré, coque transparente, bouclette aux **accoudoirs dorés** : des formes qu'on remarque."
 bouton: "Tout savoir sur le tabouret de bar design"
 ---
 
-## Le tabouret de bar design, un objet pour l'îlot
+## Le tabouret de bar design, la pièce maîtresse de l'îlot
 
-Certains tabourets ont marqué l'histoire du **designer** autant que celle du bar. En 1997, Stefano Giovannoni dessine pour Magis le tabouret Bombo, sa **coque moulée** en forme de calice sur un pied chromé réglable ; en 1952, Harry Bertoia avait déjà fait de la grille d'acier un objet presque sculptural. Un tabouret de bar design hérite de cette idée : une **ligne épurée**, un galbe étudié, une silhouette originale qu'on ne voit pas dans toutes les maisons.
+Dans une cuisine ouverte, l'îlot est souvent la première chose qu'on voit en entrant. Les tabourets qui l'entourent en deviennent la façade. Un tabouret de bar design assume ce rôle de **pièce maîtresse** : sa forme raconte quelque chose, même quand personne n'est assis. C'est un **objet** autant qu'un siège, pensé pour être regardé sous tous les angles.
 
-Nos modèles l'interprètent à leur façon : un dossier en pétales de velours vert surpiqué, un dossier tressé en bandes de velours sur pied doré, une coque transparente sur pieds chromés, un cannage sur cadre teinte noyer.
+## Ce qui fait un tabouret de bar design
 
-## Comment choisir un tabouret de bar design ?
+Une ligne qu'on reconnaît de loin, et un détail qu'on découvre de près.
 
-Un tabouret design se choisit comme un objet qu'on utilise tous les jours : il doit plaire, mais aussi servir. Deux critères départagent les modèles avant même la couleur.
+### La forme d'un tabouret de bar design
 
-### La silhouette d'un tabouret de bar design
+Le **galbe** d'un dossier, la courbe d'une assise : c'est là que le design se joue.
 
-C'est elle qu'on voit en premier, de loin, depuis le salon ou l'entrée.
+#### Tabouret de bar design en pétales
 
-#### Tabouret de bar design à lignes courbes
+Un velours vert foncé surpiqué en pétales autour d'une assise ronde en mousse de 9,5 cm : à 70,5 cm, il fait fleurir l'îlot.
 
-Coques, **dossiers arrondis** et pétales adoucissent un îlot aux angles droits.
+#### Tabouret de bar design au dossier tressé
 
-#### Tabouret de bar design à lignes droites
+Des bandes de velours bleu ou crème croisées sur un **cadre doré**, un pied doré : il se règle par manette jusqu'à 77 cm.
 
-Piètements fins, dossiers ajourés et formes géométriques soulignent une cuisine contemporaine.
+### Le piètement d'un tabouret de bar design
 
-### La matière d'un tabouret de bar design
+Le **piètement luge**, un tube continu qui forme deux patins au sol, allège la silhouette. Nos modèles jouent d'autres cartes : pieds dorés fuselés, renfort en X chromé sous une coque transparente.
 
-Velours, transparent, cannage ou simili sur **pied doré** : la matière fait le style autant que la forme, et décide de l'entretien au quotidien.
+## Le tabouret de bar design transparent ou en coque moulée
 
-## Peut-on mixer des tabourets de bar design de styles différents ?
+Le plastique a libéré les designers : une **coque moulée** d'une seule pièce peut prendre n'importe quelle forme. Notre coque noire ajourée en losanges en joue, tout comme notre coque blanche sur hêtre. La **transparence**, elle, fait disparaître le siège : nos coques transparentes sur pieds chromés, dorés ou noirs gardent la forme sans la masse.
 
-Oui, à une condition : garder un fil conducteur. Une même hauteur d'assise d'abord, pour que l'îlot reste lisible ; puis une même couleur, une même matière ou un même piètement. Deux tabourets transparents et deux en velours vert, sur des pieds de même finition, composent un ensemble **contemporain** ; quatre styles sans lien donnent un effet salle d'attente.
+## Un tabouret de bar design qui ose la couleur
 
-## Un tabouret de bar design vaut-il son prix ?
+Le design ne se limite pas au noir et blanc. Le **velours orange** capitonné, ponctué de clous argentés, apporte un air seventies. Le vert du dossier pétale, le bleu canard tissé ou la chenille terracotta posent une **couleur** franche sur l'îlot. Une seule teinte forte suffit : le reste de la cuisine s'organise autour.
 
-Il vaut ce qu'il dure. Une **édition** de designer paie le dessin, la marque et souvent une fabrication soignée ; une interprétation à prix plus doux reprend la ligne, pas toujours la tenue. Avant d'acheter, regardez ce qui ne se voit pas en photo : la hauteur d'assise réelle, la charge admise quand le fabricant la donne, les finitions des soudures et du pied. Nos fiches les écrivent en clair.
+## Tabouret de bar design de créateur ou inspiré : ce que nous vendons
 
-Pour des lignes nordiques, voyez nos [tabourets de bar scandinaves](/collections/tabouret-de-bar-scandinave) ; pour l'élégance transalpine, nos [tabourets de bar design italien](/collections/tabouret-de-bar-design-italien).
+Les éditions signées par un **designer**, chez Kartell, Magis ou Hay, coûtent souvent plusieurs centaines d'euros pièce. Nos tabourets reprennent des lignes contemporaines sans prétendre être des copies ni des **éditions** de créateur. La fiche dit ce que vous achetez : la matière, la hauteur, la charge quand elle est connue.
+
+Pour la lumière du Nord, voyez nos [tabourets de bar scandinaves](/collections/tabouret-de-bar-scandinave) ; pour l'élégance milanaise, nos [tabourets de bar design italien](/collections/tabouret-de-bar-design-italien).
 
 <!-- faq -->
 
 ## Vos questions sur le tabouret de bar design
 
+### Un tabouret de bar design est-il confortable ?
+
+Cela dépend du modèle, pas du style. Notre dossier pétale repose sur une **mousse haute densité** de 9,5 cm ; une coque nue se réserve aux repas courts.
+
+### Comment mélanger plusieurs tabourets de bar design ?
+
+Gardez un point commun : la hauteur, la couleur ou la matière du piètement. Sans fil conducteur, l'îlot ressemble à une **salle d'exposition**.
+
+### Un tabouret de bar design convient-il à une petite cuisine ?
+
+Oui, s'il est léger à l'œil : une coque transparente ou un dossier ajouré. Les formes généreuses demandent de l'espace pour être vues.
+
 ### Un tabouret de bar design se démode-t-il ?
 
-Les formes très marquées peuvent dater ; les lignes simples et les matières nobles traversent les années. Un bon design paraît encore juste dix ans plus tard.
+Les formes simples et bien proportionnées traversent les décennies. Les effets de mode, une couleur flashy ou un motif chargé, vieillissent plus vite.
 
-### Quel tabouret de bar design pour un îlot en marbre ?
+### Quel tabouret de bar design pour une cuisine noire ?
 
-Un velours profond sur pied doré, ou un transparent sur pieds chromés : deux façons de répondre à l'élégance du marbre sans la concurrencer.
-
-### Un tabouret de bar design peut-il être réglable ?
-
-Oui : plusieurs de nos modèles design se règlent par vérin à gaz ou par manette, comme nos velours tressés sur pied doré. Le mécanisme reste discret sous l'assise.
-
-### Comment mettre en valeur des tabourets de bar design ?
-
-Avec un éclairage dirigé sur l'îlot, des suspensions alignées et un plan dégagé. Moins il y a d'objets autour, plus leur silhouette ressort.
-
-### Un tabouret de bar design est-il fragile ?
-
-Pas s'il est bien construit : la forme n'enlève rien à la solidité. Vérifiez la charge annoncée et l'épaisseur des pieds, surtout sur les modèles très fins.
+Un velours crème tressé sur pied doré, ou un **orange capitonné** : ils se détachent du noir et réchauffent la pièce.

@@ -1,64 +1,72 @@
 ---
 seo_titre: "Tabouret de bar vintage et rétro | Le Tabouret de Bar"
-seo_description: "Donnez une âme à votre cuisine avec un tabouret de bar vintage : cannage, simili cognac capitonné, métal d'atelier, bois vieilli ou acacia."
-intro: "Le **tabouret de bar vintage** raconte une histoire : celle des **bistrots**, des ateliers et des cuisines de grand-mère. Cannage sur bois, simili cognac capitonné, métal noir empilable ou bois vieilli : du neuf qui a déjà vécu."
+seo_description: "Donnez du caractère à l'îlot avec un tabouret de bar vintage : simili marron vieilli, cognac capitonné, cannage, industriel ou velours à clous."
+intro: "Le **tabouret de bar vintage** a l'air d'avoir déjà vécu mille apéros, et c'est tout son charme. Simili marron **vieilli**, cognac capitonné, cannage, industriel noir ou velours orange à clous."
 bouton: "Tout savoir sur le tabouret de bar vintage"
 ---
 
-## Tabouret de bar vintage ou rétro : quelle différence ?
+## Le tabouret de bar vintage, le charme de ce qui a vécu
 
-Le vrai vintage est ancien : un objet d'au moins vingt ou trente ans, chiné en **brocante**, avec sa **patine** et ses défauts. Le rétro est neuf mais en reprend les codes : formes des **années 50** ou des années 70, skaï, pied chromé, cannage. Nos tabourets de bar vintage appartiennent à cette seconde famille : ils ont l'allure d'autrefois et la solidité d'aujourd'hui.
+Un objet neuf impressionne, un objet vintage rassure. Le tabouret de bar vintage porte les traces d'un passé, réel ou suggéré : une **patine**, un cuir qui a pris la forme du corps, un métal un peu usé aux angles. C'est le plaisir de la **brocante** sans la chasse au trésor. Il donne à une cuisine récente l'âme qui lui manque parfois.
 
-## Les modèles de tabouret de bar vintage
+## Années 50, années 70 ou atelier : les époques du tabouret de bar vintage
 
-Nos tabourets vintage puisent dans plusieurs époques. Chacun raconte une histoire différente, du café parisien au diner américain, en passant par le salon des années 70. Tous sont neufs : ils ont l'allure d'autrefois sans les soudures fatiguées ni les vis qui prennent du jeu.
+Le mot recouvre plusieurs décennies, et chacune a son allure. Les **années 50** sont celles des diners américains : skaï coloré, pied chromé, comptoir en inox. Les **années 70** préfèrent le velours orange ou marron et les formes arrondies. L'esprit atelier, lui, remonte aux tabourets d'usine en métal, réglables par une **manivelle** ou une vis centrale.
 
-### Tabouret de bar vintage façon cuir
+## Nos tabourets de bar vintage
 
-Le simili prend l'allure d'un vieux cuir, avec le confort d'un siège rembourré et un entretien bien plus simple : une éponge, un savon doux, et c'est fait.
+Chaque modèle évoque une époque, avec le confort d'un siège neuf.
 
-#### Tabouret de bar vintage marron surpiqué
+### Le tabouret de bar vintage façon cuir
 
-Réglable de 62 à 83 cm, il rappelle les sièges des diners américains d'après-guerre.
+Le simili imite un cuir qui a déjà servi.
 
-#### Tabouret de bar vintage en velours capitonné
+#### Tabouret de bar vintage en simili vieilli
 
-Le velours orange capitonné, rehaussé de **clous décoratifs** sur pieds en bois, évoque les salons des années 70.
+Un simili marron à l'aspect de **cuir vieilli**, surpiqué de coutures verticales, sur un pied rond noir de 44,5 cm : de 62 à 83 cm, 136 kg annoncés par le fabricant.
 
-### Tabouret de bar vintage d'atelier et de bistrot
+#### Tabouret de bar vintage cognac
 
-Métal noir **empilable** à 76 cm, bois vieilli sur piètement noir ou cannage sur bois : l'esprit des ateliers et des cafés d'autrefois.
+Un simili cognac capitonné et quatre pieds en acier, à 66,5 cm : l'allure d'un fauteuil de club.
 
-## Où trouver un tabouret de bar vintage ?
+### Le tabouret de bar vintage bistrot
 
-Dans les brocantes, les vide-greniers et les ventes de mobilier de café, si vous aimez chiner : on y déniche encore des tabourets d'atelier à **manivelle**, des modèles Tolix ou des sièges de bistrot. Vérifiez alors la stabilité, l'état des soudures et la hauteur, souvent pensée pour un comptoir de café. Pour une série assortie et à la bonne hauteur, un modèle neuf d'inspiration vintage reste plus simple.
+Le cannage sur cadre noir ou sur bois teinte noyer, l'acacia rond et le métal noir empilable rappellent les comptoirs de **bistrot**.
 
-## Comment donner un style vintage à sa cuisine avec un tabouret de bar ?
+### Le tabouret de bar vintage seventies
 
-Mélangez les époques plutôt que de tout dater. Un tabouret en simili cognac capitonné évoque le **cuir vieilli** d'un fauteuil club ; un tabouret en métal noir empilable, l'atelier ; un cannage sur bois, le café parisien. Ajoutez un luminaire en laiton, un carrelage à motif ou une étagère en bois brut, et gardez des façades sobres : le vintage se goûte par touches.
+Un velours orange capitonné, des **clous** argentés et un anneau décoratif au dos, sur des pieds en bois noir.
 
-Pour des lignes actuelles, voyez nos [tabourets de bar modernes](/collections/tabouret-de-bar-moderne).
+## Tabouret de bar vintage de brocante ou neuf à l'ancienne ?
+
+Un tabouret chiné a une histoire, mais aussi des risques : pieds qui boitent, mousse affaissée, rouille cachée sous la peinture. Vérifiez la **stabilité** avant tout. Un tabouret **neuf** à l'aspect vintage offre l'allure sans les surprises : une mousse fraîche, un vérin qui fonctionne, une charge annoncée.
+
+## Composer une cuisine avec un tabouret de bar vintage
+
+Le vintage brille par contraste. Devant une cuisine moderne et lisse, il apporte la chaleur ; devant des **carreaux de ciment** et une suspension en laiton, il complète un décor **rétro** cohérent. Évitez seulement l'accumulation : un ou deux éléments anciens suffisent à donner le ton.
+
+Pour des lignes plus sobres, voyez nos [tabourets de bar modernes](/collections/tabouret-de-bar-moderne) ; pour l'esprit atelier, nos [tabourets de bar industriels](/collections/tabouret-de-bar-industriel).
 
 <!-- faq -->
 
 ## Vos questions sur le tabouret de bar vintage
 
-### Un tabouret de bar vintage est-il solide ?
+### Un tabouret de bar vintage neuf est-il aussi solide qu'un ancien ?
 
-Un modèle neuf d'inspiration vintage, oui : il a l'allure d'autrefois et la solidité d'aujourd'hui. Un vrai tabouret ancien demande de vérifier soudures, vis et stabilité.
+Souvent plus : sa structure n'a pas subi des décennies d'usure. Notre simili marron vieilli annonce **136 kg**, selon le fabricant.
 
-### Quelle couleur pour un tabouret de bar vintage ?
+### Comment patiner un tabouret de bar vintage en bois ?
 
-Le cognac et le marron pour l'esprit club, l'orange et le moutarde pour les années 70, le noir et le chrome pour le diner. Le rouge reste la couleur rétro par excellence.
+Une **cire teintée** foncée, appliquée puis essuyée, se loge dans les creux et vieillit le bois en quelques minutes.
 
 ### Un tabouret de bar vintage va-t-il dans une cuisine moderne ?
 
-Très bien, en contraste : un tabouret au charme ancien adoucit une cuisine laquée sans poignées. Un ou deux éléments rétro suffisent.
+C'est même l'un des mariages les plus réussis : le vintage réchauffe le moderne, le moderne rajeunit le vintage.
 
-### Comment entretenir un tabouret de bar vintage en simili ?
+### Le simili d'un tabouret de bar vintage se craquelle-t-il ?
 
-Un chiffon humide et un savon doux, puis un chiffon sec. Évitez les solvants, qui craquellent l'enduit et vieillissent le simili trop vite.
+Un simili de qualité, entretenu à l'eau savonneuse et tenu loin des radiateurs, garde sa souplesse des années. Évitez les **solvants**.
 
-### Un tabouret de bar vintage peut-il être réglable ?
+### Tabouret de bar vintage ou industriel : quelle différence ?
 
-Oui : notre modèle en simili marron surpiqué se règle de 62 à 83 cm par vérin à gaz, sans perdre son allure d'époque.
+Le vintage évoque une époque, souvent avec du cuir ou du velours ; l'industriel évoque l'usine, avec du métal et du bois brut.

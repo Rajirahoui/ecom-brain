@@ -1,64 +1,72 @@
 ---
-seo_titre: "Tabouret de bar scandinave, bois clair | Le Tabouret de Bar"
-seo_description: "Optez pour un tabouret de bar scandinave : coque blanche sur hêtre, assise selle teinte noyer, bois clair et lin, rotin tressé, pour une cuisine claire."
-intro: "Le **tabouret de bar scandinave** apporte à la cuisine la **lumière** du Nord : bois clair, blanc et lignes simples. Coque blanche sur pieds en hêtre, assise selle, dossier tressé en lin ou rotin : l'essentiel, bien fait."
+seo_titre: "Tabouret de bar scandinave bois clair | Le Tabouret de Bar"
+seo_description: "Adoptez un tabouret de bar scandinave : coque blanche ou noire sur hêtre, cannage et bouclette, lin tressé, assise selle, de 60 à 81 cm d'assise."
+intro: "Le **tabouret de bar scandinave** apporte à la cuisine la **lumière du Nord** : bois clair, lignes simples, matières douces. Coque blanche ou noire sur hêtre, cannage et bouclette, lin tressé, assise selle."
 bouton: "Tout savoir sur le tabouret de bar scandinave"
 ---
 
-## Les caractéristiques d'un tabouret de bar scandinave
+## Le tabouret de bar scandinave, né des longs hivers du Nord
 
-Trois traits suffisent à le reconnaître. Des **lignes simples**, sans ornement, où la forme suit l'usage ; du **bois clair**, hêtre, frêne ou bouleau, laissé presque naturel ; des couleurs douces, blanc ou **tons pastel**. Le tabouret 60 d'Alvar Aalto, dessiné en 1933 en bouleau courbé, en reste le modèle : trois pieds, une assise ronde, rien de plus. Ce minimalisme chaleureux porte un nom au Danemark, le **hygge**.
+En Finlande, en Suède ou au Danemark, l'hiver prive les maisons de lumière pendant des mois. Les intérieurs ont donc appris à la retenir : murs clairs, bois blond, meubles qui ne bouchent pas la vue. En 1933, **Alvar Aalto** dessine un tabouret en bouleau cintré, édité ensuite par Artek, qui en devient l'archétype. L'esprit **hygge** danois, celui du confort chaleureux entre amis, a fait le reste.
 
-## Les couleurs d'un tabouret de bar scandinave
+## Hêtre, frêne ou chêne clair : le bois du tabouret de bar scandinave
 
-Le style nordique joue une palette courte, pensée pour la lumière rare des hivers du Nord. Elle se décline en deux grandes familles, du plus doux au plus graphique. Le bois clair en reste le fil conducteur, du hêtre des pieds au chêne des plateaux.
+Le bois nordique est clair, au grain régulier. Le **hêtre**, dense et solide, porte nos coques blanche et noire. Le **frêne**, plus veiné, se courbe à la vapeur et sert souvent aux pieds cintrés. Le chêne clair, enfin, donne un ton plus chaud : c'est la teinte du cadre de notre tabouret en lin. Tous blondissent un peu en vieillissant, sans jamais foncer franchement.
 
-### Tabouret de bar scandinave blanc et bois
+## Coque, cannage ou selle : les silhouettes du tabouret de bar scandinave
 
-Le duo fondateur : la **coque blanche** sur pieds en hêtre, ou le bois clair à assise bouclée blanche.
+L'esprit nordique se décline en plusieurs formes, toutes fidèles au bois clair.
 
-#### Tabouret de bar scandinave crème
+### Le tabouret de bar scandinave en coque blanche ou noire
 
-La bouclette crème aux accoudoirs dorés, sur pieds en bois, réchauffe le blanc d'une touche de douceur et de lumière.
+Une **coque** moulée, un coussin, quatre pieds en hêtre et un anneau chromé à 30 cm du sol : à 69 cm d'assise.
 
-#### Tabouret de bar scandinave en lin
+#### Tabouret de bar scandinave en coque blanche
 
-Le lin naturel et le bois clair forment l'accord le plus doux, avec un dossier tressé.
+La version la plus lumineuse, sur des patins antidérapants, pour un plan de 95 à 100 cm.
 
-### Tabouret de bar scandinave noir et bois
+#### Tabouret de bar scandinave en coque noire
 
-La **coque noire** sur pieds en hêtre apporte du contraste sans quitter l'esprit nordique : le scandinave en version graphique.
+Une coque en polypropylène, un coussin en simili noir et des pieds en hêtre massif évasés : 120 kg annoncés par le fabricant.
 
-## Un tabouret de bar scandinave dans une cuisine moderne ?
+### Le tabouret de bar scandinave en matières douces
 
-Oui, c'est même l'un des mariages les plus simples. Les façades lisses et sans poignées d'une cuisine moderne appellent des assises légères : un tabouret **nordique** en bois clair réchauffe l'ensemble sans le charger. Dans une cuisine noire ou anthracite, choisissez un bois très clair et une coque blanche pour garder le contraste ; dans une cuisine blanche, un rotin ou un lin apporte la texture.
+Le cannage et la **bouclette** blanche à 65 cm, le lin et le tressage à 67 cm, la bouclette crème aux accoudoirs dorés à 67,5 cm, le tissu gris à accoudoirs à 80 cm.
 
-## Tabouret de bar scandinave : coque, selle ou dossier tressé ?
+### Le tabouret de bar scandinave à assise selle
 
-Tout dépend de l'usage. La coque blanche sur pieds en hêtre, à 69 cm d'assise, tient le dos au repas. L'assise selle teinte noyer, sans dossier, se règle de 60 à 81 cm et sert aussi bien au travail qu'au café. Le dossier tressé en bois clair et lin, à 67 cm, et le rotin tressé, à 66 cm, donnent le confort d'une chaise sur un îlot standard.
+En bois teinte noyer, réglable de 60 à 81 cm, il garde la simplicité nordique sans dossier.
 
-Pour une élégance plus transalpine, voyez nos [tabourets de bar design italien](/collections/tabouret-de-bar-design-italien).
+## Le minimalisme d'un tabouret de bar scandinave
+
+Rien de trop : pas de moulure, pas de dorure inutile, pas de motif. Le **minimalisme** nordique laisse parler la matière et la forme. Il n'exclut pas la couleur, mais la veut douce : les **tons pastel**, rose poudré, vert sauge ou bleu gris, accompagnent le bois clair sans le couvrir.
+
+## Un tabouret de bar scandinave dans une cuisine sombre
+
+On l'imagine dans une cuisine blanche, mais il brille aussi devant des façades vert foncé, bleu nuit ou anthracite. Le **bois clair** y devient le point lumineux de la pièce, et le **contraste** rend ses lignes plus nettes. Notre coque noire sur hêtre, elle, relie les deux mondes.
+
+Pour l'élégance milanaise, voyez nos [tabourets de bar design italien](/collections/tabouret-de-bar-design-italien) ; pour les chaises, nos [chaises de bar scandinaves](/collections/chaise-de-bar-scandinave).
 
 <!-- faq -->
 
 ## Vos questions sur le tabouret de bar scandinave
 
-### Un tabouret de bar scandinave convient-il à une cuisine en bois ?
+### Un tabouret de bar scandinave noir est-il encore scandinave ?
 
-Oui, en jouant l'écart : un bois très clair face à un bois moyen, ou une coque blanche pour faire respirer l'ensemble.
+Oui, tant qu'il garde le bois clair et la ligne simple. Le noir est très présent dans le design danois actuel, souvent associé au **hêtre massif**.
 
-### Un tabouret de bar scandinave peut-il avoir des accoudoirs ?
+### Comment éviter qu'un tabouret de bar scandinave en bois clair ne jaunisse ?
 
-Oui : notre modèle en bouclette crème aux accoudoirs dorés, sur pieds en bois, garde les codes nordiques tout en offrant l'appui d'un fauteuil.
+Choisissez une **huile à pigment blanc**, qui conserve la teinte claire, et éloignez le tabouret du plein soleil.
 
-### Quel tabouret de bar scandinave pour un comptoir de 105 cm ?
+### Tabouret de bar scandinave ou industriel : lequel choisir ?
 
-Un modèle de 75 à 80 cm d'assise, comme notre tissu gris à accoudoirs sur pieds en bois, à 80 cm. Les coques à 69 cm conviennent plutôt à un îlot de 95 à 100 cm.
+Le scandinave pour la douceur et la lumière, l'industriel pour le caractère et le métal. Mélangés, bois clair et métal noir, ils forment le style **industriel scandinave**.
 
-### Comment rester dans le style scandinave avec des tabourets de bar scandinaves ?
+### Un tabouret de bar scandinave va-t-il avec un carrelage à motifs ?
 
-Peu de matières, des lignes simples, du bois clair et des tons doux. Une plante, un luminaire en papier et un plan dégagé complètent l'ambiance.
+Très bien : sa sobriété laisse le carrelage s'exprimer. Reprenez une couleur du motif dans un coussin ou un torchon.
 
-### Un tabouret de bar scandinave se marie-t-il avec du doré ?
+### Le hêtre d'un tabouret de bar scandinave est-il solide ?
 
-Oui, par petites touches : des accoudoirs ou des pieds dorés réchauffent le blanc et le bois clair, dans un esprit nordique plus chic.
+C'est l'un des bois les plus durs d'Europe, utilisé depuis toujours pour les chaises de bistrot. Il encaisse sans broncher les coups de pied du quotidien.

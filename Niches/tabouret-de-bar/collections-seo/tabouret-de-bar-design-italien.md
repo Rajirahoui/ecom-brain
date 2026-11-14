@@ -1,64 +1,72 @@
 ---
 seo_titre: "Tabouret de bar design italien | Le Tabouret de Bar"
-seo_description: "Découvrez nos tabourets de bar d'inspiration design italien : velours tressé sur pied doré, transparent chromé, simili noir et or, cannage."
-intro: "Le **tabouret de bar design italien** se reconnaît à ses **lignes fluides** et à ses finitions soignées. Les nôtres en sont l'inspiration, pas l'édition : velours tressé sur pied doré, transparent chromé, simili noir et or."
+seo_description: "Retrouvez l'élégance milanaise avec un tabouret de bar inspiré du design italien : cannage, velours tressé sur pied doré, transparent, simili matelassé."
+intro: "Le **tabouret de bar design italien** mise sur les finitions et les lignes fluides, comme à Milan. Nos modèles s'en **inspirent** : cannage, velours tressé sur pied doré, coque transparente, simili matelassé."
 bouton: "Tout savoir sur le tabouret de bar design italien"
 ---
 
-## Le tabouret de bar design italien, l'élégance de Milan
+## Le tabouret de bar design italien, une affaire de finitions
 
-Chaque printemps, le Salone del Mobile de **Milan** réunit les grands éditeurs du meuble italien. Kartell y a fait du **polycarbonate** transparent une signature, Magis a imposé ses coques colorées, Calligaris et Pedrali équipent cuisines, bars et terrasses. Leur point commun : un **savoir-faire** industriel au service du designer, et une obsession des finitions qui fait la réputation des pièces haut de gamme.
+Depuis 1961, le Salone del Mobile fait de **Milan** la capitale mondiale du meuble. Le design italien y a gagné sa réputation : des formes simples, mais des finitions irréprochables, un mélange de matières nobles et un sens du détail qui ne se voit qu'à la deuxième lecture. C'est un **luxe discret**, qui préfère la qualité d'une couture à l'effet d'un logo.
 
-## Nos tabourets de bar au style design italien
+## Les icônes derrière le tabouret de bar design italien
 
-Nos modèles reprennent les codes du design italien sans en revendiquer l'édition : lignes fluides, matières nobles, détails dorés ou chromés. Deux familles se distinguent, l'une autour du doré, l'autre autour de la transparence. Toutes donnent leur hauteur d'assise et leur plan conseillé au centimètre, pour choisir le style sans se tromper de hauteur.
+Quelques pièces ont fixé les codes. En 1957, Gio Ponti dessine pour Cassina la Superleggera, une chaise si légère qu'un enfant la soulève d'un doigt. La même année, les frères Castiglioni détournent une selle de vélo en tabouret. Dans les années 2000, Kartell rend le **polycarbonate** transparent désirable. Le fil commun : des **lignes fluides**, sans angle inutile.
 
-### Tabouret de bar design italien au pied doré
+## Nos tabourets de bar inspirés du design italien
 
-Le doré, signature des intérieurs milanais, habille nos modèles les plus habillés et répond au laiton d'une suspension ou d'une robinetterie.
+Ils reprennent ces codes avec des matières et des finitions choisies.
 
-#### Tabouret de bar design italien en velours tressé
+### Le tabouret de bar design italien en cannage
 
-Des bandes de velours crème ou bleu tressées sur un cadre doré, réglables par manette.
+Le **cannage** évoque la Cesca de Marcel Breuer, que l'Italien Dino Gavina a rééditée en 1962.
 
-#### Tabouret de bar design italien noir et or
+#### Tabouret de bar design italien canné sur bois clair
 
-Simili noir sur **pieds dorés**, ou bordeaux sur pied doré réglable : l'élégance d'un bar d'hôtel.
+Un dossier ovale en cannage, une assise bouclée blanche, un piètement en bois clair : à 65 cm.
 
-### Tabouret de bar design italien transparent
+#### Tabouret de bar design italien canné sur cadre noir
 
-En hommage aux éditions en polycarbonate, nos **coques transparentes** reposent sur pieds chromés, noirs ou dorés, ou sur un pied réglable à coussin blanc.
+Un cannage de rotin dans un cadre noir, une assise épaisse en chenille noire : pour un plan de 85 à 90 cm.
 
-## Comment reconnaître un vrai tabouret de bar design italien ?
+### Le tabouret de bar design italien doré
 
-Par son éditeur et son designer, d'abord : une pièce authentique porte un nom, une date, souvent une étiquette ou un marquage sous l'assise. Par ses détails, ensuite : **acier chromé** sans bavure, soudures invisibles, coutures régulières sur le cuir. Nos modèles n'en sont pas : ce sont des tabourets d'inspiration italienne, choisis pour leur allure, et nous préférons l'écrire.
+Velours bleu ou crème tressé sur cadre doré, simili noir sur **pieds dorés** fuselés, bordeaux sur socle doré, bouclette crème aux accoudoirs dorés : le doré signe l'ensemble.
 
-## Un tabouret de bar design italien est-il plus solide ?
+### Le tabouret de bar design italien chromé
 
-Pas par nature : la solidité tient aux matériaux et à l'assemblage, pas au pays. Un grand éditeur teste ses sièges selon des normes d'usage, d'où leur réputation de tenue dans les bars d'hôtel et les restaurants. Pour juger n'importe quel tabouret, regardez la charge annoncée par le fabricant, l'épaisseur du piètement et la qualité du pied. L'élégance et le **luxe discret**, eux, se voient au premier coup d'œil.
+L'**acier chromé** porte notre simili rouge matelassé et nos coques transparentes, dans l'esprit des bars milanais.
 
-Pour un charme d'antan, voyez nos [tabourets de bar vintage](/collections/tabouret-de-bar-vintage).
+## Un tabouret de bar design italien pour un esprit hôtel
+
+Le design italien a meublé les bars des grands **hôtels** : comptoir en marbre, laiton, velours, lumière tamisée. Un tabouret qui en reprend les codes transforme un îlot en bar d'hôtel, le temps d'un apéritif. Son **élégance** tient à la retenue : peu de couleurs, des matières qui accrochent la lumière.
+
+## Inspiration ou édition : lire la fiche d'un tabouret de bar design italien
+
+Nos tabourets ne sont pas fabriqués en Italie, et nous ne prétendons pas le contraire : ils s'inspirent du **design italien** sans en être des éditions. Les pièces éditées à Milan restent **haut de gamme**, avec le prix qui va avec. Nos fiches donnent la matière réelle, la hauteur et la charge quand elle est connue.
+
+Pour l'esprit rétro, voyez nos [tabourets de bar vintage](/collections/tabouret-de-bar-vintage) ; pour d'autres formes fortes, nos [tabourets de bar design](/collections/tabouret-de-bar-design).
 
 <!-- faq -->
 
 ## Vos questions sur le tabouret de bar design italien
 
-### Un tabouret de bar design italien est-il forcément fabriqué en Italie ?
+### Vos tabourets de bar design italien sont-ils fabriqués en Italie ?
 
-Non : le terme désigne souvent un style, pas une origine. Une édition italienne porte le nom de son éditeur et de son designer ; nos modèles en reprennent l'esprit, et nous le disons.
+Non. Ils s'inspirent du design italien ; la **provenance** n'est pas italienne, et nos fiches ne disent pas autre chose.
 
-### Quel tabouret de bar design italien pour une cuisine blanche ?
+### Qu'est-ce qui distingue un tabouret de bar design italien ?
 
-Un transparent sur pieds dorés pour la légèreté, ou un velours crème tressé pour la douceur. Le doré apporte la touche milanaise sans charger.
+Les proportions et les finitions : une couture droite, un doré égal, un **mélange de matières** pensé, cannage et bois, velours et laiton.
 
-### Un tabouret de bar design italien convient-il à une petite cuisine ?
+### Un tabouret de bar design italien convient-il à une cuisine classique ?
 
-Oui, surtout en transparent : il laisse passer la lumière et s'efface dans la pièce. Les lignes fluides allègent aussi un îlot étroit.
+Très bien : le cannage et le doré dialoguent avec les moulures et le parquet en point de Hongrie.
 
-### Comment entretenir un tabouret de bar design italien doré ?
+### Comment entretenir le doré d'un tabouret de bar design italien ?
 
-Un chiffon doux et sec sur le doré, sans produit abrasif qui le raierait. Le velours se brosse, le simili s'essuie à l'eau savonneuse.
+Un chiffon en **microfibre** sec, jamais d'éponge abrasive ni de produit à base d'alcool, qui ternissent la finition dorée.
 
-### Quelle couleur pour un tabouret de bar design italien ?
+### Le cannage d'un tabouret de bar design italien est-il fragile ?
 
-Le noir et l'or pour le chic, le crème pour la douceur, le bleu profond pour l'élégance. Le transparent reste le choix le plus polyvalent.
+Il supporte le dos sans souci, mais n'aime pas les genoux ni les objets pointus. Un cannage détendu se retend à l'éponge humide.

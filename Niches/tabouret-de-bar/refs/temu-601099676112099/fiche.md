@@ -29,7 +29,7 @@
 - Veuillez noter :1. En raison du dimensionnement manuel, il peut y avoir une déviation de 1 à 2 cm
 - 2. En raison des différents écrans et réglages de résolution, la couleur réelle du produit peut légèrement différer de celle affichée sur l'image
 
-## Avis clients (4 lus sur 169, note 4.9 ; boutique 4.7 sur 20421 avis)
+## Avis clients — 169 récupérés sur 169, 40 photos : voir avis.md
 
 - 5★ Muriele Delgrosso (le 22 mai 2026, Noir / 2 pièces) : « livraison rapide, très contente de ces tabourets de bar, de très bonne qualité, assise large et surtout un dossier haut. facile à monter. je recommande. »
 - 5★ Sabrina Lollierou (le 6 juin 2025, Noir / 2 pièces) : « Magnifique tabourets, conforme aux descriptif, emballage tres soigné, arrivés sans défaut et rapidement, montage facile, ravie de mon achat. »
