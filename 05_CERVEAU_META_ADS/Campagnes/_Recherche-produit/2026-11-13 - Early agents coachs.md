@@ -10,6 +10,36 @@ statut: en cours
 Agents : `.claude/agents/coach-trendtrack.md` · `.claude/agents/coach-meta.md` · `.claude/agents/coach-aliexpress.md`.
 File des candidats : `_outils-early/pipeline-early.json`. Rapport de la nuit précédente : `2026-11-12 - Early méthode coachs par niche (nuit).md`.
 
+## ☀️ Rapport du matin — nuit du 13 au 14/11 (écrit à 05h40, complété vers 06h50)
+
+**Aucun nouveau produit validé cette nuit.** Les validés restent les deux de la veille :
+
+| Produit | Fiche | AliExpress | Pubs Meta | France |
+|---|---|---|---|---|
+| unfogged.co — tableau électrostatique | https://unfogged.co | https://fr.aliexpress.com/item/1005010198713226.html | https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=unfogged.co | ✅ libre |
+| flysaucers.com — mini drone SAUCERS | https://flysaucers.com/products/saucers-mini-indoor-outdoor-drone | https://fr.aliexpress.com/item/1005008881468489.html | https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=flysaucers.com | ⚠️ copie déconseillée (Monde Enfants depuis le 31/07) |
+
+**Ce qui a changé cette nuit (ordre de Raji)**
+- TrendTrack ne passe plus par l'agent : la session principale fait **1 recherche par passage du cron** (12/heure), par les appels gratuits du site. Aucun blocage depuis 22h24 (≈ 70 recherches).
+- Environ **780 candidats** ajoutés à la file (Bébé, Jouets en entier, Maison et jardin, Sport, Auto, Électronique, Voyage, sans niche, 6-30 fiches, langues, croissance des pubs). File totale : ≈ 2 350 boutiques, dont ≈ 1 780 à valider.
+- Le coach Meta a lu ≈ 270 pages (témoin toujours OK, aucune page suspecte, sans compte).
+
+**Pourquoi rien n'est validé** : presque toutes les boutiques qui ont des pubs actives les ont lancées en **novembre** → trop jeunes (il faut ≥ 5 pubs de plus d'1 mois). Elles sont « à surveiller » avec une date de revue en décembre.
+
+**À surveiller en priorité (pubs vers la fiche, revue début décembre)**
+- **selennya.com** (alarme anti-agression, IT) : 144 actives depuis le 08/11 → revoir le 08/12. ⚠️ France en course : ≈ 15 boutiques depuis le 02/11 (sonekla.com, sereine-et-moi.fr, myguardian.fr…) ; réserve : vigipulse.com (19/07) et eva-alert.com (23/07) ont 1 pub chacune — si c'est le même modèle, pas Early.
+- **gripo.pl** (entraîneur de préhension) 41 actives → 07/12 ; **apogeesport.net** 31 → 09/12 ; **mychodoo.com** (châle chauffant, FR) 23 → 11/12 ; **flippgrip.se** 21 → 06/12 ; **shopdiscoverygrove.com** (microscope) 15 → 10/12 ; **torinokids.pl** (circuit magnétique) 14 → 13/12.
+
+**À trancher par Raji**
+- **laradacina.ro** (biostimulant pour plantes) : rejeté (inactives > 3 × actives), mais ces inactives vont surtout vers l'accueil et le blog. Si elles ne comptent pas → « à surveiller » jusqu'au 09/12.
+- **losaria.de** : 56 pubs vers des articles « sciatique / genou » signés de faux médecins → santé, probablement hors règles.
+- **calvi.se** (imprimante portable sans encre) : pas Early (même imprimante en pub depuis le 31/01) ; en France doulia-store.com a 22 pubs depuis le 29/09.
+
+**Repérés pour le projet Tildane (ardoise LED lekverk)** : le produit est très copié — petitneon (CH), spielzeugwelt.site (DE), noviq-online.com, novawink88.com, trylavora.shop, soluneshop, thelumekia.com, pokilonmy.com, lumipen.pl, et en France **bubely.fr** et **velonnor.com**.
+
+**Autres signaux** : **fr.thegroovd.com** (cahiers magiques, FR) accélère fort (85 → 613 pubs en 3 semaines) mais tourne depuis mai : concurrent FR installé. La **couverture à colorier** est en pub depuis avril, copie déconseillée en France (middo-paris.fr 36 pubs, duune.co 26).
+
+
 ## Validés (tenus à jour par les agents)
 
 - **unfogged.co** — tableau blanc électrostatique (Electrostatic Whiteboard, 35 USD) — fiche : https://unfogged.co/products/electrostatic-whiteboard (aussi shop.unfogged.co) — pubs : https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=unfogged.co — Meta (13/11, coach-meta) : 109 actives toutes vers la fiche, 46 de plus d'1 mois 🟢, 0 de plus de 3 mois, 144 inactives, 1re pub le 03/09/2026, aucune autre marque ni autre domaine ; plus ancien vendeur au mot-clé = Unfogged (22/09), copieur tryuvo.com (3 pubs, 05/11) — France ✅ libre (0 pub sur « tableau blanc électrostatique », rien sur « statique », « adhésif », « feuille tableau blanc ») — réserves : TT voit une baisse 96 → 46 ads (Meta non : 63 pubs relancées depuis le 19/10), Wipebook (cahier effaçable, indirect) en pub depuis le 12/10, boutique « productivité » à plusieurs fiches ; revérifier les actives dans 7 j. Fournisseur : coach-aliexpress.
