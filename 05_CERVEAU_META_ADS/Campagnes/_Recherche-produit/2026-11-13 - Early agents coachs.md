@@ -945,4 +945,6 @@ Prochaine passe : coach-trendtrack — par le SITE (budget API de Raji presque �
 
 - 15/11 ≈ 00h45 — ✅ **VALIDÉ (boutique) : wyloria.com** — répulsif rats et souris (FI : 218 actives, 100 inactives, 1re 21/09, 16/92 de plus d'un mois ; ⚠️ multi-produits) · pubs https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=wyloria.com. oikota, eflame, mextoa, customprintverse → rejetés ; pomara.shop → à surveiller. Heure Meta pleine à 00h59. **TT C38 p11** : 47 en tête.
 
+- 15/11 ≈ 00h48 — AE : trycalor https://fr.aliexpress.com/item/1005012915591036.html (proche) · nuukeunderwear https://fr.aliexpress.com/item/1005007424500682.html · stationzenith https://fr.aliexpress.com/item/1005013234556370.html · qlayon https://fr.aliexpress.com/item/1005012587129434.html. **TT C38 p12** → en tête. Meta : pause 00h59 → 01h09.
+
 Prochaine passe : Meta reprend à 16h58 (témoin puis file « coachs » : kurohealth.de, izvorulsanatatii.ro…). TT : C11 niche Électronique, C12 Sports & Plein air, C13 Auto, C14 Beauté, puis Bébé (nicheSubs), puis langues de / es / it / nl, prix du best-seller 30-100, Pépites (weekly-gems) et Top Scaling ; pages 2 de C2, C3, C8 quand les niches seront faites.
