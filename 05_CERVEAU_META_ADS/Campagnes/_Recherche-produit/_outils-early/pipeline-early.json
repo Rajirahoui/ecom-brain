@@ -68183,9 +68183,20 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T04:08:22+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "compteur Meta 2, 0 pub lue : 0 pub active réelle",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=doslia.fr",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-21"
  },
  {
   "domaine": "dreamly-tn.myshopify.com",
@@ -68206,9 +68217,24 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T04:13:15+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 14,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": false,
+   "plus_ancienne_pub": "2026-11-12",
+   "liens": "13 lues sur 14, toutes vers l'accueil (page Dreamly), du 12/11",
+   "note": "liens vers l'accueil ; trop jeune et trop petit",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=dreamly-tn.myshopify.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "raison": "liens vers la page d'accueil : 14 actives, 13 lues, toutes vers dreamly-tn.myshopify.com/ (pas la fiche des bouchons d'oreilles) ; en plus toutes du 12/11",
+  "rejete_le": "2026-11-14"
  },
  {
   "domaine": "someoparis.com",
@@ -68229,9 +68255,20 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T04:13:15+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=someoparis.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-21"
  },
  {
   "domaine": "vyvafrance.fr",
@@ -68252,9 +68289,23 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T04:13:15+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 17,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-09",
+   "liens": "17 vers /products/friteuse-vyva-tempuraze (page VYVA), du 09/11",
+   "note": "trop jeune (09/11) et trop petit (17 actives)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=vyvafrance.fr",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-09"
  },
  {
   "domaine": "dacarina.com",
@@ -68276,9 +68327,23 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T04:18:16+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 12,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-04",
+   "liens": "12 vers /products/crochets (page Dacarina), du 04/11",
+   "note": "trop jeune (04/11) et trop petit (12 actives)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=dacarina.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-04"
  },
  {
   "domaine": "kraftglut.de",
@@ -68301,9 +68366,23 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T04:23:17+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 27,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": false,
+   "plus_ancienne_pub": "2026-11-02",
+   "liens": "4 lues sur 27, toutes vers l'accueil kraftglut.de/ (pages Sarah Nacke, Andreas Degner), depuis le 02/11",
+   "note": "trop jeune (02/11) et trop petit (27 actives) ; liens lus vers l'accueil : à rejeter si ça se confirme",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=kraftglut.de",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-02"
  },
  {
   "domaine": "klair-online.com",
@@ -68352,9 +68431,23 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T04:33:20+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 6,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-09",
+   "liens": "6 vers /products/llave-maestra-360-top-de-ventas (page « Maria recomienda »), du 09/11",
+   "note": "trop jeune (09/11) et trop petit (6 actives)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=valestoregt.myshopify.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-09"
  },
  {
   "domaine": "luzdemirada.com",
@@ -68375,9 +68468,25 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T04:33:20+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 29,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-09",
+   "liens": "29 vers /products/corrector-de-ojeras-cc-con-espejo (page Luz de Mirada), du 09/11",
+   "note": "cosmétique : hors règles",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=luzdemirada.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "raison": "hors règles (cosmétique) : les 29 pubs actives (09/11) vendent un correcteur de cernes CC avec miroir",
+  "produit_pubs": "correcteur de cernes CC avec miroir (cosmétique)",
+  "rejete_le": "2026-11-14"
  },
  {
   "domaine": "bryn-oficial.online",
@@ -68399,9 +68508,23 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T04:33:20+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 24,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-07",
+   "liens": "24 vers /products/canasto-parrillero-360 (page BRYN), du 07/11",
+   "note": "trop jeune (07/11) et trop petit (24 actives)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=bryn-oficial.online",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-07"
  },
  {
   "domaine": "pokko.cl",
@@ -68915,5 +69038,39 @@
   "ajoute_le": "2026-11-14T05:33:16+01:00",
   "par": "session principale (TT sans agent)",
   "note": "survie / plein air ? 132 ads TT (161 → 143 depuis le 02/11), 293 au total, pas de fiche dans TT : nature à préciser (guide numérique possible)"
+ },
+ {
+  "domaine": "getankora.de",
+  "produit": "Ankora - Car Defender",
+  "fiche": "https://getankora.de/products/ankora-samtpfote",
+  "prix": 49.99,
+  "devise": "EUR",
+  "niche": "Pet Supplies",
+  "passe": "site : Pet Supplies croissance ≥ +20 % 7 j (tri activeAds, page 1)",
+  "tt": {
+   "ads": 25,
+   "fiches": 2,
+   "creation": "2026-08-22",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    4,
+    1,
+    0,
+    0,
+    1,
+    17,
+    16,
+    19,
+    15,
+    0,
+    15
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T05:53:21+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "protection de siège auto pour chien « Car Defender » : 231 ads TT au total, 15-19 par semaine depuis septembre (pubs depuis le 31/08 : probablement plus de 2 mois)"
  }
 ]
