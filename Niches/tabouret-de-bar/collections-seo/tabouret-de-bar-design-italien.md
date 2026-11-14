@@ -11,11 +11,11 @@ Chaque printemps, le Salone del Mobile de **Milan** réunit les grands éditeurs
 
 ## Nos tabourets de bar au style design italien
 
-Nos modèles reprennent les codes du design italien sans en revendiquer l'édition : lignes fluides, matières nobles, détails dorés ou chromés. Deux familles se distinguent.
+Nos modèles reprennent les codes du design italien sans en revendiquer l'édition : lignes fluides, matières nobles, détails dorés ou chromés. Deux familles se distinguent, l'une autour du doré, l'autre autour de la transparence. Toutes donnent leur hauteur d'assise et leur plan conseillé au centimètre, pour choisir le style sans se tromper de hauteur.
 
 ### Tabouret de bar design italien au pied doré
 
-Le doré, signature des intérieurs milanais, habille nos modèles les plus habillés.
+Le doré, signature des intérieurs milanais, habille nos modèles les plus habillés et répond au laiton d'une suspension ou d'une robinetterie.
 
 #### Tabouret de bar design italien en velours tressé
 

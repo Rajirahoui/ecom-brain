@@ -11,11 +11,11 @@ Le vrai vintage est ancien : un objet d'au moins vingt ou trente ans, chiné en 
 
 ## Les modèles de tabouret de bar vintage
 
-Nos tabourets vintage puisent dans plusieurs époques. Chacun raconte une histoire différente, du café parisien au diner américain, en passant par le salon des années 70.
+Nos tabourets vintage puisent dans plusieurs époques. Chacun raconte une histoire différente, du café parisien au diner américain, en passant par le salon des années 70. Tous sont neufs : ils ont l'allure d'autrefois sans les soudures fatiguées ni les vis qui prennent du jeu.
 
 ### Tabouret de bar vintage façon cuir
 
-Le simili prend l'allure d'un vieux cuir, avec le confort d'un siège rembourré.
+Le simili prend l'allure d'un vieux cuir, avec le confort d'un siège rembourré et un entretien bien plus simple : une éponge, un savon doux, et c'est fait.
 
 #### Tabouret de bar vintage marron surpiqué
 

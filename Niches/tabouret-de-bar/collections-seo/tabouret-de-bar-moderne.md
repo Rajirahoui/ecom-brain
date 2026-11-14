@@ -11,11 +11,11 @@ Dans le langage courant, les deux se confondent. Pour les historiens du design, 
 
 ## Les modèles de tabouret de bar moderne
 
-Le tabouret moderne se reconnaît à sa sobriété : peu de décor, des lignes nettes, une matière bien choisie. Il se décline en deux grandes familles, selon le confort recherché.
+Le tabouret moderne se reconnaît à sa sobriété : peu de décor, des lignes nettes, une matière bien choisie. Il se décline en deux grandes familles, selon le confort recherché. Dans les deux cas, la règle reste la même : une forme simple, une couleur maîtrisée, et une hauteur choisie d'après le plan.
 
 ### Tabouret de bar moderne rembourré
 
-Velours, tissu ou simili, avec un dossier et souvent un vérin : le confort au service de lignes simples.
+Velours, tissu ou simili, avec un dossier et souvent un vérin : le confort au service de lignes simples, pour des repas qui durent sans fatiguer le dos.
 
 #### Tabouret de bar moderne en velours
 

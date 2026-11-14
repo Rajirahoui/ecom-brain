@@ -11,7 +11,7 @@ Trois traits suffisent à le reconnaître. Des **lignes simples**, sans ornement
 
 ## Les couleurs d'un tabouret de bar scandinave
 
-Le style nordique joue une palette courte, pensée pour la lumière rare des hivers du Nord. Elle se décline en deux grandes familles, du plus doux au plus graphique.
+Le style nordique joue une palette courte, pensée pour la lumière rare des hivers du Nord. Elle se décline en deux grandes familles, du plus doux au plus graphique. Le bois clair en reste le fil conducteur, du hêtre des pieds au chêne des plateaux.
 
 ### Tabouret de bar scandinave blanc et bois
 
@@ -19,7 +19,7 @@ Le duo fondateur : la **coque blanche** sur pieds en hêtre, ou le bois clair à
 
 #### Tabouret de bar scandinave crème
 
-La bouclette crème aux accoudoirs dorés réchauffe le blanc d'une touche de douceur.
+La bouclette crème aux accoudoirs dorés, sur pieds en bois, réchauffe le blanc d'une touche de douceur et de lumière.
 
 #### Tabouret de bar scandinave en lin
 
