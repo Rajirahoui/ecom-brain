@@ -109851,7 +109851,9 @@
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=heelrelax.online"
   },
   "note_meta": "✅ VALIDÉ 14/11 22h08 (boutique, ⚠️) : 145 actives, 0 inactive, 1re pub 18/09, 36/90 de plus d un mois. Chaussette / orthèse épine calcanéenne (TR). ⚠️ pubs 100 % vers un advertorial, angle douleur au talon.",
-  "valide_le": "2026-11-14"
+  "valide_le": "2026-11-14",
+  "ae": "https://fr.aliexpress.com/item/1005012512562355.html",
+  "ae_comparaison": "chaussettes de soutien voûte plantaire à coussinet gel (type proche)"
  },
  {
   "domaine": "nurvico.com",
@@ -109934,7 +109936,9 @@
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=sleepkindly.dk"
   },
   "note_meta": "✅ VALIDÉ 14/11 22h08 (boutique) : 165 actives, 238 inactives (≤ 3×), 1re pub 21/09, 14/70 de plus d un mois, vers les fiches. Surmatelas / matelas « Comfort » et « Essential » (DK).",
-  "valide_le": "2026-11-14"
+  "valide_le": "2026-11-14",
+  "ae": "https://fr.aliexpress.com/item/1005013336200624.html",
+  "ae_comparaison": "surmatelas mémoire de forme (type proche ; modèle Comfort à confirmer)"
  },
  {
   "domaine": "colette-confort.ca",
@@ -110429,7 +110433,9 @@
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=cafora.shop"
   },
   "note_meta": "✅ VALIDÉ 14/11 22h23 (boutique) : 150 actives, 0 inactive, 1re pub 10/09, 35/110 de plus d un mois, 0 de plus de 3 mois, vers la fiche. Percolateur électrique classique (Cafora).",
-  "valide_le": "2026-11-14"
+  "valide_le": "2026-11-14",
+  "ae": "https://fr.aliexpress.com/item/1005007915518639.html",
+  "ae_comparaison": "percolateur électrique inox (type identique, à comparer)"
  },
  {
   "domaine": "vontario.com",
@@ -110459,14 +110465,27 @@
   },
   "priorite": "coachs",
   "rang": -8833,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T20:42:18+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 187,
+   "lues": 60,
+   "plus_ancienne": "2026-10-30",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T22:28+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=vontario.com"
+  },
+  "revoir_le": "2026-11-30",
+  "note_meta": "coupe-ongles à long manche, depuis le 30/10"
  },
  {
   "domaine": "renhjalte.dk",
-  "produit": "Djuprengöringstabletter för tvättmaskin – 12 st",
-  "fiche": "https://renhjalte.dk/products/se-djuprengoringstabletter-for-tvattmaskin",
+  "produit": "Pastilles de nettoyage pour lave-linge (12 pièces) + chiffons magiques",
+  "fiche": "https://renhjalte.dk/products/dk-dybderensningstabletter-til-vaskemaskine",
   "prix": 449,
   "devise": "SEK",
   "niche": "toutes",
@@ -110488,9 +110507,22 @@
   },
   "priorite": "coachs",
   "rang": -8832,
-  "statut": "a-valider",
+  "statut": "valide",
   "ajoute_le": "2026-11-14T20:42:18+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 157,
+   "lues": 90,
+   "plus_ancienne": "2026-10-05",
+   "plus_1_mois": 5,
+   "plus_3_mois": 0,
+   "liens": "54× dybderensningstabletter-til-vaskemaskine | 36× magiske-pudseklude",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T22:28+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=renhjalte.dk"
+  },
+  "note_meta": "✅ VALIDÉ 14/11 22h30 (boutique) : 157 actives, 10 inactives, 1re pub 04/10, 5/90 de plus d un mois, vers les fiches. Pastilles de nettoyage pour lave-linge + chiffons magiques (DK) ; même produit chez hjemzen.dk.",
+  "valide_le": "2026-11-14"
  },
  {
   "domaine": "mallownutrition.com",
@@ -110520,13 +110552,26 @@
   },
   "priorite": "coachs",
   "rang": -8831,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T20:42:18+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 266,
+   "lues": 110,
+   "plus_ancienne": "2026-10-26",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T22:28+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=mallownutrition.com"
+  },
+  "revoir_le": "2026-11-26",
+  "note_meta": "armoise / noix noire (complément santé), depuis le 26/10"
  },
  {
   "domaine": "wigiverse.com",
-  "produit": "Wigiverse 16 Inch Curly Hair Topper",
+  "produit": "Complément capillaire bouclé 16 pouces (hair topper)",
   "fiche": "https://wigiverse.com/products/wigiverse-16-inch-curly-hair-topper",
   "prix": 48.99,
   "devise": "USD",
@@ -110552,9 +110597,22 @@
   },
   "priorite": "coachs",
   "rang": -8830,
-  "statut": "a-valider",
+  "statut": "valide",
   "ajoute_le": "2026-11-14T20:42:18+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 176,
+   "lues": 89,
+   "plus_ancienne": "2026-09-16",
+   "plus_1_mois": 21,
+   "plus_3_mois": 0,
+   "liens": "66× wigiverse-16-inch-curly-hair-topper",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T22:28+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=wigiverse.com"
+  },
+  "note_meta": "✅ VALIDÉ 14/11 22h30 (boutique) : 176 actives, 9 inactives, 1re pub 16/09, 21/89 de plus d un mois, vers la fiche. Complément capillaire bouclé 16 pouces (hair topper).",
+  "valide_le": "2026-11-14"
  },
  {
   "domaine": "laboratorioamericano.myshopify.com",
@@ -110579,9 +110637,22 @@
   },
   "priorite": "coachs",
   "rang": -8829,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T20:42:18+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 68,
+   "lues": 68,
+   "plus_ancienne": "2026-10-22",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T22:28+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=laboratorioamericano.myshopify.com"
+  },
+  "revoir_le": "2026-11-22",
+  "note_meta": "régulateur de sucre (santé), depuis le 22/10"
  },
  {
   "domaine": "vardagsverket.nu",
@@ -123280,6 +123351,593 @@
   "rang": 1556,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:22:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tryproperware.com",
+  "produit": "Indonesian Teak Utensil Set",
+  "fiche": "https://tryproperware.com/products/teak-utensil-set",
+  "prix": 69.95,
+  "devise": "USD",
+  "niche": "Home & Garden",
+  "passe": "C25 ouvrir Maison & Jardin × 30-59 ads × créées < 90 j × trafic ≤ 20K, tri ads (14/11 22h28) p2",
+  "tt": {
+   "ads": 46,
+   "fiches": 23,
+   "creation": "2026-09-30",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    23,
+    40,
+    47,
+    54,
+    74,
+    75
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1557,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:28:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "dk.tinatitanium.se",
+  "produit": "Glaslock",
+  "fiche": "https://dk.tinatitanium.se/products/glaslock",
+  "prix": 299,
+  "devise": "SEK",
+  "niche": "Home & Garden",
+  "passe": "C25 ouvrir Maison & Jardin × 30-59 ads × créées < 90 j × trafic ≤ 20K, tri ads (14/11 22h28) p2",
+  "tt": {
+   "ads": 46,
+   "fiches": 7,
+   "creation": "2026-09-13",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    0,
+    0,
+    0,
+    0,
+    63,
+    126,
+    196,
+    197
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1558,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:28:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "h1uwrn-xy.myshopify.com",
+  "produit": "AquaShield® – Protección impermeable invisible para cualquier superficie.",
+  "fiche": "https://h1uwrn-xy.myshopify.com/products/aquashield%C2%AE-proteccion-impermeable-invisible-para-cualquier-superficie",
+  "prix": 44990,
+  "devise": "ARS",
+  "niche": "Home & Garden",
+  "passe": "C25 ouvrir Maison & Jardin × 30-59 ads × créées < 90 j × trafic ≤ 20K, tri ads (14/11 22h28) p2",
+  "tt": {
+   "ads": 45,
+   "fiches": 2,
+   "creation": "2026-10-20",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    6,
+    29,
+    56,
+    67
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1559,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:28:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lojaalvori.com.br",
+  "produit": "[BLACK] Power Bank 20.000mAh Solar com Cabos Embutidos e Display Digital - 50%OFF + FRETE GRÁTIS",
+  "fiche": "https://lojaalvori.com.br/products/black-power-bank-20-000mah-solar-com-cabos-embutidos-e-display-digital-frete-gratis",
+  "prix": 197.9,
+  "devise": "BRL",
+  "niche": "Home & Garden",
+  "passe": "C25 ouvrir Maison & Jardin × 30-59 ads × créées < 90 j × trafic ≤ 20K, tri ads (14/11 22h28) p2",
+  "tt": {
+   "ads": 45,
+   "fiches": 63,
+   "creation": "2026-10-05",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    3,
+    9,
+    6,
+    20,
+    40
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1560,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:28:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "beenobserve.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Home & Garden",
+  "passe": "C25 ouvrir Maison & Jardin × 30-59 ads × créées < 90 j × trafic ≤ 20K, tri ads (14/11 22h28) p2",
+  "tt": {
+   "ads": 44,
+   "fiches": null,
+   "creation": "2026-08-26",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    1,
+    19,
+    41
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1561,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:28:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "homelyst.se",
+  "produit": "Homelyst - Äggkokare i mikrovågsugn",
+  "fiche": "https://homelyst.se/products/mikrovagsugnspocher-for-agg",
+  "prix": 299,
+  "devise": "SEK",
+  "niche": "Home & Garden",
+  "passe": "C25 ouvrir Maison & Jardin × 30-59 ads × créées < 90 j × trafic ≤ 20K, tri ads (14/11 22h28) p2",
+  "tt": {
+   "ads": 44,
+   "fiches": 13,
+   "creation": "2026-10-12",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    10,
+    8,
+    9,
+    16,
+    36
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1562,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:28:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "pawzneedlove.com",
+  "produit": "Grinch Snowman Wall Hanging Crochet Pattern",
+  "fiche": "https://pawzneedlove.com/products/grinch-snowman-wall-hanging-pattern-christmas-door-decor-amigurumi-grinch-pdf-winter-holiday-crochet-pattern-handmade-decor",
+  "prix": 4.9,
+  "devise": "USD",
+  "niche": "Home & Garden",
+  "passe": "C25 ouvrir Maison & Jardin × 30-59 ads × créées < 90 j × trafic ≤ 20K, tri ads (14/11 22h28) p2",
+  "tt": {
+   "ads": 44,
+   "fiches": 87,
+   "creation": "2026-10-07",
+   "w1": "2026-10-26",
+   "visites": 2841,
+   "courbe": [
+    36,
+    36,
+    36
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1563,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:28:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nordicbed.dk",
+  "produit": "Nordic Bed 2-i-1 Dyne – dyne og betræk i ét",
+  "fiche": "https://nordicbed.dk/products/nordic-bed-2-i-1-dyne",
+  "prix": 599,
+  "devise": "DKK",
+  "niche": "Home & Garden",
+  "passe": "C25 ouvrir Maison & Jardin × 30-59 ads × créées < 90 j × trafic ≤ 20K, tri ads (14/11 22h28) p2",
+  "tt": {
+   "ads": 43,
+   "fiches": 4,
+   "creation": "2026-10-17",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    6,
+    8,
+    16,
+    40,
+    34
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1564,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:28:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mamba-art.com",
+  "produit": "Orologio da Parete Gmt Data 35cm",
+  "fiche": "https://mamba-art.com/products/products-orologio-da-parete-gmt-35cm-data",
+  "prix": 119.9,
+  "devise": "EUR",
+  "niche": "Home & Garden",
+  "passe": "C25 ouvrir Maison & Jardin × 30-59 ads × créées < 90 j × trafic ≤ 20K, tri ads (14/11 22h28) p2",
+  "tt": {
+   "ads": 43,
+   "fiches": 335,
+   "creation": "2026-09-13",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    4,
+    6,
+    15,
+    49,
+    34,
+    38,
+    30,
+    21,
+    40
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1565,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:28:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "resonancebooks.com",
+  "produit": "How to Read a Set of Plans — Companion Guide 01",
+  "fiche": "https://resonancebooks.com/products/how-to-read-a-set-of-plans",
+  "prix": 9.9,
+  "devise": "SGD",
+  "niche": "Home & Garden",
+  "passe": "C25 ouvrir Maison & Jardin × 30-59 ads × créées < 90 j × trafic ≤ 20K, tri ads (14/11 22h28) p2",
+  "tt": {
+   "ads": 43,
+   "fiches": 5,
+   "creation": "2026-09-02",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    5,
+    12,
+    23,
+    19,
+    34,
+    47,
+    57,
+    56,
+    42
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1566,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:28:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "maravilhasdomundomoderno.site",
+  "produit": "Bolsa Organizadora de Documentos",
+  "fiche": "https://maravilhasdomundomoderno.site/products/bolsa-organizadora-de-documentos",
+  "prix": 179.9,
+  "devise": "BRL",
+  "niche": "Home & Garden",
+  "passe": "C25 ouvrir Maison & Jardin × 30-59 ads × créées < 90 j × trafic ≤ 20K, tri ads (14/11 22h28) p2",
+  "tt": {
+   "ads": 43,
+   "fiches": 100,
+   "creation": "2026-09-06",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    12,
+    10,
+    12,
+    21,
+    105,
+    103,
+    139,
+    93,
+    87,
+    60,
+    47
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1567,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:28:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lafriteusejoyeuse.com",
+  "produit": "Méga Pack La Friteuse Joyeuse · Les 6 livres complets + 9 bonus",
+  "fiche": "https://lafriteusejoyeuse.com/products/mega-pack-la-friteuse-joyeuse-les-6-livres-complets-9-bonus",
+  "prix": 37,
+  "devise": "EUR",
+  "niche": "Home & Garden",
+  "passe": "C25 ouvrir Maison & Jardin × 30-59 ads × créées < 90 j × trafic ≤ 20K, tri ads (14/11 22h28) p2",
+  "tt": {
+   "ads": 43,
+   "fiches": 16,
+   "creation": "2026-09-10",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    50,
+    23,
+    30,
+    22,
+    19,
+    13,
+    68,
+    54,
+    44,
+    43
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1568,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:28:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "noordello.no",
+  "produit": "Noordello™ - Magnetisk Skohorn",
+  "fiche": "https://noordello.no/products/magnetisk-skohorn",
+  "prix": 349,
+  "devise": "SEK",
+  "niche": "Home & Garden",
+  "passe": "C25 ouvrir Maison & Jardin × 30-59 ads × créées < 90 j × trafic ≤ 20K, tri ads (14/11 22h28) p2",
+  "tt": {
+   "ads": 42,
+   "fiches": 12,
+   "creation": "2026-08-27",
+   "w1": "2026-08-31",
+   "visites": 1101,
+   "courbe": [
+    10,
+    20,
+    32,
+    32,
+    24,
+    24,
+    39,
+    74,
+    53,
+    41,
+    50
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1569,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:28:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "escurrepro.shop",
+  "produit": "Escurridor con Drenaje",
+  "fiche": "https://escurrepro.shop/products/escurridor-con-drenaje",
+  "prix": 39990,
+  "devise": "ARS",
+  "niche": "Home & Garden",
+  "passe": "C25 ouvrir Maison & Jardin × 30-59 ads × créées < 90 j × trafic ≤ 20K, tri ads (14/11 22h28) p2",
+  "tt": {
+   "ads": 42,
+   "fiches": 5,
+   "creation": "2026-10-16",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    10,
+    16,
+    29,
+    44
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1570,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:28:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "simpleclean.com.co",
+  "produit": "New Clear Clogged or Sluggish Septic Tanks & Drain Fields FAST",
+  "fiche": "https://simpleclean.com.co/products/new-clear-clogged-or-sluggish-septic-tanks-drain-fields-fast",
+  "prix": 49.99,
+  "devise": "USD",
+  "niche": "Home & Garden",
+  "passe": "C25 ouvrir Maison & Jardin × 30-59 ads × créées < 90 j × trafic ≤ 20K, tri ads (14/11 22h28) p2",
+  "tt": {
+   "ads": 42,
+   "fiches": 1,
+   "creation": "2026-09-14",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    14,
+    36,
+    50,
+    61,
+    68,
+    61,
+    49,
+    35
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1571,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:28:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "shop.hollence.com",
+  "produit": "Full-Coverage Thermal Fleece Hood",
+  "fiche": "https://shop.hollence.com/products/3-in-1-winter-hood",
+  "prix": 9.99,
+  "devise": "USD",
+  "niche": "Home & Garden",
+  "passe": "C25 ouvrir Maison & Jardin × 30-59 ads × créées < 90 j × trafic ≤ 20K, tri ads (14/11 22h28) p2",
+  "tt": {
+   "ads": 42,
+   "fiches": 33,
+   "creation": "2026-10-22",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    50,
+    51
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1572,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:28:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "brodmastaren.com",
+  "produit": "Brödmästaren™ - Bivaxpåse för färskt bröd",
+  "fiche": "https://brodmastaren.com/products/brodmastaren",
+  "prix": 299,
+  "devise": "SEK",
+  "niche": "Home & Garden",
+  "passe": "C25 ouvrir Maison & Jardin × 30-59 ads × créées < 90 j × trafic ≤ 20K, tri ads (14/11 22h28) p2",
+  "tt": {
+   "ads": 41,
+   "fiches": 1,
+   "creation": "2026-08-26",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    13,
+    17,
+    29
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1573,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:28:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kjekko.com",
+  "produit": "FlexWeld™ 360",
+  "fiche": "https://kjekko.com/products/flexweld%E2%84%A2-360",
+  "prix": 1249,
+  "devise": "NOK",
+  "niche": "Home & Garden",
+  "passe": "C25 ouvrir Maison & Jardin × 30-59 ads × créées < 90 j × trafic ≤ 20K, tri ads (14/11 22h28) p2",
+  "tt": {
+   "ads": 40,
+   "fiches": 11,
+   "creation": "2026-08-28",
+   "w1": "2026-08-24",
+   "visites": 0,
+   "courbe": [
+    30,
+    8,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1574,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:28:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "bultman.se",
+  "produit": "Bultmans Pannlampa",
+  "fiche": "https://bultman.se/products/pannlampa",
+  "prix": 329,
+  "devise": "SEK",
+  "niche": "Home & Garden",
+  "passe": "C25 ouvrir Maison & Jardin × 30-59 ads × créées < 90 j × trafic ≤ 20K, tri ads (14/11 22h28) p2",
+  "tt": {
+   "ads": 40,
+   "fiches": 3,
+   "creation": "2026-10-12",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    9,
+    36,
+    22,
+    30,
+    39
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1575,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:28:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "byreed.store",
+  "produit": "test",
+  "fiche": "https://byreed.store/products/test",
+  "prix": 2,
+  "devise": "USD",
+  "niche": "Home & Garden",
+  "passe": "C25 ouvrir Maison & Jardin × 30-59 ads × créées < 90 j × trafic ≤ 20K, tri ads (14/11 22h28) p2",
+  "tt": {
+   "ads": 39,
+   "fiches": 1,
+   "creation": "2026-10-22",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    1,
+    6,
+    42,
+    43
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1576,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:28:26+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
