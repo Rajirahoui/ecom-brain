@@ -64139,5 +64139,65 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T01:38:20+01:00",
   "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "niniquu.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "USD",
+  "niche": "sans niche",
+  "passe": "site : SANS niche 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 0,
+   "creation": "2026-08-19",
+   "w1": "2026-09-07",
+   "visites": 49139,
+   "courbe": [
+    5,
+    29,
+    17,
+    18,
+    44,
+    29,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:43:18+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "pas de fiche dans TT, 296 ads TT au total (pic 44) : nature à préciser"
+ },
+ {
+  "domaine": "dradstedis.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "sans niche",
+  "passe": "site : SANS niche 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 5,
+   "creation": "2026-10-16",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    6,
+    4,
+    3,
+    1
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:43:18+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "pas de fiche dans TT, 87 ads TT au total : nature à préciser"
  }
 ]
