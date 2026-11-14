@@ -41141,9 +41141,21 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T21:59:12+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 9,
+   "lues": 9,
+   "plus_ancienne": "2026-10-27",
+   "plus_1_mois": 0,
+   "plus_3_mois": null,
+   "liens": "9× fiche ceinture anti-coliques bébé",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T13:41+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=bellybear.shop"
+  },
+  "revoir_le": "2026-11-27"
  },
  {
   "domaine": "korvana.online",
@@ -41166,9 +41178,21 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T21:59:12+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 11,
+   "lues": 11,
+   "plus_ancienne": "2026-11-08",
+   "plus_1_mois": 0,
+   "plus_3_mois": null,
+   "liens": "9× fiche fer à souder | 2× autre produit",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T13:41+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=korvana.online"
+  },
+  "revoir_le": "2026-12-08"
  },
  {
   "domaine": "dareeliterie.online",
@@ -41217,9 +41241,21 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T21:59:12+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 10,
+   "lues": 10,
+   "plus_ancienne": "2026-10-26",
+   "plus_1_mois": 0,
+   "plus_3_mois": null,
+   "liens": "10× fiche poupée princesse",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T13:41+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=snuggity.com"
+  },
+  "revoir_le": "2026-11-26"
  },
  {
   "domaine": "gxwfj3-nb.myshopify.com",
@@ -41266,9 +41302,21 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T21:59:12+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 8,
+   "lues": 8,
+   "plus_ancienne": "2026-11-02",
+   "plus_1_mois": 0,
+   "plus_3_mois": null,
+   "liens": "8× fiche christbaeumli",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T13:41+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=gipfelzwaergli.ch"
+  },
+  "revoir_le": "2026-12-02"
  },
  {
   "domaine": "afrinovag.com",
@@ -59424,9 +59472,21 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T00:05:19+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 5,
+   "lues": 5,
+   "plus_ancienne": "2026-11-09",
+   "plus_1_mois": 0,
+   "plus_3_mois": null,
+   "liens": "5× fiche ballon flottant",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T13:41+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=kickhover.com"
+  },
+  "revoir_le": "2026-12-09"
  },
  {
   "domaine": "theppcup.com",
