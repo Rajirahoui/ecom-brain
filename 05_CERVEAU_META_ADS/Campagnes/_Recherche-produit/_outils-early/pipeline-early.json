@@ -67128,5 +67128,30 @@
   "ajoute_le": "2026-11-14T03:38:20+01:00",
   "par": "session principale (TT sans agent)",
   "note": "animaux, DE : 91 ads TT, 14 → 72 depuis le 02/11 (boutique du 04/11) ; best-seller TT = don « 3 repas pour chats sauvés » : produit réel à préciser"
+ },
+ {
+  "domaine": "solarisluces.myshopify.com",
+  "produit": "Luces Luciérnaga Solares",
+  "fiche": "https://solarisluces.myshopify.com/products/luces-luciernaga-solares",
+  "prix": 990,
+  "devise": "UYU",
+  "niche": "sans niche",
+  "passe": "site : langue es, ≥ 30 ads (créées depuis le 15/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 54,
+   "fiches": 2,
+   "creation": "2026-10-23",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    39,
+    58,
+    50
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T03:53:17+01:00",
+  "par": "session principale (TT sans agent)"
  }
 ]
