@@ -1,0 +1,140 @@
+{
+ "url": "https://www.temu.com/fr/lot-de-2-tabourets-de-bar-chaises--rembourr%C3%A9es-en-velours-avec--assise-rembourr%C3%A9e-douce-cadre-en-acier-robuste-si%C3%A8ges-confortables-pour-%C3%AElot-de-cuisine-bar-%C3%A0-domicile-vert-42x47x105-cm-g-606167120107797.html",
+ "goodsId": 606167120107797,
+ "name": "Lot de 2 tabourets de bar, chaises modernes rembourrées en velours avec dossier, assise rembourrée douce, cadre en acier robuste, sièges confortables pour îlot de cuisine, bar à domicile, vert, 42X47X105 cm",
+ "price": "112,25€",
+ "sold": 0,
+ "gallery": [
+  "https://img.kwcdn.com/product/open/0e96e9b32be94f54b2299301d753d4f4-goods.jpeg",
+  "https://img.kwcdn.com/product/open/a90616cefa14414bbadd9f3fedbd50e0-goods.jpeg",
+  "https://img.kwcdn.com/product/open/0e96e9b32be94f54b2299301d753d4f4-goods.jpeg",
+  "https://img.kwcdn.com/product/open/98d1492d98f14585ad79c758cf754c74-goods.jpeg",
+  "https://img.kwcdn.com/product/open/ed771366d3844377be4db44a09b346e3-goods.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Métal",
+    "Bois dur"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Bohème"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Espèces d'arbres",
+   "values": [
+    "Bois dur"
+   ],
+   "refPid": 4097,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Type de formation de bois",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 4098,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Assemblé ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 6495,
+   "referenceId": 0
+  },
+  {
+   "key": "Niveau de ressort à gaz",
+   "values": [
+    "Sans tige de levage de gaz"
+   ],
+   "refPid": 7973,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "G7MK95G89Q"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "HK"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "img": "https://img.kwcdn.com/product/open/1cd3fa47a4a7456fbccf8fddad32f41d-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/adf22256867047b29a6871be58e54195-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/934f6565648f4514aab028fca3bca8b7-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/488b42b32c774973941310a7f11a3f94-goods.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:Style1",
+   "price": "112,25€",
+   "stock": 11
+  }
+ ],
+ "review": {},
+ "reviews": []
+}
