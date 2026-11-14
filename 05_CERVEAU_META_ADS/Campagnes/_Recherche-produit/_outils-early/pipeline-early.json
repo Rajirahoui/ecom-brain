@@ -68547,9 +68547,23 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T04:33:20+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 10,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-01",
+   "liens": "10 vers /products/walkie-talkie-videollamadas (page Pokko), du 01/11",
+   "note": "trop jeune (01/11) et trop petit (10 actives)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=pokko.cl",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-01"
  },
  {
   "domaine": "acercut.myshopify.com",
@@ -68571,9 +68585,23 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T04:33:20+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 11,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-05",
+   "liens": "11 vers /products/acercut (page ACER CUT), du 05/11",
+   "note": "trop jeune (05/11) et trop petit (11 actives)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=acercut.myshopify.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-05"
  },
  {
   "domaine": "5cxweu-qn.myshopify.com",
@@ -68595,9 +68623,23 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T04:38:15+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 61,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-13",
+   "liens": "59 lues sur 61, toutes vers /products/pelet-soba (page Peletsobamcom), du 13/11",
+   "note": "trop jeune (toutes du 13/11) ; 61 actives",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=5cxweu-qn.myshopify.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-13"
  },
  {
   "domaine": "memicam.com",
@@ -68618,9 +68660,24 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T04:43:14+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 13,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": false,
+   "plus_ancienne_pub": "2026-11-10",
+   "liens": "13 vers l'accueil memicam.com/ (page Memicam), du 10/11",
+   "note": "liens vers l'accueil ; trop jeune et trop petit",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=memicam.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "raison": "liens vers la page d'accueil : 13 actives, toutes vers memicam.com/ (pas une fiche produit) ; en plus toutes du 10/11",
+  "rejete_le": "2026-11-14"
  },
  {
   "domaine": "bellezaimport.online",
@@ -68642,9 +68699,25 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T04:48:16+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 6,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": false,
+   "plus_ancienne_pub": "2026-11-04",
+   "liens": "5 vers /products/shampo-musa + 1 WhatsApp (pages Belleza Import), depuis le 04/11",
+   "note": "cosmétique : hors règles",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=bellezaimport.online",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "raison": "hors règles (cosmétique) : les pubs actives vendent un shampoing (/products/shampo-musa), pas la chaise portable vue dans TT",
+  "produit_pubs": "shampoing « Musa » (cosmétique)",
+  "rejete_le": "2026-11-14"
  },
  {
   "domaine": "trendhanemtr.myshopify.com",
@@ -68665,10 +68738,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T04:58:24+01:00",
   "par": "session principale (TT sans agent)",
-  "note": "traceur GPS de voiture, TR : 97 ads TT au total en 1 semaine"
+  "note": "traceur GPS de voiture, TR : 97 ads TT au total en 1 semaine",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=trendhanemtr.myshopify.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-21"
  },
  {
   "domaine": "8enk0s-xq.myshopify.com",
@@ -68691,10 +68775,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T04:58:24+01:00",
   "par": "session principale (TT sans agent)",
-  "note": "« HYTTEVAKT Pro » (surveillance de chalet ?), SE : 40 → 64 ads"
+  "note": "« HYTTEVAKT Pro » (surveillance de chalet ?), SE : 40 → 64 ads",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "mot-clé pollué (compteur 102 : Mitsubishi Motors Taiwan, enkibio.com, etc.) : 0 pub lue vers la boutique",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=8enk0s-xq.myshopify.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-21"
  },
  {
   "domaine": "rohahomear.myshopify.com",
@@ -68717,9 +68812,24 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T04:58:24+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 40,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-11",
+   "liens": "34 /products/almohada-ergonomica + 6 /products/botas-antigravedad-de-inversion-roha (page Roha Home), du 11/11",
+   "note": "trop jeune (11/11) et trop petit (40 actives)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=rohahomear.myshopify.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-11",
+  "produit_pubs": "oreiller ergonomique (34 sur 40) ; les bottes d'inversion vues dans TT n'ont que 6 pubs"
  },
  {
   "domaine": "cleorase.com",
@@ -68742,10 +68852,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T04:58:24+01:00",
   "par": "session principale (TT sans agent)",
-  "note": "« Cleora », vision claire par tous les temps (anti-buée ?), SE : 117 ads TT au total, 36-39 par semaine depuis le 26/10"
+  "note": "« Cleora », vision claire par tous les temps (anti-buée ?), SE : 117 ads TT au total, 36-39 par semaine depuis le 26/10",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=cleorase.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-21"
  },
  {
   "domaine": "pomoera.com",
