@@ -28412,8 +28412,8 @@
  },
  {
   "domaine": "aurorashop.se",
-  "produit": "Värmestrumpor",
-  "fiche": "https://aurorashop.se/products/varmestrumpor",
+  "produit": "Pince de préhension ergonomique avec compteur (SE)",
+  "fiche": "https://aurorashop.se/products/ergonomisk-handtranare-med-raknare",
   "prix": 895.0,
   "niche": "à classer (a-relire)",
   "passe": "rattrapage a-relire.json : relu sur la boutique (products.json, 1 à 7 fiches), TT bloqué par sa limite de recherches donc chiffres TT absents (fiche publiée le 2026-09-29)",
@@ -28426,10 +28426,24 @@
    "courbe": []
   },
   "priorite": "coachs",
-  "statut": "a-valider",
+  "statut": "valide",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
   "par": "coach-trendtrack",
-  "rang": -29000
+  "rang": -29000,
+  "meta": {
+   "actives": 278,
+   "lues": 119,
+   "plus_ancienne": "2026-10-02",
+   "plus_1_mois": 50,
+   "plus_3_mois": 0,
+   "liens": "111× ergonomisk-handtranare-med-raknare",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T00:26+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=aurorashop.se"
+  },
+  "note_meta": "✅ VALIDÉ 15/11 00h26 (boutique) : 278 actives, 157 inactives, 1re pub 07/09, 50/119 de plus d un mois, vers la fiche. Pince de préhension ergonomique avec compteur (SE) — même produit que lullandroot.com (validé) ; chaussettes chauffantes en inactives.",
+  "ae": "https://fr.aliexpress.com/item/1005010572765368.html",
+  "valide_le": "2026-11-15"
  },
  {
   "domaine": "autarka-shop.com",
@@ -30804,7 +30818,7 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
   "par": "coach-trendtrack",
-  "rang": 1302
+  "rang": -25000
  },
  {
   "domaine": "justmylight.com",
@@ -31984,7 +31998,7 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
   "par": "coach-trendtrack",
-  "rang": 255
+  "rang": -25000
  },
  {
   "domaine": "mynurvik.com",
@@ -84846,7 +84860,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 298,
+  "rang": -25000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:34:13+01:00",
   "par": "session principale (TT sans agent)"
@@ -85618,7 +85632,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 327,
+  "rang": -25000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:37:53+01:00",
   "par": "session principale (TT sans agent)"
@@ -85649,7 +85663,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 328,
+  "rang": -25000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:37:53+01:00",
   "par": "session principale (TT sans agent)"
@@ -89315,7 +89329,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 474,
+  "rang": -25000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:12:56+01:00",
   "par": "session principale (TT sans agent)"
@@ -89526,7 +89540,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 481,
+  "rang": -25000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:12:56+01:00",
   "par": "session principale (TT sans agent)"
@@ -90567,7 +90581,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 516,
+  "rang": -25000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:31:27+01:00",
   "par": "session principale (TT sans agent)"
@@ -91370,7 +91384,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 545,
+  "rang": -25000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:41:31+01:00",
   "par": "session principale (TT sans agent)"
@@ -92635,7 +92649,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 589,
+  "rang": -25000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:46:15+01:00",
   "par": "session principale (TT sans agent)"
@@ -92663,7 +92677,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 590,
+  "rang": -25000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:46:15+01:00",
   "par": "session principale (TT sans agent)"
@@ -92693,7 +92707,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 591,
+  "rang": -25000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:46:15+01:00",
   "par": "session principale (TT sans agent)"
@@ -92726,7 +92740,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 592,
+  "rang": -25000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:46:15+01:00",
   "par": "session principale (TT sans agent)"
@@ -92753,7 +92767,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 593,
+  "rang": -25000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:46:15+01:00",
   "par": "session principale (TT sans agent)"
@@ -92787,7 +92801,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 594,
+  "rang": -25000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:46:15+01:00",
   "par": "session principale (TT sans agent)"
@@ -92822,7 +92836,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 595,
+  "rang": -25000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:46:15+01:00",
   "par": "session principale (TT sans agent)"
@@ -93080,7 +93094,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 604,
+  "rang": -25000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:52:40+01:00",
   "par": "session principale (TT sans agent)"
@@ -94214,9 +94228,21 @@
   },
   "priorite": "coachs",
   "rang": -30000,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T18:22:24+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 1004,
+   "lues": 119,
+   "plus_ancienne": "2026-10-04",
+   "plus_1_mois": 7,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T00:25+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=soumoracrafted.com"
+  },
+  "note_meta": "coussins personnalisés sous licences (Godzilla, Nightmare Before Christmas) — propriété intellectuelle de tiers"
  },
  {
   "domaine": "shoptheosli.com",
@@ -94244,13 +94270,26 @@
   },
   "priorite": "coachs",
   "rang": -30000,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T18:22:24+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 348,
+   "lues": 93,
+   "plus_ancienne": "2026-10-28",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T00:25+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=shoptheosli.com"
+  },
+  "revoir_le": "2026-11-28",
+  "note_meta": "collagène liquide (santé), advertorial « vétérinaire japonais », depuis le 28/10"
  },
  {
   "domaine": "nuukeunderwear.com",
-  "produit": "The Built-In Bra Tank",
+  "produit": "Débardeur à soutien-gorge intégré (Nuuke)",
   "fiche": "https://nuukeunderwear.com/products/the-built-in-bra-tank",
   "prix": 39.99,
   "devise": "USD",
@@ -94276,9 +94315,22 @@
   },
   "priorite": "coachs",
   "rang": -30000,
-  "statut": "a-valider",
+  "statut": "valide",
   "ajoute_le": "2026-11-14T18:22:24+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 402,
+   "lues": 117,
+   "plus_ancienne": "2026-10-03",
+   "plus_1_mois": 23,
+   "plus_3_mois": 0,
+   "liens": "59× the-built-in-bra-tank | 50× pages/6-reasons-lp",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T00:26+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=nuukeunderwear.com"
+  },
+  "note_meta": "✅ VALIDÉ 15/11 00h26 (boutique) : 402 actives, 104 inactives, 1re pub 26/09, 23/117 de plus d un mois, vers la fiche. Débardeur à soutien-gorge intégré — déjà décliné en version FR (fr-fr/products/debardeur…).",
+  "valide_le": "2026-11-15"
  },
  {
   "domaine": "montessoridays.com",
@@ -94309,9 +94361,22 @@
   },
   "priorite": "coachs",
   "rang": -30000,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T18:22:24+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 268,
+   "lues": 120,
+   "plus_ancienne": "2026-10-07",
+   "plus_1_mois": 4,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T00:25+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=montessoridays.com"
+  },
+  "revoir_le": "2026-11-18",
+  "note_meta": "dinosaure magnétique Montessori + cible velcro : 4/120 de plus d un mois → relire le 18/11"
  },
  {
   "domaine": "getcoolabah.com",
@@ -113103,7 +113168,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -8777,
+  "rang": -25000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T20:51:22+01:00",
   "par": "session principale (TT sans agent)"
@@ -113132,7 +113197,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -8776,
+  "rang": -25000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T20:51:22+01:00",
   "par": "session principale (TT sans agent)"
@@ -113222,7 +113287,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -8773,
+  "rang": -25000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T20:51:22+01:00",
   "par": "session principale (TT sans agent)"
@@ -113251,7 +113316,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -8772,
+  "rang": -25000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T20:51:22+01:00",
   "par": "session principale (TT sans agent)"
@@ -113305,7 +113370,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -8770,
+  "rang": -25000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T20:51:22+01:00",
   "par": "session principale (TT sans agent)"
@@ -113339,7 +113404,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -8769,
+  "rang": -25000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T20:51:22+01:00",
   "par": "session principale (TT sans agent)"
@@ -113366,7 +113431,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -8768,
+  "rang": -25000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T20:51:22+01:00",
   "par": "session principale (TT sans agent)"
@@ -113391,7 +113456,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -8767,
+  "rang": -25000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T20:51:22+01:00",
   "par": "session principale (TT sans agent)"
@@ -113443,7 +113508,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -8765,
+  "rang": -25000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T20:51:22+01:00",
   "par": "session principale (TT sans agent)"
@@ -116038,7 +116103,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1295,
+  "rang": -25000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:06:16+01:00",
   "par": "session principale (TT sans agent)"
@@ -116120,7 +116185,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1298,
+  "rang": -25000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:06:16+01:00",
   "par": "session principale (TT sans agent)"
@@ -118538,7 +118603,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1384,
+  "rang": -25000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:42:12+01:00",
   "par": "session principale (TT sans agent)"
@@ -133146,6 +133211,346 @@
   "rang": -26000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T00:16:53+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lojavivace.com",
+  "produit": "Sutiã Modelador Vivace Comfort",
+  "fiche": "https://lojavivace.com/products/sutia-modelador-vivace-comfort-compre-1-leve-3",
+  "prix": 99.9,
+  "devise": "BRL",
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h24) p8",
+  "tt": {
+   "ads": 115,
+   "fiches": 25,
+   "creation": "2026-10-05",
+   "w1": "2026-10-05",
+   "visites": 3289,
+   "courbe": [
+    20,
+    20,
+    19,
+    11,
+    27,
+    81
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -25000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:25:43+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tryellavia.com",
+  "produit": "Ellavia Vitamin B1+ Allithiamine with B Complex Blend",
+  "fiche": "https://tryellavia.com/products/ellavia-vitamin-b1-allithiamine-with-b-complex-blend",
+  "prix": 39.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h24) p8",
+  "tt": {
+   "ads": 114,
+   "fiches": 3,
+   "creation": "2026-09-05",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    9,
+    19,
+    78,
+    39,
+    64,
+    85,
+    75,
+    25,
+    64
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -25000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:25:43+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tryalvora.com",
+  "produit": "Alvora Hydrocolloid Roll",
+  "fiche": "https://tryalvora.com/products/alvora-hydrocolloid-roll",
+  "prix": 42.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h24) p8",
+  "tt": {
+   "ads": 114,
+   "fiches": 1,
+   "creation": "2026-08-27",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    3,
+    1,
+    2,
+    2,
+    6,
+    2,
+    10,
+    35,
+    58,
+    81,
+    88
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -25000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:25:43+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "cloudninehair.fr",
+  "produit": "The Airshot Pro Volumizers",
+  "fiche": "https://cloudninehair.fr/products/the-airshot-pro-volumising-set",
+  "prix": 99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h24) p8",
+  "tt": {
+   "ads": 114,
+   "fiches": 32,
+   "creation": "2026-08-19",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    101,
+    121,
+    124,
+    125,
+    124,
+    103,
+    58,
+    66,
+    128,
+    114
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -25000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:25:43+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tonomax-ar.myshopify.com",
+  "produit": "Shampoo colorante instantáneo TonoMax",
+  "fiche": "https://tonomax-ar.myshopify.com/products/shampoo-colorante-instantaneo-tonomax",
+  "prix": 44990,
+  "devise": "ARS",
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h24) p8",
+  "tt": {
+   "ads": 114,
+   "fiches": 1,
+   "creation": "2026-08-18",
+   "w1": "2026-08-17",
+   "visites": 794,
+   "courbe": [
+    5,
+    6,
+    6,
+    9,
+    11,
+    20,
+    46,
+    53,
+    31,
+    77,
+    55,
+    79,
+    113
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -25000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:25:43+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "debardeur.myfrinta.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h24) p8",
+  "tt": {
+   "ads": 114,
+   "fiches": null,
+   "creation": "2026-08-30",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    64,
+    58,
+    58,
+    60,
+    100,
+    94
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -25000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:25:43+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "es.myfrinta.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h24) p8",
+  "tt": {
+   "ads": 113,
+   "fiches": null,
+   "creation": "2026-08-30",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    27,
+    39,
+    61,
+    60,
+    100,
+    105
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -25000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:25:43+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "shopravia.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h24) p8",
+  "tt": {
+   "ads": 112,
+   "fiches": 2,
+   "creation": "2026-09-04",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    23,
+    61,
+    58,
+    79,
+    95,
+    108
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -25000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:25:43+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lenbody.pl",
+  "produit": "Peptydowy Olejek do Ciała LEN BODY 240 ml",
+  "fiche": "https://lenbody.pl/products/lenbody-olejek",
+  "prix": 139,
+  "devise": "PLN",
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h24) p8",
+  "tt": {
+   "ads": 111,
+   "fiches": 6,
+   "creation": "2026-09-15",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    26,
+    73,
+    106
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -25000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:25:43+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "vitarialife.com",
+  "produit": "FlexiTrainer™ - Bande de résistance Total Body",
+  "fiche": "https://vitarialife.com/products/flexitrainer-bande-de-resistance-total-body",
+  "prix": 39.9,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h24) p8",
+  "tt": {
+   "ads": 110,
+   "fiches": 30,
+   "creation": "2026-09-04",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    2,
+    3,
+    20,
+    50,
+    81,
+    100,
+    103,
+    94,
+    107
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -25000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:25:43+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "soltven.com",
+  "produit": "Portable Storage Case for DJI Osmo Pocket 4/3, Hard Shell Carrying Case with Filter & SD Card Slots",
+  "fiche": "https://soltven.com/products/102301",
+  "prix": 18.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h24) p8",
+  "tt": {
+   "ads": 110,
+   "fiches": 17,
+   "creation": "2026-09-05",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    84
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -25000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:25:43+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]

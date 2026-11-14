@@ -1,0 +1,153 @@
+{
+ "url": "https://www.temu.com/fr/tabouret-de-bar---40-x-32-x-74-cm-si%C3%A8ge-d-int%C3%A9rieur-moderne-pour-cuisine-et-salon-g-606699410796294.html",
+ "goodsId": 606699410796294,
+ "name": "Tabouret de bar gris clair 40 x 32 x 74 cm, siège d'intérieur moderne pour cuisine et salon",
+ "price": "56,96€",
+ "sold": 0,
+ "gallery": [
+  "https://img.kwcdn.com/product/open/f6638e69ba0e4fe297a885cded645443-goods.jpeg",
+  "https://img.kwcdn.com/product/open/28cc29dc2e6a48f3a401c1e30ff3c3a9-goods.jpeg",
+  "https://img.kwcdn.com/product/open/f6638e69ba0e4fe297a885cded645443-goods.jpeg",
+  "https://img.kwcdn.com/product/open/66e3123e632c452c8f8c36a9b18dee0d-goods.jpeg",
+  "https://img.kwcdn.com/product/open/e133802b25ba4fcbb7b878d12a21b78e-goods.jpeg",
+  "https://img.kwcdn.com/product/open/07bde82b40504ba29030963d9e78c5bb-goods.jpeg",
+  "https://img.kwcdn.com/product/open/c0e4794c9c6046ce81ace1dfb9d385bb-goods.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Métal",
+    "Panneau à base de bois"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Européen"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Espèces d'arbres",
+   "values": [
+    "Bois dur"
+   ],
+   "refPid": 4097,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Type de formation de bois",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 4098,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Assemblé ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 6495,
+   "referenceId": 0
+  },
+  {
+   "key": "Niveau de ressort à gaz",
+   "values": [
+    "Sans tige de levage de gaz"
+   ],
+   "refPid": 7973,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "2QMV8660W4"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "HK"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "img": "https://img.kwcdn.com/product/open/7736a72aedac405787c7e57733d88856-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/0e49f7932a424cdc8444d4ddc7663afd-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/2469e68ee6464514874ab328755c4a38-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/de7a657a64f249bca01024b4afe2f23c-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/853da615cde94c6b87fab6818f453ef6-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/113d22010fcc46e6a7858b3291641ca2-goods.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:G6518",
+   "price": "56,96€",
+   "stock": 3
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 1,
+  "boutique_score": 1
+ },
+ "reviews": []
+}
