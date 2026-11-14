@@ -1,3 +1,10 @@
+MISE À JOUR DU 14/11 13h10 — PLUS AUCUN AGENT (ordre de Raji, prime sur TOUT ce qui suit, y compris le bloc des 3 agents du 13/11)
+Raji : « l'agent, il est détecté par Meta et par TrendTrack, c'est pour ça qu'il bloque ; utilise Playwright via les appels API comme avant, n'utilise plus les agents ».
+- TOUT se fait dans la SESSION PRINCIPALE, à chaque passage du cron, sans lancer d'agent (ni coach-trendtrack, ni coach-meta, ni coach-aliexpress) ;
+- un Chrome par tâche, en parallèle comme avant : playwright-meta = TrendTrack (aides tt-helpers.js + tt-page.js), playwright-fb = Bibliothèque Meta (meta-check.js puis meta-rythme.js), playwright-ae = AliExpress ;
+- le 14/11 vers 13h05, le Chrome Meta « buggait » : profil mis de côté (`~/.claude/pw-fb-profile.bug-1411`), nouveau profil vierge créé au même endroit ;
+- À CHAQUE PASSAGE : (1) TrendTrack : 1 recherche au plus (règles de rythme plus bas) ; (2) Meta : un lot de 4 à 5 pages via ctx.__metaCheck (≈ 50 pages/heure, témoin à la 1re page de chaque heure), en commençant par REVÉRIFIER les boutiques mises « à surveiller » ou « rejeté » par les agents pour « 0 pub » (Raji a vérifié : Meta affichait à tort « aucune publicité ») ; (3) AliExpress pour chaque nouveau validé.
+
 MISE À JOUR DU 13/11 22h15 — TRENDTRACK SANS AGENT (ordre de Raji, prime sur les blocs suivants pour TrendTrack)
 « Avant, quand on ne passait pas par des agents, ça tournait très bien en appels API » + « passe par les appels API gratuits ». Donc :
 - la recherche TrendTrack se fait DANS LA SESSION PRINCIPALE, à chaque passage du cron, PAS par l'agent coach-trendtrack (il ne sert plus pour l'instant) ;
