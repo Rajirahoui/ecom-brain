@@ -72938,10 +72938,22 @@
   },
   "priorite": "coachs",
   "rang": 0,
-  "statut": "en-validation",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T15:37:09+01:00",
   "par": "session principale (TT sans agent)",
   "meta": {
+   "actives": 8803,
+   "lues": 100,
+   "plus_ancienne": "2026-10-05",
+   "plus_1_mois": 83,
+   "plus_3_mois": 0,
+   "liens": "fiches « personalized name watch »",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T15:55+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=glotedes.shop"
+  },
+  "note_meta": "pas Early : même marque sur glotedes.com depuis le 08/12/2025 (23 743 pubs inactives)",
+  "meta_avant": {
    "actives": 8803,
    "lues": 100,
    "plus_ancienne": "2026-10-05",
@@ -72951,8 +72963,7 @@
    "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
    "lu_le": "2026-11-14T15:52+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=glotedes.shop"
-  },
-  "note_meta": "Meta 1 ✅ : 8 803 actives, 1re pub 05/10, 83/100 de plus d un mois, 0 de plus de 3 mois. Reste : inactives, mot-clé produit avant J-90, France"
+  }
  },
  {
   "domaine": "namestyled.com",
@@ -72981,10 +72992,22 @@
   },
   "priorite": "coachs",
   "rang": 1,
-  "statut": "en-validation",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T15:37:09+01:00",
   "par": "session principale (TT sans agent)",
   "meta": {
+   "actives": 2808,
+   "lues": 80,
+   "plus_ancienne": "2026-10-03",
+   "plus_1_mois": 80,
+   "plus_3_mois": 0,
+   "liens": "fiches « a1506 watch » (un prénom par fiche)",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T15:55+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=namestyled.com"
+  },
+  "note_meta": "boutique conforme (2 808 actives, 1 314 inactives, 1res pubs 24/09, 0 de plus de 3 mois) MAIS produit pas Early : la montre gravée au prénom tourne chez glotedes.com depuis le 08/12/2025 (23 743 pubs inactives). À signaler à Raji.",
+  "meta_avant": {
    "actives": 2808,
    "lues": 80,
    "plus_ancienne": "2026-10-03",
@@ -72994,8 +73017,7 @@
    "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
    "lu_le": "2026-11-14T15:52+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=namestyled.com"
-  },
-  "note_meta": "Meta 1 ✅ : 2 808 actives, 1re pub 03/10, 80/80 de plus d un mois, 0 de plus de 3 mois. Même produit que glotedes (montre prénom personnalisée)"
+  }
  },
  {
   "domaine": "bellutia.eu",
