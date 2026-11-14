@@ -691,4 +691,6 @@ Prochaine passe : coach-trendtrack — par le SITE (budget API de Raji presque �
 
 - 14/11 ≈ 13h55 — **Meta, session principale** — **pmjpq4-zi.myshopify.com** (montre connectée) : 26 actives, 25 de plus d'1 mois, 0 de plus de 3 mois, toutes vers la fiche → trop petit (< 60), revoir le 21/11 ; klair-online.com 13 actives vers l'accueil → rejeté ; bbydream-chile.online 5 (07/11), unap1u-im 5 (12/11) → à surveiller ; nuvorabuys 0 → 21/11. TrendTrack : nouveautés depuis le 12/11 toujours à 2.
 
+- 14/11 ≈ 14h00 — **Meta, session principale** — nidou-france.fr (coussin de grossesse, FR) 10 actives depuis le 03/11 → 03/12 ; abracosdemae.com.br 7 (13/11) → 13/12 ; alexyw, soltaro.pl 0 → 21/11 ; **dozy-wake.com** : mot-clé pollué (« dozy » → Dozy Oats, Dozzi…), 0 pub vers le domaine → à relire en expression exacte.
+
 Prochaine passe : TrendTrack (session principale) — **tous les axes sont lus** ; TT n'a presque pas indexé de nouvelles boutiques depuis hier. Jusqu'à ce qu'il en indexe : **1 recherche toutes les 30 min** (au lieu de 5), « nouveautés » SANS niche, créées depuis le 12/11, ≥ 5 ads, ≤ 10 fiches, tri `newest` ; dès qu'elles reviennent, reprendre la méthode 013 niche par niche sur ces nouvelles boutiques. Coach Meta : 15e heure lancée à 06h43 jusqu'à ≈ 09h00 (basse Pet Supplies à partir de paworaliving.com).
