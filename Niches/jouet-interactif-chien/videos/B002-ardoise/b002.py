@@ -38,7 +38,7 @@ EQUIPE = ICI.parents[3] / '05_CERVEAU_META_ADS' / 'Equipe_Ads'
 W, H, FPS, N_IMAGES = 720, 1280, 30, 1230
 PROJET = 'TDN-B002-ardoise'
 
-PLAFOND = 500.0          # crédits, toute la créa (clés + Grok + reprises). Relevé seulement sur un « oui » écrit de Raji.
+PLAFOND = 545.0          # crédits, toute la créa (clés + Grok + reprises). Relevé à 545 sur le « oui » écrit de Raji (14/11, 1A).
 SOLDE_PLANCHER = 20.0    # on ne descend jamais sous ce solde kie.ai
 PRIX_CLE = 4.0           # google/nano-banana-edit, kie.ai/pricing relevé le 14/11 (journal : 4,0 cr par image)
 PRIX_GROK_S = 4.5        # grok-imagine-video-1-5-preview 720p, par seconde (journal : 4,5 cr pour 1 s)
@@ -166,7 +166,9 @@ _SOLEIL = "4) under the removed sticker, the glowing yellow-orange sun continues
 CONSIGNES_CLE = {
     'P08': _BALLON, 'P09': _BALLON, 'P10': _BALLON, 'P11': _BALLON,
     'P12': ("5) behind the removed sticker there is only the plain light wall, the white door frame and, where it covered him, the "
-            "boy's short dark hair; "),
+            "boy's short dark hair; 6) the big blurry out-of-focus adult fingertip in the foreground at the bottom left corner MUST "
+            "stay exactly where it is, same size, same blur, light fair skin; the blue and green glowing neon drawings on the board "
+            "keep exactly the same strokes as in the original, none added, none removed; "),
     'P22': _SOLEIL, 'P23': _SOLEIL,
     'P24': ("4) the first line of hand lettering reads 'LED NOTE': the word 'NOTE', to the right of 'LED', is partly hidden by the "
             "sticker and only its lower part is visible; redraw only the hidden upper parts of its letters so that it reads 'NOTE', "
