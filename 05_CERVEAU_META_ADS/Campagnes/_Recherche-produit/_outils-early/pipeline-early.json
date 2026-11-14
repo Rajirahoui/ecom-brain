@@ -66142,5 +66142,56 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T02:58:32+01:00",
   "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "jyrkon.shop",
+  "produit": "Custom Fit Seat Covers for Cars, SUVs & Trucks",
+  "fiche": "https://jyrkon.shop/products/custom-fit-car-seat-covers",
+  "prix": 59.95,
+  "devise": "USD",
+  "niche": "sans niche",
+  "passe": "site : SANS niche 6-10 fiches 10-29 ads (page 3)",
+  "tt": {
+   "ads": 12,
+   "fiches": 9,
+   "creation": "2026-10-13",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    4,
+    2,
+    8
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T03:03:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "zeolora.com",
+  "produit": "Silk Sleep Mask",
+  "fiche": "https://zeolora.com/products/silk-sleep-mask",
+  "prix": 19.99,
+  "devise": "EUR",
+  "niche": "sans niche",
+  "passe": "site : SANS niche 6-10 fiches 10-29 ads (page 3)",
+  "tt": {
+   "ads": 10,
+   "fiches": 6,
+   "creation": "2026-10-08",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    10,
+    1,
+    5,
+    4
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T03:03:34+01:00",
+  "par": "session principale (TT sans agent)"
  }
 ]
