@@ -17,13 +17,13 @@ CORPS_OK = (
     "## Bien choisir son tabouret de bar en bois\n\n"
     "Un tabouret de bar en bois massif apporte de la chaleur à une cuisine. Le chêne, l'acacia et le teck "
     "vieillissent bien, et une assise ronde se glisse sous le plan. Les nœuds du bois racontent l'arbre, "
-    "une finition naturelle les laisse voir. Un bois **dur et huilé** dure. " + REMPLI + "\n\n"
+    "une finition naturelle les laisse voir. Un bois **dur et huilé** dure, surtout en **bois massif**. " + REMPLI + "\n\n"
     "## Quel bois pour un tabouret de bar en cuisine ?\n\n"
     "Passez une **huile de protection** deux fois par an. " + REMPLI + "\n\n"
     "### Le chêne, roi du tabouret de bar en bois\n\n"
-    "Le chêne est dense et se ponce. " + REMPLI + "\n\n"
+    "Le **chêne massif** est dense et se ponce. " + REMPLI + "\n\n"
     "#### Tabouret de bar en bois de chêne massif\n\n"
-    "Il pèse plus lourd et se rénove. " + REMPLI + "\n\n"
+    "Il pèse plus lourd et se **rénove au ponçage**. " + REMPLI + "\n\n"
     "## Stabiliser un tabouret de bar en bois\n\n"
     "Resserrez les vis après **un mois d'usage**, puis à chaque saison. Un **style rustique** accepte les marques.\n\n"
     "## Entretenir un tabouret de bar en bois\n\n"
@@ -33,15 +33,15 @@ CORPS_OK = (
 
 FAQ_OK = (
     ("Un tabouret de bar en bois supporte-t-il l'humidité ?",
-     "Oui, s'il est huilé : l'huile ferme les pores du bois et l'eau perle au lieu d'entrer. Essuyez tout de même vite."),
+     "Oui, s'il est **huilé** : l'huile ferme les pores du bois et l'eau perle au lieu d'entrer. Essuyez tout de même vite."),
     ("Faut-il huiler un tabouret de bar en bois neuf ?",
      "Pas tout de suite si la finition est vernie. Un bois brut ou huilé, lui, gagne à recevoir une couche dès le premier mois."),
     ("Un tabouret de bar en bois raye-t-il le parquet ?",
      "Ses pieds peuvent marquer un parquet tendre. Collez des patins en feutre dessous et changez-les dès qu'ils s'usent."),
     ("Quel tabouret de bar en bois pour un îlot de 90 cm ?",
-     "Un modèle de 60 à 65 cm d'assise, pour garder 25 à 30 cm entre l'assise et le dessus du plan."),
+     "Un modèle de **60 à 65 cm d'assise**, pour garder 25 à 30 cm entre l'assise et le dessus du plan."),
     ("Combien de temps dure un tabouret de bar en bois ?",
-     "Des années, s'il est massif et entretenu : on le resserre, on le ponce, on le réhuile, et il repart."),
+     "Des années, s'il est **massif et entretenu** : on le resserre, on le ponce, on le réhuile, et il repart."),
 )
 
 
@@ -190,3 +190,31 @@ def test_espace_insecable_avant_ponctuation_haute():
     assert cs.md_vers_html("### Va-t-il avec un sol noir ?") == "<h3>Va-t-il avec un sol noir ?</h3>"
     assert cs.md_vers_html("Oui : il va ; partout !") == "<p>Oui : il va ; partout !</p>"
     assert cs.faq_en_lignes(source_ok(faq=(("Q ?", "R : oui."),))) == "Q ?|R : oui."
+
+
+def test_gras_dans_la_faq_converti():
+    src = source_ok(faq=(("Q ?", "R **gras** ici."),))
+    assert cs.faq_en_lignes(src) == "Q ?|R <strong>gras</strong> ici."
+
+
+def test_gras_par_section_h2():
+    sans = CORPS_OK.replace("**un mois d'usage**", "un mois d'usage").replace("**style rustique**", "style rustique")
+    erreurs = cs.controler(source_ok(corps=sans), SEM)
+    assert any("section" in e and "Stabiliser" in e for e in erreurs), erreurs
+
+
+def test_gras_total_compte_la_faq():
+    sans_faq = tuple((q, r.replace("**", "")) for q, r in FAQ_OK)
+    erreurs = cs.controler(source_ok(faq=sans_faq), SEM)
+    assert any("FAQ" in e and "<strong>" in e for e in erreurs), erreurs
+
+
+def test_titres_gabarit_repetes_sur_le_site():
+    pages = []
+    for h, mot in [("tabouret-de-bar-bois", "en bois"), ("tabouret-de-bar-metal", "en métal"),
+                   ("tabouret-de-bar-tissu", "en tissu"), ("tabouret-de-bar-cuir", "en cuir"),
+                   ("tabouret-de-bar-velours", "en velours")]:
+        pages.append(source_ok(handle=h, corps=f"## Les modèles de tabouret de bar {mot}\n\nTexte.", faq=()))
+    erreurs = cs.controler_site(pages, hn_accueil=[])
+    assert any("gabarit" in e for e in erreurs), erreurs
+    assert not any("gabarit" in e for e in cs.controler_site(pages[:4], hn_accueil=[]))

@@ -53,7 +53,10 @@ MARQUEUR_FAQ = "<!-- faq -->"
 # Bornes (14/11) : texte du bas et FAQ
 H2_MIN, H2_MAX = 4, 6
 MOTS_MIN, MOTS_MAX = 400, 900
-GRAS_MIN, GRAS_MAX = 8, 16
+GRAS_MIN, GRAS_MAX = 14, 26          # intro + texte du bas + FAQ (règle de Raji : 2 à 3 par grande section)
+GRAS_PAR_SECTION = 2                  # chaque section H2 du texte du bas
+GRAS_FAQ_MIN = 3
+GABARIT_MAX_PAGES = 4                 # un même squelette de titre (mot-clé retiré) sur 4 pages au plus
 LIENS_MAX = 5
 FAQ_MIN, FAQ_MAX = 4, 6
 REPONSE_MIN, REPONSE_MAX = 15, 90
@@ -188,7 +191,11 @@ def md_vers_html(md: str) -> str:
 
 def faq_en_lignes(src: Source) -> str:
     """Valeur du metafield tbar.faq : une ligne « question|réponse » par question."""
-    return "\n".join(f"{_insecables(q)}|{_insecables(r)}" for q, r in src.faq)
+    return "\n".join(f"{_insecables(q)}|{_gras(_insecables(r))}" for q, r in src.faq)
+
+
+def _gras(t: str) -> str:
+    return re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", t)
 
 
 def normaliser(t: str) -> str:
@@ -271,11 +278,18 @@ def controler(src: Source, sem: list[str]) -> list[str]:
         if not porte_mot_cle(_visible(t), h):
             err.append(f"Hn sans mot-clé : {_visible(t)}")
 
-    gras = [normaliser(_visible(g)) for g in re.findall(r"<strong>(.*?)</strong>", intro_html + corps_html)]
+    faq_html = faq_en_lignes(src)
+    gras = [normaliser(_visible(g)) for g in re.findall(r"<strong>(.*?)</strong>", intro_html + corps_html + faq_html)]
     if not GRAS_MIN <= len(gras) <= GRAS_MAX:
-        err.append(f"<strong> : {len(gras)} ({GRAS_MIN} à {GRAS_MAX})")
+        err.append(f"<strong> : {len(gras)} ({GRAS_MIN} à {GRAS_MAX}, FAQ comprise)")
     for g in sorted({g for g in gras if gras.count(g) > 1}):
         err.append(f"<strong> en double : {g}")
+    for section in re.split(r"(?=<h2>)", corps_html):
+        m = re.match(r"<h2>(.*?)</h2>", section)
+        if m and section.count("<strong>") < GRAS_PAR_SECTION:
+            err.append(f"section « {_visible(m.group(1))} » : {section.count('<strong>')} <strong> ({GRAS_PAR_SECTION} minimum)")
+    if src.faq and faq_html.count("<strong>") < GRAS_FAQ_MIN:
+        err.append(f"FAQ : {faq_html.count('<strong>')} <strong> ({GRAS_FAQ_MIN} minimum)")
 
     liens = re.findall(r'href="([^"]+)"', corps_html)
     if not 1 <= len(liens) <= LIENS_MAX:
@@ -298,10 +312,10 @@ def controler(src: Source, sem: list[str]) -> list[str]:
         n = len(r.split())
         if not REPONSE_MIN <= n <= REPONSE_MAX:
             err.append(f"FAQ : réponse de {n} mots ({REPONSE_MIN} à {REPONSE_MAX}) : {q}")
-        if "|" in q + r or "*" in q + r:
-            err.append(f"FAQ : caractère interdit (| ou *) : {q}")
+        if "|" in q + r or "*" in q or "*" in re.sub(r"\*\*(.+?)\*\*", "", r):
+            err.append(f"FAQ : caractère interdit (| ou * hors **gras**) : {q}")
 
-    faq_txt = " ".join(f"{q} {r}" for q, r in src.faq)
+    faq_txt = " ".join(f"{q} {r.replace('**', '')}" for q, r in src.faq)
     tout = normaliser(" ".join([intro_txt, _visible(corps_html), src.seo_titre, src.seo_description, src.bouton,
                                 src.faq_titre, faq_txt]))
     for mot in INTERDITS:
@@ -322,9 +336,28 @@ def controler(src: Source, sem: list[str]) -> list[str]:
     return err
 
 
+def squelette(titre: str, handle: str) -> str:
+    """Le titre sans son mot-clé : sert à repérer un même gabarit recopié d'une collection à l'autre."""
+    t = normaliser(titre)
+    base = next(b for b in BASES if handle == b or handle.startswith(b + "-"))
+    t = re.sub(BASES[base], " ", t)
+    racines = [m.rstrip("s").rstrip("e") or m for m in handle[len(base):].split("-") if m and m not in MOTS_VIDES]
+    mots = [w for w in re.split(r"[\s']+", t) if w and w not in {"en", "de", "d", "du", "des"}
+            and not any(w.startswith(r) for r in racines if len(r) > 1)]
+    return " ".join(mots)
+
+
 def controler_site(srcs: list[Source], hn_accueil: list[str], questions_ailleurs: list[str] = ()) -> list[str]:
-    """Aucun titre ni question de FAQ en double sur le site."""
+    """Aucun titre ni question de FAQ en double sur le site, aucun gabarit de titre recopié partout."""
     err, vus = [], {}
+    gabarits: dict[str, set[str]] = {}
+    for s in srcs:
+        titres = [_visible(t) for _, t in re.findall(r"<h([1-6])>(.*?)</h\1>", md_vers_html(s.corps))]
+        for t in titres + [q for q, _ in s.faq]:
+            gabarits.setdefault(squelette(t, s.handle), set()).add(s.handle)
+    for sq, pages in sorted(gabarits.items()):
+        if len(pages) > GABARIT_MAX_PAGES:
+            err.append(f"gabarit répété sur {len(pages)} pages (max {GABARIT_MAX_PAGES}) : « {sq} » — {', '.join(sorted(pages))}")
     accueil = {normaliser(t) for t in hn_accueil}
     ailleurs = {normaliser(t) for t in questions_ailleurs}
     for s in srcs:
