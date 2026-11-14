@@ -816,4 +816,6 @@ Prochaine passe : coach-trendtrack — par le SITE (budget API de Raji presque �
 
 - 14/11 ≈ 20h04 — **Meta** — barvelle.net (fumoir à whisky, 18/10) → 18/11 ; pestzero.store (ultrasons, 26/10) → 26/11 ; domaya-home.com (moniteur 6 en 1, 21/10) → 21/11 ; helorafit.com (radio d'urgence, 11/11) → 11/12 ; lavenao.com, nenatarot (numérique) → rejetés. **TT C37 ouvrir** (création 01/04 → 15/08 × ≥ 60 ads × croissance +20 % 30 j) = 961 boutiques ; p1 : 23 en file.
 
+- 14/11 ≈ 20h08 — Heure Meta pleine (50/50), pause jusqu'à ≈ 20h29. **TT C1 départ coachs p4** (boutiques 145-192 du réglage de départ) → en file.
+
 Prochaine passe : Meta reprend à 16h58 (témoin puis file « coachs » : kurohealth.de, izvorulsanatatii.ro…). TT : C11 niche Électronique, C12 Sports & Plein air, C13 Auto, C14 Beauté, puis Bébé (nicheSubs), puis langues de / es / it / nl, prix du best-seller 30-100, Pépites (weekly-gems) et Top Scaling ; pages 2 de C2, C3, C8 quand les niches seront faites.

@@ -1,0 +1,23 @@
+{
+ "goodsId": "609323434528432",
+ "total": 1,
+ "lus": 1,
+ "avis": [
+  {
+   "id": "74739703621897904",
+   "score": 5,
+   "texte": "Super qualité, les chaises hautes sont confortables et telles que décrites sur le descriptif.",
+   "nom": "ce***az",
+   "date": "le 5 sept. 2026",
+   "variante": "Beige / 49 x 52 x 88 cm",
+   "photos": [],
+   "goodsId": "609323434528432"
+  }
+ ],
+ "similaires_ecartes": 7,
+ "urls": [
+  "https://www.temu.com/fr/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/info",
+  "https://www.temu.com/fr/api/bg/engels/reviews/similar/list"
+ ]
+}

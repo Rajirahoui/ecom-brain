@@ -1,0 +1,221 @@
+{
+ "url": "https://www.temu.com/fr/-lot-de-2-tabourets-de-bar-en-tissu-velours--assise-65h-cm-chaises-de-bar-assise-large--pieds-pieds-en-acier-chaises-hautes-pour-cuisine-salle-%C3%A0-manger-comptoir-beige-g-609323434528432.html",
+ "goodsId": 609323434528432,
+ "name": "HOMCOM Lot de 2 Tabourets de Bar en Tissu Velours Côtelé, Assise 65H cm, Chaises de Bar, Assise Large, Repose-Pieds, Pieds en Acier, Chaises Hautes pour Cuisine, Salle à Manger, Comptoir, Beige",
+ "price": "105,78€",
+ "sold": "8 ventes",
+ "gallery": [
+  "https://img-eu.kwcdn.com/local-goods-img/217a7c27d8/13d2de81-c063-4094-955c-be07b3351f33.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/217a7c27d8/dc84ad81-50f2-4791-8957-17818c6f80ae.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/217a7c27d8/3fafdd26-c325-4349-a6c9-ef41435486f8.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/217a7c27d8/a7695807-f9e9-4e35-8804-9d428b51bce5.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/217a7c27d8/b8d6d936-fb91-4536-b081-efccfa58ed6d.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/217a7c27d8/f134b0ee-f2b7-43ef-bac9-5dfdacf7997d.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/217a7c27d8/1bea8bec-db9e-4d76-9ced-e6a3d923f223.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/217a7c27d8/38529820-06c7-4709-81cc-6654cbbbae1d.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/217a7c27d8/a5ac0801-1561-4c55-89c0-3590a35e8f91.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Type de chaise",
+   "values": [
+    "Avec bras"
+   ],
+   "refPid": 509,
+   "referenceId": 0
+  },
+  {
+   "key": "Caractéristiques",
+   "values": [
+    "Autres caractéristiques"
+   ],
+   "refPid": 185,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/f6aa09eb-4600-4413-8054-c95bce0733e8.png.slim.png"
+  },
+  {
+   "key": "Matériau du cadre",
+   "values": [
+    "Acier au carbone"
+   ],
+   "refPid": 186,
+   "referenceId": 0
+  },
+  {
+   "key": "Matériau de remplissage",
+   "values": [
+    "Pas de Padding"
+   ],
+   "refPid": 188,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Modèle de dos",
+   "values": [
+    "Dos solide"
+   ],
+   "refPid": 189,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Moderne"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Matériau de rembourrage",
+   "values": [
+    "autre"
+   ],
+   "refPid": 476,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/6b356522-f32e-4554-8ef3-de7bf001e264.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Espèces d'arbres",
+   "values": [
+    "Liège"
+   ],
+   "refPid": 4097,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Matériau",
+   "values": [
+    "Panneau à base de bois",
+    "Métal"
+   ],
+   "refPid": 12,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Type de formation de bois",
+   "values": [
+    "Contreplaqué (panneau à noyau mince)"
+   ],
+   "refPid": 4098,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Marque",
+   "values": [
+    "HOMCOM"
+   ],
+   "refPid": 1960,
+   "referenceId": 110020553108
+  },
+  {
+   "key": "Propriétés de la batterie",
+   "values": [
+    "Sans batterie"
+   ],
+   "refPid": 2153,
+   "referenceId": 0
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "13M5V80K73"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "Zhejiang, China"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "text": "Fatigué de choisir entre confort et style? Les tabourets de bar HOMCOM, avec leur élégant velours côtelé et leur rembourrage épais, transforment votre îlot de cuisine en un lieu de détente. Leurs pieds en acier robuste et patins ajustables offrent sécurité et confort, faisant de votre espace bar le coin préféré pour se retrouver en famille ou entre amis."
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/217a7c27d8/13d2de81-c063-4094-955c-be07b3351f33.jpeg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/217a7c27d8/dc84ad81-50f2-4791-8957-17818c6f80ae.jpeg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/217a7c27d8/3fafdd26-c325-4349-a6c9-ef41435486f8.jpeg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/217a7c27d8/a7695807-f9e9-4e35-8804-9d428b51bce5.jpeg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/217a7c27d8/b8d6d936-fb91-4536-b081-efccfa58ed6d.jpeg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/217a7c27d8/f134b0ee-f2b7-43ef-bac9-5dfdacf7997d.jpeg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/217a7c27d8/1bea8bec-db9e-4d76-9ced-e6a3d923f223.jpeg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/217a7c27d8/38529820-06c7-4709-81cc-6654cbbbae1d.jpeg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/217a7c27d8/a5ac0801-1561-4c55-89c0-3590a35e8f91.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:Beige / Taille:49 x 52 x 88 cm",
+   "price": "105,78€",
+   "stock": 76
+  }
+ ],
+ "review": {
+  "num": 1,
+  "score": 5,
+  "boutique_num": 62585,
+  "boutique_score": 4.6
+ },
+ "reviews": [
+  {
+   "score": 5,
+   "texte": "Super qualité, les chaises hautes sont confortables et telles que décrites sur le descriptif.",
+   "nom": "ce***az",
+   "date": "le 5 sept. 2026",
+   "variante": "Beige / 49 x 52 x 88 cm",
+   "photos": [],
+   "goodsId": "609323434528432"
+  }
+ ]
+}

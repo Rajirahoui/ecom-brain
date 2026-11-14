@@ -107123,5 +107123,295 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T20:04:38+01:00",
   "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "luzari.co",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h08) p4",
+  "tt": {
+   "ads": 275,
+   "fiches": 70,
+   "creation": "2026-10-03",
+   "w1": "2026-10-05",
+   "visites": 1380,
+   "courbe": [
+    1,
+    32,
+    87,
+    72,
+    142,
+    78,
+    234
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1089,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:08:57+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "antalora.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h08) p4",
+  "tt": {
+   "ads": 275,
+   "fiches": null,
+   "creation": "2026-11-06",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    193,
+    269
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1090,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:08:57+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "wellstonebooks.com",
+  "produit": "Second Breakfast Weekly",
+  "fiche": "https://wellstonebooks.com/products/second-breakfast-weekly",
+  "prix": 9.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h08) p4",
+  "tt": {
+   "ads": 274,
+   "fiches": 17,
+   "creation": "2026-08-28",
+   "w1": "2026-08-31",
+   "visites": 9321,
+   "courbe": [
+    9,
+    34,
+    55,
+    8,
+    159,
+    309,
+    229,
+    230,
+    220,
+    195,
+    250
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1091,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:08:57+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "usetethr.co",
+  "produit": "Tethr Retractable Phone Leash",
+  "fiche": "https://usetethr.co/products/tethr",
+  "prix": 27.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h08) p4",
+  "tt": {
+   "ads": 272,
+   "fiches": 14,
+   "creation": "2026-09-18",
+   "w1": "2026-09-21",
+   "visites": 2693,
+   "courbe": [
+    22,
+    36,
+    75,
+    161,
+    198,
+    212,
+    205,
+    270
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1092,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:08:57+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "miamaemolly.com",
+  "produit": "Shipping protection ($4.95)",
+  "fiche": "https://miamaemolly.com/products/shipping-protection-4-99",
+  "prix": 4.95,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h08) p4",
+  "tt": {
+   "ads": 257,
+   "fiches": 2367,
+   "creation": "2026-08-17",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    59,
+    34,
+    35,
+    76,
+    193,
+    341,
+    437,
+    59,
+    220,
+    147,
+    161
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1093,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:08:57+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "gladchaser.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h08) p4",
+  "tt": {
+   "ads": 256,
+   "fiches": null,
+   "creation": "2026-10-19",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    16,
+    164
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1094,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:08:57+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "gleamreef.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h08) p4",
+  "tt": {
+   "ads": 252,
+   "fiches": null,
+   "creation": "2026-10-13",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    222
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1095,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:08:57+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "trynorthson.com",
+  "produit": "Northson™ Pain Free Working Socks",
+  "fiche": "https://trynorthson.com/products/northson%E2%84%A2-pain-free-working-socks",
+  "prix": 26.9,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h08) p4",
+  "tt": {
+   "ads": 248,
+   "fiches": 3,
+   "creation": "2026-09-05",
+   "w1": "2026-09-07",
+   "visites": 11593,
+   "courbe": [
+    21,
+    55,
+    95,
+    184,
+    220,
+    273,
+    301,
+    246,
+    246,
+    247
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1096,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:08:57+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "biohack-tech.ro",
+  "produit": "NEUROS Calm",
+  "fiche": "https://biohack-tech.ro/products/calm",
+  "prix": 6380,
+  "devise": "RON",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h08) p4",
+  "tt": {
+   "ads": 243,
+   "fiches": 4,
+   "creation": "2026-10-21",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    18,
+    90,
+    220
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1097,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:08:57+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "vermune.com",
+  "produit": "Eliminate Hidden Parasites & Larvae in Just 14 Days with Wormwood Black Walnut Cloves",
+  "fiche": "https://vermune.com/products/wormwood-black-walnut-cloves",
+  "prix": 22.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h08) p4",
+  "tt": {
+   "ads": 237,
+   "fiches": 4,
+   "creation": "2026-08-27",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    44,
+    76,
+    29,
+    121,
+    193
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1098,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:08:57+01:00",
+  "par": "session principale (TT sans agent)"
  }
 ]
