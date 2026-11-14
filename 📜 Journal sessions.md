@@ -8,6 +8,33 @@ updated: 2026-11-14
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-14] — Tabouret de bar : 43 produits DRAFT, tous les avis Temu récupérés (journée, PC Windows)
+
+- **7 nouveaux DRAFT** (43 au total). Les carrousels de 9 images ont été contrôlés image par image :
+  - bambou pliant, extérieur à accoudoirs en résine grise (à l'unité), pliant simili bleu (lot de 4) ;
+  - velours tressé bleu et doré, velours vert pétale ;
+  - velours à accoudoirs terracotta, gris et beige (lot de 4), simili noir à pieds dorés.
+- **Avis clients, ordre de Raji : TOUS les avis et leurs photos, avant de chercher de nouveaux produits.**
+  - Le script n'avait récupéré aucun avis sur 60 fiches : il lisait la mauvaise clé.
+  - Correction : il ouvre « Voir tous les avis », fait défiler la liste et écoute les réponses que la page reçoit, sans requête ajoutée.
+  - Bilan : 69 produits, environ 2 550 avis et 610 photos de clients, dans `refs/temu-<id>/avis.md` et `avis-photos/`.
+  - Les avis d'« articles similaires » (d'autres produits) sont écartés.
+- **6 nouvelles fiches**, avec leur cover en file Codex :
+  - fonte rouge à assise de tracteur ;
+  - coque rouge sur pied chromé ;
+  - coque bleu canard sur pied noir ;
+  - métal argent empilable (lot de 4) ;
+  - dossier cannage et simili marron (hauteur d'assise inconnue, à vérifier) ;
+  - tissu terracotta.
+  - Écartés comme doublons : bleu canard sur pied chromé, deux transparents.
+- **Pannes et corrections** :
+  - Mémoire saturée, puis `fork` impossible vers 14h. Chrome, la file Codex et la relecture ont été relancés.
+  - Chrome Temu relancé avec les options anti-veille : une fenêtre recouverte bloquait le chargement des avis.
+  - AVG intercepte le HTTPS : `tb_produits.py` passe par les certificats Windows (`truststore`).
+  - Slide 03 ratée trois fois (îlot trop bas) : contrôle chiffré ajouté au prompt.
+- **Codex** : limite d'images de 05h à 15h27, puis limite d'usage à 16h53 (reprise annoncée à 19h37).
+- **À vérifier avant publication** : hauteur d'assise du tabouret cannage et simili marron ; assise de 50 à 68 cm seulement pour la fonte rouge ; prix d'achat élevés (terracotta tissu 201 €, fonte rouge 178 € les 2).
+
 ## [2026-11-14] — le-sac-chat : article « Air Caraïbes et animaux », Instagram reporté (quota Codex), correction bloquée (après-midi, robot)
 
 - **Tâches confiées** : article, instagram, correction, ouvertes par le robot à 16h02 en arrière-plan (`screen robot-claude`). Pinterest était déjà publié à 12h42 par la session de 12h24, qui s'est arrêtée avant l'article. Lien payant non confié : solde e-Referer de 15 € relevé le 13-11.
