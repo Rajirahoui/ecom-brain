@@ -107926,5 +107926,683 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T20:13:49+01:00",
   "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "noblplus.com",
+  "produit": "NOBL Air™",
+  "fiche": "https://noblplus.com/products/nobl-air",
+  "prix": 9,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h18) p6",
+  "tt": {
+   "ads": 195,
+   "fiches": 10,
+   "creation": "2026-11-02",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    131,
+    200
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8884,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:21:24+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "clarityandme.com",
+  "produit": "Astaxanthin 12mg",
+  "fiche": "https://clarityandme.com/products/astanthin",
+  "prix": 26,
+  "devise": "SEK",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h18) p6",
+  "tt": {
+   "ads": 194,
+   "fiches": 40,
+   "creation": "2026-08-30",
+   "w1": "2026-08-31",
+   "visites": 7418,
+   "courbe": [
+    20,
+    14,
+    32,
+    92,
+    132,
+    60,
+    75,
+    83,
+    46,
+    46,
+    148
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8883,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:21:24+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "shop.vanisia.ro",
+  "produit": "Set 3 Huse Elastice de Scaun cu Finisaje Aurii + 1 Set Cadou (6 total)",
+  "fiche": "https://shop.vanisia.ro/products/set-3-huse-elastice-de-scaun-cu-finisaje-aurii-1-set-cadou-6-total",
+  "prix": 99.99,
+  "devise": "RON",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h18) p6",
+  "tt": {
+   "ads": 193,
+   "fiches": 18,
+   "creation": "2026-10-21",
+   "w1": "2026-10-19",
+   "visites": 7283,
+   "courbe": [
+    23,
+    62,
+    108,
+    118
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8882,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:21:24+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "theawesomepresent.com",
+  "produit": "Personalized Ultra-Squishy Plushie",
+  "fiche": "https://theawesomepresent.com/products/personalized-dumpling-pillow",
+  "prix": 44.9,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h18) p6",
+  "tt": {
+   "ads": 192,
+   "fiches": 5,
+   "creation": "2026-10-21",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    17,
+    48,
+    74,
+    184
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8881,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:21:24+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tryfennko.com",
+  "produit": "Fennko™ Crema Antiedad Renacer",
+  "fiche": "https://tryfennko.com/products/fennko-crema-antiedad-renacer",
+  "prix": 34.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h18) p6",
+  "tt": {
+   "ads": 191,
+   "fiches": 8,
+   "creation": "2026-10-11",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    36,
+    23,
+    17,
+    32,
+    179
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8880,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:21:24+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "shopsopia.com",
+  "produit": "Liquid Dropper",
+  "fiche": "https://shopsopia.com/products/liquid-dropper",
+  "prix": 9.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h18) p6",
+  "tt": {
+   "ads": 191,
+   "fiches": 7,
+   "creation": "2026-08-31",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    2,
+    7,
+    14,
+    6,
+    8,
+    3,
+    8,
+    51,
+    115
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8879,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:21:24+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nbafanatics.com",
+  "produit": "Philadelphia 76ers LeBron James Icon Edition Swingman Jersey",
+  "fiche": "https://nbafanatics.com/products/philadelphia-76ers-lebron-james-icon-edition-swingman-jersey",
+  "prix": 98,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h18) p6",
+  "tt": {
+   "ads": 191,
+   "fiches": 1298,
+   "creation": "2026-10-30",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    205,
+    99
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8878,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:21:24+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nebumed.co",
+  "produit": "Nebumed® Portable Nebulizer (5 Minute Recovery System)",
+  "fiche": "https://nebumed.co/products/nebumed%C2%AE-portable-nebulizer-5-minute-recovery-system-copy",
+  "prix": 94,
+  "devise": "AUD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h18) p6",
+  "tt": {
+   "ads": 190,
+   "fiches": 5,
+   "creation": "2026-09-28",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    34,
+    29,
+    42,
+    82,
+    96,
+    104,
+    147
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8877,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:21:24+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "officialgroundguard.com",
+  "produit": "GroundGuard Sentinel — Solar Bug Zapper",
+  "fiche": "https://officialgroundguard.com/products/solar-bug-zapper",
+  "prix": 189.95,
+  "devise": "AUD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h18) p6",
+  "tt": {
+   "ads": 190,
+   "fiches": 11,
+   "creation": "2026-10-06",
+   "w1": "2026-10-05",
+   "visites": 843,
+   "courbe": [
+    19,
+    32,
+    64,
+    76,
+    91,
+    153
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8876,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:21:24+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lunelove.com",
+  "produit": "1st Christmas On The Inside Baby - Personalized Shirt - Christmas Pregnancy Announcement Gift For Mom To Be, Expecting Mom",
+  "fiche": "https://lunelove.com/products/1st-christmas-on-the-inside-baby-personalized-shirt-christmas-pregnancy-announcement-gift-for-mom-to-be-expecting-mom",
+  "prix": 29.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h18) p6",
+  "tt": {
+   "ads": 189,
+   "fiches": 1621,
+   "creation": "2026-09-21",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    132,
+    162,
+    234,
+    203
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8875,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:21:24+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tryceyna.com",
+  "produit": "K-Smooth™ Instant Line Filler",
+  "fiche": "https://tryceyna.com/products/k-smooth%E2%84%A2-instant-line-filler",
+  "prix": 34.95,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h18) p6",
+  "tt": {
+   "ads": 188,
+   "fiches": 3,
+   "creation": "2026-09-05",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    20,
+    0,
+    5,
+    11,
+    5,
+    19,
+    96,
+    102,
+    119
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8874,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:21:24+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "officialnari.com",
+  "produit": "Silk Peptide Face & Body Essence",
+  "fiche": "https://officialnari.com/products/silk-peptide-face-body-essence",
+  "prix": 34.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h18) p6",
+  "tt": {
+   "ads": 186,
+   "fiches": 3,
+   "creation": "2026-09-30",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    57,
+    127,
+    89,
+    2,
+    11,
+    121
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8873,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:21:24+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "padsocks.com",
+  "produit": "PadSocks™ Dämpade Strumpor",
+  "fiche": "https://padsocks.com/products/padsocks-dampade-strumpor",
+  "prix": 399,
+  "devise": "SEK",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h18) p6",
+  "tt": {
+   "ads": 183,
+   "fiches": 3,
+   "creation": "2026-10-28",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    52,
+    85,
+    148
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8872,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:21:24+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "spnutrition-usa.live",
+  "produit": "SPNutrition Magnesium Bisglycinate Gummies",
+  "fiche": "https://spnutrition-usa.live/products/spnutrition-magnesium-bisglycinate-gummies",
+  "prix": 69.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h18) p6",
+  "tt": {
+   "ads": 182,
+   "fiches": 1,
+   "creation": "2026-11-07",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    46,
+    90
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8871,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:21:24+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "getnorvella.com",
+  "produit": "Roof cover for travel trailers and RVs",
+  "fiche": "https://getnorvella.com/products/rv-roof-cover",
+  "prix": 114.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h18) p6",
+  "tt": {
+   "ads": 181,
+   "fiches": 1,
+   "creation": "2026-10-25",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    169,
+    189
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8870,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:21:24+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "rove-lane.com",
+  "produit": "Eloria",
+  "fiche": "https://rove-lane.com/products/eloria",
+  "prix": 59.9,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h18) p6",
+  "tt": {
+   "ads": 179,
+   "fiches": 34,
+   "creation": "2026-08-17",
+   "w1": "2026-08-24",
+   "visites": 0,
+   "courbe": [
+    10,
+    18,
+    42,
+    40,
+    29,
+    130,
+    225,
+    247,
+    157,
+    96,
+    126,
+    150
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8869,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:21:24+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "doera.se",
+  "produit": "Doera Trygghjälten™",
+  "fiche": "https://doera.se/products/doera",
+  "prix": 499,
+  "devise": "SEK",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h18) p6",
+  "tt": {
+   "ads": 178,
+   "fiches": 1,
+   "creation": "2026-10-01",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    72,
+    97,
+    85,
+    93,
+    116,
+    143,
+    134
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8868,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:21:24+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "getproudman.com",
+  "produit": "Shipping Protection",
+  "fiche": "https://getproudman.com/products/shipping-protection",
+  "prix": 4.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h18) p6",
+  "tt": {
+   "ads": 176,
+   "fiches": 25,
+   "creation": "2026-10-07",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    175,
+    247,
+    61,
+    163
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8867,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:21:24+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "usepostglp.com",
+  "produit": "GLP-1 Mate Multi 38-in-1 Methylated Multivitamin",
+  "fiche": "https://usepostglp.com/products/glp-1-mate-multi-38-in-1-methylated-multivitamin",
+  "prix": 24.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h18) p6",
+  "tt": {
+   "ads": 176,
+   "fiches": 7,
+   "creation": "2026-10-28",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    176
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8866,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:21:24+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "laewi.com",
+  "produit": "Ocularis Red LED & EMS 2-in-1 Eye Care Device",
+  "fiche": "https://laewi.com/products/relumen-2-in-1-red-light-ems-eye-ja",
+  "prix": 79.95,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h18) p6",
+  "tt": {
+   "ads": 175,
+   "fiches": 197,
+   "creation": "2026-10-14",
+   "w1": "2026-10-19",
+   "visites": 2478,
+   "courbe": [
+    246,
+    511,
+    195,
+    250
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8865,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:21:24+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "goddessbites.com",
+  "produit": "Goddess Creatine Bites - One Time Purchase",
+  "fiche": "https://goddessbites.com/products/goddess-creatine-bites-one-time-purchase-1",
+  "prix": 69,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h18) p6",
+  "tt": {
+   "ads": 174,
+   "fiches": 3,
+   "creation": "2026-09-21",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    117,
+    312
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8864,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:21:24+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "officialmelaboo.com",
+  "produit": "Turmeric Collagen Glow Mask",
+  "fiche": "https://officialmelaboo.com/products/turmeric-collagen-glow-mask",
+  "prix": 29,
+  "devise": "GBP",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h18) p6",
+  "tt": {
+   "ads": 174,
+   "fiches": 4,
+   "creation": "2026-09-12",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    8,
+    7,
+    18,
+    39,
+    86,
+    109,
+    161
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8863,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:21:24+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "livia-lab.store",
+  "produit": "TESTO",
+  "fiche": "https://livia-lab.store/products/testo",
+  "prix": 2900,
+  "devise": "DZD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h18) p6",
+  "tt": {
+   "ads": 173,
+   "fiches": 12,
+   "creation": "2026-09-28",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    17,
+    41,
+    91,
+    122,
+    127,
+    144,
+    173
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8862,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:21:24+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "thefeetsociety.store",
+  "produit": "Glory Anklet",
+  "fiche": "https://thefeetsociety.store/products/halo-anklet-gold",
+  "prix": 59.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h18) p6",
+  "tt": {
+   "ads": 170,
+   "fiches": 63,
+   "creation": "2026-10-07",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    18,
+    21,
+    27,
+    69,
+    94,
+    155
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8861,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:21:24+01:00",
+  "par": "session principale (TT sans agent)"
  }
 ]
