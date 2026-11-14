@@ -548,4 +548,6 @@ Prochaine passe : coach-trendtrack — par le SITE (budget API de Raji presque �
 
 - 14/11 ≈ 05h08 — TrendTrack (session principale, 1 recherche) — **SANS niche, 30-59 ads moyenne 7 j**, page 3 (créées du 14/10 au 21/10) — 48 lues, 4 jamais vues → **1 ajoutée** (pawlandshop.com, brosse dentaire 2 en 1 pour animaux, 41 ads), 3 écartées (beauté, santé, mode). Au-delà de mi-octobre, déjà lu → suite = **croissance des ads +20 %/1 mois**.
 
+- 14/11 ≈ 05h13 — TrendTrack (session principale, 1 recherche) — **SANS niche, croissance des ads ≥ +20 % sur 30 j**, ≥ 10 ads, ≤ 5 fiches, créées depuis le 15/08 · tri `activeAds` · page 1 — total 682, 48 lues, **1 seule jamais vue** (storetoday.blog, partitions numériques : écartée). Le haut du classement est déjà connu.
+
 Prochaine passe : TrendTrack (session principale, 1 recherche par passage) — **SANS niche, croissance des ads ≥ +20 % sur 30 j** (`activeAdsGrowthRules:{logic:'and', rules:[{direction:'increase', comparator:'atLeast', percent:20, window:30}]}`, ≥ 10 ads, ≤ 5 fiches, créées depuis le 15/08, tri `activeAds`, clé `Sans-croiss30`) ; 30-59 ads 7 j fait (3 pages). La plupart des axes de la nuit sont épuisés (voir les lignes de 22h15 à 04h53). **Rapport du matin à écrire en tête du journal avant 07h00.** Coach Meta : relancé à 04h30 jusqu'à ≈ 06h45.
