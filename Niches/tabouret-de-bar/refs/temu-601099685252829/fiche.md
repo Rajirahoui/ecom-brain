@@ -26,4 +26,13 @@
 ## Textes de la description
 
 
+## Avis clients (4 lus sur 65, note 4.6 ; boutique 4.8 sur 13660 avis)
+
+- 5★ vi***81 (le 14 janv. 2025, Noir / 2 pièces) : « super facile à monter, juste un vis de foiré que j'ai remplacé.tres bonne qualité prix et très jolie rendu😍😍❤️ » [1 photo(s)]
+- 5★ ph***70 (le 8 avr. 2026, Gris / 2 pièces) : « juste impeccable très sollides avec une Assise parfaite.
+je suis extrêmement contente de mon achat et le prix est imbattable.
+Merci Temu »
+- 5★ Christiane Boileau (le 21 mai 2026, Noir / 2 pièces) : « Chaise confortable très bien pour éviter les griffures de chats je recommande merci à toute l’équipe de Temu🙏 »
+- 5★ lydia chachoua (le 12 juil. 2025, Noir / 2 pièces) : « Conforme à la photo, c'est de très bonne qualité. »
+
 Photos : 11 en galerie, 7 dans la description (dossier detail/).

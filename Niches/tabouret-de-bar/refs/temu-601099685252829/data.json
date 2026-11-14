@@ -150,6 +150,50 @@
    "stock": 35
   }
  ],
- "review": {},
- "reviews": []
+ "review": {
+  "num": 65,
+  "score": 4.6,
+  "boutique_num": 13660,
+  "boutique_score": 4.8
+ },
+ "reviews": [
+  {
+   "score": 5,
+   "texte": "super facile à monter, juste un vis de foiré que j'ai remplacé.tres bonne qualité prix et très jolie rendu😍😍❤️",
+   "nom": "vi***81",
+   "date": "le 14 janv. 2025",
+   "variante": "Noir / 2 pièces",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/20a3d4e55c/7ceac277-c600-41ed-a766-e649b73faa8d.jpeg"
+   ],
+   "goodsId": "601099685252829"
+  },
+  {
+   "score": 5,
+   "texte": "juste impeccable très sollides avec une Assise parfaite.\nje suis extrêmement contente de mon achat et le prix est imbattable.\nMerci Temu",
+   "nom": "ph***70",
+   "date": "le 8 avr. 2026",
+   "variante": "Gris / 2 pièces",
+   "photos": [],
+   "goodsId": "601099685252829"
+  },
+  {
+   "score": 5,
+   "texte": "Chaise confortable très bien pour éviter les griffures de chats je recommande merci à toute l’équipe de Temu🙏",
+   "nom": "Christiane Boileau",
+   "date": "le 21 mai 2026",
+   "variante": "Noir / 2 pièces",
+   "photos": [],
+   "goodsId": "601099685252829"
+  },
+  {
+   "score": 5,
+   "texte": "Conforme à la photo, c'est de très bonne qualité.",
+   "nom": "lydia chachoua",
+   "date": "le 12 juil. 2025",
+   "variante": "Noir / 2 pièces",
+   "photos": [],
+   "goodsId": "601099685252829"
+  }
+ ]
 }
