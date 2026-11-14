@@ -31,7 +31,7 @@ Il doit toucher le bas du dos sans pousser vers l'avant. Nos dossiers les plus h
 
 ## Quelle profondeur d'assise pour une chaise de bar confortable ?
 
-Comptez 38 à 40 cm. En dessous, on reste au bord et on glisse ; au-delà, les petits gabarits ne touchent plus le dossier. Nos chaises les plus enveloppantes vont jusqu'à 40 cm de **profondeur d'assise**, avec un coussin de 9 cm sur le modèle en simili cuir cognac. Le modèle à double coussin, en tissu vert, ajoute un **soutien lombaire** au creux du dos.
+Comptez 38 à 40 cm. En dessous, on reste au bord et on glisse ; au-delà, les petits gabarits ne touchent plus le dossier. Nos chaises les plus enveloppantes vont jusqu'à 40 cm de **profondeur d'assise**. Le modèle à double coussin, en tissu vert, ajoute un **soutien lombaire** au creux du dos.
 
 ## Une chaise de bar confortable peut-elle remplacer la table ?
 
