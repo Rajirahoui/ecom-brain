@@ -62266,10 +62266,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T00:48:34+01:00",
   "par": "session principale (TT sans agent)",
-  "note": "sachets anti-souris naturels, 93 ads TT au total, 17-19 par semaine depuis le 21/09 (même produit que hiirivapaa.fi)"
+  "note": "sachets anti-souris naturels, 93 ads TT au total, 17-19 par semaine depuis le 21/09 (même produit que hiirivapaa.fi)",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=tryveltix.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "apreslaligne.com",
@@ -62523,10 +62534,24 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T00:53:41+01:00",
   "par": "session principale (TT sans agent)",
-  "note": "ardoise lumineuse = même famille que l'ardoise lekverk (projet Tildane) : concurrent à noter"
+  "note": "ardoise lumineuse = même famille que l'ardoise lekverk (projet Tildane) : concurrent à noter",
+  "revoir_le": "2026-12-03",
+  "meta": {
+   "actives": 4,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-03",
+   "liens": "4 vers /products/pizarra-led",
+   "note": "trop jeune (03/11) et trop petit (4 actives)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=thelumekia.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "de.bronaro.com",
@@ -62618,10 +62643,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T00:53:41+01:00",
   "par": "session principale (TT sans agent)",
-  "note": "kit de nettoyage salle de bain, 61 ads TT au total"
+  "note": "kit de nettoyage salle de bain, 61 ads TT au total",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=neolimpio.es",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "sivalto.com",
@@ -62828,9 +62864,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T00:53:41+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens": "mot-clé pollué : compteur 3, 2 lues d'autres annonceurs (instagram.com, chapincompras.online), 1 non lue",
+   "note": "0 pub active réelle lue",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=fresito.es",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "unikatsales.com",
@@ -62887,10 +62935,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T00:58:34+01:00",
   "par": "session principale (TT sans agent)",
-  "note": "calendrier de l'Avent pêche (24 leurres), 98 ads TT au total depuis le 31/08"
+  "note": "calendrier de l'Avent pêche (24 leurres), 98 ads TT au total depuis le 31/08",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta ; produit saisonnier (calendrier de l'Avent de pêche)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=kalakumla.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "fr.tenniix.ai",
@@ -62912,9 +62971,24 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T00:58:34+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-12-08",
+  "meta": {
+   "actives": 3,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": null,
+   "plus_ancienne_pub": "2026-11-08",
+   "liens": "mot-clé « tenniix.ai » : compteur 500, 97 lues — tenniix.ai 45 (depuis le 23/10), jp.tenniix.ai 23, fitboxx.com 8 (revendeur), eu. 6, uk. 5, de. 3, fr. 3 (depuis le 08/11)",
+   "autres_domaines_marque": "marque Tenniix (lanceur de balles de tennis / pickleball) sur tenniix.ai, jp., eu., uk., de. ; plus ancienne lue 23/10 (tennisoutlet.in 30/09)",
+   "note": "fr.tenniix.ai : 3 actives du 08/11 ; c'est la boutique d'un fabricant (marque établie), le kit de transport est un accessoire",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=fr.tenniix.ai",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "osphero.se",
@@ -63000,9 +63074,20 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T00:58:34+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta (mot-clé « getpeaklens.com »)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=nl.getpeaklens.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "vorylane.uk",
