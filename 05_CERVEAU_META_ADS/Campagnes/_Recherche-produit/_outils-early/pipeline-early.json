@@ -65019,5 +65019,28 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T02:08:26+01:00",
   "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "zyric.store",
+  "produit": "Glow in the Dark Nylon LED Dog Leash & Collar - Ensure Nighttime Safety for Your Pet!",
+  "fiche": "https://zyric.store/products/glow-in-the-dark-nylon-led-dog-leash-collar-ensure-nighttime-safety-for-your-pet",
+  "prix": 6,
+  "devise": "USD",
+  "niche": "Pet Supplies",
+  "passe": "site : Pet Supplies 0-2 ads, visiteurs US (tri spend)",
+  "tt": {
+   "ads": 0,
+   "fiches": 0,
+   "creation": "2026-08-16",
+   "w1": null,
+   "visites": 780,
+   "courbe": [
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T02:13:22+01:00",
+  "par": "session principale (TT sans agent)"
  }
 ]
