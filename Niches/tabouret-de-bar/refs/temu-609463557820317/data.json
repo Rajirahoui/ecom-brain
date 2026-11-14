@@ -1,0 +1,81 @@
+{
+ "url": "https://www.temu.com/fr/tabouret-de-bar-en-cuir-de-ch%C3%A8vre-et-bois-de---g-609463557820317.html",
+ "goodsId": 609463557820317,
+ "name": "Tabouret de bar en cuir de chèvre et bois de teck massif",
+ "price": "79,79€",
+ "sold": 0,
+ "gallery": [
+  "https://img-eu.kwcdn.com/local-goods-img/b42d7cb9/937c9644-f4ee-4ff4-8e73-ea323907b20b/f1a5e0427a83deff32c12d20f485342e.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/ef84322c/10514a36-7159-4c4b-8c61-6f96f981b10f/7606b742015f20e8ee8171468bd6bb07.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/8780bab/4b09d6d9-22b3-4f7f-8b33-e6d309dac5a9/9a6bc2719a2dca112054a368e37d868a.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/5299aa15/dd68a0dc-8aa6-4be4-958e-6e674cfe46f9/b2417c8cacd6e9526535c79ca8a80e80.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/f9fa957e/c879c4f5-30db-4382-8f20-fc694ca7a3da/35fc2b11f9575479d6ede35e79677cf1.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/69b379e5/2b554e98-c4d7-4f2e-b26f-503e9bdbe11e/ab18a7f6ffec8686e0a937702107d3c3.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/53b361ed/f5601bbc-9cd6-4293-b15f-4cd0739fb6ba/4da08151466255d470315a378c162fde.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "En bois"
+   ],
+   "refPid": 121,
+   "referenceId": 0
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "16MK98Q9W1"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "Shanghai, China"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "text": "Ce tabouret de bar en peau de chèvre réelle a un design unique et surprenant, et ajoute une touche de charme rustique aux restaurants et bars, ainsi qu'au salon et à la salle à manger de votre propre maison."
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/ef84322c/10514a36-7159-4c4b-8c61-6f96f981b10f/7606b742015f20e8ee8171468bd6bb07.jpeg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/b42d7cb9/937c9644-f4ee-4ff4-8e73-ea323907b20b/f1a5e0427a83deff32c12d20f485342e.jpeg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/8780bab/4b09d6d9-22b3-4f7f-8b33-e6d309dac5a9/9a6bc2719a2dca112054a368e37d868a.jpeg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/5299aa15/dd68a0dc-8aa6-4be4-958e-6e674cfe46f9/b2417c8cacd6e9526535c79ca8a80e80.jpeg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/f9fa957e/c879c4f5-30db-4382-8f20-fc694ca7a3da/35fc2b11f9575479d6ede35e79677cf1.jpeg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/69b379e5/2b554e98-c4d7-4f2e-b26f-503e9bdbe11e/ab18a7f6ffec8686e0a937702107d3c3.jpeg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/53b361ed/f5601bbc-9cd6-4293-b15f-4cd0739fb6ba/4da08151466255d470315a378c162fde.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:Marron",
+   "price": "79,79€",
+   "stock": 8
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 1139,
+  "boutique_score": 4.5
+ },
+ "reviews": []
+}
