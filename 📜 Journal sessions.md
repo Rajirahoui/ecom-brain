@@ -8,6 +8,23 @@ updated: 2026-11-13
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-14] — Tabouret de bar : copywriting des 58 collections réécrit, gras renforcé (matin, PC Windows)
+
+- **Demande de Raji** : plus de mots en gras sur chaque page, et un copywriting refait avec `/marketing-skills:copywriting`.
+- **Fait** : réécriture complète des 58 pages en six lots (chaises, puis tabourets par matière, fonction, couleur, style et usage).
+  - Chaque page a de 14 à 26 `<strong>` : au moins 2 par section H2 et au moins 3 dans la FAQ. Le script le contrôle désormais.
+  - Les objections ont été traitées, les mots des clients repris et les tics d'IA retirés.
+  - Les titres recopiés d'une page à l'autre ont disparu.
+- **Faits** : chaque chiffre a été recoupé avec les fiches produits (59).
+  - Pages corrigées en route : terracotta, scandinave, verte, accoudoirs, 65 cm, cuir, tissu et osier.
+  - Le PET est nommé (et non le polycarbonate), de même que le décor bois imprimé.
+  - Le design italien est présenté comme une inspiration.
+  - La norme EN 16139 n'est pas revendiquée.
+- **Contrôles** :
+  - `tb_collections_seo.py` sans filtre : 58 sur 58, 0 erreur, gabarits et doublons compris ;
+  - vitrine vérifiée sur les 58 pages : H1, H2/H3/H4, nombre de gras, FAQ, données FAQPage.
+- **Doc** : `Niches/tabouret-de-bar/SEO — Collections.md`. Les règles y sont mises à jour et la hiérarchie des titres des 58 pages est régénérée.
+
 ## [2026-11-14] — Tabouret de bar : collections, 4 H2 ou plus, des H4 et une FAQ par page (nuit, PC Windows)
 
 - **Demande de Raji** : au moins 4 ou 5 H2 dans le texte du bas, des H4, puis une FAQ différente sur chaque page (titre en H2, questions en H3).
