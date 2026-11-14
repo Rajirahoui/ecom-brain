@@ -160,8 +160,13 @@ def questions_ailleurs() -> list[str]:
 
 # --- conversion --------------------------------------------------------------
 
+def _insecables(t: str) -> str:
+    """Espace insécable devant ? ! : ; (typographie française) : la ponctuation ne passe jamais seule à la ligne."""
+    return re.sub(r" ([?!:;])", " \\1", t)
+
+
 def _en_ligne(t: str) -> str:
-    t = html.escape(t, quote=False)
+    t = _insecables(html.escape(t, quote=False))
     t = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", t)
     return re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", r'<a href="\2">\1</a>', t)
 
@@ -183,7 +188,7 @@ def md_vers_html(md: str) -> str:
 
 def faq_en_lignes(src: Source) -> str:
     """Valeur du metafield tbar.faq : une ligne « question|réponse » par question."""
-    return "\n".join(f"{q}|{r}" for q, r in src.faq)
+    return "\n".join(f"{_insecables(q)}|{_insecables(r)}" for q, r in src.faq)
 
 
 def normaliser(t: str) -> str:

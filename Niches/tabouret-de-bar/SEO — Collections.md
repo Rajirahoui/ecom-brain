@@ -72,259 +72,915 @@ SHOPIFY_ENV_FILE=~/.shopify-tabouret.env python -I _Scripts/tb_collections_seo.p
   - Comptage : script `faits.py` du scratchpad de session, ou tags des fiches produits.
 - Les collections ne servent un texte utile qu'une fois leurs produits sortis de DRAFT. Pour l'instant, la vitrine affiche « Les modèles de cette collection arrivent bientôt ».
 
+## Révision du 14/11 (demande de Raji) : 4 H2 ou plus, des H4, une FAQ par page
+
+- **Texte du bas** : de 4 à 6 H2. Les questions Google, qui étaient en H3, sont passées en H2. Une section ajoutée contient des H3, avec des H4 placés sous un H3, jamais directement sous un H2. Le texte fait de 400 à 900 mots, avec 8 à 16 `<strong>`.
+- **FAQ après le texte** :
+  - titre en H2, 5 questions en H3, chacune avec le mot-clé ;
+  - réponses de 15 à 90 mots ;
+  - données FAQPage générées par le thème (`tb-collection.liquid`, metafields `tbar.faq_titre` et `tbar.faq`).
+  - Aucune question n'est reprise ailleurs sur le site : ni sur une autre collection, ni dans la FAQ de l'accueil, ni dans celles des fiches produits. Le script le vérifie.
+- **La Meute (9.13, à 04:43 et 25:36)** conseille, sur la page d'accueil, une FAQ « classique » (livraison, sécurité) avec ses questions en `p`. Sa raison, « les Hn consomment de la puissance », est fausse : la puissance d'une page passe par les liens. Le vrai risque est de diluer la hiérarchie des titres.
+  - Nos FAQ de collection sont des FAQ SEO, donc en H3, sur consigne de Raji.
+  - La FAQ de l'accueil reste sans Hn.
+- **Espace insécable** devant ? ! : ; : sur mobile, le « ? » ne passe plus seul à la ligne.
+- **Vérifié sur le site** (4 pages) :
+  - 1 H1, 5 H2 (dont celui de la FAQ), 7 H3, 2 H4 ;
+  - données FAQPage valides avec 5 questions ;
+  - rendu correct en 1440 et 390 px.
+
 ## Hiérarchie des titres, par colonne du menu
 
 ### Chaises de bar
 
 - **chaise-de-bar** · title « Chaise de bar haute à dossier | Le Tabouret de Bar » · suivante → chaise-de-bar-bois
   - H2 Comment choisir une chaise de bar ?
-  - H3 Quelle hauteur de chaise de bar pour un bar de 110 cm ?
-  - H3 Chaise de bar ou tabouret : quelle différence ?
+  - H2 Les matières d'une chaise de bar
+    - H3 Chaise de bar rembourrée : velours, tissu ou simili cuir
+      - H4 Le velours, pour une chaise de bar douce
+      - H4 Le simili cuir, pour une chaise de bar pratique
+    - H3 Chaise de bar en bois, en rotin ou en métal
+  - H2 Quelle hauteur de chaise de bar pour un bar de 110 cm ?
+  - H2 Chaise de bar ou tabouret : quelle différence ?
+  - H2 Vos questions sur la chaise de bar (FAQ)
+    - H3 Quelle est la largeur d'une chaise de bar ?
+    - H3 Quel poids supporte une chaise de bar ?
+    - H3 Faut-il des patins sous une chaise de bar ?
+    - H3 Quelle chaise de bar pour un petit espace ?
+    - H3 Comment entretenir une chaise de bar au quotidien ?
 - **chaise-de-bar-bois** · title « Chaise de bar en bois à dossier | Le Tabouret de Bar » · suivante → chaise-de-bar-cuisine
   - H2 Une chaise de bar en bois pour réchauffer l'îlot
-  - H3 Comment reconnaître une chaise de bar en bois massif ?
-  - H3 Comment entretenir une chaise de bar en bois ?
+  - H2 Quelle essence pour une chaise de bar en bois ?
+    - H3 Les bois clairs pour une chaise de bar en bois lumineuse
+      - H4 Chaise de bar en bois de hêtre
+      - H4 Chaise de bar en bois de chêne
+    - H3 Les bois foncés pour une chaise de bar en bois chaleureuse
+  - H2 Comment reconnaître une chaise de bar en bois massif ?
+  - H2 Comment entretenir une chaise de bar en bois ?
+  - H2 Vos questions sur la chaise de bar en bois (FAQ)
+    - H3 Une chaise de bar en bois est-elle confortable ?
+    - H3 Une chaise de bar en bois peut-elle aller dehors ?
+    - H3 Comment réparer une rayure sur une chaise de bar en bois ?
+    - H3 Une chaise de bar en bois craint-elle la chaleur ?
+    - H3 Quelle teinte de chaise de bar en bois avec une cuisine blanche ?
 - **chaise-de-bar-cuisine** · title « Chaise de bar de cuisine à dossier | Le Tabouret de Bar » · suivante → chaise-de-bar-rotin
   - H2 La chaise de bar de cuisine, faite pour les repas de tous les jours
-  - H3 Quelle chaise de bar de cuisine pour un îlot central ?
-  - H3 Quelle chaise de bar de cuisine pour un plan snack ?
-  - H3 Quelle hauteur de chaise de bar de cuisine pour un enfant ?
+  - H2 Le bon revêtement pour une chaise de bar de cuisine
+    - H3 Une chaise de bar de cuisine facile à nettoyer
+      - H4 Chaise de bar de cuisine en simili cuir
+      - H4 Chaise de bar de cuisine en tissu déperlant
+    - H3 Une chaise de bar de cuisine assortie à la pièce
+  - H2 Quelle chaise de bar de cuisine pour un îlot central ?
+  - H2 Quelle chaise de bar de cuisine pour un plan snack ?
+  - H2 Quelle hauteur de chaise de bar de cuisine pour un enfant ?
+  - H2 Vos questions sur la chaise de bar de cuisine (FAQ)
+    - H3 Une chaise de bar de cuisine doit-elle avoir un dossier ?
+    - H3 Une chaise de bar de cuisine supporte-t-elle la chaleur des plaques ?
+    - H3 Comment protéger le sol de la cuisine sous une chaise de bar ?
+    - H3 Faut-il des chaises de bar de cuisine toutes identiques ?
+    - H3 Quelle couleur de chaise de bar de cuisine choisir ?
 - **chaise-de-bar-rotin** · title « Chaise de bar en rotin naturel | Le Tabouret de Bar » · suivante → chaise-de-bar-pliante
   - H2 Qu'est-ce qu'une chaise de bar en rotin ?
-  - H3 Chaise de bar en rotin ou en osier : quelle différence ?
-  - H3 Une chaise de bar en rotin est-elle solide ?
+  - H2 Où placer une chaise de bar en rotin ?
+    - H3 Une chaise de bar en rotin dans la cuisine
+      - H4 Chaise de bar en rotin et cuisine blanche
+      - H4 Chaise de bar en rotin et bois foncé
+    - H3 Une chaise de bar en rotin pour la terrasse
+  - H2 Chaise de bar en rotin ou en osier : quelle différence ?
+  - H2 Une chaise de bar en rotin est-elle solide ?
+  - H2 Vos questions sur la chaise de bar en rotin (FAQ)
+    - H3 Une chaise de bar en rotin grince-t-elle ?
+    - H3 Quelle couleur de coussin pour une chaise de bar en rotin ?
+    - H3 Une chaise de bar en rotin fonce-t-elle avec le temps ?
+    - H3 Une chaise de bar en rotin est-elle lourde ?
+    - H3 Une chaise de bar en rotin convient-elle à une cuisine moderne ?
 - **chaise-de-bar-pliante** · title « Chaise de bar pliante, gain de place | Le Tabouret de Bar » · suivante → chaise-de-bar-reglable
   - H2 La chaise de bar pliante, pour les places d'appoint
-  - H3 Une chaise de bar pliante est-elle stable ?
-  - H3 Comment ranger des chaises de bar pliantes ?
-  - H3 Chaise de bar pliante ou tabouret pliant pour un studio ?
+  - H2 Choisir une chaise de bar pliante selon sa hauteur
+    - H3 Chaise de bar pliante pour un plan de 85 à 90 cm
+      - H4 Chaise de bar pliante à dossier rembourré
+      - H4 Chaise de bar pliante au dossier façon bois
+    - H3 Chaise de bar pliante pour un bar de 105 à 110 cm
+  - H2 Une chaise de bar pliante est-elle stable ?
+  - H2 Comment ranger des chaises de bar pliantes ?
+  - H2 Chaise de bar pliante ou tabouret pliant pour un studio ?
+  - H2 Vos questions sur la chaise de bar pliante (FAQ)
+    - H3 Une chaise de bar pliante est-elle confortable pour un repas ?
+    - H3 Combien de place prend une chaise de bar pliante rangée ?
+    - H3 Une chaise de bar pliante peut-elle rester dehors ?
+    - H3 Une chaise de bar pliante supporte-t-elle un adulte ?
+    - H3 Comment entretenir une chaise de bar pliante ?
 - **chaise-de-bar-reglable** · title « Chaise de bar réglable en hauteur | Le Tabouret de Bar » · suivante → chaise-de-bar-exterieur
   - H2 Bien choisir une chaise de bar réglable
-  - H3 Quelle amplitude de réglage pour une chaise de bar réglable ?
-  - H3 Comment baisser une chaise de bar réglable ?
-  - H3 Quelle chaise de bar réglable pour manger en famille ?
+  - H2 Les revêtements d'une chaise de bar réglable
+    - H3 Chaise de bar réglable en velours
+      - H4 Chaise de bar réglable en velours et pivotante
+      - H4 Chaise de bar réglable en velours à accoudoirs
+    - H3 Chaise de bar réglable en simili cuir
+  - H2 Quelle amplitude de réglage pour une chaise de bar réglable ?
+  - H2 Comment baisser une chaise de bar réglable ?
+  - H2 Quelle chaise de bar réglable pour manger en famille ?
+  - H2 Vos questions sur la chaise de bar réglable (FAQ)
+    - H3 Une chaise de bar réglable dure-t-elle longtemps ?
+    - H3 Comment monter une chaise de bar réglable ?
+    - H3 Une chaise de bar réglable convient-elle à un plan de 110 cm ?
+    - H3 Une chaise de bar réglable est-elle stable en position haute ?
+    - H3 Peut-on garder une chaise de bar réglable à une hauteur fixe ?
 - **chaise-de-bar-exterieur** · title « Chaise de bar extérieur pour terrasse | Le Tabouret de Bar » · suivante → chaise-de-bar-design
   - H2 Une chaise de bar d'extérieur pour la terrasse et le jardin
-  - H3 Quelle hauteur de chaise de bar pour une table haute d'extérieur ?
-  - H3 Peut-on laisser une chaise de bar d'extérieur dehors toute l'année ?
+  - H2 Les modèles de chaise de bar d'extérieur
+    - H3 Chaise de bar d'extérieur en bois
+      - H4 Chaise de bar d'extérieur en acacia huilé
+      - H4 Chaise de bar d'extérieur en bois grisé
+    - H3 Chaise de bar d'extérieur en résine
+  - H2 Quelle hauteur de chaise de bar pour une table haute d'extérieur ?
+  - H2 Peut-on laisser une chaise de bar d'extérieur dehors toute l'année ?
+  - H2 Vos questions sur la chaise de bar d'extérieur (FAQ)
+    - H3 Une chaise de bar d'extérieur chauffe-t-elle au soleil ?
+    - H3 Comment nettoyer une chaise de bar d'extérieur ?
+    - H3 Une chaise de bar d'extérieur peut-elle aller au bord de la piscine ?
+    - H3 Une chaise de bar d'extérieur est-elle stable sur une terrasse en bois ?
+    - H3 Faut-il un coussin sur une chaise de bar d'extérieur ?
 - **chaise-de-bar-design** · title « Chaise de bar design à dossier | Le Tabouret de Bar » · suivante → chaise-de-bar-noire
   - H2 La chaise de bar design, une pièce signature pour l'îlot
-  - H3 Comment reconnaître une chaise de bar design de qualité ?
-  - H3 Chaise de bar design ou confortable : faut-il choisir ?
-  - H3 Quelle chaise de bar design pour une petite cuisine ?
+  - H2 Les styles de chaise de bar design
+    - H3 Chaise de bar design contemporaine
+      - H4 Chaise de bar design en velours tressé
+      - H4 Chaise de bar design matelassée en losanges
+    - H3 Chaise de bar design aux matières naturelles
+  - H2 Comment reconnaître une chaise de bar design de qualité ?
+  - H2 Chaise de bar design ou confortable : faut-il choisir ?
+  - H2 Quelle chaise de bar design pour une petite cuisine ?
+  - H2 Vos questions sur la chaise de bar design (FAQ)
+    - H3 Une chaise de bar design est-elle solide ?
+    - H3 Peut-on mélanger chaises de bar design et cuisine classique ?
+    - H3 Quelle couleur de chaise de bar design choisir ?
+    - H3 Comment entretenir une chaise de bar design en velours ?
+    - H3 Combien de chaises de bar design autour d'un îlot ?
 - **chaise-de-bar-noire** · title « Chaise de bar noire, métal ou velours | Le Tabouret de Bar » · suivante → chaise-de-bar-confortable
   - H2 Pourquoi choisir une chaise de bar noire en métal ?
-  - H3 Quelle cuisine avec des chaises de bar noires ?
-  - H3 Une chaise de bar noire mate marque-t-elle les traces ?
+  - H2 Les matières d'une chaise de bar noire
+    - H3 Chaise de bar noire en métal ou en plastique
+      - H4 Chaise de bar noire empilable
+      - H4 Chaise de bar noire ajourée
+    - H3 Chaise de bar noire en velours ou en simili cuir
+  - H2 Une chaise de bar noire pour quel style de cuisine ?
+  - H2 Quelle cuisine avec des chaises de bar noires ?
+  - H2 Une chaise de bar noire mate marque-t-elle les traces ?
+  - H2 Vos questions sur la chaise de bar noire (FAQ)
+    - H3 Une chaise de bar noire va-t-elle avec un sol en bois ?
+    - H3 Une chaise de bar noire assombrit-elle la cuisine ?
+    - H3 Comment raviver une chaise de bar noire ternie ?
+    - H3 Chaise de bar noire ou grise : laquelle choisir ?
+    - H3 Faut-il des pieds noirs ou dorés sur une chaise de bar noire ?
 - **chaise-de-bar-confortable** · title « Chaise de bar confortable avec dossier | Le Tabouret de Bar » · suivante → chaise-de-bar-verte
   - H2 Comment savoir si une chaise de bar est confortable ?
-  - H3 Quelle profondeur d'assise pour une chaise de bar confortable ?
-  - H3 Une chaise de bar confortable peut-elle remplacer la table ?
+  - H2 Les détails d'une chaise de bar confortable
+    - H3 L'assise d'une chaise de bar confortable
+      - H4 Chaise de bar confortable à coussin épais
+      - H4 Chaise de bar confortable en velours matelassé
+    - H3 Le dossier d'une chaise de bar confortable
+  - H2 Quelle profondeur d'assise pour une chaise de bar confortable ?
+  - H2 Une chaise de bar confortable peut-elle remplacer la table ?
+  - H2 Vos questions sur la chaise de bar confortable (FAQ)
+    - H3 Une chaise de bar confortable convient-elle au télétravail ?
+    - H3 Faut-il des accoudoirs sur une chaise de bar confortable ?
+    - H3 Quelle mousse pour une chaise de bar confortable ?
+    - H3 Une chaise de bar confortable peut-elle être réglable ?
+    - H3 Comment rendre une chaise de bar plus confortable ?
 - **chaise-de-bar-verte** · title « Chaise de bar verte en velours ou tissu | Le Tabouret de Bar » · suivante → chaise-de-bar-pivotante
   - H2 Quelle nuance pour une chaise de bar verte ?
-  - H3 Quelle cuisine avec des chaises de bar vertes ?
-  - H3 Chaises de bar vertes et meubles en bois : quel accord ?
+  - H2 Les matières d'une chaise de bar verte
+    - H3 Chaise de bar verte en velours
+      - H4 Chaise de bar verte en velours matelassé
+      - H4 Chaise de bar verte à dossier pétale
+    - H3 Chaise de bar verte en tissu
+  - H2 Quelle cuisine avec des chaises de bar vertes ?
+  - H2 Chaises de bar vertes et meubles en bois : quel accord ?
+  - H2 Vos questions sur la chaise de bar verte (FAQ)
+    - H3 Une chaise de bar verte va-t-elle avec une cuisine grise ?
+    - H3 Une chaise de bar verte se démode-t-elle ?
+    - H3 Quelle couleur de pieds pour une chaise de bar verte ?
+    - H3 Une chaise de bar verte en velours se décolore-t-elle ?
+    - H3 Faut-il rappeler le vert des chaises de bar vertes ailleurs dans la cuisine ?
 - **chaise-de-bar-pivotante** · title « Chaise de bar pivotante à 360° | Le Tabouret de Bar » · suivante → chaise-de-bar-beige
   - H2 La chaise de bar pivotante, pour se lever facilement
-  - H3 Comment bloquer une chaise de bar pivotante ?
-  - H3 Une chaise de bar pivotante abîme-t-elle le sol ?
+  - H2 Bien choisir une chaise de bar pivotante
+    - H3 La rotation d'une chaise de bar pivotante
+      - H4 Chaise de bar pivotante à rotation libre
+      - H4 Chaise de bar pivotante à retour automatique
+    - H3 La hauteur d'une chaise de bar pivotante
+  - H2 Comment bloquer une chaise de bar pivotante ?
+  - H2 Une chaise de bar pivotante abîme-t-elle le sol ?
+  - H2 Vos questions sur la chaise de bar pivotante (FAQ)
+    - H3 Une chaise de bar pivotante convient-elle à un enfant ?
+    - H3 Une chaise de bar pivotante est-elle stable ?
+    - H3 Comment entretenir le mécanisme d'une chaise de bar pivotante ?
+    - H3 Pourquoi une chaise de bar pivotante dans une cuisine ouverte ?
+    - H3 Quelle chaise de bar pivotante pour un îlot de 90 cm ?
 - **chaise-de-bar-beige** · title « Chaise de bar beige aux tons naturels | Le Tabouret de Bar » · suivante → chaise-de-bar-tissu
   - H2 La chaise de bar beige, douce et lumineuse
-  - H3 Bouclette, chenille ou lin : quelle chaise de bar beige choisir ?
-  - H3 Une chaise de bar beige est-elle salissante ?
+  - H2 Avec quoi associer une chaise de bar beige ?
+    - H3 Chaise de bar beige et matières naturelles
+      - H4 Chaise de bar beige et bois clair
+      - H4 Chaise de bar beige et cannage
+    - H3 Chaise de bar beige et contraste
+  - H2 Bouclette, chenille ou lin : quelle chaise de bar beige choisir ?
+  - H2 Une chaise de bar beige est-elle salissante ?
+  - H2 Vos questions sur la chaise de bar beige (FAQ)
+    - H3 Une chaise de bar beige convient-elle à une cuisine en bois ?
+    - H3 Chaise de bar beige : quelle nuance choisir ?
+    - H3 Une chaise de bar beige est-elle adaptée avec des enfants ?
+    - H3 Faut-il un coussin sur une chaise de bar beige en rotin ?
+    - H3 Une chaise de bar beige convient-elle au style japandi ?
 - **chaise-de-bar-tissu** · title « Chaise de bar en tissu, confort doux | Le Tabouret de Bar » · suivante → chaise-de-bar-scandinave
   - H2 Comment juger le tissu d'une chaise de bar ?
-  - H3 Chaise de bar en tissu ou en simili cuir pour la cuisine ?
-  - H3 Comment enlever une tache de vin sur une chaise de bar en tissu ?
+  - H2 Les tissus d'une chaise de bar en tissu
+    - H3 Les tissus doux pour une chaise de bar en tissu
+      - H4 Chaise de bar en tissu chenille
+      - H4 Chaise de bar en tissu effet lin
+    - H3 Les tissus techniques pour une chaise de bar en tissu
+  - H2 Chaise de bar en tissu ou en simili cuir pour la cuisine ?
+  - H2 Comment enlever une tache de vin sur une chaise de bar en tissu ?
+  - H2 Vos questions sur la chaise de bar en tissu (FAQ)
+    - H3 Une chaise de bar en tissu est-elle hygiénique en cuisine ?
+    - H3 Comment entretenir une chaise de bar en tissu chaque semaine ?
+    - H3 Une chaise de bar en tissu peloche-t-elle ?
+    - H3 Une chaise de bar en tissu convient-elle avec un chat ?
+    - H3 Quelle couleur de chaise de bar en tissu salit le moins ?
 - **chaise-de-bar-scandinave** · title « Chaise de bar scandinave en bois clair | Le Tabouret de Bar » · suivante → chaise-de-bar-avec-accoudoir
   - H2 Qu'est-ce qu'une chaise de bar scandinave ?
-  - H3 Quel bois pour une chaise de bar scandinave ?
-  - H3 Comment associer chaises de bar scandinaves et cuisine blanche ?
+  - H2 Les modèles de chaise de bar scandinave
+    - H3 Chaise de bar scandinave à coque
+      - H4 Chaise de bar scandinave à coque blanche
+      - H4 Chaise de bar scandinave en bois et simili blanc
+    - H3 Chaise de bar scandinave en fibres naturelles
+  - H2 Quel bois pour une chaise de bar scandinave ?
+  - H2 Comment associer chaises de bar scandinaves et cuisine blanche ?
+  - H2 Vos questions sur la chaise de bar scandinave (FAQ)
+    - H3 Une chaise de bar scandinave convient-elle à une petite cuisine ?
+    - H3 Quelle couleur de chaise de bar scandinave choisir ?
+    - H3 Une chaise de bar scandinave est-elle solide ?
+    - H3 Comment entretenir une chaise de bar scandinave en bois clair ?
+    - H3 Peut-on mélanger chaises de bar scandinaves et style industriel ?
 - **chaise-de-bar-avec-accoudoir** · title « Chaise de bar avec accoudoirs | Le Tabouret de Bar » · suivante → chaise-de-bar-en-osier
   - H2 Chaise de bar avec ou sans accoudoirs ?
-  - H3 Les accoudoirs d'une chaise de bar passent-ils sous le plan ?
-  - H3 Quelle hauteur d'assise de chaise de bar avec accoudoirs pour une personne âgée ?
+  - H2 Les modèles de chaise de bar avec accoudoirs
+    - H3 Chaise de bar avec accoudoirs intégrés
+      - H4 Chaise de bar avec accoudoirs pivotante
+      - H4 Chaise de bar avec accoudoirs fixe
+    - H3 Chaise de bar avec accoudoirs rapportés
+  - H2 Les accoudoirs d'une chaise de bar passent-ils sous le plan ?
+  - H2 Quelle hauteur d'assise de chaise de bar avec accoudoirs pour une personne âgée ?
+  - H2 Vos questions sur la chaise de bar avec accoudoirs (FAQ)
+    - H3 Une chaise de bar avec accoudoirs est-elle plus confortable ?
+    - H3 Une chaise de bar avec accoudoirs prend-elle plus de place ?
+    - H3 Une chaise de bar avec accoudoirs existe-t-elle pour l'extérieur ?
+    - H3 Comment nettoyer les accoudoirs d'une chaise de bar ?
+    - H3 Quelle chaise de bar avec accoudoirs pour un îlot de 90 cm ?
 - **chaise-de-bar-en-osier** · title « Chaise de bar en osier tressé | Le Tabouret de Bar » · suivante → chaise-de-bar-65-cm
   - H2 La chaise de bar en osier, un tressage bohème chic
-  - H3 Une chaise de bar en osier craint-elle l'eau ?
-  - H3 Chaise de bar en osier naturel ou en résine tressée ?
+  - H2 Les modèles de chaise de bar en osier
+    - H3 Chaise de bar en osier tressé
+      - H4 Chaise de bar en osier et lin
+      - H4 Chaise de bar en osier au cannage
+    - H3 Chaise de bar en osier pour l'extérieur
+  - H2 Une chaise de bar en osier craint-elle l'eau ?
+  - H2 Chaise de bar en osier naturel ou en résine tressée ?
+  - H2 Vos questions sur la chaise de bar en osier (FAQ)
+    - H3 Une chaise de bar en osier est-elle confortable ?
+    - H3 Comment dépoussiérer une chaise de bar en osier ?
+    - H3 Avec quel style associer une chaise de bar en osier ?
+    - H3 Une chaise de bar en osier abîme-t-elle les vêtements ?
+    - H3 Combien de temps dure une chaise de bar en osier ?
 - **chaise-de-bar-65-cm** · title « Chaise de bar 65 cm pour plan de 90 cm | Le Tabouret de Bar » · suivante → chaise-de-bar-cuir
   - H2 Une chaise de bar de 65 cm pour une table de 90 cm
-  - H3 Chaise de bar 65 ou 75 cm : quelle différence ?
-  - H3 Comment mesurer une chaise de bar de 65 cm ?
+  - H2 Les modèles de chaise de bar de 65 cm
+    - H3 Chaise de bar de 65 cm rembourrée
+      - H4 Chaise de bar de 65 cm en simili cuir cognac
+      - H4 Chaise de bar de 65 cm en chenille terracotta
+    - H3 Chaise de bar de 65 cm légère
+  - H2 Chaise de bar 65 ou 75 cm : quelle différence ?
+  - H2 Comment mesurer une chaise de bar de 65 cm ?
+  - H2 Vos questions sur la chaise de bar de 65 cm (FAQ)
+    - H3 Une chaise de bar de 65 cm convient-elle à un îlot de 95 cm ?
+    - H3 Une chaise de bar de 65 cm convient-elle à une table de salle à manger ?
+    - H3 Une chaise de bar de 65 cm convient-elle à un adulte grand ?
+    - H3 Une chaise de bar de 65 cm se range-t-elle sous le plan ?
+    - H3 Une chaise de bar de 65 cm est-elle stable pour un enfant ?
 - **chaise-de-bar-cuir** · title « Chaise de bar cuir et simili cuir | Le Tabouret de Bar » · suivante → chaise-de-bar-terracotta
   - H2 Chaise de bar en cuir ou en simili cuir : quelle différence ?
-  - H3 Comment nettoyer une chaise de bar en simili cuir blanc ?
-  - H3 Comment réparer une chaise de bar en cuir craquelé ?
+  - H2 Les finitions d'une chaise de bar en cuir
+    - H3 Chaise de bar en cuir capitonnée ou matelassée
+      - H4 Chaise de bar en cuir capitonnée
+      - H4 Chaise de bar en cuir matelassée
+    - H3 Chaise de bar en cuir lisse
+  - H2 Comment nettoyer une chaise de bar en simili cuir blanc ?
+  - H2 Comment réparer une chaise de bar en cuir craquelé ?
+  - H2 Vos questions sur la chaise de bar en cuir (FAQ)
+    - H3 Une chaise de bar en simili cuir colle-t-elle en été ?
+    - H3 Une chaise de bar en cuir craint-elle les griffes de chat ?
+    - H3 Comment entretenir une chaise de bar en cuir véritable ?
+    - H3 Une chaise de bar en simili cuir est-elle durable ?
+    - H3 Quelle couleur de chaise de bar en cuir choisir ?
 - **chaise-de-bar-terracotta** · title « Chaise de bar terracotta en chenille | Le Tabouret de Bar » · suivante → chaise-de-bar-velours
   - H2 La chaise de bar terracotta, une touche de couleur chaude
-  - H3 Avec quelles couleurs associer une chaise de bar terracotta ?
-  - H3 Chaise de bar terracotta en velours ou en tissu ?
+  - H2 Où placer une chaise de bar terracotta ?
+    - H3 Une chaise de bar terracotta dans une cuisine méditerranéenne
+      - H4 Chaise de bar terracotta et carrelage à motifs
+      - H4 Chaise de bar terracotta et bois brut
+    - H3 Une chaise de bar terracotta dans une cuisine contemporaine
+  - H2 Avec quelles couleurs associer une chaise de bar terracotta ?
+  - H2 Chaise de bar terracotta en velours ou en tissu ?
+  - H2 Vos questions sur la chaise de bar terracotta (FAQ)
+    - H3 Une chaise de bar terracotta passe-t-elle de mode ?
+    - H3 Une chaise de bar terracotta va-t-elle avec une cuisine grise ?
+    - H3 Comment entretenir une chaise de bar terracotta en chenille ?
+    - H3 Une chaise de bar terracotta se décolore-t-elle au soleil ?
+    - H3 Pourquoi une chaise de bar terracotta vendue par quatre ?
 - **chaise-de-bar-velours** · title « Chaise de bar en velours à dossier | Le Tabouret de Bar » · suivante → chaise-de-bar
   - H2 Quels types de velours pour une chaise de bar ?
-  - H3 Une chaise de bar en velours est-elle adaptée à la cuisine ?
-  - H3 Comment protéger une chaise de bar en velours ?
+  - H2 Les modèles de chaise de bar en velours
+    - H3 Chaise de bar en velours matelassé
+      - H4 Chaise de bar en velours matelassé pivotante
+      - H4 Chaise de bar en velours matelassé à coque
+    - H3 Chaise de bar en velours au dossier tressé
+  - H2 Une chaise de bar en velours est-elle adaptée à la cuisine ?
+  - H2 Comment protéger une chaise de bar en velours ?
+  - H2 Vos questions sur la chaise de bar en velours (FAQ)
+    - H3 Une chaise de bar en velours s'use-t-elle vite ?
+    - H3 Une chaise de bar en velours marque-t-elle les traces d'assise ?
+    - H3 Quelle couleur de chaise de bar en velours choisir ?
+    - H3 Une chaise de bar en velours convient-elle à un style Art déco ?
+    - H3 Peut-on rafraîchir une chaise de bar en velours à la vapeur ?
 
 ### Par matière
 
 - **tabouret-de-bar-bois** · title « Tabouret de bar en bois massif ou clair | Le Tabouret de Bar » · suivante → tabouret-de-bar-industriel
   - H2 Le tabouret de bar en bois, la chaleur d'une matière vivante
-  - H3 Quel bois résiste le mieux pour un tabouret de bar de cuisine ?
-  - H3 Comment stabiliser un tabouret de bar en bois ?
+  - H2 Quelle hauteur pour un tabouret de bar en bois ?
+    - H3 Tabouret de bar en bois pour un plan de 90 cm
+      - H4 Tabouret de bar en bois à coque
+      - H4 Tabouret de bar en bois à assise bouclée
+    - H3 Tabouret de bar en bois pour un bar de 105 cm
+  - H2 Quel bois résiste le mieux pour un tabouret de bar de cuisine ?
+  - H2 Comment stabiliser un tabouret de bar en bois ?
+  - H2 Vos questions sur le tabouret de bar en bois (FAQ)
+    - H3 Un tabouret de bar en bois est-il lourd ?
+    - H3 Un tabouret de bar en bois convient-il à une cuisine moderne ?
+    - H3 Comment nettoyer un tabouret de bar en bois après un repas ?
+    - H3 Un tabouret de bar en bois peut-il se reteindre ?
+    - H3 Quel tabouret de bar en bois avec un sol en carrelage ?
 - **tabouret-de-bar-industriel** · title « Tabouret de bar industriel, métal noir | Le Tabouret de Bar » · suivante → tabouret-de-bar-rotin
   - H2 Le tabouret de bar industriel, l'esprit usine à la maison
-  - H3 Le tabouret de bar industriel convient-il à une petite cuisine ?
-  - H3 Tabouret de bar industriel en métal brut ou thermolaqué : lequel rouille le moins ?
+  - H2 Les modèles de tabouret de bar industriel
+    - H3 Tabouret de bar industriel sans dossier
+      - H4 Tabouret de bar industriel à assise carrée
+      - H4 Tabouret de bar industriel à assise ronde
+    - H3 Tabouret de bar industriel avec dossier
+  - H2 Le tabouret de bar industriel convient-il à une petite cuisine ?
+  - H2 Tabouret de bar industriel en métal brut ou thermolaqué : lequel rouille le moins ?
+  - H2 Vos questions sur le tabouret de bar industriel (FAQ)
+    - H3 Un tabouret de bar industriel est-il confortable ?
+    - H3 Un tabouret de bar industriel abîme-t-il le sol ?
+    - H3 Quelle cuisine pour un tabouret de bar industriel ?
+    - H3 Un tabouret de bar industriel s'empile-t-il ?
+    - H3 Un tabouret de bar industriel convient-il à un loft ?
 - **tabouret-de-bar-rotin** · title « Tabouret de bar en rotin et effet rotin | Le Tabouret de Bar » · suivante → tabouret-de-bar-cuir
   - H2 Le tabouret de bar en rotin, léger et naturel
-  - H3 Tabouret de bar en rotin ou en polyrotin : quelle différence ?
-  - H3 Comment nettoyer un tabouret de bar en rotin ?
+  - H2 Quel tabouret de bar en rotin pour quel usage ?
+    - H3 Tabouret de bar en rotin pour la cuisine
+      - H4 Tabouret de bar en rotin et cannage
+      - H4 Tabouret de bar en rotin tressé naturel
+    - H3 Tabouret de bar en rotin pour le comptoir et la terrasse
+  - H2 Tabouret de bar en rotin ou en polyrotin : quelle différence ?
+  - H2 Comment nettoyer un tabouret de bar en rotin ?
+  - H2 Vos questions sur le tabouret de bar en rotin (FAQ)
+    - H3 Un tabouret de bar en rotin convient-il aux enfants ?
+    - H3 Un tabouret de bar en rotin a-t-il besoin d'un coussin ?
+    - H3 Un tabouret de bar effet rotin peut-il rester dehors ?
+    - H3 Quelle couleur de tabouret de bar en rotin choisir ?
+    - H3 Un tabouret de bar en rotin va-t-il avec un plan en marbre ?
 - **tabouret-de-bar-cuir** · title « Tabouret de bar cuir ou simili cuir | Le Tabouret de Bar » · suivante → tabouret-de-bar-metal
   - H2 Le tabouret de bar en cuir, l'élégance du club
-  - H3 Comment reconnaître le cuir véritable d'un tabouret de bar ?
-  - H3 Comment retapisser l'assise d'un tabouret de bar en cuir ?
+  - H2 Les modèles de tabouret de bar en cuir
+    - H3 Tabouret de bar en cuir réglable
+      - H4 Tabouret de bar en cuir vintage surpiqué
+      - H4 Tabouret de bar en cuir bordeaux sur pied doré
+    - H3 Tabouret de bar en cuir fixe
+  - H2 Comment reconnaître le cuir véritable d'un tabouret de bar ?
+  - H2 Comment retapisser l'assise d'un tabouret de bar en cuir ?
+  - H2 Vos questions sur le tabouret de bar en cuir (FAQ)
+    - H3 Un tabouret de bar en simili cuir pèle-t-il ?
+    - H3 Un tabouret de bar en cuir convient-il à une cuisine ?
+    - H3 Un tabouret de bar en cuir est-il froid en hiver ?
+    - H3 Quel tabouret de bar en cuir pour un style vintage ?
+    - H3 Un tabouret de bar en cuir se patine-t-il ?
 - **tabouret-de-bar-metal** · title « Tabouret de bar métal, noir ou chromé | Le Tabouret de Bar » · suivante → tabouret-de-bar-bois-et-metal
   - H2 Quels pieds pour un tabouret de bar en métal ?
-  - H3 Tabouret de bar en métal : acier thermolaqué, chrome ou inox ?
-  - H3 Un tabouret de bar en métal raye-t-il le sol ?
+  - H2 Un tabouret de bar en métal pour quel usage ?
+    - H3 Tabouret de bar en métal pour la cuisine
+      - H4 Tabouret de bar en métal à assise rembourrée
+      - H4 Tabouret de bar en métal et coque transparente
+    - H3 Tabouret de bar en métal pour les grandes tablées
+  - H2 Tabouret de bar en métal : acier thermolaqué, chrome ou inox ?
+  - H2 Un tabouret de bar en métal raye-t-il le sol ?
+  - H2 Vos questions sur le tabouret de bar en métal (FAQ)
+    - H3 Un tabouret de bar en métal est-il froid ?
+    - H3 Un tabouret de bar en métal est-il bruyant ?
+    - H3 Quelle couleur de tabouret de bar en métal choisir ?
+    - H3 Un tabouret de bar en métal convient-il à l'extérieur ?
+    - H3 Combien pèse un tabouret de bar en métal ?
 - **tabouret-de-bar-bois-et-metal** · title « Tabouret de bar bois et métal | Le Tabouret de Bar » · suivante → tabouret-de-bar-tissu
   - H2 Le tabouret de bar bois et métal, le contraste des matières
-  - H3 Bois et métal : quelle couleur de pied pour un tabouret de bar ?
-  - H3 Comment monter un tabouret de bar bois et métal ?
+  - H2 Les modèles de tabouret de bar bois et métal
+    - H3 Tabouret de bar bois et métal à piètement acier
+      - H4 Tabouret de bar bois et métal à assise selle
+      - H4 Tabouret de bar bois et métal à dossier en bois
+    - H3 Tabouret de bar bois et métal à pieds en bois
+  - H2 Bois et métal : quelle couleur de pied pour un tabouret de bar ?
+  - H2 Comment monter un tabouret de bar bois et métal ?
+  - H2 Vos questions sur le tabouret de bar bois et métal (FAQ)
+    - H3 Un tabouret de bar bois et métal est-il solide ?
+    - H3 Comment entretenir un tabouret de bar bois et métal ?
+    - H3 Un tabouret de bar bois et métal va-t-il avec une cuisine blanche ?
+    - H3 Quel bois pour un tabouret de bar bois et métal ?
+    - H3 Un tabouret de bar bois et métal est-il lourd ?
 - **tabouret-de-bar-tissu** · title « Tabouret de bar en tissu et chenille | Le Tabouret de Bar » · suivante → tabouret-de-bar-velours
   - H2 Le tabouret de bar en tissu, la chaleur d'un salon
-  - H3 Tabouret de bar en tissu ou en simili : quels inconvénients ?
-  - H3 Comment recouvrir un tabouret de bar en tissu ?
+  - H2 Les modèles de tabouret de bar en tissu
+    - H3 Tabouret de bar en tissu réglable
+      - H4 Tabouret de bar en tissu bleu canard
+      - H4 Tabouret de bar en tissu effet lin
+    - H3 Tabouret de bar en tissu fixe
+  - H2 Tabouret de bar en tissu ou en simili : quels inconvénients ?
+  - H2 Comment recouvrir un tabouret de bar en tissu ?
+  - H2 Vos questions sur le tabouret de bar en tissu (FAQ)
+    - H3 Un tabouret de bar en tissu convient-il à une cuisine ?
+    - H3 Un tabouret de bar en tissu bouclette s'abîme-t-il ?
+    - H3 Quel tabouret de bar en tissu pour un îlot de 90 cm ?
+    - H3 Un tabouret de bar en tissu garde-t-il les odeurs de cuisine ?
+    - H3 Un tabouret de bar en tissu est-il confortable ?
 - **tabouret-de-bar-velours** · title « Tabouret de bar velours, doux et chic | Le Tabouret de Bar » · suivante → tabouret-de-bar-osier
   - H2 Le tabouret de bar en velours, un luxe de tous les jours
-  - H3 Le velours d'un tabouret de bar se tache-t-il facilement ?
-  - H3 Comment nettoyer un tabouret de bar en velours ?
+  - H2 Les modèles de tabouret de bar en velours
+    - H3 Tabouret de bar en velours réglable
+      - H4 Tabouret de bar en velours pivotant
+      - H4 Tabouret de bar en velours au dossier tressé
+    - H3 Tabouret de bar en velours fixe
+  - H2 Le velours d'un tabouret de bar se tache-t-il facilement ?
+  - H2 Comment nettoyer un tabouret de bar en velours ?
+  - H2 Vos questions sur le tabouret de bar en velours (FAQ)
+    - H3 Un tabouret de bar en velours est-il chaud en été ?
+    - H3 Un tabouret de bar en velours convient-il à une famille avec enfants ?
+    - H3 Un tabouret de bar en velours peut-il aller dans un salon ?
+    - H3 Le velours d'un tabouret de bar perd-il ses poils ?
+    - H3 Combien de temps dure un tabouret de bar en velours ?
 - **tabouret-de-bar-osier** · title « Tabouret de bar en osier et cannage | Le Tabouret de Bar » · suivante → tabouret-de-bar-transparent
   - H2 Le tabouret de bar en osier, une vannerie pour l'îlot
-  - H3 Pourquoi faire tremper l'osier d'un tabouret de bar ?
-  - H3 Comment retaper un tabouret de bar en osier ?
-  - H3 Osier ou rotin pour un tabouret de bar de cuisine ?
+  - H2 Quelle hauteur de tabouret de bar en osier ?
+    - H3 Tabouret de bar en osier pour la cuisine
+      - H4 Tabouret de bar en osier de 67 cm
+      - H4 Tabouret de bar en osier de 66 cm
+    - H3 Tabouret de bar en osier pour le comptoir et la terrasse
+  - H2 Pourquoi faire tremper l'osier d'un tabouret de bar ?
+  - H2 Comment retaper un tabouret de bar en osier ?
+  - H2 Osier ou rotin pour un tabouret de bar de cuisine ?
+  - H2 Vos questions sur le tabouret de bar en osier (FAQ)
+    - H3 Un tabouret de bar en osier est-il solide ?
+    - H3 Un tabouret de bar en osier convient-il aux enfants ?
+    - H3 Comment protéger un tabouret de bar en osier de l'humidité ?
+    - H3 Un tabouret de bar en osier va-t-il avec un style scandinave ?
+    - H3 Quel coussin pour un tabouret de bar en osier ?
 - **tabouret-de-bar-transparent** · title « Tabouret de bar transparent à dossier | Le Tabouret de Bar » · suivante → tabouret-de-bar-plastique
   - H2 Le tabouret de bar transparent, la légèreté visuelle
-  - H3 Tabouret de bar transparent : polycarbonate ou plexiglas ?
-  - H3 Comment nettoyer un tabouret de bar transparent sans le rayer ?
+  - H2 Les modèles de tabouret de bar transparent
+    - H3 Tabouret de bar transparent à quatre pieds
+      - H4 Tabouret de bar transparent à pieds chromés ou dorés
+      - H4 Tabouret de bar transparent à pieds noirs
+    - H3 Tabouret de bar transparent réglable
+  - H2 Tabouret de bar transparent : polycarbonate ou plexiglas ?
+  - H2 Comment nettoyer un tabouret de bar transparent sans le rayer ?
+  - H2 Vos questions sur le tabouret de bar transparent (FAQ)
+    - H3 Un tabouret de bar transparent est-il solide ?
+    - H3 Un tabouret de bar transparent glisse-t-il ?
+    - H3 Un tabouret de bar transparent convient-il à une cuisine colorée ?
+    - H3 Un tabouret de bar transparent jaunit-il au soleil ?
+    - H3 Un tabouret de bar transparent va-t-il avec un îlot en bois ?
 - **tabouret-de-bar-plastique** · title « Tabouret de bar en plastique et résine | Le Tabouret de Bar » · suivante → tabouret-de-bar-bois
   - H2 Un tabouret de bar en plastique est-il solide ?
-  - H3 Peut-on mettre un tabouret de bar en plastique dehors ?
-  - H3 Comment nettoyer un tabouret de bar en plastique ?
+  - H2 Les modèles de tabouret de bar en plastique
+    - H3 Tabouret de bar en plastique pour la cuisine
+      - H4 Tabouret de bar en plastique à coque
+      - H4 Tabouret de bar en plastique transparent
+    - H3 Tabouret de bar en plastique pour la terrasse
+  - H2 Peut-on mettre un tabouret de bar en plastique dehors ?
+  - H2 Comment nettoyer un tabouret de bar en plastique ?
+  - H2 Vos questions sur le tabouret de bar en plastique (FAQ)
+    - H3 Un tabouret de bar en plastique est-il stable ?
+    - H3 Un tabouret de bar en plastique se décolore-t-il ?
+    - H3 Un tabouret de bar en plastique supporte-t-il la chaleur ?
+    - H3 Un tabouret de bar en plastique convient-il à un enfant ?
+    - H3 Un tabouret de bar en plastique raye-t-il le sol ?
 
 ### Par fonction
 
 - **tabouret-de-bar-pliant** · title « Tabouret de bar pliant, petit espace | Le Tabouret de Bar » · suivante → tabouret-de-bar-reglable
   - H2 Le tabouret de bar pliant, des places d'appoint en un geste
-  - H3 Quelle hauteur pour un tabouret de bar pliant ?
-  - H3 Un tabouret de bar pliant peut-il servir de marchepied ?
+  - H2 Les matières d'un tabouret de bar pliant
+    - H3 Tabouret de bar pliant en résine
+      - H4 Tabouret de bar pliant en résine effet rotin
+      - H4 Tabouret de bar pliant en résine noire
+    - H3 Tabouret de bar pliant en bambou ou en simili
+  - H2 Quelle hauteur pour un tabouret de bar pliant ?
+  - H2 Un tabouret de bar pliant peut-il servir de marchepied ?
+  - H2 Vos questions sur le tabouret de bar pliant (FAQ)
+    - H3 Un tabouret de bar pliant est-il stable ?
+    - H3 Quelle hauteur de table pour un tabouret de bar pliant de 80 cm ?
+    - H3 Un tabouret de bar pliant peut-il aller sur un balcon ?
+    - H3 Comment plier un tabouret de bar pliant sans se pincer ?
+    - H3 Combien de tabourets de bar pliants prévoir pour recevoir ?
 - **tabouret-de-bar-reglable** · title « Tabouret de bar réglable à vérin à gaz | Le Tabouret de Bar » · suivante → tabouret-de-bar-pivotant
   - H2 Le tabouret de bar réglable, une hauteur pour chacun
-  - H3 Pourquoi mon tabouret de bar réglable descend-il tout seul ?
-  - H3 Comment réparer un vérin de tabouret de bar réglable ?
+  - H2 Les modèles de tabouret de bar réglable
+    - H3 Tabouret de bar réglable sans dossier
+    - H3 Tabouret de bar réglable avec dossier
+      - H4 Tabouret de bar réglable et pivotant
+      - H4 Tabouret de bar réglable à accoudoirs
+  - H2 Pourquoi mon tabouret de bar réglable descend-il tout seul ?
+  - H2 Comment réparer un vérin de tabouret de bar réglable ?
+  - H2 Vos questions sur le tabouret de bar réglable (FAQ)
+    - H3 Un tabouret de bar réglable convient-il à un enfant ?
+    - H3 Quel tabouret de bar réglable pour un îlot de 90 cm et un bar de 110 cm ?
+    - H3 Un tabouret de bar réglable fait-il du bruit ?
+    - H3 Un tabouret de bar réglable peut-il rester toujours en position haute ?
+    - H3 Quelle charge pour un tabouret de bar réglable ?
 - **tabouret-de-bar-pivotant** · title « Tabouret de bar pivotant et réglable | Le Tabouret de Bar » · suivante → tabouret-de-bar-65-cm
   - H2 Pourquoi choisir un tabouret de bar pivotant ?
-  - H3 Comment réparer un tabouret de bar pivotant qui grince ?
-  - H3 Comment démonter le pied d'un tabouret de bar pivotant ?
+  - H2 Les modèles de tabouret de bar pivotant
+    - H3 Tabouret de bar pivotant à accoudoirs
+      - H4 Tabouret de bar pivotant gris, marron ou noir
+      - H4 Tabouret de bar pivotant de 51 cm de large
+    - H3 Tabouret de bar pivotant à coque
+  - H2 Comment réparer un tabouret de bar pivotant qui grince ?
+  - H2 Comment démonter le pied d'un tabouret de bar pivotant ?
+  - H2 Vos questions sur le tabouret de bar pivotant (FAQ)
+    - H3 Un tabouret de bar pivotant convient-il à un îlot contre un mur ?
+    - H3 Un tabouret de bar pivotant tourne-t-il à toutes les hauteurs ?
+    - H3 Quelle place laisser entre deux tabourets de bar pivotants ?
+    - H3 Le mécanisme d'un tabouret de bar pivotant s'use-t-il ?
+    - H3 Un tabouret de bar pivotant va-t-il avec un style classique ?
 - **tabouret-de-bar-65-cm** · title « Tabouret de bar 65 cm, îlot de 90 cm | Le Tabouret de Bar » · suivante → tabouret-de-bar-avec-dossier
   - H2 Quel tabouret de bar 65 cm pour un plan de travail de 90 cm ?
-  - H3 Un tabouret de bar de 65 cm convient-il à un bar ?
-  - H3 Où mesurer la hauteur d'un tabouret de bar de 65 cm ?
+  - H2 Les modèles de tabouret de bar de 65 cm
+    - H3 Tabouret de bar de 65 cm rembourré
+      - H4 Tabouret de bar de 65 cm en velours à accoudoirs
+      - H4 Tabouret de bar de 65 cm à assise bouclée
+    - H3 Tabouret de bar de 65 cm facile à vivre
+  - H2 Un tabouret de bar de 65 cm convient-il à un bar ?
+  - H2 Où mesurer la hauteur d'un tabouret de bar de 65 cm ?
+  - H2 Vos questions sur le tabouret de bar de 65 cm (FAQ)
+    - H3 Un tabouret de bar de 65 cm est-il assez haut pour un îlot de 92 cm ?
+    - H3 Un tabouret de bar de 65 cm convient-il à un bureau debout ?
+    - H3 Un tabouret de bar de 65 cm a-t-il un repose-pieds ?
+    - H3 Un tabouret de bar de 65 cm convient-il à un plan snack ?
+    - H3 Un tabouret de bar de 65 cm se vend-il à l'unité ?
 - **tabouret-de-bar-avec-dossier** · title « Tabouret de bar à dossier haut ou bas | Le Tabouret de Bar » · suivante → tabouret-de-bar-avec-accoudoir
   - H2 Les tabourets de bar avec dossier sont-ils meilleurs ?
-  - H3 Tabouret de bar avec dossier haut ou bas : lequel choisir ?
-  - H3 Le dossier d'un tabouret de bar passe-t-il sous le plan de travail ?
+  - H2 Les formes de dossier d'un tabouret de bar avec dossier
+    - H3 Tabouret de bar avec dossier plein
+      - H4 Tabouret de bar avec dossier rembourré
+      - H4 Tabouret de bar avec dossier en coque
+    - H3 Tabouret de bar avec dossier ajouré ou tressé
+  - H2 Tabouret de bar avec dossier haut ou bas : lequel choisir ?
+  - H2 Le dossier d'un tabouret de bar passe-t-il sous le plan de travail ?
+  - H2 Vos questions sur le tabouret de bar avec dossier (FAQ)
+    - H3 Un tabouret de bar avec dossier prend-il plus de place ?
+    - H3 Un tabouret de bar avec dossier convient-il à un comptoir de 110 cm ?
+    - H3 Comment recouvrir un tabouret de bar avec dossier ?
+    - H3 Un tabouret de bar avec dossier est-il plus stable ?
+    - H3 Quel tabouret de bar avec dossier pour un style scandinave ?
 - **tabouret-de-bar-avec-accoudoir** · title « Tabouret de bar avec accoudoirs | Le Tabouret de Bar » · suivante → tabouret-de-bar-sans-dossier
   - H2 Le tabouret de bar avec accoudoirs, un fauteuil de bar
-  - H3 Un tabouret de bar à accoudoirs est-il plus sûr pour les enfants ?
-  - H3 Quelle est la largeur d'un tabouret de bar à accoudoirs ?
+  - H2 Les modèles de tabouret de bar avec accoudoirs
+    - H3 Tabouret de bar avec accoudoirs pour un îlot de 90 cm
+      - H4 Tabouret de bar avec accoudoirs en velours
+      - H4 Tabouret de bar avec accoudoirs en bouclette
+    - H3 Tabouret de bar avec accoudoirs pour un comptoir
+  - H2 Un tabouret de bar à accoudoirs est-il plus sûr pour les enfants ?
+  - H2 Quelle est la largeur d'un tabouret de bar à accoudoirs ?
+  - H2 Vos questions sur le tabouret de bar avec accoudoirs (FAQ)
+    - H3 Un tabouret de bar avec accoudoirs convient-il aux seniors ?
+    - H3 Un tabouret de bar avec accoudoirs existe-t-il en réglable ?
+    - H3 Un tabouret de bar avec accoudoirs est-il confortable pour travailler ?
+    - H3 Comment entretenir un tabouret de bar avec accoudoirs en velours ?
+    - H3 Quelle largeur prévoir pour quatre tabourets de bar avec accoudoirs ?
 - **tabouret-de-bar-sans-dossier** · title « Tabouret de bar sans dossier | Le Tabouret de Bar » · suivante → tabouret-de-bar-pliant
   - H2 Le tabouret de bar sans dossier, minimaliste et pratique
-  - H3 Comment habiller un tabouret de bar sans dossier rond ?
-  - H3 Comment raccourcir un tabouret de bar sans dossier trop haut ?
+  - H2 Les modèles de tabouret de bar sans dossier
+    - H3 Tabouret de bar sans dossier en bois
+      - H4 Tabouret de bar sans dossier rond en acacia
+      - H4 Tabouret de bar sans dossier à assise selle
+    - H3 Tabouret de bar sans dossier en métal
+  - H2 Comment habiller un tabouret de bar sans dossier rond ?
+  - H2 Comment raccourcir un tabouret de bar sans dossier trop haut ?
+  - H2 Vos questions sur le tabouret de bar sans dossier (FAQ)
+    - H3 Un tabouret de bar sans dossier est-il confortable ?
+    - H3 Un tabouret de bar sans dossier convient-il aux enfants ?
+    - H3 Combien de tabourets de bar sans dossier sous un plan de 120 cm ?
+    - H3 Pourquoi choisir un tabouret de bar sans dossier ?
+    - H3 Un tabouret de bar sans dossier peut-il être réglable ?
 
 ### Par couleur
 
 - **tabouret-de-bar-noir** · title « Tabouret de bar noir, mat ou velours | Le Tabouret de Bar » · suivante → tabouret-de-bar-blanc-et-bois
   - H2 Le tabouret de bar noir, un classique intemporel
-  - H3 Tabouret de bar noir mat ou noir laqué ?
-  - H3 Un tabouret de bar noir montre-t-il la poussière ?
+  - H2 Les modèles de tabouret de bar noir
+    - H3 Tabouret de bar noir pour les repas
+      - H4 Tabouret de bar noir en velours matelassé
+      - H4 Tabouret de bar noir à coque
+    - H3 Tabouret de bar noir pour l'appoint et la terrasse
+  - H2 Tabouret de bar noir mat ou noir laqué ?
+  - H2 Un tabouret de bar noir montre-t-il la poussière ?
+  - H2 Vos questions sur le tabouret de bar noir (FAQ)
+    - H3 Un tabouret de bar noir va-t-il avec un plan en bois ?
+    - H3 Un tabouret de bar noir convient-il à une petite cuisine ?
+    - H3 Un tabouret de bar noir se marie-t-il avec du doré ?
+    - H3 Un tabouret de bar noir se décolore-t-il au soleil ?
+    - H3 Un tabouret de bar noir va-t-il avec un sol noir ?
 - **tabouret-de-bar-blanc-et-bois** · title « Tabouret de bar blanc et bois | Le Tabouret de Bar » · suivante → tabouret-de-bar-blanc
   - H2 Le tabouret de bar blanc et bois, frais et lumineux
-  - H3 Comment rénover un tabouret de bar blanc et bois ?
-  - H3 Le blanc d'un tabouret de bar blanc et bois se salit-il vite ?
+  - H2 Les modèles de tabouret de bar blanc et bois
+    - H3 Tabouret de bar blanc et bois à assise textile
+      - H4 Tabouret de bar blanc et bois en bouclette
+      - H4 Tabouret de bar blanc et bois au dossier en cannage
+    - H3 Tabouret de bar blanc et bois à structure métal
+  - H2 Comment rénover un tabouret de bar blanc et bois ?
+  - H2 Le blanc d'un tabouret de bar blanc et bois se salit-il vite ?
+  - H2 Vos questions sur le tabouret de bar blanc et bois (FAQ)
+    - H3 Un tabouret de bar blanc et bois convient-il à une petite cuisine ?
+    - H3 Quel sol avec des tabourets de bar blanc et bois ?
+    - H3 Le bois d'un tabouret de bar blanc et bois jaunit-il ?
+    - H3 Un tabouret de bar blanc et bois convient-il avec des enfants ?
+    - H3 Quel style pour un tabouret de bar blanc et bois ?
 - **tabouret-de-bar-blanc** · title « Tabouret de bar blanc ou crème | Le Tabouret de Bar » · suivante → tabouret-de-bar-noir-et-bois
   - H2 Le tabouret de bar blanc, lumineux et moderne
-  - H3 Tabouret de bar blanc pur ou blanc cassé ?
-  - H3 Quel tabouret de bar blanc pour une cuisine noire laquée ?
+  - H2 Les modèles de tabouret de bar blanc
+    - H3 Tabouret de bar blanc facile à entretenir
+      - H4 Tabouret de bar blanc à coque
+      - H4 Tabouret de bar blanc en simili et bois
+    - H3 Tabouret de bar blanc tout en douceur
+  - H2 Tabouret de bar blanc pur ou blanc cassé ?
+  - H2 Quel tabouret de bar blanc pour une cuisine noire laquée ?
+  - H2 Vos questions sur le tabouret de bar blanc (FAQ)
+    - H3 Un tabouret de bar blanc va-t-il avec une cuisine blanche ?
+    - H3 Comment garder un tabouret de bar blanc bien blanc ?
+    - H3 Un tabouret de bar blanc convient-il à un style bord de mer ?
+    - H3 Un tabouret de bar blanc jaunit-il ?
+    - H3 Quel tabouret de bar blanc pour un îlot de 90 cm ?
 - **tabouret-de-bar-noir-et-bois** · title « Tabouret de bar noir et bois | Le Tabouret de Bar » · suivante → tabouret-de-bar-rouge
   - H2 Le tabouret de bar noir et bois, chaleureux et graphique
-  - H3 Quel bois associer au noir sur un tabouret de bar noir et bois ?
-  - H3 Quels tabourets de bar noir et bois pour une cuisine noir et bois ?
+  - H2 Les modèles de tabouret de bar noir et bois
+    - H3 Tabouret de bar noir et bois sans dossier
+      - H4 Tabouret de bar noir et bois carré
+      - H4 Tabouret de bar noir et bois à assise selle
+    - H3 Tabouret de bar noir et bois avec dossier
+  - H2 Quel bois associer au noir sur un tabouret de bar noir et bois ?
+  - H2 Quels tabourets de bar noir et bois pour une cuisine noir et bois ?
+  - H2 Vos questions sur le tabouret de bar noir et bois (FAQ)
+    - H3 Un tabouret de bar noir et bois convient-il à une cuisine blanche ?
+    - H3 Un tabouret de bar noir et bois se raye-t-il ?
+    - H3 Quel luminaire avec des tabourets de bar noir et bois ?
+    - H3 Un tabouret de bar noir et bois va-t-il dans un style scandinave ?
+    - H3 Un tabouret de bar noir et bois peut-il aller dehors ?
 - **tabouret-de-bar-rouge** · title « Tabouret de bar rouge ou bordeaux | Le Tabouret de Bar » · suivante → tabouret-de-bar-beige
   - H2 Le tabouret de bar rouge, une touche rétro et pop
-  - H3 Tabouret de bar rouge vif ou bordeaux ?
-  - H3 Quelle couleur associer à un tabouret de bar rouge dans une cuisine ?
+  - H2 Les modèles de tabouret de bar rouge
+    - H3 Tabouret de bar rouge vif
+    - H3 Tabouret de bar rouge profond
+      - H4 Tabouret de bar rouge bordeaux en velours capitonné
+      - H4 Tabouret de bar rouge bordeaux sur pied doré
+  - H2 Tabouret de bar rouge vif ou bordeaux ?
+  - H2 Quelle couleur associer à un tabouret de bar rouge dans une cuisine ?
+  - H2 Vos questions sur le tabouret de bar rouge (FAQ)
+    - H3 Un tabouret de bar rouge convient-il à une petite cuisine ?
+    - H3 Un tabouret de bar rouge va-t-il avec du bois ?
+    - H3 Un tabouret de bar rouge se décolore-t-il ?
+    - H3 Un tabouret de bar rouge convient-il à une cuisine noire ?
+    - H3 Faut-il uniquement des tabourets de bar rouges autour de l'îlot ?
 - **tabouret-de-bar-beige** · title « Tabouret de bar beige, lin et rotin | Le Tabouret de Bar » · suivante → tabouret-de-bar-vert
   - H2 Le beige d'un tabouret de bar est-il une couleur chaude ou froide ?
-  - H3 Tabouret de bar crème ou beige : quelle différence ?
-  - H3 Quel tabouret de bar beige pour une cuisine blanche ?
+  - H2 Les modèles de tabouret de bar beige
+    - H3 Tabouret de bar beige en fibres naturelles
+      - H4 Tabouret de bar beige en rotin tressé
+      - H4 Tabouret de bar beige au dossier en cannage
+    - H3 Tabouret de bar beige en tissu
+  - H2 Tabouret de bar crème ou beige : quelle différence ?
+  - H2 Quel tabouret de bar beige pour une cuisine blanche ?
+  - H2 Vos questions sur le tabouret de bar beige (FAQ)
+    - H3 Un tabouret de bar beige va-t-il avec un plan noir ?
+    - H3 Un tabouret de bar beige convient-il à une maison de campagne ?
+    - H3 Quelle couleur de pied pour un tabouret de bar beige ?
+    - H3 Un tabouret de bar beige se marie-t-il avec du vert ?
+    - H3 Un tabouret de bar beige en velours est-il délicat ?
 - **tabouret-de-bar-vert** · title « Tabouret de bar vert en velours | Le Tabouret de Bar » · suivante → tabouret-de-bar-gris
   - H2 Le tabouret de bar vert, une touche végétale
-  - H3 Tabouret de bar vert : velours ou tissu ?
-  - H3 Avec quoi marier un tabouret de bar vert sauge ?
+  - H2 Les modèles de tabouret de bar vert
+    - H3 Tabouret de bar vert réglable
+      - H4 Tabouret de bar vert à coque matelassée
+      - H4 Tabouret de bar vert sur pied chromé
+    - H3 Tabouret de bar vert à dossier pétale
+  - H2 Tabouret de bar vert : velours ou tissu ?
+  - H2 Avec quoi marier un tabouret de bar vert sauge ?
+  - H2 Vos questions sur le tabouret de bar vert (FAQ)
+    - H3 Un tabouret de bar vert va-t-il avec une cuisine blanche ?
+    - H3 Un tabouret de bar vert convient-il à une cuisine noire ?
+    - H3 Un tabouret de bar vert en velours s'entretient-il facilement ?
+    - H3 Quel vert de tabouret de bar pour une cuisine moderne ?
+    - H3 Un tabouret de bar vert donne-t-il un style rétro ?
 - **tabouret-de-bar-gris** · title « Tabouret de bar gris, clair ou foncé | Le Tabouret de Bar » · suivante → tabouret-de-bar-bleu
   - H2 Quel tabouret de bar gris pour quelle cuisine ?
-  - H3 Tabouret de bar gris ou anthracite : quelle différence ?
-  - H3 Un tabouret de bar gris est-il salissant ?
+  - H2 Les modèles de tabouret de bar gris
+    - H3 Tabouret de bar gris clair
+      - H4 Tabouret de bar gris clair effet lin
+      - H4 Tabouret de bar gris en simili chromé
+    - H3 Tabouret de bar gris foncé
+  - H2 Tabouret de bar gris ou anthracite : quelle différence ?
+  - H2 Un tabouret de bar gris est-il salissant ?
+  - H2 Vos questions sur le tabouret de bar gris (FAQ)
+    - H3 Un tabouret de bar gris va-t-il avec une cuisine grise ?
+    - H3 Un tabouret de bar gris convient-il à un style industriel ?
+    - H3 Un tabouret de bar gris existe-t-il pour l'extérieur ?
+    - H3 Quel gris de tabouret de bar avec du bois clair ?
+    - H3 Un tabouret de bar gris fait-il triste ?
 - **tabouret-de-bar-bleu** · title « Tabouret de bar bleu, velours et doré | Le Tabouret de Bar » · suivante → tabouret-de-bar-bleu-canard
   - H2 Quel bleu pour un tabouret de bar ?
-  - H3 Tabouret de bar bleu marine ou bleu nuit : quelle différence ?
-  - H3 Un tabouret de bar bleu avec du bois : quel accord ?
+  - H2 Les modèles de tabouret de bar bleu
+    - H3 Tabouret de bar bleu en velours
+      - H4 Tabouret de bar bleu à dossier haut
+      - H4 Tabouret de bar bleu au dossier tressé
+    - H3 Tabouret de bar bleu pratique
+  - H2 Tabouret de bar bleu marine ou bleu nuit : quelle différence ?
+  - H2 Un tabouret de bar bleu avec du bois : quel accord ?
+  - H2 Vos questions sur le tabouret de bar bleu (FAQ)
+    - H3 Un tabouret de bar bleu va-t-il avec une cuisine blanche ?
+    - H3 Un tabouret de bar bleu va-t-il avec une cuisine grise ?
+    - H3 Un tabouret de bar bleu marine fait-il classique ?
+    - H3 Un tabouret de bar bleu en velours se tache-t-il ?
+    - H3 Un tabouret de bar bleu se marie-t-il avec du laiton ?
 - **tabouret-de-bar-bleu-canard** · title « Tabouret de bar bleu canard réglable | Le Tabouret de Bar » · suivante → tabouret-de-bar-marron
   - H2 Le tabouret de bar bleu canard, un vert-bleu profond
-  - H3 Tabouret de bar bleu canard ou bleu pétrole : quelle différence ?
-  - H3 Quelle couleur associer à un tabouret de bar bleu canard ?
+  - H2 Les modèles de tabouret de bar bleu canard
+    - H3 Tabouret de bar bleu canard en effet velours
+      - H4 Tabouret de bar bleu canard pour l'îlot
+      - H4 Tabouret de bar bleu canard pour le bar
+    - H3 Tabouret de bar bleu canard en tissu à accoudoirs
+  - H2 Tabouret de bar bleu canard ou bleu pétrole : quelle différence ?
+  - H2 Quelle couleur associer à un tabouret de bar bleu canard ?
+  - H2 Vos questions sur le tabouret de bar bleu canard (FAQ)
+    - H3 Un tabouret de bar bleu canard va-t-il avec une cuisine verte ?
+    - H3 Un tabouret de bar bleu canard est-il facile à entretenir ?
+    - H3 Le bleu canard d'un tabouret de bar passe-t-il de mode ?
+    - H3 Un tabouret de bar bleu canard convient-il à un salon ?
+    - H3 Quelle couleur de murs avec un tabouret de bar bleu canard ?
 - **tabouret-de-bar-marron** · title « Tabouret de bar marron, cognac et bois | Le Tabouret de Bar » · suivante → tabouret-de-bar-noir
   - H2 Le marron cognac, la teinte phare du tabouret de bar marron
-  - H3 Un tabouret de bar marron fait-il daté ?
-  - H3 Un tabouret de bar marron dans une cuisine en bois foncé ?
+  - H2 Les modèles de tabouret de bar marron
+    - H3 Tabouret de bar marron façon cuir
+      - H4 Tabouret de bar marron vintage surpiqué
+      - H4 Tabouret de bar marron cognac capitonné
+    - H3 Tabouret de bar marron en velours
+  - H2 Un tabouret de bar marron fait-il daté ?
+  - H2 Un tabouret de bar marron dans une cuisine en bois foncé ?
+  - H2 Vos questions sur le tabouret de bar marron (FAQ)
+    - H3 Un tabouret de bar marron va-t-il avec une cuisine blanche ?
+    - H3 Un tabouret de bar marron convient-il à un style industriel ?
+    - H3 Quelle différence entre un tabouret de bar marron et cognac ?
+    - H3 Un tabouret de bar marron montre-t-il les taches ?
+    - H3 Un tabouret de bar marron peut-il aller dehors ?
 
 ### Par style
 
 - **tabouret-de-bar-design** · title « Tabouret de bar design et original | Le Tabouret de Bar » · suivante → tabouret-de-bar-scandinave
   - H2 Le tabouret de bar design, un objet pour l'îlot
-  - H3 Peut-on mixer des tabourets de bar design de styles différents ?
-  - H3 Un tabouret de bar design vaut-il son prix ?
+  - H2 Comment choisir un tabouret de bar design ?
+    - H3 La silhouette d'un tabouret de bar design
+      - H4 Tabouret de bar design à lignes courbes
+      - H4 Tabouret de bar design à lignes droites
+    - H3 La matière d'un tabouret de bar design
+  - H2 Peut-on mixer des tabourets de bar design de styles différents ?
+  - H2 Un tabouret de bar design vaut-il son prix ?
+  - H2 Vos questions sur le tabouret de bar design (FAQ)
+    - H3 Un tabouret de bar design se démode-t-il ?
+    - H3 Quel tabouret de bar design pour un îlot en marbre ?
+    - H3 Un tabouret de bar design peut-il être réglable ?
+    - H3 Comment mettre en valeur des tabourets de bar design ?
+    - H3 Un tabouret de bar design est-il fragile ?
 - **tabouret-de-bar-scandinave** · title « Tabouret de bar scandinave, bois clair | Le Tabouret de Bar » · suivante → tabouret-de-bar-design-italien
   - H2 Les caractéristiques d'un tabouret de bar scandinave
-  - H3 Un tabouret de bar scandinave dans une cuisine moderne ?
-  - H3 Tabouret de bar scandinave : coque, selle ou dossier tressé ?
+  - H2 Les couleurs d'un tabouret de bar scandinave
+    - H3 Tabouret de bar scandinave blanc et bois
+      - H4 Tabouret de bar scandinave crème
+      - H4 Tabouret de bar scandinave en lin
+    - H3 Tabouret de bar scandinave noir et bois
+  - H2 Un tabouret de bar scandinave dans une cuisine moderne ?
+  - H2 Tabouret de bar scandinave : coque, selle ou dossier tressé ?
+  - H2 Vos questions sur le tabouret de bar scandinave (FAQ)
+    - H3 Un tabouret de bar scandinave convient-il à une cuisine en bois ?
+    - H3 Un tabouret de bar scandinave peut-il avoir des accoudoirs ?
+    - H3 Quel tabouret de bar scandinave pour un comptoir de 105 cm ?
+    - H3 Comment rester dans le style scandinave avec des tabourets de bar scandinaves ?
+    - H3 Un tabouret de bar scandinave se marie-t-il avec du doré ?
 - **tabouret-de-bar-design-italien** · title « Tabouret de bar design italien | Le Tabouret de Bar » · suivante → tabouret-de-bar-vintage
   - H2 Le tabouret de bar design italien, l'élégance de Milan
-  - H3 Comment reconnaître un vrai tabouret de bar design italien ?
-  - H3 Un tabouret de bar design italien est-il plus solide ?
+  - H2 Nos tabourets de bar au style design italien
+    - H3 Tabouret de bar design italien au pied doré
+      - H4 Tabouret de bar design italien en velours tressé
+      - H4 Tabouret de bar design italien noir et or
+    - H3 Tabouret de bar design italien transparent
+  - H2 Comment reconnaître un vrai tabouret de bar design italien ?
+  - H2 Un tabouret de bar design italien est-il plus solide ?
+  - H2 Vos questions sur le tabouret de bar design italien (FAQ)
+    - H3 Un tabouret de bar design italien est-il forcément fabriqué en Italie ?
+    - H3 Quel tabouret de bar design italien pour une cuisine blanche ?
+    - H3 Un tabouret de bar design italien convient-il à une petite cuisine ?
+    - H3 Comment entretenir un tabouret de bar design italien doré ?
+    - H3 Quelle couleur pour un tabouret de bar design italien ?
 - **tabouret-de-bar-vintage** · title « Tabouret de bar vintage et rétro | Le Tabouret de Bar » · suivante → tabouret-de-bar-moderne
   - H2 Tabouret de bar vintage ou rétro : quelle différence ?
-  - H3 Où trouver un tabouret de bar vintage ?
-  - H3 Comment donner un style vintage à sa cuisine avec un tabouret de bar ?
+  - H2 Les modèles de tabouret de bar vintage
+    - H3 Tabouret de bar vintage façon cuir
+      - H4 Tabouret de bar vintage marron surpiqué
+      - H4 Tabouret de bar vintage en velours capitonné
+    - H3 Tabouret de bar vintage d'atelier et de bistrot
+  - H2 Où trouver un tabouret de bar vintage ?
+  - H2 Comment donner un style vintage à sa cuisine avec un tabouret de bar ?
+  - H2 Vos questions sur le tabouret de bar vintage (FAQ)
+    - H3 Un tabouret de bar vintage est-il solide ?
+    - H3 Quelle couleur pour un tabouret de bar vintage ?
+    - H3 Un tabouret de bar vintage va-t-il dans une cuisine moderne ?
+    - H3 Comment entretenir un tabouret de bar vintage en simili ?
+    - H3 Un tabouret de bar vintage peut-il être réglable ?
 - **tabouret-de-bar-moderne** · title « Tabouret de bar moderne et confortable | Le Tabouret de Bar » · suivante → tabouret-de-bar-design
   - H2 Tabouret de bar moderne ou contemporain : quelle différence ?
-  - H3 Comment intégrer des tabourets de bar modernes dans un espace ouvert ?
-  - H3 Un tabouret de bar moderne peut-il être confortable ?
+  - H2 Les modèles de tabouret de bar moderne
+    - H3 Tabouret de bar moderne rembourré
+      - H4 Tabouret de bar moderne en velours
+      - H4 Tabouret de bar moderne en tissu
+    - H3 Tabouret de bar moderne léger
+  - H2 Comment intégrer des tabourets de bar modernes dans un espace ouvert ?
+  - H2 Un tabouret de bar moderne peut-il être confortable ?
+  - H2 Vos questions sur le tabouret de bar moderne (FAQ)
+    - H3 Quelle couleur pour un tabouret de bar moderne ?
+    - H3 Un tabouret de bar moderne va-t-il avec une cuisine ancienne ?
+    - H3 Un tabouret de bar moderne est-il facile à entretenir ?
+    - H3 Un tabouret de bar moderne doit-il être réglable ?
+    - H3 Quelle forme de tabouret de bar moderne pour un îlot rond ?
 
 ### Par usage
 
 - **tabouret-de-bar-cuisine** · title « Tabouret de bar de cuisine pour îlot | Le Tabouret de Bar » · suivante → tabouret-de-bar-exterieur
   - H2 Quel tabouret de bar choisir pour la cuisine ?
-  - H3 Combien de tabourets de bar de cuisine pour un îlot ?
-  - H3 Combien de centimètres entre un tabouret de bar de cuisine et le plan ?
+  - H2 Les matières d'un tabouret de bar de cuisine
+    - H3 Tabouret de bar de cuisine facile à nettoyer
+      - H4 Tabouret de bar de cuisine en simili
+      - H4 Tabouret de bar de cuisine en plastique
+    - H3 Tabouret de bar de cuisine chaleureux
+  - H2 Combien de tabourets de bar de cuisine pour un îlot ?
+  - H2 Combien de centimètres entre un tabouret de bar de cuisine et le plan ?
+  - H2 Vos questions sur le tabouret de bar de cuisine (FAQ)
+    - H3 Un tabouret de bar de cuisine doit-il avoir un repose-pieds ?
+    - H3 Un tabouret de bar de cuisine supporte-t-il l'humidité ?
+    - H3 Quel tabouret de bar de cuisine pour une famille nombreuse ?
+    - H3 Un tabouret de bar de cuisine peut-il servir de siège de bureau ?
+    - H3 Combien de temps dure un tabouret de bar de cuisine ?
 - **tabouret-de-bar-exterieur** · title « Tabouret de bar extérieur et terrasse | Le Tabouret de Bar » · suivante → tabouret-de-bar-professionnel
   - H2 Le tabouret de bar d'extérieur, pour la terrasse et le jardin
-  - H3 Quelle hauteur de tabouret de bar d'extérieur pour un mange-debout ?
-  - H3 Quel tabouret de bar d'extérieur résiste le mieux aux intempéries ?
+  - H2 Où installer un tabouret de bar d'extérieur ?
+    - H3 Tabouret de bar d'extérieur sur la terrasse
+      - H4 Tabouret de bar d'extérieur au bord de la piscine
+      - H4 Tabouret de bar d'extérieur sur un balcon
+    - H3 Tabouret de bar d'extérieur dans une cuisine d'été
+  - H2 Quelle hauteur de tabouret de bar d'extérieur pour un mange-debout ?
+  - H2 Quel tabouret de bar d'extérieur résiste le mieux aux intempéries ?
+  - H2 Vos questions sur le tabouret de bar d'extérieur (FAQ)
+    - H3 Quelle couleur de tabouret de bar d'extérieur choisir ?
+    - H3 Un tabouret de bar d'extérieur peut-il aller à l'intérieur ?
+    - H3 Un tabouret de bar d'extérieur est-il stable dans le vent ?
+    - H3 Un tabouret de bar d'extérieur supporte-t-il le gel ?
+    - H3 Combien de tabourets de bar d'extérieur autour d'un mange-debout ?
 - **tabouret-de-bar-professionnel** · title « Tabouret de bar professionnel, CHR | Le Tabouret de Bar » · suivante → tabouret-de-bar-cuisine
   - H2 Quelle norme pour un tabouret de bar professionnel ?
-  - H3 Quel poids peut supporter un tabouret de bar professionnel ?
-  - H3 Quelle hauteur de tabouret de bar professionnel pour un comptoir de 110 cm ?
+  - H2 Quel tabouret de bar professionnel pour quel établissement ?
+    - H3 Tabouret de bar professionnel pour un café
+      - H4 Tabouret de bar professionnel empilable
+      - H4 Tabouret de bar professionnel pliant
+    - H3 Tabouret de bar professionnel pour un bar d'hôtel
+  - H2 Quel poids peut supporter un tabouret de bar professionnel ?
+  - H2 Quelle hauteur de tabouret de bar professionnel pour un comptoir de 110 cm ?
+  - H2 Vos questions sur le tabouret de bar professionnel (FAQ)
+    - H3 Un tabouret de bar professionnel doit-il résister au feu ?
+    - H3 Combien de tabourets de bar professionnels le long d'un comptoir ?
+    - H3 Quel tabouret de bar professionnel se nettoie le plus vite ?
+    - H3 Un tabouret de bar professionnel doit-il être fixé au sol ?
+    - H3 Peut-on acheter des tabourets de bar professionnels en lot ?

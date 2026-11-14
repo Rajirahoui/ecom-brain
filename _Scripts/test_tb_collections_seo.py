@@ -67,7 +67,7 @@ def test_md_vers_html():
 
 
 def test_md_vers_html_h3_h4_et_paragraphes():
-    assert cs.md_vers_html("### Q ?\n\nUn.\n\n#### R\n\nDeux.") == "<h3>Q ?</h3><p>Un.</p><h4>R</h4><p>Deux.</p>"
+    assert cs.md_vers_html("### Q ?\n\nUn.\n\n#### R\n\nDeux.") == "<h3>Q ?</h3><p>Un.</p><h4>R</h4><p>Deux.</p>"
 
 
 def test_titre_mot_cle_accorde():
@@ -152,7 +152,7 @@ def test_controle_site_questions_faq():
 
 
 def test_faq_en_lignes():
-    assert cs.faq_en_lignes(source_ok(faq=FAQ_OK[:2])) == f"{FAQ_OK[0][0]}|{FAQ_OK[0][1]}\n{FAQ_OK[1][0]}|{FAQ_OK[1][1]}"
+    assert cs.faq_en_lignes(source_ok(faq=(("Q1", "R1."), ("Q2", "R2.")))) == "Q1|R1.\nQ2|R2."
 
 
 def test_suivante_boucle():
@@ -183,3 +183,10 @@ def test_questions_ailleurs_lit_accueil_et_fiches():
     q = cs.questions_ailleurs()
     assert "Quelle hauteur de tabouret pour un îlot central ?" in q  # FAQ de l'accueil
     assert "Quelle hauteur de plan pour un tabouret de 75 cm ?" in q  # FAQ d'une fiche produit
+
+
+def test_espace_insecable_avant_ponctuation_haute():
+    # Sur mobile, un « ? » ne doit jamais passer seul à la ligne.
+    assert cs.md_vers_html("### Va-t-il avec un sol noir ?") == "<h3>Va-t-il avec un sol noir ?</h3>"
+    assert cs.md_vers_html("Oui : il va ; partout !") == "<p>Oui : il va ; partout !</p>"
+    assert cs.faq_en_lignes(source_ok(faq=(("Q ?", "R : oui."),))) == "Q ?|R : oui."

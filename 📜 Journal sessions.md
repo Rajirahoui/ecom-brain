@@ -8,6 +8,22 @@ updated: 2026-11-13
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-14] — Tabouret de bar : collections, 4 H2 ou plus, des H4 et une FAQ par page (nuit, PC Windows)
+
+- **Demande de Raji** : au moins 4 ou 5 H2 dans le texte du bas, des H4, puis une FAQ différente sur chaque page (titre en H2, questions en H3).
+- **Fait sur les 58 collections** :
+  - les questions passent en H2 ;
+  - une section H2 › H3 › H4 est ajoutée ;
+  - une FAQ de 5 questions est ajoutée, avec le mot-clé dans chacune et les données FAQPage ;
+  - une espace insécable précède désormais ? : ; ! ;
+  - les listes de modèles et les plages de hauteur sont revues sur un catalogue passé à 59 produits pendant le travail.
+- **Contrôles** :
+  - `tb_collections_seo.py` : 58 sur 58, 0 erreur ;
+  - aucune question en double sur le site, accueil et fiches produits compris ;
+  - vitrine vérifiée sur 5 pages (1 H1, 5 H2, 7 H3, 2 H4, FAQPage à 5 questions) ;
+  - rendu vérifié en 1440 et 390 px.
+- **Point de méthode** : La Meute (9.13) met la FAQ de l'accueil sans Hn, au motif que les Hn « consomment du jus ». Cette raison est fausse. L'accueil reste tel quel ; les collections suivent la consigne de Raji.
+
 ## [2026-11-14] — Tabouret de bar : textes SEO des 58 collections en ligne (nuit du 13 au 14, PC Windows)
 
 - **Demande de Raji** : un petit texte SEO + copywriting sous le H1 de chaque collection, un texte plus long sous les produits, tout ramené au mot-clé du H1 (Hn, `<strong>`, sémantique), avec la formation SEO.

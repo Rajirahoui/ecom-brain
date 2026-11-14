@@ -67,3 +67,19 @@ Les deux sont écrits pour le SEO et le copywriting. Tout ramène au mot-clé du
 
 - Les questions précises retenues pour chaque collection, parmi celles de l'onglet Sémantique, reformulées pour porter le mot-clé.
 - Le choix des chiffres cités : uniquement ceux des fiches produits de la collection.
+
+## Amendement du 14/11 (décision de Raji)
+
+- Le texte du bas a **4 H2 ou plus** et des **H4**, toujours placés sous un H3. Les questions Google passent en H2.
+- Après le texte, une **FAQ propre à chaque page** :
+  - titre en H2, 5 questions en H3, chacune avec le mot-clé ;
+  - données FAQPage générées par le thème.
+- Conflit signalé : la règle notée le 13/11 (et La Meute 9.13) voulait une FAQ sans Hn. Elle reste valable pour la FAQ de l'accueil. Pour les collections, la consigne de Raji l'emporte.
+- Nouvelles bornes contrôlées par le script :
+  - 400 à 900 mots ;
+  - 4 à 6 H2 ;
+  - au moins 1 H3 et 1 H4, sans niveau sauté ;
+  - 8 à 16 `<strong>` ;
+  - 1 à 5 liens ;
+  - 4 à 6 questions de FAQ, de 15 à 90 mots chacune ;
+  - aucune question déjà posée sur l'accueil ou dans une fiche produit.
