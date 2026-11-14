@@ -109962,9 +109962,21 @@
   },
   "priorite": "coachs",
   "rang": -8845,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T20:37:10+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 142,
+   "lues": 129,
+   "plus_ancienne": "2026-04-20",
+   "plus_1_mois": 63,
+   "plus_3_mois": 2,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T22:15+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=colette-confort.ca"
+  },
+  "note_meta": "pubs surtout vers l accueil, 2 pubs de plus de 3 mois"
  },
  {
   "domaine": "produkttest.blutdruckjournal.com",
@@ -109991,9 +110003,21 @@
   },
   "priorite": "coachs",
   "rang": -8844,
-  "statut": "a-valider",
+  "statut": "a-trancher-raji",
   "ajoute_le": "2026-11-14T20:37:10+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": null,
+   "lues": 0,
+   "plus_ancienne": null,
+   "plus_1_mois": null,
+   "plus_3_mois": null,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T22:15+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=produkttest.blutdruckjournal.com"
+  },
+  "note_meta": "advertorial de kurohealth.de (ail noir) — même dossier santé"
  },
  {
   "domaine": "oakforge.store",
@@ -110016,9 +110040,22 @@
   },
   "priorite": "coachs",
   "rang": -8843,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T20:37:10+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 173,
+   "lues": 110,
+   "plus_ancienne": "2026-11-03",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T22:15+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=oakforge.store"
+  },
+  "revoir_le": "2026-12-03",
+  "note_meta": "verre à whisky en chêne, depuis le 03/11"
  },
  {
   "domaine": "japanderm.com",
@@ -110047,9 +110084,21 @@
   },
   "priorite": "coachs",
   "rang": -8842,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T20:37:10+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 149,
+   "lues": 130,
+   "plus_ancienne": "2026-09-27",
+   "plus_1_mois": 49,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T22:15+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=japanderm.com"
+  },
+  "note_meta": "128/130 pubs vers l accueil"
  },
  {
   "domaine": "splendorosa.com",
@@ -110079,9 +110128,22 @@
   },
   "priorite": "coachs",
   "rang": -8841,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T20:37:10+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 158,
+   "lues": 108,
+   "plus_ancienne": "2026-10-16",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "collant polaire effet jambes nues | bague magnétique",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T22:15+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=splendorosa.com"
+  },
+  "revoir_le": "2026-11-16",
+  "note_meta": "IT, collant polaire effet nu (même produit que ninonand.com, validé) + bague magnétique, depuis le 16/10 → relire le 16/11"
  },
  {
   "domaine": "gloriousdawn.com",
@@ -110104,9 +110166,21 @@
   },
   "priorite": "coachs",
   "rang": -8840,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T20:37:10+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 316,
+   "lues": 90,
+   "plus_ancienne": "2026-11-02",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T22:15+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=gloriousdawn.com"
+  },
+  "note_meta": "généraliste"
  },
  {
   "domaine": "tivanne.com",
@@ -121672,6 +121746,856 @@
   "rang": 1508,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:07:59+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nabora.ca",
+  "produit": "Cintres Pliables Nabora - Multipliez votre espace par 9",
+  "fiche": "https://nabora.ca/products/cintres-pliables-orgaplus-optimisez-votre-espace",
+  "prix": 29.99,
+  "devise": "CAD",
+  "niche": "toutes",
+  "passe": "C4 resserrer langue fr × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 22h14) p2",
+  "tt": {
+   "ads": 85,
+   "fiches": 1,
+   "creation": "2026-08-18",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    9,
+    12,
+    0,
+    2,
+    13,
+    41,
+    15,
+    22,
+    34,
+    28,
+    49
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1509,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:15:09+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nakylo.com",
+  "produit": "Bracelet Anticoagulant Nakylo™",
+  "fiche": "https://nakylo.com/products/bracelet-anticoagulant",
+  "prix": 25.9,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C4 resserrer langue fr × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 22h14) p2",
+  "tt": {
+   "ads": 84,
+   "fiches": 39,
+   "creation": "2026-09-21",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    2,
+    11,
+    29,
+    25,
+    40,
+    44,
+    46,
+    77
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1510,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:15:09+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "v5tp8w-1q.myshopify.com",
+  "produit": "AI Strick : Clé USB enregistreur vocal intelligente - Espionner en toute discrétion",
+  "fiche": "https://v5tp8w-1q.myshopify.com/products/cle-usb-enregistreur-vocal-intelligente-espionner-en-toute-discretion",
+  "prix": 15000,
+  "devise": "XOF",
+  "niche": "toutes",
+  "passe": "C4 resserrer langue fr × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 22h14) p2",
+  "tt": {
+   "ads": 83,
+   "fiches": 12,
+   "creation": "2026-10-05",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    118,
+    186,
+    161,
+    129,
+    155,
+    272
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1511,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:15:09+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "getalize.com",
+  "produit": "Débardeur gainant confort avec soutien-gorge intégré",
+  "fiche": "https://getalize.com/products/debardeur-gainant-confort-avec-soutien-gorge-integre",
+  "prix": 29.9,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C4 resserrer langue fr × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 22h14) p2",
+  "tt": {
+   "ads": 83,
+   "fiches": 2,
+   "creation": "2026-09-07",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    19,
+    32,
+    34,
+    49,
+    60,
+    76,
+    77,
+    73,
+    83
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1512,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:15:09+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "maubel.com",
+  "produit": "Huile de Nigelle d'Éthiopie",
+  "fiche": "https://maubel.com/products/huile-de-nigelle",
+  "prix": 39.9,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C4 resserrer langue fr × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 22h14) p2",
+  "tt": {
+   "ads": 81,
+   "fiches": 1,
+   "creation": "2026-10-15",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    5,
+    17,
+    41,
+    68
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1513,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:15:09+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "griotteco.com",
+  "produit": "Livraison Express",
+  "fiche": "https://griotteco.com/products/livraison-express-offerte",
+  "prix": 5,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C4 resserrer langue fr × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 22h14) p2",
+  "tt": {
+   "ads": 77,
+   "fiches": 10,
+   "creation": "2026-09-16",
+   "w1": "2026-09-14",
+   "visites": 2931,
+   "courbe": [
+    13,
+    37,
+    106,
+    187,
+    225,
+    250,
+    145,
+    78,
+    79
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1514,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:15:09+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "withcalino.com",
+  "produit": "Câlino",
+  "fiche": "https://withcalino.com/products/calino",
+  "prix": 49.9,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C4 resserrer langue fr × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 22h14) p2",
+  "tt": {
+   "ads": 77,
+   "fiches": 1,
+   "creation": "2026-09-26",
+   "w1": "2026-09-28",
+   "visites": 87,
+   "courbe": [
+    6,
+    17,
+    41,
+    57,
+    77,
+    76,
+    77
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1515,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:15:09+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "arvoria.net",
+  "produit": "ARVORIA™ Extrait d'Ail Vieilli — 20 mois",
+  "fiche": "https://arvoria.net/products/extrait-ail-vieilli",
+  "prix": 33.9,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C4 resserrer langue fr × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 22h14) p2",
+  "tt": {
+   "ads": 77,
+   "fiches": 4,
+   "creation": "2026-08-30",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    2,
+    5,
+    6,
+    12,
+    15,
+    23,
+    25,
+    11,
+    18,
+    60
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1516,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:15:09+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "yuamicare.com",
+  "produit": "Japanese Persimmon Soap",
+  "fiche": "https://yuamicare.com/products/yuami-persimmon-soap",
+  "prix": 19.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C4 resserrer langue fr × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 22h14) p2",
+  "tt": {
+   "ads": 76,
+   "fiches": 4,
+   "creation": "2026-08-25",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    56,
+    140,
+    127
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1517,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:15:09+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "wellcrease.com",
+  "produit": "Wellcrease Intertrigo Relief Cream",
+  "fiche": "https://wellcrease.com/products/formule-anti-eruption-cutanee",
+  "prix": 54.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C4 resserrer langue fr × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 22h14) p2",
+  "tt": {
+   "ads": 75,
+   "fiches": 3,
+   "creation": "2026-09-29",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    13,
+    21,
+    51,
+    48,
+    60
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1518,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:15:09+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "origosup.com",
+  "produit": "ORIGO – Absinthe, noyer noir et girofle",
+  "fiche": "https://origosup.com/products/wormwood-by-origo",
+  "prix": 44.9,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C4 resserrer langue fr × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 22h14) p2",
+  "tt": {
+   "ads": 74,
+   "fiches": 1,
+   "creation": "2026-10-31",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    14,
+    25,
+    54
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1519,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:15:09+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tovalya.com",
+  "produit": "Vařič vajec do mikrovlnky",
+  "fiche": "https://tovalya.com/products/varic-vajec-do-mikrovlnky",
+  "prix": 24.9,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C4 resserrer langue fr × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 22h14) p2",
+  "tt": {
+   "ads": 72,
+   "fiches": 12,
+   "creation": "2026-10-03",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    3,
+    9,
+    34,
+    60,
+    71
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1520,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:15:09+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "t-comfort.com",
+  "produit": "Housse de rechange T‑Comfort™",
+  "fiche": "https://t-comfort.com/products/housse-de-rechange-t-comfort%E2%84%A2",
+  "prix": 19.9,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C4 resserrer langue fr × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 22h14) p2",
+  "tt": {
+   "ads": 71,
+   "fiches": 8,
+   "creation": "2026-09-13",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    8,
+    13,
+    42,
+    41,
+    41,
+    52,
+    64,
+    74,
+    64
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1521,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:15:09+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "orenvie.com",
+  "produit": "Café Doux – Café aux champignons",
+  "fiche": "https://orenvie.com/products/cafe-aux-champignons",
+  "prix": 49.99,
+  "devise": "CAD",
+  "niche": "toutes",
+  "passe": "C4 resserrer langue fr × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 22h14) p2",
+  "tt": {
+   "ads": 70,
+   "fiches": 4,
+   "creation": "2026-10-24",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    4,
+    8,
+    32,
+    76
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1522,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:15:09+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "evemint.fr",
+  "produit": "Sérum Roll-On Romarin & Gingembre",
+  "fiche": "https://evemint.fr/products/serum-roll-on-romarin-cheveux",
+  "prix": 29.9,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C4 resserrer langue fr × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 22h14) p2",
+  "tt": {
+   "ads": 70,
+   "fiches": 2,
+   "creation": "2026-09-27",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    7,
+    12,
+    35,
+    59,
+    51,
+    70
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1523,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:15:09+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nuviaquebec.com",
+  "produit": "Rouge à lèvres pH-adaptatif Nuvia",
+  "fiche": "https://nuviaquebec.com/products/rouge-a-levres-ph-adaptatif-nuvia",
+  "prix": 39.99,
+  "devise": "CAD",
+  "niche": "toutes",
+  "passe": "C4 resserrer langue fr × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 22h14) p2",
+  "tt": {
+   "ads": 67,
+   "fiches": 2,
+   "creation": "2026-09-30",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    1,
+    1,
+    0,
+    6,
+    46,
+    61,
+    69
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1524,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:15:09+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "eternadzz.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "DZD",
+  "niche": "toutes",
+  "passe": "C4 resserrer langue fr × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 22h14) p2",
+  "tt": {
+   "ads": 65,
+   "fiches": 11,
+   "creation": "2026-08-30",
+   "w1": "2026-08-31",
+   "visites": 7050,
+   "courbe": [
+    1,
+    24,
+    61,
+    71,
+    74,
+    79,
+    65,
+    60,
+    54,
+    55,
+    48,
+    65
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1525,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:15:09+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "obside-paris.com",
+  "produit": "Beurre corporel aux phéromones",
+  "fiche": "https://obside-paris.com/products/crimson-540",
+  "prix": 29.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C4 resserrer langue fr × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 22h14) p2",
+  "tt": {
+   "ads": 62,
+   "fiches": 2,
+   "creation": "2026-10-30",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    47,
+    32
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1526,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:15:09+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "leadmarket-store.myshopify.com",
+  "produit": "bee venom verrues",
+  "fiche": "https://leadmarket-store.myshopify.com/products/bee-venom-verrues",
+  "prix": 12000,
+  "devise": "XOF",
+  "niche": "toutes",
+  "passe": "C4 resserrer langue fr × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 22h14) p2",
+  "tt": {
+   "ads": 60,
+   "fiches": 11,
+   "creation": "2026-10-07",
+   "w1": "2026-10-05",
+   "visites": 1521,
+   "courbe": [
+    4,
+    33,
+    34,
+    59,
+    36,
+    39
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1527,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:15:09+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "wilder-pt.com",
+  "produit": "Sérum Wilder para Homem – Ácido Azelaico 10 % contra a vermelhidão do rosto",
+  "fiche": "https://wilder-pt.com/products/serum-wilder-homem",
+  "prix": 39.9,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C4 resserrer langue fr × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 22h14) p2",
+  "tt": {
+   "ads": 53,
+   "fiches": 3,
+   "creation": "2026-10-31",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    3,
+    41
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1528,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:15:09+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "maisonceleste-paris.com",
+  "produit": "Cagoule 3 en 1 | Polaire doublée peluche",
+  "fiche": "https://maisonceleste-paris.com/products/cagoule-polaire-3-en-1",
+  "prix": 34.97,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C4 resserrer langue fr × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 22h14) p2",
+  "tt": {
+   "ads": 52,
+   "fiches": 36,
+   "creation": "2026-10-31",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    36,
+    37
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1529,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:15:09+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "getlymona.com",
+  "produit": "Lymona® Drainage Lymphatique",
+  "fiche": "https://getlymona.com/products/drainage-lymphatique-homme",
+  "prix": 39.9,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C4 resserrer langue fr × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 22h14) p2",
+  "tt": {
+   "ads": 52,
+   "fiches": 1,
+   "creation": "2026-10-04",
+   "w1": "2026-07-20",
+   "visites": 0,
+   "courbe": [
+    0,
+    16,
+    52,
+    66,
+    62,
+    96,
+    34,
+    34,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    14,
+    36,
+    72
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1530,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:15:09+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "almavalenne.com",
+  "produit": "Raquel - Robe midi grise en maille avec ourlet en dentelle",
+  "fiche": "https://almavalenne.com/products/robemidi",
+  "prix": 54.95,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C4 resserrer langue fr × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 22h14) p2",
+  "tt": {
+   "ads": 52,
+   "fiches": 103,
+   "creation": "2026-09-27",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    2,
+    9,
+    11,
+    35,
+    45,
+    42
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1531,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:15:09+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "gn.majestika.shop",
+  "produit": "AZURA 💙 Set Femme 4 Pièces · Montre Bleue + Collier, Boucles & Bague Cœur - CD",
+  "fiche": "https://gn.majestika.shop/products/azura-set-femme-4-pieces-montre-bleue-collier-boucles-bague-coeur-cd",
+  "prix": 21900,
+  "devise": "XOF",
+  "niche": "toutes",
+  "passe": "C4 resserrer langue fr × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 22h14) p2",
+  "tt": {
+   "ads": 50,
+   "fiches": 92,
+   "creation": "2026-10-02",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    22,
+    39,
+    45,
+    38,
+    38,
+    49
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1532,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:15:09+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ovaniaco.com",
+  "produit": "Huile Botanique pour le Corps™",
+  "fiche": "https://ovaniaco.com/products/botanical-body-oil",
+  "prix": 39.9,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C4 resserrer langue fr × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 22h14) p2",
+  "tt": {
+   "ads": 49,
+   "fiches": 2,
+   "creation": "2026-08-26",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    3,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    6,
+    19,
+    32,
+    46
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1533,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:15:09+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "miravitaconfort.com",
+  "produit": "Miravita® - Lotion Apaisante Confort Nerveux",
+  "fiche": "https://miravitaconfort.com/products/miravita-lotion-apaisante",
+  "prix": 49.95,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C4 resserrer langue fr × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 22h14) p2",
+  "tt": {
+   "ads": 48,
+   "fiches": 3,
+   "creation": "2026-10-11",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    21,
+    23,
+    24,
+    45,
+    50
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1534,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:15:09+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "myanimia.com",
+  "produit": "Bouchées Articulations & Mobilité pour Chiens",
+  "fiche": "https://myanimia.com/products/bouchees-articulations-mobilite-pour-chiens",
+  "prix": 34.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C4 resserrer langue fr × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 22h14) p2",
+  "tt": {
+   "ads": 46,
+   "fiches": 6,
+   "creation": "2026-09-28",
+   "w1": "2026-05-18",
+   "visites": 0,
+   "courbe": [
+    37,
+    62,
+    115,
+    148,
+    165,
+    190,
+    243,
+    269,
+    291,
+    130,
+    102,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    9,
+    25,
+    42,
+    72,
+    111,
+    46,
+    46
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1535,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:15:09+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "shop.larjana.com",
+  "produit": "Masseur facial",
+  "fiche": "https://shop.larjana.com/products/brosse-de-soin-lymphatique-pour-visage",
+  "prix": 9.95,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C4 resserrer langue fr × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 22h14) p2",
+  "tt": {
+   "ads": 45,
+   "fiches": 8,
+   "creation": "2026-09-15",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    2,
+    0,
+    0,
+    31
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1536,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:15:09+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
