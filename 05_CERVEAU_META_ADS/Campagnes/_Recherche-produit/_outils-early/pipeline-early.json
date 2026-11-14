@@ -30367,10 +30367,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": 507
  },
  {
   "domaine": "hollyandtwinkle.com",
@@ -32882,7 +32883,7 @@
    "courbe": []
   },
   "priorite": "coachs",
-  "statut": "en-validation",
+  "statut": "rejete",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
   "par": "coach-trendtrack",
   "rang": 46,
@@ -32892,12 +32893,23 @@
    "plus_ancienne": "2026-09-30",
    "plus_1_mois": 13,
    "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T17:26+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=pressureaus.com"
+  },
+  "note_meta": "produit pas Early : nettoyeur haute pression sans fil, 53 pubs actives lancées avant J-90 (dès 02/2025)",
+  "meta_avant": {
+   "actives": 995,
+   "lues": 90,
+   "plus_ancienne": "2026-09-30",
+   "plus_1_mois": 13,
+   "plus_3_mois": 0,
    "liens": "77× cordless-pressure-washer",
    "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
    "lu_le": "2026-11-14T17:19+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=pressureaus.com"
-  },
-  "note_meta": "nettoyeur haute pression sans fil 48 V : 995 actives, 1re 30/09, 13/90 de plus d un mois → vérifier « cordless pressure washer » avant J-90"
+  }
  },
  {
   "domaine": "protirepaint.com",
@@ -32974,10 +32986,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": 506
  },
  {
   "domaine": "quietcloud.co.uk",
@@ -74841,7 +74854,7 @@
   },
   "priorite": "coachs",
   "rang": 40,
-  "statut": "en-validation",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T15:37:09+01:00",
   "par": "session principale (TT sans agent)",
   "meta": {
@@ -74852,19 +74865,19 @@
    "plus_3_mois": 0,
    "liens": "",
    "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
-   "lu_le": "2026-11-14T17:19+01:00",
+   "lu_le": "2026-11-14T17:26+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=getlemuvia.com"
   },
-  "note_meta": "« calzón moldeador » : 4 pubs avant J-90 seulement ; vérifier « shapewear » / inactives / France",
+  "note_meta": "produit pas Early : gaine post-partum, 276 pubs « postpartum shapewear » avant J-90 (dès 06/2024) ; 10 inactives seulement",
   "meta_avant": {
    "actives": 667,
    "lues": 85,
    "plus_ancienne": "2026-09-30",
    "plus_1_mois": 27,
    "plus_3_mois": 0,
-   "liens": "40× pages/panza-despues-del-parto | 33× calzon-moldeador-cintura-alta",
+   "liens": "",
    "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
-   "lu_le": "2026-11-14T17:12+01:00",
+   "lu_le": "2026-11-14T17:19+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=getlemuvia.com"
   }
  },
@@ -74972,9 +74985,21 @@
   },
   "priorite": "coachs",
   "rang": 47,
-  "statut": "a-valider",
+  "statut": "en-validation",
   "ajoute_le": "2026-11-14T15:40:55+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 548,
+   "lues": 110,
+   "plus_ancienne": "2026-09-27",
+   "plus_1_mois": 25,
+   "plus_3_mois": 0,
+   "liens": "77× abundance-bracelet | 33× witch-knot-necklace",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T17:26+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=mymanifestly.com"
+  },
+  "note_meta": "bracelet « abondance » (manifestation) : 548 actives, 1re 27/09, 25/110 de plus d un mois → vérifier « abundance bracelet » avant J-90"
  },
  {
   "domaine": "kisera.store",
@@ -75007,9 +75032,21 @@
   },
   "priorite": "coachs",
   "rang": 48,
-  "statut": "a-valider",
+  "statut": "en-validation",
   "ajoute_le": "2026-11-14T15:40:55+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 572,
+   "lues": 16,
+   "plus_ancienne": "2026-10-10",
+   "plus_1_mois": 7,
+   "plus_3_mois": 0,
+   "liens": "15× kisera-tart-cherry-extract",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T17:26+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=kisera.store"
+  },
+  "note_meta": "extrait de griotte (complément articulations) : 572 actives, 1re 10/10 → vérifier « tart cherry » avant J-90"
  },
  {
   "domaine": "belluna.cz",
@@ -88297,6 +88334,428 @@
   "rang": 490,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:19:47+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "cherishpop.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Travel & Luggage",
+  "passe": "C16 resserrer niche Voyage × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h26)",
+  "tt": {
+   "ads": 274,
+   "fiches": null,
+   "creation": "2026-10-28",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    36,
+    217
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 491,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:26:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "identicalof.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Travel & Luggage",
+  "passe": "C16 resserrer niche Voyage × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h26)",
+  "tt": {
+   "ads": 102,
+   "fiches": null,
+   "creation": "2026-10-28",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    83,
+    50
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 492,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:26:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "daily-bag.com",
+  "produit": "Large Woven Shoulder Tote Bag",
+  "fiche": "https://daily-bag.com/products/large-woven-shoulder-tote-bag",
+  "prix": 499,
+  "devise": "EGP",
+  "niche": "Travel & Luggage",
+  "passe": "C16 resserrer niche Voyage × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h26)",
+  "tt": {
+   "ads": 101,
+   "fiches": 7,
+   "creation": "2026-08-24",
+   "w1": "2026-09-14",
+   "visites": 7875,
+   "courbe": [
+    16,
+    73,
+    94,
+    110,
+    131,
+    116,
+    138,
+    118,
+    104
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 493,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:26:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "zoyamodest.com",
+  "produit": "Lareen",
+  "fiche": "https://zoyamodest.com/products/lareen",
+  "prix": 1499,
+  "devise": "EGP",
+  "niche": "Travel & Luggage",
+  "passe": "C16 resserrer niche Voyage × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h26)",
+  "tt": {
+   "ads": 99,
+   "fiches": 29,
+   "creation": "2026-09-19",
+   "w1": "2026-10-05",
+   "visites": 15269,
+   "courbe": [
+    2,
+    21,
+    65,
+    64,
+    68,
+    101,
+    101
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 494,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:26:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "getroam.uk",
+  "produit": "Roam BAG",
+  "fiche": "https://getroam.uk/products/roam-bag",
+  "prix": 119.99,
+  "devise": "GBP",
+  "niche": "Travel & Luggage",
+  "passe": "C16 resserrer niche Voyage × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h26)",
+  "tt": {
+   "ads": 99,
+   "fiches": 3,
+   "creation": "2026-09-06",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    56,
+    79,
+    95
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 495,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:26:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "destinosturisticosunicos.com",
+  "produit": "Patagonia imperdible: las 120 atracciones de Ushuaia a Neuquén y cómo organizar tu viaje",
+  "fiche": "https://destinosturisticosunicos.com/products/patagonia-imperdible-las-120-atracciones-de-ushuaia-a-neuquen-y-como-organizar-tu-viaje",
+  "prix": 12.9,
+  "devise": "USD",
+  "niche": "Travel & Luggage",
+  "passe": "C16 resserrer niche Voyage × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h26)",
+  "tt": {
+   "ads": 63,
+   "fiches": 270,
+   "creation": "2026-10-10",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    4,
+    12,
+    7,
+    6,
+    47
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 496,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:26:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kavels.se",
+  "produit": "Värmesjal – USB-värme med blixtlås",
+  "fiche": "https://kavels.se/products/varmesjal",
+  "prix": 999,
+  "devise": "SEK",
+  "niche": "Travel & Luggage",
+  "passe": "C16 resserrer niche Voyage × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h26)",
+  "tt": {
+   "ads": 46,
+   "fiches": 8,
+   "creation": "2026-09-01",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    10,
+    39,
+    53,
+    50,
+    65,
+    36,
+    37
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 497,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:26:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "onlinegoodsroom.com",
+  "produit": "Shipping Protection",
+  "fiche": "https://onlinegoodsroom.com/products/shipping-protection",
+  "prix": 3.95,
+  "devise": "USD",
+  "niche": "Travel & Luggage",
+  "passe": "C16 resserrer niche Voyage × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h26)",
+  "tt": {
+   "ads": 45,
+   "fiches": 18,
+   "creation": "2026-10-27",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    4,
+    10,
+    33
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 498,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:26:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "wachford.com",
+  "produit": "Wachford™ Personalized Leather Watch Case",
+  "fiche": "https://wachford.com/products/watch-case",
+  "prix": 149.95,
+  "devise": "USD",
+  "niche": "Travel & Luggage",
+  "passe": "C16 resserrer niche Voyage × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h26)",
+  "tt": {
+   "ads": 45,
+   "fiches": 1,
+   "creation": "2026-09-28",
+   "w1": "2026-09-28",
+   "visites": 1064,
+   "courbe": [
+    7,
+    24,
+    20,
+    19,
+    1,
+    20,
+    41
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 499,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:26:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "olivia-bags.com",
+  "produit": "Artisanal Bag - Black Cat on Books",
+  "fiche": "https://olivia-bags.com/products/artisanal-bag-black-cat-on-books",
+  "prix": 0,
+  "devise": "USD",
+  "niche": "Travel & Luggage",
+  "passe": "C16 resserrer niche Voyage × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h26)",
+  "tt": {
+   "ads": 42,
+   "fiches": 604,
+   "creation": "2026-10-12",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    20,
+    14,
+    15,
+    24,
+    37
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 500,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:26:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "fr.altairluggage.com",
+  "produit": "Altair Original Cabin",
+  "fiche": "https://fr.altairluggage.com/products/altair-aluminiumkoffer",
+  "prix": 349,
+  "devise": "EUR",
+  "niche": "Travel & Luggage",
+  "passe": "C16 resserrer niche Voyage × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h26)",
+  "tt": {
+   "ads": 34,
+   "fiches": 17,
+   "creation": "2026-10-03",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    15,
+    40,
+    35,
+    34
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 501,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:26:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "envol-air.com",
+  "produit": "Carte-Cadeau Envol Air — Cadeau Voyage 100% Digital",
+  "fiche": "https://envol-air.com/products/carte-cadeau-envol-air-cadeau-voyage-100-digital",
+  "prix": 20,
+  "devise": "EUR",
+  "niche": "Travel & Luggage",
+  "passe": "C16 resserrer niche Voyage × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h26)",
+  "tt": {
+   "ads": 31,
+   "fiches": 9,
+   "creation": "2026-08-25",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    15,
+    17,
+    18,
+    17,
+    17,
+    15,
+    17,
+    21
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 502,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:26:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "dumontwear.com",
+  "produit": "MAUI BLACK GC",
+  "fiche": "https://dumontwear.com/products/maui-black",
+  "prix": 119900,
+  "devise": "COP",
+  "niche": "Travel & Luggage",
+  "passe": "C16 resserrer niche Voyage × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h26)",
+  "tt": {
+   "ads": 31,
+   "fiches": 53,
+   "creation": "2026-10-01",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    3,
+    15,
+    16,
+    0,
+    4,
+    30,
+    36
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 503,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:26:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "klervel.com",
+  "produit": "Klervel Apollon",
+  "fiche": "https://klervel.com/products/klervel-apollon",
+  "prix": 44.99,
+  "devise": "CAD",
+  "niche": "Travel & Luggage",
+  "passe": "C16 resserrer niche Voyage × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h26)",
+  "tt": {
+   "ads": 30,
+   "fiches": 6,
+   "creation": "2026-10-05",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    19,
+    24,
+    26,
+    30
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 504,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:26:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "baggg.shop",
+  "produit": "INDIGO Denim Bucket Shoulder Bag",
+  "fiche": "https://baggg.shop/products/indigo-denim-bucket-shoulder-bag",
+  "prix": 35,
+  "devise": "USD",
+  "niche": "Travel & Luggage",
+  "passe": "C16 resserrer niche Voyage × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h26)",
+  "tt": {
+   "ads": 30,
+   "fiches": 78,
+   "creation": "2026-08-27",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    2,
+    10,
+    19,
+    31
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 505,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:26:26+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
