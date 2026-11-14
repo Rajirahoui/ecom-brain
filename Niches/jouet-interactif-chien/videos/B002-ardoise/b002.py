@@ -144,15 +144,16 @@ P_MAINS = (
     "3) ONLY IF an adult hand, finger or forearm is already visible: keep it exactly in place with the same pose, the same fingers "
     "and the same sleeve, with light fair skin, short natural unpolished nails, no nail polish, no rings, no bracelet, no chain, no "
     "watch, no tattoo; an out-of-focus hand stays out of focus. If no adult hand is visible, do not add one; ")
-P_ENFANT = (
-    "4) the young boy (about 4 years old) becomes a different boy, never recognisable as the original child: completely redraw his "
-    "face with a rounder face, fuller cheeks, a small button nose, thicker straight dark eyebrows and brown eyes, fair light skin, no "
-    "freckles; his hair is very dark brown, almost black, straight, clipped short on the sides and about 3 cm long on top, combed "
-    "forward into a short fringe, flat on the head with no volume above the top of the head. He keeps exactly the same position, "
-    "size, head angle, gaze direction, mouth expression, arms, hands, fingers and white marker as in the original, and exactly the "
-    "same light grey long-sleeve sweater with the navy collar, same folds. Where the sticker covered his head, continue the same "
-    "short dark hair close to the head; where the subtitle words covered his arms, hands, fingers or marker, rebuild them as a small "
-    "child's arm and hand with five fingers in exactly the same pose; ")
+P_ENFANT = (   # 15/11 : garçon BLOND, très réaliste (Raji) ; nouveau visage, jamais l'enfant de la source ni d'une photo réelle
+    "4) the young boy (about 4 years old) becomes a different, very real-looking boy, never recognisable as the original child: a "
+    "new face with a soft round face, full cheeks, a small nose, light eyebrows, light hazel-brown eyes, fair skin with natural "
+    "texture, a few faint freckles allowed; his hair is golden blond, short and slightly tousled, a little longer on top with a soft "
+    "side-swept fringe, natural flyaway strands, no gel. He looks like a real child photographed with an iPhone: real skin pores and "
+    "fine baby hair, natural light on the face, no airbrushed, waxy, plastic or doll-like skin, no cartoon or CGI look. He keeps "
+    "exactly the same position, size, head angle, gaze direction, mouth expression, arms, hands, fingers and white marker as in the "
+    "original, and exactly the same light grey long-sleeve sweater with the navy collar, same folds. Where the sticker covered his "
+    "head, continue the same blond hair close to the head; where the subtitle words covered his arms, hands, fingers or marker, "
+    "rebuild them as a small child's arm and hand with five fingers in exactly the same pose; ")
 P_FIN = (
     "Everything else stays pixel-identical: same framing and camera angle, same lighting and colours, the clear acrylic LED board and "
     "its glowing edge, the glowing neon drawings and hand-written words exactly as they are outside the cleaned areas (same strokes, "
@@ -161,12 +162,10 @@ P_FIN = (
     "text that belongs to the scene left as it is unless an instruction above says otherwise. Photorealistic phone video frame, no "
     "added text, no added logo, no watermark.")
 P_REF_ENFANT = (
-    " The second image is a close crop of the new boy's head: use it ONLY for his face, eyes, eyebrows, skin tone and haircut (same "
-    "very dark brown colour, same length, same fringe), so that he is exactly the same child. MANDATORY: his hair is VERY DARK "
-    "BROWN, ALMOST BLACK, exactly as dark as in the second image, on the whole head, even in bright light: never blond, never "
-    "golden, never light brown, never chestnut; his face is the face of the second image (round face, full cheeks, small button "
-    "nose, thick straight dark eyebrows), never the original boy's face. Never copy its head angle, gaze, "
-    "expression, framing, light or background, and never copy anything below his chin: the first image decides all of that.")
+    " The second image is a close crop of the new boy's head: use it ONLY for his face, eyes, eyebrows, skin and haircut (same golden "
+    "blond colour, same length, same tousled side fringe), so that he is exactly the same child in every frame. Never copy its head "
+    "angle, gaze, expression, framing, light or background, and never copy anything below his chin: the first image decides all of "
+    "that. He must look like a real child photographed with an iPhone, never waxy, plastic or doll-like.")
 # Consignes propres à un plan (s'ajoutent avant P_FIN) : elles disent ce qu'il y a sous la pastille, pour que toutes les clés
 # d'un même plan reconstruisent LA MÊME chose (sinon Grok fait clignoter le trait inventé, leçon B001).
 _BALLON = ("4) under the removed sticker, the glowing yellow outline of the hot air balloon continues as one smooth curve of the "

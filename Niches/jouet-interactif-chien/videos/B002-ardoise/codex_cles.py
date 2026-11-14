@@ -37,7 +37,7 @@ def faire(i):
     orig = b002.CLES / f'orig-{i:04d}.png'
     refs = [orig]
     prompt = ENTETE + b002.prompt_cle(i)
-    if genre == 'enfant':
+    if genre == 'enfant' and i != b002.ANCRE:   # l'ancre fixe le nouveau visage, les autres clés le recopient
         prompt += b002.P_REF_ENFANT; refs.append(b002.CLES / 'ancre-tete.png')
     if pid == 'P24' and i != 1195:   # même lettrage français sur les deux clés de P24 (sinon Grok fait fondre les lettres)
         refs.append(b002.CLES / 'cle-1195.png')
