@@ -49545,9 +49545,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:09:35+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=todocontroles.myshopify.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-21"
  },
  {
   "domaine": "airmaze.shop",
@@ -49598,9 +49610,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:09:35+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub vers squishychristmas.com ; le mot-clé ne montre que 5 pubs d'autres annonceurs (dirtro.com 22/10, isquish.com.au, Badger Prints)",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=squishychristmas.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-21"
  },
  {
   "domaine": "collectasupply.com",
@@ -49624,9 +49648,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:09:35+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=collectasupply.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-21"
  },
  {
   "domaine": "getmodernnest.com",
@@ -49676,9 +49712,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:09:35+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=trylittlewonder.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-21"
  },
  {
   "domaine": "voru.us",
@@ -49726,9 +49774,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:09:35+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=mikroskopkids.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-21"
  },
  {
   "domaine": "risingkid.com",
@@ -49776,9 +49836,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:09:35+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=fabrevo.pl",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-21"
  },
  {
   "domaine": "magnetikfrance.com",
@@ -49909,9 +49981,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:09:35+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=talkiekids.fr",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-21"
  },
  {
   "domaine": "playshireofficial.com",
@@ -49989,9 +50073,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:09:35+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=snugglefin.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-21"
  },
  {
   "domaine": "juguetopia.es",
@@ -50015,9 +50111,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:09:35+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=juguetopia.es",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-21"
  },
  {
   "domaine": "shopninnoli.com",
@@ -62730,6 +62838,344 @@
   "priorite": "basse",
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T01:08:18+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "calvi.se",
+  "produit": "Bärbar skrivare",
+  "fiche": "https://calvi.se/products/skrivare",
+  "prix": 2299,
+  "devise": "SEK",
+  "niche": "Electronics & Tech",
+  "passe": "site : Electronics & Tech 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-09-21",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    20,
+    22,
+    29,
+    20,
+    27,
+    16,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "haute",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:13:30+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "imprimante portable (2 299 SEK) : 193 ads TT au total, 20-29 par semaine depuis le 14/09, courbe régulière ; même famille que getprynto.com (imprimante depuis le téléphone)"
+ },
+ {
+  "domaine": "freshgo-2077.myshopify.com",
+  "produit": "FreshGo™ — 5-in-1 Travel Toothbrush",
+  "fiche": "https://freshgo-2077.myshopify.com/products/freshgo%E2%84%A2-5-in-1-travel-toothbrush",
+  "prix": 11.74,
+  "devise": "EUR",
+  "niche": "Electronics & Tech",
+  "passe": "site : Electronics & Tech 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 0,
+   "creation": "2026-08-28",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:13:30+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kaveniq.it",
+  "produit": "KAVENIQ FORTE – Custodia Premium in Metallo per iPhone",
+  "fiche": "https://kaveniq.it/products/kaveniq-forte-custodia-metallo-iphone",
+  "prix": 34.99,
+  "devise": "EUR",
+  "niche": "Electronics & Tech",
+  "passe": "site : Electronics & Tech 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 3,
+   "creation": "2026-08-23",
+   "w1": "2026-08-24",
+   "visites": 0,
+   "courbe": [
+    4,
+    0,
+    0,
+    3,
+    5,
+    7,
+    7,
+    4,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:13:30+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "thenovaglow.nl",
+  "produit": "SmartTag™ – Slimme Bluetooth-tracker voor je spullen",
+  "fiche": "https://thenovaglow.nl/products/smarttag",
+  "prix": 24.95,
+  "devise": "EUR",
+  "niche": "Electronics & Tech",
+  "passe": "site : Electronics & Tech 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 3,
+   "creation": "2026-08-18",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    2,
+    2,
+    4,
+    7,
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:13:30+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "cathik.myshopify.com",
+  "produit": "100pcsMetal Expansion Screws, Serrated BarbedCement Anchors anchors for drywall galvanized expansion bolts fixing curtain fixing curtain Heavy-duty steel wall anchor bolt screw kit for use with cement walls and hollow bricks expansion bolt wooden concrete",
+  "fiche": "https://cathik.myshopify.com/products/metal-expansion-screws",
+  "prix": 16.99,
+  "devise": "USD",
+  "niche": "Electronics & Tech",
+  "passe": "site : Electronics & Tech 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 5,
+   "creation": "2026-08-18",
+   "w1": "2026-05-18",
+   "visites": 0,
+   "courbe": [
+    15,
+    3,
+    3,
+    14,
+    3,
+    0,
+    0,
+    5,
+    8,
+    20,
+    20,
+    8,
+    0,
+    3,
+    0,
+    0,
+    11,
+    8,
+    9,
+    4,
+    8,
+    8,
+    0,
+    0,
+    5,
+    5
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:13:30+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "siorava.com",
+  "produit": "Siorava TranslatePods™",
+  "fiche": "https://siorava.com/products/siorava-translatepods",
+  "prix": 39.99,
+  "devise": "EUR",
+  "niche": "Electronics & Tech",
+  "passe": "site : Electronics & Tech 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-09-16",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    8,
+    10,
+    23,
+    29,
+    9,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:13:30+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "écouteurs traducteurs, 40 ads TT au total, montée 8 → 29"
+ },
+ {
+  "domaine": "raticus.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "EUR",
+  "niche": "Electronics & Tech",
+  "passe": "site : Electronics & Tech 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 0,
+   "creation": "2026-08-26",
+   "w1": "2026-09-28",
+   "visites": 1225,
+   "courbe": [
+    1,
+    1,
+    1,
+    6,
+    16,
+    11,
+    3,
+    2,
+    2,
+    2
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:13:30+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "pas de fiche dans TT, 129 ads TT au total : nature à préciser"
+ },
+ {
+  "domaine": "sleepie.pl",
+  "produit": "zatyczki do uszu",
+  "fiche": "https://sleepie.pl/products/zatyczki-do-uszu",
+  "prix": 89,
+  "devise": "PLN",
+  "niche": "Electronics & Tech",
+  "passe": "site : Electronics & Tech 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-30",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    5,
+    4,
+    7,
+    6,
+    3,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:13:30+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "silens.hu",
+  "produit": "Silens Ébresztő Pánt",
+  "fiche": "https://silens.hu/products/pulzalo-ebreszto",
+  "prix": 14990,
+  "devise": "HUF",
+  "niche": "Electronics & Tech",
+  "passe": "site : Electronics & Tech 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 3,
+   "creation": "2026-09-06",
+   "w1": "2026-09-21",
+   "visites": 3837,
+   "courbe": [
+    2,
+    0,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:13:30+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nfclab.it",
+  "produit": "Carta NFC per Recensioni Google",
+  "fiche": "https://nfclab.it/products/carta-nfc-recensioni-google",
+  "prix": 29.9,
+  "devise": "EUR",
+  "niche": "Electronics & Tech",
+  "passe": "site : Electronics & Tech 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-11",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:13:30+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
