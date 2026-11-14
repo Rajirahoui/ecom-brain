@@ -73736,7 +73736,7 @@
    "lu_le": "2026-11-14T16:23+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=foyanna.com"
   },
-  "note_meta": "✅ VALIDÉ 14/11 16h25 : 1 528 actives, 0 inactive, 1re pub 06/10, 11/120 de plus d un mois, 0 de plus de 3 mois ; mot-clé produit avant J-90 : « toile de toit » 0, « rv roof cover » 0 ; France « bâche camping-car » : 4 pubs (vide). Produit = bâche de toit d hiver noire à sangles pour caravane / camping-car (114,99 $, 16 à 41 pi). ⚠️ saisonnier (hiver), boutique multi-produits, marché Québec. | Contrôle saisonnier 18h30 : « rv roof cover » 0 pub inactive avant J-90 → produit NEUF, validation maintenue.",
+  "note_meta": "✅ VALIDÉ 14/11 16h25 : 1 528 actives, 0 inactive, 1re pub 06/10, 11/120 de plus d un mois, 0 de plus de 3 mois ; mot-clé produit avant J-90 : « toile de toit » 0, « rv roof cover » 0 ; France « bâche camping-car » : 4 pubs (vide). Produit = bâche de toit d hiver noire à sangles pour caravane / camping-car (114,99 $, 16 à 41 pi). ⚠️ saisonnier (hiver), boutique multi-produits, marché Québec. | Contrôle saisonnier 18h30 : « rv roof cover » 0 pub inactive avant J-90 → produit NEUF, validation maintenue. | 14/11 21h10 : getnorvella.com (US) vend la même bâche depuis le 06/11 (176 actives).",
   "meta_avant": {
    "actives": 1528,
    "lues": 120,
@@ -108276,7 +108276,9 @@
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=seyunskin.com"
   },
   "note_meta": "✅ VALIDÉ 14/11 20h58 (boutique) : 199 actives, 192 inactives (≤ 3×), 1re pub 07/10, 30/80 de plus d un mois, vers la fiche. Pain de savon niacinamide + routine complète (soin visage). ⚠️ boutique beauté multi-produits (gummies sea moss en inactives).",
-  "valide_le": "2026-11-14"
+  "valide_le": "2026-11-14",
+  "ae": "https://fr.aliexpress.com/item/1005013463589330.html",
+  "ae_comparaison": "savon niacinamide (type identique, routine complète à reconstituer)"
  },
  {
   "domaine": "noblplus.com",
@@ -115446,6 +115448,676 @@
   "rang": 1327,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:11:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "pawfresco.com",
+  "produit": "PawFresco ChillMat™ — Ice-Silk Cooling Mat for Dogs & Cats",
+  "fiche": "https://pawfresco.com/products/pawfresco-chillmat",
+  "prix": 15.2,
+  "devise": "USD",
+  "niche": "Pet Supplies",
+  "passe": "C10 resserrer niche Animaux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h15) p2",
+  "tt": {
+   "ads": 46,
+   "fiches": 3,
+   "creation": "2026-09-28",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    55,
+    0,
+    46,
+    46
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1328,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:15:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "holvina.com",
+  "produit": "Kratznest™ – das geflochtene Revier für deine Katze",
+  "fiche": "https://holvina.com/products/kratznest",
+  "prix": 39.99,
+  "devise": "EUR",
+  "niche": "Pet Supplies",
+  "passe": "C10 resserrer niche Animaux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h15) p2",
+  "tt": {
+   "ads": 46,
+   "fiches": 4,
+   "creation": "2026-10-25",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    6,
+    24,
+    36
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1329,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:15:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "trulipaws.com",
+  "produit": "TruliPaws™ - Parasite Cleanse Drops",
+  "fiche": "https://trulipaws.com/products/trulipaws-parasite-cleanse-drop",
+  "prix": 39.95,
+  "devise": "USD",
+  "niche": "Pet Supplies",
+  "passe": "C10 resserrer niche Animaux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h15) p2",
+  "tt": {
+   "ads": 45,
+   "fiches": 1,
+   "creation": "2026-08-31",
+   "w1": "2026-08-31",
+   "visites": 2120,
+   "courbe": [
+    8,
+    27,
+    56,
+    69,
+    85,
+    93,
+    38,
+    31,
+    59,
+    53,
+    32
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1330,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:15:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nibbypet.com",
+  "produit": "NIBBY Daily Dental",
+  "fiche": "https://nibbypet.com/products/nibby-daily-dental",
+  "prix": 39.95,
+  "devise": "USD",
+  "niche": "Pet Supplies",
+  "passe": "C10 resserrer niche Animaux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h15) p2",
+  "tt": {
+   "ads": 45,
+   "fiches": 3,
+   "creation": "2026-10-01",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    10,
+    17,
+    31,
+    11,
+    20,
+    31
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1331,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:15:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mieloo.de",
+  "produit": "Mieloo Nuvo™",
+  "fiche": "https://mieloo.de/products/mieloo-nuvo",
+  "prix": 49.95,
+  "devise": "EUR",
+  "niche": "Pet Supplies",
+  "passe": "C10 resserrer niche Animaux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h15) p2",
+  "tt": {
+   "ads": 45,
+   "fiches": 1,
+   "creation": "2026-09-23",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    15,
+    28,
+    34
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1332,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:15:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kimenya.com",
+  "produit": "NanoVision™ — Mini Caméra 4K",
+  "fiche": "https://kimenya.com/products/nanovision-mini-camera-4k",
+  "prix": 49.99,
+  "devise": "EUR",
+  "niche": "Pet Supplies",
+  "passe": "C10 resserrer niche Animaux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h15) p2",
+  "tt": {
+   "ads": 45,
+   "fiches": 34,
+   "creation": "2026-10-06",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    11,
+    34,
+    12,
+    30,
+    32,
+    52
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1333,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:15:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "pawbreeds.com",
+  "produit": "Rosie Yorkie Necklace",
+  "fiche": "https://pawbreeds.com/products/rosie-yorkie-necklace",
+  "prix": 62.99,
+  "devise": "USD",
+  "niche": "Pet Supplies",
+  "passe": "C10 resserrer niche Animaux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h15) p2",
+  "tt": {
+   "ads": 44,
+   "fiches": 49,
+   "creation": "2026-10-22",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    48,
+    36,
+    18
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1334,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:15:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "t2wjiu-5c.myshopify.com",
+  "produit": "PuppyPad — Alfombra Sanitaria Inteligente",
+  "fiche": "https://t2wjiu-5c.myshopify.com/products/puppypad-alfombra-sanitaria-inteligente",
+  "prix": 36663,
+  "devise": "ARS",
+  "niche": "Pet Supplies",
+  "passe": "C10 resserrer niche Animaux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h15) p2",
+  "tt": {
+   "ads": 44,
+   "fiches": 1,
+   "creation": "2026-10-10",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    10,
+    31,
+    50,
+    7,
+    31
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1335,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:15:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "luvanopets.co",
+  "produit": "Luvano Peptide Lash Serum",
+  "fiche": "https://luvanopets.co/products/luvano-peptide-lash-serum",
+  "prix": 9.95,
+  "devise": "USD",
+  "niche": "Pet Supplies",
+  "passe": "C10 resserrer niche Animaux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h15) p2",
+  "tt": {
+   "ads": 42,
+   "fiches": 59,
+   "creation": "2026-09-15",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    29,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    15
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1336,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:15:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "shoptotepets.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "USD",
+  "niche": "Pet Supplies",
+  "passe": "C10 resserrer niche Animaux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h15) p2",
+  "tt": {
+   "ads": 42,
+   "fiches": 8,
+   "creation": "2026-10-04",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    27,
+    42,
+    33,
+    25,
+    28,
+    42
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1337,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:15:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tryaveluno.com",
+  "produit": "Fascial Release",
+  "fiche": "https://tryaveluno.com/products/fascial-release",
+  "prix": 33.95,
+  "devise": "USD",
+  "niche": "Pet Supplies",
+  "passe": "C10 resserrer niche Animaux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h15) p2",
+  "tt": {
+   "ads": 41,
+   "fiches": 3,
+   "creation": "2026-09-23",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    16,
+    13,
+    2,
+    1,
+    8,
+    14,
+    35
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1338,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:15:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "supplipet.fi",
+  "produit": "Anti Itch – koirille, joilla on kutinaa ja tassujen nuolemista",
+  "fiche": "https://supplipet.fi/products/anti-itch",
+  "prix": 37.95,
+  "devise": "EUR",
+  "niche": "Pet Supplies",
+  "passe": "C10 resserrer niche Animaux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h15) p2",
+  "tt": {
+   "ads": 38,
+   "fiches": 4,
+   "creation": "2026-09-11",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    7,
+    10,
+    32,
+    53,
+    77,
+    67,
+    62,
+    32,
+    35
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1339,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:15:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "shoppetheaven.com",
+  "produit": "Cat nest | Su rincón para rascar, descansar y sentirse seguro",
+  "fiche": "https://shoppetheaven.com/products/cat-nest-su-rincon-para-rascar-descansar-y-sentirse-seguro",
+  "prix": 39990,
+  "devise": "CLP",
+  "niche": "Pet Supplies",
+  "passe": "C10 resserrer niche Animaux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h15) p2",
+  "tt": {
+   "ads": 37,
+   "fiches": 2,
+   "creation": "2026-10-21",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    29,
+    26,
+    32,
+    37
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1340,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:15:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "gatonatural.store",
+  "produit": "NaturaGato Sticks Dentales",
+  "fiche": "https://gatonatural.store/products/naturagato-sticks-dentales",
+  "prix": 1290,
+  "devise": "UYU",
+  "niche": "Pet Supplies",
+  "passe": "C10 resserrer niche Animaux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h15) p2",
+  "tt": {
+   "ads": 37,
+   "fiches": 2,
+   "creation": "2026-10-23",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    21,
+    44,
+    44,
+    38
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1341,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:15:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "trockenepfote.de",
+  "produit": "MatschStopp Schmutzfangmatte",
+  "fiche": "https://trockenepfote.de/products/matschstopp-schmutzfangmatte",
+  "prix": 42.9,
+  "devise": "EUR",
+  "niche": "Pet Supplies",
+  "passe": "C10 resserrer niche Animaux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h15) p2",
+  "tt": {
+   "ads": 37,
+   "fiches": 1,
+   "creation": "2026-10-25",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    26,
+    4,
+    37
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1342,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:15:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "canilia.fr",
+  "produit": "Complément Haleine, Dents & Gencives",
+  "fiche": "https://canilia.fr/products/friandises-dentaires-chien",
+  "prix": 49.9,
+  "devise": "EUR",
+  "niche": "Pet Supplies",
+  "passe": "C10 resserrer niche Animaux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h15) p2",
+  "tt": {
+   "ads": 36,
+   "fiches": 1,
+   "creation": "2026-09-26",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    5,
+    17,
+    25
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1343,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:15:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "felene.fr",
+  "produit": "Félène Glow",
+  "fiche": "https://felene.fr/products/felene-outside",
+  "prix": 39,
+  "devise": "EUR",
+  "niche": "Pet Supplies",
+  "passe": "C10 resserrer niche Animaux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h15) p2",
+  "tt": {
+   "ads": 35,
+   "fiches": 3,
+   "creation": "2026-10-10",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    0,
+    3,
+    3,
+    22
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1344,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:15:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "canelana.no",
+  "produit": "Delta ulldekken hund",
+  "fiche": "https://canelana.no/products/delta-ulldekken",
+  "prix": 998,
+  "devise": "NOK",
+  "niche": "Pet Supplies",
+  "passe": "C10 resserrer niche Animaux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h15) p2",
+  "tt": {
+   "ads": 34,
+   "fiches": 118,
+   "creation": "2026-09-01",
+   "w1": "2026-10-19",
+   "visites": 6013,
+   "courbe": [
+    29,
+    33,
+    33,
+    34
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1345,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:15:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "dogasbiotics.lt",
+  "produit": "Odai ir kailiui",
+  "fiche": "https://dogasbiotics.lt/products/odai-ir-kailiui",
+  "prix": 36.95,
+  "devise": "EUR",
+  "niche": "Pet Supplies",
+  "passe": "C10 resserrer niche Animaux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h15) p2",
+  "tt": {
+   "ads": 33,
+   "fiches": 4,
+   "creation": "2026-08-24",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    11,
+    27,
+    29,
+    35
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1346,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:15:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "snoutandshine.com",
+  "produit": "Snout & Shine Reusable Puppy Pads... Love Your Puppy. Not the Mess",
+  "fiche": "https://snoutandshine.com/products/puppy-pads",
+  "prix": 49.88,
+  "devise": "USD",
+  "niche": "Pet Supplies",
+  "passe": "C10 resserrer niche Animaux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h15) p2",
+  "tt": {
+   "ads": 32,
+   "fiches": 6,
+   "creation": "2026-10-21",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    33,
+    32,
+    26
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1347,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:15:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mrwagoo.com",
+  "produit": "1 Year Water Pump Guarantee",
+  "fiche": "https://mrwagoo.com/products/1-year-water-pump-guarantee",
+  "prix": 39.99,
+  "devise": "USD",
+  "niche": "Pet Supplies",
+  "passe": "C10 resserrer niche Animaux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h15) p2",
+  "tt": {
+   "ads": 32,
+   "fiches": 8,
+   "creation": "2026-09-01",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    15,
+    16
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1348,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:15:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tryavero.shop",
+  "produit": "Heated cat house",
+  "fiche": "https://tryavero.shop/products/heated-cat-house",
+  "prix": 0,
+  "devise": "USD",
+  "niche": "Pet Supplies",
+  "passe": "C10 resserrer niche Animaux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h15) p2",
+  "tt": {
+   "ads": 31,
+   "fiches": 1,
+   "creation": "2026-09-25",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    25,
+    0,
+    23
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1349,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:15:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "dentipetarg.myshopify.com",
+  "produit": "DentiPet™ Toallita Dental Para Mascotas",
+  "fiche": "https://dentipetarg.myshopify.com/products/dentipet%E2%84%A2-toallita-dental-para-mascotas",
+  "prix": 54999,
+  "devise": "ARS",
+  "niche": "Pet Supplies",
+  "passe": "C10 resserrer niche Animaux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h15) p2",
+  "tt": {
+   "ads": 30,
+   "fiches": 1,
+   "creation": "2026-09-26",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    6,
+    15,
+    29,
+    31,
+    30
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1350,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:15:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "elitestore-12.myshopify.com",
+  "produit": "Rebanador Multifunción 14 en 1 - Alta Calidad",
+  "fiche": "https://elitestore-12.myshopify.com/products/rebanador-multifuncion-14-en-1-alta-calidad",
+  "prix": 99900,
+  "devise": "COP",
+  "niche": "Pet Supplies",
+  "passe": "C10 resserrer niche Animaux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h15) p2",
+  "tt": {
+   "ads": 30,
+   "fiches": 5,
+   "creation": "2026-10-24",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    3,
+    10,
+    9
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1351,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:15:26+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
