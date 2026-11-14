@@ -107533,9 +107533,22 @@
   },
   "priorite": "coachs",
   "rang": -8902,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T20:08:57+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 468,
+   "lues": 105,
+   "plus_ancienne": "2026-10-28",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T20:46+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=vermune.com"
+  },
+  "revoir_le": "2026-11-28",
+  "note_meta": "antiparasitaire (complément santé), depuis le 28/10"
  },
  {
   "domaine": "confijourney.uk",
@@ -107745,7 +107758,9 @@
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=hyggefoot.com"
   },
   "note_meta": "✅ VALIDÉ 14/11 20h42 (boutique) : 222 actives, 261 inactives (≤ 3×), 1re pub 01/09, 42/70 de plus d un mois, vers les fiches. Sabots (clogs) Birch / Cedar / Cabin.",
-  "valide_le": "2026-11-14"
+  "valide_le": "2026-11-14",
+  "ae": "https://fr.aliexpress.com/item/1005013472118511.html",
+  "ae_comparaison": "sabots en daim doublés (type proche, à confirmer)"
  },
  {
   "domaine": "magnetic-skin.com",
@@ -107770,9 +107785,21 @@
   },
   "priorite": "coachs",
   "rang": -8896,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T20:13:49+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 9788,
+   "lues": 100,
+   "plus_ancienne": "2026-10-21",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T20:46+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=magnetic-skin.com"
+  },
+  "note_meta": "9 788 actives mais 98/100 vers collections/all (pas de fiche), depuis le 21/10"
  },
  {
   "domaine": "vital-women.com",
@@ -107803,9 +107830,21 @@
   },
   "priorite": "coachs",
   "rang": -8895,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T20:13:49+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 4736,
+   "lues": 99,
+   "plus_ancienne": "2026-09-12",
+   "plus_1_mois": 31,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T20:46+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=vital-women.com"
+  },
+  "note_meta": "collagène (santé) vendu uniquement par advertoriaux « collagen join solution », pas de fiche"
  },
  {
   "domaine": "try-cevora.shop",
@@ -107830,9 +107869,22 @@
   },
   "priorite": "coachs",
   "rang": -8894,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T20:13:49+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 231,
+   "lues": 56,
+   "plus_ancienne": "2026-10-21",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T20:46+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=try-cevora.shop"
+  },
+  "revoir_le": "2026-11-21",
+  "note_meta": "ail vieilli + CoQ10 (santé, advertoriaux urologue), depuis le 21/10"
  },
  {
   "domaine": "scandicollection.se",
@@ -107863,9 +107915,21 @@
   },
   "priorite": "coachs",
   "rang": -8893,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T20:13:49+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 309,
+   "lues": 110,
+   "plus_ancienne": "2026-10-18",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T20:46+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=scandicollection.se"
+  },
+  "note_meta": "généraliste santé (drainage lymphatique, ail noir…)"
  },
  {
   "domaine": "limphoriaa.myshopify.com",
@@ -110321,6 +110385,510 @@
   "rang": -8809,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T20:42:18+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "fondergoods.com",
+  "produit": "FreeSip × Mickey Mouse",
+  "fiche": "https://fondergoods.com/products/owala-freesip%C2%AE-x-mickey-mouse",
+  "prix": 39.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h46) p9",
+  "tt": {
+   "ads": 136,
+   "fiches": 84,
+   "creation": "2026-08-22",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    2,
+    86,
+    110
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8808,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:46:47+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tryblooe.com",
+  "produit": "blooe™ – Wrinkle Smoother",
+  "fiche": "https://tryblooe.com/products/line-smoother",
+  "prix": 29.9,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h46) p9",
+  "tt": {
+   "ads": 133,
+   "fiches": 4,
+   "creation": "2026-10-04",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    8,
+    26,
+    52,
+    71,
+    112,
+    121
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8807,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:46:47+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lp.matzc.shop",
+  "produit": "MatzC™ Cooling Mat",
+  "fiche": "https://lp.matzc.shop/products/matzc-cooling-mat",
+  "prix": 109.95,
+  "devise": "AUD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h46) p9",
+  "tt": {
+   "ads": 131,
+   "fiches": 7,
+   "creation": "2026-09-16",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    5,
+    10,
+    11,
+    10,
+    382,
+    665,
+    517,
+    140,
+    115
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8806,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:46:47+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "texchips.com",
+  "produit": "PREMIUM HAWAIIAN SHIRT TLQ DBD SOSY 1708263",
+  "fiche": "https://texchips.com/products/premium-hawaiian-shirt-tlq-dbd-sosy-1708263",
+  "prix": 38.45,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h46) p9",
+  "tt": {
+   "ads": 130,
+   "fiches": 2301,
+   "creation": "2026-08-20",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    25,
+    100
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8805,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:46:47+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "oparra.pl",
+  "produit": "Oparra - Trener Haluksa EMS",
+  "fiche": "https://oparra.pl/products/oparra",
+  "prix": 159,
+  "devise": "PLN",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h46) p9",
+  "tt": {
+   "ads": 130,
+   "fiches": 7,
+   "creation": "2026-08-17",
+   "w1": "2026-08-17",
+   "visites": 0,
+   "courbe": [
+    15,
+    27,
+    55,
+    55,
+    65,
+    99,
+    116,
+    120,
+    120,
+    120,
+    119,
+    128,
+    130
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8804,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:46:47+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ondyna-pl.com",
+  "produit": "Ondyna Agliovita – Ekstrakt z czosnku dojrzewającego 24 miesiące z CoQ10 i witaminą K2",
+  "fiche": "https://ondyna-pl.com/products/ondyna-agliovita-ekstrakt-z-czosnku-dojrzewajacego-24-miesiace-z-coq10-i-witamina-k2",
+  "prix": 129,
+  "devise": "PLN",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h46) p9",
+  "tt": {
+   "ads": 130,
+   "fiches": 9,
+   "creation": "2026-10-05",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    5,
+    3,
+    4,
+    18,
+    55,
+    95
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8803,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:46:47+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nursing-nerds.com",
+  "produit": "Cardiac Nursing and Rhythm Priorities",
+  "fiche": "https://nursing-nerds.com/products/07-cardiac-nursing-and-rhythm-priorities",
+  "prix": 1.29,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h46) p9",
+  "tt": {
+   "ads": 129,
+   "fiches": 25,
+   "creation": "2026-09-15",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    9,
+    19,
+    44,
+    88,
+    63,
+    83,
+    85,
+    102
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8802,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:46:47+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "portdouglasboutique.com",
+  "produit": "Zamma | Relaxed V-Neck Top",
+  "fiche": "https://portdouglasboutique.com/products/zamma-relaxed-v-neck-top",
+  "prix": 67.95,
+  "devise": "AUD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h46) p9",
+  "tt": {
+   "ads": 127,
+   "fiches": 767,
+   "creation": "2026-08-19",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    19,
+    67,
+    132,
+    170,
+    204,
+    26,
+    89,
+    113,
+    224,
+    133,
+    124
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8801,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:46:47+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ilona-helsinki.fi",
+  "produit": "Marianne | Mukava Kissa-printti Neuletakki",
+  "fiche": "https://ilona-helsinki.fi/products/marianne-mukava-kissa-printti-neuletakki",
+  "prix": 49.95,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h46) p9",
+  "tt": {
+   "ads": 127,
+   "fiches": 1442,
+   "creation": "2026-08-31",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    2,
+    21,
+    33,
+    41,
+    115,
+    135
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8800,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:46:47+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "auramisk.com",
+  "produit": "طقم أدوات المطبخ من خشب الأكاسيا",
+  "fiche": "https://auramisk.com/products/small-leaf-acacia-wood-utensil-set",
+  "prix": 299,
+  "devise": "SAR",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h46) p9",
+  "tt": {
+   "ads": 126,
+   "fiches": 6,
+   "creation": "2026-10-25",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    13,
+    94,
+    124
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8799,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:46:47+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nordicbambu.com",
+  "produit": "Bambusboksere – Komplett pakke for myk komfort hele dagen",
+  "fiche": "https://nordicbambu.com/products/boksershorts-i-bambusviskose-myk-komfort-hele-dagen",
+  "prix": 499,
+  "devise": "NOK",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h46) p9",
+  "tt": {
+   "ads": 126,
+   "fiches": 2,
+   "creation": "2026-09-01",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    11,
+    16,
+    24,
+    25,
+    47,
+    77,
+    119,
+    128
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8798,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:46:47+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tryrelina.com",
+  "produit": "JuicyCurves The Drop That Makes You Thick",
+  "fiche": "https://tryrelina.com/products/juicycurves-drops",
+  "prix": 49.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h46) p9",
+  "tt": {
+   "ads": 126,
+   "fiches": 3,
+   "creation": "2026-09-27",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    24,
+    47,
+    63
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8797,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:46:47+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "1nfzyb-de.myshopify.com",
+  "produit": "Mini Power Bank Black Rock 22.5W 🔋",
+  "fiche": "https://1nfzyb-de.myshopify.com/products/mini-power-bank-black-rock-22-5w-%F0%9F%94%8B",
+  "prix": 89900,
+  "devise": "COP",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h46) p9",
+  "tt": {
+   "ads": 125,
+   "fiches": 17,
+   "creation": "2026-10-23",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    21,
+    52,
+    78
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8796,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:46:47+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "sowshrine.com",
+  "produit": "🌺 Double Amaryllis Bulbs – No Soil, No Water, Just Watch It Grow",
+  "fiche": "https://sowshrine.com/products/double-amaryllis-bulbs",
+  "prix": 9.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h46) p9",
+  "tt": {
+   "ads": 125,
+   "fiches": 66,
+   "creation": "2026-10-28",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    839,
+    597
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8795,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:46:47+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "goldenauzz.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h46) p9",
+  "tt": {
+   "ads": 125,
+   "fiches": null,
+   "creation": "2026-08-18",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    0,
+    0,
+    12,
+    13,
+    11,
+    9,
+    26,
+    50,
+    125,
+    95,
+    65,
+    56
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8794,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:46:47+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tryestherformula.com",
+  "produit": "Liposomal Glutathione Brightening Strips",
+  "fiche": "https://tryestherformula.com/products/liposomal-glutathione-brightening-strips",
+  "prix": 49.95,
+  "devise": "AUD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h46) p9",
+  "tt": {
+   "ads": 124,
+   "fiches": 1,
+   "creation": "2026-10-12",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    25,
+    41,
+    48,
+    98,
+    120
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8793,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:46:47+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "zlavydna.com",
+  "produit": "NestPro Ochrana vtáctva",
+  "fiche": "https://zlavydna.com/products/nest-protect-ochrana-vtactva",
+  "prix": 13.99,
+  "devise": "RON",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h46) p9",
+  "tt": {
+   "ads": 123,
+   "fiches": 13,
+   "creation": "2026-08-16",
+   "w1": "2026-08-17",
+   "visites": 0,
+   "courbe": [
+    39,
+    77,
+    107,
+    128,
+    41,
+    69,
+    106,
+    103,
+    82,
+    67,
+    63,
+    96,
+    120
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8792,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:46:47+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
