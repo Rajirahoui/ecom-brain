@@ -721,4 +721,6 @@ Prochaine passe : coach-trendtrack — par le SITE (budget API de Raji presque �
 
 - 14/11 ≈ 15h24 — **Meta, session principale** — pelusapets.es 3 (12/11, sèche-linge portable) → 12/12 ; oakdor.com (1 pub vers un autre domaine), wagvoy.com, wwz0tj-q3 0 → 21/11 ; g50va0-9s mot-clé pollué (2 148 pubs d'autres annonceurs) → à relire en exact.
 
+- 14/11 ≈ 15h29 — **Meta, session principale** — g50va0-9s relu en exact : 1 pub (07/11, peluche lapin) → 07/12 ; nuvika-shop.com, heypawora.es, pequeplaneta.es 0 → 21/11.
+
 Prochaine passe : TrendTrack (session principale) — **tous les axes sont lus** ; TT n'a presque pas indexé de nouvelles boutiques depuis hier. Jusqu'à ce qu'il en indexe : **1 recherche toutes les 30 min** (au lieu de 5), « nouveautés » SANS niche, créées depuis le 12/11, ≥ 5 ads, ≤ 10 fiches, tri `newest` ; dès qu'elles reviennent, reprendre la méthode 013 niche par niche sur ces nouvelles boutiques. Coach Meta : 15e heure lancée à 06h43 jusqu'à ≈ 09h00 (basse Pet Supplies à partir de paworaliving.com).

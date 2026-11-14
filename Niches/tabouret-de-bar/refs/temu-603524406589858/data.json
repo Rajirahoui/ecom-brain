@@ -1,5 +1,5 @@
 {
- "url": "https://www.temu.com/fr-en/transparent-bar-stools-set-of-2-66cm-seat-height-sturdy-metal-frame-with-non-slip--ring-easy-to-clean-modern-counter-height-chairs-g-603524406589858.html",
+ "url": "https://www.temu.com/fr/tabourets-de-bar--lot-de-2-hauteur-d-assise-66-cm-cadre-en-m%C3%A9tal-robuste-avec-anneau-de-pied-antid%C3%A9rapant-faciles-%C3%A0-nettoyer-chaises--hauteur-comptoir-g-603524406589858.html",
  "goodsId": 603524406589858,
  "name": "Tabourets de bar transparents, lot de 2, hauteur d'assise 66 cm, cadre en métal robuste avec anneau de pied antidérapant, faciles à nettoyer, chaises modernes hauteur comptoir",
  "price": "110,99€",
@@ -104,6 +104,11 @@
    "stock": 10
   }
  ],
- "review": {},
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 1446,
+  "boutique_score": 4.4
+ },
  "reviews": []
 }
