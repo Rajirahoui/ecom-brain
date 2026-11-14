@@ -1,7 +1,7 @@
 ---
 seo_titre: "Tabouret de bar rouge ou bordeaux | Le Tabouret de Bar"
-seo_description: "Osez le tabouret de bar rouge : simili cuir rouge matelassé sur pied chromé ou velours bordeaux capitonné, réglables en hauteur par vérin à gaz."
-intro: "Le **tabouret de bar rouge** donne du caractère à l'îlot, entre **diner américain** et bistrot parisien. Simili cuir rouge matelassé sur pied chromé, ou velours bordeaux capitonné : un rouge vif ou profond, réglable."
+seo_description: "Osez le tabouret de bar rouge : simili rouge matelassé sur pied chromé, bordeaux en velours capitonné ou sur pied doré, réglables en hauteur."
+intro: "Le **tabouret de bar rouge** donne du caractère à l'îlot, entre **diner américain** et bistrot parisien. Simili rouge matelassé sur pied chromé, bordeaux en velours ou sur pied doré : un rouge vif ou profond, réglable."
 bouton: "Tout savoir sur le tabouret de bar rouge"
 ---
 
@@ -11,7 +11,7 @@ Le rouge au comptoir, c'est l'image du diner américain des **années 50** : ban
 
 ### Tabouret de bar rouge vif ou bordeaux ?
 
-Le **rouge cerise** est vif, joyeux, très graphique sur une cuisine blanche. Le **bordeaux**, plus sombre, tire vers le **lie-de-vin** et apporte une chaleur feutrée, presque de salon, surtout en velours. Méfiez-vous des photos : une teinte vendue comme rouge se révèle souvent lie-de-vin une fois livrée. Nos fiches nomment la couleur telle qu'elle est : rouge pour le simili matelassé, bordeaux pour le velours capitonné.
+Le **rouge cerise** est vif, joyeux, très graphique sur une cuisine blanche. Le **bordeaux**, plus sombre, tire vers le **lie-de-vin** et apporte une chaleur feutrée, presque de salon, surtout en velours. Méfiez-vous des photos : une teinte vendue comme rouge se révèle souvent lie-de-vin une fois livrée. Nos fiches nomment la couleur telle qu'elle est : rouge pour le simili matelassé, bordeaux pour le velours capitonné et pour le simili sur pied doré.
 
 ### Quelle couleur associer à un tabouret de bar rouge dans une cuisine ?
 

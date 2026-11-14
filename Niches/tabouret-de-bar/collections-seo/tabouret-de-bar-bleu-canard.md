@@ -1,7 +1,7 @@
 ---
 seo_titre: "Tabouret de bar bleu canard réglable | Le Tabouret de Bar"
-seo_description: "Craquez pour un tabouret de bar bleu canard : effet velours à surpiqûres verticales, dossier arrondi, réglable de 60 à 82 cm, sur pied noir."
-intro: "Le **tabouret de bar bleu canard** a cette teinte rare, entre le bleu et le vert, qui change avec la lumière. Effet velours à **surpiqûres** verticales, dossier arrondi, réglable de 60 à 82 cm sur pied noir."
+seo_description: "Craquez pour un tabouret de bar bleu canard : effet velours surpiqué à dossier arrondi, ou tissu à accoudoirs, réglables par vérin à gaz."
+intro: "Le **tabouret de bar bleu canard** a cette teinte rare, entre le bleu et le vert, qui change avec la lumière. Effet velours à **surpiqûres** et dossier arrondi, ou tissu à accoudoirs sur pied carré noir : tous deux réglables."
 bouton: "Tout savoir sur le tabouret de bar bleu canard"
 ---
 
