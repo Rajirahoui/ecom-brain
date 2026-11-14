@@ -68627,5 +68627,32 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T05:08:18+01:00",
   "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "asterrue.com",
+  "produit": "Luxury Cute Durable for iPhone 17 Pro Max Case for Women",
+  "fiche": "https://asterrue.com/products/luxury-cute-durable-for-iphone-17-pro-max-case-for-women",
+  "prix": 9.98,
+  "devise": "USD",
+  "niche": "sans niche",
+  "passe": "site : SANS niche croissance ≥ +20 % 30 j (page 2)",
+  "tt": {
+   "ads": 115,
+   "fiches": 3,
+   "creation": "2026-09-18",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    4,
+    2,
+    1,
+    0,
+    92
+   ]
+  },
+  "priorite": "haute",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T05:18:17+01:00",
+  "par": "session principale (TT sans agent)"
  }
 ]
