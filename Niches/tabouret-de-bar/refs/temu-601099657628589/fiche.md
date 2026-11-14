@@ -38,7 +38,7 @@
 - Matériau : SimilicuirCouleur : AnthraciteVersion sans accoudoirs
 - Matériau : SimilicuirCouleur : Brun foncéVersion sans accoudoirs
 
-## Avis clients (4 lus sur 173, note 4.7 ; boutique 4.7 sur 27624 avis)
+## Avis clients — 172 récupérés sur 173, 32 photos : voir avis.md
 
 - 5★ ga***67 (le 4 juin 2026, Gris Foncé (Velours) / 2 pièces) : « très satisfaite de mon achat,👍de jolis tabourets solide très jolie couleur ça embelli la cuisine, vraiment,en plus l'expédition a peine je les ai reçu en 2jours vraiment rien a redire merci pour tout. »
 - 5★ ce***51 (le 10 août 2026, Noir Charbon (Similicuir) / 2 pièces) : « super, très jolie. bonne qualité »

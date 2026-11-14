@@ -1,64 +1,68 @@
 ---
 seo_titre: "Tabouret de bar noir et bois | Le Tabouret de Bar"
-seo_description: "Associez les deux avec un tabouret de bar noir et bois : assise selle teinte noyer, industriel décor bois rustique, résine noire et acacia dehors."
-intro: "Le **tabouret de bar noir et bois** mêle l'énergie du **métal noir** à la douceur du bois, pour un îlot à la fois chaleureux et graphique. Assise selle teinte noyer, industriel décor bois, résine et acacia."
+seo_description: "Mariez deux classiques avec un tabouret de bar noir et bois : assise selle teinte noyer, industriel en décor bois, coque noire sur hêtre ou acacia."
+intro: "Le **tabouret de bar noir et bois** réunit la rigueur du métal noir et la chaleur du bois. Assise selle teinte noyer, industriel en **décor bois vieilli**, coque noire sur hêtre, ou résine et acacia pour dehors."
 bouton: "Tout savoir sur le tabouret de bar noir et bois"
 ---
 
-## Le tabouret de bar noir et bois, chaleureux et graphique
+## Le tabouret de bar noir et bois, l'accord le plus sûr
 
-Le noir dessine, le bois réchauffe : réunis sur un même tabouret, ils donnent le meilleur des deux. Le **contraste** fonctionne dans un loft comme dans une maison de famille, avec une élégance qui ne se démode pas. Le tabouret noir et bois tient un équilibre **chaleureux** entre la rigueur du piètement et la vie du bois, du style industriel au plus sobre.
+Le noir structure, le bois adoucit. Ensemble, ils créent un **contraste** franc mais jamais froid, qui va aussi bien dans un loft que dans une maison de famille. C'est l'accord qu'on ne regrette pas : le noir mat dessine la silhouette, le bois apporte un côté **chaleureux** et vivant. Graphique sans être dur, il traverse les modes depuis les ateliers du début du XXe siècle.
 
-## Les modèles de tabouret de bar noir et bois
+## Bois sur métal ou noir sur bois : deux tabourets de bar noir et bois
 
-Le noir et le bois se répartissent les rôles de plusieurs façons sur nos tabourets. Le choix se fait selon l'usage, et selon la place que le bois occupe déjà dans la cuisine.
+Le noir peut porter le bois, ou l'inverse. L'allure change du tout au tout.
 
-### Tabouret de bar noir et bois sans dossier
+### Le tabouret de bar noir et bois à piètement noir
 
-Le plus fidèle à l'esprit atelier : un plateau en bois ou décor bois sur un piètement en métal noir.
-
-#### Tabouret de bar noir et bois carré
-
-Plateau décor bois rustique, assise carrée à 72 cm, vendu par quatre pour habiller un îlot entier.
+Le métal noir porte, le bois accueille.
 
 #### Tabouret de bar noir et bois à assise selle
 
-Bois teinte noyer sur pied noir, réglable de 60 à 81 cm : le duo à hauteur variable.
+Une assise en bois **teinte noyer**, creusée en selle, sur un vérin à gaz et un socle rond de 41 cm en métal noir : elle se règle de 60 à 81 cm.
 
-### Tabouret de bar noir et bois avec dossier
+#### Tabouret de bar noir et bois industriel
 
-La **coque noire** sur pieds en hêtre, à 69 cm, inverse le duo : le noir enveloppe, le bois porte. Dehors, la **résine tressée** noire et l'acacia jouent la même partition.
+Des tubes carrés en acier noir mat sous une assise en décor bois rustique, à 72 cm, ou en décor bois vieilli, à 71 cm. Le décor est imprimé sur un panneau, nous l'écrivons sur la fiche.
 
-## Quel bois associer au noir sur un tabouret de bar noir et bois ?
+### Le tabouret de bar noir et bois à pieds en bois
 
-Les bois foncés et moyens d'abord. Le **noyer** et le **chêne foncé** prolongent le noir sans rupture, pour une ambiance feutrée : c'est la teinte de notre assise selle sur pied noir, réglable de 60 à 81 cm. Le bois naturel clair, chêne ou acacia, crée au contraire un contraste plus franc, très lumineux. Les décors bois rustique ou vieilli de nos tabourets industriels jouent la carte de la patine.
+Une coque noire et son coussin en simili, sur des pieds évasés en **hêtre massif**, avec un anneau chromé à 30 cm du sol : à 69 cm d'assise.
 
-## Quels tabourets de bar noir et bois pour une cuisine noir et bois ?
+## Quel bois avec du noir sur un tabouret de bar noir et bois ?
 
-Reprenez l'une des deux matières, pas les deux à l'identique. Dans une **cuisine noire** avec un plan en bois, un tabouret à assise bois et pied noir fait écho au plan ; dans une cuisine en bois aux façades noires mates, un piètement noir prolonge les façades. Le style industriel scandinave, né du mariage du métal noir et du bois clair nordique, donne le ton : des lignes simples, peu de matières, beaucoup de lumière.
+Chaque bois raconte une histoire différente. Le noyer et le **chêne foncé** donnent une élégance feutrée, presque de bibliothèque. Un **bois naturel** clair, comme le hêtre, crée le contraste le plus net et tire vers le scandinave. Un bois vieilli ou rustique ramène l'esprit industriel, celui des usines reconverties en lofts.
 
-Pour une couleur franche, voyez nos [tabourets de bar rouges](/collections/tabouret-de-bar-rouge) ; pour le noir seul, nos [tabourets de bar noirs](/collections/tabouret-de-bar-noir).
+## Le tabouret de bar noir et bois pour la terrasse
+
+Notre modèle d'extérieur associe une structure en acier habillée de résine tressée noire et des **lattes d'acacia** pour l'assise et le dossier. Ses **patins réglables** compensent un dallage inégal. Avec une assise d'environ 75 cm, il accompagne une table haute de 100 à 105 cm. Une huile pour bois d'extérieur, chaque printemps, garde l'acacia doré.
+
+## Un tabouret de bar noir et bois dans une cuisine noire
+
+Dans une **cuisine noire**, le bois du tabouret devient la note chaude qui manque : il empêche la pièce de virer au bloc sombre. Choisissez des finitions **noir mat**, qui ne reflètent pas la lumière, et laissez le bois faire le lien avec le plan de travail ou le parquet. Une suspension en laiton complète l'ensemble.
+
+Pour une couleur franche, voyez nos [tabourets de bar rouges](/collections/tabouret-de-bar-rouge) ; pour l'esprit usine, nos [tabourets de bar industriels](/collections/tabouret-de-bar-industriel).
 
 <!-- faq -->
 
 ## Vos questions sur le tabouret de bar noir et bois
 
-### Un tabouret de bar noir et bois convient-il à une cuisine blanche ?
+### Un tabouret de bar noir et bois va-t-il dans une cuisine blanche ?
 
-C'est l'un des plus beaux contrastes : le noir dessine l'îlot, le bois réchauffe le blanc. L'ensemble reste chaleureux sans perdre en netteté.
+C'est l'un des mariages les plus réussis : le noir dessine l'îlot, le bois réchauffe le blanc. Reprenez la teinte du bois dans une **étagère** ou une planche à découper.
 
-### Un tabouret de bar noir et bois se raye-t-il ?
+### Le bois d'un tabouret de bar noir et bois industriel est-il massif ?
 
-Le bois peut se marquer sous une boucle de ceinture, le noir mat garder une trace claire. Un chiffon humide efface la plupart des marques ; une huile ravive le bois.
+Non : sur nos modèles industriels, c'est un **décor imprimé** sur panneau. Il est plus léger qu'une planche et ne bouge pas avec l'humidité.
 
-### Quel luminaire avec des tabourets de bar noir et bois ?
+### Faut-il traiter le bois d'un tabouret de bar noir et bois ?
 
-Des suspensions en métal noir pour prolonger le piètement, ou en verre fumé et laiton pour une note plus chaude. Alignez-les au-dessus de l'îlot, une par paire de tabourets.
+Un bois huilé gagne à recevoir une huile incolore une fois par an. Un décor imprimé, lui, s'essuie simplement au chiffon humide.
 
-### Un tabouret de bar noir et bois va-t-il dans un style scandinave ?
+### Tabouret de bar noir et bois : quel plan de travail choisir ?
 
-Oui : la coque noire sur pieds en hêtre en est l'exemple. Le noir apporte du caractère à la douceur nordique du bois clair.
+Un plan en bois proche de celui du tabouret, un béton ciré ou un **marbre noir**. Évitez un bois presque identique mais pas tout à fait : la différence se voit.
 
-### Un tabouret de bar noir et bois peut-il aller dehors ?
+### Un tabouret de bar noir et bois convient-il à un loft ?
 
-Notre modèle en résine tressée noire et acacia, oui : il est fait pour la terrasse. Les autres, à plateau décor bois ou en hêtre, restent à l'intérieur.
+C'est même son décor d'origine : briques, poutres métalliques et grandes verrières. Le duo noir et bois en reprend les matières.

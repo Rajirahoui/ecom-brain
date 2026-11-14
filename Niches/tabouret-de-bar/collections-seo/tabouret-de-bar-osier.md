@@ -11,7 +11,7 @@ L'osier, ce sont les jeunes rameaux du **saule**, coupés en hiver, trempés pui
 
 ## Osier, rotin ou résine : de quoi est fait un tabouret de bar en osier ?
 
-Le mot désigne souvent un aspect plus qu'une matière. Nos tabourets jouent le tressage avec trois matières, toutes nommées sur la fiche : le **cannage** de rotin, le **cordage tressé** effet rotin et la résine tressée.
+Le mot désigne souvent un aspect plus qu'une matière. Nos tabourets jouent le tressage avec plusieurs matières, toutes nommées sur la fiche : une fibre naturelle tressée, le **cannage** de rotin, le **cordage tressé** effet rotin et la résine tressée.
 
 ### Le tabouret de bar en osier pour l'intérieur
 
@@ -19,7 +19,7 @@ Il reste au sec, à l'abri des éclaboussures de l'évier.
 
 #### Tabouret de bar en osier à dossier canné
 
-Un cannage de rotin dans un cadre teinte noyer, une assise rembourrée en simili beige, un repose-pieds en métal noir : à 66 cm d'assise.
+Un cannage de rotin dans un cadre teinte noyer, une assise rembourrée en simili beige, un repose-pieds en métal noir : à 66 cm d'assise. Sur bois clair, un dossier en fibre naturelle tressée surmonte une assise en lin, à 67 cm.
 
 #### Tabouret de bar en osier à coussin noir
 

@@ -1,64 +1,68 @@
 ---
-seo_titre: "Tabouret de bar bleu canard réglable | Le Tabouret de Bar"
-seo_description: "Craquez pour un tabouret de bar bleu canard : effet velours surpiqué à dossier arrondi, ou tissu à accoudoirs, réglables par vérin à gaz."
-intro: "Le **tabouret de bar bleu canard** a cette teinte rare, entre le bleu et le vert, qui change avec la lumière. Effet velours à **surpiqûres** et dossier arrondi, ou tissu à accoudoirs sur pied carré noir : tous deux réglables."
+seo_titre: "Tabouret de bar bleu canard | Le Tabouret de Bar"
+seo_description: "Choisissez un tabouret de bar bleu canard : velours surpiqué sur pied noir ou tissu capitonné à accoudoirs, réglables de 58 à 83 cm d'assise."
+intro: "Le **tabouret de bar bleu canard** joue entre le bleu et le vert, une teinte profonde qui change avec la lumière. En velours surpiqué ou en **tissu capitonné** à accoudoirs, réglable de 58 à 83 cm."
 bouton: "Tout savoir sur le tabouret de bar bleu canard"
 ---
 
-## Le tabouret de bar bleu canard, un vert-bleu profond
+## D'où vient la teinte d'un tabouret de bar bleu canard ?
 
-Le bleu canard tire son nom des reflets du colvert, le canard sauvage : un **vert-bleu** profond, sourd, qui passe du bleu au vert selon l'éclairage. Teinte phare des intérieurs **Art déco**, il revient en force dans les cuisines pour son côté chaleureux et son **ambiance cosy**. Sur un tabouret de bar en effet velours, il gagne en relief : nos surpiqûres verticales soulignent l'assise et le dossier arrondi.
+Le bleu canard doit son nom aux plumes du **canard colvert**, dont le cou et le miroir des ailes brillent d'un bleu tirant sur le vert. C'est un **vert-bleu** profond, proche du bleu pétrole, un peu plus lumineux. Selon l'heure et la lumière, il paraît plus bleu ou plus vert : c'est ce qui le rend si vivant sur un tabouret de bar.
 
-## Les modèles de tabouret de bar bleu canard
+## Velours ou tissu : deux tabourets de bar bleu canard
 
-Le bleu canard habille nos tabourets les plus colorés. Effet velours ou tissu : deux caractères différents, réglables par vérin à gaz tous les deux. Le premier joue la profondeur du velours, le second le confort d'un petit fauteuil, avec des accoudoirs pour poser les bras pendant le repas.
+Deux matières, deux usages, la même couleur.
 
-### Tabouret de bar bleu canard en effet velours
+### Le tabouret de bar bleu canard en velours
 
-Dossier arrondi, pied noir et anneau repose-pieds : il se règle de 60 à 82 cm, pour un plan de 85 à 110 cm.
+Le velours donne au bleu canard ses reflets.
 
-#### Tabouret de bar bleu canard pour l'îlot
+#### Tabouret de bar bleu canard surpiqué
 
-En position basse, vers 60 cm, il sert un îlot de 85 à 90 cm.
+Un tissu effet velours aux **surpiqûres verticales**, un dossier arrondi de 26 cm et un pied rond en acier noir : de 60 à 82 cm, vendu par deux.
 
-#### Tabouret de bar bleu canard pour le bar
+### Le tabouret de bar bleu canard en tissu
 
-En position haute, à 82 cm, il atteint un comptoir de 110 cm. Entre les deux, chacun trouve sa hauteur d'un geste, sans outil.
+Le tissu tissé, d'un **turquoise profond**, se fait plus mat et plus chaud.
 
-### Tabouret de bar bleu canard en tissu à accoudoirs
+#### Tabouret de bar bleu canard à accoudoirs
 
-Sur un **pied carré noir**, avec des **accoudoirs**, il se règle de 58 à 83 cm : un petit fauteuil haut, très enveloppant.
+Un tissu capitonné, un dossier enveloppant à accoudoirs, un **pied carré** noir : de 58 à 83 cm, vendu à l'unité. Avec ses 21 kg, il ne bouge pas, et il annonce 150 kg, selon le fabricant.
 
-## Tabouret de bar bleu canard ou bleu pétrole : quelle différence ?
+## Avec quelles couleurs marier un tabouret de bar bleu canard ?
 
-Les deux sont des bleus verts, mais le bleu canard est plus vert et plus lumineux, quand le **bleu pétrole** est plus sombre et plus gris, comme les reflets d'une nappe de pétrole. Le premier réchauffe, le second structure. Sur un îlot clair, le bleu canard crée un contraste plus doux, plus facile à vivre au quotidien.
+Le bleu canard aime les couleurs chaudes. Le **jaune moutarde** crée un duo vintage très réussi ; le terracotta et le rose poudré l'adoucissent. Un **bois foncé**, noyer ou chêne fumé, souligne sa profondeur. Pour un ensemble plus sage, le blanc cassé et le gris clair le laissent seul en vedette.
 
-## Quelle couleur associer à un tabouret de bar bleu canard ?
+## Le tabouret de bar bleu canard et l'esprit Art déco
 
-Une cuisine blanche d'abord, qui le met en valeur sans concurrence. Le bois foncé, noyer ou chêne fumé, lui donne de la chaleur ; le laiton et le doré, de l'éclat. Et le **jaune moutarde**, son complémentaire, en touche sur un coussin ou une suspension : l'accord est franc, très années 70, à doser avec parcimonie.
+Le bleu canard est une couleur phare de l'**Art déco** : velours, laiton, formes géométriques, motifs en éventail. Associé à une suspension dorée et à un carrelage graphique, il installe une **ambiance cosy** de bar d'hôtel des années 1920. Nos modèles, sur pied noir, gardent une allure plus contemporaine, qu'un détail doré suffit à faire basculer.
 
-Pour des tons plus chauds, voyez nos [tabourets de bar marron](/collections/tabouret-de-bar-marron).
+## Un tabouret de bar bleu canard dans une cuisine blanche
+
+C'est là qu'il donne toute sa mesure : sur du blanc, le bleu canard devient le point focal de la pièce. Le **contraste** reste chaleureux, jamais brutal. Une **cuisine blanche** à poignées dorées, un plan en bois, deux tabourets bleu canard : l'ensemble paraît pensé par un décorateur.
+
+Pour les tons chauds, voyez nos [tabourets de bar marron](/collections/tabouret-de-bar-marron) ; pour tous les bleus, nos [tabourets de bar bleus](/collections/tabouret-de-bar-bleu).
 
 <!-- faq -->
 
 ## Vos questions sur le tabouret de bar bleu canard
 
-### Un tabouret de bar bleu canard va-t-il avec une cuisine verte ?
+### Le bleu d'un tabouret de bar bleu canard tire-t-il sur le vert ?
 
-Oui, en ton sur ton : le bleu canard et un vert sauge ou olive partagent la même base vert-bleu. Gardez un neutre, blanc ou bois, pour respirer.
+Un peu, selon la lumière : plus vert sous une lampe chaude, plus bleu en lumière du jour. C'est cette **ambiguïté** qui en fait une couleur riche.
 
-### Un tabouret de bar bleu canard est-il facile à entretenir ?
+### Un tabouret de bar bleu canard va-t-il avec une cuisine grise ?
 
-Oui : sa teinte profonde cache les petites taches. L'effet velours se brosse, le tissu se tamponne à l'eau tiède savonneuse.
+Très bien : le gris neutre laisse le bleu canard prendre toute la place. Un gris clair donne un ensemble doux, un **anthracite** un ensemble plus dramatique.
 
-### Le bleu canard d'un tabouret de bar passe-t-il de mode ?
+### Un tabouret de bar bleu canard se démode-t-il ?
 
-Il revient régulièrement depuis les années 20 et l'Art déco. Profond et sourd, il vieillit mieux que les bleus vifs et les couleurs de saison.
+C'est une couleur à la mode, mais elle s'appuie sur une tradition ancienne de la décoration. Associée au bois et au blanc, elle vieillira bien.
 
-### Un tabouret de bar bleu canard convient-il à un salon ?
+### Quel luminaire avec un tabouret de bar bleu canard ?
 
-Oui, devant un bar d'appoint ou un meuble haut : sa couleur profonde et ses lignes de fauteuil le rendent aussi décoratif qu'un siège de salon.
+Une suspension en **laiton** ou en verre fumé. Le doré réchauffe le bleu canard, le verre fumé souligne sa profondeur.
 
-### Quelle couleur de murs avec un tabouret de bar bleu canard ?
+### Le tissu d'un tabouret de bar bleu canard est-il facile à nettoyer ?
 
-Un blanc cassé, un beige chaud ou un gris clair le mettent en valeur. Un mur vert foncé ou terracotta crée une ambiance plus intense, très cosy.
+Un passage d'aspirateur chaque semaine, une brosse douce pour le velours et un détachant textile en tamponnant sur une tache fraîche suffisent.

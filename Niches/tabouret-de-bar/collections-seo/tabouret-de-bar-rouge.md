@@ -1,64 +1,72 @@
 ---
-seo_titre: "Tabouret de bar rouge ou bordeaux | Le Tabouret de Bar"
-seo_description: "Osez le tabouret de bar rouge : simili rouge matelassé sur pied chromé, bordeaux en velours capitonné ou sur pied doré, réglables en hauteur."
-intro: "Le **tabouret de bar rouge** donne du caractère à l'îlot, entre **diner américain** et bistrot parisien. Simili rouge matelassé sur pied chromé, bordeaux en velours ou sur pied doré : un rouge vif ou profond, réglable."
+seo_titre: "Tabouret de bar rouge et bordeaux | Le Tabouret de Bar"
+seo_description: "Osez la couleur avec un tabouret de bar rouge : simili rouge matelassé sur pied chromé, bordeaux sur pied doré ou velours bordeaux capitonné."
+intro: "Le **tabouret de bar rouge** donne du caractère à l'îlot dès qu'on entre dans la pièce. Simili rouge matelassé sur pied chromé, **bordeaux** sur pied doré ou velours capitonné : tous réglables en hauteur."
 bouton: "Tout savoir sur le tabouret de bar rouge"
 ---
 
-## Le tabouret de bar rouge, une touche rétro et pop
+## Le tabouret de bar rouge, l'esprit diner des années 50
 
-Le rouge au comptoir, c'est l'image du diner américain des **années 50** : banquettes en **skaï**, tabourets ronds sur pied chromé, sol en damier noir et blanc. Un tabouret de bar rouge en garde l'énergie pop et rétro, sans obliger à tout décorer en vintage : sur un îlot sobre, il suffit à réveiller la pièce. Notre simili cuir rouge matelassé, pied chromé et repose-pieds assorti, en est l'héritier direct.
+Le tabouret rouge sur pied chromé est né dans les **diners américains** des **années 50** : comptoirs en inox, banquettes en skaï, juke-box au fond de la salle. Il en garde l'énergie rétro et pop. Aujourd'hui, il s'invite dans des cuisines bien plus sobres, où il joue le rôle de la touche de couleur qui fait sourire. Le bordeaux, lui, raconte une autre histoire, plus feutrée.
 
-## Les modèles de tabouret de bar rouge
+## Rouge vif ou bordeaux : choisir la nuance d'un tabouret de bar rouge
 
-Le rouge se décline du vif au profond, et chaque nuance appelle sa matière. Tous nos modèles rouges se règlent en hauteur par vérin à gaz, pour servir un îlot comme un bar. Le rouge vif réveille une cuisine blanche, le bordeaux réchauffe une cuisine en bois ou une cuisine sombre.
+Le même mot couvre deux humeurs : l'éclat du rouge vif, la profondeur du lie-de-vin.
 
-### Tabouret de bar rouge vif
+### Le tabouret de bar rouge vif
 
-Le simili **rouge matelassé**, sur pied chromé, se règle de 63 à 83 cm pour un plan de 90 à 110 cm.
+Il attire l'œil et réveille une cuisine blanche ou grise.
 
-### Tabouret de bar rouge profond
+#### Tabouret de bar rouge matelassé
 
-Le bordeaux habille nos modèles les plus habillés, en velours comme en simili. Il se marie au bois foncé, au laiton et aux cuisines sombres.
+Un simili rouge **matelassé en losanges** sur une mousse haute densité, un dossier enveloppant, un pied rond chromé de 38,5 cm : il se règle de 63 à 83 cm et annonce 150 kg, selon le fabricant.
 
-#### Tabouret de bar rouge bordeaux en velours capitonné
+### Le tabouret de bar rouge bordeaux
 
-Sur pied noir, il se règle de 59,5 à 81 cm et prend des reflets de vin selon la lumière.
+Le bordeaux, tirant sur le **lie-de-vin**, apporte une élégance plus adulte.
 
-#### Tabouret de bar rouge bordeaux sur pied doré
+#### Tabouret de bar rouge bordeaux en simili
 
-En simili, avec un **pied doré**, il apporte une touche Art déco à une cuisine sobre.
+Un dossier enveloppant de 49,7 cm, un socle rond doré de 45 cm et un anneau doré : réglable pour un plan de 85 à 110 cm.
 
-## Tabouret de bar rouge vif ou bordeaux ?
+#### Tabouret de bar rouge bordeaux en velours
 
-Le **rouge cerise** est vif, joyeux, très graphique sur une cuisine blanche. Le **bordeaux**, plus sombre, tire vers le **lie-de-vin** et apporte une chaleur feutrée, presque de salon, surtout en velours. Méfiez-vous des photos : une teinte vendue comme rouge se révèle souvent lie-de-vin une fois livrée. Nos fiches nomment la couleur telle qu'elle est : rouge pour le simili matelassé, bordeaux pour le velours capitonné et pour le simili sur pied doré.
+Un velours capitonné en carrés, un pied rond noir, une assise réglable de 59,5 à 81 cm.
 
-## Quelle couleur associer à un tabouret de bar rouge dans une cuisine ?
+## Avec quoi associer un tabouret de bar rouge ?
 
-Le blanc d'abord, qui laisse le rouge parler seul. Le noir et le chrome ensuite, pour un esprit bistrot ou vintage. Le bois naturel adoucit un bordeaux, le gris béton calme un rouge vif. Évitez seulement de multiplier les couleurs vives : un seul accent rouge par pièce suffit à donner le ton.
+Le rouge a besoin de calme autour de lui. Une **cuisine blanche** le met en scène sans concurrence ; le noir et l'inox renforcent l'esprit rétro, surtout avec un pied **chromé**. Le bordeaux préfère le bois foncé, le gris anthracite et le laiton, qui soulignent sa profondeur. Le vert sauge, sa couleur complémentaire, l'apaise en douceur.
 
-Pour une teinte plus douce, voyez nos [tabourets de bar beiges](/collections/tabouret-de-bar-beige).
+## Un tabouret de bar rouge, est-ce trop ?
+
+C'est la crainte la plus fréquente avant d'oser. La règle est simple : une seule **couleur vive** par pièce, et un ou deux rappels discrets. Un torchon, une cocotte en fonte ou un vase suffisent ; au-delà, l'œil ne sait plus où se poser. Si le rouge vif vous intimide, le bordeaux offre la couleur sans le **choc visuel**.
+
+## Le tabouret de bar rouge traverse-t-il les années ?
+
+Le rouge vif est une couleur de mode : il revient régulièrement, mais il marque son époque. Le bordeaux est plus **intemporel**, comme le cuir des clubs anglais. Dans les deux cas, éloignez le tabouret du **plein soleil** : les rouges sont parmi les teintes qui pâlissent le plus vite derrière une baie vitrée.
+
+Pour une teinte plus douce, voyez nos [tabourets de bar beiges](/collections/tabouret-de-bar-beige) ; pour la matière, nos [tabourets de bar en cuir](/collections/tabouret-de-bar-cuir).
 
 <!-- faq -->
 
 ## Vos questions sur le tabouret de bar rouge
 
-### Un tabouret de bar rouge convient-il à une petite cuisine ?
+### Un tabouret de bar rouge va-t-il avec une cuisine en bois ?
 
-Oui, comme point de couleur unique : il attire l'œil et fait oublier la taille de la pièce. Gardez le reste sobre pour ne pas la charger.
+Oui, surtout le bordeaux sur un bois moyen ou foncé. Le rouge vif sur un bois très orangé peut **jurer** : glissez du blanc entre les deux.
 
-### Un tabouret de bar rouge va-t-il avec du bois ?
+### Rouge vif ou bordeaux : quel tabouret de bar rouge pour une cuisine ouverte ?
 
-Très bien : le bois naturel adoucit le rouge vif et prolonge la chaleur du bordeaux. C'est l'accord des bistrots et des cuisines de campagne.
+Le bordeaux, qui se voit depuis le salon sans l'écraser. Le rouge vif convient mieux à une cuisine fermée, où il crée la **surprise**.
 
-### Un tabouret de bar rouge se décolore-t-il ?
+### Un tabouret de bar rouge convient-il à un restaurant ?
 
-Le rouge est l'une des couleurs les plus sensibles aux UV. Gardez-le à l'abri du plein soleil derrière une baie vitrée pour qu'il reste éclatant.
+Le simili s'essuie entre deux services et notre modèle matelassé annonce 150 kg. Le rouge signale aussi le comptoir depuis l'entrée.
 
-### Un tabouret de bar rouge convient-il à une cuisine noire ?
+### Quelle couleur de murs avec un tabouret de bar rouge ?
 
-Oui, le contraste est fort et très graphique : rouge et noir, l'accord des bars des années 50. Un pied chromé ou doré éclaire l'ensemble.
+Le blanc, le gris clair, le **vert sauge** ou un bleu très pâle. Évitez l'orange et le rose vif, qui se battent avec le rouge.
 
-### Faut-il uniquement des tabourets de bar rouges autour de l'îlot ?
+### Combien de tabourets de bar rouges autour d'un îlot ?
 
-Pas forcément : deux tabourets rouges et deux neutres créent un rythme original. Mais des tabourets tous rouges, alignés, donnent l'effet comptoir de diner le plus réussi.
+Autant que de places, en gardant la même teinte. Mélanger rouge et bordeaux sur un même îlot donne l'impression d'une erreur de commande.

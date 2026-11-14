@@ -1,64 +1,68 @@
 ---
 seo_titre: "Tabouret de bar gris, clair ou foncé | Le Tabouret de Bar"
-seo_description: "Misez sur un tabouret de bar gris facile à associer : effet lin gris clair, velours gris foncé ou ardoise, simili gris chromé, résine pour dehors."
-intro: "Le **tabouret de bar gris** est le plus **facile à associer** : il va avec le blanc, le bois, le béton ou le noir. Effet lin gris clair, velours gris foncé ou ardoise, simili gris sur pied chromé, résine pour la terrasse."
+seo_description: "Choisissez un tabouret de bar gris facile à associer : effet lin gris clair, velours gris foncé ou ardoise, simili gris à accoudoirs, résine grise."
+intro: "Le **tabouret de bar gris** s'entend avec toutes les cuisines, du blanc au bois. Effet lin **gris clair**, velours gris foncé ou ardoise, simili gris à accoudoirs, résine grise pour la terrasse."
 bouton: "Tout savoir sur le tabouret de bar gris"
 ---
 
-## Quel tabouret de bar gris pour quelle cuisine ?
+## Le tabouret de bar gris, le neutre qui ne lasse pas
 
-Le gris est le **neutre** par excellence, mais toutes ses nuances ne se valent pas. Le gris clair et le **gris perle** prolongent une cuisine blanche sans la durcir ; le gris foncé pose un contraste élégant sur une cuisine bois ou un plan en **béton ciré**. Discret, intemporel, le tabouret de bar gris laisse la vedette au plan de travail et aux luminaires.
+Le gris ne prend jamais le dessus. Couleur **neutre** par excellence, il laisse parler le plan de travail, les façades ou le sol, et accepte qu'on change la déco autour de lui. C'est aussi la teinte la plus **facile à associer** : chaud ou froid, clair ou foncé, il trouve toujours un écho dans la pièce. Discret, intemporel, il convient à ceux qui veulent des tabourets pour dix ans.
 
-## Les modèles de tabouret de bar gris
+## Gris perle ou gris anthracite : choisir son tabouret de bar gris
 
-Le gris se décline du plus clair au plus foncé, et de la cuisine à la terrasse. La nuance et la matière changent tout, du plus lumineux au plus feutré. Le gris clair agrandit une petite cuisine, le gris foncé structure une grande pièce ouverte ; une cuisine exposée au nord appelle un gris chaud, une cuisine baignée de soleil supporte un gris plus froid.
+Un gris clair éclaire, un gris foncé structure.
 
-### Tabouret de bar gris clair
+### Le tabouret de bar gris clair
 
-Lumineux et doux, il prolonge une cuisine blanche sans la durcir. Il se marie aussi au bois blond, au lin et aux carreaux de ciment.
+Le **gris perle** et le gris clair adoucissent une cuisine sans la refroidir.
 
 #### Tabouret de bar gris clair effet lin
 
-Réglable de 62 à 84 cm, son tissu **effet lin** apporte une note naturelle.
+Un tissu **effet lin** gris clair, un socle rond chromé de 39 cm : il se règle de 62 à 84 cm et annonce 150 kg, selon le fabricant.
 
-#### Tabouret de bar gris en simili chromé
+#### Tabouret de bar gris sur pieds en hêtre
 
-Le simili gris sur pied chromé, à accoudoirs, se règle de 55 à 76 cm et s'essuie d'un geste.
+Un tissu aspect lin gris, un dossier enveloppant à accoudoirs, un coussin épais et des pieds en hêtre massif : à 80 cm, pour un bar haut.
 
-### Tabouret de bar gris foncé
+### Le tabouret de bar gris foncé
 
-Velours **gris ardoise** pivotant ou gris foncé à accoudoirs, tissu gris sur pieds en bois à 80 cm : le gris foncé habille nos modèles les plus confortables.
+Le **gris anthracite** et le **gris ardoise** donnent du poids à l'îlot : velours gris foncé aux accoudoirs en métal noir, de 63 à 84 cm ; velours gris ardoise matelassé et pivotant, de 53 à 73 cm ; simili gris aux accoudoirs chromés, de 55 à 76 cm.
 
-## Tabouret de bar gris ou anthracite : quelle différence ?
+## Un tabouret de bar gris en cuisine blanche ou en bois
 
-Le **gris anthracite** est un gris très foncé, presque noir, qui tire son nom du charbon. Il garde la profondeur du noir avec plus de douceur, et marque moins la poussière. Le gris moyen, lui, reste lumineux. Dans une cuisine, l'anthracite s'accorde au métal noir et au béton ciré ; le gris clair, au bois blond, au blanc et aux matières naturelles.
+Dans une **cuisine blanche**, un gris clair crée un ensemble doux et lumineux ; un gris foncé dessine l'îlot avec plus de netteté. Dans une **cuisine bois**, le gris rafraîchit les tons chauds et évite l'effet chalet. Dans les deux cas, reprenez la nuance du tabouret dans un détail : une suspension, un plan en pierre.
 
-## Un tabouret de bar gris est-il salissant ?
+## Un tabouret de bar gris pour la terrasse
 
-Moins que le blanc et le noir. Le gris moyen cache la poussière, les miettes et les petites taches mieux que toute autre teinte, surtout sur un **tissu chiné**, qui mêle deux tons. Le simili gris s'essuie d'un coup d'éponge ; le velours se brosse. C'est la couleur raisonnable d'une cuisine de famille.
+Notre modèle d'extérieur est taillé dans une **résine HDPE** grise, **aspect bois**, inspirée du fauteuil Adirondack. Son assise inclinée, ses accoudoirs larges et ses 18,5 kg le rendent stable au vent. Il annonce 150 kg, selon le fabricant, et se lave au jet d'eau.
 
-Pour une couleur plus profonde, voyez nos [tabourets de bar bleus](/collections/tabouret-de-bar-bleu).
+## Le tabouret de bar gris et le béton ciré
+
+Gris sur gris, le risque est la monotonie. Devant un îlot en **béton ciré**, jouez la différence de matière plutôt que de couleur : un **tissu chiné**, un velours, un simili matelassé. La texture crée des ombres, et l'œil distingue le tabouret du plan sans qu'une couleur vive soit nécessaire.
+
+Pour une couleur plus profonde, voyez nos [tabourets de bar bleus](/collections/tabouret-de-bar-bleu) ; pour le toucher, nos [tabourets de bar en tissu](/collections/tabouret-de-bar-tissu).
 
 <!-- faq -->
 
 ## Vos questions sur le tabouret de bar gris
 
-### Un tabouret de bar gris va-t-il avec une cuisine grise ?
-
-Oui, en jouant l'écart : un gris clair devant des façades foncées, ou l'inverse. Deux gris identiques se confondent et effacent l'îlot.
-
-### Un tabouret de bar gris convient-il à un style industriel ?
-
-Très bien, en gris foncé ou anthracite, avec du métal noir et du béton ciré. Le gris rappelle l'acier et la pierre des ateliers.
-
-### Un tabouret de bar gris existe-t-il pour l'extérieur ?
-
-Oui : notre modèle en résine grise inspiré du fauteuil Adirondack est fait pour la terrasse, avec ses accoudoirs et son dossier à lattes.
-
-### Quel gris de tabouret de bar avec du bois clair ?
-
-Un gris chaud, perle ou taupe, qui s'accorde au blond du bois. Un gris trop froid, bleuté, peut durcir l'ensemble.
-
 ### Un tabouret de bar gris fait-il triste ?
 
-Pas s'il est bien accompagné : une touche de couleur, une plante, un bois chaleureux suffisent. Seul, le gris est neutre ; entouré, il devient élégant.
+Pas s'il est entouré de matières chaudes. Du bois, des plantes ou une touche de **laiton** suffisent à réchauffer un gris, même foncé.
+
+### Gris clair ou gris foncé : quel tabouret de bar gris salit le moins ?
+
+Le gris moyen, et surtout le gris chiné : il cache à la fois la poussière, qui se voit sur le foncé, et les **taches**, qui se voient sur le clair.
+
+### Un tabouret de bar gris va-t-il avec un carrelage gris ?
+
+Oui, à condition de changer de nuance : un tabouret plus clair ou plus foncé que le sol, jamais exactement pareil.
+
+### Le simili d'un tabouret de bar gris s'essuie-t-il facilement ?
+
+D'un coup d'éponge à l'**eau savonneuse**, puis d'un chiffon sec. C'est la matière la plus simple à vivre dans une cuisine familiale.
+
+### Un tabouret de bar gris convient-il à un bureau ?
+
+Très bien : neutre et réglable, il passe d'un îlot de cuisine à un plan de travail d'open space sans détonner.

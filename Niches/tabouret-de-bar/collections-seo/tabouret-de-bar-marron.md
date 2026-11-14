@@ -1,64 +1,68 @@
 ---
-seo_titre: "Tabouret de bar marron, cognac et bois | Le Tabouret de Bar"
-seo_description: "Réchauffez votre îlot avec un tabouret de bar marron : simili cognac capitonné, velours marron pivotant, acacia rond ou pliant effet rotin."
-intro: "Le **tabouret de bar marron** est la couleur la plus **chaleureuse** de la cuisine, celle du bois, du cuir et du café. Simili cognac capitonné, velours marron pivotant, acacia rond ou pliant effet rotin."
+seo_titre: "Tabouret de bar marron et cognac | Le Tabouret de Bar"
+seo_description: "Réchauffez l'îlot avec un tabouret de bar marron : simili cognac capitonné, marron vieilli, velours caramel ou pivotant, acacia ou effet rotin."
+intro: "Le **tabouret de bar marron** réchauffe l'îlot comme un fauteuil de bibliothèque. Simili cognac capitonné, **marron vieilli**, velours caramel ou marron pivotant, acacia rond ou effet rotin pliant."
 bouton: "Tout savoir sur le tabouret de bar marron"
 ---
 
-## Le marron cognac, la teinte phare du tabouret de bar marron
+## Le tabouret de bar marron, la couleur la plus chaleureuse
 
-Le **cognac** est un marron chaud, orangé, celui du **cuir vieilli** d'un fauteuil club ou d'une selle bien patinée. Plus clair, le camel tire vers le beige ; plus foncé, le chocolat vers le noir. C'est la teinte de notre tabouret en simili cuir cognac, capitonné, avec un coussin de 9 cm et quatre pieds en acier : un clin d'œil à l'**esprit bistrot**, sans la fragilité du vrai cuir.
+Le marron est la couleur de la terre, du bois et du cuir. Sur un tabouret de bar, il apporte une ambiance **chaleureuse** que ni le gris ni le noir ne savent créer. Il s'inscrit dans les **tons naturels**, aux côtés du beige, du vert olive et du terracotta. Longtemps jugé sage, il revient en force dans les cuisines qui veulent du caractère sans couleur criarde.
 
-## Les modèles de tabouret de bar marron
+## Cognac, caramel ou chocolat : les marrons d'un tabouret de bar
 
-Le marron se décline du caramel au chocolat, sur des matières très différentes. Le choix dépend de l'ambiance recherchée, rétro, club ou douce. Les teintes cognac et caramel éclairent une cuisine claire, le marron foncé apporte une profondeur de salon à une cuisine ouverte.
+Du plus clair au plus foncé, chaque marron a son style.
 
-### Tabouret de bar marron façon cuir
+### Le tabouret de bar marron façon cuir
 
-Le simili prend des airs de cuir vieilli, sans en avoir la fragilité. Il s'essuie d'un geste et ne craint pas les taches de cuisine.
+Le simili imite les cuirs de club et de bistrot.
 
-#### Tabouret de bar marron vintage surpiqué
+#### Tabouret de bar marron cognac
 
-Réglable de 62 à 83 cm, son **simili marron surpiqué** rappelle les sièges des diners américains.
+Un simili **cognac** capitonné, un dossier de 43 cm de large, quatre pieds en acier : à 66,5 cm d'assise.
 
-#### Tabouret de bar marron cognac capitonné
+#### Tabouret de bar marron vieilli
 
-Fixe à 66,5 cm, il sert un plan de 90 à 95 cm, la hauteur d'un îlot standard.
+Un simili à l'**aspect vieilli**, surpiqué de coutures verticales, sur un pied rond noir de 44,5 cm : de 62 à 83 cm, 136 kg annoncés par le fabricant.
 
-### Tabouret de bar marron en velours
+### Le tabouret de bar marron en velours
 
-Le **velours caramel** surpiqué, réglable de 63 à 85 cm, et le velours marron pivotant à accoudoirs apportent une douceur chaude à l'îlot.
+Le **velours caramel** surpiqué, de 63 à 85 cm, et le velours marron pivotant à accoudoirs, de 53 à 73 cm, adoucissent le marron d'un toucher moelleux.
 
-## Un tabouret de bar marron fait-il daté ?
+## Le tabouret de bar marron en bois ou effet rotin
 
-Plus du tout. Après des années de cuisines blanches et grises, le brun revient comme une valeur refuge : il réchauffe, il apaise, il vieillit bien. Tout tient à la matière : un velours marron, un simili cognac ou un bois d'acacia paraissent actuels, quand un marron terne et uniforme sent les années 90. Associé à des **tons naturels**, lin, rotin, pierre, il signe une cuisine vintage chic plutôt que vieillotte.
+Le marron se trouve aussi dans les matières naturelles. Notre **acacia** rond, annoncé massif par le fabricant, s'assoit à 75 cm et sort sur la terrasse. Notre pliant **effet rotin** marron, sur acier laqué de la même teinte, monte à 80 cm et ne pèse que 2,4 kg.
 
-## Un tabouret de bar marron dans une cuisine en bois foncé ?
+## Un tabouret de bar marron pour un esprit bistrot ou club
 
-Jouez le ton sur ton avec un écart franc. Dans une cuisine en noyer ou en bois foncé, un tabouret marron plus clair, camel ou cognac, se détache ; un velours marron profond, au contraire, fond l'ensemble dans une ambiance feutrée. Ajoutez du blanc, du vert sauge ou du laiton pour éviter l'effet bloc, et laissez la **patine** du bois faire le reste.
+Deux ambiances lui vont à merveille. L'**esprit bistrot** : carreaux de ciment, zinc, ardoise au mur, tabourets marron alignés au comptoir. L'esprit **club** : simili vieilli, noyer, lumière tamisée, comme dans un bar d'hôtel anglais. Choisissez l'un ou l'autre, et laissez le marron faire le reste.
 
-Pour un contraste net, voyez nos [tabourets de bar noirs](/collections/tabouret-de-bar-noir).
+## Avec quelles couleurs associer un tabouret de bar marron ?
+
+Le marron aime le **bleu canard**, son complémentaire chic, et le vert olive, son voisin naturel. Le **crème** et le blanc cassé l'éclairent sans le contrarier. Le noir, enfin, le rend plus graphique. Évitez seulement le gris très froid, qui le fait paraître terne.
+
+Pour le contraste inverse, voyez nos [tabourets de bar noirs](/collections/tabouret-de-bar-noir) ; pour l'aspect cuir, nos [tabourets de bar en cuir](/collections/tabouret-de-bar-cuir).
 
 <!-- faq -->
 
 ## Vos questions sur le tabouret de bar marron
 
-### Un tabouret de bar marron va-t-il avec une cuisine blanche ?
+### Un tabouret de bar marron fait-il vieillot ?
 
-Très bien : le marron réchauffe le blanc et lui donne de la profondeur. Un cognac ou un caramel apportent la chaleur d'un bois sans en être.
+Pas avec des lignes nettes et un piètement fin. C'est la forme, plus que la couleur, qui date un meuble : un marron sur pied noir reste très **contemporain**.
 
-### Un tabouret de bar marron convient-il à un style industriel ?
+### Le simili d'un tabouret de bar marron vieilli s'use-t-il ?
 
-Oui, en simili cognac ou vintage surpiqué, sur un piètement en métal : c'est l'accord du cuir et de l'acier des anciens ateliers.
+Son aspect vieilli est imprimé dès la fabrication : les petites marques du quotidien s'y fondent au lieu de se voir. C'est le simili le plus **indulgent** qui soit.
 
-### Quelle différence entre un tabouret de bar marron et cognac ?
+### Tabouret de bar marron ou noir : lequel choisir ?
 
-Le cognac est un marron orangé, lumineux ; le marron classique, plus sombre, tire vers le chocolat. Le caramel se place entre les deux, plus doux.
+Le marron pour la chaleur et un esprit vintage, le noir pour la netteté et le contraste. Dans une cuisine en bois, le marron se fond mieux.
 
-### Un tabouret de bar marron montre-t-il les taches ?
+### Un tabouret de bar marron va-t-il avec un parquet foncé ?
 
-Peu : sa teinte moyenne cache les miettes et les petites taches. Le simili s'essuie d'un geste, le velours se brosse.
+Oui, s'il est nettement plus clair ou plus foncé que le parquet. Un cognac sur un **chêne fumé** ressort très bien.
 
-### Un tabouret de bar marron peut-il aller dehors ?
+### Quel tabouret de bar marron pour une cuisine blanche ?
 
-Notre tabouret rond en acacia et notre pliant effet rotin marron, oui : ils sont donnés pour l'intérieur et l'extérieur. Les modèles en velours et en simili restent dedans.
+Le cognac ou le caramel, qui réchauffent le blanc sans l'assombrir. Le marron vieilli apporte en plus une touche vintage.

@@ -1,64 +1,72 @@
 ---
-seo_titre: "Tabouret de bar vert en velours | Le Tabouret de Bar"
-seo_description: "Faites entrer la nature avec un tabouret de bar vert : velours vert bouteille pivotant, velours à dossier pétale ou tissu vert sapin à coussins."
-intro: "Le **tabouret de bar vert** est la couleur la plus **apaisante** de la cuisine, celle qui rappelle le jardin. Velours vert bouteille, dossier pétale en velours vert foncé, tissu vert sapin à coussins : le vert en profondeur."
+seo_titre: "Tabouret de bar vert velours ou tissu | Le Tabouret de Bar"
+seo_description: "Faites entrer la nature avec un tabouret de bar vert : velours vert bouteille pivotant, dossier pétale, pied chromé ou tissu vert sapin à coussins."
+intro: "Le **tabouret de bar vert** apporte à la cuisine le calme d'un jardin. Velours vert bouteille pivotant, **dossier pétale**, velours sur pied chromé ou tissu vert sapin à coussins, de 61 à 85 cm."
 bouton: "Tout savoir sur le tabouret de bar vert"
 ---
 
-## Le tabouret de bar vert, une touche végétale
+## Le tabouret de bar vert, une couleur qui apaise
 
-Le vert repose l'œil : c'est la couleur de la nature, celle qui fait entrer un peu de **végétal** dans une pièce sans plante. Un tabouret de bar vert donne du caractère à un îlot blanc ou gris, et s'accorde naturellement au bois. Les verts profonds, bouteille, sapin ou émeraude, sont les plus élégants sur un tabouret ; le **vert anis**, plus acide, se réserve aux cuisines franchement pop.
+Le vert est la couleur de ce qui pousse. Dans une cuisine, il crée une ambiance **apaisante**, celle d'un jardin aperçu par la fenêtre. C'est aussi la couleur la plus facile à vivre parmi les teintes franches : elle s'accorde au bois, à la pierre, au blanc, aux plantes. Un tabouret de bar vert apporte cette note **végétale** sans transformer la pièce en jungle.
 
-## Les modèles de tabouret de bar vert
+## Du vert d'eau au vert bouteille : les nuances du tabouret de bar vert
 
-Nos tabourets verts jouent surtout les tons profonds, bouteille, sapin ou vert foncé. Ils se distinguent par leur dossier, leur piètement et leur réglage. Ces verts sourds traversent les modes et s'accordent aussi bien au bois qu'au blanc ou au noir mat.
+Les verts pâles, **vert d'eau**, vert anis ou vert sauge, éclairent une petite cuisine et adoucissent les angles. Les verts moyens, olive et kaki, tirent vers le brun et se marient au bois brut. Les verts profonds, émeraude, sapin ou **vert bouteille**, donnent du caractère et de la profondeur. Nos tabourets jouent cette dernière carte, la plus élégante sur un velours.
 
-### Tabouret de bar vert réglable
+## Pivotant, fixe ou réglable : quel tabouret de bar vert ?
 
-Le vérin à gaz règle la hauteur pour chacun ; certains pivotent en plus. On s'installe à l'îlot comme au bar, chacun à la hauteur qui lui convient.
+Quatre modèles, quatre façons de s'asseoir.
 
-#### Tabouret de bar vert à coque matelassée
+### Le tabouret de bar vert en velours
 
-La coque vert bouteille matelassée en losanges pivote et se règle de 61 à 82 cm.
+Le velours donne au vert ses reflets.
+
+#### Tabouret de bar vert pivotant
+
+Une coque **matelassée en losanges**, une rotation à 360°, un vérin de classe 2 : de 61 à 82 cm, sur un socle rond de 39 cm. Il annonce 150 kg, selon le fabricant.
+
+#### Tabouret de bar vert à dossier pétale
+
+Un velours vert foncé surpiqué en pétales, une assise ronde en **mousse haute densité** de 9,5 cm, des patins réglables : fixe à 70,5 cm.
 
 #### Tabouret de bar vert sur pied chromé
 
-Le velours vert sur **pied chromé**, réglable de 61 à 82 cm, marie la couleur à une touche rétro.
+Un dossier enveloppant aux coutures décoratives, un pied chromé : il se règle de 61 à 82 cm.
 
-### Tabouret de bar vert à dossier pétale
+### Le tabouret de bar vert en tissu
 
-Ses **pétales surpiqués** en font la pièce la plus décorative de la collection, à placer devant un plan de 95 à 100 cm.
+Un tissu vert sapin, une assise à double coussin et un **coussin lombaire** au creux du dos : de 63 à 85 cm.
 
-## Tabouret de bar vert : velours ou tissu ?
+## Tabouret de bar vert, bois et laiton
 
-Le **velours** donne au vert sa plus belle profondeur : il accroche la lumière et révèle des nuances différentes selon l'angle. C'est le choix de la plupart de nos modèles verts, dont le dossier pétale en velours vert foncé, fixe à 70,5 cm d'assise. Le tissu, plus mat, donne un vert plus calme : notre modèle vert sapin à double coussin, réglable de 63 à 85 cm, en est l'exemple.
+Le vert profond appelle deux compagnons. Le bois d'abord : un plan en **chêne clair** ou des étagères en noyer prolongent l'esprit nature. Le **laiton** ensuite : une suspension, une robinetterie ou des poignées dorées font briller le velours. Une touche de terracotta, sur un pot ou un torchon, complète le trio.
 
-## Avec quoi marier un tabouret de bar vert sauge ?
+## Où placer un tabouret de bar vert dans la cuisine ?
 
-Le **vert sauge**, grisé et doux, aime les teintes naturelles : blanc cassé, lin, bois clair, terracotta. Une touche de **laiton** sur une poignée ou une suspension le réchauffe. Le vert olive et le kaki, plus bruns, s'accordent avec le noyer et le cuir cognac ; le vert d'eau, plus froid, avec le blanc pur et le gris perle.
+Face à une **fenêtre** sur jardin, il prolonge le paysage à l'intérieur. Près de quelques **plantes**, il compose un coin vert cohérent. Dans une cuisine blanche, il devient la couleur principale de la pièce. Évitez seulement de le poser devant un îlot du même vert : il s'y fondrait.
 
-Pour une teinte plus neutre, voyez nos [tabourets de bar gris](/collections/tabouret-de-bar-gris).
+Pour un neutre facile, voyez nos [tabourets de bar gris](/collections/tabouret-de-bar-gris) ; pour les chaises, nos [chaises de bar vertes](/collections/chaise-de-bar-verte).
 
 <!-- faq -->
 
 ## Vos questions sur le tabouret de bar vert
 
-### Un tabouret de bar vert va-t-il avec une cuisine blanche ?
+### Un tabouret de bar vert va-t-il avec une cuisine en bois foncé ?
 
-C'est l'accord le plus simple : le blanc met le vert en valeur et le vert réchauffe le blanc. Une touche de bois ou de laiton complète l'ensemble.
+Très bien, surtout en vert bouteille ou sapin : les deux viennent de la forêt. Ajoutez une **lumière chaude** pour éviter que l'ensemble ne s'assombrisse.
 
-### Un tabouret de bar vert convient-il à une cuisine noire ?
+### Quel tabouret de bar vert pour une petite cuisine ?
 
-Oui, avec un vert profond : bouteille ou sapin sur du noir mat, l'effet est élégant et feutré. Un pied chromé ou doré éclaire le tout.
+Un modèle sans accoudoirs, au vert profond mais à la silhouette fine. Deux tabourets verts suffisent à colorer une **petite cuisine** sans l'alourdir.
 
-### Un tabouret de bar vert en velours s'entretient-il facilement ?
+### Un tabouret de bar vert pivotant est-il stable ?
 
-Oui : un brossage dans le sens du poil chaque semaine, et un chiffon humide sur une tache. Les verts profonds cachent bien les petites marques.
+Son socle rond de 39 cm et son anneau antidérapant le tiennent au sol pendant que l'assise tourne. Il annonce **150 kg**, selon le fabricant.
 
-### Quel vert de tabouret de bar pour une cuisine moderne ?
+### Peut-on mélanger un tabouret de bar vert et des chaises en bois ?
 
-Un vert profond et uni, bouteille ou sapin, sur un piètement noir ou chromé. Les verts acidulés conviennent mieux à une cuisine pop ou rétro.
+Oui, c'est même un accord naturel. Reprenez le vert dans un détail près de la table pour relier les deux espaces.
 
-### Un tabouret de bar vert donne-t-il un style rétro ?
+### Tabouret de bar vert et carrelage blanc : quel accord ?
 
-Sur pied chromé, oui : il évoque les cafés des années 60. Sur pieds noirs ou dorés, il paraît au contraire très contemporain.
+Un accord frais et lumineux. Avec un carrelage blanc à motifs ou des zelliges, le vert prend un air méditerranéen.

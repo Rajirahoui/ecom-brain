@@ -1,64 +1,68 @@
 ---
-seo_titre: "Tabouret de bar bleu, velours et doré | Le Tabouret de Bar"
-seo_description: "Apportez de la profondeur avec un tabouret de bar bleu : velours bleu à dossier haut ou tressé sur pied doré, bleu canard, simili bleu pliant."
-intro: "Le **tabouret de bar bleu** apporte à la cuisine la **profondeur** d'un ciel du soir. Velours bleu à dossier haut ou tressé sur pied doré, bleu canard, simili bleu pliant : du bleu intense au bleu plus doux."
+seo_titre: "Tabouret de bar bleu velours ou simili | Le Tabouret de Bar"
+seo_description: "Apportez de la profondeur avec un tabouret de bar bleu : velours bleu tressé sur pied doré, dossier haut, bleu canard ou simili bleu pliant."
+intro: "Le **tabouret de bar bleu** donne de la profondeur à l'îlot, comme un ciel du soir. Velours tressé sur **pied doré**, dossier haut, bleu canard tissé ou en velours, simili bleu pliant : de 56 à 85 cm."
 bouton: "Tout savoir sur le tabouret de bar bleu"
 ---
 
-## Quel bleu pour un tabouret de bar ?
+## Le tabouret de bar bleu, la profondeur dans la cuisine
 
-Le bleu se décline du plus clair au plus sombre. Le **bleu ciel** et le turquoise évoquent le bord de mer et conviennent aux cuisines lumineuses ; le **bleu marine** et le bleu nuit, profonds, donnent une élégance de salon ; le **bleu pétrole**, mêlé de vert, fait le lien entre les deux. Sur un tabouret de bar, les bleus profonds en velours sont les plus chics : notre modèle à dossier tressé sur pied doré, réglable de 56 à 77 cm par manette, en est l'exemple.
+Le bleu recule à l'œil : il agrandit l'espace et apaise. Sur un tabouret de bar, il apporte une **profondeur** qu'aucune couleur chaude ne donne, celle de la mer ou d'un ciel du soir. Bleu nuit, marine ou pétrole, il installe une **élégance** tranquille ; bleu ciel ou turquoise, il rafraîchit une cuisine baignée de soleil.
 
-## Les modèles de tabouret de bar bleu
+## Bleu nuit, bleu roi ou bleu canard : les tabourets de bar bleus
 
-Nos tabourets bleus vont du bleu franc au bleu canard, en passant par le velours et le simili. Presque tous se règlent en hauteur, pour s'adapter à l'îlot comme au bar. Le velours domine, pour sa profondeur ; le simili et le tissu prennent le relais quand l'îlot sert aussi aux goûters des enfants.
+Nos bleus vont du profond au vert-bleu, avec ou sans accoudoirs.
 
-### Tabouret de bar bleu en velours
+### Le tabouret de bar bleu en velours
 
-Le velours donne au bleu sa plus belle profondeur, changeante selon la lumière.
-
-#### Tabouret de bar bleu à dossier haut
-
-Le velours bleu au **dossier haut**, réglable de 64 à 85 cm, tient le dos jusqu'aux omoplates.
+Le velours rend le bleu plus dense, presque **bleu nuit** à contre-jour.
 
 #### Tabouret de bar bleu au dossier tressé
 
-Des bandes de velours bleu tressées sur un cadre doré, réglables par manette : la version la plus habillée.
+Des bandes de velours bleu tressées sur un **cadre doré**, un socle doré : il se règle par manette de 56 à 77 cm.
 
-### Tabouret de bar bleu pratique
+#### Tabouret de bar bleu à dossier haut
 
-Le **simili cuir bleu** pliant à dossier ovale, vendu par quatre, et le tissu bleu canard à accoudoirs, réglable, conviennent aux cuisines de famille.
+Un **dossier haut** de 37 cm, une assise de 50 × 40 cm et un socle rond de 41 cm : de 64 à 85 cm, 150 kg annoncés par le fabricant.
 
-## Tabouret de bar bleu marine ou bleu nuit : quelle différence ?
+### Le tabouret de bar bleu en tissu ou en simili
 
-Le bleu marine doit son nom aux uniformes des marins : un bleu foncé franc, presque noir sous un faible éclairage. Le bleu nuit, plus profond encore, tire vers le violet et le noir. Les deux se marient au blanc, au bois clair et au doré ; le marine reste plus classique, le bleu nuit plus mystérieux.
+Le bleu canard se décline en tissu capitonné à accoudoirs, de 58 à 83 cm, ou en velours surpiqué, de 60 à 82 cm. Le **simili bleu**, sur tubes de métal blanc, se replie et se vend par quatre.
 
-## Un tabouret de bar bleu avec du bois : quel accord ?
+## Tabouret de bar bleu et laiton doré, l'accord chic
 
-Le bleu et le **bois clair** forment un duo très réussi : le chêne et le hêtre réchauffent le bleu sans l'éteindre. Le noyer, plus foncé, appelle un bleu soutenu, marine ou canard. Ajoutez une touche de **laiton doré** sur une suspension ou un pied, et une cuisine blanche autour : l'ensemble respire.
+Le bleu profond et le **laiton doré** forment l'un des duos les plus élégants de la décoration. Le doré réchauffe le bleu, le bleu fait briller le doré. Notre modèle tressé repose déjà sur un pied doré ; ailleurs, une suspension ou des poignées en laiton font le lien. Un plan en **bois clair** adoucit encore l'ensemble.
 
-Pour un bleu plus rare, voyez nos [tabourets de bar bleu canard](/collections/tabouret-de-bar-bleu-canard).
+## Un tabouret de bar bleu dans une cuisine blanche
+
+C'est l'image du **bord de mer** : murs blancs, bleu profond, bois flotté. Dans une **cuisine blanche**, le bleu dessine l'îlot sans le durcir, là où le noir trancherait. Il supporte aussi une crédence en zellige blanc ou un carrelage à motifs bleus.
+
+## Composer les couleurs autour d'un tabouret de bar bleu
+
+Le bleu a un complémentaire, l'orange : un pot en **terracotta**, un torchon rouille ou un plan en bois roux créent un contraste vivant. Le **jaune moutarde**, plus audacieux, donne un air rétro. Pour rester sobre, associez-le au gris clair, au blanc cassé et au bois.
+
+Pour la teinte la plus tendance, voyez nos [tabourets de bar bleu canard](/collections/tabouret-de-bar-bleu-canard) ; pour le toucher, nos [tabourets de bar en velours](/collections/tabouret-de-bar-velours).
 
 <!-- faq -->
 
 ## Vos questions sur le tabouret de bar bleu
 
-### Un tabouret de bar bleu va-t-il avec une cuisine blanche ?
+### Un tabouret de bar bleu marine assombrit-il la cuisine ?
 
-C'est l'accord le plus frais : le blanc fait ressortir le bleu, comme dans une maison de bord de mer. Ajoutez du bois clair pour réchauffer l'ensemble.
+Pas si la pièce est claire : il structure l'îlot sans l'alourdir. Dans une cuisine sombre, préférez un bleu plus vif ou un piètement doré, qui **renvoie la lumière**.
 
-### Un tabouret de bar bleu va-t-il avec une cuisine grise ?
+### Quel bleu de tabouret de bar bleu avec une cuisine en bois ?
 
-Oui : le gris neutre met le bleu en valeur. Un bleu profond sur un gris clair donne un ensemble élégant et calme.
+Un bleu profond sur un bois clair, un bleu canard sur un **bois foncé**. Évitez le bleu ciel sur un bois orangé.
 
-### Un tabouret de bar bleu marine fait-il classique ?
+### Le velours d'un tabouret de bar bleu change-t-il de couleur selon la lumière ?
 
-Un peu, et c'est sa force : le marine rappelle les uniformes et le bord de mer. Sur un pied doré ou noir, il devient au contraire très actuel.
+Oui : selon le sens du poil et l'angle de la lumière, il paraît plus clair ou plus foncé. Ces **reflets** font son charme.
 
-### Un tabouret de bar bleu en velours se tache-t-il ?
+### Un tabouret de bar bleu va-t-il avec un carrelage à motifs ?
 
-Moins qu'un bleu clair : les bleus profonds masquent les petites marques. Épongez sans frotter, puis brossez une fois sec.
+Oui, si le bleu du tabouret reprend une couleur du motif. Le sol parle, le tabouret répond.
 
-### Un tabouret de bar bleu se marie-t-il avec du laiton ?
+### Tabouret de bar bleu : pied doré ou pied noir ?
 
-Parfaitement : le duo bleu et laiton est l'un des plus élégants. Notre velours bleu au dossier tressé sur cadre doré en est l'exemple.
+Le pied doré pour l'élégance et un esprit Art déco, le pied noir pour une allure plus graphique et contemporaine.

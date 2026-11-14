@@ -1,64 +1,68 @@
 ---
-seo_titre: "Tabouret de bar beige, lin et rotin | Le Tabouret de Bar"
-seo_description: "Adoptez un tabouret de bar beige : tissu à dossier coquille réglable, bois clair et lin, cannage ou rotin tressé, pour une cuisine douce et claire."
-intro: "Le **tabouret de bar beige** apporte la **douceur** des matières naturelles sans attirer tous les regards. Tissu à dossier coquille, bois clair et lin, cannage ou rotin tressé : des tons chauds qui vont partout."
+seo_titre: "Tabouret de bar beige aux tons naturels | Le Tabouret de Bar"
+seo_description: "Adoucissez la cuisine avec un tabouret de bar beige : tissu à dossier coquille, lin et bois clair, rotin naturel, cannage ou velours, de 63 à 85 cm."
+intro: "Le **tabouret de bar beige** fait le lien entre le bois, la pierre et le blanc, sans jamais crier. Tissu à dossier coquille, lin sur bois clair, rotin naturel ou cannage : des **tons naturels** qui apaisent l'îlot."
 bouton: "Tout savoir sur le tabouret de bar beige"
 ---
 
-## Le beige d'un tabouret de bar est-il une couleur chaude ou froide ?
+## Le tabouret de bar beige, la couleur qui relie tout
 
-Chaude, le plus souvent. Le beige naît d'un blanc réchauffé de jaune et de brun : sable, **écru**, crème, il évoque le lin brut et la pierre claire. Un **taupe**, mêlé de gris, le refroidit un peu. C'est ce qui rend un tabouret de bar beige si facile à vivre : il réchauffe une cuisine blanche sans la colorer, et calme une cuisine en bois foncé. Les **tons naturels** de nos modèles, tissu beige, lin, rotin et cannage, vont dans ce sens.
+Le beige est un trait d'union. Entre un plan en bois et des façades blanches, entre un sol en pierre et des murs clairs, il fait le lien sans prendre la parole. Sa famille est large : l'**écru** des fibres brutes, le crème plus jaune, le sable plus gris, le **taupe** qui tire vers le brun. Chacune adoucit la cuisine à sa manière.
 
-## Les modèles de tabouret de bar beige
+## Tissu, lin ou fibres : les matières d'un tabouret de bar beige
 
-Le beige se décline en matières très différentes, de la fibre végétale au velours. Chacune donne au beige une température différente, plus ou moins chaude. Toutes s'accordent au bois et à la lumière naturelle.
+Le beige change de caractère selon la matière qui le porte.
 
-### Tabouret de bar beige en fibres naturelles
+### Le tabouret de bar beige rembourré
 
-Rotin tressé, cannage, bois clair et lin : le beige y est naturel, celui de la matière elle-même.
+Il mise sur le moelleux, pour les repas qui s'étirent.
 
-#### Tabouret de bar beige en rotin tressé
+#### Tabouret de bar beige à dossier coquille
 
-Sur pieds en acier noir, à 66 cm, il garde la teinte miel de la fibre.
+Un tissu beige sur mousse, un **dossier coquille** de 45 cm de large, un socle rond en métal noir : il se règle de 63 à 85 cm et annonce 120 kg, selon le fabricant.
 
-#### Tabouret de bar beige au dossier en cannage
+#### Tabouret de bar beige en velours
 
-Sur cadre teinte noyer, à 66 cm, le cannage dessine un motif léger et ajouré.
+Un velours à demi-accoudoirs, à 65 cm, vendu par quatre avec deux terracotta et un gris foncé.
 
-### Tabouret de bar beige en tissu
+### Le tabouret de bar beige en fibres naturelles
 
-Le **dossier coquille** en tissu beige se règle de 63 à 85 cm ; le **velours à accoudoirs** existe aussi en beige, à 65 cm d'assise.
+Le **lin beige** rembourré sur un cadre teinte chêne clair, sous un dossier tressé, à 67 cm. Le **rotin tressé** en chevrons sur acier noir, à 66 cm. Le cannage sur bois teinte noyer, avec une assise en simili beige, à 66 cm.
 
-## Tabouret de bar crème ou beige : quelle différence ?
+## Pied noir ou pied doré sous un tabouret de bar beige ?
 
-Le crème est un blanc à peine teinté de jaune, plus lumineux ; le beige, plus soutenu, tire vers le sable. Le premier éclaire, le second ancre. Pour un îlot très clair, un tabouret crème se fond dans le décor ; un beige soutenu le souligne davantage. Les deux se marient au pied noir, pour un contraste net très japandi, ou au **pied doré**, pour une touche plus habillée.
+Le **pied noir** donne au beige une ligne graphique : c'est le parti pris de nos modèles à dossier coquille, en rotin et en velours. Il ancre la couleur claire et évite l'effet trop sage. Le **pied doré** l'habille autrement, plus chic, plus salon. Le bois, enfin, reste dans la famille des tons naturels.
 
-## Quel tabouret de bar beige pour une cuisine blanche ?
+## Beige ou blanc : quel tabouret de bar beige pour une cuisine claire ?
 
-Misez sur la texture plutôt que sur la couleur. Dans une cuisine blanche, une assise beige en **bouclette**, en chenille ou en lin apporte le relief qui manque aux façades lisses. Le rotin et le cannage, beiges par nature, ajoutent une note naturelle. Gardez une teinte de bois proche de celle du plan ou du sol pour un ensemble cohérent.
+Dans une cuisine claire, un tabouret de bar beige réchauffe là où le blanc refroidirait. Le blanc sur blanc crée un ensemble net, presque clinique ; le beige y ajoute une **douceur** immédiate, celle du lin et du bois. Gardez le blanc pour un contraste dans une cuisine sombre, le beige pour une cuisine où l'on veut se sentir **chez soi**.
 
-Pour une couleur plus affirmée, voyez nos [tabourets de bar verts](/collections/tabouret-de-bar-vert).
+## Un tabouret de bar beige au quotidien
+
+Le beige cache la poussière mieux que le noir et les miettes mieux que le blanc. Les taches de **café** se voient, en revanche : traitez-les vite, à l'eau tiède, en tamponnant. Le **simili beige** du modèle canné s'essuie d'un coup d'éponge ; le lin et le tissu se brossent puis se détachent en place.
+
+Pour une note plus vive, voyez nos [tabourets de bar verts](/collections/tabouret-de-bar-vert) ; pour les chaises, nos [chaises de bar beiges](/collections/chaise-de-bar-beige).
 
 <!-- faq -->
 
 ## Vos questions sur le tabouret de bar beige
 
-### Un tabouret de bar beige va-t-il avec un plan noir ?
+### Un tabouret de bar beige fait-il terne ?
 
-Très bien : le beige adoucit le noir et lui apporte de la chaleur. L'accord marche aussi avec un plan en granit sombre ou en céramique anthracite.
+Pas s'il joue sur les textures : lin, rotin, cannage, velours. Une touche de **terracotta** ou de vert sur l'îlot achève de le réveiller.
 
-### Un tabouret de bar beige convient-il à une maison de campagne ?
+### Quelle couleur de cuisine avec un tabouret de bar beige ?
 
-C'est un classique : avec du bois brut, de la pierre et du lin, il prolonge l'esprit campagne sans le figer. Le rotin et le cannage renforcent cette note.
+Presque toutes : le bois, le blanc cassé, le **vert sauge**, le bleu gris, et même le noir, où le beige devient la note claire.
 
-### Quelle couleur de pied pour un tabouret de bar beige ?
+### Le tissu d'un tabouret de bar beige se nettoie-t-il facilement ?
 
-Le noir pour un contraste net, le bois pour un ensemble naturel, le doré pour une touche chic. Le pied décide du style plus que l'assise.
+Un **détachant textile** appliqué en tamponnant, puis un séchage à l'air, suffisent pour la plupart des taches. Aspirez l'assise chaque semaine pour éviter que la poussière ne grise le tissu.
 
-### Un tabouret de bar beige se marie-t-il avec du vert ?
+### Un tabouret de bar beige va-t-il avec un carrelage gris ?
 
-Très bien : le beige et le vert sauge ou olive composent une palette naturelle, très apaisante. Une plante ou un torchon vert suffit à créer le lien.
+Oui, si le gris est chaud ou clair. Un gris très froid fait paraître le beige jaune : ajoutez du bois pour équilibrer.
 
-### Un tabouret de bar beige en velours est-il délicat ?
+### Tabouret de bar beige ou taupe : quelle différence ?
 
-Un peu plus qu'une teinte foncée : les traces se voient davantage. Un brossage régulier et un détachage rapide le gardent net longtemps.
+Le taupe est un beige grisé, plus sombre et plus moderne. Il salit moins, mais éclaire moins la cuisine qu'un beige sable.
