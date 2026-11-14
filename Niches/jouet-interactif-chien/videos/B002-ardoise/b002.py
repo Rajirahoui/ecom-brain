@@ -173,7 +173,11 @@ _BALLON = ("4) under the removed sticker, the glowing yellow outline of the hot 
            "same width and the thin black lines of the balloon continue straight; nothing else; ")
 _SOLEIL = "4) under the removed sticker, the glowing yellow-orange sun continues with the same short straight rays; nothing else; "
 CONSIGNES_CLE = {
-    'P08': _BALLON, 'P09': _BALLON, 'P10': _BALLON, 'P11': _BALLON,
+    'P08': _BALLON, 'P09': _BALLON, 'P11': _BALLON,
+    # P10 (14/11) : Codex perdait deux fois la ligne bleue lumineuse en bas à gauche, juste sous les sous-titres retirés.
+    'P10': _BALLON + ("5) at the bottom of the frame, the thick glowing neon blue outline along the top edge of the bus "
+                      "runs continuously from the left edge of the frame to the right, exactly as bright and as long as in the "
+                      "original, also under the removed subtitle words; "),
     'P12': ("5) behind the removed sticker there is only the plain light wall, the white door frame and, where it covered him, the "
             "boy's short dark hair; 6) the big blurry out-of-focus adult fingertip in the foreground at the bottom left corner MUST "
             "stay exactly where it is, same size, same blur, light fair skin; the blue and green glowing neon drawings on the board "

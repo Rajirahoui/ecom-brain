@@ -107330,9 +107330,21 @@
   },
   "priorite": "coachs",
   "rang": -8907,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T20:08:57+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 278,
+   "lues": 100,
+   "plus_ancienne": "2026-11-04",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T20:37+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=miamaemolly.com"
+  },
+  "note_meta": "bijoux, pubs vers des collections, depuis le 04/11"
  },
  {
   "domaine": "gladchaser.com",
@@ -107355,9 +107367,22 @@
   },
   "priorite": "coachs",
   "rang": -8906,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T20:08:57+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 200,
+   "lues": 80,
+   "plus_ancienne": "2026-11-05",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T20:37+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=gladchaser.com"
+  },
+  "revoir_le": "2026-12-05",
+  "note_meta": "jeu de tir par projection 2 joueurs, depuis le 05/11"
  },
  {
   "domaine": "gleamreef.com",
@@ -107379,13 +107404,25 @@
   },
   "priorite": "coachs",
   "rang": -8905,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T20:08:57+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 250,
+   "lues": 70,
+   "plus_ancienne": "2026-11-03",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T20:37+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=gleamreef.com"
+  },
+  "note_meta": "généraliste (jeu de projection, village de Noël…), depuis le 03/11"
  },
  {
   "domaine": "trynorthson.com",
-  "produit": "Northson™ Pain Free Working Socks",
+  "produit": "Chaussettes de travail anti-douleur (Northson Pain Free Working Socks)",
   "fiche": "https://trynorthson.com/products/northson%E2%84%A2-pain-free-working-socks",
   "prix": 26.9,
   "devise": "USD",
@@ -107412,9 +107449,22 @@
   },
   "priorite": "coachs",
   "rang": -8904,
-  "statut": "a-valider",
+  "statut": "valide",
   "ajoute_le": "2026-11-14T20:08:57+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 307,
+   "lues": 120,
+   "plus_ancienne": "2026-09-11",
+   "plus_1_mois": 69,
+   "plus_3_mois": 0,
+   "liens": "106× northson-pain-free-working-socks | 14× listicle",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T20:37+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=trynorthson.com"
+  },
+  "note_meta": "✅ VALIDÉ 14/11 20h38 (boutique) : 307 actives, 28 inactives, 1re pub 11/09, 69/120 de plus d un mois, 0 de plus de 3 mois, vers la fiche. Chaussettes de travail « pain free » (Northson).",
+  "valide_le": "2026-11-14"
  },
  {
   "domaine": "biohack-tech.ro",
@@ -107438,9 +107488,22 @@
   },
   "priorite": "coachs",
   "rang": -8903,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T20:08:57+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 292,
+   "lues": 130,
+   "plus_ancienne": "2026-11-03",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T20:37+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=biohack-tech.ro"
+  },
+  "revoir_le": "2026-12-03",
+  "note_meta": "stimulateur du nerf vague (RO, santé à trancher), depuis le 03/11"
  },
  {
   "domaine": "vermune.com",
@@ -108653,6 +108716,708 @@
   "rang": -8861,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T20:21:24+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "sleepclub-au.com",
+  "produit": "DeepSleep Doona – The quick-drying 2-in-1 doona that means you can ditch the bed linen.",
+  "fiche": "https://sleepclub-au.com/products/doona",
+  "prix": 129.99,
+  "devise": "AUD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h36) p7",
+  "tt": {
+   "ads": 170,
+   "fiches": 7,
+   "creation": "2026-08-25",
+   "w1": "2026-09-07",
+   "visites": 5384,
+   "courbe": [
+    17,
+    28,
+    24,
+    54,
+    53,
+    61,
+    80,
+    111,
+    131,
+    158
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8860,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:37:10+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "meinegesunda.com",
+  "produit": "Gesunda+™ | Magnesium-Pflaster zur Nervenentlastung",
+  "fiche": "https://meinegesunda.com/products/gesunda-%E2%84%A2-magnesium-pflaster-zur-nervenentlastung",
+  "prix": 34.9,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h36) p7",
+  "tt": {
+   "ads": 168,
+   "fiches": 6,
+   "creation": "2026-09-23",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    91,
+    161,
+    265,
+    294,
+    167
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8859,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:37:10+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "heptasports.com",
+  "produit": "Patch",
+  "fiche": "https://heptasports.com/products/patch",
+  "prix": 5,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h36) p7",
+  "tt": {
+   "ads": 167,
+   "fiches": 1586,
+   "creation": "2026-10-31",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    8,
+    41,
+    166
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8858,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:37:10+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "try-celloa.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h36) p7",
+  "tt": {
+   "ads": 167,
+   "fiches": 7,
+   "creation": "2026-10-12",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    112,
+    192,
+    125,
+    122,
+    154
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8857,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:37:10+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "glowmirelle.com",
+  "produit": "Changing Foundation Stick – The stick that makes mature skin glow again",
+  "fiche": "https://glowmirelle.com/products/glowmirelle-changing-foundation-stick",
+  "prix": 39,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h36) p7",
+  "tt": {
+   "ads": 166,
+   "fiches": 6,
+   "creation": "2026-10-17",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    31,
+    77,
+    144
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8856,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:37:10+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "hu.myfrinta.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h36) p7",
+  "tt": {
+   "ads": 164,
+   "fiches": null,
+   "creation": "2026-08-30",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    33,
+    62,
+    62,
+    155,
+    130
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8855,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:37:10+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "joliae-cz.com",
+  "produit": "Sada Na Očistu Střev Joliae",
+  "fiche": "https://joliae-cz.com/products/sada-na-ocistu-strev-joliae",
+  "prix": 1690,
+  "devise": "CZK",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h36) p7",
+  "tt": {
+   "ads": 164,
+   "fiches": 13,
+   "creation": "2026-10-16",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    62,
+    157,
+    150,
+    151
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8854,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:37:10+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "usetalls.store",
+  "produit": "🎁 TALLS Gift Card (100% off)",
+  "fiche": "https://usetalls.store/products/talls-gift-card-sca_clone_freegift_6aa1ab04decfb",
+  "prix": 0,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h36) p7",
+  "tt": {
+   "ads": 162,
+   "fiches": 142,
+   "creation": "2026-08-21",
+   "w1": "2026-09-07",
+   "visites": 3241,
+   "courbe": [
+    43,
+    65,
+    87,
+    104,
+    90,
+    112,
+    135,
+    147,
+    168,
+    178
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8853,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:37:10+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "shopviano.myshopify.com",
+  "produit": "Premium Leather Car Door Organizer",
+  "fiche": "https://shopviano.myshopify.com/products/premium-leather-car-door-organizer",
+  "prix": 29.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h36) p7",
+  "tt": {
+   "ads": 161,
+   "fiches": 1,
+   "creation": "2026-08-21",
+   "w1": "2026-08-17",
+   "visites": 1894,
+   "courbe": [
+    4,
+    2,
+    0,
+    0,
+    1,
+    1,
+    3,
+    8,
+    10,
+    26,
+    52,
+    100,
+    148
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8852,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:37:10+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "hippiemuse.com",
+  "produit": "Women's Brown Knit Sweater with One-Shoulder Tie Knot Bow Detail",
+  "fiche": "https://hippiemuse.com/products/womens-brown-knit-sweater-with-one-shoulder-tie-knot-bow-detail",
+  "prix": 45.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h36) p7",
+  "tt": {
+   "ads": 161,
+   "fiches": 828,
+   "creation": "2026-08-31",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    87,
+    30,
+    44,
+    62,
+    133,
+    217,
+    256,
+    265,
+    215,
+    212,
+    168
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8851,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:37:10+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "thedesiregame.com",
+  "produit": "The Desire Game: Complete Edition + 3 Bonuses",
+  "fiche": "https://thedesiregame.com/products/the-desire-game-complete-edition-3-bonuses",
+  "prix": 19.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h36) p7",
+  "tt": {
+   "ads": 158,
+   "fiches": 11,
+   "creation": "2026-09-16",
+   "w1": "2026-09-21",
+   "visites": 15696,
+   "courbe": [
+    10,
+    145,
+    243,
+    86,
+    92,
+    99,
+    158,
+    188
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8850,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:37:10+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "sk.zlerima.com",
+  "produit": "SK Renewal 40 — Pokročilý keratolytický krém na drsné, vyvýšené seboroické keratózy",
+  "fiche": "https://sk.zlerima.com/products/sk40",
+  "prix": 29.9,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h36) p7",
+  "tt": {
+   "ads": 158,
+   "fiches": 1,
+   "creation": "2026-09-15",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    44,
+    88
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8849,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:37:10+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "heelrelax.online",
+  "produit": "Topuk Dikeni ve Plantar Fasiit Ağrılarına Son!",
+  "fiche": "https://heelrelax.online/products/heelrelax%E2%84%A2-ortopedik-jel-pedli-topuk-koruyucu-destek-bandi",
+  "prix": 649.99,
+  "devise": "TRY",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h36) p7",
+  "tt": {
+   "ads": 157,
+   "fiches": 3,
+   "creation": "2026-09-06",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    10,
+    29,
+    42,
+    44,
+    58,
+    82,
+    117,
+    141,
+    155
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8848,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:37:10+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nurvico.com",
+  "produit": "Puffy Quilted Laptop Sleeve",
+  "fiche": "https://nurvico.com/products/puffy-quilted-laptop-sleeve",
+  "prix": 24.88,
+  "devise": "CAD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h36) p7",
+  "tt": {
+   "ads": 157,
+   "fiches": 510,
+   "creation": "2026-09-01",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    82,
+    49,
+    88,
+    103
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8847,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:37:10+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "sleepkindly.dk",
+  "produit": "Faconlagen",
+  "fiche": "https://sleepkindly.dk/products/faconlagen",
+  "prix": 399,
+  "devise": "DKK",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h36) p7",
+  "tt": {
+   "ads": 157,
+   "fiches": 8,
+   "creation": "2026-09-15",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    31,
+    62,
+    94,
+    106,
+    117,
+    124,
+    130,
+    125
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8846,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:37:10+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "colette-confort.ca",
+  "produit": "Le Tank Confort™ — Camisole de Maintien avec Bra Intégré",
+  "fiche": "https://colette-confort.ca/products/le-tank-confort%E2%84%A2-camisole-de-maintien-avec-bra-integre",
+  "prix": 49.99,
+  "devise": "CAD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h36) p7",
+  "tt": {
+   "ads": 156,
+   "fiches": 3,
+   "creation": "2026-09-12",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    18,
+    55,
+    164,
+    214,
+    184,
+    184,
+    136
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8845,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:37:10+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "produkttest.blutdruckjournal.com",
+  "produit": "Kuro Fermentierter Knoblauch-Extrakt",
+  "fiche": "https://produkttest.blutdruckjournal.com/products/kuro-fermentierter-knoblauch-extrakt",
+  "prix": 34.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h36) p7",
+  "tt": {
+   "ads": 156,
+   "fiches": 8,
+   "creation": "2026-09-15",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    54,
+    58,
+    65,
+    94,
+    154,
+    172
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8844,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:37:10+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "oakforge.store",
+  "produit": "OakForge™ Wooden Whiskey Glass",
+  "fiche": "https://oakforge.store/products/oak-wood-whiskey-glass",
+  "prix": 39.95,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h36) p7",
+  "tt": {
+   "ads": 156,
+   "fiches": 2,
+   "creation": "2026-10-20",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    18,
+    100
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8843,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:37:10+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "japanderm.com",
+  "produit": "J-Derm™ Time Reversal Cream (All-In-One)",
+  "fiche": "https://japanderm.com/products/j-derm-time-reverse-cream",
+  "prix": 89,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h36) p7",
+  "tt": {
+   "ads": 155,
+   "fiches": 3,
+   "creation": "2026-09-24",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    6,
+    25,
+    14,
+    6,
+    11,
+    46,
+    147,
+    154
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8842,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:37:10+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "splendorosa.com",
+  "produit": "L’anello femminile di terapia magnetica",
+  "fiche": "https://splendorosa.com/products/l-anello-femminile-di-terapia-magnetica",
+  "prix": 29.9,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h36) p7",
+  "tt": {
+   "ads": 155,
+   "fiches": 22,
+   "creation": "2026-09-09",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    3,
+    6,
+    10,
+    18,
+    3,
+    16,
+    43,
+    84,
+    138
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8841,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:37:10+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "gloriousdawn.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h36) p7",
+  "tt": {
+   "ads": 154,
+   "fiches": null,
+   "creation": "2026-10-13",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    177,
+    175
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8840,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:37:10+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tivanne.com",
+  "produit": "Crown of Thorns Bracelet",
+  "fiche": "https://tivanne.com/products/crown-of-thorns-bracelet",
+  "prix": 49.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h36) p7",
+  "tt": {
+   "ads": 154,
+   "fiches": 15,
+   "creation": "2026-10-20",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    145
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8839,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:37:10+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mitstolz.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h36) p7",
+  "tt": {
+   "ads": 153,
+   "fiches": null,
+   "creation": "2026-09-02",
+   "w1": "2026-08-31",
+   "visites": 2869,
+   "courbe": [
+    7,
+    48,
+    35,
+    35,
+    53,
+    27,
+    100,
+    97,
+    149,
+    137,
+    134
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8838,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:37:10+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kountr.shop",
+  "produit": "Kountr™ - Mixed Bill Money Counter",
+  "fiche": "https://kountr.shop/products/kountr%E2%84%A2-mixed-bill-money-counter-1",
+  "prix": 249.95,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h36) p7",
+  "tt": {
+   "ads": 153,
+   "fiches": 11,
+   "creation": "2026-10-18",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    16,
+    76,
+    121,
+    172
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8837,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:37:10+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
