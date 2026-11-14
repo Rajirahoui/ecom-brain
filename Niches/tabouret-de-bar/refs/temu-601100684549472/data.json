@@ -1,26 +1,25 @@
 {
  "url": "https://www.temu.com/fr-en/2pcs-for-bar-stool-set-height-adjustable-swivel-for-bar-stool-with-backrest-and-armrests-made-of-velvet-fabric-suitable-for-bars-restaurants-kitchens-load-bearing-150kg-g-601100684549472.html",
  "goodsId": 601100684549472,
- "name": "2pcs for Bar Stool Set, Height-Adjustable Swivel for Bar Stool with Backrest And Armrests, Made of Velvet Fabric, Suitable for Bars, Restaurants, Kitchens, Load-Bearing 150KG",
- "price": "73,01€-96,72€",
- "sold": "1,1K+ sold",
+ "name": "Ensemble de 2 tabourets de bar, pivotant et réglable en hauteur, avec dossier et accoudoirs, en tissu velours, idéal pour bars, restaurants, cuisines, capacité de charge 150 kg",
+ "price": "92,13€",
+ "sold": "1 000+ ventes",
  "gallery": [
   "https://img.kwcdn.com/product/fancy/89d86123-13b0-4d40-b40b-1a9501e98e8b.jpg",
   "https://img.kwcdn.com/product/fancy/154d8250-77bc-4ddd-b63c-1686382826f6.jpg",
-  "https://img.kwcdn.com/product/fancy/e86df540-2e50-4362-89b0-27f65a0a4352.jpg",
-  "https://img.kwcdn.com/product/fancy/f328a540-7e1b-482a-bc63-8cc870d447d7.jpg",
-  "https://img.kwcdn.com/product/fancy/c74a1bbc-db19-4d8d-9c67-277716550851.jpg",
   "https://img.kwcdn.com/product/fancy/89d86123-13b0-4d40-b40b-1a9501e98e8b.jpg",
-  "https://img.kwcdn.com/product/fancy/154d8250-77bc-4ddd-b63c-1686382826f6.jpg",
-  "https://img.kwcdn.com/product/fancy/11baf173-5c94-4585-b165-811974b0a562.jpg",
-  "https://img.kwcdn.com/product/fancy/5fb2b90f-4622-4c44-8002-89e8928092e2.jpg",
+  "https://img.kwcdn.com/product/2013f7755d8/30d61b70-0354-41bb-8a1e-bc3330f2ade2_1500x1500.jpeg",
+  "https://img.kwcdn.com/product/2013f7755d8/9e39bc79-1300-42af-8591-926b7137c135_1500x1500.jpeg",
+  "https://img.kwcdn.com/product/2013f7755d8/580d517e-5935-4568-b568-e33b198f7fd9_1500x1500.jpeg",
+  "https://img.kwcdn.com/product/2013f7755d8/4886d8ae-bb13-4622-95a0-fa1f7d25d6e4_1500x1500.jpeg",
+  "https://img.kwcdn.com/product/2013f7755d8/75fda147-a5d9-48be-ac91-0e6de62a1693_1500x1500.jpeg",
   "https://img.kwcdn.com/product/fancy/947f0be8-3986-459e-b3ee-1dc3c4b57de8.jpg"
  ],
  "props": [
   {
-   "key": "Material",
+   "key": "Matériau",
    "values": [
-    "Fabric"
+    "Tissu"
    ],
    "refPid": 121,
    "referenceId": 0,
@@ -29,35 +28,35 @@
    "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
   },
   {
-   "key": "Item Shape",
+   "key": "Forme",
    "values": [
-    "Other"
+    "Autre"
    ],
    "refPid": 134,
    "referenceId": 0,
    "important": 1
   },
   {
-   "key": "Seat Material",
+   "key": "Matériau du siège",
    "values": [
-    "Fabric"
+    "Tissu"
    ],
    "refPid": 684,
    "referenceId": 0,
    "important": 1
   },
   {
-   "key": "Barstool Features",
+   "key": "Caractéristiques du tabouret de bar",
    "values": [
-    "Swivel-feature"
+    "Fonction pivotante"
    ],
    "refPid": 685,
    "referenceId": 0
   },
   {
-   "key": "Frame Material",
+   "key": "Matériau du cadre",
    "values": [
-    "Metal"
+    "Métal"
    ],
    "refPid": 186,
    "referenceId": 0
@@ -73,18 +72,18 @@
    "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
   },
   {
-   "key": "Power Supply",
+   "key": "Mode d'alimentation",
    "values": [
-    "Use Without Electricity"
+    "Utilisation sans électricité"
    ],
    "refPid": 1561,
    "referenceId": 0,
    "important": 1
   },
   {
-   "key": "Contain Wooden Materials",
+   "key": "Contenir des matériaux en bois ou non",
    "values": [
-    "No"
+    "Non"
    ],
    "refPid": 4102,
    "referenceId": 0,
@@ -93,24 +92,24 @@
    "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
   },
   {
-   "key": "Assembled or not",
+   "key": "Assemblé ou non",
    "values": [
-    "Yes"
+    "Oui"
    ],
    "refPid": 6495,
    "referenceId": 0
   },
   {
-   "key": "Gas Spring Level",
+   "key": "Niveau de ressort à gaz",
    "values": [
-    "Level 2"
+    "Niveau 2"
    ],
    "refPid": 7973,
    "referenceId": 0,
    "important": 1
   },
   {
-   "key": "Item ID",
+   "key": "Référence",
    "values": [
     "BG2051126"
    ],
@@ -118,7 +117,7 @@
    "customProperty": 2
   },
   {
-   "key": "Origin",
+   "key": "Origine",
    "values": [
     "Zhejiang, China"
    ],
@@ -141,16 +140,58 @@
  ],
  "sku": [
   {
-   "spec": "Color:Deep Gray",
-   "price": "96,72€",
-   "stock": 30
-  },
-  {
-   "spec": "Color:Black",
-   "price": "73,01€",
-   "stock": 26
+   "spec": "Couleur:Gris profond",
+   "price": "92,13€",
+   "stock": 29
   }
  ],
- "review": {},
- "reviews": []
+ "review": {
+  "num": 223,
+  "score": 4.8,
+  "boutique_num": 1310,
+  "boutique_score": 4.7
+ },
+ "reviews": [
+  {
+   "score": 5,
+   "texte": "Très beaux tabouret pas déçu",
+   "nom": "ce***ki",
+   "date": "le 23 janv. 2026",
+   "variante": "Noir",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/21a4885502/25b64c71-b033-42f2-af36-9802fccecb30_675x1200.jpeg"
+   ],
+   "goodsId": "601100684549472"
+  },
+  {
+   "score": 5,
+   "texte": "Super qualité et surtout livraison ultra rapide",
+   "nom": "Mohamed Zoghlami",
+   "date": "le 27 juin 2025",
+   "variante": "Noir",
+   "photos": [],
+   "goodsId": "601100684549472"
+  },
+  {
+   "score": 5,
+   "texte": "Très bon produit conforme à la description",
+   "nom": "Alexandra Trenel Louvet",
+   "date": "le 16 août 2025",
+   "variante": "Gris profond",
+   "photos": [],
+   "goodsId": "601100684549472"
+  },
+  {
+   "score": 5,
+   "texte": "Trop doux excellent produit bonne qualité",
+   "nom": "Severine Beaudron",
+   "date": "le 9 févr. 2026",
+   "variante": "Gris profond",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/212a0caebc/95864603-de62-44cc-a255-2aae95ae9db7_675x1200.jpeg",
+    "https://rewimg-eu.kwcdn.com/review-image/212a0caebc/9368e84a-53f9-4579-80f8-23e019c001e1_675x1200.jpeg"
+   ],
+   "goodsId": "601100684549472"
+  }
+ ]
 }

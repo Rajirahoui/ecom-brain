@@ -8,6 +8,15 @@ updated: 2026-11-13
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-14] — Tabouret de bar : Search Console créée, sitemap envoyé (midi, PC Windows)
+
+- **Propriété** : type Domaine `sc-domain:le-tabouret-de-bar.com`, sur le compte Google tabouretofficial@gmail.com. Elle a été validée par un enregistrement TXT `google-site-verification=EGEkx…` dans la zone DNS OVH.
+  - Raji a cliqué « Ajouter » chez OVH lui-même, parce que le garde-fou de Claude Code a bloqué la modification du DNS.
+  - Ne jamais supprimer ce TXT : la validation de la propriété serait perdue.
+- **Sitemap** : `https://le-tabouret-de-bar.com/sitemap.xml`, généré par Shopify. Il est envoyé et lu (« Opération effectuée »).
+  - Les sous-sitemaps (collections, pages, blogs) affichent « Impossible de récupérer » juste après l'envoi, alors qu'ils répondent 200 à Googlebot. À revoir sous 24 à 48 h.
+  - Les produits n'y entreront qu'une fois sortis de DRAFT.
+
 ## [2026-11-14] — Tabouret de bar : copywriting des 58 collections réécrit, gras renforcé (matin, PC Windows)
 
 - **Demande de Raji** : plus de mots en gras sur chaque page, et un copywriting refait avec `/marketing-skills:copywriting`.

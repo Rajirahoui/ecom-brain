@@ -1,33 +1,40 @@
-# 2pcs Bar Stools, Bistro Chairs, Metal Steel Frame, Kitchen Chairs
+# 2 tabourets de bar, chaises de bistrot, cadre en acier métallique, chaises de cuisine
 
 - URL : https://www.temu.com/fr-en/2pcs-bar-stools-bistro-chairs-metal--kitchen-chairs-g-601099662939845.html
 - Prix : 39,82€-40,33€
-- Ventes : 1,1K+ sold
+- Ventes : 1 000+ ventes
 
 ## Spécifications
 
-- Material : Metal, Steel
-- Item Shape : Round
+- Matériau : Métal, Acier
+- Forme : Col rond
 - Style : Vintage
-- Power Supply : Use Without Electricity
-- Contain Wooden Materials : No
-- Assembled or not : Yes
-- Item ID : UN303001
-- Origin : Guangdong, China
+- Mode d'alimentation : Utilisation sans électricité
+- Contenir des matériaux en bois ou non : Non
+- Assemblé ou non : Oui
+- Référence : UN303001
+- Origine : Guangdong, China
 
 ## Variantes
 
-- Color:Light Wood Grain / Quantity:2pcs — 39,89€ (stock 35)
-- Color:Retro Wood Grain Color / Quantity:2pcs — 39,82€ (stock 100)
-- Color:Black+Rust / Quantity:2pcs — 40,33€ (stock 2)
-- Color:Black / Quantity:2pcs — 40,33€ (stock 35)
-- Color:White / Quantity:2pcs — 40,33€ (stock 70)
-- Color:Dark Wood Color / Quantity:2pcs — 40,33€ (stock 0)
+- Couleur:Grain De Bois Clair / Quantité:2 pièces — 39,89€ (stock 35)
+- Couleur:Couleur Du Grain De Bois Rétro / Quantité:2 pièces — 39,82€ (stock 100)
+- Couleur:Noir + Rouille / Quantité:2 pièces — 40,33€ (stock 2)
+- Couleur:Noir / Quantité:2 pièces — 40,33€ (stock 35)
+- Couleur:Blanc / Quantité:2 pièces — 40,33€ (stock 70)
+- Couleur:Couleur Bois Foncé / Quantité:2 pièces — 40,33€ (stock 0)
 
 ## Textes de la description
 
-- Please note: 1. Due to manual sizing, there may be a deviation of 1 to 2 cm. 2. Due to different monitors and resolution settings, the actual colour of the product may be slightly different from the colour show in the picture.
-- Stability and durability: the seat made of high-quality chipboard and the sturdy metal frame make the bar stools particularly easy to clean, robust and suitable for everyday use. Each stool is designed for a load of up to 120 kg.
-- Non-slip and anti-scratch: the floor protectors under the metal legs are specially designed to protect the floor from wear and tear and reduce noise so you can use them safely.
+- Veuillez noter :
+- Stabilité et durabilité : le siège en panneaux de bois de qualité supérieure et le cadre en métal robuste rendent les tabourets de bar particulièrement faciles à nettoyer, robustes et adaptés à un usage quotidien. Chaque tabouret est conçu pour une charge de jusqu'à 120 kg.
+- Antidérapant et anti-rayures : les protections de sol sous les pieds métalliques sont spécialement conçues pour protéger le sol de l'usure et réduire le bruit, vous permettant d'utiliser les protections en toute sécurité.
+
+## Avis clients — 201 récupérés sur 201, 24 photos : voir avis.md
+
+- 5★ ti***na (le 7 mars 2026, Noir / 2 pièces) : « Bien reçu, montage facile, très satisfaite de mon achat. Je recommande. Merci 🙏🏾 » [2 photo(s)]
+- 5★ Jason Schwalm (le 17 avr. 2026, Noir / 2 pièces) : « de très bonne qualité pour le prix je recommande »
+- 5★ 78***93 (le 7 juil. 2026, Grain De Bois Clair / 2 pièces) : « très bien ,joli ,solide »
+- 5★ laurent mary (le 14 mai 2026, Grain De Bois Clair / 2 pièces) : « super sympa et facile à monter 👍 »
 
 Photos : 17 en galerie, 6 dans la description (dossier detail/).

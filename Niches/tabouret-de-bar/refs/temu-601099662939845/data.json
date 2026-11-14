@@ -1,9 +1,9 @@
 {
  "url": "https://www.temu.com/fr-en/2pcs-bar-stools-bistro-chairs-metal--kitchen-chairs-g-601099662939845.html",
  "goodsId": 601099662939845,
- "name": "2pcs Bar Stools, Bistro Chairs, Metal Steel Frame, Kitchen Chairs",
+ "name": "2 tabourets de bar, chaises de bistrot, cadre en acier métallique, chaises de cuisine",
  "price": "39,82€-40,33€",
- "sold": "1,1K+ sold",
+ "sold": "1 000+ ventes",
  "gallery": [
   "https://img.kwcdn.com/product/fancy/ed84a2a1-28ad-4419-970c-8d059b39e4f3.jpg",
   "https://img.kwcdn.com/product/fancy/7707a45b-f357-48ac-b3da-eb723b4547f9.jpg",
@@ -25,10 +25,10 @@
  ],
  "props": [
   {
-   "key": "Material",
+   "key": "Matériau",
    "values": [
-    "Metal",
-    "Steel"
+    "Métal",
+    "Acier"
    ],
    "refPid": 121,
    "referenceId": 0,
@@ -37,9 +37,9 @@
    "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
   },
   {
-   "key": "Item Shape",
+   "key": "Forme",
    "values": [
-    "Round"
+    "Col rond"
    ],
    "refPid": 134,
    "referenceId": 0,
@@ -56,18 +56,18 @@
    "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
   },
   {
-   "key": "Power Supply",
+   "key": "Mode d'alimentation",
    "values": [
-    "Use Without Electricity"
+    "Utilisation sans électricité"
    ],
    "refPid": 1561,
    "referenceId": 0,
    "important": 1
   },
   {
-   "key": "Contain Wooden Materials",
+   "key": "Contenir des matériaux en bois ou non",
    "values": [
-    "No"
+    "Non"
    ],
    "refPid": 4102,
    "referenceId": 0,
@@ -76,15 +76,15 @@
    "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
   },
   {
-   "key": "Assembled or not",
+   "key": "Assemblé ou non",
    "values": [
-    "Yes"
+    "Oui"
    ],
    "refPid": 6495,
    "referenceId": 0
   },
   {
-   "key": "Item ID",
+   "key": "Référence",
    "values": [
     "UN303001"
    ],
@@ -92,7 +92,7 @@
    "customProperty": 2
   },
   {
-   "key": "Origin",
+   "key": "Origine",
    "values": [
     "Guangdong, China"
    ],
@@ -101,13 +101,13 @@
  ],
  "detail": [
   {
-   "text": "Please note: 1. Due to manual sizing, there may be a deviation of 1 to 2 cm. 2. Due to different monitors and resolution settings, the actual colour of the product may be slightly different from the colour show in the picture."
+   "text": "Veuillez noter :"
   },
   {
    "img": "https://img.kwcdn.com/product/fancy/a62b7801-f34b-431a-a900-163bf5964312.jpg"
   },
   {
-   "text": "Stability and durability: the seat made of high-quality chipboard and the sturdy metal frame make the bar stools particularly easy to clean, robust and suitable for everyday use. Each stool is designed for a load of up to 120 kg."
+   "text": "Stabilité et durabilité : le siège en panneaux de bois de qualité supérieure et le cadre en métal robuste rendent les tabourets de bar particulièrement faciles à nettoyer, robustes et adaptés à un usage quotidien. Chaque tabouret est conçu pour une charge de jusqu'à 120 kg."
   },
   {
    "img": "https://img.kwcdn.com/product/fancy/e7706e73-73ca-4090-8342-f1768df42e6a.jpg"
@@ -125,41 +125,86 @@
    "img": "https://img.kwcdn.com/product/fancy/7a3f24de-ed5c-4103-a219-de5246ec62bd.jpg"
   },
   {
-   "text": "Non-slip and anti-scratch: the floor protectors under the metal legs are specially designed to protect the floor from wear and tear and reduce noise so you can use them safely."
+   "text": "Antidérapant et anti-rayures : les protections de sol sous les pieds métalliques sont spécialement conçues pour protéger le sol de l'usure et réduire le bruit, vous permettant d'utiliser les protections en toute sécurité."
   }
  ],
  "sku": [
   {
-   "spec": "Color:Light Wood Grain / Quantity:2pcs",
+   "spec": "Couleur:Grain De Bois Clair / Quantité:2 pièces",
    "price": "39,89€",
    "stock": 35
   },
   {
-   "spec": "Color:Retro Wood Grain Color / Quantity:2pcs",
+   "spec": "Couleur:Couleur Du Grain De Bois Rétro / Quantité:2 pièces",
    "price": "39,82€",
    "stock": 100
   },
   {
-   "spec": "Color:Black+Rust / Quantity:2pcs",
+   "spec": "Couleur:Noir + Rouille / Quantité:2 pièces",
    "price": "40,33€",
    "stock": 2
   },
   {
-   "spec": "Color:Black / Quantity:2pcs",
+   "spec": "Couleur:Noir / Quantité:2 pièces",
    "price": "40,33€",
    "stock": 35
   },
   {
-   "spec": "Color:White / Quantity:2pcs",
+   "spec": "Couleur:Blanc / Quantité:2 pièces",
    "price": "40,33€",
    "stock": 70
   },
   {
-   "spec": "Color:Dark Wood Color / Quantity:2pcs",
+   "spec": "Couleur:Couleur Bois Foncé / Quantité:2 pièces",
    "price": "40,33€",
    "stock": 0
   }
  ],
- "review": {},
- "reviews": []
+ "review": {
+  "num": 201,
+  "score": 4.7,
+  "boutique_num": 13660,
+  "boutique_score": 4.8
+ },
+ "reviews": [
+  {
+   "score": 5,
+   "texte": "Bien reçu, montage facile, très satisfaite de mon achat. Je recommande. Merci 🙏🏾",
+   "nom": "ti***na",
+   "date": "le 7 mars 2026",
+   "variante": "Noir / 2 pièces",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/211a2a42166/0ce4671f-73bb-4350-8c02-ad3cec165390_675x1200.jpeg",
+    "https://rewimg-eu.kwcdn.com/review-image/211a2a42166/605d9a3d-2eed-435c-8f3d-8611476d6cad_675x1200.jpeg"
+   ],
+   "goodsId": "601099662939845"
+  },
+  {
+   "score": 5,
+   "texte": "de très bonne qualité pour le prix je recommande",
+   "nom": "Jason Schwalm",
+   "date": "le 17 avr. 2026",
+   "variante": "Noir / 2 pièces",
+   "photos": [],
+   "goodsId": "601099662939845"
+  },
+  {
+   "score": 5,
+   "texte": "très bien ,joli ,solide",
+   "nom": "78***93",
+   "date": "le 7 juil. 2026",
+   "variante": "Grain De Bois Clair / 2 pièces",
+   "photos": [],
+   "goodsId": "601099662939845"
+  },
+  {
+   "score": 5,
+   "texte": "super sympa et facile à monter 👍",
+   "nom": "laurent mary",
+   "date": "le 14 mai 2026",
+   "variante": "Grain De Bois Clair / 2 pièces",
+   "photos": [],
+   "goodsId": "601099662939845"
+  }
+ ]
 }
