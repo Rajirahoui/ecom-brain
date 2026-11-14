@@ -28108,10 +28108,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": 567
  },
  {
   "domaine": "alezani.store",
@@ -31685,10 +31686,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": 568
  },
  {
   "domaine": "melotherapia.de",
@@ -75372,9 +75374,21 @@
   },
   "priorite": "coachs",
   "rang": 55,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T15:40:55+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 339,
+   "lues": 90,
+   "plus_ancienne": "2026-10-30",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T17:41+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=teacheremily.store"
+  },
+  "note_meta": "produits numériques (fiches pédagogiques), rien à sourcer"
  },
  {
   "domaine": "nerylia.com",
@@ -75404,9 +75418,21 @@
   },
   "priorite": "coachs",
   "rang": 56,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T15:40:55+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 626,
+   "lues": 99,
+   "plus_ancienne": "2026-10-02",
+   "plus_1_mois": 15,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T17:41+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=nerylia.com"
+  },
+  "note_meta": "complément NAC / NAD : allégations santé"
  },
  {
   "domaine": "munna-oficial.com.ar",
@@ -75432,9 +75458,21 @@
   },
   "priorite": "coachs",
   "rang": 57,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T15:40:55+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 770,
+   "lues": 80,
+   "plus_ancienne": "2026-10-27",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T17:41+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=munna-oficial.com.ar"
+  },
+  "note_meta": "gouttes « curvas » (allégation corporelle), toutes depuis le 27/10"
  },
  {
   "domaine": "frostguardshop.com",
@@ -75463,9 +75501,21 @@
   },
   "priorite": "coachs",
   "rang": 58,
-  "statut": "a-valider",
+  "statut": "en-validation",
   "ajoute_le": "2026-11-14T15:40:55+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 492,
+   "lues": 90,
+   "plus_ancienne": "2026-09-23",
+   "plus_1_mois": 34,
+   "plus_3_mois": 0,
+   "liens": "landing pages + products/frostguard",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T17:41+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=frostguardshop.com"
+  },
+  "note_meta": "chauffage PTC pour serre : 492 actives, 1re 23/09, 34/90 de plus d un mois → vérifier « greenhouse heater » avant J-90, inactives, France"
  },
  {
   "domaine": "soulprise.co",
@@ -75496,9 +75546,21 @@
   },
   "priorite": "coachs",
   "rang": 59,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T15:40:55+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 866,
+   "lues": 90,
+   "plus_ancienne": "2026-09-24",
+   "plus_1_mois": 19,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T17:41+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=soulprise.co"
+  },
+  "note_meta": "généraliste cadeaux personnalisés (impression à la demande), pubs éparpillées"
  },
  {
   "domaine": "rejenbeauty.com",
@@ -89672,6 +89734,883 @@
   "rang": 534,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:35:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "cookiehaus.de",
+  "produit": "Eigenes Motiv nach Foto - innerhalb von 24h",
+  "fiche": "https://cookiehaus.de/products/eigenes-motiv",
+  "prix": 29.9,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C19 resserrer langue de × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h41) p1",
+  "tt": {
+   "ads": 212,
+   "fiches": 3217,
+   "creation": "2026-09-09",
+   "w1": "2026-09-14",
+   "visites": 895,
+   "courbe": [
+    47,
+    18,
+    60,
+    98,
+    153,
+    179,
+    142,
+    166,
+    214
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 538,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:41:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "keksmeister.de",
+  "produit": "Dackel (stehend) – Ausstecher mit Prägung",
+  "fiche": "https://keksmeister.de/products/dackel-ausstecher-stehend",
+  "prix": 7.9,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C19 resserrer langue de × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h41) p1",
+  "tt": {
+   "ads": 204,
+   "fiches": 1238,
+   "creation": "2026-10-20",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    91,
+    436,
+    231,
+    223
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 539,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:41:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "liebefunk.com",
+  "produit": "Personalisierte Damen-Sweatjacke mit Haustier-Stickerei – Nach deinem Foto",
+  "fiche": "https://liebefunk.com/products/personalisierte-damen-sweatjacke-mit-haustier-stickerei-nach-deinem-foto",
+  "prix": 38.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C19 resserrer langue de × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h41) p1",
+  "tt": {
+   "ads": 201,
+   "fiches": 83,
+   "creation": "2026-10-19",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    109,
+    126,
+    155
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 540,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:41:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "dailyelement.de",
+  "produit": "CURCUMIN 95",
+  "fiche": "https://dailyelement.de/products/hochdosierte-bio-kurkuma-kapseln",
+  "prix": 39.95,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C19 resserrer langue de × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h41) p1",
+  "tt": {
+   "ads": 171,
+   "fiches": 5,
+   "creation": "2026-08-20",
+   "w1": "2026-08-24",
+   "visites": 0,
+   "courbe": [
+    10,
+    2,
+    1,
+    21,
+    53,
+    82,
+    130,
+    209,
+    144,
+    182,
+    150,
+    182
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 541,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:41:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "shop-corearmour.com",
+  "produit": "CoreArmour™ | Spüre die Kraft von Selbstvertrauen, Form & Kontrolle",
+  "fiche": "https://shop-corearmour.com/products/corearmour%E2%84%A2-spure-die-kraft-von-selbstvertrauen-form-kontrolle",
+  "prix": 39.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C19 resserrer langue de × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h41) p1",
+  "tt": {
+   "ads": 165,
+   "fiches": 1,
+   "creation": "2026-09-03",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    4,
+    4,
+    11,
+    21,
+    60,
+    109,
+    118,
+    117,
+    114,
+    158,
+    165
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 542,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:41:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kermor.co",
+  "produit": "Sachets anti-souris",
+  "fiche": "https://kermor.co/products/sachets-anti-souris",
+  "prix": 34.9,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C19 resserrer langue de × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h41) p1",
+  "tt": {
+   "ads": 165,
+   "fiches": 15,
+   "creation": "2026-09-12",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    5,
+    0,
+    0,
+    51,
+    57,
+    256,
+    395,
+    295,
+    165
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 543,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:41:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "zunial.com",
+  "produit": "Zunial™ Waschmaschinen-Reiniger Pro",
+  "fiche": "https://zunial.com/products/zunial%E2%84%A2-waschmaschinen-reiniger-pro",
+  "prix": 49.95,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C19 resserrer langue de × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h41) p1",
+  "tt": {
+   "ads": 130,
+   "fiches": 8,
+   "creation": "2026-08-23",
+   "w1": "2026-08-31",
+   "visites": 5638,
+   "courbe": [
+    24,
+    42,
+    101,
+    146,
+    147,
+    157,
+    164,
+    166,
+    179,
+    141,
+    160
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 544,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:41:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "trylymphelia.com",
+  "produit": "Lymphelia Lymph Balance Tropfen – Pflanzlicher Kräuterkomplex (60 ml)",
+  "fiche": "https://trylymphelia.com/products/lymphelia-krautertropfen-60-ml-1",
+  "prix": 29.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C19 resserrer langue de × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h41) p1",
+  "tt": {
+   "ads": 120,
+   "fiches": 7,
+   "creation": "2026-09-06",
+   "w1": "2026-09-07",
+   "visites": 2343,
+   "courbe": [
+    24,
+    33,
+    62,
+    151,
+    349,
+    304,
+    120,
+    135,
+    169,
+    120
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 545,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:41:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "luviragummies.com",
+  "produit": "Luvira Fokus Gummies",
+  "fiche": "https://luviragummies.com/products/luvira-fokus-gummies",
+  "prix": 49.9,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C19 resserrer langue de × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h41) p1",
+  "tt": {
+   "ads": 102,
+   "fiches": 1,
+   "creation": "2026-08-16",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    0,
+    6,
+    10,
+    26,
+    37,
+    45,
+    50,
+    61,
+    70,
+    82,
+    92,
+    101
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 546,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:41:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "de.ceylonae.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C19 resserrer langue de × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h41) p1",
+  "tt": {
+   "ads": 102,
+   "fiches": 2,
+   "creation": "2026-10-01",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    221,
+    210,
+    106,
+    86,
+    102
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 547,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:41:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "atemvio.de",
+  "produit": "FRISCHER ATEM - VON INNEN HERAUS",
+  "fiche": "https://atemvio.de/products/frischer-atem",
+  "prix": 59.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C19 resserrer langue de × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h41) p1",
+  "tt": {
+   "ads": 100,
+   "fiches": 3,
+   "creation": "2026-10-04",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    18,
+    0,
+    12,
+    56,
+    98,
+    100
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 548,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:41:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "latchkitchen.com",
+  "produit": "LATCH™ Edelstahl-Arbeitsstation",
+  "fiche": "https://latchkitchen.com/products/latch%E2%84%A2-stainless-steel-workstation",
+  "prix": 69,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C19 resserrer langue de × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h41) p1",
+  "tt": {
+   "ads": 97,
+   "fiches": 8,
+   "creation": "2026-08-30",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    46,
+    53,
+    92,
+    101
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 549,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:41:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "verawohl.de",
+  "produit": "E-Book: Stenose & Rücken-Reset (KOSTENLOS)",
+  "fiche": "https://verawohl.de/products/e-book-stenose-rucken-reset-kostenlos",
+  "prix": 15,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C19 resserrer langue de × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h41) p1",
+  "tt": {
+   "ads": 94,
+   "fiches": 6,
+   "creation": "2026-10-02",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    1,
+    37,
+    7,
+    53,
+    97
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 550,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:41:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "myzimora.de",
+  "produit": "Zimora Ceylon-Zimt Kapseln – 7.200 mg Extrakt mit MCT-Öl",
+  "fiche": "https://myzimora.de/products/zimora-ceylon-zimt-kapseln-7-200-mg-extrakt-mit-mct-ol",
+  "prix": 39.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C19 resserrer langue de × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h41) p1",
+  "tt": {
+   "ads": 89,
+   "fiches": 3,
+   "creation": "2026-08-19",
+   "w1": "2026-08-31",
+   "visites": 1242,
+   "courbe": [
+    5,
+    25,
+    60,
+    85,
+    124,
+    120,
+    93,
+    79,
+    57,
+    57,
+    83
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 551,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:41:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "oops-crew-gr.myelevatify.com",
+  "produit": "3 in 1 – Damit dein Kind mehr weiß, klüger denkt und sich mehr zutraut",
+  "fiche": "https://oops-crew-gr.myelevatify.com/products/de-3in1-drei-buecher-kinder",
+  "prix": 16.9,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C19 resserrer langue de × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h41) p1",
+  "tt": {
+   "ads": 86,
+   "fiches": 11,
+   "creation": "2026-10-23",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    47,
+    70,
+    161,
+    387,
+    619
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 552,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:41:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nuria-de.com",
+  "produit": "Nuria – Koreanisches Serum mit Lifting-Effekt schon ab der ersten Anwendung",
+  "fiche": "https://nuria-de.com/products/koreanisches-serum",
+  "prix": 39.9,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C19 resserrer langue de × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h41) p1",
+  "tt": {
+   "ads": 75,
+   "fiches": 3,
+   "creation": "2026-08-17",
+   "w1": "2026-10-19",
+   "visites": 8365,
+   "courbe": [
+    6,
+    61,
+    74,
+    75
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 553,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:41:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "dianaya.com",
+  "produit": "Dianaya® KuschelSet – Ultraweicher Stretch-Pyjama",
+  "fiche": "https://dianaya.com/products/dianaya%C2%AE-kuschelset-ultraweicher-stretch-pyjama",
+  "prix": 34.9,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C19 resserrer langue de × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h41) p1",
+  "tt": {
+   "ads": 74,
+   "fiches": 5,
+   "creation": "2026-10-15",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    17,
+    39,
+    70,
+    81
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 554,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:41:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "wirbelcare.com",
+  "produit": "WirbelCare Entlastungsgürtel",
+  "fiche": "https://wirbelcare.com/products/entlastungsguertel",
+  "prix": 59.95,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C19 resserrer langue de × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h41) p1",
+  "tt": {
+   "ads": 71,
+   "fiches": 1,
+   "creation": "2026-09-17",
+   "w1": "2026-10-19",
+   "visites": 113,
+   "courbe": [
+    16,
+    23,
+    51,
+    66
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 555,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:41:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "gesundheits-blick.com",
+  "produit": "Lumera Lymph-Drainage Softgels.",
+  "fiche": "https://gesundheits-blick.com/products/lumera-lymph-drainage-softgels",
+  "prix": 39.95,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C19 resserrer langue de × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h41) p1",
+  "tt": {
+   "ads": 67,
+   "fiches": 4,
+   "creation": "2026-10-16",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    12,
+    29,
+    61,
+    67
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 556,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:41:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "guardopro.com",
+  "produit": "GuardoPro | Ultraschall-Vertreiber für die Steckdose – Gegen 14+ Schädlinge, ohne Gift",
+  "fiche": "https://guardopro.com/products/guardopro-ultraschall-vertreiber-fur-die-steckdose-gegen-14-schadlinge-ohne-gift",
+  "prix": 29.9,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C19 resserrer langue de × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h41) p1",
+  "tt": {
+   "ads": 66,
+   "fiches": 1,
+   "creation": "2026-10-13",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    32,
+    54,
+    80,
+    84,
+    65
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 557,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:41:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "volzora.com",
+  "produit": "Volzora Miracle Balm",
+  "fiche": "https://volzora.com/products/volzora-miracle-balm",
+  "prix": 34.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C19 resserrer langue de × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h41) p1",
+  "tt": {
+   "ads": 65,
+   "fiches": 2,
+   "creation": "2026-10-29",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    18,
+    43,
+    63
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 558,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:41:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "viturea.de",
+  "produit": "Viturea™ Kürbiskernöl Weichkapseln – 3.000 mg kaltgepresst",
+  "fiche": "https://viturea.de/products/kuerbiskernoel",
+  "prix": 39.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C19 resserrer langue de × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h41) p1",
+  "tt": {
+   "ads": 64,
+   "fiches": 4,
+   "creation": "2026-08-23",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    18,
+    42,
+    53,
+    62,
+    33,
+    41,
+    60
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 559,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:41:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "rosiecrochet.com",
+  "produit": "200+ Hunde häkeln: Amigurumi PDF-Paket",
+  "fiche": "https://rosiecrochet.com/products/200-hunde-hakeln-amigurumi-pdf-paket",
+  "prix": 6.9,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C19 resserrer langue de × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h41) p1",
+  "tt": {
+   "ads": 63,
+   "fiches": 95,
+   "creation": "2026-08-28",
+   "w1": "2026-08-03",
+   "visites": 0,
+   "courbe": [
+    10,
+    40,
+    45,
+    1,
+    8,
+    0,
+    2,
+    21,
+    49,
+    134,
+    119,
+    72,
+    42,
+    65,
+    85
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 560,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:41:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "bymarlia.com",
+  "produit": "Marlia Koreanisches Lifting-Serum mit Seidenpeptiden",
+  "fiche": "https://bymarlia.com/products/koreanisches-lifting-serum-seidenpeptide",
+  "prix": 44.9,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C19 resserrer langue de × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h41) p1",
+  "tt": {
+   "ads": 60,
+   "fiches": 4,
+   "creation": "2026-09-12",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    8,
+    6,
+    7,
+    16,
+    11,
+    13,
+    16,
+    32,
+    60
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 561,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:41:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "originalsora.com",
+  "produit": "Sora Kaki-seife",
+  "fiche": "https://originalsora.com/products/kaki-pflegeseife",
+  "prix": 29.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C19 resserrer langue de × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h41) p1",
+  "tt": {
+   "ads": 60,
+   "fiches": 1,
+   "creation": "2026-09-26",
+   "w1": "2026-09-28",
+   "visites": 1061,
+   "courbe": [
+    7,
+    8,
+    15,
+    19,
+    8,
+    20,
+    54
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 562,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:41:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "sillysanta.ch",
+  "produit": "Rotes Weihnachtsmuster Weihnachtspyjama Familie",
+  "fiche": "https://sillysanta.ch/products/rotes-weihnachtsmuster-weihnachtspyjama-familie",
+  "prix": 15,
+  "devise": "CHF",
+  "niche": "toutes",
+  "passe": "C19 resserrer langue de × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h41) p1",
+  "tt": {
+   "ads": 57,
+   "fiches": 456,
+   "creation": "2026-08-17",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    75
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 563,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:41:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "vitalio-health.de",
+  "produit": "Wirbelwohl™ 3-in-1 Rückenentlastung für zu Hause",
+  "fiche": "https://vitalio-health.de/products/wirbelwohl-3-in-1-massagepad",
+  "prix": 119.95,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C19 resserrer langue de × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h41) p1",
+  "tt": {
+   "ads": 56,
+   "fiches": 10,
+   "creation": "2026-09-17",
+   "w1": "2026-09-21",
+   "visites": 16549,
+   "courbe": [
+    2,
+    8,
+    24,
+    55,
+    75,
+    71,
+    56
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 564,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:41:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kurnat.de",
+  "produit": "Küchenhelfer-Set aus Akazienholz",
+  "fiche": "https://kurnat.de/products/kuechenhelfer-set-akazienholz",
+  "prix": 44.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C19 resserrer langue de × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h41) p1",
+  "tt": {
+   "ads": 55,
+   "fiches": 6,
+   "creation": "2026-10-26",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    13,
+    34,
+    53
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 565,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:41:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "naturvella.de",
+  "produit": "Naturvella Lymph-Drainage Softgels.",
+  "fiche": "https://naturvella.de/products/naturvella-lymph-drainage-softgels",
+  "prix": 49.95,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C19 resserrer langue de × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h41) p1",
+  "tt": {
+   "ads": 54,
+   "fiches": 1,
+   "creation": "2026-09-09",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    18,
+    25,
+    49
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 566,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:41:31+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
