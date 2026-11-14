@@ -65771,9 +65771,23 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T01:53:26+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 12,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-10",
+   "liens": "12 vers /products/clavadora-see-21v-potencia-inalambrica-en-oferta (page Llega Hoy Pro), toutes du 10/11",
+   "note": "trop jeune (10/11) et trop petit (12 actives)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=ikca4u-0j.myshopify.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-10"
  },
  {
   "domaine": "hazane.si",
@@ -65802,9 +65816,24 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T02:03:28+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 22,
+   "plus_1_mois": 21,
+   "couleur": "vert",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-08-29",
+   "liens": "14 vers hazane.si/products/titanova-ponev-glidex (depuis le 14/09) + 8 vers hazane.cz/products/hazane-titanova-tepana-panev-glidex (depuis le 29/08), page Hazane",
+   "autres_domaines_marque": "hazane.cz (8 actives, depuis le 29/08)",
+   "note": "trop petit (22 actives, dont 21 de plus d'1 mois) ; marque Hazane aussi sur hazane.cz depuis fin août (2,5 mois)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=hazane.si",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-21"
  },
  {
   "domaine": "pelletdiretto.shop",
@@ -65827,9 +65856,23 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T02:03:28+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 11,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-10-29",
+   "liens": "11 vers /products/mezzo-bancale-pellet-40-sacchi, depuis le 29/10",
+   "note": "trop jeune (29/10) et trop petit (11 actives) ; produit = palette de granulés de bois (consommable)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=pelletdiretto.shop",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-28"
  },
  {
   "domaine": "drumly.fr",
@@ -65854,9 +65897,23 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T02:03:28+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 8,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-05",
+   "liens": "5 lues sur 8, vers des advertoriaux drumly.fr/pages/... (moraxella-odeur-linge, methode-enzymatique-nasa...), page « Camille Laurent », depuis le 05/11",
+   "note": "trop jeune (05/11) et trop petit (8 actives)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=drumly.fr",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-05"
  },
  {
   "domaine": "lunealight.com",
@@ -65880,9 +65937,20 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T02:03:28+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=lunealight.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-21"
  },
  {
   "domaine": "ohmysafe.com",
@@ -65909,9 +65977,23 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T02:03:28+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 3,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-13",
+   "liens": "3 vers /products/bisafe, du 13/11",
+   "note": "trop jeune (13/11) et trop petit (3 actives)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=ohmysafe.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-13"
  },
  {
   "domaine": "halfri.myshopify.com",
@@ -65933,9 +66015,23 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T02:03:28+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 15,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-05",
+   "liens": "15 vers /products/halfri-starkt-som-skruv-enkelt-som-tejp (page Claro Sverige), du 05/11",
+   "note": "trop jeune (05/11) et trop petit (15 actives)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=halfri.myshopify.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-05"
  },
  {
   "domaine": "sonekla.com",
@@ -65960,9 +66056,24 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T02:03:28+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 14,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": false,
+   "plus_ancienne_pub": "2026-11-05",
+   "liens": "14 vers /products/alarme-personnelle-de-securite (page Sonékla), du 05/11",
+   "note": "trop jeune (05/11) et trop petit (14 actives)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=sonekla.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-05",
+  "produit_pubs": "alarme personnelle de sécurité (/products/alarme-personnelle-de-securite), pas l'EKLA 130 vu dans TT"
  },
  {
   "domaine": "mydreamo.fr",
@@ -66279,10 +66390,25 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T02:38:28+01:00",
   "par": "session principale (TT sans agent)",
-  "note": "« Dinosaur Valley », 111 ads TT : vérifier si c'est un livre personnalisé (hors règles)"
+  "note": "« Dinosaur Valley », 111 ads TT : vérifier si c'est un livre personnalisé (hors règles)",
+  "meta": {
+   "actives": 130,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": false,
+   "plus_ancienne_pub": "2026-11-06",
+   "liens": "100 lues sur 130, toutes vers bloopstories.com/ (accueil), page BloopStories, depuis le 06/11",
+   "note": "liens vers l'accueil ; trop jeune",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=bloopstories.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "raison": "liens vers la page d'accueil : 130 actives, 100 lues, toutes vers bloopstories.com/ (pas une fiche produit) ; en plus toutes lancées le 06/11",
+  "rejete_le": "2026-11-14"
  },
  {
   "domaine": "getpuppers.com",
@@ -67692,6 +67818,30 @@
   "priorite": "moyenne",
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T04:33:20+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "5cxweu-qn.myshopify.com",
+  "produit": "Pelet soba",
+  "fiche": "https://5cxweu-qn.myshopify.com/products/pelet-soba",
+  "prix": 2499,
+  "devise": "TRY",
+  "niche": "sans niche",
+  "passe": "site : nouveautés (créées depuis le 01/11), ≤ 5 fiches, ≥ 30 ads, tri newest",
+  "tt": {
+   "ads": 53,
+   "fiches": 1,
+   "creation": "2026-11-03",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    5,
+    35
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T04:38:15+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
