@@ -37,7 +37,7 @@ Tout dépend de leur hauteur. Mesurez l'espace libre sous votre plan, puis compa
 
 Plus basse qu'on ne le pense. Une assise de 60 à 65 cm, devant un plan de 85 à 95 cm, évite de grimper ; les pieds trouvent le **repose-pieds** sans le chercher. S'installer sur un siège haut n'est pas évident à tout âge, et les accoudoirs donnent la prise qui manque. Notre chaise en velours noir s'assoit à 60 cm ; les modèles réglables les plus bas descendent à 53 ou 55 cm, puis remontent pour le reste de la famille sans rien perdre de leur **confort de repas**.
 
-Pour un dossier tressé, voyez nos [chaises de bar en osier](/collections/chaise-de-bar-en-osier) ; pour l'assise qui tourne, nos [chaises de bar pivotantes](/collections/chaise-de-bar-pivotante).
+Pour un dossier tressé, voyez nos [chaises de bar en osier](/collections/chaise-de-bar-en-osier) ; pour l'assise qui tourne, nos [chaises de bar pivotantes](/collections/chaise-de-bar-pivotante). Vous hésitez encore ? Toute la gamme est réunie dans nos [chaises de bar](/collections/chaise-de-bar).
 
 <!-- faq -->
 

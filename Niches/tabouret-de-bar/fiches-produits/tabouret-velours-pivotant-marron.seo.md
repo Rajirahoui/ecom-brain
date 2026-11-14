@@ -36,23 +36,21 @@ Provisoire : **219.90 €** le lot de 2 (fournisseur 85.94 € × 2,5, arrondi �
 
 ## Description
 
-**Acheter un tabouret de bar en ligne, c'est deviner la hauteur.** Celui-ci se règle avec la manette sous l'assise, de 53 à 73 cm : chacun sa hauteur, autour d'un îlot central, d'un plan snack ou d'un bar. Pour un îlot de 90 cm, réglez l'assise vers 63 cm : il reste environ 27 cm pour les jambes.
+**Ce tabouret de bar pivotant en velours marron** apporte une couleur chaude, entre chocolat et noisette, à l'îlot. Il tourne à 360°, se règle de 53 à 73 cm et cale les bras sur des accoudoirs. Vendu par lot de 2.
 
-### Un tabouret de bar en velours fait pour les repas
+### Un tabouret de bar marron au toucher doux
 
-- Un dossier qui monte à 37 cm au-dessus de l'assise et se prolonge en accoudoirs : on reste adossé du petit-déjeuner au dîner.
-- Une assise de 41 cm de large et 38 cm de profondeur.
-- Un repose-pieds rond pour ne pas avoir les jambes dans le vide.
+Son **tissu effet velours** marron a le toucher doux et les reflets du velours, avec un entretien plus facile. Le marron, un ton profond et chaleureux, réchauffe une cuisine blanche et s'accorde au bois, au cuir, au laiton. Le **dossier enveloppant** de 37 cm se prolonge en accoudoirs, comme un fauteuil, pour un confort cocooning.
 
-### Un tabouret de bar sur vérin à gaz et socle de 41 cm
+### Un tabouret de bar pivotant et réglable
 
-Le tabouret repose sur un vérin à gaz et un socle rond en métal noir de 41 cm de diamètre. Le fabricant annonce une charge maximale de 150 kg. L'assise pivote à 360° : on se tourne vers la cuisine ou vers la pièce sans reculer le tabouret.
+Une **rotation à 360°** permet de se lever sans racler le sol ni reculer le siège. Le vérin à gaz règle l'assise de 53 à 73 cm, pour un **plan de 80 à 100 cm**. Le socle rond de 41 cm en métal noir reste fixe pendant que l'assise tourne. Le fabricant annonce 150 kg ; largeur, accoudoirs compris : 51 cm.
 
-### Un tabouret de bar en velours marron, doux au toucher
+### Monter et entretenir ce tabouret de bar
 
-Un tissu effet velours marron chocolat, matelassé en losanges sur le dossier et les accoudoirs. Le poil change de reflet selon le sens où on le caresse : c'est l'aspect normal du velours.
+Il arrive en kit, outils fournis : socle, vérin et assise s'emboîtent puis se vissent en quelques minutes. Au quotidien, une brosse douce dans le sens du tissu suffit, et une goutte de graisse sur la platine garde la rotation silencieuse.
 
-Livré en kit avec les outils, par lot de 2.
+Voyez tous nos tabourets de bar en velours et nos tabourets de bar marron. Pour une assise fixe, le tabouret de bar en velours noir à accoudoirs s'assoit à 60 cm.
 
 ## Caractéristiques
 

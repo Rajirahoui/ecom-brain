@@ -36,21 +36,21 @@ Provisoire : **359.90 €** le lot de 4 (fournisseur 140.98 € × 2,5, arrondi 
 
 ## Description
 
-**Un tabouret de bar terracotta, doux et chaleureux, vendu par 4.** Une assise ronde et un dossier arrondi en tissu chenille, sur une structure en métal noir. Assise à 65 cm, pour un îlot ou un plan snack de 90 à 95 cm.
+**Ce tabouret de bar terracotta** habille l'îlot d'une couleur d'argile cuite, entre la brique et l'ocre. Sa chenille douce, son dossier arrondi et ses pieds en métal noir en font la **touche de couleur** d'une cuisine sobre. Vendu par lot de 4, de quoi équiper tout un îlot.
 
-### Le tabouret de bar terracotta en chenille
+### Un tabouret de bar en chenille terracotta, doux et chaleureux
 
-- Un tissu chenille terracotta, doux au toucher.
-- Une assise ronde de 40 cm, rembourrée sur 5 cm.
-- Un dossier en bandeau arrondi qui soutient le bas du dos.
+La **chenille** est un tissu velouté et dense, plus simple à entretenir qu'un velours côtelé : une brosse douce dans le sens des fibres, une éponge à peine humide sur une tache. Son terracotta, entre rouille et argile, installe une ambiance méditerranéenne sans folklore. L'**assise ronde de 40 cm** est rembourrée sur 5 cm, et le dossier en bandeau arrondi tient le bas du dos sans l'enfermer.
 
-### Un tabouret de bar à la bonne hauteur
+### Quelle hauteur de plan pour ce tabouret de bar de 65 cm ?
 
-Assise à 65 cm, hauteur totale de 93 cm : il convient à un plan de 90 à 95 cm et se glisse dessous. Le cadre en métal noir sert de repose-pieds.
+Son assise est fixe à 65 cm, pour un **plan de 90 à 95 cm** : la hauteur d'un plan de travail ou d'un îlot de cuisine standard. Il reste 25 à 30 cm pour glisser les genoux sous le plan. Le cadre en métal noir qui relie les pieds sert de repose-pieds. Hauteur totale : 93 cm ; encombrement au sol : 46 × 47 cm.
 
-### Un tabouret de bar qui réchauffe la cuisine
+### Avec quoi marier un tabouret de bar terracotta ?
 
-Le terracotta s'accorde au bois, au blanc et au béton, et donne une touche chaude à un coin repas moderne. Par lot de 4.
+Les tons chauds l'aiment : un plan en bois naturel, un sol en béton ciré, une suspension en laiton. Dans une cuisine blanche, il devient la seule couleur de la pièce, et c'est souvent le plus réussi. Le lot de 4 couvre un îlot de 240 cm, à 60 cm par place.
+
+Retrouvez nos chaises de bar terracotta et nos tabourets de bar en tissu. Pour un esprit plus brut, voyez le tabouret de bar rond en bois d'acacia.
 
 ## Caractéristiques
 

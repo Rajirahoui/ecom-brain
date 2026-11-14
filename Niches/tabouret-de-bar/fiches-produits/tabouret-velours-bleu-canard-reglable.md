@@ -36,21 +36,21 @@ Provisoire : **259.90 €** le lot de 2 (fournisseur 101.65 € × 2,5, arrondi 
 
 ## Description
 
-**Un tabouret de bar bleu canard, réglable en hauteur.** Une assise et un dossier arrondi en velours bleu canard, sur un vérin à gaz et un pied rond noir. L'assise se règle de 60 à 82 cm, pour un plan de 85 à 110 cm.
+**Ce tabouret de bar bleu canard** joue entre le bleu et le vert, une teinte profonde qui change avec la lumière. Son tissu effet velours, ses surpiqûres verticales et son pied noir en font une pièce de caractère, réglable de 60 à 82 cm. Vendu par lot de 2.
 
-### Le tabouret de bar bleu canard en velours
+### Un tabouret de bar velours bleu canard
 
-- Un velours bleu canard, profond et doux au toucher.
-- Un dossier arrondi à surpiqûres verticales, qui enveloppe le dos.
-- Une assise rembourrée de mousse.
+Le bleu canard doit son nom aux plumes du colvert : un **vert-bleu** profond, proche du bleu pétrole. Sur ce **tissu effet velours**, il prend des reflets plus bleus le jour, plus verts le soir. Les **surpiqûres verticales** du dossier arrondi de 26 cm rythment la silhouette.
 
-### Un tabouret de bar réglable en hauteur
+### Comment régler ce tabouret de bar bleu canard ?
 
-Une manette sous l'assise commande le vérin à gaz : de 60 à 82 cm, il s'adapte à un plan de travail comme à un bar. Le repose-pieds noir suit la hauteur.
+Un vérin à gaz règle l'assise de 60 à 82 cm, pour un **plan de 85 à 110 cm**. Le pied rond de 38,5 cm en acier noir repose sur un anneau antidérapant ; le fabricant annonce 120 kg. Assise de 43 × 40 cm ; hauteur totale de 84 à 106 cm.
 
-### Un tabouret de bar qui donne du caractère
+### Avec quoi marier un tabouret de bar bleu canard ?
 
-Le bleu canard tranche avec le bois clair, le blanc et le laiton, et donne de la profondeur à une cuisine claire. Par lot de 2.
+Le jaune moutarde, le laiton et le bois foncé créent une ambiance cosy, presque Art déco. Dans une cuisine blanche, le bleu canard apporte un contraste chaleureux. Une brosse douce, dans le sens du tissu, garde son aspect velouté.
+
+Voyez tous nos tabourets de bar bleu canard et nos tabourets de bar bleus. Pour un ton plus chaud, le tabouret de bar simili cuir marron capitonné a l'esprit club.
 
 ## Caractéristiques
 

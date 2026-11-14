@@ -36,21 +36,21 @@ Provisoire : **389.90 €** le lot de 4 (fournisseur 153.57 € × 2,5, arrondi 
 
 ## Description
 
-**Un tabouret de bar industriel en métal noir, vendu par 4.** Une assise carrée de 31 cm sur quatre pieds évasés, un renfort en X sous l'assise et des barreaux repose-pieds. Assise à 76 cm, pour un bar ou un îlot de 100 à 105 cm.
+**Ce tabouret de bar empilable en métal noir** se range en pile contre un mur et ressort quand on reçoit. Tout en métal, avec une poignée découpée dans l'assise, il a l'allure des sièges d'atelier. Vendu par lot de 4.
 
-### Le tabouret de bar industriel en métal
+### Un tabouret de bar en métal qui s'empile
 
-- Une silhouette d'atelier, tout en métal noir brillant.
-- Une poignée découpée dans l'assise, pour le déplacer d'une main.
-- Un renfort en X sous l'assise et des patins antidérapants sous les pieds.
+L'assise carrée de 31 × 31 cm porte une **poignée découpée** : on soulève le tabouret d'une main. Sous l'assise, une **structure en X** rigidifie l'ensemble, et des barreaux sur les quatre côtés servent de repose-pieds en barre. Quatre tabourets empilés tiennent la place d'un seul.
 
-### Un tabouret de bar à la bonne hauteur
+### Quelle hauteur de plan pour ce tabouret de bar de 76 cm ?
 
-Assise à 76 cm : il convient à un plan de 100 à 105 cm. Les barreaux en métal, sur les quatre côtés, servent de repose-pieds.
+Son assise fixe à 76 cm convient à un bar ou à une table haute de **100 à 105 cm**. Au sol, il occupe 43 × 43 cm. Des **patins antidérapants** sous chaque pied l'empêchent de glisser et protègent le carrelage.
 
-### Un tabouret de bar empilable
+### Le tabouret de bar esprit usine
 
-Les quatre tabourets s'emboîtent les uns sur les autres : on libère la cuisine en un geste, et on les ressort quand les amis arrivent.
+Métal noir, lignes droites, aucun ornement : il vient tout droit de l'esprit usine et des lofts. Il s'accorde à une brique apparente, à un plan en bois recyclé ou à une cuisine blanche qu'il souligne d'un trait noir. Un coup d'éponge suffit à l'entretenir.
+
+Voyez tous nos tabourets de bar industriels et nos tabourets de bar en métal. Pour une matière plus douce, le tabouret de bar cannage et bois teinte noyer joue la carte naturelle.
 
 ## Caractéristiques
 

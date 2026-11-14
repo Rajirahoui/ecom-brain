@@ -37,7 +37,7 @@ Dix centimètres, et un plan différent. Une chaise de bar de 75 cm sert un **ba
 
 Mesurez avant d'acheter, du sol au point le plus haut de l'assise, coussin compris. Méfiez-vous des fiches vagues, qui donnent la hauteur totale à la place de l'assise : dix centimètres d'erreur suffisent à rendre une chaise inutilisable. Vérifiez aussi que vos pieds touchent le repose-pieds une fois assis. Nos fiches donnent l'**assise réelle**, de 64,5 à 66,5 cm, et la **hauteur totale**, dossier compris.
 
-Pour une matière plus noble, voyez nos [chaises de bar en cuir](/collections/chaise-de-bar-cuir) ; pour un plan de hauteur variable, nos [chaises de bar réglables](/collections/chaise-de-bar-reglable).
+Pour une matière plus noble, voyez nos [chaises de bar en cuir](/collections/chaise-de-bar-cuir) ; pour un plan de hauteur variable, nos [chaises de bar réglables](/collections/chaise-de-bar-reglable). Pour comparer tous les modèles, retrouvez [toutes nos chaises de bar](/collections/chaise-de-bar).
 
 <!-- faq -->
 

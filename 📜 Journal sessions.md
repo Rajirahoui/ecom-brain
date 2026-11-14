@@ -8,6 +8,30 @@ updated: 2026-11-13
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-14] — Tabouret de bar : 36 produits EN LIGNE, descriptions SEO, maillage (après-midi, PC Windows)
+
+- **Ordre de Raji** : passer en actif tous les produits existants, les ranger dans les collections, faire le maillage (entre produits, et entre collections mères et filles) et des descriptions SEO avec la sémantique.
+- **Passés en actif et publiés sur l'Online Store : les 36 produits créés.** Les 23 fiches qui n'ont pas encore de carrousel restent à créer.
+- **Collections** : elles sont automatiques, par tag. Chacune des 58 contient au moins un produit actif.
+- **Descriptions** : les 36 sont réécrites, avec 250 à 330 mots chacune. Elles respectent les règles suivantes :
+  - « tabouret de bar » est dans chaque H2 ;
+  - chaque description a de 4 à 7 `<strong>` ;
+  - elle contient au moins 4 mots de la sémantique de sa collection mère ;
+  - les faits viennent des fiches, avec des matières honnêtes ;
+  - aucun mot interdit n'apparaît ;
+  - une espace insécable précède ? : ; !
+  - Outil : `_Scripts/tb_descriptions_seo.py`, testé par `test_tb_descriptions_seo.py`. Il contrôle les descriptions, les envoie, passe les produits en actif et les publie sur l'Online Store.
+- **Maillage des produits** : la règle est celle du cerveau 01, § 6. Chaque fiche porte 3 liens :
+  - sa collection mère (son 1er tag) ;
+  - une 2e collection ;
+  - le produit suivant dans une boucle fermée unique, triée par collection mère dans l'ordre du menu.
+  - Chaque fiche émet donc un lien vers un produit et en reçoit un.
+- **Maillage des collections** :
+  - les 19 collections filles de « Chaises de bar » qui ne liaient pas encore leur mère `chaise-de-bar` la lient maintenant ;
+  - la mère descend vers 5 filles : bois, réglable, cuisine, rotin et pliante.
+  - Les boucles fermées par colonne restent en place. Les colonnes de tabourets ont l'accueil pour mère, et elles y remontent par le logo et le méga-menu.
+- **À refaire quand les 23 fiches restantes seront créées** : écrire leurs descriptions, puis relancer `tb_descriptions_seo.py` sur toutes les fiches. La boucle de maillage change quand des produits s'ajoutent.
+
 ## [2026-11-14] — Tabouret de bar : titres SEO des 59 fiches produits (après-midi, PC Windows)
 
 - **Demande de Raji** : les meilleurs titres produits pour le SEO, à partir des données SEMrush seulement (fichier `2026-11-02 — Mots-clés tabouret de bar (SEMrush FR).xlsx`, onglets Fiches produits et Collections).

@@ -36,21 +36,21 @@ Provisoire : **169.90 €** le lot de 2 (fournisseur 67.96 € × 2,5, arrondi �
 
 ## Description
 
-**Un tabouret de bar pliant avec un vrai dossier.** Une assise et un haut dossier en résine noire, sur un cadre en acier noir. Assise à 77 cm, pour une table haute ou un mange-debout de 105 à 110 cm, sur la terrasse comme à l'intérieur.
+**Ce tabouret de bar pliant à haut dossier** offre un vrai dossier, une assise large et une poignée pour le porter. En résine noire et acier, il passe de la cuisine à la terrasse, puis se replie à plat. Vendu par lot de 2.
 
-### Un tabouret de bar pliant à haut dossier
+### Un tabouret de bar pliant au vrai dossier
 
-- Un dossier haut, qui tient le dos pendant tout le repas.
-- Une poignée découpée dans le dossier pour le porter.
-- Un arceau en acier à l'avant, pour poser les pieds.
+Le dossier en résine noire monte jusqu'à 120 cm de hauteur totale, avec une **poignée découpée** pour soulever le tabouret. L'assise de 39 × 39 cm, en résine texturée, est plus large que celle d'un pliant classique. Le fabricant annonce **150 kg** par tabouret, sur une structure en tubes d'acier noir.
 
-### Un tabouret de bar de 77 cm pour table haute
+### Quelle hauteur pour ce tabouret de bar de 77 cm ?
 
-Assise à 77 cm, hauteur totale de 120 cm : il convient à une table haute ou un mange-debout de 105 à 110 cm. L'assise de 39 × 39 cm est creusée pour le confort.
+L'assise fixe à 77 cm convient à une table haute ou à un bar de **105 à 110 cm**. Un arceau en acier, à l'avant, sert de repose-pieds. Dehors, il accompagne un mange-debout sur la terrasse ou le balcon.
 
-### Le tabouret de bar pour la terrasse et les fêtes
+### Un tabouret de bar pliant, rangé en un geste
 
-Résine et acier : il va dehors pour un anniversaire, un barbecue ou un mariage, puis se replie à plat. Le fabricant annonce 150 kg par tabouret. Par lot de 2.
+Plié, il **se range à plat** dans un coin, un abri de jardin ou derrière une porte. Ce gain de place compte dans un studio comme dans une maison où l'on reçoit souvent. La résine se lave à l'eau ; rentrez-le l'hiver pour qu'il traverse les saisons.
+
+Voyez tous nos tabourets de bar pliants et nos tabourets de bar d'extérieur. Pour la cuisine, le tabouret de bar noir réglable à dossier ajouré se règle en hauteur.
 
 ## Caractéristiques
 

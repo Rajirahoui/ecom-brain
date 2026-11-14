@@ -39,7 +39,7 @@ L'osier vient du saule : de jeunes rameaux souples, tressés en vannerie. Le rot
 
 Le rotin plie sans casser, et c'est ce qui en fait un matériau de mobilier depuis plus d'un siècle. Sur nos modèles, le poids repose sur un cadre en bois ou en acier, pas sur le tressage seul. Ce qui l'abîme, c'est la **pluie** et le soleil direct, qui dessèchent la fibre ; à l'intérieur, un chiffon humide et une **huile de lin** par an suffisent.
 
-Pour un petit espace, voyez nos [chaises de bar pliantes](/collections/chaise-de-bar-pliante) ; pour une vannerie plus blonde, nos [chaises de bar en osier](/collections/chaise-de-bar-en-osier).
+Pour un petit espace, voyez nos [chaises de bar pliantes](/collections/chaise-de-bar-pliante) ; pour une vannerie plus blonde, nos [chaises de bar en osier](/collections/chaise-de-bar-en-osier). Vous hésitez encore ? Toute la gamme est réunie dans nos [chaises de bar](/collections/chaise-de-bar).
 
 <!-- faq -->
 

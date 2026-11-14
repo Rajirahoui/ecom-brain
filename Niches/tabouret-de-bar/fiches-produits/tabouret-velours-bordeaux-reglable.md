@@ -36,21 +36,21 @@ Provisoire : **189.90 €** le lot de 2 (fournisseur 75.91 € × 2,5, arrondi �
 
 ## Description
 
-**Un tabouret de bar en velours bordeaux, réglable en hauteur.** Une assise baquet capitonnée en carrés, sur un vérin à gaz et un pied rond en métal noir. L'assise se règle de 59,5 à 81 cm, pour un plan de 85 à 110 cm.
+**Ce tabouret de bar en velours bordeaux** réunit un capitonnage en carrés et une assise baquet qui enveloppe le dos. Réglable de 59,5 à 81 cm, il a l'élégance d'un fauteuil de club à hauteur d'îlot. Vendu par lot de 2.
 
-### Le tabouret de bar en velours bordeaux
+### Un tabouret de bar velours capitonné
 
-- Un velours doux, capitonné en carrés.
-- Une assise baquet au dossier enveloppant de 23,5 cm.
-- Un bordeaux profond qui réchauffe une cuisine blanche, grise ou en bois.
+Le **capitonné en carrés** tend le velours et dessine des ombres régulières sur l'assise. Le bordeaux, un ton profond entre le rouge et le lie-de-vin, prend des **reflets** presque noirs à contre-jour. Le dossier enveloppant de 23,5 cm prolonge l'assise et tient le bas du dos, pour un vrai moment cocooning.
 
-### Un tabouret de bar réglable en hauteur
+### Quelle hauteur pour ce tabouret de bar réglable ?
 
-Une manette sous l'assise commande le vérin à gaz : de 59,5 à 81 cm, il passe d'un plan de travail à un bar. L'anneau repose-pieds suit la hauteur.
+Un vérin à gaz règle l'assise de 59,5 à 81 cm : de quoi servir un **plan de 85 à 110 cm**, du plan de travail au bar haut. Le pied rond de 38,5 cm et l'anneau repose-pieds sont en métal noir mat. Hauteur totale : de 82,5 à 104 cm ; assise de 42,5 × 35 cm.
 
-### Un tabouret de bar stable
+### Un tabouret de bar bordeaux pour une cuisine chaleureuse
 
-Un pied rond en métal noir de 38,5 cm de diamètre, une colonne et un anneau repose-pieds noirs mats. Par lot de 2.
+Le bordeaux aime le **bois foncé**, le gris anthracite et le laiton. Dans une cuisine blanche, il apporte une note chaude et chic, loin du rouge vif. Une brosse douce, dans le sens du poil, garde le velours net ; un rouleau adhésif vient à bout des poils de chat.
+
+Voyez tous nos tabourets de bar en velours et nos tabourets de bar rouges. Pour un style plus lumineux, le tabouret de bar en velours crème et doré joue l'Art déco.
 
 ## Caractéristiques
 

@@ -36,23 +36,21 @@ Provisoire : **299.90 €** le lot de 2 (fournisseur 119.38 € × 2,5, arrondi 
 
 ## Description
 
-**Ce tabouret de bar ne se règle pas : son assise est à 66,5 cm du sol.** Sous un plan de travail ou un îlot standard de 90 à 95 cm, il laisse 25 à 30 cm pour les jambes, l'écart qu'il faut pour être bien installé. Mesurez votre plan avant de commander : au-delà de 95 cm, choisissez un tabouret réglable.
+**Ce tabouret de bar simili cuir marron** a l'allure d'un fauteuil de club : un dossier capitonné, une assise épaisse de 9 cm et une couleur cognac. Sur quatre pieds en acier, il s'assoit à 66,5 cm. Vendu par lot de 2.
 
-### Un tabouret de bar avec dossier, fait pour manger
+### Un tabouret de bar marron cognac, esprit club
 
-- Un coussin de 9 cm d'épaisseur sur une assise de 46 cm de large.
-- Un dossier capitonné de 43 cm de large, qui tient le bas du dos pendant le repas.
-- Un repose-pieds rond, fixé aux quatre pieds.
+Le **marron cognac**, entre le camel et le chocolat, réchauffe un îlot comme le cuir des clubs anglais. Le revêtement est un simili cuir (PU) : il garde ce ton chaleureux sans craindre les taches de cuisine. Le **dossier capitonné**, large de 43 cm, tend la matière et ajoute du relief.
 
-### Un tabouret de bar sur quatre pieds en acier, avec patins
+### Quelle hauteur de plan pour ce tabouret de bar de 66,5 cm ?
 
-Quatre pieds carrés en acier noir, reliés par le repose-pieds, avec des patins dessous pour ne pas rayer le sol. Le fabricant annonce une charge maximale de 150 kg.
+L'assise fixe à 66,5 cm convient à un **plan de 90 à 95 cm**, celui d'un îlot de cuisine standard. Son **coussin de 9 cm** mesure 46 × 39,5 cm. Les quatre pieds en acier, reliés par un repose-pieds, reposent sur des patins ; le fabricant annonce 150 kg. Hauteur totale : 98 cm.
 
-### Un tabouret de bar en simili cuir cognac qui se nettoie à l'éponge
+### Un tabouret de bar vintage, facile à entretenir
 
-Un simili cuir marron cognac au grain légèrement vieilli, l'esprit bistrot sans l'entretien du cuir. Le fabricant le donne comme facile à nettoyer : une éponge humide suffit, même après un café renversé.
+Il apporte un esprit bistrot ou vintage, avec du bois teinte noyer et une suspension en laiton. Un café renversé s'essuie d'un coup d'éponge, sans laisser de trace. Le simili ne se patine pas comme un cuir véritable, mais il garde sa couleur.
 
-Par lot de 2. Hauteur totale 98 cm : il ne se range pas sous un plan de 90 cm.
+Voyez tous nos tabourets de bar marron et nos tabourets de bar de 65 cm. Plus nordique, le tabouret de bar en bois avec dossier blanc s'assoit à la même hauteur.
 
 ## Caractéristiques
 

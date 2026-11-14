@@ -36,21 +36,21 @@ Provisoire : **139.90 €** le lot de 2 (fournisseur 54.57 € × 2,5, arrondi �
 
 ## Description
 
-**Un tabouret de bar en plastique noir, léger et graphique.** Une coque enveloppante au dossier ajouré en losanges, posée sur quatre pieds fuselés en métal noir. Assise à 64,5 cm, pour un îlot ou un plan snack de 90 à 95 cm.
+**Ce tabouret de bar design noir** associe une coque en polypropylène, un dossier ajouré en losanges et des pieds fuselés en métal noir. Il s'essuie d'un coup d'éponge et s'assoit à 64,5 cm. Vendu par lot de 2.
 
-### Le tabouret de bar plastique à dossier ajouré
+### Un tabouret de bar en polypropylène, pratique et léger
 
-- Une coque moulée en plastique PP, qui épouse le dos et les hanches.
-- Un dossier bas ajouré en losanges, qui allège la silhouette.
-- Quatre pieds fuselés en métal noir et un cadre repose-pieds.
+La coque est en **polypropylène**, un plastique mat et souple, moulé d'une seule pièce par injection : pas de joint où la saleté s'accroche. Ce tabouret léger et lavable supporte le jus de fruit, le feutre des enfants et les miettes du goûter. Son **entretien facile** en fait un siège de cuisine familiale.
 
-### Un tabouret de bar à la bonne hauteur
+### Un tabouret de bar à dossier ajouré
 
-Assise à 64,5 cm, hauteur totale de 84,5 cm : il convient à un plan de 90 à 95 cm et se glisse dessous. Le cadre en métal sert de repose-pieds sur les quatre côtés.
+Le **dossier ajouré en losanges**, haut de 21,5 cm, cale le bas du dos et allège la silhouette. Les pieds fuselés en métal noir sont reliés par un cadre repose-pieds sur les quatre côtés. Hauteur totale : 84,5 cm ; encombrement au sol : 44 × 47 cm.
 
-### Un tabouret de bar facile à vivre
+### Quelle hauteur de plan pour ce tabouret de bar de 64,5 cm ?
 
-Le plastique s'essuie d'un coup d'éponge : idéal pour un coin repas où l'on mange tous les jours, avec des enfants. Par lot de 2.
+L'assise fixe à 64,5 cm convient à un **plan de 90 à 95 cm**. Assez basse, elle permet aux enfants de grimper seuls. Le noir mat, graphique, s'accorde à une cuisine blanche comme à un plan en bois.
+
+Voyez tous nos tabourets de bar en plastique et nos tabourets de bar noirs. Pour la terrasse, le tabouret de bar pliant effet rotin sort dehors.
 
 ## Caractéristiques
 

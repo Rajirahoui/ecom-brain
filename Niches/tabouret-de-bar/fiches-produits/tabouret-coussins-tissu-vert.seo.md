@@ -36,21 +36,21 @@ Provisoire : **229.90 €** le lot de 2 (fournisseur 89.40 € × 2,5, arrondi �
 
 ## Description
 
-**Une assise dure, c'est la plainte qui revient quand on mange sur un tabouret de bar.** Celui-ci a deux coussins superposés sous vous, et un dossier rembourré avec un coussin lombaire au milieu pour le maintien du bas du dos.
+**Ce tabouret de bar confortable avec dossier** double l'épaisseur de l'assise et ajoute un coussin lombaire au creux du dos. Habillé d'un tissu vert sapin, il se règle de 63 à 85 cm : un siège pour manger midi et soir. Vendu par lot de 2.
 
-### Un tabouret de bar confortable qui suit votre plan
+### Un tabouret de bar confortable, à double coussin
 
-La manette sous l'assise règle la hauteur de 63 à 85 cm grâce au vérin à gaz. Pour un îlot de 90 cm, placez l'assise vers 63 cm ; pour un bar de 110 cm, montez-la au maximum.
+L'assise de 48 × 40 cm superpose **deux coussins** : l'épaisseur d'un fauteuil, à hauteur d'îlot. Le dossier de 50 cm de large porte un **coussin lombaire** qui soutient le bas du dos pendant les repas longs. Le fabricant annonce 136 kg.
 
-### Un tabouret de bar sur vérin à gaz et socle de 36 cm
+### Un tabouret de bar vert sapin, apaisant
 
-Un vérin à gaz noir sur un socle rond en métal de 36 cm. Le fabricant annonce 300 livres, soit 136 kg.
+Le **vert sapin** est un vert profond, proche du vert émeraude et loin du vert anis. Végétal et apaisant, il fait entrer la nature dans la cuisine sans effet criard. Il aime le bois, le laiton et le blanc, et se marie bien avec un plan en chêne clair.
 
-### Un tabouret de bar vert sapin, doux au toucher
+### Comment régler ce tabouret de bar vert ?
 
-Un dossier ovale de 50 cm de large, tenu par un arceau en métal noir, et une assise de 48 × 40 cm. Le tissu vert sapin, doux au toucher, apporte une touche végétale à une cuisine blanche ou en bois. Pas d'accoudoirs ; le dossier, bas, tient le bas du dos.
+Un vérin à gaz règle l'assise de 63 à 85 cm, pour un **plan de 90 à 110 cm**. L'arceau, le repose-pieds et le socle rond de 36 cm sont en métal noir. Un passage d'aspirateur sur les coussins, chaque semaine, garde le tissu net.
 
-Par lot de 2.
+Voyez tous nos tabourets de bar verts et nos tabourets de bar en tissu. Plus neutre, le tabouret de bar gris chromé à accoudoirs se règle lui aussi.
 
 ## Caractéristiques
 

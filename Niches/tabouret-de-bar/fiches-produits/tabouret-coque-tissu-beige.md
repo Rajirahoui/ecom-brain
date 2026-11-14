@@ -36,23 +36,21 @@ Provisoire : **209.90 €** le lot de 2 (fournisseur 80.84 € × 2,5, arrondi �
 
 ## Description
 
-**Un tabouret de bar beige à dossier coquille, qui suit la hauteur de votre plan.** La manette sous l'assise règle la hauteur de 63 à 85 cm grâce au vérin à gaz : chacun sa hauteur, autour d'un îlot central de 90 cm comme d'un bar de 110 cm.
+**Ce tabouret de bar réglable avec dossier** enveloppe le dos d'une coque en tissu beige, sur un pied central noir. Il se règle de 63 à 85 cm et apporte à l'îlot la douceur des tons naturels. Vendu par lot de 2.
 
-### Un tabouret de bar à coque en tissu qui enveloppe le dos
+### Un tabouret de bar beige à dossier coquille
 
-- Un dossier en coquille de 45 cm de large et 37 cm de haut, matelassé de nervures verticales.
-- Une assise de 49 cm de large, rembourrée de mousse.
-- Un repose-pieds rond pour ne pas avoir les jambes dans le vide.
+Le **dossier coquille**, large de 45 cm et haut de 37 cm, cale le dos et les flancs comme un petit fauteuil. Le tissu beige, que le fabricant décrit comme un velours, couvre une assise rembourrée de 49 cm de large. Entre le sable et le crème, ce beige relie le bois, le blanc et la pierre sans jamais crier.
 
-### Un tabouret de bar sur vérin à gaz et socle de 41,5 cm
+### Comment régler ce tabouret de bar beige ?
 
-Un vérin à gaz noir mat sur un socle rond en métal de 41,5 cm. Le fabricant annonce une charge maximale de 120 kg.
+Un **vérin à gaz** règle l'assise de 63 à 85 cm, pour un **plan de 90 à 110 cm** : un îlot de cuisine comme un bar haut. Le socle rond de 41,5 cm en métal noir assure l'appui ; le fabricant annonce 120 kg. Hauteur totale : de 90,5 à 112,5 cm.
 
-### Un tabouret de bar beige, doux et lumineux
+### Un tabouret de bar beige, esprit japandi
 
-Un tissu beige doux au toucher, qui éclaire une cuisine blanche comme une cuisine en bois. Un tissu clair marque plus vite qu'un simili : à garder en tête si les enfants y prennent le goûter tous les jours.
+Le beige sur **pied noir** donne une ligne graphique, typique du style japandi qui mêle douceur japonaise et confort scandinave. Associez-le à du bois clair, du lin et une touche de noir mat. Sur une tache de café, tamponnez vite à l'eau tiède, sans frotter.
 
-Par lot de 2.
+Voyez tous nos tabourets de bar beiges et nos tabourets de bar en tissu. Pour une couleur plus franche, le tabouret de bar confortable en tissu vert se règle aussi.
 
 ## Caractéristiques
 

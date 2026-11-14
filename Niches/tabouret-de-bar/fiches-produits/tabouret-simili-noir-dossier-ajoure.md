@@ -36,23 +36,21 @@ Provisoire : **199.90 €** le lot de 2 (fournisseur 79.73 € × 2,5, arrondi �
 
 ## Description
 
-**Un tabouret de bar noir, au dossier ajouré, qui suit la hauteur de votre plan.** La manette sous l'assise règle la hauteur de 61,5 à 83,5 cm grâce au vérin à gaz : chacun sa hauteur, autour d'un îlot central de 90 cm comme d'un bar de 110 cm.
+**Ce tabouret de bar noir réglable** associe un simili cuir anthracite, un dossier ajouré et un pied central en métal noir. Il se règle de 61,5 à 83,5 cm et s'essuie d'un coup d'éponge. Vendu par lot de 2.
 
-### Un tabouret de bar avec dossier, fait pour les repas
+### Un tabouret de bar noir au dossier ajouré
 
-- Un dossier de 25 cm, piqué de nervures verticales et séparé de l'assise par une ouverture qui allège la silhouette.
-- Une assise rembourrée de 42 cm de large et 35 cm de profondeur.
-- Un repose-pieds rond pour ne pas avoir les jambes dans le vide.
+Le **dossier ajouré** de 25 cm soutient le bas du dos tout en laissant passer le regard : la rangée reste légère, même en noir. Le revêtement est un **simili cuir anthracite**, un noir adouci qui montre moins la poussière visible sur un noir profond. L'assise rembourrée mesure 42 × 35 cm.
 
-### Un tabouret de bar sur vérin à gaz et socle de 41,5 cm
+### Comment régler ce tabouret de bar noir ?
 
-Un vérin à gaz noir mat sur un socle rond en métal de 41,5 cm de diamètre.
+Un **vérin à gaz** règle l'assise de 61,5 à 83,5 cm, pour un **plan de 90 à 110 cm** : l'îlot comme le bar haut. Le socle rond de 41,5 cm en métal noir assure l'appui. Hauteur totale : de 84 à 106 cm.
 
-### Un tabouret de bar en simili cuir anthracite qui se nettoie à l'éponge
+### Un tabouret de bar noir, intemporel et graphique
 
-Un simili cuir anthracite au grain légèrement vieilli. Une éponge humide suffit pour une tache : pratique pour un tabouret sur lequel on mange tous les jours.
+Le noir dessine l'îlot avec contraste dans une cuisine blanche, se marie au bois clair et au laiton dans une cuisine contemporaine. C'est un choix intemporel, qui supporte qu'on change la déco autour. Une éponge et de l'eau savonneuse suffisent à l'entretien.
 
-Par lot de 2.
+Voyez tous nos tabourets de bar noirs et nos tabourets de bar réglables. En couleur vive, le tabouret de bar rouge matelassé réglable a le même confort.
 
 ## Caractéristiques
 

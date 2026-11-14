@@ -36,21 +36,21 @@ Provisoire : **139.90 €** le lot de 2 (fournisseur 54.99 € × 2,5, arrondi �
 
 ## Description
 
-**Le tabouret de bar effet rotin qu'on sort pour l'apéritif.** Une assise ronde en résine tressée marron, posée sur un cadre en acier en croisillon. Assise à 80 cm, pour une table haute ou un bar de 105 à 110 cm, au jardin comme au salon.
+**Ce tabouret de bar pliant effet rotin** sort sur la terrasse quand on reçoit et se range derrière une porte le reste du temps. Assise ronde en résine tressée marron, structure en acier laqué, 2,4 kg seulement. Vendu par lot de 2.
 
-### Un tabouret de bar effet rotin, en résine
+### Un tabouret de bar pliant pour l'intérieur et l'extérieur
 
-- Le tressage du rotin, sans l'entretien : la résine s'essuie d'un chiffon humide.
-- Une poignée découpée dans l'assise pour le porter d'une main.
-- Un cadre en acier laqué marron, assorti à l'assise.
+L'assise est en **résine tressée effet rotin** : l'allure du rotin, sans sa peur de la pluie. Elle sèche vite et passe l'été sur un balcon ou une terrasse. Une poignée intégrée à l'assise permet de le porter d'une main. Le fabricant annonce 120 kg par tabouret.
 
-### Un tabouret de bar pliant de 80 cm
+### Comment se plie ce tabouret de bar ?
 
-Assise à 80 cm : la hauteur d'un mange-debout ou d'un bar de 105 à 110 cm. Deux barres basses servent de repose-pieds. Plié, il ne fait que 5 cm d'épaisseur.
+Ses pieds en croisillon se replient d'un geste : le **mécanisme de pliage** le ramène à 105 × 32,5 cm, sur 5 cm d'épaisseur. Il **se range à plat** dans un placard, derrière une porte ou contre un mur. Ce gain de place en fait le tabouret d'appoint idéal pour un studio.
 
-### Le tabouret de bar pour la terrasse et les fêtes
+### Quelle hauteur pour ce tabouret de bar de 80 cm ?
 
-Il va sur la terrasse, au jardin, au balcon ou en camping, et se range ensuite derrière une porte. Le fabricant annonce 120 kg par tabouret. Par lot de 2.
+L'assise fixe à 80 cm convient à une table haute ou à un bar de **105 à 110 cm**. Deux barres basses en acier servent de repose-pieds. Au sol, il n'occupe que 32,5 × 29 cm.
+
+Voyez tous nos tabourets de bar pliants et nos tabourets de bar en rotin. En noir, le tabouret de bar pliant noir de 80 cm a la même hauteur.
 
 ## Caractéristiques
 

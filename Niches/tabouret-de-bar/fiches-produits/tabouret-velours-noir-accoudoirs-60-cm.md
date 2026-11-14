@@ -36,21 +36,21 @@ Provisoire : **209.90 €** le lot de 2 (fournisseur 80.96 € × 2,5, arrondi �
 
 ## Description
 
-**Un tabouret de bar en velours noir, assis comme dans un fauteuil.** Une assise matelassée en losanges avec dossier et accoudoirs d'un seul tenant, sur quatre pieds en métal noir. Assise à 60 cm, pour un plan de 85 à 90 cm.
+**Ce tabouret de bar en velours noir** se vit comme un fauteuil : dossier et accoudoirs d'un seul tenant, velours matelassé en losanges, quatre pieds en métal noir. Son assise fixe à 60 cm en fait le siège des plans de travail bas. Vendu par lot de 2.
 
-### Le tabouret de bar velours à accoudoirs
+### Un tabouret de bar velours noir matelassé
 
-- Un velours noir doux, piqué en losanges.
-- Un dossier enveloppant qui se prolonge en accoudoirs.
-- Un rembourrage en mousse haute densité.
+Le velours noir est **matelassé en losanges** : les coutures creusent des ombres qui soulignent la forme et accrochent la lumière. Sous ce velours au toucher doux, une **mousse haute densité** garde sa tenue repas après repas. Les accoudoirs, intégrés au dossier, enveloppent le corps dans un esprit cocooning.
 
-### Un tabouret de bar à la bonne hauteur
+### Quelle hauteur de plan pour ce tabouret de bar de 60 cm ?
 
-Assise à 60 cm, hauteur totale de 90,5 cm : il convient à un plan de travail ou un comptoir de 85 à 90 cm. Le cadre en métal sert de repose-pieds et les patins se règlent sur un sol inégal.
+L'assise fixe à 60 cm convient à un **plan de 85 à 90 cm** : un plan de travail standard ou un comptoir bas. Hauteur totale : 90,5 cm ; encombrement : 51 × 51 cm. Des patins réglables sous chaque pied rattrapent un sol inégal, et le fabricant annonce 150 kg.
 
-### Un tabouret de bar chic pour la cuisine
+### Un tabouret de bar noir élégant et intemporel
 
-Le velours noir et le métal noir habillent une cuisine en bois, en marbre ou blanche. Par lot de 2.
+Le noir velouté a une **élégance** sobre, qui va avec le marbre, le bois clair ou une cuisine blanche. Il montre un peu la poussière : une brosse douce chaque semaine, dans le sens du poil, et un rouleau adhésif pour les poils du chat suffisent.
+
+Voyez tous nos tabourets de bar en velours et nos tabourets de bar noirs. Pour une assise qui tourne, le tabouret de bar pivotant en velours noir matelassé se règle en hauteur.
 
 ## Caractéristiques
 

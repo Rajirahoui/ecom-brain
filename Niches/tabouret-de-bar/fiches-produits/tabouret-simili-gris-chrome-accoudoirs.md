@@ -36,23 +36,21 @@ Provisoire : **209.90 €** le lot de 2 (fournisseur 82.74 € × 2,5, arrondi �
 
 ## Description
 
-**Un tabouret de bar avec accoudoirs, à la hauteur d'un plan de cuisine.** La manette sous l'assise règle la hauteur de 55 à 76 cm grâce au vérin à gaz : il convient aux plans de travail et aux îlots de 80 à 100 cm. Pour un bar de 110 cm, il reste trop bas.
+**Ce tabouret de bar gris chromé** pose les bras sur des accoudoirs gainés de simili cuir et le dos contre un dossier matelassé. Réglable de 55 à 76 cm, il s'essuie d'un coup d'éponge. Vendu par lot de 2.
 
-### Un tabouret de bar avec accoudoirs et dossier matelassé
+### Un tabouret de bar gris à accoudoirs
 
-- Un dossier de 30 cm, matelassé en carrés.
-- Deux accoudoirs en métal chromé, gainés de simili cuir, pour poser les bras pendant le repas.
-- Une assise rembourrée de 43 cm de large et 38 cm de profondeur, et un repose-pieds chromé.
+Les **accoudoirs en métal chromé** sont gainés de simili cuir gris, doux sous l'avant-bras. Le dossier matelassé de 30 cm et l'assise de 43 × 38 cm forment un siège de repas complet. Le gris, neutre et discret, est facile à associer : cuisine blanche, cuisine bois, béton ciré.
 
-### Un tabouret de bar sur vérin à gaz et socle chromé de 41 cm
+### Quelle hauteur de plan pour ce tabouret de bar réglable ?
 
-Un vérin à gaz chromé sur un socle rond de 41 cm, avec un anneau en caoutchouc dessous pour protéger le sol. Le fabricant annonce une charge maximale de 150 kg.
+Un vérin à gaz règle l'assise de 55 à 76 cm : la bonne plage pour un **plan de 80 à 100 cm**, celui de la plupart des cuisines. En position basse, un enfant ou une personne âgée s'y installe sans grimper. Le **socle chromé** de 41 cm repose sur un anneau en caoutchouc ; le fabricant annonce 150 kg.
 
-### Un tabouret de bar en simili cuir gris qui se nettoie à l'éponge
+### Un tabouret de bar en simili, intemporel et pratique
 
-Un simili cuir gris matelassé, avec des chromes brillants : un style net de bistrot moderne. Une éponge humide suffit pour une tache.
+Le **simili cuir** ne garde ni les taches ni les odeurs : une éponge et de l'eau savonneuse suffisent. Le gris chromé traverse les modes, et c'est ce qui en fait un choix intemporel pour une cuisine qu'on veut garder longtemps.
 
-Par lot de 2.
+Voyez tous nos tabourets de bar gris et nos tabourets de bar réglables. En couleur, le tabouret de bar bleu canard en velours se règle aussi.
 
 ## Caractéristiques
 

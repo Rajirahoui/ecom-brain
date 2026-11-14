@@ -36,23 +36,21 @@ Provisoire : **249.90 €** le lot de 2 (fournisseur 96.72 € × 2,5, arrondi �
 
 ## Description
 
-**Acheter un tabouret de bar en ligne, c'est deviner la hauteur.** Celui-ci se règle avec la manette sous l'assise, de 53 à 73 cm : chacun sa hauteur, autour d'un îlot central, d'un plan snack ou d'un bar. Pour un îlot de 90 cm, réglez l'assise vers 63 cm : il reste environ 27 cm pour les jambes.
+**Ce tabouret de bar pivotant** tourne à 360° : on s'assoit et on se relève sans reculer le siège. Son tissu effet velours gris ardoise, son dossier enveloppant et ses accoudoirs en font un siège confortable pour les repas comme pour le travail à l'îlot. Vendu par lot de 2.
 
-### Un tabouret de bar en velours gris fait pour les repas
+### Un tabouret de bar pivotant et confortable
 
-- Un dossier qui monte à 37 cm au-dessus de l'assise et se prolonge en accoudoirs : on reste adossé du petit-déjeuner au dîner.
-- Une assise de 41 cm de large et 38 cm de profondeur.
-- Un repose-pieds rond pour ne pas avoir les jambes dans le vide.
+Le dossier de 37 cm se prolonge en **accoudoirs**, comme un petit fauteuil. Le revêtement est un **tissu effet velours** gris ardoise, matelassé : le toucher doux du velours, avec un entretien plus simple. Largeur, accoudoirs compris : 51 cm ; assise de 41 × 38 cm.
 
-### Un tabouret de bar stable : vérin à gaz et socle de 41 cm
+### Quelle hauteur de plan pour ce tabouret de bar pivotant ?
 
-Le tabouret repose sur un vérin à gaz et un socle rond en métal noir de 41 cm de diamètre. Le fabricant annonce une charge maximale de 150 kg. L'assise pivote à 360° : on se tourne vers la cuisine ou vers la pièce sans reculer le tabouret.
+Le vérin à gaz règle l'assise de 53 à 73 cm : la plage idéale pour un **plan de 80 à 100 cm**, celui de la plupart des îlots et des plans de travail. En position basse, un enfant y monte seul. La **rotation à 360°** se fait sur une platine, au-dessus d'un socle rond de 41 cm qui reste immobile. Le fabricant annonce 150 kg.
 
-### Le velours gris ardoise du tabouret de bar, matelassé en losanges
+### Un tabouret de bar gris pour la cuisine ouverte
 
-Un tissu effet velours gris ardoise, matelassé en grands losanges sur le dossier et les accoudoirs, avec un piètement noir mat : il s'accorde à une cuisine blanche, en bois ou en béton ciré. Le poil change de reflet selon le sens où on le caresse : c'est l'aspect normal du velours.
+Dans une cuisine ouverte, il pivote vers le salon ou vers celui qui cuisine. Le gris ardoise, un de ces tons profonds qui pardonnent les petites taches, s'accorde au bois clair comme au noir mat. Une brosse douce, dans le sens du tissu, garde son aspect cocooning.
 
-Par lot de 2.
+Voyez tous nos tabourets de bar en velours et nos tabourets de bar gris. Même modèle, plus chaud : le tabouret de bar pivotant en velours marron.
 
 ## Caractéristiques
 

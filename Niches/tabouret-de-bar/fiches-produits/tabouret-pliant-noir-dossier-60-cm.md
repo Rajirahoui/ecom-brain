@@ -36,21 +36,21 @@ Provisoire : **139.90 €** le lot de 2 (fournisseur 55.97 € × 2,5, arrondi �
 
 ## Description
 
-**Un tabouret de bar pliant, avec un vrai petit dossier.** Un cadre en tubes d'acier noir, une assise carrée et un dossier noirs veinés façon bois. Assise à 60 cm, pour un plan de travail de cuisine de 85 à 90 cm. Il se replie à plat quand on n'en a pas besoin.
+**Ce tabouret de bar pliant avec dossier** cale le bas du dos et se replie contre un mur quand on ne s'en sert plus. Assise et dossier en panneau noir veiné façon bois, structure en acier noir, assise à 60 cm. Vendu par lot de 2.
 
-### Un tabouret de bar pliant qui se range à plat
+### Un tabouret de bar pliant noir, façon bois
 
-- Plié, il tient contre un mur, derrière une porte ou dans un placard.
-- Les pieds en croisillon pivotent sur un axe en acier.
-- Il se déplie en un geste quand les invités arrivent.
+L'assise de 32 × 32 cm et le dossier de 26 cm de large sont des panneaux **noir veiné façon bois** : l'aspect du bois, avec l'entretien d'un panneau. Les **pieds en croisillon**, en tubes d'acier noir, se replient d'un geste. Le fabricant annonce 120 kg par tabouret.
 
-### Un tabouret de bar à la hauteur du plan de travail
+### Quelle hauteur de plan pour ce tabouret de bar de 60 cm ?
 
-Assise à 60 cm, hauteur totale de 87 cm : il convient à un plan de 85 à 90 cm, la hauteur d'un plan de travail de cuisine standard. La barre basse sert de repose-pieds.
+L'assise fixe à 60 cm convient à un **plan de 85 à 90 cm**, celui d'un plan de travail ou d'un comptoir bas. Une barre basse en acier sert de repose-pieds. Hauteur totale : 87 cm ; encombrement au sol : 37 × 45 cm.
 
-### Le tabouret de bar avec dossier pour les petites cuisines
+### Un tabouret de bar d'appoint, pour gagner de la place
 
-Le petit dossier cale le bas du dos pour le café ou le repas rapide. Le fabricant annonce 120 kg par tabouret. Par lot de 2.
+Dans un studio ou une petite cuisine, il reste plié contre un mur ou derrière une porte et ne prend presque pas de place. Le jour où l'on reçoit, il ajoute une place avec dossier, plus confortable qu'un simple tabouret d'appoint. Sa **stabilité** tient au croisillon, bien écarté.
+
+Voyez tous nos tabourets de bar pliants et nos tabourets de bar noirs. Pour une table haute, le tabouret de bar pliant noir à haut dossier monte à 77 cm.
 
 ## Caractéristiques
 

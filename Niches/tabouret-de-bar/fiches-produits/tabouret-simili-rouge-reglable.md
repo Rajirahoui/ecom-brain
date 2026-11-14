@@ -36,21 +36,21 @@ Provisoire : **199.90 €** le lot de 2 (fournisseur 78.66 € × 2,5, arrondi �
 
 ## Description
 
-**Un tabouret de bar rouge, réglable en hauteur.** Une assise baquet en simili cuir rouge matelassé, sur un vérin à gaz et un pied rond chromé. L'assise se règle de 63 à 83 cm, pour un plan de 90 à 110 cm.
+**Ce tabouret de bar rouge matelassé** réveille l'îlot d'une couleur vive, sur un pied chromé qui rappelle les comptoirs des années 50. Réglable de 63 à 83 cm, il a l'énergie rétro d'un diner américain et le confort d'une assise baquet. Vendu par lot de 2.
 
-### Le tabouret de bar rouge en simili cuir
+### Un tabouret de bar rouge, l'esprit diner américain
 
-- Une assise baquet matelassée en losanges, rembourrée de mousse.
-- Un dossier enveloppant de 26,5 cm.
-- Un rouge franc qui réveille une cuisine blanche ou grise.
+Le simili cuir rouge est **matelassé en losanges**, comme les banquettes en skaï des diners américains. Sous le revêtement, une **mousse haute densité** garde sa tenue, et le dossier enveloppant de 26,5 cm cale le dos. Le rouge franc, une couleur vive et pop, devient le point fort d'une cuisine blanche.
 
-### Un tabouret de bar réglable en hauteur
+### Comment régler ce tabouret de bar rouge ?
 
-Une manette sous l'assise commande le vérin à gaz : de 63 à 83 cm, il s'adapte à un îlot comme à un bar. Le repose-pieds chromé suit la hauteur.
+Un vérin à gaz règle l'assise de 63 à 83 cm, pour un **plan de 90 à 110 cm**. Le **pied chromé** de 38,5 cm repose sur un anneau antidérapant, et le repose-pieds chromé suit l'assise. Le fabricant annonce 150 kg. Assise de 47 × 34,5 cm ; hauteur totale de 86 à 106 cm.
 
-### Un tabouret de bar stable
+### Un tabouret de bar rétro facile à vivre
 
-Un pied rond chromé de 38,5 cm, cerclé d'un anneau antidérapant qui protège le sol. Par lot de 2.
+Le simili s'essuie d'un coup d'éponge, sauce tomate comprise : pratique dans une cuisine familiale. Pour un ensemble vintage réussi, gardez le rouge sur les tabourets et laissez le reste en blanc, noir et chromé. Éloignez-les du plein soleil, qui pâlit les rouges.
+
+Voyez tous nos tabourets de bar rouges et nos tabourets de bar réglables. Plus doux, le tabouret de bar réglable avec dossier en tissu beige joue les tons naturels.
 
 ## Caractéristiques
 

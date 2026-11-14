@@ -36,21 +36,21 @@ Provisoire : **229.90 €** l'unité (fournisseur 90.53 € × 2,5, arrondi à ,
 
 ## Description
 
-**Un tabouret de bar d'extérieur qui marie la résine tressée et le bois.** Une structure en acier habillée de résine tressée noire façon osier, une assise et un dossier en lattes d'acacia. Pour un bar de jardin, une terrasse ou un balcon.
+**Ce tabouret de bar extérieur** associe une structure en résine tressée noire et une assise en lattes d'acacia. Il accompagne une table haute sur la terrasse, au jardin ou au bord de la piscine. Vendu à l'unité.
 
-### Le tabouret de bar en résine tressée et acacia
+### Un tabouret de bar en résine tressée et acacia
 
-- Des pieds habillés de résine tressée noire, l'aspect de l'osier sans sa fragilité.
-- Une assise carrée en lattes d'acacia.
-- Une latte d'acacia en dossier, qui cale le bas du dos.
+La structure en acier est habillée de **résine tressée** noire, façon osier : elle ne craint ni la pluie ni le soleil, et son séchage rapide évite les assises humides. L'assise carrée et le dossier sont en **lattes d'acacia**, un bois dense, chaleureux sous la main, que l'on retrouve souvent en mobilier de jardin, comme le teck.
 
-### Un tabouret de bar pour le jardin et la terrasse
+### Quelle hauteur de table pour ce tabouret de bar d'extérieur ?
 
-Un repose-pieds tressé fait le tour des quatre pieds, et des patins réglables rattrapent un sol inégal. Une huile pour bois d'extérieur garde la teinte de l'acacia.
+Son assise se situe à environ 75 cm, relevés sur le schéma du fournisseur : elle convient à un mange-debout ou une table haute de **100 à 105 cm**. Des barres tressées sur les quatre côtés servent de repose-pieds. Hauteur totale : 100 cm ; encombrement : 40 × 44 cm.
 
-### Un tabouret de bar haut
+### Un tabouret de bar stable sur la terrasse
 
-100 cm de haut au total, assise à environ 75 cm : il convient à un bar ou une table haute de 100 à 105 cm. Vendu à l'unité.
+Des **patins réglables** compensent un dallage inégal, pour qu'il ne boite pas. Une huile pour bois d'extérieur, au printemps, garde l'acacia doré. Rentrez-le l'hiver, ou couvrez-le d'une housse respirante, pour une cuisine d'été prête dès les beaux jours.
+
+Voyez tous nos tabourets de bar d'extérieur et nos tabourets de bar en osier. Pour la cuisine, le tabouret de bar terracotta en chenille se vend par quatre.
 
 ## Caractéristiques
 

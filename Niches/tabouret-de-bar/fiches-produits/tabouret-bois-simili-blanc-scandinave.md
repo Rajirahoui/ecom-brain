@@ -36,21 +36,21 @@ Provisoire : **209.90 €** le lot de 2 (fournisseur 81.79 € × 2,5, arrondi �
 
 ## Description
 
-**Un tabouret de bar scandinave, clair et doux.** Des pieds en bois teinte naturelle, une assise et un dossier rembourrés en simili cuir blanc. Assise à 65 cm, pour un îlot ou un plan snack de 90 à 95 cm.
+**Ce tabouret de bar en bois avec dossier** associe une structure en bois clair et une assise en simili cuir blanc. Lignes simples, couleurs claires : la lumière du Nord à hauteur d'îlot. Vendu par lot de 2.
 
-### Le tabouret de bar scandinave en bois et blanc
+### Un tabouret de bar scandinave, bois clair et blanc
 
-- Une assise rembourrée de mousse, gainée de simili cuir blanc.
-- Un dossier en galette, posé sur les deux pieds arrière prolongés.
-- Quatre pieds en bois clair reliés par des traverses.
+La structure en **bois clair**, teinte naturelle, porte une assise et une galette de dossier en **simili cuir blanc**, rembourrées de mousse. C'est le duo du design nordique : le blanc renvoie la lumière, le bois la réchauffe. Les lignes simples, sans ornement, suivent l'esprit du minimalisme scandinave.
 
-### Un tabouret de bar à la bonne hauteur
+### Quelle hauteur de plan pour ce tabouret de bar de 65 cm ?
 
-Assise à 65 cm, hauteur totale de 92 cm : il convient à un plan de 90 à 95 cm. La traverse avant, à 22 cm du sol, sert de repose-pieds.
+L'assise fixe à 65 cm convient à un **plan de 90 à 95 cm**, celui d'un îlot standard. Une **traverse en bois**, à 22 cm du sol, sert de repose-pieds. Assise de 42 × 36 cm ; hauteur totale : 92 cm ; encombrement au sol : 38 × 43 cm.
 
-### Un tabouret de bar qui éclaire la cuisine
+### Un tabouret de bar en bois pour une cuisine nordique
 
-Le blanc et le bois clair s'accordent à une cuisine blanche, en bois ou en béton ciré, et allègent un coin repas. Par lot de 2.
+Il apporte une ambiance hygge à une cuisine blanche, et s'accorde à un plan en hêtre ou en frêne. Le simili blanc s'essuie à l'eau savonneuse ; essuyez vite la teinture d'un jean neuf, qui marque les assises claires.
+
+Voyez tous nos tabourets de bar scandinaves et nos tabourets de bar en bois. En version coque, le tabouret de bar scandinave blanc sur pieds en hêtre monte à 69 cm.
 
 ## Caractéristiques
 

@@ -36,23 +36,21 @@ Provisoire : **259.90 €** le lot de 2 (fournisseur 103.25 € × 2,5, arrondi 
 
 ## Description
 
-**Un tabouret de bar en velours crème, avec un dossier tressé qui se voit de toute la pièce.** La manette sous l'assise règle la hauteur de 55 à 77 cm : chacun sa hauteur, autour d'un îlot central de 90 cm comme d'un bar de 105 cm.
+**Ce tabouret de bar en velours crème et doré** croise des bandes de velours sur un cadre doré : la pièce la plus habillée de l'îlot. Réglable de 55 à 77 cm par manette, il passe du plan snack au bar. Vendu par lot de 2.
 
-### Le dossier tressé du tabouret de bar en velours
+### Un tabouret de bar au dossier tressé en velours
 
-- Des bandes de velours crème tressées entre deux montants dorés : le dossier tient le bas du dos sans alourdir le tabouret.
-- Une assise ronde et rembourrée de 40 cm, cerclée de métal doré.
-- Un repose-pieds doré à 40,5 cm du sol, pour ne pas avoir les jambes dans le vide.
+Le dossier est un tressage de **bandes de velours crème**, monté sur un cadre doré de 51 cm de large. Il tient le bas du dos sans masquer l'îlot. Le crème, lumineux, éclaire une cuisine sombre ; son **toucher doux** rappelle les salons des grands hôtels.
 
-### Un tabouret de bar doré, du cerclage au socle
+### Un tabouret de bar sur piètement doré
 
-Le pied, le cerclage de l'assise, le repose-pieds et le socle rond sont en métal doré : il réchauffe une cuisine blanche, en marbre ou en bois clair. Le fabricant annonce une charge maximale de 113 kg.
+Pied, cerclage et repose-pieds sont dorés, sur un socle rond : ce **piètement doré** signe un esprit Art déco, celui des années 1920 qui mariait velours et laiton. Une manette sous l'assise règle la hauteur de 55 à 77 cm, pour un plan de 80 à 105 cm. Le fabricant annonce 113 kg ; hauteur totale au plus haut : 98 cm.
 
-### Un tabouret de bar crème et or pour la cuisine
+### Garder clair un tabouret de bar en velours crème
 
-Le crème éclaire l'îlot, le doré lui donne un air de bar d'hôtel. Pour l'entretien, une brosse douce dans le sens du poil suffit.
+Le crème demande un peu de soin. Une **brosse** douce chaque semaine, dans le sens du poil, retire la poussière ; une tache se tamponne aussitôt à l'eau tiède, sans frotter. Le doré s'essuie au chiffon microfibre sec. Avec ce soin, il garde son élégance des années.
 
-Par lot de 2.
+Voyez tous nos tabourets de bar en velours et nos tabourets de bar blancs. Plus sobre, le tabouret de bar en velours gris anthracite à accoudoirs mise sur le confort.
 
 ## Caractéristiques
 

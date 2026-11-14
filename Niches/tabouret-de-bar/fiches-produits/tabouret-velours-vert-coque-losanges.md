@@ -36,23 +36,21 @@ Provisoire : **199.90 €** le lot de 2 (fournisseur 76.78 € × 2,5, arrondi �
 
 ## Description
 
-**Un tabouret de bar en velours vert, qui vous tient le dos sans prendre de place.** La manette sous l'assise règle la hauteur de 61 à 82 cm grâce au vérin à gaz : chacun sa hauteur, autour d'un îlot central de 90 cm comme d'un bar de 110 cm. L'assise tourne sur 360° pour se lever sans reculer le tabouret.
+**Ce tabouret de bar en velours vert bouteille** enveloppe le dos d'une coque matelassée en losanges. Il pivote à 360° et se règle de 61 à 82 cm : la couleur d'un jardin, à hauteur d'îlot. Vendu par lot de 2.
 
-### Un tabouret de bar avec dossier, pour manger midi et soir
+### Un tabouret de bar velours vert à coque matelassée
 
-- Une coque enveloppante : le dossier de 26,5 cm prolonge l'assise et vient tenir les côtés.
-- Une assise rembourrée de 47 cm de large et 38 cm de profondeur.
-- Un repose-pieds rond en métal noir pour ne pas avoir les jambes dans le vide.
+Le **vert bouteille** est un ton profond qui prend sur le velours des reflets presque noirs de face, émeraude de biais. La **coque matelassée en losanges** monte à 26,5 cm au-dessus de l'assise et tient les reins sans enfermer. Son toucher doux en fait un siège cocooning, pour les repas comme pour les soirées.
 
-### Un tabouret de bar sur vérin à gaz de classe 2 et socle de 39 cm
+### Un tabouret de bar pivotant et réglable
 
-Un vérin à gaz de classe 2 sur un socle rond en métal noir de 39 cm, avec un anneau antidérapant dessous pour protéger le sol. Le fabricant annonce une charge maximale de 150 kg.
+Un **vérin à gaz** de classe 2, selon le fabricant, règle l'assise de 61 à 82 cm, pour un **plan de 90 à 110 cm**. Le tabouret pivote à 360° sur un socle rond de 39 cm en métal noir, posé sur un anneau antidérapant. Le fabricant annonce 150 kg ; assise de 47 cm de large hors tout.
 
-### Un tabouret de bar en velours vert bouteille, matelassé en losanges
+### Avec quoi associer un tabouret de bar vert ?
 
-Un velours doux, piqué en losanges à l'intérieur du dossier, avec un piètement noir mat : il donne du caractère à une cuisine blanche, en bois ou en béton ciré. Pour l'entretien, une brosse douce suffit.
+Le vert bouteille aime le bois, le laiton et le blanc. Il réchauffe une cuisine claire, prolonge une cuisine en bois et brille sous une suspension dorée. Une brosse douce, dans le sens du poil, garde son élégance.
 
-Par lot de 2.
+Voyez tous nos tabourets de bar en velours et nos tabourets de bar verts. Pour une matière naturelle, le tabouret de bar bois et lin à dossier tressé joue la douceur du lin.
 
 ## Caractéristiques
 

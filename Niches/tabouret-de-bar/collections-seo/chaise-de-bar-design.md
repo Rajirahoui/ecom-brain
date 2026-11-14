@@ -39,7 +39,7 @@ Non, si le design part de l'usage. Nos modèles gardent tous un dossier : tress�
 
 ## Quelle chaise de bar design pour une petite cuisine ?
 
-Le transparent. Une chaise de bar transparente laisse passer la lumière et s'efface dans la pièce ; nous en proposons sur pieds chromés ou noirs, à 65 et 66 cm d'assise. Une teinte claire et un **piètement fin** produisent le même effet, et laissent le **plan dégagé**. Pour un contraste franc, voyez nos [chaises de bar noires](/collections/chaise-de-bar-noire).
+Le transparent. Une chaise de bar transparente laisse passer la lumière et s'efface dans la pièce ; nous en proposons sur pieds chromés ou noirs, à 65 et 66 cm d'assise. Une teinte claire et un **piètement fin** produisent le même effet, et laissent le **plan dégagé**. Pour un contraste franc, voyez nos [chaises de bar noires](/collections/chaise-de-bar-noire). Vous hésitez encore ? Toute la gamme est réunie dans nos [chaises de bar](/collections/chaise-de-bar).
 
 <!-- faq -->
 

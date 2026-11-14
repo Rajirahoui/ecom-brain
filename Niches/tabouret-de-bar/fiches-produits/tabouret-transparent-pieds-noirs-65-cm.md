@@ -36,21 +36,21 @@ Provisoire : **229.90 €** le lot de 2 (fournisseur 87.96 € × 2,5, arrondi �
 
 ## Description
 
-**Un tabouret de bar transparent sur pieds noirs.** Une coque en plastique transparent avec dossier, posée sur quatre pieds fins en métal noir reliés par un cadre repose-pieds. Assise à 65 cm, pour un îlot ou un plan snack de 90 à 95 cm.
+**Ce tabouret de bar transparent à pieds noirs** dessine l'îlot d'un trait graphique, sans l'alourdir. Une coque transparente à dossier haut, quatre pieds en métal noir, une assise fixe à 65 cm. Vendu par lot de 2.
 
-### Le tabouret de bar transparent et noir
+### Un tabouret de bar transparent au contraste net
 
-- Une coque moulée transparente, qui laisse passer la lumière.
-- Un dossier de 40,6 cm qui enveloppe le dos.
-- Quatre pieds fins en métal noir, pour un contraste net.
+La **coque transparente** laisse passer la lumière, les pieds noirs tracent la silhouette : la transparence d'un côté, la ligne de l'autre. Cette légèreté visuelle convient à une petite cuisine ou à un îlot devant une baie vitrée. Le **dossier de 40,6 cm** soutient bien le dos pour un siège aussi léger à l'œil.
 
-### Un tabouret de bar à la bonne hauteur
+### Quelle hauteur de plan pour ce tabouret de bar de 65 cm ?
 
-Assise à 65 cm, hauteur totale de 101,6 cm : il convient à un plan de 90 à 95 cm. Le cadre en métal noir sert de repose-pieds sur les quatre côtés.
+L'assise fixe à 65 cm convient à un **plan de 90 à 95 cm**, celui d'un îlot de cuisine standard. Un **cadre repose-pieds** en métal noir court sur les quatre côtés. Hauteur totale : 101,6 cm ; assise de 43 × 38 cm.
 
-### Un tabouret de bar pour les petites cuisines
+### Un tabouret de bar transparent pour quelle cuisine ?
 
-Transparent, il allège visuellement la pièce ; le métal noir le relie à une cuisine moderne ou industrielle. Le plastique s'essuie d'un chiffon humide. Par lot de 2.
+Il va dans une cuisine blanche, qu'il souligne d'un trait noir, comme devant une crédence colorée, qu'il laisse voir. Un chiffon microfibre et de l'eau savonneuse retirent les traces de doigts sans rayures.
+
+Voyez tous nos tabourets de bar transparents et nos tabourets de bar en plastique. En version opaque, le tabouret de bar design noir à dossier ajouré s'assoit à la même hauteur.
 
 ## Caractéristiques
 

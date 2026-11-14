@@ -43,7 +43,7 @@ Asseyez-vous, puis **tirez la manette** sous l'assise : votre poids fait descend
 
 Une chaise avec dossier, d'abord : il tient le dos des grands le temps du dîner et retient les plus jeunes. Vérifiez ensuite le **piètement rond** et son repose-pieds, qui doit rester à portée de pied quand l'assise est montée. Chacun règle la sienne avant de s'asseoir, et toute la **famille** dîne à l'îlot, à sa hauteur.
 
-Pour le jardin, voyez nos [chaises de bar d'extérieur](/collections/chaise-de-bar-exterieur) ; pour les longs dîners, nos [chaises de bar confortables](/collections/chaise-de-bar-confortable).
+Pour le jardin, voyez nos [chaises de bar d'extérieur](/collections/chaise-de-bar-exterieur) ; pour les longs dîners, nos [chaises de bar confortables](/collections/chaise-de-bar-confortable). Pour comparer tous les modèles, retrouvez [toutes nos chaises de bar](/collections/chaise-de-bar).
 
 <!-- faq -->
 

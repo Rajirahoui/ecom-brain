@@ -36,21 +36,21 @@ Provisoire : **409.90 €** le lot de 2 (fournisseur 163.93 € × 2,5, arrondi 
 
 ## Description
 
-**Un tabouret de bar au dossier tressé, en bois clair et lin.** Un dossier tressé en fibre naturelle, une assise rembourrée gainée de lin beige et un cadre en bois clair. Assise à 67 cm, pour un îlot ou un plan snack de 92 à 97 cm.
+**Ce tabouret de bar bois et tissu lin** associe un cadre en bois clair, une assise rembourrée gainée de lin beige et un dossier tressé en fibre naturelle. Il apporte l'esprit campagne à un îlot moderne. Vendu par lot de 2.
 
-### Le tabouret de bar osier au dossier tressé
+### Un tabouret de bar au dossier tressé, esprit vannerie
 
-- Un dossier tressé à la main en fibre naturelle, motif en chevrons.
-- Une assise épaisse, rembourrée de mousse et gainée de lin beige.
-- Un cadre en bois teinte chêne clair, aux pieds légèrement évasés.
+Le dossier, haut de 31,5 cm, est un **tressage en fibre naturelle** : de la vannerie, selon le fabricant, dans la tradition des tiges de saule tressées. Sa teinte blonde et sa légèreté laissent passer le regard. Le cadre en **bois teinte chêne clair** prolonge ce côté naturel, presque artisanal.
 
-### Un tabouret de bar à la bonne hauteur
+### Un tabouret de bar en lin, confortable au quotidien
 
-Assise à 67 cm, hauteur totale de 98 cm : il convient à un plan de 92 à 97 cm. Les traverses en bois, à 23 cm du sol, servent de repose-pieds.
+L'assise de 41 × 44 cm est rembourrée de mousse et gainée de **lin beige** : un vrai coussin, doux en été comme en hiver. Elle est fixe à 67 cm, pour un **plan de 92 à 97 cm**. Des traverses en bois, à 23 cm du sol, servent de repose-pieds. Hauteur totale : 98 cm.
 
-### Un tabouret de bar à l'esprit bord de mer
+### Un tabouret de bar bohème, du bord de mer à la campagne
 
-Le tressage naturel, le bois clair et le lin donnent à la cuisine une allure de maison de vacances. Par lot de 2.
+Le lin et le tressage composent un ensemble bohème qui va aussi bien dans une maison de bord de mer que dans une cuisine de campagne. Gardez-le à l'abri des éclaboussures de l'évier : la fibre naturelle aime le sec, et prend une belle patine avec le temps.
+
+Voyez tous nos tabourets de bar en osier et nos tabourets de bar en bois. Pour une silhouette plus légère encore, le tabouret de bar transparent à pieds chromés se fait presque oublier.
 
 ## Caractéristiques
 

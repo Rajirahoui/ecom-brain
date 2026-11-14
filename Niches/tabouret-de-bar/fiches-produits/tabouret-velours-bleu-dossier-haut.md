@@ -36,23 +36,21 @@ Provisoire : **249.90 €** le lot de 2 (fournisseur 96.09 € × 2,5, arrondi �
 
 ## Description
 
-**Un tabouret de bar en velours bleu, avec un vrai dossier et une assise large.** La manette sous l'assise règle la hauteur de 64 à 85 cm grâce au vérin à gaz : chacun sa hauteur, autour d'un îlot central de 90 cm comme d'un bar de 110 cm.
+**Ce tabouret de bar en velours bleu** mise sur un dossier haut de 37 cm et une assise large de 50 cm : un siège où l'on reste après le dessert. Il se règle de 64 à 85 cm et suit l'îlot comme le bar. Vendu par lot de 2.
 
-### Un tabouret de bar avec dossier, fait pour les repas
+### Un tabouret de bar velours bleu au toucher doux
 
-- Une assise de 50 cm de large et 40 cm de profondeur, rembourrée de mousse.
-- Un dossier enveloppant de 37 cm, dont les côtés descendent jusqu'à l'assise.
-- Un repose-pieds de 29 cm de large pour poser les pieds pendant le repas.
+Le velours donne au bleu des **reflets** qui changent avec la lumière : plus profond de face, plus clair de biais. Son **toucher doux** invite à s'installer, dans un esprit cocooning qui réchauffe une cuisine blanche ou grise. Les tons profonds comme ce bleu pardonnent aussi les petites taches mieux qu'un velours clair.
 
-### Un tabouret de bar sur vérin à gaz et socle de 41 cm
+### Un tabouret de bar à dossier haut et assise large
 
-Un vérin à gaz noir mat sur un socle rond en métal de 41 cm. Le fabricant annonce une charge maximale de 150 kg.
+Le **dossier de 37 cm** soutient le dos jusqu'aux omoplates, l'assise de 50 × 40 cm laisse de la place pour bouger. Un vérin à gaz règle la hauteur de 64 à 85 cm, pour un **plan de 90 à 110 cm**. Le socle rond de 41 cm en métal noir assure l'appui, et le fabricant annonce 150 kg. Hauteur totale : de 97 à 118 cm.
 
-### Un tabouret de bar en velours bleu aux coutures géométriques
+### Entretenir un tabouret de bar en velours
 
-Un velours bleu profond, piqué de coutures en losanges et en triangles qui dessinent le dossier et l'assise. Le poil change de reflet selon la lumière : c'est l'aspect normal du velours. Pour l'entretien, une brosse douce suffit.
+Une **brosse** douce passée chaque semaine dans le sens du poil relève les fibres et retire la poussière. Sur une tache, tamponnez sans frotter, puis brossez une fois sec. Gardez-le hors du plein soleil, qui pâlit les teintes soutenues.
 
-Par lot de 2.
+Voyez tous nos tabourets de bar en velours et nos tabourets de bar bleus. Pour une couleur plus chaude, le tabouret de bar en velours capitonné bordeaux se règle aussi.
 
 ## Caractéristiques
 

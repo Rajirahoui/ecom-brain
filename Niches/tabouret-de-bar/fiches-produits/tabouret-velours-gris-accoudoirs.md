@@ -36,23 +36,21 @@ Provisoire : **219.90 €** le lot de 2 (fournisseur 87.14 € × 2,5, arrondi �
 
 ## Description
 
-**Un tabouret de bar avec accoudoirs, pour rester assis tout le repas.** La manette sous l'assise règle la hauteur de 63 à 84 cm grâce au vérin à gaz : chacun sa hauteur, autour d'un îlot central de 90 cm comme d'un bar de 110 cm.
+**Ce tabouret de bar en velours gris anthracite** pose les bras sur des accoudoirs en métal noir et le dos contre un dossier matelassé. Réglable de 63 à 84 cm, il fait d'un îlot une vraie table de repas. Vendu par lot de 2.
 
-### Un tabouret de bar avec accoudoirs et dossier matelassé
+### Un tabouret de bar velours à accoudoirs
 
-- Un dossier matelassé en carrés, qui tient le dos.
-- Deux accoudoirs en métal noir pour poser les bras.
-- Une assise rembourrée de 42 cm de large et 37 cm de profondeur, et un repose-pieds rond.
+Les **accoudoirs en métal noir** soulagent les épaules pendant les repas longs et aident à se relever d'un siège haut. Le velours gris foncé, un ton profond et neutre, prend des reflets argentés sous la lumière. Il va avec presque tout : bois, blanc, béton ciré, laiton.
 
-### Un tabouret de bar sur vérin à gaz et socle de 41 cm
+### Comment régler ce tabouret de bar en velours gris ?
 
-Un vérin à gaz noir sur un socle rond en métal de 41 cm, avec un anneau antidérapant dessous. Le fabricant annonce une charge maximale de 150 kg.
+Un **vérin à gaz** monte et descend l'assise de 63 à 84 cm, pour un **plan de 90 à 110 cm**. Le socle rond de 41 cm en métal noir repose sur un anneau antidérapant qui protège le sol. Le fabricant annonce 150 kg. Assise de 42 × 37 cm ; hauteur totale de 95 à 116 cm.
 
-### Un tabouret de bar en velours gris foncé, doux et sobre
+### Un tabouret de bar au toucher doux, facile à vivre
 
-Un velours gris foncé, matelassé en carrés, qui va avec une cuisine blanche, en bois ou en béton ciré. Pour l'entretien, une brosse douce suffit.
+Le gris anthracite cache la poussière et les petites marques mieux qu'un velours clair. Une **brosse** douce, une fois par semaine, relève le poil ; un rouleau adhésif retire les poils du chien ou du chat. Son toucher doux et son assise matelassée donnent un vrai confort cocooning.
 
-Par lot de 2.
+Voyez tous nos tabourets de bar en velours et nos tabourets de bar gris. Pour une assise qui tourne, le tabouret de bar pivotant en velours gris pivote à 360°.
 
 ## Caractéristiques
 

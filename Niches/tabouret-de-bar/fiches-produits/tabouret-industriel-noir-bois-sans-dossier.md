@@ -36,21 +36,21 @@ Provisoire : **99.90 €** le lot de 2 (fournisseur 39.82 € × 2,5, arrondi à
 
 ## Description
 
-**Un tabouret de bar industriel, sans dossier, qui disparaît sous le plan.** Assise ronde décor bois vieilli, pieds en acier noir, deux cerclages pour poser les pieds : le classique du bar de cuisine, à 71 cm du sol, pour un plan de 95 à 100 cm.
+**Ce tabouret de bar style industriel** marie l'acier noir mat et une assise ronde au décor bois vieilli. Sans dossier, à 71 cm, il a la silhouette des tabourets d'atelier et se glisse sous le plan. Vendu par lot de 2.
 
-### Un tabouret de bar sans dossier, pratique au quotidien
+### Un tabouret de bar noir et bois vieilli
 
-- Il se range sous le plan et libère le passage quand on cuisine.
-- Deux cerclages en acier servent de repose-pieds, pour les petits comme pour les grands.
-- Une assise ronde de 30 cm, facile à essuyer.
+Quatre **tubes carrés en acier** noir mat portent une assise ronde de 30 cm. Elle est en aggloméré au **décor bois vieilli** : l'aspect patiné du bois recyclé, sans ses échardes. Deux cerclages en acier relient les pieds et servent de repose-pieds, à deux hauteurs.
 
-### Le tabouret de bar acier noir et bois vieilli
+### Quelle hauteur de bar pour ce tabouret de bar de 71 cm ?
 
-Une structure en tubes carrés d'acier noir mat et une assise en aggloméré au décor bois vieilli : le duo de la cuisine industrielle, qui va aussi avec une cuisine blanche ou une table haute. Des patins sous chaque pied protègent le sol.
+Son assise fixe à 71 cm convient à un **plan de 95 à 100 cm** : un bar de cuisine ou un îlot un peu haut. Le fabricant annonce 120 kg par tabouret. Sous chaque pied, un **patin** protège le sol des rayures et étouffe le bruit quand on le tire.
 
-### Un tabouret de bar solide, livré en kit
+### Un tabouret de bar pour une cuisine esprit loft
 
-Le fabricant annonce une charge maximale de 120 kg par tabouret. Il arrive à monter, par lot de 2.
+Briques, acier brut, verrière : il prolonge l'esprit usine d'un loft, mais trouve aussi sa place dans une cuisine blanche, où le métal noir dessine l'îlot. Les deux tabourets sont à monter soi-même.
+
+Voyez tous nos tabourets de bar industriels et nos tabourets de bar en métal. Pour gagner de la place, le tabouret de bar empilable en métal noir s'empile par quatre.
 
 ## Caractéristiques
 

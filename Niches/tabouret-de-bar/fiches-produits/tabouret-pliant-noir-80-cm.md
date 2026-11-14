@@ -36,21 +36,21 @@ Provisoire : **99.90 €** le lot de 2 (fournisseur 39.74 € × 2,5, arrondi à
 
 ## Description
 
-**Le tabouret de bar pliant qu'on sort quand il y a du monde.** Une assise ronde en résine noire avec sa poignée, un cadre en acier en croisillon et une goupille qui le verrouille ouvert : il se déplie en un geste et se range à plat.
+**Ce tabouret de bar pliant noir** se déplie pour l'apéro et se range à plat ensuite. Assise en résine texturée avec poignée, pieds en acier noir, 80 cm d'assise : un siège d'appoint pour la table haute, dedans comme dehors. Vendu par lot de 2.
 
-### Un tabouret de bar pliant, rangé en un geste
+### Un tabouret de bar pliant avec verrouillage
 
-- Plié, il tient à plat contre un mur ou dans un placard.
-- La poignée dans l'assise permet de le porter d'une main.
-- Une goupille de sécurité le bloque ouvert.
+Ses pieds en croisillon se bloquent ouverts par une **goupille de sécurité** : une fois déplié, il ne peut pas se refermer sous le poids. Ce verrouillage et des **embouts caoutchoutés** sous les pieds lui donnent sa stabilité sur un carrelage comme sur une terrasse.
 
-### Un tabouret de bar haut de 80 cm
+### Un tabouret de bar pliant pour recevoir
 
-Assise à 80 cm : la hauteur d'un mange-debout ou d'un bar de 105 à 110 cm. Les embouts caoutchoutés protègent le sol.
+Plié, il **se range à plat** derrière une porte ou dans un placard : un vrai gain de place pour un studio ou une petite cuisine. Le soir où l'on reçoit, il ajoute des places autour d'une table haute ou d'un bar de **105 à 110 cm**. Son assise de 33 × 29 cm, avec poignée, se porte d'une main.
 
-### Le tabouret de bar pour la terrasse et les fêtes
+### Un tabouret de bar pour le balcon et la terrasse
 
-Assise en résine et cadre en acier : il va sur la terrasse, au jardin ou au salon, pour un apéritif, un anniversaire ou une fête. Par lot de 2.
+La résine noire et l'acier supportent un été au balcon. Un coup d'éponge suffit à le nettoyer ; rentrez-le l'hiver pour garder son noir profond. Ne vous en servez pas comme marchepied : il est fait pour s'asseoir.
+
+Voyez tous nos tabourets de bar pliants et nos tabourets de bar d'extérieur. Pour s'adosser, le tabouret de bar pliant noir avec dossier s'assoit à 60 cm.
 
 ## Caractéristiques
 

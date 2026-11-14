@@ -36,23 +36,21 @@ Provisoire : **189.90 €** le lot de 2 (fournisseur 72.16 € × 2,5, arrondi �
 
 ## Description
 
-**Un tabouret de bar qui suit la hauteur de votre plan.** La manette sous l'assise règle la hauteur de 62 à 84 cm, soit 22 cm de course grâce au vérin à gaz. Pour un îlot de 90 cm, placez l'assise vers 63 cm ; pour un bar de 110 cm, montez-la au maximum.
+**Ce tabouret de bar en tissu gris clair** se règle de 62 à 84 cm et suit votre îlot comme votre bar. Son tissu effet lin, doux et mat, et son dossier de 32 cm en font un siège pour manger midi et soir. Vendu par lot de 2.
 
-### Un tabouret de bar en tissu, fait pour les repas
+### Un tabouret de bar en tissu effet lin
 
-- Un dossier de 32 cm au-dessus de l'assise, matelassé en carrés.
-- Une assise de 44 cm de large et 37 cm de profondeur, matelassée elle aussi.
-- Un repose-pieds rond et chromé.
+Le **tissu effet lin** a l'aspect sec et naturel du lin, avec la tenue d'un tissu d'ameublement. Son gris clair, un coloris neutre, va avec une cuisine blanche, en bois ou en béton. Sous le tissu, une **mousse dense** garde sa forme repas après repas, et le dossier matelassé cale le bas du dos avec chaleur.
 
-### Un tabouret de bar sur vérin à gaz et socle chromé de 39 cm
+### Comment régler la hauteur de ce tabouret de bar ?
 
-Un vérin à gaz chromé sur un large socle rond de 39 cm, avec un anneau en caoutchouc dessous pour qu'il ne glisse pas sur le sol. Le fabricant annonce une charge maximale de 150 kg.
+Un **vérin à gaz** règle l'assise d'un geste, de 62 à 84 cm : de quoi servir un **plan de 90 à 110 cm**. Le socle rond de 39 cm, chromé, repose sur un anneau antidérapant. Le fabricant annonce 150 kg. Hauteur totale : de 93 à 114 cm.
 
-### Un tabouret de bar en tissu effet lin gris clair
+### Entretenir un tabouret de bar en tissu clair
 
-Un tissu effet lin à la trame bien visible, d'un gris clair neutre qui va avec une cuisine blanche comme avec une cuisine en bois. Pas d'accoudoirs : le tabouret se glisse facilement le long de l'îlot.
+Un coup d'aspirateur chaque semaine retire les miettes des coutures. Sur une tache, tamponnez à l'eau tiède savonneuse, sans frotter. Un spray déperlant pour textile, testé sous l'assise, fait perler les liquides : utile avec des enfants.
 
-Par lot de 2.
+Voyez tous nos tabourets de bar en tissu et nos tabourets de bar gris. Pour un toucher plus doux, le tabouret de bar en velours bleu à dossier haut se règle lui aussi.
 
 ## Caractéristiques
 

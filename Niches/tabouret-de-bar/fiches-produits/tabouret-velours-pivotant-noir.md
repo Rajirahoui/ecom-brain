@@ -36,23 +36,21 @@ Provisoire : **189.90 €** le lot de 2 (fournisseur 73.01 € × 2,5, arrondi �
 
 ## Description
 
-**Acheter un tabouret de bar en ligne, c'est deviner la hauteur.** Celui-ci se règle avec la manette sous l'assise, de 53 à 73 cm : chacun sa hauteur, autour d'un îlot central, d'un plan snack ou d'un bar. Pour un îlot de 90 cm, réglez l'assise vers 63 cm : il reste environ 27 cm pour les jambes.
+**Ce tabouret de bar pivotant en velours noir matelassé** tourne à 360° et se règle de 53 à 73 cm. Dossier enveloppant, accoudoirs, matelassage : il a tout d'un fauteuil de bar, en plus discret. Vendu par lot de 2.
 
-### Un tabouret de bar en velours noir fait pour les repas
+### Un tabouret de bar noir matelassé et pivotant
 
-- Un dossier qui monte à 37 cm au-dessus de l'assise et se prolonge en accoudoirs : on reste adossé du petit-déjeuner au dîner.
-- Une assise de 41 cm de large et 38 cm de profondeur.
-- Un repose-pieds rond pour ne pas avoir les jambes dans le vide.
+Le revêtement est un **tissu effet velours** noir, matelassé : le toucher doux et les reflets profonds du velours, avec un entretien plus simple. Le dossier de 37 cm se prolonge en **accoudoirs** qui soulagent les épaules. Largeur, accoudoirs compris : 51 cm.
 
-### Un tabouret de bar stable : vérin à gaz et socle de 41 cm
+### Quelle hauteur de plan pour ce tabouret de bar pivotant noir ?
 
-Le tabouret repose sur un vérin à gaz et un socle rond en métal noir de 41 cm de diamètre. Le fabricant annonce une charge maximale de 150 kg. L'assise pivote à 360° : on se tourne vers la cuisine ou vers la pièce sans reculer le tabouret.
+Le vérin à gaz règle l'assise de 53 à 73 cm : la bonne plage pour un **plan de 80 à 100 cm**. La **rotation à 360°** se fait au-dessus d'un socle rond de 41 cm en métal noir, qui reste immobile au sol. Le fabricant annonce 150 kg par tabouret.
 
-### Le velours noir du tabouret de bar, matelassé en losanges
+### Un tabouret de bar noir pour toutes les cuisines
 
-Un tissu effet velours noir, matelassé en grands losanges sur le dossier et les accoudoirs, sur un piètement noir mat : un tabouret tout noir qui tranche sur une cuisine blanche ou en bois clair. Le poil change de reflet selon le sens où on le caresse : c'est l'aspect normal du velours.
+Le noir dessine l'îlot d'un trait net dans une cuisine blanche et se fond dans une cuisine sombre. Son élégance sobre convient aussi à un bar d'appartement ou à un coin bureau. Une brosse douce dans le sens du tissu chasse la poussière, qui se voit davantage sur le noir.
 
-Par lot de 2.
+Voyez tous nos tabourets de bar en velours et nos tabourets de bar noirs. En couleur, le tabouret de bar en velours vert pivotant tourne lui aussi à 360°.
 
 ## Caractéristiques
 

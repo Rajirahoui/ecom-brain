@@ -36,21 +36,21 @@ Provisoire : **229.90 €** le lot de 2 (fournisseur 88.31 € × 2,5, arrondi �
 
 ## Description
 
-**Un tabouret de bar scandinave, blanc et bois.** Une coque blanche enveloppante avec un coussin rembourré, posée sur quatre pieds en bois de hêtre et un repose-pieds rond chromé. Assise à 69 cm, pour un îlot ou un plan snack de 95 à 100 cm.
+**Ce tabouret de bar scandinave blanc** pose une coque blanche à dossier sur quatre pieds en hêtre. Simple, lumineux, il apporte l'esprit nordique à un îlot un peu haut. Vendu par lot de 2.
 
-### Le tabouret de bar scandinave à coque blanche
+### Un tabouret de bar scandinave à coque blanche
 
-- Une coque moulée qui enveloppe le dos, avec un dossier.
-- Un coussin rembourré sur l'assise.
-- Quatre pieds en bois de hêtre, écartés, avec des patins antidérapants.
+La **coque blanche** moulée réunit assise et dossier d'un seul tenant ; un coussin rembourré y est posé pour le confort. Elle repose sur des **pieds en hêtre**, un bois clair et dense, selon le fabricant. Des pièces noires discrètes relient la coque aux pieds, un détail graphique typique du design nordique.
 
-### Un tabouret de bar à la bonne hauteur
+### Quelle hauteur de plan pour ce tabouret de bar de 69 cm ?
 
-Assise à 69 cm, hauteur totale de 91 cm : il convient à un plan de 95 à 100 cm et se glisse dessous. L'anneau chromé, à 30 cm du sol, sert de repose-pieds.
+L'assise fixe à 69 cm convient à un **plan de 95 à 100 cm**. Un **anneau chromé**, à 30 cm du sol, sert de repose-pieds. Assise de 38,5 × 33 cm ; hauteur totale : 91 cm ; encombrement au sol : 42,5 × 38,5 cm. Des patins antidérapants protègent le sol.
 
-### Un tabouret de bar qui éclaire la cuisine
+### Un tabouret de bar nordique, lumineux et minimaliste
 
-Le blanc et le hêtre clair allègent un coin repas, dans une cuisine blanche, en bois ou en béton ciré. Par lot de 2.
+Le blanc renvoie la lumière, le bois clair la réchauffe : c'est tout le minimalisme scandinave, celui des longs hivers du Nord. Il va avec une cuisine blanche, des tons pastel ou un plan en bois. La coque s'essuie d'un geste.
+
+Voyez tous nos tabourets de bar scandinaves et nos tabourets de bar blancs. Pour la terrasse, le tabouret de bar extérieur en résine tressée et acacia reste dehors.
 
 ## Caractéristiques
 

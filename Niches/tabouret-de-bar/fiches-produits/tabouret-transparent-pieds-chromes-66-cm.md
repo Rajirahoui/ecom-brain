@@ -36,21 +36,21 @@ Provisoire : **279.90 €** le lot de 2 (fournisseur 110.99 € × 2,5, arrondi 
 
 ## Description
 
-**Un tabouret de bar transparent, presque invisible.** Une coque en plastique PET transparent, avec dossier, sur quatre pieds chromés et un anneau repose-pieds. Assise à 66 cm, pour un îlot ou un plan snack de 90 à 96 cm.
+**Ce tabouret de bar transparent** laisse passer la lumière et le regard : l'îlot paraît plus grand. Une coque avec dossier, des pieds chromés reliés par un anneau, une assise fixe à 66 cm. Vendu par lot de 2.
 
-### Le tabouret de bar transparent
+### Un tabouret de bar transparent, l'effet invisible
 
-- Une coque moulée en plastique PET transparent, qui laisse passer la lumière.
-- Un dossier qui enveloppe le dos.
-- Quatre pieds fins chromés, reliés sous l'assise par un renfort en X.
+Sa coque en **plastique PET transparent** fait disparaître le siège : on voit le carrelage et les façades au travers. Cet **effet invisible** allège une petite cuisine et garde toute sa luminosité à la pièce. Le PET est plus souple que le plexiglas et plus léger que le polycarbonate des éditions de designer ; nous l'écrivons tel quel.
 
-### Un tabouret de bar à la bonne hauteur
+### Un tabouret de bar sur pieds chromés
 
-Assise à 66 cm, hauteur totale de 102 cm : il convient à un plan de 90 à 96 cm. L'anneau chromé, à 21,5 cm du sol, sert de repose-pieds.
+Les pieds en métal chromé sont renforcés par une **structure en X** sous l'assise. Un anneau chromé de 48,5 cm, à 21,5 cm du sol, sert de repose-pieds, et des patins en caoutchouc se règlent sur un sol inégal. L'assise fixe à 66 cm convient à un **plan de 90 à 96 cm**. Le fabricant annonce 120 kg.
 
-### Un tabouret de bar pour les petites cuisines
+### Entretenir un tabouret de bar transparent
 
-Transparent, il allège visuellement la pièce : idéal pour une petite cuisine ou un coin repas lumineux. Le plastique s'essuie d'un chiffon humide. Par lot de 2.
+Le transparent montre les traces de doigts et la poussière. Nettoyez-le à l'eau savonneuse avec un chiffon microfibre, jamais à sec, pour éviter les rayures. Bannissez l'alcool et les produits pour vitres, qui voilent le plastique.
+
+Voyez tous nos tabourets de bar transparents et nos tabourets de bar en plastique. Plus graphique, le tabouret de bar transparent à pieds noirs joue le contraste.
 
 ## Caractéristiques
 

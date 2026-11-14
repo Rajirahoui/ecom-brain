@@ -36,21 +36,21 @@ Provisoire : **199.90 €** le lot de 2 (fournisseur 77.97 € × 2,5, arrondi �
 
 ## Description
 
-**Un tabouret de bar rond en bois d'acacia, pour la cuisine comme pour la terrasse.** Une assise ronde de 30 cm posée sur quatre pieds en bois, reliés par deux niveaux de traverses. Assise à 75 cm, pour un bar ou un îlot de 100 à 105 cm.
+**Ce tabouret de bar rond en bois d'acacia** apporte la chaleur du bois veiné à l'îlot comme à la terrasse. Une assise ronde de 30 cm, quatre pieds reliés par deux niveaux de traverses, et rien d'autre : un tabouret simple, qui dure. Vendu par lot de 2.
 
-### Le tabouret de bar en bois d'acacia
+### Le tabouret de bar en acacia, un bois qui vit
 
-- Un bois d'acacia veiné, aux nuances de miel et de brun.
-- Une assise ronde aux bords arrondis.
-- Quatre pieds légèrement évasés, pour une bonne assise au sol.
+L'**acacia** est un bois dense et dur, aux veines marquées et aux nœuds du bois visibles : chaque tabouret a son dessin. Le fabricant l'annonce en bois massif, sans placage. Sa **finition naturelle** laisse le grain au toucher et donne à la cuisine un air rustique, proche du bois brut. Plus clair que le teck, plus chaud que le chêne, il se patine avec les années.
 
-### Un tabouret de bar à la bonne hauteur
+### Quelle hauteur de bar pour ce tabouret de bar de 75 cm ?
 
-Assise à 75 cm : il convient à un plan de 100 à 105 cm. Les deux niveaux de traverses servent de repose-pieds, pour les petits comme pour les grands.
+L'**assise ronde** est fixe à 75 cm : elle convient à un bar ou à une table haute de 100 à 105 cm. Les deux niveaux de traverses servent de repose-pieds, aux grands comme aux plus petits. Au sol, il occupe 34 × 34 cm et se glisse sous le plan quand on ne s'en sert pas. Le fabricant annonce 150 kg par tabouret.
 
 ### Un tabouret de bar d'intérieur et d'extérieur
 
-Il passe de la cuisine à la terrasse ou au bar du jardin. Une huile pour bois d'extérieur, une à deux fois par an, garde sa teinte. Par lot de 2.
+Il passe de la cuisine à la terrasse. Dehors, une **huile de protection** passée au printemps garde sa teinte dorée ; sans elle, l'acacia grise doucement, sans perdre sa solidité. Rentrez-le l'hiver pour qu'il traverse les saisons.
+
+Voyez tous nos tabourets de bar en bois et nos tabourets de bar d'extérieur. Pour régler la hauteur, découvrez le tabouret de bar en bois réglable à assise selle.
 
 ## Caractéristiques
 

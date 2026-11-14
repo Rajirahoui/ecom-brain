@@ -36,21 +36,21 @@ Provisoire : **129.90 €** l'unité (fournisseur 51.77 € × 2,5, arrondi à ,
 
 ## Description
 
-**Un tabouret de bar en bois à assise selle, qui se règle à la bonne hauteur.** L'assise creusée, teinte noyer, cale le bassin sans besoin de dossier. La manette sous l'assise règle la hauteur de 60 à 81 cm : d'une table haute à un bar.
+**Ce tabouret de bar en bois réglable** associe une assise selle en bois teinte noyer à un pied central en métal noir. Il monte et descend de 60 à 81 cm : la même assise sert le plan snack, l'îlot et le bar. Vendu à l'unité, pour en prendre autant qu'il faut.
 
-### Un tabouret de bar assise selle, sans dossier
+### Un tabouret de bar à assise selle, sans dossier
 
-- Une assise de 41,5 cm de large, creusée en selle.
-- Un repose-pieds en demi-cercle pour ne pas avoir les jambes dans le vide.
-- Sans dossier, il se glisse sous le plan.
+L'**assise selle**, creusée pour les cuisses, tient le bassin mieux qu'une assise plate : on y reste à l'aise le temps d'un café ou d'une séance de travail, sans dossier. Large de 41,5 cm, elle garde la chaleur du bois et une finition naturelle teinte noyer, un ton plus profond que le chêne clair. Sans dossier, le tabouret se glisse entièrement sous le plan.
 
-### Un tabouret de bar réglable sur vérin à gaz
+### Comment régler ce tabouret de bar en bois ?
 
-Un vérin à gaz de classe 2 et un socle rond en métal noir de 41 cm : il se règle d'un geste, de 60 à 81 cm, et tient droit sur le carrelage comme sur le parquet.
+Un **vérin à gaz** de classe 2, selon le fabricant, règle la hauteur d'un geste : assis, on tire le levier pour descendre ; debout, l'assise remonte. De 60 à 81 cm, il couvre un **plan de 85 à 110 cm**. Le repose-pieds en demi-cercle suit le pied, et le socle rond de 41 cm en métal noir assure l'appui au sol.
 
-### Le tabouret de bar bois et noir, vendu à l'unité
+### Un tabouret de bar bois et métal qui va partout
 
-Le bois teinte noyer réchauffe une cuisine blanche ou grise, le métal noir mat la rend plus graphique. Vendu à l'unité : prenez-en autant qu'il vous en faut.
+Le bois teinte noyer réchauffe une cuisine blanche, le métal noir le relie à un décor rustique ou industriel. Un chiffon doux suffit au bois ; une huile de protection, une fois par an, nourrit le grain.
+
+Voyez tous nos tabourets de bar en bois et nos tabourets de bar bois et métal. Pour un îlot complet, le tabouret de bar industriel sans dossier, vendu par 4, joue la même carte bois et métal.
 
 ## Caractéristiques
 

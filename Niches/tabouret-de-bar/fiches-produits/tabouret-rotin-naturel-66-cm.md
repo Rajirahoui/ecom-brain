@@ -36,21 +36,21 @@ Provisoire : **319.90 €** le lot de 2 (fournisseur 124.68 € × 2,5, arrondi 
 
 ## Description
 
-**Un tabouret de bar en rotin tressé, pour une cuisine chaleureuse.** La coque tressée en chevrons forme le dossier et l'assise d'un seul tenant, posée sur des pieds fins en acier noir. Assise à 66 cm, pour un îlot ou un plan snack de 89 à 99 cm.
+**Ce tabouret de bar en rotin tressé naturel** fait entrer l'esprit des vacances dans la cuisine. Sa coque tressée en chevrons, dossier et assise d'un seul tenant, repose sur une structure métal noir mat. Vendu par lot de 2.
 
-### Le tabouret de bar rotin, style bohème
+### Un tabouret de bar en rotin tressé en chevrons
 
-- Une coque enveloppante tressée en chevrons, teinte naturelle.
-- Des pieds fins en acier noir mat, qui allègent la silhouette.
-- Un cadre repose-pieds sur les quatre côtés.
+Le rotin est la tige d'un palmier liane, pleine et souple. Tressé en **chevrons**, il forme une coque qui épouse le dos et donne un peu sous le poids, plus accueillante qu'une assise rigide. Sa **teinte miel** fonce doucement avec le temps : c'est la patine de la fibre naturelle.
 
-### Un tabouret de bar à la bonne hauteur
+### Quelle hauteur de plan pour ce tabouret de bar de 66 cm ?
 
-Assise à 66 cm, hauteur totale de 102 cm : le fabricant le recommande pour un plan de 89 à 99 cm. Des patins antidérapants sous chaque pied protègent le sol.
+L'assise fixe à 66 cm convient à un **plan de 89 à 99 cm**, selon le fabricant. Un cadre en acier sur les quatre côtés sert de repose-pieds, et des patins antidérapants protègent le sol. Hauteur totale : 102 cm ; largeur 42,5 cm, profondeur 52 cm.
 
-### Un tabouret de bar rotin qui va partout
+### Un tabouret de bar bohème, du bord de mer à la ville
 
-Le tressage naturel réchauffe une cuisine blanche, en bois ou en béton, et s'accorde aux plantes et au lin. Par lot de 2.
+La **structure métal** noire donne au rotin une allure graphique, qui va aussi bien dans une maison de bord de mer que dans une cuisine urbaine. Pour un repas long, un coussin en lin ajoute de la douceur. Un passage d'aspirateur, embout brosse, retire la poussière du tressage.
+
+Voyez tous nos tabourets de bar en rotin et nos tabourets de bar beiges. Pour une assise réglable, le tabouret de bar en tissu gris clair se règle de 62 à 84 cm.
 
 ## Caractéristiques
 

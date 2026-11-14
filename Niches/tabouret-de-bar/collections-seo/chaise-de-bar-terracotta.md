@@ -37,7 +37,7 @@ Les **tons chauds** et neutres d'abord : une cuisine blanche, un plan en bois na
 
 Le **velours** donne du relief et des reflets ; la chenille offre la même douceur avec un entretien plus simple, à la brosse et à l'éponge humide. Notre chaise en chenille a une **assise ronde de 40 cm**, rembourrée sur 5 cm, et un dossier arrondi qui tient le dos sans l'enfermer. En velours, le choix se fait entre un modèle à demi-accoudoirs, livré par quatre avec du terracotta, du gris foncé et du beige, et un velours orange capitonné, ponctué de **clous décoratifs** argentés, sur pieds en bois noir.
 
-Pour la même douceur en d'autres teintes, voyez nos [chaises de bar en velours](/collections/chaise-de-bar-velours).
+Pour la même douceur en d'autres teintes, voyez nos [chaises de bar en velours](/collections/chaise-de-bar-velours). Vous hésitez encore ? Toute la gamme est réunie dans nos [chaises de bar](/collections/chaise-de-bar).
 
 <!-- faq -->
 

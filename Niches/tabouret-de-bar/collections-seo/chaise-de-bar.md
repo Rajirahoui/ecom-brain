@@ -43,7 +43,7 @@ Le dossier, et le temps qu'il vous laisse à table. Le tabouret suffit pour le p
 
 Avec des **accoudoirs**, elle devient un petit **fauteuil de bar**, plus enveloppant, et bien plus facile à quitter pour une personne âgée. Des chaises assorties autour de l'îlot donnent enfin cette touche finale qui fait de la cuisine l'endroit où l'on parle.
 
-Votre îlot est clair ? Nos [chaises de bar en bois](/collections/chaise-de-bar-bois) le réchauffent. Plusieurs gabarits à la maison ? Passez par nos [chaises de bar réglables](/collections/chaise-de-bar-reglable).
+Votre îlot est clair ? Nos [chaises de bar en bois](/collections/chaise-de-bar-bois) le réchauffent. Plusieurs gabarits à la maison ? Passez par nos [chaises de bar réglables](/collections/chaise-de-bar-reglable). Pour manger tous les jours, voyez nos [chaises de bar de cuisine](/collections/chaise-de-bar-cuisine) ; pour un air de vacances, nos [chaises de bar en rotin](/collections/chaise-de-bar-rotin) ; pour gagner de la place, nos [chaises de bar pliantes](/collections/chaise-de-bar-pliante).
 
 <!-- faq -->
 

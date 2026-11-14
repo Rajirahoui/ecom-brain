@@ -36,21 +36,21 @@ Provisoire : **179.90 €** le lot de 4 (fournisseur 70.54 € × 2,5, arrondi �
 
 ## Description
 
-**Quatre tabourets de bar industriels, pour tout l'îlot d'un coup.** Une assise carrée au décor bois rustique, un cadre en métal noir et un repose-pieds à 23 cm du sol : le tabouret de bar sans dossier qui se range sous le plan, à 72 cm de haut.
+**Ce tabouret de bar métal industriel** reprend les codes de l'atelier : des tubes carrés en métal noir mat, une assise carrée au décor bois rustique, aucun dossier. Vendu par lot de 4, il équipe un îlot entier d'un coup.
 
-### Un tabouret de bar sans dossier qui se fait oublier
+### Un tabouret de bar industriel sans dossier, net et solide
 
-- Rangés sous l'îlot, les quatre tabourets libèrent le passage.
-- Un cadre repose-pieds sur les quatre côtés, à 23 cm du sol.
-- Une assise carrée de 30 × 30 cm, facile à essuyer.
+Sa structure en **tubes carrés** de métal noir mat porte une assise de 30 × 30 cm. L'assise est un panneau de fibres au **décor bois rustique** : il évoque le bois recyclé et sa patine, en plus léger et plus régulier qu'une planche. Le fabricant annonce 150 kg par tabouret, pour 13 kg les quatre.
 
-### Le tabouret de bar bois rustique et métal noir
+### Quelle hauteur de plan pour ce tabouret de bar de 72 cm ?
 
-Un décor bois rustique sur l'assise, des tubes carrés en métal noir mat : le style atelier qui va avec un îlot en bois, en béton ou tout blanc.
+L'assise est fixe à 72 cm, pour un **plan de 89 à 99 cm** selon le fabricant : un îlot de cuisine ou un comptoir bas. Un cadre en métal, à 23 cm du sol, sert de repose-pieds sur les quatre côtés. Sans dossier, les tabourets se rangent sous le plan et libèrent le passage.
 
-### Un tabouret de bar solide, livré par 4
+### Le tabouret de bar style atelier dans la cuisine
 
-Le fabricant annonce 150 kg par tabouret et conseille un plan de 89 à 99 cm. Livrés à monter, par lot de 4.
+Il a l'**esprit usine** des lofts : brique apparente, acier brut, suspensions en métal noir. Dans une cuisine blanche, il apporte le contraste qui manque. Les quatre tabourets sont à monter soi-même.
+
+Voyez tous nos tabourets de bar industriels et nos tabourets de bar en métal. En version ronde, le tabouret de bar industriel noir et bois vieilli garde le même esprit.
 
 ## Caractéristiques
 

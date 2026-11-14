@@ -37,7 +37,7 @@ Sans capiton ni losanges, le simili lisse joue la sobriété : galette blanche s
 
 Un cuir véritable craquelé se nourrit, puis se reteinte avec une crème colorée. Un simili qui pèle ne se répare pas vraiment : on le recouvre ou on le retapisse. D'où l'intérêt du **capitonnage** et des **surpiqûres**, qui tendent la matière et limitent les plis où naissent les fissures, comme sur un Chesterfield. Notre modèle cognac, capitonné, porte un coussin de 9 cm.
 
-Pour une couleur plus chaude, voyez nos [chaises de bar terracotta](/collections/chaise-de-bar-terracotta).
+Pour une couleur plus chaude, voyez nos [chaises de bar terracotta](/collections/chaise-de-bar-terracotta). Et pour voir l'ensemble de la gamme, parcourez [toutes nos chaises de bar](/collections/chaise-de-bar).
 
 <!-- faq -->
 

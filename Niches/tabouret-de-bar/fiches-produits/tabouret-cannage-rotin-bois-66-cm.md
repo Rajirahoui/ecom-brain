@@ -36,21 +36,21 @@ Provisoire : **309.90 €** le lot de 2 (fournisseur 120.32 € × 2,5, arrondi 
 
 ## Description
 
-**Un tabouret de bar vintage, en cannage et en bois.** Un dossier en cannage de rotin tendu dans un cadre en bois, une assise rembourrée beige et quatre pieds en bois. Assise à 66 cm, pour un îlot ou un plan snack de 90 à 96 cm.
+**Ce tabouret de bar cannage** réunit un dossier en cannage de rotin, un cadre en bois teinte noyer et une assise rembourrée beige. Il apporte la légèreté d'une fibre naturelle à l'îlot, sans renoncer au confort. Vendu par lot de 2.
 
-### Le tabouret de bar à dossier en cannage
+### Un tabouret de bar au dossier en cannage de rotin
 
-- Un dossier arrondi en cannage de rotin, cerclé de bois teinte noyer.
-- Une assise rembourrée en simili cuir beige.
-- Quatre pieds en bois, reliés par un repose-pieds en métal noir.
+Le cannage est un tressage fin, en étoile, de l'écorce du rotin. Tendu dans un cadre en **bois teinte noyer**, il laisse passer la lumière et allège la silhouette. L'assise, rembourrée et recouverte de **simili cuir beige**, mesure 41,5 × 38 cm : un vrai coussin, qui se nettoie d'un coup d'éponge.
 
-### Un tabouret de bar à la bonne hauteur
+### Quelle hauteur de plan pour ce tabouret de bar de 66 cm ?
 
-Assise à 66 cm, hauteur totale de 96 cm : il convient à un plan de 90 à 96 cm. Le cadre en métal noir, à 22 cm du sol, sert de repose-pieds.
+L'assise fixe à 66 cm convient à un **plan de 90 à 96 cm**, celui d'un îlot de cuisine standard. Un cadre en métal noir, à 22 cm du sol, sert de repose-pieds. Hauteur totale : 96 cm ; encombrement au sol : 46 × 46 cm.
 
-### Un tabouret de bar au charme rétro
+### Un tabouret de bar bohème et chic
 
-Le cannage et le bois réchauffent une cuisine blanche, en béton ou en bois clair, et s'accordent aux plantes et au lin. Par lot de 2.
+Le cannage évoque les maisons de vacances et le bord de mer, le bois foncé lui donne une allure plus habillée. Il s'accorde à une cuisine blanche, à du lin et à des plantes vertes, dans un esprit **bohème chic**. Gardez-le à l'abri des éclaboussures : le cannage aime le sec.
+
+Voyez tous nos tabourets de bar en rotin et nos tabourets de bar en osier. Tout en rotin tressé, le tabouret de bar en rotin naturel va encore plus loin.
 
 ## Caractéristiques
 

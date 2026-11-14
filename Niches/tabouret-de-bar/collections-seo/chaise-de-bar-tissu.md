@@ -37,7 +37,7 @@ Le simili cuir se nettoie d'un coup d'éponge ; le tissu respire et ne colle pas
 
 Agissez vite. Épongez sans frotter avec un linge blanc, puis tamponnez à l'eau froide légèrement savonneuse, du bord vers le centre pour ne pas étaler l'**auréole**. Pour le café, même geste, à l'eau tiède. Testez toujours un produit sous l'assise avant de l'appliquer en vue. Une housse **déhoussable** passe en machine selon son étiquette ; une assise fixe se nettoie en place.
 
-Pour la lumière du Nord, voyez nos [chaises de bar scandinaves](/collections/chaise-de-bar-scandinave) ; pour la teinte la plus chaude, nos [chaises de bar terracotta](/collections/chaise-de-bar-terracotta).
+Pour la lumière du Nord, voyez nos [chaises de bar scandinaves](/collections/chaise-de-bar-scandinave) ; pour la teinte la plus chaude, nos [chaises de bar terracotta](/collections/chaise-de-bar-terracotta). Pour comparer tous les modèles, retrouvez [toutes nos chaises de bar](/collections/chaise-de-bar).
 
 <!-- faq -->
 

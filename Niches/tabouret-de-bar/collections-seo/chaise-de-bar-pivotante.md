@@ -37,7 +37,7 @@ La plupart ne se bloquent pas : la rotation est libre par conception. Certaines 
 
 Pas si son pied est protégé. Une **embase ronde** large repose à plat et répartit le poids ; un patin en feutre ou un anneau antidérapant dessous évite les rayures. Le défaut à surveiller est ailleurs : un bruit strident quand on tourne, signe d'une platine sèche. Une goutte de graisse sur le roulement la rend **silencieuse**.
 
-Pour une teinte plus douce, voyez nos [chaises de bar beiges](/collections/chaise-de-bar-beige) ; pour poser les bras, nos [chaises de bar avec accoudoirs](/collections/chaise-de-bar-avec-accoudoir).
+Pour une teinte plus douce, voyez nos [chaises de bar beiges](/collections/chaise-de-bar-beige) ; pour poser les bras, nos [chaises de bar avec accoudoirs](/collections/chaise-de-bar-avec-accoudoir). Vous hésitez encore ? Toute la gamme est réunie dans nos [chaises de bar](/collections/chaise-de-bar).
 
 <!-- faq -->
 
