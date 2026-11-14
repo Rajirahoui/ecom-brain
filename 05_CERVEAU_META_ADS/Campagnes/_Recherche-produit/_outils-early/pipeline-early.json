@@ -64475,9 +64475,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T01:23:21+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens": "mot-clé pollué : compteur 57, aucune des 33 lues vers zoc0.com (zoc.jaadudiet.com, whatsapp, pixmania…)",
+   "note": "0 pub active réelle lue ; produit d'Halloween (saison passée)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=zoc0.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "lotuniaa.com",
@@ -64561,9 +64573,24 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T01:23:21+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-12-05",
+  "produit_pubs": "auriculares inalámbricos (écouteurs sans fil), pas l'étui transparent vu dans TT",
+  "meta": {
+   "actives": 5,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": false,
+   "plus_ancienne_pub": "2026-11-05",
+   "liens": "5 vers /products/auriculares-inalambricos",
+   "note": "trop jeune (05/11) et trop petit (5 actives)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=norbrisa.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "duvia.se",
@@ -64949,10 +64976,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T01:28:23+01:00",
   "par": "session principale (TT sans agent)",
-  "note": "carte localisatrice pour portefeuille, FR : 39 ads TT au total (11 par semaine) ; même famille que lockdcard.com"
+  "note": "carte localisatrice pour portefeuille, FR : 39 ads TT au total (11 par semaine) ; même famille que lockdcard.com",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=localicard.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "siestenomade.fr",
@@ -65098,10 +65136,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T01:43:18+01:00",
   "par": "session principale (TT sans agent)",
-  "note": "pas de fiche dans TT, 87 ads TT au total : nature à préciser"
+  "note": "pas de fiche dans TT, 87 ads TT au total : nature à préciser",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=dradstedis.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "detergentuldecraciun.ro",
@@ -65125,9 +65174,23 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T01:48:21+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-12-10",
+  "meta": {
+   "actives": 3,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-10",
+   "liens": "3 vers /products/pachetul-duo-de-craciun",
+   "note": "trop jeune (10/11) et trop petit (3 actives) ; lessive, produit saisonnier",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=detergentuldecraciun.ro",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "warmperch.shop",
@@ -65148,9 +65211,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T01:53:26+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-12-09",
+  "meta": {
+   "actives": 1,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens": "compteur 1, pub non lue",
+   "note": "1 pub au plus ; boutique du 09/11 : trop jeune et trop petit",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=warmperch.shop",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "lartisanmoderne.com",
@@ -65171,9 +65246,23 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T01:53:26+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-12-11",
+  "meta": {
+   "actives": 7,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-11",
+   "liens": "7 vers /products/fergfezvdsfget (fiche du parapluie), toutes du 11/11",
+   "note": "trop jeune (11/11) et trop petit (7 actives)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=lartisanmoderne.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "shopsaneli.com",
