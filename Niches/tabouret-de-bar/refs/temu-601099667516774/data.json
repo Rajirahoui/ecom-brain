@@ -135,6 +135,53 @@
    "stock": 70
   }
  ],
- "review": {},
- "reviews": []
+ "review": {
+  "num": 28,
+  "score": 4.8,
+  "boutique_num": 13660,
+  "boutique_score": 4.8
+ },
+ "reviews": [
+  {
+   "score": 5,
+   "texte": "super, conforme à la description et couleur fidèle non pas à l'appellation (rouge bourgogne) mais à ce que j'esperais (rose vieilli), identique à des chaises achetées précédemment par ailleurs. je misais là-dessus, donc très contente. montage facile ok.",
+   "nom": "La***rg",
+   "date": "le 17 janv. 2026",
+   "variante": "Bourgogne / 2 pièces",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/21a488dd34/a1b7fdde-7fcb-4f1b-8a15-a5f1382da150.jpeg"
+   ],
+   "goodsId": "601099667516774"
+  },
+  {
+   "score": 5,
+   "texte": "couleurs superbe et qualité au rendez vous . je recommande++",
+   "nom": "Pierre Pedro Boggia",
+   "date": "le 29 juil. 2025",
+   "variante": "Bourgogne / 2 pièces",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/2079f61f2c/29c5c53d-bf6a-4761-9c2e-ed565d17cccb.jpeg",
+    "https://rewimg-eu.kwcdn.com/review-image/2079f61f2c/b304e947-a2e7-450e-bc83-17e66540f956.jpeg"
+   ],
+   "goodsId": "601099667516774"
+  },
+  {
+   "score": 5,
+   "texte": "Ils sont magnifiques j’adore 😍",
+   "nom": "al***dt",
+   "date": "le 16 mai 2026",
+   "variante": "Bourgogne / 2 pièces",
+   "photos": [],
+   "goodsId": "601099667516774"
+  },
+  {
+   "score": 5,
+   "texte": "Trop contente de mon achat ils sont super beau",
+   "nom": "al***dt",
+   "date": "le 16 mai 2026",
+   "variante": "Noir / 2 pièces",
+   "photos": [],
+   "goodsId": "601099667516774"
+  }
+ ]
 }

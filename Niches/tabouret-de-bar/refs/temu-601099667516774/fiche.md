@@ -25,4 +25,11 @@
 ## Textes de la description
 
 
+## Avis clients — 28 récupérés sur 28, 8 photos : voir avis.md
+
+- 5★ La***rg (le 17 janv. 2026, Bourgogne / 2 pièces) : « super, conforme à la description et couleur fidèle non pas à l'appellation (rouge bourgogne) mais à ce que j'esperais (rose vieilli), identique à des chaises achetées précédemment par ailleurs. je misais là-dessus, donc très contente. montage facile ok. » [1 photo(s)]
+- 5★ Pierre Pedro Boggia (le 29 juil. 2025, Bourgogne / 2 pièces) : « couleurs superbe et qualité au rendez vous . je recommande++ » [2 photo(s)]
+- 5★ al***dt (le 16 mai 2026, Bourgogne / 2 pièces) : « Ils sont magnifiques j’adore 😍 »
+- 5★ al***dt (le 16 mai 2026, Noir / 2 pièces) : « Trop contente de mon achat ils sont super beau »
+
 Photos : 10 en galerie, 6 dans la description (dossier detail/).
