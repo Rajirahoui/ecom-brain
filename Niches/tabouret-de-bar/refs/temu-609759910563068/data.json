@@ -1,5 +1,5 @@
 {
- "url": "https://www.temu.com/fr-en/set-of-4--bar-stools-with-curved-chenille-fabric-backrest--and-black-metal-legs-g-609759910563068.html",
+ "url": "https://www.temu.com/fr/lot-de-4-tabourets-de-bar---incurv%C3%A9-en-tissu-chenille-terracotta-pieds-en-m%C3%A9tal-noir-g-609759910563068.html",
  "goodsId": 609759910563068,
  "name": "Lot de 4 tabourets de bar MIKI dossier incurvé en tissu chenille terracotta pieds en métal noir",
  "price": "140,98€",
@@ -113,9 +113,14 @@
   {
    "spec": "Couleur:Terracotta",
    "price": "140,98€",
-   "stock": 91
+   "stock": 90
   }
  ],
- "review": {},
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 1304,
+  "boutique_score": 4.4
+ },
  "reviews": []
 }
