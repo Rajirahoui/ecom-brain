@@ -53926,9 +53926,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:39:38+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens": "mot-clé simple pollué (compteur 253, aucune des 75 lues vers le domaine) ; expression exacte « atelier-colore.fr » : 0",
+   "note": "0 pub active réelle",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=atelier-colore.fr",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "mookora.com",
@@ -54227,9 +54239,20 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:44:43+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=cozycatofficial.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "lapetiteloutre.fr",
@@ -54623,9 +54646,20 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:44:43+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=neonstrike.fr",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "imaginiapen.com",
@@ -55395,9 +55429,23 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:49:38+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-12-06",
+  "meta": {
+   "actives": 4,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-06",
+   "liens": "3 lues sur 4, toutes vers /products/sisirilebilir-boks-torbasi",
+   "note": "trop jeune (plus ancienne du 06/11) et trop petit (4 actives)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=catno.com.tr",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "whiff.com.tr",
@@ -55745,9 +55793,20 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:54:54+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=almeokids.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "multiconsoleretro.store",
@@ -56223,9 +56282,20 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:59:43+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=shopdeskcandy.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "carzio.pl",
@@ -56339,9 +56409,20 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:59:43+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta ; produit saisonnier (calendrier de l'Avent)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=calendriersquishmas.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "lootmachine.myshopify.com",
@@ -56391,9 +56472,20 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:59:43+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=rewindnest.shop",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "bloxyedu.com",
@@ -56536,9 +56628,20 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:59:43+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta ; événement d'Halloween passé",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=hallowwinmx.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "tryhalloween.co",
@@ -65134,5 +65237,98 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T02:13:22+01:00",
   "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "fr.thegroovd.com",
+  "produit": "Cahiers magiques Groovd",
+  "fiche": "https://fr.thegroovd.com/products/children-magic-books",
+  "prix": 19.9,
+  "devise": "EUR",
+  "niche": "sans niche",
+  "passe": "site : SANS niche ≥ 60 ads moyenne 7 j (créées depuis le 15/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-11-10",
+   "w1": "2026-05-18",
+   "visites": 0,
+   "courbe": [
+    3,
+    20,
+    17,
+    15,
+    11,
+    9,
+    21,
+    13,
+    13,
+    5,
+    5,
+    6,
+    16,
+    13,
+    6,
+    10,
+    12,
+    42,
+    46,
+    56,
+    85,
+    80,
+    71,
+    298,
+    472,
+    613
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T02:23:26+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "cahiers magiques Groovd, FR : courbe TT 85 → 298 → 472 → 613 ads ces 3 dernières semaines, mais pubs depuis le 18/05 → probablement PAS Early ; gros concurrent FR installé (même produit que kraba.hr, academiademama1)"
+ },
+ {
+  "domaine": "poerase.com",
+  "produit": "Premium brödpåse i bomull & bivax",
+  "fiche": "https://poerase.com/products/poera",
+  "prix": 499,
+  "devise": "SEK",
+  "niche": "sans niche",
+  "passe": "site : SANS niche ≥ 60 ads moyenne 7 j (créées depuis le 15/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-11-09",
+   "w1": "2026-06-22",
+   "visites": 0,
+   "courbe": [
+    16,
+    0,
+    15,
+    34,
+    68,
+    52,
+    65,
+    78,
+    67,
+    189,
+    176,
+    215,
+    265,
+    265,
+    150,
+    77,
+    276,
+    348,
+    417,
+    194,
+    331
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T02:23:26+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "sac à pain coton et cire d'abeille, SE : courbe TT jusqu'à 417 ads, pubs depuis le 22/06 → probablement PAS Early"
  }
 ]
