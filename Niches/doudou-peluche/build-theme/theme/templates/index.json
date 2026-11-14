@@ -110,6 +110,12 @@
         "kick": "À la une",
         "titre": "Les peluches qu'on serre fort",
         "collection": "peluche",
+        "produits": [
+          "peluche-vache-highland-blanche-25-cm",
+          "peluche-panda-roux-kawaii-16-cm",
+          "peluche-chat-tricolore-couche-25-cm",
+          "peluche-lapin-grognon"
+        ],
         "nombre": 4
       }
     },

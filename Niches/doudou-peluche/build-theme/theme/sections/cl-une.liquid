@@ -1,6 +1,9 @@
 {%- liquid
   assign source = collections[section.settings.collection]
   assign produits = source.products | default: collections['doudou'].products
+  if section.settings.produits != blank
+    assign produits = section.settings.produits
+  endif
 -%}
 {%- if produits.size > 0 -%}
   <section class="wrap" style="padding-top: 64px; padding-bottom: 32px">
@@ -20,6 +23,7 @@
     { "type": "text", "id": "kick", "label": "Surtitre", "default": "À la une" },
     { "type": "text", "id": "titre", "label": "Titre", "default": "Les doudous qu'on serre fort" },
     { "type": "collection", "id": "collection", "label": "Collection" },
+    { "type": "product_list", "id": "produits", "label": "Produits choisis (remplacent la collection)", "limit": 8 },
     { "type": "range", "id": "nombre", "label": "Nombre de doudous", "min": 2, "max": 8, "step": 2, "default": 4 }
   ],
   "presets": [{ "name": "À la une" }]
