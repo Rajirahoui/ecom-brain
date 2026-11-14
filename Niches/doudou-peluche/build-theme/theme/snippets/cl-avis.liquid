@@ -59,17 +59,12 @@
       </div>
     </div>
 
-    {%- comment -%} Rail sans JavaScript : la carte suivante depasse du bord, ce qui dit qu'il y a une suite. Photo 3/4 en tete, texte pince a quatre lignes : toutes les cartes ont la meme hauteur. {%- endcomment -%}
+    {%- comment -%} Rail sans JavaScript : la carte suivante depasse du bord, ce qui dit qu'il y a une suite. Texte seul (photos retirees le 14/11, Raji), pince a quatre lignes : toutes les cartes ont la meme hauteur. {%- endcomment -%}
     <div class="cl-avis-rail" style="display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory">
-      {%- assign cl_photo = false -%}
       {%- assign cl_traduit = false -%}
       {%- for a in cl_a.avis -%}
         {%- if a.traduit -%}{%- assign cl_traduit = true -%}{%- endif -%}
         <div class="cl-avis-carte" style="flex-shrink: 0; width: 280px; scroll-snap-align: start; border: 1px solid #E3DDD2; border-radius: 18px; background: #ffffff; overflow: hidden; display: flex; flex-direction: column">
-          {%- if a.photo != blank -%}
-            {%- assign cl_photo = true -%}
-            <img src="{{ a.photo }}&width=560" srcset="{{ a.photo }}&width=560 560w, {{ a.photo }}&width=750 750w" sizes="(max-width: 767px) 280px, 296px" alt="Photo d'un acheteur de la même annonce chez notre fournisseur" width="280" height="373" loading="lazy" decoding="async" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover; display: block; background: #EAF3FA">
-          {%- endif -%}
           <div style="padding: 14px; display: flex; flex-direction: column; gap: 8px">
             <div style="display: flex; gap: 2px">
               {%- for i in (1..5) -%}
@@ -83,7 +78,7 @@
       {%- endfor -%}
     </div>
 
-    <p style="font-size: 14px; line-height: 1.5; margin: 0; opacity: .8">Avis d'acheteurs de la même annonce chez notre fournisseur, importés tels quels, sans retouche.{% if cl_traduit %} Traduits automatiquement par le fournisseur.{% endif %}{% if cl_photo %} L'animal ou le coloris photographié n'est pas toujours celui de cette page.{% endif %}</p>
+    <p style="font-size: 14px; line-height: 1.5; margin: 0; opacity: .8">Avis d'acheteurs de la même annonce chez notre fournisseur, importés tels quels, sans retouche.{% if cl_traduit %} Traduits automatiquement par le fournisseur.{% endif %}</p>
   </div>
 </section>
 <style>
