@@ -34651,7 +34651,9 @@
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=try-nuvex.com"
   },
   "note_meta": "✅ VALIDÉ 14/11 21h55 (boutique) : 301 actives, 204 inactives (≤ 3×), 1re pub 30/09, 28/100 de plus d un mois, vers la fiche. Couette 2 en 1 sans housse CloudWrap (EN/ES) — même produit que sleepclub-au.com.",
-  "valide_le": "2026-11-14"
+  "valide_le": "2026-11-14",
+  "ae": "https://fr.aliexpress.com/item/1005013563491760.html",
+  "ae_comparaison": "couette microfibre 4 saisons (type approchant ; la version « 2 en 1 sans housse » reste à trouver)"
  },
  {
   "domaine": "tryaxivo.com",
@@ -109343,7 +109345,9 @@
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=sleepclub-au.com"
   },
   "note_meta": "✅ VALIDÉ 14/11 21h48 (boutique) : 302 actives, 0 inactive, 1re pub 10/09, 17/79 de plus d un mois, vers la fiche + advertorial. Couette 2 en 1 sans housse à séchage rapide (DeepSleep Doona, AU). Même tendance : try-nuvex.com (CloudWrap), cosylanehome.com (DreamCover, FR).",
-  "valide_le": "2026-11-14"
+  "valide_le": "2026-11-14",
+  "ae": "https://fr.aliexpress.com/item/1005013563491760.html",
+  "ae_comparaison": "couette microfibre 4 saisons (type approchant ; la version « 2 en 1 sans housse » reste à trouver)"
  },
  {
   "domaine": "meinegesunda.com",
@@ -109486,9 +109490,22 @@
   },
   "priorite": "coachs",
   "rang": -8856,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T20:37:10+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 176,
+   "lues": 90,
+   "plus_ancienne": "2026-10-24",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T22:02+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=glowmirelle.com"
+  },
+  "revoir_le": "2026-11-24",
+  "note_meta": "fond de teint stick qui change de couleur, depuis le 24/10"
  },
  {
   "domaine": "hu.myfrinta.com",
@@ -109514,9 +109531,21 @@
   },
   "priorite": "coachs",
   "rang": -8855,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T20:37:10+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 118,
+   "lues": 88,
+   "plus_ancienne": "2026-10-15",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T22:02+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=hu.myfrinta.com"
+  },
+  "note_meta": "pubs vers l accueil"
  },
  {
   "domaine": "joliae-cz.com",
@@ -109541,9 +109570,22 @@
   },
   "priorite": "coachs",
   "rang": -8854,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T20:37:10+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 164,
+   "lues": 37,
+   "plus_ancienne": "2026-10-24",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T22:02+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=joliae-cz.com"
+  },
+  "revoir_le": "2026-11-24",
+  "note_meta": "cure détox intestin (santé), depuis le 24/10"
  },
  {
   "domaine": "usetalls.store",
@@ -109574,9 +109616,21 @@
   },
   "priorite": "coachs",
   "rang": -8853,
-  "statut": "a-valider",
+  "statut": "valide",
   "ajoute_le": "2026-11-14T20:37:10+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 288,
+   "lues": 90,
+   "plus_ancienne": "2026-09-13",
+   "plus_1_mois": 54,
+   "plus_3_mois": 0,
+   "liens": "90× pages/7-reasons-this (advertorial)",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T22:03+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=usetalls.store"
+  },
+  "note_meta": "✅ VALIDÉ 14/11 22h03 (boutique) : 288 actives, 179 inactives, 1re pub 13/09, 54/90 de plus d un mois. ⚠️ toutes les pubs vont vers un advertorial « 7 reasons » (produit unique TALLS, nature à confirmer sur la page)."
  },
  {
   "domaine": "shopviano.myshopify.com",
@@ -109610,9 +109664,22 @@
   },
   "priorite": "coachs",
   "rang": -8852,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T20:37:10+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "lues": 0,
+   "plus_ancienne": null,
+   "plus_1_mois": null,
+   "plus_3_mois": null,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T22:02+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=shopviano.myshopify.com"
+  },
+  "revoir_le": "2026-11-21",
+  "note_meta": "0 pub à ce domaine"
  },
  {
   "domaine": "hippiemuse.com",
@@ -119277,6 +119344,631 @@
   "rang": 1452,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:57:52+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "haarvoll.de",
+  "produit": "Für voller & dichter wirkendes Haar – HaarVoll Kürbiskernöl Weichkapseln",
+  "fiche": "https://haarvoll.de/products/haarvoll",
+  "prix": 39.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C19 resserrer langue de × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 22h01) p2",
+  "tt": {
+   "ads": 54,
+   "fiches": 5,
+   "creation": "2026-09-07",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    22,
+    45,
+    50
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1453,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:02:41+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "alinacopper.ch",
+  "produit": "Gratis Überraschungsgeschenk",
+  "fiche": "https://alinacopper.ch/products/gratis-ueberraschungsgeschenk",
+  "prix": 0,
+  "devise": "CHF",
+  "niche": "toutes",
+  "passe": "C19 resserrer langue de × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 22h01) p2",
+  "tt": {
+   "ads": 52,
+   "fiches": 132,
+   "creation": "2026-08-25",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    1,
+    2,
+    3,
+    10,
+    24,
+    21,
+    29,
+    46,
+    53
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1454,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:02:41+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "falkenegger.de",
+  "produit": "Schwarzer Knoblauch Komplex",
+  "fiche": "https://falkenegger.de/products/schwarzer-knoblauch-komplex",
+  "prix": 39.95,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C19 resserrer langue de × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 22h01) p2",
+  "tt": {
+   "ads": 51,
+   "fiches": 5,
+   "creation": "2026-10-16",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    6,
+    52,
+    66
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1455,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:02:41+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lyrevia.com",
+  "produit": "LYREVIA – Koreanisches Serum mit Lifting-Effekt ab der ersten Anwendung",
+  "fiche": "https://lyrevia.com/products/lyrevia-koreanisches-serum-mit-lifting-effekt-ab-der-ersten-anwendung",
+  "prix": 39.9,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C19 resserrer langue de × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 22h01) p2",
+  "tt": {
+   "ads": 47,
+   "fiches": 2,
+   "creation": "2026-09-24",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    6,
+    8,
+    16,
+    18,
+    25,
+    32,
+    36,
+    40
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1456,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:02:41+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "novarlo.de",
+  "produit": "NOVARLO Nager-Abwehr Beutel – natürlicher Mäuse- & Rattenschutz",
+  "fiche": "https://novarlo.de/products/nager-abwehr-beutel",
+  "prix": 44.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C19 resserrer langue de × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 22h01) p2",
+  "tt": {
+   "ads": 46,
+   "fiches": 4,
+   "creation": "2026-09-24",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    25,
+    48,
+    48,
+    64,
+    46,
+    20,
+    36
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1457,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:02:41+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "selvanahealth.com",
+  "produit": "Selvana Schilddrüsen-Tropfen",
+  "fiche": "https://selvanahealth.com/products/selvana-schilddruesen-tropfen",
+  "prix": 34.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C19 resserrer langue de × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 22h01) p2",
+  "tt": {
+   "ads": 45,
+   "fiches": 1,
+   "creation": "2026-10-17",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    6,
+    42,
+    3,
+    13,
+    32
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1458,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:02:41+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "dekalmeris.com",
+  "produit": "5 Nagellack-Stifte ohne UV-Lampe | Kalmeris Beauty™",
+  "fiche": "https://dekalmeris.com/products/5-nagellack-stifte-ohne-uv-lampe-kalmeris-beauty%E2%84%A2",
+  "prix": 29.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C19 resserrer langue de × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 22h01) p2",
+  "tt": {
+   "ads": 42,
+   "fiches": 30,
+   "creation": "2026-09-05",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    4,
+    3,
+    0,
+    11,
+    50,
+    0,
+    36,
+    33,
+    24,
+    18
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1459,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:02:41+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "schwizercare.ch",
+  "produit": "SchwizerCare GP90 | GPS-Tracker ohne Abo (Android/Apple)",
+  "fiche": "https://schwizercare.ch/products/gp90-gps-tracker",
+  "prix": 23.9,
+  "devise": "CHF",
+  "niche": "toutes",
+  "passe": "C19 resserrer langue de × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 22h01) p2",
+  "tt": {
+   "ads": 42,
+   "fiches": 79,
+   "creation": "2026-10-06",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    19,
+    17,
+    25,
+    33,
+    36,
+    46
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1460,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:02:41+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "super-biss.de",
+  "produit": "SuperBiss",
+  "fiche": "https://super-biss.de/products/superbiss",
+  "prix": 60,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C19 resserrer langue de × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 22h01) p2",
+  "tt": {
+   "ads": 42,
+   "fiches": 10,
+   "creation": "2026-09-02",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    88,
+    112,
+    157,
+    219,
+    150,
+    70,
+    71,
+    54,
+    30,
+    41
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1461,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:02:41+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "wiener-liebe.com",
+  "produit": "Versandschutz",
+  "fiche": "https://wiener-liebe.com/products/shipping-protection",
+  "prix": 2.95,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C19 resserrer langue de × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 22h01) p2",
+  "tt": {
+   "ads": 40,
+   "fiches": 359,
+   "creation": "2026-08-17",
+   "w1": "2026-09-28",
+   "visites": 1459,
+   "courbe": [
+    6,
+    36,
+    54,
+    57,
+    40,
+    41,
+    40
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1462,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:02:41+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "grunstill.de",
+  "produit": "Grünstill – Endlich kein Mundgeruch mehr",
+  "fiche": "https://grunstill.de/products/grunstill-gegen-mundgeruch",
+  "prix": 39.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C19 resserrer langue de × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 22h01) p2",
+  "tt": {
+   "ads": 39,
+   "fiches": 5,
+   "creation": "2026-09-07",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    1,
+    19,
+    41,
+    41
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1463,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:02:41+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "veluna-magazin.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C19 resserrer langue de × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 22h01) p2",
+  "tt": {
+   "ads": 39,
+   "fiches": 0,
+   "creation": "2026-10-16",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    40,
+    60,
+    58
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1464,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:02:41+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "juliesandlau.de",
+  "produit": "Prima Ballerina Pendant",
+  "fiche": "https://juliesandlau.de/products/prima-ballerina-pendant",
+  "prix": 75,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C19 resserrer langue de × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 22h01) p2",
+  "tt": {
+   "ads": 37,
+   "fiches": 418,
+   "creation": "2026-09-21",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    16,
+    20,
+    31,
+    36
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1465,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:02:41+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "massaveo.com",
+  "produit": "Massaveo Nackenmassagegerät mit Wärme",
+  "fiche": "https://massaveo.com/products/massaveo-nacken-schultermassagegerat",
+  "prix": 129.95,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C19 resserrer langue de × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 22h01) p2",
+  "tt": {
+   "ads": 37,
+   "fiches": 1,
+   "creation": "2026-09-05",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    18
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1466,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:02:41+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tryarmelie.com",
+  "produit": "Straffendes Körperöl",
+  "fiche": "https://tryarmelie.com/products/koerperoel",
+  "prix": 54.95,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C19 resserrer langue de × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 22h01) p2",
+  "tt": {
+   "ads": 37,
+   "fiches": 6,
+   "creation": "2026-10-30",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    8,
+    13
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1467,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:02:41+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "belvori.de",
+  "produit": "Beheizte Handgelenkbandage mit Vibration – 3 Stufen Wärme & Massage",
+  "fiche": "https://belvori.de/products/handmassagegerat",
+  "prix": 59,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C19 resserrer langue de × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 22h01) p2",
+  "tt": {
+   "ads": 35,
+   "fiches": 5,
+   "creation": "2026-08-21",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    5,
+    6,
+    5,
+    2,
+    12,
+    26
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1468,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:02:41+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tryloomies.com",
+  "produit": "Loomies NB-1 NAD+",
+  "fiche": "https://tryloomies.com/products/loomies-nb-1",
+  "prix": 34.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C19 resserrer langue de × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 22h01) p2",
+  "tt": {
+   "ads": 35,
+   "fiches": 2,
+   "creation": "2026-10-12",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    20
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1469,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:02:41+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "bamburelief.ch",
+  "produit": "BambuRelief™ Kniebandage - Natürliche Schmerzlinderung bei schmerzenden Knien",
+  "fiche": "https://bamburelief.ch/products/bamburelief-kniestutze-naturliche-schmerzlinderung-bei-schmerzenden-knien",
+  "prix": 31.95,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C19 resserrer langue de × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 22h01) p2",
+  "tt": {
+   "ads": 34,
+   "fiches": 5,
+   "creation": "2026-09-12",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    11,
+    22,
+    33
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1470,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:02:41+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "shopsevaria.com",
+  "produit": "Sevaria™ 3-in-1 Kniemassager",
+  "fiche": "https://shopsevaria.com/products/sevaria",
+  "prix": 89.95,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C19 resserrer langue de × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 22h01) p2",
+  "tt": {
+   "ads": 33,
+   "fiches": 1,
+   "creation": "2026-10-22",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    3,
+    5,
+    13,
+    27
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1471,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:02:41+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "teverib.com",
+  "produit": "Velantra | Portico Bucket Bag",
+  "fiche": "https://teverib.com/products/velantra-portico-bucket-bag",
+  "prix": 89.95,
+  "devise": "CHF",
+  "niche": "toutes",
+  "passe": "C19 resserrer langue de × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 22h01) p2",
+  "tt": {
+   "ads": 32,
+   "fiches": 6,
+   "creation": "2026-09-16",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    3,
+    36,
+    28,
+    41,
+    18,
+    1,
+    55,
+    33,
+    34
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1472,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:02:41+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "medovira.de",
+  "produit": "Medovira Therava™ - Mehr Beweglichkeit für deinen Alltag",
+  "fiche": "https://medovira.de/products/medovira-therava",
+  "prix": 95.75,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C19 resserrer langue de × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 22h01) p2",
+  "tt": {
+   "ads": 32,
+   "fiches": 32,
+   "creation": "2026-08-18",
+   "w1": "2026-08-24",
+   "visites": 5959,
+   "courbe": [
+    4,
+    4,
+    0,
+    2,
+    13,
+    26,
+    30,
+    27,
+    30,
+    34,
+    30,
+    32
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1473,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:02:41+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "noviwa.de",
+  "produit": "AmpliSoft™ - Der Schuh für geschwollene, breite und empfindliche Füße.",
+  "fiche": "https://noviwa.de/products/amplisoft",
+  "prix": 49.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C19 resserrer langue de × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 22h01) p2",
+  "tt": {
+   "ads": 30,
+   "fiches": 2,
+   "creation": "2026-10-09",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    12,
+    24
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1474,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:02:41+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
