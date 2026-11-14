@@ -1,0 +1,12 @@
+{
+ "goodsId": "609342225005509",
+ "total": 0,
+ "lus": 0,
+ "avis": [],
+ "similaires_ecartes": 8,
+ "urls": [
+  "https://www.temu.com/fr/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/info",
+  "https://www.temu.com/fr/api/bg/engels/reviews/similar/list"
+ ]
+}

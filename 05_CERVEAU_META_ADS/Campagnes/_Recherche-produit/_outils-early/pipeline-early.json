@@ -111661,13 +111661,25 @@
   },
   "priorite": "coachs",
   "rang": -8805,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T20:46:47+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 207,
+   "lues": 123,
+   "plus_ancienne": "2026-11-05",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T23:14+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=texchips.com"
+  },
+  "note_meta": "généraliste mode"
  },
  {
   "domaine": "oparra.pl",
-  "produit": "Oparra - Trener Haluksa EMS",
+  "produit": "Correcteur d hallux valgus à EMS (Oparra)",
   "fiche": "https://oparra.pl/products/oparra",
   "prix": 159,
   "devise": "PLN",
@@ -111697,9 +111709,22 @@
   },
   "priorite": "coachs",
   "rang": -8804,
-  "statut": "a-valider",
+  "statut": "valide",
   "ajoute_le": "2026-11-14T20:46:47+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 130,
+   "lues": 60,
+   "plus_ancienne": "2026-08-21",
+   "plus_1_mois": 56,
+   "plus_3_mois": 0,
+   "liens": "60× products/oparra",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T23:15+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=oparra.pl"
+  },
+  "note_meta": "✅ VALIDÉ 14/11 23h16 (boutique) : 130 actives, 44 inactives, 1re pub 17/08 (J-89, limite), 56/60 de plus d un mois, vers la fiche. Correcteur d hallux valgus à EMS (PL). ⚠️ 1re pub tout juste dans la fenêtre des 3 mois.",
+  "valide_le": "2026-11-14"
  },
  {
   "domaine": "ondyna-pl.com",
@@ -111726,9 +111751,22 @@
   },
   "priorite": "coachs",
   "rang": -8803,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T20:46:47+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 143,
+   "lues": 67,
+   "plus_ancienne": "2026-10-22",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T23:14+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=ondyna-pl.com"
+  },
+  "revoir_le": "2026-11-22",
+  "note_meta": "ail vieilli (santé, PL), depuis le 22/10"
  },
  {
   "domaine": "nursing-nerds.com",
@@ -111757,9 +111795,21 @@
   },
   "priorite": "coachs",
   "rang": -8802,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T20:46:47+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": null,
+   "lues": 0,
+   "plus_ancienne": null,
+   "plus_1_mois": null,
+   "plus_3_mois": null,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T23:14+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=nursing-nerds.com"
+  },
+  "note_meta": "produit numérique (cours infirmier)"
  },
  {
   "domaine": "portdouglasboutique.com",
@@ -111791,9 +111841,22 @@
   },
   "priorite": "coachs",
   "rang": -8801,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T20:46:47+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 102,
+   "lues": 102,
+   "plus_ancienne": "2026-10-19",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T23:14+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=portdouglasboutique.com"
+  },
+  "revoir_le": "2026-11-19",
+  "note_meta": "haut col V « Zamma », depuis le 19/10"
  },
  {
   "domaine": "ilona-helsinki.fi",
@@ -111820,9 +111883,22 @@
   },
   "priorite": "coachs",
   "rang": -8800,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T20:46:47+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "lues": 0,
+   "plus_ancienne": null,
+   "plus_1_mois": null,
+   "plus_3_mois": null,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T23:14+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=ilona-helsinki.fi"
+  },
+  "revoir_le": "2026-11-21",
+  "note_meta": "0 pub à son nom"
  },
  {
   "domaine": "auramisk.com",
@@ -129589,6 +129665,1051 @@
   "rang": 1763,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:07:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "holdelle.com",
+  "produit": "The Holdelle Embrace Necklace",
+  "fiche": "https://holdelle.com/products/embrace-necklace",
+  "prix": 45,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h14) p2",
+  "tt": {
+   "ads": 14,
+   "fiches": 1,
+   "creation": "2026-10-13",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    9,
+    12,
+    14
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1764,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:14:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "arte-bouchon.fr",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "EUR",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h14) p2",
+  "tt": {
+   "ads": 12,
+   "fiches": 17,
+   "creation": "2026-09-21",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    8,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1765,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:14:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "hearthandhalls.com",
+  "produit": "The Hearthside™ — Real-Touch Cedar Garland",
+  "fiche": "https://hearthandhalls.com/products/the-hearthside",
+  "prix": 49.95,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h14) p2",
+  "tt": {
+   "ads": 10,
+   "fiches": 5,
+   "creation": "2026-09-19",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    4,
+    15,
+    27,
+    8,
+    6,
+    0,
+    7,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1766,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:14:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "warmistry.com",
+  "produit": "PO3-Pet Memorial Glass Ornament",
+  "fiche": "https://warmistry.com/products/po3-pet-memorial-glass-ornament",
+  "prix": 25.99,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h14) p2",
+  "tt": {
+   "ads": 12,
+   "fiches": 141,
+   "creation": "2026-08-21",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    7,
+    6,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1767,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:14:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "klartochsmidigt.se",
+  "produit": "USB-julprojektor – Takdekor",
+  "fiche": "https://klartochsmidigt.se/products/usb-julprojektor-takdekor",
+  "prix": 449,
+  "devise": "SEK",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h14) p2",
+  "tt": {
+   "ads": 11,
+   "fiches": 9,
+   "creation": "2026-10-09",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    3,
+    5,
+    4,
+    7,
+    7
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1768,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:14:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "avoressentials.com",
+  "produit": "Lymphatic Drainage Tool",
+  "fiche": "https://avoressentials.com/products/cellulite-massage-tool-lymphatic-drainage-tool-for-deep-tissue-fascia-massage",
+  "prix": 44.99,
+  "devise": "EUR",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h14) p2",
+  "tt": {
+   "ads": 19,
+   "fiches": 1,
+   "creation": "2026-09-26",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    19,
+    19
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1769,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:14:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "louvyra.com",
+  "produit": "Shipping Insurance: Coverage for Lost, Damaged, or Stolen Packages",
+  "fiche": "https://louvyra.com/products/shipping-insurance-coverage-for-lost-damaged-or-stolen-packages",
+  "prix": 1.99,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h14) p2",
+  "tt": {
+   "ads": 18,
+   "fiches": 10,
+   "creation": "2026-08-26",
+   "w1": "2026-08-24",
+   "visites": 0,
+   "courbe": [
+    10,
+    6,
+    11,
+    12,
+    20,
+    10,
+    26,
+    14,
+    16,
+    18,
+    14,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1770,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:14:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ilincaelena.com",
+  "produit": "Colier Regalia Prizma cu smarald | Aur",
+  "fiche": "https://ilincaelena.com/products/colier-regalia-prizma-cu-smarald-aur",
+  "prix": 179.99,
+  "devise": "RON",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h14) p2",
+  "tt": {
+   "ads": 18,
+   "fiches": 698,
+   "creation": "2026-10-14",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    12,
+    24,
+    20
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1771,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:14:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "festoraofficial.com",
+  "produit": "Festora™ Memory Bottle",
+  "fiche": "https://festoraofficial.com/products/festora%E2%84%A2-memory-bottle",
+  "prix": 34.99,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h14) p2",
+  "tt": {
+   "ads": 15,
+   "fiches": 1,
+   "creation": "2026-09-02",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    6,
+    3,
+    9,
+    9,
+    11,
+    15,
+    15,
+    15
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1772,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:14:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "jp.customprintverse.com",
+  "produit": "Custom Anime Style Vmax Trading Card - Personalized Gift For Couple - Choose Your Favorite Style And Quick Live Preview-THCY035",
+  "fiche": "https://jp.customprintverse.com/products/custom-anime-style-vmax-trading-card-personalized-gift-for-couple-choose-your-favorite-style-and-quick-live-preview-thcy035",
+  "prix": 11.88,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h14) p2",
+  "tt": {
+   "ads": 29,
+   "fiches": 214,
+   "creation": "2026-08-25",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    24,
+    17,
+    16
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1773,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:14:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "thecreativecorner.shop",
+  "produit": "Instant Invite Empire™",
+  "fiche": "https://thecreativecorner.shop/products/instant-invite-empire",
+  "prix": 27,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h14) p2",
+  "tt": {
+   "ads": 15,
+   "fiches": 2,
+   "creation": "2026-08-17",
+   "w1": "2026-08-24",
+   "visites": 0,
+   "courbe": [
+    5,
+    14,
+    3,
+    4,
+    6,
+    14,
+    14,
+    14,
+    14,
+    14,
+    17,
+    17
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1774,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:14:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "properwears.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h14) p2",
+  "tt": {
+   "ads": 17,
+   "fiches": null,
+   "creation": "2026-09-01",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    3,
+    30,
+    66,
+    14,
+    3,
+    15,
+    44,
+    47,
+    18,
+    23,
+    14
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1775,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:14:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "acvpersonalizados.com.br",
+  "produit": "Luminária Personalizada - Cubo (Após a compra entraremos em contato no WhatsApp para solicitarmos as 4 fotos)",
+  "fiche": "https://acvpersonalizados.com.br/products/luminaria-personalizada-cubo-apos-a-compra-entraremos-em-contato-no-whatsapp-para-solicitarmos-as-4-fotos",
+  "prix": 99.9,
+  "devise": "BRL",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h14) p2",
+  "tt": {
+   "ads": 10,
+   "fiches": 59,
+   "creation": "2026-10-19",
+   "w1": "2026-10-19",
+   "visites": 3031,
+   "courbe": [
+    6,
+    8,
+    10,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1776,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:14:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "viceportrait.de",
+  "produit": "Vice Gaming Portrait",
+  "fiche": "https://viceportrait.de/products/neon-vice-portrait",
+  "prix": 29.9,
+  "devise": "EUR",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h14) p2",
+  "tt": {
+   "ads": 18,
+   "fiches": 1,
+   "creation": "2026-09-11",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    5,
+    6,
+    4,
+    0,
+    1,
+    5,
+    9,
+    13,
+    16
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1777,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:14:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "adelieperso.com",
+  "produit": "Panneau en métal personnalisé - 76 cm - 1550",
+  "fiche": "https://adelieperso.com/products/panneau-76-cm-1550",
+  "prix": 149.9,
+  "devise": "EUR",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h14) p2",
+  "tt": {
+   "ads": 13,
+   "fiches": 79,
+   "creation": "2026-09-06",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    2,
+    0,
+    6,
+    15
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1778,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:14:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mercyandlight.com",
+  "produit": "CHRIST",
+  "fiche": "https://mercyandlight.com/products/christ",
+  "prix": 120,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h14) p2",
+  "tt": {
+   "ads": 20,
+   "fiches": 13,
+   "creation": "2026-09-16",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    9,
+    13,
+    10,
+    20,
+    25
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1779,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:14:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "toimonheros.com",
+  "produit": "La Nuit de Noël",
+  "fiche": "https://toimonheros.com/products/la-nuit-de-noel",
+  "prix": 6.99,
+  "devise": "EUR",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h14) p2",
+  "tt": {
+   "ads": 10,
+   "fiches": 9,
+   "creation": "2026-08-27",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    7,
+    6,
+    13,
+    14
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1780,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:14:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "jtjmarketplace.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "AUD",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h14) p2",
+  "tt": {
+   "ads": 16,
+   "fiches": 40,
+   "creation": "2026-10-12",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    4,
+    4,
+    6,
+    13
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1781,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:14:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "etchedbound.com",
+  "produit": "Personalized Engraved Stainless Steel Bookmark",
+  "fiche": "https://etchedbound.com/products/engraved-stainless-steel-bookmark",
+  "prix": 18,
+  "devise": "CAD",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h14) p2",
+  "tt": {
+   "ads": 13,
+   "fiches": 6,
+   "creation": "2026-09-11",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    5,
+    11,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1782,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:14:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "arabelle.ro",
+  "produit": "Pachet Cadou Arabelle – 3 parfumuri, Tux Leather gratuit",
+  "fiche": "https://arabelle.ro/products/pachet-cadou-arabelle",
+  "prix": 99,
+  "devise": "RON",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h14) p2",
+  "tt": {
+   "ads": 20,
+   "fiches": 4,
+   "creation": "2026-09-30",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    8,
+    21,
+    32,
+    22,
+    15,
+    15
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1783,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:14:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "morviiart.com",
+  "produit": "💼👓 Speak Across Borders! 2026 AI Smart Translation Glasses for Work & Travel",
+  "fiche": "https://morviiart.com/products/offline-translation-zoom-explore-smarter",
+  "prix": 42.99,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h14) p2",
+  "tt": {
+   "ads": 12,
+   "fiches": 201,
+   "creation": "2026-10-14",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    25,
+    23,
+    17
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1784,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:14:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "pickavora.com",
+  "produit": "🎁 Handmade Football Helmet Lamp – LED Team Fan Cave Light with 32 Team Styles",
+  "fiche": "https://pickavora.com/products/football-helmet-lamp",
+  "prix": 39.95,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h14) p2",
+  "tt": {
+   "ads": 24,
+   "fiches": 1239,
+   "creation": "2026-10-19",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    64,
+    42,
+    15,
+    13
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1785,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:14:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "penmor.myshopify.com",
+  "produit": "Penmor Tüylü Kalem Seti",
+  "fiche": "https://penmor.myshopify.com/products/penmor-tuylu-kalem-seti",
+  "prix": 999,
+  "devise": "TRY",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h14) p2",
+  "tt": {
+   "ads": 21,
+   "fiches": 2,
+   "creation": "2026-09-18",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    3,
+    1,
+    1,
+    2,
+    18,
+    20
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1786,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:14:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "holidayhaunt.com",
+  "produit": "Smart Animated Christmas Curtain Lights – App-Controlled Pixel LED Display",
+  "fiche": "https://holidayhaunt.com/products/smart-christmas-curtain-lights",
+  "prix": 69.99,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h14) p2",
+  "tt": {
+   "ads": 16,
+   "fiches": 3,
+   "creation": "2026-10-03",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    11,
+    9,
+    8,
+    11,
+    21
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1787,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:14:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "beautyisla.com",
+  "produit": "La Bolsita isla beauty",
+  "fiche": "https://beautyisla.com/products/la-bolsita-isla",
+  "prix": 109900,
+  "devise": "COP",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h14) p2",
+  "tt": {
+   "ads": 10,
+   "fiches": 3,
+   "creation": "2026-10-15",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    9,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1788,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:14:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nursecrush.au",
+  "produit": "Sassy Highland Cow Sunflower Nurse Scrub Set",
+  "fiche": "https://nursecrush.au/products/sassy-highland-cow-sunflower-pattern-scrub-set-scrub-pants-and-v-neck-top",
+  "prix": 61.95,
+  "devise": "AUD",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h14) p2",
+  "tt": {
+   "ads": 16,
+   "fiches": 10182,
+   "creation": "2026-10-08",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    5,
+    1,
+    0,
+    7
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1789,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:14:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nossoabraco.com.br",
+  "produit": "Bracelete Jardim da Fé — Um símbolo de fé e carinho",
+  "fiche": "https://nossoabraco.com.br/products/bracelete-jardim-da-fe-um-simbolo-de-fe-e-carinho",
+  "prix": 134.9,
+  "devise": "BRL",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h14) p2",
+  "tt": {
+   "ads": 11,
+   "fiches": 64,
+   "creation": "2026-09-19",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    18,
+    10,
+    22,
+    32,
+    36,
+    32,
+    14,
+    9
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1790,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:14:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mistletoewear.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h14) p2",
+  "tt": {
+   "ads": 19,
+   "fiches": null,
+   "creation": "2026-09-30",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    4,
+    55,
+    17,
+    31,
+    18,
+    18
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1791,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:14:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tryserrel.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "EUR",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h14) p2",
+  "tt": {
+   "ads": 24,
+   "fiches": 5,
+   "creation": "2026-10-18",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    32,
+    23,
+    28,
+    26
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1792,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:14:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "stitchycrochet.com",
+  "produit": "Snowman Coasters & Holder – 5-Piece Crochet Pattern",
+  "fiche": "https://stitchycrochet.com/products/snowman-coasters-holder-5-piece-crochet-pattern",
+  "prix": 8.99,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h14) p2",
+  "tt": {
+   "ads": 20,
+   "fiches": 75,
+   "creation": "2026-09-25",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    12,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1793,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:14:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "giftgremlin.store",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "GBP",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h14) p2",
+  "tt": {
+   "ads": 23,
+   "fiches": 1,
+   "creation": "2026-10-04",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    23,
+    23,
+    23
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1794,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:14:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "littlewindowstickers.co.uk",
+  "produit": "Complete House Set",
+  "fiche": "https://littlewindowstickers.co.uk/products/complete-house-set",
+  "prix": 29.99,
+  "devise": "GBP",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h14) p2",
+  "tt": {
+   "ads": 12,
+   "fiches": 4,
+   "creation": "2026-08-25",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    6,
+    7,
+    9,
+    13
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1795,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:14:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "delmont-co.com",
+  "produit": "Kids Sequin Pop Star Costume, Halloween Dance Outfit",
+  "fiche": "https://delmont-co.com/products/kids-sequin-pop-star-costume-halloween-dance-outfit",
+  "prix": 59.99,
+  "devise": "GBP",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h14) p2",
+  "tt": {
+   "ads": 19,
+   "fiches": 19,
+   "creation": "2026-09-08",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    16,
+    8,
+    19,
+    29,
+    48,
+    22,
+    0,
+    0,
+    0,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1796,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:14:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kokinam.com",
+  "produit": "Kokina Ağacı",
+  "fiche": "https://kokinam.com/products/kokina-agaci-led-isikli-dekoratif-agac",
+  "prix": 1999,
+  "devise": "TRY",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h14) p2",
+  "tt": {
+   "ads": 11,
+   "fiches": 5,
+   "creation": "2026-08-28",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    9,
+    15,
+    12,
+    52,
+    36,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1797,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:14:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "sajdam.com",
+  "produit": "Sajdam Namazlık Seti",
+  "fiche": "https://sajdam.com/products/sajdamlik",
+  "prix": 1399,
+  "devise": "TRY",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h14) p2",
+  "tt": {
+   "ads": 16,
+   "fiches": 5,
+   "creation": "2026-09-15",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    6,
+    9,
+    15
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1798,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:14:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tortli.it",
+  "produit": "Tovagliolo natalizio con iniziale e nome — stile retrò con fiocco #68294",
+  "fiche": "https://tortli.it/products/tovagliolo-natalizio-con-iniziale-e-nome-stile-retro-con-fiocco-68294",
+  "prix": 10.5,
+  "devise": "EUR",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h14) p2",
+  "tt": {
+   "ads": 25,
+   "fiches": 62,
+   "creation": "2026-09-27",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    9,
+    20,
+    17,
+    16,
+    16,
+    18
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1799,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:14:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "6transfers.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "EUR",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h14) p2",
+  "tt": {
+   "ads": 10,
+   "fiches": 3,
+   "creation": "2026-09-15",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    25,
+    28,
+    27,
+    27,
+    16
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1800,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:14:56+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
