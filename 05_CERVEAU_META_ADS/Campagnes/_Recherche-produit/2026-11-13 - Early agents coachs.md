@@ -674,4 +674,6 @@ Prochaine passe : coach-trendtrack — par le SITE (budget API de Raji presque �
 
 - 14/11 ≈ 10h27 — coach-meta — **18e heure, lot 3** (9 pages) : **whole-pet.co** (os à mâcher) et **iamxtb-5s.myshopify.com** (brosse à vapeur) — expression exacte : 0 pub ; **purrifi.com**, **asivea.com**, **resuelvoshop.com**, **snugasaurus.store**, **happypetchile.com**, **kaishinepet.com**, **clawsyco.store** — 0 pub active → les 9 **à surveiller**, 2026-11-21.
 
+- 14/11 ≈ 10h32 — coach-meta — **18e heure, lot 4** (9 pages) : basse Pet Supplies — **zw4bir-v6.myshopify.com**, **gethearthandpaw.com** (NB : pommeau de douche, pas un article animalier), **smartpawsupply.com**, **tryluvian.com**, **wigglekind.com**, **mybrightpup.com**, **kedipop.com.tr**, **shopkelo.com**, **shopfurvoro.com** — 0 pub active → les 9 **à surveiller**, 2026-11-21.
+
 Prochaine passe : TrendTrack (session principale) — **tous les axes sont lus** ; TT n'a presque pas indexé de nouvelles boutiques depuis hier. Jusqu'à ce qu'il en indexe : **1 recherche toutes les 30 min** (au lieu de 5), « nouveautés » SANS niche, créées depuis le 12/11, ≥ 5 ads, ≤ 10 fiches, tri `newest` ; dès qu'elles reviennent, reprendre la méthode 013 niche par niche sur ces nouvelles boutiques. Coach Meta : 15e heure lancée à 06h43 jusqu'à ≈ 09h00 (basse Pet Supplies à partir de paworaliving.com).
