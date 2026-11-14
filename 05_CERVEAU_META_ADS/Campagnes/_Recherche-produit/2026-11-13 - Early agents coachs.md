@@ -829,4 +829,6 @@ Prochaine passe : coach-trendtrack — par le SITE (budget API de Raji presque �
 
 - 14/11 ≈ 20h46 — **Meta** — magnetic-skin.com (9 788 actives mais vers collections/all), vital-women.com (collagène, advertoriaux seuls), scandicollection.se (généraliste santé) → rejetés ; vermune.com, try-cevora.shop (santé, récents) → à surveiller. AE hyggefoot.com : https://fr.aliexpress.com/item/1005013472118511.html (type proche). **TT C1 p9** : 17 en file (en tête).
 
+- 14/11 ≈ 20h51 — **Meta** — 5 boutiques toutes lancées fin 10 / début 11 → à surveiller : adamstimeline.com (28/11), try-bold.com (kit cheveux IL, 26/11), us.snoothe.com (post-partum, 12/12), aevyn.us et tryrosalica.com (santé). **TT C1 p10** → en file (en tête).
+
 Prochaine passe : Meta reprend à 16h58 (témoin puis file « coachs » : kurohealth.de, izvorulsanatatii.ro…). TT : C11 niche Électronique, C12 Sports & Plein air, C13 Auto, C14 Beauté, puis Bébé (nicheSubs), puis langues de / es / it / nl, prix du best-seller 30-100, Pépites (weekly-gems) et Top Scaling ; pages 2 de C2, C3, C8 quand les niches seront faites.
