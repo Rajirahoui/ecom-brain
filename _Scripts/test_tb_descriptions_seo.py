@@ -39,6 +39,11 @@ def test_h1_interdit():
     assert any("H1" in e for e in d.controler("<h1>Tabouret de bar</h1>" + OK, **CTX))
 
 
+def test_boucle_fermee_triee_par_collection_mere_puis_handle():
+    fiches = [{"handle": "b", "tags": ["col-2"]}, {"handle": "a", "tags": ["col-2"]}, {"handle": "z", "tags": ["col-1"]}]
+    assert d.boucle(fiches, ["col-1", "col-2"]) == {"z": "a", "a": "b", "b": "z"}
+
+
 def test_insecables_avant_ponctuation_haute():
     assert d.insecables("hauteur ? oui : non ; bien !") == "hauteur ? oui : non ; bien !"
 

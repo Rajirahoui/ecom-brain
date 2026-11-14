@@ -1,0 +1,161 @@
+"""Descriptions SEO des fiches produits du store tabouret de bar : contrôle, envoi, passage en actif.
+
+Source de vérité : Niches/tabouret-de-bar/fiches-produits/<slug>.json, champ `description_html`.
+Maillage (méthode du cerveau 01, § 6) : chaque fiche lie sa collection mère (1er tag) et le produit
+suivant d'une boucle fermée unique, triée par collection mère dans l'ordre du méga-menu, puis par handle.
+
+    python -I _Scripts/tb_descriptions_seo.py <slug>...              # contrôle
+    SHOPIFY_ENV_FILE=~/.shopify-tabouret.env python -I _Scripts/tb_descriptions_seo.py <slug>... --push [--activer]
+"""
+from __future__ import annotations
+
+import json
+import re
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from tb_collections_seo import normaliser  # noqa: E402
+
+RACINE = Path(__file__).resolve().parent.parent
+FICHES = RACINE / "Niches/tabouret-de-bar/fiches-produits"
+MOT_CLE = re.compile(r"\btabourets?( hauts?)? de bar\b")
+INTERDITS = ["livraison", "gratuit", "garantie", "fait main", "[", "data-start"]
+MOTS_MIN, MOTS_MAX = 220, 500
+GRAS_MIN, GRAS_MAX = 4, 10
+LIENS_MAX = 4
+SEM_MIN = 4
+
+
+def _visible(html: str) -> str:
+    return " ".join(re.sub(r"<[^>]+>", " ", html).replace(" ", " ").split())
+
+
+def insecables(html: str) -> str:
+    """Espace insécable devant ? ! : ; dans le texte, jamais dans les balises."""
+    morceaux = re.split(r"(<[^>]+>)", html)
+    return "".join(m if m.startswith("<") else re.sub(r" ([?!:;])", " \\1", m) for m in morceaux)
+
+
+def boucle(fiches: list[dict], ordre_menu: list[str]) -> dict[str, str]:
+    """handle -> handle du produit suivant, en boucle fermée (collection mère dans l'ordre du menu, puis handle)."""
+    rang = {h: i for i, h in enumerate(ordre_menu)}
+    ordre = sorted(fiches, key=lambda f: (rang.get(f["tags"][0], len(rang)), f["handle"]))
+    return {f["handle"]: ordre[(i + 1) % len(ordre)]["handle"] for i, f in enumerate(ordre)}
+
+
+def controler(html: str, mere: str, suivant: str, produits: set[str], collections: set[str], semantique: list[str]) -> list[str]:
+    err = []
+    if "<h1" in html:
+        err.append("H1 interdit dans la description (le titre du produit est le H1)")
+    for t in re.findall(r"<h[2-6][^>]*>(.*?)</h[2-6]>", html, re.S):
+        if not MOT_CLE.search(normaliser(_visible(t))):
+            err.append(f"Hn sans mot-clé : {_visible(t)}")
+    texte = _visible(html)
+    n = len(texte.split())
+    if not MOTS_MIN <= n <= MOTS_MAX:
+        err.append(f"mots : {n} ({MOTS_MIN} à {MOTS_MAX})")
+    gras = [normaliser(_visible(g)) for g in re.findall(r"<strong>(.*?)</strong>", html, re.S)]
+    if not GRAS_MIN <= len(gras) <= GRAS_MAX:
+        err.append(f"<strong> : {len(gras)} ({GRAS_MIN} à {GRAS_MAX})")
+    for g in sorted({g for g in gras if gras.count(g) > 1}):
+        err.append(f"<strong> en double : {g}")
+    liens = re.findall(r'href="([^"]+)"', html)
+    if len(liens) > LIENS_MAX:
+        err.append(f"liens : {len(liens)} ({LIENS_MAX} au plus)")
+    for u in liens:
+        m = re.fullmatch(r"/(collections|products)/([a-z0-9-]+)", u)
+        connus = collections if m and m.group(1) == "collections" else produits
+        if not m or m.group(2) not in connus:
+            err.append(f"lien inconnu : {u}")
+    if f"/collections/{mere}" not in liens:
+        err.append(f"collection mère non liée : /collections/{mere}")
+    if f"/products/{suivant}" not in liens:
+        err.append(f"produit suivant non lié : /products/{suivant}")
+    t = normaliser(texte)
+    for mot in INTERDITS:
+        if mot in t:
+            err.append(f"mot interdit : {mot}")
+    presents = [s for s in semantique if normaliser(s) in t]
+    if len(presents) < min(SEM_MIN, len(semantique)):
+        err.append(f"sémantique : {len(presents)}/{len(semantique)} ({SEM_MIN} minimum)")
+    return err
+
+
+def ecrire_description(slug: str, html: str) -> None:
+    """Remplace description_html dans la fiche JSON sans toucher au reste du fichier."""
+    p = FICHES / f"{slug}.json"
+    s = p.read_text(encoding="utf-8")
+    ancien = '"description_html": ' + json.dumps(json.loads(s)["description_html"], ensure_ascii=False)
+    assert s.count(ancien) == 1, f"{slug} : description_html introuvable tel quel"
+    p.write_text(s.replace(ancien, '"description_html": ' + json.dumps(html, ensure_ascii=False)), encoding="utf-8", newline="")
+
+
+def _shopify():
+    import shopify_admin as sa
+    return sa
+
+
+def produits_existants() -> dict[str, dict]:
+    q = "{ products(first:250){ nodes { id handle status } } }"
+    return {p["handle"]: p for p in _shopify().gql(q, {})["products"]["nodes"]}
+
+
+def publication_boutique() -> str:
+    pubs = _shopify().gql("{ publications(first:10){ nodes { id name } } }", {})["publications"]["nodes"]
+    return next(p["id"] for p in pubs if p["name"] == "Online Store")
+
+
+def pousser(pid: str, html: str) -> None:
+    m = "mutation($p:ProductUpdateInput!){ productUpdate(product:$p){ product { id } userErrors { field message } } }"
+    r = _shopify().gql(m, {"p": {"id": pid, "descriptionHtml": html}})["productUpdate"]
+    if r["userErrors"]:
+        raise RuntimeError(r["userErrors"])
+
+
+def activer(pid: str, publication: str) -> None:
+    sa = _shopify()
+    m = "mutation($p:ProductUpdateInput!){ productUpdate(product:$p){ product { status } userErrors { field message } } }"
+    r = sa.gql(m, {"p": {"id": pid, "status": "ACTIVE"}})["productUpdate"]
+    if r["userErrors"]:
+        raise RuntimeError(r["userErrors"])
+    m = "mutation($id:ID!,$pub:ID!){ publishablePublish(id:$id, input:[{publicationId:$pub}]){ userErrors { field message } } }"
+    r = sa.gql(m, {"id": pid, "pub": publication})["publishablePublish"]
+    if r["userErrors"]:
+        raise RuntimeError(r["userErrors"])
+
+
+def main(args: list[str]) -> int:
+    import tb_collections_seo as tc
+    sys.stdout.reconfigure(encoding="utf-8")
+    push, act = "--push" in args, "--activer" in args
+    slugs = [a for a in args if not a.startswith("--")]
+    existants = produits_existants()
+    fiches = [json.loads(p.read_text(encoding="utf-8")) for p in sorted(FICHES.glob("*.json"))]
+    fiches = [f for f in fiches if f["handle"] in existants]
+    suiv = boucle(fiches, [h for _, h in tc._menu()])
+    sem = tc.lire_semantique()
+    collections = {h for _, h in tc._menu()}
+    par_slug = {f["slug"]: f for f in fiches}
+    erreurs = 0
+    for s in slugs or list(par_slug):
+        f = par_slug.get(s)
+        if f is None:
+            print(f"{s} : pas encore créé sur Shopify, ignoré")
+            continue
+        html = insecables(f["description_html"])
+        e = controler(html, f["tags"][0], suiv[f["handle"]], set(existants), collections, sem.get(f["tags"][0], []))
+        for x in e:
+            print(f"{s} : {x}")
+        erreurs += len(e)
+        if not e and push:
+            pousser(existants[f["handle"]]["id"], html)
+            if act:
+                activer(existants[f["handle"]]["id"], publication_boutique())
+            print(f"poussé {s}" + (" + actif et publié" if act else ""))
+    print(f"{len(slugs or par_slug)} fiche(s), {erreurs} erreur(s)")
+    return 1 if erreurs else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))
