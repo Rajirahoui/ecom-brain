@@ -15,7 +15,7 @@ La texture change la lumière, donc la couleur. Le même vert paraît plus riche
 
 ### Une chaise de bar verte en velours
 
-Le **velours** donne au vert sa plus grande profondeur : plus sombre de face, plus clair de biais.
+Le **velours** donne au vert sa plus grande profondeur : plus sombre de face, plus clair de biais. Sur pied chromé, un velours vert au dossier enveloppant se règle de 61 à 82 cm.
 
 #### Chaise de bar verte à coque matelassée
 

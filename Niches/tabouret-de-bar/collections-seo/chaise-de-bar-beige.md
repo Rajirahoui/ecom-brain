@@ -7,7 +7,7 @@ bouton: "Tout savoir sur la chaise de bar beige"
 
 ## La chaise de bar beige, douce et lumineuse
 
-Le beige recouvre toute une famille : l'**écru** des fibres brutes, le crème plus chaud, le sable qui tire vers le gris. Dans une cuisine baignée de **lumière douce**, il agrandit l'espace et laisse le plan de travail parler. C'est la base du style **japandi**, mariage du minimalisme japonais et du confort scandinave, où le bois clair et le lin se répondent.
+Le beige recouvre toute une famille : l'**écru** des fibres brutes, le crème plus chaud, le sable qui tire vers le gris. Dans une cuisine baignée de **lumière douce**, il agrandit l'espace et laisse le plan de travail parler. C'est la base du style **japandi**, mariage du minimalisme japonais et du confort scandinave, où le bois clair et le lin se répondent. Il laisse aussi la déco bouger autour de lui : un torchon rouille, un vase bleu, et la cuisine change d'humeur sans changer de chaises.
 
 ## Avec quoi associer une chaise de bar beige ?
 
@@ -31,7 +31,7 @@ Pour éviter l'effet trop sage, posez le beige sur un **pied noir** ou face à u
 
 ## Bouclette, chenille ou lin : quelle chaise de bar beige choisir ?
 
-La **bouclette** a un relief laineux, très doux, qui retient les miettes dans ses boucles. La **chenille** est veloutée et dense, plus facile à brosser. Le lin, plus sec, se froisse joliment et respire en été. Chez nous, le beige passe par une chaise en tissu à dossier coquille de 37 cm, réglable de 63 à 85 cm, et par des fibres naturelles : cannage, rotin tressé, bois clair et lin.
+La **bouclette** a un relief laineux, très doux, qui retient les miettes dans ses boucles. La **chenille** est veloutée et dense, plus facile à brosser. Le lin, plus sec, se froisse joliment et respire en été. Chez nous, le beige passe par une chaise en tissu à dossier coquille de 37 cm, réglable de 63 à 85 cm, par un velours beige à demi-accoudoirs de 65 cm, vendu dans un lot de quatre aux teintes mêlées, et par des fibres naturelles : cannage, rotin tressé, bois clair et lin.
 
 ## Une chaise de bar beige est-elle salissante ?
 

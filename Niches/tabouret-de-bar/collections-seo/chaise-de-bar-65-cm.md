@@ -15,7 +15,7 @@ Une cuisine standard place son plan de travail à 90 cm du sol, parfois 95 avec 
 
 ### Chaise de bar de 65 cm rembourrée
 
-Pour les longs repas, le rembourrage garde le dos détendu.
+Pour les longs repas, le rembourrage garde le dos détendu ; notre velours à demi-accoudoirs y ajoute un appui pour les bras.
 
 #### Chaise de bar de 65 cm en simili cuir cognac
 
@@ -27,7 +27,7 @@ Assise ronde rembourrée et dossier arrondi, elle se vend par **lot de 4**, de q
 
 ### Chaise de bar de 65 cm légère
 
-Le transparent sur pieds noirs, le plastique ajouré en losanges ou le bois et simili blanc allègent un îlot standard sans sacrifier le dossier.
+Le transparent sur pieds noirs, le plastique ajouré en losanges, le bois et simili blanc ou le cannage sur bois clair allègent un îlot standard sans sacrifier le dossier.
 
 ## Chaise de bar 65 ou 75 cm : quelle différence ?
 
@@ -35,7 +35,7 @@ Dix centimètres, et un plan différent. Une chaise de bar de 75 cm sert un **ba
 
 ## Comment mesurer une chaise de bar de 65 cm ?
 
-Mesurez avant d'acheter, du sol au point le plus haut de l'assise, coussin compris. Méfiez-vous des fiches vagues, qui donnent la hauteur totale à la place de l'assise : dix centimètres d'erreur suffisent à rendre une chaise inutilisable. Vérifiez aussi que vos pieds touchent le repose-pieds une fois assis. Nos fiches donnent l'**assise réelle**, de 64,5 à 66,5 cm, et la **hauteur totale**, de 84,5 à 101,6 cm selon le dossier.
+Mesurez avant d'acheter, du sol au point le plus haut de l'assise, coussin compris. Méfiez-vous des fiches vagues, qui donnent la hauteur totale à la place de l'assise : dix centimètres d'erreur suffisent à rendre une chaise inutilisable. Vérifiez aussi que vos pieds touchent le repose-pieds une fois assis. Nos fiches donnent l'**assise réelle**, de 64,5 à 66,5 cm, et la **hauteur totale**, dossier compris.
 
 Pour une matière plus noble, voyez nos [chaises de bar en cuir](/collections/chaise-de-bar-cuir) ; pour un plan de hauteur variable, nos [chaises de bar réglables](/collections/chaise-de-bar-reglable).
 

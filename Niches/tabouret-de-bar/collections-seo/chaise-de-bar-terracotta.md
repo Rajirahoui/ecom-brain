@@ -1,7 +1,7 @@
 ---
-seo_titre: "Chaise de bar terracotta en chenille | Le Tabouret de Bar"
-seo_description: "Réchauffez votre cuisine avec une chaise de bar terracotta : chenille douce, dossier arrondi, pieds noirs, 65 cm d'assise, vendue par lot de 4."
-intro: "La **chaise de bar terracotta** pose sur l'îlot la couleur de l'argile cuite, chaude et terrienne. Notre modèle en **chenille**, dossier arrondi et pieds noirs, s'assoit à 65 cm et se vend par quatre."
+seo_titre: "Chaise de bar terracotta au ton argile | Le Tabouret de Bar"
+seo_description: "Réchauffez votre cuisine avec une chaise de bar terracotta : chenille à dossier arrondi, velours à demi-accoudoirs ou velours orange capitonné."
+intro: "La **chaise de bar terracotta** pose sur l'îlot la couleur de l'argile cuite, chaude et terrienne. En **chenille** à dossier arrondi, en velours à demi-accoudoirs ou en velours orange capitonné, autour de 65 cm d'assise."
 bouton: "Tout savoir sur la chaise de bar terracotta"
 ---
 
@@ -35,7 +35,7 @@ Les **tons chauds** et neutres d'abord : une cuisine blanche, un plan en bois na
 
 ## Chaise de bar terracotta en velours ou en tissu ?
 
-Le **velours côtelé** donne du relief et des reflets ; la chenille, que nous avons choisie, offre la même douceur avec un entretien plus simple, à la brosse et à l'éponge humide. Son **assise ronde de 40 cm** est rembourrée sur 5 cm, et le dossier arrondi tient le dos sans l'enfermer. Le lot de quatre habille un îlot de 240 cm, à raison de 60 cm par place.
+Le **velours** donne du relief et des reflets ; la chenille offre la même douceur avec un entretien plus simple, à la brosse et à l'éponge humide. Notre chaise en chenille a une **assise ronde de 40 cm**, rembourrée sur 5 cm, et un dossier arrondi qui tient le dos sans l'enfermer. En velours, le choix se fait entre un modèle à demi-accoudoirs, livré par quatre avec du terracotta, du gris foncé et du beige, et un velours orange capitonné, ponctué de **clous décoratifs** argentés, sur pieds en bois noir.
 
 Pour la même douceur en d'autres teintes, voyez nos [chaises de bar en velours](/collections/chaise-de-bar-velours).
 
@@ -61,4 +61,4 @@ Comme tout textile coloré, un peu, à la longue. Évitez le plein soleil derri�
 
 ### Pourquoi une chaise de bar terracotta vendue par quatre ?
 
-Parce qu'un îlot accueille souvent quatre places : 240 cm de plan, 60 cm par personne. Le lot de quatre assure des chaises identiques, dans la même teinte de chenille.
+Parce qu'un îlot accueille souvent quatre places : 240 cm de plan, 60 cm par personne. La chenille et le velours à demi-accoudoirs se vendent par quatre ; le velours orange capitonné, par deux.

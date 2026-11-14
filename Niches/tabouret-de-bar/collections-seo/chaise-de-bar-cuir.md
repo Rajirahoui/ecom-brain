@@ -23,11 +23,11 @@ Le capiton donne un air de club : c'est la finition de notre modèle cognac, à 
 
 #### Chaise de bar en cuir matelassée
 
-Le **matelassage en losanges**, plus graphique, habille notre modèle rouge réglable par vérin à gaz.
+Le **matelassage en losanges**, plus graphique, habille notre modèle rouge réglable par vérin à gaz ; le dossier de notre modèle gris à accoudoirs est matelassé lui aussi.
 
 ### Chaise de bar en cuir lisse
 
-Sans couture apparente, le simili lisse joue la sobriété : blanc sur bois, gris sur pied chromé ou noir sur **pieds dorés**.
+Sans capiton ni losanges, le simili lisse joue la sobriété : galette blanche sur bois, ou anthracite au dossier ajouré sur un **pied central** noir.
 
 ## Comment nettoyer une chaise de bar en simili cuir blanc ?
 

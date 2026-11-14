@@ -19,7 +19,7 @@ Les **coutures en losanges** donnent du relief et accrochent la lumière.
 
 #### Chaise de bar en velours matelassé pivotante
 
-Gris ardoise, marron ou noir, elle tourne sur 360° et se règle de 53 à 73 cm, avec des accoudoirs qui prolongent le dossier.
+Gris ardoise ou noire, elle tourne sur 360° et se règle de 53 à 73 cm, avec des accoudoirs qui prolongent le dossier ; elle existe aussi en marron.
 
 #### Chaise de bar en velours matelassé à coque
 

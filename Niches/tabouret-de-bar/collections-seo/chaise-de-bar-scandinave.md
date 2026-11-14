@@ -11,15 +11,15 @@ Le design scandinave s'impose dans les années 1950, au Danemark, en Suède et e
 
 ## Coque, galette ou dossier tressé : la chaise de bar scandinave selon l'usage
 
-Le style nordique se décline en plusieurs silhouettes, toutes fidèles au bois clair. Nos modèles à dossier vont de 65 à 69 cm d'assise pour un îlot standard ; l'assise selle en bois, sans dossier, se règle de 60 à 81 cm.
+Le style nordique se décline en plusieurs silhouettes, toutes fidèles au bois clair. Nos modèles à dossier vont de 65 à 69 cm d'assise pour un îlot standard, jusqu'à 80 cm pour un bar haut ; l'assise selle en bois, sans dossier, se règle de 60 à 81 cm.
 
-### Chaise de bar scandinave à coque
+### Chaise de bar scandinave en coque moulée
 
 La **coque** moulée enveloppe le dos et les hanches, sans rembourrage ni entretien.
 
-#### Chaise de bar scandinave à coque blanche
+#### Chaise de bar scandinave blanche ou noire sur hêtre
 
-Elle s'assoit à 69 cm, pour un plan de 95 à 100 cm, sur un anneau repose-pieds chromé placé à 30 cm du sol.
+Blanche ou noire, elle s'assoit à 69 cm, pour un plan de 95 à 100 cm, sur un anneau repose-pieds chromé placé à 30 cm du sol.
 
 #### Chaise de bar scandinave en bois et simili blanc
 
@@ -31,7 +31,7 @@ Le lin et le **rotin tressé** apportent la texture qui réchauffe les intérieu
 
 ## Quel bois pour une chaise de bar scandinave ?
 
-Le **hêtre** et le **frêne**, deux bois clairs au grain régulier, sont les plus utilisés ; le chêne clair suit de près. Ils se teintent peu et blondissent en vieillissant. Le hêtre, solide, encaisse les coups de pied du quotidien : c'est le bois des pieds de notre coque blanche.
+Le **hêtre** et le **frêne**, deux bois clairs au grain régulier, sont les plus utilisés ; le chêne clair suit de près. Ils se teintent peu et blondissent en vieillissant. Le hêtre, solide, encaisse les coups de pied du quotidien : c'est le bois des pieds de nos coques blanche et noire.
 
 ## Comment associer chaises de bar scandinaves et cuisine blanche ?
 

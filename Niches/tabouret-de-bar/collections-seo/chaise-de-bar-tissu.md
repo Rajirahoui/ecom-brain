@@ -1,6 +1,6 @@
 ---
 seo_titre: "Chaise de bar en tissu, confort doux | Le Tabouret de Bar"
-seo_description: "Préférez une chaise de bar en tissu pour un confort chaleureux : chenille, effet lin, tissu à coussins, dossier rembourré, de 62 à 85 cm d'assise."
+seo_description: "Préférez une chaise de bar en tissu pour un confort chaleureux : chenille, effet lin, tissu à coussins, dossier rembourré, de 58 à 85 cm d'assise."
 intro: "La **chaise de bar en tissu** est la plus chaude au toucher, hiver comme été. Chenille terracotta, effet lin gris clair, double coussin vert : des modèles au **confort chaleureux**, dossier compris."
 bouton: "Tout savoir sur la chaise de bar en tissu"
 ---

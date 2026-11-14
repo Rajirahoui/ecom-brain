@@ -1,7 +1,7 @@
 ---
 seo_titre: "Chaise de bar avec accoudoirs | Le Tabouret de Bar"
 seo_description: "Posez les bras au repas : chaise de bar avec accoudoirs, en velours ou simili cuir, fixe, réglable ou pivotante, et même en résine pour la terrasse."
-intro: "La **chaise de bar avec accoudoirs** est un petit **fauteuil de bar** : on y pose les bras, on s'y cale, on y reste. En velours, en simili cuir ou en résine pour la terrasse, fixe ou pivotante."
+intro: "La **chaise de bar avec accoudoirs** est un petit **fauteuil de bar** : on y pose les bras, on s'y cale, on y reste. En velours, en tissu, en simili cuir ou en résine pour la terrasse, fixe ou pivotante."
 bouton: "Tout savoir sur la chaise de bar avec accoudoirs"
 ---
 
@@ -27,7 +27,7 @@ Elle tourne sur 360° et se règle de 53 à 73 cm : on s'y cale, puis l'on pivot
 
 ### Chaise de bar avec accoudoirs rapportés
 
-Les accoudoirs se fixent sur les côtés, en **métal chromé** gainé de simili ou en métal noir : plus fins, ils prennent moins de place autour de l'îlot.
+Les accoudoirs se fixent sur les côtés, en **métal chromé** gainé de simili sur notre modèle gris, en métal doré cintré sur le tissu bouclé crème : plus fins, ils prennent moins de place autour de l'îlot.
 
 ## Les accoudoirs d'une chaise de bar passent-ils sous le plan ?
 
@@ -35,7 +35,7 @@ Tout dépend de leur hauteur. Mesurez l'espace libre sous votre plan, puis compa
 
 ## Quelle hauteur d'assise de chaise de bar avec accoudoirs pour une personne âgée ?
 
-Plus basse qu'on ne le pense. Une assise de 60 à 65 cm, devant un plan de 85 à 95 cm, évite de grimper ; les pieds trouvent le **repose-pieds** sans le chercher. S'installer sur un siège haut n'est pas évident à tout âge, et les accoudoirs donnent la prise qui manque. Notre chaise en velours noir s'assoit à 60 cm ; les modèles réglables descendent à 53 ou 55 cm, puis remontent pour le reste de la famille sans rien perdre de leur **confort de repas**.
+Plus basse qu'on ne le pense. Une assise de 60 à 65 cm, devant un plan de 85 à 95 cm, évite de grimper ; les pieds trouvent le **repose-pieds** sans le chercher. S'installer sur un siège haut n'est pas évident à tout âge, et les accoudoirs donnent la prise qui manque. Notre chaise en velours noir s'assoit à 60 cm ; les modèles réglables les plus bas descendent à 53 ou 55 cm, puis remontent pour le reste de la famille sans rien perdre de leur **confort de repas**.
 
 Pour un dossier tressé, voyez nos [chaises de bar en osier](/collections/chaise-de-bar-en-osier) ; pour l'assise qui tourne, nos [chaises de bar pivotantes](/collections/chaise-de-bar-pivotante).
 

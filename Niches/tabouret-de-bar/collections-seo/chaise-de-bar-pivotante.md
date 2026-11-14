@@ -15,7 +15,7 @@ Toutes les chaises pivotantes ne se valent pas. Deux points se vérifient fiche 
 
 ### La rotation d'une chaise de bar pivotante
 
-Elle doit être fluide, sans à-coups ni **jeu latéral** : l'assise tourne, mais ne bascule pas.
+Elle doit être fluide, sans à-coups ni **jeu latéral** : l'assise tourne, mais ne bascule pas. Asseyez-vous de biais pour la tester : une bonne platine ne grince pas et ne cède d'aucun côté.
 
 #### Chaise de bar pivotante à rotation libre
 
