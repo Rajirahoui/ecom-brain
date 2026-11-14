@@ -132,6 +132,50 @@
    "stock": 84
   }
  ],
- "review": {},
- "reviews": []
+ "review": {
+  "num": 27,
+  "score": 4.9,
+  "boutique_num": 62516,
+  "boutique_score": 4.6
+ },
+ "reviews": [
+  {
+   "score": 5,
+   "texte": "qualité similaire a des tabourets achetés 2x le prix sur un site d'ameublement, livraison rapide et tres bien emballé",
+   "nom": "Virginie & Johan JOUVE TROSSELLO",
+   "date": "le 14 juil. 2025",
+   "variante": "Noir",
+   "photos": [],
+   "goodsId": "603976200220155"
+  },
+  {
+   "score": 5,
+   "texte": "Parfait !!! très beau , bien livré et rapidement",
+   "nom": "61***48",
+   "date": "le 18 mars 2025",
+   "variante": "Noir",
+   "photos": [],
+   "goodsId": "603976200220155"
+  },
+  {
+   "score": 5,
+   "texte": "super tabouret de qualité",
+   "nom": "le***sn",
+   "date": "le 23 juin 2025",
+   "variante": "Noir",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/20237f2ade/697d7fac-0ff4-4fa5-bc92-6ba1fc0e80ed.jpeg"
+   ],
+   "goodsId": "603976200220155"
+  },
+  {
+   "score": 5,
+   "texte": "Muy bonitas e igual a la imagen.",
+   "nom": "Dolly Maria Gonzalez Serrano",
+   "date": "le 18 avr. 2025",
+   "variante": "Noir",
+   "photos": [],
+   "goodsId": "604167326282464"
+  }
+ ]
 }

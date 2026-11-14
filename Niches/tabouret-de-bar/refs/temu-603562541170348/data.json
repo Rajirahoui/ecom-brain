@@ -1,9 +1,9 @@
 {
  "url": "https://www.temu.com/fr-en/set-of-4-bar-stool-set-72-cm-backless-bar-chairs-with-metal-legs-footrest-kitchen-breakfast-stools-industrial-counter-height-stools-for--pub-g-603562541170348.html",
  "goodsId": 603562541170348,
- "name": "Set of 4 Bar Stool Set, 72 cm Backless Bar Chairs with Metal Legs & Footrest, Kitchen Breakfast Stools, Industrial Counter Height Stools for Home, Cafe & Pub",
+ "name": "Lot de 4 tabourets de bar, 72 cm, sans dossier, avec pieds en métal et repose-pieds, tabourets de cuisine et de petit-déjeuner, tabourets de hauteur de comptoir industriels pour la maison, le café et le pub",
  "price": "70,54€",
- "sold": "283 sold",
+ "sold": "283 ventes",
  "gallery": [
   "https://img-eu.kwcdn.com/local-goods-img/2066d91998/47aa3fc6-8d53-4e28-8a81-a7abce5ab3de.jpeg",
   "https://img-eu.kwcdn.com/local-goods-img/2066d91998/c52a3b9d-4673-4cc4-8f1f-ffb7bddcb381.jpeg",
@@ -11,11 +11,11 @@
  ],
  "props": [
   {
-   "key": "Material",
+   "key": "Matériau",
    "values": [
-    "Metal",
-    "Wood",
-    "Hardwood"
+    "Métal",
+    "Bois",
+    "Bois dur"
    ],
    "refPid": 121,
    "referenceId": 0,
@@ -24,9 +24,9 @@
    "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
   },
   {
-   "key": "Power Supply",
+   "key": "Mode d'alimentation",
    "values": [
-    "Use Without Electricity"
+    "Utilisation sans électricité"
    ],
    "refPid": 1561,
    "referenceId": 0,
@@ -34,9 +34,9 @@
    "enhanceDisplay": 0
   },
   {
-   "key": "Contain Wooden Materials",
+   "key": "Contenir des matériaux en bois ou non",
    "values": [
-    "Yes"
+    "Oui"
    ],
    "refPid": 4102,
    "referenceId": 0,
@@ -45,9 +45,9 @@
    "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
   },
   {
-   "key": "Wood Formation Type",
+   "key": "Type de formation de bois",
    "values": [
-    "Fiberboard"
+    "Panneaux de fibres de bois (panneau de densité)"
    ],
    "refPid": 4098,
    "referenceId": 0,
@@ -55,7 +55,7 @@
    "enhanceDisplay": 0
   },
   {
-   "key": "Brand",
+   "key": "Marque",
    "values": [
     "GOFLAME"
    ],
@@ -64,7 +64,7 @@
    "enhanceDisplay": 0
   },
   {
-   "key": "Item ID",
+   "key": "Référence",
    "values": [
     "1VQX33VGX"
    ],
@@ -73,7 +73,7 @@
    "enhanceDisplay": 0
   },
   {
-   "key": "Origin",
+   "key": "Origine",
    "values": [
     "Anhui, China"
    ],
@@ -82,7 +82,7 @@
  ],
  "detail": [
   {
-   "text": "Specifications:\nColor: Rustic Brown & Black\nMaterial: Metal, Engineered Wood\nOverall Dimensions: 12\" x 12\" x 28\"/30 x 30 x 72 cm (L x W x H)\nHeight of Footrests: 9\"/23 cm\nSuitable Table Height: 35\"-39\"/89-99 cm\nMax Load Capacity: 330 lbs/150 kg\nNet Weight: 28.5 lbs/13 kg\nPackage Includes:\n4 x Bar Stools\n1 x User Guide"
+   "text": "Spécifications :\nCouleur : Brun Rustique & Noir\nMatériau : Métal, Bois d'ingénierie\nDimensions globales : 12\" x 12\" x 28\"/30 x 30 x 72 cm (L x l x H)\nHauteur des repose-pieds : 9\"/23 cm\nHauteur de table adaptée : 35\"-39\"/89-99 cm\nCapacité de charge maximale : 330 lbs/150 kg\nPoids net : 28,5 lbs/13 kg\nContenu du colis :\n4 x Tabourets de bar\n1 x Guide de l'utilisateur"
   },
   {
    "img": "https://img-eu.kwcdn.com/local-goods-img/2066d91998/c52a3b9d-4673-4cc4-8f1f-ffb7bddcb381.jpeg"
@@ -90,11 +90,53 @@
  ],
  "sku": [
   {
-   "spec": "Color:color",
+   "spec": "Couleur:Couleur",
    "price": "70,54€",
    "stock": 21
   }
  ],
- "review": {},
- "reviews": []
+ "review": {
+  "num": 42,
+  "score": 4.8,
+  "boutique_num": 24982,
+  "boutique_score": 4.7
+ },
+ "reviews": [
+  {
+   "score": 5,
+   "texte": "génial très bonne qualité 👍",
+   "nom": "Philippe gorowicz ",
+   "date": "le 11 oct. 2026",
+   "variante": "Couleur",
+   "photos": [],
+   "goodsId": "603562541170348"
+  },
+  {
+   "score": 5,
+   "texte": "très content de ma commande malgré un retard de livraison l'équipe Temu a bien géré le suivi de mon coli merci.",
+   "nom": "Antonio Esteves",
+   "date": "le 25 juin 2026",
+   "variante": "Couleur",
+   "photos": [],
+   "goodsId": "603562541170348"
+  },
+  {
+   "score": 5,
+   "texte": "des tabourets bien costaud",
+   "nom": "69***39",
+   "date": "le 17 juin 2026",
+   "variante": "Couleur",
+   "photos": [],
+   "goodsId": "603562541170348"
+  },
+  {
+   "score": 4,
+   "texte": "jolis tabourets, conformes aux photos , simples à monter, qui semblent solides et bien ajustés (pas de \"branlement\" ou de grincements). Malheureusement une des assises était abîmée.. pas de chance certainement, mais je recommande ce produit très correct pour le prix !",
+   "nom": "Fanny Ferry Bailly",
+   "date": "le 1 mars 2026",
+   "variante": "Couleur",
+   "photos": [],
+   "goodsId": "603562541170348"
+  }
+ ]
 }

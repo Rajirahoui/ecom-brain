@@ -1,9 +1,9 @@
 {
  "url": "https://www.temu.com/fr-en/one-piece-of-a-height-adjustable-swivel-bar-stool-featuring-a--seat-and-footrest-made-of-solid-wood-and-metal-suitable-for-kitchen-dressing-or-work-use-g-601099666161500.html",
  "goodsId": 601099666161500,
- "name": "One Piece of a Height-Adjustable Swivel Bar Stool Featuring a Saddle Seat And Footrest, Made of Solid Wood And Metal, Suitable for Kitchen, Dressing, Or Work Use",
+ "name": "Une chaise de bar pivotante réglable en hauteur avec un siège de selle et un repose-pieds, fabriquée en bois massif et en métal, idéale pour la cuisine, la coiffeuse ou le travail",
  "price": "51,77€",
- "sold": "160 sold",
+ "sold": "160 ventes",
  "gallery": [
   "https://img.kwcdn.com/product/fmket/9be7ca731900cece956f32af738d988c.jpg",
   "https://img.kwcdn.com/product/fancy/fb2a184c-8e28-4753-a5f2-d6194e775f5e.jpg",
@@ -17,11 +17,11 @@
  ],
  "props": [
   {
-   "key": "Material",
+   "key": "Matériau",
    "values": [
-    "Metal",
-    "Wood",
-    "Artificial board"
+    "Métal",
+    "Bois",
+    "Panneau à base de bois"
    ],
    "refPid": 121,
    "referenceId": 0,
@@ -30,9 +30,9 @@
    "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
   },
   {
-   "key": "Item Shape",
+   "key": "Forme",
    "values": [
-    "Oval"
+    "Ovale"
    ],
    "refPid": 134,
    "referenceId": 0,
@@ -41,7 +41,7 @@
   {
    "key": "Style",
    "values": [
-    "Modern"
+    "Moderne"
    ],
    "refPid": 19,
    "referenceId": 0,
@@ -49,18 +49,18 @@
    "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
   },
   {
-   "key": "Power Supply",
+   "key": "Mode d'alimentation",
    "values": [
-    "Use Without Electricity"
+    "Utilisation sans électricité"
    ],
    "refPid": 1561,
    "referenceId": 0,
    "important": 1
   },
   {
-   "key": "Contain Wooden Materials",
+   "key": "Contenir des matériaux en bois ou non",
    "values": [
-    "Yes"
+    "Oui"
    ],
    "refPid": 4102,
    "referenceId": 0,
@@ -69,42 +69,42 @@
    "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
   },
   {
-   "key": "Tree Species",
+   "key": "Espèces d'arbres",
    "values": [
-    "Hardwood"
+    "Bois dur"
    ],
    "refPid": 4097,
    "referenceId": 0,
    "important": 1
   },
   {
-   "key": "Wood Formation Type",
+   "key": "Type de formation de bois",
    "values": [
-    "Other"
+    "Autre"
    ],
    "refPid": 4098,
    "referenceId": 0,
    "important": 1
   },
   {
-   "key": "Assembled or not",
+   "key": "Assemblé ou non",
    "values": [
-    "Yes"
+    "Oui"
    ],
    "refPid": 6495,
    "referenceId": 0
   },
   {
-   "key": "Gas Spring Level",
+   "key": "Niveau de ressort à gaz",
    "values": [
-    "Level 2"
+    "Niveau 2"
    ],
    "refPid": 7973,
    "referenceId": 0,
    "important": 1
   },
   {
-   "key": "Item ID",
+   "key": "Référence",
    "values": [
     "JF308851"
    ],
@@ -112,7 +112,7 @@
    "customProperty": 2
   },
   {
-   "key": "Origin",
+   "key": "Origine",
    "values": [
     "Guangdong, China"
    ],
@@ -141,21 +141,65 @@
  ],
  "sku": [
   {
-   "spec": "Color:Brown / Quantity:1pc",
+   "spec": "Couleur:【Brun】 / Quantité:1 pc",
    "price": "51,77€",
    "stock": 35
   },
   {
-   "spec": "Color:Dark Wood Color / Quantity:1pc",
+   "spec": "Couleur:Couleur Bois Foncé / Quantité:1 pc",
    "price": "51,77€",
    "stock": 70
   },
   {
-   "spec": "Color:Light Wood Grain / Quantity:1pc",
+   "spec": "Couleur:Grain De Bois Clair / Quantité:1 pc",
    "price": "51,77€",
    "stock": 0
   }
  ],
- "review": {},
- "reviews": []
+ "review": {
+  "num": 21,
+  "score": 4.9,
+  "boutique_num": 13660,
+  "boutique_score": 4.8
+ },
+ "reviews": [
+  {
+   "score": 5,
+   "texte": "Çe siège est parfait dans la cuisine et me permet de préparer les repas avec moins de fatigue: beaucoup de choses peuvent se faire assise, éplucher les légumes, tourner des confitures ou une sauce, etc, le toutca bonne hauteur. Il est de bonne facture, solide, bien équilibré, beau et confortable. Il est cependant dommage que le schéma de montage qui l’accompagne concerne une chaise à 4 pieds! On a perdu un peu de temps à monter, démonter et remonter…",
+   "nom": "au***le",
+   "date": "le 23 oct. 2025",
+   "variante": "【Brun】 / 1 pc",
+   "photos": [],
+   "goodsId": "601099666161500"
+  },
+  {
+   "score": 5,
+   "texte": "très très bon produit.\nje recommande les yeux fermés.\ntrès bien emballé",
+   "nom": "ava 45",
+   "date": "le 3 juil. 2025",
+   "variante": "【Brun】 / 1 pc",
+   "photos": [],
+   "goodsId": "601099666161500"
+  },
+  {
+   "score": 5,
+   "texte": "très bien rien a dire , il manque la notice par contre :(",
+   "nom": "kamel lus",
+   "date": "le 7 févr. 2026",
+   "variante": "【Brun】 / 1 pc",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/212a0c2544/713d114c-c17d-4875-99cf-6b513369f27a.jpeg"
+   ],
+   "goodsId": "601099666161500"
+  },
+  {
+   "score": 5,
+   "texte": "très belle article\nassise tout bois plein.",
+   "nom": "Patricia Compagnon",
+   "date": "le 27 juin 2025",
+   "variante": "Couleur Bois Foncé / 1 pc",
+   "photos": [],
+   "goodsId": "601099666161500"
+  }
+ ]
 }
