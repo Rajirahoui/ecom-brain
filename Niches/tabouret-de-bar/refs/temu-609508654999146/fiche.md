@@ -34,4 +34,7 @@ HAUTURÉE ET ROTATION ADJUSTABLES : Ajustez facilement la hauteur du siège de 6
 STABILITÉ SOLIDE : La structure robuste en acier au carbone et la peinture en poudre du ensemble de tabourets de cuisine bleus 2 pièces assure une capacité de poids de jusqu'à 120 kg. La base est équipée d'un anneau en caoutchouc antidérapant pour empêcher le glissement et protéger les sols des rayures et des marques indésirables, offrant stabilité et sécurité.
 ASSEMBLAGE RAPIDE, COMFORT IMMÉDIAT : Grâce aux instructions claires et intuitives, ces tabourets de bar peuvent être assemblés en quelques minutes. Il suffit de connecter le levier à gaz au siège et à la base en utilisant les vis fournies, et de profiter d'un confort maximum immédiatement.
 
+## Avis clients — 0 récupérés sur 0, 0 photos : voir avis.md
+
+
 Photos : 5 en galerie, 8 dans la description (dossier detail/).

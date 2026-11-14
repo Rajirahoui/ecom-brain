@@ -283,6 +283,11 @@
    "stock": 10
   }
  ],
- "review": {},
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 24,
+  "boutique_score": 4.3
+ },
  "reviews": []
 }

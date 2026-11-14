@@ -64,3 +64,19 @@
 | `tabouret-velours-bleu-canard-reglable` | `tabouret-velours-bleu-canard-reglable--velours` | tabouret-de-bar-velours | Tabouret de bar velours bleu canard, pied noir |
 | `tabouret-velours-bleu-dossier-haut` | `tabouret-velours-bleu-dossier-haut--c-confortable` | chaise-de-bar-confortable | Chaise de bar confortable bleue à dossier haut |
 | `tabouret-velours-bleu-dossier-haut` | `tabouret-velours-bleu-dossier-haut--bleu` | tabouret-de-bar-bleu | Tabouret de bar bleu en velours, dossier haut |
+| `tabouret-velours-bordeaux-reglable` | `tabouret-velours-bordeaux-reglable--c-velours` | chaise-de-bar-velours | Chaise de bar velours bordeaux capitonnée |
+| `tabouret-velours-bordeaux-reglable` | `tabouret-velours-bordeaux-reglable--rouge` | tabouret-de-bar-rouge | Tabouret de bar rouge bordeaux en velours capitonné |
+| `tabouret-velours-gris-accoudoirs` | `tabouret-velours-gris-accoudoirs--c-avec-accoudoir` | chaise-de-bar-avec-accoudoir | Chaise de bar avec accoudoirs en velours gris |
+| `tabouret-velours-gris-accoudoirs` | `tabouret-velours-gris-accoudoirs--reglable` | tabouret-de-bar-reglable | Tabouret de bar réglable à accoudoirs, velours gris |
+| `tabouret-velours-noir-accoudoirs-60-cm` | `tabouret-velours-noir-accoudoirs-60-cm--c-noire` | chaise-de-bar-noire | Chaise de bar noire en velours à accoudoirs 60 cm |
+| `tabouret-velours-noir-accoudoirs-60-cm` | `tabouret-velours-noir-accoudoirs-60-cm--avec-accoudoir` | tabouret-de-bar-avec-accoudoir | Tabouret de bar à accoudoirs, velours noir matelassé |
+| `tabouret-velours-pivotant-gris` | `tabouret-velours-pivotant-gris--c-pivotante` | chaise-de-bar-pivotante | Chaise de bar pivotante grise en velours |
+| `tabouret-velours-pivotant-gris` | `tabouret-velours-pivotant-gris--gris` | tabouret-de-bar-gris | Tabouret de bar gris pivotant à accoudoirs |
+| `tabouret-velours-pivotant-marron` | `tabouret-velours-pivotant-marron--c-pivotante` | chaise-de-bar-pivotante | Chaise de bar pivotante marron à accoudoirs |
+| `tabouret-velours-pivotant-marron` | `tabouret-velours-pivotant-marron--marron` | tabouret-de-bar-marron | Tabouret de bar marron pivotant en velours |
+| `tabouret-velours-pivotant-noir` | `tabouret-velours-pivotant-noir--c-pivotante` | chaise-de-bar-pivotante | Chaise de bar pivotante noire en velours matelassé |
+| `tabouret-velours-pivotant-noir` | `tabouret-velours-pivotant-noir--noir` | tabouret-de-bar-noir | Tabouret de bar noir pivotant et réglable |
+| `tabouret-velours-tresse-creme-dore` | `tabouret-velours-tresse-creme-dore--c-velours` | chaise-de-bar-velours | Chaise de bar velours crème, dossier tressé doré |
+| `tabouret-velours-tresse-creme-dore` | `tabouret-velours-tresse-creme-dore--blanc` | tabouret-de-bar-blanc | Tabouret de bar blanc cassé en velours tressé |
+| `tabouret-velours-vert-coque-losanges` | `tabouret-velours-vert-coque-losanges--c-verte` | chaise-de-bar-verte | Chaise de bar verte en velours, pivotante |
+| `tabouret-velours-vert-coque-losanges` | `tabouret-velours-vert-coque-losanges--pivotant` | tabouret-de-bar-pivotant | Tabouret de bar pivotant vert en velours |

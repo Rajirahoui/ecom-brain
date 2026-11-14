@@ -36,4 +36,7 @@ Hauteur réglable et ergonomique : réglage de la hauteur continu de 87 à 109 c
 Fonction de rotation à 360° : le roulement pivotant lisse permet un accès pratique et des positions de conversation flexibles.
 Montage facile : instructions claires et pièces pré-assemblées – prêt à l'emploi en quelques minutes.
 
+## Avis clients — 0 récupérés sur 0, 0 photos : voir avis.md
+
+
 Photos : 29 en galerie, 29 dans la description (dossier detail/).

@@ -1,0 +1,194 @@
+# Prompts — Tabouret de bar pliant en simili cuir bleu 62 cm
+
+Générés par `_Scripts/tb_carrousel.py` (Codex en ligne de commande).
+
+## 01
+
+```text
+Génère une image : la photo de couverture d'une fiche produit e-commerce, nouveau produit.
+
+The attached photos are the REAL product (supplier photos): identical bar stools sold as a set of 4 folding bar stools with a round padded BLUE faux-leather seat, an oval padded blue backrest and a white metal X-frame. Keep the product EXACTLY identical — shape, colour, proportions, stitching, materials. Do not redesign it.
+
+NEW PHOTO (must not look like the attached ones):
+- Two stools side by side, entirely visible from the top of the backrest to the floor, same scale, a small gap between them.
+- Left stool: pure side profile facing right, so the backrest, the seat, the round padded blue seat, the oval blue backrest, the white X-crossed legs and the footrest bar are readable.
+- Right stool: three-quarter front view, turned slightly toward the left stool, so the front of the backrest and the seat are visible.
+- Camera at seat height, 50 mm lens, no distortion.
+- Pure white seamless studio background (#FFFFFF), soft even light from the upper left, only a light natural contact shadow under each stool. No floor line, no props, no décor.
+- Real product photography, not a 3D render: true material texture, real seams.
+- Square 1:1 format, product filling about 85 % of the height, generous white margins.
+- No text, no logo, no watermark, no brand name, no people.
+
+THE STOOL MUST BE EXACTLY THE ONE OF THE ATTACHED SUPPLIER PHOTOS — copy its shape, do not invent:
+- FOLDING bar stool WITH a backrest, NO armrests;
+- seat: a ROUND padded seat cushion, about 30 cm across, upholstered in smooth royal BLUE faux leather;
+- backrest: a small OVAL padded cushion in the same blue faux leather, on two slim white tubes rising behind the seat;
+- frame: slim round glossy WHITE metal tubes, the legs crossing in an X seen from the side, a pivot bolt at the crossing, one horizontal footrest bar low between the front legs, small grey plastic foot caps;
+- fixed seat height 62 cm, total height 90 cm; it folds flat to 3.5 cm.
+```
+
+## 02
+
+```text
+Génère une image : slide 2 du carrousel, aucun texte sur l'image.
+Reprends EXACTEMENT la troisième image jointe : même cuisine, même ANGLE de trois-quarts arrière, même cadrage, même lumière du matin, même petit-déjeuner servi (bols, mugs, carafe de jus d'orange, verres, pain sur une planche, coupe de fruits). Remplace SEULEMENT les 4 tabourets par 4 des nôtres, aux mêmes places : rangés DE DOS face à l'îlot, en ligne qui s'éloigne en diagonale. Grâce à l'angle, on voit leur forme : le dos du dossier ovale bleu, ses deux tubes blancs, les pieds en X et la barre repose-pieds. Le plus proche est grand et entier jusqu'au sol. Aucun tabouret n'est pivoté vers l'appareil.
+- échelle : l'assise à environ 25 à 30 cm sous le plan, les dossiers ne traversent jamais le plan.
+- couleur : simili cuir BLEU roi soutenu et métal BLANC brillant EXACTEMENT comme la cover jointe (première image) : pas de bleu marine presque noir, pas de turquoise, pas de cadre noir ou gris.
+
+RULES: real photograph, not a render, slight grain, light with a coherent source. Interior only: every window or glazed door is covered by a closed curtain or opaque sheer, nothing outside visible, no rooftops, no sky. No human figure in any frame, poster or figurine. No wine glass, no bottle of alcohol. No woman, no visible face. No logo, no brand, no watermark, no stray text. Square 1:1.
+
+THE STOOL MUST BE EXACTLY THE ONE OF THE ATTACHED SUPPLIER PHOTOS — copy its shape, do not invent:
+- FOLDING bar stool WITH a backrest, NO armrests;
+- seat: a ROUND padded seat cushion, about 30 cm across, upholstered in smooth royal BLUE faux leather;
+- backrest: a small OVAL padded cushion in the same blue faux leather, on two slim white tubes rising behind the seat;
+- frame: slim round glossy WHITE metal tubes, the legs crossing in an X seen from the side, a pivot bolt at the crossing, one horizontal footrest bar low between the front legs, small grey plastic foot caps;
+- fixed seat height 62 cm, total height 90 cm; it folds flat to 3.5 cm.
+```
+
+## 03
+
+```text
+Génère une image : slide 3 du carrousel, infographie « hauteur ».
+- scène : la MÊME cuisine que la troisième image jointe : îlot blanc avec un épais plan en chêne clair, façades blanches laquées, crédence anthracite, parquet chêne clair à bâtons rompus, suspensions noires, voilages blancs fermés. Le plan de l'îlot est presque vide.
+- UN seul de nos tabourets, de PROFIL STRICT, contre l'îlot, l'assise à environ 25 à 30 cm sous le plan. Une fine double flèche verticale noire le long d'un pied, du sol jusqu'au dessus de l'assise, montre la hauteur d'assise. PROPORTIONS OBLIGATOIRES : le dessus du plan de l'îlot est NETTEMENT plus haut que l'assise, de 25 à 30 cm.
+- texte, exactement, en haut à gauche, sur une zone claire, deux lignes :
+« Assise à 62 cm
+pour un plan de 85 à 90 cm »
+Aucun autre texte, aucune autre annotation.
+- couleur : simili cuir BLEU roi soutenu et métal BLANC brillant EXACTEMENT comme la cover jointe (première image) : pas de bleu marine presque noir, pas de turquoise, pas de cadre noir ou gris.
+
+TYPOGRAPHY: titles in a classic serif with sharp serifs (Gloock / Young Serif style), regular weight, each title line about 9 % of the image height; labels in a clean sans serif (DM Sans style), with a small dot on the part and a thin straight line to the word. Black #171717 on light areas, left aligned, at least 6 % margin, no frame, no banner, no shadow. Exact French spelling and accents, no other word.
+
+RULES: real photograph, not a render, slight grain, light with a coherent source. Interior only: every window or glazed door is covered by a closed curtain or opaque sheer, nothing outside visible, no rooftops, no sky. No human figure in any frame, poster or figurine. No wine glass, no bottle of alcohol. No woman, no visible face. No logo, no brand, no watermark, no stray text. Square 1:1.
+
+THE STOOL MUST BE EXACTLY THE ONE OF THE ATTACHED SUPPLIER PHOTOS — copy its shape, do not invent:
+- FOLDING bar stool WITH a backrest, NO armrests;
+- seat: a ROUND padded seat cushion, about 30 cm across, upholstered in smooth royal BLUE faux leather;
+- backrest: a small OVAL padded cushion in the same blue faux leather, on two slim white tubes rising behind the seat;
+- frame: slim round glossy WHITE metal tubes, the legs crossing in an X seen from the side, a pivot bolt at the crossing, one horizontal footrest bar low between the front legs, small grey plastic foot caps;
+- fixed seat height 62 cm, total height 90 cm; it folds flat to 3.5 cm.
+```
+
+## 04
+
+```text
+Génère une image : slide 4 du carrousel, LA MATIÈRE, aucun texte sur l'image.
+- cadrage : macro sur UN de nos tabourets : l'assise ronde rembourrée en simili cuir bleu, sa couture de bord et le haut des tubes blancs remplissent environ 60 % du cadre.
+- une main d'homme (dos de la main, manche de pull bleu marine uni, aucun visage) appuie du plat de la main sur l'assise bleue : on voit le rembourrage s'enfoncer légèrement.
+- fond : la MÊME cuisine que la troisième image jointe : îlot blanc avec un épais plan en chêne clair, façades blanches laquées, crédence anthracite, parquet chêne clair à bâtons rompus, suspensions noires, voilages blancs fermés. très floue. Lumière du matin venue de la gauche, faible profondeur de champ.
+- couleur : simili cuir BLEU roi soutenu et métal BLANC brillant EXACTEMENT comme la cover jointe (première image) : pas de bleu marine presque noir, pas de turquoise, pas de cadre noir ou gris.
+
+RULES: real photograph, not a render, slight grain, light with a coherent source. Interior only: every window or glazed door is covered by a closed curtain or opaque sheer, nothing outside visible, no rooftops, no sky. No human figure in any frame, poster or figurine. No wine glass, no bottle of alcohol. No woman, no visible face. No logo, no brand, no watermark, no stray text. Square 1:1.
+
+THE STOOL MUST BE EXACTLY THE ONE OF THE ATTACHED SUPPLIER PHOTOS — copy its shape, do not invent:
+- FOLDING bar stool WITH a backrest, NO armrests;
+- seat: a ROUND padded seat cushion, about 30 cm across, upholstered in smooth royal BLUE faux leather;
+- backrest: a small OVAL padded cushion in the same blue faux leather, on two slim white tubes rising behind the seat;
+- frame: slim round glossy WHITE metal tubes, the legs crossing in an X seen from the side, a pivot bolt at the crossing, one horizontal footrest bar low between the front legs, small grey plastic foot caps;
+- fixed seat height 62 cm, total height 90 cm; it folds flat to 3.5 cm.
+```
+
+## 05
+
+```text
+Génère une image : slide 5 du carrousel, infographie « tenue ».
+- cadrage : gros plan sur le BAS d'un de nos tabourets posé sur le parquet : les pieds en X en métal blanc, l'axe de pivot, la barre repose-pieds et les embouts posés sur le parquet, le tabouret placé dans la MOITIÉ DROITE de l'image. Le quart en haut à gauche reste un fond clair et vide pour le titre.
+- fond : la MÊME cuisine que la troisième image jointe : îlot blanc avec un épais plan en chêne clair, façades blanches laquées, crédence anthracite, parquet chêne clair à bâtons rompus, suspensions noires, voilages blancs fermés. floue.
+- texte, exactement : titre en haut à gauche « Pieds en X » ; deux annotations avec un point et un trait fin : « Axe de pliage » (vers le croisement des pieds) ; « Embouts » (vers le bas d'un pied).
+- couleur : simili cuir BLEU roi soutenu et métal BLANC brillant EXACTEMENT comme la cover jointe (première image) : pas de bleu marine presque noir, pas de turquoise, pas de cadre noir ou gris.
+
+TYPOGRAPHY: titles in a classic serif with sharp serifs (Gloock / Young Serif style), regular weight, each title line about 9 % of the image height; labels in a clean sans serif (DM Sans style), with a small dot on the part and a thin straight line to the word. Black #171717 on light areas, left aligned, at least 6 % margin, no frame, no banner, no shadow. Exact French spelling and accents, no other word.
+
+RULES: real photograph, not a render, slight grain, light with a coherent source. Interior only: every window or glazed door is covered by a closed curtain or opaque sheer, nothing outside visible, no rooftops, no sky. No human figure in any frame, poster or figurine. No wine glass, no bottle of alcohol. No woman, no visible face. No logo, no brand, no watermark, no stray text. Square 1:1.
+
+THE STOOL MUST BE EXACTLY THE ONE OF THE ATTACHED SUPPLIER PHOTOS — copy its shape, do not invent:
+- FOLDING bar stool WITH a backrest, NO armrests;
+- seat: a ROUND padded seat cushion, about 30 cm across, upholstered in smooth royal BLUE faux leather;
+- backrest: a small OVAL padded cushion in the same blue faux leather, on two slim white tubes rising behind the seat;
+- frame: slim round glossy WHITE metal tubes, the legs crossing in an X seen from the side, a pivot bolt at the crossing, one horizontal footrest bar low between the front legs, small grey plastic foot caps;
+- fixed seat height 62 cm, total height 90 cm; it folds flat to 3.5 cm.
+```
+
+## 07
+
+```text
+Génère une image : slide 7 du carrousel, infographie « confort ».
+UN de nos tabourets de trois-quarts face, entier, sur un parquet chêne clair devant un mur crème uni (#F2F1E7). Lumière du jour venue de la gauche, ombre de contact naturelle. Le tabouret occupe les deux tiers inférieurs de l'image.
+Texte, exactement : titre en haut à gauche sur deux lignes « Pour manger
+midi et soir » ; trois annotations avec un point et un trait fin : « Dossier rembourré » (vers le dossier) ; « Assise rembourrée » (vers l'assise) ; « Repose-pieds » (vers la barre basse).
+couleur : simili cuir BLEU roi soutenu et métal BLANC brillant EXACTEMENT comme la cover jointe (première image) : pas de bleu marine presque noir, pas de turquoise, pas de cadre noir ou gris.
+
+TYPOGRAPHY: titles in a classic serif with sharp serifs (Gloock / Young Serif style), regular weight, each title line about 9 % of the image height; labels in a clean sans serif (DM Sans style), with a small dot on the part and a thin straight line to the word. Black #171717 on light areas, left aligned, at least 6 % margin, no frame, no banner, no shadow. Exact French spelling and accents, no other word.
+
+RULES: real photograph, not a render, slight grain, light with a coherent source. Interior only: every window or glazed door is covered by a closed curtain or opaque sheer, nothing outside visible, no rooftops, no sky. No human figure in any frame, poster or figurine. No wine glass, no bottle of alcohol. No woman, no visible face. No logo, no brand, no watermark, no stray text. Square 1:1.
+
+THE STOOL MUST BE EXACTLY THE ONE OF THE ATTACHED SUPPLIER PHOTOS — copy its shape, do not invent:
+- FOLDING bar stool WITH a backrest, NO armrests;
+- seat: a ROUND padded seat cushion, about 30 cm across, upholstered in smooth royal BLUE faux leather;
+- backrest: a small OVAL padded cushion in the same blue faux leather, on two slim white tubes rising behind the seat;
+- frame: slim round glossy WHITE metal tubes, the legs crossing in an X seen from the side, a pivot bolt at the crossing, one horizontal footrest bar low between the front legs, small grey plastic foot caps;
+- fixed seat height 62 cm, total height 90 cm; it folds flat to 3.5 cm.
+```
+
+## 09
+
+```text
+Génère une image : slide 9 du carrousel, infographie « pliage ».
+- scène : la MÊME cuisine que la troisième image jointe : îlot blanc avec un épais plan en chêne clair, façades blanches laquées, crédence anthracite, parquet chêne clair à bâtons rompus, suspensions noires, voilages blancs fermés. légèrement floue.
+- UN de nos tabourets REPLIÉ À PLAT, posé debout contre le mur près de l'îlot, à côté d'un deuxième identique ouvert : on comprend qu'il se replie à plat, sur 3,5 cm. Le tabouret replié est vu de face, l'assise ronde verticale. AUCUNE flèche de rotation, aucune main, aucune personne.
+- texte, exactement : titre en haut à gauche « 3,5 cm plié » ; une annotation avec un point et un trait fin : « Plié ». Aucun autre texte.
+- couleur : simili cuir BLEU roi soutenu et métal BLANC brillant EXACTEMENT comme la cover jointe (première image) : pas de bleu marine presque noir, pas de turquoise, pas de cadre noir ou gris.
+
+TYPOGRAPHY: titles in a classic serif with sharp serifs (Gloock / Young Serif style), regular weight, each title line about 9 % of the image height; labels in a clean sans serif (DM Sans style), with a small dot on the part and a thin straight line to the word. Black #171717 on light areas, left aligned, at least 6 % margin, no frame, no banner, no shadow. Exact French spelling and accents, no other word.
+
+RULES: real photograph, not a render, slight grain, light with a coherent source. Interior only: every window or glazed door is covered by a closed curtain or opaque sheer, nothing outside visible, no rooftops, no sky. No human figure in any frame, poster or figurine. No wine glass, no bottle of alcohol. No woman, no visible face. No logo, no brand, no watermark, no stray text. Square 1:1.
+
+THE STOOL MUST BE EXACTLY THE ONE OF THE ATTACHED SUPPLIER PHOTOS — copy its shape, do not invent:
+- FOLDING bar stool WITH a backrest, NO armrests;
+- seat: a ROUND padded seat cushion, about 30 cm across, upholstered in smooth royal BLUE faux leather;
+- backrest: a small OVAL padded cushion in the same blue faux leather, on two slim white tubes rising behind the seat;
+- frame: slim round glossy WHITE metal tubes, the legs crossing in an X seen from the side, a pivot bolt at the crossing, one horizontal footrest bar low between the front legs, small grey plastic foot caps;
+- fixed seat height 62 cm, total height 90 cm; it folds flat to 3.5 cm.
+```
+
+## 10
+
+```text
+Génère une image : slide 10 (planche de cotes) EXACTEMENT dans le style de la quatrième image jointe (une autre planche de cotes validée) : seulement le titre « Toutes les cotes » et des NOMBRES avec « cm » au bout de lignes de cote fines. AUCUN libellé en mots, aucun autre mot.
+Deux de nos tabourets sur un fond studio crème uni (#F2F1E7) : l'un vu de face, l'autre de profil strict, même échelle, entiers. Chiffres en gros, lisibles sur un téléphone, UNIQUEMENT ces valeurs (planche fournisseur jointe en troisième) :
+- largeur : 37 cm (vue de face, entre les pieds au sol)
+- profondeur : 26,6 cm (vue de profil, au sol)
+- hauteur d'assise : 62 cm (verticale, du sol au-dessus de l'assise)
+- hauteur totale : 90 cm (verticale, du sol au haut du dossier)
+couleur : simili cuir BLEU roi soutenu et métal BLANC brillant EXACTEMENT comme la cover jointe (première image) : pas de bleu marine presque noir, pas de turquoise, pas de cadre noir ou gris.
+
+TYPOGRAPHY: titles in a classic serif with sharp serifs (Gloock / Young Serif style), regular weight, each title line about 9 % of the image height; labels in a clean sans serif (DM Sans style), with a small dot on the part and a thin straight line to the word. Black #171717 on light areas, left aligned, at least 6 % margin, no frame, no banner, no shadow. Exact French spelling and accents, no other word.
+
+Carré 1:1. Aucun logo, aucun filigrane.
+
+THE STOOL MUST BE EXACTLY THE ONE OF THE ATTACHED SUPPLIER PHOTOS — copy its shape, do not invent:
+- FOLDING bar stool WITH a backrest, NO armrests;
+- seat: a ROUND padded seat cushion, about 30 cm across, upholstered in smooth royal BLUE faux leather;
+- backrest: a small OVAL padded cushion in the same blue faux leather, on two slim white tubes rising behind the seat;
+- frame: slim round glossy WHITE metal tubes, the legs crossing in an X seen from the side, a pivot bolt at the crossing, one horizontal footrest bar low between the front legs, small grey plastic foot caps;
+- fixed seat height 62 cm, total height 90 cm; it folds flat to 3.5 cm.
+```
+
+## 11
+
+```text
+Génère une image : reprends EXACTEMENT la troisième image jointe (la cuisine, la carte d'avis au centre, un tabouret à gauche, un à droite). Ne change RIEN à la photo ni à la carte : même cadrage, même cuisine, même lumière, même carte crème, mêmes 5 étoiles jaune or, même citation mot pour mot, même trait, même nom « Chirine D. », même petite ligne grise « Avis sur le tabouret en velours marron ».
+Remplace SEULEMENT les 2 tabourets par 2 des nôtres (première et deuxième images jointes), à la même place et à la même taille, chacun tourné d'environ 20° vers le centre, entiers jusqu'au sol. La carte ne touche ni ne cache aucun tabouret.
+Texte de la carte, à reproduire exactement :
+« Vraiment très doux et couleur identique aux photos. […] la qualité est là ! très satisfaite ! »
+Chirine D.
+Avis sur le tabouret en velours marron
+Orthographe française exacte avec tous les accents. Aucun autre mot, aucun badge, aucune icône. Real photograph, slight grain. Square 1:1.
+
+THE STOOL MUST BE EXACTLY THE ONE OF THE ATTACHED SUPPLIER PHOTOS — copy its shape, do not invent:
+- FOLDING bar stool WITH a backrest, NO armrests;
+- seat: a ROUND padded seat cushion, about 30 cm across, upholstered in smooth royal BLUE faux leather;
+- backrest: a small OVAL padded cushion in the same blue faux leather, on two slim white tubes rising behind the seat;
+- frame: slim round glossy WHITE metal tubes, the legs crossing in an X seen from the side, a pivot bolt at the crossing, one horizontal footrest bar low between the front legs, small grey plastic foot caps;
+- fixed seat height 62 cm, total height 90 cm; it folds flat to 3.5 cm.
+```
