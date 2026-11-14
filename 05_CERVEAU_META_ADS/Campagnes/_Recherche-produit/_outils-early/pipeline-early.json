@@ -77450,9 +77450,21 @@
   },
   "priorite": "coachs",
   "rang": 103,
-  "statut": "a-valider",
+  "statut": "a-trancher-raji",
   "ajoute_le": "2026-11-14T15:52:06+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": null,
+   "lues": 67,
+   "plus_ancienne": "2026-09-08",
+   "plus_1_mois": 54,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T19:36+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=my-hepavix.store"
+  },
+  "note_meta": "complément foie (HU) : boutique Early (1re 08/09, 54/67 de plus d un mois, vers la fiche ; compteur Meta incohérent 50 001) → santé à trancher"
  },
  {
   "domaine": "purebreathe.co",
@@ -77752,9 +77764,21 @@
   },
   "priorite": "coachs",
   "rang": 110,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T15:52:06+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 348,
+   "lues": 100,
+   "plus_ancienne": "2026-11-01",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T19:36+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=gamekiddy.com"
+  },
+  "note_meta": "consoles rétro « Pokémon » / « Super Mario » : propriété intellectuelle de tiers (refus §2)"
  },
  {
   "domaine": "alabii.shop",
@@ -77786,9 +77810,22 @@
   },
   "priorite": "coachs",
   "rang": 111,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T15:52:06+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 68,
+   "lues": 64,
+   "plus_ancienne": "2026-11-13",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T19:36+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=alabii.shop"
+  },
+  "revoir_le": "2026-12-13",
+  "note_meta": "pantalon cargo, 68 actives depuis le 13/11"
  },
  {
   "domaine": "nenatarot.space",
@@ -77819,9 +77856,21 @@
   },
   "priorite": "coachs",
   "rang": 112,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T15:52:06+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": null,
+   "lues": 0,
+   "plus_ancienne": null,
+   "plus_1_mois": null,
+   "plus_3_mois": null,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T19:36+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=nenatarot.space"
+  },
+  "note_meta": "produit numérique (cours de tarot)"
  },
  {
   "domaine": "polezko.com",
@@ -77847,9 +77896,22 @@
   },
   "priorite": "coachs",
   "rang": 113,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T15:52:06+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 482,
+   "lues": 100,
+   "plus_ancienne": "2026-10-27",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T19:36+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=polezko.com"
+  },
+  "revoir_le": "2026-11-27",
+  "note_meta": "BG, boules de ramonage KominFix (comme ugyeske.com HU), toutes depuis le 27/10 → relire le 27/11"
  },
  {
   "domaine": "rovasakern.com",
@@ -77871,9 +77933,21 @@
   },
   "priorite": "coachs",
   "rang": 114,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T15:52:06+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 312,
+   "lues": 89,
+   "plus_ancienne": "2026-11-09",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T19:36+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=rovasakern.com"
+  },
+  "note_meta": "généraliste Noël, pubs éparpillées"
  },
  {
   "domaine": "tryrovane.com",
@@ -102322,6 +102396,784 @@
   "rang": 942,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:31:51+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "theclogstorecanada.store",
+  "produit": "Classic McQueen Clogs",
+  "fiche": "https://theclogstorecanada.store/products/classic-mcqueen-clogs-theclogstorecad",
+  "prix": 89.9,
+  "devise": "CAD",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h36) p1",
+  "tt": {
+   "ads": 21,
+   "fiches": 37,
+   "creation": "2026-09-12",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    2,
+    20,
+    76,
+    100,
+    62,
+    144,
+    81,
+    18,
+    23
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 943,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:36:27+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "auraletters.pl",
+  "produit": "Kolczyki personalizowane z imieniem",
+  "fiche": "https://auraletters.pl/products/kolczyki-z-imieniem",
+  "prix": 149.99,
+  "devise": "PLN",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h36) p1",
+  "tt": {
+   "ads": 27,
+   "fiches": 5,
+   "creation": "2026-10-14",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    15,
+    13,
+    2,
+    18,
+    28
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 944,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:36:27+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nossouvenances.com",
+  "produit": "Carnet Couple - 100 rendez-vous à vivre ensemble",
+  "fiche": "https://nossouvenances.com/products/carnet-couple-100-rendez-vous",
+  "prix": 39.9,
+  "devise": "CHF",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h36) p1",
+  "tt": {
+   "ads": 14,
+   "fiches": 6,
+   "creation": "2026-09-08",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    8,
+    3,
+    3,
+    2,
+    0,
+    1,
+    6,
+    9,
+    13
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 945,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:36:27+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "gobonuslife.com",
+  "produit": "Funda navideña para puerta – Elástica y decorativa",
+  "fiche": "https://gobonuslife.com/products/funda-navidena-para-puerta",
+  "prix": 1490,
+  "devise": "UYU",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h36) p1",
+  "tt": {
+   "ads": 22,
+   "fiches": 4,
+   "creation": "2026-09-16",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    7,
+    8,
+    2,
+    12,
+    8,
+    20
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 946,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:36:27+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "onyrajewels.com",
+  "produit": "Κουτί Κοσμημάτων Onyra",
+  "fiche": "https://onyrajewels.com/products/%CE%B4%CF%89%CF%81%CE%B5%CE%AC%CE%BD-%CF%83%CF%85%CF%83%CE%BA%CE%B5%CF%85%CE%B1%CF%83%CE%AF%CE%B1-%CE%B4%CF%8E%CF%81%CE%BF%CF%85",
+  "prix": 3.5,
+  "devise": "EUR",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h36) p1",
+  "tt": {
+   "ads": 15,
+   "fiches": 1213,
+   "creation": "2026-10-01",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    5,
+    13,
+    14
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 947,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:36:27+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "bantercotton.com",
+  "produit": "Old School No Updates Required Skull & Wrenches – Custom EST. Year T-Shirt",
+  "fiche": "https://bantercotton.com/products/old-school-no-updates-required-skull-wrenches-custom-est-year-t-shirt",
+  "prix": 27.99,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h36) p1",
+  "tt": {
+   "ads": 14,
+   "fiches": 130,
+   "creation": "2026-10-17",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    13,
+    13
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 948,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:36:27+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "theourstorystudio.com",
+  "produit": "Film Add-ons",
+  "fiche": "https://theourstorystudio.com/products/film-add-ons",
+  "prix": 19,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h36) p1",
+  "tt": {
+   "ads": 13,
+   "fiches": 2,
+   "creation": "2026-09-07",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    1,
+    5,
+    8,
+    8,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 949,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:36:27+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "miamsocks.com",
+  "produit": "Coffret Chaussettes Sushi MiamSocks",
+  "fiche": "https://miamsocks.com/products/coffret-chaussettes-sushi",
+  "prix": 25.99,
+  "devise": "EUR",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h36) p1",
+  "tt": {
+   "ads": 13,
+   "fiches": 3,
+   "creation": "2026-10-12",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    6,
+    7,
+    7,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 950,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:36:27+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "beedtf.com",
+  "produit": "DTF Transfers by Size",
+  "fiche": "https://beedtf.com/products/dtf-transfers-by-size",
+  "prix": 1.25,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h36) p1",
+  "tt": {
+   "ads": 21,
+   "fiches": 25,
+   "creation": "2026-09-29",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    24,
+    16,
+    16,
+    15,
+    18
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 951,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:36:27+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "rootsworn.com",
+  "produit": "Unisex Standard T-Shirt",
+  "fiche": "https://rootsworn.com/products/unisex-standard-t-shirt",
+  "prix": 19.95,
+  "devise": "EUR",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h36) p1",
+  "tt": {
+   "ads": 27,
+   "fiches": 28,
+   "creation": "2026-08-28",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    3,
+    14,
+    6,
+    13,
+    14,
+    18
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 952,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:36:27+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "jrdropmalta.com",
+  "produit": "Musical Rotating Christmas Tree Stand",
+  "fiche": "https://jrdropmalta.com/products/flying-rc-car",
+  "prix": 69,
+  "devise": "EUR",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h36) p1",
+  "tt": {
+   "ads": 16,
+   "fiches": 1,
+   "creation": "2026-10-06",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    8,
+    5,
+    6,
+    14
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 953,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:36:27+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "regalora-madrid.com",
+  "produit": "Fiabella™ – Proyector Mágico de Navidad",
+  "fiche": "https://regalora-madrid.com/products/fiabella",
+  "prix": 39.99,
+  "devise": "EUR",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h36) p1",
+  "tt": {
+   "ads": 16,
+   "fiches": 10,
+   "creation": "2026-10-07",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    12,
+    17,
+    18,
+    13,
+    16,
+    16
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 954,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:36:27+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "klyvoraa.com",
+  "produit": "🌍 Global Portable Wi-fi – No Contract, No Hidden Fees",
+  "fiche": "https://klyvoraa.com/products/%F0%9F%8C%8D-global-portable-wi-fi-no-contract-no-hidden-fees",
+  "prix": 36.99,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h36) p1",
+  "tt": {
+   "ads": 25,
+   "fiches": 78,
+   "creation": "2026-10-12",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    9,
+    10,
+    12,
+    22
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 955,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:36:27+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "cozymugfondue.com",
+  "produit": "Cozy Mug Fondue | Schokoladenfondue-Tasse",
+  "fiche": "https://cozymugfondue.com/products/cozy-mug-fondue-schokoladenfondue-tasse",
+  "prix": 25.99,
+  "devise": "EUR",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h36) p1",
+  "tt": {
+   "ads": 11,
+   "fiches": 4,
+   "creation": "2026-10-05",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    3,
+    2,
+    8
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 956,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:36:27+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "xn--loseatelier-99a4f.com",
+  "produit": "Custom Name Necklace 18k",
+  "fiche": "https://xn--loseatelier-99a4f.com/products/custom-name-necklace-18k",
+  "prix": 39.9,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h36) p1",
+  "tt": {
+   "ads": 12,
+   "fiches": 120,
+   "creation": "2026-09-01",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    1,
+    5,
+    9
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 957,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:36:27+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "theclogstore-uk.store",
+  "produit": "Classic McQueen Clogs",
+  "fiche": "https://theclogstore-uk.store/products/classic-mcqueen-clogsmcqueen",
+  "prix": 49.9,
+  "devise": "GBP",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h36) p1",
+  "tt": {
+   "ads": 24,
+   "fiches": 82,
+   "creation": "2026-08-18",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    1,
+    4,
+    8,
+    41,
+    88,
+    72,
+    84,
+    31,
+    16,
+    24
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 958,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:36:27+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "fyndora.us",
+  "produit": "Christmas Dumpling Squishy Toys",
+  "fiche": "https://fyndora.us/products/christmas-dumpling-squishy-toys",
+  "prix": 9.99,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h36) p1",
+  "tt": {
+   "ads": 14,
+   "fiches": 3781,
+   "creation": "2026-09-29",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    13,
+    9,
+    8,
+    19
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 959,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:36:27+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "dearusgifts.com",
+  "produit": "There Is No Scrap Fabric, Personalized Kitchen Towel, Gift For Sewing Lovers",
+  "fiche": "https://dearusgifts.com/products/there-is-no-scrap-fabric-just-pieces-not-yet-used-sewing-machine-personalized-kitchen-towel-hand231_towl",
+  "prix": 24.95,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h36) p1",
+  "tt": {
+   "ads": 29,
+   "fiches": 300,
+   "creation": "2026-10-09",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    32,
+    45,
+    50,
+    32,
+    16
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 960,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:36:27+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "shopmaisette.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h36) p1",
+  "tt": {
+   "ads": 21,
+   "fiches": 12,
+   "creation": "2026-10-13",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    16,
+    7,
+    8,
+    16,
+    21
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 961,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:36:27+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "zupjp1-a9.myshopify.com",
+  "produit": "Crema NIDA Colágeno + Ácido Hialurónico 100ml — Reduce Arrugas y Mejora Firmeza — Todo Tipo Piel",
+  "fiche": "https://zupjp1-a9.myshopify.com/products/crema-nida-colageno-y-acido-hialuronico-29",
+  "prix": 32,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h36) p1",
+  "tt": {
+   "ads": 18,
+   "fiches": 45,
+   "creation": "2026-10-12",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    18,
+    68,
+    61,
+    0,
+    4
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 962,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:36:27+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "datenightclub.co.uk",
+  "produit": "Date Night Club",
+  "fiche": "https://datenightclub.co.uk/products/date-night-club",
+  "prix": 29.99,
+  "devise": "GBP",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h36) p1",
+  "tt": {
+   "ads": 24,
+   "fiches": 1,
+   "creation": "2026-10-14",
+   "w1": "2026-10-26",
+   "visites": 18107,
+   "courbe": [
+    85,
+    23,
+    17
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 963,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:36:27+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "craft-mystic.ro",
+  "produit": "Brățară Ajustabilă cu Citrin, Aventurin Verde și Hematit - Eleganță și Stil",
+  "fiche": "https://craft-mystic.ro/products/bratara-ajustabila-cu-citrin-aventurin-verde-si-hematit-eleganta-si-stil",
+  "prix": 44,
+  "devise": "RON",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h36) p1",
+  "tt": {
+   "ads": 11,
+   "fiches": 1795,
+   "creation": "2026-10-07",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    17,
+    16,
+    10,
+    7,
+    9
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 964,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:36:27+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "amora-joias.com",
+  "produit": "Para a Minha Esposa – Colar de Coração Personalizado com Pedras de Nascimento",
+  "fiche": "https://amora-joias.com/products/para-a-minha-esposa-colar-de-coracao-personalizado-com-pedras-de-nascimento",
+  "prix": 29.95,
+  "devise": "EUR",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h36) p1",
+  "tt": {
+   "ads": 23,
+   "fiches": 10,
+   "creation": "2026-09-18",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    8,
+    12,
+    16
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 965,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:36:27+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "dennisluxejewellery.com",
+  "produit": "The Alwan Bracelet",
+  "fiche": "https://dennisluxejewellery.com/products/the-alwan-bracelet",
+  "prix": 3000,
+  "devise": "AED",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h36) p1",
+  "tt": {
+   "ads": 13,
+   "fiches": 139,
+   "creation": "2026-09-05",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    5,
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 966,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:36:27+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mitzimo.com",
+  "produit": "Hediye kutusu",
+  "fiche": "https://mitzimo.com/products/hediye-kutusu",
+  "prix": 0,
+  "devise": "TRY",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h36) p1",
+  "tt": {
+   "ads": 25,
+   "fiches": 7,
+   "creation": "2026-08-24",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    21,
+    9,
+    12,
+    21,
+    30
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 967,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:36:27+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "darrelsartesanal.com",
+  "produit": "Ramita con Buganvilla",
+  "fiche": "https://darrelsartesanal.com/products/anillo-ramita-con-buganvilla",
+  "prix": 19.95,
+  "devise": "EUR",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h36) p1",
+  "tt": {
+   "ads": 18,
+   "fiches": 112,
+   "creation": "2026-10-07",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    6,
+    5,
+    10,
+    16
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 968,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:36:27+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "merryseasonwear.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h36) p1",
+  "tt": {
+   "ads": 25,
+   "fiches": null,
+   "creation": "2026-09-29",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    21,
+    6,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 969,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:36:27+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "blessedsau.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "SAR",
+  "niche": "Gifts & Events",
+  "passe": "C32 resserrer Cadeaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h36) p1",
+  "tt": {
+   "ads": 26,
+   "fiches": 2,
+   "creation": "2026-10-12",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    16,
+    16,
+    22
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 970,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:36:27+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
