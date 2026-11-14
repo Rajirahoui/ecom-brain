@@ -39,12 +39,7 @@
       <span style="{{ tuile }}">
         <span style="{{ vignette }}">
           <span style="{{ pastille }}">Offert</span>
-          <svg width="78" height="78" viewBox="0 0 80 80" aria-hidden="true">
-            <rect x="9" y="24" width="62" height="38" rx="7" fill="#3D6A8E"></rect>
-            <rect x="9" y="34" width="62" height="7" fill="#273444" opacity=".45"></rect>
-            <rect x="16" y="48" width="22" height="4" rx="2" fill="#FBF8F2" opacity=".8"></rect>
-            <circle cx="59" cy="52" r="6" fill="#FBF8F2" opacity=".9"></circle>
-          </svg>
+          <img src="{{ 'cl-cadeau-bon.jpg' | asset_url }}" alt="" width="400" height="400" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: cover; display: block">
         </span>
         <span style="{{ nom }}">Un bon de 5 €</span>
         <span style="{{ valeur }}"><s>5,00 €</s></span>
@@ -53,12 +48,7 @@
       <span style="{{ tuile }}">
         <span style="{{ vignette }}">
           <span style="{{ pastille }}">Offert</span>
-          <svg width="78" height="78" viewBox="0 0 80 80" aria-hidden="true">
-            <path d="M12 30l28-12 28 12-28 12z" fill="#EADBC6"></path>
-            <path d="M12 30v26l28 12V42z" fill="#D9C4A9"></path>
-            <path d="M68 30v26L40 68V42z" fill="#C9B193"></path>
-            <rect x="36" y="22" width="8" height="26" fill="#CFE3F2" opacity=".85"></rect>
-          </svg>
+          <img src="{{ 'cl-cadeau-colis.jpg' | asset_url }}" alt="" width="400" height="400" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: cover; display: block">
         </span>
         <span style="{{ nom }}">Livraison offerte</span>
         {%- if settings.delai_livraison != blank -%}<span style="{{ valeur }}">{{ settings.delai_livraison | escape }}</span>{%- endif -%}
