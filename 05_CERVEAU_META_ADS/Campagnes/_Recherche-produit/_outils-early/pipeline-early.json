@@ -66193,5 +66193,53 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T03:03:34+01:00",
   "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "santevelle.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "EUR",
+  "niche": "sans niche",
+  "passe": "site : SANS niche 11-30 fiches ≥ 60 ads (créées depuis le 15/08, tri newest, page 1)",
+  "tt": {
+   "ads": 72,
+   "fiches": 26,
+   "creation": "2026-11-06",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    52
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T03:08:21+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "FR, 72 ads TT, 26 fiches, pas de best-seller dans TT : nature à préciser (santé ?)"
+ },
+ {
+  "domaine": "tryfigandcoffee.com",
+  "produit": "Vacuum Attachment",
+  "fiche": "https://tryfigandcoffee.com/products/dryer-vent-vacuum-attachment-lint-brush",
+  "prix": 16.99,
+  "devise": "USD",
+  "niche": "sans niche",
+  "passe": "site : SANS niche 11-30 fiches ≥ 60 ads (créées depuis le 15/08, tri newest, page 1)",
+  "tt": {
+   "ads": 858,
+   "fiches": 26,
+   "creation": "2026-11-04",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    776
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T03:08:21+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "858 ads TT actives en 1 semaine (boutique du 04/11), 26 fiches : généraliste probable ; best-seller « Vacuum Attachment » 16,99 $ ; voir vers quel produit vont les pubs"
  }
 ]
