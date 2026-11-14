@@ -112157,9 +112157,22 @@
   },
   "priorite": "coachs",
   "rang": -8793,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T20:46:47+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 128,
+   "lues": 110,
+   "plus_ancienne": "2026-10-29",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T23:24+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=tryestherformula.com"
+  },
+  "revoir_le": "2026-11-29",
+  "note_meta": "bandes glutathion éclaircissantes, depuis le 29/10"
  },
  {
   "domaine": "zlavydna.com",
@@ -112193,14 +112206,26 @@
   },
   "priorite": "coachs",
   "rang": -8792,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T20:46:47+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 111,
+   "lues": 60,
+   "plus_ancienne": "2026-10-06",
+   "plus_1_mois": 2,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T23:24+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=zlavydna.com"
+  },
+  "note_meta": "généraliste (SK)"
  },
  {
   "domaine": "siennapatterson.com",
-  "produit": "Nienke™ Premium Minimalist Shoulder Bag - Everyday Luxury",
-  "fiche": "https://siennapatterson.com/products/nienke-premium-minimalist-shoulder-bag-everyday-luxury-ov",
+  "produit": "Mode femme — pull Maren à col boutonné (+ autres modèles)",
+  "fiche": "https://siennapatterson.com/",
   "prix": 59.95,
   "devise": "USD",
   "niche": "toutes",
@@ -112229,9 +112254,22 @@
   },
   "priorite": "coachs",
   "rang": -8791,
-  "statut": "a-valider",
+  "statut": "valide",
   "ajoute_le": "2026-11-14T20:51:22+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 290,
+   "lues": 80,
+   "plus_ancienne": "2026-08-24",
+   "plus_1_mois": 10,
+   "plus_3_mois": 0,
+   "liens": "40× maren-button-neck | 12× sandra-collared | …",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T23:24+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=siennapatterson.com"
+  },
+  "note_meta": "✅ VALIDÉ 14/11 23h25 (boutique) : 290 actives, 0 inactive, 1re pub 24/08, 10/80 de plus d un mois, vers les fiches. Mode femme (pull « Maren » à col boutonné en tête). ⚠️ marque mode multi-produits.",
+  "valide_le": "2026-11-14"
  },
  {
   "domaine": "getvantagemen.com",
@@ -112259,13 +112297,25 @@
   },
   "priorite": "coachs",
   "rang": -8790,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T20:51:22+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 44,
+   "lues": 44,
+   "plus_ancienne": "2026-11-13",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T23:24+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=getvantagemen.com"
+  },
+  "note_meta": "pubs vers l accueil, depuis le 13/11"
  },
  {
   "domaine": "chillbelt.com.tr",
-  "produit": "ChillBelt™ Premium Tokasız Kemer",
+  "produit": "Ceinture élastique sans boucle (ChillBelt)",
   "fiche": "https://chillbelt.com.tr/products/premium-tokasiz-kemer",
   "prix": 499,
   "devise": "TRY",
@@ -112291,9 +112341,22 @@
   },
   "priorite": "coachs",
   "rang": -8789,
-  "statut": "a-valider",
+  "statut": "valide",
   "ajoute_le": "2026-11-14T20:51:22+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 122,
+   "lues": 106,
+   "plus_ancienne": "2026-09-19",
+   "plus_1_mois": 63,
+   "plus_3_mois": 0,
+   "liens": "106× premium-tokasiz-kemer",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T23:24+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=chillbelt.com.tr"
+  },
+  "note_meta": "✅ VALIDÉ 14/11 23h25 (boutique) : 122 actives, 0 inactive, 1re pub 19/09, 63/106 de plus d un mois, vers la fiche. Ceinture élastique sans boucle (TR).",
+  "valide_le": "2026-11-14"
  },
  {
   "domaine": "kr1cud-u0.myshopify.com",
@@ -131868,6 +131931,770 @@
   "rang": 1839,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:19:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "voc.shop",
+  "produit": "Shell Tellus S2 VX 68",
+  "fiche": "https://voc.shop/products/tellus-s2-vx-68",
+  "prix": 90.2,
+  "devise": "EUR",
+  "niche": "Automotive",
+  "passe": "C34 resserrer Auto × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h23) p2",
+  "tt": {
+   "ads": 10,
+   "fiches": 39,
+   "creation": "2026-10-07",
+   "w1": "2026-10-19",
+   "visites": 1358,
+   "courbe": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    5,
+    7,
+    10,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1840,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:24:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "arlibikes.nl",
+  "produit": "ARLI Family Cargo",
+  "fiche": "https://arlibikes.nl/products/arli-family-cargo",
+  "prix": 3650,
+  "devise": "EUR",
+  "niche": "Automotive",
+  "passe": "C34 resserrer Auto × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h23) p2",
+  "tt": {
+   "ads": 16,
+   "fiches": 7,
+   "creation": "2026-08-17",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    37,
+    23,
+    23,
+    17,
+    15,
+    16
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1841,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:24:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "scuffrestore.com",
+  "produit": "El truco de 60 segundos para disimular los arañazos de tu coche",
+  "fiche": "https://scuffrestore.com/products/el-truco-de-60-segundos-para-disimular",
+  "prix": 39.99,
+  "devise": "EUR",
+  "niche": "Automotive",
+  "passe": "C34 resserrer Auto × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h23) p2",
+  "tt": {
+   "ads": 17,
+   "fiches": 1,
+   "creation": "2026-09-30",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    6,
+    3,
+    0,
+    20,
+    17
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1842,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:24:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nuvolia.it",
+  "produit": "Cuscino in Gel Nuvolia",
+  "fiche": "https://nuvolia.it/products/cuscino-in-gel-a-nido-dape-nuvolia-set-1-1",
+  "prix": 39.9,
+  "devise": "EUR",
+  "niche": "Automotive",
+  "passe": "C34 resserrer Auto × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h23) p2",
+  "tt": {
+   "ads": 17,
+   "fiches": 4,
+   "creation": "2026-08-21",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    2,
+    1,
+    11,
+    18,
+    26,
+    28,
+    24,
+    12,
+    5,
+    15,
+    13,
+    19
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1843,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:24:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "inhibitebb.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Automotive",
+  "passe": "C34 resserrer Auto × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h23) p2",
+  "tt": {
+   "ads": 22,
+   "fiches": null,
+   "creation": "2026-10-19",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    6,
+    18
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1844,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:24:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "flowerscents.cl",
+  "produit": "Sachet Perfumado 12g",
+  "fiche": "https://flowerscents.cl/products/sachet-perfumado-12g",
+  "prix": 4990,
+  "devise": "CLP",
+  "niche": "Automotive",
+  "passe": "C34 resserrer Auto × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h23) p2",
+  "tt": {
+   "ads": 11,
+   "fiches": 23,
+   "creation": "2026-08-20",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    11,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1845,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:24:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "get-rainova.com",
+  "produit": "ClearShield™ — All-in-One Windshield Treatment",
+  "fiche": "https://get-rainova.com/products/clearshield-all-in-one-windshield-treatment",
+  "prix": 59.9,
+  "devise": "USD",
+  "niche": "Automotive",
+  "passe": "C34 resserrer Auto × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h23) p2",
+  "tt": {
+   "ads": 24,
+   "fiches": 4,
+   "creation": "2026-09-18",
+   "w1": "2026-09-28",
+   "visites": 212,
+   "courbe": [
+    39,
+    40,
+    81,
+    155,
+    46,
+    1,
+    24
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1846,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:24:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "cushyair.com",
+  "produit": "Free shipping",
+  "fiche": "https://cushyair.com/products/free-shipping",
+  "prix": 0,
+  "devise": "USD",
+  "niche": "Automotive",
+  "passe": "C34 resserrer Auto × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h23) p2",
+  "tt": {
+   "ads": 22,
+   "fiches": 9,
+   "creation": "2026-08-19",
+   "w1": "2026-08-24",
+   "visites": 10129,
+   "courbe": [
+    1,
+    5,
+    11,
+    16,
+    20,
+    42,
+    71,
+    59,
+    47,
+    40,
+    39,
+    30,
+    29
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1847,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:24:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "4kk1h5-aj.myshopify.com",
+  "produit": "PELADOR CON MANGO DE MADERA",
+  "fiche": "https://4kk1h5-aj.myshopify.com/products/combo-pelador-con-mango-de-madera-x2-und-copia",
+  "prix": 79900,
+  "devise": "COP",
+  "niche": "Automotive",
+  "passe": "C34 resserrer Auto × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h23) p2",
+  "tt": {
+   "ads": 10,
+   "fiches": 9,
+   "creation": "2026-08-25",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    4,
+    6,
+    5,
+    8
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1848,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:24:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "sekizsaat.com.tr",
+  "produit": "Petek Jel Oturma Minderi, Ağrılarınız ve Tutulmalarınız için..",
+  "fiche": "https://sekizsaat.com.tr/products/sekiz-saat-petek-jel-oturma-minderi",
+  "prix": 1499,
+  "devise": "TRY",
+  "niche": "Automotive",
+  "passe": "C34 resserrer Auto × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h23) p2",
+  "tt": {
+   "ads": 29,
+   "fiches": 1,
+   "creation": "2026-09-17",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    6,
+    10,
+    13,
+    15,
+    18,
+    25,
+    27,
+    29,
+    29
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1849,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:24:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "altochem.industries",
+  "produit": "MATRIX",
+  "fiche": "https://altochem.industries/products/matrix",
+  "prix": 140,
+  "devise": "MAD",
+  "niche": "Automotive",
+  "passe": "C34 resserrer Auto × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h23) p2",
+  "tt": {
+   "ads": 10,
+   "fiches": 6,
+   "creation": "2026-10-24",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    5,
+    6,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1850,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:24:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "dsypfc-wx.myshopify.com",
+  "produit": "Solar Outdoor Motion Sensor Alarm Dog Barking Gunshot Sound 130dB",
+  "fiche": "https://dsypfc-wx.myshopify.com/products/solar-outdoor-motion-sensor-alarm-dog-barking-gunshot-sound-130db",
+  "prix": 5500,
+  "devise": "KES",
+  "niche": "Automotive",
+  "passe": "C34 resserrer Auto × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h23) p2",
+  "tt": {
+   "ads": 10,
+   "fiches": 60,
+   "creation": "2026-10-28",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    12,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1851,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:24:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "fullshop-argentina-store.myshopify.com",
+  "produit": "Pack de 2 Filtros Purificadores para Canilla de Cocina · Giro 360°",
+  "fiche": "https://fullshop-argentina-store.myshopify.com/products/filtro",
+  "prix": 29999,
+  "devise": "ARS",
+  "niche": "Automotive",
+  "passe": "C34 resserrer Auto × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h23) p2",
+  "tt": {
+   "ads": 29,
+   "fiches": 13,
+   "creation": "2026-10-15",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    4,
+    13,
+    19
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1852,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:24:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tryotin.store",
+  "produit": "OTIN™ RV Appliance Voltage Protector",
+  "fiche": "https://tryotin.store/products/otin%E2%84%A2-rv-appliance-voltage-protector",
+  "prix": 98.99,
+  "devise": "USD",
+  "niche": "Automotive",
+  "passe": "C34 resserrer Auto × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h23) p2",
+  "tt": {
+   "ads": 14,
+   "fiches": 1,
+   "creation": "2026-10-31",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    9,
+    14,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1853,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:24:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "naturalmarketjs.myshopify.com",
+  "produit": "Tablero Led",
+  "fiche": "https://naturalmarketjs.myshopify.com/products/tablero-led",
+  "prix": 69900,
+  "devise": "COP",
+  "niche": "Automotive",
+  "passe": "C34 resserrer Auto × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h23) p2",
+  "tt": {
+   "ads": 25,
+   "fiches": 12,
+   "creation": "2026-09-07",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    4,
+    7,
+    11,
+    13,
+    17,
+    17,
+    18,
+    26
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1854,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:24:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "boldtcrc.com.au",
+  "produit": "Boat Trailer Cross Member - Supa Rolla 50x50 1365mm",
+  "fiche": "https://boldtcrc.com.au/products/boat-trailer-cross-member-supa-rolla-50x50-1365mm",
+  "prix": 270,
+  "devise": "AUD",
+  "niche": "Automotive",
+  "passe": "C34 resserrer Auto × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h23) p2",
+  "tt": {
+   "ads": 16,
+   "fiches": 25,
+   "creation": "2026-10-08",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    12,
+    15
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1855,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:24:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "abrito.ca",
+  "produit": "Abri d'auto double",
+  "fiche": "https://abrito.ca/products/abri-dauto-double",
+  "prix": 1055,
+  "devise": "CAD",
+  "niche": "Automotive",
+  "passe": "C34 resserrer Auto × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h23) p2",
+  "tt": {
+   "ads": 15,
+   "fiches": 9,
+   "creation": "2026-10-05",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    7,
+    14,
+    15
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1856,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:24:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "painfreeride.com",
+  "produit": "RIDEFLAT™ MOTORCYCLE EARBUDS",
+  "fiche": "https://painfreeride.com/products/motoflat-pods",
+  "prix": 64.99,
+  "devise": "USD",
+  "niche": "Automotive",
+  "passe": "C34 resserrer Auto × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h23) p2",
+  "tt": {
+   "ads": 24,
+   "fiches": 3,
+   "creation": "2026-08-28",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    11,
+    13,
+    22,
+    26,
+    20,
+    23,
+    24
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1857,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:24:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "cdlplaybook.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "USD",
+  "niche": "Automotive",
+  "passe": "C34 resserrer Auto × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h23) p2",
+  "tt": {
+   "ads": 16,
+   "fiches": 6,
+   "creation": "2026-10-27",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    8,
+    15
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1858,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:24:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "sisakvilag.hu",
+  "produit": "Uvex Race 7 Bike Sunbee Black Matt",
+  "fiche": "https://sisakvilag.hu/products/uvex",
+  "prix": 14990,
+  "devise": "HUF",
+  "niche": "Automotive",
+  "passe": "C34 resserrer Auto × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h23) p2",
+  "tt": {
+   "ads": 10,
+   "fiches": 48,
+   "creation": "2026-09-29",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    4,
+    5,
+    4,
+    5,
+    8,
+    9
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1859,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:24:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "soma-eg.myshopify.com",
+  "produit": "Blue Helmet Keychain — The Gift That Ends Up on Their Keys",
+  "fiche": "https://soma-eg.myshopify.com/products/helmet-keychain",
+  "prix": 350,
+  "devise": "EGP",
+  "niche": "Automotive",
+  "passe": "C34 resserrer Auto × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h23) p2",
+  "tt": {
+   "ads": 15,
+   "fiches": 2,
+   "creation": "2026-08-24",
+   "w1": "2026-08-24",
+   "visites": 0,
+   "courbe": [
+    4,
+    0,
+    0,
+    0,
+    5,
+    12,
+    3,
+    3,
+    5,
+    7,
+    7,
+    14
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1860,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:24:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kavilora.com",
+  "produit": "2-in-1 Car Rearview Mirror Rain Guard & Blind Spot Mirror",
+  "fiche": "https://kavilora.com/products/2-in-1-car-rearview-mirror-rain-guard-blind-spot-mirror",
+  "prix": 18.99,
+  "devise": "USD",
+  "niche": "Automotive",
+  "passe": "C34 resserrer Auto × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h23) p2",
+  "tt": {
+   "ads": 19,
+   "fiches": 38,
+   "creation": "2026-09-05",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    2,
+    4,
+    3,
+    2,
+    3,
+    5,
+    7,
+    7,
+    9
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1861,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:24:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "feimuko.online",
+  "produit": "مقص كهربائي",
+  "fiche": "https://feimuko.online/products/veaxa-scissors",
+  "prix": 279,
+  "devise": "MAD",
+  "niche": "Automotive",
+  "passe": "C34 resserrer Auto × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h23) p2",
+  "tt": {
+   "ads": 10,
+   "fiches": 6,
+   "creation": "2026-09-11",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    4,
+    1,
+    4,
+    7,
+    3,
+    7,
+    9,
+    5,
+    5,
+    8
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1862,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:24:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "vipautoseatcovers.com",
+  "produit": "Seat Covers - Custom-Fit, Comfort Leather",
+  "fiche": "https://vipautoseatcovers.com/products/custom-fit-comfort-seat-covers",
+  "prix": 289,
+  "devise": "USD",
+  "niche": "Automotive",
+  "passe": "C34 resserrer Auto × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h23) p2",
+  "tt": {
+   "ads": 29,
+   "fiches": 6,
+   "creation": "2026-09-12",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    9,
+    33,
+    70,
+    15,
+    20,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1863,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:24:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "autofixmaster.eu",
+  "produit": "AutoFixMaster – Automotive Technical Library",
+  "fiche": "https://autofixmaster.eu/products/autofixmaster-automotive-technical-library",
+  "prix": 27,
+  "devise": "EUR",
+  "niche": "Automotive",
+  "passe": "C34 resserrer Auto × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h23) p2",
+  "tt": {
+   "ads": 19,
+   "fiches": 2,
+   "creation": "2026-10-25",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    18
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1864,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:24:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "impolutocar.myshopify.com",
+  "produit": "Impoluto · Restaurador de Pintura",
+  "fiche": "https://impolutocar.myshopify.com/products/restaurador-de-pintura-impoluto",
+  "prix": 42990,
+  "devise": "ARS",
+  "niche": "Automotive",
+  "passe": "C34 resserrer Auto × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h23) p2",
+  "tt": {
+   "ads": 22,
+   "fiches": 4,
+   "creation": "2026-10-23",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    24,
+    21,
+    22
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1865,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:24:26+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
