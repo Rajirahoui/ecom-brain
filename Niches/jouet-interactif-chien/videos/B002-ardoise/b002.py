@@ -91,6 +91,9 @@ CONSIGNES_SEGMENT = {
     'P12s3': "He keeps pointing; his finger moves slowly a little further across the board; eyes on the board, mouth closed.",
     'P12s4': "His arm stays stretched out; he turns his head and looks up towards the upper left of the frame.",
     'P12s5': "He pulls his arm back, sits up a little, holds the white marker upright in his right hand and purses his lips, looking forward.",
+    # P20 (omar, 2e contrôle) : sur orig-1074, « Hel » est écrit et la main est encore au mot ; en 1095, « Hello » fini, main au centre.
+    'P20s1': "During this second the hand writes only the first letters of 'Hello' that the last frame shows, from the bottom of the slanted line upwards; the hand stays at the word.",
+    'P20s2': "The hand writes only the remaining letters of 'Hello' up to the end of the word, then moves to the centre of the board.",
 }
 ANCRE = 433                          # enfant de face, bien visible : référence du nouveau visage
 # Tête seule, du haut des cheveux à sous le menton, oreilles comprises, SANS main ni feutre (omar : le cadre plus large
