@@ -1,0 +1,204 @@
+{
+ "url": "https://www.temu.com/fr/2-tabourets-de-bar-avec--et--pieds-en-bois--et-lin-g-601099625198980.html",
+ "goodsId": 601099625198980,
+ "name": "2 tabourets de bar avec dossier et repose-pieds en bois massif et lin",
+ "price": "79,91€",
+ "sold": "150 ventes",
+ "gallery": [
+  "https://img.kwcdn.com/product/fancy/8ae3e0c2-c847-4dd9-8882-08cd6e4386a3.jpg",
+  "https://img.kwcdn.com/product/fancy/9a9c9c65-9d86-4880-a8c2-12277696173b.jpg",
+  "https://img.kwcdn.com/product/fancy/7c7f0292-d741-4aa9-b4e9-04c6a85e0c74.jpg",
+  "https://img.kwcdn.com/product/fancyalgo/toaster-api/toaster-processor-image-cm2in/f6fc04c0-45a2-11ef-ab1c-0a580a661a02.jpg",
+  "https://img.kwcdn.com/product/fancy/9a9c9c65-9d86-4880-a8c2-12277696173b.jpg",
+  "https://img.kwcdn.com/product/fancy/7c7f0292-d741-4aa9-b4e9-04c6a85e0c74.jpg",
+  "https://img.kwcdn.com/product/fmket/576c5c264fe9653c35240e222b892b5b.jpg",
+  "https://img.kwcdn.com/product/fancy/4e651dd9-f340-4540-8233-7caff2921d1d.jpg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Bois",
+    "Bois dur"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Col carré"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Classique"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Espèces d'arbres",
+   "values": [
+    "Bois dur"
+   ],
+   "refPid": 4097,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Type de formation de bois",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 4098,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Propriétés de la batterie",
+   "values": [
+    "Sans batterie"
+   ],
+   "refPid": 2153,
+   "referenceId": 0
+  },
+  {
+   "key": "Assemblé ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 6495,
+   "referenceId": 0
+  },
+  {
+   "key": "Niveau de ressort à gaz",
+   "values": [
+    "Sans tige de levage de gaz"
+   ],
+   "refPid": 7973,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "AN225968"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "Guangdong, China"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "img": "https://img.kwcdn.com/product/fancy/8ae3e0c2-c847-4dd9-8882-08cd6e4386a3.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/7c7f0292-d741-4aa9-b4e9-04c6a85e0c74.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/9a9c9c65-9d86-4880-a8c2-12277696173b.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancyalgo/toaster-api/toaster-processor-image-cm2in/15e4ebda-45a4-11ef-8dd1-0a580a699c58.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/4e651dd9-f340-4540-8233-7caff2921d1d.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/b67fa20a-c9c2-4e79-9c60-200cf8c7d628.jpg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:Gris foncé / Quantité:2",
+   "price": "79,91€",
+   "stock": 35
+  },
+  {
+   "spec": "Couleur:Gris clair / Quantité:2",
+   "price": "79,91€",
+   "stock": 20
+  }
+ ],
+ "review": {
+  "num": 37,
+  "score": 4.5,
+  "boutique_num": 39607,
+  "boutique_score": 4.7
+ },
+ "reviews": [
+  {
+   "score": 5,
+   "texte": "magnifique! La qualité est top, les tabourets sont faciles à monter, robustes et vraiment confortables. Avant de commander, j'avais un peu peur mais je suis ravie.",
+   "nom": "Gr***84",
+   "date": "le 12 août 2026",
+   "variante": "Gris foncé / 2",
+   "photos": [],
+   "goodsId": "601099625198980"
+  },
+  {
+   "score": 5,
+   "texte": "Très beau et confortable. Facile à monter et semble solide.",
+   "nom": "ka***ra",
+   "date": "le 10 juil. 2025",
+   "variante": "Gris foncé / 2",
+   "photos": [],
+   "goodsId": "601099625198980"
+  },
+  {
+   "score": 5,
+   "texte": "Fidèles au visuel, faciles à assembler, stables et très confortables ! Je recommande ces tabourets",
+   "nom": "ol***29",
+   "date": "le 5 août 2024",
+   "variante": "Gris foncé / 2",
+   "photos": [],
+   "goodsId": "601099625198980"
+  },
+  {
+   "score": 5,
+   "texte": "C’est mon deuxième achat, j'ai donc acheté 4 chaises. Elles sont jolies, confortables. Je recommande vivement.",
+   "nom": "su***ce",
+   "date": "le 10 janv. 2025",
+   "variante": "Gris foncé / 2",
+   "photos": [],
+   "goodsId": "601099625198980"
+  }
+ ]
+}
