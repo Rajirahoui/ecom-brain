@@ -818,4 +818,6 @@ Prochaine passe : coach-trendtrack — par le SITE (budget API de Raji presque �
 
 - 14/11 ≈ 20h08 — Heure Meta pleine (50/50), pause jusqu'à ≈ 20h29. **TT C1 départ coachs p4** (boutiques 145-192 du réglage de départ) → en file.
 
+- 14/11 ≈ 20h13 — AE (type, boutiques injoignables, à confirmer) : namestyled.com https://fr.aliexpress.com/item/4000308131285.html · getlemuvia.com https://fr.aliexpress.com/item/1005012708632589.html · heatwell.store https://fr.aliexpress.com/item/1005009638006660.html. **TT C1 p5** → en file.
+
 Prochaine passe : Meta reprend à 16h58 (témoin puis file « coachs » : kurohealth.de, izvorulsanatatii.ro…). TT : C11 niche Électronique, C12 Sports & Plein air, C13 Auto, C14 Beauté, puis Bébé (nicheSubs), puis langues de / es / it / nl, prix du best-seller 30-100, Pépites (weekly-gems) et Top Scaling ; pages 2 de C2, C3, C8 quand les niches seront faites.

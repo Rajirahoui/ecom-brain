@@ -1,0 +1,82 @@
+{
+ "url": "https://www.temu.com/fr/tabouret-de-comptoir-%C3%A9l%C3%A9gant-de-75-cm-velours-blanc-de-luxe-et-cadre-en-m%C3%A9tal-cuivre-si%C3%A8ge-de-style-loft-g-609359404883690.html",
+ "goodsId": 609359404883690,
+ "name": "Tabouret de comptoir élégant de 75 cm, velours blanc de luxe et cadre en métal cuivre, siège de style loft",
+ "price": "180,65€",
+ "sold": 0,
+ "gallery": [
+  "https://img-eu.kwcdn.com/local-goods-img/b1950d6a/30ed2849-09ec-4c89-b6e2-c100afb24e3e.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/4dd54bce/36a6fae7-93f5-4294-b8e6-b900482ba2de.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Métal",
+    "Velours"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 0,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Matériau du cadre",
+   "values": [
+    "Métal"
+   ],
+   "refPid": 186,
+   "referenceId": 0,
+   "enhanceDisplay": 0
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 0
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "14MX18577Q"
+   ],
+   "copyable": 1,
+   "customProperty": 2,
+   "enhanceDisplay": 0
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "Poland"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "text": "Découvrez la parfaite combinaison de confort et de style avec ce tabouret de bar de 75 cm de hauteur, conçu pour compléter vos espaces de vie modernes. La structure en métal fini cuivre distinctive offre une qualité durable et une esthétique sophistiquée évoquant la vie dans un loft. Le siège généreusement rembouré, recouvert d'un tissu blanc velours doux, invite à la relaxation. Avec sa hauteur idéale de 75 cm, ce tabouret est conçu pour s'associer parfaitement aux îlots de cuisine et aux comptoirs de bar de 95 à 105 cm. Les protecteurs de pieds supplémentaires assurent que votre revêtement reste intact. Ce tabouret de bar est un excellent choix pour ajouter une fonctionnalité raffinée et un style chic. Points importants : Tabouret de comptoir haut de qualité de 75 cm avec une construction en métal cuivre raffinée.;Siège circulaire confortable fabriqué avec un rembourrage en velours blanc doux.;Dimension de siège optimisée de 75 cm pour les comptoirs de cuisine de 95 à 105 cm.;Les protecteurs de sol durables empêchent les rayures et les éraflures sur les surfaces.;Esthétique loft moderne qui élève instantanément votre décoration intérieure."
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/8ab0c778/39828698-30bf-494a-9929-8493f5b3beea.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:Blanc / Taille:75cm",
+   "price": "180,65€",
+   "stock": 22
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 51,
+  "boutique_score": 4.2
+ },
+ "reviews": []
+}

@@ -73171,7 +73171,9 @@
    "lu_le": "2026-11-14T15:52+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=namestyled.com"
   },
-  "valide_le": "2026-11-14"
+  "valide_le": "2026-11-14",
+  "ae": "https://fr.aliexpress.com/item/4000308131285.html",
+  "ae_comparaison": "montre gravée au nom (type) ; boutique injoignable, modèle exact à confirmer"
  },
  {
   "domaine": "bellutia.eu",
@@ -74952,7 +74954,9 @@
    "lu_le": "2026-11-14T17:19+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=getlemuvia.com"
   },
-  "valide_le": "2026-11-14"
+  "valide_le": "2026-11-14",
+  "ae": "https://fr.aliexpress.com/item/1005012708632589.html",
+  "ae_comparaison": "culotte gainante post-partum taille haute (type) ; boutique injoignable, à confirmer"
  },
  {
   "domaine": "goldenletters.blog",
@@ -75892,7 +75896,9 @@
    "lu_le": "2026-11-14T18:18+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=heatwell.store"
   },
-  "valide_le": "2026-11-14"
+  "valide_le": "2026-11-14",
+  "ae": "https://fr.aliexpress.com/item/1005009638006660.html",
+  "ae_comparaison": "cagoule polaire capuche + masque (type) ; boutique injoignable, à confirmer"
  },
  {
   "domaine": "shopmilim.com",
@@ -107149,7 +107155,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1089,
+  "rang": -8911,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T20:08:57+01:00",
   "par": "session principale (TT sans agent)"
@@ -107174,7 +107180,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1090,
+  "rang": -8910,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T20:08:57+01:00",
   "par": "session principale (TT sans agent)"
@@ -107208,7 +107214,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1091,
+  "rang": -8909,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T20:08:57+01:00",
   "par": "session principale (TT sans agent)"
@@ -107239,7 +107245,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1092,
+  "rang": -8908,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T20:08:57+01:00",
   "par": "session principale (TT sans agent)"
@@ -107273,7 +107279,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1093,
+  "rang": -8907,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T20:08:57+01:00",
   "par": "session principale (TT sans agent)"
@@ -107298,7 +107304,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1094,
+  "rang": -8906,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T20:08:57+01:00",
   "par": "session principale (TT sans agent)"
@@ -107322,7 +107328,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1095,
+  "rang": -8905,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T20:08:57+01:00",
   "par": "session principale (TT sans agent)"
@@ -107355,7 +107361,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1096,
+  "rang": -8904,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T20:08:57+01:00",
   "par": "session principale (TT sans agent)"
@@ -107381,7 +107387,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1097,
+  "rang": -8903,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T20:08:57+01:00",
   "par": "session principale (TT sans agent)"
@@ -107409,9 +107415,516 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1098,
+  "rang": -8902,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T20:08:57+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "confijourney.uk",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h13) p5",
+  "tt": {
+   "ads": 223,
+   "fiches": null,
+   "creation": "2026-10-15",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    100,
+    148,
+    167,
+    243
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8901,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:13:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "shop.wearhappyproject.com",
+  "produit": "Dear Person Behind Me Sweatshirts",
+  "fiche": "https://shop.wearhappyproject.com/products/v2",
+  "prix": 14.95,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h13) p5",
+  "tt": {
+   "ads": 222,
+   "fiches": 15,
+   "creation": "2026-10-15",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    10,
+    20,
+    41,
+    95,
+    150
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8900,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:13:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "yorkstitchco.com",
+  "produit": "Women's  Every Little Thing Is Gonna Be All Right Hoodie",
+  "fiche": "https://yorkstitchco.com/products/womens-every-little-thing-is-gonna-be-all-right-hoodie-27",
+  "prix": 20.99,
+  "devise": "GBP",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h13) p5",
+  "tt": {
+   "ads": 218,
+   "fiches": 4252,
+   "creation": "2026-09-07",
+   "w1": "2026-09-14",
+   "visites": 4436,
+   "courbe": [
+    69,
+    55,
+    26,
+    113,
+    94,
+    153,
+    225,
+    218,
+    250
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8899,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:13:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "stabilform.com",
+  "produit": "Stabilform Çelik Yaylı Dizlik",
+  "fiche": "https://stabilform.com/products/celik-yayli-dizlik",
+  "prix": 1199,
+  "devise": "TRY",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h13) p5",
+  "tt": {
+   "ads": 217,
+   "fiches": 1,
+   "creation": "2026-10-23",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    96,
+    142,
+    194
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8898,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:13:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "hyggefoot.com",
+  "produit": "Shipping Protection",
+  "fiche": "https://hyggefoot.com/products/shipping-protection",
+  "prix": 2.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h13) p5",
+  "tt": {
+   "ads": 216,
+   "fiches": 8,
+   "creation": "2026-08-29",
+   "w1": "2026-08-31",
+   "visites": 1999,
+   "courbe": [
+    46,
+    52,
+    80,
+    159,
+    206,
+    230,
+    274,
+    294,
+    219,
+    215,
+    212
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8897,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:13:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "magnetic-skin.com",
+  "produit": "Ruby 540 Pheromone Body Butter",
+  "fiche": "https://magnetic-skin.com/products/ruby-540",
+  "prix": 29,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h13) p5",
+  "tt": {
+   "ads": 216,
+   "fiches": 8,
+   "creation": "2026-10-12",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    80,
+    50,
+    79,
+    159
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8896,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:13:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "vital-women.com",
+  "produit": "Alua Clear™ Collagen Protein",
+  "fiche": "https://vital-women.com/products/sub",
+  "prix": 48,
+  "devise": "GBP",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h13) p5",
+  "tt": {
+   "ads": 215,
+   "fiches": 4,
+   "creation": "2026-09-01",
+   "w1": "2026-09-07",
+   "visites": 13410,
+   "courbe": [
+    4,
+    25,
+    55,
+    71,
+    108,
+    142,
+    179,
+    233,
+    255,
+    221
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8895,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:13:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "try-cevora.shop",
+  "produit": "Cevora — 24 měsíců zrající česnekový extrakt s CoQ10 a vitamínem K2",
+  "fiche": "https://try-cevora.shop/products/cevora",
+  "prix": 999,
+  "devise": "CZK",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h13) p5",
+  "tt": {
+   "ads": 210,
+   "fiches": 1,
+   "creation": "2026-10-21",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    6,
+    31,
+    104,
+    185
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8894,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:13:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "scandicollection.se",
+  "produit": "Eyebrow Trimmer – 2-in-1",
+  "fiche": "https://scandicollection.se/products/asd",
+  "prix": 399,
+  "devise": "SEK",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h13) p5",
+  "tt": {
+   "ads": 208,
+   "fiches": 20,
+   "creation": "2026-08-16",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    12,
+    3,
+    14,
+    21,
+    11,
+    1,
+    56,
+    109,
+    118,
+    193
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8893,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:13:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "limphoriaa.myshopify.com",
+  "produit": "Lymphoria® – Gotas de Apoio Linfático",
+  "fiche": "https://limphoriaa.myshopify.com/products/lymphoria%C2%AE-gotas-de-apoio-linfatico",
+  "prix": 29.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h13) p5",
+  "tt": {
+   "ads": 204,
+   "fiches": 6,
+   "creation": "2026-10-12",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    23,
+    17,
+    0,
+    81,
+    202
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8892,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:13:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "adamstimeline.com",
+  "produit": "Adam's Timeline",
+  "fiche": "https://adamstimeline.com/products/adams-timeline",
+  "prix": 39.95,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h13) p5",
+  "tt": {
+   "ads": 202,
+   "fiches": 4,
+   "creation": "2026-09-14",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    76,
+    200,
+    219,
+    89,
+    78,
+    180
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8891,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:13:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tryrosalica.com",
+  "produit": "Rosalica™ Lymphatic Drainage Drops",
+  "fiche": "https://tryrosalica.com/products/rosalica%E2%84%A2-lymphatic-drainage-drops",
+  "prix": 60,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h13) p5",
+  "tt": {
+   "ads": 202,
+   "fiches": 40,
+   "creation": "2026-09-06",
+   "w1": "2026-09-07",
+   "visites": 8197,
+   "courbe": [
+    15,
+    10,
+    97,
+    261,
+    273,
+    338,
+    303,
+    209,
+    157,
+    192
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8890,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:13:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "us.snoothe.com",
+  "produit": "360° Sculpt Brief™ Postpartum",
+  "fiche": "https://us.snoothe.com/products/360-support-brief-snoothe",
+  "prix": 34.9,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h13) p5",
+  "tt": {
+   "ads": 201,
+   "fiches": 14,
+   "creation": "2026-09-09",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    13,
+    40,
+    76,
+    191,
+    211,
+    279,
+    281,
+    73,
+    106,
+    157
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8889,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:13:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "aevyn.us",
+  "produit": "The Arm Protection Guide: 12 Daily Habits for Fragile, Easily Marked Skin (e-book)",
+  "fiche": "https://aevyn.us/products/the-arm-protection-guide-12-daily-habits-for-fragile-easily-marked-skin-e-book",
+  "prix": 0,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h13) p5",
+  "tt": {
+   "ads": 200,
+   "fiches": 1,
+   "creation": "2026-10-18",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    27,
+    81,
+    182
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8888,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:13:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "try-bold.com",
+  "produit": "מארז BOLD למראה שיער מלא. יותר שיער. יותר ביטחון.",
+  "fiche": "https://try-bold.com/products/bold-kit",
+  "prix": 219,
+  "devise": "ILS",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h13) p5",
+  "tt": {
+   "ads": 198,
+   "fiches": 2,
+   "creation": "2026-09-06",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    13,
+    33,
+    60,
+    78,
+    99,
+    134,
+    135,
+    131,
+    111,
+    63
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8887,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:13:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "pers-kraft.com",
+  "produit": "Kraft™ Kontrolltrener",
+  "fiche": "https://pers-kraft.com/products/kraft-kontrolltrener",
+  "prix": 969,
+  "devise": "NOK",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h13) p5",
+  "tt": {
+   "ads": 197,
+   "fiches": 5,
+   "creation": "2026-10-06",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    30,
+    54,
+    69,
+    135,
+    162,
+    187
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8886,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:13:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "seyunskin.com",
+  "produit": "Niacinamide Bar & Complete Routine",
+  "fiche": "https://seyunskin.com/products/seyun-complete-routine",
+  "prix": 29.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 20h13) p5",
+  "tt": {
+   "ads": 196,
+   "fiches": 31,
+   "creation": "2026-09-16",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    26,
+    98,
+    151,
+    253,
+    223,
+    227
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -8885,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:13:49+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
