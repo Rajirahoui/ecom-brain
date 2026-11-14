@@ -1,34 +1,37 @@
-# Bar Stool Set Of 2, Modern Imitation Faux Leather Bar Stool, 360° Swivel Bar Stool With Footrest, Load Capacity 150 Kg, Brown Black
+# Ensemble de 2 tabourets de bar, tabouret de bar moderne en imitation cuir synthétique, tabouret de bar pivotant à 360° avec repose-pieds, capacité de charge 150 kg, marron noir
 
-- **Plateforme** : temu
-- **ID produit** : 601102599222829
-- **Prix affiché** : 119,38€
-- **Vendeur** : —
-- **Vendus** : 210
-- **Images** : 13 galerie · 2 variantes · 0 description
-- **Source** : https://www.temu.com/fr-en/bar-stool-set-of-2-modern-imitation-faux-leather-bar-stool-360-swivel-bar-stool-with-footrest-load-capacity-150-kg--g-601102599222829.html
-- **Récupéré le** : 2026-11-12
+- URL : https://www.temu.com/fr/ensemble-de-2-tabourets-de-bar-tabouret-de-bar-moderne-en-imitation-cuir-synth%C3%A9tique-tabouret-de-bar-pivotant-%C3%A0-360-avec--pieds--de-charge-150-kg-marron-noir-g-601102599222829.html
+- Prix : 119,38€
+- Ventes : 210 ventes
 
 ## Spécifications
 
-- **Material** : Faux leather
-- **Item Shape** : Other
-- **Style** : Modern
-- **Power Supply** : Use Without Electricity
-- **Contain Wooden Materials** : No
-- **Brand** : RIKNUXI
-- **Battery Properties** : Without Battery
-- **Assembled or not** : Yes
-- **Gas Spring Level** : Without Lifting Gas Rod
-- **Item ID** : BH5604639
-- **Origin** : Zhejiang, China
-
+- Matériau : Faux cuir
+- Forme : Autre
+- Style : Moderne
+- Mode d'alimentation : Utilisation sans électricité
+- Contenir des matériaux en bois ou non : Non
+- Marque : RIKNUXI
+- Propriétés de la batterie : Sans batterie
+- Assemblé ou non : Oui
+- Niveau de ressort à gaz : Sans tige de levage de gaz
+- Référence : BH5604639
+- Origine : Zhejiang, China
 
 ## Variantes
 
-- Color: Brown — 119,38€
-- Color: Black — 119,38€
+- Couleur:【Brun】 — 119,38€ (stock 17)
+- Couleur:Noir — 119,38€ (stock 25)
+
+## Textes de la description
 
 
-> Specs relevées sur la fiche fournisseur. À vérifier avant toute reprise dans une fiche produit :
-> on exige une description vraie (état, matière, origine, dimensions réelles).
+## Avis clients — 43 récupérés sur 43, 8 photos : voir avis.md
+
+- 5★ ne***ss (le 15 avr. 2026, 【Brun】) : « Très bonne qualité, très bien emballé, très confortable, robuste, et beau design ! »
+- 5★ 68***35 (le 11 avr. 2026, Noir) : « Super contente. Très jolie et confortable »
+- 5★ of***88 (le 5 juin 2026, 【Brun】) : « Très beaux tabourets. A voir dans la durée. Mais très bon rapport qualité prix. Je recommande. Livraison relativement rapide au vue de la taille du carton. »
+- 5★ tr***rc (le 8 mai 2026, 【Brun】) : « parfait
+co forme a la description » [1 photo(s)]
+
+Photos : 8 en galerie, 5 dans la description (dossier detail/).
