@@ -1,14 +1,14 @@
 ---
 type: fiche-produit
 niche: "Tabouret de bar"
-produit: "Tabouret de bar industriel en métal noir, empilable, 76 cm — lot de 4"
+produit: "Tabouret de bar empilable en métal noir, style industriel, 76 cm, lot de 4"
 fournisseur: "Temu 603976200220155"
 carrousel: "assets/carrousels/tabouret-metal-noir-empilable-76-cm-lot-4-v1/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-metal-noir-empilable-76-cm-lot-4.json"
 ---
 
-# Fiche produit — Tabouret de bar industriel en métal noir, empilable, 76 cm — lot de 4
+# Fiche produit — Tabouret de bar empilable en métal noir, style industriel, 76 cm, lot de 4
 
 > Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-metal-noir-empilable-76-cm-lot-4.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
 > Chiffres = fournisseur (`refs/temu-603976200220155/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
@@ -17,8 +17,8 @@ source_donnees: "tabouret-metal-noir-empilable-76-cm-lot-4.json"
 
 | Champ | Valeur |
 |---|---|
-| Titre (H1) | Tabouret de bar industriel en métal noir, empilable, 76 cm — lot de 4 |
-| Titre SEO (52 car.) | Tabouret de bar métal noir empilable 76 cm, lot de 4 |
+| Titre (H1) | Tabouret de bar empilable en métal noir, style industriel, 76 cm, lot de 4 |
+| Titre SEO (52 car.) | Tabouret de bar empilable métal noir 76 cm, lot de 4 |
 | Meta description (156 car.) | Lot de 4 tabourets de bar industriels en métal noir, empilables : assise carrée de 31 cm à 76 cm du sol, renfort en X, repose-pieds et patins antidérapants. |
 | URL | `/products/tabouret-de-bar-metal-noir-empilable-76-cm-lot-de-4` |
 | Collections (tags) | tabouret-de-bar-industriel, tabouret-de-bar-metal, tabouret-de-bar-noir, tabouret-de-bar-sans-dossier, tabouret-de-bar-vintage, tabouret-de-bar-professionnel, tabouret-de-bar-cuisine, chaise-de-bar, chaise-de-bar-noire, chaise-de-bar-cuisine |

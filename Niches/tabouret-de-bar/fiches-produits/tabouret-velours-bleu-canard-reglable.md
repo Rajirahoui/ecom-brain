@@ -1,14 +1,14 @@
 ---
 type: fiche-produit
 niche: "Tabouret de bar"
-produit: "Tabouret de bar réglable en velours bleu canard, pied noir — lot de 2"
+produit: "Tabouret de bar bleu canard velours, réglable, pied noir, lot de 2"
 fournisseur: "Temu 609508654999146"
 carrousel: "assets/carrousels/tabouret-velours-bleu-canard-reglable-v1/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-velours-bleu-canard-reglable.json"
 ---
 
-# Fiche produit — Tabouret de bar réglable en velours bleu canard, pied noir — lot de 2
+# Fiche produit — Tabouret de bar bleu canard velours, réglable, pied noir, lot de 2
 
 > Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-velours-bleu-canard-reglable.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
 > Chiffres = fournisseur (`refs/temu-609508654999146/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
@@ -17,7 +17,7 @@ source_donnees: "tabouret-velours-bleu-canard-reglable.json"
 
 | Champ | Valeur |
 |---|---|
-| Titre (H1) | Tabouret de bar réglable en velours bleu canard, pied noir — lot de 2 |
+| Titre (H1) | Tabouret de bar bleu canard velours, réglable, pied noir, lot de 2 |
 | Titre SEO (54 car.) | Tabouret de bar bleu canard velours réglable, lot de 2 |
 | Meta description (151 car.) | Lot de 2 tabourets de bar en velours bleu canard : dossier arrondi à surpiqûres verticales, vérin à gaz de 60 à 82 cm, repose-pieds et pied rond noirs. |
 | URL | `/products/tabouret-de-bar-velours-bleu-canard-reglable-lot-de-2` |

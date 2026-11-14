@@ -1,14 +1,14 @@
 ---
 type: fiche-produit
 niche: "Tabouret de bar"
-produit: "Tabouret de bar transparent, pieds en métal noir, 65 cm — lot de 2"
+produit: "Tabouret de bar transparent, pieds en métal noir, 65 cm, lot de 2"
 fournisseur: "Temu 609855205152024"
 carrousel: "assets/carrousels/tabouret-transparent-pieds-noirs-65-cm-v1/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-transparent-pieds-noirs-65-cm.json"
 ---
 
-# Fiche produit — Tabouret de bar transparent, pieds en métal noir, 65 cm — lot de 2
+# Fiche produit — Tabouret de bar transparent, pieds en métal noir, 65 cm, lot de 2
 
 > Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-transparent-pieds-noirs-65-cm.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
 > Chiffres = fournisseur (`refs/temu-609855205152024/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
@@ -17,7 +17,7 @@ source_donnees: "tabouret-transparent-pieds-noirs-65-cm.json"
 
 | Champ | Valeur |
 |---|---|
-| Titre (H1) | Tabouret de bar transparent, pieds en métal noir, 65 cm — lot de 2 |
+| Titre (H1) | Tabouret de bar transparent, pieds en métal noir, 65 cm, lot de 2 |
 | Titre SEO (55 car.) | Tabouret de bar transparent pieds noirs 65 cm, lot de 2 |
 | Meta description (144 car.) | Lot de 2 tabourets de bar transparents : coque en plastique transparent avec dossier, pieds et cadre repose-pieds en métal noir, assise à 65 cm. |
 | URL | `/products/tabouret-de-bar-transparent-pieds-noirs-65-cm-lot-de-2` |

@@ -1,14 +1,14 @@
 ---
 type: fiche-produit
 niche: "Tabouret de bar"
-produit: "Tabouret de bar pliant noir, 80 cm, intérieur et extérieur — lot de 2"
+produit: "Tabouret de bar pliant noir, 80 cm, intérieur et extérieur, lot de 2"
 fournisseur: "Temu 608917560108173"
 carrousel: "assets/carrousels/tabouret-pliant-noir-80-cm-v1/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-pliant-noir-80-cm.json"
 ---
 
-# Fiche produit — Tabouret de bar pliant noir, 80 cm, intérieur et extérieur — lot de 2
+# Fiche produit — Tabouret de bar pliant noir, 80 cm, intérieur et extérieur, lot de 2
 
 > Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-pliant-noir-80-cm.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
 > Chiffres = fournisseur (`refs/temu-608917560108173/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
@@ -17,7 +17,7 @@ source_donnees: "tabouret-pliant-noir-80-cm.json"
 
 | Champ | Valeur |
 |---|---|
-| Titre (H1) | Tabouret de bar pliant noir, 80 cm, intérieur et extérieur — lot de 2 |
+| Titre (H1) | Tabouret de bar pliant noir, 80 cm, intérieur et extérieur, lot de 2 |
 | Titre SEO (43 car.) | Tabouret de bar pliant noir 80 cm, lot de 2 |
 | Meta description (151 car.) | Lot de 2 tabourets de bar pliants noirs : assise en résine avec poignée, cadre en acier, verrouillage par goupille, 80 cm de haut, dedans comme dehors. |
 | URL | `/products/tabouret-de-bar-pliant-noir-80-cm-lot-de-2` |

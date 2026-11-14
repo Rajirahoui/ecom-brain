@@ -1,14 +1,14 @@
 ---
 type: fiche-produit
 niche: "Tabouret de bar"
-produit: "Tabouret de bar tissu gris clair, hauteur réglable — lot de 2"
+produit: "Tabouret de bar gris clair en tissu effet lin, réglable, lot de 2"
 fournisseur: "Temu 601099657140716"
 carrousel: "assets/carrousels/tabouret-tissu-lin-gris-clair-v1/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-tissu-lin-gris-clair.json"
 ---
 
-# Fiche produit — Tabouret de bar tissu gris clair, hauteur réglable — lot de 2
+# Fiche produit — Tabouret de bar gris clair en tissu effet lin, réglable, lot de 2
 
 > Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-tissu-lin-gris-clair.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
 > Chiffres = fournisseur (`refs/temu-601099657140716/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
@@ -17,7 +17,7 @@ source_donnees: "tabouret-tissu-lin-gris-clair.json"
 
 | Champ | Valeur |
 |---|---|
-| Titre (H1) | Tabouret de bar tissu gris clair, hauteur réglable — lot de 2 |
+| Titre (H1) | Tabouret de bar gris clair en tissu effet lin, réglable, lot de 2 |
 | Titre SEO (51 car.) | Tabouret de bar tissu gris clair réglable, lot de 2 |
 | Meta description (150 car.) | Lot de 2 tabourets de bar en tissu effet lin gris clair : assise réglable de 62 à 84 cm par vérin à gaz, dossier matelassé, 150 kg. Livraison offerte. |
 | URL | `/products/tabouret-de-bar-tissu-gris-clair-reglable-lot-de-2` |

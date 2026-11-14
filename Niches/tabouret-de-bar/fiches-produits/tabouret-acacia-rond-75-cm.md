@@ -1,14 +1,14 @@
 ---
 type: fiche-produit
 niche: "Tabouret de bar"
-produit: "Tabouret de bar rond en bois d'acacia, intérieur et extérieur, 75 cm — lot de 2"
+produit: "Tabouret de bar rond en bois d'acacia, 75 cm, intérieur et extérieur, lot de 2"
 fournisseur: "Temu 604085990334732"
 carrousel: "assets/carrousels/tabouret-acacia-rond-75-cm-v1/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-acacia-rond-75-cm.json"
 ---
 
-# Fiche produit — Tabouret de bar rond en bois d'acacia, intérieur et extérieur, 75 cm — lot de 2
+# Fiche produit — Tabouret de bar rond en bois d'acacia, 75 cm, intérieur et extérieur, lot de 2
 
 > Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-acacia-rond-75-cm.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
 > Chiffres = fournisseur (`refs/temu-604085990334732/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
@@ -17,8 +17,8 @@ source_donnees: "tabouret-acacia-rond-75-cm.json"
 
 | Champ | Valeur |
 |---|---|
-| Titre (H1) | Tabouret de bar rond en bois d'acacia, intérieur et extérieur, 75 cm — lot de 2 |
-| Titre SEO (48 car.) | Tabouret de bar en bois d'acacia 75 cm, lot de 2 |
+| Titre (H1) | Tabouret de bar rond en bois d'acacia, 75 cm, intérieur et extérieur, lot de 2 |
+| Titre SEO (53 car.) | Tabouret de bar rond en bois d'acacia 75 cm, lot de 2 |
 | Meta description (158 car.) | Lot de 2 tabourets de bar ronds en bois d'acacia, sans dossier : assise ronde de 30 cm à 75 cm du sol, double repose-pieds, pour la cuisine comme la terrasse. |
 | URL | `/products/tabouret-de-bar-acacia-rond-75-cm-lot-de-2` |
 | Collections (tags) | tabouret-de-bar-bois, tabouret-de-bar-exterieur, tabouret-de-bar-sans-dossier, tabouret-de-bar-marron, tabouret-de-bar-vintage, tabouret-de-bar-cuisine, chaise-de-bar, chaise-de-bar-bois, chaise-de-bar-exterieur, chaise-de-bar-cuisine |

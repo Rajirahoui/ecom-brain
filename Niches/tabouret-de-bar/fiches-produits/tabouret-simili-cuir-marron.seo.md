@@ -1,14 +1,14 @@
 ---
 type: fiche-produit
 niche: "Tabouret de bar"
-produit: "Tabouret de bar simili cuir marron, 4 pieds acier — lot de 2"
+produit: "Tabouret de bar simili cuir marron cognac, capitonné, 66,5 cm, lot de 2"
 fournisseur: "Temu 601102599222829"
 carrousel: "assets/carrousels/tabouret-simili-cuir-marron-v1/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-simili-cuir-marron.json"
 ---
 
-# Fiche produit — Tabouret de bar simili cuir marron, 4 pieds acier — lot de 2
+# Fiche produit — Tabouret de bar simili cuir marron cognac, capitonné, 66,5 cm, lot de 2
 
 > Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-simili-cuir-marron.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
 > Chiffres = fournisseur (`refs/temu-601102599222829/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
@@ -17,11 +17,11 @@ source_donnees: "tabouret-simili-cuir-marron.json"
 
 | Champ | Valeur |
 |---|---|
-| Titre (H1) | Tabouret de bar simili cuir marron, 4 pieds acier — lot de 2 |
-| Titre SEO (50 car.) | Tabouret de bar simili cuir marron 65 cm, lot de 2 |
+| Titre (H1) | Tabouret de bar simili cuir marron cognac, capitonné, 66,5 cm, lot de 2 |
+| Titre SEO (54 car.) | Tabouret de bar simili cuir marron capitonné, lot de 2 |
 | Meta description (155 car.) | Lot de 2 tabourets de bar en simili cuir cognac : assise à 66,5 cm pour îlot de 90 à 95 cm, dossier capitonné, 4 pieds en acier, 150 kg. Livraison offerte. |
 | URL | `/products/tabouret-de-bar-simili-cuir-marron-65-cm-lot-de-2` |
-| Collections (tags) | tabouret-de-bar-marron, tabouret-de-bar-65-cm, tabouret-de-bar-avec-dossier, tabouret-de-bar-vintage, tabouret-de-bar-industriel, tabouret-de-bar-cuisine, chaise-de-bar, chaise-de-bar-65-cm, chaise-de-bar-cuisine, chaise-de-bar-confortable |
+| Collections (tags) | tabouret-de-bar-marron, tabouret-de-bar-65-cm, tabouret-de-bar-avec-dossier, tabouret-de-bar-vintage, tabouret-de-bar-industriel, tabouret-de-bar-cuisine, chaise-de-bar, chaise-de-bar-65-cm, chaise-de-bar-cuisine, chaise-de-bar-confortable, tabouret-de-bar-cuir, chaise-de-bar-cuir |
 
 ## Prix
 

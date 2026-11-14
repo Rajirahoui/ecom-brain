@@ -1,14 +1,14 @@
 ---
 type: fiche-produit
 niche: "Tabouret de bar"
-produit: "Tabouret de bar en bois, assise selle, réglable de 60 à 81 cm — à l'unité"
+produit: "Tabouret de bar en bois réglable, assise selle teinte noyer, 60 à 81 cm"
 fournisseur: "Temu 601099666161500"
 carrousel: "assets/carrousels/tabouret-bois-assise-selle-reglable-v1/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-bois-assise-selle-reglable.json"
 ---
 
-# Fiche produit — Tabouret de bar en bois, assise selle, réglable de 60 à 81 cm — à l'unité
+# Fiche produit — Tabouret de bar en bois réglable, assise selle teinte noyer, 60 à 81 cm
 
 > Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-bois-assise-selle-reglable.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
 > Chiffres = fournisseur (`refs/temu-601099666161500/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
@@ -17,11 +17,11 @@ source_donnees: "tabouret-bois-assise-selle-reglable.json"
 
 | Champ | Valeur |
 |---|---|
-| Titre (H1) | Tabouret de bar en bois, assise selle, réglable de 60 à 81 cm — à l'unité |
-| Titre SEO (54 car.) | Tabouret de bar bois assise selle, réglable 60 à 81 cm |
+| Titre (H1) | Tabouret de bar en bois réglable, assise selle teinte noyer, 60 à 81 cm |
+| Titre SEO (49 car.) | Tabouret de bar bois réglable, assise selle noyer |
 | Meta description (152 car.) | Tabouret de bar à assise selle en bois teinte noyer, sans dossier, réglable de 60 à 81 cm par vérin à gaz, repose-pieds et socle noirs. Vendu à l'unité. |
 | URL | `/products/tabouret-de-bar-bois-assise-selle-reglable` |
-| Collections (tags) | tabouret-de-bar-bois, tabouret-de-bar-bois-et-metal, tabouret-de-bar-noir-et-bois, tabouret-de-bar-reglable, tabouret-de-bar-sans-dossier, tabouret-de-bar-scandinave, tabouret-de-bar-moderne, tabouret-de-bar-cuisine, chaise-de-bar, chaise-de-bar-bois, chaise-de-bar-reglable |
+| Collections (tags) | tabouret-de-bar-bois, tabouret-de-bar-bois-et-metal, tabouret-de-bar-noir-et-bois, tabouret-de-bar-reglable, tabouret-de-bar-sans-dossier, tabouret-de-bar-scandinave, tabouret-de-bar-moderne, tabouret-de-bar-cuisine, chaise-de-bar, chaise-de-bar-bois, chaise-de-bar-reglable, chaise-de-bar-scandinave |
 
 ## Prix
 

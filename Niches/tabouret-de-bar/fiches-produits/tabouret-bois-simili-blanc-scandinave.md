@@ -1,14 +1,14 @@
 ---
 type: fiche-produit
 niche: "Tabouret de bar"
-produit: "Tabouret de bar scandinave en bois et simili cuir blanc, 65 cm — lot de 2"
+produit: "Tabouret de bar en bois avec dossier, simili cuir blanc, 65 cm, lot de 2"
 fournisseur: "Temu 601099677866368"
 carrousel: "assets/carrousels/tabouret-bois-simili-blanc-scandinave-v1/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-bois-simili-blanc-scandinave.json"
 ---
 
-# Fiche produit — Tabouret de bar scandinave en bois et simili cuir blanc, 65 cm — lot de 2
+# Fiche produit — Tabouret de bar en bois avec dossier, simili cuir blanc, 65 cm, lot de 2
 
 > Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-bois-simili-blanc-scandinave.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
 > Chiffres = fournisseur (`refs/temu-601099677866368/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
@@ -17,11 +17,11 @@ source_donnees: "tabouret-bois-simili-blanc-scandinave.json"
 
 | Champ | Valeur |
 |---|---|
-| Titre (H1) | Tabouret de bar scandinave en bois et simili cuir blanc, 65 cm — lot de 2 |
-| Titre SEO (56 car.) | Tabouret de bar scandinave bois et blanc 65 cm, lot de 2 |
+| Titre (H1) | Tabouret de bar en bois avec dossier, simili cuir blanc, 65 cm, lot de 2 |
+| Titre SEO (50 car.) | Tabouret de bar en bois avec dossier, blanc, 65 cm |
 | Meta description (154 car.) | Lot de 2 tabourets de bar scandinaves : pieds en bois clair, assise et dossier rembourrés en simili cuir blanc, assise à 65 cm pour un plan de 90 à 95 cm. |
 | URL | `/products/tabouret-de-bar-bois-simili-blanc-scandinave-lot-de-2` |
-| Collections (tags) | tabouret-de-bar-scandinave, tabouret-de-bar-bois, tabouret-de-bar-blanc, tabouret-de-bar-avec-dossier, tabouret-de-bar-65-cm, tabouret-de-bar-design, tabouret-de-bar-moderne, tabouret-de-bar-cuisine, chaise-de-bar, chaise-de-bar-bois, chaise-de-bar-65-cm, chaise-de-bar-design, chaise-de-bar-cuisine |
+| Collections (tags) | tabouret-de-bar-scandinave, tabouret-de-bar-bois, tabouret-de-bar-blanc-et-bois, tabouret-de-bar-blanc, tabouret-de-bar-avec-dossier, tabouret-de-bar-65-cm, tabouret-de-bar-design, tabouret-de-bar-moderne, tabouret-de-bar-cuisine, chaise-de-bar, chaise-de-bar-bois, chaise-de-bar-65-cm, chaise-de-bar-design, chaise-de-bar-cuisine, chaise-de-bar-scandinave, tabouret-de-bar-cuir, chaise-de-bar-cuir |
 
 ## Prix
 

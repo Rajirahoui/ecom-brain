@@ -1,14 +1,14 @@
 ---
 type: fiche-produit
 niche: "Tabouret de bar"
-produit: "Tabouret de bar scandinave à coque blanche, pieds en hêtre, 69 cm — lot de 2"
+produit: "Tabouret de bar scandinave blanc, coque et pieds en hêtre, 69 cm, lot de 2"
 fournisseur: "Temu 603735682040120"
 carrousel: "assets/carrousels/tabouret-scandinave-coque-blanche-69-cm-v1/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-scandinave-coque-blanche-69-cm.json"
 ---
 
-# Fiche produit — Tabouret de bar scandinave à coque blanche, pieds en hêtre, 69 cm — lot de 2
+# Fiche produit — Tabouret de bar scandinave blanc, coque et pieds en hêtre, 69 cm, lot de 2
 
 > Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-scandinave-coque-blanche-69-cm.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
 > Chiffres = fournisseur (`refs/temu-603735682040120/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
@@ -17,8 +17,8 @@ source_donnees: "tabouret-scandinave-coque-blanche-69-cm.json"
 
 | Champ | Valeur |
 |---|---|
-| Titre (H1) | Tabouret de bar scandinave à coque blanche, pieds en hêtre, 69 cm — lot de 2 |
-| Titre SEO (59 car.) | Tabouret de bar scandinave blanc pieds bois 69 cm, lot de 2 |
+| Titre (H1) | Tabouret de bar scandinave blanc, coque et pieds en hêtre, 69 cm, lot de 2 |
+| Titre SEO (52 car.) | Tabouret de bar scandinave blanc, pieds hêtre, 69 cm |
 | Meta description (143 car.) | Lot de 2 tabourets de bar scandinaves : coque blanche avec coussin rembourré, pieds en bois de hêtre, repose-pieds rond chromé, assise à 69 cm. |
 | URL | `/products/tabouret-de-bar-scandinave-coque-blanche-69-cm-lot-de-2` |
 | Collections (tags) | tabouret-de-bar-scandinave, tabouret-de-bar-blanc, tabouret-de-bar-blanc-et-bois, tabouret-de-bar-bois, tabouret-de-bar-bois-et-metal, tabouret-de-bar-avec-dossier, tabouret-de-bar-design, tabouret-de-bar-moderne, tabouret-de-bar-cuisine, chaise-de-bar, chaise-de-bar-bois, chaise-de-bar-design, chaise-de-bar-cuisine, chaise-de-bar-scandinave |

@@ -8,6 +8,24 @@ updated: 2026-11-13
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-14] — Tabouret de bar : titres SEO des 59 fiches produits (après-midi, PC Windows)
+
+- **Demande de Raji** : les meilleurs titres produits pour le SEO, à partir des données SEMrush seulement (fichier `2026-11-02 — Mots-clés tabouret de bar (SEMrush FR).xlsx`, onglets Fiches produits et Collections).
+- **Règle des titres** :
+  - « Tabouret de bar » en tête : c'est le H1 de la fiche, 64 200 recherches par mois ;
+  - puis le mot-clé SEMrush le plus fort qui décrit vraiment le produit. Exemples : « en bois avec dossier » (1 320), « simili cuir » (490), « original » (480), « de jardin » (360), « réglable avec dossier » (360), « terracotta » (320), « orange » (290), « métal industriel » (290), « 80 cm » (280), « empilable » (240), « velours noir » (190), « doré » (180) ;
+  - ensuite la couleur ou le détail qui distingue le modèle, la hauteur quand elle est fixe, et le lot (« lot de 2 », « lot de 4 »).
+- **Contraintes respectées** :
+  - aucun titre en double ;
+  - chaque mot-clé fort sert à un seul produit, pour éviter la cannibalisation ;
+  - les matières sont honnêtes : simili cuir, effet rotin, décor bois, teinte noyer ; « massif » n'apparaît que là où la fiche le dit ;
+  - le H1 fait au plus 84 caractères et le titre SEO au plus 56, le thème ajoutant « · Le Tabouret de Bar ».
+- **Fait** :
+  - 59 fiches JSON et leurs `.md` mises à jour ;
+  - 36 produits DRAFT mis à jour sur Shopify (titre, title, meta inchangée) ;
+  - les 23 fiches qui ne sont pas encore créées prendront leur titre à la création par `tb_produits.py`.
+- **Handles et URLs inchangés.**
+
 ## [2026-11-14] — Tabouret de bar : Search Console créée, sitemap envoyé (midi, PC Windows)
 
 - **Propriété** : type Domaine `sc-domain:le-tabouret-de-bar.com`, sur le compte Google tabouretofficial@gmail.com. Elle a été validée par un enregistrement TXT `google-site-verification=EGEkx…` dans la zone DNS OVH.
