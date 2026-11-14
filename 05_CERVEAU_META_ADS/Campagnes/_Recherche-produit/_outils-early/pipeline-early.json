@@ -65607,5 +65607,103 @@
   "ajoute_le": "2026-11-14T02:23:26+01:00",
   "par": "session principale (TT sans agent)",
   "note": "sac à pain coton et cire d'abeille, SE : courbe TT jusqu'à 417 ads, pubs depuis le 22/06 → probablement PAS Early"
+ },
+ {
+  "domaine": "selennya.com",
+  "produit": "Selennya Glow: l'allarme antiaggressione per tornare a casa serena",
+  "fiche": "https://selennya.com/products/allarme-antiaggressione-personale",
+  "prix": 34.95,
+  "devise": "EUR",
+  "niche": "sans niche",
+  "passe": "site : SANS niche 6-10 fiches ≥ 30 ads (créées depuis le 15/08, tri newest, page 1)",
+  "tt": {
+   "ads": 285,
+   "fiches": 6,
+   "creation": "2026-10-23",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    231,
+    254
+   ]
+  },
+  "priorite": "haute",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T02:38:28+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "alarme personnelle anti-agression (IT) : 285 ads TT actives, 540 au total, 231 → 254 depuis le 02/11 (boutique du 23/10 : trop jeune probable) ; même produit que saveme-alarme.com et myglowee.com (FR), faithaven.shop"
+ },
+ {
+  "domaine": "bloopstories.com",
+  "produit": "Dinosaur Valley",
+  "fiche": "https://bloopstories.com/products/the-dino-adventure",
+  "prix": 29,
+  "devise": "USD",
+  "niche": "sans niche",
+  "passe": "site : SANS niche 6-10 fiches ≥ 30 ads (créées depuis le 15/08, tri newest, page 1)",
+  "tt": {
+   "ads": 111,
+   "fiches": 6,
+   "creation": "2026-10-22",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    44,
+    92
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T02:38:28+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "« Dinosaur Valley », 111 ads TT : vérifier si c'est un livre personnalisé (hors règles)"
+ },
+ {
+  "domaine": "getpuppers.com",
+  "produit": "Tilted Dog bowl",
+  "fiche": "https://getpuppers.com/products/tilted-dog-bowl",
+  "prix": 39.99,
+  "devise": "USD",
+  "niche": "sans niche",
+  "passe": "site : SANS niche 6-10 fiches ≥ 30 ads (créées depuis le 15/08, tri newest, page 1)",
+  "tt": {
+   "ads": 35,
+   "fiches": 8,
+   "creation": "2026-10-20",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    30
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T02:38:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "q97zfe-a0.myshopify.com",
+  "produit": "Repetidor Wifi Largo Alcance Amplificador Señal 300mbp",
+  "fiche": "https://q97zfe-a0.myshopify.com/products/repetidor-wifi-amplificador-senal-300mbp",
+  "prix": 899,
+  "devise": "MXN",
+  "niche": "sans niche",
+  "passe": "site : SANS niche 6-10 fiches ≥ 30 ads (créées depuis le 15/08, tri newest, page 1)",
+  "tt": {
+   "ads": 33,
+   "fiches": 7,
+   "creation": "2026-10-20",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    4,
+    11,
+    32
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T02:38:28+01:00",
+  "par": "session principale (TT sans agent)"
  }
 ]
