@@ -77104,9 +77104,21 @@
   },
   "priorite": "coachs",
   "rang": 95,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T15:52:06+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 457,
+   "lues": 90,
+   "plus_ancienne": "2026-09-18",
+   "plus_1_mois": 20,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T19:22+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=novibl.com"
+  },
+  "note_meta": "livres numériques d apprentissage (généraliste numérique), rien à sourcer"
  },
  {
   "domaine": "storetoday.blog",
@@ -77162,9 +77174,22 @@
   },
   "priorite": "coachs",
   "rang": 97,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T15:52:06+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 500,
+   "lues": 90,
+   "plus_ancienne": "2026-10-27",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "54× kominfix-kemenytisztito-golyok | alcoomètre…",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T19:22+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=ugyeske.com"
+  },
+  "revoir_le": "2026-11-27",
+  "note_meta": "HU, boules de ramonage KominFix (+ autres fiches), toutes depuis le 27/10 → relire le 27/11 ; même produit chez polezko.com (BG)"
  },
  {
   "domaine": "shopselenia.com",
@@ -77196,9 +77221,21 @@
   },
   "priorite": "coachs",
   "rang": 98,
-  "statut": "a-valider",
+  "statut": "a-trancher-raji",
   "ajoute_le": "2026-11-14T15:52:06+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 566,
+   "lues": 40,
+   "plus_ancienne": "2026-09-03",
+   "plus_1_mois": 23,
+   "plus_3_mois": 0,
+   "liens": "33× collagene-liquide-premium-selenia",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T19:22+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=shopselenia.com"
+  },
+  "note_meta": "collagène liquide (complément, FR) : boutique Early (566 actives, 1re 03/09, 23/40 de plus d un mois, vers la fiche) → produit santé à trancher par Raji ; inactives non lues"
  },
  {
   "domaine": "nalva.store",
@@ -77228,9 +77265,21 @@
   },
   "priorite": "coachs",
   "rang": 99,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T15:52:06+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 247,
+   "lues": 90,
+   "plus_ancienne": "2026-09-21",
+   "plus_1_mois": 23,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T19:22+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=nalva.store"
+  },
+  "note_meta": "généraliste (DK) : boules solaires, ustensiles teck…, pubs éparpillées"
  },
  {
   "domaine": "liviaroficial.com",

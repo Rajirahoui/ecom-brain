@@ -797,4 +797,7 @@ Prochaine passe : coach-trendtrack — par le SITE (budget API de Raji presque �
 
 - 14/11 ≈ 19h12 — AE **lindraco.com** (genouillère Kneeva à molette BOA, 599 NOK) : https://fr.aliexpress.com/item/1005012816500758.html (même genouillère) · fiche https://lindraco.com/products/kneeva%E2%84%A2-knestotte-for-stabilitet-komfort. ninonand.com = collant polaire effet nu gainant (39,99 €), AE au prochain passage. namestyled.com, getlemuvia.com, heatwell.store : connexion refusée depuis le navigateur AE (ERR_CONNECTION_RESET). **TT C28 Sports 10-29 ads, tri croissance** = 115 boutiques ; p1 : 37 en file. Meta en pause jusqu'à 19h19.
 
+- 14/11 ≈ 19h12 — AE **ninonand.com** (collant polaire effet nu gainant) : https://fr.aliexpress.com/item/1005013399897605.html (autre : 1005006188489629). **TT C29 Maison & Jardin 10-29 ads, tri croissance** = 619 boutiques ; p1 : 34 en file.
+- 14/11 ≈ 19h20 — **Meta** (témoin 613 ✅) — ugyeske.com (HU, boules de ramonage KominFix, toutes depuis le 27/10) → 27/11 ; shopselenia.com (collagène liquide FR, Early) → à trancher (santé) ; nalva.store, novibl.com → rejetés.
+
 Prochaine passe : Meta reprend à 16h58 (témoin puis file « coachs » : kurohealth.de, izvorulsanatatii.ro…). TT : C11 niche Électronique, C12 Sports & Plein air, C13 Auto, C14 Beauté, puis Bébé (nicheSubs), puis langues de / es / it / nl, prix du best-seller 30-100, Pépites (weekly-gems) et Top Scaling ; pages 2 de C2, C3, C8 quand les niches seront faites.
