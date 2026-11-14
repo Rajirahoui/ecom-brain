@@ -32887,7 +32887,7 @@
    "courbe": []
   },
   "priorite": "coachs",
-  "statut": "rejete",
+  "statut": "en-validation",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
   "par": "coach-trendtrack",
   "rang": 46,
@@ -32902,7 +32902,7 @@
    "lu_le": "2026-11-14T17:26+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=pressureaus.com"
   },
-  "note_meta": "produit pas Early : nettoyeur haute pression sans fil, 53 pubs actives lancées avant J-90 (dès 02/2025)",
+  "note_meta": "nettoyeur HP sans fil : boutique 995 actives, 1re 30/09, 13/90 de plus d un mois, vers la fiche → reste inactives | 14/11 18h40 : rejet « produit pas Early » ANNULÉ (anti-Proof produit abandonné par Raji le 08/11 : seule la boutique compte).",
   "meta_avant": {
    "actives": 995,
    "lues": 90,
@@ -73072,8 +73072,8 @@
  },
  {
   "domaine": "namestyled.com",
-  "produit": "Lifetime Warranty",
-  "fiche": "https://namestyled.com/products/lifetime-warranty",
+  "produit": "Montre gravée au prénom (A1506)",
+  "fiche": "https://namestyled.com/",
   "prix": 6.99,
   "devise": "USD",
   "niche": "toutes",
@@ -73097,7 +73097,7 @@
   },
   "priorite": "coachs",
   "rang": 1,
-  "statut": "rejete",
+  "statut": "valide",
   "ajoute_le": "2026-11-14T15:37:09+01:00",
   "par": "session principale (TT sans agent)",
   "meta": {
@@ -73111,7 +73111,7 @@
    "lu_le": "2026-11-14T15:55+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=namestyled.com"
   },
-  "note_meta": "boutique conforme (2 808 actives, 1 314 inactives, 1res pubs 24/09, 0 de plus de 3 mois) MAIS produit pas Early : la montre gravée au prénom tourne chez glotedes.com depuis le 08/12/2025 (23 743 pubs inactives). À signaler à Raji.",
+  "note_meta": "✅ VALIDÉ (boutique) 14/11 18h40 — boutique Early : 2 808 actives, 1 314 inactives (≤ 3×), 1res pubs 24/09, 80/80 de plus d un mois, 0 de plus de 3 mois, pubs vers les fiches | 14/11 18h40 : rejet « produit pas Early » ANNULÉ (anti-Proof produit abandonné par Raji le 08/11 : seule la boutique compte).",
   "meta_avant": {
    "actives": 2808,
    "lues": 80,
@@ -73122,7 +73122,8 @@
    "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
    "lu_le": "2026-11-14T15:52+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=namestyled.com"
-  }
+  },
+  "valide_le": "2026-11-14"
  },
  {
   "domaine": "bellutia.eu",
@@ -73377,7 +73378,7 @@
   },
   "priorite": "coachs",
   "rang": 7,
-  "statut": "rejete",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T15:37:09+01:00",
   "par": "session principale (TT sans agent)",
   "meta": {
@@ -73391,7 +73392,7 @@
    "lu_le": "2026-11-14T16:07+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=tryodorable.com"
   },
-  "note_meta": "produit pas Early : savon au kaki vendu depuis 12/2025 (miraiclinical.com, try-kaori.com)",
+  "note_meta": "savon kaki : 2 072 actives, 0 avant J-30 → trop jeune, relire le 06/12 | 14/11 18h40 : rejet « produit pas Early » ANNULÉ (anti-Proof produit abandonné par Raji le 08/11 : seule la boutique compte).",
   "meta_avant": {
    "actives": 2072,
    "lues": 93,
@@ -73485,7 +73486,7 @@
  },
  {
   "domaine": "schutzheld.shop",
-  "produit": "SchutzHeld™",
+  "produit": "Appareil anti-étouffement (SchutzHeld / AtemRetter), 49 €",
   "fiche": "https://schutzheld.shop/products/schutzheld%E2%84%A2-1",
   "prix": 49,
   "devise": "CHF",
@@ -73513,7 +73514,7 @@
   },
   "priorite": "coachs",
   "rang": 10,
-  "statut": "rejete",
+  "statut": "valide",
   "ajoute_le": "2026-11-14T15:37:09+01:00",
   "par": "session principale (TT sans agent)",
   "meta": {
@@ -73527,7 +73528,7 @@
    "lu_le": "2026-11-14T16:11+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=schutzheld.shop"
   },
-  "note_meta": "boutique conforme (1 164 actives, 426 inactives, 1res pubs 09/09, 0 de plus de 3 mois) MAIS produit pas Early : l appareil anti-étouffement tourne depuis 04-05/2026 (novacareus.com 27/04, getvitalbreath.com 02/05, savvac.com 11/05) : 88 pubs actives avant J-90. France : viveaprotect.com depuis le 11/09. À signaler à Raji.",
+  "note_meta": "✅ VALIDÉ (boutique) 14/11 18h40 — boutique Early : 1 164 actives, 426 inactives, 1res pubs 09/09, 23/68 de plus d un mois, 0 de plus de 3 mois, vers la fiche ; France : viveaprotect.com depuis le 11/09 | 14/11 18h40 : rejet « produit pas Early » ANNULÉ (anti-Proof produit abandonné par Raji le 08/11 : seule la boutique compte).",
   "meta_avant": {
    "actives": 1164,
    "lues": 68,
@@ -73538,7 +73539,8 @@
    "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
    "lu_le": "2026-11-14T16:07+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=schutzheld.shop"
-  }
+  },
+  "valide_le": "2026-11-14"
  },
  {
   "domaine": "trysurvivalvault.com",
@@ -73605,8 +73607,8 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 12,
-  "statut": "rejete",
+  "rang": 0,
+  "statut": "a-valider",
   "ajoute_le": "2026-11-14T15:37:09+01:00",
   "par": "session principale (TT sans agent)",
   "meta": {
@@ -73620,7 +73622,7 @@
    "lu_le": "2026-11-14T16:34+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=namecollab.shop"
   },
-  "note_meta": "produit pas Early (Meta) : montre gravée au prénom, tourne chez glotedes.com depuis 12/2025"
+  "note_meta": "rejet sans lecture Meta annulé (anti-Proof produit) → à lire"
  },
  {
   "domaine": "foyanna.com",
@@ -73792,7 +73794,7 @@
   },
   "priorite": "coachs",
   "rang": 16,
-  "statut": "rejete",
+  "statut": "a-trancher-raji",
   "ajoute_le": "2026-11-14T15:37:09+01:00",
   "par": "session principale (TT sans agent)",
   "meta": {
@@ -73806,7 +73808,7 @@
    "lu_le": "2026-11-14T16:26+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=myoji.pl"
   },
-  "note_meta": "produit pas Early : la cannelle de Ceylan en gélules tourne depuis 2022 (1 455 pubs actives lancées avant J-90 : getlirae.com, metabolae.com, glucora-lab.com…)",
+  "note_meta": "produit SANTÉ / complément : la boutique passe les critères Early de base (lue sur Meta le 14/11), mais le produit se vend par allégations santé → à trancher par Raji avant toute validation. Note d origine : produit pas Early : la cannelle de Ceylan en gélules tourne depuis 2022 (1 455 pubs actives lancées avant J-90 : getlirae.com, metabolae.com, glucora-lab.com…)",
   "meta_avant": {
    "actives": 1150,
    "lues": 63,
@@ -73845,7 +73847,7 @@
   },
   "priorite": "coachs",
   "rang": 17,
-  "statut": "rejete",
+  "statut": "a-trancher-raji",
   "ajoute_le": "2026-11-14T15:37:09+01:00",
   "par": "session principale (TT sans agent)",
   "meta": {
@@ -73859,7 +73861,7 @@
    "lu_le": "2026-11-14T16:26+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=felevia.de"
   },
-  "note_meta": "produit pas Early : cannelle de Ceylan, 1 455 pubs avant J-90 depuis 2022",
+  "note_meta": "produit SANTÉ / complément : la boutique passe les critères Early de base (lue sur Meta le 14/11), mais le produit se vend par allégations santé → à trancher par Raji avant toute validation. Note d origine : produit pas Early : cannelle de Ceylan, 1 455 pubs avant J-90 depuis 2022",
   "meta_avant": {
    "actives": 1117,
    "lues": 61,
@@ -74030,7 +74032,7 @@
   },
   "priorite": "coachs",
   "rang": 21,
-  "statut": "rejete",
+  "statut": "a-trancher-raji",
   "ajoute_le": "2026-11-14T15:37:09+01:00",
   "par": "session principale (TT sans agent)",
   "meta": {
@@ -74044,7 +74046,7 @@
    "lu_le": "2026-11-14T16:36+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=nordicheight.com"
   },
-  "note_meta": "produit pas Early : gummies de croissance, TruHeight (marque installée) a des pubs actives depuis le 09/04, 33 pubs « height gummies » avant J-90",
+  "note_meta": "produit SANTÉ / complément : la boutique passe les critères Early de base (lue sur Meta le 14/11), mais le produit se vend par allégations santé → à trancher par Raji avant toute validation. Note d origine : produit pas Early : gummies de croissance, TruHeight (marque installée) a des pubs actives depuis le 09/04, 33 pubs « height gummies » avant J-90",
   "meta_avant": {
    "actives": 1082,
    "lues": 68,
@@ -74318,7 +74320,7 @@
   },
   "priorite": "coachs",
   "rang": 27,
-  "statut": "rejete",
+  "statut": "a-trancher-raji",
   "ajoute_le": "2026-11-14T15:37:09+01:00",
   "par": "session principale (TT sans agent)",
   "meta": {
@@ -74332,7 +74334,7 @@
    "lu_le": "2026-11-14T17:02+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=kurohealth.de"
   },
-  "note_meta": "complément (ail noir) vendu par advertoriaux « tension artérielle » : allégations santé (refus §2)"
+  "note_meta": "produit SANTÉ / complément : la boutique passe les critères Early de base (lue sur Meta le 14/11), mais le produit se vend par allégations santé → à trancher par Raji avant toute validation. Note d origine : complément (ail noir) vendu par advertoriaux « tension artérielle » : allégations santé (refus §2)"
  },
  {
   "domaine": "izvorulsanatatii.ro",
@@ -74442,7 +74444,7 @@
   },
   "priorite": "coachs",
   "rang": 30,
-  "statut": "rejete",
+  "statut": "a-trancher-raji",
   "ajoute_le": "2026-11-14T15:37:09+01:00",
   "par": "session principale (TT sans agent)",
   "meta": {
@@ -74456,7 +74458,7 @@
    "lu_le": "2026-11-14T17:02+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=elfoyo.com"
   },
-  "note_meta": "appareil « nerf vague » vendu par advertoriaux dépression : allégations santé (refus §2)"
+  "note_meta": "produit SANTÉ / complément : la boutique passe les critères Early de base (lue sur Meta le 14/11), mais le produit se vend par allégations santé → à trancher par Raji avant toute validation. Note d origine : appareil « nerf vague » vendu par advertoriaux dépression : allégations santé (refus §2)"
  },
  {
   "domaine": "helvia-shop.com",
@@ -74645,7 +74647,7 @@
   },
   "priorite": "coachs",
   "rang": 35,
-  "statut": "rejete",
+  "statut": "a-trancher-raji",
   "ajoute_le": "2026-11-14T15:37:09+01:00",
   "par": "session principale (TT sans agent)",
   "meta": {
@@ -74659,7 +74661,7 @@
    "lu_le": "2026-11-14T17:12+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=arovenia.shop"
   },
-  "note_meta": "complément (nattokinase « circulation ») vendu par listicles ED / tension : allégations santé"
+  "note_meta": "produit SANTÉ / complément : la boutique passe les critères Early de base (lue sur Meta le 14/11), mais le produit se vend par allégations santé → à trancher par Raji avant toute validation. Note d origine : complément (nattokinase « circulation ») vendu par listicles ED / tension : allégations santé"
  },
  {
   "domaine": "scandicheat.com",
@@ -74834,7 +74836,7 @@
  },
  {
   "domaine": "getlemuvia.com",
-  "produit": "Calzón moldeador de cintura alta, control de abdomen sin costuras",
+  "produit": "Culotte gainante taille haute post-partum (MX)",
   "fiche": "https://getlemuvia.com/products/calzon-moldeador-cintura-alta",
   "prix": 699,
   "devise": "MXN",
@@ -74859,7 +74861,7 @@
   },
   "priorite": "coachs",
   "rang": 40,
-  "statut": "rejete",
+  "statut": "valide",
   "ajoute_le": "2026-11-14T15:37:09+01:00",
   "par": "session principale (TT sans agent)",
   "meta": {
@@ -74873,7 +74875,7 @@
    "lu_le": "2026-11-14T17:26+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=getlemuvia.com"
   },
-  "note_meta": "produit pas Early : gaine post-partum, 276 pubs « postpartum shapewear » avant J-90 (dès 06/2024) ; 10 inactives seulement",
+  "note_meta": "✅ VALIDÉ (boutique) 14/11 18h40 — boutique Early : 667 actives, 10 inactives, 1res pubs 30/09, 27/85 de plus d un mois, 0 de plus de 3 mois, fiche + advertorial | 14/11 18h40 : rejet « produit pas Early » ANNULÉ (anti-Proof produit abandonné par Raji le 08/11 : seule la boutique compte).",
   "meta_avant": {
    "actives": 667,
    "lues": 85,
@@ -74884,7 +74886,8 @@
    "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
    "lu_le": "2026-11-14T17:19+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=getlemuvia.com"
-  }
+  },
+  "valide_le": "2026-11-14"
  },
  {
   "domaine": "goldenletters.blog",
@@ -74990,7 +74993,7 @@
   },
   "priorite": "coachs",
   "rang": 47,
-  "statut": "rejete",
+  "statut": "en-validation",
   "ajoute_le": "2026-11-14T15:40:55+01:00",
   "par": "session principale (TT sans agent)",
   "meta": {
@@ -75004,7 +75007,7 @@
    "lu_le": "2026-11-14T17:31+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=mymanifestly.com"
   },
-  "note_meta": "produit pas Early : bracelet « abondance », 378 pubs avant J-90 (dès 09/2025)",
+  "note_meta": "bracelet abondance : boutique 548 actives, 1re 27/09, 25/110 de plus d un mois, vers les fiches → reste inactives | 14/11 18h40 : rejet « produit pas Early » ANNULÉ (anti-Proof produit abandonné par Raji le 08/11 : seule la boutique compte).",
   "meta_avant": {
    "actives": 548,
    "lues": 110,
@@ -75048,7 +75051,7 @@
   },
   "priorite": "coachs",
   "rang": 48,
-  "statut": "rejete",
+  "statut": "a-trancher-raji",
   "ajoute_le": "2026-11-14T15:40:55+01:00",
   "par": "session principale (TT sans agent)",
   "meta": {
@@ -75062,7 +75065,7 @@
    "lu_le": "2026-11-14T17:31+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=kisera.store"
   },
-  "note_meta": "produit pas Early : extrait de griotte, 483 pubs avant J-90 (dès 2021)",
+  "note_meta": "produit SANTÉ / complément : la boutique passe les critères Early de base (lue sur Meta le 14/11), mais le produit se vend par allégations santé → à trancher par Raji avant toute validation. Note d origine : produit pas Early : extrait de griotte, 483 pubs avant J-90 (dès 2021)",
   "meta_avant": {
    "actives": 572,
    "lues": 16,
@@ -75107,7 +75110,7 @@
   },
   "priorite": "coachs",
   "rang": 49,
-  "statut": "rejete",
+  "statut": "en-validation",
   "ajoute_le": "2026-11-14T15:40:55+01:00",
   "par": "session principale (TT sans agent)",
   "meta": {
@@ -75121,7 +75124,7 @@
    "lu_le": "2026-11-14T17:35+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=belluna.cz"
   },
-  "note_meta": "produit pas Early : culotte menstruelle, 772 pubs « period underwear » avant J-90 (dès 10/2024)",
+  "note_meta": "culotte menstruelle : boutique 537 actives, 1re 22/08, 52/70 de plus d un mois → reste inactives | 14/11 18h40 : rejet « produit pas Early » ANNULÉ (anti-Proof produit abandonné par Raji le 08/11 : seule la boutique compte).",
   "meta_avant": {
    "actives": 537,
    "lues": 70,
@@ -75246,7 +75249,7 @@
   },
   "priorite": "coachs",
   "rang": 52,
-  "statut": "rejete",
+  "statut": "a-trancher-raji",
   "ajoute_le": "2026-11-14T15:40:55+01:00",
   "par": "session principale (TT sans agent)",
   "meta": {
@@ -75260,7 +75263,7 @@
    "lu_le": "2026-11-14T17:35+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=mynervora.com"
   },
-  "note_meta": "complément acide alpha-lipoïque « nerfs » : allégations santé"
+  "note_meta": "produit SANTÉ / complément : la boutique passe les critères Early de base (lue sur Meta le 14/11), mais le produit se vend par allégations santé → à trancher par Raji avant toute validation. Note d origine : complément acide alpha-lipoïque « nerfs » : allégations santé"
  },
  {
   "domaine": "mayvnville.com",
@@ -75418,7 +75421,7 @@
   },
   "priorite": "coachs",
   "rang": 56,
-  "statut": "rejete",
+  "statut": "a-trancher-raji",
   "ajoute_le": "2026-11-14T15:40:55+01:00",
   "par": "session principale (TT sans agent)",
   "meta": {
@@ -75432,7 +75435,7 @@
    "lu_le": "2026-11-14T17:41+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=nerylia.com"
   },
-  "note_meta": "complément NAC / NAD : allégations santé"
+  "note_meta": "produit SANTÉ / complément : la boutique passe les critères Early de base (lue sur Meta le 14/11), mais le produit se vend par allégations santé → à trancher par Raji avant toute validation. Note d origine : complément NAC / NAD : allégations santé"
  },
  {
   "domaine": "munna-oficial.com.ar",
@@ -75501,7 +75504,7 @@
   },
   "priorite": "coachs",
   "rang": 58,
-  "statut": "rejete",
+  "statut": "valide",
   "ajoute_le": "2026-11-14T15:40:55+01:00",
   "par": "session principale (TT sans agent)",
   "meta": {
@@ -75515,7 +75518,7 @@
    "lu_le": "2026-11-14T18:29+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=frostguardshop.com"
   },
-  "note_meta": "❌ VALIDATION ANNULÉE 14/11 18h30 : produit saisonnier DÉJÀ VENDU L HIVER DERNIER — 196 pubs inactives « greenhouse heater » lancées avant J-90, dès le 01/11/2025 (VEVOR greenhouse heater with thermostat, theheylo.com, vrixavor.com, reshline.com…). Le contrôle « 0 pub active avant J-90 » ne suffit pas pour un produit d hiver.",
+  "note_meta": "✅ VALIDÉ (boutique) 14/11 18h40 — boutique Early : 492 actives, 0 inactive, 1re pub 23/09, 62/150 de plus d un mois ; ⚠️ saisonnier : chauffages de serre déjà vendus l hiver dernier par d autres (196 pubs inactives dès 11/2025) — information, pas un motif de rejet | 14/11 18h40 : rejet « produit pas Early » ANNULÉ (anti-Proof produit abandonné par Raji le 08/11 : seule la boutique compte).",
   "meta_avant": {
    "actives": 492,
    "lues": 150,
@@ -75531,7 +75534,7 @@
   "ae_autres": [
    "https://fr.aliexpress.com/item/1005012779376842.html"
   ],
-  "valide_annule_le": "2026-11-14"
+  "valide_le": "2026-11-14"
  },
  {
   "domaine": "soulprise.co",
@@ -75603,7 +75606,7 @@
   },
   "priorite": "coachs",
   "rang": 60,
-  "statut": "rejete",
+  "statut": "en-validation",
   "ajoute_le": "2026-11-14T15:40:55+01:00",
   "par": "session principale (TT sans agent)",
   "meta": {
@@ -75617,7 +75620,7 @@
    "lu_le": "2026-11-14T17:52+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=rejenbeauty.com"
   },
-  "note_meta": "produit pas Early : baume stick collagène, 172 pubs avant J-90 (dès 03/2025 : nothora.com, saeskyn.com, Dr.Melaxin)",
+  "note_meta": "baume stick collagène : boutique 717 actives, 1re 11/10, 16/90 de plus d un mois, vers la fiche → reste inactives | 14/11 18h40 : rejet « produit pas Early » ANNULÉ (anti-Proof produit abandonné par Raji le 08/11 : seule la boutique compte).",
   "meta_avant": {
    "actives": 717,
    "lues": 90,
@@ -75761,7 +75764,7 @@
  },
  {
   "domaine": "heatwell.store",
-  "produit": "Tundra Fleece Hood & Face Mask",
+  "produit": "Cagoule capuche polaire (Tundra fleece hood & face mask)",
   "fiche": "https://heatwell.store/products/tundra-fleece-hood-face-mask",
   "prix": 49.99,
   "devise": "USD",
@@ -75785,7 +75788,7 @@
   },
   "priorite": "coachs",
   "rang": 64,
-  "statut": "rejete",
+  "statut": "valide",
   "ajoute_le": "2026-11-14T15:40:55+01:00",
   "par": "session principale (TT sans agent)",
   "meta": {
@@ -75799,7 +75802,7 @@
    "lu_le": "2026-11-14T18:29+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=heatwell.store"
   },
-  "note_meta": "produit saisonnier déjà vendu l hiver dernier : 203 pubs inactives « cagoule polaire » avant J-90, dès 10/2025 (outvida.com cagoule thermique 3 en 1, lamazol, copensunny…)",
+  "note_meta": "✅ VALIDÉ (boutique) 14/11 18h40 — boutique Early : 505 actives, 0 inactive, 1re pub 02/10, 15/120 de plus d un mois, vers la fiche ; ⚠️ saisonnier (203 pubs inactives « cagoule polaire » l hiver dernier) ; France : 5 vendeurs récents (colody.fr, maisonceleste-paris, etoiliene…) | 14/11 18h40 : rejet « produit pas Early » ANNULÉ (anti-Proof produit abandonné par Raji le 08/11 : seule la boutique compte).",
   "meta_avant": {
    "actives": 505,
    "lues": 120,
@@ -75810,7 +75813,8 @@
    "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
    "lu_le": "2026-11-14T18:18+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=heatwell.store"
-  }
+  },
+  "valide_le": "2026-11-14"
  },
  {
   "domaine": "shopmilim.com",
@@ -75879,7 +75883,7 @@
   },
   "priorite": "coachs",
   "rang": 66,
-  "statut": "rejete",
+  "statut": "a-trancher-raji",
   "ajoute_le": "2026-11-14T15:40:55+01:00",
   "par": "session principale (TT sans agent)",
   "meta": {
@@ -75893,7 +75897,7 @@
    "lu_le": "2026-11-14T18:11+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=trysageleaf.com"
   },
-  "note_meta": "anti-transpiration vendu par advertoriaux « neurologue » : allégations santé"
+  "note_meta": "produit SANTÉ / complément : la boutique passe les critères Early de base (lue sur Meta le 14/11), mais le produit se vend par allégations santé → à trancher par Raji avant toute validation. Note d origine : anti-transpiration vendu par advertoriaux « neurologue » : allégations santé"
  },
  {
   "domaine": "almadetox.fr",
@@ -76117,7 +76121,7 @@
   },
   "priorite": "coachs",
   "rang": 72,
-  "statut": "rejete",
+  "statut": "a-trancher-raji",
   "ajoute_le": "2026-11-14T15:40:55+01:00",
   "par": "session principale (TT sans agent)",
   "meta": {
@@ -76131,7 +76135,7 @@
    "lu_le": "2026-11-14T18:22+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=civela.com"
   },
-  "note_meta": "bergamote en gélules « cholestérol » : allégations santé"
+  "note_meta": "produit SANTÉ / complément : la boutique passe les critères Early de base (lue sur Meta le 14/11), mais le produit se vend par allégations santé → à trancher par Raji avant toute validation. Note d origine : bergamote en gélules « cholestérol » : allégations santé"
  },
  {
   "domaine": "belle-surprise.com",
@@ -76205,7 +76209,7 @@
   },
   "priorite": "coachs",
   "rang": 74,
-  "statut": "rejete",
+  "statut": "a-trancher-raji",
   "ajoute_le": "2026-11-14T15:40:55+01:00",
   "par": "session principale (TT sans agent)",
   "meta": {
@@ -76219,7 +76223,7 @@
    "lu_le": "2026-11-14T18:22+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=invisibleheat.co"
   },
-  "note_meta": "crème chauffante mains vendue sur la maladie de Raynaud (« raynauds review ») : allégation santé"
+  "note_meta": "produit SANTÉ / complément : la boutique passe les critères Early de base (lue sur Meta le 14/11), mais le produit se vend par allégations santé → à trancher par Raji avant toute validation. Note d origine : crème chauffante mains vendue sur la maladie de Raynaud (« raynauds review ») : allégation santé"
  },
  {
   "domaine": "vita-bien.com",
