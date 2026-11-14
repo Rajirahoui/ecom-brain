@@ -54,4 +54,8 @@ Détails Tabouret de bar pliable BASTIAN
  • 2x tabourets de bar BASTIAN 
  • Livrés sans objet de décoration
 
+## Avis clients — 1 récupérés sur 1, 0 photos : voir avis.md
+
+- 5★ an***ez (le 10 oct. 2026, 1) : «  »
+
 Photos : 9 en galerie, 8 dans la description (dossier detail/).

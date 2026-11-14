@@ -1,0 +1,48 @@
+"""Tests du contrôle des descriptions produits (tb_descriptions_seo.controler)."""
+import pytest
+
+import tb_descriptions_seo as d
+
+SEM = ["acacia", "bois massif", "assise ronde", "chaleur", "rustique", "finition naturelle", "teck"]
+CTX = dict(mere="tabouret-de-bar-bois", suivant="tabouret-de-bar-selle", produits={"tabouret-de-bar-selle", "tabouret-de-bar-x"},
+           collections={"tabouret-de-bar-bois", "tabouret-de-bar-exterieur"}, semantique=SEM)
+MOTS = " ".join(["mot"] * 230)
+OK = (
+    "<p><strong>Un tabouret de bar en acacia</strong>, à l'<strong>assise ronde</strong>, pour la chaleur du bois. " + MOTS + "</p>"
+    "<h2>Le tabouret de bar rond en acacia</h2><p>Une <strong>finition naturelle</strong>, un esprit rustique.</p>"
+    "<h2>Quelle hauteur pour ce tabouret de bar ?</h2><p>Un <strong>plan de 100 à 105 cm</strong>.</p>"
+    "<h3>Un tabouret de bar qui sort dehors</h3><p>Voyez nos <a href=\"/collections/tabouret-de-bar-bois\">tabourets de bar en bois</a>"
+    " et le <a href=\"/products/tabouret-de-bar-selle\">tabouret de bar à selle</a>.</p>"
+)
+
+
+def test_description_conforme():
+    assert d.controler(OK, **CTX) == []
+
+
+@pytest.mark.parametrize("html, attendu", [
+    (OK.replace("<h2>Le tabouret de bar rond en acacia</h2>", "<h2>Le bois d'acacia</h2>"), "Hn sans mot-clé"),
+    (OK.replace(MOTS, "mot"), "mots"),
+    (OK.replace("<strong>finition naturelle</strong>", "finition naturelle").replace("<strong>plan de 100 à 105 cm</strong>", "plan"), "<strong>"),
+    (OK.replace('href="/collections/tabouret-de-bar-bois"', 'href="/collections/tabouret-de-bar-exterieur"'), "collection mère non liée"),
+    (OK.replace('href="/products/tabouret-de-bar-selle"', 'href="/products/tabouret-de-bar-x"'), "produit suivant non lié"),
+    (OK.replace('href="/products/tabouret-de-bar-selle"', 'href="/products/inconnu"'), "lien inconnu"),
+    (OK.replace("esprit rustique", "livraison offerte"), "mot interdit"),
+    (OK.replace("acacia", "pin").replace("chaleur", "x").replace("rustique", "x").replace("finition naturelle", "x"), "sémantique"),
+    (OK.replace("<strong>plan de 100 à 105 cm</strong>", "<strong>Un tabouret de bar en acacia</strong>"), "<strong> en double"),
+])
+def test_erreurs(html, attendu):
+    assert any(attendu in e for e in d.controler(html, **CTX)), d.controler(html, **CTX)
+
+
+def test_h1_interdit():
+    assert any("H1" in e for e in d.controler("<h1>Tabouret de bar</h1>" + OK, **CTX))
+
+
+def test_insecables_avant_ponctuation_haute():
+    assert d.insecables("hauteur ? oui : non ; bien !") == "hauteur ? oui : non ; bien !"
+
+
+def test_insecables_ne_touche_pas_les_attributs():
+    html = '<a href="/x">lien ?</a>'
+    assert d.insecables(html) == '<a href="/x">lien ?</a>'

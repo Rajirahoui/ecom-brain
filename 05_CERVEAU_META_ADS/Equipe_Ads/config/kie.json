@@ -255,16 +255,15 @@
         }
       },
       "tarif": {
-        "_source": "kie.ai/kling-o3 relevé le 14/11/2026 : 720P 15,1 cr/s (sans son natif ; avec une vidéo en entrée, aucun son n'est généré), 1080P 20,2 cr/s, 4K 75,5 cr/s.",
-        "_hypothese": "Facturé à la durée de la vidéo d'ENTRÉE (la sortie a la même durée), comme chez un autre revendeur du même modèle. Non confirmé chez kie : relever creditsConsumed au premier tirage. Si kie facture entrée + sortie, le coût réel est le double de l'estimation.",
+        "_source": "FACTURE CONSTATÉE le 14/11/2026 (tâche 35a71cb1c9584dce6d88d2cbe3aa7d49, B001 P4) : entrée 3,833 s en 720p -> creditsConsumed 87,03, soit 22,7 cr/s × durée d'ENTRÉE exacte (pas d'arrondi, pas entrée + sortie). Le 15,1 cr/s affiché sur kie.ai/kling-o3 (texte/image vers vidéo) NE S'APPLIQUE PAS à la transformation. 1080p et 4K : non constatés, mis au majorant prudent.",
         "mode": "par_seconde",
         "champ_duree": "_duree_facturee",
         "cles": [
           "resolution"
         ],
         "par": {
-          "720p": 15.1,
-          "1080p": 20.2,
+          "720p": 22.7,
+          "1080p": 75.5,
           "4k": 75.5
         }
       }

@@ -94,6 +94,21 @@
    "stock": 250
   }
  ],
- "review": {},
- "reviews": []
+ "review": {
+  "num": 1,
+  "score": 5,
+  "boutique_num": 7716,
+  "boutique_score": 4.6
+ },
+ "reviews": [
+  {
+   "score": 5,
+   "texte": "",
+   "nom": "an***ez",
+   "date": "le 10 oct. 2026",
+   "variante": "1",
+   "photos": [],
+   "goodsId": "603357506816352"
+  }
+ ]
 }

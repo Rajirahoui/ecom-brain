@@ -693,4 +693,6 @@ Prochaine passe : coach-trendtrack — par le SITE (budget API de Raji presque �
 
 - 14/11 ≈ 14h00 — **Meta, session principale** — nidou-france.fr (coussin de grossesse, FR) 10 actives depuis le 03/11 → 03/12 ; abracosdemae.com.br 7 (13/11) → 13/12 ; alexyw, soltaro.pl 0 → 21/11 ; **dozy-wake.com** : mot-clé pollué (« dozy » → Dozy Oats, Dozzi…), 0 pub vers le domaine → à relire en expression exacte.
 
+- 14/11 ≈ 14h05 — **Meta, session principale** — dozy-wake.com en expression exacte : 0 → 21/11 ; lovellia.com.tr (coussin de grossesse, TR) 16 actives depuis le 05/11 → 05/12 ; visivm.com 8 (09/11) → 09/12 ; peekandplay.store, happysquishmas.com 0 → 21/11. Heure Meta : 36 pages sur 50 (fin à 14h06, puis pause jusqu'à 14h16).
+
 Prochaine passe : TrendTrack (session principale) — **tous les axes sont lus** ; TT n'a presque pas indexé de nouvelles boutiques depuis hier. Jusqu'à ce qu'il en indexe : **1 recherche toutes les 30 min** (au lieu de 5), « nouveautés » SANS niche, créées depuis le 12/11, ≥ 5 ads, ≤ 10 fiches, tri `newest` ; dès qu'elles reviennent, reprendre la méthode 013 niche par niche sur ces nouvelles boutiques. Coach Meta : 15e heure lancée à 06h43 jusqu'à ≈ 09h00 (basse Pet Supplies à partir de paworaliving.com).
