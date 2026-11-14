@@ -1,9 +1,9 @@
 {
- "url": "https://www.temu.com/fr-en/1pc-bar-stool-360-swivel-height-adjustable-high-chair-home-kitchen-counter-chairs-bar-bar-stools-living-room-g-606676593809584.html",
+ "url": "https://www.temu.com/fr/tabouret-de-bar-1-pi%C3%A8ce-chaise-haute-pivotante-%C3%A0-360-et-%C3%A0-hauteur-r%C3%A9glable-chaises-de-comptoir-de-cuisine-et-tabourets-de-bar--salon-g-606676593809584.html",
  "goodsId": 606676593809584,
  "name": "Tabouret de bar 1 pièce, chaise haute pivotante à 360° et à hauteur réglable, chaises de comptoir de cuisine et tabourets de bar pour la maison, salon",
  "price": "65,65€-65,76€",
- "sold": "61 ventes",
+ "sold": "62 ventes",
  "gallery": [
   "https://img.kwcdn.com/product/open/a431d4dd56fa48b385eb7c47c7a55580-goods.jpeg",
   "https://img.kwcdn.com/product/open/2037c48f976a4e45ac26d566c3aa6fb4-goods.jpeg",
@@ -121,7 +121,7 @@
   {
    "spec": "Couleur:Transparent",
    "price": "65,67€",
-   "stock": 8
+   "stock": 7
   },
   {
    "spec": "Couleur:Gris",
@@ -134,6 +134,24 @@
    "stock": 3
   }
  ],
- "review": {},
- "reviews": []
+ "review": {
+  "num": 1,
+  "score": 5,
+  "boutique_num": 569,
+  "boutique_score": 4.7
+ },
+ "reviews": [
+  {
+   "score": 5,
+   "texte": "They are so beautiful I love them 🙌🙌🙌🙌❤️❤️❤️❤️❤️❤️",
+   "nom": "Ivy Sikhosana",
+   "date": "le 25 oct. 2026",
+   "variante": "Transparent",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/21674a0924/d4a15012-bfa9-4a91-8d38-56fbdc174a39_675x1200.jpeg",
+    "https://rewimg-eu.kwcdn.com/review-image/21674a0924/92df4fa8-772b-4c3f-93d7-1effc1f6446c_675x1200.jpeg"
+   ],
+   "goodsId": "606676593809584"
+  }
+ ]
 }

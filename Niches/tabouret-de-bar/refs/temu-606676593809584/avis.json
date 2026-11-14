@@ -1,0 +1,27 @@
+{
+ "goodsId": "606676593809584",
+ "total": 1,
+ "lus": 1,
+ "avis": [
+  {
+   "id": "74794370670270640",
+   "score": 5,
+   "texte": "They are so beautiful I love them 🙌🙌🙌🙌❤️❤️❤️❤️❤️❤️",
+   "nom": "Ivy Sikhosana",
+   "date": "le 25 oct. 2026",
+   "variante": "Transparent",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/21674a0924/d4a15012-bfa9-4a91-8d38-56fbdc174a39_675x1200.jpeg",
+    "https://rewimg-eu.kwcdn.com/review-image/21674a0924/92df4fa8-772b-4c3f-93d7-1effc1f6446c_675x1200.jpeg"
+   ],
+   "goodsId": "606676593809584"
+  }
+ ],
+ "urls": [
+  "https://www.temu.com/fr/api/bg/engels/reviews/similar/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/info",
+  "https://rewimg-eu.kwcdn.com/review-image/21674a0924/d4a15012-bfa9-4a91-8d38-56fbdc174a39_675x1200.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/21674a0924/92df4fa8-772b-4c3f-93d7-1effc1f6446c_675x1200.jpeg"
+ ]
+}
