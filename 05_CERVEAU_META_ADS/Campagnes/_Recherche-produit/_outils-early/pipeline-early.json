@@ -76608,7 +76608,7 @@
  },
  {
   "domaine": "ninonand.com",
-  "produit": "Magic Sculpt - Collant Premium 4 in 1",
+  "produit": "Collant polaire effet nu, gainant taille haute (Magic Sculpt 4 en 1), 39,99 €",
   "fiche": "https://ninonand.com/products/magic-sculpt-2-0-collant-premium-4-in-1",
   "prix": 39.99,
   "devise": "EUR",
@@ -76984,7 +76984,7 @@
  },
  {
   "domaine": "lindraco.com",
-  "produit": "Kneeva™ – Knestøtte for Stabilitet & Komfort",
+  "produit": "Genouillère Kneeva à molette de serrage (BOA) et coussinet rotulien, 599 NOK",
   "fiche": "https://lindraco.com/products/kneeva%E2%84%A2-knestotte-for-stabilitet-komfort",
   "prix": 499,
   "devise": "NOK",
@@ -77027,7 +77027,9 @@
    "lu_le": "2026-11-14T19:05+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=lindraco.com"
   },
-  "note_meta": "✅ VALIDÉ 14/11 19h06 (boutique) : 785 actives, 24 inactives, 1re pub 30/08, 82/100 de plus d un mois, 0 de plus de 3 mois, vers la fiche. Genouillère « Kneeva » (NO + DK) — même famille que ankole.pl."
+  "note_meta": "✅ VALIDÉ 14/11 19h06 (boutique) : 785 actives, 24 inactives, 1re pub 30/08, 82/100 de plus d un mois, 0 de plus de 3 mois, vers la fiche. Genouillère « Kneeva » (NO + DK) — même famille que ankole.pl.",
+  "ae": "https://fr.aliexpress.com/item/1005012816500758.html",
+  "ae_comparaison": "même genouillère tricotée grise à molette rotative et coussinet de rotule"
  },
  {
   "domaine": "peonelle.com",
@@ -98116,6 +98118,1078 @@
   "rang": 804,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:05:23+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "f80xef-mh.myshopify.com",
+  "produit": "Ultra-Lightweight Folding Mobility Scooter – Portable Travel Scooter with Removable Lithium Battery",
+  "fiche": "https://f80xef-mh.myshopify.com/products/ultra-lightweight-folding-travel-mobility-scooter-with-removable-lithium-battery",
+  "prix": 144.79,
+  "devise": "CAD",
+  "niche": "Sports & Outdoors",
+  "passe": "C28 resserrer Sports × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h08) p1",
+  "tt": {
+   "ads": 11,
+   "fiches": 12,
+   "creation": "2026-09-05",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    0,
+    1,
+    10,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 805,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:08:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "amparacare.click",
+  "produit": "Support Fabi’s Treatment — E-book Gift: Momentos para Compartir",
+  "fiche": "https://amparacare.click/products/support-fabi-s-treatment-gift-ampara-care-complete-library",
+  "prix": 20,
+  "devise": "USD",
+  "niche": "Sports & Outdoors",
+  "passe": "C28 resserrer Sports × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h08) p1",
+  "tt": {
+   "ads": 14,
+   "fiches": 18,
+   "creation": "2026-09-08",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    1,
+    7,
+    19,
+    25,
+    59,
+    1,
+    10,
+    5
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 806,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:08:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "co2fit.com.br",
+  "produit": "Boné Tactel Esportivo Unissex Leve Respirável e Confortável para Corrida Ciclismo e Treino Outdoor",
+  "fiche": "https://co2fit.com.br/products/bone-tactel-esportivo-unissex-leve-respiravel-e-confortavel-para-corrida-ciclismo-e-treino-outdoor",
+  "prix": 69.9,
+  "devise": "BRL",
+  "niche": "Sports & Outdoors",
+  "passe": "C28 resserrer Sports × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h08) p1",
+  "tt": {
+   "ads": 26,
+   "fiches": 20,
+   "creation": "2026-10-07",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    5,
+    9,
+    23
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 807,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:08:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "warmhat.org",
+  "produit": "2-piece integrated flannel warm face mask and hat",
+  "fiche": "https://warmhat.org/products/123",
+  "prix": 34.99,
+  "devise": "USD",
+  "niche": "Sports & Outdoors",
+  "passe": "C28 resserrer Sports × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h08) p1",
+  "tt": {
+   "ads": 15,
+   "fiches": 13,
+   "creation": "2026-08-18",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    15,
+    15
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 808,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:08:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "traceflint.com",
+  "produit": "Ravine FieldOps™ Pro",
+  "fiche": "https://traceflint.com/products/ravine-fieldops-pro",
+  "prix": 124.99,
+  "devise": "USD",
+  "niche": "Sports & Outdoors",
+  "passe": "C28 resserrer Sports × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h08) p1",
+  "tt": {
+   "ads": 13,
+   "fiches": 9,
+   "creation": "2026-09-29",
+   "w1": "2026-10-05",
+   "visites": 3441,
+   "courbe": [
+    12,
+    13,
+    17,
+    20,
+    4,
+    21
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 809,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:08:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "oddterrain.com",
+  "produit": "TARKA Cloud™ - Self Inflating Sleeping Pad",
+  "fiche": "https://oddterrain.com/products/tarka-cloudtm-self-inflating-sleeping-pad",
+  "prix": 119.93,
+  "devise": "USD",
+  "niche": "Sports & Outdoors",
+  "passe": "C28 resserrer Sports × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h08) p1",
+  "tt": {
+   "ads": 22,
+   "fiches": 100,
+   "creation": "2026-09-23",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    11,
+    17,
+    4,
+    15,
+    23
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 810,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:08:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "comprez.store",
+  "produit": "Comprez™ Achilles Running Sleeve (Pair)",
+  "fiche": "https://comprez.store/products/comprez%E2%84%A2-achilles-running-sleeve",
+  "prix": 79.9,
+  "devise": "USD",
+  "niche": "Sports & Outdoors",
+  "passe": "C28 resserrer Sports × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h08) p1",
+  "tt": {
+   "ads": 28,
+   "fiches": 6,
+   "creation": "2026-08-24",
+   "w1": "2026-09-07",
+   "visites": 2682,
+   "courbe": [
+    18,
+    24,
+    31,
+    34,
+    44,
+    43,
+    29,
+    29,
+    25,
+    23
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 811,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:08:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nqea0w-rb.myshopify.com",
+  "produit": "Agarre Extremo — 60 ml",
+  "fiche": "https://nqea0w-rb.myshopify.com/products/agarre-extremo-magnesio-liquido-60-ml",
+  "prix": 79900,
+  "devise": "COP",
+  "niche": "Sports & Outdoors",
+  "passe": "C28 resserrer Sports × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h08) p1",
+  "tt": {
+   "ads": 10,
+   "fiches": 1,
+   "creation": "2026-10-09",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    1,
+    0,
+    0,
+    3,
+    6
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 812,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:08:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "centrocampofc.com",
+  "produit": "Tuta Calcio Juventus 26/27",
+  "fiche": "https://centrocampofc.com/products/insieme-tuta-calcio-juventus-26-27",
+  "prix": 73,
+  "devise": "EUR",
+  "niche": "Sports & Outdoors",
+  "passe": "C28 resserrer Sports × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h08) p1",
+  "tt": {
+   "ads": 13,
+   "fiches": 4385,
+   "creation": "2026-10-08",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    5,
+    4,
+    8,
+    8,
+    12,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 813,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:08:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "deutschoutfit.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Sports & Outdoors",
+  "passe": "C28 resserrer Sports × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h08) p1",
+  "tt": {
+   "ads": 23,
+   "fiches": null,
+   "creation": "2026-08-18",
+   "w1": "2026-08-24",
+   "visites": 0,
+   "courbe": [
+    25,
+    35,
+    0,
+    33,
+    39,
+    67,
+    22,
+    55,
+    101,
+    115,
+    54,
+    27
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 814,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:08:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "checkncheer.com",
+  "produit": "Name & Number Embroidery",
+  "fiche": "https://checkncheer.com/products/name-number-embroidery",
+  "prix": 0,
+  "devise": "USD",
+  "niche": "Sports & Outdoors",
+  "passe": "C28 resserrer Sports × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h08) p1",
+  "tt": {
+   "ads": 10,
+   "fiches": 33,
+   "creation": "2026-09-16",
+   "w1": "2026-09-28",
+   "visites": 6376,
+   "courbe": [
+    3,
+    19,
+    22,
+    20,
+    13,
+    6,
+    7
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 815,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:08:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "morivawear.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Sports & Outdoors",
+  "passe": "C28 resserrer Sports × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h08) p1",
+  "tt": {
+   "ads": 18,
+   "fiches": null,
+   "creation": "2026-09-07",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    22,
+    118,
+    14,
+    0,
+    1,
+    31,
+    67,
+    66,
+    65,
+    26
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 816,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:08:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "skidmasker.se",
+  "produit": "Drunk Unc",
+  "fiche": "https://skidmasker.se/products/drunk-unc",
+  "prix": 299,
+  "devise": "SEK",
+  "niche": "Sports & Outdoors",
+  "passe": "C28 resserrer Sports × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h08) p1",
+  "tt": {
+   "ads": 14,
+   "fiches": 6,
+   "creation": "2026-10-06",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    10,
+    14,
+    25,
+    25,
+    13,
+    14
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 817,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:08:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "valleydreams.com.ar",
+  "produit": "Valley Dreams 'Sea Cluster' (Pluto Clustered) Hoodie Cierre Negro",
+  "fiche": "https://valleydreams.com.ar/products/vale-forever-sea-cluster-pluto-clustered-hoodie-cierre-negro",
+  "prix": 94990,
+  "devise": "ARS",
+  "niche": "Sports & Outdoors",
+  "passe": "C28 resserrer Sports × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h08) p1",
+  "tt": {
+   "ads": 18,
+   "fiches": 64,
+   "creation": "2026-09-02",
+   "w1": "2026-09-14",
+   "visites": 89,
+   "courbe": [
+    3,
+    0,
+    4,
+    20,
+    5,
+    2,
+    4,
+    5,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 818,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:08:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "draftzone.mx",
+  "produit": "Conector pop de repuesto para cinturón de flag football (par)",
+  "fiche": "https://draftzone.mx/products/conector-pop-repuesto-cinturon-flag-football",
+  "prix": 119,
+  "devise": "MXN",
+  "niche": "Sports & Outdoors",
+  "passe": "C28 resserrer Sports × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h08) p1",
+  "tt": {
+   "ads": 10,
+   "fiches": 12,
+   "creation": "2026-09-17",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    7,
+    8,
+    7
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 819,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:08:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nordlimit.com",
+  "produit": "ColdLimit Bouclier anti-froid",
+  "fiche": "https://nordlimit.com/products/cold-limit-bouclier-anti-froid",
+  "prix": 59,
+  "devise": "EUR",
+  "niche": "Sports & Outdoors",
+  "passe": "C28 resserrer Sports × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h08) p1",
+  "tt": {
+   "ads": 12,
+   "fiches": 2,
+   "creation": "2026-10-24",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    9,
+    0,
+    3
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 820,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:08:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "luciellofficial.com",
+  "produit": "LUCIELL Jewelry & Gift Pouch",
+  "fiche": "https://luciellofficial.com/products/luciell-gift-pouch",
+  "prix": 14.9,
+  "devise": "USD",
+  "niche": "Sports & Outdoors",
+  "passe": "C28 resserrer Sports × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h08) p1",
+  "tt": {
+   "ads": 13,
+   "fiches": 99,
+   "creation": "2026-10-14",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    15,
+    15,
+    16,
+    0,
+    4
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 821,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:08:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "happymilesclub.com",
+  "produit": "Run Like a Girl",
+  "fiche": "https://happymilesclub.com/products/run-like-a-girl",
+  "prix": 29.99,
+  "devise": "USD",
+  "niche": "Sports & Outdoors",
+  "passe": "C28 resserrer Sports × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h08) p1",
+  "tt": {
+   "ads": 13,
+   "fiches": 250,
+   "creation": "2026-08-25",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    12,
+    7,
+    9,
+    6,
+    16
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 822,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:08:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "minigangbr.com",
+  "produit": "Camiseta Oversized Infantil \"Pernalonga\"",
+  "fiche": "https://minigangbr.com/products/camiseta-oversized-infantil-mcqueen-copia",
+  "prix": 89.9,
+  "devise": "BRL",
+  "niche": "Sports & Outdoors",
+  "passe": "C28 resserrer Sports × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h08) p1",
+  "tt": {
+   "ads": 21,
+   "fiches": 25,
+   "creation": "2026-09-26",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    6,
+    7
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 823,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:08:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "running.elevifylab.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Sports & Outdoors",
+  "passe": "C28 resserrer Sports × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h08) p1",
+  "tt": {
+   "ads": 16,
+   "fiches": null,
+   "creation": "2026-08-16",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    16,
+    48,
+    35,
+    26,
+    19,
+    15
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 824,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:08:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "padelcare.com.ar",
+  "produit": "Plantillas PadelCare",
+  "fiche": "https://padelcare.com.ar/products/padelcare-plantillas-padelcare",
+  "prix": 49990,
+  "devise": "ARS",
+  "niche": "Sports & Outdoors",
+  "passe": "C28 resserrer Sports × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h08) p1",
+  "tt": {
+   "ads": 29,
+   "fiches": 2,
+   "creation": "2026-09-04",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    2,
+    5,
+    8,
+    12,
+    9,
+    7,
+    21,
+    29
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 825,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:08:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "stonestrideco.com",
+  "produit": "Mid Waterproof PRO + FREE SOCKS",
+  "fiche": "https://stonestrideco.com/products/mid-waterproof-pro-free-socks",
+  "prix": 109,
+  "devise": "USD",
+  "niche": "Sports & Outdoors",
+  "passe": "C28 resserrer Sports × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h08) p1",
+  "tt": {
+   "ads": 19,
+   "fiches": 39,
+   "creation": "2026-10-08",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    6,
+    10,
+    20,
+    11,
+    20,
+    18
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 826,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:08:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "gripium.es",
+  "produit": "Overgrip Dry Pro – Para Manos Sudadas",
+  "fiche": "https://gripium.es/products/gripium-dry-pro",
+  "prix": 9.9,
+  "devise": "EUR",
+  "niche": "Sports & Outdoors",
+  "passe": "C28 resserrer Sports × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h08) p1",
+  "tt": {
+   "ads": 10,
+   "fiches": 7,
+   "creation": "2026-10-12",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    4,
+    10,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 827,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:08:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "paladinchile.cl",
+  "produit": "PALAdín · Soporte de Codo para Pádel",
+  "fiche": "https://paladinchile.cl/products/portacodo",
+  "prix": 27990,
+  "devise": "CLP",
+  "niche": "Sports & Outdoors",
+  "passe": "C28 resserrer Sports × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h08) p1",
+  "tt": {
+   "ads": 16,
+   "fiches": 2,
+   "creation": "2026-10-02",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    7,
+    2,
+    0,
+    7,
+    17
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 828,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:08:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "arenaborn.com",
+  "produit": "Patch - Argentina World Cup 2026 Set",
+  "fiche": "https://arenaborn.com/products/patch-world-cup-2026-set",
+  "prix": 10,
+  "devise": "USD",
+  "niche": "Sports & Outdoors",
+  "passe": "C28 resserrer Sports × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h08) p1",
+  "tt": {
+   "ads": 29,
+   "fiches": 2148,
+   "creation": "2026-09-17",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    4,
+    23,
+    23,
+    12,
+    14,
+    23
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 829,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:08:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "wildsoulwear.com",
+  "produit": "I NEED A HUGE FISH",
+  "fiche": "https://wildsoulwear.com/products/i-need-a-huge-fish-1",
+  "prix": 44.99,
+  "devise": "AUD",
+  "niche": "Sports & Outdoors",
+  "passe": "C28 resserrer Sports × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h08) p1",
+  "tt": {
+   "ads": 11,
+   "fiches": 284,
+   "creation": "2026-09-12",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    4,
+    3,
+    2,
+    0,
+    4,
+    0,
+    2,
+    4,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 830,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:08:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "vendettasociety.shop",
+  "produit": "Vice City Jersey",
+  "fiche": "https://vendettasociety.shop/products/vice-city-jersey",
+  "prix": 54.95,
+  "devise": "BRL",
+  "niche": "Sports & Outdoors",
+  "passe": "C28 resserrer Sports × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h08) p1",
+  "tt": {
+   "ads": 25,
+   "fiches": 34,
+   "creation": "2026-08-18",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    9,
+    22,
+    21,
+    23,
+    25
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 831,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:08:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "zavex.store",
+  "produit": "Adidas Adistar 3",
+  "fiche": "https://zavex.store/products/adistar-3-running-shoes-new-york",
+  "prix": 349,
+  "devise": "MAD",
+  "niche": "Sports & Outdoors",
+  "passe": "C28 resserrer Sports × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h08) p1",
+  "tt": {
+   "ads": 15,
+   "fiches": 8,
+   "creation": "2026-08-27",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    8,
+    5,
+    12,
+    18,
+    12,
+    10,
+    12,
+    8,
+    9
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 832,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:08:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "merenguestore.com",
+  "produit": "Camiseta Real Madrid Segunda Equipación Manga Larga 26/27",
+  "fiche": "https://merenguestore.com/products/camiseta-real-madrid-segunda-equipacion-manga-larga-26-27",
+  "prix": 54.9,
+  "devise": "BRL",
+  "niche": "Sports & Outdoors",
+  "passe": "C28 resserrer Sports × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h08) p1",
+  "tt": {
+   "ads": 15,
+   "fiches": 31,
+   "creation": "2026-09-10",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    3,
+    4,
+    15,
+    25,
+    13,
+    33,
+    20
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 833,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:08:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "bazearg.com",
+  "produit": "BOCA NFL 2.0",
+  "fiche": "https://bazearg.com/products/camiseta-boca-nfl",
+  "prix": 65000,
+  "devise": "ARS",
+  "niche": "Sports & Outdoors",
+  "passe": "C28 resserrer Sports × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h08) p1",
+  "tt": {
+   "ads": 27,
+   "fiches": 3,
+   "creation": "2026-08-30",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    9,
+    17,
+    20,
+    26
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 834,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:08:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "gradafc.com",
+  "produit": "Camiseta Real Madrid x La Mafia del Amor",
+  "fiche": "https://gradafc.com/products/camiseta-real-madrid-x-la-mafia-del-amor",
+  "prix": 32.95,
+  "devise": "EUR",
+  "niche": "Sports & Outdoors",
+  "passe": "C28 resserrer Sports × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h08) p1",
+  "tt": {
+   "ads": 23,
+   "fiches": 1122,
+   "creation": "2026-09-24",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    11,
+    8,
+    18
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 835,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:08:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "aussiestylehub.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Sports & Outdoors",
+  "passe": "C28 resserrer Sports × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h08) p1",
+  "tt": {
+   "ads": 12,
+   "fiches": null,
+   "creation": "2026-09-15",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    13,
+    44,
+    44,
+    54,
+    84,
+    51,
+    14,
+    18,
+    6
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 836,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:08:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "heronputters.com",
+  "produit": "Heron 01 Zero Torque Putter",
+  "fiche": "https://heronputters.com/products/heron-01-zero-torque-putter",
+  "prix": 99,
+  "devise": "GBP",
+  "niche": "Sports & Outdoors",
+  "passe": "C28 resserrer Sports × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h08) p1",
+  "tt": {
+   "ads": 18,
+   "fiches": 2,
+   "creation": "2026-08-19",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    2,
+    10,
+    12,
+    16,
+    13
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 837,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:08:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "voultie.shop",
+  "produit": "Georgetown Shoes",
+  "fiche": "https://voultie.shop/products/georgetown",
+  "prix": 99.9,
+  "devise": "USD",
+  "niche": "Sports & Outdoors",
+  "passe": "C28 resserrer Sports × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h08) p1",
+  "tt": {
+   "ads": 10,
+   "fiches": 39,
+   "creation": "2026-09-21",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    10,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 838,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:08:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "seekatouring.com",
+  "produit": "Seeka Fibreglass Paddle",
+  "fiche": "https://seekatouring.com/products/seeka-paddle-fiberglass",
+  "prix": 169,
+  "devise": "AUD",
+  "niche": "Sports & Outdoors",
+  "passe": "C28 resserrer Sports × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h08) p1",
+  "tt": {
+   "ads": 10,
+   "fiches": 7,
+   "creation": "2026-08-29",
+   "w1": "2026-10-19",
+   "visites": 18,
+   "courbe": [
+    3,
+    10,
+    10,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 839,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:08:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "eurowayve.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Sports & Outdoors",
+  "passe": "C28 resserrer Sports × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h08) p1",
+  "tt": {
+   "ads": 11,
+   "fiches": null,
+   "creation": "2026-09-03",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    4,
+    27,
+    37,
+    27,
+    33,
+    31,
+    8,
+    0,
+    3,
+    2,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 840,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:08:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "myaussiestyle.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Sports & Outdoors",
+  "passe": "C28 resserrer Sports × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h08) p1",
+  "tt": {
+   "ads": 11,
+   "fiches": null,
+   "creation": "2026-09-15",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    10,
+    43,
+    40,
+    22,
+    14,
+    14,
+    10,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 841,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:08:49+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
