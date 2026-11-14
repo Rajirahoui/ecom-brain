@@ -846,4 +846,6 @@ Prochaine passe : coach-trendtrack — par le SITE (budget API de Raji presque �
 - 14/11 ≈ 21h28 — **TT C14 Cadeaux p2** : 29 en file. 
 - 14/11 ≈ 21h40 — **Meta** (témoin 613 ✅) — rove-lane.com rejeté (11 673 inactives pour 194 actives) ; goddessbites.com (accueil) rejeté ; laewi.com (JP, depuis le 05/11) → à surveiller ; usepostglp.com 0.
 
+- 14/11 ≈ 21h48 — ✅ **VALIDÉ (boutique) : sleepclub-au.com** — couette 2 en 1 sans housse à séchage rapide (AU : 302 actives, 0 inactive, 1re 10/09, 17/79 de plus d'un mois) · fiche https://sleepclub-au.com/products/doona · pubs https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=sleepclub-au.com — même tendance chez try-nuvex.com (CloudWrap, en file) et **cosylanehome.com (DreamCover, FR)**. thefeetsociety.store → rejeté ; meinegesunda.com, spnutrition-usa.live (santé, récents) → à surveiller ; officialmelaboo.com 0. **TT C15 Beauté p2** : rien de neuf (tout déjà en file).
+
 Prochaine passe : Meta reprend à 16h58 (témoin puis file « coachs » : kurohealth.de, izvorulsanatatii.ro…). TT : C11 niche Électronique, C12 Sports & Plein air, C13 Auto, C14 Beauté, puis Bébé (nicheSubs), puis langues de / es / it / nl, prix du best-seller 30-100, Pépites (weekly-gems) et Top Scaling ; pages 2 de C2, C3, C8 quand les niches seront faites.

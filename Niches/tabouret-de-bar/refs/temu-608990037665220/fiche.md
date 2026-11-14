@@ -21,7 +21,7 @@
 
 - undefined. Points de liste : Dispose d'une hauteur de siège de 80 cm, idéale pour les surfaces de travail élevées et les lieux de rassemblement ; Siège en panneau laminé durable, 32 x 32 cm, fini en chêne artisanal doré riche ; Construction en bois de pin massif avec des pieds droits, finis en blanc, pour un soutien fiable ; Esthétique chic et sans complexité qui s'intègre parfaitement aux environnements modernes et traditionnels ; Prêt à être apprécié dès la sortie de la boîte - aucun assemblage requis.
 
-## Avis clients (0 lus sur 0, note 0 ; boutique 4.2 sur 51 avis)
+## Avis clients — 0 récupérés sur 0, 0 photos : voir avis.md
 
 
 Photos : 4 en galerie, 1 dans la description (dossier detail/).

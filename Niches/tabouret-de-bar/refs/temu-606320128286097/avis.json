@@ -1,0 +1,43 @@
+{
+ "goodsId": "606320128286097",
+ "total": 3,
+ "lus": 3,
+ "avis": [
+  {
+   "id": "74784585593970065",
+   "score": 5,
+   "texte": "",
+   "nom": "ya***ir",
+   "date": "le 16 oct. 2026",
+   "variante": "Noir / 2 pièces",
+   "photos": [],
+   "goodsId": "606320128286097"
+  },
+  {
+   "id": "74713644075638161",
+   "score": 5,
+   "texte": "",
+   "nom": "Romane Perrin",
+   "date": "le 12 août 2026",
+   "variante": "【Beige】 / 2 pièces",
+   "photos": [],
+   "goodsId": "606320128286097"
+  },
+  {
+   "id": "74713987756907921",
+   "score": 5,
+   "texte": "",
+   "nom": "Manuela Neraud",
+   "date": "le 12 août 2026",
+   "variante": "【Beige】 / 2 pièces",
+   "photos": [],
+   "goodsId": "606320128286097"
+  }
+ ],
+ "similaires_ecartes": 0,
+ "urls": [
+  "https://www.temu.com/fr/api/bg/engels/reviews/similar/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/info"
+ ]
+}

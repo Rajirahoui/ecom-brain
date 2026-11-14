@@ -34638,7 +34638,7 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
   "par": "coach-trendtrack",
-  "rang": 141
+  "rang": -20000
  },
  {
   "domaine": "tryaxivo.com",
@@ -82211,7 +82211,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 216,
+  "rang": -20000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:03:03+01:00",
   "par": "session principale (TT sans agent)"
@@ -108839,9 +108839,22 @@
   },
   "priorite": "coachs",
   "rang": -8871,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T20:21:24+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 320,
+   "lues": 130,
+   "plus_ancienne": "2026-11-10",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T21:46+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=spnutrition-usa.live"
+  },
+  "revoir_le": "2026-12-10",
+  "note_meta": "gummies magnésium (complément), depuis le 10/11"
  },
  {
   "domaine": "getnorvella.com",
@@ -109161,9 +109174,22 @@
   },
   "priorite": "coachs",
   "rang": -8863,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T20:21:24+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "lues": 0,
+   "plus_ancienne": null,
+   "plus_1_mois": null,
+   "plus_3_mois": null,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T21:46+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=officialmelaboo.com"
+  },
+  "revoir_le": "2026-11-21",
+  "note_meta": "0 pub active"
  },
  {
   "domaine": "livia-lab.store",
@@ -109220,13 +109246,25 @@
   },
   "priorite": "coachs",
   "rang": -8861,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T20:21:24+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 324,
+   "lues": 80,
+   "plus_ancienne": "2026-10-26",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T21:46+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=thefeetsociety.store"
+  },
+  "note_meta": "chaînes de cheville, pubs vers la collection"
  },
  {
   "domaine": "sleepclub-au.com",
-  "produit": "DeepSleep Doona – The quick-drying 2-in-1 doona that means you can ditch the bed linen.",
+  "produit": "Couette 2 en 1 sans housse, séchage rapide (DeepSleep Doona)",
   "fiche": "https://sleepclub-au.com/products/doona",
   "prix": 129.99,
   "devise": "AUD",
@@ -109253,9 +109291,22 @@
   },
   "priorite": "coachs",
   "rang": -8860,
-  "statut": "a-valider",
+  "statut": "valide",
   "ajoute_le": "2026-11-14T20:37:10+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 302,
+   "lues": 79,
+   "plus_ancienne": "2026-09-10",
+   "plus_1_mois": 17,
+   "plus_3_mois": 0,
+   "liens": "48× pages/summer-sleep | 27× products/doona",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T21:46+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=sleepclub-au.com"
+  },
+  "note_meta": "✅ VALIDÉ 14/11 21h48 (boutique) : 302 actives, 0 inactive, 1re pub 10/09, 17/79 de plus d un mois, vers la fiche + advertorial. Couette 2 en 1 sans housse à séchage rapide (DeepSleep Doona, AU). Même tendance : try-nuvex.com (CloudWrap), cosylanehome.com (DreamCover, FR).",
+  "valide_le": "2026-11-14"
  },
  {
   "domaine": "meinegesunda.com",
@@ -109281,9 +109332,22 @@
   },
   "priorite": "coachs",
   "rang": -8859,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T20:37:10+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 169,
+   "lues": 17,
+   "plus_ancienne": "2026-10-17",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T21:46+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=meinegesunda.com"
+  },
+  "revoir_le": "2026-11-17",
+  "note_meta": "patchs magnésium (santé, advertoriaux douleurs nerveuses), depuis le 17/10"
  },
  {
   "domaine": "heptasports.com",
