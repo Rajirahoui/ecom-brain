@@ -42,7 +42,7 @@
     assign cl_t = 16
   endif
 -%}
-<span class="cl-etoiles cl-etoiles-{{ cl_v }}" style="display: flex; align-items: center; gap: 6px; flex-wrap: wrap;{% if cl_v == 'fiche' %} margin-top: -12px; color: #273444;{% endif %} font-size: {% if cl_v == 'carte' %}13px{% else %}14px{% endif %}">
+<span class="cl-etoiles cl-etoiles-{{ cl_v }}" style="display: flex; align-items: center; gap: 6px; flex-wrap: wrap;{% if cl_v == 'fiche' %} margin-bottom: -12px; color: #273444;{% endif %} font-size: {% if cl_v == 'carte' %}13px{% else %}14px{% endif %}">
   <span style="display: flex; gap: 1px" role="img" aria-label="{{ cl_txt }} sur 5">
     {%- for i in (1..5) -%}
       {%- if i <= cl_pleines -%}<svg width="{{ cl_t }}" height="{{ cl_t }}" viewBox="0 0 24 24" fill="#F2B441" stroke="#B97A0B" stroke-width="1.2" aria-hidden="true"><path d="M12 2l3 6.5 7 .8-5.2 4.7 1.4 6.9L12 17.5 5.8 20.9l1.4-6.9L2 9.3l7-.8z"></path></svg>
