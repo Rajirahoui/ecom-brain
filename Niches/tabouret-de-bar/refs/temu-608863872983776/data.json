@@ -3,7 +3,7 @@
  "goodsId": 608863872983776,
  "name": "Ensemble de 2 tabourets de bar de style médiéval (Orange), 60X50X103 cm avec assise et dossier rembourrés, pieds en bois massif avec réglage de la hauteur, à monter soi-même pour usage domestique.",
  "price": "89,61€",
- "sold": "1 vente",
+ "sold": "3 ventes",
  "gallery": [
   "https://img-eu.kwcdn.com/local-goods-img/bf8ee8a7/c1bb24bb-befb-4444-a35e-c94a0a5427a4/f486274e04fe508456ff7ef6b0d5d737.jpeg.a.jpg",
   "https://img-eu.kwcdn.com/local-goods-img/739a2205/1179c3a6-6ebc-4f7e-985b-61515af65273/42b2a3807b346cbd735e618ffa5286f5.jpeg.a.jpg",
@@ -82,9 +82,14 @@
   {
    "spec": "Articles:Orange + Velours + Mousse",
    "price": "89,61€",
-   "stock": 52
+   "stock": 50
   }
  ],
- "review": {},
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 544,
+  "boutique_score": 4.4
+ },
  "reviews": []
 }
