@@ -1,66 +1,68 @@
 ---
-seo_titre: "Tabouret de bar industriel, métal noir | Le Tabouret de Bar"
-seo_description: "Donnez un esprit atelier à votre cuisine : tabouret de bar industriel en métal noir et décor bois, sans dossier ou empilable, de 66,5 à 76 cm."
-intro: "Le **tabouret de bar industriel** sort tout droit de l'atelier : **métal noir**, plateau décor bois, repose-pieds en barre. Sans dossier, empilable ou capitonné, il donne à l'îlot un franc esprit loft."
+seo_titre: "Tabouret de bar industriel en métal | Le Tabouret de Bar"
+seo_description: "Optez pour un tabouret de bar industriel : métal noir et décor bois vieilli, empilable par quatre, métal blanc à dossier bois, de 66,5 à 76 cm."
+intro: "Le **tabouret de bar industriel** amène l'atelier dans la cuisine : du métal noir, des tubes carrés, un bois qui a l'air d'avoir vécu. Sans dossier, **empilable** ou à dossier, de 66,5 à 76 cm d'assise."
 bouton: "Tout savoir sur le tabouret de bar industriel"
 ---
 
-## Le tabouret de bar industriel, l'esprit usine à la maison
+## Le tabouret de bar industriel, l'esprit atelier dans la cuisine
 
-Le style industriel naît dans les lofts new-yorkais des années 1970, quand artistes et familles investissent d'anciennes usines. On y garde la **brique**, les poutres d'acier et le mobilier d'atelier : tabourets à vis, chaises en tôle comme celles de Tolix, sorties des usines d'Autun. Un tabouret de bar industriel en reprend les codes : **acier brut** ou noirci, **soudures apparentes**, rivets, plateau en bois patiné.
+Le style industriel est né dans les anciennes usines reconverties en appartements, les **lofts** de New York des années 1970 : briques apparentes, poutres en acier, verrières. Ses sièges viennent des ateliers. En France, Xavier Pauchard façonnait dès les années 1930, à Autun, des sièges en tôle d'acier qui ont fini dans tous les cafés. Un tabouret de bar industriel garde ce **style atelier** : métal noir, acier brut, soudures apparentes, bois recyclé ou patiné.
 
-Chez nous, l'esprit atelier passe par le métal noir, le décor bois et des **repose-pieds en barre**, sur des modèles avec ou sans dossier. Le modèle tout métal, empilable, monte à 76 cm avec des barreaux sur les quatre côtés.
+## Ce qui fait un vrai tabouret de bar industriel
 
-## Les modèles de tabouret de bar industriel
+Deux choses, plus que la couleur : une structure qu'on voit et qui tient, une assise qui raconte l'usure.
 
-L'esprit atelier se décline en plusieurs silhouettes. Elles se distinguent surtout par leur assise, et par la place qu'elles prennent autour de l'îlot.
+### La structure d'un tabouret de bar industriel
 
-### Tabouret de bar industriel sans dossier
+Le métal se montre au lieu de se cacher.
 
-Le plus fidèle aux ateliers : un **plateau décor bois** sur un piètement noir, qui disparaît sous le plan.
+#### Tabouret de bar industriel en tubes carrés
 
-#### Tabouret de bar industriel à assise carrée
+Nos modèles sans dossier, à 71 et 72 cm, reposent sur des **tubes carrés** en acier noir mat, reliés par un cadre ou deux cerclages qui servent de repose-pieds.
 
-Notre modèle carré, plateau décor bois rustique, s'assoit à 72 cm et se vend par quatre.
+#### Tabouret de bar industriel à renfort en X
 
-#### Tabouret de bar industriel à assise ronde
+Sous l'assise, un **renfort en X** rigidifie le tabouret empilable en métal noir comme notre modèle en métal blanc à dossier en bois.
 
-En noir et bois vieilli, à 71 cm, il est cerclé de deux anneaux d'acier qui servent de repose-pieds.
+### L'assise d'un tabouret de bar industriel
 
-### Tabouret de bar industriel avec dossier
+Nos assises carrées ou rondes portent un **décor bois vieilli** ou rustique, imprimé sur un panneau de fibres : plus léger et plus régulier qu'une planche, nous l'écrivons tel quel sur la fiche.
 
-Pour les repas, le **métal blanc** à dossier en bois et assise ronde rembourrée, à 75,5 cm, ou le simili cuir cognac sur quatre pieds d'acier gardent l'esprit atelier avec plus de confort.
+## Tabouret de bar industriel empilable : la bonne idée pour un petit espace
 
-## Le tabouret de bar industriel convient-il à une petite cuisine ?
+Quand la cuisine est petite, les tabourets empilés prennent la **place d'un seul**. Notre modèle en métal noir, vendu par quatre, se range en pile contre un mur ; sa **poignée découpée** dans l'assise sert à le porter d'une main. À 76 cm d'assise, il se met à un bar ou à une table haute de 100 à 105 cm.
 
-Oui, surtout sans dossier. Un tabouret de bar industriel sans dossier se glisse entièrement sous le plan et libère le passage ; son piètement ajouré laisse voir le sol, ce qui allège la pièce. Le modèle empilable se range en colonne quand on n'en a pas besoin. Réservez seulement le métal brut aux pièces sèches : la vapeur d'une cuisine fermée l'oxyde vite, et le style atelier n'aime pas la rouille.
+## Un tabouret de bar industriel peut-il être confortable ?
 
-## Tabouret de bar industriel en métal brut ou thermolaqué : lequel rouille le moins ?
+Le métal a la réputation d'être dur et froid, et c'est vrai pour un repas long. Deux modèles corrigent ce défaut : le métal blanc à **assise ronde rembourrée**, avec un dossier bas en bois clair, et le **simili cuir cognac** capitonné sur quatre pieds en acier, à 66,5 cm. Pour les autres, une galette en lin ou en simili se pose sur l'assise et se retire pour le ménage.
 
-Le thermolaqué. L'**acier thermolaqué** reçoit une poudre cuite au four, qui forme une couche épaisse et étanche ; le métal brut n'est protégé que par un vernis ou une cire, et des points de rouille apparaissent au moindre éclat. Pour garder la patine sans la rouille, essuyez l'eau tout de suite et passez une cire microcristalline une fois par an.
+## À quelle hauteur prendre un tabouret de bar industriel ?
 
-Pour une note plus douce, voyez nos [tabourets de bar en rotin](/collections/tabouret-de-bar-rotin) ; pour le duo des matières, nos [tabourets de bar bois et métal](/collections/tabouret-de-bar-bois-et-metal).
+Mesurez votre plan, puis retirez 25 à 30 cm. Un îlot de 90 à 100 cm appelle nos modèles à 66,5, 71 ou 72 cm ; un **bar de 105 cm** appelle les 75,5 et 76 cm. Le **repose-pieds** compte autant : en barre ou en cadre, il doit tomber sous les talons.
+
+Pour une matière plus douce, voyez nos [tabourets de bar en rotin](/collections/tabouret-de-bar-rotin) ; pour la même allure en plus chaud, nos [tabourets de bar bois et métal](/collections/tabouret-de-bar-bois-et-metal).
 
 <!-- faq -->
 
 ## Vos questions sur le tabouret de bar industriel
 
-### Un tabouret de bar industriel est-il confortable ?
+### Un tabouret de bar industriel raye-t-il le carrelage ?
 
-Pour un café ou un apéritif, oui. Pour un repas long, un modèle sans dossier fatigue vite : choisissez alors un tabouret industriel à dossier ou à assise rembourrée.
+Pas avec des patins. Notre modèle noir et bois vieilli en porte sous chaque pied, contre les rayures et le bruit ; l'empilable a des **patins antidérapants**.
 
-### Un tabouret de bar industriel abîme-t-il le sol ?
+### Un tabouret de bar industriel rouille-t-il ?
 
-Ses pieds en métal peuvent rayer un parquet. Vérifiez la présence d'embouts sous chaque pied et remplacez-les dès qu'ils s'usent.
+À l'intérieur, non : l'acier est laqué noir mat. Sur un éclat, une retouche de **peinture pour métal** empêche la rouille de s'installer.
 
-### Quelle cuisine pour un tabouret de bar industriel ?
+### Comment monter un tabouret de bar industriel vendu en kit ?
 
-Une cuisine aux matières franches : béton ciré, brique, bois brut, verrière noire. Il apporte aussi du caractère à une cuisine blanche très sobre.
+Assemblez sans serrer, posez le tabouret sur le sol, puis serrez les vis en croix. Il se cale ainsi d'aplomb ; resserrez après une semaine d'usage.
 
-### Un tabouret de bar industriel s'empile-t-il ?
+### Quelles couleurs autour d'un tabouret de bar industriel noir ?
 
-Certains, oui : notre modèle tout métal noir à 76 cm se range en colonne. Les modèles à plateau en bois, eux, se glissent sous le plan.
+La brique, le béton, le bois brut et le **vert bouteille** lui vont très bien. Une suspension en métal noir ou en verre fumé complète l'esprit usine.
 
-### Un tabouret de bar industriel convient-il à un loft ?
+### Le tabouret de bar industriel va-t-il dans une cuisine blanche ?
 
-C'est son décor d'origine : hauts plafonds, murs de brique et grandes fenêtres d'atelier. Choisissez 75 à 80 cm d'assise pour un comptoir ou un îlot haut.
+Oui, en contraste franc avec le noir, ou en douceur avec notre modèle en métal blanc à dossier en bois clair, plus proche du scandinave.

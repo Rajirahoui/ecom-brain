@@ -1,64 +1,68 @@
 ---
-seo_titre: "Tabouret de bar en plastique et résine | Le Tabouret de Bar"
-seo_description: "Optez pour un tabouret de bar en plastique : résine pliante pour la terrasse, coque noire, assise ajourée ou transparent, fixe ou réglable."
-intro: "Le **tabouret de bar en plastique** est le plus **léger** et le plus simple à vivre : il se lave à l'éponge et ne craint pas l'eau. Résine pliante, coque ajourée ou transparent, du comptoir à la terrasse."
+seo_titre: "Tabouret de bar en plastique, pratique | Le Tabouret de Bar"
+seo_description: "Optez pour un tabouret de bar en plastique : coque en polypropylène, pliant pour la terrasse, résine façon Adirondack ou coque transparente."
+intro: "Le **tabouret de bar en plastique** se lave, se déplace et sort sur la terrasse sans arrière-pensée. Coque en **polypropylène**, pliant en résine, façon Adirondack ou transparent : le siège qui ne craint pas l'eau."
 bouton: "Tout savoir sur le tabouret de bar en plastique"
 ---
 
-## Un tabouret de bar en plastique est-il solide ?
+## Le tabouret de bar en plastique, pratique avant tout
 
-Oui, quand le plastique est bien choisi et assez épais. Le **polypropylène**, moulé par injection d'un seul bloc, plie légèrement sans casser : c'est le matériau des sièges de collectivité. Les résines techniques des modèles pliants supportent sans broncher l'usage dehors. Kartell l'a prouvé avec le tabouret One More de Philippe Starck : une **coque moulée** peut être à la fois légère et durable. Seul défaut connu : une assise plastique rayée par les jeans au fil des mois.
+Le plastique ne boit rien, ne rouille pas et ne garde pas les taches : il est **lavable** à grande eau. Il pèse peu, se déplace d'une main et ne craint ni le jus de fruit ni les feutres des **enfants**. C'est aussi le matériau qui a permis aux designers de mouler des formes impossibles en bois. Kartell en a fait sa signature à partir des années 1960.
 
-## Les modèles de tabouret de bar en plastique
+## Polypropylène, PET ou HDPE : quel plastique pour un tabouret de bar ?
 
-Le plastique se moule en toutes formes : coque, assise ajourée, résine pliante ou transparent. Chacune répond à un usage précis, de la cuisine de famille à la terrasse. Tous partagent les mêmes atouts : légèreté, entretien rapide et aucune crainte des éclaboussures.
+Chaque plastique a son usage, et nos fiches le nomment. Le polypropylène (PP), mat et souple, se moule par **injection** en une seule pièce : c'est la **coque moulée** de notre modèle noir à dossier ajouré et de notre coque noire sur hêtre. Le PET, transparent et léger, forme nos tabourets transparents. Le HDPE, un polyéthylène haute densité épais, imite le bois et résiste aux intempéries : c'est celui de notre modèle façon Adirondack.
 
-### Tabouret de bar en plastique pour la cuisine
+## Le tabouret de bar en plastique pour la terrasse
 
-Pour les repas, une coque avec dossier : noire sur pieds en hêtre à 69 cm, ou noire ajourée en losanges sur pieds métal à 64,5 cm.
+Dehors, le plastique prend tout son sens : il est **résistant à l'eau** et sèche en quelques minutes.
 
-#### Tabouret de bar en plastique à coque
+### Tabouret de bar en plastique pliant
 
-La coque enveloppe le dos et s'essuie d'un geste : un choix sûr avec des enfants, qui y grimpent sans risquer d'abîmer un tissu ou un bois.
+Ses pieds en croisillon se verrouillent par une **goupille de sécurité** et se replient à plat contre le mur.
 
-#### Tabouret de bar en plastique transparent
+#### Tabouret de bar en plastique à haut dossier
 
-Fixe sur pieds chromés, dorés ou noirs, ou réglable à coussin blanc, il allège visuellement l'îlot.
+À 77 cm d'assise, sa résine noire monte à 120 cm de haut ; une poignée découpée permet de le porter. Il annonce 150 kg, selon le fabricant.
 
-### Tabouret de bar en plastique pour la terrasse
+#### Tabouret de bar en plastique effet rotin
 
-La **résine pliante** et le modèle **style Adirondack** en résine grise supportent la pluie, puis se rangent l'hiver.
+Son assise en résine tressée marron, à 80 cm, pèse 2,4 kg : de quoi l'emmener d'un bout à l'autre de la terrasse.
 
-## Peut-on mettre un tabouret de bar en plastique dehors ?
+### Tabouret de bar en plastique façon Adirondack
 
-Oui, c'est même son terrain. Le plastique est **résistant à l'eau**, sèche en quelques minutes et ne rouille pas ; nos tabourets pliants en résine, noirs ou effet rotin, sont donnés pour l'intérieur et l'extérieur, de 77 à 80 cm d'assise. Sur la terrasse, rangez-les à l'abri l'hiver : le gel rend certains plastiques cassants, et les UV ternissent les couleurs vives.
+Inspiré du fauteuil des montagnes Adirondack, il garde le dossier à lattes, l'**assise inclinée** et de larges accoudoirs plats pour poser un verre. À 18,5 kg, il ne s'envole pas au premier coup de vent.
 
-## Comment nettoyer un tabouret de bar en plastique ?
+## Un tabouret de bar en plastique dans la cuisine
 
-À l'eau chaude et au liquide vaisselle, avec une éponge non abrasive : c'est l'**entretien facile** par excellence, idéal avec des enfants. Les modèles **lavables** au jet se rincent puis sèchent debout, à l'air libre. Évitez les crèmes à récurer et l'eau de Javel pure, qui ternissent la surface.
+En intérieur, le plastique sait se faire discret. Notre modèle noir à **dossier ajouré** en losanges, sur des **pieds fuselés** en métal, s'assoit à 64,5 cm devant un plan de 90 à 95 cm. Notre coque noire sur pieds en hêtre ajoute un coussin en simili, pour un esprit scandinave.
 
-Pour revenir au bois, voyez nos [tabourets de bar en bois](/collections/tabouret-de-bar-bois).
+## Comment nettoyer un tabouret de bar en plastique terni ?
+
+Un plastique terni est souvent un plastique encrassé. Lavez-le à l'eau chaude savonneuse, puis frottez les taches avec une pâte de **bicarbonate** et d'eau, à l'éponge douce. Rincez et laissez sécher. Évitez l'acétone, l'eau de Javel pure et les grattoirs : l'**entretien facile** du plastique ne demande rien de plus.
+
+Pour retrouver une matière naturelle, voyez nos [tabourets de bar en bois](/collections/tabouret-de-bar-bois) ; pour la terrasse, nos [tabourets de bar d'extérieur](/collections/tabouret-de-bar-exterieur).
 
 <!-- faq -->
 
 ## Vos questions sur le tabouret de bar en plastique
 
-### Un tabouret de bar en plastique est-il stable ?
+### Un tabouret de bar en plastique est-il assez solide pour un adulte ?
 
-Oui, s'il a quatre pieds écartés ou une embase large. Les modèles légers se déplacent facilement, mais ne basculent pas tant qu'on s'assoit au centre.
+Oui, quand la structure est bien pensée. Notre façon Adirondack et notre pliant à haut dossier annoncent **150 kg**, selon le fabricant.
 
-### Un tabouret de bar en plastique se décolore-t-il ?
+### Un tabouret de bar en plastique se décolore-t-il dehors ?
 
-Au soleil, les couleurs vives pâlissent avec les années. Le noir, le blanc et le transparent traité résistent mieux ; rangez les modèles d'extérieur l'hiver.
+Les ultraviolets ternissent les plastiques fins au fil des étés. Un **HDPE épais** vieillit mieux ; rentrer les tabourets l'hiver prolonge leur couleur.
 
-### Un tabouret de bar en plastique supporte-t-il la chaleur ?
+### Un tabouret de bar en plastique pliant est-il stable ?
 
-Il supporte la chaleur d'une pièce et le soleil d'été, mais pas celle d'une plaque ou d'un four : gardez-le à distance des sources de chaleur directes.
+Une fois la goupille enclenchée, le croisillon ne peut plus se refermer. Des **embouts caoutchoutés** sous les pieds l'empêchent de glisser.
 
-### Un tabouret de bar en plastique convient-il à un enfant ?
+### Un tabouret de bar en plastique fait-il bon marché ?
 
-C'est l'un des plus adaptés : léger, sans arêtes vives, il se nettoie d'un geste après le goûter. Choisissez un modèle à dossier pour qu'il ne glisse pas.
+Tout dépend de la finition. Un polypropylène mat, une coque bien moulée et un piètement en bois ou en métal donnent une allure soignée.
 
-### Un tabouret de bar en plastique raye-t-il le sol ?
+### Quel tabouret de bar en plastique pour un comptoir de 110 cm ?
 
-Ses pieds en métal ou en plastique dur peuvent marquer un parquet. Vérifiez les embouts et ajoutez des patins en feutre si besoin.
+Une assise de 77 à 80 cm : nos pliants noirs et effet rotin sont faits pour un plan de 105 à 110 cm.

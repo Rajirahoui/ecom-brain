@@ -1,66 +1,68 @@
 ---
-seo_titre: "Tabouret de bar en osier et cannage | Le Tabouret de Bar"
-seo_description: "Adoptez un tabouret de bar en osier : dossier tressé sur bois clair et lin, cannage sur cadre noyer, ou résine tressée noire et acacia pour dehors."
-intro: "Le **tabouret de bar en osier** apporte à la cuisine l'**esprit campagne** et la douceur d'une vannerie. Dossier tressé sur bois clair et lin, cannage sur cadre noyer, ou résine tressée pour la terrasse."
+seo_titre: "Tabouret de bar en osier et tressage | Le Tabouret de Bar"
+seo_description: "Retrouvez l'esprit vannerie avec un tabouret de bar en osier : dossier canné sur bois noyer, effet rotin à coussin noir, résine tressée et acacia."
+intro: "Le **tabouret de bar en osier** amène l'esprit campagne à hauteur de comptoir. Dossier canné, effet rotin à coussin noir, résine tressée pour la terrasse : le **tressage**, dans des matières faites pour durer."
 bouton: "Tout savoir sur le tabouret de bar en osier"
 ---
 
-## Le tabouret de bar en osier, une vannerie pour l'îlot
+## Le tabouret de bar en osier, l'esprit campagne en hauteur
 
-La **vannerie** compte parmi les plus vieux savoir-faire du monde : des tiges de **saule** tressées autour d'un cadre. Sur un tabouret de bar en osier, le tressage dessine le dossier et allège l'ensemble ; la **teinte blonde** du saule, puis sa patine au fil des années, apportent une note bohème à une cuisine de ville comme à une maison de bord de mer. C'est une matière naturelle, légère, qui se répare.
+L'osier, ce sont les jeunes rameaux du **saule**, coupés en hiver, trempés puis tressés par le vannier. La **vannerie** est l'un des plus vieux savoir-faire artisanaux : paniers, hottes, corbeilles. Sur un tabouret de bar, le tressage apporte sa teinte blonde, sa légèreté et un air de maison de vacances, sans renoncer à la hauteur d'un îlot moderne.
 
-## Quelle hauteur de tabouret de bar en osier ?
+## Osier, rotin ou résine : de quoi est fait un tabouret de bar en osier ?
 
-La hauteur se choisit d'abord selon le plan, puis selon l'usage du tabouret. Nos modèles tressés couvrent l'îlot de cuisine comme le comptoir haut.
+Le mot désigne souvent un aspect plus qu'une matière. Nos tabourets jouent le tressage avec trois matières, toutes nommées sur la fiche : le **cannage** de rotin, le **cordage tressé** effet rotin et la résine tressée.
 
-### Tabouret de bar en osier pour la cuisine
+### Le tabouret de bar en osier pour l'intérieur
 
-Autour de 65 cm d'assise, il sert un **îlot standard** et se glisse en partie sous le plan.
+Il reste au sec, à l'abri des éclaboussures de l'évier.
 
-#### Tabouret de bar en osier de 67 cm
+#### Tabouret de bar en osier à dossier canné
 
-Notre dossier tressé en bois clair et lin sert un plan de 92 à 97 cm.
+Un cannage de rotin dans un cadre teinte noyer, une assise rembourrée en simili beige, un repose-pieds en métal noir : à 66 cm d'assise.
 
-#### Tabouret de bar en osier de 66 cm
+#### Tabouret de bar en osier à coussin noir
 
-Le cannage sur cadre teinte noyer sert un plan de 90 à 96 cm.
+Un cordage plastique tressé effet rotin, un coussin noir, des pieds en métal noir : à 75 cm, avec ou sans accoudoirs.
 
-### Tabouret de bar en osier pour le comptoir et la terrasse
+### Le tabouret de bar en osier pour la terrasse
 
-Vers 75 cm, la **résine tressée** noire et acacia ou l'effet rotin à coussin noir servent un plan de 100 à 105 cm ; le premier est fait pour l'extérieur.
+Notre modèle en **résine tressée** noire, sur acier, porte une assise en lattes d'acacia et des patins réglables.
 
-## Pourquoi faire tremper l'osier d'un tabouret de bar ?
+## Tabouret de bar en osier : 66 cm pour l'îlot, 75 cm pour le bar
 
-Pour lui rendre sa souplesse. Sec, l'osier casse dès qu'on le plie ; trempé de quelques heures à quelques jours selon son épaisseur, il redevient souple et se tresse sans se rompre. C'est ce qui permet au vannier de le travailler, et à vous de réparer un brin cassé : on humidifie la zone, on glisse un brin neuf, on laisse sécher.
+Le tressage ne change rien à la règle des 25 à 30 cm sous le plan. Nos modèles à 66 et 67 cm servent un **îlot de 90 à 97 cm** ; nos modèles à 75 cm, un bar ou une table haute de **100 à 105 cm**. Vérifiez la fiche avant de choisir un style.
 
-## Comment retaper un tabouret de bar en osier ?
+## Faut-il un coussin sur un tabouret de bar en osier ?
 
-Commencez par un dépoussiérage à la brosse, puis lavez à l'eau tiède savonneuse et laissez sécher à l'ombre. Recollez les brins qui dépassent avec une colle à bois, après les avoir assouplis à l'éponge humide. Pour raviver la teinte, une huile de lin diluée suffit ; pour un aspect neuf, une lasure incolore. Un **coussin** sur l'assise protège ensuite le tressage du frottement.
+Pour un café, non. Pour un dîner, oui : le tressage marque les cuisses au bout d'une heure. Nos modèles effet rotin arrivent avec leur **coussin** noir ; ailleurs, une galette en **lin lavé**, attachée par deux liens, reste dans l'esprit naturel.
 
-## Osier ou rotin pour un tabouret de bar de cuisine ?
+## Bohème ou bord de mer : où placer un tabouret de bar en osier ?
 
-Le rotin, plus épais, supporte mieux les chocs d'un usage intensif ; l'osier, plus fin et plus brut d'aspect, convient aux cuisines où l'on s'assoit le temps d'un café. Dans les deux cas, gardez les tabourets loin de l'évier et de la plaque de cuisson. Pour un effet invisible, voyez nos [tabourets de bar transparents](/collections/tabouret-de-bar-transparent) ; pour la fibre de palmier, nos [tabourets de bar en rotin](/collections/tabouret-de-bar-rotin).
+Dans une cuisine **bohème**, il s'entoure de plantes, de tapis berbères et de céramiques. Dans une maison de **bord de mer**, il appelle le blanc, le bleu délavé et le bois flotté. Dans une cuisine plus urbaine, ses pieds noirs le relient au métal des luminaires.
+
+Pour un tressage plus graphique, voyez nos [tabourets de bar transparents](/collections/tabouret-de-bar-transparent) ; pour la fibre de palmier, nos [tabourets de bar en rotin](/collections/tabouret-de-bar-rotin).
 
 <!-- faq -->
 
 ## Vos questions sur le tabouret de bar en osier
 
-### Un tabouret de bar en osier est-il solide ?
+### Un tabouret de bar en osier craque-t-il quand on s'assoit ?
 
-Oui pour un usage domestique, si la structure porteuse est en bois ou en métal et le tressage bien serré. L'osier habille le dossier ; le cadre porte le poids.
+Une fibre naturelle peut émettre un léger craquement, surtout par air sec. Le **cordage synthétique** et la résine restent silencieux.
 
-### Un tabouret de bar en osier convient-il aux enfants ?
+### Comment raviver la couleur d'un tabouret de bar en osier terni ?
 
-Avec un dossier, oui. Surveillez seulement l'état du tressage : un brin cassé peut piquer ou accrocher, et se répare facilement dès qu'on le repère.
+Une brosse douce et de l'eau légèrement savonneuse, puis un séchage à l'ombre. Sur une fibre naturelle, un **vernis incolore** mat ravive la teinte.
 
-### Comment protéger un tabouret de bar en osier de l'humidité ?
+### Un tabouret de bar en osier va-t-il dans une cuisine moderne ?
 
-Éloignez-le de l'évier et de la bouilloire, et aérez la cuisine pendant la cuisson. Une couche de vernis mat pour vannerie limite la prise d'humidité.
+Oui, s'il garde des pieds noirs ou une structure métal. Il réchauffe une cuisine laquée ou en béton ciré.
 
-### Un tabouret de bar en osier va-t-il avec un style scandinave ?
+### Un tabouret de bar en osier est-il léger à déplacer ?
 
-Très bien : sa teinte blonde rejoint le bois clair et le blanc des intérieurs nordiques. Il ajoute la texture qui manque souvent aux surfaces lisses.
+Le tressage pèse peu, c'est l'un de ses atouts. La structure en métal ajoute du poids mais aussi de la **stabilité** sous un adulte.
 
-### Quel coussin pour un tabouret de bar en osier ?
+### Comment protéger un tabouret de bar en osier dehors l'hiver ?
 
-Une galette fine en lin ou en coton, à nouettes, pour ne pas cacher le tressage. Les tons naturels prolongent l'osier, une couleur douce le réveille.
+Rentrez-le, même en résine : le gel et l'eau stagnante abîment les assemblages. Une housse respirante suffit s'il doit rester sous un abri.

@@ -1,64 +1,68 @@
 ---
-seo_titre: "Tabouret de bar cuir ou simili cuir | Le Tabouret de Bar"
-seo_description: "Choisissez un tabouret de bar façon cuir en simili PU : cognac capitonné, bordeaux sur pied doré, rouge matelassé, noir, réglable ou fixe."
-intro: "Le **tabouret de bar en cuir** évoque le fauteuil **club** et les bars d'hôtel. Les nôtres sont en simili cuir PU, et c'est écrit : cognac capitonné, rouge matelassé, bordeaux, noir sur pieds dorés ou blanc."
+seo_titre: "Tabouret de bar en cuir et simili cuir | Le Tabouret de Bar"
+seo_description: "Trouvez votre tabouret de bar en cuir synthétique : cognac capitonné, marron vieilli, noir sur pieds dorés, bordeaux, anthracite ou rouge, réglable."
+intro: "Le **tabouret de bar en cuir** habille un îlot comme le comptoir d'un bar d'hôtel. Les nôtres sont en **simili cuir**, écrit en clair sur chaque fiche : cognac capitonné, marron vieilli, noir et doré, rouge matelassé."
 bouton: "Tout savoir sur le tabouret de bar en cuir"
 ---
 
-## Le tabouret de bar en cuir, l'élégance du club
+## Le tabouret de bar en cuir, l'élégance des clubs anglais
 
-Le cuir habille les sièges depuis des siècles, et le fauteuil club en a fait un symbole dans les années 1920 : **cuir vieilli**, teinte camel ou cognac, **surpiqûres** visibles. Un tabouret de bar en cuir transpose cette élégance au comptoir de la cuisine, surtout sur un piètement en **chrome brossé** ou en acier noir. C'est la pièce qui fait passer un îlot du fonctionnel au salon.
+Le cuir a gagné ses galons dans les clubs anglais du XIXe siècle : fauteuils profonds, tons fauves, clous de tapissier. Le tabouret de bar en cuir garde cette **élégance** sans le côté guindé. Un cognac ou un camel réchauffe une cuisine noire ; un marron vieilli installe un **esprit club** autour d'un îlot en bois.
 
-## Les modèles de tabouret de bar en cuir
+## Simili ou cuir véritable : notre parti pris pour le tabouret de bar en cuir
 
-Nos tabourets façon cuir sont tous en simili PU. Ils se distinguent par leur finition, leur couleur et leur hauteur, du tabouret fixe au modèle réglable par vérin à gaz. Tous se nettoient à l'eau savonneuse, sans solvant.
+Le **cuir pleine fleur** de vachette est le plus beau : il respire, se patine et dure des décennies. En cuisine, il demande aussi de l'attention, car le gras et l'eau le marquent. Nos tabourets sont en simili cuir, un **polyuréthane (PU)** qui s'essuie d'un coup d'éponge : c'est ce que nous vendons, et nos fiches ne disent pas autre chose.
 
-### Tabouret de bar en cuir réglable
+## Quel style de tabouret de bar en cuir pour votre îlot ?
 
-Pour les îlots partagés par plusieurs gabarits, le vérin règle la hauteur d'un geste.
+Entre l'esprit vintage et l'allure chic, le simili se prête à toutes les finitions.
 
-#### Tabouret de bar en cuir vintage surpiqué
+### Le tabouret de bar en cuir vintage
 
-En simili marron surpiqué, réglable de 62 à 83 cm, il a l'allure d'un siège de diner des années 50.
+Il imite un cuir qui a déjà vécu.
 
-#### Tabouret de bar en cuir bordeaux sur pied doré
+#### Tabouret de bar en cuir marron vieilli
 
-Le simili **bordeaux** sur pied doré joue la carte habillée, réglable lui aussi.
+Son **aspect vieilli** et ses coutures verticales évoquent un cuir patiné ; il se règle de 62 à 83 cm.
 
-### Tabouret de bar en cuir fixe
+#### Tabouret de bar en cuir cognac capitonné
 
-À hauteur fixe, le **cognac capitonné** à 66,5 cm et le noir sur pieds dorés se placent devant un plan de 90 à 95 cm.
+Quatre pieds en acier, un dossier capitonné de 43 cm de large, et une assise à 66,5 cm pour un plan de 90 à 95 cm.
 
-## Comment reconnaître le cuir véritable d'un tabouret de bar ?
+### Le tabouret de bar en cuir chic
 
-Regardez le dessous et la tranche. Le cuir véritable, et surtout le **cuir pleine fleur**, montre des pores irréguliers et une tranche fibreuse ; le cuir de vachette sent l'animal et se réchauffe sous la main. Le simili cuir présente une surface trop régulière, un envers en tissu, et reste froid. Une assise vendue comme tout cuir, où l'on dirait vraiment un simili cuir, est souvent une croûte enduite. Sur nos fiches, la matière est écrite telle qu'elle est : simili cuir PU.
+Le noir sur **pieds dorés** fuselés, le bordeaux sur pied doré à socle rond de 45 cm, le rouge **matelassé en losanges** sur pied chromé : trois façons d'habiller un îlot pour le soir.
 
-## Comment retapisser l'assise d'un tabouret de bar en cuir ?
+## Un tabouret de bar en cuir réglable pour toute la famille
 
-Dévissez l'assise par-dessous, retirez les agrafes et gardez l'ancien revêtement comme patron. Remplacez la mousse si elle s'est tassée : une **assise rembourrée** se refait avec une mousse de 5 à 9 cm, l'épaisseur du coussin de notre modèle cognac. Tendez la nouvelle peau ou le simili du centre vers les bords, en agrafant tous les deux centimètres, puis revissez. Un entretien régulier retarde ce moment.
+Un **vérin à gaz** sous l'assise règle la hauteur d'un geste : la même place sert un adulte grand et un enfant. Notre anthracite au dossier ajouré va de 61,5 à 83,5 cm, notre gris à accoudoirs de 55 à 76 cm. Leur pied central repose sur un **socle rond**, stable et facile à contourner pour passer la serpillière.
 
-Pour une matière plus brute, voyez nos [tabourets de bar en métal](/collections/tabouret-de-bar-metal).
+## Où ranger un tabouret de bar en cuir pliant ?
+
+Derrière une porte, dans un placard ou contre un mur. Notre modèle **pliant** en simili bleu, sur tubes de métal blanc, ne mesure plus que **3,5 cm d'épaisseur** une fois replié. Vendu par quatre, il dépanne les soirs où la tablée s'agrandit, puis disparaît.
+
+Pour le métal en vedette, voyez nos [tabourets de bar en métal](/collections/tabouret-de-bar-metal) ; pour les chaises, nos [chaises de bar en cuir](/collections/chaise-de-bar-cuir).
 
 <!-- faq -->
 
 ## Vos questions sur le tabouret de bar en cuir
 
-### Un tabouret de bar en simili cuir pèle-t-il ?
+### Un tabouret de bar en cuir synthétique se patine-t-il ?
 
-Un simili de mauvaise qualité peut peler au bout de quelques années, surtout sur les arêtes. Un simili PU épais, nettoyé sans solvant, tient bien plus longtemps.
+Non. Le cuir véritable fonce et se patine ; le simili garde son aspect d'origine. L'effet vieilli de notre modèle marron est **imprimé dès la fabrication**.
 
-### Un tabouret de bar en cuir convient-il à une cuisine ?
+### Quelle couleur de tabouret de bar en cuir cache le mieux l'usure ?
 
-Oui, et le simili surtout : il ne craint ni les éclaboussures ni les miettes, et s'essuie d'un geste. Gardez-le seulement loin de la plaque de cuisson.
+Le marron, le cognac et le noir. Les petites marques s'y fondent, alors qu'elles ressortent sur un **simili blanc** ou très clair.
 
-### Un tabouret de bar en cuir est-il froid en hiver ?
+### Comment enlever une tache de gras sur un tabouret de bar en cuir synthétique ?
 
-Le simili prend la température de la pièce : un peu frais au premier contact, il se réchauffe vite. Un modèle rembourré reste plus agréable qu'une assise mince.
+Une goutte de **liquide vaisselle** dans l'eau tiède, une éponge douce, puis un rinçage au chiffon humide. Sur un cuir véritable, saupoudrez plutôt de la terre de Sommières.
 
-### Quel tabouret de bar en cuir pour un style vintage ?
+### Tabouret de bar en cuir à quatre pieds ou à pied central ?
 
-Le marron surpiqué ou le cognac capitonné, sur pied chromé ou acier : l'esprit diner américain et fauteuil club. Le rouge matelassé pousse l'effet rétro plus loin.
+Quatre pieds pour une hauteur fixe et une grande stabilité ; un pied central pour régler la hauteur et, selon le modèle, pivoter.
 
-### Un tabouret de bar en cuir se patine-t-il ?
+### Un tabouret de bar en cuir convient-il à un restaurant ?
 
-Le cuir véritable, oui, et c'est son charme. Le simili ne se patine pas : il garde son aspect d'origine, ce qui plaît à ceux qui veulent un tabouret qui ne change pas.
+Le simili s'essuie entre deux services et ne garde pas les odeurs. Vérifiez la charge annoncée sur la fiche : 150 kg pour nos modèles gris et rouge.

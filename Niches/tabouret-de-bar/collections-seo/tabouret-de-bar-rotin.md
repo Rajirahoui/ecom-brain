@@ -1,64 +1,68 @@
 ---
-seo_titre: "Tabouret de bar en rotin et effet rotin | Le Tabouret de Bar"
-seo_description: "Optez pour un tabouret de bar en rotin : cannage sur bois, rotin tressé sur acier noir, effet rotin à coussin noir ou pliant pour la terrasse."
-intro: "Le **tabouret de bar en rotin** donne à la cuisine un air de **vacances** toute l'année. Rotin tressé ou cannage pour l'intérieur, résine effet rotin pour la terrasse : la même légèreté, dedans comme dehors."
+seo_titre: "Tabouret de bar en rotin et cannage | Le Tabouret de Bar"
+seo_description: "Craquez pour un tabouret de bar en rotin : rotin tressé en chevrons, dossier canné, effet rotin pour la terrasse, de 60 à 80 cm d'assise."
+intro: "Le **tabouret de bar en rotin** met un air de vacances à l'îlot, toute l'année. Rotin tressé en chevrons, dossier en **cannage**, ou effet rotin pour la terrasse : la fiche dit toujours ce qui est tressé."
 bouton: "Tout savoir sur le tabouret de bar en rotin"
 ---
 
-## Le tabouret de bar en rotin, léger et naturel
+## Le tabouret de bar en rotin, un air de vacances à l'îlot
 
-Le rotin vient d'un palmier grimpant d'Asie du Sud-Est. Sa tige souple se cintre, se tresse ou se refend en lanières pour le **cannage** : de quoi faire un siège à la fois solide et aérien. Sur un tabouret de bar en rotin, ce tressage laisse passer la lumière et apporte une **légèreté** que le bois plein n'a pas. Associé à une **structure métal** noire, il prend un air de bistrot ; sur un cadre en bois, il garde son côté bohème de maison de bord de mer.
+Le rotin est la tige d'un **palmier liane** des forêts d'Asie du Sud-Est. Pleine et souple, elle se courbe à la vapeur puis garde sa forme en séchant. Sa fibre naturelle prend avec les années une **teinte miel** qui réchauffe la cuisine. Bohème, bord de mer ou maison de famille, le rotin allège un îlot : on voit à travers, et la pièce respire.
 
-## Quel tabouret de bar en rotin pour quel usage ?
+## Rotin, cannage ou effet rotin : lire la fiche d'un tabouret de bar en rotin
 
-Le rotin se décline pour l'intérieur comme pour l'extérieur, en fibre naturelle ou en résine qui l'imite. L'usage décide de la matière, puis la hauteur du plan décide du modèle.
+Trois matières se ressemblent de loin. Nos fiches les nomment, pour que vous sachiez ce que vous touchez.
 
-### Tabouret de bar en rotin pour la cuisine
+### Le tabouret de bar en rotin naturel
 
-À l'intérieur, la fibre naturelle et le cannage apportent leur chaleur, autour de 65 cm d'assise pour un îlot standard.
+Le vrai rotin, tressé ou tissé, garde sa fibre et ses irrégularités.
 
-#### Tabouret de bar en rotin et cannage
+#### Tabouret de bar en rotin tressé en chevrons
 
-Le cannage sur cadre de bois, avec une **assise bouclée** blanche ou une assise en chenille noire, mêle deux textures douces.
+Sa coque en **rotin tressé** naturel dessine des chevrons sur une structure en acier noir mat, à 66 cm d'assise.
 
-#### Tabouret de bar en rotin tressé naturel
+#### Tabouret de bar en rotin au dossier canné
 
-Sur pieds en acier noir, à 66 cm, il garde la teinte miel de la fibre.
+Le cannage, c'est l'écorce du rotin tissée en étoile. Il habille nos dossiers sur bois clair et tissu bouclé blanc, sur bois teinte noyer ou sur cadre noir et chenille noire.
 
-### Tabouret de bar en rotin pour le comptoir et la terrasse
+### Le tabouret de bar effet rotin
 
-À 75 cm, nos modèles **effet rotin** à coussin noir, avec ou sans accoudoirs, servent un plan de 100 à 105 cm ; le pliant effet rotin monte à 80 cm et sort sur la terrasse.
+Un cordage plastique ou une **résine tressée** imitent le tressage et ne craignent pas l'eau. Nos modèles à coussin noir s'assoient à 75 cm, avec ou sans accoudoirs.
 
-## Tabouret de bar en rotin ou en polyrotin : quelle différence ?
+## Un tabouret de bar en rotin dehors : lequel choisir ?
 
-Le rotin est une **fibre naturelle** ; le polyrotin, aussi appelé **résine tressée**, est un fil synthétique qui l'imite. Le premier est plus chaud au toucher et prend une teinte miel en vieillissant, mais il craint la pluie. Le second ne craint ni l'eau ni le soleil : c'est lui qu'on trouve sur notre tabouret pliant effet rotin de 80 cm, donné pour l'intérieur comme pour l'extérieur.
+Le rotin naturel n'aime pas la pluie, qui le noircit et détend le tressage. Dehors, prenez l'effet rotin. Notre pliant marron, en résine tressée sur acier laqué, est prévu pour l'**intérieur et l'extérieur** ; à 2,4 kg, il se déplace d'une main. Notre modèle en résine noire et lattes d'acacia, sur **patins réglables**, se cale même sur une terrasse inégale.
 
-## Comment nettoyer un tabouret de bar en rotin ?
+## Avec quel décor marier un tabouret de bar en rotin ?
 
-Dépoussiérez le tressage à l'aspirateur, embout brosse, ou au pinceau sec dans les creux. Pour une tache, une éponge à peine humide et un savon doux suffisent ; séchez aussitôt et laissez à l'air libre, loin d'un radiateur. Un rotin naturel trop sec devient cassant : une fois par an, une fine couche d'huile de lin lui rend sa souplesse. La résine tressée, elle, se rince simplement à l'eau claire.
+Le rotin aime les **matières brutes** : lin lavé, terre cuite, bois clair, plantes vertes. Sur une **structure métal** noire, il devient plus graphique et trouve sa place dans une cuisine contemporaine. Évitez seulement d'en mettre partout : un îlot en rotin suffit, inutile d'ajouter suspension, paniers et chaises du même tressage.
 
-Pour une matière plus habillée, voyez nos [tabourets de bar en cuir](/collections/tabouret-de-bar-cuir) ; pour le tressage du saule, nos [tabourets de bar en osier](/collections/tabouret-de-bar-osier).
+## Tabouret de bar en rotin : une assise qui donne sous le poids
+
+Le tressage fléchit légèrement et épouse le corps, là où une assise en bois reste raide. Pour les repas longs, un **coussin épais** fait la différence : notre modèle canné sur cadre noir porte une assise en chenille noire. La **légèreté** du rotin, elle, simplifie le ménage.
+
+Pour la vannerie de saule, voyez nos [tabourets de bar en osier](/collections/tabouret-de-bar-osier) ; pour un style plus habillé, nos [tabourets de bar en cuir](/collections/tabouret-de-bar-cuir).
 
 <!-- faq -->
 
 ## Vos questions sur le tabouret de bar en rotin
 
-### Un tabouret de bar en rotin convient-il aux enfants ?
+### Un tabouret de bar en rotin supporte-t-il un adulte corpulent ?
 
-Oui, s'il a un dossier et des pieds stables. Le tressage supporte bien les petits chocs ; surveillez seulement un brin abîmé, qui peut pincer ou accrocher.
+Le tressage décore, la structure porte. Notre modèle canné sur cadre noir annonce **150 kg** par tabouret, notre pliant effet rotin 120 kg, selon le fabricant.
 
-### Un tabouret de bar en rotin a-t-il besoin d'un coussin ?
+### Comment retendre le cannage d'un tabouret de bar en rotin ?
 
-Pas forcément : le tressage est souple. Pour un repas long, un coussin fin rend l'assise plus douce ; nos modèles effet rotin en ont déjà un, noir.
+Humidifiez le dessous du cannage avec une **éponge mouillée**, puis laissez sécher à l'air, loin d'un radiateur. Le rotin se rétracte en séchant et se retend.
 
-### Un tabouret de bar effet rotin peut-il rester dehors ?
+### Le rotin d'un tabouret de bar en rotin fonce-t-il avec le temps ?
 
-La résine effet rotin du modèle pliant supporte la pluie et le soleil ; rentrez-la l'hiver pour qu'elle garde sa couleur. Le rotin naturel, lui, reste à l'intérieur.
+Oui, doucement : il passe du blond au miel, surtout à la lumière. C'est sa patine, et beaucoup la recherchent.
 
-### Quelle couleur de tabouret de bar en rotin choisir ?
+### Tabouret de bar en rotin ou en osier : quelle différence ?
 
-Le naturel miel pour une ambiance chaleureuse, le marron pour un esprit plus classique, le noir pour un style contemporain. Un coussin coloré change l'effet sans changer de tabouret.
+Le rotin vient d'un palmier, sa tige est pleine et solide. L'osier vient du **saule**, ses brins sont plus fins. Le rotin supporte mieux les structures de bar.
 
-### Un tabouret de bar en rotin va-t-il avec un plan en marbre ?
+### Un tabouret de bar en rotin prend-il la poussière ?
 
-Très bien : la fibre chaude du rotin adoucit la froideur du marbre ou de la pierre. L'accord marche aussi avec un quartz blanc ou un béton ciré.
+Un peu, dans les creux du tressage. Un passage d'aspirateur avec l'embout brosse, une fois par mois, suffit à le garder net.

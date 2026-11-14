@@ -1,64 +1,68 @@
 ---
-seo_titre: "Tabouret de bar métal, noir ou chromé | Le Tabouret de Bar"
-seo_description: "Choisissez un tabouret de bar en métal : quatre pieds, pied central chromé, pliant ou empilable, de 55 à 80 cm d'assise selon le modèle."
-intro: "Le **tabouret de bar en métal** est le plus robuste de la famille : il se nettoie d'un geste et tient des années. Pied central **chromé**, quatre pieds noirs, pliant ou empilable : à chaque usage son piètement."
+seo_titre: "Tabouret de bar en métal fin et solide | Le Tabouret de Bar"
+seo_description: "Choisissez un tabouret de bar en métal : noir mat, chromé ou doré, pliant, empilable ou rembourré, avec charge annoncée sur la fiche quand elle existe."
+intro: "Le **tabouret de bar en métal** tient sur des pieds fins sans trembler. Noir mat, chromé ou doré, pliant, **empilable** ou rembourré : le piètement qui supporte le plus et s'entretient le moins."
 bouton: "Tout savoir sur le tabouret de bar en métal"
 ---
 
-## Quels pieds pour un tabouret de bar en métal ?
+## Le tabouret de bar en métal, fin et solide
 
-Le **piètement** fait le caractère d'un tabouret de bar en métal. Le pied central, sur une embase ronde, porte le vérin des modèles réglables et laisse les jambes libres. Les quatre pieds en **structure tubulaire** ou en barreaux, souvent reliés par un cadre, donnent l'assise la plus stable et un appui pour les pieds sur chaque côté. Les modèles pliants croisent leurs pieds pour se ranger à plat, d'autres sont empilables. En 1952, Harry Bertoia a même dessiné pour Knoll un tabouret en fil d'acier soudé, preuve que le métal peut aussi être léger.
+Le métal porte beaucoup avec peu de matière. Une **structure tubulaire** en acier tient un adulte sur des pieds plus fins qu'un pouce, là où le bois demande des sections épaisses. Sa **résistance** se lit sur nos fiches : de 110 à 150 kg annoncés par le fabricant, selon les modèles qui l'indiquent. C'est aussi pour cela qu'on le retrouve partout, du comptoir de café au bar de restaurant.
 
-## Un tabouret de bar en métal pour quel usage ?
+## Noir mat, chromé ou doré : la finition d'un tabouret de bar en métal
 
-Le métal se prête à tous les usages, du comptoir de café à la cuisine de famille. Le bon modèle dépend du temps qu'on y passe et de la place disponible autour du plan.
+La finition donne le style, mais aussi l'entretien.
 
-### Tabouret de bar en métal pour la cuisine
+### Le tabouret de bar en métal laqué
 
-Pour les repas, cherchez un dossier et une assise douce : chenille, coussin ou simili posés sur un piètement en métal.
+L'acier est peint, puis cuit : c'est l'acier thermolaqué, plus résistant aux chocs qu'une peinture simple.
 
-#### Tabouret de bar en métal à assise rembourrée
+#### Tabouret de bar en métal noir mat
 
-La **chenille terracotta** sur pieds noirs ou le métal blanc à assise ronde rembourrée gardent la solidité du métal avec le confort d'un siège.
+La **finition mate** cache les traces de doigts et donne l'allure atelier de nos industriels, de nos pliants et de nos assises en chenille ou en cannage.
 
-#### Tabouret de bar en métal et coque transparente
+#### Tabouret de bar en métal blanc
 
-Une coque transparente sur pieds chromés, noirs ou dorés : le métal se fait discret et dessine seul la silhouette.
+Plus rare, il éclaire une cuisine claire : notre modèle à renfort en X et dossier en bois, ou notre pliant en simili bleu.
 
-### Tabouret de bar en métal pour les grandes tablées
+### Le tabouret de bar en métal brillant
 
-Empilable ou pliant, il sort pour recevoir et se range ensuite : notre modèle **empilable** de 76 cm se vend par quatre.
+Le **chrome** renvoie la lumière sous nos tabourets transparents et notre simili gris ; le doré habille notre simili noir et nos coques transparentes. L'inox brossé, plus discret, se trouve surtout en restauration.
 
-## Tabouret de bar en métal : acier thermolaqué, chrome ou inox ?
+## Le tabouret de bar en métal pliant ou empilable
 
-L'**acier thermolaqué**, recouvert d'une peinture en poudre cuite, existe en noir et résiste bien aux chocs : c'est la finition mate de nos pieds noirs. Le chrome, brillant, renvoie la lumière et se marie aux cuisines blanches ; il se ternit plus qu'il ne se raye. L'**inox brossé**, enfin, ne rouille pas et garde un aspect satiné, mais il marque les rayures fines.
+Le métal permet ce que le bois permet mal : **plier et empiler** sans s'affaiblir. Nos pliants à pieds en croisillon se verrouillent ouverts par une **goupille de sécurité** et se rangent à plat ; notre industriel noir, vendu par quatre, s'empile contre un mur. De 60 à 80 cm d'assise, ils couvrent l'îlot comme le bar haut.
 
-## Un tabouret de bar en métal raye-t-il le sol ?
+## Comment éviter qu'un tabouret de bar en métal raye le sol ?
 
-Oui, s'il n'a pas d'**embouts** ou de patins sous les pieds. Vérifiez-les à réception et remplacez-les dès qu'ils s'usent : un patin en feutre pour le parquet, un embout en caoutchouc pour le carrelage. Pour nettoyer les pieds, un chiffon microfibre humide et une goutte de liquide vaisselle suffisent ; séchez ensuite pour éviter les traces de calcaire. Le métal est facile à nettoyer, à condition de bannir les éponges abrasives, et sa résistance fait le reste.
+Regardez sous les pieds avant d'acheter. Des **embouts** en caoutchouc protègent le carrelage et le parquet ; des **patins antidérapants** empêchent le tabouret de partir quand on s'assoit. Nos tabourets transparents sur pieds chromés ont même des patins réglables, qui rattrapent un sol pas tout à fait plat.
 
-Pour adoucir le métal, voyez nos [tabourets de bar bois et métal](/collections/tabouret-de-bar-bois-et-metal) ; pour un style plus brut, nos [tabourets de bar industriels](/collections/tabouret-de-bar-industriel).
+## Un tabouret de bar en métal se nettoie-t-il facilement ?
+
+C'est son grand atout : il est **facile à nettoyer**. Une éponge et de l'eau savonneuse sur le laqué, un chiffon en **microfibre** sec sur le chrome et le doré, pour éviter les traces de calcaire. Proscrivez les poudres et les éponges abrasives, qui rayent la finition.
+
+Pour mêler deux matières, voyez nos [tabourets de bar bois et métal](/collections/tabouret-de-bar-bois-et-metal) ; pour l'esprit usine, nos [tabourets de bar industriels](/collections/tabouret-de-bar-industriel).
 
 <!-- faq -->
 
 ## Vos questions sur le tabouret de bar en métal
 
-### Un tabouret de bar en métal est-il froid ?
+### Un tabouret de bar en métal est-il froid en hiver ?
 
-Le métal nu l'est au premier contact, surtout l'hiver. Une assise rembourrée, un coussin ou un plateau en bois règlent le problème sans perdre la solidité du piètement.
+Au toucher, l'assise en métal nu l'est. La plupart de nos modèles ont une **assise rembourrée**, en tissu ou en simili ; pour les autres, une galette suffit.
 
-### Un tabouret de bar en métal est-il bruyant ?
+### Un tabouret de bar en métal peut-il rester dehors ?
 
-Il peut résonner sur un carrelage quand on le déplace. Des embouts en caoutchouc ou des patins en feutre étouffent le bruit et protègent le sol.
+Seulement s'il est prévu pour : nos pliants noirs et effet rotin sont donnés pour l'intérieur et l'extérieur. Rentrez-les l'hiver pour limiter la **rouille**.
 
-### Quelle couleur de tabouret de bar en métal choisir ?
+### Que faire si un tabouret de bar en métal boite ?
 
-Le noir mat pour un style graphique ou industriel, le blanc pour une cuisine lumineuse, le chromé pour un esprit rétro, le doré pour une touche chic.
+Vérifiez d'abord le sol, puis les vis de l'assise. Si le tabouret a des patins réglables, dévissez celui qui manque d'appui jusqu'à ce qu'il tienne d'aplomb.
 
-### Un tabouret de bar en métal convient-il à l'extérieur ?
+### Un tabouret de bar en métal fait-il du bruit sur le carrelage ?
 
-Un métal traité, thermolaqué ou aluminium, oui ; un acier brut rouille vite dehors. Nos modèles pliants en résine sur structure métal sont donnés pour l'intérieur et l'extérieur.
+Sans protection, oui, à chaque mouvement. Des embouts caoutchoutés ou des **patins en feutre** suppriment le crissement.
 
-### Combien pèse un tabouret de bar en métal ?
+### Quel poids supporte un tabouret de bar en métal ?
 
-Il dépend de la section des tubes : un modèle tubulaire reste léger, un piètement plein ou une embase lestée pèse davantage. Plus lourd, il est aussi plus stable.
+Nos fiches donnent la charge annoncée par le fabricant quand elle existe : de 110 à 150 kg selon les modèles. Une structure soudée et un renfort en X tiennent mieux dans le temps.

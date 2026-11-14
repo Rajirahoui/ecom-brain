@@ -1,66 +1,68 @@
 ---
 seo_titre: "Tabouret de bar en bois massif ou clair | Le Tabouret de Bar"
-seo_description: "Choisissez un tabouret de bar en bois : acacia rond de 75 cm, assise selle réglable, hêtre et coque blanche, cannage ou lin, de 60 à 81 cm d'assise."
-intro: "Le **tabouret de bar en bois** réchauffe une cuisine comme aucune autre matière : on le touche, il se patine, il dure. Acacia, hêtre, teinte noyer ou bois clair, chaque fiche donne sa **hauteur d'assise** au centimètre."
+seo_description: "Choisissez un tabouret de bar en bois : acacia rond, assise selle réglable, pieds en hêtre, bambou pliant ou dossier canné, de 60 à 81 cm d'assise."
+intro: "Le **tabouret de bar en bois** apporte à l'îlot une matière qu'on a envie de toucher : il se patine, il se ponce, il dure. Acacia, hêtre, bambou ou teinte noyer, du **tabouret rond** de comptoir à l'assise à dossier."
 bouton: "Tout savoir sur le tabouret de bar en bois"
 ---
 
-## Le tabouret de bar en bois, la chaleur d'une matière vivante
+## Le tabouret de bar en bois, une matière qui vieillit bien
 
-Un tabouret de bar en bois apporte à l'îlot ce que le métal et le plastique n'ont pas : la chaleur d'une matière vivante, ses **nœuds du bois**, ses veines, ses nuances qui changent avec la lumière. Rond et sans dossier pour le comptoir, à assise selle pour travailler, à dossier tressé pour les repas : il se décline pour chaque usage, du style rustique au scandinave le plus épuré.
+Le bois a ce que le métal et le plastique n'ont pas : des **nœuds du bois**, des veines, une **chaleur** au toucher même en plein hiver. Il prend une patine au lieu de s'abîmer : une rayure sur un bois huilé se ponce et disparaît, une rayure sur une laque reste. C'est aussi la matière qui va partout. Rustique avec un bois brut ou du bois recyclé, scandinave avec un hêtre clair, chic avec un bois foncé sous un velours.
 
-Nos modèles couvrent les deux familles. L'acacia, annoncé massif par le fabricant, donne un tabouret à **assise ronde** de 75 cm qui sort aussi sur la terrasse. Le bois clair, le hêtre et le bois teinte noyer habillent nos tabourets à dossier, de 65 à 69 cm d'assise, et notre assise selle réglable de 60 à 81 cm.
+## Acacia, hêtre ou bambou : quel bois pour un tabouret de bar ?
 
-## Quelle hauteur pour un tabouret de bar en bois ?
+Chaque essence a son grain, son poids et sa résistance. Le chêne et le teck restent les références du mobilier haut de gamme ; nos modèles misent sur des bois plus légers, chacun à sa place.
 
-Le bois se prête à toutes les hauteurs, du tabouret de cuisine au tabouret de comptoir. Le bon choix part toujours de votre plan, mesuré du sol jusqu'au dessus, là où vous vous assiérez.
+### Le tabouret de bar en bois massif
 
-### Tabouret de bar en bois pour un plan de 90 cm
+Un **bois massif** se travaille dans la masse, sans placage : on peut le poncer, l'huiler, le réparer.
 
-Visez 60 à 69 cm d'assise : nos modèles à dossier en bois clair, en cannage ou à coque se placent dans cette fourchette.
+#### Tabouret de bar en bois d'acacia
 
-#### Tabouret de bar en bois à coque
+Annoncé massif par le fabricant, notre acacia forme une **assise ronde** de 30 cm, à 75 cm du sol, tenue par deux niveaux de traverses. Il sort aussi sur la terrasse.
 
-La coque blanche ou noire sur pieds en hêtre, à 69 cm, sert un plan de 95 à 100 cm et se nettoie d'un geste.
+#### Tabouret de bar en bois de hêtre
 
-#### Tabouret de bar en bois à assise bouclée
+Dense et clair, le hêtre porte nos coques blanche et noire à 69 cm, et notre tissu gris à accoudoirs, à 80 cm pour un bar haut.
 
-Notre modèle en bois clair, au dossier en cannage et à l'assise bouclée blanche, s'assoit à 65 cm.
+### Le tabouret de bar en bois pliant
 
-### Tabouret de bar en bois pour un bar de 105 cm
+Le bambou, plus dur que bien des bois, donne un tabouret léger sur **pieds en X**, à 61 cm d'assise, qui se range plié à 36 cm de large.
 
-Il faut 75 à 80 cm : l'**acacia rond** de 75 cm, ou notre modèle en tissu gris à accoudoirs sur **pieds en bois**, à 80 cm.
+## Un tabouret de bar en bois pour le café, un autre pour le dîner
 
-## Quel bois résiste le mieux pour un tabouret de bar de cuisine ?
+Pour un café pris debout ou un apéro rapide, un tabouret rond sans dossier suffit, et il se glisse sous le plan. Pour travailler à l'îlot, l'**assise selle** en bois teinte noyer épouse les cuisses et se règle de 60 à 81 cm par vérin à gaz. Pour les repas qui s'étirent, prenez un **tabouret à dossier** : galette en simili blanc sur bois clair, cannage sur bois teinte noyer, tressage et lin à 67 cm, ou tissu bouclé crème aux accoudoirs dorés.
 
-Les bois durs et denses. Le chêne et le hêtre encaissent les chocs du quotidien ; l'**acacia** et le teck, riches en huiles naturelles, résistent mieux à l'humidité, d'où leur usage dehors. Le **bois massif** se ponce et se rénove, là où un placage ou un aggloméré décor bois s'abîme pour de bon. Le bois recyclé, enfin, garde les marques d'une première vie : un charme de bois brut, à réserver aux intérieurs qui l'assument.
+## Comment protéger un tabouret de bar en bois des taches ?
 
-## Comment stabiliser un tabouret de bar en bois ?
+En nourrissant le bois avant qu'il ne boive le reste. Une **huile de protection** passée deux fois par an ferme les pores : le vin et le café perlent au lieu de pénétrer. Gardez une **finition naturelle**, mate, plutôt qu'un vernis brillant qui s'écaille aux arêtes. Au quotidien, essuyez l'eau tout de suite et évitez les éponges abrasives, qui griffent les fibres.
 
-Le bois travaille : il gonfle l'été, se rétracte l'hiver, et un assemblage peut prendre du jeu. Resserrez les vis un mois après le montage, puis à chaque saison. Si un pied boite, glissez un patin en feutre sous le plus court plutôt que de raboter. Une **huile de protection** passée une à deux fois par an nourrit le bois, garde sa finition naturelle et limite les fentes.
+## Tabouret de bar en bois et sol carrelé : éviter les rayures
 
-Pour un style atelier, voyez nos [tabourets de bar industriels](/collections/tabouret-de-bar-industriel) ; pour l'alliance des deux matières, nos [tabourets de bar bois et métal](/collections/tabouret-de-bar-bois-et-metal).
+Le bois ne raye pas le carrelage, mais le carrelage use le bois : les pieds frottent, s'effritent et finissent par boiter. Nos coques sur hêtre et notre tissu gris reposent sur des **patins antidérapants** ; sur un **parquet**, ajoutez des patins en feutre, à remplacer quand ils s'encrassent.
+
+Pour le métal noir et les soudures, voyez nos [tabourets de bar industriels](/collections/tabouret-de-bar-industriel) ; pour le mariage des deux, nos [tabourets de bar bois et métal](/collections/tabouret-de-bar-bois-et-metal).
 
 <!-- faq -->
 
 ## Vos questions sur le tabouret de bar en bois
 
-### Un tabouret de bar en bois est-il lourd ?
+### Un tabouret de bar en bois peut-il vivre dehors ?
 
-Plus qu'un modèle en plastique ou en aluminium, surtout en bois massif. C'est aussi un gage de stabilité : il ne bascule pas quand on s'y hisse.
+Notre acacia rond est prévu pour l'intérieur et l'extérieur. Rentrez-le l'hiver et passez une **huile pour bois d'extérieur** au printemps : il gardera sa teinte au lieu de griser.
 
-### Un tabouret de bar en bois convient-il à une cuisine moderne ?
+### Faut-il huiler un tabouret de bar en bois neuf ?
 
-Oui : un bois clair aux lignes simples réchauffe une cuisine laquée sans la vieillir. Un piètement fin ou une coque contemporaine gardent l'ensemble actuel.
+Si sa fiche indique un bois brut ou huilé, une couche dès réception le protège des premières taches. Un bois verni ou laqué n'en a pas besoin : un **chiffon humide** suffit.
 
-### Comment nettoyer un tabouret de bar en bois après un repas ?
+### Un tabouret de bar en bois grince-t-il avec le temps ?
 
-Un chiffon à peine humide, puis un chiffon sec. Pas d'éponge détrempée ni de produit dégraissant, qui ternissent la finition et font gonfler le bois.
+Le bois travaille avec l'humidité, et les vis se desserrent un peu. Un tour de tournevis à chaque **changement de saison** fait taire les grincements.
 
-### Un tabouret de bar en bois peut-il se reteindre ?
+### Tabouret de bar en bois clair ou foncé : lequel montre le moins les traces ?
 
-Oui, après un ponçage complet jusqu'au bois nu. Appliquez ensuite une lasure ou une huile teintée en fines couches, puis une protection incolore.
+Le bois moyen, teinte noyer ou acacia, pardonne le mieux : les rayures claires se voient sur un bois foncé, les taches sombres sur un bois très clair.
 
-### Quel tabouret de bar en bois avec un sol en carrelage ?
+### Le bambou d'un tabouret de bar en bois pliant est-il un vrai bois ?
 
-Tous, à condition de poser des patins en feutre ou en caoutchouc sous les pieds. Ils évitent de marquer les joints et d'écailler les arêtes du bois.
+Botaniquement, le bambou est une herbe géante. Mais ses lames, denses et dures, se travaillent comme un bois, et il pousse vite, ce qui en fait une matière renouvelable.

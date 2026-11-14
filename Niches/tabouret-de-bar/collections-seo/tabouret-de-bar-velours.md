@@ -1,64 +1,68 @@
 ---
-seo_titre: "Tabouret de bar velours, doux et chic | Le Tabouret de Bar"
-seo_description: "Craquez pour un tabouret de bar en velours : vert bouteille, bleu canard, crème au pied doré, noir matelassé, réglable, pivotant ou à accoudoirs."
-intro: "Le **tabouret de bar en velours** a le toucher d'un fauteuil et l'allure d'un bar d'hôtel. Vert bouteille, bleu canard, crème sur **piètement doré**, gris ardoise ou noir matelassé : le velours en tons profonds."
+seo_titre: "Tabouret de bar en velours élégant | Le Tabouret de Bar"
+seo_description: "Craquez pour un tabouret de bar en velours : bleu canard, bordeaux capitonné, caramel surpiqué, vert ou crème tressé, sur pied noir, chromé ou doré."
+intro: "Le **tabouret de bar en velours** donne à l'îlot les reflets d'un salon. Bleu canard, bordeaux capitonné, caramel surpiqué, vert bouteille ou crème tressé : des assises au **toucher doux**, pour la plupart réglables."
 bouton: "Tout savoir sur le tabouret de bar en velours"
 ---
 
-## Le tabouret de bar en velours, un luxe de tous les jours
+## Le tabouret de bar en velours, l'élégance au creux de la main
 
-Le velours a l'éclat des grands cafés **Art déco** : un poil dense qui accroche la lumière et donne des reflets changeants selon l'angle. Matière hyper agréable au toucher, il transforme un simple tabouret de bar en siège de **cocooning**. Sur nos modèles, il se décline en **capitonné** à losanges, en dossier tressé sur cadre doré ou en coque matelassée, sur des pieds noirs ou dorés, pour une vraie élégance.
+Le velours est un tissu à poils serrés, dressés à la verticale : selon le sens où on le caresse, il s'éclaircit ou fonce. Ces **reflets** donnent du relief à la couleur. Le velours ras, à poil court, reste lisse et brillant ; le velours côtelé forme des côtes plus décontractées. Sur un tabouret de bar, il apporte une **élégance cocooning** qui transforme le coin repas en salon.
 
-## Les modèles de tabouret de bar en velours
+## Bleu canard, bordeaux ou caramel : la palette du tabouret de bar en velours
 
-Le velours habille aussi bien un tabouret fixe qu'un modèle réglable et pivotant. Le choix dépend de la hauteur de votre plan et du temps passé à table chaque jour. Pour un café, un modèle fixe suffit ; pour des repas en famille, le réglage et le dossier font la différence.
+Le velours révèle les couleurs saturées mieux que tout autre tissu. Les **tons profonds** dominent chez nous : **bleu canard** surpiqué, bleu à dossier haut, bordeaux, caramel, vert bouteille, gris ardoise et noir. Ils pardonnent les petites taches et vieillissent bien. Le crème, plus lumineux, demande davantage de soin ; l'orange et le terracotta réchauffent une cuisine grise.
 
-### Tabouret de bar en velours réglable
+## Capitonné, surpiqué ou tressé : le dossier d'un tabouret de bar en velours
 
-Le **vérin à gaz** règle la hauteur d'un geste ; plusieurs modèles pivotent aussi sur 360°.
+C'est le dossier qui fait le style, bien plus que l'assise.
 
-#### Tabouret de bar en velours pivotant
+### Le tabouret de bar en velours capitonné
 
-Gris ardoise, marron ou noir, matelassé, avec des accoudoirs : il se règle de 53 à 73 cm.
+Le capiton tend le velours et creuse des ombres régulières.
 
-#### Tabouret de bar en velours au dossier tressé
+#### Tabouret de bar en velours capitonné en carrés
 
-Des bandes de velours crème ou bleu tressées sur un cadre doré, réglable par manette.
+Notre bordeaux est **capitonné** en carrés sur un dossier enveloppant ; il se règle de 59,5 à 81 cm par vérin à gaz.
 
-### Tabouret de bar en velours fixe
+#### Tabouret de bar en velours capitonné à clous
 
-À hauteur fixe, le **dossier pétale** en velours vert foncé, à 70,5 cm, et le velours noir à accoudoirs, à 60 cm, servent des plans différents : 95 à 100 cm pour l'un, 85 à 90 cm pour l'autre.
+Notre velours orange porte des **clous décoratifs** argentés et un anneau au dos, sur des pieds en bois massif noir.
 
-## Le velours d'un tabouret de bar se tache-t-il facilement ?
+### Le tabouret de bar en velours surpiqué ou tressé
 
-Moins qu'on ne le croit, à condition d'agir vite. Le poil serré retient le liquide en surface quelques secondes : épongez aussitôt, sans frotter, avec un linge sec. Les **tons profonds**, bleu canard, vert bouteille, gris ou noir, masquent les petites marques mieux que le crème. Quand un modèle est en tissu effet velours plutôt qu'en velours, sa fiche le dit.
+Des coutures verticales rythment le bleu canard et le caramel ; des bandes de velours bleu ou crème se croisent sur un **cadre doré**.
 
-## Comment nettoyer un tabouret de bar en velours ?
+## Pied noir ou piètement doré pour un tabouret de bar en velours ?
 
-Une **brosse** douce chaque semaine, dans le sens du poil, suffit à l'entretien courant. Pour une tache, tamponnez avec un chiffon humecté d'eau savonneuse, rincez de la même façon, puis laissez sécher avant de brosser à rebrousse-poil pour redresser les fibres. Avec un chat ou un chien, le velours ras retient moins les griffes qu'un tissu bouclé, et un gant en caoutchouc humide ramasse les **poils d'animaux** en un passage.
+Le pied noir rond, avec son anneau repose-pieds, laisse la couleur parler seule : c'est le plus sobre. Le **piètement doré** ajoute une touche **Art déco**, ce style des années 1920 qui mariait velours, laiton et formes géométriques : il porte nos modèles tressés, réglables par manette. Le chromé, plus froid, accompagne notre velours vert à dossier enveloppant.
 
-Pour une matière tressée, voyez nos [tabourets de bar en osier](/collections/tabouret-de-bar-osier).
+## Le tabouret de bar en velours et les poils d'animaux
+
+Le velours attire les **poils d'animaux**, c'est son défaut connu. Un rouleau adhésif en vient à bout, un gant en caoutchouc légèrement humide aussi, passé d'une main. Un **velours ras** retient moins les poils qu'un velours côtelé. Une brosse douce, passée chaque semaine dans le sens du poil, garde le tissu net.
+
+Pour la vannerie, voyez nos [tabourets de bar en osier](/collections/tabouret-de-bar-osier) ; pour les chaises, nos [chaises de bar en velours](/collections/chaise-de-bar-velours).
 
 <!-- faq -->
 
 ## Vos questions sur le tabouret de bar en velours
 
-### Un tabouret de bar en velours est-il chaud en été ?
+### Comment régler la hauteur d'un tabouret de bar en velours ?
 
-Moins qu'un simili cuir : le velours respire et ne colle pas à la peau. Il reste toutefois plus chaud qu'une assise en bois ou en résine au cœur de l'été.
+Tirez le levier sous l'assise : **assis**, le tabouret descend ; debout, il remonte. Relâchez à la bonne hauteur. Le principe est le même avec une manette.
 
-### Un tabouret de bar en velours convient-il à une famille avec enfants ?
+### Une tache de gras sur un tabouret de bar en velours, que faire ?
 
-Oui, en choisissant une teinte foncée et un tissu effet velours résistant : les petites taches s'épongent vite. Évitez le crème si les goûters se prennent au comptoir.
+Saupoudrez de la **terre de Sommières**, laissez-la boire le gras quelques heures, puis brossez. Ne frottez jamais avec de l'eau, qui étale la tache.
 
-### Un tabouret de bar en velours peut-il aller dans un salon ?
+### Un tabouret de bar en velours garde-t-il la marque des genoux ?
 
-Oui, devant un bar d'appoint ou une console haute : sa douceur et ses couleurs profondes le font passer pour un petit fauteuil haut.
+Le poil se couche là où l'on appuie. Une brosse passée à rebrousse-poil, puis dans le sens du poil, le redresse en quelques secondes.
 
-### Le velours d'un tabouret de bar perd-il ses poils ?
+### Faut-il traiter un tabouret de bar en velours neuf ?
 
-Un velours neuf peut lâcher quelques fibres les premières semaines ; un coup de brosse les retire. Cela cesse ensuite, sauf sur un velours de mauvaise qualité.
+Un **imperméabilisant textile** limite les taches, à condition de le tester sous l'assise : certains velours changent de teinte.
 
-### Combien de temps dure un tabouret de bar en velours ?
+### Un tabouret de bar en velours convient-il à une cuisine blanche ?
 
-Des années, avec un brossage régulier et à l'abri du plein soleil. Les zones de frottement se lustrent avec le temps ; une vapeur douce redresse le poil.
+C'est même là qu'il brille le plus : le blanc fait ressortir un bleu canard ou un vert bouteille. Un piètement doré ajoute une note chaleureuse.

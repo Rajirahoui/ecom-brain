@@ -1,43 +1,51 @@
 ---
-seo_titre: "Tabouret de bar transparent à dossier | Le Tabouret de Bar"
-seo_description: "Agrandissez votre cuisine avec un tabouret de bar transparent : coque sur pieds chromés, noirs ou dorés, ou modèle réglable à coussin blanc."
-intro: "Le **tabouret de bar transparent** a l'**effet invisible** qui agrandit une petite cuisine : la lumière passe, l'îlot respire. Coque sur pieds chromés, noirs ou dorés, ou modèle réglable à coussin blanc."
+seo_titre: "Tabouret de bar transparent et léger | Le Tabouret de Bar"
+seo_description: "Allégez l'îlot avec un tabouret de bar transparent : coque sur pieds chromés, dorés ou noirs, ou réglable à coussin blanc, de 65 à 80 cm d'assise."
+intro: "Le **tabouret de bar transparent** laisse passer la lumière et le regard : l'îlot paraît plus grand. Coque sur pieds chromés, dorés ou noirs, ou modèle réglable à **coussin blanc**, de 65 à 80 cm."
 bouton: "Tout savoir sur le tabouret de bar transparent"
 ---
 
-## Le tabouret de bar transparent, la légèreté visuelle
+## Le tabouret de bar transparent, l'effet invisible
 
-Philippe Starck a popularisé le siège transparent avec la Louis Ghost de Kartell, puis le tabouret Charles Ghost : une coque moulée d'un bloc, qu'on voit sans la voir. Un tabouret de bar transparent apporte cette **légèreté visuelle** à l'îlot : il ne cache ni le sol ni les façades et laisse toute sa luminosité à une petite cuisine. Le piètement, chromé, noir ou doré, devient alors le seul trait dessiné dans la pièce.
+Un tabouret plein forme un bloc devant l'îlot ; un tabouret transparent le laisse respirer. C'est l'**effet invisible** : on voit le carrelage, les façades, la lumière du jour à travers l'assise. Dans une **petite cuisine**, cette légèreté visuelle change tout. Le meuble est là, utile, mais l'espace paraît dégagé et la luminosité reste intacte.
 
-## Les modèles de tabouret de bar transparent
+## PET, polycarbonate ou plexiglas : la matière d'un tabouret de bar transparent
 
-Le transparent se décline selon le piètement et la hauteur. Le pied change tout : il donne le style, pendant que la coque se fait oublier. Dans une petite cuisine, c'est lui qui donne le ton : doré pour une touche chic, noir pour un trait graphique, chromé pour un esprit lumineux.
+Trois plastiques transparents se partagent le marché. Le **polycarbonate** est le plus résistant aux chocs : c'est celui de la Louis Ghost, dessinée par Philippe Starck pour Kartell en 2002. Le plexiglas, ou PMMA, est très limpide mais plus cassant. Nos coques sont en **PET**, le plastique des bouteilles d'eau, souple et léger : nous l'indiquons sur la fiche.
 
-### Tabouret de bar transparent à quatre pieds
+## Pieds chromés, dorés ou noirs : habiller un tabouret de bar transparent
 
-Une coque à dossier posée sur quatre pieds fins, à hauteur fixe, pour un îlot standard de 90 à 96 cm.
+Le piètement donne le style, puisque la coque, elle, se fait oublier.
 
-#### Tabouret de bar transparent à pieds chromés ou dorés
+### Le tabouret de bar transparent à quatre pieds
 
-À 66 cm d'assise, le **pied doré** apporte une touche chic, le chromé une lumière froide et nette.
+Une hauteur fixe, de 65 à 66 cm, pour un plan de 90 à 96 cm.
+
+#### Tabouret de bar transparent à pieds chromés
+
+Un **renfort en X** sous l'assise, un anneau chromé à 21,5 cm du sol et des patins réglables : 120 kg annoncés par le fabricant.
+
+#### Tabouret de bar transparent à pieds dorés
+
+Le doré réchauffe le plastique : un repose-pieds assorti, à 21,5 cm du sol, et une assise de 45 × 39 cm.
 
 #### Tabouret de bar transparent à pieds noirs
 
-À 65 cm, le noir dessine la silhouette et donne un air graphique à l'îlot.
+Plus graphique, il porte un dossier de 40,6 cm et un cadre repose-pieds sur les quatre côtés.
 
-### Tabouret de bar transparent réglable
+### Le tabouret de bar transparent réglable
 
-Sur un pied central chromé, avec un **coussin blanc**, il se règle par vérin à gaz et se vend à l'unité.
+Sur un pied rond chromé de 41 cm, son vérin monte jusqu'à 80 cm ; un **coussin rond** blanc adoucit l'assise.
 
-## Tabouret de bar transparent : polycarbonate ou plexiglas ?
+## Rayures et traces de doigts sur un tabouret de bar transparent
 
-Les deux se ressemblent, pas leur tenue. Le **polycarbonate** résiste très bien aux chocs, au point d'être presque incassable : c'est lui qui sert aux sièges moulés. Le **plexiglas**, ou PMMA, est plus rigide et plus brillant, mais plus cassant. Les deux craignent les rayures : les rivets de jean et les boucles de ceinture marquent la surface, et gare aux **traces de doigts** sur les versions fumées.
+Le transparent montre tout : poussière, **traces de doigts**, rayures. Nettoyez-le avec un chiffon en microfibre et de l'eau savonneuse, jamais à sec, car la poussière raye en frottant. Bannissez l'alcool, l'acétone et les produits pour vitres à l'ammoniaque, qui voilent ou fendillent le plastique. Les **rayures** fines s'atténuent avec un polish pour plastique.
 
-## Comment nettoyer un tabouret de bar transparent sans le rayer ?
+## Un tabouret de bar transparent pour quelle cuisine ?
 
-À l'eau tiède savonneuse, avec un chiffon microfibre propre, jamais d'essuie-tout, qui raye. Bannissez l'alcool, l'acétone et les produits pour vitres ammoniaqués, qui voilent la **transparence**. Pour une rayure fine, un polish spécial plastique passé en cercles l'estompe. Le soleil direct, enfin, peut jaunir certains plastiques avec les années : évitez la baie vitrée plein sud.
+Il va partout où l'on veut garder la lumière. Devant une crédence colorée ou un carrelage à motifs, il laisse le décor parler. Dans une cuisine blanche, il prolonge la **luminosité** ; dans une cuisine sombre, ses pieds dorés font briller l'ensemble. Seule la version **fumée**, teintée de gris, assombrit un peu le contraste.
 
-Pour d'autres plastiques, voyez nos [tabourets de bar en plastique](/collections/tabouret-de-bar-plastique).
+Pour d'autres matières légères, voyez nos [tabourets de bar en plastique](/collections/tabouret-de-bar-plastique) ; pour une silhouette signée, nos [tabourets de bar design](/collections/tabouret-de-bar-design).
 
 <!-- faq -->
 
@@ -45,20 +53,20 @@ Pour d'autres plastiques, voyez nos [tabourets de bar en plastique](/collections
 
 ### Un tabouret de bar transparent est-il solide ?
 
-Oui, s'il est moulé dans un plastique épais : le polycarbonate supporte bien les chocs. Vérifiez la charge annoncée, 120 kg pour notre modèle sur pieds chromés.
-
-### Un tabouret de bar transparent glisse-t-il ?
-
-Une coque lisse peut sembler glissante avec certains tissus. Une galette fine ou un modèle à coussin, comme notre version réglable, règle la question.
-
-### Un tabouret de bar transparent convient-il à une cuisine colorée ?
-
-Parfaitement : il laisse la couleur des murs ou des façades s'exprimer sans ajouter de teinte. C'est la solution quand la cuisine est déjà riche.
+Plus qu'il n'en a l'air : la coque se plie un peu sans casser, et la structure porte. Notre modèle sur pieds chromés annonce **120 kg**, selon le fabricant.
 
 ### Un tabouret de bar transparent jaunit-il au soleil ?
 
-Certains plastiques jaunissent sous les UV à la longue. Gardez-le à l'abri du plein soleil derrière une baie vitrée ; un plastique traité anti-UV résiste mieux.
+Les ultraviolets peuvent le **jaunir** au fil des années. Éloignez-le d'une baie vitrée exposée plein sud ou tirez un voilage aux heures chaudes.
 
-### Un tabouret de bar transparent va-t-il avec un îlot en bois ?
+### Un tabouret de bar transparent glisse-t-il quand on s'assoit ?
 
-Oui : il laisse voir le bois de l'îlot au lieu de le cacher. Un pied doré ou noir fait le lien avec les poignées ou la suspension.
+L'assise lisse glisse un peu avec un tissu soyeux. Une **galette antidérapante** ou un coussin rond règle la question sans masquer la transparence.
+
+### Un tabouret de bar transparent convient-il avec des enfants ?
+
+Il s'essuie d'un geste et n'a aucun tissu à tacher. Préférez un modèle à quatre pieds et repose-pieds bas, plus stable qu'un pied central.
+
+### Comment rendre un tabouret de bar transparent plus confortable ?
+
+Ajoutez une galette fine, en blanc ou en gris clair pour préserver l'effet. Notre modèle réglable arrive avec son coussin.

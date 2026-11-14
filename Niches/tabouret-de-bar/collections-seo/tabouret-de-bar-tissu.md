@@ -1,64 +1,68 @@
 ---
-seo_titre: "Tabouret de bar en tissu et chenille | Le Tabouret de Bar"
-seo_description: "Préférez un tabouret de bar en tissu : chenille, bouclette crème, effet lin, bleu canard ou vert sapin, fixe ou réglable, avec dossier."
-intro: "Le **tabouret de bar en tissu** apporte au coin repas la douceur d'un salon. Chenille, bouclette, effet lin, tissu à coussins : des **coloris** chauds, terracotta, bleu canard, vert sapin ou crème."
+seo_titre: "Tabouret de bar en tissu doux et chaud | Le Tabouret de Bar"
+seo_description: "Craquez pour un tabouret de bar en tissu : bouclette crème, chenille, effet lin, bleu canard capitonné, fixe ou réglable, de 58 à 85 cm d'assise."
+intro: "Le **tabouret de bar en tissu** transforme un siège de comptoir en petit fauteuil. Bouclette crème, chenille, effet lin ou bleu canard capitonné : des assises **douces au toucher**, fixes ou réglables."
 bouton: "Tout savoir sur le tabouret de bar en tissu"
 ---
 
-## Le tabouret de bar en tissu, la chaleur d'un salon
+## Le tabouret de bar en tissu, la douceur d'un fauteuil à l'îlot
 
-Le tissu est la matière la plus accueillante pour une assise haute : il ne colle pas en été, ne glace pas en hiver et absorbe les bruits d'une cuisine ouverte. **Chenille** veloutée, bouclette laineuse, microfibre serrée ou **tissu chiné** : chaque tissage a son toucher et sa tenue. Nos tabourets en tissu jouent les teintes chaudes, du terracotta au vert sapin, avec un dossier rembourré qui tient le dos.
+Le tissu apporte ce qu'aucune autre matière ne donne : une **chaleur** immédiate, été comme hiver, et une assise sur laquelle on reste après le dessert. Dans une **cuisine ouverte**, il absorbe aussi une partie du bruit, là où le métal et le carrelage renvoient chaque son. C'est le choix des îlots où l'on vit plus qu'on ne passe.
 
-## Les modèles de tabouret de bar en tissu
+## Bouclette, chenille ou effet lin : choisir le tissu d'un tabouret de bar
 
-Le tissu habille des tabourets très différents, de la coque réglable au petit fauteuil haut. Deux familles se partagent la collection, selon que la hauteur se règle ou non.
+Le toucher change tout, et l'entretien aussi.
 
-### Tabouret de bar en tissu réglable
+### Le tabouret de bar en tissu bouclé
 
-Le vérin à gaz règle la hauteur pour chacun : beige à dossier coquille, vert sapin à coussins, gris clair effet lin.
+La **bouclette**, un tissu à petites boucles laineuses, est la plus douce de toutes.
 
-#### Tabouret de bar en tissu bleu canard
+#### Tabouret de bar en tissu bouclé crème
 
-Avec ses **accoudoirs** et son pied carré noir, il se règle de 58 à 83 cm.
+Ses accoudoirs en métal doré cintré et ses pieds en bois massif foncé lui donnent un air de fauteuil, à 67,5 cm d'assise.
 
-#### Tabouret de bar en tissu effet lin
+#### Tabouret de bar en tissu bouclé blanc
 
-Le gris clair effet lin se règle de 62 à 84 cm et apporte une note scandinave à l'îlot.
+Une assise bouclée blanche, un dossier ovale en cannage, un piètement en bois clair : à 65 cm, pour un plan de 90 à 95 cm.
 
-### Tabouret de bar en tissu fixe
+### Le tabouret de bar en tissu tissé
 
-À hauteur fixe, la **bouclette crème** aux accoudoirs dorés, à 67,5 cm, et le tissu gris sur pieds en bois, à 80 cm, jouent la carte du fauteuil.
+La **chenille**, veloutée et dense, habille nos modèles terracotta et noir. L'**effet lin** gris clair joue la note naturelle ; le bleu canard, tissé et capitonné, ajoute des accoudoirs.
 
-## Tabouret de bar en tissu ou en simili : quels inconvénients ?
+## Un tabouret de bar en tissu pour chaque hauteur de plan
 
-Le simili cuir se nettoie vite, mais il colle à la peau l'été, se craquelle avec les années et peut peler sur les arêtes. Le tissu, lui, respire et vieillit sans craqueler ; son point faible est la tache, et le boulochage des fibres trop douces. Un tissu déperlant règle une bonne part du problème. Dans les deux cas, regardez la mousse : pour ce genre de tissu, il faut une **mousse dense**, qui ne s'écrase pas sous les coutures.
+À hauteur fixe, nos tabourets en tissu vont d'environ 60 cm, pour un plan de 85 à 90 cm, à 80 cm pour un **bar de 104 à 109 cm**. Les modèles réglables, effet lin, bleu canard, beige à dossier coquille ou vert sapin à coussins, montent et descendent par **vérin à gaz** entre 58 et 85 cm. Pratique quand la même place sert un enfant le matin et un adulte le soir.
 
-## Comment recouvrir un tabouret de bar en tissu ?
+## Comment garder propre un tabouret de bar en tissu avec des enfants ?
 
-Deux solutions. La **housse** élastique se pose en une minute et se lave en machine : pratique avec des enfants, moins nette à l'œil. Le retapissage donne un résultat durable : dévissez l'assise, retirez l'ancien tissu, gardez-le comme gabarit, puis tendez le nouveau en agrafant sous l'assise, du centre vers les angles. Choisissez un tissu d'ameublement épais, idéalement **déhoussable** pour les modèles à coussins.
+Commencez par le choix du tissu : un **tissu chiné**, mêlant deux fils de teinte voisine, cache mieux les petites taches qu'un uni. Une microfibre serrée se nettoie facilement. Un spray **déperlant** pour textile, passé à neuf, fait perler les liquides le temps de les éponger ; testez-le d'abord sous l'assise. Évitez les coloris très clairs près de la chaise haute.
 
-Pour un toucher plus soyeux, voyez nos [tabourets de bar en velours](/collections/tabouret-de-bar-velours).
+## Les coutures, le vrai test d'un tabouret de bar en tissu
+
+Un tissu se juge à la main, mais il dure par ses **coutures**. Elles doivent être droites, serrées, sans fil qui dépasse : c'est là que le tissu cède en premier. Le capitonnage de notre modèle bleu canard tient le tissu tendu et limite les plis. Sous le tissu, une **mousse dense** reprend sa forme au lieu de garder le creux de l'assise.
+
+Pour le toucher le plus chic, voyez nos [tabourets de bar en velours](/collections/tabouret-de-bar-velours) ; pour les chaises, nos [chaises de bar en tissu](/collections/chaise-de-bar-tissu).
 
 <!-- faq -->
 
 ## Vos questions sur le tabouret de bar en tissu
 
-### Un tabouret de bar en tissu convient-il à une cuisine ?
-
-Oui, avec un tissu serré ou traité contre les taches, et à distance de la plaque de cuisson. Un nettoyage rapide des éclaboussures suffit à le garder net.
-
-### Un tabouret de bar en tissu bouclette s'abîme-t-il ?
-
-La bouclette est douce mais ses boucles peuvent s'accrocher à une griffe ou à une fermeture éclair. Brossez-la légèrement et coupez un fil tiré plutôt que de le tirer.
-
-### Quel tabouret de bar en tissu pour un îlot de 90 cm ?
-
-Un modèle de 60 à 67 cm d'assise, ou un réglable descendu à cette hauteur. Gardez 25 à 30 cm entre l'assise et le dessus du plan.
-
 ### Un tabouret de bar en tissu garde-t-il les odeurs de cuisine ?
 
-Un peu, comme tout textile près d'une cuisine ouverte. Aérez la pièce pendant la cuisson et passez l'aspirateur sur l'assise chaque semaine.
+Un peu, surtout près de la plaque. Saupoudrez du **bicarbonate de soude**, laissez agir une nuit, puis aspirez : il absorbe les odeurs sans mouiller le tissu.
 
-### Un tabouret de bar en tissu est-il confortable ?
+### Peut-on laver la housse d'un tabouret de bar en tissu ?
 
-C'est le plus chaleureux : le tissu ne colle pas en été et ne glace pas en hiver. Avec une mousse dense et un dossier, il tient de longs repas.
+Si elle est déhoussable, oui, selon l'étiquette. Sinon, un **détachant pour textile** d'ameublement ou une mousse nettoyante s'applique en place, puis s'aspire une fois sec.
+
+### Un tabouret de bar en tissu bouclé s'abîme-t-il vite ?
+
+Il craint surtout ce qui accroche : bijoux, scratchs, griffes. Une boucle tirée se recoupe au ras avec de **petits ciseaux**, sans tirer dessus.
+
+### Quelle couleur de tabouret de bar en tissu pour une cuisine noire ?
+
+Les tons clairs et chauds ressortent le mieux : crème, beige, terracotta. Un gris clair effet lin donne un contraste plus doux.
+
+### Un tabouret de bar en tissu est-il plus confortable qu'un modèle en bois ?
+
+Pour un repas long, nettement : la mousse répartit le poids et le tissu ne glisse pas. Pour un café rapide, la différence se sent peu.
