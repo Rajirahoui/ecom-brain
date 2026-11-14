@@ -73690,10 +73690,22 @@
   },
   "priorite": "coachs",
   "rang": 16,
-  "statut": "en-validation",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T15:37:09+01:00",
   "par": "session principale (TT sans agent)",
   "meta": {
+   "actives": 1150,
+   "lues": 63,
+   "plus_ancienne": "2026-09-21",
+   "plus_1_mois": 45,
+   "plus_3_mois": 0,
+   "liens": "oji-cynamon-cejlonski",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T16:26+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=myoji.pl"
+  },
+  "note_meta": "produit pas Early : la cannelle de Ceylan en gélules tourne depuis 2022 (1 455 pubs actives lancées avant J-90 : getlirae.com, metabolae.com, glucora-lab.com…)",
+  "meta_avant": {
    "actives": 1150,
    "lues": 63,
    "plus_ancienne": "2026-09-21",
@@ -73703,8 +73715,7 @@
    "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
    "lu_le": "2026-11-14T16:23+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=myoji.pl"
-  },
-  "note_meta": "cannelle de Ceylan en gélules (complément, « Dr Robert Meszko ») : 1 150 actives, 1re 21/09 ; même produit que felevia.de, vita-bien.com → vérifier « ceylon » avant J-90"
+  }
  },
  {
   "domaine": "felevia.de",
@@ -73732,10 +73743,22 @@
   },
   "priorite": "coachs",
   "rang": 17,
-  "statut": "en-validation",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T15:37:09+01:00",
   "par": "session principale (TT sans agent)",
   "meta": {
+   "actives": 1117,
+   "lues": 61,
+   "plus_ancienne": "2026-10-06",
+   "plus_1_mois": 4,
+   "plus_3_mois": 0,
+   "liens": "ceylon-zimt",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T16:26+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=felevia.de"
+  },
+  "note_meta": "produit pas Early : cannelle de Ceylan, 1 455 pubs avant J-90 depuis 2022",
+  "meta_avant": {
    "actives": 1117,
    "lues": 61,
    "plus_ancienne": "2026-10-06",
@@ -73745,8 +73768,7 @@
    "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
    "lu_le": "2026-11-14T16:23+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=felevia.de"
-  },
-  "note_meta": "cannelle de Ceylan (complément) : 1 117 actives, 1re 06/10, même produit que myoji.pl"
+  }
  },
  {
   "domaine": "kaelro.com",
@@ -81605,8 +81627,8 @@
  },
  {
   "domaine": "paperflightshop.com",
-  "produit": "PaperFlight™ RC Paper Airplane Kit",
-  "fiche": "https://paperflightshop.com/products/paperflight%E2%84%A2-rc-paper-airplane-kit",
+  "produit": "Kit avion en papier télécommandé (PaperFlight 2.0)",
+  "fiche": "https://paperflightshop.com/products/paperflight-2-0-rc-paper-airplane-kit-20-colored-sheets-upgraded-motor",
   "prix": 44.95,
   "devise": "USD",
   "niche": "toutes",
@@ -81632,10 +81654,22 @@
   },
   "priorite": "coachs",
   "rang": 257,
-  "statut": "en-validation",
+  "statut": "valide",
   "ajoute_le": "2026-11-14T16:11:44+01:00",
   "par": "session principale (TT sans agent)",
   "meta": {
+   "actives": 1856,
+   "lues": 90,
+   "plus_ancienne": "2026-10-05",
+   "plus_1_mois": 10,
+   "plus_3_mois": 0,
+   "liens": "55× pages/landing-page | landing-page-blank… | 6× products/paperflight",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T16:27+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=paperflightshop.com"
+  },
+  "note_meta": "✅ VALIDÉ 14/11 16h30 : 1 856 actives, 0 inactive, 1re pub 05/10, 10 pubs diffusées avant J-30, 0 de plus de 3 mois ; « rc paper airplane » 0 pub avant J-90 ; France « avion en papier » : myfulcra.com (pages/fulcra-plane, 40 pubs depuis le 15/10) = concurrent récent → preuve. Produit = kit avion en papier télécommandé (châssis à roues, double hélice, gyro, manette) 44,95 $. ⚠️ pubs surtout vers des landing pages.",
+  "meta_avant": {
    "actives": 1856,
    "lues": 90,
    "plus_ancienne": "2026-10-05",
@@ -81646,18 +81680,12 @@
    "lu_le": "2026-11-14T16:23+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=paperflightshop.com"
   },
-  "note_meta": "Meta 1 ✅ : 1 856 actives, 10 diffusées avant J-30 (1re 05/10), 0 de plus de 3 mois. Reste : inactives, « rc paper airplane » avant J-90, France",
-  "meta_avant": {
-   "actives": 1856,
-   "lues": 90,
-   "plus_ancienne": "2026-10-05",
-   "plus_1_mois": 2,
-   "plus_3_mois": 0,
-   "liens": "55× pages/landing-page | landing-page-blank… | products/paperflight",
-   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
-   "lu_le": "2026-11-14T16:18+01:00",
-   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=paperflightshop.com"
-  }
+  "ae": "https://fr.aliexpress.com/item/1005013425364253.html",
+  "ae_autres": [
+   "https://fr.aliexpress.com/item/1005013579316383.html",
+   "https://fr.aliexpress.com/item/1005012584245296.html"
+  ],
+  "valide_le": "2026-11-14"
  },
  {
   "domaine": "snappory.com",
@@ -81973,6 +82001,494 @@
   "rang": 265,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:18:09+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "undauntbold.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Home & Garden",
+  "passe": "C8 resserrer niche Maison & Jardin × créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 16h26) p1",
+  "tt": {
+   "ads": 268,
+   "fiches": null,
+   "creation": "2026-10-28",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    40,
+    147
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 266,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:26:33+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "davyn1371.es",
+  "produit": "1 Écrin · 30 perlas",
+  "fiche": "https://davyn1371.es/products/lessentiel",
+  "prix": 49,
+  "devise": "EUR",
+  "niche": "Home & Garden",
+  "passe": "C8 resserrer niche Maison & Jardin × créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 16h26) p1",
+  "tt": {
+   "ads": 253,
+   "fiches": 6,
+   "creation": "2026-10-29",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    136,
+    203
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 267,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:26:33+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "pohodlnyobchod.com",
+  "produit": "NeuroLoop™ – Přestaň kouřit už za 4 dny a zbav se chuti na cigaretu navždy.",
+  "fiche": "https://pohodlnyobchod.com/products/neuroloop-cz",
+  "prix": 749,
+  "devise": "CZK",
+  "niche": "Home & Garden",
+  "passe": "C8 resserrer niche Maison & Jardin × créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 16h26) p1",
+  "tt": {
+   "ads": 243,
+   "fiches": 95,
+   "creation": "2026-10-10",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    198,
+    418,
+    395,
+    224,
+    249
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 268,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:26:33+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "happyoway.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Home & Garden",
+  "passe": "C8 resserrer niche Maison & Jardin × créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 16h26) p1",
+  "tt": {
+   "ads": 239,
+   "fiches": null,
+   "creation": "2026-10-28",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    81,
+    173
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 269,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:26:33+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "vibrantnice.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Home & Garden",
+  "passe": "C8 resserrer niche Maison & Jardin × créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 16h26) p1",
+  "tt": {
+   "ads": 238,
+   "fiches": null,
+   "creation": "2026-10-13",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    58,
+    112
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 270,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:26:33+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "dorsea-shop.com",
+  "produit": "Dorsea TriFlow – Spinalstenose – Stop smerterne – uden operation, hjemmefra",
+  "fiche": "https://dorsea-shop.com/products/dorsea-spinalstenose-stop-smerterne-uden-operation-hjemmefra",
+  "prix": 1349,
+  "devise": "SEK",
+  "niche": "Home & Garden",
+  "passe": "C8 resserrer niche Maison & Jardin × créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 16h26) p1",
+  "tt": {
+   "ads": 237,
+   "fiches": 10,
+   "creation": "2026-09-11",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    5,
+    11,
+    41,
+    74,
+    111,
+    151,
+    175,
+    165,
+    230
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 271,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:26:33+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "merryhearth.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Home & Garden",
+  "passe": "C8 resserrer niche Maison & Jardin × créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 16h26) p1",
+  "tt": {
+   "ads": 232,
+   "fiches": null,
+   "creation": "2026-10-09",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    121,
+    113,
+    137,
+    170
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 272,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:26:33+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "grandeurpath.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Home & Garden",
+  "passe": "C8 resserrer niche Maison & Jardin × créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 16h26) p1",
+  "tt": {
+   "ads": 224,
+   "fiches": null,
+   "creation": "2026-10-19",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    120,
+    213
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 273,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:26:33+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "soldahl.se",
+  "produit": "Soldahl® Kopplex | Löd fri kabelkoppling",
+  "fiche": "https://soldahl.se/products/kopplex-lodfri-kabelkoppling",
+  "prix": 267,
+  "devise": "SEK",
+  "niche": "Home & Garden",
+  "passe": "C8 resserrer niche Maison & Jardin × créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 16h26) p1",
+  "tt": {
+   "ads": 222,
+   "fiches": 159,
+   "creation": "2026-08-18",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    622,
+    773,
+    739,
+    377,
+    281,
+    242
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 274,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:26:33+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "trycalor.com",
+  "produit": "OdorLock™ Bio Light Technology",
+  "fiche": "https://trycalor.com/products/calor-blue-light-pet-odor-eliminator",
+  "prix": 69.99,
+  "devise": "USD",
+  "niche": "Home & Garden",
+  "passe": "C8 resserrer niche Maison & Jardin × créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 16h26) p1",
+  "tt": {
+   "ads": 222,
+   "fiches": 2,
+   "creation": "2026-08-23",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    18,
+    31,
+    46,
+    62,
+    87,
+    104,
+    123,
+    133,
+    167,
+    165,
+    217
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 275,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:26:33+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "piumetta.com",
+  "produit": "Piumetta™ 2 az 1-ben paplan, amely feleslegessé teszi az ágyneműhuzatot",
+  "fiche": "https://piumetta.com/products/piumetta-2-az-1-ben-paplan",
+  "prix": 74.99,
+  "devise": "EUR",
+  "niche": "Home & Garden",
+  "passe": "C8 resserrer niche Maison & Jardin × créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 16h26) p1",
+  "tt": {
+   "ads": 220,
+   "fiches": 181,
+   "creation": "2026-10-09",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    55,
+    74,
+    117,
+    163,
+    205,
+    226
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 276,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:26:33+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "stationzenith.com",
+  "produit": "Smart Holiday Pixel Curtain",
+  "fiche": "https://stationzenith.com/products/stationzenith-smart-led-curtain",
+  "prix": 54.99,
+  "devise": "USD",
+  "niche": "Home & Garden",
+  "passe": "C8 resserrer niche Maison & Jardin × créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 16h26) p1",
+  "tt": {
+   "ads": 220,
+   "fiches": 28,
+   "creation": "2026-09-25",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    10,
+    8,
+    32,
+    51,
+    57,
+    182,
+    216
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 277,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:26:33+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "givememoreshop.com",
+  "produit": "Plug-And-Play Driving Plug-In: Improve Fuel Efficiency",
+  "fiche": "https://givememoreshop.com/products/plug-and-play-fuel-support-device",
+  "prix": 25.99,
+  "devise": "USD",
+  "niche": "Home & Garden",
+  "passe": "C8 resserrer niche Maison & Jardin × créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 16h26) p1",
+  "tt": {
+   "ads": 210,
+   "fiches": 680,
+   "creation": "2026-10-13",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    28,
+    199,
+    327,
+    298
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 278,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:26:33+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "oikota.com.py",
+  "produit": "Convertidor de taladro a bomba de agua",
+  "fiche": "https://oikota.com.py/products/1106-convertidor-taladro-bomba-agua",
+  "prix": 149000,
+  "devise": "PYG",
+  "niche": "Home & Garden",
+  "passe": "C8 resserrer niche Maison & Jardin × créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 16h26) p1",
+  "tt": {
+   "ads": 198,
+   "fiches": 57,
+   "creation": "2026-08-21",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    51,
+    108,
+    110,
+    110,
+    85,
+    122,
+    101,
+    89,
+    18,
+    56
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 279,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:26:33+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mextoa.com",
+  "produit": "Suplemento 12 en 1 Magnesio Complex",
+  "fiche": "https://mextoa.com/products/suplemento-megneta-magnesio-complex-60cp-13-en-1",
+  "prix": 999,
+  "devise": "MXN",
+  "niche": "Home & Garden",
+  "passe": "C8 resserrer niche Maison & Jardin × créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 16h26) p1",
+  "tt": {
+   "ads": 197,
+   "fiches": 16,
+   "creation": "2026-08-18",
+   "w1": "2026-08-17",
+   "visites": 0,
+   "courbe": [
+    7,
+    8,
+    21,
+    5,
+    23,
+    32,
+    44,
+    125,
+    151,
+    174,
+    179,
+    185,
+    172
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 280,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:26:33+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "wyloria.com",
+  "produit": "Pitkä ponchohuivi",
+  "fiche": "https://wyloria.com/products/pitka-ponchohuivi",
+  "prix": 49.95,
+  "devise": "EUR",
+  "niche": "Home & Garden",
+  "passe": "C8 resserrer niche Maison & Jardin × créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 16h26) p1",
+  "tt": {
+   "ads": 194,
+   "fiches": 1,
+   "creation": "2026-09-18",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    8,
+    17,
+    18,
+    35,
+    83,
+    119,
+    124,
+    189
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 281,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:26:33+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "karinshemvisby.com",
+  "produit": "Tvättkorg – Handgjord katt",
+  "fiche": "https://karinshemvisby.com/products/tvattkorg-handgjord-katt",
+  "prix": 469,
+  "devise": "SEK",
+  "niche": "Home & Garden",
+  "passe": "C8 resserrer niche Maison & Jardin × créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 16h26) p1",
+  "tt": {
+   "ads": 192,
+   "fiches": 3041,
+   "creation": "2026-10-17",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    23,
+    65,
+    76,
+    144
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 282,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:26:33+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
