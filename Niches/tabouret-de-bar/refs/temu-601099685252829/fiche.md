@@ -26,7 +26,7 @@
 ## Textes de la description
 
 
-## Avis clients (4 lus sur 65, note 4.6 ; boutique 4.8 sur 14065 avis)
+## Avis clients — 65 récupérés sur 65, 22 photos : voir avis.md
 
 - 5★ vi***81 (le 14 janv. 2025, Noir / 2 pièces) : « super facile à monter, juste un vis de foiré que j'ai remplacé.tres bonne qualité prix et très jolie rendu😍😍❤️ » [1 photo(s)]
 - 5★ ph***70 (le 8 avr. 2026, Gris / 2 pièces) : « juste impeccable très sollides avec une Assise parfaite.

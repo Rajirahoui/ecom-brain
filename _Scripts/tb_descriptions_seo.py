@@ -169,27 +169,31 @@ def main(args: list[str]) -> int:
     toutes = [json.loads(p.read_text(encoding="utf-8")) for p in sorted(FICHES.glob("*.json"))]
     suiv = suivants(toutes, [h for _, h in tc._menu()], set(existants))
     titres = {f["handle"]: f["titre"] for f in toutes}
-    fiches = [f for f in toutes if f["handle"] in existants]
     sem = tc.lire_semantique()
     collections = {h for _, h in tc._menu()}
-    par_slug = {f["slug"]: f for f in fiches}
+    par_slug = {f["slug"]: f for f in toutes}
+    # Sans slug : les fiches déjà créées (« --toutes » : aussi celles qui attendent leur carrousel, contrôle seul).
+    cibles = slugs or [f["slug"] for f in toutes if "--toutes" in args or f["handle"] in existants]
     erreurs = 0
-    for s in slugs or list(par_slug):
+    for s in cibles:
         f = par_slug.get(s)
         if f is None:
-            print(f"{s} : pas encore créé sur Shopify, ignoré")
+            print(f"{s} : fiche inconnue")
+            erreurs += 1
             continue
         html = insecables(rendre(f["description_html"], suiv[f["handle"]], titres[suiv[f["handle"]]]))
         e = controler(html, f["tags"][0], suiv[f["handle"]], set(existants), collections, sem.get(f["tags"][0], []))
         for x in e:
             print(f"{s} : {x}")
         erreurs += len(e)
-        if not e and push:
+        if not e and push and f["handle"] not in existants:
+            print(f"{s} : pas encore créé sur Shopify, contrôle seul (tb_produits.py le créera avec cette description)")
+        elif not e and push:
             pousser(existants[f["handle"]]["id"], html)
             if act:
                 activer(existants[f["handle"]]["id"], publication_boutique())
             print(f"poussé {s}" + (" + actif et publié" if act else ""))
-    print(f"{len(slugs or par_slug)} fiche(s), {erreurs} erreur(s)")
+    print(f"{len(cibles)} fiche(s), {erreurs} erreur(s)")
     return 1 if erreurs else 0
 
 

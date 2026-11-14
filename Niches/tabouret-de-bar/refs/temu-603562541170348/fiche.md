@@ -32,7 +32,7 @@ Contenu du colis :
 4 x Tabourets de bar
 1 x Guide de l'utilisateur
 
-## Avis clients — 42 récupérés sur 42, 6 photos : voir avis.md
+## Avis clients — 4 récupérés sur 42, 0 photos : voir avis.md
 
 - 5★ Philippe gorowicz  (le 11 oct. 2026, Couleur) : « génial très bonne qualité 👍 »
 - 5★ Antonio Esteves (le 25 juin 2026, Couleur) : « très content de ma commande malgré un retard de livraison l'équipe Temu a bien géré le suivi de mon coli merci. »
