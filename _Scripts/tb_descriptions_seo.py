@@ -19,7 +19,7 @@ from tb_collections_seo import normaliser  # noqa: E402
 
 RACINE = Path(__file__).resolve().parent.parent
 FICHES = RACINE / "Niches/tabouret-de-bar/fiches-produits"
-MOT_CLE = re.compile(r"\btabourets?( hauts?)? de bar\b")
+MOTS_CLES = {"tabouret": re.compile(r"\btabourets?( hauts?)? de bar\b"), "chaise": re.compile(r"\bchaises?( hautes?)? de bar\b")}
 INTERDITS = ["livraison", "gratuit", "garantie", "fait main", "[", "data-start"]
 MOTS_MIN, MOTS_MAX = 220, 500
 GRAS_MIN, GRAS_MAX = 4, 10
@@ -68,12 +68,18 @@ def rendre(html: str, handle: str, titre: str) -> str:
     return html.replace(REPERE, f'<a href="/products/{handle}">{ancre}</a>')
 
 
-def controler(html: str, mere: str, suivant: str, produits: set[str], collections: set[str], semantique: list[str]) -> list[str]:
+def mot_cle_de(collection: str) -> str:
+    """Une copie rangée dans une collection « chaise de bar » porte « chaise de bar » (validé par Raji le 14/11)."""
+    return "chaise" if collection.startswith("chaise-de-bar") else "tabouret"
+
+
+def controler(html: str, mere: str, suivant: str, produits: set[str], collections: set[str], semantique: list[str],
+              mot_cle: str = "tabouret") -> list[str]:
     err = []
     if "<h1" in html:
         err.append("H1 interdit dans la description (le titre du produit est le H1)")
     for t in re.findall(r"<h[2-6][^>]*>(.*?)</h[2-6]>", html, re.S):
-        if not MOT_CLE.search(normaliser(_visible(t))):
+        if not MOTS_CLES[mot_cle].search(normaliser(_visible(t))):
             err.append(f"Hn sans mot-clé : {_visible(t)}")
     texte = _visible(html)
     n = len(texte.split())
@@ -152,7 +158,8 @@ def activer(pid: str, publication: str) -> None:
 def description_rendue(f: dict) -> str:
     """Description prête à envoyer pour une fiche (utilisée aussi par tb_produits.py à la création)."""
     import tb_collections_seo as tc
-    toutes = [json.loads(p.read_text(encoding="utf-8")) for p in sorted(FICHES.glob("*.json"))]
+    from tb_copies import toutes_les_fiches
+    toutes = toutes_les_fiches()
     s = suivants(toutes, [h for _, h in tc._menu()], set(produits_existants()))
     titres = {x["handle"]: x["titre"] for x in toutes}
     h = s.get(f["handle"])
@@ -166,7 +173,8 @@ def main(args: list[str]) -> int:
     push, act = "--push" in args, "--activer" in args
     slugs = [a for a in args if not a.startswith("--")]
     existants = produits_existants()
-    toutes = [json.loads(p.read_text(encoding="utf-8")) for p in sorted(FICHES.glob("*.json"))]
+    from tb_copies import toutes_les_fiches
+    toutes = toutes_les_fiches()
     suiv = suivants(toutes, [h for _, h in tc._menu()], set(existants))
     titres = {f["handle"]: f["titre"] for f in toutes}
     sem = tc.lire_semantique()
@@ -182,7 +190,8 @@ def main(args: list[str]) -> int:
             erreurs += 1
             continue
         html = insecables(rendre(f["description_html"], suiv[f["handle"]], titres[suiv[f["handle"]]]))
-        e = controler(html, f["tags"][0], suiv[f["handle"]], set(existants), collections, sem.get(f["tags"][0], []))
+        e = controler(html, f["tags"][0], suiv[f["handle"]], set(existants), collections, sem.get(f["tags"][0], []),
+                     "chaise" if f["titre"].lower().startswith("chaise") else "tabouret")
         for x in e:
             print(f"{s} : {x}")
         erreurs += len(e)

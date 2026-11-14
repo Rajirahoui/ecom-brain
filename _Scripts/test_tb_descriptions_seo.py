@@ -40,6 +40,17 @@ def test_exactement_deux_liens_mere_et_produit_suivant():
     assert any("liens : 3" in e for e in d.controler(html, **CTX)), d.controler(html, **CTX)
 
 
+def test_copie_chaise_exige_chaise_de_bar_dans_les_hn():
+    ctx = dict(CTX, mere="tabouret-de-bar-bois")
+    chaise = OK.replace("tabouret de bar", "chaise de bar").replace("Un tabouret", "Une chaise")
+    assert any("Hn sans mot-clé" in e for e in d.controler(chaise, **ctx))
+    assert not any("Hn sans mot-clé" in e for e in d.controler(chaise, **dict(ctx, mot_cle="chaise")))
+
+
+def test_mot_cle_de_la_collection():
+    assert d.mot_cle_de("chaise-de-bar-noire") == "chaise" and d.mot_cle_de("tabouret-de-bar-velours") == "tabouret"
+
+
 def test_h1_interdit():
     assert any("H1" in e for e in d.controler("<h1>Tabouret de bar</h1>" + OK, **CTX))
 

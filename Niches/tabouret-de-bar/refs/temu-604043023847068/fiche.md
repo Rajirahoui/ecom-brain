@@ -36,4 +36,7 @@ Détails pratiques — repose-pieds métallique intégré à une hauteur idéale
 Polyvalent et multifonctionnel — idéal pour les îlots de cuisine, les comptoirs de bar, les cafés ou les bureaux à domicile ; assemblage facile, surfaces à faible entretien et design intemporel pour compléter tout style de vie
 Remarque : En raison des différents réglages d'écran, la couleur réelle du produit peut légèrement différer des images—ceci est normal. Les dimensions mesurées à la main peuvent présenter de légères variations. La taille réelle du produit livré prévaudra. Merci pour votre compréhension et votre soutien
 
+## Avis clients — 0 récupérés sur 0, 0 photos : voir avis.md
+
+
 Photos : 16 en galerie, 19 dans la description (dossier detail/).
