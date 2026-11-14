@@ -841,4 +841,6 @@ Prochaine passe : coach-trendtrack — par le SITE (budget API de Raji presque �
 
 - 14/11 ≈ 21h15 — AE seyunskin.com : https://fr.aliexpress.com/item/1005013463589330.html (savon niacinamide). **TT C10 Animaux p2** → en file. Meta en pause jusqu'à ≈ 21h39.
 
+- 14/11 ≈ 21h19 — **TT C11 Électronique p2** → en file. Meta en pause jusqu'à ≈ 21h39 (prochain lot : inactives de rove-lane.com, puis la file « coachs »).
+
 Prochaine passe : Meta reprend à 16h58 (témoin puis file « coachs » : kurohealth.de, izvorulsanatatii.ro…). TT : C11 niche Électronique, C12 Sports & Plein air, C13 Auto, C14 Beauté, puis Bébé (nicheSubs), puis langues de / es / it / nl, prix du best-seller 30-100, Pépites (weekly-gems) et Top Scaling ; pages 2 de C2, C3, C8 quand les niches seront faites.
