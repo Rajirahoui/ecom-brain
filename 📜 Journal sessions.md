@@ -35,6 +35,8 @@ updated: 2026-11-13
   - acacia rond 75 cm, plastique noir ajouré, empilable métal (lot de 4), simili rouge réglable.
 - **11 fiches écrites, carrousels en attente** : bambou pliant, extérieur à accoudoirs résine grise (à l'unité), pliant simili bleu (lot de 4), velours vert pétale, velours tressé bleu et doré, simili noir pieds dorés, velours à accoudoirs terracotta, gris et beige (lot de 4), lin gris à accoudoirs, cannage et chenille noire.
 - **Codex** : limite atteinte à 22h41 puis à 00h56. Raji a rechargé les crédits vers 23h50 ; la file reprend à 04h56. Le script de file a maintenant un verrou (une seule instance) et remet en tête un job sans image.
+- **Relance de 04h56** : 8 images, puis limite de génération d'images de l'offre Plus jusqu'à 15h27. Relance auto à 15h32. Faites et contrôlées : 7 images du bambou pliant (manquent 02 et 07), covers de l'extérieur gris en résine et du pliant bleu en lot de 4.
+- **Mémoire du PC saturée** : 8 sessions Claude ouvertes, chacune avec ses serveurs Playwright, soit 15,5 Go. Deux slides ont échoué faute de mémoire. `tb_carrousel.py reste` génère maintenant 2 images à la fois au lieu de 5.
 - **Chrome du sourcing** relancé sur `127.0.0.1:9271`, même profil : celui de `[::1]:9270` s'était fermé vers 23h01. 21 fiches Temu lues dans la nuit sans un seul puzzle.
 - **Écartés** : tabouret rouge à 48 cm (pas une hauteur de bar) ; lot de 4 annoncé vert mais turquoise sur les photos, quantité incohérente.
 - **À vérifier avant publication** (détail dans `a_valider` de chaque fiche) :
