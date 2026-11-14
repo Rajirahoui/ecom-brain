@@ -28006,10 +28006,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": 1064
  },
  {
   "domaine": "aerocap.se",
@@ -30000,10 +30001,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": 1065
  },
  {
   "domaine": "glosinn.com",
@@ -31720,10 +31722,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": 1063
  },
  {
   "domaine": "merrysquish.com",
@@ -32759,10 +32762,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": 1062
  },
  {
   "domaine": "plaidamour.com",
@@ -78341,9 +78345,22 @@
   },
   "priorite": "coachs",
   "rang": 124,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T15:52:06+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 408,
+   "lues": 100,
+   "plus_ancienne": "2026-11-13",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T20:00+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=vitalrems.com"
+  },
+  "revoir_le": "2026-12-13",
+  "note_meta": "advertoriaux santé (coloscopie), depuis le 13/11"
  },
  {
   "domaine": "joyeriajessys.com",
@@ -78468,7 +78485,9 @@
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=biopetsco.com"
   },
   "note_meta": "✅ VALIDÉ 14/11 19h55 (boutique) : 390 actives, 23 inactives, 1re pub 08/10, 5/55 de plus d un mois, vers la fiche. Fontaine à eau inox pour chat 2,2 L (ES).",
-  "valide_le": "2026-11-14"
+  "valide_le": "2026-11-14",
+  "ae": "https://fr.aliexpress.com/item/1005013090992255.html",
+  "ae_comparaison": "fontaine inox 304 pour chat (type identique, à comparer)"
  },
  {
   "domaine": "madamerouge.com.tr",
@@ -78558,7 +78577,9 @@
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=miloubo.com"
   },
   "note_meta": "✅ VALIDÉ 14/11 19h55 (boutique) : 343 actives, 484 inactives (≤ 3×), 1re pub 05/09, 18/79 de plus d un mois, vers la fiche. Livre d activités Montessori en feutre (busy board) — boutique FRANÇAISE.",
-  "valide_le": "2026-11-14"
+  "valide_le": "2026-11-14",
+  "ae": "https://fr.aliexpress.com/item/1005013222937196.html",
+  "ae_comparaison": "livre d activités Montessori en feutre (type identique, pages à comparer)"
  },
  {
   "domaine": "torqjapan.myshopify.com",
@@ -78606,7 +78627,9 @@
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=torqjapan.myshopify.com"
   },
   "note_meta": "✅ VALIDÉ 14/11 19h55 (boutique) : 276 actives, 0 inactive, 1re pub 06/09, 63/80 de plus d un mois, vers la fiche. Débardeur de compression gainant TORQ (JP).",
-  "valide_le": "2026-11-14"
+  "valide_le": "2026-11-14",
+  "ae": "https://fr.aliexpress.com/item/1005011741643924.html",
+  "ae_comparaison": "débardeur de compression gainant (type proche ; vérifier homme/femme)"
  },
  {
   "domaine": "lumhus.com",
@@ -78637,9 +78660,22 @@
   },
   "priorite": "coachs",
   "rang": 131,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T15:52:06+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 228,
+   "lues": 96,
+   "plus_ancienne": "2026-10-08",
+   "plus_1_mois": 4,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T20:00+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=lumhus.com"
+  },
+  "revoir_le": "2026-11-18",
+  "note_meta": "teinte lèvres peel-off (IT) : 4/96 de plus d un mois → relire le 18/11"
  },
  {
   "domaine": "petitsexplorateursfr.myshopify.com",
@@ -78664,9 +78700,22 @@
   },
   "priorite": "coachs",
   "rang": 132,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T15:52:06+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "lues": 0,
+   "plus_ancienne": null,
+   "plus_1_mois": null,
+   "plus_3_mois": null,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T20:00+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=petitsexplorateursfr.myshopify.com"
+  },
+  "revoir_le": "2026-11-21",
+  "note_meta": "0 pub active à ce domaine"
  },
  {
   "domaine": "haustos.com",
@@ -78693,9 +78742,21 @@
   },
   "priorite": "coachs",
   "rang": 133,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T15:52:06+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 269,
+   "lues": 70,
+   "plus_ancienne": "2026-10-29",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T20:00+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=haustos.com"
+  },
+  "note_meta": "généraliste Noël / bricolage, depuis le 29/10"
  },
  {
   "domaine": "snugvita.com",
@@ -78720,9 +78781,22 @@
   },
   "priorite": "coachs",
   "rang": 134,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T15:52:06+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 484,
+   "lues": 70,
+   "plus_ancienne": "2026-10-29",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T20:00+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=snugvita.com"
+  },
+  "revoir_le": "2026-11-29",
+  "note_meta": "gummies zéolite enfants (complément santé), depuis le 29/10"
  },
  {
   "domaine": "lavenao.com",
@@ -105670,6 +105744,342 @@
   "rang": 1049,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:55:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kiselcraft.com.tr",
+  "produit": "Papağan Kinusaiga Seti",
+  "fiche": "https://kiselcraft.com.tr/products/papagan-kinusaiga-seti",
+  "prix": 1199,
+  "devise": "TRY",
+  "niche": "Arts & Hobbies",
+  "passe": "C36 resserrer Loisirs créatifs × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 20h00) p1",
+  "tt": {
+   "ads": 10,
+   "fiches": 34,
+   "creation": "2026-09-25",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    2,
+    0,
+    6
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1050,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:00:25+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "epura.store",
+  "produit": "FILORA",
+  "fiche": "https://epura.store/products/filora",
+  "prix": 39.9,
+  "devise": "EUR",
+  "niche": "Arts & Hobbies",
+  "passe": "C36 resserrer Loisirs créatifs × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 20h00) p1",
+  "tt": {
+   "ads": 18,
+   "fiches": 2,
+   "creation": "2026-08-20",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    16,
+    16,
+    16,
+    14,
+    0,
+    6,
+    17
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1051,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:00:25+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "event-billet-fr.com",
+  "produit": "Airbourne – Accor Arena – Paris – Samedi 30 octobre 2027 à 19h",
+  "fiche": "https://event-billet-fr.com/products/airbourne-accor-arena-paris-samedi-30-octobre-2027-a-19h",
+  "prix": 48.2,
+  "devise": "EUR",
+  "niche": "Arts & Hobbies",
+  "passe": "C36 resserrer Loisirs créatifs × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 20h00) p1",
+  "tt": {
+   "ads": 16,
+   "fiches": 95,
+   "creation": "2026-10-02",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    6,
+    7,
+    9,
+    13
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1052,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:00:25+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "bonabela.com",
+  "produit": "Pendente de Natal Luminoso para Porta e Parede",
+  "fiche": "https://bonabela.com/products/pendente-natal-luminoso-porta-parede",
+  "prix": 197,
+  "devise": "BRL",
+  "niche": "Arts & Hobbies",
+  "passe": "C36 resserrer Loisirs créatifs × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 20h00) p1",
+  "tt": {
+   "ads": 15,
+   "fiches": 243,
+   "creation": "2026-10-15",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    6,
+    17,
+    28
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1053,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:00:25+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "brass-design.com",
+  "produit": "トランペット スタンド カーボン製 「AIRY STAND (エアリースタンド)」",
+  "fiche": "https://brass-design.com/products/airy-stand-trumpet",
+  "prix": 9800,
+  "devise": "JPY",
+  "niche": "Arts & Hobbies",
+  "passe": "C36 resserrer Loisirs créatifs × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 20h00) p1",
+  "tt": {
+   "ads": 15,
+   "fiches": 17,
+   "creation": "2026-10-09",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    26,
+    19,
+    13
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1054,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:00:25+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "zayod.shop",
+  "produit": "🔥 Last Day Sale Price | 🎄 LED Drawing Board (7-Color Glow)",
+  "fiche": "https://zayod.shop/products/led-drawing-board-7-color-glow-1",
+  "prix": 24.99,
+  "devise": "USD",
+  "niche": "Arts & Hobbies",
+  "passe": "C36 resserrer Loisirs créatifs × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 20h00) p1",
+  "tt": {
+   "ads": 17,
+   "fiches": 114,
+   "creation": "2026-10-20",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    14,
+    9,
+    9,
+    15
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1055,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:00:25+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "deuro.store",
+  "produit": "Executive Ergonomic Office Chair",
+  "fiche": "https://deuro.store/products/executive-ergonomic-office-chair",
+  "prix": 45,
+  "devise": "AUD",
+  "niche": "Arts & Hobbies",
+  "passe": "C36 resserrer Loisirs créatifs × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 20h00) p1",
+  "tt": {
+   "ads": 20,
+   "fiches": 5,
+   "creation": "2026-10-22",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    9,
+    22,
+    35,
+    24
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1056,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:00:25+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "pealiciousjewelry.com",
+  "produit": "Magnetic Copper Link Bracelet with Cross",
+  "fiche": "https://pealiciousjewelry.com/products/magnetic-copper-link-bracelet-with-cross",
+  "prix": 78.88,
+  "devise": "USD",
+  "niche": "Arts & Hobbies",
+  "passe": "C36 resserrer Loisirs créatifs × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 20h00) p1",
+  "tt": {
+   "ads": 22,
+   "fiches": 29,
+   "creation": "2026-09-08",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    11,
+    17,
+    20,
+    19,
+    14,
+    20
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1057,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:00:25+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "texturoart.com",
+  "produit": "Dog Days in Yellow Animal Textured Wall Art",
+  "fiche": "https://texturoart.com/products/texturoart-ter-114",
+  "prix": 210,
+  "devise": "USD",
+  "niche": "Arts & Hobbies",
+  "passe": "C36 resserrer Loisirs créatifs × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 20h00) p1",
+  "tt": {
+   "ads": 17,
+   "fiches": 1394,
+   "creation": "2026-09-17",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    10,
+    12,
+    17,
+    17
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1058,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:00:25+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lamaisoncozea.com",
+  "produit": "Laisse Bungee Cozéa",
+  "fiche": "https://lamaisoncozea.com/products/laisse-bungee-cozea",
+  "prix": 19.9,
+  "devise": "EUR",
+  "niche": "Arts & Hobbies",
+  "passe": "C36 resserrer Loisirs créatifs × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 20h00) p1",
+  "tt": {
+   "ads": 16,
+   "fiches": 22,
+   "creation": "2026-08-30",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    3,
+    0,
+    1,
+    4,
+    10,
+    4,
+    7,
+    11,
+    14,
+    16
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1059,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:00:25+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "avelunecrochet.com",
+  "produit": "Uptown Poncho Crochet Pattern PDF – Easy Women’s Crochet Wrap with Button Detail & Lace Border",
+  "fiche": "https://avelunecrochet.com/products/uptown-poncho-crochet-pattern-pdf-easy-women-s-crochet-wrap-with-button-detail-lace-border",
+  "prix": 9.79,
+  "devise": "USD",
+  "niche": "Arts & Hobbies",
+  "passe": "C36 resserrer Loisirs créatifs × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 20h00) p1",
+  "tt": {
+   "ads": 16,
+   "fiches": 210,
+   "creation": "2026-09-16",
+   "w1": "2026-09-21",
+   "visites": 726,
+   "courbe": [
+    10,
+    35,
+    52,
+    41,
+    34,
+    30,
+    25,
+    16
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1060,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:00:25+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "thechristiancanvas.com",
+  "produit": "Come to Me, Jesus Reaching Out Canvas Wall Art",
+  "fiche": "https://thechristiancanvas.com/products/come-to-me",
+  "prix": 49,
+  "devise": "USD",
+  "niche": "Arts & Hobbies",
+  "passe": "C36 resserrer Loisirs créatifs × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 20h00) p1",
+  "tt": {
+   "ads": 18,
+   "fiches": 26,
+   "creation": "2026-10-19",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    4,
+    0,
+    3,
+    9
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1061,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T20:00:25+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
