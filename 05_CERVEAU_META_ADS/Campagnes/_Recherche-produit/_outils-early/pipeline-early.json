@@ -75160,7 +75160,12 @@
    "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
    "lu_le": "2026-11-14T17:35+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=belluna.cz"
-  }
+  },
+  "ae": "https://fr.aliexpress.com/item/1005009794734144.html",
+  "ae_autres": [
+   "https://fr.aliexpress.com/item/1005013427572242.html"
+  ],
+  "ae_comparaison": "même type (culotte menstruelle sans couture) ; boutique injoignable depuis le navigateur AE, photo à confirmer"
  },
  {
   "domaine": "alorance.com",
@@ -76118,9 +76123,21 @@
   },
   "priorite": "coachs",
   "rang": 71,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T15:40:55+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 484,
+   "lues": 100,
+   "plus_ancienne": "2026-10-29",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T18:46+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=davyn1371.it"
+  },
+  "note_meta": "pubs vers l accueil (savonnerie), toutes depuis le 29/10"
  },
  {
   "domaine": "civela.com",
@@ -76278,9 +76295,22 @@
   },
   "priorite": "coachs",
   "rang": 75,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T15:40:55+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 2205,
+   "lues": 100,
+   "plus_ancienne": "2026-10-27",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "astaxanthine",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T18:46+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=vita-bien.com"
+  },
+  "revoir_le": "2026-11-27",
+  "note_meta": "astaxanthine (complément santé, à trancher par Raji) : 2 205 actives toutes depuis le 27/10 → relire le 27/11"
  },
  {
   "domaine": "geo.3dmakerpro.com",
@@ -76305,9 +76335,21 @@
   },
   "priorite": "coachs",
   "rang": 76,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T15:40:55+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 507,
+   "lues": 80,
+   "plus_ancienne": "2026-11-03",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T18:46+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=geo.3dmakerpro.com"
+  },
+  "note_meta": "marque installée (3DMakerpro, scanner Owl) sur un sous-domaine neuf : même marque sur un domaine plus ancien"
  },
  {
   "domaine": "teoraofficial.com",
@@ -76333,9 +76375,22 @@
   },
   "priorite": "coachs",
   "rang": 77,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T15:40:55+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 461,
+   "lues": 80,
+   "plus_ancienne": "2026-10-18",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T18:46+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=teoraofficial.com"
+  },
+  "revoir_le": "2026-11-18",
+  "note_meta": "appareil EMS (JP, produit santé à trancher par Raji), advertoriaux : 461 actives depuis le 18/10 → relire le 18/11"
  },
  {
   "domaine": "tryamovia.com",
@@ -76357,9 +76412,22 @@
   },
   "priorite": "coachs",
   "rang": 78,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T15:40:55+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 598,
+   "lues": 130,
+   "plus_ancienne": "2026-11-10",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T18:46+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=tryamovia.com"
+  },
+  "revoir_le": "2026-12-10",
+  "note_meta": "advertoriaux santé (neuropathie, arthrose, SEP — à trancher par Raji), toutes depuis le 10/11"
  },
  {
   "domaine": "solea-oil.com",
@@ -94744,6 +94812,875 @@
   "rang": 696,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T18:40:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "vaxloco.com",
+  "produit": "Magic Crack Filler",
+  "fiche": "https://vaxloco.com/products/magic-crack-filler",
+  "prix": 34.99,
+  "devise": "USD",
+  "niche": "Home & Garden",
+  "passe": "C25 ouvrir Maison & Jardin × 30-59 ads × créées < 90 j × trafic ≤ 20K, tri ads (14/11 18h46) p1",
+  "tt": {
+   "ads": 58,
+   "fiches": 2,
+   "creation": "2026-09-24",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    12,
+    28,
+    36,
+    41,
+    46,
+    53,
+    57,
+    58
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 697,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:46:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "resttone.com",
+  "produit": "RestTone Cold Plunge",
+  "fiche": "https://resttone.com/products/resttone-cold-plunge",
+  "prix": 6000,
+  "devise": "USD",
+  "niche": "Home & Garden",
+  "passe": "C25 ouvrir Maison & Jardin × 30-59 ads × créées < 90 j × trafic ≤ 20K, tri ads (14/11 18h46) p1",
+  "tt": {
+   "ads": 57,
+   "fiches": 15,
+   "creation": "2026-10-25",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    46,
+    54
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 698,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:46:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nora-galway.com",
+  "produit": "Radianza Dachshund | Decorative Dog Lamp",
+  "fiche": "https://nora-galway.com/products/radianza-teckel-dog",
+  "prix": 49.95,
+  "devise": "EUR",
+  "niche": "Home & Garden",
+  "passe": "C25 ouvrir Maison & Jardin × 30-59 ads × créées < 90 j × trafic ≤ 20K, tri ads (14/11 18h46) p1",
+  "tt": {
+   "ads": 57,
+   "fiches": 574,
+   "creation": "2026-09-16",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    3,
+    16,
+    17,
+    21,
+    20,
+    52
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 699,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:46:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "alviofrance.com",
+  "produit": "Soutien-gorge",
+  "fiche": "https://alviofrance.com/products/sdss",
+  "prix": 0,
+  "devise": "EUR",
+  "niche": "Home & Garden",
+  "passe": "C25 ouvrir Maison & Jardin × 30-59 ads × créées < 90 j × trafic ≤ 20K, tri ads (14/11 18h46) p1",
+  "tt": {
+   "ads": 57,
+   "fiches": 1,
+   "creation": "2026-10-06",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    48,
+    71,
+    62
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 700,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:46:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "zavrlyprime.com",
+  "produit": "Deep Clean Deodorizing Block",
+  "fiche": "https://zavrlyprime.com/products/deep-clean-deodorizing-block-t",
+  "prix": 22.99,
+  "devise": "USD",
+  "niche": "Home & Garden",
+  "passe": "C25 ouvrir Maison & Jardin × 30-59 ads × créées < 90 j × trafic ≤ 20K, tri ads (14/11 18h46) p1",
+  "tt": {
+   "ads": 56,
+   "fiches": 286,
+   "creation": "2026-09-21",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    2,
+    11,
+    36,
+    83,
+    66,
+    20,
+    28,
+    72
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 701,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:46:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "orvianaa.myshopify.com",
+  "produit": "Door Hinge Jig & Mortising Template",
+  "fiche": "https://orvianaa.myshopify.com/products/door-hinge-jig-mortising-templat",
+  "prix": 36.99,
+  "devise": "USD",
+  "niche": "Home & Garden",
+  "passe": "C25 ouvrir Maison & Jardin × 30-59 ads × créées < 90 j × trafic ≤ 20K, tri ads (14/11 18h46) p1",
+  "tt": {
+   "ads": 56,
+   "fiches": 13,
+   "creation": "2026-08-29",
+   "w1": "2026-10-12",
+   "visites": 355,
+   "courbe": [
+    0,
+    0,
+    6,
+    5,
+    0,
+    8,
+    20
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 702,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:46:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "rodentvoid.com",
+  "produit": "Rodent Repellent Pouches",
+  "fiche": "https://rodentvoid.com/products/rodent-repellent-pouches",
+  "prix": 18,
+  "devise": "USD",
+  "niche": "Home & Garden",
+  "passe": "C25 ouvrir Maison & Jardin × 30-59 ads × créées < 90 j × trafic ≤ 20K, tri ads (14/11 18h46) p1",
+  "tt": {
+   "ads": 56,
+   "fiches": 1,
+   "creation": "2026-10-24",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    14,
+    16,
+    21
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 703,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:46:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "rodentcare.se",
+  "produit": "Placera de här påsarna där möss gömmer sig – och se dem försvinna",
+  "fiche": "https://rodentcare.se/products/rodentcare-doftpasar",
+  "prix": 299,
+  "devise": "SEK",
+  "niche": "Home & Garden",
+  "passe": "C25 ouvrir Maison & Jardin × 30-59 ads × créées < 90 j × trafic ≤ 20K, tri ads (14/11 18h46) p1",
+  "tt": {
+   "ads": 55,
+   "fiches": 2,
+   "creation": "2026-09-29",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    12,
+    18,
+    21,
+    25,
+    34,
+    44
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 704,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:46:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "savia-arg.myshopify.com",
+  "produit": "SAVIA - Revividor de muebles",
+  "fiche": "https://savia-arg.myshopify.com/products/savia",
+  "prix": 45990,
+  "devise": "ARS",
+  "niche": "Home & Garden",
+  "passe": "C25 ouvrir Maison & Jardin × 30-59 ads × créées < 90 j × trafic ≤ 20K, tri ads (14/11 18h46) p1",
+  "tt": {
+   "ads": 55,
+   "fiches": 1,
+   "creation": "2026-10-20",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    22,
+    0,
+    14,
+    46
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 705,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:46:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nordlindra.com",
+  "produit": "NordTrail™ - Vintersko",
+  "fiche": "https://nordlindra.com/products/nordtrail%E2%84%A2-vintersko",
+  "prix": 899.99,
+  "devise": "SEK",
+  "niche": "Home & Garden",
+  "passe": "C25 ouvrir Maison & Jardin × 30-59 ads × créées < 90 j × trafic ≤ 20K, tri ads (14/11 18h46) p1",
+  "tt": {
+   "ads": 54,
+   "fiches": 9,
+   "creation": "2026-09-14",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    6,
+    13,
+    26,
+    42,
+    52
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 706,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:46:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "gadget-maroc-store.myshopify.com",
+  "produit": "آلة سلق البيض الكهربائية على شكل دجاجة",
+  "fiche": "https://gadget-maroc-store.myshopify.com/products/egg-cookers",
+  "prix": 199,
+  "devise": "MAD",
+  "niche": "Home & Garden",
+  "passe": "C25 ouvrir Maison & Jardin × 30-59 ads × créées < 90 j × trafic ≤ 20K, tri ads (14/11 18h46) p1",
+  "tt": {
+   "ads": 54,
+   "fiches": 2,
+   "creation": "2026-10-24",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    18,
+    18,
+    28
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 707,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:46:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "pest-shield.shop",
+  "produit": "PestPro™ Ultrasonic Pest Repeller - Banish Bed Bugs & 14 other pests for good",
+  "fiche": "https://pest-shield.shop/products/pestshield",
+  "prix": 29.9,
+  "devise": "USD",
+  "niche": "Home & Garden",
+  "passe": "C25 ouvrir Maison & Jardin × 30-59 ads × créées < 90 j × trafic ≤ 20K, tri ads (14/11 18h46) p1",
+  "tt": {
+   "ads": 53,
+   "fiches": 1,
+   "creation": "2026-08-21",
+   "w1": "2026-08-17",
+   "visites": 0,
+   "courbe": [
+    9,
+    6,
+    10,
+    10,
+    25,
+    26,
+    16,
+    13,
+    4,
+    32,
+    46,
+    53,
+    56
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 708,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:46:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nalomio.com",
+  "produit": "NALOMIO kompresní stahovací tílko pro muže",
+  "fiche": "https://nalomio.com/products/kompresni-stahovaci-tilko-pro-muze",
+  "prix": 749,
+  "devise": "CZK",
+  "niche": "Home & Garden",
+  "passe": "C25 ouvrir Maison & Jardin × 30-59 ads × créées < 90 j × trafic ≤ 20K, tri ads (14/11 18h46) p1",
+  "tt": {
+   "ads": 53,
+   "fiches": 25,
+   "creation": "2026-10-09",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    17,
+    7,
+    13,
+    3,
+    45,
+    43
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 709,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:46:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tummet.com",
+  "produit": "Scopri la Sculpt Tank",
+  "fiche": "https://tummet.com/products/scopri-la-sculpt-tank",
+  "prix": 39.9,
+  "devise": "EUR",
+  "niche": "Home & Garden",
+  "passe": "C25 ouvrir Maison & Jardin × 30-59 ads × créées < 90 j × trafic ≤ 20K, tri ads (14/11 18h46) p1",
+  "tt": {
+   "ads": 52,
+   "fiches": 9,
+   "creation": "2026-09-04",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    6,
+    13,
+    18,
+    17,
+    0,
+    0,
+    13,
+    25,
+    31,
+    17
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 710,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:46:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "flora-london.com",
+  "produit": "Layered Comfort Waffle Tee",
+  "fiche": "https://flora-london.com/products/layered-waffle-tee",
+  "prix": 34.95,
+  "devise": "GBP",
+  "niche": "Home & Garden",
+  "passe": "C25 ouvrir Maison & Jardin × 30-59 ads × créées < 90 j × trafic ≤ 20K, tri ads (14/11 18h46) p1",
+  "tt": {
+   "ads": 51,
+   "fiches": 25,
+   "creation": "2026-09-14",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    11,
+    20,
+    10,
+    25,
+    52
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 711,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:46:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "endeavormuch.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Home & Garden",
+  "passe": "C25 ouvrir Maison & Jardin × 30-59 ads × créées < 90 j × trafic ≤ 20K, tri ads (14/11 18h46) p1",
+  "tt": {
+   "ads": 51,
+   "fiches": null,
+   "creation": "2026-10-08",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    13,
+    25,
+    48
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 712,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:46:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nordicbed.se",
+  "produit": "NordicBed™ – Från Ryggont Till Ork För Vardagen",
+  "fiche": "https://nordicbed.se/products/nordicbed",
+  "prix": 999,
+  "devise": "SEK",
+  "niche": "Home & Garden",
+  "passe": "C25 ouvrir Maison & Jardin × 30-59 ads × créées < 90 j × trafic ≤ 20K, tri ads (14/11 18h46) p1",
+  "tt": {
+   "ads": 51,
+   "fiches": 7,
+   "creation": "2026-09-01",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    84,
+    71,
+    40,
+    42,
+    48,
+    54
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 713,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:46:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "novadozo.com",
+  "produit": "NovaDozo Silk PillowCase",
+  "fiche": "https://novadozo.com/products/novadozo-silk-pillowcase",
+  "prix": 39.99,
+  "devise": "EUR",
+  "niche": "Home & Garden",
+  "passe": "C25 ouvrir Maison & Jardin × 30-59 ads × créées < 90 j × trafic ≤ 20K, tri ads (14/11 18h46) p1",
+  "tt": {
+   "ads": 51,
+   "fiches": 2,
+   "creation": "2026-09-06",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    5,
+    6,
+    33
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 714,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:46:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "venusiachile.com",
+  "produit": "La Navidad ya no será igual: transforma tu árbol con luces LED con IA",
+  "fiche": "https://venusiachile.com/products/luces-solares-navidenas-de-17-m-y-170led",
+  "prix": 21990,
+  "devise": "CLP",
+  "niche": "Home & Garden",
+  "passe": "C25 ouvrir Maison & Jardin × 30-59 ads × créées < 90 j × trafic ≤ 20K, tri ads (14/11 18h46) p1",
+  "tt": {
+   "ads": 50,
+   "fiches": 2,
+   "creation": "2026-09-04",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    16,
+    26,
+    36
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 715,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:46:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "delorma.com",
+  "produit": "Pocheur d'œufs micro-ondes",
+  "fiche": "https://delorma.com/products/pocheur-oeufs-micro-ondes",
+  "prix": 24.9,
+  "devise": "EUR",
+  "niche": "Home & Garden",
+  "passe": "C25 ouvrir Maison & Jardin × 30-59 ads × créées < 90 j × trafic ≤ 20K, tri ads (14/11 18h46) p1",
+  "tt": {
+   "ads": 50,
+   "fiches": 1,
+   "creation": "2026-10-12",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    6,
+    10,
+    18,
+    46
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 716,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:46:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "getnorya.com",
+  "produit": "Serviette de douche exfoliante NORYA",
+  "fiche": "https://getnorya.com/products/serviette-de-douche-exfoliante-norya",
+  "prix": 36,
+  "devise": "CAD",
+  "niche": "Home & Garden",
+  "passe": "C25 ouvrir Maison & Jardin × 30-59 ads × créées < 90 j × trafic ≤ 20K, tri ads (14/11 18h46) p1",
+  "tt": {
+   "ads": 50,
+   "fiches": 1,
+   "creation": "2026-10-11",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    16,
+    33,
+    26,
+    42
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 717,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:46:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "atelierclemence.com",
+  "produit": "Calendrier de l'Avent Parfums – 24 surprises",
+  "fiche": "https://atelierclemence.com/products/advent-calendar-perfume-theme-with-24-surprises",
+  "prix": 34.95,
+  "devise": "EUR",
+  "niche": "Home & Garden",
+  "passe": "C25 ouvrir Maison & Jardin × 30-59 ads × créées < 90 j × trafic ≤ 20K, tri ads (14/11 18h46) p1",
+  "tt": {
+   "ads": 49,
+   "fiches": 2675,
+   "creation": "2026-10-06",
+   "w1": "2026-10-05",
+   "visites": 2234,
+   "courbe": [
+    15,
+    26,
+    31,
+    37,
+    38,
+    47
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 718,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:46:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tiendacorica.com",
+  "produit": "Spray Sellador SealFix | impermeabilizante contra filtraciones y grietas |",
+  "fiche": "https://tiendacorica.com/products/sellador-flexible-tapa-goteras-y-grietas",
+  "prix": 15400,
+  "devise": "ARS",
+  "niche": "Home & Garden",
+  "passe": "C25 ouvrir Maison & Jardin × 30-59 ads × créées < 90 j × trafic ≤ 20K, tri ads (14/11 18h46) p1",
+  "tt": {
+   "ads": 49,
+   "fiches": 6,
+   "creation": "2026-09-08",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    27,
+    26,
+    41,
+    49
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 719,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:46:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "vasariva.com",
+  "produit": "🎅 Vicces Mikulásos hátsó papírzsebkendő-tartó burkolat 🍑",
+  "fiche": "https://vasariva.com/products/ttisue",
+  "prix": 13900,
+  "devise": "HUF",
+  "niche": "Home & Garden",
+  "passe": "C25 ouvrir Maison & Jardin × 30-59 ads × créées < 90 j × trafic ≤ 20K, tri ads (14/11 18h46) p1",
+  "tt": {
+   "ads": 49,
+   "fiches": 152,
+   "creation": "2026-10-15",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    4,
+    40
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 720,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:46:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "magne-vita.pl",
+  "produit": "Lani Skin - Krem Magnezowy",
+  "fiche": "https://magne-vita.pl/products/lani-skin-krem-magnezowy",
+  "prix": 149.99,
+  "devise": "PLN",
+  "niche": "Home & Garden",
+  "passe": "C25 ouvrir Maison & Jardin × 30-59 ads × créées < 90 j × trafic ≤ 20K, tri ads (14/11 18h46) p1",
+  "tt": {
+   "ads": 48,
+   "fiches": 4,
+   "creation": "2026-09-21",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    2,
+    23,
+    44
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 721,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:46:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "myavenora.com",
+  "produit": "WashMate",
+  "fiche": "https://myavenora.com/products/washmate",
+  "prix": 139,
+  "devise": "USD",
+  "niche": "Home & Garden",
+  "passe": "C25 ouvrir Maison & Jardin × 30-59 ads × créées < 90 j × trafic ≤ 20K, tri ads (14/11 18h46) p1",
+  "tt": {
+   "ads": 48,
+   "fiches": 5,
+   "creation": "2026-08-20",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    2,
+    3,
+    0,
+    5,
+    18,
+    28,
+    34,
+    41,
+    38,
+    51
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 722,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:46:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "fegvc.com",
+  "produit": "100Pcs Medium Reusable Elastic Plastic Bowl Covers - Kitchen Bread Proofing,⏳",
+  "fiche": "https://fegvc.com/products/100pcs-medium-reusable-elastic-4x",
+  "prix": 14.99,
+  "devise": "USD",
+  "niche": "Home & Garden",
+  "passe": "C25 ouvrir Maison & Jardin × 30-59 ads × créées < 90 j × trafic ≤ 20K, tri ads (14/11 18h46) p1",
+  "tt": {
+   "ads": 48,
+   "fiches": 579,
+   "creation": "2026-08-26",
+   "w1": "2026-09-28",
+   "visites": 4217,
+   "courbe": [
+    34,
+    49,
+    31,
+    58,
+    20,
+    22,
+    43
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 723,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:46:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "amends.top",
+  "produit": "💥【Posledný deň: zľava 50 %】 Zariadenie na krčnú trakciu na zavesenie na dvere – na pretiahnutie krku a úľavu od bolesti",
+  "fiche": "https://amends.top/products/%F0%9F%92%A5-posledny-den-zlava-50-zariadenie-na-krcnu-trakciu-na-zavesenie-na-dvere-na-pretiahnutie-krku-a-ulavu-od-bolesti",
+  "prix": 21,
+  "devise": "CZK",
+  "niche": "Home & Garden",
+  "passe": "C25 ouvrir Maison & Jardin × 30-59 ads × créées < 90 j × trafic ≤ 20K, tri ads (14/11 18h46) p1",
+  "tt": {
+   "ads": 47,
+   "fiches": 100,
+   "creation": "2026-08-20",
+   "w1": "2026-05-18",
+   "visites": 0,
+   "courbe": [
+    59,
+    55,
+    52,
+    44,
+    39,
+    35,
+    31,
+    29,
+    21,
+    7,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    27,
+    48,
+    56,
+    48
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 724,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:46:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "spiriitsreserve-co.com",
+  "produit": "SpiritsReserve Sets",
+  "fiche": "https://spiriitsreserve-co.com/products/spirits-reserve-signature-glassware-gift-set",
+  "prix": 119,
+  "devise": "AUD",
+  "niche": "Home & Garden",
+  "passe": "C25 ouvrir Maison & Jardin × 30-59 ads × créées < 90 j × trafic ≤ 20K, tri ads (14/11 18h46) p1",
+  "tt": {
+   "ads": 47,
+   "fiches": 13,
+   "creation": "2026-10-10",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    8,
+    15,
+    31
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 725,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:46:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nexosotre.shop",
+  "produit": "Par CubreZapatos Pro",
+  "fiche": "https://nexosotre.shop/products/cubrezapatos-pro",
+  "prix": 44950,
+  "devise": "COP",
+  "niche": "Home & Garden",
+  "passe": "C25 ouvrir Maison & Jardin × 30-59 ads × créées < 90 j × trafic ≤ 20K, tri ads (14/11 18h46) p1",
+  "tt": {
+   "ads": 46,
+   "fiches": 7,
+   "creation": "2026-10-02",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    4,
+    5,
+    2,
+    8,
+    20,
+    44
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 726,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:46:31+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]

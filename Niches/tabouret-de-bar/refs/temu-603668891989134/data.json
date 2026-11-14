@@ -1,0 +1,102 @@
+{
+ "url": "https://www.temu.com/fr/ensemble-de-4-tabourets-de-bar-style--vintage-chaises-de-bar-en-m%C3%A9tal-stable-avec--haut-et--pieds-confortable-g-603668891989134.html",
+ "goodsId": 603668891989134,
+ "name": "Ensemble de 4 Tabourets de Bar Style Industriel Vintage, Chaises de Bar en Métal Stable avec Dossier Haut et Repose-Pieds Confortable",
+ "price": "129,17€",
+ "sold": "62 ventes",
+ "gallery": [
+  "https://img-eu.kwcdn.com/local-goods-img/201950554d0/f116665f-f2ca-4345-83cb-eb74fbe2bed6.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/201950554d0/6fa14ae4-dccd-4d9c-ae7c-c70f4fdcb48b.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/201950554d0/3c61bd64-ae94-40bd-9261-07280cb76ac0.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Marque",
+   "values": [
+    "S AFSTAR"
+   ],
+   "refPid": 1960,
+   "referenceId": 110026395010
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "KXM6G3712W"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "Zhejiang, China"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "text": "Spécifications :\nMatériau : Métal\nDimensions du produit : 47 x 44,5 x 116 cm (L x l x H)\nTaille du siège : 30,5 x 30,5 cm (L x H)\nPoids du produit : 5,8 kg (chacun)\nCapacité de poids : 150 kg Livraison :\n1 x ensemble de 4 tabourets de bar\n1 x manuel d'utilisation"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/201950554d0/f116665f-f2ca-4345-83cb-eb74fbe2bed6.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:Bronze",
+   "price": "129,17€",
+   "stock": 7
+  }
+ ],
+ "review": {
+  "num": 9,
+  "score": 4.9,
+  "boutique_num": 15960,
+  "boutique_score": 4.7
+ },
+ "reviews": [
+  {
+   "score": 5,
+   "texte": "Bluffant, ils sont top ! Qualité / prix rien à dire, j'adore",
+   "nom": "au***se",
+   "date": "le 21 mars 2026",
+   "variante": "Bronze",
+   "photos": [],
+   "goodsId": "603668891989134"
+  },
+  {
+   "score": 5,
+   "texte": "Facile à monter et costaud , peut être rajouter petits coussins pour plus de confort sinon très bien",
+   "nom": "ka***ax",
+   "date": "le 17 oct. 2026",
+   "variante": "Bronze",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/21674a2208/52c68838-a652-4e76-9e08-0856754e8e23_675x1200.jpeg",
+    "https://rewimg-eu.kwcdn.com/review-image/21674a2208/ea116440-90b4-49c7-8b3e-49ad0497c4f3_675x1200.jpeg",
+    "https://rewimg-eu.kwcdn.com/review-image/21674a2208/41ae1834-ca05-4c2d-8b01-a287af762acf_675x1200.jpeg"
+   ],
+   "goodsId": "603668891989134"
+  },
+  {
+   "score": 5,
+   "texte": "Parfait, je recommande +++",
+   "nom": "fk***on",
+   "date": "le 6 juil. 2026",
+   "variante": "Bronze",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/217a7c1b18/1a8709f8-0b2a-4eeb-ac27-96690a928819_810x1080.jpeg"
+   ],
+   "goodsId": "603668891989134"
+  },
+  {
+   "score": 5,
+   "texte": "livreur au top rapidité et qualité prix du produit coloris bronze vert mat",
+   "nom": "co***nt",
+   "date": "le 22 mai 2026",
+   "variante": "Bronze",
+   "photos": [],
+   "goodsId": "603668891989134"
+  }
+ ]
+}

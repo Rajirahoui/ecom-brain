@@ -1,0 +1,121 @@
+{
+ "goodsId": "603668891989134",
+ "total": 9,
+ "lus": 9,
+ "avis": [
+  {
+   "id": "74554624337540238",
+   "score": 5,
+   "texte": "Bluffant, ils sont top ! Qualité / prix rien à dire, j'adore",
+   "nom": "au***se",
+   "date": "le 21 mars 2026",
+   "variante": "Bronze",
+   "photos": [],
+   "goodsId": "603668891989134"
+  },
+  {
+   "id": "74786504001483918",
+   "score": 5,
+   "texte": "Facile à monter et costaud , peut être rajouter petits coussins pour plus de confort sinon très bien",
+   "nom": "ka***ax",
+   "date": "le 17 oct. 2026",
+   "variante": "Bronze",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/21674a2208/52c68838-a652-4e76-9e08-0856754e8e23_675x1200.jpeg",
+    "https://rewimg-eu.kwcdn.com/review-image/21674a2208/ea116440-90b4-49c7-8b3e-49ad0497c4f3_675x1200.jpeg",
+    "https://rewimg-eu.kwcdn.com/review-image/21674a2208/41ae1834-ca05-4c2d-8b01-a287af762acf_675x1200.jpeg"
+   ],
+   "goodsId": "603668891989134"
+  },
+  {
+   "id": "74673051366618254",
+   "score": 5,
+   "texte": "Parfait, je recommande +++",
+   "nom": "fk***on",
+   "date": "le 6 juil. 2026",
+   "variante": "Bronze",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/217a7c1b18/1a8709f8-0b2a-4eeb-ac27-96690a928819_810x1080.jpeg"
+   ],
+   "goodsId": "603668891989134"
+  },
+  {
+   "id": "74623057410421902",
+   "score": 5,
+   "texte": "livreur au top rapidité et qualité prix du produit coloris bronze vert mat",
+   "nom": "co***nt",
+   "date": "le 22 mai 2026",
+   "variante": "Bronze",
+   "photos": [],
+   "goodsId": "603668891989134"
+  },
+  {
+   "id": "74781950061081742",
+   "score": 4,
+   "texte": "les dossiers de tabouret avait recu quelques coups... et certains pa de vis etaient foirés .... dommage car les tabourets sont superbes",
+   "original": "",
+   "nom": "at***cd",
+   "date": "le 13 oct. 2026",
+   "variante": "Bronze",
+   "photos": [],
+   "goodsId": "603668891989134"
+  },
+  {
+   "id": "74618712363119655",
+   "score": 5,
+   "texte": "Solidne",
+   "original": "",
+   "nom": "Grzegorz Trentkiewicz",
+   "date": "le 18 mai 2026",
+   "variante": "Bronze",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/21137b27c54/cd831f09-360d-445c-95f8-03df5cd17a22_527x937.jpeg"
+   ],
+   "goodsId": "604374004806695"
+  },
+  {
+   "id": "74606800858543246",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "jo***in",
+   "date": "le 7 mai 2026",
+   "variante": "Bronze",
+   "photos": [],
+   "goodsId": "603668891989134"
+  },
+  {
+   "id": "74601497983218830",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "ph***pe",
+   "date": "le 2 mai 2026",
+   "variante": "Bronze",
+   "photos": [],
+   "goodsId": "603668891989134"
+  },
+  {
+   "id": "74588151120688270",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "be***da",
+   "date": "le 20 avr. 2026",
+   "variante": "Bronze",
+   "photos": [],
+   "goodsId": "603668891989134"
+  }
+ ],
+ "similaires_ecartes": 10,
+ "urls": [
+  "https://www.temu.com/fr/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/similar/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/info",
+  "https://rewimg-eu.kwcdn.com/review-image/21674a2208/52c68838-a652-4e76-9e08-0856754e8e23_675x1200.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/217a7c1b18/1a8709f8-0b2a-4eeb-ac27-96690a928819_810x1080.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/21674a2208/ea116440-90b4-49c7-8b3e-49ad0497c4f3_675x1200.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/21674a2208/41ae1834-ca05-4c2d-8b01-a287af762acf_675x1200.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/21137b27c54/cd831f09-360d-445c-95f8-03df5cd17a22_527x937.jpeg"
+ ]
+}
