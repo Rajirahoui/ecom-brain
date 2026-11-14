@@ -58542,9 +58542,20 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T00:19:39+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=snowhaven.co",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "lumotrek.com",
@@ -59230,9 +59241,20 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T00:29:54+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=myvivota.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "modovita-shop.com",
@@ -59254,9 +59276,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T00:29:54+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "autres_domaines_marque": "modovita.it (page ModoVita) : 1 pub depuis le 10/10 vers un manteau pour chien (cappotto-per-cane), pas le détecteur de CO",
+   "note": "0 pub active vers modovita-shop.com",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=modovita-shop.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "yoloshoptogo.myshopify.com",
@@ -59278,9 +59312,23 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T00:29:54+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-12-07",
+  "meta": {
+   "actives": 6,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-07",
+   "liens": "6 vers /products/grilloir-braise-poisson-viande-cra…",
+   "note": "trop jeune (toutes du 07/11) et trop petit (6 actives)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=yoloshoptogo.myshopify.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "tinsyshop.com",
@@ -59302,9 +59350,20 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T00:29:54+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=tinsyshop.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "rkmmx5-0t.myshopify.com",
@@ -59350,9 +59409,20 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T00:29:54+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=bezflek.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "firefold.se",
@@ -59374,9 +59444,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T00:29:54+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "autres_domaines_marque": "même couverture anti-feu « 3-sekunders brandfilt » sur firewatch.se (page Firewatch) : 1 pub du 12/11",
+   "note": "0 pub active vers firefold.se",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=firefold.se",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "n0vah0me.myshopify.com",
@@ -59421,9 +59503,24 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T00:29:54+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-12-12",
+  "produit_pubs": "Papá Noel colgante para tejado y balcón (Père Noël suspendu), pas le diffuseur maison de Noël vu dans TT",
+  "meta": {
+   "actives": 2,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": false,
+   "plus_ancienne_pub": "2026-11-12",
+   "liens": "2 vers /products/papa-noel-colgante-para-tejado-y-balcon",
+   "note": "trop jeune (12/11) et trop petit (2 actives) ; produit saisonnier",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=noelexpress.store",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "secadoraportatilmx.myshopify.com",
@@ -59493,9 +59590,23 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T00:29:54+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-12-05",
+  "meta": {
+   "actives": 2,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-05",
+   "liens": "2 vers /products/luces-con-animaciones…",
+   "note": "trop jeune (05/11) et trop petit (2 actives) ; produit saisonnier",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=7u0qcm-xb.myshopify.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "urzgng-fm.myshopify.com",
