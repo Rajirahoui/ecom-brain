@@ -1,0 +1,96 @@
+{
+ "url": "https://www.temu.com/fr/tabouret-de-bar-haut-de-gamme-80cm-assise-en--dor%C3%A9--avec-base-robuste-en-bois-de-pin-blanc-indispensable-pour--et-l--g-608990037665220.html",
+ "goodsId": 608990037665220,
+ "name": "Tabouret de bar haut de gamme 80cm : Assise en chêne doré rustique avec base robuste en bois de pin blanc - Indispensable pour la cuisine et l'atelier",
+ "price": "143,73€",
+ "sold": 0,
+ "gallery": [
+  "https://img-eu.kwcdn.com/local-goods-img/d44a2772/bc336cb4-740e-413f-ab35-c9ba22a9ba44.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/52feb853/38b1c1c8-32d8-4ccb-a49f-f288bae2e96f.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/2f6ef43b/88819183-9b3b-4d77-bfee-1e394a798fbb.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/86b29de1/6c8ad790-f1be-4373-a0b5-053896b8d3e1.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Bois",
+    "Autre matériel",
+    "Panneau à base de bois"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 0
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 0
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 0,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Type de formation de bois",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 4098,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 0
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "14MQ4823G6"
+   ],
+   "copyable": 1,
+   "customProperty": 2,
+   "enhanceDisplay": 0
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "Poland"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "text": "undefined. Points de liste : Dispose d'une hauteur de siège de 80 cm, idéale pour les surfaces de travail élevées et les lieux de rassemblement ; Siège en panneau laminé durable, 32 x 32 cm, fini en chêne artisanal doré riche ; Construction en bois de pin massif avec des pieds droits, finis en blanc, pour un soutien fiable ; Esthétique chic et sans complexité qui s'intègre parfaitement aux environnements modernes et traditionnels ; Prêt à être apprécié dès la sortie de la boîte - aucun assemblage requis."
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/d0e83a67/d915f6cd-c028-431a-a361-506e9d1651d1.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:Or / Taille:80cm",
+   "price": "143,73€",
+   "stock": 22
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 51,
+  "boutique_score": 4.2
+ },
+ "reviews": []
+}
