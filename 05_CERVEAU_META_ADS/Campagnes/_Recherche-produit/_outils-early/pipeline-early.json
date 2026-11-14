@@ -65705,5 +65705,29 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T02:38:28+01:00",
   "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "en.purrbite.com",
+  "produit": "PurrBite™ Silvervine Dental Sticks",
+  "fiche": "https://en.purrbite.com/products/silvervine-dental-sticks",
+  "prix": 29.99,
+  "devise": "USD",
+  "niche": "sans niche",
+  "passe": "site : SANS niche 6-10 fiches ≥ 30 ads (page 2)",
+  "tt": {
+   "ads": 66,
+   "fiches": 9,
+   "creation": "2026-10-14",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    22,
+    32
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T02:43:18+01:00",
+  "par": "session principale (TT sans agent)"
  }
 ]
