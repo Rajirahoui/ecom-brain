@@ -800,4 +800,6 @@ Prochaine passe : coach-trendtrack — par le SITE (budget API de Raji presque �
 - 14/11 ≈ 19h12 — AE **ninonand.com** (collant polaire effet nu gainant) : https://fr.aliexpress.com/item/1005013399897605.html (autre : 1005006188489629). **TT C29 Maison & Jardin 10-29 ads, tri croissance** = 619 boutiques ; p1 : 34 en file.
 - 14/11 ≈ 19h20 — **Meta** (témoin 613 ✅) — ugyeske.com (HU, boules de ramonage KominFix, toutes depuis le 27/10) → 27/11 ; shopselenia.com (collagène liquide FR, Early) → à trancher (santé) ; nalva.store, novibl.com → rejetés.
 
+- 14/11 ≈ 19h25 — **Meta** — ruvella.shop (amla, IT, Early) → à trancher (santé) ; trynoraveli.com (armoise, 4 de plus d'un mois) → 18/11 ; purebreathe.co (nébuliseur, depuis le 22/10) → 22/11 ; storetoday.blog, liviaroficial.com (accueil) → rejetés. **TT C30 Électronique 10-29 ads, tri croissance** = 148 boutiques ; p1 : 38 en file.
+
 Prochaine passe : Meta reprend à 16h58 (témoin puis file « coachs » : kurohealth.de, izvorulsanatatii.ro…). TT : C11 niche Électronique, C12 Sports & Plein air, C13 Auto, C14 Beauté, puis Bébé (nicheSubs), puis langues de / es / it / nl, prix du best-seller 30-100, Pépites (weekly-gems) et Top Scaling ; pages 2 de C2, C3, C8 quand les niches seront faites.
