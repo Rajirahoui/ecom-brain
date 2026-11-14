@@ -1,7 +1,7 @@
 {
  "goodsId": "603976200220155",
  "total": 27,
- "lus": 37,
+ "lus": 27,
  "avis": [
   {
    "id": "74280490886032891",
@@ -114,122 +114,6 @@
    "variante": "Noir",
    "photos": [],
    "goodsId": "604167326282464"
-  },
-  {
-   "id": "74619245492735986",
-   "score": 5,
-   "texte": "parfait les mêmes que les autres sites en moins chers",
-   "original": "",
-   "nom": "Xavier PETIT",
-   "date": "le 18 mai 2026",
-   "variante": "Argent",
-   "photos": [],
-   "goodsId": "604059952058354"
-  },
-  {
-   "id": "74302705144729586",
-   "score": 5,
-   "texte": "Magnifiques !\nReçus en moins d'une semaine et plus veaux qu'en photo 😍",
-   "original": "",
-   "nom": "ly***d1",
-   "date": "le 3 août 2025",
-   "variante": "Argent",
-   "photos": [],
-   "goodsId": "604059952058354"
-  },
-  {
-   "id": "74292247385903090",
-   "score": 5,
-   "texte": "Excellent",
-   "original": "",
-   "nom": "br***ly",
-   "date": "le 25 juil. 2025",
-   "variante": "Argent",
-   "photos": [],
-   "goodsId": "604059952058354"
-  },
-  {
-   "id": "74296421926363011",
-   "score": 5,
-   "texte": "",
-   "original": "",
-   "nom": "Keskya Krieg",
-   "date": "le 29 juil. 2025",
-   "variante": "【Noir】",
-   "photos": [],
-   "goodsId": "601099697774467"
-  },
-  {
-   "id": "74258322529751026",
-   "score": 5,
-   "texte": "",
-   "original": "",
-   "nom": "mi***ac",
-   "date": "le 24 juin 2025",
-   "variante": "Argent",
-   "photos": [],
-   "goodsId": "604059952058354"
-  },
-  {
-   "id": "74305257781366770",
-   "score": 1,
-   "texte": "Traces de rouille sur les assises",
-   "original": "",
-   "nom": "Béatrice Tatry-Couderc",
-   "date": "le 6 août 2025",
-   "variante": "Argent",
-   "photos": [
-    "https://rewimg-eu.kwcdn.com/review-image/20ef5f1320/14a6702a-14d9-435c-a40b-691e701d217a_789x1052.jpeg",
-    "https://rewimg-eu.kwcdn.com/review-image/20ef5f1320/59d0f0b1-b919-468d-ba1a-109ca2fa548f_816x1088.jpeg",
-    "https://rewimg-eu.kwcdn.com/review-image/20ef5f1320/4a0ea222-26ad-4825-91b0-45eb4ec6f423_868x1157.jpeg"
-   ],
-   "goodsId": "604059952058354"
-  },
-  {
-   "id": "74050088858586091",
-   "score": 5,
-   "texte": "tutto perfetto!!! bellissimi",
-   "original": "",
-   "nom": "la***76",
-   "date": "le 17 déc. 2024",
-   "variante": "Black / 43cm x 43cm x 76cm",
-   "photos": [
-    "https://rewimg-eu.kwcdn.com/review-image/1f19348d3c0/f78a202d-43a0-45b1-a718-763315c11030.jpeg"
-   ],
-   "goodsId": "604358452284395"
-  },
-  {
-   "id": "74545224298280850",
-   "score": 5,
-   "texte": "super schnell und günstig.",
-   "original": "",
-   "nom": "ul***ke",
-   "date": "le 12 mars 2026",
-   "variante": "4 chaises de salle à manger en métal empilables / 【4 pièces】",
-   "photos": [],
-   "goodsId": "601102306588562"
-  },
-  {
-   "id": "74153465584061419",
-   "score": 5,
-   "texte": "il topppppp veramente belli",
-   "original": "",
-   "nom": "cr***36",
-   "date": "le 21 mars 2025",
-   "variante": "Black / 43cm x 43cm x 76cm",
-   "photos": [],
-   "goodsId": "604358452284395"
-  },
-  {
-   "id": "74153234679237611",
-   "score": 5,
-   "texte": "bellissimiiiiiiiiiii",
-   "original": "",
-   "nom": "cr***36",
-   "date": "le 20 mars 2025",
-   "variante": "Black / 43cm x 43cm x 76cm",
-   "photos": [],
-   "goodsId": "604358452284395"
   },
   {
    "id": "74169304584565472",
@@ -423,13 +307,14 @@
    "goodsId": "604167326282464"
   }
  ],
+ "similaires_ecartes": 10,
  "urls": [
+  "https://www.temu.com/fr-en/api/bg/engels/reviews/similar/list",
   "https://www.temu.com/fr-en/api/bg/engels/reviews/info",
   "https://www.temu.com/fr-en/api/bg/engels/reviews/list",
-  "https://www.temu.com/fr-en/api/bg/engels/reviews/similar/list",
+  "https://rewimg-eu.kwcdn.com/review-image/20237f2ade/697d7fac-0ff4-4fa5-bc92-6ba1fc0e80ed.jpeg",
   "https://rewimg-eu.kwcdn.com/review-image/212a0c9018/6d0b3da1-2569-4ca3-bd5a-c2d5f9203c9e.jpeg",
   "https://rewimg-eu.kwcdn.com/review-image/20add700cc/11b86160-dedb-46e0-a5d3-bc338189f8ef.jpeg",
-  "https://rewimg-eu.kwcdn.com/review-image/20237f2ade/697d7fac-0ff4-4fa5-bc92-6ba1fc0e80ed.jpeg",
   "https://rewimg-eu.kwcdn.com/review-image/2013f777728/9e6fbd7d-1222-4718-8e16-3f974841ece9.jpeg",
   "https://rewimg-eu.kwcdn.com/review-image/2013f777728/1062603e-9af9-4f93-af95-ef537d5b4a87.jpeg",
   "https://rewimg-eu.kwcdn.com/review-image/2013f777728/df36be64-4fad-4c4b-a0c6-7fdd0befef49.jpeg"

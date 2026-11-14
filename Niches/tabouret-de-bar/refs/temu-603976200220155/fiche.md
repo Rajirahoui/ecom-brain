@@ -24,7 +24,7 @@
 
 - Ce superbe lot de 4 tabourets de bar style industriel en métal avec repose-pied sublimera votre intérieur . Si vous êtes adepte des styles industriels, loft, café avec ambiance chaleureuse, ces tabourets de bar sont fait pour vous !
 
-## Avis clients — 37 récupérés sur 27, 10 photos : voir avis.md
+## Avis clients — 27 récupérés sur 27, 6 photos : voir avis.md
 
 - 5★ Virginie & Johan JOUVE TROSSELLO (le 14 juil. 2025, Noir) : « qualité similaire a des tabourets achetés 2x le prix sur un site d'ameublement, livraison rapide et tres bien emballé »
 - 5★ 61***48 (le 18 mars 2025, Noir) : « Parfait !!! très beau , bien livré et rapidement »
