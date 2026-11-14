@@ -184,6 +184,53 @@
    "stock": 69
   }
  ],
- "review": {},
- "reviews": []
+ "review": {
+  "num": 13,
+  "score": 4.8,
+  "boutique_num": 62516,
+  "boutique_score": 4.6
+ },
+ "reviews": [
+  {
+   "score": 5,
+   "texte": "they're good and arrived in perfect condition, fast delivery. would have liked them a bit heavier but still very good and comfortable. 60 € per stool seems adequate",
+   "nom": "le***en",
+   "date": "le 15 mai 2025",
+   "variante": "gris foncé",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/201365d8a3f/a8f63e5d-ba9a-4202-b815-3827eb26b872.jpeg"
+   ],
+   "goodsId": "603746419486250"
+  },
+  {
+   "score": 5,
+   "texte": "livraison super rapide, parfaitement protégé et encore plus beau en vrai.\nJe recommande le vendeur et cet article",
+   "nom": "Ch***er",
+   "date": "le 17 nov. 2024",
+   "variante": "gris foncé",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/1fad18ea70/91a41ccf-a2c3-4071-a30a-3dda7f2ed184.jpeg",
+    "https://rewimg-eu.kwcdn.com/review-image/1fad18ea70/fb4c71f2-0f08-4a82-9217-614ae2a24c17.jpeg"
+   ],
+   "goodsId": "603746419486250"
+  },
+  {
+   "score": 4,
+   "texte": "livraison hyper rapide super .assise très confortable\n.plus qu à les monter",
+   "nom": "Veronique Veronique",
+   "date": "le 7 nov. 2025",
+   "variante": "gris foncé",
+   "photos": [],
+   "goodsId": "603746419486250"
+  },
+  {
+   "score": 5,
+   "texte": "Livraison ultra rapide, tabourets de très bonne qualité",
+   "nom": "La***IA",
+   "date": "le 26 avr. 2025",
+   "variante": "gris foncé",
+   "photos": [],
+   "goodsId": "603746419486250"
+  }
+ ]
 }

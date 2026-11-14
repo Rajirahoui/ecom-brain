@@ -1,0 +1,85 @@
+{
+ "goodsId": "608917560108173",
+ "total": 7,
+ "lus": 7,
+ "avis": [
+  {
+   "id": "74728677518091405",
+   "score": 5,
+   "texte": "super chouette merci",
+   "nom": "Jean Marc Darguence Zabalza",
+   "date": "le 26 août 2026",
+   "variante": "Comme illustré 1",
+   "photos": [],
+   "goodsId": "608917560108173"
+  },
+  {
+   "id": "74689012773692557",
+   "score": 5,
+   "texte": "Pas encore utilisé mais le produit m’a l’air solide et correspond à la description. Merci",
+   "nom": "si***va",
+   "date": "le 21 juil. 2026",
+   "variante": "13",
+   "photos": [],
+   "goodsId": "608917560108173"
+  },
+  {
+   "id": "74781244478465165",
+   "score": 5,
+   "texte": "👍",
+   "nom": "eu***pm",
+   "date": "le 13 oct. 2026",
+   "variante": "Comme illustré 1",
+   "photos": [],
+   "goodsId": "608917560108173"
+  },
+  {
+   "id": "74774734767662221",
+   "score": 5,
+   "texte": "",
+   "nom": "co***s4",
+   "date": "le 7 oct. 2026",
+   "variante": "13",
+   "photos": [],
+   "goodsId": "608917560108173"
+  },
+  {
+   "id": "74753490500461709",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "Temu User_67dc3",
+   "date": "le 17 sept. 2026",
+   "variante": "Comme illustré 1",
+   "photos": [],
+   "goodsId": "608917560108173"
+  },
+  {
+   "id": "74721309233259661",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "jm***rs",
+   "date": "le 19 août 2026",
+   "variante": "Comme illustré 1",
+   "photos": [],
+   "goodsId": "608917560108173"
+  },
+  {
+   "id": "74692570650780813",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "ma***o2",
+   "date": "le 24 juil. 2026",
+   "variante": "13",
+   "photos": [],
+   "goodsId": "608917560108173"
+  }
+ ],
+ "urls": [
+  "https://www.temu.com/fr-en/api/bg/engels/reviews/similar/list",
+  "https://www.temu.com/fr-en/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr-en/api/bg/engels/reviews/info"
+ ]
+}
