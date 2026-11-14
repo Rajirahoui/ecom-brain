@@ -111,3 +111,7 @@ Courbes SimilarWeb ajoutées partout (règle du décollage) : rhona 749/6195/144
 - **Demande de Raji** : sélectionner les pubs du concurrent à mettre en testing, uniquement celles qui renvoient à la fiche du produit seul, pas au pack.
 - **Constat** : la page Meta de Benny & Bailey (703242512866176, ex-TinyFetch) n'a plus aucune pub active ce soir. Les 142 actives du 09-11 (US, CA, AU, NZ) ont disparu de la Bibliothèque ; site toujours en ligne. À revérifier le 13-11.
 - **Sélection** : 3 pubs Benny & Bailey validées (> 1 mois) + 3 pubs TinyFetch validées (même page, même produit, 34 à 56 jours) + 2 pubs Benny & Bailey récentes. Écartées : 2 pubs pack, 1 page spéciale race. Détail, liens et alertes ⚖️ : `Campagnes/Jouet-interactif-chien/2026-11-12 - Sélection des 8 pubs du testing.md`. Vidéos TinyFetch dans `raw/concurrents/tinyfetch-pubs-2026-11-12/`.
+
+## [2026-11-14] Ardoise lumineuse LED (Tildane) — sélection des 8 vidéos du testing
+- **Relevé Bibliothèque Meta** de la page Lekverk (1427476283774522) : 79 pubs actives, 76 visuels différents, 60 de plus d'un mois (première pub le 01-10), toutes vers la fiche de l'ardoise. **0 pub inactive** : Lekverk ne coupe rien, donc le tri par impressions fait la preuve, pas l'âge seul.
+- **8 vidéos retenues** (les 8 premières vidéos par impressions, de plus d'un mois). Écartées : 1 pub lancée le 12-11 (en test) et 2 pubs dynamiques (combinaison gagnante impossible à connaître). Détail : `Campagnes/Ardoise-LED/2026-11-14 - Pubs Lekverk (Bibliothèque Meta).md`.
