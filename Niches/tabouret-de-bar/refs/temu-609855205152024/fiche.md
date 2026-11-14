@@ -34,7 +34,7 @@ Application polyvalente : ces tabourets de bar sont idéaux pour les îlots de c
 Ensemble pratique : Disponible en pack de 4 ou 2 pièces, parfait pour équiper plusieurs sièges. L'assemblage est simple et rapide, vous pouvez donc utiliser les chaises immédiatement.
 Accents élégants : La combinaison d'un siège transparent et d'une structure métallique crée une esthétique élégante, mais discrète. Ces chaises ne sont pas seulement fonctionnelles, mais également un meuble stylé qui embellit votre chambre.
 
-## Avis clients (0 lus sur 0, note 0 ; boutique 3.9 sur 11 avis)
+## Avis clients — 0 récupérés sur 0, 0 photos : voir avis.md
 
 
 Photos : 10 en galerie, 12 dans la description (dossier detail/).
