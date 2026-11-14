@@ -54,3 +54,13 @@
 | `tabouret-simili-noir-dossier-ajoure` | `tabouret-simili-noir-dossier-ajoure--cuir` | tabouret-de-bar-cuir | Tabouret de bar simili cuir noir réglable |
 | `tabouret-simili-rouge-reglable` | `tabouret-simili-rouge-reglable--c-confortable` | chaise-de-bar-confortable | Chaise de bar confortable rouge, réglable |
 | `tabouret-simili-rouge-reglable` | `tabouret-simili-rouge-reglable--cuir` | tabouret-de-bar-cuir | Tabouret de bar simili cuir rouge matelassé |
+| `tabouret-tissu-lin-gris-clair` | `tabouret-tissu-lin-gris-clair--c-tissu` | chaise-de-bar-tissu | Chaise de bar en tissu gris clair réglable |
+| `tabouret-tissu-lin-gris-clair` | `tabouret-tissu-lin-gris-clair--gris` | tabouret-de-bar-gris | Tabouret de bar gris clair en tissu effet lin |
+| `tabouret-transparent-pieds-chromes-66-cm` | `tabouret-transparent-pieds-chromes-66-cm--c-design` | chaise-de-bar-design | Chaise de bar design transparente, pieds chromés |
+| `tabouret-transparent-pieds-chromes-66-cm` | `tabouret-transparent-pieds-chromes-66-cm--design` | tabouret-de-bar-design | Tabouret de bar design transparent et chromé 66 cm |
+| `tabouret-transparent-pieds-noirs-65-cm` | `tabouret-transparent-pieds-noirs-65-cm--c-65-cm` | chaise-de-bar-65-cm | Chaise de bar 65 cm transparente, pieds noirs |
+| `tabouret-transparent-pieds-noirs-65-cm` | `tabouret-transparent-pieds-noirs-65-cm--65-cm` | tabouret-de-bar-65-cm | Tabouret de bar 65 cm transparent, pieds noirs |
+| `tabouret-velours-bleu-canard-reglable` | `tabouret-velours-bleu-canard-reglable--c-velours` | chaise-de-bar-velours | Chaise de bar velours bleu canard réglable |
+| `tabouret-velours-bleu-canard-reglable` | `tabouret-velours-bleu-canard-reglable--velours` | tabouret-de-bar-velours | Tabouret de bar velours bleu canard, pied noir |
+| `tabouret-velours-bleu-dossier-haut` | `tabouret-velours-bleu-dossier-haut--c-confortable` | chaise-de-bar-confortable | Chaise de bar confortable bleue à dossier haut |
+| `tabouret-velours-bleu-dossier-haut` | `tabouret-velours-bleu-dossier-haut--bleu` | tabouret-de-bar-bleu | Tabouret de bar bleu en velours, dossier haut |
