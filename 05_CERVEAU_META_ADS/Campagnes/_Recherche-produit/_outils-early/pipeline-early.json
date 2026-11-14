@@ -63524,5 +63524,421 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T01:18:26+01:00",
   "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "zoc0.com",
+  "produit": "Esqueleto Gigante",
+  "fiche": "https://zoc0.com/products/esqueleto-gigante",
+  "prix": 109.99,
+  "devise": "EUR",
+  "niche": "Electronics & Tech",
+  "passe": "site : Electronics & Tech 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 3)",
+  "tt": {
+   "ads": 0,
+   "fiches": 4,
+   "creation": "2026-09-29",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    11,
+    2,
+    6,
+    9
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:23:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lotuniaa.com",
+  "produit": "Bracelet réveil vibrant",
+  "fiche": "https://lotuniaa.com/products/bracelet-reveil-vibrant",
+  "prix": 39.9,
+  "devise": "EUR",
+  "niche": "Electronics & Tech",
+  "passe": "site : Electronics & Tech 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 3)",
+  "tt": {
+   "ads": 0,
+   "fiches": 4,
+   "creation": "2026-09-16",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    8,
+    3,
+    1,
+    1,
+    1
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:23:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "vaporee.fr",
+  "produit": "Vaporée — Défroisseur vapeur 2-en-1",
+  "fiche": "https://vaporee.fr/products/vaporee-defroisseur-vapeur-2-en-1",
+  "prix": 49.9,
+  "devise": "EUR",
+  "niche": "Electronics & Tech",
+  "passe": "site : Electronics & Tech 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 3)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-08-22",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:23:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "norbrisa.com",
+  "produit": "Funda Transparente PureCase para Auriculares Inalámbricos",
+  "fiche": "https://norbrisa.com/products/funda-protector-auriculares-inalambricos",
+  "prix": 9.99,
+  "devise": "EUR",
+  "niche": "Electronics & Tech",
+  "passe": "site : Electronics & Tech 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 3)",
+  "tt": {
+   "ads": 3,
+   "fiches": 3,
+   "creation": "2026-10-05",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    5,
+    3
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:23:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "duvia.se",
+  "produit": "Duvia SafeStep™ - Halksäker duschmatta för ett tryggare badrum",
+  "fiche": "https://duvia.se/products/duvia-safestep",
+  "prix": 349,
+  "devise": "SEK",
+  "niche": "Electronics & Tech",
+  "passe": "site : Electronics & Tech 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 3)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-09-08",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    5,
+    2,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:23:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "cjuuri.shop",
+  "produit": "Gartenschere",
+  "fiche": "https://cjuuri.shop/products/gartenschere",
+  "prix": 69,
+  "devise": "EUR",
+  "niche": "Electronics & Tech",
+  "passe": "site : Electronics & Tech 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 3)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-08-27",
+   "w1": "2026-10-05",
+   "visites": 4595,
+   "courbe": [
+    14,
+    16,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:23:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lockdcard.com",
+  "produit": "Locked Tracking Card",
+  "fiche": "https://lockdcard.com/products/locked-tracking-card",
+  "prix": 34,
+  "devise": "EUR",
+  "niche": "Electronics & Tech",
+  "passe": "site : Electronics & Tech 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 3)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-08-30",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    12,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:23:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "cargadordeautodesconexion.myshopify.com",
+  "produit": "140W Universal Auto Disconnect Charger Adapter Type C Charging Separator Phones Full Charged Auto Power Cut Off Charger For iPad",
+  "fiche": "https://cargadordeautodesconexion.myshopify.com/products/140w-universal-auto-disconnect-charger-adapter-type-c-charging-separator-phones-full-charged-auto-power-cut-off-charger-for-ipad",
+  "prix": 19.99,
+  "devise": "EUR",
+  "niche": "Electronics & Tech",
+  "passe": "site : Electronics & Tech 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 3)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-08",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:23:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "autovisor.es",
+  "produit": "Pantalla Táctil 7\" con CarPlay y Android Auto Inalámbricos para Coche",
+  "fiche": "https://autovisor.es/products/robot-limpiafondos-de-piscina-sin-cables-limpieza-100-autonoma-copia",
+  "prix": 69,
+  "devise": "EUR",
+  "niche": "Electronics & Tech",
+  "passe": "site : Electronics & Tech 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 3)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-08-22",
+   "w1": "2026-08-24",
+   "visites": 0,
+   "courbe": [
+    3,
+    6,
+    6,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:23:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "rekovband.com",
+  "produit": "Banda deportiva REKOV",
+  "fiche": "https://rekovband.com/products/smart-watch-men-women-fitness-smart-bracelet-sports-band-heart-rate-blood-pressure-monitor-waterproof-multifunction-watches",
+  "prix": 59.95,
+  "devise": "EUR",
+  "niche": "Electronics & Tech",
+  "passe": "site : Electronics & Tech 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 3)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-30",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    4,
+    9,
+    5,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:23:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "dorsea-paris.fr",
+  "produit": "Rallonge de ceinture",
+  "fiche": "https://dorsea-paris.fr/products/rallonge-de-ceinture",
+  "prix": 9.9,
+  "devise": "EUR",
+  "niche": "Electronics & Tech",
+  "passe": "site : Electronics & Tech 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 3)",
+  "tt": {
+   "ads": 0,
+   "fiches": 5,
+   "creation": "2026-08-17",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    11,
+    2,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:23:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mameva-2.myshopify.com",
+  "produit": "MAMéVA Comfort Sling™ - Liberté et confort!",
+  "fiche": "https://mameva-2.myshopify.com/products/mamva-comfort-sling-libert-et-confort",
+  "prix": 39.9,
+  "devise": "EUR",
+  "niche": "Electronics & Tech",
+  "passe": "site : Electronics & Tech 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 3)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-08-21",
+   "w1": "2026-08-31",
+   "visites": 9810,
+   "courbe": [
+    4,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:23:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "chefpov.shop",
+  "produit": "ChefPov – Cámara POV manos libres para grabar recetas",
+  "fiche": "https://chefpov.shop/products/chefpov-camara-pov-manos-libres-para-grabar-recetas",
+  "prix": 49.99,
+  "devise": "EUR",
+  "niche": "Electronics & Tech",
+  "passe": "site : Electronics & Tech 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 3)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-10-14",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:23:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mycloudly.fr",
+  "produit": "Dreamy - Oreiller ergonomique",
+  "fiche": "https://mycloudly.fr/products/dreamy-oreiller-a-memoire-de-forme",
+  "prix": 39.9,
+  "devise": "EUR",
+  "niche": "Electronics & Tech",
+  "passe": "site : Electronics & Tech 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 3)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-08-30",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    2,
+    0,
+    0,
+    4,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:23:21+01:00",
+  "par": "session principale (TT sans agent)"
  }
 ]
