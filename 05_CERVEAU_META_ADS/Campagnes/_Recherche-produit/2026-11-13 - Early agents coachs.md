@@ -622,4 +622,6 @@ Prochaine passe : coach-trendtrack — par le SITE (budget API de Raji presque �
 
 - 14/11 ≈ 06h28 — TrendTrack (session principale, 1 recherche) — **Automotive, croissance ≥ +20 % 7 j** — total 39, 1 jamais vue → **1 ajoutée** (lojaautodetailer.com, cire de carnauba, BR, 12 ads).
 
-Prochaine passe : TrendTrack (session principale, 1 recherche par passage) — **Travel & Luggage, Gifts & Events, Arts & Hobbies : croissance ≥ +20 % 7 j** (une niche par passage, clé `<niche>-croiss7`), puis un **nouveau tour complet des nouveautés** dans la journée (le dernier tour complet date de cette nuit). Coach Meta : reprise à 06h45 (témoin, puis basse Pet Supplies à partir de paworaliving.com).
+- 14/11 ≈ 06h33 — TrendTrack (session principale, 1 recherche) — **Travel & Luggage, croissance ≥ +20 % 7 j** — total 16, toutes déjà vues.
+
+Prochaine passe : TrendTrack (session principale, 1 recherche par passage) — **Gifts & Events, Arts & Hobbies : croissance ≥ +20 % 7 j** (une niche par passage, clé `<niche>-croiss7`), puis un **nouveau tour complet des nouveautés** dans la journée (le dernier tour complet date de cette nuit). Coach Meta : reprise à 06h45 (témoin, puis basse Pet Supplies à partir de paworaliving.com).
