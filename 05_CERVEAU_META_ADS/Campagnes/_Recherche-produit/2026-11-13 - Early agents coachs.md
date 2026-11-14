@@ -699,4 +699,6 @@ Prochaine passe : coach-trendtrack — par le SITE (budget API de Raji presque �
 
 - 14/11 ≈ 14h15 — **Meta, session principale** — **brightkidco.de** (culotte d'apprentissage, DE) 35 actives toutes depuis le 10/11 → trop jeune, 10/12 ; getelvaraworks.com 7 (10/11) → 10/12 ; gxwfj3-nb 3, dareeliterie.online 3 → à surveiller ; cozinido.com 0 → 21/11.
 
+- 14/11 ≈ 14h20 — **Meta, session principale** — boxpro.store 7 vers l'accueil → rejeté ; zoldavita.top 11 vers plusieurs fiches via une page « Dr. … » → rejeté (santé probable) ; trynorelle.com, dreamcoiffeuse.fr 0 → 21/11. **Heure Meta pleine (50/50)**, pause de 10 min.
+
 Prochaine passe : TrendTrack (session principale) — **tous les axes sont lus** ; TT n'a presque pas indexé de nouvelles boutiques depuis hier. Jusqu'à ce qu'il en indexe : **1 recherche toutes les 30 min** (au lieu de 5), « nouveautés » SANS niche, créées depuis le 12/11, ≥ 5 ads, ≤ 10 fiches, tri `newest` ; dès qu'elles reviennent, reprendre la méthode 013 niche par niche sur ces nouvelles boutiques. Coach Meta : 15e heure lancée à 06h43 jusqu'à ≈ 09h00 (basse Pet Supplies à partir de paworaliving.com).
