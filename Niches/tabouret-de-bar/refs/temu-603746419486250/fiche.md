@@ -28,7 +28,7 @@
 
 - Ce magnifique lot de 2 tabourets de bar design scandinave sublimera votre intérieur. Doté de repose-pieds, d'accoudoirs et d'un coussin d'assise épais, vous serez confortablement installé par toutes occasions petit-déjeuner, diner, apéro, etc...
 
-## Avis clients — 19 récupérés sur 13, 3 photos : voir avis.md
+## Avis clients — 13 récupérés sur 13, 3 photos : voir avis.md
 
 - 5★ le***en (le 15 mai 2025, gris foncé) : « they're good and arrived in perfect condition, fast delivery. would have liked them a bit heavier but still very good and comfortable. 60 € per stool seems adequate » [1 photo(s)]
 - 5★ Ch***er (le 17 nov. 2024, gris foncé) : « livraison super rapide, parfaitement protégé et encore plus beau en vrai.

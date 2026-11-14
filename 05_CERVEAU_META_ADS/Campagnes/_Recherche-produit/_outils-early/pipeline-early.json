@@ -41870,9 +41870,22 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T21:59:12+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 0,
+   "lues": 0,
+   "plus_ancienne": null,
+   "plus_1_mois": null,
+   "plus_3_mois": null,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T15:10+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=namaababy.com"
+  },
+  "revoir_le": "2026-11-21",
+  "note_meta": "0 pub active (profil Meta neuf, témoin 611 OK)"
  },
  {
   "domaine": "pfluckershop.myshopify.com",
@@ -41894,9 +41907,22 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T21:59:12+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 2,
+   "lues": 2,
+   "plus_ancienne": "2026-11-05",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "2× almohada-anticaidas-para-bebe",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T15:10+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=pfluckershop.myshopify.com"
+  },
+  "revoir_le": "2026-12-05",
+  "note_meta": "trop petit et trop jeune : 2 actives depuis le 05/11 (coussin anti-chute bébé)"
  },
  {
   "domaine": "pimucontigo.myshopify.com",
@@ -55002,9 +55028,22 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:29:31+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 1,
+   "lues": 1,
+   "plus_ancienne": "2026-11-14",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "1× toys-planet-build-jeu",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T15:10+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=toysplanets.com"
+  },
+  "revoir_le": "2026-12-14",
+  "note_meta": "trop petit et trop jeune : 1 active depuis le 14/11"
  },
  {
   "domaine": "scandivashop.se",
@@ -55114,9 +55153,22 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:29:31+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 1,
+   "lues": 1,
+   "plus_ancienne": "2026-11-09",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "1× storybook-art-kit",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T15:10+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=cozyloom.org"
+  },
+  "revoir_le": "2026-12-09",
+  "note_meta": "trop petit et trop jeune : 1 active depuis le 09/11 (kit d art livre-histoire)"
  },
  {
   "domaine": "zigtoys.com",

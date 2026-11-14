@@ -1,6 +1,6 @@
 # Avis clients Temu — 603746419486250
 
-19 avis récupérés sur 13 annoncés, dont 8 avec texte (texte original, non traduit).
+13 avis récupérés sur 13 annoncés, dont 6 avec texte (texte original, non traduit).
 
 ## 1. 5★ — le***en — le 15 mai 2025 — gris foncé
 
@@ -49,39 +49,15 @@ Je recommande le vendeur et cet article »
 
 (note seule, sans texte)
 
-## 11. 5★ — ch***n2 — le 18 oct. 2025 — 2 chaises hautes en textile
-
-« Muy buenas sillas gracias »
-
-## 12. 5★ — Ev***vá — le 20 oct. 2025 — 2 chaises hautes en textile
-
-« moc pěkné, nicméně vracím, protože se nám sem nevejdou »
-
-## 13. 5★ — Perrine Ruchon — le 24 juil. 2025 — 2 chaises hautes en textile
+## 11. 5★ — la***ll — le 9 nov. 2025 — gris foncé
 
 (note seule, sans texte)
 
-## 14. 5★ — Perrine Ruchon — le 24 juil. 2025 — 2 chaises hautes en textile
+## 12. 5★ — Stéphanie Julien — le 1 mars 2025 — gris foncé
 
 (note seule, sans texte)
 
-## 15. 5★ — Rechel Daniels — le 26 oct. 2026 — 【Beige】
-
-(note seule, sans texte)
-
-## 16. 5★ — Jaroslav Pospíšil — le 29 déc. 2025 — 2 chaises hautes en textile
-
-(note seule, sans texte)
-
-## 17. 5★ — ce***ma — le 17 oct. 2025 — gris foncé
-
-(note seule, sans texte)
-
-## 18. 5★ — la***ll — le 9 nov. 2025 — gris foncé
-
-(note seule, sans texte)
-
-## 19. 5★ — Stéphanie Julien — le 1 mars 2025 — gris foncé
+## 13. 5★ — ce***ma — le 17 oct. 2025 — gris foncé
 
 (note seule, sans texte)
 

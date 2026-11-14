@@ -1,7 +1,7 @@
 {
  "goodsId": "603746419486250",
  "total": 13,
- "lus": 19,
+ "lus": 13,
  "avis": [
   {
    "id": "74214432107933226",
@@ -115,83 +115,6 @@
    "goodsId": "603746419486250"
   },
   {
-   "id": "74385353552693508",
-   "score": 5,
-   "texte": "Muy buenas sillas gracias",
-   "original": "",
-   "nom": "ch***n2",
-   "date": "le 18 oct. 2025",
-   "variante": "2 chaises hautes en textile",
-   "photos": [],
-   "goodsId": "601100201298180"
-  },
-  {
-   "id": "74387866846759172",
-   "score": 5,
-   "texte": "moc pěkné, nicméně vracím, protože se nám sem nevejdou",
-   "original": "",
-   "nom": "Ev***vá",
-   "date": "le 20 oct. 2025",
-   "variante": "2 chaises hautes en textile",
-   "photos": [],
-   "goodsId": "601100201298180"
-  },
-  {
-   "id": "74290927455176964",
-   "score": 5,
-   "texte": "",
-   "original": "",
-   "nom": "Perrine Ruchon",
-   "date": "le 24 juil. 2025",
-   "variante": "2 chaises hautes en textile",
-   "photos": [],
-   "goodsId": "601100201298180"
-  },
-  {
-   "id": "74291631511046404",
-   "score": 5,
-   "texte": "",
-   "original": "",
-   "nom": "Perrine Ruchon",
-   "date": "le 24 juil. 2025",
-   "variante": "2 chaises hautes en textile",
-   "photos": [],
-   "goodsId": "601100201298180"
-  },
-  {
-   "id": "74795535009072567",
-   "score": 5,
-   "texte": "",
-   "original": "",
-   "nom": "Rechel Daniels",
-   "date": "le 26 oct. 2026",
-   "variante": "【Beige】",
-   "photos": [],
-   "goodsId": "605691116930487"
-  },
-  {
-   "id": "74465198974437636",
-   "score": 5,
-   "texte": "",
-   "original": "",
-   "nom": "Jaroslav Pospíšil",
-   "date": "le 29 déc. 2025",
-   "variante": "2 chaises hautes en textile",
-   "photos": [],
-   "goodsId": "601100201298180"
-  },
-  {
-   "id": "74384226761347170",
-   "score": 5,
-   "texte": "",
-   "original": "",
-   "nom": "ce***ma",
-   "date": "le 17 oct. 2025",
-   "variante": "gris foncé",
-   "photos": [],
-   "goodsId": "603703469772898"
-  },
-  {
    "id": "74409982740672042",
    "score": 5,
    "texte": "",
@@ -212,12 +135,24 @@
    "variante": "gris foncé",
    "photos": [],
    "goodsId": "603746419486250"
+  },
+  {
+   "id": "74384226761347170",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "ce***ma",
+   "date": "le 17 oct. 2025",
+   "variante": "gris foncé",
+   "photos": [],
+   "goodsId": "603703469772898"
   }
  ],
+ "similaires_ecartes": 6,
  "urls": [
+  "https://www.temu.com/fr-en/api/bg/engels/reviews/info",
   "https://www.temu.com/fr-en/api/bg/engels/reviews/list",
   "https://www.temu.com/fr-en/api/bg/engels/reviews/similar/list",
-  "https://www.temu.com/fr-en/api/bg/engels/reviews/info",
   "https://rewimg-eu.kwcdn.com/review-image/201365d8a3f/a8f63e5d-ba9a-4202-b815-3827eb26b872.jpeg",
   "https://rewimg-eu.kwcdn.com/review-image/1fad18ea70/91a41ccf-a2c3-4071-a30a-3dda7f2ed184.jpeg",
   "https://rewimg-eu.kwcdn.com/review-image/1fad18ea70/fb4c71f2-0f08-4a82-9217-614ae2a24c17.jpeg"
