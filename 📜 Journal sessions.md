@@ -8,6 +8,28 @@ updated: 2026-11-13
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-14] — Tabouret de bar : 74 copies de fiches par collection, en ligne (fin d'après-midi, PC Windows)
+
+- **Décision de Raji** : au lieu d'empiler les mots-clés dans un titre, on duplique la fiche, une copie par collection visée. Changent le titre et la description, puis plus tard la 1re image (autre angle). Il faut tenir le registre des copies.
+- **Ampleur choisie par Raji** : 2 à 3 copies par produit.
+  - **1 copie « Chaise de bar »** dans la collection chaise qui correspond au produit. L'exception à la règle « tabouret de bar dans chaque Hn » est validée par Raji. Les produits sans dossier n'en ont pas, puisqu'une chaise a un dossier.
+  - **1 ou 2 copies « Tabouret de bar »** dans les collections les plus recherchées dont le mot n'est pas dans le titre.
+  - Aucun titre ne dit « design italien », pour ne pas faire croire à une fabrication en Italie.
+- **Fait : 74 copies en ligne**, pour les 36 produits existants.
+  - Chaque copie a son propre titre (55 caractères au plus) et sa propre description (au moins 220 mots, sémantique de sa collection, 2 liens).
+  - Les photos, le prix et les caractéristiques sont repris de l'original. Le SKU reçoit un suffixe.
+  - L'original perd le tag de la collection cédée à sa copie : aucune collection n'affiche deux fois le même tabouret, ce que confirme le contrôle par l'API.
+  - Le tabouret terracotta passe sous la collection tissu, puisque la collection chaise terracotta va à sa copie.
+- **Outils** :
+  - `_Scripts/tb_copies.py` (tests `test_tb_copies.py`) : fusion avec l'original, création avec les images de l'original, mise en ligne, retrait du tag sur l'original, registre. Il refuse d'envoyer une copie qui échoue au contrôle SEO.
+  - Les copies vivent dans `fiches-produits/copies/`. Le registre lisible est `fiches-produits/_copies.md`.
+  - `tb_descriptions_seo.py` et `tb_produits.py` tiennent compte des copies : boucle de liens et tags cédés.
+- **Contrôles** :
+  - 112 fiches sur Shopify : 110 actives et 2 brouillons. Ces 2 brouillons sont des fiches créées entre-temps par le pipeline des carrousels.
+  - 0 doublon dans les collections, 2 liens par fiche, 0 collection vide.
+  - Les pages en ligne affichent bien les copies « Chaise de bar ».
+- **Reste** : la 1re image de chaque copie, avec un autre angle (consigne de Raji, « pas tout de suite »), et les copies des 23 fiches en attente, une fois créées.
+
 ## [2026-11-14] — Tabouret de bar : 36 produits EN LIGNE, descriptions SEO, maillage (après-midi, PC Windows)
 
 - **Ordre de Raji** : passer en actif tous les produits existants, les ranger dans les collections, faire le maillage (entre produits, et entre collections mères et filles) et des descriptions SEO avec la sémantique.
