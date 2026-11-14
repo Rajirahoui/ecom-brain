@@ -11,16 +11,37 @@ import tb_collections_seo as cs  # noqa: E402
 SEM = ["bois massif", "chêne", "acacia", "teck", "bois brut", "bois recyclé", "assise ronde",
        "finition naturelle", "chaleur", "rustique", "nœuds du bois", "huile de protection"]
 
+REMPLI = "mot " * 90
+
 CORPS_OK = (
     "## Bien choisir son tabouret de bar en bois\n\n"
     "Un tabouret de bar en bois massif apporte de la chaleur à une cuisine. Le chêne, l'acacia et le teck "
     "vieillissent bien, et une assise ronde se glisse sous le plan. Les nœuds du bois racontent l'arbre, "
-    "une finition naturelle les laisse voir. Comptez " + "mot " * 150 + "pour le reste.\n\n"
-    "### Quel bois pour un tabouret de bar en cuisine ?\n\n"
-    "Un bois **dur et huilé** résiste mieux aux taches. Passez une **huile de protection** deux fois par an.\n\n"
-    "### Stabiliser un tabouret de bar en bois\n\n"
-    "Resserrez les vis après **un mois d'usage**, puis à chaque saison. Un style rustique accepte les marques. "
+    "une finition naturelle les laisse voir. Un bois **dur et huilé** dure. " + REMPLI + "\n\n"
+    "## Quel bois pour un tabouret de bar en cuisine ?\n\n"
+    "Passez une **huile de protection** deux fois par an. " + REMPLI + "\n\n"
+    "### Le chêne, roi du tabouret de bar en bois\n\n"
+    "Le chêne est dense et se ponce. " + REMPLI + "\n\n"
+    "#### Tabouret de bar en bois de chêne massif\n\n"
+    "Il pèse plus lourd et se rénove. " + REMPLI + "\n\n"
+    "## Stabiliser un tabouret de bar en bois\n\n"
+    "Resserrez les vis après **un mois d'usage**, puis à chaque saison. Un **style rustique** accepte les marques.\n\n"
+    "## Entretenir un tabouret de bar en bois\n\n"
+    "Une **cire d'abeille** et un **chiffon doux** suffisent. "
     "Voir aussi nos [tabourets de bar industriels](/collections/tabouret-de-bar-industriel)."
+)
+
+FAQ_OK = (
+    ("Un tabouret de bar en bois supporte-t-il l'humidité ?",
+     "Oui, s'il est huilé : l'huile ferme les pores du bois et l'eau perle au lieu d'entrer. Essuyez tout de même vite."),
+    ("Faut-il huiler un tabouret de bar en bois neuf ?",
+     "Pas tout de suite si la finition est vernie. Un bois brut ou huilé, lui, gagne à recevoir une couche dès le premier mois."),
+    ("Un tabouret de bar en bois raye-t-il le parquet ?",
+     "Ses pieds peuvent marquer un parquet tendre. Collez des patins en feutre dessous et changez-les dès qu'ils s'usent."),
+    ("Quel tabouret de bar en bois pour un îlot de 90 cm ?",
+     "Un modèle de 60 à 65 cm d'assise, pour garder 25 à 30 cm entre l'assise et le dessus du plan."),
+    ("Combien de temps dure un tabouret de bar en bois ?",
+     "Des années, s'il est massif et entretenu : on le resserre, on le ponce, on le réhuile, et il repart."),
 )
 
 
@@ -34,6 +55,8 @@ def source_ok(**k):
               "bois vieilli, chaque modèle donne sa **hauteur d'assise** au centimètre.",
         bouton="Tout savoir sur le tabouret de bar en bois",
         corps=CORPS_OK,
+        faq_titre="Vos questions sur le tabouret de bar en bois",
+        faq=FAQ_OK,
     )
     return replace(base, **k)
 
@@ -43,8 +66,8 @@ def test_md_vers_html():
         '<h2>A</h2><p>Texte <strong>b</strong> <a href="/collections/all">c</a></p>'
 
 
-def test_md_vers_html_h3_et_paragraphes():
-    assert cs.md_vers_html("### Q ?\n\nUn.\n\nDeux.") == "<h3>Q ?</h3><p>Un.</p><p>Deux.</p>"
+def test_md_vers_html_h3_h4_et_paragraphes():
+    assert cs.md_vers_html("### Q ?\n\nUn.\n\n#### R\n\nDeux.") == "<h3>Q ?</h3><p>Un.</p><h4>R</h4><p>Deux.</p>"
 
 
 def test_titre_mot_cle_accorde():
@@ -60,7 +83,7 @@ def test_titre_mot_cle_accorde():
 
 
 def test_semantique_apostrophe():
-    src = source_ok(corps=CORPS_OK.replace("Comptez", "La hauteur d'assise compte. Comptez"))
+    src = source_ok(corps=CORPS_OK.replace("Passez une", "La hauteur d'assise compte. Passez une"))
     assert cs.mots_semantiques_presents(src, ["hauteur d’assise"]) == ["hauteur d’assise"]
 
 
@@ -68,9 +91,14 @@ def test_controle_ok():
     assert cs.controler(source_ok(), SEM) == []
 
 
+H2_EN_MOINS = CORPS_OK.replace("## Stabiliser un tabouret de bar en bois\n\n", "")
+SANS_H4 = CORPS_OK.replace("#### Tabouret de bar en bois de chêne massif\n\n", "")
+H4_SOUS_H2 = CORPS_OK.replace("### Le chêne, roi du tabouret de bar en bois\n\n", "")
+
+
 @pytest.mark.parametrize("modif, mot", [
     (dict(intro="Un **tabouret de bar en bois** court."), "intro"),
-    (dict(corps=CORPS_OK.replace("### Quel bois pour un tabouret de bar en cuisine ?", "### Quel bois choisir ?")), "mot-clé"),
+    (dict(corps=CORPS_OK.replace("### Le chêne, roi du tabouret de bar en bois", "### Le chêne, roi des bois")), "mot-clé"),
     (dict(corps=CORPS_OK.replace("**un mois d'usage**", "**dur et huilé**")), "double"),
     (dict(corps=CORPS_OK.replace("/collections/tabouret-de-bar-industriel", "/collections/inconnue")), "lien"),
     (dict(corps=CORPS_OK.replace("(/collections/tabouret-de-bar-industriel)", "(/collections/all)")), "suivante"),
@@ -78,7 +106,15 @@ def test_controle_ok():
     (dict(seo_titre="Tabouret de bar en bois massif, chêne et acacia | Le Tabouret!"), "titre SEO"),
     (dict(seo_description="Trop court : tabouret de bar en bois."), "meta"),
     (dict(bouton="Voir plus"), "bouton"),
-    (dict(corps=CORPS_OK.replace("mot " * 150, "")), "mots"),
+    (dict(corps=CORPS_OK.replace(REMPLI, "")), "mots"),
+    (dict(corps=H2_EN_MOINS), "H2"),
+    (dict(corps=SANS_H4), "H4"),
+    (dict(corps=H4_SOUS_H2), "hiérarchie"),
+    (dict(faq_titre="Vos questions"), "FAQ"),
+    (dict(faq=FAQ_OK[:3]), "FAQ"),
+    (dict(faq=FAQ_OK[:4] + (("Combien de temps dure-t-il ?", FAQ_OK[4][1]),)), "FAQ"),
+    (dict(faq=FAQ_OK[:4] + (("Combien de temps dure un tabouret de bar en bois ?", "Des années."),)), "FAQ"),
+    (dict(faq=FAQ_OK[:4] + (("Combien de temps dure un tabouret de bar en bois ?", "Livraison offerte, " + FAQ_OK[4][1]),)), "interdit"),
 ])
 def test_controle_erreurs(modif, mot):
     erreurs = cs.controler(source_ok(**modif), SEM)
@@ -91,13 +127,32 @@ def test_controle_semantique_insuffisante():
     assert any("sémantique" in e for e in erreurs), erreurs
 
 
+def test_titre_seo_compte_la_marque_ajoutee_par_le_theme():
+    # tb.liquid ajoute « · Le Tabouret de Bar » quand le titre ne contient pas le nom de la boutique.
+    erreurs = cs.controler(source_ok(seo_titre="Tabouret de bar en bois massif et acacia"), SEM)  # 40 + 21 = 61
+    assert any("titre SEO" in e for e in erreurs), erreurs
+    assert cs.controler(source_ok(seo_titre="Tabouret de bar en bois massif et teck"), SEM) == []  # 38 + 21 = 59
+
+
 def test_controle_site_doublon():
     a = source_ok()
-    b = source_ok(handle="tabouret-de-bar-industriel")
-    assert len(cs.controler_site([a, b], hn_accueil=[])) == 3  # H2 et deux H3 identiques
+    b = source_ok(handle="tabouret-de-bar-industriel", faq_titre="Autre titre", faq=())
+    assert len(cs.controler_site([a, b], hn_accueil=[])) == 6  # 4 H2, 1 H3, 1 H4 identiques
     c = source_ok(corps=CORPS_OK.replace("## Bien choisir son tabouret de bar en bois",
                                          "## Quelle hauteur de tabouret de bar choisir ?"))
     assert len(cs.controler_site([c], hn_accueil=["Quelle hauteur de tabouret de bar choisir ?"])) == 1
+
+
+def test_controle_site_questions_faq():
+    a = source_ok()
+    b = source_ok(handle="tabouret-de-bar-industriel", corps="", faq=FAQ_OK[:1])
+    assert any("FAQ" in e for e in cs.controler_site([a, b], hn_accueil=[]))
+    autre = ["Un tabouret de bar en bois supporte-t-il l'humidité ?"]
+    assert any("ailleurs" in e for e in cs.controler_site([a], hn_accueil=[], questions_ailleurs=autre))
+
+
+def test_faq_en_lignes():
+    assert cs.faq_en_lignes(source_ok(faq=FAQ_OK[:2])) == f"{FAQ_OK[0][0]}|{FAQ_OK[0][1]}\n{FAQ_OK[1][0]}|{FAQ_OK[1][1]}"
 
 
 def test_suivante_boucle():
@@ -108,12 +163,15 @@ def test_suivante_boucle():
 
 def test_lire_source(tmp_path):
     p = tmp_path / "tabouret-de-bar-bois.md"
-    p.write_text('---\nseo_titre: "T"\nseo_description: "D : x"\nintro: "I **a**"\nbouton: "B"\n---\n\n## H\n\nCorps.\n',
+    p.write_text('---\nseo_titre: "T"\nseo_description: "D : x"\nintro: "I **a**"\nbouton: "B"\n---\n\n## H\n\nCorps.\n\n'
+                 '<!-- faq -->\n\n## Vos questions\n\n### Q1 ?\n\nR1 un.\n\n### Q2 ?\n\nR2.\n',
                  encoding="utf-8")
     s = cs.lire_source(p)
     assert (s.handle, s.seo_titre, s.seo_description, s.intro, s.bouton) == \
         ("tabouret-de-bar-bois", "T", "D : x", "I **a**", "B")
     assert s.corps == "## H\n\nCorps."
+    assert s.faq_titre == "Vos questions"
+    assert s.faq == (("Q1 ?", "R1 un."), ("Q2 ?", "R2."))
 
 
 def test_hn_accueil_lus_dans_le_build():
@@ -121,8 +179,7 @@ def test_hn_accueil_lus_dans_le_build():
     assert "Quelle hauteur de tabouret de bar choisir ?" in hn
 
 
-def test_titre_seo_compte_la_marque_ajoutee_par_le_theme():
-    # tb.liquid ajoute « · Le Tabouret de Bar » quand le titre ne contient pas le nom de la boutique.
-    erreurs = cs.controler(source_ok(seo_titre="Tabouret de bar en bois massif et acacia"), SEM)  # 40 + 21 = 61
-    assert any("titre SEO" in e for e in erreurs), erreurs
-    assert cs.controler(source_ok(seo_titre="Tabouret de bar en bois massif et teck"), SEM) == []  # 38 + 21 = 59
+def test_questions_ailleurs_lit_accueil_et_fiches():
+    q = cs.questions_ailleurs()
+    assert "Quelle hauteur de tabouret pour un îlot central ?" in q  # FAQ de l'accueil
+    assert "Quelle hauteur de plan pour un tabouret de 75 cm ?" in q  # FAQ d'une fiche produit
