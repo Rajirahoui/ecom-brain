@@ -61013,9 +61013,28 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T00:38:32+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta (TT : 6 → 13 → 11 → 10 → 1 → 0) ; même produit que selennya.com",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=saveme-alarme.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "france": {
+   "verdict": "⚠️ en course : voir selennya.com (une quinzaine de boutiques FR sur l'alarme personnelle depuis le 02/11)",
+   "expressions": [
+    "alarme personnelle (FR)",
+    "alarme anti-agression (FR)"
+   ],
+   "concurrents": "voir selennya.com"
+  }
  },
  {
   "domaine": "myglowee.com",
@@ -61038,9 +61057,28 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T00:38:32+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta ; même produit que selennya.com",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=myglowee.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "france": {
+   "verdict": "⚠️ en course : voir selennya.com",
+   "expressions": [
+    "alarme personnelle (FR)",
+    "alarme anti-agression (FR)"
+   ],
+   "concurrents": "voir selennya.com"
+  }
  },
  {
   "domaine": "try-noma.com",
@@ -65628,10 +65666,36 @@
    ]
   },
   "priorite": "haute",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T02:38:28+01:00",
   "par": "session principale (TT sans agent)",
-  "note": "alarme personnelle anti-agression (IT) : 285 ads TT actives, 540 au total, 231 → 254 depuis le 02/11 (boutique du 23/10 : trop jeune probable) ; même produit que saveme-alarme.com et myglowee.com (FR), faithaven.shop"
+  "note": "alarme personnelle anti-agression (IT) : 285 ads TT actives, 540 au total, 231 → 254 depuis le 02/11 (boutique du 23/10 : trop jeune probable) ; même produit que saveme-alarme.com et myglowee.com (FR), faithaven.shop",
+  "revoir_le": "2026-12-08",
+  "produit_pubs": "Selennya Glow (allarme antiaggressione) : 108 des 143 pubs lues ; le reste vers d'autres fiches (complément NAC/NAD 24, legging 6, soutien-gorge 5)",
+  "meta": {
+   "actives": 144,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "inactives": null,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-08",
+   "liens": "143 lues sur 144 : 108 vers /products/allarme-antiaggressione-1-1, 24 vers /products/complesso-nac-600-nad, 6 legging-modellante-termico, 5 reggiseno-posturale ; toutes lancées depuis le 08/11 (TT : 285 actives, 540 au total)",
+   "autres_domaines_marque": "mot-clé « Selennya » : 144, uniquement selennya.com",
+   "plus_ancien_vendeur": "en France (« alarme personnelle », FR) : vigipulse.com depuis le 19/07 (Voltek rose 135 dB) et eva-alert.com depuis le 23/07, 1 pub chacun ; modèle exact à comparer",
+   "note": "trop jeune : 144 actives mais toutes du 08/11 ou après (0 de plus d'1 mois) ; boutique multi-produits",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=selennya.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "france": {
+   "verdict": "⚠️ en course (une quinzaine de boutiques FR lancées depuis le 02/11) ; 2 directs plus anciens à vérifier (vigipulse.com 19/07, eva-alert.com 23/07, 1 pub chacun)",
+   "expressions": [
+    "alarme personnelle (FR)",
+    "alarme anti-agression (FR)"
+   ],
+   "concurrents": "« alarme personnelle » FR : compteur 65 — sonekla.com 9 (05/11), sereine-et-moi.fr 6 (12/11), somnalis.co 5 (12/11), flanerr.com 4 (09/11), julymer.com 4 (10/11), colody.fr 4 (11/11), thepitbullz.com 4 (13/11), myguardian.fr 3 (02/11), parisook.com 3 (05/11), aurafri.fr 3 (06/11), powerfulm.com 3 (12/11), amazon.fr Voltek 3 (13/11), njurez.com 2 (09/11), nuclever.fr 1 (15/10), fr.getbionny.com 1 (31/10), angedepoche.com 1 (11/11), vigipulse.com 1 (19/07), eva-alert.com 1 (23/07) ; « alarme anti-agression » FR : compteur 8 — flanerr.com 4, vigipulse.com 1, Verisure 1 (service, indirect)"
+  }
  },
  {
   "domaine": "bloopstories.com",
@@ -66444,5 +66508,106 @@
   "ajoute_le": "2026-11-14T03:18:22+01:00",
   "par": "session principale (TT sans agent)",
   "note": "« Minoa Digi » (139,99 AUD), 195 ads TT au total depuis le 05/10 : nature à préciser"
+ },
+ {
+  "domaine": "velzano.com",
+  "produit": "Malisa",
+  "fiche": "https://velzano.com/products/malisa",
+  "prix": 69.9,
+  "devise": "EUR",
+  "niche": "sans niche",
+  "passe": "site : SANS niche 11-30 fiches 30-59 ads (page 2)",
+  "tt": {
+   "ads": 56,
+   "fiches": 25,
+   "creation": "2026-10-01",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    41,
+    18,
+    7,
+    34
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T03:23:28+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "« Malisa » (69,90 €), 168 ads TT au total : nature à préciser (mode ?)"
+ },
+ {
+  "domaine": "morvanie.com",
+  "produit": "Jundrexia",
+  "fiche": "https://morvanie.com/products/jundrexia",
+  "prix": 54.9,
+  "devise": "EUR",
+  "niche": "sans niche",
+  "passe": "site : SANS niche 11-30 fiches 30-59 ads (page 2)",
+  "tt": {
+   "ads": 38,
+   "fiches": 20,
+   "creation": "2026-09-29",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    18,
+    18
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T03:23:28+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "FR, « Jundrexia » (54,90 €), 38 ads : nature à préciser"
+ },
+ {
+  "domaine": "royalseats.shop",
+  "produit": "Luxury Seat Covers",
+  "fiche": "https://royalseats.shop/products/luxury-seat-covers",
+  "prix": 259,
+  "devise": "USD",
+  "niche": "sans niche",
+  "passe": "site : SANS niche 11-30 fiches 30-59 ads (page 2)",
+  "tt": {
+   "ads": 35,
+   "fiches": 18,
+   "creation": "2026-09-09",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    34
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T03:23:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "cxefjn-j6.myshopify.com",
+  "produit": "RetroZone Gaming System | 2-Player Retro Light Gun Pistol Combo",
+  "fiche": "https://cxefjn-j6.myshopify.com/products/retrozone-gaming-system-2-player-retro-light-gun-pistol-combo",
+  "prix": 39.99,
+  "devise": "USD",
+  "niche": "sans niche",
+  "passe": "site : SANS niche 11-30 fiches 30-59 ads (page 2)",
+  "tt": {
+   "ads": 36,
+   "fiches": 14,
+   "creation": "2026-09-05",
+   "w1": "2026-10-19",
+   "visites": 5765,
+   "courbe": [
+    9,
+    19,
+    5,
+    37
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T03:23:28+01:00",
+  "par": "session principale (TT sans agent)"
  }
 ]
