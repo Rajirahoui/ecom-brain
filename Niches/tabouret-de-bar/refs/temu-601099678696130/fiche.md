@@ -1,38 +1,41 @@
-# 2pcs Bar Stools Designer Stool Bistro Stool 360° Rotatable Infinitely Height Adjustable With Backrest Made Of Faux Leather And Steel
+# 2 tabourets de bar, tabouret de designer, tabouret de bistrot rotatif à 360°, hauteur infiniment réglable avec dossier en similicuir et acier
 
-- **Plateforme** : temu
-- **ID produit** : 601099678696130
-- **Prix affiché** : 79,73€
-- **Vendeur** : —
-- **Vendus** : 436
-- **Images** : 9 galerie · 4 variantes · 0 description
-- **Source** : https://www.temu.com/fr-en/2pcs-bar-stools-designer-stool-bistro-stool-360-rotatable--height-adjustable-with-backrest-made-of-faux-leather-and-steel-g-601099678696130.html
-- **Récupéré le** : 2026-11-12
+- URL : https://www.temu.com/fr-en/2pcs-bar-stools-designer-stool-bistro-stool-360-rotatable--height-adjustable-with-backrest-made-of-faux-leather-and-steel-g-601099678696130.html
+- Prix : 79,73€
+- Ventes : 439 ventes
 
 ## Spécifications
 
-- **Material** : Steel
-- **Item Shape** : Oval
-- **Seat Material** : Faux leather
-- **Barstool Features** : Adjustable
-- **Frame Material** : Metal
-- **Style** : Modern
-- **Power Supply** : Use Without Electricity
-- **Contain Wooden Materials** : No
-- **Battery Properties** : Without Battery
-- **Assembled or not** : Yes
-- **Gas Spring Level** : Level 2
-- **Item ID** : GJ334371
-- **Origin** : Guangdong, China
-
+- Matériau : Acier
+- Forme : Ovale
+- Matériau du siège : Faux cuir
+- Caractéristiques du tabouret de bar : Ajustable
+- Matériau du cadre : Métal
+- Style : Moderne
+- Mode d'alimentation : Utilisation sans électricité
+- Contenir des matériaux en bois ou non : Non
+- Propriétés de la batterie : Sans batterie
+- Assemblé ou non : Oui
+- Niveau de ressort à gaz : Niveau 2
+- Référence : GJ334371
+- Origine : Guangdong, China
 
 ## Variantes
 
-- Color: Brown · Quantity: 2pcs — 79,73€
-- Color: Dark Brown · Quantity: 2pcs — 79,73€
-- Color: Anthracite · Quantity: 2pcs — 79,73€
-- Color: Grey · Quantity: 2pcs — 79,73€
+- Couleur:【Brun】 / Quantité:2 pièces — 79,73€ (stock 35)
+- Couleur:Marron foncé / Quantité:2 pièces — 79,73€ (stock 20)
+- Couleur:Anthracite / Quantité:2 pièces — 79,73€ (stock 35)
+- Couleur:Gris / Quantité:2 pièces — 79,73€ (stock 20)
+
+## Textes de la description
 
 
-> Specs relevées sur la fiche fournisseur. À vérifier avant toute reprise dans une fiche produit :
-> on exige une description vraie (état, matière, origine, dimensions réelles).
+## Avis clients — 77 récupérés sur 77, 13 photos : voir avis.md
+
+- 5★ Chevalier Noémie (le 28 avr. 2026, 【Brun】 / 2 pièces) : « je n'osais pas commandé ce genre d'article sur TEMU, mais vraiment pas déçu du tout, arrivé très rapidement, emballé soigneusement, montage très simple, confortable et de bonne qualité »
+- 5★ br***76 (le 1 nov. 2025, 【Brun】 / 2 pièces) : « très belles et très bonne qualité j en suis très satisfaite »
+- 5★ 66***52 (le 1 juin 2026, Anthracite / 2 pièces) : « très satisfait correspondant bien à la description on l'air de bonne qualité à voir dans le temps »
+- 5★ Robert Wach (le 24 mai 2026, Anthracite / 2 pièces) : « Très bon article
+Merci »
+
+Photos : 12 en galerie, 4 dans la description (dossier detail/).

@@ -29,7 +29,7 @@
 1. En raison de la taille manuelle, il peut y avoir une déviation de 1 à 2 cm
 2. En raison des différents moniteurs et réglages de résolution, la couleur réelle du produit peut légèrement différer de celle affichée sur l'image
 
-## Avis clients (4 lus sur 181, note 4.7 ; boutique 4.7 sur 27624 avis)
+## Avis clients — 181 récupérés sur 181, 40 photos : voir avis.md
 
 - 5★ am**ng (le 22 déc. 2025, Gris clair / 2 pièces) : « reçu très rapidement , j'en ais déjà acheté 4 et je suis très satisfaite de mon achat, pour le prix ils sont très beaux, le tissu est joli mais comme c'est pour une cuisine j'ai commandé sur TEMUU des housses de protection, je recommande ce produit »
 - 5★ am**ng (le 8 déc. 2025, Gris clair / 2 pièces) : « Bien, confortable, le tissu est agréable, pour le prix très satisfaite »
