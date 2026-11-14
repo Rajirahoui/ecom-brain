@@ -26,6 +26,22 @@ updated: 2026-11-13
 - **Correction** : seul élément disponible = `scan-gsc`, impossible sans Search Console. Témoin écrit (0 élément, 0 indexation, BLOQUÉ), note ajoutée à la file avec les 6 indexations dues.
 - **Prochaine étape (Raji)** : recharger e-Referer ; reconnecter chatsacofficiel@ dans le Chrome du robot (9444, `chrome_invisible.sh --visible`). Tant que le Mac se met en veille, le robot perd ses sessions en cours.
 
+## [2026-11-14] — Tabouret de bar : 36 produits DRAFT, 7 pliants et 6 extérieurs de plus (nuit du 13 au 14, PC Windows)
+
+- **17 nouveaux DRAFT** depuis le soir du 13 (36 au total), carrousels de 9 images contrôlés image par image :
+  - velours noir à accoudoirs, transparent pieds chromés, scandinave coque blanche, transparent pieds noirs ;
+  - chenille terracotta (lot de 4), velours bleu canard réglable, cannage rotin bois, osier tressé et lin ;
+  - pliant noir à petit dossier 60 cm, pliant effet rotin marron 80 cm (extérieur), pliant noir à haut dossier 77 cm (extérieur), velours bordeaux réglable, extérieur résine tressée et acacia (à l'unité) ;
+  - acacia rond 75 cm, plastique noir ajouré, empilable métal (lot de 4), simili rouge réglable.
+- **11 fiches écrites, carrousels en attente** : bambou pliant, extérieur à accoudoirs résine grise (à l'unité), pliant simili bleu (lot de 4), velours vert pétale, velours tressé bleu et doré, simili noir pieds dorés, velours à accoudoirs terracotta, gris et beige (lot de 4), lin gris à accoudoirs, cannage et chenille noire.
+- **Codex** : limite atteinte à 22h41 puis à 00h56. Raji a rechargé les crédits vers 23h50 ; la file reprend à 04h56. Le script de file a maintenant un verrou (une seule instance) et remet en tête un job sans image.
+- **Chrome du sourcing** relancé sur `127.0.0.1:9271`, même profil : celui de `[::1]:9270` s'était fermé vers 23h01. 21 fiches Temu lues dans la nuit sans un seul puzzle.
+- **Écartés** : tabouret rouge à 48 cm (pas une hauteur de bar) ; lot de 4 annoncé vert mais turquoise sur les photos, quantité incohérente.
+- **À vérifier avant publication** (détail dans `a_valider` de chaque fiche) :
+  - hauteurs d'assise estimées sur photo : résine tressée et acacia, simili noir pieds dorés, cannage et chenille noire ;
+  - quantités ambiguës sur Temu : pliant effet rotin, pliant haut dossier ;
+  - pivot annoncé non repris : velours bordeaux, velours tressé bleu.
+
 ## [2026-11-13] — Tabouret de bar : 19 produits DRAFT, sourcing repris sur un nouveau Chrome (fin d'après-midi, PC Windows)
 
 - **Sourcing Temu repris** sur un nouveau Chrome debug ouvert par Raji : `[::1]:9270`, profil `chrome-debug-9270`. Navigation simple, une fiche toutes les 2 à 3 minutes ; chaque puzzle « Vérification de la sécurité » est résolu par Raji, sans contournement.

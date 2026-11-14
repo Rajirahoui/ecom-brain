@@ -2,7 +2,7 @@
 type: niche
 niche: "Tabouret de bar"
 statut: build
-etape_suivante: "Build v1 fait (nuit du 12-13/11) : thème maquette publié, méga-menu, 58 collections, 19 produits DRAFT avec carrousel + fiche SEO (9 ajoutés le 13/11 après-midi : velours gris, noir, crème tressé, industriel noir et bois, industriel carré par 4, selle bois, rotin 66 cm, pliant 80 cm, scandinave bois et blanc). SEO de l'accueil en ligne le 13/11 (SEO — Accueil.md) ; prochaine étape : SEO des 58 collections. Reste : bloquants de « Build — reste manuel » (photos provisoires, cartes inventées de l'accueil, prix réels, provenance de l'avis), sourcing de toutes les catégories du méga-menu en cours (7 annonces encore à lire sur Temu, nouveau Chrome debug [::1]:9270), puzzle Temu à résoudre par Raji à chaque blocage."
+etape_suivante: "Build v1 fait (nuit du 12-13/11) : thème maquette publié, méga-menu, 58 collections, 36 produits DRAFT avec carrousel + fiche SEO (17 ajoutés dans la nuit du 13 au 14/11, dont 6 pliants et 4 extérieurs ; 11 fiches de plus écrites, carrousels en attente de Codex). SEO de l'accueil en ligne le 13/11 (SEO — Accueil.md) ; prochaine étape : SEO des 58 collections. Reste : bloquants de « Build — reste manuel » (photos provisoires, cartes inventées de l'accueil, prix réels, provenance de l'avis), sourcing de toutes les catégories du méga-menu en cours (lot de 8 annonces en cours sur Temu, Chrome debug 127.0.0.1:9271), puzzle Temu à résoudre par Raji à chaque blocage."
 store_url: "nkzpcw-1y.myshopify.com"
 live_depuis: ""
 conv_pct: ""
@@ -68,4 +68,5 @@ tags: [ecom, niche]
   - **Écartés** pour cotes contradictoires ou doublon de forme : 5 fiches Temu (raisons dans le registre `.superpowers/sdd/2026-11-12-tabouret-build-nuit/progress.md`).
   - 2026-11-13 après-midi — **13 produits DRAFT** : + velours gris matelassé, velours noir matelassé (Temu 601100684549472), velours crème tressé doré (Temu 601103039285958). Sourcing de toutes les catégories du méga-menu lancé (ordre de Raji), bloqué par la vérification Temu sur les fiches produits.
   - 2026-11-13 fin d'après-midi — **19 produits DRAFT** : + industriel noir et bois 71 cm, industriel carré lot de 4, selle bois à l'unité, rotin naturel 66 cm, pliant noir 80 cm, scandinave bois et simili blanc 65 cm (Temu 601099677866368). Sourcing repris sur un nouveau Chrome debug.
+  - 2026-11-14 nuit — **36 produits DRAFT** : + 17 (velours noir accoudoirs, 2 transparents, scandinave coque blanche, chenille terracotta par 4, bleu canard, cannage, osier tressé lin, acacia, plastique ajouré, empilable par 4, simili rouge, velours bordeaux, 3 pliants, extérieur résine tressée à l'unité). 11 fiches écrites en attente de carrousel. Détail et points à vérifier : `📜 Journal sessions.md`, entrée du 14/11.
   - **Ce qui bloque le retrait du mot de passe** : `Build — reste manuel.md`. **Temu en captcha** depuis 04h30 environ : à résoudre à la main dans le Chrome du port 9251.
