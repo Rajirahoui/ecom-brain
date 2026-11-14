@@ -1,12 +1,30 @@
 ---
 type: journal
 title: Journal sessions
-updated: 2026-11-13
+updated: 2026-11-14
 ---
 
 # 📜 Journal sessions
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
+
+## [2026-11-14] — le-sac-chat : article « Air Caraïbes et animaux », Instagram reporté (quota Codex), correction bloquée (après-midi, robot)
+
+- **Tâches confiées** : article, instagram, correction, ouvertes par le robot à 16h02 en arrière-plan (`screen robot-claude`). Pinterest était déjà publié à 12h42 par la session de 12h24, qui s'est arrêtée avant l'article. Lien payant non confié : solde e-Referer de 15 € relevé le 13-11.
+- **Article** : « Air Caraïbes et animaux : le sac de transport du chat » (`/blogs/actualites/air-caraibes-animaux-sac-de-transport-chat`, id 624476291412), publié à 16h13.
+  - Mot-clé : la file §6 est vide et Search Console est hors ligne. Source Ubersuggest FR : `air caraïbes animaux` 140/mois SD 18, `french bee animaux` 90, `corsair animaux` 70.
+  - Anti-cannibalisation sur 161 articles : les trois compagnies n'apparaissent dans aucun article.
+  - Règles relevées le 14-11 sur les pages officielles d'Air Caraïbes, de Corsair et de French bee. Le tarif de French bee n'est affiché qu'en USD : l'article ne le chiffre pas.
+  - Limite produit dite dans l'article : aucun de nos sacs ne fait les 20 cm de haut demandés par Air Caraïbes et French bee. Deux de nos sacs passent les 115 cm cumulés de Corsair.
+  - Vitrine : le sac cabine extensible (hero) et le sac avion ventilé bleu.
+  - QC 5/5 et verif-blog 18/18, hero servi juste après le titre. **Pas d'indexation** : Search Console est déconnectée sur 9444.
+- **Écart fiche/photo** : la fiche du sac cabine extensible donne 40 x 25 x 25 cm, sa photo de cotes 40 x 20 x 25 cm.
+- **Instagram « l'opération commando »** : famille reveil-et-nuit, r/chats 1po21tw, chatte tricolore, avec le sac robuste gris du catalogue.
+  - Image 1 faite. Le premier appel Codex s'est figé 35 min sans erreur ; il a été tué puis relancé, et l'image est sortie en 75 s. Un faux lettrage sur un gant a été effacé à la main.
+  - Image 2 refusée par Codex : « usage limit … try again at 7:37 PM ». Publication reportée, témoin non posé.
+  - Reprise complète dans `~/.claude/lesacchat/social/2026-11-14-instagram/REPRISE.txt`.
+- **Correction** : le seul élément est `scan-gsc`, impossible sans Search Console. Témoin écrit (0 élément, BLOQUÉ). Une note de la file liste 7 indexations dues.
+- **Prochaine étape (Raji)** : reconnecter chatsacofficiel@ dans le Chrome du robot (9444, `chrome_invisible.sh --visible`) ; recharger e-Referer (novembre 0/5, 26 jours sans lien).
 
 ## [2026-11-14] — Tabouret de bar : 74 copies de fiches par collection, en ligne (fin d'après-midi, PC Windows)
 
