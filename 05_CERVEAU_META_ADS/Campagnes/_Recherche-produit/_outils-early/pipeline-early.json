@@ -74589,9 +74589,21 @@
   },
   "priorite": "coachs",
   "rang": 35,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T15:37:09+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 584,
+   "lues": 92,
+   "plus_ancienne": "2026-10-05",
+   "plus_1_mois": 19,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T17:12+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=arovenia.shop"
+  },
+  "note_meta": "complément (nattokinase « circulation ») vendu par listicles ED / tension : allégations santé"
  },
  {
   "domaine": "scandicheat.com",
@@ -74661,9 +74673,21 @@
   },
   "priorite": "coachs",
   "rang": 37,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T15:37:09+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 560,
+   "lues": 70,
+   "plus_ancienne": "2026-10-29",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T17:12+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=catrachoexpresstienda.com"
+  },
+  "note_meta": "généraliste santé (anti-ronflement, stylo anti-verrues…)"
  },
  {
   "domaine": "zavrlyvip.com",
@@ -74690,9 +74714,21 @@
   },
   "priorite": "coachs",
   "rang": 38,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T15:37:09+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": null,
+   "lues": 0,
+   "plus_ancienne": null,
+   "plus_1_mois": null,
+   "plus_3_mois": null,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T17:12+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=zavrlyvip.com"
+  },
+  "note_meta": "contrefaçon de marque tierce (CAT) — refus §2"
  },
  {
   "domaine": "trybiora.com",
@@ -74724,9 +74760,21 @@
   },
   "priorite": "coachs",
   "rang": 39,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T15:37:09+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 613,
+   "lues": 52,
+   "plus_ancienne": "2026-10-27",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T17:12+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=trybiora.com"
+  },
+  "note_meta": "gouttes « gut complex » (complément santé), toutes depuis le 27/10"
  },
  {
   "domaine": "getlemuvia.com",
@@ -74755,9 +74803,21 @@
   },
   "priorite": "coachs",
   "rang": 40,
-  "statut": "a-valider",
+  "statut": "en-validation",
   "ajoute_le": "2026-11-14T15:37:09+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 667,
+   "lues": 85,
+   "plus_ancienne": "2026-09-30",
+   "plus_1_mois": 27,
+   "plus_3_mois": 0,
+   "liens": "40× pages/panza-despues-del-parto | 33× calzon-moldeador-cintura-alta",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T17:12+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=getlemuvia.com"
+  },
+  "note_meta": "culotte gainante taille haute post-partum (MX) : 667 actives, 1re 30/09, 27/85 de plus d un mois → vérifier « calzón moldeador » avant J-90"
  },
  {
   "domaine": "goldenletters.blog",
@@ -74780,9 +74840,22 @@
   },
   "priorite": "coachs",
   "rang": 41,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T15:37:09+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "lues": 0,
+   "plus_ancienne": null,
+   "plus_1_mois": null,
+   "plus_3_mois": null,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T17:12+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=goldenletters.blog"
+  },
+  "revoir_le": "2026-11-21",
+  "note_meta": "0 pub active"
  },
  {
   "domaine": "shop.naked-underwear.com",
@@ -87255,6 +87328,632 @@
   "rang": 455,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:08:37+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "duevelle.com",
+  "produit": "Plaid personalizzato con il suo nome",
+  "fiche": "https://duevelle.com/products/plaid-con-il-suo-nome",
+  "prix": 39.99,
+  "devise": "EUR",
+  "niche": "Gifts & Events",
+  "passe": "C14 resserrer niche Cadeaux & Événements × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h12) p1",
+  "tt": {
+   "ads": 223,
+   "fiches": 3,
+   "creation": "2026-10-16",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    9,
+    57,
+    180
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 460,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:12:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "bajkazemna.pl",
+  "produit": "Święto Tęczy w Dolinie Jednorożców",
+  "fiche": "https://bajkazemna.pl/products/ksiazka-jednorozce",
+  "prix": 149.99,
+  "devise": "PLN",
+  "niche": "Gifts & Events",
+  "passe": "C14 resserrer niche Cadeaux & Événements × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h12) p1",
+  "tt": {
+   "ads": 220,
+   "fiches": 14,
+   "creation": "2026-10-11",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    81,
+    141,
+    200
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 461,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:12:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "shineandlovejewelry.com",
+  "produit": "Para mi Esposa – Collar de Corazón Personalizable con Piedra de Nacimiento",
+  "fiche": "https://shineandlovejewelry.com/products/collar-de-corazon-con-piedra-de-nacimiento",
+  "prix": 590,
+  "devise": "MXN",
+  "niche": "Gifts & Events",
+  "passe": "C14 resserrer niche Cadeaux & Événements × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h12) p1",
+  "tt": {
+   "ads": 186,
+   "fiches": 38,
+   "creation": "2026-09-10",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    34,
+    121,
+    138,
+    167
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 462,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:12:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kalmerisuk.com",
+  "produit": "Marguerite Joggers – 100% Cotton Corduroy",
+  "fiche": "https://kalmerisuk.com/products/marguerite-joggers-cotton-corduroy",
+  "prix": 34.99,
+  "devise": "GBP",
+  "niche": "Gifts & Events",
+  "passe": "C14 resserrer niche Cadeaux & Événements × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h12) p1",
+  "tt": {
+   "ads": 186,
+   "fiches": 29,
+   "creation": "2026-10-05",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    122,
+    46,
+    61,
+    51,
+    158
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 463,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:12:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "littlepremiere.com",
+  "produit": "Little Premiere movie",
+  "fiche": "https://littlepremiere.com/products/little-premiere-movie",
+  "prix": 24.99,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C14 resserrer niche Cadeaux & Événements × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h12) p1",
+  "tt": {
+   "ads": 185,
+   "fiches": 4,
+   "creation": "2026-08-28",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    26,
+    155,
+    188
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 464,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:12:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "frankspoken.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Gifts & Events",
+  "passe": "C14 resserrer niche Cadeaux & Événements × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h12) p1",
+  "tt": {
+   "ads": 182,
+   "fiches": null,
+   "creation": "2026-10-13",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    437,
+    141
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 465,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:12:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "covevly.com",
+  "produit": "Shipping Protection",
+  "fiche": "https://covevly.com/products/priority-processing",
+  "prix": 3.9,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C14 resserrer niche Cadeaux & Événements × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h12) p1",
+  "tt": {
+   "ads": 180,
+   "fiches": 440,
+   "creation": "2026-09-04",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    17,
+    15,
+    35,
+    65,
+    57,
+    71,
+    125,
+    131,
+    136,
+    152
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 466,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:12:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "getonemorephoto.com",
+  "produit": "Custom Portrait",
+  "fiche": "https://getonemorephoto.com/products/memorial-portrait",
+  "prix": 19.95,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C14 resserrer niche Cadeaux & Événements × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h12) p1",
+  "tt": {
+   "ads": 179,
+   "fiches": 9,
+   "creation": "2026-09-30",
+   "w1": "2026-11-02",
+   "visites": 19211,
+   "courbe": [
+    168,
+    176
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 467,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:12:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ruegerrose.com",
+  "produit": "Sena Herringbone Chain",
+  "fiche": "https://ruegerrose.com/products/sena-herringbone-chain-gold",
+  "prix": 539,
+  "devise": "SEK",
+  "niche": "Gifts & Events",
+  "passe": "C14 resserrer niche Cadeaux & Événements × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h12) p1",
+  "tt": {
+   "ads": 161,
+   "fiches": 107,
+   "creation": "2026-10-05",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    10,
+    73,
+    134,
+    115
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 468,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:12:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "gearbaze.com",
+  "produit": "1940–2026 Memorial Coin Commemorative Coin",
+  "fiche": "https://gearbaze.com/products/commemorative-coin-dl21301026",
+  "prix": 19.99,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C14 resserrer niche Cadeaux & Événements × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h12) p1",
+  "tt": {
+   "ads": 157,
+   "fiches": 503,
+   "creation": "2026-09-12",
+   "w1": "2026-09-14",
+   "visites": 318,
+   "courbe": [
+    76,
+    91,
+    196,
+    242,
+    134,
+    50,
+    100,
+    37,
+    115
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 469,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:12:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ristal.nl",
+  "produit": "Voetballer | Persoonlijke LED-Spiegel",
+  "fiche": "https://ristal.nl/products/voetballer-spiegel",
+  "prix": 49,
+  "devise": "EUR",
+  "niche": "Gifts & Events",
+  "passe": "C14 resserrer niche Cadeaux & Événements × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h12) p1",
+  "tt": {
+   "ads": 155,
+   "fiches": 23,
+   "creation": "2026-08-23",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    6,
+    11,
+    21,
+    97,
+    136,
+    155
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 470,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:12:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ilzeunelza.com",
+  "produit": "Pērļu un serpentina detaļām rotāts kaklarota",
+  "fiche": "https://ilzeunelza.com/products/perlenohrringe-und-serpentinenformige-details",
+  "prix": 29.95,
+  "devise": "EUR",
+  "niche": "Gifts & Events",
+  "passe": "C14 resserrer niche Cadeaux & Événements × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h12) p1",
+  "tt": {
+   "ads": 147,
+   "fiches": 4542,
+   "creation": "2026-09-12",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    23,
+    15,
+    71,
+    115,
+    90,
+    102,
+    145
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 471,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:12:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "astridochelsa.com",
+  "produit": "Mystisk gåva",
+  "fiche": "https://astridochelsa.com/products/mystisk-gava",
+  "prix": 379,
+  "devise": "SEK",
+  "niche": "Gifts & Events",
+  "passe": "C14 resserrer niche Cadeaux & Événements × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h12) p1",
+  "tt": {
+   "ads": 144,
+   "fiches": 4300,
+   "creation": "2026-10-11",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    53,
+    107,
+    124,
+    114,
+    131
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 472,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:12:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ingridogsofie.com",
+  "produit": "Elegant Havfrue Sett",
+  "fiche": "https://ingridogsofie.com/products/elegant-havfrue-sett-3",
+  "prix": 349,
+  "devise": "NOK",
+  "niche": "Gifts & Events",
+  "passe": "C14 resserrer niche Cadeaux & Événements × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h12) p1",
+  "tt": {
+   "ads": 140,
+   "fiches": 4300,
+   "creation": "2026-10-11",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    21,
+    71,
+    201,
+    164,
+    129
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 473,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:12:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "melanu.se",
+  "produit": "Personlig canvastavla - Husdjur i månskenet",
+  "fiche": "https://melanu.se/products/personlig-canvastavla-husdjur-i-manskenet",
+  "prix": 334.95,
+  "devise": "SEK",
+  "niche": "Gifts & Events",
+  "passe": "C14 resserrer niche Cadeaux & Événements × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h12) p1",
+  "tt": {
+   "ads": 135,
+   "fiches": 190,
+   "creation": "2026-09-27",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    176,
+    133
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 474,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:12:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ristal.co.uk",
+  "produit": "Soccer Player | Personal LED Mirror",
+  "fiche": "https://ristal.co.uk/products/player-mirror",
+  "prix": 39,
+  "devise": "GBP",
+  "niche": "Gifts & Events",
+  "passe": "C14 resserrer niche Cadeaux & Événements × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h12) p1",
+  "tt": {
+   "ads": 134,
+   "fiches": 21,
+   "creation": "2026-08-23",
+   "w1": "2026-09-07",
+   "visites": 2782,
+   "courbe": [
+    11,
+    18,
+    29,
+    61,
+    63,
+    67,
+    75,
+    98,
+    109,
+    96
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 475,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:12:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "songletters.com",
+  "produit": "Your original song",
+  "fiche": "https://songletters.com/products/songsmitten-sang",
+  "prix": 199,
+  "devise": "DKK",
+  "niche": "Gifts & Events",
+  "passe": "C14 resserrer niche Cadeaux & Événements × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h12) p1",
+  "tt": {
+   "ads": 132,
+   "fiches": 39,
+   "creation": "2026-09-18",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    0,
+    4,
+    79
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 476,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:12:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "rimosi.co",
+  "produit": "The Gift She Will Never Forget",
+  "fiche": "https://rimosi.co/products/pearl-oyster-necklace-gift",
+  "prix": 69.95,
+  "devise": "EUR",
+  "niche": "Gifts & Events",
+  "passe": "C14 resserrer niche Cadeaux & Événements × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h12) p1",
+  "tt": {
+   "ads": 132,
+   "fiches": 1,
+   "creation": "2026-09-18",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    8,
+    34,
+    29,
+    31,
+    33,
+    29,
+    59,
+    124
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 477,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:12:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "flovewer.com",
+  "produit": "Handmade Flowerpress",
+  "fiche": "https://flovewer.com/products/creative-metal-handmade-plant-flower-mini-flower-press",
+  "prix": 49,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C14 resserrer niche Cadeaux & Événements × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h12) p1",
+  "tt": {
+   "ads": 126,
+   "fiches": 3,
+   "creation": "2026-09-15",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    20,
+    28,
+    46,
+    58,
+    103,
+    162,
+    93,
+    137,
+    135
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 478,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:12:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "alasjoy.com",
+  "produit": "Vintage Lighted Cat Christmas Tree Topper",
+  "fiche": "https://alasjoy.com/products/vintage-lighted-cat-christmas-tree-topper",
+  "prix": 32.99,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C14 resserrer niche Cadeaux & Événements × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h12) p1",
+  "tt": {
+   "ads": 123,
+   "fiches": 245,
+   "creation": "2026-10-21",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    25,
+    70
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 479,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:12:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "laplandstore.com",
+  "produit": "Small Folk - Lapland Pyjamas",
+  "fiche": "https://laplandstore.com/products/pj-small-folk",
+  "prix": 65,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C14 resserrer niche Cadeaux & Événements × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h12) p1",
+  "tt": {
+   "ads": 121,
+   "fiches": 112,
+   "creation": "2026-09-18",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    26,
+    39,
+    77,
+    146,
+    152,
+    126
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 480,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:12:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "momentsingold.com",
+  "produit": "Custom Pet Name Ring",
+  "fiche": "https://momentsingold.com/products/pet-ring",
+  "prix": 37,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C14 resserrer niche Cadeaux & Événements × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h12) p1",
+  "tt": {
+   "ads": 121,
+   "fiches": 48,
+   "creation": "2026-08-16",
+   "w1": "2026-08-24",
+   "visites": 0,
+   "courbe": [
+    25,
+    88,
+    92,
+    103,
+    114,
+    116,
+    116,
+    116,
+    112,
+    116,
+    119,
+    121
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 481,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:12:56+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
