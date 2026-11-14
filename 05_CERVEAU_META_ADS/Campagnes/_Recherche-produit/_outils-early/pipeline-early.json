@@ -76455,9 +76455,21 @@
   },
   "priorite": "coachs",
   "rang": 79,
-  "statut": "a-valider",
+  "statut": "en-validation",
   "ajoute_le": "2026-11-14T15:40:55+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 438,
+   "lues": 49,
+   "plus_ancienne": "2026-10-06",
+   "plus_1_mois": 9,
+   "plus_3_mois": 0,
+   "liens": "49× solea-body-oil",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T18:56+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=solea-oil.com"
+  },
+  "note_meta": "huile corps Soléa : 438 actives, 1re 06/10, 9/49 de plus d un mois, vers la fiche ; inactives = surtout d autres domaines (soleasteps.com « stick cicatrices Soléa » depuis 09/2025) → vérifier si c est la même marque"
  },
  {
   "domaine": "taskpixel.com",
@@ -76479,9 +76491,21 @@
   },
   "priorite": "coachs",
   "rang": 80,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T15:40:55+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 432,
+   "lues": 80,
+   "plus_ancienne": "2026-11-10",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T18:52+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=taskpixel.com"
+  },
+  "note_meta": "généraliste à funnels, pubs éparpillées, depuis le 10/11"
  },
  {
   "domaine": "ankole.pl",
@@ -76514,9 +76538,21 @@
   },
   "priorite": "coachs",
   "rang": 81,
-  "statut": "a-valider",
+  "statut": "valide",
   "ajoute_le": "2026-11-14T15:40:55+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 427,
+   "lues": 94,
+   "plus_ancienne": "2026-08-30",
+   "plus_1_mois": 81,
+   "plus_3_mois": 0,
+   "liens": "90× zejdz-po-schodach-przodem-juz-przy-pierwszym-kroku",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T18:56+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=ankole.pl"
+  },
+  "note_meta": "✅ VALIDÉ 14/11 18h53 (boutique) : 427 actives, 126 inactives (≤ 3×), 1re pub active 30/08, 81/94 de plus d un mois, 0 active de plus de 3 mois (1 inactive isolée de mars), vers la fiche (PL)."
  },
  {
   "domaine": "quiescalm.com",
@@ -76539,9 +76575,21 @@
   },
   "priorite": "coachs",
   "rang": 82,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T15:40:55+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 398,
+   "lues": 100,
+   "plus_ancienne": "2026-11-05",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T18:52+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=quiescalm.com"
+  },
+  "note_meta": "généraliste (jeu de tir par projection, gourdes, montres…), depuis le 05/11"
  },
  {
   "domaine": "ninonand.com",
@@ -76569,9 +76617,21 @@
   },
   "priorite": "coachs",
   "rang": 83,
-  "statut": "a-valider",
+  "statut": "valide",
   "ajoute_le": "2026-11-14T15:40:55+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 403,
+   "lues": 90,
+   "plus_ancienne": "2026-10-05",
+   "plus_1_mois": 18,
+   "plus_3_mois": 0,
+   "liens": "magic-sculpt-2-0-collant-premium-4-in-1 | legging-modellante | canotta-modellante",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T18:56+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=ninonand.com"
+  },
+  "note_meta": "✅ VALIDÉ 14/11 18h53 (boutique) : 403 actives, 200 inactives (≤ 3×), 1re pub active 05/10, 18/90 de plus d un mois, vers les fiches. Collant gainant « Magic Sculpt » 4 en 1 (IT). ⚠️ 2 pubs inactives isolées de février 2026 (bas de compression)."
  },
  {
   "domaine": "princemaillots.com",
@@ -76604,9 +76664,21 @@
   },
   "priorite": "coachs",
   "rang": 84,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T15:40:55+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": null,
+   "lues": 0,
+   "plus_ancienne": null,
+   "plus_1_mois": null,
+   "plus_3_mois": null,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T18:52+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=princemaillots.com"
+  },
+  "note_meta": "contrefaçon (maillots de l équipe de France) — refus §2"
  },
  {
   "domaine": "glowdermargentina.online",
@@ -95681,6 +95753,1199 @@
   "rang": 726,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T18:46:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "fellfreundwelt.com",
+  "produit": "Fellfreund No-Pull Harness",
+  "fiche": "https://fellfreundwelt.com/products/anti-zieh-geschirr",
+  "prix": 59.99,
+  "devise": "USD",
+  "niche": "Pet Supplies",
+  "passe": "C26 resserrer Animaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h51) p1",
+  "tt": {
+   "ads": 10,
+   "fiches": 16,
+   "creation": "2026-10-08",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    27,
+    28,
+    21,
+    18,
+    14
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 727,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:52:58+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nuvoracoloficial.myshopify.com",
+  "produit": "BANDA ELASTICA | CON PEDALES",
+  "fiche": "https://nuvoracoloficial.myshopify.com/products/banda-resistencia-con-pedal",
+  "prix": 74900,
+  "devise": "COP",
+  "niche": "Pet Supplies",
+  "passe": "C26 resserrer Animaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h51) p1",
+  "tt": {
+   "ads": 12,
+   "fiches": 3,
+   "creation": "2026-09-28",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    7,
+    5,
+    11,
+    15,
+    14,
+    9
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 728,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:52:58+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "thepawshealth.com",
+  "produit": "Colostrum Chews for Dogs (60 Soft Chews)",
+  "fiche": "https://thepawshealth.com/products/colostrum-chews-for-dogs",
+  "prix": 56.16,
+  "devise": "USD",
+  "niche": "Pet Supplies",
+  "passe": "C26 resserrer Animaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h51) p1",
+  "tt": {
+   "ads": 22,
+   "fiches": 1,
+   "creation": "2026-10-04",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    4,
+    11,
+    24
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 729,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:52:58+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "zeniipaws.com",
+  "produit": "Diffuseur Apaisant ZeniiPaws pour Chien",
+  "fiche": "https://zeniipaws.com/products/diffuseur-apaisant-chien",
+  "prix": 39.9,
+  "devise": "EUR",
+  "niche": "Pet Supplies",
+  "passe": "C26 resserrer Animaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h51) p1",
+  "tt": {
+   "ads": 11,
+   "fiches": 2,
+   "creation": "2026-09-28",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    8,
+    11,
+    1,
+    0,
+    4,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 730,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:52:58+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "alivapets.com",
+  "produit": "Nutrimera",
+  "fiche": "https://alivapets.com/products/nutrimera",
+  "prix": 39,
+  "devise": "USD",
+  "niche": "Pet Supplies",
+  "passe": "C26 resserrer Animaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h51) p1",
+  "tt": {
+   "ads": 10,
+   "fiches": 1,
+   "creation": "2026-08-19",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    3,
+    8,
+    16,
+    14,
+    6,
+    5,
+    6,
+    9
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 731,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:52:58+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "petoddie.com",
+  "produit": "Toallitas dentales naturales para mascotas",
+  "fiche": "https://petoddie.com/products/toallitas",
+  "prix": 599,
+  "devise": "MXN",
+  "niche": "Pet Supplies",
+  "passe": "C26 resserrer Animaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h51) p1",
+  "tt": {
+   "ads": 11,
+   "fiches": 4,
+   "creation": "2026-09-20",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    2,
+    2
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 732,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:52:58+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "trydog.org",
+  "produit": "Try DOG | Gotas para Picazón, Patitas y Oídos – 60 ml",
+  "fiche": "https://trydog.org/products/try-dog-gotas-picazon-patitas-oidos",
+  "prix": 28990,
+  "devise": "CLP",
+  "niche": "Pet Supplies",
+  "passe": "C26 resserrer Animaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h51) p1",
+  "tt": {
+   "ads": 23,
+   "fiches": 2,
+   "creation": "2026-10-20",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    13,
+    17,
+    20
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 733,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:52:58+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "veynalabs.com",
+  "produit": "Liquid Taurine For Cats",
+  "fiche": "https://veynalabs.com/products/tudca-1500mg-liver-bile-flow-support",
+  "prix": 22,
+  "devise": "USD",
+  "niche": "Pet Supplies",
+  "passe": "C26 resserrer Animaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h51) p1",
+  "tt": {
+   "ads": 16,
+   "fiches": 2,
+   "creation": "2026-10-13",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    20,
+    2,
+    14,
+    21,
+    28
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 734,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:52:58+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "littlewildco.com.au",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "AUD",
+  "niche": "Pet Supplies",
+  "passe": "C26 resserrer Animaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h51) p1",
+  "tt": {
+   "ads": 26,
+   "fiches": 8,
+   "creation": "2026-10-07",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    15,
+    15,
+    23
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 735,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:52:58+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "rufipets.myshopify.com",
+  "produit": "Taurina para perros RufiPets",
+  "fiche": "https://rufipets.myshopify.com/products/taurina-para-perros-rufipets",
+  "prix": 89700,
+  "devise": "COP",
+  "niche": "Pet Supplies",
+  "passe": "C26 resserrer Animaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h51) p1",
+  "tt": {
+   "ads": 10,
+   "fiches": 1,
+   "creation": "2026-10-01",
+   "w1": "2026-10-12",
+   "visites": 318,
+   "courbe": [
+    8,
+    15,
+    17,
+    8,
+    8
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 736,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:52:58+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "try-luxurypet.com",
+  "produit": "LuxBad",
+  "fiche": "https://try-luxurypet.com/products/luxbad",
+  "prix": 49.99,
+  "devise": "EUR",
+  "niche": "Pet Supplies",
+  "passe": "C26 resserrer Animaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h51) p1",
+  "tt": {
+   "ads": 11,
+   "fiches": 1,
+   "creation": "2026-10-21",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    11,
+    11,
+    11,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 737,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:52:58+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "odorsy.com",
+  "produit": "Edible Solid Perfume · Smell Good, Taste Better",
+  "fiche": "https://odorsy.com/products/solid-fragrance",
+  "prix": 29.95,
+  "devise": "CAD",
+  "niche": "Pet Supplies",
+  "passe": "C26 resserrer Animaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h51) p1",
+  "tt": {
+   "ads": 18,
+   "fiches": 15,
+   "creation": "2026-09-09",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    10,
+    0,
+    3,
+    9,
+    0,
+    1,
+    9,
+    20,
+    21,
+    21
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 738,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:52:58+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "dogpocket.shop",
+  "produit": "DogPocket Sherpa Carrier Hoodie",
+  "fiche": "https://dogpocket.shop/products/dogpocket-sherpa-carrier-hoodie-1",
+  "prix": 69,
+  "devise": "EUR",
+  "niche": "Pet Supplies",
+  "passe": "C26 resserrer Animaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h51) p1",
+  "tt": {
+   "ads": 12,
+   "fiches": 9,
+   "creation": "2026-10-06",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    3,
+    4,
+    9,
+    9,
+    10,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 739,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:52:58+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "pawdorly.com",
+  "produit": "PawGlide Pro™ - Painless Paw Care in Seconds",
+  "fiche": "https://pawdorly.com/products/pawglide",
+  "prix": 39.95,
+  "devise": "CAD",
+  "niche": "Pet Supplies",
+  "passe": "C26 resserrer Animaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h51) p1",
+  "tt": {
+   "ads": 15,
+   "fiches": 2,
+   "creation": "2026-10-14",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    6,
+    6,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 740,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:52:58+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "pawdusk.com",
+  "produit": "Ridgeline Puffer Coat",
+  "fiche": "https://pawdusk.com/products/ridgeline-puffer-coat",
+  "prix": 69.99,
+  "devise": "CAD",
+  "niche": "Pet Supplies",
+  "passe": "C26 resserrer Animaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h51) p1",
+  "tt": {
+   "ads": 19,
+   "fiches": 19,
+   "creation": "2026-10-01",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    8,
+    12,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 741,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:52:58+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "cicavilagshop.hu",
+  "produit": "Cicavilág Ösztönkosár | Kézzel font macskakosár lakásban élő cicáknak",
+  "fiche": "https://cicavilagshop.hu/products/cicavilag-osztonkosar-kezzel-font-macskakosar-lakasban-elo-cicaknak",
+  "prix": 19990,
+  "devise": "HUF",
+  "niche": "Pet Supplies",
+  "passe": "C26 resserrer Animaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h51) p1",
+  "tt": {
+   "ads": 25,
+   "fiches": 1,
+   "creation": "2026-10-03",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    3,
+    0,
+    0,
+    4,
+    21,
+    23
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 742,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:52:58+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "bestdealshop.eu",
+  "produit": "TermoSlim – Plasturi Cu Căldură Pentru Dureri De Oase Și Siluetă Mai Suplă",
+  "fiche": "https://bestdealshop.eu/products/termoslim",
+  "prix": 59.99,
+  "devise": "RON",
+  "niche": "Pet Supplies",
+  "passe": "C26 resserrer Animaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h51) p1",
+  "tt": {
+   "ads": 12,
+   "fiches": 19,
+   "creation": "2026-09-15",
+   "w1": "2026-09-21",
+   "visites": 228,
+   "courbe": [
+    15,
+    9,
+    3,
+    5,
+    9,
+    11,
+    11,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 743,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:52:58+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "puppermiles.com",
+  "produit": "PupperMiles - Car Seat Travel Essentials",
+  "fiche": "https://puppermiles.com/products/puppermiles-the-complete-kit",
+  "prix": 169.99,
+  "devise": "AUD",
+  "niche": "Pet Supplies",
+  "passe": "C26 resserrer Animaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h51) p1",
+  "tt": {
+   "ads": 20,
+   "fiches": 2,
+   "creation": "2026-10-15",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    28,
+    18,
+    12,
+    17
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 744,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:52:58+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tailsandcoshop.com",
+  "produit": "TAPIS AUTO-CHAUFFANT POUR CHAT — Chaleur naturelle, sans électricité, parfait pour l'hiver",
+  "fiche": "https://tailsandcoshop.com/products/tapis-auto-chauffant-pour-chat",
+  "prix": 39.98,
+  "devise": "EUR",
+  "niche": "Pet Supplies",
+  "passe": "C26 resserrer Animaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h51) p1",
+  "tt": {
+   "ads": 29,
+   "fiches": 8,
+   "creation": "2026-10-15",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    15,
+    22,
+    29
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 745,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:52:58+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "plevvo.com",
+  "produit": "Plevvo  — Gomitas de deseo Íntimo",
+  "fiche": "https://plevvo.com/products/gomitas-plevvo",
+  "prix": 499,
+  "devise": "MXN",
+  "niche": "Pet Supplies",
+  "passe": "C26 resserrer Animaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h51) p1",
+  "tt": {
+   "ads": 27,
+   "fiches": 1,
+   "creation": "2026-09-10",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    5,
+    0,
+    0,
+    0,
+    0,
+    1,
+    8,
+    13,
+    19,
+    23
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 746,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:52:58+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "merdello.com",
+  "produit": "The Dog Mom's Ear Bible",
+  "fiche": "https://merdello.com/products/free-gift-dog-moms-ear-bible",
+  "prix": 0,
+  "devise": "USD",
+  "niche": "Pet Supplies",
+  "passe": "C26 resserrer Animaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h51) p1",
+  "tt": {
+   "ads": 12,
+   "fiches": 4,
+   "creation": "2026-08-25",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    4,
+    0,
+    0,
+    0,
+    0,
+    3,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 747,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:52:58+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "wagbiome.com",
+  "produit": "Probiotic Chews For Dogs",
+  "fiche": "https://wagbiome.com/products/probiotic-chews-for-dogs",
+  "prix": 49.99,
+  "devise": "USD",
+  "niche": "Pet Supplies",
+  "passe": "C26 resserrer Animaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h51) p1",
+  "tt": {
+   "ads": 10,
+   "fiches": 2,
+   "creation": "2026-09-23",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    8,
+    9
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 748,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:52:58+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "vittostore.co",
+  "produit": "Eliminador de Olores para Mascotas 250 ml",
+  "fiche": "https://vittostore.co/products/eliminador-de-olores-para-mascotas-250-ml",
+  "prix": 44900,
+  "devise": "COP",
+  "niche": "Pet Supplies",
+  "passe": "C26 resserrer Animaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h51) p1",
+  "tt": {
+   "ads": 14,
+   "fiches": 4,
+   "creation": "2026-09-10",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    1,
+    1,
+    1,
+    1,
+    4,
+    9,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 749,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:52:58+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kelvoraa.com",
+  "produit": "Turn Playtime Into Language Time",
+  "fiche": "https://kelvoraa.com/products/turn-playtime-into-language-time",
+  "prix": 34.99,
+  "devise": "USD",
+  "niche": "Pet Supplies",
+  "passe": "C26 resserrer Animaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h51) p1",
+  "tt": {
+   "ads": 10,
+   "fiches": 4,
+   "creation": "2026-09-14",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    4,
+    6,
+    9
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 750,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:52:58+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "prettypetstr.com",
+  "produit": "PrettyPets™ Buharlı Kedi & Köpek Tarağı — USB Şarjlı, Silikon Masaj Başlıklı, Tüy Dökülme Önleyici",
+  "fiche": "https://prettypetstr.com/products/prettypets%E2%84%A2-buharli-kedi-kopek-taragi-usb-sarjli-silikon-masaj-baslikli-tuy-dokulme-onleyici",
+  "prix": 1099,
+  "devise": "TRY",
+  "niche": "Pet Supplies",
+  "passe": "C26 resserrer Animaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h51) p1",
+  "tt": {
+   "ads": 19,
+   "fiches": 4,
+   "creation": "2026-08-26",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    6,
+    10,
+    14,
+    23,
+    38,
+    34,
+    25,
+    28,
+    31,
+    26,
+    19
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 751,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:52:58+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "raizclean.com",
+  "produit": "Collar Localizador GPS para Mascotas (Perros y Gatos)",
+  "fiche": "https://raizclean.com/products/pet-gps-tracker-collar",
+  "prix": 26.99,
+  "devise": "EUR",
+  "niche": "Pet Supplies",
+  "passe": "C26 resserrer Animaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h51) p1",
+  "tt": {
+   "ads": 15,
+   "fiches": 4,
+   "creation": "2026-10-09",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    11,
+    9,
+    9,
+    13
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 752,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:52:58+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "puntosimple.cl",
+  "produit": "Colágeno Neocell – Belleza en tu Café",
+  "fiche": "https://puntosimple.cl/products/neocell-colageno",
+  "prix": 25990,
+  "devise": "CLP",
+  "niche": "Pet Supplies",
+  "passe": "C26 resserrer Animaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h51) p1",
+  "tt": {
+   "ads": 16,
+   "fiches": 50,
+   "creation": "2026-09-24",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    26,
+    34,
+    37,
+    18,
+    15
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 753,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:52:58+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "pawhuggo.com",
+  "produit": "PawHuggo™ Pet Carrier Hoodie",
+  "fiche": "https://pawhuggo.com/products/pawhuggo-pet-carrier-hoodie",
+  "prix": 44.9,
+  "devise": "GBP",
+  "niche": "Pet Supplies",
+  "passe": "C26 resserrer Animaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h51) p1",
+  "tt": {
+   "ads": 16,
+   "fiches": 1,
+   "creation": "2026-10-08",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    5,
+    7,
+    12,
+    7,
+    10,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 754,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:52:58+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "felluva.de",
+  "produit": "Felluva Beruhigungs-Diffusor für Hunde",
+  "fiche": "https://felluva.de/products/furriyo",
+  "prix": 49.9,
+  "devise": "EUR",
+  "niche": "Pet Supplies",
+  "passe": "C26 resserrer Animaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h51) p1",
+  "tt": {
+   "ads": 23,
+   "fiches": 5,
+   "creation": "2026-09-17",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    12,
+    6,
+    13,
+    9,
+    6,
+    0,
+    10,
+    17
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 755,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:52:58+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ruvanopet.com",
+  "produit": "RoadBed™ Hard-Bottom Dog Car Seat Cover",
+  "fiche": "https://ruvanopet.com/products/roadbed-hard-bottom-car-seat-extender",
+  "prix": 104.95,
+  "devise": "AUD",
+  "niche": "Pet Supplies",
+  "passe": "C26 resserrer Animaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h51) p1",
+  "tt": {
+   "ads": 10,
+   "fiches": 21,
+   "creation": "2026-08-31",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    1,
+    0,
+    2,
+    3,
+    4,
+    2,
+    0,
+    2
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 756,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:52:58+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "yorisoya.com",
+  "produit": "伸縮式マイクロファイバー車用ガラスクリーナー｜フロントガラス・窓の曇り＆汚れをスッキリ除去",
+  "fiche": "https://yorisoya.com/products/telescopic-car-window-windshield-cleaning-brush-set-microfiber-window-glass-cleaner-car-window-cleaner-scraping-mist-eliminator",
+  "prix": 3870,
+  "devise": "JPY",
+  "niche": "Pet Supplies",
+  "passe": "C26 resserrer Animaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h51) p1",
+  "tt": {
+   "ads": 12,
+   "fiches": 8,
+   "creation": "2026-09-20",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    5,
+    15,
+    12,
+    6,
+    11,
+    3,
+    6,
+    14
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 757,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:52:58+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "teazys.store",
+  "produit": "(Easysuit Easy-Off Bodysuit) Tummy Control Butt Lifter Faja Bodysuit",
+  "fiche": "https://teazys.store/products/tummy-control-butt-lifter-faja-bodysuit",
+  "prix": 24.99,
+  "devise": "USD",
+  "niche": "Pet Supplies",
+  "passe": "C26 resserrer Animaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h51) p1",
+  "tt": {
+   "ads": 23,
+   "fiches": 1,
+   "creation": "2026-08-27",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    6,
+    0,
+    1,
+    5,
+    13,
+    26,
+    3,
+    2,
+    9,
+    24
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 758,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:52:58+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "shoprudelzeit.com",
+  "produit": "Rudelzeit Anti-Zug-Hundegeschirr",
+  "fiche": "https://shoprudelzeit.com/products/rudelzeit-anti-zug-hundegeschirr",
+  "prix": 54.95,
+  "devise": "EUR",
+  "niche": "Pet Supplies",
+  "passe": "C26 resserrer Animaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h51) p1",
+  "tt": {
+   "ads": 13,
+   "fiches": 4,
+   "creation": "2026-10-08",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    6,
+    10,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 759,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:52:58+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "huellasana.es",
+  "produit": "Pelota Interactiva que se Mueve Sola",
+  "fiche": "https://huellasana.es/products/pelota-interactiva-automatica",
+  "prix": 34.99,
+  "devise": "EUR",
+  "niche": "Pet Supplies",
+  "passe": "C26 resserrer Animaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h51) p1",
+  "tt": {
+   "ads": 24,
+   "fiches": 59,
+   "creation": "2026-10-01",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    0,
+    3,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 760,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:52:58+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "harlowsupply.com",
+  "produit": "Electric Butterfly Fairy Wings",
+  "fiche": "https://harlowsupply.com/products/butterfly-fairy-wings",
+  "prix": 61.99,
+  "devise": "AUD",
+  "niche": "Pet Supplies",
+  "passe": "C26 resserrer Animaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h51) p1",
+  "tt": {
+   "ads": 12,
+   "fiches": 2,
+   "creation": "2026-08-21",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    4,
+    1,
+    0,
+    3,
+    0,
+    3,
+    8,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 761,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:52:58+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "officialpawvera.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "USD",
+  "niche": "Pet Supplies",
+  "passe": "C26 resserrer Animaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h51) p1",
+  "tt": {
+   "ads": 11,
+   "fiches": 4,
+   "creation": "2026-10-02",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    9,
+    6,
+    16,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 762,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:52:58+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "luckypetr.myshopify.com",
+  "produit": "LuckyPets-Kablosuz Pilli Otomatik Kuş Banyosu",
+  "fiche": "https://luckypetr.myshopify.com/products/luckypets-kablosuz-pilli-otomatik-kus-banyosu",
+  "prix": 999.99,
+  "devise": "TRY",
+  "niche": "Pet Supplies",
+  "passe": "C26 resserrer Animaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h51) p1",
+  "tt": {
+   "ads": 13,
+   "fiches": 3,
+   "creation": "2026-10-16",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    7,
+    13,
+    15,
+    15,
+    13
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 763,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:52:58+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mossfielddog.com",
+  "produit": "Mossfield Dog Drying Robe",
+  "fiche": "https://mossfielddog.com/products/mossfield-dog-drying-robe",
+  "prix": 49,
+  "devise": "USD",
+  "niche": "Pet Supplies",
+  "passe": "C26 resserrer Animaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h51) p1",
+  "tt": {
+   "ads": 17,
+   "fiches": 1,
+   "creation": "2026-09-16",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    12,
+    15,
+    11,
+    12,
+    14
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 764,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:52:58+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "rubytailz.com",
+  "produit": "Kennel Odor Eliminator",
+  "fiche": "https://rubytailz.com/products/kennel-odor-eliminator",
+  "prix": 34.99,
+  "devise": "USD",
+  "niche": "Pet Supplies",
+  "passe": "C26 resserrer Animaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h51) p1",
+  "tt": {
+   "ads": 10,
+   "fiches": 5,
+   "creation": "2026-09-09",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    6,
+    5,
+    4,
+    5
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 765,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:52:58+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "try-waggles.com",
+  "produit": "Wagley™ Turkey Tail Probiotic™ Powder",
+  "fiche": "https://try-waggles.com/products/turkey-tail-probiotic",
+  "prix": 39.99,
+  "devise": "USD",
+  "niche": "Pet Supplies",
+  "passe": "C26 resserrer Animaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h51) p1",
+  "tt": {
+   "ads": 15,
+   "fiches": 12,
+   "creation": "2026-10-14",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    3,
+    5,
+    0,
+    13
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 766,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:52:58+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "whiskandwellcats.com",
+  "produit": "Whisk & Well Cats Natural Kidney & Urinary Flow Cranberry Drops",
+  "fiche": "https://whiskandwellcats.com/products/whisk-well-cats-kidney-urinary-flow-cranberry-drops",
+  "prix": 34.99,
+  "devise": "USD",
+  "niche": "Pet Supplies",
+  "passe": "C26 resserrer Animaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h51) p1",
+  "tt": {
+   "ads": 15,
+   "fiches": 1,
+   "creation": "2026-10-14",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    12,
+    13
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 767,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:52:58+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "doggies-studio.com",
+  "produit": "La Séance Doggies Studio",
+  "fiche": "https://doggies-studio.com/products/seance-studio-doggies-studio",
+  "prix": 66,
+  "devise": "EUR",
+  "niche": "Pet Supplies",
+  "passe": "C26 resserrer Animaux × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h51) p1",
+  "tt": {
+   "ads": 11,
+   "fiches": 6,
+   "creation": "2026-08-27",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    28,
+    7,
+    5,
+    5,
+    5,
+    6,
+    9
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 768,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:52:58+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
