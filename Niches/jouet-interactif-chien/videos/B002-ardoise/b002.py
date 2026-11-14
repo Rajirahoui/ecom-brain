@@ -82,7 +82,7 @@ PLANS = [
 # P17 851, P18 908, P20 1074, P24 1212.
 CLES_EN_PLUS = {}
 ANCRE = 433                          # enfant de face, bien visible : référence du nouveau visage
-ANCRE_TETE = (30, 100, 490, 720)     # tête de l'enfant dans la clé d'ancrage (repère 720 x 1280) : seul ce recadrage sert de référence
+ANCRE_TETE = (20, 110, 520, 830)     # tête de l'enfant dans la clé d'ancrage (repère 720 x 1280) : seul ce recadrage sert de référence
 
 FIN_GROK = (" Keep exactly the same camera framing as the first frame, natural realistic handheld phone motion, realistic adult hands "
             "with five fingers, light skin, short natural nails, no rings, no bracelets. No text overlay, no captions, no subtitles, "
