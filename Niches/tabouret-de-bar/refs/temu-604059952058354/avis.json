@@ -1,0 +1,93 @@
+{
+ "goodsId": "604059952058354",
+ "total": 7,
+ "lus": 7,
+ "avis": [
+  {
+   "id": "74619245492735986",
+   "score": 5,
+   "texte": "parfait les mêmes que les autres sites en moins chers",
+   "nom": "Xavier PETIT",
+   "date": "le 18 mai 2026",
+   "variante": "Argent",
+   "photos": [],
+   "goodsId": "604059952058354"
+  },
+  {
+   "id": "74302705144729586",
+   "score": 5,
+   "texte": "Magnifiques !\nReçus en moins d'une semaine et plus veaux qu'en photo 😍",
+   "nom": "ly***d1",
+   "date": "le 3 août 2025",
+   "variante": "Argent",
+   "photos": [],
+   "goodsId": "604059952058354"
+  },
+  {
+   "id": "74305257781366770",
+   "score": 1,
+   "texte": "Traces de rouille sur les assises",
+   "nom": "Béatrice Tatry-Couderc",
+   "date": "le 6 août 2025",
+   "variante": "Argent",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/20ef5f1320/14a6702a-14d9-435c-a40b-691e701d217a_789x1052.jpeg",
+    "https://rewimg-eu.kwcdn.com/review-image/20ef5f1320/59d0f0b1-b919-468d-ba1a-109ca2fa548f_816x1088.jpeg",
+    "https://rewimg-eu.kwcdn.com/review-image/20ef5f1320/4a0ea222-26ad-4825-91b0-45eb4ec6f423_868x1157.jpeg"
+   ],
+   "goodsId": "604059952058354"
+  },
+  {
+   "id": "74292247385903090",
+   "score": 5,
+   "texte": "Excellent",
+   "nom": "br***ly",
+   "date": "le 25 juil. 2025",
+   "variante": "Argent",
+   "photos": [],
+   "goodsId": "604059952058354"
+  },
+  {
+   "id": "74258322529751026",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "mi***ac",
+   "date": "le 24 juin 2025",
+   "variante": "Argent",
+   "photos": [],
+   "goodsId": "604059952058354"
+  },
+  {
+   "id": "74132566776508774",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "32***20",
+   "date": "le 2 mars 2025",
+   "variante": "Money",
+   "photos": [],
+   "goodsId": "603708838539622"
+  },
+  {
+   "id": "74076601842697708",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "be***80",
+   "date": "le 10 janv. 2025",
+   "variante": "Argent",
+   "photos": [],
+   "goodsId": "604352009831916"
+  }
+ ],
+ "similaires_ecartes": 10,
+ "urls": [
+  "https://www.temu.com/fr-en/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr-en/api/bg/engels/reviews/info",
+  "https://www.temu.com/fr-en/api/bg/engels/reviews/similar/list",
+  "https://rewimg-eu.kwcdn.com/review-image/20ef5f1320/14a6702a-14d9-435c-a40b-691e701d217a_789x1052.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/20ef5f1320/59d0f0b1-b919-468d-ba1a-109ca2fa548f_816x1088.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/20ef5f1320/4a0ea222-26ad-4825-91b0-45eb4ec6f423_868x1157.jpeg"
+ ]
+}
