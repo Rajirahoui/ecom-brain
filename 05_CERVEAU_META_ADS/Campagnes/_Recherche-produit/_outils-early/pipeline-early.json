@@ -73590,9 +73590,21 @@
   },
   "priorite": "coachs",
   "rang": 14,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T15:37:09+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 1732,
+   "lues": 70,
+   "plus_ancienne": "2026-09-28",
+   "plus_1_mois": 40,
+   "plus_3_mois": 0,
+   "liens": "pubs éparpillées sur des dizaines de fiches (élastiques, horloge, anti-moisissure, réparation pare-chocs…)",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T16:18+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=joygrova.com"
+  },
+  "note_meta": "boutique généraliste : aucune fiche ne porte plus de 4 des 70 pubs lues, pas de produit Early identifiable"
  },
  {
   "domaine": "rubybeam.com",
@@ -81579,9 +81591,21 @@
   },
   "priorite": "coachs",
   "rang": 257,
-  "statut": "a-valider",
+  "statut": "en-validation",
   "ajoute_le": "2026-11-14T16:11:44+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 1856,
+   "lues": 90,
+   "plus_ancienne": "2026-10-05",
+   "plus_1_mois": 2,
+   "plus_3_mois": 0,
+   "liens": "55× pages/landing-page | landing-page-blank… | products/paperflight",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T16:18+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=paperflightshop.com"
+  },
+  "note_meta": "1 856 actives, 1re pub 05/10, seulement 2/90 de plus d un mois parmi les lues : compter les pubs d avant J-30 (avion en papier télécommandé)"
  },
  {
   "domaine": "snappory.com",
@@ -81815,6 +81839,88 @@
   "rang": 263,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:11:44+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "storekyloe.co.uk",
+  "produit": "Shipping Protection",
+  "fiche": "https://storekyloe.co.uk/products/shipping-protection",
+  "prix": 0.99,
+  "devise": "GBP",
+  "niche": "toutes",
+  "passe": "C6 pays des visiteurs GB × créées < 90 j × ≥ 30 ads, tri ads (14/11 16h17)",
+  "tt": {
+   "ads": 286,
+   "fiches": 3226,
+   "creation": "2026-08-27",
+   "w1": "2026-09-07",
+   "visites": 105182,
+   "courbe": [
+    176,
+    260,
+    263,
+    539,
+    962,
+    1026,
+    441,
+    294,
+    284,
+    330
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 264,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:18:09+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "leyuzebutik.com",
+  "produit": "Janjan Şal",
+  "fiche": "https://leyuzebutik.com/products/janjan-sal-haki",
+  "prix": 499.9,
+  "devise": "TRY",
+  "niche": "toutes",
+  "passe": "C6 pays des visiteurs GB × créées < 90 j × ≥ 30 ads, tri ads (14/11 16h17)",
+  "tt": {
+   "ads": 71,
+   "fiches": 1032,
+   "creation": "2026-09-16",
+   "w1": "2026-09-28",
+   "visites": 1542,
+   "courbe": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    62,
+    98,
+    84,
+    90,
+    92,
+    97,
+    82
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 265,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:18:09+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
