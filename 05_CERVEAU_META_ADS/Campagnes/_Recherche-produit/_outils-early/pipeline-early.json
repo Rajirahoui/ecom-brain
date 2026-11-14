@@ -78134,9 +78134,22 @@
   },
   "priorite": "coachs",
   "rang": 119,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T15:52:06+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 140,
+   "lues": 90,
+   "plus_ancienne": "2026-10-23",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T19:49+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=tryoye.com"
+  },
+  "revoir_le": "2026-11-23",
+  "note_meta": "créatine (complément, santé à trancher), depuis le 23/10"
  },
  {
   "domaine": "brightmivo.com",
@@ -78204,9 +78217,21 @@
   },
   "priorite": "coachs",
   "rang": 121,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T15:52:06+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 255,
+   "lues": 89,
+   "plus_ancienne": "2026-09-29",
+   "plus_1_mois": 22,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T19:49+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=clubbornegolf.com"
+  },
+  "note_meta": "vêtements de golf, pubs vers des collections (quarter-zips, thanksgiving edit)"
  },
  {
   "domaine": "ornavessa.com",
@@ -78232,9 +78257,21 @@
   },
   "priorite": "coachs",
   "rang": 122,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T15:52:06+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 336,
+   "lues": 100,
+   "plus_ancienne": "2026-10-20",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T19:49+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=ornavessa.com"
+  },
+  "note_meta": "généraliste décoration, pubs éparpillées"
  },
  {
   "domaine": "revelaa.com",
@@ -78262,9 +78299,22 @@
   },
   "priorite": "coachs",
   "rang": 123,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T15:52:06+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 416,
+   "lues": 65,
+   "plus_ancienne": "2026-10-07",
+   "plus_1_mois": 2,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T19:49+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=revelaa.com"
+  },
+  "revoir_le": "2026-11-18",
+  "note_meta": "rouge à lèvres Revelaa : 416 actives, 1re 07/10, 2/65 de plus d un mois → relire le 18/11"
  },
  {
   "domaine": "vitalrems.com",
@@ -78297,8 +78347,8 @@
  },
  {
   "domaine": "joyeriajessys.com",
-  "produit": "Collar Flor",
-  "fiche": "https://joyeriajessys.com/products/collar-flor",
+  "produit": "Bague double initiale ajustable (+ bracelet bébé personnalisé), bijoux Jessys",
+  "fiche": "https://joyeriajessys.com/products/anillo-doble-inicial-ajustable-jessys",
   "prix": 38.9,
   "devise": "EUR",
   "niche": "toutes",
@@ -78322,9 +78372,24 @@
   },
   "priorite": "coachs",
   "rang": 125,
-  "statut": "a-valider",
+  "statut": "valide",
   "ajoute_le": "2026-11-14T15:52:06+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 393,
+   "lues": 90,
+   "plus_ancienne": "2026-09-30",
+   "plus_1_mois": 17,
+   "plus_3_mois": 0,
+   "liens": "30× anillo-doble-inicial-ajustable | 24× pulsera-mi-bebe-personalizada",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T19:50+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=joyeriajessys.com"
+  },
+  "note_meta": "✅ VALIDÉ 14/11 19h50 (boutique) : 393 actives, 31 inactives, 1re pub 30/09, 17/90 de plus d un mois, 0 de plus de 3 mois, vers les fiches (ES, FR, DE). Bague double initiale ajustable + bracelet bébé personnalisé.",
+  "ae": "https://fr.aliexpress.com/item/1005011972645641.html",
+  "ae_comparaison": "bague à initiale A-Z (type proche ; la version « double initiale » reste à confirmer)",
+  "valide_le": "2026-11-14"
  },
  {
   "domaine": "try-groomi.com",
@@ -104116,6 +104181,899 @@
   "rang": 1000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:41:16+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "specificable.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Automotive",
+  "passe": "C34 resserrer Auto × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h48) p1",
+  "tt": {
+   "ads": 23,
+   "fiches": null,
+   "creation": "2026-08-26",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    38,
+    74,
+    49,
+    4,
+    17
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1001,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:49:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "caremadeofficial.com",
+  "produit": "CareMade™ Cushion Protector",
+  "fiche": "https://caremadeofficial.com/products/caremade%E2%84%A2-cushion-protector",
+  "prix": 19.97,
+  "devise": "AUD",
+  "niche": "Automotive",
+  "passe": "C34 resserrer Auto × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h48) p1",
+  "tt": {
+   "ads": 17,
+   "fiches": 2,
+   "creation": "2026-09-11",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    7,
+    10,
+    10,
+    15
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1002,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:49:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tekzur.com",
+  "produit": "Diamond-Pattern Touch LED Pillar Light",
+  "fiche": "https://tekzur.com/products/direk-lambasi",
+  "prix": 45,
+  "devise": "USD",
+  "niche": "Automotive",
+  "passe": "C34 resserrer Auto × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h48) p1",
+  "tt": {
+   "ads": 14,
+   "fiches": 2,
+   "creation": "2026-10-16",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    1,
+    1,
+    1,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1003,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:49:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tiendaautoshop2.myshopify.com",
+  "produit": "🎁 ¿No sabes qué regalarle? ¡Sorpréndelo con un helicóptero que vuela con su mano! 🚁",
+  "fiche": "https://tiendaautoshop2.myshopify.com/products/helicoptero-con-control-subida-y-bajada",
+  "prix": 89990,
+  "devise": "COP",
+  "niche": "Automotive",
+  "passe": "C34 resserrer Auto × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h48) p1",
+  "tt": {
+   "ads": 29,
+   "fiches": 7,
+   "creation": "2026-09-21",
+   "w1": "2026-05-18",
+   "visites": 0,
+   "courbe": [
+    10,
+    5,
+    6,
+    12,
+    6,
+    22,
+    17,
+    7,
+    0,
+    0,
+    5,
+    6,
+    10,
+    4,
+    11,
+    17,
+    13,
+    17,
+    9,
+    4,
+    0,
+    21,
+    1,
+    4,
+    12,
+    24
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1004,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:49:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "myferoxx.com",
+  "produit": "Forexx - 8cm",
+  "fiche": "https://myferoxx.com/products/velapt-ridge-8cm",
+  "prix": 129.9,
+  "devise": "EUR",
+  "niche": "Automotive",
+  "passe": "C34 resserrer Auto × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h48) p1",
+  "tt": {
+   "ads": 13,
+   "fiches": 1,
+   "creation": "2026-10-19",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    8,
+    1,
+    5,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1005,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:49:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "complyreal.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Automotive",
+  "passe": "C34 resserrer Auto × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h48) p1",
+  "tt": {
+   "ads": 17,
+   "fiches": null,
+   "creation": "2026-08-26",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    13,
+    15,
+    9,
+    8,
+    9,
+    19,
+    17
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1006,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:49:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "jcautocanada.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "USD",
+  "niche": "Automotive",
+  "passe": "C34 resserrer Auto × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h48) p1",
+  "tt": {
+   "ads": 19,
+   "fiches": 0,
+   "creation": "2026-08-25",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    19,
+    19,
+    19
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1007,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:49:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "selvvo.com",
+  "produit": "Shipping Protection",
+  "fiche": "https://selvvo.com/products/shipping-protection",
+  "prix": 3.95,
+  "devise": "USD",
+  "niche": "Automotive",
+  "passe": "C34 resserrer Auto × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h48) p1",
+  "tt": {
+   "ads": 26,
+   "fiches": 10,
+   "creation": "2026-09-18",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    6,
+    0,
+    0,
+    6,
+    16,
+    0,
+    0,
+    2,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1008,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:49:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "boutiqueeveryday.com",
+  "produit": "Impressionne davantage en te musclant les avant-bras",
+  "fiche": "https://boutiqueeveryday.com/products/pince-de-prehension-reglable-compteur",
+  "prix": 29.9,
+  "devise": "EUR",
+  "niche": "Automotive",
+  "passe": "C34 resserrer Auto × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h48) p1",
+  "tt": {
+   "ads": 10,
+   "fiches": 4,
+   "creation": "2026-09-25",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    13,
+    0,
+    1,
+    2
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1009,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:49:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lesike.com",
+  "produit": "Women's High-waisted Casual Loose-fitting Wide-leg Jeans",
+  "fiche": "https://lesike.com/products/womens-high-waisted-casual-loose-fitting-wide-leg-jeans-1",
+  "prix": 76,
+  "devise": "USD",
+  "niche": "Automotive",
+  "passe": "C34 resserrer Auto × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h48) p1",
+  "tt": {
+   "ads": 19,
+   "fiches": 283,
+   "creation": "2026-09-08",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    5,
+    6,
+    0,
+    3,
+    4,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1010,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:49:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "agreeablejoy.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Automotive",
+  "passe": "C34 resserrer Auto × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h48) p1",
+  "tt": {
+   "ads": 12,
+   "fiches": null,
+   "creation": "2026-10-08",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    9,
+    12,
+    13,
+    13,
+    14
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1011,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:49:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "availbehoof.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Automotive",
+  "passe": "C34 resserrer Auto × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h48) p1",
+  "tt": {
+   "ads": 27,
+   "fiches": null,
+   "creation": "2026-09-17",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    20,
+    38,
+    36,
+    25,
+    26
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1012,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:49:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nuxvorastore.myshopify.com",
+  "produit": "Shampoo Cubrecanas 100% Natural 🍃 Tratamiento x1 año || Original",
+  "fiche": "https://nuxvorastore.myshopify.com/products/shpo",
+  "prix": 19.99,
+  "devise": "USD",
+  "niche": "Automotive",
+  "passe": "C34 resserrer Auto × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h48) p1",
+  "tt": {
+   "ads": 10,
+   "fiches": 34,
+   "creation": "2026-10-08",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    3,
+    1,
+    0,
+    0,
+    12,
+    26
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1013,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:49:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mernama.com",
+  "produit": "MERNAMA — UPRISE™ Thermal Training Vest",
+  "fiche": "https://mernama.com/products/womens-zip-up",
+  "prix": 39.99,
+  "devise": "USD",
+  "niche": "Automotive",
+  "passe": "C34 resserrer Auto × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h48) p1",
+  "tt": {
+   "ads": 25,
+   "fiches": 4,
+   "creation": "2026-08-25",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    1,
+    0,
+    4,
+    5,
+    3,
+    1,
+    1,
+    7,
+    23,
+    6,
+    24
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1014,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:49:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "vievanta.com",
+  "produit": "1 Year Warranty",
+  "fiche": "https://vievanta.com/products/garantia-1-ano-regalo",
+  "prix": 0,
+  "devise": "USD",
+  "niche": "Automotive",
+  "passe": "C34 resserrer Auto × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h48) p1",
+  "tt": {
+   "ads": 12,
+   "fiches": 9,
+   "creation": "2026-09-21",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    14,
+    36,
+    37,
+    4
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1015,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:49:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "aymtendenciaelite.com.co",
+  "produit": "POLARIZED MOTORCYCLE SUNGLASSES",
+  "fiche": "https://aymtendenciaelite.com.co/products/polarized-motorcycle-sunglasses",
+  "prix": 89000,
+  "devise": "COP",
+  "niche": "Automotive",
+  "passe": "C34 resserrer Auto × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h48) p1",
+  "tt": {
+   "ads": 18,
+   "fiches": 6,
+   "creation": "2026-09-20",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    12,
+    14,
+    10,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1016,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:49:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tesparts.nl",
+  "produit": "Tesla Model 3 (2024–2026): Middenconsole-organizer",
+  "fiche": "https://tesparts.nl/products/tesla-model-3-2024-2026-middenconsole-organizer",
+  "prix": 24.99,
+  "devise": "EUR",
+  "niche": "Automotive",
+  "passe": "C34 resserrer Auto × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h48) p1",
+  "tt": {
+   "ads": 25,
+   "fiches": 46,
+   "creation": "2026-09-19",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    25,
+    25
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1017,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:49:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "autocanistra.ro",
+  "produit": "Pachet Auto Simplu - 6 Produse Esențiale la Preț Corect",
+  "fiche": "https://autocanistra.ro/products/pachetul-auto-simplu",
+  "prix": 154,
+  "devise": "RON",
+  "niche": "Automotive",
+  "passe": "C34 resserrer Auto × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h48) p1",
+  "tt": {
+   "ads": 21,
+   "fiches": 15,
+   "creation": "2026-09-27",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    5,
+    14,
+    16,
+    15,
+    20,
+    22
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1018,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:49:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "blankspacing.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Automotive",
+  "passe": "C34 resserrer Auto × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h48) p1",
+  "tt": {
+   "ads": 11,
+   "fiches": null,
+   "creation": "2026-09-17",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    13,
+    46,
+    26,
+    14,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1019,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:49:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "rustese.com",
+  "produit": "Rustese Rust Repair Paste",
+  "fiche": "https://rustese.com/products/car-rust-prevention-paste-metal-rust-remover",
+  "prix": 34.99,
+  "devise": "USD",
+  "niche": "Automotive",
+  "passe": "C34 resserrer Auto × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h48) p1",
+  "tt": {
+   "ads": 13,
+   "fiches": 1,
+   "creation": "2026-10-10",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    24,
+    25,
+    12,
+    11,
+    14
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1020,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:49:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ashfordwellness.co.uk",
+  "produit": "FlowGel Cushion Cover",
+  "fiche": "https://ashfordwellness.co.uk/products/flowgel-cushion-cover",
+  "prix": 39,
+  "devise": "GBP",
+  "niche": "Automotive",
+  "passe": "C34 resserrer Auto × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h48) p1",
+  "tt": {
+   "ads": 23,
+   "fiches": 5,
+   "creation": "2026-09-12",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    7,
+    2,
+    2,
+    8,
+    19,
+    19,
+    21,
+    31,
+    21,
+    37
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1021,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:49:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "byrnholt.com",
+  "produit": "🎁 Wireless connectivity - Suitable for All Vehicles 🔥 Full View Car Dashcam System",
+  "fiche": "https://byrnholt.com/products/full-view-car-dashcam-system",
+  "prix": 39.99,
+  "devise": "GBP",
+  "niche": "Automotive",
+  "passe": "C34 resserrer Auto × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h48) p1",
+  "tt": {
+   "ads": 28,
+   "fiches": 24,
+   "creation": "2026-09-21",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    15,
+    13,
+    9,
+    9,
+    23,
+    28
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1022,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:49:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "canapattes.com",
+  "produit": "Le Canapattes -Siège auto 3-en-1 pour chien",
+  "fiche": "https://canapattes.com/products/siege-chien",
+  "prix": 99.99,
+  "devise": "EUR",
+  "niche": "Automotive",
+  "passe": "C34 resserrer Auto × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h48) p1",
+  "tt": {
+   "ads": 26,
+   "fiches": 1,
+   "creation": "2026-10-18",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    28,
+    20
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1023,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:49:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nachethin.com",
+  "produit": "💎2026 DIY Diamond Painting Desk Calendar🗓️",
+  "fiche": "https://nachethin.com/products/%F0%9F%92%8E2026-diy-diamond-painting-desk-calendar%F0%9F%97%93%EF%B8%8F",
+  "prix": 19.99,
+  "devise": "USD",
+  "niche": "Automotive",
+  "passe": "C34 resserrer Auto × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h48) p1",
+  "tt": {
+   "ads": 19,
+   "fiches": 26,
+   "creation": "2026-09-21",
+   "w1": "2026-09-21",
+   "visites": 1366,
+   "courbe": [
+    2,
+    5,
+    39,
+    35,
+    27,
+    17,
+    4,
+    7,
+    20
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1024,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:49:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "vendelto.com",
+  "produit": "Kit Restaurador de Faros: Elimina el Amarilleo + Protector UV",
+  "fiche": "https://vendelto.com/products/kit-restaurador-de-faros",
+  "prix": 20900,
+  "devise": "CRC",
+  "niche": "Automotive",
+  "passe": "C34 resserrer Auto × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h48) p1",
+  "tt": {
+   "ads": 14,
+   "fiches": 1,
+   "creation": "2026-10-02",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    7,
+    10,
+    8,
+    15,
+    14
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1025,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:49:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "theseatcoverstore.co.uk",
+  "produit": "Takeuchi TB230 High Back Excavator Seat Cover",
+  "fiche": "https://theseatcoverstore.co.uk/products/takeuchi-tb230-high-back-excavator-seat-cover",
+  "prix": 34.99,
+  "devise": "GBP",
+  "niche": "Automotive",
+  "passe": "C34 resserrer Auto × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h48) p1",
+  "tt": {
+   "ads": 18,
+   "fiches": 5702,
+   "creation": "2026-10-01",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    10,
+    10,
+    14,
+    18
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1026,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:49:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "wrenchbeam.com",
+  "produit": "WrenchBeam 2-in-1 FlexLight™ — 360° Magnetic LED Work Light",
+  "fiche": "https://wrenchbeam.com/products/wrenchbeam-2-in-1-flexlight%E2%84%A2-360-magnetic-led-work-light",
+  "prix": 69.99,
+  "devise": "EUR",
+  "niche": "Automotive",
+  "passe": "C34 resserrer Auto × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h48) p1",
+  "tt": {
+   "ads": 17,
+   "fiches": 1,
+   "creation": "2026-10-18",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    14,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1027,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:49:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "maroctool.com",
+  "produit": "Extracteur Hydraulique 5 Tonnes – Kit Professionnel",
+  "fiche": "https://maroctool.com/products/12",
+  "prix": 790,
+  "devise": "MAD",
+  "niche": "Automotive",
+  "passe": "C34 resserrer Auto × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h48) p1",
+  "tt": {
+   "ads": 20,
+   "fiches": 408,
+   "creation": "2026-09-21",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    5,
+    10,
+    26,
+    23,
+    19,
+    10,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1028,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:49:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "pokolata.com",
+  "produit": "Тапицерия за автомобил универсална, еко кожа, черна със сиви шевове, комплект 9 части",
+  "fiche": "https://pokolata.com/products/palen-komplekt-luksozna-universalna-tapitseriya-9-chasti-eko-219104",
+  "prix": 29.19,
+  "devise": "EUR",
+  "niche": "Automotive",
+  "passe": "C34 resserrer Auto × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h48) p1",
+  "tt": {
+   "ads": 14,
+   "fiches": 10441,
+   "creation": "2026-09-15",
+   "w1": "2026-09-28",
+   "visites": 665,
+   "courbe": [
+    5,
+    5,
+    3,
+    2,
+    2,
+    2,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1029,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:49:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "bragus.ro",
+  "produit": "Mini Aspirator Auto Portabil BRAGUS 20000Pa, 130W, HEPA, Gri-Mov",
+  "fiche": "https://bragus.ro/products/mini-aspirator-auto-portabil-20000-pa-baterie-6000mah-130w-110000rpm-autonomie-pana-la-42min-lumina-led-aspirare-suflare-vacuum-3-viteze-7-accesorii-lumina-led-2-filtre-hepa-pentru-masin",
+  "prix": 216.74,
+  "devise": "RON",
+  "niche": "Automotive",
+  "passe": "C34 resserrer Auto × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h48) p1",
+  "tt": {
+   "ads": 20,
+   "fiches": 63,
+   "creation": "2026-09-17",
+   "w1": "2026-05-18",
+   "visites": 429,
+   "courbe": [
+    14,
+    19,
+    7,
+    6,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    3,
+    2,
+    0,
+    0,
+    0,
+    0,
+    4,
+    1,
+    0,
+    5,
+    41,
+    29
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1030,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:49:31+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
