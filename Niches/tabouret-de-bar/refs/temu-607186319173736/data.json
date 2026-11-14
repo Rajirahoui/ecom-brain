@@ -1,0 +1,130 @@
+{
+ "url": "https://www.temu.com/fr-en/wooden-bar-stool-natural-wood-round-seat-with-footrest-backless-high-stool-height-options-freestanding-seating-for-garden-patio-terrace-kitchen-home-bar-g-607186319173736.html",
+ "goodsId": 607186319173736,
+ "name": "Tabouret de bar en bois, siège rond en bois naturel avec repose-pieds, tabouret haut sans dossier, options de hauteur, siège autoportant pour jardin, patio, terrasse, cuisine et bar à domicile",
+ "price": "37,58€-51,29€",
+ "sold": "8 ventes",
+ "gallery": [
+  "https://img.kwcdn.com/product/fancy/b73c3789-0eb2-4293-9692-bb6369066096.jpg",
+  "https://img.kwcdn.com/product/fancy/57f1f336-bac1-4694-a193-0ad1a6e7af00.jpg",
+  "https://img.kwcdn.com/product/fancy/22283ad1-fb54-42a4-a0a8-174c63649246.jpg",
+  "https://img.kwcdn.com/product/fancy/ddbfeb1e-0cc6-46f4-bde9-16a5db315b9f.jpg",
+  "https://img.kwcdn.com/product/fancy/e3ff9b6c-7bba-4412-9c90-edb029ccb89a.jpg",
+  "https://img.kwcdn.com/product/fancy/36635ac5-2c72-4689-8cf0-9afe6a023bf8.jpg",
+  "https://img.kwcdn.com/product/fancy/d0e1e703-34bd-420d-a137-2541b8661dd5.jpg",
+  "https://img.kwcdn.com/product/fancy/7b0e8b58-5732-433c-9005-cc41bb1508ef.jpg",
+  "https://img.kwcdn.com/product/fancy/472a8aec-ff52-42c6-91a3-27055fe41518.jpg",
+  "https://img.kwcdn.com/product/fancy/ce6d3719-a0ff-408d-a1ef-55615851e340.jpg",
+  "https://img.kwcdn.com/product/fancy/bce19d26-5c49-44ec-9355-15c03e303db9.jpg",
+  "https://img.kwcdn.com/product/fancy/95cc757a-9095-472b-9e05-533f0621357b.jpg",
+  "https://img.kwcdn.com/product/fancy/bc7c8e99-1fd9-42ad-baec-a624b0687997.jpg"
+ ],
+ "props": [
+  {
+   "key": "Conseils d'entretien",
+   "values": [
+    "Nettoyage par essuyage"
+   ],
+   "refPid": 20,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Marque",
+   "values": [
+    "NAVICONVEX"
+   ],
+   "refPid": 1960,
+   "referenceId": 264102103
+  },
+  {
+   "key": "Matériau",
+   "values": [
+    "En bois"
+   ],
+   "refPid": 121,
+   "referenceId": 0
+  },
+  {
+   "key": "Type de cadre",
+   "values": [
+    "Bois massif"
+   ],
+   "refPid": 475,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Processus de traitement de surface des pieds de tabouret",
+   "values": [
+    "Peint"
+   ],
+   "refPid": 7831,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Matériau de remplissage",
+   "values": [
+    "Pas de remplissage"
+   ],
+   "refPid": 188,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "4XM9161616"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "Guangdong, China"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "img": "https://img.kwcdn.com/product/fancy/38795b63-98fd-421d-a9ea-1e4c0d30a089.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/d5cf4fec-fc45-46c6-8ef5-5121dda5d5ac.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/7b0e8b58-5732-433c-9005-cc41bb1508ef.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/472a8aec-ff52-42c6-91a3-27055fe41518.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/bce19d26-5c49-44ec-9355-15c03e303db9.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/bc7c8e99-1fd9-42ad-baec-a624b0687997.jpg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Taille:80cm",
+   "price": "51,29€",
+   "stock": 65
+  },
+  {
+   "spec": "Taille:70cm",
+   "price": "42,11€",
+   "stock": 48
+  },
+  {
+   "spec": "Taille:60cm",
+   "price": "37,58€",
+   "stock": 49
+  }
+ ],
+ "review": {},
+ "reviews": []
+}
