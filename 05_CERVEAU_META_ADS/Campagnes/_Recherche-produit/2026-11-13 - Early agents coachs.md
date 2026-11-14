@@ -703,4 +703,6 @@ Prochaine passe : coach-trendtrack — par le SITE (budget API de Raji presque �
 
 - 14/11 ≈ 14h40 — **Meta, session principale** (reprise après redémarrage, onglet neuf, témoin 611 / 80 lues ✅) — afrinovag.com 5 (04/11, coffret bébé + lit parapluie) → 04/12 ; bundleofjoyco.com 5 (27/10, biberons Popyum) → 27/11 ; segurmum.com, mikronauta.com 0 → 21/11.
 
+- 14/11 ≈ 14h44 — **Meta, session principale** — laestanteriia 3 (05/11, couteau multifonction) → 05/12 ; lunveroshop.store 2 (13/11, mini souffleur à neige) → 13/12 ; magikube.store 3 (10/11, blocs souples) → 10/12 ; elbaulencantado.cl 0 → 21/11. TT 14h41 : toujours 2 boutiques créées depuis le 12/11, rien de neuf.
+
 Prochaine passe : TrendTrack (session principale) — **tous les axes sont lus** ; TT n'a presque pas indexé de nouvelles boutiques depuis hier. Jusqu'à ce qu'il en indexe : **1 recherche toutes les 30 min** (au lieu de 5), « nouveautés » SANS niche, créées depuis le 12/11, ≥ 5 ads, ≤ 10 fiches, tri `newest` ; dès qu'elles reviennent, reprendre la méthode 013 niche par niche sur ces nouvelles boutiques. Coach Meta : 15e heure lancée à 06h43 jusqu'à ≈ 09h00 (basse Pet Supplies à partir de paworaliving.com).
