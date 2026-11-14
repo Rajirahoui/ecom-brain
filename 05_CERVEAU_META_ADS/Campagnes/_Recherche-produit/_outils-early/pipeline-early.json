@@ -69517,5 +69517,30 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T06:18:16+01:00",
   "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "baitzonearg.myshopify.com",
+  "produit": "Atrayente con Feromonas para Agua Salada y Dulce",
+  "fiche": "https://baitzonearg.myshopify.com/products/atrayente-con-feromonas-para-agua-salada-y-dulce",
+  "prix": 44990,
+  "devise": "ARS",
+  "niche": "Sports & Outdoors",
+  "passe": "site : Sports & Outdoors croissance ≥ +20 % 7 j",
+  "tt": {
+   "ads": 17,
+   "fiches": 1,
+   "creation": "2026-10-25",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    9,
+    10,
+    17
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T06:23:17+01:00",
+  "par": "session principale (TT sans agent)"
  }
 ]
