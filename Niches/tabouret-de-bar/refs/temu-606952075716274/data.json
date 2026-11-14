@@ -1,0 +1,130 @@
+{
+ "url": "https://www.temu.com/fr/ensemble-de-2-tabourets-de-bar-en-velours-rose-avec-assise-rembourr%C3%A9e-douce--de-soutien-cadre-robuste-pour-cuisine-salon-balcon-bar-%C3%A0--g-606952075716274.html",
+ "goodsId": 606952075716274,
+ "name": "Ensemble de 2 tabourets de bar en velours rose avec assise rembourrée douce, dossier de soutien, cadre robuste pour cuisine, salon, balcon, bar à petit-déjeuner",
+ "price": "158,46€",
+ "sold": 0,
+ "gallery": [
+  "https://img.kwcdn.com/product/open/c1b485c261dd4c8eba86775e7367caaa-goods.jpeg",
+  "https://img.kwcdn.com/product/open/73aa2740ffde404d92df43a3e238be59-goods.jpeg",
+  "https://img.kwcdn.com/product/open/c1b485c261dd4c8eba86775e7367caaa-goods.jpeg",
+  "https://img.kwcdn.com/product/algo_check/auto/57fb1f748324d4c3e6e684e9b0e49927_1783062931276.jpg",
+  "https://img.kwcdn.com/product/open/b02f613cfbde49c8820ca8c258be4e41-goods.jpeg",
+  "https://img.kwcdn.com/product/open/23bc9eb09278475db41345effe36f04a-goods.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Autre matériel"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Contemporain"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Non"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Assemblé ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 6495,
+   "referenceId": 0
+  },
+  {
+   "key": "Niveau de ressort à gaz",
+   "values": [
+    "Sans tige de levage de gaz"
+   ],
+   "refPid": 7973,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "15M4G64K67"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "HK"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "img": "https://img.kwcdn.com/product/open/6ee8d432be7f49228fc9e9636ec06e16-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/e2f03da57b834ffbadb916426cbf1a02-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/1a5d2c47cfa54cfbbc6af14e2046862c-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/a2a1e667778b4f92bafffd507752e639-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/db3707bcde1d4fa8a3990316ec6778ac-goods.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:Style1",
+   "price": "158,46€",
+   "stock": 2
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 3,
+  "boutique_score": 3.7
+ },
+ "reviews": []
+}
