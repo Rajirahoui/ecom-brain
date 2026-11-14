@@ -31366,7 +31366,7 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
   "par": "coach-trendtrack",
-  "rang": 1303
+  "rang": -24000
  },
  {
   "domaine": "lyralarm.com",
@@ -32274,7 +32274,7 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
   "par": "coach-trendtrack",
-  "rang": 318
+  "rang": -24000
  },
  {
   "domaine": "novazapa.com",
@@ -34264,10 +34264,23 @@
    "courbe": []
   },
   "priorite": "coachs",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
   "par": "coach-trendtrack",
-  "rang": -29000
+  "rang": -29000,
+  "meta": {
+   "actives": 110,
+   "lues": 110,
+   "plus_ancienne": "2026-10-23",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T00:30+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=tenoviashop.com"
+  },
+  "revoir_le": "2026-11-23",
+  "note_meta": "FR, stylo graveur, depuis le 23/10 → relire le 23/11"
  },
  {
   "domaine": "tenrivo.co",
@@ -82594,8 +82607,8 @@
  },
  {
   "domaine": "f6xxjp-dg.myshopify.com",
-  "produit": "Pack Déco : Mini Vase + Support + Fleurs séchées + Bougie bubble",
-  "fiche": "https://f6xxjp-dg.myshopify.com/products/pack-deco-mini-vase-support-fleurs-sechees",
+  "produit": "« Kalima Walasawfa » — cadeau / déco musulmane (boutique FR Layna)",
+  "fiche": "https://f6xxjp-dg.myshopify.com/products/kalima-walasawfa",
   "prix": 11900,
   "devise": "XOF",
   "niche": "toutes",
@@ -82618,9 +82631,22 @@
   },
   "priorite": "coachs",
   "rang": -29000,
-  "statut": "a-valider",
+  "statut": "valide",
   "ajoute_le": "2026-11-14T16:07:21+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 228,
+   "lues": 120,
+   "plus_ancienne": "2026-10-14",
+   "plus_1_mois": 15,
+   "plus_3_mois": 0,
+   "liens": "96× kalima-walasawfa | 13× sunu-siwak | 11× tirelire-aid",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T00:30+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=f6xxjp-dg.myshopify.com"
+  },
+  "note_meta": "✅ VALIDÉ 15/11 00h31 (boutique) : 228 actives, 6 inactives, 1re pub 14/10, 15/120 de plus d un mois, vers la fiche. Boutique FR « Layna » (cadeaux / déco musulmane) : produit phare « Kalima Walasawfa ».",
+  "valide_le": "2026-11-15"
  },
  {
   "domaine": "wa.majestika.shop",
@@ -82647,9 +82673,22 @@
   },
   "priorite": "coachs",
   "rang": -29000,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T16:07:21+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 216,
+   "lues": 85,
+   "plus_ancienne": "2026-10-07",
+   "plus_1_mois": 1,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T00:30+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=wa.majestika.shop"
+  },
+  "revoir_le": "2026-11-18",
+  "note_meta": "coffrets montre + bijoux femme (plusieurs sets), 1/85 de plus d un mois"
  },
  {
   "domaine": "lejeududesir.fr",
@@ -82677,9 +82716,21 @@
   },
   "priorite": "coachs",
   "rang": -29000,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T16:07:21+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": null,
+   "lues": 0,
+   "plus_ancienne": null,
+   "plus_1_mois": null,
+   "plus_3_mois": null,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T00:30+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=lejeududesir.fr"
+  },
+  "note_meta": "jeu numérique pour adultes"
  },
  {
   "domaine": "lumedya.com",
@@ -82702,9 +82753,22 @@
   },
   "priorite": "coachs",
   "rang": -29000,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T16:07:21+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 210,
+   "lues": 18,
+   "plus_ancienne": "2026-11-03",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T00:30+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=lumedya.com"
+  },
+  "revoir_le": "2026-12-03",
+  "note_meta": "FR, huile de pépins de courge « prostate » (santé), depuis le 03/11"
  },
  {
   "domaine": "filnous.com",
@@ -83172,7 +83236,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 243,
+  "rang": -24000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:07:21+01:00",
   "par": "session principale (TT sans agent)"
@@ -83751,7 +83815,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 263,
+  "rang": -24000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:11:44+01:00",
   "par": "session principale (TT sans agent)"
@@ -84890,7 +84954,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 299,
+  "rang": -24000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:34:13+01:00",
   "par": "session principale (TT sans agent)"
@@ -84915,7 +84979,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 300,
+  "rang": -24000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:34:13+01:00",
   "par": "session principale (TT sans agent)"
@@ -84999,7 +85063,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 303,
+  "rang": -24000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:34:13+01:00",
   "par": "session principale (TT sans agent)"
@@ -85697,7 +85761,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 329,
+  "rang": -24000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:37:53+01:00",
   "par": "session principale (TT sans agent)"
@@ -85728,7 +85792,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 330,
+  "rang": -24000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:37:53+01:00",
   "par": "session principale (TT sans agent)"
@@ -85764,7 +85828,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 331,
+  "rang": -24000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:37:53+01:00",
   "par": "session principale (TT sans agent)"
@@ -86628,7 +86692,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 361,
+  "rang": -24000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:45:14+01:00",
   "par": "session principale (TT sans agent)"
@@ -87318,7 +87382,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 392,
+  "rang": -24000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:49:08+01:00",
   "par": "session principale (TT sans agent)"
@@ -87354,7 +87418,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 393,
+  "rang": -24000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:49:08+01:00",
   "par": "session principale (TT sans agent)"
@@ -89980,7 +90044,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 493,
+  "rang": -24000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:26:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -91419,7 +91483,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 546,
+  "rang": -24000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:41:31+01:00",
   "par": "session principale (TT sans agent)"
@@ -91447,7 +91511,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 547,
+  "rang": -24000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:41:31+01:00",
   "par": "session principale (TT sans agent)"
@@ -91476,7 +91540,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 548,
+  "rang": -24000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:41:31+01:00",
   "par": "session principale (TT sans agent)"
@@ -92920,7 +92984,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 598,
+  "rang": -24000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:46:15+01:00",
   "par": "session principale (TT sans agent)"
@@ -93125,7 +93189,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 605,
+  "rang": -24000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:52:40+01:00",
   "par": "session principale (TT sans agent)"
@@ -94198,9 +94262,22 @@
   },
   "priorite": "coachs",
   "rang": -30000,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T18:22:24+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 280,
+   "lues": 110,
+   "plus_ancienne": "2026-10-10",
+   "plus_1_mois": 3,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T00:30+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=getnutrivelle.com"
+  },
+  "revoir_le": "2026-11-18",
+  "note_meta": "complément foie (santé), 3/110 de plus d un mois"
  },
  {
   "domaine": "soumoracrafted.com",
@@ -116246,7 +116323,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1300,
+  "rang": -24000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:06:16+01:00",
   "par": "session principale (TT sans agent)"
@@ -118638,7 +118715,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1385,
+  "rang": -24000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:42:12+01:00",
   "par": "session principale (TT sans agent)"
@@ -119454,7 +119531,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1414,
+  "rang": -24000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:57:52+01:00",
   "par": "session principale (TT sans agent)"
@@ -119485,7 +119562,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1415,
+  "rang": -24000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:57:52+01:00",
   "par": "session principale (TT sans agent)"
@@ -119516,7 +119593,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1416,
+  "rang": -24000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:57:52+01:00",
   "par": "session principale (TT sans agent)"
@@ -119548,7 +119625,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1417,
+  "rang": -24000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:57:52+01:00",
   "par": "session principale (TT sans agent)"
@@ -119739,7 +119816,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1423,
+  "rang": -24000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:57:52+01:00",
   "par": "session principale (TT sans agent)"
@@ -133551,6 +133628,648 @@
   "rang": -25000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T00:25:43+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "hertaille.com",
+  "produit": "Burgundy Single Breasted Blazer With Peak Lapels And Flared Pants 2-Piece Suit",
+  "fiche": "https://hertaille.com/products/burgundy-single-breasted-blazer-with-peak-lapels-and-flared-pants-2-piece-suit-1",
+  "prix": 228.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h29) p9",
+  "tt": {
+   "ads": 109,
+   "fiches": 824,
+   "creation": "2026-09-03",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    65,
+    85
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -24000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:30:35+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "fi.ceylonae.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h29) p9",
+  "tt": {
+   "ads": 108,
+   "fiches": 2,
+   "creation": "2026-10-01",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    73,
+    104,
+    106,
+    108,
+    108
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -24000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:30:35+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "luvano.pl",
+  "produit": "Krem przeciwstarzeniowy All-in-One",
+  "fiche": "https://luvano.pl/products/krem-przeciwstarzeniowy",
+  "prix": 139.99,
+  "devise": "PLN",
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h29) p9",
+  "tt": {
+   "ads": 108,
+   "fiches": 1,
+   "creation": "2026-08-18",
+   "w1": "2026-08-24",
+   "visites": 0,
+   "courbe": [
+    7,
+    2,
+    0,
+    9,
+    9,
+    21,
+    32,
+    40,
+    38,
+    24,
+    61,
+    108
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -24000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:30:35+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "costiera.store",
+  "produit": "Abbraccio Crossover Ring — Wide Pavé Moissanite Band in Sterling Silver",
+  "fiche": "https://costiera.store/products/abbraccio-crossover-ring",
+  "prix": 60,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h29) p9",
+  "tt": {
+   "ads": 107,
+   "fiches": 109,
+   "creation": "2026-10-01",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    190,
+    84,
+    32,
+    31,
+    114,
+    107
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -24000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:30:35+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "loeah.com",
+  "produit": "Brief",
+  "fiche": "https://loeah.com/products/brief",
+  "prix": 59.95,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h29) p9",
+  "tt": {
+   "ads": 107,
+   "fiches": 39,
+   "creation": "2026-09-28",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    31,
+    84
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -24000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:30:35+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "gym.elevifylab.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h29) p9",
+  "tt": {
+   "ads": 107,
+   "fiches": null,
+   "creation": "2026-08-16",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    21,
+    26,
+    50,
+    108,
+    88
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -24000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:30:35+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "luvanosport.com",
+  "produit": "Luvano Peptide Lash Serum",
+  "fiche": "https://luvanosport.com/products/luvano-peptide-lash-serum",
+  "prix": 9.95,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h29) p9",
+  "tt": {
+   "ads": 106,
+   "fiches": 59,
+   "creation": "2026-09-15",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    32,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -24000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:30:35+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "hu.try-natuvexa.com",
+  "produit": "NATUVEXA – Tüdőtisztító spray",
+  "fiche": "https://hu.try-natuvexa.com/products/natuvexa-tudotisztito-spray-v2",
+  "prix": 11000,
+  "devise": "HUF",
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h29) p9",
+  "tt": {
+   "ads": 106,
+   "fiches": 2,
+   "creation": "2026-09-17",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    11,
+    31,
+    77
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -24000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:30:35+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "zaviragt.com",
+  "produit": "KeraPass: El spray que atraviesa la queratina y llega a la raíz del hongo",
+  "fiche": "https://zaviragt.com/products/kerapass-el-spray-que-atraviesa-la-queratina-y-llega-a-la-raiz-del-hongo",
+  "prix": 199,
+  "devise": "GTQ",
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h29) p9",
+  "tt": {
+   "ads": 106,
+   "fiches": 19,
+   "creation": "2026-08-31",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    42,
+    27,
+    47,
+    104,
+    365,
+    301,
+    170,
+    114,
+    91,
+    125
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -24000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:30:35+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "stugansplad.se",
+  "produit": "Stugans Poncho",
+  "fiche": "https://stugansplad.se/products/stugans-poncho",
+  "prix": 599,
+  "devise": "SEK",
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h29) p9",
+  "tt": {
+   "ads": 105,
+   "fiches": 5,
+   "creation": "2026-09-10",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    14,
+    14,
+    35,
+    63,
+    90,
+    87,
+    91,
+    90,
+    95,
+    100
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -24000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:30:35+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nordvikhome.fi",
+  "produit": "Nordvik-yllätyslahja (2 yllätystä)",
+  "fiche": "https://nordvikhome.fi/products/nordvik-mystery-gave-2-overraskelser",
+  "prix": 26.95,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h29) p9",
+  "tt": {
+   "ads": 104,
+   "fiches": 31,
+   "creation": "2026-10-04",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    12,
+    31,
+    47,
+    77,
+    91,
+    125
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -24000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:30:35+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "liver-pure.com",
+  "produit": "LiverPure™",
+  "fiche": "https://liver-pure.com/products/liverpure",
+  "prix": 34.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h29) p9",
+  "tt": {
+   "ads": 103,
+   "fiches": 2,
+   "creation": "2026-08-21",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    54,
+    68,
+    117,
+    99
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -24000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:30:35+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "sadan.shop",
+  "produit": "SEOUL 1988 Serum",
+  "fiche": "https://sadan.shop/products/seoul1988",
+  "prix": 899,
+  "devise": "EGP",
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h29) p9",
+  "tt": {
+   "ads": 102,
+   "fiches": 19,
+   "creation": "2026-09-04",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    28,
+    33,
+    41,
+    59,
+    67,
+    76,
+    86,
+    93,
+    98,
+    101
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -24000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:30:35+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "thekokoon.co",
+  "produit": "Kokoon Wearable Heated Blanket",
+  "fiche": "https://thekokoon.co/products/kokoon-wearable-heated-blanket",
+  "prix": 139,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h29) p9",
+  "tt": {
+   "ads": 102,
+   "fiches": 5,
+   "creation": "2026-10-02",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    10,
+    61,
+    77,
+    77,
+    88,
+    101
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -24000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:30:35+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ploughmanpress.com",
+  "produit": "Shipping Protection",
+  "fiche": "https://ploughmanpress.com/products/shipping-protection",
+  "prix": 2.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h29) p9",
+  "tt": {
+   "ads": 102,
+   "fiches": 13,
+   "creation": "2026-10-03",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    21,
+    43,
+    57,
+    26,
+    40,
+    90
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -24000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:30:35+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "try-oyla.com",
+  "produit": "Oyla Joint Massage Cream for Stiff, Aching Knees",
+  "fiche": "https://try-oyla.com/products/joint-massage-cream",
+  "prix": 34.9,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h29) p9",
+  "tt": {
+   "ads": 101,
+   "fiches": 5,
+   "creation": "2026-10-06",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    58,
+    57,
+    20,
+    56,
+    55,
+    95
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -24000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:30:35+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lireaofficiel.co",
+  "produit": "Ceylon Cinnamon",
+  "fiche": "https://lireaofficiel.co/products/ceylon-cinnamon",
+  "prix": 29.9,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h29) p9",
+  "tt": {
+   "ads": 100,
+   "fiches": 3,
+   "creation": "2026-09-04",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    9,
+    35,
+    69,
+    90
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -24000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:30:35+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "shoprenvilo.com",
+  "produit": "4-Panel Adjustable Lumbar Support",
+  "fiche": "https://shoprenvilo.com/products/4-panel-adjustable-lumbar-support",
+  "prix": 69.99,
+  "devise": "GBP",
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h29) p9",
+  "tt": {
+   "ads": 100,
+   "fiches": 3,
+   "creation": "2026-10-10",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    9,
+    8,
+    2,
+    41,
+    52,
+    86
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -24000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:30:35+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "getmighti.com",
+  "produit": "Mighty Sleep",
+  "fiche": "https://getmighti.com/products/mighty-sleep",
+  "prix": 49.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h29) p9",
+  "tt": {
+   "ads": 100,
+   "fiches": 7,
+   "creation": "2026-09-23",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    11,
+    6,
+    15,
+    37,
+    64,
+    97
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -24000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:30:35+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "bosp.eu",
+  "produit": "Waterproofing spray 200 ml",
+  "fiche": "https://bosp.eu/products/impreg",
+  "prix": 5.8,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h29) p9",
+  "tt": {
+   "ads": 100,
+   "fiches": 151,
+   "creation": "2026-09-15",
+   "w1": "2026-09-28",
+   "visites": 410,
+   "courbe": [
+    47,
+    52,
+    53,
+    56,
+    80,
+    83,
+    100
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -24000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:30:35+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "zazureno.shop",
+  "produit": "Embroidered Floral Anarkali Maxi Gown with Sheer Dupatta",
+  "fiche": "https://zazureno.shop/products/embroidered-floral-anarkali-maxi-gown-with-dupatta",
+  "prix": 25,
+  "devise": "GBP",
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h29) p9",
+  "tt": {
+   "ads": 100,
+   "fiches": 386,
+   "creation": "2026-08-25",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    85,
+    28,
+    57,
+    100,
+    100
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -24000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:30:35+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "undertoneskin.com",
+  "produit": "The Undertone System",
+  "fiche": "https://undertoneskin.com/products/the-undertone-system",
+  "prix": 49,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h29) p9",
+  "tt": {
+   "ads": 100,
+   "fiches": 3,
+   "creation": "2026-09-04",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    55,
+    122,
+    42,
+    58,
+    79,
+    79,
+    79
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -24000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:30:35+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
