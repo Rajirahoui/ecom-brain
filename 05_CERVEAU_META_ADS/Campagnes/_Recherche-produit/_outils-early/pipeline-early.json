@@ -110683,9 +110683,22 @@
   },
   "priorite": "coachs",
   "rang": -8828,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T20:42:18+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 137,
+   "lues": 100,
+   "plus_ancienne": "2026-10-23",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T22:37+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=vardagsverket.nu"
+  },
+  "revoir_le": "2026-11-23",
+  "note_meta": "guirlandes lumineuses sans fil (SE, Noël), depuis le 23/10"
  },
  {
   "domaine": "halmerehome.com",
@@ -110723,9 +110736,21 @@
   },
   "priorite": "coachs",
   "rang": -8827,
-  "statut": "a-valider",
+  "statut": "en-validation",
   "ajoute_le": "2026-11-14T20:42:18+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 184,
+   "lues": 40,
+   "plus_ancienne": "2026-10-03",
+   "plus_1_mois": 14,
+   "plus_3_mois": 0,
+   "liens": "39× halmere-mist",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T22:37+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=halmerehome.com"
+  },
+  "note_meta": "Halmere Mist : 184 actives, 1re 03/10, 14/40 de plus d un mois, vers la fiche → reste inactives (prochaine heure Meta)"
  },
  {
   "domaine": "punevi.com",
@@ -125080,6 +125105,967 @@
   "rang": 1616,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:32:18+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "sweetpeapatterns.com",
+  "produit": "Kids Quilted Jacket Pattern, Beginner Toddler Coat Sewing Pattern",
+  "fiche": "https://sweetpeapatterns.com/products/kids-quilted-jacket-pattern-beginner-toddler-coat-sewing-pattern",
+  "prix": 9.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "C27 resserrer Jouets × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h37) p2",
+  "tt": {
+   "ads": 13,
+   "fiches": 17,
+   "creation": "2026-09-01",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    4,
+    11,
+    14,
+    12,
+    13,
+    13
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1617,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:37:15+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "miniktaraftar.com",
+  "produit": "Minik Taraftarlar İçin Yıldız Peluş Bebek Tulumu",
+  "fiche": "https://miniktaraftar.com/products/minik-taraftarlar-i%CC%87cin-yildiz-pelus-bebek-tulumu",
+  "prix": 1499,
+  "devise": "TRY",
+  "niche": "Toys & Games",
+  "passe": "C27 resserrer Jouets × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h37) p2",
+  "tt": {
+   "ads": 26,
+   "fiches": 1,
+   "creation": "2026-10-23",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    16,
+    16,
+    26,
+    24
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1618,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:37:15+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "couplescardgame.co.uk",
+  "produit": "Ultimate Date Night Bundle",
+  "fiche": "https://couplescardgame.co.uk/products/ultimate-date-night-bundle",
+  "prix": 30,
+  "devise": "GBP",
+  "niche": "Toys & Games",
+  "passe": "C27 resserrer Jouets × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h37) p2",
+  "tt": {
+   "ads": 28,
+   "fiches": 3,
+   "creation": "2026-09-01",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    21,
+    26,
+    27,
+    28,
+    28,
+    28,
+    29,
+    29,
+    27,
+    28,
+    28
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1619,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:37:15+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "theclogstoreaustralia.store",
+  "produit": "Classic McQueen Clogs",
+  "fiche": "https://theclogstoreaustralia.store/products/classic-mcqueen-clogs-theclogstoreau",
+  "prix": 89.9,
+  "devise": "AUD",
+  "niche": "Toys & Games",
+  "passe": "C27 resserrer Jouets × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h37) p2",
+  "tt": {
+   "ads": 20,
+   "fiches": 37,
+   "creation": "2026-09-09",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    1,
+    1,
+    14,
+    61,
+    55,
+    46,
+    65,
+    47,
+    25,
+    31
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1620,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:37:15+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "czerwonatalia.pl",
+  "produit": "Czerwona Talia + 3 BONUSY",
+  "fiche": "https://czerwonatalia.pl/products/czerwona-talia",
+  "prix": 59.99,
+  "devise": "PLN",
+  "niche": "Toys & Games",
+  "passe": "C27 resserrer Jouets × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h37) p2",
+  "tt": {
+   "ads": 20,
+   "fiches": 6,
+   "creation": "2026-10-20",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    16,
+    6,
+    13,
+    20
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1621,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:37:15+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kalohia.es",
+  "produit": "El Koala Relajante – Tu compañero para encontrar la calma",
+  "fiche": "https://kalohia.es/products/koala",
+  "prix": 32.95,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "C27 resserrer Jouets × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h37) p2",
+  "tt": {
+   "ads": 13,
+   "fiches": 6,
+   "creation": "2026-10-09",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    4,
+    8,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1622,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:37:15+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lumasylvan.com",
+  "produit": "🎁3-in-1 Scallion Shredder & Peeler Kitchen Tool",
+  "fiche": "https://lumasylvan.com/products/%F0%9F%8E%813-in-1-scallion-shredder-peeler-kitchen-tool",
+  "prix": 15.99,
+  "devise": "SGD",
+  "niche": "Toys & Games",
+  "passe": "C27 resserrer Jouets × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h37) p2",
+  "tt": {
+   "ads": 19,
+   "fiches": 100,
+   "creation": "2026-10-16",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    11,
+    3,
+    4,
+    5
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1623,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:37:15+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ignito-wands.com",
+  "produit": "wands",
+  "fiche": "https://ignito-wands.com/products/wands",
+  "prix": 49,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "C27 resserrer Jouets × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h37) p2",
+  "tt": {
+   "ads": 13,
+   "fiches": 4,
+   "creation": "2026-08-28",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    7,
+    7,
+    6,
+    6,
+    14,
+    14,
+    7,
+    4,
+    9,
+    12,
+    14
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1624,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:37:15+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "xn--noma-shop-35a.com",
+  "produit": "Stylo 3D pour Enfant – Filament PLA Inclus",
+  "fiche": "https://xn--noma-shop-35a.com/products/stylo-3d-pour-enfant-filament-pla-inclus",
+  "prix": 39.9,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "C27 resserrer Jouets × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h37) p2",
+  "tt": {
+   "ads": 12,
+   "fiches": 21,
+   "creation": "2026-09-11",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    20,
+    31,
+    41,
+    17,
+    0,
+    0,
+    6
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1625,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:37:15+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lochzagadek.store",
+  "produit": "Ostatni Rejs",
+  "fiche": "https://lochzagadek.store/products/ostatni-rejs",
+  "prix": 29,
+  "devise": "PLN",
+  "niche": "Toys & Games",
+  "passe": "C27 resserrer Jouets × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h37) p2",
+  "tt": {
+   "ads": 14,
+   "fiches": 4,
+   "creation": "2026-09-21",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    3,
+    5,
+    6,
+    0,
+    4,
+    7,
+    6,
+    13
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1626,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:37:15+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "pufzoo.com",
+  "produit": "Magnetic Fidget Sliders – Textured Sensory Toy",
+  "fiche": "https://pufzoo.com/products/magnetic-fidget-sliders",
+  "prix": 18.1,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "C27 resserrer Jouets × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h37) p2",
+  "tt": {
+   "ads": 25,
+   "fiches": 631,
+   "creation": "2026-08-26",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    8,
+    4,
+    4,
+    4,
+    10,
+    9,
+    18,
+    15,
+    10,
+    20,
+    23
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1627,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:37:15+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "squishy-life.com",
+  "produit": "Calendario de Adviento Squishy Life – 24 Sorpresas",
+  "fiche": "https://squishy-life.com/products/calendario-adviento-squishy-life",
+  "prix": 29990,
+  "devise": "CLP",
+  "niche": "Toys & Games",
+  "passe": "C27 resserrer Jouets × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h37) p2",
+  "tt": {
+   "ads": 23,
+   "fiches": 3,
+   "creation": "2026-10-24",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    6,
+    11,
+    17
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1628,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:37:15+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "loopies.shop",
+  "produit": "Sfæreballen™ – Svevende glede på sekunder",
+  "fiche": "https://loopies.shop/products/sfaereballen-svevende-glede-pa-sekunder",
+  "prix": 349,
+  "devise": "NOK",
+  "niche": "Toys & Games",
+  "passe": "C27 resserrer Jouets × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h37) p2",
+  "tt": {
+   "ads": 18,
+   "fiches": 1,
+   "creation": "2026-09-11",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    26,
+    9,
+    26,
+    18,
+    26,
+    21,
+    23,
+    23,
+    17
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1629,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:37:15+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "52ejszaka.eu",
+  "produit": "52 éjszaka: Teljes kiadás + 3 bónusz",
+  "fiche": "https://52ejszaka.eu/products/52-ejszaka",
+  "prix": 3299,
+  "devise": "HUF",
+  "niche": "Toys & Games",
+  "passe": "C27 resserrer Jouets × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h37) p2",
+  "tt": {
+   "ads": 22,
+   "fiches": 6,
+   "creation": "2026-10-19",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    23,
+    23
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1630,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:37:15+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "miniwe.shop",
+  "produit": "Fully Custom Single-Person Figurine from Photo",
+  "fiche": "https://miniwe.shop/products/miniwe-draft-full-custom-one-person",
+  "prix": 89.9,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "C27 resserrer Jouets × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h37) p2",
+  "tt": {
+   "ads": 13,
+   "fiches": 43,
+   "creation": "2026-09-25",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    17,
+    17,
+    11,
+    15
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1631,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:37:15+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "zonacompra-8357.myshopify.com",
+  "produit": "Bolsa Carrito 2 en 1 | Bolsa de Compras Plegable con Ruedas",
+  "fiche": "https://zonacompra-8357.myshopify.com/products/bolsa-carrito-2-en-1-bolsa-de-compras-plegable-con-ruedas",
+  "prix": 49.5,
+  "devise": "PEN",
+  "niche": "Toys & Games",
+  "passe": "C27 resserrer Jouets × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h37) p2",
+  "tt": {
+   "ads": 14,
+   "fiches": 9,
+   "creation": "2026-09-20",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    22,
+    8,
+    5,
+    4,
+    9
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1632,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:37:15+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "shopnoveltia.com",
+  "produit": "Noveltia™ - RC Paper Airplane Kit",
+  "fiche": "https://shopnoveltia.com/products/noveltia-rc-paper-airplane-kit",
+  "prix": 34.95,
+  "devise": "GBP",
+  "niche": "Toys & Games",
+  "passe": "C27 resserrer Jouets × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h37) p2",
+  "tt": {
+   "ads": 23,
+   "fiches": 1,
+   "creation": "2026-10-27",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    22,
+    22
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1633,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:37:15+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tikkoh.com",
+  "produit": "⚡ Convierte cualquier pared en tu zona de entrenamiento",
+  "fiche": "https://tikkoh.com/products/maquina-boxeo-con-musica-4pads",
+  "prix": 34.99,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "C27 resserrer Jouets × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h37) p2",
+  "tt": {
+   "ads": 22,
+   "fiches": 9,
+   "creation": "2026-09-18",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    15,
+    22,
+    25
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1634,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:37:15+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "speelkluis.nl",
+  "produit": "Oma's kersthuis",
+  "fiche": "https://speelkluis.nl/products/omas-kersthuis",
+  "prix": 54.99,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "C27 resserrer Jouets × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h37) p2",
+  "tt": {
+   "ads": 23,
+   "fiches": 32,
+   "creation": "2026-10-30",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    14,
+    21
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1635,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:37:15+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nookio.fr",
+  "produit": "Plipilote – Kit avion en papier télécommandé",
+  "fiche": "https://nookio.fr/products/kit-avion-papier-telecommande",
+  "prix": 49.99,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "C27 resserrer Jouets × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h37) p2",
+  "tt": {
+   "ads": 15,
+   "fiches": 1,
+   "creation": "2026-10-19",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    9,
+    13,
+    15
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1636,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:37:15+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "clubpecado.store",
+  "produit": "3-en-1 pour les couples — Cartes de préliminaires | Cartes d'actions | Positions",
+  "fiche": "https://clubpecado.store/products/3-en-1-pour-les-couples-cartes-de-preliminaires-cartes-dactions-positions",
+  "prix": 19.9,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "C27 resserrer Jouets × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h37) p2",
+  "tt": {
+   "ads": 18,
+   "fiches": 6,
+   "creation": "2026-08-28",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    106,
+    198,
+    135,
+    142,
+    99,
+    47,
+    14
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1637,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:37:15+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lacopadeoro.cl",
+  "produit": "COPA",
+  "fiche": "https://lacopadeoro.cl/products/copa",
+  "prix": 3000,
+  "devise": "CLP",
+  "niche": "Toys & Games",
+  "passe": "C27 resserrer Jouets × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h37) p2",
+  "tt": {
+   "ads": 16,
+   "fiches": 1,
+   "creation": "2026-08-28",
+   "w1": "2026-09-07",
+   "visites": 7602,
+   "courbe": [
+    18,
+    23,
+    9,
+    26,
+    67,
+    55,
+    117,
+    81,
+    9,
+    13
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1638,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:37:15+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "hemmeligenaetter.shop",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Toys & Games",
+  "passe": "C27 resserrer Jouets × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h37) p2",
+  "tt": {
+   "ads": 23,
+   "fiches": null,
+   "creation": "2026-10-30",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    2,
+    22,
+    21
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1639,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:37:15+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ogretmensepetim.com",
+  "produit": "Kılavuz Çizgili Tahta Magneti",
+  "fiche": "https://ogretmensepetim.com/products/kilavuz-cizgili-tahta-magneti",
+  "prix": 549.9,
+  "devise": "TRY",
+  "niche": "Toys & Games",
+  "passe": "C27 resserrer Jouets × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h37) p2",
+  "tt": {
+   "ads": 27,
+   "fiches": 50,
+   "creation": "2026-08-27",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    27,
+    27,
+    27,
+    27
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1640,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:37:15+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "maisonnautilus.com",
+  "produit": "COLORÊVE™ – LA COUVERTURE QUI TRANSFORME LE COLORIAGE EN MOMENT MAGIQUE",
+  "fiche": "https://maisonnautilus.com/products/la-couverture-a-colorier",
+  "prix": 49.9,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "C27 resserrer Jouets × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h37) p2",
+  "tt": {
+   "ads": 12,
+   "fiches": 1,
+   "creation": "2026-09-05",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    4,
+    0,
+    0,
+    3,
+    0,
+    0,
+    2,
+    3,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1641,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:37:15+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "twojazabawka.pl",
+  "produit": "CRUNCHY Chrupiąca Gruszka ASMR",
+  "fiche": "https://twojazabawka.pl/products/gniotek-gruszka-zielona-miekka-antystresowa-asmr",
+  "prix": 34.99,
+  "devise": "PLN",
+  "niche": "Toys & Games",
+  "passe": "C27 resserrer Jouets × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h37) p2",
+  "tt": {
+   "ads": 19,
+   "fiches": 96,
+   "creation": "2026-08-25",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    9,
+    6,
+    11,
+    15,
+    17,
+    18,
+    21,
+    25,
+    23,
+    19
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1642,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:37:15+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "beloova.nl",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "C27 resserrer Jouets × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h37) p2",
+  "tt": {
+   "ads": 12,
+   "fiches": 1,
+   "creation": "2026-08-22",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1643,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:37:15+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kidorausa.myshopify.com",
+  "produit": "Kidora Scented Mop Soap",
+  "fiche": "https://kidorausa.myshopify.com/products/kidora-scented-mop-soap",
+  "prix": 39.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "C27 resserrer Jouets × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h37) p2",
+  "tt": {
+   "ads": 12,
+   "fiches": 2,
+   "creation": "2026-09-18",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    3,
+    3,
+    11,
+    9,
+    0,
+    2,
+    3,
+    6,
+    7
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1644,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:37:15+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "viconu.com",
+  "produit": "Squishy Antiestrés XXL de Efecto Lento — 13 Diseños Divertidos",
+  "fiche": "https://viconu.com/products/hot-sale-squishy-maltose-stress-balls-sensory-ball-slow-rise-squishy-transparent-ball-for-adults-hand-exercise-squeeze-gifts",
+  "prix": 14.95,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "C27 resserrer Jouets × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h37) p2",
+  "tt": {
+   "ads": 13,
+   "fiches": 34,
+   "creation": "2026-08-24",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    2,
+    1,
+    0,
+    0,
+    0,
+    0,
+    4,
+    10,
+    10,
+    11,
+    13,
+    13
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1645,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:37:15+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "somosaquarella.com",
+  "produit": "Kit Creativo de Acuarela Antiestrés",
+  "fiche": "https://somosaquarella.com/products/libro-para-colorear-anti-estres",
+  "prix": 23990,
+  "devise": "CLP",
+  "niche": "Toys & Games",
+  "passe": "C27 resserrer Jouets × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h37) p2",
+  "tt": {
+   "ads": 18,
+   "fiches": 3,
+   "creation": "2026-10-20",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    10,
+    11,
+    14,
+    17
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1646,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:37:15+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mystikesnychtes.shop",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Toys & Games",
+  "passe": "C27 resserrer Jouets × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h37) p2",
+  "tt": {
+   "ads": 20,
+   "fiches": null,
+   "creation": "2026-10-31",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    5,
+    38,
+    16
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1647,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:37:15+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "casadediciembre.com",
+  "produit": "Calendario de Adviento Belén – Pack regalo",
+  "fiche": "https://casadediciembre.com/products/calendario-adviento-belen",
+  "prix": 49.99,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "C27 resserrer Jouets × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h37) p2",
+  "tt": {
+   "ads": 25,
+   "fiches": 9,
+   "creation": "2026-10-01",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    1,
+    4,
+    5,
+    15,
+    17,
+    44,
+    33
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1648,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:37:15+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "rpgtabletopsstore.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Toys & Games",
+  "passe": "C27 resserrer Jouets × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h37) p2",
+  "tt": {
+   "ads": 18,
+   "fiches": null,
+   "creation": "2026-10-09",
+   "w1": "2026-10-12",
+   "visites": 2334,
+   "courbe": [
+    25,
+    25,
+    24,
+    22,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1649,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:37:15+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
