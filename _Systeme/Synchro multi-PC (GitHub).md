@@ -67,6 +67,10 @@ sh "_Scripts/sync-git.sh" push     # envoyer ce PC
 6. **Relancer la recherche Early Market** depuis le nouveau dossier, avec le prompt `05_CERVEAU_META_ADS/Campagnes/_Recherche-produit/_outils-early/cron-recherche-early.txt`. Ses chemins sont maintenant relatifs à la racine d'Ecom Brain.
 7. **Ne plus travailler dans l'ancien dossier `Obsidian Meta 1`.** Le renommer en « Obsidian Meta (ancien) » pour éviter de s'y tromper.
 8. **Installer les skills (plugins).** Les plugins Claude Code (superpowers, marketing-skills, claude-seo, ui-ux-pro-max, Shopify, etc.) s'installent par PC, dans `%USERPROFILE%\.claude`, hors du vault. La synchro ne les transporte donc pas. Depuis le 2026-11-10, la liste est déclarée dans `.claude/settings.json` du vault (`extraKnownMarketplaces` + `enabledPlugins`). Fermer puis rouvrir Claude Code dans Ecom Brain : il propose d'installer les marketplaces puis les plugins, accepter tout. S'il ne propose rien, taper `/plugin`, ajouter chaque marketplace de la liste et installer chaque plugin à la main. Contrôle : `/plugin` doit lister les 10 plugins.
+9. **Équipe Ads (omar, hamid, ziad, yassine).** Depuis le 2026-11-14, les 4 agents (`.claude/agents/`), leurs 10 skills (`.claude/skills/`) et leur dossier de travail (`05_CERVEAU_META_ADS/Equipe_Ads/`) sont dans le vault : la synchro les apporte. Ne pas lancer `install.ps1` du pack, qui recréerait des copies en double hors du vault. Sur le PC, il reste seulement :
+   - **ffmpeg** (`winget install Gyan.FFmpeg`), pour le contrôle des vidéos ;
+   - les 3 clés en variables d'environnement utilisateur, tapées par Raji dans PowerShell, jamais dans le chat ni dans un fichier du vault : `setx KIE_API_KEY "..."`, `setx ELEVENLABS_API_KEY "..."`, `setx GEMINI_API_KEY "..."`. Fermer puis rouvrir Claude Code pour qu'il les voie.
+   - Contrôle : `cd "05_CERVEAU_META_ADS/Equipe_Ads"` puis `python outils/kie.py solde` affiche le solde Kie.
 
 ## Ajouter un plugin
 
