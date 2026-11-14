@@ -765,4 +765,6 @@ Prochaine passe : coach-trendtrack — par le SITE (budget API de Raji presque �
 
 - 14/11 ≈ 17h24 — **Meta** — pressureaus.com rejeté (nettoyeur HP sans fil : 53 pubs avant J-90, dès 02/2025) ; getlemuvia.com rejeté (gaine post-partum : 276 pubs avant J-90, dès 06/2024) ; mymanifestly.com (bracelet « abondance ») 548 actives, 1re 27/09 → vérifier le mot-clé ; kisera.store (griotte, articulations) 572 → vérifier « tart cherry ». **TT C16 niche Voyage** × créées < 90 j × ≥ 30 ads = 22 boutiques ; 15 en file.
 
+- 14/11 ≈ 17h29 — **Meta** — mymanifestly.com (bracelet abondance : 378 pubs avant J-90) et kisera.store + tryilyra.com (griotte : 483 pubs avant J-90, dès 2021) → rejetés ; alorance.com (généraliste) et verolis.de (patchs dos, advertoriaux « neurologue ») → rejetés ; **belluna.cz** (culotte menstruelle, CZ) 537 actives, 1re 22/08 → vérifier « period underwear ». **TT C17 niche Loisirs créatifs** × créées < 90 j × ≥ 30 ads = 181 boutiques ; p1 : 9 nouvelles (34 déjà en file).
+
 Prochaine passe : Meta reprend à 16h58 (témoin puis file « coachs » : kurohealth.de, izvorulsanatatii.ro…). TT : C11 niche Électronique, C12 Sports & Plein air, C13 Auto, C14 Beauté, puis Bébé (nicheSubs), puis langues de / es / it / nl, prix du best-seller 30-100, Pépites (weekly-gems) et Top Scaling ; pages 2 de C2, C3, C8 quand les niches seront faites.

@@ -1,0 +1,195 @@
+{
+ "url": "https://www.temu.com/fr/tabouret-de-bar--en-tissu--tabouret-haut-rembourr%C3%A9-avec-pieds-en-bois--pour-comptoir--g-604285689500732.html",
+ "goodsId": 604285689500732,
+ "name": "Tabouret de bar scandinave en tissu vert olive, tabouret haut rembourré avec pieds en bois massif pour comptoir, cuisine et café",
+ "price": "171,07€",
+ "sold": 0,
+ "gallery": [
+  "https://img-eu.kwcdn.com/local-goods-img/113b2a78/1910e2b1-a934-4653-80aa-d7c610f4d0f5/80834da8e52a9fef772ca2f6c2fc35fe.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/abf92357/de84c66f-88d5-4ab4-87ce-1600b97b94cd/2a7e72bac869414bcc8fe72c756b0515.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/4ae3d912/1eb02529-80f5-4f72-9089-5a1342f07da3/1857a93d7151e2eb1626470e8e4a0eb1.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/c3303c63/4d7592fe-90b4-4a0f-a7d9-d53f0a41e400/d8303415424f095e021c2f9dd5bed5df.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/26246e7c/96a73d88-a4fd-4209-a7af-021d2e68e301/ab0faaed9f607494233ae0e812a665a1.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/fe88a6e4/a6a71931-c178-4c84-9865-2575a3831c13/e69c50d7b03a9953137ac5eb32f185b2.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/869a54bd/df70b5d4-edba-4086-be51-26442b454a5d/0b57cef93f1a3b6f050c8ca6dc29c9f0.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/cdf772eb/0f7b83cc-7a2e-4729-8f66-014b4553e3b1/3626cb9f2fa8cb3bc129c128afc3718f.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/93a76b24/884f1396-f1e8-44a1-8ffe-851d09940c5e/e0508a5f5ba66dbc33fe0683bc9e0454.jpeg.a.jpg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Autre matériel",
+    "Panneau à base de bois"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Matériau du siège",
+   "values": [
+    "matériaux de revêtement"
+   ],
+   "refPid": 684,
+   "referenceId": 0
+  },
+  {
+   "key": "Caractéristiques du tabouret de bar",
+   "values": [
+    "Ajustable"
+   ],
+   "refPid": 685,
+   "referenceId": 0
+  },
+  {
+   "key": "Matériau du cadre",
+   "values": [
+    "Métal"
+   ],
+   "refPid": 186,
+   "referenceId": 0
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Contemporain"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Espèces d'arbres",
+   "values": [
+    "Bois dur"
+   ],
+   "refPid": 4097,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Type de formation de bois",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 4098,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Marque",
+   "values": [
+    "FAUMRTA"
+   ],
+   "refPid": 1960,
+   "referenceId": 110024343155
+  },
+  {
+   "key": "Propriétés de la batterie",
+   "values": [
+    "Sans batterie"
+   ],
+   "refPid": 2153,
+   "referenceId": 0
+  },
+  {
+   "key": "Assemblé ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 6495,
+   "referenceId": 0
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "VQMG733X28"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "Guangdong, China"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "text": "Le dossier haut incurvé et la structure des accoudoirs enveloppants s'adaptent aux contours du corps, offrant un excellent soutien lombaire pour minimiser la fatigue lors d'une assise prolongée\nLe siège est recouvert d'un tissu en lin finement texturé, qui est doux pour la peau, respirant et adapté à toutes les saisons. Il évite une sensation d'étouffement et améliore le confort général\nLe coussin est rembourré de mousse à haute densité, garantissant qu'il conserve sa forme même après une utilisation prolongée. Il offre un soutien stable tout en procurant une expérience d'assise douce et confortable\nLes pieds, fabriqués en bois d'hévéa de haute qualité avec un grain naturel, sont robustes et durables. Le design intègre une protection antidérapante et une résistance aux rayures sur le sol, améliorant la capacité de charge et la stabilité\nAvec une tige de repose-pieds à une hauteur optimale, il permet une position naturelle des jambes et améliore le confort d'assise. Idéal"
+  },
+  {
+   "text": "pour les comptoirs de bar, les îlots de cuisine, les bars et les espaces de détente\nMinimalisme nordique polyvalent\nUn siège beige clair associé à des pieds en bois naturel offre une esthétique épurée et élégante qui s'intègre parfaitement à divers styles d'intérieur\nTabourets de cuisine et de bar multifonctionnels\nCes tabourets accrocheurs sont vendus par paire (ensemble de deux pièces) et sont parfaits comme sièges supplémentaires pour votre îlot de cuisine, votre bar à domicile ou votre café, ou comme sièges temporaires élégants dans une zone de réception de bureau\nPoids et dimensions\n\nPoids et dimensions\nMatériau de revêtement : Lin\nCapacité de poids : 150 kg\nMatériau du cadre : Cadre en fer\nAccoudoirs inclus : Oui\nCouleur des pieds : noir\nCoussin de siège rembourré inclus : Oui\nMatériau des pieds : Fer\nPays d'origine : Chine\nTaille du produit : 58,5 x 55 x 104 cm\nHauteur du siège : 75 cm\nLargeur du siège : 40 cm\nProfondeur du siège : 43,5 cm\nPoids net/brut : 13 / 15,75 kg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/b79ea38e/d7e26bfe-ee9b-47cc-8799-9ac3a542780d/80834da8e52a9fef772ca2f6c2fc35fe.jpeg.a.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/d64fa99d/564c73be-4138-4be6-96ba-0526ef1f3645/2a7e72bac869414bcc8fe72c756b0515.jpeg.a.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/48cd9bc1/8effcb36-2b37-4005-b59c-558f343b2c6e/1857a93d7151e2eb1626470e8e4a0eb1.jpeg.a.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/8162d662/5971a855-3769-424b-a17d-518f3bf04539/d8303415424f095e021c2f9dd5bed5df.jpeg.a.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/290b1c2e/90aaeb47-ee8a-4306-a76e-e222ffd69c14/ab0faaed9f607494233ae0e812a665a1.jpeg.a.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/7e0564c8/8a298281-8502-4197-a935-bf3ccb0bb674/e69c50d7b03a9953137ac5eb32f185b2.jpeg.a.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/2536a0f/6db0b9d6-970d-46d0-9816-f89861a11331/0b57cef93f1a3b6f050c8ca6dc29c9f0.jpeg.a.jpg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Articles:Vert + Lin",
+   "price": "171,07€",
+   "stock": 34
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 1446,
+  "boutique_score": 4.4
+ },
+ "reviews": []
+}
