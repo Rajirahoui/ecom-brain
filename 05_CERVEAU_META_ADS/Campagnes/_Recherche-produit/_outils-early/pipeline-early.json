@@ -64077,5 +64077,67 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T01:28:23+01:00",
   "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "bestrong.se",
+  "produit": "BeStrong™ – Mammas sätt att finnas där utan att tränga sig på",
+  "fiche": "https://bestrong.se/products/bestrong2",
+  "prix": 399,
+  "devise": "SEK",
+  "niche": "Gifts & Events",
+  "passe": "site : Gifts & Events 0-9 ads (tri spend, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-09-07",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    13,
+    20,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:38:20+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "106 ads TT au total (13 → 20) ; nature à préciser (cadeau « maman », bijou ?)"
+ },
+ {
+  "domaine": "amarmelhor.com",
+  "produit": "FRASCO COM 100 PLANOS PARA CASAIS",
+  "fiche": "https://amarmelhor.com/products/frasco",
+  "prix": 25.98,
+  "devise": "EUR",
+  "niche": "Gifts & Events",
+  "passe": "site : Gifts & Events 0-9 ads (tri spend, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 5,
+   "creation": "2026-09-24",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:38:20+01:00",
+  "par": "session principale (TT sans agent)"
  }
 ]
