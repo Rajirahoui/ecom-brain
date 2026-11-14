@@ -757,4 +757,6 @@ Prochaine passe : coach-trendtrack — par le SITE (budget API de Raji presque �
 - 14/11 ≈ 16h49 — **TT C12 niche Sports & Plein air** × créées < 90 j × ≥ 30 ads = 55 boutiques ; p1 : 33 en file + 8 remontées.
 - 14/11 ≈ 16h59 — **Meta** (témoin 613 ✅) — kurohealth.de (ail noir, advertoriaux tension) et elfoyo.com (« nerf vague », advertoriaux dépression) → rejetés (allégations santé) ; rorilio.com, helvia-shop.com → rejetés (généralistes, pubs depuis fin 10 / 06/11).
 
+- 14/11 ≈ 17h06 — **Meta** — izvorulsanatatii.ro (compléments RO), raresgrace.com, keepfbshop.com → rejetés (généralistes) ; mens.everdries.com → rejeté (marque Everdries depuis 11/2025) ; **scandicheat.com** (fiche unique « bold », DK/NO/FI/SE) 608 actives toutes depuis le 23/10 → relire le 23/11. **TT C13 niche Auto** × créées < 90 j × ≥ 30 ads = 49 boutiques ; p1 : 28 en file + 4 remontées.
+
 Prochaine passe : Meta reprend à 16h58 (témoin puis file « coachs » : kurohealth.de, izvorulsanatatii.ro…). TT : C11 niche Électronique, C12 Sports & Plein air, C13 Auto, C14 Beauté, puis Bébé (nicheSubs), puis langues de / es / it / nl, prix du best-seller 30-100, Pépites (weekly-gems) et Top Scaling ; pages 2 de C2, C3, C8 quand les niches seront faites.
