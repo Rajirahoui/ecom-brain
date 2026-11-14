@@ -35,6 +35,11 @@ def test_erreurs(html, attendu):
     assert any(attendu in e for e in d.controler(html, **CTX)), d.controler(html, **CTX)
 
 
+def test_exactement_deux_liens_mere_et_produit_suivant():
+    html = OK.replace("</a> et le", '</a>, nos <a href="/collections/tabouret-de-bar-exterieur">tabourets de bar d\'extérieur</a> et le')
+    assert any("liens : 3" in e for e in d.controler(html, **CTX)), d.controler(html, **CTX)
+
+
 def test_h1_interdit():
     assert any("H1" in e for e in d.controler("<h1>Tabouret de bar</h1>" + OK, **CTX))
 

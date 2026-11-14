@@ -1,7 +1,7 @@
 """Descriptions SEO des fiches produits du store tabouret de bar : contrôle, envoi, passage en actif.
 
 Source de vérité : Niches/tabouret-de-bar/fiches-produits/<slug>.json, champ `description_html`.
-Maillage (méthode du cerveau 01, § 6) : chaque fiche lie sa collection mère (1er tag) et le produit
+Maillage (méthode du cerveau 01, § 6) : chaque fiche porte exactement 2 liens, sa collection mère (1er tag) et le produit
 suivant d'une boucle fermée unique, triée par collection mère dans l'ordre du méga-menu, puis par handle.
 
     python -I _Scripts/tb_descriptions_seo.py <slug>...              # contrôle
@@ -23,7 +23,7 @@ MOT_CLE = re.compile(r"\btabourets?( hauts?)? de bar\b")
 INTERDITS = ["livraison", "gratuit", "garantie", "fait main", "[", "data-start"]
 MOTS_MIN, MOTS_MAX = 220, 500
 GRAS_MIN, GRAS_MAX = 4, 10
-LIENS_MAX = 4
+LIENS = 2  # méthode du cerveau 01, § 6 : la collection mère et le produit suivant, rien de plus
 SEM_MIN = 4
 
 
@@ -85,8 +85,8 @@ def controler(html: str, mere: str, suivant: str, produits: set[str], collection
     for g in sorted({g for g in gras if gras.count(g) > 1}):
         err.append(f"<strong> en double : {g}")
     liens = re.findall(r'href="([^"]+)"', html)
-    if len(liens) > LIENS_MAX:
-        err.append(f"liens : {len(liens)} ({LIENS_MAX} au plus)")
+    if len(liens) != LIENS:
+        err.append(f"liens : {len(liens)} ({LIENS} : collection mère et produit suivant)")
     for u in liens:
         m = re.fullmatch(r"/(collections|products)/([a-z0-9-]+)", u)
         connus = collections if m and m.group(1) == "collections" else produits

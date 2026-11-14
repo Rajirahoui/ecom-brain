@@ -41656,9 +41656,22 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T21:59:12+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 3,
+   "lues": 3,
+   "plus_ancienne": "2026-11-11",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "3× gomitas-vitamina-d",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T14:50+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=storexley.com"
+  },
+  "revoir_le": "2026-12-11",
+  "note_meta": "trop petit et trop jeune : 3 actives depuis le 11/11 ; ⚠️ complément alimentaire (vitamine D)"
  },
  {
   "domaine": "vozley.com",
@@ -55089,9 +55102,22 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:29:31+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "lues": 0,
+   "plus_ancienne": null,
+   "plus_1_mois": null,
+   "plus_3_mois": null,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T14:50+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=knuddelfreunde.com"
+  },
+  "revoir_le": "2026-11-21",
+  "note_meta": "0 pub active (profil Meta neuf, témoin 611 OK)"
  },
  {
   "domaine": "punchtempo.com",
@@ -57077,9 +57103,22 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:44:43+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 3,
+   "lues": 3,
+   "plus_ancienne": "2026-11-11",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "3× moto-carro-recargable",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T14:50+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=mercagoco.com"
+  },
+  "revoir_le": "2026-12-11",
+  "note_meta": "trop petit et trop jeune : 3 actives depuis le 11/11"
  },
  {
   "domaine": "azrola.com",
@@ -59125,9 +59164,22 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:59:43+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 3,
+   "lues": 3,
+   "plus_ancienne": "2026-11-11",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "3× bloxy-turkce-kupler",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T14:50+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=bloxyedu.com"
+  },
+  "revoir_le": "2026-12-11",
+  "note_meta": "trop petit et trop jeune : 3 actives depuis le 11/11 (cubes éducatifs, TR)"
  },
  {
   "domaine": "littleandfun.com",
