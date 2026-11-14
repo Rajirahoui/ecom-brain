@@ -13,7 +13,8 @@ Clé Kie : variable KIE_API_KEY, sinon ~/.kie.env (hors vault). Elle n'est jamai
   python b002.py cles [ids|plans]     PAYANT : retouche des clés (4 cr chacune) ; --dry-run = requêtes imprimées, rien d'envoyé
   python b002.py verif [ids|plans]    contrôle de chaque clé contre la source (gratuit) -> _travail/verif/
   python b002.py grok [segs|plans]    PAYANT : un tirage Grok d'1 s par segment (4,5 cr) ; --dry-run idem
-  python b002.py assembler            tdn-B002-ardoise.mp4 + contrôles (gratuit)
+  python b002.py apercu P04 [P14]     source | B002 côte à côte pour un plan, à regarder avant les autres tirages (gratuit)
+  python b002.py assembler            tdn-B002-ardoise.mp4 + contrôles (gratuit) ; --mode proche|fondu (défaut fondu)
 Options : --refaire (archive l'essai précédent en -eN, jamais d'effacement), --motif "..." (obligatoire dès le 3e essai),
           --dry-run, --force (grok sur des clés non validées : interdit sans accord écrit d'omar).
 Garde-fou : chaque appel payant est refusé si la dépense cumulée du registre _travail/depenses.jsonl (crédits réels, sinon
@@ -521,6 +522,30 @@ def _images_clip(p, n, mode):
     return [Image.fromarray(np.clip(o, 0, 255).astype(np.uint8)) for o in out]
 
 
+def images_rendu(segs, mode):
+    """Images finales d'une suite de segments : clé de début + intérieur Grok recalé ; clé de fin en dernière image du plan."""
+    for s in segs:
+        yield Image.open(CLES / f"cle-{s['ka']:04d}.png")
+        yield from _images_clip(CLIPS / f"{s['id']}.mp4", s['kb'] - s['ka'] - 1, mode)
+        if s['fin_plan']: yield Image.open(CLES / f"cle-{s['kb']:04d}.png")
+
+
+def apercu(plans, mode='fondu'):
+    """Plan par plan, source | B002 côte à côte à 30 i/s (_travail/apercu-Pxx.mp4) : on regarde si le trait suit le feutre
+    avant de tirer les autres plans (gratuit)."""
+    for pid, a, b, genre, _ in [p for p in PLANS if p[0] in plans]:
+        src = images_source(range(a, b + 1)); cible = T / f'apercu-{pid}.mp4'
+        with av.open(str(cible), 'w') as out:
+            st = out.add_stream('libx264', rate=FPS); st.width, st.height, st.pix_fmt = W, H // 2, 'yuv420p'; st.options = {'crf': '18'}
+            for j, im in enumerate(images_rendu([s for s in segments() if s['plan'] == pid], mode)):
+                duo = Image.new('RGB', (W, H // 2)); duo.paste(src[a + j].resize((W // 2, H // 2)), (0, 0))
+                duo.paste(im.convert('RGB').resize((W // 2, H // 2)), (W // 2, 0))
+                for q in st.encode(av.VideoFrame.from_image(duo)): out.mux(q)
+            for q in st.encode(): out.mux(q)
+        assert j == b - a, (pid, j, b - a)
+        print('aperçu :', cible, b - a + 1, 'images')
+
+
 def assembler(mode='fondu'):
     """Chaque segment = sa clé de début + les images intérieures de Grok, au nombre d'images d'origine ; la dernière image
     d'un plan est sa clé de fin. Total 1230 images, coupes aux mêmes images que la source. Écrit au fil de l'eau
@@ -536,10 +561,7 @@ def assembler(mode='fondu'):
             petites.append(np.asarray(im.resize((90, 160))).astype(np.float32))
             for p in st.encode(av.VideoFrame.from_image(im)): out.mux(p)
             n += 1
-        for s in segments():
-            ecrire(Image.open(CLES / f"cle-{s['ka']:04d}.png"))
-            for im in _images_clip(CLIPS / f"{s['id']}.mp4", s['kb'] - s['ka'] - 1, mode): ecrire(im)
-            if s['fin_plan']: ecrire(Image.open(CLES / f"cle-{s['kb']:04d}.png"))
+        for im in images_rendu(segments(), mode): ecrire(im)
         for p in st.encode(): out.mux(p)
     assert n == N_IMAGES, n
     src = images_source(pas)
@@ -590,4 +612,5 @@ if __name__ == '__main__':
     elif cmd == 'verif': verif(choix)
     elif cmd == 'grok': grok(choix, refaire, motif, dry, force)
     elif cmd == 'assembler': assembler(mode)
+    elif cmd == 'apercu': apercu(choix, mode)
     else: print(__doc__)
