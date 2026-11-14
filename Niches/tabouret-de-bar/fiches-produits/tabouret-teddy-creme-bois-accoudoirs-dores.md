@@ -1,14 +1,14 @@
 ---
 type: fiche-produit
 niche: "Tabouret de bar"
-produit: "Tabouret de bar bouclette crème et doré, lot de 2"
+produit: "Tabouret de bar bouclette crème, accoudoirs dorés"
 fournisseur: "Temu 604043023847068"
 carrousel: "assets/carrousels/tabouret-teddy-creme-bois-accoudoirs-dores-v1/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-teddy-creme-bois-accoudoirs-dores.json"
 ---
 
-# Fiche produit — Tabouret de bar bouclette crème et doré, lot de 2
+# Fiche produit — Tabouret de bar bouclette crème, accoudoirs dorés
 
 > Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-teddy-creme-bois-accoudoirs-dores.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
 > Chiffres = fournisseur (`refs/temu-604043023847068/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
@@ -17,8 +17,8 @@ source_donnees: "tabouret-teddy-creme-bois-accoudoirs-dores.json"
 
 | Champ | Valeur |
 |---|---|
-| Titre (H1) | Tabouret de bar bouclette crème et doré, lot de 2 |
-| Titre SEO (49 car.) | Tabouret de bar bouclette crème et doré, lot de 2 |
+| Titre (H1) | Tabouret de bar bouclette crème, accoudoirs dorés |
+| Titre SEO (49 car.) | Tabouret de bar bouclette crème, accoudoirs dorés |
 | Meta description (136 car.) | Lot de 2 tabourets de bar scandinaves : tissu bouclé crème, dossier et accoudoirs en métal doré, pieds en bois massif, assise à 67,5 cm. |
 | URL | `/products/tabouret-de-bar-scandinave-boucle-creme-bois-accoudoirs-dores-lot-de-2` |
 | Collections (tags) | tabouret-de-bar-scandinave, tabouret-de-bar-blanc-et-bois, tabouret-de-bar-blanc, tabouret-de-bar-bois, tabouret-de-bar-dore, tabouret-de-bar-avec-accoudoir, tabouret-de-bar-avec-dossier, tabouret-de-bar-tissu, tabouret-de-bar-design, tabouret-de-bar-design-italien, chaise-de-bar, chaise-de-bar-scandinave, chaise-de-bar-bois, chaise-de-bar-doree, chaise-de-bar-avec-accoudoir, chaise-de-bar-tissu, chaise-de-bar-confortable |

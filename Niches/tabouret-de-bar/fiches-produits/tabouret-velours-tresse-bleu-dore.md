@@ -1,14 +1,14 @@
 ---
 type: fiche-produit
 niche: "Tabouret de bar"
-produit: "Tabouret de bar doré et velours bleu tressé, lot de 2"
+produit: "Tabouret de bar doré, velours bleu tressé"
 fournisseur: "Temu 604165178808964"
 carrousel: "assets/carrousels/tabouret-velours-tresse-bleu-dore-v1/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-velours-tresse-bleu-dore.json"
 ---
 
-# Fiche produit — Tabouret de bar doré et velours bleu tressé, lot de 2
+# Fiche produit — Tabouret de bar doré, velours bleu tressé
 
 > Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-velours-tresse-bleu-dore.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
 > Chiffres = fournisseur (`refs/temu-604165178808964/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
@@ -17,8 +17,8 @@ source_donnees: "tabouret-velours-tresse-bleu-dore.json"
 
 | Champ | Valeur |
 |---|---|
-| Titre (H1) | Tabouret de bar doré et velours bleu tressé, lot de 2 |
-| Titre SEO (53 car.) | Tabouret de bar doré et velours bleu tressé, lot de 2 |
+| Titre (H1) | Tabouret de bar doré, velours bleu tressé |
+| Titre SEO (41 car.) | Tabouret de bar doré, velours bleu tressé |
 | Meta description (131 car.) | Lot de 2 tabourets de bar en velours bleu : dossier tressé, pied et repose-pieds dorés, assise réglable de 56 à 77 cm avec manette. |
 | URL | `/products/tabouret-de-bar-velours-bleu-tresse-dore-lot-de-2` |
 | Collections (tags) | tabouret-de-bar-velours, tabouret-de-bar-bleu, tabouret-de-bar-dore, tabouret-de-bar-reglable, tabouret-de-bar-avec-dossier, tabouret-de-bar-design, tabouret-de-bar-cuisine, chaise-de-bar, chaise-de-bar-velours, chaise-de-bar-doree, chaise-de-bar-reglable, chaise-de-bar-design, tabouret-de-bar-design-italien |

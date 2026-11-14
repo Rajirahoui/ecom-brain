@@ -1,14 +1,14 @@
 ---
 type: fiche-produit
 niche: "Tabouret de bar"
-produit: "Tabouret de bar velours caramel réglable, lot de 2"
+produit: "Tabouret de bar velours caramel réglable"
 fournisseur: "Temu 609430003368149"
 carrousel: "assets/carrousels/tabouret-velours-caramel-reglable-v1/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-velours-caramel-reglable.json"
 ---
 
-# Fiche produit — Tabouret de bar velours caramel réglable, lot de 2
+# Fiche produit — Tabouret de bar velours caramel réglable
 
 > Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-velours-caramel-reglable.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
 > Chiffres = fournisseur (`refs/temu-609430003368149/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
@@ -17,8 +17,8 @@ source_donnees: "tabouret-velours-caramel-reglable.json"
 
 | Champ | Valeur |
 |---|---|
-| Titre (H1) | Tabouret de bar velours caramel réglable, lot de 2 |
-| Titre SEO (50 car.) | Tabouret de bar velours caramel réglable, lot de 2 |
+| Titre (H1) | Tabouret de bar velours caramel réglable |
+| Titre SEO (40 car.) | Tabouret de bar velours caramel réglable |
 | Meta description (128 car.) | Lot de 2 tabourets de bar en velours caramel : dossier surpiqué, assise réglable de 63 à 85 cm, pied rond et repose-pieds noirs. |
 | URL | `/products/tabouret-de-bar-velours-caramel-reglable-lot-de-2` |
 | Collections (tags) | tabouret-de-bar-velours, tabouret-de-bar-marron, tabouret-de-bar-reglable, tabouret-de-bar-avec-dossier, tabouret-de-bar-design, tabouret-de-bar-moderne, tabouret-de-bar-cuisine, chaise-de-bar, chaise-de-bar-velours, chaise-de-bar-reglable, chaise-de-bar-confortable |

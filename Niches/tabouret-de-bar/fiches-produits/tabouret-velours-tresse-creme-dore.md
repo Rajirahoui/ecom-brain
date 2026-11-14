@@ -1,14 +1,14 @@
 ---
 type: fiche-produit
 niche: "Tabouret de bar"
-produit: "Tabouret de bar velours crème et doré, lot de 2"
+produit: "Tabouret de bar velours crème et doré, dossier tressé"
 fournisseur: "Temu 601103039285958"
 carrousel: "assets/carrousels/tabouret-velours-tresse-creme-dore-v1/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-velours-tresse-creme-dore.json"
 ---
 
-# Fiche produit — Tabouret de bar velours crème et doré, lot de 2
+# Fiche produit — Tabouret de bar velours crème et doré, dossier tressé
 
 > Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-velours-tresse-creme-dore.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
 > Chiffres = fournisseur (`refs/temu-601103039285958/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
@@ -17,8 +17,8 @@ source_donnees: "tabouret-velours-tresse-creme-dore.json"
 
 | Champ | Valeur |
 |---|---|
-| Titre (H1) | Tabouret de bar velours crème et doré, lot de 2 |
-| Titre SEO (47 car.) | Tabouret de bar velours crème et doré, lot de 2 |
+| Titre (H1) | Tabouret de bar velours crème et doré, dossier tressé |
+| Titre SEO (53 car.) | Tabouret de bar velours crème et doré, dossier tressé |
 | Meta description (151 car.) | Lot de 2 tabourets de bar en velours crème : dossier tressé, pied et repose-pieds dorés, assise réglable de 55 à 77 cm avec manette. Livraison offerte. |
 | URL | `/products/tabouret-de-bar-velours-creme-tresse-dore-lot-de-2` |
 | Collections (tags) | tabouret-de-bar-velours, tabouret-de-bar-blanc, tabouret-de-bar-dore, tabouret-de-bar-reglable, tabouret-de-bar-avec-dossier, tabouret-de-bar-design, tabouret-de-bar-cuisine, chaise-de-bar, chaise-de-bar-velours, chaise-de-bar-doree, chaise-de-bar-reglable, chaise-de-bar-design, tabouret-de-bar-design-italien |

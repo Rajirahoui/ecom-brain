@@ -1,14 +1,14 @@
 ---
 type: fiche-produit
 niche: "Tabouret de bar"
-produit: "Tabouret de bar vintage marron vieilli, lot de 2"
+produit: "Tabouret de bar vintage marron vieilli, réglable"
 fournisseur: "Temu 609219549997582"
 carrousel: "assets/carrousels/tabouret-simili-marron-vintage-reglable-v1/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-simili-marron-vintage-reglable.json"
 ---
 
-# Fiche produit — Tabouret de bar vintage marron vieilli, lot de 2
+# Fiche produit — Tabouret de bar vintage marron vieilli, réglable
 
 > Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-simili-marron-vintage-reglable.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
 > Chiffres = fournisseur (`refs/temu-609219549997582/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
@@ -17,8 +17,8 @@ source_donnees: "tabouret-simili-marron-vintage-reglable.json"
 
 | Champ | Valeur |
 |---|---|
-| Titre (H1) | Tabouret de bar vintage marron vieilli, lot de 2 |
-| Titre SEO (48 car.) | Tabouret de bar vintage marron vieilli, lot de 2 |
+| Titre (H1) | Tabouret de bar vintage marron vieilli, réglable |
+| Titre SEO (48 car.) | Tabouret de bar vintage marron vieilli, réglable |
 | Meta description (147 car.) | Lot de 2 tabourets de bar vintage en simili cuir marron vieilli : dossier surpiqué, assise réglable de 62 à 83 cm, pied rond et repose-pieds noirs. |
 | URL | `/products/tabouret-de-bar-vintage-simili-marron-reglable-lot-de-2` |
 | Collections (tags) | tabouret-de-bar-vintage, tabouret-de-bar-marron, tabouret-de-bar-cuir, tabouret-de-bar-reglable, tabouret-de-bar-avec-dossier, tabouret-de-bar-cuisine, chaise-de-bar, chaise-de-bar-cuir, chaise-de-bar-reglable, chaise-de-bar-confortable |

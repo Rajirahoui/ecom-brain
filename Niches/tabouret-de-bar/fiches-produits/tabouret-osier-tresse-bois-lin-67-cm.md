@@ -1,14 +1,14 @@
 ---
 type: fiche-produit
 niche: "Tabouret de bar"
-produit: "Tabouret de bar bois et tissu lin 67 cm, lot de 2"
+produit: "Tabouret de bar bois et tissu lin, dossier tressé"
 fournisseur: "Temu 606996266883677"
 carrousel: "assets/carrousels/tabouret-osier-tresse-bois-lin-67-cm-v1/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-osier-tresse-bois-lin-67-cm.json"
 ---
 
-# Fiche produit — Tabouret de bar bois et tissu lin 67 cm, lot de 2
+# Fiche produit — Tabouret de bar bois et tissu lin, dossier tressé
 
 > Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-osier-tresse-bois-lin-67-cm.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
 > Chiffres = fournisseur (`refs/temu-606996266883677/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
@@ -17,8 +17,8 @@ source_donnees: "tabouret-osier-tresse-bois-lin-67-cm.json"
 
 | Champ | Valeur |
 |---|---|
-| Titre (H1) | Tabouret de bar bois et tissu lin 67 cm, lot de 2 |
-| Titre SEO (49 car.) | Tabouret de bar bois et tissu lin 67 cm, lot de 2 |
+| Titre (H1) | Tabouret de bar bois et tissu lin, dossier tressé |
+| Titre SEO (49 car.) | Tabouret de bar bois et tissu lin, dossier tressé |
 | Meta description (134 car.) | Lot de 2 tabourets de bar au dossier tressé en fibre naturelle, cadre en bois clair et assise rembourrée en lin beige, assise à 67 cm. |
 | URL | `/products/tabouret-de-bar-osier-tresse-bois-lin-67-cm-lot-de-2` |
 | Collections (tags) | tabouret-de-bar-osier, tabouret-de-bar-bois, tabouret-de-bar-avec-dossier, tabouret-de-bar-tissu, tabouret-de-bar-beige, tabouret-de-bar-scandinave, tabouret-de-bar-design, tabouret-de-bar-cuisine, chaise-de-bar, chaise-de-bar-en-osier, chaise-de-bar-bois, chaise-de-bar-tissu, chaise-de-bar-beige, chaise-de-bar-scandinave, chaise-de-bar-design, chaise-de-bar-cuisine |

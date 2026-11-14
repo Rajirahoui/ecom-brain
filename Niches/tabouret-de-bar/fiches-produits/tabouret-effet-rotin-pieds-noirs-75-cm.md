@@ -1,14 +1,14 @@
 ---
 type: fiche-produit
 niche: "Tabouret de bar"
-produit: "Tabouret de bar tressé effet rotin 75 cm, lot de 2"
+produit: "Tabouret de bar tressé effet rotin 75 cm"
 fournisseur: "Temu 608866557372012"
 carrousel: "assets/carrousels/tabouret-effet-rotin-pieds-noirs-75-cm-v1/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-effet-rotin-pieds-noirs-75-cm.json"
 ---
 
-# Fiche produit — Tabouret de bar tressé effet rotin 75 cm, lot de 2
+# Fiche produit — Tabouret de bar tressé effet rotin 75 cm
 
 > Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-effet-rotin-pieds-noirs-75-cm.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
 > Chiffres = fournisseur (`refs/temu-608866557372012/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
@@ -17,8 +17,8 @@ source_donnees: "tabouret-effet-rotin-pieds-noirs-75-cm.json"
 
 | Champ | Valeur |
 |---|---|
-| Titre (H1) | Tabouret de bar tressé effet rotin 75 cm, lot de 2 |
-| Titre SEO (50 car.) | Tabouret de bar tressé effet rotin 75 cm, lot de 2 |
+| Titre (H1) | Tabouret de bar tressé effet rotin 75 cm |
+| Titre SEO (40 car.) | Tabouret de bar tressé effet rotin 75 cm |
 | Meta description (140 car.) | Lot de 2 tabourets de bar effet rotin : coque tressée en cordage naturel, coussin noir, pieds et repose-pieds en métal noir, assise à 75 cm. |
 | URL | `/products/tabouret-de-bar-effet-rotin-pieds-noirs-75-cm-lot-de-2` |
 | Collections (tags) | tabouret-de-bar-rotin, tabouret-de-bar-osier, tabouret-de-bar-avec-dossier, tabouret-de-bar-metal, tabouret-de-bar-design, tabouret-de-bar-cuisine, chaise-de-bar, chaise-de-bar-rotin, chaise-de-bar-en-osier, chaise-de-bar-design |

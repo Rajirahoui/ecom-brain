@@ -1,14 +1,14 @@
 ---
 type: fiche-produit
 niche: "Tabouret de bar"
-produit: "Tabouret de bar orange en velours capitonné, lot de 2"
+produit: "Tabouret de bar orange en velours capitonné"
 fournisseur: "Temu 608863872983776"
 carrousel: "assets/carrousels/tabouret-velours-orange-capitonne-bois-v1/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-velours-orange-capitonne-bois.json"
 ---
 
-# Fiche produit — Tabouret de bar orange en velours capitonné, lot de 2
+# Fiche produit — Tabouret de bar orange en velours capitonné
 
 > Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-velours-orange-capitonne-bois.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
 > Chiffres = fournisseur (`refs/temu-608863872983776/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
@@ -17,8 +17,8 @@ source_donnees: "tabouret-velours-orange-capitonne-bois.json"
 
 | Champ | Valeur |
 |---|---|
-| Titre (H1) | Tabouret de bar orange en velours capitonné, lot de 2 |
-| Titre SEO (53 car.) | Tabouret de bar orange en velours capitonné, lot de 2 |
+| Titre (H1) | Tabouret de bar orange en velours capitonné |
+| Titre SEO (43 car.) | Tabouret de bar orange en velours capitonné |
 | Meta description (145 car.) | Lot de 2 tabourets de bar en velours orange : haut dossier capitonné, clous décoratifs, anneau au dos, pieds en bois massif noir, 103 cm de haut. |
 | URL | `/products/tabouret-de-bar-velours-orange-capitonne-bois-lot-de-2` |
 | Collections (tags) | tabouret-de-bar-velours, tabouret-de-bar-avec-dossier, tabouret-de-bar-bois, tabouret-de-bar-vintage, tabouret-de-bar-design, tabouret-de-bar-cuisine, chaise-de-bar, chaise-de-bar-terracotta, chaise-de-bar-velours, chaise-de-bar-bois, chaise-de-bar-confortable |

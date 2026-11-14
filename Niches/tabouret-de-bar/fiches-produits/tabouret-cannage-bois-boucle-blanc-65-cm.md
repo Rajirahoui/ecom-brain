@@ -1,14 +1,14 @@
 ---
 type: fiche-produit
 niche: "Tabouret de bar"
-produit: "Tabouret de bar cannage et bouclette blanche, lot de 2"
+produit: "Tabouret de bar cannage et bouclette blanche 65 cm"
 fournisseur: "Temu 605913649931127"
 carrousel: "assets/carrousels/tabouret-cannage-bois-boucle-blanc-65-cm-v1/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-cannage-bois-boucle-blanc-65-cm.json"
 ---
 
-# Fiche produit — Tabouret de bar cannage et bouclette blanche, lot de 2
+# Fiche produit — Tabouret de bar cannage et bouclette blanche 65 cm
 
 > Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-cannage-bois-boucle-blanc-65-cm.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
 > Chiffres = fournisseur (`refs/temu-605913649931127/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
@@ -17,8 +17,8 @@ source_donnees: "tabouret-cannage-bois-boucle-blanc-65-cm.json"
 
 | Champ | Valeur |
 |---|---|
-| Titre (H1) | Tabouret de bar cannage et bouclette blanche, lot de 2 |
-| Titre SEO (54 car.) | Tabouret de bar cannage et bouclette blanche, lot de 2 |
+| Titre (H1) | Tabouret de bar cannage et bouclette blanche 65 cm |
+| Titre SEO (50 car.) | Tabouret de bar cannage et bouclette blanche 65 cm |
 | Meta description (138 car.) | Lot de 2 tabourets de bar en bois clair : dossier ovale en cannage de rotin, assise en tissu bouclé blanc à 65 cm, traverses repose-pieds. |
 | URL | `/products/tabouret-de-bar-bois-cannage-boucle-blanc-65-cm-lot-de-2` |
 | Collections (tags) | tabouret-de-bar-blanc-et-bois, tabouret-de-bar-blanc, tabouret-de-bar-rotin, tabouret-de-bar-bois, tabouret-de-bar-scandinave, tabouret-de-bar-avec-dossier, tabouret-de-bar-65-cm, tabouret-de-bar-design, tabouret-de-bar-cuisine, tabouret-de-bar-design-italien, chaise-de-bar, chaise-de-bar-rotin, chaise-de-bar-bois, chaise-de-bar-scandinave, chaise-de-bar-65-cm, chaise-de-bar-cuisine |

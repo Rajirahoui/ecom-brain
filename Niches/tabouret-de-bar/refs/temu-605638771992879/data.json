@@ -2,7 +2,7 @@
  "url": "https://www.temu.com/fr-en/-bar-stools-set-of-2-in-rattan-rustic-counter-chairs-with-wood-legs-for-home-bar-kitchen-restaurant-beige-g-605638771992879.html",
  "goodsId": 605638771992879,
  "name": "Ensemble de 2 tabourets de bar Wahson, chaises de comptoir rustiques en rotin avec pieds en bois pour bar, cuisine, restaurant, beige",
- "price": "120,32€",
+ "price": "125,71€",
  "sold": "30 ventes",
  "gallery": [
   "https://img.kwcdn.com/product/fancy/0656fa94-8a43-429d-b870-5f48302169b6.jpg",
@@ -172,10 +172,45 @@
  "sku": [
   {
    "spec": "Couleur:【Beige】",
-   "price": "120,32€",
-   "stock": 159
+   "price": "125,71€",
+   "stock": 158
   }
  ],
- "review": {},
- "reviews": []
+ "review": {
+  "num": 3,
+  "score": 5,
+  "boutique_num": 128,
+  "boutique_score": 4.6
+ },
+ "reviews": [
+  {
+   "score": 5,
+   "texte": "Super qualité, je recommande",
+   "nom": "Laure",
+   "date": "le 3 nov. 2026",
+   "variante": "【Beige】",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/21ae9601a4/9e6b2295-e4a7-4dda-8022-6d29f10e7871_675x1200.jpeg"
+   ],
+   "goodsId": "605638771992879"
+  },
+  {
+   "score": 5,
+   "texte": "Top",
+   "nom": "78***17",
+   "date": "le 27 oct. 2026",
+   "variante": "【Beige】",
+   "photos": [],
+   "goodsId": "605638771992879"
+  },
+  {
+   "score": 5,
+   "texte": "",
+   "nom": "na***is",
+   "date": "le 25 juil. 2026",
+   "variante": "【Beige】",
+   "photos": [],
+   "goodsId": "605638771992879"
+  }
+ ]
 }

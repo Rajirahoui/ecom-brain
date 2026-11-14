@@ -1,14 +1,14 @@
 ---
 type: fiche-produit
 niche: "Tabouret de bar"
-produit: "Tabouret de bar scandinave noir et bois 69 cm, lot de 2"
+produit: "Tabouret de bar scandinave noir et bois 69 cm"
 fournisseur: "Temu 608958899181245"
 carrousel: "assets/carrousels/tabouret-scandinave-coque-noire-hetre-69-cm-v1/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-scandinave-coque-noire-hetre-69-cm.json"
 ---
 
-# Fiche produit — Tabouret de bar scandinave noir et bois 69 cm, lot de 2
+# Fiche produit — Tabouret de bar scandinave noir et bois 69 cm
 
 > Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-scandinave-coque-noire-hetre-69-cm.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
 > Chiffres = fournisseur (`refs/temu-608958899181245/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
@@ -17,8 +17,8 @@ source_donnees: "tabouret-scandinave-coque-noire-hetre-69-cm.json"
 
 | Champ | Valeur |
 |---|---|
-| Titre (H1) | Tabouret de bar scandinave noir et bois 69 cm, lot de 2 |
-| Titre SEO (55 car.) | Tabouret de bar scandinave noir et bois 69 cm, lot de 2 |
+| Titre (H1) | Tabouret de bar scandinave noir et bois 69 cm |
+| Titre SEO (45 car.) | Tabouret de bar scandinave noir et bois 69 cm |
 | Meta description (155 car.) | Lot de 2 tabourets de bar scandinaves : coque noire et coussin en simili cuir, pieds en hêtre, anneau repose-pieds chromé, assise à 69 cm, 120 kg annoncés. |
 | URL | `/products/tabouret-de-bar-scandinave-coque-noire-hetre-69-cm-lot-de-2` |
 | Collections (tags) | tabouret-de-bar-scandinave, tabouret-de-bar-noir-et-bois, tabouret-de-bar-noir, tabouret-de-bar-bois, tabouret-de-bar-plastique, tabouret-de-bar-avec-dossier, tabouret-de-bar-moderne, tabouret-de-bar-cuisine, chaise-de-bar, chaise-de-bar-scandinave, chaise-de-bar-noire, chaise-de-bar-bois, chaise-de-bar-cuisine |

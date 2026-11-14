@@ -1,14 +1,14 @@
 ---
 type: fiche-produit
 niche: "Tabouret de bar"
-produit: "Tabouret de bar cannage teinte noyer 66 cm, lot de 2"
+produit: "Tabouret de bar cannage et bois teinte noyer 66 cm"
 fournisseur: "Temu 605638771992879"
 carrousel: "assets/carrousels/tabouret-cannage-rotin-bois-66-cm-v1/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-cannage-rotin-bois-66-cm.json"
 ---
 
-# Fiche produit — Tabouret de bar cannage teinte noyer 66 cm, lot de 2
+# Fiche produit — Tabouret de bar cannage et bois teinte noyer 66 cm
 
 > Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-cannage-rotin-bois-66-cm.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
 > Chiffres = fournisseur (`refs/temu-605638771992879/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
@@ -17,8 +17,8 @@ source_donnees: "tabouret-cannage-rotin-bois-66-cm.json"
 
 | Champ | Valeur |
 |---|---|
-| Titre (H1) | Tabouret de bar cannage teinte noyer 66 cm, lot de 2 |
-| Titre SEO (52 car.) | Tabouret de bar cannage teinte noyer 66 cm, lot de 2 |
+| Titre (H1) | Tabouret de bar cannage et bois teinte noyer 66 cm |
+| Titre SEO (50 car.) | Tabouret de bar cannage et bois teinte noyer 66 cm |
 | Meta description (163 car.) | Lot de 2 tabourets de bar vintage : dossier en cannage de rotin dans un cadre en bois, assise rembourrée beige, pieds en bois et repose-pieds noir, assise à 66 cm. |
 | URL | `/products/tabouret-de-bar-cannage-rotin-bois-66-cm-lot-de-2` |
 | Collections (tags) | tabouret-de-bar-rotin, tabouret-de-bar-osier, tabouret-de-bar-bois, tabouret-de-bar-bois-et-metal, tabouret-de-bar-avec-dossier, tabouret-de-bar-vintage, tabouret-de-bar-beige, tabouret-de-bar-design, tabouret-de-bar-cuisine, chaise-de-bar, chaise-de-bar-rotin, chaise-de-bar-en-osier, chaise-de-bar-bois, chaise-de-bar-beige, chaise-de-bar-design, chaise-de-bar-cuisine, tabouret-de-bar-design-italien |

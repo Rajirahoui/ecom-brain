@@ -1,14 +1,14 @@
 ---
 type: fiche-produit
 niche: "Tabouret de bar"
-produit: "Tabouret de bar rouge matelassé réglable, lot de 2"
+produit: "Tabouret de bar rouge matelassé réglable, pied chromé"
 fournisseur: "Temu 601099625246036"
 carrousel: "assets/carrousels/tabouret-simili-rouge-reglable-v1/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-simili-rouge-reglable.json"
 ---
 
-# Fiche produit — Tabouret de bar rouge matelassé réglable, lot de 2
+# Fiche produit — Tabouret de bar rouge matelassé réglable, pied chromé
 
 > Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-simili-rouge-reglable.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
 > Chiffres = fournisseur (`refs/temu-601099625246036/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
@@ -17,8 +17,8 @@ source_donnees: "tabouret-simili-rouge-reglable.json"
 
 | Champ | Valeur |
 |---|---|
-| Titre (H1) | Tabouret de bar rouge matelassé réglable, lot de 2 |
-| Titre SEO (50 car.) | Tabouret de bar rouge matelassé réglable, lot de 2 |
+| Titre (H1) | Tabouret de bar rouge matelassé réglable, pied chromé |
+| Titre SEO (53 car.) | Tabouret de bar rouge matelassé réglable, pied chromé |
 | Meta description (146 car.) | Lot de 2 tabourets de bar rouges réglables : assise baquet en simili cuir matelassé, vérin à gaz de 63 à 83 cm, repose-pieds et pied rond chromés. |
 | URL | `/products/tabouret-de-bar-simili-rouge-reglable-lot-de-2` |
 | Collections (tags) | tabouret-de-bar-rouge, tabouret-de-bar-reglable, tabouret-de-bar-avec-dossier, tabouret-de-bar-design, tabouret-de-bar-moderne, tabouret-de-bar-cuisine, chaise-de-bar, chaise-de-bar-reglable, chaise-de-bar-confortable, chaise-de-bar-design, chaise-de-bar-cuisine, tabouret-de-bar-cuir, chaise-de-bar-cuir, tabouret-de-bar-design-italien |

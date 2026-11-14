@@ -1,0 +1,45 @@
+{
+ "goodsId": "605638771992879",
+ "total": 3,
+ "lus": 3,
+ "avis": [
+  {
+   "id": "74804449347954991",
+   "score": 5,
+   "texte": "Super qualité, je recommande",
+   "nom": "Laure",
+   "date": "le 3 nov. 2026",
+   "variante": "【Beige】",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/21ae9601a4/9e6b2295-e4a7-4dda-8022-6d29f10e7871_675x1200.jpeg"
+   ],
+   "goodsId": "605638771992879"
+  },
+  {
+   "id": "74797574934030639",
+   "score": 5,
+   "texte": "Top",
+   "nom": "78***17",
+   "date": "le 27 oct. 2026",
+   "variante": "【Beige】",
+   "photos": [],
+   "goodsId": "605638771992879"
+  },
+  {
+   "id": "74693191038724399",
+   "score": 5,
+   "texte": "",
+   "nom": "na***is",
+   "date": "le 25 juil. 2026",
+   "variante": "【Beige】",
+   "photos": [],
+   "goodsId": "605638771992879"
+  }
+ ],
+ "urls": [
+  "https://www.temu.com/fr-en/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr-en/api/bg/engels/reviews/similar/list",
+  "https://www.temu.com/fr-en/api/bg/engels/reviews/info",
+  "https://rewimg-eu.kwcdn.com/review-image/21ae9601a4/9e6b2295-e4a7-4dda-8022-6d29f10e7871_675x1200.jpeg"
+ ]
+}

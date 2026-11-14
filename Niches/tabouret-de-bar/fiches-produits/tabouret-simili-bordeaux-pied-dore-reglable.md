@@ -1,14 +1,14 @@
 ---
 type: fiche-produit
 niche: "Tabouret de bar"
-produit: "Tabouret de bar bordeaux et doré réglable, lot de 2"
+produit: "Tabouret de bar bordeaux simili cuir, pied doré"
 fournisseur: "Temu 609305449307373"
 carrousel: "assets/carrousels/tabouret-simili-bordeaux-pied-dore-reglable-v1/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-simili-bordeaux-pied-dore-reglable.json"
 ---
 
-# Fiche produit — Tabouret de bar bordeaux et doré réglable, lot de 2
+# Fiche produit — Tabouret de bar bordeaux simili cuir, pied doré
 
 > Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-simili-bordeaux-pied-dore-reglable.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
 > Chiffres = fournisseur (`refs/temu-609305449307373/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
@@ -17,8 +17,8 @@ source_donnees: "tabouret-simili-bordeaux-pied-dore-reglable.json"
 
 | Champ | Valeur |
 |---|---|
-| Titre (H1) | Tabouret de bar bordeaux et doré réglable, lot de 2 |
-| Titre SEO (51 car.) | Tabouret de bar bordeaux et doré réglable, lot de 2 |
+| Titre (H1) | Tabouret de bar bordeaux simili cuir, pied doré |
+| Titre SEO (47 car.) | Tabouret de bar bordeaux simili cuir, pied doré |
 | Meta description (150 car.) | Lot de 2 tabourets de bar en simili cuir bordeaux : dossier enveloppant, pied, repose-pieds et socle dorés, hauteur réglable par vérin de 85 à 110 cm. |
 | URL | `/products/tabouret-de-bar-simili-bordeaux-pied-dore-reglable-lot-de-2` |
 | Collections (tags) | tabouret-de-bar-rouge, tabouret-de-bar-cuir, tabouret-de-bar-dore, tabouret-de-bar-reglable, tabouret-de-bar-avec-dossier, tabouret-de-bar-design, tabouret-de-bar-cuisine, tabouret-de-bar-design-italien, chaise-de-bar, chaise-de-bar-cuir, chaise-de-bar-doree, chaise-de-bar-reglable, chaise-de-bar-design, chaise-de-bar-confortable |

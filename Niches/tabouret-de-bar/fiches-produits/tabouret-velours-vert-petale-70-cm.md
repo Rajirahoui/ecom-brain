@@ -1,14 +1,14 @@
 ---
 type: fiche-produit
 niche: "Tabouret de bar"
-produit: "Tabouret de bar original velours vert, lot de 2"
+produit: "Tabouret de bar original velours vert, dossier pétale"
 fournisseur: "Temu 603909410134930"
 carrousel: "assets/carrousels/tabouret-velours-vert-petale-70-cm-v1/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-velours-vert-petale-70-cm.json"
 ---
 
-# Fiche produit — Tabouret de bar original velours vert, lot de 2
+# Fiche produit — Tabouret de bar original velours vert, dossier pétale
 
 > Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-velours-vert-petale-70-cm.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
 > Chiffres = fournisseur (`refs/temu-603909410134930/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
@@ -17,8 +17,8 @@ source_donnees: "tabouret-velours-vert-petale-70-cm.json"
 
 | Champ | Valeur |
 |---|---|
-| Titre (H1) | Tabouret de bar original velours vert, lot de 2 |
-| Titre SEO (47 car.) | Tabouret de bar original velours vert, lot de 2 |
+| Titre (H1) | Tabouret de bar original velours vert, dossier pétale |
+| Titre SEO (53 car.) | Tabouret de bar original velours vert, dossier pétale |
 | Meta description (144 car.) | Lot de 2 tabourets de bar en velours vert foncé : dossier en pétales, assise de 9,5 cm de mousse à 70,5 cm, pieds en acier noir et repose-pieds. |
 | URL | `/products/tabouret-de-bar-velours-vert-petale-70-cm-lot-de-2` |
 | Collections (tags) | tabouret-de-bar-velours, tabouret-de-bar-vert, tabouret-de-bar-avec-dossier, tabouret-de-bar-design, tabouret-de-bar-moderne, tabouret-de-bar-cuisine, chaise-de-bar, chaise-de-bar-velours, chaise-de-bar-verte, chaise-de-bar-design, chaise-de-bar-confortable, chaise-de-bar-cuisine |

@@ -1,14 +1,14 @@
 ---
 type: fiche-produit
 niche: "Tabouret de bar"
-produit: "Tabouret de bar simili cuir noir, pieds dorés, lot de 2"
+produit: "Tabouret de bar simili cuir noir, pieds dorés"
 fournisseur: "Temu 604251329790160"
 carrousel: "assets/carrousels/tabouret-simili-noir-pieds-dores-v1/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-simili-noir-pieds-dores.json"
 ---
 
-# Fiche produit — Tabouret de bar simili cuir noir, pieds dorés, lot de 2
+# Fiche produit — Tabouret de bar simili cuir noir, pieds dorés
 
 > Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-simili-noir-pieds-dores.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
 > Chiffres = fournisseur (`refs/temu-604251329790160/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
@@ -17,8 +17,8 @@ source_donnees: "tabouret-simili-noir-pieds-dores.json"
 
 | Champ | Valeur |
 |---|---|
-| Titre (H1) | Tabouret de bar simili cuir noir, pieds dorés, lot de 2 |
-| Titre SEO (55 car.) | Tabouret de bar simili cuir noir, pieds dorés, lot de 2 |
+| Titre (H1) | Tabouret de bar simili cuir noir, pieds dorés |
+| Titre SEO (45 car.) | Tabouret de bar simili cuir noir, pieds dorés |
 | Meta description (144 car.) | Lot de 2 tabourets de bar en simili cuir noir : dossier surpiqué, assise rembourrée, quatre pieds et repose-pieds en métal doré, 100 cm de haut. |
 | URL | `/products/tabouret-de-bar-simili-noir-pieds-dores-lot-de-2` |
 | Collections (tags) | tabouret-de-bar-noir, tabouret-de-bar-dore, tabouret-de-bar-cuir, tabouret-de-bar-avec-dossier, tabouret-de-bar-metal, tabouret-de-bar-design, tabouret-de-bar-moderne, tabouret-de-bar-cuisine, chaise-de-bar, chaise-de-bar-noire, chaise-de-bar-doree, chaise-de-bar-cuir, chaise-de-bar-design, chaise-de-bar-confortable, chaise-de-bar-cuisine, tabouret-de-bar-design-italien |

@@ -1,14 +1,14 @@
 ---
 type: fiche-produit
 niche: "Tabouret de bar"
-produit: "Tabouret de bar gris chromé à accoudoirs, lot de 2"
+produit: "Tabouret de bar gris chromé à accoudoirs, réglable"
 fournisseur: "Temu 605581544943010"
 carrousel: "assets/carrousels/tabouret-simili-gris-chrome-accoudoirs-v1/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-simili-gris-chrome-accoudoirs.json"
 ---
 
-# Fiche produit — Tabouret de bar gris chromé à accoudoirs, lot de 2
+# Fiche produit — Tabouret de bar gris chromé à accoudoirs, réglable
 
 > Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-simili-gris-chrome-accoudoirs.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
 > Chiffres = fournisseur (`refs/temu-605581544943010/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
@@ -17,8 +17,8 @@ source_donnees: "tabouret-simili-gris-chrome-accoudoirs.json"
 
 | Champ | Valeur |
 |---|---|
-| Titre (H1) | Tabouret de bar gris chromé à accoudoirs, lot de 2 |
-| Titre SEO (50 car.) | Tabouret de bar gris chromé à accoudoirs, lot de 2 |
+| Titre (H1) | Tabouret de bar gris chromé à accoudoirs, réglable |
+| Titre SEO (50 car.) | Tabouret de bar gris chromé à accoudoirs, réglable |
 | Meta description (148 car.) | Lot de 2 tabourets de bar en simili cuir gris, pied chromé et accoudoirs : assise réglable de 55 à 76 cm par vérin à gaz, dossier matelassé, 150 kg. |
 | URL | `/products/tabouret-de-bar-gris-chrome-accoudoirs-lot-de-2` |
 | Collections (tags) | tabouret-de-bar-gris, tabouret-de-bar-reglable, tabouret-de-bar-avec-dossier, tabouret-de-bar-avec-accoudoir, tabouret-de-bar-metal, tabouret-de-bar-moderne, tabouret-de-bar-cuisine, tabouret-de-bar-professionnel, chaise-de-bar, chaise-de-bar-avec-accoudoir, chaise-de-bar-reglable, chaise-de-bar-cuisine, tabouret-de-bar-cuir, chaise-de-bar-cuir |

@@ -1,14 +1,14 @@
 ---
 type: fiche-produit
 niche: "Tabouret de bar"
-produit: "Tabouret de bar pliant à haut dossier 77 cm, lot de 2"
+produit: "Tabouret de bar pliant noir à haut dossier 77 cm"
 fournisseur: "Temu 604195763654611"
 carrousel: "assets/carrousels/tabouret-pliant-noir-haut-dossier-77-cm-v1/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-pliant-noir-haut-dossier-77-cm.json"
 ---
 
-# Fiche produit — Tabouret de bar pliant à haut dossier 77 cm, lot de 2
+# Fiche produit — Tabouret de bar pliant noir à haut dossier 77 cm
 
 > Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-pliant-noir-haut-dossier-77-cm.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
 > Chiffres = fournisseur (`refs/temu-604195763654611/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
@@ -17,8 +17,8 @@ source_donnees: "tabouret-pliant-noir-haut-dossier-77-cm.json"
 
 | Champ | Valeur |
 |---|---|
-| Titre (H1) | Tabouret de bar pliant à haut dossier 77 cm, lot de 2 |
-| Titre SEO (53 car.) | Tabouret de bar pliant à haut dossier 77 cm, lot de 2 |
+| Titre (H1) | Tabouret de bar pliant noir à haut dossier 77 cm |
+| Titre SEO (48 car.) | Tabouret de bar pliant noir à haut dossier 77 cm |
 | Meta description (148 car.) | Lot de 2 tabourets de bar pliants noirs à haut dossier : assise et dossier en résine, cadre en acier, assise à 77 cm pour une table haute de 110 cm. |
 | URL | `/products/tabouret-de-bar-pliant-noir-haut-dossier-77-cm-lot-de-2` |
 | Collections (tags) | tabouret-de-bar-pliant, tabouret-de-bar-exterieur, tabouret-de-bar-noir, tabouret-de-bar-avec-dossier, tabouret-de-bar-plastique, tabouret-de-bar-metal, tabouret-de-bar-professionnel, chaise-de-bar, chaise-de-bar-pliante, chaise-de-bar-exterieur, chaise-de-bar-noire |

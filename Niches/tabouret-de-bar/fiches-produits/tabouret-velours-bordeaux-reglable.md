@@ -1,14 +1,14 @@
 ---
 type: fiche-produit
 niche: "Tabouret de bar"
-produit: "Tabouret de bar velours capitonné bordeaux, lot de 2"
+produit: "Tabouret de bar velours capitonné bordeaux réglable"
 fournisseur: "Temu 601099667516774"
 carrousel: "assets/carrousels/tabouret-velours-bordeaux-reglable-v1/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-velours-bordeaux-reglable.json"
 ---
 
-# Fiche produit — Tabouret de bar velours capitonné bordeaux, lot de 2
+# Fiche produit — Tabouret de bar velours capitonné bordeaux réglable
 
 > Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-velours-bordeaux-reglable.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
 > Chiffres = fournisseur (`refs/temu-601099667516774/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
@@ -17,8 +17,8 @@ source_donnees: "tabouret-velours-bordeaux-reglable.json"
 
 | Champ | Valeur |
 |---|---|
-| Titre (H1) | Tabouret de bar velours capitonné bordeaux, lot de 2 |
-| Titre SEO (52 car.) | Tabouret de bar velours capitonné bordeaux, lot de 2 |
+| Titre (H1) | Tabouret de bar velours capitonné bordeaux réglable |
+| Titre SEO (51 car.) | Tabouret de bar velours capitonné bordeaux réglable |
 | Meta description (134 car.) | Lot de 2 tabourets de bar en velours bordeaux capitonné : assise baquet, vérin à gaz de 59,5 à 81 cm, repose-pieds et pied rond noirs. |
 | URL | `/products/tabouret-de-bar-velours-bordeaux-reglable-lot-de-2` |
 | Collections (tags) | tabouret-de-bar-velours, tabouret-de-bar-rouge, tabouret-de-bar-reglable, tabouret-de-bar-avec-dossier, tabouret-de-bar-design, tabouret-de-bar-moderne, tabouret-de-bar-cuisine, chaise-de-bar, chaise-de-bar-velours, chaise-de-bar-reglable, chaise-de-bar-confortable, chaise-de-bar-design, chaise-de-bar-cuisine |

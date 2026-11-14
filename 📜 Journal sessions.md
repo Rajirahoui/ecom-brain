@@ -29,6 +29,10 @@ updated: 2026-11-13
   - Chaque titre garde le mot-clé SEMrush, un seul détail distinctif et le lot.
   - Le H1 et le title SEO sont identiques. Shopify enregistre alors un `seo.title` vide, et la page reprend le titre du produit : le résultat est le même.
   - Les 36 produits en brouillon ont été renvoyés à Shopify.
+- **Deuxième révision** : Raji affichera le lot à côté du prix. Le lot n'est donc plus dans les titres.
+  - La place gagnée accueille un deuxième mot-clé SEMrush quand il existe.
+  - Les titres font désormais 48 caractères en moyenne, 53 au plus.
+  - La table « titre → mot-clé visé → volume » est dans `Niches/tabouret-de-bar/SEO — Titres produits.md`.
 
 ## [2026-11-14] — Tabouret de bar : Search Console créée, sitemap envoyé (midi, PC Windows)
 
