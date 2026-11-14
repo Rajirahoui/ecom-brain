@@ -66241,5 +66241,81 @@
   "ajoute_le": "2026-11-14T03:08:21+01:00",
   "par": "session principale (TT sans agent)",
   "note": "858 ads TT actives en 1 semaine (boutique du 04/11), 26 fiches : généraliste probable ; best-seller « Vacuum Attachment » 16,99 $ ; voir vers quel produit vont les pubs"
+ },
+ {
+  "domaine": "losaria.de",
+  "produit": "GESCHENK: 90 Tage Geld-zurück-Garantie",
+  "fiche": "https://losaria.de/products/losaria-geschenk-garantie",
+  "prix": 9.95,
+  "devise": "EUR",
+  "niche": "sans niche",
+  "passe": "site : SANS niche 11-30 fiches ≥ 60 ads (page 2)",
+  "tt": {
+   "ads": 120,
+   "fiches": 12,
+   "creation": "2026-09-21",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    19,
+    26,
+    21,
+    17,
+    108
+   ]
+  },
+  "priorite": "haute",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T03:13:22+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "120 ads TT, saut 17 → 108 la semaine du 09/11 ; best-seller TT illisible (garantie) : nature à préciser"
+ },
+ {
+  "domaine": "orvlinco.com",
+  "produit": "Puffy Quilted Laptop Sleeve, Soft Protective Laptop Case",
+  "fiche": "https://orvlinco.com/products/puffy-quilted-laptop-sleeve-soft-protective-laptop-case",
+  "prix": 24.88,
+  "devise": "USD",
+  "niche": "sans niche",
+  "passe": "site : SANS niche 11-30 fiches ≥ 60 ads (page 2)",
+  "tt": {
+   "ads": 97,
+   "fiches": 20,
+   "creation": "2026-09-18",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    74
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T03:13:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "shop.tryrevora.store",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "USD",
+  "niche": "sans niche",
+  "passe": "site : SANS niche 11-30 fiches ≥ 60 ads (page 2)",
+  "tt": {
+   "ads": 120,
+   "fiches": 11,
+   "creation": "2026-09-14",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    25,
+    107
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T03:13:22+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "120 ads TT (25 → 107), pas de best-seller dans TT : nature à préciser"
  }
 ]
