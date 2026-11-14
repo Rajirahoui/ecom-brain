@@ -277,7 +277,9 @@ if __name__ == "__main__":
         print(generer(f, "01"))
     elif action == "reste":
         nums = sys.argv[3:] or ORDRE[1:]
-        with ThreadPoolExecutor(max_workers=5) as ex:
+        # 14/11 : mémoire saturée → « memory allocation of 536870912 bytes failed » à 5 Codex en parallèle.
+        # Défaut 2 ; TB_CODEX_PARALLELE=5 quand la machine a de la marge.
+        with ThreadPoolExecutor(max_workers=int(os.environ.get("TB_CODEX_PARALLELE", "2"))) as ex:
             for r in ex.map(lambda n: generer(f, n), nums):
                 print(r)
     elif action == "ranger":
