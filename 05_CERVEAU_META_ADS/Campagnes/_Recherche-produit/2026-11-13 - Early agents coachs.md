@@ -600,4 +600,6 @@ Prochaine passe : coach-trendtrack — par le SITE (budget API de Raji presque �
 
 - 14/11 ≈ 05h58 — TrendTrack (session principale, 1 recherche) — **Baby & Parenting, croissance ≥ +20 % 7 j** — total 25, 2 jamais vues, 0 ajoutée (boutique vide, livre). → suite = Toys & Games, même filtre.
 
+- 14/11 ≈ 06h03 — TrendTrack (session principale, 1 recherche) — **Toys & Games, croissance ≥ +20 % 7 j** · page 1 — total 59, 48 lues, 2 jamais vues → **1 ajoutée** (magoplanet.com, blocs magnétiques, PL, 23 ads), 1 écartée (beauté).
+
 Prochaine passe : TrendTrack (session principale, 1 recherche par passage) — **Toys & Games, croissance ≥ +20 % 7 j** (≥ 10 ads, ≤ 5 fiches, créées depuis le 15/08, tri `activeAds`, clé `Toys-croiss7` ; Pet et Bébé faits), puis Home & Garden même filtre (croissance SANS niche faite : 30 j 3 pages, 7 j 4 pages) ; 30-59 ads 7 j fait (3 pages). La plupart des axes de la nuit sont épuisés (voir les lignes de 22h15 à 04h53). **Rapport du matin à écrire en tête du journal avant 07h00.** Coach Meta : relancé à 04h30 jusqu'à ≈ 06h45.

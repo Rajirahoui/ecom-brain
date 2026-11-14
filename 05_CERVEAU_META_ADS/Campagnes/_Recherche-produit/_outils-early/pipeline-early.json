@@ -68889,10 +68889,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T04:58:24+01:00",
   "par": "session principale (TT sans agent)",
-  "note": "« Pomoera », SE : 161 ads TT au total (61 → 32) : nature à préciser"
+  "note": "« Pomoera », SE : 161 ads TT au total (61 → 32) : nature à préciser",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=pomoera.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-21"
  },
  {
   "domaine": "mondaysilk.com",
@@ -68915,9 +68926,20 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T05:03:23+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=mondaysilk.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-21"
  },
  {
   "domaine": "lunadihome.com",
@@ -68940,9 +68962,24 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T05:03:23+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 32,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-10-28",
+   "liens": "31 lues sur 32, vers /products/cadernos-magicos (page « Luísa Recomenda »), depuis le 28/10",
+   "note": "trop jeune (28/10) et trop petit (32 actives)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=lunadihome.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-27",
+  "produit_pubs": "cahiers magiques réutilisables (/products/cadernos-magicos)"
  },
  {
   "domaine": "shop.ilsoglobal.com",
@@ -68964,9 +69001,25 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T05:03:23+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 75,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-06",
+   "liens": "74 lues : 41 /products/amazon-1-at-home-derma-extraction-facial-..., 32 /products/1-k-beauty-sebum-melting-set-..., page Ilso US, depuis le 06/11",
+   "note": "cosmétique : hors règles",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=shop.ilsoglobal.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "raison": "hors règles (cosmétique) : 75 actives (06/11) vers un kit d'extraction dermatologique pour le visage et un kit coréen « sebum melting »",
+  "produit_pubs": "kit d'extraction faciale (41) et kit K-beauty anti-sébum (32) = cosmétique",
+  "rejete_le": "2026-11-14"
  },
  {
   "domaine": "somnoera.com",
@@ -68989,10 +69042,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T05:03:23+01:00",
   "par": "session principale (TT sans agent)",
-  "note": "« Somnoera », SE : 197 ads TT au total (22 → 67) : nature à préciser (même marque-type que pomoera.com, cleorase.com ?)"
+  "note": "« Somnoera », SE : 197 ads TT au total (22 → 67) : nature à préciser (même marque-type que pomoera.com, cleorase.com ?)",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=somnoera.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-21"
  },
  {
   "domaine": "falloutprep.com",
@@ -69014,10 +69078,24 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T05:03:23+01:00",
   "par": "session principale (TT sans agent)",
-  "note": "radio d'urgence 4 en 1 : 62 → 34 ads"
+  "note": "radio d'urgence 4 en 1 : 62 → 34 ads",
+  "meta": {
+   "actives": 72,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-05",
+   "liens": "72 vers /products/fallout-prep-4-in-1-radio (pages Prepared Nation UK 39, Prepared Nation US 33), depuis le 05/11",
+   "note": "trop jeune (05/11) ; 72 actives vers la fiche : à revoir en priorité",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=falloutprep.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-05"
  },
  {
   "domaine": "novandioco.com",
@@ -69040,9 +69118,24 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T05:03:23+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 10,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": false,
+   "plus_ancienne_pub": "2026-11-11",
+   "liens": "10 vers /products/47-xl-fire-pit-with-grill-lid (page Novandio), du 11/11",
+   "note": "trop jeune (11/11) et trop petit (10 actives)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=novandioco.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-11",
+  "produit_pubs": "brasero XL 47 pouces avec couvercle-grill (pas les piques à rôtir vues dans TT)"
  },
  {
   "domaine": "pawlandshop.com",
@@ -69063,9 +69156,20 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T05:08:18+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "compteur Meta 1, 0 pub lue : 0 pub active réelle",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=pawlandshop.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-21"
  },
  {
   "domaine": "asterrue.com",
@@ -69130,10 +69234,25 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T05:28:19+01:00",
   "par": "session principale (TT sans agent)",
-  "note": "461 ads TT actives, toutes lancées la semaine du 09/11 (trop jeune probable), 4 fiches, pas de best-seller dans TT : nature à préciser"
+  "note": "461 ads TT actives, toutes lancées la semaine du 09/11 (trop jeune probable), 4 fiches, pas de best-seller dans TT : nature à préciser",
+  "meta": {
+   "actives": 64,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": false,
+   "plus_ancienne_pub": "2026-11-11",
+   "liens": "64 vers l'accueil mypq7.com/ (61 page My PQ7, 3 page Primal Queen), du 11/11",
+   "note": "liens vers l'accueil ; trop jeune ; « Primal Queen » est aussi un nom de marque de compléments (à vérifier)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=mypq7.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "raison": "liens vers la page d'accueil : 64 actives, toutes vers mypq7.com/ (pages My PQ7 et Primal Queen), toutes du 11/11",
+  "rejete_le": "2026-11-14"
  },
  {
   "domaine": "survivalyard.com",
@@ -69193,5 +69312,33 @@
   "ajoute_le": "2026-11-14T05:53:21+01:00",
   "par": "session principale (TT sans agent)",
   "note": "protection de siège auto pour chien « Car Defender » : 231 ads TT au total, 15-19 par semaine depuis septembre (pubs depuis le 31/08 : probablement plus de 2 mois)"
+ },
+ {
+  "domaine": "magoplanet.com",
+  "produit": "Klocki Magnetyczne",
+  "fiche": "https://magoplanet.com/products/klocki-magnetyczne",
+  "prix": 169,
+  "devise": "PLN",
+  "niche": "Toys & Games",
+  "passe": "site : Toys & Games croissance ≥ +20 % 7 j (page 1)",
+  "tt": {
+   "ads": 23,
+   "fiches": 1,
+   "creation": "2026-09-01",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    9,
+    8,
+    0,
+    0,
+    0,
+    18
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T06:03:15+01:00",
+  "par": "session principale (TT sans agent)"
  }
 ]
