@@ -68678,5 +68678,30 @@
   "ajoute_le": "2026-11-14T05:28:19+01:00",
   "par": "session principale (TT sans agent)",
   "note": "461 ads TT actives, toutes lancées la semaine du 09/11 (trop jeune probable), 4 fiches, pas de best-seller dans TT : nature à préciser"
+ },
+ {
+  "domaine": "survivalyard.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "USD",
+  "niche": "sans niche",
+  "passe": "site : SANS niche croissance ≥ +20 % 7 j (page 2)",
+  "tt": {
+   "ads": 132,
+   "fiches": 0,
+   "creation": "2026-09-30",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    161,
+    143
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T05:33:16+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "survie / plein air ? 132 ads TT (161 → 143 depuis le 02/11), 293 au total, pas de fiche dans TT : nature à préciser (guide numérique possible)"
  }
 ]
