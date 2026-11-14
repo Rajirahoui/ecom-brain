@@ -66095,9 +66095,23 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T02:08:26+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 10,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-07",
+   "liens": "10 vers /products/alese-lavable-enfant (page Dreamo), du 07/11",
+   "note": "trop jeune (07/11) et trop petit (10 actives)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=mydreamo.fr",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-07"
  },
  {
   "domaine": "belbishly.com",
@@ -66119,9 +66133,20 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T02:08:26+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=belbishly.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-21"
  },
  {
   "domaine": "reinhaus-shop.de",
@@ -66175,9 +66200,23 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T02:08:26+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 10,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-09",
+   "liens": "10 vers des advertoriaux /pages/clearwindshield-uk (7) et -ie (3), page « SafeDrive Journal », du 09/11",
+   "note": "trop jeune (09/11) et trop petit (10 actives)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=tryclearwindshield.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-09"
  },
  {
   "domaine": "alexyw.myshopify.com",
@@ -66543,9 +66582,20 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T02:53:16+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "compteur Meta 1, 0 pub lue : 0 pub active réelle",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=thejollyhaven.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-21"
  },
  {
   "domaine": "trevulla.com",
@@ -66566,9 +66616,23 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T02:53:16+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 12,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-03",
+   "liens": "12 vers /products/android-tablet (page Trevulla), du 03/11",
+   "note": "trop jeune (03/11) et trop petit (12 actives)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=trevulla.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-03"
  },
  {
   "domaine": "danmarksbutik.dk",
@@ -66618,9 +66682,24 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T02:53:16+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 26,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": false,
+   "plus_ancienne_pub": "2026-11-04",
+   "liens": "26 (page Infinity Shop) réparties sur au moins 4 produits, du 04/11",
+   "note": "trop jeune (04/11) et trop petit (26 actives) ; généraliste, dont une copie de marque",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=infinitycart.shop",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-04",
+  "produit_pubs": "boutique généraliste : baskets « adidas calidad 1:1 » (8, copie de marque), déboucheur à pression (7), moule à sushi (4), tirelire-livre à serrure (4)"
  },
  {
   "domaine": "comercializadorajjemex.myshopify.com",
@@ -66642,9 +66721,24 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T02:53:16+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 29,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": false,
+   "plus_ancienne_pub": "2026-11-04",
+   "liens": "29 (page Guadashop) réparties sur 4 produits dont 2 compléments, du 04/11",
+   "note": "trop jeune (04/11) et trop petit (29 actives) ; généraliste",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=comercializadorajjemex.myshopify.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-04",
+  "produit_pubs": "boutique généraliste : détox (7), GeoMini (6), complexe de magnésium (6), déodorant (6)"
  },
  {
   "domaine": "solosantiago.com",
@@ -66667,9 +66761,23 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T02:53:16+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 29,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-10-30",
+   "liens": "21 vers /products/sombrilla + 8 vers /products/avion-drone (page Ventas en Santiago), depuis le 30/10",
+   "note": "trop jeune (30/10) et trop petit (29 actives)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=solosantiago.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-29"
  },
  {
   "domaine": "sverigestore.se",
@@ -66691,9 +66799,23 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T02:53:16+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 20,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-04",
+   "liens": "20 vers /products/flyhero-den-flygande-handleksaken (page Fjorvania.store), du 04/11",
+   "note": "trop jeune (04/11) et trop petit (20 actives)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=sverigestore.se",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-04"
  },
  {
   "domaine": "avyo.co.uk",
@@ -66714,9 +66836,24 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T02:53:16+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 1,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": false,
+   "plus_ancienne_pub": "2026-11-04",
+   "liens": "1 vers /products/the-rapiddock-3-in-1-magnetic-power-station (page AVYO), du 04/11",
+   "note": "trop jeune (04/11) et trop petit (1 active)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=avyo.co.uk",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-04",
+  "produit_pubs": "RapidDock, station de charge magnétique 3 en 1 (pas la montre OrbitJunior vue dans TT)"
  },
  {
   "domaine": "vdhfsz-5e.myshopify.com",
@@ -66737,9 +66874,20 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T02:53:16+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=vdhfsz-5e.myshopify.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-21"
  },
  {
   "domaine": "zjsqzr-xk.myshopify.com",
@@ -66760,9 +66908,20 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T02:53:16+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=zjsqzr-xk.myshopify.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-21"
  },
  {
   "domaine": "pawtinker.com",
@@ -66784,10 +66943,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T02:58:32+01:00",
   "par": "session principale (TT sans agent)",
-  "note": "clôture pour animaux « PawFence » (99,99 $) : 153 ads TT au total, 24-26 par semaine depuis le 02/11 (boutique du 22/10, trop jeune probable)"
+  "note": "clôture pour animaux « PawFence » (99,99 $) : 153 ads TT au total, 24-26 par semaine depuis le 02/11 (boutique du 22/10, trop jeune probable)",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=pawtinker.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-21"
  },
  {
   "domaine": "velunira.nl",
@@ -67362,10 +67532,25 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T03:18:22+01:00",
   "par": "session principale (TT sans agent)",
-  "note": "« Minoa Digi » (139,99 AUD), 195 ads TT au total depuis le 05/10 : nature à préciser"
+  "note": "« Minoa Digi » (139,99 AUD), 195 ads TT au total depuis le 05/10 : nature à préciser",
+  "meta": {
+   "actives": 9,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": false,
+   "plus_ancienne_pub": "2026-11-13",
+   "liens": "9 vers /products/minoa-snapsy (page Minoa), du 13/11",
+   "note": "trop jeune (13/11) et trop petit (9 actives)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=tryminoa.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-13",
+  "produit_pubs": "Minoa Snapsy (/products/minoa-snapsy), pas la Minoa Digi vue dans TT"
  },
  {
   "domaine": "velzano.com",
@@ -68142,5 +68327,132 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T04:48:16+01:00",
   "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "trendhanemtr.myshopify.com",
+  "produit": "Gözcü Mega Araç Takip Cihazı",
+  "fiche": "https://trendhanemtr.myshopify.com/products/gozcu-mega-arac-takip-cihazi",
+  "prix": 849.9,
+  "devise": "TRY",
+  "niche": "sans niche",
+  "passe": "site : SANS niche 30-59 ads moyenne 7 j (créées depuis le 15/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-11-10",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    48
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T04:58:24+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "traceur GPS de voiture, TR : 97 ads TT au total en 1 semaine"
+ },
+ {
+  "domaine": "8enk0s-xq.myshopify.com",
+  "produit": "HYTTEVAKT Pro",
+  "fiche": "https://8enk0s-xq.myshopify.com/products/hyttevakt-pro",
+  "prix": 399,
+  "devise": "SEK",
+  "niche": "sans niche",
+  "passe": "site : SANS niche 30-59 ads moyenne 7 j (créées depuis le 15/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-11-08",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    40,
+    59,
+    64
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T04:58:24+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "« HYTTEVAKT Pro » (surveillance de chalet ?), SE : 40 → 64 ads"
+ },
+ {
+  "domaine": "rohahomear.myshopify.com",
+  "produit": "Botas Antigravedad de Inversion Roha Home™",
+  "fiche": "https://rohahomear.myshopify.com/products/botas-antigravedad-de-inversion-roha-home%E2%84%A2",
+  "prix": 49990,
+  "devise": "ARS",
+  "niche": "sans niche",
+  "passe": "site : SANS niche 30-59 ads moyenne 7 j (créées depuis le 15/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-11-05",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    0,
+    50,
+    16
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T04:58:24+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "cleorase.com",
+  "produit": "Cleora™ – Kristallklar sikt i alla väder",
+  "fiche": "https://cleorase.com/products/cleora",
+  "prix": 399,
+  "devise": "SEK",
+  "niche": "sans niche",
+  "passe": "site : SANS niche 30-59 ads moyenne 7 j (créées depuis le 15/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-10-30",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    37,
+    39,
+    36
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T04:58:24+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "« Cleora », vision claire par tous les temps (anti-buée ?), SE : 117 ads TT au total, 36-39 par semaine depuis le 26/10"
+ },
+ {
+  "domaine": "pomoera.com",
+  "produit": "Pomoera",
+  "fiche": "https://pomoera.com/products/pomoera",
+  "prix": 399,
+  "devise": "SEK",
+  "niche": "sans niche",
+  "passe": "site : SANS niche 30-59 ads moyenne 7 j (créées depuis le 15/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 3,
+   "creation": "2026-10-29",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    61,
+    47,
+    32
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T04:58:24+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "« Pomoera », SE : 161 ads TT au total (61 → 32) : nature à préciser"
  }
 ]
