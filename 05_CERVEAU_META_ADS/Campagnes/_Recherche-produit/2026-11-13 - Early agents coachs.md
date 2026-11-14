@@ -709,4 +709,6 @@ Prochaine passe : coach-trendtrack — par le SITE (budget API de Raji presque �
 
 - 14/11 ≈ 14h53 — **Meta, session principale** — cleariva.es 5 (26/10, pommeau de douche filtrant ES + FR) → 26/11 ; cherylecapri.com 2 (12/11, toilettes pliantes) → 12/12 ; calidestyle.com 1 (03/11, sac de couchage chat) → 03/12 ; y2z1tc-kj.myshopify.com compteur 3, 0 lue → 01/12.
 
+- 14/11 ≈ 14h58 — **Meta, session principale** — mruczydlo.pl 2 (30/10, panier chauffant chat PL) → 30/11 ; lapitapis.com, michitos.lat, briinqui.com 0 → 21/11.
+
 Prochaine passe : TrendTrack (session principale) — **tous les axes sont lus** ; TT n'a presque pas indexé de nouvelles boutiques depuis hier. Jusqu'à ce qu'il en indexe : **1 recherche toutes les 30 min** (au lieu de 5), « nouveautés » SANS niche, créées depuis le 12/11, ≥ 5 ads, ≤ 10 fiches, tri `newest` ; dès qu'elles reviennent, reprendre la méthode 013 niche par niche sur ces nouvelles boutiques. Coach Meta : 15e heure lancée à 06h43 jusqu'à ≈ 09h00 (basse Pet Supplies à partir de paworaliving.com).
