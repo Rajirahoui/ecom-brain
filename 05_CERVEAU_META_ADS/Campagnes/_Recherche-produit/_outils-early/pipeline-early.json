@@ -66317,5 +66317,132 @@
   "ajoute_le": "2026-11-14T03:13:22+01:00",
   "par": "session principale (TT sans agent)",
   "note": "120 ads TT (25 → 107), pas de best-seller dans TT : nature à préciser"
+ },
+ {
+  "domaine": "willowwrens.com",
+  "produit": "🔥Xmas Mega Sale - Portable Heated Blanket Shawl",
+  "fiche": "https://willowwrens.com/products/2portable-heated-blanket-shawl",
+  "prix": 9.99,
+  "devise": "USD",
+  "niche": "sans niche",
+  "passe": "site : SANS niche 11-30 fiches 30-59 ads (créées depuis le 15/08, tri newest, page 1)",
+  "tt": {
+   "ads": 30,
+   "fiches": 15,
+   "creation": "2026-10-28",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    7,
+    15
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T03:18:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lykta.jp",
+  "produit": "LYKTA 炎のないキャンドルディフューザー",
+  "fiche": "https://lykta.jp/products/lykta-candle-diffuser-jp",
+  "prix": 12499,
+  "devise": "JPY",
+  "niche": "sans niche",
+  "passe": "site : SANS niche 11-30 fiches 30-59 ads (créées depuis le 15/08, tri newest, page 1)",
+  "tt": {
+   "ads": 35,
+   "fiches": 16,
+   "creation": "2026-10-27",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    7,
+    40
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T03:18:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "thejollyhaul.com",
+  "produit": "Original Christmas Reindeer Antler Hat",
+  "fiche": "https://thejollyhaul.com/products/christmas-antler-hat",
+  "prix": 29.99,
+  "devise": "USD",
+  "niche": "sans niche",
+  "passe": "site : SANS niche 11-30 fiches 30-59 ads (créées depuis le 15/08, tri newest, page 1)",
+  "tt": {
+   "ads": 48,
+   "fiches": 20,
+   "creation": "2026-10-27",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    20,
+    10,
+    29
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T03:18:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "westoutdoor.shop",
+  "produit": "West Honeycomb Saddle",
+  "fiche": "https://westoutdoor.shop/products/west-honeycomb-saddle",
+  "prix": 54.95,
+  "devise": "EUR",
+  "niche": "sans niche",
+  "passe": "site : SANS niche 11-30 fiches 30-59 ads (créées depuis le 15/08, tri newest, page 1)",
+  "tt": {
+   "ads": 30,
+   "fiches": 12,
+   "creation": "2026-10-26",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    5,
+    10,
+    22
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T03:18:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tryminoa.com",
+  "produit": "Minoa Digi",
+  "fiche": "https://tryminoa.com/products/minoa-mini-digicam",
+  "prix": 139.99,
+  "devise": "AUD",
+  "niche": "sans niche",
+  "passe": "site : SANS niche 11-30 fiches 30-59 ads (créées depuis le 15/08, tri newest, page 1)",
+  "tt": {
+   "ads": 44,
+   "fiches": 12,
+   "creation": "2026-10-03",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    17,
+    22,
+    39,
+    4,
+    11,
+    36
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T03:18:22+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "« Minoa Digi » (139,99 AUD), 195 ads TT au total depuis le 05/10 : nature à préciser"
  }
 ]
