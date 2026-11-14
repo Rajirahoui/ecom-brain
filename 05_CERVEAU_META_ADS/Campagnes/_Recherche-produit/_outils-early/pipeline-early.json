@@ -108912,10 +108912,22 @@
   },
   "priorite": "coachs",
   "rang": -8869,
-  "statut": "en-validation",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T20:21:24+01:00",
   "par": "session principale (TT sans agent)",
   "meta": {
+   "actives": 194,
+   "lues": 130,
+   "plus_ancienne": "2026-10-08",
+   "plus_1_mois": 16,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T21:42+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=rove-lane.com"
+  },
+  "note_meta": "11 673 inactives pour 194 actives (ratio > 3×) : la boutique coupe énormément, pas Early sain",
+  "meta_avant": {
    "actives": 194,
    "lues": 130,
    "plus_ancienne": "2026-10-08",
@@ -108925,8 +108937,7 @@
    "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
    "lu_le": "2026-11-14T21:11+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=rove-lane.com"
-  },
-  "note_meta": "marque gants + chaussures (DE/ES) : 194 actives, 1re 08/10, 16/130 de plus d un mois, vers les fiches → reste inactives"
+  }
  },
  {
   "domaine": "doera.se",
@@ -109030,9 +109041,22 @@
   },
   "priorite": "coachs",
   "rang": -8866,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T20:21:24+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "lues": 0,
+   "plus_ancienne": null,
+   "plus_1_mois": null,
+   "plus_3_mois": null,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T21:42+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=usepostglp.com"
+  },
+  "revoir_le": "2026-11-21",
+  "note_meta": "0 pub active"
  },
  {
   "domaine": "laewi.com",
@@ -109057,9 +109081,22 @@
   },
   "priorite": "coachs",
   "rang": -8865,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T20:21:24+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 429,
+   "lues": 79,
+   "plus_ancienne": "2026-10-23",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T21:42+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=laewi.com"
+  },
+  "revoir_le": "2026-12-05",
+  "note_meta": "JP : appareil yeux LED/EMS + couverture mousseline, pubs à son nom depuis le 05/11"
  },
  {
   "domaine": "goddessbites.com",
@@ -109082,9 +109119,21 @@
   },
   "priorite": "coachs",
   "rang": -8864,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T20:21:24+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 214,
+   "lues": 90,
+   "plus_ancienne": "2026-11-11",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T21:42+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=goddessbites.com"
+  },
+  "note_meta": "pubs vers l accueil (créatine), depuis le 11/11"
  },
  {
   "domaine": "officialmelaboo.com",
@@ -117067,6 +117116,839 @@
   "rang": 1383,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:23:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "scandicollection-no.com",
+  "produit": "Go silky - Hårfjerning",
+  "fiche": "https://scandicollection-no.com/products/go-silky",
+  "prix": 209,
+  "devise": "DKK",
+  "niche": "Gifts & Events",
+  "passe": "C14 resserrer niche Cadeaux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h28) p2",
+  "tt": {
+   "ads": 114,
+   "fiches": 46,
+   "creation": "2026-08-28",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    6,
+    8,
+    5,
+    0,
+    5,
+    7,
+    0,
+    0,
+    3,
+    37,
+    99
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1384,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:42:12+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ncrovoplus.com",
+  "produit": "【Ultra Bright Sky Cannon】High Power Zoomable White Laser Flashlight",
+  "fiche": "https://ncrovoplus.com/products/fbho5de5xhfjozm2czpi",
+  "prix": 37.99,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C14 resserrer niche Cadeaux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h28) p2",
+  "tt": {
+   "ads": 100,
+   "fiches": 569,
+   "creation": "2026-08-20",
+   "w1": "2026-08-24",
+   "visites": 0,
+   "courbe": [
+    29,
+    10,
+    5,
+    14,
+    15,
+    50,
+    73,
+    96,
+    76,
+    55,
+    70,
+    95
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1385,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:42:12+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "solylunajoyeria.es",
+  "produit": "Regalo Misterioso (Valor €29,95)",
+  "fiche": "https://solylunajoyeria.es/products/regalo-misterioso-valor-29-95-copy",
+  "prix": 0,
+  "devise": "EUR",
+  "niche": "Gifts & Events",
+  "passe": "C14 resserrer niche Cadeaux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h28) p2",
+  "tt": {
+   "ads": 89,
+   "fiches": 56,
+   "creation": "2026-09-17",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    27,
+    24,
+    31,
+    20,
+    14,
+    41,
+    68
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1386,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:42:12+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "sangbrev.dk",
+  "produit": "Your original song",
+  "fiche": "https://sangbrev.dk/products/songsmitten-sang",
+  "prix": 199,
+  "devise": "DKK",
+  "niche": "Gifts & Events",
+  "passe": "C14 resserrer niche Cadeaux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h28) p2",
+  "tt": {
+   "ads": 87,
+   "fiches": 39,
+   "creation": "2026-09-18",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    16,
+    32,
+    73
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1387,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:42:12+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "boveki.com",
+  "produit": "B R 30th Anniversary Whiskey Decanter",
+  "fiche": "https://boveki.com/products/b-r-30th-anniversary-whiskey-decanter",
+  "prix": 39.99,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C14 resserrer niche Cadeaux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h28) p2",
+  "tt": {
+   "ads": 86,
+   "fiches": 299,
+   "creation": "2026-09-17",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    6,
+    6,
+    15,
+    58,
+    120
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1388,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:42:12+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "sorayaparis.com",
+  "produit": "🎁 FREE Silver Earrings",
+  "fiche": "https://sorayaparis.com/products/free-silver-earrings",
+  "prix": 24.9,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C14 resserrer niche Cadeaux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h28) p2",
+  "tt": {
+   "ads": 81,
+   "fiches": 48,
+   "creation": "2026-10-03",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    32,
+    33,
+    51,
+    48,
+    100,
+    96
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1389,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:42:12+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "aurencure.shop",
+  "produit": "Auren Link",
+  "fiche": "https://aurencure.shop/products/classic-copper-link-bracelet",
+  "prix": 59.95,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C14 resserrer niche Cadeaux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h28) p2",
+  "tt": {
+   "ads": 80,
+   "fiches": 9,
+   "creation": "2026-09-14",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    15,
+    19,
+    51,
+    43,
+    102,
+    26,
+    45,
+    62
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1390,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:42:12+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "northpolestore.us",
+  "produit": "Mr. Christmas 18\" Ceramic Nostalgic Tree",
+  "fiche": "https://northpolestore.us/products/mr-christmas-18-ceramic-nostalgic-tree",
+  "prix": 44.99,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C14 resserrer niche Cadeaux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h28) p2",
+  "tt": {
+   "ads": 79,
+   "fiches": 8,
+   "creation": "2026-09-24",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    10,
+    10,
+    11,
+    19,
+    46,
+    60,
+    71,
+    78
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1391,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:42:12+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "irisverajewelry.com",
+  "produit": "Adjustable Infinity Bracelet in Silver",
+  "fiche": "https://irisverajewelry.com/products/adjustable-infinity-bracelet-in-silver",
+  "prix": 17.38,
+  "devise": "EUR",
+  "niche": "Gifts & Events",
+  "passe": "C14 resserrer niche Cadeaux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h28) p2",
+  "tt": {
+   "ads": 77,
+   "fiches": 738,
+   "creation": "2026-09-21",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    7,
+    73,
+    62,
+    26,
+    7,
+    16,
+    72
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1392,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:42:12+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mynorthandthread.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Gifts & Events",
+  "passe": "C14 resserrer niche Cadeaux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h28) p2",
+  "tt": {
+   "ads": 77,
+   "fiches": null,
+   "creation": "2026-08-20",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    7,
+    8,
+    7,
+    10,
+    12,
+    22,
+    34,
+    55,
+    91,
+    78,
+    79
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1393,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:42:12+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "sushisock.com",
+  "produit": "Sushi Socks – 5 Pairs in a Takeaway Box",
+  "fiche": "https://sushisock.com/products/sushi-socks",
+  "prix": 54.99,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C14 resserrer niche Cadeaux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h28) p2",
+  "tt": {
+   "ads": 77,
+   "fiches": 5,
+   "creation": "2026-08-26",
+   "w1": "2026-08-24",
+   "visites": 0,
+   "courbe": [
+    78,
+    2,
+    0,
+    0,
+    0,
+    0,
+    27,
+    32,
+    32,
+    41,
+    66,
+    91
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1394,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:42:12+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "xmasfinds.com",
+  "produit": "Frost Lampe",
+  "fiche": "https://xmasfinds.com/products/star-projector-lamp",
+  "prix": 599,
+  "devise": "NOK",
+  "niche": "Gifts & Events",
+  "passe": "C14 resserrer niche Cadeaux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h28) p2",
+  "tt": {
+   "ads": 69,
+   "fiches": 20,
+   "creation": "2026-10-21",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    7,
+    28,
+    52
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1395,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:42:12+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lejolicomptoir.com",
+  "produit": "Projecteur Magique de Noël – Plafond & Murs",
+  "fiche": "https://lejolicomptoir.com/products/projecteur-magique-de-noel",
+  "prix": 39.99,
+  "devise": "EUR",
+  "niche": "Gifts & Events",
+  "passe": "C14 resserrer niche Cadeaux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h28) p2",
+  "tt": {
+   "ads": 69,
+   "fiches": 13,
+   "creation": "2026-10-21",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    22,
+    51,
+    71
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1396,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:42:12+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "cedarelle.com",
+  "produit": "Cedar Garland",
+  "fiche": "https://cedarelle.com/products/garland",
+  "prix": 39.99,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C14 resserrer niche Cadeaux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h28) p2",
+  "tt": {
+   "ads": 67,
+   "fiches": 2,
+   "creation": "2026-08-18",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    25,
+    26,
+    35,
+    43,
+    43,
+    39,
+    67
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1397,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:42:12+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "sereinva.com",
+  "produit": "Cardinal Hearth Glow™ – Pre-Lit Cardinal Lantern & Evergreen Christmas Porch Decor",
+  "fiche": "https://sereinva.com/products/cardinal-hearth-glow%E2%84%A2-pre-lit-cardinal-lantern-evergreen-christmas-porch-decor",
+  "prix": 34.99,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C14 resserrer niche Cadeaux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h28) p2",
+  "tt": {
+   "ads": 67,
+   "fiches": 1601,
+   "creation": "2026-09-07",
+   "w1": "2026-09-07",
+   "visites": 4896,
+   "courbe": [
+    28,
+    22,
+    42,
+    119,
+    112,
+    131,
+    127,
+    81,
+    74,
+    63
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1398,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:42:12+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "carmenmanuel.com",
+  "produit": "Calendario de Adviento Perfumes – 24 sorpresas",
+  "fiche": "https://carmenmanuel.com/products/advent-calendar-perfume-theme-with-24-surprises",
+  "prix": 34.99,
+  "devise": "EUR",
+  "niche": "Gifts & Events",
+  "passe": "C14 resserrer niche Cadeaux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h28) p2",
+  "tt": {
+   "ads": 63,
+   "fiches": 204,
+   "creation": "2026-10-12",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    24,
+    20,
+    28,
+    41,
+    53
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1399,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:42:12+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mindedcalm.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Gifts & Events",
+  "passe": "C14 resserrer niche Cadeaux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h28) p2",
+  "tt": {
+   "ads": 62,
+   "fiches": null,
+   "creation": "2026-10-13",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    31,
+    55
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1400,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:42:12+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mykinstone.com",
+  "produit": "The Kinstone Heart Birthstone Ring",
+  "fiche": "https://mykinstone.com/products/kinstone-heart-birthstone-ring",
+  "prix": 55,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C14 resserrer niche Cadeaux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h28) p2",
+  "tt": {
+   "ads": 61,
+   "fiches": 60,
+   "creation": "2026-09-16",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    14,
+    36
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1401,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:42:12+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "getpersonaltune.com",
+  "produit": "Printable Lyrics Keepsake",
+  "fiche": "https://getpersonaltune.com/products/printable-lyrics-keepsake",
+  "prix": 8,
+  "devise": "GBP",
+  "niche": "Gifts & Events",
+  "passe": "C14 resserrer niche Cadeaux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h28) p2",
+  "tt": {
+   "ads": 60,
+   "fiches": 3,
+   "creation": "2026-10-05",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    27,
+    38,
+    34,
+    39,
+    58
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1402,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:42:12+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "oremusjewelry.com",
+  "produit": "Miraculous Medal Bracelet",
+  "fiche": "https://oremusjewelry.com/products/miraculous-medal-bracelet",
+  "prix": 39,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C14 resserrer niche Cadeaux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h28) p2",
+  "tt": {
+   "ads": 59,
+   "fiches": 30,
+   "creation": "2026-10-26",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    17,
+    32
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1403,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:42:12+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "splendorglow.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Gifts & Events",
+  "passe": "C14 resserrer niche Cadeaux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h28) p2",
+  "tt": {
+   "ads": 58,
+   "fiches": null,
+   "creation": "2026-10-13",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    16,
+    49
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1404,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:42:12+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "maplehonorwear.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Gifts & Events",
+  "passe": "C14 resserrer niche Cadeaux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h28) p2",
+  "tt": {
+   "ads": 56,
+   "fiches": null,
+   "creation": "2026-10-20",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    9,
+    34
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1405,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:42:12+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "wydawnictwo-heva.myshopify.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "PLN",
+  "niche": "Gifts & Events",
+  "passe": "C14 resserrer niche Cadeaux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h28) p2",
+  "tt": {
+   "ads": 56,
+   "fiches": 3,
+   "creation": "2026-10-04",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    14,
+    13,
+    22,
+    46
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1406,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:42:12+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "petalhush.com",
+  "produit": "Portrait Medallion Bracelet",
+  "fiche": "https://petalhush.com/products/portrait-medallion-bracelet",
+  "prix": 35,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C14 resserrer niche Cadeaux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h28) p2",
+  "tt": {
+   "ads": 55,
+   "fiches": 166,
+   "creation": "2026-09-24",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    44,
+    202,
+    82,
+    38
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1407,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:42:12+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "heartmello.com",
+  "produit": "The Sweetest Gift We Ever Received – Personalized Acrylic Ornament, New Baby Christmas Ornament With Custom Photo, Baby Footprint Ornament",
+  "fiche": "https://heartmello.com/products/the-sweetest-gift-we-ever-received-personalized-acrylic-ornament-new-baby-christmas-ornament-with-custom-photo-baby-footprint-ornament",
+  "prix": 20.99,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C14 resserrer niche Cadeaux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h28) p2",
+  "tt": {
+   "ads": 55,
+   "fiches": 153,
+   "creation": "2026-11-04",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    120,
+    62
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1408,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:42:12+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "luxdubai.ro",
+  "produit": "Qasas Only One",
+  "fiche": "https://luxdubai.ro/products/qasas-only-one",
+  "prix": 69,
+  "devise": "RON",
+  "niche": "Gifts & Events",
+  "passe": "C14 resserrer niche Cadeaux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h28) p2",
+  "tt": {
+   "ads": 54,
+   "fiches": 74,
+   "creation": "2026-10-07",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    152,
+    48,
+    26,
+    58,
+    64
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1409,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:42:12+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "cd.majestika.shop",
+  "produit": "AZURA 💙 Set Femme 4 Pièces · Montre Bleue + Collier, Boucles & Bague Cœur - CD",
+  "fiche": "https://cd.majestika.shop/products/azura-set-femme-4-pieces-montre-bleue-collier-boucles-bague-coeur-cd",
+  "prix": 21900,
+  "devise": "XOF",
+  "niche": "Gifts & Events",
+  "passe": "C14 resserrer niche Cadeaux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h28) p2",
+  "tt": {
+   "ads": 53,
+   "fiches": 93,
+   "creation": "2026-10-02",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    17,
+    31,
+    51,
+    58,
+    42,
+    50
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1410,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:42:12+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "caratable.com",
+  "produit": "Bypass Round Band",
+  "fiche": "https://caratable.com/products/bypass-round-band",
+  "prix": 689,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C14 resserrer niche Cadeaux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h28) p2",
+  "tt": {
+   "ads": 53,
+   "fiches": 2050,
+   "creation": "2026-11-03",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    48,
+    52
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1411,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:42:12+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "scandicollection-fi.com",
+  "produit": "Scandi Lymfdränage",
+  "fiche": "https://scandicollection-fi.com/products/scandi-lymfdranage",
+  "prix": 199,
+  "devise": "DKK",
+  "niche": "Gifts & Events",
+  "passe": "C14 resserrer niche Cadeaux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h28) p2",
+  "tt": {
+   "ads": 50,
+   "fiches": 48,
+   "creation": "2026-08-28",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    14,
+    3,
+    0,
+    5,
+    6,
+    0,
+    0,
+    3,
+    24,
+    44
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1412,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:42:12+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]

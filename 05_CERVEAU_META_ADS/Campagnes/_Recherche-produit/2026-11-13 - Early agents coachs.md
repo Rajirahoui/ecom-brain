@@ -843,4 +843,7 @@ Prochaine passe : coach-trendtrack — par le SITE (budget API de Raji presque �
 
 - 14/11 ≈ 21h19 — **TT C11 Électronique p2** → en file. Meta en pause jusqu'à ≈ 21h39 (prochain lot : inactives de rove-lane.com, puis la file « coachs »).
 
+- 14/11 ≈ 21h28 — **TT C14 Cadeaux p2** : 29 en file. 
+- 14/11 ≈ 21h40 — **Meta** (témoin 613 ✅) — rove-lane.com rejeté (11 673 inactives pour 194 actives) ; goddessbites.com (accueil) rejeté ; laewi.com (JP, depuis le 05/11) → à surveiller ; usepostglp.com 0.
+
 Prochaine passe : Meta reprend à 16h58 (témoin puis file « coachs » : kurohealth.de, izvorulsanatatii.ro…). TT : C11 niche Électronique, C12 Sports & Plein air, C13 Auto, C14 Beauté, puis Bébé (nicheSubs), puis langues de / es / it / nl, prix du best-seller 30-100, Pépites (weekly-gems) et Top Scaling ; pages 2 de C2, C3, C8 quand les niches seront faites.
