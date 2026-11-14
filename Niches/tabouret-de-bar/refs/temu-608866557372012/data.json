@@ -116,6 +116,21 @@
    "stock": 226
   }
  ],
- "review": {},
- "reviews": []
+ "review": {
+  "num": 1,
+  "score": 5,
+  "boutique_num": 1304,
+  "boutique_score": 4.4
+ },
+ "reviews": [
+  {
+   "score": 5,
+   "texte": "Trop haut par rapport à mon îlot - dommage\nStructure résistante",
+   "nom": "68***24",
+   "date": "le 24 oct. 2026",
+   "variante": "Naturel",
+   "photos": [],
+   "goodsId": "608866557372012"
+  }
+ ]
 }
