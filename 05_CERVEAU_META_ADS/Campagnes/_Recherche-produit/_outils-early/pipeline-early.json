@@ -111161,9 +111161,21 @@
   },
   "priorite": "coachs",
   "rang": -8817,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T20:42:18+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 218,
+   "lues": 90,
+   "plus_ancienne": "2026-09-11",
+   "plus_1_mois": 1,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T23:01+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=nestmiro.com"
+  },
+  "note_meta": "généraliste Noël"
  },
  {
   "domaine": "pt.myfrinta.com",
@@ -111190,9 +111202,21 @@
   },
   "priorite": "coachs",
   "rang": -8816,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T20:42:18+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": null,
+   "lues": 0,
+   "plus_ancienne": null,
+   "plus_1_mois": null,
+   "plus_3_mois": null,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T23:01+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=pt.myfrinta.com"
+  },
+  "note_meta": "même boutique que hu.myfrinta.com (accueil)"
  },
  {
   "domaine": "pureceylon.co",
@@ -111221,13 +111245,26 @@
   },
   "priorite": "coachs",
   "rang": -8815,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T20:42:18+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 174,
+   "lues": 77,
+   "plus_ancienne": "2026-10-08",
+   "plus_1_mois": 2,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T23:01+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=pureceylon.co"
+  },
+  "revoir_le": "2026-11-18",
+  "note_meta": "cannelle « contrôle du sucre » (santé), 2/77 de plus d un mois"
  },
  {
   "domaine": "kiyorabody.com",
-  "produit": "סבון האפרסמון היפני",
+  "produit": "Savon au kaki japonais (persimmon soap)",
   "fiche": "https://kiyorabody.com/products/persimmon-soap",
   "prix": 199.8,
   "devise": "ILS",
@@ -111250,9 +111287,22 @@
   },
   "priorite": "coachs",
   "rang": -8814,
-  "statut": "a-valider",
+  "statut": "valide",
   "ajoute_le": "2026-11-14T20:42:18+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 114,
+   "lues": 16,
+   "plus_ancienne": "2026-10-11",
+   "plus_1_mois": 5,
+   "plus_3_mois": 0,
+   "liens": "10× persimmon-soap | 6× pages/5-reasons",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T23:02+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=kiyorabody.com"
+  },
+  "note_meta": "✅ VALIDÉ 14/11 23h03 (boutique) : 114 actives, 0 inactive, 1re pub 11/10, 5/16 de plus d un mois, vers la fiche. Savon au kaki japonais (IL) — même produit que sawumi / tryodorable (boutiques non retenues).",
+  "valide_le": "2026-11-14"
  },
  {
   "domaine": "julianvoss.co",
@@ -111280,9 +111330,21 @@
   },
   "priorite": "coachs",
   "rang": -8813,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T20:42:18+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 138,
+   "lues": 130,
+   "plus_ancienne": "2026-10-01",
+   "plus_1_mois": 3,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T23:01+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=julianvoss.co"
+  },
+  "note_meta": "marque mode multi-produits"
  },
  {
   "domaine": "merkivo.com",
@@ -111308,9 +111370,21 @@
   },
   "priorite": "coachs",
   "rang": -8812,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T20:42:18+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 184,
+   "lues": 100,
+   "plus_ancienne": "2026-10-24",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T23:01+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=merkivo.com"
+  },
+  "note_meta": "généraliste"
  },
  {
   "domaine": "shape-men.com",
@@ -128142,6 +128216,978 @@
   "rang": 1717,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:56:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "powergroupemaroc.com",
+  "produit": "الباوربنك الذكي 30,000mAh بالطاقة الشمسية والكابلات المدمجة",
+  "fiche": "https://powergroupemaroc.com/products/powerbank-solaire-30000",
+  "prix": 350,
+  "devise": "MAD",
+  "niche": "Electronics & Tech",
+  "passe": "C30 resserrer Électronique × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h01) p2",
+  "tt": {
+   "ads": 14,
+   "fiches": 3,
+   "creation": "2026-10-03",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    2,
+    4,
+    8,
+    11,
+    16
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1718,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:01:46+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kindutility.com",
+  "produit": "The Endless Prank Box",
+  "fiche": "https://kindutility.com/products/the-endless-prank-box",
+  "prix": 32.99,
+  "devise": "USD",
+  "niche": "Electronics & Tech",
+  "passe": "C30 resserrer Électronique × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h01) p2",
+  "tt": {
+   "ads": 10,
+   "fiches": 9,
+   "creation": "2026-10-12",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    14,
+    12,
+    15,
+    8,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1719,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:01:46+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tivanza.store",
+  "produit": "جهاز الحجامة والتدليك الحراري الذكي",
+  "fiche": "https://tivanza.store/products/%D8%AC%D9%87%D8%A7%D8%B2-%D8%A7%D9%84%D8%AD%D8%AC%D8%A7%D9%85%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D8%AF%D9%84%D9%8A%D9%83-%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D8%B1%D9%8A-%D8%A7%D9%84%D8%B0%D9%83%D9%8A",
+  "prix": 229,
+  "devise": "MAD",
+  "niche": "Electronics & Tech",
+  "passe": "C30 resserrer Électronique × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h01) p2",
+  "tt": {
+   "ads": 12,
+   "fiches": 4,
+   "creation": "2026-09-08",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    4,
+    7,
+    10,
+    9,
+    6,
+    5,
+    6,
+    7,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1720,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:01:46+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "hellstoff.com",
+  "produit": "KYOTO | SMARTE STEHLEUCHTE",
+  "fiche": "https://hellstoff.com/products/kyoto-smart-floor-lamp",
+  "prix": 109.95,
+  "devise": "EUR",
+  "niche": "Electronics & Tech",
+  "passe": "C30 resserrer Électronique × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h01) p2",
+  "tt": {
+   "ads": 11,
+   "fiches": 25,
+   "creation": "2026-09-08",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    9,
+    9,
+    16,
+    14,
+    22,
+    26,
+    32,
+    34,
+    23,
+    15
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1721,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:01:46+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "shoplunelle.org",
+  "produit": "Lunelle™ SleepBand",
+  "fiche": "https://shoplunelle.org/products/lunelle%E2%84%A2-sleepband",
+  "prix": 39.95,
+  "devise": "USD",
+  "niche": "Electronics & Tech",
+  "passe": "C30 resserrer Électronique × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h01) p2",
+  "tt": {
+   "ads": 16,
+   "fiches": 6,
+   "creation": "2026-10-02",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    6,
+    15
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1722,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:01:46+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "bachyshop.com",
+  "produit": "FOCO CON PLACA SOLAR",
+  "fiche": "https://bachyshop.com/products/foco-con-placa-solar",
+  "prix": 28.5,
+  "devise": "EUR",
+  "niche": "Electronics & Tech",
+  "passe": "C30 resserrer Électronique × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h01) p2",
+  "tt": {
+   "ads": 10,
+   "fiches": 6,
+   "creation": "2026-10-01",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    8,
+    12,
+    5,
+    6,
+    8
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1723,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:01:46+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nocturnvia.com",
+  "produit": "Portable Outdoor Radio",
+  "fiche": "https://nocturnvia.com/products/portable-outdoor-radio",
+  "prix": 59.99,
+  "devise": "USD",
+  "niche": "Electronics & Tech",
+  "passe": "C30 resserrer Électronique × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h01) p2",
+  "tt": {
+   "ads": 10,
+   "fiches": 5,
+   "creation": "2026-10-24",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    9,
+    1,
+    4,
+    3
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1724,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:01:46+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "shop.craftlover.shop",
+  "produit": "Laser Cut Files Mega Bundle Set",
+  "fiche": "https://shop.craftlover.shop/products/laser-cut-files-mega-bundle-set",
+  "prix": 19.99,
+  "devise": "USD",
+  "niche": "Electronics & Tech",
+  "passe": "C30 resserrer Électronique × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h01) p2",
+  "tt": {
+   "ads": 11,
+   "fiches": 27,
+   "creation": "2026-10-23",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    2,
+    2,
+    0,
+    6
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1725,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:01:46+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "klikarta.pl",
+  "produit": "Karta NFC do opinii Google",
+  "fiche": "https://klikarta.pl/products/karta-nfc-do-opinii-google",
+  "prix": 59.99,
+  "devise": "PLN",
+  "niche": "Electronics & Tech",
+  "passe": "C30 resserrer Électronique × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h01) p2",
+  "tt": {
+   "ads": 10,
+   "fiches": 1,
+   "creation": "2026-08-18",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    5,
+    7,
+    3,
+    3,
+    10,
+    10,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1726,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:01:46+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "matbakhiq.com",
+  "produit": "قلاية هوائية ذكية بنافذة شفافة - شاشة لمس LCD سعة 6 لتر",
+  "fiche": "https://matbakhiq.com/products/smart-air-fryer-with-visual-window",
+  "prix": 449,
+  "devise": "AED",
+  "niche": "Electronics & Tech",
+  "passe": "C30 resserrer Électronique × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h01) p2",
+  "tt": {
+   "ads": 10,
+   "fiches": 4,
+   "creation": "2026-09-03",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    6,
+    0,
+    0,
+    3,
+    0,
+    2
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1727,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:01:46+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tryavenorashop.com",
+  "produit": "Shipping Protection & Tracking Updates",
+  "fiche": "https://tryavenorashop.com/products/shipping-protection-tracking-updates",
+  "prix": 3,
+  "devise": "USD",
+  "niche": "Electronics & Tech",
+  "passe": "C30 resserrer Électronique × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h01) p2",
+  "tt": {
+   "ads": 10,
+   "fiches": 11,
+   "creation": "2026-10-09",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    3,
+    0,
+    4,
+    4,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1728,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:01:46+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "shopsecureview.com",
+  "produit": "SecureView™ 4G Solar Security Camera",
+  "fiche": "https://shopsecureview.com/products/secureview%E2%84%A2-4g-lte-solar-security-camera-360-pan-tilt-2k-night-vision",
+  "prix": 149.99,
+  "devise": "USD",
+  "niche": "Electronics & Tech",
+  "passe": "C30 resserrer Électronique × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h01) p2",
+  "tt": {
+   "ads": 19,
+   "fiches": 3,
+   "creation": "2026-10-09",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    18,
+    23,
+    16,
+    15
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1729,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:01:46+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "vigilaria.store",
+  "produit": "VIGILARIA™ | Mini Cámara con Monitoreo Inteligente",
+  "fiche": "https://vigilaria.store/products/mini-camara",
+  "prix": 2299,
+  "devise": "DOP",
+  "niche": "Electronics & Tech",
+  "passe": "C30 resserrer Électronique × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h01) p2",
+  "tt": {
+   "ads": 18,
+   "fiches": 1,
+   "creation": "2026-10-03",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    34,
+    5,
+    10,
+    3,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1730,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:01:46+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "fyrelia.com",
+  "produit": "💥 60% discount🔌 5-in-1 SD Card Reader for iPhone & USB-C – Fast Photo & Video Transfer Adapter",
+  "fiche": "https://fyrelia.com/products/%F0%9F%92%A5-50-discount%F0%9F%94%8C-5-in-1-sd-card-reader-for-iphone-usb-c-fast-photo-video-transfer-adapter",
+  "prix": 37.38,
+  "devise": "USD",
+  "niche": "Electronics & Tech",
+  "passe": "C30 resserrer Électronique × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h01) p2",
+  "tt": {
+   "ads": 12,
+   "fiches": 17,
+   "creation": "2026-10-23",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    10,
+    9
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1731,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:01:46+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tryaviorastore.com",
+  "produit": "Shipping Protection & Tracking Updates",
+  "fiche": "https://tryaviorastore.com/products/shipping-protection-tracking-updates",
+  "prix": 3,
+  "devise": "USD",
+  "niche": "Electronics & Tech",
+  "passe": "C30 resserrer Électronique × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h01) p2",
+  "tt": {
+   "ads": 10,
+   "fiches": 6,
+   "creation": "2026-10-08",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    5,
+    5,
+    4,
+    1,
+    3,
+    6
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1732,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:01:46+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "super-compra-live.com",
+  "produit": "COMBO GOMAS BEARVANA BOOTY + BREAST",
+  "fiche": "https://super-compra-live.com/products/combo-gomas-bearvana-booty-breast",
+  "prix": 80000,
+  "devise": "COP",
+  "niche": "Electronics & Tech",
+  "passe": "C30 resserrer Électronique × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h01) p2",
+  "tt": {
+   "ads": 16,
+   "fiches": 8,
+   "creation": "2026-10-05",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    19,
+    3,
+    22,
+    20
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1733,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:01:46+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "glimrahome.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "SEK",
+  "niche": "Electronics & Tech",
+  "passe": "C30 resserrer Électronique × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h01) p2",
+  "tt": {
+   "ads": 19,
+   "fiches": 3,
+   "creation": "2026-10-05",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    4,
+    7,
+    10,
+    8
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1734,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:01:46+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lampuni.pl",
+  "produit": "Lampuni Jelly - Dyfuzor Meduza 3w1",
+  "fiche": "https://lampuni.pl/products/lampuni-jelly-dyfuzor-meduza-3w1",
+  "prix": 199.99,
+  "devise": "PLN",
+  "niche": "Electronics & Tech",
+  "passe": "C30 resserrer Électronique × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h01) p2",
+  "tt": {
+   "ads": 10,
+   "fiches": 13,
+   "creation": "2026-08-24",
+   "w1": "2026-08-24",
+   "visites": 0,
+   "courbe": [
+    4,
+    7,
+    4,
+    4,
+    1,
+    4,
+    7,
+    8,
+    9,
+    18,
+    16,
+    19
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1735,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:01:46+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "abretunegocio.cl",
+  "produit": "Plan Inicia · Pago único",
+  "fiche": "https://abretunegocio.cl/products/plan-inicia",
+  "prix": 177310,
+  "devise": "CLP",
+  "niche": "Electronics & Tech",
+  "passe": "C30 resserrer Électronique × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h01) p2",
+  "tt": {
+   "ads": 16,
+   "fiches": 4,
+   "creation": "2026-10-18",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    8,
+    10,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1736,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:01:46+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "eurekaprende.shop",
+  "produit": "ISO + IRAM Desde Cero",
+  "fiche": "https://eurekaprende.shop/products/iso-iram-desde-cero",
+  "prix": 15299,
+  "devise": "ARS",
+  "niche": "Electronics & Tech",
+  "passe": "C30 resserrer Électronique × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h01) p2",
+  "tt": {
+   "ads": 13,
+   "fiches": 46,
+   "creation": "2026-10-09",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    16,
+    31,
+    30,
+    14,
+    13,
+    13
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1737,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:01:46+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nuviamarketchile.shop",
+  "produit": "Lentes Multifocales 2x1",
+  "fiche": "https://nuviamarketchile.shop/products/lentes-multifocales-2x1",
+  "prix": 29999,
+  "devise": "CLP",
+  "niche": "Electronics & Tech",
+  "passe": "C30 resserrer Électronique × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h01) p2",
+  "tt": {
+   "ads": 11,
+   "fiches": 51,
+   "creation": "2026-08-30",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    44,
+    39,
+    43,
+    54,
+    64,
+    52,
+    45,
+    26,
+    28,
+    20,
+    14
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1738,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:01:46+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "pt.donnermusic.com",
+  "produit": "Kit de Piano Digital Donner DEP-1S com Suporte em X",
+  "fiche": "https://pt.donnermusic.com/products/donner-dep-1s-88-key-semi-weighted-digital-piano-with-stand-wooden-style-piano",
+  "prix": 180.99,
+  "devise": "EUR",
+  "niche": "Electronics & Tech",
+  "passe": "C30 resserrer Électronique × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h01) p2",
+  "tt": {
+   "ads": 10,
+   "fiches": 97,
+   "creation": "2026-08-31",
+   "w1": "2026-11-02",
+   "visites": 91,
+   "courbe": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    6,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1739,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:01:46+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "liveters.com",
+  "produit": "Limited Time: 30% OFF⚡ Ski Mask",
+  "fiche": "https://liveters.com/products/limited-time-30-off%E2%9A%A1-ski-mask",
+  "prix": 18.9,
+  "devise": "USD",
+  "niche": "Electronics & Tech",
+  "passe": "C30 resserrer Électronique × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h01) p2",
+  "tt": {
+   "ads": 15,
+   "fiches": 18,
+   "creation": "2026-09-03",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    26,
+    66,
+    71
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1740,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:01:46+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "cushtec.com.br",
+  "produit": "Assento de Gel Ortopédico Egg",
+  "fiche": "https://cushtec.com.br/products/assento-de-gel-ortopedico-egg",
+  "prix": 105.44,
+  "devise": "BRL",
+  "niche": "Electronics & Tech",
+  "passe": "C30 resserrer Électronique × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h01) p2",
+  "tt": {
+   "ads": 24,
+   "fiches": 3,
+   "creation": "2026-09-21",
+   "w1": "2026-09-21",
+   "visites": 4630,
+   "courbe": [
+    11,
+    46,
+    55,
+    42,
+    45,
+    11,
+    16,
+    24
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1741,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:01:46+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "orbitashopchile.com",
+  "produit": "Máscara de Pestañas Flamenco – Pack x2",
+  "fiche": "https://orbitashopchile.com/products/mascara-pestanas-flamenco-pack-de-2",
+  "prix": 18990,
+  "devise": "CLP",
+  "niche": "Electronics & Tech",
+  "passe": "C30 resserrer Électronique × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h01) p2",
+  "tt": {
+   "ads": 15,
+   "fiches": 4,
+   "creation": "2026-10-20",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    4,
+    5,
+    8,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1742,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:01:46+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "avenueprive.shop",
+  "produit": "Trouser Suit Up (Long) \"new\"\"best-seller\"",
+  "fiche": "https://avenueprive.shop/products/suit-up-trouser-regular-navy",
+  "prix": 78,
+  "devise": "EUR",
+  "niche": "Electronics & Tech",
+  "passe": "C30 resserrer Électronique × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h01) p2",
+  "tt": {
+   "ads": 24,
+   "fiches": 62,
+   "creation": "2026-09-05",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    2,
+    0,
+    0,
+    0,
+    7,
+    17,
+    11,
+    28,
+    29
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1743,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:01:46+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "calm.biohack-tech.ro",
+  "produit": "NEUROS Calm",
+  "fiche": "https://calm.biohack-tech.ro/products/calm",
+  "prix": 6380,
+  "devise": "RON",
+  "niche": "Electronics & Tech",
+  "passe": "C30 resserrer Électronique × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h01) p2",
+  "tt": {
+   "ads": 24,
+   "fiches": 4,
+   "creation": "2026-10-21",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    0,
+    11,
+    25
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1744,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:01:46+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mercanovaonline.com",
+  "produit": "Faja doble función",
+  "fiche": "https://mercanovaonline.com/products/faja-doble-funcion",
+  "prix": 79800,
+  "devise": "COP",
+  "niche": "Electronics & Tech",
+  "passe": "C30 resserrer Électronique × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h01) p2",
+  "tt": {
+   "ads": 10,
+   "fiches": 65,
+   "creation": "2026-08-25",
+   "w1": "2026-09-28",
+   "visites": 255,
+   "courbe": [
+    1,
+    5,
+    4,
+    10,
+    8,
+    7,
+    8,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1745,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:01:46+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "cameroundeals.myshopify.com",
+  "produit": "Casque Vr Réalité Virtuelle 3D",
+  "fiche": "https://cameroundeals.myshopify.com/products/casque-vr-realite-virtuelle-3d",
+  "prix": 27500,
+  "devise": "XAF",
+  "niche": "Electronics & Tech",
+  "passe": "C30 resserrer Électronique × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h01) p2",
+  "tt": {
+   "ads": 16,
+   "fiches": 7,
+   "creation": "2026-11-04",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    6,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1746,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:01:46+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "9dibdm-wb.myshopify.com",
+  "produit": "Lunettes Photochromiques Élégance UV400",
+  "fiche": "https://9dibdm-wb.myshopify.com/products/lunettes-photochromiques-elegance-uv400",
+  "prix": 350000,
+  "devise": "GNF",
+  "niche": "Electronics & Tech",
+  "passe": "C30 resserrer Électronique × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h01) p2",
+  "tt": {
+   "ads": 10,
+   "fiches": 8,
+   "creation": "2026-08-24",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    5,
+    9,
+    9,
+    9
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1747,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:01:46+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "wirustore.com",
+  "produit": "Parlante JBL Boombox 4",
+  "fiche": "https://wirustore.com/products/parlante-jbl-boombox-4",
+  "prix": 189900,
+  "devise": "COP",
+  "niche": "Electronics & Tech",
+  "passe": "C30 resserrer Électronique × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h01) p2",
+  "tt": {
+   "ads": 12,
+   "fiches": 11,
+   "creation": "2026-09-28",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    19,
+    19,
+    23,
+    19,
+    20,
+    11,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1748,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:01:46+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "uvoxhnoficial.myshopify.com",
+  "produit": "DRENAJE LINFATICO GOTAS",
+  "fiche": "https://uvoxhnoficial.myshopify.com/products/drenaje-linfatico-gotas",
+  "prix": 899,
+  "devise": "HNL",
+  "niche": "Electronics & Tech",
+  "passe": "C30 resserrer Électronique × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h01) p2",
+  "tt": {
+   "ads": 15,
+   "fiches": 2,
+   "creation": "2026-10-26",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    1,
+    4,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1749,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:01:46+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "farkasreka.com",
+  "produit": "Élettartamra szóló frissítések",
+  "fiche": "https://farkasreka.com/products/elettartamra-szolo-frissitesek",
+  "prix": 1497,
+  "devise": "HUF",
+  "niche": "Electronics & Tech",
+  "passe": "C30 resserrer Électronique × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h01) p2",
+  "tt": {
+   "ads": 17,
+   "fiches": 8,
+   "creation": "2026-08-20",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    16,
+    12,
+    15
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1750,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:01:46+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "zonaviral.com.uy",
+  "produit": "Batería Portátil Magnética MagSafe 10000mAh iPhone",
+  "fiche": "https://zonaviral.com.uy/products/bateria-portatil-magnetica-magsafe-5000mah-iphone",
+  "prix": 990,
+  "devise": "UYU",
+  "niche": "Electronics & Tech",
+  "passe": "C30 resserrer Électronique × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h01) p2",
+  "tt": {
+   "ads": 16,
+   "fiches": 92,
+   "creation": "2026-09-11",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    2,
+    3,
+    9,
+    4,
+    7,
+    7,
+    14,
+    16,
+    16
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1751,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:01:46+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]

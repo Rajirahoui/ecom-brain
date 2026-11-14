@@ -868,4 +868,6 @@ Prochaine passe : coach-trendtrack — par le SITE (budget API de Raji presque �
 
 - 14/11 ≈ 22h56 — **Meta** — renhjalte.no = même marque que renhjalte.dk (pastilles lave-linge), Early aussi en NO (162 actives, 1re 06/10) + version .se → marque sur 3 pays. bioterapia.ro (santé, Early) → à trancher ; punevi.com (santé, 27/10) → à surveiller ; modcin.com, futlandofc.com (contrefaçon foot), br.myfrinta.com → rejetés. **TT C29 Maison & Jardin 10-29 p2** : 30 en file.
 
+- 14/11 ≈ 23h03 — ✅ **VALIDÉ (boutique) : kiyorabody.com** — savon au kaki japonais (IL : 114 actives, 0 inactive, 1re 11/10, 5/16 de plus d'un mois) · fiche https://kiyorabody.com/products/persimmon-soap · pubs https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=kiyorabody.com. pureceylon.co (cannelle sucre) → à surveiller ; nestmiro, julianvoss, merkivo, pt.myfrinta → rejetés. **TT C30 Électronique 10-29 p2** : 34 en file.
+
 Prochaine passe : Meta reprend à 16h58 (témoin puis file « coachs » : kurohealth.de, izvorulsanatatii.ro…). TT : C11 niche Électronique, C12 Sports & Plein air, C13 Auto, C14 Beauté, puis Bébé (nicheSubs), puis langues de / es / it / nl, prix du best-seller 30-100, Pépites (weekly-gems) et Top Scaling ; pages 2 de C2, C3, C8 quand les niches seront faites.
