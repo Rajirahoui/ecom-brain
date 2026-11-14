@@ -73522,7 +73522,7 @@
  },
  {
   "domaine": "foyanna.com",
-  "produit": "Toile de toit pour roulotte et VR",
+  "produit": "Bâche de toit d hiver pour caravane / camping-car (toile de toit roulotte VR)",
   "fiche": "https://foyanna.com/products/toile-toit-roulotte-vr",
   "prix": 159.99,
   "devise": "CAD",
@@ -73548,10 +73548,22 @@
   },
   "priorite": "coachs",
   "rang": 13,
-  "statut": "en-validation",
+  "statut": "valide",
   "ajoute_le": "2026-11-14T15:37:09+01:00",
   "par": "session principale (TT sans agent)",
   "meta": {
+   "actives": 1528,
+   "lues": 120,
+   "plus_ancienne": "2026-10-06",
+   "plus_1_mois": 11,
+   "plus_3_mois": 0,
+   "liens": "40× pages/toile-toit-vr-us | 24× discount BLACKFRIDAY10 | 19× pages/toile-toit-vr-5-raisons | 13× products/toile-toit-roulotte-vr",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T16:23+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=foyanna.com"
+  },
+  "note_meta": "✅ VALIDÉ 14/11 16h25 : 1 528 actives, 0 inactive, 1re pub 06/10, 11/120 de plus d un mois, 0 de plus de 3 mois ; mot-clé produit avant J-90 : « toile de toit » 0, « rv roof cover » 0 ; France « bâche camping-car » : 4 pubs (vide). Produit = bâche de toit d hiver noire à sangles pour caravane / camping-car (114,99 $, 16 à 41 pi). ⚠️ saisonnier (hiver), boutique multi-produits, marché Québec.",
+  "meta_avant": {
    "actives": 1528,
    "lues": 120,
    "plus_ancienne": "2026-10-06",
@@ -73562,7 +73574,12 @@
    "lu_le": "2026-11-14T16:11+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=foyanna.com"
   },
-  "note_meta": "Meta 1 ✅ : 1 528 actives, 1re pub 06/10, 11/120 de plus d un mois, 0 de plus de 3 mois (toile de toit pour roulotte / VR). Reste : inactives, mot-clé avant J-90, France"
+  "ae": "https://fr.aliexpress.com/item/1005013524843250.html",
+  "ae_autres": [
+   "https://fr.aliexpress.com/item/1005013427488129.html",
+   "https://fr.aliexpress.com/item/1005012522583458.html"
+  ],
+  "valide_le": "2026-11-14"
  },
  {
   "domaine": "joygrova.com",
@@ -73673,9 +73690,21 @@
   },
   "priorite": "coachs",
   "rang": 16,
-  "statut": "a-valider",
+  "statut": "en-validation",
   "ajoute_le": "2026-11-14T15:37:09+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 1150,
+   "lues": 63,
+   "plus_ancienne": "2026-09-21",
+   "plus_1_mois": 45,
+   "plus_3_mois": 0,
+   "liens": "61× oji-cynamon-cejlonski",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T16:23+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=myoji.pl"
+  },
+  "note_meta": "cannelle de Ceylan en gélules (complément, « Dr Robert Meszko ») : 1 150 actives, 1re 21/09 ; même produit que felevia.de, vita-bien.com → vérifier « ceylon » avant J-90"
  },
  {
   "domaine": "felevia.de",
@@ -73703,9 +73732,21 @@
   },
   "priorite": "coachs",
   "rang": 17,
-  "statut": "a-valider",
+  "statut": "en-validation",
   "ajoute_le": "2026-11-14T15:37:09+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 1117,
+   "lues": 61,
+   "plus_ancienne": "2026-10-06",
+   "plus_1_mois": 4,
+   "plus_3_mois": 0,
+   "liens": "44× ceylon-zimt | advertoriaux vitalperspektive",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T16:23+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=felevia.de"
+  },
+  "note_meta": "cannelle de Ceylan (complément) : 1 117 actives, 1re 06/10, même produit que myoji.pl"
  },
  {
   "domaine": "kaelro.com",
@@ -81598,14 +81639,25 @@
    "actives": 1856,
    "lues": 90,
    "plus_ancienne": "2026-10-05",
+   "plus_1_mois": 10,
+   "plus_3_mois": 0,
+   "liens": "landing pages + fiche paperflight",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T16:23+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=paperflightshop.com"
+  },
+  "note_meta": "Meta 1 ✅ : 1 856 actives, 10 diffusées avant J-30 (1re 05/10), 0 de plus de 3 mois. Reste : inactives, « rc paper airplane » avant J-90, France",
+  "meta_avant": {
+   "actives": 1856,
+   "lues": 90,
+   "plus_ancienne": "2026-10-05",
    "plus_1_mois": 2,
    "plus_3_mois": 0,
    "liens": "55× pages/landing-page | landing-page-blank… | products/paperflight",
    "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
    "lu_le": "2026-11-14T16:18+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=paperflightshop.com"
-  },
-  "note_meta": "1 856 actives, 1re pub 05/10, seulement 2/90 de plus d un mois parmi les lues : compter les pubs d avant J-30 (avion en papier télécommandé)"
+  }
  },
  {
   "domaine": "snappory.com",
