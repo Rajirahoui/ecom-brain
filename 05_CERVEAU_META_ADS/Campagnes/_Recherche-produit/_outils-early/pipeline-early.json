@@ -2457,20 +2457,36 @@
   "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T14:14:13+01:00",
   "par": "coach-trendtrack",
-  "revoir_le": "2026-11-14",
+  "revoir_le": "2026-11-21",
   "meta": {
-   "actives": 8,
+   "actives": 4,
    "plus_1_mois": 0,
    "couleur": "rouge",
    "avant_J90": 0,
-   "plus_ancienne_pub": "2026-10-15",
+   "inactives": null,
    "liens_ok": true,
-   "liens": "4 advertorial « perché l'odore della lettiera torna » + 4 fiche (page Mellow Haven)",
-   "note": "trop petit : 8 actives ; plus ancienne passe le cap d'1 mois le 14/11",
+   "plus_ancienne_pub": "2026-10-15",
+   "liens": "4 vers l'advertorial « perché l'odore della lettiera torna »",
+   "note": "trop petit et en baisse : 8 actives le 13/11, 4 le 14/11 ; la plus ancienne a 30 jours pile",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=mellowhaven.it",
-   "lu_le": "2026-11-13",
+   "lu_le": "2026-11-14",
    "par": "coach-meta"
-  }
+  },
+  "meta_avant": [
+   {
+    "actives": 8,
+    "plus_1_mois": 0,
+    "couleur": "rouge",
+    "avant_J90": 0,
+    "plus_ancienne_pub": "2026-10-15",
+    "liens_ok": true,
+    "liens": "4 advertorial « perché l'odore della lettiera torna » + 4 fiche (page Mellow Haven)",
+    "note": "trop petit : 8 actives ; plus ancienne passe le cap d'1 mois le 14/11",
+    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=mellowhaven.it",
+    "lu_le": "2026-11-13",
+    "par": "coach-meta"
+   }
+  ]
  },
  {
   "domaine": "kulita.ph",
@@ -51425,9 +51441,24 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:19:31+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-12-10",
+  "meta": {
+   "actives": 7,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "inactives": null,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-10",
+   "liens": "7 vers /products/calendrier-de-l-avent-squishy (page Squishy France) ; le mot-clé ramène aussi ayv.fr (20, depuis le 08/11), theofficialsquishyshop.com (14, 09/11), mochimagic.eu (3), doudousquishy.com (1)",
+   "note": "trop jeune (plus ancienne du 10/11) et trop petit (7 actives) ; produit saisonnier (calendrier de l'Avent) : au 10/12 la saison est presque finie",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=squishy-france.fr",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "benin-cart-free-shop.myshopify.com",
@@ -51592,9 +51623,20 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:24:33+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=apexgokart.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "dibulin.com",
@@ -51618,9 +51660,20 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:24:33+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=dibulin.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "kitmaestrocarton.com",
@@ -51885,9 +51938,24 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:24:33+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-12-08",
+  "produit_pubs": "Vaultora 3-row display case (vitrine 3 rangées)",
+  "meta": {
+   "actives": 1,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-08",
+   "liens": "1 vers /products/vaultora-3-row-display-case",
+   "note": "1 seule pub active, du 08/11",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=vaultoracase.myshopify.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "toychile.store",
@@ -52094,10 +52162,24 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:29:31+01:00",
   "par": "session principale (TT sans agent)",
-  "note": "ardoise magique LED = même famille que l'ardoise lekverk (projet Tildane) : concurrent à noter"
+  "note": "ardoise magique LED = même famille que l'ardoise lekverk (projet Tildane) : concurrent à noter",
+  "revoir_le": "2026-12-06",
+  "meta": {
+   "actives": 1,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-06",
+   "liens": "1 vers /products/pizarra-magica",
+   "note": "1 seule pub active, du 06/11",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=novawink88.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "memoiredavent.fr",
@@ -52396,9 +52478,20 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:29:31+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=juegosdelmisterio.store",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "knuddelfreunde.com",
@@ -58873,9 +58966,22 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T00:23:27+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "inactives": null,
+   "liens_ok": null,
+   "note": "0 pub active sur Meta (domaine) ; TT : 14 puis 4 puis 0 ads (pic puis 0). Même famille que calvi.se (rejeté : imprimante portable sans encre en pub depuis le 31/01 ailleurs) : si c'est la même imprimante thermique, pas Early",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=getprynto.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "yesslordd.myshopify.com",
