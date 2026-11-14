@@ -66429,9 +66429,23 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T02:38:28+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 35,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-10-21",
+   "liens": "26 vers /products/tilted-dog-bowl + 9 vers /products/orthopedic-dog-bowl-dachshund (pages Puppers, Linda Mitchell), depuis le 21/10",
+   "note": "trop jeune (21/10) et trop petit (35 actives)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=getpuppers.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-20"
  },
  {
   "domaine": "q97zfe-a0.myshopify.com",
@@ -66454,9 +66468,20 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T02:38:28+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "compteur Meta 2, 0 pub lue : 0 pub active réelle",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=q97zfe-a0.myshopify.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-21"
  },
  {
   "domaine": "en.purrbite.com",
@@ -66478,9 +66503,26 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T02:43:18+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 249,
+   "plus_1_mois": 47,
+   "couleur": "vert",
+   "avant_J90": 15,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-05-17",
+   "liens": "129 lues sur 249 : 59 purrbite.com/products/sticks-dentales, 43 en.purrbite.com/products/silvervine-dental-sticks, 14 esavan.com/products/sticks-dentales, 6 advertorial articulos.purrbite.com",
+   "plus_ancien_vendeur": "PurrBite (esavan.com, depuis le 17/05)",
+   "autres_domaines_marque": "purrbite.com (62, depuis le 11/06), esavan.com (14, depuis le 17/05), articulos.purrbite.com (6)",
+   "note": "15 pubs de plus de 3 mois : pas Early",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=en.purrbite.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "raison": "marque ailleurs, pas Early : la marque PurrBite fait de la pub pour les mêmes bâtonnets dentaires depuis le 17/05 (esavan.com/products/sticks-dentales) et le 11/06 (purrbite.com/products/sticks-dentales, en espagnol) ; en.purrbite.com seulement depuis le 06/11",
+  "rejete_le": "2026-11-14"
  },
  {
   "domaine": "thejollyhaven.com",
@@ -66989,10 +67031,25 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T03:08:21+01:00",
   "par": "session principale (TT sans agent)",
-  "note": "858 ads TT actives en 1 semaine (boutique du 04/11), 26 fiches : généraliste probable ; best-seller « Vacuum Attachment » 16,99 $ ; voir vers quel produit vont les pubs"
+  "note": "858 ads TT actives en 1 semaine (boutique du 04/11), 26 fiches : généraliste probable ; best-seller « Vacuum Attachment » 16,99 $ ; voir vers quel produit vont les pubs",
+  "meta": {
+   "actives": 372,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": false,
+   "plus_ancienne_pub": "2026-11-12",
+   "liens": "90 lues sur 372, page Shop Fig & Coffee, toutes du 12/11, réparties sur plusieurs produits de cuisine",
+   "note": "trop jeune (12/11) ; boutique généraliste (pubs réparties sur plusieurs produits), à rejeter si ça reste ainsi",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=tryfigandcoffee.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-12",
+  "produit_pubs": "aucun produit dominant : percolateur électrique 12 tasses (20 sur 90 lues), fumoir à cocktail (17), thermomètre à 4 sondes (12), 2 sorbetières (10) ; l'accessoire d'aspirateur vu dans TT n'est pas dans les liens lus"
  },
  {
   "domaine": "losaria.de",
@@ -67057,9 +67114,20 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T03:13:22+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=orvlinco.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-21"
  },
  {
   "domaine": "shop.tryrevora.store",
@@ -67081,10 +67149,25 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T03:13:22+01:00",
   "par": "session principale (TT sans agent)",
-  "note": "120 ads TT (25 → 107), pas de best-seller dans TT : nature à préciser"
+  "note": "120 ads TT (25 → 107), pas de best-seller dans TT : nature à préciser",
+  "meta": {
+   "actives": 127,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-02",
+   "liens": "93 lues sur 127 : 42 /pages/7-reasons-burning-feet, 19 /pages/7-reasons-swollen-feet, 14 /products/revora-firststep, 12 /pages/revora-sales (pages Revora, Swollen Feet Community, Hank Brewer, Sandra Hayes), depuis le 02/11",
+   "note": "trop jeune (02/11) ; 127 actives",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=shop.tryrevora.store",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-02",
+  "produit_pubs": "Revora FirstStep (/products/revora-firststep), vendu par des advertoriaux « pieds brûlants » et « pieds gonflés » : chaussure ou semelle orthopédique probable, nature à trancher (santé / chaussure = possiblement hors règles)"
  },
  {
   "domaine": "willowwrens.com",
@@ -67235,10 +67318,25 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T03:23:28+01:00",
   "par": "session principale (TT sans agent)",
-  "note": "« Malisa » (69,90 €), 168 ads TT au total : nature à préciser (mode ?)"
+  "note": "« Malisa » (69,90 €), 168 ads TT au total : nature à préciser (mode ?)",
+  "meta": {
+   "actives": 87,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": false,
+   "plus_ancienne_pub": "2026-11-04",
+   "liens": "86 lues sur 87 (page Velzano), vers velzano.com/de/products/velisse, /malisa, /leonard et /sv/products/leonard, depuis le 04/11",
+   "note": "trop jeune (04/11) ; pubs réparties sur plusieurs modèles",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=velzano.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-04",
+  "produit_pubs": "plusieurs modèles : Velisse (20), Malisa (18), Leonard (30, en de et sv) sur 86 lues ; nature à vérifier (noms de modèles, vêtement ou chaussure possible)"
  },
  {
   "domaine": "morvanie.com",
@@ -67260,10 +67358,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T03:23:28+01:00",
   "par": "session principale (TT sans agent)",
-  "note": "FR, « Jundrexia » (54,90 €), 38 ads : nature à préciser"
+  "note": "FR, « Jundrexia » (54,90 €), 38 ads : nature à préciser",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=morvanie.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-21"
  },
  {
   "domaine": "royalseats.shop",
@@ -67284,9 +67393,23 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T03:23:28+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 48,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-09",
+   "liens": "47 lues sur 48, toutes vers /pages/love-your-ride-deal (page d'offre des housses, page Royal Seat Covers), du 09/11",
+   "note": "trop jeune (09/11) et trop petit (48 actives)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=royalseats.shop",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-09"
  },
  {
   "domaine": "cxefjn-j6.myshopify.com",
@@ -67865,6 +67988,30 @@
   "priorite": "moyenne",
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T04:43:14+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "bellezaimport.online",
+  "produit": "SILLA PORTATIL",
+  "fiche": "https://bellezaimport.online/products/silla-portatil",
+  "prix": 69,
+  "devise": "PEN",
+  "niche": "sans niche",
+  "passe": "site : nouveautés (créées depuis le 01/11), 10-29 ads, tri spend, page 2",
+  "tt": {
+   "ads": 11,
+   "fiches": 2,
+   "creation": "2026-11-03",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    4,
+    12
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T04:48:16+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
