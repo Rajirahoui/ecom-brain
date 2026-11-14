@@ -32,4 +32,9 @@
 
 - Modernisez votre cuisine ou bar avec les tabourets hauts HOMCOM. Design minimaliste pliable pour économiser de l'espace, structure en acier robuste, repose-pieds confortable et montage rapide. Élégants et pratiques, ce lot de 2 chaises de bar sont parfaits pour les petits espaces.
 
+## Avis clients — 2 récupérés sur 2, 0 photos : voir avis.md
+
+- 5★ ca***mi (le 24 oct. 2026, Noir / 37 x 45 x 87 cm) : «  »
+- 5★ la***ne (le 16 sept. 2026, Noir / 37 x 45 x 87 cm) : «  »
+
 Photos : 9 en galerie, 9 dans la description (dossier detail/).

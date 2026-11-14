@@ -1,0 +1,33 @@
+{
+ "goodsId": "603446023411305",
+ "total": 2,
+ "lus": 2,
+ "avis": [
+  {
+   "id": "74794206438151785",
+   "score": 5,
+   "texte": "",
+   "nom": "ca***mi",
+   "date": "le 24 oct. 2026",
+   "variante": "Noir / 37 x 45 x 87 cm",
+   "photos": [],
+   "goodsId": "603446023411305"
+  },
+  {
+   "id": "74751756222912105",
+   "score": 5,
+   "texte": "",
+   "nom": "la***ne",
+   "date": "le 16 sept. 2026",
+   "variante": "Noir / 37 x 45 x 87 cm",
+   "photos": [],
+   "goodsId": "603446023411305"
+  }
+ ],
+ "similaires_ecartes": 10,
+ "urls": [
+  "https://www.temu.com/fr-en/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr-en/api/bg/engels/reviews/info",
+  "https://www.temu.com/fr-en/api/bg/engels/reviews/similar/list"
+ ]
+}

@@ -210,6 +210,30 @@
    "stock": 142
   }
  ],
- "review": {},
- "reviews": []
+ "review": {
+  "num": 2,
+  "score": 5,
+  "boutique_num": 62516,
+  "boutique_score": 4.6
+ },
+ "reviews": [
+  {
+   "score": 5,
+   "texte": "",
+   "nom": "ca***mi",
+   "date": "le 24 oct. 2026",
+   "variante": "Noir / 37 x 45 x 87 cm",
+   "photos": [],
+   "goodsId": "603446023411305"
+  },
+  {
+   "score": 5,
+   "texte": "",
+   "nom": "la***ne",
+   "date": "le 16 sept. 2026",
+   "variante": "Noir / 37 x 45 x 87 cm",
+   "photos": [],
+   "goodsId": "603446023411305"
+  }
+ ]
 }
