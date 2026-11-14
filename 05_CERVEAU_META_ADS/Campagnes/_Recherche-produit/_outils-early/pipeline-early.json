@@ -61862,5 +61862,328 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T00:58:34+01:00",
   "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "vorylane.uk",
+  "produit": "VORYLANE PRO",
+  "fiche": "https://vorylane.uk/products/vorylane-pro",
+  "prix": 55,
+  "devise": "GBP",
+  "niche": "Sports & Outdoors",
+  "passe": "site : Sports & Outdoors 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 2)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-10-17",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    11,
+    12,
+    5,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:03:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "gripbloc.pl",
+  "produit": "GripBloc, kostka wspinaczkowa do treningu chwytu",
+  "fiche": "https://gripbloc.pl/products/gripbloc",
+  "prix": 179.99,
+  "devise": "PLN",
+  "niche": "Sports & Outdoors",
+  "passe": "site : Sports & Outdoors 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 2)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-10-21",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    5,
+    5,
+    3
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:03:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "labelle-randonnee.fr",
+  "produit": "Clarity",
+  "fiche": "https://labelle-randonnee.fr/products/clarity",
+  "prix": 29.9,
+  "devise": "EUR",
+  "niche": "Sports & Outdoors",
+  "passe": "site : Sports & Outdoors 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 2)",
+  "tt": {
+   "ads": 0,
+   "fiches": 3,
+   "creation": "2026-08-19",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    2,
+    6,
+    5,
+    3,
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:03:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "gripnex-de.com",
+  "produit": "Go Grimp",
+  "fiche": "https://gripnex-de.com/products/go-grimp",
+  "prix": 39.9,
+  "devise": "EUR",
+  "niche": "Sports & Outdoors",
+  "passe": "site : Sports & Outdoors 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 2)",
+  "tt": {
+   "ads": 0,
+   "fiches": 0,
+   "creation": "2026-09-23",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    5,
+    5,
+    5,
+    5,
+    1,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:03:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "rythmskip.de",
+  "produit": "Heavy Rope Schwarz – 500 g",
+  "fiche": "https://rythmskip.de/products/rythm-heavy-rope-schwarz",
+  "prix": 39.99,
+  "devise": "EUR",
+  "niche": "Sports & Outdoors",
+  "passe": "site : Sports & Outdoors 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 2)",
+  "tt": {
+   "ads": 0,
+   "fiches": 4,
+   "creation": "2026-08-25",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    1,
+    6,
+    9,
+    9,
+    7,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:03:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "thezbottle.com",
+  "produit": "Zbottle - Botella con soporte magnetico",
+  "fiche": "https://thezbottle.com/products/zbottle-botella-con-soporte-magnetico",
+  "prix": 29.99,
+  "devise": "EUR",
+  "niche": "Sports & Outdoors",
+  "passe": "site : Sports & Outdoors 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 2)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-08-24",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    6,
+    0,
+    2,
+    9,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:03:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tercerset.es",
+  "produit": "Presurizador de pelotas de pádel",
+  "fiche": "https://tercerset.es/products/presurizador-pelotas-padel",
+  "prix": 49.95,
+  "devise": "EUR",
+  "niche": "Sports & Outdoors",
+  "passe": "site : Sports & Outdoors 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 2)",
+  "tt": {
+   "ads": 0,
+   "fiches": 4,
+   "creation": "2026-10-19",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    5,
+    1,
+    0
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:03:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "orsalina.com",
+  "produit": "Coussin d'assise ergonomique Orsalina",
+  "fiche": "https://orsalina.com/products/coussin-ergonomique-lombaire-orsalina",
+  "prix": 49.9,
+  "devise": "EUR",
+  "niche": "Sports & Outdoors",
+  "passe": "site : Sports & Outdoors 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 2)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-12",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    6,
+    7,
+    5,
+    2,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:03:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "zyroxstore.com",
+  "produit": "ZYROX VERTEX™",
+  "fiche": "https://zyroxstore.com/products/chaleco-zyrox",
+  "prix": 29.9,
+  "devise": "EUR",
+  "niche": "Sports & Outdoors",
+  "passe": "site : Sports & Outdoors 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 2)",
+  "tt": {
+   "ads": 3,
+   "fiches": 5,
+   "creation": "2026-09-16",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    2,
+    3,
+    3
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:03:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "caracessory-store.myshopify.com",
+  "produit": "🔥 HeatBox™ | Fiambrera Eléctrica Portátil con Compartimentos",
+  "fiche": "https://caracessory-store.myshopify.com/products/portable-electric-lunch-box-cooking-steaming-insulation",
+  "prix": 35.95,
+  "devise": "EUR",
+  "niche": "Sports & Outdoors",
+  "passe": "site : Sports & Outdoors 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 2)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-08-29",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:03:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tryggsteg.myshopify.com",
+  "produit": "Tryggsteg Broddar",
+  "fiche": "https://tryggsteg.myshopify.com/products/tryggsteg-broddar",
+  "prix": 299,
+  "devise": "SEK",
+  "niche": "Sports & Outdoors",
+  "passe": "site : Sports & Outdoors 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 2)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-17",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    8,
+    12,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:03:22+01:00",
+  "par": "session principale (TT sans agent)"
  }
 ]
