@@ -112,6 +112,21 @@ FIN_GROK = (" The camera goes smoothly from the framing of the first frame to th
             "changes; no hand, person, marker or object enters or leaves the frame unless the last frame shows it. Realistic adult "
             "hands with five fingers, light skin, short natural unpolished nails, no rings, no bracelets, no watch. No text overlay, "
             "no captions, no subtitles, no sticker, no logo added, no watermark.")
+# 15/11 : sur les plans où la caméra de la source est quasi fixe, « slight natural handheld phone shake » faisait bouger le fond
+# (Raji : « les scènes où le fond bouge, c'est trop bizarre »). Ces plans reçoivent une caméra fixe.
+PLANS_CAMERA_FIXE = {'P07', 'P08', 'P12', 'P22'}
+FIN_GROK_FIXE = FIN_GROK.replace(
+    " The camera goes smoothly from the framing of the first frame to the framing of the last frame with slight natural "
+    "handheld phone shake; no zoom, no cut, no extra camera move.",
+    " Static, locked-off camera: the camera does not move at all, no shake, no zoom, no push-in, no pan, no tilt, no cut; the "
+    "background, the room and the framing stay perfectly still and identical in every frame.")
+assert FIN_GROK_FIXE != FIN_GROK
+
+
+def fin_grok(pid):
+    return FIN_GROK_FIXE if pid in PLANS_CAMERA_FIXE else FIN_GROK
+
+
 GROK_GENRE = {
     'dessin': (" Only the strokes that are in the last frame and not in the first frame get drawn during this second, by the marker "
                "tip, in the marker's colour: the glowing neon line appears only exactly where the tip touches the board and grows "
@@ -246,7 +261,7 @@ def segments():
         for k in range(len(ks) - 1):
             out.append({'id': f'{pid}s{k + 1}', 'plan': pid, 'genre': genre, 'ka': ks[k], 'kb': ks[k + 1],
                         'fin_plan': k == len(ks) - 2,
-                        'prompt': prompt + ''.join(' ' + c for c in [CONSIGNES_SEGMENT.get(f'{pid}s{k + 1}')] if c) + GROK_GENRE[genre] + FIN_GROK})
+                        'prompt': prompt + ''.join(' ' + c for c in [CONSIGNES_SEGMENT.get(f'{pid}s{k + 1}')] if c) + GROK_GENRE[genre] + fin_grok(pid)})
     return out
 
 

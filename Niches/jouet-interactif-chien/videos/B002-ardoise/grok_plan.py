@@ -35,7 +35,7 @@ def requete(pid):
         if 0 < t < D and t not in vus:
             vus.add(t); inter.append((k, t))
     consignes = ' '.join(c for c in (b002.CONSIGNES_SEGMENT.get(f'{pid}s{j}') for j in range(1, 10)) if c)
-    prompt = desc + ((' ' + consignes) if consignes else '') + INTRO + b002.GROK_GENRE[genre].replace('during this second', 'during the shot') + b002.FIN_GROK
+    prompt = desc + ((' ' + consignes) if consignes else '') + INTRO + b002.GROK_GENRE[genre].replace('during this second', 'during the shot') + b002.fin_grok(pid)
     return a, b, ks[0], ks[-1], inter, D, prompt
 
 
