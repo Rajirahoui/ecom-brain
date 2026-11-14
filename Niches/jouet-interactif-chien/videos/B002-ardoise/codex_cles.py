@@ -35,6 +35,11 @@ def faire(i):
     prompt = ENTETE + b002.prompt_cle(i)
     if genre == 'enfant':
         prompt += b002.P_REF_ENFANT; refs.append(b002.CLES / 'ancre-tete.png')
+    if pid == 'P24' and i != 1195:   # même lettrage français sur les deux clés de P24 (sinon Grok fait fondre les lettres)
+        refs.append(b002.CLES / 'cle-1195.png')
+        prompt += (" The SECOND attached image is the first frame of the same shot with the final French lettering: copy its "
+                   "three lines 'ARDOISE', 'LUMINEUSE', '7 COULEURS' exactly, same letter shapes, colours, sizes and positions; use it "
+                   "ONLY for the lettering, the first image decides everything else (hand, markers, wavy lines, framing).")
     BRUTS.mkdir(parents=True, exist_ok=True)
     brief, brut = BRUTS / f'brief-{i:04d}.txt', BRUTS / f'codex-{i:04d}.png'
     brief.write_text(prompt, encoding='utf-8')

@@ -77,7 +77,7 @@ PLANS = [
     ('P21', 1096, 1125, 'dessin', "Close-up of a clear LED drawing board on a light grey table with a glowing purple flower, a yellow sun with orange rays and green leaves; an adult hand coming from the right holds a white marker with a green cap and draws a glowing green zigzag line going down to the right from the flower stem; another hand rests at the bottom with one finger on the board's edge; a potted plant at the top left."),
     ('P22', 1126, 1132, 'fixe', "Close-up of a clear LED drawing board with a glowing butterfly (white and yellow wings with orange dots, blue body), a yellow sun and green leaves; an adult hand with a marker at the right."),
     ('P23', 1133, 1194, 'dessin', "Close-up of the glowing butterfly on the clear LED drawing board (blue body lying horizontally, white and yellow wing outlines with orange and pink dots); an adult hand coming from the top right holds a marker with a purple cap and draws two curly glowing purple antennae at the left end of the blue body, one after the other; yellow sun at the top."),
-    ('P24', 1195, 1229, 'dessin', "'LED NOTE' / 'BOARD' / '7 COLORS' hand-lettered in three lines in glowing neon on a clear LED drawing board on a white stand ('LED NOTE BOARD' in green outline with yellow glow, '7 COLORS' in multicoloured letters); an adult hand coming from the right holds a green marker and a yellow marker together and draws two parallel wavy lines at once under '7 COLORS', green above and yellow below, from left to right; markers lying on the white table in front."),
+    ('P24', 1195, 1229, 'dessin', "French hand lettering in three lines in glowing neon on a clear LED drawing board on a white stand: 'ARDOISE' / 'LUMINEUSE' in green outline with yellow glow and '7 COULEURS' in multicoloured letters; the lettering stays exactly the same in every frame, letter for letter; an adult hand coming from the right holds a green marker and a yellow marker together and draws two parallel wavy lines at once under '7 COULEURS', green above and yellow below, from left to right; markers lying on the white table in front."),
 ]
 # Clés en plus au milieu des gestes de dessin les plus visibles (+1 clé et +1 segment = +8,5 cr chacune).
 # P20 1074 demandée par omar : sans elle, 1 s de Grok s'étale sur 42 images et « Hello » (5 lettres) s'écrit d'une traite,
@@ -223,6 +223,16 @@ CONSIGNES_SEGMENT.update({
     'P23s1': "The marker draws only ONE small curly antenna, the size and shape of the curl in the last frame, at the left end of the blue body; no big loop; the white and yellow wing outlines stay unchanged.",
 })
 
+
+# P24 en français (Raji, 14/11 22h30) : « LED NOTE / BOARD / 7 COLORS » devient « ARDOISE / LUMINEUSE / 7 COULEURS ».
+CONSIGNES_CLE['P24'] = ("4) the hand lettering on the board is in FRENCH: on three lines it reads exactly 'ARDOISE' (line 1), 'LUMINEUSE' "
+                        "(line 2) and '7 COULEURS' (line 3), spelled exactly like this, instead of the English words of the original. "
+                        "Same hand-drawn bubbly style as the original: lines 1 and 2 in glowing green outline with warm yellow inner glow, "
+                        "'7 COULEURS' with each letter in a different neon colour like the original '7 COLORS'; same overall size, same "
+                        "position, slant and spacing on the board, all letters fully inside the board; no English word anywhere; the two "
+                        "wavy lines under the third line stay exactly as in the original; ")
+CONSIGNES_SEGMENT['P24s1'] = ("The three lines of lettering 'ARDOISE', 'LUMINEUSE', '7 COULEURS' stay perfectly identical the whole second: "
+                              "no letter changes, appears or disappears; only the two wavy lines are drawn under the marker tips.")
 
 def plan_de(i):
     return next(p for p in PLANS if p[1] <= i <= p[2])
