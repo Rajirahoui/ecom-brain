@@ -15,6 +15,14 @@ import re
 import sys
 from pathlib import Path
 
+# 14/11 : l'antivirus AVG intercepte le HTTPS (certificat « AVG Web/Mail Shield Root ») ; on utilise le magasin
+# de certificats du système (qui fait confiance à cette racine) au lieu du paquet certifi. La vérification reste active.
+try:
+    import truststore
+    truststore.inject_into_ssl()
+except ImportError:
+    pass
+
 import requests
 from PIL import Image
 

@@ -15,3 +15,13 @@
 | `tabouret-bois-simili-blanc-scandinave` | `tabouret-bois-simili-blanc-scandinave--blanc-et-bois` | tabouret-de-bar-blanc-et-bois | Tabouret de bar blanc et bois scandinave 65 cm |
 | `tabouret-cannage-rotin-bois-66-cm` | `tabouret-cannage-rotin-bois-66-cm--c-rotin` | chaise-de-bar-rotin | Chaise de bar en rotin cannage, bois teinte noyer |
 | `tabouret-cannage-rotin-bois-66-cm` | `tabouret-cannage-rotin-bois-66-cm--bois` | tabouret-de-bar-bois | Tabouret de bar bois teinte noyer, dossier canné 66 cm |
+| `tabouret-chenille-terracotta-65-cm-lot-4` | `tabouret-chenille-terracotta-65-cm-lot-4--c-terracotta` | chaise-de-bar-terracotta | Chaise de bar terracotta en chenille 65 cm |
+| `tabouret-chenille-terracotta-65-cm-lot-4` | `tabouret-chenille-terracotta-65-cm-lot-4--65-cm` | tabouret-de-bar-65-cm | Tabouret de bar 65 cm en chenille terracotta |
+| `tabouret-coque-tissu-beige` | `tabouret-coque-tissu-beige--c-beige` | chaise-de-bar-beige | Chaise de bar beige réglable, dossier coquille |
+| `tabouret-coque-tissu-beige` | `tabouret-coque-tissu-beige--tissu` | tabouret-de-bar-tissu | Tabouret de bar en tissu beige à dossier coquille |
+| `tabouret-coussins-tissu-vert` | `tabouret-coussins-tissu-vert--c-verte` | chaise-de-bar-verte | Chaise de bar verte confortable, réglable |
+| `tabouret-coussins-tissu-vert` | `tabouret-coussins-tissu-vert--reglable` | tabouret-de-bar-reglable | Tabouret de bar réglable vert à double coussin |
+| `tabouret-exterieur-resine-tressee-acacia-100-cm` | `tabouret-exterieur-resine-tressee-acacia-100-cm--c-exterieur` | chaise-de-bar-exterieur | Chaise de bar extérieur en résine tressée et acacia |
+| `tabouret-exterieur-resine-tressee-acacia-100-cm` | `tabouret-exterieur-resine-tressee-acacia-100-cm--noir-et-bois` | tabouret-de-bar-noir-et-bois | Tabouret de bar noir et bois d'extérieur, acacia |
+| `tabouret-industriel-carre-sans-dossier-lot-4` | `tabouret-industriel-carre-sans-dossier-lot-4--metal` | tabouret-de-bar-metal | Tabouret de bar en métal noir, assise carrée 72 cm |
+| `tabouret-industriel-carre-sans-dossier-lot-4` | `tabouret-industriel-carre-sans-dossier-lot-4--noir-et-bois` | tabouret-de-bar-noir-et-bois | Tabouret de bar noir et bois carré sans dossier 72 cm |

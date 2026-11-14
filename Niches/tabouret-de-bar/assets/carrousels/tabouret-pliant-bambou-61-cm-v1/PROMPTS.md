@@ -1,4 +1,4 @@
-# Prompts — Tabouret de bar pliant en bambou, 61 cm — lot de 2
+# Prompts — Tabouret de bar pliant en bambou 61 cm
 
 Générés par `_Scripts/tb_carrousel.py` (Codex en ligne de commande).
 

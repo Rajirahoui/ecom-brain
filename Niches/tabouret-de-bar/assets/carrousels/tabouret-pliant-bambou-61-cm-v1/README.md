@@ -1,13 +1,13 @@
 ---
 type: carrousel
 niche: "Tabouret de bar"
-produit: "Tabouret de bar pliant en bambou, 61 cm — lot de 2"
+produit: "Tabouret de bar pliant en bambou 61 cm"
 fournisseur: "Temu 606906374557235"
 created: 2026-11-13
 statut: brouillon
 ---
 
-# Carrousel — Tabouret de bar pliant en bambou, 61 cm — lot de 2
+# Carrousel — Tabouret de bar pliant en bambou 61 cm
 
 Schéma des carrousels retenus (règles de Raji du 2026-11-12) :
 - slide 2 de dos, en trois-quarts arrière ;
@@ -22,5 +22,13 @@ Généré par `_Scripts/tb_carrousel.py` depuis `fiches-produits/tabouret-pliant
 | # | Fichier |
 |---|---|
 | 1 | `01-cover-fond-blanc.png` |
+| 2 | `02-ilot-matin.png` |
+| 3 | `03-hauteur.png` |
+| 4 | `04-macro-matiere.png` |
+| 5 | `05-tenue.png` |
+| 6 | `07-confort.png` |
+| 7 | `09-dossier.png` |
+| 8 | `10-cotes.png` |
+| 9 | `11-avis-client.png` |
 
 Contrôle : voir le journal de nuit du 13/11

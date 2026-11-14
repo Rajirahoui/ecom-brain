@@ -2,7 +2,7 @@
  "url": "https://www.temu.com/fr-en/-of-transparent-bar-stools-with-backrest-65cm-seat-height-stable-black-metal-frame-ergonomic-high-stools-for-kitchen--bar-cafe-dining--45-102cm-g-609855205152024.html",
  "goodsId": 609855205152024,
  "name": "2ème ensemble de tabourets de bar transparents avec dossier, hauteur de siège de 65 cm, cadre stable en métal noir, tabourets hauts ergonomiques pour îlot de cuisine, bar à domicile, café, salle à manger, 51*45*102 cm",
- "price": "87,96€",
+ "price": "87,29€",
  "sold": 0,
  "gallery": [
   "https://img-eu.kwcdn.com/local-goods-img/ab77ed9e/6c88877d-665d-4431-a9be-07ec8ca3f10d/b8740781ead03b7164cd222381fb3895.jpeg.a.jpg",
@@ -194,10 +194,15 @@
  "sku": [
   {
    "spec": "Articles:Noir + Plastique-3",
-   "price": "87,96€",
+   "price": "87,29€",
    "stock": 22
   }
  ],
- "review": {},
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 11,
+  "boutique_score": 3.9
+ },
  "reviews": []
 }
