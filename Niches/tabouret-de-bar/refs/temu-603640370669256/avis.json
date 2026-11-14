@@ -1,0 +1,23 @@
+{
+ "goodsId": "603640370669256",
+ "total": 1,
+ "lus": 1,
+ "avis": [
+  {
+   "id": "74778460718933704",
+   "score": 5,
+   "texte": "",
+   "nom": "la***ot",
+   "date": "le 10 oct. 2026",
+   "variante": "noir",
+   "photos": [],
+   "goodsId": "603640370669256"
+  }
+ ],
+ "similaires_ecartes": 0,
+ "urls": [
+  "https://www.temu.com/fr/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/similar/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/info"
+ ]
+}

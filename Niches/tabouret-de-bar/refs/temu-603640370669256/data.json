@@ -1,0 +1,96 @@
+{
+ "url": "https://www.temu.com/fr/tabouret---avec-pieds-noirs-2-pi%C3%A8ces--moderne-assise-ergonomique-fonctionnalit%C3%A9-confort--universel-g-603640370669256.html",
+ "goodsId": 603640370669256,
+ "name": "Tabouret POZZA, velours noir avec pieds noirs, 2 pièces, style bar moderne, assise ergonomique, fonctionnalité, confort, usage universel",
+ "price": "103,69€",
+ "sold": "2 ventes",
+ "gallery": [
+  "https://img-eu.kwcdn.com/local-goods-img/693c659/2941db5a-01b7-4e6c-9498-6912e43479ce.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/94dae095/06a1f31d-ae47-4880-b686-f06d1e4fedaf.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/5295a7db/3c3d94db-d9db-4156-8333-44a8906f5bff.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/dedefefa/55f14f57-fb33-4f10-90c8-a0dad2c0aa99.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/f5322547/6e8f3b93-8d46-46f2-82b5-d4ce4b2e158b.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/1d9cf3a7/99ca4ee2-218b-4f98-8e16-f354bd7182a9.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Marque",
+   "values": [
+    "EDANTI"
+   ],
+   "refPid": 1960,
+   "referenceId": 110026993577
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "V9MW231364"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "Poland"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "text": "Le tabouret POZZA en noir, avec un siège en velours et des pieds en acier noir, est le choix parfait offrant confort et design moderne. Le produit se vante d'une construction ergonomique adaptée à divers intérieurs tels que la cuisine ou les espaces de rassemblement social. Avec une hauteur totale de 104 cm, une hauteur d'assise de 76 cm et une largeur de 43 cm, il assure le confort lors de l'utilisation. Le repose-pieds attaché à la base améliore le confort, tandis que les protège-pieds préviennent les dommages au sol. Le tabouret POZZA est une solution pratique et élégante idéale pour une utilisation dans divers espaces, vendu par lot de deux. Un assemblage facile permet une préparation rapide à l'utilisation"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/693c659/2941db5a-01b7-4e6c-9498-6912e43479ce.jpeg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/94dae095/06a1f31d-ae47-4880-b686-f06d1e4fedaf.jpeg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/5295a7db/3c3d94db-d9db-4156-8333-44a8906f5bff.jpeg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/dedefefa/55f14f57-fb33-4f10-90c8-a0dad2c0aa99.jpeg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/f5322547/6e8f3b93-8d46-46f2-82b5-d4ce4b2e158b.jpeg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/1d9cf3a7/99ca4ee2-218b-4f98-8e16-f354bd7182a9.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:noir",
+   "price": "103,69€",
+   "stock": 69
+  }
+ ],
+ "review": {
+  "num": 1,
+  "score": 5,
+  "boutique_num": 47,
+  "boutique_score": 4.6
+ },
+ "reviews": [
+  {
+   "score": 5,
+   "texte": "",
+   "nom": "la***ot",
+   "date": "le 10 oct. 2026",
+   "variante": "noir",
+   "photos": [],
+   "goodsId": "603640370669256"
+  }
+ ]
+}

@@ -33524,7 +33524,7 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
   "par": "coach-trendtrack",
-  "rang": 1301
+  "rang": -27000
  },
  {
   "domaine": "shavepro.eu",
@@ -34899,10 +34899,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": -27000
  },
  {
   "domaine": "tryveldrik.com",
@@ -82935,7 +82936,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 235,
+  "rang": -27000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:07:21+01:00",
   "par": "session principale (TT sans agent)"
@@ -82962,7 +82963,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 236,
+  "rang": -27000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:07:21+01:00",
   "par": "session principale (TT sans agent)"
@@ -82989,7 +82990,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 237,
+  "rang": -27000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:07:21+01:00",
   "par": "session principale (TT sans agent)"
@@ -83017,7 +83018,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 238,
+  "rang": -27000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:07:21+01:00",
   "par": "session principale (TT sans agent)"
@@ -84655,7 +84656,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 292,
+  "rang": -27000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:34:13+01:00",
   "par": "session principale (TT sans agent)"
@@ -84749,7 +84750,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 295,
+  "rang": -27000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:34:13+01:00",
   "par": "session principale (TT sans agent)"
@@ -85486,7 +85487,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 323,
+  "rang": -27000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:37:53+01:00",
   "par": "session principale (TT sans agent)"
@@ -85517,7 +85518,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 324,
+  "rang": -27000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:37:53+01:00",
   "par": "session principale (TT sans agent)"
@@ -85542,7 +85543,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 325,
+  "rang": -27000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:37:53+01:00",
   "par": "session principale (TT sans agent)"
@@ -87233,7 +87234,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 390,
+  "rang": -27000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:49:08+01:00",
   "par": "session principale (TT sans agent)"
@@ -88135,9 +88136,22 @@
   },
   "priorite": "coachs",
   "rang": -30000,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T17:08:37+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 540,
+   "lues": 120,
+   "plus_ancienne": "2026-11-09",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T00:11+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=us.valkental.com"
+  },
+  "revoir_le": "2026-12-09",
+  "note_meta": "veste chauffante 3 en 1 homme, 540 actives depuis le 09/11"
  },
  {
   "domaine": "digitalratio.shop",
@@ -89178,7 +89192,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 470,
+  "rang": -27000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:12:56+01:00",
   "par": "session principale (TT sans agent)"
@@ -89208,7 +89222,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 471,
+  "rang": -27000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:12:56+01:00",
   "par": "session principale (TT sans agent)"
@@ -89560,9 +89574,21 @@
   },
   "priorite": "coachs",
   "rang": -30000,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T17:19:47+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 259,
+   "lues": 140,
+   "plus_ancienne": "2026-09-24",
+   "plus_1_mois": 17,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T00:11+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=perthboutique.shop"
+  },
+  "note_meta": "boutique mode multi-produits, pubs vers des advertoriaux variés"
  },
  {
   "domaine": "trybearly.com",
@@ -89589,9 +89615,22 @@
   },
   "priorite": "coachs",
   "rang": -30000,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T17:19:47+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 320,
+   "lues": 110,
+   "plus_ancienne": "2026-11-06",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T00:11+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=trybearly.com"
+  },
+  "revoir_le": "2026-12-06",
+  "note_meta": "gummies protéinés 20 g, depuis le 06/11"
  },
  {
   "domaine": "shopheldhere.com",
@@ -89615,9 +89654,22 @@
   },
   "priorite": "coachs",
   "rang": -30000,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T17:19:47+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 283,
+   "lues": 91,
+   "plus_ancienne": "2026-10-28",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T00:11+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=shopheldhere.com"
+  },
+  "revoir_le": "2026-11-28",
+  "note_meta": "cartes d exercices somatiques, depuis le 28/10"
  },
  {
   "domaine": "mycorearmour.com",
@@ -89649,9 +89701,21 @@
   },
   "priorite": "coachs",
   "rang": -30000,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T17:19:47+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 262,
+   "lues": 130,
+   "plus_ancienne": "2026-09-02",
+   "plus_1_mois": 71,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T00:11+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=mycorearmour.com"
+  },
+  "note_meta": "130/130 pubs vers l accueil"
  },
  {
   "domaine": "levalya.com",
@@ -90323,7 +90387,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 511,
+  "rang": -27000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:31:27+01:00",
   "par": "session principale (TT sans agent)"
@@ -92212,7 +92276,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 579,
+  "rang": -27000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:46:15+01:00",
   "par": "session principale (TT sans agent)"
@@ -92272,7 +92336,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 581,
+  "rang": -27000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:46:15+01:00",
   "par": "session principale (TT sans agent)"
@@ -92301,7 +92365,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 582,
+  "rang": -27000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:46:15+01:00",
   "par": "session principale (TT sans agent)"
@@ -92878,7 +92942,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 601,
+  "rang": -27000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:52:40+01:00",
   "par": "session principale (TT sans agent)"
@@ -93776,7 +93840,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 633,
+  "rang": -27000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:59:30+01:00",
   "par": "session principale (TT sans agent)"
@@ -132963,6 +133027,30 @@
   "rang": 1865,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:24:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "1cdudk-bt.myshopify.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "CLP",
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h11) p6",
+  "tt": {
+   "ads": 150,
+   "fiches": 2,
+   "creation": "2026-09-17",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    107
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -27000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:11:14+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
