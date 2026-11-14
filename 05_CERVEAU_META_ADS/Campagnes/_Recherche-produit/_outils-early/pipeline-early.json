@@ -63965,5 +63965,117 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T01:23:21+01:00",
   "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lunveroshop.store",
+  "produit": "Lunvero Pälsborttagare – för mattor, soffa och bil",
+  "fiche": "https://lunveroshop.store/products/lunvero-palsborttagare-for-mattor-soffa-och-bil",
+  "prix": 449,
+  "devise": "SEK",
+  "niche": "Travel & Luggage",
+  "passe": "site : Travel & Luggage 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 1)",
+  "tt": {
+   "ads": 3,
+   "fiches": 1,
+   "creation": "2026-10-03",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    6,
+    2,
+    2,
+    0,
+    0,
+    2
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:28:23+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "call-card.fr",
+  "produit": "Carte NFC en PVC",
+  "fiche": "https://call-card.fr/products/carte-nfc-en-pvc",
+  "prix": 49,
+  "devise": "EUR",
+  "niche": "Travel & Luggage",
+  "passe": "site : Travel & Luggage 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 5,
+   "creation": "2026-09-04",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    9,
+    9,
+    23,
+    8
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:28:23+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "carte NFC (réseaux, avis), FR : 63 ads TT au total, montée 9 → 23"
+ },
+ {
+  "domaine": "localicard.com",
+  "produit": "Locali Card — Carte localisatrice pour portefeuille",
+  "fiche": "https://localicard.com/products/locali-card",
+  "prix": 34.9,
+  "devise": "EUR",
+  "niche": "Travel & Luggage",
+  "passe": "site : Travel & Luggage 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-10-01",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    11,
+    11,
+    7,
+    0,
+    1,
+    1,
+    0
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:28:23+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "carte localisatrice pour portefeuille, FR : 39 ads TT au total (11 par semaine) ; même famille que lockdcard.com"
+ },
+ {
+  "domaine": "siestenomade.fr",
+  "produit": "Oreiller de voyage gonflable en H",
+  "fiche": "https://siestenomade.fr/products/oreiller-voyage-gonflable",
+  "prix": 29.99,
+  "devise": "EUR",
+  "niche": "Travel & Luggage",
+  "passe": "site : Travel & Luggage 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 3,
+   "creation": "2026-09-23",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:28:23+01:00",
+  "par": "session principale (TT sans agent)"
  }
 ]
