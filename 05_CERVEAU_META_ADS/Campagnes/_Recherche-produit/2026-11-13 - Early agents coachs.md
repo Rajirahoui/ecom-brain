@@ -711,4 +711,6 @@ Prochaine passe : coach-trendtrack — par le SITE (budget API de Raji presque �
 
 - 14/11 ≈ 14h58 — **Meta, session principale** — mruczydlo.pl 2 (30/10, panier chauffant chat PL) → 30/11 ; lapitapis.com, michitos.lat, briinqui.com 0 → 21/11.
 
+- 14/11 ≈ 15h03 — **Meta, session principale** — vozley.com 5 (11/11, crème dépilatoire), lunapetcare.it 4 (11/11, vers une page listicle) → 11/12 ; lojamagnuz.com.br 2 (12/10, projecteur galaxie) → 30/11 ; flufflounge.no 0 → 21/11.
+
 Prochaine passe : TrendTrack (session principale) — **tous les axes sont lus** ; TT n'a presque pas indexé de nouvelles boutiques depuis hier. Jusqu'à ce qu'il en indexe : **1 recherche toutes les 30 min** (au lieu de 5), « nouveautés » SANS niche, créées depuis le 12/11, ≥ 5 ads, ≤ 10 fiches, tri `newest` ; dès qu'elles reviennent, reprendre la méthode 013 niche par niche sur ces nouvelles boutiques. Coach Meta : 15e heure lancée à 06h43 jusqu'à ≈ 09h00 (basse Pet Supplies à partir de paworaliving.com).

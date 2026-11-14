@@ -185,15 +185,16 @@
    "goodsId": "603399600893348"
   }
  ],
+ "similaires_ecartes": 0,
  "urls": [
   "https://www.temu.com/fr-en/api/bg/engels/reviews/similar/list",
-  "https://www.temu.com/fr-en/api/bg/engels/reviews/info",
   "https://www.temu.com/fr-en/api/bg/engels/reviews/list",
-  "https://rewimg-eu.kwcdn.com/review-image/20237f4610/252a42d6-f247-4782-8b32-aa8d96b2c055.jpeg",
-  "https://rewimg-eu.kwcdn.com/review-image/20237f4610/28c502dc-7fc5-48b1-9a33-e9a5e89a957d.jpeg",
-  "https://rewimg-eu.kwcdn.com/review-image/201a0dab759/c4e8bc5b-ab7a-4a8c-b435-fc80349075da_675x1200.jpeg",
+  "https://www.temu.com/fr-en/api/bg/engels/reviews/info",
   "https://rewimg-eu.kwcdn.com/review-image/2079f62a4e/88e38026-dca8-434e-97b0-6e2a13261415_675x1200.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/20237f4610/94c260a6-47ea-4c4f-b14a-81b3d8e23972.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/20237f4610/28c502dc-7fc5-48b1-9a33-e9a5e89a957d.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/20237f4610/252a42d6-f247-4782-8b32-aa8d96b2c055.jpeg",
   "https://rewimg-eu.kwcdn.com/review-image/201a0dab759/7d898a66-3e3f-4278-8898-0957d2692e4f_675x1200.jpeg",
-  "https://rewimg-eu.kwcdn.com/review-image/20237f4610/94c260a6-47ea-4c4f-b14a-81b3d8e23972.jpeg"
+  "https://rewimg-eu.kwcdn.com/review-image/201a0dab759/c4e8bc5b-ab7a-4a8c-b435-fc80349075da_675x1200.jpeg"
  ]
 }
