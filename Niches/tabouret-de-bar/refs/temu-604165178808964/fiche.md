@@ -46,7 +46,7 @@ Texture tissée
 Repose-pieds confortable pour un confort supplémentaire
 Design moderne et minimaliste
 
-## Avis clients — 23 récupérés sur 23, 14 photos : voir avis.md
+## Avis clients (4 lus sur 23, note 4.5 ; boutique 4.6 sur 11183 avis)
 
 - 5★ 38***37 (le 9 janv. 2025, ROSE) : « Preciosa butaca, color rosa palido muy bien hecha
 facil de montar. » [1 photo(s)]
