@@ -1,0 +1,134 @@
+{
+ "url": "https://www.temu.com/fr/lot-de-2-tabourets-de-bar-%C3%A0-hauteur-de-comptoir-25-pouces-rembourr%C3%A9s-en-velours---accoudoirs-avec--et--pieds-base-m%C3%A9tallique-stable-pour-%C3%AElot-de-cuisine-ou-comptoir-de-bar-orange-g-606802221618532.html",
+ "goodsId": 606802221618532,
+ "name": "Lot de 2 tabourets de bar à hauteur de comptoir, 63,5 cm, rembourrés en velours côtelé, sans accoudoirs, avec dossier et repose-pieds, base métallique stable pour îlot de cuisine ou comptoir de bar, orange",
+ "price": "178,41€",
+ "sold": 0,
+ "gallery": [
+  "https://img.kwcdn.com/product/open/a1cafed1c9c84130affce3399aaef982-goods.jpeg",
+  "https://img.kwcdn.com/product/open/336087f7cd3a403e885bba354c1bede4-goods.jpeg",
+  "https://img.kwcdn.com/product/open/a1cafed1c9c84130affce3399aaef982-goods.jpeg",
+  "https://img.kwcdn.com/product/open/90b9209eac1740f391bf94f21a3ad02d-goods.jpeg",
+  "https://img.kwcdn.com/product/open/e31cd60dc9974e6bbf1432143ad48eaf-goods.jpeg",
+  "https://img.kwcdn.com/product/open/6c2ab22b7a41468382e7fbcb66481306-goods.jpeg",
+  "https://img.kwcdn.com/product/open/dbe81f1d41b442d89ce0f33172019d5f-goods.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Métal"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Col rond"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Moderne"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Non"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Assemblé ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 6495,
+   "referenceId": 0
+  },
+  {
+   "key": "Niveau de ressort à gaz",
+   "values": [
+    "Sans tige de levage de gaz"
+   ],
+   "refPid": 7973,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "23MW4626GQ"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "HK"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "img": "https://img.kwcdn.com/product/open/013cb7f8205d4e21aea3abdd1e160193-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/3f057c64d2d34f8cacbc740d3a1598c7-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/b0148c3086624f6f8308f85c2535db44-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/69723bd442c64897a995880570973fb3-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/927ba12c220d48a7871c0f9f2e0c003c-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/cecf44d7ed864aa383678f2dc911227e-goods.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:V4388",
+   "price": "178,41€",
+   "stock": 108
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 16,
+  "boutique_score": 4.3
+ },
+ "reviews": []
+}

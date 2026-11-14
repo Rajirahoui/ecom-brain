@@ -33028,8 +33028,8 @@
  },
  {
   "domaine": "qlayon.com",
-  "produit": "Travel Backpack",
-  "fiche": "https://qlayon.com/products/travel-backpack",
+  "produit": "Kit de repos de voyage (Qlayon)",
+  "fiche": "https://qlayon.com/products/travel-rest-kit",
   "prix": 149.97,
   "niche": "à classer (a-relire)",
   "passe": "rattrapage a-relire.json : relu sur la boutique (products.json, 1 à 7 fiches), TT bloqué par sa limite de recherches donc chiffres TT absents (fiche publiée le 2026-10-26)",
@@ -33042,10 +33042,23 @@
    "courbe": []
   },
   "priorite": "coachs",
-  "statut": "a-valider",
+  "statut": "valide",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
   "par": "coach-trendtrack",
-  "rang": -30000
+  "rang": -30000,
+  "meta": {
+   "actives": 274,
+   "lues": 120,
+   "plus_ancienne": "2026-10-05",
+   "plus_1_mois": 11,
+   "plus_3_mois": 0,
+   "liens": "99× travel-rest-kit | 18× 5-reasons",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T00:03+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=qlayon.com"
+  },
+  "note_meta": "✅ VALIDÉ 15/11 00h01 (boutique) : 274 actives, 261 inactives (≤ 3×), 1re pub 16/09, 11/120 de plus d un mois, vers la fiche. Kit de repos de voyage (masque de sommeil…).",
+  "valide_le": "2026-11-15"
  },
  {
   "domaine": "quietcloud.co.uk",
@@ -82462,9 +82475,22 @@
   },
   "priorite": "coachs",
   "rang": -30000,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T16:07:21+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 7,
+   "lues": 7,
+   "plus_ancienne": "2026-11-02",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T00:03+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=letraineaudore.fr"
+  },
+  "revoir_le": "2026-12-02",
+  "note_meta": "télécommande / projecteur de Noël (FR), 7 pubs"
  },
  {
   "domaine": "ecrindelune.com",
@@ -82493,9 +82519,22 @@
   },
   "priorite": "coachs",
   "rang": -30000,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T16:07:21+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 243,
+   "lues": 100,
+   "plus_ancienne": "2026-10-19",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "95× le-chale-raffine",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T00:03+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=ecrindelune.com"
+  },
+  "revoir_le": "2026-11-19",
+  "note_meta": "FR, châle raffiné : 243 actives depuis le 19/10 → relire le 19/11"
  },
  {
   "domaine": "belleracineloja.com",
@@ -112580,7 +112619,7 @@
  },
  {
   "domaine": "fithup.com.tr",
-  "produit": "3'Lü Etki Taytı Lipödem, Selülit, Varis",
+  "produit": "Legging de compression 3 effets (Fithup)",
   "fiche": "https://fithup.com.tr/products/3lu-etki-tayti-lipodem-selulit-varis",
   "prix": 1199,
   "devise": "TRY",
@@ -112604,7 +112643,7 @@
   },
   "priorite": "coachs",
   "rang": -8783,
-  "statut": "en-validation",
+  "statut": "valide",
   "ajoute_le": "2026-11-14T20:51:22+01:00",
   "par": "session principale (TT sans agent)",
   "meta": {
@@ -112615,10 +112654,22 @@
    "plus_3_mois": 0,
    "liens": "121× 3lu-etki-tayti-lipodem-selulit-varis",
    "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T00:03+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=fithup.com.tr"
+  },
+  "note_meta": "✅ VALIDÉ 15/11 00h01 (boutique) : 121 actives, 0 inactive, 1re pub 02/10, 110/121 de plus d un mois, vers la fiche. Legging de compression 3 effets (TR). ⚠️ angle santé (lipœdème, cellulite, varices).",
+  "meta_avant": {
+   "actives": 121,
+   "lues": 121,
+   "plus_ancienne": "2026-10-02",
+   "plus_1_mois": 110,
+   "plus_3_mois": 0,
+   "liens": "121× 3lu-etki-tayti-lipodem-selulit-varis",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
    "lu_le": "2026-11-14T23:33+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=fithup.com.tr"
   },
-  "note_meta": "legging de compression 3 effets (lipœdème, cellulite, varices) TR : 121 actives, 1re 02/10, 110/121 de plus d un mois, vers la fiche → reste inactives (heure suivante) ; ⚠️ angle santé"
+  "valide_le": "2026-11-15"
  },
  {
   "domaine": "nookandvale.com",
