@@ -837,4 +837,6 @@ Prochaine passe : coach-trendtrack — par le SITE (budget API de Raji presque �
 
 - 14/11 ≈ 21h05 — **Meta** — officialgroundguard.com (tue-insectes solaire, 26/10), tryceyna.com (comble-rides, 20/10), padsocks.com (chaussettes rembourrées, 10/11) → à surveiller ; lunelove.com → rejeté ; officialnari.com 0. **TT C8 Maison & Jardin p2** → en file.
 
+- 14/11 ≈ 21h10 — **Meta** — **getnorvella.com** (US) vend la MÊME bâche de toit pour caravane que foyanna.com (validé) : 176 actives depuis le 06/11 → le produit se répand (bon signe pour foyanna) → 06/12. rove-lane.com (gants + chaussures DE/ES, 194 actives, 1re 08/10) → reste inactives ; doera.se (05/11) → à surveiller ; getproudman.com → rejeté. Heure Meta pleine à 21h29. **TT C9 Jouets p2** : en file.
+
 Prochaine passe : Meta reprend à 16h58 (témoin puis file « coachs » : kurohealth.de, izvorulsanatatii.ro…). TT : C11 niche Électronique, C12 Sports & Plein air, C13 Auto, C14 Beauté, puis Bébé (nicheSubs), puis langues de / es / it / nl, prix du best-seller 30-100, Pépites (weekly-gems) et Top Scaling ; pages 2 de C2, C3, C8 quand les niches seront faites.
