@@ -29228,10 +29228,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": 535
  },
  {
   "domaine": "drivore.es",
@@ -31201,10 +31202,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": 537
  },
  {
   "domaine": "lullasmile.com",
@@ -33168,10 +33170,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": 536
  },
  {
   "domaine": "respeno.nl",
@@ -75102,10 +75105,22 @@
   },
   "priorite": "coachs",
   "rang": 49,
-  "statut": "en-validation",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T15:40:55+01:00",
   "par": "session principale (TT sans agent)",
   "meta": {
+   "actives": 537,
+   "lues": 70,
+   "plus_ancienne": "2026-08-22",
+   "plus_1_mois": 52,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T17:35+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=belluna.cz"
+  },
+  "note_meta": "produit pas Early : culotte menstruelle, 772 pubs « period underwear » avant J-90 (dès 10/2024)",
+  "meta_avant": {
    "actives": 537,
    "lues": 70,
    "plus_ancienne": "2026-08-22",
@@ -75115,8 +75130,7 @@
    "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
    "lu_le": "2026-11-14T17:31+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=belluna.cz"
-  },
-  "note_meta": "culotte menstruelle sans couture (CZ) : 537 actives, 1re 22/08, 52/70 de plus d un mois → vérifier « period underwear » avant J-90"
+  }
  },
  {
   "domaine": "alorance.com",
@@ -75230,9 +75244,21 @@
   },
   "priorite": "coachs",
   "rang": 52,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T15:40:55+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 523,
+   "lues": 70,
+   "plus_ancienne": "2026-10-01",
+   "plus_1_mois": 21,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T17:35+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=mynervora.com"
+  },
+  "note_meta": "complément acide alpha-lipoïque « nerfs » : allégations santé"
  },
  {
   "domaine": "mayvnville.com",
@@ -75256,9 +75282,22 @@
   },
   "priorite": "coachs",
   "rang": 53,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T15:40:55+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "lues": 0,
+   "plus_ancienne": null,
+   "plus_1_mois": null,
+   "plus_3_mois": null,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T17:35+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=mayvnville.com"
+  },
+  "revoir_le": "2026-11-21",
+  "note_meta": "0 pub active à son nom"
  },
  {
   "domaine": "miascoop.com",
@@ -75290,9 +75329,22 @@
   },
   "priorite": "coachs",
   "rang": 54,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T15:40:55+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 469,
+   "lues": 90,
+   "plus_ancienne": "2026-11-03",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "jewelry-scoop | lucky-magic-scoop | lucky-scoop | nurse-scoop",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T17:35+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=miascoop.com"
+  },
+  "revoir_le": "2026-12-03",
+  "note_meta": "pochettes bijoux mystère « scoop » : 469 actives, toutes depuis le 03/11 → relire le 03/12"
  },
  {
   "domaine": "teacheremily.store",
@@ -89087,6 +89139,539 @@
   "rang": 516,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:31:27+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mybabywelt.com",
+  "produit": "Box regalo premium",
+  "fiche": "https://mybabywelt.com/products/box-regalo-premium",
+  "prix": 9.9,
+  "devise": "EUR",
+  "niche": "Baby & Parenting",
+  "passe": "C18 resserrer niche Bébé × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h35)",
+  "tt": {
+   "ads": 200,
+   "fiches": 20,
+   "creation": "2026-10-13",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    23,
+    59,
+    163
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 517,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:35:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "br.responsibleparents.store",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Baby & Parenting",
+  "passe": "C18 resserrer niche Bébé × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h35)",
+  "tt": {
+   "ads": 125,
+   "fiches": null,
+   "creation": "2026-09-15",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    53,
+    98
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 518,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:35:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "somosnala.com",
+  "produit": "Removedor de Pelos NALA Anti-pelos y Anti-pelusa",
+  "fiche": "https://somosnala.com/products/kit-cepillo-basico-sin-pelo",
+  "prix": 34980,
+  "devise": "ARS",
+  "niche": "Baby & Parenting",
+  "passe": "C18 resserrer niche Bébé × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h35)",
+  "tt": {
+   "ads": 96,
+   "fiches": 1,
+   "creation": "2026-09-12",
+   "w1": "2026-09-14",
+   "visites": 1702,
+   "courbe": [
+    3,
+    8,
+    23,
+    29,
+    28,
+    15,
+    15,
+    38,
+    58
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 519,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:35:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "babyshells.com",
+  "produit": "Babyshells™ Turtle Onesie",
+  "fiche": "https://babyshells.com/products/babyshells-turtle-onesie",
+  "prix": 79.99,
+  "devise": "USD",
+  "niche": "Baby & Parenting",
+  "passe": "C18 resserrer niche Bébé × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h35)",
+  "tt": {
+   "ads": 96,
+   "fiches": 3,
+   "creation": "2026-09-21",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    18,
+    56,
+    46
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 520,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:35:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "getsofthour.com",
+  "produit": "Mom and baby Cozy Fleece",
+  "fiche": "https://getsofthour.com/products/the-together-fleece",
+  "prix": 64.99,
+  "devise": "USD",
+  "niche": "Baby & Parenting",
+  "passe": "C18 resserrer niche Bébé × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h35)",
+  "tt": {
+   "ads": 90,
+   "fiches": 5,
+   "creation": "2026-09-06",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    26,
+    83,
+    104,
+    56,
+    0,
+    20,
+    96,
+    80
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 521,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:35:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "natolino.com",
+  "produit": "Geburtsposter 1:1",
+  "fiche": "https://natolino.com/products/geburtsposter",
+  "prix": 31,
+  "devise": "EUR",
+  "niche": "Baby & Parenting",
+  "passe": "C18 resserrer niche Bébé × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h35)",
+  "tt": {
+   "ads": 65,
+   "fiches": 6,
+   "creation": "2026-10-25",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    20,
+    58
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 522,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:35:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "equiliaswiss.ch",
+  "produit": "Der Ordner «Für alle Fälle»",
+  "fiche": "https://equiliaswiss.ch/products/ordner-fuer-alle-faelle",
+  "prix": 34.9,
+  "devise": "CHF",
+  "niche": "Baby & Parenting",
+  "passe": "C18 resserrer niche Bébé × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h35)",
+  "tt": {
+   "ads": 62,
+   "fiches": 74,
+   "creation": "2026-10-29",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    30,
+    57
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 523,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:35:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "littlecare.co",
+  "produit": "Forever Hand & Footprint Kit",
+  "fiche": "https://littlecare.co/products/forever-hand-footprint-kit",
+  "prix": 49.99,
+  "devise": "USD",
+  "niche": "Baby & Parenting",
+  "passe": "C18 resserrer niche Bébé × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h35)",
+  "tt": {
+   "ads": 45,
+   "fiches": 3,
+   "creation": "2026-10-18",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    15,
+    26,
+    34,
+    44
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 524,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:35:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kinesislabs.store",
+  "produit": "JoyCare Saffron Extract",
+  "fiche": "https://kinesislabs.store/products/joycare-saffron-extract",
+  "prix": 0,
+  "devise": "EUR",
+  "niche": "Baby & Parenting",
+  "passe": "C18 resserrer niche Bébé × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h35)",
+  "tt": {
+   "ads": 39,
+   "fiches": 1,
+   "creation": "2026-09-21",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    9,
+    0,
+    0,
+    14,
+    25,
+    29
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 525,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:35:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tinytrekonline.com.tr",
+  "produit": "Antrasit tinytrek Yan Sling - Çocuk Taşıyıcı (10 Ay-4 Yaş)",
+  "fiche": "https://tinytrekonline.com.tr/products/antrasit-yan-sling-cocuk-tasiyici",
+  "prix": 1352,
+  "devise": "TRY",
+  "niche": "Baby & Parenting",
+  "passe": "C18 resserrer niche Bébé × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h35)",
+  "tt": {
+   "ads": 35,
+   "fiches": 46,
+   "creation": "2026-10-06",
+   "w1": "2026-07-06",
+   "visites": 707,
+   "courbe": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4,
+    4,
+    5,
+    11,
+    11,
+    11,
+    11,
+    11,
+    13,
+    23,
+    24,
+    24,
+    25,
+    26,
+    27,
+    28,
+    32,
+    17,
+    35
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 526,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:35:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "koalu-official.de",
+  "produit": "Koalu™ Therapieschaukel",
+  "fiche": "https://koalu-official.de/products/koalu-therapieschaukel",
+  "prix": 59.95,
+  "devise": "EUR",
+  "niche": "Baby & Parenting",
+  "passe": "C18 resserrer niche Bébé × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h35)",
+  "tt": {
+   "ads": 34,
+   "fiches": 48,
+   "creation": "2026-10-01",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    9,
+    14,
+    50,
+    52,
+    36,
+    32
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 527,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:35:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "bystarly.shop",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "NOK",
+  "niche": "Baby & Parenting",
+  "passe": "C18 resserrer niche Bébé × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h35)",
+  "tt": {
+   "ads": 34,
+   "fiches": 29,
+   "creation": "2026-10-26",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    10,
+    2,
+    23
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 528,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:35:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "everkeep.uk",
+  "produit": "Mum’s Journal, 100 Days to Tell You My Story...",
+  "fiche": "https://everkeep.uk/products/mum-s-journal-100-days-to-tell-you-my-story",
+  "prix": 18.9,
+  "devise": "GBP",
+  "niche": "Baby & Parenting",
+  "passe": "C18 resserrer niche Bébé × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h35)",
+  "tt": {
+   "ads": 34,
+   "fiches": 4,
+   "creation": "2026-09-05",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    2,
+    0,
+    4,
+    12,
+    23,
+    32,
+    30,
+    22,
+    32,
+    34
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 529,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:35:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kupino-shop.com",
+  "produit": "Решение за икономия на гориво",
+  "fiche": "https://kupino-shop.com/products/%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B7%D0%B0-%D0%B8%D0%BA%D0%BE%D0%BD%D0%BE%D0%BC%D0%B8%D1%8F-%D0%BD%D0%B0-%D0%B3%D0%BE%D1%80%D0%B8%D0%B2%D0%BE",
+  "prix": 19,
+  "devise": "EUR",
+  "niche": "Baby & Parenting",
+  "passe": "C18 resserrer niche Bébé × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h35)",
+  "tt": {
+   "ads": 34,
+   "fiches": 29,
+   "creation": "2026-08-26",
+   "w1": "2026-08-24",
+   "visites": 0,
+   "courbe": [
+    6,
+    30,
+    68,
+    44,
+    22,
+    43,
+    58,
+    29,
+    15,
+    17,
+    25,
+    34
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 530,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:35:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tryvera.ca",
+  "produit": "TryVera Astaxanthin 12mg – Nature’s Powerful Antioxidant for Joint Comfort, Mobility & Cellular Protection",
+  "fiche": "https://tryvera.ca/products/tryvera-overflow-gummies-made-for-breastfeeding-mothers",
+  "prix": 49.99,
+  "devise": "USD",
+  "niche": "Baby & Parenting",
+  "passe": "C18 resserrer niche Bébé × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h35)",
+  "tt": {
+   "ads": 33,
+   "fiches": 9,
+   "creation": "2026-09-07",
+   "w1": "2026-09-14",
+   "visites": 7370,
+   "courbe": [
+    4,
+    5,
+    34,
+    48,
+    84,
+    111,
+    132,
+    133,
+    129
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 531,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:35:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "powlstorm.com",
+  "produit": "Selyven 12V Electric Oil Extractor Pump – Fast, Mess-Free DIY Oil Change (100W)",
+  "fiche": "https://powlstorm.com/products/selyven-12v-electric-oil-extractor",
+  "prix": 49.99,
+  "devise": "EUR",
+  "niche": "Baby & Parenting",
+  "passe": "C18 resserrer niche Bébé × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h35)",
+  "tt": {
+   "ads": 32,
+   "fiches": 24,
+   "creation": "2026-08-17",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    35,
+    28,
+    40
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 532,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:35:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "elamansivut.fi",
+  "produit": "Kerro Tarinasi",
+  "fiche": "https://elamansivut.fi/products/kerro-tarinasi",
+  "prix": 28,
+  "devise": "EUR",
+  "niche": "Baby & Parenting",
+  "passe": "C18 resserrer niche Bébé × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h35)",
+  "tt": {
+   "ads": 31,
+   "fiches": 2,
+   "creation": "2026-09-03",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    16,
+    29,
+    30,
+    50,
+    47,
+    29
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 533,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:35:49+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "verraso.com",
+  "produit": "Meuble à Chaussures 6 Niveaux Double Compartiment",
+  "fiche": "https://verraso.com/products/meuble-a-chaussures-6-niveaux-double-compartiment",
+  "prix": 79,
+  "devise": "TND",
+  "niche": "Baby & Parenting",
+  "passe": "C18 resserrer niche Bébé × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h35)",
+  "tt": {
+   "ads": 30,
+   "fiches": 31,
+   "creation": "2026-10-14",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    16,
+    25,
+    27,
+    25,
+    26
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 534,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:35:49+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]

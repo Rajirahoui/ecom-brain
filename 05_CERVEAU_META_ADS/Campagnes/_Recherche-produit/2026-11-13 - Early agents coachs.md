@@ -767,4 +767,6 @@ Prochaine passe : coach-trendtrack — par le SITE (budget API de Raji presque �
 
 - 14/11 ≈ 17h29 — **Meta** — mymanifestly.com (bracelet abondance : 378 pubs avant J-90) et kisera.store + tryilyra.com (griotte : 483 pubs avant J-90, dès 2021) → rejetés ; alorance.com (généraliste) et verolis.de (patchs dos, advertoriaux « neurologue ») → rejetés ; **belluna.cz** (culotte menstruelle, CZ) 537 actives, 1re 22/08 → vérifier « period underwear ». **TT C17 niche Loisirs créatifs** × créées < 90 j × ≥ 30 ads = 181 boutiques ; p1 : 9 nouvelles (34 déjà en file).
 
+- 14/11 ≈ 17h34 — **Meta** — belluna.cz rejeté (culotte menstruelle : 772 pubs avant J-90, dès 10/2024) ; mynervora.com rejeté (complément nerfs) ; **miascoop.com** (pochettes bijoux mystère « scoop ») 469 actives toutes depuis le 03/11 → 03/12 ; mayvnville.com 0. **TT C18 niche Bébé** × créées < 90 j × ≥ 30 ads = 28 boutiques ; 18 en file + 3 remontées.
+
 Prochaine passe : Meta reprend à 16h58 (témoin puis file « coachs » : kurohealth.de, izvorulsanatatii.ro…). TT : C11 niche Électronique, C12 Sports & Plein air, C13 Auto, C14 Beauté, puis Bébé (nicheSubs), puis langues de / es / it / nl, prix du best-seller 30-100, Pépites (weekly-gems) et Top Scaling ; pages 2 de C2, C3, C8 quand les niches seront faites.
