@@ -864,4 +864,6 @@ Prochaine passe : coach-trendtrack — par le SITE (budget API de Raji presque �
 
 - 14/11 ≈ 22h37 — **Meta** — halmerehome.com (Halmere Mist, 184 actives, 1re 03/10) → reste inactives ; vardagsverket.nu (guirlandes SE, 23/10) → à surveiller. Heure Meta pleine, pause jusqu'à ≈ 22h49. **TT C27 Jouets 10-29 p2** → en file.
 
+- 14/11 ≈ 22h52 — Meta (témoin 613 ✅) — ✅ **VALIDÉ (boutique) : halmerehome.com** — « Halmere Mist » (184 actives, 0 inactive, 1re 03/10, 14/40 de plus d'un mois ; produit à identifier, la boutique refuse la lecture) · fiche https://halmerehome.com/products/halmere-mist · pubs https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=halmerehome.com. trystedman.com (complément nerfs, Early) → santé à trancher ; tryfema.com (13/11) → à surveiller ; bodegaonlinecostarica → rejeté. **TT C28 Sports 10-29 p2** : 38 en file.
+
 Prochaine passe : Meta reprend à 16h58 (témoin puis file « coachs » : kurohealth.de, izvorulsanatatii.ro…). TT : C11 niche Électronique, C12 Sports & Plein air, C13 Auto, C14 Beauté, puis Bébé (nicheSubs), puis langues de / es / it / nl, prix du best-seller 30-100, Pépites (weekly-gems) et Top Scaling ; pages 2 de C2, C3, C8 quand les niches seront faites.
