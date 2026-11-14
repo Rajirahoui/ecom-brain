@@ -175,7 +175,7 @@
   {
    "spec": "Couleur:【Beige】",
    "price": "122,14€",
-   "stock": 5
+   "stock": 7
   },
   {
    "spec": "Couleur:Blanc",
@@ -188,6 +188,21 @@
    "stock": 0
   }
  ],
- "review": {},
- "reviews": []
+ "review": {
+  "num": 1,
+  "score": 4,
+  "boutique_num": 128,
+  "boutique_score": 4.6
+ },
+ "reviews": [
+  {
+   "score": 4,
+   "texte": "ils sont sympas , je trouve le bois un peu \"jaune\" mais la qualité est bien et ils sont confortables",
+   "nom": "aj***er",
+   "date": "le 25 juin 2026",
+   "variante": "【Beige】",
+   "photos": [],
+   "goodsId": "605913649931127"
+  }
+ ]
 }

@@ -1,0 +1,43 @@
+{
+ "goodsId": "604195763654611",
+ "total": 3,
+ "lus": 3,
+ "avis": [
+  {
+   "id": "74786188589797331",
+   "score": 5,
+   "texte": "Belles solides\nstables",
+   "nom": "na***75",
+   "date": "le 17 oct. 2026",
+   "variante": "13",
+   "photos": [],
+   "goodsId": "604195763654611"
+  },
+  {
+   "id": "74723911094243283",
+   "score": 5,
+   "texte": "une assise tres large et tres confortable livraisons tres rapide",
+   "nom": "co***ia",
+   "date": "le 22 août 2026",
+   "variante": "13",
+   "photos": [],
+   "goodsId": "604195763654611"
+  },
+  {
+   "id": "74799459065663443",
+   "score": 5,
+   "texte": "Tabourets de très bonne qualité. Merci. Reçus très rapidement.",
+   "nom": "ch***et",
+   "date": "le 29 oct. 2026",
+   "variante": "13",
+   "photos": [],
+   "goodsId": "604195763654611"
+  }
+ ],
+ "similaires_ecartes": 0,
+ "urls": [
+  "https://www.temu.com/fr-en/api/bg/engels/reviews/similar/list",
+  "https://www.temu.com/fr-en/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr-en/api/bg/engels/reviews/info"
+ ]
+}

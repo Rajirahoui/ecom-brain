@@ -119,6 +119,39 @@
    "stock": 381
   }
  ],
- "review": {},
- "reviews": []
+ "review": {
+  "num": 3,
+  "score": 5,
+  "boutique_num": 1376,
+  "boutique_score": 4.7
+ },
+ "reviews": [
+  {
+   "score": 5,
+   "texte": "Belles solides\nstables",
+   "nom": "na***75",
+   "date": "le 17 oct. 2026",
+   "variante": "13",
+   "photos": [],
+   "goodsId": "604195763654611"
+  },
+  {
+   "score": 5,
+   "texte": "une assise tres large et tres confortable livraisons tres rapide",
+   "nom": "co***ia",
+   "date": "le 22 août 2026",
+   "variante": "13",
+   "photos": [],
+   "goodsId": "604195763654611"
+  },
+  {
+   "score": 5,
+   "texte": "Tabourets de très bonne qualité. Merci. Reçus très rapidement.",
+   "nom": "ch***et",
+   "date": "le 29 oct. 2026",
+   "variante": "13",
+   "photos": [],
+   "goodsId": "604195763654611"
+  }
+ ]
 }

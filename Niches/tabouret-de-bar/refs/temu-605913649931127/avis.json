@@ -1,0 +1,23 @@
+{
+ "goodsId": "605913649931127",
+ "total": 1,
+ "lus": 1,
+ "avis": [
+  {
+   "id": "74660357255226231",
+   "score": 4,
+   "texte": "ils sont sympas , je trouve le bois un peu \"jaune\" mais la qualité est bien et ils sont confortables",
+   "nom": "aj***er",
+   "date": "le 25 juin 2026",
+   "variante": "【Beige】",
+   "photos": [],
+   "goodsId": "605913649931127"
+  }
+ ],
+ "similaires_ecartes": 0,
+ "urls": [
+  "https://www.temu.com/fr-en/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr-en/api/bg/engels/reviews/similar/list",
+  "https://www.temu.com/fr-en/api/bg/engels/reviews/info"
+ ]
+}

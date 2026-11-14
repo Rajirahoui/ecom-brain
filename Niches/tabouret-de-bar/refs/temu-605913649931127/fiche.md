@@ -24,11 +24,15 @@
 
 ## Variantes
 
-- Couleur:【Beige】 — 122,14€ (stock 5)
+- Couleur:【Beige】 — 122,14€ (stock 7)
 - Couleur:Blanc — 128,42€ (stock 50)
 - Couleur:Noir — 125,41€ (stock 0)
 
 ## Textes de la description
 
+
+## Avis clients — 1 récupérés sur 1, 0 photos : voir avis.md
+
+- 4★ aj***er (le 25 juin 2026, 【Beige】) : « ils sont sympas , je trouve le bois un peu "jaune" mais la qualité est bien et ils sont confortables »
 
 Photos : 9 en galerie, 6 dans la description (dossier detail/).
