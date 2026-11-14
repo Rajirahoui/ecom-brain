@@ -59628,9 +59628,22 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T00:29:54+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-12-04",
+  "meta": {
+   "actives": 2,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "plus_ancienne_pub": "2026-11-04",
+   "liens": "2 vers /products/gtrc-1-achete-1-offert (page Afrika MAll)",
+   "note": "trop jeune (04/11) et trop petit (2 actives)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=urzgng-fm.myshopify.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "ovnfrisk.dk",
@@ -59652,9 +59665,23 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T00:29:54+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-12-05",
+  "meta": {
+   "actives": 2,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-05",
+   "liens": "2 vers /products/ovnfrisk-brodpose",
+   "note": "trop jeune (05/11) et trop petit (2 actives)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=ovnfrisk.dk",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "baki-sal.myshopify.com",
@@ -59676,9 +59703,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T00:29:54+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-12-04",
+  "meta": {
+   "actives": 1,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens": "compteur 1, pub non lue",
+   "note": "1 pub au plus ; boutique créée le 04/11 : trop jeune et trop petit",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=baki-sal.myshopify.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "kocodo.fr",
@@ -59700,9 +59739,23 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T00:29:54+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-12-08",
+  "meta": {
+   "actives": 15,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-08",
+   "liens": "12 lues sur 15, toutes vers /products/cocon-kocodo, toutes du 08/11",
+   "note": "trop jeune (08/11) et trop petit (15 actives)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=kocodo.fr",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "hiirivapaa.fi",
@@ -59724,9 +59777,20 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T00:29:54+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=hiirivapaa.fi",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "uxebua-qm.myshopify.com",
@@ -59748,9 +59812,20 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T00:29:54+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=uxebua-qm.myshopify.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "dayaftersupply.com",
@@ -59796,9 +59871,20 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T00:29:54+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=vaktheim.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "deluxarg.myshopify.com",
@@ -59820,9 +59906,20 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T00:29:54+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=deluxarg.myshopify.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "theeasygrill.com",
@@ -59844,9 +59941,20 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T00:29:54+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=theeasygrill.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "kamraplusz.com",
@@ -59868,9 +59976,23 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T00:29:54+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-12-03",
+  "meta": {
+   "actives": 6,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-03",
+   "liens": "6 vers /products/kamra-vakuumozo-szett™",
+   "note": "trop jeune (03/11) et trop petit (6 actives)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=kamraplusz.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "arivo.site",
@@ -59964,9 +60086,20 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T00:29:54+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=prensacafe.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "planetgloben.com",
@@ -60012,9 +60145,20 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T00:29:54+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=maisonbarillet.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "2jbkvm-42.myshopify.com",
@@ -60036,9 +60180,20 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T00:29:54+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=2jbkvm-42.myshopify.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "katsusaki.se",
@@ -60060,9 +60215,20 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T00:29:54+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=katsusaki.se",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "warmoa.de",
