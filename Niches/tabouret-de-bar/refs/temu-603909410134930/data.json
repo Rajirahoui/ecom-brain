@@ -162,9 +162,14 @@
   {
    "spec": "Couleur:Vert foncé / Dimension:54 x 55 x 97 cm",
    "price": "109,90€",
-   "stock": 32
+   "stock": 29
   }
  ],
- "review": {},
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 62516,
+  "boutique_score": 4.6
+ },
  "reviews": []
 }

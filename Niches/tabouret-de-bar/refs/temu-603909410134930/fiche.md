@@ -21,10 +21,13 @@
 
 ## Variantes
 
-- Couleur:Vert foncé / Dimension:54 x 55 x 97 cm — 109,90€ (stock 32)
+- Couleur:Vert foncé / Dimension:54 x 55 x 97 cm — 109,90€ (stock 29)
 
 ## Textes de la description
 
 - Découvrez nos tabourets de bar HOMCOM avec dossier pétale, revêtus de tissu effet velours et garnis de rembourrage mousse haute densité pour un confort optimal. Parfaits pour manger, discuter ou déguster des cocktails, ils transforment chaque instant en moment spécial, que ce soit le matin ou le soir.
+
+## Avis clients — 0 récupérés sur 0, 0 photos : voir avis.md
+
 
 Photos : 9 en galerie, 9 dans la description (dossier detail/).
