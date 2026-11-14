@@ -34621,7 +34621,7 @@
  },
  {
   "domaine": "try-nuvex.com",
-  "produit": "CloudWrap® 2-in-1 Duvet – No Cover, No Top Sheet Needed",
+  "produit": "Couette 2 en 1 sans housse CloudWrap",
   "fiche": "https://try-nuvex.com/products/cloudwrap-2-in-1-duvet",
   "prix": 89.99,
   "niche": "à classer (a-relire)",
@@ -34635,10 +34635,23 @@
    "courbe": []
   },
   "priorite": "coachs",
-  "statut": "a-valider",
+  "statut": "valide",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
   "par": "coach-trendtrack",
-  "rang": -20000
+  "rang": -20000,
+  "meta": {
+   "actives": 301,
+   "lues": 100,
+   "plus_ancienne": "2026-10-08",
+   "plus_1_mois": 28,
+   "plus_3_mois": 0,
+   "liens": "100× cloudwrap-2-in-1-duvet",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T21:57+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=try-nuvex.com"
+  },
+  "note_meta": "✅ VALIDÉ 14/11 21h55 (boutique) : 301 actives, 204 inactives (≤ 3×), 1re pub 30/09, 28/100 de plus d un mois, vers la fiche. Couette 2 en 1 sans housse CloudWrap (EN/ES) — même produit que sleepclub-au.com.",
+  "valide_le": "2026-11-14"
  },
  {
   "domaine": "tryaxivo.com",
@@ -82212,9 +82225,21 @@
   },
   "priorite": "coachs",
   "rang": -20000,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T16:03:03+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 1759,
+   "lues": 129,
+   "plus_ancienne": "2026-07-01",
+   "plus_1_mois": 60,
+   "plus_3_mois": 13,
+   "liens": "pages/dreamcover | cosycat | maya | catstick",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T21:57+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=cosylanehome.com"
+  },
+  "note_meta": "FR : 13 pubs de plus de 3 mois (depuis le 01/07), boutique multi-produits → pas Early ; mais preuve FR de la couette 2 en 1 (DreamCover)"
  },
  {
   "domaine": "tryilyra.com",
@@ -109217,9 +109242,21 @@
   },
   "priorite": "coachs",
   "rang": -8862,
-  "statut": "a-valider",
+  "statut": "a-trancher-raji",
   "ajoute_le": "2026-11-14T20:21:24+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 186,
+   "lues": 90,
+   "plus_ancienne": "2026-09-30",
+   "plus_1_mois": 48,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T21:57+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=livia-lab.store"
+  },
+  "note_meta": "compléments (TESTO, mélanine) FR : boutique Early (186 actives, 1re 30/09, 48/90 de plus d un mois, vers les fiches) → santé à trancher"
  },
  {
   "domaine": "thefeetsociety.store",
@@ -109371,9 +109408,21 @@
   },
   "priorite": "coachs",
   "rang": -8858,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T20:37:10+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 167,
+   "lues": 100,
+   "plus_ancienne": "2026-11-02",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T21:57+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=heptasports.com"
+  },
+  "note_meta": "pubs vers l accueil et des collections"
  },
  {
   "domaine": "try-celloa.com",
@@ -109399,9 +109448,21 @@
   },
   "priorite": "coachs",
   "rang": -8857,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T20:37:10+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 194,
+   "lues": 100,
+   "plus_ancienne": "2026-10-27",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T21:57+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=try-celloa.com"
+  },
+  "note_meta": "pubs vers des advertoriaux uniquement, depuis le 27/10"
  },
  {
   "domaine": "glowmirelle.com",
@@ -118013,6 +118074,1209 @@
   "rang": 1412,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:42:12+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "entregasguatemala.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "GTQ",
+  "niche": "toutes",
+  "passe": "C20 resserrer langue es × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h54) p2",
+  "tt": {
+   "ads": 106,
+   "fiches": 16,
+   "creation": "2026-10-12",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    55,
+    113,
+    110,
+    109
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1413,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:57:52+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "trysensalia.com",
+  "produit": "Gomitas Potenciadoras Sensalia®",
+  "fiche": "https://trysensalia.com/products/sensalia-mx",
+  "prix": 39.98,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C20 resserrer langue es × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h54) p2",
+  "tt": {
+   "ads": 104,
+   "fiches": 5,
+   "creation": "2026-10-09",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    43,
+    56
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1414,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:57:52+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tiendalinear.com",
+  "produit": "Equipo de Rehabilitación Neuromuscular",
+  "fiche": "https://tiendalinear.com/products/equipo-rehabilitador-neuromuscular",
+  "prix": 249900,
+  "devise": "ARS",
+  "niche": "toutes",
+  "passe": "C20 resserrer langue es × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h54) p2",
+  "tt": {
+   "ads": 104,
+   "fiches": 4,
+   "creation": "2026-08-25",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    26,
+    53,
+    50,
+    82,
+    85,
+    67,
+    97,
+    105
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1415,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:57:52+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "zelarine.com",
+  "produit": "Nasalium-Solución Nasal",
+  "fiche": "https://zelarine.com/products/nasalium-solucion-nasal",
+  "prix": 699,
+  "devise": "MXN",
+  "niche": "toutes",
+  "passe": "C20 resserrer langue es × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h54) p2",
+  "tt": {
+   "ads": 103,
+   "fiches": 9,
+   "creation": "2026-09-19",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    12,
+    22,
+    38,
+    57,
+    79,
+    77,
+    79,
+    99
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1416,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:57:52+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "royalhauspanama.com",
+  "produit": "Aceite de Orégano con Aceite de Semilla Negra ™",
+  "fiche": "https://royalhauspanama.com/products/aceite-de-oregano-300-capsulas-blanco",
+  "prix": 36,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C20 resserrer langue es × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h54) p2",
+  "tt": {
+   "ads": 102,
+   "fiches": 18,
+   "creation": "2026-09-01",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    1,
+    1,
+    11,
+    81,
+    109,
+    102,
+    91,
+    90,
+    103
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1417,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:57:52+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "sedanza-us.com",
+  "produit": "SEDANZA – Suero Coreano Efecto Lifting desde la Primera Aplicación",
+  "fiche": "https://sedanza-us.com/products/suero-coreano",
+  "prix": 78,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C20 resserrer langue es × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h54) p2",
+  "tt": {
+   "ads": 100,
+   "fiches": 8,
+   "creation": "2026-10-24",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    53,
+    75,
+    94
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1418,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:57:52+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "wemfit.myshopify.com",
+  "produit": "Bombacha Quemagrasas Termogénica con Moringa + Berberina",
+  "fiche": "https://wemfit.myshopify.com/products/bombi",
+  "prix": 49990,
+  "devise": "ARS",
+  "niche": "toutes",
+  "passe": "C20 resserrer langue es × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h54) p2",
+  "tt": {
+   "ads": 99,
+   "fiches": 6,
+   "creation": "2026-09-10",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    14,
+    14,
+    17,
+    20,
+    20,
+    28,
+    22,
+    62,
+    95,
+    99
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1419,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:57:52+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "novarg.shop",
+  "produit": "She Again™ | Alivio y Vitalidad para la Menopausia",
+  "fiche": "https://novarg.shop/products/she-again",
+  "prix": 59990,
+  "devise": "ARS",
+  "niche": "toutes",
+  "passe": "C20 resserrer langue es × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h54) p2",
+  "tt": {
+   "ads": 96,
+   "fiches": 4,
+   "creation": "2026-08-27",
+   "w1": "2026-08-24",
+   "visites": 1097,
+   "courbe": [
+    6,
+    16,
+    21,
+    35,
+    50,
+    69,
+    92,
+    100,
+    99,
+    97,
+    96,
+    96
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1420,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:57:52+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lennisoficial.com",
+  "produit": "Lennis™ | Tratamiento contra el Sudor",
+  "fiche": "https://lennisoficial.com/products/lennis-tratamiento-contra-el-sudor",
+  "prix": 49990,
+  "devise": "ARS",
+  "niche": "toutes",
+  "passe": "C20 resserrer langue es × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h54) p2",
+  "tt": {
+   "ads": 94,
+   "fiches": 1,
+   "creation": "2026-08-17",
+   "w1": "2026-08-17",
+   "visites": 1804,
+   "courbe": [
+    6,
+    12,
+    25,
+    26,
+    30,
+    35,
+    38,
+    56,
+    58,
+    76,
+    90,
+    127,
+    63
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1421,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:57:52+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "xz061v-0e.myshopify.com",
+  "produit": "Lavado Pleno | Quita Pelos de Mascotas y Limpia tu Lavarropas",
+  "fiche": "https://xz061v-0e.myshopify.com/products/purga-spray-mata-plagas-natural-cucarachas-pulgas-y-acaros",
+  "prix": 59900,
+  "devise": "ARS",
+  "niche": "toutes",
+  "passe": "C20 resserrer langue es × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h54) p2",
+  "tt": {
+   "ads": 93,
+   "fiches": 2,
+   "creation": "2026-09-24",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    13,
+    2,
+    10,
+    25,
+    20,
+    49,
+    84
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1422,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:57:52+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "uruzenoficial.com",
+  "produit": "Tónico Natural Uruzen · Purifica y equilibra el microbioma capilar · Cuero cabelludo en paz",
+  "fiche": "https://uruzenoficial.com/products/tonico-natural-uruzen",
+  "prix": 1690,
+  "devise": "UYU",
+  "niche": "toutes",
+  "passe": "C20 resserrer langue es × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h54) p2",
+  "tt": {
+   "ads": 90,
+   "fiches": 3,
+   "creation": "2026-09-01",
+   "w1": "2026-09-21",
+   "visites": 3423,
+   "courbe": [
+    10,
+    14,
+    33,
+    55,
+    59,
+    143,
+    100,
+    92
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1423,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:57:52+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "plufeet.com",
+  "produit": "PANTUFLAS PLUFEET | AZUL",
+  "fiche": "https://plufeet.com/products/plufeet-slippers-blue",
+  "prix": 49.95,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C20 resserrer langue es × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h54) p2",
+  "tt": {
+   "ads": 89,
+   "fiches": 16,
+   "creation": "2026-10-15",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    7,
+    19,
+    39,
+    86,
+    85
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1424,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:57:52+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "curana.es",
+  "produit": "Set de utensilios de cocina de madera de acacia",
+  "fiche": "https://curana.es/products/set-utensilios-madera-acacia",
+  "prix": 44.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C20 resserrer langue es × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h54) p2",
+  "tt": {
+   "ads": 86,
+   "fiches": 11,
+   "creation": "2026-10-16",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    10,
+    13,
+    34,
+    53,
+    85
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1425,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:57:52+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tryvitaliachile.com",
+  "produit": "R-Alfa Lipoico — Bienestar metabólico",
+  "fiche": "https://tryvitaliachile.com/products/r-alfa-lipoico-bienestar-metabolico",
+  "prix": 29990,
+  "devise": "CLP",
+  "niche": "toutes",
+  "passe": "C20 resserrer langue es × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h54) p2",
+  "tt": {
+   "ads": 84,
+   "fiches": 10,
+   "creation": "2026-10-17",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    7,
+    21,
+    50,
+    63
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1426,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:57:52+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ntrl1health.com",
+  "produit": "Ajo Añejado Sin Olor",
+  "fiche": "https://ntrl1health.com/products/ajo-envejecido-sin-olor",
+  "prix": 39.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C20 resserrer langue es × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h54) p2",
+  "tt": {
+   "ads": 82,
+   "fiches": 4,
+   "creation": "2026-09-29",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    6,
+    48,
+    76
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1427,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:57:52+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "pulcrauy.myshopify.com",
+  "produit": "Mopa con Spray Pulcra",
+  "fiche": "https://pulcrauy.myshopify.com/products/mopa-con-spray",
+  "prix": 1490,
+  "devise": "UYU",
+  "niche": "toutes",
+  "passe": "C20 resserrer langue es × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h54) p2",
+  "tt": {
+   "ads": 82,
+   "fiches": 2,
+   "creation": "2026-10-23",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    23,
+    54,
+    78
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1428,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:57:52+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "amaramexico.com",
+  "produit": "BIOCELL",
+  "fiche": "https://amaramexico.com/products/biocell",
+  "prix": 54900,
+  "devise": "ARS",
+  "niche": "toutes",
+  "passe": "C20 resserrer langue es × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h54) p2",
+  "tt": {
+   "ads": 81,
+   "fiches": 1,
+   "creation": "2026-08-20",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    4,
+    1,
+    15,
+    21,
+    23,
+    23,
+    45,
+    61
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1429,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:57:52+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tiroactivaarg.online",
+  "produit": "Cápsulas de apoyo tiroideo - TiroActiva®",
+  "fiche": "https://tiroactivaarg.online/products/capsulas-de-apoyo-tiroideo-tiroactiva%C2%AE",
+  "prix": 59990,
+  "devise": "ARS",
+  "niche": "toutes",
+  "passe": "C20 resserrer langue es × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h54) p2",
+  "tt": {
+   "ads": 80,
+   "fiches": 1,
+   "creation": "2026-09-09",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    4,
+    14,
+    59,
+    101,
+    72,
+    78
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1430,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:57:52+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "chuliss.mx",
+  "produit": "Kit de alisado en 3 pasos · Chuliss",
+  "fiche": "https://chuliss.mx/products/kit-alisado-3-pasos",
+  "prix": 599,
+  "devise": "MXN",
+  "niche": "toutes",
+  "passe": "C20 resserrer langue es × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h54) p2",
+  "tt": {
+   "ads": 79,
+   "fiches": 4,
+   "creation": "2026-09-07",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    24,
+    52,
+    57,
+    56
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1431,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:57:52+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "vital-nest.online",
+  "produit": "Gotas Curvas de Diosa | Suplemento femenino",
+  "fiche": "https://vital-nest.online/products/amua-vitaldrops",
+  "prix": 29.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C20 resserrer langue es × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h54) p2",
+  "tt": {
+   "ads": 78,
+   "fiches": 20,
+   "creation": "2026-09-09",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    12,
+    5,
+    2,
+    10,
+    2,
+    0,
+    86,
+    287,
+    178,
+    82
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1432,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:57:52+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "vitalifecuador.com",
+  "produit": "Vitaflex Glucosamina",
+  "fiche": "https://vitalifecuador.com/products/vitaflex-glucosamina",
+  "prix": 24.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C20 resserrer langue es × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h54) p2",
+  "tt": {
+   "ads": 77,
+   "fiches": 89,
+   "creation": "2026-08-25",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    2,
+    12,
+    16,
+    11,
+    19,
+    36,
+    68,
+    69,
+    8,
+    12,
+    36
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1433,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:57:52+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "derzano.com",
+  "produit": "Plantillas Alivia+ — Tu aliada para días activos y sin dolor",
+  "fiche": "https://derzano.com/products/plantillas-alivia",
+  "prix": 699,
+  "devise": "MXN",
+  "niche": "toutes",
+  "passe": "C20 resserrer langue es × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h54) p2",
+  "tt": {
+   "ads": 76,
+   "fiches": 77,
+   "creation": "2026-10-29",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    34,
+    56
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1434,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:57:52+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "beevenoxoficial.myshopify.com",
+  "produit": "Elimina verrugas y papilomas sin dolor y sin que vuelvan",
+  "fiche": "https://beevenoxoficial.myshopify.com/products/beevenoxargentina",
+  "prix": 49890,
+  "devise": "ARS",
+  "niche": "toutes",
+  "passe": "C20 resserrer langue es × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h54) p2",
+  "tt": {
+   "ads": 76,
+   "fiches": 2,
+   "creation": "2026-08-24",
+   "w1": "2026-08-24",
+   "visites": 0,
+   "courbe": [
+    4,
+    5,
+    25,
+    28,
+    27,
+    60,
+    74,
+    81,
+    51,
+    60,
+    32,
+    64
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1435,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:57:52+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "wisp-store.shop",
+  "produit": "Wisp — Inhalador sin nicotina",
+  "fiche": "https://wisp-store.shop/products/wisp-inhalador",
+  "prix": 49990,
+  "devise": "ARS",
+  "niche": "toutes",
+  "passe": "C20 resserrer langue es × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h54) p2",
+  "tt": {
+   "ads": 76,
+   "fiches": 7,
+   "creation": "2026-09-05",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    6,
+    0,
+    12,
+    33,
+    28,
+    32,
+    50,
+    54,
+    55,
+    76
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1436,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:57:52+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "norexstore.com.ar",
+  "produit": "PLANTILLAS NOREX",
+  "fiche": "https://norexstore.com.ar/products/plantillas-norex",
+  "prix": 39990,
+  "devise": "ARS",
+  "niche": "toutes",
+  "passe": "C20 resserrer langue es × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h54) p2",
+  "tt": {
+   "ads": 75,
+   "fiches": 4,
+   "creation": "2026-08-23",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    2,
+    6,
+    11,
+    12,
+    46,
+    69,
+    42,
+    46,
+    42,
+    62,
+    53,
+    62
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1437,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:57:52+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "aurarenueva.store",
+  "produit": "Perlas Detox Aura Renueva",
+  "fiche": "https://aurarenueva.store/products/perlas-detox-aura-renueva",
+  "prix": 89700,
+  "devise": "COP",
+  "niche": "toutes",
+  "passe": "C20 resserrer langue es × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h54) p2",
+  "tt": {
+   "ads": 75,
+   "fiches": 4,
+   "creation": "2026-10-01",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    1,
+    34,
+    70,
+    101,
+    82,
+    78,
+    76
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1438,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:57:52+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "yonura.com",
+  "produit": "Barra Coreana Anticaída Yonura",
+  "fiche": "https://yonura.com/products/yonura",
+  "prix": 499,
+  "devise": "MXN",
+  "niche": "toutes",
+  "passe": "C20 resserrer langue es × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h54) p2",
+  "tt": {
+   "ads": 74,
+   "fiches": 9,
+   "creation": "2026-09-19",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    12,
+    17,
+    23,
+    25,
+    28,
+    31,
+    34,
+    38,
+    62
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1439,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:57:52+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "saludyciencia.lat",
+  "produit": "Livella MioFlow™",
+  "fiche": "https://saludyciencia.lat/products/livella-mioflow",
+  "prix": 39.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C20 resserrer langue es × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h54) p2",
+  "tt": {
+   "ads": 74,
+   "fiches": 1,
+   "creation": "2026-10-23",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    59,
+    61,
+    73
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1440,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:57:52+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ultralabs.shop",
+  "produit": "Complejo de Magnesio 12 en 1 - UltraLabs®",
+  "fiche": "https://ultralabs.shop/products/complejo-de-magnesio-12-en-1-ultralabs%C2%AE",
+  "prix": 105,
+  "devise": "PEN",
+  "niche": "toutes",
+  "passe": "C20 resserrer langue es × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h54) p2",
+  "tt": {
+   "ads": 73,
+   "fiches": 2,
+   "creation": "2026-08-21",
+   "w1": "2026-08-17",
+   "visites": 0,
+   "courbe": [
+    12,
+    7,
+    30,
+    91,
+    104,
+    106,
+    110,
+    102,
+    38,
+    63,
+    52,
+    74,
+    81
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1441,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:57:52+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "albruma.com",
+  "produit": "Spray bucal antibacteriano — elimina el 99 % de las bacterias en solo 10 segundos al día",
+  "fiche": "https://albruma.com/products/spray-bucal",
+  "prix": 699,
+  "devise": "MXN",
+  "niche": "toutes",
+  "passe": "C20 resserrer langue es × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h54) p2",
+  "tt": {
+   "ads": 73,
+   "fiches": 2,
+   "creation": "2026-10-26",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    30,
+    48
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1442,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:57:52+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "opalohouse.store",
+  "produit": "Tratamiento Uric Acid Purge original 60xCaps",
+  "fiche": "https://opalohouse.store/products/uric-acid-purge",
+  "prix": 69000,
+  "devise": "COP",
+  "niche": "toutes",
+  "passe": "C20 resserrer langue es × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h54) p2",
+  "tt": {
+   "ads": 72,
+   "fiches": 27,
+   "creation": "2026-09-11",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    12,
+    14,
+    45,
+    61,
+    64,
+    80,
+    77,
+    80,
+    71
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1443,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:57:52+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "asadeva.com",
+  "produit": "Canasta Giratoria para Asar",
+  "fiche": "https://asadeva.com/products/canasta-giratoria",
+  "prix": 649,
+  "devise": "MXN",
+  "niche": "toutes",
+  "passe": "C20 resserrer langue es × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h54) p2",
+  "tt": {
+   "ads": 72,
+   "fiches": 1,
+   "creation": "2026-10-02",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    26,
+    56,
+    70
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1444,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:57:52+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "voraonline.shop",
+  "produit": "Gotas de apoyo para sentirte más liviana, activa y desinflamada",
+  "fiche": "https://voraonline.shop/products/gotas-de-apoyo-para-sentirte-mas-liviana-activa-y-desinflamada",
+  "prix": 29.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C20 resserrer langue es × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h54) p2",
+  "tt": {
+   "ads": 71,
+   "fiches": 5,
+   "creation": "2026-08-20",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    49,
+    0,
+    0,
+    0,
+    0,
+    119,
+    199,
+    58,
+    97
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1445,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:57:52+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "numaskin.cl",
+  "produit": "Cabezal de ducha NUMA®",
+  "fiche": "https://numaskin.cl/products/cabezal",
+  "prix": 39990,
+  "devise": "CLP",
+  "niche": "toutes",
+  "passe": "C20 resserrer langue es × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h54) p2",
+  "tt": {
+   "ads": 71,
+   "fiches": 4,
+   "creation": "2026-08-26",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    8,
+    0,
+    8,
+    17,
+    45,
+    46,
+    58,
+    64,
+    65,
+    67,
+    70
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1446,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:57:52+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "n25atx-pi.myshopify.com",
+  "produit": "Destapa Caños x3",
+  "fiche": "https://n25atx-pi.myshopify.com/products/drain-cleaner-1-drain-cleaner-2",
+  "prix": 799,
+  "devise": "MXN",
+  "niche": "toutes",
+  "passe": "C20 resserrer langue es × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h54) p2",
+  "tt": {
+   "ads": 70,
+   "fiches": 22,
+   "creation": "2026-10-07",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    14,
+    9,
+    12,
+    33,
+    27,
+    47
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1447,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:57:52+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "selviauy.myshopify.com",
+  "produit": "Selvia - Suplemento Natural",
+  "fiche": "https://selviauy.myshopify.com/products/selvia-suplemento-natural",
+  "prix": 1890,
+  "devise": "UYU",
+  "niche": "toutes",
+  "passe": "C20 resserrer langue es × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h54) p2",
+  "tt": {
+   "ads": 69,
+   "fiches": 1,
+   "creation": "2026-10-07",
+   "w1": "2026-10-05",
+   "visites": 13723,
+   "courbe": [
+    6,
+    6,
+    15,
+    37,
+    74,
+    81
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1448,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:57:52+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "henricfusterhair.com",
+  "produit": "HENRIC X5",
+  "fiche": "https://henricfusterhair.com/products/henric-5",
+  "prix": 870,
+  "devise": "MXN",
+  "niche": "toutes",
+  "passe": "C20 resserrer langue es × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h54) p2",
+  "tt": {
+   "ads": 69,
+   "fiches": 6,
+   "creation": "2026-08-21",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    10,
+    24,
+    34,
+    43,
+    40,
+    38,
+    23,
+    49
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1449,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:57:52+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "sunbi-cosmetics.com",
+  "produit": "Stick Rellenador Bio-Colágeno & PDRN",
+  "fiche": "https://sunbi-cosmetics.com/products/stick-rellenador-bio-colageno-pdrn",
+  "prix": 29.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C20 resserrer langue es × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h54) p2",
+  "tt": {
+   "ads": 68,
+   "fiches": 2,
+   "creation": "2026-10-05",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    21,
+    26,
+    46,
+    50,
+    57,
+    68
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1450,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:57:52+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "calcero.myshopify.com",
+  "produit": "Calcero · Removedor de Sarro y Cal",
+  "fiche": "https://calcero.myshopify.com/products/calcero-removedor-de-sarro",
+  "prix": 49970,
+  "devise": "ARS",
+  "niche": "toutes",
+  "passe": "C20 resserrer langue es × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h54) p2",
+  "tt": {
+   "ads": 66,
+   "fiches": 2,
+   "creation": "2026-10-30",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    66,
+    65
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1451,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:57:52+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nyxeliabeauty.com",
+  "produit": "NYXELIA® Cápsulas Anti-Age para una piel más joven y firme.",
+  "fiche": "https://nyxeliabeauty.com/products/nyxelia-capsulas",
+  "prix": 59890,
+  "devise": "ARS",
+  "niche": "toutes",
+  "passe": "C20 resserrer langue es × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 21h54) p2",
+  "tt": {
+   "ads": 66,
+   "fiches": 2,
+   "creation": "2026-08-20",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    6,
+    5,
+    2,
+    4,
+    9,
+    46,
+    55,
+    62,
+    112,
+    58
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1452,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:57:52+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]

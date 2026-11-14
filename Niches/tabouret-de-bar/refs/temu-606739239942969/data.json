@@ -1,0 +1,161 @@
+{
+ "url": "https://www.temu.com/fr/ensemble-de-2-tabourets-de-bar-vintage-assise-en-bois---avec-cadre-en-acier-chaises-hautes---de-style--pour-pub-%C3%A0-domicile-et-salle-%C3%A0-manger-g-606739239942969.html",
+ "goodsId": 606739239942969,
+ "name": "Ensemble de 2 tabourets de bar vintage, assise en bois rénové massif avec cadre en acier, chaises hautes sans dossier de style industriel pour pub à domicile et salle à manger",
+ "price": "121,43€",
+ "sold": 0,
+ "gallery": [
+  "https://img.kwcdn.com/product/open/4a861a75f555413195a0366459698f77-goods.jpeg",
+  "https://img.kwcdn.com/product/open/e68f4b84abce488b962d29f55b093e7c-goods.jpeg",
+  "https://img.kwcdn.com/product/open/4a861a75f555413195a0366459698f77-goods.jpeg",
+  "https://img.kwcdn.com/product/open/625269ba14e2475ba77ee0849fda0818-goods.jpeg",
+  "https://img.kwcdn.com/product/open/553c4d819c964fdfb065643a175324e1-goods.jpeg",
+  "https://img.kwcdn.com/product/open/3241f4a6380449c8b92815ba61f53102-goods.jpeg",
+  "https://img.kwcdn.com/product/open/561c58c4acaa459588b5c0e3bb344f0c-goods.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Bois",
+    "Bois dur"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Industriel"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Espèces d'arbres",
+   "values": [
+    "Bois dur"
+   ],
+   "refPid": 4097,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Type de formation de bois",
+   "values": [
+    "Panneaux de particules de bois massif"
+   ],
+   "refPid": 4098,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Marque",
+   "values": [
+    "VIDAXL"
+   ],
+   "refPid": 1960,
+   "referenceId": 1000002975021
+  },
+  {
+   "key": "Assemblé ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 6495,
+   "referenceId": 0
+  },
+  {
+   "key": "Niveau de ressort à gaz",
+   "values": [
+    "Sans tige de levage de gaz"
+   ],
+   "refPid": 7973,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "58M8469XKK"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "HK"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "img": "https://img.kwcdn.com/product/open/ea5c533212184a62bdaf643ad28f9b11-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/f2c282828ab24dcaa6cbef86bc8a57cb-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/a08777bc308c4bc6be03d8d2ad4d9688-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/b8cbd6aceafe4a85b02a6fd7498ff6aa-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/cec06f8cbfcd4e2e894c9911be9a2be4-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/bf0a552d29224bf0bb6a2552c1bc166c-goods.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:Réf. B9239",
+   "price": "121,43€",
+   "stock": 2
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 6,
+  "boutique_score": 3.7
+ },
+ "reviews": []
+}
