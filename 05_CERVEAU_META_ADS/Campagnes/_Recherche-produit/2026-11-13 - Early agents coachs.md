@@ -820,4 +820,7 @@ Prochaine passe : coach-trendtrack — par le SITE (budget API de Raji presque �
 
 - 14/11 ≈ 20h13 — AE (type, boutiques injoignables, à confirmer) : namestyled.com https://fr.aliexpress.com/item/4000308131285.html · getlemuvia.com https://fr.aliexpress.com/item/1005012708632589.html · heatwell.store https://fr.aliexpress.com/item/1005009638006660.html. **TT C1 p5** → en file.
 
+- 14/11 ≈ 20h18 — **TT C1 p6** : 24 en file ; boutiques C1 (p4-p6) remontées en tête de la file Meta.
+- 14/11 ≈ 20h31 — **Meta** (témoin 613 ✅) — ✅ **usetethr.co** reconfirmé Early (cordon anti-vol rétractable pour téléphone : 310 actives, 317 inactives, 1re 23/09 ; déjà repéré le 09/11) · fiche https://usetethr.co/products/tethr · pubs https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=usetethr.co. luzari.co (collections jade), wellstonebooks.com (livres sous licence) → rejetés ; antalora.com 0.
+
 Prochaine passe : Meta reprend à 16h58 (témoin puis file « coachs » : kurohealth.de, izvorulsanatatii.ro…). TT : C11 niche Électronique, C12 Sports & Plein air, C13 Auto, C14 Beauté, puis Bébé (nicheSubs), puis langues de / es / it / nl, prix du best-seller 30-100, Pépites (weekly-gems) et Top Scaling ; pages 2 de C2, C3, C8 quand les niches seront faites.
