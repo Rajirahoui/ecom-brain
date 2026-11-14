@@ -61413,10 +61413,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T00:43:40+01:00",
   "par": "session principale (TT sans agent)",
-  "note": "nettoyeur vapeur, 103 ads TT au total, 11-14 par semaine depuis le 07/09"
+  "note": "nettoyeur vapeur, 103 ads TT au total, 11-14 par semaine depuis le 07/09",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=vaporios.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "de.dormalia.com",
@@ -61510,9 +61521,23 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T00:43:40+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-29",
+  "meta": {
+   "actives": 9,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-10-30",
+   "liens": "9 vers /products/refrigeratore-per-vino-mai-piu-vino-tiepido (page Ottogradi) ; mot-clé pollué (compteur 97 : red-lynx.com, s-mania.com…)",
+   "note": "trop jeune (plus ancienne du 30/10) et trop petit (9 actives)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=8gradi.shop",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "vilone.fi",
@@ -61543,10 +61568,24 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T00:43:40+01:00",
   "par": "session principale (TT sans agent)",
-  "note": "filtre à éthylène pour frigo, 92 ads TT au total, courbe régulière depuis le 31/08"
+  "note": "filtre à éthylène pour frigo, 92 ads TT au total, courbe régulière depuis le 31/08",
+  "revoir_le": "2026-12-05",
+  "meta": {
+   "actives": 3,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": false,
+   "plus_ancienne_pub": "2026-11-05",
+   "liens": "3 vers la page Facebook de Vilone (pas la fiche)",
+   "note": "trop jeune (05/11) et trop petit (3 actives)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=vilone.fi",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "cleariva.es",
@@ -61600,9 +61639,20 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T00:43:40+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=domusultra.myshopify.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "tivorashop.es",
@@ -61659,10 +61709,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T00:43:40+01:00",
   "par": "session principale (TT sans agent)",
-  "note": "filtre de fontaine, 84 ads TT au total depuis le 07/09"
+  "note": "filtre de fontaine, 84 ads TT au total depuis le 07/09",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=derimela.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "restauramikit.com",
@@ -61879,10 +61940,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T00:48:34+01:00",
   "par": "session principale (TT sans agent)",
-  "note": "couverture en mousseline, 110 ads TT au total, 14-18 par semaine depuis le 07/09"
+  "note": "couverture en mousseline, 110 ads TT au total, 14-18 par semaine depuis le 07/09",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=nordicfleece.se",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "lumenova.es",
@@ -61999,9 +62071,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T00:48:34+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "autres_domaines_marque": "restlen.com (page Restlen Norge) : 1 pub du 04/11 vers le même coussin de jambes (ben-kudde)",
+   "note": "0 pub active vers restlen.se",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=restlen.se",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "chainrevive.es",
@@ -62060,10 +62144,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T00:48:34+01:00",
   "par": "session principale (TT sans agent)",
-  "note": "masque de sommeil 3D, FR, 60 ads TT au total (pic 24)"
+  "note": "masque de sommeil 3D, FR, 60 ads TT au total (pic 24)",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=kozarest.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "stor-via.com",
@@ -66329,10 +66424,26 @@
    ]
   },
   "priorite": "haute",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T03:13:22+01:00",
   "par": "session principale (TT sans agent)",
-  "note": "120 ads TT, saut 17 → 108 la semaine du 09/11 ; best-seller TT illisible (garantie) : nature à préciser"
+  "note": "120 ads TT, saut 17 → 108 la semaine du 09/11 ; best-seller TT illisible (garantie) : nature à préciser",
+  "revoir_le": "2026-12-12",
+  "produit_pubs": "advertoriaux « sciatica-mineral » (16) et « knee-mineral » (9), signés de pages « Dr. Fabian Liebscher », « Susan Rhodes », « Alex Stein » : produit de santé (minéral contre la sciatique et le genou), probablement hors règles",
+  "meta": {
+   "actives": 56,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "inactives": null,
+   "liens_ok": false,
+   "plus_ancienne_pub": "2026-11-12",
+   "liens": "25 lues sur 56 : 16 vers /pages/sciatica-mineral, 9 vers /pages/knee-mineral (advertoriaux), toutes du 12/11",
+   "note": "trop jeune (toutes du 12/11) et 56 actives ; nature santé à trancher par Raji (probablement hors règles)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=losaria.de",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "orvlinco.com",
@@ -66609,5 +66720,30 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T03:23:28+01:00",
   "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "monbloco.com",
+  "produit": "Le Bloco — le mini-mur d'escalade qui tient dans la main",
+  "fiche": "https://monbloco.com/products/le-bloco",
+  "prix": 49.9,
+  "devise": "EUR",
+  "niche": "sans niche",
+  "passe": "site : langue fr, ≥ 30 ads (créées depuis le 15/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 36,
+   "fiches": 1,
+   "creation": "2026-10-23",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    16,
+    30
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T03:28:24+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "mini-mur d'escalade qui tient dans la main, FR : 36 ads TT, 16 → 30 depuis le 02/11 (boutique du 23/10) ; même produit que gripbloc.pl et gripnex-de.com"
  }
 ]
