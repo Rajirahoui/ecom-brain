@@ -27503,9 +27503,21 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T14:19:56+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 0,
+   "lues": 0,
+   "plus_ancienne": null,
+   "plus_1_mois": null,
+   "plus_3_mois": null,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T13:45+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=cozinido.com"
+  },
+  "revoir_le": "2026-11-21"
  },
  {
   "domaine": "sunho.pet",
@@ -41215,10 +41227,22 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T21:59:12+01:00",
   "par": "coach-trendtrack",
-  "note": "fiche lue sur la boutique (products.json) le 13/11"
+  "note": "fiche lue sur la boutique (products.json) le 13/11",
+  "meta": {
+   "actives": 3,
+   "lues": 3,
+   "plus_ancienne": "2026-11-11",
+   "plus_1_mois": 0,
+   "plus_3_mois": null,
+   "liens": "3× fiche coussin grossesse",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T13:45+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=dareeliterie.online"
+  },
+  "revoir_le": "2026-12-11"
  },
  {
   "domaine": "snuggity.com",
@@ -41277,9 +41301,21 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T21:59:12+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 3,
+   "lues": 3,
+   "plus_ancienne": "2026-11-03",
+   "plus_1_mois": 0,
+   "plus_3_mois": null,
+   "liens": "3× fiche seggiolino baby",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T13:45+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=gxwfj3-nb.myshopify.com"
+  },
+  "revoir_le": "2026-12-03"
  },
  {
   "domaine": "gipfelzwaergli.ch",
@@ -41408,9 +41444,22 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T21:59:12+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "meta": {
+   "actives": 35,
+   "lues": 32,
+   "plus_ancienne": "2026-11-10",
+   "plus_1_mois": 0,
+   "plus_3_mois": null,
+   "liens": "28× fiche culotte d apprentissage | 4× advertorial pédiatre",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T13:45+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=brightkidco.de"
+  },
+  "revoir_le": "2026-12-10",
+  "note_meta": "35 actives, toutes depuis le 10/11 : trop jeune"
  },
  {
   "domaine": "segurmum.com",
@@ -57730,9 +57779,21 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:49:38+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 7,
+   "lues": 7,
+   "plus_ancienne": "2026-11-10",
+   "plus_1_mois": 0,
+   "plus_3_mois": null,
+   "liens": "7× fiche laser bike light",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T13:45+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=getelvaraworks.com"
+  },
+  "revoir_le": "2026-12-10"
  },
  {
   "domaine": "adventi.eu",
