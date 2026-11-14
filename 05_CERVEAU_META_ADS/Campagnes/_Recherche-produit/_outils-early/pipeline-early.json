@@ -64199,5 +64199,31 @@
   "ajoute_le": "2026-11-14T01:43:18+01:00",
   "par": "session principale (TT sans agent)",
   "note": "pas de fiche dans TT, 87 ads TT au total : nature à préciser"
+ },
+ {
+  "domaine": "detergentuldecraciun.ro",
+  "produit": "Pachetul de Crăciun: 10 L detergent gel + 5 lavete magice cadou",
+  "fiche": "https://detergentuldecraciun.ro/products/pachetul-duo-de-craciun",
+  "prix": 139,
+  "devise": "RON",
+  "niche": "sans niche",
+  "passe": "site : SANS niche 0-9 ads (tri spend, page 2)",
+  "tt": {
+   "ads": 2,
+   "fiches": 2,
+   "creation": "2026-09-18",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    1,
+    0,
+    2,
+    4
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:48:21+01:00",
+  "par": "session principale (TT sans agent)"
  }
 ]
