@@ -62979,10 +62979,35 @@
    ]
   },
   "priorite": "haute",
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T01:13:30+01:00",
   "par": "session principale (TT sans agent)",
-  "note": "imprimante portable (2 299 SEK) : 193 ads TT au total, 20-29 par semaine depuis le 14/09, courbe régulière ; même famille que getprynto.com (imprimante depuis le téléphone)"
+  "note": "imprimante portable (2 299 SEK) : 193 ads TT au total, 20-29 par semaine depuis le 14/09, courbe régulière ; même famille que getprynto.com (imprimante depuis le téléphone)",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "inactives": null,
+   "liens_ok": null,
+   "liens": "expression exacte « calvi.se » : 0 active ; « Calvi Teknikhandel » (marque de la fiche) : 0 ; le mot-clé simple « calvi.se » est pollué (compteur 261, 75 lues, 0 vers le domaine : Calvi = ville et nom de famille)",
+   "plus_ancien_vendeur": "même imprimante portable bluetooth sans encre (thermique) : shoptrivana.com depuis le 31/01/2026 (14 actives sur « inkless printer »), en Suède depuis le 09/07 (Trivana Europe : 24 actives sur « bläckfri skrivare », 43 sur « bärbar skrivare » avec la page Europe Tech Daily), hetetop.com (04/03), kulest.ng (18/06), myprintbuddy.se (15/10), Temu ; « inkless printer » : compteur 1 270, 35 lues de plus de 3 mois",
+   "autres_domaines_marque": "aucun (« Calvi Teknikhandel » : 0 pub)",
+   "note": "0 pub active ; produit en pub depuis janvier ailleurs",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=calvi.se",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "raison": "PAS Early : 0 pub active sur Meta (domaine et marque) et la même imprimante portable sans encre est en pub depuis le 31/01 (shoptrivana.com), en Suède depuis le 09/07 ; en France, doulia-store.com, eclire.com et copensunny.com depuis fin août-septembre",
+  "france": {
+   "verdict": "⚠️ en course (plusieurs directs depuis fin août-septembre ; fiches à ouvrir pour confirmer)",
+   "expressions": [
+    "imprimante portable (FR)",
+    "imprimante thermique (FR)",
+    "imprimante sans encre (FR)"
+   ],
+   "concurrents": "« imprimante thermique » : compteur 65 — doulia-store.com (page Cital) 22 actives vers « imprimante thermique portable A4 sans encre » depuis le 29/09 ; eclire.com (Eclire France) 7 vers /products/skrivare-3 depuis le 26/09 ; copensunny.com 6 vers une imprimante thermique bluetooth portable D810 depuis le 26/08 ; « imprimante portable » : compteur 77 — teddyprintpocket.fr 32 depuis le 09/04/2025 (mini imprimante de poche, autre format) ; « imprimante sans encre » : compteur 166 — Brother France 20 (marque), bbchoupette.com 4 (21/10), mangree.com 2 (05/11)"
+  }
  },
  {
   "domaine": "freshgo-2077.myshopify.com",
