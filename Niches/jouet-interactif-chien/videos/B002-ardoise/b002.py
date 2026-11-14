@@ -156,7 +156,10 @@ P_FIN = (
     "added text, no added logo, no watermark.")
 P_REF_ENFANT = (
     " The second image is a close crop of the new boy's head: use it ONLY for his face, eyes, eyebrows, skin tone and haircut (same "
-    "very dark brown colour, same length, same fringe), so that he is exactly the same child. Never copy its head angle, gaze, "
+    "very dark brown colour, same length, same fringe), so that he is exactly the same child. MANDATORY: his hair is VERY DARK "
+    "BROWN, ALMOST BLACK, exactly as dark as in the second image, on the whole head, even in bright light: never blond, never "
+    "golden, never light brown, never chestnut; his face is the face of the second image (round face, full cheeks, small button "
+    "nose, thick straight dark eyebrows), never the original boy's face. Never copy its head angle, gaze, "
     "expression, framing, light or background, and never copy anything below his chin: the first image decides all of that.")
 # Consignes propres à un plan (s'ajoutent avant P_FIN) : elles disent ce qu'il y a sous la pastille, pour que toutes les clés
 # d'un même plan reconstruisent LA MÊME chose (sinon Grok fait clignoter le trait inventé, leçon B001).

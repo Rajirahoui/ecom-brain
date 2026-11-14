@@ -50,7 +50,7 @@ THE STOOL MUST BE EXACTLY THE ONE OF THE ATTACHED SUPPLIER PHOTOS — copy its s
 ```text
 Génère une image : slide 3 du carrousel, infographie « hauteur ».
 - scène : la MÊME cuisine que la troisième image jointe : îlot blanc avec un épais plan en chêne clair, façades blanches laquées, crédence anthracite, parquet chêne clair à bâtons rompus, suspensions noires, voilages blancs fermés. Le plan de l'îlot est presque vide.
-- UN seul de nos tabourets, de PROFIL STRICT, contre l'îlot, l'assise à environ 25 à 30 cm sous le plan. Une fine double flèche verticale noire le long d'un pied, du sol jusqu'au dessus de l'assise, montre la hauteur d'assise. PROPORTIONS OBLIGATOIRES : le dessus du plan de l'îlot est NETTEMENT plus haut que l'assise, de 25 à 30 cm.
+- UN seul de nos tabourets, de PROFIL STRICT, contre l'îlot, l'assise à environ 25 à 30 cm sous le plan. Une fine double flèche verticale noire le long d'un pied, du sol jusqu'au dessus de l'assise, montre la hauteur d'assise. PROPORTIONS OBLIGATOIRES : le dessus du plan de l'îlot est NETTEMENT plus haut que l'assise, de 25 à 30 cm. REPÈRE VISUEL : le dessus du plan de l'îlot arrive À LA HAUTEUR DU HAUT DU DOSSIER EN PÉTALES (97 cm), jamais au niveau de l'assise ; l'assise est nettement SOUS le plan.
 - texte, exactement, en haut à gauche, sur une zone claire, deux lignes :
 « Assise à 70,5 cm
 pour un plan de 95 à 100 cm »

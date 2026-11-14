@@ -101,6 +101,7 @@ Reprends EXACTEMENT la troisième image jointe : même cuisine, même ANGLE de t
     p["03"] = f"""Génère une image : slide 3 du carrousel, infographie « hauteur ».
 - scène : {CUISINE} Le plan de l'îlot est presque vide.
 - UN seul de nos tabourets, de PROFIL STRICT, contre l'îlot, l'assise à environ 25 à 30 cm sous le plan. {c['fleche_hauteur']}
+- CONTRÔLE DES PROPORTIONS (14/11 : trois slides ratées sur ce point) : l'écart vertical entre le dessus de l'assise et le dessus du plan vaut environ 40 % de la hauteur d'assise (assise 65 cm → plan à 92 cm). Le plan n'est JAMAIS au niveau de l'assise ni juste au-dessus : on voit nettement le haut du tabouret passer SOUS le plan.
 - texte, exactement, en haut à gauche, sur une zone claire, deux lignes :
 « {c['hauteur'][0]}
 {c['hauteur'][1]} »
