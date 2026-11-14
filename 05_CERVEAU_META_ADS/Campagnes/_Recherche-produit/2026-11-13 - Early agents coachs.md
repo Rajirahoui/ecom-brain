@@ -644,4 +644,8 @@ Prochaine passe : coach-trendtrack — par le SITE (budget API de Raji presque �
 
 - 14/11 ≈ 07h21 — TrendTrack (session principale, 1 recherche) — **nouveautés créées depuis le 12/11, ≥ 5 ads, ≤ 10 fiches** — 2 boutiques, 1 jamais vue (complément : écarté). TT n'a toujours pas indexé de nouvelles boutiques ; prochaine vérification vers 07h50.
 
+- 14/11 ≈ 07h56 — coach-meta — **16e heure, lot 1** (9 pages) : témoin OK (610 pubs, 60 lues). Basse Pet Supplies — **dospet.es**, **petmommy.shop**, **pawvela.shop**, **meowsh.com**, **sudspaw.com**, **glowshoparg.com**, **aquamiaou.shop** — 0 pub active ; **whisko.de** — 0 pub active réelle (compteur 5 = d'autres sites) → les 8 **à surveiller**, 2026-11-21.
+
+- 14/11 ≈ 08h01 — coach-meta — **16e heure, lot 2** (9 pages) : **cendalo.shop** — 3 actives du 12/11 vers un cache-oreilles apaisant pour chien (pas la brosse à vapeur) → **à surveiller**, 2026-12-12. **wellfitpaws.co.uk**, **poedelnat.nl**, **dogidoggy.com**, **jzw1kg-r0.myshopify.com**, **nestlepup.com**, **snowhavens.shop**, **northpawsupply.com**, **pativiatr.com.tr** — 0 pub active → 2026-11-21.
+
 Prochaine passe : TrendTrack (session principale) — **tous les axes sont lus** ; TT n'a presque pas indexé de nouvelles boutiques depuis hier. Jusqu'à ce qu'il en indexe : **1 recherche toutes les 30 min** (au lieu de 5), « nouveautés » SANS niche, créées depuis le 12/11, ≥ 5 ads, ≤ 10 fiches, tri `newest` ; dès qu'elles reviennent, reprendre la méthode 013 niche par niche sur ces nouvelles boutiques. Coach Meta : 15e heure lancée à 06h43 jusqu'à ≈ 09h00 (basse Pet Supplies à partir de paworaliving.com).
