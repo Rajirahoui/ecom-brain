@@ -35556,7 +35556,7 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
   "par": "coach-trendtrack",
-  "rang": 381
+  "rang": -26000
  },
  {
   "domaine": "zobel-products.de",
@@ -83049,7 +83049,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 239,
+  "rang": -26000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:07:21+01:00",
   "par": "session principale (TT sans agent)"
@@ -83130,7 +83130,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 242,
+  "rang": -26000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:07:21+01:00",
   "par": "session principale (TT sans agent)"
@@ -83189,7 +83189,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 244,
+  "rang": -26000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:07:21+01:00",
   "par": "session principale (TT sans agent)"
@@ -83898,9 +83898,21 @@
   },
   "priorite": "coachs",
   "rang": -30000,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T16:26:33+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 282,
+   "lues": 100,
+   "plus_ancienne": "2026-10-16",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T00:16+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=pohodlnyobchod.com"
+  },
+  "note_meta": "généraliste (anti-tabac, dragon blood…)"
  },
  {
   "domaine": "happyoway.com",
@@ -84685,7 +84697,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 293,
+  "rang": -26000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:34:13+01:00",
   "par": "session principale (TT sans agent)"
@@ -84715,7 +84727,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 294,
+  "rang": -26000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:34:13+01:00",
   "par": "session principale (TT sans agent)"
@@ -84780,7 +84792,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 296,
+  "rang": -26000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:34:13+01:00",
   "par": "session principale (TT sans agent)"
@@ -84942,7 +84954,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 302,
+  "rang": -26000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:34:13+01:00",
   "par": "session principale (TT sans agent)"
@@ -85574,7 +85586,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 326,
+  "rang": -26000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:37:53+01:00",
   "par": "session principale (TT sans agent)"
@@ -87263,7 +87275,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 391,
+  "rang": -26000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:49:08+01:00",
   "par": "session principale (TT sans agent)"
@@ -87493,7 +87505,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 399,
+  "rang": -26000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:49:08+01:00",
   "par": "session principale (TT sans agent)"
@@ -88179,7 +88191,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 430,
+  "rang": -26000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:08:37+01:00",
   "par": "session principale (TT sans agent)"
@@ -88212,7 +88224,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 431,
+  "rang": -26000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:08:37+01:00",
   "par": "session principale (TT sans agent)"
@@ -89336,7 +89348,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 475,
+  "rang": -26000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:12:56+01:00",
   "par": "session principale (TT sans agent)"
@@ -89362,7 +89374,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 476,
+  "rang": -26000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:12:56+01:00",
   "par": "session principale (TT sans agent)"
@@ -89393,7 +89405,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 477,
+  "rang": -26000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:12:56+01:00",
   "par": "session principale (TT sans agent)"
@@ -89425,7 +89437,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 478,
+  "rang": -26000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:12:56+01:00",
   "par": "session principale (TT sans agent)"
@@ -89479,7 +89491,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 480,
+  "rang": -26000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:12:56+01:00",
   "par": "session principale (TT sans agent)"
@@ -89794,7 +89806,7 @@
  },
  {
   "domaine": "cellarabeauty.pl",
-  "produit": "Serum Ujędrniające z EGF i NAD+",
+  "produit": "Sérum raffermissant EGF + NAD+ (Cellara)",
   "fiche": "https://cellarabeauty.pl/products/serum-egf-nad",
   "prix": 149.99,
   "devise": "PLN",
@@ -89817,9 +89829,22 @@
   },
   "priorite": "coachs",
   "rang": -30000,
-  "statut": "a-valider",
+  "statut": "valide",
   "ajoute_le": "2026-11-14T17:19:47+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 257,
+   "lues": 107,
+   "plus_ancienne": "2026-10-12",
+   "plus_1_mois": 16,
+   "plus_3_mois": 0,
+   "liens": "101× serum-egf-nad",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T00:17+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=cellarabeauty.pl"
+  },
+  "note_meta": "✅ VALIDÉ 15/11 00h18 (boutique) : 257 actives, 302 inactives (≤ 3×), 1re pub 06/10, 16/107 de plus d un mois, vers la fiche. Sérum raffermissant EGF + NAD+ (PL).",
+  "valide_le": "2026-11-15"
  },
  {
   "domaine": "shopkurva.com",
@@ -89847,9 +89872,22 @@
   },
   "priorite": "coachs",
   "rang": -30000,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T17:19:47+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 287,
+   "lues": 120,
+   "plus_ancienne": "2026-10-30",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T00:16+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=shopkurva.com"
+  },
+  "revoir_le": "2026-11-30",
+  "note_meta": "set de sommeil de voyage 3 en 1 (même famille que qlayon.com, validé), depuis le 30/10"
  },
  {
   "domaine": "cherishpop.com",
@@ -90415,7 +90453,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 512,
+  "rang": -26000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:31:27+01:00",
   "par": "session principale (TT sans agent)"
@@ -90471,7 +90509,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 514,
+  "rang": -26000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:31:27+01:00",
   "par": "session principale (TT sans agent)"
@@ -90580,7 +90618,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 518,
+  "rang": -26000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:35:49+01:00",
   "par": "session principale (TT sans agent)"
@@ -91299,7 +91337,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 544,
+  "rang": -26000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:41:31+01:00",
   "par": "session principale (TT sans agent)"
@@ -91968,9 +92006,22 @@
   },
   "priorite": "coachs",
   "rang": -30000,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T17:46:15+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 263,
+   "lues": 93,
+   "plus_ancienne": "2026-10-18",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T00:16+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=trysilens.com"
+  },
+  "revoir_le": "2026-11-18",
+  "note_meta": "appareil anti-apnée / ronflement (santé, advertorial « docteur »), depuis le 18/10"
  },
  {
   "domaine": "suplenatur.com",
@@ -92397,7 +92448,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 583,
+  "rang": -26000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:46:15+01:00",
   "par": "session principale (TT sans agent)"
@@ -92428,7 +92479,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 584,
+  "rang": -26000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:46:15+01:00",
   "par": "session principale (TT sans agent)"
@@ -92456,7 +92507,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 585,
+  "rang": -26000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:46:15+01:00",
   "par": "session principale (TT sans agent)"
@@ -92490,7 +92541,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 586,
+  "rang": -26000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:46:15+01:00",
   "par": "session principale (TT sans agent)"
@@ -92524,7 +92575,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 587,
+  "rang": -26000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:46:15+01:00",
   "par": "session principale (TT sans agent)"
@@ -92972,7 +93023,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 602,
+  "rang": -26000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:52:40+01:00",
   "par": "session principale (TT sans agent)"
@@ -93872,7 +93923,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 634,
+  "rang": -26000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:59:30+01:00",
   "par": "session principale (TT sans agent)"
@@ -94053,9 +94104,11 @@
   },
   "priorite": "coachs",
   "rang": -30000,
-  "statut": "a-valider",
+  "statut": "valide",
   "ajoute_le": "2026-11-14T18:22:24+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "note_meta": "sous-domaine DK de lindraco.com (validé) — même boutique",
+  "valide_le": "2026-11-15"
  },
  {
   "domaine": "lv1nutrition.com",
@@ -94087,9 +94140,21 @@
   },
   "priorite": "coachs",
   "rang": -30000,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T18:22:24+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 352,
+   "lues": 108,
+   "plus_ancienne": "2026-07-30",
+   "plus_1_mois": 11,
+   "plus_3_mois": 4,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T00:16+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=lv1nutrition.com"
+  },
+  "note_meta": "4 pubs de plus de 3 mois + complément fascia (santé)"
  },
  {
   "domaine": "getnutrivelle.com",
@@ -133051,6 +133116,36 @@
   "rang": -27000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T00:11:14+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "blutdruckjournal.com",
+  "produit": "Kuro Fermentierter Knoblauch-Extrakt",
+  "fiche": "https://blutdruckjournal.com/products/kuro-fermentierter-knoblauch-extrakt",
+  "prix": 34.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h16) p7",
+  "tt": {
+   "ads": 125,
+   "fiches": 7,
+   "creation": "2026-09-15",
+   "w1": "2026-09-28",
+   "visites": 6621,
+   "courbe": [
+    20,
+    45,
+    44,
+    37,
+    67,
+    130,
+    133
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -26000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:16:53+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]

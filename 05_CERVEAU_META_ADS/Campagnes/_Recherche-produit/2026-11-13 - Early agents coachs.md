@@ -935,4 +935,6 @@ Prochaine passe : coach-trendtrack — par le SITE (budget API de Raji presque �
 
 - 15/11 ≈ 00h11 — **Meta** — us.valkental.com (veste chauffante 3 en 1, 540 actives depuis le 09/11), trybearly.com (gummies protéinés, 06/11), shopheldhere.com (cartes somatiques, 28/10) → à surveiller ; perthboutique.shop, mycorearmour.com (accueil) → rejetés. **TT C38 p6** : 21 en tête de file.
 
+- 15/11 ≈ 00h18 — ✅ **VALIDÉ (boutique) : cellarabeauty.pl** — sérum raffermissant EGF + NAD+ (PL : 257 actives, 302 inactives, 1re 06/10, 16/107 de plus d'un mois) · fiche https://cellarabeauty.pl/products/serum-egf-nad · pubs https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=cellarabeauty.pl. shopkurva.com (set sommeil voyage, même famille que qlayon, 30/10), trysilens.com (anti-apnée) → à surveiller ; pohodlnyobchod.com, lv1nutrition.com → rejetés ; dk.lindraco.com = lindraco (validé). **TT C38 p7** : 30 en tête de file.
+
 Prochaine passe : Meta reprend à 16h58 (témoin puis file « coachs » : kurohealth.de, izvorulsanatatii.ro…). TT : C11 niche Électronique, C12 Sports & Plein air, C13 Auto, C14 Beauté, puis Bébé (nicheSubs), puis langues de / es / it / nl, prix du best-seller 30-100, Pépites (weekly-gems) et Top Scaling ; pages 2 de C2, C3, C8 quand les niches seront faites.
