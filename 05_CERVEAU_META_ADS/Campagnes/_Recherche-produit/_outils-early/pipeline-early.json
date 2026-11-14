@@ -50147,9 +50147,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:09:35+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=shopninnoli.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-21"
  },
  {
   "domaine": "blocpixel.ca",
@@ -50246,9 +50258,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:14:38+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=truvola.store",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-21"
  },
  {
   "domaine": "mikronauta.com",
@@ -50297,9 +50321,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:14:38+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=minikasifbebek.com.tr",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-21"
  },
  {
   "domaine": "buypipkin.com",
@@ -50348,9 +50384,23 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-13T23:14:38+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 3,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": false,
+   "plus_ancienne_pub": "2026-10-29",
+   "liens": "3× squishystudios.myshopify.com/ (accueil, page SquishStudios)",
+   "note": "liens vers l'accueil, trop petit",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=squishystudios.myshopify.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "raison": "liens vers l'accueil (3 actives depuis le 29/10)"
  },
  {
   "domaine": "zaingadjets.myshopify.com",
@@ -50454,9 +50504,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:14:38+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=crealoarg.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-21"
  },
  {
   "domaine": "csj7qw-n8.myshopify.com",
@@ -50610,9 +50672,23 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:14:38+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 15,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-10",
+   "liens": "15× shopdiscoverygrove.com/products/miniscope (page DiscoveryGrove)",
+   "note": "vers la fiche, trop petit, trop jeune (toutes du 10/11)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=shopdiscoverygrove.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-10"
  },
  {
   "domaine": "neotag.pl",
@@ -50636,9 +50712,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:14:38+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=neotag.pl",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-21"
  },
  {
   "domaine": "atelio.se",
@@ -50661,9 +50749,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:14:38+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub vers atelio.se ; le mot-clé ne montre que 16 pubs d'autres annonceurs (Atelier Freire, Sapori di Norcia, atelioguides.com…)",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=atelio.se",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-21"
  },
  {
   "domaine": "glowstrikerpro.com",
@@ -50867,9 +50967,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:14:38+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=sleuthury.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-21"
  },
  {
   "domaine": "squishmonster.shop",
@@ -63176,6 +63288,241 @@
   "priorite": "basse",
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T01:13:30+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "arbejdskomfort.dk",
+  "produit": "Gelkuddar, kompatibel med Peltor hörselkåpor",
+  "fiche": "https://arbejdskomfort.dk/products/gelkuddar-till-horselkapor",
+  "prix": 375,
+  "devise": "SEK",
+  "niche": "Electronics & Tech",
+  "passe": "site : Electronics & Tech 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 2)",
+  "tt": {
+   "ads": 8,
+   "fiches": 4,
+   "creation": "2026-11-02",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    8,
+    8
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:18:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "montaireco.com",
+  "produit": "Montaire Wireless Art Tracing Projector",
+  "fiche": "https://montaireco.com/products/montaire-wireless-art-tracing-projector",
+  "prix": 89.99,
+  "devise": "USD",
+  "niche": "Electronics & Tech",
+  "passe": "site : Electronics & Tech 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 2)",
+  "tt": {
+   "ads": 0,
+   "fiches": 4,
+   "creation": "2026-09-04",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    13,
+    43,
+    81,
+    235,
+    290,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:18:26+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "projecteur de calque sans fil : 430 ads TT au total, montée 13 → 290 en septembre puis chute à 0 (compte coupé ?) ; même produit qu'atelisse.co"
+ },
+ {
+  "domaine": "contraentrega.tech",
+  "produit": "Smartwatch X10 Pro Max",
+  "fiche": "https://contraentrega.tech/products/smartwatch-x10-pro-max-estilo-premium-con-funciones-inteligentes",
+  "prix": 34.99,
+  "devise": "EUR",
+  "niche": "Electronics & Tech",
+  "passe": "site : Electronics & Tech 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 2)",
+  "tt": {
+   "ads": 0,
+   "fiches": 4,
+   "creation": "2026-09-14",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    4,
+    15,
+    10,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:18:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "purehogar.store",
+  "produit": "Aspiradora Antiácaros UV Portátil",
+  "fiche": "https://purehogar.store/products/aspiradora-antiacaros-uv-portatil",
+  "prix": 25.99,
+  "devise": "EUR",
+  "niche": "Electronics & Tech",
+  "passe": "site : Electronics & Tech 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 2)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-21",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    3,
+    8,
+    11,
+    6,
+    2,
+    2,
+    1,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:18:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "neovisionai.es",
+  "produit": "NeoVision AI — Smart Glasses with Bluetooth Audio",
+  "fiche": "https://neovisionai.es/products/neovision-ai",
+  "prix": 29.99,
+  "devise": "EUR",
+  "niche": "Electronics & Tech",
+  "passe": "site : Electronics & Tech 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 2)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-03",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    9,
+    0,
+    0,
+    4,
+    7,
+    7,
+    2,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:18:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tarexomarket.com",
+  "produit": "TAREXO Kabeleinziehhilfe 30 m, Glasfaser-Einziehband mit 17-teiligem Zubehör",
+  "fiche": "https://tarexomarket.com/products/tarexo-kabeleinziehhilfe-30m",
+  "prix": 59.9,
+  "devise": "EUR",
+  "niche": "Electronics & Tech",
+  "passe": "site : Electronics & Tech 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 2)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-23",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    4,
+    5,
+    4,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:18:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "veerearplugs.se",
+  "produit": "VEER - Live",
+  "fiche": "https://veerearplugs.se/products/veer-live",
+  "prix": 349,
+  "devise": "SEK",
+  "niche": "Electronics & Tech",
+  "passe": "site : Electronics & Tech 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 2)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-08-18",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    9,
+    5,
+    2,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:18:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "spokbutiken.myshopify.com",
+  "produit": "Uppblåsbart Halloween-spöke med LED – 1,8 m",
+  "fiche": "https://spokbutiken.myshopify.com/products/uppblasbart-halloween-spoke",
+  "prix": 699,
+  "devise": "SEK",
+  "niche": "Electronics & Tech",
+  "passe": "site : Electronics & Tech 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 2)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-10-02",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:18:26+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
