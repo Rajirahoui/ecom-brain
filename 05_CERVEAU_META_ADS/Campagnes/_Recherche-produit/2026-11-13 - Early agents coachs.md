@@ -923,4 +923,6 @@ Prochaine passe : coach-trendtrack — par le SITE (budget API de Raji presque �
 
 - 14/11 ≈ 23h28 — AE : oparra.pl https://fr.aliexpress.com/item/1005013436960585.html · chillbelt https://fr.aliexpress.com/item/1005006967441555.html · tryblooe https://fr.aliexpress.com/item/1005008716367096.html (proche) · nordicbambu https://fr.aliexpress.com/item/1005011862022497.html. Meta : 5 boutiques récentes → à surveiller (cloudninehair.es, tryrelina.com, venalyn.com, getperimar.com, kr1cud-u0).
 
+- 14/11 ≈ 23h31 — **TT C38** (créées 16/08 → 10/10 × ≥ 30 ads) = 1 527 boutiques ; p1 déjà entièrement lue (7 validés, 21 rejetés, 11 à surveiller, 9 santé) → la méthode couvre le haut du panier. **Meta** — fithup.com.tr (legging compression lipœdème/varices TR, 121 actives, 1re 02/10) → reste inactives (⚠️ angle santé) ; sondalsprey.com (spray anti-tabac, Early) → santé à trancher ; quitelab.de → à surveiller ; nookandvale, opalruth → rejetés. Heure Meta pleine, pause jusqu'à ≈ 23h59.
+
 Prochaine passe : Meta reprend à 16h58 (témoin puis file « coachs » : kurohealth.de, izvorulsanatatii.ro…). TT : C11 niche Électronique, C12 Sports & Plein air, C13 Auto, C14 Beauté, puis Bébé (nicheSubs), puis langues de / es / it / nl, prix du best-seller 30-100, Pépites (weekly-gems) et Top Scaling ; pages 2 de C2, C3, C8 quand les niches seront faites.
