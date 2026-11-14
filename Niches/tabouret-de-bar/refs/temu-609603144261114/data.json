@@ -127,6 +127,51 @@
    "stock": 0
   }
  ],
- "review": {},
- "reviews": []
+ "review": {
+  "num": 4,
+  "score": 4.8,
+  "boutique_num": 4467,
+  "boutique_score": 4.7
+ },
+ "reviews": [
+  {
+   "score": 4,
+   "texte": "sehr gut",
+   "nom": "Susy Mohr",
+   "date": "le 25 oct. 2026",
+   "variante": "Gris",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/21674a0924/d18ee494-5207-4681-8103-2794ed2f2217.jpeg",
+    "https://rewimg-eu.kwcdn.com/review-image/21674a0924/f75e53bc-0184-4efe-859f-70515d1a694a.jpeg"
+   ],
+   "goodsId": "609661126292434"
+  },
+  {
+   "score": 5,
+   "texte": "",
+   "nom": "Eric Michalon",
+   "date": "le 9 nov. 2026",
+   "variante": "Gris",
+   "photos": [],
+   "goodsId": "609603144261114"
+  },
+  {
+   "score": 5,
+   "texte": "",
+   "nom": "Anisa",
+   "date": "le 5 nov. 2026",
+   "variante": "Gris",
+   "photos": [],
+   "goodsId": "609661126292434"
+  },
+  {
+   "score": 5,
+   "texte": "",
+   "nom": "me***io",
+   "date": "le 29 oct. 2026",
+   "variante": "Beige",
+   "photos": [],
+   "goodsId": "609328266360180"
+  }
+ ]
 }
