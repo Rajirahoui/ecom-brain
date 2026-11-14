@@ -78412,13 +78412,25 @@
   },
   "priorite": "coachs",
   "rang": 126,
-  "statut": "a-valider",
+  "statut": "a-trancher-raji",
   "ajoute_le": "2026-11-14T15:52:06+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 496,
+   "lues": 73,
+   "plus_ancienne": "2026-10-14",
+   "plus_1_mois": 18,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T19:55+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=try-groomi.com"
+  },
+  "note_meta": "ail vieilli + gummies magnésium (compléments, IL) : boutique Early (496 actives, 1re 14/10, 18/73 de plus d un mois) → santé à trancher"
  },
  {
   "domaine": "biopetsco.com",
-  "produit": "Fuente de 2,2 L + 2 juegos de filtros",
+  "produit": "Fontaine à eau inox pour chat 2,2 L + filtres",
   "fiche": "https://biopetsco.com/products/fuente-gatos-acero-inoxidable",
   "prix": 794.95,
   "devise": "USD",
@@ -78441,9 +78453,22 @@
   },
   "priorite": "coachs",
   "rang": 127,
-  "statut": "a-valider",
+  "statut": "valide",
   "ajoute_le": "2026-11-14T15:52:06+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 390,
+   "lues": 55,
+   "plus_ancienne": "2026-10-08",
+   "plus_1_mois": 5,
+   "plus_3_mois": 0,
+   "liens": "55× fuente-gatos-acero-inoxidable",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T19:55+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=biopetsco.com"
+  },
+  "note_meta": "✅ VALIDÉ 14/11 19h55 (boutique) : 390 actives, 23 inactives, 1re pub 08/10, 5/55 de plus d un mois, vers la fiche. Fontaine à eau inox pour chat 2,2 L (ES).",
+  "valide_le": "2026-11-14"
  },
  {
   "domaine": "madamerouge.com.tr",
@@ -78472,13 +78497,25 @@
   },
   "priorite": "coachs",
   "rang": 128,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T15:52:06+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 52,
+   "lues": 52,
+   "plus_ancienne": "2026-10-09",
+   "plus_1_mois": 1,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T19:55+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=madamerouge.com.tr"
+  },
+  "note_meta": "mode, pubs vers des collections"
  },
  {
   "domaine": "miloubo.com",
-  "produit": "Busy Board Montessori en feutre — livre d'activités format voyage",
+  "produit": "Livre d activités Montessori en feutre (busy board)",
   "fiche": "https://miloubo.com/products/busy-board-montessori-feutre",
   "prix": 34.9,
   "devise": "EUR",
@@ -78506,13 +78543,26 @@
   },
   "priorite": "coachs",
   "rang": 129,
-  "statut": "a-valider",
+  "statut": "valide",
   "ajoute_le": "2026-11-14T15:52:06+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 343,
+   "lues": 79,
+   "plus_ancienne": "2026-10-11",
+   "plus_1_mois": 18,
+   "plus_3_mois": 0,
+   "liens": "79× busy-board-montessori-feutre",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T19:55+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=miloubo.com"
+  },
+  "note_meta": "✅ VALIDÉ 14/11 19h55 (boutique) : 343 actives, 484 inactives (≤ 3×), 1re pub 05/09, 18/79 de plus d un mois, vers la fiche. Livre d activités Montessori en feutre (busy board) — boutique FRANÇAISE.",
+  "valide_le": "2026-11-14"
  },
  {
   "domaine": "torqjapan.myshopify.com",
-  "produit": "TORQ™︎ボディーシェイプタンク",
+  "produit": "Débardeur de compression gainant (TORQ)",
   "fiche": "https://torqjapan.myshopify.com/products/torq-compression-shaping-tank",
   "prix": 15000,
   "devise": "JPY",
@@ -78541,9 +78591,22 @@
   },
   "priorite": "coachs",
   "rang": 130,
-  "statut": "a-valider",
+  "statut": "valide",
   "ajoute_le": "2026-11-14T15:52:06+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 276,
+   "lues": 80,
+   "plus_ancienne": "2026-09-06",
+   "plus_1_mois": 63,
+   "plus_3_mois": 0,
+   "liens": "58× torq-compression-shaping-tank | 14× vneck",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T19:55+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=torqjapan.myshopify.com"
+  },
+  "note_meta": "✅ VALIDÉ 14/11 19h55 (boutique) : 276 actives, 0 inactive, 1re pub 06/09, 63/80 de plus d un mois, vers la fiche. Débardeur de compression gainant TORQ (JP).",
+  "valide_le": "2026-11-14"
  },
  {
   "domaine": "lumhus.com",
@@ -105074,6 +105137,539 @@
   "rang": 1030,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:49:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "hyvltravel.com",
+  "produit": "The Carry-On in Black",
+  "fiche": "https://hyvltravel.com/products/21-inch-checked-hardshell-suitcase-black",
+  "prix": 219,
+  "devise": "USD",
+  "niche": "Travel & Luggage",
+  "passe": "C35 resserrer Voyage × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h53)",
+  "tt": {
+   "ads": 14,
+   "fiches": 26,
+   "creation": "2026-09-18",
+   "w1": "2026-10-26",
+   "visites": 1514,
+   "courbe": [
+    2,
+    3,
+    6,
+    13
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1031,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:55:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "healtyshop.co",
+  "produit": "PROMOCION MEDELLIN Y BOGOTA",
+  "fiche": "https://healtyshop.co/products/promocion-medellin-y-bogota",
+  "prix": 60000,
+  "devise": "COP",
+  "niche": "Travel & Luggage",
+  "passe": "C35 resserrer Voyage × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h53)",
+  "tt": {
+   "ads": 14,
+   "fiches": 7,
+   "creation": "2026-09-10",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    1,
+    1,
+    2,
+    5,
+    5,
+    4,
+    3,
+    4,
+    4,
+    8
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1032,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:55:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "sahakitapcanta.com",
+  "produit": "Saha Kitap Çanta",
+  "fiche": "https://sahakitapcanta.com/products/saha-kitap-canta",
+  "prix": 1249.9,
+  "devise": "TRY",
+  "niche": "Travel & Luggage",
+  "passe": "C35 resserrer Voyage × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h53)",
+  "tt": {
+   "ads": 19,
+   "fiches": 1,
+   "creation": "2026-09-01",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    1,
+    0,
+    4,
+    8,
+    5,
+    6,
+    11,
+    14,
+    17
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1033,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:55:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "paryescalauruguay.com",
+  "produit": "Jamu Shirt",
+  "fiche": "https://paryescalauruguay.com/products/jamu-shirt",
+  "prix": 4290,
+  "devise": "UYU",
+  "niche": "Travel & Luggage",
+  "passe": "C35 resserrer Voyage × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h53)",
+  "tt": {
+   "ads": 18,
+   "fiches": 96,
+   "creation": "2026-10-20",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    11,
+    12,
+    15
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1034,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:55:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "maria-silvia.com",
+  "produit": "Blaues Katzen Gequiltete Täschchen",
+  "fiche": "https://maria-silvia.com/products/blaues-katzen-quilt-taschchen",
+  "prix": 29.95,
+  "devise": "CHF",
+  "niche": "Travel & Luggage",
+  "passe": "C35 resserrer Voyage × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h53)",
+  "tt": {
+   "ads": 14,
+   "fiches": 72,
+   "creation": "2026-09-07",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    6,
+    19,
+    11,
+    15
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1035,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:55:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "vakpress.fr",
+  "produit": "Escale 31L — Sac à dos cabine",
+  "fiche": "https://vakpress.fr/products/escale-31l-sac-a-dos-cabine-a-compression-sous-vide",
+  "prix": 119.99,
+  "devise": "EUR",
+  "niche": "Travel & Luggage",
+  "passe": "C35 resserrer Voyage × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h53)",
+  "tt": {
+   "ads": 18,
+   "fiches": 10,
+   "creation": "2026-09-13",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    18,
+    18
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1036,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:55:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "forstakk.com",
+  "produit": "Travel Girl Metal Magnet Board",
+  "fiche": "https://forstakk.com/products/travel-girl-metal-magnet-board",
+  "prix": 126,
+  "devise": "USD",
+  "niche": "Travel & Luggage",
+  "passe": "C35 resserrer Voyage × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h53)",
+  "tt": {
+   "ads": 17,
+   "fiches": 163,
+   "creation": "2026-09-06",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    11,
+    12,
+    15
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1037,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:55:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ettarowe.com",
+  "produit": "Camel & Black Stripe Cloud Pouch",
+  "fiche": "https://ettarowe.com/products/camel-black-stripe-colette-pouch",
+  "prix": 60,
+  "devise": "USD",
+  "niche": "Travel & Luggage",
+  "passe": "C35 resserrer Voyage × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h53)",
+  "tt": {
+   "ads": 25,
+   "fiches": 50,
+   "creation": "2026-08-27",
+   "w1": "2026-08-24",
+   "visites": 0,
+   "courbe": [
+    5,
+    7,
+    5,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    9,
+    21,
+    25
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1038,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:55:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "shopplumco.com",
+  "produit": "Airplane Mode Travel Hoodie",
+  "fiche": "https://shopplumco.com/products/airplane-mode-travel-hoodie",
+  "prix": 59,
+  "devise": "USD",
+  "niche": "Travel & Luggage",
+  "passe": "C35 resserrer Voyage × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h53)",
+  "tt": {
+   "ads": 18,
+   "fiches": 5,
+   "creation": "2026-08-25",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    12,
+    6,
+    8,
+    15
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1039,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:55:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "thechristmasball.uk",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "GBP",
+  "niche": "Travel & Luggage",
+  "passe": "C35 resserrer Voyage × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h53)",
+  "tt": {
+   "ads": 10,
+   "fiches": 1,
+   "creation": "2026-08-26",
+   "w1": "2026-11-02",
+   "visites": 50,
+   "courbe": [
+    1,
+    2,
+    3,
+    7
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1040,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:55:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "bennesh.com.br",
+  "produit": "Pasta Vintage Legend 925",
+  "fiche": "https://bennesh.com.br/products/pasta-vintage-legend-925",
+  "prix": 1299,
+  "devise": "BRL",
+  "niche": "Travel & Luggage",
+  "passe": "C35 resserrer Voyage × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h53)",
+  "tt": {
+   "ads": 16,
+   "fiches": 41,
+   "creation": "2026-08-24",
+   "w1": "2026-10-26",
+   "visites": 5012,
+   "courbe": [
+    14,
+    15,
+    16
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1041,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:55:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nestlyvia.com",
+  "produit": "VEVOR 18V Electric Pipe Press Tool",
+  "fiche": "https://nestlyvia.com/products/pipe-press-tool",
+  "prix": 39.99,
+  "devise": "USD",
+  "niche": "Travel & Luggage",
+  "passe": "C35 resserrer Voyage × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h53)",
+  "tt": {
+   "ads": 19,
+   "fiches": 87,
+   "creation": "2026-09-30",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    4,
+    4,
+    21
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1042,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:55:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "dstrbd.co",
+  "produit": "'Archive' Sweatpants",
+  "fiche": "https://dstrbd.co/products/archive-sweatpants",
+  "prix": 39.99,
+  "devise": "USD",
+  "niche": "Travel & Luggage",
+  "passe": "C35 resserrer Voyage × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h53)",
+  "tt": {
+   "ads": 25,
+   "fiches": 1,
+   "creation": "2026-11-01",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    23,
+    23
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1043,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:55:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "vellorraa-store.myshopify.com",
+  "produit": "Deri Omuz Çantası",
+  "fiche": "https://vellorraa-store.myshopify.com/products/deri-omuz-cantasi",
+  "prix": 1699,
+  "devise": "TRY",
+  "niche": "Travel & Luggage",
+  "passe": "C35 resserrer Voyage × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h53)",
+  "tt": {
+   "ads": 27,
+   "fiches": 4,
+   "creation": "2026-08-22",
+   "w1": "2026-08-24",
+   "visites": 0,
+   "courbe": [
+    4,
+    0,
+    0,
+    5,
+    12,
+    12,
+    26,
+    37,
+    19,
+    12,
+    17,
+    23
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1044,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:55:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "toda-col.store",
+  "produit": "✨ Pantalón Serena™ Francés — ¡Compra 1 y Llévate 3! ✨",
+  "fiche": "https://toda-col.store/products/pantalnserena",
+  "prix": 124900,
+  "devise": "COP",
+  "niche": "Travel & Luggage",
+  "passe": "C35 resserrer Voyage × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h53)",
+  "tt": {
+   "ads": 15,
+   "fiches": 13,
+   "creation": "2026-09-01",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    8,
+    4,
+    11,
+    1,
+    0,
+    0,
+    0,
+    4
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1045,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:55:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "motus.pl",
+  "produit": "Plecak worek MOTUS Scooty",
+  "fiche": "https://motus.pl/products/plecak-worek-motus-scooty",
+  "prix": 15.99,
+  "devise": "PLN",
+  "niche": "Travel & Luggage",
+  "passe": "C35 resserrer Voyage × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h53)",
+  "tt": {
+   "ads": 16,
+   "fiches": 65,
+   "creation": "2026-08-23",
+   "w1": "2026-10-26",
+   "visites": 171,
+   "courbe": [
+    4,
+    10,
+    21
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1046,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:55:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "libera-cases.com",
+  "produit": "Leveringsbeskyttelse",
+  "fiche": "https://libera-cases.com/products/leveringsbeskyttelse",
+  "prix": 29,
+  "devise": "NOK",
+  "niche": "Travel & Luggage",
+  "passe": "C35 resserrer Voyage × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h53)",
+  "tt": {
+   "ads": 19,
+   "fiches": 4,
+   "creation": "2026-11-02",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    18,
+    19
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1047,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:55:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nookti.com",
+  "produit": "TrailStow – Tactical MOLLE Car Seat Back Organizer",
+  "fiche": "https://nookti.com/products/trailstow-tactical-molle-car-seat-back-organizer",
+  "prix": 39.99,
+  "devise": "USD",
+  "niche": "Travel & Luggage",
+  "passe": "C35 resserrer Voyage × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h53)",
+  "tt": {
+   "ads": 18,
+   "fiches": 31,
+   "creation": "2026-09-15",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    23,
+    22
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1048,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:55:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "orvellous.com",
+  "produit": "Orvello Solo Case",
+  "fiche": "https://orvellous.com/products/orvellocase",
+  "prix": 79,
+  "devise": "USD",
+  "niche": "Travel & Luggage",
+  "passe": "C35 resserrer Voyage × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h53)",
+  "tt": {
+   "ads": 13,
+   "fiches": 1,
+   "creation": "2026-09-27",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    5,
+    8,
+    13,
+    13,
+    10,
+    13
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1049,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:55:28+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
