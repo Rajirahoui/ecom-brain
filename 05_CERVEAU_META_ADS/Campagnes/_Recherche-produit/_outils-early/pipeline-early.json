@@ -64785,5 +64785,133 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T02:03:28+01:00",
   "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mydreamo.fr",
+  "produit": "Alèse lavable Dreamo",
+  "fiche": "https://mydreamo.fr/products/alese-lavable-enfant",
+  "prix": 39.99,
+  "devise": "EUR",
+  "niche": "Home & Garden",
+  "passe": "site : Home & Garden 10-15 ads (tri spend, page 2)",
+  "tt": {
+   "ads": 10,
+   "fiches": 1,
+   "creation": "2026-10-07",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    10,
+    10
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T02:08:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "belbishly.com",
+  "produit": "Disolvente de pelos de animales",
+  "fiche": "https://belbishly.com/products/disolvente-de-pelos-de-animales",
+  "prix": 34.9,
+  "devise": "EUR",
+  "niche": "Home & Garden",
+  "passe": "site : Home & Garden 10-15 ads (tri spend, page 2)",
+  "tt": {
+   "ads": 12,
+   "fiches": 2,
+   "creation": "2026-11-01",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    4,
+    10
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T02:08:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "reinhaus-shop.de",
+  "produit": "Mikrofaser – 5 Stück",
+  "fiche": "https://reinhaus-shop.de/products/mikrofaser-set-5-stuck",
+  "prix": 14.9,
+  "devise": "EUR",
+  "niche": "Home & Garden",
+  "passe": "site : Home & Garden 10-15 ads (tri spend, page 2)",
+  "tt": {
+   "ads": 10,
+   "fiches": 0,
+   "creation": "2026-08-26",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    4,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T02:08:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tryclearwindshield.com",
+  "produit": "ClearWindshield™ – Oil Film & Glass Cleaner",
+  "fiche": "https://tryclearwindshield.com/products/clearwindshield-oil-film-cleaner",
+  "prix": 24.99,
+  "devise": "USD",
+  "niche": "Home & Garden",
+  "passe": "site : Home & Garden 10-15 ads (tri spend, page 2)",
+  "tt": {
+   "ads": 11,
+   "fiches": 4,
+   "creation": "2026-10-09",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    10,
+    14
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T02:08:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "alexyw.myshopify.com",
+  "produit": "2 Pack Waterproof LED Tire Valve Stem Lights, Neon Glowing Wheel Accessories for Bicycles, Motorcycles, Electric Scooters & Cars, Night‑Time Safety Decor Lights",
+  "fiche": "https://alexyw.myshopify.com/products/2-pack-waterproof-led-tire-valve-stem-lights",
+  "prix": 9.9,
+  "devise": "USD",
+  "niche": "Home & Garden",
+  "passe": "site : Home & Garden 10-15 ads (tri spend, page 2)",
+  "tt": {
+   "ads": 10,
+   "fiches": 4,
+   "creation": "2026-09-08",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    2,
+    2
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T02:08:26+01:00",
+  "par": "session principale (TT sans agent)"
  }
 ]
