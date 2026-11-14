@@ -20,7 +20,7 @@
 
 - Tabouret LIbra - velours gris foncé / pieds noirs x 4, parfait pour la cuisine, la salle à manger, l'îlot ou le bar domestique. Son design fonctionnel, son savoir-faire méticuleux et son utilisation confortable le rendent idéal pour un usage quotidien
 
-## Avis clients (0 lus sur 0, note 0 ; boutique 4.4 sur 740 avis)
+## Avis clients — 0 récupérés sur 0, 0 photos : voir avis.md
 
 
 Photos : 9 en galerie, 11 dans la description (dossier detail/).

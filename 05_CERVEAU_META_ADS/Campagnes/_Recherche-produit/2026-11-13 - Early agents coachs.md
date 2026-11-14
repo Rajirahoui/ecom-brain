@@ -806,4 +806,6 @@ Prochaine passe : coach-trendtrack — par le SITE (budget API de Raji presque �
 
 - 14/11 ≈ 19h36 — **Meta** — gamekiddy.com (consoles « Pokémon / Mario ») → rejeté (IP tierce) ; rovasakern.com (généraliste), nenatarot.space (numérique) → rejetés ; polezko.com (BG, KominFix, depuis le 27/10) → 27/11 ; alabii.shop (cargo, 13/11) → 13/12 ; my-hepavix.store (foie HU, Early) → santé à trancher. **TT C32 Cadeaux 10-29 ads, tri croissance** = 202 boutiques ; p1 : 28 en file.
 
+- 14/11 ≈ 19h40 — **Meta** — tryrovane.com, libertytrailwear.com, brightmivo.com → rejetés (multi-produits / collections, pubs depuis début 11) ; violetwallace.com, sevelic.com 0. **TT C33 Beauté 10-29 ads, tri croissance** = 905 boutiques ; p1 en file.
+
 Prochaine passe : Meta reprend à 16h58 (témoin puis file « coachs » : kurohealth.de, izvorulsanatatii.ro…). TT : C11 niche Électronique, C12 Sports & Plein air, C13 Auto, C14 Beauté, puis Bébé (nicheSubs), puis langues de / es / it / nl, prix du best-seller 30-100, Pépites (weekly-gems) et Top Scaling ; pages 2 de C2, C3, C8 quand les niches seront faites.

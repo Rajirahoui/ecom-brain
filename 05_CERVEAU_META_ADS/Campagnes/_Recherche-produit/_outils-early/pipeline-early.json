@@ -77971,9 +77971,21 @@
   },
   "priorite": "coachs",
   "rang": 115,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T15:52:06+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 250,
+   "lues": 70,
+   "plus_ancienne": "2026-11-04",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T19:41+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=tryrovane.com"
+  },
+  "note_meta": "advertoriaux « clone » multi-produits (acné, laser, vitamine C), depuis le 04/11"
  },
  {
   "domaine": "violetwallace.com",
@@ -78004,9 +78016,22 @@
   },
   "priorite": "coachs",
   "rang": 116,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T15:52:06+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "lues": 0,
+   "plus_ancienne": null,
+   "plus_1_mois": null,
+   "plus_3_mois": null,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T19:41+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=violetwallace.com"
+  },
+  "revoir_le": "2026-11-21",
+  "note_meta": "0 pub active"
  },
  {
   "domaine": "libertytrailwear.com",
@@ -78030,9 +78055,21 @@
   },
   "priorite": "coachs",
   "rang": 117,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T15:52:06+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 171,
+   "lues": 90,
+   "plus_ancienne": "2026-10-30",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T19:41+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=libertytrailwear.com"
+  },
+  "note_meta": "vêtements, pubs vers des collections, depuis le 30/10"
  },
  {
   "domaine": "sevelic.com",
@@ -78055,9 +78092,22 @@
   },
   "priorite": "coachs",
   "rang": 118,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T15:52:06+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "lues": 0,
+   "plus_ancienne": null,
+   "plus_1_mois": null,
+   "plus_3_mois": null,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T19:41+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=sevelic.com"
+  },
+  "revoir_le": "2026-11-21",
+  "note_meta": "0 pub active"
  },
  {
   "domaine": "tryoye.com",
@@ -78110,9 +78160,21 @@
   },
   "priorite": "coachs",
   "rang": 120,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T15:52:06+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 333,
+   "lues": 80,
+   "plus_ancienne": "2026-11-02",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T19:41+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=brightmivo.com"
+  },
+  "note_meta": "généraliste (bracelet magnétique, alarme…), depuis le 02/11"
  },
  {
   "domaine": "clubbornegolf.com",
@@ -103174,6 +103236,886 @@
   "rang": 970,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:36:27+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "superventasvirtuales.myshopify.com",
+  "produit": "GOTAS DRENAJE LINFÁTICO X2: Reduce Retención de Líquidos y Cambia tu Cuerpo",
+  "fiche": "https://superventasvirtuales.myshopify.com/products/gotas-drenaje-linfatico-x-3",
+  "prix": 84900,
+  "devise": "COP",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h41) p1",
+  "tt": {
+   "ads": 27,
+   "fiches": 7,
+   "creation": "2026-09-04",
+   "w1": "2026-09-07",
+   "visites": 150,
+   "courbe": [
+    8,
+    1,
+    2,
+    9,
+    11,
+    9,
+    15,
+    9,
+    9,
+    19
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 971,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:41:16+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mjade.jp",
+  "produit": "フィレンツェ マレン S ショルダーバッグ",
+  "fiche": "https://mjade.jp/products/firenze-maren-s",
+  "prix": 27500,
+  "devise": "JPY",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h41) p1",
+  "tt": {
+   "ads": 25,
+   "fiches": 35,
+   "creation": "2026-08-17",
+   "w1": "2026-09-21",
+   "visites": 903,
+   "courbe": [
+    7,
+    15,
+    17,
+    25,
+    28,
+    22,
+    23,
+    23
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 972,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:41:16+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "eu.dragonhawktattoos.com",
+  "produit": "Mast Tattoo Ink Triple Black / High White / Realistic Black / Oriental Black",
+  "fiche": "https://eu.dragonhawktattoos.com/products/mast-ink-triple-black",
+  "prix": 5.9,
+  "devise": "EUR",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h41) p1",
+  "tt": {
+   "ads": 12,
+   "fiches": 495,
+   "creation": "2026-08-27",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    1,
+    5,
+    9,
+    6,
+    6,
+    13,
+    14,
+    12,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 973,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:41:16+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mielsessential.site",
+  "produit": "ESSANTIEL MEN",
+  "fiche": "https://mielsessential.site/products/essantiel-men",
+  "prix": 1000,
+  "devise": "TRY",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h41) p1",
+  "tt": {
+   "ads": 10,
+   "fiches": 4,
+   "creation": "2026-09-08",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    4,
+    9,
+    16,
+    24,
+    29,
+    36,
+    11,
+    0,
+    0,
+    4
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 974,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:41:16+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "thecozybella.com",
+  "produit": "BeautySwirl™ - Cosmetic Brush Cleaner",
+  "fiche": "https://thecozybella.com/products/beautyswirl-cosmetic-brush-cleaner",
+  "prix": 45,
+  "devise": "USD",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h41) p1",
+  "tt": {
+   "ads": 25,
+   "fiches": 8,
+   "creation": "2026-09-21",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    28,
+    31,
+    47,
+    76,
+    47,
+    42,
+    20,
+    20
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 975,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:41:16+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "foliceutichair.ro",
+  "produit": "FOLICEUTIC SAMPON REPARATOR 300 ML",
+  "fiche": "https://foliceutichair.ro/products/foliceutic-sampon-reparator-300-ml",
+  "prix": 80,
+  "devise": "RON",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h41) p1",
+  "tt": {
+   "ads": 17,
+   "fiches": 3,
+   "creation": "2026-10-13",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    9,
+    10,
+    20,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 976,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:41:16+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lumailu.com",
+  "produit": "Lumai | Lymphatic Drainage",
+  "fiche": "https://lumailu.com/products/lumai-lymphatic-drainage",
+  "prix": 24990,
+  "devise": "CLP",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h41) p1",
+  "tt": {
+   "ads": 11,
+   "fiches": 1,
+   "creation": "2026-10-09",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    11,
+    10,
+    0,
+    4,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 977,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:41:16+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "rowvern.com",
+  "produit": "Archive Straight Denim",
+  "fiche": "https://rowvern.com/products/archive-straight-denim",
+  "prix": 59.99,
+  "devise": "USD",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h41) p1",
+  "tt": {
+   "ads": 15,
+   "fiches": 1,
+   "creation": "2026-10-06",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    9,
+    11,
+    12,
+    15,
+    15
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 978,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:41:16+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "donysia.store",
+  "produit": "JARDINERO DE LINO | PROMO 2X1",
+  "fiche": "https://donysia.store/products/2x1-jardinero-de-lino",
+  "prix": 65990,
+  "devise": "ARS",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h41) p1",
+  "tt": {
+   "ads": 28,
+   "fiches": 15,
+   "creation": "2026-10-16",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    9,
+    17,
+    0,
+    8,
+    21
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 979,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:41:16+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "veridisofficial.com",
+  "produit": "WASHED CHORE JACKET",
+  "fiche": "https://veridisofficial.com/products/washed-chore-jacket",
+  "prix": 38,
+  "devise": "GBP",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h41) p1",
+  "tt": {
+   "ads": 16,
+   "fiches": 353,
+   "creation": "2026-10-03",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    3,
+    6,
+    10,
+    15,
+    20,
+    14
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 980,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:41:16+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "xn--bellave-dza.com",
+  "produit": "keravita",
+  "fiche": "https://xn--bellave-dza.com/products/keravita",
+  "prix": 97.9,
+  "devise": "BRL",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h41) p1",
+  "tt": {
+   "ads": 11,
+   "fiches": 10,
+   "creation": "2026-10-18",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    3,
+    4,
+    9
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 981,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:41:16+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "signaturehomme1.myshopify.com",
+  "produit": "Manteau De lux BOSS",
+  "fiche": "https://signaturehomme1.myshopify.com/products/manteau-de-lux-boss",
+  "prix": 15900,
+  "devise": "DZD",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h41) p1",
+  "tt": {
+   "ads": 19,
+   "fiches": 13,
+   "creation": "2026-10-10",
+   "w1": "2026-10-05",
+   "visites": 10348,
+   "courbe": [
+    8,
+    24,
+    16,
+    16,
+    14,
+    19
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 982,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:41:16+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "longatyivar.shop",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h41) p1",
+  "tt": {
+   "ads": 10,
+   "fiches": 21,
+   "creation": "2026-09-23",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    3,
+    8,
+    10,
+    11,
+    6,
+    4,
+    7,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 983,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:41:16+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "modernwellnessdaily.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "USD",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h41) p1",
+  "tt": {
+   "ads": 12,
+   "fiches": 0,
+   "creation": "2026-10-04",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    8,
+    19,
+    47,
+    39,
+    9,
+    6,
+    7
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 984,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:41:16+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "warmstoredz.myshopify.com",
+  "produit": "Boxy Cropped hoodie",
+  "fiche": "https://warmstoredz.myshopify.com/products/boxy-cropped-hoodie",
+  "prix": 2900,
+  "devise": "DZD",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h41) p1",
+  "tt": {
+   "ads": 10,
+   "fiches": 3,
+   "creation": "2026-10-09",
+   "w1": "2026-10-12",
+   "visites": 4517,
+   "courbe": [
+    14,
+    3,
+    15,
+    14,
+    13
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 985,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:41:16+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "wallcore-athletics.com",
+  "produit": "Wallcore Station",
+  "fiche": "https://wallcore-athletics.com/products/wallcore-station",
+  "prix": 159,
+  "devise": "EUR",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h41) p1",
+  "tt": {
+   "ads": 10,
+   "fiches": 5,
+   "creation": "2026-08-27",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    21,
+    26,
+    16,
+    14,
+    12,
+    10,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 986,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:41:16+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "rapunzelimports.com",
+  "produit": "Natural Hair Topper - 11x13 cm Base",
+  "fiche": "https://rapunzelimports.com/products/natural-hair-topper-11x13-cm-base",
+  "prix": 154.99,
+  "devise": "BRL",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h41) p1",
+  "tt": {
+   "ads": 12,
+   "fiches": 58,
+   "creation": "2026-09-05",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    8,
+    12,
+    6,
+    13,
+    21
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 987,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:41:16+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "si.kravdon.com",
+  "produit": "KRAVDON pH Glow šminka",
+  "fiche": "https://si.kravdon.com/products/kravdon-ph-glow-sminka",
+  "prix": 29.9,
+  "devise": "EUR",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h41) p1",
+  "tt": {
+   "ads": 20,
+   "fiches": 1,
+   "creation": "2026-08-21",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 988,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:41:16+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "perfumeheaven.com.bd",
+  "produit": "L’Oreal Paris Feria Multi-Faceted Shimmering Permanent Hair Color Chocolate Cherry 36",
+  "fiche": "https://perfumeheaven.com.bd/products/l-oreal-paris-feria-multi-faceted-shimmering-permanent-hair-color-chocolate-cherry-36",
+  "prix": 2400,
+  "devise": "BDT",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h41) p1",
+  "tt": {
+   "ads": 10,
+   "fiches": 3522,
+   "creation": "2026-09-08",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    4,
+    6
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 989,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:41:16+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "varvaire.com",
+  "produit": "Suplemento alimenticio de hierbas para el mal aliento y olor corporal Varvaire®",
+  "fiche": "https://varvaire.com/products/suplemento-alimenticio-de-hierbas-para-el-aliento-y-el-olor-corporal-varvaire%C2%AE",
+  "prix": 34.95,
+  "devise": "EUR",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h41) p1",
+  "tt": {
+   "ads": 13,
+   "fiches": 5,
+   "creation": "2026-10-23",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    10,
+    4,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 990,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:41:16+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "layalihair.shop",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "SAR",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h41) p1",
+  "tt": {
+   "ads": 14,
+   "fiches": 1,
+   "creation": "2026-10-11",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    5,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 991,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:41:16+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nirvia.it",
+  "produit": "Nirvia Wrap · Polsiera a luce rossa e calore",
+  "fiche": "https://nirvia.it/products/nirvia-wrap",
+  "prix": 49.95,
+  "devise": "EUR",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h41) p1",
+  "tt": {
+   "ads": 17,
+   "fiches": 2,
+   "creation": "2026-09-28",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    3,
+    9,
+    7,
+    6,
+    12,
+    24
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 992,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:41:16+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "meatq6-7x.myshopify.com",
+  "produit": "Kit protege dentaire Adjustable Snap On mail",
+  "fiche": "https://meatq6-7x.myshopify.com/products/kit-dentaire-adjustable-snap-on-mail",
+  "prix": 9900,
+  "devise": "XOF",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h41) p1",
+  "tt": {
+   "ads": 14,
+   "fiches": 5,
+   "creation": "2026-09-24",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    6,
+    20,
+    21,
+    18,
+    15,
+    16,
+    13,
+    15
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 993,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:41:16+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "solveratr.net",
+  "produit": "Solvera™ Migren & Baş Ağrısı Rahatlatıcı Jel Kafa Bandı — Soğuk & Sıcak Kompres, İlaçsız Çözüm",
+  "fiche": "https://solveratr.net/products/solvera%E2%84%A2-migren-bas-agrisi-rahatlatici-jel-kafa-bandi-soguk-sicak-kompres-i%CC%87lacsiz-cozum",
+  "prix": 1090,
+  "devise": "TRY",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h41) p1",
+  "tt": {
+   "ads": 11,
+   "fiches": 8,
+   "creation": "2026-08-22",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    6,
+    6,
+    6,
+    13,
+    30,
+    42,
+    23,
+    14,
+    13,
+    11,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 994,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:41:16+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ellisongreyhamptons.com",
+  "produit": "Nora Orthopedic Sneakers",
+  "fiche": "https://ellisongreyhamptons.com/products/nora-orthopedic-sneakers",
+  "prix": 39,
+  "devise": "USD",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h41) p1",
+  "tt": {
+   "ads": 17,
+   "fiches": 100,
+   "creation": "2026-10-13",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    12,
+    8,
+    14
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 995,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:41:16+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "glowlam-beauty.myshopify.com",
+  "produit": "Poudre Matifiante Anti-Brillance",
+  "fiche": "https://glowlam-beauty.myshopify.com/products/gel-anti-sebum",
+  "prix": 9900,
+  "devise": "XOF",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h41) p1",
+  "tt": {
+   "ads": 10,
+   "fiches": 2,
+   "creation": "2026-09-27",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    3,
+    3,
+    6,
+    11,
+    10,
+    10,
+    9,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 996,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:41:16+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "cloutfitshop.com",
+  "produit": "Pantalon Alo Premium",
+  "fiche": "https://cloutfitshop.com/products/pantalon",
+  "prix": 89900,
+  "devise": "COP",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h41) p1",
+  "tt": {
+   "ads": 13,
+   "fiches": 9,
+   "creation": "2026-09-01",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    7,
+    1,
+    8,
+    16,
+    24,
+    21,
+    36,
+    37,
+    32,
+    28
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 997,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:41:16+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "officalmarlo.com",
+  "produit": "Kojic Acid Turmeric Pad",
+  "fiche": "https://officalmarlo.com/products/marlo-r-alpha-lipoic-acid",
+  "prix": 29.95,
+  "devise": "USD",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h41) p1",
+  "tt": {
+   "ads": 29,
+   "fiches": 1,
+   "creation": "2026-10-22",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    1,
+    5,
+    10,
+    21
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 998,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:41:16+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "livianaencadaplato.com",
+  "produit": "La Guía Liviana 🥗",
+  "fiche": "https://livianaencadaplato.com/products/liviana-en-cada-plato",
+  "prix": 15,
+  "devise": "USD",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h41) p1",
+  "tt": {
+   "ads": 14,
+   "fiches": 5,
+   "creation": "2026-08-27",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    5,
+    1,
+    1,
+    12,
+    12,
+    18,
+    21,
+    22,
+    22,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 999,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:41:16+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ewa-maria.pl",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 19h41) p1",
+  "tt": {
+   "ads": 22,
+   "fiches": null,
+   "creation": "2026-10-21",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    9,
+    16
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T19:41:16+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
