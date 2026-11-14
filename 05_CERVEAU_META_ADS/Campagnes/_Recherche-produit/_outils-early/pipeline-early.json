@@ -69398,5 +69398,63 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T06:03:15+01:00",
   "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kenyerke.com",
+  "produit": "Kenyérfészek - Méhviaszos kenyértartó a friss kenyér érdekében!",
+  "fiche": "https://kenyerke.com/products/kenyerfeszek-mehviaszos-kenyertarto-a-friss-kenyer-erdekeben",
+  "prix": 12890,
+  "devise": "HUF",
+  "niche": "Home & Garden",
+  "passe": "site : Home & Garden croissance ≥ +20 % 7 j (page 2)",
+  "tt": {
+   "ads": 30,
+   "fiches": 1,
+   "creation": "2026-09-10",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    8,
+    4,
+    0,
+    17
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T06:13:18+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "getoakandember.com",
+  "produit": "Oak & Ember Cocktail Smoker Kit",
+  "fiche": "https://getoakandember.com/products/oak-ember-cocktail-smoker",
+  "prix": 40,
+  "devise": "AUD",
+  "niche": "Home & Garden",
+  "passe": "site : Home & Garden croissance ≥ +20 % 7 j (page 2)",
+  "tt": {
+   "ads": 28,
+   "fiches": 1,
+   "creation": "2026-10-14",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    10,
+    6,
+    15,
+    28
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T06:13:18+01:00",
+  "par": "session principale (TT sans agent)"
  }
 ]

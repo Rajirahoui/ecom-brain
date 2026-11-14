@@ -614,4 +614,6 @@ Prochaine passe : coach-trendtrack — par le SITE (budget API de Raji presque �
 
 - 14/11 ≈ 06h08 — TrendTrack (session principale, 1 recherche) — **Home & Garden, croissance ≥ +20 % 7 j** · page 1 — total 234, 48 lues, **0 jamais vue**.
 
-Prochaine passe : TrendTrack (session principale, 1 recherche par passage) — **Home & Garden, croissance ≥ +20 % 7 j**, page 2 (clé `HG-croiss7`), puis Electronics & Tech et Sports & Outdoors même filtre. Les autres axes de la nuit sont épuisés (voir de 22h15 à 06h08 ; résumé dans le rapport du matin en tête). Coach Meta : reprise à 06h45 (témoin, puis basse Pet Supplies à partir de paworaliving.com).
+- 14/11 ≈ 06h13 — TrendTrack (session principale, 1 recherche) — **Home & Garden, croissance ≥ +20 % 7 j**, page 2 — 48 lues, 4 jamais vues → **2 ajoutées** (kenyerke.com, panier à pain à la cire d'abeille, HU, même famille que poerase.com ; getoakandember.com, kit fumoir à cocktail, 10 → 28 ads), 2 écartées (santé, complément). → suite = Electronics & Tech, même filtre.
+
+Prochaine passe : TrendTrack (session principale, 1 recherche par passage) — **Electronics & Tech, croissance ≥ +20 % 7 j** (clé `Elec-croiss7` ; Home & Garden fait : 2 pages), puis et Sports & Outdoors même filtre. Les autres axes de la nuit sont épuisés (voir de 22h15 à 06h08 ; résumé dans le rapport du matin en tête). Coach Meta : reprise à 06h45 (témoin, puis basse Pet Supplies à partir de paworaliving.com).
