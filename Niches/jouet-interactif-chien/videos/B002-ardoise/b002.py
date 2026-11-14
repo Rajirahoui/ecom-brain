@@ -51,91 +51,128 @@ ZONES_PLAN = {'P12': [(0, 90, 630, 900)]}   # l'enfant change de visage et de ch
 # Plans d'origine (première et dernière image incluses), coupes relevées à l'image près le 14/11 (écart moyen > 30 entre
 # deux images, 23 coupes, vérifiées à l'œil : 141, 343, 1126 et 1133 étaient absentes de la détection scene > 0,3).
 # Genre : 'dessin' = un trait néon se trace ; 'effacement' = on essuie ; 'enfant' ; 'fixe' = rien ne se dessine.
+# Descriptions corrigées par omar le 14/11 (geste réel, objet colorié, sens du trait, entrées et sorties de main).
 PLANS = [
-    ('P01', 0, 34, 'fixe', "Top-down handheld phone shot of a white table: an adult hand slides a printed black-and-white cartoon colouring sheet under a clear acrylic drawing board; colourful markers, a small wooden sign and a book lie at the top."),
-    ('P02', 35, 69, 'fixe', "A clear acrylic LED drawing board lies on a white table, its edges glowing warm white, a black-and-white cartoon colouring sheet under it; an adult hand holds a handful of colourful markers in the open palm, then lets them drop onto the board."),
-    ('P03', 70, 140, 'dessin', "Close-up of the clear LED drawing board lying flat with glowing neon cartoon drawings traced over the colouring sheet (a yellow sponge character and a pink star character); an adult hand slowly colours the star character with a marker in small strokes; markers lie at the top."),
-    ('P04', 141, 171, 'dessin', "Extreme close-up of the clear board over a black line drawing of a bus; an adult hand traces the bus outline with a white marker with a blue tip."),
-    ('P05', 172, 222, 'dessin', "Close-up of the clear board over a black line drawing of a bus; an adult hand traces the bottom edge of the bus with a white marker with a blue tip; wooden floor visible at the bottom."),
-    ('P06', 223, 256, 'dessin', "Close-up of the bus line drawing under the clear board with a glowing blue line along its bottom edge, a round warm orange light reflection near the bottom, the marker tip at the right edge; wooden floor below."),
-    ('P07', 257, 281, 'dessin', "Close-up from above of the bus line drawing under the clear board; an adult hand traces the roof of the bus with the marker, glowing neon blue line."),
-    ('P08', 282, 318, 'dessin', "Close-up of a hot air balloon line drawing under the clear board; an adult hand traces the balloon outline with a yellow marker, glowing neon yellow line; a glowing blue line on the bus below."),
-    ('P09', 319, 342, 'dessin', "Close-up of the hot air balloon and a small plane line drawing under the clear board; an adult hand traces a glowing yellow line down the balloon with the marker; glowing blue line on the bus below, orange light reflection."),
-    ('P10', 343, 371, 'dessin', "Close-up of the balloon drawing under the clear board with glowing yellow outline; the marker tip moves down along a thin line; glowing blue bus outline below, small orange light reflection."),
-    ('P11', 372, 403, 'dessin', "Close-up of the clear board: an adult hand colours a small plane drawing with a pink marker in quick hatching strokes, glowing neon pink; glowing yellow balloon outline at the top, glowing blue bus below."),
-    ('P12', 404, 551, 'enfant', "Low handheld phone shot: a young boy about 4 years old with fair skin and short dark brown hair, in a light grey long-sleeve sweater with a navy collar, lies on his stomach on a grey carpet in front of a glowing clear LED drawing board lying on the floor with blue and green neon drawings; he holds a white marker, leans forward and points at the board with his index finger, looks up towards the camera, then purses his lips. A blurry adult fingertip in the foreground at the bottom left. The same boy with the same face and hair in every frame."),
-    ('P13', 552, 608, 'dessin', "A clear LED drawing board on a white stand on a white table, 'How cool is this??' handwritten on it in glowing neon yellow; an adult hand draws a yellow zigzag line under the words with a marker; patterned box, coffee cup and checkered vase in the background, sunlight shadows on the table."),
-    ('P14', 609, 672, 'effacement', "A clear LED drawing board on a white stand on a glass table in a colourful kitchen, with neon words 'Happy Summer!', a blue cloud and yellow sun rays; an adult hand wipes the board from left to right with a small grey cloth."),
-    ('P15', 673, 754, 'dessin', "Close-up of a clear LED drawing board with a glowing orange smiley face; an adult hand holding a white marker with a pink cap draws the eyes and the smile; 'COOL' in yellow neon at the top right; coffee cup behind; markers lying in front of the glowing LED base."),
-    ('P16', 755, 810, 'fixe', "A blank clear LED drawing board on a white stand on a speckled white terrazzo kitchen counter, glowing orange dots along its base, colourful markers lying in front; an adult hand at the top left holds a marker near the board, almost still."),
-    ('P17', 811, 892, 'dessin', "Top-down shot of a clear LED drawing board glowing warm white at the edges, the word 'Practice' written in neon green; an adult hand writes '2x2' below it in neon green; wooden floor, white cable."),
+    ('P01', 0, 34, 'fixe', "High-angle handheld phone shot of a white table: one adult hand at the bottom right holds the bottom corner of a printed black-and-white cartoon colouring sheet and slides it up under a clear acrylic drawing board; the board is switched off, no glow. Colourful markers lie at the top left, a white wooden planter box with green plants at the top left and two stacked books at the top right."),
+    ('P02', 35, 69, 'fixe', "A clear acrylic LED drawing board lies on a white table, its edges glowing warm white, a black-and-white cartoon colouring sheet under it; an adult hand coming from the bottom left holds a handful of colourful markers in its open palm, tips them onto the board and pulls out of the frame at the bottom left; books at the top."),
+    ('P03', 70, 140, 'dessin', "Close-up of the clear LED drawing board lying flat over the colouring sheet, with two glowing neon cartoon characters already drawn: a yellow sponge character with blue trousers on the left and a star character outlined in pale pink with purple shorts on the right; between them, an adult hand coming from the right holds a white marker with an orange cap and colours the small cup they share in glowing orange with small hatching strokes; unlit grey line drawings above, markers at the top, orange LED dots along the bottom edge."),
+    ('P04', 141, 171, 'dessin', "Extreme close-up of the clear board over a black line drawing of an old bus; a white marker with a blue tip enters diagonally from the right, held by a hand that stays almost out of frame (only a fingertip at the right edge), and traces a glowing blue line upwards along the front edge of the bus on the left; a small round orange light reflection in the middle."),
+    ('P05', 172, 222, 'dessin', "Close-up of the clear board over a black line drawing of a bus; an adult hand at the top right holds a white marker with a blue tip almost vertically and traces a glowing blue line along the bottom edge of the bus from left to right; a short glowing blue line already at the top left; the edge of the paper and a wooden floor at the bottom."),
+    ('P06', 223, 256, 'dessin', "Close-up of the bus line drawing under the clear board; a white marker with a blue tip, entering from the bottom right, continues the glowing blue line along the bottom edge of the bus to the right, then leaves the frame at the right, so that at the end no marker and no hand are visible; a small orange light at the left and a big round warm orange light reflection near the bottom; wooden floor below."),
+    ('P07', 257, 281, 'dessin', "Close-up from above of the bus line drawing under the clear board, its roof and bottom already outlined in glowing blue; an adult hand at the top holds the marker vertically and continues the glowing blue line along the top of the bus towards the left; wooden floor at the bottom left."),
+    ('P08', 282, 318, 'dessin', "Close-up of a hot air balloon line drawing under the clear board, the left side of the balloon already outlined in glowing yellow; an adult hand at the top holds a white marker with a yellow tip vertically and traces the right side of the balloon downwards in glowing neon yellow; a glowing blue line at the bottom."),
+    ('P09', 319, 342, 'dessin', "Close-up of the lower part of the hot air balloon, outlined in glowing yellow, over the gondola and a small plane drawing under the clear board; an adult hand at the right edge holds a white marker diagonally and traces a glowing yellow line straight down along one of the balloon's ropes; glowing blue line at the bottom, a small orange light reflection."),
+    ('P10', 343, 371, 'dessin', "Close-up of the glowing yellow balloon outline under the clear board; an adult hand at the right edge holds a white marker diagonally and traces a glowing yellow line straight down along the balloon's right rope; small plane drawing at the left, glowing blue outline at the bottom, small orange light reflection."),
+    ('P11', 372, 403, 'dessin', "Close-up of the clear board: an adult hand at the top right holds a white marker with a pink tip and colours the gondola hanging under the balloon in glowing neon pink with quick hatching strokes; the bottom of the balloon and its ropes glow yellow at the top, a glowing blue outline below."),
+    ('P12', 404, 551, 'enfant', "Low handheld phone shot at floor level: a young boy about 4 years old with fair skin and short very dark brown hair, in a light grey long-sleeve sweater with a navy collar, lies on his stomach on a grey carpet behind a glowing clear LED drawing board lying on the floor, with blue and green neon drawings on it; a white door frame, a light wall and a wardrobe with clothes behind him. A big out-of-focus adult fingertip in the foreground at the bottom left. He moves only from his pose in the first frame to his pose in the last frame."),
+    ('P13', 552, 608, 'dessin', "A clear LED drawing board on a white X-shaped stand on a white table, 'How cool is this??' handwritten on it in glowing neon yellow; an adult hand coming from the right draws a long slanted glowing yellow underline beneath the words from left to right, then a small zigzag under it, and leaves the frame to the right; a patterned box, a takeaway coffee cup and a black-and-white checkered figurine in the background, orange LED dots along the base, sunlight shadows on the table."),
+    ('P14', 609, 672, 'effacement', "A clear LED drawing board on a white stand on a glass table in a colourful kitchen, with the glowing neon words 'Happy Summer!', a blue cloud, yellow sun rays and a small yellow flower doodle; an adult hand coming from the left wipes the board from left to right with a small grey cloth over the word 'Happy'; the letters disappear only under the cloth; the cloud, the sun rays and the flower stay."),
+    ('P15', 673, 754, 'dessin', "Close-up of a clear LED drawing board with a glowing orange smiley face outline; an adult hand coming from the right holds a white marker with a pink cap and draws the second eye, then the smile, then leaves the frame to the right; 'COOL' in yellow neon at the top right; a takeaway coffee cup behind; markers lying in front of the glowing LED base with orange dots."),
+    ('P16', 755, 810, 'dessin', "A clear LED drawing board on a white stand on a speckled white quartz kitchen counter, orange LED dots along its base, colourful markers lying in front, grey cabinets behind; an adult hand at the top left holds a white marker with a pink cap and writes a few small letters in thin glowing warm yellow neon near the top left of the board; the rest of the board stays blank."),
+    ('P17', 811, 892, 'dessin', "Top-down shot of a clear LED drawing board lying on a wood-grain table, glowing warm white at the edges, the word 'Practice' written in neon green; an adult hand in a dark sleeve, coming from the left, writes '2x2' in neon green below it, then lifts away to the top left; another hand rests still at the bottom left edge; a white cable at the bottom right."),
     ('P18', 893, 951, 'dessin', "A clear LED drawing board on a white stand in front of an open cardboard box in a kitchen; an adult hand draws a glowing yellow spiral on the board; markers lying in front."),
-    ('P19', 952, 1052, 'dessin', "Close-up of a clear LED drawing board on a white stand on a window sill lit pink; an adult hand draws a glowing yellow-orange outline doodle with a marker; colourful markers at the bottom right."),
-    ('P20', 1053, 1095, 'dessin', "Dark room: a clear LED drawing board on a stand on a marble table, covered with glowing neon drawings and words ('Visit MY showcase!', a sun, a smiley, 'I love you', 'Welcome'); an adult hand writes 'Hello' in pink neon on the left; another forearm rests at the bottom left; markers lying in front."),
-    ('P21', 1096, 1125, 'dessin', "Close-up of a clear LED drawing board on a grey table with a glowing purple flower, a yellow sun and green leaves; an adult hand colours the green leaves with a green marker; another hand rests at the bottom."),
-    ('P22', 1126, 1132, 'dessin', "Close-up of a clear LED drawing board with a glowing butterfly (white and yellow wings with orange dots, blue body), a yellow sun and green leaves; an adult hand with a marker at the right."),
-    ('P23', 1133, 1194, 'dessin', "Close-up of the glowing butterfly on the clear LED drawing board; an adult hand traces a purple outline around the wings with a purple marker; yellow sun at the top."),
-    ('P24', 1195, 1229, 'dessin', "'LED NOTE BOARD 7 COLORS' hand-lettered in glowing green and yellow neon on a clear LED drawing board on a white stand; an adult hand draws a green wavy line under '7 COLORS' with a marker; markers lying on the white table in front."),
+    ('P19', 952, 1052, 'dessin', "Close-up of a clear LED drawing board on a white stand, a pink ledge and a window with blinds behind; an adult hand coming from the right holds a white marker with an orange cap and traces over a glowing yellow-orange pumpkin outline with a small curled stem; orange LED dots along the base, colourful markers at the bottom right."),
+    ('P20', 1053, 1095, 'dessin', "Dark room: a clear LED drawing board on a stand on a marble table, its LED base glowing pink, covered with glowing neon drawings and words: a yellow sun, 'Visit MY showcase!' in blue, a blue smiley, 'Welcome!' in green, 'I love you!' in white and a blue heart; an adult hand writes the word 'Hello' in pink neon on the left, letter by letter along a line slanting upwards, then moves to the centre; another forearm rests at the bottom left; markers lying in front."),
+    ('P21', 1096, 1125, 'dessin', "Close-up of a clear LED drawing board on a light grey table with a glowing purple flower, a yellow sun with orange rays and green leaves; an adult hand coming from the right holds a white marker with a green cap and draws a glowing green zigzag line going down to the right from the flower stem; another hand rests at the bottom with one finger on the board's edge; a potted plant at the top left."),
+    ('P22', 1126, 1132, 'fixe', "Close-up of a clear LED drawing board with a glowing butterfly (white and yellow wings with orange dots, blue body), a yellow sun and green leaves; an adult hand with a marker at the right."),
+    ('P23', 1133, 1194, 'dessin', "Close-up of the glowing butterfly on the clear LED drawing board (blue body lying horizontally, white and yellow wing outlines with orange and pink dots); an adult hand coming from the top right holds a marker with a purple cap and draws two curly glowing purple antennae at the left end of the blue body, one after the other; yellow sun at the top."),
+    ('P24', 1195, 1229, 'dessin', "'LED NOTE' / 'BOARD' / '7 COLORS' hand-lettered in three lines in glowing neon on a clear LED drawing board on a white stand ('LED NOTE BOARD' in green outline with yellow glow, '7 COLORS' in multicoloured letters); an adult hand coming from the right holds a green marker and a yellow marker together and draws two parallel wavy lines at once under '7 COLORS', green above and yellow below, from left to right; markers lying on the white table in front."),
 ]
 # Clés en plus au milieu des gestes de dessin les plus visibles (+1 clé et +1 segment = +8,5 cr chacune).
-# VIDE tant que Raji n'a pas relevé le plafond. Candidates : P04 156, P05 185 et 210, P13 580 est déjà une clé,
-# P17 851, P18 908, P20 1074, P24 1212.
-CLES_EN_PLUS = {}
+# P20 1074 demandée par omar : sans elle, 1 s de Grok s'étale sur 42 images et « Hello » (5 lettres) s'écrit d'une traite,
+# le cas qui a fait naître les traits en fondu sur B001. Autres candidates si Raji relève le plafond : P04 156, P05 210,
+# P17 851, P18 908, P24 1212.
+CLES_EN_PLUS = {'P20': [1074]}
+# Phrase d'action propre à un segment (omar 14/11) : un segment d'1 s ne reçoit que le geste de SA seconde.
+CONSIGNES_SEGMENT = {
+    'P12s1': "He stays lying on his forearms, the white marker in his right hand, eyes down on the board, almost still.",
+    'P12s2': "He pushes up a little, leans towards the board and stretches his right arm to point at the board with his index finger, eyes on the board.",
+    'P12s3': "He keeps pointing; his finger moves slowly a little further across the board; eyes on the board, mouth closed.",
+    'P12s4': "His arm stays stretched out; he turns his head and looks up towards the upper left of the frame.",
+    'P12s5': "He pulls his arm back, sits up a little, holds the white marker upright in his right hand and purses his lips, looking forward.",
+}
 ANCRE = 433                          # enfant de face, bien visible : référence du nouveau visage
-ANCRE_TETE = (20, 110, 520, 830)     # tête de l'enfant dans la clé d'ancrage (repère 720 x 1280) : seul ce recadrage sert de référence
+# Tête seule, du haut des cheveux à sous le menton, oreilles comprises, SANS main ni feutre (omar : le cadre plus large
+# reprenait les avant-bras, et une référence avec la pose a fait recopier la pose sur B001). À re-mesurer sur cle-0433.png.
+ANCRE_TETE = (0, 130, 410, 710)
+ORDRE_ENFANT = [433, 404, 551, 463, 492, 522]   # ordre de tirage et de validation des clés enfant, une à une
 
-FIN_GROK = (" Keep exactly the same camera framing as the first frame, natural realistic handheld phone motion, realistic adult hands "
-            "with five fingers, light skin, short natural nails, no rings, no bracelets. No text overlay, no captions, no subtitles, "
-            "no sticker, no logo added, no watermark.")
+FIN_GROK = (" The camera goes smoothly from the framing of the first frame to the framing of the last frame with slight natural "
+            "handheld phone shake; no zoom, no cut, no extra camera move. Only what differs between the first and the last frame "
+            "changes; no hand, person, marker or object enters or leaves the frame unless the last frame shows it. Realistic adult "
+            "hands with five fingers, light skin, short natural unpolished nails, no rings, no bracelets, no watch. No text overlay, "
+            "no captions, no subtitles, no sticker, no logo added, no watermark.")
 GROK_GENRE = {
-    'dessin': (" The glowing neon line appears only exactly where the marker tip touches the board and grows continuously behind the "
-               "tip, like real ink; no line, letter or drawing fades in or out by itself; every other glowing drawing stays exactly unchanged."),
-    'effacement': (" The glowing letters disappear only exactly where the cloth wipes over them; nothing else fades in or out; every "
-                   "other glowing drawing stays exactly unchanged."),
-    'enfant': (" Same boy in every frame: same new face, same dark brown hair, same light grey sweater with navy collar. The glowing "
-               "drawings on the board stay exactly unchanged."),
-    'fixe': " Every drawing stays exactly unchanged.",
+    'dessin': (" Only the strokes that are in the last frame and not in the first frame get drawn during this second, by the marker "
+               "tip, in the marker's colour: the glowing neon line appears only exactly where the tip touches the board and grows "
+               "continuously behind it, like real ink. No line, letter or drawing fades in, fades out or moves by itself; every other "
+               "glowing drawing stays exactly unchanged."),
+    'effacement': (" The glowing letters disappear only exactly where the cloth passes over them, as the cloth moves; letters the "
+                   "cloth has not touched stay exactly as they are and nothing reappears; nothing else fades in or out; every other "
+                   "glowing drawing stays exactly unchanged."),
+    'enfant': (" Same boy in every frame: same new face, same very dark brown short hair with a short fringe, same light grey sweater "
+               "with navy collar; his face keeps its shape while he moves, no morphing. The glowing drawings on the board stay "
+               "exactly unchanged."),
+    'fixe': " Nothing is drawn or erased: every line on the board stays exactly unchanged.",
 }
 
-# ---------------------------------------------------------------- prompts des clés (Nano Banana Edit)
+# ---------------------------------------------------------------- prompts des clés (Nano Banana Edit), corrigés par omar le 14/11
 P_DEBUT = (
     "Minimal local edit of this video frame (the first image). The composition must not change at all: same camera framing, every "
     "person, arm, hand, finger, marker and object keeps exactly the same position, size, pose and cropping as in the original, "
     "including anything cut off at the edge of the frame. Do not add, remove or move any person, arm, hand, marker, object or drawing. "
     "Change ONLY these things: "
-    "1) remove completely the yellow price-tag sticker that reads 'BLACK FRIDAY' and the small round white '40% RABATT' badge at the "
-    "top centre of the frame; "
-    "2) remove completely the yellow subtitle words with a black outline in the middle of the frame; "
-    "fill both areas with exactly what is behind them, continuing what surrounds them (board, glowing lines that are visibly cut by "
-    "the sticker or the words, paper, wall, furniture, floor, hair). Continue a line only where it is visibly cut; never add a new "
-    "line, drawing, word, letter, hand or object there; ")
+    "1) remove completely the yellow price-tag sticker that reads 'BLACK FRIDAY' at the top centre of the frame, together with the "
+    "thin black circle drawn at its left end and the small round white '40% RABATT' badge at its top right; "
+    "2) if present, remove completely the yellow subtitle words with a thick black outline in the lower middle of the frame; "
+    "in both areas, rebuild only what continues from around them: the board, wall, furniture and floor, the black lines of the "
+    "drawing and the glowing neon lines that are visibly cut at the edge of the area, and any hand, finger, arm, sleeve, hair or "
+    "marker that is visibly cut by it (same pose, five fingers, same colours). Continue each of them in the simplest natural way; "
+    "never add inside these areas a line, drawing, word, letter, hand, finger or object that does not visibly continue from outside "
+    "them; ")
 P_MAINS = (
-    "3) ONLY IF an adult hand, finger or forearm is already visible: keep it exactly in place with the same pose and fingers, with "
-    "light fair skin, short natural unpolished nails, no nail polish, no rings, no bracelet, no watch, no tattoo. If no hand is "
-    "visible, do not add one; ")
+    "3) ONLY IF an adult hand, finger or forearm is already visible: keep it exactly in place with the same pose, the same fingers "
+    "and the same sleeve, with light fair skin, short natural unpolished nails, no nail polish, no rings, no bracelet, no chain, no "
+    "watch, no tattoo; an out-of-focus hand stays out of focus. If no adult hand is visible, do not add one; ")
 P_ENFANT = (
-    "4) the young boy (about 4 years old) becomes a different boy: a new face that is not the original child (different eyes, nose, "
-    "mouth and face shape), fair light skin, short straight dark brown almost black hair with a short fringe, brown eyes. He keeps "
-    "exactly the same position, size, head angle, gaze direction, mouth expression, arms, hands, fingers and marker as in the original, "
-    "and exactly the same light grey long-sleeve sweater with the navy collar, same folds. Where the sticker covered his head, "
-    "continue his new dark hair; ")
+    "4) the young boy (about 4 years old) becomes a different boy, never recognisable as the original child: completely redraw his "
+    "face with a rounder face, fuller cheeks, a small button nose, thicker straight dark eyebrows and brown eyes, fair light skin, no "
+    "freckles; his hair is very dark brown, almost black, straight, clipped short on the sides and about 3 cm long on top, combed "
+    "forward into a short fringe, flat on the head with no volume above the top of the head. He keeps exactly the same position, "
+    "size, head angle, gaze direction, mouth expression, arms, hands, fingers and white marker as in the original, and exactly the "
+    "same light grey long-sleeve sweater with the navy collar, same folds. Where the sticker covered his head, continue the same "
+    "short dark hair close to the head; where the subtitle words covered his arms, hands, fingers or marker, rebuild them as a small "
+    "child's arm and hand with five fingers in exactly the same pose; ")
 P_FIN = (
     "Everything else stays pixel-identical: same framing and camera angle, same lighting and colours, the clear acrylic LED board and "
-    "its glowing edge, the glowing neon drawings and hand-written words exactly as they are (same strokes, same shapes, same colours, "
-    "same letters, nothing completed, nothing erased, nothing redrawn), the black-and-white cartoon line drawings and the glowing "
-    "cartoon characters exactly as they are, same markers, same furniture, floor, wall and decor, printed text that belongs to the "
-    "scene left as it is. Photorealistic phone video frame, no added text, no added logo, no watermark.")
+    "its glowing edge, the glowing neon drawings and hand-written words exactly as they are outside the cleaned areas (same strokes, "
+    "same shapes, same colours, same letters; nothing completed, nothing erased, nothing redrawn), the black-and-white cartoon line "
+    "drawings and the glowing cartoon characters exactly as they are, same markers, same furniture, floor, wall and decor, printed "
+    "text that belongs to the scene left as it is unless an instruction above says otherwise. Photorealistic phone video frame, no "
+    "added text, no added logo, no watermark.")
 P_REF_ENFANT = (
-    " The second image is a close crop of the new boy: use it ONLY for his face, skin tone and dark hair, so that he is exactly the "
-    "same child. Never copy its head angle, gaze, expression, framing, light or background: the first image decides all of that.")
-# Consignes propres à une clé ou à un plan (s'ajoutent avant P_FIN)
+    " The second image is a close crop of the new boy's head: use it ONLY for his face, eyes, eyebrows, skin tone and haircut (same "
+    "very dark brown colour, same length, same fringe), so that he is exactly the same child. Never copy its head angle, gaze, "
+    "expression, framing, light or background, and never copy anything below his chin: the first image decides all of that.")
+# Consignes propres à un plan (s'ajoutent avant P_FIN) : elles disent ce qu'il y a sous la pastille, pour que toutes les clés
+# d'un même plan reconstruisent LA MÊME chose (sinon Grok fait clignoter le trait inventé, leçon B001).
+_BALLON = ("4) under the removed sticker, the glowing yellow outline of the hot air balloon continues as one smooth curve of the "
+           "same width and the thin black lines of the balloon continue straight; nothing else; ")
+_SOLEIL = "4) under the removed sticker, the glowing yellow-orange sun continues with the same short straight rays; nothing else; "
 CONSIGNES_CLE = {
-    'P24': ("5) where the sticker covered the hand-lettered neon word between 'LED' and 'BOARD', complete the word 'NOTE' in the "
-            "same glowing green-and-yellow neon hand lettering, same height and spacing as 'LED', nothing else; "),
+    'P08': _BALLON, 'P09': _BALLON, 'P10': _BALLON, 'P11': _BALLON,
+    'P12': ("5) behind the removed sticker there is only the plain light wall, the white door frame and, where it covered him, the "
+            "boy's short dark hair; "),
+    'P22': _SOLEIL, 'P23': _SOLEIL,
+    'P24': ("4) the first line of hand lettering reads 'LED NOTE': the word 'NOTE', to the right of 'LED', is partly hidden by the "
+            "sticker and only its lower part is visible; redraw only the hidden upper parts of its letters so that it reads 'NOTE', "
+            "in the same glowing green outline with warm yellow inner glow, same letter height, stroke width and slant as 'LED', "
+            "joining exactly the visible lower strokes; the visible strokes, 'LED', 'BOARD' and '7 COLORS' stay untouched; "),
 }
-NEUTRALISER_DIOR = False   # P13 : marque « DIOR » imprimée sur la boîte du fond. Question posée à Raji ; False = on garde la source.
+NEUTRALISER_DIOR = False   # P13 : « DIOR » imprimé sur la boîte du fond. omar conseille True ; décision de Raji. False = source gardée.
 if NEUTRALISER_DIOR:
-    CONSIGNES_CLE['P13'] = "5) the printed brand name on the patterned box at the left becomes plain pattern without any letters; "
+    CONSIGNES_CLE['P13'] = ("4) the printed letters 'DIOR' on the patterned box at the top left disappear: the box surface continues "
+                            "with the same beige-and-brown printed pattern, without any letters; ")
 
 # ---------------------------------------------------------------- découpage
 def plan_de(i):
@@ -150,7 +187,8 @@ def segments():
         ks = sorted({a + round(k * (b - a) / n) for k in range(n + 1)} | set(CLES_EN_PLUS.get(pid, [])))
         for k in range(len(ks) - 1):
             out.append({'id': f'{pid}s{k + 1}', 'plan': pid, 'genre': genre, 'ka': ks[k], 'kb': ks[k + 1],
-                        'fin_plan': k == len(ks) - 2, 'prompt': prompt + GROK_GENRE[genre] + FIN_GROK})
+                        'fin_plan': k == len(ks) - 2,
+                        'prompt': prompt + ''.join(' ' + c for c in [CONSIGNES_SEGMENT.get(f'{pid}s{k + 1}')] if c) + GROK_GENRE[genre] + FIN_GROK})
     return out
 
 
@@ -322,8 +360,10 @@ def cles(choix, refaire, motif, dry):
     if enfant:
         if not (CLES / f'cle-{ANCRE:04d}.png').exists(): sys.exit("clé d'ancrage absente : lancer d'abord 'cles ancre'")
         Image.open(CLES / f'cle-{ANCRE:04d}.png').crop(ANCRE_TETE).save(CLES / 'ancre-tete.png')
+    for i in sorted(enfant, key=ORDRE_ENFANT.index):   # une à une, dans l'ordre d'omar ; 'verif P12' entre deux
+        print(retoucher(i, refaire, motif), flush=True)
     with ThreadPoolExecutor(4) as ex:
-        for l in ex.map(lambda i: retoucher(i, refaire, motif), ids): print(l, flush=True)
+        for l in ex.map(lambda i: retoucher(i, refaire, motif), [i for i in ids if i not in enfant]): print(l, flush=True)
     print(f'dépense cumulée de la créa : {depense_cumulee():g} / {PLAFOND:g}')
 
 
@@ -420,6 +460,14 @@ def verif(choix):
             d.text((x + 3, 20), f"écart {r['ecart']} traits {r['traits_iou']} pastille {r['pastille_reste']} texte {r['texte_reste']}", fill='black', font=F)
             d.text((x + 3, TH + 44), ('; '.join(r['alertes']) or 'aucune alerte')[:60], fill='red' if r['alertes'] else 'green', font=F)
         im.save(VERIF / f'verif-{pid}.jpg', quality=86)
+        # zone reconstruite sous la pastille, clés du plan côte à côte, agrandie x2 : toutes doivent montrer la même chose
+        x0, y0, x1, y1 = PASTILLE; zw, zh = (x1 - x0) * 2 // 3, (y1 - y0) * 2 // 3
+        zp = Image.new('RGB', (zw * len(ks), zh * 2 + 24), 'white'); d = ImageDraw.Draw(zp)
+        for j, i in enumerate(ks):
+            zp.paste(Image.open(CLES / f'orig-{i:04d}.png').crop(PASTILLE).resize((zw, zh)), (j * zw, 24))
+            zp.paste(Image.open(CLES / f'cle-{i:04d}.png').crop(PASTILLE).resize((zw, zh)), (j * zw, 24 + zh))
+            d.text((j * zw + 3, 3), f'{i} : source (haut) | clé (bas)', fill='red', font=F)
+        zp.save(VERIF / f'zone-pastille-{pid}.jpg', quality=88)
     enf = [i for i in ids if plan_de(i)[3] == 'enfant']
     if enf:   # même enfant sur toutes ses clés ? (planche des visages, jugée à l'œil par omar)
         im = Image.new('RGB', (230 * len(enf), 330), 'white'); d = ImageDraw.Draw(im)

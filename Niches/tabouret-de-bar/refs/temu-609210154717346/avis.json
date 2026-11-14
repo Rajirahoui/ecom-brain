@@ -1,0 +1,23 @@
+{
+ "goodsId": "609210154717346",
+ "total": 1,
+ "lus": 1,
+ "avis": [
+  {
+   "id": "74804970565701794",
+   "score": 5,
+   "texte": "magnifique de très bonne qualité solide très belle couleur",
+   "nom": "DAMIEN DESAGE",
+   "date": "le 3 nov. 2026",
+   "variante": "Vert",
+   "photos": [],
+   "goodsId": "609210154717346"
+  }
+ ],
+ "similaires_ecartes": 0,
+ "urls": [
+  "https://www.temu.com/fr-en/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr-en/api/bg/engels/reviews/similar/list",
+  "https://www.temu.com/fr-en/api/bg/engels/reviews/info"
+ ]
+}

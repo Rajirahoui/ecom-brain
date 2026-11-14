@@ -91,7 +91,24 @@ def _medias_original(sa, handle: str) -> list[str]:
     return [m["image"]["url"] for m in n[0]["media"]["nodes"] if m.get("image")]
 
 
+def erreurs_copie(slug: str) -> list[str]:
+    """Erreurs du contrôle SEO (tb_descriptions_seo) pour une copie, description rendue."""
+    import tb_collections_seo as tc
+    import tb_descriptions_seo as ds
+    toutes = toutes_les_fiches()
+    f = next(x for x in toutes if x["slug"] == slug)
+    existants = set(ds.produits_existants())
+    s = ds.suivants(toutes, [h for _, h in tc._menu()], existants)
+    titres = {x["handle"]: x["titre"] for x in toutes}
+    html = ds.insecables(ds.rendre(f["description_html"], s[f["handle"]], titres[s[f["handle"]]]))
+    return ds.controler(html, f["tags"][0], s[f["handle"]], existants, {h for _, h in tc._menu()},
+                        tc.lire_semantique().get(f["tags"][0], []), "chaise" if f["titre"].lower().startswith("chaise") else "tabouret")
+
+
 def pousser_copie(slug: str) -> str:
+    erreurs = erreurs_copie(slug)
+    if erreurs:
+        raise ValueError(f"{slug} : copie non envoyée, contrôle SEO en échec : {erreurs}")
     import shopify_admin as sa
     import tb_produits as tp
     import tb_descriptions_seo as ds

@@ -35,5 +35,12 @@ def test_handle_sans_accents_ni_ponctuation():
     assert c.handle_depuis_titre("Tabouret de bar blanc et bois, 75,5 cm") == "tabouret-de-bar-blanc-et-bois-75-5-cm"
 
 
+def test_une_copie_non_conforme_n_est_pas_envoyee(monkeypatch):
+    import pytest
+    monkeypatch.setattr(c, "erreurs_copie", lambda slug: ["mots : 150 (220 à 500)"])
+    with pytest.raises(ValueError, match="mots : 150"):
+        c.pousser_copie("chaise-velours-noire")
+
+
 def test_original_perd_le_tag_de_la_collection_de_sa_copie():
     assert c.tags_original(ORIG["tags"], ["chaise-de-bar-noire"]) == ["tabouret-de-bar-velours", "tabouret-de-bar-noir"]
