@@ -856,4 +856,6 @@ Prochaine passe : coach-trendtrack — par le SITE (budget API de Raji presque �
 
 - 14/11 ≈ 22h14 — **Meta** — splendorosa.com (IT) vend le même collant polaire effet nu que ninonand.com (validé), depuis le 16/10 → 16/11 (2e boutique) ; oakforge.store (verre à whisky chêne, 03/11) → à surveiller ; colette-confort.ca, japanderm.com (accueil), gloriousdawn.com (généraliste) → rejetés. **TT C4 langue fr p2** → en file.
 
+- 14/11 ≈ 22h23 — ✅ **VALIDÉ (boutique) : cafora.shop** — percolateur électrique classique (150 actives, 0 inactive, 1re 10/09, 35/110 de plus d'un mois) · fiche https://cafora.shop/products/the-cafora-classic-electric-percolator · pubs https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=cafora.shop. tivanne.com (bracelet couronne d'épines), kountr.shop (compteur de billets), denturewell.com (rebasage dentier) → à surveiller ; mitstolz.com, zonejerseystore.com → rejetés. **TT C24 p2** : 20 en file.
+
 Prochaine passe : Meta reprend à 16h58 (témoin puis file « coachs » : kurohealth.de, izvorulsanatatii.ro…). TT : C11 niche Électronique, C12 Sports & Plein air, C13 Auto, C14 Beauté, puis Bébé (nicheSubs), puis langues de / es / it / nl, prix du best-seller 30-100, Pépites (weekly-gems) et Top Scaling ; pages 2 de C2, C3, C8 quand les niches seront faites.

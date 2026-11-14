@@ -110202,9 +110202,22 @@
   },
   "priorite": "coachs",
   "rang": -8839,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T20:37:10+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 177,
+   "lues": 110,
+   "plus_ancienne": "2026-10-31",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T22:22+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=tivanne.com"
+  },
+  "revoir_le": "2026-12-01",
+  "note_meta": "bracelet couronne d épines, depuis le 31/10"
  },
  {
   "domaine": "mitstolz.com",
@@ -110236,9 +110249,21 @@
   },
   "priorite": "coachs",
   "rang": -8838,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T20:37:10+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 144,
+   "lues": 130,
+   "plus_ancienne": "2026-09-07",
+   "plus_1_mois": 3,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T22:22+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=mitstolz.com"
+  },
+  "note_meta": "vêtements, pubs vers des collections"
  },
  {
   "domaine": "kountr.shop",
@@ -110263,9 +110288,22 @@
   },
   "priorite": "coachs",
   "rang": -8837,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T20:37:10+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 213,
+   "lues": 80,
+   "plus_ancienne": "2026-10-25",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T22:22+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=kountr.shop"
+  },
+  "revoir_le": "2026-11-25",
+  "note_meta": "compteur de billets, pubs à son nom depuis le 25/10"
  },
  {
   "domaine": "zonejerseystore.com",
@@ -110290,9 +110328,21 @@
   },
   "priorite": "coachs",
   "rang": -8836,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T20:42:18+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": null,
+   "lues": 0,
+   "plus_ancienne": null,
+   "plus_1_mois": null,
+   "plus_3_mois": null,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T22:22+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=zonejerseystore.com"
+  },
+  "note_meta": "contrefaçon (maillots / produits de clubs de football)"
  },
  {
   "domaine": "denturewell.com",
@@ -110318,13 +110368,26 @@
   },
   "priorite": "coachs",
   "rang": -8835,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T20:42:18+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 156,
+   "lues": 107,
+   "plus_ancienne": "2026-10-15",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T22:22+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=denturewell.com"
+  },
+  "revoir_le": "2026-11-16",
+  "note_meta": "rebasage de dentier (DentureWell), depuis le 15/10 → relire le 16/11"
  },
  {
   "domaine": "cafora.shop",
-  "produit": "The Cafora™ Classic Electric Percolator",
+  "produit": "Percolateur électrique classique (Cafora)",
   "fiche": "https://cafora.shop/products/the-cafora-classic-electric-percolator",
   "prix": 39.99,
   "devise": "USD",
@@ -110351,9 +110414,22 @@
   },
   "priorite": "coachs",
   "rang": -8834,
-  "statut": "a-valider",
+  "statut": "valide",
   "ajoute_le": "2026-11-14T20:42:18+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 150,
+   "lues": 110,
+   "plus_ancienne": "2026-09-10",
+   "plus_1_mois": 35,
+   "plus_3_mois": 0,
+   "liens": "110× the-cafora-classic-electric-percolator",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T22:22+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=cafora.shop"
+  },
+  "note_meta": "✅ VALIDÉ 14/11 22h23 (boutique) : 150 actives, 0 inactive, 1re pub 10/09, 35/110 de plus d un mois, 0 de plus de 3 mois, vers la fiche. Percolateur électrique classique (Cafora).",
+  "valide_le": "2026-11-14"
  },
  {
   "domaine": "vontario.com",
@@ -122596,6 +122672,614 @@
   "rang": 1536,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:15:09+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "rileycallieresources.com.au",
+  "produit": "What You Didn't Consider Cards",
+  "fiche": "https://rileycallieresources.com.au/products/what-you-didnt-consider-cards",
+  "prix": 44.95,
+  "devise": "AUD",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h21) p2",
+  "tt": {
+   "ads": 15,
+   "fiches": 420,
+   "creation": "2026-09-20",
+   "w1": "2026-10-26",
+   "visites": 4919,
+   "courbe": [
+    14,
+    13,
+    14
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1537,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:22:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "hypno-casa.sklep.pl",
+  "produit": "Podwójny zapach do suszarki Orchidea Wash",
+  "fiche": "https://hypno-casa.sklep.pl/products/podwojny-zapach-do-suszarki-orchidea-wash",
+  "prix": 66,
+  "devise": "PLN",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h21) p2",
+  "tt": {
+   "ads": 12,
+   "fiches": 167,
+   "creation": "2026-09-10",
+   "w1": "2026-05-18",
+   "visites": 666,
+   "courbe": [
+    180,
+    187,
+    187,
+    189,
+    190,
+    193,
+    195,
+    197,
+    197,
+    198,
+    202,
+    203,
+    205,
+    207,
+    209,
+    209,
+    210,
+    212,
+    214,
+    218,
+    70,
+    8,
+    8,
+    7,
+    10,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1538,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:22:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "linelockequipment.com",
+  "produit": "2014 SDLG LG938L",
+  "fiche": "https://linelockequipment.com/products/2014-sdlg-lg938l-vlg0938lvd9025825",
+  "prix": 56995,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h21) p2",
+  "tt": {
+   "ads": 10,
+   "fiches": 27,
+   "creation": "2026-08-27",
+   "w1": "2026-10-12",
+   "visites": 1987,
+   "courbe": [
+    6,
+    6,
+    6,
+    10,
+    1
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1539,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:22:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "puzzleparfum.com",
+  "produit": "Discovery Set 5×2.5 ml",
+  "fiche": "https://puzzleparfum.com/products/discovery-set-5x2-5-ml",
+  "prix": 1960,
+  "devise": "TRY",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h21) p2",
+  "tt": {
+   "ads": 10,
+   "fiches": 25,
+   "creation": "2026-10-04",
+   "w1": "2026-11-09",
+   "visites": 250,
+   "courbe": [
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1540,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:22:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "oishiiactive.com",
+  "produit": "Oishii Rei Flow Flare Tayt Siyah",
+  "fiche": "https://oishiiactive.com/products/oishii-rei-flow-flare-tayt-siyah-273",
+  "prix": 1444.92,
+  "devise": "TRY",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h21) p2",
+  "tt": {
+   "ads": 24,
+   "fiches": 280,
+   "creation": "2026-09-09",
+   "w1": "2026-10-12",
+   "visites": 883,
+   "courbe": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    22,
+    36,
+    27,
+    23,
+    26
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1541,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:22:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "cynthiapamplona.com.br",
+  "produit": "Anel Dedinho Letra Cravejada",
+  "fiche": "https://cynthiapamplona.com.br/products/anel-dedinho-letra-cravejada",
+  "prix": 50,
+  "devise": "BRL",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h21) p2",
+  "tt": {
+   "ads": 13,
+   "fiches": 4901,
+   "creation": "2026-09-16",
+   "w1": "2026-11-02",
+   "visites": 1012,
+   "courbe": [
+    13,
+    13
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1542,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:22:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mybeet.pl",
+  "produit": "MyBeet Ekstrakt z Buraka",
+  "fiche": "https://mybeet.pl/products/mybeet-ekstrakt-z-buraka",
+  "prix": 99.99,
+  "devise": "PLN",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h21) p2",
+  "tt": {
+   "ads": 28,
+   "fiches": 3,
+   "creation": "2026-08-16",
+   "w1": "2026-08-17",
+   "visites": 2156,
+   "courbe": [
+    29,
+    27,
+    31,
+    40,
+    50,
+    58,
+    74,
+    75,
+    78,
+    82,
+    96,
+    99,
+    119
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1543,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:22:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lorekiliff.com",
+  "produit": "MagSafe Özellikli Premium Tech Dokuma Kılıf Burgonya",
+  "fiche": "https://lorekiliff.com/products/magsafe-ozellikli-premium-tech-dokuma-kilif-burgonya",
+  "prix": 1299.99,
+  "devise": "TRY",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h21) p2",
+  "tt": {
+   "ads": 11,
+   "fiches": 160,
+   "creation": "2026-08-18",
+   "w1": "2026-09-07",
+   "visites": 1683,
+   "courbe": [
+    4,
+    3,
+    6,
+    8,
+    8,
+    5,
+    6,
+    7,
+    8,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1544,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:22:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ateliersanders.fr",
+  "produit": "Lexique Rolex — Gaspard Sanders",
+  "fiche": "https://ateliersanders.fr/products/lexique-rolex-gaspard-sanders",
+  "prix": 39.9,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h21) p2",
+  "tt": {
+   "ads": 15,
+   "fiches": 2,
+   "creation": "2026-08-28",
+   "w1": "2026-11-02",
+   "visites": 811,
+   "courbe": [
+    10,
+    15
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1545,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:22:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "easyramenmaking.com",
+  "produit": "The Complete Homemade Ramen Making Guidebook",
+  "fiche": "https://easyramenmaking.com/products/the-complete-homemade-ramen-making-guidebook",
+  "prix": 0,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h21) p2",
+  "tt": {
+   "ads": 13,
+   "fiches": 24,
+   "creation": "2026-08-28",
+   "w1": "2026-09-21",
+   "visites": 1458,
+   "courbe": [
+    13,
+    19,
+    26,
+    24,
+    19,
+    9,
+    6,
+    15
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1546,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:22:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "gaucheria.com.br",
+  "produit": "Guaipeca - Marca de Fala (Atacado)",
+  "fiche": "https://gaucheria.com.br/products/guaipeca-marca-de-fala-atacado",
+  "prix": 139.9,
+  "devise": "BRL",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h21) p2",
+  "tt": {
+   "ads": 14,
+   "fiches": 100,
+   "creation": "2026-08-18",
+   "w1": "2026-09-21",
+   "visites": 844,
+   "courbe": [
+    1,
+    1,
+    3,
+    5,
+    8,
+    6,
+    9,
+    12,
+    10,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1547,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:22:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "onella.co",
+  "produit": "Tinnita™ de Onella | Di adiós a los pitidos en los oídos en segundos",
+  "fiche": "https://onella.co/products/tinnita",
+  "prix": 69.9,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h21) p2",
+  "tt": {
+   "ads": 13,
+   "fiches": 1,
+   "creation": "2026-10-13",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    13,
+    13,
+    14
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1548,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:22:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "miroxo-shop.com",
+  "produit": "UMAY Walking Pad Treadmill with 30% Incline",
+  "fiche": "https://miroxo-shop.com/products/umay-walking-pad-treadmill-with-30-incline",
+  "prix": 69.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h21) p2",
+  "tt": {
+   "ads": 13,
+   "fiches": 1,
+   "creation": "2026-08-19",
+   "w1": "2026-08-17",
+   "visites": 0,
+   "courbe": [
+    3,
+    0,
+    2,
+    1,
+    0,
+    2,
+    8,
+    14,
+    2,
+    7,
+    11,
+    2,
+    5
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1549,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:22:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "levue.fi",
+  "produit": "Apex Focus - Maksimaalinen tarkkuus, täydellinen mukavuus",
+  "fiche": "https://levue.fi/products/apex-focus-maksimaalinen-tarkkuus-taydellinen-mukavuus",
+  "prix": 49.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h21) p2",
+  "tt": {
+   "ads": 21,
+   "fiches": 5,
+   "creation": "2026-10-21",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    10,
+    16,
+    21,
+    23
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1550,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:22:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "decorbela.sk",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h21) p2",
+  "tt": {
+   "ads": 13,
+   "fiches": 7,
+   "creation": "2026-08-27",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    9,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1551,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:22:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "monflocon.fr",
+  "produit": "CaféClic – L'appareil latte art qui dessine sur la mousse de votre café",
+  "fiche": "https://monflocon.fr/products/cappuclic-appareil-latte-art",
+  "prix": 59,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h21) p2",
+  "tt": {
+   "ads": 24,
+   "fiches": 12,
+   "creation": "2026-10-12",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    4,
+    7,
+    20,
+    40,
+    35
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1552,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:22:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "wiari.com",
+  "produit": "Three-in-one waterproof and rainproof ski jacket",
+  "fiche": "https://wiari.com/products/100",
+  "prix": 19.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h21) p2",
+  "tt": {
+   "ads": 10,
+   "fiches": 18,
+   "creation": "2026-09-16",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    13,
+    10,
+    5,
+    5
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1553,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:22:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "taviquo.com",
+  "produit": "NFC Google Review Cards Supplier access",
+  "fiche": "https://taviquo.com/products/https-taviquo-com",
+  "prix": 9.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h21) p2",
+  "tt": {
+   "ads": 26,
+   "fiches": 3,
+   "creation": "2026-08-27",
+   "w1": "2026-08-24",
+   "visites": 0,
+   "courbe": [
+    3,
+    7,
+    17,
+    39,
+    46,
+    84,
+    90,
+    56,
+    40,
+    28,
+    20,
+    24
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1554,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:22:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "furyjersey.com",
+  "produit": "Barcelona Combo 26/27 - Home, Away and Third",
+  "fiche": "https://furyjersey.com/products/barcelona-combo-third-2026-27-jersey",
+  "prix": 89.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h21) p2",
+  "tt": {
+   "ads": 21,
+   "fiches": 3622,
+   "creation": "2026-10-01",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    11,
+    3,
+    10,
+    4,
+    4,
+    13
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1555,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:22:31+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "blisstalab.myshopify.com",
+  "produit": "Corbel",
+  "fiche": "https://blisstalab.myshopify.com/products/corbel",
+  "prix": 49000,
+  "devise": "ARS",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h21) p2",
+  "tt": {
+   "ads": 24,
+   "fiches": 1,
+   "creation": "2026-10-14",
+   "w1": "2026-10-12",
+   "visites": 16998,
+   "courbe": [
+    3,
+    7,
+    5,
+    22,
+    21
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1556,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:22:31+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
