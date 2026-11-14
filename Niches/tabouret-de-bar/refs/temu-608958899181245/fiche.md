@@ -34,4 +34,7 @@ Grand Confort : Ces tabourets de bar sont très confortables grâce à leur doss
 Forts et robustes : Les tabourets de bar hauts avec dossiers sont fabriqués en bois de hêtre et en acier, ce qui les rend solides et stables. Pour une meilleure stabilité, ils sont équipés de patins antidérapants
 Spécifications du tabouret de cuisine : Dimensions globales : 43L x 43l x 91H cm, Capacité de charge : 120 kg, Assemblage requis
 
+## Avis clients — 0 récupérés sur 0, 0 photos : voir avis.md
+
+
 Photos : 5 en galerie, 9 dans la description (dossier detail/).

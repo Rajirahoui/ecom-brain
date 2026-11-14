@@ -2,7 +2,7 @@
  "url": "https://www.temu.com/fr-en/-luxury-adjustable-bar-stools-burgundy-artificial-leather-with--for-kitchen-and-commercial-use-49-7-45-110cm-g-609305449307373.html",
  "goodsId": 609305449307373,
  "name": "2ème Ensemble de Tabourets de Bar de Luxe Réglables Cuir Artificiel Bordeau avec Cadre Doré pour Cuisine et Usage Commercial 49.7*45*110Cm",
- "price": "147,16€",
+ "price": "116,01€",
  "sold": 0,
  "gallery": [
   "https://img-eu.kwcdn.com/local-goods-img/ca55f4a9/a31c51da-2b51-4c43-a1e2-ed94ff2327ca/bff4e15a4010ef17ccedc9da484df10d.jpeg.a.jpg",
@@ -183,10 +183,15 @@
  "sku": [
   {
    "spec": "Articles:Rouge + PU",
-   "price": "147,16€",
+   "price": "116,01€",
    "stock": 40
   }
  ],
- "review": {},
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 11,
+  "boutique_score": 3.9
+ },
  "reviews": []
 }
