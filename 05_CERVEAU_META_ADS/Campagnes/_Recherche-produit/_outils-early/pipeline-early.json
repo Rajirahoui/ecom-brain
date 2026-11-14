@@ -66981,9 +66981,23 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T02:58:32+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 10,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-03",
+   "liens": "10 vers l'advertorial /blogs/news/7-redenen-alleen-nog-acacia (page « Dagelijkse Gezondheidsimpulsen »), du 03/11",
+   "note": "trop jeune (03/11) et trop petit (10 actives)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=velunira.nl",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-03"
  },
  {
   "domaine": "3611q9-95.myshopify.com",
@@ -67005,9 +67019,23 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T02:58:32+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 12,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-01",
+   "liens": "10 vers /products/ecouteurs-bluetooth-traducteur-gn + 2 vers une fontaine-théière flottante (pages Nimba+, Profitia), depuis le 01/11",
+   "note": "trop jeune (01/11) et trop petit (12 actives)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=3611q9-95.myshopify.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-01"
  },
  {
   "domaine": "chileencasa.com",
@@ -67029,9 +67057,25 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T02:58:32+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 8,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": false,
+   "plus_ancienne_pub": "2026-11-12",
+   "liens": "4 /products/lymphoria-gotas-2x1 + 4 /products/berberina-gotas-2x1 (page Chileencasa), du 12/11",
+   "note": "compléments : hors règles",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=chileencasa.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "raison": "hors règles (compléments) : les 8 pubs actives (12/11) vendent des gouttes Lymphoria et des gouttes de berbérine, pas la bâche vue dans TT",
+  "produit_pubs": "gouttes Lymphoria (4) et gouttes de berbérine (4) = compléments",
+  "rejete_le": "2026-11-14"
  },
  {
   "domaine": "writejoy.store",
@@ -67054,9 +67098,24 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T02:58:32+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 20,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-10-29",
+   "liens": "20 vers /products/cuadernos-magicos-reutilizables-set-de-4-en-es (page WriteJoy), depuis le 29/10",
+   "note": "trop jeune (29/10) et trop petit (20 actives)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=writejoy.store",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-28",
+  "produit_pubs": "cahiers magiques réutilisables, lot de 4 (/products/cuadernos-magicos-reutilizables-set-de-4-en-es), pas l'adaptateur de crayon vu dans TT (qui est le cadeau du pack)"
  },
  {
   "domaine": "ca.tailsandcoshop.com",
@@ -67079,9 +67138,23 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T02:58:32+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 15,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-10-29",
+   "liens": "15 vers /products/tapis-auto-chauffant-pour-chat (page Tails & Company), depuis le 29/10",
+   "note": "trop jeune (29/10) et trop petit (15 actives)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=ca.tailsandcoshop.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-28"
  },
  {
   "domaine": "asimplificasa.com",
@@ -67103,9 +67176,24 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T02:58:32+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 29,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": false,
+   "plus_ancienne_pub": "2026-11-06",
+   "liens": "15 /pages/norvo-foam + 14 /pages/croqui (page Simplificasa), depuis le 06/11",
+   "note": "trop jeune (06/11) et trop petit (29 actives)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=asimplificasa.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-06",
+  "produit_pubs": "Norvo Foam (15) et Croqui (14), via des pages d'offre ; pas la machine à coudre vue dans TT ; nature à préciser"
  },
  {
   "domaine": "jyrkon.shop",
@@ -67128,9 +67216,24 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T03:03:34+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 10,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": false,
+   "plus_ancienne_pub": "2026-11-13",
+   "liens": "10 vers la boîte bento isotherme (page Richardson-mc), du 13/11",
+   "note": "trop jeune (13/11) et trop petit (10 actives)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=jyrkon.shop",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-13",
+  "produit_pubs": "boîte à repas isotherme 3 compartiments (/products/insulated-bento-lunch-box-thermos-3-compartments), pas les housses de siège vues dans TT"
  },
  {
   "domaine": "zeolora.com",
