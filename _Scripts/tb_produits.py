@@ -106,6 +106,8 @@ def traiter(slug: str) -> None:
     if fautifs:
         raise ValueError(f"{slug} : titres sans « tabouret de bar » dans la description : {fautifs}")
     existant = produit_existant(f["handle"])
+    from tb_descriptions_seo import description_rendue
+    f["description_html"] = description_rendue(f)  # lien vers le produit suivant + espaces insécables
     fichiers = None
     if not existant or not existant["media"]["nodes"]:
         imgs = images_carrousel(f["carrousel"])

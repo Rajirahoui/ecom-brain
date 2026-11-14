@@ -37,11 +37,35 @@ def insecables(html: str) -> str:
     return "".join(m if m.startswith("<") else re.sub(r" ([?!:;])", " \\1", m) for m in morceaux)
 
 
-def boucle(fiches: list[dict], ordre_menu: list[str]) -> dict[str, str]:
-    """handle -> handle du produit suivant, en boucle fermée (collection mère dans l'ordre du menu, puis handle)."""
+REPERE = "{{PRODUIT_SUIVANT}}"
+
+
+def suivants(fiches: list[dict], ordre_menu: list[str], existants: set[str]) -> dict[str, str]:
+    """handle -> handle du prochain produit EXISTANT de la boucle fermée (collection mère dans l'ordre du menu, puis handle).
+
+    Une fiche pas encore créée est sautée : un produit en ligne ne lie jamais une page qui n'existe pas.
+    """
     rang = {h: i for i, h in enumerate(ordre_menu)}
-    ordre = sorted(fiches, key=lambda f: (rang.get(f["tags"][0], len(rang)), f["handle"]))
-    return {f["handle"]: ordre[(i + 1) % len(ordre)]["handle"] for i, f in enumerate(ordre)}
+    ordre = [f["handle"] for f in sorted(fiches, key=lambda f: (rang.get(f["tags"][0], len(rang)), f["handle"]))]
+    out = {}
+    for i, h in enumerate(ordre):
+        for k in range(1, len(ordre)):
+            c = ordre[(i + k) % len(ordre)]
+            if c in existants:
+                out[h] = c
+                break
+    return out
+
+
+def boucle(fiches: list[dict], ordre_menu: list[str]) -> dict[str, str]:
+    """Boucle fermée sur toutes les fiches (toutes supposées existantes)."""
+    return suivants(fiches, ordre_menu, {f["handle"] for f in fiches})
+
+
+def rendre(html: str, handle: str, titre: str) -> str:
+    """Remplace le repère par un lien vers le produit suivant, ancré sur son titre (mot-clé du produit cible)."""
+    ancre = titre[:1].lower() + titre[1:]
+    return html.replace(REPERE, f'<a href="/products/{handle}">{ancre}</a>')
 
 
 def controler(html: str, mere: str, suivant: str, produits: set[str], collections: set[str], semantique: list[str]) -> list[str]:
@@ -125,15 +149,27 @@ def activer(pid: str, publication: str) -> None:
         raise RuntimeError(r["userErrors"])
 
 
+def description_rendue(f: dict) -> str:
+    """Description prête à envoyer pour une fiche (utilisée aussi par tb_produits.py à la création)."""
+    import tb_collections_seo as tc
+    toutes = [json.loads(p.read_text(encoding="utf-8")) for p in sorted(FICHES.glob("*.json"))]
+    s = suivants(toutes, [h for _, h in tc._menu()], set(produits_existants()))
+    titres = {x["handle"]: x["titre"] for x in toutes}
+    h = s.get(f["handle"])
+    html = rendre(f["description_html"], h, titres[h]) if h else f["description_html"].replace(REPERE, "")
+    return insecables(html)
+
+
 def main(args: list[str]) -> int:
     import tb_collections_seo as tc
     sys.stdout.reconfigure(encoding="utf-8")
     push, act = "--push" in args, "--activer" in args
     slugs = [a for a in args if not a.startswith("--")]
     existants = produits_existants()
-    fiches = [json.loads(p.read_text(encoding="utf-8")) for p in sorted(FICHES.glob("*.json"))]
-    fiches = [f for f in fiches if f["handle"] in existants]
-    suiv = boucle(fiches, [h for _, h in tc._menu()])
+    toutes = [json.loads(p.read_text(encoding="utf-8")) for p in sorted(FICHES.glob("*.json"))]
+    suiv = suivants(toutes, [h for _, h in tc._menu()], set(existants))
+    titres = {f["handle"]: f["titre"] for f in toutes}
+    fiches = [f for f in toutes if f["handle"] in existants]
     sem = tc.lire_semantique()
     collections = {h for _, h in tc._menu()}
     par_slug = {f["slug"]: f for f in fiches}
@@ -143,7 +179,7 @@ def main(args: list[str]) -> int:
         if f is None:
             print(f"{s} : pas encore créé sur Shopify, ignoré")
             continue
-        html = insecables(f["description_html"])
+        html = insecables(rendre(f["description_html"], suiv[f["handle"]], titres[suiv[f["handle"]]]))
         e = controler(html, f["tags"][0], suiv[f["handle"]], set(existants), collections, sem.get(f["tags"][0], []))
         for x in e:
             print(f"{s} : {x}")
