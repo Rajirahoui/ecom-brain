@@ -62206,9 +62206,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T00:48:34+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens": "mot-clé simple pollué (« innowacyjne » = « innovant » en polonais, compteur 856, aucune des 95 lues vers le domaine) ; expression exacte « innowacyjne.com » : 0",
+   "note": "0 pub active réelle",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=innowacyjne.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "tronchettoefesto.com",
@@ -62802,10 +62814,22 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T00:53:41+01:00",
   "par": "session principale (TT sans agent)",
-  "note": "microfibre Épurelle, FR, 57 ads TT au total, courbe régulière"
+  "note": "microfibre Épurelle, FR, 57 ads TT au total, courbe régulière",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens": "« xn--purelle-9xa.com » : 0 ; « épurelle.com » : 2 pubs d'une autre marque (Epurelle.Official, epurelle.co.in, Inde)",
+   "note": "0 pub active vers épurelle.com",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=xn--purelle-9xa.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "amaroshop.com",
@@ -63137,9 +63161,20 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T01:03:22+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=gripbloc.pl",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "labelle-randonnee.fr",
@@ -63291,9 +63326,20 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T01:03:22+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=tercerset.es",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "orsalina.com",
@@ -63345,9 +63391,23 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T01:03:22+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-12-12",
+  "produit_pubs": "chaleco Zyrox (gilet)",
+  "meta": {
+   "actives": 2,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "plus_ancienne_pub": "2026-11-12",
+   "liens": "1 vers /products/chaleco-zyrox (12/11), 1 vers instagram (13/11)",
+   "note": "trop jeune et trop petit",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=zyroxstore.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "caracessory-store.myshopify.com",
@@ -63590,9 +63650,20 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T01:08:18+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=shopmainola.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "getdriveplus.com",
@@ -63615,9 +63686,20 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T01:08:18+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=getdriveplus.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "modla.es",
@@ -63981,10 +64063,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T01:13:30+01:00",
   "par": "session principale (TT sans agent)",
-  "note": "écouteurs traducteurs, 40 ads TT au total, montée 8 → 29"
+  "note": "écouteurs traducteurs, 40 ads TT au total, montée 8 → 29",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=siorava.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "raticus.com",
@@ -64131,9 +64224,23 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T01:18:26+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-12-11",
+  "meta": {
+   "actives": 14,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-11",
+   "liens": "14 vers /products/gelkuddar-till-horselkapor (pages Arbetskomfort et Arbejdskomfort.dk), depuis le 11/11 ; le mot-clé ramène aussi 1 pub de dk-tec.dk",
+   "note": "trop jeune (11/11) et trop petit (14 actives)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=arbejdskomfort.dk",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "montaireco.com",
@@ -66830,5 +66937,30 @@
   "ajoute_le": "2026-11-14T03:28:24+01:00",
   "par": "session principale (TT sans agent)",
   "note": "mini-mur d'escalade qui tient dans la main, FR : 36 ads TT, 16 → 30 depuis le 02/11 (boutique du 23/10) ; même produit que gripbloc.pl et gripnex-de.com"
+ },
+ {
+  "domaine": "umipaws.de",
+  "produit": "3 Mahlzeiten für gerettete Katzen ❤️",
+  "fiche": "https://umipaws.de/products/spende-3-mahlzeiten",
+  "prix": 0,
+  "devise": "EUR",
+  "niche": "sans niche",
+  "passe": "site : langue de, ≥ 30 ads (créées depuis le 15/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 91,
+   "fiches": 3,
+   "creation": "2026-11-04",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    14,
+    72
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T03:38:20+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "animaux, DE : 91 ads TT, 14 → 72 depuis le 02/11 (boutique du 04/11) ; best-seller TT = don « 3 repas pour chats sauvés » : produit réel à préciser"
  }
 ]
