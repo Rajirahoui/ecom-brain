@@ -717,4 +717,6 @@ Prochaine passe : coach-trendtrack — par le SITE (budget API de Raji presque �
 
 - 14/11 ≈ 15h14 — **Meta, session principale** — unikatsales.com 4 (30/10, mini aspirateur, vers une page) → 30/11 ; juegabox.com 2 (09/11, serpent glouton télécommandé) → 09/12 ; duteli.com 1 (13/11, veilleuse) → 13/12 ; asherluna.com 0 → 21/11. TT 15h10 : toujours 2 boutiques depuis le 12/11.
 
+- 14/11 ≈ 15h19 — **Meta, session principale** — odelmo.com 7 (30/10, LED d'ambiance voiture ES) → 30/11 ; pimucontigo 4 (10/11, set repas bébé inox) → 10/12 ; osphero.se 1 (12/11, repose-poignet) → 12/12 ; zaingadjets 3 (gandoura + divers) → rejeté.
+
 Prochaine passe : TrendTrack (session principale) — **tous les axes sont lus** ; TT n'a presque pas indexé de nouvelles boutiques depuis hier. Jusqu'à ce qu'il en indexe : **1 recherche toutes les 30 min** (au lieu de 5), « nouveautés » SANS niche, créées depuis le 12/11, ≥ 5 ads, ≤ 10 fiches, tri `newest` ; dès qu'elles reviennent, reprendre la méthode 013 niche par niche sur ces nouvelles boutiques. Coach Meta : 15e heure lancée à 06h43 jusqu'à ≈ 09h00 (basse Pet Supplies à partir de paworaliving.com).
