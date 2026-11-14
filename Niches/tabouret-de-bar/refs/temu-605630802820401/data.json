@@ -3,7 +3,7 @@
  "goodsId": 605630802820401,
  "name": "Ensemble de tabourets de bar 2/3/4, tissu velours doux, pieds en métal noir, avec repose-pieds. Convient pour les cuisines, les bars et les salons",
  "price": "74,64€-156,05€",
- "sold": "307 ventes",
+ "sold": "308 ventes",
  "gallery": [
   "https://img.kwcdn.com/product/fancy/1646562e-c9f3-4aaa-8c98-5febe79b54ca.jpg",
   "https://img.kwcdn.com/product/fancy/236c0ec9-da04-40ff-999f-fd3a0c44abff.jpg",
@@ -178,7 +178,7 @@
   {
    "spec": "Couleur:Noir / Quantité:3 PIÈCES",
    "price": "104,84€",
-   "stock": 25
+   "stock": 24
   },
   {
    "spec": "Couleur:Noir / Quantité:4 Pièces",
@@ -201,6 +201,53 @@
    "stock": 27
   }
  ],
- "review": {},
- "reviews": []
+ "review": {
+  "num": 56,
+  "score": 4.7,
+  "boutique_num": 1310,
+  "boutique_score": 4.7
+ },
+ "reviews": [
+  {
+   "score": 5,
+   "texte": "Facile à monter, esthétique et très confortable\nTrès bon rapport qualité prix!!!",
+   "nom": "Ra***in",
+   "date": "le 9 avr. 2026",
+   "variante": "Gris / 3 PIÈCES",
+   "photos": [],
+   "goodsId": "605630802820401"
+  },
+  {
+   "score": 5,
+   "texte": "Très belles chaises , je recommande, bon rapport qualité prix",
+   "nom": "Christelle Dupont",
+   "date": "le 22 juin 2026",
+   "variante": "Gris / 4 Pièces",
+   "photos": [],
+   "goodsId": "605630802820401"
+  },
+  {
+   "score": 5,
+   "texte": "superbes en velours, montage facile et livraison en 2 jours. très content ,bonne qualité pour un petit prix !!!",
+   "nom": "Anthony Hoffer",
+   "date": "le 14 août 2026",
+   "variante": "Noir / 【2 pièces】",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/21f0664ec0/8d3270d4-8496-4bf2-b429-be96388b3258.jpeg",
+    "https://rewimg-eu.kwcdn.com/review-image/21f0664ec0/11f29789-a29b-4ab1-b26e-eb281f220290.jpeg",
+    "https://rewimg-eu.kwcdn.com/review-image/21f0664ec0/5182866b-c4fc-4ccf-a492-5627a3f9a1f8.jpeg",
+    "https://rewimg-eu.kwcdn.com/review-image/21f0664ec0/2c867206-9703-4335-a34a-fcd03e4455a1.jpeg"
+   ],
+   "goodsId": "605630802820401"
+  },
+  {
+   "score": 5,
+   "texte": "snel en correct en goede kwaliteit voor het geld",
+   "nom": "er***jk",
+   "date": "le 13 mai 2026",
+   "variante": "Gris / 【2 pièces】",
+   "photos": [],
+   "goodsId": "605630802820401"
+  }
+ ]
 }
