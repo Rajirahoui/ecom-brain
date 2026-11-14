@@ -831,4 +831,6 @@ Prochaine passe : coach-trendtrack — par le SITE (budget API de Raji presque �
 
 - 14/11 ≈ 20h51 — **Meta** — 5 boutiques toutes lancées fin 10 / début 11 → à surveiller : adamstimeline.com (28/11), try-bold.com (kit cheveux IL, 26/11), us.snoothe.com (post-partum, 12/12), aevyn.us et tryrosalica.com (santé). **TT C1 p10** → en file (en tête).
 
+- 14/11 ≈ 20h58 — ✅ **VALIDÉ (boutique) : seyunskin.com** — pain niacinamide + routine soin visage (199 actives, 192 inactives, 1re 07/10, 30/80 de plus d'un mois) · fiche https://seyunskin.com/products/seyun-complete-routine · pubs https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=seyunskin.com. noblplus.com (05/11), shop.vanisia.ro (housses de chaise RO, 24/10) → à surveiller ; pers-kraft.com, limphoriaa 0. **TT C2 ouvrir p2** : 25 en file.
+
 Prochaine passe : Meta reprend à 16h58 (témoin puis file « coachs » : kurohealth.de, izvorulsanatatii.ro…). TT : C11 niche Électronique, C12 Sports & Plein air, C13 Auto, C14 Beauté, puis Bébé (nicheSubs), puis langues de / es / it / nl, prix du best-seller 30-100, Pépites (weekly-gems) et Top Scaling ; pages 2 de C2, C3, C8 quand les niches seront faites.
