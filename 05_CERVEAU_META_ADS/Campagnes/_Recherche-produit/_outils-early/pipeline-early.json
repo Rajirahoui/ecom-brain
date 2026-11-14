@@ -67319,5 +67319,74 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T04:08:22+01:00",
   "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "dreamly-tn.myshopify.com",
+  "produit": "Dreamly Comfort – Bouchons d’oreilles réutilisables",
+  "fiche": "https://dreamly-tn.myshopify.com/products/dreamly-comfort",
+  "prix": 69,
+  "devise": "TND",
+  "niche": "sans niche",
+  "passe": "site : langue fr, 10-29 ads (page 2)",
+  "tt": {
+   "ads": 11,
+   "fiches": 3,
+   "creation": "2026-10-14",
+   "w1": "2026-11-09",
+   "visites": 210,
+   "courbe": [
+    12
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T04:13:15+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "someoparis.com",
+  "produit": "Oreiller Ergonomique Soméo",
+  "fiche": "https://someoparis.com/products/oreiller-ergonomique-someo",
+  "prix": 69.9,
+  "devise": "EUR",
+  "niche": "sans niche",
+  "passe": "site : langue fr, 10-29 ads (page 2)",
+  "tt": {
+   "ads": 11,
+   "fiches": 2,
+   "creation": "2026-10-09",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    11
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T04:13:15+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "vyvafrance.fr",
+  "produit": "Friteuse Vyva™",
+  "fiche": "https://vyvafrance.fr/products/friteuse-vyva%E2%84%A2-tempurazen",
+  "prix": 45.9,
+  "devise": "EUR",
+  "niche": "sans niche",
+  "passe": "site : langue fr, 10-29 ads (page 2)",
+  "tt": {
+   "ads": 11,
+   "fiches": 1,
+   "creation": "2026-10-07",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    11
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T04:13:15+01:00",
+  "par": "session principale (TT sans agent)"
  }
 ]
