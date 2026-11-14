@@ -67412,5 +67412,58 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T04:18:16+01:00",
   "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kraftglut.de",
+  "produit": "Das Upgrade das in deinem Schlafzimmer noch gefehlt hat",
+  "fiche": "https://kraftglut.de/products/das-upgrade-das-in-deinem-schlafzimmer-noch-gefehlt-hat",
+  "prix": 29.95,
+  "devise": "EUR",
+  "niche": "sans niche",
+  "passe": "site : langue de, 10-29 ads (créées depuis le 15/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 14,
+   "fiches": 1,
+   "creation": "2026-10-26",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    1,
+    16,
+    18
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T04:23:17+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "klair-online.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "CHF",
+  "niche": "sans niche",
+  "passe": "site : langue de, 10-29 ads (créées depuis le 15/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 14,
+   "fiches": 0,
+   "creation": "2026-10-05",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    3,
+    1,
+    5,
+    11,
+    15,
+    15
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T04:23:17+01:00",
+  "par": "session principale (TT sans agent)"
  }
 ]
