@@ -7,11 +7,11 @@ bouton: "Tout savoir sur la chaise de bar en osier"
 
 ## La chaise de bar en osier, un tressage bohème chic
 
-L'osier, ce sont les jeunes tiges du **saule**, coupées en hiver puis trempées pour redevenir souples. Le vannier les tresse autour d'un cadre : un savoir-faire artisanal vieux de plusieurs millénaires. Sur une chaise de bar en osier, le **tressage** allège la silhouette et laisse passer le regard ; sa **teinte blonde** prend avec le temps une patine dorée. C'est le siège du style **bohème chic**, entre maison de campagne et bord de mer.
+L'osier, ce sont les jeunes tiges du **saule**, coupées en hiver puis trempées pour redevenir souples. Le vannier les tresse autour d'un cadre, un savoir-faire artisanal vieux de plusieurs millénaires. Sur une chaise de bar en osier, le **tressage** allège la silhouette et laisse passer le regard ; sa **teinte blonde** prend avec le temps une patine dorée. C'est le siège du style **bohème chic**, entre maison de campagne et bord de mer.
 
-## Les modèles de chaise de bar en osier
+## Dossier tressé, cannage ou résine : la chaise de bar en osier et ses variantes
 
-Le tressage se décline en plusieurs techniques, du dossier tressé au cannage, pour l'intérieur comme pour la terrasse. Chacune a son style et sa place dans la maison.
+Le tressage se décline en plusieurs techniques, pour l'intérieur comme pour la terrasse. Chacune a son style, sa hauteur et sa place dans la maison.
 
 ### Chaise de bar en osier tressé
 
@@ -31,11 +31,11 @@ Dehors, l'osier naturel cède la place à la **résine tressée** : notre modèl
 
 ## Une chaise de bar en osier craint-elle l'eau ?
 
-Oui, l'excès d'eau. L'osier se travaille humide, mais une fois sec il n'aime ni la pluie ni l'humidité stagnante, qui le noircit et le fait moisir. À l'intérieur, un chiffon à peine humide et un séchage à l'air suffisent. Évitez la proximité d'un évier qui éclabousse et gardez la chaise loin des radiateurs, qui la dessèchent et la rendent cassante.
+L'excès d'eau, oui. L'osier se travaille humide, mais une fois sec il n'aime ni la pluie ni l'**humidité stagnante**, qui le noircit et le fait moisir. À l'intérieur, un chiffon à peine humide et un séchage à l'air suffisent. Gardez la chaise loin de l'évier qui éclabousse et des **radiateurs**, qui la dessèchent et la rendent cassante.
 
 ## Chaise de bar en osier naturel ou en résine tressée ?
 
-L'osier naturel est plus léger, plus doux au toucher et vieillit joliment ; il reste à l'intérieur. La résine tressée imite son tressage en fibre synthétique : elle supporte la pluie et le soleil, mais n'a ni la patine ni l'odeur de la **fibre végétale**. Pour la cuisine, le naturel l'emporte ; pour la terrasse, la résine, comme sur notre modèle en résine tressée noire et acacia.
+L'osier naturel est plus léger, plus doux au toucher et vieillit joliment ; il reste à l'intérieur. La résine imite son tressage en fibre synthétique : elle supporte la pluie et le soleil, mais n'a ni la patine ni l'odeur de la **fibre végétale**. Pour la cuisine, le naturel l'emporte ; pour la terrasse, la résine, comme sur notre modèle noir et acacia. Avec un **coussin** en lin, l'une comme l'autre gagne en confort.
 
 Pour un îlot de 90 cm, voyez nos [chaises de bar de 65 cm](/collections/chaise-de-bar-65-cm) ; pour la fibre de palmier, nos [chaises de bar en rotin](/collections/chaise-de-bar-rotin).
 
@@ -45,11 +45,11 @@ Pour un îlot de 90 cm, voyez nos [chaises de bar de 65 cm](/collections/chaise-
 
 ### Une chaise de bar en osier est-elle confortable ?
 
-Oui, le tressage donne un peu sous le poids et épouse le dos. Pour un repas long, un coussin d'assise en lin ajoute de la douceur.
+Le tressage donne un peu sous le poids et épouse le dos. Pour un repas long, un **coussin d'assise** en lin ajoute de la douceur.
 
 ### Comment dépoussiérer une chaise de bar en osier ?
 
-À l'aspirateur, embout brosse, puis au pinceau sec dans les creux du tressage. Une fois par mois suffit dans une cuisine.
+À l'aspirateur, embout brosse, puis au **pinceau sec** dans les creux du tressage. Une fois par mois suffit dans une cuisine.
 
 ### Avec quel style associer une chaise de bar en osier ?
 
@@ -57,7 +57,7 @@ Bohème, campagne ou bord de mer, mais aussi scandinave : l'osier réchauffe les
 
 ### Une chaise de bar en osier abîme-t-elle les vêtements ?
 
-Rarement, si le tressage est bien fini. Un brin cassé peut accrocher une maille : recollez-le dès que vous le repérez, après l'avoir assoupli à l'éponge humide.
+Rarement, si le tressage est bien fini. Un **brin cassé** peut accrocher une maille : recollez-le dès que vous le repérez, après l'avoir assoupli à l'éponge humide.
 
 ### Combien de temps dure une chaise de bar en osier ?
 
