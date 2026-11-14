@@ -36,4 +36,7 @@ Construction stable et sans vacillement, design minimaliste adapté à presque t
 
 Ce produit comprend deux tabourets de bar identiquement conçus, d'une hauteur de 100 cm, qui s'adaptent parfaitement à la hauteur habituelle des îlots de cuisine, des tables hautes et des bars à domicile. Le design noble et minimaliste de style Scandinave de luxe ajoute des accents élégants à chaque salon. Toutes les parties rembourrées sont fabriquées en cuir PU souple de haute qualité, qui offre également un confort élevé pendant les périodes de sédentarité plus longues. La surface est imperméable à l'eau et à la saleté, vous pouvez donc facilement effacer les taches avec un chiffon humide. La structure massive en métal plaqué or de haute brillance est absolument stable et ne vacille pas. En outre de l'utilisation privée à la maison, les tabourets sont également parfaits pour les cafés, les pubs, les boutiques de bubble tea et autres établissements gastronomiques.
 
+## Avis clients — 0 récupérés sur 0, 0 photos : voir avis.md
+
+
 Photos : 10 en galerie, 10 dans la description (dossier detail/).

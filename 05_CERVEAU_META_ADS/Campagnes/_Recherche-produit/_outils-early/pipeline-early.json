@@ -57616,9 +57616,22 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:49:38+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "lues": 0,
+   "plus_ancienne": null,
+   "plus_1_mois": null,
+   "plus_3_mois": null,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T15:15+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=asherluna.com"
+  },
+  "revoir_le": "2026-11-21",
+  "note_meta": "0 pub active (profil Meta neuf, témoin 611 OK)"
  },
  {
   "domaine": "mydriftkart.com",
@@ -61003,9 +61016,22 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T00:14:30+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 2,
+   "lues": 2,
+   "plus_ancienne": "2026-11-09",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "2× remote-control-magnetic-eating-snake-toy",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T15:15+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=juegabox.com"
+  },
+  "revoir_le": "2026-12-09",
+  "note_meta": "trop petit et trop jeune : 2 actives depuis le 09/11 (serpent glouton télécommandé)"
  },
  {
   "domaine": "kindizi.com",
@@ -65656,9 +65682,22 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T00:53:41+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 1,
+   "lues": 1,
+   "plus_ancienne": "2026-11-13",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "1× cute-led-night-light-panda",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T15:15+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=duteli.com"
+  },
+  "revoir_le": "2026-12-13",
+  "note_meta": "trop petit et trop jeune : 1 active depuis le 13/11 (veilleuse LED silicone)"
  },
  {
   "domaine": "cozana-home.com",
@@ -65859,9 +65898,22 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T00:53:41+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 4,
+   "lues": 4,
+   "plus_ancienne": "2026-10-30",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "4× pages/miniaspirator",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T15:15+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=unikatsales.com"
+  },
+  "revoir_le": "2026-11-30",
+  "note_meta": "trop petit : 4 actives depuis le 30/10 vers une page (mini aspirateur)"
  },
  {
   "domaine": "kalakumla.com",

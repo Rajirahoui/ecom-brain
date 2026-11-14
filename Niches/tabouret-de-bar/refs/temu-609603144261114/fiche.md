@@ -2,7 +2,7 @@
 
 - URL : https://www.temu.com/fr-en/folding-bar-stool-4pcs-set-bar-stool-for-breakfast-kitchen-and-restaurant-folding-chair-made-of-artificial-leather-with-metal-frame-padded-high-chair-g-609603144261114.html
 - Prix : 56,60€
-- Ventes : 30 ventes
+- Ventes : 31 ventes
 
 ## Spécifications
 
