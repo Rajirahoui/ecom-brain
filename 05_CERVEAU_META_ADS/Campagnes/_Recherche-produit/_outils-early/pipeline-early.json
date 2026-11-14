@@ -32195,10 +32195,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": 318
  },
  {
   "domaine": "novazapa.com",
@@ -33757,10 +33758,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": 320
  },
  {
   "domaine": "squishyart.com",
@@ -34857,10 +34859,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": 319
  },
  {
   "domaine": "uk.kleine-genies.com",
@@ -73348,9 +73351,21 @@
   },
   "priorite": "coachs",
   "rang": 8,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T15:37:09+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 1414,
+   "lues": 90,
+   "plus_ancienne": "2026-11-04",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T16:34+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=truthtriumph.com"
+  },
+  "note_meta": "généraliste : pubs éparpillées sur des dizaines de fiches (3-4 pubs par fiche au plus), pas de produit Early identifiable (bricolage)"
  },
  {
   "domaine": "heydelora.com",
@@ -73516,9 +73531,21 @@
   },
   "priorite": "coachs",
   "rang": 12,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T15:37:09+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": null,
+   "lues": 0,
+   "plus_ancienne": null,
+   "plus_1_mois": null,
+   "plus_3_mois": null,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T16:34+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=namecollab.shop"
+  },
+  "note_meta": "produit pas Early (Meta) : montre gravée au prénom, tourne chez glotedes.com depuis 12/2025"
  },
  {
   "domaine": "foyanna.com",
@@ -73799,9 +73826,21 @@
   },
   "priorite": "coachs",
   "rang": 18,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T15:37:09+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 1240,
+   "lues": 90,
+   "plus_ancienne": "2026-10-30",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T16:34+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=kaelro.com"
+  },
+  "note_meta": "généraliste : pubs éparpillées sur des dizaines de fiches (3-4 pubs par fiche au plus), pas de produit Early identifiable"
  },
  {
   "domaine": "zvorna.com",
@@ -73832,9 +73871,21 @@
   },
   "priorite": "coachs",
   "rang": 19,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T15:37:09+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": null,
+   "lues": 0,
+   "plus_ancienne": null,
+   "plus_1_mois": null,
+   "plus_3_mois": null,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T16:34+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=zvorna.com"
+  },
+  "note_meta": "contrefaçon de marque tierce (casquette STIHL) — refus §2"
  },
  {
   "domaine": "lightopath.com",
@@ -73857,9 +73908,21 @@
   },
   "priorite": "coachs",
   "rang": 20,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T15:37:09+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 785,
+   "lues": 90,
+   "plus_ancienne": "2026-11-04",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T16:34+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=lightopath.com"
+  },
+  "note_meta": "généraliste : pubs éparpillées sur des dizaines de fiches (3-4 pubs par fiche au plus), pas de produit Early identifiable (outils)"
  },
  {
   "domaine": "nordicheight.com",
@@ -73892,9 +73955,21 @@
   },
   "priorite": "coachs",
   "rang": 21,
-  "statut": "a-valider",
+  "statut": "en-validation",
   "ajoute_le": "2026-11-14T15:37:09+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 1082,
+   "lues": 68,
+   "plus_ancienne": "2026-09-09",
+   "plus_1_mois": 35,
+   "plus_3_mois": 0,
+   "liens": "gummies de croissance (SE, NO, DK)",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T16:34+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=nordicheight.com"
+  },
+  "note_meta": "gummies « croissance » pour enfants (complément) : 1 082 actives, 1re 09/09, 35/68 de plus d un mois → vérifier « height gummies » avant J-90"
  },
  {
   "domaine": "trymolvek.com",
@@ -73923,9 +73998,21 @@
   },
   "priorite": "coachs",
   "rang": 22,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T15:37:09+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": null,
+   "lues": 0,
+   "plus_ancienne": null,
+   "plus_1_mois": null,
+   "plus_3_mois": null,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T16:34+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=trymolvek.com"
+  },
+  "note_meta": "produit numérique (ebook), rien à sourcer"
  },
  {
   "domaine": "sawumi.com",
@@ -74008,9 +74095,21 @@
   },
   "priorite": "coachs",
   "rang": 24,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T15:37:09+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 1101,
+   "lues": 80,
+   "plus_ancienne": "2026-10-22",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T16:34+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=pizaoo.com"
+  },
+  "note_meta": "généraliste : pubs éparpillées sur des dizaines de fiches (3-4 pubs par fiche au plus), pas de produit Early identifiable"
  },
  {
   "domaine": "oreniqo.com",
@@ -82489,6 +82588,1024 @@
   "rang": 282,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:26:33+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "bausteinblaster.com",
+  "produit": "Baustein Blaster mit echter Mechanik",
+  "fiche": "https://bausteinblaster.com/products/baustein-blaster",
+  "prix": 39.98,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "C9 resserrer niche Jouets & Jeux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h33) p1",
+  "tt": {
+   "ads": 260,
+   "fiches": 13,
+   "creation": "2026-08-19",
+   "w1": "2026-08-24",
+   "visites": 0,
+   "courbe": [
+    3,
+    3,
+    2,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    104,
+    258
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 283,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:34:13+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "dasspielderlust.de",
+  "produit": "Das Spiel der Lust: Komplettausgabe + 3 Boni",
+  "fiche": "https://dasspielderlust.de/products/das-spiel-der-lust-komplettausgabe-3-boni",
+  "prix": 19.9,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "C9 resserrer niche Jouets & Jeux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h33) p1",
+  "tt": {
+   "ads": 246,
+   "fiches": 6,
+   "creation": "2026-10-01",
+   "w1": "2026-09-28",
+   "visites": 15729,
+   "courbe": [
+    122,
+    305,
+    369,
+    308,
+    228,
+    214,
+    235
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 284,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:34:13+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "eflame.co",
+  "produit": "2-Year Guarantee",
+  "fiche": "https://eflame.co/products/gift-2-month-guarantee",
+  "prix": 0,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "C9 resserrer niche Jouets & Jeux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h33) p1",
+  "tt": {
+   "ads": 235,
+   "fiches": 11,
+   "creation": "2026-09-25",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    20,
+    59,
+    61,
+    100,
+    152,
+    229
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 285,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:34:13+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "au.thegroovd.com",
+  "produit": "Children's Magic Copybooks",
+  "fiche": "https://au.thegroovd.com/products/children-magic-books",
+  "prix": 32,
+  "devise": "AUD",
+  "niche": "Toys & Games",
+  "passe": "C9 resserrer niche Jouets & Jeux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h33) p1",
+  "tt": {
+   "ads": 218,
+   "fiches": 45,
+   "creation": "2026-10-28",
+   "w1": "2026-10-26",
+   "visites": 311,
+   "courbe": [
+    28,
+    172,
+    217
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 286,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:34:13+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "customprintverse.com",
+  "produit": "Custom Anime style Vmax Trading Card - Personalized Gift for Couple - Choose Your Favorite style and Quick Live Preview-THCY035",
+  "fiche": "https://customprintverse.com/products/custom-anime-style-vmax-trading-card-personalized-gift-for-couple-choose-your-favorite-style-and-quick-live-preview-thcy035",
+  "prix": 11.88,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "C9 resserrer niche Jouets & Jeux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h33) p1",
+  "tt": {
+   "ads": 216,
+   "fiches": 201,
+   "creation": "2026-08-25",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    1,
+    1,
+    53,
+    113,
+    151,
+    222
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 287,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:34:13+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "pecadoclubgame.store",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Toys & Games",
+  "passe": "C9 resserrer niche Jouets & Jeux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h33) p1",
+  "tt": {
+   "ads": 201,
+   "fiches": null,
+   "creation": "2026-10-24",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    36,
+    32,
+    164
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 288,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:34:13+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "miciiexploratori.myshopify.com",
+  "produit": "3 in 1 – Damit dein Kind mehr weiß, klüger denkt und sich mehr zutraut",
+  "fiche": "https://miciiexploratori.myshopify.com/products/de-3in1-drei-buecher-kinder",
+  "prix": 16.9,
+  "devise": "RON",
+  "niche": "Toys & Games",
+  "passe": "C9 resserrer niche Jouets & Jeux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h33) p1",
+  "tt": {
+   "ads": 179,
+   "fiches": 11,
+   "creation": "2026-10-23",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    1,
+    3,
+    61,
+    120
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 289,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:34:13+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "myevergift.com",
+  "produit": "Twelve Little Gifts™ Christmas Gift Card Book",
+  "fiche": "https://myevergift.com/products/gift-card-book",
+  "prix": 29.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "C9 resserrer niche Jouets & Jeux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h33) p1",
+  "tt": {
+   "ads": 172,
+   "fiches": 8,
+   "creation": "2026-10-17",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    209,
+    236,
+    184,
+    263
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 290,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:34:13+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "squishlo.shop",
+  "produit": "Squishlo™ Christmas Squishy Dumplings - Set of 6",
+  "fiche": "https://squishlo.shop/products/squishlo-christmas-squishy-dumplings-set-of-6",
+  "prix": 34.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "C9 resserrer niche Jouets & Jeux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h33) p1",
+  "tt": {
+   "ads": 158,
+   "fiches": 1,
+   "creation": "2026-09-08",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    26,
+    39,
+    44,
+    44,
+    44,
+    44,
+    48,
+    107,
+    147,
+    158
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 291,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:34:13+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "roveliabrand.com",
+  "produit": "STICK RIMPOLPANTE AL BIO-COLLAGENE PDRN",
+  "fiche": "https://roveliabrand.com/products/collagenplump%E2%84%A2-stick-labbra-al-bio-collagene-pdrn",
+  "prix": 29.9,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "C9 resserrer niche Jouets & Jeux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h33) p1",
+  "tt": {
+   "ads": 147,
+   "fiches": 13,
+   "creation": "2026-08-17",
+   "w1": "2026-08-17",
+   "visites": 0,
+   "courbe": [
+    5,
+    1,
+    2,
+    4,
+    5,
+    4,
+    10,
+    18,
+    14,
+    47,
+    77,
+    118,
+    147
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 292,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:34:13+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "squishplease.com",
+  "produit": "Big Slushy Apple Squishy",
+  "fiche": "https://squishplease.com/products/big-slushy-apple-squishy",
+  "prix": 10.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "C9 resserrer niche Jouets & Jeux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h33) p1",
+  "tt": {
+   "ads": 133,
+   "fiches": 54,
+   "creation": "2026-09-27",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    24,
+    71,
+    61,
+    118,
+    152,
+    136
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 293,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:34:13+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "skyraidersco.com",
+  "produit": "SkyRaiders™ - RC Stunt Jet (2026)",
+  "fiche": "https://skyraidersco.com/products/skyraiders-rc-jet",
+  "prix": 46.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "C9 resserrer niche Jouets & Jeux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h33) p1",
+  "tt": {
+   "ads": 125,
+   "fiches": 1,
+   "creation": "2026-10-01",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    6,
+    26,
+    54,
+    74,
+    49,
+    48,
+    94
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 294,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:34:13+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "whiz-toys.com",
+  "produit": "Halloween Dumpling Squishy, Mystery Box",
+  "fiche": "https://whiz-toys.com/products/halloween-mystery-dumpling-squishy",
+  "prix": 19.9,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "C9 resserrer niche Jouets & Jeux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h33) p1",
+  "tt": {
+   "ads": 125,
+   "fiches": 402,
+   "creation": "2026-08-25",
+   "w1": "2026-08-24",
+   "visites": 4565,
+   "courbe": [
+    74,
+    59,
+    77,
+    101,
+    94,
+    182,
+    229,
+    249,
+    125,
+    9,
+    101,
+    136
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 295,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:34:13+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tryzuzu.com",
+  "produit": "Zuzu™ Spin Saber",
+  "fiche": "https://tryzuzu.com/products/zuzu-spin-saber",
+  "prix": 37.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "C9 resserrer niche Jouets & Jeux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h33) p1",
+  "tt": {
+   "ads": 124,
+   "fiches": 11,
+   "creation": "2026-09-27",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    21,
+    32,
+    71,
+    89,
+    90,
+    84,
+    92
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 296,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:34:13+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "titkosejszakak.shop",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Toys & Games",
+  "passe": "C9 resserrer niche Jouets & Jeux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h33) p1",
+  "tt": {
+   "ads": 117,
+   "fiches": null,
+   "creation": "2026-10-23",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    10,
+    25,
+    46,
+    99
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 297,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:34:13+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "pikselandhry.cz",
+  "produit": "PIKSELAND™ - Konzola Retro Plug & Play + 2 Pady",
+  "fiche": "https://pikselandhry.cz/products/konsola-retro",
+  "prix": 1379.99,
+  "devise": "CZK",
+  "niche": "Toys & Games",
+  "passe": "C9 resserrer niche Jouets & Jeux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h33) p1",
+  "tt": {
+   "ads": 114,
+   "fiches": 3,
+   "creation": "2026-08-27",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    10,
+    82,
+    102,
+    112
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 298,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:34:13+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "squishme.pl",
+  "produit": "Zestaw DIY do Tworzenia Squishy – Stwórz Własne Gniotki",
+  "fiche": "https://squishme.pl/products/diy",
+  "prix": 119.99,
+  "devise": "PLN",
+  "niche": "Toys & Games",
+  "passe": "C9 resserrer niche Jouets & Jeux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h33) p1",
+  "tt": {
+   "ads": 110,
+   "fiches": 26,
+   "creation": "2026-09-04",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    23,
+    41,
+    59,
+    74,
+    83,
+    99,
+    105
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 299,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:34:13+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "jumporb.com",
+  "produit": "30 DAY Say It Plan Ebook + Book",
+  "fiche": "https://jumporb.com/products/30-day-say-it-plan-ebook-book",
+  "prix": 20,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "C9 resserrer niche Jouets & Jeux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h33) p1",
+  "tt": {
+   "ads": 105,
+   "fiches": 4,
+   "creation": "2026-09-06",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    39,
+    78
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 300,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:34:13+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "geheimenachten.shop",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Toys & Games",
+  "passe": "C9 resserrer niche Jouets & Jeux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h33) p1",
+  "tt": {
+   "ads": 100,
+   "fiches": null,
+   "creation": "2026-10-29",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    30,
+    62
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 301,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:34:13+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "shopdoodlelab.com",
+  "produit": "Pack of 12 multicoloured spools",
+  "fiche": "https://shopdoodlelab.com/products/pack-of-12-multicoloured-spools-copy",
+  "prix": 0,
+  "devise": "CAD",
+  "niche": "Toys & Games",
+  "passe": "C9 resserrer niche Jouets & Jeux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h33) p1",
+  "tt": {
+   "ads": 100,
+   "fiches": 13,
+   "creation": "2026-10-05",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    7,
+    8,
+    21,
+    59,
+    97
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 302,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:34:13+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "thepikseland.de",
+  "produit": "PIKSELAND™ - Retro Konzole Plug & Play + 2 Pady",
+  "fiche": "https://thepikseland.de/products/pikseland-retro-konsole",
+  "prix": 58.99,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "C9 resserrer niche Jouets & Jeux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h33) p1",
+  "tt": {
+   "ads": 97,
+   "fiches": 2,
+   "creation": "2026-09-22",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    10,
+    21,
+    38,
+    39,
+    53,
+    67,
+    82,
+    96
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 303,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:34:13+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kiddospark.co",
+  "produit": "The KiddoSpark Sound Book",
+  "fiche": "https://kiddospark.co/products/soundbook",
+  "prix": 54.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "C9 resserrer niche Jouets & Jeux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h33) p1",
+  "tt": {
+   "ads": 91,
+   "fiches": 10,
+   "creation": "2026-08-21",
+   "w1": "2026-08-24",
+   "visites": 1409,
+   "courbe": [
+    6,
+    13,
+    42,
+    73,
+    116,
+    168,
+    167,
+    219,
+    229,
+    235,
+    192,
+    175
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 304,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:34:13+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "gamyka.com",
+  "produit": "Console Rétro Portable GAMYKA | Jusqu'à 40 000 Jeux Inclus !",
+  "fiche": "https://gamyka.com/products/console-retro-portable-gamyka-ecran-ips-3-5-et-des-milliers-de-jeux",
+  "prix": 59.9,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "C9 resserrer niche Jouets & Jeux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h33) p1",
+  "tt": {
+   "ads": 84,
+   "fiches": 1,
+   "creation": "2026-09-14",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    1,
+    8,
+    18,
+    0,
+    43,
+    82
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 305,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:34:13+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lekverk.no",
+  "produit": "Lystavle – LED-tegnetavle med 12 fargepenner",
+  "fiche": "https://lekverk.no/products/lystavle-led-tegnetavle-med-12-fargepenner",
+  "prix": 449,
+  "devise": "NOK",
+  "niche": "Toys & Games",
+  "passe": "C9 resserrer niche Jouets & Jeux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h33) p1",
+  "tt": {
+   "ads": 78,
+   "fiches": 3,
+   "creation": "2026-09-02",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    91,
+    108,
+    154,
+    180,
+    26,
+    112,
+    78
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 306,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:34:13+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "zavin.store",
+  "produit": "Doodly™ Creative Printer for Kids",
+  "fiche": "https://zavin.store/products/doodly%E2%84%A2-creative-printer-for-kids",
+  "prix": 129,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "C9 resserrer niche Jouets & Jeux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h33) p1",
+  "tt": {
+   "ads": 73,
+   "fiches": 10,
+   "creation": "2026-08-22",
+   "w1": "2026-09-07",
+   "visites": 838,
+   "courbe": [
+    2,
+    6,
+    55,
+    139,
+    270,
+    330,
+    246,
+    80,
+    36,
+    27,
+    60
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 307,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:34:13+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mycozylight.com",
+  "produit": "Advent Calendar Glow In The Dark",
+  "fiche": "https://mycozylight.com/products/christmas-puzzle-advent-calendar",
+  "prix": 29.99,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "C9 resserrer niche Jouets & Jeux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h33) p1",
+  "tt": {
+   "ads": 73,
+   "fiches": 1,
+   "creation": "2026-10-03",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    25,
+    25,
+    40
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 308,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:34:13+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "neurotots.co",
+  "produit": "Méthode de parentalité consciente : Élever des enfants confiants, émotionnellement forts et heureux sans stress",
+  "fiche": "https://neurotots.co/products/diario-de-emociones-y-sentimientos-para-ninos-copy",
+  "prix": 7.99,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "C9 resserrer niche Jouets & Jeux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h33) p1",
+  "tt": {
+   "ads": 71,
+   "fiches": 4,
+   "creation": "2026-10-07",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    10,
+    33,
+    41,
+    30,
+    40,
+    70
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 309,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:34:13+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kiddlio.com",
+  "produit": "Kiddlio™ - Ai Magic Printer",
+  "fiche": "https://kiddlio.com/products/printer",
+  "prix": 99.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "C9 resserrer niche Jouets & Jeux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h33) p1",
+  "tt": {
+   "ads": 71,
+   "fiches": 7,
+   "creation": "2026-10-17",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    14,
+    42,
+    39,
+    96,
+    86
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 310,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:34:13+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "meravia-regali.it",
+  "produit": "CALENDARIO DELL’AVVENTO – La ricerca degli anelli 2026",
+  "fiche": "https://meravia-regali.it/products/calendario-dell-avvento-la-ricerca-degli-anelli-2026",
+  "prix": 39.95,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "C9 resserrer niche Jouets & Jeux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h33) p1",
+  "tt": {
+   "ads": 68,
+   "fiches": 86,
+   "creation": "2026-09-28",
+   "w1": "2026-10-19",
+   "visites": 15,
+   "courbe": [
+    5,
+    16,
+    49,
+    64
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 311,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:34:13+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kinetikagroup.com",
+  "produit": "Il Bilancio della Domenica",
+  "fiche": "https://kinetikagroup.com/products/il-bilancio-della-domenica",
+  "prix": 18.12,
+  "devise": "ARS",
+  "niche": "Toys & Games",
+  "passe": "C9 resserrer niche Jouets & Jeux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h33) p1",
+  "tt": {
+   "ads": 67,
+   "fiches": 6,
+   "creation": "2026-09-25",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    22,
+    27,
+    30,
+    102,
+    152,
+    136,
+    166,
+    81
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 312,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:34:13+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "thedrawingdaily.com",
+  "produit": "The Drawing Daily Practice Collection",
+  "fiche": "https://thedrawingdaily.com/products/the-drawing-daily-practice-collection",
+  "prix": 27,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "C9 resserrer niche Jouets & Jeux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h33) p1",
+  "tt": {
+   "ads": 64,
+   "fiches": 34,
+   "creation": "2026-10-01",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    11,
+    10,
+    13,
+    21,
+    32,
+    59
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 313,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:34:13+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lyrence.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Toys & Games",
+  "passe": "C9 resserrer niche Jouets & Jeux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h33) p1",
+  "tt": {
+   "ads": 63,
+   "fiches": null,
+   "creation": "2026-10-29",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    32,
+    40,
+    53
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 314,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:34:13+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "norbray.shop",
+  "produit": "Jesus Listens for Christmas",
+  "fiche": "https://norbray.shop/products/jesus-listens-for-christmas",
+  "prix": 39.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "C9 resserrer niche Jouets & Jeux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h33) p1",
+  "tt": {
+   "ads": 63,
+   "fiches": 9,
+   "creation": "2026-10-20",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    210,
+    262,
+    262,
+    239
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 315,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:34:13+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "doomaine.com",
+  "produit": "Adjustable Shower Head Holders (2 PCS)",
+  "fiche": "https://doomaine.com/products/adjustable-shower-head-holders",
+  "prix": 23.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "C9 resserrer niche Jouets & Jeux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h33) p1",
+  "tt": {
+   "ads": 62,
+   "fiches": 67,
+   "creation": "2026-09-02",
+   "w1": "2026-11-02",
+   "visites": 5827,
+   "courbe": [
+    37,
+    49
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 316,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:34:13+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "pikselandhry.eu",
+  "produit": "PIKSELAND™ - Retro konzola Plug & Play + 2 ovládače",
+  "fiche": "https://pikselandhry.eu/products/pikselandretro-konzola",
+  "prix": 57.99,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "C9 resserrer niche Jouets & Jeux × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h33) p1",
+  "tt": {
+   "ads": 61,
+   "fiches": 2,
+   "creation": "2026-10-19",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    17,
+    29,
+    44,
+    59
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 317,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:34:13+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
