@@ -50,7 +50,7 @@ Une **rotation à 360°** permet de se lever sans racler le sol ni reculer le si
 
 Il arrive en kit, outils fournis : socle, vérin et assise s'emboîtent puis se vissent en quelques minutes. Au quotidien, une brosse douce dans le sens du tissu suffit, et une goutte de graisse sur la platine garde la rotation silencieuse.
 
-Voyez tous nos tabourets de bar en velours et nos tabourets de bar marron. Dans la même sélection, découvrez aussi le {{PRODUIT_SUIVANT}}.
+Voyez tous nos tabourets de bar en velours. Dans la même sélection, découvrez aussi le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

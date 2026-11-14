@@ -44,13 +44,13 @@ Le **simili cuir bordeaux**, un ton profond entre le rouge et le lie-de-vin, cou
 
 ### Un tabouret de bar réglable sur pied doré
 
-Le pied et le **socle rond de 45 cm** sont en métal doré, avec un anneau repose-pieds doré. Un vérin règle la hauteur totale de 85 à 110 cm, pour un **plan de 85 à 110 cm** selon le réglage : du plan de travail au bar haut.
+Le pied et le **socle rond de 45 cm** sont en métal doré, avec un anneau repose-pieds doré. Un vérin règle la hauteur totale de 85 à 110 cm, pour un **plan de 85 à 110 cm** selon le réglage : du plan de travail au bar haut. Le socle large assure une bonne stabilité, même en position haute.
 
 ### Un tabouret de bar vintage pour une cuisine blanche
 
 Dans une **cuisine blanche**, le bordeaux et le doré dessinent un îlot chic, entre bar d'hôtel et esprit vintage. Ils aiment aussi le bois foncé et le marbre. Le doré s'essuie au chiffon doux, sans produit abrasif.
 
-Voyez tous nos tabourets de bar rouges et nos tabourets de bar en cuir. Vous aimerez peut-être aussi le {{PRODUIT_SUIVANT}}.
+Voyez tous nos tabourets de bar rouges. Vous aimerez peut-être aussi le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

@@ -50,7 +50,7 @@ Ses pieds en croisillon se replient d'un geste : le **mécanisme de pliage** le 
 
 L'assise fixe à 80 cm convient à une table haute ou à un bar de **105 à 110 cm**. Deux barres basses en acier servent de repose-pieds. Au sol, il n'occupe que 32,5 × 29 cm.
 
-Voyez tous nos tabourets de bar pliants et nos tabourets de bar en rotin. Pour comparer, jetez un œil au {{PRODUIT_SUIVANT}}.
+Voyez tous nos tabourets de bar pliants. Pour comparer, jetez un œil au {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

@@ -48,9 +48,9 @@ L'assise fixe à 69 cm convient à un **plan de 95 à 100 cm**, un îlot un peu 
 
 ### Un tabouret de bar nordique, noir et bois clair
 
-Le noir structure, le **bois clair** réchauffe : ce duo garde le minimalisme scandinave tout en apportant du caractère. Il va avec une cuisine blanche, un plan en bois ou des tons pastel. La coque s'essuie d'un coup d'éponge.
+Le noir structure, le **bois clair** réchauffe : ce duo garde le minimalisme scandinave tout en apportant du caractère. Il va avec une cuisine blanche, un plan en bois ou des tons pastel. La coque s'essuie d'un coup d'éponge ; le hêtre se nourrit d'une huile incolore une fois par an.
 
-Voyez tous nos tabourets de bar scandinaves et nos tabourets de bar noir et bois. Pour comparer, jetez un œil au {{PRODUIT_SUIVANT}}.
+Voyez tous nos tabourets de bar scandinaves. Pour comparer, jetez un œil au {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

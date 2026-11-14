@@ -50,7 +50,7 @@ Le **dossier ajouré en losanges**, haut de 21,5 cm, cale le bas du dos et allè
 
 L'assise fixe à 64,5 cm convient à un **plan de 90 à 95 cm**. Assez basse, elle permet aux enfants de grimper seuls. Le noir mat, graphique, s'accorde à une cuisine blanche comme à un plan en bois.
 
-Voyez tous nos tabourets de bar en plastique et nos tabourets de bar noirs. Dans la même sélection, découvrez aussi le {{PRODUIT_SUIVANT}}.
+Voyez tous nos tabourets de bar en plastique. Dans la même sélection, découvrez aussi le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

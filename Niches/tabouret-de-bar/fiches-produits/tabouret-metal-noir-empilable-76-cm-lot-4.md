@@ -50,7 +50,7 @@ Son assise fixe à 76 cm convient à un bar ou à une table haute de **100 à 10
 
 Métal noir, lignes droites, aucun ornement : il vient tout droit de l'esprit usine et des lofts. Il s'accorde à une brique apparente, à un plan en bois recyclé ou à une cuisine blanche qu'il souligne d'un trait noir. Un coup d'éponge suffit à l'entretenir.
 
-Voyez tous nos tabourets de bar industriels et nos tabourets de bar en métal. Vous aimerez peut-être aussi le {{PRODUIT_SUIVANT}}.
+Voyez tous nos tabourets de bar industriels. Vous aimerez peut-être aussi le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

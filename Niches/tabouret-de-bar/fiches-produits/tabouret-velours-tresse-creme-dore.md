@@ -50,7 +50,7 @@ Pied, cerclage et repose-pieds sont dorés, sur un socle rond : ce **piètement 
 
 Le crème demande un peu de soin. Une **brosse** douce chaque semaine, dans le sens du poil, retire la poussière ; une tache se tamponne aussitôt à l'eau tiède, sans frotter. Le doré s'essuie au chiffon microfibre sec. Avec ce soin, il garde son élégance des années.
 
-Voyez tous nos tabourets de bar en velours et nos tabourets de bar blancs. Vous aimerez peut-être aussi le {{PRODUIT_SUIVANT}}.
+Voyez tous nos tabourets de bar en velours. Vous aimerez peut-être aussi le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

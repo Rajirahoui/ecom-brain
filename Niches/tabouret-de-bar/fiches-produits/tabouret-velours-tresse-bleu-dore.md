@@ -50,7 +50,7 @@ Le pied et le socle rond de 39 cm sont en métal doré, avec un anneau repose-pi
 
 Le bleu profond et le doré forment l'un des duos les plus élégants de la décoration. Dans une cuisine blanche, ils dessinent un îlot de bar d'hôtel. Une brosse douce garde le velours net ; le doré s'essuie au chiffon sec.
 
-Voyez tous nos tabourets de bar en velours et nos tabourets de bar bleus. Dans la même sélection, découvrez aussi le {{PRODUIT_SUIVANT}}.
+Voyez tous nos tabourets de bar en velours. Dans la même sélection, découvrez aussi le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

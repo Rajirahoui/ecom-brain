@@ -21,7 +21,7 @@ updated: 2026-11-13
   - aucun mot interdit n'apparaît ;
   - une espace insécable précède ? : ; !
   - Outil : `_Scripts/tb_descriptions_seo.py`, testé par `test_tb_descriptions_seo.py`. Il contrôle les descriptions, les envoie, passe les produits en actif et les publie sur l'Online Store.
-- **Maillage des produits** : la règle est celle du cerveau 01, § 6. Chaque fiche porte 3 liens :
+- **Maillage des produits** : la règle est celle du cerveau 01, § 6. ⚠️ Corrigé le même jour sur remarque de Raji : **exactement 2 liens**, la collection mère et le produit suivant. Le lien vers une 2e collection est retiré, et le contrôle refuse désormais tout autre nombre. Version d'origine, avec 3 liens :
   - sa collection mère (son 1er tag) ;
   - une 2e collection ;
   - le produit suivant dans une boucle fermée unique, triée par collection mère dans l'ordre du menu.

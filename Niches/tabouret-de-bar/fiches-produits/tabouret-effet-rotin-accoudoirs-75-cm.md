@@ -48,9 +48,9 @@ L'assise fixe à 75 cm convient à un bar ou à une table haute de **100 à 105 
 
 ### Un tabouret de bar bohème, esprit vacances
 
-Le tressage et le noir composent un style bohème qui rappelle le bord de mer et les vacances. Sur une structure métal noire, il va aussi dans une cuisine contemporaine. Un passage d'aspirateur, embout brosse, retire la poussière du tressage.
+Le tressage et le noir composent un style bohème qui rappelle le bord de mer et les vacances. Sur une structure métal noire, il va aussi dans une cuisine contemporaine. Un passage d'aspirateur, embout brosse, retire la poussière du tressage. Les accoudoirs aident aussi à se relever d'un siège haut, à tout âge.
 
-Voyez tous nos tabourets de bar en rotin et nos tabourets de bar en osier. Vous aimerez peut-être aussi le {{PRODUIT_SUIVANT}}.
+Voyez tous nos tabourets de bar en rotin. Vous aimerez peut-être aussi le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

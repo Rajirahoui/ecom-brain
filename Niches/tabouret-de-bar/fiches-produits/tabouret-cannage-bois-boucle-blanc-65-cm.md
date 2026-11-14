@@ -50,7 +50,7 @@ L'assise fixe à 65 cm convient à un **plan de 90 à 95 cm**, celui d'un îlot 
 
 Dans une **cuisine blanche**, il réchauffe la pièce sans l'alourdir, et s'accorde à un plan en chêne naturel ou en hêtre. Frais et naturel, il aime aussi les plantes vertes et le lin. La bouclette se brosse doucement ; une tache se tamponne à l'eau tiède, sans frotter.
 
-Voyez tous nos tabourets de bar blanc et bois et nos tabourets de bar blancs. Dans la même sélection, découvrez aussi le {{PRODUIT_SUIVANT}}.
+Voyez tous nos tabourets de bar blanc et bois. Dans la même sélection, découvrez aussi le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

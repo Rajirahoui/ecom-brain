@@ -50,7 +50,7 @@ L'assise fixe à 77 cm convient à une table haute ou à un bar de **105 à 110 
 
 Plié, il **se range à plat** dans un coin, un abri de jardin ou derrière une porte. Ce gain de place compte dans un studio comme dans une maison où l'on reçoit souvent. La résine se lave à l'eau ; rentrez-le l'hiver pour qu'il traverse les saisons.
 
-Voyez tous nos tabourets de bar pliants et nos tabourets de bar d'extérieur. Dans la même sélection, découvrez aussi le {{PRODUIT_SUIVANT}}.
+Voyez tous nos tabourets de bar pliants. Dans la même sélection, découvrez aussi le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

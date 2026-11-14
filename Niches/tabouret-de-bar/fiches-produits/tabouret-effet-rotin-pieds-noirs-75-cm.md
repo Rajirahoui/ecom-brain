@@ -50,7 +50,7 @@ L'assise fixe à 75 cm convient à un bar ou à une table haute de **100 à 105 
 
 Sa **légèreté** visuelle convient aux petites pièces, et sa structure métal noire le rend graphique. Il s'accorde au lin, au bois clair, aux plantes, dans un esprit bohème. Un coup d'éponge suffit sur le tressage synthétique.
 
-Voyez tous nos tabourets de bar en rotin et nos tabourets de bar en osier. Et pour varier les styles, voyez le {{PRODUIT_SUIVANT}}.
+Voyez tous nos tabourets de bar en rotin. Et pour varier les styles, voyez le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

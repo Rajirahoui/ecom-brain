@@ -50,7 +50,7 @@ Les pieds en métal chromé sont renforcés par une **structure en X** sous l'as
 
 Le transparent montre les traces de doigts et la poussière. Nettoyez-le à l'eau savonneuse avec un chiffon microfibre, jamais à sec, pour éviter les rayures. Bannissez l'alcool et les produits pour vitres, qui voilent le plastique.
 
-Voyez tous nos tabourets de bar transparents et nos tabourets de bar en plastique. Dans la même sélection, découvrez aussi le {{PRODUIT_SUIVANT}}.
+Voyez tous nos tabourets de bar transparents. Dans la même sélection, découvrez aussi le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

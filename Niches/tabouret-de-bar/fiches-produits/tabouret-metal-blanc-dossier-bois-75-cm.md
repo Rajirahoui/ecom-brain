@@ -50,7 +50,7 @@ L'assise fixe à 75,5 cm convient à un bar ou à une table haute de **100 à 10
 
 Dans une **cuisine blanche**, il se fond dans le décor ; face à un plan en chêne naturel, il fait écho au bois. Des patins antidérapants protègent le sol. L'acier s'essuie d'un coup d'éponge.
 
-Voyez tous nos tabourets de bar blanc et bois et nos tabourets de bar blancs. Vous aimerez peut-être aussi le {{PRODUIT_SUIVANT}}.
+Voyez tous nos tabourets de bar blanc et bois. Vous aimerez peut-être aussi le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

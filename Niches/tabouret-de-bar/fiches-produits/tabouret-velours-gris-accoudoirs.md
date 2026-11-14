@@ -50,7 +50,7 @@ Un **vérin à gaz** monte et descend l'assise de 63 à 84 cm, pour un **plan de
 
 Le gris anthracite cache la poussière et les petites marques mieux qu'un velours clair. Une **brosse** douce, une fois par semaine, relève le poil ; un rouleau adhésif retire les poils du chien ou du chat. Son toucher doux et son assise matelassée donnent un vrai confort cocooning.
 
-Voyez tous nos tabourets de bar en velours et nos tabourets de bar gris. Pour comparer, jetez un œil au {{PRODUIT_SUIVANT}}.
+Voyez tous nos tabourets de bar en velours. Pour comparer, jetez un œil au {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

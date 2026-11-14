@@ -50,7 +50,7 @@ L'assise fixe à 60 cm convient à un **plan de 85 à 90 cm** : un plan de trava
 
 Le noir velouté a une **élégance** sobre, qui va avec le marbre, le bois clair ou une cuisine blanche. Il montre un peu la poussière : une brosse douce chaque semaine, dans le sens du poil, et un rouleau adhésif pour les poils du chat suffisent.
 
-Voyez tous nos tabourets de bar en velours et nos tabourets de bar noirs. Vous aimerez peut-être aussi le {{PRODUIT_SUIVANT}}.
+Voyez tous nos tabourets de bar en velours. Vous aimerez peut-être aussi le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

@@ -50,7 +50,7 @@ Son assise se situe à environ 75 cm, relevés sur le schéma du fournisseur : e
 
 Des **patins réglables** compensent un dallage inégal, pour qu'il ne boite pas. Une huile pour bois d'extérieur, au printemps, garde l'acacia doré. Rentrez-le l'hiver, ou couvrez-le d'une housse respirante, pour une cuisine d'été prête dès les beaux jours.
 
-Voyez tous nos tabourets de bar d'extérieur et nos tabourets de bar en osier. Et pour varier les styles, voyez le {{PRODUIT_SUIVANT}}.
+Voyez tous nos tabourets de bar d'extérieur. Et pour varier les styles, voyez le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

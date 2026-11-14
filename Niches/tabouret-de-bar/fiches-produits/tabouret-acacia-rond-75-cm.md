@@ -50,7 +50,7 @@ L'**assise ronde** est fixe à 75 cm : elle convient à un bar ou à une table h
 
 Il passe de la cuisine à la terrasse. Dehors, une **huile de protection** passée au printemps garde sa teinte dorée ; sans elle, l'acacia grise doucement, sans perdre sa solidité. Rentrez-le l'hiver pour qu'il traverse les saisons.
 
-Voyez tous nos tabourets de bar en bois et nos tabourets de bar d'extérieur. Dans la même sélection, découvrez aussi le {{PRODUIT_SUIVANT}}.
+Voyez tous nos tabourets de bar en bois. Dans la même sélection, découvrez aussi le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

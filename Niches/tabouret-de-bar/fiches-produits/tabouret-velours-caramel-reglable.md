@@ -50,7 +50,7 @@ Un **vérin à gaz** règle l'assise de 63 à 85 cm, pour un **plan de 90 à 110
 
 Le caramel aime le bois, le blanc cassé, le vert olive et le noir. Il apporte une élégance chaleureuse sans couleur criarde. Une brosse douce, chaque semaine, relève le poil et retire la poussière.
 
-Voyez tous nos tabourets de bar en velours et nos tabourets de bar marron. Vous aimerez peut-être aussi le {{PRODUIT_SUIVANT}}.
+Voyez tous nos tabourets de bar en velours. Vous aimerez peut-être aussi le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

@@ -50,7 +50,7 @@ L'assise fixe à 80 cm convient à un bar de **104 à 109 cm**, selon le fabrica
 
 Les **pieds en hêtre massif**, un bois clair et dense, reposent sur des patins antidérapants. Ce mélange de gris et de bois clair reste intemporel et discret. Un coup d'aspirateur par semaine garde le tissu net.
 
-Voyez tous nos tabourets de bar gris et nos tabourets de bar en tissu. Pour comparer, jetez un œil au {{PRODUIT_SUIVANT}}.
+Voyez tous nos tabourets de bar gris. Pour comparer, jetez un œil au {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

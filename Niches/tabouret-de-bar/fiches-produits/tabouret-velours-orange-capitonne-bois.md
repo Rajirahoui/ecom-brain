@@ -50,7 +50,7 @@ Son assise se situe à environ 66 cm, une hauteur estimée sur photo, car le fab
 
 Les **pieds en bois massif noir**, reliés par des traverses qui servent de repose-pieds, reposent sur des patins réglables. L'orange aime le bleu canard, le bois et le blanc ; c'est la touche de couleur qui fait d'une cuisine sobre une cuisine qui a du style.
 
-Voyez tous nos tabourets de bar en velours et nos tabourets de bar avec dossier. Et pour varier les styles, voyez le {{PRODUIT_SUIVANT}}.
+Voyez tous nos tabourets de bar en velours. Et pour varier les styles, voyez le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

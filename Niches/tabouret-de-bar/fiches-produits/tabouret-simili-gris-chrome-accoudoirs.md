@@ -50,7 +50,7 @@ Un vérin à gaz règle l'assise de 55 à 76 cm : la bonne plage pour un **plan 
 
 Le **simili cuir** ne garde ni les taches ni les odeurs : une éponge et de l'eau savonneuse suffisent. Le gris chromé traverse les modes, et c'est ce qui en fait un choix intemporel pour une cuisine qu'on veut garder longtemps.
 
-Voyez tous nos tabourets de bar gris et nos tabourets de bar réglables. Dans la même sélection, découvrez aussi le {{PRODUIT_SUIVANT}}.
+Voyez tous nos tabourets de bar gris. Dans la même sélection, découvrez aussi le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

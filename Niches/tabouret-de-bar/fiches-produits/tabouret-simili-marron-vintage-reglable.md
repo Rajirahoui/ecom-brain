@@ -50,7 +50,7 @@ Un vérin à gaz règle l'assise de 62 à 83 cm, pour un **plan de 90 à 110 cm*
 
 Il s'accorde à un décor d'atelier, à des carreaux de ciment, à une suspension en laiton. Dans une cuisine moderne, il apporte la touche **rétro** qui donne une âme à la pièce. Une éponge et de l'eau savonneuse suffisent à l'entretien.
 
-Voyez tous nos tabourets de bar vintage et nos tabourets de bar marron. Et pour varier les styles, voyez le {{PRODUIT_SUIVANT}}.
+Voyez tous nos tabourets de bar vintage. Et pour varier les styles, voyez le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

@@ -50,7 +50,7 @@ L'assise fixe à 62 cm convient à un **plan de 85 à 90 cm** : un plan de trava
 
 Plié, il mesure 98 cm de haut pour 3,5 cm d'épaisseur : il **se range à plat** derrière une porte, dans un placard ou contre un mur. Dans un studio, c'est un vrai gain de place ; pour recevoir, quatre places de plus en une minute. Il sert à s'asseoir, jamais de marchepied.
 
-Voyez tous nos tabourets de bar pliants et nos tabourets de bar bleus. Dans la même sélection, découvrez aussi le {{PRODUIT_SUIVANT}}.
+Voyez tous nos tabourets de bar pliants. Dans la même sélection, découvrez aussi le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

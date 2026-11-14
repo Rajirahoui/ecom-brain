@@ -50,7 +50,7 @@ L'assise fixe à 66 cm convient à un **plan de 90 à 96 cm**, celui d'un îlot 
 
 Le cannage évoque les maisons de vacances et le bord de mer, le bois foncé lui donne une allure plus habillée. Il s'accorde à une cuisine blanche, à du lin et à des plantes vertes, dans un esprit **bohème chic**. Gardez-le à l'abri des éclaboussures : le cannage aime le sec.
 
-Voyez tous nos tabourets de bar en rotin et nos tabourets de bar en osier. Et pour varier les styles, voyez le {{PRODUIT_SUIVANT}}.
+Voyez tous nos tabourets de bar en rotin. Et pour varier les styles, voyez le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

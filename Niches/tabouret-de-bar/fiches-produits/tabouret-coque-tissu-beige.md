@@ -50,7 +50,7 @@ Un **vérin à gaz** règle l'assise de 63 à 85 cm, pour un **plan de 90 à 110
 
 Le beige sur **pied noir** donne une ligne graphique, typique du style japandi qui mêle douceur japonaise et confort scandinave. Associez-le à du bois clair, du lin et une touche de noir mat. Sur une tache de café, tamponnez vite à l'eau tiède, sans frotter.
 
-Voyez tous nos tabourets de bar beiges et nos tabourets de bar en tissu. Pour comparer, jetez un œil au {{PRODUIT_SUIVANT}}.
+Voyez tous nos tabourets de bar beiges. Pour comparer, jetez un œil au {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

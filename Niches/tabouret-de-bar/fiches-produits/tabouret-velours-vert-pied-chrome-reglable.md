@@ -50,7 +50,7 @@ Un vérin à gaz règle l'assise de 61 à 82 cm, pour un **plan de 90 à 110 cm*
 
 Le vert velours apporte une élégance apaisante, qui aime le bois, le blanc et le laiton. Avec le chromé, il prend un air rétro chic. Une brosse douce, dans le sens du poil, garde son aspect cocooning.
 
-Voyez tous nos tabourets de bar en velours et nos tabourets de bar verts. Vous aimerez peut-être aussi le {{PRODUIT_SUIVANT}}.
+Voyez tous nos tabourets de bar en velours. Vous aimerez peut-être aussi le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

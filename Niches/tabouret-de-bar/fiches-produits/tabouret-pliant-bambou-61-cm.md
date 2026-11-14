@@ -50,7 +50,7 @@ L'assise fixe à 61 cm convient à un **plan de 85 à 90 cm** : un plan de trava
 
 Plié, il **se range à plat** dans un placard ou derrière une porte : un vrai gain de place pour un studio ou un balcon. Il sert de siège d'appoint quand on reçoit, jamais de marchepied. Un chiffon humide suffit à l'entretenir.
 
-Voyez tous nos tabourets de bar pliants et nos tabourets de bar en bois. Et pour varier les styles, voyez le {{PRODUIT_SUIVANT}}.
+Voyez tous nos tabourets de bar pliants. Et pour varier les styles, voyez le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

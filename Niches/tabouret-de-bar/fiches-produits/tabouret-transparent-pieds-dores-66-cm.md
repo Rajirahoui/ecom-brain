@@ -50,7 +50,7 @@ Les **pieds en métal doré** et le repose-pieds assorti, à 21,5 cm du sol, ré
 
 Devant une cuisine noire ou vert foncé, le doré fait briller l'îlot et la coque garde la luminosité. Devant une crédence colorée, la transparence laisse le décor parler. Un chiffon microfibre et de l'eau savonneuse retirent les traces de doigts sans rayures.
 
-Voyez tous nos tabourets de bar transparents et nos tabourets de bar en plastique. Dans la même sélection, découvrez aussi le {{PRODUIT_SUIVANT}}.
+Voyez tous nos tabourets de bar transparents. Dans la même sélection, découvrez aussi le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

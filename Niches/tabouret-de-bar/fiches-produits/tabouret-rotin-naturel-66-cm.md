@@ -50,7 +50,7 @@ L'assise fixe à 66 cm convient à un **plan de 89 à 99 cm**, selon le fabrican
 
 La **structure métal** noire donne au rotin une allure graphique, qui va aussi bien dans une maison de bord de mer que dans une cuisine urbaine. Pour un repas long, un coussin en lin ajoute de la douceur. Un passage d'aspirateur, embout brosse, retire la poussière du tressage.
 
-Voyez tous nos tabourets de bar en rotin et nos tabourets de bar beiges. Pour comparer, jetez un œil au {{PRODUIT_SUIVANT}}.
+Voyez tous nos tabourets de bar en rotin. Pour comparer, jetez un œil au {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

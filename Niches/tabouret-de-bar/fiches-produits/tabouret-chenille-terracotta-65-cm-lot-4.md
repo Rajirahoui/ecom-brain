@@ -50,7 +50,7 @@ Son assise est fixe à 65 cm, pour un **plan de 90 à 95 cm** : la hauteur d'un 
 
 Les tons chauds l'aiment : un plan en bois naturel, un sol en béton ciré, une suspension en laiton. Dans une cuisine blanche, il devient la seule couleur de la pièce, et c'est souvent le plus réussi. Le lot de 4 couvre un îlot de 240 cm, à 60 cm par place.
 
-Retrouvez nos chaises de bar terracotta et nos tabourets de bar en tissu. Dans la même sélection, découvrez aussi le {{PRODUIT_SUIVANT}}.
+Retrouvez nos chaises de bar terracotta. Dans la même sélection, découvrez aussi le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

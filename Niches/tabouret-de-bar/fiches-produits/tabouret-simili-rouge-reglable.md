@@ -50,7 +50,7 @@ Un vérin à gaz règle l'assise de 63 à 83 cm, pour un **plan de 90 à 110 cm*
 
 Le simili s'essuie d'un coup d'éponge, sauce tomate comprise : pratique dans une cuisine familiale. Pour un ensemble vintage réussi, gardez le rouge sur les tabourets et laissez le reste en blanc, noir et chromé. Éloignez-les du plein soleil, qui pâlit les rouges.
 
-Voyez tous nos tabourets de bar rouges et nos tabourets de bar réglables. Vous aimerez peut-être aussi le {{PRODUIT_SUIVANT}}.
+Voyez tous nos tabourets de bar rouges. Vous aimerez peut-être aussi le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

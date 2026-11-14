@@ -50,7 +50,7 @@ Le dossier enveloppant se termine en **demi-accoudoirs** rembourrés, qui calent
 
 L'assise fixe à 65 cm convient à un **plan de 90 à 95 cm**. Hauteur totale : 92 cm ; encombrement : 44 × 46 cm. Les tabourets sont à assembler. Une brosse douce, dans le sens du poil, garde le velours net.
 
-Voyez tous nos tabourets de bar en velours et nos tabourets de bar avec accoudoirs. Pour comparer, jetez un œil au {{PRODUIT_SUIVANT}}.
+Voyez tous nos tabourets de bar en velours. Pour comparer, jetez un œil au {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

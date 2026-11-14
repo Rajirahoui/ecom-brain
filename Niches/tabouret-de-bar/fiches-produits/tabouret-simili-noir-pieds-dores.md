@@ -50,7 +50,7 @@ Son assise se situe à environ 65 cm, une hauteur estimée sur photo, car le fab
 
 Dans une **cuisine blanche**, il dessine l'îlot avec contraste ; dans une cuisine contemporaine sombre, le doré fait briller l'ensemble. C'est un choix intemporel. Le simili s'essuie d'un coup d'éponge, le doré au chiffon doux.
 
-Voyez tous nos tabourets de bar noirs et nos tabourets de bar en cuir. Dans la même sélection, découvrez aussi le {{PRODUIT_SUIVANT}}.
+Voyez tous nos tabourets de bar noirs. Dans la même sélection, découvrez aussi le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

@@ -50,7 +50,7 @@ Un vérin à gaz règle l'assise de 60 à 82 cm, pour un **plan de 85 à 110 cm*
 
 Le jaune moutarde, le laiton et le bois foncé créent une ambiance cosy, presque Art déco. Dans une cuisine blanche, le bleu canard apporte un contraste chaleureux. Une brosse douce, dans le sens du tissu, garde son aspect velouté.
 
-Voyez tous nos tabourets de bar bleu canard et nos tabourets de bar bleus. Vous aimerez peut-être aussi le {{PRODUIT_SUIVANT}}.
+Voyez tous nos tabourets de bar bleu canard. Vous aimerez peut-être aussi le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

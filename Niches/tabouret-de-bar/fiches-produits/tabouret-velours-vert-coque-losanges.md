@@ -50,7 +50,7 @@ Un **vérin à gaz** de classe 2, selon le fabricant, règle l'assise de 61 à 8
 
 Le vert bouteille aime le bois, le laiton et le blanc. Il réchauffe une cuisine claire, prolonge une cuisine en bois et brille sous une suspension dorée. Une brosse douce, dans le sens du poil, garde son élégance.
 
-Voyez tous nos tabourets de bar en velours et nos tabourets de bar verts. Et pour varier les styles, voyez le {{PRODUIT_SUIVANT}}.
+Voyez tous nos tabourets de bar en velours. Et pour varier les styles, voyez le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

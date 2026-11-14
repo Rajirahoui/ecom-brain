@@ -50,7 +50,7 @@ Son assise se situe à environ 60 cm, une hauteur estimée sur photo, car le fab
 
 Le cannage évoque les maisons de vacances et le bord de mer ; en noir, il devient chic et trouve sa place dans une cuisine contemporaine, un esprit **bohème chic**. Gardez le cannage au sec, loin des éclaboussures de l'évier.
 
-Voyez tous nos tabourets de bar en rotin et nos tabourets de bar noirs. Pour comparer, jetez un œil au {{PRODUIT_SUIVANT}}.
+Voyez tous nos tabourets de bar en rotin. Pour comparer, jetez un œil au {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

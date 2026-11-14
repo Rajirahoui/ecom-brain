@@ -50,7 +50,7 @@ L'assise fixe à 67,5 cm convient à un **plan de 92 à 97 cm**. Un repose-pieds
 
 Le crème apporte la lumière, le **bois massif foncé** la profondeur, le doré la touche chic : le minimalisme nordique, en plus habillé. La bouclette craint les griffes et les bijoux qui accrochent : une boucle tirée se recoupe au ras avec de petits ciseaux.
 
-Voyez tous nos tabourets de bar scandinaves et nos tabourets de bar blanc et bois. Pour comparer, jetez un œil au {{PRODUIT_SUIVANT}}.
+Voyez tous nos tabourets de bar scandinaves. Pour comparer, jetez un œil au {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

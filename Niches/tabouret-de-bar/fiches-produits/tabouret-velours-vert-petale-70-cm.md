@@ -50,7 +50,7 @@ L'assise fixe à 70,5 cm convient à un **plan de 95 à 100 cm**, un îlot un pe
 
 Ses formes arrondies et son velours au toucher doux en font un tabouret design, plus objet que simple siège. Il brille dans une cuisine blanche ou sous une suspension en laiton. Une brosse douce suit les coutures des pétales.
 
-Voyez tous nos tabourets de bar en velours et nos tabourets de bar verts. Pour comparer, jetez un œil au {{PRODUIT_SUIVANT}}.
+Voyez tous nos tabourets de bar en velours. Pour comparer, jetez un œil au {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

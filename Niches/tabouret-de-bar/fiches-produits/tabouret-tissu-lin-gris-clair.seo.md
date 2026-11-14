@@ -50,7 +50,7 @@ Un **vérin à gaz** règle l'assise d'un geste, de 62 à 84 cm : de quoi servir
 
 Un coup d'aspirateur chaque semaine retire les miettes des coutures. Sur une tache, tamponnez à l'eau tiède savonneuse, sans frotter. Un spray déperlant pour textile, testé sous l'assise, fait perler les liquides : utile avec des enfants.
 
-Voyez tous nos tabourets de bar en tissu et nos tabourets de bar gris. Et pour varier les styles, voyez le {{PRODUIT_SUIVANT}}.
+Voyez tous nos tabourets de bar en tissu. Et pour varier les styles, voyez le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

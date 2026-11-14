@@ -50,7 +50,7 @@ Le vérin à gaz règle l'assise de 53 à 73 cm : la plage idéale pour un **pla
 
 Dans une cuisine ouverte, il pivote vers le salon ou vers celui qui cuisine. Le gris ardoise, un de ces tons profonds qui pardonnent les petites taches, s'accorde au bois clair comme au noir mat. Une brosse douce, dans le sens du tissu, garde son aspect cocooning.
 
-Voyez tous nos tabourets de bar en velours et nos tabourets de bar gris. Et pour varier les styles, voyez le {{PRODUIT_SUIVANT}}.
+Voyez tous nos tabourets de bar en velours. Et pour varier les styles, voyez le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

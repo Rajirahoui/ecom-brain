@@ -50,7 +50,7 @@ L'assise est inclinée : 62 cm à l'avant, 55 cm à l'arrière. Elle convient à
 
 Avec ses **18,5 kg**, il reste en place même par vent fort, sur une terrasse ou au jardin. Le fabricant annonce 150 kg. Il se lave au jet d'eau ; rentrez-le l'hiver pour qu'il garde sa teinte.
 
-Voyez tous nos tabourets de bar d'extérieur et nos tabourets de bar avec accoudoirs. Dans la même sélection, découvrez aussi le {{PRODUIT_SUIVANT}}.
+Voyez tous nos tabourets de bar d'extérieur. Dans la même sélection, découvrez aussi le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 
