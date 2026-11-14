@@ -28326,10 +28326,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": 93
  },
  {
   "domaine": "aquietlinen.com",
@@ -74201,6 +74202,1383 @@
   "rang": 42,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T15:37:09+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mymanifestly.com",
+  "produit": "Manifestly™ Abundance Bracelet",
+  "fiche": "https://mymanifestly.com/products/abundance-bracelet",
+  "prix": 39.9,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 15h40) p2",
+  "tt": {
+   "ads": 555,
+   "fiches": 9,
+   "creation": "2026-09-01",
+   "w1": "2026-09-21",
+   "visites": 3827,
+   "courbe": [
+    14,
+    34,
+    54,
+    91,
+    200,
+    409,
+    276,
+    537
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 47,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T15:40:55+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kisera.store",
+  "produit": "Kisera® Tart Cherry Extract",
+  "fiche": "https://kisera.store/products/kisera%C2%AE-tart-cherry-extract",
+  "prix": 60,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 15h40) p2",
+  "tt": {
+   "ads": 551,
+   "fiches": 6,
+   "creation": "2026-08-29",
+   "w1": "2026-08-24",
+   "visites": 0,
+   "courbe": [
+    12,
+    4,
+    0,
+    11,
+    43,
+    88,
+    154,
+    178,
+    227,
+    366,
+    415,
+    530
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 48,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T15:40:55+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "belluna.cz",
+  "produit": "Bezešvé menstruační kalhotky",
+  "fiche": "https://belluna.cz/products/bezesve-menstruacni-kalhotky",
+  "prix": 789.99,
+  "devise": "CZK",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 15h40) p2",
+  "tt": {
+   "ads": 537,
+   "fiches": 26,
+   "creation": "2026-08-17",
+   "w1": "2026-08-17",
+   "visites": 1388,
+   "courbe": [
+    18,
+    20,
+    34,
+    52,
+    72,
+    118,
+    150,
+    298,
+    385,
+    459,
+    485,
+    345,
+    535
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 49,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T15:40:55+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "alorance.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 15h40) p2",
+  "tt": {
+   "ads": 517,
+   "fiches": null,
+   "creation": "2026-11-06",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    376,
+    440
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 50,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T15:40:55+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "verolis.de",
+  "produit": "Verolis Backpain Relief Patches (12 Stück)",
+  "fiche": "https://verolis.de/products/verolis-backpain-relief-patches-12-stuck",
+  "prix": 26,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 15h40) p2",
+  "tt": {
+   "ads": 516,
+   "fiches": 3,
+   "creation": "2026-08-16",
+   "w1": "2026-08-17",
+   "visites": 0,
+   "courbe": [
+    10,
+    14,
+    19,
+    4,
+    25,
+    12,
+    52,
+    80,
+    119,
+    211,
+    371,
+    442,
+    508
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 51,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T15:40:55+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mynervora.com",
+  "produit": "R-Alpha Lipoic Acid 600mg Pure R-Form Softgels",
+  "fiche": "https://mynervora.com/products/r-alpha-lipoic-acid-600mg-pure-r-form-softgels-sugar-blood",
+  "prix": 39.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 15h40) p2",
+  "tt": {
+   "ads": 516,
+   "fiches": 6,
+   "creation": "2026-09-22",
+   "w1": "2026-09-21",
+   "visites": 6602,
+   "courbe": [
+    10,
+    62,
+    141,
+    218,
+    271,
+    341,
+    418,
+    411
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 52,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T15:40:55+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mayvnville.com",
+  "produit": "Bundle",
+  "fiche": "https://mayvnville.com/products/bundle",
+  "prix": 14.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 15h40) p2",
+  "tt": {
+   "ads": 511,
+   "fiches": 85,
+   "creation": "2026-10-17",
+   "w1": "2026-10-26",
+   "visites": 2058,
+   "courbe": [
+    662,
+    35,
+    404
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 53,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T15:40:55+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "miascoop.com",
+  "produit": "Mia's Jewelry Scoop 💍 Sparkle in Every Pouch",
+  "fiche": "https://miascoop.com/products/jewelry-scoop",
+  "prix": 49,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 15h40) p2",
+  "tt": {
+   "ads": 511,
+   "fiches": 22,
+   "creation": "2026-09-01",
+   "w1": "2026-08-31",
+   "visites": 1263,
+   "courbe": [
+    20,
+    12,
+    37,
+    69,
+    236,
+    321,
+    515,
+    594,
+    628,
+    535,
+    516
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 54,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T15:40:55+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "teacheremily.store",
+  "produit": "Life Time Update",
+  "fiche": "https://teacheremily.store/products/life-time-update-1",
+  "prix": 0.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 15h40) p2",
+  "tt": {
+   "ads": 502,
+   "fiches": 194,
+   "creation": "2026-09-15",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    8,
+    64,
+    120,
+    160,
+    226,
+    320,
+    460
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 55,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T15:40:55+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nerylia.com",
+  "produit": "Sérum Anti-Repousse Végétal",
+  "fiche": "https://nerylia.com/products/serum-anti-repousse",
+  "prix": 49.9,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 15h40) p2",
+  "tt": {
+   "ads": 496,
+   "fiches": 2,
+   "creation": "2026-09-14",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    1,
+    0,
+    3,
+    20,
+    38,
+    121,
+    294,
+    392,
+    501
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 56,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T15:40:55+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "munna-oficial.com.ar",
+  "produit": "Munna",
+  "fiche": "https://munna-oficial.com.ar/products/muna-vitaldrop",
+  "prix": 49990,
+  "devise": "ARS",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 15h40) p2",
+  "tt": {
+   "ads": 492,
+   "fiches": 1,
+   "creation": "2026-09-21",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    10,
+    88,
+    167,
+    451,
+    481
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 57,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T15:40:55+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "frostguardshop.com",
+  "produit": "FrostGuard™ - PTC Greenhouse Heater",
+  "fiche": "https://frostguardshop.com/products/frostguard%E2%84%A2-1500w-greenhouse-heater",
+  "prix": 149.95,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 15h40) p2",
+  "tt": {
+   "ads": 485,
+   "fiches": 9,
+   "creation": "2026-09-15",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    33,
+    58,
+    144,
+    363,
+    464,
+    546,
+    479,
+    547
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 58,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T15:40:55+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "soulprise.co",
+  "produit": "Custom Photo Christmas Elf Gifts For Kids, Family - Personalized Acrylic Ornament",
+  "fiche": "https://soulprise.co/products/custom-photo-christmas-elf-gifts-for-kids-family-personalized-acrylic-ornament",
+  "prix": 19.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 15h40) p2",
+  "tt": {
+   "ads": 483,
+   "fiches": 938,
+   "creation": "2026-08-18",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    15,
+    64,
+    114,
+    252,
+    252,
+    146,
+    174,
+    319,
+    343,
+    354
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 59,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T15:40:55+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "rejenbeauty.com",
+  "produit": "The Stick — PDRN Collagen Balm",
+  "fiche": "https://rejenbeauty.com/products/the-stick",
+  "prix": 30,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 15h40) p2",
+  "tt": {
+   "ads": 480,
+   "fiches": 3,
+   "creation": "2026-09-27",
+   "w1": "2026-10-05",
+   "visites": 3008,
+   "courbe": [
+    53,
+    190,
+    373,
+    510,
+    584,
+    643
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 60,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T15:40:55+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "davyn1371.de",
+  "produit": "Le Triptyque",
+  "fiche": "https://davyn1371.de/products/le-triptyque",
+  "prix": 49,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 15h40) p2",
+  "tt": {
+   "ads": 480,
+   "fiches": 6,
+   "creation": "2026-10-26",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    70,
+    238,
+    428
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 61,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T15:40:55+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "order.shopmorvera.com",
+  "produit": "Solar Powered 4G Outdoor Security Camera",
+  "fiche": "https://order.shopmorvera.com/products/solar-powered-4g-outdoor-security-camera",
+  "prix": 29.95,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 15h40) p2",
+  "tt": {
+   "ads": 478,
+   "fiches": 56,
+   "creation": "2026-08-27",
+   "w1": "2026-09-07",
+   "visites": 13418,
+   "courbe": [
+    138,
+    244,
+    538,
+    580,
+    949,
+    991,
+    893,
+    1194,
+    603,
+    170
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 62,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T15:40:55+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "craftstory.co",
+  "produit": "The Dinosaur Adventure",
+  "fiche": "https://craftstory.co/products/dinosaur-adventure",
+  "prix": 49,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 15h40) p2",
+  "tt": {
+   "ads": 477,
+   "fiches": 8,
+   "creation": "2026-09-11",
+   "w1": "2026-09-07",
+   "visites": 285,
+   "courbe": [
+    5,
+    5,
+    11,
+    47,
+    44,
+    92,
+    172,
+    157,
+    282,
+    453
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 63,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T15:40:55+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "heatwell.store",
+  "produit": "Tundra Fleece Hood & Face Mask",
+  "fiche": "https://heatwell.store/products/tundra-fleece-hood-face-mask",
+  "prix": 49.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 15h40) p2",
+  "tt": {
+   "ads": 475,
+   "fiches": 4,
+   "creation": "2026-09-30",
+   "w1": "2026-09-28",
+   "visites": 4753,
+   "courbe": [
+    34,
+    43,
+    56,
+    78,
+    224,
+    312,
+    422
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 64,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T15:40:55+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "shopmilim.com",
+  "produit": "Milim's Oath Wood & Leather Salve",
+  "fiche": "https://shopmilim.com/products/milimsoath",
+  "prix": 39.95,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 15h40) p2",
+  "tt": {
+   "ads": 473,
+   "fiches": 6,
+   "creation": "2026-09-16",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    1,
+    37,
+    125,
+    190,
+    192
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 65,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T15:40:55+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "trysageleaf.com",
+  "produit": "Sageva Advanced Sweat Control",
+  "fiche": "https://trysageleaf.com/products/sageva-advanced-sweat-control",
+  "prix": 54.99,
+  "devise": "AUD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 15h40) p2",
+  "tt": {
+   "ads": 461,
+   "fiches": 1,
+   "creation": "2026-09-30",
+   "w1": "2026-09-28",
+   "visites": 2348,
+   "courbe": [
+    46,
+    183,
+    75,
+    0,
+    310,
+    412,
+    422
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 66,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T15:40:55+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "almadetox.fr",
+  "produit": "Armoise by Alma",
+  "fiche": "https://almadetox.fr/products/alma",
+  "prix": 39.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 15h40) p2",
+  "tt": {
+   "ads": 457,
+   "fiches": 3,
+   "creation": "2026-10-01",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    18,
+    87,
+    135,
+    230,
+    316,
+    420
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 67,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T15:40:55+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "purefora.store",
+  "produit": "Spider Silk Hair Treatment",
+  "fiche": "https://purefora.store/products/spider-silk-hair-treatment",
+  "prix": 39.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 15h40) p2",
+  "tt": {
+   "ads": 453,
+   "fiches": 14,
+   "creation": "2026-08-30",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    3,
+    15,
+    47,
+    87,
+    141,
+    174,
+    221,
+    242,
+    320,
+    350,
+    412
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 68,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T15:40:55+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ca.thegroovd.com",
+  "produit": "Children's Magic Copybooks",
+  "fiche": "https://ca.thegroovd.com/products/children-magic-books",
+  "prix": 32,
+  "devise": "CAD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 15h40) p2",
+  "tt": {
+   "ads": 450,
+   "fiches": 45,
+   "creation": "2026-10-28",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    18,
+    314,
+    449
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 69,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T15:40:55+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "hayesandhollow.com",
+  "produit": "Shipping Protection",
+  "fiche": "https://hayesandhollow.com/products/shipping-protection",
+  "prix": 4.97,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 15h40) p2",
+  "tt": {
+   "ads": 450,
+   "fiches": 210,
+   "creation": "2026-10-16",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    105,
+    336,
+    403,
+    475,
+    365
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 70,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T15:40:55+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "davyn1371.it",
+  "produit": "1 Écrin · 30 perle",
+  "fiche": "https://davyn1371.it/products/lessentiel",
+  "prix": 49,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 15h40) p2",
+  "tt": {
+   "ads": 445,
+   "fiches": 6,
+   "creation": "2026-10-28",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    122,
+    206,
+    402
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 71,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T15:40:55+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "civela.com",
+  "produit": "Citrus Bergamot Capsules",
+  "fiche": "https://civela.com/products/citrus-8",
+  "prix": 60,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 15h40) p2",
+  "tt": {
+   "ads": 444,
+   "fiches": 4,
+   "creation": "2026-08-24",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    17,
+    126,
+    230,
+    294,
+    325,
+    346,
+    354,
+    383,
+    343,
+    443
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 72,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T15:40:55+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "belle-surprise.com",
+  "produit": "Raviveur de Surface Pro",
+  "fiche": "https://belle-surprise.com/products/raviveur-de-surface-pro",
+  "prix": 39.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 15h40) p2",
+  "tt": {
+   "ads": 440,
+   "fiches": 38,
+   "creation": "2026-08-29",
+   "w1": "2026-08-24",
+   "visites": 8991,
+   "courbe": [
+    6,
+    42,
+    122,
+    156,
+    150,
+    145,
+    173,
+    207,
+    293,
+    274,
+    269,
+    425
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 73,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T15:40:55+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "invisibleheat.co",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 15h40) p2",
+  "tt": {
+   "ads": 429,
+   "fiches": 1,
+   "creation": "2026-09-29",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    25,
+    39,
+    168,
+    248,
+    371
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 74,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T15:40:55+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "vita-bien.com",
+  "produit": "Vita Bien™ Cannelle de Ceylan",
+  "fiche": "https://vita-bien.com/products/cannelle-de-ceylan",
+  "prix": 39.99,
+  "devise": "CAD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 15h40) p2",
+  "tt": {
+   "ads": 428,
+   "fiches": 15,
+   "creation": "2026-10-14",
+   "w1": "2026-10-19",
+   "visites": 528,
+   "courbe": [
+    120,
+    246,
+    280,
+    434
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 75,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T15:40:55+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "geo.3dmakerpro.com",
+  "produit": "Owl LiDAR Scanner",
+  "fiche": "https://geo.3dmakerpro.com/products/owl",
+  "prix": 1499,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 15h40) p2",
+  "tt": {
+   "ads": 422,
+   "fiches": 16,
+   "creation": "2026-09-03",
+   "w1": "2026-10-19",
+   "visites": 4703,
+   "courbe": [
+    35,
+    169,
+    278,
+    417
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 76,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T15:40:55+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "teoraofficial.com",
+  "produit": "TEORA アダプティブEMSケアシステム",
+  "fiche": "https://teoraofficial.com/products/teora-ems-care-system",
+  "prix": 15600,
+  "devise": "JPY",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 15h40) p2",
+  "tt": {
+   "ads": 421,
+   "fiches": 7,
+   "creation": "2026-09-04",
+   "w1": "2026-10-12",
+   "visites": 3567,
+   "courbe": [
+    14,
+    156,
+    496,
+    485,
+    526
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 77,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T15:40:55+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tryamovia.com",
+  "produit": "Fasciane Relâche™ — Libération Fasciale",
+  "fiche": "https://tryamovia.com/products/fasciane-relache",
+  "prix": 54.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 15h40) p2",
+  "tt": {
+   "ads": 418,
+   "fiches": 1,
+   "creation": "2026-11-09",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    159
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 78,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T15:40:55+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "solea-oil.com",
+  "produit": "Soléa Body Oil",
+  "fiche": "https://solea-oil.com/products/solea-body-oil",
+  "prix": 59.9,
+  "devise": "AUD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 15h40) p2",
+  "tt": {
+   "ads": 417,
+   "fiches": 1,
+   "creation": "2026-09-30",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    15,
+    71,
+    152,
+    208,
+    276,
+    273,
+    400
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 79,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T15:40:55+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "taskpixel.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 15h40) p2",
+  "tt": {
+   "ads": 412,
+   "fiches": null,
+   "creation": "2026-11-06",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    222
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 80,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T15:40:55+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ankole.pl",
+  "produit": "Zejdź po schodach przodem. Już przy pierwszym kroku.",
+  "fiche": "https://ankole.pl/products/zejdz-po-schodach-przodem-juz-przy-pierwszym-kroku",
+  "prix": 129.99,
+  "devise": "PLN",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 15h40) p2",
+  "tt": {
+   "ads": 406,
+   "fiches": 6,
+   "creation": "2026-08-24",
+   "w1": "2026-08-24",
+   "visites": 0,
+   "courbe": [
+    5,
+    17,
+    49,
+    106,
+    141,
+    191,
+    261,
+    303,
+    198,
+    278,
+    295,
+    403
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 81,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T15:40:55+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "quiescalm.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 15h40) p2",
+  "tt": {
+   "ads": 405,
+   "fiches": null,
+   "creation": "2026-10-28",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    120,
+    531
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 82,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T15:40:55+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ninonand.com",
+  "produit": "Magic Sculpt - Collant Premium 4 in 1",
+  "fiche": "https://ninonand.com/products/magic-sculpt-2-0-collant-premium-4-in-1",
+  "prix": 39.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 15h40) p2",
+  "tt": {
+   "ads": 403,
+   "fiches": 24,
+   "creation": "2026-10-03",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    10,
+    29,
+    43,
+    72,
+    245,
+    329,
+    360
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 83,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T15:40:55+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "princemaillots.com",
+  "produit": "KITS ENFANT/ JUNIOR FRANCE EXTERIEUR COUPE DU MONDE 2026",
+  "fiche": "https://princemaillots.com/products/kits-enfant-junior-france-exterieur-coupe-du-monde-2026",
+  "prix": 39.9,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 15h40) p2",
+  "tt": {
+   "ads": 401,
+   "fiches": 1074,
+   "creation": "2026-08-31",
+   "w1": "2026-08-24",
+   "visites": 1707,
+   "courbe": [
+    13,
+    20,
+    10,
+    8,
+    34,
+    61,
+    139,
+    179,
+    198,
+    284,
+    649,
+    506
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 84,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T15:40:55+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "glowdermargentina.online",
+  "produit": "GLOW DERM",
+  "fiche": "https://glowdermargentina.online/products/glow-derm",
+  "prix": 49990,
+  "devise": "ARS",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 15h40) p2",
+  "tt": {
+   "ads": 401,
+   "fiches": 4,
+   "creation": "2026-09-15",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    29,
+    25,
+    48,
+    105,
+    117,
+    124,
+    222,
+    298,
+    442
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 85,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T15:40:55+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "warmlypersonal.com",
+  "produit": "Personalized Skating Enthusiast Flat 2D Acrylic Ornament - Gift For Girl",
+  "fiche": "https://warmlypersonal.com/products/personalized-skating-enthusiast-flat-2d-acrylic-ornament-gift-for-girl",
+  "prix": 23.49,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 15h40) p2",
+  "tt": {
+   "ads": 400,
+   "fiches": 341,
+   "creation": "2026-08-26",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    18,
+    46,
+    107,
+    214,
+    239,
+    349,
+    395,
+    356,
+    387,
+    348
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 86,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T15:40:55+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "eira.shop",
+  "produit": "Eira - Kojic Acid Turmeric Clarifying Toner Pads",
+  "fiche": "https://eira.shop/products/eira-kojic-acid-turmeric-clarifying-toner-pads",
+  "prix": 19.98,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 15h40) p2",
+  "tt": {
+   "ads": 400,
+   "fiches": 2,
+   "creation": "2026-11-02",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    230
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 87,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T15:40:55+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "thegroovd.co.uk",
+  "produit": "Children's Magic Copybooks",
+  "fiche": "https://thegroovd.co.uk/products/children-magic-books",
+  "prix": 17,
+  "devise": "GBP",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 15h40) p2",
+  "tt": {
+   "ads": 399,
+   "fiches": 45,
+   "creation": "2026-10-28",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    48,
+    323,
+    399
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 88,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T15:40:55+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "wellendless.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 15h40) p2",
+  "tt": {
+   "ads": 388,
+   "fiches": null,
+   "creation": "2026-10-13",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    250,
+    370
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 89,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T15:40:55+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "eskalmeris.com",
+  "produit": "5 Bolígrafos de Esmalte de Uñas sin Lámpara UV | Kalmeris Beauty™",
+  "fiche": "https://eskalmeris.com/products/5-boligrafos-de-esmalte-de-unas-sin-lampara-uv-kalmeris-beauty%E2%84%A2",
+  "prix": 29.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 15h40) p2",
+  "tt": {
+   "ads": 387,
+   "fiches": 33,
+   "creation": "2026-08-30",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    12,
+    18,
+    31,
+    6,
+    3,
+    101,
+    40,
+    81,
+    78,
+    164,
+    301
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 90,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T15:40:55+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "christsgifts.com",
+  "produit": "🔑 Heavy-Duty Stainless Steel Skull Keychain – Gothic Punk EDC Accessory, Durable Gift for Bikers-3 Pack",
+  "fiche": "https://christsgifts.com/products/%F0%9F%94%91-heavy-duty-stainless-steel-skull-keychain-gothic-punk-edc-accessory-durable-gift-for-bikers-3-pack",
+  "prix": 23.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 15h40) p2",
+  "tt": {
+   "ads": 383,
+   "fiches": 279,
+   "creation": "2026-10-15",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    71,
+    160,
+    149,
+    318
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 91,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T15:40:55+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lindraco.com",
+  "produit": "Kneeva™ – Knestøtte for Stabilitet & Komfort",
+  "fiche": "https://lindraco.com/products/kneeva%E2%84%A2-knestotte-for-stabilitet-komfort",
+  "prix": 499,
+  "devise": "NOK",
+  "niche": "toutes",
+  "passe": "C1 départ coachs : créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 15h40) p2",
+  "tt": {
+   "ads": 374,
+   "fiches": 720,
+   "creation": "2026-08-29",
+   "w1": "2026-08-24",
+   "visites": 0,
+   "courbe": [
+    30,
+    51,
+    117,
+    148,
+    211,
+    296,
+    308,
+    257,
+    253,
+    282,
+    340,
+    368
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 92,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T15:40:55+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]

@@ -27,8 +27,9 @@ async (page) => {
       return { d: x.domain, a: x.activeAds, tot: x.totalAds, p: x.productsCount, cr: (x.createdAt || '').slice(0, 10), w1: w ? w.date : null, v: x.monthlyVisits, cur: x.defaultCurrency, cc: x.countryCode, lg: x.language, courbe: x.activeAdsCurve, t: b.title || '', pr: b.price != null ? b.price : (b.priceUsd != null ? b.priceUsd : null), u: b.url || b.productUrl || null }; });
     const dl = tt.waitForEvent('download', { timeout: 20000 });
     await tt.evaluate((s) => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([s], { type: 'application/json' })); a.download = 'tt.json'; document.body.appendChild(a); a.click(); a.remove(); }, JSON.stringify({ filtres: f, total: r.total && r.total.value, rows }));
-    const d = await dl; await d.saveAs('C:/Users/redle/.claude/early-travail/tt-site-courant.json');
-    return { heure: h(), total: r.total && r.total.value, n: rows.length, suite: !!ctx.__ttCur[cle] };
+    const d = await dl; let fichier = 'C:/Users/redle/.claude/early-travail/tt-site-courant.json';
+    try { await d.saveAs(fichier); } catch (e) { fichier = 'C:/Users/redle/.claude/early-travail/tt-site-' + Date.now() + '.json'; await d.saveAs(fichier); } // 14/11 : EPERM ponctuel sur le fichier courant -> copier ensuite le fichier de secours sur tt-site-courant.json
+    return { heure: h(), total: r.total && r.total.value, n: rows.length, suite: !!ctx.__ttCur[cle], fichier };
   };
   return 'aide __ttPage prête';
 }

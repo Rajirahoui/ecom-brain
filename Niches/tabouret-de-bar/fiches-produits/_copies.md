@@ -45,3 +45,12 @@
 | `tabouret-rotin-naturel-66-cm` | `tabouret-rotin-naturel-66-cm--beige` | tabouret-de-bar-beige | Tabouret de bar beige en rotin naturel 66 cm |
 | `tabouret-scandinave-coque-blanche-69-cm` | `tabouret-scandinave-coque-blanche-69-cm--c-scandinave` | chaise-de-bar-scandinave | Chaise de bar scandinave blanche, pieds hêtre |
 | `tabouret-scandinave-coque-blanche-69-cm` | `tabouret-scandinave-coque-blanche-69-cm--blanc-et-bois` | tabouret-de-bar-blanc-et-bois | Tabouret de bar blanc et bois à coque, 69 cm |
+| `tabouret-simili-cuir-marron` | `tabouret-simili-cuir-marron--c-cuir` | chaise-de-bar-cuir | Chaise de bar simili cuir marron capitonnée |
+| `tabouret-simili-cuir-marron` | `tabouret-simili-cuir-marron--65-cm` | tabouret-de-bar-65-cm | Tabouret de bar 65 cm simili cuir cognac |
+| `tabouret-simili-cuir-marron` | `tabouret-simili-cuir-marron--vintage` | tabouret-de-bar-vintage | Tabouret de bar vintage cognac capitonné 66,5 cm |
+| `tabouret-simili-gris-chrome-accoudoirs` | `tabouret-simili-gris-chrome-accoudoirs--c-avec-accoudoir` | chaise-de-bar-avec-accoudoir | Chaise de bar avec accoudoirs, simili cuir gris |
+| `tabouret-simili-gris-chrome-accoudoirs` | `tabouret-simili-gris-chrome-accoudoirs--cuir` | tabouret-de-bar-cuir | Tabouret de bar simili cuir gris à accoudoirs |
+| `tabouret-simili-noir-dossier-ajoure` | `tabouret-simili-noir-dossier-ajoure--c-noire` | chaise-de-bar-noire | Chaise de bar noire réglable, dossier ajouré |
+| `tabouret-simili-noir-dossier-ajoure` | `tabouret-simili-noir-dossier-ajoure--cuir` | tabouret-de-bar-cuir | Tabouret de bar simili cuir noir réglable |
+| `tabouret-simili-rouge-reglable` | `tabouret-simili-rouge-reglable--c-confortable` | chaise-de-bar-confortable | Chaise de bar confortable rouge, réglable |
+| `tabouret-simili-rouge-reglable` | `tabouret-simili-rouge-reglable--cuir` | tabouret-de-bar-cuir | Tabouret de bar simili cuir rouge matelassé |
