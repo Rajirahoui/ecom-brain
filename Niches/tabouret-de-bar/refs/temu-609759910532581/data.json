@@ -1,5 +1,5 @@
 {
- "url": "https://www.temu.com/fr-en/set-of-4--bar-stools-in-mixed--gray-x2-terracotta-x2-beige-with-half-armrests-g-609759910532581.html",
+ "url": "https://www.temu.com/fr/lot-de-4-tabourets-de-bar--en-velours---fonc%C3%A9-terracotta-x2-beige-avec-demi-accoudoirs-g-609759910532581.html",
  "goodsId": 609759910532581,
  "name": "Lot de 4 tabourets de bar THALYA en velours mix color gris foncé, terracotta x2, beige avec demi-accoudoirs",
  "price": "170,98€",
@@ -116,6 +116,11 @@
    "stock": 130
   }
  ],
- "review": {},
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 1304,
+  "boutique_score": 4.4
+ },
  "reviews": []
 }

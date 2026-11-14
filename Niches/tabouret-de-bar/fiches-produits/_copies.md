@@ -25,3 +25,23 @@
 | `tabouret-exterieur-resine-tressee-acacia-100-cm` | `tabouret-exterieur-resine-tressee-acacia-100-cm--noir-et-bois` | tabouret-de-bar-noir-et-bois | Tabouret de bar noir et bois d'extérieur, acacia |
 | `tabouret-industriel-carre-sans-dossier-lot-4` | `tabouret-industriel-carre-sans-dossier-lot-4--metal` | tabouret-de-bar-metal | Tabouret de bar en métal noir, assise carrée 72 cm |
 | `tabouret-industriel-carre-sans-dossier-lot-4` | `tabouret-industriel-carre-sans-dossier-lot-4--noir-et-bois` | tabouret-de-bar-noir-et-bois | Tabouret de bar noir et bois carré sans dossier 72 cm |
+| `tabouret-industriel-noir-bois-sans-dossier` | `tabouret-industriel-noir-bois-sans-dossier--noir` | tabouret-de-bar-noir | Tabouret de bar noir industriel rond 71 cm |
+| `tabouret-industriel-noir-bois-sans-dossier` | `tabouret-industriel-noir-bois-sans-dossier--vintage` | tabouret-de-bar-vintage | Tabouret de bar vintage, métal noir et bois vieilli |
+| `tabouret-metal-noir-empilable-76-cm-lot-4` | `tabouret-metal-noir-empilable-76-cm-lot-4--noir` | tabouret-de-bar-noir | Tabouret de bar noir empilable, assise à poignée |
+| `tabouret-metal-noir-empilable-76-cm-lot-4` | `tabouret-metal-noir-empilable-76-cm-lot-4--professionnel` | tabouret-de-bar-professionnel | Tabouret de bar professionnel empilable en métal |
+| `tabouret-osier-tresse-bois-lin-67-cm` | `tabouret-osier-tresse-bois-lin-67-cm--c-bois` | chaise-de-bar-bois | Chaise de bar en bois et lin, dossier tressé |
+| `tabouret-osier-tresse-bois-lin-67-cm` | `tabouret-osier-tresse-bois-lin-67-cm--scandinave` | tabouret-de-bar-scandinave | Tabouret de bar scandinave bois et lin 67 cm |
+| `tabouret-plastique-noir-ajoure-65-cm` | `tabouret-plastique-noir-ajoure-65-cm--c-noire` | chaise-de-bar-noire | Chaise de bar noire à dossier ajouré 65 cm |
+| `tabouret-plastique-noir-ajoure-65-cm` | `tabouret-plastique-noir-ajoure-65-cm--65-cm` | tabouret-de-bar-65-cm | Tabouret de bar 65 cm noir en polypropylène |
+| `tabouret-pliant-effet-rotin-marron-80-cm` | `tabouret-pliant-effet-rotin-marron-80-cm--marron` | tabouret-de-bar-marron | Tabouret de bar marron pliant, intérieur et extérieur |
+| `tabouret-pliant-effet-rotin-marron-80-cm` | `tabouret-pliant-effet-rotin-marron-80-cm--rotin` | tabouret-de-bar-rotin | Tabouret de bar effet rotin pliant, marron 80 cm |
+| `tabouret-pliant-noir-80-cm` | `tabouret-pliant-noir-80-cm--exterieur` | tabouret-de-bar-exterieur | Tabouret de bar extérieur pliant noir 80 cm |
+| `tabouret-pliant-noir-80-cm` | `tabouret-pliant-noir-80-cm--plastique` | tabouret-de-bar-plastique | Tabouret de bar plastique pliant noir, sans dossier |
+| `tabouret-pliant-noir-dossier-60-cm` | `tabouret-pliant-noir-dossier-60-cm--c-pliante` | chaise-de-bar-pliante | Chaise de bar pliante noire avec dossier 60 cm |
+| `tabouret-pliant-noir-dossier-60-cm` | `tabouret-pliant-noir-dossier-60-cm--noir` | tabouret-de-bar-noir | Tabouret de bar noir pliant à dossier 60 cm |
+| `tabouret-pliant-noir-haut-dossier-77-cm` | `tabouret-pliant-noir-haut-dossier-77-cm--c-pliante` | chaise-de-bar-pliante | Chaise de bar pliante à haut dossier, noire 77 cm |
+| `tabouret-pliant-noir-haut-dossier-77-cm` | `tabouret-pliant-noir-haut-dossier-77-cm--exterieur` | tabouret-de-bar-exterieur | Tabouret de bar extérieur pliant à haut dossier |
+| `tabouret-rotin-naturel-66-cm` | `tabouret-rotin-naturel-66-cm--c-rotin` | chaise-de-bar-rotin | Chaise de bar en rotin tressé naturel 66 cm |
+| `tabouret-rotin-naturel-66-cm` | `tabouret-rotin-naturel-66-cm--beige` | tabouret-de-bar-beige | Tabouret de bar beige en rotin naturel 66 cm |
+| `tabouret-scandinave-coque-blanche-69-cm` | `tabouret-scandinave-coque-blanche-69-cm--c-scandinave` | chaise-de-bar-scandinave | Chaise de bar scandinave blanche, pieds hêtre |
+| `tabouret-scandinave-coque-blanche-69-cm` | `tabouret-scandinave-coque-blanche-69-cm--blanc-et-bois` | tabouret-de-bar-blanc-et-bois | Tabouret de bar blanc et bois à coque, 69 cm |
