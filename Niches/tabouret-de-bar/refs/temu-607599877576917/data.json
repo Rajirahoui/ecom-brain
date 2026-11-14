@@ -1,0 +1,161 @@
+{
+ "url": "https://www.temu.com/fr-en/set-of-2-modern-bar-stools-gray-pe-rattan-with-solid-wood-seat-and-footrest-outdoor-indoor-high-chair-g-607599877576917.html",
+ "goodsId": 607599877576917,
+ "name": "Lot de 2 tabourets de bar modernes en rotin PE gris avec assise et repose-pieds en bois massif, chaise haute pour extérieur et intérieur",
+ "price": "85,02€",
+ "sold": 0,
+ "gallery": [
+  "https://img.kwcdn.com/product/open/0441ef0a70c94a67b4e88ed39952c807-goods.jpeg",
+  "https://img.kwcdn.com/product/open/edd9acd7d49f406fb31dceea879ad3eb-goods.jpeg",
+  "https://img.kwcdn.com/product/open/0441ef0a70c94a67b4e88ed39952c807-goods.jpeg",
+  "https://img.kwcdn.com/product/open/6d2c7884cde749f4a502a71e942d890c-goods.jpeg",
+  "https://img.kwcdn.com/product/open/451b8d1f39d34ce9ba6244b4633b7d8e-goods.jpeg",
+  "https://img.kwcdn.com/product/open/42e9789303cd42e0aefc55944a786484-goods.jpeg",
+  "https://img.kwcdn.com/product/open/c85fc19871b34a8b94dede2fc3e4e140-goods.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Rotin",
+    "Bois dur"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Moderne"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Espèces d'arbres",
+   "values": [
+    "Bois dur"
+   ],
+   "refPid": 4097,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Type de formation de bois",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 4098,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Marque",
+   "values": [
+    "VIDAXL"
+   ],
+   "refPid": 1960,
+   "referenceId": 1000002975021
+  },
+  {
+   "key": "Assemblé ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 6495,
+   "referenceId": 0
+  },
+  {
+   "key": "Niveau de ressort à gaz",
+   "values": [
+    "Sans tige de levage de gaz"
+   ],
+   "refPid": 7973,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "3VM976GQ1Q"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "HK"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "img": "https://img.kwcdn.com/product/open/42b58d0b49d047db92305c6003cd9ea9-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/dfefbbb6b45e486fbcf694399ade5070-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/38a6a185204545efa8133ca5c9c0c3a5-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/9b65683d5e644e6f99ccfce0fd68294b-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/c2bf2d949cda419883f7659cc7e053dc-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/5db816cc015f425995c912d32a03553d-goods.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:N514",
+   "price": "85,02€",
+   "stock": 9
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 4,
+  "boutique_score": 4
+ },
+ "reviews": []
+}

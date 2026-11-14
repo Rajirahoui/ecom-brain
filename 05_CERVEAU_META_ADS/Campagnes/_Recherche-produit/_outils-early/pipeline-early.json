@@ -30798,10 +30798,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": 1302
  },
  {
   "domaine": "justmylight.com",
@@ -31345,10 +31346,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": 1303
  },
  {
   "domaine": "lyralarm.com",
@@ -33503,10 +33505,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": 1301
  },
  {
   "domaine": "shavepro.eu",
@@ -108631,9 +108634,22 @@
   },
   "priorite": "coachs",
   "rang": -8876,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T20:21:24+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 205,
+   "lues": 84,
+   "plus_ancienne": "2026-10-26",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T21:06+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=officialgroundguard.com"
+  },
+  "revoir_le": "2026-11-26",
+  "note_meta": "tue-insectes solaire, depuis le 26/10 → relire le 26/11"
  },
  {
   "domaine": "lunelove.com",
@@ -108658,9 +108674,21 @@
   },
   "priorite": "coachs",
   "rang": -8875,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T20:21:24+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 173,
+   "lues": 100,
+   "plus_ancienne": "2026-10-19",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T21:06+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=lunelove.com"
+  },
+  "note_meta": "cadeaux personnalisés multi-produits (impression à la demande)"
  },
  {
   "domaine": "tryceyna.com",
@@ -108690,9 +108718,22 @@
   },
   "priorite": "coachs",
   "rang": -8874,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T20:21:24+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 281,
+   "lues": 120,
+   "plus_ancienne": "2026-10-20",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T21:06+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=tryceyna.com"
+  },
+  "revoir_le": "2026-11-20",
+  "note_meta": "comble-rides instantané K-Smooth, depuis le 20/10 → relire le 20/11"
  },
  {
   "domaine": "officialnari.com",
@@ -108719,9 +108760,22 @@
   },
   "priorite": "coachs",
   "rang": -8873,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T20:21:24+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "lues": 0,
+   "plus_ancienne": null,
+   "plus_1_mois": null,
+   "plus_3_mois": null,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T21:06+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=officialnari.com"
+  },
+  "revoir_le": "2026-11-21",
+  "note_meta": "0 pub active"
  },
  {
   "domaine": "padsocks.com",
@@ -108745,9 +108799,22 @@
   },
   "priorite": "coachs",
   "rang": -8872,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T20:21:24+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 87,
+   "lues": 87,
+   "plus_ancienne": "2026-11-10",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T21:06+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=padsocks.com"
+  },
+  "revoir_le": "2026-12-10",
+  "note_meta": "chaussettes rembourrées (multi-pays), depuis le 10/11"
  },
  {
   "domaine": "spnutrition-usa.live",
@@ -114452,6 +114519,179 @@
   "rang": 1294,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:01:13+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "rentitan.eu",
+  "produit": "RENTITAN-gåva",
+  "fiche": "https://rentitan.eu/products/rentitan-gava",
+  "prix": 0,
+  "devise": "EUR",
+  "niche": "Home & Garden",
+  "passe": "C8 resserrer niche Maison & Jardin × créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 21h06) p2",
+  "tt": {
+   "ads": 113,
+   "fiches": 8,
+   "creation": "2026-09-26",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    28,
+    60,
+    29,
+    73,
+    91,
+    58,
+    115
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1295,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:06:16+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "wygodnysklep.com",
+  "produit": "NeuroLoop™ – Rzuć palenie już w 4 dni i pozbądź się głodu nikotynowego na zawsze.",
+  "fiche": "https://wygodnysklep.com/products/neuroloop-pl",
+  "prix": 169,
+  "devise": "PLN",
+  "niche": "Home & Garden",
+  "passe": "C8 resserrer niche Maison & Jardin × créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 21h06) p2",
+  "tt": {
+   "ads": 111,
+   "fiches": 94,
+   "creation": "2026-10-10",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    45,
+    108,
+    340,
+    266,
+    118,
+    132
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1296,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:06:16+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "leisurelofty.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Home & Garden",
+  "passe": "C8 resserrer niche Maison & Jardin × créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 21h06) p2",
+  "tt": {
+   "ads": 111,
+   "fiches": null,
+   "creation": "2026-10-19",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    12,
+    68
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1297,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:06:16+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "siayas.com",
+  "produit": "330 Piece Waterproof First Aid Kit for Emergencies",
+  "fiche": "https://siayas.com/products/330-piece-waterproof-first-aid-kit-for-emergencies",
+  "prix": 39.99,
+  "devise": "USD",
+  "niche": "Home & Garden",
+  "passe": "C8 resserrer niche Maison & Jardin × créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 21h06) p2",
+  "tt": {
+   "ads": 110,
+   "fiches": 637,
+   "creation": "2026-09-28",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    15,
+    45,
+    29,
+    112,
+    117
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1298,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:06:16+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "todohogarguate.myshopify.com",
+  "produit": "PIKA™ | Picador Eléctrico Multifuncional",
+  "fiche": "https://todohogarguate.myshopify.com/products/pika%E2%84%A2-picador-electrico-multifuncional",
+  "prix": 189,
+  "devise": "GTQ",
+  "niche": "Home & Garden",
+  "passe": "C8 resserrer niche Maison & Jardin × créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 21h06) p2",
+  "tt": {
+   "ads": 106,
+   "fiches": 9,
+   "creation": "2026-10-20",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    6,
+    10,
+    22,
+    75
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1299,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:06:16+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "curnat.com",
+  "produit": "Small Leaf Acacia Wood Utensil Set",
+  "fiche": "https://curnat.com/products/small-leaf-acacia-wood-utensil-set",
+  "prix": 69.99,
+  "devise": "CAD",
+  "niche": "Home & Garden",
+  "passe": "C8 resserrer niche Maison & Jardin × créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 21h06) p2",
+  "tt": {
+   "ads": 106,
+   "fiches": 9,
+   "creation": "2026-08-18",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    3,
+    2,
+    2,
+    0,
+    0,
+    1,
+    9,
+    12,
+    38,
+    77,
+    102
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1300,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T21:06:16+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
