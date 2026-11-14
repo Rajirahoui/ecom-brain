@@ -74258,9 +74258,21 @@
   },
   "priorite": "coachs",
   "rang": 27,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T15:37:09+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 1016,
+   "lues": 90,
+   "plus_ancienne": "2026-09-30",
+   "plus_1_mois": 20,
+   "plus_3_mois": 0,
+   "liens": "extrait d ail noir fermenté + advertoriaux blutdruckjournal.com",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T17:02+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=kurohealth.de"
+  },
+  "note_meta": "complément (ail noir) vendu par advertoriaux « tension artérielle » : allégations santé (refus §2)"
  },
  {
   "domaine": "izvorulsanatatii.ro",
@@ -74313,9 +74325,21 @@
   },
   "priorite": "coachs",
   "rang": 29,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T15:37:09+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 851,
+   "lues": 67,
+   "plus_ancienne": "2026-10-23",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T17:02+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=rorilio.com"
+  },
+  "note_meta": "généraliste (chemise, t-shirt compression, savon kaki, bracelet), toutes depuis le 23/10"
  },
  {
   "domaine": "elfoyo.com",
@@ -74346,9 +74370,21 @@
   },
   "priorite": "coachs",
   "rang": 30,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T15:37:09+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 837,
+   "lues": 69,
+   "plus_ancienne": "2026-09-13",
+   "plus_1_mois": 48,
+   "plus_3_mois": 0,
+   "liens": "nuvora-12-in-1-vagus-solution + advertoriaux « healing depression »",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T17:02+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=elfoyo.com"
+  },
+  "note_meta": "appareil « nerf vague » vendu par advertoriaux dépression : allégations santé (refus §2)"
  },
  {
   "domaine": "helvia-shop.com",
@@ -74371,9 +74407,21 @@
   },
   "priorite": "coachs",
   "rang": 31,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T15:37:09+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 1242,
+   "lues": 120,
+   "plus_ancienne": "2026-11-06",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T17:02+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=helvia-shop.com"
+  },
+  "note_meta": "généraliste (radio d urgence, complément drainant, gel gencives…), toutes depuis le 06/11"
  },
  {
   "domaine": "raresgrace.com",

@@ -10,7 +10,10 @@ Une fiche = un carrousel (`assets/carrousels/`) + une description SEO. Source de
 | [Tabouret de bar cannage et bouclette blanche 65 cm](tabouret-cannage-bois-boucle-blanc-65-cm.md) | Temu 605913649931127 | 319.90 € | `tabouret-de-bar-bois-cannage-boucle-blanc-65-cm-lot-de-2` |
 | [Tabouret de bar cannage noir, assise chenille](tabouret-cannage-chenille-noire.md) | Temu 609503017822342 | 289.90 € | `tabouret-de-bar-cannage-chenille-noire-lot-de-2` |
 | [Tabouret de bar cannage et bois teinte noyer 66 cm](tabouret-cannage-rotin-bois-66-cm.md) | Temu 605638771992879 | 309.90 € | `tabouret-de-bar-cannage-rotin-bois-66-cm-lot-de-2` |
+| [Tabouret de bar à dossier cannage, assise simili cuir marron, cadre noir](tabouret-cannage-simili-marron-cadre-noir.md) | Temu 608953262018971 | 289.90 € | `tabouret-de-bar-cannage-simili-marron-cadre-noir-lot-de-2` |
 | [Tabouret de bar terracotta en chenille 65 cm](tabouret-chenille-terracotta-65-cm-lot-4.md) | Temu 609759910563068 | 359.90 € | `tabouret-de-bar-chenille-terracotta-65-cm-lot-de-4` |
+| [Tabouret de bar bleu canard, coque et coussin, pied noir réglable](tabouret-coque-bleu-canard-pied-noir-reglable.md) | Temu 609759910589891 | 189.90 € | `tabouret-de-bar-bleu-canard-coque-pied-noir-lot-de-2` |
+| [Tabouret de bar rouge, coque en plastique et pied chromé, réglable](tabouret-coque-plastique-rouge-pied-chrome-reglable.md) | Temu 603566550949622 | 349.90 € | `tabouret-de-bar-rouge-coque-plastique-pied-chrome-lot-de-2` |
 | [Tabouret de bar réglable avec dossier, tissu beige](tabouret-coque-tissu-beige.md) | Temu 601099671624751 | 209.90 € | `tabouret-de-bar-beige-tissu-reglable-lot-de-2` |
 | [Tabouret de bar confortable avec dossier, tissu vert](tabouret-coussins-tissu-vert.md) | Temu 601101558970824 | 229.90 € | `tabouret-de-bar-vert-confortable-reglable-lot-de-2` |
 | [Tabouret de bar effet rotin avec accoudoirs 75 cm](tabouret-effet-rotin-accoudoirs-75-cm.md) | Temu 609759910562882 | 319.90 € | `tabouret-de-bar-effet-rotin-accoudoirs-75-cm-lot-de-2` |
@@ -18,8 +21,10 @@ Une fiche = un carrousel (`assets/carrousels/`) + une description SEO. Source de
 | [Tabouret de bar de jardin à accoudoirs, résine grise](tabouret-exterieur-accoudoirs-resine-grise-62-cm.md) | Temu 604152545526486 | 209.90 € | `tabouret-de-bar-exterieur-accoudoirs-resine-grise-62-cm` |
 | [Tabouret de bar extérieur en résine tressée et acacia](tabouret-exterieur-resine-tressee-acacia-100-cm.md) | Temu 607013010521465 | 229.90 € | `tabouret-de-bar-exterieur-resine-tressee-noire-acacia` |
 | [Tabouret de bar métal industriel sans dossier 72 cm](tabouret-industriel-carre-sans-dossier-lot-4.md) | Temu 603562541170348 | 179.90 € | `tabouret-de-bar-industriel-carre-sans-dossier-lot-de-4` |
+| [Tabouret de bar industriel rouge, assise de tracteur en fonte](tabouret-industriel-fonte-rouge-assise-tracteur.md) | Temu 603566550949973 | 449.90 € | `tabouret-de-bar-industriel-rouge-fonte-assise-tracteur-lot-de-2` |
 | [Tabouret de bar style industriel noir et bois 71 cm](tabouret-industriel-noir-bois-sans-dossier.md) | Temu 601099662939845 | 99.90 € | `tabouret-de-bar-industriel-noir-et-bois-lot-de-2` |
 | [Tabouret de bar 80 cm en tissu gris à accoudoirs](tabouret-lin-gris-accoudoirs-bois-80-cm.md) | Temu 603746419486250 | 329.90 € | `tabouret-de-bar-tissu-gris-accoudoirs-bois-80-cm-lot-de-2` |
+| [Tabouret de bar industriel en métal argent, empilable, 76 cm — lot de 4](tabouret-metal-argent-empilable-76-cm-lot-4.md) | Temu 604059952058354 | 319.90 € | `tabouret-de-bar-metal-argent-empilable-76-cm-lot-de-4` |
 | [Tabouret de bar blanc avec dossier bois, 75,5 cm](tabouret-metal-blanc-dossier-bois-75-cm.md) | Temu 603446023422195 | 149.90 € | `tabouret-de-bar-metal-blanc-dossier-bois-75-cm-lot-de-2` |
 | [Tabouret de bar empilable en métal noir 76 cm](tabouret-metal-noir-empilable-76-cm-lot-4.md) | Temu 603976200220155 | 389.90 € | `tabouret-de-bar-metal-noir-empilable-76-cm-lot-de-4` |
 | [Tabouret de bar bois et tissu lin, dossier tressé](tabouret-osier-tresse-bois-lin-67-cm.md) | Temu 606996266883677 | 409.90 € | `tabouret-de-bar-osier-tresse-bois-lin-67-cm-lot-de-2` |
@@ -43,6 +48,7 @@ Une fiche = un carrousel (`assets/carrousels/`) + une description SEO. Source de
 | [Tabouret de bar bouclette crème, accoudoirs dorés](tabouret-teddy-creme-bois-accoudoirs-dores.md) | Temu 604043023847068 | 329.90 € | `tabouret-de-bar-scandinave-boucle-creme-bois-accoudoirs-dores-lot-de-2` |
 | [Tabouret de bar bleu canard à accoudoirs, réglable](tabouret-tissu-bleu-canard-accoudoirs-reglable.md) | Temu 604116306752202 | 499.90 € | `tabouret-de-bar-tissu-bleu-canard-accoudoirs-reglable` |
 | [Tabouret de bar tissu gris clair réglable](tabouret-tissu-lin-gris-clair.md) | Temu 601099657140716 | 189.90 € | `tabouret-de-bar-tissu-gris-clair-reglable-lot-de-2` |
+| [Tabouret de bar terracotta en tissu texturé, pied noir réglable](tabouret-tissu-terracotta-pied-noir-reglable.md) | Temu 609202370138178 | 509.90 € | `tabouret-de-bar-terracotta-tissu-texture-pied-noir-lot-de-2` |
 | [Tabouret de bar transparent réglable, pied chromé](tabouret-transparent-coussin-blanc-pied-chrome-reglable.md) | Temu 606676593809584 | 169.90 € | `tabouret-de-bar-transparent-coussin-blanc-pied-chrome-reglable` |
 | [Tabouret de bar transparent pieds chromés 66 cm](tabouret-transparent-pieds-chromes-66-cm.md) | Temu 603524406589858 | 279.90 € | `tabouret-de-bar-transparent-pieds-chromes-66-cm-lot-de-2` |
 | [Tabouret de bar transparent pieds dorés 66 cm](tabouret-transparent-pieds-dores-66-cm.md) | Temu 606466761178192 | 489.90 € | `tabouret-de-bar-transparent-pieds-dores-66-cm-lot-de-2` |
