@@ -67574,5 +67574,124 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T04:23:17+01:00",
   "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "valestoregt.myshopify.com",
+  "produit": "Llave Maestra 360° - TOP DE VENTAS",
+  "fiche": "https://valestoregt.myshopify.com/products/llave-maestra-360-top-de-ventas",
+  "prix": 199,
+  "devise": "GTQ",
+  "niche": "sans niche",
+  "passe": "site : langue es, 10-29 ads (créées depuis le 15/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 10,
+   "fiches": 4,
+   "creation": "2026-11-03",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    8
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T04:33:20+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "luzdemirada.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "EUR",
+  "niche": "sans niche",
+  "passe": "site : langue es, 10-29 ads (créées depuis le 15/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 21,
+   "fiches": 1,
+   "creation": "2026-11-02",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    21
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T04:33:20+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "bryn-oficial.online",
+  "produit": "Canasto parrillero 360°",
+  "fiche": "https://bryn-oficial.online/products/canasto-parrillero-360",
+  "prix": 50000,
+  "devise": "CLP",
+  "niche": "sans niche",
+  "passe": "site : langue es, 10-29 ads (créées depuis le 15/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 22,
+   "fiches": 3,
+   "creation": "2026-10-31",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    9,
+    15
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T04:33:20+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "pokko.cl",
+  "produit": "Video Walkie Talkie Diversión Que Los Conecta",
+  "fiche": "https://pokko.cl/products/walkie-talkie-videollamadas",
+  "prix": 26990,
+  "devise": "CLP",
+  "niche": "sans niche",
+  "passe": "site : langue es, 10-29 ads (créées depuis le 15/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 10,
+   "fiches": 1,
+   "creation": "2026-10-30",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    10,
+    8,
+    9
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T04:33:20+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "acercut.myshopify.com",
+  "produit": "Acercut Pro™ | Adiós micro plásticos y bacterias.",
+  "fiche": "https://acercut.myshopify.com/products/acercut",
+  "prix": 50000,
+  "devise": "CLP",
+  "niche": "sans niche",
+  "passe": "site : langue es, 10-29 ads (créées depuis le 15/08, ≤ 5 fiches, tri newest, page 1)",
+  "tt": {
+   "ads": 12,
+   "fiches": 1,
+   "creation": "2026-10-29",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    10,
+    12
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T04:33:20+01:00",
+  "par": "session principale (TT sans agent)"
  }
 ]
