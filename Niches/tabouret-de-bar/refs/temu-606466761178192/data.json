@@ -1,5 +1,5 @@
 {
- "url": "https://www.temu.com/fr-en/2pcs-transparent-bar-stools--chairs-golden-metal-legs-modern-minimalist-counter-height-stools-total-height-elegant-light-luxury-pub-stools-comfortable-household--seating--for---room-g-606466761178192.html",
+ "url": "https://www.temu.com/fr/lot-de-2-tabourets-de-bar--au-design-moderne-et--pieds-en-m%C3%A9tal-dor%C3%A9-tabourets-de-comptoir-de-hauteur--%C3%A9l%C3%A9gants-de-luxe--si%C3%A8ges-de-bar-%C3%A0--confortables--assortiment-parfait-pour--europ%C3%A9enne-salon-salle-%C3%A0-manger-caf%C3%A9-g-606466761178192.html",
  "goodsId": 606466761178192,
  "name": "Lot de 2 tabourets de bar transparents au design moderne et minimaliste, pieds en métal doré, tabourets de comptoir de hauteur totale élégants de luxe léger, sièges de bar à petit-déjeuner confortables pour la maison, assortiment parfait pour cuisine ouverte européenne, salon, salle à manger, café",
  "price": "194,48€",
@@ -211,6 +211,21 @@
    "stock": 50
   }
  ],
- "review": {},
- "reviews": []
+ "review": {
+  "num": 1,
+  "score": 1,
+  "boutique_num": 8,
+  "boutique_score": 4.5
+ },
+ "reviews": [
+  {
+   "score": 1,
+   "texte": "Qualité très médiocre comment je dois faire pour les renvoyer ?",
+   "nom": "phengy ung",
+   "date": "le 25 juil. 2026",
+   "variante": "【Couleur dorée】",
+   "photos": [],
+   "goodsId": "606466761178192"
+  }
+ ]
 }
