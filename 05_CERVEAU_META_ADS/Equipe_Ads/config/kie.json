@@ -235,6 +235,39 @@
           "1080p": 50.4
         }
       }
+    },
+    "kling-omni-transfo": {
+      "_lisez_moi": "Kling 3.0 Omni Transformation = vidéo vers vidéo (entrée : 1 vidéo de 3 à 15,5 s, 24-60 i/s, côtés ≥ 700 px, + 'elements' = sujets de référence, 2 à 4 images chacun, appelés @nom dans le prompt). Le CLI kie.py ne sait pas envoyer 'video_urls' ni 'elements' : passer par un script dédié qui appelle estimer_cout() avec '_duree_facturee' = durée de la vidéo d'entrée arrondie à la seconde supérieure. Ajouté le 14/11/2026 pour la créa B001.",
+      "model": "kling-3.0-omni/transformation",
+      "type": "video",
+      "resume": "Kling 3.0 Omni Transformation — vidéo vers vidéo (garde le mouvement, change un sujet). Script dédié seulement (video_urls + elements).",
+      "prompt_max": 3072,
+      "champs": {
+        "resolution": {
+          "cible": "resolution",
+          "type": "enum",
+          "valeurs": [
+            "720p",
+            "1080p",
+            "4k"
+          ],
+          "defaut": "720p"
+        }
+      },
+      "tarif": {
+        "_source": "kie.ai/kling-o3 relevé le 14/11/2026 : 720P 15,1 cr/s (sans son natif ; avec une vidéo en entrée, aucun son n'est généré), 1080P 20,2 cr/s, 4K 75,5 cr/s.",
+        "_hypothese": "Facturé à la durée de la vidéo d'ENTRÉE (la sortie a la même durée), comme chez un autre revendeur du même modèle. Non confirmé chez kie : relever creditsConsumed au premier tirage. Si kie facture entrée + sortie, le coût réel est le double de l'estimation.",
+        "mode": "par_seconde",
+        "champ_duree": "_duree_facturee",
+        "cles": [
+          "resolution"
+        ],
+        "par": {
+          "720p": 15.1,
+          "1080p": 20.2,
+          "4k": 75.5
+        }
+      }
     }
   }
 }
