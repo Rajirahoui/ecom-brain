@@ -225,3 +225,10 @@ def test_section_collection_faq_h2_h3_et_jsonld():
     assert "<h2" in faq and "collection.metafields.tbar.faq_titre" in faq
     assert "<summary><h3>" in faq.replace(" ", "")  or "<summary><h3" in faq
     assert '"@type": "FAQPage"' in faq and "| json" in faq
+
+
+def test_faq_collection_reponse_en_gras_et_jsonld_sans_balise():
+    s = COLL_SECTION.read_text(encoding="utf-8")
+    faq = s[s.index("if collection.metafields.tbar.faq != blank"):s.index("{% schema %}")]
+    assert "<p>{{ q[1] | strip }}</p>" in faq            # le <strong> de la réponse s'affiche
+    assert "q[1] | strip | strip_html | json" in faq      # FAQPage : texte sans balise
