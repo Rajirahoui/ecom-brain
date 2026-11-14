@@ -554,4 +554,6 @@ Prochaine passe : coach-trendtrack — par le SITE (budget API de Raji presque �
 
 - 14/11 ≈ 05h23 — TrendTrack (session principale, 1 recherche) — **SANS niche, croissance ≥ +20 % 30 j**, page 3 — 48 lues, **0 jamais vue**. → suite = croissance **sur 7 j** (`window:7`).
 
+- 14/11 ≈ 05h28 — TrendTrack (session principale, 1 recherche) — **SANS niche, croissance ≥ +20 % 7 j**, ≥ 10 ads, ≤ 5 fiches · tri `activeAds` · page 1 — total 1 223, 48 lues, 1 jamais vue → **1 ajoutée** : **mypq7.com** (461 ads, toutes lancées la semaine du 09/11, 4 fiches, nature à préciser).
+
 Prochaine passe : TrendTrack (session principale, 1 recherche par passage) — **SANS niche, croissance des ads ≥ +20 % sur 30 j** sur **7 j** (`window:7`, ≥ 10 ads, ≤ 5 fiches, créées depuis le 15/08, tri `activeAds`, clé `Sans-croiss7` ; 30 j fait : 3 pages, tout connu) ; 30-59 ads 7 j fait (3 pages). La plupart des axes de la nuit sont épuisés (voir les lignes de 22h15 à 04h53). **Rapport du matin à écrire en tête du journal avant 07h00.** Coach Meta : relancé à 04h30 jusqu'à ≈ 06h45.

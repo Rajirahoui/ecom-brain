@@ -68654,5 +68654,29 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T05:18:17+01:00",
   "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mypq7.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "USD",
+  "niche": "sans niche",
+  "passe": "site : SANS niche croissance ≥ +20 % 7 j (tri activeAds, page 1)",
+  "tt": {
+   "ads": 461,
+   "fiches": 4,
+   "creation": "2026-09-21",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    103
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T05:28:19+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "461 ads TT actives, toutes lancées la semaine du 09/11 (trop jeune probable), 4 fiches, pas de best-seller dans TT : nature à préciser"
  }
 ]
