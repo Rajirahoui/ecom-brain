@@ -31,4 +31,7 @@
 
 - Ce lot de 2 tabourets de bar HOMCOM associe design industriel et praticité. Dotés d'un dossier effet bois, d'une structure en métal blanc et d'une assise rembourrage mousse en revêtement synthétique, ils offrent un grand confort. Hauteur d'assise de 75,5 cm, parfaits pour bar de cuisine, îlot ou table haute. Robustes, compacts et polyvalents, ils créent une ambiance moderne et conviviale pour tous vos moments.
 
+## Avis clients (0 lus sur 0, note 0 ; boutique 4.6 sur 62516 avis)
+
+
 Photos : 9 en galerie, 9 dans la description (dossier detail/).
