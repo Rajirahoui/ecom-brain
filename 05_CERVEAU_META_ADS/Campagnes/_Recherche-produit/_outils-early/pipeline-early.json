@@ -28653,10 +28653,23 @@
    "courbe": []
   },
   "priorite": "coachs",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
   "par": "coach-trendtrack",
-  "rang": 45
+  "rang": 45,
+  "meta": {
+   "actives": 2522,
+   "lues": 100,
+   "plus_ancienne": "2026-10-15",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "advertoriaux balayeuse à gazon / déneigement",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T17:19+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=braddockworks.com"
+  },
+  "revoir_le": "2026-11-20",
+  "note_meta": "2 522 actives, toutes depuis le 15/10 (advertoriaux balayeuse à feuilles, souffleuse à neige) : relire le 20/11"
  },
  {
   "domaine": "breweego.com",
@@ -32869,10 +32882,22 @@
    "courbe": []
   },
   "priorite": "coachs",
-  "statut": "a-valider",
+  "statut": "en-validation",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
   "par": "coach-trendtrack",
-  "rang": 46
+  "rang": 46,
+  "meta": {
+   "actives": 995,
+   "lues": 90,
+   "plus_ancienne": "2026-09-30",
+   "plus_1_mois": 13,
+   "plus_3_mois": 0,
+   "liens": "77× cordless-pressure-washer",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T17:19+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=pressureaus.com"
+  },
+  "note_meta": "nettoyeur haute pression sans fil 48 V : 995 actives, 1re 30/09, 13/90 de plus d un mois → vérifier « cordless pressure washer » avant J-90"
  },
  {
   "domaine": "protirepaint.com",
@@ -35218,10 +35243,23 @@
    "courbe": []
   },
   "priorite": "coachs",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
   "par": "coach-trendtrack",
-  "rang": 44
+  "rang": 44,
+  "meta": {
+   "actives": 1533,
+   "lues": 98,
+   "plus_ancienne": "2026-10-24",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "advertoriaux « butterfly house » (nichoir à papillons en bois)",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T17:19+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=wildvineco.com"
+  },
+  "revoir_le": "2026-11-24",
+  "note_meta": "1 533 actives, toutes depuis le 24/10 : relire le 24/11"
  },
  {
   "domaine": "windshieldwizardco.com",
@@ -74812,12 +74850,23 @@
    "plus_ancienne": "2026-09-30",
    "plus_1_mois": 27,
    "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T17:19+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=getlemuvia.com"
+  },
+  "note_meta": "« calzón moldeador » : 4 pubs avant J-90 seulement ; vérifier « shapewear » / inactives / France",
+  "meta_avant": {
+   "actives": 667,
+   "lues": 85,
+   "plus_ancienne": "2026-09-30",
+   "plus_1_mois": 27,
+   "plus_3_mois": 0,
    "liens": "40× pages/panza-despues-del-parto | 33× calzon-moldeador-cintura-alta",
    "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
    "lu_le": "2026-11-14T17:12+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=getlemuvia.com"
-  },
-  "note_meta": "culotte gainante taille haute post-partum (MX) : 667 actives, 1re 30/09, 27/85 de plus d un mois → vérifier « calzón moldeador » avant J-90"
+  }
  },
  {
   "domaine": "goldenletters.blog",
@@ -74880,9 +74929,21 @@
   },
   "priorite": "coachs",
   "rang": 42,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T15:37:09+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 1485,
+   "lues": 77,
+   "plus_ancienne": "2026-01-11",
+   "plus_1_mois": 17,
+   "plus_3_mois": 3,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T17:19+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=shop.naked-underwear.com"
+  },
+  "note_meta": "marque installée (NAKED Underwear, us.naked-underwear.com), pubs vers des codes promo, 3 pubs de plus de 3 mois"
  },
  {
   "domaine": "mymanifestly.com",
@@ -87954,6 +88015,288 @@
   "rang": 481,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:12:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nulialabs.com",
+  "produit": "Nulia™ Oral Defence For Gums",
+  "fiche": "https://nulialabs.com/products/nulia%E2%84%A2-oral-defence-for-gums",
+  "prix": 19.99,
+  "devise": "USD",
+  "niche": "Beauty & Care",
+  "passe": "C15 resserrer niche Beauté × créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 17h16) p1",
+  "tt": {
+   "ads": 277,
+   "fiches": 1,
+   "creation": "2026-10-15",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    23,
+    64,
+    138,
+    145,
+    237
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 482,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:19:47+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "perthboutique.shop",
+  "produit": "WILDVANA | QUILTED TRAVEL DUFFLE BAG",
+  "fiche": "https://perthboutique.shop/products/wildvana-quilted-weekend-bag-collection",
+  "prix": 59.99,
+  "devise": "AUD",
+  "niche": "Beauty & Care",
+  "passe": "C15 resserrer niche Beauté × créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 17h16) p1",
+  "tt": {
+   "ads": 274,
+   "fiches": 1447,
+   "creation": "2026-08-29",
+   "w1": "2026-09-21",
+   "visites": 130,
+   "courbe": [
+    12,
+    17,
+    16,
+    78,
+    315,
+    335,
+    216,
+    267
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 483,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:19:47+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "trybearly.com",
+  "produit": "Bearly — 20g Protein Gummies",
+  "fiche": "https://trybearly.com/products/bearly-20g-protein-gummies",
+  "prix": 79.95,
+  "devise": "USD",
+  "niche": "Beauty & Care",
+  "passe": "C15 resserrer niche Beauté × créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 17h16) p1",
+  "tt": {
+   "ads": 266,
+   "fiches": 5,
+   "creation": "2026-08-18",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    17,
+    47,
+    49,
+    234,
+    201,
+    230
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 484,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:19:47+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "shopheldhere.com",
+  "produit": "Somatic Exercise Cards",
+  "fiche": "https://shopheldhere.com/products/somatic-exercise-cards",
+  "prix": 34.99,
+  "devise": "USD",
+  "niche": "Beauty & Care",
+  "passe": "C15 resserrer niche Beauté × créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 17h16) p1",
+  "tt": {
+   "ads": 264,
+   "fiches": 11,
+   "creation": "2026-09-05",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    19,
+    96,
+    211
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 485,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:19:47+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mycorearmour.com",
+  "produit": "CoreArmour™ | Siente el poder de la confianza, la silueta y el control",
+  "fiche": "https://mycorearmour.com/products/corearmour%E2%84%A2-ressentez-la-puissance-de-la-confiance-de-la-silhouette-et-du-controle",
+  "prix": 34.99,
+  "devise": "EUR",
+  "niche": "Beauty & Care",
+  "passe": "C15 resserrer niche Beauté × créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 17h16) p1",
+  "tt": {
+   "ads": 261,
+   "fiches": 1,
+   "creation": "2026-08-31",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    3,
+    7,
+    13,
+    27,
+    46,
+    84,
+    127,
+    156,
+    186,
+    221,
+    247
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 486,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:19:47+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "levalya.com",
+  "produit": "Levalya – Regenerates Mind & Body",
+  "fiche": "https://levalya.com/products/levalya-regenerates-mind-body",
+  "prix": 99.99,
+  "devise": "USD",
+  "niche": "Beauty & Care",
+  "passe": "C15 resserrer niche Beauté × créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 17h16) p1",
+  "tt": {
+   "ads": 259,
+   "fiches": 14,
+   "creation": "2026-10-20",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    172,
+    206,
+    172
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 487,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:19:47+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "cosrx-product.myshopify.com",
+  "produit": "COSRX PEPTIDE-132 Ultra Perfect Hair Bonding Treatment",
+  "fiche": "https://cosrx-product.myshopify.com/products/cosrx-peptide-132-ultra-perfect-hair-bonding-treatment-%EB%B2%88%EB%93%A4",
+  "prix": 12,
+  "devise": "USD",
+  "niche": "Beauty & Care",
+  "passe": "C15 resserrer niche Beauté × créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 17h16) p1",
+  "tt": {
+   "ads": 253,
+   "fiches": 213,
+   "creation": "2026-10-27",
+   "w1": "2026-05-18",
+   "visites": 0,
+   "courbe": [
+    302,
+    304,
+    379,
+    336,
+    453,
+    29,
+    111,
+    171,
+    176,
+    120,
+    206,
+    198,
+    236,
+    179,
+    124,
+    197,
+    198,
+    223,
+    283,
+    384,
+    199,
+    322,
+    290,
+    288,
+    354,
+    447
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 488,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:19:47+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "cellarabeauty.pl",
+  "produit": "Serum Ujędrniające z EGF i NAD+",
+  "fiche": "https://cellarabeauty.pl/products/serum-egf-nad",
+  "prix": 149.99,
+  "devise": "PLN",
+  "niche": "Beauty & Care",
+  "passe": "C15 resserrer niche Beauté × créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 17h16) p1",
+  "tt": {
+   "ads": 253,
+   "fiches": 5,
+   "creation": "2026-09-21",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    50,
+    121,
+    147,
+    140,
+    124,
+    240
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 489,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:19:47+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "shopkurva.com",
+  "produit": "Kurva™ 3-in-1 Travel Sleep Set",
+  "fiche": "https://shopkurva.com/products/travel-sleep-set",
+  "prix": 79.9,
+  "devise": "USD",
+  "niche": "Beauty & Care",
+  "passe": "C15 resserrer niche Beauté × créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 17h16) p1",
+  "tt": {
+   "ads": 245,
+   "fiches": 5,
+   "creation": "2026-09-28",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    104,
+    380,
+    131,
+    259,
+    30,
+    53,
+    251
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 490,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:19:47+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
