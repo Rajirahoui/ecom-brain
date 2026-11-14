@@ -779,4 +779,6 @@ Prochaine passe : coach-trendtrack — par le SITE (budget API de Raji presque �
 - 14/11 ≈ 17h56 — **TT C22 langue nl** × créées < 90 j × ≥ 30 ads = 10 boutiques ; 7 en file.
 - 14/11 ≈ 18h09 — **Meta** (témoin 613 ✅) — **heatwell.store** (cagoule capuche polaire) 505 actives, 1re 02/10, 15/120 de plus d'un mois, vers la fiche → en validation ; trysageleaf.com (anti-transpiration, advertoriaux « neurologue ») et almadetox.fr (armoise détox) → rejetés ; shopmilim.com 0.
 
+- 14/11 ≈ 18h15 — **Meta** — heatwell.store : 0 inactive ; « fleece hood » pollué (sweats) ; France « cagoule polaire » 158 pubs, vendeurs tous récents (colody.fr 12/10, maisonceleste-paris 01/11, etoiliene 08/11, parebise 25/10) → reste « cagoule polaire » avant J-90. ca.thegroovd.com (cahiers magiques) 501 toutes depuis le 31/10 → 30/11 ; purefora.store 0. **TT C23 prix du best-seller 30-100** × créées < 90 j × ≥ 60 ads = 544 boutiques ; p1 : toutes déjà en file ou jugées → p2 au prochain tour.
+
 Prochaine passe : Meta reprend à 16h58 (témoin puis file « coachs » : kurohealth.de, izvorulsanatatii.ro…). TT : C11 niche Électronique, C12 Sports & Plein air, C13 Auto, C14 Beauté, puis Bébé (nicheSubs), puis langues de / es / it / nl, prix du best-seller 30-100, Pépites (weekly-gems) et Top Scaling ; pages 2 de C2, C3, C8 quand les niches seront faites.

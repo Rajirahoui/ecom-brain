@@ -75794,12 +75794,23 @@
    "plus_ancienne": "2026-10-02",
    "plus_1_mois": 15,
    "plus_3_mois": 0,
+   "liens": "112× tundra-fleece-hood-face-mask",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T18:18+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=heatwell.store"
+  },
+  "note_meta": "0 inactive ; « fleece hood » pollué (980 pubs de sweats) ; France « cagoule polaire » : 158 pubs, vendeurs tous récents (colody.fr 12/10, maisonceleste 01/11, etoiliene 08/11…) → vérifier « cagoule polaire » avant J-90",
+  "meta_avant": {
+   "actives": 505,
+   "lues": 120,
+   "plus_ancienne": "2026-10-02",
+   "plus_1_mois": 15,
+   "plus_3_mois": 0,
    "liens": "112× tundra-fleece-hood-face-mask | 8× listicle1",
    "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
    "lu_le": "2026-11-14T18:11+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=heatwell.store"
-  },
-  "note_meta": "cagoule capuche polaire (Tundra fleece hood & face mask) : 505 actives, 1re 02/10, 15/120 de plus d un mois, vers la fiche → vérifier « fleece hood » avant J-90, inactives, France"
+  }
  },
  {
   "domaine": "shopmilim.com",
@@ -75955,9 +75966,22 @@
   },
   "priorite": "coachs",
   "rang": 68,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T15:40:55+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "lues": 0,
+   "plus_ancienne": null,
+   "plus_1_mois": null,
+   "plus_3_mois": null,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T18:18+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=purefora.store"
+  },
+  "revoir_le": "2026-11-21",
+  "note_meta": "0 pub active"
  },
  {
   "domaine": "ca.thegroovd.com",
@@ -75981,9 +76005,22 @@
   },
   "priorite": "coachs",
   "rang": 69,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T15:40:55+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 501,
+   "lues": 69,
+   "plus_ancienne": "2026-10-31",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "children-magic-books",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T18:18+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=ca.thegroovd.com"
+  },
+  "revoir_le": "2026-11-30",
+  "note_meta": "cahiers magiques (groovd, décision Raji en attente) : 501 actives toutes depuis le 31/10"
  },
  {
   "domaine": "hayesandhollow.com",
