@@ -115,3 +115,4 @@ Courbes SimilarWeb ajoutées partout (règle du décollage) : rhona 749/6195/144
 ## [2026-11-14] Ardoise lumineuse LED (Tildane) — sélection des 8 vidéos du testing
 - **Relevé Bibliothèque Meta** de la page Lekverk (1427476283774522) : 79 pubs actives, 76 visuels différents, 60 de plus d'un mois (première pub le 01-10), toutes vers la fiche de l'ardoise. **0 pub inactive** : Lekverk ne coupe rien, donc le tri par impressions fait la preuve, pas l'âge seul.
 - **8 vidéos retenues** (les 8 premières vidéos par impressions, de plus d'un mois). Écartées : 1 pub lancée le 12-11 (en test) et 2 pubs dynamiques (combinaison gagnante impossible à connaître). Détail : `Campagnes/Ardoise-LED/2026-11-14 - Pubs Lekverk (Bibliothèque Meta).md`.
+- **Créa B001 produite** (14-11) : copie de la pub n°1 de Lekverk, refaite avec Grok 1.5, sans son, voix off française calée plan par plan à générer ensuite. Fichiers dans `Niches/jouet-interactif-chien/videos/B001-ardoise/`.

@@ -3,7 +3,7 @@
  "goodsId": 601099677866368,
  "name": "Lot de 2 chaises de bar, tabouret de petit-déjeuner, en bois et simili cuir, avec dossier, sans accoudoirs, pour cuisine, salle à manger, salon, bistrot",
  "price": "81,79€-81,81€",
- "sold": "479 ventes",
+ "sold": "480 ventes",
  "gallery": [
   "https://img.kwcdn.com/product/fancy/5236c94d-023a-4cc8-a059-a0b51a91145d.jpg",
   "https://img.kwcdn.com/product/fancy/8a3c784b-7c42-4a8d-af7f-6542009ccc50.jpg",
@@ -143,6 +143,51 @@
    "stock": 20
   }
  ],
- "review": {},
- "reviews": []
+ "review": {
+  "num": 93,
+  "score": 4.9,
+  "boutique_num": 20421,
+  "boutique_score": 4.7
+ },
+ "reviews": [
+  {
+   "score": 5,
+   "texte": "Parfait ! je suis vraiment très contente de mon achat.\nLivraison rapide,montage facile, confortable, prix abordable et le rendu magnifique je vous aimes Temu 👍🤩😍❤️😘😘😘",
+   "nom": "be***oq",
+   "date": "le 23 déc. 2025",
+   "variante": "Blanc / 2 pièces",
+   "photos": [],
+   "goodsId": "601099677866368"
+  },
+  {
+   "score": 5,
+   "texte": "Bjr je suis très contente de mais tabouret facile a monter assise très bien hauteur géniale ils ont l air robuste vraiment par ailleurs je vais en recommandé 2 autres je les conseille livraison rapide",
+   "nom": "Françoise Jayat",
+   "date": "le 9 mai 2026",
+   "variante": "Noir / 2 pièces",
+   "photos": [],
+   "goodsId": "601099677866368"
+  },
+  {
+   "score": 5,
+   "texte": "tabourets jolis , robustes et faciles à monter",
+   "nom": "pa***IN",
+   "date": "le 26 avr. 2026",
+   "variante": "Blanc / 2 pièces",
+   "photos": [],
+   "goodsId": "601099677866368"
+  },
+  {
+   "score": 5,
+   "texte": "Chaises de très bonne qualité et très jolies. Livraison très rapide. Hauteur d'assise : 65 cm.",
+   "nom": "so***67",
+   "date": "le 29 oct. 2025",
+   "variante": "Noir / 2 pièces",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/2066d90888/ed31203c-97f3-4999-af76-1aba132fbe07.jpeg",
+    "https://rewimg-eu.kwcdn.com/review-image/2066d90888/14599fa5-2abd-4eb7-bbf0-31b1c6369dbb.jpeg"
+   ],
+   "goodsId": "601099677866368"
+  }
+ ]
 }

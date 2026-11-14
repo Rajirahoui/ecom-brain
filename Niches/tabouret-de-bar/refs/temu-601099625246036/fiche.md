@@ -39,4 +39,19 @@
 - Veuillez noter :
 - 2. En raison des différents moniteurs et des réglages de résolution, la couleur réelle du produit peut différer légèrement de la couleur visible dans l'image.
 
+## Avis clients — 127 récupérés sur 127, 29 photos : voir avis.md
+
+- 5★ th***07 (le 9 août 2026, Noir / 2 pièces) : « Article livré rapidement, emballage soigné.
+Ces tabourets (3 achetés) semblent de très bonne qualité, l'assise et confortable, le règlage en hauteur très progressif.
+Le premier tabouret a demandé 10 mn pour son montage (je ne suis pas très "doué"), les 2 autres un peu moins.
+5 étoiles pour le matériel et le fournisseur. »
+- 5★ th***07 (le 9 août 2026, Noir / 1 pc) : « Article livré rapidement, emballage soigné.
+Ces tabourets (3 achetés) semblent de très bonne qualité, l'assise et confortable, le règlage en hauteur très progressif.
+Le premier tabouret a demandé 10 mn pour son montage (je ne suis pas très "doué"), les 2 autres un peu moins.
+5 étoiles pour le matériel et le fournisseur. »
+- 5★ ac***rt (le 21 janv. 2025, Kaki / 2 pièces) : « Tabouret de belle facture, belle finition, très bien emballé. Montage à la portée d'un enfant. Confortable à l'usage. »
+- 5★ Su***AR (le 17 juil. 2025, Rouge / 1 pc) : « Le produit ne comporte aucun défaut ! L’emballage à été effectué avec soin ! Le montage est facile, le confort de l’assise est robuste. Le dossier est confortable.
+C’est un très bon produit rapport qualité prix !
+Mise à part avoir reçu le produit en rouge vif au lieu du rouge bordeau, je le conserve quand même ! » [6 photo(s)]
+
 Photos : 22 en galerie, 5 dans la description (dossier detail/).

@@ -31,6 +31,14 @@ PLANS = [
     ('P6', 476, 572, True, "The glowing transparent LED drawing board with neon doodles stands on a striped blanket near a large dark plant pot, warm light beam on the wall, a toddler in a light blue sweater at the right edge; slow handheld camera move."),
     ('P7', 573, 644, False, "On a wooden floor in front of a transparent LED drawing board, an adult hand places colorful markers in a neat row; handheld phone camera."),
 ]
+# Consignes propres à un segment (14/11, après contrôle de la v1) : Grok faisait entrer l'enfant trop tôt dans P2
+# et dessinait un bras géant à manche multicolore en fin de P2.
+CONSIGNES_SEGMENT = {
+    'P2s1': "Static shot of a glowing transparent LED drawing board with yellow, purple and blue neon doodles standing on a grey striped blanket. Nobody in the frame: no person, no hand, no arm. Only a very slight handheld camera movement.",
+    'P2s2': "A glowing transparent LED drawing board with yellow, purple and blue neon doodles on a grey striped blanket. Nobody in the frame until the very last moment, when only a small toddler hand in a plain light blue sleeve appears at the bottom right edge. Slight handheld camera movement.",
+    'P2s4': "A glowing transparent LED drawing board with neon doodles on a grey striped blanket; a toddler in plain light sky-blue pajamas stays at the right edge of the frame, only the head and one small hand visible, gently touching the board. Sleeves are plain light blue only. No other person, no extra arm.",
+    'P2s5': "A glowing transparent LED drawing board with neon doodles on a grey striped blanket; a toddler in plain light sky-blue pajamas at the right edge of the frame, only one small hand visible near the board. Sleeves are plain light blue only. No other person, no extra arm, no large head in the foreground.",
+}
 FIN = ' Keep exactly the same camera framing as the first frame, natural realistic motion, realistic hands, no text, no captions, no logo, no watermark.'
 
 _DEBUT = (
@@ -89,7 +97,9 @@ def segments():
         n = max(1, round((b - a) / 25))
         ks = [a + round(k * (b - a) / n) for k in range(n + 1)]
         for k in range(n):
-            out.append({'id': f'{pid}s{k + 1}', 'plan': pid, 'ka': ks[k], 'kb': ks[k + 1], 'fin_plan': k == n - 1, 'enfant': enfant, 'prompt': prompt})
+            sid = f'{pid}s{k + 1}'
+            out.append({'id': sid, 'plan': pid, 'ka': ks[k], 'kb': ks[k + 1], 'fin_plan': k == n - 1, 'enfant': enfant,
+                        'prompt': CONSIGNES_SEGMENT.get(sid, prompt)})
     return out
 
 

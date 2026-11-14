@@ -10,7 +10,7 @@ aov: ""
 dernier_feedback: ""
 raison_abandon: ""
 created: 2026-11-10
-updated: 2026-11-13
+updated: 2026-11-14
 tags: [ecom, niche]
 ---
 
@@ -55,4 +55,5 @@ tags: [ecom, niche]
   - Coût : environ 146 crédits Kie (544 → 398), dont le test et les reprises.
   - Clé Kie du PC : `~/.kie.env` (hors vault).
   - Le produit est passé ACTIF le 13/11 à 22h13, par Raji depuis l'admin. Il n'est publié que sur la boutique en ligne, pas sur le canal Facebook.
+- 2026-11-14 — **Créa B001 de l'ardoise** (copie de la pub Lekverk 1092338343698191, n°1 des impressions) refaite avec Grok Imagine 1.5 (Kie) : `videos/B001-ardoise/tdn-B001-ardoise.mp4`, 25,8 s, 720×1280, sans son, mêmes 7 plans et mêmes coupes que l'original. Changé : enfant (peau, cheveux bouclés foncés, pyjama bleu clair au lieu de jaune), tout le texte norvégien retiré ; ardoise, dessins, décor et mains d'adulte gardés. Méthode : 33 clés retouchées par Nano Banana Edit puis 26 tirages Grok d'1 s (`b001.py`). Coût ≈ 330 crédits Kie (398 → 70), reprises comprises. Voix off française calée plan par plan, à générer avec ElevenLabs : `videos/B001-ardoise/voix-off-FR.md`.
 - Pas de BRIEF NICHE ni d'anti-doublon formel : c'est une base de travail demandée telle quelle, pas une passe du pipeline.

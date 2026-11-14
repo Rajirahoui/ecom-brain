@@ -221,6 +221,55 @@
    "stock": 35
   }
  ],
- "review": {},
- "reviews": []
+ "review": {
+  "num": 127,
+  "score": 4.8,
+  "boutique_num": 39281,
+  "boutique_score": 4.7
+ },
+ "reviews": [
+  {
+   "score": 5,
+   "texte": "Article livré rapidement, emballage soigné.\nCes tabourets (3 achetés) semblent de très bonne qualité, l'assise et confortable, le règlage en hauteur très progressif.\nLe premier tabouret a demandé 10 mn pour son montage (je ne suis pas très \"doué\"), les 2 autres un peu moins.\n5 étoiles pour le matériel et le fournisseur.",
+   "nom": "th***07",
+   "date": "le 9 août 2026",
+   "variante": "Noir / 2 pièces",
+   "photos": [],
+   "goodsId": "601099625246036"
+  },
+  {
+   "score": 5,
+   "texte": "Article livré rapidement, emballage soigné.\nCes tabourets (3 achetés) semblent de très bonne qualité, l'assise et confortable, le règlage en hauteur très progressif.\nLe premier tabouret a demandé 10 mn pour son montage (je ne suis pas très \"doué\"), les 2 autres un peu moins.\n5 étoiles pour le matériel et le fournisseur.",
+   "nom": "th***07",
+   "date": "le 9 août 2026",
+   "variante": "Noir / 1 pc",
+   "photos": [],
+   "goodsId": "601099625246036"
+  },
+  {
+   "score": 5,
+   "texte": "Tabouret de belle facture, belle finition, très bien emballé. Montage à la portée d'un enfant. Confortable à l'usage.",
+   "nom": "ac***rt",
+   "date": "le 21 janv. 2025",
+   "variante": "Kaki / 2 pièces",
+   "photos": [],
+   "goodsId": "601099625246036"
+  },
+  {
+   "score": 5,
+   "texte": "Le produit ne comporte aucun défaut ! L’emballage à été effectué avec soin ! Le montage est facile, le confort de l’assise est robuste. Le dossier est confortable.\nC’est un très bon produit rapport qualité prix !\nMise à part avoir reçu le produit en rouge vif au lieu du rouge bordeau, je le conserve quand même !",
+   "nom": "Su***AR",
+   "date": "le 17 juil. 2025",
+   "variante": "Rouge / 1 pc",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/2079f659ce/abaca8ea-c839-47e5-b088-567e220d1d23_900x1200.jpeg",
+    "https://rewimg-eu.kwcdn.com/review-image/2079f659ce/349509f8-29ab-4eff-8745-eedf82516dc6_900x1200.jpeg",
+    "https://rewimg-eu.kwcdn.com/review-image/2079f659ce/5b1cc674-f0e4-4e6a-879c-d65e1b2cedba_900x1200.jpeg",
+    "https://rewimg-eu.kwcdn.com/review-image/2079f659ce/e0f12cc8-f069-497b-887e-76c98ff3fba6_900x1200.jpeg",
+    "https://rewimg-eu.kwcdn.com/review-image/2079f659ce/197af1d0-9bdf-429d-9b11-e52cea5291e3_675x1200.jpeg",
+    "https://rewimg-eu.kwcdn.com/review-image/2079f659ce/446a17b0-af9b-4866-82aa-7f4feccea44d_675x1200.jpeg"
+   ],
+   "goodsId": "601099625246036"
+  }
+ ]
 }

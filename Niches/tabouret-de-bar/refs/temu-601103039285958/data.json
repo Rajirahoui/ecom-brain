@@ -1,31 +1,32 @@
 {
  "url": "https://www.temu.com/fr-en/2pcs-modern-swivel-woven--stools-stool-360-swivel-adjustable-height-bar-stool-with-backs-golden-metal-tall-bar-stools-counter-height-for-kitchen-island-for-christmas-festival-new-years-gift-g-601103039285958.html",
  "goodsId": 601103039285958,
- "name": "2pcs Modern Swivel Woven Velvet Bar Stools, Stool, 360° Swivel Adjustable Height Bar Stool with Backs Golden Metal Tall Bar Stools Counter Height for Kitchen Island, for Christmas, Festival, New Year's Gift",
+ "name": "Lot de 2 tabourets de bar modernes pivotants en velours tissé, tabouret, tabouret de bar pivotant à 360° à hauteur réglable avec dossiers, tabourets de bar hauts en métal doré à hauteur de comptoir pour îlot de cuisine, pour cadeau de Noël, de festival, du Nouvel An",
  "price": "103,25€-217,73€",
- "sold": "1K+ sold",
+ "sold": "1 000+ ventes",
  "gallery": [
   "https://img.kwcdn.com/product/fancy/28dcec92-3ece-46d8-a4b3-45931a96b995.jpg",
   "https://img.kwcdn.com/product/fancy/359bb2bb-f3cd-4172-b71c-456aca9790cc.jpg",
   "https://img.kwcdn.com/product/fancy/c4242abb-f8c1-454a-af11-5ae29eec783f.jpg",
   "https://img.kwcdn.com/product/algo_framework/ImageCm2InAlgo/aa112442-7cd8-11f0-b411-0a580aa440d8.jpg",
-  "https://img.kwcdn.com/product/fancy/f9e33ca8-ea35-4f84-865c-b93c981affe9.jpg",
+  "https://img.kwcdn.com/product/fancy/3846ccb1-625a-4e0b-aadb-a7e71a5e246e.jpg",
   "https://img.kwcdn.com/product/fancy/8c3f324f-dbc0-4eae-b85c-3afceb01e23c.jpg",
-  "https://img.kwcdn.com/product/fancy/cebdcec9-a89c-4c21-a2ac-3f12d4ac646b.jpg",
+  "https://img.kwcdn.com/product/fancy/f9e33ca8-ea35-4f84-865c-b93c981affe9.jpg",
   "https://img.kwcdn.com/product/fancy/1f3ac8cd-f042-4926-8706-c1f3c0deab47.jpg",
-  "https://img.kwcdn.com/product/fancy/9923379c-e0c9-4560-bf88-ba24f96b5aa6.jpg",
+  "https://img.kwcdn.com/product/fancy/cebdcec9-a89c-4c21-a2ac-3f12d4ac646b.jpg",
   "https://img.kwcdn.com/product/fancy/afb2e824-423f-4a5c-aa26-f01b4d065ff6.jpg",
-  "https://img.kwcdn.com/product/fancy/04d165b5-4b2b-41e2-a704-082c584bf31f.jpg",
+  "https://img.kwcdn.com/product/fancy/9923379c-e0c9-4560-bf88-ba24f96b5aa6.jpg",
   "https://img.kwcdn.com/product/fancy/e8dad660-1acf-49bd-9077-6625e442cfe2.jpg",
+  "https://img.kwcdn.com/product/fancy/04d165b5-4b2b-41e2-a704-082c584bf31f.jpg",
   "https://img.kwcdn.com/product/fancy/2f59f604-6956-41b8-b025-13c591803f3a.jpg",
   "https://img.kwcdn.com/product/fancy/32edc8ec-482d-464c-b004-37d96879f399.jpg",
   "https://img.kwcdn.com/product/fancy/c8fe6ced-2618-420f-81b0-fcec912fb5fa.jpg"
  ],
  "props": [
   {
-   "key": "Material",
+   "key": "Matériau",
    "values": [
-    "Metal"
+    "Métal"
    ],
    "refPid": 121,
    "referenceId": 0,
@@ -34,9 +35,9 @@
    "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
   },
   {
-   "key": "Item Shape",
+   "key": "Forme",
    "values": [
-    "Round"
+    "Col rond"
    ],
    "refPid": 134,
    "referenceId": 0,
@@ -45,7 +46,7 @@
   {
    "key": "Style",
    "values": [
-    "Contemporary"
+    "Contemporain"
    ],
    "refPid": 19,
    "referenceId": 0,
@@ -53,18 +54,18 @@
    "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
   },
   {
-   "key": "Power Supply",
+   "key": "Mode d'alimentation",
    "values": [
-    "Use Without Electricity"
+    "Utilisation sans électricité"
    ],
    "refPid": 1561,
    "referenceId": 0,
    "important": 1
   },
   {
-   "key": "Contain Wooden Materials",
+   "key": "Contenir des matériaux en bois ou non",
    "values": [
-    "No"
+    "Non"
    ],
    "refPid": 4102,
    "referenceId": 0,
@@ -73,7 +74,7 @@
    "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
   },
   {
-   "key": "Brand",
+   "key": "Marque",
    "values": [
     "KERILYN"
    ],
@@ -81,24 +82,24 @@
    "referenceId": 87833448
   },
   {
-   "key": "Assembled or not",
+   "key": "Assemblé ou non",
    "values": [
-    "Yes"
+    "Oui"
    ],
    "refPid": 6495,
    "referenceId": 0
   },
   {
-   "key": "Gas Spring Level",
+   "key": "Niveau de ressort à gaz",
    "values": [
-    "Without Lifting Gas Rod"
+    "Sans tige de levage de gaz"
    ],
    "refPid": 7973,
    "referenceId": 0,
    "important": 1
   },
   {
-   "key": "Item ID",
+   "key": "Référence",
    "values": [
     "WV6492825"
    ],
@@ -106,7 +107,7 @@
    "customProperty": 2
   },
   {
-   "key": "Origin",
+   "key": "Origine",
    "values": [
     "Beijing, China"
    ],
@@ -115,28 +116,28 @@
  ],
  "detail": [
   {
-   "text": "Adjustable Bar Stools – Set of 2, Swivel Bar Chairs with Footrest, Padded Counter Stools for Kitchen, Bar Table & Dining Room"
+   "text": "Tabourets de bar réglables – Lot de 2, chaises de bar pivotantes avec repose-pieds, tabourets de comptoir rembourrés pour cuisine, table de bar et salle à manger"
   },
   {
-   "text": "Height-adjustable bar stools in a practical set of 2 – 360° swivel, with footrest and padded seat. Perfect as bar stools for kitchen counters, bar tables, or dining rooms. Infinitely height-adjustable for any counter height"
+   "text": "Tabourets de bar réglables en hauteur en lot pratique de 2 – pivotants à 360°, avec repose-pieds et siège rembourré. Parfaits comme tabourets de bar pour comptoirs de cuisine, tables de bar ou salles à manger. Réglables en hauteur à l'infini pour toute hauteur de comptoir"
   },
   {
-   "text": "Infinitely height-adjustable – Thanks to the gas lift, it can be adjusted to any counter height (approx. 59–83 cm)360° Swivel – Flexible Freedom of Movement for Greater ComfortComfortable Footrest – Relieves leg strain even during prolonged sitting"
+   "text": "Hauteur infiniment réglable – Grâce au vérin à gaz, il peut être ajusté à n'importe quelle hauteur de comptoir (env. 59–83 cm)Rotation à 360° – Liberté de mouvement flexible pour un plus grand confortRepose-pieds confortable – Soulage la fatigue des jambes même lors d'une assise prolongée"
   },
   {
-   "text": "Padded Seat Cushion – Comfortable seating in faux leather or velvetSturdy metal frame – High load capacity, durable, and robust"
+   "text": "Coussin de siège rembourré – Assise confortable en simili cuir ou veloursCadre métallique robuste – Grande capacité de charge, durable et solide"
   },
   {
-   "text": "These bar stools in a practical set of 2 are the perfect seating solution for your kitchen island, bar table, or dining room. Thanks to the steplessly adjustable gas lift, the bar stools effortlessly adapt to any counter height—from a breakfast bar to a tall bar counter"
+   "text": "Ces tabourets de bar en lot pratique de 2 sont la solution d'assise parfaite pour votre îlot de cuisine, table de bar ou salle à manger. Grâce au vérin à gaz à réglage continu, les tabourets de bar s'adaptent sans effort à toute hauteur de comptoir, d'un bar petit-déjeuner à un comptoir de bar haut"
   },
   {
-   "text": "The 360° swivel function allows for flexible freedom of movement, while the integrated footrest ensures relaxed seating even for several hours. The padded seat, made of high-quality faux leather or soft velvet, provides comfortable seating"
+   "text": "La fonction pivotante à 360° permet une liberté de mouvement flexible, tandis que le repose-pieds intégré assure une assise détendue même pendant plusieurs heures. Le siège rembourré, en simili-cuir de haute qualité ou en velours doux, offre une assise confortable"
   },
   {
-   "text": "The sturdy metal frame with trumpet feet and floor protectors ensures a secure stand while protecting your floors from scratches. The easy-care surface can be simply cleaned with a damp cloth"
+   "text": "Le cadre métallique robuste avec pieds en trompette et protège-sols assure une stabilité sûre tout en protégeant vos sols des rayures. La surface facile d'entretien peut être simplement nettoyée avec un chiffon humide"
   },
   {
-   "text": "Whether as a bar stool for the kitchen, a counter stool for the home bar, or a bar stool for the dining room – this versatile set is the ideal choice for anyone who values comfort and flexibility"
+   "text": "Que  soit comme tabouret de bar pour la cuisine, tabouret de comptoir pour le bar à domicile, ou tabouret de bar pour la salle à manger – cet ensemble polyvalent est le choix idéal pour quiconque apprécie le confort et la flexibilité"
   },
   {
    "img": "https://img.kwcdn.com/product/fancy/2f59f604-6956-41b8-b025-13c591803f3a.jpg"
@@ -159,31 +160,83 @@
  ],
  "sku": [
   {
-   "spec": "Color:Off-white",
+   "spec": "Couleur:【Beige】",
    "price": "103,25€",
    "stock": 13
   },
   {
-   "spec": "Color:Black - SET OF 4",
+   "spec": "Couleur:【Gris clair】",
+   "price": "103,25€",
+   "stock": 16
+  },
+  {
+   "spec": "Couleur:Noir - ENSEMBLE de 4",
    "price": "217,73€",
    "stock": 11
   },
   {
-   "spec": "Color:Light Gray - SET OF 4",
+   "spec": "Couleur:Gris Clair - LOT DE 4",
    "price": "217,73€",
    "stock": 8
   },
   {
-   "spec": "Color:Black",
+   "spec": "Couleur:Noir",
    "price": "91,75€",
    "stock": 0
   },
   {
-   "spec": "Color:Deep Gray",
+   "spec": "Couleur:Gris profond",
    "price": "91,75€",
    "stock": 0
   }
  ],
- "review": {},
- "reviews": []
+ "review": {
+  "num": 202,
+  "score": 4.8,
+  "boutique_num": 1082,
+  "boutique_score": 4.8
+ },
+ "reviews": [
+  {
+   "score": 5,
+   "texte": "très jolie\net solide. j adore",
+   "nom": "fa***77",
+   "date": "le 26 déc. 2025",
+   "variante": "Gris profond",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/2019505b774/7dbe9ea5-d266-4782-ba86-baf50053ee7b.jpeg",
+    "https://rewimg-eu.kwcdn.com/review-image/2019505b774/017eb7fb-9ab2-4502-b3d5-6ec31c064f2d.jpeg"
+   ],
+   "goodsId": "601103039285958"
+  },
+  {
+   "score": 5,
+   "texte": "ils sont magnifiques comme sur la photo rien a dire facile à monter et superbe qualité. je recommande a 100%",
+   "nom": "ja***ed",
+   "date": "le 25 janv. 2026",
+   "variante": "【Beige】",
+   "photos": [],
+   "goodsId": "601103039285958"
+  },
+  {
+   "score": 5,
+   "texte": "Vraiment beau rien a dire",
+   "nom": "He***ia",
+   "date": "le 30 oct. 2025",
+   "variante": "Noir",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/2066d9194a/23d024fc-1ddd-48ca-ab06-b0a750a890e8_900x1200.jpeg"
+   ],
+   "goodsId": "601103039285958"
+  },
+  {
+   "score": 5,
+   "texte": "Rien a dire juste magnifique.",
+   "nom": "Lara Telina Etenach",
+   "date": "le 16 déc. 2025",
+   "variante": "【Gris clair】",
+   "photos": [],
+   "goodsId": "601103039285958"
+  }
+ ]
 }
