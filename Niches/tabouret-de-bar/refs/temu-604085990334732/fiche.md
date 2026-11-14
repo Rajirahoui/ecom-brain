@@ -45,4 +45,11 @@ Capacité de charge : 150 kg
 Contenu : 2 tabourets de bar en acacia
 1x Instructions de montage et guide d'installation
 
+## Avis clients — 17 récupérés sur 17, 5 photos : voir avis.md
+
+- 4★ chriss gauthiez (le 25 août 2026, 4 pcs. Ensemble de tabourets de bar en bois d'acacia) : « Ça rend super bien mais les vis ont donné du fil à retordre »
+- 5★ m.***er (le 14 mai 2026, 4 pcs. Ensemble de tabourets de bar en bois d'acacia) : « fait le job »
+- 5★ Noemi C. Cicero (le 26 juin 2026, 2-Piece Set of Acacia Wood Bar Stools) : « Sembrano davvero buoni mi aspettavo solo fossero più pesanti invece no… facilissimi da montare »
+- 5★ Valentina Mele (le 18 juin 2026, 2-Piece Set of Acacia Wood Bar Stools) : « bellissimi e resistenti. super soddisfatta »
+
 Photos : 10 en galerie, 10 dans la description (dossier detail/).

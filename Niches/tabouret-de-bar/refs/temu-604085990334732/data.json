@@ -160,6 +160,48 @@
    "stock": 796
   }
  ],
- "review": {},
- "reviews": []
+ "review": {
+  "num": 17,
+  "score": 4.4,
+  "boutique_num": 32620,
+  "boutique_score": 4.7
+ },
+ "reviews": [
+  {
+   "score": 4,
+   "texte": "Ça rend super bien mais les vis ont donné du fil à retordre",
+   "nom": "chriss gauthiez",
+   "date": "le 25 août 2026",
+   "variante": "4 pcs. Ensemble de tabourets de bar en bois d'acacia",
+   "photos": [],
+   "goodsId": "604085990334732"
+  },
+  {
+   "score": 5,
+   "texte": "fait le job",
+   "nom": "m.***er",
+   "date": "le 14 mai 2026",
+   "variante": "4 pcs. Ensemble de tabourets de bar en bois d'acacia",
+   "photos": [],
+   "goodsId": "604085990334732"
+  },
+  {
+   "score": 5,
+   "texte": "Sembrano davvero buoni mi aspettavo solo fossero più pesanti invece no… facilissimi da montare",
+   "nom": "Noemi C. Cicero",
+   "date": "le 26 juin 2026",
+   "variante": "2-Piece Set of Acacia Wood Bar Stools",
+   "photos": [],
+   "goodsId": "603376246996372"
+  },
+  {
+   "score": 5,
+   "texte": "bellissimi e resistenti. super soddisfatta",
+   "nom": "Valentina Mele",
+   "date": "le 18 juin 2026",
+   "variante": "2-Piece Set of Acacia Wood Bar Stools",
+   "photos": [],
+   "goodsId": "603376246996372"
+  }
+ ]
 }
