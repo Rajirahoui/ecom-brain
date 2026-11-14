@@ -1,0 +1,64 @@
+{
+ "goodsId": "603999822560866",
+ "total": 5,
+ "lus": 5,
+ "avis": [
+  {
+   "id": "74234824964980322",
+   "score": 5,
+   "texte": "Après une commande incomplète j’ai pu renvoyer et j’attends mon remboursement mais j’ai repassé commande et très rapide pour la livraison produits qui m’a l’air de très bonne qualité hâte de les installer dans mon nouvel appartement.",
+   "nom": "va***ro",
+   "date": "le 3 juin 2025",
+   "variante": "noir",
+   "photos": [],
+   "goodsId": "603999822560866"
+  },
+  {
+   "id": "74106869248966242",
+   "score": 3,
+   "texte": "Super, reçu en moins de 24h. Cependant qualité un peu moyen, on verra avec le temps. Difficulté d'ajustage pour le montage.",
+   "nom": "te***oe",
+   "date": "le 6 févr. 2025",
+   "variante": "noir",
+   "photos": [],
+   "goodsId": "603999822560866"
+  },
+  {
+   "id": "74377522988465762",
+   "score": 5,
+   "texte": "Très jolies et conformes à la description.",
+   "nom": "ma***jo",
+   "date": "le 10 oct. 2025",
+   "variante": "noir",
+   "photos": [],
+   "goodsId": "603999822560866"
+  },
+  {
+   "id": "74113176391663202",
+   "score": 5,
+   "texte": "Très satisfaite de mon achat. Je conseille.",
+   "nom": "Dina Belouchi",
+   "date": "le 12 févr. 2025",
+   "variante": "noir",
+   "photos": [],
+   "goodsId": "603999822560866"
+  },
+  {
+   "id": "74216623212346978",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "jo***15",
+   "date": "le 17 mai 2025",
+   "variante": "noir",
+   "photos": [],
+   "goodsId": "603999822560866"
+  }
+ ],
+ "similaires_ecartes": 10,
+ "urls": [
+  "https://www.temu.com/fr-en/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr-en/api/bg/engels/reviews/similar/list",
+  "https://www.temu.com/fr-en/api/bg/engels/reviews/info"
+ ]
+}

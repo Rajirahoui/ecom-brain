@@ -111922,14 +111922,27 @@
   },
   "priorite": "coachs",
   "rang": -8799,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T20:46:47+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 128,
+   "lues": 89,
+   "plus_ancienne": "2026-10-25",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T23:19+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=auramisk.com"
+  },
+  "revoir_le": "2026-11-25",
+  "note_meta": "ustensiles en acacia (arabe), depuis le 25/10"
  },
  {
   "domaine": "nordicbambu.com",
-  "produit": "Bambusboksere – Komplett pakke for myk komfort hele dagen",
-  "fiche": "https://nordicbambu.com/products/boksershorts-i-bambusviskose-myk-komfort-hele-dagen",
+  "produit": "Boxers en viscose de bambou (pack)",
+  "fiche": "https://nordicbambu.com/products/boksershorts-i-bambusviskose-myk-komfort-hele",
   "prix": 499,
   "devise": "NOK",
   "niche": "toutes",
@@ -111953,9 +111966,22 @@
   },
   "priorite": "coachs",
   "rang": -8798,
-  "statut": "a-valider",
+  "statut": "valide",
   "ajoute_le": "2026-11-14T20:46:47+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 167,
+   "lues": 117,
+   "plus_ancienne": "2026-09-24",
+   "plus_1_mois": 19,
+   "plus_3_mois": 0,
+   "liens": "60× fi-fi boksershorts-bambus | 48× boksershorts-bambus",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T23:19+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=nordicbambu.com"
+  },
+  "note_meta": "✅ VALIDÉ 14/11 23h20 (boutique) : 167 actives, 19 inactives, 1re pub 24/09, 19/117 de plus d un mois, vers la fiche. Boxers en viscose de bambou, pack complet (NO/FI).",
+  "valide_le": "2026-11-14"
  },
  {
   "domaine": "tryrelina.com",
@@ -112005,9 +112031,21 @@
   },
   "priorite": "coachs",
   "rang": -8796,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T20:46:47+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 193,
+   "lues": 40,
+   "plus_ancienne": "2026-11-01",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T23:19+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=1nfzyb-de.myshopify.com"
+  },
+  "note_meta": "généraliste"
  },
  {
   "domaine": "sowshrine.com",
@@ -112030,9 +112068,22 @@
   },
   "priorite": "coachs",
   "rang": -8795,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T20:46:47+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 1871,
+   "lues": 70,
+   "plus_ancienne": "2026-11-02",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "61× double-amaryllis-bulbs",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T23:19+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=sowshrine.com"
+  },
+  "revoir_le": "2026-12-02",
+  "note_meta": "bulbes d amaryllis doubles sans terre (Noël), 1 871 actives depuis le 02/11 → relire le 02/12"
  },
  {
   "domaine": "goldenauzz.com",
@@ -112065,9 +112116,22 @@
   },
   "priorite": "coachs",
   "rang": -8794,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T20:46:47+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 1,
+   "lues": 1,
+   "plus_ancienne": "2026-11-12",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T23:19+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=goldenauzz.com"
+  },
+  "revoir_le": "2026-12-12",
+  "note_meta": "1 pub"
  },
  {
   "domaine": "tryestherformula.com",
@@ -130710,6 +130774,1100 @@
   "rang": 1800,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:14:56+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "llevaloaqui.com",
+  "produit": "Trio Celestial ✨ 120*70 CM",
+  "fiche": "https://llevaloaqui.com/products/trio-celestial",
+  "prix": 159900,
+  "devise": "COP",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h18) p2",
+  "tt": {
+   "ads": 15,
+   "fiches": 11,
+   "creation": "2026-09-05",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    3,
+    2,
+    3,
+    5,
+    9,
+    13,
+    16,
+    11,
+    12,
+    11,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1801,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:19:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "supplementsvita.com",
+  "produit": "Multi Collagen · 5 Tipos de Colágeno",
+  "fiche": "https://supplementsvita.com/products/peptidos-de-colageno-multiple-hidrolizados-en-polvo",
+  "prix": 30.6,
+  "devise": "EUR",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h18) p2",
+  "tt": {
+   "ads": 17,
+   "fiches": 5,
+   "creation": "2026-10-12",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    7,
+    10,
+    22,
+    19
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1802,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:19:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "restoriumpro.com",
+  "produit": "Restorium™ 3 in 1 Back Massager",
+  "fiche": "https://restoriumpro.com/products/restorium-pro-3-in-1-back-massager",
+  "prix": 139,
+  "devise": "AUD",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h18) p2",
+  "tt": {
+   "ads": 11,
+   "fiches": 4,
+   "creation": "2026-10-22",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    20,
+    12,
+    9
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1803,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:19:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "eloe.com.mx",
+  "produit": "Aceite de Ricino para hombre",
+  "fiche": "https://eloe.com.mx/products/aceite-de-ricino-para-hombre",
+  "prix": 499,
+  "devise": "MXN",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h18) p2",
+  "tt": {
+   "ads": 27,
+   "fiches": 7,
+   "creation": "2026-10-09",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    12,
+    0,
+    12,
+    19
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1804,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:19:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "buyvora.co",
+  "produit": "6-Piece Trimmer Guard Set",
+  "fiche": "https://buyvora.co/products/6-piece-trimmer-guard-set",
+  "prix": 14.99,
+  "devise": "USD",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h18) p2",
+  "tt": {
+   "ads": 20,
+   "fiches": 10,
+   "creation": "2026-09-23",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    10,
+    0,
+    3,
+    14
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1805,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:19:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mysilibella.com",
+  "produit": "Postpartum Underwear — 360° Compression",
+  "fiche": "https://mysilibella.com/products/postpartum-underwear-360-compression",
+  "prix": 34.9,
+  "devise": "EUR",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h18) p2",
+  "tt": {
+   "ads": 17,
+   "fiches": 4,
+   "creation": "2026-10-07",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    8,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1806,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:19:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "yuvrabotanica.myshopify.com",
+  "produit": "Bálsamo Botánico",
+  "fiche": "https://yuvrabotanica.myshopify.com/products/balsamo-milagroso-de-verano",
+  "prix": 64990,
+  "devise": "ARS",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h18) p2",
+  "tt": {
+   "ads": 15,
+   "fiches": 1,
+   "creation": "2026-10-15",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    4,
+    0,
+    8,
+    14
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1807,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:19:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "usesensebrasil.com.br",
+  "produit": "Finalizador Miracle 250ml Efeito de Escova de Salão",
+  "fiche": "https://usesensebrasil.com.br/products/finalizador-miracle-250ml-efeito-de-escova-de-salao",
+  "prix": 99,
+  "devise": "BRL",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h18) p2",
+  "tt": {
+   "ads": 10,
+   "fiches": 9,
+   "creation": "2026-08-19",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    1,
+    0,
+    1,
+    2,
+    8,
+    8,
+    10,
+    10,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1808,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:19:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lioralabs.net",
+  "produit": "Gotas de drenaje linfático",
+  "fiche": "https://lioralabs.net/products/drenaje-liora",
+  "prix": 199,
+  "devise": "GTQ",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h18) p2",
+  "tt": {
+   "ads": 27,
+   "fiches": 6,
+   "creation": "2026-10-01",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    9,
+    12,
+    12,
+    10,
+    12,
+    14,
+    18
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1809,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:19:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "haneesleep.myshopify.com",
+  "produit": "وسادة هَنِيء الطبية",
+  "fiche": "https://haneesleep.myshopify.com/products/hanee-pillow",
+  "prix": 35000,
+  "devise": "IQD",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h18) p2",
+  "tt": {
+   "ads": 10,
+   "fiches": 1,
+   "creation": "2026-09-16",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    14,
+    20,
+    19,
+    6,
+    3,
+    6
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1810,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:19:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nancysusanboutique.com",
+  "produit": "Ava | Chic Turtleneck Sweater",
+  "fiche": "https://nancysusanboutique.com/products/ava-turtleneck-fq-s2-is",
+  "prix": 49.95,
+  "devise": "USD",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h18) p2",
+  "tt": {
+   "ads": 20,
+   "fiches": 2665,
+   "creation": "2026-09-29",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    27,
+    24,
+    54,
+    33,
+    64
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1811,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:19:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "terezaprague.cz",
+  "produit": "Klara | pohodlné strečové kalhoty pro každou ženu (1+1 ZDARMA)",
+  "fiche": "https://terezaprague.cz/products/klara-pohodlne-strecove-kalhoty-pro-kazdou-zenu-1-1-zdarma",
+  "prix": 1459.95,
+  "devise": "CZK",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h18) p2",
+  "tt": {
+   "ads": 24,
+   "fiches": 774,
+   "creation": "2026-10-18",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    14,
+    13,
+    20,
+    24
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1812,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:19:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "beautymakery.com",
+  "produit": "300+ DIY Body Care Recipes Ultimate Bundle",
+  "fiche": "https://beautymakery.com/products/530-diy-body-care-recipes-ultimate-bundle",
+  "prix": 37,
+  "devise": "USD",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h18) p2",
+  "tt": {
+   "ads": 19,
+   "fiches": 33,
+   "creation": "2026-09-12",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    14,
+    15,
+    26,
+    26,
+    26,
+    29,
+    40,
+    75,
+    62
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1813,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:19:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "belorachile.com",
+  "produit": "Belora™ Calzón Moldeador Postparto de Tiro Alto",
+  "fiche": "https://belorachile.com/products/belora-calzon-moldeador-postparto",
+  "prix": 32990,
+  "devise": "CLP",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h18) p2",
+  "tt": {
+   "ads": 15,
+   "fiches": 4,
+   "creation": "2026-09-15",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    5,
+    12,
+    16
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1814,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:19:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "seasonalproducts.shop",
+  "produit": "The Stella Velvet Babydoll Dress",
+  "fiche": "https://seasonalproducts.shop/products/velvet-babydoll-dress",
+  "prix": 59.99,
+  "devise": "USD",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h18) p2",
+  "tt": {
+   "ads": 20,
+   "fiches": 15,
+   "creation": "2026-10-11",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    23,
+    10,
+    17,
+    20
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1815,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:19:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "jazo-market.myshopify.com",
+  "produit": "Grand Porte-Manteau en fer avec Étagère à Chaussures Intégrée à 5 Niveaux",
+  "fiche": "https://jazo-market.myshopify.com/products/grand-porte-manteau-en-fer-avec-etagere-a-chaussures-integree-a-5-niveaux",
+  "prix": 14500,
+  "devise": "XOF",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h18) p2",
+  "tt": {
+   "ads": 10,
+   "fiches": 5,
+   "creation": "2026-10-11",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    5,
+    2,
+    2,
+    8,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1816,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:19:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lemonastere.net",
+  "produit": "SEL ROSE AU PÉTALES DE FLEURS",
+  "fiche": "https://lemonastere.net/products/sel-rose-au-petales-de-fleurs",
+  "prix": 10000,
+  "devise": "XOF",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h18) p2",
+  "tt": {
+   "ads": 10,
+   "fiches": 126,
+   "creation": "2026-09-25",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    8,
+    8,
+    9,
+    7,
+    4,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1817,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:19:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nutrigumz.com",
+  "produit": "Créatine en Gummies",
+  "fiche": "https://nutrigumz.com/products/creatine-en-gummies",
+  "prix": 39.9,
+  "devise": "EUR",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h18) p2",
+  "tt": {
+   "ads": 16,
+   "fiches": 1,
+   "creation": "2026-08-20",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    15,
+    1,
+    0,
+    0,
+    5,
+    11,
+    0,
+    12,
+    15
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1818,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:19:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "0g91rg-00.myshopify.com",
+  "produit": "BellaSoft Sütyen",
+  "fiche": "https://0g91rg-00.myshopify.com/products/1",
+  "prix": 699,
+  "devise": "TRY",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h18) p2",
+  "tt": {
+   "ads": 22,
+   "fiches": 1,
+   "creation": "2026-09-30",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    9,
+    15,
+    4,
+    0,
+    0,
+    0,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1819,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:19:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "stiloymodaboutique.com",
+  "produit": "CONJUNTO EN HILO",
+  "fiche": "https://stiloymodaboutique.com/products/conjunto-en-hilo",
+  "prix": 129900,
+  "devise": "COP",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h18) p2",
+  "tt": {
+   "ads": 17,
+   "fiches": 3,
+   "creation": "2026-09-18",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    12,
+    18,
+    19
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1820,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:19:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lookray100.com",
+  "produit": "Sophisticated black, white, and gold-toned crepe satin scarf; features a vintage-inspired print and a long, slender silhouette—perfect for styling with shirts or adorning handbags during the spring and summer seasons.",
+  "fiche": "https://lookray100.com/products/sophisticated-black-white-and-gold-toned-crepe-satin-scarf-features-a-vintage-inspired-print-and-a-long-slender-silhouette-perfect-for-styling-with-shirts-or-adorning-handbags-during-the-spring-and-summer-seasons",
+  "prix": 80,
+  "devise": "MYR",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h18) p2",
+  "tt": {
+   "ads": 11,
+   "fiches": 10,
+   "creation": "2026-10-14",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    17,
+    13,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1821,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:19:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "puradental.shop",
+  "produit": "PÜRA® %100 Doğal Bambu Diş Fırçası",
+  "fiche": "https://puradental.shop/products/pura%C2%AE-100-dogal-bambu-dis-fircasi-seti-sifir-mikroplastik-4lu-paket",
+  "prix": 495,
+  "devise": "TRY",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h18) p2",
+  "tt": {
+   "ads": 22,
+   "fiches": 4,
+   "creation": "2026-10-12",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    13,
+    15,
+    21
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1822,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:19:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "korelle.store",
+  "produit": "Korelle™ Fırçalı Stik Tonal Krem 16qr",
+  "fiche": "https://korelle.store/products/korelle-fircali-stik-tonal-krem",
+  "prix": 24,
+  "devise": "AZN",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h18) p2",
+  "tt": {
+   "ads": 11,
+   "fiches": 3,
+   "creation": "2026-09-05",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    13,
+    27,
+    23,
+    27,
+    19,
+    7,
+    8,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1823,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:19:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "glowbyrose.shop",
+  "produit": "MEDICUBE-Zero Pore Blackhead Mud Mask 100g",
+  "fiche": "https://glowbyrose.shop/products/medicube-zero-pore-blackhead-mud-mask-100g",
+  "prix": 1249,
+  "devise": "EGP",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h18) p2",
+  "tt": {
+   "ads": 12,
+   "fiches": 146,
+   "creation": "2026-08-26",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    4,
+    14,
+    13,
+    19,
+    7,
+    6,
+    9
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1824,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:19:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "devoile-skincare.com",
+  "produit": "Savon Purifiant - acné du dos & du corps",
+  "fiche": "https://devoile-skincare.com/products/savon-purifiant-acne-du-dos-du-corps",
+  "prix": 24.9,
+  "devise": "EUR",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h18) p2",
+  "tt": {
+   "ads": 12,
+   "fiches": 2,
+   "creation": "2026-10-07",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    5,
+    2,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1825,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:19:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "luneamed.pl",
+  "produit": "Przedłużona 5 letnia gwarancja",
+  "fiche": "https://luneamed.pl/products/przedluzona-5-letnia-gwarancja",
+  "prix": 9.99,
+  "devise": "PLN",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h18) p2",
+  "tt": {
+   "ads": 20,
+   "fiches": 2,
+   "creation": "2026-09-25",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    12,
+    20,
+    20,
+    20,
+    20
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1826,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:19:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "luviabd.co",
+  "produit": "Biodance Bio-Collagen Real Deep Mask",
+  "fiche": "https://luviabd.co/products/biodance-bio-collagen-real-deep-mask",
+  "prix": 649,
+  "devise": "BDT",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h18) p2",
+  "tt": {
+   "ads": 26,
+   "fiches": 3,
+   "creation": "2026-09-02",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    18,
+    19,
+    25,
+    30,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1827,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:19:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "velorinemoda.com",
+  "produit": "Coordinato Due pezzi Linee pulite 🖤",
+  "fiche": "https://velorinemoda.com/products/coordinato-tessuto-leggero-linee-pulite-a377d0",
+  "prix": 39.9,
+  "devise": "EUR",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h18) p2",
+  "tt": {
+   "ads": 16,
+   "fiches": 1012,
+   "creation": "2026-10-16",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    2,
+    3,
+    1,
+    15
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1828,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:19:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "inmfbb-rm.myshopify.com",
+  "produit": "Rimel",
+  "fiche": "https://inmfbb-rm.myshopify.com/products/serum",
+  "prix": 189900,
+  "devise": "COP",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h18) p2",
+  "tt": {
+   "ads": 19,
+   "fiches": 2,
+   "creation": "2026-10-08",
+   "w1": "2026-10-05",
+   "visites": 721,
+   "courbe": [
+    3,
+    0,
+    0,
+    0,
+    1,
+    20
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1829,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:19:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "siggoonline.com",
+  "produit": "Preggo™ Sperm Health – Vitalidad Masculina desde la raíz",
+  "fiche": "https://siggoonline.com/products/preggo%E2%84%A2-sperm-health-vitalidad-masculina-desde-la-raiz",
+  "prix": 40800,
+  "devise": "USD",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h18) p2",
+  "tt": {
+   "ads": 18,
+   "fiches": 26,
+   "creation": "2026-10-22",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    22,
+    6,
+    14
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1830,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:19:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tiendapheromen.com",
+  "produit": "Pheromen - Perfume con feromonas para hombre que atrae",
+  "fiche": "https://tiendapheromen.com/products/pheromen",
+  "prix": 59990,
+  "devise": "ARS",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h18) p2",
+  "tt": {
+   "ads": 12,
+   "fiches": 1,
+   "creation": "2026-10-16",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    11,
+    3,
+    4,
+    5
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1831,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:19:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "soon-mama.gr",
+  "produit": "Μαξιλάρι εγκυμοσύνης και θηλασμού 3 σε 1 – Γκρι",
+  "fiche": "https://soon-mama.gr/products/%CE%BC%CE%B1%CE%BE%CE%B9%CE%BB%CE%AC%CF%81%CE%B9-%CE%B5%CE%B3%CE%BA%CF%85%CE%BC%CE%BF%CF%83%CF%8D%CE%BD%CE%B7%CF%82-%CE%BA%CE%B1%CE%B9-%CE%B8%CE%B7%CE%BB%CE%B1%CF%83%CE%BC%CE%BF%CF%8D-3-%CF%83%CE%B5-1-%CE%B3%CE%BA%CF%81%CE%B9",
+  "prix": 59.95,
+  "devise": "EUR",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h18) p2",
+  "tt": {
+   "ads": 10,
+   "fiches": 844,
+   "creation": "2026-10-16",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    7,
+    9
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1832,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:19:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "delaunayparis.fr",
+  "produit": "Delaunay | Veste Aviateur Classique",
+  "fiche": "https://delaunayparis.fr/products/veste-aviateur-classique",
+  "prix": 81.95,
+  "devise": "EUR",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h18) p2",
+  "tt": {
+   "ads": 17,
+   "fiches": 3323,
+   "creation": "2026-09-19",
+   "w1": "2026-09-21",
+   "visites": 6848,
+   "courbe": [
+    16,
+    7,
+    3,
+    25,
+    20,
+    26,
+    18,
+    17
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1833,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:19:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "thealtgold.com",
+  "produit": "Altgold Windsor Rippstrick-Troyer",
+  "fiche": "https://thealtgold.com/products/altgold-windsor-rippstrick-troyer",
+  "prix": 39.9,
+  "devise": "EUR",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h18) p2",
+  "tt": {
+   "ads": 11,
+   "fiches": 163,
+   "creation": "2026-09-29",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    5,
+    6,
+    4,
+    10,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1834,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:19:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "my-luma-cosmetics.com",
+  "produit": "Luma Linea Eyeliner",
+  "fiche": "https://my-luma-cosmetics.com/products/luma-linea-eyeliner",
+  "prix": 29.9,
+  "devise": "EUR",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h18) p2",
+  "tt": {
+   "ads": 12,
+   "fiches": 9,
+   "creation": "2026-09-27",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    8,
+    11,
+    14,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1835,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:19:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tuzzleep.com",
+  "produit": "Cintas Bucales",
+  "fiche": "https://tuzzleep.com/products/cintas-bucales",
+  "prix": 499,
+  "devise": "MXN",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h18) p2",
+  "tt": {
+   "ads": 12,
+   "fiches": 3,
+   "creation": "2026-09-26",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    10,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1836,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:19:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "avellescents.com",
+  "produit": "Nº 01 Rouge Hour Pheromone Body Butter",
+  "fiche": "https://avellescents.com/products/rouge-hour",
+  "prix": 34,
+  "devise": "USD",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h18) p2",
+  "tt": {
+   "ads": 19,
+   "fiches": 6,
+   "creation": "2026-10-19",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    16,
+    2,
+    0,
+    4
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1837,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:19:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "boyasampuani.com",
+  "produit": "Saç Siyahlaştıran Anında Etkili Beyaz Kapatıcı Şampuan 350 Ml",
+  "fiche": "https://boyasampuani.com/products/sac-siyahlastiran-aninda-etkili-beyaz-kapatici-sampuan-350-ml",
+  "prix": 449,
+  "devise": "TRY",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h18) p2",
+  "tt": {
+   "ads": 13,
+   "fiches": 1,
+   "creation": "2026-09-16",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    13,
+    13
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1838,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:19:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "foltexuy.com",
+  "produit": "Livela",
+  "fiche": "https://foltexuy.com/products/livelax",
+  "prix": 1190,
+  "devise": "UYU",
+  "niche": "Beauty & Care",
+  "passe": "C33 resserrer Beauté × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h18) p2",
+  "tt": {
+   "ads": 13,
+   "fiches": 11,
+   "creation": "2026-10-12",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    4,
+    0,
+    5,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1839,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:19:22+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]

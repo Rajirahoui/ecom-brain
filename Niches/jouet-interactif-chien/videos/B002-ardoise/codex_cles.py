@@ -6,7 +6,7 @@ Un essai précédent n'est jamais effacé : cle-XXXX.png est renommée cle-XXXX-
 Une même clé n'est jamais mélangée : un plan est fait entièrement par Codex ou entièrement par Kie.
   python codex_cles.py 404 433 P12 P04 ...   (ids de clés ou plans)   [--paralleles 3]
 Exécutable Codex : variable CODEX_BIN, sinon le chemin Windows ci-dessous."""
-import os, subprocess, sys
+import os, subprocess, sys, threading
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from PIL import Image
@@ -17,6 +17,10 @@ ICI = Path(__file__).resolve().parent
 CODEX = os.environ.get('CODEX_BIN', str(Path.home() / 'AppData/Local/OpenAI/Codex/bin/f71a721e0e6193a9/codex.exe'))
 SCRIPT = ICI.parents[3] / '_Scripts' / 'codex_image_cli.sh'
 BRUTS = b002.T / 'codex'
+# Deux comptes ChatGPT (14/11 23h) : compte 1 = ~/.codex (défaut), compte 2 = ~/.codex-compte2. Quand un compte renvoie
+# « usage limit », on passe au suivant pour toute la suite du lot.
+COMPTES = [None, str(Path.home() / '.codex-compte2')]
+_compte = {'i': 0}; _verrou = threading.Lock()
 ENTETE = ("The result must be a vertical 9:16 photo with exactly the same framing as the first attached image (a frame of a "
           "720x1280 phone video): same camera position, same crop, same sizes and positions of everything. ")
 
@@ -44,14 +48,24 @@ def faire(i):
     brief, brut = BRUTS / f'brief-{i:04d}.txt', BRUTS / f'codex-{i:04d}.png'
     brief.write_text(prompt, encoding='utf-8')
     archiver(brut)
-    r = subprocess.run(['bash', str(SCRIPT), str(brut), str(brief)] + [str(x) for x in refs],
-                       env=dict(os.environ, CODEX_BIN=CODEX), capture_output=True, text=True, encoding='utf-8', errors='replace')
-    if not brut.exists():
-        return f'{i} ({pid}) : ÉCHEC {(r.stdout + r.stderr).strip()[-200:]}'
+    while True:
+        with _verrou: k = _compte['i']
+        if k >= len(COMPTES): return f'{i} ({pid}) : ÉCHEC tous les comptes ChatGPT sont à leur limite'
+        env = dict(os.environ, CODEX_BIN=CODEX)
+        if COMPTES[k]: env['CODEX_HOME'] = COMPTES[k]
+        else: env.pop('CODEX_HOME', None)
+        r = subprocess.run(['bash', str(SCRIPT), str(brut), str(brief)] + [str(x) for x in refs],
+                           env=env, capture_output=True, text=True, encoding='utf-8', errors='replace')
+        if brut.exists(): break
+        journal = Path(str(brut) + '.log')
+        limite = journal.exists() and 'usage limit' in journal.read_text(encoding='utf-8', errors='replace')
+        if not limite: return f'{i} ({pid}) : ÉCHEC {(r.stdout + r.stderr).strip()[-200:]}'
+        with _verrou:
+            if _compte['i'] == k: _compte['i'] = k + 1; print(f'compte {k + 1} à sa limite, passage au compte {k + 2}', flush=True)
     sortie = b002.CLES / f'cle-{i:04d}.png'
     archiver(sortie)
     Image.open(brut).convert('RGB').resize((b002.W, b002.H), Image.LANCZOS).save(sortie)
-    return f'{i} ({pid}) : OK Codex'
+    return f'{i} ({pid}) : OK Codex (compte {k + 1})'
 
 
 if __name__ == '__main__':
