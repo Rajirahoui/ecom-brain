@@ -620,4 +620,6 @@ Prochaine passe : coach-trendtrack — par le SITE (budget API de Raji presque �
 
 - 14/11 ≈ 06h23 — TrendTrack (session principale, 1 recherche) — **Sports & Outdoors, croissance ≥ +20 % 7 j** — total 43, 3 jamais vues → **1 ajoutée** (baitzonearg, attractif de pêche aux phéromones, 17 ads, AR), 2 écartées (numérique, boutique vide). **Croissance 7 j par niche faite** (Pet, Bébé, Jouets, Maison, Électronique, Sport).
 
-Prochaine passe : TrendTrack (session principale, 1 recherche par passage) — **Automotive, Travel & Luggage, Gifts & Events, Arts & Hobbies : croissance ≥ +20 % 7 j** (une niche par passage, clé `<niche>-croiss7`), puis un **nouveau tour complet des nouveautés** dans la journée (le dernier tour complet date de cette nuit). Coach Meta : reprise à 06h45 (témoin, puis basse Pet Supplies à partir de paworaliving.com).
+- 14/11 ≈ 06h28 — TrendTrack (session principale, 1 recherche) — **Automotive, croissance ≥ +20 % 7 j** — total 39, 1 jamais vue → **1 ajoutée** (lojaautodetailer.com, cire de carnauba, BR, 12 ads).
+
+Prochaine passe : TrendTrack (session principale, 1 recherche par passage) — **Travel & Luggage, Gifts & Events, Arts & Hobbies : croissance ≥ +20 % 7 j** (une niche par passage, clé `<niche>-croiss7`), puis un **nouveau tour complet des nouveautés** dans la journée (le dernier tour complet date de cette nuit). Coach Meta : reprise à 06h45 (témoin, puis basse Pet Supplies à partir de paworaliving.com).
