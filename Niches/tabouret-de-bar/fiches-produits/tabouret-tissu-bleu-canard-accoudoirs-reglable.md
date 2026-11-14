@@ -1,14 +1,14 @@
 ---
 type: fiche-produit
 niche: "Tabouret de bar"
-produit: "Tabouret de bar bleu canard à accoudoirs, tissu capitonné, réglable, pied carré noir"
+produit: "Tabouret de bar bleu canard à accoudoirs, réglable"
 fournisseur: "Temu 604116306752202"
 carrousel: "assets/carrousels/tabouret-tissu-bleu-canard-accoudoirs-reglable-v1/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-tissu-bleu-canard-accoudoirs-reglable.json"
 ---
 
-# Fiche produit — Tabouret de bar bleu canard à accoudoirs, tissu capitonné, réglable, pied carré noir
+# Fiche produit — Tabouret de bar bleu canard à accoudoirs, réglable
 
 > Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-tissu-bleu-canard-accoudoirs-reglable.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
 > Chiffres = fournisseur (`refs/temu-604116306752202/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
@@ -17,7 +17,7 @@ source_donnees: "tabouret-tissu-bleu-canard-accoudoirs-reglable.json"
 
 | Champ | Valeur |
 |---|---|
-| Titre (H1) | Tabouret de bar bleu canard à accoudoirs, tissu capitonné, réglable, pied carré noir |
+| Titre (H1) | Tabouret de bar bleu canard à accoudoirs, réglable |
 | Titre SEO (50 car.) | Tabouret de bar bleu canard à accoudoirs, réglable |
 | Meta description (144 car.) | Tabouret de bar en tissu bleu canard capitonné, à accoudoirs : assise réglable de 58 à 83 cm, pied carré et repose-pieds noirs. Vendu à l'unité. |
 | URL | `/products/tabouret-de-bar-tissu-bleu-canard-accoudoirs-reglable` |

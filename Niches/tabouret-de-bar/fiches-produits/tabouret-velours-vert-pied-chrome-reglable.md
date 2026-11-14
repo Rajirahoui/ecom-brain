@@ -1,14 +1,14 @@
 ---
 type: fiche-produit
 niche: "Tabouret de bar"
-produit: "Tabouret de bar velours vert, pied chromé, réglable, dossier enveloppant, lot de 2"
+produit: "Tabouret de bar velours vert chromé réglable, lot de 2"
 fournisseur: "Temu 604116306726411"
 carrousel: "assets/carrousels/tabouret-velours-vert-pied-chrome-reglable-v1/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-velours-vert-pied-chrome-reglable.json"
 ---
 
-# Fiche produit — Tabouret de bar velours vert, pied chromé, réglable, dossier enveloppant, lot de 2
+# Fiche produit — Tabouret de bar velours vert chromé réglable, lot de 2
 
 > Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-velours-vert-pied-chrome-reglable.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
 > Chiffres = fournisseur (`refs/temu-604116306726411/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
@@ -17,7 +17,7 @@ source_donnees: "tabouret-velours-vert-pied-chrome-reglable.json"
 
 | Champ | Valeur |
 |---|---|
-| Titre (H1) | Tabouret de bar velours vert, pied chromé, réglable, dossier enveloppant, lot de 2 |
+| Titre (H1) | Tabouret de bar velours vert chromé réglable, lot de 2 |
 | Titre SEO (54 car.) | Tabouret de bar velours vert chromé réglable, lot de 2 |
 | Meta description (148 car.) | Lot de 2 tabourets de bar en velours vert : assise baquet surpiquée, vérin chromé de 61 à 82 cm, repose-pieds et pied rond chromés, 115 kg annoncés. |
 | URL | `/products/tabouret-de-bar-velours-vert-pied-chrome-reglable-lot-de-2` |

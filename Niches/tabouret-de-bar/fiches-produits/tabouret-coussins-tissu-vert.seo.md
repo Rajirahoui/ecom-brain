@@ -1,14 +1,14 @@
 ---
 type: fiche-produit
 niche: "Tabouret de bar"
-produit: "Tabouret de bar confortable avec dossier, tissu vert sapin, réglable, lot de 2"
+produit: "Tabouret de bar confortable vert réglable, lot de 2"
 fournisseur: "Temu 601101558970824"
 carrousel: "assets/carrousels/tabouret-coussins-tissu-vert-v1/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-coussins-tissu-vert.json"
 ---
 
-# Fiche produit — Tabouret de bar confortable avec dossier, tissu vert sapin, réglable, lot de 2
+# Fiche produit — Tabouret de bar confortable vert réglable, lot de 2
 
 > Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-coussins-tissu-vert.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
 > Chiffres = fournisseur (`refs/temu-601101558970824/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
@@ -17,8 +17,8 @@ source_donnees: "tabouret-coussins-tissu-vert.json"
 
 | Champ | Valeur |
 |---|---|
-| Titre (H1) | Tabouret de bar confortable avec dossier, tissu vert sapin, réglable, lot de 2 |
-| Titre SEO (52 car.) | Tabouret de bar confortable vert, réglable, lot de 2 |
+| Titre (H1) | Tabouret de bar confortable vert réglable, lot de 2 |
+| Titre SEO (51 car.) | Tabouret de bar confortable vert réglable, lot de 2 |
 | Meta description (157 car.) | Lot de 2 tabourets de bar en tissu vert sapin : assise double épaisseur, coussin lombaire, réglable de 63 à 85 cm par vérin à gaz, 136 kg. Livraison offerte. |
 | URL | `/products/tabouret-de-bar-vert-confortable-reglable-lot-de-2` |
 | Collections (tags) | tabouret-de-bar-vert, tabouret-de-bar-tissu, tabouret-de-bar-reglable, tabouret-de-bar-avec-dossier, tabouret-de-bar-design, tabouret-de-bar-moderne, tabouret-de-bar-cuisine, chaise-de-bar, chaise-de-bar-verte, chaise-de-bar-tissu, chaise-de-bar-confortable, chaise-de-bar-reglable |

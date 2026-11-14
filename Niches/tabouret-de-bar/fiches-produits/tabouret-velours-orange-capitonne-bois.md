@@ -1,14 +1,14 @@
 ---
 type: fiche-produit
 niche: "Tabouret de bar"
-produit: "Tabouret de bar orange en velours capitonné, clous décoratifs, pieds bois, lot de 2"
+produit: "Tabouret de bar orange en velours capitonné, lot de 2"
 fournisseur: "Temu 608863872983776"
 carrousel: "assets/carrousels/tabouret-velours-orange-capitonne-bois-v1/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-velours-orange-capitonne-bois.json"
 ---
 
-# Fiche produit — Tabouret de bar orange en velours capitonné, clous décoratifs, pieds bois, lot de 2
+# Fiche produit — Tabouret de bar orange en velours capitonné, lot de 2
 
 > Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-velours-orange-capitonne-bois.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
 > Chiffres = fournisseur (`refs/temu-608863872983776/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
@@ -17,7 +17,7 @@ source_donnees: "tabouret-velours-orange-capitonne-bois.json"
 
 | Champ | Valeur |
 |---|---|
-| Titre (H1) | Tabouret de bar orange en velours capitonné, clous décoratifs, pieds bois, lot de 2 |
+| Titre (H1) | Tabouret de bar orange en velours capitonné, lot de 2 |
 | Titre SEO (53 car.) | Tabouret de bar orange en velours capitonné, lot de 2 |
 | Meta description (145 car.) | Lot de 2 tabourets de bar en velours orange : haut dossier capitonné, clous décoratifs, anneau au dos, pieds en bois massif noir, 103 cm de haut. |
 | URL | `/products/tabouret-de-bar-velours-orange-capitonne-bois-lot-de-2` |

@@ -1,14 +1,14 @@
 ---
 type: fiche-produit
 niche: "Tabouret de bar"
-produit: "Tabouret de bar velours noir à accoudoirs, matelassé, 60 cm, lot de 2"
+produit: "Tabouret de bar velours noir à accoudoirs, lot de 2"
 fournisseur: "Temu 605630802820401"
 carrousel: "assets/carrousels/tabouret-velours-noir-accoudoirs-60-cm-v1/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-velours-noir-accoudoirs-60-cm.json"
 ---
 
-# Fiche produit — Tabouret de bar velours noir à accoudoirs, matelassé, 60 cm, lot de 2
+# Fiche produit — Tabouret de bar velours noir à accoudoirs, lot de 2
 
 > Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-velours-noir-accoudoirs-60-cm.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
 > Chiffres = fournisseur (`refs/temu-605630802820401/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
@@ -17,8 +17,8 @@ source_donnees: "tabouret-velours-noir-accoudoirs-60-cm.json"
 
 | Champ | Valeur |
 |---|---|
-| Titre (H1) | Tabouret de bar velours noir à accoudoirs, matelassé, 60 cm, lot de 2 |
-| Titre SEO (47 car.) | Tabouret de bar velours noir à accoudoirs 60 cm |
+| Titre (H1) | Tabouret de bar velours noir à accoudoirs, lot de 2 |
+| Titre SEO (51 car.) | Tabouret de bar velours noir à accoudoirs, lot de 2 |
 | Meta description (144 car.) | Lot de 2 tabourets de bar en velours noir matelassé : assise fauteuil avec accoudoirs, quatre pieds en métal noir, repose-pieds, assise à 60 cm. |
 | URL | `/products/tabouret-de-bar-velours-noir-accoudoirs-60-cm-lot-de-2` |
 | Collections (tags) | tabouret-de-bar-velours, tabouret-de-bar-noir, tabouret-de-bar-avec-dossier, tabouret-de-bar-avec-accoudoir, tabouret-de-bar-design, tabouret-de-bar-moderne, tabouret-de-bar-cuisine, chaise-de-bar, chaise-de-bar-velours, chaise-de-bar-noire, chaise-de-bar-avec-accoudoir, chaise-de-bar-confortable, chaise-de-bar-design, chaise-de-bar-cuisine |

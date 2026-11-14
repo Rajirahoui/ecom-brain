@@ -1,14 +1,14 @@
 ---
 type: fiche-produit
 niche: "Tabouret de bar"
-produit: "Tabouret de bar pliant effet rotin marron, 80 cm, intérieur et extérieur, lot de 2"
+produit: "Tabouret de bar pliant extérieur effet rotin, lot de 2"
 fournisseur: "Temu 603357506816352"
 carrousel: "assets/carrousels/tabouret-pliant-effet-rotin-marron-80-cm-v1/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-pliant-effet-rotin-marron-80-cm.json"
 ---
 
-# Fiche produit — Tabouret de bar pliant effet rotin marron, 80 cm, intérieur et extérieur, lot de 2
+# Fiche produit — Tabouret de bar pliant extérieur effet rotin, lot de 2
 
 > Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-pliant-effet-rotin-marron-80-cm.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
 > Chiffres = fournisseur (`refs/temu-603357506816352/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
@@ -17,8 +17,8 @@ source_donnees: "tabouret-pliant-effet-rotin-marron-80-cm.json"
 
 | Champ | Valeur |
 |---|---|
-| Titre (H1) | Tabouret de bar pliant effet rotin marron, 80 cm, intérieur et extérieur, lot de 2 |
-| Titre SEO (50 car.) | Tabouret de bar pliant extérieur effet rotin 80 cm |
+| Titre (H1) | Tabouret de bar pliant extérieur effet rotin, lot de 2 |
+| Titre SEO (54 car.) | Tabouret de bar pliant extérieur effet rotin, lot de 2 |
 | Meta description (159 car.) | Lot de 2 tabourets de bar pliants : assise ronde en résine tressée effet rotin marron, cadre en acier, 80 cm de haut, pour le jardin, la terrasse ou les fêtes. |
 | URL | `/products/tabouret-de-bar-pliant-effet-rotin-marron-80-cm-lot-de-2` |
 | Collections (tags) | tabouret-de-bar-pliant, tabouret-de-bar-rotin, tabouret-de-bar-exterieur, tabouret-de-bar-marron, tabouret-de-bar-sans-dossier, tabouret-de-bar-plastique, tabouret-de-bar-metal, chaise-de-bar, chaise-de-bar-pliante, chaise-de-bar-rotin, chaise-de-bar-exterieur |

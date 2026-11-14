@@ -1,14 +1,14 @@
 ---
 type: fiche-produit
 niche: "Tabouret de bar"
-produit: "Tabouret de bar design noir en polypropylène, dossier ajouré, 65 cm, lot de 2"
+produit: "Tabouret de bar design noir ajouré 65 cm, lot de 2"
 fournisseur: "Temu 601099685252829"
 carrousel: "assets/carrousels/tabouret-plastique-noir-ajoure-65-cm-v1/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-plastique-noir-ajoure-65-cm.json"
 ---
 
-# Fiche produit — Tabouret de bar design noir en polypropylène, dossier ajouré, 65 cm, lot de 2
+# Fiche produit — Tabouret de bar design noir ajouré 65 cm, lot de 2
 
 > Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-plastique-noir-ajoure-65-cm.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
 > Chiffres = fournisseur (`refs/temu-601099685252829/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
@@ -17,7 +17,7 @@ source_donnees: "tabouret-plastique-noir-ajoure-65-cm.json"
 
 | Champ | Valeur |
 |---|---|
-| Titre (H1) | Tabouret de bar design noir en polypropylène, dossier ajouré, 65 cm, lot de 2 |
+| Titre (H1) | Tabouret de bar design noir ajouré 65 cm, lot de 2 |
 | Titre SEO (50 car.) | Tabouret de bar design noir ajouré 65 cm, lot de 2 |
 | Meta description (150 car.) | Lot de 2 tabourets de bar en plastique noir : coque enveloppante au dossier ajouré en losanges, pieds et repose-pieds en métal noir, assise à 64,5 cm. |
 | URL | `/products/tabouret-de-bar-plastique-noir-ajoure-65-cm-lot-de-2` |

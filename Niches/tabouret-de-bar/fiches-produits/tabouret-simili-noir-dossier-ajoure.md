@@ -1,14 +1,14 @@
 ---
 type: fiche-produit
 niche: "Tabouret de bar"
-produit: "Tabouret de bar noir réglable, simili cuir, dossier ajouré, lot de 2"
+produit: "Tabouret de bar noir réglable, dossier ajouré, lot de 2"
 fournisseur: "Temu 601099678696130"
 carrousel: "assets/carrousels/tabouret-simili-noir-dossier-ajoure-v1/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-simili-noir-dossier-ajoure.json"
 ---
 
-# Fiche produit — Tabouret de bar noir réglable, simili cuir, dossier ajouré, lot de 2
+# Fiche produit — Tabouret de bar noir réglable, dossier ajouré, lot de 2
 
 > Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-simili-noir-dossier-ajoure.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
 > Chiffres = fournisseur (`refs/temu-601099678696130/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
@@ -17,7 +17,7 @@ source_donnees: "tabouret-simili-noir-dossier-ajoure.json"
 
 | Champ | Valeur |
 |---|---|
-| Titre (H1) | Tabouret de bar noir réglable, simili cuir, dossier ajouré, lot de 2 |
+| Titre (H1) | Tabouret de bar noir réglable, dossier ajouré, lot de 2 |
 | Titre SEO (55 car.) | Tabouret de bar noir réglable, dossier ajouré, lot de 2 |
 | Meta description (152 car.) | Lot de 2 tabourets de bar noirs en simili cuir : assise réglable de 61,5 à 83,5 cm par vérin à gaz, dossier ajouré, socle de 41,5 cm. Livraison offerte. |
 | URL | `/products/tabouret-de-bar-noir-simili-cuir-reglable-lot-de-2` |

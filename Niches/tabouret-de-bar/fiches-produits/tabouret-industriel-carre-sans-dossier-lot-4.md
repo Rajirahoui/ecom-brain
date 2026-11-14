@@ -1,14 +1,14 @@
 ---
 type: fiche-produit
 niche: "Tabouret de bar"
-produit: "Tabouret de bar métal industriel carré, décor bois rustique, 72 cm, lot de 4"
+produit: "Tabouret de bar métal industriel carré 72 cm, lot de 4"
 fournisseur: "Temu 603562541170348"
 carrousel: "assets/carrousels/tabouret-industriel-carre-sans-dossier-lot-4-v1/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-industriel-carre-sans-dossier-lot-4.json"
 ---
 
-# Fiche produit — Tabouret de bar métal industriel carré, décor bois rustique, 72 cm, lot de 4
+# Fiche produit — Tabouret de bar métal industriel carré 72 cm, lot de 4
 
 > Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-industriel-carre-sans-dossier-lot-4.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
 > Chiffres = fournisseur (`refs/temu-603562541170348/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
@@ -17,7 +17,7 @@ source_donnees: "tabouret-industriel-carre-sans-dossier-lot-4.json"
 
 | Champ | Valeur |
 |---|---|
-| Titre (H1) | Tabouret de bar métal industriel carré, décor bois rustique, 72 cm, lot de 4 |
+| Titre (H1) | Tabouret de bar métal industriel carré 72 cm, lot de 4 |
 | Titre SEO (54 car.) | Tabouret de bar métal industriel carré 72 cm, lot de 4 |
 | Meta description (149 car.) | Lot de 4 tabourets de bar industriels sans dossier : assise carrée décor bois rustique, structure en métal noir, repose-pieds à 23 cm, 72 cm, 150 kg. |
 | URL | `/products/tabouret-de-bar-industriel-carre-sans-dossier-lot-de-4` |

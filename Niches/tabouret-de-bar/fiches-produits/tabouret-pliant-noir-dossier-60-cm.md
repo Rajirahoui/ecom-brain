@@ -1,14 +1,14 @@
 ---
 type: fiche-produit
 niche: "Tabouret de bar"
-produit: "Tabouret de bar pliant avec dossier, noir façon bois, 60 cm, lot de 2"
+produit: "Tabouret de bar pliant avec dossier 60 cm, lot de 2"
 fournisseur: "Temu 603446023411305"
 carrousel: "assets/carrousels/tabouret-pliant-noir-dossier-60-cm-v1/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-pliant-noir-dossier-60-cm.json"
 ---
 
-# Fiche produit — Tabouret de bar pliant avec dossier, noir façon bois, 60 cm, lot de 2
+# Fiche produit — Tabouret de bar pliant avec dossier 60 cm, lot de 2
 
 > Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-pliant-noir-dossier-60-cm.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
 > Chiffres = fournisseur (`refs/temu-603446023411305/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
@@ -17,7 +17,7 @@ source_donnees: "tabouret-pliant-noir-dossier-60-cm.json"
 
 | Champ | Valeur |
 |---|---|
-| Titre (H1) | Tabouret de bar pliant avec dossier, noir façon bois, 60 cm, lot de 2 |
+| Titre (H1) | Tabouret de bar pliant avec dossier 60 cm, lot de 2 |
 | Titre SEO (51 car.) | Tabouret de bar pliant avec dossier 60 cm, lot de 2 |
 | Meta description (145 car.) | Lot de 2 tabourets de bar pliants noirs avec dossier : cadre en acier, assise et dossier noirs veinés façon bois, assise à 60 cm, se plie à plat. |
 | URL | `/products/tabouret-de-bar-pliant-noir-dossier-60-cm-lot-de-2` |

@@ -1,14 +1,14 @@
 ---
 type: fiche-produit
 niche: "Tabouret de bar"
-produit: "Tabouret de bar style industriel, noir et décor bois vieilli, 71 cm, lot de 2"
+produit: "Tabouret de bar style industriel noir 71 cm, lot de 2"
 fournisseur: "Temu 601099662939845"
 carrousel: "assets/carrousels/tabouret-industriel-noir-bois-sans-dossier-v1/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-industriel-noir-bois-sans-dossier.json"
 ---
 
-# Fiche produit — Tabouret de bar style industriel, noir et décor bois vieilli, 71 cm, lot de 2
+# Fiche produit — Tabouret de bar style industriel noir 71 cm, lot de 2
 
 > Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-industriel-noir-bois-sans-dossier.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
 > Chiffres = fournisseur (`refs/temu-601099662939845/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
@@ -17,8 +17,8 @@ source_donnees: "tabouret-industriel-noir-bois-sans-dossier.json"
 
 | Champ | Valeur |
 |---|---|
-| Titre (H1) | Tabouret de bar style industriel, noir et décor bois vieilli, 71 cm, lot de 2 |
-| Titre SEO (54 car.) | Tabouret de bar style industriel noir, 71 cm, lot de 2 |
+| Titre (H1) | Tabouret de bar style industriel noir 71 cm, lot de 2 |
+| Titre SEO (53 car.) | Tabouret de bar style industriel noir 71 cm, lot de 2 |
 | Meta description (151 car.) | Lot de 2 tabourets de bar industriels sans dossier : assise ronde décor bois vieilli, pieds en acier noir, double repose-pieds, assise à 71 cm, 120 kg. |
 | URL | `/products/tabouret-de-bar-industriel-noir-et-bois-lot-de-2` |
 | Collections (tags) | tabouret-de-bar-industriel, tabouret-de-bar-metal, tabouret-de-bar-noir-et-bois, tabouret-de-bar-sans-dossier, tabouret-de-bar-vintage, tabouret-de-bar-noir, tabouret-de-bar-cuisine, chaise-de-bar, chaise-de-bar-cuisine |

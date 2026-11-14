@@ -1,14 +1,14 @@
 ---
 type: fiche-produit
 niche: "Tabouret de bar"
-produit: "Tabouret de bar velours 65 cm à accoudoirs, terracotta, gris et beige, lot de 4"
+produit: "Tabouret de bar velours à accoudoirs 65 cm, lot de 4"
 fournisseur: "Temu 609759910532581"
 carrousel: "assets/carrousels/tabouret-velours-accoudoirs-terracotta-gris-beige-lot-4-v1/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-velours-accoudoirs-terracotta-gris-beige-lot-4.json"
 ---
 
-# Fiche produit — Tabouret de bar velours 65 cm à accoudoirs, terracotta, gris et beige, lot de 4
+# Fiche produit — Tabouret de bar velours à accoudoirs 65 cm, lot de 4
 
 > Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-velours-accoudoirs-terracotta-gris-beige-lot-4.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
 > Chiffres = fournisseur (`refs/temu-609759910532581/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
@@ -17,8 +17,8 @@ source_donnees: "tabouret-velours-accoudoirs-terracotta-gris-beige-lot-4.json"
 
 | Champ | Valeur |
 |---|---|
-| Titre (H1) | Tabouret de bar velours 65 cm à accoudoirs, terracotta, gris et beige, lot de 4 |
-| Titre SEO (52 car.) | Tabouret de bar velours 65 cm à accoudoirs, lot de 4 |
+| Titre (H1) | Tabouret de bar velours à accoudoirs 65 cm, lot de 4 |
+| Titre SEO (52 car.) | Tabouret de bar velours à accoudoirs 65 cm, lot de 4 |
 | Meta description (146 car.) | Lot de 4 tabourets de bar en velours à demi-accoudoirs : 2 terracotta, 1 gris foncé, 1 beige. Assise à 65 cm, pieds en métal noir et repose-pieds. |
 | URL | `/products/tabouret-de-bar-velours-accoudoirs-terracotta-gris-beige-lot-de-4` |
 | Collections (tags) | tabouret-de-bar-velours, tabouret-de-bar-avec-accoudoir, tabouret-de-bar-avec-dossier, tabouret-de-bar-gris, tabouret-de-bar-beige, tabouret-de-bar-65-cm, tabouret-de-bar-design, tabouret-de-bar-moderne, tabouret-de-bar-cuisine, chaise-de-bar, chaise-de-bar-terracotta, chaise-de-bar-velours, chaise-de-bar-avec-accoudoir, chaise-de-bar-grise, chaise-de-bar-beige, chaise-de-bar-65-cm, chaise-de-bar-confortable, chaise-de-bar-cuisine |

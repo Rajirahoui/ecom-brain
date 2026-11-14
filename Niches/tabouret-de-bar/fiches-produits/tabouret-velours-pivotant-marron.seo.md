@@ -1,14 +1,14 @@
 ---
 type: fiche-produit
 niche: "Tabouret de bar"
-produit: "Tabouret de bar pivotant velours marron à accoudoirs, réglable, lot de 2"
+produit: "Tabouret de bar pivotant velours marron, lot de 2"
 fournisseur: "Temu 601101906944196"
 carrousel: "assets/carrousels/tabouret-velours-pivotant-marron-v1/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-velours-pivotant-marron.json"
 ---
 
-# Fiche produit — Tabouret de bar pivotant velours marron à accoudoirs, réglable, lot de 2
+# Fiche produit — Tabouret de bar pivotant velours marron, lot de 2
 
 > Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-velours-pivotant-marron.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
 > Chiffres = fournisseur (`refs/temu-601101906944196/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
@@ -17,7 +17,7 @@ source_donnees: "tabouret-velours-pivotant-marron.json"
 
 | Champ | Valeur |
 |---|---|
-| Titre (H1) | Tabouret de bar pivotant velours marron à accoudoirs, réglable, lot de 2 |
+| Titre (H1) | Tabouret de bar pivotant velours marron, lot de 2 |
 | Titre SEO (49 car.) | Tabouret de bar pivotant velours marron, lot de 2 |
 | Meta description (152 car.) | Lot de 2 tabourets de bar en velours marron : assise réglable de 53 à 73 cm par vérin à gaz, dossier enveloppant, accoudoirs, 150 kg. Livraison offerte. |
 | URL | `/products/tabouret-de-bar-velours-marron-reglable-lot-de-2` |

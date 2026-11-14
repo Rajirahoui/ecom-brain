@@ -1,14 +1,14 @@
 ---
 type: fiche-produit
 niche: "Tabouret de bar"
-produit: "Tabouret de bar pivotant confortable, velours gris matelassé, accoudoirs, lot de 2"
+produit: "Tabouret de bar pivotant confortable gris, lot de 2"
 fournisseur: "Temu 601100684549472"
 carrousel: "assets/carrousels/tabouret-velours-pivotant-gris-v1/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-velours-pivotant-gris.json"
 ---
 
-# Fiche produit — Tabouret de bar pivotant confortable, velours gris matelassé, accoudoirs, lot de 2
+# Fiche produit — Tabouret de bar pivotant confortable gris, lot de 2
 
 > Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-velours-pivotant-gris.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
 > Chiffres = fournisseur (`refs/temu-601100684549472/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
@@ -17,8 +17,8 @@ source_donnees: "tabouret-velours-pivotant-gris.json"
 
 | Champ | Valeur |
 |---|---|
-| Titre (H1) | Tabouret de bar pivotant confortable, velours gris matelassé, accoudoirs, lot de 2 |
-| Titre SEO (50 car.) | Tabouret de bar pivotant velours gris à accoudoirs |
+| Titre (H1) | Tabouret de bar pivotant confortable gris, lot de 2 |
+| Titre SEO (51 car.) | Tabouret de bar pivotant confortable gris, lot de 2 |
 | Meta description (153 car.) | Lot de 2 tabourets de bar en velours gris matelassé en losanges : assise réglable de 53 à 73 cm par vérin à gaz, dossier enveloppant, accoudoirs, 150 kg. |
 | URL | `/products/tabouret-de-bar-velours-gris-matelasse-pivotant-lot-de-2` |
 | Collections (tags) | tabouret-de-bar-velours, tabouret-de-bar-gris, tabouret-de-bar-reglable, tabouret-de-bar-pivotant, tabouret-de-bar-avec-dossier, tabouret-de-bar-avec-accoudoir, tabouret-de-bar-moderne, tabouret-de-bar-cuisine, chaise-de-bar, chaise-de-bar-velours, chaise-de-bar-grise, chaise-de-bar-avec-accoudoir, chaise-de-bar-pivotante, chaise-de-bar-reglable, chaise-de-bar-confortable |

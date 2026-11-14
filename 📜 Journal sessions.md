@@ -25,6 +25,10 @@ updated: 2026-11-13
   - 36 produits DRAFT mis à jour sur Shopify (titre, title, meta inchangée) ;
   - les 23 fiches qui ne sont pas encore créées prendront leur titre à la création par `tb_produits.py`.
 - **Handles et URLs inchangés.**
+- **Révision demandée par Raji** : les titres étaient trop longs (jusqu'à 84 caractères). Ils font maintenant 55 caractères au plus.
+  - Chaque titre garde le mot-clé SEMrush, un seul détail distinctif et le lot.
+  - Le H1 et le title SEO sont identiques. Shopify enregistre alors un `seo.title` vide, et la page reprend le titre du produit : le résultat est le même.
+  - Les 36 produits en brouillon ont été renvoyés à Shopify.
 
 ## [2026-11-14] — Tabouret de bar : Search Console créée, sitemap envoyé (midi, PC Windows)
 

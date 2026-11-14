@@ -1,14 +1,14 @@
 ---
 type: fiche-produit
 niche: "Tabouret de bar"
-produit: "Tabouret de bar 80 cm en tissu gris, accoudoirs et pieds en hêtre, lot de 2"
+produit: "Tabouret de bar 80 cm tissu gris à accoudoirs, lot de 2"
 fournisseur: "Temu 603746419486250"
 carrousel: "assets/carrousels/tabouret-lin-gris-accoudoirs-bois-80-cm-v1/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-lin-gris-accoudoirs-bois-80-cm.json"
 ---
 
-# Fiche produit — Tabouret de bar 80 cm en tissu gris, accoudoirs et pieds en hêtre, lot de 2
+# Fiche produit — Tabouret de bar 80 cm tissu gris à accoudoirs, lot de 2
 
 > Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-lin-gris-accoudoirs-bois-80-cm.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
 > Chiffres = fournisseur (`refs/temu-603746419486250/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
@@ -17,7 +17,7 @@ source_donnees: "tabouret-lin-gris-accoudoirs-bois-80-cm.json"
 
 | Champ | Valeur |
 |---|---|
-| Titre (H1) | Tabouret de bar 80 cm en tissu gris, accoudoirs et pieds en hêtre, lot de 2 |
+| Titre (H1) | Tabouret de bar 80 cm tissu gris à accoudoirs, lot de 2 |
 | Titre SEO (55 car.) | Tabouret de bar 80 cm tissu gris à accoudoirs, lot de 2 |
 | Meta description (157 car.) | Lot de 2 tabourets de bar en tissu aspect lin gris : coque à accoudoirs, coussin épais, pieds en hêtre massif, assise à 80 cm pour une table de 104 à 109 cm. |
 | URL | `/products/tabouret-de-bar-tissu-gris-accoudoirs-bois-80-cm-lot-de-2` |

@@ -1,14 +1,14 @@
 ---
 type: fiche-produit
 niche: "Tabouret de bar"
-produit: "Tabouret de bar terracotta en chenille, dossier arrondi, 65 cm, lot de 4"
+produit: "Tabouret de bar terracotta en chenille 65 cm, lot de 4"
 fournisseur: "Temu 609759910563068"
 carrousel: "assets/carrousels/tabouret-chenille-terracotta-65-cm-lot-4-v1/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-chenille-terracotta-65-cm-lot-4.json"
 ---
 
-# Fiche produit — Tabouret de bar terracotta en chenille, dossier arrondi, 65 cm, lot de 4
+# Fiche produit — Tabouret de bar terracotta en chenille 65 cm, lot de 4
 
 > Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-chenille-terracotta-65-cm-lot-4.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
 > Chiffres = fournisseur (`refs/temu-609759910563068/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
@@ -17,8 +17,8 @@ source_donnees: "tabouret-chenille-terracotta-65-cm-lot-4.json"
 
 | Champ | Valeur |
 |---|---|
-| Titre (H1) | Tabouret de bar terracotta en chenille, dossier arrondi, 65 cm, lot de 4 |
-| Titre SEO (51 car.) | Tabouret de bar terracotta chenille 65 cm, lot de 4 |
+| Titre (H1) | Tabouret de bar terracotta en chenille 65 cm, lot de 4 |
+| Titre SEO (54 car.) | Tabouret de bar terracotta en chenille 65 cm, lot de 4 |
 | Meta description (142 car.) | Lot de 4 tabourets de bar terracotta : assise ronde et dossier arrondi en tissu chenille, pieds et repose-pieds en métal noir, assise à 65 cm. |
 | URL | `/products/tabouret-de-bar-chenille-terracotta-65-cm-lot-de-4` |
 | Collections (tags) | chaise-de-bar-terracotta, tabouret-de-bar-tissu, tabouret-de-bar-avec-dossier, tabouret-de-bar-65-cm, tabouret-de-bar-metal, tabouret-de-bar-design, tabouret-de-bar-moderne, tabouret-de-bar-cuisine, chaise-de-bar, chaise-de-bar-tissu, chaise-de-bar-65-cm, chaise-de-bar-design, chaise-de-bar-cuisine |

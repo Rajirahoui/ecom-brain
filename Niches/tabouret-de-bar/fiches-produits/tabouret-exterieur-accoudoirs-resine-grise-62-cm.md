@@ -1,14 +1,14 @@
 ---
 type: fiche-produit
 niche: "Tabouret de bar"
-produit: "Tabouret de bar de jardin à accoudoirs, résine grise style Adirondack, 62 cm"
+produit: "Tabouret de bar de jardin à accoudoirs, résine grise"
 fournisseur: "Temu 604152545526486"
 carrousel: "assets/carrousels/tabouret-exterieur-accoudoirs-resine-grise-62-cm-v1/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-exterieur-accoudoirs-resine-grise-62-cm.json"
 ---
 
-# Fiche produit — Tabouret de bar de jardin à accoudoirs, résine grise style Adirondack, 62 cm
+# Fiche produit — Tabouret de bar de jardin à accoudoirs, résine grise
 
 > Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-exterieur-accoudoirs-resine-grise-62-cm.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
 > Chiffres = fournisseur (`refs/temu-604152545526486/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
@@ -17,7 +17,7 @@ source_donnees: "tabouret-exterieur-accoudoirs-resine-grise-62-cm.json"
 
 | Champ | Valeur |
 |---|---|
-| Titre (H1) | Tabouret de bar de jardin à accoudoirs, résine grise style Adirondack, 62 cm |
+| Titre (H1) | Tabouret de bar de jardin à accoudoirs, résine grise |
 | Titre SEO (52 car.) | Tabouret de bar de jardin à accoudoirs, résine grise |
 | Meta description (150 car.) | Tabouret de bar d'extérieur à accoudoirs en résine HDPE grise : haut dossier à lattes, assise à 62 cm, repose-pieds, 150 kg annoncés. Vendu à l'unité. |
 | URL | `/products/tabouret-de-bar-exterieur-accoudoirs-resine-grise-62-cm` |

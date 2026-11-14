@@ -1,14 +1,14 @@
 ---
 type: fiche-produit
 niche: "Tabouret de bar"
-produit: "Tabouret de bar extérieur en résine tressée noire et acacia, avec dossier"
+produit: "Tabouret de bar extérieur en résine tressée et acacia"
 fournisseur: "Temu 607013010521465"
 carrousel: "assets/carrousels/tabouret-exterieur-resine-tressee-acacia-100-cm-v1/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-exterieur-resine-tressee-acacia-100-cm.json"
 ---
 
-# Fiche produit — Tabouret de bar extérieur en résine tressée noire et acacia, avec dossier
+# Fiche produit — Tabouret de bar extérieur en résine tressée et acacia
 
 > Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-exterieur-resine-tressee-acacia-100-cm.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
 > Chiffres = fournisseur (`refs/temu-607013010521465/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
@@ -17,8 +17,8 @@ source_donnees: "tabouret-exterieur-resine-tressee-acacia-100-cm.json"
 
 | Champ | Valeur |
 |---|---|
-| Titre (H1) | Tabouret de bar extérieur en résine tressée noire et acacia, avec dossier |
-| Titre SEO (50 car.) | Tabouret de bar extérieur résine tressée et acacia |
+| Titre (H1) | Tabouret de bar extérieur en résine tressée et acacia |
+| Titre SEO (53 car.) | Tabouret de bar extérieur en résine tressée et acacia |
 | Meta description (148 car.) | Tabouret de bar d'extérieur : résine tressée noire façon osier, assise et dossier en lattes d'acacia, repose-pieds, 100 cm de haut. Vendu à l'unité. |
 | URL | `/products/tabouret-de-bar-exterieur-resine-tressee-noire-acacia` |
 | Collections (tags) | tabouret-de-bar-exterieur, tabouret-de-bar-osier, tabouret-de-bar-rotin, tabouret-de-bar-noir-et-bois, tabouret-de-bar-bois, tabouret-de-bar-avec-dossier, chaise-de-bar, chaise-de-bar-exterieur, chaise-de-bar-en-osier, chaise-de-bar-rotin, chaise-de-bar-bois |

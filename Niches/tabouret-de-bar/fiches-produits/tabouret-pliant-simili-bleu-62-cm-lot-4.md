@@ -1,14 +1,14 @@
 ---
 type: fiche-produit
 niche: "Tabouret de bar"
-produit: "Tabouret de bar pliant en simili cuir bleu, avec dossier, 62 cm, lot de 4"
+produit: "Tabouret de bar pliant simili cuir bleu 62 cm, lot de 4"
 fournisseur: "Temu 609603144261114"
 carrousel: "assets/carrousels/tabouret-pliant-simili-bleu-62-cm-lot-4-v1/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-pliant-simili-bleu-62-cm-lot-4.json"
 ---
 
-# Fiche produit — Tabouret de bar pliant en simili cuir bleu, avec dossier, 62 cm, lot de 4
+# Fiche produit — Tabouret de bar pliant simili cuir bleu 62 cm, lot de 4
 
 > Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-pliant-simili-bleu-62-cm-lot-4.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
 > Chiffres = fournisseur (`refs/temu-609603144261114/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
@@ -17,8 +17,8 @@ source_donnees: "tabouret-pliant-simili-bleu-62-cm-lot-4.json"
 
 | Champ | Valeur |
 |---|---|
-| Titre (H1) | Tabouret de bar pliant en simili cuir bleu, avec dossier, 62 cm, lot de 4 |
-| Titre SEO (55 car.) | Tabouret de bar pliant bleu simili cuir 62 cm, lot de 4 |
+| Titre (H1) | Tabouret de bar pliant simili cuir bleu 62 cm, lot de 4 |
+| Titre SEO (55 car.) | Tabouret de bar pliant simili cuir bleu 62 cm, lot de 4 |
 | Meta description (142 car.) | Lot de 4 tabourets de bar pliants : assise ronde et dossier rembourrés en simili cuir bleu, cadre en métal blanc, assise à 62 cm, 3,5 cm plié. |
 | URL | `/products/tabouret-de-bar-pliant-simili-bleu-62-cm-lot-de-4` |
 | Collections (tags) | tabouret-de-bar-pliant, tabouret-de-bar-bleu, tabouret-de-bar-avec-dossier, tabouret-de-bar-cuir, tabouret-de-bar-metal, tabouret-de-bar-cuisine, chaise-de-bar, chaise-de-bar-pliante, chaise-de-bar-cuir, chaise-de-bar-cuisine |

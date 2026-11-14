@@ -1,14 +1,14 @@
 ---
 type: fiche-produit
 niche: "Tabouret de bar"
-produit: "Tabouret de bar blanc en métal, dossier en bois, assise ronde, 75,5 cm, lot de 2"
+produit: "Tabouret de bar blanc métal et bois 75,5 cm, lot de 2"
 fournisseur: "Temu 603446023422195"
 carrousel: "assets/carrousels/tabouret-metal-blanc-dossier-bois-75-cm-v1/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-metal-blanc-dossier-bois-75-cm.json"
 ---
 
-# Fiche produit — Tabouret de bar blanc en métal, dossier en bois, assise ronde, 75,5 cm, lot de 2
+# Fiche produit — Tabouret de bar blanc métal et bois 75,5 cm, lot de 2
 
 > Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-metal-blanc-dossier-bois-75-cm.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
 > Chiffres = fournisseur (`refs/temu-603446023422195/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
@@ -17,7 +17,7 @@ source_donnees: "tabouret-metal-blanc-dossier-bois-75-cm.json"
 
 | Champ | Valeur |
 |---|---|
-| Titre (H1) | Tabouret de bar blanc en métal, dossier en bois, assise ronde, 75,5 cm, lot de 2 |
+| Titre (H1) | Tabouret de bar blanc métal et bois 75,5 cm, lot de 2 |
 | Titre SEO (53 car.) | Tabouret de bar blanc métal et bois 75,5 cm, lot de 2 |
 | Meta description (146 car.) | Lot de 2 tabourets de bar blanc et bois : cadre en acier blanc, dossier bas en bois clair, assise ronde rembourrée à 75,5 cm, anneau repose-pieds. |
 | URL | `/products/tabouret-de-bar-metal-blanc-dossier-bois-75-cm-lot-de-2` |

@@ -1,14 +1,14 @@
 ---
 type: fiche-produit
 niche: "Tabouret de bar"
-produit: "Tabouret de bar transparent réglable, coussin blanc, pied chromé"
+produit: "Tabouret de bar transparent réglable, pied chromé"
 fournisseur: "Temu 606676593809584"
 carrousel: "assets/carrousels/tabouret-transparent-coussin-blanc-pied-chrome-reglable-v1/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-transparent-coussin-blanc-pied-chrome-reglable.json"
 ---
 
-# Fiche produit — Tabouret de bar transparent réglable, coussin blanc, pied chromé
+# Fiche produit — Tabouret de bar transparent réglable, pied chromé
 
 > Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-transparent-coussin-blanc-pied-chrome-reglable.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
 > Chiffres = fournisseur (`refs/temu-606676593809584/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
@@ -17,7 +17,7 @@ source_donnees: "tabouret-transparent-coussin-blanc-pied-chrome-reglable.json"
 
 | Champ | Valeur |
 |---|---|
-| Titre (H1) | Tabouret de bar transparent réglable, coussin blanc, pied chromé |
+| Titre (H1) | Tabouret de bar transparent réglable, pied chromé |
 | Titre SEO (49 car.) | Tabouret de bar transparent réglable, pied chromé |
 | Meta description (144 car.) | Tabouret de bar à coque transparente et coussin blanc, sur un vérin, un repose-pieds et un pied rond chromés. Hauteur réglable. Vendu à l'unité. |
 | URL | `/products/tabouret-de-bar-transparent-coussin-blanc-pied-chrome-reglable` |

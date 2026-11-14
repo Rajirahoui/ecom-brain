@@ -1,14 +1,14 @@
 ---
 type: fiche-produit
 niche: "Tabouret de bar"
-produit: "Tabouret de bar pliant en bambou, 61 cm, lot de 2"
+produit: "Tabouret de bar pliant en bambou 61 cm, lot de 2"
 fournisseur: "Temu 606906374557235"
 carrousel: "assets/carrousels/tabouret-pliant-bambou-61-cm-v1/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-pliant-bambou-61-cm.json"
 ---
 
-# Fiche produit — Tabouret de bar pliant en bambou, 61 cm, lot de 2
+# Fiche produit — Tabouret de bar pliant en bambou 61 cm, lot de 2
 
 > Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-pliant-bambou-61-cm.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
 > Chiffres = fournisseur (`refs/temu-606906374557235/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
@@ -17,7 +17,7 @@ source_donnees: "tabouret-pliant-bambou-61-cm.json"
 
 | Champ | Valeur |
 |---|---|
-| Titre (H1) | Tabouret de bar pliant en bambou, 61 cm, lot de 2 |
+| Titre (H1) | Tabouret de bar pliant en bambou 61 cm, lot de 2 |
 | Titre SEO (48 car.) | Tabouret de bar pliant en bambou 61 cm, lot de 2 |
 | Meta description (140 car.) | Lot de 2 tabourets de bar pliants en bambou : assise ronde de 36 cm, pieds en X, trois barreaux repose-pieds, assise à 61 cm, livrés montés. |
 | URL | `/products/tabouret-de-bar-pliant-bambou-61-cm-lot-de-2` |

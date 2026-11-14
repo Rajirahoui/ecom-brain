@@ -1,14 +1,14 @@
 ---
 type: fiche-produit
 niche: "Tabouret de bar"
-produit: "Tabouret de bar en rotin tressé naturel, pieds en acier noir, 66 cm, lot de 2"
+produit: "Tabouret de bar en rotin tressé naturel 66 cm, lot de 2"
 fournisseur: "Temu 604384222104195"
 carrousel: "assets/carrousels/tabouret-rotin-naturel-66-cm-v1/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-rotin-naturel-66-cm.json"
 ---
 
-# Fiche produit — Tabouret de bar en rotin tressé naturel, pieds en acier noir, 66 cm, lot de 2
+# Fiche produit — Tabouret de bar en rotin tressé naturel 66 cm, lot de 2
 
 > Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-rotin-naturel-66-cm.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
 > Chiffres = fournisseur (`refs/temu-604384222104195/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
@@ -17,8 +17,8 @@ source_donnees: "tabouret-rotin-naturel-66-cm.json"
 
 | Champ | Valeur |
 |---|---|
-| Titre (H1) | Tabouret de bar en rotin tressé naturel, pieds en acier noir, 66 cm, lot de 2 |
-| Titre SEO (56 car.) | Tabouret de bar en rotin tressé naturel, 66 cm, lot de 2 |
+| Titre (H1) | Tabouret de bar en rotin tressé naturel 66 cm, lot de 2 |
+| Titre SEO (55 car.) | Tabouret de bar en rotin tressé naturel 66 cm, lot de 2 |
 | Meta description (144 car.) | Lot de 2 tabourets de bar en rotin tressé naturel : coque enveloppante tressée en chevrons, pieds et repose-pieds en acier noir, assise à 66 cm. |
 | URL | `/products/tabouret-de-bar-rotin-naturel-66-cm-lot-de-2` |
 | Collections (tags) | tabouret-de-bar-rotin, tabouret-de-bar-beige, tabouret-de-bar-avec-dossier, tabouret-de-bar-scandinave, tabouret-de-bar-design, tabouret-de-bar-cuisine, chaise-de-bar, chaise-de-bar-rotin, chaise-de-bar-beige, chaise-de-bar-design, chaise-de-bar-cuisine, chaise-de-bar-scandinave |

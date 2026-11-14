@@ -1,14 +1,14 @@
 ---
 type: fiche-produit
 niche: "Tabouret de bar"
-produit: "Tabouret de bar cannage noir, assise en chenille, pieds en métal, lot de 2"
+produit: "Tabouret de bar cannage noir et chenille, lot de 2"
 fournisseur: "Temu 609503017822342"
 carrousel: "assets/carrousels/tabouret-cannage-chenille-noire-v1/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-cannage-chenille-noire.json"
 ---
 
-# Fiche produit — Tabouret de bar cannage noir, assise en chenille, pieds en métal, lot de 2
+# Fiche produit — Tabouret de bar cannage noir et chenille, lot de 2
 
 > Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-cannage-chenille-noire.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
 > Chiffres = fournisseur (`refs/temu-609503017822342/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
@@ -17,7 +17,7 @@ source_donnees: "tabouret-cannage-chenille-noire.json"
 
 | Champ | Valeur |
 |---|---|
-| Titre (H1) | Tabouret de bar cannage noir, assise en chenille, pieds en métal, lot de 2 |
+| Titre (H1) | Tabouret de bar cannage noir et chenille, lot de 2 |
 | Titre SEO (50 car.) | Tabouret de bar cannage noir et chenille, lot de 2 |
 | Meta description (147 car.) | Lot de 2 tabourets de bar : dossier en cannage de rotin cerclé de noir, assise épaisse en chenille noire, structure en métal noir, 96,5 cm de haut. |
 | URL | `/products/tabouret-de-bar-cannage-chenille-noire-lot-de-2` |
