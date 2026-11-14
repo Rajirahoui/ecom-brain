@@ -65,7 +65,7 @@ set -e
 [ "$GARDER_DOSSIER" = 1 ] || rmdir "$TRAVAIL" 2>/dev/null || true
 
 THREAD=$(grep -o '"thread_id":"[^"]*"' "$JOURNAL" | head -1 | cut -d'"' -f4 || true)
-DOSSIER="$HOME/.codex/generated_images/$THREAD"
+DOSSIER="${CODEX_HOME:-$HOME/.codex}/generated_images/$THREAD"   # CODEX_HOME = 2e compte ChatGPT (14/11)
 IMAGE=""
 if [ -n "$THREAD" ] && [ -d "$DOSSIER" ]; then
   IMAGE=$(ls -t "$DOSSIER"/*.png 2>/dev/null | head -1 || true)

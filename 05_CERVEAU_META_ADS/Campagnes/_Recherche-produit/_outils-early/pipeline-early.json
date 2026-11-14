@@ -111417,9 +111417,22 @@
   },
   "priorite": "coachs",
   "rang": -8811,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T20:42:18+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": null,
+   "lues": 110,
+   "plus_ancienne": "2026-11-05",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T23:07+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=shape-men.com"
+  },
+  "revoir_le": "2026-12-05",
+  "note_meta": "débardeur gainant homme ShapePower, depuis le 05/11 (compteur Meta incohérent)"
  },
  {
   "domaine": "nordvig.shop",
@@ -111443,9 +111456,22 @@
   },
   "priorite": "coachs",
   "rang": -8810,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T20:42:18+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 137,
+   "lues": 120,
+   "plus_ancienne": "2026-10-28",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T23:07+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=nordvig.shop"
+  },
+  "revoir_le": "2026-11-28",
+  "note_meta": "anneau intime (adulte, NO/DA), depuis le 28/10"
  },
  {
   "domaine": "ferava-shop.com",
@@ -111473,9 +111499,21 @@
   },
   "priorite": "coachs",
   "rang": -8809,
-  "statut": "a-valider",
+  "statut": "a-trancher-raji",
   "ajoute_le": "2026-11-14T20:42:18+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 108,
+   "lues": 95,
+   "plus_ancienne": "2026-10-12",
+   "plus_1_mois": 5,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T23:07+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=ferava-shop.com"
+  },
+  "note_meta": "fer + ferritine (complément, angle chute de cheveux) : boutique Early de justesse → santé à trancher"
  },
  {
   "domaine": "fondergoods.com",
@@ -111499,13 +111537,25 @@
   },
   "priorite": "coachs",
   "rang": -8808,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T20:46:47+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": null,
+   "lues": 0,
+   "plus_ancienne": null,
+   "plus_1_mois": null,
+   "plus_3_mois": null,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T23:07+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=fondergoods.com"
+  },
+  "note_meta": "licence Disney (Mickey) — contrefaçon probable, refus §2"
  },
  {
   "domaine": "tryblooe.com",
-  "produit": "blooe™ – Wrinkle Smoother",
+  "produit": "Lisseur de rides Blooe (line smoother)",
   "fiche": "https://tryblooe.com/products/line-smoother",
   "prix": 29.9,
   "devise": "USD",
@@ -111528,9 +111578,22 @@
   },
   "priorite": "coachs",
   "rang": -8807,
-  "statut": "a-valider",
+  "statut": "valide",
   "ajoute_le": "2026-11-14T20:46:47+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 139,
+   "lues": 80,
+   "plus_ancienne": "2026-10-11",
+   "plus_1_mois": 20,
+   "plus_3_mois": 0,
+   "liens": "80× line-smoother",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T23:07+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=tryblooe.com"
+  },
+  "note_meta": "✅ VALIDÉ 14/11 23h08 (boutique) : 139 actives, 0 inactive, 1re pub 11/10, 20/80 de plus d un mois, vers la fiche. Lisseur de rides « Blooe Wrinkle Smoother » (patchs / line smoother).",
+  "valide_le": "2026-11-14"
  },
  {
   "domaine": "lp.matzc.shop",
@@ -111560,9 +111623,22 @@
   },
   "priorite": "coachs",
   "rang": -8806,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T20:46:47+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 173,
+   "lues": 98,
+   "plus_ancienne": "2026-11-03",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T23:07+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=lp.matzc.shop"
+  },
+  "revoir_le": "2026-12-03",
+  "note_meta": "tapis rafraîchissant, page de redirection, depuis le 03/11"
  },
  {
   "domaine": "texchips.com",
@@ -129188,6 +129264,331 @@
   "rang": 1751,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:01:46+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "klikado.rs",
+  "produit": "Ćebe koje svetli u mraku za decu",
+  "fiche": "https://klikado.rs/products/cebe-koje-svetli-u-mraku-za-decu",
+  "prix": 1390,
+  "devise": "RSD",
+  "niche": "Baby & Parenting",
+  "passe": "C31 resserrer Bébé × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h06) p2",
+  "tt": {
+   "ads": 12,
+   "fiches": 59,
+   "creation": "2026-10-22",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    8,
+    9,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1752,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:07:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tullio.pl",
+  "produit": "Kokonik kompresyjny Tullio - dla dzieci",
+  "fiche": "https://tullio.pl/products/kokonik-kompresyjny-tullio",
+  "prix": 149.99,
+  "devise": "PLN",
+  "niche": "Baby & Parenting",
+  "passe": "C31 resserrer Bébé × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h06) p2",
+  "tt": {
+   "ads": 19,
+   "fiches": 8,
+   "creation": "2026-09-02",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    16,
+    7,
+    20,
+    25,
+    27,
+    37,
+    14,
+    9,
+    5,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1753,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:07:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "neoluxhome.myshopify.com",
+  "produit": "CELULAR DIDACTICO INFANTIL",
+  "fiche": "https://neoluxhome.myshopify.com/products/celular-didactico-infantil",
+  "prix": 159900,
+  "devise": "COP",
+  "niche": "Baby & Parenting",
+  "passe": "C31 resserrer Bébé × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h06) p2",
+  "tt": {
+   "ads": 20,
+   "fiches": 12,
+   "creation": "2026-10-06",
+   "w1": "2026-10-19",
+   "visites": 188,
+   "courbe": [
+    3,
+    3,
+    6,
+    14
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1754,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:07:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "f56vxg-dj.myshopify.com",
+  "produit": "FINI LES DOULEURS DENTAIRES INSUPPORTABLES EN QUELQUES SECONDES",
+  "fiche": "https://f56vxg-dj.myshopify.com/products/fini-les-douleurs",
+  "prix": 19,
+  "devise": "USD",
+  "niche": "Baby & Parenting",
+  "passe": "C31 resserrer Bébé × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h06) p2",
+  "tt": {
+   "ads": 12,
+   "fiches": 23,
+   "creation": "2026-11-02",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    4,
+    5
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1755,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:07:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "shoptinydreamers.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "MYR",
+  "niche": "Baby & Parenting",
+  "passe": "C31 resserrer Bébé × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h06) p2",
+  "tt": {
+   "ads": 20,
+   "fiches": 36,
+   "creation": "2026-09-12",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    6,
+    18,
+    28,
+    22,
+    14,
+    20
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1756,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:07:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "wiekinderziehen.eu",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "EUR",
+  "niche": "Baby & Parenting",
+  "passe": "C31 resserrer Bébé × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h06) p2",
+  "tt": {
+   "ads": 16,
+   "fiches": 5,
+   "creation": "2026-10-19",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    24,
+    17
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1757,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:07:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "commenteleversonenfant.eu",
+  "produit": "Les écrans sans bataille",
+  "fiche": "https://commenteleversonenfant.eu/products/les-ecrans-sans-bataille",
+  "prix": 4.99,
+  "devise": "EUR",
+  "niche": "Baby & Parenting",
+  "passe": "C31 resserrer Bébé × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h06) p2",
+  "tt": {
+   "ads": 12,
+   "fiches": 4,
+   "creation": "2026-10-08",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    11,
+    12,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1758,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:07:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "jueguita.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "EUR",
+  "niche": "Baby & Parenting",
+  "passe": "C31 resserrer Bébé × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h06) p2",
+  "tt": {
+   "ads": 11,
+   "fiches": 0,
+   "creation": "2026-10-20",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    1,
+    9
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1759,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:07:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "minikland.com.tr",
+  "produit": "Uzay Temalı Seksek Halı",
+  "fiche": "https://minikland.com.tr/products/seksekhali",
+  "prix": 1449,
+  "devise": "TRY",
+  "niche": "Baby & Parenting",
+  "passe": "C31 resserrer Bébé × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h06) p2",
+  "tt": {
+   "ads": 14,
+   "fiches": 3,
+   "creation": "2026-09-01",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    6,
+    0,
+    0,
+    1,
+    3,
+    6,
+    6,
+    9,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1760,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:07:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "churaherbe3rm.myshopify.com",
+  "produit": "LED cotton ball string lights for outdoor camping, children's tents, ambient lighting, wedding party decorations, birthday lights - Alibaba_files",
+  "fiche": "https://churaherbe3rm.myshopify.com/products/led-cotton-ball-string-lights-for-outdoor-camping-childrens-tents-ambient-lighting-wedding-party-decorations-birthday-lights-alibaba_files",
+  "prix": 9.68,
+  "devise": "USD",
+  "niche": "Baby & Parenting",
+  "passe": "C31 resserrer Bébé × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h06) p2",
+  "tt": {
+   "ads": 21,
+   "fiches": 3,
+   "creation": "2026-09-10",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    173,
+    35,
+    0,
+    0
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1761,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:07:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "comecrescereunfiglio.eu",
+  "produit": "Come crescere un figlio che vuole, non che deve.",
+  "fiche": "https://comecrescereunfiglio.eu/products/child-who-wants-to",
+  "prix": 9.95,
+  "devise": "EUR",
+  "niche": "Baby & Parenting",
+  "passe": "C31 resserrer Bébé × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h06) p2",
+  "tt": {
+   "ads": 17,
+   "fiches": 5,
+   "creation": "2026-10-31",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    17,
+    17
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1762,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:07:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "howtoraiseachild.com",
+  "produit": "Screens Without the Battle.",
+  "fiche": "https://howtoraiseachild.com/products/screens-without-the-battle",
+  "prix": 4.99,
+  "devise": "GBP",
+  "niche": "Baby & Parenting",
+  "passe": "C31 resserrer Bébé × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 23h06) p2",
+  "tt": {
+   "ads": 11,
+   "fiches": 10,
+   "creation": "2026-10-31",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    28,
+    18
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1763,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T23:07:28+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
