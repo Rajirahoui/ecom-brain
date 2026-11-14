@@ -1,0 +1,39 @@
+{
+ "goodsId": "607479618445853",
+ "total": 2,
+ "lus": 2,
+ "avis": [
+  {
+   "id": "74791179761263133",
+   "score": 5,
+   "texte": "je suis très satisfaite de mon achat. les tabourets sont arrivés très rapidement (moins d'une semaine) très bien emballés ,facile à monter, bref le top!",
+   "nom": "Marie Helene Seguin",
+   "date": "le 22 oct. 2026",
+   "variante": "Olive Verte",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/21674a1008/d1cdea92-1905-46ff-819a-4af86f4d6a4e.jpeg"
+   ],
+   "goodsId": "607479618445853"
+  },
+  {
+   "id": "74797305022161437",
+   "score": 5,
+   "texte": "stupendi l'ho visti in un noto negozio a quasi sessanta euro in più .Gli stessi .Lu raccomando.",
+   "nom": "ma***69",
+   "date": "le 27 oct. 2026",
+   "variante": "Olive Verte",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/21674a1f5c/ee4a7ae5-0a40-4dd0-96bb-2faad21a9fe2.jpeg"
+   ],
+   "goodsId": "607479618445853"
+  }
+ ],
+ "similaires_ecartes": 0,
+ "urls": [
+  "https://www.temu.com/fr-en/api/bg/engels/reviews/similar/list",
+  "https://www.temu.com/fr-en/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr-en/api/bg/engels/reviews/info",
+  "https://rewimg-eu.kwcdn.com/review-image/21674a1008/d1cdea92-1905-46ff-819a-4af86f4d6a4e.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/21674a1f5c/ee4a7ae5-0a40-4dd0-96bb-2faad21a9fe2.jpeg"
+ ]
+}

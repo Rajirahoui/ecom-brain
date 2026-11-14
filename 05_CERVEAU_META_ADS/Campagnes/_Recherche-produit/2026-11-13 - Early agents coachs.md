@@ -776,4 +776,7 @@ Prochaine passe : coach-trendtrack — par le SITE (budget API de Raji presque �
 
 - 14/11 ≈ 17h51 — **Meta** — rejenbeauty.com rejeté (baume stick collagène : 172 pubs avant J-90, dès 03/2025) ; craftstory.co rejeté (accueil) ; order.shopmorvera.com 30 (télécommande de défilement TikTok, 09/11) → 09/12. Heure Meta pleine, pause jusqu'à 18h08. **TT C21 langue it** × créées < 90 j × ≥ 30 ads = 44 boutiques en file.
 
+- 14/11 ≈ 17h56 — **TT C22 langue nl** × créées < 90 j × ≥ 30 ads = 10 boutiques ; 7 en file.
+- 14/11 ≈ 18h09 — **Meta** (témoin 613 ✅) — **heatwell.store** (cagoule capuche polaire) 505 actives, 1re 02/10, 15/120 de plus d'un mois, vers la fiche → en validation ; trysageleaf.com (anti-transpiration, advertoriaux « neurologue ») et almadetox.fr (armoise détox) → rejetés ; shopmilim.com 0.
+
 Prochaine passe : Meta reprend à 16h58 (témoin puis file « coachs » : kurohealth.de, izvorulsanatatii.ro…). TT : C11 niche Électronique, C12 Sports & Plein air, C13 Auto, C14 Beauté, puis Bébé (nicheSubs), puis langues de / es / it / nl, prix du best-seller 30-100, Pépites (weekly-gems) et Top Scaling ; pages 2 de C2, C3, C8 quand les niches seront faites.

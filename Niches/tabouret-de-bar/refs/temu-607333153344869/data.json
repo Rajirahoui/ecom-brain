@@ -1,0 +1,161 @@
+{
+ "url": "https://www.temu.com/fr/ensemble-de-2-tabourets-de-bar-66-cm-en-bois-de-mango-avec--pieds-et-base-en-fer-pour-bar-salon-%C3%A0-domicile-g-607333153344869.html",
+ "goodsId": 607333153344869,
+ "name": "Ensemble de 2 tabourets de bar 66 cm en bois de mango avec repose-pieds et base en fer pour bar, salon à domicile",
+ "price": "161,86€",
+ "sold": 0,
+ "gallery": [
+  "https://img.kwcdn.com/product/open/1a82451d90984b4688111414312a2698-goods.jpeg",
+  "https://img.kwcdn.com/product/open/2fd9d937f3e64cee8d3690a16ae797c3-goods.jpeg",
+  "https://img.kwcdn.com/product/open/1a82451d90984b4688111414312a2698-goods.jpeg",
+  "https://img.kwcdn.com/product/open/2b5114e2118349698613615bd80164a8-goods.jpeg",
+  "https://img.kwcdn.com/product/open/83b710e16e424c7cbc6af994ff83c8ed-goods.jpeg",
+  "https://img.kwcdn.com/product/open/6d3d9d58b3da453bbe64ce6b87094b90-goods.jpeg",
+  "https://img.kwcdn.com/product/open/50a4d629579e457b903e8a716c096a1a-goods.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Bois",
+    "Bois dur"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Moderne"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Espèces d'arbres",
+   "values": [
+    "Bois dur"
+   ],
+   "refPid": 4097,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Type de formation de bois",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 4098,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Marque",
+   "values": [
+    "VIDAXL"
+   ],
+   "refPid": 1960,
+   "referenceId": 1000002975021
+  },
+  {
+   "key": "Assemblé ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 6495,
+   "referenceId": 0
+  },
+  {
+   "key": "Niveau de ressort à gaz",
+   "values": [
+    "Sans tige de levage de gaz"
+   ],
+   "refPid": 7973,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "46MK56G6Q0"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "HK"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "img": "https://img.kwcdn.com/product/open/86a6475936e9424cad2a21e5355837cc-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/dcdc346ccf474814b30a2ee47fad4055-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/8e5aa03e01064b5681acfe309225754d-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/b6228c8db3e5494787b1063ee6ae369e-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/96dc935bec9a4c76b8c2d8535ffbb569-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/2adb98b560574d669f81343745aeb025-goods.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:J3935",
+   "price": "161,86€",
+   "stock": 1
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 9,
+  "boutique_score": 4.4
+ },
+ "reviews": []
+}

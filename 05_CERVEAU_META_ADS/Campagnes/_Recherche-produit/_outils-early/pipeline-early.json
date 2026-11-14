@@ -75785,9 +75785,21 @@
   },
   "priorite": "coachs",
   "rang": 64,
-  "statut": "a-valider",
+  "statut": "en-validation",
   "ajoute_le": "2026-11-14T15:40:55+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 505,
+   "lues": 120,
+   "plus_ancienne": "2026-10-02",
+   "plus_1_mois": 15,
+   "plus_3_mois": 0,
+   "liens": "112× tundra-fleece-hood-face-mask | 8× listicle1",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T18:11+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=heatwell.store"
+  },
+  "note_meta": "cagoule capuche polaire (Tundra fleece hood & face mask) : 505 actives, 1re 02/10, 15/120 de plus d un mois, vers la fiche → vérifier « fleece hood » avant J-90, inactives, France"
  },
  {
   "domaine": "shopmilim.com",
@@ -75813,9 +75825,22 @@
   },
   "priorite": "coachs",
   "rang": 65,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T15:40:55+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "lues": 0,
+   "plus_ancienne": null,
+   "plus_1_mois": null,
+   "plus_3_mois": null,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T18:11+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=shopmilim.com"
+  },
+  "revoir_le": "2026-11-21",
+  "note_meta": "0 pub active"
  },
  {
   "domaine": "trysageleaf.com",
@@ -75843,9 +75868,21 @@
   },
   "priorite": "coachs",
   "rang": 66,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T15:40:55+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 508,
+   "lues": 88,
+   "plus_ancienne": "2026-09-30",
+   "plus_1_mois": 62,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T18:11+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=trysageleaf.com"
+  },
+  "note_meta": "anti-transpiration vendu par advertoriaux « neurologue » : allégations santé"
  },
  {
   "domaine": "almadetox.fr",
@@ -75872,9 +75909,21 @@
   },
   "priorite": "coachs",
   "rang": 67,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T15:40:55+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 466,
+   "lues": 44,
+   "plus_ancienne": "2026-10-27",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T18:11+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=almadetox.fr"
+  },
+  "note_meta": "armoise « détox » : allégations santé, toutes depuis le 27/10"
  },
  {
   "domaine": "purefora.store",
@@ -92560,6 +92609,213 @@
   "rang": 632,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:52:40+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nordvik-kitchen.nl",
+  "produit": "Nordvik® Titanium Nutri Pan Pro 2.0 — Detox Sale",
+  "fiche": "https://nordvik-kitchen.nl/products/nordvik-titanium-nutri-pan-pro-2-0-detox-sale",
+  "prix": 113.95,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C22 resserrer langue nl × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h56)",
+  "tt": {
+   "ads": 137,
+   "fiches": 21,
+   "creation": "2026-10-09",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    103,
+    127,
+    14,
+    45,
+    115
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 633,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:59:30+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "onzewondertjes.nl",
+  "produit": "Berenkist voor Kleine Klussers",
+  "fiche": "https://onzewondertjes.nl/products/berenkist-voor-kleine-klussers",
+  "prix": 29.95,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C22 resserrer langue nl × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h56)",
+  "tt": {
+   "ads": 121,
+   "fiches": 840,
+   "creation": "2026-08-23",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    3,
+    6,
+    17,
+    55,
+    85,
+    88,
+    65,
+    92,
+    175
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 634,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:59:30+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "morinia.com",
+  "produit": "Adventskalender met 24 Mini Bouwsets",
+  "fiche": "https://morinia.com/products/adventskalender-met-24-mini-bouwsets",
+  "prix": 29.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C22 resserrer langue nl × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h56)",
+  "tt": {
+   "ads": 63,
+   "fiches": 89,
+   "creation": "2026-09-01",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    0,
+    0,
+    0,
+    12,
+    10,
+    0,
+    0,
+    1,
+    5,
+    23,
+    66
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 635,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:59:30+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "roosenfienbreda.nl",
+  "produit": "Elise | Scandinavische Trui",
+  "fiche": "https://roosenfienbreda.nl/products/elise-scandinavische-trui",
+  "prix": 59.95,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C22 resserrer langue nl × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h56)",
+  "tt": {
+   "ads": 59,
+   "fiches": 465,
+   "creation": "2026-10-13",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    4,
+    13,
+    28,
+    42,
+    48
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 636,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:59:30+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "velora-beauty.nl",
+  "produit": "Lange Poncho Sjaal",
+  "fiche": "https://velora-beauty.nl/products/lange-poncho-sjaal",
+  "prix": 39.95,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C22 resserrer langue nl × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h56)",
+  "tt": {
+   "ads": 48,
+   "fiches": 7,
+   "creation": "2026-09-10",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    4,
+    9,
+    16,
+    15,
+    11,
+    14,
+    22,
+    32,
+    39
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 637,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:59:30+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "smuklaforma.pl",
+  "produit": "Smuklaforma | Płaski brzuch i jędrniejsza klatka piersiowa",
+  "fiche": "https://smuklaforma.pl/products/brzuch-i-j-drna-klatka",
+  "prix": 69.95,
+  "devise": "PLN",
+  "niche": "toutes",
+  "passe": "C22 resserrer langue nl × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h56)",
+  "tt": {
+   "ads": 37,
+   "fiches": 14,
+   "creation": "2026-10-19",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    12,
+    42,
+    35
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 638,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:59:30+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "weliabutik.com",
+  "produit": "Sukienka Lidia",
+  "fiche": "https://weliabutik.com/products/sukienka-lidia",
+  "prix": 44.95,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C22 resserrer langue nl × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 17h56)",
+  "tt": {
+   "ads": 33,
+   "fiches": 90,
+   "creation": "2026-09-01",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    13,
+    29,
+    18,
+    21
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 639,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T17:59:30+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
