@@ -67007,10 +67007,26 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T03:08:21+01:00",
   "par": "session principale (TT sans agent)",
-  "note": "FR, 72 ads TT, 26 fiches, pas de best-seller dans TT : nature à préciser (santé ?)"
+  "note": "FR, 72 ads TT, 26 fiches, pas de best-seller dans TT : nature à préciser (santé ?)",
+  "meta": {
+   "actives": 98,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": false,
+   "plus_ancienne_pub": "2026-11-09",
+   "liens": "98 lues : 47 /esophacare/adv, 29 /kidneyguard/adv, 13 /corticalm/advertorial, 9 /neurosprout/adv, depuis le 09/11",
+   "note": "santé / compléments : hors règles",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=santevelle.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "raison": "hors règles (santé / compléments) : 98 actives vers des advertoriaux santé (esophacare, kidneyguard, corticalm, neurosprout), pages CureBlend, Health Made Simple, BloomCure Co., depuis le 09/11",
+  "produit_pubs": "EsophaCare, KidneyGuard, CortiCalm, NeuroSprout (produits de santé / compléments)",
+  "rejete_le": "2026-11-14"
  },
  {
   "domaine": "tryfigandcoffee.com",
@@ -67189,9 +67205,24 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T03:18:22+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 44,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-07",
+   "liens": "44 lues : 25 /products/2portable-heated-blanket-shawl, 18 /products/pocket-comfort, 1 /products/m12-heated-jacket (pages aux noms de robots), depuis le 07/11",
+   "note": "trop jeune (07/11) et trop petit (44 actives)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=willowwrens.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-07",
+  "produit_pubs": "châle chauffant portable (25) et « pocket comfort » (18)"
  },
  {
   "domaine": "lykta.jp",
@@ -67213,9 +67244,23 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T03:18:22+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 32,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-04",
+   "liens": "31 lues sur 32 (page LYKTA), vers les fiches bougie-diffuseur en zh-tw, jp, zh-hk, depuis le 04/11",
+   "note": "trop jeune (04/11) et trop petit (32 actives)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=lykta.jp",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-04"
  },
  {
   "domaine": "thejollyhaul.com",
@@ -67238,9 +67283,24 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T03:18:22+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 48,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": false,
+   "plus_ancienne_pub": "2026-10-27",
+   "liens": "48 lues (page Thejollyhaul) réparties sur 4 produits, depuis le 27/10",
+   "note": "trop jeune (27/10) et trop petit (48 actives) ; boutique généraliste",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=thejollyhaul.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-26",
+  "produit_pubs": "plusieurs produits : bonnet bois de renne (21), repose-cuillère (10), housses de robinet (9), squishy nouilles (8)"
  },
  {
   "domaine": "westoutdoor.shop",
@@ -67263,9 +67323,20 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T03:18:22+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=westoutdoor.shop",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-21"
  },
  {
   "domaine": "tryminoa.com",
@@ -67433,9 +67504,23 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T03:23:28+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 41,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-10-22",
+   "liens": "41 vers /products/retrozone-gaming-system-2-player-retro... (page Franklin-yg), depuis le 22/10",
+   "note": "trop jeune (22/10) et trop petit (41 actives)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=cxefjn-j6.myshopify.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-21"
  },
  {
   "domaine": "monbloco.com",
@@ -67457,10 +67542,24 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T03:28:24+01:00",
   "par": "session principale (TT sans agent)",
-  "note": "mini-mur d'escalade qui tient dans la main, FR : 36 ads TT, 16 → 30 depuis le 02/11 (boutique du 23/10) ; même produit que gripbloc.pl et gripnex-de.com"
+  "note": "mini-mur d'escalade qui tient dans la main, FR : 36 ads TT, 16 → 30 depuis le 02/11 (boutique du 23/10) ; même produit que gripbloc.pl et gripnex-de.com",
+  "meta": {
+   "actives": 42,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-04",
+   "liens": "41 lues sur 42, vers /products/le-bloco (page Mon Bloco), depuis le 04/11",
+   "note": "trop jeune (04/11) et trop petit (42 actives)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=monbloco.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-04"
  },
  {
   "domaine": "umipaws.de",
@@ -67482,10 +67581,26 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T03:38:20+01:00",
   "par": "session principale (TT sans agent)",
-  "note": "animaux, DE : 91 ads TT, 14 → 72 depuis le 02/11 (boutique du 04/11) ; best-seller TT = don « 3 repas pour chats sauvés » : produit réel à préciser"
+  "note": "animaux, DE : 91 ads TT, 14 → 72 depuis le 02/11 (boutique du 04/11) ; best-seller TT = don « 3 repas pour chats sauvés » : produit réel à préciser",
+  "meta": {
+   "actives": 247,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": false,
+   "plus_ancienne_pub": "2026-11-06",
+   "liens": "74 lues sur 247, toutes vers /products/aim-nierenpulver-fuer-katzen-nierenschutz (pages Kerstin Reichhardt, Claudia Schäfer, Samtpfoten-Rundschau, Umipaws), depuis le 06/11",
+   "note": "complément pour chat : hors règles",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=umipaws.de",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "raison": "hors règles (complément) : les pubs vendent une poudre pour les reins des chats (/products/aim-nierenpulver-fuer-katzen-nierenschutz), pas un objet ; en plus toutes lancées depuis le 06/11",
+  "produit_pubs": "AIM Nierenpulver für Katzen (poudre de protection rénale pour chats = complément)",
+  "rejete_le": "2026-11-14"
  },
  {
   "domaine": "solarisluces.myshopify.com",
@@ -67508,9 +67623,23 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T03:53:17+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 54,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-07",
+   "liens": "54 vers /products/luces-luciernaga-solares (page Solaris Luces), depuis le 07/11",
+   "note": "trop jeune (07/11) ; 54 actives",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=solarisluces.myshopify.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-07"
  },
  {
   "domaine": "boislune.com",
