@@ -40,4 +40,7 @@ La robuste structure en métal laqué noir est durable, antirouille et peu entre
 
 Le tabouret de bar s'intègre parfaitement à divers styles d'intérieur tels que le Mid-Century, le Scandinave, le Wabi-Sabi ou l'Industriel. Il est idéal pour une utilisation à la maison à l'îlot de cuisine ou au bar, mais aussi comme chaise dans un restaurant, une salle de réunion au bureau ou comme chaise d'invité dans un café.
 
+## Avis clients (0 lus sur 0, note 0 ; boutique 4.1 sur 19 avis)
+
+
 Photos : 10 en galerie, 10 dans la description (dossier detail/).
