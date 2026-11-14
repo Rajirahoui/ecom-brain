@@ -36,21 +36,21 @@ Provisoire : **369.90 €** le lot de 2 (fournisseur 147.16 € × 2,5, arrondi 
 
 ## Description
 
-**Un tabouret de bar bordeaux et or, réglable en hauteur.** Un dossier enveloppant en simili cuir bordeaux, sur un pied, un repose-pieds et un socle dorés. Le vérin règle la hauteur de 85 à 110 cm au dossier.
+**Ce tabouret de bar bordeaux** associe un simili cuir couleur lie-de-vin et un pied doré sur socle rond. Réglable en hauteur, il habille l'îlot d'une élégance rétro. Vendu par lot de 2.
 
-### Le tabouret de bar bordeaux en simili cuir
+### Un tabouret de bar bordeaux en simili cuir
 
-- Un dossier enveloppant, ouvert sur les côtés, de 49,7 cm de large.
-- Une assise rembourrée de 43 cm de profondeur.
-- Un simili cuir qui s'essuie d'un chiffon humide.
+Le **simili cuir bordeaux**, un ton profond entre le rouge et le lie-de-vin, couvre un dossier enveloppant de 49,7 cm de large et une assise de 43 cm de profondeur. Plus sage qu'une couleur vive, il apporte du caractère sans crier. Il s'essuie d'un coup d'éponge, comme le skaï des comptoirs rétro.
 
-### Un tabouret de bar doré, du pied au socle
+### Un tabouret de bar réglable sur pied doré
 
-La colonne, l'anneau repose-pieds et le socle rond de 45 cm sont dorés : le bordeaux et l'or donnent un air de bar d'hôtel à la cuisine.
+Le pied et le **socle rond de 45 cm** sont en métal doré, avec un anneau repose-pieds doré. Un vérin règle la hauteur totale de 85 à 110 cm, pour un **plan de 85 à 110 cm** selon le réglage : du plan de travail au bar haut.
 
-### Un tabouret de bar réglable en hauteur
+### Un tabouret de bar vintage pour une cuisine blanche
 
-Une manette sous l'assise commande le vérin : il passe d'un plan de travail à un bar. Par lot de 2.
+Dans une **cuisine blanche**, le bordeaux et le doré dessinent un îlot chic, entre bar d'hôtel et esprit vintage. Ils aiment aussi le bois foncé et le marbre. Le doré s'essuie au chiffon doux, sans produit abrasif.
+
+Voyez tous nos tabourets de bar rouges et nos tabourets de bar en cuir. Vous aimerez peut-être aussi le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

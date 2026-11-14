@@ -50,7 +50,7 @@ L'assise est fixe à 72 cm, pour un **plan de 89 à 99 cm** selon le fabricant :
 
 Il a l'**esprit usine** des lofts : brique apparente, acier brut, suspensions en métal noir. Dans une cuisine blanche, il apporte le contraste qui manque. Les quatre tabourets sont à monter soi-même.
 
-Voyez tous nos tabourets de bar industriels et nos tabourets de bar en métal. En version ronde, le tabouret de bar industriel noir et bois vieilli garde le même esprit.
+Voyez tous nos tabourets de bar industriels et nos tabourets de bar en métal. Dans la même sélection, découvrez aussi le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

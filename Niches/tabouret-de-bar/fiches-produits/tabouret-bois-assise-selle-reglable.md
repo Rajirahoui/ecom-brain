@@ -50,7 +50,7 @@ Un **vérin à gaz** de classe 2, selon le fabricant, règle la hauteur d'un ges
 
 Le bois teinte noyer réchauffe une cuisine blanche, le métal noir le relie à un décor rustique ou industriel. Un chiffon doux suffit au bois ; une huile de protection, une fois par an, nourrit le grain.
 
-Voyez tous nos tabourets de bar en bois et nos tabourets de bar bois et métal. Pour un îlot complet, le tabouret de bar industriel sans dossier, vendu par 4, joue la même carte bois et métal.
+Voyez tous nos tabourets de bar en bois et nos tabourets de bar bois et métal. Pour comparer, jetez un œil au {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

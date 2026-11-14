@@ -36,21 +36,21 @@ Provisoire : **319.90 €** le lot de 2 (fournisseur 128.42 € × 2,5, arrondi 
 
 ## Description
 
-**Un tabouret de bar en bois clair et cannage, avec une assise bouclée blanche.** Un dossier ovale en cannage de rotin, une structure en bois clair, une assise en tissu bouclé blanc. Assise à 65 cm, pour un îlot de 90 à 95 cm.
+**Ce tabouret de bar cannage et bouclette** réunit un dossier ovale en cannage, une assise en tissu bouclé blanc et une structure en bois clair. Lumineux et doux, il apporte l'esprit nordique à un îlot de cuisine standard. Vendu par lot de 2.
 
-### Le tabouret de bar à dossier en cannage
+### Un tabouret de bar blanc et bois, au dossier canné
 
-- Un dossier ovale en cannage de rotin, dans un cadre en bois.
-- Une assise en tissu bouclé blanc, douce comme une peluche.
-- Une structure en bois clair.
+Le dossier, large de 40 cm, tend un **cannage de rotin** dans un cadre en bois : il laisse passer la lumière et allège la silhouette. L'assise de 45,5 × 40 cm est garnie d'un **tissu bouclé blanc**, une bouclette douce au toucher, qui apporte de la douceur à côté du bois clair. Le tout reste minimaliste, sans ornement inutile.
 
-### Un tabouret de bar blanc et bois
+### Quelle hauteur de plan pour ce tabouret de bar de 65 cm ?
 
-Le blanc et le bois clair s'accordent avec une cuisine claire, scandinave ou bohème. Une traverse à 19,5 cm du sol sert de repose-pieds.
+L'assise fixe à 65 cm convient à un **plan de 90 à 95 cm**, celui d'un îlot de cuisine standard. Une traverse en bois, à 19,5 cm du sol, sert de repose-pieds. Hauteur totale : 93 cm ; encombrement au sol : 45,5 × 50,5 cm.
 
-### Un tabouret de bar à la bonne hauteur
+### Un tabouret de bar nordique pour une cuisine blanche
 
-Assise à 65 cm, hauteur totale de 93 cm : il convient à un îlot de 90 à 95 cm. Par lot de 2.
+Dans une **cuisine blanche**, il réchauffe la pièce sans l'alourdir, et s'accorde à un plan en chêne naturel ou en hêtre. Frais et naturel, il aime aussi les plantes vertes et le lin. La bouclette se brosse doucement ; une tache se tamponne à l'eau tiède, sans frotter.
+
+Voyez tous nos tabourets de bar blanc et bois et nos tabourets de bar blancs. Dans la même sélection, découvrez aussi le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

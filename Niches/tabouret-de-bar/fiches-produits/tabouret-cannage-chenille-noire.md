@@ -36,21 +36,21 @@ Provisoire : **289.90 €** le lot de 2 (fournisseur 112.97 € × 2,5, arrondi 
 
 ## Description
 
-**Un tabouret de bar au dossier en cannage, l'allure d'un bistrot.** Un dossier en cannage de rotin cerclé de noir, une assise épaisse en chenille noire, une structure fine en métal noir. 96,5 cm de haut, pour un îlot ou un plan de travail de 85 à 90 cm.
+**Ce tabouret de bar cannage noir** associe un dossier en cannage de rotin, un cadre en métal laqué noir et un coussin épais en chenille noire. Graphique et confortable, il convient aux plans de travail bas. Vendu par lot de 2.
 
-### Le tabouret de bar à dossier en cannage
+### Un tabouret de bar en cannage, version noire
 
-- Un panneau de cannage de rotin, tendu dans un cadre noir.
-- Une assise épaisse en chenille noire, douce au toucher.
-- Une structure fine en métal laqué noir.
+Le **cannage de rotin**, un tressage fin en étoile, est tendu dans un cadre noir : la fibre naturelle garde sa légèreté, le noir lui donne une allure plus urbaine. L'assise est un **coussin épais en chenille noire**, un tissu velouté et dense, doux pour les repas qui durent. La structure en métal laqué noir porte 150 kg par tabouret, selon le fabricant.
 
-### Un tabouret de bar noir et rotin
+### Quelle hauteur de plan pour ce tabouret de bar ?
 
-Le noir et le rotin vont avec une cuisine blanche, en bois ou en béton. Les pieds fins le laissent se glisser sous le plan.
+Son assise se situe à environ 60 cm, une hauteur estimée sur photo, car le fabricant ne la donne pas. Elle convient à un **plan de 85 à 90 cm**. Dimensions annoncées : 46,2 × 59,8 × 96,5 cm. Un cadre carré en métal noir sert de repose-pieds.
 
-### Un tabouret de bar solide
+### Un tabouret de bar bohème et chic
 
-Un cadre repose-pieds carré relie les quatre pieds. Le fabricant annonce 150 kg par tabouret. Par lot de 2.
+Le cannage évoque les maisons de vacances et le bord de mer ; en noir, il devient chic et trouve sa place dans une cuisine contemporaine, un esprit **bohème chic**. Gardez le cannage au sec, loin des éclaboussures de l'évier.
+
+Voyez tous nos tabourets de bar en rotin et nos tabourets de bar noirs. Pour comparer, jetez un œil au {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

@@ -36,21 +36,21 @@ Provisoire : **359.90 €** le lot de 2 (fournisseur 145.06 € × 2,5, arrondi 
 
 ## Description
 
-**Un tabouret de bar en velours vert, sur un pied chromé.** Une assise baquet large et surpiquée, un vérin à gaz, un repose-pieds et un pied rond chromés. L'assise se règle de 61 à 82 cm, pour un îlot ou un bar de 90 à 110 cm.
+**Ce tabouret de bar en velours vert** enveloppe le dos d'un dossier cousu de coutures décoratives, sur un pied chromé. Réglable de 61 à 82 cm, il fait entrer la nature dans la cuisine. Vendu par lot de 2.
 
-### Le tabouret de bar en velours vert
+### Un tabouret de bar velours vert, dossier enveloppant
 
-- Un velours vert profond, souligné de coutures décoratives.
-- Une assise baquet de 49 cm de large.
-- Un dossier enveloppant de 24 cm.
+Le **dossier enveloppant**, large de 45 cm et haut de 24 cm, tient les reins et les flancs. Le velours vert, souligné de **coutures décoratives**, prend des reflets profonds sous la lumière. L'assise de 49 × 38 cm garde un toucher doux pour les repas longs.
 
-### Un tabouret de bar réglable au pied chromé
+### Comment régler ce tabouret de bar vert ?
 
-Une manette sous l'assise commande le vérin : de 61 à 82 cm. La colonne, l'anneau repose-pieds et le pied rond sont chromés.
+Un vérin à gaz règle l'assise de 61 à 82 cm, pour un **plan de 90 à 110 cm**. Le **pied rond chromé** et l'anneau repose-pieds chromé renvoient la lumière. Hauteur totale : de 85 à 106 cm ; encombrement : 49 × 51 cm. Le fabricant annonce 115 kg.
 
-### Un tabouret de bar vert pour la cuisine
+### Un tabouret de bar vert, élégant et apaisant
 
-Le vert et le chrome vont avec une cuisine blanche, grise ou en bois. Le fabricant annonce 115 kg par tabouret. Par lot de 2.
+Le vert velours apporte une élégance apaisante, qui aime le bois, le blanc et le laiton. Avec le chromé, il prend un air rétro chic. Une brosse douce, dans le sens du poil, garde son aspect cocooning.
+
+Voyez tous nos tabourets de bar en velours et nos tabourets de bar verts. Vous aimerez peut-être aussi le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

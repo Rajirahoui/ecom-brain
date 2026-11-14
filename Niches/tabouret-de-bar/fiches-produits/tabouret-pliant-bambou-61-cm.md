@@ -36,21 +36,21 @@ Provisoire : **239.90 €** le lot de 2 (fournisseur 94.60 € × 2,5, arrondi �
 
 ## Description
 
-**Un tabouret de bar pliant en bambou, léger et chaleureux.** Une assise ronde de 36 cm sur deux paires de pieds en X, reliées par trois barreaux. Assise à 61 cm, pour un plan de travail de 85 à 90 cm. Il se replie à plat quand on n'en a pas besoin.
+**Ce tabouret de bar pliant en bambou** se plie d'un geste et se range derrière une porte. Léger, livré monté, il ajoute des places autour d'un plan de travail le soir où l'on reçoit. Vendu par lot de 2.
 
-### Le tabouret de bar en bambou naturel
+### Un tabouret de bar pliant en bambou
 
-- Une assise ronde aux bords adoucis, en bambou clair.
-- Des pieds en lames de bambou croisés en X.
-- Trois barreaux ronds qui servent de repose-pieds.
+Ses pieds en X sont faits de **lames de bambou**, une matière dure et légère, selon le fabricant. L'assise ronde de 36 × 33 cm, épaisse de 1,5 cm, reste simple et naturelle. Trois barreaux ronds servent de repose-pieds et renforcent la **stabilité** de l'ensemble.
 
-### Un tabouret de bar pliant, livré monté
+### Quelle hauteur de plan pour ce tabouret de bar de 61 cm ?
 
-Il arrive monté : on le déplie, on s'assoit. Plié, il ne mesure que 70 × 36 cm et se glisse dans un placard.
+L'assise fixe à 61 cm convient à un **plan de 85 à 90 cm** : un plan de travail standard ou un comptoir bas. Au sol, il occupe 30 × 28 cm ; plié, il mesure 70 × 36 cm.
 
-### Un tabouret de bar pour les petites cuisines
+### Un tabouret de bar d'appoint, gain de place
 
-Assise à 61 cm : la hauteur d'un plan de travail de cuisine standard. Il passe aussi du salon à la chambre comme tabouret d'appoint. Par lot de 2.
+Plié, il **se range à plat** dans un placard ou derrière une porte : un vrai gain de place pour un studio ou un balcon. Il sert de siège d'appoint quand on reçoit, jamais de marchepied. Un chiffon humide suffit à l'entretenir.
+
+Voyez tous nos tabourets de bar pliants et nos tabourets de bar en bois. Et pour varier les styles, voyez le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

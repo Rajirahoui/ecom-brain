@@ -50,7 +50,7 @@ Le vérin à gaz règle l'assise de 53 à 73 cm : la bonne plage pour un **plan 
 
 Le noir dessine l'îlot d'un trait net dans une cuisine blanche et se fond dans une cuisine sombre. Son élégance sobre convient aussi à un bar d'appartement ou à un coin bureau. Une brosse douce dans le sens du tissu chasse la poussière, qui se voit davantage sur le noir.
 
-Voyez tous nos tabourets de bar en velours et nos tabourets de bar noirs. En couleur, le tabouret de bar en velours vert pivotant tourne lui aussi à 360°.
+Voyez tous nos tabourets de bar en velours et nos tabourets de bar noirs. Pour comparer, jetez un œil au {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

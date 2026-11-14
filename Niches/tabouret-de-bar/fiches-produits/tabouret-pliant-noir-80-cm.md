@@ -50,7 +50,7 @@ Plié, il **se range à plat** derrière une porte ou dans un placard : un vrai 
 
 La résine noire et l'acier supportent un été au balcon. Un coup d'éponge suffit à le nettoyer ; rentrez-le l'hiver pour garder son noir profond. Ne vous en servez pas comme marchepied : il est fait pour s'asseoir.
 
-Voyez tous nos tabourets de bar pliants et nos tabourets de bar d'extérieur. Pour s'adosser, le tabouret de bar pliant noir avec dossier s'assoit à 60 cm.
+Voyez tous nos tabourets de bar pliants et nos tabourets de bar d'extérieur. Vous aimerez peut-être aussi le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

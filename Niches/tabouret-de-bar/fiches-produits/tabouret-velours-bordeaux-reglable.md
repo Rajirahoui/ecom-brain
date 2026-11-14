@@ -50,7 +50,7 @@ Un vérin à gaz règle l'assise de 59,5 à 81 cm : de quoi servir un **plan de 
 
 Le bordeaux aime le **bois foncé**, le gris anthracite et le laiton. Dans une cuisine blanche, il apporte une note chaude et chic, loin du rouge vif. Une brosse douce, dans le sens du poil, garde le velours net ; un rouleau adhésif vient à bout des poils de chat.
 
-Voyez tous nos tabourets de bar en velours et nos tabourets de bar rouges. Pour un style plus lumineux, le tabouret de bar en velours crème et doré joue l'Art déco.
+Voyez tous nos tabourets de bar en velours et nos tabourets de bar rouges. Dans la même sélection, découvrez aussi le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

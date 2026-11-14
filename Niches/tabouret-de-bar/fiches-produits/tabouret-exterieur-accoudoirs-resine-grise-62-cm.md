@@ -36,21 +36,21 @@ Provisoire : **209.90 €** l'unité (fournisseur 82.07 € × 2,5, arrondi à ,
 
 ## Description
 
-**Un tabouret de bar d'extérieur, avec le confort d'un fauteuil.** Un haut dossier à lattes, de larges accoudoirs et un repose-pieds, en résine HDPE grise qui ne craint ni la pluie ni le soleil. Assise à 62 cm, pour un bar de jardin de 85 à 90 cm.
+**Ce tabouret de bar de jardin à accoudoirs** reprend la silhouette du fauteuil Adirondack : dossier à lattes, accoudoirs larges et plats, assise inclinée. En résine grise aspect bois, il reste dehors tout l'été. Vendu à l'unité.
 
-### Le tabouret de bar d'extérieur à accoudoirs
+### Un tabouret de bar d'extérieur en résine HDPE
 
-- Un haut dossier à lattes, incliné vers l'arrière, dans l'esprit des fauteuils Adirondack.
-- Des accoudoirs larges et plats, où poser un verre.
-- Un repose-pieds à lattes à l'avant.
+Il est taillé dans une **résine HDPE** grise, un plastique épais aspect bois, qui ne craint ni la pluie ni l'eau de la piscine. Son séchage rapide évite les assises humides. Les **accoudoirs larges et plats** servent à poser un verre, et le dossier à lattes de 50 × 71 cm cale le dos.
 
-### Un tabouret de bar en résine pour la terrasse
+### Quelle hauteur de table pour ce tabouret de bar de jardin ?
 
-La résine HDPE a l'aspect du bois sans l'entretien : pas de peinture, pas de lasure, un jet d'eau suffit. Le fabricant annonce 150 kg ; ses 18,5 kg le gardent stable.
+L'assise est inclinée : 62 cm à l'avant, 55 cm à l'arrière. Elle convient à un mange-debout ou une table haute de **85 à 90 cm**. Un repose-pieds à lattes de 55 × 11 cm soutient les jambes. Hauteur totale : 119 cm ; encombrement : 70 × 85 cm.
 
-### Un tabouret de bar à la hauteur du bar de jardin
+### Un tabouret de bar stable sur la terrasse
 
-Assise à 62 cm à l'avant : il convient à un bar ou un comptoir d'extérieur de 85 à 90 cm. Vendu à l'unité.
+Avec ses **18,5 kg**, il reste en place même par vent fort, sur une terrasse ou au jardin. Le fabricant annonce 150 kg. Il se lave au jet d'eau ; rentrez-le l'hiver pour qu'il garde sa teinte.
+
+Voyez tous nos tabourets de bar d'extérieur et nos tabourets de bar avec accoudoirs. Dans la même sélection, découvrez aussi le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

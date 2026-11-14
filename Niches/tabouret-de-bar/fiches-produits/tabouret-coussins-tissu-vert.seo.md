@@ -50,7 +50,7 @@ Le **vert sapin** est un vert profond, proche du vert émeraude et loin du vert 
 
 Un vérin à gaz règle l'assise de 63 à 85 cm, pour un **plan de 90 à 110 cm**. L'arceau, le repose-pieds et le socle rond de 36 cm sont en métal noir. Un passage d'aspirateur sur les coussins, chaque semaine, garde le tissu net.
 
-Voyez tous nos tabourets de bar verts et nos tabourets de bar en tissu. Plus neutre, le tabouret de bar gris chromé à accoudoirs se règle lui aussi.
+Voyez tous nos tabourets de bar verts et nos tabourets de bar en tissu. Vous aimerez peut-être aussi le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

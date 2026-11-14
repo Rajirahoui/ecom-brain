@@ -50,7 +50,7 @@ L'assise de 41 × 44 cm est rembourrée de mousse et gainée de **lin beige** : 
 
 Le lin et le tressage composent un ensemble bohème qui va aussi bien dans une maison de bord de mer que dans une cuisine de campagne. Gardez-le à l'abri des éclaboussures de l'évier : la fibre naturelle aime le sec, et prend une belle patine avec le temps.
 
-Voyez tous nos tabourets de bar en osier et nos tabourets de bar en bois. Pour une silhouette plus légère encore, le tabouret de bar transparent à pieds chromés se fait presque oublier.
+Voyez tous nos tabourets de bar en osier et nos tabourets de bar en bois. Et pour varier les styles, voyez le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

@@ -50,7 +50,7 @@ L'assise fixe à 60 cm convient à un **plan de 85 à 90 cm**, celui d'un plan d
 
 Dans un studio ou une petite cuisine, il reste plié contre un mur ou derrière une porte et ne prend presque pas de place. Le jour où l'on reçoit, il ajoute une place avec dossier, plus confortable qu'un simple tabouret d'appoint. Sa **stabilité** tient au croisillon, bien écarté.
 
-Voyez tous nos tabourets de bar pliants et nos tabourets de bar noirs. Pour une table haute, le tabouret de bar pliant noir à haut dossier monte à 77 cm.
+Voyez tous nos tabourets de bar pliants et nos tabourets de bar noirs. Et pour varier les styles, voyez le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

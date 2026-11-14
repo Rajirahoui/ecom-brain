@@ -36,21 +36,21 @@ Provisoire : **279.90 €** le lot de 2 (fournisseur 109.98 € × 2,5, arrondi 
 
 ## Description
 
-**Un tabouret de bar effet rotin, léger comme un air de vacances.** Une coque tressée en cordage effet rotin, un coussin noir, des pieds en métal noir. Assise à 75 cm, pour un bar ou un îlot de 100 à 105 cm.
+**Ce tabouret de bar tressé effet rotin** pose une coque tressée sur quatre pieds en métal noir, avec un coussin noir. Léger à l'œil, il habille un bar ou une table haute d'un air de vacances. Vendu par lot de 2.
 
-### Le tabouret de bar effet rotin
+### Un tabouret de bar au tressage effet rotin
 
-- Une coque tressée en cordage plastique, couleur rotin naturel.
-- Un dossier tressé de 33 cm.
-- Un coussin noir sur l'assise.
+La coque est un **cordage plastique tressé**, teinte naturelle : le charme du tressage, avec un entretien simple. Le dossier tressé de 33 cm tient le bas du dos, et le **coussin noir** rend l'assise confortable. Sans accoudoirs, il se glisse plus près de son voisin le long du bar.
 
-### Un tabouret de bar haut de 75 cm
+### Quelle hauteur de bar pour ce tabouret de bar tressé ?
 
-Assise à 75 cm, hauteur totale de 102 cm : il convient à un plan de 100 à 105 cm. Le cadre repose-pieds est à 26 cm du sol.
+L'assise fixe à 75 cm convient à un bar ou à une table haute de **100 à 105 cm**. Un cadre en métal noir, à 26 cm du sol, sert de repose-pieds. Hauteur totale : 102 cm ; encombrement : 47 × 52 cm.
 
-### Un tabouret de bar facile à vivre
+### Un tabouret de bar naturel et léger
 
-Le cordage s'essuie d'un chiffon humide, sans l'entretien du vrai rotin. Par lot de 2.
+Sa **légèreté** visuelle convient aux petites pièces, et sa structure métal noire le rend graphique. Il s'accorde au lin, au bois clair, aux plantes, dans un esprit bohème. Un coup d'éponge suffit sur le tressage synthétique.
+
+Voyez tous nos tabourets de bar en rotin et nos tabourets de bar en osier. Et pour varier les styles, voyez le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

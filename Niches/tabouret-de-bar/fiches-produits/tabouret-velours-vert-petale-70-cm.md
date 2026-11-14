@@ -36,21 +36,21 @@ Provisoire : **279.90 €** le lot de 2 (fournisseur 109.90 € × 2,5, arrondi 
 
 ## Description
 
-**Un tabouret de bar en velours vert, avec un dossier en pétales.** Une assise ronde de 9,5 cm de mousse, un dossier surpiqué en forme de fleur, quatre pieds en acier noir. Assise à 70,5 cm, pour un îlot ou un comptoir de 95 à 100 cm.
+**Ce tabouret de bar original en velours vert** déploie un dossier en pétales surpiqués autour d'une assise ronde. Une pièce de caractère, qui fait fleurir l'îlot. Vendu par lot de 2.
 
-### Le tabouret de bar en velours vert à dossier pétale
+### Un tabouret de bar au dossier en pétales
 
-- Un dossier découpé en pétales, surpiqué, qui enveloppe le haut du dos.
-- Un velours vert foncé, doux au toucher.
-- Une assise ronde de 9,5 cm de mousse haute densité.
+Le dossier, large de 52 cm, est formé de **pétales surpiqués** en velours vert foncé. Le velours leur donne des reflets qui changent avec la lumière, du vert bouteille à l'émeraude. L'assise ronde de 45 × 46 cm repose sur une **mousse haute densité** de 9,5 cm : un vrai confort cocooning.
 
-### Un tabouret de bar à la bonne hauteur
+### Quelle hauteur de plan pour ce tabouret de bar de 70,5 cm ?
 
-Assise à 70,5 cm, hauteur totale de 97 cm : il convient à un plan de 95 à 100 cm. Le cadre repose-pieds, à 24 cm du sol, fait le tour des quatre pieds.
+L'assise fixe à 70,5 cm convient à un **plan de 95 à 100 cm**, un îlot un peu haut. Un cadre en acier, à 24 cm du sol, sert de repose-pieds. Les pieds en acier noir ont des patins réglables. Hauteur totale : 97 cm ; le fabricant annonce 120 kg.
 
-### Un tabouret de bar stable
+### Un tabouret de bar design, au toucher doux
 
-Quatre pieds en acier noir aux patins réglables : il ne boite pas sur un sol inégal. Le fabricant annonce 120 kg par tabouret. Par lot de 2.
+Ses formes arrondies et son velours au toucher doux en font un tabouret design, plus objet que simple siège. Il brille dans une cuisine blanche ou sous une suspension en laiton. Une brosse douce suit les coutures des pétales.
+
+Voyez tous nos tabourets de bar en velours et nos tabourets de bar verts. Pour comparer, jetez un œil au {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

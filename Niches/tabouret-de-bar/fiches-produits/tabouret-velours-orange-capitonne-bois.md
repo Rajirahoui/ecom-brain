@@ -36,21 +36,21 @@ Provisoire : **229.90 €** le lot de 2 (fournisseur 89.61 € × 2,5, arrondi �
 
 ## Description
 
-**Un tabouret de bar en velours orange, capitonné comme un fauteuil.** Un haut dossier capitonné à boutons, bordé de clous décoratifs, un anneau au dos, quatre pieds en bois massif noir. 103 cm de haut, pour un îlot ou un comptoir de 90 à 95 cm.
+**Ce tabouret de bar orange en velours capitonné** a l'allure d'un fauteuil des années 70 : dossier haut, clous décoratifs argentés, anneau au dos, pieds en bois massif noir. Une pièce qui donne du caractère à l'îlot. Vendu par lot de 2.
 
-### Le tabouret de bar capitonné en velours orange
+### Un tabouret de bar en velours capitonné à clous
 
-- Un haut dossier capitonné à boutons.
-- Des clous décoratifs argentés autour de l'assise et du dossier.
-- Un anneau décoratif au dos.
+Le velours orange est **capitonné** sur un dossier haut, ponctué de **clous décoratifs argentés** et d'un anneau décoratif au dos. Le velours donne à l'orange des reflets profonds, presque cuivrés. Son toucher doux et son dossier haut en font un siège cocooning.
 
-### Un tabouret de bar aux pieds en bois
+### Quelle hauteur de plan pour ce tabouret de bar orange ?
 
-Quatre pieds en bois massif noir, reliés par des traverses qui servent de repose-pieds. Des patins réglables rattrapent un sol inégal.
+Son assise se situe à environ 66 cm, une hauteur estimée sur photo, car le fabricant ne la donne pas. Elle convient à un **plan de 90 à 95 cm**. Hauteur totale : 103 cm ; encombrement : 60 × 50 cm. Le fabricant annonce 136 kg.
 
-### Un tabouret de bar qui donne le ton
+### Un tabouret de bar sur pieds en bois massif
 
-L'orange réveille une cuisine blanche, grise ou noire. Le fabricant annonce 136 kg par tabouret. Par lot de 2.
+Les **pieds en bois massif noir**, reliés par des traverses qui servent de repose-pieds, reposent sur des patins réglables. L'orange aime le bleu canard, le bois et le blanc ; c'est la touche de couleur qui fait d'une cuisine sobre une cuisine qui a du style.
+
+Voyez tous nos tabourets de bar en velours et nos tabourets de bar avec dossier. Et pour varier les styles, voyez le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

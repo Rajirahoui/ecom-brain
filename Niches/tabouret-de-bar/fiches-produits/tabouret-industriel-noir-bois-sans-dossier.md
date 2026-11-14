@@ -50,7 +50,7 @@ Son assise fixe à 71 cm convient à un **plan de 95 à 100 cm** : un bar de cui
 
 Briques, acier brut, verrière : il prolonge l'esprit usine d'un loft, mais trouve aussi sa place dans une cuisine blanche, où le métal noir dessine l'îlot. Les deux tabourets sont à monter soi-même.
 
-Voyez tous nos tabourets de bar industriels et nos tabourets de bar en métal. Pour gagner de la place, le tabouret de bar empilable en métal noir s'empile par quatre.
+Voyez tous nos tabourets de bar industriels et nos tabourets de bar en métal. Pour comparer, jetez un œil au {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

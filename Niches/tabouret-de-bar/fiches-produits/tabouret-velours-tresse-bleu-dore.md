@@ -36,21 +36,21 @@ Provisoire : **319.90 €** le lot de 2 (fournisseur 125.20 € × 2,5, arrondi 
 
 ## Description
 
-**Un tabouret de bar en velours bleu, avec un dossier tressé et un pied doré.** La manette sous l'assise règle la hauteur de 56 à 77 cm : il va d'un plan de travail de 85 cm à un bar de 105 cm.
+**Ce tabouret de bar doré en velours bleu tressé** croise des bandes de velours sur un cadre doré, au-dessus d'un pied doré. Réglable par manette de 56 à 77 cm, c'est la pièce la plus habillée de l'îlot. Vendu par lot de 2.
 
-### Le dossier tressé du tabouret de bar en velours bleu
+### Un tabouret de bar au dossier tressé en velours bleu
 
-- Des bandes de velours bleu tressées entre deux montants dorés.
-- Une assise ronde et rembourrée de 40 cm, cerclée de métal doré.
-- Un dossier de 25 cm qui tient le bas du dos.
+Le dossier de 25 cm est un tressage de **bandes de velours bleu**, monté sur un **cadre doré**. Le bleu, un ton profond, prend des reflets presque nuit à contre-jour. L'assise ronde de 40 cm garde le toucher doux du velours.
 
-### Un tabouret de bar doré, du cerclage au socle
+### Un tabouret de bar sur piètement doré, réglable
 
-Le pied, le cerclage de l'assise, le repose-pieds et le socle rond de 39 cm sont en métal doré : le bleu et l'or donnent un air de bar d'hôtel à la cuisine.
+Le pied et le socle rond de 39 cm sont en métal doré, avec un anneau repose-pieds doré : un **piètement doré** d'esprit Art déco. Une manette règle l'assise de 56 à 77 cm, pour un **plan de 85 à 105 cm**. Hauteur totale : de 81 à 102 cm. Les tabourets sont à assembler.
 
-### Un tabouret de bar réglable en hauteur
+### Un tabouret de bar bleu et doré, l'élégance d'un bar d'hôtel
 
-Une manette sous l'assise commande le vérin : de 56 à 77 cm, chacun sa hauteur. Par lot de 2.
+Le bleu profond et le doré forment l'un des duos les plus élégants de la décoration. Dans une cuisine blanche, ils dessinent un îlot de bar d'hôtel. Une brosse douce garde le velours net ; le doré s'essuie au chiffon sec.
+
+Voyez tous nos tabourets de bar en velours et nos tabourets de bar bleus. Dans la même sélection, découvrez aussi le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

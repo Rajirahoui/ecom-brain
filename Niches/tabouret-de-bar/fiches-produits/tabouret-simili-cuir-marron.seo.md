@@ -50,7 +50,7 @@ L'assise fixe à 66,5 cm convient à un **plan de 90 à 95 cm**, celui d'un îlo
 
 Il apporte un esprit bistrot ou vintage, avec du bois teinte noyer et une suspension en laiton. Un café renversé s'essuie d'un coup d'éponge, sans laisser de trace. Le simili ne se patine pas comme un cuir véritable, mais il garde sa couleur.
 
-Voyez tous nos tabourets de bar marron et nos tabourets de bar de 65 cm. Plus nordique, le tabouret de bar en bois avec dossier blanc s'assoit à la même hauteur.
+Voyez tous nos tabourets de bar marron et nos tabourets de bar de 65 cm. Et pour varier les styles, voyez le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

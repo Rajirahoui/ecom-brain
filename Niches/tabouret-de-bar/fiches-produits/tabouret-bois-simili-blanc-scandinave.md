@@ -50,7 +50,7 @@ L'assise fixe à 65 cm convient à un **plan de 90 à 95 cm**, celui d'un îlot 
 
 Il apporte une ambiance hygge à une cuisine blanche, et s'accorde à un plan en hêtre ou en frêne. Le simili blanc s'essuie à l'eau savonneuse ; essuyez vite la teinture d'un jean neuf, qui marque les assises claires.
 
-Voyez tous nos tabourets de bar scandinaves et nos tabourets de bar en bois. En version coque, le tabouret de bar scandinave blanc sur pieds en hêtre monte à 69 cm.
+Voyez tous nos tabourets de bar scandinaves et nos tabourets de bar en bois. Vous aimerez peut-être aussi le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

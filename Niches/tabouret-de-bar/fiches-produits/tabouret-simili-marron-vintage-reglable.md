@@ -36,21 +36,21 @@ Provisoire : **279.90 €** le lot de 2 (fournisseur 108.96 € × 2,5, arrondi 
 
 ## Description
 
-**Un tabouret de bar vintage, en simili cuir marron vieilli.** Un dossier surpiqué de coutures verticales, une assise rembourrée, un pied rond noir. L'assise se règle de 62 à 83 cm, pour un îlot ou un bar de 90 à 110 cm.
+**Ce tabouret de bar vintage marron vieilli** a l'air d'avoir déjà vécu mille apéros. Son simili cuir patiné, ses coutures verticales et son pied noir lui donnent l'allure d'un siège de bistrot, réglable de 62 à 83 cm. Vendu par lot de 2.
 
-### Le tabouret de bar vintage en simili cuir marron
+### Un tabouret de bar vintage, aspect cuir vieilli
 
-- Un simili cuir marron à l'aspect vieilli, comme un vieux fauteuil club.
-- Un dossier rembourré, surpiqué de coutures verticales.
-- Une assise épaisse.
+Le revêtement est un **simili cuir marron à l'aspect vieilli** : il imite un cuir patiné, comme ceux qu'on trouve en brocante, sans en avoir l'usure réelle. Le dossier est **surpiqué de coutures verticales**, un détail rétro qui rappelle les banquettes de bistrot. Les petites marques du quotidien s'y fondent.
 
-### Un tabouret de bar réglable en hauteur
+### Comment régler ce tabouret de bar vintage ?
 
-Une manette sous l'assise commande le vérin : de 62 à 83 cm, il passe d'un îlot à un bar. L'anneau repose-pieds suit la hauteur.
+Un vérin à gaz règle l'assise de 62 à 83 cm, pour un **plan de 90 à 110 cm**. Le pied rond de 44,5 cm en métal noir assure l'appui, et l'anneau repose-pieds suit l'assise, de 22 à 43 cm du sol. Le fabricant annonce 136 kg. Hauteur totale : de 93 à 114 cm.
 
-### Un tabouret de bar solide
+### Un tabouret de bar esprit bistrot ou atelier
 
-Un pied rond noir de 44,5 cm. Le fabricant annonce 136 kg par tabouret. Par lot de 2.
+Il s'accorde à un décor d'atelier, à des carreaux de ciment, à une suspension en laiton. Dans une cuisine moderne, il apporte la touche **rétro** qui donne une âme à la pièce. Une éponge et de l'eau savonneuse suffisent à l'entretien.
+
+Voyez tous nos tabourets de bar vintage et nos tabourets de bar marron. Et pour varier les styles, voyez le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

@@ -36,21 +36,21 @@ Provisoire : **499.90 €** l'unité (fournisseur 206.33 € × 2,5, arrondi à 
 
 ## Description
 
-**Un tabouret de bar bleu canard, avec le confort d'un petit fauteuil.** Une assise capitonnée en tissu tissé bleu canard, des accoudoirs, un vérin à gaz et un pied carré noir. L'assise se règle de 58 à 83 cm, pour un plan de 85 à 110 cm.
+**Ce tabouret de bar bleu canard à accoudoirs** enveloppe le dos et les bras d'un tissu capitonné, sur un pied carré noir. Réglable de 58 à 83 cm, il fait d'une place d'îlot un vrai fauteuil. Vendu à l'unité.
 
-### Le tabouret de bar bleu canard à accoudoirs
+### Un tabouret de bar bleu canard capitonné
 
-- Un tissu tissé bleu canard, capitonné en carrés.
-- Un dossier enveloppant de 30 cm et des accoudoirs.
-- Une assise de 40 × 36 cm.
+Le tissu tissé **bleu canard**, un turquoise profond entre le bleu pétrole et le vert-bleu, est **capitonné** pour tenir la forme. Le dossier enveloppant de 30 cm se prolonge en accoudoirs. L'assise mesure 40 × 36 cm, pour un encombrement de 64 × 45 cm.
 
-### Un tabouret de bar réglable en hauteur
+### Comment régler ce tabouret de bar à accoudoirs ?
 
-Une manette sous l'assise commande le vérin : de 58 à 83 cm, il passe d'un plan de travail à un bar. L'anneau repose-pieds suit la hauteur.
+Un vérin à gaz règle l'assise de 58 à 83 cm, pour un **plan de 85 à 110 cm**. Le **pied carré** en métal noir et l'anneau repose-pieds noir lui donnent une allure plus architecturée qu'un pied rond. Avec ses 21 kg, il reste stable ; le fabricant annonce 150 kg.
 
-### Un tabouret de bar stable
+### Avec quoi marier un tabouret de bar bleu canard ?
 
-Un pied carré en métal noir et 21 kg : il ne bouge pas. Le fabricant annonce 150 kg. Vendu à l'unité.
+Le bleu canard aime le jaune moutarde, le laiton et le bois foncé, pour une ambiance cosy presque Art déco. Dans une cuisine blanche, il crée un contraste chaleureux. Un coup d'aspirateur chaque semaine garde le tissu net.
+
+Voyez tous nos tabourets de bar bleu canard et nos tabourets de bar bleus. Vous aimerez peut-être aussi le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

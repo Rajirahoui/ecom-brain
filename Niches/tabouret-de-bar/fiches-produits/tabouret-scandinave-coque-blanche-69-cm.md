@@ -50,7 +50,7 @@ L'assise fixe à 69 cm convient à un **plan de 95 à 100 cm**. Un **anneau chro
 
 Le blanc renvoie la lumière, le bois clair la réchauffe : c'est tout le minimalisme scandinave, celui des longs hivers du Nord. Il va avec une cuisine blanche, des tons pastel ou un plan en bois. La coque s'essuie d'un geste.
 
-Voyez tous nos tabourets de bar scandinaves et nos tabourets de bar blancs. Pour la terrasse, le tabouret de bar extérieur en résine tressée et acacia reste dehors.
+Voyez tous nos tabourets de bar scandinaves et nos tabourets de bar blancs. Vous aimerez peut-être aussi le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

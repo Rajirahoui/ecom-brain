@@ -30,7 +30,11 @@ updated: 2026-11-13
   - les 19 collections filles de « Chaises de bar » qui ne liaient pas encore leur mère `chaise-de-bar` la lient maintenant ;
   - la mère descend vers 5 filles : bois, réglable, cuisine, rotin et pliante.
   - Les boucles fermées par colonne restent en place. Les colonnes de tabourets ont l'accueil pour mère, et elles y remontent par le logo et le méga-menu.
-- **À refaire quand les 23 fiches restantes seront créées** : écrire leurs descriptions, puis relancer `tb_descriptions_seo.py` sur toutes les fiches. La boucle de maillage change quand des produits s'ajoutent.
+- **Suite (même après-midi)** :
+  - **Correctif de sécurité** dans `tb_produits.py` : un produit déjà créé garde son statut. Avant, relancer le script remettait les produits actifs en DRAFT.
+  - **Lien vers le produit suivant automatique** : la description contient le repère `{{PRODUIT_SUIVANT}}`. À l'envoi, `tb_descriptions_seo.py` comme `tb_produits.py` le remplacent par un lien vers le prochain produit **existant** de la boucle, avec son titre pour ancre. Une fiche pas encore créée est sautée.
+  - **Les 23 fiches en attente ont déjà leur description SEO.** Le contrôle `tb_descriptions_seo.py --toutes` passe : 59 fiches sur 59, 0 erreur.
+- **Quand une fiche est créée** : lancer `tb_produits.py <slug>` (création avec la description), puis `tb_descriptions_seo.py --push`. Ce second envoi relie le produit précédent au nouveau. Ajouter `--activer <slug>` pour passer la fiche en ligne.
 
 ## [2026-11-14] — Tabouret de bar : titres SEO des 59 fiches produits (après-midi, PC Windows)
 

@@ -50,7 +50,7 @@ Un **vérin à gaz** règle l'assise de 61,5 à 83,5 cm, pour un **plan de 90 à
 
 Le noir dessine l'îlot avec contraste dans une cuisine blanche, se marie au bois clair et au laiton dans une cuisine contemporaine. C'est un choix intemporel, qui supporte qu'on change la déco autour. Une éponge et de l'eau savonneuse suffisent à l'entretien.
 
-Voyez tous nos tabourets de bar noirs et nos tabourets de bar réglables. En couleur vive, le tabouret de bar rouge matelassé réglable a le même confort.
+Voyez tous nos tabourets de bar noirs et nos tabourets de bar réglables. Pour comparer, jetez un œil au {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

@@ -36,21 +36,21 @@ Provisoire : **319.90 €** le lot de 2 (fournisseur 124.98 € × 2,5, arrondi 
 
 ## Description
 
-**Un tabouret de bar effet rotin, avec des accoudoirs comme un petit fauteuil.** Une coque tressée en cordage effet rotin, des accoudoirs, un coussin noir et des pieds en métal noir. Assise à 75 cm, pour un bar ou un îlot de 100 à 105 cm.
+**Ce tabouret de bar effet rotin avec accoudoirs** enveloppe le corps d'une coque tressée, posée sur des pieds en métal noir. Un coussin noir adoucit l'assise, à 75 cm du sol. Vendu par lot de 2.
 
-### Le tabouret de bar effet rotin à accoudoirs
+### Un tabouret de bar effet rotin, coque à accoudoirs
 
-- Une coque tressée couleur rotin naturel, qui forme dossier et accoudoirs.
-- Un dossier tressé de 35 cm.
-- Un coussin noir sur l'assise.
+La coque est un **cordage plastique tressé** effet rotin, teinte naturelle : l'allure du tressage traditionnel, sans craindre une éclaboussure. Les **accoudoirs** prolongent le dossier tressé de 35 cm, comme un petit fauteuil. Un **coussin noir** rend l'assise confortable pour les soirées au bar.
 
-### Un tabouret de bar haut de 75 cm
+### Quelle hauteur de bar pour ce tabouret de bar de 75 cm ?
 
-Assise à 75 cm, hauteur totale de 107 cm : il convient à un plan de 100 à 105 cm. Le cadre repose-pieds est à 26 cm du sol.
+L'assise fixe à 75 cm convient à un bar ou à une table haute de **100 à 105 cm**. Un cadre en métal noir, à 26 cm du sol, sert de repose-pieds. Hauteur totale : 107 cm ; encombrement : 48 × 52 cm.
 
-### Un tabouret de bar facile à vivre
+### Un tabouret de bar bohème, esprit vacances
 
-Le cordage s'essuie d'un chiffon humide, sans l'entretien du vrai rotin. Par lot de 2.
+Le tressage et le noir composent un style bohème qui rappelle le bord de mer et les vacances. Sur une structure métal noire, il va aussi dans une cuisine contemporaine. Un passage d'aspirateur, embout brosse, retire la poussière du tressage.
+
+Voyez tous nos tabourets de bar en rotin et nos tabourets de bar en osier. Vous aimerez peut-être aussi le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

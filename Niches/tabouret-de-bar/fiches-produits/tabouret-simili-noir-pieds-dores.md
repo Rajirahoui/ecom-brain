@@ -36,21 +36,21 @@ Provisoire : **239.90 €** le lot de 2 (fournisseur 93.96 € × 2,5, arrondi �
 
 ## Description
 
-**Un tabouret de bar noir et doré, pour une cuisine qui a du caractère.** Une coque en simili cuir noir au dossier surpiqué, posée sur quatre pieds fuselés en métal doré. 100 cm de haut, pour un îlot ou un comptoir de 90 à 95 cm.
+**Ce tabouret de bar simili cuir noir** pose un dossier surpiqué sur des pieds fuselés en métal doré brillant. Noir et doré : le contraste le plus élégant pour un îlot. Vendu par lot de 2.
 
-### Le tabouret de bar en simili cuir noir
+### Un tabouret de bar noir sur pieds dorés
 
-- Un dossier rembourré, surpiqué de coutures verticales.
-- Une assise épaisse, bordée d'un passepoil.
-- Un simili cuir qui s'essuie d'un chiffon humide.
+Le **simili cuir noir** couvre une assise et un dossier rembourrés, surpiqués pour le relief. Les **pieds fuselés dorés** et le cadre repose-pieds doré, sur les quatre côtés, rappellent le laiton des bars d'hôtel. Des patins antidérapants protègent le sol. Le rembourrage, généreux, garde sa forme repas après repas, pour un dîner entier sans inconfort.
 
-### Un tabouret de bar aux pieds dorés
+### Quelle hauteur de plan pour ce tabouret de bar noir ?
 
-Quatre pieds fuselés en métal doré brillant, reliés par un cadre repose-pieds doré sur les quatre côtés. Des patins antidérapants protègent le sol.
+Son assise se situe à environ 65 cm, une hauteur estimée sur photo, car le fabricant ne la donne pas. Elle convient à un **plan de 90 à 95 cm**. Hauteur totale : 100 cm ; largeur 42 cm, profondeur 45 cm.
 
-### Un tabouret de bar noir et or pour la cuisine
+### Un tabouret de bar noir, intemporel et graphique
 
-Le noir ancre la pièce, le doré l'éclaire : il va avec une cuisine blanche, en marbre ou en bois. Par lot de 2.
+Dans une **cuisine blanche**, il dessine l'îlot avec contraste ; dans une cuisine contemporaine sombre, le doré fait briller l'ensemble. C'est un choix intemporel. Le simili s'essuie d'un coup d'éponge, le doré au chiffon doux.
+
+Voyez tous nos tabourets de bar noirs et nos tabourets de bar en cuir. Dans la même sélection, découvrez aussi le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

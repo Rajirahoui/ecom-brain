@@ -36,21 +36,21 @@ Provisoire : **319.90 €** le lot de 2 (fournisseur 128.05 € × 2,5, arrondi 
 
 ## Description
 
-**Un tabouret de bar en velours caramel, réglable en hauteur.** Un dossier légèrement incurvé et surpiqué, une assise rembourrée, un pied rond noir. L'assise se règle de 63 à 85 cm, pour un îlot ou un bar de 90 à 110 cm.
+**Ce tabouret de bar en velours caramel** réchauffe l'îlot d'une couleur entre le miel et le cognac. Son dossier surpiqué de coutures verticales et son pied noir lui donnent une allure chic, réglable de 63 à 85 cm. Vendu par lot de 2.
 
-### Le tabouret de bar en velours caramel
+### Un tabouret de bar velours caramel, chaud et doux
 
-- Un velours caramel, chaud et doux au toucher.
-- Un dossier incurvé, surpiqué de coutures verticales.
-- Une assise rembourrée.
+Le **velours caramel** prend des reflets dorés à la lumière : plus clair de biais, plus profond de face. Son toucher doux en fait un siège cocooning, qui adoucit une cuisine en béton ou en métal. Le dossier légèrement incurvé est **surpiqué de coutures verticales**, un détail qui rythme la silhouette.
 
-### Un tabouret de bar réglable en hauteur
+### Comment régler ce tabouret de bar caramel ?
 
-Une manette sous l'assise commande le vérin : de 63 à 85 cm, il passe d'un îlot à un bar. L'anneau repose-pieds suit la hauteur.
+Un **vérin à gaz** règle l'assise de 63 à 85 cm, pour un **plan de 90 à 110 cm**. Le pied rond en métal noir et l'anneau repose-pieds noir mettent la couleur en valeur. Hauteur totale : de 87 à 109 cm ; encombrement : 47 × 46 cm.
 
-### Un tabouret de bar chaleureux
+### Avec quoi associer un tabouret de bar caramel ?
 
-Le caramel réchauffe une cuisine blanche, noire ou en bois. Par lot de 2.
+Le caramel aime le bois, le blanc cassé, le vert olive et le noir. Il apporte une élégance chaleureuse sans couleur criarde. Une brosse douce, chaque semaine, relève le poil et retire la poussière.
+
+Voyez tous nos tabourets de bar en velours et nos tabourets de bar marron. Vous aimerez peut-être aussi le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

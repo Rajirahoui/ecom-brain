@@ -36,21 +36,21 @@ Provisoire : **489.90 €** le lot de 2 (fournisseur 194.48 € × 2,5, arrondi 
 
 ## Description
 
-**Un tabouret de bar transparent sur pieds dorés.** Une coque en PET transparent avec dossier, posée sur quatre pieds en métal doré reliés par un repose-pieds doré. Assise à 66 cm, pour un îlot ou un plan snack de 90 à 96 cm.
+**Ce tabouret de bar transparent à pieds dorés** marie une coque qui se fait oublier et un piètement qui brille. Léger à l'œil et chic, il éclaire un îlot de cuisine standard. Vendu par lot de 2.
 
-### Le tabouret de bar transparent aux pieds dorés
+### Un tabouret de bar transparent, la lumière en plus
 
-- Une coque transparente qui laisse passer la lumière.
-- Une assise de 45 × 39 cm et un dossier qui tient le bas du dos.
-- Quatre pieds dorés et un repose-pieds à 21,5 cm du sol.
+La coque en **plastique PET transparent**, avec dossier, laisse passer la lumière : c'est l'effet invisible, idéal dans une petite cuisine. Le PET est plus souple que le plexiglas ; nous l'indiquons tel quel. L'assise mesure 45 × 39 cm, assez large pour un repas.
 
-### Un tabouret de bar à la bonne hauteur
+### Un tabouret de bar sur pieds dorés
 
-Assise à 66 cm, hauteur totale de 102 cm : il convient à un plan de 90 à 96 cm.
+Les **pieds en métal doré** et le repose-pieds assorti, à 21,5 cm du sol, réchauffent la transparence. L'assise fixe à 66 cm convient à un **plan de 90 à 96 cm**. Hauteur totale : 102 cm ; encombrement au sol : 59 × 41,5 cm.
 
-### Un tabouret de bar facile à vivre
+### Un tabouret de bar transparent dans une cuisine sombre
 
-Le plastique s'essuie d'un chiffon humide : café, vin ou sauce ne marquent pas. Par lot de 2.
+Devant une cuisine noire ou vert foncé, le doré fait briller l'îlot et la coque garde la luminosité. Devant une crédence colorée, la transparence laisse le décor parler. Un chiffon microfibre et de l'eau savonneuse retirent les traces de doigts sans rayures.
+
+Voyez tous nos tabourets de bar transparents et nos tabourets de bar en plastique. Dans la même sélection, découvrez aussi le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

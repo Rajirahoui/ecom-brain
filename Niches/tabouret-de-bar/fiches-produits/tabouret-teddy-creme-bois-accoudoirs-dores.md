@@ -36,21 +36,21 @@ Provisoire : **329.90 €** le lot de 2 (fournisseur 131.87 € × 2,5, arrondi 
 
 ## Description
 
-**Un tabouret de bar scandinave, en tissu bouclé crème, bois et métal doré.** Une assise et un dossier en bouclé crème, un cerclage doré qui forme les accoudoirs, quatre pieds en bois massif. Assise à 67,5 cm, pour un îlot de 92 à 97 cm.
+**Ce tabouret de bar bouclette crème** marie un tissu teddy tout doux, des accoudoirs en métal doré cintré et des pieds en bois massif foncé. Un petit fauteuil nordique, à hauteur d'îlot. Vendu par lot de 2.
 
-### Le tabouret de bar scandinave en bouclé crème
+### Un tabouret de bar en bouclette, doux comme un plaid
 
-- Un tissu bouclé crème, doux comme une peluche.
-- Un dossier enveloppant, cerclé de métal doré.
-- Des accoudoirs dorés cintrés autour du dos.
+Le revêtement est un **tissu bouclé teddy** crème, à petites boucles laineuses : le plus doux de tous, idéal pour une ambiance hygge. Le dossier et les accoudoirs forment un **cadre en métal doré cintré**, aux lignes simples. L'assise mesure 42 cm de large, 54,7 cm accoudoirs compris.
 
-### Un tabouret de bar blanc et bois
+### Quelle hauteur de plan pour ce tabouret de bar de 67,5 cm ?
 
-Quatre pieds en bois massif foncé, reliés par un repose-pieds doré à 25,5 cm du sol : le crème, le bois et l'or s'accordent avec une cuisine claire.
+L'assise fixe à 67,5 cm convient à un **plan de 92 à 97 cm**. Un repose-pieds doré, à 25,5 cm du sol, relie les pieds. Hauteur totale : 88 cm ; encombrement au sol : 48 × 44 cm.
 
-### Un tabouret de bar à la bonne hauteur
+### Un tabouret de bar scandinave chic
 
-Assise à 67,5 cm, hauteur totale de 88 cm : il convient à un îlot de 92 à 97 cm. Par lot de 2.
+Le crème apporte la lumière, le **bois massif foncé** la profondeur, le doré la touche chic : le minimalisme nordique, en plus habillé. La bouclette craint les griffes et les bijoux qui accrochent : une boucle tirée se recoupe au ras avec de petits ciseaux.
+
+Voyez tous nos tabourets de bar scandinaves et nos tabourets de bar blanc et bois. Pour comparer, jetez un œil au {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

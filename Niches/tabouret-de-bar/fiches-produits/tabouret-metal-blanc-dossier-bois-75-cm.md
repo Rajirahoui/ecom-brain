@@ -36,21 +36,21 @@ Provisoire : **149.90 €** le lot de 2 (fournisseur 57.55 € × 2,5, arrondi �
 
 ## Description
 
-**Un tabouret de bar blanc et bois, simple et lumineux.** Un cadre en acier blanc, un dossier bas en bois clair, une assise ronde rembourrée. Assise à 75,5 cm, pour un bar ou un îlot de 100 à 105 cm.
+**Ce tabouret de bar blanc avec dossier bois** associe une structure en acier blanc, une assise ronde rembourrée et un dossier bas en bois clair. Lumineux et frais, il convient aux bars et aux tables hautes. Vendu par lot de 2.
 
-### Le tabouret de bar blanc et bois
+### Un tabouret de bar blanc et bois, net et lumineux
 
-- Un cadre en acier blanc, renforcé en X sous l'assise.
-- Un dossier bas en bois clair, qui tient les reins.
-- Une assise ronde rembourrée.
+La structure en **acier blanc** est renforcée par un X sous l'assise. Le **dossier bas en bois clair** cale le bas du dos sans masquer l'îlot, et l'assise ronde, rembourrée et blanche, garde le confort. Le blanc et le bois clair composent un ensemble lumineux, dans l'esprit scandinave.
 
-### Un tabouret de bar haut de 75,5 cm
+### Quelle hauteur de bar pour ce tabouret de bar de 75,5 cm ?
 
-Assise à 75,5 cm, hauteur totale de 99,5 cm : il convient à un plan de 100 à 105 cm et se glisse dessous. L'anneau repose-pieds est à 29 cm du sol.
+L'assise fixe à 75,5 cm convient à un bar ou à une table haute de **100 à 105 cm**. Un anneau en acier blanc, à 29 cm du sol, sert de repose-pieds. Hauteur totale : 99,5 cm ; encombrement : 41,5 × 36,5 cm. Le fabricant annonce 110 kg par tabouret.
 
-### Un tabouret de bar solide
+### Un tabouret de bar nordique et minimaliste
 
-Le fabricant annonce 110 kg par tabouret. Des patins antidérapants protègent le sol. Par lot de 2.
+Dans une **cuisine blanche**, il se fond dans le décor ; face à un plan en chêne naturel, il fait écho au bois. Des patins antidérapants protègent le sol. L'acier s'essuie d'un coup d'éponge.
+
+Voyez tous nos tabourets de bar blanc et bois et nos tabourets de bar blancs. Vous aimerez peut-être aussi le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

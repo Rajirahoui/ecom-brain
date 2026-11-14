@@ -50,7 +50,7 @@ L'assise fixe à 65 cm convient à un **plan de 90 à 95 cm**, celui d'un îlot 
 
 Il va dans une cuisine blanche, qu'il souligne d'un trait noir, comme devant une crédence colorée, qu'il laisse voir. Un chiffon microfibre et de l'eau savonneuse retirent les traces de doigts sans rayures.
 
-Voyez tous nos tabourets de bar transparents et nos tabourets de bar en plastique. En version opaque, le tabouret de bar design noir à dossier ajouré s'assoit à la même hauteur.
+Voyez tous nos tabourets de bar transparents et nos tabourets de bar en plastique. Pour comparer, jetez un œil au {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

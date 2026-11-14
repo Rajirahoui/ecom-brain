@@ -36,21 +36,21 @@ Provisoire : **169.90 €** l'unité (fournisseur 65.67 € × 2,5, arrondi à ,
 
 ## Description
 
-**Un tabouret de bar transparent, presque invisible.** Une coque transparente avec dossier, un coussin blanc sur l'assise, un vérin, un repose-pieds et un pied rond chromés. La hauteur se règle jusqu'à 80 cm.
+**Ce tabouret de bar transparent réglable** associe une coque transparente avec dossier, un coussin rond blanc et un pied chromé. Il se fait presque oublier et se règle jusqu'à 80 cm. Vendu à l'unité.
 
-### Le tabouret de bar transparent à coussin blanc
+### Un tabouret de bar transparent, l'effet invisible
 
-- Une coque transparente qui laisse passer la lumière.
-- Un coussin rond blanc de 37 cm sur l'assise.
-- Un dossier qui tient le bas du dos.
+Sa **coque transparente** laisse passer la lumière et le regard : la pièce paraît plus grande. Cet effet invisible convient à une petite cuisine ou à un îlot devant une fenêtre. Un **coussin rond blanc** de 37 cm adoucit l'assise sans masquer la transparence.
 
-### Un tabouret de bar réglable au pied chromé
+### Comment régler ce tabouret de bar transparent ?
 
-Une manette sous l'assise commande le vérin, jusqu'à 80 cm. La colonne, l'anneau repose-pieds et le pied rond de 41 cm sont chromés.
+Un **vérin** monte l'assise jusqu'à 80 cm : de quoi servir un îlot comme un bar haut. Le pied rond chromé de 41 cm assure l'appui, et un anneau chromé sert de repose-pieds. Le chrome renvoie la lumière, comme la coque. Il suit ainsi un enfant le matin et un adulte le soir, sans changer de siège.
 
-### Un tabouret de bar pour les petites cuisines
+### Entretenir un tabouret de bar transparent
 
-Transparent, il allège visuellement la pièce. Vendu à l'unité.
+Le transparent montre les traces de doigts et la poussière. Nettoyez-le avec un chiffon microfibre et de l'eau savonneuse, jamais à sec, pour éviter les rayures. Bannissez l'alcool et les produits pour vitres, qui voilent le plastique.
+
+Voyez tous nos tabourets de bar transparents et nos tabourets de bar en plastique. Et pour varier les styles, voyez le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

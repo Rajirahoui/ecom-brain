@@ -36,21 +36,21 @@ Provisoire : **149.90 €** le lot de 4 (fournisseur 56.60 € × 2,5, arrondi �
 
 ## Description
 
-**Quatre tabourets de bar pliants, rembourrés, pour tout l'îlot.** Une assise ronde et un dossier ovale en simili cuir bleu, sur un cadre en métal blanc aux pieds en X. Assise à 62 cm, pour un plan de travail de 85 à 90 cm.
+**Ce tabouret de bar pliant en simili cuir bleu** offre une assise et un dossier rembourrés, puis se replie sur 3,5 cm d'épaisseur. Vendu par lot de 4, il ajoute quatre places le soir où l'on reçoit.
 
-### Le tabouret de bar pliant rembourré
+### Un tabouret de bar pliant et rembourré
 
-- Une assise ronde rembourrée, en simili cuir bleu.
-- Un dossier ovale, rembourré lui aussi.
-- Des embouts sous les pieds qui protègent le sol.
+L'assise ronde et le dossier ovale sont rembourrés et gainés de **simili cuir bleu**, qui s'essuie d'un coup d'éponge. La structure en tubes de métal blanc forme des **pieds en X** : le mécanisme de pliage les rabat l'un contre l'autre en un geste. Des embouts de protection préservent le sol.
 
-### Un tabouret de bar qui se range sur 3,5 cm
+### Quelle hauteur de plan pour ce tabouret de bar de 62 cm ?
 
-Plié, il ne fait que 3,5 cm d'épaisseur : les quatre tiennent derrière une porte. On les déplie quand les invités arrivent.
+L'assise fixe à 62 cm convient à un **plan de 85 à 90 cm** : un plan de travail ou un comptoir bas. Une barre basse en métal sert de repose-pieds. Hauteur totale : 90 cm ; encombrement au sol : 37 × 26,6 cm.
 
-### Un tabouret de bar à la hauteur du plan de travail
+### Un tabouret de bar d'appoint qui se range à plat
 
-Assise à 62 cm, hauteur totale de 90 cm : il convient à un plan de 85 à 90 cm. La barre basse sert de repose-pieds. Par lot de 4.
+Plié, il mesure 98 cm de haut pour 3,5 cm d'épaisseur : il **se range à plat** derrière une porte, dans un placard ou contre un mur. Dans un studio, c'est un vrai gain de place ; pour recevoir, quatre places de plus en une minute. Il sert à s'asseoir, jamais de marchepied.
+
+Voyez tous nos tabourets de bar pliants et nos tabourets de bar bleus. Dans la même sélection, découvrez aussi le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

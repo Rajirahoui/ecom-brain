@@ -50,7 +50,7 @@ Le **dossier de 37 cm** soutient le dos jusqu'aux omoplates, l'assise de 50 × 4
 
 Une **brosse** douce passée chaque semaine dans le sens du poil relève les fibres et retire la poussière. Sur une tache, tamponnez sans frotter, puis brossez une fois sec. Gardez-le hors du plein soleil, qui pâlit les teintes soutenues.
 
-Voyez tous nos tabourets de bar en velours et nos tabourets de bar bleus. Pour une couleur plus chaude, le tabouret de bar en velours capitonné bordeaux se règle aussi.
+Voyez tous nos tabourets de bar en velours et nos tabourets de bar bleus. Et pour varier les styles, voyez le {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

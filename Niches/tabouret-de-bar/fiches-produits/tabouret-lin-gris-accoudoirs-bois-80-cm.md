@@ -36,21 +36,21 @@ Provisoire : **329.90 €** le lot de 2 (fournisseur 132.51 € × 2,5, arrondi 
 
 ## Description
 
-**Un tabouret de bar avec le confort d'un petit fauteuil.** Une coque à accoudoirs en tissu aspect lin gris, un coussin épais, quatre pieds en hêtre massif. Assise à 80 cm, pour une table haute ou un bar de 104 à 109 cm.
+**Ce tabouret de bar 80 cm en tissu gris** enveloppe le dos et les bras, sur quatre pieds en hêtre massif. Taillé pour les bars hauts, il apporte le confort d'un fauteuil à hauteur de comptoir. Vendu par lot de 2.
 
-### Le tabouret de bar gris à accoudoirs
+### Un tabouret de bar gris à accoudoirs
 
-- Une coque enveloppante qui tient le dos et les bras.
-- Un coussin d'assise épais, en tissu aspect lin.
-- Un gris doux qui va avec le bois clair, le blanc et le noir.
+Le revêtement est un **tissu aspect lin** gris, mat et doux, un coloris neutre et facile à associer. Le dossier enveloppant se prolonge en **accoudoirs**, et l'assise de 39 × 37 cm porte un coussin épais. Le gris va avec une cuisine blanche comme avec une cuisine bois.
 
-### Un tabouret de bar aux pieds en bois
+### Quelle hauteur de bar pour ce tabouret de bar de 80 cm ?
 
-Quatre pieds en hêtre massif, reliés par un cadre repose-pieds en métal noir à 27 cm du sol. Des patins antidérapants protègent le sol.
+L'assise fixe à 80 cm convient à un bar de **104 à 109 cm**, selon le fabricant : un comptoir haut, plus haut qu'un îlot standard. Un cadre en métal noir, à 27 cm du sol, sert de repose-pieds. Hauteur totale : 100 cm ; encombrement : 55 × 48 cm.
 
-### Un tabouret de bar haut de 80 cm
+### Un tabouret de bar sur pieds en hêtre massif
 
-Assise à 80 cm, hauteur totale de 100 cm : il convient à une table haute ou un bar de 104 à 109 cm. Par lot de 2.
+Les **pieds en hêtre massif**, un bois clair et dense, reposent sur des patins antidérapants. Ce mélange de gris et de bois clair reste intemporel et discret. Un coup d'aspirateur par semaine garde le tissu net.
+
+Voyez tous nos tabourets de bar gris et nos tabourets de bar en tissu. Pour comparer, jetez un œil au {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

@@ -36,21 +36,21 @@ Provisoire : **469.90 €** le lot de 2 (fournisseur 187.60 € × 2,5, arrondi 
 
 ## Description
 
-**Le tabouret de bar scandinave, en noir et bois clair.** Une coque noire au dossier légèrement incurvé, un coussin en simili cuir, quatre pieds en hêtre et un anneau repose-pieds chromé. Assise à 69 cm, pour un îlot ou un comptoir de 95 à 100 cm.
+**Ce tabouret de bar scandinave noir et bois** pose une coque noire sur quatre pieds évasés en hêtre massif. Lignes simples, contraste net : le design nordique en version graphique. Vendu par lot de 2.
 
-### Le tabouret de bar scandinave noir et bois
+### Un tabouret de bar scandinave à coque noire
 
-- Une coque moulée noire, au dossier légèrement incurvé.
-- Un coussin en simili cuir noir sur l'assise.
-- Quatre pieds évasés en hêtre massif.
+La **coque** en polypropylène noir, au dossier légèrement incurvé, épouse le dos ; un coussin en simili cuir noir adoucit l'assise. Les **pieds en hêtre massif**, évasés, rappellent les pieds compas des chaises nordiques. Le fabricant annonce 120 kg par tabouret.
 
-### Un tabouret de bar à la bonne hauteur
+### Quelle hauteur de plan pour ce tabouret de bar de 69 cm ?
 
-Assise à 69 cm, hauteur totale de 91 cm : il convient à un plan de 95 à 100 cm et se glisse dessous. L'anneau chromé, à 30 cm du sol, sert de repose-pieds.
+L'assise fixe à 69 cm convient à un **plan de 95 à 100 cm**, un îlot un peu plus haut que la moyenne. Un anneau chromé, à 30 cm du sol, sert de repose-pieds. Hauteur totale : 91 cm ; encombrement au sol : 43 × 43 cm.
 
-### Un tabouret de bar solide
+### Un tabouret de bar nordique, noir et bois clair
 
-Le fabricant annonce 120 kg par tabouret. La coque s'essuie d'une éponge humide. Par lot de 2.
+Le noir structure, le **bois clair** réchauffe : ce duo garde le minimalisme scandinave tout en apportant du caractère. Il va avec une cuisine blanche, un plan en bois ou des tons pastel. La coque s'essuie d'un coup d'éponge.
+
+Voyez tous nos tabourets de bar scandinaves et nos tabourets de bar noir et bois. Pour comparer, jetez un œil au {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 

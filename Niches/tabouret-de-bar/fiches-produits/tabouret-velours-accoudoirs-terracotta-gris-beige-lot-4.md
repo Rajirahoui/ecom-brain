@@ -36,21 +36,21 @@ Provisoire : **429.90 €** le lot de 4 (fournisseur 170.98 € × 2,5, arrondi 
 
 ## Description
 
-**Quatre tabourets de bar en velours, en trois couleurs qui s'accordent.** Deux terracotta, un gris foncé et un beige, à demi-accoudoirs rembourrés, sur des pieds en métal noir. Assise à 65 cm, pour un îlot ou un plan snack de 90 à 95 cm.
+**Ce tabouret de bar velours à accoudoirs** se vend par lot de 4 dans trois teintes : deux terracotta, un gris foncé, un beige. Dossier enveloppant, demi-accoudoirs rembourrés, assise à 65 cm : de quoi habiller tout un îlot.
 
-### Le tabouret de bar en velours à accoudoirs
+### Un tabouret de bar en velours, trois teintes assorties
 
-- Une coque enveloppante en velours, à petits accoudoirs rembourrés.
-- Une assise moelleuse de 44 × 34 cm.
-- Quatre pieds fuselés en métal noir et un cadre repose-pieds.
+Le velours prend des **reflets** différents sur chaque teinte : chaud sur le terracotta, profond sur le gris foncé, doux sur le beige. Mélanger les couleurs autour d'un même îlot donne un effet décoré, et l'unité de forme garde l'ensemble cohérent. Son **toucher doux** invite au cocooning.
 
-### Des tabourets de bar en couleurs mêlées
+### Un tabouret de bar à demi-accoudoirs
 
-Terracotta, gris foncé et beige : le lot habille un îlot entier avec des tons chauds qui vont ensemble, sans l'uniformité d'une rangée identique.
+Le dossier enveloppant se termine en **demi-accoudoirs** rembourrés, qui calent les bras sans gêner sous le plan. L'assise de 44 × 34 cm porte un coussin moelleux. Les pieds fuselés en métal noir mat sont reliés par un cadre repose-pieds.
 
-### Un tabouret de bar à la bonne hauteur
+### Quelle hauteur de plan pour ce tabouret de bar de 65 cm ?
 
-Assise à 65 cm, hauteur totale de 92 cm : il convient à un plan de 90 à 95 cm. Par lot de 4.
+L'assise fixe à 65 cm convient à un **plan de 90 à 95 cm**. Hauteur totale : 92 cm ; encombrement : 44 × 46 cm. Les tabourets sont à assembler. Une brosse douce, dans le sens du poil, garde le velours net.
+
+Voyez tous nos tabourets de bar en velours et nos tabourets de bar avec accoudoirs. Pour comparer, jetez un œil au {{PRODUIT_SUIVANT}}.
 
 ## Caractéristiques
 
