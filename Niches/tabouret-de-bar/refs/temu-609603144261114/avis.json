@@ -1,0 +1,57 @@
+{
+ "goodsId": "609603144261114",
+ "total": 4,
+ "lus": 4,
+ "avis": [
+  {
+   "id": "74794348507608018",
+   "score": 4,
+   "texte": "sehr gut",
+   "nom": "Susy Mohr",
+   "date": "le 25 oct. 2026",
+   "variante": "Gris",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/21674a0924/d18ee494-5207-4681-8103-2794ed2f2217.jpeg",
+    "https://rewimg-eu.kwcdn.com/review-image/21674a0924/f75e53bc-0184-4efe-859f-70515d1a694a.jpeg"
+   ],
+   "goodsId": "609661126292434"
+  },
+  {
+   "id": "74810774123453946",
+   "score": 5,
+   "texte": "",
+   "nom": "Eric Michalon",
+   "date": "le 9 nov. 2026",
+   "variante": "Gris",
+   "photos": [],
+   "goodsId": "609603144261114"
+  },
+  {
+   "id": "74806466472621010",
+   "score": 5,
+   "texte": "",
+   "nom": "Anisa",
+   "date": "le 5 nov. 2026",
+   "variante": "Gris",
+   "photos": [],
+   "goodsId": "609661126292434"
+  },
+  {
+   "id": "74798738954007924",
+   "score": 5,
+   "texte": "",
+   "nom": "me***io",
+   "date": "le 29 oct. 2026",
+   "variante": "Beige",
+   "photos": [],
+   "goodsId": "609328266360180"
+  }
+ ],
+ "urls": [
+  "https://www.temu.com/fr-en/api/bg/engels/reviews/similar/list",
+  "https://www.temu.com/fr-en/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr-en/api/bg/engels/reviews/info",
+  "https://rewimg-eu.kwcdn.com/review-image/21674a0924/f75e53bc-0184-4efe-859f-70515d1a694a.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/21674a0924/d18ee494-5207-4681-8103-2794ed2f2217.jpeg"
+ ]
+}

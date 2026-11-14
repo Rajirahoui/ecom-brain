@@ -24,7 +24,7 @@
 ## Textes de la description
 
 
-## Avis clients (4 lus sur 4, note 4.8 ; boutique 4.7 sur 4467 avis)
+## Avis clients — 4 récupérés sur 4, 2 photos : voir avis.md
 
 - 4★ Susy Mohr (le 25 oct. 2026, Gris) : « sehr gut » [2 photo(s)]
 - 5★ Eric Michalon (le 9 nov. 2026, Gris) : «  »
