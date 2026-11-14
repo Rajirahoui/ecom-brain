@@ -628,4 +628,6 @@ Prochaine passe : coach-trendtrack — par le SITE (budget API de Raji presque �
 
 - 14/11 ≈ 06h43 — TrendTrack (session principale, 1 recherche) — **Arts & Hobbies, croissance ≥ +20 % 7 j** · page 1 — total 90, 48 lues, 0 jamais vue. **Croissance 7 j faite dans toutes les niches.** Coach Meta : 15e heure lancée à 06h43.
 
+- 14/11 ≈ 06h48 — TrendTrack (session principale, 1 recherche) — **SANS niche, 10-29 ads moyenne 7 j**, ≤ 5 fiches, créées depuis le 15/08 · tri `spend` · page 1 — total 1 662, 48 lues, **0 jamais vue** (la liste des domaines déjà vus dépasse 66 000). TT n'indexe presque plus de boutiques nouvelles avant la journée.
+
 Prochaine passe : TrendTrack (session principale, 1 recherche par passage) — tous les axes de la nuit sont lus. **Nouveau tour complet de la journée** : reprendre la méthode 013 niche par niche avec les boutiques **créées depuis le 13/11** (nouveautés indexées depuis hier), Pet Supplies → Gifts & Events puis SANS niche, ≥ 10 ads, ≤ 10 fiches, tri `newest`, 1 page par niche. Coach Meta : 15e heure lancée à 06h43 jusqu'à ≈ 09h00 (basse Pet Supplies à partir de paworaliving.com).
