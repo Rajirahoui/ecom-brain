@@ -9,12 +9,56 @@ bouton: "Tout savoir sur la chaise de bar avec accoudoirs"
 
 Les accoudoirs changent la façon de s'asseoir. Ils offrent un **maintien des bras** pendant le repas, une **assise enveloppante** pour les soirées cocooning, et un appui précieux pour **s'asseoir et se relever** d'un siège haut. Les **seniors** et les enfants y gagnent en sécurité : stable et avec accoudoirs, c'est souvent ce que cherchent les parents. Sans accoudoirs, la chaise prend moins de largeur et se glisse plus près de sa voisine.
 
-### Les accoudoirs d'une chaise de bar passent-ils sous le plan ?
+## Les modèles de chaise de bar avec accoudoirs
+
+Les accoudoirs se déclinent en plusieurs formes, qui ne donnent ni le même confort ni la même place autour de l'îlot. Deux grandes familles se distinguent.
+
+### Chaise de bar avec accoudoirs intégrés
+
+Le dossier se prolonge en accoudoirs, comme une **coque enveloppante** : c'est le cas de nos modèles pivotants et de notre velours noir de 60 cm.
+
+#### Chaise de bar avec accoudoirs pivotante
+
+Elle tourne sur 360° et se règle de 53 à 73 cm : on s'y cale, puis l'on pivote vers la conversation.
+
+#### Chaise de bar avec accoudoirs fixe
+
+À 60 cm d'assise, notre velours noir matelassé en losanges sert un plan de 85 à 90 cm, sans vérin.
+
+### Chaise de bar avec accoudoirs rapportés
+
+Les accoudoirs se fixent sur les côtés, en **métal chromé** gainé de simili ou en métal noir : plus fins, ils prennent moins de place autour de l'îlot.
+
+## Les accoudoirs d'une chaise de bar passent-ils sous le plan ?
 
 Tout dépend de leur hauteur. Mesurez l'espace libre sous votre plan, puis comparez-le à la hauteur des accoudoirs, assise en position basse : il faut quelques centimètres de marge. Des **accoudoirs bas**, ou intégrés au dossier comme sur notre modèle en velours noir de 60 cm, passent plus facilement. Sur un plan de 80 à 100 cm, nos modèles pivotants descendent à 53 cm d'assise, pour 51 cm de large accoudoirs compris.
 
-### Quelle hauteur d'assise de chaise de bar avec accoudoirs pour une personne âgée ?
+## Quelle hauteur d'assise de chaise de bar avec accoudoirs pour une personne âgée ?
 
 Plus basse qu'on ne le pense. Une assise de 60 à 65 cm, devant un plan de 85 à 95 cm, évite de grimper ; les pieds trouvent le **repose-pieds** sans le chercher. Notre chaise en velours noir s'assoit à 60 cm, pour un plan de 85 à 90 cm. Les modèles réglables descendent à 53 ou 55 cm, puis remontent pour le reste de la famille.
 
 Pour un dossier tressé, voyez nos [chaises de bar en osier](/collections/chaise-de-bar-en-osier) ; pour l'assise qui tourne, nos [chaises de bar pivotantes](/collections/chaise-de-bar-pivotante).
+
+<!-- faq -->
+
+## Vos questions sur la chaise de bar avec accoudoirs
+
+### Une chaise de bar avec accoudoirs est-elle plus confortable ?
+
+Pour un repas long, oui : on pose les avant-bras et les épaules se relâchent. Pour un café rapide, la différence se sent peu.
+
+### Une chaise de bar avec accoudoirs prend-elle plus de place ?
+
+Un peu : comptez quelques centimètres de plus en largeur, et prévoyez 60 à 65 cm par place autour de l'îlot. Les modèles aux accoudoirs fins en prennent moins.
+
+### Une chaise de bar avec accoudoirs existe-t-elle pour l'extérieur ?
+
+Oui : notre modèle en résine grise inspiré du fauteuil Adirondack porte des accoudoirs et un dossier à lattes, pour une table haute de jardin.
+
+### Comment nettoyer les accoudoirs d'une chaise de bar ?
+
+Selon la matière : une éponge et un savon doux pour le simili, une brosse douce pour le velours, un chiffon microfibre pour le métal chromé.
+
+### Quelle chaise de bar avec accoudoirs pour un îlot de 90 cm ?
+
+Une assise de 60 à 65 cm : notre velours noir de 60 cm, ou un modèle réglable descendu à cette hauteur. Vérifiez que les accoudoirs passent sous le plan si vous voulez la ranger dessous.

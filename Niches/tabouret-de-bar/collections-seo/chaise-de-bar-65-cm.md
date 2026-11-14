@@ -9,12 +9,56 @@ bouton: "Tout savoir sur la chaise de bar de 65 cm"
 
 Une cuisine standard place son plan de travail à 90 cm du sol, parfois 95 avec un plan épais. Entre l'assise et le dessus du plan, il faut **25 à 30 cm d'écart** : assez pour glisser les **genoux sous le plan**, pas trop pour garder les coudes à bonne hauteur. D'où l'assise de 65 cm, dite **hauteur snack** ou mi-hauteur. Elle convient aussi à un îlot bas et aux enfants, qui y montent sans escalader.
 
-### Chaise de bar 65 ou 75 cm : quelle différence ?
+## Les modèles de chaise de bar de 65 cm
+
+À cette hauteur, tous nos modèles ont un dossier : la chaise de 65 cm sert surtout aux repas. Ils se distinguent par leur matière et leur esprit, du plus douillet au plus léger.
+
+### Chaise de bar de 65 cm rembourrée
+
+Pour les longs repas, le rembourrage fait la différence et garde le dos détendu.
+
+#### Chaise de bar de 65 cm en simili cuir cognac
+
+À 66,5 cm d'assise, notre modèle capitonné porte un **coussin de 9 cm** et quatre pieds en acier.
+
+#### Chaise de bar de 65 cm en chenille terracotta
+
+Assise ronde rembourrée et dossier arrondi, elle se vend par **lot de 4**, de quoi habiller un îlot de 240 cm.
+
+### Chaise de bar de 65 cm légère
+
+Le transparent sur pieds noirs, le plastique ajouré en losanges ou le bois et simili blanc allègent un îlot standard sans sacrifier le dossier.
+
+## Chaise de bar 65 ou 75 cm : quelle différence ?
 
 Dix centimètres, et un plan différent. Une chaise de bar de 75 cm sert un bar ou un îlot haut de 105 à 110 cm ; sur un plan de 90 cm, elle vous laisse les genoux contre le plan. Le Masters de Kartell, dessiné par Philippe Starck et Eugeni Quitllet, existe d'ailleurs dans les deux hauteurs. Nos chaises de 65 cm ont une **assise fixe** : pas de vérin, une hauteur stable d'un jour à l'autre.
 
-### Comment mesurer une chaise de bar de 65 cm ?
+## Comment mesurer une chaise de bar de 65 cm ?
 
 Mesurez avant d'acheter, du sol au point le plus haut de l'assise, coussin compris. Méfiez-vous des fiches vagues, qui donnent la hauteur totale à la place de l'assise. Vérifiez aussi que vos pieds touchent le repose-pieds une fois assis. Nos fiches donnent l'assise réelle, de 64,5 à 66,5 cm, et la hauteur totale, de 84,5 à 101,6 cm selon le dossier.
 
 Pour une matière plus noble, voyez nos [chaises de bar en cuir](/collections/chaise-de-bar-cuir) ; pour un plan de hauteur variable, nos [chaises de bar réglables](/collections/chaise-de-bar-reglable).
+
+<!-- faq -->
+
+## Vos questions sur la chaise de bar de 65 cm
+
+### Une chaise de bar de 65 cm convient-elle à un îlot de 95 cm ?
+
+Oui : il reste 30 cm entre l'assise et le plan, la limite haute du confort. Au-delà de 95 cm, passez à une assise de 70 cm ou plus.
+
+### Une chaise de bar de 65 cm convient-elle à une table de salle à manger ?
+
+Non : une table mesure environ 75 cm, il lui faut une chaise de 45 à 48 cm d'assise. La chaise de 65 cm est faite pour un plan de 90 à 95 cm.
+
+### Une chaise de bar de 65 cm convient-elle à un adulte grand ?
+
+Oui, si le plan fait au moins 90 cm : les genoux passent dessous. Vérifiez seulement que le repose-pieds tombe sous vos pieds, pas trop bas.
+
+### Une chaise de bar de 65 cm se range-t-elle sous le plan ?
+
+L'assise passe souvent sous un plan de 90 cm, mais le dossier reste au-dessus. Comparez la hauteur totale de la fiche, dossier compris, au dessous de votre plan.
+
+### Une chaise de bar de 65 cm est-elle stable pour un enfant ?
+
+Plus qu'un modèle haut : le centre de gravité est bas et les pieds atteignent le repose-pieds. Un dossier et quatre pieds écartés ajoutent encore de la stabilité.

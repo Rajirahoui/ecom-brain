@@ -9,12 +9,56 @@ bouton: "Tout savoir sur la chaise de bar en cuir"
 
 Le **cuir pleine fleur** garde la surface de la peau, avec ses pores : c'est le plus durable, celui qui se patine. La **croûte de cuir** vient de la couche inférieure, refendue puis enduite ; beaucoup d'acheteurs découvrent, déçus, qu'elle se comporte comme un simili. Le simili cuir, enfin, est un tissu enduit de polyuréthane (PU) : il ne se patine pas, mais il se nettoie d'un geste et ne craint pas les taches de cuisine. Trop de fiches se disent soi-disant tout cuir ; sur les nôtres, la matière est écrite telle qu'elle est.
 
-### Comment nettoyer une chaise de bar en simili cuir blanc ?
+## Les finitions d'une chaise de bar en cuir
+
+Au-delà de la matière, la finition fait le style d'une chaise en cuir ou en simili : elle décide si la chaise sera sage, rétro ou franchement habillée. Elle compte aussi pour l'entretien : une couture creuse retient la poussière, une surface lisse s'essuie d'un geste.
+
+### Chaise de bar en cuir capitonnée ou matelassée
+
+Les coutures dessinent des motifs qui tendent la matière et ajoutent du relief.
+
+#### Chaise de bar en cuir capitonnée
+
+Le capiton donne un air de club : c'est la finition de notre modèle cognac, à 66,5 cm d'assise.
+
+#### Chaise de bar en cuir matelassée
+
+Le **matelassage en losanges**, plus graphique, habille notre modèle rouge réglable par vérin à gaz.
+
+### Chaise de bar en cuir lisse
+
+Sans couture apparente, le simili lisse joue la sobriété : blanc sur bois, gris sur pied chromé ou noir sur **pieds dorés**.
+
+## Comment nettoyer une chaise de bar en simili cuir blanc ?
 
 À l'eau tiède et au savon doux, avec une éponge non abrasive, puis séchez aussitôt. Le blanc craint les jeans neufs : la teinture indigo migre sur les assises claires, mieux vaut l'essuyer vite. Proscrivez l'alcool et les solvants, qui craquellent l'enduit. L'**entretien au lait** pour cuir se réserve au cuir véritable.
 
-### Comment réparer une chaise de bar en cuir craquelé ?
+## Comment réparer une chaise de bar en cuir craquelé ?
 
 Un cuir véritable craquelé se nourrit, puis se reteinte avec une crème colorée. Un simili cuir qui pèle, lui, ne se répare pas vraiment : on le recouvre ou on le retapisse. D'où l'intérêt du **capitonnage** et des **surpiqûres**, qui tendent la matière et limitent les plis où naissent les fissures, comme sur un Chesterfield. Notre modèle cognac, capitonné, porte un coussin de 9 cm.
 
 Pour une couleur plus chaude, voyez nos [chaises de bar terracotta](/collections/chaise-de-bar-terracotta).
+
+<!-- faq -->
+
+## Vos questions sur la chaise de bar en cuir
+
+### Une chaise de bar en simili cuir colle-t-elle en été ?
+
+Un peu, sur la peau nue et par forte chaleur : le simili ne respire pas comme un tissu. Un plaid ou une galette en lin règlent le problème l'été.
+
+### Une chaise de bar en cuir craint-elle les griffes de chat ?
+
+Oui, le cuir comme le simili se marquent sous les griffes. Une couverture posée sur l'assise et un griffoir à proximité détournent le chat.
+
+### Comment entretenir une chaise de bar en cuir véritable ?
+
+Dépoussiérez au chiffon doux, puis nourrissez le cuir deux fois par an avec un lait ou une crème adaptés. Évitez le plein soleil, qui le dessèche.
+
+### Une chaise de bar en simili cuir est-elle durable ?
+
+Plusieurs années pour un simili PU de bonne épaisseur, entretenu à l'eau savonneuse. Il s'use d'abord sur les arêtes : un capitonnage ou un matelassage limite ces points de frottement.
+
+### Quelle couleur de chaise de bar en cuir choisir ?
+
+Le cognac pour la chaleur et l'esprit club, le noir pour la sobriété, le blanc pour la lumière, le rouge pour une touche rétro. Le gris va avec presque toutes les cuisines.
