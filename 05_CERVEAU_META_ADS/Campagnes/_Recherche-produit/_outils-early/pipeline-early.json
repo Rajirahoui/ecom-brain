@@ -110789,9 +110789,22 @@
   },
   "priorite": "coachs",
   "rang": -8826,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T20:42:18+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 186,
+   "lues": 76,
+   "plus_ancienne": "2026-10-27",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T22:56+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=punevi.com"
+  },
+  "revoir_le": "2026-11-27",
+  "note_meta": "grenade en gélules (santé, angles ED / tension), depuis le 27/10"
  },
  {
   "domaine": "bodegaonlinecostarica.myshopify.com",
@@ -110877,8 +110890,8 @@
  },
  {
   "domaine": "renhjalte.no",
-  "produit": "Djuprengöringstabletter för tvättmaskin – 12 st",
-  "fiche": "https://renhjalte.no/products/se-djuprengoringstabletter-for-tvattmaskin",
+  "produit": "Pastilles de nettoyage lave-linge + chiffons magiques (version NO de renhjalte.dk)",
+  "fiche": "https://renhjalte.no/products/no-dyprengjoringstabletter-for-vaskemaskin",
   "prix": 449,
   "devise": "SEK",
   "niche": "toutes",
@@ -110900,9 +110913,23 @@
   },
   "priorite": "coachs",
   "rang": -8823,
-  "statut": "a-valider",
+  "statut": "valide",
   "ajoute_le": "2026-11-14T20:42:18+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 162,
+   "lues": 100,
+   "plus_ancienne": "2026-10-06",
+   "plus_1_mois": 5,
+   "plus_3_mois": 0,
+   "liens": "48× dyprengjoringstabletter | 48× magiske-pusseklutter",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T22:56+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=renhjalte.no"
+  },
+  "note_meta": "✅ même marque que renhjalte.dk (validé) — version NO : 162 actives, 1re 06/10, 5/100 de plus d un mois ; la marque tourne aussi en .se → 3 pays",
+  "ae": "https://fr.aliexpress.com/item/1005011831434798.html",
+  "valide_le": "2026-11-14"
  },
  {
   "domaine": "trystedman.com",
@@ -110970,9 +110997,21 @@
   },
   "priorite": "coachs",
   "rang": -8821,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T20:42:18+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": null,
+   "lues": 0,
+   "plus_ancienne": null,
+   "plus_1_mois": null,
+   "plus_3_mois": null,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T22:56+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=futlandofc.com"
+  },
+  "note_meta": "contrefaçon (maillots de football)"
  },
  {
   "domaine": "modcin.com",
@@ -110997,9 +111036,21 @@
   },
   "priorite": "coachs",
   "rang": -8820,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T20:42:18+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 175,
+   "lues": 99,
+   "plus_ancienne": "2026-11-10",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T22:56+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=modcin.com"
+  },
+  "note_meta": "généraliste mode, depuis le 10/11"
  },
  {
   "domaine": "br.myfrinta.com",
@@ -111024,9 +111075,21 @@
   },
   "priorite": "coachs",
   "rang": -8819,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T20:42:18+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": null,
+   "lues": 0,
+   "plus_ancienne": null,
+   "plus_1_mois": null,
+   "plus_3_mois": null,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T22:56+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=br.myfrinta.com"
+  },
+  "note_meta": "même boutique que hu.myfrinta.com (pubs vers l accueil)"
  },
  {
   "domaine": "bioterapia.ro",
@@ -111052,9 +111115,21 @@
   },
   "priorite": "coachs",
   "rang": -8818,
-  "statut": "a-valider",
+  "statut": "a-trancher-raji",
   "ajoute_le": "2026-11-14T20:42:18+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 151,
+   "lues": 78,
+   "plus_ancienne": "2026-10-12",
+   "plus_1_mois": 5,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T22:56+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=bioterapia.ro"
+  },
+  "note_meta": "RO, encens « Tamaie Forte » + Varicalm (santé) : boutique Early de justesse (5/78 de plus d un mois) → santé à trancher"
  },
  {
   "domaine": "nestmiro.com",
@@ -127196,6 +127271,877 @@
   "rang": 1687,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:52:36+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "halonea.fr",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "EUR",
+  "niche": "Home & Garden",
+  "passe": "C29 resserrer Maison & Jardin × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h56) p2",
+  "tt": {
+   "ads": 23,
+   "fiches": 1,
+   "creation": "2026-10-14",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    6,
+    11,
+    14,
+    14,
+    22
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1688,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:56:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nordzshop.com",
+  "produit": "Vagora™ 12-in-1 Vagus Solution",
+  "fiche": "https://nordzshop.com/products/vagus-solution-12-in-1",
+  "prix": 99.95,
+  "devise": "GBP",
+  "niche": "Home & Garden",
+  "passe": "C29 resserrer Maison & Jardin × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h56) p2",
+  "tt": {
+   "ads": 11,
+   "fiches": 11,
+   "creation": "2026-10-22",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    10,
+    11,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1689,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:56:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "bramfordandco.com",
+  "produit": "Kiritsuke Chef-Slicer Knife - Arlo",
+  "fiche": "https://bramfordandco.com/products/kiritsuke-chef-slicer-knife-arlo",
+  "prix": 79.9,
+  "devise": "USD",
+  "niche": "Home & Garden",
+  "passe": "C29 resserrer Maison & Jardin × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h56) p2",
+  "tt": {
+   "ads": 19,
+   "fiches": 20,
+   "creation": "2026-08-18",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    2,
+    9,
+    16
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1690,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:56:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nubbiwear.com",
+  "produit": "NUBBI Original",
+  "fiche": "https://nubbiwear.com/products/nubbi",
+  "prix": 39.99,
+  "devise": "EUR",
+  "niche": "Home & Garden",
+  "passe": "C29 resserrer Maison & Jardin × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h56) p2",
+  "tt": {
+   "ads": 11,
+   "fiches": 1,
+   "creation": "2026-09-16",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    10,
+    19,
+    10,
+    9,
+    15,
+    9,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1691,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:56:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "chouichashop.com",
+  "produit": "جهاز المقاومة الرياضي متعدد الاستعمالات مع تثبيت على الباب - Home Gym Resistance Bands",
+  "fiche": "https://chouichashop.com/products/resistance-bands-home-gym",
+  "prix": 59,
+  "devise": "TND",
+  "niche": "Home & Garden",
+  "passe": "C29 resserrer Maison & Jardin × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h56) p2",
+  "tt": {
+   "ads": 12,
+   "fiches": 64,
+   "creation": "2026-10-03",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    2,
+    11,
+    7,
+    5,
+    13,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1692,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:56:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "thehappyfryer.shop",
+  "produit": "The Happy Fryer Mega Pack · 6 Complete Books + 9 Bonuses",
+  "fiche": "https://thehappyfryer.shop/products/the-happy-fryer-mega-pack-6-complete-books-9-bonuses",
+  "prix": 69,
+  "devise": "AUD",
+  "niche": "Home & Garden",
+  "passe": "C29 resserrer Maison & Jardin × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h56) p2",
+  "tt": {
+   "ads": 25,
+   "fiches": 11,
+   "creation": "2026-09-17",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    19,
+    42,
+    26,
+    39,
+    26,
+    22,
+    25
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1693,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:56:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "burban-bois.com",
+  "produit": "Abri en bois massif 19,8m² PLUS 28mm traité teinté marron Gardy Shelter",
+  "fiche": "https://burban-bois.com/products/abri-en-bois-massif-19-8m-plus-28mm-traite-teinte-marron-gardy-shelter",
+  "prix": 859.8,
+  "devise": "EUR",
+  "niche": "Home & Garden",
+  "passe": "C29 resserrer Maison & Jardin × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h56) p2",
+  "tt": {
+   "ads": 11,
+   "fiches": 11,
+   "creation": "2026-09-16",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    5,
+    5,
+    0,
+    4,
+    5,
+    14,
+    13,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1694,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:56:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "poolcleanaqua.com",
+  "produit": "Tratamiento semanal para piletas",
+  "fiche": "https://poolcleanaqua.com/products/polvo-para-piletas",
+  "prix": 49990,
+  "devise": "ARS",
+  "niche": "Home & Garden",
+  "passe": "C29 resserrer Maison & Jardin × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h56) p2",
+  "tt": {
+   "ads": 21,
+   "fiches": 2,
+   "creation": "2026-10-03",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    18,
+    3,
+    19,
+    22
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1695,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:56:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "calira.click2goods.store",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "EUR",
+  "niche": "Home & Garden",
+  "passe": "C29 resserrer Maison & Jardin × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h56) p2",
+  "tt": {
+   "ads": 14,
+   "fiches": 0,
+   "creation": "2026-09-08",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    1,
+    0,
+    0,
+    7
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1696,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:56:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "danlessenfr.com",
+  "produit": "test",
+  "fiche": "https://danlessenfr.com/products/test",
+  "prix": 3,
+  "devise": "EUR",
+  "niche": "Home & Garden",
+  "passe": "C29 resserrer Maison & Jardin × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h56) p2",
+  "tt": {
+   "ads": 25,
+   "fiches": 51,
+   "creation": "2026-10-22",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    27,
+    12,
+    49
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1697,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:56:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "maderanuevauy.com",
+  "produit": "Veta Viva — Spray Restaurador de Madera",
+  "fiche": "https://maderanuevauy.com/products/veta-viva-spray-restaurador-de-madera",
+  "prix": 1390,
+  "devise": "UYU",
+  "niche": "Home & Garden",
+  "passe": "C29 resserrer Maison & Jardin × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h56) p2",
+  "tt": {
+   "ads": 19,
+   "fiches": 1,
+   "creation": "2026-09-03",
+   "w1": "2026-10-12",
+   "visites": 2458,
+   "courbe": [
+    16,
+    16,
+    15,
+    15,
+    18
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1698,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:56:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "monbureau.ma",
+  "produit": "Bureau VIVOTEC 140 cm – Le bureau solide pour le travail et le gaming",
+  "fiche": "https://monbureau.ma/products/bureau-vivotec-140cm",
+  "prix": 1249,
+  "devise": "MAD",
+  "niche": "Home & Garden",
+  "passe": "C29 resserrer Maison & Jardin × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h56) p2",
+  "tt": {
+   "ads": 15,
+   "fiches": 6,
+   "creation": "2026-10-13",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    2,
+    5,
+    5,
+    10,
+    16
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1699,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:56:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nessaskin.com",
+  "produit": "Asciugamano Esfoliante Nessa – Pelle più liscia, doccia dopo doccia",
+  "fiche": "https://nessaskin.com/products/asciugamano-esfoliante-nessa",
+  "prix": 34.99,
+  "devise": "EUR",
+  "niche": "Home & Garden",
+  "passe": "C29 resserrer Maison & Jardin × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h56) p2",
+  "tt": {
+   "ads": 11,
+   "fiches": 2,
+   "creation": "2026-10-02",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    5,
+    7,
+    1,
+    2,
+    5
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1700,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:56:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "en.procementoacademy.jemshielddigital.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "ARS",
+  "niche": "Home & Garden",
+  "passe": "C29 resserrer Maison & Jardin × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h56) p2",
+  "tt": {
+   "ads": 10,
+   "fiches": 0,
+   "creation": "2026-10-08",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    6,
+    12,
+    11,
+    9,
+    12,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1701,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:56:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "vertpots.fr",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Home & Garden",
+  "passe": "C29 resserrer Maison & Jardin × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h56) p2",
+  "tt": {
+   "ads": 24,
+   "fiches": null,
+   "creation": "2026-09-21",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    25,
+    23,
+    23
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1702,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:56:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "colamyhome.com.au",
+  "produit": "COLAMY NOYA Mid-Century Modern Upholstered Dining Chair",
+  "fiche": "https://colamyhome.com.au/products/colamy-noya-mid-century-modern-upholstered-dining-chair",
+  "prix": 229.98,
+  "devise": "AUD",
+  "niche": "Home & Garden",
+  "passe": "C29 resserrer Maison & Jardin × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h56) p2",
+  "tt": {
+   "ads": 12,
+   "fiches": 11,
+   "creation": "2026-09-21",
+   "w1": "2026-10-12",
+   "visites": 540,
+   "courbe": [
+    6,
+    4,
+    1,
+    5,
+    16
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1703,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:56:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "opakupi.me",
+  "produit": "Gel jastuk za sedenje bez bolova",
+  "fiche": "https://opakupi.me/products/gel-jastuk-za-sedenje",
+  "prix": 1999,
+  "devise": "RSD",
+  "niche": "Home & Garden",
+  "passe": "C29 resserrer Maison & Jardin × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h56) p2",
+  "tt": {
+   "ads": 16,
+   "fiches": 32,
+   "creation": "2026-09-16",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    5,
+    6,
+    2,
+    7,
+    13
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1704,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:56:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kordanostore.com",
+  "produit": "Lampă cu senzor de mișcare",
+  "fiche": "https://kordanostore.com/products/lampa-cu-senzor-de-mi%C8%99care",
+  "prix": 69,
+  "devise": "RON",
+  "niche": "Home & Garden",
+  "passe": "C29 resserrer Maison & Jardin × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h56) p2",
+  "tt": {
+   "ads": 20,
+   "fiches": 7,
+   "creation": "2026-10-14",
+   "w1": "2026-05-18",
+   "visites": 0,
+   "courbe": [
+    16,
+    0,
+    17,
+    13,
+    25,
+    20,
+    79,
+    103,
+    104,
+    153,
+    168,
+    172,
+    165,
+    150,
+    172,
+    206,
+    213,
+    232,
+    270,
+    277,
+    232,
+    207,
+    168,
+    182,
+    172,
+    121
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1705,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:56:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "dentnie.com",
+  "produit": "[Colorful Bucket] 2.38gal Colorful Love Bucket",
+  "fiche": "https://dentnie.com/products/colorful-bucket-2-38gal-colorful-love-bucket",
+  "prix": 123.5,
+  "devise": "PLN",
+  "niche": "Home & Garden",
+  "passe": "C29 resserrer Maison & Jardin × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h56) p2",
+  "tt": {
+   "ads": 12,
+   "fiches": 23,
+   "creation": "2026-09-28",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    1,
+    7
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1706,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:56:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "favorprefer.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Home & Garden",
+  "passe": "C29 resserrer Maison & Jardin × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h56) p2",
+  "tt": {
+   "ads": 17,
+   "fiches": null,
+   "creation": "2026-08-26",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    5,
+    14,
+    20,
+    21,
+    20
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1707,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:56:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ultrashineofficial.com",
+  "produit": "Ultra Shine Retainer Cleaner",
+  "fiche": "https://ultrashineofficial.com/products/ultra-shine-retainer-cleaner",
+  "prix": 99,
+  "devise": "AUD",
+  "niche": "Home & Garden",
+  "passe": "C29 resserrer Maison & Jardin × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h56) p2",
+  "tt": {
+   "ads": 10,
+   "fiches": 1,
+   "creation": "2026-09-09",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    5,
+    8,
+    10,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1708,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:56:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "makaguatemala.com",
+  "produit": "Rueda Abdominal Inteligente con rebote con reposacodos + temporizador.",
+  "fiche": "https://makaguatemala.com/products/rueda-abdominal-inteligente",
+  "prix": 264,
+  "devise": "GTQ",
+  "niche": "Home & Garden",
+  "passe": "C29 resserrer Maison & Jardin × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h56) p2",
+  "tt": {
+   "ads": 16,
+   "fiches": 51,
+   "creation": "2026-08-24",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    14,
+    16,
+    12,
+    18,
+    18,
+    16,
+    11,
+    11,
+    10,
+    1,
+    9
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1709,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:56:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "puraofertacr.myshopify.com",
+  "produit": "Proyector Navideño LED",
+  "fiche": "https://puraofertacr.myshopify.com/products/proyector-navidad-cr",
+  "prix": 19500,
+  "devise": "CRC",
+  "niche": "Home & Garden",
+  "passe": "C29 resserrer Maison & Jardin × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h56) p2",
+  "tt": {
+   "ads": 14,
+   "fiches": 31,
+   "creation": "2026-10-06",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    6,
+    9,
+    10,
+    10,
+    9,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1710,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:56:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "cocinarico.com.ar",
+  "produit": "EBOOK: +1000 Recetas Argentinas para tu Freidora de Aire",
+  "fiche": "https://cocinarico.com.ar/products/1000recetasargentinasparatuairfryer",
+  "prix": 9990,
+  "devise": "ARS",
+  "niche": "Home & Garden",
+  "passe": "C29 resserrer Maison & Jardin × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h56) p2",
+  "tt": {
+   "ads": 10,
+   "fiches": 6,
+   "creation": "2026-10-19",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    6,
+    8,
+    8
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1711,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:56:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "x7tqur-x1.myshopify.com",
+  "produit": "Soil Activated Treasure — Activateur de sol organique 200g",
+  "fiche": "https://x7tqur-x1.myshopify.com/products/soil-activated-treasure-activateur-de-sol-organique-200g",
+  "prix": 19000,
+  "devise": "XOF",
+  "niche": "Home & Garden",
+  "passe": "C29 resserrer Maison & Jardin × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h56) p2",
+  "tt": {
+   "ads": 19,
+   "fiches": 6,
+   "creation": "2026-09-13",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    1,
+    1,
+    0,
+    1,
+    8,
+    0,
+    1,
+    14
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1712,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:56:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "plein-jardin.com",
+  "produit": "Broyeur de branches thermique 14 CV – Démarrage électrique, branches jusqu'à 7,6 cm",
+  "fiche": "https://plein-jardin.com/products/broyeur-de-branches-thermique-14-cv-demarrage-electrique-branches-jusqua-7-6-cm",
+  "prix": 59.9,
+  "devise": "EUR",
+  "niche": "Home & Garden",
+  "passe": "C29 resserrer Maison & Jardin × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h56) p2",
+  "tt": {
+   "ads": 20,
+   "fiches": 341,
+   "creation": "2026-10-04",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    18,
+    29,
+    51,
+    20
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1713,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:56:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "estadonatural.pt",
+  "produit": "Pulseira De Despertar Silencioso - Acorda todos os dias sem barulho",
+  "fiche": "https://estadonatural.pt/products/pulseira-de-despertar-silencioso",
+  "prix": 34.95,
+  "devise": "EUR",
+  "niche": "Home & Garden",
+  "passe": "C29 resserrer Maison & Jardin × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h56) p2",
+  "tt": {
+   "ads": 17,
+   "fiches": 11,
+   "creation": "2026-08-22",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    30,
+    33,
+    32,
+    19,
+    26,
+    16
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1714,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:56:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "grillflex.com",
+  "produit": "Cesto Giratório GrillFlex™",
+  "fiche": "https://grillflex.com/products/cesto-giratorio-grillflex%E2%84%A2",
+  "prix": 187.9,
+  "devise": "BRL",
+  "niche": "Home & Garden",
+  "passe": "C29 resserrer Maison & Jardin × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h56) p2",
+  "tt": {
+   "ads": 25,
+   "fiches": 1,
+   "creation": "2026-10-07",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    4,
+    32,
+    21,
+    25,
+    32,
+    32
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1715,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:56:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "supascrubba.com",
+  "produit": "Supa Scrubba Cordless Pressure Washer",
+  "fiche": "https://supascrubba.com/products/supa-scrubba-cordless-pressure-washer",
+  "prix": 189.99,
+  "devise": "AUD",
+  "niche": "Home & Garden",
+  "passe": "C29 resserrer Maison & Jardin × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h56) p2",
+  "tt": {
+   "ads": 13,
+   "fiches": 3,
+   "creation": "2026-10-08",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    7,
+    10,
+    15,
+    13,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1716,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:56:28+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ebook.acrulehidroponia.com",
+  "produit": "Planos de sistemas hidropónicos NFT + 5 BONUS DE REGALO",
+  "fiche": "https://ebook.acrulehidroponia.com/products/planos-sistema-nft",
+  "prix": 19999,
+  "devise": "ARS",
+  "niche": "Home & Garden",
+  "passe": "C29 resserrer Maison & Jardin × 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 22h56) p2",
+  "tt": {
+   "ads": 16,
+   "fiches": 4,
+   "creation": "2026-10-11",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    5,
+    10,
+    9,
+    10,
+    12,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 1717,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T22:56:28+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
