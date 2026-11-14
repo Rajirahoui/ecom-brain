@@ -51,7 +51,7 @@ def envoyer_image(nom: str, data: bytes) -> str:
 
 
 def produit_existant(handle: str) -> dict | None:
-    q = """query($q:String!){ products(first:1, query:$q){ nodes { id handle media(first:1){ nodes { id } } } } }"""
+    q = """query($q:String!){ products(first:1, query:$q){ nodes { id handle status media(first:1){ nodes { id } } } } }"""
     n = sa.gql(q, {"q": f"handle:{handle}"})["products"]["nodes"]
     return n[0] if n and n[0]["handle"] == handle else None
 
@@ -86,6 +86,8 @@ def construire_entree(f: dict, fichiers: list[dict] | None, existant: dict | Non
         entree["files"] = fichiers
     if existant:
         entree["id"] = existant["id"]
+        # Un produit déjà créé garde son statut : relancer le script ne doit jamais retirer un produit en ligne.
+        entree["status"] = existant.get("status", "DRAFT")
     return entree
 
 

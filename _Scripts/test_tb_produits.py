@@ -17,6 +17,11 @@ def test_toujours_draft_prix_et_tag_provisoire():
     assert "files" not in e and "id" not in e
 
 
+def test_un_produit_deja_en_ligne_garde_son_statut():
+    e = tp.construire_entree(FICHE, None, {"id": "gid://shopify/Product/1", "status": "ACTIVE"})
+    assert e["status"] == "ACTIVE" and e["id"] == "gid://shopify/Product/1"
+
+
 def test_listes_en_multiligne_et_poids_du_lot():
     e = tp.construire_entree(dict(FICHE, poids_kg=8.5), [{"originalSource": "u"}], {"id": "gid://x"})
     puces = next(m for m in e["metafields"] if m["key"] == "puces")

@@ -27,4 +27,7 @@ Hauteur réglable et pivotant à 360° : Un ressort à gaz hydraulique de haute 
 Construction robuste en métal avec repose-pieds : Poteau en métal noir solide, large plaque de base ronde et repose-pieds intégré. Capacité de charge élevée allant jusqu'à 136 kg par chaise, assurant une position sûre et sans balancement
 Utilisation polyvalente et assemblage facile : Le style rétro s'adapte à la cuisine, au bar à domicile, au café ou au restaurant. La grande base antidérapante protège le sol des rayures. La livraison comprend 2 tabourets de bar, assemblage requis
 
+## Avis clients — 0 récupérés sur 0, 0 photos : voir avis.md
+
+
 Photos : 4 en galerie, 8 dans la description (dossier detail/).

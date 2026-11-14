@@ -44,6 +44,17 @@ def test_boucle_fermee_triee_par_collection_mere_puis_handle():
     assert d.boucle(fiches, ["col-1", "col-2"]) == {"z": "a", "a": "b", "b": "z"}
 
 
+def test_suivant_saute_les_fiches_pas_encore_creees():
+    fiches = [{"handle": h, "tags": ["col-1"]} for h in ("a", "b", "c", "d")]
+    assert d.suivants(fiches, ["col-1"], existants={"a", "c", "d"}) == {"a": "c", "b": "c", "c": "d", "d": "a"}
+
+
+def test_rendre_remplace_le_repere_par_un_lien_au_titre_du_produit():
+    html = "<p>Voyez aussi le " + d.REPERE + ".</p>"
+    assert d.rendre(html, "tabouret-de-bar-x", "Tabouret de bar velours vert") == (
+        '<p>Voyez aussi le <a href="/products/tabouret-de-bar-x">tabouret de bar velours vert</a>.</p>')
+
+
 def test_insecables_avant_ponctuation_haute():
     assert d.insecables("hauteur ? oui : non ; bien !") == "hauteur ? oui : non ; bien !"
 
