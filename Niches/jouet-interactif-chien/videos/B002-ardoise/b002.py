@@ -194,6 +194,36 @@ if NEUTRALISER_DIOR:
                             "with the same beige-and-brown printed pattern, without any letters; ")
 
 # ---------------------------------------------------------------- découpage
+# ---- Corrections du contrôle final d'omar (14/11, 21h40) : 10 défauts bloquants + 2 visibles. Textes d'omar mot pour mot.
+CONSIGNES_CLE['P02'] = ("4) the book spine at the top right reads exactly 'LOUIS I. KAHN' as in the original; under the removed sticker "
+                        "only the letters of 'KAHN' continue; never write any other word or brand; ")
+CONSIGNES_CLE['P08'] = _BALLON + ("5) the glowing yellow line on the right side of the balloon ends exactly at the marker tip, as in the "
+                                  "original: below the tip the outline is only the thin black line, no glow; ")
+CONSIGNES_CLE['P11'] = _BALLON + ("5) the yellow glowing grid of the balloon at the top (ropes and horizontal bands) keeps exactly the same "
+                                  "lines, number and positions as in the original: no line removed, none merged into one curve; ")
+CONSIGNES_CLE['P15'] = ("4) under the removed sticker there is only the clear board, the coffee cup behind it and the end of the yellow "
+                        "underline: no vertical stroke, no letter, no mark; ")
+CLES_EN_PLUS['P13'] = [588]
+CLES_EN_PLUS['P17'] = [868]
+CONSIGNES_SEGMENT.update({
+    'P02s1': "The hand tips the markers onto the board: each marker stays solid and opaque, falls once and lands; no marker is duplicated, transparent or fades. The book text 'LOUIS I. KAHN' never changes.",
+    'P03s1': "The hand and the white marker stay solid and fully opaque the whole second; the marker never becomes transparent; the tip stays on the cup and colours it with small hatching strokes.",
+    'P07s1': "The camera stays still as in the first and last frames: no swing, no tilt; the wooden floor never enters the frame.",
+    'P08s1': "The yellow line ends exactly at the marker tip in every frame; below the tip the outline stays a thin black line. The camera keeps the same distance: no zoom in, no zoom out.",
+    'P11s1': "The yellow glowing grid of the balloon at the top stays exactly unchanged the whole second: same lines, same shapes.",
+    'P13s2': "The hand draws only a small zigzag of three short strokes directly under the underline, then leaves the frame to the right.",
+    'P13s3': "No hand is visible; nothing is drawn, nothing appears or disappears on the board.",
+    'P15s1': "The marker works only on the second eye; the smile is NOT drawn: the lower half of the face circle stays empty.",
+    'P15s2': "The marker finishes the second eye only; no smile is drawn this second; nothing appears at the top left of the board.",
+    'P15s3': "The smile is drawn from left to right only under the marker tip, then the hand leaves to the right.",
+    'P16s1': "The hand writes only small thin letters at the marker tip, the same size and thickness as the letters already written; no large letter, no outline letter, no loop appears anywhere.",
+    'P17s1': "The hand in the dark sleeve stays on the board writing the '2' the whole second; it never lifts and never leaves the frame.",
+    'P17s3': "The hand lifts off the board and leaves the frame to the top left.",
+    'P17s4': "No hand is visible; nothing is written, nothing appears or disappears.",
+    'P23s1': "The marker draws only ONE small curly antenna, the size and shape of the curl in the last frame, at the left end of the blue body; no big loop; the white and yellow wing outlines stay unchanged.",
+})
+
+
 def plan_de(i):
     return next(p for p in PLANS if p[1] <= i <= p[2])
 

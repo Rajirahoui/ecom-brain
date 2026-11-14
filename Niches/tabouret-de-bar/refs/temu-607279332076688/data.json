@@ -1,0 +1,161 @@
+{
+ "url": "https://www.temu.com/fr/lot-de-2-tabourets-de-bar-chaises-hauteur-comptoir-en-bois-de-manguier--et-fer-meubles-de-style--vintage-artisanaux-avec--pieds-pour-%C3%AElot-de-cuisine-salle-%C3%A0-manger-et-bar--g-607279332076688.html",
+ "goodsId": 607279332076688,
+ "name": "Lot de 2 tabourets de bar, chaises hauteur comptoir en bois de manguier massif et fer, meubles de style industriel vintage artisanaux avec repose-pieds pour îlot de cuisine, salle à manger et bar domestique",
+ "price": "147,39€",
+ "sold": 0,
+ "gallery": [
+  "https://img.kwcdn.com/product/open/35e748ad0d4c44f09a523356dfc4f82c-goods.jpeg",
+  "https://img.kwcdn.com/product/open/1afd5bd27e8e40ae9b6b72a78fb80b84-goods.jpeg",
+  "https://img.kwcdn.com/product/open/35e748ad0d4c44f09a523356dfc4f82c-goods.jpeg",
+  "https://img.kwcdn.com/product/open/972c46552c504363ad835811b4886115-goods.jpeg",
+  "https://img.kwcdn.com/product/open/4d74ff75375048ebac39cc1ca77c3d33-goods.jpeg",
+  "https://img.kwcdn.com/product/open/3a9a954847904944b1103eca24e5ec6b-goods.jpeg",
+  "https://img.kwcdn.com/product/open/19a991b2f7714835bee008a26136859e-goods.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Métal",
+    "Bois dur"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Ovale"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Industriel"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Espèces d'arbres",
+   "values": [
+    "Bois dur"
+   ],
+   "refPid": 4097,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Type de formation de bois",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 4098,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Marque",
+   "values": [
+    "VIDAXL"
+   ],
+   "refPid": 1960,
+   "referenceId": 1000002975021
+  },
+  {
+   "key": "Assemblé ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 6495,
+   "referenceId": 0
+  },
+  {
+   "key": "Niveau de ressort à gaz",
+   "values": [
+    "Sans tige de levage de gaz"
+   ],
+   "refPid": 7973,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "5QM7960935"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "HK"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "img": "https://img.kwcdn.com/product/open/16e71e63095c4a998576a6545f107c40-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/c6accfc5b41347529fc8ae92607faf4c-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/18a89b0395f543b487d56a053b37fcd9-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/e4a2a3732348409d9a14083c7da4c02b-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/b84e784ef0d14e6b8aae6484e94e22ba-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/ec2de9e4f90a4180a462b13cadb4515b-goods.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:TH8354",
+   "price": "147,39€",
+   "stock": 2
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 4,
+  "boutique_score": 4
+ },
+ "reviews": []
+}
