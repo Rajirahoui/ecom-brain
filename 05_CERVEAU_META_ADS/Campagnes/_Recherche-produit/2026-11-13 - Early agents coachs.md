@@ -752,4 +752,6 @@ Prochaine passe : coach-trendtrack — par le SITE (budget API de Raji presque �
 
 - 14/11 ≈ 16h37 — **TT C10 niche Animaux** × créées < 90 j × ≥ 30 ads × trafic ≤ 20K = 76 boutiques ; p1 : 38 en file (32 « vues » jamais lues sur Meta). File « coachs » ≈ 330.
 
+- 14/11 ≈ 16h45 — **TT C11 niche Électronique** × créées < 90 j × ≥ 30 ads × trafic ≤ 20K = 88 boutiques ; p1 en file (voir pipeline, passe C11).
+
 Prochaine passe : Meta reprend à 16h58 (témoin puis file « coachs » : kurohealth.de, izvorulsanatatii.ro…). TT : C11 niche Électronique, C12 Sports & Plein air, C13 Auto, C14 Beauté, puis Bébé (nicheSubs), puis langues de / es / it / nl, prix du best-seller 30-100, Pépites (weekly-gems) et Top Scaling ; pages 2 de C2, C3, C8 quand les niches seront faites.

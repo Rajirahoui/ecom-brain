@@ -30027,10 +30027,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": 384
  },
  {
   "domaine": "glowpad.se",
@@ -32236,10 +32237,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": 380
  },
  {
   "domaine": "nudelo.com",
@@ -32998,10 +33000,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": 385
  },
  {
   "domaine": "readyrelief.shop",
@@ -33258,10 +33261,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": 382
  },
  {
   "domaine": "rootrinse.com",
@@ -33418,10 +33422,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": 383
  },
  {
   "domaine": "shelfpike.com",
@@ -35040,10 +35045,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": 386
  },
  {
   "domaine": "voltalit.com",
@@ -35395,10 +35401,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": 381
  },
  {
   "domaine": "zobel-products.de",
@@ -84772,6 +84779,604 @@
   "rang": 358,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:37:53+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "glacier-storage.com",
+  "produit": "Alpine Drive",
+  "fiche": "https://glacier-storage.com/products/alpine-drive",
+  "prix": 39.9,
+  "devise": "EUR",
+  "niche": "Electronics & Tech",
+  "passe": "C11 resserrer niche Électronique × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h45) p1",
+  "tt": {
+   "ads": 189,
+   "fiches": 25,
+   "creation": "2026-09-20",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    17,
+    57,
+    135,
+    182,
+    178
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 359,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:45:14+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tryhearthguard.com",
+  "produit": "HearthGuard® Sentinelle Emergency PRO (NOAA)",
+  "fiche": "https://tryhearthguard.com/products/emergency-radio",
+  "prix": 69.9,
+  "devise": "USD",
+  "niche": "Electronics & Tech",
+  "passe": "C11 resserrer niche Électronique × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h45) p1",
+  "tt": {
+   "ads": 187,
+   "fiches": 2,
+   "creation": "2026-09-24",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    256,
+    221
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 360,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:45:14+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "sonarings.com",
+  "produit": "Sona Ring5",
+  "fiche": "https://sonarings.com/products/sona-ring",
+  "prix": 64.98,
+  "devise": "USD",
+  "niche": "Electronics & Tech",
+  "passe": "C11 resserrer niche Électronique × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h45) p1",
+  "tt": {
+   "ads": 108,
+   "fiches": 4,
+   "creation": "2026-09-28",
+   "w1": "2026-10-05",
+   "visites": 1718,
+   "courbe": [
+    14,
+    39,
+    47,
+    55,
+    90,
+    117
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 361,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:45:14+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "survivallanterns.com",
+  "produit": "Solar-Powered Survival Lanterns",
+  "fiche": "https://survivallanterns.com/products/4-pack-foldable-compact-led-lanterns",
+  "prix": 49.99,
+  "devise": "USD",
+  "niche": "Electronics & Tech",
+  "passe": "C11 resserrer niche Électronique × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h45) p1",
+  "tt": {
+   "ads": 92,
+   "fiches": 2,
+   "creation": "2026-10-12",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    28,
+    82
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 362,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:45:14+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "1kdwwh-yp.myshopify.com",
+  "produit": "طقم 5 قطع يلبي إحتياجك",
+  "fiche": "https://1kdwwh-yp.myshopify.com/products/%D8%B7%D9%82%D9%85-5-%D9%82%D8%B7%D8%B9-%D9%8A%D9%84%D8%A8%D9%8A-%D8%A5%D8%AD%D8%AA%D9%8A%D8%A7%D8%AC%D9%83",
+  "prix": 3700,
+  "devise": "DZD",
+  "niche": "Electronics & Tech",
+  "passe": "C11 resserrer niche Électronique × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h45) p1",
+  "tt": {
+   "ads": 90,
+   "fiches": 15,
+   "creation": "2026-10-08",
+   "w1": "2026-10-05",
+   "visites": 7530,
+   "courbe": [
+    127,
+    213,
+    64,
+    61,
+    48,
+    57
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 363,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:45:14+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "marlovena.com",
+  "produit": "Men’s 10-Pack Boxer Brief Bundle – Assorted Colors & Prints",
+  "fiche": "https://marlovena.com/products/psd-mens-mystery-boxer-brief-10-pack-bundle-with-assorted-colors-and-prints",
+  "prix": 37.99,
+  "devise": "USD",
+  "niche": "Electronics & Tech",
+  "passe": "C11 resserrer niche Électronique × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h45) p1",
+  "tt": {
+   "ads": 86,
+   "fiches": 220,
+   "creation": "2026-09-16",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    36,
+    23,
+    6,
+    49,
+    69,
+    83,
+    82,
+    82,
+    79
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 364,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:45:14+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "hilumo.com.br",
+  "produit": "HiLumo Led - Vibração de Pulso",
+  "fiche": "https://hilumo.com.br/products/hilumo-alarme-de-vibracao",
+  "prix": 169,
+  "devise": "BRL",
+  "niche": "Electronics & Tech",
+  "passe": "C11 resserrer niche Électronique × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h45) p1",
+  "tt": {
+   "ads": 82,
+   "fiches": 1,
+   "creation": "2026-10-14",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    19,
+    40,
+    60,
+    62,
+    78
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 365,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:45:14+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "confialiatienda.com",
+  "produit": "SecretFit Pro - Camiseta de Compresión para Hombre - OFERTA 2X1",
+  "fiche": "https://confialiatienda.com/products/camiseta-comprimida-sin-manga",
+  "prix": 30990,
+  "devise": "CLP",
+  "niche": "Electronics & Tech",
+  "passe": "C11 resserrer niche Électronique × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h45) p1",
+  "tt": {
+   "ads": 82,
+   "fiches": 11,
+   "creation": "2026-09-27",
+   "w1": "2026-09-28",
+   "visites": 8744,
+   "courbe": [
+    12,
+    47,
+    62,
+    16,
+    39,
+    80,
+    84
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 366,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:45:14+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tiendaflexibag.com",
+  "produit": "FlexiBag™ - Bolsa de Compra Plegable con Ruedas",
+  "fiche": "https://tiendaflexibag.com/products/flexibag",
+  "prix": 24.9,
+  "devise": "EUR",
+  "niche": "Electronics & Tech",
+  "passe": "C11 resserrer niche Électronique × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h45) p1",
+  "tt": {
+   "ads": 69,
+   "fiches": 19,
+   "creation": "2026-09-01",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    10,
+    35,
+    66,
+    55,
+    56,
+    170,
+    0,
+    0,
+    15,
+    39
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 367,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:45:14+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "matrizdigital.store",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Electronics & Tech",
+  "passe": "C11 resserrer niche Électronique × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h45) p1",
+  "tt": {
+   "ads": 67,
+   "fiches": null,
+   "creation": "2026-10-02",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    12,
+    24,
+    26,
+    27,
+    47,
+    46,
+    64
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 368,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:45:14+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mykiara.co",
+  "produit": "Inkless Portable Printer",
+  "fiche": "https://mykiara.co/products/inkless-portable-printer",
+  "prix": 139,
+  "devise": "USD",
+  "niche": "Electronics & Tech",
+  "passe": "C11 resserrer niche Électronique × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h45) p1",
+  "tt": {
+   "ads": 67,
+   "fiches": 7,
+   "creation": "2026-10-14",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    13,
+    34,
+    32,
+    75,
+    84
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 369,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:45:14+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "shop.unfogged.co",
+  "produit": "Electrostatic Whiteboard",
+  "fiche": "https://shop.unfogged.co/products/electrostatic-whiteboard",
+  "prix": 35,
+  "devise": "USD",
+  "niche": "Electronics & Tech",
+  "passe": "C11 resserrer niche Électronique × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h45) p1",
+  "tt": {
+   "ads": 63,
+   "fiches": 2,
+   "creation": "2026-08-26",
+   "w1": "2026-10-19",
+   "visites": 3662,
+   "courbe": [
+    47,
+    42,
+    54,
+    62
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 370,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:45:14+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nigeria.greenbay.market",
+  "produit": "Samsung Series 5 UE32J5600AK 32\" 1080p HD LED Smart TV - USED",
+  "fiche": "https://nigeria.greenbay.market/products/samsung-ue32j5600ak-32-inch-tv-pre-loved",
+  "prix": 157500,
+  "devise": "NGN",
+  "niche": "Electronics & Tech",
+  "passe": "C11 resserrer niche Électronique × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h45) p1",
+  "tt": {
+   "ads": 61,
+   "fiches": 164,
+   "creation": "2026-09-11",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    3,
+    8,
+    20,
+    49,
+    54,
+    59,
+    60
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 371,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:45:14+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "importacionchina-2.myshopify.com",
+  "produit": "POWER-MINI™ 22.5W Mini Powerbank de Carga Rápida",
+  "fiche": "https://importacionchina-2.myshopify.com/products/power-mini%E2%84%A2-22-5w-mini-powerbank-de-carga-rapida",
+  "prix": 89900,
+  "devise": "COP",
+  "niche": "Electronics & Tech",
+  "passe": "C11 resserrer niche Électronique × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h45) p1",
+  "tt": {
+   "ads": 60,
+   "fiches": 8,
+   "creation": "2026-10-16",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    24,
+    79,
+    32,
+    15,
+    29
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 372,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:45:14+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "roomixecommerce.myshopify.com",
+  "produit": "Porta Cepillos Esterilizador UV",
+  "fiche": "https://roomixecommerce.myshopify.com/products/porta-cepillo-esterilizaro-uv",
+  "prix": 879,
+  "devise": "MXN",
+  "niche": "Electronics & Tech",
+  "passe": "C11 resserrer niche Électronique × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h45) p1",
+  "tt": {
+   "ads": 58,
+   "fiches": 12,
+   "creation": "2026-10-27",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    4,
+    22,
+    54
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 373,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:45:14+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "fumter.com",
+  "produit": "🎮 HomeArcade Gaming System",
+  "fiche": "https://fumter.com/products/homearcade-gaming-system",
+  "prix": 39.99,
+  "devise": "USD",
+  "niche": "Electronics & Tech",
+  "passe": "C11 resserrer niche Électronique × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h45) p1",
+  "tt": {
+   "ads": 56,
+   "fiches": 8,
+   "creation": "2026-08-26",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    0,
+    0,
+    0,
+    1,
+    5,
+    2,
+    1,
+    1,
+    47,
+    44,
+    42
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 374,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:45:14+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "vpyzys-z6.myshopify.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "BOB",
+  "niche": "Electronics & Tech",
+  "passe": "C11 resserrer niche Électronique × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h45) p1",
+  "tt": {
+   "ads": 51,
+   "fiches": 32,
+   "creation": "2026-09-30",
+   "w1": "2026-09-28",
+   "visites": 5517,
+   "courbe": [
+    12,
+    53,
+    74,
+    69,
+    46,
+    32,
+    24
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 375,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:45:14+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "iletaitunefoisnous.fr",
+  "produit": "Film d'animation personnalisé",
+  "fiche": "https://iletaitunefoisnous.fr/products/film-danimation-personnalise",
+  "prix": 29.99,
+  "devise": "EUR",
+  "niche": "Electronics & Tech",
+  "passe": "C11 resserrer niche Électronique × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h45) p1",
+  "tt": {
+   "ads": 50,
+   "fiches": 6,
+   "creation": "2026-09-23",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    8,
+    15,
+    38
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 376,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:45:14+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ranlilo.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Electronics & Tech",
+  "passe": "C11 resserrer niche Électronique × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h45) p1",
+  "tt": {
+   "ads": 47,
+   "fiches": null,
+   "creation": "2026-11-03",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    3,
+    29
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 377,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:45:14+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "letbbuy.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Electronics & Tech",
+  "passe": "C11 resserrer niche Électronique × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h45) p1",
+  "tt": {
+   "ads": 46,
+   "fiches": null,
+   "creation": "2026-10-15",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    4,
+    41,
+    59
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 378,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:45:14+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ihsan-usa.com",
+  "produit": "IHSANBOX - The Qur'anic Speaker",
+  "fiche": "https://ihsan-usa.com/products/ihsanbox",
+  "prix": 39.9,
+  "devise": "USD",
+  "niche": "Electronics & Tech",
+  "passe": "C11 resserrer niche Électronique × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h45) p1",
+  "tt": {
+   "ads": 46,
+   "fiches": 35,
+   "creation": "2026-10-01",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    28,
+    38,
+    42,
+    25,
+    29,
+    42
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 379,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:45:14+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
