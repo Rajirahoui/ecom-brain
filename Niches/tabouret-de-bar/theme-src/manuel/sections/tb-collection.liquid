@@ -21,6 +21,22 @@
       <div class="tb-coll-seo-corps">{{ collection.metafields.tbar.texte_bas.value }}</div>
     </details>
   {%- endif -%}
+  {%- comment -%} FAQ de la collection (metafields tbar.faq_titre + tbar.faq, lignes « question|réponse ») : titre en H2, questions en H3 (règle de Raji, 14/11). Une FAQ différente par page. {%- endcomment -%}
+  {%- if collection.metafields.tbar.faq != blank -%}
+    {%- assign lignes_faq = collection.metafields.tbar.faq.value | newline_to_br | split: '<br />' -%}
+    <div class="tb-coll-faq" id="faq">
+      <h2>{{ collection.metafields.tbar.faq_titre.value | escape }}</h2>
+      {%- for ligne in lignes_faq -%}{%- assign l = ligne | strip -%}{%- if l != blank -%}{%- assign q = l | split: '|' -%}
+        <details><summary><h3>{{ q[0] | strip | escape }}</h3></summary><p>{{ q[1] | strip | escape }}</p></details>
+      {%- endif -%}{%- endfor -%}
+    </div>
+    {%- capture questions_ld -%}
+      {%- for ligne in lignes_faq -%}{%- assign l = ligne | strip -%}{%- if l != blank -%}{%- assign q = l | split: '|' -%}
+        {"@type": "Question", "name": {{ q[0] | strip | json }}, "acceptedAnswer": {"@type": "Answer", "text": {{ q[1] | strip | json }}}},
+      {%- endif -%}{%- endfor -%}
+    {%- endcapture -%}
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{{ questions_ld | strip | remove_last: ',' }}]}</script>
+  {%- endif -%}
 </section>
 {% schema %}
 { "name": "Collection (maquette)", "settings": [] }

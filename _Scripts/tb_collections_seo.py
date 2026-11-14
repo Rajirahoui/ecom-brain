@@ -2,14 +2,24 @@
 
 Source : une fiche Markdown par collection dans Niches/tabouret-de-bar/collections-seo/<handle>.md
     ---
-    seo_titre: "…"          (title, 60 caractères au plus)
+    seo_titre: "…"          (title, 60 caractères affichés au plus)
     seo_description: "…"    (meta description, 110 à 155 caractères)
     intro: "…"              (texte sous le H1, Markdown réduit)
-    bouton: "…"             (libellé du bouton « Voir + » du texte du bas)
+    bouton: "…"             (libellé du bouton du texte du bas)
     ---
-    ## H2 / ### H3 / paragraphes / **gras** / [ancre](/collections/…)
+    ## H2 / ### H3 / #### H4 / paragraphes / **gras** / [ancre](/collections/…)   ← texte du bas, replié
 
-Envoi : descriptionHtml (intro), seo, metafields tbar.texte_bas (HTML) et tbar.texte_bas_bouton.
+    <!-- faq -->
+
+    ## Titre de la FAQ (H2)
+    ### Question (H3)
+    Réponse.
+
+Règles de Raji (14/11) : 4 H2 ou plus dans le texte, des H4 (toujours sous un H3), puis une FAQ propre
+à chaque page, titre en H2 et questions en H3. Le mot-clé de la collection dans chaque Hn.
+
+Envoi : descriptionHtml (intro), seo, metafields tbar.texte_bas (HTML), tbar.texte_bas_bouton,
+tbar.faq_titre et tbar.faq (lignes « question|réponse », comme les fiches produits).
 Design : docs/superpowers/specs/2026-11-13-tabouret-collections-seo-design.md
 
 Usage : python -I _Scripts/tb_collections_seo.py [handle …] [--push]
@@ -31,12 +41,22 @@ import shopify_admin as sa  # noqa: E402
 RACINE = Path(__file__).resolve().parent.parent
 SOURCES = RACINE / "Niches/tabouret-de-bar/collections-seo"
 BUILD_SECTIONS = RACINE / "Niches/tabouret-de-bar/theme-src/build/sections"
+FICHES = RACINE / "Niches/tabouret-de-bar/fiches-produits"
 XLSX = RACINE / "04_CERVEAU_NICHE_ET_SOURCING/Recherches/2026-11-02 — Mots-clés tabouret de bar (SEMrush FR).xlsx"
 
 INTERDITS = ["livraison", "gratuit", "garantie", "fait main", "[", "data-start"]
 BASES = {"tabouret-de-bar": r"\btabourets?( hauts?)? de bar\b", "chaise-de-bar": r"\bchaises?( hautes?)? de bar\b"}
 MOTS_VIDES = {"et", "en", "avec", "cm"}
 MARQUE = "Le Tabouret de Bar"  # layout/tb.liquid ajoute « · Le Tabouret de Bar » au title qui ne le contient pas
+MARQUEUR_FAQ = "<!-- faq -->"
+
+# Bornes (14/11) : texte du bas et FAQ
+H2_MIN, H2_MAX = 4, 6
+MOTS_MIN, MOTS_MAX = 400, 900
+GRAS_MIN, GRAS_MAX = 8, 16
+LIENS_MAX = 5
+FAQ_MIN, FAQ_MAX = 4, 6
+REPONSE_MIN, REPONSE_MAX = 15, 90
 
 
 @dataclass(frozen=True)
@@ -47,9 +67,28 @@ class Source:
     intro: str
     bouton: str
     corps: str
+    faq_titre: str = ""
+    faq: tuple = ()  # ((question, réponse), …)
 
 
 # --- lecture -----------------------------------------------------------------
+
+def _lire_faq(bloc: str) -> tuple[str, tuple]:
+    titre, faq, q, rep = "", [], None, []
+    for morceau in re.split(r"\n\s*\n", bloc.strip()):
+        morceau = " ".join(morceau.split())
+        if morceau.startswith("### "):
+            if q is not None:
+                faq.append((q, " ".join(rep)))
+            q, rep = morceau[4:], []
+        elif morceau.startswith("## "):
+            titre = morceau[3:]
+        elif morceau:
+            rep.append(morceau)
+    if q is not None:
+        faq.append((q, " ".join(rep)))
+    return titre, tuple(faq)
+
 
 def lire_source(p: Path) -> Source:
     texte = p.read_text(encoding="utf-8")
@@ -58,7 +97,9 @@ def lire_source(p: Path) -> Source:
     for ligne in entete.strip().splitlines():
         cle, _, valeur = ligne.partition(":")
         champs[cle.strip()] = json.loads(valeur.strip())
-    return Source(handle=p.stem, corps=corps.strip(), **champs)
+    corps, _, bloc_faq = corps.partition(MARQUEUR_FAQ)
+    faq_titre, faq = _lire_faq(bloc_faq) if bloc_faq else ("", ())
+    return Source(handle=p.stem, corps=corps.strip(), faq_titre=faq_titre, faq=faq, **champs)
 
 
 @lru_cache(maxsize=1)
@@ -104,6 +145,19 @@ def hn_accueil() -> list[str]:
     return hn
 
 
+def questions_ailleurs() -> list[str]:
+    """Questions déjà posées ailleurs sur le site : FAQ de l'accueil et FAQ des fiches produits."""
+    q = []
+    faq_accueil = BUILD_SECTIONS / "tb-faq.liquid"
+    if faq_accueil.exists():
+        q += [re.sub(r"<[^>]+>", "", s).strip()
+              for s in re.findall(r"<summary[^>]*>(.*?)</summary>", faq_accueil.read_text(encoding="utf-8"), re.S)]
+    for f in sorted(FICHES.glob("*.json")):
+        for ligne in json.loads(f.read_text(encoding="utf-8")).get("faq", []):
+            q.append(ligne.split("|")[0].strip())
+    return [x for x in q if x]
+
+
 # --- conversion --------------------------------------------------------------
 
 def _en_ligne(t: str) -> str:
@@ -116,13 +170,20 @@ def md_vers_html(md: str) -> str:
     out = []
     for bloc in re.split(r"\n\s*\n", md.strip()):
         bloc = " ".join(bloc.split())
-        if bloc.startswith("### "):
-            out.append(f"<h3>{_en_ligne(bloc[4:])}</h3>")
-        elif bloc.startswith("## "):
-            out.append(f"<h2>{_en_ligne(bloc[3:])}</h2>")
+        if not bloc:
+            continue
+        m = re.match(r"(#{2,4}) (.*)", bloc)
+        if m:
+            n = len(m.group(1))
+            out.append(f"<h{n}>{_en_ligne(m.group(2))}</h{n}>")
         else:
             out.append(f"<p>{_en_ligne(bloc)}</p>")
     return "".join(out)
+
+
+def faq_en_lignes(src: Source) -> str:
+    """Valeur du metafield tbar.faq : une ligne « question|réponse » par question."""
+    return "\n".join(f"{q}|{r}" for q, r in src.faq)
 
 
 def normaliser(t: str) -> str:
@@ -158,8 +219,19 @@ def porte_mot_cle(texte: str, handle: str) -> bool:
 
 
 def mots_semantiques_presents(src: Source, sem: list[str]) -> list[str]:
-    t = normaliser(_visible(md_vers_html(src.intro) + md_vers_html(src.corps)))
+    faq = " ".join(f"{q} {r}" for q, r in src.faq)
+    t = normaliser(_visible(md_vers_html(src.intro) + md_vers_html(src.corps)) + " " + faq)
     return [m for m in sem if normaliser(m) in t]
+
+
+def _hierarchie(niveaux: list[str]) -> list[str]:
+    """Pas de niveau sauté : le texte commence par un H2, un H4 suit toujours un H3 de la même section."""
+    err, courant = [], 1
+    for n in map(int, niveaux):
+        if n > courant + 1:
+            err.append(f"hiérarchie : H{n} sans H{n - 1} au-dessus")
+        courant = n
+    return err
 
 
 def controler(src: Source, sem: list[str]) -> list[str]:
@@ -177,25 +249,32 @@ def controler(src: Source, sem: list[str]) -> list[str]:
         err.append(f"intro : {n_strong_intro} <strong> (1 à 2)")
 
     n_mots = len(_visible(corps_html).split())
-    if not 220 <= n_mots <= 400:
-        err.append(f"corps : {n_mots} mots (220 à 400)")
+    if not MOTS_MIN <= n_mots <= MOTS_MAX:
+        err.append(f"corps : {n_mots} mots ({MOTS_MIN} à {MOTS_MAX})")
     titres = re.findall(r"<h([1-6])>(.*?)</h\1>", corps_html)
     niveaux = [n for n, _ in titres]
-    if niveaux.count("2") != 1 or not 2 <= niveaux.count("3") <= 4 or set(niveaux) - {"2", "3"}:
-        err.append(f"corps : structure Hn {niveaux} (1 H2, 2 à 4 H3)")
+    if not H2_MIN <= niveaux.count("2") <= H2_MAX:
+        err.append(f"corps : {niveaux.count('2')} H2 ({H2_MIN} à {H2_MAX})")
+    if "3" not in niveaux:
+        err.append("corps : aucun H3")
+    if "4" not in niveaux:
+        err.append("corps : aucun H4")
+    if set(niveaux) - {"2", "3", "4"}:
+        err.append(f"corps : niveaux interdits {sorted(set(niveaux) - {'2', '3', '4'})}")
+    err += _hierarchie(niveaux)
     for _, t in titres:
         if not porte_mot_cle(_visible(t), h):
             err.append(f"Hn sans mot-clé : {_visible(t)}")
 
     gras = [normaliser(_visible(g)) for g in re.findall(r"<strong>(.*?)</strong>", intro_html + corps_html)]
-    if not 5 <= len(gras) <= 9:
-        err.append(f"<strong> : {len(gras)} (5 à 9)")
+    if not GRAS_MIN <= len(gras) <= GRAS_MAX:
+        err.append(f"<strong> : {len(gras)} ({GRAS_MIN} à {GRAS_MAX})")
     for g in sorted({g for g in gras if gras.count(g) > 1}):
         err.append(f"<strong> en double : {g}")
 
     liens = re.findall(r'href="([^"]+)"', corps_html)
-    if not 1 <= len(liens) <= 4:
-        err.append(f"liens : {len(liens)} (1 à 4)")
+    if not 1 <= len(liens) <= LIENS_MAX:
+        err.append(f"liens : {len(liens)} (1 à {LIENS_MAX})")
     for u in liens:
         m = re.fullmatch(r"/collections/([a-z0-9-]+)", u)
         if not m or m.group(1) not in handles_connus():
@@ -203,7 +282,23 @@ def controler(src: Source, sem: list[str]) -> list[str]:
     if f"/collections/{suivante(h)}" not in liens:
         err.append(f"collection suivante non liée : /collections/{suivante(h)}")
 
-    tout = normaliser(" ".join([intro_txt, _visible(corps_html), src.seo_titre, src.seo_description, src.bouton]))
+    # FAQ : titre H2 et questions H3, chacun avec le mot-clé
+    if not porte_mot_cle(src.faq_titre, h):
+        err.append(f"FAQ : titre sans mot-clé : {src.faq_titre!r}")
+    if not FAQ_MIN <= len(src.faq) <= FAQ_MAX:
+        err.append(f"FAQ : {len(src.faq)} questions ({FAQ_MIN} à {FAQ_MAX})")
+    for q, r in src.faq:
+        if not porte_mot_cle(q, h) or not q.rstrip().endswith("?"):
+            err.append(f"FAQ : question sans mot-clé ou sans « ? » : {q}")
+        n = len(r.split())
+        if not REPONSE_MIN <= n <= REPONSE_MAX:
+            err.append(f"FAQ : réponse de {n} mots ({REPONSE_MIN} à {REPONSE_MAX}) : {q}")
+        if "|" in q + r or "*" in q + r:
+            err.append(f"FAQ : caractère interdit (| ou *) : {q}")
+
+    faq_txt = " ".join(f"{q} {r}" for q, r in src.faq)
+    tout = normaliser(" ".join([intro_txt, _visible(corps_html), src.seo_titre, src.seo_description, src.bouton,
+                                src.faq_titre, faq_txt]))
     for mot in INTERDITS:
         if normaliser(mot) in tout or mot in corps_html:
             err.append(f"texte interdit : {mot}")
@@ -222,16 +317,27 @@ def controler(src: Source, sem: list[str]) -> list[str]:
     return err
 
 
-def controler_site(srcs: list[Source], hn_accueil: list[str]) -> list[str]:
+def controler_site(srcs: list[Source], hn_accueil: list[str], questions_ailleurs: list[str] = ()) -> list[str]:
+    """Aucun titre ni question de FAQ en double sur le site."""
     err, vus = [], {}
     accueil = {normaliser(t) for t in hn_accueil}
+    ailleurs = {normaliser(t) for t in questions_ailleurs}
     for s in srcs:
-        for _, t in re.findall(r"<h([1-6])>(.*?)</h\1>", md_vers_html(s.corps)):
-            n = normaliser(_visible(t))
+        titres = [_visible(t) for _, t in re.findall(r"<h([1-6])>(.*?)</h\1>", md_vers_html(s.corps))]
+        for t in titres:
+            n = normaliser(t)
             if n in accueil:
-                err.append(f"{s.handle} : Hn déjà sur l'accueil : {_visible(t)}")
+                err.append(f"{s.handle} : Hn déjà sur l'accueil : {t}")
             elif n in vus:
-                err.append(f"{s.handle} : Hn déjà sur {vus[n]} : {_visible(t)}")
+                err.append(f"{s.handle} : Hn déjà sur {vus[n]} : {t}")
+            else:
+                vus[n] = s.handle
+        for q, _ in s.faq:
+            n = normaliser(q)
+            if n in ailleurs:
+                err.append(f"{s.handle} : question de FAQ déjà posée ailleurs (accueil ou fiche) : {q}")
+            elif n in accueil or n in vus:
+                err.append(f"{s.handle} : question de FAQ déjà sur {vus.get(n, 'accueil')} : {q}")
             else:
                 vus[n] = s.handle
     return err
@@ -254,12 +360,12 @@ def pousser(srcs: list[Source]) -> None:
         cid = ids[s.handle]
         sa.gql(maj, {"input": {"id": cid, "descriptionHtml": md_vers_html(s.intro),
                                "seo": {"title": s.seo_titre, "description": s.seo_description}}})
-        sa.gql(mf, {"m": [
-            {"ownerId": cid, "namespace": "tbar", "key": "texte_bas", "type": "multi_line_text_field",
-             "value": md_vers_html(s.corps)},
-            {"ownerId": cid, "namespace": "tbar", "key": "texte_bas_bouton", "type": "single_line_text_field",
-             "value": s.bouton},
-        ]})
+        champs = [("texte_bas", "multi_line_text_field", md_vers_html(s.corps)),
+                  ("texte_bas_bouton", "single_line_text_field", s.bouton)]
+        if s.faq:
+            champs += [("faq_titre", "single_line_text_field", s.faq_titre),
+                       ("faq", "multi_line_text_field", faq_en_lignes(s))]
+        sa.gql(mf, {"m": [{"ownerId": cid, "namespace": "tbar", "key": k, "type": t, "value": v} for k, t, v in champs]})
         print("poussé", s.handle)
 
 
@@ -271,7 +377,7 @@ def main(argv: list[str]) -> int:
     erreurs = []
     for s in choisis:
         erreurs += [f"{s.handle} : {e}" for e in controler(s, sem.get(s.handle, []))]
-    erreurs += controler_site(tous, hn_accueil())
+    erreurs += controler_site(tous, hn_accueil(), questions_ailleurs())
     for e in erreurs:
         print(e)
     print(f"{len(choisis)} source(s), {len(erreurs)} erreur(s)")

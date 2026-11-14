@@ -215,3 +215,13 @@ def test_section_sans_metafield_rien():
     s = COLL_SECTION.read_text(encoding="utf-8")
     debut = s.index("if collection.metafields.tbar.texte_bas != blank")
     assert debut < s.index('<details class="tb-coll-seo">') < s.index("endif", debut)
+
+
+def test_section_collection_faq_h2_h3_et_jsonld():
+    s = COLL_SECTION.read_text(encoding="utf-8")
+    debut = s.index("if collection.metafields.tbar.faq != blank")
+    assert s.index('<details class="tb-coll-seo">') < debut  # la FAQ vient après le texte du bas
+    faq = s[debut:s.index("{% schema %}")]
+    assert "<h2" in faq and "collection.metafields.tbar.faq_titre" in faq
+    assert "<summary><h3>" in faq.replace(" ", "")  or "<summary><h3" in faq
+    assert '"@type": "FAQPage"' in faq and "| json" in faq
