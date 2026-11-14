@@ -1,0 +1,192 @@
+{
+ "url": "https://www.temu.com/fr-en/46-2-x-59-8-x-96-5-cm-natural-rattan--bar-stool-set-of-2-with-chenille-seat-wooden-frame-metal-base-for--lovers-kitchen-cafe-warm-stable-g-604192810862234.html",
+ "goodsId": 604192810862234,
+ "name": "Lot de 2 tabourets de bar 46,2 x 59,8 x 96,5 cm en rotin naturel et style industriel chic avec assise en chenille, cadre en bois, base en métal – Pour les amateurs de style scandinave, cuisine, café – Chaleureux et stables",
+ "price": "112,97€",
+ "sold": 0,
+ "gallery": [
+  "https://img-eu.kwcdn.com/local-goods-img/ab0e87a8/050fd3c5-33dc-42e1-8dd1-446ad5fd3e49/28d9048684cc9f14ee7c9f68a2b95dee.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/f21ed79a/5ac391da-226c-4a40-a1d0-ee9ac53cb231/8ffd43640d196c55566066ca4f728b12.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/e06f77c5/a804a69b-0321-4387-97c9-7ac80d5c4a2d/0a97a3dae6a1b11d4dbc53e3839b6d3b.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/62a9842d/f763d39b-cb91-441f-825e-d59acaeaead4/3310c6ea3c907467c2c70ede13698d95.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/1c1581fc/afe4cfb6-0f33-4adf-ba6d-1996cf478d5e/d40d18305bd80ee33d8ea163215a8c0c.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/cde2af82/ad44a7cb-7a3f-4916-8577-fbf6cd9fbdc3/5021a4501c1cd74e8675a1ab0c2c2150.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/32245dc6/242b568a-8b70-4e9a-9447-58799600c43d/c7b8815d457f63a8473742b37f7c555c.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/525f871c/c034bc8a-c7e8-4d14-b7f2-a98b3d2acda2/0e87ede86dba20cd988a881fe82bac54.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/a3e6d76d/d48412fa-5856-4346-aeef-98ee08509b89/7efb52c081462392406fecaf2030f6ba.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/8bf2aca8/40057322-0fb2-4a89-b306-c3c4d58213e5/a98ad2d94a72345c0fa346326de53810.jpeg.a.jpg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Autre matériel",
+    "Panneau à base de bois"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Matériau du siège",
+   "values": [
+    "Faux cuir"
+   ],
+   "refPid": 684,
+   "referenceId": 0
+  },
+  {
+   "key": "Caractéristiques du tabouret de bar",
+   "values": [
+    "Ajustable"
+   ],
+   "refPid": 685,
+   "referenceId": 0
+  },
+  {
+   "key": "Matériau du cadre",
+   "values": [
+    "Métal"
+   ],
+   "refPid": 186,
+   "referenceId": 0
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Contemporain"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Espèces d'arbres",
+   "values": [
+    "Bois dur"
+   ],
+   "refPid": 4097,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Type de formation de bois",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 4098,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Propriétés de la batterie",
+   "values": [
+    "Sans batterie"
+   ],
+   "refPid": 2153,
+   "referenceId": 0
+  },
+  {
+   "key": "Assemblé ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 6495,
+   "referenceId": 0
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "VXM0Q35961"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "Guangdong, China"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "text": "· Design du milieu du siècle, complète parfaitement les styles d'intérieur scandinave, Wabi-Sabi et industriel\nDossier en rotin naturel avec un cadre en bois massif, respirant et élégamment conçu\nCoussin de siège en chenille beige, doucement rembourré, doux pour la peau et confortable pour de longues séances assises\nCadre robuste en métal noir avec repose-pieds intégré, durable, sans rouille et porteur\nConception à pieds fins peu encombrante, idéale pour les îlots de cuisine, les bars à domicile, les cafés et les espaces de travail\nCet ensemble de 2 tabourets de bar en rotin de style Mid-Century est le choix idéal pour ceux qui apprécient une esthétique élégante et un confort d'assise élevé. Il combine harmonieusement des matériaux naturels avec un charme industriel : le dossier présente une structure en bois massif avec du rotin naturel tressé, offrant un aspect chaleureux et accueillant ainsi qu'une excellente circulation de l'air\nLe siège est recouvert d'un tissu chenille doux et respectueux de la peau de couleur beige neutre, garantissant un confort élevé même après des heures d'assise. Le cadre robuste en métal noir thermolaqué est sans rouille, facile à entretenir et très stable, tandis que le repose-pieds carré intégré améliore encore le confort\nGrâce à leur conception à pieds fins qui permet de gagner de la place, les tabourets peuvent facilement se glisser sous les comptoirs ou les îlots de cuisine. Ils s'intègrent parfaitement à divers styles d'intérieur, les rendant adaptés à la fois à un usage privé dans un bar à domicile ou un îlot de cuisine, ainsi qu'à un usage commercial dans les cafés, restaurants ou bureaux en tant que chaises de conversation"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/16405783/dd48d728-bfd1-4e8f-9173-43f9f9e0a417/28d9048684cc9f14ee7c9f68a2b95dee.jpeg.a.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/dc56a5da/9cbefe8f-5a3f-4158-9c22-7d3ea311c244/8ffd43640d196c55566066ca4f728b12.jpeg.a.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/8ece5b14/c994569c-3ede-48ed-950d-eea8973c2ba0/0a97a3dae6a1b11d4dbc53e3839b6d3b.jpeg.a.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/597a00c8/54dd5444-746f-4fdb-abd8-19cffccfe63d/3310c6ea3c907467c2c70ede13698d95.jpeg.a.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/e7ce4db6/1b9223ea-1494-4d33-b005-27ab62325803/d40d18305bd80ee33d8ea163215a8c0c.jpeg.a.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/75c9e1d7/45547303-0fcb-4436-9962-83abb230ebbc/5021a4501c1cd74e8675a1ab0c2c2150.jpeg.a.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/a823e2f3/f8992ca7-e05d-470e-a357-97824a760bbd/c7b8815d457f63a8473742b37f7c555c.jpeg.a.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/ef91ae58/ab833262-15d4-4ce9-9beb-831e7dc4a610/0e87ede86dba20cd988a881fe82bac54.jpeg.a.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/fd8462c2/2925f46a-ec3b-438d-9ce1-cf8ed9104302/7efb52c081462392406fecaf2030f6ba.jpeg.a.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/78a39839/65063f4c-038d-4403-b97e-6dd626f4f2f9/a98ad2d94a72345c0fa346326de53810.jpeg.a.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/dcae003b/8de55244-143b-49ab-9ade-605276b922e0/bdd9df69a7ccf512ef977a253d1d687c.jpeg.a.jpg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Articles:Ivoire + Chenille-2",
+   "price": "112,97€",
+   "stock": 53
+  }
+ ],
+ "review": {},
+ "reviews": []
+}

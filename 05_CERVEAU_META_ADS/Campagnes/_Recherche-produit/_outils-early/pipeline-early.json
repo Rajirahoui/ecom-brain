@@ -49149,9 +49149,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:04:52+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=beatboxstore-store.myshopify.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-21"
  },
  {
   "domaine": "tomtestugan.se",
@@ -49175,9 +49187,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:04:52+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=tomtestugan.se",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-21"
  },
  {
   "domaine": "mikroskopet.shop",
@@ -49227,9 +49251,23 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:04:52+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 4,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-06",
+   "liens": "4× 0ebnuy-gd.myshopify.com/products/carro-dron-2-en-1 (page Centter)",
+   "note": "vers la fiche, trop petit, trop jeune",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=0ebnuy-gd.myshopify.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-06"
  },
  {
   "domaine": "aeropapier.fr",
@@ -49252,9 +49290,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:04:52+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=aeropapier.fr",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-21"
  },
  {
   "domaine": "torinokids.pl",
@@ -49277,9 +49327,23 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:04:52+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 14,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-13",
+   "liens": "compteur 15, 14 lues (page TorinoKids) : 5× torinokids.pl/products/magnetyczny-tor-torinokids, 9 sans lien lisible",
+   "note": "vers la fiche, trop petit, trop jeune (toutes du 13/11)",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=torinokids.pl",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-13"
  },
  {
   "domaine": "lunemya.com",
@@ -49303,9 +49367,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-13T23:04:52+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=lunemya.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "raison": "hors règles : cosmétique (set de stylos de nail art pour manucure), et 0 pub active"
  },
  {
   "domaine": "poffilo.shop",
@@ -49329,9 +49405,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:09:35+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=poffilo.shop",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-21"
  },
  {
   "domaine": "cubixo.lat",
@@ -49355,9 +49443,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:09:35+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=cubixo.lat",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-21"
  },
  {
   "domaine": "akiloyuncaklari.com",
@@ -49381,9 +49481,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:09:35+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=akiloyuncaklari.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-21"
  },
  {
   "domaine": "squishworld.uk",
@@ -59373,10 +59485,28 @@
    ]
   },
   "priorite": "haute",
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T00:33:36+01:00",
   "par": "session principale (TT sans agent)",
-  "note": "biostimulant pour plantes : 380 ads TT au total en 3 semaines (100 la semaine du 26/10), boutique créée le 24/10 : probablement trop jeune, à voir en premier"
+  "note": "biostimulant pour plantes : 380 ads TT au total en 3 semaines (100 la semaine du 26/10), boutique créée le 24/10 : probablement trop jeune, à voir en premier",
+  "meta": {
+   "actives": 59,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "inactives": 416,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-09",
+   "liens": "compteur 60, 60 lues : 59× laradacina.ro/products/radacini-puternice-1l-biostimulator (page LaRadacina.ro, toutes du 09/11 au 13/11), 1× bloomgarden.ro (autre annonceur)",
+   "inactives_detail": "compteur 416, 90 lues dont 73 de LaRadacina.ro (depuis le 09/10) : 33× l'accueil, articles du blog (calendrier des arbres fruitiers, culture du noyer…), 4× la fiche du biostimulant",
+   "plus_ancien_vendeur": "mot-clé « Rădăcini Puternice » : compteur 163, 88 lues, 20 de plus d'1 mois et 9 de plus de 3 mois ; d'autres stimulateurs de racines en Roumanie : agrotop.ro (06/06), gazonul.ro (10/06), zonashop.ro (18/06), ricinus.ro (02/07), growcasa.ro (9 actives, 22/09), reduslamaxim.com « RootX » (12 actives, 30/10), kleinplante.ro, verdeplant.ro",
+   "autres_domaines_marque": "aucun (la page LaRadacina.ro ne pointe que vers laradacina.ro, fb et instagram)",
+   "note": "trop jeune (1re pub active le 09/11) et inactives > 3 × les actives",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=laradacina.ro",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "raison": "inactives > 3 × (416 inactives contre 60 actives ; LaRadacina.ro diffuse depuis le 09/10, surtout vers l'accueil et le blog) ; 0 pub active de plus d'1 mois (toutes du 09/11 au 13/11) ; stimulateurs de racines déjà en pub en Roumanie depuis juin"
  },
  {
   "domaine": "thereadshine.com",
@@ -59408,10 +59538,22 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T00:33:36+01:00",
   "par": "session principale (TT sans agent)",
-  "note": "125 ads TT au total depuis le 24/08"
+  "note": "125 ads TT au total depuis le 24/08",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=thereadshine.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-21"
  },
  {
   "domaine": "notablu.se",
@@ -59471,10 +59613,25 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T00:33:36+01:00",
   "par": "session principale (TT sans agent)",
-  "note": "robot aspirateur, 122 ads TT au total depuis le 24/08"
+  "note": "robot aspirateur, 122 ads TT au total depuis le 24/08",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": false,
+   "plus_ancienne_pub": "2026-11-08",
+   "liens": "0 vers vitrez.com ; le mot-clé ne montre que 50 actives (compteur 50) de la page « Formelle » vers l'ACCUEIL de vitrez-cz.com, toutes depuis le 08/11",
+   "autres_domaines_marque": "vitrez-cz.com (50 actives vers l'accueil, depuis le 08/11, page Formelle)",
+   "note": "0 pub vers le domaine ; marque sur vitrez-cz.com, trop jeune, liens vers l'accueil",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=vitrez.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-08"
  },
  {
   "domaine": "zoldavita.top",
@@ -59592,10 +59749,22 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T00:33:36+01:00",
   "par": "session principale (TT sans agent)",
-  "note": "cadre 3D voiture, 122 ads TT au total ; vérifier s'il est personnalisé"
+  "note": "cadre 3D voiture, 122 ads TT au total ; vérifier s'il est personnalisé",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=shopvetta.de",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-21"
  },
  {
   "domaine": "nuitova.com",
@@ -59628,10 +59797,22 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T00:33:36+01:00",
   "par": "session principale (TT sans agent)",
-  "note": "oreiller ergonomique enfant, FR : 117 ads TT au total depuis le 17/08 (concurrent de liloucha, dododoux, ergolune)"
+  "note": "oreiller ergonomique enfant, FR : 117 ads TT au total depuis le 17/08 (concurrent de liloucha, dododoux, ergolune)",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "liens_ok": null,
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=nuitova.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-11-21"
  },
  {
   "domaine": "polshine.com",
@@ -59696,10 +59877,24 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T00:33:36+01:00",
   "par": "session principale (TT sans agent)",
-  "note": "101 ads TT au total"
+  "note": "101 ads TT au total",
+  "meta": {
+   "actives": 10,
+   "plus_1_mois": 4,
+   "couleur": "orange",
+   "avant_J90": 0,
+   "liens_ok": false,
+   "plus_ancienne_pub": "2026-09-22",
+   "liens": "10× stampifypizza.com/de (accueil allemand, page « Stampify Pizza Mold »)",
+   "note": "liens vers l'accueil, trop petit",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=stampifypizza.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "raison": "liens vers l'accueil (10 actives, toutes vers stampifypizza.com/de, depuis le 22/09) ; trop petit"
  },
  {
   "domaine": "pestprohome.com",
@@ -59766,10 +59961,25 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T00:33:36+01:00",
   "par": "session principale (TT sans agent)",
-  "note": "156 ads TT au total, courbe régulière depuis le 31/08"
+  "note": "156 ads TT au total, courbe régulière depuis le 31/08",
+  "meta": {
+   "actives": 3,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": false,
+   "plus_ancienne_pub": "2026-11-05",
+   "liens": "3× montelve.com/products/airdry (page Montelve), 0 vers la fiche MONTELVE S9 (/products/montelve)",
+   "note": "pubs vers un autre produit, trop petit, trop jeune",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=montelve.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  },
+  "revoir_le": "2026-12-05",
+  "produit_pubs": "« AirDry » (montelve.com/products/airdry, nature à préciser)"
  },
  {
   "domaine": "gloween-store.myshopify.com",
@@ -62184,6 +62394,342 @@
   "priorite": "basse",
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T01:03:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kaverecar.online",
+  "produit": "3D  Car Mats – Full Set",
+  "fiche": "https://kaverecar.online/products/car-mats",
+  "prix": 39.9,
+  "devise": "GBP",
+  "niche": "Automotive",
+  "passe": "site : Automotive 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 2,
+   "creation": "2026-09-14",
+   "w1": "2026-09-14",
+   "visites": 65555,
+   "courbe": [
+    2,
+    6,
+    4,
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:08:18+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ulgavia.pl",
+  "produit": "Poduszka żelowa Ulgavia",
+  "fiche": "https://ulgavia.pl/products/ulgavia",
+  "prix": 199.99,
+  "devise": "PLN",
+  "niche": "Automotive",
+  "passe": "site : Automotive 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 3,
+   "creation": "2026-09-30",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    8,
+    21,
+    4,
+    4,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:08:18+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "odelmo.com",
+  "produit": "Kit Premium Iluminación Ambiental LED RGB",
+  "fiche": "https://odelmo.com/products/leds-coche",
+  "prix": 32.97,
+  "devise": "EUR",
+  "niche": "Automotive",
+  "passe": "site : Automotive 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 1)",
+  "tt": {
+   "ads": 2,
+   "fiches": 1,
+   "creation": "2026-09-22",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    3,
+    4,
+    0,
+    2,
+    3,
+    2,
+    2
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:08:18+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tiersanft.de",
+  "produit": "Tiersanft™ Klappbare Auto-Hundetreppe für große Hunde",
+  "fiche": "https://tiersanft.de/products/auto-hundetreppe",
+  "prix": 99.9,
+  "devise": "EUR",
+  "niche": "Automotive",
+  "passe": "site : Automotive 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 1)",
+  "tt": {
+   "ads": 1,
+   "fiches": 1,
+   "creation": "2026-09-19",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    2,
+    2,
+    4,
+    5,
+    3,
+    0,
+    3,
+    2
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:08:18+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ovyred.com",
+  "produit": "Ovyred Notfallhammer",
+  "fiche": "https://ovyred.com/products/notfallhammer",
+  "prix": 45,
+  "devise": "EUR",
+  "niche": "Automotive",
+  "passe": "site : Automotive 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 3,
+   "creation": "2026-08-15",
+   "w1": "2026-08-10",
+   "visites": 0,
+   "courbe": [
+    8,
+    6,
+    1,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:08:18+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "shopmainola.com",
+  "produit": "Mainola Gel Cushion",
+  "fiche": "https://shopmainola.com/products/gel-support-cushion",
+  "prix": 49.9,
+  "devise": "GBP",
+  "niche": "Automotive",
+  "passe": "site : Automotive 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-09-19",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    5,
+    1,
+    0,
+    0
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:08:18+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "getdriveplus.com",
+  "produit": "CarPlay Display",
+  "fiche": "https://getdriveplus.com/products/carplay-display",
+  "prix": 749,
+  "devise": "DKK",
+  "niche": "Automotive",
+  "passe": "site : Automotive 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 1)",
+  "tt": {
+   "ads": 1,
+   "fiches": 1,
+   "creation": "2026-10-01",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    8,
+    3,
+    0
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:08:18+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "modla.es",
+  "produit": "AirPump Pro JN-058™ – Inflador Portátil Automático 150 PSI",
+  "fiche": "https://modla.es/products/compresor-portable-air-compressor-inflator-wheels-car-150-psi",
+  "prix": 44.9,
+  "devise": "EUR",
+  "niche": "Automotive",
+  "passe": "site : Automotive 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 1,
+   "creation": "2026-08-28",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    6,
+    4,
+    2,
+    2,
+    2,
+    1,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:08:18+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ovyrel.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "CHF",
+  "niche": "Automotive",
+  "passe": "site : Automotive 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 3,
+   "creation": "2026-08-17",
+   "w1": "2026-08-17",
+   "visites": 0,
+   "courbe": [
+    10,
+    2,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:08:18+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "selego.ro",
+  "produit": "Set Profesional de Scule și Accesorii. 110 Piese + bormașină",
+  "fiche": "https://selego.ro/products/set-profesional-de-scule-%C8%99i-accesorii-110-piese-borma%C8%99ina",
+  "prix": 99,
+  "devise": "RON",
+  "niche": "Automotive",
+  "passe": "site : Automotive 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 3,
+   "creation": "2026-09-27",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:08:18+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "noxalya-2.myshopify.com",
+  "produit": "LED Ambiance Intérieure – Noxalya™",
+  "fiche": "https://noxalya-2.myshopify.com/products/led-ambiance-interieure-noxalya%E2%84%A2",
+  "prix": 19.99,
+  "devise": "EUR",
+  "niche": "Automotive",
+  "passe": "site : Automotive 0-9 ads (créées depuis le 15/08, ≤ 5 fiches, tri spend, page 1)",
+  "tt": {
+   "ads": 0,
+   "fiches": 4,
+   "creation": "2026-08-24",
+   "w1": "2026-08-24",
+   "visites": 0,
+   "courbe": [
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T01:08:18+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
