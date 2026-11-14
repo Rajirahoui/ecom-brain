@@ -31,7 +31,7 @@
 - Une fondation cylindrique en acier robuste avec un revêtement noir mat, dotée d'une fonction pivotante et d'un réglage de la hauteur. Le siège est rembourré et recouvert de Leathaire.
 - La hauteur du tabouret est ajustable et l'assise peut pivoter.
 
-## Avis clients (4 lus sur 132, note 4.8 ; boutique 4.7 sur 799 avis)
+## Avis clients — 129 récupérés sur 132, 14 photos : voir avis.md
 
 - 5★ Chloe Turquety (le 17 avr. 2026, Beige Classique) : « matière agréable, montage facile rendu nien »
 - 5★ Nanie (le 14 mars 2026, Gris foncé) : « Superbe effet, très confortables et faciles à monter pour ces chaises de cuisine. Prix défiant toute concurrence. »
