@@ -67843,5 +67843,28 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T04:38:15+01:00",
   "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "memicam.com",
+  "produit": "Memicam — mini appareil photo rétro",
+  "fiche": "https://memicam.com/products/memicam",
+  "prix": 34.99,
+  "devise": "EUR",
+  "niche": "sans niche",
+  "passe": "site : nouveautés (créées depuis le 01/11), ≤ 5 fiches, 10-29 ads, tri spend, page 1",
+  "tt": {
+   "ads": 12,
+   "fiches": 1,
+   "creation": "2026-11-08",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    16
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T04:43:14+01:00",
+  "par": "session principale (TT sans agent)"
  }
 ]
