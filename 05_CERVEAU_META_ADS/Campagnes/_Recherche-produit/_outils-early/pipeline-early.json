@@ -29472,10 +29472,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": -23000
  },
  {
   "domaine": "fennlabs.store",
@@ -32452,10 +32453,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": -23000
  },
  {
   "domaine": "oloma.de",
@@ -82793,9 +82795,22 @@
   },
   "priorite": "coachs",
   "rang": -29000,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T16:07:21+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 209,
+   "lues": 130,
+   "plus_ancienne": "2026-10-23",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T00:35+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=filnous.com"
+  },
+  "revoir_le": "2026-11-23",
+  "note_meta": "FR, textile brodé personnalisé, depuis le 23/10"
  },
  {
   "domaine": "novabin-gn.com",
@@ -82822,9 +82837,21 @@
   },
   "priorite": "coachs",
   "rang": -29000,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T16:07:21+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 238,
+   "lues": 100,
+   "plus_ancienne": "2026-10-11",
+   "plus_1_mois": 24,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T00:35+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=novabin-gn.com"
+  },
+  "note_meta": "généraliste (chlorophylle, push-up, bandeau…)"
  },
  {
   "domaine": "mrsmile.shop",
@@ -83322,7 +83349,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 246,
+  "rang": -23000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:07:21+01:00",
   "par": "session principale (TT sans agent)"
@@ -83354,7 +83381,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 247,
+  "rang": -23000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:07:21+01:00",
   "par": "session principale (TT sans agent)"
@@ -83437,7 +83464,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 250,
+  "rang": -23000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:07:21+01:00",
   "par": "session principale (TT sans agent)"
@@ -83466,7 +83493,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 251,
+  "rang": -23000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:07:21+01:00",
   "par": "session principale (TT sans agent)"
@@ -84110,9 +84137,21 @@
   },
   "priorite": "coachs",
   "rang": -29000,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T16:26:33+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 279,
+   "lues": 100,
+   "plus_ancienne": "2026-10-20",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T00:35+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=merryhearth.com"
+  },
+  "note_meta": "généraliste Noël"
  },
  {
   "domaine": "grandeurpath.com",
@@ -84217,8 +84256,8 @@
  },
  {
   "domaine": "piumetta.com",
-  "produit": "Piumetta™ 2 az 1-ben paplan, amely feleslegessé teszi az ágyneműhuzatot",
-  "fiche": "https://piumetta.com/products/piumetta-2-az-1-ben-paplan",
+  "produit": "Couette 2 en 1 sans housse (multi-pays) + bague cœur",
+  "fiche": "https://piumetta.com/hu/products/piumetta-2-az-1-ben-paplan",
   "prix": 74.99,
   "devise": "EUR",
   "niche": "Home & Garden",
@@ -84240,13 +84279,27 @@
   },
   "priorite": "coachs",
   "rang": -29000,
-  "statut": "a-valider",
+  "statut": "valide",
   "ajoute_le": "2026-11-14T16:26:33+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 254,
+   "lues": 117,
+   "plus_ancienne": "2026-10-10",
+   "plus_1_mois": 33,
+   "plus_3_mois": 0,
+   "liens": "35× hu 2-az-1-ben-paplan | 30× pt edredao-2-em-1 | 18× sk prsten",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T00:36+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=piumetta.com"
+  },
+  "note_meta": "✅ VALIDÉ 15/11 00h36 (boutique) : ~254 actives, 151 inactives, 1re pub 10/10, vers les fiches (HU, PT, SK, EL). Couette 2 en 1 (3e boutique Early sur ce produit avec sleepclub-au et try-nuvex) + bague cœur. ⚠️ deux produits.",
+  "ae": "https://fr.aliexpress.com/item/1005013563491760.html",
+  "valide_le": "2026-11-15"
  },
  {
   "domaine": "stationzenith.com",
-  "produit": "Smart Holiday Pixel Curtain",
+  "produit": "Rideau LED intelligent à pixels (+ guirlande sapin)",
   "fiche": "https://stationzenith.com/products/stationzenith-smart-led-curtain",
   "prix": 54.99,
   "devise": "USD",
@@ -84270,9 +84323,22 @@
   },
   "priorite": "coachs",
   "rang": -29000,
-  "statut": "a-valider",
+  "statut": "valide",
   "ajoute_le": "2026-11-14T16:26:33+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 169,
+   "lues": 100,
+   "plus_ancienne": "2026-10-14",
+   "plus_1_mois": 23,
+   "plus_3_mois": 0,
+   "liens": "70× smart-led-curtain | 27× smart-led-christmas-tree-lights",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T00:36+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=stationzenith.com"
+  },
+  "note_meta": "✅ VALIDÉ 15/11 00h36 (boutique) : 169 actives, 130 inactives (dont boutiques sœurs endeavordo.com, dynamicof.com), 1re pub 14/10, 23/100 de plus d un mois, vers la fiche. Rideau LED intelligent (pixels programmables) + guirlande sapin. ⚠️ saisonnier Noël.",
+  "valide_le": "2026-11-15"
  },
  {
   "domaine": "givememoreshop.com",
@@ -85858,7 +85924,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 332,
+  "rang": -23000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:37:53+01:00",
   "par": "session principale (TT sans agent)"
@@ -85894,7 +85960,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 333,
+  "rang": -23000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:37:53+01:00",
   "par": "session principale (TT sans agent)"
@@ -87447,7 +87513,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 394,
+  "rang": -23000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:49:08+01:00",
   "par": "session principale (TT sans agent)"
@@ -90074,7 +90140,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 494,
+  "rang": -23000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:26:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -90100,7 +90166,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 495,
+  "rang": -23000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:26:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -90728,7 +90794,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 519,
+  "rang": -23000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:35:49+01:00",
   "par": "session principale (TT sans agent)"
@@ -90754,7 +90820,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 520,
+  "rang": -23000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:35:49+01:00",
   "par": "session principale (TT sans agent)"
@@ -91567,7 +91633,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 549,
+  "rang": -23000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:41:31+01:00",
   "par": "session principale (TT sans agent)"
@@ -91595,7 +91661,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 550,
+  "rang": -23000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:41:31+01:00",
   "par": "session principale (TT sans agent)"
@@ -91629,7 +91695,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 551,
+  "rang": -23000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:41:31+01:00",
   "par": "session principale (TT sans agent)"
@@ -119684,7 +119750,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1419,
+  "rang": -23000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:57:52+01:00",
   "par": "session principale (TT sans agent)"
@@ -119719,7 +119785,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1420,
+  "rang": -23000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:57:52+01:00",
   "par": "session principale (TT sans agent)"
@@ -119755,7 +119821,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1421,
+  "rang": -23000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:57:52+01:00",
   "par": "session principale (TT sans agent)"
@@ -119785,7 +119851,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1422,
+  "rang": -23000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:57:52+01:00",
   "par": "session principale (TT sans agent)"
@@ -134270,6 +134336,848 @@
   "rang": -24000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T00:30:35+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "koricare.se",
+  "produit": "Japansk Persimontvål",
+  "fiche": "https://koricare.se/products/jpt",
+  "prix": 299,
+  "devise": "SEK",
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h34) p10",
+  "tt": {
+   "ads": 100,
+   "fiches": 1,
+   "creation": "2026-09-21",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    8,
+    20,
+    47,
+    61,
+    73,
+    92,
+    80,
+    98
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -23000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:35:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "getpurava.com",
+  "produit": "FREE GIFT · The Kill & Flush Playbook (ebook)",
+  "fiche": "https://getpurava.com/products/gift-kill-flush-playbook",
+  "prix": 19.95,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h34) p10",
+  "tt": {
+   "ads": 99,
+   "fiches": 14,
+   "creation": "2026-09-03",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    6,
+    13,
+    42,
+    69,
+    117,
+    172,
+    53,
+    50,
+    49,
+    91
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -23000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:35:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ru.myfrinta.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h34) p10",
+  "tt": {
+   "ads": 99,
+   "fiches": null,
+   "creation": "2026-08-30",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    37,
+    28,
+    26,
+    74,
+    76
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -23000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:35:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "vividmoro.shop",
+  "produit": "Elegant Beaded Long Sleeve V-Neck Evening Gown with Front Slit",
+  "fiche": "https://vividmoro.shop/products/elegant-beaded-long-sleeve-evening-gown",
+  "prix": 35,
+  "devise": "GBP",
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h34) p10",
+  "tt": {
+   "ads": 99,
+   "fiches": 402,
+   "creation": "2026-08-17",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    50,
+    9,
+    0,
+    21,
+    84,
+    99
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -23000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:35:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tryvenalia.com",
+  "produit": "Diosmin & Hesperidin Capsules | Natural Hemorrhoid Support",
+  "fiche": "https://tryvenalia.com/products/diosmin-hesperidin-capsules-natural-piles-support",
+  "prix": 39.99,
+  "devise": "GBP",
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h34) p10",
+  "tt": {
+   "ads": 98,
+   "fiches": 5,
+   "creation": "2026-09-14",
+   "w1": "2026-09-21",
+   "visites": 1408,
+   "courbe": [
+    12,
+    22,
+    39,
+    65,
+    96,
+    21,
+    39,
+    123
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -23000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:35:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "af.myfrinta.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h34) p10",
+  "tt": {
+   "ads": 97,
+   "fiches": null,
+   "creation": "2026-08-30",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    52,
+    40,
+    43,
+    92,
+    77
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -23000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:35:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "de.myfrinta.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h34) p10",
+  "tt": {
+   "ads": 97,
+   "fiches": null,
+   "creation": "2026-08-30",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    26,
+    30,
+    36,
+    89,
+    73
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -23000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:35:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "trynightpod.com",
+  "produit": "NightPod | Eliminates Snoring & Sleep Apnea",
+  "fiche": "https://trynightpod.com/products/nightpod",
+  "prix": 149,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h34) p10",
+  "tt": {
+   "ads": 97,
+   "fiches": 6,
+   "creation": "2026-09-29",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    28,
+    25,
+    17,
+    25,
+    47,
+    84
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -23000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:35:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "buykairo.co",
+  "produit": "RESTORE BLOOD FLOW & BEDROOM PERFORMANCE",
+  "fiche": "https://buykairo.co/products/cayenne-pepper-beetroot-complex",
+  "prix": 39,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h34) p10",
+  "tt": {
+   "ads": 97,
+   "fiches": 6,
+   "creation": "2026-08-27",
+   "w1": "2026-09-28",
+   "visites": 10672,
+   "courbe": [
+    31,
+    71,
+    61,
+    81,
+    64,
+    63,
+    0
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -23000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:35:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "stellora.co.il",
+  "produit": "מיישר הבוהן של סטלורה",
+  "fiche": "https://stellora.co.il/products/bunion-fix",
+  "prix": 149.9,
+  "devise": "ILS",
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h34) p10",
+  "tt": {
+   "ads": 97,
+   "fiches": 7,
+   "creation": "2026-09-08",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    16,
+    11,
+    7,
+    55,
+    71,
+    136,
+    82,
+    91,
+    98,
+    84
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -23000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:35:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "maries-tanks.com",
+  "produit": "Maries innebygd BH – komfort- og formtopp",
+  "fiche": "https://maries-tanks.com/products/maries-topp",
+  "prix": 399,
+  "devise": "NOK",
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h34) p10",
+  "tt": {
+   "ads": 96,
+   "fiches": 1,
+   "creation": "2026-09-09",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    8,
+    28,
+    53,
+    66,
+    82,
+    78,
+    90,
+    98,
+    68,
+    76
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -23000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:35:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "thesnugseason.com",
+  "produit": "FantasyGlow Projector",
+  "fiche": "https://thesnugseason.com/products/dragonlight-projector",
+  "prix": 39.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h34) p10",
+  "tt": {
+   "ads": 96,
+   "fiches": 7,
+   "creation": "2026-09-24",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    30,
+    21,
+    7,
+    22,
+    95
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -23000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:35:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "shadeday.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h34) p10",
+  "tt": {
+   "ads": 96,
+   "fiches": 0,
+   "creation": "2026-10-07",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    393,
+    324,
+    46,
+    5,
+    28,
+    69
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -23000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:35:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "polishwiz.com",
+  "produit": "✨ New for 2026 | LED Motion-Sensor Light | Easy Installation, 3 Modes 🔆【50% Off】",
+  "fiche": "https://polishwiz.com/products/sensht1004-1",
+  "prix": 9.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h34) p10",
+  "tt": {
+   "ads": 96,
+   "fiches": 515,
+   "creation": "2026-09-16",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    3,
+    20,
+    39,
+    47,
+    44,
+    79
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -23000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:35:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "edithpearljewellery.co.uk",
+  "produit": "Shipping insurance",
+  "fiche": "https://edithpearljewellery.co.uk/products/shipping-insurance",
+  "prix": 2.95,
+  "devise": "GBP",
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h34) p10",
+  "tt": {
+   "ads": 96,
+   "fiches": 3527,
+   "creation": "2026-09-07",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    32,
+    55,
+    123,
+    112,
+    96,
+    99,
+    91,
+    98,
+    106
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -23000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:35:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lilyandchloe.com",
+  "produit": "Rustic Peek-A-Boo Animal Window",
+  "fiche": "https://lilyandchloe.com/products/rustic-peek-a-boo-animal-window-handcrafted-iron-wall-art-that-brings-a-little-woodland-charm-home-2",
+  "prix": 114.95,
+  "devise": "NZD",
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h34) p10",
+  "tt": {
+   "ads": 95,
+   "fiches": 833,
+   "creation": "2026-09-07",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    8,
+    6,
+    24,
+    19,
+    26,
+    17,
+    40,
+    66,
+    81
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -23000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:35:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mylemuvia.com",
+  "produit": "Aceite Corporal Lemuvia",
+  "fiche": "https://mylemuvia.com/products/aceite-corporal-lemuvia",
+  "prix": 999,
+  "devise": "AUD",
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h34) p10",
+  "tt": {
+   "ads": 95,
+   "fiches": 3,
+   "creation": "2026-09-01",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    14,
+    9,
+    28,
+    92,
+    87,
+    32,
+    72
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -23000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:35:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "chirpmall.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h34) p10",
+  "tt": {
+   "ads": 95,
+   "fiches": null,
+   "creation": "2026-09-30",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    4,
+    9,
+    32,
+    92,
+    183,
+    229,
+    105
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -23000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:35:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "dedecosmetic.com",
+  "produit": "DéDé x Flame Game | Your Skin But Better Ten Parfümü",
+  "fiche": "https://dedecosmetic.com/products/dede-x-flame-game-your-skin-but-better",
+  "prix": 1390,
+  "devise": "TRY",
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h34) p10",
+  "tt": {
+   "ads": 95,
+   "fiches": 89,
+   "creation": "2026-09-08",
+   "w1": "2026-10-19",
+   "visites": 2567,
+   "courbe": [
+    15,
+    24,
+    52,
+    92
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -23000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:35:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tryhealthynaturals.com",
+  "produit": "Healthy Naturals™ – Nattokinase Vegetarian Capsules",
+  "fiche": "https://tryhealthynaturals.com/products/nattokinase-vegetarian-capsules",
+  "prix": 35.67,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h34) p10",
+  "tt": {
+   "ads": 94,
+   "fiches": 9,
+   "creation": "2026-09-12",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    14,
+    27,
+    72,
+    97,
+    89,
+    45,
+    38,
+    82,
+    95
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -23000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:35:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "is.myfrinta.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h34) p10",
+  "tt": {
+   "ads": 94,
+   "fiches": null,
+   "creation": "2026-08-30",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    20,
+    31,
+    76,
+    70
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -23000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:35:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "orchardandroot.com",
+  "produit": "Original Japanese Persimmon Soap",
+  "fiche": "https://orchardandroot.com/products/deodorizing-persimmon-soap",
+  "prix": 29,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h34) p10",
+  "tt": {
+   "ads": 94,
+   "fiches": 19,
+   "creation": "2026-09-05",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    22,
+    31,
+    97,
+    155,
+    189,
+    105,
+    50,
+    37,
+    82
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -23000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:35:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "armivia-au.com",
+  "produit": "E-book: Toned Arms in 6 Weeks",
+  "fiche": "https://armivia-au.com/products/armivia-ebook",
+  "prix": 16.95,
+  "devise": "AUD",
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h34) p10",
+  "tt": {
+   "ads": 94,
+   "fiches": 9,
+   "creation": "2026-09-21",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    29,
+    104,
+    109,
+    140,
+    272,
+    144,
+    94,
+    106
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -23000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:35:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tryurisel.com",
+  "produit": "Urisel® Uric Acid Cleanse Capsules",
+  "fiche": "https://tryurisel.com/products/urisel%C2%AE-uric-acid-cleanse-capsules",
+  "prix": 39.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h34) p10",
+  "tt": {
+   "ads": 93,
+   "fiches": 3,
+   "creation": "2026-08-26",
+   "w1": "2026-08-31",
+   "visites": 1847,
+   "courbe": [
+    7,
+    1,
+    10,
+    28,
+    49,
+    51,
+    51,
+    72,
+    44,
+    60,
+    88
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -23000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:35:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "bramblejoy.com",
+  "produit": "Sunday Bloom Pocket Dress",
+  "fiche": "https://bramblejoy.com/products/sunday-bloom-pocket-dress",
+  "prix": 35,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h34) p10",
+  "tt": {
+   "ads": 93,
+   "fiches": 621,
+   "creation": "2026-09-08",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    14,
+    33,
+    33,
+    44,
+    53,
+    61,
+    70,
+    102
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -23000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:35:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "11hwzy-r0.myshopify.com",
+  "produit": "Máquina de Boxeo Musical 2 en 1 — Entrenamiento y Música en un Solo Aparato",
+  "fiche": "https://11hwzy-r0.myshopify.com/products/m-qui",
+  "prix": 299,
+  "devise": "COP",
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h34) p10",
+  "tt": {
+   "ads": 93,
+   "fiches": 4,
+   "creation": "2026-09-03",
+   "w1": "2026-10-12",
+   "visites": 1148,
+   "courbe": [
+    3,
+    20,
+    31,
+    62,
+    90
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -23000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:35:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "pinerella.com",
+  "produit": "California dried apricots",
+  "fiche": "https://pinerella.com/products/%E8%87%AA%E5%98%B2%E7%86%8A-1",
+  "prix": 43,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h34) p10",
+  "tt": {
+   "ads": 92,
+   "fiches": 2,
+   "creation": "2026-09-10",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    27,
+    78
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -23000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:35:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "averene.com",
+  "produit": "Averene Invisible Lift Strips",
+  "fiche": "https://averene.com/products/clear-face-lifting-strips",
+  "prix": 24.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C38 resserrer : créées 16/08 → 10/10 × ≥ 30 ads × trafic ≤ 20K, tri ads (15/11 00h34) p10",
+  "tt": {
+   "ads": 92,
+   "fiches": 1,
+   "creation": "2026-09-16",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    3,
+    15,
+    39,
+    32,
+    39,
+    52,
+    60,
+    65,
+    70
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -23000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T00:35:34+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
