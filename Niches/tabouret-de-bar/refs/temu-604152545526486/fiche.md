@@ -27,4 +27,7 @@ Capacité de charge : 330 lbs / 150 kg
 1 x Tabouret de bar
 1 x Instructions
 
+## Avis clients — 0 récupérés sur 0, 0 photos : voir avis.md
+
+
 Photos : 3 en galerie, 1 dans la description (dossier detail/).
