@@ -20,4 +20,7 @@
 ## Textes de la description
 
 
+## Avis clients (0 lus sur 0, note 0 ; boutique 1 sur 1 avis)
+
+
 Photos : 7 en galerie, 6 dans la description (dossier detail/).
