@@ -32887,11 +32887,23 @@
    "courbe": []
   },
   "priorite": "coachs",
-  "statut": "en-validation",
+  "statut": "valide",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
   "par": "coach-trendtrack",
   "rang": 46,
   "meta": {
+   "actives": 995,
+   "lues": 90,
+   "plus_ancienne": "2026-09-30",
+   "plus_1_mois": 13,
+   "plus_3_mois": 0,
+   "liens": "77× pressureaus-cordless-pressure-washer",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T18:40+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=pressureaus.com"
+  },
+  "note_meta": "✅ VALIDÉ 14/11 18h42 (boutique) : 995 actives, 0 inactive, 1re pub 30/09, 13/90 de plus d un mois, 0 de plus de 3 mois, vers la fiche. Nettoyeur haute pression sans fil 48 V.",
+  "meta_avant": {
    "actives": 995,
    "lues": 90,
    "plus_ancienne": "2026-09-30",
@@ -32902,18 +32914,11 @@
    "lu_le": "2026-11-14T17:26+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=pressureaus.com"
   },
-  "note_meta": "nettoyeur HP sans fil : boutique 995 actives, 1re 30/09, 13/90 de plus d un mois, vers la fiche → reste inactives | 14/11 18h40 : rejet « produit pas Early » ANNULÉ (anti-Proof produit abandonné par Raji le 08/11 : seule la boutique compte).",
-  "meta_avant": {
-   "actives": 995,
-   "lues": 90,
-   "plus_ancienne": "2026-09-30",
-   "plus_1_mois": 13,
-   "plus_3_mois": 0,
-   "liens": "77× cordless-pressure-washer",
-   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
-   "lu_le": "2026-11-14T17:19+01:00",
-   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=pressureaus.com"
-  }
+  "ae": "https://fr.aliexpress.com/item/1005012734351039.html",
+  "ae_autres": [
+   "https://fr.aliexpress.com/item/1005012743092277.html"
+  ],
+  "ae_comparaison": "même pistolet 48 V à buse verte + canon à mousse"
  },
  {
   "domaine": "protirepaint.com",
@@ -73540,7 +73545,12 @@
    "lu_le": "2026-11-14T16:07+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=schutzheld.shop"
   },
-  "valide_le": "2026-11-14"
+  "valide_le": "2026-11-14",
+  "ae": "https://fr.aliexpress.com/item/1005006203871457.html",
+  "ae_autres": [
+   "https://fr.aliexpress.com/item/1005009602356640.html"
+  ],
+  "ae_comparaison": "même kit : ventouse blanche, masques adulte/enfant, trousse jaune"
  },
  {
   "domaine": "trysurvivalvault.com",
@@ -73608,10 +73618,22 @@
   },
   "priorite": "coachs",
   "rang": 0,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T15:37:09+01:00",
   "par": "session principale (TT sans agent)",
   "meta": {
+   "actives": 1592,
+   "lues": 100,
+   "plus_ancienne": "2026-11-05",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T18:40+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=namecollab.shop"
+  },
+  "note_meta": "montre prénom : 1 592 actives, toutes depuis le 05/11 → relire le 05/12",
+  "meta_avant": {
    "actives": null,
    "lues": 0,
    "plus_ancienne": null,
@@ -73622,7 +73644,7 @@
    "lu_le": "2026-11-14T16:34+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=namecollab.shop"
   },
-  "note_meta": "rejet sans lecture Meta annulé (anti-Proof produit) → à lire"
+  "revoir_le": "2026-12-05"
  },
  {
   "domaine": "foyanna.com",
@@ -74993,10 +75015,22 @@
   },
   "priorite": "coachs",
   "rang": 47,
-  "statut": "en-validation",
+  "statut": "valide",
   "ajoute_le": "2026-11-14T15:40:55+01:00",
   "par": "session principale (TT sans agent)",
   "meta": {
+   "actives": 548,
+   "lues": 110,
+   "plus_ancienne": "2026-09-27",
+   "plus_1_mois": 25,
+   "plus_3_mois": 0,
+   "liens": "77× abundance-bracelet | 33× witch-knot-necklace",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T18:40+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=mymanifestly.com"
+  },
+  "note_meta": "✅ VALIDÉ 14/11 18h42 (boutique) : 548 actives, 37 inactives, 1re pub 27/09, 25/110 de plus d un mois, 0 de plus de 3 mois, vers les fiches. Bracelet « abondance » (+ collier nœud de sorcière).",
+  "meta_avant": {
    "actives": 548,
    "lues": 110,
    "plus_ancienne": "2026-09-27",
@@ -75007,18 +75041,9 @@
    "lu_le": "2026-11-14T17:31+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=mymanifestly.com"
   },
-  "note_meta": "bracelet abondance : boutique 548 actives, 1re 27/09, 25/110 de plus d un mois, vers les fiches → reste inactives | 14/11 18h40 : rejet « produit pas Early » ANNULÉ (anti-Proof produit abandonné par Raji le 08/11 : seule la boutique compte).",
-  "meta_avant": {
-   "actives": 548,
-   "lues": 110,
-   "plus_ancienne": "2026-09-27",
-   "plus_1_mois": 25,
-   "plus_3_mois": 0,
-   "liens": "77× abundance-bracelet | 33× witch-knot-necklace",
-   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
-   "lu_le": "2026-11-14T17:26+01:00",
-   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=mymanifestly.com"
-  }
+  "ae": "https://fr.aliexpress.com/item/1005006980047950.html",
+  "ae_autres": [],
+  "ae_comparaison": "bracelet « abondance » (citrine, œil de tigre, pyrite) — photo de la boutique non lue, à confirmer"
  },
  {
   "domaine": "kisera.store",
@@ -75110,7 +75135,7 @@
   },
   "priorite": "coachs",
   "rang": 49,
-  "statut": "en-validation",
+  "statut": "valide",
   "ajoute_le": "2026-11-14T15:40:55+01:00",
   "par": "session principale (TT sans agent)",
   "meta": {
@@ -75119,21 +75144,21 @@
    "plus_ancienne": "2026-08-22",
    "plus_1_mois": 52,
    "plus_3_mois": 0,
-   "liens": "",
+   "liens": "collections menstruacni-pradlo + bezesve-menstruacni-kalhotky",
    "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
-   "lu_le": "2026-11-14T17:35+01:00",
+   "lu_le": "2026-11-14T18:40+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=belluna.cz"
   },
-  "note_meta": "culotte menstruelle : boutique 537 actives, 1re 22/08, 52/70 de plus d un mois → reste inactives | 14/11 18h40 : rejet « produit pas Early » ANNULÉ (anti-Proof produit abandonné par Raji le 08/11 : seule la boutique compte).",
+  "note_meta": "✅ VALIDÉ 14/11 18h42 (boutique) : 537 actives, 275 inactives (≤ 3×), 1re pub 22/08 (84 j), 52/70 de plus d un mois. Culotte menstruelle sans couture (CZ). ⚠️ pubs surtout vers la collection, 1re pub proche de J-90.",
   "meta_avant": {
    "actives": 537,
    "lues": 70,
    "plus_ancienne": "2026-08-22",
    "plus_1_mois": 52,
    "plus_3_mois": 0,
-   "liens": "collections/menstruacni-pradlo | bezesve-menstruacni-kalhotky",
+   "liens": "",
    "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
-   "lu_le": "2026-11-14T17:31+01:00",
+   "lu_le": "2026-11-14T17:35+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=belluna.cz"
   }
  },
@@ -75606,10 +75631,22 @@
   },
   "priorite": "coachs",
   "rang": 60,
-  "statut": "en-validation",
+  "statut": "valide",
   "ajoute_le": "2026-11-14T15:40:55+01:00",
   "par": "session principale (TT sans agent)",
   "meta": {
+   "actives": 717,
+   "lues": 90,
+   "plus_ancienne": "2026-10-11",
+   "plus_1_mois": 16,
+   "plus_3_mois": 0,
+   "liens": "84× the-stick",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T18:40+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=rejenbeauty.com"
+  },
+  "note_meta": "✅ VALIDÉ 14/11 18h42 (boutique) : 717 actives, 0 inactive, 1re pub 11/10, 16/90 de plus d un mois, vers la fiche. Baume stick collagène PDRN.",
+  "meta_avant": {
    "actives": 717,
    "lues": 90,
    "plus_ancienne": "2026-10-11",
@@ -75620,18 +75657,11 @@
    "lu_le": "2026-11-14T17:52+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=rejenbeauty.com"
   },
-  "note_meta": "baume stick collagène : boutique 717 actives, 1re 11/10, 16/90 de plus d un mois, vers la fiche → reste inactives | 14/11 18h40 : rejet « produit pas Early » ANNULÉ (anti-Proof produit abandonné par Raji le 08/11 : seule la boutique compte).",
-  "meta_avant": {
-   "actives": 717,
-   "lues": 90,
-   "plus_ancienne": "2026-10-11",
-   "plus_1_mois": 16,
-   "plus_3_mois": 0,
-   "liens": "84× the-stick",
-   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
-   "lu_le": "2026-11-14T17:46+01:00",
-   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=rejenbeauty.com"
-  }
+  "ae": "https://fr.aliexpress.com/item/1005013497573571.html",
+  "ae_autres": [
+   "https://fr.aliexpress.com/item/1005012717475767.html"
+  ],
+  "ae_comparaison": "même type (stick baume collagène + PDRN), emballage de marque à refaire"
  },
  {
   "domaine": "davyn1371.de",
@@ -93183,6 +93213,1537 @@
   "rang": 648,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T18:22:24+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kpopidole.com",
+  "produit": "K-Pop SuperStar: Édition Chant – Figurine Collector Idol + Boîte Cadeau Surprise GRATUITE !",
+  "fiche": "https://kpopidole.com/products/k-pop-chant",
+  "prix": 34.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h40) p1",
+  "tt": {
+   "ads": 18,
+   "fiches": 2,
+   "creation": "2026-08-26",
+   "w1": "2026-09-14",
+   "visites": 16770,
+   "courbe": [
+    19,
+    7,
+    0,
+    0,
+    2,
+    55,
+    75,
+    76,
+    60
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 649,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:40:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kenzendo.store",
+  "produit": "セイロンシナモン 7200mg相当 MCTオイル配合",
+  "fiche": "https://kenzendo.store/products/%E3%82%BB%E3%82%A4%E3%83%AD%E3%83%B3%E3%82%B7%E3%83%8A%E3%83%A2%E3%83%B3-7200mg%E7%9B%B8%E5%BD%93-mct%E3%82%AA%E3%82%A4%E3%83%AB%E9%85%8D%E5%90%88",
+  "prix": 7549,
+  "devise": "JPY",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h40) p1",
+  "tt": {
+   "ads": 27,
+   "fiches": 7,
+   "creation": "2026-08-17",
+   "w1": "2026-08-24",
+   "visites": 4621,
+   "courbe": [
+    3,
+    3,
+    5,
+    5,
+    6,
+    11,
+    18,
+    5,
+    10,
+    8,
+    20,
+    40
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 650,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:40:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "goldenlivingdaily.life",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h40) p1",
+  "tt": {
+   "ads": 19,
+   "fiches": 0,
+   "creation": "2026-08-17",
+   "w1": "2026-08-24",
+   "visites": 10616,
+   "courbe": [
+    2,
+    7,
+    18,
+    26,
+    81,
+    160,
+    230,
+    245,
+    318,
+    424,
+    385,
+    402,
+    446
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 651,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:40:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "hierbafuerauy.myshopify.com",
+  "produit": "HierbaFuera UY – Eliminá la maleza desde la raíz y olvidate de arrancar yuyos a mano.",
+  "fiche": "https://hierbafuerauy.myshopify.com/products/hierbafuera",
+  "prix": 1197,
+  "devise": "UYU",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h40) p1",
+  "tt": {
+   "ads": 22,
+   "fiches": 1,
+   "creation": "2026-08-17",
+   "w1": "2026-09-14",
+   "visites": 19601,
+   "courbe": [
+    17,
+    64,
+    128,
+    165,
+    127,
+    128,
+    78,
+    0,
+    15
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 652,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:40:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "wraqaplus.com",
+  "produit": "يوميات الأميرة الصغيرة",
+  "fiche": "https://wraqaplus.com/products/little-princess-planner-girls-5-9",
+  "prix": 280,
+  "devise": "EGP",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h40) p1",
+  "tt": {
+   "ads": 23,
+   "fiches": 12,
+   "creation": "2026-08-23",
+   "w1": "2026-08-10",
+   "visites": 5279,
+   "courbe": [
+    1,
+    2,
+    3,
+    4,
+    8,
+    10,
+    10,
+    18,
+    30,
+    30,
+    32,
+    34,
+    54,
+    33,
+    24,
+    22
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 653,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:40:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "store.alpwalk.com",
+  "produit": "AlpWalk S1",
+  "fiche": "https://store.alpwalk.com/products/alpwalk-s1",
+  "prix": 1299,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h40) p1",
+  "tt": {
+   "ads": 15,
+   "fiches": 1,
+   "creation": "2026-08-17",
+   "w1": "2026-09-07",
+   "visites": 18378,
+   "courbe": [
+    36,
+    35,
+    46,
+    94,
+    50,
+    28,
+    21,
+    14,
+    12,
+    15
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 654,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:40:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "pagaencasacl.com",
+  "produit": "Cubre tus canas al instante, directamente en la ducha.",
+  "fiche": "https://pagaencasacl.com/products/shampoo-pinta-canas-dissar",
+  "prix": 27900,
+  "devise": "CLP",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h40) p1",
+  "tt": {
+   "ads": 11,
+   "fiches": 18,
+   "creation": "2026-08-25",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    3,
+    0,
+    0,
+    0,
+    8,
+    12,
+    10,
+    14,
+    9,
+    12,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 655,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:40:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "loragown.com",
+  "produit": "Women’s Teal Blue Elegant Sequin V-Neck Short Puff Sleeve Mermaid Maxi Dress with Draped Overlay Detail",
+  "fiche": "https://loragown.com/products/women-s-teal-blue-elegant-sequin-v-neck-short-puff-sleeve-mermaid-maxi-dress-with-draped-overlay-detail",
+  "prix": 119.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h40) p1",
+  "tt": {
+   "ads": 14,
+   "fiches": 531,
+   "creation": "2026-08-17",
+   "w1": "2026-09-07",
+   "visites": 3166,
+   "courbe": [
+    2,
+    21,
+    33,
+    27,
+    62,
+    52,
+    34,
+    25,
+    5,
+    6,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 656,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:40:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "karuya.com",
+  "produit": "Karuya™ Fry Pot",
+  "fiche": "https://karuya.com/products/karuya-fry-pot",
+  "prix": 69.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h40) p1",
+  "tt": {
+   "ads": 11,
+   "fiches": 9,
+   "creation": "2026-08-26",
+   "w1": "2026-08-24",
+   "visites": 5961,
+   "courbe": [
+    4,
+    2,
+    5,
+    9,
+    8,
+    22,
+    16,
+    7,
+    7,
+    7,
+    7,
+    13
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 657,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:40:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lornadaily.com",
+  "produit": "Men's TPE Pocket Grip & Resistance Sleeves",
+  "fiche": "https://lornadaily.com/products/mens-tpe-pocket-grip-resistance-sleeves",
+  "prix": 1260,
+  "devise": "BDT",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h40) p1",
+  "tt": {
+   "ads": 22,
+   "fiches": 344,
+   "creation": "2026-08-18",
+   "w1": "2026-09-07",
+   "visites": 4685,
+   "courbe": [
+    0,
+    3,
+    7,
+    5,
+    27,
+    25,
+    27,
+    28,
+    27,
+    24,
+    21
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 658,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:40:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "713grillz.com",
+  "produit": "Vampire Fang Custom Diamond Cut & Diamond Dust Grillz",
+  "fiche": "https://713grillz.com/products/vampire-fang-custom-diamond-cut-diamond-dust-grillz",
+  "prix": 293,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h40) p1",
+  "tt": {
+   "ads": 16,
+   "fiches": 58,
+   "creation": "2026-08-27",
+   "w1": "2026-10-05",
+   "visites": 4041,
+   "courbe": [
+    6,
+    6,
+    1,
+    0,
+    7,
+    16
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 659,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:40:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "merrvella.com",
+  "produit": "Bitch I'M NOT A PRINCESS I'M THE Fucking Queen EST.Year T-Shirt",
+  "fiche": "https://merrvella.com/products/bitch-im-not-a-princess-im-the-fucking-queen-est-year-t-shirt-xmtx091606",
+  "prix": 29.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h40) p1",
+  "tt": {
+   "ads": 17,
+   "fiches": 788,
+   "creation": "2026-09-22",
+   "w1": "2026-10-05",
+   "visites": 2322,
+   "courbe": [
+    1,
+    8,
+    28,
+    29,
+    24,
+    20,
+    17
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 660,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:40:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nonberry.com",
+  "produit": "Abverkauf – Kuschelig warmer Steppmantel mit Fleecefutter",
+  "fiche": "https://nonberry.com/products/abverkauf-kuschelig-warmer-steppmantel-mit-fleecefutter",
+  "prix": 9.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h40) p1",
+  "tt": {
+   "ads": 12,
+   "fiches": 16,
+   "creation": "2026-08-31",
+   "w1": "2026-09-14",
+   "visites": 6623,
+   "courbe": [
+    31,
+    3,
+    0,
+    0,
+    0,
+    1,
+    7,
+    7,
+    7
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 661,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:40:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "eonaksleather.com",
+  "produit": "Rio Bro | El Yapımı Hakiki Deri Mıknatıslı Çift Katlı Cüzdan ve Kartlık Antik Taba",
+  "fiche": "https://eonaksleather.com/products/rio-bro-el-yapimi-hakiki-deri-miknatisli-cift-katli-cuzdan-ve-kartlik-antik-taba",
+  "prix": 1500,
+  "devise": "TRY",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h40) p1",
+  "tt": {
+   "ads": 21,
+   "fiches": 129,
+   "creation": "2026-08-24",
+   "w1": "2026-08-31",
+   "visites": 12270,
+   "courbe": [
+    1,
+    8,
+    3,
+    13,
+    15,
+    17,
+    20,
+    22,
+    22,
+    20,
+    21,
+    21
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 662,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:40:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "theslowpencil.com",
+  "produit": "The Complete Bundle — Guided Drawing Practice for Beginners",
+  "fiche": "https://theslowpencil.com/products/the-complete-bundle-guided-drawing-practice-for-beginners",
+  "prix": 27,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h40) p1",
+  "tt": {
+   "ads": 29,
+   "fiches": 30,
+   "creation": "2026-08-22",
+   "w1": "2026-08-17",
+   "visites": 1516,
+   "courbe": [
+    8,
+    6,
+    1,
+    1,
+    2,
+    2,
+    0,
+    4,
+    14,
+    20,
+    24,
+    28,
+    29
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 663,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:40:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "getcoastangels.com",
+  "produit": "Geruchsdichtes Taschenset – Hackney",
+  "fiche": "https://getcoastangels.com/products/smell-proof-bag-kit-hackney",
+  "prix": 31.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h40) p1",
+  "tt": {
+   "ads": 10,
+   "fiches": 18,
+   "creation": "2026-08-17",
+   "w1": "2026-08-24",
+   "visites": 0,
+   "courbe": [
+    6,
+    6,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    8,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 664,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:40:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ceylon-9731.myshopify.com",
+  "produit": "Cynamon cejloński 7 200 mg – ekstrakt 12:1 z olejem MCT",
+  "fiche": "https://ceylon-9731.myshopify.com/products/cynamon-cejlonski-7200-mg-ekstrakt-12-1-z-olejem-mct",
+  "prix": 149.9,
+  "devise": "PLN",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h40) p1",
+  "tt": {
+   "ads": 10,
+   "fiches": 3,
+   "creation": "2026-09-01",
+   "w1": "2026-09-21",
+   "visites": 2295,
+   "courbe": [
+    0,
+    0,
+    1,
+    9,
+    16,
+    19,
+    10,
+    11,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 665,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:40:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ratan-eg.com",
+  "produit": "كرسي هزاز استرخاء",
+  "fiche": "https://ratan-eg.com/products/rocking-chair-relax",
+  "prix": 2440,
+  "devise": "EGP",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h40) p1",
+  "tt": {
+   "ads": 16,
+   "fiches": 29,
+   "creation": "2026-08-23",
+   "w1": "2026-08-31",
+   "visites": 10225,
+   "courbe": [
+    5,
+    5,
+    5,
+    9,
+    10,
+    10,
+    10,
+    10,
+    10,
+    13,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 666,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:40:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "selectcards.uk",
+  "produit": "Wakefield Trinity 2026 Super League Champions Limited Edition Card Set",
+  "fiche": "https://selectcards.uk/products/wakefield-trinity-2026-super-league-champions",
+  "prix": 29.95,
+  "devise": "GBP",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h40) p1",
+  "tt": {
+   "ads": 21,
+   "fiches": 14,
+   "creation": "2026-08-30",
+   "w1": "2026-09-28",
+   "visites": 14320,
+   "courbe": [
+    23,
+    30,
+    36,
+    35,
+    20,
+    25,
+    39
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 667,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:40:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tryilvana.com",
+  "produit": "Ilvana Hair Removal Foam",
+  "fiche": "https://tryilvana.com/products/ilvana-hair-removal-foam",
+  "prix": 34.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h40) p1",
+  "tt": {
+   "ads": 16,
+   "fiches": 1,
+   "creation": "2026-08-30",
+   "w1": "2026-08-31",
+   "visites": 4204,
+   "courbe": [
+    8,
+    14,
+    21,
+    23,
+    26,
+    42,
+    72,
+    89,
+    118,
+    145,
+    146
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 668,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:40:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "bubbibox.shop",
+  "produit": "My Melody Gift Box 🎀💗",
+  "fiche": "https://bubbibox.shop/products/my-melody-gift-box-%F0%9F%8E%80%F0%9F%92%97",
+  "prix": 199,
+  "devise": "MAD",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h40) p1",
+  "tt": {
+   "ads": 15,
+   "fiches": 162,
+   "creation": "2026-08-16",
+   "w1": "2026-08-31",
+   "visites": 3008,
+   "courbe": [
+    22,
+    20,
+    23,
+    28,
+    22,
+    29,
+    50,
+    49,
+    29,
+    32,
+    19
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 669,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:40:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mysorvyn.com",
+  "produit": "✨ Last Day – 49% OFF!✝️The Story of Jesus in 6 Scenes Cross Lamp",
+  "fiche": "https://mysorvyn.com/products/the-story-of-jesus-in-6-scenes-cross-lamp",
+  "prix": 39.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h40) p1",
+  "tt": {
+   "ads": 17,
+   "fiches": 505,
+   "creation": "2026-08-25",
+   "w1": "2026-08-24",
+   "visites": 12724,
+   "courbe": [
+    3,
+    26,
+    64,
+    122,
+    101,
+    547,
+    834,
+    136,
+    119,
+    133,
+    89,
+    30
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 670,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:40:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "shop.warm-fridays.com",
+  "produit": "WarmFridays™ Backless Active Dress",
+  "fiche": "https://shop.warm-fridays.com/products/backless",
+  "prix": 14.95,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h40) p1",
+  "tt": {
+   "ads": 20,
+   "fiches": 7,
+   "creation": "2026-08-17",
+   "w1": "2026-09-14",
+   "visites": 1587,
+   "courbe": [
+    68,
+    26,
+    112,
+    212,
+    166,
+    184,
+    150,
+    305,
+    219
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 671,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:40:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "beprosportswear.myshopify.com",
+  "produit": "Sac à Dos M1 Double Compartiment – Noir",
+  "fiche": "https://beprosportswear.myshopify.com/products/sac-a-dos-m1-double-compartiment-noir",
+  "prix": 2600,
+  "devise": "DZD",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h40) p1",
+  "tt": {
+   "ads": 17,
+   "fiches": 290,
+   "creation": "2026-08-20",
+   "w1": "2026-08-24",
+   "visites": 18294,
+   "courbe": [
+    3,
+    5,
+    7,
+    9,
+    9,
+    13,
+    18,
+    15,
+    13,
+    10,
+    13,
+    17
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 672,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:40:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "teamvq.com",
+  "produit": "VQ Volleyball - Watercolor Edition",
+  "fiche": "https://teamvq.com/products/the-soft-silent-volleyball-watercolor-edition",
+  "prix": 29.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h40) p1",
+  "tt": {
+   "ads": 17,
+   "fiches": 10,
+   "creation": "2026-09-23",
+   "w1": "2026-11-02",
+   "visites": 431,
+   "courbe": [
+    16,
+    17
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 673,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:40:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "yapaclub.com",
+  "produit": "YAPA-2-YAPA",
+  "fiche": "https://yapaclub.com/products/yapa-club-1-copy",
+  "prix": 0,
+  "devise": "GBP",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h40) p1",
+  "tt": {
+   "ads": 10,
+   "fiches": 10,
+   "creation": "2026-09-02",
+   "w1": "2026-10-12",
+   "visites": 1741,
+   "courbe": [
+    8,
+    8,
+    8,
+    9,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 674,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:40:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "eirenestudio.bg",
+  "produit": "Ръчно изработен ластик за коса Eirene",
+  "fiche": "https://eirenestudio.bg/products/eirene-handmade-scrunchie-free",
+  "prix": 0,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h40) p1",
+  "tt": {
+   "ads": 17,
+   "fiches": 1170,
+   "creation": "2026-08-20",
+   "w1": "2026-08-24",
+   "visites": 466,
+   "courbe": [
+    3,
+    6,
+    4,
+    5,
+    2,
+    0,
+    18,
+    25,
+    18,
+    16,
+    14,
+    17
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 675,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:40:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lenanora.com",
+  "produit": "Zalie – Művészi ihletésű luxus kardigán",
+  "fiche": "https://lenanora.com/products/kamilla-muveszi-ihletesu-luxus-kardigan",
+  "prix": 17990,
+  "devise": "HUF",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h40) p1",
+  "tt": {
+   "ads": 14,
+   "fiches": 668,
+   "creation": "2026-08-24",
+   "w1": "2026-09-28",
+   "visites": 1579,
+   "courbe": [
+    4,
+    8,
+    17,
+    18,
+    15,
+    17,
+    18
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 676,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:40:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "vintageparis.it",
+  "produit": "Box Mix Vintage Donna (No Brand) - Grado A",
+  "fiche": "https://vintageparis.it/products/box-mix-vintage-donna",
+  "prix": 80,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h40) p1",
+  "tt": {
+   "ads": 16,
+   "fiches": 29,
+   "creation": "2026-09-10",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    17,
+    17,
+    17,
+    16,
+    16
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 677,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:40:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "chosenandkept.com",
+  "produit": "Bethlehem Builders Advent Calendar",
+  "fiche": "https://chosenandkept.com/products/bethlehem-builders-black-friday",
+  "prix": 59.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h40) p1",
+  "tt": {
+   "ads": 14,
+   "fiches": 26,
+   "creation": "2026-08-31",
+   "w1": "2026-10-05",
+   "visites": 5230,
+   "courbe": [
+    25,
+    24,
+    10,
+    7,
+    9,
+    14
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 678,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:40:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "makeyourcheesecake.com",
+  "produit": "The Complete Cheesecake Making Guidebook",
+  "fiche": "https://makeyourcheesecake.com/products/the-complete-cheesecake-making-guidebook",
+  "prix": 0,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h40) p1",
+  "tt": {
+   "ads": 22,
+   "fiches": 25,
+   "creation": "2026-08-19",
+   "w1": "2026-08-17",
+   "visites": 2202,
+   "courbe": [
+    14,
+    1,
+    0,
+    3,
+    6,
+    10,
+    17,
+    22,
+    21,
+    42,
+    29,
+    27,
+    25
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 679,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:40:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "jardinderosasar.myshopify.com",
+  "produit": "JardínDeRosas – Semillas de Rosas Trepadoras",
+  "fiche": "https://jardinderosasar.myshopify.com/products/jardinderosas-semillas-de-rosas-trepadoras",
+  "prix": 38500,
+  "devise": "ARS",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h40) p1",
+  "tt": {
+   "ads": 22,
+   "fiches": 6,
+   "creation": "2026-09-16",
+   "w1": "2026-09-21",
+   "visites": 834,
+   "courbe": [
+    6,
+    19,
+    28,
+    11,
+    9,
+    30,
+    39,
+    28
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 680,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:40:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "krisvanassche.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h40) p1",
+  "tt": {
+   "ads": 15,
+   "fiches": null,
+   "creation": "2026-09-14",
+   "w1": "2026-11-09",
+   "visites": 1153,
+   "courbe": [
+    15
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 681,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:40:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lumyest.com",
+  "produit": "🕹️ Classic Wireless Gaming System",
+  "fiche": "https://lumyest.com/products/%F0%9F%95%B9%EF%B8%8F-classic-wireless-gaming-system",
+  "prix": 39.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h40) p1",
+  "tt": {
+   "ads": 24,
+   "fiches": 13,
+   "creation": "2026-09-04",
+   "w1": "2026-10-12",
+   "visites": 1680,
+   "courbe": [
+    14,
+    20,
+    24,
+    24,
+    24
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 682,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:40:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "stryde.se",
+  "produit": "FocusPlugs Öronproppar",
+  "fiche": "https://stryde.se/products/focusplugs-oronproppar",
+  "prix": 149,
+  "devise": "SEK",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h40) p1",
+  "tt": {
+   "ads": 29,
+   "fiches": 1,
+   "creation": "2026-09-07",
+   "w1": "2026-09-21",
+   "visites": 2337,
+   "courbe": [
+    2,
+    1,
+    6,
+    71,
+    34,
+    41,
+    33,
+    36,
+    49,
+    29
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 683,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:40:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "robolab.cl",
+  "produit": "Smart Robot Standard",
+  "fiche": "https://robolab.cl/products/smart-robot-standard",
+  "prix": 69990,
+  "devise": "CLP",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h40) p1",
+  "tt": {
+   "ads": 10,
+   "fiches": 13,
+   "creation": "2026-10-27",
+   "w1": "2026-10-26",
+   "visites": 1284,
+   "courbe": [
+    7,
+    5,
+    3
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 684,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:40:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "probikesticker.com",
+  "produit": "Naamsticker",
+  "fiche": "https://probikesticker.com/products/naamsticker",
+  "prix": 16.95,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h40) p1",
+  "tt": {
+   "ads": 14,
+   "fiches": 8,
+   "creation": "2026-08-25",
+   "w1": "2026-10-19",
+   "visites": 1651,
+   "courbe": [
+    5,
+    5,
+    10,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 685,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:40:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lillesolundpelle.de",
+  "produit": "Schnittmuster lillesol women No.29 Cardigan mit Schalkragen *mit Video*",
+  "fiche": "https://lillesolundpelle.de/products/ebook-schnittmuster-lillesol-women-no29-cardigan-mit-schalkragen",
+  "prix": 7.9,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h40) p1",
+  "tt": {
+   "ads": 26,
+   "fiches": 1871,
+   "creation": "2026-09-23",
+   "w1": "2026-10-19",
+   "visites": 16950,
+   "courbe": [
+    16,
+    14,
+    17,
+    23
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 686,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:40:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "thethomasfamilypalmbeach.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h40) p1",
+  "tt": {
+   "ads": 14,
+   "fiches": 122,
+   "creation": "2026-08-23",
+   "w1": "2026-08-31",
+   "visites": 3967,
+   "courbe": [
+    9,
+    11,
+    12,
+    15,
+    36,
+    31,
+    16,
+    21,
+    15,
+    14,
+    14
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 687,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:40:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "getleyna.com",
+  "produit": "High-Waisted Sculpt Brief",
+  "fiche": "https://getleyna.com/products/leyna-sculpt-brief",
+  "prix": 39.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h40) p1",
+  "tt": {
+   "ads": 13,
+   "fiches": 12,
+   "creation": "2026-08-24",
+   "w1": "2026-08-24",
+   "visites": 4592,
+   "courbe": [
+    34,
+    46,
+    56,
+    64,
+    68,
+    80,
+    112,
+    78,
+    42,
+    76,
+    7,
+    25
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 688,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:40:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "sofastyle.co.uk",
+  "produit": "Lewes Cinema Sofa (Compact)",
+  "fiche": "https://sofastyle.co.uk/products/lewes-cinema-sofa-compact",
+  "prix": 3737,
+  "devise": "GBP",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h40) p1",
+  "tt": {
+   "ads": 12,
+   "fiches": 48,
+   "creation": "2026-08-22",
+   "w1": "2026-10-26",
+   "visites": 2523,
+   "courbe": [
+    12,
+    12,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 689,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:40:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "aurorawave.io",
+  "produit": "Aurora Studio · Lifetime License",
+  "fiche": "https://aurorawave.io/products/aurora-studio",
+  "prix": 149,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h40) p1",
+  "tt": {
+   "ads": 20,
+   "fiches": 1,
+   "creation": "2026-09-14",
+   "w1": "2026-09-14",
+   "visites": 8424,
+   "courbe": [
+    99,
+    73,
+    60,
+    40,
+    60,
+    60,
+    20,
+    20,
+    20
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 690,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:40:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "grimoriocosmico.com",
+  "produit": "El Gran Grimorio de Las Brujas 📜 Guía Práctica de Magia y Sabiduría Ancestral 🕯️ + 4 Bonus de Regalo 🎁",
+  "fiche": "https://grimoriocosmico.com/products/grimoriocosmico",
+  "prix": 14.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h40) p1",
+  "tt": {
+   "ads": 14,
+   "fiches": 9,
+   "creation": "2026-08-31",
+   "w1": "2026-08-31",
+   "visites": 4179,
+   "courbe": [
+    9,
+    8,
+    22,
+    49,
+    66,
+    62,
+    29,
+    17,
+    31,
+    30,
+    26
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 691,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:40:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "selincelikedu.com",
+  "produit": "Ömür Boyu Güncellemeler",
+  "fiche": "https://selincelikedu.com/products/omur-boyu-guncellemeler",
+  "prix": 297,
+  "devise": "TRY",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h40) p1",
+  "tt": {
+   "ads": 12,
+   "fiches": 4,
+   "creation": "2026-08-17",
+   "w1": "2026-09-21",
+   "visites": 15691,
+   "courbe": [
+    6,
+    6,
+    9,
+    11,
+    11,
+    11,
+    9,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 692,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:40:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "poshystore.com",
+  "produit": "Medicube Deodorant Fresh That Lasts VANILLA & PISTACHIO  83 g",
+  "fiche": "https://poshystore.com/products/medicube-deodorant",
+  "prix": 28,
+  "devise": "JOD",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h40) p1",
+  "tt": {
+   "ads": 15,
+   "fiches": 111,
+   "creation": "2026-08-26",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    2,
+    5,
+    18,
+    21,
+    9,
+    0,
+    1,
+    0,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 693,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:40:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "flexivauy.myshopify.com",
+  "produit": "Flexiva - Cápsulas Premium de Triple Acción Antiinflamatoria",
+  "fiche": "https://flexivauy.myshopify.com/products/flexiva-curcuma-premium",
+  "prix": 1880,
+  "devise": "UYU",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h40) p1",
+  "tt": {
+   "ads": 18,
+   "fiches": 3,
+   "creation": "2026-09-08",
+   "w1": "2026-09-14",
+   "visites": 16675,
+   "courbe": [
+    9,
+    17,
+    30,
+    24,
+    29,
+    14,
+    2,
+    12,
+    20
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 694,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:40:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "shopbrane.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h40) p1",
+  "tt": {
+   "ads": 13,
+   "fiches": 343,
+   "creation": "2026-09-04",
+   "w1": "2026-10-19",
+   "visites": 3837,
+   "courbe": [
+    3,
+    6,
+    10,
+    8
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 695,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:40:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "hidefit.co",
+  "produit": "HideFit |  Erkek Sıkılaştırıcı Korse Atlet",
+  "fiche": "https://hidefit.co/products/hidefit-vucut-sikilastirici-korse-atlet",
+  "prix": 799.9,
+  "devise": "TRY",
+  "niche": "toutes",
+  "passe": "C24 ouvrir : 10-29 ads × créées < 90 j × trafic ≤ 20K, tri croissance 30 j (14/11 18h40) p1",
+  "tt": {
+   "ads": 14,
+   "fiches": 1,
+   "creation": "2026-09-05",
+   "w1": "2026-08-31",
+   "visites": 1416,
+   "courbe": [
+    24,
+    10,
+    5,
+    10,
+    37,
+    30,
+    19,
+    13,
+    12,
+    14,
+    14
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 696,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:40:34+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
