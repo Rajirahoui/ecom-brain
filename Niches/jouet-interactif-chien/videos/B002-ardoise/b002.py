@@ -83,7 +83,8 @@ PLANS = [
 # P20 1074 demandée par omar : sans elle, 1 s de Grok s'étale sur 42 images et « Hello » (5 lettres) s'écrit d'une traite,
 # le cas qui a fait naître les traits en fondu sur B001. Autres candidates si Raji relève le plafond : P04 156, P05 210,
 # P17 851, P18 908, P24 1212.
-CLES_EN_PLUS = {'P20': [1074]}
+# P14 625 et 656 (14/11, test pilote) : avec 2 segments, Grok faisait réapparaître « Happy » après l'avoir effacé.
+CLES_EN_PLUS = {'P20': [1074], 'P14': [625, 656]}
 # Phrase d'action propre à un segment (omar 14/11) : un segment d'1 s ne reçoit que le geste de SA seconde.
 CONSIGNES_SEGMENT = {
     'P12s1': "He stays lying on his forearms, the white marker in his right hand, eyes down on the board, almost still.",
@@ -91,6 +92,11 @@ CONSIGNES_SEGMENT = {
     'P12s3': "He keeps pointing; his finger moves slowly a little further across the board; eyes on the board, mouth closed.",
     'P12s4': "His arm stays stretched out; he turns his head and looks up towards the upper left of the frame.",
     'P12s5': "He pulls his arm back, sits up a little, holds the white marker upright in his right hand and purses his lips, looking forward.",
+    # P14 (test pilote du 14/11) : Grok refaisait apparaître « Happy » après l'effacement ; on le dit segment par segment.
+    'P14s1': "The cloth wipes over 'Happy': the letters disappear only where the cloth passes and never come back.",
+    'P14s2': "Every letter of 'Happy' that is already wiped off stays wiped off and never reappears; only 'Summer!', the cloud, the sun rays and the flower stay on the board.",
+    'P14s3': "The word 'Happy' is gone from the board and never reappears; the cloth keeps moving; only 'Summer!', the cloud, the sun rays and the flower stay on the board.",
+    'P14s4': "The word 'Happy' is gone from the board and never reappears; only 'Summer!', the cloud, the sun rays and the flower stay on the board.",
     # P20 (omar, 2e contrôle) : sur orig-1074, « Hel » est écrit et la main est encore au mot ; en 1095, « Hello » fini, main au centre.
     'P20s1': "During this second the hand writes only the first letters of 'Hello' that the last frame shows, from the bottom of the slanted line upwards; the hand stays at the word.",
     'P20s2': "The hand writes only the remaining letters of 'Hello' up to the end of the word, then moves to the centre of the board.",

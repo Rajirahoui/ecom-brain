@@ -28026,10 +28026,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": 422
  },
  {
   "domaine": "aggklart.se",
@@ -28086,10 +28087,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": 425
  },
  {
   "domaine": "alarmiko.com",
@@ -28427,10 +28429,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": 423
  },
  {
   "domaine": "autoscanix.com",
@@ -30148,10 +30151,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": 426
  },
  {
   "domaine": "gruhl.nl",
@@ -30987,10 +30991,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": 424
  },
  {
   "domaine": "lamores.de",
@@ -33241,10 +33246,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": 421
  },
  {
   "domaine": "rooksafe.com",
@@ -34844,10 +34850,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": 427
  },
  {
   "domaine": "twirluna.shop",
@@ -35360,10 +35367,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": 420
  },
  {
   "domaine": "zefyr-off.com",
@@ -85377,6 +85385,972 @@
   "rang": 379,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:45:14+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "negoziotifosocalcio.com",
+  "produit": "Patch BARESI “6 per sempre”",
+  "fiche": "https://negoziotifosocalcio.com/products/patch-baresi-6-per-sempre",
+  "prix": 4.99,
+  "devise": "EUR",
+  "niche": "Sports & Outdoors",
+  "passe": "C12 resserrer niche Sports & Plein air × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h49) p1",
+  "tt": {
+   "ads": 230,
+   "fiches": 3831,
+   "creation": "2026-09-10",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    10,
+    17,
+    40,
+    107,
+    138,
+    143,
+    154,
+    181,
+    204,
+    224
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 387,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:49:08+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "scotdribbleclub.com",
+  "produit": "FORTUNA DÜSSELDORF HOME 1996 MAN (RETRO)",
+  "fiche": "https://scotdribbleclub.com/products/fortuna-dusseldorf-home-1996-man-retro",
+  "prix": 47,
+  "devise": "GBP",
+  "niche": "Sports & Outdoors",
+  "passe": "C12 resserrer niche Sports & Plein air × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h49) p1",
+  "tt": {
+   "ads": 170,
+   "fiches": 3002,
+   "creation": "2026-09-21",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    9,
+    16,
+    25,
+    25,
+    3,
+    67,
+    138,
+    157
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 388,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:49:08+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "finborneglobal.com",
+  "produit": "Bass Hooked Hoodie",
+  "fiche": "https://finborneglobal.com/products/bass-hooked-hoodie",
+  "prix": 69.95,
+  "devise": "USD",
+  "niche": "Sports & Outdoors",
+  "passe": "C12 resserrer niche Sports & Plein air × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h49) p1",
+  "tt": {
+   "ads": 155,
+   "fiches": 5,
+   "creation": "2026-09-18",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    135,
+    106,
+    154
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 389,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:49:08+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "heatedthreads.com",
+  "produit": "ThermiVest™ — 9-Zone Heated Vest For Men and Women",
+  "fiche": "https://heatedthreads.com/products/thermivest-9-zone-heated-vest",
+  "prix": 79,
+  "devise": "USD",
+  "niche": "Sports & Outdoors",
+  "passe": "C12 resserrer niche Sports & Plein air × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h49) p1",
+  "tt": {
+   "ads": 144,
+   "fiches": 3,
+   "creation": "2026-10-06",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    22,
+    22,
+    98
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 390,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:49:08+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "trikolumo.com",
+  "produit": "TRIKOLUMO | Personalisierter LED-Fußballspiegel",
+  "fiche": "https://trikolumo.com/products/trikolumo",
+  "prix": 49.9,
+  "devise": "EUR",
+  "niche": "Sports & Outdoors",
+  "passe": "C12 resserrer niche Sports & Plein air × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h49) p1",
+  "tt": {
+   "ads": 125,
+   "fiches": 1,
+   "creation": "2026-09-30",
+   "w1": "2026-10-05",
+   "visites": 928,
+   "courbe": [
+    10,
+    33,
+    56,
+    74,
+    109,
+    125
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 391,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:49:08+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "hookmas.pl",
+  "produit": "Hookmas™ — Wędkarski Kalendarz Adwentowy",
+  "fiche": "https://hookmas.pl/products/hookmas%E2%84%A2-wedkarski-kalendarz-adwentowy",
+  "prix": 149.99,
+  "devise": "PLN",
+  "niche": "Sports & Outdoors",
+  "passe": "C12 resserrer niche Sports & Plein air × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h49) p1",
+  "tt": {
+   "ads": 102,
+   "fiches": 4,
+   "creation": "2026-10-04",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    89,
+    99,
+    100,
+    102,
+    102,
+    102
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 392,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:49:08+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "diddystudios.com",
+  "produit": "Espana Nakış Detaylı Oversize T-Shirt",
+  "fiche": "https://diddystudios.com/products/espana-nakis-detayli-oversize-t-shirt",
+  "prix": 1019.99,
+  "devise": "TRY",
+  "niche": "Sports & Outdoors",
+  "passe": "C12 resserrer niche Sports & Plein air × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h49) p1",
+  "tt": {
+   "ads": 101,
+   "fiches": 199,
+   "creation": "2026-08-17",
+   "w1": "2026-08-17",
+   "visites": 150,
+   "courbe": [
+    5,
+    2,
+    4,
+    3,
+    8,
+    12,
+    20,
+    24,
+    40,
+    62,
+    78,
+    94,
+    99
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 393,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:49:08+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nubiatienda.com",
+  "produit": "Nubia",
+  "fiche": "https://nubiatienda.com/products/nubia",
+  "prix": 59990,
+  "devise": "ARS",
+  "niche": "Sports & Outdoors",
+  "passe": "C12 resserrer niche Sports & Plein air × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h49) p1",
+  "tt": {
+   "ads": 96,
+   "fiches": 2,
+   "creation": "2026-09-06",
+   "w1": "2026-10-05",
+   "visites": 1381,
+   "courbe": [
+    72,
+    87,
+    79,
+    101,
+    106,
+    54
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 394,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:49:08+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kriskompaniet.se",
+  "produit": "Nödsovsäck – ryms i handskfacket",
+  "fiche": "https://kriskompaniet.se/products/bivy-bag",
+  "prix": 349,
+  "devise": "SEK",
+  "niche": "Sports & Outdoors",
+  "passe": "C12 resserrer niche Sports & Plein air × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h49) p1",
+  "tt": {
+   "ads": 88,
+   "fiches": 2,
+   "creation": "2026-10-30",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    10,
+    43,
+    80
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 395,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:49:08+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "shop-alpenkraft.de",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "EUR",
+  "niche": "Sports & Outdoors",
+  "passe": "C12 resserrer niche Sports & Plein air × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h49) p1",
+  "tt": {
+   "ads": 84,
+   "fiches": 8,
+   "creation": "2026-10-07",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    27,
+    60,
+    85,
+    79
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 396,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:49:08+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "no.orvo.se",
+  "produit": "Takskydd för husbil och husvagn – 3 m bred",
+  "fiche": "https://no.orvo.se/products/takskydd-husbil-husvagn",
+  "prix": 1099,
+  "devise": "SEK",
+  "niche": "Sports & Outdoors",
+  "passe": "C12 resserrer niche Sports & Plein air × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h49) p1",
+  "tt": {
+   "ads": 81,
+   "fiches": 12,
+   "creation": "2026-09-22",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    16,
+    13,
+    31,
+    94,
+    138,
+    119,
+    96,
+    68
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 397,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:49:08+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kaidric.com",
+  "produit": "Shovelhead — Black, 3\"",
+  "fiche": "https://kaidric.com/products/shovelhead",
+  "prix": 129.9,
+  "devise": "USD",
+  "niche": "Sports & Outdoors",
+  "passe": "C12 resserrer niche Sports & Plein air × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h49) p1",
+  "tt": {
+   "ads": 80,
+   "fiches": 52,
+   "creation": "2026-09-19",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    63,
+    80,
+    80
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 398,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:49:08+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "uk.valkental.com",
+  "produit": "3-in-1 Smart Jacket for Men",
+  "fiche": "https://uk.valkental.com/products/3-in-1-smart-jacket-men",
+  "prix": 199,
+  "devise": "USD",
+  "niche": "Sports & Outdoors",
+  "passe": "C12 resserrer niche Sports & Plein air × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h49) p1",
+  "tt": {
+   "ads": 79,
+   "fiches": 2,
+   "creation": "2026-09-18",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    51,
+    98,
+    97
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 399,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:49:08+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "uchibjj.com",
+  "produit": "BJJ Flashcards",
+  "fiche": "https://uchibjj.com/products/bjj-flashcards",
+  "prix": 49.99,
+  "devise": "USD",
+  "niche": "Sports & Outdoors",
+  "passe": "C12 resserrer niche Sports & Plein air × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h49) p1",
+  "tt": {
+   "ads": 78,
+   "fiches": 4,
+   "creation": "2026-09-01",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    6,
+    13,
+    24,
+    30,
+    30,
+    32,
+    57,
+    76
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 400,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:49:08+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "churaherbe3r.myshopify.com",
+  "produit": "LED cotton ball string lights for outdoor camping, children's tents, ambient lighting, wedding party decorations, birthday lights - Alibaba_files",
+  "fiche": "https://churaherbe3r.myshopify.com/products/led-cotton-ball-string-lights-for-outdoor-camping-childrens-tents-ambient-lighting-wedding-party-decorations-birthday-lights-alibaba_files",
+  "prix": 9.68,
+  "devise": "USD",
+  "niche": "Sports & Outdoors",
+  "passe": "C12 resserrer niche Sports & Plein air × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h49) p1",
+  "tt": {
+   "ads": 74,
+   "fiches": 3,
+   "creation": "2026-09-10",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    116,
+    58,
+    114,
+    106
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 401,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:49:08+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "learndigitals.com",
+  "produit": "Allenatore di Scacchi Ready™ (6 Moduli) + 5 Bonus Inclusi",
+  "fiche": "https://learndigitals.com/products/allenatore-di-scacchi-ready%E2%84%A2-6-moduli-5-bonus-inclusi",
+  "prix": 27,
+  "devise": "USD",
+  "niche": "Sports & Outdoors",
+  "passe": "C12 resserrer niche Sports & Plein air × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h49) p1",
+  "tt": {
+   "ads": 74,
+   "fiches": 56,
+   "creation": "2026-08-17",
+   "w1": "2026-08-17",
+   "visites": 668,
+   "courbe": [
+    11,
+    29,
+    25,
+    12,
+    15,
+    22,
+    39,
+    51,
+    91,
+    75,
+    90,
+    163,
+    141
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 402,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:49:08+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "soyargentinisimo.com",
+  "produit": "Camiseta de la Selección Argentina 2026 — Versión Jugador con Personalización Messi 10",
+  "fiche": "https://soyargentinisimo.com/products/camiseta-de-la-seleccion-argentina-2026-version-jugador-con-personalizacion-messi-10",
+  "prix": 49.9,
+  "devise": "USD",
+  "niche": "Sports & Outdoors",
+  "passe": "C12 resserrer niche Sports & Plein air × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h49) p1",
+  "tt": {
+   "ads": 71,
+   "fiches": 1510,
+   "creation": "2026-09-20",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    13,
+    24,
+    17,
+    10,
+    39,
+    22,
+    56
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 403,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:49:08+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "scandicwear.se",
+  "produit": "ScandicBoots™ – Fodrad vinterkänga",
+  "fiche": "https://scandicwear.se/products/scandicboots-fodrad-vinterkanga",
+  "prix": 799,
+  "devise": "SEK",
+  "niche": "Sports & Outdoors",
+  "passe": "C12 resserrer niche Sports & Plein air × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h49) p1",
+  "tt": {
+   "ads": 70,
+   "fiches": 3,
+   "creation": "2026-10-13",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    24,
+    24,
+    38,
+    55
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 404,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:49:08+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "equallyalike.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Sports & Outdoors",
+  "passe": "C12 resserrer niche Sports & Plein air × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h49) p1",
+  "tt": {
+   "ads": 64,
+   "fiches": null,
+   "creation": "2026-09-17",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    48,
+    56
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 405,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:49:08+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "scandic-wear.dk",
+  "produit": "ScandicBoots™ – Foret vinterstøvle",
+  "fiche": "https://scandic-wear.dk/products/scandicboots-foret-vinterstovle",
+  "prix": 549,
+  "devise": "DKK",
+  "niche": "Sports & Outdoors",
+  "passe": "C12 resserrer niche Sports & Plein air × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h49) p1",
+  "tt": {
+   "ads": 61,
+   "fiches": 4,
+   "creation": "2026-10-19",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    19,
+    25,
+    42,
+    60
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 406,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:49:08+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "trystridesleeve.com",
+  "produit": "Blister Protection Sleeve",
+  "fiche": "https://trystridesleeve.com/products/blister-protection-sleeve",
+  "prix": 29.99,
+  "devise": "USD",
+  "niche": "Sports & Outdoors",
+  "passe": "C12 resserrer niche Sports & Plein air × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h49) p1",
+  "tt": {
+   "ads": 60,
+   "fiches": 16,
+   "creation": "2026-09-03",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    11,
+    17,
+    43,
+    109,
+    234,
+    245,
+    308,
+    41,
+    38,
+    36
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 407,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:49:08+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "trylumenax.com",
+  "produit": "FREE Gift",
+  "fiche": "https://trylumenax.com/products/free-gift",
+  "prix": 0,
+  "devise": "USD",
+  "niche": "Sports & Outdoors",
+  "passe": "C12 resserrer niche Sports & Plein air × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h49) p1",
+  "tt": {
+   "ads": 57,
+   "fiches": 8,
+   "creation": "2026-09-04",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    4,
+    7,
+    22,
+    39,
+    49,
+    65,
+    61
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 408,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:49:08+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "volleylift.com",
+  "produit": "VolleyLift Solo Trainer 2.0",
+  "fiche": "https://volleylift.com/products/volleylift-solo-trainer",
+  "prix": 69.99,
+  "devise": "USD",
+  "niche": "Sports & Outdoors",
+  "passe": "C12 resserrer niche Sports & Plein air × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h49) p1",
+  "tt": {
+   "ads": 55,
+   "fiches": 10,
+   "creation": "2026-09-23",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    10,
+    20,
+    28,
+    42,
+    38,
+    37,
+    52,
+    37
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 409,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:49:08+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "fitcap.co",
+  "produit": "Bonnet Iconique",
+  "fiche": "https://fitcap.co/products/bonnet-iconique",
+  "prix": 39.95,
+  "devise": "EUR",
+  "niche": "Sports & Outdoors",
+  "passe": "C12 resserrer niche Sports & Plein air × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h49) p1",
+  "tt": {
+   "ads": 50,
+   "fiches": 7,
+   "creation": "2026-09-10",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    3,
+    3,
+    3,
+    18,
+    17,
+    22,
+    24,
+    36,
+    48
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 410,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:49:08+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "trelkit.com",
+  "produit": "TRELKIT Turbo Propane Torch – One-Touch Max Flame, Push-Button Ignition",
+  "fiche": "https://trelkit.com/products/trelkit-turbo-propane-torch",
+  "prix": 139,
+  "devise": "USD",
+  "niche": "Sports & Outdoors",
+  "passe": "C12 resserrer niche Sports & Plein air × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h49) p1",
+  "tt": {
+   "ads": 42,
+   "fiches": 8,
+   "creation": "2026-10-13",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    9,
+    14,
+    16,
+    35,
+    28
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 411,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:49:08+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kalonie.com",
+  "produit": "ÉquiliPas™ – Kit d'Entraînement à l'Équilibre",
+  "fiche": "https://kalonie.com/products/equilipas",
+  "prix": 59.99,
+  "devise": "EUR",
+  "niche": "Sports & Outdoors",
+  "passe": "C12 resserrer niche Sports & Plein air × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h49) p1",
+  "tt": {
+   "ads": 38,
+   "fiches": 9,
+   "creation": "2026-10-18",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    10,
+    28
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 412,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:49:08+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "scandwalk.com",
+  "produit": "Scandwalk – Sklisikre sko",
+  "fiche": "https://scandwalk.com/products/scandwalk-sklisikre-sko",
+  "prix": 999,
+  "devise": "NOK",
+  "niche": "Sports & Outdoors",
+  "passe": "C12 resserrer niche Sports & Plein air × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h49) p1",
+  "tt": {
+   "ads": 38,
+   "fiches": 6,
+   "creation": "2026-10-10",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    39,
+    85,
+    39,
+    48,
+    44
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 413,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:49:08+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kickline.es",
+  "produit": "AMIRI MA-1 White and Black",
+  "fiche": "https://kickline.es/products/amiri-ma-1-white-and-black",
+  "prix": 84.95,
+  "devise": "EUR",
+  "niche": "Sports & Outdoors",
+  "passe": "C12 resserrer niche Sports & Plein air × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h49) p1",
+  "tt": {
+   "ads": 36,
+   "fiches": 247,
+   "creation": "2026-10-10",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    18,
+    18,
+    18,
+    32
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 414,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:49:08+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "caparihaus.com",
+  "produit": "Stanley Vitalize Shaker 0,59 L",
+  "fiche": "https://caparihaus.com/products/stanley-vitalize-shaker-0-59-l",
+  "prix": 1990,
+  "devise": "TRY",
+  "niche": "Sports & Outdoors",
+  "passe": "C12 resserrer niche Sports & Plein air × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h49) p1",
+  "tt": {
+   "ads": 35,
+   "fiches": 8,
+   "creation": "2026-09-07",
+   "w1": "2026-09-07",
+   "visites": 2896,
+   "courbe": [
+    5,
+    15,
+    21,
+    25,
+    16,
+    16,
+    28,
+    30,
+    34,
+    32
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 415,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:49:08+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "novandio.co",
+  "produit": "The 450 LB Big Game Gravity Feeder",
+  "fiche": "https://novandio.co/products/the-450-lb-big-game-gravity-feeder",
+  "prix": 59.99,
+  "devise": "USD",
+  "niche": "Sports & Outdoors",
+  "passe": "C12 resserrer niche Sports & Plein air × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h49) p1",
+  "tt": {
+   "ads": 33,
+   "fiches": 1,
+   "creation": "2026-10-09",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    14,
+    29,
+    33
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 416,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:49:08+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "sugarlady-store.com",
+  "produit": "PS - 64",
+  "fiche": "https://sugarlady-store.com/products/ps-64",
+  "prix": 499,
+  "devise": "EGP",
+  "niche": "Sports & Outdoors",
+  "passe": "C12 resserrer niche Sports & Plein air × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h49) p1",
+  "tt": {
+   "ads": 33,
+   "fiches": 118,
+   "creation": "2026-08-20",
+   "w1": "2026-08-17",
+   "visites": 3486,
+   "courbe": [
+    12,
+    5,
+    6,
+    8,
+    15,
+    16,
+    16,
+    18,
+    20,
+    25,
+    24,
+    26,
+    32
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 417,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:49:08+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "gripium.co",
+  "produit": "Dry Pro Overgrip – Especial para Manos Sudorosas",
+  "fiche": "https://gripium.co/products/gripium-dry-pro",
+  "prix": 249,
+  "devise": "MXN",
+  "niche": "Sports & Outdoors",
+  "passe": "C12 resserrer niche Sports & Plein air × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h49) p1",
+  "tt": {
+   "ads": 33,
+   "fiches": 6,
+   "creation": "2026-09-09",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    10,
+    12,
+    12,
+    15,
+    15,
+    16,
+    20,
+    28
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 418,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:49:08+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "3dmaskecim.com",
+  "produit": "3DMaske™ 3D Yüz Maskesi",
+  "fiche": "https://3dmaskecim.com/products/3d-yuz-maskesi",
+  "prix": 1049.99,
+  "devise": "TRY",
+  "niche": "Sports & Outdoors",
+  "passe": "C12 resserrer niche Sports & Plein air × créées < 90 j × ≥ 30 ads × trafic ≤ 20K, tri ads (14/11 16h49) p1",
+  "tt": {
+   "ads": 33,
+   "fiches": 2,
+   "creation": "2026-09-22",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    7,
+    22,
+    26,
+    23,
+    33
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 419,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T16:49:08+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
