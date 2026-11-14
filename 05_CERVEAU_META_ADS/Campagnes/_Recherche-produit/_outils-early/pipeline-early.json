@@ -73664,7 +73664,7 @@
    "lu_le": "2026-11-14T16:23+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=foyanna.com"
   },
-  "note_meta": "✅ VALIDÉ 14/11 16h25 : 1 528 actives, 0 inactive, 1re pub 06/10, 11/120 de plus d un mois, 0 de plus de 3 mois ; mot-clé produit avant J-90 : « toile de toit » 0, « rv roof cover » 0 ; France « bâche camping-car » : 4 pubs (vide). Produit = bâche de toit d hiver noire à sangles pour caravane / camping-car (114,99 $, 16 à 41 pi). ⚠️ saisonnier (hiver), boutique multi-produits, marché Québec.",
+  "note_meta": "✅ VALIDÉ 14/11 16h25 : 1 528 actives, 0 inactive, 1re pub 06/10, 11/120 de plus d un mois, 0 de plus de 3 mois ; mot-clé produit avant J-90 : « toile de toit » 0, « rv roof cover » 0 ; France « bâche camping-car » : 4 pubs (vide). Produit = bâche de toit d hiver noire à sangles pour caravane / camping-car (114,99 $, 16 à 41 pi). ⚠️ saisonnier (hiver), boutique multi-produits, marché Québec. | Contrôle saisonnier 18h30 : « rv roof cover » 0 pub inactive avant J-90 → produit NEUF, validation maintenue.",
   "meta_avant": {
    "actives": 1528,
    "lues": 120,
@@ -75501,10 +75501,22 @@
   },
   "priorite": "coachs",
   "rang": 58,
-  "statut": "valide",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T15:40:55+01:00",
   "par": "session principale (TT sans agent)",
   "meta": {
+   "actives": 492,
+   "lues": 150,
+   "plus_ancienne": "2026-09-23",
+   "plus_1_mois": 62,
+   "plus_3_mois": 0,
+   "liens": "landing pages + frostguard-1500w-greenhouse-heater",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T18:29+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=frostguardshop.com"
+  },
+  "note_meta": "❌ VALIDATION ANNULÉE 14/11 18h30 : produit saisonnier DÉJÀ VENDU L HIVER DERNIER — 196 pubs inactives « greenhouse heater » lancées avant J-90, dès le 01/11/2025 (VEVOR greenhouse heater with thermostat, theheylo.com, vrixavor.com, reshline.com…). Le contrôle « 0 pub active avant J-90 » ne suffit pas pour un produit d hiver.",
+  "meta_avant": {
    "actives": 492,
    "lues": 150,
    "plus_ancienne": "2026-09-23",
@@ -75515,23 +75527,11 @@
    "lu_le": "2026-11-14T17:49+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=frostguardshop.com"
   },
-  "note_meta": "✅ VALIDÉ 14/11 17h55 : 492 actives, 0 inactive, 1re pub 23/09, 62/150 de plus d un mois, 0 de plus de 3 mois ; « greenhouse heater » 7 pubs avant J-90 (aucune du produit), « coop heater » 3 (hors sujet) ; France « chauffage serre » / « chauffage poulailler » : aucun vendeur du produit → vide. Produit = chauffage céramique PTC 1500 W pour serre avec sonde thermostat (149,95 $), décliné poulailler. ⚠️ saisonnier (hiver), pubs vers des landing pages.",
-  "meta_avant": {
-   "actives": 492,
-   "lues": 90,
-   "plus_ancienne": "2026-09-23",
-   "plus_1_mois": 34,
-   "plus_3_mois": 0,
-   "liens": "landing pages + products/frostguard",
-   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
-   "lu_le": "2026-11-14T17:41+01:00",
-   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=frostguardshop.com"
-  },
   "ae": "https://fr.aliexpress.com/item/1005012992029879.html",
   "ae_autres": [
    "https://fr.aliexpress.com/item/1005012779376842.html"
   ],
-  "valide_le": "2026-11-14"
+  "valide_annule_le": "2026-11-14"
  },
  {
   "domaine": "soulprise.co",
@@ -75785,7 +75785,7 @@
   },
   "priorite": "coachs",
   "rang": 64,
-  "statut": "en-validation",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T15:40:55+01:00",
   "par": "session principale (TT sans agent)",
   "meta": {
@@ -75794,21 +75794,21 @@
    "plus_ancienne": "2026-10-02",
    "plus_1_mois": 15,
    "plus_3_mois": 0,
-   "liens": "112× tundra-fleece-hood-face-mask",
+   "liens": "",
    "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
-   "lu_le": "2026-11-14T18:18+01:00",
+   "lu_le": "2026-11-14T18:29+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=heatwell.store"
   },
-  "note_meta": "0 inactive ; « fleece hood » pollué (980 pubs de sweats) ; France « cagoule polaire » : 158 pubs, vendeurs tous récents (colody.fr 12/10, maisonceleste 01/11, etoiliene 08/11…) → vérifier « cagoule polaire » avant J-90",
+  "note_meta": "produit saisonnier déjà vendu l hiver dernier : 203 pubs inactives « cagoule polaire » avant J-90, dès 10/2025 (outvida.com cagoule thermique 3 en 1, lamazol, copensunny…)",
   "meta_avant": {
    "actives": 505,
    "lues": 120,
    "plus_ancienne": "2026-10-02",
    "plus_1_mois": 15,
    "plus_3_mois": 0,
-   "liens": "112× tundra-fleece-hood-face-mask | 8× listicle1",
+   "liens": "112× tundra-fleece-hood-face-mask",
    "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
-   "lu_le": "2026-11-14T18:11+01:00",
+   "lu_le": "2026-11-14T18:18+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=heatwell.store"
   }
  },
@@ -76046,9 +76046,21 @@
   },
   "priorite": "coachs",
   "rang": 70,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T15:40:55+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 790,
+   "lues": 118,
+   "plus_ancienne": "2026-11-04",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T18:22+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=hayesandhollow.com"
+  },
+  "note_meta": "généraliste mode (sneakers, veste, ensembles), toutes depuis le 04/11"
  },
  {
   "domaine": "davyn1371.it",
@@ -76105,9 +76117,21 @@
   },
   "priorite": "coachs",
   "rang": 72,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T15:40:55+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 517,
+   "lues": 47,
+   "plus_ancienne": "2026-09-16",
+   "plus_1_mois": 27,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T18:22+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=civela.com"
+  },
+  "note_meta": "bergamote en gélules « cholestérol » : allégations santé"
  },
  {
   "domaine": "belle-surprise.com",
@@ -76140,9 +76164,22 @@
   },
   "priorite": "coachs",
   "rang": 73,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T15:40:55+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 5285,
+   "lues": 100,
+   "plus_ancienne": "2026-10-23",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "57× plaid-personnalise | 30× plateau-puzzle | 13× chiffon-microfibre",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T18:22+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=belle-surprise.com"
+  },
+  "revoir_le": "2026-11-23",
+  "note_meta": "FR, 5 285 actives sur plusieurs produits (plaid personnalisé, plateau puzzle, chiffon), toutes depuis le 23/10 : relire le 23/11"
  },
  {
   "domaine": "invisibleheat.co",
@@ -76168,9 +76205,21 @@
   },
   "priorite": "coachs",
   "rang": 74,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T15:40:55+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 523,
+   "lues": 130,
+   "plus_ancienne": "2026-10-15",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T18:22+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=invisibleheat.co"
+  },
+  "note_meta": "crème chauffante mains vendue sur la maladie de Raynaud (« raynauds review ») : allégation santé"
  },
  {
   "domaine": "vita-bien.com",
@@ -92853,6 +92902,283 @@
   "rang": 639,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:59:30+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "dk.lindraco.com",
+  "produit": "RyggLøft™ – BH'en, der støtter både barmen og ryggen",
+  "fiche": "https://dk.lindraco.com/products/ryggloft%E2%84%A2-bhen-der-stotter-bade-barmen-og-ryggen",
+  "prix": 499,
+  "devise": "DKK",
+  "niche": "toutes",
+  "passe": "C23 resserrer prix du best-seller 30-100 × créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 18h22) p2",
+  "tt": {
+   "ads": 277,
+   "fiches": 7,
+   "creation": "2026-09-07",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    14,
+    30,
+    52,
+    87,
+    148,
+    170,
+    181,
+    184,
+    201,
+    244
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 640,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:22:24+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lv1nutrition.com",
+  "produit": "LV1 Fascial Release",
+  "fiche": "https://lv1nutrition.com/products/lv1-fascial-release",
+  "prix": 34.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C23 resserrer prix du best-seller 30-100 × créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 18h22) p2",
+  "tt": {
+   "ads": 265,
+   "fiches": 6,
+   "creation": "2026-09-01",
+   "w1": "2026-08-31",
+   "visites": 1383,
+   "courbe": [
+    9,
+    7,
+    5,
+    6,
+    6,
+    24,
+    17,
+    48,
+    126,
+    166,
+    238
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 641,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:22:24+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "getnutrivelle.com",
+  "produit": "Tart Cherry Extract",
+  "fiche": "https://getnutrivelle.com/products/tart-cherry-extract",
+  "prix": 44.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C23 resserrer prix du best-seller 30-100 × créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 18h22) p2",
+  "tt": {
+   "ads": 264,
+   "fiches": 2,
+   "creation": "2026-09-11",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    13,
+    43,
+    175,
+    206,
+    62,
+    107,
+    158,
+    230,
+    253
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 642,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:22:24+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "soumoracrafted.com",
+  "produit": "Personalized Adorable Butterfly Shaped Pillow",
+  "fiche": "https://soumoracrafted.com/products/personalized-adorable-butterfly-shaped-pillow-9arieso3",
+  "prix": 34.95,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C23 resserrer prix du best-seller 30-100 × créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 18h22) p2",
+  "tt": {
+   "ads": 264,
+   "fiches": 4037,
+   "creation": "2026-09-05",
+   "w1": "2026-09-28",
+   "visites": 4279,
+   "courbe": [
+    14,
+    32,
+    55,
+    183,
+    363,
+    627,
+    593
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 643,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:22:24+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "shoptheosli.com",
+  "produit": "40 Days Of Silence",
+  "fiche": "https://shoptheosli.com/products/40-days-of-silence",
+  "prix": 43.95,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C23 resserrer prix du best-seller 30-100 × créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 18h22) p2",
+  "tt": {
+   "ads": 261,
+   "fiches": 3,
+   "creation": "2026-09-29",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    25,
+    52,
+    43,
+    51,
+    25,
+    102,
+    243
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 644,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:22:24+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nuukeunderwear.com",
+  "produit": "The Built-In Bra Tank",
+  "fiche": "https://nuukeunderwear.com/products/the-built-in-bra-tank",
+  "prix": 39.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C23 resserrer prix du best-seller 30-100 × créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 18h22) p2",
+  "tt": {
+   "ads": 255,
+   "fiches": 57,
+   "creation": "2026-09-14",
+   "w1": "2026-09-14",
+   "visites": 7077,
+   "courbe": [
+    48,
+    159,
+    210,
+    270,
+    314,
+    322,
+    261,
+    262,
+    348
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 645,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:22:24+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "montessoridays.com",
+  "produit": "Montessoridays™ Animal Sticky Ball Dart Board",
+  "fiche": "https://montessoridays.com/products/montessori-dart-board-toy",
+  "prix": 51.18,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C23 resserrer prix du best-seller 30-100 × créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 18h22) p2",
+  "tt": {
+   "ads": 252,
+   "fiches": 208,
+   "creation": "2026-09-04",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    2,
+    3,
+    4,
+    19,
+    37,
+    46,
+    75,
+    95,
+    181,
+    233
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 646,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:22:24+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "getcoolabah.com",
+  "produit": "Coolabah Dog Cooling Mat",
+  "fiche": "https://getcoolabah.com/products/dog-cooling-mat",
+  "prix": 79.9,
+  "devise": "AUD",
+  "niche": "toutes",
+  "passe": "C23 resserrer prix du best-seller 30-100 × créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 18h22) p2",
+  "tt": {
+   "ads": 236,
+   "fiches": 44,
+   "creation": "2026-10-25",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    38,
+    137,
+    207
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 647,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:22:24+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "marjastanks.com",
+  "produit": "Marja's Tanks – toppi sisäänrakennetuilla rintaliiveillä",
+  "fiche": "https://marjastanks.com/products/marjas-tank",
+  "prix": 39,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C23 resserrer prix du best-seller 30-100 × créées < 90 j × ≥ 60 ads × trafic ≤ 20K, tri ads (14/11 18h22) p2",
+  "tt": {
+   "ads": 227,
+   "fiches": 1,
+   "creation": "2026-10-08",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    10,
+    85,
+    146,
+    223
+   ]
+  },
+  "priorite": "coachs",
+  "rang": 648,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T18:22:24+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
