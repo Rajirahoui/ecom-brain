@@ -68604,5 +68604,28 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T05:03:23+01:00",
   "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "pawlandshop.com",
+  "produit": "Pawland™ PawBrush 2-in-1 Dental Cleaner",
+  "fiche": "https://pawlandshop.com/products/2-1-pawbrush-dental-prop",
+  "prix": 19.99,
+  "devise": "EUR",
+  "niche": "sans niche",
+  "passe": "site : SANS niche 30-59 ads moyenne 7 j (page 3)",
+  "tt": {
+   "ads": 41,
+   "fiches": 2,
+   "creation": "2026-10-18",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    41
+   ]
+  },
+  "priorite": "moyenne",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T05:08:18+01:00",
+  "par": "session principale (TT sans agent)"
  }
 ]
