@@ -46,4 +46,12 @@ Texture tissée
 Repose-pieds confortable pour un confort supplémentaire
 Design moderne et minimaliste
 
+## Avis clients (4 lus sur 23, note 4.5 ; boutique 4.6 sur 11163 avis)
+
+- 5★ 38***37 (le 9 janv. 2025, ROSE) : « Preciosa butaca, color rosa palido muy bien hecha
+facil de montar. » [1 photo(s)]
+- 5★ Fabiana Salaris (le 29 mars 2025, ROSE) : « Bellissimi sgabelli, spedizione velocissima »
+- 5★ Adriana Orellana (le 4 mars 2025, GREY) : « è proprio bella, raccomandata!!! » [1 photo(s)]
+- 4★ cl***94 (le 22 mai 2025, GREEN) : « molto carini, facili da montare e spedizione velocissima »
+
 Photos : 15 en galerie, 4 dans la description (dossier detail/).

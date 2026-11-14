@@ -141,6 +141,52 @@
    "stock": 0
   }
  ],
- "review": {},
- "reviews": []
+ "review": {
+  "num": 23,
+  "score": 4.5,
+  "boutique_num": 11163,
+  "boutique_score": 4.6
+ },
+ "reviews": [
+  {
+   "score": 5,
+   "texte": "Preciosa butaca, color rosa palido muy bien hecha\nfacil de montar.",
+   "nom": "38***37",
+   "date": "le 9 janv. 2025",
+   "variante": "ROSE",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/20a3d4c00b/ef338aa2-63cd-48af-8dab-a295db7f8438.jpeg"
+   ],
+   "goodsId": "603490868897812"
+  },
+  {
+   "score": 5,
+   "texte": "Bellissimi sgabelli, spedizione velocissima",
+   "nom": "Fabiana Salaris",
+   "date": "le 29 mars 2025",
+   "variante": "ROSE",
+   "photos": [],
+   "goodsId": "603490868897812"
+  },
+  {
+   "score": 5,
+   "texte": "è proprio bella, raccomandata!!!",
+   "nom": "Adriana Orellana",
+   "date": "le 4 mars 2025",
+   "variante": "GREY",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/201a0da87de/f4918e96-717c-4210-a7d4-1e9ebf165cb4.jpeg"
+   ],
+   "goodsId": "603490868897812"
+  },
+  {
+   "score": 4,
+   "texte": "molto carini, facili da montare e spedizione velocissima",
+   "nom": "cl***94",
+   "date": "le 22 mai 2025",
+   "variante": "GREEN",
+   "photos": [],
+   "goodsId": "603490868897812"
+  }
+ ]
 }
