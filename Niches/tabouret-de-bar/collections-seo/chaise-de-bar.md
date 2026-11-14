@@ -1,45 +1,49 @@
 ---
 seo_titre: "Chaise de bar haute à dossier | Le Tabouret de Bar"
 seo_description: "Choisissez une chaise de bar à dossier pour manger à l'îlot : assise de 53 à 85 cm, avec ou sans accoudoirs, hauteur écrite sur chaque fiche."
-intro: "La **chaise de bar** a ce que le tabouret n'a pas : un dossier qui tient le dos pendant le repas. Chez nous, l'assise va de 53 à 85 cm et chaque fiche donne le **plan conseillé**."
+intro: "La **chaise de bar** est le siège des îlots où l'on mange midi et soir : un dossier pour le dos, un repose-pieds pour les jambes. Sur chaque fiche, la **hauteur d'assise** est donnée au centimètre, séparée de la hauteur totale."
 bouton: "Tout savoir sur la chaise de bar"
 ---
 
 ## Comment choisir une chaise de bar ?
 
-Une chaise de bar se choisit comme une chaise de **salle à manger**, en plus haut. Si vous y prenez le petit-déjeuner et le dîner, c'est un siège de **repas quotidien** : il lui faut un dossier, une **assise profonde** et un repose-pieds à la bonne hauteur. Beaucoup d'acheteurs le disent sans détour : c'est pour manger midi et soir, alors mieux vaut éviter les choses trop design sans dossier.
+Commencez par l'usage, pas par la couleur. Pour un café le matin, presque tout convient. Si vous dînez à l'îlot tous les soirs, la chaise doit tenir le dos une heure entière, et c'est là que se jouent la plupart des regrets d'acheteurs : l'assise trop dure où **on glisse**, le dossier trop bas pour s'appuyer, le repose-pieds hors d'atteinte.
 
-Trois points font la différence. Le **maintien du dos** d'abord : un dossier enveloppant ou une coque tient les reins mieux qu'un simple bandeau. La profondeur ensuite : 37 à 40 cm pour s'asseoir au fond sans glisser. Le piètement enfin : quatre pieds avec patins de protection ménagent le parquet, un pied central se range plus près du plan.
-
-## Les matières d'une chaise de bar
-
-Une chaise de bar se juge aussi à sa matière : c'est elle qui fixe le confort, l'entretien et l'ambiance de la cuisine. Deux grandes familles se partagent l'îlot, les chaises rembourrées et les chaises à structure apparente.
-
-### Chaise de bar rembourrée : velours, tissu ou simili cuir
-
-Le rembourrage fait le confort des longs repas. Il se choisit autant pour le toucher que pour l'entretien.
-
-#### Le velours, pour une chaise de bar douce
-
-Doux, chaleureux, aux **reflets profonds** : il se brosse dans le sens du poil et pardonne les petites marques quand sa teinte est soutenue.
-
-#### Le simili cuir, pour une chaise de bar pratique
-
-Il s'essuie d'un coup d'éponge et ne craint pas les éclaboussures : l'allié des cuisines de famille et des goûters d'enfants.
-
-### Chaise de bar en bois, en rotin ou en métal
-
-Sans rembourrage, la chaise mise sur sa structure : le bois réchauffe, le rotin allège, le métal dure. Un **coussin d'assise** suffit à adoucir une assise dure pour les dîners qui s'étirent.
+Une bonne chaise de **repas quotidien** se reconnaît à trois mesures. Une **assise profonde** de 37 à 40 cm, pour s'asseoir au fond sans basculer. Un dossier enveloppant qui assure le maintien du dos à hauteur des reins. Un repose-pieds placé assez haut pour garder les cuisses à l'horizontale, comme sur une chaise de salle à manger.
 
 ## Quelle hauteur de chaise de bar pour un bar de 110 cm ?
 
-Gardez 25 à 30 cm entre l'assise et le dessus du plan. Pour un bar de 110 cm, visez donc une assise de 80 à 85 cm : notre modèle pliant de 80 cm, ou une chaise réglable qui monte jusqu'à 85 cm. Sur un îlot de 90 cm, la même chaise réglable redescend autour de 63 cm.
+Mesurez le dessus du plan, puis retirez 25 à 30 cm. Pour un bar de 110 cm, il vous faut donc **80 à 85 cm d'assise**, plus haut que la plupart des chaises vendues en magasin, pensées pour un îlot de 90 cm. Prenez un modèle **réglable jusqu'à 85 cm**, ou un modèle fixe de 80 cm.
+
+Méfiez-vous des fiches qui annoncent « 82/104 cm » sans dire laquelle des deux mesures est l'assise. Sur les nôtres, la hauteur d'assise et la hauteur totale sont toujours écrites séparément, avec le plan conseillé.
+
+## La chaise de bar et ses matières
+
+La matière décide du confort, de l'entretien et de l'ambiance. Deux familles se partagent l'îlot.
+
+### Chaise de bar rembourrée
+
+Pour les longs repas, le rembourrage fait la différence. Une **mousse dense** garde sa forme ; une mousse molle s'écrase en quelques mois et laisse sentir la structure.
+
+#### Une chaise de bar en velours, chaude au toucher
+
+Il se brosse dans le sens du poil, et ses teintes profondes, vert bouteille ou bleu canard, cachent les petites marques.
+
+#### Une chaise de bar en simili cuir, pratique avec des enfants
+
+Une éponge et un savon doux suffisent : c'est la matière des goûters et des verres renversés.
+
+### Chaise de bar à structure apparente
+
+Bois, cannage, rotin ou métal : sans rembourrage, la chaise mise sur sa forme. Sur quatre pieds, ajoutez des patins de protection pour le parquet, et un **coussin d'assise** en lin pour les dîners qui s'étirent.
 
 ## Chaise de bar ou tabouret : quelle différence ?
 
-Le dossier, et ce qu'il change à la durée. Un tabouret suffit pour un café au comptoir ; une chaise de bar se garde pour le **confort prolongé**, celui d'un dîner qui s'étire. Avec des **accoudoirs**, elle devient presque un fauteuil : plusieurs de nos modèles en ont. Sur Forum Construire, des acheteurs la comparent aux modèles Calligaris ; chez nous, chaque fiche donne la hauteur d'assise, la hauteur totale et la profondeur, pour comparer à armes égales.
+Le dossier, et le temps qu'il vous laisse à table. Le tabouret suffit pour le petit-déj et l'apéro. La chaise de bar prend le relais quand l'îlot remplace la table, et les cuisinistes le répètent souvent : évitez les modèles trop design sans dossier si vous y mangez régulièrement.
 
-Des **chaises assorties** en bois réchauffent un îlot clair : voyez nos [chaises de bar en bois](/collections/chaise-de-bar-bois), ou nos [chaises de bar réglables](/collections/chaise-de-bar-reglable) si chacun a sa hauteur.
+Avec des **accoudoirs**, elle devient un petit **fauteuil de bar**, plus enveloppant, et bien plus facile à quitter pour une personne âgée. Des chaises assorties autour de l'îlot donnent enfin cette touche finale qui fait de la cuisine l'endroit où l'on parle.
+
+Votre îlot est clair ? Nos [chaises de bar en bois](/collections/chaise-de-bar-bois) le réchauffent. Plusieurs gabarits à la maison ? Passez par nos [chaises de bar réglables](/collections/chaise-de-bar-reglable).
 
 <!-- faq -->
 
@@ -47,20 +51,20 @@ Des **chaises assorties** en bois réchauffent un îlot clair : voyez nos [chais
 
 ### Quelle est la largeur d'une chaise de bar ?
 
-Comptez 40 à 50 cm d'assise, un peu plus avec des accoudoirs. Autour d'un îlot, prévoyez environ 60 cm par chaise pour que chacun garde ses coudes libres.
+Comptez **40 à 50 cm** d'assise, un peu plus avec des accoudoirs. Autour d'un îlot, prévoyez environ 60 cm par chaise pour que chacun garde ses coudes libres.
 
 ### Quel poids supporte une chaise de bar ?
 
-La plupart des fabricants annoncent 120 à 150 kg. Sur nos fiches, la charge figure quand le fabricant la donne : vérifiez-la si de grands gabarits s'y assoient souvent.
+La plupart des fabricants annoncent **120 à 150 kg**. Quand le fabricant donne la charge, elle figure sur nos fiches : regardez-la si de grands gabarits s'y installent souvent.
 
 ### Faut-il des patins sous une chaise de bar ?
 
-Oui, sur parquet comme sur carrelage. Des patins en feutre évitent les rayures et le bruit quand on recule la chaise ; changez-les dès qu'ils s'usent.
+Sur parquet comme sur carrelage. Le feutre évite les rayures et le bruit quand on recule ; changez-le dès qu'il s'use.
 
 ### Quelle chaise de bar pour un petit espace ?
 
-Une chaise sans accoudoirs, au dossier fin ou ajouré, qui se glisse en partie sous le plan. Le transparent et les teintes claires allègent aussi visuellement la pièce.
+Une chaise sans accoudoirs, au dossier fin ou **ajouré**, qui se glisse en partie sous le plan. Le transparent allège encore la pièce.
 
 ### Comment entretenir une chaise de bar au quotidien ?
 
-Un chiffon humide pour la structure, une brosse douce pour le velours, une éponge et un savon doux pour le simili cuir. Resserrez les vis deux fois par an.
+Un chiffon humide pour la structure, une brosse douce pour le velours, une éponge pour le simili. Deux fois par an, **resserrez les vis** : c'est ce qui évite de finir bancal.

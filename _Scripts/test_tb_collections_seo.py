@@ -218,3 +218,11 @@ def test_titres_gabarit_repetes_sur_le_site():
     erreurs = cs.controler_site(pages, hn_accueil=[])
     assert any("gabarit" in e for e in erreurs), erreurs
     assert not any("gabarit" in e for e in cs.controler_site(pages[:4], hn_accueil=[]))
+
+
+def test_erreurs_site_filtrees_sur_les_pages_envoyees():
+    erreurs = ["chaise-de-bar-bois : Hn déjà sur x : T",
+               "gabarit répété sur 5 pages (max 4) : « a » — chaise-de-bar, tabouret-de-bar-noir",
+               "gabarit répété sur 5 pages (max 4) : « b » — tabouret-de-bar-gris, tabouret-de-bar-noir"]
+    assert cs.erreurs_site_pour(["chaise-de-bar"], erreurs) == [erreurs[1]]
+    assert cs.erreurs_site_pour([], erreurs) == erreurs

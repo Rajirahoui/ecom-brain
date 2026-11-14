@@ -407,6 +407,13 @@ def pousser(srcs: list[Source]) -> None:
         print("poussé", s.handle)
 
 
+def erreurs_site_pour(handles: list[str], erreurs: list[str]) -> list[str]:
+    """Erreurs du contrôle de site qui concernent les pages envoyées (toutes si aucun handle n'est donné)."""
+    if not handles:
+        return erreurs
+    return [e for e in erreurs if any(re.search(rf"(?<![\w-]){re.escape(h)}(?![\w-])", e) for h in handles)]
+
+
 def main(argv: list[str]) -> int:
     handles = [a for a in argv if not a.startswith("--")]
     tous = [lire_source(p) for p in sorted(SOURCES.glob("*.md"))]
@@ -415,7 +422,7 @@ def main(argv: list[str]) -> int:
     erreurs = []
     for s in choisis:
         erreurs += [f"{s.handle} : {e}" for e in controler(s, sem.get(s.handle, []))]
-    erreurs += controler_site(tous, hn_accueil(), questions_ailleurs())
+    erreurs += erreurs_site_pour(handles, controler_site(tous, hn_accueil(), questions_ailleurs()))
     for e in erreurs:
         print(e)
     print(f"{len(choisis)} source(s), {len(erreurs)} erreur(s)")
