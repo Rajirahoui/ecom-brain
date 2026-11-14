@@ -52542,9 +52542,20 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:29:31+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=punchtempo.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "funmaluch.pl",
@@ -52757,10 +52768,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:29:31+01:00",
   "par": "session principale (TT sans agent)",
-  "note": "ardoise magique LED = même famille que l'ardoise lekverk (projet Tildane) : concurrent à noter"
+  "note": "ardoise magique LED = même famille que l'ardoise lekverk (projet Tildane) : concurrent à noter",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=noviq-online.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "boxpro.store",
@@ -52919,9 +52941,20 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:34:28+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=timdara.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "atelisse.co",
@@ -53361,10 +53394,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:39:38+01:00",
   "par": "session principale (TT sans agent)",
-  "note": "ardoise / planche à dessin LED = même famille que l'ardoise lekverk (projet Tildane) : concurrent à noter"
+  "note": "ardoise / planche à dessin LED = même famille que l'ardoise lekverk (projet Tildane) : concurrent à noter",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=trylavora.shop",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "sundaypickco.com",
@@ -53473,9 +53517,20 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:39:38+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=getloudtable.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "kuvelta.com",
@@ -53696,9 +53751,23 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:39:38+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-12-05",
+  "meta": {
+   "actives": 5,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens_ok": true,
+   "plus_ancienne_pub": "2026-11-05",
+   "liens": "5 vers /products/calendrier-de-lavent-squishy-dumpling-24-surpr…",
+   "note": "trop jeune (plus ancienne du 05/11) et trop petit (5 actives) ; produit saisonnier",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=squishchou.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "peekandplay.store",
@@ -53994,9 +54063,21 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:44:43+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "liens": "mot-clé pollué : 26 pubs, toutes lues, toutes de Blaze.tech (logiciel, blaze.tech/healthcare), aucune vers blazetech.store",
+   "note": "0 pub active réelle",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=blazetech.store",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "tinkerwisetoys.com",
@@ -54020,9 +54101,20 @@
    ]
   },
   "priorite": "moyenne",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T23:44:43+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "revoir_le": "2026-11-21",
+  "meta": {
+   "actives": 0,
+   "plus_1_mois": 0,
+   "couleur": "rouge",
+   "avant_J90": 0,
+   "note": "0 pub active sur Meta",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=tinkerwisetoys.com",
+   "lu_le": "2026-11-14",
+   "par": "coach-meta"
+  }
  },
  {
   "domaine": "puffmas.com",
