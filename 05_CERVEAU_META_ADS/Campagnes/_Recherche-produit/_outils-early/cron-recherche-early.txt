@@ -4,6 +4,8 @@ Raji : « l'agent, il est détecté par Meta et par TrendTrack, c'est pour ça q
 - un Chrome par tâche, en parallèle comme avant : playwright-meta = TrendTrack (aides tt-helpers.js + tt-page.js), playwright-fb = Bibliothèque Meta (meta-check.js puis meta-rythme.js), playwright-ae = AliExpress ;
 - le 14/11 vers 13h05, le Chrome Meta « buggait » : profil mis de côté (`~/.claude/pw-fb-profile.bug-1411`), nouveau profil vierge créé au même endroit ;
 - À CHAQUE PASSAGE : (1) TrendTrack : 1 recherche au plus (règles de rythme plus bas) ; (2) Meta : un lot de 4 à 5 pages via ctx.__metaCheck (≈ 50 pages/heure, témoin à la 1re page de chaque heure), en commençant par REVÉRIFIER les boutiques mises « à surveiller » ou « rejeté » par les agents pour « 0 pub » (Raji a vérifié : Meta affichait à tort « aucune publicité ») ; (3) AliExpress pour chaque nouveau validé.
+- SI LA PAGE META BUGUE (témoin à 0 lue, résultats « suspect », cartes grises, pubs qui ne s'affichent plus) : fermer l'onglet qui bugue et en ouvrir un neuf (`ctx.__metaNouvelOnglet()`, à redéfinir après un redémarrage : ouvre un onglet neuf, ferme l'ancien), puis relire le témoin. Ordre de Raji du 14/11 : « comme ça, ça s'arrête pas ». Si l'onglet neuf ne suffit pas : fermer le Chrome Meta et repartir sur un profil vierge (comme le 14/11 13h05).
+- Ordre de la file Meta : les candidats avec le plus d'ads TT d'abord (puis l'ordre d'ajout).
 
 MISE À JOUR DU 13/11 22h15 — TRENDTRACK SANS AGENT (ordre de Raji, prime sur les blocs suivants pour TrendTrack)
 « Avant, quand on ne passait pas par des agents, ça tournait très bien en appels API » + « passe par les appels API gratuits ». Donc :

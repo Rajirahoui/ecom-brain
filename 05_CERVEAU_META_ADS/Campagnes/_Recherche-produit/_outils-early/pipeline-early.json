@@ -68467,9 +68467,22 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T02:08:26+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 10,
+   "lues": 10,
+   "plus_ancienne": "2026-09-14",
+   "plus_1_mois": 10,
+   "plus_3_mois": 0,
+   "liens": "10× fiche reinhaus",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T13:21+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=reinhaus-shop.de"
+  },
+  "revoir_le": "2026-11-21",
+  "note_meta": "trop petit : 10 actives (toutes de plus d 1 mois)"
  },
  {
   "domaine": "tryclearwindshield.com",
@@ -68949,9 +68962,22 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T02:53:16+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 9,
+   "lues": 9,
+   "plus_ancienne": "2026-11-11",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "9× fiche min-lille-bondegaard",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T13:21+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=danmarksbutik.dk"
+  },
+  "revoir_le": "2026-12-11",
+  "note_meta": "trop petit et trop jeune"
  },
  {
   "domaine": "infinitycart.shop",
@@ -71610,10 +71636,23 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T05:53:21+01:00",
   "par": "session principale (TT sans agent)",
-  "note": "protection de siège auto pour chien « Car Defender » : 231 ads TT au total, 15-19 par semaine depuis septembre (pubs depuis le 31/08 : probablement plus de 2 mois)"
+  "note": "protection de siège auto pour chien « Car Defender » : 231 ads TT au total, 15-19 par semaine depuis septembre (pubs depuis le 31/08 : probablement plus de 2 mois)",
+  "meta": {
+   "actives": 26,
+   "lues": 6,
+   "plus_ancienne": "2026-11-12",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "3× fiche ankora-samtpfote | 3× advertorial",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T13:21+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=getankora.de"
+  },
+  "revoir_le": "2026-12-12",
+  "note_meta": "trop jeune : 26 actives, toutes depuis le 12/11"
  },
  {
   "domaine": "magoplanet.com",
@@ -71639,9 +71678,21 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T06:03:15+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "lues": 0,
+   "plus_ancienne": null,
+   "plus_1_mois": null,
+   "plus_3_mois": null,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T13:21+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=magoplanet.com"
+  },
+  "revoir_le": "2026-11-21"
  },
  {
   "domaine": "kenyerke.com",
@@ -71784,9 +71835,21 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T06:18:16+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 20,
+   "lues": 18,
+   "plus_ancienne": "2026-11-05",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "18× accueil galaxystar.us/",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-14T13:21+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=galaxystar.us"
+  },
+  "note_meta": "liens vers l accueil (et trop jeune : depuis le 05/11)"
  },
  {
   "domaine": "baitzonearg.myshopify.com",
