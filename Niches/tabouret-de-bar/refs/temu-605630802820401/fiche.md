@@ -33,7 +33,7 @@
 ## Textes de la description
 
 
-## Avis clients (4 lus sur 56, note 4.7 ; boutique 4.7 sur 1310 avis)
+## Avis clients — 56 récupérés sur 56, 22 photos : voir avis.md
 
 - 5★ Ra***in (le 9 avr. 2026, Gris / 3 PIÈCES) : « Facile à monter, esthétique et très confortable
 Très bon rapport qualité prix!!! »
