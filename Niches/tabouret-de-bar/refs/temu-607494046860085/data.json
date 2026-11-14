@@ -1,0 +1,153 @@
+{
+ "url": "https://www.temu.com/fr/lot-de-2-tabourets-de-bar-r%C3%A9tro--avec-cadre-en-bois-d--et-si%C3%A8ges-rembourr%C3%A9s--chaises-hauteur-comptoir-adapt%C3%A9es-pour-%C3%AElot-de-cuisine-salle-%C3%A0-manger-caf%C3%A9-si%C3%A8ges-rembourr%C3%A9s-avec--ovale-montage-pour--commercial-g-607494046860085.html",
+ "goodsId": 607494046860085,
+ "name": "Lot de 2 tabourets de bar rétro modernes avec cadre en bois d'hévéa et sièges rembourrés blancs - Chaises hauteur comptoir adaptées pour îlot de cuisine, salle à manger, café, sièges rembourrés avec dossier ovale, montage pour usage commercial",
+ "price": "117,45€",
+ "sold": 0,
+ "gallery": [
+  "https://img.kwcdn.com/product/open/7c7093ff6f9c48a68853ff8b72e4f0c7-goods.jpeg",
+  "https://img.kwcdn.com/product/open/230ab08c6d1c4f3db4824ffe7ae3a4e9-goods.jpeg",
+  "https://img.kwcdn.com/product/open/7c7093ff6f9c48a68853ff8b72e4f0c7-goods.jpeg",
+  "https://img.kwcdn.com/product/open/831a8f662e8947589ec89d1107724abc-goods.jpeg",
+  "https://img.kwcdn.com/product/open/dab4bdd165ae4a1ea48b15fe4e464235-goods.jpeg",
+  "https://img.kwcdn.com/product/open/2a6057d0a7ea4b7ab2b4c6683f60dc71-goods.jpeg",
+  "https://img.kwcdn.com/product/open/21eab2d03f9c4f0791bc42d4843593eb-goods.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Bois",
+    "Bois dur"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Ovale"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Vintage"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Espèces d'arbres",
+   "values": [
+    "Bois dur"
+   ],
+   "refPid": 4097,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Type de formation de bois",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 4098,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Assemblé ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 6495,
+   "referenceId": 0
+  },
+  {
+   "key": "Niveau de ressort à gaz",
+   "values": [
+    "Sans tige de levage de gaz"
+   ],
+   "refPid": 7973,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "1QM0Q6GXX2"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "HK"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "img": "https://img.kwcdn.com/product/open/806c0e9671cf491490a2b8266b549e73-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/56fcf726d9f040069d405b272e117c97-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/802e05ee9c354c05a80141db7e072fc4-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/c1dfd9549bb5416d95fa4d899d9a21f5-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/8830f6ca030d4d7bb32b03e2026153d6-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/bb3fd43d0f37438f845f89a52bf42886-goods.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:Style1",
+   "price": "117,45€",
+   "stock": 57
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 1,
+  "boutique_score": 1
+ },
+ "reviews": []
+}
