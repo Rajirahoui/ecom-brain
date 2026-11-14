@@ -99,7 +99,18 @@
       "_note": "pas de prix relevé — bloqué par exiger_tarif"
     },
     "nano-banana-edit": {
-      "_note": "pas de prix relevé — bloqué par exiger_tarif"
+      "_note": "Prix relevé sur kie.ai/pricing le 14/11/2026 : 4 cr (0,02 $) par image, une seule option. Le champ de format est 'aspect_ratio' (image_size est obsolète).",
+      "tarif": {
+        "_source": "kie.ai/pricing 14/11/2026 : Nano Banana Edit 4 crédits par image",
+        "mode": "par_tirage",
+        "cles": [
+          "output_format"
+        ],
+        "par": {
+          "png": 4,
+          "jpeg": 4
+        }
+      }
     },
     "veo": {
       "_note": "pas de prix relevé — bloqué par exiger_tarif"
