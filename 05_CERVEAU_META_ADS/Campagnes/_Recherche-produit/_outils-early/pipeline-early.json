@@ -69456,5 +69456,66 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T06:13:18+01:00",
   "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "pmjpq4-zi.myshopify.com",
+  "produit": "Montre connectée ZL02C – Élégante, polyvalente et idéale pour suivre votre santé au quotidien.",
+  "fiche": "https://pmjpq4-zi.myshopify.com/products/montre",
+  "prix": 22000,
+  "devise": "XOF",
+  "niche": "Electronics & Tech",
+  "passe": "site : Electronics & Tech croissance ≥ +20 % 7 j (page 1)",
+  "tt": {
+   "ads": 26,
+   "fiches": 3,
+   "creation": "2026-09-30",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    26,
+    7,
+    0,
+    0,
+    4,
+    17
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T06:18:16+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "galaxystar.us",
+  "produit": "2-in-1 Galaxy Star Projector & USB Night Light",
+  "fiche": "https://galaxystar.us/products/2-in-1-galaxy-star-projector-and-usb-night-night",
+  "prix": 39.99,
+  "devise": "EUR",
+  "niche": "Electronics & Tech",
+  "passe": "site : Electronics & Tech croissance ≥ +20 % 7 j (page 1)",
+  "tt": {
+   "ads": 18,
+   "fiches": 2,
+   "creation": "2026-08-27",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    4,
+    12,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    5,
+    18
+   ]
+  },
+  "priorite": "basse",
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-14T06:18:16+01:00",
+  "par": "session principale (TT sans agent)"
  }
 ]
