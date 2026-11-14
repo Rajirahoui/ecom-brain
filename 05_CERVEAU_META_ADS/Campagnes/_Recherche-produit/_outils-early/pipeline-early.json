@@ -30419,10 +30419,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": -28000
  },
  {
   "domaine": "home-night.com",
@@ -82446,9 +82447,22 @@
   },
   "priorite": "coachs",
   "rang": -30000,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T16:07:21+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 290,
+   "lues": 109,
+   "plus_ancienne": "2026-10-26",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T00:07+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=leharitaki.fr"
+  },
+  "revoir_le": "2026-11-26",
+  "note_meta": "FR, haritaki (complément santé), depuis le 26/10"
  },
  {
   "domaine": "letraineaudore.fr",
@@ -82764,7 +82778,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 230,
+  "rang": -28000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:07:21+01:00",
   "par": "session principale (TT sans agent)"
@@ -82796,7 +82810,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 231,
+  "rang": -28000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:07:21+01:00",
   "par": "session principale (TT sans agent)"
@@ -82831,7 +82845,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 232,
+  "rang": -28000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:07:21+01:00",
   "par": "session principale (TT sans agent)"
@@ -82859,7 +82873,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 233,
+  "rang": -28000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:07:21+01:00",
   "par": "session principale (TT sans agent)"
@@ -82888,7 +82902,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 234,
+  "rang": -28000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:07:21+01:00",
   "par": "session principale (TT sans agent)"
@@ -83965,9 +83979,22 @@
   },
   "priorite": "coachs",
   "rang": -30000,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T16:26:33+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 29,
+   "lues": 9,
+   "plus_ancienne": "2026-10-22",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T00:07+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=dorsea-shop.com"
+  },
+  "revoir_le": "2026-11-22",
+  "note_meta": "thérapie du dos (santé, SE), 29 actives"
  },
  {
   "domaine": "merryhearth.com",
@@ -84045,14 +84072,14 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 274,
+  "rang": -28000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:26:33+01:00",
   "par": "session principale (TT sans agent)"
  },
  {
   "domaine": "trycalor.com",
-  "produit": "OdorLock™ Bio Light Technology",
+  "produit": "Éliminateur d odeurs d animaux à lumière bleue (Calor OdorLock)",
   "fiche": "https://trycalor.com/products/calor-blue-light-pet-odor-eliminator",
   "prix": 69.99,
   "devise": "USD",
@@ -84080,9 +84107,22 @@
   },
   "priorite": "coachs",
   "rang": -30000,
-  "statut": "a-valider",
+  "statut": "valide",
   "ajoute_le": "2026-11-14T16:26:33+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 252,
+   "lues": 120,
+   "plus_ancienne": "2026-09-02",
+   "plus_1_mois": 65,
+   "plus_3_mois": 0,
+   "liens": "64× calor-blue-light-pet-odor-eliminator | customerstory | odorlock-seven-reasons",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T00:07+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=trycalor.com"
+  },
+  "note_meta": "✅ VALIDÉ 15/11 00h08 (boutique) : 252 actives, 0 inactive, 1re pub 02/09, 65/120 de plus d un mois, vers la fiche + advertoriaux. Éliminateur d odeurs d animaux à lumière bleue (OdorLock).",
+  "valide_le": "2026-11-15"
  },
  {
   "domaine": "piumetta.com",
@@ -84328,9 +84368,22 @@
   },
   "priorite": "coachs",
   "rang": -30000,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T16:34:13+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 259,
+   "lues": 110,
+   "plus_ancienne": "2026-11-05",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T00:07+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=bausteinblaster.com"
+  },
+  "revoir_le": "2026-12-05",
+  "note_meta": "blaster à briques (jouet), advertorial seul, depuis le 05/11"
  },
  {
   "domaine": "dasspielderlust.de",
@@ -84358,9 +84411,21 @@
   },
   "priorite": "coachs",
   "rang": -30000,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T16:34:13+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": null,
+   "lues": 0,
+   "plus_ancienne": null,
+   "plus_1_mois": null,
+   "plus_3_mois": null,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T00:07+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=dasspielderlust.de"
+  },
+  "note_meta": "jeu numérique pour adultes"
  },
  {
   "domaine": "eflame.co",
@@ -84554,7 +84619,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 291,
+  "rang": -28000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:34:13+01:00",
   "par": "session principale (TT sans agent)"
@@ -85343,9 +85408,22 @@
   },
   "priorite": "coachs",
   "rang": -30000,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T16:37:53+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 260,
+   "lues": 120,
+   "plus_ancienne": "2026-10-22",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T00:07+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=tailoharness.com"
+  },
+  "revoir_le": "2026-11-22",
+  "note_meta": "harnais chien anti-traction personnalisé, depuis le 22/10"
  },
  {
   "domaine": "pfotenfreund.co",
@@ -87103,7 +87181,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 388,
+  "rang": -28000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:49:08+01:00",
   "par": "session principale (TT sans agent)"
@@ -87129,7 +87207,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 389,
+  "rang": -28000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:49:08+01:00",
   "par": "session principale (TT sans agent)"
@@ -88030,7 +88108,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 428,
+  "rang": -28000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:08:37+01:00",
   "par": "session principale (TT sans agent)"
@@ -88929,7 +89007,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 464,
+  "rang": -28000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:12:56+01:00",
   "par": "session principale (TT sans agent)"
@@ -88987,7 +89065,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 466,
+  "rang": -28000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:12:56+01:00",
   "par": "session principale (TT sans agent)"
@@ -89012,7 +89090,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 467,
+  "rang": -28000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:12:56+01:00",
   "par": "session principale (TT sans agent)"
@@ -89039,7 +89117,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 468,
+  "rang": -28000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:12:56+01:00",
   "par": "session principale (TT sans agent)"
@@ -89071,7 +89149,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 469,
+  "rang": -28000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:12:56+01:00",
   "par": "session principale (TT sans agent)"
@@ -90300,7 +90378,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 513,
+  "rang": -28000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:31:27+01:00",
   "par": "session principale (TT sans agent)"
@@ -91040,7 +91118,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 541,
+  "rang": -28000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:41:31+01:00",
   "par": "session principale (TT sans agent)"
@@ -91074,7 +91152,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 542,
+  "rang": -28000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:41:31+01:00",
   "par": "session principale (TT sans agent)"
@@ -91123,7 +91201,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 543,
+  "rang": -28000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:41:31+01:00",
   "par": "session principale (TT sans agent)"
@@ -91957,7 +92035,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 573,
+  "rang": -28000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:46:15+01:00",
   "par": "session principale (TT sans agent)"
@@ -91986,7 +92064,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 574,
+  "rang": -28000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:46:15+01:00",
   "par": "session principale (TT sans agent)"
@@ -92015,7 +92093,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 575,
+  "rang": -28000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:46:15+01:00",
   "par": "session principale (TT sans agent)"
@@ -92045,7 +92123,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 576,
+  "rang": -28000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:46:15+01:00",
   "par": "session principale (TT sans agent)"
@@ -92078,7 +92156,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 577,
+  "rang": -28000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:46:15+01:00",
   "par": "session principale (TT sans agent)"
@@ -92105,7 +92183,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 578,
+  "rang": -28000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:46:15+01:00",
   "par": "session principale (TT sans agent)"
@@ -92161,7 +92239,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 580,
+  "rang": -28000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:46:15+01:00",
   "par": "session principale (TT sans agent)"
