@@ -748,4 +748,8 @@ Prochaine passe : coach-trendtrack — par le SITE (budget API de Raji presque �
 
 - 14/11 ≈ 16h33 — **Meta** — truthtriumph.com, kaelro.com, lightopath.com, pizaoo.com (785 à 1 414 actives) → rejetés (généralistes, pubs éparpillées). nordicheight.com (gummies de croissance enfants, SE/NO/DK) 1 082 actives, 1re 09/09 → vérifier « height gummies » avant J-90. Sans lecture Meta : namecollab.shop (montre prénom, pas Early), zvorna.com (contrefaçon STIHL), trymolvek.com (ebook) → rejetés. **TT C9 niche Jouets & Jeux** × créées < 90 j × ≥ 30 ads = 84 boutiques ; p1 : 35 en file (27 « vues » jamais lues).
 
-Prochaine passe : **C1 départ coachs page 2** (puis pages suivantes tant qu'elles apportent des boutiques hors file), puis OUVRIR (sans minimum d'ads ; création reculée à avril), puis RESSERRER (niches, langues, prix, pays des visiteurs un par un, croissance des ads, Pépites / Top Scaling). Meta : la file « coachs » d'abord (`file-meta.py`), à partir de glotedes.shop.
+- 14/11 ≈ 16h36 — **Meta** — nordicheight.com rejeté (gummies de croissance : TruHeight actif depuis le 09/04, 33 pubs avant J-90) ; oreniqo.com rejeté (généraliste beauté) ; savetails.com 157 actives (bracelets perlés, pubs vers des collections) → rejeté. Heure Meta pleine (50/50), pause jusqu'à 16h58.
+
+- 14/11 ≈ 16h37 — **TT C10 niche Animaux** × créées < 90 j × ≥ 30 ads × trafic ≤ 20K = 76 boutiques ; p1 : 38 en file (32 « vues » jamais lues sur Meta). File « coachs » ≈ 330.
+
+Prochaine passe : Meta reprend à 16h58 (témoin puis file « coachs » : kurohealth.de, izvorulsanatatii.ro…). TT : C11 niche Électronique, C12 Sports & Plein air, C13 Auto, C14 Beauté, puis Bébé (nicheSubs), puis langues de / es / it / nl, prix du best-seller 30-100, Pépites (weekly-gems) et Top Scaling ; pages 2 de C2, C3, C8 quand les niches seront faites.
