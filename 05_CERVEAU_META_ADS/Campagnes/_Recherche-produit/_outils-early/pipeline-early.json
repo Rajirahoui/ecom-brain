@@ -35144,10 +35144,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": -16353
  },
  {
   "domaine": "tryzenlivo.com",
@@ -98788,7 +98789,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 758,
+  "rang": -16378,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T18:52:58+01:00",
   "par": "session principale (TT sans agent)"
@@ -100016,7 +100017,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 801,
+  "rang": -16388,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:05:23+01:00",
   "par": "session principale (TT sans agent)"
@@ -100050,7 +100051,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 802,
+  "rang": -16381,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:05:23+01:00",
   "par": "session principale (TT sans agent)"
@@ -100076,7 +100077,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 803,
+  "rang": -16369,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:05:23+01:00",
   "par": "session principale (TT sans agent)"
@@ -100107,7 +100108,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 804,
+  "rang": -16359,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:05:23+01:00",
   "par": "session principale (TT sans agent)"
@@ -100827,7 +100828,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 829,
+  "rang": -16379,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:08:49+01:00",
   "par": "session principale (TT sans agent)"
@@ -103163,7 +103164,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 909,
+  "rang": -16399,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:25:42+01:00",
   "par": "session principale (TT sans agent)"
@@ -103190,7 +103191,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 910,
+  "rang": -16355,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:25:42+01:00",
   "par": "session principale (TT sans agent)"
@@ -117938,7 +117939,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1324,
+  "rang": -16395,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:11:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -132325,7 +132326,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1782,
+  "rang": -16397,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:14:56+01:00",
   "par": "session principale (TT sans agent)"
@@ -132354,7 +132355,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1783,
+  "rang": -16392,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:14:56+01:00",
   "par": "session principale (TT sans agent)"
@@ -132380,7 +132381,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1784,
+  "rang": -16380,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:14:56+01:00",
   "par": "session principale (TT sans agent)"
@@ -132407,7 +132408,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1785,
+  "rang": -16360,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:14:56+01:00",
   "par": "session principale (TT sans agent)"
@@ -132436,7 +132437,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1786,
+  "rang": -16356,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:14:56+01:00",
   "par": "session principale (TT sans agent)"
@@ -171254,6 +171255,955 @@
   "rang": -16453,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T11:03:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "dimared.com.tr",
+  "produit": "Dima Red Eyes Göz Çevresi Bakım Cihazı",
+  "fiche": "https://dimared.com.tr/products/dima-red-eyes-goz-cevresi-bakim-cihazi",
+  "prix": 2199,
+  "devise": "TRY",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 12,
+   "fiches": 1,
+   "creation": "2026-10-11",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    16
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16400,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:08:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "thercode.de",
+  "produit": "The Lip Liner",
+  "fiche": "https://thercode.de/products/the-lip-liner",
+  "prix": 17.95,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 18,
+   "fiches": 2,
+   "creation": "2026-08-19",
+   "w1": "2026-09-07",
+   "visites": 1953,
+   "courbe": [
+    27,
+    22,
+    23,
+    27,
+    29,
+    31,
+    22,
+    17,
+    22,
+    20
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16398,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:08:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nvrboring.com",
+  "produit": "The Statement",
+  "fiche": "https://nvrboring.com/products/the-statement",
+  "prix": 799,
+  "devise": "MXN",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 25,
+   "fiches": 11,
+   "creation": "2026-09-02",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    2,
+    3,
+    10,
+    12,
+    13,
+    0,
+    11,
+    8,
+    16
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16396,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:08:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "luminhi.com",
+  "produit": "Stick de Colagénio Dr. Melaxin · Rosto Mais Cheio e Descansado",
+  "fiche": "https://luminhi.com/products/o-lifting-de-10-segundos-que-cabe-na-mala-balsamo-de-colagenio-dr-melaxin1",
+  "prix": 29.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 26,
+   "fiches": 2,
+   "creation": "2026-09-02",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    13,
+    14,
+    22
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16394,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:08:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ab.blutdruckjournal.com",
+  "produit": "Kuro Fermentierter Knoblauch-Extrakt",
+  "fiche": "https://ab.blutdruckjournal.com/products/kuro-fermentierter-knoblauch-extrakt",
+  "prix": 34.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 19,
+   "fiches": 7,
+   "creation": "2026-09-15",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    20,
+    34,
+    26,
+    16,
+    16,
+    18,
+    17
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16393,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:08:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "velarhome.co",
+  "produit": "Velar One",
+  "fiche": "https://velarhome.co/products/velar-one",
+  "prix": 89,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 18,
+   "fiches": 1,
+   "creation": "2026-08-26",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    2,
+    1,
+    4,
+    4,
+    4,
+    9,
+    10,
+    14,
+    16,
+    16
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16391,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:08:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "hazelandroseboutique.com",
+  "produit": "Beverly | Multicolor Stripe Blouse",
+  "fiche": "https://hazelandroseboutique.com/products/beverly-multicolor-stripe-blouse",
+  "prix": 59.95,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 25,
+   "fiches": 245,
+   "creation": "2026-09-24",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    9,
+    26,
+    17,
+    20,
+    32,
+    34
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16390,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:08:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "blankk.site",
+  "produit": "White Boxy Tshirt",
+  "fiche": "https://blankk.site/products/white-t-shirt",
+  "prix": 550,
+  "devise": "EGP",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 21,
+   "fiches": 29,
+   "creation": "2026-10-09",
+   "w1": "2026-10-12",
+   "visites": 3977,
+   "courbe": [
+    1,
+    14,
+    26,
+    18,
+    0,
+    14
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16389,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:08:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "scalorasuomi.com",
+  "produit": "Scalora™ Korealainen Hiuspohjahoito",
+  "fiche": "https://scalorasuomi.com/products/scalora%E2%84%A2-korealainen-hiuspohjahoito",
+  "prix": 29.95,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 21,
+   "fiches": 4,
+   "creation": "2026-10-05",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    4,
+    12,
+    18,
+    22
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16387,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:08:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "zsiso.shop",
+  "produit": "🌌 Galaxy Projector Night Light – Turn Any Room Into a Starry Escape",
+  "fiche": "https://zsiso.shop/products/%F0%9F%8C%8C-galaxy-projector-night-light-turn-any-room-into-a-starry-escape",
+  "prix": 29.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 22,
+   "fiches": 24,
+   "creation": "2026-09-10",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    21
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16386,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:08:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "venora.md",
+  "produit": "StopUmezeală —  fără umezeală și mucegai în beci și dulap.",
+  "fiche": "https://venora.md/products/stopumezeal-f-r-umezeal-i-mucegai-n-beci-i-dulap",
+  "prix": 300,
+  "devise": "MDL",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 17,
+   "fiches": 8,
+   "creation": "2026-09-12",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    2,
+    3,
+    9,
+    15,
+    11,
+    9,
+    5,
+    14
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16385,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:08:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nfcash.com",
+  "produit": "NFC Google Reviews",
+  "fiche": "https://nfcash.com/products/nfc-google-reviews",
+  "prix": 6.95,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 22,
+   "fiches": 6,
+   "creation": "2026-10-09",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    3,
+    8,
+    11,
+    12,
+    21
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16384,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:08:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ularvo.com",
+  "produit": "Round Zirconia Drop Earrings",
+  "fiche": "https://ularvo.com/products/round-zirconia-drop-earrings",
+  "prix": 22.95,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 16,
+   "fiches": 145,
+   "creation": "2026-08-29",
+   "w1": "2026-08-24",
+   "visites": 0,
+   "courbe": [
+    8,
+    5,
+    0,
+    1,
+    3,
+    7,
+    15,
+    17,
+    18,
+    18,
+    21,
+    18
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16383,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:08:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "cardevia.shop",
+  "produit": "Cardevia Cayenne Pepper",
+  "fiche": "https://cardevia.shop/products/cayenne-pepper",
+  "prix": 29.99,
+  "devise": "AUD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 1,
+   "creation": "2026-10-15",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    10,
+    10,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16382,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:08:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "getlavyra.com",
+  "produit": "Aspirateur Lavyra One",
+  "fiche": "https://getlavyra.com/products/aspirateur-lavyra",
+  "prix": 149.9,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 1,
+   "creation": "2026-08-17",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    9,
+    18,
+    2,
+    0
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16377,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:08:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "xnuvex.com",
+  "produit": "Nuvex WideWalk",
+  "fiche": "https://xnuvex.com/products/nuvex-widewalk",
+  "prix": 55.95,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 10,
+   "creation": "2026-08-17",
+   "w1": "2026-08-17",
+   "visites": 0,
+   "courbe": [
+    12,
+    1,
+    5,
+    2,
+    8,
+    8,
+    22,
+    10,
+    3,
+    0,
+    0,
+    2,
+    8
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16376,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:08:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "suiteprofumi.co",
+  "produit": "SUITE | Profumo d’Ambiente | PRENDI 2, PAGHI 1",
+  "fiche": "https://suiteprofumi.co/products/suite-profumo-d-ambiente-prendi-2-paghi-1",
+  "prix": 59.9,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 26,
+   "fiches": 1,
+   "creation": "2026-10-10",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    16,
+    15,
+    17,
+    17,
+    24
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16375,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:08:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "vantellechile.myshopify.com",
+  "produit": "Dientes Moldeables Temporales",
+  "fiche": "https://vantellechile.myshopify.com/products/dientes-moldeables-temporales",
+  "prix": 19990,
+  "devise": "CLP",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 25,
+   "fiches": 8,
+   "creation": "2026-09-25",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    4,
+    3,
+    5,
+    6,
+    2,
+    17
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16374,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:08:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "aurisalvadoroficial.online",
+  "produit": "Mens | ¡Erecciones potentes en solo 3 minutos! OFETA PAGUE 1 LLEVE 2 / DURA 3 MESES",
+  "fiche": "https://aurisalvadoroficial.online/products/mens",
+  "prix": 26.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 22,
+   "fiches": 10,
+   "creation": "2026-08-28",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    1,
+    3,
+    9,
+    14,
+    27,
+    28,
+    22,
+    18,
+    15,
+    17
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16373,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:08:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nightshift-sleep.myshopify.com",
+  "produit": "Nightshift 3D Sleep Mask",
+  "fiche": "https://nightshift-sleep.myshopify.com/products/nightshift-3d-sleep-mask",
+  "prix": 29.96,
+  "devise": "JOD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 12,
+   "fiches": 2,
+   "creation": "2026-10-06",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    11,
+    11,
+    8,
+    11,
+    13
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16372,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:08:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "medalloelbodegondelcalzado.com",
+  "produit": "LONDON - 2027",
+  "fiche": "https://medalloelbodegondelcalzado.com/products/london-2027",
+  "prix": 169900,
+  "devise": "COP",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 29,
+   "fiches": 13,
+   "creation": "2026-10-03",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    26,
+    25,
+    17,
+    31,
+    28,
+    29
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16371,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:08:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "stylefront.online",
+  "produit": "Bakhoor Electric Incense Burner & Hair Fragrance Comb – 2-in-1 Portable",
+  "fiche": "https://stylefront.online/products/bakhoor-electric-incense-burner-hair-fragrance-comb-2-in-1-portable",
+  "prix": 70,
+  "devise": "AED",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 21,
+   "fiches": 109,
+   "creation": "2026-08-26",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    10,
+    12,
+    16
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16368,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:08:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "solearo.com",
+  "produit": "Heel Grip Pads (Free Gift)",
+  "fiche": "https://solearo.com/products/gift-heel-grip-pads",
+  "prix": 0,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 12,
+   "fiches": 7,
+   "creation": "2026-08-24",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    30,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16367,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:08:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "8entgw-gv.myshopify.com",
+  "produit": "POWER BANKS DE 300.000mA",
+  "fiche": "https://8entgw-gv.myshopify.com/products/power-banks-de-300-000ma",
+  "prix": 290000,
+  "devise": "GNF",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 28,
+   "fiches": 9,
+   "creation": "2026-08-25",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    11,
+    21,
+    23,
+    16,
+    16,
+    20
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16366,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:08:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "rfooutdoor.com",
+  "produit": "RFO Comfort Pro Lightweight Sandal",
+  "fiche": "https://rfooutdoor.com/products/rfo-comfort-pro-lightweight-sandal",
+  "prix": 105,
+  "devise": "MYR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 11,
+   "fiches": 3,
+   "creation": "2026-10-22",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    7,
+    9,
+    9,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16365,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:08:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "soldahl.fi",
+  "produit": "Soldahl® Lugnhem täyttöpullot 2 × 48 ml",
+  "fiche": "https://soldahl.fi/products/soldahl-lugnhem-taytto",
+  "prix": 24.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 133,
+   "creation": "2026-10-16",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    16
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16364,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:08:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lateplateclub.com",
+  "produit": "Body by BBQ Tee",
+  "fiche": "https://lateplateclub.com/products/body-by-bbq-tee",
+  "prix": 34.95,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 254,
+   "creation": "2026-08-30",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    2,
+    8,
+    9,
+    7,
+    10,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16363,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:08:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lojaachadinhosmix.shop",
+  "produit": "Mini Câmera Portátil - Ultimo dia da Promoção",
+  "fiche": "https://lojaachadinhosmix.shop/products/mini-camera-po",
+  "prix": 89.9,
+  "devise": "BRL",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 28,
+   "fiches": 55,
+   "creation": "2026-09-18",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    46,
+    34,
+    39,
+    46,
+    5,
+    20,
+    10,
+    19
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16362,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:08:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "francce.com",
+  "produit": "2x1 Zapatillas Galaxy 7 | FRANCCE",
+  "fiche": "https://francce.com/products/2x1-zapatillas-galaxy-7-francce",
+  "prix": 64890,
+  "devise": "ARS",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 11,
+   "fiches": 17,
+   "creation": "2026-10-15",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    12,
+    1,
+    9,
+    7
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16361,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:08:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "pideypagaencasa.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 18,
+   "fiches": null,
+   "creation": "2026-08-31",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    7,
+    14,
+    8,
+    14,
+    17,
+    11,
+    5,
+    15,
+    18,
+    24,
+    20
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16358,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:08:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "densiaplus.com",
+  "produit": "Collagen Peptides with Calcium & Essential Minerals",
+  "fiche": "https://densiaplus.com/products/densiaplus",
+  "prix": 42.84,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 13,
+   "fiches": 1,
+   "creation": "2026-09-18",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    110,
+    118,
+    280,
+    420,
+    171
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16357,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:08:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "usemoodboots.com",
+  "produit": "Captain StormKing® | Tobacco",
+  "fiche": "https://usemoodboots.com/products/mens-captain-lace-up-boot-tobacco",
+  "prix": 119,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 20,
+   "fiches": 56,
+   "creation": "2026-09-09",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    2,
+    7,
+    5,
+    7,
+    11,
+    16,
+    20
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16354,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:08:21+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
