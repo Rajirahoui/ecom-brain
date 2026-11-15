@@ -28043,7 +28043,7 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
   "par": "coach-trendtrack",
-  "rang": 422
+  "rang": -14700
  },
  {
   "domaine": "aggklart.se",
@@ -32687,10 +32687,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": -14698
  },
  {
   "domaine": "ozbekshops.com",
@@ -35326,10 +35327,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": -14695
  },
  {
   "domaine": "velorahealthco.com",
@@ -88468,7 +88470,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 405,
+  "rang": -14692,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:49:08+01:00",
   "par": "session principale (TT sans agent)"
@@ -107189,7 +107191,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1048,
+  "rang": -14691,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:55:28+01:00",
   "par": "session principale (TT sans agent)"
@@ -131741,7 +131743,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1761,
+  "rang": -14697,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:07:28+01:00",
   "par": "session principale (TT sans agent)"
@@ -134550,7 +134552,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1860,
+  "rang": -14685,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:24:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -186200,7 +186202,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -14779,
+  "rang": -14696,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T12:43:23+01:00",
   "par": "session principale (TT sans agent)"
@@ -186421,9 +186423,183 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -14767,
+  "rang": -14681,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T12:43:23+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "alpinewoolies.com",
+  "produit": "Alpaca Compression Socks",
+  "fiche": "https://alpinewoolies.com/products/alpaca-compression-socks",
+  "prix": 39.99,
+  "devise": "USD",
+  "niche": "Sports & Outdoors",
+  "passe": "C28 Sports 10-29 (fin)",
+  "tt": {
+   "ads": 22,
+   "fiches": 3,
+   "creation": "2026-10-25",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    42,
+    22
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14699,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:48:27+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nuctone.com",
+  "produit": "Nuctone Smart Night™ - Dispositif Anti Ronflement",
+  "fiche": "https://nuctone.com/products/smart-night",
+  "prix": 99.99,
+  "devise": "EUR",
+  "niche": "Sports & Outdoors",
+  "passe": "C28 Sports 10-29 (fin)",
+  "tt": {
+   "ads": 16,
+   "fiches": 2,
+   "creation": "2026-08-18",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    3,
+    1,
+    3,
+    1,
+    6,
+    17,
+    25,
+    0,
+    7,
+    3,
+    8
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14694,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:48:27+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "veltrai.com",
+  "produit": "Veltrai Knee Strap™",
+  "fiche": "https://veltrai.com/products/veltrai-knee-strap",
+  "prix": 49.9,
+  "devise": "USD",
+  "niche": "Sports & Outdoors",
+  "passe": "C28 Sports 10-29 (fin)",
+  "tt": {
+   "ads": 22,
+   "fiches": 3,
+   "creation": "2026-09-22",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    8,
+    17,
+    26,
+    34,
+    45,
+    46
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14689,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:48:27+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "liftessa.com",
+  "produit": "Liftessa Adjustable Zip Sports Bra",
+  "fiche": "https://liftessa.com/products/liftessa-adjustable-zip-sports-bra",
+  "prix": 54.9,
+  "devise": "USD",
+  "niche": "Sports & Outdoors",
+  "passe": "C28 Sports 10-29 (fin)",
+  "tt": {
+   "ads": 19,
+   "fiches": 4,
+   "creation": "2026-08-18",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    15,
+    28,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14688,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:48:27+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kiujs.shop",
+  "produit": "🌿 𝑮𝑳𝑶𝑹𝑬𝑵𝑫𝑨® 𝑴𝒐𝒓𝒊𝒏𝒈𝒂 · 𝑩𝒆𝒓𝒃𝒆𝒓𝒊𝒏𝒂 × 𝑵𝑨𝑫+ 𝑨𝒅𝒆𝒔𝒊𝒗𝒐 𝑨𝒗𝒂𝒏ç𝒂𝒅𝒐 𝑵𝒂𝒏𝒐 𝑴𝒊𝒄𝒓𝒐𝒏𝒆𝒆𝒅𝒍𝒆 10 𝒆𝒎 1(Apenas uma vez por dia, mudanças visíveis em 7 dias) ✅ Para obesidade, pele flácida, diabetes, apneia do sono, problemas nas articulações e muito mais 👨‍⚕️",
+  "fiche": "https://kiujs.shop/products/glorenda",
+  "prix": 29,
+  "devise": "EUR",
+  "niche": "Sports & Outdoors",
+  "passe": "C28 Sports 10-29 (fin)",
+  "tt": {
+   "ads": 11,
+   "fiches": 4,
+   "creation": "2026-09-01",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    1,
+    2,
+    1,
+    1,
+    2,
+    0,
+    0,
+    0,
+    0,
+    7,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14686,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:48:27+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "wintersturm.myshopify.com",
+  "produit": "Wintersturm Heizweste",
+  "fiche": "https://wintersturm.myshopify.com/products/heizweste",
+  "prix": 89.99,
+  "devise": "EUR",
+  "niche": "Sports & Outdoors",
+  "passe": "C28 Sports 10-29 (fin)",
+  "tt": {
+   "ads": 12,
+   "fiches": 2,
+   "creation": "2026-08-31",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    9,
+    10,
+    7
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14684,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:48:27+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
