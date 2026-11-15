@@ -1,0 +1,134 @@
+{
+ "url": "https://www.temu.com/fr/ensemble-de-2-tabourets-de-bar-au-design-moderne-assise-rembourr%C3%A9e-en-velours--%C3%A0-pompons-en-diamant-cadre-en-acier-patins-antid%C3%A9rapants-hauteur-de-comptoir-de-cuisine-42x47x105-cm-vert-g-606864599272147.html",
+ "goodsId": 606864599272147,
+ "name": "Ensemble de 2 tabourets de bar au design moderne, assise rembourrée en velours, dossier à pompons en diamant, cadre en acier, patins antidérapants, hauteur de comptoir de cuisine 42X47X105 cm, vert",
+ "price": "122,66€",
+ "sold": 0,
+ "gallery": [
+  "https://img.kwcdn.com/product/open/160437f1dd754c8f9768a437fd24494c-goods.jpeg",
+  "https://img.kwcdn.com/product/open/e08835ef727246b8bd14bc3eaa469399-goods.jpeg",
+  "https://img.kwcdn.com/product/open/160437f1dd754c8f9768a437fd24494c-goods.jpeg",
+  "https://img.kwcdn.com/product/open/c67555cdf2ad4d2aba2593ad0da96382-goods.jpeg",
+  "https://img.kwcdn.com/product/open/e3bbd2d540bb4247b8f4e03f7d5d8837-goods.jpeg",
+  "https://img.kwcdn.com/product/open/3f41146a4c754f82b2fd5f267ae64806-goods.jpeg",
+  "https://img.kwcdn.com/product/open/52c645135fc7419bbb9cc0c2be79d400-goods.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Velours"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Moderne"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Non"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Assemblé ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 6495,
+   "referenceId": 0
+  },
+  {
+   "key": "Niveau de ressort à gaz",
+   "values": [
+    "Sans tige de levage de gaz"
+   ],
+   "refPid": 7973,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "52M7X6XQ52"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "HK"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "img": "https://img.kwcdn.com/product/open/31bf84e4915c4ea3927acb688fb6e84d-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/d0a5e7e38bee4579b3349f44384cdc6c-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/adc4e1a09cb84815b988746e0bf8f210-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/a056848af03a4a65a2c0ef07b8059568-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/3d2fcded5a2f4734bd0e560cc7d621fe-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/b7501bdd13d94ec9a118015c516f98f6-goods.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:N7766",
+   "price": "122,66€",
+   "stock": 11
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 0,
+  "boutique_score": 0
+ },
+ "reviews": []
+}

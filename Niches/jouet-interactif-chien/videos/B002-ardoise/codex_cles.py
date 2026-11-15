@@ -37,13 +37,18 @@ def faire(i):
     orig = b002.CLES / f'orig-{i:04d}.png'
     refs = [orig]
     prompt = ENTETE + b002.prompt_cle(i)
-    if genre == 'enfant' and i != b002.ANCRE:   # l'ancre fixe le nouveau visage, les autres clés le recopient
+    if genre == 'enfant' and (b002.CLES / 'ancre-tete.png').exists():   # 15/11 : visage blond figé, recopié par toutes les clés (ancre comprise)
         prompt += b002.P_REF_ENFANT; refs.append(b002.CLES / 'ancre-tete.png')
     if pid == 'P24' and i != 1195:   # même lettrage français sur les deux clés de P24 (sinon Grok fait fondre les lettres)
         refs.append(b002.CLES / 'cle-1195.png')
         prompt += (" The SECOND attached image is the first frame of the same shot with the final French lettering: copy its "
                    "three lines 'ARDOISE', 'LUMINEUSE', '7 COULEURS' exactly, same letter shapes, colours, sizes and positions; use it "
                    "ONLY for the lettering, the first image decides everything else (hand, markers, wavy lines, framing).")
+    ref_fond = getattr(b002, 'FOND_REF', {}).get(pid)
+    if ref_fond and i != ref_fond:   # même fond neutre sur toutes les clés du plan
+        refs.append(b002.CLES / f'cle-{ref_fond:04d}.png')
+        prompt += (" The LAST attached image is another frame of this same shot with the final plain neutral background: copy its "
+                   "background (wall colour, light, empty surfaces) exactly; use it ONLY for the background.")
     BRUTS.mkdir(parents=True, exist_ok=True)
     brief, brut = BRUTS / f'brief-{i:04d}.txt', BRUTS / f'codex-{i:04d}.png'
     brief.write_text(prompt, encoding='utf-8')
