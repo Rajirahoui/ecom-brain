@@ -57,6 +57,8 @@
 .tb .heros h1{font-size:42px;font-weight:800;text-transform:uppercase;letter-spacing:5.5px;line-height:1.15}
 .tb .heros h1 span{display:block;font-size:45px;font-weight:400;letter-spacing:1px}
 .tb .heros .avis{font-size:13px;border:1px dashed rgba(255,255,255,.7);padding:3px 10px;border-radius:4px;margin-bottom:22px}
+.tb .heros .sous{max-width:520px;margin-top:18px;font-size:17px;line-height:1.5}
+.tb .heros .sous strong{font-weight:700}
 .tb .heros .btn{background:var(--noir);color:var(--blanc);margin-top:26px}
 .tb .heros .reass{list-style:none;display:flex;gap:18px;flex-wrap:wrap;justify-content:center;margin-top:22px;font-size:13px}
 @media (max-width:767px){.tb .heros{grid-template-columns:1fr;height:auto}
@@ -64,6 +66,7 @@
 .tb .heros h1{font-size:26px;letter-spacing:3px}
 .tb .heros h1 span{font-size:27px}
 .tb .heros .avis{margin-bottom:12px}
+.tb .heros .sous{font-size:14px;margin-top:10px}
 .tb .heros .btn{margin-top:16px}
 .tb .heros .reass{gap:6px 14px;font-size:12px;margin-top:14px}}
 .tb .phrase{height:112px;display:flex;align-items:center;justify-content:center;text-align:center;padding:0 20px}

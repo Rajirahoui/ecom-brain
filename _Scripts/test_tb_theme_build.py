@@ -59,9 +59,9 @@ def test_accueil_hierarchie_seo():
     assert [t for n, t, _ in hn if n == "h1"] == ["Tabourets de bar à la bonne hauteur"]
     assert [t for n, t, _ in hn if n == "h2"] == [
         "Des tabourets de bar pour votre îlot central",
-        "Nos tabourets de bar coups de cœur",
+        "Nos tabourets de bar coups de cœur pour l'îlot et le comptoir",
         "Quelle hauteur de tabouret de bar choisir ?",
-        "Un tabouret de bar pour chaque style de cuisine",
+        "Un tabouret de bar pour chaque style d'îlot de cuisine",
         "Le guide des hauteurs de tabouret de bar",
         "Des tabourets de bar chiffrés au centimètre",
         "Vos questions sur les tabourets de bar",
