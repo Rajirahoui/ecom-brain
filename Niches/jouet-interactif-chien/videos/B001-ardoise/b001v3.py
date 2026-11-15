@@ -344,14 +344,15 @@ MAX_REPERES = 4   # kie, 15/11 : « keyframes must contain at most 4 items » (r
 
 
 def reperes(pid):
-    """Secondes intermédiaires gardées comme repères Grok (au plus MAX_REPERES). Si trop, on retire tour à tour la clé qui
-    ressemble le plus à sa voisine gardée précédente (celle qui apporte le moins : P2, ardoise seule avant l'arrivée du garçon)."""
+    """Secondes intermédiaires gardées comme repères Grok (au plus MAX_REPERES). Si trop, on retire tour à tour la clé que ses
+    deux voisines gardées prédisent le mieux (moyenne des deux) : P2, la clé 66 entre deux images d'ardoise vide ; la dernière
+    image vide avant l'arrivée du garçon (88) reste, sinon Grok le fait entrer trop tôt (défaut de la v1)."""
     ks, D = cles_plan(pid), duree(pid)
     ts = list(range(1, D))
     petite = {t: np.asarray(Image.open(CLES / f'cle-{ks[t]:03d}.png').convert('L').resize((90, 160)), dtype=np.float32) for t in range(D + 1)}
     while len(ts) > MAX_REPERES:
-        gardes = [0] + ts
-        ecart = {t: float(np.abs(petite[t] - petite[gardes[j]]).mean()) for j, t in enumerate(ts)}
+        g = [0] + ts + [D]
+        ecart = {t: float(np.abs(petite[t] - (petite[g[j]] + petite[g[j + 2]]) / 2).mean()) for j, t in enumerate(ts)}
         ts.remove(min(ts, key=ecart.get))
     return ts
 
