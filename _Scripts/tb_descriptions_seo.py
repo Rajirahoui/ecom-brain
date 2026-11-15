@@ -1,10 +1,13 @@
 """Descriptions SEO des fiches produits du store tabouret de bar : contrôle, envoi, passage en actif.
 
 Source de vérité : Niches/tabouret-de-bar/fiches-produits/<slug>.json, champ `description_html`.
-Maillage (méthode du cerveau 01, § 6) : chaque fiche porte exactement 2 liens, sa collection mère (1er tag) et le produit
-suivant d'une boucle fermée unique, triée par collection mère dans l'ordre du méga-menu, puis par handle.
+Maillage (méthode du cerveau 01, § 6, règle de Raji du 15/11) : une fiche = une seule collection, la mère (1er tag).
+Chaque fiche porte exactement 2 liens : sa collection mère et le produit qui la suit DANS cette collection, dans l'ordre
+d'affichage de la boutique, en boucle fermée. Seule dans sa collection : 1 lien (la mère), la phrase du produit suivant
+est retirée. Le tri des collections est « meilleures ventes » : quand l'ordre change, relancer `--maillage --push`.
 
     python -I _Scripts/tb_descriptions_seo.py <slug>...              # contrôle
+    SHOPIFY_ENV_FILE=~/.shopify-tabouret.env python -I _Scripts/tb_descriptions_seo.py --maillage --push   # tout réaligner
     SHOPIFY_ENV_FILE=~/.shopify-tabouret.env python -I _Scripts/tb_descriptions_seo.py <slug>... --push [--activer]
 """
 from __future__ import annotations
@@ -40,36 +43,23 @@ def insecables(html: str) -> str:
 REPERE = "{{PRODUIT_SUIVANT}}"
 
 
-def suivants(fiches: list[dict], ordre_menu: list[str], existants: set[str]) -> dict[str, str]:
-    """handle -> handle du prochain produit EXISTANT de la boucle fermée (collection mère dans l'ordre du menu, puis handle).
-
-    Une fiche pas encore créée est sautée : un produit en ligne ne lie jamais une page qui n'existe pas.
-    """
-    rang = {h: i for i, h in enumerate(ordre_menu)}
-    ordre = [f["handle"] for f in sorted(fiches, key=lambda f: (rang.get(f["tags"][0], len(rang)), f["handle"]))]
-    out = {}
-    for i, h in enumerate(ordre):
-        for k in range(1, len(ordre)):
-            c = ordre[(i + k) % len(ordre)]
-            if c in existants:
-                out[h] = c
-                break
-    return out
-
-
-def boucle(fiches: list[dict], ordre_menu: list[str]) -> dict[str, str]:
-    """Boucle fermée sur toutes les fiches (toutes supposées existantes)."""
-    return suivants(fiches, ordre_menu, {f["handle"] for f in fiches})
-
-
 def suivants_par_collection(ordres: dict[str, list[str]], mere: dict[str, str]) -> dict[str, str | None]:
     """Règle de Raji (15/11) : le produit suivant est celui qui suit dans SA collection, dans l'ordre d'affichage,
-    en boucle fermée (le dernier lie le premier). Seul dans sa collection : aucun produit suivant."""
+    en boucle fermée (le dernier lie le premier). Seul dans sa collection : aucun produit suivant.
+
+    `ordres` ne contient que les produits en ligne. Une fiche hors ligne (brouillon, pas encore créée) referme la boucle
+    sur le 1er produit affiché de sa collection : aucun produit en ligne ne la lie tant qu'elle n'est pas publiée."""
     out: dict[str, str | None] = {}
+    premiers: dict[str, str] = {}
     for col, handles in ordres.items():
         membres = [h for h in handles if mere.get(h) == col]
+        if membres:
+            premiers[col] = membres[0]
         for i, h in enumerate(membres):
             out[h] = membres[(i + 1) % len(membres)] if len(membres) > 1 else None
+    for h, col in mere.items():
+        if h not in out:
+            out[h] = premiers.get(col)
     return out
 
 
@@ -180,16 +170,28 @@ def activer(pid: str, publication: str) -> None:
         raise RuntimeError(r["userErrors"])
 
 
+_MAILLAGE: dict | None = None
+
+
+def maillage() -> dict:
+    """Fiches, collection mère et produit suivant de chacune, d'après l'ordre d'affichage réel (calculé une fois)."""
+    global _MAILLAGE
+    if _MAILLAGE is None:
+        import tb_collections_seo as tc
+        from tb_copies import toutes_les_fiches
+        toutes = toutes_les_fiches()
+        mere = {f["handle"]: f["tags"][0] for f in toutes}
+        ordres = ordres_collections(sorted(set(mere.values()) & {h for _, h in tc._menu()}))
+        _MAILLAGE = {"fiches": toutes, "mere": mere, "suivant": suivants_par_collection(ordres, mere),
+                     "titres": {f["handle"]: f["titre"] for f in toutes}, "ordres": ordres}
+    return _MAILLAGE
+
+
 def description_rendue(f: dict) -> str:
-    """Description prête à envoyer pour une fiche (utilisée aussi par tb_produits.py à la création)."""
-    import tb_collections_seo as tc
-    from tb_copies import toutes_les_fiches
-    toutes = toutes_les_fiches()
-    s = suivants(toutes, [h for _, h in tc._menu()], set(produits_existants()))
-    titres = {x["handle"]: x["titre"] for x in toutes}
-    h = s.get(f["handle"])
-    html = rendre(f["description_html"], h, titres[h]) if h else f["description_html"].replace(REPERE, "")
-    return insecables(html)
+    """Description prête à envoyer pour une fiche (utilisée aussi par tb_produits.py et tb_copies.py)."""
+    m = maillage()
+    h = m["suivant"].get(f["handle"])
+    return insecables(rendre(f["description_html"], h, m["titres"].get(h)))
 
 
 def main(args: list[str]) -> int:
@@ -198,10 +200,9 @@ def main(args: list[str]) -> int:
     push, act = "--push" in args, "--activer" in args
     slugs = [a for a in args if not a.startswith("--")]
     existants = produits_existants()
-    from tb_copies import toutes_les_fiches
-    toutes = toutes_les_fiches()
-    suiv = suivants(toutes, [h for _, h in tc._menu()], set(existants))
-    titres = {f["handle"]: f["titre"] for f in toutes}
+    m = maillage()
+    toutes, suiv = m["fiches"], m["suivant"]
+    en_ligne = {h for h, p in existants.items() if p["status"] == "ACTIVE"}
     sem = tc.lire_semantique()
     collections = {h for _, h in tc._menu()}
     par_slug = {f["slug"]: f for f in toutes}
@@ -214,8 +215,8 @@ def main(args: list[str]) -> int:
             print(f"{s} : fiche inconnue")
             erreurs += 1
             continue
-        html = insecables(rendre(f["description_html"], suiv[f["handle"]], titres[suiv[f["handle"]]]))
-        e = controler(html, f["tags"][0], suiv[f["handle"]], set(existants), collections, sem.get(f["tags"][0], []),
+        html = description_rendue(f)
+        e = controler(html, f["tags"][0], suiv[f["handle"]], en_ligne, collections, sem.get(f["tags"][0], []),
                      "chaise" if f["titre"].lower().startswith("chaise") else "tabouret")
         for x in e:
             print(f"{s} : {x}")

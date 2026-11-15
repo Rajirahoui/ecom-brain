@@ -55,16 +55,6 @@ def test_h1_interdit():
     assert any("H1" in e for e in d.controler("<h1>Tabouret de bar</h1>" + OK, **CTX))
 
 
-def test_boucle_fermee_triee_par_collection_mere_puis_handle():
-    fiches = [{"handle": "b", "tags": ["col-2"]}, {"handle": "a", "tags": ["col-2"]}, {"handle": "z", "tags": ["col-1"]}]
-    assert d.boucle(fiches, ["col-1", "col-2"]) == {"z": "a", "a": "b", "b": "z"}
-
-
-def test_suivant_saute_les_fiches_pas_encore_creees():
-    fiches = [{"handle": h, "tags": ["col-1"]} for h in ("a", "b", "c", "d")]
-    assert d.suivants(fiches, ["col-1"], existants={"a", "c", "d"}) == {"a": "c", "b": "c", "c": "d", "d": "a"}
-
-
 def test_rendre_remplace_le_repere_par_un_lien_au_titre_du_produit():
     html = "<p>Voyez aussi le " + d.REPERE + ".</p>"
     assert d.rendre(html, "tabouret-de-bar-x", "Tabouret de bar velours vert") == (

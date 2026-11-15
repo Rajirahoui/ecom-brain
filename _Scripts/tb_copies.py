@@ -95,13 +95,11 @@ def erreurs_copie(slug: str) -> list[str]:
     """Erreurs du contrôle SEO (tb_descriptions_seo) pour une copie, description rendue."""
     import tb_collections_seo as tc
     import tb_descriptions_seo as ds
-    toutes = toutes_les_fiches()
-    f = next(x for x in toutes if x["slug"] == slug)
-    existants = set(ds.produits_existants())
-    s = ds.suivants(toutes, [h for _, h in tc._menu()], existants)
-    titres = {x["handle"]: x["titre"] for x in toutes}
-    html = ds.insecables(ds.rendre(f["description_html"], s[f["handle"]], titres[s[f["handle"]]]))
-    return ds.controler(html, f["tags"][0], s[f["handle"]], existants, {h for _, h in tc._menu()},
+    m = ds.maillage()
+    f = next(x for x in m["fiches"] if x["slug"] == slug)
+    en_ligne = {h for h, p in ds.produits_existants().items() if p["status"] == "ACTIVE"}
+    suivant = m["suivant"].get(f["handle"])
+    return ds.controler(ds.description_rendue(f), f["tags"][0], suivant, en_ligne, {h for _, h in tc._menu()},
                         tc.lire_semantique().get(f["tags"][0], []), "chaise" if f["titre"].lower().startswith("chaise") else "tabouret")
 
 

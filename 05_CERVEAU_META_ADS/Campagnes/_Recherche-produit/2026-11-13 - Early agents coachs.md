@@ -947,4 +947,6 @@ Prochaine passe : coach-trendtrack — par le SITE (budget API de Raji presque �
 
 - 15/11 ≈ 00h48 — AE : trycalor https://fr.aliexpress.com/item/1005012915591036.html (proche) · nuukeunderwear https://fr.aliexpress.com/item/1005007424500682.html · stationzenith https://fr.aliexpress.com/item/1005013234556370.html · qlayon https://fr.aliexpress.com/item/1005012587129434.html. **TT C38 p12** → en tête. Meta : pause 00h59 → 01h09.
 
+- 15/11 ≈ 01h12 — **Fiche détaillée biopetsco.com (demande de Raji)** : 1 page (BioPetsco), 1 produit, 390 actives / 23 inactives ; ES 147, FR 54 depuis le 11/11 ; courbe TT 3→12→32→48→64→82 pubs/semaine ; prix 39,95 € (barré 98,95 €). Marchés : FR / BE ⚠️ installés (puricat.fr 04/2026, mongrosmatou.com 06/2026) ; IT = seul alfapets.it (31 pubs, 05/10) ; DE = trinktiger.de (63, 24/08) ; NL fragmenté ; ES = catvitalis (02/2026), michishopp (09/2026).
+
 Prochaine passe : Meta reprend à 16h58 (témoin puis file « coachs » : kurohealth.de, izvorulsanatatii.ro…). TT : C11 niche Électronique, C12 Sports & Plein air, C13 Auto, C14 Beauté, puis Bébé (nicheSubs), puis langues de / es / it / nl, prix du best-seller 30-100, Pépites (weekly-gems) et Top Scaling ; pages 2 de C2, C3, C8 quand les niches seront faites.
