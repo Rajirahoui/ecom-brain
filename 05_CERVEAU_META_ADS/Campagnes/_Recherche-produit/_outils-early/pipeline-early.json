@@ -86890,9 +86890,22 @@
   },
   "priorite": "coachs",
   "rang": -28470,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T16:37:53+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 37,
+   "lues": 36,
+   "plus_ancienne": "2026-10-11",
+   "plus_1_mois": 1,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T07:29+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=numia.pet"
+  },
+  "revoir_le": "2026-11-30",
+  "note_meta": "37 pubs"
  },
  {
   "domaine": "pawkinspets.com",
@@ -89655,7 +89668,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 455,
+  "rang": -20485,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:08:37+01:00",
   "par": "session principale (TT sans agent)"
@@ -106365,7 +106378,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1021,
+  "rang": -20473,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:49:31+01:00",
   "par": "session principale (TT sans agent)"
@@ -117997,7 +118010,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1327,
+  "rang": -20464,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:11:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -118641,7 +118654,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1350,
+  "rang": -20496,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:15:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -119410,7 +119423,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1376,
+  "rang": -20499,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:19:31+01:00",
   "par": "session principale (TT sans agent)"
@@ -119441,7 +119454,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1377,
+  "rang": -20478,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:19:31+01:00",
   "par": "session principale (TT sans agent)"
@@ -122574,7 +122587,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1474,
+  "rang": -20481,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:02:41+01:00",
   "par": "session principale (TT sans agent)"
@@ -142063,13 +142076,25 @@
   },
   "priorite": "coachs",
   "rang": -28472,
-  "statut": "a-valider",
+  "statut": "a-trancher-raji",
   "ajoute_le": "2026-11-15T03:00:50+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 62,
+   "lues": 62,
+   "plus_ancienne": "2026-09-12",
+   "plus_1_mois": 62,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T07:29+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=ailimofficial.com"
+  },
+  "note_meta": "critères Early OK (62, 1re 12/09, 62 > 1 mois) MAIS tisane santé → Raji"
  },
  {
   "domaine": "everstepnorge.com",
-  "produit": "EverStep™ – Støtte som holder deg i bevegelse",
+  "produit": "EverStep — sangle/attelle d’aide à la marche (299 NOK) ⚠️ orthèse",
   "fiche": "https://everstepnorge.com/products/everstep",
   "prix": 349,
   "devise": "SEK",
@@ -142098,9 +142123,24 @@
   },
   "priorite": "coachs",
   "rang": -28471,
-  "statut": "a-valider",
+  "statut": "valide",
   "ajoute_le": "2026-11-15T03:00:50+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 64,
+   "lues": 64,
+   "plus_ancienne": "2026-09-03",
+   "plus_1_mois": 42,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T07:29+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=everstepnorge.com"
+  },
+  "note_meta": "✅ Early (boutique, Norvège) : 64 actives, 0 inactive visible, 1re pub 03/09, 42 > 1 mois, 0 > 3 mois ; EverStep = sangle/attelle d’aide à la marche (pied tombant ?) 299 NOK — ⚠️ orthèse ; aussi everstep.dk",
+  "ae": "https://fr.aliexpress.com/item/1005012126706954.html",
+  "ae_comparaison": "TYPE PROCHE : sangle pour pied tombant — fonction exacte à confirmer sur la fiche",
+  "valide_le": "2026-11-15"
  },
  {
   "domaine": "everdencollectives.com",
@@ -142126,9 +142166,22 @@
   },
   "priorite": "coachs",
   "rang": -28469,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-15T03:00:50+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "lues": 0,
+   "plus_ancienne": null,
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T07:29+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=everdencollectives.com"
+  },
+  "revoir_le": "2026-12-01",
+  "note_meta": "0 pub"
  },
  {
   "domaine": "brimtrail.com",
@@ -142156,9 +142209,22 @@
   },
   "priorite": "coachs",
   "rang": -28468,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-15T03:00:50+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 210,
+   "lues": 90,
+   "plus_ancienne": "2026-10-19",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T07:29+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=brimtrail.com"
+  },
+  "revoir_le": "2026-11-30",
+  "note_meta": "trop jeune : J30 = 0"
  },
  {
   "domaine": "haltiva.myselika.shop",
@@ -142185,13 +142251,26 @@
   },
   "priorite": "coachs",
   "rang": -28467,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-15T03:00:50+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 26,
+   "lues": 0,
+   "plus_ancienne": null,
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T07:29+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=haltiva.myselika.shop"
+  },
+  "revoir_le": "2026-12-01",
+  "note_meta": "26 pubs"
  },
  {
   "domaine": "woodlandcomfortco.com",
-  "produit": "Woodland Bootcraft Insoles",
+  "produit": "Woodland Bootcraft — semelles amortissantes pour bottes (39,99 $)",
   "fiche": "https://woodlandcomfortco.com/products/woodland-bootcraft-insoles",
   "prix": 39.99,
   "devise": "USD",
@@ -142217,9 +142296,24 @@
   },
   "priorite": "coachs",
   "rang": -28465,
-  "statut": "a-valider",
+  "statut": "valide",
   "ajoute_le": "2026-11-15T03:00:50+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 91,
+   "lues": 91,
+   "plus_ancienne": "2026-09-29",
+   "plus_1_mois": 29,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T07:29+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=woodlandcomfortco.com"
+  },
+  "note_meta": "✅ Early (boutique, US) : 91 actives, 0 inactive visible, 1re pub 29/09, 29 > 1 mois, 0 > 3 mois ; semelles pour bottes Bootcraft 39,99 $ (+ brosse à bottes)",
+  "ae": "https://fr.aliexpress.com/item/1005012585572538.html",
+  "ae_comparaison": "TYPE PROCHE : semelles liège orthopédiques",
+  "valide_le": "2026-11-15"
  },
  {
   "domaine": "helvasil.com",
@@ -142245,9 +142339,21 @@
   },
   "priorite": "coachs",
   "rang": -28464,
-  "statut": "a-valider",
+  "statut": "a-trancher-raji",
   "ajoute_le": "2026-11-15T03:00:50+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 266,
+   "lues": 95,
+   "plus_ancienne": "2026-10-13",
+   "plus_1_mois": 7,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T07:29+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=helvasil.com"
+  },
+  "note_meta": "critères Early OK (266, 1re 13/10, 7 > 1 mois) MAIS crème des plis cutanés (intertrigo, soin médical) → Raji"
  },
  {
   "domaine": "confortshop.shop",
@@ -155079,6 +155185,842 @@
   "rang": -20953,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T07:13:26+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kare-paris.fr",
+  "produit": "Beurre de Karité aux Pheromones",
+  "fiche": "https://kare-paris.fr/products/beurre-de-karite-aux-pheromones",
+  "prix": 29.99,
+  "devise": "EUR",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p32 (fin)",
+  "tt": {
+   "ads": 30,
+   "fiches": 2,
+   "creation": "2026-09-15",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    20,
+    29
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -20500,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T07:28:10+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "pureviallc.myshopify.com",
+  "produit": "ZÉRO VENTRE — مكمل عشبي لتنحيف البطن",
+  "fiche": "https://pureviallc.myshopify.com/products/zero-ventre-ai-002",
+  "prix": 2900,
+  "devise": "DZD",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p32 (fin)",
+  "tt": {
+   "ads": 30,
+   "fiches": 3,
+   "creation": "2026-08-23",
+   "w1": "2026-08-24",
+   "visites": 0,
+   "courbe": [
+    13,
+    6,
+    5,
+    15,
+    11,
+    11,
+    20,
+    18,
+    11,
+    19,
+    28,
+    31
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -20498,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T07:28:10+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nukumorijp.com",
+  "produit": "サクラ｜桜舞う和柄ワイドワンピース",
+  "fiche": "https://nukumorijp.com/products/%E3%82%B5%E3%82%AF%E3%83%A9-%E6%A1%9C%E8%88%9E%E3%81%86%E5%92%8C%E6%9F%84%E3%83%AF%E3%82%A4%E3%83%89%E3%83%AF%E3%83%B3%E3%83%94%E3%83%BC%E3%82%B9",
+  "prix": 9980,
+  "devise": "JPY",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p32 (fin)",
+  "tt": {
+   "ads": 30,
+   "fiches": 55,
+   "creation": "2026-09-13",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    8,
+    32
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -20497,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T07:28:10+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "valentinaveronamoda.com",
+  "produit": "Assunta - Giacca in Pelle Resistente ed Elegante",
+  "fiche": "https://valentinaveronamoda.com/products/assunta-giacca",
+  "prix": 54.95,
+  "devise": "EUR",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p32 (fin)",
+  "tt": {
+   "ads": 30,
+   "fiches": 1023,
+   "creation": "2026-09-17",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    9,
+    22,
+    35,
+    22,
+    35,
+    42,
+    26,
+    22
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -20495,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T07:28:10+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "markomium.com",
+  "produit": "Facial Steamer",
+  "fiche": "https://markomium.com/products/facial-steamer",
+  "prix": 49.99,
+  "devise": "USD",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p32 (fin)",
+  "tt": {
+   "ads": 30,
+   "fiches": 32,
+   "creation": "2026-08-27",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    11,
+    20,
+    29,
+    25,
+    12,
+    18
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -20494,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T07:28:10+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "600rg0-zs.myshopify.com",
+  "produit": "PANTERA PRO — Funda Extensora con Estimulador · Llena",
+  "fiche": "https://600rg0-zs.myshopify.com/products/pantera-pro",
+  "prix": 129900,
+  "devise": "COP",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p32 (fin)",
+  "tt": {
+   "ads": 30,
+   "fiches": 23,
+   "creation": "2026-09-28",
+   "w1": "2026-09-28",
+   "visites": 1580,
+   "courbe": [
+    16,
+    16,
+    7,
+    7,
+    17,
+    14,
+    18
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -20493,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T07:28:10+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mavoraarg.myshopify.com",
+  "produit": "MAVORA.",
+  "fiche": "https://mavoraarg.myshopify.com/products/mavora",
+  "prix": 54990,
+  "devise": "ARS",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p32 (fin)",
+  "tt": {
+   "ads": 30,
+   "fiches": 1,
+   "creation": "2026-10-07",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    9,
+    21,
+    27
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -20492,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T07:28:10+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "casaofertelor.com",
+  "produit": "CreaseFix™ - Fierul portabil care scapă rapid de hainele șifonate",
+  "fiche": "https://casaofertelor.com/products/creasefix%E2%84%A2-fierul-portabil-care-scapa-rapid-de-hainele-%C8%99ifonate",
+  "prix": 117.99,
+  "devise": "RON",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p32 (fin)",
+  "tt": {
+   "ads": 30,
+   "fiches": 23,
+   "creation": "2026-09-03",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    24,
+    27,
+    32,
+    30
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -20491,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T07:28:10+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ipmallo.com",
+  "produit": "Kneeva™ Knee Support",
+  "fiche": "https://ipmallo.com/products/kneeva%E2%84%A2-knee-support",
+  "prix": 79,
+  "devise": "GBP",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p32 (fin)",
+  "tt": {
+   "ads": 30,
+   "fiches": 1,
+   "creation": "2026-08-26",
+   "w1": "2026-08-24",
+   "visites": 0,
+   "courbe": [
+    44,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    6
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -20490,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T07:28:10+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "hoomi-store.com",
+  "produit": "Chaussettes en maille – Les plus confortables (5 paires)",
+  "fiche": "https://hoomi-store.com/products/chaussettes-en-maille-les-chaussettes-montantes-les-plus-confortables-5-paires",
+  "prix": 39.9,
+  "devise": "EUR",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p32 (fin)",
+  "tt": {
+   "ads": 30,
+   "fiches": 11,
+   "creation": "2026-09-23",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    3,
+    4,
+    7,
+    11,
+    10,
+    24
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -20488,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T07:28:10+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "haven-hyde.com",
+  "produit": "Flavia | Elegant and Durable Leather Jacket",
+  "fiche": "https://haven-hyde.com/products/flavia-giacca-in-pelle-robusta-ed-elegante",
+  "prix": 39.95,
+  "devise": "GBP",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p32 (fin)",
+  "tt": {
+   "ads": 30,
+   "fiches": 169,
+   "creation": "2026-09-14",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    5,
+    6,
+    10,
+    12,
+    14,
+    41,
+    27,
+    34,
+    29
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -20487,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T07:28:10+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "getairmint.com",
+  "produit": "Diffusore Airmint",
+  "fiche": "https://getairmint.com/products/airmint",
+  "prix": 59.99,
+  "devise": "EUR",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p32 (fin)",
+  "tt": {
+   "ads": 30,
+   "fiches": 12,
+   "creation": "2026-09-24",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    17,
+    25,
+    35,
+    32
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -20486,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T07:28:10+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "theonetr.com",
+  "produit": "Marquise Promise Silver",
+  "fiche": "https://theonetr.com/products/marquise-promise-silver",
+  "prix": 1249,
+  "devise": "TRY",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p32 (fin)",
+  "tt": {
+   "ads": 30,
+   "fiches": 12,
+   "creation": "2026-09-24",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    28
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -20484,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T07:28:10+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "fortystudio.com.ar",
+  "produit": "(2X1) COBERTURA NATURAL AL INSTANTE (Llevás 2, Pagás 1) – Forty Studio",
+  "fiche": "https://fortystudio.com.ar/products/cobertura-natural-al-instante",
+  "prix": 59999.99,
+  "devise": "ARS",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p32 (fin)",
+  "tt": {
+   "ads": 30,
+   "fiches": 2,
+   "creation": "2026-09-04",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    11,
+    16,
+    28,
+    29,
+    29,
+    29,
+    30
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -20483,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T07:28:10+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "triptyq.jp",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "JPY",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p32 (fin)",
+  "tt": {
+   "ads": 30,
+   "fiches": 223,
+   "creation": "2026-08-29",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    48,
+    39,
+    37
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -20482,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T07:28:10+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "shophushself.com",
+  "produit": "Stronger hair starts at the scalp",
+  "fiche": "https://shophushself.com/products/the-hush-scalp-therapy-massager",
+  "prix": 97,
+  "devise": "USD",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p32 (fin)",
+  "tt": {
+   "ads": 30,
+   "fiches": 1,
+   "creation": "2026-09-19",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    5,
+    3,
+    13
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -20480,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T07:28:10+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "zellumi.com",
+  "produit": "7-Layer 3D Printed Nesting Surprise Box with Hidden Middle Finger",
+  "fiche": "https://zellumi.com/products/7-layer-3d-printed-nesting-surprise-box-hidden-middle-finger",
+  "prix": 15.98,
+  "devise": "USD",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p32 (fin)",
+  "tt": {
+   "ads": 30,
+   "fiches": 155,
+   "creation": "2026-09-09",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    3,
+    5,
+    5,
+    11,
+    42,
+    32,
+    22,
+    31,
+    30,
+    34
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -20479,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T07:28:10+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "flexicareltd.co.uk",
+  "produit": "FlexiCare IE05 Discreet Rechargeable Amplifiers",
+  "fiche": "https://flexicareltd.co.uk/products/flexicare-invisible-rechargeable-amplifiers",
+  "prix": 79.99,
+  "devise": "GBP",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p32 (fin)",
+  "tt": {
+   "ads": 30,
+   "fiches": 8,
+   "creation": "2026-09-23",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    20,
+    34,
+    53,
+    38,
+    28,
+    0,
+    0,
+    15
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -20477,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T07:28:10+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lord75-fr.com",
+  "produit": "Meridian Atlantic Rose",
+  "fiche": "https://lord75-fr.com/products/meridian-atlantic-rose",
+  "prix": 79,
+  "devise": "EUR",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p32 (fin)",
+  "tt": {
+   "ads": 30,
+   "fiches": 29,
+   "creation": "2026-08-18",
+   "w1": "2026-08-24",
+   "visites": 1148,
+   "courbe": [
+    9,
+    8,
+    2,
+    2,
+    16,
+    23,
+    25,
+    39,
+    9,
+    20,
+    25,
+    30
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -20475,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T07:28:10+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "getavelu.com",
+  "produit": "Avelu™ Orthopedic Cushion",
+  "fiche": "https://getavelu.com/products/orthopedic-cushion",
+  "prix": 54.99,
+  "devise": "USD",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p32 (fin)",
+  "tt": {
+   "ads": 30,
+   "fiches": 5,
+   "creation": "2026-09-21",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    3,
+    0,
+    20
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -20474,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T07:28:10+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tattoovision.com",
+  "produit": "Kit Tattoo Vision 2",
+  "fiche": "https://tattoovision.com/products/kit-tattoo-vision-2",
+  "prix": 1140000,
+  "devise": "COP",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p32 (fin)",
+  "tt": {
+   "ads": 30,
+   "fiches": 27,
+   "creation": "2026-08-27",
+   "w1": "2026-10-26",
+   "visites": 95,
+   "courbe": [
+    31,
+    31,
+    31
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -20472,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T07:28:10+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "james-bricks.com",
+  "produit": "Brick Battalion | 24 Soldiers",
+  "fiche": "https://james-bricks.com/products/brick-battalion-24-soldiers",
+  "prix": 24.99,
+  "devise": "USD",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p32 (fin)",
+  "tt": {
+   "ads": 30,
+   "fiches": 100,
+   "creation": "2026-10-07",
+   "w1": "2026-08-24",
+   "visites": 0,
+   "courbe": [
+    53,
+    122,
+    123,
+    77,
+    84,
+    0,
+    0,
+    0,
+    205,
+    198,
+    0,
+    48
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -20471,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T07:28:10+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "cervcalm.com.br",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "BRL",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p32 (fin)",
+  "tt": {
+   "ads": 30,
+   "fiches": 0,
+   "creation": "2026-08-17",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    18,
+    23,
+    15,
+    28
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -20470,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T07:28:10+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "yuzusleep.com",
+  "produit": "Nuage — Oreiller moelleux au toucher frais",
+  "fiche": "https://yuzusleep.com/products/oreiller-nuage",
+  "prix": 89,
+  "devise": "EUR",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p32 (fin)",
+  "tt": {
+   "ads": 30,
+   "fiches": 11,
+   "creation": "2026-08-17",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    26,
+    27,
+    4,
+    22
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -20468,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T07:28:10+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "hearthcoora.com",
+  "produit": "💝💝Last Day Promotion🔥Men's Denim Bib Overalls,  Workwear with Adjustable Straps and Convenient Tool Pockets",
+  "fiche": "https://hearthcoora.com/products/mens-denim-bib-overalls",
+  "prix": 25.99,
+  "devise": "USD",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p32 (fin)",
+  "tt": {
+   "ads": 30,
+   "fiches": 71,
+   "creation": "2026-08-21",
+   "w1": "2026-08-24",
+   "visites": 6228,
+   "courbe": [
+    19,
+    19,
+    27,
+    27,
+    16,
+    27,
+    26,
+    17,
+    22,
+    16,
+    15,
+    29
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -20467,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T07:28:10+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "morveli.pl",
+  "produit": "Mata do jogi TPE",
+  "fiche": "https://morveli.pl/products/mata-do-jogi-tpe",
+  "prix": 119,
+  "devise": "PLN",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p32 (fin)",
+  "tt": {
+   "ads": 30,
+   "fiches": 2,
+   "creation": "2026-08-23",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    24
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -20466,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T07:28:10+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "shilajit-moumiyo.com",
+  "produit": "60 Gélules de Shilajit",
+  "fiche": "https://shilajit-moumiyo.com/products/gelules-shilajit",
+  "prix": 34.9,
+  "devise": "EUR",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p32 (fin)",
+  "tt": {
+   "ads": 30,
+   "fiches": 4,
+   "creation": "2026-09-29",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    30
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -20463,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T07:28:10+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "saintthorn.com",
+  "produit": "Templar Necklace",
+  "fiche": "https://saintthorn.com/products/templar-necklace",
+  "prix": 65,
+  "devise": "USD",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p32 (fin)",
+  "tt": {
+   "ads": 30,
+   "fiches": 44,
+   "creation": "2026-08-28",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    19,
+    21
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -20462,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T07:28:10+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ovlam.com",
+  "produit": "10x Saline Solution",
+  "fiche": "https://ovlam.com/products/saline",
+  "prix": 34,
+  "devise": "USD",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p32 (fin)",
+  "tt": {
+   "ads": 30,
+   "fiches": 7,
+   "creation": "2026-09-11",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    4,
+    14,
+    30,
+    23,
+    42,
+    50,
+    37,
+    34
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -20461,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T07:28:10+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
