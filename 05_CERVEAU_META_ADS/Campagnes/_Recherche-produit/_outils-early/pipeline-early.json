@@ -28803,7 +28803,7 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
   "par": "coach-trendtrack",
-  "rang": -20989
+  "rang": -18282
  },
  {
   "domaine": "cactusridge.co",
@@ -33606,10 +33606,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": -18289
  },
  {
   "domaine": "sanvorie.com",
@@ -91910,7 +91911,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -21478,
+  "rang": -18300,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:35:49+01:00",
   "par": "session principale (TT sans agent)"
@@ -91967,7 +91968,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 534,
+  "rang": -18273,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:35:49+01:00",
   "par": "session principale (TT sans agent)"
@@ -101868,7 +101869,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -20991,
+  "rang": -18283,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:12:51+01:00",
   "par": "session principale (TT sans agent)"
@@ -103499,7 +103500,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -18856,
+  "rang": -18293,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:31:51+01:00",
   "par": "session principale (TT sans agent)"
@@ -106387,7 +106388,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -20473,
+  "rang": -18268,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:49:31+01:00",
   "par": "session principale (TT sans agent)"
@@ -118584,7 +118585,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1347,
+  "rang": -18292,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:15:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -118609,7 +118610,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -20993,
+  "rang": -18286,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:15:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -118689,7 +118690,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -18789,
+  "rang": -18271,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:15:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -119404,7 +119405,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -20984,
+  "rang": -18280,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:19:31+01:00",
   "par": "session principale (TT sans agent)"
@@ -119526,7 +119527,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -19175,
+  "rang": -18297,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:23:31+01:00",
   "par": "session principale (TT sans agent)"
@@ -119638,7 +119639,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -19170,
+  "rang": -18269,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:23:31+01:00",
   "par": "session principale (TT sans agent)"
@@ -153729,7 +153730,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -21477,
+  "rang": -18299,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T06:29:04+01:00",
   "par": "session principale (TT sans agent)"
@@ -153815,7 +153816,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -18858,
+  "rang": -18296,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T06:29:04+01:00",
   "par": "session principale (TT sans agent)"
@@ -154014,7 +154015,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -21459,
+  "rang": -18291,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T06:29:04+01:00",
   "par": "session principale (TT sans agent)"
@@ -154362,7 +154363,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -20992,
+  "rang": -18284,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T07:13:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -154447,7 +154448,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -20986,
+  "rang": -18281,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T07:13:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -154571,7 +154572,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -20980,
+  "rang": -18279,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T07:13:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -154967,7 +154968,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -20966,
+  "rang": -18277,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T07:13:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -155082,7 +155083,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -20961,
+  "rang": -18275,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T07:13:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -155174,7 +155175,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -19174,
+  "rang": -18274,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T07:13:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -155229,7 +155230,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -20955,
+  "rang": -18272,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T07:13:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -155586,7 +155587,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -20488,
+  "rang": -18270,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T07:28:10+01:00",
   "par": "session principale (TT sans agent)"
@@ -155991,7 +155992,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -20468,
+  "rang": -18266,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T07:28:10+01:00",
   "par": "session principale (TT sans agent)"
@@ -158325,5 +158326,257 @@
   "ajoute_le": "2026-11-15T09:28:21+01:00",
   "par": "session principale (TT sans agent)",
   "note": "livres / posters numériques"
+ },
+ {
+  "domaine": "megabrosse.ca",
+  "produit": "La MEGABROSSE",
+  "fiche": "https://megabrosse.ca/products/la-megabrosse",
+  "prix": 44.95,
+  "devise": "CAD",
+  "niche": "Home & Garden",
+  "passe": "C25 Maison 30-59 (fin)",
+  "tt": {
+   "ads": 32,
+   "fiches": 6,
+   "creation": "2026-10-13",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    32,
+    40,
+    35,
+    40,
+    32
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -18298,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T09:33:14+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "drfq1q-su.myshopify.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "XAF",
+  "niche": "Home & Garden",
+  "passe": "C25 Maison 30-59 (fin)",
+  "tt": {
+   "ads": 32,
+   "fiches": 10,
+   "creation": "2026-10-17",
+   "w1": "2026-10-19",
+   "visites": 138,
+   "courbe": [
+    7,
+    14,
+    21,
+    20
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -18295,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T09:33:14+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "novaskills.shop",
+  "produit": "Psicopatologia in 1 Domanda",
+  "fiche": "https://novaskills.shop/products/psicopatologia-in-1-domanda",
+  "prix": 0,
+  "devise": "BOB",
+  "niche": "Home & Garden",
+  "passe": "C25 Maison 30-59 (fin)",
+  "tt": {
+   "ads": 32,
+   "fiches": 85,
+   "creation": "2026-08-16",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    2,
+    1,
+    2,
+    1,
+    0,
+    20,
+    189,
+    228,
+    290,
+    281,
+    129,
+    228,
+    46
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -18294,
+  "statut": "rejete",
+  "ajoute_le": "2026-11-15T09:33:14+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "formation numérique"
+ },
+ {
+  "domaine": "dovanne.com",
+  "produit": "Easybed™ Quilt – Quilt and Cover in One, Fully Machine Washable",
+  "fiche": "https://dovanne.com/products/easybed-quilt",
+  "prix": 129,
+  "devise": "AUD",
+  "niche": "Home & Garden",
+  "passe": "C25 Maison 30-59 (fin)",
+  "tt": {
+   "ads": 32,
+   "fiches": 6,
+   "creation": "2026-10-20",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    5,
+    13,
+    27,
+    32
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -18288,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T09:33:14+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "vivanto.shop",
+  "produit": "Parches OceAura · 30 parches, 1 mes de rutina",
+  "fiche": "https://vivanto.shop/products/parches-oceaura",
+  "prix": 24.99,
+  "devise": "EUR",
+  "niche": "Home & Garden",
+  "passe": "C25 Maison 30-59 (fin)",
+  "tt": {
+   "ads": 32,
+   "fiches": 18,
+   "creation": "2026-10-15",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    16,
+    26,
+    30,
+    26
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -18287,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T09:33:14+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "cloudcomfrt.co.za",
+  "produit": "The Marshmellow Comforter — Double-Stuffed Luxury",
+  "fiche": "https://cloudcomfrt.co.za/products/the-marshmellow-comforter-double-stuffed-luxury",
+  "prix": 100,
+  "devise": "ZAR",
+  "niche": "Home & Garden",
+  "passe": "C25 Maison 30-59 (fin)",
+  "tt": {
+   "ads": 31,
+   "fiches": 5,
+   "creation": "2026-10-14",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    28,
+    30,
+    30
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -18285,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T09:33:14+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "evilya.com.tr",
+  "produit": "Evilya LiftPro™ – 100 KG Profesyonel Mobilya ve Beyaz Eşya Kaldırma Krikosu",
+  "fiche": "https://evilya.com.tr/products/evilya-liftpro%E2%84%A2-100-kg-profesyonel-mobilya-ve-beyaz-esya-kaldirma-krikosu",
+  "prix": 1399,
+  "devise": "TRY",
+  "niche": "Home & Garden",
+  "passe": "C25 Maison 30-59 (fin)",
+  "tt": {
+   "ads": 31,
+   "fiches": 7,
+   "creation": "2026-10-18",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    47,
+    19,
+    36
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -18278,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T09:33:14+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "skandlyn.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Home & Garden",
+  "passe": "C25 Maison 30-59 (fin)",
+  "tt": {
+   "ads": 31,
+   "fiches": null,
+   "creation": "2026-10-12",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    7,
+    10,
+    22,
+    38,
+    32
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -18276,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T09:33:14+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "sommelys.com",
+  "produit": "Couette Cosy Nuit 2 en 1 sans draps ni housse",
+  "fiche": "https://sommelys.com/products/couette-cosy-nuit-2-en-1-sans-draps-ni-housse",
+  "prix": 74.99,
+  "devise": "EUR",
+  "niche": "Home & Garden",
+  "passe": "C25 Maison 30-59 (fin)",
+  "tt": {
+   "ads": 30,
+   "fiches": 1,
+   "creation": "2026-10-15",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    18,
+    29,
+    20
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -18267,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T09:33:14+01:00",
+  "par": "session principale (TT sans agent)"
  }
 ]
