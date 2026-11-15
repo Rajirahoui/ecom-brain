@@ -85754,7 +85754,7 @@
   },
   "priorite": "coachs",
   "rang": -29000,
-  "statut": "en-validation",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T16:37:53+01:00",
   "par": "session principale (TT sans agent)",
   "meta": {
@@ -85765,10 +85765,22 @@
    "plus_3_mois": 0,
    "liens": "50",
    "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T02:24+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=pfotenfreund.co"
+  },
+  "note_meta": "trop jeune : 1 seule pub de plus d’un mois (J30 = 1)",
+  "meta_avant": {
+   "actives": 361,
+   "lues": 69,
+   "plus_ancienne": "2026-10-04",
+   "plus_1_mois": 1,
+   "plus_3_mois": 0,
+   "liens": "50",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
    "lu_le": "2026-11-15T01:52+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=pfotenfreund.co"
   },
-  "note_meta": "361 actives, 69 lues seulement — contrôle J30 à faire ; gouttes antiparasitaires animaux (⚠️ réglementé)"
+  "revoir_le": "2026-11-29"
  },
  {
   "domaine": "mancsmosoly.com",
@@ -86860,10 +86872,22 @@
   },
   "priorite": "coachs",
   "rang": -29000,
-  "statut": "en-validation",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T16:45:14+01:00",
   "par": "session principale (TT sans agent)",
   "meta": {
+   "actives": 390,
+   "lues": 89,
+   "plus_ancienne": "2024-04-16",
+   "plus_1_mois": 77,
+   "plus_3_mois": 16,
+   "liens": "24",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T02:24+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=glacier-storage.com"
+  },
+  "note_meta": "pas Early : pubs actives depuis le 16/04/2024 (16 de plus de 3 mois)",
+  "meta_avant": {
    "actives": 390,
    "lues": 89,
    "plus_ancienne": "2026-10-16",
@@ -86873,8 +86897,7 @@
    "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
    "lu_le": "2026-11-15T01:52+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=glacier-storage.com"
-  },
-  "note_meta": "390 actives, 89 lues — contrôle J30 à faire"
+  }
  },
  {
   "domaine": "tryhearthguard.com",
@@ -87488,7 +87511,7 @@
   },
   "priorite": "coachs",
   "rang": -29000,
-  "statut": "en-validation",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T16:49:08+01:00",
   "par": "session principale (TT sans agent)",
   "meta": {
@@ -87499,10 +87522,21 @@
    "plus_3_mois": 0,
    "liens": "23",
    "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
-   "lu_le": "2026-11-15T01:52+01:00",
+   "lu_le": "2026-11-15T02:26+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=negoziotifosocalcio.com"
   },
-  "note_meta": "Early probable : 226 actives / 328 inactives (1re inactive 12/09), 60 pubs > 1 mois, 0 > 3 mois sur 118 lues — reste contrôle J90 ; ⚠️ patch au nom de Baresi (droits)"
+  "note_meta": "Early OK sur la boutique (1re pub 12/09, 0 > 3 mois) MAIS maillots et vestes de clubs (Juventus, Real Madrid, Frosinone, Leicester) = marques de tiers → refus opérateur (01_Constantes_Operateur §2, bien d’autrui)",
+  "meta_avant": {
+   "actives": 226,
+   "lues": 118,
+   "plus_ancienne": "2026-09-22",
+   "plus_1_mois": 60,
+   "plus_3_mois": 0,
+   "liens": "23",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T02:24+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=negoziotifosocalcio.com"
+  }
  },
  {
   "domaine": "scotdribbleclub.com",
@@ -89316,7 +89350,7 @@
   },
   "priorite": "coachs",
   "rang": -29000,
-  "statut": "en-validation",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T17:12:56+01:00",
   "par": "session principale (TT sans agent)",
   "meta": {
@@ -89327,14 +89361,26 @@
    "plus_3_mois": 0,
    "liens": "18",
    "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T02:24+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=shineandlovejewelry.com"
+  },
+  "note_meta": "trop jeune : 0 pub de plus d’un mois",
+  "meta_avant": {
+   "actives": 234,
+   "lues": 80,
+   "plus_ancienne": "2026-10-23",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "18",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
    "lu_le": "2026-11-15T01:52+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=shineandlovejewelry.com"
   },
-  "note_meta": "234 actives, 80 lues — contrôle J30 à faire (+ starlitmx.shop même page)"
+  "revoir_le": "2026-11-29"
  },
  {
   "domaine": "kalmerisuk.com",
-  "produit": "Marguerite Joggers – 100% Cotton Corduroy",
+  "produit": "Marguerite Joggers – jogging droit 100 % velours côtelé coton (34,99 £, barré 54,99 £ ; 6 couleurs, 3 longueurs)",
   "fiche": "https://kalmerisuk.com/products/marguerite-joggers-cotton-corduroy",
   "prix": 34.99,
   "devise": "GBP",
@@ -89356,7 +89402,7 @@
   },
   "priorite": "coachs",
   "rang": -29000,
-  "statut": "en-validation",
+  "statut": "valide",
   "ajoute_le": "2026-11-14T17:12:56+01:00",
   "par": "session principale (TT sans agent)",
   "meta": {
@@ -89367,10 +89413,25 @@
    "plus_3_mois": 0,
    "liens": "80",
    "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T02:24+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=kalmerisuk.com"
+  },
+  "note_meta": "✅ Early (boutique) : 196 actives / 152 inactives, 1re pub 13/10, 13 > 1 mois, 0 avant le 17/08 ; joggers velours côtelé, Royaume-Uni",
+  "meta_avant": {
+   "actives": 196,
+   "lues": 80,
+   "plus_ancienne": "2026-10-13",
+   "plus_1_mois": 13,
+   "plus_3_mois": 0,
+   "liens": "80",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
    "lu_le": "2026-11-15T01:52+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=kalmerisuk.com"
   },
-  "note_meta": "Early probable : 196 actives / 152 inactives, 1re pub 13/10, 13 > 1 mois — reste contrôle J90"
+  "ae": "https://fr.aliexpress.com/item/1005013480939186.html",
+  "ae_comparaison": "même coupe (droit, cordon blanc, petit écusson à la hanche) — lot de 2 ; autre : https://fr.aliexpress.com/item/1005007779490374.html",
+  "valide_le": "2026-11-15",
+  "note": " · toutes les pubs lues (60/60) mènent au jogging Marguerite ; boutique teste aussi un masque coréen et un bouquet de tulipes"
  },
  {
   "domaine": "littlepremiere.com",
@@ -90740,7 +90801,7 @@
   },
   "priorite": "coachs",
   "rang": -29000,
-  "statut": "en-validation",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T17:31:27+01:00",
   "par": "session principale (TT sans agent)",
   "meta": {
@@ -90751,10 +90812,22 @@
    "plus_3_mois": 0,
    "liens": "13",
    "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T02:24+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=callmevision.com"
+  },
+  "note_meta": "1 seule pub de plus d’un mois (J30 = 1), reste récent",
+  "meta_avant": {
+   "actives": 206,
+   "lues": 130,
+   "plus_ancienne": "2026-09-23",
+   "plus_1_mois": 1,
+   "plus_3_mois": 0,
+   "liens": "13",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
    "lu_le": "2026-11-15T01:52+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=callmevision.com"
   },
-  "note_meta": "1 seule pub > 1 mois sur 130 lues — contrôle J30 à faire"
+  "revoir_le": "2026-11-29"
  },
  {
   "domaine": "mintsnape.com",
@@ -91520,7 +91593,7 @@
   },
   "priorite": "coachs",
   "rang": -29000,
-  "statut": "en-validation",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T17:41:31+01:00",
   "par": "session principale (TT sans agent)",
   "meta": {
@@ -91531,10 +91604,21 @@
    "plus_3_mois": 0,
    "liens": "23",
    "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
-   "lu_le": "2026-11-15T01:52+01:00",
+   "lu_le": "2026-11-15T02:24+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=cookiehaus.de"
   },
-  "note_meta": "1re pub lue 30/09, 16 > 1 mois — restent inactives + J90 ; biscuits personnalisés photo (alimentaire)"
+  "note_meta": "trop de tests : 918 inactives pour 252 actives (> 3×)",
+  "meta_avant": {
+   "actives": 252,
+   "lues": 70,
+   "plus_ancienne": "2026-09-30",
+   "plus_1_mois": 16,
+   "plus_3_mois": 0,
+   "liens": "23",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T01:52+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=cookiehaus.de"
+  }
  },
  {
   "domaine": "keksmeister.de",

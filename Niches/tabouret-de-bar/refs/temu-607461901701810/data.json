@@ -1,0 +1,161 @@
+{
+ "url": "https://www.temu.com/fr/ensemble-de-2-tabourets-de-bar-d-ext%C3%A9rieur-tabourets-de-comptoir-avec-assise-en-bois-d-acacia--rotin-en-poly%C3%A9thyl%C3%A8ne-cadre-en-acier-avec--pieds-pour-patio--et-cuisine-noir-g-607461901701810.html",
+ "goodsId": 607461901701810,
+ "name": "Ensemble de 2 tabourets de bar d'extérieur, tabourets de comptoir avec assise en bois d'acacia massif, rotin en polyéthylène, cadre en acier avec repose-pieds pour patio, bistrot et cuisine, noir",
+ "price": "98,43€",
+ "sold": 0,
+ "gallery": [
+  "https://img.kwcdn.com/product/open/d59d55c4875b4f8ca4f0141d1f9f65bf-goods.jpeg",
+  "https://img.kwcdn.com/product/open/31e644024b444976bbc1b7aee7f8c49c-goods.jpeg",
+  "https://img.kwcdn.com/product/open/d59d55c4875b4f8ca4f0141d1f9f65bf-goods.jpeg",
+  "https://img.kwcdn.com/product/open/a199f644c29e47cfbce76c161ca538db-goods.jpeg",
+  "https://img.kwcdn.com/product/open/780793beb4d742f0bf48e94d73beb00d-goods.jpeg",
+  "https://img.kwcdn.com/product/open/8c11ed96213446c497c185c7489887c6-goods.jpeg",
+  "https://img.kwcdn.com/product/open/b9c7111d81bd40c396d53fae6783cb3e-goods.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Rotin",
+    "Bois dur"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Col carré"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Moderne"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Espèces d'arbres",
+   "values": [
+    "Bois dur"
+   ],
+   "refPid": 4097,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Type de formation de bois",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 4098,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Marque",
+   "values": [
+    "VIDAXL"
+   ],
+   "refPid": 1960,
+   "referenceId": 1000002975021
+  },
+  {
+   "key": "Assemblé ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 6495,
+   "referenceId": 0
+  },
+  {
+   "key": "Niveau de ressort à gaz",
+   "values": [
+    "Sans tige de levage de gaz"
+   ],
+   "refPid": 7973,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "3GM9364K48"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "HK"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "img": "https://img.kwcdn.com/product/open/47baaf6700024cc18675008a194d948a-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/863f5bbf91814a32a47e490a3f8d9568-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/836227285d1c4be88a5bf99096bce61e-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/91f0454dc18a42d6962c736fa48c325f-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/6733509f79a74250b59df80753fd41d7-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/6fc04b40b623428f89f95a4f97c63fb2-goods.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:C1174",
+   "price": "98,43€",
+   "stock": 77
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 3,
+  "boutique_score": 5
+ },
+ "reviews": []
+}
