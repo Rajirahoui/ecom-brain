@@ -65,7 +65,7 @@ PLANS = [
     ('P09', 319, 342, 'dessin', "Close-up of the lower part of the hot air balloon, outlined in glowing yellow, over the gondola and a small plane drawing under the clear board; an adult hand at the right edge holds a white marker diagonally and traces a glowing yellow line straight down along one of the balloon's ropes; glowing blue line at the bottom, a small orange light reflection."),
     ('P10', 343, 371, 'dessin', "Close-up of the glowing yellow balloon outline under the clear board; an adult hand at the right edge holds a white marker diagonally and traces a glowing yellow line straight down along the balloon's right rope; small plane drawing at the left, glowing blue outline at the bottom, small orange light reflection."),
     ('P11', 372, 403, 'dessin', "Close-up of the clear board: an adult hand at the top right holds a white marker with a pink tip and colours the gondola hanging under the balloon in glowing neon pink with quick hatching strokes; the bottom of the balloon and its ropes glow yellow at the top, a glowing blue outline below."),
-    ('P12', 404, 551, 'enfant', "Low handheld phone shot at floor level: a young boy about 4 years old with fair skin and short golden blond hair with a soft side-swept fringe (the haircut never changes shape), in a light grey long-sleeve sweater with a navy collar, lies on his stomach on a grey carpet behind a glowing clear LED drawing board lying on the floor, with blue and green neon drawings on it; behind him a fixed, tidy background: a plain light warm-white wall filling the whole upper part of the image (no ceiling, no slope, nothing at the top), one straight white vertical door-frame upright along the far right edge and a white skirting board above the carpet, nothing else; this background never changes, no shape appears in it and nothing in it moves. A big out-of-focus adult fingertip in the foreground at the bottom left. He moves only from his pose in the first frame to his pose in the last frame."),
+    ('P12', 404, 551, 'enfant', "Low handheld phone shot at floor level: a young boy about 4 years old with fair skin and short golden blond tousled hair, in a light grey long-sleeve sweater with a navy collar, lies on his stomach on a grey carpet behind a glowing clear LED drawing board lying on the floor, with blue and green neon drawings on it; behind him a fixed, tidy background: a plain light warm-white wall filling the whole upper part of the image (no ceiling, no slope, nothing at the top), one straight white vertical door-frame upright along the far right edge and a white skirting board above the carpet, nothing else; this background never changes, no shape appears in it and nothing in it moves. A big out-of-focus adult fingertip in the foreground at the bottom left. He moves only from his pose in the first frame to his pose in the last frame."),
     ('P13', 552, 608, 'dessin', "A clear LED drawing board on a white X-shaped stand on a white table, 'How cool is this??' handwritten on it in glowing neon yellow; an adult hand coming from the right draws a long slanted glowing yellow underline beneath the words from left to right, then a small zigzag under it, and leaves the frame to the right; behind the board only a plain, empty, light beige wall and the bare white table, nothing else; orange LED dots along the base, soft sunlight shadows on the table."),
     ('P14', 609, 672, 'effacement', "A clear LED drawing board on a white stand on a glass table in front of a plain, empty, light warm-white wall with nothing on it, with the glowing neon word 'Summer!', a blue cloud, yellow sun rays and a small yellow flower doodle; an adult hand coming from the left wipes the upper left part of the board with a small grey cloth; glowing letters there vanish under the cloth and that area stays clean, empty clear acrylic; the cloud, the sun rays, the flower and 'Summer!' stay."),
     ('P15', 673, 754, 'dessin', "Close-up of a clear LED drawing board with a glowing orange smiley face outline; an adult hand coming from the right holds a white marker with a pink cap and draws the second eye, then the smile, then leaves the frame to the right; 'COOL' in yellow neon at the top right; a takeaway coffee cup behind; markers lying in front of the glowing LED base with orange dots."),
@@ -135,13 +135,11 @@ GROK_GENRE = {
     'effacement': (" The glowing letters disappear only exactly where the cloth passes over them, as the cloth moves; letters the "
                    "cloth has not touched stay exactly as they are and nothing reappears; nothing else fades in or out; every other "
                    "glowing drawing stays exactly unchanged."),
-    # 15/11 : l'ancienne consigne disait « very dark brown hair » alors que le garçon est blond depuis la v3 : Grok recevait
-    # deux coiffures à la fois (Raji : « ses cheveux bougent, impression de déformation »). Coiffure verrouillée.
-    'enfant': (" Same boy in every frame: same face, same short golden blond hair with the same soft side-swept fringe, same light "
-               "grey sweater with navy collar. HAIR: the haircut keeps exactly the same shape, length, volume and fringe in every "
-               "frame and only moves rigidly together with his head; no strand grows, shrinks, waves, flickers or changes shape; "
-               "his face and head keep their shape while he moves, no morphing. The glowing drawings on the board stay exactly "
-               "unchanged."),
+    # 15/11 après-midi : un « verrou de coiffure » (blond + cheveux figés) a été essayé ici ; Raji : « c'est encore pire, laisse
+    # tomber ». Texte remis à l'identique de la version validée (même s'il dit « dark brown » : c'est avec lui que P12 a plu).
+    'enfant': (" Same boy in every frame: same new face, same very dark brown short hair with a short fringe, same light grey sweater "
+               "with navy collar; his face keeps its shape while he moves, no morphing. The glowing drawings on the board stay "
+               "exactly unchanged."),
     'fixe': " Nothing is drawn or erased: every line on the board stays exactly unchanged.",
 }
 
@@ -167,8 +165,8 @@ P_ENFANT = (   # 15/11 : garçon BLOND, très réaliste (Raji) ; nouveau visage,
     # 15/11 après-midi : « tousled » et « flyaway » retirés, ils faisaient varier la coiffure d une clé à l autre (P12).
     "4) the young boy (about 4 years old) becomes a different, very real-looking boy, never recognisable as the original child: a "
     "new face with a soft round face, full cheeks, a small nose, light eyebrows, light hazel-brown eyes, fair skin with natural "
-    "texture, a few faint freckles allowed; his hair is golden blond and short, a little longer on top with a soft side-swept "
-    "fringe, neat and close to the head, no gel. He looks like a real child photographed with an iPhone: real skin pores and "
+    "texture, a few faint freckles allowed; his hair is golden blond, short and slightly tousled, a little longer on top with a soft "
+    "side-swept fringe, natural flyaway strands, no gel. He looks like a real child photographed with an iPhone: real skin pores and "
     "fine baby hair, natural light on the face, no airbrushed, waxy, plastic or doll-like skin, no cartoon or CGI look. He keeps "
     "exactly the same position, size, head angle, gaze direction, mouth expression, arms, hands, fingers and white marker as in the "
     "original, and exactly the same light grey long-sleeve sweater with the navy collar, same folds. Where the sticker covered his "
@@ -183,7 +181,7 @@ P_FIN = (
     "added text, no added logo, no watermark.")
 P_REF_ENFANT = (
     " The second image is a close crop of the new boy's head: use it ONLY for his face, eyes, eyebrows, skin and haircut (same golden "
-    "blond colour, same length, same volume, same soft side-swept fringe), so that he is exactly the same child in every frame. Never copy its head "
+    "blond colour, same length, same tousled side fringe), so that he is exactly the same child in every frame. Never copy its head "
     "angle, gaze, expression, framing, light or background, and never copy anything below his chin: the first image decides all of "
     "that. He must look like a real child photographed with an iPhone, never waxy, plastic or doll-like.")
 # Consignes propres à un plan (s'ajoutent avant P_FIN) : elles disent ce qu'il y a sous la pastille, pour que toutes les clés
@@ -281,13 +279,9 @@ PRODUIT_REF = {'P13': 552, 'P14': 609, 'P16': 755, 'P18': 893}
 CONSIGNES_CLE['P12'] += ("FRAMING: exactly the same camera position, distance and lens as the first image: do NOT zoom in, do NOT crop "
                          "closer; the glowing board, the blurry fingertip and the boy keep exactly the same size and position in the "
                          "frame as in the first image (the top edge of the board at the same height, the boy's head the same size); ")
-# P12 (15/11) : chaque clé avait une coiffure différente (volume, hauteur, mèche) -> Grok faisait « bouger » les cheveux.
-# Coiffure verrouillée sur la tête de référence (ancre-tete.png), et fond figé sur une copie de l'ancienne clé 433.
-CONSIGNES_CLE['P12'] += ("HAIR LOCK: his hair is EXACTLY the hair of the second image: same short haircut, same length, same low "
-                         "volume close to the head (not puffy, not spiky, not messy), same soft side-swept fringe falling to the same "
-                         "side over the forehead, same parting, same strands; it only turns with his head angle. No extra volume, no "
-                         "flyaway strands that are not in the second image; ")
-FOND_IMAGE = {'P12': 'fond-P12.png'}   # fichier dans CLES : référence de fond pour TOUTES les clés du plan (433 comprise)
+# P12 (15/11 après-midi) : « HAIR LOCK » + fond figé (fond-P12.png) essayés puis abandonnés (Raji : « encore pire »).
+# FOND_IMAGE reste disponible dans codex_cles.py mais n'est plus utilisé.
+FOND_IMAGE = {}
 def plan_de(i):
     return next(p for p in PLANS if p[1] <= i <= p[2])
 
