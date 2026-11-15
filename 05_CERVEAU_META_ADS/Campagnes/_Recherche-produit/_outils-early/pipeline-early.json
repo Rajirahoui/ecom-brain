@@ -30775,7 +30775,7 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
   "par": "coach-trendtrack",
-  "rang": 456
+  "rang": -19083
  },
  {
   "domaine": "irond-en.com",
@@ -87101,7 +87101,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 356,
+  "rang": -19054,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:37:53+01:00",
   "par": "session principale (TT sans agent)"
@@ -87661,7 +87661,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 373,
+  "rang": -19069,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:45:14+01:00",
   "par": "session principale (TT sans agent)"
@@ -91516,7 +91516,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -23000,
+  "rang": -19076,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:35:49+01:00",
   "par": "session principale (TT sans agent)"
@@ -97526,7 +97526,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -26479,
+  "rang": -19062,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T18:46:31+01:00",
   "par": "session principale (TT sans agent)"
@@ -117345,7 +117345,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -27480,
+  "rang": -19074,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:11:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -117439,7 +117439,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -26956,
+  "rang": -19065,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:11:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -120193,7 +120193,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -19362,
+  "rang": -19093,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:42:12+01:00",
   "par": "session principale (TT sans agent)"
@@ -142711,7 +142711,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -19459,
+  "rang": -19087,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T03:03:56+01:00",
   "par": "session principale (TT sans agent)"
@@ -143028,7 +143028,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -27983,
+  "rang": -19085,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T03:03:56+01:00",
   "par": "session principale (TT sans agent)"
@@ -143267,7 +143267,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -27965,
+  "rang": -19082,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T03:03:56+01:00",
   "par": "session principale (TT sans agent)"
@@ -143426,7 +143426,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -19356,
+  "rang": -19081,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T03:03:56+01:00",
   "par": "session principale (TT sans agent)"
@@ -143605,7 +143605,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -27494,
+  "rang": -19079,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T04:01:50+01:00",
   "par": "session principale (TT sans agent)"
@@ -143690,7 +143690,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -27489,
+  "rang": -19078,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T04:01:50+01:00",
   "par": "session principale (TT sans agent)"
@@ -143723,7 +143723,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -27488,
+  "rang": -19077,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T04:01:50+01:00",
   "par": "session principale (TT sans agent)"
@@ -143786,7 +143786,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -27483,
+  "rang": -19075,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T04:01:50+01:00",
   "par": "session principale (TT sans agent)"
@@ -144025,7 +144025,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -27463,
+  "rang": -19073,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T04:01:50+01:00",
   "par": "session principale (TT sans agent)"
@@ -144103,7 +144103,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -27458,
+  "rang": -19072,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T04:01:50+01:00",
   "par": "session principale (TT sans agent)"
@@ -144225,7 +144225,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -27000,
+  "rang": -19071,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T04:12:30+01:00",
   "par": "session principale (TT sans agent)"
@@ -144542,7 +144542,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -26979,
+  "rang": -19068,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T04:12:30+01:00",
   "par": "session principale (TT sans agent)"
@@ -144661,7 +144661,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -26973,
+  "rang": -19067,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T04:12:30+01:00",
   "par": "session principale (TT sans agent)"
@@ -144849,7 +144849,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -26962,
+  "rang": -19066,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T04:12:30+01:00",
   "par": "session principale (TT sans agent)"
@@ -145359,7 +145359,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -26471,
+  "rang": -19060,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T04:19:34+01:00",
   "par": "session principale (TT sans agent)"
@@ -145417,7 +145417,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -26464,
+  "rang": -19059,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T04:19:34+01:00",
   "par": "session principale (TT sans agent)"
@@ -145473,7 +145473,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -26461,
+  "rang": -19056,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T04:19:34+01:00",
   "par": "session principale (TT sans agent)"
@@ -145538,7 +145538,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -26458,
+  "rang": -19055,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T04:19:34+01:00",
   "par": "session principale (TT sans agent)"
@@ -157457,6 +157457,239 @@
   "rang": -19185,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T08:48:24+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ultralabspy.store",
+  "produit": "Complejo de Magnesio 12 en 1 - UltraLabs®",
+  "fiche": "https://ultralabspy.store/products/complejo-de-magnesio-12-en-1-ultralabs%C2%AE",
+  "prix": 199000,
+  "devise": "PYG",
+  "niche": "langue es",
+  "passe": "C20 langue es p suivante",
+  "tt": {
+   "ads": 64,
+   "fiches": 1,
+   "creation": "2026-10-23",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    28,
+    38,
+    53
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -19096,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T08:53:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "hezromlabs.com",
+  "produit": "Cápsulas de cúrcuma y curcumina - 1000 mg Hezrom®",
+  "fiche": "https://hezromlabs.com/products/capsulas-de-curcuma-y-curcumina-1000-mg",
+  "prix": 28.99,
+  "devise": "USD",
+  "niche": "langue es",
+  "passe": "C20 langue es p suivante",
+  "tt": {
+   "ads": 64,
+   "fiches": 3,
+   "creation": "2026-10-13",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    31,
+    89,
+    70,
+    33
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -19094,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T08:53:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "shortclub.shop",
+  "produit": "SHORTCLUB® - LA BERMUDA MAS BUSCADA DEL VERANO",
+  "fiche": "https://shortclub.shop/products/bermudasjord",
+  "prix": 59990,
+  "devise": "ARS",
+  "niche": "langue es",
+  "passe": "C20 langue es p suivante",
+  "tt": {
+   "ads": 62,
+   "fiches": 1,
+   "creation": "2026-10-23",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    28,
+    29,
+    49
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -19089,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T08:53:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "curmaya.mx",
+  "produit": "Set de utensilios de cocina de madera de acacia",
+  "fiche": "https://curmaya.mx/products/set-utensilios-madera-acacia",
+  "prix": 950,
+  "devise": "MXN",
+  "niche": "langue es",
+  "passe": "C20 langue es p suivante",
+  "tt": {
+   "ads": 60,
+   "fiches": 6,
+   "creation": "2026-10-25",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    14,
+    34,
+    56
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -19086,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T08:53:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "oirena.com",
+  "produit": "Oirena — Sistema Auditivo de Luz Roja 650 nm",
+  "fiche": "https://oirena.com/products/oirena-sistema-auditivo-de-luz-roja-650-nm",
+  "prix": 99.95,
+  "devise": "EUR",
+  "niche": "langue es",
+  "passe": "C20 langue es p suivante",
+  "tt": {
+   "ads": 59,
+   "fiches": 1,
+   "creation": "2026-10-19",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    8,
+    27,
+    48,
+    58
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -19084,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T08:53:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "oliviamodacl.shop",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "CLP",
+  "niche": "langue es",
+  "passe": "C20 langue es p suivante",
+  "tt": {
+   "ads": 51,
+   "fiches": null,
+   "creation": "2026-10-12",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    17,
+    18
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -19064,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T08:53:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "klickshoppe-col.myshopify.com",
+  "produit": "Aguaje Complex 10X · Cápsulas",
+  "fiche": "https://klickshoppe-col.myshopify.com/products/aguaje-complex-10x-capsulas",
+  "prix": 79900,
+  "devise": "COP",
+  "niche": "langue es",
+  "passe": "C20 langue es p suivante",
+  "tt": {
+   "ads": 50,
+   "fiches": 1,
+   "creation": "2026-11-05",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    14,
+    32
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -19061,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T08:53:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "boldhelmlabs.com",
+  "produit": "Tu cuarto bote de regalo · incluido en el pack",
+  "fiche": "https://boldhelmlabs.com/products/bh-regalo-cuarto-bote",
+  "prix": 0,
+  "devise": "MXN",
+  "niche": "langue es",
+  "passe": "C20 langue es p suivante",
+  "tt": {
+   "ads": 49,
+   "fiches": 8,
+   "creation": "2026-10-11",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    5,
+    10,
+    4,
+    26
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -19058,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T08:53:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "delectro.store",
+  "produit": "DEOS cápsulas veganas",
+  "fiche": "https://delectro.store/products/deos-capsulas-rutina-cuidado-personal",
+  "prix": 69,
+  "devise": "PEN",
+  "niche": "langue es",
+  "passe": "C20 langue es p suivante",
+  "tt": {
+   "ads": 49,
+   "fiches": 17,
+   "creation": "2026-10-22",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    31
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -19057,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T08:53:22+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
