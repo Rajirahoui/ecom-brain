@@ -1,7 +1,7 @@
 ---
 seo_titre: "Tabouret de bar avec accoudoirs | Le Tabouret de Bar"
 seo_description: "Posez les bras avec un tabouret de bar avec accoudoirs : fauteuil de bar en velours, tissu bouclé, simili ou résine, fixe, réglable ou pivotant."
-intro: "Le **tabouret de bar avec accoudoirs** a tout d'un **fauteuil de bar** : on y pose les bras, on s'y cale pour la soirée. Velours, tissu bouclé, simili ou résine, de 53 à 84 cm, fixe ou réglable."
+intro: "Le **tabouret de bar avec accoudoirs** a tout d'un **fauteuil de bar** : perché devant l'îlot, on y pose les coudes et les bras, on s'y cale pour la soirée. Velours, tissu bouclé, simili ou résine, de 53 à 84 cm, fixe ou réglable."
 bouton: "Tout savoir sur le tabouret de bar avec accoudoirs"
 ---
 
@@ -11,7 +11,7 @@ Le tabouret classique sert à s'asseoir ; le tabouret de bar avec accoudoirs ser
 
 ## Fixe ou réglable : le tabouret de bar avec accoudoirs selon votre plan
 
-La hauteur se choisit avant la matière.
+La hauteur se choisit avant la matière. Dans tous les cas, deux appuis latéraux reçoivent les coudes, comme sur un fauteuil.
 
 ### Tabouret de bar avec accoudoirs à hauteur fixe
 
@@ -31,15 +31,15 @@ Velours matelassé pivotant de 53 à 73 cm, simili gris de 55 à 76 cm, tissu bl
 
 ## Accoudoirs et largeur : la place d'un tabouret de bar avec accoudoirs
 
-Les accoudoirs ajoutent de la **largeur** : 51 cm sur nos modèles pivotants, 54,7 cm sur le tissu bouclé crème. Autour d'un îlot, comptez **65 cm par place** au lieu de 60. Un îlot de 240 cm reçoit ainsi trois fauteuils de bar à l'aise, ou quatre en se serrant.
+Les accoudoirs ajoutent de la **largeur** : 51 cm sur nos modèles pivotants, 54,7 cm sur le tissu bouclé crème. Ce sont ces appuis où l'on pose les coudes qui élargissent le siège. Autour d'un îlot, comptez **65 cm par place** au lieu de 60. Un îlot de 240 cm reçoit ainsi trois fauteuils de bar à l'aise, ou quatre en se serrant.
 
 ## Se relever d'un tabouret de bar avec accoudoirs
 
-S'asseoir sur un siège haut demande un appui ; s'en relever, encore plus. Les accoudoirs offrent la prise qui manque : on pousse sur les bras, on pose un pied, on descend. Pour les **seniors**, choisissez une assise de 60 à 65 cm devant un plan de 85 à 95 cm, ou un modèle réglable descendu bas. Il devient plus facile de **se relever** sans aide.
+S'asseoir sur un siège haut demande un appui ; s'en relever, encore plus. Sur un siège haut, les appuis pour les coudes servent alors de poignées. Les accoudoirs offrent la prise qui manque : on pousse sur les bras, on pose un pied, on descend. Pour les **seniors**, choisissez une assise de 60 à 65 cm devant un plan de 85 à 95 cm, ou un modèle réglable descendu bas. Il devient plus facile de **se relever** sans aide.
 
 ## Un tabouret de bar avec accoudoirs pour le jardin
 
-Notre modèle en **résine** grise, inspiré du fauteuil Adirondack, porte des **accoudoirs larges** et plats où l'on pose un verre. Son assise inclinée, à 62 cm à l'avant, se met devant une table haute de 85 à 90 cm. Avec ses 18,5 kg, il reste en place même par vent fort.
+Notre modèle en **résine** grise, inspiré du fauteuil Adirondack, porte des **accoudoirs larges** et plats où l'on pose un verre. Perché à hauteur de table haute, c'est un siège de bar d'extérieur aux larges appuis pour les coudes. Son assise inclinée, à 62 cm à l'avant, se met devant une table haute de 85 à 90 cm. Avec ses 18,5 kg, il reste en place même par vent fort.
 
 Pour un siège plus compact, voyez nos [tabourets de bar sans dossier](/collections/tabouret-de-bar-sans-dossier) ; pour les chaises, nos [chaises de bar avec accoudoirs](/collections/chaise-de-bar-avec-accoudoir).
 
@@ -49,7 +49,7 @@ Pour un siège plus compact, voyez nos [tabourets de bar sans dossier](/collecti
 
 ### Les accoudoirs d'un tabouret de bar avec accoudoirs gênent-ils pour manger ?
 
-Pas s'ils passent sous le plan ou s'arrêtent à sa hauteur : on avance l'assise jusqu'au bord. Mesurez le **dessous du plan** avant de choisir.
+Pas s'ils passent sous le plan ou s'arrêtent à sa hauteur : on avance l'assise jusqu'au bord. On garde alors les coudes posés sur les appuis latéraux pendant tout le repas. Mesurez le **dessous du plan** avant de choisir.
 
 ### Un tabouret de bar avec accoudoirs convient-il à une personne corpulente ?
 

@@ -1,19 +1,19 @@
 ---
 seo_titre: "Chaise de bar réglable en hauteur | Le Tabouret de Bar"
 seo_description: "Réglez la hauteur d'un geste : chaise de bar à vérin à gaz, assise de 53 à 85 cm selon le modèle, avec dossier pour les repas en famille."
-intro: "La **chaise de bar réglable** monte et descend d'une vingtaine de centimètres sous une simple manette. Autour d'un même îlot, chacun trouve **sa place et sa hauteur**, du plus petit au plus grand."
+intro: "La **chaise de bar réglable** monte et descend d'une vingtaine de centimètres sous une simple manette, et garde le dossier qui manque à un tabouret. Autour d'un même îlot, chacun trouve **sa place et sa hauteur**, du plus petit au plus grand."
 bouton: "Tout savoir sur la chaise de bar réglable"
 ---
 
 ## Bien choisir une chaise de bar réglable
 
-Une chaise de bar réglable repose sur un **vérin à gaz** logé dans le pied central. On tire la manette de réglage, le vérin libère sa tige : assis, on descend ; en se soulevant, la chaise remonte seule. C'est le siège des maisons où les tailles varient, de l'enfant de six ans à l'adolescent d'1,80 m, et de celles qui ont un îlot à 90 cm et un bar à 110 cm.
+Une chaise de bar réglable repose sur un **vérin à gaz** logé dans le pied central. On tire la manette de réglage, le vérin libère sa tige : assis, on descend ; en se soulevant, la chaise remonte seule. C'est le siège des maisons où les tailles varient, de l'enfant de six ans à l'adolescent d'1,80 m, et de celles qui ont un îlot à 90 cm et un bar à 110 cm. Et contrairement à un tabouret, elle garde un dossier à toutes les hauteurs.
 
 Regardez surtout l'**embase** : large et lestée, elle garde la chaise d'aplomb même en position haute.
 
 ## Quelle amplitude de réglage pour une chaise de bar réglable ?
 
-La **course du vérin** dit tout : c'est l'écart entre la position basse et la position haute. Sur nos modèles, elle va de 20 à 22 cm. Une assise de 53 à 73 cm sert un plan de 80 à 100 cm ; une assise de 63 à 85 cm sert un plan de 90 à 110 cm. Choisissez la **plage qui encadre votre plan**, plutôt que la plus grande.
+La **course du vérin** dit tout : c'est l'écart entre la position basse et la position haute. Elle vaut pour une chaise à dossier comme pour un tabouret ; ici, le dossier monte avec l'assise. Sur nos modèles, elle va de 20 à 22 cm. Une assise de 53 à 73 cm sert un plan de 80 à 100 cm ; une assise de 63 à 85 cm sert un plan de 90 à 110 cm. Choisissez la **plage qui encadre votre plan**, plutôt que la plus grande.
 
 ## Les revêtements d'une chaise de bar réglable
 
@@ -41,7 +41,7 @@ Asseyez-vous, puis **tirez la manette** sous l'assise : votre poids fait descend
 
 ## Quelle chaise de bar réglable pour manger en famille ?
 
-Une chaise avec dossier, d'abord : il tient le dos des grands le temps du dîner et retient les plus jeunes. Vérifiez ensuite le **piètement rond** et son repose-pieds, qui doit rester à portée de pied quand l'assise est montée. Chacun règle la sienne avant de s'asseoir, et toute la **famille** dîne à l'îlot, à sa hauteur.
+Une chaise avec dossier, d'abord : il tient le dos des grands le temps du dîner et retient les plus jeunes. C'est ce qui la sépare d'un tabouret réglable, qui n'en a pas. Vérifiez ensuite le **piètement rond** et son repose-pieds, qui doit rester à portée de pied quand l'assise est montée. Chacun règle la sienne avant de s'asseoir, et toute la **famille** dîne à l'îlot, à sa hauteur.
 
 Pour le jardin, voyez nos [chaises de bar d'extérieur](/collections/chaise-de-bar-exterieur) ; pour les longs dîners, nos [chaises de bar confortables](/collections/chaise-de-bar-confortable). Pour comparer tous les modèles, retrouvez [toutes nos chaises de bar](/collections/chaise-de-bar).
 
@@ -51,7 +51,7 @@ Pour le jardin, voyez nos [chaises de bar d'extérieur](/collections/chaise-de-b
 
 ### Une chaise de bar réglable dure-t-elle longtemps ?
 
-Des années, si le vérin est de bonne qualité et l'embase stable. Évitez de vous laisser tomber dessus en position haute : c'est le geste qui use le plus le **joint du vérin**.
+Des années, si le vérin est de bonne qualité et l'embase stable. Le dossier, fixé à l'assise, suit chaque réglage : c'est ce qui la distingue d'un tabouret. Évitez de vous laisser tomber dessus en position haute : c'est le geste qui use le plus le **joint du vérin**.
 
 ### Comment monter une chaise de bar réglable ?
 

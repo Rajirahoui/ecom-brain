@@ -1,7 +1,7 @@
 ---
 seo_titre: "Chaise de bar beige aux tons naturels | Le Tabouret de Bar"
 seo_description: "Adoucissez votre cuisine avec une chaise de bar beige : tissu à dossier coquille, bois clair et lin, cannage ou rotin tressé, de 63 à 85 cm d'assise."
-intro: "La **chaise de bar beige** , couleur sable ou crème, garde un dossier là où un tabouret n'en a pas. Tissu coquille, bois clair et lin, cannage ou rotin : des **tons naturels** qui ne lassent pas."
+intro: "La **chaise de bar beige**, couleur sable ou crème, garde un dossier là où un tabouret n'en a pas. Tissu coquille, bois clair et lin, cannage ou rotin : des **tons naturels** qui ne lassent pas."
 bouton: "Tout savoir sur la chaise de bar beige"
 ---
 

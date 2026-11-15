@@ -1,17 +1,17 @@
 ---
 seo_titre: "Chaise de bar terracotta au ton argile | Le Tabouret de Bar"
 seo_description: "Réchauffez votre cuisine avec une chaise de bar terracotta : chenille à dossier arrondi, velours à demi-accoudoirs ou velours orange capitonné."
-intro: "La **chaise de bar terracotta** pose sur l'îlot la couleur de l'argile cuite, chaude et terrienne. En **chenille** à dossier arrondi, en velours à demi-accoudoirs ou en velours orange capitonné, autour de 65 cm d'assise."
+intro: "La **chaise de bar terracotta** pose sur l'îlot, dossier compris, la couleur de la terre cuite, chaude et terrienne. En **chenille** à dossier arrondi, en velours à demi-accoudoirs ou en velours orange capitonné, autour de 65 cm d'assise."
 bouton: "Tout savoir sur la chaise de bar terracotta"
 ---
 
 ## La chaise de bar terracotta, une touche de couleur chaude
 
-Le terracotta tire son nom de la terre cuite italienne : une teinte d'**argile** entre la brique, l'ocre et la rouille. Il installe une **ambiance méditerranéenne**, celle des tomettes et des murs passés à la chaux, sans tomber dans le folklore. Sur une chaise de bar, il apporte la **touche de couleur** qui manque souvent aux cuisines tout en blanc et bois.
+Le terracotta tire son nom de la terre cuite italienne : une teinte d'**argile** entre la brique, l'ocre et la rouille. Il installe une **ambiance méditerranéenne**, celle des tomettes et des murs passés à la chaux, sans tomber dans le folklore. Sur une chaise de bar, il apporte la **touche de couleur** qui manque souvent aux cuisines tout en blanc et bois. Sur une chaise haute à dossier, plus présente qu'un tabouret, la terre cuite habille tout l'îlot.
 
 ## Où placer une chaise de bar terracotta ?
 
-Le terracotta trouve sa place dans bien des styles de cuisine, des plus naturels aux plus contemporains. Une seule teinte forte par pièce suffit : autour d'elle, des matières naturelles et des neutres la laissent respirer.
+Le terracotta trouve sa place dans bien des styles de cuisine, des plus naturels aux plus contemporains. Une chaise haute d'îlot couleur terre cuite y trouve toujours sa place. Une seule teinte forte par pièce suffit : autour d'elle, des matières naturelles et des neutres la laissent respirer.
 
 ### Une chaise de bar terracotta dans une cuisine méditerranéenne
 
@@ -31,11 +31,11 @@ Face à des façades lisses, grises ou noires, elle devient le **point de couleu
 
 ## Avec quelles couleurs associer une chaise de bar terracotta ?
 
-Les **tons chauds** et neutres d'abord : une cuisine blanche, un plan en bois naturel, un sol en **béton ciré**. Le vert sauge ou olive, son complémentaire doux, crée un accord très réussi ; le bleu marine, un contraste plus franc. Une touche de laiton sur la suspension termine l'ensemble. Évitez seulement le rouge vif, qui écrase le terracotta.
+Les **tons chauds** et neutres d'abord : une cuisine blanche, un plan en bois naturel, un sol en **béton ciré**. Sur des chaises hautes d'îlot, à dossier, cette terre cuite ressort d'autant mieux. Le vert sauge ou olive, son complémentaire doux, crée un accord très réussi ; le bleu marine, un contraste plus franc. Une touche de laiton sur la suspension termine l'ensemble. Évitez seulement le rouge vif, qui écrase le terracotta.
 
 ## Chaise de bar terracotta en velours ou en tissu ?
 
-Le **velours** donne du relief et des reflets ; la chenille offre la même douceur avec un entretien plus simple, à la brosse et à l'éponge humide. Notre chaise en chenille a une **assise ronde de 40 cm**, rembourrée sur 5 cm, et un dossier arrondi qui tient le dos sans l'enfermer. En velours, le choix se fait entre un modèle à demi-accoudoirs, livré par quatre avec du terracotta, du gris foncé et du beige, et un velours orange capitonné, ponctué de **clous décoratifs** argentés, sur pieds en bois noir.
+Le **velours** donne du relief et des reflets ; la chenille offre la même douceur avec un entretien plus simple, à la brosse et à l'éponge humide. Dans les deux cas, c'est une chaise haute à dossier, couleur terre cuite, et non un tabouret. Notre chaise en chenille a une **assise ronde de 40 cm**, rembourrée sur 5 cm, et un dossier arrondi qui tient le dos sans l'enfermer. En velours, le choix se fait entre un modèle à demi-accoudoirs, livré par quatre avec du terracotta, du gris foncé et du beige, et un velours orange capitonné, ponctué de **clous décoratifs** argentés, sur pieds en bois noir.
 
 Pour la même douceur en d'autres teintes, voyez nos [chaises de bar en velours](/collections/chaise-de-bar-velours). Vous hésitez encore ? Toute la gamme est réunie dans nos [chaises de bar](/collections/chaise-de-bar).
 
@@ -45,7 +45,7 @@ Pour la même douceur en d'autres teintes, voyez nos [chaises de bar en velours]
 
 ### Une chaise de bar terracotta passe-t-elle de mode ?
 
-Peu de risques : c'est une **couleur de terre**, présente dans les maisons depuis des siècles. La mode la met en avant ces dernières années, mais elle s'inscrit dans la durée.
+Peu de risques : c'est une **couleur de terre**, présente dans les maisons depuis des siècles. Sur une chaise haute à dossier, cette couleur d'argile cuite habille l'îlot pour longtemps. La mode la met en avant ces dernières années, mais elle s'inscrit dans la durée.
 
 ### Une chaise de bar terracotta va-t-elle avec une cuisine grise ?
 

@@ -1,7 +1,7 @@
 ---
 seo_titre: "Chaise de bar design à dossier | Le Tabouret de Bar"
 seo_description: "Choisissez une chaise de bar design qui reste confortable : dossier tressé, cannage, coque, transparent ou velours de couleur forte, cotes au cm."
-intro: "Une **chaise de bar design** se remarque avant même qu'on s'y assoie. Nous l'aimons quand elle tient aussi le dos au dîner : velours tressé, cannage, coque ou transparent, toujours avec un **dossier**."
+intro: "Une **chaise de bar design** se remarque avant même qu'on s'y assoie, perchée devant l'îlot comme une pièce de designer. Nous l'aimons quand elle tient aussi le dos au dîner : velours tressé, cannage, coque ou transparent, toujours avec un **dossier**."
 bouton: "Tout savoir sur la chaise de bar design"
 ---
 
@@ -11,7 +11,7 @@ Dans une cuisine ouverte, l'îlot est souvent la première chose qu'on voit depu
 
 ## Les styles de chaise de bar design
 
-Le design se décline en écoles, qui ne racontent pas la même chose de la cuisine. Choisissez celle qui prolonge vos façades et votre plan, plutôt que celle qui les contredit.
+Le design se décline en écoles, qui ne racontent pas la même chose de la cuisine. Sur une chaise haute d'îlot, chaque école de designers signe d'abord le dossier. Choisissez celle qui prolonge vos façades et votre plan, plutôt que celle qui les contredit.
 
 ### Chaise de bar design contemporaine
 
@@ -31,15 +31,15 @@ Cannage, rotin et bois clair apportent une note **chaleureuse** à un dessin mod
 
 ## Comment reconnaître une chaise de bar design de qualité ?
 
-Regardez les jonctions avant la forme. Une **ligne épurée** ne pardonne pas une mauvaise soudure : les raccords d'un pied en **acier chromé** doivent être lisses, sans bavure. Le galbe du dossier doit suivre le dos, pas seulement la photo. Et la fiche doit donner la hauteur d'assise réelle : un beau dessin à la mauvaise hauteur reste une chaise inutilisable.
+Regardez les jonctions avant la forme. Une **ligne épurée** ne pardonne pas une mauvaise soudure : les raccords d'un pied en **acier chromé** doivent être lisses, sans bavure. Le galbe du dossier doit suivre le dos, pas seulement la photo. Et la fiche doit donner la hauteur d'assise réelle : un beau dessin à la mauvaise hauteur reste une chaise inutilisable. C'est encore plus vrai sur une chaise haute d'îlot, perchée au-dessus de son repose-pieds.
 
 ## Chaise de bar design ou confortable : faut-il choisir ?
 
-Non, si le design part de l'usage. Nos modèles gardent tous un dossier : tressé en bandes de velours sur cadre doré, en cannage sur bois, en coque blanche ou ajouré en losanges. Ajoutez une assise rembourrée et un **repose-pieds à bonne hauteur**, et la chaise la plus graphique devient une **chaise de repas** à part entière.
+Non, si le design part de l'usage. Nos modèles gardent tous un dossier : tressé en bandes de velours sur cadre doré, en cannage sur bois, en coque blanche ou ajouré en losanges. Ajoutez une assise rembourrée et un **repose-pieds à bonne hauteur**, et la chaise la plus graphique devient une **chaise de repas** à part entière. Perchée à hauteur d'îlot, elle reste une pièce de designer.
 
 ## Quelle chaise de bar design pour une petite cuisine ?
 
-Le transparent. Une chaise de bar transparente laisse passer la lumière et s'efface dans la pièce ; nous en proposons sur pieds chromés ou noirs, à 65 et 66 cm d'assise. Une teinte claire et un **piètement fin** produisent le même effet, et laissent le **plan dégagé**. Pour un contraste franc, voyez nos [chaises de bar noires](/collections/chaise-de-bar-noire). Vous hésitez encore ? Toute la gamme est réunie dans nos [chaises de bar](/collections/chaise-de-bar).
+Le transparent. C'est la signature des designers pour une chaise haute qui s'efface autour de l'îlot. Une chaise de bar transparente laisse passer la lumière et s'efface dans la pièce ; nous en proposons sur pieds chromés ou noirs, à 65 et 66 cm d'assise. Une teinte claire et un **piètement fin** produisent le même effet, et laissent le **plan dégagé**. Pour un contraste franc, voyez nos [chaises de bar noires](/collections/chaise-de-bar-noire). Vous hésitez encore ? Toute la gamme est réunie dans nos [chaises de bar](/collections/chaise-de-bar).
 
 <!-- faq -->
 
@@ -47,7 +47,7 @@ Le transparent. Une chaise de bar transparente laisse passer la lumière et s'ef
 
 ### Une chaise de bar design est-elle solide ?
 
-Autant qu'une autre si la structure est bien pensée. Regardez les soudures, l'épaisseur du piètement et la **charge annoncée** : un beau dessin ne remplace pas un bon assemblage.
+Autant qu'une autre si la structure est bien pensée. Sur une chaise haute à dossier, regardez surtout la jonction entre le dossier et l'assise. Regardez les soudures, l'épaisseur du piètement et la **charge annoncée** : un beau dessin ne remplace pas un bon assemblage.
 
 ### Peut-on mélanger chaises de bar design et cuisine classique ?
 

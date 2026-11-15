@@ -1,17 +1,17 @@
 ---
 seo_titre: "Tabouret de bar beige aux tons naturels | Le Tabouret de Bar"
 seo_description: "Adoucissez la cuisine avec un tabouret de bar beige : tissu à dossier coquille, lin et bois clair, rotin naturel, cannage ou velours, de 63 à 85 cm."
-intro: "Le **tabouret de bar beige** fait le lien entre le bois, la pierre et le blanc, sans jamais crier. Tissu à dossier coquille, lin sur bois clair, rotin naturel ou cannage : des **tons naturels** qui apaisent l'îlot."
+intro: "Le **tabouret de bar beige**, couleur sable ou écru, fait le lien entre le bois, la pierre et le blanc, sans jamais crier. Tissu à dossier coquille, lin sur bois clair, rotin naturel ou cannage : des **tons naturels** qui apaisent l'îlot."
 bouton: "Tout savoir sur le tabouret de bar beige"
 ---
 
 ## Le tabouret de bar beige, la couleur qui relie tout
 
-Le beige est un trait d'union. Entre un plan en bois et des façades blanches, entre un sol en pierre et des murs clairs, il fait le lien sans prendre la parole. Sa famille est large : l'**écru** des fibres brutes, le crème plus jaune, le sable plus gris, le **taupe** qui tire vers le brun. Chacune adoucit la cuisine à sa manière.
+Le beige est un trait d'union. Sur un tabouret haut d'îlot, cette teinte sable relie le plan au sol. Entre un plan en bois et des façades blanches, entre un sol en pierre et des murs clairs, il fait le lien sans prendre la parole. Sa famille est large : l'**écru** des fibres brutes, le crème plus jaune, le sable plus gris, le **taupe** qui tire vers le brun. Chacune adoucit la cuisine à sa manière.
 
 ## Tissu, lin ou fibres : les matières d'un tabouret de bar beige
 
-Le beige change de caractère selon la matière qui le porte.
+Le beige change de caractère selon la matière qui le porte. Sable sur le lin, écru sur le tissu, crème sur le velours : c'est la même famille de tons clairs.
 
 ### Le tabouret de bar beige rembourré
 
@@ -31,15 +31,15 @@ Le **lin beige** rembourré sur un cadre teinte chêne clair, sous un dossier tr
 
 ## Pied noir ou pied doré sous un tabouret de bar beige ?
 
-Le **pied noir** donne au beige une ligne graphique : c'est le parti pris de nos modèles à dossier coquille, en rotin et en velours. Il ancre la couleur claire et évite l'effet trop sage. Le **pied doré** l'habille autrement, plus chic, plus salon. Le bois, enfin, reste dans la famille des tons naturels.
+Le **pied noir** donne au beige une ligne graphique : c'est le parti pris de nos modèles à dossier coquille, en rotin et en velours. Sous une assise couleur sable ou écru, perchée devant l'îlot, il fait toute la différence. Il ancre la couleur claire et évite l'effet trop sage. Le **pied doré** l'habille autrement, plus chic, plus salon. Le bois, enfin, reste dans la famille des tons naturels.
 
 ## Beige ou blanc : quel tabouret de bar beige pour une cuisine claire ?
 
-Dans une cuisine claire, un tabouret de bar beige réchauffe là où le blanc refroidirait. Le blanc sur blanc crée un ensemble net, presque clinique ; le beige y ajoute une **douceur** immédiate, celle du lin et du bois. Gardez le blanc pour un contraste dans une cuisine sombre, le beige pour une cuisine où l'on veut se sentir **chez soi**.
+Dans une cuisine claire, un tabouret de bar beige réchauffe là où le blanc refroidirait. Un tabouret haut couleur sable, devant l'îlot, suffit à le prouver. Le blanc sur blanc crée un ensemble net, presque clinique ; le beige y ajoute une **douceur** immédiate, celle du lin et du bois. Gardez le blanc pour un contraste dans une cuisine sombre, le beige pour une cuisine où l'on veut se sentir **chez soi**.
 
 ## Un tabouret de bar beige au quotidien
 
-Le beige cache la poussière mieux que le noir et les miettes mieux que le blanc. Les taches de **café** se voient, en revanche : traitez-les vite, à l'eau tiède, en tamponnant. Le **simili beige** du modèle canné s'essuie d'un coup d'éponge ; le lin et le tissu se brossent puis se détachent en place.
+Le beige cache la poussière mieux que le noir et les miettes mieux que le blanc. Sur un tabouret haut d'îlot couleur sable, c'est un vrai avantage au quotidien. Les taches de **café** se voient, en revanche : traitez-les vite, à l'eau tiède, en tamponnant. Le **simili beige** du modèle canné s'essuie d'un coup d'éponge ; le lin et le tissu se brossent puis se détachent en place.
 
 Pour une note plus vive, voyez nos [tabourets de bar verts](/collections/tabouret-de-bar-vert) ; pour les chaises, nos [chaises de bar beiges](/collections/chaise-de-bar-beige).
 
@@ -49,7 +49,7 @@ Pour une note plus vive, voyez nos [tabourets de bar verts](/collections/taboure
 
 ### Un tabouret de bar beige fait-il terne ?
 
-Pas s'il joue sur les textures : lin, rotin, cannage, velours. Une touche de **terracotta** ou de vert sur l'îlot achève de le réveiller.
+Pas s'il joue sur les textures : lin, rotin, cannage, velours. Perché devant l'îlot, un tabouret haut couleur sable gagne à jouer les matières. Une touche de **terracotta** ou de vert sur l'îlot achève de le réveiller.
 
 ### Quelle couleur de cuisine avec un tabouret de bar beige ?
 

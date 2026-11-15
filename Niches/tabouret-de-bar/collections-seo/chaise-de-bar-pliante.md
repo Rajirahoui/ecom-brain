@@ -1,17 +1,17 @@
 ---
 seo_titre: "Chaise de bar pliante, gain de place | Le Tabouret de Bar"
 seo_description: "Gagnez de la place avec une chaise de bar pliante : sortie pour recevoir, rangée à plat le reste du temps. Plusieurs modèles vont dedans et dehors."
-intro: "La **chaise de bar pliante** sort quand on reçoit et disparaît le reste du temps. Simili bleu à dossier ovale, panneau façon bois ou résine noire à haut dossier, de 60 à 80 cm d'assise."
+intro: "La **chaise de bar pliante** sort quand on reçoit, à hauteur d'îlot, et se replie à plat le reste du temps. Simili bleu à dossier ovale, panneau façon bois ou résine noire à haut dossier, de 60 à 80 cm d'assise."
 bouton: "Tout savoir sur la chaise de bar pliante"
 ---
 
 ## La chaise de bar pliante, pour les places d'appoint
 
-Dans un **studio** ou une **petite cuisine**, chaque siège en trop gêne le passage. La chaise de bar pliante règle la question : deux places au quotidien, quatre quand on veut recevoir des invités, et le reste rangé à plat. C'est le principe des chaises hautes pliantes de Fermob, pensées pour les terrasses de café, ramené à la cuisine.
+Dans un **studio** ou une **petite cuisine**, chaque siège en trop gêne le passage. La chaise de bar pliante règle la question : deux places au quotidien, quatre quand on veut recevoir des invités, et le reste rangé à plat. C'est le principe des chaises hautes pliantes de Fermob, pensées pour les terrasses de café, ramené à la cuisine. Haute, à dossier, elle se replie à plat derrière une porte, là où un tabouret fixe resterait au milieu.
 
 ## Choisir une chaise de bar pliante selon sa hauteur
 
-Une chaise pliante se choisit comme une chaise fixe, à la hauteur du plan qu'elle servira le plus souvent.
+Une chaise pliante se choisit comme une chaise fixe, à la hauteur du plan qu'elle servira le plus souvent. Repliée à plat, elle se range ; dépliée, elle offre le dossier qu'un tabouret n'a pas.
 
 ### Chaise de bar pliante pour un plan de 85 à 90 cm
 
@@ -31,15 +31,15 @@ Il faut alors 77 à 80 cm d'assise : notre modèle en **résine noire à haut do
 
 ## Une chaise de bar pliante est-elle stable ?
 
-Elle l'est si le mécanisme est franc. Vérifiez un **verrouillage** qui bloque les pieds en position ouverte, une assise qui ne bouge pas sous le poids, et des embouts qui tiennent au sol. Une fois dépliée, la stabilité dépend surtout de l'**écartement des pieds** : plus il est large, moins la chaise bascule quand on se tourne.
+Elle l'est si le mécanisme est franc. Sur une chaise haute qui se replie, dossier compris, c'est le premier point à vérifier. Vérifiez un **verrouillage** qui bloque les pieds en position ouverte, une assise qui ne bouge pas sous le poids, et des embouts qui tiennent au sol. Une fois dépliée, la stabilité dépend surtout de l'**écartement des pieds** : plus il est large, moins la chaise bascule quand on se tourne.
 
 ## Comment ranger des chaises de bar pliantes ?
 
-Pliées, elles tiennent dans quelques centimètres : derrière une porte, dans un placard à balais, contre le mur du cellier. Certaines s'accrochent au mur sur deux crochets, ce qui libère le sol. Pensez au **rangement facile** dès l'achat : une **poignée découpée** dans l'assise ou le dossier permet de les porter d'une main sans se pincer les doigts.
+Pliées, elles tiennent dans quelques centimètres : derrière une porte, dans un placard à balais, contre le mur du cellier. C'est l'avantage d'une chaise haute qui se replie, dossier compris, face à un îlot. Certaines s'accrochent au mur sur deux crochets, ce qui libère le sol. Pensez au **rangement facile** dès l'achat : une **poignée découpée** dans l'assise ou le dossier permet de les porter d'une main sans se pincer les doigts.
 
 ## Chaise de bar pliante ou tabouret pliant pour un studio ?
 
-Le tabouret pliant prend moins de place rangé ; la chaise de bar pliante, avec son dossier, se garde mieux pour un **repas assis**. Dans un studio où le bar sert de table, une paire de chaises pour le quotidien et une paire de tabourets d'appoint font un bon compromis, avec un vrai **gain de place**.
+Le tabouret pliant prend moins de place rangé ; la chaise de bar pliante, avec son dossier, se garde mieux pour un **repas assis**. Haute et repliable, la seconde garde un vrai dossier pour dîner à l'îlot. Dans un studio où le bar sert de table, une paire de chaises pour le quotidien et une paire de tabourets d'appoint font un bon compromis, avec un vrai **gain de place**.
 
 Voyez aussi nos [chaises de bar réglables](/collections/chaise-de-bar-reglable) et notre [tabouret de bar pliant](/collections/tabouret-de-bar-pliant). Pour élargir le choix, passez par l'ensemble de nos [chaises de bar](/collections/chaise-de-bar).
 
@@ -49,7 +49,7 @@ Voyez aussi nos [chaises de bar réglables](/collections/chaise-de-bar-reglable)
 
 ### Une chaise de bar pliante est-elle confortable pour un repas ?
 
-Avec un dossier, pour un repas ordinaire, sans problème. Pour les longues soirées, une chaise fixe rembourrée reste plus confortable ; la pliante sert d'**appoint** quand on reçoit.
+Avec un dossier, pour un repas ordinaire, sans problème. Perchée à hauteur d'îlot, une chaise qui se replie offre le même dossier qu'une chaise fixe. Pour les longues soirées, une chaise fixe rembourrée reste plus confortable ; la pliante sert d'**appoint** quand on reçoit.
 
 ### Combien de place prend une chaise de bar pliante rangée ?
 

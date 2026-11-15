@@ -1,17 +1,17 @@
 ---
 seo_titre: "Tabouret de bar blanc lumineux | Le Tabouret de Bar"
 seo_description: "Apportez de la lumière avec un tabouret de bar blanc : coque blanche sur hêtre, métal blanc, simili, bouclette crème ou velours crème tressé."
-intro: "Le **tabouret de bar blanc** ouvre l'espace et renvoie la lumière sur l'îlot. Coque sur hêtre, métal blanc, galette en **simili cuir blanc**, bouclette ou velours crème : du blanc pur au blanc cassé."
+intro: "Le **tabouret de bar blanc**, couleur neige ou ivoire, ouvre l'espace et renvoie la lumière sur l'îlot. Coque sur hêtre, métal blanc, galette en **simili cuir blanc**, bouclette ou velours crème : du blanc pur au blanc cassé."
 bouton: "Tout savoir sur le tabouret de bar blanc"
 ---
 
 ## Le tabouret de bar blanc, la lumière à l'îlot
 
-Le blanc agrandit tout ce qu'il touche. Devant un îlot, il allège la rangée de sièges et renvoie la lumière du jour vers le plan de travail. Sa **pureté** convient aux cuisines modernes comme aux maisons de campagne. Et il se fait **lumineux** même les jours gris, quand les teintes foncées s'éteignent.
+Le blanc agrandit tout ce qu'il touche. Sur une rangée de tabourets hauts couleur neige, devant l'îlot, l'effet est immédiat. Devant un îlot, il allège la rangée de sièges et renvoie la lumière du jour vers le plan de travail. Sa **pureté** convient aux cuisines modernes comme aux maisons de campagne. Et il se fait **lumineux** même les jours gris, quand les teintes foncées s'éteignent.
 
 ## Blanc pur, blanc cassé ou crème : les nuances du tabouret de bar blanc
 
-Le blanc a ses nuances, et elles changent l'ambiance.
+Le blanc a ses nuances, et elles changent l'ambiance. Sur un tabouret haut d'îlot, de la neige à l'ivoire, chacune change la lumière.
 
 ### Le tabouret de bar blanc pur
 
@@ -31,15 +31,15 @@ Le **blanc cassé** et le crème réchauffent la lumière : bouclette crème aux
 
 ## Un tabouret de bar blanc dans une cuisine noire
 
-C'est le **contraste** le plus fort qui soit. Dans une **cuisine noire**, des tabourets blancs dessinent l'îlot et l'empêchent de devenir un bloc sombre. Le crème adoucit l'effet, le blanc pur le durcit. Un piètement doré fait le lien avec des poignées ou une robinetterie en laiton.
+C'est le **contraste** le plus fort qui soit. Des tabourets hauts couleur neige, autour de l'îlot, en sont le plus bel exemple. Dans une **cuisine noire**, des tabourets blancs dessinent l'îlot et l'empêchent de devenir un bloc sombre. Le crème adoucit l'effet, le blanc pur le durcit. Un piètement doré fait le lien avec des poignées ou une robinetterie en laiton.
 
 ## Les taches sur un tabouret de bar blanc
 
-C'est la crainte de tous les acheteurs, et elle se gère. Sur le simili, les **taches** partent à l'eau savonneuse si on les traite tout de suite. Le vrai ennemi, c'est la **teinture des jeans** neufs, qui migre sur les assises claires : essuyez-la dès qu'elle apparaît. La bouclette et le velours crème se brossent et se détachent avec un produit pour textile.
+C'est la crainte de tous les acheteurs, et elle se gère. Sur un tabouret haut d'îlot couleur neige, perché au-dessus de son repose-pieds, c'est l'assise qui trinque. Sur le simili, les **taches** partent à l'eau savonneuse si on les traite tout de suite. Le vrai ennemi, c'est la **teinture des jeans** neufs, qui migre sur les assises claires : essuyez-la dès qu'elle apparaît. La bouclette et le velours crème se brossent et se détachent avec un produit pour textile.
 
 ## Le tabouret de bar blanc dans une cuisine épurée
 
-Tout blanc, l'îlot risque de manquer de relief. Dans une **cuisine épurée**, misez sur les **textures** : une bouclette, un velours tressé, un cannage. Elles créent des ombres qui donnent vie au blanc, sans ajouter une seule couleur.
+Tout blanc, l'îlot risque de manquer de relief. Des tabourets hauts couleur neige, devant des façades claires, se perdent vite. Dans une **cuisine épurée**, misez sur les **textures** : une bouclette, un velours tressé, un cannage. Elles créent des ombres qui donnent vie au blanc, sans ajouter une seule couleur.
 
 Pour le contraste inverse, voyez nos [tabourets de bar noir et bois](/collections/tabouret-de-bar-noir-et-bois) ; pour une touche de bois, nos [tabourets de bar blanc et bois](/collections/tabouret-de-bar-blanc-et-bois).
 
@@ -49,7 +49,7 @@ Pour le contraste inverse, voyez nos [tabourets de bar noir et bois](/collection
 
 ### Un tabouret de bar blanc jaunit-il avec le temps ?
 
-Le plein soleil et certaines fumées de cuisson peuvent le ternir. Éloignez-le d'une baie plein sud et lavez-le souvent à l'**eau tiède**.
+Le plein soleil et certaines fumées de cuisson peuvent le ternir. Un tabouret haut couleur neige ou ivoire demande cette petite attention. Éloignez-le d'une baie plein sud et lavez-le souvent à l'**eau tiède**.
 
 ### Un tabouret de bar blanc convient-il à une cuisine blanche ?
 
