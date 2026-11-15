@@ -28940,10 +28940,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": -19973
  },
  {
   "domaine": "clearoptics.co",
@@ -31976,10 +31977,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": -19981
  },
  {
   "domaine": "mivnex.com",
@@ -87745,7 +87747,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -25481,
+  "rang": -19993,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:45:14+01:00",
   "par": "session principale (TT sans agent)"
@@ -89343,7 +89345,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -25453,
+  "rang": -19991,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:08:37+01:00",
   "par": "session principale (TT sans agent)"
@@ -91644,7 +91646,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 524,
+  "rang": -19992,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:35:49+01:00",
   "par": "session principale (TT sans agent)"
@@ -91810,7 +91812,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -24472,
+  "rang": -19982,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:35:49+01:00",
   "par": "session principale (TT sans agent)"
@@ -94356,7 +94358,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 615,
+  "rang": -19987,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:52:40+01:00",
   "par": "session principale (TT sans agent)"
@@ -94638,7 +94640,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 625,
+  "rang": -19977,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:52:40+01:00",
   "par": "session principale (TT sans agent)"
@@ -97603,7 +97605,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -26459,
+  "rang": -19999,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T18:46:31+01:00",
   "par": "session principale (TT sans agent)"
@@ -117494,7 +117496,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -26467,
+  "rang": -20000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:11:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -117520,7 +117522,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -25997,
+  "rang": -19998,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:11:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -117633,7 +117635,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1314,
+  "rang": -19976,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:11:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -117658,7 +117660,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1315,
+  "rang": -19965,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:11:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -117947,7 +117949,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -22477,
+  "rang": -19955,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:11:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -118209,7 +118211,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1334,
+  "rang": -19989,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:15:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -118297,7 +118299,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -24486,
+  "rang": -19983,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:15:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -119229,7 +119231,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -22470,
+  "rang": -19953,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:19:31+01:00",
   "par": "session principale (TT sans agent)"
@@ -122355,7 +122357,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -23475,
+  "rang": -19966,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:02:41+01:00",
   "par": "session principale (TT sans agent)"
@@ -126021,7 +126023,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -24979,
+  "rang": -19988,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:28:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -126928,7 +126930,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1594,
+  "rang": -19997,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:32:18+01:00",
   "par": "session principale (TT sans agent)"
@@ -142616,9 +142618,22 @@
   },
   "priorite": "coachs",
   "rang": -28456,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-15T03:00:50+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 26,
+   "lues": 26,
+   "plus_ancienne": "2026-10-30",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T07:35+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=noralert.com"
+  },
+  "revoir_le": "2026-12-01",
+  "note_meta": "26 pubs ; emblème voiture vétéran"
  },
  {
   "domaine": "nellvo.com",
@@ -142648,9 +142663,21 @@
   },
   "priorite": "coachs",
   "rang": -28455,
-  "statut": "a-valider",
+  "statut": "en-validation",
   "ajoute_le": "2026-11-15T03:00:50+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 62,
+   "lues": 57,
+   "plus_ancienne": "2026-09-17",
+   "plus_1_mois": 18,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T07:35+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=nellvo.com"
+  },
+  "note_meta": "Early probable : 62 actives, 1re 17/09, 18 > 1 mois — restent inactives ; sachets répulsifs rongeurs (même produit que wyloria)"
  },
  {
   "domaine": "amareamoda.com",
@@ -147316,7 +147343,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -24987,
+  "rang": -19990,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T05:04:49+01:00",
   "par": "session principale (TT sans agent)"
@@ -147659,7 +147686,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -24969,
+  "rang": -19986,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T05:04:49+01:00",
   "par": "session principale (TT sans agent)"
@@ -147795,7 +147822,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -24959,
+  "rang": -19984,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T05:04:49+01:00",
   "par": "session principale (TT sans agent)"
@@ -148649,7 +148676,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -24455,
+  "rang": -19980,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T05:31:45+01:00",
   "par": "session principale (TT sans agent)"
@@ -148712,7 +148739,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -23999,
+  "rang": -19979,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T05:36:27+01:00",
   "par": "session principale (TT sans agent)"
@@ -149324,7 +149351,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -23964,
+  "rang": -19975,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T05:36:27+01:00",
   "par": "session principale (TT sans agent)"
@@ -149506,7 +149533,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -23956,
+  "rang": -19972,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T05:36:27+01:00",
   "par": "session principale (TT sans agent)"
@@ -149841,7 +149868,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -23488,
+  "rang": -19971,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T06:08:03+01:00",
   "par": "session principale (TT sans agent)"
@@ -149873,7 +149900,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -23486,
+  "rang": -19969,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T06:08:03+01:00",
   "par": "session principale (TT sans agent)"
@@ -150016,7 +150043,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -23478,
+  "rang": -19968,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T06:08:03+01:00",
   "par": "session principale (TT sans agent)"
@@ -150472,7 +150499,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -23459,
+  "rang": -19964,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T06:08:03+01:00",
   "par": "session principale (TT sans agent)"
@@ -151329,7 +151356,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -22966,
+  "rang": -19961,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T06:17:53+01:00",
   "par": "session principale (TT sans agent)"
@@ -151434,7 +151461,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -22960,
+  "rang": -19960,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T06:17:53+01:00",
   "par": "session principale (TT sans agent)"
@@ -151488,7 +151515,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -22955,
+  "rang": -19959,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T06:17:53+01:00",
   "par": "session principale (TT sans agent)"
@@ -151546,7 +151573,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -22499,
+  "rang": -19958,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T06:23:50+01:00",
   "par": "session principale (TT sans agent)"
@@ -156101,6 +156128,165 @@
   "rang": -20461,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T07:28:10+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "printretros.com",
+  "produit": "WC24 After Hours Baseball Tee",
+  "fiche": "https://printretros.com/products/wc24-after-hours-tee250a4002-c645-490a-b6b8-cd46cce179ae",
+  "prix": 29.99,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C14 Cadeaux p suivante",
+  "tt": {
+   "ads": 47,
+   "fiches": 4350,
+   "creation": "2026-10-14",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    53,
+    42
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -19994,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T07:34:11+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "melbrae.com",
+  "produit": "Toddler Learning Tablet",
+  "fiche": "https://melbrae.com/products/toddler-learning-tablet",
+  "prix": 49.99,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C14 Cadeaux p suivante",
+  "tt": {
+   "ads": 42,
+   "fiches": 16,
+   "creation": "2026-10-25",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    24,
+    24,
+    35
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -19985,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T07:34:11+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "sentiroco.com",
+  "produit": "MY SON™ Bracelet",
+  "fiche": "https://sentiroco.com/products/my-son-bracelet",
+  "prix": 19.99,
+  "devise": "GBP",
+  "niche": "Gifts & Events",
+  "passe": "C14 Cadeaux p suivante",
+  "tt": {
+   "ads": 39,
+   "fiches": 1,
+   "creation": "2026-10-14",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    10,
+    21,
+    26,
+    32,
+    39
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -19974,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T07:34:11+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "loomani.com",
+  "produit": "Igreja de Vila Natalina com Luz LED e Torre do Sino Nevada",
+  "fiche": "https://loomani.com/products/igreja-de-vila-natalina-com-luz-led-e-torre-do-sino-nevada",
+  "prix": 249.9,
+  "devise": "BRL",
+  "niche": "Gifts & Events",
+  "passe": "C14 Cadeaux p suivante",
+  "tt": {
+   "ads": 38,
+   "fiches": 164,
+   "creation": "2026-10-15",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    30,
+    34,
+    38
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -19970,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T07:34:11+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "sentiro.dk",
+  "produit": "MIN SØN™ Armbånd",
+  "fiche": "https://sentiro.dk/products/min-son-armband",
+  "prix": 249,
+  "devise": "DKK",
+  "niche": "Gifts & Events",
+  "passe": "C14 Cadeaux p suivante",
+  "tt": {
+   "ads": 37,
+   "fiches": 2,
+   "creation": "2026-10-13",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    9,
+    20,
+    25,
+    29,
+    36
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -19967,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T07:34:11+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "varelostore.com",
+  "produit": "💧 Automatic Water Level Control Valve – 304 Stainless Steel Auto Refill & Shut-Off Valve",
+  "fiche": "https://varelostore.com/products/automatic-water-level-control-valve-304-stainless-steel-auto-refill-shut-off-valve",
+  "prix": 19.99,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C14 Cadeaux p suivante",
+  "tt": {
+   "ads": 35,
+   "fiches": 53,
+   "creation": "2026-10-16",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    8,
+    28,
+    34
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -19956,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T07:34:11+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
