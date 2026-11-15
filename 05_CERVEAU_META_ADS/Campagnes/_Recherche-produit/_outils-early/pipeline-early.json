@@ -89676,7 +89676,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -20485,
+  "rang": -18786,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:08:37+01:00",
   "par": "session principale (TT sans agent)"
@@ -91081,7 +91081,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -20978,
+  "rang": -18798,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:26:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -118662,7 +118662,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -20496,
+  "rang": -18791,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:15:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -118688,7 +118688,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -19173,
+  "rang": -18789,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:15:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -119550,7 +119550,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1380,
+  "rang": -18799,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:23:31+01:00",
   "par": "session principale (TT sans agent)"
@@ -154661,7 +154661,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -20976,
+  "rang": -18797,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T07:13:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -154723,7 +154723,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -20974,
+  "rang": -18796,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T07:13:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -154810,7 +154810,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -20971,
+  "rang": -18795,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T07:13:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -154844,7 +154844,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -20970,
+  "rang": -18794,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T07:13:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -154904,7 +154904,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -20968,
+  "rang": -18793,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T07:13:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -155409,7 +155409,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -20495,
+  "rang": -18790,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T07:28:10+01:00",
   "par": "session principale (TT sans agent)"
@@ -155698,7 +155698,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -20483,
+  "rang": -18785,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T07:28:10+01:00",
   "par": "session principale (TT sans agent)"
@@ -158052,6 +158052,106 @@
   "rang": -18860,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T09:03:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "inglex-oficial.myshopify.com",
+  "produit": "INGLEX® Elimina la picazón Inguinal",
+  "fiche": "https://inglex-oficial.myshopify.com/products/inglex%C2%AE-elimina-la-picazon-inguinal",
+  "prix": 39990,
+  "devise": "ARS",
+  "niche": "langue es",
+  "passe": "C20 langue es (fin)",
+  "tt": {
+   "ads": 31,
+   "fiches": 1,
+   "creation": "2026-11-08",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    22
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -18800,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T09:08:13+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "sportsoutlet.online",
+  "produit": "3x1 BOCA: BUZO + CAMISETA TITULAR + SUPLENTE DE REGALO",
+  "fiche": "https://sportsoutlet.online/products/3x1-boca-buzo-camiseta-titular-suplente-de-regalo",
+  "prix": 99900,
+  "devise": "ARS",
+  "niche": "langue es",
+  "passe": "C20 langue es (fin)",
+  "tt": {
+   "ads": 31,
+   "fiches": 8,
+   "creation": "2026-10-25",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    16,
+    30,
+    32
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -18792,
+  "statut": "rejete",
+  "ajoute_le": "2026-11-15T09:08:13+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "maillots Boca Juniors (marque de tiers)"
+ },
+ {
+  "domaine": "trymavu.com",
+  "produit": "Advanced Keratolytic Cream – For Rough, Raised Seborrheic Keratoses - Mavu",
+  "fiche": "https://trymavu.com/products/mavu-advanced-keratolytic-cream-for-rough-raised-seborrheic-keratoses",
+  "prix": 34.99,
+  "devise": "USD",
+  "niche": "langue es",
+  "passe": "C20 langue es (fin)",
+  "tt": {
+   "ads": 30,
+   "fiches": 1,
+   "creation": "2026-11-10",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    29
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -18788,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T09:08:13+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "thejoycofinds.com",
+  "produit": "Top Secretito 24",
+  "fiche": "https://thejoycofinds.com/products/top-secretito-24",
+  "prix": 1999,
+  "devise": "MXN",
+  "niche": "langue es",
+  "passe": "C20 langue es (fin)",
+  "tt": {
+   "ads": 30,
+   "fiches": 12,
+   "creation": "2026-10-11",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    29,
+    30
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -18787,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T09:08:13+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
