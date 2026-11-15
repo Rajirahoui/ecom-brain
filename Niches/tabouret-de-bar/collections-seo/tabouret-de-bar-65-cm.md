@@ -39,9 +39,9 @@ Plan de 90 cm moins 25 cm : l'assise de ces tabourets est à 65 cm pile, un chif
 
 ## Mesurer avant de choisir un tabouret de bar de 65 cm
 
-Prenez une **mesure au sol** jusqu'au dessus de votre plan, puis retirez 25 à 30 cm. Pour un plan de 90 à 95 cm, vous tombez sur une assise mi-hauteur, entre 64,5 et 66,5 cm. Comparez avec la **hauteur d'assise réelle** de la fiche, coussin compris, et non avec la hauteur totale, dossier compris. Un coussin épais s'écrase d'un ou deux centimètres sous le poids. Pour un plan de travail de 90 cm, retirez 25 cm : vous obtenez la hauteur d'assise exacte de tous ces modèles.
+Prenez une **mesure au sol** jusqu'au dessus de votre plan, puis retirez 25 à 30 cm. Pour un plan de 90 à 95 cm, vous tombez sur une assise de 65 cm, celle qui donne son nom à ces tabourets. Comparez avec la **hauteur d'assise réelle** de la fiche, coussin compris, et non avec la hauteur totale, dossier compris. Un coussin épais s'écrase d'un ou deux centimètres sous le poids. Pour un plan de travail de 90 cm, retirez 25 cm : vous obtenez la hauteur d'assise exacte de tous ces modèles.
 
-Pour plus de modèles à dossier, voyez nos [tabourets de bar avec dossier](/collections/tabouret-de-bar-avec-dossier).
+Tous nos tabourets de 65 cm ont un dossier ; à d'autres hauteurs, voyez nos [tabourets de bar avec dossier](/collections/tabouret-de-bar-avec-dossier).
 
 <!-- faq -->
 

@@ -39,9 +39,9 @@ Contemporain avant tout, ce siège haut joue la sobriété. Dans une **cuisine o
 
 ## Le confort d'un tabouret de bar moderne
 
-Un siège haut contemporain, sans ornement. Sobre ne veut pas dire dur. C'est vrai pour un siège haut d'îlot contemporain, aux lignes sobres. Le **confort** d'un tabouret moderne tient à trois choses : une mousse dense, un dossier qui soutient le bas du dos, et un **repose-pieds** bien placé. Sur certains modèles réglables, comme notre simili marron vieilli, l'anneau repose-pieds suit l'assise quand elle monte ou descend : il reste toujours à la bonne distance des pieds.
+Sobre ne veut pas dire dur : un siège haut contemporain, sans ornement, peut se montrer très confortable. Le **confort** d'un tabouret moderne tient à trois choses : une mousse dense, un dossier qui soutient le bas du dos, et un **repose-pieds** bien placé. Sur certains modèles réglables, comme notre simili marron vieilli, l'anneau repose-pieds suit l'assise quand elle monte ou descend : il reste toujours à la bonne distance des pieds.
 
-Pour une pièce plus affirmée, voyez nos [tabourets de bar design](/collections/tabouret-de-bar-design).
+Plus sobres que nos [tabourets de bar design](/collections/tabouret-de-bar-design), nos modèles modernes misent d'abord sur le confort.
 
 <!-- faq -->
 

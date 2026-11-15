@@ -39,9 +39,9 @@ En cuisine, tout finit par tomber : sauce, miettes, jus de fruit. Sur un siège 
 
 ## Le tabouret de bar de cuisine et les enfants
 
-L'îlot devient vite le bureau des **devoirs**. Pour les **enfants**, un dossier évite les chutes en arrière, un repose-pieds bas leur permet de grimper seuls, et un modèle réglable les suit d'année en année. Évitez les pieds trop fins sur un sol glissant.
+L'îlot de la cuisine devient vite le bureau des **devoirs**. Pour les **enfants**, un dossier évite les chutes en arrière, un repose-pieds bas leur permet de grimper seuls, et un modèle réglable les suit d'année en année. Évitez les pieds trop fins sur un sol glissant.
 
-Pour le jardin, voyez nos [tabourets de bar d'extérieur](/collections/tabouret-de-bar-exterieur).
+Quand le goûter passe de la cuisine au jardin, voyez nos [tabourets de bar d'extérieur](/collections/tabouret-de-bar-exterieur).
 
 <!-- faq -->
 

@@ -39,9 +39,9 @@ En **position basse**, l'enfant grimpe seul ; on le remonte ensuite à la bonne 
 
 ## L'embase d'un tabouret de bar réglable, gage de stabilité
 
-Tout repose sur l'**embase ronde** : de 38,5 à 45 cm de diamètre sur nos modèles. Plus elle est large, plus le tabouret est stable. Un anneau antidérapant dessous protège le sol. Certains modèles ajoutent un **cache-vérin**, une jupe qui masque le piston chromé et le protège des chocs.
+Quand l'assise se règle au vérin, tout repose sur l'**embase ronde** : de 38,5 à 45 cm de diamètre sur nos modèles. Plus elle est large, plus le tabouret est stable. Un anneau antidérapant dessous protège le sol. Certains modèles ajoutent un **cache-vérin**, une jupe qui masque le piston chromé et le protège des chocs.
 
-Pour une assise qui tourne aussi, voyez nos [tabourets de bar pivotants](/collections/tabouret-de-bar-pivotant).
+Si votre siège réglable doit aussi tourner, voyez nos [tabourets de bar pivotants](/collections/tabouret-de-bar-pivotant).
 
 <!-- faq -->
 

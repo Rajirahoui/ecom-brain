@@ -41,7 +41,7 @@ Asseyez-vous, puis **tirez la manette** sous l'assise : votre poids fait descend
 
 ## Quelle chaise de bar réglable pour manger en famille ?
 
-Une chaise avec dossier, d'abord : il tient le dos des grands le temps du dîner et retient les plus jeunes. C'est ce qui la sépare d'un tabouret réglable, qui n'en a pas. Vérifiez ensuite le **piètement rond** et son repose-pieds, qui doit rester à portée de pied quand l'assise est montée. Chacun règle la sienne avant de s'asseoir, et toute la **famille** dîne à l'îlot, à sa hauteur.
+Une chaise avec dossier, d'abord : il tient le dos des grands le temps du dîner et retient les plus jeunes. C'est ce qui la sépare d'un tabouret réglable, qui n'en a pas : la hauteur d'un tabouret de bar, mais le dossier d'une vraie chaise. Vérifiez ensuite le **piètement rond** et son repose-pieds, qui doit rester à portée de pied quand l'assise est montée. Chacun règle la sienne avant de s'asseoir, et toute la **famille** dîne à l'îlot, à sa hauteur.
 
 Pour le jardin, voyez nos [chaises de bar d'extérieur](/collections/chaise-de-bar-exterieur).
 
