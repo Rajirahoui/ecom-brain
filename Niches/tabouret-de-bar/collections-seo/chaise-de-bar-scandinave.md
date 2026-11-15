@@ -31,11 +31,11 @@ Le lin et le **rotin tressé** apportent la texture qui réchauffe les intérieu
 
 ## Quel bois pour une chaise de bar scandinave ?
 
-Le **hêtre** et le **frêne**, deux bois clairs au grain régulier, sont les plus utilisés ; le chêne clair suit de près. Ce sont les bois du design nordique, celui des chaises hautes d'îlot comme des chaises de table. Ils se teintent peu et blondissent en vieillissant. Le hêtre, solide, encaisse les coups de pied du quotidien : c'est le bois des pieds de nos coques blanche et noire.
+Le **hêtre** et le **frêne**, deux bois clairs au grain régulier, sont les plus utilisés ; le chêne clair suit de près. Ce sont les bois du design nordique, celui des chaises hautes d'îlot comme des chaises de table. Ils se teintent peu et blondissent en vieillissant. Le hêtre, solide, encaisse les coups de pied du quotidien : c'est le bois des pieds de nos coques blanche et noire. De style nordique, elle a le dossier d'une chaise et la hauteur d'un tabouret de bar.
 
 ## Comment associer chaises de bar scandinaves et cuisine blanche ?
 
-Jouez le duo **blanc et bois** : façades blanches, plan en bois ou stratifié chêne, chaises au piètement clair. Autour de l'îlot, des chaises hautes nordiques à dossier prolongent ce duo. Une coque blanche se fond dans les meubles, tandis qu'une **assise tissu** ou lin apporte la texture qui manque aux surfaces laquées. Ajoutez une suspension en papier ou en bois, et la lumière nordique fait le reste.
+Jouez le duo **blanc et bois** : façades blanches, plan en bois ou stratifié chêne, chaises au piètement clair. Autour de l'îlot, des chaises hautes nordiques à dossier prolongent ce duo. Une coque blanche se fond dans les meubles, tandis qu'une **assise tissu** ou lin apporte la texture qui manque aux surfaces laquées. Ajoutez une suspension en papier ou en bois, et la lumière nordique fait le reste. De style nordique : la hauteur d'un tabouret de bar, mais le dossier d'une vraie chaise.
 
 Pour des bras où se poser, voyez nos [chaises de bar avec accoudoirs](/collections/chaise-de-bar-avec-accoudoir) ; pour une matière tressée, nos [chaises de bar en rotin](/collections/chaise-de-bar-rotin). Et pour voir l'ensemble de la gamme, parcourez [toutes nos chaises de bar](/collections/chaise-de-bar).
 
@@ -45,7 +45,7 @@ Pour des bras où se poser, voyez nos [chaises de bar avec accoudoirs](/collecti
 
 ### Une chaise de bar scandinave convient-elle à une petite cuisine ?
 
-Très bien : ses lignes fines et ses **couleurs claires** allègent la pièce. Une chaise haute nordique, perchée devant l'îlot, ne mange presque pas d'espace au sol. Choisissez un modèle sans accoudoirs, qui se glisse en partie sous le plan.
+Très bien : ses lignes fines et ses **couleurs claires** allègent la pièce. Une chaise haute nordique, perchée devant l'îlot, ne mange presque pas d'espace au sol. Choisissez un modèle sans accoudoirs, qui se glisse en partie sous le plan. De style nordique, cette chaise haute garde son dossier là où un tabouret de bar n'en a pas.
 
 ### Une chaise de bar scandinave existe-t-elle en couleur ?
 

@@ -1,7 +1,7 @@
 ---
 seo_titre: "Chaise de bar en tissu, confort doux | Le Tabouret de Bar"
 seo_description: "Préférez une chaise de bar en tissu pour un confort chaleureux : chenille, effet lin, tissu à coussins, dossier rembourré, de 58 à 85 cm d'assise."
-intro: "La **chaise de bar en tissu** est la plus chaude au toucher, hiver comme été, perchée devant l'îlot. Chenille terracotta, effet lin gris clair, double coussin vert : des modèles au **confort chaleureux**, dossier compris."
+intro: "La **chaise de bar en tissu** habillée de textile, est la plus chaude au toucher, perchée devant l'îlot. Chenille terracotta, effet lin gris clair, double coussin vert : des modèles au **confort chaleureux**, dossier compris."
 bouton: "Tout savoir sur la chaise de bar en tissu"
 ---
 
@@ -11,7 +11,7 @@ Un tissu d'assise se mesure d'abord à sa **résistance à l'usure**. Le test Ma
 
 ## Chenille, lin ou tissu technique : la chaise de bar en tissu selon l'usage
 
-Chaque tissu a son toucher, sa tenue et son entretien. Et sur une chaise haute, le textile habille aussi le dossier, ce qu'un tabouret n'a pas. Le bon choix dépend de ce qui se passe autour de l'îlot.
+Chaque tissu a son toucher, sa tenue et son entretien. Et sur une chaise haute, le textile habille aussi le dossier, ce qu'un tabouret n'a pas. Le bon choix dépend de ce qui se passe autour de l'îlot. Habillée de textile, elle a le dossier d'une chaise et la hauteur d'un tabouret de bar.
 
 ### La chaise de bar en tissu doux
 
@@ -31,7 +31,7 @@ Polyester serré et tissus traités laissent perler les liquides : ils convienne
 
 ## Chaise de bar en tissu ou en simili cuir pour la cuisine ?
 
-Le simili cuir se nettoie d'un coup d'éponge ; le tissu respire et ne colle pas aux jambes en été. Sur une chaise haute d'îlot, c'est la question à trancher avant la couleur. Dans une cuisine où l'on cuisine beaucoup, choisissez un **tissu déperlant** ou un polyester serré. Un **tissu chiné**, mêlant deux fils de teinte voisine, dissimule mieux les petites taches qu'un uni clair. Surveillez seulement le boulochage sur les tissus très doux.
+Le simili cuir se nettoie d'un coup d'éponge ; le tissu respire et ne colle pas aux jambes en été. Sur une chaise haute d'îlot, c'est la question à trancher avant la couleur. Dans une cuisine où l'on cuisine beaucoup, choisissez un **tissu déperlant** ou un polyester serré. Un **tissu chiné**, mêlant deux fils de teinte voisine, dissimule mieux les petites taches qu'un uni clair. Surveillez seulement le boulochage sur les tissus très doux. Habillée de textile : la hauteur d'un tabouret de bar, mais le dossier d'une vraie chaise.
 
 ## Comment enlever une tache de vin sur une chaise de bar en tissu ?
 

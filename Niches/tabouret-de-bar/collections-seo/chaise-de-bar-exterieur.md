@@ -1,7 +1,7 @@
 ---
 seo_titre: "Chaise de bar extérieur pour terrasse | Le Tabouret de Bar"
 seo_description: "Installez une chaise de bar d'extérieur sur la terrasse ou le balcon : bois d'acacia ou résine, style Adirondack ou pliants, de 62 à 80 cm d'assise."
-intro: "Une **chaise de bar d'extérieur** doit encaisser la pluie, le soleil et le sable des pieds nus. Hautes et à dossier, nos chaises en acacia ou en résine vont du **mange-debout** de la terrasse à l'îlot de la cuisine."
+intro: "Une **chaise de bar d'extérieur** doit encaisser la pluie, le soleil et le sable des pieds nus. Le dossier d'une chaise, la hauteur d'un tabouret de bar : en acacia ou en résine, elles vont du **mange-debout** de la terrasse à l'îlot de la cuisine."
 bouton: "Tout savoir sur la chaise de bar d'extérieur"
 ---
 
@@ -11,7 +11,7 @@ Dehors, le bar prend mille formes : une table haute sur la **terrasse**, un comp
 
 ## Quelle matière pour une chaise de bar d'extérieur ?
 
-Chaque matière a son entretien. Sur une chaise haute de terrasse, le dossier compte autant que l'assise : c'est la plus grande surface exposée. Le choix dépend du temps que la chaise passera sous la pluie, et de celui que vous voulez lui consacrer au printemps. Le bois demande une huile, la résine un coup de jet ; le reste de l'année, les deux se contentent d'un abri l'hiver.
+Chaque matière a son entretien. Sur une chaise haute de terrasse, le dossier compte autant que l'assise : c'est la plus grande surface exposée. Le choix dépend du temps que la chaise passera sous la pluie, et de celui que vous voulez lui consacrer au printemps. Le bois demande une huile, la résine un coup de jet ; le reste de l'année, les deux se contentent d'un abri l'hiver. Faite pour la terrasse et le jardin, elle a le dossier d'une chaise et la hauteur d'un tabouret de bar.
 
 ### Chaise de bar d'extérieur en bois
 
@@ -31,7 +31,7 @@ La **résine tressée** ou moulée ne demande qu'un rinçage : notre modèle sty
 
 ## Quelle hauteur de chaise de bar pour une table haute d'extérieur ?
 
-Une table haute d'extérieur mesure souvent 105 à 110 cm, comme un comptoir : il faut alors **75 à 80 cm d'assise**. Notre tabouret rond en acacia de 75 cm sert un plan de 100 à 105 cm ; nos pliants en résine, de 77 à 80 cm, un plan de 105 à 110 cm. Pour une **table de jardin** plus basse, notre modèle style Adirondack s'assoit à 62 cm. Pour s'adosser pendant un long dîner au jardin, préférez une chaise haute à dossier.
+Une table haute d'extérieur mesure souvent 105 à 110 cm, comme un comptoir : il faut alors **75 à 80 cm d'assise**. Notre tabouret rond en acacia de 75 cm sert un plan de 100 à 105 cm ; nos pliants en résine, de 77 à 80 cm, un plan de 105 à 110 cm. Pour une **table de jardin** plus basse, notre modèle style Adirondack s'assoit à 62 cm. Pour s'adosser pendant un long dîner au jardin, préférez une chaise haute à dossier. Faite pour la terrasse et le jardin : la hauteur d'un tabouret de bar, mais le dossier d'une vraie chaise.
 
 ## Peut-on laisser une chaise de bar d'extérieur dehors toute l'année ?
 

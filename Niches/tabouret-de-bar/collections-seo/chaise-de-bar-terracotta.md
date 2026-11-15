@@ -11,7 +11,7 @@ Le terracotta tire son nom de la terre cuite italienne : une teinte d'**argile**
 
 ## Où placer une chaise de bar terracotta ?
 
-Le terracotta trouve sa place dans bien des styles de cuisine, des plus naturels aux plus contemporains. Une chaise haute d'îlot couleur terre cuite y trouve toujours sa place. Une seule teinte forte par pièce suffit : autour d'elle, des matières naturelles et des neutres la laissent respirer.
+Le terracotta trouve sa place dans bien des styles de cuisine, des plus naturels aux plus contemporains. Une chaise haute d'îlot couleur terre cuite y trouve toujours sa place. Une seule teinte forte par pièce suffit : autour d'elle, des matières naturelles et des neutres la laissent respirer. Couleur terre cuite, elle a le dossier d'une chaise et la hauteur d'un tabouret de bar.
 
 ### Une chaise de bar terracotta dans une cuisine méditerranéenne
 
@@ -35,7 +35,7 @@ Les **tons chauds** et neutres d'abord : une cuisine blanche, un plan en bois na
 
 ## Chaise de bar terracotta en velours ou en tissu ?
 
-Le **velours** donne du relief et des reflets ; la chenille offre la même douceur avec un entretien plus simple, à la brosse et à l'éponge humide. Dans les deux cas, c'est une chaise haute à dossier, couleur terre cuite, et non un tabouret. Notre chaise en chenille a une **assise ronde de 40 cm**, rembourrée sur 5 cm, et un dossier arrondi qui tient le dos sans l'enfermer. En velours, le choix se fait entre un modèle à demi-accoudoirs, livré par quatre avec du terracotta, du gris foncé et du beige, et un velours orange capitonné, ponctué de **clous décoratifs** argentés, sur pieds en bois noir.
+Le **velours** donne du relief et des reflets ; la chenille offre la même douceur avec un entretien plus simple, à la brosse et à l'éponge humide. Dans les deux cas, c'est une chaise haute à dossier, couleur terre cuite, et non un tabouret. Notre chaise en chenille a une **assise ronde de 40 cm**, rembourrée sur 5 cm, et un dossier arrondi qui tient le dos sans l'enfermer. En velours, le choix se fait entre un modèle à demi-accoudoirs, livré par quatre avec du terracotta, du gris foncé et du beige, et un velours orange capitonné, ponctué de **clous décoratifs** argentés, sur pieds en bois noir. Couleur terre cuite : la hauteur d'un tabouret de bar, mais le dossier d'une vraie chaise.
 
 Pour la même douceur en d'autres teintes, voyez nos [chaises de bar en velours](/collections/chaise-de-bar-velours). Vous hésitez encore ? Toute la gamme est réunie dans nos [chaises de bar](/collections/chaise-de-bar).
 

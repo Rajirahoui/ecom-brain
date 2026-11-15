@@ -7,7 +7,7 @@ bouton: "Tout savoir sur la chaise de bar de cuisine"
 
 ## La chaise de bar de cuisine, faite pour les repas de tous les jours
 
-Dans une **cuisine ouverte**, l'îlot a pris la place de la table. On y avale le **petit-déjeuner**, les enfants y font leurs devoirs pendant la préparation des repas, et beaucoup de familles le résument ainsi : nous mangeons tous les jours sur notre îlot de cuisine. Une chaise de bar de cuisine se choisit donc pour l'usage d'abord, pour le style ensuite. Avec son dossier, elle remplace la chaise de table devant le plan de travail, là où un tabouret ne suffit plus.
+Dans une **cuisine ouverte**, l'îlot a pris la place de la table. On y avale le **petit-déjeuner**, les enfants y font leurs devoirs pendant la préparation des repas, et beaucoup de familles le résument ainsi : nous mangeons tous les jours sur notre îlot de cuisine. Une chaise de bar de cuisine se choisit donc pour l'usage d'abord, pour le style ensuite. Avec son dossier, elle remplace la chaise de table devant le plan de travail, là où un tabouret ne suffit plus. Posée entre l'évier et les plaques, elle a le dossier d'une chaise et la hauteur d'un tabouret de bar.
 
 ## Quelle chaise de bar de cuisine pour un îlot central ?
 
@@ -15,7 +15,7 @@ Pour un **îlot central** où l'on dîne, prenez un dossier : il soutient le dos
 
 ## Le bon revêtement pour une chaise de bar de cuisine
 
-Près de l'évier et des plaques, la matière compte autant que la hauteur. Sur une chaise haute d'îlot, perchée au-dessus de son repose-pieds, l'assise reçoit toutes les éclaboussures.
+Près de l'évier et des plaques, la matière compte autant que la hauteur. Sur une chaise haute d'îlot, perchée au-dessus de son repose-pieds, l'assise reçoit toutes les éclaboussures. Posée entre l'évier et les plaques : la hauteur d'un tabouret de bar, mais le dossier d'une vraie chaise.
 
 ### Une chaise de bar de cuisine facile à nettoyer
 
@@ -39,7 +39,7 @@ Un **plan snack** est souvent à hauteur du plan de travail, autour de 90 cm, ou
 
 ## Quelle hauteur de chaise de bar de cuisine pour un enfant ?
 
-Un enfant n'atteint pas le repose-pieds d'une chaise réglée pour un adulte : ses jambes pendent et il glisse. Dans la pièce où l'on prépare les repas, une chaise haute à dossier le retient mieux qu'un tabouret. Une chaise réglable se baisse pour lui, puis remonte pour les grands ; vers six ans, il monte souvent seul. Préférez un dossier et une **embase stable**, et restez à côté tant qu'il ne s'assoit pas calmement. Chez le **cuisiniste**, ces chaises sont souvent hors de prix ; nos fiches donnent les mêmes informations, hauteur d'assise et plan conseillé compris.
+Un enfant n'atteint pas le repose-pieds d'une chaise réglée pour un adulte : ses jambes pendent et il glisse. Dans la pièce où l'on prépare les repas, une chaise haute à dossier le retient mieux qu'un tabouret. Une chaise réglable se baisse pour lui, puis remonte pour les grands ; vers six ans, il monte souvent seul. Préférez un dossier et une **embase stable**, et restez à côté tant qu'il ne s'assoit pas calmement. Chez le **cuisiniste**, ces chaises sont souvent hors de prix ; nos fiches donnent les mêmes informations, hauteur d'assise et plan conseillé compris. Posée entre l'évier et les plaques, cette chaise haute garde son dossier là où un tabouret de bar n'en a pas.
 
 Pour une cuisine en bois clair, voyez aussi nos [chaises de bar en rotin](/collections/chaise-de-bar-rotin) ; pour toute la famille, nos [chaises de bar réglables](/collections/chaise-de-bar-reglable). Et pour voir l'ensemble de la gamme, parcourez [toutes nos chaises de bar](/collections/chaise-de-bar).
 

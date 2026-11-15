@@ -31,7 +31,7 @@ Velours matelassé pivotant de 53 à 73 cm, simili gris de 55 à 76 cm, tissu bl
 
 ## Accoudoirs et largeur : la place d'un tabouret de bar avec accoudoirs
 
-Les accoudoirs ajoutent de la **largeur** : 51 cm sur nos modèles pivotants, 54,7 cm sur le tissu bouclé crème. Ce sont ces appuis où l'on pose les coudes qui élargissent le siège. Autour d'un îlot, comptez **65 cm par place** au lieu de 60. Un îlot de 240 cm reçoit ainsi trois fauteuils de bar à l'aise, ou quatre en se serrant.
+Les accoudoirs ajoutent de la **largeur** : 51 cm sur nos modèles pivotants, 54,7 cm sur le tissu bouclé crème. Ce sont ces appuis où l'on pose les coudes qui élargissent le siège. Autour d'un îlot, comptez **65 cm par place** au lieu de 60. Un îlot de 240 cm reçoit ainsi trois fauteuils de bar à l'aise, ou quatre en se serrant. C'est un tabouret haut, pas un fauteuil : il se perche devant l'îlot, les coudes posés sur ses appuis.
 
 ## Se relever d'un tabouret de bar avec accoudoirs
 
@@ -39,7 +39,7 @@ S'asseoir sur un siège haut demande un appui ; s'en relever, encore plus. Sur u
 
 ## Un tabouret de bar avec accoudoirs pour le jardin
 
-Notre modèle en **résine** grise, inspiré du fauteuil Adirondack, porte des **accoudoirs larges** et plats où l'on pose un verre. Perché à hauteur de table haute, c'est un siège de bar d'extérieur aux larges appuis pour les coudes. Son assise inclinée, à 62 cm à l'avant, se met devant une table haute de 85 à 90 cm. Avec ses 18,5 kg, il reste en place même par vent fort.
+Notre modèle en **résine** grise, inspiré du fauteuil Adirondack, porte des **accoudoirs larges** et plats où l'on pose un verre. Perché à hauteur de table haute, c'est un siège de bar d'extérieur aux larges appuis pour les coudes. Son assise inclinée, à 62 cm à l'avant, se met devant une table haute de 85 à 90 cm. Avec ses 18,5 kg, il reste en place même par vent fort. C'est un tabouret haut, pas un fauteuil de jardin : il se perche devant une table haute, les coudes posés sur ses appuis.
 
 Pour un siège plus compact, voyez nos [tabourets de bar sans dossier](/collections/tabouret-de-bar-sans-dossier) ; pour les chaises, nos [chaises de bar avec accoudoirs](/collections/chaise-de-bar-avec-accoudoir).
 
@@ -49,7 +49,7 @@ Pour un siège plus compact, voyez nos [tabourets de bar sans dossier](/collecti
 
 ### Les accoudoirs d'un tabouret de bar avec accoudoirs gênent-ils pour manger ?
 
-Pas s'ils passent sous le plan ou s'arrêtent à sa hauteur : on avance l'assise jusqu'au bord. On garde alors les coudes posés sur les appuis latéraux pendant tout le repas. Mesurez le **dessous du plan** avant de choisir.
+Pas s'ils passent sous le plan ou s'arrêtent à sa hauteur : on avance l'assise jusqu'au bord. C'est un tabouret haut d'îlot, pas un fauteuil de salle à manger. On garde alors les coudes posés sur les appuis latéraux pendant tout le repas. Mesurez le **dessous du plan** avant de choisir.
 
 ### Un tabouret de bar avec accoudoirs convient-il à une personne corpulente ?
 

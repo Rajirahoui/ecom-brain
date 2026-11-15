@@ -7,7 +7,7 @@ bouton: "Tout savoir sur la chaise de bar en rotin"
 
 ## Qu'est-ce qu'une chaise de bar en rotin ?
 
-Le rotin est une liane de palmier, pas un bois. Il pousse surtout dans les forêts d'Indonésie, d'où vient l'essentiel de la production mondiale. Sa tige pleine se courbe à chaud, puis se tresse ou se refend en fines lanières pour le **cannage**. Cette **fibre naturelle** donne à une chaise de bar une grande légèreté visuelle, et une teinte qui fonce doucement avec les années. Elle en fait une chaise haute légère, à dossier, devant l'îlot.
+Le rotin est une liane de palmier, pas un bois. Il pousse surtout dans les forêts d'Indonésie, d'où vient l'essentiel de la production mondiale. Sa tige pleine se courbe à chaud, puis se tresse ou se refend en fines lanières pour le **cannage**. Cette **fibre naturelle** donne à une chaise de bar une grande légèreté visuelle, et une teinte qui fonce doucement avec les années. Elle en fait une chaise haute légère, à dossier, devant l'îlot. En liane de palmier tressée, elle a le dossier d'une chaise et la hauteur d'un tabouret de bar.
 
 Nos chaises la travaillent de plusieurs façons : un dossier en cannage sur cadre de bois teinte noyer, un rotin tressé naturel posé sur une **structure en métal noir**, ou une résine effet rotin pour dehors.
 
@@ -47,7 +47,7 @@ Pour un petit espace, voyez nos [chaises de bar pliantes](/collections/chaise-de
 
 ### Une chaise de bar en rotin grince-t-elle ?
 
-Un peu, parfois, quand la fibre est très sèche. C'est vrai pour une chaise haute d'îlot comme pour un fauteuil. Une fine couche d'huile une fois par an lui rend sa **souplesse** et calme les petits craquements.
+Un peu, parfois, quand la fibre est très sèche. C'est vrai pour une chaise haute d'îlot comme pour un fauteuil. Une fine couche d'huile une fois par an lui rend sa **souplesse** et calme les petits craquements. En liane de palmier tressée : la hauteur d'un tabouret de bar, mais le dossier d'une vraie chaise.
 
 ### Quelle couleur de coussin pour une chaise de bar en rotin ?
 

@@ -7,7 +7,7 @@ bouton: "Tout savoir sur le tabouret de bar beige"
 
 ## Le tabouret de bar beige, la couleur qui relie tout
 
-Le beige est un trait d'union. Sur un tabouret haut d'îlot, cette teinte sable relie le plan au sol. Entre un plan en bois et des façades blanches, entre un sol en pierre et des murs clairs, il fait le lien sans prendre la parole. Sa famille est large : l'**écru** des fibres brutes, le crème plus jaune, le sable plus gris, le **taupe** qui tire vers le brun. Chacune adoucit la cuisine à sa manière.
+Le beige est un trait d'union. Sur un tabouret haut d'îlot, cette teinte sable relie le plan au sol. Entre un plan en bois et des façades blanches, entre un sol en pierre et des murs clairs, il fait le lien sans prendre la parole. Sa famille est large : l'**écru** des fibres brutes, le crème plus jaune, le sable plus gris, le **taupe** qui tire vers le brun. Chacune adoucit la cuisine à sa manière. Un tabouret haut d'îlot couleur sable en est l'illustration la plus simple.
 
 ## Tissu, lin ou fibres : les matières d'un tabouret de bar beige
 
@@ -31,7 +31,7 @@ Le **lin beige** rembourré sur un cadre teinte chêne clair, sous un dossier tr
 
 ## Pied noir ou pied doré sous un tabouret de bar beige ?
 
-Le **pied noir** donne au beige une ligne graphique : c'est le parti pris de nos modèles à dossier coquille, en rotin et en velours. Sous une assise couleur sable ou écru, perchée devant l'îlot, il fait toute la différence. Il ancre la couleur claire et évite l'effet trop sage. Le **pied doré** l'habille autrement, plus chic, plus salon. Le bois, enfin, reste dans la famille des tons naturels.
+Le **pied noir** donne au beige une ligne graphique : c'est le parti pris de nos modèles à dossier coquille, en rotin et en velours. Sous une assise couleur sable ou écru, perchée devant l'îlot, il fait toute la différence. Il ancre la couleur claire et évite l'effet trop sage. Le **pied doré** l'habille autrement, plus chic, plus salon. Le bois, enfin, reste dans la famille des tons naturels. Sur une assise couleur sable ou écru, l'effet est garanti.
 
 ## Beige ou blanc : quel tabouret de bar beige pour une cuisine claire ?
 

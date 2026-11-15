@@ -1,7 +1,7 @@
 ---
 seo_titre: "Tabouret de bar bois et métal | Le Tabouret de Bar"
 seo_description: "Associez deux matières avec un tabouret de bar bois et métal : assise selle sur socle noir, pieds en hêtre et repose-pieds en métal, dossier bois."
-intro: "Le **tabouret de bar bois et métal** prend le meilleur des deux, à hauteur d'îlot : la chaleur du bois là où l'on s'assoit, la solidité du métal là où l'on pose les pieds. Assise selle, **pieds en hêtre**, dossier en bois clair."
+intro: "Le **tabouret de bar bois et métal** prend le meilleur des deux, à hauteur d'îlot : la chaleur du bois là où l'on s'assoit, la solidité de l'acier là où l'on pose les pieds. Assise selle, **pieds en hêtre**, dossier en bois clair."
 bouton: "Tout savoir sur le tabouret de bar bois et métal"
 ---
 

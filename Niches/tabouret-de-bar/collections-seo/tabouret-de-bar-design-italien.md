@@ -1,13 +1,13 @@
 ---
 seo_titre: "Tabouret de bar design italien | Le Tabouret de Bar"
 seo_description: "Retrouvez l'élégance milanaise avec un tabouret de bar inspiré du design italien : cannage, velours tressé sur pied doré, transparent, simili matelassé."
-intro: "Le **tabouret de bar design italien** mise sur les finitions et les lignes fluides des designers milanais, perché devant l'îlot. Nos modèles s'en **inspirent** : cannage, velours tressé sur pied doré, coque transparente, simili matelassé."
+intro: "Le **tabouret de bar design italien** mise sur les finitions et les lignes fluides des designers de Milan et de Turin, perché devant l'îlot. Nos modèles s'en **inspirent** : cannage, velours tressé sur pied doré, coque transparente, simili matelassé."
 bouton: "Tout savoir sur le tabouret de bar design italien"
 ---
 
 ## Le tabouret de bar design italien, une affaire de finitions
 
-Depuis 1961, le Salone del Mobile fait de **Milan** la capitale mondiale du meuble. Un siège haut d'îlot qui s'en réclame doit tenir la comparaison avec les pièces des designers de la péninsule. Le design italien y a gagné sa réputation : des formes simples, mais des finitions irréprochables, un mélange de matières nobles et un sens du détail qui ne se voit qu'à la deuxième lecture. C'est un **luxe discret**, qui préfère la qualité d'une couture à l'effet d'un logo.
+Depuis 1961, le Salone del Mobile fait de **Milan** la capitale mondiale du meuble. Un siège haut d'îlot qui s'en réclame doit tenir la comparaison avec les pièces des designers de la péninsule. Le design italien y a gagné sa réputation : des formes simples, mais des finitions irréprochables, un mélange de matières nobles et un sens du détail qui ne se voit qu'à la deuxième lecture. C'est un **luxe discret**, qui préfère la qualité d'une couture à l'effet d'un logo. C'est une pièce de designer de la péninsule, perchée devant l'îlot.
 
 ## Les icônes derrière le tabouret de bar design italien
 
@@ -39,7 +39,7 @@ L'**acier chromé** porte notre simili rouge matelassé et nos coques transparen
 
 ## Un tabouret de bar design italien pour un esprit hôtel
 
-Le design italien a meublé les bars des grands **hôtels** : comptoir en marbre, laiton, velours, lumière tamisée. Un siège haut à la manière des designers de la péninsule suffit à transformer l'îlot. Un tabouret qui en reprend les codes transforme un îlot en bar d'hôtel, le temps d'un apéritif. Son **élégance** tient à la retenue : peu de couleurs, des matières qui accrochent la lumière.
+Le design italien a meublé les bars des grands **hôtels** : comptoir en marbre, laiton, velours, lumière tamisée. Un siège haut à la manière des designers de la péninsule suffit à transformer l'îlot. Un tabouret qui en reprend les codes transforme un îlot en bar d'hôtel, le temps d'un apéritif. Son **élégance** tient à la retenue : peu de couleurs, des matières qui accrochent la lumière. Les designers de la péninsule en ont fait leur signature, de Milan à Turin.
 
 ## Inspiration ou édition : lire la fiche d'un tabouret de bar design italien
 

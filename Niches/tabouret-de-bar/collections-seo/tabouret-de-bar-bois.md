@@ -31,7 +31,7 @@ Le bambou, plus dur que bien des bois, donne un tabouret léger sur **pieds en X
 
 ## Un tabouret de bar en bois pour le café, un autre pour le dîner
 
-Pour un café pris debout ou un apéro rapide, un tabouret rond sans dossier suffit, et il se glisse sous le plan. En acacia ou en hêtre, il garde la chaleur d'une essence naturelle. Pour travailler à l'îlot, l'**assise selle** en bois teinte noyer épouse les cuisses et se règle de 60 à 81 cm par vérin à gaz. Pour les repas qui s'étirent, prenez un **tabouret à dossier** : galette en simili blanc sur bois clair, cannage sur bois teinte noyer, tressage et lin à 67 cm, ou tissu bouclé crème aux accoudoirs dorés.
+Pour un café pris debout ou un apéro rapide, un tabouret rond sans dossier suffit, et il se glisse sous le plan. En acacia ou en hêtre, il garde la chaleur d'une essence naturelle. Pour travailler à l'îlot, l'**assise selle** en bois teinte noyer épouse les cuisses et se règle de 60 à 81 cm par vérin à gaz. Pour les repas qui s'étirent, prenez un **tabouret à dossier** : galette en simili blanc sur bois clair, cannage sur bois teinte noyer, tressage et lin à 67 cm, ou tissu bouclé crème aux accoudoirs dorés. En acacia, en hêtre ou en noyer, l'essence fait le style.
 
 ## Comment protéger un tabouret de bar en bois des taches ?
 
@@ -49,7 +49,7 @@ Pour le métal noir et les soudures, voyez nos [tabourets de bar industriels](/c
 
 ### Un tabouret de bar en bois peut-il vivre dehors ?
 
-Notre acacia rond est prévu pour l'intérieur et l'extérieur. Un tabouret haut d'îlot en essence naturelle demande ce petit soin. Rentrez-le l'hiver et passez une **huile pour bois d'extérieur** au printemps : il gardera sa teinte au lieu de griser.
+Notre acacia rond est prévu pour l'intérieur et l'extérieur. Un tabouret haut d'îlot en essence naturelle demande ce petit soin. Rentrez-le l'hiver et passez une **huile pour bois d'extérieur** au printemps : il gardera sa teinte au lieu de griser. Un tabouret haut d'îlot en essence naturelle mérite ce soin.
 
 ### Faut-il huiler un tabouret de bar en bois neuf ?
 

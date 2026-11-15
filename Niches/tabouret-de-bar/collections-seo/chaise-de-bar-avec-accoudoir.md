@@ -1,13 +1,13 @@
 ---
 seo_titre: "Chaise de bar avec accoudoirs | Le Tabouret de Bar"
 seo_description: "Posez les bras au repas : chaise de bar avec accoudoirs, en velours ou simili cuir, fixe, réglable ou pivotante, et même en résine pour la terrasse."
-intro: "La **chaise de bar avec accoudoirs** est un petit **fauteuil de bar** : plus enveloppante qu'un tabouret, on y pose les bras et le dos, à hauteur d'îlot. En velours, tissu, simili cuir ou résine, fixe ou pivotante."
+intro: "La **chaise de bar avec accoudoirs** est un petit **fauteuil de bar** : plus enveloppante qu'un tabouret, on y pose les bras et le dos, à hauteur d'îlot. Des appuis pour poser les coudes, en velours, tissu, simili ou résine."
 bouton: "Tout savoir sur la chaise de bar avec accoudoirs"
 ---
 
 ## Chaise de bar avec ou sans accoudoirs ?
 
-Les accoudoirs changent la façon de s'asseoir. Perchée à hauteur d'îlot, sur son repose-pieds, la différence se sent encore plus. Ils offrent un **maintien des bras** pendant le repas, une **assise enveloppante** pour les soirées cocooning, et un appui précieux pour **s'asseoir et se relever** d'un siège haut. Les **seniors** et les enfants y gagnent en sécurité, et c'est souvent ce que cherchent les parents : stable et avec accoudoirs. Sans accoudoirs, la chaise prend moins de largeur et se glisse plus près de sa voisine.
+Les accoudoirs changent la façon de s'asseoir. Perchée à hauteur d'îlot, sur son repose-pieds, la différence se sent encore plus. Ils offrent un **maintien des bras** pendant le repas, une **assise enveloppante** pour les soirées cocooning, et un appui précieux pour **s'asseoir et se relever** d'un siège haut. Les **seniors** et les enfants y gagnent en sécurité, et c'est souvent ce que cherchent les parents : stable et avec accoudoirs. Sans accoudoirs, la chaise prend moins de largeur et se glisse plus près de sa voisine. Avec ses appuis pour les bras, elle a le dossier d'une chaise et la hauteur d'un tabouret de bar.
 
 ## Accoudoirs intégrés ou rapportés : comment choisir sa chaise de bar avec accoudoirs ?
 
@@ -35,7 +35,7 @@ Tout dépend de leur hauteur. C'est la question à se poser avant d'acheter un s
 
 ## Quelle hauteur d'assise de chaise de bar avec accoudoirs pour une personne âgée ?
 
-Plus basse qu'on ne le pense. Les appuis où l'on pose les avant-bras aident à se relever, ce qu'aucun tabouret ne permet, et le dossier fait le reste. Une assise de 60 à 65 cm, devant un plan de 85 à 95 cm, évite de grimper ; les pieds trouvent le **repose-pieds** sans le chercher. S'installer sur un siège haut n'est pas évident à tout âge, et les accoudoirs donnent la prise qui manque. Notre chaise en velours noir s'assoit à 60 cm ; les modèles réglables les plus bas descendent à 53 ou 55 cm, puis remontent pour le reste de la famille sans rien perdre de leur **confort de repas**.
+Plus basse qu'on ne le pense. Les appuis où l'on pose les avant-bras aident à se relever, ce qu'aucun tabouret ne permet, et le dossier fait le reste. Une assise de 60 à 65 cm, devant un plan de 85 à 95 cm, évite de grimper ; les pieds trouvent le **repose-pieds** sans le chercher. S'installer sur un siège haut n'est pas évident à tout âge, et les accoudoirs donnent la prise qui manque. Notre chaise en velours noir s'assoit à 60 cm ; les modèles réglables les plus bas descendent à 53 ou 55 cm, puis remontent pour le reste de la famille sans rien perdre de leur **confort de repas**. Avec ses appuis pour les bras : la hauteur d'un tabouret de bar, mais le dossier d'une vraie chaise.
 
 Pour un dossier tressé, voyez nos [chaises de bar en osier](/collections/chaise-de-bar-en-osier) ; pour l'assise qui tourne, nos [chaises de bar pivotantes](/collections/chaise-de-bar-pivotante). Vous hésitez encore ? Toute la gamme est réunie dans nos [chaises de bar](/collections/chaise-de-bar).
 
@@ -45,7 +45,7 @@ Pour un dossier tressé, voyez nos [chaises de bar en osier](/collections/chaise
 
 ### Une chaise de bar avec accoudoirs est-elle plus confortable ?
 
-Pour un repas long, nettement : on pose les avant-bras et les **épaules se relâchent**. C'est le confort d'un petit fauteuil, bien au-delà de celui d'un tabouret. Pour un café rapide, la différence se sent peu.
+Pour un repas long, nettement : on pose les avant-bras et les **épaules se relâchent**. C'est le confort d'un petit fauteuil, bien au-delà de celui d'un tabouret. Pour un café rapide, la différence se sent peu. Avec ses appuis pour les bras, cette chaise haute garde son dossier là où un tabouret de bar n'en a pas.
 
 ### Une chaise de bar avec accoudoirs prend-elle plus de place ?
 

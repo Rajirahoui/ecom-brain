@@ -15,7 +15,7 @@ Le **cuir pleine fleur** de vachette est le plus beau : il respire, se patine et
 
 ## Quel style de tabouret de bar en cuir pour votre îlot ?
 
-Entre l'esprit vintage et l'allure chic, le simili se prête à toutes les finitions. Gainé de peau ou de simili, un tabouret haut d'îlot change d'allure selon la finition.
+Entre l'esprit vintage et l'allure chic, le simili se prête à toutes les finitions. Gainé de peau ou de simili, un tabouret haut d'îlot change d'allure selon la finition. Sous la main, on croirait une vieille peau de club anglais.
 
 ### Le tabouret de bar en cuir vintage
 
@@ -35,11 +35,11 @@ Le noir sur **pieds dorés** fuselés, le bordeaux sur pied doré à socle rond 
 
 ## Un tabouret de bar en cuir réglable pour toute la famille
 
-Un **vérin à gaz** sous l'assise règle la hauteur d'un geste : la même place sert un adulte grand et un enfant. Gainé de simili façon peau, il s'essuie aussi d'un geste. Notre anthracite au dossier ajouré va de 61,5 à 83,5 cm, notre gris à accoudoirs de 55 à 76 cm. Leur pied central repose sur un **socle rond**, stable et facile à contourner pour passer la serpillière.
+Un **vérin à gaz** sous l'assise règle la hauteur d'un geste : la même place sert un adulte grand et un enfant. Gainé de simili façon peau, il s'essuie aussi d'un geste. Notre anthracite au dossier ajouré va de 61,5 à 83,5 cm, notre gris à accoudoirs de 55 à 76 cm. Leur pied central repose sur un **socle rond**, stable et facile à contourner pour passer la serpillière. Gainé de simili façon peau, il garde l'allure d'un siège de club.
 
 ## Où ranger un tabouret de bar en cuir pliant ?
 
-Derrière une porte, dans un placard ou contre un mur. C'est la question pour un tabouret haut gainé de simili façon peau, qui se replie. Notre modèle **pliant** en simili bleu, sur tubes de métal blanc, ne mesure plus que **3,5 cm d'épaisseur** une fois replié. Vendu par quatre, il dépanne les soirs où la tablée s'agrandit, puis disparaît.
+Derrière une porte, dans un placard ou contre un mur. C'est la question pour un tabouret haut gainé de simili façon peau, qui se replie. Notre modèle **pliant** en simili bleu, sur tubes de métal blanc, ne mesure plus que **3,5 cm d'épaisseur** une fois replié. Vendu par quatre, il dépanne les soirs où la tablée s'agrandit, puis disparaît. Gainé de simili façon peau, il se replie pourtant à plat.
 
 Pour le métal en vedette, voyez nos [tabourets de bar en métal](/collections/tabouret-de-bar-metal) ; pour les chaises, nos [chaises de bar en cuir](/collections/chaise-de-bar-cuir).
 

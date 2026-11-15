@@ -1,7 +1,7 @@
 ---
 seo_titre: "Chaise de bar réglable en hauteur | Le Tabouret de Bar"
 seo_description: "Réglez la hauteur d'un geste : chaise de bar à vérin à gaz, assise de 53 à 85 cm selon le modèle, avec dossier pour les repas en famille."
-intro: "La **chaise de bar réglable** monte et descend d'une vingtaine de centimètres sous une simple manette, et garde le dossier qui manque à un tabouret. Autour d'un même îlot, chacun trouve **sa place et sa hauteur**, du plus petit au plus grand."
+intro: "La **chaise de bar réglable** monte et descend d'une vingtaine de centimètres sous une simple manette, et garde, à hauteur de bar, le dossier d'une vraie chaise. Autour d'un même îlot, chacun trouve **sa place et sa hauteur**, du plus petit au plus grand."
 bouton: "Tout savoir sur la chaise de bar réglable"
 ---
 

@@ -1,7 +1,7 @@
 ---
 seo_titre: "Tabouret de bar avec dossier, confort | Le Tabouret de Bar"
 seo_description: "Mangez à l'aise avec un tabouret de bar avec dossier : bas ou haut, enveloppant, canné ou ajouré, fixe ou réglable, de 53 à 85 cm d'assise."
-intro: "Le **tabouret de bar avec dossier** change un siège de passage en vraie place de repas : on s'y adosse, le dos calé, et on reste. Dossier bas ou haut, **enveloppant**, canné ou ajouré, fixe ou réglable."
+intro: "Le **tabouret de bar avec dossier** change un siège haut de comptoir en vraie place de repas : on s'y adosse, le dos calé, et on reste. Dossier bas ou haut, **enveloppant**, canné ou ajouré, fixe ou réglable."
 bouton: "Tout savoir sur le tabouret de bar avec dossier"
 ---
 
@@ -31,7 +31,7 @@ Le **dossier haut** soutient jusqu'aux omoplates : 37 cm sur notre velours bleu,
 
 ## Le tabouret de bar avec dossier enveloppant
 
-Le dossier se courbe et prend les flancs : c'est l'**assise enveloppante** du velours bordeaux capitonné, du bleu canard surpiqué ou du tissu gris à accoudoirs. Sur un siège haut d'îlot, perché au-dessus de son repose-pieds, cet appui enveloppe le dos et les flancs. La **coque** moulée en est la version d'une seule pièce : coque blanche ou noire sur hêtre, rotin tressé en chevrons, plastique transparent.
+Le dossier se courbe et prend les flancs : c'est l'**assise enveloppante** du velours bordeaux capitonné, du bleu canard surpiqué ou du tissu gris à accoudoirs. Sur un siège haut d'îlot, perché au-dessus de son repose-pieds, cet appui enveloppe le dos et les flancs. La **coque** moulée en est la version d'une seule pièce : coque blanche ou noire sur hêtre, rotin tressé en chevrons, plastique transparent. C'est un tabouret haut, pas une chaise : un siège de comptoir auquel on a ajouté un appui pour le dos.
 
 ## Un tabouret de bar avec dossier passe-t-il sous le plan ?
 

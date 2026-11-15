@@ -1,17 +1,17 @@
 ---
 seo_titre: "Chaise de bar cuir et simili cuir | Le Tabouret de Bar"
 seo_description: "Comparez avant d'acheter : chaise de bar en simili cuir cognac, blanc, gris, anthracite ou rouge, matière écrite en clair sur chaque fiche."
-intro: "La **chaise de bar en cuir** séduit par sa tenue et son toucher, avec le dossier qui manque à un tabouret. Nos modèles sont en **simili cuir**, et nous l'écrivons : cognac capitonné, blanc sur bois, gris, rouge matelassé ou noir."
+intro: "La **chaise de bar en cuir** a la hauteur d'un tabouret de bar, le dossier d'une chaise et le toucher d'une peau. Nos modèles sont en **simili cuir**, et nous l'écrivons : cognac capitonné, blanc sur bois, gris, rouge matelassé ou noir."
 bouton: "Tout savoir sur la chaise de bar en cuir"
 ---
 
 ## Chaise de bar en cuir ou en simili cuir : quelle différence ?
 
-Le **cuir pleine fleur** garde la surface de la peau, avec ses pores : c'est le plus durable, celui qui se patine. La **croûte de cuir** vient de la couche inférieure, refendue puis enduite ; beaucoup d'acheteurs découvrent, déçus, qu'elle se comporte comme un simili. Le simili cuir, enfin, est un tissu enduit de **polyuréthane (PU)** : il ne se patine pas, mais il se nettoie d'un geste et ne craint pas les taches de cuisine. Trop de fiches se disent tout cuir ; sur les nôtres, la matière est écrite telle qu'elle est.
+Le **cuir pleine fleur** garde la surface de la peau, avec ses pores : c'est le plus durable, celui qui se patine. La **croûte de cuir** vient de la couche inférieure, refendue puis enduite ; beaucoup d'acheteurs découvrent, déçus, qu'elle se comporte comme un simili. Le simili cuir, enfin, est un tissu enduit de **polyuréthane (PU)** : il ne se patine pas, mais il se nettoie d'un geste et ne craint pas les taches de cuisine. Trop de fiches se disent tout cuir ; sur les nôtres, la matière est écrite telle qu'elle est. Gainée de simili façon peau, elle a le dossier d'une chaise et la hauteur d'un tabouret de bar.
 
 ## Capitonnée, matelassée ou lisse : les finitions d'une chaise de bar en cuir
 
-La finition fait le style, sage, rétro ou franchement habillé. Sur une chaise haute, elle habille surtout le dossier, la grande surface qu'un tabouret n'a pas. Elle compte aussi pour l'entretien : une couture creuse retient la poussière, une surface lisse s'essuie d'un geste.
+La finition fait le style, sage, rétro ou franchement habillé. Sur une chaise haute, elle habille surtout le dossier, la grande surface qu'un tabouret n'a pas. Elle compte aussi pour l'entretien : une couture creuse retient la poussière, une surface lisse s'essuie d'un geste. Gainée de simili façon peau : la hauteur d'un tabouret de bar, mais le dossier d'une vraie chaise.
 
 ### Chaise de bar en cuir capitonnée ou matelassée
 
@@ -45,7 +45,7 @@ Pour une couleur plus chaude, voyez nos [chaises de bar terracotta](/collections
 
 ### Une chaise de bar en simili cuir colle-t-elle en été ?
 
-Un peu, sur la peau nue et par forte chaleur : le simili ne respire pas comme un tissu. Un plaid ou une **galette en lin** règlent le problème.
+Un peu, sur la peau nue et par forte chaleur : le simili ne respire pas comme un tissu. Un plaid ou une **galette en lin** règlent le problème. Gainée de simili façon peau, cette chaise haute garde son dossier là où un tabouret de bar n'en a pas.
 
 ### Une chaise de bar en cuir craint-elle les griffes de chat ?
 

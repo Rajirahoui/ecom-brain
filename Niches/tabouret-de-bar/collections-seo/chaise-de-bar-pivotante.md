@@ -1,7 +1,7 @@
 ---
 seo_titre: "Chaise de bar pivotante à 360° | Le Tabouret de Bar"
 seo_description: "Tournez-vous sans reculer : chaise de bar pivotante à 360°, en velours, réglable de 53 à 82 cm selon le modèle, avec accoudoirs ou coque matelassée."
-intro: "La **chaise de bar pivotante** tourne sur elle-même, à hauteur d'îlot : on se lève sans la reculer, on suit la **conversation** sans se tordre. En velours, réglable en hauteur, avec ou sans accoudoirs."
+intro: "La **chaise de bar pivotante** tourne sur elle-même, à hauteur d'îlot : on se lève sans la reculer, on suit la **conversation** sans se tordre. Le dossier d'une chaise, la hauteur d'un tabouret de bar, en velours."
 bouton: "Tout savoir sur la chaise de bar pivotante"
 ---
 
@@ -11,7 +11,7 @@ Contre un îlot, une chaise fixe se recule pour sortir, et ses pieds raclent le 
 
 ## Ce qui distingue une bonne chaise de bar pivotante
 
-Toutes les chaises pivotantes ne se valent pas. Et ici, le dossier tourne avec l'assise, ce qu'aucun tabouret n'offre. Deux points se vérifient fiche en main, avant de penser à la couleur.
+Toutes les chaises pivotantes ne se valent pas. Et ici, le dossier tourne avec l'assise, ce qu'aucun tabouret n'offre. Deux points se vérifient fiche en main, avant de penser à la couleur. Tournant sur elle-même à 360°, elle a le dossier d'une chaise et la hauteur d'un tabouret de bar.
 
 ### La rotation d'une chaise de bar pivotante
 
@@ -31,11 +31,11 @@ Nos modèles pivotants sont aussi réglables : de 53 à 73 cm pour un plan de 80
 
 ## Comment bloquer une chaise de bar pivotante ?
 
-La plupart ne se bloquent pas : la rotation est libre par conception. Sur une chaise haute d'îlot, perchée au-dessus du sol, c'est rarement un problème. Certaines ont un **retour automatique**, qui ramène l'assise face au plan ; sur les autres, elle reste où on l'a laissée. Si une chaise tourne trop facilement pour un jeune enfant, un modèle à **quatre pieds**, qui ne pivote pas, reste plus sûr.
+La plupart ne se bloquent pas : la rotation est libre par conception. Sur une chaise haute d'îlot, perchée au-dessus du sol, c'est rarement un problème. Certaines ont un **retour automatique**, qui ramène l'assise face au plan ; sur les autres, elle reste où on l'a laissée. Si une chaise tourne trop facilement pour un jeune enfant, un modèle à **quatre pieds**, qui ne pivote pas, reste plus sûr. Tournant sur elle-même à 360° : la hauteur d'un tabouret de bar, mais le dossier d'une vraie chaise.
 
 ## Une chaise de bar pivotante abîme-t-elle le sol ?
 
-Pas si son pied est protégé. Une chaise haute d'îlot pèse sur un seul pied central, au lieu des cinq roulettes d'un siège de bureau. Une **embase ronde** large repose à plat et répartit le poids ; un patin en feutre ou un anneau antidérapant dessous évite les rayures. Le défaut à surveiller est ailleurs : un bruit strident quand on tourne, signe d'une platine sèche. Une goutte de graisse sur le roulement la rend **silencieuse**.
+Pas si son pied est protégé. Une chaise haute d'îlot pèse sur un seul pied central, au lieu des cinq roulettes d'un siège de bureau. Une **embase ronde** large repose à plat et répartit le poids ; un patin en feutre ou un anneau antidérapant dessous évite les rayures. Le défaut à surveiller est ailleurs : un bruit strident quand on tourne, signe d'une platine sèche. Une goutte de graisse sur le roulement la rend **silencieuse**. Tournant sur elle-même à 360°, cette chaise haute garde son dossier là où un tabouret de bar n'en a pas.
 
 Pour une teinte plus douce, voyez nos [chaises de bar beiges](/collections/chaise-de-bar-beige) ; pour poser les bras, nos [chaises de bar avec accoudoirs](/collections/chaise-de-bar-avec-accoudoir). Vous hésitez encore ? Toute la gamme est réunie dans nos [chaises de bar](/collections/chaise-de-bar).
 

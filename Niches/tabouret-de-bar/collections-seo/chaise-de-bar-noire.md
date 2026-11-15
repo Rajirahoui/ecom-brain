@@ -1,13 +1,13 @@
 ---
 seo_titre: "Chaise de bar noire, métal ou velours | Le Tabouret de Bar"
 seo_description: "Optez pour une chaise de bar noire : métal empilable, velours matelassé ou simili cuir réglable. Le noir qui tient avec une cuisine blanche ou bois."
-intro: "La **chaise de bar noire**, couleur d'encre ou de charbon, va avec tout, et c'est sa force. Métal, velours matelassé, simili cuir ou transparent sur pieds noirs : de quoi créer un **contraste** net sur un îlot clair."
+intro: "La **chaise de bar noire**, couleur d'encre ou de charbon, a le dossier d'une chaise et la hauteur d'un tabouret de bar. Métal, velours matelassé, simili cuir ou transparent sur pieds noirs : de quoi créer un **contraste** net sur un îlot clair."
 bouton: "Tout savoir sur la chaise de bar noire"
 ---
 
 ## Pourquoi choisir une chaise de bar noire en métal ?
 
-Le métal noir est l'héritier des ateliers. En 1934, Xavier Pauchard dessine à Autun la chaise A de Tolix, en tôle d'acier ; elle passe des cafés aux cuisines du monde entier. Une chaise de bar noire en métal en garde l'**esprit loft** : une structure tubulaire ou des barreaux soudés, une finition en **acier thermolaqué** qui résiste aux chocs du quotidien. Notre modèle empilable de 76 cm, vendu par quatre, en est la version la plus directe. Couleur charbon, haute et à dossier, elle tient tête à un îlot de cuisine blanc.
+Le métal noir est l'héritier des ateliers. En 1934, Xavier Pauchard dessine à Autun la chaise A de Tolix, en tôle d'acier ; elle passe des cafés aux cuisines du monde entier. Une chaise de bar noire en métal en garde l'**esprit loft** : une structure tubulaire ou des barreaux soudés, une finition en **acier thermolaqué** qui résiste aux chocs du quotidien. Notre modèle empilable de 76 cm, vendu par quatre, en est la version la plus directe. Couleur charbon, haute et à dossier, elle tient tête à un îlot de cuisine blanc. Couleur d'encre ou de charbon, elle a le dossier d'une chaise et la hauteur d'un tabouret de bar.
 
 ## Les matières d'une chaise de bar noire
 
@@ -31,15 +31,15 @@ Plus douce, elle prend des reflets : le **velours matelassé** en losanges donne
 
 ## Quelle cuisine avec des chaises de bar noires ?
 
-Une **cuisine blanche** d'abord : le contraste dessine l'îlot. Des chaises hautes couleur charbon, à dossier, font l'effet d'un trait d'encre autour du plan. Le bois clair ensuite, chêne ou hêtre, que le noir souligne sans l'alourdir. Une touche de **laiton** sur la suspension donne une élégance sobre. Dans une cuisine contemporaine toute noire, le velours casse la dureté du métal.
+Une **cuisine blanche** d'abord : le contraste dessine l'îlot. Des chaises hautes couleur charbon, à dossier, font l'effet d'un trait d'encre autour du plan. Le bois clair ensuite, chêne ou hêtre, que le noir souligne sans l'alourdir. Une touche de **laiton** sur la suspension donne une élégance sobre. Dans une cuisine contemporaine toute noire, le velours casse la dureté du métal. Couleur d'encre ou de charbon : la hauteur d'un tabouret de bar, mais le dossier d'une vraie chaise.
 
 ## Une chaise de bar noire mate marque-t-elle les traces ?
 
-Un peu. Sur une chaise haute d'îlot couleur charbon, c'est le dossier, qu'on saisit pour s'asseoir, qui marque le premier. Le **noir mat** garde les **traces de doigts** et la poussière plus qu'un noir brillant, surtout sur le métal. Un chiffon microfibre à peine humide suffit ; les produits abrasifs, eux, lustrent la surface par endroits. Le velours noir se brosse dans le sens du poil, le simili anthracite s'essuie d'un coup d'éponge.
+Un peu. Sur une chaise haute d'îlot couleur charbon, c'est le dossier, qu'on saisit pour s'asseoir, qui marque le premier. Le **noir mat** garde les **traces de doigts** et la poussière plus qu'un noir brillant, surtout sur le métal. Un chiffon microfibre à peine humide suffit ; les produits abrasifs, eux, lustrent la surface par endroits. Le velours noir se brosse dans le sens du poil, le simili anthracite s'essuie d'un coup d'éponge. Couleur d'encre ou de charbon, cette chaise haute garde son dossier là où un tabouret de bar n'en a pas.
 
 ## Une chaise de bar noire pour quel style de cuisine ?
 
-Le **style industriel** avec du métal brut et de la brique, le scandinave avec du bois clair, l'Art déco avec du laiton et du velours : le noir s'adapte à presque tout, à condition de rester le **fil conducteur** de la pièce. Haute, à dossier, couleur d'encre : c'est la chaise d'îlot qui passe partout. Pour l'assise des longs dîners, voyez nos [chaises de bar confortables](/collections/chaise-de-bar-confortable). Pour élargir le choix, passez par l'ensemble de nos [chaises de bar](/collections/chaise-de-bar).
+Le **style industriel** avec du métal brut et de la brique, le scandinave avec du bois clair, l'Art déco avec du laiton et du velours : le noir s'adapte à presque tout, à condition de rester le **fil conducteur** de la pièce. Haute, à dossier, couleur d'encre : c'est la chaise d'îlot qui passe partout. Pour l'assise des longs dîners, voyez nos [chaises de bar confortables](/collections/chaise-de-bar-confortable). Pour élargir le choix, passez par l'ensemble de nos [chaises de bar](/collections/chaise-de-bar). Couleur d'encre ou de charbon, elle se perche à hauteur de bar comme un tabouret, le dossier en plus.
 
 <!-- faq -->
 

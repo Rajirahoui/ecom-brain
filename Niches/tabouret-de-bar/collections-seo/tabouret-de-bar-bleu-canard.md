@@ -1,7 +1,7 @@
 ---
 seo_titre: "Tabouret de bar bleu canard | Le Tabouret de Bar"
 seo_description: "Choisissez un tabouret de bar bleu canard : velours surpiqué sur pied noir ou tissu capitonné à accoudoirs, réglables de 58 à 83 cm d'assise."
-intro: "Le **tabouret de bar bleu canard** a la couleur du cou du colvert, entre le vert et le pétrole, une teinte profonde qui change avec la lumière. En velours surpiqué ou en **tissu capitonné** à accoudoirs, réglable de 58 à 83 cm."
+intro: "Le **tabouret de bar bleu canard** a la couleur du cou du colvert, entre le vert et le pétrole, une teinte profonde qui change avec la lumière. Perché devant l'îlot, en velours surpiqué ou en **tissu capitonné**, de 58 à 83 cm."
 bouton: "Tout savoir sur le tabouret de bar bleu canard"
 ---
 
