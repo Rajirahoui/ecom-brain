@@ -61,9 +61,11 @@ HABILLEE = (" (3) the black-and-white picture of a woman under the board and eve
             "fully dressed in a long, loose, modest dress with long sleeves, coloured in blue where it is coloured, exactly like the "
             "dressed woman of the reference image; no nudity at all.")
 
-MAINS = ("(2) every hand keeps exactly its movements and what it holds; hands have short natural nails with NO nail polish, no "
-         "rings, no bracelet, no watch; there are exactly as many hands as in the original, in the same places: no extra hand, no "
-         "head or face ever enters the frame.")
+# 15/11 nuit : test P19, ongles orange et bague restés (consigne trop faible) -> mains d'HOMME dites noir sur blanc.
+MAINS = ("(2) every hand becomes a MAN's hand (our man): slightly larger, fair skin, short bare natural nails: remove every trace of "
+         "nail polish (no orange, red or pink nails at all), no ring, no bracelet, no watch; a sleeve, where visible, is plain "
+         "royal blue; every hand keeps exactly its movements and what it holds; there are exactly as many hands as in the original, "
+         "in the same places: no extra hand, no head or face ever enters the frame.")
 MORCEAUX = {   # nom : (première image, dernière image, consigne, image de référence) — pas d'image de main (leçon B003 S04)
     'P01-P10': (0, 276, DEBUT + MAINS + FIN, None),
     'P12': (373, 508, DEBUT + MAINS + FIN, None),
