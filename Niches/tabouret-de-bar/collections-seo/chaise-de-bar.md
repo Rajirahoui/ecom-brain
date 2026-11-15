@@ -1,7 +1,7 @@
 ---
 seo_titre: "Chaise de bar haute à dossier | Le Tabouret de Bar"
 seo_description: "Choisissez une chaise de bar à dossier pour manger à l'îlot : assise de 53 à 85 cm, avec ou sans accoudoirs, hauteur écrite sur chaque fiche."
-intro: "La **chaise de bar** est le siège des îlots où l'on mange midi et soir : un dossier pour le dos, un repose-pieds pour les jambes. Sur chaque fiche, la **hauteur d'assise** est donnée au centimètre, séparée de la hauteur totale."
+intro: "La **chaise de bar** garde le dossier d'une chaise de repas, à hauteur d'îlot : plus confortable qu'un tabouret pour manger midi et soir. Sur chaque fiche, la **hauteur d'assise** est donnée au centimètre, séparée de la hauteur totale."
 bouton: "Tout savoir sur la chaise de bar"
 ---
 
@@ -13,7 +13,7 @@ Une bonne chaise de **repas quotidien** se reconnaît à trois mesures. Une **as
 
 ## Quelle hauteur de chaise de bar pour un bar de 110 cm ?
 
-Mesurez le dessus du plan, puis retirez 25 à 30 cm. Pour un bar de 110 cm, il vous faut donc **80 à 85 cm d'assise**, plus haut que la plupart des chaises vendues en magasin, pensées pour un îlot de 90 cm. Prenez un modèle **réglable jusqu'à 85 cm**, ou un modèle fixe de 80 cm.
+Mesurez le dessus du plan, puis retirez 25 à 30 cm. Pour un bar de 110 cm, il vous faut donc **80 à 85 cm d'assise**, plus haut que la plupart des chaises vendues en magasin, pensées pour un îlot de 90 cm. Un tabouret sans dossier se trouve sans peine à cette hauteur ; avec un dossier, le choix se resserre. Prenez un modèle **réglable jusqu'à 85 cm**, ou un modèle fixe de 80 cm.
 
 Méfiez-vous des fiches qui annoncent « 82/104 cm » sans dire laquelle des deux mesures est l'assise. Sur les nôtres, la hauteur d'assise et la hauteur totale sont toujours écrites séparément, avec le plan conseillé.
 
@@ -63,7 +63,7 @@ Sur parquet comme sur carrelage. Le feutre évite les rayures et le bruit quand 
 
 ### Quelle chaise de bar pour un petit espace ?
 
-Une chaise sans accoudoirs, au dossier fin ou **ajouré**, qui se glisse en partie sous le plan. Le transparent allège encore la pièce.
+Une chaise sans accoudoirs, au dossier fin ou **ajouré**, qui se glisse en partie sous le plan. Le transparent allège encore la pièce. Et si la place manque vraiment, un tabouret sans dossier se glisse tout entier sous le plan.
 
 ### Comment entretenir une chaise de bar au quotidien ?
 
