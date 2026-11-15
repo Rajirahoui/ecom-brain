@@ -91,3 +91,16 @@ def test_seul_dans_sa_collection_un_seul_lien_et_phrase_retiree():
     assert d.rendre(html, None, None) == '<p>Voyez nos <a href="/collections/c">x</a>.</p>'
     ok1 = OK.replace(' et le <a href="/products/tabouret-de-bar-selle">tabouret de bar à selle</a>', "")
     assert d.controler(ok1, **dict(CTX, suivant=None)) == []
+
+
+def test_fiche_hors_ligne_pointe_le_premier_en_ligne_de_sa_collection():
+    """Brouillon ou pas encore créée : elle referme la boucle sur le 1er produit affiché ; aucun produit en ligne ne la lie."""
+    ordres = {"col-a": ["p3", "p1"], "col-b": []}
+    mere = {"p1": "col-a", "p3": "col-a", "brouillon": "col-a", "seule": "col-b"}
+    assert d.suivants_par_collection(ordres, mere) == {"p3": "p1", "p1": "p3", "brouillon": "p3", "seule": None}
+
+
+def test_produit_affiche_dans_une_collection_qui_n_est_pas_la_sienne_ignore():
+    ordres = {"col-a": ["p1", "intrus", "p2"]}
+    mere = {"p1": "col-a", "p2": "col-a", "intrus": "col-b"}
+    assert d.suivants_par_collection(ordres, mere) == {"p1": "p2", "p2": "p1", "intrus": None}
