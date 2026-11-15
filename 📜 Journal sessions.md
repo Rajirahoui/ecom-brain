@@ -8,6 +8,33 @@ updated: 2026-11-15
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-15] — Tabouret de bar : le « jeu des devinettes » sur l'accueil et les 58 collections (matin, PC Windows)
+
+- **Méthode de Raji** (cerveau 01, § 9 bis) :
+  - On cache le mot-clé principal de la page sous toutes ses coupures, ainsi que les images.
+  - ChatGPT, sans compte et dans une conversation neuve par texte, doit deviner de quoi parle chaque texte.
+  - S'il ne devine pas, on réécrit jusqu'à ce qu'il devine.
+  - Ses décisions :
+    - le devineur, c'est ChatGPT ;
+    - « velours » est caché aussi sur sa page ;
+    - sur les pages chaise, ChatGPT doit dire « chaise », « tabouret » ne suffit pas ;
+    - les mots propres à la page (beige, 65 cm…) doivent être retrouvés.
+- **Outils** :
+  - `_Scripts/tb_devinettes.py` : masquage (accords, métaux, « sans » seulement devant « dossier »), découpage des collections en blocs, verdict. Le verdict exige la base, la hauteur de bar et les mots propres ; quelques vrais synonymes sont acceptés (jardin pour extérieur, pliable, nordique…). 10 tests.
+  - `_Scripts/chatgpt_devinette.mjs` : Chrome dédié, port 9280, distinct des Chrome des autres sessions ; reprise possible.
+- **Accueil, fait et en ligne** :
+  - 15 textes, 6 devinés au départ. 10 ont été réécrits, puis tous devinés sur la page en ligne.
+  - Textes provisoires retirés : « Note des avis réels… », « [À valider au sourcing.] » (promesse de pièces de rechange non vérifiée), « Ta photo ici… ».
+  - Seules les sections modifiées sont parties sur le thème ; `index.json` n'a pas été touché.
+- **Collections** :
+  - 1er passage : 389 textes, dont 70 devinés seulement (le juge s'est durci ensuite).
+  - Les 58 sources ont reçu des phrases-indices factuelles : dossier et contraste avec le tabouret pour les chaises, nuances pour les couleurs, essences pour le bois, « siège haut d'îlot » pour la hauteur.
+  - Le contrôle SEO passe : 58 sur 58, 0 erreur.
+  - **Rien n'est encore envoyé sur Shopify** : on attend les retests.
+- **Blocage** : après environ 400 messages, ChatGPT sans compte affiche « Limite de messages atteinte ». La limite n'est pas contournée. Il faut soit que Raji se connecte dans le Chrome dédié (discussions temporaires seulement), soit attendre la remise à zéro.
+- **Question ouverte** : sur les pages 65 cm, ChatGPT dit « mi-hauteur » mais jamais « 65 ». Faut-il accepter « mi-hauteur » ?
+- **Reste** : retester environ 340 blocs, faire un 2e tour sur ceux qui ratent encore, envoyer chaque page validée, puis vérifier en ligne.
+
 ## [2026-11-15] — Tabouret de bar : une collection par fiche, maillage dans l'ordre de chaque collection (nuit, PC Windows)
 
 - **Deux corrections de Raji** :
