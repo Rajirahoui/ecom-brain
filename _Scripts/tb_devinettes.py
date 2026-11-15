@@ -51,8 +51,11 @@ def racine(mot: str) -> str:
 def _motif(mot: str) -> str:
     if mot.isdigit():
         return r"\b" + mot + r"\b(?:\s*cm\b)?"
-    lettres = "".join(f"[{ACCENTS[c]}]" if c in ACCENTS else re.escape(c) for c in racine(mot))
-    return r"\b" + lettres + r"(?:e|es|s|x)?" + r"(?:\b|(?=[àâ]))"
+    r = racine(mot)
+    lettres = lambda t: "".join(f"[{ACCENTS[c]}]" if c in ACCENTS else re.escape(c) for c in t)
+    corps = lettres(r[:-2]) + "(?:al|aux)" if r.endswith("al") else lettres(r)          # métal → métaux
+    # accords : verte, blanche, grise, italienne, naturelle, et leurs pluriels
+    return r"\b" + corps + r"(?:e|es|s|x|he|hes|se|ses|ne|nes|le|les)?" + r"(?:\b|(?=[àâ]))"
 
 
 def masquer(texte: str, mots: list[str]) -> str:

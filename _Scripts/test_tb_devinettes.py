@@ -41,3 +41,11 @@ def test_verdict():
     assert dv.verdict("Des tabourets de bar\n…", mots) == "proche"
     assert dv.verdict("Un canapé.\nLe tissu…", mots) == "rate"
     assert dv.verdict("Tabourets de bar pour îlot\n…", ["tabouret", "bar"]) == "devine"
+
+
+def test_masque_les_accords_irreguliers():
+    assert dv.masquer("une coque blanche, des pieds blancs", ["tabouret", "bar", "blanc"]) == "une coque ███, des pieds ███"
+    assert dv.masquer("une assise grise", ["tabouret", "bar", "gris"]) == "une assise ███"
+    assert dv.masquer("la touche italienne", ["tabouret", "bar", "design", "italien"]) == "la touche ███"
+    assert dv.masquer("des pieds en métaux", ["tabouret", "bar", "metal"]) == "des pieds en ███"
+    assert dv.masquer("un barreau, une barre, un cuisiniste", ["tabouret", "bar", "cuisine"]) == "un barreau, une barre, un cuisiniste"

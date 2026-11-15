@@ -272,6 +272,19 @@ Conventions :
 14. **Dimensionner le silo en mots-clés relevés** au lieu de pages : un mot-clé cible en génère des dizaines de positionnés.
 15. **Titles mensongers pour le CTR** : « livraison 24h » non tenue, « -70 % » sans prix de référence réel, « meilleur » invérifiable. Interdit, et cohérent avec ce que le flux Merchant Center exige de toute façon.
 
+## 9 bis. Le jeu des devinettes : un texte SEO est-il assez bon ?
+
+Méthode de Raji, donnée le 15/11/2026 : « si ChatGPT ne devine pas, le robot de Google ne devinera pas ».
+
+1. Sur la page testée, on **cache le mot-clé principal sous toutes ses coupures** (« tabouret de bar », « tabouret », « bar », et « velours » sur la page velours, accords compris : blanche, grise, métaux…). On cache aussi **toutes les images**.
+2. On prend les textes **un par un, de haut en bas** : le texte du haut (H1 + intro), puis chaque section. Les textes des fiches produits ne comptent pas.
+3. Chaque texte masqué part à **ChatGPT non connecté**, dans une **conversation neuve**. Sans mémoire ni historique, il ne peut pas deviner grâce aux essais précédents.
+4. ChatGPT doit nommer le sujet. **S'il ne devine pas, on réécrit le texte et on refait le test jusqu'à ce qu'il devine.** Le texte réécrit garde le mot-clé dans chaque Hn ; c'est seulement la copie de test qui est masquée.
+
+**Pourquoi ça marche** : un texte qui ne fait pas comprendre son sujet sans le mot-clé manque de contexte sémantique (lieu d'usage, mesures, matière, usage). C'est souvent un titre de section seul, une barre de réassurance ou une accroche de marque.
+
+**Outillage (store tabouret)** : `_Scripts/tb_devinettes.py` (masquage, découpage des collections en blocs, verdict), `_Scripts/chatgpt_devinette.mjs` (ChatGPT sur un Chrome dédié, port 9280, distinct des Chrome des autres sessions).
+
 ## 10. Definition of done
 
 - [ ] Les seeds proviennent du BRIEF et du mining client, pas d'une génération d'outil.

@@ -35552,7 +35552,7 @@
  },
  {
   "domaine": "zarvanti.com",
-  "produit": "Selle Apex 3D 150",
+  "produit": "Selle Apex 3D (135 / 143 / 150 mm) — selle de vélo carbone imprimée 3D, 189,90 €",
   "fiche": "https://zarvanti.com/products/selle-3d-150mm",
   "prix": 189.9,
   "niche": "à classer (a-relire)",
@@ -35566,10 +35566,25 @@
    "courbe": []
   },
   "priorite": "coachs",
-  "statut": "a-valider",
+  "statut": "valide",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
   "par": "coach-trendtrack",
-  "rang": -30067
+  "rang": -30067,
+  "meta": {
+   "actives": 79,
+   "lues": 79,
+   "plus_ancienne": "2026-10-01",
+   "plus_1_mois": 19,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T03:51+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=zarvanti.com"
+  },
+  "note_meta": "✅ Early (boutique FR) : 79 actives / 92 inactives, 1re pub 07/09, 19 > 1 mois, 0 > 3 mois ; selle de vélo carbone imprimée 3D, 189,90 €",
+  "ae": "https://fr.aliexpress.com/item/1005013407769144.html",
+  "ae_comparaison": "même selle carbone imprimée 3D à canal central (aussi 1005012939915913 en 143 mm)",
+  "valide_le": "2026-11-15"
  },
  {
   "domaine": "zefyr-off.com",
@@ -92090,9 +92105,22 @@
   },
   "priorite": "coachs",
   "rang": -30065,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T17:41:31+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 3,
+   "lues": 3,
+   "plus_ancienne": "2026-11-12",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T03:51+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=nuria-de.com"
+  },
+  "revoir_le": "2026-12-12",
+  "note_meta": "3 pubs (recherche exacte), 1re 12/11"
  },
  {
   "domaine": "dianaya.com",
@@ -120725,9 +120753,21 @@
   },
   "priorite": "coachs",
   "rang": -30070,
-  "statut": "a-valider",
+  "statut": "a-trancher-raji",
   "ajoute_le": "2026-11-14T21:57:52+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 124,
+   "lues": 91,
+   "plus_ancienne": "2026-10-11",
+   "plus_1_mois": 26,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T03:51+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=wisp-store.shop"
+  },
+  "note_meta": "critères Early OK (124 actives, 1re 11/10, 26 > 1 mois, 0 > 3 mois ; inactives non visibles, Argentine) MAIS inhalateur sans nicotine pour arrêter de fumer (santé) → décision de Raji"
  },
  {
   "domaine": "norexstore.com.ar",
@@ -120760,9 +120800,22 @@
   },
   "priorite": "coachs",
   "rang": -30066,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T21:57:52+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 98,
+   "lues": 98,
+   "plus_ancienne": "2026-09-22",
+   "plus_1_mois": 1,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T03:51+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=norexstore.com.ar"
+  },
+  "revoir_le": "2026-11-29",
+  "note_meta": "1 seule pub > 1 mois (sur 98 lues)"
  },
  {
   "domaine": "aurarenueva.store",
@@ -137927,9 +137980,21 @@
   },
   "priorite": "coachs",
   "rang": -30078,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-15T01:52:39+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 97,
+   "lues": 97,
+   "plus_ancienne": "2026-10-13",
+   "plus_1_mois": 8,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T03:51+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=themountcoastalboutique.nz"
+  },
+  "note_meta": "boutique de mode 766 produits : pubs réparties sur collections, advertoriaux et 6+ produits — pas un produit testé"
  },
  {
   "domaine": "ritusliving.com",
@@ -138158,9 +138223,23 @@
   },
   "priorite": "coachs",
   "rang": -30068,
-  "statut": "a-valider",
+  "statut": "valide",
   "ajoute_le": "2026-11-15T01:52:39+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 75,
+   "lues": 75,
+   "plus_ancienne": "2026-09-02",
+   "plus_1_mois": 75,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T03:51+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=amavilia.com"
+  },
+  "note_meta": "✅ Early (boutique, Amérique latine) : 75 actives, 1re pub 02/09, 75 > 1 mois, 0 > 3 mois ; inactives non visibles (hors UE) ; NOVIRA baskets à amortissement (995 en monnaie locale)",
+  "ae_comparaison": "site injoignable (ERR_CONNECTION_RESET) le 15/11 — AE à chercher sur photo",
+  "valide_le": "2026-11-15"
  },
  {
   "domaine": "femmehaircare.com",
