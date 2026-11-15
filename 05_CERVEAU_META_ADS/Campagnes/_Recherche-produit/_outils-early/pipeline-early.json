@@ -36015,10 +36015,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:45+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": -17385
  },
  {
   "domaine": "waykind.shop",
@@ -98308,7 +98309,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 742,
+  "rang": -17384,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T18:52:58+01:00",
   "par": "session principale (TT sans agent)"
@@ -98339,7 +98340,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 743,
+  "rang": -17379,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T18:52:58+01:00",
   "par": "session principale (TT sans agent)"
@@ -98366,7 +98367,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 744,
+  "rang": -17363,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T18:52:58+01:00",
   "par": "session principale (TT sans agent)"
@@ -99681,7 +99682,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 790,
+  "rang": -17374,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:05:23+01:00",
   "par": "session principale (TT sans agent)"
@@ -102470,7 +102471,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 886,
+  "rang": -17396,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:25:42+01:00",
   "par": "session principale (TT sans agent)"
@@ -102497,7 +102498,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 887,
+  "rang": -17391,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:25:42+01:00",
   "par": "session principale (TT sans agent)"
@@ -102531,7 +102532,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 888,
+  "rang": -17389,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:25:42+01:00",
   "par": "session principale (TT sans agent)"
@@ -102597,7 +102598,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 890,
+  "rang": -17375,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:25:42+01:00",
   "par": "session principale (TT sans agent)"
@@ -102633,7 +102634,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 891,
+  "rang": -17367,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:25:42+01:00",
   "par": "session principale (TT sans agent)"
@@ -104707,7 +104708,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 963,
+  "rang": -17364,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:36:27+01:00",
   "par": "session principale (TT sans agent)"
@@ -104735,7 +104736,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 964,
+  "rang": -17359,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:36:27+01:00",
   "par": "session principale (TT sans agent)"
@@ -162361,6 +162362,776 @@
   "rang": -17454,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T10:13:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "brunaearg.com",
+  "produit": "BRUNAE® Crema Rosa Antiestrías 🌸",
+  "fiche": "https://brunaearg.com/products/brunae%C2%AE-crema-rosa-antiestrias-%F0%9F%8C%B8",
+  "prix": 49990,
+  "devise": "ARS",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 25,
+   "fiches": 1,
+   "creation": "2026-09-11",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    2,
+    5,
+    4,
+    0,
+    15
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17400,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:18:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ameleria.com",
+  "produit": "Ameleria At-Home Plasma Pen Kit",
+  "fiche": "https://ameleria.com/products/ameleria-plasma-pen-kit",
+  "prix": 61.95,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 1,
+   "creation": "2026-09-10",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    14,
+    19,
+    0,
+    0,
+    4,
+    4,
+    2,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17399,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:18:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "try-lymph.com",
+  "produit": "Lymphatic Drainage Wellness Drops",
+  "fiche": "https://try-lymph.com/products/lymph",
+  "prix": 29.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 28,
+   "fiches": 6,
+   "creation": "2026-10-02",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    15,
+    17,
+    22,
+    24
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17398,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:18:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "alvirahue.com",
+  "produit": "Sports Insole Boys And Women Feel Like Stepping",
+  "fiche": "https://alvirahue.com/products/sports-insole-boys-and-women-feel-like-stepping",
+  "prix": 19.63,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 17,
+   "fiches": 44,
+   "creation": "2026-08-27",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    12,
+    9,
+    16,
+    17
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17397,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:18:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "allinstante.com.co",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "COP",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 11,
+   "fiches": 2,
+   "creation": "2026-09-24",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    1,
+    4,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17393,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:18:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "veluabeauty.eu",
+  "produit": "Collant Termici Modellanti Effetto Pelle Nuda",
+  "fiche": "https://veluabeauty.eu/products/collant-termici-modellanti",
+  "prix": 34.9,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 36,
+   "creation": "2026-09-07",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    4,
+    5,
+    2,
+    13,
+    48,
+    36,
+    20,
+    17,
+    14,
+    7
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17392,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:18:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "willowoak.store",
+  "produit": "The Blaze Wand™",
+  "fiche": "https://willowoak.store/products/wand",
+  "prix": 54.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 18,
+   "fiches": 2,
+   "creation": "2026-09-03",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    21,
+    3,
+    5,
+    18
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17390,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:18:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "neroova.com",
+  "produit": "Neroova™ - Den selvklæbende ørepind",
+  "fiche": "https://neroova.com/products/neroova%E2%84%A2-den-selvklaebende-orepind",
+  "prix": 199,
+  "devise": "SEK",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 1,
+   "creation": "2026-10-20",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    8,
+    9,
+    16
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17387,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:18:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "getelori.com",
+  "produit": "Heated Hunting Swivel Chair",
+  "fiche": "https://getelori.com/products/heated-hunting-chair",
+  "prix": 149.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 26,
+   "fiches": 2,
+   "creation": "2026-10-06",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    13,
+    14,
+    18,
+    22,
+    24
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17386,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:18:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "svealinnet.se",
+  "produit": "SveaLinnet - Stöd hela dagen, utan skav eller obehag",
+  "fiche": "https://svealinnet.se/products/svealinnet",
+  "prix": 349,
+  "devise": "SEK",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 14,
+   "fiches": 1,
+   "creation": "2026-10-14",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    12,
+    36,
+    43,
+    17
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17383,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:18:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nuarauy.com",
+  "produit": "Serum Lifting 15ml - Reducir arrugas, ojeras, lineas de expresión",
+  "fiche": "https://nuarauy.com/products/serum-lifting-15ml-reducir-arrugas-ojeras-lineas-de-expresion",
+  "prix": 1590,
+  "devise": "UYU",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 1,
+   "creation": "2026-09-16",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    3,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17381,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:18:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ecomvivee.com",
+  "produit": "Pulsera Denario De Bendiciones",
+  "fiche": "https://ecomvivee.com/products/pulsera-denario-de-bendiciones",
+  "prix": 79800,
+  "devise": "COP",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 12,
+   "fiches": 5,
+   "creation": "2026-09-17",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    5,
+    6,
+    3
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17380,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:18:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "modaliafirme.shop",
+  "produit": "Coordinato tre pezzi - LIQUIDAZIONE",
+  "fiche": "https://modaliafirme.shop/products/tre-pezzi-liquidazione",
+  "prix": 49.98,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 19,
+   "fiches": 59,
+   "creation": "2026-09-01",
+   "w1": "2026-10-05",
+   "visites": 4346,
+   "courbe": [
+    15,
+    21,
+    3,
+    8,
+    17,
+    18
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17378,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:18:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "oliscovet.com",
+  "produit": "Casa Completa · cosecha 2026",
+  "fiche": "https://oliscovet.com/products/casa-completa",
+  "prix": 69.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 11,
+   "creation": "2026-09-11",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    11,
+    9,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17377,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:18:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nanstep.com",
+  "produit": "Gizli Bölmeli Kemer | Anti Alerjik | X-ray de Ötmeyen | Hırsızlığa Karşı Korumalı | İş, Seyahat ve Günlük Kullanım için",
+  "fiche": "https://nanstep.com/products/gizli-bolmeli-kemer",
+  "prix": 799,
+  "devise": "TRY",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 1,
+   "creation": "2026-09-04",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    1,
+    0,
+    0,
+    3,
+    8,
+    11,
+    8,
+    8,
+    11,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17376,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:18:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "trytrueshape.de",
+  "produit": "3D-Shaping-Leggings",
+  "fiche": "https://trytrueshape.de/products/3d-shaping-leggings",
+  "prix": 39.95,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 12,
+   "fiches": 3,
+   "creation": "2026-10-15",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    3,
+    3
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17373,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:18:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "rockinshirt.com",
+  "produit": "Personalized JD Left Chest Zipper Pocket Jacket",
+  "fiche": "https://rockinshirt.com/products/personalized-limited-edition-left-chest-zipper-pocket-jacket",
+  "prix": 79.95,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 19,
+   "fiches": 599,
+   "creation": "2026-10-09",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    5,
+    3,
+    17,
+    21,
+    28
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17370,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:18:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "sulthyr.com",
+  "produit": "24-Day Plush Keychain Advent Calendar - Christmas Countdown Gift",
+  "fiche": "https://sulthyr.com/products/jellyadvent%E2%84%A2-24-day-plush-advent-calendar",
+  "prix": 39.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 29,
+   "fiches": 304,
+   "creation": "2026-09-15",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    21,
+    218,
+    796,
+    1255,
+    957,
+    108,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17369,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:18:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lunavelparis.com",
+  "produit": "Bracelet Élio",
+  "fiche": "https://lunavelparis.com/products/bracelet-elio-personnalise-pour-lui",
+  "prix": 27,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 14,
+   "fiches": 6,
+   "creation": "2026-10-13",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    9,
+    14
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17366,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:18:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "theclubtreasure.com",
+  "produit": "GATO REBELDE",
+  "fiche": "https://theclubtreasure.com/products/gato-rebelde",
+  "prix": 32,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 23,
+   "fiches": 35,
+   "creation": "2026-10-05",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    9,
+    16,
+    18
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17362,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:18:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "panzelo.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 14,
+   "fiches": null,
+   "creation": "2026-09-01",
+   "w1": "2026-10-19",
+   "visites": 2267,
+   "courbe": [
+    8,
+    9,
+    13,
+    13
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17361,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:18:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "rivan.online",
+  "produit": "Polo Quarter-Zip Pullover – Off-White",
+  "fiche": "https://rivan.online/products/polo-quarter-zip-pullover-off-white",
+  "prix": 519,
+  "devise": "EGP",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 24,
+   "fiches": 52,
+   "creation": "2026-09-15",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    4,
+    10,
+    11,
+    11,
+    15,
+    20,
+    23,
+    24
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17360,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:18:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "aurashoppi.com",
+  "produit": "CEPILLO PARA MASCOTAS TIPO VORTICE",
+  "fiche": "https://aurashoppi.com/products/cepillo-para-mascotas-tipo-vortice",
+  "prix": 19990,
+  "devise": "CLP",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 9,
+   "creation": "2026-10-06",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    3,
+    2
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17358,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:18:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "alveronz.com",
+  "produit": "Universal 360° Swivel Car Cup Holder Tray",
+  "fiche": "https://alveronz.com/products/universal-360-swivel-car-cup-holder-tray",
+  "prix": 49.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 13,
+   "fiches": 19,
+   "creation": "2026-10-09",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    8,
+    17,
+    40,
+    28,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17357,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:18:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "rovantii.com",
+  "produit": "💕Hot sale 30% OFF💖👛 Vintage Top-Grain Leather Men's Wallet",
+  "fiche": "https://rovantii.com/products/%F0%9F%92%95hot-sale-30-off%F0%9F%92%96%F0%9F%91%9B-vintage-top-grain-leather-mens-wallet",
+  "prix": 32.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 18,
+   "fiches": 256,
+   "creation": "2026-10-12",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    9,
+    12,
+    19,
+    14,
+    22
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17356,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:18:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "olimpiaportofino.com",
+  "produit": "Spedizione prioritaria",
+  "fiche": "https://olimpiaportofino.com/products/spedizione-prioritaria",
+  "prix": 4.95,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 14,
+   "fiches": 29,
+   "creation": "2026-10-11",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    5,
+    6
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17355,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:18:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "pelsrent.no",
+  "produit": "Pelsrent™ Vaskemaskinrens",
+  "fiche": "https://pelsrent.no/products/vaskemaskinrens",
+  "prix": 499,
+  "devise": "NOK",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 1,
+   "creation": "2026-10-02",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    3,
+    3,
+    6,
+    9
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17354,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:18:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "donalarshop.com.br",
+  "produit": "Triturador e Moedor Profissional Elétrico de Alimentos 300W 2L",
+  "fiche": "https://donalarshop.com.br/products/moedor-e-triturador-eletrico-de-alimentos",
+  "prix": 159.9,
+  "devise": "BRL",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 18,
+   "fiches": 59,
+   "creation": "2026-09-18",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    3,
+    7,
+    16
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17353,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:18:22+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
