@@ -83650,7 +83650,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -21000,
+  "rang": -19598,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:07:21+01:00",
   "par": "session principale (TT sans agent)"
@@ -87429,7 +87429,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -21000,
+  "rang": -19600,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:45:14+01:00",
   "par": "session principale (TT sans agent)"
@@ -94117,7 +94117,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -21000,
+  "rang": -19596,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:52:40+01:00",
   "par": "session principale (TT sans agent)"
@@ -95005,7 +95005,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -25974,
+  "rang": -19563,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:59:30+01:00",
   "par": "session principale (TT sans agent)"
@@ -121054,7 +121054,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -21000,
+  "rang": -19599,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:57:52+01:00",
   "par": "session principale (TT sans agent)"
@@ -121239,7 +121239,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1434,
+  "rang": -19580,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:57:52+01:00",
   "par": "session principale (TT sans agent)"
@@ -121568,7 +121568,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1442,
+  "rang": -19564,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:57:52+01:00",
   "par": "session principale (TT sans agent)"
@@ -137407,7 +137407,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -21000,
+  "rang": -19561,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T00:48:54+01:00",
   "par": "session principale (TT sans agent)"
@@ -137863,7 +137863,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -21000,
+  "rang": -19597,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T00:48:54+01:00",
   "par": "session principale (TT sans agent)"
@@ -137897,7 +137897,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -21000,
+  "rang": -19595,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T00:48:54+01:00",
   "par": "session principale (TT sans agent)"
@@ -137924,7 +137924,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -21000,
+  "rang": -19594,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T00:48:54+01:00",
   "par": "session principale (TT sans agent)"
@@ -138022,7 +138022,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -21000,
+  "rang": -19591,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T00:48:54+01:00",
   "par": "session principale (TT sans agent)"
@@ -156839,6 +156839,245 @@
   "rang": -19655,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T08:25:02+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "seoliskin.com",
+  "produit": "Labial pH Seoli",
+  "fiche": "https://seoliskin.com/products/labial-ph-seoli",
+  "prix": 22.49,
+  "devise": "USD",
+  "niche": "Beauty & Care",
+  "passe": "C15 Beauté p suivante",
+  "tt": {
+   "ads": 79,
+   "fiches": 12,
+   "creation": "2026-10-14",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    39,
+    44,
+    38,
+    74
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -19592,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T08:29:19+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tryprovela.com",
+  "produit": "Pure R-Alpha Lipoic Acid 600mg: Liver & Kidney Support",
+  "fiche": "https://tryprovela.com/products/pure-r-alpha-lipoic-acid-600mg",
+  "prix": 39.99,
+  "devise": "USD",
+  "niche": "Beauty & Care",
+  "passe": "C15 Beauté p suivante",
+  "tt": {
+   "ads": 78,
+   "fiches": 1,
+   "creation": "2026-10-26",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    75,
+    110,
+    106
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -19590,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T08:29:19+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "modesthumble.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Beauty & Care",
+  "passe": "C15 Beauté p suivante",
+  "tt": {
+   "ads": 78,
+   "fiches": null,
+   "creation": "2026-10-19",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    22,
+    56
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -19588,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T08:29:19+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "store.emmaplum.com",
+  "produit": "Low Rise Baggy Wide Leg Casual Jeans",
+  "fiche": "https://store.emmaplum.com/products/casual",
+  "prix": 14.95,
+  "devise": "USD",
+  "niche": "Beauty & Care",
+  "passe": "C15 Beauté p suivante",
+  "tt": {
+   "ads": 78,
+   "fiches": 7,
+   "creation": "2026-10-20",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    20,
+    42,
+    59,
+    76
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -19587,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T08:29:19+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "getseloria.shop",
+  "produit": "Fewer night-time bathroom trips & better bladder comfort within three weeks",
+  "fiche": "https://getseloria.shop/products/seloria-for-men",
+  "prix": 24.99,
+  "devise": "GBP",
+  "niche": "Beauty & Care",
+  "passe": "C15 Beauté p suivante",
+  "tt": {
+   "ads": 77,
+   "fiches": 4,
+   "creation": "2026-10-24",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    26,
+    60,
+    68
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -19583,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T08:29:19+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "coosra.com",
+  "produit": "Potty Progress Chart (PDF)",
+  "fiche": "https://coosra.com/products/coosra-potty-progress-chart-pdf",
+  "prix": 0,
+  "devise": "USD",
+  "niche": "Beauty & Care",
+  "passe": "C15 Beauté p suivante",
+  "tt": {
+   "ads": 75,
+   "fiches": 297,
+   "creation": "2026-09-19",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    8,
+    8,
+    22,
+    19,
+    0,
+    21,
+    21,
+    57
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -19576,
+  "statut": "rejete",
+  "ajoute_le": "2026-11-15T08:29:19+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "produit numérique (PDF)"
+ },
+ {
+  "domaine": "getrydge.com",
+  "produit": "Rydge Stick — Instant Gray Coverage Stick",
+  "fiche": "https://getrydge.com/products/rydge-stick",
+  "prix": 34.95,
+  "devise": "USD",
+  "niche": "Beauty & Care",
+  "passe": "C15 Beauté p suivante",
+  "tt": {
+   "ads": 72,
+   "fiches": 2,
+   "creation": "2026-10-17",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    55,
+    69
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -19562,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T08:29:19+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "toroformen.com",
+  "produit": "Men's Face Cream",
+  "fiche": "https://toroformen.com/products/mens-face-cream",
+  "prix": 39,
+  "devise": "USD",
+  "niche": "Beauty & Care",
+  "passe": "C15 Beauté p suivante",
+  "tt": {
+   "ads": 71,
+   "fiches": 1,
+   "creation": "2026-10-15",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    34,
+    71
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -19560,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T08:29:19+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "moro-skin.com",
+  "produit": "MORO Body Butter",
+  "fiche": "https://moro-skin.com/products/moro-body-butter",
+  "prix": 258.71,
+  "devise": "ILS",
+  "niche": "Beauty & Care",
+  "passe": "C15 Beauté p suivante",
+  "tt": {
+   "ads": 71,
+   "fiches": 1,
+   "creation": "2026-10-20",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    14,
+    27,
+    59
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -19558,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T08:29:19+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
