@@ -39,10 +39,17 @@ async function deviner(c, texte) {
   if (colle < texte.length * 0.8) throw new Error(`collage incomplet (${colle}/${texte.length})`);
   await pause(600);
   const avant = await c.ev(`document.querySelectorAll('${REPONSES}').length`);
-  const envoye = await c.ev(`(() => { const b = document.querySelector('[data-testid="send-button"]') || [...document.querySelectorAll('button')].find(x => /Envoyer/i.test(x.getAttribute('aria-label') || ''));
+  // Le bouton est parfois cliqué avant d'être prêt : on vérifie que le message est parti (champ vidé), sinon Entrée, puis nouveau clic.
+  const cliquer = () => c.ev(`(() => { const b = document.querySelector('[data-testid="send-button"]') || [...document.querySelectorAll('button')].find(x => /Envoyer/i.test(x.getAttribute('aria-label') || ''));
     if (b && !b.disabled) { b.click(); return true; } return false; })()`);
-  if (!envoye) { await c.cmd('Input.dispatchKeyEvent', { type: 'keyDown', key: 'Enter', code: 'Enter', windowsVirtualKeyCode: 13, text: '\r' });
-    await c.cmd('Input.dispatchKeyEvent', { type: 'keyUp', key: 'Enter', code: 'Enter', windowsVirtualKeyCode: 13 }); }
+  const entree = async () => { await c.ev(`document.querySelector('${SAISIE}').focus()`);
+    await c.cmd('Input.dispatchKeyEvent', { type: 'keyDown', key: 'Enter', code: 'Enter', windowsVirtualKeyCode: 13, text: '\r' });
+    await c.cmd('Input.dispatchKeyEvent', { type: 'keyUp', key: 'Enter', code: 'Enter', windowsVirtualKeyCode: 13 }); };
+  const parti = async () => { for (let k = 0; k < 6; k++) { await pause(500);
+    if (await c.ev(`(() => { const el = document.querySelector('${SAISIE}'); return !el || (el.value ?? el.innerText ?? '').trim().length < 20; })()`)) return true; } return false; };
+  let ok = false;
+  for (const tenter of [cliquer, entree, cliquer]) { await pause(700); await tenter(); if (await parti()) { ok = true; break; } }
+  if (!ok) throw new Error('message non envoyé');
   let rep = '', stable = 0;
   for (let i = 0; i < 120; i++) {
     await pause(1000);

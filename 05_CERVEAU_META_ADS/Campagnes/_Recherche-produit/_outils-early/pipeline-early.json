@@ -28907,7 +28907,7 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
   "par": "coach-trendtrack",
-  "rang": -14786
+  "rang": -14078
  },
  {
   "domaine": "carvature-automotive.com",
@@ -89949,7 +89949,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -28000,
+  "rang": -14077,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:12:56+01:00",
   "par": "session principale (TT sans agent)"
@@ -120250,7 +120250,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1400,
+  "rang": -14066,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:42:12+01:00",
   "par": "session principale (TT sans agent)"
@@ -127428,7 +127428,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1610,
+  "rang": -14100,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:32:18+01:00",
   "par": "session principale (TT sans agent)"
@@ -127508,7 +127508,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1613,
+  "rang": -14090,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:32:18+01:00",
   "par": "session principale (TT sans agent)"
@@ -129502,7 +129502,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1682,
+  "rang": -14084,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:52:36+01:00",
   "par": "session principale (TT sans agent)"
@@ -131749,7 +131749,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -14697,
+  "rang": -14070,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:07:28+01:00",
   "par": "session principale (TT sans agent)"
@@ -156351,7 +156351,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -18371,
+  "rang": -14086,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T07:38:14+01:00",
   "par": "session principale (TT sans agent)"
@@ -186056,7 +186056,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -14792,
+  "rang": -14089,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T12:43:23+01:00",
   "par": "session principale (TT sans agent)"
@@ -186289,7 +186289,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -14773,
+  "rang": -14062,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T12:43:23+01:00",
   "par": "session principale (TT sans agent)"
@@ -186345,7 +186345,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -14770,
+  "rang": -14055,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T12:43:23+01:00",
   "par": "session principale (TT sans agent)"
@@ -186861,7 +186861,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -14392,
+  "rang": -14099,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T13:03:50+01:00",
   "par": "session principale (TT sans agent)"
@@ -187630,6 +187630,671 @@
   "rang": -14157,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T13:16:53+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nammabox.com",
+  "produit": "Namma Box",
+  "fiche": "https://nammabox.com/products/namma-box",
+  "prix": 99.99,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C32 Cadeaux 10-29 p suivante",
+  "tt": {
+   "ads": 14,
+   "fiches": 16,
+   "creation": "2026-10-12",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    17,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14096,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T13:18:23+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "hilde-anne.com",
+  "produit": "Den røde keiserinnen – gullfarget ring",
+  "fiche": "https://hilde-anne.com/products/empress-red-ring-gold",
+  "prix": 349,
+  "devise": "NOK",
+  "niche": "Gifts & Events",
+  "passe": "C32 Cadeaux 10-29 p suivante",
+  "tt": {
+   "ads": 22,
+   "fiches": 567,
+   "creation": "2026-11-01",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    14,
+    22
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14094,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T13:18:23+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "moments-gifts.shop",
+  "produit": "Family model",
+  "fiche": "https://moments-gifts.shop/products/family-model",
+  "prix": 649,
+  "devise": "EGP",
+  "niche": "Gifts & Events",
+  "passe": "C32 Cadeaux 10-29 p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 18,
+   "creation": "2026-10-26",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    12,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14093,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T13:18:23+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "cottonease.com",
+  "produit": "Women's Casual Printed Sweatshirt",
+  "fiche": "https://cottonease.com/products/women-s-casual-printed-sweatshirt-282465",
+  "prix": 37.99,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C32 Cadeaux 10-29 p suivante",
+  "tt": {
+   "ads": 19,
+   "fiches": 376,
+   "creation": "2026-09-01",
+   "w1": "2026-09-21",
+   "visites": 7011,
+   "courbe": [
+    4,
+    17,
+    96,
+    76,
+    135,
+    57,
+    12,
+    17
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14092,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T13:18:23+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "fabrinachristmas.myshopify.com",
+  "produit": "Christmas Tree Cushion Cover",
+  "fiche": "https://fabrinachristmas.myshopify.com/products/christmas-tree-cushion-cover",
+  "prix": 150,
+  "devise": "EGP",
+  "niche": "Gifts & Events",
+  "passe": "C32 Cadeaux 10-29 p suivante",
+  "tt": {
+   "ads": 19,
+   "fiches": 70,
+   "creation": "2026-10-12",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    2,
+    19
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14087,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T13:18:23+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "somfonia.com",
+  "produit": "Vehicle Advent Calendar – 24 Doors",
+  "fiche": "https://somfonia.com/products/vehicle-advent-calendar-24-doors",
+  "prix": 19.99,
+  "devise": "GBP",
+  "niche": "Gifts & Events",
+  "passe": "C32 Cadeaux 10-29 p suivante",
+  "tt": {
+   "ads": 19,
+   "fiches": 12,
+   "creation": "2026-10-01",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    8,
+    12,
+    15
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14085,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T13:18:23+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "liseria.com",
+  "produit": "Liseria™ - \"Eternal Hug\" Necklace",
+  "fiche": "https://liseria.com/products/liseria%E2%84%A2-eternal-hug-necklace",
+  "prix": 34,
+  "devise": "GBP",
+  "niche": "Gifts & Events",
+  "passe": "C32 Cadeaux 10-29 p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 7,
+   "creation": "2026-08-17",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    4,
+    4,
+    2,
+    4,
+    7,
+    6,
+    14,
+    12,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14083,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T13:18:23+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "willowandpinehome.com",
+  "produit": "Black & White Checkered Christmas Deer Figurines, Set of 2 – Gold Antler Holiday Decor",
+  "fiche": "https://willowandpinehome.com/products/checkered-christmas-deer-figurines-set-of-2",
+  "prix": 27.99,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C32 Cadeaux 10-29 p suivante",
+  "tt": {
+   "ads": 13,
+   "fiches": 125,
+   "creation": "2026-08-25",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    2,
+    0,
+    1,
+    1,
+    4,
+    6,
+    13,
+    11,
+    10,
+    13,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14082,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T13:18:23+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "norapearljewels.com",
+  "produit": "Willow Copper Anklet",
+  "fiche": "https://norapearljewels.com/products/willow-copper-anklet",
+  "prix": 34.95,
+  "devise": "GBP",
+  "niche": "Gifts & Events",
+  "passe": "C32 Cadeaux 10-29 p suivante",
+  "tt": {
+   "ads": 24,
+   "fiches": 158,
+   "creation": "2026-11-05",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    3,
+    9
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14081,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T13:18:23+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "liebjahr.com",
+  "produit": "LIEBJAHR – Dein persönlicher Kalender",
+  "fiche": "https://liebjahr.com/products/liebjahr-dein-personlicher-kalender",
+  "prix": 39,
+  "devise": "EUR",
+  "niche": "Gifts & Events",
+  "passe": "C32 Cadeaux 10-29 p suivante",
+  "tt": {
+   "ads": 14,
+   "fiches": 1,
+   "creation": "2026-10-23",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    7,
+    4
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14076,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T13:18:23+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "bloomingflowerofficial.com",
+  "produit": "Kids Pumpkin Costume with Hat (6 Months-10 Years)",
+  "fiche": "https://bloomingflowerofficial.com/products/kids-pumpkin-costume-with-hat",
+  "prix": 16.99,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C32 Cadeaux 10-29 p suivante",
+  "tt": {
+   "ads": 23,
+   "fiches": 131,
+   "creation": "2026-09-15",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    2,
+    6,
+    1,
+    2,
+    8,
+    0,
+    33,
+    5
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14075,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T13:18:23+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mi-voix.fr",
+  "produit": "Collier Mi-Voix",
+  "fiche": "https://mi-voix.fr/products/collier-mi-voix",
+  "prix": 49,
+  "devise": "EUR",
+  "niche": "Gifts & Events",
+  "passe": "C32 Cadeaux 10-29 p suivante",
+  "tt": {
+   "ads": 14,
+   "fiches": 1,
+   "creation": "2026-10-06",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    3,
+    15,
+    23
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14074,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T13:18:23+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "homegoodscraft.com",
+  "produit": "Gingerbread Cottage Christmas Paper Towel Holder",
+  "fiche": "https://homegoodscraft.com/products/gingerbread-cottage-christmas-paper-towel-holder",
+  "prix": 14.99,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C32 Cadeaux 10-29 p suivante",
+  "tt": {
+   "ads": 23,
+   "fiches": 86,
+   "creation": "2026-09-28",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    4,
+    9
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14073,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T13:18:23+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "oveane.com",
+  "produit": "Bracelet Oveane",
+  "fiche": "https://oveane.com/products/bracelet-oveane",
+  "prix": 39.9,
+  "devise": "EUR",
+  "niche": "Gifts & Events",
+  "passe": "C32 Cadeaux 10-29 p suivante",
+  "tt": {
+   "ads": 11,
+   "fiches": 1,
+   "creation": "2026-09-21",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    8,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14072,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T13:18:23+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "docemorada.com",
+  "produit": "Tapete de Natal Personalizado com Nomes da Família",
+  "fiche": "https://docemorada.com/products/tapete-natal-personalizado-nomes-familia",
+  "prix": 197,
+  "devise": "BRL",
+  "niche": "Gifts & Events",
+  "passe": "C32 Cadeaux 10-29 p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 62,
+   "creation": "2026-10-23",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    5,
+    3,
+    7
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14069,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T13:18:23+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "stickersonthego.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C32 Cadeaux 10-29 p suivante",
+  "tt": {
+   "ads": 14,
+   "fiches": 14,
+   "creation": "2026-08-26",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    13,
+    14,
+    14
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14068,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T13:18:23+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "somai.ca",
+  "produit": "SomPlus™",
+  "fiche": "https://somai.ca/products/somplus",
+  "prix": 49.9,
+  "devise": "CAD",
+  "niche": "Gifts & Events",
+  "passe": "C32 Cadeaux 10-29 p suivante",
+  "tt": {
+   "ads": 12,
+   "fiches": 1,
+   "creation": "2026-10-02",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    7,
+    3,
+    0,
+    0,
+    0,
+    5
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14067,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T13:18:23+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "odettethelabel.store",
+  "produit": "The Name Necklace",
+  "fiche": "https://odettethelabel.store/products/the-name-necklace",
+  "prix": 69,
+  "devise": "AUD",
+  "niche": "Gifts & Events",
+  "passe": "C32 Cadeaux 10-29 p suivante",
+  "tt": {
+   "ads": 16,
+   "fiches": 1,
+   "creation": "2026-10-30",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    23,
+    18
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14065,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T13:18:23+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "triartic.com",
+  "produit": "👓 Smart glasses with zoom, color-changing lenses, and real-time AI translation",
+  "fiche": "https://triartic.com/products/smart-glasses-with-zoom-color-changing-lenses-and-real-time-ai-translation-220710152655",
+  "prix": 45.99,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C32 Cadeaux 10-29 p suivante",
+  "tt": {
+   "ads": 17,
+   "fiches": 18,
+   "creation": "2026-09-11",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    6,
+    1,
+    0,
+    0,
+    0,
+    3,
+    4
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14064,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T13:18:23+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "wellboxdesign.com",
+  "produit": "Anneliğin İlk Günleri – Yeni Anne Zarif Lohusa Sepeti",
+  "fiche": "https://wellboxdesign.com/products/anneligin-i%CC%87lk-gunleri-yeni-anne-zarif-lohusa-sepeti",
+  "prix": 8500,
+  "devise": "TRY",
+  "niche": "Gifts & Events",
+  "passe": "C32 Cadeaux 10-29 p suivante",
+  "tt": {
+   "ads": 13,
+   "fiches": 21,
+   "creation": "2026-09-08",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    0,
+    0,
+    2,
+    7,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14061,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T13:18:23+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "puntaenblanco.com",
+  "produit": "Bolso Ortega",
+  "fiche": "https://puntaenblanco.com/products/bolso-ortega",
+  "prix": 59.95,
+  "devise": "EUR",
+  "niche": "Gifts & Events",
+  "passe": "C32 Cadeaux 10-29 p suivante",
+  "tt": {
+   "ads": 17,
+   "fiches": 157,
+   "creation": "2026-10-29",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    23,
+    18
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14059,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T13:18:23+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "wearthemeaning.com",
+  "produit": "Always With You Hug Ring",
+  "fiche": "https://wearthemeaning.com/products/always-with-you-hug-ring",
+  "prix": 69.99,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C32 Cadeaux 10-29 p suivante",
+  "tt": {
+   "ads": 15,
+   "fiches": 8,
+   "creation": "2026-09-09",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    4,
+    2,
+    11,
+    12,
+    9,
+    4,
+    3,
+    6,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14058,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T13:18:23+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ghorselighter.com",
+  "produit": "GHORSE Ace of Spades Brass Lighter",
+  "fiche": "https://ghorselighter.com/products/ghorse-ace-of-spades-brass-lighter",
+  "prix": 179.9,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C32 Cadeaux 10-29 p suivante",
+  "tt": {
+   "ads": 12,
+   "fiches": 69,
+   "creation": "2026-10-24",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    8,
+    8,
+    13
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14057,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T13:18:23+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "holagozo.com",
+  "produit": "Ponlo bonito",
+  "fiche": "https://holagozo.com/products/ponlo-bonito",
+  "prix": 9.9,
+  "devise": "EUR",
+  "niche": "Gifts & Events",
+  "passe": "C32 Cadeaux 10-29 p suivante",
+  "tt": {
+   "ads": 21,
+   "fiches": 46,
+   "creation": "2026-09-18",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    8,
+    14,
+    20
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14053,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T13:18:23+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
