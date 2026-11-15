@@ -1,0 +1,95 @@
+{
+ "url": "https://www.temu.com/fr/tabouret-de-bar-en-velours-luxueux-avec-cadre-en-m%C3%A9tal-robuste-assise-moderne-pour-cuisine-et-bar-g-609216060357533.html",
+ "goodsId": 609216060357533,
+ "name": "Tabouret de bar en velours luxueux avec cadre en métal robuste - Assise moderne pour cuisine et bar",
+ "price": "154,50€",
+ "sold": 0,
+ "gallery": [
+  "https://img-eu.kwcdn.com/local-goods-img/8b0d67d4/602cd2e0-3865-4e15-962b-b8010c7bb63c.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/4f049ec3/1548c3df-c193-43ad-8ec9-3ba904507fa3.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/1799813c/bea68fa2-1c0e-4c95-add9-ea0f17e6171e.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/4646436c/3f273877-7f84-47c0-bead-2b5fe419c1d1.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Acier",
+    "Velours"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 0,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Matériau du cadre",
+   "values": [
+    "Métal"
+   ],
+   "refPid": 186,
+   "referenceId": 0,
+   "enhanceDisplay": 0
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 0
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Non"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 0,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "13M868Q9KW"
+   ],
+   "copyable": 1,
+   "customProperty": 2,
+   "enhanceDisplay": 0
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "Poland"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "text": "Améliorez votre bar ou votre cuisine avec ce tabouret de bar de conception exquise, qui combine un confort exceptionnel avec une élégance contemporaine. Le siège généreusement rembouré, doté d'un 30 mm de mousse et drapé dans un velours somptueux, assure une expérience de siège confortable. Construit sur une base de force, le tabouret affiche une structure en acier robuste avec des profils importants de 1,7 mm d'épaisseur, promettant une longévité et une stabilité. Sa finition noire mate sophistiquée (RAL9005), complétée par une texture douce, ajoute une touche de modernité à tout environnement. Les détails attentifs comprennent des protecteurs de pieds pour protéger votre revêtement de sol et un repose-pieds intégré pour une relaxation optimale. La conception met en valeur des lignes propres, avec une finition immaculée exempte de connexions ou de matériel visibles. Dimensions : Siège 28x28 cm, Hauteur totale 78 cm, Hauteur du repose-pieds 20 cm. Taille du coin de la structure 25x25 mm. Choisissez parmi une gamme de nuances de velours sophistiquées telles que bleu marine, vert forêt, charbon de bois, ocre et noir classique pour compléter votre décoration. L'assemblage n'est pas nécessaire, car ce tabouret arrive prêt à être placé et apprécié. Points importants : Rembourrage de velours somptueux avec 30 mm de rembourrage en mousse pour un confort suprême ; Structure en acier robuste, profils de 1,7 mm d'épaisseur et texture noire mate raffinée ; Repose-pieds intégré et protecteurs de pieds inclus ; Construction sans défauts assurant une apparence élégante sans matériel visible ; Dimensions : Siège 28x28 cm, Hauteur totale 78 cm."
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/d8e6d97e/97e54b2d-947e-41f4-b2e6-81194f745692.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:jaune moutarde / Taille:78 cm",
+   "price": "154,50€",
+   "stock": 22
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 19,
+  "boutique_score": 3.4
+ },
+ "reviews": []
+}

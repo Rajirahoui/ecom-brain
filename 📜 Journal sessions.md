@@ -1,12 +1,42 @@
 ---
 type: journal
 title: Journal sessions
-updated: 2026-11-14
+updated: 2026-11-15
 ---
 
 # 📜 Journal sessions
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
+
+## [2026-11-15] — Tabouret de bar : une collection par fiche, maillage dans l'ordre de chaque collection (nuit, PC Windows)
+
+- **Deux corrections de Raji** :
+  1. Des produits étaient dans la mauvaise collection, par exemple un tabouret « scandinave » dans « tabouret de bar bois ».
+  2. Le lien « produit suivant » doit suivre les produits de **la même collection, dans l'ordre où ils sont affichés**, et non tout le shop.
+- **Choix de Raji** : « une seule collection par fiche », et « créer des copies » pour les collections qui se retrouvaient vides.
+- **Règle appliquée** :
+  - Une fiche = une collection, celle dont son titre porte le mot-clé. Une chaise va aussi dans la page mère « Chaise de bar ».
+  - `tb_produits.py` refuse désormais un titre qui ne porte pas le mot de sa collection.
+- **Fait sur Shopify** :
+  - 455 tags de collection en trop retirés et 29 ajoutés (les chaises dans la page mère).
+  - **9 titres renommés** pour porter le mot de leur collection, par exemple « Tabouret de bar **scandinave** en bois avec dossier blanc » ou « Tabouret de bar **industriel** empilable en métal noir ». Deux fiches pas encore créées ont aussi été renommées dans leur JSON.
+  - **21 copies créées et en ligne**, 3 par collection vide : chaise de bar cuisine, chaise réglable, chaise en osier, tabouret avec dossier, design italien, moderne, cuisine.
+  - Honnêteté des copies :
+    - Le rotin et le cannage sont présentés « façon osier », jamais comme de l'osier.
+    - Les 3 copies « design italien » disent « esprit design italien » et précisent dans le texte qu'elles s'en inspirent, sans venir d'Italie. Cela revient sur le choix du 14/11, où aucun titre ne portait « design italien ».
+  - **Maillage** : chaque fiche lie sa collection et le produit qui la suit dans cette collection, dans l'ordre d'affichage, en boucle (le dernier lie le premier).
+    - Une fiche seule dans sa collection n'a qu'un lien. C'est le cas de 20 produits, dont 16 descriptions ont été allongées d'une phrase factuelle pour rester à 220 mots ou plus.
+    - Un brouillon pointe le 1er produit de sa collection, et aucun produit en ligne ne le lie.
+    - Devant une chaise, l'article s'accorde : « la chaise de bar… ».
+- **Outils** : `tb_descriptions_seo.py` (nouvelle commande `--maillage --push`, qui réaligne tout), `tb_produits.py` (`collections_de`), `tb_copies.py`. 109 tests verts.
+- **Contrôles** :
+  - Par l'API : 131 produits en ligne et 10 brouillons ; 58 collections, aucune vide, aucun produit dans deux collections.
+  - Liens de chaque produit conformes à l'ordre de sa collection, 0 écart.
+  - En ligne : la boucle « bois » est conforme, et le produit scandinave est sorti de « bois ».
+- **À surveiller** :
+  - Le tri des collections est « meilleures ventes ». Chaque vente peut changer l'ordre ; il faut alors relancer `--maillage --push`.
+  - Avec zéro vente, la vitrine et l'API départagent parfois différemment les ex æquo. Le 15/11 à 01h43, 2 collections tout juste remplies (chaise réglable, tabouret avec dossier) avaient 2 produits inversés en vitrine.
+- **Reste** : la 1re image des copies, avec un autre angle. Puis les copies et la mise en ligne des fiches du pipeline des carrousels. 4 d'entre elles (teck, cannage simili marron, pin blanc, tissu terracotta) seront refusées tant que leur titre ne porte pas le mot de leur collection.
 
 ## [2026-11-14] — Tabouret de bar : 43 produits DRAFT, tous les avis Temu récupérés (journée, PC Windows)
 

@@ -15,6 +15,7 @@ tags: [tabouret-de-bar, seo, fiches-produits, titres]
 > 4. Le lot (« lot de 2 », « lot de 4 ») n'apparaît pas dans le titre : Raji l'affiche à côté du prix.
 > 5. Un mot-clé fort ne sert qu'un seul produit, pour qu'aucune fiche ne prenne les recherches d'une autre.
 > 6. Les matières restent exactes : simili cuir, effet rotin, teinte noyer.
+> 7. **Une fiche = une seule collection** (décision de Raji du 15/11) : le titre porte le mot-clé de SA collection (ex. « scandinave » pour une fiche rangée dans « Tabouret de bar scandinave »). `tb_produits.py` refuse un titre qui ne le porte pas. Pour viser une autre collection, on crée une copie de la fiche (`fiches-produits/_copies.md`).
 >
 > **Source** : `04_CERVEAU_NICHE_ET_SOURCING/Recherches/2026-11-02 — Mots-clés tabouret de bar (SEMrush FR).xlsx`, onglets « Fiches produits » et « Collections ». « (coll.) » signale le volume d'une collection.
 > **Le titre se modifie** dans la fiche `fiches-produits/<slug>.json` (champs `titre` et `seo_titre`).
@@ -23,24 +24,24 @@ tags: [tabouret-de-bar, seo, fiches-produits, titres]
 |---|---|---|---|
 | `tabouret-acacia-rond-75-cm` | Tabouret de bar rond en bois d'acacia 75 cm | 43 | rond 180 · 75 cm 260 |
 | `tabouret-bois-assise-selle-reglable` | Tabouret de bar en bois réglable, selle teinte noyer | 52 | bois réglable 100 · noyer 170 |
-| `tabouret-bois-simili-blanc-scandinave` | Tabouret de bar en bois avec dossier blanc 65 cm | 48 | en bois avec dossier 1 320 · 65 cm 170 |
-| `tabouret-cannage-bois-boucle-blanc-65-cm` | Tabouret de bar cannage et bouclette blanche 65 cm | 50 | cannage 140 · bouclette 140 |
-| `tabouret-cannage-chenille-noire` | Tabouret de bar cannage noir, assise chenille | 45 | cannage 140 · noir 3 670 (coll.) |
-| `tabouret-cannage-rotin-bois-66-cm` | Tabouret de bar cannage et bois teinte noyer 66 cm | 50 | cannage 140 · noyer 170 |
-| `tabouret-chenille-terracotta-65-cm-lot-4` | Tabouret de bar terracotta en chenille 65 cm | 44 | terracotta 320 · 65 cm 170 |
+| `tabouret-bois-simili-blanc-scandinave` | Tabouret de bar scandinave en bois avec dossier blanc | 53 | scandinave 1 540 (coll.) · en bois avec dossier 1 320 |
+| `tabouret-cannage-bois-boucle-blanc-65-cm` | Tabouret de bar blanc et bois, cannage et bouclette | 51 | blanc et bois 2 610 (coll.) · cannage 140 · bouclette 140 |
+| `tabouret-cannage-chenille-noire` | Tabouret de bar rotin cannage, assise chenille noire | 52 | rotin 2 390 (coll.) · cannage 140 |
+| `tabouret-cannage-rotin-bois-66-cm` | Tabouret de bar rotin cannage et bois teinte noyer | 50 | rotin 2 390 (coll.) · cannage 140 · noyer 170 |
+| `tabouret-chenille-terracotta-65-cm-lot-4` | Tabouret de bar terracotta en tissu chenille 65 cm | 50 | tissu 1 360 (coll.) · terracotta 320 · 65 cm 170 |
 | `tabouret-coque-tissu-beige` | Tabouret de bar réglable avec dossier, tissu beige | 50 | réglable avec dossier 360 · tissu beige 60 |
 | `tabouret-coussins-tissu-vert` | Tabouret de bar confortable avec dossier, tissu vert | 52 | confortable avec dossier 240 |
 | `tabouret-effet-rotin-accoudoirs-75-cm` | Tabouret de bar effet rotin avec accoudoirs 75 cm | 49 | avec dossier et accoudoir 120 · 75 cm 260 |
 | `tabouret-effet-rotin-pieds-noirs-75-cm` | Tabouret de bar tressé effet rotin 75 cm | 40 | tressé 130 · 75 cm 260 |
-| `tabouret-exterieur-accoudoirs-resine-grise-62-cm` | Tabouret de bar de jardin à accoudoirs, résine grise | 52 | de jardin 360 |
+| `tabouret-exterieur-accoudoirs-resine-grise-62-cm` | Tabouret de bar extérieur à accoudoirs, résine grise | 52 | extérieur 3 630 (coll.) |
 | `tabouret-exterieur-resine-tressee-acacia-100-cm` | Tabouret de bar extérieur en résine tressée et acacia | 53 | extérieur résine tressée 40 · extérieur 3 630 (coll.) |
 | `tabouret-industriel-carre-sans-dossier-lot-4` | Tabouret de bar métal industriel sans dossier 72 cm | 51 | métal industriel 290 · sans dossier 570 (coll.) |
 | `tabouret-industriel-noir-bois-sans-dossier` | Tabouret de bar style industriel noir et bois 71 cm | 51 | style industriel 280 · noir et bois 1 740 (coll.) |
 | `tabouret-lin-gris-accoudoirs-bois-80-cm` | Tabouret de bar 80 cm en tissu gris à accoudoirs | 48 | 80 cm 280 · tissu gris 90 |
 | `tabouret-metal-blanc-dossier-bois-75-cm` | Tabouret de bar blanc avec dossier bois, 75,5 cm | 48 | blanc avec dossier 70 · 75 cm 260 |
-| `tabouret-metal-noir-empilable-76-cm-lot-4` | Tabouret de bar empilable en métal noir 76 cm | 45 | empilable 240 · métal noir 120 |
-| `tabouret-osier-tresse-bois-lin-67-cm` | Tabouret de bar bois et tissu lin, dossier tressé | 49 | bois et tissu 250 |
-| `tabouret-plastique-noir-ajoure-65-cm` | Tabouret de bar design noir à dossier ajouré 65 cm | 50 | design noir 180 · 65 cm 170 |
+| `tabouret-metal-noir-empilable-76-cm-lot-4` | Tabouret de bar industriel empilable en métal noir | 50 | industriel 4 020 (coll.) · empilable 240 · métal noir 120 |
+| `tabouret-osier-tresse-bois-lin-67-cm` | Tabouret de bar en osier tressé, bois et lin | 44 | osier 1 120 (coll.) |
+| `tabouret-plastique-noir-ajoure-65-cm` | Tabouret de bar plastique noir à dossier ajouré 65 cm | 53 | plastique 770 (coll.) · 65 cm 170 |
 | `tabouret-pliant-bambou-61-cm` | Tabouret de bar pliant en bambou 61 cm | 38 | bambou 100 · pliant 4 530 (coll.) |
 | `tabouret-pliant-effet-rotin-marron-80-cm` | Tabouret de bar pliant extérieur effet rotin 80 cm | 50 | extérieur pliable 40 · 80 cm 280 |
 | `tabouret-pliant-noir-80-cm` | Tabouret de bar pliant noir 80 cm sans dossier | 46 | 80 cm 280 · sans dossier 570 (coll.) |
@@ -50,14 +51,14 @@ tags: [tabouret-de-bar, seo, fiches-produits, titres]
 | `tabouret-rotin-naturel-66-cm` | Tabouret de bar en rotin tressé naturel 66 cm | 45 | rotin tressé 40 · 65 cm rotin 60 |
 | `tabouret-scandinave-coque-blanche-69-cm` | Tabouret de bar scandinave blanc, pieds hêtre 69 cm | 51 | scandinave blanc 40 |
 | `tabouret-scandinave-coque-noire-hetre-69-cm` | Tabouret de bar scandinave noir et bois 69 cm | 45 | scandinave noir 50 |
-| `tabouret-simili-bordeaux-pied-dore-reglable` | Tabouret de bar bordeaux simili cuir, pied doré | 47 | bordeaux 70 · doré 180 |
+| `tabouret-simili-bordeaux-pied-dore-reglable` | Tabouret de bar rouge bordeaux simili cuir, pied doré | 53 | rouge 1 240 (coll.) · bordeaux 70 · doré 180 |
 | `tabouret-simili-cuir-marron` | Tabouret de bar simili cuir marron capitonné 66,5 cm | 52 | simili cuir 490 · cuir marron 200 |
 | `tabouret-simili-gris-chrome-accoudoirs` | Tabouret de bar gris chromé à accoudoirs, réglable | 50 | chromé 160 · gris simili cuir 40 |
 | `tabouret-simili-marron-vintage-reglable` | Tabouret de bar vintage marron vieilli, réglable | 48 | réglable vintage 60 · marron vieilli 70 |
 | `tabouret-simili-noir-dossier-ajoure` | Tabouret de bar noir réglable à dossier ajouré | 46 | noir réglable 70 |
 | `tabouret-simili-noir-pieds-dores` | Tabouret de bar simili cuir noir, pieds dorés | 45 | simili cuir noir 70 · doré 180 |
 | `tabouret-simili-rouge-reglable` | Tabouret de bar rouge matelassé réglable, pied chromé | 53 | rouge 1 240 (coll.) · chromé 160 |
-| `tabouret-teddy-creme-bois-accoudoirs-dores` | Tabouret de bar bouclette crème, accoudoirs dorés | 49 | bouclette 140 |
+| `tabouret-teddy-creme-bois-accoudoirs-dores` | Tabouret de bar scandinave bouclette, accoudoirs dorés | 54 | scandinave 1 540 (coll.) · bouclette 140 |
 | `tabouret-tissu-bleu-canard-accoudoirs-reglable` | Tabouret de bar bleu canard à accoudoirs, réglable | 50 | bleu canard 550 (coll.) · réglable avec accoudoir 30 |
 | `tabouret-tissu-lin-gris-clair` | Tabouret de bar tissu gris clair réglable | 41 | tissu réglable 60 · gris clair 50 |
 | `tabouret-transparent-coussin-blanc-pied-chrome-reglable` | Tabouret de bar transparent réglable, pied chromé | 49 | réglable transparent 30 · chromé 160 |
