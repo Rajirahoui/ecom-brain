@@ -34754,10 +34754,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": -16857
  },
  {
   "domaine": "trostis.store",
@@ -94502,7 +94503,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 619,
+  "rang": -16886,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:52:40+01:00",
   "par": "session principale (TT sans agent)"
@@ -99872,7 +99873,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 796,
+  "rang": -16871,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:05:23+01:00",
   "par": "session principale (TT sans agent)"
@@ -99899,7 +99900,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 797,
+  "rang": -16853,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:05:23+01:00",
   "par": "session principale (TT sans agent)"
@@ -100570,7 +100571,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 820,
+  "rang": -16897,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:08:49+01:00",
   "par": "session principale (TT sans agent)"
@@ -100626,7 +100627,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 822,
+  "rang": -16872,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:08:49+01:00",
   "par": "session principale (TT sans agent)"
@@ -100651,7 +100652,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 823,
+  "rang": -16868,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:08:49+01:00",
   "par": "session principale (TT sans agent)"
@@ -103453,7 +103454,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 919,
+  "rang": -16884,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:31:51+01:00",
   "par": "session principale (TT sans agent)"
@@ -103479,7 +103480,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 920,
+  "rang": -16875,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:31:51+01:00",
   "par": "session principale (TT sans agent)"
@@ -132001,7 +132002,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1771,
+  "rang": -16894,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:14:56+01:00",
   "par": "session principale (TT sans agent)"
@@ -132032,7 +132033,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1772,
+  "rang": -16888,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:14:56+01:00",
   "par": "session principale (TT sans agent)"
@@ -166613,6 +166614,829 @@
   "rang": -16953,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T10:38:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "vyleneus.com",
+  "produit": "Zip Pocket Training Pants",
+  "fiche": "https://vyleneus.com/products/zip-pocket-training-pants",
+  "prix": 59,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 12,
+   "fiches": 212,
+   "creation": "2026-09-29",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    6,
+    5,
+    6,
+    3,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16900,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:43:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mimooplush.com",
+  "produit": "Rey Lumi · El Consentidor",
+  "fiche": "https://mimooplush.com/products/rey-lumi",
+  "prix": 1699,
+  "devise": "MXN",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 12,
+   "fiches": 4,
+   "creation": "2026-09-27",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    9
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16899,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:43:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "olvisss.com",
+  "produit": "Demain+ | Débardeur de Compression Gainant",
+  "fiche": "https://olvisss.com/products/debardeur-compression-gainant",
+  "prix": 29.9,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 11,
+   "fiches": 1,
+   "creation": "2026-08-30",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    2,
+    2,
+    5,
+    7,
+    9
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16898,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:43:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "calzalette.com",
+  "produit": "Mocasines Flexibles para Caballero – Se Doblan, Pesan Poco y Combinan con Todo",
+  "fiche": "https://calzalette.com/products/mocasines-flexibles-para-caballero",
+  "prix": 137000,
+  "devise": "COP",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 11,
+   "fiches": 3,
+   "creation": "2026-09-11",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    14,
+    11,
+    5,
+    5,
+    7,
+    9,
+    4,
+    7,
+    9
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16896,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:43:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "teakenware.com",
+  "produit": "The Teakenware Nine",
+  "fiche": "https://teakenware.com/products/the-teakenware-nine",
+  "prix": 79.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 16,
+   "fiches": 1,
+   "creation": "2026-10-12",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    74,
+    7,
+    14,
+    16
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16895,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:43:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "theknitroomuk.com",
+  "produit": "Ralph Lauren Cable-Knit Quarter-Zip Jumper",
+  "fiche": "https://theknitroomuk.com/products/ralph-lauren-knit-jumper",
+  "prix": 49.99,
+  "devise": "GBP",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 11,
+   "fiches": 11,
+   "creation": "2026-10-11",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    5,
+    5,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16893,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:43:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "icasetify.com",
+  "produit": "iPhone Duo Ultra-Thin Aramid Fiber MagSafe Case",
+  "fiche": "https://icasetify.com/products/iphone-duo-ultra-thin-aramid-fiber-magsafe-case",
+  "prix": 99.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 13,
+   "fiches": 53,
+   "creation": "2026-10-18",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    5,
+    0,
+    4,
+    9
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16892,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:43:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "elhakimbio.com",
+  "produit": "Patchs Abdominaux pour soulager les problèmes du côlon, réduire les ballonnements et les gaz, améliorer la glycémie, affiner et raffermir la taille لصقات البطن \"لنحت الخصر وشده\"",
+  "fiche": "https://elhakimbio.com/products/patchs",
+  "prix": 6100,
+  "devise": "DZD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 63,
+   "creation": "2026-10-06",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    8,
+    9,
+    2,
+    5,
+    9
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16890,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:43:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "solomend.com",
+  "produit": "SoloMend Shoulder Recovery System",
+  "fiche": "https://solomend.com/products/shoulder-recovery-system",
+  "prix": 99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 26,
+   "fiches": 2,
+   "creation": "2026-09-05",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    7,
+    11,
+    3,
+    0,
+    1,
+    6,
+    7,
+    15
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16889,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:43:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "movek.store",
+  "produit": "Movek PlantarFlex™ – Soporte Plantar de Recuperación Activa",
+  "fiche": "https://movek.store/products/movek-plantarflex%E2%84%A2-soporte-plantar-de-recuperacion-activa",
+  "prix": 49990,
+  "devise": "ARS",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 12,
+   "fiches": 1,
+   "creation": "2026-10-02",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    6,
+    9,
+    23,
+    11,
+    14
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16885,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:43:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "brieford.com",
+  "produit": "Brieford™ Executive Full-Grain Leather Briefcase",
+  "fiche": "https://brieford.com/products/briefcase",
+  "prix": 214.95,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 21,
+   "fiches": 9,
+   "creation": "2026-09-19",
+   "w1": "2026-09-14",
+   "visites": 6237,
+   "courbe": [
+    9,
+    24,
+    46,
+    69,
+    17,
+    22,
+    5,
+    21,
+    28
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16883,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:43:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "concreteaura.co",
+  "produit": "ActiveSeal",
+  "fiche": "https://concreteaura.co/products/mold-stain-remover",
+  "prix": 14.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 15,
+   "fiches": 6,
+   "creation": "2026-09-25",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    8,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16882,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:43:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "si.zavili.com",
+  "produit": "ZAVILI® Cejlonski cimet 12:1 z MCT oljem — 30 kapsul",
+  "fiche": "https://si.zavili.com/products/zavili-cejlonski-cimet",
+  "prix": 29.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 23,
+   "fiches": 1,
+   "creation": "2026-08-23",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    6,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    19
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16881,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:43:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "akari-cookware.com",
+  "produit": "Poêle AKARI en titane – Pour une cuisson saine et sans accroche",
+  "fiche": "https://akari-cookware.com/products/poele-akari-en-titane-martele-la-poele-anti-adhesive-et-durable",
+  "prix": 59.9,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 16,
+   "fiches": 1,
+   "creation": "2026-10-23",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    6,
+    7,
+    8,
+    20
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16880,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:43:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "vanlaar-modehuis.nl",
+  "produit": "INGE | Zachte en comfortabele damestrui",
+  "fiche": "https://vanlaar-modehuis.nl/products/inge-zachte-en-comfortabele-damestrui",
+  "prix": 49.95,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 23,
+   "fiches": 744,
+   "creation": "2026-09-01",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    3,
+    4,
+    13,
+    12,
+    15,
+    23,
+    14,
+    20,
+    20
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16879,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:43:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "calmly.mx",
+  "produit": "Calmly | Dispositivo Inteligente Anti-Ronquidos",
+  "fiche": "https://calmly.mx/products/dispositivo-inteligente-anti-ronquidos-para-alivio-de-la-apnea-del-sueno",
+  "prix": 459,
+  "devise": "MXN",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 20,
+   "fiches": 3,
+   "creation": "2026-08-20",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    7,
+    2,
+    4,
+    21,
+    36,
+    36,
+    34,
+    35,
+    20,
+    13,
+    16
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16876,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:43:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "atenails.com",
+  "produit": "Bare Minimum",
+  "fiche": "https://atenails.com/products/bare-minimum",
+  "prix": 149,
+  "devise": "SEK",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 14,
+   "fiches": 12,
+   "creation": "2026-09-04",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    11,
+    11,
+    10,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16870,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:43:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "gooutletstore7cl.com",
+  "produit": "2 x Maya Verra Drenaje Linfático",
+  "fiche": "https://gooutletstore7cl.com/products/2-x-maya-verra-drenaje-linfatico",
+  "prix": 32990,
+  "devise": "CLP",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 6,
+   "creation": "2026-08-27",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    7,
+    3,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16869,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:43:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "levue.nl",
+  "produit": "Apex Focus - Maximale scherpte, totaal comfort",
+  "fiche": "https://levue.nl/products/apex-focus-maximale-scherpte-totaal-comfort",
+  "prix": 45,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 14,
+   "fiches": 5,
+   "creation": "2026-10-08",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    8,
+    10,
+    17,
+    16,
+    16
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16867,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:43:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "casalistasrl.com",
+  "produit": "Limpiador de parrillas electrico.",
+  "fiche": "https://casalistasrl.com/products/limpiador-de-parrillas-electrico",
+  "prix": 139900,
+  "devise": "ARS",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 14,
+   "fiches": 2,
+   "creation": "2026-09-07",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    5,
+    6,
+    10,
+    0,
+    5,
+    7,
+    14,
+    18
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16866,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:43:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "cleanbo.shop",
+  "produit": "Envase para Diluir 500ml",
+  "fiche": "https://cleanbo.shop/products/envase-para-diluir-500ml",
+  "prix": 99.25,
+  "devise": "MXN",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 17,
+   "fiches": 1,
+   "creation": "2026-10-21",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    0,
+    49,
+    100,
+    27
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16865,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:43:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "veranuva.com",
+  "produit": "Lima eléctrica para pies Veranuva™",
+  "fiche": "https://veranuva.com/products/oferta",
+  "prix": 29.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 19,
+   "fiches": 13,
+   "creation": "2026-08-18",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    2,
+    8,
+    4,
+    1,
+    4,
+    20,
+    38,
+    20
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16864,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:43:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "gooldengoose.com",
+  "produit": "Ball Star Uomo",
+  "fiche": "https://gooldengoose.com/products/ball-star-uomo",
+  "prix": 291,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 12,
+   "creation": "2026-09-30",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    2,
+    2,
+    2,
+    3,
+    8,
+    10,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16863,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:43:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lofia.shop",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "TRY",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 16,
+   "fiches": 1,
+   "creation": "2026-10-01",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    9,
+    9,
+    12,
+    10,
+    2,
+    8,
+    16
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16862,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:43:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "trikozathletic.com",
+  "produit": "Edelweiss Knit",
+  "fiche": "https://trikozathletic.com/products/edelweiss-knit",
+  "prix": 54.95,
+  "devise": "CHF",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 11,
+   "fiches": 74,
+   "creation": "2026-09-08",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    9,
+    2,
+    3,
+    25,
+    34,
+    17,
+    13,
+    17,
+    8,
+    9
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16861,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:43:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nelmya.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "MXN",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 22,
+   "fiches": 3,
+   "creation": "2026-10-05",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    0,
+    27,
+    20
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16859,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:43:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "galbea.re",
+  "produit": "Legging Galbe 3D™ – Lift & Lissant",
+  "fiche": "https://galbea.re/products/legging-galbe-3d",
+  "prix": 49.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 23,
+   "fiches": 4,
+   "creation": "2026-08-23",
+   "w1": "2026-08-24",
+   "visites": 0,
+   "courbe": [
+    6,
+    5,
+    6,
+    9,
+    14,
+    15,
+    15,
+    19,
+    18,
+    17,
+    17,
+    18
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16858,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:43:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "astavelle.com",
+  "produit": "Astaxanthin 12 mg, 2 Pouches + Free Storage Jar",
+  "fiche": "https://astavelle.com/products/astaxanthin-buy-2-get-1-free",
+  "prix": 49.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 12,
+   "fiches": 7,
+   "creation": "2026-10-01",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    6,
+    10,
+    12,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16856,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:43:21+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
