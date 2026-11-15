@@ -3,9 +3,24 @@
 // distinct des Chrome des autres sessions. Écrit <texte>.reponse.txt à côté ; un texte déjà répondu est sauté (reprise possible).
 // Lancer le Chrome : chrome.exe --remote-debugging-port=9280 --user-data-dir=%USERPROFILE%\.claude\chrome-chatgpt-devinettes https://chatgpt.com/
 // usage : node _Scripts/chatgpt_devinette.mjs <fichier.txt>...
-import { readFileSync, writeFileSync, existsSync, readdirSync, statSync } from 'fs';
+import { readFileSync, writeFileSync, existsSync, readdirSync, statSync, unlinkSync } from 'fs';
 import { join } from 'path';
+import { homedir } from 'os';
 const PORT = Number(process.env.DEVINETTE_PORT || 9280);
+
+// VERROU : un seul robot par Chrome. Le 15/11, deux passages ont piloté le même onglet en parallèle
+// (une session coupée avait laissé le sien tourner) : les réponses se sont croisées entre les textes.
+const VERROU = join(homedir(), '.claude', `devinette-${PORT}.lock`);
+if (existsSync(VERROU)) {
+  const pid = Number(readFileSync(VERROU, 'utf8'));
+  let vivant = false;
+  try { process.kill(pid, 0); vivant = true; } catch {}
+  if (vivant) { console.error(`ARRÊT : un autre robot (pid ${pid}) pilote déjà le Chrome ${PORT}. Arrêtez-le d'abord.`); process.exit(2); }
+}
+writeFileSync(VERROU, String(process.pid));
+const liberer = () => { try { if (readFileSync(VERROU, 'utf8') === String(process.pid)) unlinkSync(VERROU); } catch {} };
+process.on('exit', liberer);
+for (const s of ['SIGINT', 'SIGTERM']) process.on(s, () => { liberer(); process.exit(1); });
 const pause = ms => new Promise(r => setTimeout(r, ms));
 const SAISIE = 'textarea[name="prompt"], #prompt-textarea, [contenteditable="true"]';
 const REPONSES = '[data-message-role="assistant"], [data-message-author-role="assistant"], [data-markdown-text-style="assistant-message"]';
