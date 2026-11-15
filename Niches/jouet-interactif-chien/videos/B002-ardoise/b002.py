@@ -38,7 +38,7 @@ EQUIPE = ICI.parents[3] / '05_CERVEAU_META_ADS' / 'Equipe_Ads'
 W, H, FPS, N_IMAGES = 720, 1280, 30, 1230
 PROJET = 'TDN-B002-ardoise'
 
-PLAFOND = 560.0  # 15/11 : relevé de 545 à 560 sur le « ok » écrit de Raji (corrections produit + garçon). Ancien commentaire :          # crédits, toute la créa (clés + Grok + reprises). Relevé à 545 sur le « oui » écrit de Raji (14/11, 1A).
+PLAFOND = 620.0  # 15/11 nuit : 560 -> 620 sur l'autorisation écrite de Raji (« gaspille les crédits, je t'y autorise, fais juste la scène du bébé ») : réservé à P12. Avant : 560 (corrections produit + garçon). Ancien commentaire :          # crédits, toute la créa (clés + Grok + reprises). Relevé à 545 sur le « oui » écrit de Raji (14/11, 1A).
 SOLDE_PLANCHER = 20.0    # on ne descend jamais sous ce solde kie.ai
 PRIX_CLE = 4.0           # google/nano-banana-edit, kie.ai/pricing relevé le 14/11 (journal : 4,0 cr par image)
 PRIX_GROK_S = 4.5        # grok-imagine-video-1-5-preview 720p, par seconde (journal : 4,5 cr pour 1 s)
@@ -272,6 +272,10 @@ CONSIGNES_CLE['P14'] += ("ERASED LETTERS: at the top left of the board the first
 # seuls la main, le feutre et le dessin viennent de leur image source (codex_cles.py).
 PRODUIT_REF = {'P13': 552, 'P14': 609, 'P16': 755, 'P18': 893}
 
+# P12 (15/11 nuit) : Codex rapprochait la caméra (~15 % de zoom) en refaisant le décor ; cadrage imposé noir sur blanc.
+CONSIGNES_CLE['P12'] += ("FRAMING: exactly the same camera position, distance and lens as the first image: do NOT zoom in, do NOT crop "
+                         "closer; the glowing board, the blurry fingertip and the boy keep exactly the same size and position in the "
+                         "frame as in the first image (the top edge of the board at the same height, the boy's head the same size); ")
 def plan_de(i):
     return next(p for p in PLANS if p[1] <= i <= p[2])
 

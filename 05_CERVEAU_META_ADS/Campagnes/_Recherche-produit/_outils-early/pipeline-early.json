@@ -34070,10 +34070,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": -26984
  },
  {
   "domaine": "suchus.pl",
@@ -86355,7 +86356,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 339,
+  "rang": -26961,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:37:53+01:00",
   "par": "session principale (TT sans agent)"
@@ -86411,9 +86412,22 @@
   },
   "priorite": "coachs",
   "rang": -29595,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T16:37:53+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 95,
+   "lues": 95,
+   "plus_ancienne": "2026-11-11",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T04:11+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=paw-soul.us"
+  },
+  "revoir_le": "2026-12-11",
+  "note_meta": "trop jeune : 1re pub 11/11 (recherche exacte)"
  },
  {
   "domaine": "seynova.shop",
@@ -86667,7 +86681,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 350,
+  "rang": -26995,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:37:53+01:00",
   "par": "session principale (TT sans agent)"
@@ -86780,7 +86794,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 354,
+  "rang": -26983,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:37:53+01:00",
   "par": "session principale (TT sans agent)"
@@ -87094,9 +87108,21 @@
   },
   "priorite": "coachs",
   "rang": -29597,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T16:45:14+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 68,
+   "lues": 68,
+   "plus_ancienne": "2026-10-09",
+   "plus_1_mois": 14,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T04:11+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=marlovena.com"
+  },
+  "note_meta": "trop de tests : 900 inactives pour 68 actives ; boutique généraliste"
  },
  {
   "domaine": "hilumo.com.br",
@@ -88029,9 +88055,21 @@
   },
   "priorite": "coachs",
   "rang": -29599,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T16:49:08+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "lues": 0,
+   "plus_ancienne": null,
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T04:11+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=learndigitals.com"
+  },
+  "note_meta": "formation numérique (échecs)"
  },
  {
   "domaine": "soyargentinisimo.com",
@@ -88942,7 +88980,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 441,
+  "rang": -26960,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:08:37+01:00",
   "par": "session principale (TT sans agent)"
@@ -90760,7 +90798,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 504,
+  "rang": -26958,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:26:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -93809,7 +93847,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 610,
+  "rang": -26974,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:52:40+01:00",
   "par": "session principale (TT sans agent)"
@@ -94277,7 +94315,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 627,
+  "rang": -26991,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:52:40+01:00",
   "par": "session principale (TT sans agent)"
@@ -96794,7 +96832,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 706,
+  "rang": -26993,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T18:46:31+01:00",
   "par": "session principale (TT sans agent)"
@@ -96856,7 +96894,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 708,
+  "rang": -26989,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T18:46:31+01:00",
   "par": "session principale (TT sans agent)"
@@ -96885,7 +96923,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 709,
+  "rang": -26985,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T18:46:31+01:00",
   "par": "session principale (TT sans agent)"
@@ -96918,7 +96956,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 710,
+  "rang": -26972,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T18:46:31+01:00",
   "par": "session principale (TT sans agent)"
@@ -96946,7 +96984,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 711,
+  "rang": -26953,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T18:46:31+01:00",
   "par": "session principale (TT sans agent)"
@@ -97277,7 +97315,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 723,
+  "rang": -26980,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T18:46:31+01:00",
   "par": "session principale (TT sans agent)"
@@ -116966,7 +117004,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1307,
+  "rang": -26956,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:11:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -119952,7 +119990,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1409,
+  "rang": -26996,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:42:12+01:00",
   "par": "session principale (TT sans agent)"
@@ -119981,7 +120019,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1410,
+  "rang": -26987,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:42:12+01:00",
   "par": "session principale (TT sans agent)"
@@ -120904,8 +120942,8 @@
  },
  {
   "domaine": "yonura.com",
-  "produit": "Barra Coreana Anticaída Yonura",
-  "fiche": "https://yonura.com/products/yonura",
+  "produit": "Yonura — shampoing solide coréen anti-chute (triangle vert, 499 / 749 en monnaie locale)",
+  "fiche": "https://yonura.com/products/yonura2",
   "prix": 499,
   "devise": "MXN",
   "niche": "toutes",
@@ -120930,9 +120968,24 @@
   },
   "priorite": "coachs",
   "rang": -29598,
-  "statut": "a-valider",
+  "statut": "valide",
   "ajoute_le": "2026-11-14T21:57:52+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 74,
+   "lues": 74,
+   "plus_ancienne": "2026-09-19",
+   "plus_1_mois": 16,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T04:11+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=yonura.com"
+  },
+  "note_meta": "✅ Early (boutique, Amérique latine) : 74 actives, 1re pub 19/09, 16 > 1 mois, 0 > 3 mois ; inactives non visibles (hors UE) ; shampoing solide coréen anti-chute (triangle vert)",
+  "ae": "https://fr.aliexpress.com/item/1005010374364119.html",
+  "ae_comparaison": "même savon triangulaire vert + boîte triangle verte",
+  "valide_le": "2026-11-15"
  },
  {
   "domaine": "saludyciencia.lat",
@@ -121374,7 +121427,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1454,
+  "rang": -26965,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:02:41+01:00",
   "par": "session principale (TT sans agent)"
@@ -124292,7 +124345,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1530,
+  "rang": -26970,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:15:09+01:00",
   "par": "session principale (TT sans agent)"
@@ -124321,7 +124374,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1531,
+  "rang": -26966,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:15:09+01:00",
   "par": "session principale (TT sans agent)"
@@ -138506,9 +138559,21 @@
   },
   "priorite": "coachs",
   "rang": -30055,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-15T01:52:39+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 73,
+   "lues": 60,
+   "plus_ancienne": "2026-10-02",
+   "plus_1_mois": 6,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T04:11+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=canvoil.com"
+  },
+  "note_meta": "trop de tests : 276 inactives pour 73 actives (> 3×) ; tableaux muraux, 631 produits"
  },
  {
   "domaine": "anoutul.com",
@@ -138531,9 +138596,22 @@
   },
   "priorite": "coachs",
   "rang": -29596,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-15T01:56:38+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 117,
+   "lues": 110,
+   "plus_ancienne": "2026-11-09",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T04:11+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=anoutul.com"
+  },
+  "revoir_le": "2026-12-09",
+  "note_meta": "trop jeune : 1re pub 09/11"
  },
  {
   "domaine": "heyglitz.co",
@@ -138560,9 +138638,21 @@
   },
   "priorite": "coachs",
   "rang": -29594,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-15T01:56:38+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 134,
+   "lues": 120,
+   "plus_ancienne": "2026-10-06",
+   "plus_1_mois": 17,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T04:11+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=heyglitz.co"
+  },
+  "note_meta": "dates Early OK (1re 06/10, 17 > 1 mois) MAIS produits Snoopy (Peanuts) = marque de tiers → refus opérateur"
  },
  {
   "domaine": "getsleepyfox.com",
@@ -138585,9 +138675,22 @@
   },
   "priorite": "coachs",
   "rang": -29593,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-15T01:56:38+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "lues": 0,
+   "plus_ancienne": null,
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T04:11+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=getsleepyfox.com"
+  },
+  "revoir_le": "2026-11-29",
+  "note_meta": "0 pub sur le domaine"
  },
  {
   "domaine": "matildafashionboutique.com",
@@ -138618,9 +138721,22 @@
   },
   "priorite": "coachs",
   "rang": -29592,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-15T01:56:38+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "lues": 0,
+   "plus_ancienne": null,
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T04:11+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=matildafashionboutique.com"
+  },
+  "revoir_le": "2026-11-29",
+  "note_meta": "0 pub sur le domaine"
  },
  {
   "domaine": "mycharmi.com",
@@ -142426,6 +142542,752 @@
   "rang": -27453,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T04:01:50+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mimotuyo.com",
+  "produit": "Body de bebé personalizado – Hermanos con patas",
+  "fiche": "https://mimotuyo.com/products/n7530472833109",
+  "prix": 455.66,
+  "devise": "MXN",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p19",
+  "tt": {
+   "ads": 54,
+   "fiches": 55,
+   "creation": "2026-08-31",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    24,
+    30,
+    59,
+    58,
+    52
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -27000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T04:12:30+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "snqkpu-w0.myshopify.com",
+  "produit": "DETOX360° — 30 يوم لجسم جديد",
+  "fiche": "https://snqkpu-w0.myshopify.com/products/detox-360",
+  "prix": 199,
+  "devise": "MAD",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p19",
+  "tt": {
+   "ads": 54,
+   "fiches": 1,
+   "creation": "2026-08-29",
+   "w1": "2026-08-24",
+   "visites": 2117,
+   "courbe": [
+    5,
+    7,
+    11,
+    9,
+    12,
+    23,
+    28,
+    32,
+    30,
+    11,
+    14,
+    53
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -26999,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T04:12:30+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "euro-buy.lt",
+  "produit": "Aukščiausios kokybės sulankstomos aliuminio kopėčios – 3 pakopų",
+  "fiche": "https://euro-buy.lt/products/premium-sklopive-aluminijske-ljestve-3-stepenice",
+  "prix": 24.99,
+  "devise": "EUR",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p19",
+  "tt": {
+   "ads": 54,
+   "fiches": 305,
+   "creation": "2026-08-20",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    1,
+    1,
+    1,
+    5,
+    9,
+    17,
+    57,
+    69,
+    78,
+    107,
+    101,
+    51,
+    68
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -26998,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T04:12:30+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "findesiner.com",
+  "produit": "🎄Christmas Gift🎁 Cozy Wearable Heated Blanket with Foot Pocket | Sherpa-Lined Comfort & Auto Shut-Off",
+  "fiche": "https://findesiner.com/products/%F0%9F%8E%84christmas-gift%F0%9F%8E%81-cozy-wearable-heated-blanket-with-foot-pocket-sherpa-lined-comfort-auto-shut-off-%E5%89%AF%E6%9C%AC",
+  "prix": 35,
+  "devise": "USD",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p19",
+  "tt": {
+   "ads": 54,
+   "fiches": 116,
+   "creation": "2026-08-22",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    16,
+    9,
+    49,
+    50,
+    63,
+    91,
+    45,
+    33,
+    26,
+    46
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -26997,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T04:12:30+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "trueroot.shop",
+  "produit": "Alpha Gummies 10 in 1 Shilajit",
+  "fiche": "https://trueroot.shop/products/alpha-gummies-10-in-1-shilajit",
+  "prix": 35,
+  "devise": "USD",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p19",
+  "tt": {
+   "ads": 54,
+   "fiches": 2,
+   "creation": "2026-09-16",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    2,
+    67
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -26994,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T04:12:30+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "herbal.sadaneg.shop",
+  "produit": "Seoul 1988 Glow",
+  "fiche": "https://herbal.sadaneg.shop/products/seoul1",
+  "prix": 700,
+  "devise": "EGP",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p19",
+  "tt": {
+   "ads": 54,
+   "fiches": 31,
+   "creation": "2026-08-18",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    22,
+    25,
+    27,
+    39,
+    50,
+    62,
+    57,
+    48,
+    48,
+    52,
+    53
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -26992,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T04:12:30+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "sofiaandspritz.store",
+  "produit": "Dust Bag",
+  "fiche": "https://sofiaandspritz.store/products/dust-bag",
+  "prix": 0,
+  "devise": "EUR",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p19",
+  "tt": {
+   "ads": 53,
+   "fiches": 148,
+   "creation": "2026-08-24",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    34,
+    42
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -26990,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T04:12:30+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lacasanoastra.com",
+  "produit": "Plasturi DiabetConfort™ – Confort pentru Picioarele Diabeticilor",
+  "fiche": "https://lacasanoastra.com/products/plasturi-diabetconfort%E2%84%A2-confort-pentru-picioarele-diabeticilor",
+  "prix": 79,
+  "devise": "RON",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p19",
+  "tt": {
+   "ads": 53,
+   "fiches": 16,
+   "creation": "2026-09-19",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    10,
+    8,
+    10,
+    23,
+    49,
+    40,
+    52,
+    42
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -26988,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T04:12:30+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ruveo.shop",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p19",
+  "tt": {
+   "ads": 53,
+   "fiches": 8,
+   "creation": "2026-09-11",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    22,
+    18,
+    33,
+    55,
+    106,
+    87,
+    70,
+    60,
+    72,
+    47
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -26986,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T04:12:30+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tryelyrashop.com",
+  "produit": "ELYRA Lifur+ – lifrarstuðningur, 60 hylki",
+  "fiche": "https://tryelyrashop.com/products/elyra-lifur-60-hylki",
+  "prix": 7990,
+  "devise": "ISK",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p19",
+  "tt": {
+   "ads": 53,
+   "fiches": 6,
+   "creation": "2026-09-18",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    6,
+    4,
+    0,
+    0,
+    0,
+    5,
+    8,
+    33,
+    37
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -26981,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T04:12:30+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "veraintima.com",
+  "produit": "Bombachas absorbentes a prueba de fugas",
+  "fiche": "https://veraintima.com/products/vera-intima-bombachas-antifugas-12jfh",
+  "prix": 49900,
+  "devise": "ARS",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p19",
+  "tt": {
+   "ads": 53,
+   "fiches": 1,
+   "creation": "2026-09-16",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    13,
+    10,
+    47,
+    83,
+    89,
+    46,
+    34,
+    23,
+    47,
+    46
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -26979,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T04:12:30+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "sonelle.store",
+  "produit": "Butterfly Clip-On Earbuds",
+  "fiche": "https://sonelle.store/products/earbuds",
+  "prix": 39.99,
+  "devise": "USD",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p19",
+  "tt": {
+   "ads": 53,
+   "fiches": 1,
+   "creation": "2026-10-02",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    5,
+    3,
+    0,
+    0,
+    8,
+    23,
+    46
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -26978,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T04:12:30+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lovimoda.com.br",
+  "produit": "Calça Pantalona Alfaiataria",
+  "fiche": "https://lovimoda.com.br/products/calca-pantalona-alfaiataria",
+  "prix": 59,
+  "devise": "BRL",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p19",
+  "tt": {
+   "ads": 52,
+   "fiches": 100,
+   "creation": "2026-09-25",
+   "w1": "2026-10-05",
+   "visites": 1357,
+   "courbe": [
+    12,
+    21,
+    38,
+    45,
+    41,
+    50
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -26977,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T04:12:30+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "2c0m0z-cm.myshopify.com",
+  "produit": "NeuraZenX – Soporte Integral del Sistema Nervioso",
+  "fiche": "https://2c0m0z-cm.myshopify.com/products/neurazenx-soporte-integral-del-sistema-nervioso",
+  "prix": 109900,
+  "devise": "COP",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p19",
+  "tt": {
+   "ads": 52,
+   "fiches": 11,
+   "creation": "2026-10-05",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    18,
+    41,
+    63,
+    67,
+    61,
+    66
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -26975,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T04:12:30+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kireichile.shop",
+  "produit": "KIREI Body Towel — Toalla Exfoliante Japonesa",
+  "fiche": "https://kireichile.shop/products/kirei-body-towel-toalla-de-ducha-exfoliante-japonesa",
+  "prix": 26990,
+  "devise": "CLP",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p19",
+  "tt": {
+   "ads": 52,
+   "fiches": 1,
+   "creation": "2026-09-17",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    14,
+    19,
+    32,
+    40,
+    45,
+    56,
+    54,
+    52
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -26973,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T04:12:30+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "luno-japan.myshopify.com",
+  "produit": "LUNO™ Pro",
+  "fiche": "https://luno-japan.myshopify.com/products/luno-pro",
+  "prix": 9550,
+  "devise": "JPY",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p19",
+  "tt": {
+   "ads": 52,
+   "fiches": 2,
+   "creation": "2026-08-28",
+   "w1": "2026-08-24",
+   "visites": 5369,
+   "courbe": [
+    5,
+    2,
+    1,
+    12,
+    17,
+    22,
+    30,
+    38,
+    39,
+    42,
+    46,
+    51
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -26971,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T04:12:30+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "fleecesociety.com",
+  "produit": "the secret sheers — fleece-lined sheer tights",
+  "fiche": "https://fleecesociety.com/products/the-secret-sheers-fleece-lined-tights",
+  "prix": 29.99,
+  "devise": "USD",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p19",
+  "tt": {
+   "ads": 52,
+   "fiches": 8,
+   "creation": "2026-08-31",
+   "w1": "2026-08-31",
+   "visites": 286,
+   "courbe": [
+    28,
+    53,
+    29,
+    15,
+    55,
+    60,
+    67,
+    78,
+    60,
+    57,
+    53
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -26969,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T04:12:30+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "myclaritypro.co",
+  "produit": "ClarityPro",
+  "fiche": "https://myclaritypro.co/products/claritypro",
+  "prix": 69,
+  "devise": "GBP",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p19",
+  "tt": {
+   "ads": 52,
+   "fiches": 2,
+   "creation": "2026-09-12",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    20,
+    32,
+    52
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -26968,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T04:12:30+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kormant.com",
+  "produit": "KORMANT™ Bakır Manyetik Bileklik",
+  "fiche": "https://kormant.com/products/kormant%E2%84%A2-bakir-manyetik-bileklik",
+  "prix": 1499.99,
+  "devise": "TRY",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p19",
+  "tt": {
+   "ads": 52,
+   "fiches": 6,
+   "creation": "2026-08-22",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    15,
+    15,
+    15,
+    22,
+    32,
+    51,
+    42,
+    52
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -26964,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T04:12:30+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "zivetttaaa.store",
+  "produit": "Zivetta Teeth Whitening Tablets",
+  "fiche": "https://zivetttaaa.store/products/zivetta-teeth-whitening-tablets",
+  "prix": 34,
+  "devise": "AUD",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p19",
+  "tt": {
+   "ads": 52,
+   "fiches": 8,
+   "creation": "2026-10-02",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    22,
+    42,
+    56,
+    10,
+    55,
+    12,
+    37
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -26963,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T04:12:30+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "uvogt.myshopify.com",
+  "produit": "MULTICOLLAGEN PROTEIN™ 5 Tipos de Colágeno para Piel, Cabello, Uñas y Articulaciones",
+  "fiche": "https://uvogt.myshopify.com/products/multicollagen-protein",
+  "prix": 207,
+  "devise": "GTQ",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p19",
+  "tt": {
+   "ads": 52,
+   "fiches": 8,
+   "creation": "2026-09-19",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    11,
+    20,
+    50,
+    43,
+    3,
+    0,
+    11,
+    27,
+    21
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -26962,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T04:12:30+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "bellasoft.com.tr",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "TRY",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p19",
+  "tt": {
+   "ads": 52,
+   "fiches": 1,
+   "creation": "2026-09-30",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    6,
+    49,
+    60,
+    60,
+    52,
+    53
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -26959,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T04:12:30+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "flieria.de",
+  "produit": "Küchenhelfer-Set aus Akazienholz",
+  "fiche": "https://flieria.de/products/kuechenhelfer-set-akazienholz",
+  "prix": 44.99,
+  "devise": "EUR",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p19",
+  "tt": {
+   "ads": 52,
+   "fiches": 18,
+   "creation": "2026-09-04",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    7,
+    12,
+    16,
+    20,
+    19,
+    22,
+    18,
+    26,
+    38,
+    51
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -26957,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T04:12:30+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "rullat.se",
+  "produit": "Köttbulleskeden – Inga Kladdiga Händer",
+  "fiche": "https://rullat.se/products/kottbulleskeden-inga-kladdiga-hander",
+  "prix": 299,
+  "devise": "SEK",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p19",
+  "tt": {
+   "ads": 51,
+   "fiches": 7,
+   "creation": "2026-09-19",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    6,
+    10,
+    20,
+    45,
+    41,
+    32,
+    23,
+    28,
+    49
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -26954,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T04:12:30+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
