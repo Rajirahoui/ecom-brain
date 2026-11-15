@@ -35,6 +35,25 @@ ADO = ("(2) the girl becomes the teenage boy of the reference image: slim, about
        "boyish shoulders and arms, a plain heather-grey hoodie and light-grey sweatpants, white socks; his hands are slim boy's hands "
        "with short natural nails, NO nail polish, no rings; he makes exactly her movements. Where only part of her is visible "
        "(hair from behind, hands, legs), only that same part is visible, as his.")
+# 15/11 nuit, leçons des 4 premiers morceaux (validés par Raji) :
+# - S02 : avec l'image de l'ado en référence, l'outil lui a fait des cheveux COURTS (Raji : « on n'avait pas convenu ça ») ->
+#   ado sans image de référence, cheveux gardés EXACTEMENT comme dans la source (longueur, coiffure), seule la couleur change ;
+# - S04 : avec l'image de la main en référence, une 2e main d'homme est apparue -> plus d'image de main en référence.
+ADO2 = ("(2) the girl becomes a slim teenage boy, WITHOUT changing her hair: her hair keeps exactly the same length, the same "
+        "style and the same movement as in the original (long and straight), only its colour becomes light brown; boyish "
+        "shoulders and arms, a plain heather-grey hoodie and light-grey sweatpants, white socks; his hands are slim boy's hands "
+        "with short natural nails, NO nail polish, no rings; he makes exactly her movements. Where only part of her is visible "
+        "(hair from behind, hands, legs), only that same part is visible, as his; no face appears where the original shows none.")
+# 15/11 nuit, Raji : « non, tu mets des cheveux longs d'HOMME, et pas de la même couleur que les cheveux de la fille ».
+ADO3 = ("(2) the girl becomes OUR teenage boy, the boy of the reference image: slim, about 15 years old, with LONG MEN'S HAIR: a "
+        "boy's haircut grown long, down to his shoulders, straight and natural, parted in the middle, light chestnut-brown exactly "
+        "like the reference image, a colour clearly different from the girl's hair; never short hair, never the girl's hairstyle "
+        "or colour. Boyish shoulders and arms, a plain heather-grey hoodie and light-grey sweatpants, white socks; his hands are slim "
+        "boy's hands with short natural nails, NO nail polish, no rings; he makes exactly her movements. Where only part of her is "
+        "visible (hair from behind, hands, legs), only that same part is visible, as his; no face appears where the original shows none.")
+MAIN_HOMME2 = ("(2) the hand that draws or holds the board is a man's hand: fair skin, short natural nails, no nail polish, no rings, "
+               "no bracelet, no watch, with a royal-blue sleeve where a sleeve is visible; it makes exactly the same movements. There are "
+               "exactly as many hands as in the original, in the same places: no extra hand, no head or face ever enters the frame.")
 HABILLEE = (" (3) the black-and-white picture of a woman under the board and every glowing line traced or coloured over it show her "
             "fully dressed in a long, loose, modest dress with long sleeves, coloured in blue where it is coloured, exactly like the "
             "dressed woman of the reference image; no nudity at all.")
@@ -45,12 +64,13 @@ MORCEAUX = {   # nom : (première image, dernière image, consigne, image de ré
     'S04': (244, 414, DEBUT + MAIN_HOMME + FIN, M / 'main-homme.png'),
     'S05-S06': (415, 538, DEBUT + MAIN_HOMME + FIN, M / 'main-homme.png'),
     'S07-S09': (539, 610, DEBUT + ADO + FIN, None),   # test du 15/11, déjà fait
-    'S10': (611, 760, DEBUT + MAIN_HOMME + HABILLEE + FIN, b003.CLES / 'cle-0760.png'),
-    'S11': (761, 813, DEBUT + MAIN_HOMME + HABILLEE + FIN, b003.CLES / 'cle-0761.png'),
-    'S12-S14': (814, 946, DEBUT + ADO + FIN, M / 'tete-ado.png'),
-    'S15-S16': (947, 1017, DEBUT + ADO + (" The adult hand in a dark sleeve that hands him the markers is a man's hand in a "
-                                          "royal-blue sleeve, no rings.") + FIN, M / 'tete-ado.png'),
-    'S17-S19': (1018, 1130, DEBUT + ADO + FIN, M / 'tete-ado.png'),
+    # S10-S11 : la référence est une clé de la même scène (dessin habillé), pas une main ni une tête.
+    'S10': (611, 760, DEBUT + MAIN_HOMME2 + HABILLEE + FIN, b003.CLES / 'cle-0760.png'),
+    'S11': (761, 813, DEBUT + MAIN_HOMME2 + HABILLEE + FIN, b003.CLES / 'cle-0761.png'),
+    'S12-S14': (814, 946, DEBUT + ADO3 + FIN, M / 'tete-ado.png'),
+    'S15-S16': (947, 1017, DEBUT + ADO3 + (" The adult hand in a dark sleeve that hands him the markers is a man's hand in a "
+                                           "royal-blue sleeve, no rings.") + FIN, M / 'tete-ado.png'),
+    'S17-S19': (1018, 1130, DEBUT + ADO3 + FIN, M / 'tete-ado.png'),
 }
 NEGATIF = ("subtitles, captions, text, letters, words, red nail polish, painted nails, rings, extra fingers, deformed hands, "
            "nudity, bare breasts, blurry")
