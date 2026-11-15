@@ -101063,7 +101063,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 837,
+  "rang": -15778,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:08:49+01:00",
   "par": "session principale (TT sans agent)"
@@ -126518,7 +126518,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1579,
+  "rang": -15754,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:32:18+01:00",
   "par": "session principale (TT sans agent)"
@@ -127811,7 +127811,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1624,
+  "rang": -15791,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:37:15+01:00",
   "par": "session principale (TT sans agent)"
@@ -130633,7 +130633,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1722,
+  "rang": -15779,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:01:46+01:00",
   "par": "session principale (TT sans agent)"
@@ -132717,7 +132717,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1796,
+  "rang": -15793,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:14:56+01:00",
   "par": "session principale (TT sans agent)"
@@ -132746,7 +132746,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1797,
+  "rang": -15776,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:14:56+01:00",
   "par": "session principale (TT sans agent)"
@@ -132772,7 +132772,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1798,
+  "rang": -15753,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:14:56+01:00",
   "par": "session principale (TT sans agent)"
@@ -136623,7 +136623,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -22000,
+  "rang": -15792,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T00:43:41+01:00",
   "par": "session principale (TT sans agent)"
@@ -177050,6 +177050,1076 @@
   "rang": -15853,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T11:33:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "basaurus.pl",
+  "produit": "Busaurus™ – Wybielająca pasta do zębów z niacynamidem",
+  "fiche": "https://basaurus.pl/products/busaurus",
+  "prix": 129.99,
+  "devise": "PLN",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 24,
+   "fiches": 1,
+   "creation": "2026-09-13",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    4,
+    8,
+    10,
+    12,
+    13,
+    14,
+    16,
+    16,
+    16
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15800,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:38:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mahjiva.com",
+  "produit": "Cocktail Social Clubs Mahjong Set",
+  "fiche": "https://mahjiva.com/products/cocktail-social-clubs-mahjong-set",
+  "prix": 359,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 16,
+   "fiches": 24,
+   "creation": "2026-08-29",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    13
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15799,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:38:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "alyaduatr.com",
+  "produit": "Drape Detaylı Alvera Abiye",
+  "fiche": "https://alyaduatr.com/products/alvera-drape-detayli-boncuk-islemeli-sifon-tesettur-abiye",
+  "prix": 6990,
+  "devise": "TRY",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 19,
+   "fiches": 114,
+   "creation": "2026-09-13",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    0,
+    0,
+    0,
+    19,
+    31,
+    17,
+    15,
+    18,
+    19
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15798,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:38:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "archdawn.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 21,
+   "fiches": null,
+   "creation": "2026-10-13",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    67,
+    12,
+    32
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15797,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:38:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "hishinantipigment.com",
+  "produit": "Hishin Anti Pigment Cream",
+  "fiche": "https://hishinantipigment.com/products/hishin-anti-pigment-cream-1-bottle",
+  "prix": 208,
+  "devise": "MYR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 17,
+   "fiches": 1,
+   "creation": "2026-08-28",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    6,
+    5,
+    4,
+    0,
+    0,
+    0,
+    0,
+    17,
+    18
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15796,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:38:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "plusandpeaty.com",
+  "produit": "Plus Size Flare Yoga Pants",
+  "fiche": "https://plusandpeaty.com/products/plus-size-flare-yoga-pants",
+  "prix": 800,
+  "devise": "EGP",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 12,
+   "fiches": 1,
+   "creation": "2026-10-16",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    10,
+    11,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15795,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:38:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "shopdevin.store",
+  "produit": "FULL SET TRACKSUIT | Unisex",
+  "fiche": "https://shopdevin.store/products/full-set-tracksuit-1",
+  "prix": 49.9,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 11,
+   "fiches": 18,
+   "creation": "2026-09-08",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    10,
+    9,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15794,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:38:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lasuji.com",
+  "produit": "【肌膚再生系列】煥膚套組",
+  "fiche": "https://lasuji.com/products/%E8%82%8C%E8%86%9A%E5%86%8D%E7%94%9F%E7%B3%BB%E5%88%97-%E7%85%A5%E8%86%9A%E5%A5%97%E7%B5%84",
+  "prix": 1324,
+  "devise": "HKD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 17,
+   "fiches": 6,
+   "creation": "2026-08-17",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    16,
+    15
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15790,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:38:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "jambomart.shop",
+  "produit": "360° Adjustable Bike & Scooter Phone Holder",
+  "fiche": "https://jambomart.shop/products/360-phone-holder-pikipiki",
+  "prix": 69000,
+  "devise": "TZS",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 11,
+   "fiches": 8,
+   "creation": "2026-08-17",
+   "w1": "2026-08-17",
+   "visites": 0,
+   "courbe": [
+    4,
+    3,
+    12,
+    10,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    9,
+    7,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15789,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:38:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "goldiebody.com",
+  "produit": "Goldie Body Lipstick for Mature Lips",
+  "fiche": "https://goldiebody.com/products/goldie-body-lipstick-for-mature-lips",
+  "prix": 26.9,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 16,
+   "fiches": 3,
+   "creation": "2026-09-24",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    17,
+    34,
+    36,
+    14,
+    0,
+    0,
+    0,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15788,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:38:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "scerene.us",
+  "produit": "BB Lounge Shorts",
+  "fiche": "https://scerene.us/products/bb-lounge-shorts",
+  "prix": 70,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 18,
+   "fiches": 20,
+   "creation": "2026-08-20",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    2,
+    0,
+    2,
+    2,
+    2,
+    4,
+    3,
+    6,
+    7,
+    5,
+    6
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15787,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:38:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "intentionselfcare.com",
+  "produit": "Peace of mind",
+  "fiche": "https://intentionselfcare.com/products/peace-of-mind",
+  "prix": 49.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 26,
+   "fiches": 1,
+   "creation": "2026-09-12",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    28,
+    29,
+    29
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15786,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:38:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "voralixs.com",
+  "produit": "VORALIXS Fırça – 9 Başlıklı Elektrikli Temizlik Fırçası",
+  "fiche": "https://voralixs.com/products/voralixs-firca-9-baslikli-elektrikli-temizlik-fircasi",
+  "prix": 1499,
+  "devise": "TRY",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 14,
+   "fiches": 1,
+   "creation": "2026-09-01",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    15
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15785,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:38:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lamuahome.com",
+  "produit": "Royal Mavi Çiçek ve Kuş Sunum Seti — Runner + Supla + Bardak Altlığı + Kırlent",
+  "fiche": "https://lamuahome.com/products/royal-mavi-cicek-ve-kus-sunum-seti-runner-supla-bardak-altligi-kirlent",
+  "prix": 1555,
+  "devise": "TRY",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 13,
+   "fiches": 322,
+   "creation": "2026-08-19",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    20,
+    21,
+    17,
+    16,
+    14,
+    4,
+    4,
+    10,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15784,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:38:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "smilendsleep.shop",
+  "produit": "Confy Pillow",
+  "fiche": "https://smilendsleep.shop/products/confy-pillow",
+  "prix": 59.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 21,
+   "fiches": 14,
+   "creation": "2026-09-04",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    12,
+    15,
+    10,
+    22
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15783,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:38:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "scandisafe.se",
+  "produit": "Värdeficka",
+  "fiche": "https://scandisafe.se/products/dold-ficka",
+  "prix": 399,
+  "devise": "SEK",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 17,
+   "fiches": 3,
+   "creation": "2026-08-31",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    4,
+    4,
+    6,
+    9,
+    9,
+    9,
+    4,
+    9,
+    10,
+    15,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15782,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:38:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tw.foodartstore.com",
+  "produit": "增高寶",
+  "fiche": "https://tw.foodartstore.com/products/optigrow",
+  "prix": 439,
+  "devise": "TWD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 17,
+   "fiches": 43,
+   "creation": "2026-09-17",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    12,
+    14,
+    14,
+    14,
+    15,
+    13,
+    14
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15781,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:38:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "dianecampbelljewellery.com",
+  "produit": "Blossom Copper Bracelet",
+  "fiche": "https://dianecampbelljewellery.com/products/blossom-copper-bracelet",
+  "prix": 70.99,
+  "devise": "AUD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 128,
+   "creation": "2026-10-07",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    24,
+    25,
+    14,
+    5
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15780,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:38:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "trybriskwell.com",
+  "produit": "From Debt to Wealth — by Owen Pierce",
+  "fiche": "https://trybriskwell.com/products/from-debt-to-wealth-by-owen-pierce",
+  "prix": 34.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 22,
+   "fiches": 3,
+   "creation": "2026-09-20",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    10,
+    2,
+    5,
+    18,
+    6,
+    15
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15777,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:38:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "myhemiores.com",
+  "produit": "Bracelete Hemiores® em Hematite",
+  "fiche": "https://myhemiores.com/products/bracelete-hemiores",
+  "prix": 49.9,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 12,
+   "fiches": 6,
+   "creation": "2026-09-24",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    9,
+    15,
+    36,
+    13
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15775,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:38:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "essentialhaven.se",
+  "produit": "Essential Haven Hållningsbh",
+  "fiche": "https://essentialhaven.se/products/essential-haven-posture-bra",
+  "prix": 395,
+  "devise": "SEK",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 21,
+   "fiches": 2,
+   "creation": "2026-08-20",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    1,
+    2,
+    0,
+    5,
+    8,
+    4,
+    5,
+    6,
+    2,
+    1,
+    1,
+    14
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15774,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:38:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "sa.beauty-era.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "KWD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 19,
+   "fiches": 100,
+   "creation": "2026-08-17",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    5,
+    7,
+    11,
+    18
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15773,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:38:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "hearwelllabs.com",
+  "produit": "Hear Well",
+  "fiche": "https://hearwelllabs.com/products/hear-well",
+  "prix": 34.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 11,
+   "fiches": 3,
+   "creation": "2026-09-09",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    6,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15772,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:38:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "cortova.co.za",
+  "produit": "Oralhoe Fresh breath",
+  "fiche": "https://cortova.co.za/products/oralhoe-fresh-breath",
+  "prix": 350,
+  "devise": "ZAR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 14,
+   "fiches": 16,
+   "creation": "2026-10-10",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    4,
+    5
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15771,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:38:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "novadropping.com",
+  "produit": "Crema Time Reverse - Absorción Rápida 50g",
+  "fiche": "https://novadropping.com/products/reverse-fast-absorbing-cream-50g",
+  "prix": 34.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 15,
+   "fiches": 1,
+   "creation": "2026-08-27",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    5,
+    3,
+    0,
+    0,
+    8
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15770,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:38:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "eviajune.com",
+  "produit": "Girls’ Layered Tutu Skirt – Ruffled Party & Ballet Dress-Up",
+  "fiche": "https://eviajune.com/products/girls-tiered-tutu-skirt-with-ruffled-hem-and-elastic-waistband",
+  "prix": 29.9,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 15,
+   "fiches": 78,
+   "creation": "2026-09-21",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    48,
+    41,
+    18,
+    12,
+    13
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15769,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:38:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "caripelayesosjeanes.myshopify.com",
+  "produit": "Mascara Don Encías | CARIPELA®",
+  "fiche": "https://caripelayesosjeanes.myshopify.com/products/pasamontanas-con-cara-nieve-y-esqui",
+  "prix": 41990,
+  "devise": "ARS",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 8,
+   "creation": "2026-10-09",
+   "w1": "2026-10-12",
+   "visites": 395,
+   "courbe": [
+    8,
+    11,
+    12,
+    18,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15768,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:38:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "bamburelief.de",
+  "produit": "BambuRelief™ Kniebandage - Natürliche Schmerzlinderung bei schmerzenden Knien",
+  "fiche": "https://bamburelief.de/products/bamburelief-kniestutze-naturliche-schmerzlinderung-bei-schmerzenden-knien",
+  "prix": 31.95,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 21,
+   "fiches": 5,
+   "creation": "2026-09-12",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    2,
+    0,
+    0,
+    0,
+    0,
+    7,
+    18,
+    20
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15767,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:38:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ths8fv-vw.myshopify.com",
+  "produit": "Spray Multifonction pour Entretenir et Protéger vos Mécanismes 200ML",
+  "fiche": "https://ths8fv-vw.myshopify.com/products/spray-multifonction-pour-entretenir-et-proteger-vos-mecanismes-200-mil",
+  "prix": 12000,
+  "devise": "XOF",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 12,
+   "fiches": 7,
+   "creation": "2026-09-27",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    2,
+    6,
+    4,
+    8,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15765,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:38:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "carolinaroca.es",
+  "produit": "Elisa • Abrigo Largo De Espiga Con Ribete De Terciopelo",
+  "fiche": "https://carolinaroca.es/products/elisa-abrigo-largo-de-espiga-con-ribete-de-terciopelo",
+  "prix": 64.95,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 16,
+   "fiches": 113,
+   "creation": "2026-09-05",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    3,
+    2,
+    7,
+    3,
+    8,
+    7,
+    4,
+    8,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15764,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:38:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "elrincondelpaisa.shop",
+  "produit": "Carillas Dentales Removibles Superior e Inferior",
+  "fiche": "https://elrincondelpaisa.shop/products/carillas-dentales-removibles",
+  "prix": 99900,
+  "devise": "COP",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 27,
+   "fiches": 3,
+   "creation": "2026-10-22",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    7,
+    4,
+    18
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15763,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:38:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "spiritssellect.com",
+  "produit": "SpiritsSelect Sets",
+  "fiche": "https://spiritssellect.com/products/spiritsluxes-experience-set",
+  "prix": 119,
+  "devise": "AUD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 25,
+   "fiches": 13,
+   "creation": "2026-09-29",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    8,
+    10,
+    0,
+    12,
+    17,
+    24
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15762,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:38:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "donvellor.store",
+  "produit": "Pull Cotton .100",
+  "fiche": "https://donvellor.store/products/official-resale",
+  "prix": 48.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 15,
+   "fiches": 445,
+   "creation": "2026-09-07",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    1,
+    3,
+    15,
+    15,
+    15,
+    15,
+    15,
+    15,
+    15
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15761,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:38:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "umigrove.com",
+  "produit": "Women's Hooded Plush Fleece Button Jacket",
+  "fiche": "https://umigrove.com/products/womens-hooded-button-down-jacket",
+  "prix": 9.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 15,
+   "fiches": 16,
+   "creation": "2026-09-08",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    4,
+    6,
+    15,
+    15
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15759,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:38:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "celiorak.shop",
+  "produit": "7-Color Water Air Purifier & Aroma Diffuser with LED Night Light, Multi-Function Air Washer for Home, Bedroom & Office",
+  "fiche": "https://celiorak.shop/products/7-color-water-air-purifier-aroma-diffuser-with-led-night-light-multi-function-air-washer-for-home-bedroom-office",
+  "prix": 35.98,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 11,
+   "fiches": 2095,
+   "creation": "2026-08-24",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    2,
+    0,
+    3,
+    6,
+    5,
+    5,
+    4,
+    5,
+    7,
+    5,
+    6,
+    8
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15758,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:38:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "valencroixmont.com",
+  "produit": "Routine Visage Éclat & Fermeté – Soin Complet Multi-Action",
+  "fiche": "https://valencroixmont.com/products/routine-visage-eclat-fermete-soin-complet-multi-action",
+  "prix": 29.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 12,
+   "fiches": 10,
+   "creation": "2026-09-22",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    10,
+    0
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15756,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:38:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kepskliniken.com",
+  "produit": "Kepsklinikens Fläckguide (PDF)",
+  "fiche": "https://kepskliniken.com/products/flackguide",
+  "prix": 79,
+  "devise": "SEK",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 13,
+   "fiches": 14,
+   "creation": "2026-08-30",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    7,
+    11,
+    13,
+    13,
+    13,
+    13
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15755,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:38:22+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
