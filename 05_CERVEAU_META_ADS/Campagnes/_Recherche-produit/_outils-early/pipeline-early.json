@@ -33176,7 +33176,7 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
   "par": "coach-trendtrack",
-  "rang": 385
+  "rang": -25972
  },
  {
   "domaine": "readyrelief.shop",
@@ -85449,9 +85449,22 @@
   },
   "priorite": "coachs",
   "rang": -29583,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T16:34:13+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 85,
+   "lues": 84,
+   "plus_ancienne": "2026-10-25",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T04:45+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=zavin.store"
+  },
+  "revoir_le": "2026-11-30",
+  "note_meta": "trop jeune : 1re 25/10 ; imprimante créative enfants"
  },
  {
   "domaine": "mycozylight.com",
@@ -85475,9 +85488,22 @@
   },
   "priorite": "coachs",
   "rang": -29582,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T16:34:13+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 99,
+   "lues": 92,
+   "plus_ancienne": "2026-10-28",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T04:45+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=mycozylight.com"
+  },
+  "revoir_le": "2026-11-30",
+  "note_meta": "trop jeune : 1re 28/10 ; calendrier de l’Avent (saison)"
  },
  {
   "domaine": "neurotots.co",
@@ -86478,9 +86504,22 @@
   },
   "priorite": "coachs",
   "rang": -29580,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T16:37:53+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 56,
+   "lues": 56,
+   "plus_ancienne": "2026-10-27",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T04:45+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=uniskytech.com"
+  },
+  "revoir_le": "2026-11-30",
+  "note_meta": "trop jeune, 56 actives"
  },
  {
   "domaine": "felorapets.com",
@@ -86878,7 +86917,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 357,
+  "rang": -25968,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:37:53+01:00",
   "par": "session principale (TT sans agent)"
@@ -86904,7 +86943,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 358,
+  "rang": -25961,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:37:53+01:00",
   "par": "session principale (TT sans agent)"
@@ -89012,7 +89051,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 442,
+  "rang": -25967,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:08:37+01:00",
   "par": "session principale (TT sans agent)"
@@ -93897,7 +93936,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 612,
+  "rang": -25960,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:52:40+01:00",
   "par": "session principale (TT sans agent)"
@@ -93922,7 +93961,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 613,
+  "rang": -25955,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:52:40+01:00",
   "par": "session principale (TT sans agent)"
@@ -94136,7 +94175,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 620,
+  "rang": -25984,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:52:40+01:00",
   "par": "session principale (TT sans agent)"
@@ -94610,7 +94649,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 637,
+  "rang": -25974,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:59:30+01:00",
   "par": "session principale (TT sans agent)"
@@ -97202,7 +97241,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 719,
+  "rang": -25993,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T18:46:31+01:00",
   "par": "session principale (TT sans agent)"
@@ -97253,7 +97292,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 721,
+  "rang": -25977,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T18:46:31+01:00",
   "par": "session principale (TT sans agent)"
@@ -97286,7 +97325,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 722,
+  "rang": -25973,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T18:46:31+01:00",
   "par": "session principale (TT sans agent)"
@@ -97365,7 +97404,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 724,
+  "rang": -25958,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T18:46:31+01:00",
   "par": "session principale (TT sans agent)"
@@ -97391,7 +97430,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 725,
+  "rang": -25956,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T18:46:31+01:00",
   "par": "session principale (TT sans agent)"
@@ -116975,7 +117014,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1306,
+  "rang": -25953,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:11:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -117092,7 +117131,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1310,
+  "rang": -25997,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:11:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -118558,7 +118597,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1361,
+  "rang": -25957,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:19:31+01:00",
   "par": "session principale (TT sans agent)"
@@ -118710,7 +118749,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1366,
+  "rang": -25971,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:19:31+01:00",
   "par": "session principale (TT sans agent)"
@@ -121128,9 +121167,21 @@
   },
   "priorite": "coachs",
   "rang": -29579,
-  "statut": "a-valider",
+  "statut": "a-trancher-raji",
   "ajoute_le": "2026-11-14T21:57:52+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 65,
+   "lues": 62,
+   "plus_ancienne": "2026-09-26",
+   "plus_1_mois": 19,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T04:45+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=opalohouse.store"
+  },
+  "note_meta": "critères Early OK (65 actives, 1re 26/09, 19 > 1 mois ; inactives non visibles) MAIS gélules acide urique = complément → Raji"
  },
  {
   "domaine": "asadeva.com",
@@ -121510,7 +121561,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1456,
+  "rang": -25965,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:02:41+01:00",
   "par": "session principale (TT sans agent)"
@@ -121540,7 +121591,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1457,
+  "rang": -25994,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:02:41+01:00",
   "par": "session principale (TT sans agent)"
@@ -138341,7 +138392,7 @@
  },
  {
   "domaine": "amavilia.com",
-  "produit": "NOVIRA™ | Zapatillas con Amortiguación",
+  "produit": "NOVIRA — baskets daim à scratch, semelle cousue, amortissement (995 en monnaie locale)",
   "fiche": "https://amavilia.com/products/novira%E2%84%A2-zapatillas-con-amortiguacion",
   "prix": 995,
   "devise": "EUR",
@@ -138385,8 +138436,9 @@
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=amavilia.com"
   },
   "note_meta": "✅ Early (boutique, Amérique latine) : 75 actives, 1re pub 02/09, 75 > 1 mois, 0 > 3 mois ; inactives non visibles (hors UE) ; NOVIRA baskets à amortissement (995 en monnaie locale)",
-  "ae_comparaison": "site injoignable (ERR_CONNECTION_RESET) le 15/11 — AE à chercher sur photo",
-  "valide_le": "2026-11-15"
+  "ae_comparaison": "même modèle (daim, scratch + lacets, semelle cousue) en marron — la photo amavilia vient d’une boutique néerlandaise « Mia »",
+  "valide_le": "2026-11-15",
+  "ae": "https://fr.aliexpress.com/item/1005011857894151.html"
  },
  {
   "domaine": "femmehaircare.com",
@@ -138906,14 +138958,27 @@
   },
   "priorite": "coachs",
   "rang": -29586,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-15T01:56:38+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 72,
+   "lues": 72,
+   "plus_ancienne": "2026-10-24",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T04:45+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=montevano.com"
+  },
+  "revoir_le": "2026-11-30",
+  "note_meta": "trop jeune : 1re 24/10"
  },
  {
   "domaine": "maravilhasdomundomoderno.shop",
-  "produit": "Reparador de Vidros e Espelho Total Repair",
-  "fiche": "https://maravilhasdomundomoderno.shop/products/reparador-de-vidros-e-espelho-total-repair",
+  "produit": "Réparateur de vitre fissurée et miroir (résine + lame + films), 129,90 R$",
+  "fiche": "https://www.maravilhasdomundomoderno.shop/products/reparador-de-vidros-e-espelho-total-repair",
   "prix": 129.9,
   "devise": "BRL",
   "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
@@ -138939,9 +139004,24 @@
   },
   "priorite": "coachs",
   "rang": -29585,
-  "statut": "a-valider",
+  "statut": "valide",
   "ajoute_le": "2026-11-15T01:56:38+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 73,
+   "lues": 72,
+   "plus_ancienne": "2026-09-29",
+   "plus_1_mois": 43,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T04:46+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=maravilhasdomundomoderno.shop"
+  },
+  "note_meta": "✅ Early (boutique, Brésil) : 73 actives, 1re pub 29/09, 43 > 1 mois, 0 > 3 mois ; inactives non visibles (hors UE) ; ⚠️ multi-produits : 25 pubs vers le kit de réparation de vitre/pare-brise, 16 clé USB 4-en-1, 9 filtre aspirateur…",
+  "ae": "https://fr.aliexpress.com/item/1005012495248417.html",
+  "ae_comparaison": "même flacon noir de résine « windshield repair » + lame + films",
+  "valide_le": "2026-11-15"
  },
  {
   "domaine": "auremont-co.com",
@@ -138968,9 +139048,22 @@
   },
   "priorite": "coachs",
   "rang": -29584,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-15T01:56:38+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 122,
+   "lues": 120,
+   "plus_ancienne": "2026-11-09",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T04:45+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=auremont-co.com"
+  },
+  "revoir_le": "2026-12-09",
+  "note_meta": "trop jeune : 1re 09/11"
  },
  {
   "domaine": "medenahana.com",
@@ -138994,9 +139087,22 @@
   },
   "priorite": "coachs",
   "rang": -29581,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-15T01:56:38+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 124,
+   "lues": 61,
+   "plus_ancienne": "2026-11-14",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T04:45+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=medenahana.com"
+  },
+  "revoir_le": "2026-12-14",
+  "note_meta": "trop jeune"
  },
  {
   "domaine": "seedgroves.com",
@@ -139025,9 +139131,22 @@
   },
   "priorite": "coachs",
   "rang": -29578,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-15T01:56:38+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 58,
+   "lues": 56,
+   "plus_ancienne": "2026-10-30",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T04:45+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=seedgroves.com"
+  },
+  "revoir_le": "2026-11-30",
+  "note_meta": "trop jeune"
  },
  {
   "domaine": "trynorelia.com",
@@ -144074,6 +144193,610 @@
   "rang": -26453,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T04:19:34+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tryhuman360.com",
+  "produit": "SEE+ — Daily Eye Nutrition",
+  "fiche": "https://tryhuman360.com/products/see-plus-ultimate-14-in-1-eye-health-formula",
+  "prix": 49,
+  "devise": "USD",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p21",
+  "tt": {
+   "ads": 49,
+   "fiches": 5,
+   "creation": "2026-09-10",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    38,
+    65,
+    62,
+    77
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -26000,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T04:24:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "clarawhitmorelondon.com",
+  "produit": "Marina | Longline Zip Hoodie",
+  "fiche": "https://clarawhitmorelondon.com/products/marina-longline-zip-hoodie",
+  "prix": 59.95,
+  "devise": "GBP",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p21",
+  "tt": {
+   "ads": 49,
+   "fiches": 469,
+   "creation": "2026-09-01",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    24
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -25999,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T04:24:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "jwuzrc.top",
+  "produit": "Foundation Concealer Stick Double-Ended Brush",
+  "fiche": "https://jwuzrc.top/products/foundation-concealer-stick-double-ended-brush",
+  "prix": 29.99,
+  "devise": "USD",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p21",
+  "tt": {
+   "ads": 49,
+   "fiches": 43,
+   "creation": "2026-09-01",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    11,
+    9,
+    13,
+    19,
+    29,
+    16,
+    36
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -25998,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T04:24:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "velyniqofficial.com",
+  "produit": "NOIR BAG",
+  "fiche": "https://velyniqofficial.com/products/noir-bag",
+  "prix": 891000,
+  "devise": "VND",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p21",
+  "tt": {
+   "ads": 48,
+   "fiches": 15,
+   "creation": "2026-08-26",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    2,
+    13,
+    25,
+    31
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -25991,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T04:24:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "salvox-safety.com",
+  "produit": "SALVOX S3 Sicherheitshalbschuh NEXUS™",
+  "fiche": "https://salvox-safety.com/products/salvox-s3-sicherheitshalbschuh-nexus-low-boa",
+  "prix": 99.99,
+  "devise": "EUR",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p21",
+  "tt": {
+   "ads": 48,
+   "fiches": 8,
+   "creation": "2026-08-20",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    44,
+    46
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -25988,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T04:24:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "aureliaring.com",
+  "produit": "Aurelia Ring – Weight Loss Support",
+  "fiche": "https://aureliaring.com/products/aurelia-weight-loss-ring",
+  "prix": 39.95,
+  "devise": "USD",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p21",
+  "tt": {
+   "ads": 48,
+   "fiches": 5,
+   "creation": "2026-10-10",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    48,
+    37,
+    0,
+    6,
+    27,
+    46
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -25987,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T04:24:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "shopareta.com",
+  "produit": "SkinShade™ Fleece Lined Tights",
+  "fiche": "https://shopareta.com/products/skinshade-fleece-lined-tights",
+  "prix": 39.99,
+  "devise": "USD",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p21",
+  "tt": {
+   "ads": 48,
+   "fiches": 5,
+   "creation": "2026-09-01",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    8,
+    10,
+    19,
+    22,
+    25,
+    29,
+    29,
+    48,
+    47,
+    48
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -25986,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T04:24:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "szykiklasa.pl",
+  "produit": "Oriella™ | Lekka sukienka mini z falbanami",
+  "fiche": "https://szykiklasa.pl/products/oriella-lekka-sukienka-mini-z-falbanami",
+  "prix": 249,
+  "devise": "PLN",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p21",
+  "tt": {
+   "ads": 48,
+   "fiches": 1027,
+   "creation": "2026-08-23",
+   "w1": "2026-08-24",
+   "visites": 0,
+   "courbe": [
+    6,
+    5,
+    7,
+    3,
+    7,
+    78,
+    74,
+    69,
+    64,
+    66,
+    46,
+    47
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -25985,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T04:24:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nativanaturalcare.com",
+  "produit": "Aurea Nativa - Tu aliado Para Adelgazar, Recupera tu figura y Equilibro Hormonal.",
+  "fiche": "https://nativanaturalcare.com/products/aurea-nativa-tu-aliado-para-adelgazar-recupera-tu-figura-y-equilibro-hormonal",
+  "prix": 29990,
+  "devise": "CLP",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p21",
+  "tt": {
+   "ads": 48,
+   "fiches": 4,
+   "creation": "2026-08-31",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    26,
+    15,
+    28,
+    39,
+    74,
+    77,
+    44,
+    24,
+    9,
+    16
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -25983,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T04:24:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "curandero.club",
+  "produit": "Curandero NAD EGF Firming Serum 30 ml — 2X1",
+  "fiche": "https://curandero.club/products/curandero-nad-egf-firming-serum-30-ml-2x1",
+  "prix": 119900,
+  "devise": "COP",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p21",
+  "tt": {
+   "ads": 48,
+   "fiches": 5,
+   "creation": "2026-09-21",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    7,
+    13,
+    20,
+    17,
+    41,
+    39,
+    51,
+    47
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -25982,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T04:24:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "squeak-easy.co",
+  "produit": "SQUEAK EASY Pro™ Mouse Repellent Patches",
+  "fiche": "https://squeak-easy.co/products/mouse",
+  "prix": 29.99,
+  "devise": "USD",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p21",
+  "tt": {
+   "ads": 48,
+   "fiches": 1,
+   "creation": "2026-10-08",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    30
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -25979,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T04:24:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tryeased.com",
+  "produit": "EASED. Bone Marrow",
+  "fiche": "https://tryeased.com/products/eased-daily-move-joint-support",
+  "prix": 29,
+  "devise": "USD",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p21",
+  "tt": {
+   "ads": 48,
+   "fiches": 1,
+   "creation": "2026-09-05",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    5,
+    8,
+    33,
+    35,
+    43,
+    38,
+    22,
+    19,
+    31,
+    36
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -25978,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T04:24:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "diy-creativity.com",
+  "produit": "Springtime Succulents in Bloom",
+  "fiche": "https://diy-creativity.com/products/springtime-succulents-in-bloom",
+  "prix": 24.95,
+  "devise": "USD",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p21",
+  "tt": {
+   "ads": 48,
+   "fiches": 1471,
+   "creation": "2026-09-21",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    48
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -25976,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T04:24:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "pureflow-en.com",
+  "produit": "PureFlow Emergency Water Filter Straw",
+  "fiche": "https://pureflow-en.com/products/fnl-pureflow-emergency-water-filter-straw",
+  "prix": 29.99,
+  "devise": "USD",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p21",
+  "tt": {
+   "ads": 48,
+   "fiches": 5,
+   "creation": "2026-10-06",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    47
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -25975,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T04:24:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "livshape.com",
+  "produit": "Thermal Sculpting Smoothing Leggings",
+  "fiche": "https://livshape.com/products/thermal-sculpting-smoothing-leggings",
+  "prix": 39,
+  "devise": "EUR",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p21",
+  "tt": {
+   "ads": 47,
+   "fiches": 25,
+   "creation": "2026-08-17",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    22,
+    52
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -25969,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T04:24:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "robertandgrace.com",
+  "produit": "Nicholas – Structured Military Jacket",
+  "fiche": "https://robertandgrace.com/products/nicholas-military-jacket",
+  "prix": 64.95,
+  "devise": "USD",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p21",
+  "tt": {
+   "ads": 47,
+   "fiches": 1682,
+   "creation": "2026-08-21",
+   "w1": "2026-09-28",
+   "visites": 1876,
+   "courbe": [
+    1,
+    2,
+    2,
+    7,
+    6,
+    12,
+    6,
+    24,
+    34,
+    43
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -25966,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T04:24:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "trymizwak.com",
+  "produit": "Mizwak stick",
+  "fiche": "https://trymizwak.com/products/mizwak-stick",
+  "prix": 27.99,
+  "devise": "AUD",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p21",
+  "tt": {
+   "ads": 47,
+   "fiches": 1,
+   "creation": "2026-10-07",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    11,
+    15,
+    29,
+    38
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -25964,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T04:24:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "avenora.it.com",
+  "produit": "Classic | Vadderad Vinterjacka för Herr med Huva",
+  "fiche": "https://avenora.it.com/products/classic-vadderad-vinterjacka-for-herr-med-huva",
+  "prix": 54.55,
+  "devise": "GBP",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p21",
+  "tt": {
+   "ads": 47,
+   "fiches": 76,
+   "creation": "2026-09-18",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    7,
+    8,
+    12,
+    11,
+    16,
+    36
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -25963,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T04:24:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "novalabsuy.com",
+  "produit": "Aurea Prestige - Tu aliado Para Adelgazar, Recupera tu figura y Equilibro Hormonal.",
+  "fiche": "https://novalabsuy.com/products/aurea-prestige",
+  "prix": 1890,
+  "devise": "UYU",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p21",
+  "tt": {
+   "ads": 47,
+   "fiches": 3,
+   "creation": "2026-09-14",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    7,
+    8,
+    15,
+    23,
+    42,
+    52,
+    32,
+    51,
+    47
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -25962,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T04:24:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "poopi.com.tr",
+  "produit": "Ağartılmamış Bambu Beji \"MEGA RULO\" Naked '300 Yaprak'",
+  "fiche": "https://poopi.com.tr/products/mega-rulo-naked",
+  "prix": 699,
+  "devise": "TRY",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p21",
+  "tt": {
+   "ads": 47,
+   "fiches": 7,
+   "creation": "2026-09-20",
+   "w1": "2026-09-28",
+   "visites": 749,
+   "courbe": [
+    26,
+    26,
+    27,
+    44,
+    42,
+    51,
+    47
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -25959,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T04:24:38+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "masons.com.tr",
+  "produit": "Mason's Viral Krom Kulaklık",
+  "fiche": "https://masons.com.tr/products/masons-viral-krom-kulaklik",
+  "prix": 699.9,
+  "devise": "TRY",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p21",
+  "tt": {
+   "ads": 46,
+   "fiches": 19,
+   "creation": "2026-09-11",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    5,
+    14,
+    25,
+    36,
+    49,
+    45
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -25954,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T04:24:38+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
