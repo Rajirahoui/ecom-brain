@@ -88,10 +88,11 @@ CLES_EN_PLUS = {'P20': [1074], 'P14': [625, 656]}
 # Phrase d'action propre à un segment (omar 14/11) : un segment d'1 s ne reçoit que le geste de SA seconde.
 CONSIGNES_SEGMENT = {
     'P12s1': "He stays lying on his forearms, the white marker in his right hand, eyes down on the board, almost still.",
-    'P12s2': "He pushes up a little, leans towards the board and stretches his right arm to point at the board with his index finger, eyes on the board.",
-    'P12s3': "He keeps pointing; his finger moves slowly a little further across the board; eyes on the board, mouth closed.",
-    'P12s4': "His arm stays stretched out; he turns his head and looks up towards the upper left of the frame.",
-    'P12s5': "He pulls his arm back, sits up a little, holds the white marker upright in his right hand and purses his lips, looking forward.",
+    # 15/11 : Raji « il ne devrait pas avoir de bic quand il touche le tableau » (source : main vide quand il pointe, feutre repris à la fin).
+    'P12s2': "He pushes up a little, leaves the white marker in his left hand tucked under his chest out of sight, leans towards the board and stretches his right arm to point at the board with his index finger, eyes on the board. His pointing right hand is EMPTY: no marker, no pen, nothing in it.",
+    'P12s3': "He keeps pointing; his bare finger moves slowly a little further across the board, his right hand still empty, no marker and no pen in it; eyes on the board, mouth closed.",
+    'P12s4': "His arm stays stretched out, his right hand still empty with no marker and no pen; he turns his head and looks up towards the upper left of the frame.",
+    'P12s5': "He pulls his arm back, takes the white marker back from his left hand, sits up a little, holds the white marker upright in his right hand and purses his lips, looking forward.",
     # P14 (test pilote du 14/11) : Grok refaisait apparaître « Happy » après l'effacement ; on le dit segment par segment.
     'P14s1': "The cloth wipes the glowing letters above 'Summer!': they vanish only where the cloth passes and never come back.",
     'P14s2': "Above and to the left of 'Summer!' the board is now clean, empty clear acrylic: nothing is written there and nothing appears there, even when the hand moves away.",
