@@ -40,7 +40,7 @@ Contenu de livraison
 - 2x tabourets de bar
 - Livraison sans objets de décoration
 
-## Avis clients (0 lus sur 0, note 0 ; boutique 4.6 sur 7744 avis)
+## Avis clients — 0 récupérés sur 0, 0 photos : voir avis.md
 
 
 Photos : 11 en galerie, 10 dans la description (dossier detail/).
