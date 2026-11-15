@@ -89402,7 +89402,7 @@
   },
   "priorite": "coachs",
   "rang": -29000,
-  "statut": "valide",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T17:12:56+01:00",
   "par": "session principale (TT sans agent)",
   "meta": {
@@ -89413,10 +89413,10 @@
    "plus_3_mois": 0,
    "liens": "80",
    "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
-   "lu_le": "2026-11-15T02:24+01:00",
+   "lu_le": "2026-11-15T02:57+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=kalmerisuk.com"
   },
-  "note_meta": "✅ Early (boutique) : 196 actives / 152 inactives, 1re pub 13/10, 13 > 1 mois, 0 avant le 17/08 ; joggers velours côtelé, Royaume-Uni",
+  "note_meta": "validé à 02h30 puis ANNULÉ à 02h50 : même marque sur kalmeris.com (domaine plus ancien), pubs inactives depuis le 20/11/2025 (35 > 3 mois, 2 491 inactives) + es/de.kalmeris.com",
   "meta_avant": {
    "actives": 196,
    "lues": 80,
@@ -89425,12 +89425,11 @@
    "plus_3_mois": 0,
    "liens": "80",
    "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
-   "lu_le": "2026-11-15T01:52+01:00",
+   "lu_le": "2026-11-15T02:24+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=kalmerisuk.com"
   },
   "ae": "https://fr.aliexpress.com/item/1005013480939186.html",
   "ae_comparaison": "même coupe (droit, cordon blanc, petit écusson à la hanche) — lot de 2 ; autre : https://fr.aliexpress.com/item/1005007779490374.html",
-  "valide_le": "2026-11-15",
   "note": " · toutes les pubs lues (60/60) mènent au jogging Marguerite ; boutique teste aussi un masque coréen et un bouquet de tulipes"
  },
  {
@@ -119368,9 +119367,22 @@
   },
   "priorite": "coachs",
   "rang": -30091,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T21:42:12+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 54,
+   "lues": 54,
+   "plus_ancienne": "2026-11-04",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T02:44+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=irisverajewelry.com"
+  },
+  "revoir_le": "2026-12-04",
+  "note_meta": "trop jeune : 1re pub 04/11, 54 actives"
  },
  {
   "domaine": "mynorthandthread.com",
@@ -119402,13 +119414,25 @@
   },
   "priorite": "coachs",
   "rang": -30088,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T21:42:12+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 77,
+   "lues": 75,
+   "plus_ancienne": "2026-09-02",
+   "plus_1_mois": 5,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T02:44+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=mynorthandthread.com"
+  },
+  "note_meta": "trop de tests : 248 inactives pour 77 actives (> 3×)"
  },
  {
   "domaine": "sushisock.com",
-  "produit": "Sushi Socks – 5 Pairs in a Takeaway Box",
+  "produit": "Sushi Socks — chaussettes roulées en sushis dans un plateau à emporter (69 €) ; aussi donut, pizza, burger",
   "fiche": "https://sushisock.com/products/sushi-socks",
   "prix": 54.99,
   "devise": "USD",
@@ -119437,9 +119461,26 @@
   },
   "priorite": "coachs",
   "rang": -30086,
-  "statut": "a-valider",
+  "statut": "valide",
   "ajoute_le": "2026-11-14T21:42:12+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 98,
+   "lues": 98,
+   "plus_ancienne": "2026-10-06",
+   "plus_1_mois": 32,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T02:44+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=sushisock.com"
+  },
+  "note_meta": "✅ Early (boutique) : 98 actives / 47 inactives, 1re pub 28/08, 32 > 1 mois, 0 > 3 mois ; chaussettes en boîte de sushis (69 €) + donut / pizza / burger",
+  "ae": "https://fr.aliexpress.com/item/1005010472477287.html",
+  "ae_comparaison": "même boîte plateau sushi + mêmes chaussettes",
+  "valide_le": "2026-11-15",
+  "france": "FR PREUVE mais déjà 4 vendeurs récents (« chaussettes sushi » : matstrumpor.com 28 pubs depuis 01/10, miamsocks 02/11, makisoks 11/11, pairelipopette 13/11)",
+  "france_le": "2026-11-15"
  },
  {
   "domaine": "xmasfinds.com",
@@ -120565,9 +120606,21 @@
   },
   "priorite": "coachs",
   "rang": -30089,
-  "statut": "a-valider",
+  "statut": "a-trancher-raji",
   "ajoute_le": "2026-11-14T21:57:52+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 61,
+   "lues": 61,
+   "plus_ancienne": "2026-09-17",
+   "plus_1_mois": 16,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T02:44+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=vitalifecuador.com"
+  },
+  "note_meta": "critères Early OK (61 actives / 0 inactive, 1re 17/09, 16 > 1 mois) MAIS complément (glucosamine Vitaflex, Équateur) → décision de Raji"
  },
  {
   "domaine": "derzano.com",
@@ -123599,7 +123652,7 @@
  },
  {
   "domaine": "withcalino.com",
-  "produit": "Câlino",
+  "produit": "Câlino — veilleuse dôme à reflets d’eau + enceinte Bluetooth + bruit blanc (49,90 €)",
   "fiche": "https://withcalino.com/products/calino",
   "prix": 49.9,
   "devise": "EUR",
@@ -123623,9 +123676,26 @@
   },
   "priorite": "coachs",
   "rang": -30090,
-  "statut": "a-valider",
+  "statut": "valide",
   "ajoute_le": "2026-11-14T22:15:09+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 83,
+   "lues": 83,
+   "plus_ancienne": "2026-10-05",
+   "plus_1_mois": 36,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T02:44+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=withcalino.com"
+  },
+  "note_meta": "✅ Early (boutique FR) : 83 actives / 49 inactives, 1re pub 01/10, 36 > 1 mois, 0 > 3 mois ; Câlino = veilleuse dôme reflets d’eau + enceinte + bruit blanc, 49,90 €",
+  "ae": "https://fr.aliexpress.com/item/1005009869432950.html",
+  "ae_comparaison": "même type : dôme « water ripple » + enceinte (la photo Câlino est générée par IA, modèle exact à confirmer)",
+  "france": "boutique FR elle-même, Early en France depuis le 01/10 = PREUVE",
+  "france_le": "2026-11-15",
+  "valide_le": "2026-11-15"
  },
  {
   "domaine": "arvoria.net",
@@ -123656,9 +123726,22 @@
   },
   "priorite": "coachs",
   "rang": -30085,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T22:15:09+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 56,
+   "lues": 56,
+   "plus_ancienne": "2026-11-01",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T02:57+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=arvoria.net"
+  },
+  "revoir_le": "2026-12-01",
+  "note_meta": "trop jeune (1re 01/11) ; extrait d’ail = complément"
  },
  {
   "domaine": "yuamicare.com",
@@ -137016,9 +137099,21 @@
   },
   "priorite": "coachs",
   "rang": -30082,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-15T00:48:54+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 111,
+   "lues": 111,
+   "plus_ancienne": "2026-09-27",
+   "plus_1_mois": 18,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T02:57+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=reduceriproduse.ro"
+  },
+  "note_meta": "pas Early : même marque sur reduceriproduse.com depuis le 22/02 (inactives : 5 > 3 mois)"
  },
  {
   "domaine": "nobiliajp.myshopify.com",
@@ -137271,7 +137366,7 @@
   },
   "priorite": "coachs",
   "rang": -30100,
-  "statut": "en-validation",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-15T01:52:39+01:00",
   "par": "session principale (TT sans agent)",
   "meta": {
@@ -137282,10 +137377,22 @@
    "plus_3_mois": 0,
    "liens": "",
    "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T02:44+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=nolvet.com"
+  },
+  "note_meta": "0 pub sur « nolvet.com » ni « NOLVET » dans la Bibliothèque (15/11)",
+  "meta_avant": {
+   "actives": 0,
+   "lues": 0,
+   "plus_ancienne": null,
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
    "lu_le": "2026-11-15T02:32+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=nolvet.com"
   },
-  "note_meta": "0 pub sur le domaine — chercher la marque « NOLVET »"
+  "revoir_le": "2026-11-29"
  },
  {
   "domaine": "leadmarket.store",
@@ -137479,7 +137586,7 @@
   },
   "priorite": "coachs",
   "rang": -30093,
-  "statut": "en-validation",
+  "statut": "rejete",
   "ajoute_le": "2026-11-15T01:52:39+01:00",
   "par": "session principale (TT sans agent)",
   "meta": {
@@ -137490,10 +137597,21 @@
    "plus_3_mois": 0,
    "liens": "",
    "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
-   "lu_le": "2026-11-15T02:32+01:00",
+   "lu_le": "2026-11-15T02:44+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=swiatmuslinu.pl"
   },
-  "note_meta": "Early probable : 82 actives, 1re 26/09, 32 > 1 mois — restent inactives + J90 ; couverture mousseline"
+  "note_meta": "trop de tests : 544 inactives pour 82 actives (> 3×)",
+  "meta_avant": {
+   "actives": 82,
+   "lues": 80,
+   "plus_ancienne": "2026-09-26",
+   "plus_1_mois": 32,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T02:32+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=swiatmuslinu.pl"
+  }
  },
  {
   "domaine": "jybscarneseca.com",
@@ -137522,9 +137640,22 @@
   },
   "priorite": "coachs",
   "rang": -30087,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-15T01:52:39+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 66,
+   "lues": 66,
+   "plus_ancienne": "2026-11-11",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T02:44+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=jybscarneseca.com"
+  },
+  "revoir_le": "2026-12-11",
+  "note_meta": "trop jeune : 1re pub 11/11"
  },
  {
   "domaine": "trynoorlabs.com",
@@ -137550,9 +137681,22 @@
   },
   "priorite": "coachs",
   "rang": -30084,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-15T01:52:39+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 158,
+   "lues": 110,
+   "plus_ancienne": "2026-11-07",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T02:57+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=trynoorlabs.com"
+  },
+  "revoir_le": "2026-12-07",
+  "note_meta": "trop jeune : 1re pub 07/11"
  },
  {
   "domaine": "tinatitanium.se",
@@ -137581,9 +137725,22 @@
   },
   "priorite": "coachs",
   "rang": -30083,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-15T01:52:39+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 219,
+   "lues": 90,
+   "plus_ancienne": "2026-10-19",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T02:57+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=tinatitanium.se"
+  },
+  "revoir_le": "2026-11-29",
+  "note_meta": "trop jeune : 0 pub > 1 mois (J30 = 0) ; no/dk/fi.tinatitanium.se"
  },
  {
   "domaine": "lelanaparis.com",
@@ -137614,9 +137771,21 @@
   },
   "priorite": "coachs",
   "rang": -30081,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-15T01:52:39+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 76,
+   "lues": 74,
+   "plus_ancienne": "2026-09-13",
+   "plus_1_mois": 43,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T02:57+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=lelanaparis.com"
+  },
+  "note_meta": "dates Early OK (1re 13/09, 56 inactives) MAIS 48/49 pubs mènent à la collection d’accueil : boutique de mode 162 produits, pas un produit testé"
  },
  {
   "domaine": "trytrueorchard.com",
@@ -137640,9 +137809,22 @@
   },
   "priorite": "coachs",
   "rang": -30080,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-15T01:52:39+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 82,
+   "lues": 33,
+   "plus_ancienne": "2026-11-10",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T02:57+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=trytrueorchard.com"
+  },
+  "revoir_le": "2026-12-10",
+  "note_meta": "trop jeune : 1re pub lue 10/11 ; extrait de cerise = complément"
  },
  {
   "domaine": "tryresoria.com",
@@ -137665,9 +137847,22 @@
   },
   "priorite": "coachs",
   "rang": -30079,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-15T01:52:39+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 85,
+   "lues": 44,
+   "plus_ancienne": "2026-11-05",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T02:57+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=tryresoria.com"
+  },
+  "revoir_le": "2026-12-05",
+  "note_meta": "trop jeune : 1re pub lue 05/11 ; comprimés d’hydrogène (santé)"
  },
  {
   "domaine": "themountcoastalboutique.nz",
@@ -139470,5 +139665,14 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T02:03:12+01:00",
   "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "matstrumpor.com",
+  "statut": "en-validation",
+  "priorite": "coachs",
+  "rang": -31000,
+  "produit": "chaussettes « nourriture » (sushi…), Suède",
+  "source": "concurrent FR de sushisock (15/11)",
+  "note": "257 actives / 138 inactives, 1re pub 01/10 (100 lues) — reste contrôle J30 ; Early probable"
  }
 ]
