@@ -54,7 +54,7 @@ Largeur du siège : 40 cm
 Profondeur du siège : 43,5 cm
 Poids net/brut : 13 / 15,75 kg
 
-## Avis clients (0 lus sur 0, note 0 ; boutique 4.4 sur 1465 avis)
+## Avis clients — 0 récupérés sur 0, 0 photos : voir avis.md
 
 
 Photos : 8 en galerie, 7 dans la description (dossier detail/).

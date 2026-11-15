@@ -39,7 +39,7 @@ SORTIE = ICI / 'tdn-B003-ardoise.mp4'
 REGISTRE = T / 'depenses.jsonl'
 W, H, FPS, N_IMAGES = 720, 1280, 30, 1255
 PROJET = 'TDN-B003-ardoise'
-PLAFOND = 960.0          # 15/11 nuit : 850 -> 960 pour les seules corrections demandées par Raji (« change la fille du début avec le mannequin déjà mis, corrige les scènes avec les sous-titres, juste celles-là »). Avant : 15/11 soir : 300 -> 850 sur le choix écrit de Raji « +550 crédits » (refaire les scènes sur la vraie vidéo, Wan 2.7 Video Edit). Avant : 300 (choix « 300 crédits »)
+PLAFOND = 980.0          # 15/11 nuit : 960 -> 980 pour S02 refait (Raji : « corrige, ce doit être le mannequin ado »). Avant : 850 -> 960 pour les seules corrections demandées par Raji (« change la fille du début avec le mannequin déjà mis, corrige les scènes avec les sous-titres, juste celles-là »). Avant : 15/11 soir : 300 -> 850 sur le choix écrit de Raji « +550 crédits » (refaire les scènes sur la vraie vidéo, Wan 2.7 Video Edit). Avant : 300 (choix « 300 crédits »)
 SOLDE_PLANCHER = 20.0
 PRIX_GROK_S = 4.5        # grok-imagine-video-1-5-preview 720p, par seconde
 TETE_HOMME, MAIN_HOMME, TETE_ADO = MANNEQUINS / 'tete-homme.png', MANNEQUINS / 'main-homme.png', MANNEQUINS / 'tete-ado.png'
@@ -138,11 +138,20 @@ def refs_et_texte(qui, pid=None):
     if 'homme' in qui and pid in MAINS_SEULES:   # 15/11 : en S11 Codex a dessiné le visage de l'homme DANS le dessin lumineux
         refs += [MAIN_HOMME]; noms += ["a close crop of OUR MAN's hand holding a marker (only his hands are in this shot)"]
     elif 'homme' in qui: refs += [TETE_HOMME, MAIN_HOMME]; noms += ["a close crop of OUR MAN's head", "a close crop of OUR MAN's hand holding a marker"]
-    if 'ado' in qui: refs += [TETE_ADO]; noms += ["a portrait of OUR TEENAGE BOY"]
+    if 'ado' in qui and pid in ADO_DE_DOS:   # 15/11 nuit, Raji : S02 doit être l'ado de la vidéo (cheveux longs d'HOMME aux épaules)
+        refs += [ADO_DE_DOS[pid]]; noms += ["OUR TEENAGE BOY seen from behind, exactly as he must look: long men's hair down to the "
+                                            "shoulders (a boy's haircut grown long, not a girl's long hair), heather-grey hoodie"]
+    elif 'ado' in qui: refs += [TETE_ADO]; noms += ["a portrait of OUR TEENAGE BOY"]
     txt = (" The other attached images, in order after the first one, are: " + '; '.join(noms) + ". Use them ONLY for the identity "
            "of these people (face, hair, skin, hands, clothes colour); never copy their pose, head angle, expression, framing, light or "
            "background: the first image decides all of that. ")
+    if pid in ADO_DE_DOS:
+        txt += ("HAIR: the boy's hair is exactly the hair of that reference: shoulder-length men's hair, never longer, never past the "
+                "shoulder blades, never the girl's hair colour or length. ")
     return refs, txt
+
+
+ADO_DE_DOS = {'S02': MANNEQUINS / 'ado-de-dos-833.png'}
 
 
 # S10-S11 (15/11) : le dessin décalqué est un nu ; Codex le refuse (« sexual ») et Meta restreint la nudité. Choix de Raji :
@@ -455,6 +464,8 @@ MAINS_SEULES = {'S04', 'S05', 'S06', 'S08', 'S09', 'S10', 'S11', 'S13', 'S14', '
 MAINS_TXT = (" Only hands and forearms are visible in this shot, exactly as in the reference frames: no head, no face, no hair and no "
              "other body part ever enters the frame.")
 CONSIGNES_GROK = {
+    'S02': (" His hair is shoulder-length men's hair (a boy's haircut grown long), exactly as in the reference frames: never longer, "
+            "never a girl's long hair. The glowing LED board with the cat drawing stays exactly as in the reference frames."),
     # 15/11 : le bras de l'ado traversait toute l'ardoise vers la gauche ; dans la source la main reste près du chat.
     'S07': (" His drawing hand stays on the right part of the board, next to the cat drawing, and only makes small drawing movements; "
             "it never reaches across the board. His head stays big in the foreground at the bottom of the frame, as in the reference frames."),
@@ -539,7 +550,7 @@ def assembler():
                 a0, ims = b003_edit.images_morceau(nom); retouche.update({a0 + i: im for i, im in enumerate(ims)})
         # 15/11 nuit, Raji : S16 « il faut le téléphone en main » (la retouche l'avait changé en dessin) et S02 « il faut le
         # produit » (le remplacement avait mis un livre à la place de l'ardoise) -> versions Grok, qui ont le bon contenu.
-        GARDER_GROK = {'S02', 'S16'}
+        GARDER_GROK = {'S02', 'S15', 'S16'}   # S15 : Raji « le mannequin donne la tablette, le produit dans l'autre main » (la retouche avait perdu la tablette)
         for p in PLANS:
             if p[0] not in GARDER_GROK and all(i in retouche for i in range(p[1], p[2] + 1)):
                 for i in range(p[1], p[2] + 1): ecrire(retouche[i])
