@@ -29374,10 +29374,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": -18597
  },
  {
   "domaine": "eavenest.com",
@@ -30520,7 +30521,7 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
   "par": "coach-trendtrack",
-  "rang": -28000
+  "rang": -18588
  },
  {
   "domaine": "home-night.com",
@@ -33649,7 +33650,7 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
   "par": "coach-trendtrack",
-  "rang": -27000
+  "rang": -18574
  },
  {
   "domaine": "shavepro.eu",
@@ -35059,7 +35060,7 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
   "par": "coach-trendtrack",
-  "rang": -27000
+  "rang": -18576
  },
  {
   "domaine": "tryveldrik.com",
@@ -83197,7 +83198,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -28000,
+  "rang": -18595,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:07:21+01:00",
   "par": "session principale (TT sans agent)"
@@ -83226,7 +83227,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -28000,
+  "rang": -18592,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:07:21+01:00",
   "par": "session principale (TT sans agent)"
@@ -83259,7 +83260,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -27000,
+  "rang": -18571,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:07:21+01:00",
   "par": "session principale (TT sans agent)"
@@ -83313,7 +83314,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -27000,
+  "rang": -18553,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:07:21+01:00",
   "par": "session principale (TT sans agent)"
@@ -85090,7 +85091,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -28000,
+  "rang": -18585,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:34:13+01:00",
   "par": "session principale (TT sans agent)"
@@ -85126,7 +85127,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -27000,
+  "rang": -18565,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:34:13+01:00",
   "par": "session principale (TT sans agent)"
@@ -86077,7 +86078,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -27000,
+  "rang": -18586,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:37:53+01:00",
   "par": "session principale (TT sans agent)"
@@ -86327,7 +86328,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -23000,
+  "rang": -18573,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:37:53+01:00",
   "par": "session principale (TT sans agent)"
@@ -87970,7 +87971,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -27000,
+  "rang": -18570,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:49:08+01:00",
   "par": "session principale (TT sans agent)"
@@ -89969,7 +89970,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -28000,
+  "rang": -18591,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:12:56+01:00",
   "par": "session principale (TT sans agent)"
@@ -90030,7 +90031,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -27000,
+  "rang": -18577,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:12:56+01:00",
   "par": "session principale (TT sans agent)"
@@ -90060,7 +90061,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -27000,
+  "rang": -18561,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:12:56+01:00",
   "par": "session principale (TT sans agent)"
@@ -91346,7 +91347,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -28000,
+  "rang": -18589,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:31:27+01:00",
   "par": "session principale (TT sans agent)"
@@ -92143,7 +92144,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -28000,
+  "rang": -18596,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:41:31+01:00",
   "par": "session principale (TT sans agent)"
@@ -92192,7 +92193,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -28000,
+  "rang": -18594,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:41:31+01:00",
   "par": "session principale (TT sans agent)"
@@ -93318,7 +93319,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -28000,
+  "rang": -18600,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:46:15+01:00",
   "par": "session principale (TT sans agent)"
@@ -93970,7 +93971,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -27000,
+  "rang": -18559,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:52:40+01:00",
   "par": "session principale (TT sans agent)"
@@ -117253,7 +117254,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -25000,
+  "rang": -18566,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:06:16+01:00",
   "par": "session principale (TT sans agent)"
@@ -134694,7 +134695,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -27000,
+  "rang": -18568,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T00:11:14+01:00",
   "par": "session principale (TT sans agent)"
@@ -158153,5 +158154,37 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T09:08:13+01:00",
   "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "bramleyglass.com",
+  "produit": "Harley-Davidson Whisky Decanter",
+  "fiche": "https://bramleyglass.com/products/harley-davidson-whisky-decanter",
+  "prix": 37.95,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C23 prix 30-100 p suivante",
+  "tt": {
+   "ads": 147,
+   "fiches": 105,
+   "creation": "2026-08-20",
+   "w1": "2026-10-05",
+   "visites": 1809,
+   "courbe": [
+    1,
+    1,
+    4,
+    5,
+    7,
+    6,
+    93,
+    121
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -18564,
+  "statut": "rejete",
+  "ajoute_le": "2026-11-15T09:18:14+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "carafe Harley-Davidson (marque de tiers)"
  }
 ]
