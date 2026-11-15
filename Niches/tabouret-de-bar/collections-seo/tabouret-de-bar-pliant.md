@@ -1,17 +1,17 @@
 ---
 seo_titre: "Tabouret de bar pliant gain de place | Le Tabouret de Bar"
 seo_description: "Gagnez de la place avec un tabouret de bar pliant : bambou, résine noire à haut dossier, effet rotin ou simili bleu, de 60 à 80 cm d'assise."
-intro: "Le **tabouret de bar pliant** sort quand on reçoit et disparaît derrière une porte le reste du temps. Bambou, résine noire, effet rotin ou simili bleu, de 60 à 80 cm : le **siège d'appoint** qui ne prend pas de place."
+intro: "Le **tabouret de bar pliant**, haut comme un siège de comptoir, sort quand on reçoit et disparaît derrière une porte le reste du temps. Bambou, résine noire, effet rotin ou simili bleu, de 60 à 80 cm : le **siège d'appoint** qui ne prend pas de place."
 bouton: "Tout savoir sur le tabouret de bar pliant"
 ---
 
 ## Le tabouret de bar pliant, des places en plus sans encombrer
 
-Dans un **studio** ou une petite cuisine, chaque tabouret à demeure mange un bout de passage. Le tabouret de bar pliant renverse le calcul : il vit plié, se range à plat et ne s'ouvre que pour servir. Le soir où l'on reçoit, l'îlot passe de deux à six places en une minute. C'est le **gain de place** le plus simple qui soit, sans rien sacrifier les jours ordinaires.
+Dans un **studio** ou une petite cuisine, chaque tabouret à demeure mange un bout de passage. Le tabouret de bar pliant renverse le calcul : il vit plié, se range à plat et ne s'ouvre que pour servir. Le soir où l'on reçoit, l'îlot passe de deux à six places en une minute. C'est le **gain de place** le plus simple qui soit, sans rien sacrifier les jours ordinaires. Haut comme un siège de comptoir, il se replie à plat dès qu'on a fini.
 
 ## Comment se plie un tabouret de bar pliant ?
 
-Presque tous reposent sur le même principe : deux cadres articulés qui se croisent et se referment l'un contre l'autre.
+Presque tous reposent sur le même principe : deux cadres articulés qui se croisent et se referment l'un contre l'autre. C'est le cas sur nos tabourets hauts de comptoir qui se replient à plat.
 
 ### Le tabouret de bar pliant à croisillon
 
@@ -31,15 +31,15 @@ Ouvert, il ne doit plus pouvoir se refermer sous le poids. Sur notre pliant noir
 
 ## Un tabouret de bar pliant est-il vraiment stable ?
 
-C'est la question qu'on se pose avant d'acheter, et la réponse tient au croisillon. Plus il s'écarte, plus la **stabilité** est grande. Nos pliants annoncent 120 à 150 kg selon le fabricant ; le haut dossier noir monte à 150 kg. Des **embouts caoutchoutés** sous les pieds empêchent le tabouret de glisser sur un carrelage lisse.
+C'est la question qu'on se pose avant d'acheter, et la réponse tient au croisillon. Pour un tabouret haut de comptoir qui se replie, c'est le point clé. Plus il s'écarte, plus la **stabilité** est grande. Nos pliants annoncent 120 à 150 kg selon le fabricant ; le haut dossier noir monte à 150 kg. Des **embouts caoutchoutés** sous les pieds empêchent le tabouret de glisser sur un carrelage lisse.
 
 ## Un tabouret de bar pliant pour le balcon ou la terrasse
 
-Nos modèles noirs de 77 et 80 cm et notre effet rotin marron sont prévus pour l'**intérieur et l'extérieur**. Ils accompagnent une table haute de 105 à 110 cm sur un **balcon**, puis rentrent à l'abri dès que la pluie menace. Un coup de chiffon suffit à les sécher.
+Nos modèles noirs de 77 et 80 cm et notre effet rotin marron sont prévus pour l'**intérieur et l'extérieur**. Repliés à plat, ils se rangent ensuite en quelques secondes. Ils accompagnent une table haute de 105 à 110 cm sur un **balcon**, puis rentrent à l'abri dès que la pluie menace. Un coup de chiffon suffit à les sécher.
 
 ## Où ranger un tabouret de bar pliant entre deux dîners ?
 
-**Derrière une porte**, dans un placard à balais, sous un lit ou contre un mur. Notre simili bleu, vendu par quatre, ne fait plus que 3,5 cm d'épaisseur plié. Un **crochet mural** solide permet aussi d'en suspendre un ou deux, assise contre le mur.
+**Derrière une porte**, dans un placard à balais, sous un lit ou contre un mur. Un tabouret haut de comptoir replié à plat se glisse partout. Notre simili bleu, vendu par quatre, ne fait plus que 3,5 cm d'épaisseur plié. Un **crochet mural** solide permet aussi d'en suspendre un ou deux, assise contre le mur.
 
 Pour régler la hauteur au lieu de plier, voyez nos [tabourets de bar réglables](/collections/tabouret-de-bar-reglable) ; pour dehors, nos [tabourets de bar d'extérieur](/collections/tabouret-de-bar-exterieur).
 
@@ -49,7 +49,7 @@ Pour régler la hauteur au lieu de plier, voyez nos [tabourets de bar réglables
 
 ### Peut-on monter debout sur un tabouret de bar pliant ?
 
-Non. Il est conçu pour s'asseoir : debout sur l'assise, le poids se décale et le croisillon peut basculer. Prenez un vrai **marchepied**.
+Non. Un tabouret haut de comptoir qui se replie n'est pas un escabeau. Il est conçu pour s'asseoir : debout sur l'assise, le poids se décale et le croisillon peut basculer. Prenez un vrai **marchepied**.
 
 ### Un tabouret de bar pliant convient-il pour tous les jours ?
 

@@ -1,17 +1,17 @@
 ---
 seo_titre: "Tabouret de bar noir et bois | Le Tabouret de Bar"
 seo_description: "Mariez deux classiques avec un tabouret de bar noir et bois : assise selle teinte noyer, industriel en décor bois, coque noire sur hêtre ou acacia."
-intro: "Le **tabouret de bar noir et bois** réunit la rigueur du métal noir et la chaleur du bois. Assise selle teinte noyer, industriel en **décor bois vieilli**, coque noire sur hêtre, ou résine et acacia pour dehors."
+intro: "Le **tabouret de bar noir et bois** réunit l'acier couleur charbon et la chaleur d'une teinte noyer ou de l'acacia. Assise selle teinte noyer, industriel en **décor bois vieilli**, coque noire sur hêtre, ou résine et acacia pour dehors."
 bouton: "Tout savoir sur le tabouret de bar noir et bois"
 ---
 
 ## Le tabouret de bar noir et bois, l'accord le plus sûr
 
-Le noir structure, le bois adoucit. Ensemble, ils créent un **contraste** franc mais jamais froid, qui va aussi bien dans un loft que dans une maison de famille. C'est l'accord qu'on ne regrette pas : le noir mat dessine la silhouette, le bois apporte un côté **chaleureux** et vivant. Graphique sans être dur, il traverse les modes depuis les ateliers du début du XXe siècle.
+Le noir structure, le bois adoucit. Sur un tabouret haut d'îlot, l'acier couleur charbon et l'essence teinte noyer se partagent le travail. Ensemble, ils créent un **contraste** franc mais jamais froid, qui va aussi bien dans un loft que dans une maison de famille. C'est l'accord qu'on ne regrette pas : le noir mat dessine la silhouette, le bois apporte un côté **chaleureux** et vivant. Graphique sans être dur, il traverse les modes depuis les ateliers du début du XXe siècle.
 
 ## Bois sur métal ou noir sur bois : deux tabourets de bar noir et bois
 
-Le noir peut porter le bois, ou l'inverse. L'allure change du tout au tout.
+Le noir peut porter le bois, ou l'inverse. Acier couleur charbon sous une assise en essence, ou pieds en hêtre sous une coque couleur d'encre. L'allure change du tout au tout.
 
 ### Le tabouret de bar noir et bois à piètement noir
 
@@ -31,15 +31,15 @@ Une coque noire et son coussin en simili, sur des pieds évasés en **hêtre mas
 
 ## Quel bois avec du noir sur un tabouret de bar noir et bois ?
 
-Chaque bois raconte une histoire différente. Le noyer et le **chêne foncé** donnent une élégance feutrée, presque de bibliothèque. Un **bois naturel** clair, comme le hêtre, crée le contraste le plus net et tire vers le scandinave. Un bois vieilli ou rustique ramène l'esprit industriel, celui des usines reconverties en lofts.
+Chaque bois raconte une histoire différente. Sur un tabouret haut d'îlot couleur charbon, chaque essence change l'allure. Le noyer et le **chêne foncé** donnent une élégance feutrée, presque de bibliothèque. Un **bois naturel** clair, comme le hêtre, crée le contraste le plus net et tire vers le scandinave. Un bois vieilli ou rustique ramène l'esprit industriel, celui des usines reconverties en lofts.
 
 ## Le tabouret de bar noir et bois pour la terrasse
 
-Notre modèle d'extérieur associe une structure en acier habillée de résine tressée noire et des **lattes d'acacia** pour l'assise et le dossier. Ses **patins réglables** compensent un dallage inégal. Avec une assise d'environ 75 cm, il accompagne une table haute de 100 à 105 cm. Une huile pour bois d'extérieur, chaque printemps, garde l'acacia doré.
+Notre modèle d'extérieur associe une structure en acier habillée de résine tressée noire et des **lattes d'acacia** pour l'assise et le dossier. C'est un tabouret haut couleur charbon et essence d'acacia, pour la terrasse. Ses **patins réglables** compensent un dallage inégal. Avec une assise d'environ 75 cm, il accompagne une table haute de 100 à 105 cm. Une huile pour bois d'extérieur, chaque printemps, garde l'acacia doré.
 
 ## Un tabouret de bar noir et bois dans une cuisine noire
 
-Dans une **cuisine noire**, le bois du tabouret devient la note chaude qui manque : il empêche la pièce de virer au bloc sombre. Choisissez des finitions **noir mat**, qui ne reflètent pas la lumière, et laissez le bois faire le lien avec le plan de travail ou le parquet. Une suspension en laiton complète l'ensemble.
+Dans une **cuisine noire**, le bois du tabouret devient la note chaude qui manque : il empêche la pièce de virer au bloc sombre. Un tabouret haut d'îlot en essence chaude sur acier couleur charbon y trouve sa place. Choisissez des finitions **noir mat**, qui ne reflètent pas la lumière, et laissez le bois faire le lien avec le plan de travail ou le parquet. Une suspension en laiton complète l'ensemble.
 
 Pour une couleur franche, voyez nos [tabourets de bar rouges](/collections/tabouret-de-bar-rouge) ; pour l'esprit usine, nos [tabourets de bar industriels](/collections/tabouret-de-bar-industriel).
 
@@ -49,7 +49,7 @@ Pour une couleur franche, voyez nos [tabourets de bar rouges](/collections/tabou
 
 ### Un tabouret de bar noir et bois va-t-il dans une cuisine blanche ?
 
-C'est l'un des mariages les plus réussis : le noir dessine l'îlot, le bois réchauffe le blanc. Reprenez la teinte du bois dans une **étagère** ou une planche à découper.
+C'est l'un des mariages les plus réussis : le noir dessine l'îlot, le bois réchauffe le blanc. Un tabouret haut d'îlot couleur charbon et teinte noyer y ressort nettement. Reprenez la teinte du bois dans une **étagère** ou une planche à découper.
 
 ### Le bois d'un tabouret de bar noir et bois industriel est-il massif ?
 

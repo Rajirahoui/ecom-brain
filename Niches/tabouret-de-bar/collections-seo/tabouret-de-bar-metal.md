@@ -1,17 +1,17 @@
 ---
 seo_titre: "Tabouret de bar en métal fin et solide | Le Tabouret de Bar"
 seo_description: "Choisissez un tabouret de bar en métal : noir mat, chromé ou doré, pliant, empilable ou rembourré, avec charge annoncée sur la fiche quand elle existe."
-intro: "Le **tabouret de bar en métal** tient sur des pieds fins sans trembler. Noir mat, chromé ou doré, pliant, **empilable** ou rembourré : le piètement qui supporte le plus et s'entretient le moins."
+intro: "Le **tabouret de bar en métal** tient sur des pieds fins en acier sans trembler, perché devant l'îlot. Noir mat, chromé ou doré, pliant, **empilable** ou rembourré : le piètement qui supporte le plus et s'entretient le moins."
 bouton: "Tout savoir sur le tabouret de bar en métal"
 ---
 
 ## Le tabouret de bar en métal, fin et solide
 
-Le métal porte beaucoup avec peu de matière. Une **structure tubulaire** en acier tient un adulte sur des pieds plus fins qu'un pouce, là où le bois demande des sections épaisses. Sa **résistance** se lit sur nos fiches : de 110 à 150 kg annoncés par le fabricant, selon les modèles qui l'indiquent. C'est aussi pour cela qu'on le retrouve partout, du comptoir de café au bar de restaurant.
+Le métal porte beaucoup avec peu de matière. Un tabouret haut d'îlot en acier en est la meilleure preuve. Une **structure tubulaire** en acier tient un adulte sur des pieds plus fins qu'un pouce, là où le bois demande des sections épaisses. Sa **résistance** se lit sur nos fiches : de 110 à 150 kg annoncés par le fabricant, selon les modèles qui l'indiquent. C'est aussi pour cela qu'on le retrouve partout, du comptoir de café au bar de restaurant.
 
 ## Noir mat, chromé ou doré : la finition d'un tabouret de bar en métal
 
-La finition donne le style, mais aussi l'entretien.
+La finition donne le style, mais aussi l'entretien. Sur un tabouret haut d'îlot en acier, elle se voit sur les pieds et le repose-pieds.
 
 ### Le tabouret de bar en métal laqué
 
@@ -31,15 +31,15 @@ Le **chrome** renvoie la lumière sous nos tabourets transparents et notre simil
 
 ## Le tabouret de bar en métal pliant ou empilable
 
-Le métal permet ce que le bois permet mal : **plier et empiler** sans s'affaiblir. Nos pliants à pieds en croisillon se verrouillent ouverts par une **goupille de sécurité** et se rangent à plat ; notre industriel noir, vendu par quatre, s'empile contre un mur. De 60 à 80 cm d'assise, ils couvrent l'îlot comme le bar haut.
+Le métal permet ce que le bois permet mal : **plier et empiler** sans s'affaiblir. Un tabouret haut en acier se plie ou s'empile sans perdre sa rigidité, devant un îlot comme au comptoir. Nos pliants à pieds en croisillon se verrouillent ouverts par une **goupille de sécurité** et se rangent à plat ; notre industriel noir, vendu par quatre, s'empile contre un mur. De 60 à 80 cm d'assise, ils couvrent l'îlot comme le bar haut.
 
 ## Comment éviter qu'un tabouret de bar en métal raye le sol ?
 
-Regardez sous les pieds avant d'acheter. Des **embouts** en caoutchouc protègent le carrelage et le parquet ; des **patins antidérapants** empêchent le tabouret de partir quand on s'assoit. Nos tabourets transparents sur pieds chromés ont même des patins réglables, qui rattrapent un sol pas tout à fait plat.
+Regardez sous les pieds avant d'acheter. Un tabouret haut en acier, perché devant l'îlot, glisse vite sur un sol lisse. Des **embouts** en caoutchouc protègent le carrelage et le parquet ; des **patins antidérapants** empêchent le tabouret de partir quand on s'assoit. Nos tabourets transparents sur pieds chromés ont même des patins réglables, qui rattrapent un sol pas tout à fait plat.
 
 ## Un tabouret de bar en métal se nettoie-t-il facilement ?
 
-C'est son grand atout : il est **facile à nettoyer**. Une éponge et de l'eau savonneuse sur le laqué, un chiffon en **microfibre** sec sur le chrome et le doré, pour éviter les traces de calcaire. Proscrivez les poudres et les éponges abrasives, qui rayent la finition.
+C'est son grand atout : il est **facile à nettoyer**. Un tabouret haut d'îlot en acier laqué ou chromé s'entretient en deux gestes. Une éponge et de l'eau savonneuse sur le laqué, un chiffon en **microfibre** sec sur le chrome et le doré, pour éviter les traces de calcaire. Proscrivez les poudres et les éponges abrasives, qui rayent la finition.
 
 Pour mêler deux matières, voyez nos [tabourets de bar bois et métal](/collections/tabouret-de-bar-bois-et-metal) ; pour l'esprit usine, nos [tabourets de bar industriels](/collections/tabouret-de-bar-industriel).
 
@@ -49,7 +49,7 @@ Pour mêler deux matières, voyez nos [tabourets de bar bois et métal](/collect
 
 ### Un tabouret de bar en métal est-il froid en hiver ?
 
-Au toucher, l'assise en métal nu l'est. La plupart de nos modèles ont une **assise rembourrée**, en tissu ou en simili ; pour les autres, une galette suffit.
+Au toucher, l'assise en métal nu l'est. Un tabouret haut d'îlot en acier, sans galette, peut paraître froid l'hiver. La plupart de nos modèles ont une **assise rembourrée**, en tissu ou en simili ; pour les autres, une galette suffit.
 
 ### Un tabouret de bar en métal peut-il rester dehors ?
 

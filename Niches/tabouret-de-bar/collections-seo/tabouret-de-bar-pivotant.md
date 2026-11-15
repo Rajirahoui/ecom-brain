@@ -31,11 +31,11 @@ Le vérin à gaz qui relie la platine à l'embase règle aussi la hauteur : de 5
 
 ## Accoudoirs ou coque : quel tabouret de bar pivotant choisir ?
 
-Nos modèles en tissu effet velours gris ardoise, noir ou marron prolongent leur dossier en **accoudoirs**, pour 51 cm de large. Ils conviennent à un plan de 80 à 100 cm. Notre velours vert bouteille, à **coque matelassée** sans accoudoirs, monte plus haut et sert un plan de 90 à 110 cm.
+Nos modèles en tissu effet velours gris ardoise, noir ou marron prolongent leur dossier en **accoudoirs**, pour 51 cm de large. Ils tournent sur eux-mêmes à 360°, sans qu'on recule le siège. Ils conviennent à un plan de 80 à 100 cm. Notre velours vert bouteille, à **coque matelassée** sans accoudoirs, monte plus haut et sert un plan de 90 à 110 cm.
 
 ## Un tabouret de bar pivotant qui grince : la solution
 
-Un **grincement** vient presque toujours de la platine. Retournez le tabouret, dépoussiérez le roulement, puis déposez une noisette de **graisse** entre les plateaux. Resserrez les quatre vis qui fixent la platine à l'assise. Le silence revient en quelques tours.
+Un **grincement** vient presque toujours de la platine. Sur un tabouret haut d'îlot qui tourne sur lui-même, c'est la pièce qui travaille le plus. Retournez le tabouret, dépoussiérez le roulement, puis déposez une noisette de **graisse** entre les plateaux. Resserrez les quatre vis qui fixent la platine à l'assise. Le silence revient en quelques tours.
 
 ## Quelle place prévoir pour un tabouret de bar pivotant ?
 

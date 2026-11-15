@@ -49,6 +49,8 @@ def racine(mot: str) -> str:
 
 
 def _motif(mot: str) -> str:
+    if mot == "sans":                      # « sans » n'est une coupure du mot-clé que devant « dossier »
+        return r"\bsans(?=\s+(?:" + MASQUE + r"|dossiers?\b))"
     if mot.isdigit():
         return r"\b" + mot + r"\b(?:\s*cm\b)?"
     r = racine(mot)

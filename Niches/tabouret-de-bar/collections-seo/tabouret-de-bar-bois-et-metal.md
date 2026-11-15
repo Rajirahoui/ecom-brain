@@ -1,17 +1,17 @@
 ---
 seo_titre: "Tabouret de bar bois et métal | Le Tabouret de Bar"
 seo_description: "Associez deux matières avec un tabouret de bar bois et métal : assise selle sur socle noir, pieds en hêtre et repose-pieds en métal, dossier bois."
-intro: "Le **tabouret de bar bois et métal** prend le meilleur des deux : la chaleur du bois là où l'on s'assoit, la solidité du métal là où l'on pose les pieds. Assise selle, **pieds en hêtre**, dossier en bois clair."
+intro: "Le **tabouret de bar bois et métal** prend le meilleur des deux, à hauteur d'îlot : la chaleur du bois là où l'on s'assoit, la solidité du métal là où l'on pose les pieds. Assise selle, **pieds en hêtre**, dossier en bois clair."
 bouton: "Tout savoir sur le tabouret de bar bois et métal"
 ---
 
 ## Le tabouret de bar bois et métal, le contraste des matières
 
-Le bois est chaud, le métal est net : réunis, ils créent un **contraste des matières** qui donne du caractère à un îlot sans l'alourdir. Ce mélange vient des ateliers et des lofts, où l'on vissait une planche sur un **piètement d'acier**. Il a gardé ce côté **robuste** et facile à vivre, qui ne craint ni les enfants ni les dîners entre amis.
+Le bois est chaud, le métal est net : réunis, ils créent un **contraste des matières** qui donne du caractère à un îlot sans l'alourdir. Sur un tabouret haut d'îlot, l'acier porte et l'essence de hêtre ou de noyer accueille. Ce mélange vient des ateliers et des lofts, où l'on vissait une planche sur un **piètement d'acier**. Il a gardé ce côté **robuste** et facile à vivre, qui ne craint ni les enfants ni les dîners entre amis.
 
 ## Où placer le bois, où placer le métal sur un tabouret de bar bois et métal ?
 
-Deux logiques coexistent, et elles ne s'usent pas de la même façon.
+Deux logiques coexistent, et elles ne s'usent pas de la même façon. L'une pose une assise en hêtre ou en noyer sur de l'acier, l'autre pose l'acier sous des pieds en essence naturelle.
 
 ### Tabouret de bar bois et métal à structure en acier
 
@@ -31,11 +31,11 @@ Ici le bois porte, et le métal sert de **repose-pieds** : un cadre noir sous no
 
 ## Tabouret de bar bois et métal : chêne et noir ou bois clair et blanc ?
 
-Le duo **chêne et noir**, bois moyen sur métal noir mat, signe le **style industriel** : il aime la brique, le béton et les suspensions en métal. Le bois clair associé au blanc ou au chrome tire vers le scandinave et éclaire une petite cuisine. Choisissez selon votre plan de travail : un tabouret qui reprend sa teinte de bois paraît fait pour lui.
+Le duo **chêne et noir**, bois moyen sur métal noir mat, signe le **style industriel** : il aime la brique, le béton et les suspensions en métal. Sur un tabouret haut d'îlot, ce duo d'essence foncée et d'acier noir se lit au premier coup d'œil. Le bois clair associé au blanc ou au chrome tire vers le scandinave et éclaire une petite cuisine. Choisissez selon votre plan de travail : un tabouret qui reprend sa teinte de bois paraît fait pour lui.
 
 ## Un tabouret de bar bois et métal qui reste d'aplomb
 
-Le point faible d'un mélange de matières, c'est la jonction. Le bois travaille avec l'humidité, le métal non : resserrez les **vis apparentes** une ou deux fois par an. Sous les pieds, des embouts ou des **patins antidérapants**, comme sur notre coque blanche et notre tissu gris, évitent les glissades et protègent le sol.
+Le point faible d'un mélange de matières, c'est la jonction. C'est vrai pour un tabouret haut d'îlot plus que pour tout autre siège, perché sur son repose-pieds. Le bois travaille avec l'humidité, le métal non : resserrez les **vis apparentes** une ou deux fois par an. Sous les pieds, des embouts ou des **patins antidérapants**, comme sur notre coque blanche et notre tissu gris, évitent les glissades et protègent le sol.
 
 Pour le bois seul, voyez nos [tabourets de bar en bois](/collections/tabouret-de-bar-bois) ; pour une assise plus douce, nos [tabourets de bar en tissu](/collections/tabouret-de-bar-tissu).
 
@@ -45,7 +45,7 @@ Pour le bois seul, voyez nos [tabourets de bar en bois](/collections/tabouret-de
 
 ### Le bois d'un tabouret de bar bois et métal bouge-t-il avec l'humidité ?
 
-Un peu : il gonfle en été et se rétracte en hiver. Le métal, lui, ne bouge pas, d'où un **jeu dans les vis** à reprendre au tournevis.
+Un peu : il gonfle en été et se rétracte en hiver. Sur un tabouret haut d'îlot, c'est à la jonction entre l'acier et l'essence naturelle que ça se joue. Le métal, lui, ne bouge pas, d'où un **jeu dans les vis** à reprendre au tournevis.
 
 ### Un tabouret de bar bois et métal convient-il à une petite cuisine ?
 

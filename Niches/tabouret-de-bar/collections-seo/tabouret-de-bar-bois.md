@@ -7,7 +7,7 @@ bouton: "Tout savoir sur le tabouret de bar en bois"
 
 ## Le tabouret de bar en bois, une matière qui vieillit bien
 
-Le bois a ce que le métal et le plastique n'ont pas : des **nœuds du bois**, des veines, une **chaleur** au toucher même en plein hiver. Il prend une patine au lieu de s'abîmer : une rayure sur un bois huilé se ponce et disparaît, une rayure sur une laque reste. C'est aussi la matière qui va partout. Rustique avec un bois brut ou du bois recyclé, scandinave avec un hêtre clair, chic avec un bois foncé sous un velours.
+Le bois a ce que le métal et le plastique n'ont pas : des **nœuds du bois**, des veines, une **chaleur** au toucher même en plein hiver. Sur un tabouret haut d'îlot en acacia, en hêtre ou en noyer, cette chaleur se sent dès qu'on s'assoit. Il prend une patine au lieu de s'abîmer : une rayure sur un bois huilé se ponce et disparaît, une rayure sur une laque reste. C'est aussi la matière qui va partout. Rustique avec un bois brut ou du bois recyclé, scandinave avec un hêtre clair, chic avec un bois foncé sous un velours.
 
 ## Acacia, hêtre ou bambou : quel bois pour un tabouret de bar ?
 
@@ -31,15 +31,15 @@ Le bambou, plus dur que bien des bois, donne un tabouret léger sur **pieds en X
 
 ## Un tabouret de bar en bois pour le café, un autre pour le dîner
 
-Pour un café pris debout ou un apéro rapide, un tabouret rond sans dossier suffit, et il se glisse sous le plan. Pour travailler à l'îlot, l'**assise selle** en bois teinte noyer épouse les cuisses et se règle de 60 à 81 cm par vérin à gaz. Pour les repas qui s'étirent, prenez un **tabouret à dossier** : galette en simili blanc sur bois clair, cannage sur bois teinte noyer, tressage et lin à 67 cm, ou tissu bouclé crème aux accoudoirs dorés.
+Pour un café pris debout ou un apéro rapide, un tabouret rond sans dossier suffit, et il se glisse sous le plan. En acacia ou en hêtre, il garde la chaleur d'une essence naturelle. Pour travailler à l'îlot, l'**assise selle** en bois teinte noyer épouse les cuisses et se règle de 60 à 81 cm par vérin à gaz. Pour les repas qui s'étirent, prenez un **tabouret à dossier** : galette en simili blanc sur bois clair, cannage sur bois teinte noyer, tressage et lin à 67 cm, ou tissu bouclé crème aux accoudoirs dorés.
 
 ## Comment protéger un tabouret de bar en bois des taches ?
 
-En nourrissant le bois avant qu'il ne boive le reste. Une **huile de protection** passée deux fois par an ferme les pores : le vin et le café perlent au lieu de pénétrer. Gardez une **finition naturelle**, mate, plutôt qu'un vernis brillant qui s'écaille aux arêtes. Au quotidien, essuyez l'eau tout de suite et évitez les éponges abrasives, qui griffent les fibres.
+En nourrissant le bois avant qu'il ne boive le reste. Sur un tabouret haut d'îlot en acacia ou en hêtre, c'est l'assise qui reçoit le plus de taches. Une **huile de protection** passée deux fois par an ferme les pores : le vin et le café perlent au lieu de pénétrer. Gardez une **finition naturelle**, mate, plutôt qu'un vernis brillant qui s'écaille aux arêtes. Au quotidien, essuyez l'eau tout de suite et évitez les éponges abrasives, qui griffent les fibres.
 
 ## Tabouret de bar en bois et sol carrelé : éviter les rayures
 
-Le bois ne raye pas le carrelage, mais le carrelage use le bois : les pieds frottent, s'effritent et finissent par boiter. Nos coques sur hêtre et notre tissu gris reposent sur des **patins antidérapants** ; sur un **parquet**, ajoutez des patins en feutre, à remplacer quand ils s'encrassent.
+Le bois ne raye pas le carrelage, mais le carrelage use le bois : les pieds frottent, s'effritent et finissent par boiter. Sur un tabouret haut d'îlot en hêtre ou en acacia, les pieds frottent à chaque mouvement. Nos coques sur hêtre et notre tissu gris reposent sur des **patins antidérapants** ; sur un **parquet**, ajoutez des patins en feutre, à remplacer quand ils s'encrassent.
 
 Pour le métal noir et les soudures, voyez nos [tabourets de bar industriels](/collections/tabouret-de-bar-industriel) ; pour le mariage des deux, nos [tabourets de bar bois et métal](/collections/tabouret-de-bar-bois-et-metal).
 
@@ -49,7 +49,7 @@ Pour le métal noir et les soudures, voyez nos [tabourets de bar industriels](/c
 
 ### Un tabouret de bar en bois peut-il vivre dehors ?
 
-Notre acacia rond est prévu pour l'intérieur et l'extérieur. Rentrez-le l'hiver et passez une **huile pour bois d'extérieur** au printemps : il gardera sa teinte au lieu de griser.
+Notre acacia rond est prévu pour l'intérieur et l'extérieur. Un tabouret haut d'îlot en essence naturelle demande ce petit soin. Rentrez-le l'hiver et passez une **huile pour bois d'extérieur** au printemps : il gardera sa teinte au lieu de griser.
 
 ### Faut-il huiler un tabouret de bar en bois neuf ?
 

@@ -1,7 +1,7 @@
 ---
 seo_titre: "Tabouret de bar design, pièce maîtresse | Le Tabouret de Bar"
 seo_description: "Faites de l'îlot une pièce maîtresse avec un tabouret de bar design : dossier pétale, velours tressé sur pied doré, coque transparente, bouclette."
-intro: "Le **tabouret de bar design** ne se contente pas d'asseoir : il signe la cuisine. Dossier en pétales, velours tressé sur pied doré, coque transparente, bouclette aux **accoudoirs dorés** : des formes qu'on remarque."
+intro: "Le **tabouret de bar design**, perché devant l'îlot, signe la cuisine comme une pièce de designer. Dossier en pétales, velours tressé sur pied doré, coque transparente, bouclette aux **accoudoirs dorés** : des formes qu'on remarque."
 bouton: "Tout savoir sur le tabouret de bar design"
 ---
 
@@ -31,15 +31,15 @@ Le **piètement luge**, un tube continu qui forme deux patins au sol, allège la
 
 ## Le tabouret de bar design transparent ou en coque moulée
 
-Le plastique a libéré les designers : une **coque moulée** d'une seule pièce peut prendre n'importe quelle forme. Notre coque noire ajourée en losanges en joue, tout comme notre coque blanche sur hêtre. La **transparence**, elle, fait disparaître le siège : nos coques transparentes sur pieds chromés, dorés ou noirs gardent la forme sans la masse.
+Le plastique a libéré les designers : une **coque moulée** d'une seule pièce peut prendre n'importe quelle forme. Sur un siège haut d'îlot, perché au-dessus de son repose-pieds, la coque devient une pièce de designer. Notre coque noire ajourée en losanges en joue, tout comme notre coque blanche sur hêtre. La **transparence**, elle, fait disparaître le siège : nos coques transparentes sur pieds chromés, dorés ou noirs gardent la forme sans la masse.
 
 ## Un tabouret de bar design qui ose la couleur
 
-Le design ne se limite pas au noir et blanc. Le **velours orange** capitonné, ponctué de clous argentés, apporte un air seventies. Le vert du dossier pétale, le bleu canard tissé ou la chenille terracotta posent une **couleur** franche sur l'îlot. Une seule teinte forte suffit : le reste de la cuisine s'organise autour.
+Le design ne se limite pas au noir et blanc. C'est la liberté des designers, appliquée à un siège haut d'îlot. Le **velours orange** capitonné, ponctué de clous argentés, apporte un air seventies. Le vert du dossier pétale, le bleu canard tissé ou la chenille terracotta posent une **couleur** franche sur l'îlot. Une seule teinte forte suffit : le reste de la cuisine s'organise autour.
 
 ## Tabouret de bar design de créateur ou inspiré : ce que nous vendons
 
-Les éditions signées par un **designer**, chez Kartell, Magis ou Hay, coûtent souvent plusieurs centaines d'euros pièce. Nos tabourets reprennent des lignes contemporaines sans prétendre être des copies ni des **éditions** de créateur. La fiche dit ce que vous achetez : la matière, la hauteur, la charge quand elle est connue.
+Les éditions signées par un **designer**, chez Kartell, Magis ou Hay, coûtent souvent plusieurs centaines d'euros pièce. Un siège haut d'îlot signé ou inspiré reste une pièce de designer. Nos tabourets reprennent des lignes contemporaines sans prétendre être des copies ni des **éditions** de créateur. La fiche dit ce que vous achetez : la matière, la hauteur, la charge quand elle est connue.
 
 Pour la lumière du Nord, voyez nos [tabourets de bar scandinaves](/collections/tabouret-de-bar-scandinave) ; pour l'élégance milanaise, nos [tabourets de bar design italien](/collections/tabouret-de-bar-design-italien).
 
@@ -49,7 +49,7 @@ Pour la lumière du Nord, voyez nos [tabourets de bar scandinaves](/collections/
 
 ### Un tabouret de bar design est-il confortable ?
 
-Cela dépend du modèle, pas du style. Notre dossier pétale repose sur une **mousse haute densité** de 9,5 cm ; une coque nue se réserve aux repas courts.
+Cela dépend du modèle, pas du style. C'est vrai pour tout siège haut d'îlot de designer. Notre dossier pétale repose sur une **mousse haute densité** de 9,5 cm ; une coque nue se réserve aux repas courts.
 
 ### Comment mélanger plusieurs tabourets de bar design ?
 

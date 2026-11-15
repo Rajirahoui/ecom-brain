@@ -35,7 +35,7 @@ Résine noire à 80 cm, haut dossier à 77 cm, effet rotin marron à 80 cm : ils
 
 ## Pluie, soleil, gel : protéger un tabouret de bar d'extérieur
 
-La **pluie** n'abîme pas la résine, mais elle laisse des traces de calcaire : un coup d'éponge les efface. Le soleil décolore les teintes vives au fil des étés ; certains plastiques reçoivent un traitement **anti-UV** qui retarde l'effet. Le gel, enfin, fait éclater le bois humide et grippe les mécanismes : rentrez vos tabourets avant l'hiver.
+La **pluie** n'abîme pas la résine, mais elle laisse des traces de calcaire : un coup d'éponge les efface. Un tabouret haut de terrasse, perché devant une table haute, vit dehors toute la saison. Le soleil décolore les teintes vives au fil des étés ; certains plastiques reçoivent un traitement **anti-UV** qui retarde l'effet. Le gel, enfin, fait éclater le bois humide et grippe les mécanismes : rentrez vos tabourets avant l'hiver.
 
 ## Mange-debout ou table haute : la hauteur d'un tabouret de bar d'extérieur
 
@@ -43,7 +43,7 @@ La règle des 25 à 30 cm sous le plan vaut aussi dehors. Pour une **table haute
 
 ## Ranger un tabouret de bar d'extérieur l'hiver
 
-Les pliants se rangent **à plat** dans un abri ou un garage. Les modèles fixes passent l'hiver au sec, ou dehors sous une **housse respirante**, qui laisse s'échapper l'humidité. Avant de les ranger, lavez-les et laissez-les sécher complètement.
+Les pliants se rangent **à plat** dans un abri ou un garage. Un tabouret haut de jardin, devant une table haute, mérite ce soin. Les modèles fixes passent l'hiver au sec, ou dehors sous une **housse respirante**, qui laisse s'échapper l'humidité. Avant de les ranger, lavez-les et laissez-les sécher complètement.
 
 Pour équiper un bar ou un restaurant, voyez nos [tabourets de bar professionnels](/collections/tabouret-de-bar-professionnel) ; pour gagner de la place, nos [tabourets de bar pliants](/collections/tabouret-de-bar-pliant).
 
@@ -53,7 +53,7 @@ Pour équiper un bar ou un restaurant, voyez nos [tabourets de bar professionnel
 
 ### Un tabouret de bar d'extérieur peut-il rester dehors toute l'année ?
 
-La résine le supporte mieux que le bois ou l'acier, mais l'hiver use tout. Rentrer les tabourets ou les couvrir double leur **durée de vie**.
+La résine le supporte mieux que le bois ou l'acier, mais l'hiver use tout. C'est vrai pour un tabouret haut de terrasse, perché devant une table haute. Rentrer les tabourets ou les couvrir double leur **durée de vie**.
 
 ### Comment nettoyer un tabouret de bar d'extérieur en résine ?
 

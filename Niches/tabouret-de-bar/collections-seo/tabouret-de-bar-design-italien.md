@@ -1,21 +1,21 @@
 ---
 seo_titre: "Tabouret de bar design italien | Le Tabouret de Bar"
 seo_description: "Retrouvez l'élégance milanaise avec un tabouret de bar inspiré du design italien : cannage, velours tressé sur pied doré, transparent, simili matelassé."
-intro: "Le **tabouret de bar design italien** mise sur les finitions et les lignes fluides, comme à Milan. Nos modèles s'en **inspirent** : cannage, velours tressé sur pied doré, coque transparente, simili matelassé."
+intro: "Le **tabouret de bar design italien** mise sur les finitions et les lignes fluides des designers milanais, perché devant l'îlot. Nos modèles s'en **inspirent** : cannage, velours tressé sur pied doré, coque transparente, simili matelassé."
 bouton: "Tout savoir sur le tabouret de bar design italien"
 ---
 
 ## Le tabouret de bar design italien, une affaire de finitions
 
-Depuis 1961, le Salone del Mobile fait de **Milan** la capitale mondiale du meuble. Le design italien y a gagné sa réputation : des formes simples, mais des finitions irréprochables, un mélange de matières nobles et un sens du détail qui ne se voit qu'à la deuxième lecture. C'est un **luxe discret**, qui préfère la qualité d'une couture à l'effet d'un logo.
+Depuis 1961, le Salone del Mobile fait de **Milan** la capitale mondiale du meuble. Un siège haut d'îlot qui s'en réclame doit tenir la comparaison avec les pièces des designers de la péninsule. Le design italien y a gagné sa réputation : des formes simples, mais des finitions irréprochables, un mélange de matières nobles et un sens du détail qui ne se voit qu'à la deuxième lecture. C'est un **luxe discret**, qui préfère la qualité d'une couture à l'effet d'un logo.
 
 ## Les icônes derrière le tabouret de bar design italien
 
-Quelques pièces ont fixé les codes. En 1957, Gio Ponti dessine pour Cassina la Superleggera, une chaise si légère qu'un enfant la soulève d'un doigt. La même année, les frères Castiglioni détournent une selle de vélo en tabouret. Dans les années 2000, Kartell rend le **polycarbonate** transparent désirable. Le fil commun : des **lignes fluides**, sans angle inutile.
+Quelques pièces ont fixé les codes. Sur un siège haut d'îlot, les designers de la péninsule ont laissé leur trace. En 1957, Gio Ponti dessine pour Cassina la Superleggera, une chaise si légère qu'un enfant la soulève d'un doigt. La même année, les frères Castiglioni détournent une selle de vélo en tabouret. Dans les années 2000, Kartell rend le **polycarbonate** transparent désirable. Le fil commun : des **lignes fluides**, sans angle inutile.
 
 ## Nos tabourets de bar inspirés du design italien
 
-Ils reprennent ces codes avec des matières et des finitions choisies.
+Ils reprennent ces codes avec des matières et des finitions choisies. Ce sont des sièges hauts d'îlot à la manière des designers de la péninsule, de Milan à Turin.
 
 ### Le tabouret de bar design italien en cannage
 
@@ -39,11 +39,11 @@ L'**acier chromé** porte notre simili rouge matelassé et nos coques transparen
 
 ## Un tabouret de bar design italien pour un esprit hôtel
 
-Le design italien a meublé les bars des grands **hôtels** : comptoir en marbre, laiton, velours, lumière tamisée. Un tabouret qui en reprend les codes transforme un îlot en bar d'hôtel, le temps d'un apéritif. Son **élégance** tient à la retenue : peu de couleurs, des matières qui accrochent la lumière.
+Le design italien a meublé les bars des grands **hôtels** : comptoir en marbre, laiton, velours, lumière tamisée. Un siège haut à la manière des designers de la péninsule suffit à transformer l'îlot. Un tabouret qui en reprend les codes transforme un îlot en bar d'hôtel, le temps d'un apéritif. Son **élégance** tient à la retenue : peu de couleurs, des matières qui accrochent la lumière.
 
 ## Inspiration ou édition : lire la fiche d'un tabouret de bar design italien
 
-Nos tabourets ne sont pas fabriqués en Italie, et nous ne prétendons pas le contraire : ils s'inspirent du **design italien** sans en être des éditions. Les pièces éditées à Milan restent **haut de gamme**, avec le prix qui va avec. Nos fiches donnent la matière réelle, la hauteur et la charge quand elle est connue.
+Nos tabourets ne sont pas fabriqués en Italie, et nous ne prétendons pas le contraire : ils s'inspirent du **design italien** sans en être des éditions. Ce sont des sièges hauts d'îlot, inspirés des designers de la péninsule. Les pièces éditées à Milan restent **haut de gamme**, avec le prix qui va avec. Nos fiches donnent la matière réelle, la hauteur et la charge quand elle est connue.
 
 Pour l'esprit rétro, voyez nos [tabourets de bar vintage](/collections/tabouret-de-bar-vintage) ; pour d'autres formes fortes, nos [tabourets de bar design](/collections/tabouret-de-bar-design).
 
@@ -53,7 +53,7 @@ Pour l'esprit rétro, voyez nos [tabourets de bar vintage](/collections/tabouret
 
 ### Vos tabourets de bar design italien sont-ils fabriqués en Italie ?
 
-Non. Ils s'inspirent du design italien ; la **provenance** n'est pas italienne, et nos fiches ne disent pas autre chose.
+Non. Ce sont des sièges hauts d'îlot inspirés des designers de Milan. Ils s'inspirent du design italien ; la **provenance** n'est pas italienne, et nos fiches ne disent pas autre chose.
 
 ### Qu'est-ce qui distingue un tabouret de bar design italien ?
 

@@ -7,11 +7,11 @@ bouton: "Tout savoir sur le tabouret de bar de cuisine"
 
 ## Le tabouret de bar de cuisine, le cœur de la cuisine ouverte
 
-La cuisine ouverte a changé la façon de recevoir. Celui qui cuisine ne disparaît plus derrière une porte : il discute avec les invités assis de l'autre côté de l'îlot. Le tabouret de bar de cuisine est l'outil de cette **convivialité**. Dans une **cuisine ouverte**, il sert du petit-déjeuner jusqu'au dernier verre, et chacun y trouve sa place pendant la préparation du repas.
+La cuisine ouverte a changé la façon de recevoir. Le siège haut posé devant l'îlot devient alors la place des invités, entre l'évier et les plaques. Celui qui cuisine ne disparaît plus derrière une porte : il discute avec les invités assis de l'autre côté de l'îlot. Le tabouret de bar de cuisine est l'outil de cette **convivialité**. Dans une **cuisine ouverte**, il sert du petit-déjeuner jusqu'au dernier verre, et chacun y trouve sa place pendant la préparation du repas.
 
 ## Îlot central ou plan snack : où placer un tabouret de bar de cuisine ?
 
-Tout part de la hauteur du plan, et elle varie d'une cuisine à l'autre.
+Tout part de la hauteur du plan, et elle varie d'une cuisine à l'autre. Perché devant l'îlot, à deux pas de l'évier et des plaques, chacun se choisit au centimètre.
 
 ### Tabouret de bar de cuisine pour un îlot central
 
@@ -35,7 +35,7 @@ Comptez **60 cm par personne**, et 65 cm pour un modèle à accoudoirs. Un îlot
 
 ## Un tabouret de bar de cuisine qui se nettoie vite
 
-En cuisine, tout finit par tomber : sauce, miettes, jus de fruit. Le simili, la coque en plastique et le métal **s'essuient** d'un coup d'éponge. Le tissu demande plus d'attention : choisissez un tissu chiné ou traité **déperlant**. Le velours se réserve aux cuisines où l'on mange avec soin.
+En cuisine, tout finit par tomber : sauce, miettes, jus de fruit. Sur un siège haut d'îlot, à deux pas des plaques et de l'évier, c'est l'assise qui encaisse tout. Le simili, la coque en plastique et le métal **s'essuient** d'un coup d'éponge. Le tissu demande plus d'attention : choisissez un tissu chiné ou traité **déperlant**. Le velours se réserve aux cuisines où l'on mange avec soin.
 
 ## Le tabouret de bar de cuisine et les enfants
 

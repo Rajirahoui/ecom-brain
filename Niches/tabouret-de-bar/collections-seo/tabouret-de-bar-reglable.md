@@ -31,11 +31,11 @@ Nos tabourets en velours bleu et crème, au dossier tressé, se règlent par une
 
 ## Quelle plage choisir pour un tabouret de bar réglable ?
 
-Partez de votre plan de travail. Pour un plan de 80 à 100 cm, nos modèles de 53 à 73 cm ou de 55 à 76 cm conviennent. Pour un plan de 90 à 110 cm, visez une plage qui monte à 82 cm ou plus : la **position haute** doit laisser 25 à 30 cm sous le plan. Nos fiches donnent le **plan de travail** conseillé pour chaque modèle.
+Partez de votre plan de travail. Sur un tabouret haut d'îlot à vérin, le choix de la plage se fait plan en main. Pour un plan de 80 à 100 cm, nos modèles de 53 à 73 cm ou de 55 à 76 cm conviennent. Pour un plan de 90 à 110 cm, visez une plage qui monte à 82 cm ou plus : la **position haute** doit laisser 25 à 30 cm sous le plan. Nos fiches donnent le **plan de travail** conseillé pour chaque modèle.
 
 ## Un tabouret de bar réglable avec des enfants
 
-En **position basse**, l'enfant grimpe seul ; on le remonte ensuite à la bonne hauteur. Il garde ainsi les coudes sur le plan pour dessiner ou faire ses devoirs. Expliquez-lui que le levier n'est pas un jouet, et préférez un modèle à dossier pour les plus jeunes **enfants**.
+En **position basse**, l'enfant grimpe seul ; on le remonte ensuite à la bonne hauteur. Un tabouret haut d'îlot à vérin se prête à cet usage mieux que tout autre siège. Il garde ainsi les coudes sur le plan pour dessiner ou faire ses devoirs. Expliquez-lui que le levier n'est pas un jouet, et préférez un modèle à dossier pour les plus jeunes **enfants**.
 
 ## L'embase d'un tabouret de bar réglable, gage de stabilité
 

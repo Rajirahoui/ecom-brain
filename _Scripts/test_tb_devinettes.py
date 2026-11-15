@@ -62,3 +62,8 @@ def test_verdict_accepte_les_vrais_synonymes_mais_pas_les_couleurs_voisines():
 def test_verdict_exige_la_hauteur_de_bar():
     assert dv.verdict("Une chaise de jardin\n…", ["chaise", "bar", "exterieur"]) == "proche"
     assert dv.verdict("Chaises hautes de jardin\n…", ["chaise", "bar", "exterieur"]) == "devine"
+
+
+def test_sans_n_est_cache_que_devant_dossier():
+    mots = dv.mots_cles("tabouret-de-bar-sans-dossier")
+    assert dv.masquer("Un tabouret sans dossier, sans effort, sans bruit.", mots) == "Un ███, sans effort, sans bruit."

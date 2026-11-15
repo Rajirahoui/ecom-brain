@@ -7,15 +7,15 @@ bouton: "Tout savoir sur le tabouret de bar en cuir"
 
 ## Le tabouret de bar en cuir, l'élégance des clubs anglais
 
-Le cuir a gagné ses galons dans les clubs anglais du XIXe siècle : fauteuils profonds, tons fauves, clous de tapissier. Le tabouret de bar en cuir garde cette **élégance** sans le côté guindé. Un cognac ou un camel réchauffe une cuisine noire ; un marron vieilli installe un **esprit club** autour d'un îlot en bois.
+Le cuir a gagné ses galons dans les clubs anglais du XIXe siècle : fauteuils profonds, tons fauves, clous de tapissier. Un tabouret haut d'îlot gainé de peau ou de simili en garde le souvenir. Le tabouret de bar en cuir garde cette **élégance** sans le côté guindé. Un cognac ou un camel réchauffe une cuisine noire ; un marron vieilli installe un **esprit club** autour d'un îlot en bois.
 
 ## Simili ou cuir véritable : notre parti pris pour le tabouret de bar en cuir
 
-Le **cuir pleine fleur** de vachette est le plus beau : il respire, se patine et dure des décennies. En cuisine, il demande aussi de l'attention, car le gras et l'eau le marquent. Nos tabourets sont en simili cuir, un **polyuréthane (PU)** qui s'essuie d'un coup d'éponge : c'est ce que nous vendons, et nos fiches ne disent pas autre chose.
+Le **cuir pleine fleur** de vachette est le plus beau : il respire, se patine et dure des décennies. Sur un tabouret haut d'îlot, cette peau noble s'use vite au contact du gras. En cuisine, il demande aussi de l'attention, car le gras et l'eau le marquent. Nos tabourets sont en simili cuir, un **polyuréthane (PU)** qui s'essuie d'un coup d'éponge : c'est ce que nous vendons, et nos fiches ne disent pas autre chose.
 
 ## Quel style de tabouret de bar en cuir pour votre îlot ?
 
-Entre l'esprit vintage et l'allure chic, le simili se prête à toutes les finitions.
+Entre l'esprit vintage et l'allure chic, le simili se prête à toutes les finitions. Gainé de peau ou de simili, un tabouret haut d'îlot change d'allure selon la finition.
 
 ### Le tabouret de bar en cuir vintage
 
@@ -35,11 +35,11 @@ Le noir sur **pieds dorés** fuselés, le bordeaux sur pied doré à socle rond 
 
 ## Un tabouret de bar en cuir réglable pour toute la famille
 
-Un **vérin à gaz** sous l'assise règle la hauteur d'un geste : la même place sert un adulte grand et un enfant. Notre anthracite au dossier ajouré va de 61,5 à 83,5 cm, notre gris à accoudoirs de 55 à 76 cm. Leur pied central repose sur un **socle rond**, stable et facile à contourner pour passer la serpillière.
+Un **vérin à gaz** sous l'assise règle la hauteur d'un geste : la même place sert un adulte grand et un enfant. Gainé de simili façon peau, il s'essuie aussi d'un geste. Notre anthracite au dossier ajouré va de 61,5 à 83,5 cm, notre gris à accoudoirs de 55 à 76 cm. Leur pied central repose sur un **socle rond**, stable et facile à contourner pour passer la serpillière.
 
 ## Où ranger un tabouret de bar en cuir pliant ?
 
-Derrière une porte, dans un placard ou contre un mur. Notre modèle **pliant** en simili bleu, sur tubes de métal blanc, ne mesure plus que **3,5 cm d'épaisseur** une fois replié. Vendu par quatre, il dépanne les soirs où la tablée s'agrandit, puis disparaît.
+Derrière une porte, dans un placard ou contre un mur. C'est la question pour un tabouret haut gainé de simili façon peau, qui se replie. Notre modèle **pliant** en simili bleu, sur tubes de métal blanc, ne mesure plus que **3,5 cm d'épaisseur** une fois replié. Vendu par quatre, il dépanne les soirs où la tablée s'agrandit, puis disparaît.
 
 Pour le métal en vedette, voyez nos [tabourets de bar en métal](/collections/tabouret-de-bar-metal) ; pour les chaises, nos [chaises de bar en cuir](/collections/chaise-de-bar-cuir).
 
