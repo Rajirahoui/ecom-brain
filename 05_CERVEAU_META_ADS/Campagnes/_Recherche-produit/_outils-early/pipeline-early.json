@@ -30432,7 +30432,7 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
   "par": "coach-trendtrack",
-  "rang": 507
+  "rang": -30060
  },
  {
   "domaine": "hollyandtwinkle.com",
@@ -35056,7 +35056,7 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
   "par": "coach-trendtrack",
-  "rang": 319
+  "rang": -30058
  },
  {
   "domaine": "uk.kleine-genies.com",
@@ -35565,7 +35565,7 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
   "par": "coach-trendtrack",
-  "rang": 420
+  "rang": -30067
  },
  {
   "domaine": "zefyr-off.com",
@@ -85747,9 +85747,21 @@
   },
   "priorite": "coachs",
   "rang": -29000,
-  "statut": "a-valider",
+  "statut": "en-validation",
   "ajoute_le": "2026-11-14T16:37:53+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 361,
+   "lues": 69,
+   "plus_ancienne": "2026-10-04",
+   "plus_1_mois": 1,
+   "plus_3_mois": 0,
+   "liens": "50",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T01:52+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=pfotenfreund.co"
+  },
+  "note_meta": "361 actives, 69 lues seulement — contrôle J30 à faire ; gouttes antiparasitaires animaux (⚠️ réglementé)"
  },
  {
   "domaine": "mancsmosoly.com",
@@ -86841,9 +86853,21 @@
   },
   "priorite": "coachs",
   "rang": -29000,
-  "statut": "a-valider",
+  "statut": "en-validation",
   "ajoute_le": "2026-11-14T16:45:14+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 390,
+   "lues": 89,
+   "plus_ancienne": "2026-10-16",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "24",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T01:52+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=glacier-storage.com"
+  },
+  "note_meta": "390 actives, 89 lues — contrôle J30 à faire"
  },
  {
   "domaine": "tryhearthguard.com",
@@ -86866,9 +86890,22 @@
   },
   "priorite": "coachs",
   "rang": -29000,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T16:45:14+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 190,
+   "lues": 130,
+   "plus_ancienne": "2026-11-01",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "50",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T01:52+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=tryhearthguard.com"
+  },
+  "revoir_le": "2026-12-01",
+  "note_meta": "trop jeune : 1re pub lue 01/11 (130/190 lues)"
  },
  {
   "domaine": "sonarings.com",
@@ -87444,9 +87481,21 @@
   },
   "priorite": "coachs",
   "rang": -29000,
-  "statut": "a-valider",
+  "statut": "en-validation",
   "ajoute_le": "2026-11-14T16:49:08+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 226,
+   "lues": 118,
+   "plus_ancienne": "2026-09-22",
+   "plus_1_mois": 60,
+   "plus_3_mois": 0,
+   "liens": "23",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T01:52+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=negoziotifosocalcio.com"
+  },
+  "note_meta": "Early probable : 226 actives / 328 inactives (1re inactive 12/09), 60 pubs > 1 mois, 0 > 3 mois sur 118 lues — reste contrôle J90 ; ⚠️ patch au nom de Baresi (droits)"
  },
  {
   "domaine": "scotdribbleclub.com",
@@ -87843,7 +87892,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 401,
+  "rang": -30057,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:49:08+01:00",
   "par": "session principale (TT sans agent)"
@@ -89260,9 +89309,21 @@
   },
   "priorite": "coachs",
   "rang": -29000,
-  "statut": "a-valider",
+  "statut": "en-validation",
   "ajoute_le": "2026-11-14T17:12:56+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 234,
+   "lues": 80,
+   "plus_ancienne": "2026-10-23",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "18",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T01:52+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=shineandlovejewelry.com"
+  },
+  "note_meta": "234 actives, 80 lues — contrôle J30 à faire (+ starlitmx.shop même page)"
  },
  {
   "domaine": "kalmerisuk.com",
@@ -89288,9 +89349,21 @@
   },
   "priorite": "coachs",
   "rang": -29000,
-  "statut": "a-valider",
+  "statut": "en-validation",
   "ajoute_le": "2026-11-14T17:12:56+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 196,
+   "lues": 80,
+   "plus_ancienne": "2026-10-13",
+   "plus_1_mois": 13,
+   "plus_3_mois": 0,
+   "liens": "80",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T01:52+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=kalmerisuk.com"
+  },
+  "note_meta": "Early probable : 196 actives / 152 inactives, 1re pub 13/10, 13 > 1 mois — reste contrôle J90"
  },
  {
   "domaine": "littlepremiere.com",
@@ -90614,9 +90687,22 @@
   },
   "priorite": "coachs",
   "rang": -29000,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T17:31:27+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 256,
+   "lues": 100,
+   "plus_ancienne": "2026-10-24",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "10",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T01:52+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=tarotnena.esencialdigital.store"
+  },
+  "revoir_le": "2026-12-01",
+  "note_meta": "1re pub lue 24/10 ; probablement produit numérique (tarot)"
  },
  {
   "domaine": "callmevision.com",
@@ -90645,9 +90731,21 @@
   },
   "priorite": "coachs",
   "rang": -29000,
-  "statut": "a-valider",
+  "statut": "en-validation",
   "ajoute_le": "2026-11-14T17:31:27+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 206,
+   "lues": 130,
+   "plus_ancienne": "2026-09-23",
+   "plus_1_mois": 1,
+   "plus_3_mois": 0,
+   "liens": "13",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T01:52+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=callmevision.com"
+  },
+  "note_meta": "1 seule pub > 1 mois sur 130 lues — contrôle J30 à faire"
  },
  {
   "domaine": "mintsnape.com",
@@ -91413,9 +91511,21 @@
   },
   "priorite": "coachs",
   "rang": -29000,
-  "statut": "a-valider",
+  "statut": "en-validation",
   "ajoute_le": "2026-11-14T17:41:31+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 252,
+   "lues": 70,
+   "plus_ancienne": "2026-09-30",
+   "plus_1_mois": 16,
+   "plus_3_mois": 0,
+   "liens": "23",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T01:52+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=cookiehaus.de"
+  },
+  "note_meta": "1re pub lue 30/09, 16 > 1 mois — restent inactives + J90 ; biscuits personnalisés photo (alimentaire)"
  },
  {
   "domaine": "keksmeister.de",
@@ -91886,7 +91996,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 553,
+  "rang": -30065,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:41:31+01:00",
   "par": "session principale (TT sans agent)"
@@ -116433,7 +116543,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1296,
+  "rang": -30092,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:06:16+01:00",
   "par": "session principale (TT sans agent)"
@@ -119144,7 +119254,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1392,
+  "rang": -30091,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:42:12+01:00",
   "par": "session principale (TT sans agent)"
@@ -119178,7 +119288,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1393,
+  "rang": -30088,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:42:12+01:00",
   "par": "session principale (TT sans agent)"
@@ -119213,7 +119323,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1394,
+  "rang": -30086,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:42:12+01:00",
   "par": "session principale (TT sans agent)"
@@ -120295,7 +120405,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1432,
+  "rang": -30099,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:57:52+01:00",
   "par": "session principale (TT sans agent)"
@@ -120329,7 +120439,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1433,
+  "rang": -30089,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:57:52+01:00",
   "par": "session principale (TT sans agent)"
@@ -120389,7 +120499,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1435,
+  "rang": -30072,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:57:52+01:00",
   "par": "session principale (TT sans agent)"
@@ -120422,7 +120532,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1436,
+  "rang": -30070,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:57:52+01:00",
   "par": "session principale (TT sans agent)"
@@ -120457,7 +120567,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1437,
+  "rang": -30066,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:57:52+01:00",
   "par": "session principale (TT sans agent)"
@@ -120487,7 +120597,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1438,
+  "rang": -30063,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:57:52+01:00",
   "par": "session principale (TT sans agent)"
@@ -123344,7 +123454,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1514,
+  "rang": -30097,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:15:09+01:00",
   "par": "session principale (TT sans agent)"
@@ -123374,7 +123484,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1515,
+  "rang": -30090,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:15:09+01:00",
   "par": "session principale (TT sans agent)"
@@ -123407,7 +123517,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1516,
+  "rang": -30085,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:15:09+01:00",
   "par": "session principale (TT sans agent)"
@@ -123433,7 +123543,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1517,
+  "rang": -30074,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:15:09+01:00",
   "par": "session principale (TT sans agent)"
@@ -123461,7 +123571,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1518,
+  "rang": -30062,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:15:09+01:00",
   "par": "session principale (TT sans agent)"
@@ -136767,7 +136877,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -21000,
+  "rang": -30082,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T00:48:54+01:00",
   "par": "session principale (TT sans agent)"
@@ -136996,6 +137106,707 @@
   "rang": -21000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T00:48:54+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nolvet.com",
+  "produit": "NOLVET Smoothshape",
+  "fiche": "https://nolvet.com/products/smoothshape",
+  "prix": 379,
+  "devise": "SEK",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p13",
+  "tt": {
+   "ads": 78,
+   "fiches": 3,
+   "creation": "2026-10-03",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    14,
+    19,
+    33,
+    52,
+    67,
+    78
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -30100,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T01:52:39+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "leadmarket.store",
+  "produit": "bee venom verrues",
+  "fiche": "https://leadmarket.store/products/bee-venom-verrues",
+  "prix": 12000,
+  "devise": "XOF",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p13",
+  "tt": {
+   "ads": 78,
+   "fiches": 23,
+   "creation": "2026-09-10",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    6,
+    25,
+    31,
+    0,
+    61,
+    28,
+    30,
+    29
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -30098,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T01:52:39+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "madecool.co",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "USD",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p13",
+  "tt": {
+   "ads": 77,
+   "fiches": 0,
+   "creation": "2026-09-17",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    47,
+    50,
+    68
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -30096,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T01:52:39+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "hushflex.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p13",
+  "tt": {
+   "ads": 77,
+   "fiches": null,
+   "creation": "2026-09-14",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    75,
+    105,
+    71
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -30095,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T01:52:39+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "simplenu.co",
+  "produit": "Pumpkin Seed Oil + Saw Palmetto Softgels 90 count",
+  "fiche": "https://simplenu.co/products/pumpkin-seed-oil-saw-palmetto-softgels-90-count",
+  "prix": 29.99,
+  "devise": "USD",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p13",
+  "tt": {
+   "ads": 77,
+   "fiches": 5,
+   "creation": "2026-09-21",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    19,
+    78,
+    37,
+    92,
+    119,
+    0,
+    24,
+    53
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -30094,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T01:52:39+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "swiatmuslinu.pl",
+  "produit": "Koc Muślinowy Chmurka – 100% bawełny",
+  "fiche": "https://swiatmuslinu.pl/products/koc-muslinowy-chmurka-100-bawelny",
+  "prix": 289,
+  "devise": "PLN",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p13",
+  "tt": {
+   "ads": 77,
+   "fiches": 1,
+   "creation": "2026-09-16",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    22,
+    57,
+    85,
+    188,
+    412,
+    144,
+    106,
+    78
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -30093,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T01:52:39+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "jybscarneseca.com",
+  "produit": "(CHILE & LIMON) CARNE SECA",
+  "fiche": "https://jybscarneseca.com/products/chile-limon-carne-seca",
+  "prix": 16.99,
+  "devise": "USD",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p13",
+  "tt": {
+   "ads": 77,
+   "fiches": 7,
+   "creation": "2026-09-16",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    5,
+    13,
+    17,
+    11,
+    26,
+    8,
+    26,
+    36
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -30087,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T01:52:39+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "trynoorlabs.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "USD",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p13",
+  "tt": {
+   "ads": 77,
+   "fiches": 4,
+   "creation": "2026-09-26",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    28,
+    9,
+    6,
+    25,
+    90
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -30084,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T01:52:39+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tinatitanium.se",
+  "produit": "Glaslock",
+  "fiche": "https://tinatitanium.se/products/glaslock",
+  "prix": 299,
+  "devise": "SEK",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p13",
+  "tt": {
+   "ads": 76,
+   "fiches": 7,
+   "creation": "2026-09-13",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    5,
+    0,
+    0,
+    0,
+    13,
+    33,
+    54,
+    69
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -30083,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T01:52:39+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lelanaparis.com",
+  "produit": "Set VEIL Black Stockings with belt",
+  "fiche": "https://lelanaparis.com/products/set-veil-black-stockings-with-belt",
+  "prix": 59,
+  "devise": "EUR",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p13",
+  "tt": {
+   "ads": 76,
+   "fiches": 162,
+   "creation": "2026-09-10",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    2,
+    9,
+    23,
+    39,
+    55,
+    62,
+    60,
+    62,
+    66,
+    72
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -30081,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T01:52:39+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "trytrueorchard.com",
+  "produit": "True Orchard Tart Cherry Extract",
+  "fiche": "https://trytrueorchard.com/products/true-orchard-tart-cherry-extract",
+  "prix": 39.99,
+  "devise": "USD",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p13",
+  "tt": {
+   "ads": 76,
+   "fiches": 5,
+   "creation": "2026-10-02",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    29,
+    45,
+    48
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -30080,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T01:52:39+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tryresoria.com",
+  "produit": "Molecular Hydrogen Tablets",
+  "fiche": "https://tryresoria.com/products/molecular-hydrogen-tablets",
+  "prix": 37.49,
+  "devise": "USD",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p13",
+  "tt": {
+   "ads": 76,
+   "fiches": 4,
+   "creation": "2026-09-23",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    37,
+    68
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -30079,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T01:52:39+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "themountcoastalboutique.nz",
+  "produit": "Zamma | Relaxed V-Neck Top",
+  "fiche": "https://themountcoastalboutique.nz/products/zamma-relaxed-v-neck-top",
+  "prix": 68.95,
+  "devise": "NZD",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p13",
+  "tt": {
+   "ads": 76,
+   "fiches": 766,
+   "creation": "2026-08-19",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    49,
+    113,
+    54,
+    33,
+    46
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -30078,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T01:52:39+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ritusliving.com",
+  "produit": "Maris | Freeze-Dried Oyster 2000mg",
+  "fiche": "https://ritusliving.com/products/whole-pacific-oysters",
+  "prix": 48,
+  "devise": "USD",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p13",
+  "tt": {
+   "ads": 76,
+   "fiches": 3,
+   "creation": "2026-09-14",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    68
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -30077,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T01:52:39+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "miraclle.com.tr",
+  "produit": "Miracle Magic™ Yoğun Köpüklü Formül",
+  "fiche": "https://miraclle.com.tr/products/miracle-magic%E2%84%A2",
+  "prix": 599,
+  "devise": "TRY",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p13",
+  "tt": {
+   "ads": 76,
+   "fiches": 2,
+   "creation": "2026-10-04",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    22,
+    44,
+    56,
+    32,
+    51,
+    67
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -30076,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T01:52:39+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "stryvanesneakers.us",
+  "produit": "On Cloudtilt Black Ivory | Platform Sneakers - Men's",
+  "fiche": "https://stryvanesneakers.us/products/cloudtilt-black-ivory",
+  "prix": 149,
+  "devise": "USD",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p13",
+  "tt": {
+   "ads": 76,
+   "fiches": 203,
+   "creation": "2026-10-02",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    7,
+    26,
+    38,
+    39,
+    59,
+    68
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -30075,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T01:52:39+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "squishme.cz",
+  "produit": "DIY sada na výrobu squishy – vytvoř si vlastní mačkací hračky",
+  "fiche": "https://squishme.cz/products/diy",
+  "prix": 699,
+  "devise": "CZK",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p13",
+  "tt": {
+   "ads": 76,
+   "fiches": 2,
+   "creation": "2026-09-30",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    10,
+    25,
+    41,
+    42,
+    43,
+    44,
+    71
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -30073,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T01:52:39+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "globalecomxx.myshopify.com",
+  "produit": "Rouleau reparateur de vision – Confort & Fraîcheur Immédiate",
+  "fiche": "https://globalecomxx.myshopify.com/products/rouleau-de-vision",
+  "prix": 10900,
+  "devise": "XAF",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p13",
+  "tt": {
+   "ads": 76,
+   "fiches": 5,
+   "creation": "2026-09-21",
+   "w1": "2026-09-21",
+   "visites": 8456,
+   "courbe": [
+    6,
+    0,
+    23,
+    40,
+    28,
+    10,
+    15,
+    45
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -30071,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T01:52:39+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "amavilia.com",
+  "produit": "NOVIRA™ | Zapatillas con Amortiguación",
+  "fiche": "https://amavilia.com/products/novira%E2%84%A2-zapatillas-con-amortiguacion",
+  "prix": 995,
+  "devise": "EUR",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p13",
+  "tt": {
+   "ads": 75,
+   "fiches": 9,
+   "creation": "2026-08-21",
+   "w1": "2026-08-24",
+   "visites": 0,
+   "courbe": [
+    27,
+    61,
+    81,
+    81,
+    81,
+    93,
+    212,
+    96,
+    76,
+    64,
+    74,
+    75
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -30068,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T01:52:39+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "femmehaircare.com",
+  "produit": "Silkening Mist",
+  "fiche": "https://femmehaircare.com/products/silkening-mist",
+  "prix": 29.95,
+  "devise": "USD",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p13",
+  "tt": {
+   "ads": 75,
+   "fiches": 33,
+   "creation": "2026-09-11",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    0,
+    23,
+    27,
+    31,
+    26,
+    15,
+    49,
+    43
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -30064,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T01:52:39+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "beeforever.gr",
+  "produit": "Euphoria – Ελιξίριο Κυψέλης · Νέα Γενιά",
+  "fiche": "https://beeforever.gr/products/euphoria-elixir-ygeias",
+  "prix": 29.9,
+  "devise": "EUR",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p13",
+  "tt": {
+   "ads": 75,
+   "fiches": 30,
+   "creation": "2026-09-03",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    83,
+    78,
+    51,
+    42,
+    49,
+    60,
+    74
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -30061,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T01:52:39+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "wearironcloud.com",
+  "produit": "IronCloud Tradie Work Socks",
+  "fiche": "https://wearironcloud.com/products/ironcloud-tradie-work-socks",
+  "prix": 39,
+  "devise": "AUD",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p13",
+  "tt": {
+   "ads": 74,
+   "fiches": 4,
+   "creation": "2026-08-16",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    37,
+    30,
+    51,
+    60,
+    72
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -30059,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T01:52:39+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "rilomaro.shop",
+  "produit": "Women's Paisley Print Embellished Tunic Top and Cropped Pants Two-Piece Set",
+  "fiche": "https://rilomaro.shop/products/womens-paisley-print-embellished-tunic-and-pants-set",
+  "prix": 30,
+  "devise": "GBP",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p13",
+  "tt": {
+   "ads": 74,
+   "fiches": 421,
+   "creation": "2026-09-09",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    62,
+    61
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -30056,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T01:52:39+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "canvoil.com",
+  "produit": "Indigo Stride Wall Art",
+  "fiche": "https://canvoil.com/products/indigo-stride-wall-art",
+  "prix": 175,
+  "devise": "USD",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p13",
+  "tt": {
+   "ads": 74,
+   "fiches": 631,
+   "creation": "2026-09-07",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    40,
+    39,
+    51,
+    60
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -30055,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T01:52:39+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
