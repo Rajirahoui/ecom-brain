@@ -430,6 +430,9 @@ def attendre(t, cible):
 
 # ---------------------------------------------------------------- Grok : un tirage continu par plan
 MAX_REPERES = 4   # kie : « keyframes must contain at most 4 items »
+# 15/11 : après 3 essais, Codex rate toujours ces clés de S10-S11 (671 coloriée trop tôt, 787 coloriage chair du nu d'origine) :
+# elles ne sont pas données à Grok, qui passe directement des clés voisines, bonnes, l'une à l'autre.
+CLES_ECARTEES = {671, 787}
 
 
 def reperes(pid):
@@ -437,7 +440,7 @@ def reperes(pid):
     Plans qui parlent : aucun repère (début et fin seulement)."""
     if plan(pid)[4] == 'parole': return []
     ks, D = cles_plan(pid), duree(pid)
-    ts = list(range(1, D))
+    ts = [t for t in range(1, D) if ks[t] not in CLES_ECARTEES]
     petite = {t: np.asarray(Image.open(CLES / f'cle-{ks[t]:04d}.png').convert('L').resize((90, 160)), dtype=np.float32) for t in range(D + 1)}
     while len(ts) > MAX_REPERES:
         g = [0] + ts + [D]
