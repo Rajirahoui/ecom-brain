@@ -34321,10 +34321,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": -15556
  },
  {
   "domaine": "tadlio.com",
@@ -126695,7 +126696,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1585,
+  "rang": -15554,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:32:18+01:00",
   "par": "session principale (TT sans agent)"
@@ -130661,7 +130662,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1723,
+  "rang": -15580,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:01:46+01:00",
   "par": "session principale (TT sans agent)"
@@ -179071,6 +179072,1152 @@
   "rang": -15654,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T11:43:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lymphflow.co.za",
+  "produit": "LymphFlow™ Lymphatic Drainage Drops",
+  "fiche": "https://lymphflow.co.za/products/rehjredh",
+  "prix": 469.41,
+  "devise": "ZAR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 13,
+   "fiches": 1,
+   "creation": "2026-09-08",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    27,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15600,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:48:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "gatozen.cl",
+  "produit": "Granola Gato Zen",
+  "fiche": "https://gatozen.cl/products/granola-gato-zen",
+  "prix": 7900,
+  "devise": "CLP",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 15,
+   "fiches": 3,
+   "creation": "2026-08-31",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    10,
+    12,
+    14,
+    15
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15599,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:48:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "yussventasec.com",
+  "produit": "KIT X 2 TABLAS DE ACERO INOXIDABLE",
+  "fiche": "https://yussventasec.com/products/kit-x-2-tablas-de-acero-inoxidable",
+  "prix": 22.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 11,
+   "fiches": 7,
+   "creation": "2026-10-09",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    2,
+    3,
+    18,
+    8,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15598,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:48:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "whetofficial.com",
+  "produit": "WHET - Rolling Knife Sharpener",
+  "fiche": "https://whetofficial.com/products/whet-rolling-knife-sharpener",
+  "prix": 109.5,
+  "devise": "AUD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 25,
+   "fiches": 3,
+   "creation": "2026-09-22",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    24,
+    25,
+    25
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15596,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:48:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "dermara.com.ar",
+  "produit": "DERMARA® | ESTE VERANO, VOLVÉ A MOSTRAR TU PIEL CUIDADA",
+  "fiche": "https://dermara.com.ar/products/dermara-crema-para-moretones",
+  "prix": 54990,
+  "devise": "ARS",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 12,
+   "fiches": 1,
+   "creation": "2026-08-17",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    21,
+    17,
+    12,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15594,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:48:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "otulisie.pl",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "PLN",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 23,
+   "fiches": 24,
+   "creation": "2026-10-08",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    23
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15593,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:48:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "myofill.com",
+  "produit": "MYOFILL Align",
+  "fiche": "https://myofill.com/products/myofill-align",
+  "prix": 19.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 11,
+   "fiches": 5,
+   "creation": "2026-08-26",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    1,
+    2,
+    3,
+    6,
+    6,
+    8,
+    6,
+    9,
+    14,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15592,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:48:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "carruremen.com",
+  "produit": "Le t-shirt — Coupe 001",
+  "fiche": "https://carruremen.com/products/le-t-shirt-sculpt",
+  "prix": 34.97,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 25,
+   "fiches": 16,
+   "creation": "2026-08-22",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    6,
+    8,
+    6,
+    0,
+    0,
+    0,
+    27,
+    7,
+    8,
+    12,
+    23
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15591,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:48:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "correodemedianoche.com",
+  "produit": "Manual de Lector Editorial + Bonus Lectura Beta",
+  "fiche": "https://correodemedianoche.com/products/manual-de-lector-editorial-bonus-lectura-beta",
+  "prix": 19500,
+  "devise": "ARS",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 12,
+   "fiches": 15,
+   "creation": "2026-09-28",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    3,
+    8,
+    6,
+    6,
+    5,
+    9
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15590,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:48:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "aevoraatelier.it",
+  "produit": "Galleria · Pantalone Affusolato Effetto Lana",
+  "fiche": "https://aevoraatelier.it/products/pantalone-affusolato-effetto-lana-uomo",
+  "prix": 89.9,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 12,
+   "fiches": 119,
+   "creation": "2026-09-18",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    2,
+    1,
+    10,
+    0,
+    2
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15589,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:48:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tryhanbang.com",
+  "produit": "Hanbang Scalp Ritual Bar",
+  "fiche": "https://tryhanbang.com/products/hanbang-scalp-ritual-bar",
+  "prix": 14.99,
+  "devise": "GBP",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 16,
+   "fiches": 4,
+   "creation": "2026-08-22",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    0,
+    16,
+    0,
+    0,
+    0,
+    16,
+    16,
+    16,
+    0,
+    16,
+    16,
+    16
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15588,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:48:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "skayliv.com",
+  "produit": "Skylive Snore Stopper – Antirronquidos Inteligente",
+  "fiche": "https://skayliv.com/products/skylive-snore-stopper",
+  "prix": 34.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 20,
+   "fiches": 1,
+   "creation": "2026-10-20",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    39,
+    18
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15587,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:48:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mujerchile.com",
+  "produit": "Vestido cebra",
+  "fiche": "https://mujerchile.com/products/vestido-cebra",
+  "prix": 25000,
+  "devise": "CLP",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 15,
+   "fiches": 244,
+   "creation": "2026-08-31",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    0,
+    0,
+    0,
+    20
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15585,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:48:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "frostybyte.store",
+  "produit": "FrostByte™ Talking Snowman",
+  "fiche": "https://frostybyte.store/products/frostbyte%E2%84%A2-talking-snowman",
+  "prix": 40,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 15,
+   "fiches": 1,
+   "creation": "2026-09-25",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    11,
+    6,
+    0,
+    2,
+    2,
+    4
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15584,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:48:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "varmliv.com",
+  "produit": "✨💇‍♀️ Fin Lugg trådlös minikam för lugg – perfekta luggar, var du än är!",
+  "fiche": "https://varmliv.com/products/mini-baerbar-ladekam-med-pannelugg",
+  "prix": 199,
+  "devise": "SEK",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 13,
+   "fiches": 95,
+   "creation": "2026-09-22",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    3,
+    1,
+    3,
+    8,
+    18
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15583,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:48:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lanternguides.shop",
+  "produit": "The Full Lantern Read",
+  "fiche": "https://lanternguides.shop/products/lantern-full-read",
+  "prix": 29.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 21,
+   "fiches": 1,
+   "creation": "2026-09-04",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    25,
+    27,
+    21
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15582,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:48:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "prestigeseatcovers.shop",
+  "produit": "FREE Matching Steering Wheel Cover",
+  "fiche": "https://prestigeseatcovers.shop/products/free-matching-steering-wheel-cover-complete-your-luxury-interior",
+  "prix": 0,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 11,
+   "fiches": 62,
+   "creation": "2026-10-03",
+   "w1": "2026-05-18",
+   "visites": 0,
+   "courbe": [
+    95,
+    97,
+    0,
+    18,
+    47,
+    48,
+    52,
+    53,
+    53,
+    33,
+    33,
+    35,
+    29,
+    15,
+    17,
+    18,
+    21,
+    22,
+    23,
+    0,
+    0,
+    0,
+    7,
+    13,
+    14,
+    13
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15581,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:48:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "toruscollection.ca",
+  "produit": "TORUS Atlas | Camisole de compression",
+  "fiche": "https://toruscollection.ca/products/torus-atlas-camisole-de-compression",
+  "prix": 49.99,
+  "devise": "CAD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 27,
+   "fiches": 3,
+   "creation": "2026-08-27",
+   "w1": "2026-08-31",
+   "visites": 2482,
+   "courbe": [
+    10,
+    11,
+    12,
+    17,
+    20,
+    21,
+    25,
+    27,
+    30,
+    35,
+    30
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15578,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:48:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "stephanfocos.com",
+  "produit": "CHANEL Première Rock Quartz White Mother-of-Pearl Dial Triple-wrap Steel and Grey Leather Bracelet 23.6 x 15.8 mm",
+  "fiche": "https://stephanfocos.com/products/chanel-premiere-rock-quartz-white-mother-of-pearl-dial-triple-wrap-ste",
+  "prix": 149,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 23,
+   "fiches": 89,
+   "creation": "2026-09-10",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    1,
+    0,
+    1,
+    0,
+    16,
+    17,
+    28,
+    25,
+    16,
+    29
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15577,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:48:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "moustikroll.fr",
+  "produit": "Kit complet Moustik'Roll",
+  "fiche": "https://moustikroll.fr/products/kit-complet-moustikroll",
+  "prix": 37.9,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 11,
+   "fiches": 4,
+   "creation": "2026-09-16",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    2,
+    7,
+    6,
+    9
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15576,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:48:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "cherryroot.com",
+  "produit": "Less stiffness & more mobility within two weeks",
+  "fiche": "https://cherryroot.com/products/tart-cherry-extract-1",
+  "prix": 39.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 12,
+   "fiches": 4,
+   "creation": "2026-09-03",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    17,
+    11,
+    9,
+    3
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15575,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:48:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "eclarine.fr",
+  "produit": "Eclarine - Huile Corporelle Botanique",
+  "fiche": "https://eclarine.fr/products/eclarine-huile-corporelle-botanique",
+  "prix": 63,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 11,
+   "fiches": 1,
+   "creation": "2026-10-09",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    3,
+    9,
+    13,
+    14
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15574,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:48:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "hatlivo.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 14,
+   "fiches": null,
+   "creation": "2026-09-14",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    2,
+    37,
+    104,
+    126,
+    64,
+    36,
+    43,
+    18
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15573,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:48:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "chomplerr.com",
+  "produit": "Chompler: Articulated Denture Stapler",
+  "fiche": "https://chomplerr.com/products/chompler-articulated-denture-stapler",
+  "prix": 25.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 16,
+   "fiches": 2,
+   "creation": "2026-10-06",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    17,
+    20,
+    17,
+    4,
+    0,
+    5
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15572,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:48:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nookdesign.it",
+  "produit": "Cassetti Organizer L (5 cassetti)",
+  "fiche": "https://nookdesign.it/products/cassetto-l-5-pz",
+  "prix": 89,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 8,
+   "creation": "2026-09-28",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    2,
+    6,
+    9,
+    8,
+    10,
+    9
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15571,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:48:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "fundy.com.co",
+  "produit": "PROMO 2X1 Cemento Acrílico ProBuild",
+  "fiche": "https://fundy.com.co/products/cemento-acrilico-x2-probuild",
+  "prix": 72900,
+  "devise": "COP",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 21,
+   "fiches": 120,
+   "creation": "2026-08-21",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    4,
+    4,
+    2,
+    8,
+    14,
+    20,
+    25,
+    13,
+    7,
+    15,
+    19
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15569,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:48:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "bouqly.com.au",
+  "produit": "6 Long Stem Yellow Rose Bouquet",
+  "fiche": "https://bouqly.com.au/products/6-long-stem-red-rose-bouquet-copy",
+  "prix": 49.99,
+  "devise": "AUD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 7,
+   "creation": "2026-09-14",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    8,
+    12,
+    9,
+    0,
+    8
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15568,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:48:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "annakata.com",
+  "produit": "Anna & Kata Knot Réz Szett",
+  "fiche": "https://annakata.com/products/annakata-knot-copper-set",
+  "prix": 48.73,
+  "devise": "HUF",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 26,
+   "fiches": 180,
+   "creation": "2026-10-06",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    14,
+    10,
+    10,
+    20
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15567,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:48:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "birdboxkitchen.com",
+  "produit": "5 Meal Plan",
+  "fiche": "https://birdboxkitchen.com/products/5-meal-plan",
+  "prix": 75,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 12,
+   "fiches": 9,
+   "creation": "2026-09-24",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    17,
+    12,
+    12,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15566,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:48:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "cleangortech.com",
+  "produit": "Cleangor 30Pcs 18'' Norfolk Pine Stems Realistic for Indoor Decor",
+  "fiche": "https://cleangortech.com/products/cleangor-30pcs-18-norfolk-pine-stems-realistic-for-indoor-decor",
+  "prix": 32.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 26,
+   "fiches": 64,
+   "creation": "2026-09-10",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    0,
+    0,
+    26,
+    26
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15565,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:48:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "somosfirmearg.myshopify.com",
+  "produit": "Cápsulas de Remolacha I Favorece la circulación y la energía",
+  "fiche": "https://somosfirmearg.myshopify.com/products/firme-capsulas-de-remolacha",
+  "prix": 53490,
+  "devise": "ARS",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 18,
+   "fiches": 1,
+   "creation": "2026-09-24",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    6,
+    1,
+    1,
+    17,
+    20,
+    18
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15564,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:48:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ottmarkt.com",
+  "produit": "👨‍👩‍👧Multi-Function Health Monitoring Device",
+  "fiche": "https://ottmarkt.com/products/multi-function-health-monitoring-device-01",
+  "prix": 32.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 113,
+   "creation": "2026-10-21",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    11,
+    48,
+    26,
+    24
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15563,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:48:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "armejeans.store",
+  "produit": "MEN JEANS",
+  "fiche": "https://armejeans.store/products/men-jeans",
+  "prix": 8500,
+  "devise": "DZD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 16,
+   "fiches": 22,
+   "creation": "2026-08-26",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    6,
+    7,
+    12,
+    17,
+    6,
+    15,
+    34,
+    24,
+    16,
+    16
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15562,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:48:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "avemhome.com",
+  "produit": "Carpet Shukr",
+  "fiche": "https://avemhome.com/products/carpet-shukr",
+  "prix": 12.9,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 12,
+   "fiches": 112,
+   "creation": "2026-09-05",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    3,
+    6,
+    4,
+    5,
+    5,
+    14,
+    12,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15561,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:48:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "cuon.com.tr",
+  "produit": "CUON Lüks Koku Esanslı ve Feromon Destekli Erkek Bakım Kremi",
+  "fiche": "https://cuon.com.tr/products/cuon-aura-v1",
+  "prix": 990,
+  "devise": "TRY",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 24,
+   "fiches": 1,
+   "creation": "2026-09-18",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    16,
+    12,
+    12,
+    38,
+    15,
+    0,
+    8
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15560,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:48:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "casnicu.com",
+  "produit": "CUTIE Mystery ™ – Cutia Surpriză cu Gadgeturi",
+  "fiche": "https://casnicu.com/products/cutie-mistery",
+  "prix": 139.99,
+  "devise": "RON",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 24,
+   "fiches": 13,
+   "creation": "2026-10-14",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    25,
+    33,
+    37,
+    24
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15558,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:48:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "knakompaniet.se",
+  "produit": "KnäKompaniet Hälsostödet",
+  "fiche": "https://knakompaniet.se/products/knakompaniet-knastod",
+  "prix": 399,
+  "devise": "SEK",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 18,
+   "fiches": 3,
+   "creation": "2026-10-01",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    10,
+    9,
+    13,
+    12,
+    17
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15557,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:48:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "getbootylift.com",
+  "produit": "BootyLift™ BBL Mid-Low Rise Stretch Wide-Leg Jeans",
+  "fiche": "https://getbootylift.com/products/bbl-mid-low-rise-stretch-wide-leg-jeans",
+  "prix": 19.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 28,
+   "fiches": 4,
+   "creation": "2026-09-21",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    2,
+    43,
+    26,
+    19
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15555,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:48:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "thehazelwoodsisters.com",
+  "produit": "Clara | Elegant Wool-Blend Coat",
+  "fiche": "https://thehazelwoodsisters.com/products/clara-elegant-wool-blend-coat",
+  "prix": 79.95,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 17,
+   "fiches": 805,
+   "creation": "2026-08-20",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    6,
+    3,
+    1,
+    13,
+    23,
+    35,
+    0,
+    0,
+    0,
+    0,
+    9
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15553,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:48:22+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
