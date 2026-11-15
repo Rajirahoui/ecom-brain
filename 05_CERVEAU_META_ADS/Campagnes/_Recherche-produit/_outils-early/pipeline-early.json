@@ -28903,10 +28903,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": -14786
  },
  {
   "domaine": "carvature-automotive.com",
@@ -34780,10 +34781,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": -14789
  },
  {
   "domaine": "trustwardly.com",
@@ -54909,10 +54911,11 @@
     0
    ]
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T23:19:31+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "rang": -14795
  },
  {
   "domaine": "kidea.se",
@@ -131679,7 +131682,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1759,
+  "rang": -14784,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:07:28+01:00",
   "par": "session principale (TT sans agent)"
@@ -185915,6 +185918,512 @@
   "rang": -14892,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T12:38:44+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "cuddlesocks.de",
+  "produit": "Faultier Cuddle Socks",
+  "fiche": "https://cuddlesocks.de/products/faultier-cuddle-socks",
+  "prix": 25,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "C27 Jouets 10-29 (fin)",
+  "tt": {
+   "ads": 12,
+   "fiches": 6,
+   "creation": "2026-08-28",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    8,
+    9,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14800,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:43:23+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "cozyjournalgames.com",
+  "produit": "One Card a Night: The Witch's Apothecary",
+  "fiche": "https://cozyjournalgames.com/products/one-card-a-night",
+  "prix": 37,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "C27 Jouets 10-29 (fin)",
+  "tt": {
+   "ads": 25,
+   "fiches": 6,
+   "creation": "2026-09-29",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    7,
+    11,
+    15,
+    21,
+    29,
+    22
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14799,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:43:23+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "unsolvedcasefile.store",
+  "produit": "Case #1 - WHO KILLED HARMONY ASHCROFT?",
+  "fiche": "https://unsolvedcasefile.store/products/case-1-who-killed-harmony-ashcroft",
+  "prix": 29.95,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "C27 Jouets 10-29 (fin)",
+  "tt": {
+   "ads": 10,
+   "fiches": 11,
+   "creation": "2026-09-27",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    6,
+    4,
+    6,
+    10,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14796,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:43:23+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tayninoshti.shop",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Toys & Games",
+  "passe": "C27 Jouets 10-29 (fin)",
+  "tt": {
+   "ads": 11,
+   "fiches": null,
+   "creation": "2026-11-01",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    8,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14793,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:43:23+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "alvonya.com",
+  "produit": "Leviga rughe: pelle perfetta in 3 minuti",
+  "fiche": "https://alvonya.com/products/leviga-rughe-pelle-perfetta-in-3-minuti",
+  "prix": 29.99,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "C27 Jouets 10-29 (fin)",
+  "tt": {
+   "ads": 21,
+   "fiches": 5,
+   "creation": "2026-10-30",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    5,
+    13
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14792,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:43:23+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "renewedbroad.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Toys & Games",
+  "passe": "C27 Jouets 10-29 (fin)",
+  "tt": {
+   "ads": 25,
+   "fiches": null,
+   "creation": "2026-10-19",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    2,
+    22
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14790,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:43:23+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "autumn-killer.carrd.co",
+  "produit": "The Autumn Killer: A 3-in-1 Murder Mystery Logic Puzzle (Interactive Digital Edition)",
+  "fiche": "https://autumn-killer.carrd.co/products/the-autumn-killer-interactive-digital-edition",
+  "prix": 6.99,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "C27 Jouets 10-29 (fin)",
+  "tt": {
+   "ads": 11,
+   "fiches": 1,
+   "creation": "2026-09-19",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    4,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14788,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:43:23+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "salaisetyot.shop",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Toys & Games",
+  "passe": "C27 Jouets 10-29 (fin)",
+  "tt": {
+   "ads": 14,
+   "fiches": null,
+   "creation": "2026-10-31",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    6,
+    29,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14787,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:43:23+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kidtabby.shop",
+  "produit": "Kidtabby 10\" Kids Tablet",
+  "fiche": "https://kidtabby.shop/products/kidtabby-10-kids-tablet",
+  "prix": 69.99,
+  "devise": "GBP",
+  "niche": "Toys & Games",
+  "passe": "C27 Jouets 10-29 (fin)",
+  "tt": {
+   "ads": 11,
+   "fiches": 1,
+   "creation": "2026-11-03",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    12,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14782,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:43:23+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "noblehighly.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Toys & Games",
+  "passe": "C27 Jouets 10-29 (fin)",
+  "tt": {
+   "ads": 27,
+   "fiches": null,
+   "creation": "2026-10-08",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    10,
+    17,
+    25
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14781,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:43:23+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lumerabody.co.za",
+  "produit": "Lumera Socks",
+  "fiche": "https://lumerabody.co.za/products/lum-ra-socks",
+  "prix": 199,
+  "devise": "ZAR",
+  "niche": "Toys & Games",
+  "passe": "C27 Jouets 10-29 (fin)",
+  "tt": {
+   "ads": 13,
+   "fiches": 5,
+   "creation": "2026-08-31",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    7,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14779,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:43:23+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "melodymeyve.myshopify.com",
+  "produit": "Dokununca Müzik Çalan Peluş Meyve 🍌🍓",
+  "fiche": "https://melodymeyve.myshopify.com/products/dokununca-muzik-calan-muz-pelusu",
+  "prix": 999,
+  "devise": "TRY",
+  "niche": "Toys & Games",
+  "passe": "C27 Jouets 10-29 (fin)",
+  "tt": {
+   "ads": 10,
+   "fiches": 1,
+   "creation": "2026-09-05",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    8,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14778,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:43:23+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "playllo.com",
+  "produit": "RoboCraft Building Kit",
+  "fiche": "https://playllo.com/products/robocraft-building-kit",
+  "prix": 119,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "C27 Jouets 10-29 (fin)",
+  "tt": {
+   "ads": 10,
+   "fiches": 14,
+   "creation": "2026-09-17",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    44,
+    16
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14776,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:43:23+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lacasadellelfo.it",
+  "produit": "KIT ELFO NATALE 2026",
+  "fiche": "https://lacasadellelfo.it/products/kit-elfo-natale-2026",
+  "prix": 39.9,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "C27 Jouets 10-29 (fin)",
+  "tt": {
+   "ads": 29,
+   "fiches": 3,
+   "creation": "2026-10-20",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    30,
+    34
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14773,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:43:23+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "getracefun.com",
+  "produit": "DIY flexible Race Track",
+  "fiche": "https://getracefun.com/products/diy-flexible-race-track",
+  "prix": 99.99,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "C27 Jouets 10-29 (fin)",
+  "tt": {
+   "ads": 13,
+   "fiches": 2,
+   "creation": "2026-10-01",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    6,
+    12,
+    17,
+    23,
+    17,
+    13
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14772,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:43:23+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "adventinho.com",
+  "produit": "Adventní kalendář s ozdobami na stromeček - kočka",
+  "fiche": "https://adventinho.com/products/adventni-kalendar-s-ozdobami-na-stromecek-kocka",
+  "prix": 39.99,
+  "devise": "CZK",
+  "niche": "Toys & Games",
+  "passe": "C27 Jouets 10-29 (fin)",
+  "tt": {
+   "ads": 15,
+   "fiches": 281,
+   "creation": "2026-09-02",
+   "w1": "2026-10-19",
+   "visites": 10859,
+   "courbe": [
+    9,
+    13,
+    14,
+    14
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14770,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:43:23+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "thewumis.com",
+  "produit": "Pancho el Panda",
+  "fiche": "https://thewumis.com/products/pancho-el-panda",
+  "prix": 499,
+  "devise": "MXN",
+  "niche": "Toys & Games",
+  "passe": "C27 Jouets 10-29 (fin)",
+  "tt": {
+   "ads": 27,
+   "fiches": 14,
+   "creation": "2026-09-25",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    4,
+    11,
+    17,
+    21,
+    21,
+    17,
+    29
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14769,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:43:23+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "somoscasoabierto.es",
+  "produit": "PACK ASESINATOS",
+  "fiche": "https://somoscasoabierto.es/products/pack-asesinatos",
+  "prix": 49.99,
+  "devise": "EUR",
+  "niche": "Toys & Games",
+  "passe": "C27 Jouets 10-29 (fin)",
+  "tt": {
+   "ads": 18,
+   "fiches": 8,
+   "creation": "2026-09-13",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    5,
+    5,
+    7,
+    9,
+    16,
+    18
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14768,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:43:23+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "famineracing.com",
+  "produit": "Manual Socks (2 Pack)",
+  "fiche": "https://famineracing.com/products/manual-socks-2-pack",
+  "prix": 30,
+  "devise": "USD",
+  "niche": "Toys & Games",
+  "passe": "C27 Jouets 10-29 (fin)",
+  "tt": {
+   "ads": 10,
+   "fiches": 15,
+   "creation": "2026-11-03",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    13,
+    8
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14767,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:43:23+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
