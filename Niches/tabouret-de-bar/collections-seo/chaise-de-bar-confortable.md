@@ -11,7 +11,7 @@ Trois plaintes reviennent sans cesse dans les avis d'acheteurs : on glisse, on a
 
 ## Les détails d'une chaise de bar confortable
 
-Ce qui rend une chaise haute vraiment confortable ne se voit pas sur une photo. Cela se lit sur la fiche, en centimètres : épaisseur du coussin, profondeur d'assise, hauteur du dossier au-dessus de l'assise. Comparez-les avant de vous fier à l'image. Perchée à 65 ou 75 cm, une chaise haute confortable doit offrir le confort d'une chaise de salle à manger, repose-pieds en plus : la hauteur d'un tabouret de bar, mais le dossier d'une vraie chaise.
+Elle porte le confort dans son nom, mais ce qui rend une chaise haute vraiment confortable ne se voit pas sur une photo. Cela se lit sur la fiche, en centimètres : épaisseur du coussin, profondeur d'assise, hauteur du dossier au-dessus de l'assise. Comparez-les avant de vous fier à l'image. Perchée à 65 ou 75 cm, une chaise haute confortable doit offrir le confort d'une chaise de salle à manger, repose-pieds en plus : la hauteur d'un tabouret de bar, mais le dossier d'une vraie chaise.
 
 ### L'assise d'une chaise de bar confortable
 
@@ -31,11 +31,11 @@ Il doit toucher le bas du dos sans pousser vers l'avant. Nos **dossiers les plus
 
 ## Quelle profondeur d'assise pour une chaise de bar confortable ?
 
-Comptez 38 à 40 cm : c'est la profondeur qui rend une chaise haute vraiment confortable, celle qu'on ne quitte pas avant le dessert. En dessous, on reste au bord et on glisse ; au-delà, les petits gabarits ne touchent plus le dossier. Un tabouret se contente d'une galette ; une chaise haute confortable offre une vraie assise, perchée au-dessus de son repose-pieds. Nos chaises les plus enveloppantes vont jusqu'à 40 cm de **profondeur d'assise**. Le modèle à double coussin, en tissu vert, ajoute un **soutien lombaire** au creux du dos.
+Son nom promet le confort, et la profondeur d'assise le tient. Comptez 38 à 40 cm : c'est la profondeur qui rend une chaise haute vraiment confortable, celle qu'on ne quitte pas avant le dessert. En dessous, on reste au bord et on glisse ; au-delà, les petits gabarits ne touchent plus le dossier. Un tabouret se contente d'une galette ; une chaise haute confortable offre une vraie assise, perchée au-dessus de son repose-pieds. Nos chaises les plus enveloppantes vont jusqu'à 40 cm de **profondeur d'assise**. Le modèle à double coussin, en tissu vert, ajoute un **soutien lombaire** au creux du dos.
 
 ## Une chaise de bar confortable peut-elle remplacer la table ?
 
-Oui, si elle est assez confortable pour qu'on y reste tout un repas : un bon dossier, des accoudoirs, une assise large. Devant un îlot de 90 ou 105 cm, une chaise haute bien conçue offre alors le même confort qu'à table. Pour les longues soirées ou le **repas en famille**, un dossier de 37 cm et une assise de 50 cm de large changent tout ; plusieurs de nos modèles ajoutent des **accoudoirs** pour poser les bras comme à table. Un tissu doux ou un velours rendent l'assise chaleureuse et assurent un bon maintien ; le simili cuir se nettoie plus vite.
+Oui, si elle est assez confortable pour qu'on y reste tout un repas, comme son nom le promet : un bon dossier, des accoudoirs, une assise large. Devant un îlot de 90 ou 105 cm, une chaise haute bien conçue offre alors le même confort qu'à table. Pour les longues soirées ou le **repas en famille**, un dossier de 37 cm et une assise de 50 cm de large changent tout ; plusieurs de nos modèles ajoutent des **accoudoirs** pour poser les bras comme à table. Un tissu doux ou un velours rendent l'assise chaleureuse et assurent un bon maintien ; le simili cuir se nettoie plus vite.
 
 Pour une couleur qui repose, voyez nos [chaises de bar vertes](/collections/chaise-de-bar-verte) ; pour plus d'appui encore, nos [chaises de bar avec accoudoirs](/collections/chaise-de-bar-avec-accoudoir). Pour comparer tous les modèles, retrouvez [toutes nos chaises de bar](/collections/chaise-de-bar).
 

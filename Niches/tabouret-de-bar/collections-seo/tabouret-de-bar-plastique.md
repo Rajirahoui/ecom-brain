@@ -1,7 +1,7 @@
 ---
 seo_titre: "Tabouret de bar en plastique, pratique | Le Tabouret de Bar"
 seo_description: "Optez pour un tabouret de bar en plastique : coque en polypropylène, pliant pour la terrasse, résine façon Adirondack ou coque transparente."
-intro: "Le **tabouret de bar en plastique** est moulé d'une seule pièce en **polypropylène** : une coque sans couture qui se nettoie d'un coup d'éponge. Coque ajourée, pieds en hêtre, pliant en résine ou transparent : le plastique sous toutes ses formes."
+intro: "Le **tabouret de bar en plastique** est un siège haut d'îlot moulé d'une seule pièce en **polypropylène** : il se nettoie d'un coup d'éponge. Coque ajourée, pliant en résine ou transparent : le plastique sous toutes ses formes, à hauteur de comptoir."
 bouton: "Tout savoir sur le tabouret de bar en plastique"
 ---
 
@@ -35,7 +35,7 @@ Inspiré du fauteuil des montagnes Adirondack, il garde le dossier à lattes, l'
 
 ## Un tabouret de bar en plastique dans la cuisine
 
-Dans une cuisine, le polypropylène est la matière la plus simple à vivre : une coque moulée d'une seule pièce, sans couture, se nettoie d'un coup d'éponge. Notre modèle noir à **dossier ajouré** en losanges, sur des **pieds fuselés** en métal, a son assise à 64,5 cm, devant un plan de 90 à 95 cm. Notre coque noire sur pieds en hêtre ajoute un coussin en simili, pour un esprit scandinave. En intérieur, le plastique sait se faire discret.
+Une coque en plastique moulé d'une seule pièce, en polypropylène, se nettoie d'un coup d'éponge : en cuisine, c'est la matière la plus simple à vivre. Notre modèle noir à **dossier ajouré** en losanges, sur des **pieds fuselés** en métal, a son assise à 64,5 cm, devant un plan de 90 à 95 cm. Notre coque noire sur pieds en hêtre ajoute un coussin en simili, pour un esprit scandinave. En intérieur, le plastique sait se faire discret.
 
 ## Comment nettoyer un tabouret de bar en plastique terni ?
 

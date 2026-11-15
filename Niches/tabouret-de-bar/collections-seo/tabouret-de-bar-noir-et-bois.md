@@ -35,7 +35,7 @@ D'un côté l'acier couleur charbon, de l'autre le chêne ou le noyer. Chaque bo
 
 ## Le tabouret de bar noir et bois pour la terrasse
 
-Le noir et le bois passent aussi dehors : une résine tressée noire comme le charbon, des lattes d'acacia couleur miel. Notre modèle d'extérieur habille sa structure en acier de **résine tressée** noire et porte des **lattes d'acacia** pour l'assise et le dossier. Ses **patins réglables** compensent un dallage inégal. Avec une assise d'environ 75 cm, il accompagne une table haute de 100 à 105 cm. Une huile pour bois d'extérieur, chaque printemps, garde l'acacia doré.
+Une résine tressée noire comme le charbon et des lattes de bois d'acacia : les deux couleurs qui lui donnent son nom passent aussi dehors. Notre modèle d'extérieur habille sa structure en acier de **résine tressée** noire et porte des **lattes d'acacia** pour l'assise et le dossier. Ses **patins réglables** compensent un dallage inégal. Avec une assise d'environ 75 cm, il accompagne une table haute de 100 à 105 cm. Une huile pour bois d'extérieur, chaque printemps, garde l'acacia doré.
 
 ## Un tabouret de bar noir et bois dans une cuisine noire
 

@@ -1,7 +1,7 @@
 ---
 seo_titre: "Chaise de bar 65 cm pour plan de 90 cm | Le Tabouret de Bar"
 seo_description: "Trouvez votre chaise de bar de 65 cm pour un plan de travail de 90 à 95 cm : bois et simili, chenille, transparent ou simili cognac, avec dossier."
-intro: "La **chaise de bar de 65 cm** a son assise à 90 moins 25 cm, soit 65 cm : la hauteur du **plan de travail à 90 cm** de la plupart des cuisines. Une chaise de repas à dossier, et non un tabouret, haute comme un siège de comptoir."
+intro: "La **chaise de bar de 65 cm** porte sa hauteur dans son nom : 65 cm d'assise, soit 90 moins 25 cm, pour le **plan de travail à 90 cm** des cuisines. Une chaise de repas à dossier, et non un tabouret, haute comme un siège de comptoir."
 bouton: "Tout savoir sur la chaise de bar de 65 cm"
 ---
 
@@ -11,7 +11,7 @@ Une cuisine standard place son plan de travail à 90 cm du sol, parfois 95 avec 
 
 ## Rembourrée ou légère : quelle chaise de bar de 65 cm ?
 
-Plan de 90 cm moins 25 cm pour les genoux : l'assise de ces chaises tombe pile à 65 cm. À cette hauteur, tous nos modèles ont un dossier : la chaise de 65 cm sert surtout aux repas. Ce sont des chaises, pas des tabourets : à 64,5 ou 66,5 cm d'assise, chacune garde son dossier. Elles se distinguent par leur matière, de la plus douillette à la plus légère.
+Plan de 90 cm moins 25 cm pour les genoux : l'assise de ces chaises tombe pile à 65 cm, d'où leur nom. À cette hauteur, tous nos modèles ont un dossier : la chaise de 65 cm sert surtout aux repas. Ce sont des chaises, pas des tabourets : chacune garde son dossier. Elles se distinguent par leur matière, de la plus douillette à la plus légère.
 
 ### Chaise de bar de 65 cm rembourrée
 

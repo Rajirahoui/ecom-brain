@@ -1,7 +1,7 @@
 ---
 seo_titre: "Tabouret de bar sans dossier compact | Le Tabouret de Bar"
 seo_description: "Libérez l'espace avec un tabouret de bar sans dossier : rond en acacia, industriel, assise selle réglable ou pliant, qui se glisse sous le plan."
-intro: "Le **tabouret de bar sans dossier** se résume à une assise et des pieds : aucun dossier derrière le dos, il se glisse tout entier sous le plan. Acacia rond, industriel, **assise selle** réglable ou pliant : le siège des cafés vite pris."
+intro: "Le **tabouret de bar sans dossier** se définit par ce qui lui manque : aucun dossier derrière le dos, il se glisse tout entier sous le plan. Acacia rond, industriel, **assise selle** réglable ou pliant : le siège des cafés vite pris."
 bouton: "Tout savoir sur le tabouret de bar sans dossier"
 ---
 
@@ -39,7 +39,7 @@ Rien derrière le dos : ce siège haut se résume à une assise et des pieds. Po
 
 ## Le tabouret de bar sans dossier d'appoint
 
-Aucun dossier sur ces pliants : une assise, des pieds, et rien pour s'adosser. En bambou à 61 cm, en résine noire ou effet rotin à 80 cm, ils servent de siège d'**appoint**. On les sort pour l'**apéritif** entre amis, on les replie ensuite. Les modèles à 80 cm accompagnent une table haute de 105 à 110 cm, dedans comme dehors.
+Ces tabourets hauts n'ont pas de dossier, c'est même ce qui les nomme : une assise, des pieds, et ils se replient. En bambou à 61 cm, en résine noire ou effet rotin à 80 cm, ils servent de siège d'**appoint**. On les sort pour l'**apéritif** entre amis, on les replie ensuite. Les modèles à 80 cm accompagnent une table haute de 105 à 110 cm, dedans comme dehors.
 
 ## Combien de tabourets de bar sans dossier sous un comptoir ?
 
