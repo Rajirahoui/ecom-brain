@@ -15,7 +15,7 @@ Pour un **îlot central** où l'on dîne, prenez un dossier : il soutient le dos
 
 ## Le bon revêtement pour une chaise de bar de cuisine
 
-Près de l'évier et des plaques, la matière compte autant que la hauteur.
+Près de l'évier et des plaques, la matière compte autant que la hauteur. Sur une chaise haute d'îlot, perchée au-dessus de son repose-pieds, l'assise reçoit toutes les éclaboussures.
 
 ### Une chaise de bar de cuisine facile à nettoyer
 

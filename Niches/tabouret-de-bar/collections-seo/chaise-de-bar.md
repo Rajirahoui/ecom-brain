@@ -13,13 +13,13 @@ Une bonne chaise de **repas quotidien** se reconnaît à trois mesures. Une **as
 
 ## Quelle hauteur de chaise de bar pour un bar de 110 cm ?
 
-Mesurez le dessus du plan, puis retirez 25 à 30 cm. Pour un bar de 110 cm, il vous faut donc **80 à 85 cm d'assise**, plus haut que la plupart des chaises vendues en magasin, pensées pour un îlot de 90 cm. Un tabouret sans dossier se trouve sans peine à cette hauteur ; avec un dossier, le choix se resserre. Prenez un modèle **réglable jusqu'à 85 cm**, ou un modèle fixe de 80 cm.
+Mesurez le dessus du plan, puis retirez 25 à 30 cm. Pour un bar de 110 cm, il vous faut donc **80 à 85 cm d'assise**, plus haut que la plupart des chaises vendues en magasin, pensées pour un îlot de 90 cm. Un tabouret sans dossier se trouve sans peine à cette hauteur ; avec un dossier, le choix se resserre. Prenez un modèle **réglable jusqu'à 85 cm**, ou un modèle fixe de 80 cm. Une vraie chaise haute, avec son dossier, à cette hauteur-là : c'est la plus difficile à trouver.
 
 Méfiez-vous des fiches qui annoncent « 82/104 cm » sans dire laquelle des deux mesures est l'assise. Sur les nôtres, la hauteur d'assise et la hauteur totale sont toujours écrites séparément, avec le plan conseillé.
 
 ## La chaise de bar et ses matières
 
-La matière décide du confort, de l'entretien et de l'ambiance. Deux familles se partagent l'îlot.
+La matière décide du confort, de l'entretien et de l'ambiance. Perchée à hauteur d'îlot, chacune garde son dossier. Deux familles se partagent l'îlot.
 
 ### Chaise de bar rembourrée
 

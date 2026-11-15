@@ -45,7 +45,7 @@ Pour d'autres textiles, voyez nos [chaises de bar en tissu](/collections/chaise-
 
 ### Une chaise de bar beige convient-elle à une cuisine en bois ?
 
-Avec un léger écart, très bien : un beige clair sur un bois moyen, ou un **beige sable** sur un bois très clair. Trop proches, les deux teintes se confondent.
+Avec un léger écart, très bien : un beige clair sur un bois moyen, ou un **beige sable** sur un bois très clair. Sur une chaise haute d'îlot couleur sable, c'est d'autant plus vrai. Trop proches, les deux teintes se confondent.
 
 ### Chaise de bar beige : quelle nuance choisir ?
 

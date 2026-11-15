@@ -7,7 +7,7 @@ bouton: "Tout savoir sur la chaise de bar avec accoudoirs"
 
 ## Chaise de bar avec ou sans accoudoirs ?
 
-Les accoudoirs changent la façon de s'asseoir. Ils offrent un **maintien des bras** pendant le repas, une **assise enveloppante** pour les soirées cocooning, et un appui précieux pour **s'asseoir et se relever** d'un siège haut. Les **seniors** et les enfants y gagnent en sécurité, et c'est souvent ce que cherchent les parents : stable et avec accoudoirs. Sans accoudoirs, la chaise prend moins de largeur et se glisse plus près de sa voisine.
+Les accoudoirs changent la façon de s'asseoir. Perchée à hauteur d'îlot, sur son repose-pieds, la différence se sent encore plus. Ils offrent un **maintien des bras** pendant le repas, une **assise enveloppante** pour les soirées cocooning, et un appui précieux pour **s'asseoir et se relever** d'un siège haut. Les **seniors** et les enfants y gagnent en sécurité, et c'est souvent ce que cherchent les parents : stable et avec accoudoirs. Sans accoudoirs, la chaise prend moins de largeur et se glisse plus près de sa voisine.
 
 ## Accoudoirs intégrés ou rapportés : comment choisir sa chaise de bar avec accoudoirs ?
 

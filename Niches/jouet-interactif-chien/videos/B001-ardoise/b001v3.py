@@ -340,10 +340,26 @@ def requete(pid):
     return ks, D, prompt
 
 
+MAX_REPERES = 4   # kie, 15/11 : « keyframes must contain at most 4 items » (refus de P2, 5 repères)
+
+
+def reperes(pid):
+    """Secondes intermédiaires gardées comme repères Grok (au plus MAX_REPERES). Si trop, on retire tour à tour la clé qui
+    ressemble le plus à sa voisine gardée précédente (celle qui apporte le moins : P2, ardoise seule avant l'arrivée du garçon)."""
+    ks, D = cles_plan(pid), duree(pid)
+    ts = list(range(1, D))
+    petite = {t: np.asarray(Image.open(CLES / f'cle-{ks[t]:03d}.png').convert('L').resize((90, 160)), dtype=np.float32) for t in range(D + 1)}
+    while len(ts) > MAX_REPERES:
+        gardes = [0] + ts
+        ecart = {t: float(np.abs(petite[t] - petite[gardes[j]]).mean()) for j, t in enumerate(ts)}
+        ts.remove(min(ts, key=ecart.get))
+    return ts
+
+
 def tirer(pid, dry=False):
     ks, D, prompt = requete(pid)
     cout = D * PRIX_GROK_S
-    if dry: return f'{pid} : {D} s, {cout:g} cr, clés {ks} (repères aux secondes 1..{D - 1})\n    {prompt[:400]}…'
+    if dry: return f'{pid} : {D} s, {cout:g} cr, clés {ks}, repères (seconde: clé) {[(t, ks[t]) for t in reperes(pid)]}\n    {prompt[:400]}…'
     absentes = [k for k in ks if not (CLES / f'cle-{k:03d}.png').exists()]
     if absentes: return f'{pid} : clés absentes {absentes}, rien envoyé'
     sortie = CLIPS / f'{pid}-plan.mp4'
@@ -351,7 +367,7 @@ def tirer(pid, dry=False):
     u = [b002.televerser(CLES / f'cle-{k:03d}.png') for k in ks]
     entree = {'prompt': prompt[:4096], 'image_urls': [u[0]], 'first_frame_url': u[0], 'last_frame_url': u[-1],
               'aspect_ratio': '9:16', 'resolution': '720p', 'duration': D, 'enable_audio': False}
-    if D > 1: entree['keyframes'] = [{'url': u[t], 'timestamp_s': t} for t in range(1, D)]
+    if D > 1: entree['keyframes'] = [{'url': u[t], 'timestamp_s': t} for t in reperes(pid)]
     t, err = lancer('grok-imagine-video-1-5-preview', entree, cout, f'{pid}-plan')
     if err: return f'{pid} : {err}'
     return f'{pid} : ' + attendre(t, sortie)

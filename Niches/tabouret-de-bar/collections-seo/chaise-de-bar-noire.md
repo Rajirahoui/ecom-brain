@@ -47,7 +47,7 @@ Le **style industriel** avec du métal brut et de la brique, le scandinave avec 
 
 ### Une chaise de bar noire va-t-elle avec un sol en bois ?
 
-Le noir fait ressortir les **veines du parquet** et le bois le réchauffe. Évitez seulement un sol très foncé, où des pieds noirs disparaissent.
+Le noir fait ressortir les **veines du parquet** et le bois le réchauffe. Sur une chaise haute d'îlot couleur charbon, le choix des pieds compte double. Évitez seulement un sol très foncé, où des pieds noirs disparaissent.
 
 ### Une chaise de bar noire assombrit-elle la cuisine ?
 
