@@ -47,7 +47,11 @@ def main():
     fond = cv2.inpaint(fond.astype(np.uint8), trou * 255, 9, cv2.INPAINT_TELEA).astype(np.float32)
     out = []
     for im, m in zip(gars, mg):
-        mm = cv2.GaussianBlur(cv2.dilate((m > 0.5).astype(np.float32), np.ones((5, 5), np.uint8)), (15, 15), 0)
+        b = (m > 0.5).astype(np.uint8); b[BAS:] = 1          # le garçon touche le bas (tapis, ardoise)
+        nlab, lab, stats, _ = cv2.connectedComponentsWithStats(b, 8)
+        garde = set(np.unique(lab[BAS:])) - {0}              # seules les formes reliées au bas : plus de bouts d'armoire isolés
+        b = np.isin(lab, list(garde)).astype(np.float32)
+        mm = cv2.GaussianBlur(cv2.dilate(b, np.ones((5, 5), np.uint8)), (15, 15), 0)
         mm[BAS:] = 1.0
         mm[BAS - 30:BAS] = np.maximum(mm[BAS - 30:BAS], np.linspace(0, 1, 30)[:, None])   # raccord doux avec la bande du bas
         x = im.astype(np.float32)
