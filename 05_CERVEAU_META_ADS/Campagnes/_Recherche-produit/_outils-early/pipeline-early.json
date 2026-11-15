@@ -29554,10 +29554,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": -19899
  },
  {
   "domaine": "fieldsignalco.com",
@@ -83368,7 +83369,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -26000,
+  "rang": -19787,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:07:21+01:00",
   "par": "session principale (TT sans agent)"
@@ -83477,7 +83478,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -24000,
+  "rang": -19760,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:07:21+01:00",
   "par": "session principale (TT sans agent)"
@@ -84071,7 +84072,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -24000,
+  "rang": -19753,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:11:44+01:00",
   "par": "session principale (TT sans agent)"
@@ -85355,7 +85356,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -24000,
+  "rang": -19755,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:34:13+01:00",
   "par": "session principale (TT sans agent)"
@@ -87271,7 +87272,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -24000,
+  "rang": -19763,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:45:14+01:00",
   "par": "session principale (TT sans agent)"
@@ -91934,7 +91935,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -20957,
+  "rang": -19892,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:35:49+01:00",
   "par": "session principale (TT sans agent)"
@@ -92255,7 +92256,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -25000,
+  "rang": -19779,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:41:31+01:00",
   "par": "session principale (TT sans agent)"
@@ -93408,7 +93409,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -26000,
+  "rang": -19792,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:46:15+01:00",
   "par": "session principale (TT sans agent)"
@@ -93501,7 +93502,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -26000,
+  "rang": -19788,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:46:15+01:00",
   "par": "session principale (TT sans agent)"
@@ -93623,7 +93624,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -25000,
+  "rang": -19777,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:46:15+01:00",
   "par": "session principale (TT sans agent)"
@@ -93686,7 +93687,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -25000,
+  "rang": -19776,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:46:15+01:00",
   "par": "session principale (TT sans agent)"
@@ -93713,7 +93714,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -25000,
+  "rang": -19775,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:46:15+01:00",
   "par": "session principale (TT sans agent)"
@@ -93782,7 +93783,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -25000,
+  "rang": -19774,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:46:15+01:00",
   "par": "session principale (TT sans agent)"
@@ -93866,7 +93867,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -24000,
+  "rang": -19759,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:46:15+01:00",
   "par": "session principale (TT sans agent)"
@@ -93996,7 +93997,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -26000,
+  "rang": -19786,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:52:40+01:00",
   "par": "session principale (TT sans agent)"
@@ -94053,7 +94054,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -25000,
+  "rang": -19766,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:52:40+01:00",
   "par": "session principale (TT sans agent)"
@@ -94781,7 +94782,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -21974,
+  "rang": -19896,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:52:40+01:00",
   "par": "session principale (TT sans agent)"
@@ -117891,7 +117892,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -21975,
+  "rang": -19897,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:11:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -118684,7 +118685,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1351,
+  "rang": -19891,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:15:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -134815,7 +134816,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -25000,
+  "rang": -19773,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T00:25:43+01:00",
   "par": "session principale (TT sans agent)"
@@ -134848,7 +134849,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -25000,
+  "rang": -19772,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T00:25:43+01:00",
   "par": "session principale (TT sans agent)"
@@ -134884,7 +134885,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -25000,
+  "rang": -19770,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T00:25:43+01:00",
   "par": "session principale (TT sans agent)"
@@ -134913,7 +134914,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -25000,
+  "rang": -19769,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T00:25:43+01:00",
   "par": "session principale (TT sans agent)"
@@ -134942,7 +134943,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -25000,
+  "rang": -19767,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T00:25:43+01:00",
   "par": "session principale (TT sans agent)"
@@ -135029,7 +135030,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -25000,
+  "rang": -19754,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T00:25:43+01:00",
   "par": "session principale (TT sans agent)"
@@ -135148,7 +135149,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -24000,
+  "rang": -19761,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T00:30:35+01:00",
   "par": "session principale (TT sans agent)"
@@ -135202,7 +135203,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -24000,
+  "rang": -19758,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T00:30:35+01:00",
   "par": "session principale (TT sans agent)"
@@ -135230,7 +135231,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -24000,
+  "rang": -19757,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T00:30:35+01:00",
   "par": "session principale (TT sans agent)"
@@ -136272,7 +136273,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -23000,
+  "rang": -19764,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T00:35:34+01:00",
   "par": "session principale (TT sans agent)"
@@ -136363,7 +136364,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -23000,
+  "rang": -19789,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T00:35:34+01:00",
   "par": "session principale (TT sans agent)"
@@ -152820,7 +152821,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -21977,
+  "rang": -19898,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T06:26:38+01:00",
   "par": "session principale (TT sans agent)"
@@ -154411,7 +154412,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -20987,
+  "rang": -19894,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T07:13:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -155169,7 +155170,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -20958,
+  "rang": -19893,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T07:13:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -156287,6 +156288,228 @@
   "rang": -19956,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T07:34:11+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "shopbearistacup.com",
+  "produit": "Snoopy™ Glass Cold Cup",
+  "fiche": "https://shopbearistacup.com/products/snoopy-glass-cup",
+  "prix": 29.99,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C14 Cadeaux (fin)",
+  "tt": {
+   "ads": 34,
+   "fiches": 9,
+   "creation": "2026-09-10",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    4,
+    8,
+    11,
+    19,
+    29,
+    47,
+    25,
+    34
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -19900,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T07:38:14+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "livelyavenir.com",
+  "produit": "🏎️🤖 2-in-1 Transforming Silver Sports Car Robot Toy ⚡",
+  "fiche": "https://livelyavenir.com/products/transforming-silver-car-robot-toy",
+  "prix": 36.99,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C14 Cadeaux (fin)",
+  "tt": {
+   "ads": 33,
+   "fiches": 90,
+   "creation": "2026-10-16",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    51,
+    37,
+    43
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -19895,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T07:38:14+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "crochetacademy.shop",
+  "produit": "Engel-Windspirale – Häkelanleitung",
+  "fiche": "https://crochetacademy.shop/products/crochet-angel-wind-spinner-pattern",
+  "prix": 6.9,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C14 Cadeaux (fin)",
+  "tt": {
+   "ads": 30,
+   "fiches": 60,
+   "creation": "2026-08-26",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    1,
+    0,
+    8,
+    11,
+    16,
+    12,
+    18,
+    51,
+    35,
+    44,
+    30
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -19890,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T07:38:14+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lunaraparis.com",
+  "produit": "Le Collier Prénom Lunara",
+  "fiche": "https://lunaraparis.com/products/collier-prenom",
+  "prix": 49.9,
+  "devise": "EUR",
+  "niche": "Gifts & Events",
+  "passe": "C14 Cadeaux (fin)",
+  "tt": {
+   "ads": 30,
+   "fiches": 1,
+   "creation": "2026-10-21",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    17,
+    28
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -19889,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T07:38:14+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "glosmoo.com",
+  "produit": "Golden Silk Lift Serum — Love Your Reflection Again",
+  "fiche": "https://glosmoo.com/products/golden-silk-lift-serum",
+  "prix": 39.95,
+  "devise": "USD",
+  "niche": "Beauty & Care",
+  "passe": "C15 Beauté p suivante",
+  "tt": {
+   "ads": 114,
+   "fiches": 2,
+   "creation": "2026-10-20",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    24,
+    48,
+    114
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -19771,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T07:49:06+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "porvooastrid.com",
+  "produit": "Lisa | Mukavat kiilanilkkurit",
+  "fiche": "https://porvooastrid.com/products/lisa-stivaletto-comodo-donna",
+  "prix": 39.95,
+  "devise": "EUR",
+  "niche": "Beauty & Care",
+  "passe": "C15 Beauté p suivante",
+  "tt": {
+   "ads": 113,
+   "fiches": 1787,
+   "creation": "2026-10-14",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    28,
+    71,
+    128
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -19768,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T07:49:06+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "velvero.co.nz",
+  "produit": "RadarShield™",
+  "fiche": "https://velvero.co.nz/products/radarshield%E2%84%A2",
+  "prix": 99.95,
+  "devise": "NZD",
+  "niche": "Beauty & Care",
+  "passe": "C15 Beauté p suivante",
+  "tt": {
+   "ads": 110,
+   "fiches": 21,
+   "creation": "2026-10-19",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    8,
+    23,
+    46,
+    86
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -19765,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T07:49:06+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "moochlyy.com",
+  "produit": "Tenseur pour les yeux Moochly",
+  "fiche": "https://moochlyy.com/products/reverse-aging-eye-tightener",
+  "prix": 29.9,
+  "devise": "USD",
+  "niche": "Beauty & Care",
+  "passe": "C15 Beauté p suivante",
+  "tt": {
+   "ads": 106,
+   "fiches": 9,
+   "creation": "2026-10-21",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    5,
+    10,
+    54,
+    91
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -19756,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T07:49:06+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
