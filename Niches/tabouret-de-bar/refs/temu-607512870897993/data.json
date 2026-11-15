@@ -1,0 +1,134 @@
+{
+ "url": "https://www.temu.com/fr/ensemble-de-4-tabourets-de-bar-en-velours-jaune-moutarde-cadre-en-acier-rev%C3%AAtu-de--hauteur-r%C3%A9glable-chaises-de-bar-pivotantes-%C3%A0--pour-%C3%AElot-de-cuisine-bar-%C3%A0-domicile-salle-%C3%A0-manger-g-607512870897993.html",
+ "goodsId": 607512870897993,
+ "name": "Ensemble de 4 tabourets de bar en velours jaune moutarde, cadre en acier revêtu de poudre noire, hauteur réglable, chaises de bar pivotantes à 360 degrés pour îlot de cuisine, bar à domicile, salle à manger",
+ "price": "106,60€",
+ "sold": "1 vente",
+ "gallery": [
+  "https://img.kwcdn.com/product/open/a3ff0df363bc41629e0ddaa97dd719bc-goods.jpeg",
+  "https://img.kwcdn.com/product/open/d91ce347f7fb47c683cd80bacf103be9-goods.jpeg",
+  "https://img.kwcdn.com/product/open/a3ff0df363bc41629e0ddaa97dd719bc-goods.jpeg",
+  "https://img.kwcdn.com/product/open/0c41c1caeb46408d8a5c3640197ebf1b-goods.jpeg",
+  "https://img.kwcdn.com/product/open/267c5414ec41474b90671de7f32c56fc-goods.jpeg",
+  "https://img.kwcdn.com/product/open/003e67b7241f44ca837bc54498bc9d4b-goods.jpeg",
+  "https://img.kwcdn.com/product/open/31149fdb466d43c9b3322ec264fa7cfc-goods.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Velours"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Moderne"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Non"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Assemblé ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 6495,
+   "referenceId": 0
+  },
+  {
+   "key": "Niveau de ressort à gaz",
+   "values": [
+    "Niveau 1"
+   ],
+   "refPid": 7973,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "5XMGQ69292"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "Guangdong, China"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "img": "https://img.kwcdn.com/product/open/cc2c181afbda4e74898be06dcc37999f-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/ba9bea8041a2495f86480cd828bcf0df-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/d1290244589c42638e7c2f1988b0e6d6-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/542aa0a0a6f44f2c8176c0a94d675496-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/82f080354e3947088b2aab98bba6e6c3-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/10925f43ffc3452ca8d8f84235d9c504-goods.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:T3718",
+   "price": "106,60€",
+   "stock": 4
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 9,
+  "boutique_score": 3.8
+ },
+ "reviews": []
+}
