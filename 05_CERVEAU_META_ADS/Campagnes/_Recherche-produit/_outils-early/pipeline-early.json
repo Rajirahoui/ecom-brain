@@ -187235,7 +187235,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -14354,
+  "rang": -14000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T13:03:50+01:00",
   "par": "session principale (TT sans agent)"
@@ -188295,6 +188295,56 @@
   "rang": -14053,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T13:18:23+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "cazivohome.com",
+  "produit": "Chunky Knit Tassel Throw Blanket – 3 Knit Patterns, 2 Sizes",
+  "fiche": "https://cazivohome.com/products/chunky-knit-tassel-throw",
+  "prix": 33.99,
+  "devise": "GBP",
+  "niche": "Gifts & Events",
+  "passe": "C32 Cadeaux (fin)",
+  "tt": {
+   "ads": 27,
+   "fiches": 63,
+   "creation": "2026-10-01",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    13,
+    21
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -13999,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T13:23:16+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "florabulbs.ro",
+  "produit": "Bulbi de Crini ”Dark Air” 2 buc",
+  "fiche": "https://florabulbs.ro/products/bulbi-de-crini-dark-air-2-buc",
+  "prix": 15,
+  "devise": "RON",
+  "niche": "Gifts & Events",
+  "passe": "C32 Cadeaux (fin)",
+  "tt": {
+   "ads": 14,
+   "fiches": 298,
+   "creation": "2026-08-24",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    7,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -13998,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T13:23:16+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
