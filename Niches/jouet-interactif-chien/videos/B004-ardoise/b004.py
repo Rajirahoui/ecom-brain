@@ -529,7 +529,9 @@ def images_plan(pid):
 
 def assembler():
     """Plans rendus mis bout à bout ; un plan pas encore tiré garde provisoirement l'image source (signalé)."""
-    manquants = [p[0] for p in PLANS if not (CLIPS / f'{p[0]}-plan.mp4').exists()]
+    # 15/11 23h : un plan fait sans Grok (CLES_SEULES sur tout le plan, P24 = fiche Tildane) n'est PAS manquant ; sinon
+    # l'image source revenait à sa place (la capture fjoro.com était dans la 1re vidéo montée).
+    manquants = [p[0] for p in PLANS if not (CLIPS / f'{p[0]}-plan.mp4').exists() and CLES_SEULES.get(p[0]) != [(p[1], p[2])]]
     petites, n = [], 0
     src = None
     with av.open(str(SORTIE), 'w') as out:
