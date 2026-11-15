@@ -120679,9 +120679,22 @@
   },
   "priorite": "coachs",
   "rang": -30072,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T21:57:52+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 37,
+   "lues": 37,
+   "plus_ancienne": "2026-10-27",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T03:34+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=beevenoxoficial.myshopify.com"
+  },
+  "revoir_le": "2026-12-01",
+  "note_meta": "37 actives, 1re 27/10 ; verrues (santé)"
  },
  {
   "domaine": "wisp-store.shop",
@@ -123766,9 +123779,22 @@
   },
   "priorite": "coachs",
   "rang": -30074,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T22:15:09+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "lues": 0,
+   "plus_ancienne": null,
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T03:34+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=yuamicare.com"
+  },
+  "revoir_le": "2026-11-29",
+  "note_meta": "0 pub sur le domaine (15/11)"
  },
  {
   "domaine": "wellcrease.com",
@@ -137925,9 +137951,22 @@
   },
   "priorite": "coachs",
   "rang": -30077,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-15T01:52:39+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 77,
+   "lues": 77,
+   "plus_ancienne": "2026-11-10",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T03:34+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=ritusliving.com"
+  },
+  "revoir_le": "2026-12-10",
+  "note_meta": "trop jeune : 1re pub 10/11 ; huître lyophilisée (complément)"
  },
  {
   "domaine": "miraclle.com.tr",
@@ -137954,9 +137993,22 @@
   },
   "priorite": "coachs",
   "rang": -30076,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-15T01:52:39+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 124,
+   "lues": 90,
+   "plus_ancienne": "2026-10-27",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T03:34+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=miraclle.com.tr"
+  },
+  "revoir_le": "2026-11-29",
+  "note_meta": "trop jeune : 1re pub lue 27/10"
  },
  {
   "domaine": "stryvanesneakers.us",
@@ -138014,9 +138066,22 @@
   },
   "priorite": "coachs",
   "rang": -30073,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-15T01:52:39+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "lues": 0,
+   "plus_ancienne": null,
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T03:34+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=squishme.cz"
+  },
+  "revoir_le": "2026-11-29",
+  "note_meta": "0 pub sur le domaine (15/11)"
  },
  {
   "domaine": "globalecomxx.myshopify.com",
@@ -138045,9 +138110,22 @@
   },
   "priorite": "coachs",
   "rang": -30071,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-15T01:52:39+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 1,
+   "lues": 0,
+   "plus_ancienne": null,
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T03:34+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=globalecomxx.myshopify.com"
+  },
+  "revoir_le": "2026-12-01",
+  "note_meta": "1 pub sur le domaine"
  },
  {
   "domaine": "amavilia.com",
