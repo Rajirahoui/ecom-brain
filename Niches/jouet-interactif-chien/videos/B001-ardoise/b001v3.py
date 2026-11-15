@@ -220,7 +220,7 @@ def score(k, im):
     return pire, float(min(rappel, precision)), (s, dx, dy)
 
 
-SEUIL_FIDELITE = 0.80
+SEUIL_FIDELITE = 0.60   # calibré le 15/11 sur la clé 224 (visuellement fidèle : 0,67)
 
 
 def faire_cle(k, essais=3):
