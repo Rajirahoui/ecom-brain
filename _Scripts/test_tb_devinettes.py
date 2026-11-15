@@ -67,3 +67,11 @@ def test_verdict_exige_la_hauteur_de_bar():
 def test_sans_n_est_cache_que_devant_dossier():
     mots = dv.mots_cles("tabouret-de-bar-sans-dossier")
     assert dv.masquer("Un tabouret sans dossier, sans effort, sans bruit.", mots) == "Un ███, sans effort, sans bruit."
+
+
+def test_equivalences_exactes_du_francais():
+    assert dv.verdict("Une chaise haute d'îlot couleur terre cuite\n…", ["chaise", "bar", "terracotta"]) == "devine"
+    assert dv.verdict("Tabouret de bar brun\n…", ["tabouret", "bar", "marron"]) == "devine"
+    assert dv.verdict("Tabouret de bar d'atelier\n…", ["tabouret", "bar", "industriel"]) == "devine"
+    assert dv.verdict("Tabouret de bar en polypropylène\n…", ["tabouret", "bar", "plastique"]) == "devine"
+    assert dv.verdict("Chaise de bar couleur sable\n…", ["chaise", "bar", "beige"]) == "proche"

@@ -73,10 +73,11 @@ PLANS = [
      "white marker on a transparent LED board placed over a picture of a cat; his knees in light-grey sweatpants at the bottom; handheld."),
     ('S09', 588, 610, {'ado'}, 'dessin', "Close-up from above: the teenage boy's slim hand, no nail polish, keeps tracing the glowing blue cat "
      "with a marker on the transparent LED board over the cat picture; his knees in light-grey sweatpants at the bottom; handheld."),
-    ('S10', 611, 760, {'homme'}, 'dessin', "Close-up: the man's hand traces with a white marker a glowing white outline of a portrait on a "
-     "transparent LED board laid in a golden frame over a black-and-white picture; warm light; handheld."),
-    ('S11', 761, 813, {'homme'}, 'geste', "The coloured glowing portrait (yellow hair, blue dress) on the transparent LED board in the golden "
-     "frame, in a dark room; the camera moves slowly as the reference frames show."),
+    ('S10', 611, 760, {'homme'}, 'dessin', "Close-up: the man's hand traces with a white marker a glowing white outline of a woman in a "
+     "long, modest dress on a transparent LED board laid in a golden frame over a black-and-white picture of her; she stays fully "
+     "dressed the whole time; warm light; handheld."),
+    ('S11', 761, 813, {'homme'}, 'geste', "The coloured glowing drawing of a woman (yellow hair, long blue dress, fully dressed) on the "
+     "transparent LED board in the golden frame, in a dark room; the camera moves slowly as the reference frames show."),
     ('S12', 814, 863, {'ado'}, 'dessin', "From behind: " + ADO + " sits at a white desk and draws on a glowing LED drawing board; a wooden "
      "dresser and toys behind; handheld."),
     ('S13', 864, 894, {'ado'}, 'geste', "The teenage boy's hand holds up the transparent LED board with a glowing blue cat drawing, its white "
@@ -142,15 +143,40 @@ def refs_et_texte(qui):
     return refs, txt
 
 
+# S10-S11 (15/11) : le dessin décalqué est un nu ; Codex le refuse (« sexual ») et Meta restreint la nudité. Choix de Raji :
+# « la même, habillée ». La clé 611 fixe la robe ; les autres clés de S10-S11 la recopient (sinon la robe change d'une clé à l'autre).
+K_HABILLEE = (
+    "5) the black-and-white picture of a woman under the transparent board, and every glowing line traced or coloured over it, show "
+    "the same woman in exactly the same reclining pose and place, but FULLY DRESSED in a long, loose, modest dress with long sleeves "
+    "and a high neckline that covers her from the neck to the ankles: no bare chest, no bare back, no bare legs, no nudity at all. "
+    "Keep exactly how far the glowing tracing or colouring has progressed in the original (the same parts already traced or "
+    "coloured, the others not yet); where the original colours her body in blue and her hair in yellow, colour the dress in blue and "
+    "the hair in yellow; ")
+REF_HABILLEE = 611
+PLANS_HABILLES = {'S10', 'S11'}
+K_REF_HABILLEE = (" The LAST attached image is another frame of this same video where the picture is already dressed: copy exactly that "
+                  "dress, that woman and that picture (same folds, same outline); use it ONLY for the picture and its drawing, the first "
+                  "image decides everything else, including how far the tracing has progressed. ")
+
+
 K_BOUCHE = ("4) MOUTH: his lips are closed and relaxed, as just before he starts talking or just after he has finished his "
             "sentence; same head angle, gaze and expression otherwise; ")
 
 
 def prompt_cle(k):
-    _, _, _, qui, genre, _ = plan_de(k)
+    pid, _, _, qui, genre, _ = plan_de(k)
     _, txt = refs_et_texte(qui)
+    habillee = pid in PLANS_HABILLES
     return (codex_cles.ENTETE + K_DEBUT + (K_HOMME if 'homme' in qui else '') + (K_ADO if 'ado' in qui else '')
-            + (K_BOUCHE if genre == 'parole' else '') + txt + K_FIN)
+            + (K_BOUCHE if genre == 'parole' else '') + (K_HABILLEE if habillee else '') + txt
+            + (K_REF_HABILLEE if habillee and k != REF_HABILLEE else '') + K_FIN)
+
+
+def refs_cle(k):
+    pid, qui = plan_de(k)[0], plan_de(k)[3]
+    refs, _ = refs_et_texte(qui)
+    if pid in PLANS_HABILLES and k != REF_HABILLEE: refs = refs + [CLES / f'cle-{REF_HABILLEE:04d}.png']
+    return [CLES / f'orig-{k:04d}.png'] + refs
 
 
 # ---------------------------------------------------------------- consignes de Grok
@@ -280,15 +306,14 @@ SEUIL_FIDELITE = 0.60   # calibré sur B001 v3 (clé visuellement fidèle : 0,67
 
 
 def faire_cle(k, essais=2):
-    pid, qui = plan_de(k)[0], plan_de(k)[3]
+    pid = plan_de(k)[0]
     cible = CLES / f'cle-{k:04d}.png'
-    refs, _ = refs_et_texte(qui)
     cands = []
     for _ in range(essais):
         n = 1
         while (CLES / f'cle-{k:04d}-candidat{n}.png').exists(): n += 1
         brut = BRUTS / f'codex-{k:04d}.png'
-        r = codex(brut, prompt_cle(k), [CLES / f'orig-{k:04d}.png'] + refs)
+        r = codex(brut, prompt_cle(k), refs_cle(k))
         if not brut.exists():
             print(f'{k} ({pid}) essai {n} : {r}', flush=True)
             if 'limite' in r: break

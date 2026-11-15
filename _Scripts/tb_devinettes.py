@@ -93,7 +93,9 @@ def blocs_collection(src: Source, h1: str) -> list[tuple[str, str]]:
 # Vrais synonymes acceptés (même sens) ; les couleurs, la chaise et les hauteurs restent strictes.
 SYNONYMES = {"exterieur": ["jardin", "terrasse", "plein air", "outdoor"], "pliant": ["pliabl"], "reglabl": ["ajustabl"],
              "pivotant": ["rotati", "tournant"], "modern": ["contemporain"], "scandinav": ["nordique"], "vintag": ["retro"],
-             "metal": ["metalliqu", "acier"], "transparent": ["translucid"]}
+             "metal": ["metalliqu", "acier"], "transparent": ["translucid"],
+             "terracotta": ["terre cuite"], "marron": ["brun"], "tissu": ["textile"], "industriel": ["atelier", "loft"],
+             "professionnel": ["restaurant", "cafe", "chr", "restauration"], "plastiqu": ["polypropylen", "polycarbonat"]}
 
 
 def _trouve(racine_mot: str, texte: str) -> bool:
