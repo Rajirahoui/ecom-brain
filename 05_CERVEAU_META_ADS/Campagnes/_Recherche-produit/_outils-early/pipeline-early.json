@@ -98841,7 +98841,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 760,
+  "rang": -16176,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T18:52:58+01:00",
   "par": "session principale (TT sans agent)"
@@ -98872,7 +98872,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 761,
+  "rang": -16160,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T18:52:58+01:00",
   "par": "session principale (TT sans agent)"
@@ -103257,7 +103257,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 912,
+  "rang": -16193,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:25:42+01:00",
   "par": "session principale (TT sans agent)"
@@ -103285,7 +103285,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 913,
+  "rang": -16185,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:25:42+01:00",
   "par": "session principale (TT sans agent)"
@@ -103543,7 +103543,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 922,
+  "rang": -16168,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:31:51+01:00",
   "par": "session principale (TT sans agent)"
@@ -106314,7 +106314,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1018,
+  "rang": -16164,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:49:31+01:00",
   "par": "session principale (TT sans agent)"
@@ -127630,7 +127630,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1618,
+  "rang": -16188,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:37:15+01:00",
   "par": "session principale (TT sans agent)"
@@ -132465,7 +132465,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1787,
+  "rang": -16174,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:14:56+01:00",
   "par": "session principale (TT sans agent)"
@@ -132490,7 +132490,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1788,
+  "rang": -16153,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:14:56+01:00",
   "par": "session principale (TT sans agent)"
@@ -173247,6 +173247,998 @@
   "rang": -16253,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T11:13:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "trykroos.shop",
+  "produit": "Maxtex® - Masajeador cervical (3 en 1)",
+  "fiche": "https://trykroos.shop/products/maxtex-masajeador-cervical-kroos",
+  "prix": 89.95,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 11,
+   "fiches": 6,
+   "creation": "2026-10-15",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    6,
+    8,
+    20,
+    8,
+    3
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16200,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:18:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "shoptorvani.store",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 28,
+   "fiches": 3,
+   "creation": "2026-10-11",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    4,
+    7,
+    13,
+    26
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16199,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:18:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "sleightheday.co.uk",
+  "produit": "Personalised Christmas Stocking - Classic Red Fair Isle Name Stocking for the Whole Family",
+  "fiche": "https://sleightheday.co.uk/products/personalised-christmas-stocking-classic-red-fair-isle-name-stocking-for-the-whole-family",
+  "prix": 24.99,
+  "devise": "GBP",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 13,
+   "fiches": 365,
+   "creation": "2026-10-03",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    6,
+    7,
+    7,
+    8,
+    14
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16198,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:18:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mikegristbooks.com",
+  "produit": "Saint Justice",
+  "fiche": "https://mikegristbooks.com/products/saint-justice",
+  "prix": 8.99,
+  "devise": "GBP",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 22,
+   "fiches": 1,
+   "creation": "2026-09-19",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    1,
+    3,
+    3,
+    4,
+    5,
+    14,
+    20
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16197,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:18:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nyugodt-ejszakak.com",
+  "produit": "Gélpárna-készlet",
+  "fiche": "https://nyugodt-ejszakak.com/products/gelparna-keszlet",
+  "prix": 2990,
+  "devise": "HUF",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 6,
+   "creation": "2026-09-10",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    10,
+    10,
+    11,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16196,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:18:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "rodesca.store",
+  "produit": "Keep Mice Out of Every Corner, Without Poison or Traps.",
+  "fiche": "https://rodesca.store/products/mouse-repellent-pouches",
+  "prix": 39.9,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 12,
+   "fiches": 1,
+   "creation": "2026-10-20",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    2,
+    11,
+    13,
+    5
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16195,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:18:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tropicaltorque.com",
+  "produit": "Bronze wallpaper pack",
+  "fiche": "https://tropicaltorque.com/products/bronze-wallpaper-pack",
+  "prix": 10,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 28,
+   "fiches": 8,
+   "creation": "2026-10-14",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    28
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16194,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:18:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "sockshot.com",
+  "produit": "2-in-1 Basketball Laundry Hoop",
+  "fiche": "https://sockshot.com/products/hoop",
+  "prix": 54.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 15,
+   "fiches": 1,
+   "creation": "2026-10-16",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    15
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16192,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:18:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "inersea.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 26,
+   "fiches": null,
+   "creation": "2026-10-15",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    1,
+    1,
+    16
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16191,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:18:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "passante.ro",
+  "produit": "Ghete damă din piele naturală intorsa taupe cu fermoar frontal și talpă de 5 cm",
+  "fiche": "https://passante.ro/products/ghete-dama-din-piele-naturala-intorsa-taupe-cu-fermoar-frontal-%C8%99i-talpa-de-5-cm",
+  "prix": 369,
+  "devise": "RON",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 13,
+   "fiches": 113,
+   "creation": "2026-09-30",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    10,
+    9,
+    2,
+    1,
+    2,
+    4
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16190,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:18:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "olivonshop.shop",
+  "produit": "DRENAJE LINFATICO",
+  "fiche": "https://olivonshop.shop/products/drenaje-linfatico",
+  "prix": 34.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 26,
+   "fiches": 11,
+   "creation": "2026-09-18",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    11,
+    20,
+    28,
+    42,
+    17,
+    27,
+    25
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16189,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:18:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "pevixo.com",
+  "produit": "Reusable Laundry Fish | Pet Hair Remover 6 Pack",
+  "fiche": "https://pevixo.com/products/reusable-laundry-fish-pet-hair-remover-6-pack",
+  "prix": 14.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 12,
+   "creation": "2026-10-22",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16187,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:18:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "skainstacks.com",
+  "produit": "Lyrically Correct Music Trivia Game Bundle – Country, Hip-Hop, R&B & Pop Editions",
+  "fiche": "https://skainstacks.com/products/1-25",
+  "prix": 19.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 23,
+   "fiches": 185,
+   "creation": "2026-10-16",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    24
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16186,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:18:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "hitoferta.bg",
+  "produit": "100% натурално средство против кокоши въшки",
+  "fiche": "https://hitoferta.bg/products/cleanmitechicken",
+  "prix": 14.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 18,
+   "fiches": 9,
+   "creation": "2026-08-19",
+   "w1": "2026-08-17",
+   "visites": 0,
+   "courbe": [
+    6,
+    5,
+    6,
+    6,
+    4,
+    4,
+    3,
+    3,
+    1,
+    3,
+    15,
+    12,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16184,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:18:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "shopheraty.com",
+  "produit": "Velura™ Line Smoother – Sofort-Faltenfüller",
+  "fiche": "https://shopheraty.com/products/velura%E2%84%A2-line-smoother-sofort-faltenfuller",
+  "prix": 39.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 8,
+   "creation": "2026-10-06",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    4,
+    7,
+    10,
+    12,
+    16,
+    14
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16183,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:18:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ruyoandco.com",
+  "produit": "HearthWrap™ Heated Wearable Blanket",
+  "fiche": "https://ruyoandco.com/products/hearthwrap-heated-blanket",
+  "prix": 69.95,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 11,
+   "fiches": 9,
+   "creation": "2026-10-06",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    21,
+    12,
+    7,
+    6,
+    4,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16182,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:18:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "use.malfys.com",
+  "produit": "Vestido Évora",
+  "fiche": "https://use.malfys.com/products/vestido-evora",
+  "prix": 469,
+  "devise": "BRL",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 13,
+   "fiches": 43,
+   "creation": "2026-10-20",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    6,
+    11,
+    14
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16181,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:18:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "afiladoschile.myshopify.com",
+  "produit": "Pack Dúo Parrillero",
+  "fiche": "https://afiladoschile.myshopify.com/products/pack-duo-parrillero",
+  "prix": 34990,
+  "devise": "CLP",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 5,
+   "creation": "2026-10-03",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    10,
+    10,
+    10,
+    10,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16180,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:18:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "shopthryve.store",
+  "produit": "Thryve Shaker Bottle",
+  "fiche": "https://shopthryve.store/products/bible",
+  "prix": 49.95,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 20,
+   "fiches": 9,
+   "creation": "2026-09-11",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    35,
+    15,
+    13,
+    63,
+    15,
+    16,
+    24
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16179,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:18:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "theblowoutauthority.com",
+  "produit": "HandleME Detachable Brush Handle",
+  "fiche": "https://theblowoutauthority.com/products/handleme-brush-handle",
+  "prix": 4.79,
+  "devise": "GBP",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 12,
+   "fiches": 14,
+   "creation": "2026-10-04",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    15,
+    15,
+    11,
+    12,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16178,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:18:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "brunovalls.com",
+  "produit": "Marcelo™ - Chaqueta Técnica Cortavientos con Capucha",
+  "fiche": "https://brunovalls.com/products/marcelo-chaqueta-tecnica-cortavientos-con-capucha",
+  "prix": 36.95,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 72,
+   "creation": "2026-10-04",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    15,
+    14,
+    13,
+    14,
+    16,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16177,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:18:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "pandacomprascr.myshopify.com",
+  "produit": "Pistola de pintura inalámbrica",
+  "fiche": "https://pandacomprascr.myshopify.com/products/pistola-pintura-cr",
+  "prix": 28000,
+  "devise": "CRC",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 12,
+   "fiches": 20,
+   "creation": "2026-10-06",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    4,
+    8,
+    9,
+    4,
+    8,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16175,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:18:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "orthoveen.com",
+  "produit": "Orthoveen™ Charging Kit + Travel Bag",
+  "fiche": "https://orthoveen.com/products/orthoveen-charging-carrying-kit",
+  "prix": 19.95,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 16,
+   "fiches": 6,
+   "creation": "2026-10-06",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    31,
+    2,
+    18,
+    35
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16173,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:18:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "megustastore.com",
+  "produit": "Gafas TR90 de Aumento Vidrio de Lectura | Fotocromáticas sin Montura",
+  "fiche": "https://megustastore.com/products/gafas-tr90-de-aumento-vidrio",
+  "prix": 82000,
+  "devise": "COP",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 13,
+   "creation": "2026-09-26",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    8,
+    9
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16172,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:18:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "trythermova.com",
+  "produit": "Thermova Genou - Système Triple Action",
+  "fiche": "https://trythermova.com/products/thermova-genou-systeme-triple-action",
+  "prix": 109.9,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 8,
+   "creation": "2026-10-23",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    16,
+    3,
+    5
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16171,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:18:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "getbelllyblink.myshopify.com",
+  "produit": "Gold Butterfly Clip on Belly-Piercing",
+  "fiche": "https://getbelllyblink.myshopify.com/products/gold-heart-clip-on-belly-piercing-copy",
+  "prix": 289,
+  "devise": "BDT",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 11,
+   "fiches": 18,
+   "creation": "2026-10-02",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    10,
+    10,
+    11,
+    6,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16170,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:18:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "masyarabia.com",
+  "produit": "Instant Syria Slimfit – Tudung Lycra Ironless Masyarabia",
+  "fiche": "https://masyarabia.com/products/instant-syria-slimfit-tudung-instant-syria-masyarabia-khimar-labuh-premium-lycra-ironless-inner-attached-tieback-saiz-m-l-xl",
+  "prix": 35,
+  "devise": "MYR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 23,
+   "fiches": 15,
+   "creation": "2026-09-19",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    5,
+    3,
+    12,
+    13,
+    15,
+    21
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16169,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:18:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "pupobrinquedos.com.br",
+  "produit": "Livro Sensorial Montessori",
+  "fiche": "https://pupobrinquedos.com.br/products/livro-sensorial-montessori",
+  "prix": 159.9,
+  "devise": "BRL",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 12,
+   "fiches": 14,
+   "creation": "2026-09-14",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16167,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:18:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "easypiemaking.com",
+  "produit": "The Complete Pie Making Guidebook",
+  "fiche": "https://easypiemaking.com/products/the-complete-pie-making-guidebook",
+  "prix": 0,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 25,
+   "fiches": 17,
+   "creation": "2026-09-18",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    12,
+    13,
+    12,
+    16,
+    16
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16166,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:18:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "vorinta.com",
+  "produit": "Vorinta Dust Mite Trap Sheets",
+  "fiche": "https://vorinta.com/products/dust-mite-trap-sheets",
+  "prix": 18.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 20,
+   "fiches": 2,
+   "creation": "2026-10-17",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    8,
+    5
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16165,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:18:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "serenityturkiye.com",
+  "produit": "Serenity Diyapozon Seti",
+  "fiche": "https://serenityturkiye.com/products/serenity-frekans-seti",
+  "prix": 2790,
+  "devise": "TRY",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 15,
+   "fiches": 3,
+   "creation": "2026-09-25",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    4,
+    24,
+    32,
+    6,
+    15,
+    15
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16163,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:18:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "cefasonline.com",
+  "produit": "Termo lonchera termico",
+  "fiche": "https://cefasonline.com/products/termo-lonchera-termico",
+  "prix": 85990,
+  "devise": "COP",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 11,
+   "fiches": 2,
+   "creation": "2026-10-04",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    3,
+    8
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16162,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:18:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kemptcare.com",
+  "produit": "Kempt Skin Corrector™",
+  "fiche": "https://kemptcare.com/products/corrector",
+  "prix": 39,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 13,
+   "fiches": 2,
+   "creation": "2026-08-29",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    33,
+    71,
+    58,
+    58,
+    9
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16161,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:18:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "shapooy.com",
+  "produit": "3-w-1 akumulatorowa podkaszarka do trawy z akumulatorem 21 V i 2 akumulatorami, lekka podkaszarka do małych i średnich ogrodów, prezent na Dzień Ojca/urodziny dla taty/ogrodnika",
+  "fiche": "https://shapooy.com/products/3-w-1-akumulatorowa-podkaszarka-do-trawy-z-akumulatorem-21-v-i-2-akumulatorami-lekka-podkaszarka-do-malych-i-srednich-ogrodow-prezent-na-dzien-ojca-urodziny-dla-taty-ogrodnika",
+  "prix": 65,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 29,
+   "fiches": 19,
+   "creation": "2026-10-22",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    12,
+    18
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16159,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:18:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "quietdry.com",
+  "produit": "Quietdry™ Day Kit",
+  "fiche": "https://quietdry.com/products/quietdry-day-kit",
+  "prix": 89,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 22,
+   "fiches": 12,
+   "creation": "2026-09-26",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    3,
+    3,
+    13,
+    10,
+    17,
+    18,
+    18
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16156,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:18:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "helenamare.pl",
+  "produit": "Varel | Męskie spodnie z weluru z elastycznym pasem",
+  "fiche": "https://helenamare.pl/products/varel-meskie-spodnie",
+  "prix": 199.9,
+  "devise": "PLN",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 12,
+   "fiches": 518,
+   "creation": "2026-09-10",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    10,
+    12,
+    13,
+    7,
+    11,
+    6,
+    5,
+    3
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16155,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:18:21+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
