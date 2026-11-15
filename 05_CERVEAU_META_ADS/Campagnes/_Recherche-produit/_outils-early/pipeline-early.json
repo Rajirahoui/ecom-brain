@@ -29433,10 +29433,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": -19658
  },
  {
   "domaine": "ekostok.com",
@@ -83596,7 +83597,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -23000,
+  "rang": -19685,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:07:21+01:00",
   "par": "session principale (TT sans agent)"
@@ -83679,7 +83680,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -23000,
+  "rang": -19677,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:07:21+01:00",
   "par": "session principale (TT sans agent)"
@@ -83761,7 +83762,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -22000,
+  "rang": -19672,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:07:21+01:00",
   "par": "session principale (TT sans agent)"
@@ -86227,7 +86228,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -24000,
+  "rang": -19691,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:37:53+01:00",
   "par": "session principale (TT sans agent)"
@@ -86420,7 +86421,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -22000,
+  "rang": -19670,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:37:53+01:00",
   "par": "session principale (TT sans agent)"
@@ -88061,7 +88062,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -24000,
+  "rang": -19690,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:49:08+01:00",
   "par": "session principale (TT sans agent)"
@@ -88143,7 +88144,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -22000,
+  "rang": -19660,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:49:08+01:00",
   "par": "session principale (TT sans agent)"
@@ -88270,7 +88271,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -22000,
+  "rang": -19669,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:49:08+01:00",
   "par": "session principale (TT sans agent)"
@@ -92348,7 +92349,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -24000,
+  "rang": -19689,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:41:31+01:00",
   "par": "session principale (TT sans agent)"
@@ -92403,7 +92404,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -23000,
+  "rang": -19678,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:41:31+01:00",
   "par": "session principale (TT sans agent)"
@@ -120696,7 +120697,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -24000,
+  "rang": -19693,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:57:52+01:00",
   "par": "session principale (TT sans agent)"
@@ -120722,7 +120723,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1418,
+  "rang": -19687,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:57:52+01:00",
   "par": "session principale (TT sans agent)"
@@ -120887,7 +120888,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -24000,
+  "rang": -19695,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:57:52+01:00",
   "par": "session principale (TT sans agent)"
@@ -120970,7 +120971,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1426,
+  "rang": -19657,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:57:52+01:00",
   "par": "session principale (TT sans agent)"
@@ -124267,7 +124268,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -22000,
+  "rang": -19662,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:15:09+01:00",
   "par": "session principale (TT sans agent)"
@@ -135443,7 +135444,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -24000,
+  "rang": -19696,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T00:30:35+01:00",
   "par": "session principale (TT sans agent)"
@@ -135586,7 +135587,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -24000,
+  "rang": -19688,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T00:30:35+01:00",
   "par": "session principale (TT sans agent)"
@@ -135734,7 +135735,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -23000,
+  "rang": -19699,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T00:35:34+01:00",
   "par": "session principale (TT sans agent)"
@@ -136154,7 +136155,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -23000,
+  "rang": -19692,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T00:35:34+01:00",
   "par": "session principale (TT sans agent)"
@@ -136216,7 +136217,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -23000,
+  "rang": -19682,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T00:35:34+01:00",
   "par": "session principale (TT sans agent)"
@@ -136305,7 +136306,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -23000,
+  "rang": -19681,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T00:35:34+01:00",
   "par": "session principale (TT sans agent)"
@@ -136395,7 +136396,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -23000,
+  "rang": -19679,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T00:35:34+01:00",
   "par": "session principale (TT sans agent)"
@@ -136545,7 +136546,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -23000,
+  "rang": -19676,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T00:35:34+01:00",
   "par": "session principale (TT sans agent)"
@@ -136576,7 +136577,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -22000,
+  "rang": -19683,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T00:43:41+01:00",
   "par": "session principale (TT sans agent)"
@@ -136633,7 +136634,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -22000,
+  "rang": -19671,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T00:43:41+01:00",
   "par": "session principale (TT sans agent)"
@@ -136965,7 +136966,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -22000,
+  "rang": -19667,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T00:43:41+01:00",
   "par": "session principale (TT sans agent)"
@@ -137027,7 +137028,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -22000,
+  "rang": -19666,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T00:43:41+01:00",
   "par": "session principale (TT sans agent)"
@@ -137080,7 +137081,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -22000,
+  "rang": -19663,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T00:43:41+01:00",
   "par": "session principale (TT sans agent)"
@@ -137290,7 +137291,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -22000,
+  "rang": -19661,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T00:43:41+01:00",
   "par": "session principale (TT sans agent)"
@@ -137463,7 +137464,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -21000,
+  "rang": -19656,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T00:48:54+01:00",
   "par": "session principale (TT sans agent)"
@@ -137544,7 +137545,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -21000,
+  "rang": -19654,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T00:48:54+01:00",
   "par": "session principale (TT sans agent)"
@@ -137634,7 +137635,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -21000,
+  "rang": -19653,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T00:48:54+01:00",
   "par": "session principale (TT sans agent)"
@@ -137754,7 +137755,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -21000,
+  "rang": -19659,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T00:48:54+01:00",
   "par": "session principale (TT sans agent)"
@@ -137783,7 +137784,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -21000,
+  "rang": -19697,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T00:48:54+01:00",
   "par": "session principale (TT sans agent)"
@@ -140464,7 +140465,7 @@
   },
   "note_meta": "✅ Early (boutique, Tchéquie) : 837 actives / 804 inactives (recherche exacte), 1re pub 24/09, 50 > 1 mois, 0 > 3 mois ; ⚠️ 2 produits : savon au kaki fermenté (même produit que kiyorabody) et stick RootBlend anti-cheveux blancs 749 CZK",
   "ae": "https://fr.aliexpress.com/item/1005010487321578.html",
-  "ae_comparaison": "savon kaki = même type que kiyorabody ; stick cheveux blancs à sourcer",
+  "ae_comparaison": "savon kaki = même type que kiyorabody (https://fr.aliexpress.com/item/1005010487321578.html) ; stick cheveux blancs RootBlend = même format (stick noir carré à peigne) que https://fr.aliexpress.com/item/1005010089247092.html",
   "valide_le": "2026-11-15"
  },
  {
@@ -156510,6 +156511,334 @@
   "rang": -19756,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T07:49:06+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "easebyprima.com",
+  "produit": "Prima LipStick",
+  "fiche": "https://easebyprima.com/products/lipstick",
+  "prix": 39.99,
+  "devise": "USD",
+  "niche": "Beauty & Care",
+  "passe": "C15 Beauté p suivante",
+  "tt": {
+   "ads": 105,
+   "fiches": 4,
+   "creation": "2026-09-01",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    50,
+    144,
+    221,
+    35,
+    7,
+    59,
+    15,
+    45,
+    90
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -19700,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T08:25:02+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "zenviapt.com",
+  "produit": "Perfume de Feromona Garolino (Edição limitada)",
+  "fiche": "https://zenviapt.com/products/perfume-de-feromona-magnetico-edicao-limitada-copia",
+  "prix": 29.99,
+  "devise": "EUR",
+  "niche": "Beauty & Care",
+  "passe": "C15 Beauté p suivante",
+  "tt": {
+   "ads": 103,
+   "fiches": 3,
+   "creation": "2026-10-29",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    44,
+    86
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -19698,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T08:25:02+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tryzelka.com",
+  "produit": "Zelka Sugar Shield",
+  "fiche": "https://tryzelka.com/products/sugarshield",
+  "prix": 44.99,
+  "devise": "USD",
+  "niche": "Beauty & Care",
+  "passe": "C15 Beauté p suivante",
+  "tt": {
+   "ads": 99,
+   "fiches": 5,
+   "creation": "2026-10-25",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    12,
+    28,
+    82
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -19686,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T08:25:02+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mercifulnice.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Beauty & Care",
+  "passe": "C15 Beauté p suivante",
+  "tt": {
+   "ads": 97,
+   "fiches": null,
+   "creation": "2026-10-13",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    18,
+    29,
+    78
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -19684,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T08:25:02+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "zennford.com",
+  "produit": "Sobera™ - Nasal Inhaler with Milk Thistle & Turmeric",
+  "fiche": "https://zennford.com/products/sobera-nasal-inhaler-milk-thistle-turmeric",
+  "prix": 50,
+  "devise": "GBP",
+  "niche": "Beauty & Care",
+  "passe": "C15 Beauté p suivante",
+  "tt": {
+   "ads": 94,
+   "fiches": 29,
+   "creation": "2026-10-16",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    33,
+    43,
+    87
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -19680,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T08:25:02+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "koriskin.se",
+  "produit": "Koriskin Färganpassande Foundation",
+  "fiche": "https://koriskin.se/products/koriskin-farganpassande-foundation",
+  "prix": 399,
+  "devise": "SEK",
+  "niche": "Beauty & Care",
+  "passe": "C15 Beauté p suivante",
+  "tt": {
+   "ads": 92,
+   "fiches": 3,
+   "creation": "2026-09-10",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    10,
+    14,
+    28,
+    47,
+    84,
+    91,
+    73,
+    20,
+    44
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -19675,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T08:25:02+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "seolla.pl",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "PLN",
+  "niche": "Beauty & Care",
+  "passe": "C15 Beauté p suivante",
+  "tt": {
+   "ads": 92,
+   "fiches": 6,
+   "creation": "2026-10-15",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    28,
+    59,
+    84
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -19674,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T08:25:02+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mensgoalpha.com",
+  "produit": "Alpha Natural 10-in-1 T-Booster",
+  "fiche": "https://mensgoalpha.com/products/alpha-natural-testosterone-booster",
+  "prix": 59,
+  "devise": "USD",
+  "niche": "Beauty & Care",
+  "passe": "C15 Beauté p suivante",
+  "tt": {
+   "ads": 92,
+   "fiches": 5,
+   "creation": "2026-10-24",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    13,
+    42
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -19673,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T08:25:02+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "jwayalor.com",
+  "produit": "Butterweiche Wide-Leg-Hose – Bequem wie Yoga, schick fürs Büro",
+  "fiche": "https://jwayalor.com/products/weite-yogahose-butterweich-ohne-frontnaht",
+  "prix": 59.95,
+  "devise": "EUR",
+  "niche": "Beauty & Care",
+  "passe": "C15 Beauté p suivante",
+  "tt": {
+   "ads": 88,
+   "fiches": 8,
+   "creation": "2026-10-11",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    58,
+    35,
+    17,
+    12,
+    68
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -19668,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T08:25:02+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "maysaunderwear.nl",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Beauty & Care",
+  "passe": "C15 Beauté p suivante",
+  "tt": {
+   "ads": 86,
+   "fiches": 60,
+   "creation": "2026-10-12",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    10,
+    10,
+    72,
+    66,
+    77
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -19665,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T08:25:02+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "auveya.fr",
+  "produit": "Auveya® BodySculpt 3 en 1 – L'Original",
+  "fiche": "https://auveya.fr/products/auveya%C2%AE-bodysculpt",
+  "prix": 99.95,
+  "devise": "EUR",
+  "niche": "Beauty & Care",
+  "passe": "C15 Beauté p suivante",
+  "tt": {
+   "ads": 86,
+   "fiches": 12,
+   "creation": "2026-10-20",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    7,
+    23,
+    50
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -19664,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T08:25:02+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lifestylesisters.com",
+  "produit": "Virelle™",
+  "fiche": "https://lifestylesisters.com/products/virelle%E2%84%A2",
+  "prix": 24.95,
+  "devise": "GBP",
+  "niche": "Beauty & Care",
+  "passe": "C15 Beauté p suivante",
+  "tt": {
+   "ads": 83,
+   "fiches": 51,
+   "creation": "2026-10-12",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    26,
+    32,
+    29,
+    36,
+    73
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -19655,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T08:25:02+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
