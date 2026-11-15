@@ -5,7 +5,7 @@
 // usage : node _Scripts/chatgpt_devinette.mjs <fichier.txt>...
 import { readFileSync, writeFileSync, existsSync, readdirSync, statSync } from 'fs';
 import { join } from 'path';
-const PORT = 9280;
+const PORT = Number(process.env.DEVINETTE_PORT || 9280);
 const pause = ms => new Promise(r => setTimeout(r, ms));
 const SAISIE = 'textarea[name="prompt"], #prompt-textarea, [contenteditable="true"]';
 const REPONSES = '[data-message-role="assistant"], [data-message-author-role="assistant"]';
