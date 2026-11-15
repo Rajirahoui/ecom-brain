@@ -123,11 +123,32 @@ def lancer(nom):
 
 
 def images_morceau(nom):
-    """Images retouchées du morceau, ramenées à 720 x 1280, sans les images ajoutées pour atteindre 2 s."""
+    """Images retouchées du morceau, ramenées à 720 x 1280 et recalées sur les coupes de la source (15/11 nuit : le modèle
+    décale les coupes internes de 1 à 4 images et rend parfois 1 image de moins). Chaque tronçon entre deux coupes est
+    rééchantillonné (image la plus proche) sur la longueur exacte du tronçon d'origine. Les images ajoutées pour atteindre
+    2 s (dernière image figée) sont retirées."""
+    import numpy as np
     a, b, *_ = MORCEAUX[nom]
     with av.open(str(E / f'edit-{nom}.mp4')) as c:
         ims = [f.to_image().convert('RGB').resize((b003.W, b003.H), Image.LANCZOS) for f in c.decode(video=0)]
-    return a, ims[:b - a + 1]
+    n_src = b - a + 1
+    allonge = n_src < int(MIN_S * b003.FPS + 0.999)
+    n_e = n_src if allonge else len(ims)
+    pt = [np.asarray(im.resize((90, 160)), dtype=np.float32) for im in ims[:n_e]]
+    trouvees = [i for i in range(1, n_e) if float(np.abs(pt[i] - pt[i - 1]).mean()) > 28]
+    attendues = [p[1] - a for p in b003.PLANS if a < p[1] <= b]
+    bornes_e = [0]
+    for c_ in attendues:
+        proches = [t for t in trouvees if abs(t - c_ * n_e / n_src) <= 6]
+        bornes_e.append(min(proches, key=lambda t: abs(t - c_ * n_e / n_src)) if proches else round(c_ * n_e / n_src))
+    bornes_e.append(n_e)
+    bornes_s = [0] + attendues + [n_src]
+    out = []
+    for k in range(len(bornes_s) - 1):
+        s0, s1, e0, e1 = bornes_s[k], bornes_s[k + 1], bornes_e[k], bornes_e[k + 1]
+        for i in range(s1 - s0):
+            out.append(ims[min(e1 - 1, e0 + (round(i * (e1 - e0 - 1) / (s1 - s0 - 1)) if s1 - s0 > 1 else 0))])
+    return a, out
 
 
 def devis():
