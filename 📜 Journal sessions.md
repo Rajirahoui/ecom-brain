@@ -24,9 +24,11 @@ updated: 2026-11-15
   - Honnêteté des copies :
     - Le rotin et le cannage sont présentés « façon osier », jamais comme de l'osier.
     - Les 3 copies « design italien » disent « esprit design italien » et précisent dans le texte qu'elles s'en inspirent, sans venir d'Italie. Cela revient sur le choix du 14/11, où aucun titre ne portait « design italien ».
-  - **Maillage** : chaque fiche lie sa collection et le produit qui la suit dans cette collection, dans l'ordre d'affichage, en boucle (le dernier lie le premier).
-    - Une fiche seule dans sa collection n'a qu'un lien. C'est le cas de 20 produits, dont 16 descriptions ont été allongées d'une phrase factuelle pour rester à 220 mots ou plus.
-    - Un brouillon pointe le 1er produit de sa collection, et aucun produit en ligne ne le lie.
+  - **Maillage** : chaque fiche lie sa collection et le produit qui la suit dans cette collection, dans l'ordre d'affichage.
+    - **Correction de Raji** : le dernier de la collection ne lie que la collection, sans revenir au premier.
+    - Comme le tri par ventes change l'ordre, toute fiche doit garder 220 mots sans la phrase du produit suivant. 59 descriptions ont reçu une phrase factuelle, et 2 phrases non vérifiées sur le repose-pieds ont été corrigées.
+    - Vérifié : 57 collections, leur dernier produit n'a qu'un lien, 0 écart.
+    - Un brouillon n'a pas de produit suivant, et aucun produit en ligne ne le lie.
     - Devant une chaise, l'article s'accorde : « la chaise de bar… ».
 - **Outils** : `tb_descriptions_seo.py` (nouvelle commande `--maillage --push`, qui réaligne tout), `tb_produits.py` (`collections_de`), `tb_copies.py`. 109 tests verts.
 - **Contrôles** :
