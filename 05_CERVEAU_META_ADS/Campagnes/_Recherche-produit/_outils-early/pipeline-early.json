@@ -35615,10 +35615,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": -16462
  },
  {
   "domaine": "safespans.co",
@@ -98723,7 +98724,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 756,
+  "rang": -16482,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T18:52:58+01:00",
   "par": "session principale (TT sans agent)"
@@ -98754,7 +98755,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 757,
+  "rang": -16475,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T18:52:58+01:00",
   "par": "session principale (TT sans agent)"
@@ -99952,7 +99953,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 799,
+  "rang": -16470,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:05:23+01:00",
   "par": "session principale (TT sans agent)"
@@ -99984,7 +99985,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 800,
+  "rang": -16461,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:05:23+01:00",
   "par": "session principale (TT sans agent)"
@@ -100769,7 +100770,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 827,
+  "rang": -16483,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:08:49+01:00",
   "par": "session principale (TT sans agent)"
@@ -100797,7 +100798,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 828,
+  "rang": -16473,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:08:49+01:00",
   "par": "session principale (TT sans agent)"
@@ -103012,7 +103013,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 904,
+  "rang": -16487,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:25:42+01:00",
   "par": "session principale (TT sans agent)"
@@ -103041,7 +103042,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 905,
+  "rang": -16480,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:25:42+01:00",
   "par": "session principale (TT sans agent)"
@@ -103075,7 +103076,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 906,
+  "rang": -16469,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:25:42+01:00",
   "par": "session principale (TT sans agent)"
@@ -103133,7 +103134,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 908,
+  "rang": -16456,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:25:42+01:00",
   "par": "session principale (TT sans agent)"
@@ -170321,6 +170322,938 @@
   "rang": -16553,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T10:58:20+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "glowater.com.au",
+  "produit": "Glowater Refill Subscription",
+  "fiche": "https://glowater.com.au/products/glowater-refill-subscription",
+  "prix": 34,
+  "devise": "AUD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 18,
+   "fiches": 4,
+   "creation": "2026-10-09",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    10,
+    7,
+    6
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16500,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:03:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "vivessa.es",
+  "produit": "Secador 5 en 1",
+  "fiche": "https://vivessa.es/products/secador-moldeador-5-en-1",
+  "prix": 39.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 22,
+   "fiches": 4,
+   "creation": "2026-10-15",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    1,
+    14,
+    13,
+    18
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16499,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:03:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "rainvell.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 11,
+   "fiches": null,
+   "creation": "2026-10-13",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    24,
+    28,
+    2,
+    9,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16498,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:03:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "dexleyofficial.com",
+  "produit": "Caervelle Crossbody Bag",
+  "fiche": "https://dexleyofficial.com/products/dexley-caervelle-crossbody-bag",
+  "prix": 26,
+  "devise": "GBP",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 11,
+   "fiches": 517,
+   "creation": "2026-08-28",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    4,
+    3,
+    5,
+    11,
+    14,
+    13,
+    12,
+    10,
+    10,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16497,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:03:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "engaveraart.com",
+  "produit": "Yeni Kişiye Özel (Kopya) (Kopya) (Kopya)",
+  "fiche": "https://engaveraart.com/products/yeni-kisiye-ozel-kopya-kopya-kopya",
+  "prix": 1000,
+  "devise": "TRY",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 228,
+   "creation": "2026-09-04",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16496,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:03:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "erecta.ro",
+  "produit": "ERECTA Capsula - Varianta de Test pentru Prima Incercare",
+  "fiche": "https://erecta.ro/products/erecta-capsule-pentru-erec%C8%9Bie-rapida-%C8%99i-sus%C8%9Binerea-performan%C8%9Bei-masculine",
+  "prix": 34,
+  "devise": "RON",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 1,
+   "creation": "2026-09-21",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    4,
+    4,
+    2,
+    7
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16495,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:03:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "muslinevi.com",
+  "produit": "Seher – Kadın Umre Takımı (Bej)",
+  "fiche": "https://muslinevi.com/products/seher",
+  "prix": 1899,
+  "devise": "TRY",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 13,
+   "fiches": 94,
+   "creation": "2026-10-02",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    1,
+    7,
+    12,
+    11,
+    10,
+    9,
+    14
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16492,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:03:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "clickhonduras.shop",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 21,
+   "fiches": null,
+   "creation": "2026-09-10",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    26,
+    28,
+    22,
+    20
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16491,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:03:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "trytruvale.com",
+  "produit": "Mystery Gift To Try",
+  "fiche": "https://trytruvale.com/products/mystery-gift",
+  "prix": 7,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 17,
+   "fiches": 3,
+   "creation": "2026-08-27",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    11,
+    8,
+    12,
+    3,
+    4,
+    2,
+    0,
+    0,
+    0,
+    6,
+    18
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16490,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:03:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "morningunion.com",
+  "produit": "Morning Union — Fascial Release Support",
+  "fiche": "https://morningunion.com/products/morning-union-fascial-release-support",
+  "prix": 30,
+  "devise": "AUD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 25,
+   "fiches": 4,
+   "creation": "2026-09-13",
+   "w1": "2026-09-21",
+   "visites": 2242,
+   "courbe": [
+    21,
+    15,
+    27,
+    26,
+    73,
+    90,
+    59,
+    50
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16489,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:03:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "claymadestudio.com",
+  "produit": "The Complete Air-Dry Clay Bundle",
+  "fiche": "https://claymadestudio.com/products/the-complete-air-dry-clay-bundle",
+  "prix": 31.7,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 4,
+   "creation": "2026-08-19",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    5,
+    7,
+    18,
+    16,
+    10,
+    5,
+    1,
+    4,
+    6
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16488,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:03:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "elavelle.se",
+  "produit": "Magiska Vattenboken: måla med vatten, om och om igen",
+  "fiche": "https://elavelle.se/products/vattenboken",
+  "prix": 299,
+  "devise": "SEK",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 13,
+   "fiches": 2,
+   "creation": "2026-10-22",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    4,
+    10,
+    13
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16486,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:03:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "pepitzon.com",
+  "produit": "À MON AMOUR – COLLIER RUBAN POUR ELLE & COFFRET EN NOYER GRAVÉ",
+  "fiche": "https://pepitzon.com/products/a-mon-amour-collier-ruban-pour-elle-coffret-en-noyer-grave",
+  "prix": 59.9,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 25,
+   "fiches": 7,
+   "creation": "2026-08-25",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    6,
+    18,
+    6,
+    16
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16485,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:03:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mundoretropr.com",
+  "produit": "New U36 Stick",
+  "fiche": "https://mundoretropr.com/products/nue-u36-stick",
+  "prix": 84.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 11,
+   "fiches": 16,
+   "creation": "2026-08-23",
+   "w1": "2026-08-24",
+   "visites": 0,
+   "courbe": [
+    3,
+    2,
+    1,
+    2,
+    2,
+    4,
+    4,
+    5,
+    6,
+    8,
+    8,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16484,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:03:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ornedas.com",
+  "produit": "ORNEDAS™ Işıklı Çizim Tahtası",
+  "fiche": "https://ornedas.com/products/yeni-nesil-kulluk",
+  "prix": 849,
+  "devise": "TRY",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 1,
+   "creation": "2026-09-11",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    4,
+    2,
+    3,
+    1,
+    2,
+    1,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16481,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:03:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "spirits-selectt.com",
+  "produit": "SpiritsSelect Sets",
+  "fiche": "https://spirits-selectt.com/products/spirits-select-signature-glassware-gift-set",
+  "prix": 119,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 12,
+   "fiches": 13,
+   "creation": "2026-10-17",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    8,
+    9,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16479,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:03:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "yxhup0-x8.myshopify.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "ARS",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 21,
+   "fiches": 1,
+   "creation": "2026-09-26",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    6,
+    18,
+    40,
+    14,
+    6,
+    15,
+    22,
+    20
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16478,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:03:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "posfaspec.com.br",
+  "produit": "Pós-Graduação Lato Sensu de Formação Completa em Libras",
+  "fiche": "https://posfaspec.com.br/products/pos-graduacao-lato-sensu-de-formacao-completa-em-libras",
+  "prix": 0,
+  "devise": "BRL",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 29,
+   "fiches": 10,
+   "creation": "2026-10-14",
+   "w1": "2026-10-12",
+   "visites": 386,
+   "courbe": [
+    8,
+    12,
+    25,
+    28,
+    29
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16477,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:03:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "avoru.co",
+  "produit": "BlueMist Odor Spray",
+  "fiche": "https://avoru.co/products/bluemist-odor-spray",
+  "prix": 49.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 12,
+   "fiches": 10,
+   "creation": "2026-09-23",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    33,
+    22,
+    20,
+    52,
+    38
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16476,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:03:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "belvorena.com",
+  "produit": "FEG Plus™ Hair Growth Spray | Tratamiento Anticaída y Estimulador Folicular Avanzado (50ml)",
+  "fiche": "https://belvorena.com/products/feg-plus",
+  "prix": 49.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 12,
+   "fiches": 0,
+   "creation": "2026-10-24",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    3,
+    0,
+    9,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16474,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:03:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "gelatia.store",
+  "produit": "Gelatia™ Mini macchina per gelato",
+  "fiche": "https://gelatia.store/products/gelato",
+  "prix": 55.95,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 15,
+   "fiches": 4,
+   "creation": "2026-10-06",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    3,
+    11,
+    11,
+    8
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16472,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:03:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "hemvika.com",
+  "produit": "Ägglätt™ – Äggkokare för mikrovågsugn",
+  "fiche": "https://hemvika.com/products/aggkokare-for-mikrovagsugn",
+  "prix": 279,
+  "devise": "SEK",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 13,
+   "fiches": 11,
+   "creation": "2026-10-18",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    14,
+    15,
+    13,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16471,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:03:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "bagavel-oficial.com",
+  "produit": "Anillo Vínculo — Siempre Juntas",
+  "fiche": "https://bagavel-oficial.com/products/anillo-vinculo-siempre-juntas",
+  "prix": 29.95,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 2,
+   "creation": "2026-09-09",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    6,
+    3,
+    0,
+    0,
+    0,
+    0,
+    1,
+    4,
+    7
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16468,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:03:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kuback.com.tr",
+  "produit": "BayTuluk BT-600 Taba Süet Yüksek Taban Günlük Erkek Ayakkabı",
+  "fiche": "https://kuback.com.tr/products/baytuluk-bt-600-taba-suet-yuksek-taban-gunluk-erkek-ayakkabi",
+  "prix": 2100,
+  "devise": "TRY",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 16,
+   "fiches": 298,
+   "creation": "2026-08-19",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    8,
+    14,
+    15,
+    10,
+    13,
+    14
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16467,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:03:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "norem.com.tr",
+  "produit": "Scuba Krep Korsajlı Palazzo Pantolon",
+  "fiche": "https://norem.com.tr/products/scuba-krep-korsajli-palazzo-pantolon",
+  "prix": 749.9,
+  "devise": "TRY",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 11,
+   "fiches": 19,
+   "creation": "2026-09-22",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    8,
+    13,
+    17,
+    21,
+    16,
+    18,
+    9
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16466,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:03:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "pepskn.com",
+  "produit": "The Most Powerful Hair Regrowth Oil GHK-Cu + AHK-Cu Copper Peptides",
+  "fiche": "https://pepskn.com/products/ghk-cu-hair-growth-oil",
+  "prix": 329,
+  "devise": "AED",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 13,
+   "fiches": 8,
+   "creation": "2026-08-24",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    11,
+    12,
+    8,
+    15,
+    9,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16465,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:03:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mardenlondon.com",
+  "produit": "Marden Anthony™ | The Leather Walking Shoes",
+  "fiche": "https://mardenlondon.com/products/anthony-the-leather-walking-shoes",
+  "prix": 32.95,
+  "devise": "GBP",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 11,
+   "fiches": 794,
+   "creation": "2026-08-27",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    9,
+    1,
+    1,
+    1,
+    1,
+    7,
+    12,
+    14,
+    26,
+    1
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16464,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:03:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "rollschliff.de",
+  "produit": "Rollschliff Diamant-Rollschleifer",
+  "fiche": "https://rollschliff.de/products/diamant-rollschleifer",
+  "prix": 49.95,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 11,
+   "fiches": 2,
+   "creation": "2026-09-27",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    4,
+    8,
+    6,
+    6,
+    9,
+    10,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16463,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:03:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "luzmirachile.com",
+  "produit": "LUZMIRA Ritual Refrescante",
+  "fiche": "https://luzmirachile.com/products/luzmira-ritual-refrescante",
+  "prix": 79990,
+  "devise": "CLP",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 14,
+   "fiches": 3,
+   "creation": "2026-10-18",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    10,
+    13
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16460,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:03:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tupot3ncial.com",
+  "produit": "Early Bird - Tu Pot3ncial 2.0",
+  "fiche": "https://tupot3ncial.com/products/early-bird-tu-pot3ncial-2-0",
+  "prix": 699,
+  "devise": "MXN",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 17,
+   "fiches": 3,
+   "creation": "2026-09-28",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    12,
+    25,
+    25,
+    25,
+    24
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16457,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:03:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "choselly.com",
+  "produit": "Black Horse MagSafe Tough Phone Case",
+  "fiche": "https://choselly.com/products/copy-of-magsafe-tough-phone-case",
+  "prix": 29.95,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 27,
+   "fiches": 374,
+   "creation": "2026-09-10",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    24,
+    32,
+    0,
+    15,
+    28
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16454,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:03:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "baskiit.com",
+  "produit": "بدال رياضي ينطوي ديجيتال لتمرين اليدين والرجلين",
+  "fiche": "https://baskiit.com/products/pedal-yantwy",
+  "prix": 1299,
+  "devise": "EGP",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 20,
+   "creation": "2026-08-18",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    3,
+    5,
+    7,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -16453,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:03:22+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
