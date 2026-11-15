@@ -29068,10 +29068,23 @@
    "courbe": []
   },
   "priorite": "coachs",
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
   "par": "coach-trendtrack",
-  "rang": -29560
+  "rang": -29560,
+  "meta": {
+   "actives": 58,
+   "lues": 58,
+   "plus_ancienne": "2026-10-19",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T05:20+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=crimology.cz"
+  },
+  "revoir_le": "2026-11-30",
+  "note_meta": "trop jeune"
  },
  {
   "domaine": "culichop.com",
@@ -88973,9 +88986,22 @@
   },
   "priorite": "coachs",
   "rang": -29556,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T17:08:37+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 55,
+   "lues": 55,
+   "plus_ancienne": "2026-10-07",
+   "plus_1_mois": 10,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T05:27+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=scuffrestorept.com"
+  },
+  "revoir_le": "2026-11-29",
+  "note_meta": "55 actives (< 60) ; rénovateur rayures auto (PT)"
  },
  {
   "domaine": "placidstill.com",
@@ -92740,9 +92766,21 @@
   },
   "priorite": "coachs",
   "rang": -29000,
-  "statut": "a-valider",
+  "statut": "a-trancher-raji",
   "ajoute_le": "2026-11-14T17:46:15+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 193,
+   "lues": 110,
+   "plus_ancienne": "2026-10-02",
+   "plus_1_mois": 40,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T05:27+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=suplenatur.com"
+  },
+  "note_meta": "critères Early OK (193, 1re 02/10, 40 > 1 mois) MAIS complément NAC + NAD → Raji"
  },
  {
   "domaine": "restyuruguay.com",
@@ -92772,9 +92810,21 @@
   },
   "priorite": "coachs",
   "rang": -29000,
-  "statut": "a-valider",
+  "statut": "a-trancher-raji",
   "ajoute_le": "2026-11-14T17:46:15+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 165,
+   "lues": 90,
+   "plus_ancienne": "2026-10-01",
+   "plus_1_mois": 19,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T05:27+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=restyuruguay.com"
+  },
+  "note_meta": "critères Early OK (165, 1re 01/10, 19 > 1 mois) MAIS gouttes anti-stress → Raji"
  },
  {
   "domaine": "doreglowarg.com",
@@ -92804,9 +92854,21 @@
   },
   "priorite": "coachs",
   "rang": -29000,
-  "statut": "a-valider",
+  "statut": "a-trancher-raji",
   "ajoute_le": "2026-11-14T17:46:15+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 64,
+   "lues": 64,
+   "plus_ancienne": "2026-09-14",
+   "plus_1_mois": 43,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T05:27+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=doreglowarg.com"
+  },
+  "note_meta": "critères Early OK (64 avec argenlabb, 1re 14/09, 43 > 1 mois) MAIS gélules autobronzantes (complément) → Raji"
  },
  {
   "domaine": "aurenzacol.com",
@@ -93623,9 +93685,22 @@
   },
   "priorite": "coachs",
   "rang": -29000,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T17:52:40+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 323,
+   "lues": 109,
+   "plus_ancienne": "2026-10-31",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T05:27+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=govomilano.com"
+  },
+  "revoir_le": "2026-11-30",
+  "note_meta": "trop jeune : J30 = 0 ; baskets rehaussantes +10 cm (Italie), 323 actives"
  },
  {
   "domaine": "oopscrewitalia.myshopify.com",
@@ -121291,9 +121366,22 @@
   },
   "priorite": "coachs",
   "rang": -29567,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T21:57:52+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 108,
+   "lues": 106,
+   "plus_ancienne": "2026-11-07",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T05:20+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=voraonline.shop"
+  },
+  "revoir_le": "2026-12-07",
+  "note_meta": "trop jeune ; gouttes minceur (santé)"
  },
  {
   "domaine": "numaskin.cl",
@@ -121325,9 +121413,21 @@
   },
   "priorite": "coachs",
   "rang": -29566,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T21:57:52+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 78,
+   "lues": 78,
+   "plus_ancienne": "2026-05-12",
+   "plus_1_mois": 68,
+   "plus_3_mois": 2,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T05:20+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=numaskin.cl"
+  },
+  "note_meta": "pas Early : même marque sur numaskin.com.ar depuis le 12/05"
  },
  {
   "domaine": "n25atx-pi.myshopify.com",
@@ -121354,9 +121454,22 @@
   },
   "priorite": "coachs",
   "rang": -29564,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T21:57:52+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 61,
+   "lues": 60,
+   "plus_ancienne": "2026-10-09",
+   "plus_1_mois": 5,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T05:20+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=n25atx-pi.myshopify.com"
+  },
+  "revoir_le": "2026-11-29",
+  "note_meta": "boutique généraliste LatAm (« Laura Recomienda ») : pubs réparties sur 6+ produits (buse haute pression 13, organiseur WC 6, souffleur 6, mini-tronçonneuse 5…), aucun produit dominant ; 5 > 1 mois tout juste"
  },
  {
   "domaine": "selviauy.myshopify.com",
@@ -121383,9 +121496,21 @@
   },
   "priorite": "coachs",
   "rang": -29553,
-  "statut": "a-valider",
+  "statut": "a-trancher-raji",
   "ajoute_le": "2026-11-14T21:57:52+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 75,
+   "lues": 75,
+   "plus_ancienne": "2026-10-08",
+   "plus_1_mois": 5,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T05:27+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=selviauy.myshopify.com"
+  },
+  "note_meta": "critères Early OK (75, 1re 08/10, 5 > 1 mois) MAIS complément → Raji"
  },
  {
   "domaine": "henricfusterhair.com",
@@ -124297,9 +124422,22 @@
   },
   "priorite": "coachs",
   "rang": -29554,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T22:15:09+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 9,
+   "lues": 9,
+   "plus_ancienne": "2026-11-06",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T05:27+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=evemint.fr"
+  },
+  "revoir_le": "2026-12-06",
+  "note_meta": "9 pubs, trop jeune"
  },
  {
   "domaine": "nuviaquebec.com",
@@ -139394,9 +139532,22 @@
   },
   "priorite": "coachs",
   "rang": -29565,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-15T01:56:38+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 71,
+   "lues": 71,
+   "plus_ancienne": "2026-11-07",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T05:20+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=youthjoint.com"
+  },
+  "revoir_le": "2026-12-07",
+  "note_meta": "trop jeune ; articulations (santé)"
  },
  {
   "domaine": "botanicmolecules.com",
@@ -139419,9 +139570,22 @@
   },
   "priorite": "coachs",
   "rang": -29563,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-15T01:56:38+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 99,
+   "lues": 47,
+   "plus_ancienne": "2026-11-13",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T05:20+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=botanicmolecules.com"
+  },
+  "revoir_le": "2026-12-13",
+  "note_meta": "trop jeune"
  },
  {
   "domaine": "pretiso.com",
@@ -139451,13 +139615,26 @@
   },
   "priorite": "coachs",
   "rang": -29561,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-15T01:56:38+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 47,
+   "lues": 47,
+   "plus_ancienne": "2026-09-25",
+   "plus_1_mois": 8,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T05:20+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=pretiso.com"
+  },
+  "revoir_le": "2026-11-29",
+  "note_meta": "47 actives (< 60)"
  },
  {
   "domaine": "blissal.com.br",
-  "produit": "Toalha de Banho Esfoliante Antibacteriana - Blissal™",
+  "produit": "Blissal — serviette de bain exfoliante japonaise (nylon), 87 R$",
   "fiche": "https://blissal.com.br/products/toalha-esfoliante",
   "prix": 87,
   "devise": "BRL",
@@ -139485,9 +139662,24 @@
   },
   "priorite": "coachs",
   "rang": -29558,
-  "statut": "a-valider",
+  "statut": "valide",
   "ajoute_le": "2026-11-15T01:56:38+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 75,
+   "lues": 75,
+   "plus_ancienne": "2026-09-09",
+   "plus_1_mois": 42,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T05:20+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=blissal.com.br"
+  },
+  "note_meta": "✅ Early (boutique, Brésil) : 75 actives, 1re pub 09/09, 42 > 1 mois, 0 > 3 mois ; inactives non visibles (hors UE) ; serviette exfoliante japonaise antibactérienne 87 R$ (+ savon au riz)",
+  "ae": "https://fr.aliexpress.com/item/1005013292445785.html",
+  "ae_comparaison": "même serviette japonaise nylon noire/grise rayée",
+  "valide_le": "2026-11-15"
  },
  {
   "domaine": "lojamiralleve.shop",
@@ -139514,13 +139706,26 @@
   },
   "priorite": "coachs",
   "rang": -29557,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-15T01:56:38+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 15,
+   "lues": 15,
+   "plus_ancienne": "2026-10-21",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T05:27+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=lojamiralleve.shop"
+  },
+  "revoir_le": "2026-11-30",
+  "note_meta": "15 pubs"
  },
  {
   "domaine": "forbereddeg.com",
-  "produit": "Vannfilter",
+  "produit": "Forbered Deg — filtre à eau d’urgence 1 500 L (349,99 NOK) + jerrican pliable 10 L",
   "fiche": "https://forbereddeg.com/products/vannfilter",
   "prix": 349.99,
   "devise": "NOK",
@@ -139550,9 +139755,24 @@
   },
   "priorite": "coachs",
   "rang": -29555,
-  "statut": "a-valider",
+  "statut": "valide",
   "ajoute_le": "2026-11-15T01:56:38+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 70,
+   "lues": 70,
+   "plus_ancienne": "2026-08-22",
+   "plus_1_mois": 70,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T05:27+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=forbereddeg.com"
+  },
+  "note_meta": "✅ Early (boutique, Norvège) : 70 actives, 1re pub 22/08, 70 > 1 mois, 0 > 3 mois ; 0 inactive visible ; filtre à eau d’urgence 349,99 NOK (+ jerrican pliable 10 L) — ⚠️ aucune nouvelle pub depuis mi-octobre",
+  "ae": "https://fr.aliexpress.com/item/1005006039021246.html",
+  "ae_comparaison": "TYPE PROCHE : mini filtre en ligne (le filtre bleu de la boutique ressemble au Sawyer Mini → ⚠️ vérifier la marque)",
+  "valide_le": "2026-11-15"
  },
  {
   "domaine": "dessanofficial.com",
