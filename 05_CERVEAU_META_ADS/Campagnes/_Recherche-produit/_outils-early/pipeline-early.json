@@ -34974,10 +34974,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": -28490
  },
  {
   "domaine": "tryvelnaro.com",
@@ -86537,7 +86538,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 347,
+  "rang": -28491,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:37:53+01:00",
   "par": "session principale (TT sans agent)"
@@ -86565,7 +86566,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 348,
+  "rang": -28480,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:37:53+01:00",
   "par": "session principale (TT sans agent)"
@@ -86594,7 +86595,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 349,
+  "rang": -28470,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:37:53+01:00",
   "par": "session principale (TT sans agent)"
@@ -87223,7 +87224,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 370,
+  "rang": -28478,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:45:14+01:00",
   "par": "session principale (TT sans agent)"
@@ -87253,7 +87254,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 371,
+  "rang": -28457,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:45:14+01:00",
   "par": "session principale (TT sans agent)"
@@ -90472,7 +90473,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 496,
+  "rang": -28482,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:26:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -92253,7 +92254,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 559,
+  "rang": -28497,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:41:31+01:00",
   "par": "session principale (TT sans agent)"
@@ -92323,7 +92324,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 561,
+  "rang": -28453,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:41:31+01:00",
   "par": "session principale (TT sans agent)"
@@ -94439,7 +94440,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 635,
+  "rang": -28479,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:59:30+01:00",
   "par": "session principale (TT sans agent)"
@@ -96900,7 +96901,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 712,
+  "rang": -28474,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T18:46:31+01:00",
   "par": "session principale (TT sans agent)"
@@ -119479,7 +119480,7 @@
   "ae": "https://fr.aliexpress.com/item/1005010472477287.html",
   "ae_comparaison": "même boîte plateau sushi + mêmes chaussettes",
   "valide_le": "2026-11-15",
-  "france": "FR PREUVE mais déjà 4 vendeurs récents (« chaussettes sushi » : matstrumpor.com 28 pubs depuis 01/10, miamsocks 02/11, makisoks 11/11, pairelipopette 13/11)",
+  "france": "FR PREUVE récente : miamsocks (02/11), makisoks (11/11), pairelipopette (13/11) ; matstrumpor.com (28 pubs FR depuis 01/10) = MÊME GROUPE, pas un concurrent",
   "france_le": "2026-11-15"
  },
  {
@@ -119670,7 +119671,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1401,
+  "rang": -28461,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:42:12+01:00",
   "par": "session principale (TT sans agent)"
@@ -124053,7 +124054,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1527,
+  "rang": -28454,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:15:09+01:00",
   "par": "session principale (TT sans agent)"
@@ -137543,7 +137544,7 @@
   },
   "priorite": "coachs",
   "rang": -30094,
-  "statut": "en-validation",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-15T01:52:39+01:00",
   "par": "session principale (TT sans agent)",
   "meta": {
@@ -137554,10 +137555,22 @@
    "plus_3_mois": 0,
    "liens": "",
    "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T03:01+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=simplenu.co"
+  },
+  "note_meta": "trop jeune : J30 = 0 ; complément (santé)",
+  "meta_avant": {
+   "actives": 168,
+   "lues": 61,
+   "plus_ancienne": "2026-11-04",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
    "lu_le": "2026-11-15T02:32+01:00",
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=simplenu.co"
   },
-  "note_meta": "61/168 lues — contrôle J30 ; complément (graines de courge + palmier nain) = santé"
+  "revoir_le": "2026-12-04"
  },
  {
   "domaine": "swiatmuslinu.pl",
@@ -139668,11 +139681,952 @@
  },
  {
   "domaine": "matstrumpor.com",
-  "statut": "en-validation",
+  "statut": "valide",
   "priorite": "coachs",
   "rang": -31000,
-  "produit": "chaussettes « nourriture » (sushi…), Suède",
+  "produit": "Sushi Socks (44,90) + burger, pizza, donut — chaussettes « nourriture » en boîte",
   "source": "concurrent FR de sushisock (15/11)",
-  "note": "257 actives / 138 inactives, 1re pub 01/10 (100 lues) — reste contrôle J30 ; Early probable"
+  "note": "257 actives / 138 inactives, 1re pub 01/10 (100 lues) — reste contrôle J30 ; Early probable",
+  "meta": {
+   "actives": 257,
+   "lues": 100,
+   "plus_ancienne": "2026-10-01",
+   "plus_1_mois": 109,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T03:01+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=matstrumpor.com"
+  },
+  "note_meta": "✅ Early : 257 actives / 138 inactives, 1re pub 01/10, 109 > 1 mois, 0 > 3 mois (actives ET inactives) ; MÊME GROUPE que sushisock.com (mêmes produits, mêmes photos) — boutique suédoise d’origine, produits créés en 12/2025 mais aucune pub avant le 28/08 (sushisock)",
+  "france": "même groupe que sushisock — FR : 28 pubs depuis 01/10 ; concurrents récents miamsocks, makisoks, pairelipopette = PREUVE",
+  "france_le": "2026-11-15",
+  "fiche": "https://matstrumpor.com/products/sushi-strumpor",
+  "ae": "https://fr.aliexpress.com/item/1005010472477287.html",
+  "ae_comparaison": "même boîte plateau sushi (cf. sushisock)",
+  "valide_le": "2026-11-15"
+ },
+ {
+  "domaine": "trylymora.store",
+  "produit": "Lymora Lymphatic Drainage",
+  "fiche": "https://trylymora.store/products/lymora-lymphatic-drainage",
+  "prix": 990,
+  "devise": "PHP",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p16",
+  "tt": {
+   "ads": 65,
+   "fiches": 4,
+   "creation": "2026-08-27",
+   "w1": "2026-08-24",
+   "visites": 0,
+   "courbe": [
+    4,
+    12,
+    14,
+    28,
+    18,
+    33,
+    12,
+    26,
+    37,
+    44,
+    51,
+    54
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -28500,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T03:00:50+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lunden.shop",
+  "produit": "LUNDEN – KJØKKENREDSKAP I TRE",
+  "fiche": "https://lunden.shop/products/lunden-kjokkenredskap-i-tre",
+  "prix": 449,
+  "devise": "NOK",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p16",
+  "tt": {
+   "ads": 65,
+   "fiches": 8,
+   "creation": "2026-09-04",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    8,
+    3,
+    0,
+    0,
+    0,
+    31,
+    66,
+    64,
+    76
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -28499,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T03:00:50+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "biluks.com",
+  "produit": "Biluks FlexDock™",
+  "fiche": "https://biluks.com/products/biluks",
+  "prix": 24.99,
+  "devise": "EUR",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p16",
+  "tt": {
+   "ads": 64,
+   "fiches": 15,
+   "creation": "2026-08-19",
+   "w1": "2026-08-17",
+   "visites": 0,
+   "courbe": [
+    4,
+    1,
+    0,
+    0,
+    13,
+    50,
+    74,
+    86,
+    79,
+    82,
+    83,
+    69,
+    66
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -28498,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T03:00:50+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ryge.shop",
+  "produit": "Shipping Protection",
+  "fiche": "https://ryge.shop/products/shipping-protection",
+  "prix": 5,
+  "devise": "USD",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p16",
+  "tt": {
+   "ads": 64,
+   "fiches": 14,
+   "creation": "2026-08-26",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    28,
+    27,
+    37,
+    48,
+    57,
+    75,
+    63
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -28496,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T03:00:50+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "alwaysdearest.com",
+  "produit": "Shipping Protection",
+  "fiche": "https://alwaysdearest.com/products/shipping-protection",
+  "prix": 2.99,
+  "devise": "USD",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p16",
+  "tt": {
+   "ads": 64,
+   "fiches": 82,
+   "creation": "2026-08-18",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    11,
+    18,
+    24,
+    29,
+    48,
+    64,
+    57,
+    73,
+    97,
+    99,
+    72
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -28495,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T03:00:50+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "eqdise-wa.myshopify.com",
+  "produit": "Shilajit Ultra – Potencia y Vitalidad Natural",
+  "fiche": "https://eqdise-wa.myshopify.com/products/shilajit-ultra-potencia-y-vitalidad-natural",
+  "prix": 109900,
+  "devise": "COP",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p16",
+  "tt": {
+   "ads": 64,
+   "fiches": 21,
+   "creation": "2026-09-03",
+   "w1": "2026-09-07",
+   "visites": 5177,
+   "courbe": [
+    4,
+    20,
+    35,
+    48,
+    64,
+    63,
+    66,
+    69,
+    61,
+    62
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -28493,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T03:00:50+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "y1gjm3-rq.myshopify.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "ARS",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p16",
+  "tt": {
+   "ads": 64,
+   "fiches": 1,
+   "creation": "2026-09-02",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    29,
+    57
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -28492,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T03:00:50+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "superproductosco.com",
+  "produit": "PROTECTORES PARA SILLAS TEXTURIZADOS PACK X 6 ⭐⭐⭐⭐⭐",
+  "fiche": "https://superproductosco.com/products/protectores-para-sillas-texturizados",
+  "prix": 109900,
+  "devise": "COP",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p16",
+  "tt": {
+   "ads": 63,
+   "fiches": 13,
+   "creation": "2026-08-28",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    8,
+    10,
+    32,
+    64,
+    88,
+    91,
+    51,
+    44,
+    55
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -28488,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T03:00:50+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "noelstead.com",
+  "produit": "Noelstead 360° Rotating Christmas Tree Stand",
+  "fiche": "https://noelstead.com/products/noelstead-360-rotating-christmas-tree-stand",
+  "prix": 80,
+  "devise": "EUR",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p16",
+  "tt": {
+   "ads": 63,
+   "fiches": 1,
+   "creation": "2026-09-29",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    63
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -28487,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T03:00:50+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lovi-health.store",
+  "produit": "Cranberry Concentrate Softgels (40,000mg) Urinary Tract Support",
+  "fiche": "https://lovi-health.store/products/cranberry-concentrate-softgels-40-000mg-urinary-tract-support",
+  "prix": 39,
+  "devise": "USD",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p16",
+  "tt": {
+   "ads": 63,
+   "fiches": 1,
+   "creation": "2026-09-16",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    11,
+    13,
+    15,
+    19,
+    26,
+    41,
+    60
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -28486,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T03:00:50+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "truvea.co",
+  "produit": "FurPeel™ Pet Hair Removal Glove",
+  "fiche": "https://truvea.co/products/furpeel%E2%84%A2-pet-hair-removal-glove",
+  "prix": 24.99,
+  "devise": "USD",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p16",
+  "tt": {
+   "ads": 63,
+   "fiches": 3,
+   "creation": "2026-08-25",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    10,
+    54
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -28483,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T03:00:50+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "minbh.se",
+  "produit": "BH Zara, minimizer som håller isär i stället för att trycka ihop",
+  "fiche": "https://minbh.se/products/zara-bh",
+  "prix": 599,
+  "devise": "SEK",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p16",
+  "tt": {
+   "ads": 63,
+   "fiches": 1,
+   "creation": "2026-09-10",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    12,
+    6,
+    14,
+    28,
+    32,
+    47,
+    56,
+    59,
+    51,
+    52
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -28481,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T03:00:50+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "luneriaarg.com",
+  "produit": "Spray Anti Caida",
+  "fiche": "https://luneriaarg.com/products/spray-anti-caida",
+  "prix": 44990,
+  "devise": "ARS",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p16",
+  "tt": {
+   "ads": 63,
+   "fiches": 1,
+   "creation": "2026-08-20",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    16,
+    77,
+    116,
+    63,
+    58,
+    84,
+    79
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -28477,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T03:00:50+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "au.ristal.co",
+  "produit": "Solar-Powered Light Drop",
+  "fiche": "https://au.ristal.co/products/lightdrop",
+  "prix": 49,
+  "devise": "AUD",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p16",
+  "tt": {
+   "ads": 63,
+   "fiches": 22,
+   "creation": "2026-08-23",
+   "w1": "2026-08-24",
+   "visites": 0,
+   "courbe": [
+    11,
+    12,
+    13,
+    19,
+    24,
+    27,
+    27,
+    35,
+    21,
+    9,
+    30,
+    38
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -28476,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T03:00:50+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "brunwell.com",
+  "produit": "Magnesium Breeze Edema Relief",
+  "fiche": "https://brunwell.com/products/magnesium-breeze-edema-relief",
+  "prix": 849.99,
+  "devise": "ZAR",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p16",
+  "tt": {
+   "ads": 62,
+   "fiches": 2,
+   "creation": "2026-09-23",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    9,
+    16,
+    21,
+    27,
+    30,
+    44,
+    46,
+    55
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -28475,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T03:00:50+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "zimtkraft.de",
+  "produit": "Ceylon Cinnamon 7200mg Equivalent with MCT Oil",
+  "fiche": "https://zimtkraft.de/products/ceylon-cinnamon-7200mg-equivalent-with-mct-oil-2",
+  "prix": 49.9,
+  "devise": "EUR",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p16",
+  "tt": {
+   "ads": 62,
+   "fiches": 5,
+   "creation": "2026-09-06",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    4,
+    21,
+    43
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -28473,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T03:00:50+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ailimofficial.com",
+  "produit": "Ailim Herbal Tea Bags – 30 Individually Wrapped Sachets",
+  "fiche": "https://ailimofficial.com/products/herbal-tea-bags-caffeine-free-non-gmo-botanical-blend-30-individually-wrapped-sachets",
+  "prix": 27.99,
+  "devise": "USD",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p16",
+  "tt": {
+   "ads": 62,
+   "fiches": 1,
+   "creation": "2026-09-02",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    26,
+    64,
+    67,
+    64,
+    64,
+    63,
+    62,
+    62,
+    53,
+    62
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -28472,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T03:00:50+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "everstepnorge.com",
+  "produit": "EverStep™ – Støtte som holder deg i bevegelse",
+  "fiche": "https://everstepnorge.com/products/everstep",
+  "prix": 349,
+  "devise": "SEK",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p16",
+  "tt": {
+   "ads": 62,
+   "fiches": 1,
+   "creation": "2026-08-25",
+   "w1": "2026-08-24",
+   "visites": 0,
+   "courbe": [
+    107,
+    56,
+    52,
+    77,
+    96,
+    128,
+    160,
+    206,
+    232,
+    246,
+    266,
+    278
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -28471,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T03:00:50+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "everdencollectives.com",
+  "produit": "Christmas Cedar Garland",
+  "fiche": "https://everdencollectives.com/products/everden-collectives-cedar-garland",
+  "prix": 149.99,
+  "devise": "USD",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p16",
+  "tt": {
+   "ads": 62,
+   "fiches": 7,
+   "creation": "2026-09-24",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    47,
+    49,
+    40,
+    66,
+    71
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -28469,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T03:00:50+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "brimtrail.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p16",
+  "tt": {
+   "ads": 62,
+   "fiches": null,
+   "creation": "2026-09-14",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    11,
+    35,
+    116,
+    205,
+    24,
+    62,
+    80
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -28468,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T03:00:50+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "haltiva.myselika.shop",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p16",
+  "tt": {
+   "ads": 61,
+   "fiches": null,
+   "creation": "2026-08-17",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    6,
+    33,
+    34,
+    26,
+    46,
+    61
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -28467,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T03:00:50+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "woodlandcomfortco.com",
+  "produit": "Woodland Bootcraft Insoles",
+  "fiche": "https://woodlandcomfortco.com/products/woodland-bootcraft-insoles",
+  "prix": 39.99,
+  "devise": "USD",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p16",
+  "tt": {
+   "ads": 61,
+   "fiches": 2,
+   "creation": "2026-09-13",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    2,
+    0,
+    3,
+    18,
+    29,
+    48,
+    71,
+    78,
+    76
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -28465,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T03:00:50+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "helvasil.com",
+  "produit": "Helvasil Skin Fold Cream",
+  "fiche": "https://helvasil.com/products/helvasil-skin-fold-cream",
+  "prix": 39.95,
+  "devise": "USD",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p16",
+  "tt": {
+   "ads": 61,
+   "fiches": 2,
+   "creation": "2026-09-19",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    40,
+    69,
+    157,
+    189,
+    208
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -28464,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T03:00:50+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "confortshop.shop",
+  "produit": "👟PasLéger - Chaussure Orthopédique",
+  "fiche": "https://confortshop.shop/products/%F0%9F%91%9Fpasleger-chaussure-orthopedique",
+  "prix": 21900,
+  "devise": "XAF",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p16",
+  "tt": {
+   "ads": 61,
+   "fiches": 8,
+   "creation": "2026-08-24",
+   "w1": "2026-08-24",
+   "visites": 0,
+   "courbe": [
+    8,
+    17,
+    42,
+    43,
+    51,
+    53,
+    53,
+    54,
+    54,
+    40,
+    42,
+    46
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -28463,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T03:00:50+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mymarrow.com",
+  "produit": "Marrow Starter Kit",
+  "fiche": "https://mymarrow.com/products/marrow-starter-kit",
+  "prix": 44,
+  "devise": "USD",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p16",
+  "tt": {
+   "ads": 61,
+   "fiches": 3,
+   "creation": "2026-08-20",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    86,
+    352,
+    428,
+    475,
+    447,
+    332,
+    435,
+    387,
+    203
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -28462,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T03:00:50+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "regialatam.store",
+  "produit": "Shampoo Regia™",
+  "fiche": "https://regialatam.store/products/shampoo-regia%E2%84%A2-tinte-instantaneo",
+  "prix": 29990,
+  "devise": "CLP",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p16",
+  "tt": {
+   "ads": 61,
+   "fiches": 6,
+   "creation": "2026-09-26",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    23,
+    35,
+    47,
+    46,
+    62,
+    15
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -28460,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T03:00:50+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "zeaoao.com",
+  "produit": "🦌Whitetail Deer Skull Mirror Hanger",
+  "fiche": "https://zeaoao.com/products/whitetail-deer-skull-mirror-hanger",
+  "prix": 18.99,
+  "devise": "USD",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p16",
+  "tt": {
+   "ads": 61,
+   "fiches": 107,
+   "creation": "2026-09-28",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    125,
+    68,
+    60,
+    60,
+    51,
+    60
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -28459,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T03:00:50+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "atelier-bove.com",
+  "produit": "Peau de vache Éclats Bruns",
+  "fiche": "https://atelier-bove.com/products/peau-de-vache-028",
+  "prix": 270,
+  "devise": "EUR",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p16",
+  "tt": {
+   "ads": 61,
+   "fiches": 131,
+   "creation": "2026-09-26",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    52,
+    40,
+    62,
+    61,
+    61
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -28458,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T03:00:50+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "noralert.com",
+  "produit": "🇺🇸🎖️ Veteran Honor 3D Metal Car Emblem – A Tribute to Service & Pride",
+  "fiche": "https://noralert.com/products/3d-metal-veteran-honor-auto-badge",
+  "prix": 23.99,
+  "devise": "USD",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p16",
+  "tt": {
+   "ads": 61,
+   "fiches": 521,
+   "creation": "2026-09-10",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    46,
+    58,
+    95,
+    279,
+    200,
+    162,
+    106,
+    103,
+    44
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -28456,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T03:00:50+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nellvo.com",
+  "produit": "Rodent Repellent Pouches",
+  "fiche": "https://nellvo.com/products/rodent-deterrent",
+  "prix": 39.99,
+  "devise": "USD",
+  "niche": "toutes (créées 16/08→10/10, ≥30 ads)",
+  "passe": "C38 p16",
+  "tt": {
+   "ads": 61,
+   "fiches": 1,
+   "creation": "2026-09-10",
+   "w1": "2026-09-14",
+   "visites": 1343,
+   "courbe": [
+    6,
+    15,
+    33,
+    37,
+    45,
+    47,
+    53,
+    58,
+    63
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -28455,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T03:00:50+01:00",
+  "par": "session principale (TT sans agent)"
  }
 ]
