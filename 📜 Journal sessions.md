@@ -8,6 +8,29 @@ updated: 2026-11-15
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-15] — Tabouret de bar : jeu des devinettes TERMINÉ, 58 collections sur 58 devinées et en ligne (soir, PC Windows)
+
+- **Résultat** : 389 textes de collection sur 389 devinés par ChatGPT, en 8 tours. Les 58 pages sont en ligne. L'API Admin confirme 0 écart entre les sources et Shopify (intro, SEO, texte du bas, FAQ).
+  - La vérification du rendu sur la boutique n'est pas faite : elle répondait 429 (trop de requêtes) au moment du contrôle.
+- **Banc de test** :
+  - ChatGPT connecté (compte de Raji) sur le Chrome 9281, en « Chat éphémère » + « Non personnalisé », vérifié avant chaque envoi.
+  - Le robot pose un verrou par Chrome (`~/.claude/devinette-<port>.lock`). Le 15/11, deux passages avaient croisé leurs réponses ; 166 réponses ont été annulées.
+- **Décisions de Raji** :
+  - « mi-hauteur » refusé pour les pages 65 cm : ChatGPT doit dire « 65 ».
+  - Pour les blocs ratés : « recentrer les blocs ».
+  - « fauteuil de bar » accepté comme réponse pour la page tabouret de bar avec accoudoir **seulement**. Règle codée et testée dans `tb_devinettes.verdict`.
+  - Les 34 pages poussées par erreur avant validation (un `--push` sans handles) restent en ligne ; elles sont toutes validées depuis.
+- **Ce qui a marché pour la copy** (détail dans la mémoire « jeu des devinettes ») :
+  - réécrire le paragraphe plutôt qu'empiler des phrases-indices ;
+  - retirer les mots que ChatGPT recopiait (mi-hauteur, rembourrée, fauteuil, pieds en hêtre) ;
+  - laisser un trou qui appelle le mot caché (« soit 65 cm », « simili cuir », « aucun dossier ») ;
+  - dire que ce mot fait partie du nom (« d'où leur nom », « ce qui lui manque lui donne son nom »).
+- **Reste** :
+  - contrôler l'affichage sur la boutique quand le 429 sera levé ;
+  - fixer les vrais prix avec Raji (les prix actuels sont provisoires, tag `prix-provisoire`) ;
+  - 1re image des copies ;
+  - titres des fiches du pipeline des carrousels.
+
 ## [2026-11-15] — Tabouret de bar : le « jeu des devinettes » sur l'accueil et les 58 collections (matin, PC Windows)
 
 - **Méthode de Raji** (cerveau 01, § 9 bis) :
