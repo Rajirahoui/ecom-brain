@@ -498,9 +498,18 @@ CLES_SEULES = {'P24': [(1112, 1135)]}   # capture du site : nos 2 clés (fiche T
 
 def images_plan(pid):
     _, a, b, *_ = plan(pid); ks = cles_plan(pid)
+    n = b - a + 1; out = []
+    if not (CLIPS / f'{pid}-plan.mp4').exists() and CLES_SEULES.get(pid) == [(a, b)]:   # B004 P24 : plan fait sans Grok
+        n_ = n; out = [None] * n_
+        for i in range(a, b + 1):
+            cs = [k for k in ks if a <= k <= b]; j = max(m for m in range(len(cs)) if cs[m] <= i)
+            if cs[j] == i: out[i - a] = Image.open(CLES / f'cle-{i:04d}.png').convert('RGB'); continue
+            A = np.asarray(Image.open(CLES / f'cle-{cs[j]:04d}.png').convert('RGB'), dtype=np.float32)
+            B = np.asarray(Image.open(CLES / f'cle-{cs[j + 1]:04d}.png').convert('RGB'), dtype=np.float32)
+            out[i - a] = Image.fromarray(np.clip(interp.intermediaire(A, B, (i - cs[j]) / (cs[j + 1] - cs[j])), 0, 255).astype(np.uint8))
+        return a, out
     with av.open(str(CLIPS / f'{pid}-plan.mp4')) as c:
         imgs = [np.asarray(f.to_image().convert('RGB').resize((W, H), Image.LANCZOS), dtype=np.float32) for f in c.decode(video=0)]
-    n = b - a + 1; out = []
     for i in range(n):
         x = i * (len(imgs) - 1) / (n - 1); j = int(x); f = x - j
         im = imgs[j] if f == 0 or j + 1 >= len(imgs) else interp.intermediaire(imgs[j], imgs[j + 1], f)
