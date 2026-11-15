@@ -41,7 +41,7 @@ Dans une cuisine claire, un tabouret de bar beige réchauffe là où le blanc re
 
 Le beige cache la poussière mieux que le noir et les miettes mieux que le blanc. Sur un tabouret haut d'îlot couleur sable, c'est un vrai avantage au quotidien. Les taches de **café** se voient, en revanche : traitez-les vite, à l'eau tiède, en tamponnant. Le **simili beige** du modèle canné s'essuie d'un coup d'éponge ; le lin et le tissu se brossent puis se détachent en place.
 
-Pour une note plus vive, voyez nos [tabourets de bar verts](/collections/tabouret-de-bar-vert) ; pour les chaises, nos [chaises de bar beiges](/collections/chaise-de-bar-beige).
+Pour une note plus vive, voyez nos [tabourets de bar verts](/collections/tabouret-de-bar-vert).
 
 <!-- faq -->
 

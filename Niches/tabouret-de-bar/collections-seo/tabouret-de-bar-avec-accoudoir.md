@@ -41,7 +41,7 @@ S'asseoir sur un siège haut demande un appui ; s'en relever, encore plus. Sur u
 
 Ce tabouret haut pour le jardin garde ce qui fait le nom de la collection : deux accoudoirs larges, à hauteur de table haute. Notre modèle en **résine** grise porte des **accoudoirs larges** et plats où l'on pose un verre. Son assise inclinée, à 62 cm à l'avant, se met devant une table haute de 85 à 90 cm. Avec ses 18,5 kg, il reste en place même par vent fort. On s'y perche devant la table haute, les coudes posés sur ses accoudoirs.
 
-Pour un siège plus compact, voyez nos [tabourets de bar sans dossier](/collections/tabouret-de-bar-sans-dossier) ; pour les chaises, nos [chaises de bar avec accoudoirs](/collections/chaise-de-bar-avec-accoudoir).
+Pour un siège plus compact, voyez nos [tabourets de bar sans dossier](/collections/tabouret-de-bar-sans-dossier).
 
 <!-- faq -->
 

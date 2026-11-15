@@ -41,7 +41,7 @@ Le bleu canard est une couleur phare de l'**Art déco** : velours, laiton, forme
 
 C'est là qu'il donne toute sa mesure : sur du blanc, le bleu canard devient le point focal de la pièce. Un tabouret haut couleur plume de colvert, devant l'îlot, devient alors la pièce maîtresse. Le **contraste** reste chaleureux, jamais brutal. Une **cuisine blanche** à poignées dorées, un plan en bois, deux tabourets bleu canard : l'ensemble paraît pensé par un décorateur.
 
-Pour les tons chauds, voyez nos [tabourets de bar marron](/collections/tabouret-de-bar-marron) ; pour tous les bleus, nos [tabourets de bar bleus](/collections/tabouret-de-bar-bleu).
+Pour les tons chauds, voyez nos [tabourets de bar marron](/collections/tabouret-de-bar-marron).
 
 <!-- faq -->
 

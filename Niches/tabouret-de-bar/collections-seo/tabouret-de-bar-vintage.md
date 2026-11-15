@@ -45,7 +45,7 @@ Rétro avant tout, ce siège haut semble sortir d'un vieux bistrot. Un tabouret 
 
 Le vintage brille par contraste. Un tabouret haut de comptoir d'allure rétro en est la preuve. Devant une cuisine moderne et lisse, il apporte la chaleur ; devant des **carreaux de ciment** et une suspension en laiton, il complète un décor **rétro** cohérent. Évitez seulement l'accumulation : un ou deux éléments anciens suffisent à donner le ton.
 
-Pour des lignes plus sobres, voyez nos [tabourets de bar modernes](/collections/tabouret-de-bar-moderne) ; pour l'esprit atelier, nos [tabourets de bar industriels](/collections/tabouret-de-bar-industriel).
+Pour des lignes plus sobres, voyez nos [tabourets de bar modernes](/collections/tabouret-de-bar-moderne).
 
 <!-- faq -->
 

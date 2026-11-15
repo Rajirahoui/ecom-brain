@@ -41,7 +41,7 @@ Un **plan snack** est souvent à hauteur du plan de travail, autour de 90 cm, ou
 
 Un enfant n'atteint pas le repose-pieds d'une chaise réglée pour un adulte : ses jambes pendent et il glisse. Dans la pièce où l'on prépare les repas, une chaise haute à dossier le retient mieux qu'un tabouret. Une chaise réglable se baisse pour lui, puis remonte pour les grands ; vers six ans, il monte souvent seul. Préférez un dossier et une **embase stable**, et restez à côté tant qu'il ne s'assoit pas calmement. Chez le **cuisiniste**, ces chaises sont souvent hors de prix ; nos fiches donnent les mêmes informations, hauteur d'assise et plan conseillé compris. Posée entre l'évier et les plaques, cette chaise haute garde son dossier là où un tabouret de bar n'en a pas.
 
-Pour une cuisine en bois clair, voyez aussi nos [chaises de bar en rotin](/collections/chaise-de-bar-rotin) ; pour toute la famille, nos [chaises de bar réglables](/collections/chaise-de-bar-reglable). Et pour voir l'ensemble de la gamme, parcourez [toutes nos chaises de bar](/collections/chaise-de-bar).
+Pour une cuisine en bois clair, voyez aussi nos [chaises de bar en rotin](/collections/chaise-de-bar-rotin).
 
 <!-- faq -->
 

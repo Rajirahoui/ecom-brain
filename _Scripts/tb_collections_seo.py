@@ -57,7 +57,6 @@ GRAS_MIN, GRAS_MAX = 14, 26          # intro + texte du bas + FAQ (règle de Raj
 GRAS_PAR_SECTION = 2                  # chaque section H2 du texte du bas
 GRAS_FAQ_MIN = 3
 GABARIT_MAX_PAGES = 4                 # un même squelette de titre (mot-clé retiré) sur 4 pages au plus
-LIENS_MAX = 5
 FAQ_MIN, FAQ_MAX = 4, 6
 REPONSE_MIN, REPONSE_MAX = 15, 90
 
@@ -292,8 +291,8 @@ def controler(src: Source, sem: list[str]) -> list[str]:
         err.append(f"FAQ : {faq_html.count('<strong>')} <strong> ({GRAS_FAQ_MIN} minimum)")
 
     liens = re.findall(r'href="([^"]+)"', corps_html)
-    if not 1 <= len(liens) <= LIENS_MAX:
-        err.append(f"liens : {len(liens)} (1 à {LIENS_MAX})")
+    if len(liens) != 1:   # Raji, 15/11 : un seul lien, vers la collection fille suivante
+        err.append(f"liens : {len(liens)} (un seul lien : la collection suivante)")
     for u in liens:
         m = re.fullmatch(r"/collections/([a-z0-9-]+)", u)
         if not m or m.group(1) not in handles_connus():

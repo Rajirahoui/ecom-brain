@@ -41,7 +41,7 @@ Pliées, elles tiennent dans quelques centimètres : derrière une porte, dans u
 
 Le tabouret pliant prend moins de place rangé ; la chaise de bar pliante, avec son dossier, se garde mieux pour un **repas assis**. Haute et repliable, la seconde garde un vrai dossier pour dîner à l'îlot. Dans un studio où le bar sert de table, une paire de chaises pour le quotidien et une paire de tabourets d'appoint font un bon compromis, avec un vrai **gain de place**.
 
-Voyez aussi nos [chaises de bar réglables](/collections/chaise-de-bar-reglable) et notre [tabouret de bar pliant](/collections/tabouret-de-bar-pliant). Pour élargir le choix, passez par l'ensemble de nos [chaises de bar](/collections/chaise-de-bar).
+Voyez aussi nos [chaises de bar réglables](/collections/chaise-de-bar-reglable).
 
 <!-- faq -->
 

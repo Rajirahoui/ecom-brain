@@ -37,7 +37,7 @@ Une **cuisine blanche** les met en valeur sans effort : le vert devient la touch
 
 Le vert et le bois viennent du même endroit, la forêt, et ils s'accordent presque toujours. Une chaise haute couleur sapin ou bouteille, à dossier, prolonge cet accord à l'îlot. Le chêne clair et le hêtre appellent un **vert doux** ; le noyer et les bois foncés supportent un **vert bouteille**. Pour l'usage quotidien, la coque en velours se règle de 61 à 82 cm et pivote, le tissu de 63 à 85 cm. Couleur sapin ou bouteille : la hauteur d'un tabouret de bar, mais le dossier d'une vraie chaise.
 
-Envie d'une assise qui tourne ? Voyez nos [chaises de bar pivotantes](/collections/chaise-de-bar-pivotante), ou nos [chaises de bar en velours](/collections/chaise-de-bar-velours). Et pour voir l'ensemble de la gamme, parcourez [toutes nos chaises de bar](/collections/chaise-de-bar).
+Envie d'une assise qui tourne ? Voyez nos [chaises de bar pivotantes](/collections/chaise-de-bar-pivotante).
 
 <!-- faq -->
 

@@ -45,7 +45,7 @@ C'est la couleur de la tomate et du piment, la plus vive de toutes. C'est la cra
 
 Le rouge vif est une couleur de mode : il revient régulièrement, mais il marque son époque. Sur un tabouret haut d'îlot, la cerise date plus vite que le bordeaux. Le bordeaux est plus **intemporel**, comme le cuir des clubs anglais. Dans les deux cas, éloignez le tabouret du **plein soleil** : les rouges sont parmi les teintes qui pâlissent le plus vite derrière une baie vitrée.
 
-Pour une teinte plus douce, voyez nos [tabourets de bar beiges](/collections/tabouret-de-bar-beige) ; pour la matière, nos [tabourets de bar en cuir](/collections/tabouret-de-bar-cuir).
+Pour une teinte plus douce, voyez nos [tabourets de bar beiges](/collections/tabouret-de-bar-beige).
 
 <!-- faq -->
 

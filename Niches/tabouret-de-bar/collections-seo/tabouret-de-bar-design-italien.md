@@ -45,7 +45,7 @@ Le design italien a meublé les bars des grands **hôtels** : comptoir en marbre
 
 Nos tabourets ne sont pas fabriqués en Italie, et nous ne prétendons pas le contraire : ils s'inspirent du **design italien** sans en être des éditions. Ce sont des sièges hauts d'îlot, inspirés des designers de la péninsule. Les pièces éditées à Milan restent **haut de gamme**, avec le prix qui va avec. Nos fiches donnent la matière réelle, la hauteur et la charge quand elle est connue.
 
-Pour l'esprit rétro, voyez nos [tabourets de bar vintage](/collections/tabouret-de-bar-vintage) ; pour d'autres formes fortes, nos [tabourets de bar design](/collections/tabouret-de-bar-design).
+Pour l'esprit rétro, voyez nos [tabourets de bar vintage](/collections/tabouret-de-bar-vintage).
 
 <!-- faq -->
 

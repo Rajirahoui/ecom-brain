@@ -37,7 +37,7 @@ Le **hêtre** et le **frêne**, deux bois clairs au grain régulier, sont les pl
 
 Jouez le duo **blanc et bois** : façades blanches, plan en bois ou stratifié chêne, chaises au piètement clair. Autour de l'îlot, des chaises hautes nordiques à dossier prolongent ce duo. Une coque blanche se fond dans les meubles, tandis qu'une **assise tissu** ou lin apporte la texture qui manque aux surfaces laquées. Ajoutez une suspension en papier ou en bois, et la lumière nordique fait le reste. De style nordique : la hauteur d'un tabouret de bar, mais le dossier d'une vraie chaise.
 
-Pour des bras où se poser, voyez nos [chaises de bar avec accoudoirs](/collections/chaise-de-bar-avec-accoudoir) ; pour une matière tressée, nos [chaises de bar en rotin](/collections/chaise-de-bar-rotin). Et pour voir l'ensemble de la gamme, parcourez [toutes nos chaises de bar](/collections/chaise-de-bar).
+Pour des bras où se poser, voyez nos [chaises de bar avec accoudoirs](/collections/chaise-de-bar-avec-accoudoir).
 
 <!-- faq -->
 

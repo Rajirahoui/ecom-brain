@@ -41,7 +41,7 @@ Une résine tressée noire comme le charbon et des lattes de bois d'acacia : les
 
 La plus sombre des couleurs sur l'acier, une essence de noyer ou d'acacia sur l'assise. Dans une **cuisine noire**, le bois du tabouret devient la note chaude qui manque : il empêche la pièce de virer au bloc sombre. Un tabouret haut d'îlot en essence chaude sur acier couleur charbon y trouve sa place. Choisissez des finitions **noir mat**, qui ne reflètent pas la lumière, et laissez le bois faire le lien avec le plan de travail ou le parquet. Une suspension en laiton complète l'ensemble.
 
-Pour une couleur franche, voyez nos [tabourets de bar rouges](/collections/tabouret-de-bar-rouge) ; pour l'esprit usine, nos [tabourets de bar industriels](/collections/tabouret-de-bar-industriel).
+Pour une couleur franche, voyez nos [tabourets de bar rouges](/collections/tabouret-de-bar-rouge).
 
 <!-- faq -->
 

@@ -37,7 +37,7 @@ La **bouclette** a un relief laineux, très doux, qui retient les miettes dans s
 
 C'est la plus classique des couleurs neutres, entre le blanc cassé et le marron clair. Moins qu'on ne le croit. Une chaise haute couleur sable, à dossier, se salit surtout là où l'on s'appuie : l'assise et le haut du dossier. Le beige cache la poussière mieux que le noir et les miettes mieux que le blanc. Les taches de café ou de sauce se voient, en revanche : traitez-les tout de suite, à l'eau tiède savonneuse, en tamponnant sans frotter. Une housse **déhoussable** ou un **traitement anti-taches** simplifient la vie avec des enfants, et un emplacement loin du plein soleil évite que le tissu jaunisse. Couleur sable ou crème, elle se perche à hauteur de bar comme un tabouret, le dossier en plus.
 
-Pour d'autres textiles, voyez nos [chaises de bar en tissu](/collections/chaise-de-bar-tissu). Pour élargir le choix, passez par l'ensemble de nos [chaises de bar](/collections/chaise-de-bar).
+Pour d'autres textiles, voyez nos [chaises de bar en tissu](/collections/chaise-de-bar-tissu).
 
 <!-- faq -->
 

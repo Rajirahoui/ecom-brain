@@ -39,7 +39,7 @@ Un peu. Sur une chaise haute d'îlot couleur charbon, c'est le dossier, qu'on sa
 
 ## Une chaise de bar noire pour quel style de cuisine ?
 
-Le **style industriel** avec du métal brut et de la brique, le scandinave avec du bois clair, l'Art déco avec du laiton et du velours : le noir s'adapte à presque tout, à condition de rester le **fil conducteur** de la pièce. Haute, à dossier, couleur d'encre : c'est la chaise d'îlot qui passe partout. Pour l'assise des longs dîners, voyez nos [chaises de bar confortables](/collections/chaise-de-bar-confortable). Pour élargir le choix, passez par l'ensemble de nos [chaises de bar](/collections/chaise-de-bar). Couleur d'encre ou de charbon, elle se perche à hauteur de bar comme un tabouret, le dossier en plus.
+Le **style industriel** avec du métal brut et de la brique, le scandinave avec du bois clair, l'Art déco avec du laiton et du velours : le noir s'adapte à presque tout, à condition de rester le **fil conducteur** de la pièce. Haute, à dossier, couleur d'encre : c'est la chaise d'îlot qui passe partout. Pour l'assise des longs dîners, voyez nos [chaises de bar confortables](/collections/chaise-de-bar-confortable). Couleur d'encre ou de charbon, elle se perche à hauteur de bar comme un tabouret, le dossier en plus.
 
 <!-- faq -->
 

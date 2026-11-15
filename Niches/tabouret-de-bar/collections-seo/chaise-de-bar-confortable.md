@@ -37,7 +37,7 @@ Son nom promet le confort, et la profondeur d'assise le tient. Comptez 38 à 40 
 
 Oui, si elle est assez confortable pour qu'on y reste tout un repas, comme son nom le promet : un bon dossier, des accoudoirs, une assise large. Devant un îlot de 90 ou 105 cm, une chaise haute bien conçue offre alors le même confort qu'à table. Pour les longues soirées ou le **repas en famille**, un dossier de 37 cm et une assise de 50 cm de large changent tout ; plusieurs de nos modèles ajoutent des **accoudoirs** pour poser les bras comme à table. Un tissu doux ou un velours rendent l'assise chaleureuse et assurent un bon maintien ; le simili cuir se nettoie plus vite.
 
-Pour une couleur qui repose, voyez nos [chaises de bar vertes](/collections/chaise-de-bar-verte) ; pour plus d'appui encore, nos [chaises de bar avec accoudoirs](/collections/chaise-de-bar-avec-accoudoir). Pour comparer tous les modèles, retrouvez [toutes nos chaises de bar](/collections/chaise-de-bar).
+Pour une couleur qui repose, voyez nos [chaises de bar vertes](/collections/chaise-de-bar-verte).
 
 <!-- faq -->
 

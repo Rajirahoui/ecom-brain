@@ -41,7 +41,7 @@ L'acier fait tout le caractère de ce siège haut. Regardez sous les pieds avant
 
 Tout en acier : c'est la matière de ce siège haut. C'est son grand atout : il est **facile à nettoyer**. Un tabouret haut d'îlot en acier laqué ou chromé s'entretient en deux gestes. Une éponge et de l'eau savonneuse sur le laqué, un chiffon en **microfibre** sec sur le chrome et le doré, pour éviter les traces de calcaire. Proscrivez les poudres et les éponges abrasives, qui rayent la finition.
 
-Pour mêler deux matières, voyez nos [tabourets de bar bois et métal](/collections/tabouret-de-bar-bois-et-metal) ; pour l'esprit usine, nos [tabourets de bar industriels](/collections/tabouret-de-bar-industriel).
+Pour mêler deux matières, voyez nos [tabourets de bar bois et métal](/collections/tabouret-de-bar-bois-et-metal).
 
 <!-- faq -->
 

@@ -37,7 +37,7 @@ Dix centimètres, et un plan différent. Dans les deux cas, on parle d'un siège
 
 Sur une chaise de bar de 65 cm, c'est l'assise qui compte : 90 cm de plan moins 25 cm pour les genoux, soit 65 cm pile. Mesurez avant d'acheter, du sol au point le plus haut de l'assise, coussin compris. Méfiez-vous des fiches vagues, qui donnent la hauteur totale à la place de l'assise : dix centimètres d'erreur suffisent à rendre une chaise inutilisable. Une chaise de bar trompe plus qu'un tabouret : sur nos modèles de 65 cm, son dossier ajoute 20 à 37 cm à la hauteur totale. Vérifiez aussi que vos pieds touchent le repose-pieds une fois assis. Nos fiches donnent l'**assise réelle**, de 64,5 à 66,5 cm, et la **hauteur totale**, dossier compris.
 
-Pour une matière plus noble, voyez nos [chaises de bar en cuir](/collections/chaise-de-bar-cuir) ; pour un plan de hauteur variable, nos [chaises de bar réglables](/collections/chaise-de-bar-reglable). Pour comparer tous les modèles, retrouvez [toutes nos chaises de bar](/collections/chaise-de-bar).
+Pour une matière plus noble, voyez nos [chaises de bar en cuir](/collections/chaise-de-bar-cuir).
 
 <!-- faq -->
 

@@ -41,7 +41,7 @@ En cuisine, tout finit par tomber : sauce, miettes, jus de fruit. Sur un siège 
 
 L'îlot devient vite le bureau des **devoirs**. Pour les **enfants**, un dossier évite les chutes en arrière, un repose-pieds bas leur permet de grimper seuls, et un modèle réglable les suit d'année en année. Évitez les pieds trop fins sur un sol glissant.
 
-Pour le jardin, voyez nos [tabourets de bar d'extérieur](/collections/tabouret-de-bar-exterieur) ; pour l'îlot standard, nos [tabourets de bar de 65 cm](/collections/tabouret-de-bar-65-cm).
+Pour le jardin, voyez nos [tabourets de bar d'extérieur](/collections/tabouret-de-bar-exterieur).
 
 <!-- faq -->
 

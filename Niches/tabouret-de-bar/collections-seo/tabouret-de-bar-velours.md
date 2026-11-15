@@ -41,7 +41,7 @@ Le tissu des sièges de théâtre, sur un siège haut d'îlot. Le pied noir rond
 
 Le tissu des fauteuils de théâtre, au poil ras et soyeux, habille ce siège haut. Le velours attire les **poils d'animaux**, c'est son défaut connu. Sur un tabouret haut d'îlot, c'est l'assise qui les attrape la première. Un rouleau adhésif en vient à bout, un gant en caoutchouc légèrement humide aussi, passé d'une main. Un **velours ras** retient moins les poils qu'un velours côtelé. Une brosse douce, passée chaque semaine dans le sens du poil, garde le tissu net.
 
-Pour la vannerie, voyez nos [tabourets de bar en osier](/collections/tabouret-de-bar-osier) ; pour les chaises, nos [chaises de bar en velours](/collections/chaise-de-bar-velours).
+Pour la vannerie, voyez nos [tabourets de bar en osier](/collections/tabouret-de-bar-osier).
 
 <!-- faq -->
 

@@ -41,7 +41,7 @@ Le design ne se limite pas au noir et blanc. C'est la liberté des designers, ap
 
 Les éditions signées par un **designer**, chez Kartell, Magis ou Hay, coûtent souvent plusieurs centaines d'euros pièce. Un siège haut d'îlot signé ou inspiré reste une pièce de designer. Nos tabourets reprennent des lignes contemporaines sans prétendre être des copies ni des **éditions** de créateur. La fiche dit ce que vous achetez : la matière, la hauteur, la charge quand elle est connue.
 
-Pour la lumière du Nord, voyez nos [tabourets de bar scandinaves](/collections/tabouret-de-bar-scandinave) ; pour l'élégance milanaise, nos [tabourets de bar design italien](/collections/tabouret-de-bar-design-italien).
+Pour la lumière du Nord, voyez nos [tabourets de bar scandinaves](/collections/tabouret-de-bar-scandinave).
 
 <!-- faq -->
 

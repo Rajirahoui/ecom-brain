@@ -41,7 +41,7 @@ La liane de palmier des fauteuils Emmanuelle, tressée sur un siège haut. Le ro
 
 Le tressage fléchit légèrement et épouse le corps, là où une assise en bois reste raide. Sur un siège haut d'îlot en liane de palmier, c'est un vrai confort. Pour les repas longs, un **coussin épais** fait la différence : notre modèle canné sur cadre noir porte une assise en chenille noire. La **légèreté** du rotin, elle, simplifie le ménage.
 
-Pour la vannerie de saule, voyez nos [tabourets de bar en osier](/collections/tabouret-de-bar-osier) ; pour un style plus habillé, nos [tabourets de bar en cuir](/collections/tabouret-de-bar-cuir).
+Pour un style plus habillé, voyez nos [tabourets de bar en cuir](/collections/tabouret-de-bar-cuir).
 
 <!-- faq -->
 

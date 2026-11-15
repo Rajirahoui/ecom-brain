@@ -41,7 +41,7 @@ Gainé d'une peau façon fauteuil club, ce siège haut a l'allure des bars angla
 
 Même sur un siège haut d'îlot, le simili cuir se plie : derrière une porte, dans un placard ou contre un mur. Notre modèle **pliant** en simili cuir bleu, sur tubes de métal blanc, ne mesure plus que **3,5 cm d'épaisseur** une fois replié. Vendu par quatre, il dépanne les soirs où la tablée s'agrandit, puis disparaît. Son revêtement façon peau de club anglais reste le même une fois plié.
 
-Pour le métal en vedette, voyez nos [tabourets de bar en métal](/collections/tabouret-de-bar-metal) ; pour les chaises, nos [chaises de bar en cuir](/collections/chaise-de-bar-cuir).
+Pour le métal en vedette, voyez nos [tabourets de bar en métal](/collections/tabouret-de-bar-metal).
 
 <!-- faq -->
 

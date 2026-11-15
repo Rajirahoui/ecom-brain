@@ -41,7 +41,7 @@ Un **grincement** vient presque toujours de la platine. Sur un tabouret haut d'�
 
 Plus qu'un tabouret fixe : en tournant, les accoudoirs balaient un cercle. Comptez **65 cm par place** autour de l'îlot pour nos modèles à accoudoirs, et un passage d'au moins 90 cm derrière les assises. La **largeur** de 51 cm suffit pour tourner sans toucher son voisin.
 
-Pour la hauteur des îlots standards, voyez nos [tabourets de bar de 65 cm](/collections/tabouret-de-bar-65-cm) ; pour les chaises, nos [chaises de bar pivotantes](/collections/chaise-de-bar-pivotante).
+Pour la hauteur des îlots standards, voyez nos [tabourets de bar de 65 cm](/collections/tabouret-de-bar-65-cm).
 
 <!-- faq -->
 

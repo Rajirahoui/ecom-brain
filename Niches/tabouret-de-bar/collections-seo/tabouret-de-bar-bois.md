@@ -41,7 +41,7 @@ En nourrissant le bois avant qu'il ne boive le reste. Sur un tabouret haut d'îl
 
 Le bois ne raye pas le carrelage, mais le carrelage use le bois : les pieds frottent, s'effritent et finissent par boiter. Sur un tabouret haut d'îlot en hêtre ou en acacia, les pieds frottent à chaque mouvement. Nos coques sur hêtre et notre tissu gris reposent sur des **patins antidérapants** ; sur un **parquet**, ajoutez des patins en feutre, à remplacer quand ils s'encrassent.
 
-Pour le métal noir et les soudures, voyez nos [tabourets de bar industriels](/collections/tabouret-de-bar-industriel) ; pour le mariage des deux, nos [tabourets de bar bois et métal](/collections/tabouret-de-bar-bois-et-metal).
+Pour le métal noir et les soudures, voyez nos [tabourets de bar industriels](/collections/tabouret-de-bar-industriel).
 
 <!-- faq -->
 

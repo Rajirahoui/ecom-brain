@@ -41,7 +41,7 @@ C'est la crainte de tous les acheteurs, et elle se gère. Sur un tabouret haut d
 
 Tout blanc, l'îlot risque de manquer de relief. Des tabourets hauts couleur neige, devant des façades claires, se perdent vite. Dans une **cuisine épurée**, misez sur les **textures** : une bouclette, un velours tressé, un cannage. Elles créent des ombres qui donnent vie au blanc, sans ajouter une seule couleur.
 
-Pour le contraste inverse, voyez nos [tabourets de bar noir et bois](/collections/tabouret-de-bar-noir-et-bois) ; pour une touche de bois, nos [tabourets de bar blanc et bois](/collections/tabouret-de-bar-blanc-et-bois).
+Pour le contraste inverse, voyez nos [tabourets de bar noir et bois](/collections/tabouret-de-bar-noir-et-bois).
 
 <!-- faq -->
 

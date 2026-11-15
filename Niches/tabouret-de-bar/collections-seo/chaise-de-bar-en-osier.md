@@ -37,7 +37,7 @@ L'excès d'eau, oui. L'osier se travaille humide, mais une fois sec il n'aime ni
 
 L'osier naturel est plus léger, plus doux au toucher et vieillit joliment ; il reste à l'intérieur. La résine imite son tressage en fibre synthétique : elle supporte la pluie et le soleil, mais n'a ni la patine ni l'odeur de la **fibre végétale**. Pour la cuisine, le naturel l'emporte ; pour la terrasse, la résine, comme sur notre modèle noir et acacia. Avec un **coussin** en lin, l'une comme l'autre gagne en confort. Sur une chaise haute d'îlot, le choix se fait donc entre le saule tressé du vannier et sa copie en fibre synthétique. En vannerie de saule, cette chaise haute garde son dossier là où un tabouret de bar n'en a pas.
 
-Pour un îlot de 90 cm, voyez nos [chaises de bar de 65 cm](/collections/chaise-de-bar-65-cm) ; pour la fibre de palmier, nos [chaises de bar en rotin](/collections/chaise-de-bar-rotin). Pour élargir le choix, passez par l'ensemble de nos [chaises de bar](/collections/chaise-de-bar).
+Pour un îlot de 90 cm, voyez nos [chaises de bar de 65 cm](/collections/chaise-de-bar-65-cm).
 
 <!-- faq -->
 

@@ -45,7 +45,7 @@ La règle des 25 à 30 cm sous le plan vaut aussi dehors. Pour une **table haute
 
 Les pliants se rangent **à plat** dans un abri ou un garage. Un tabouret haut de jardin, devant une table haute, mérite ce soin. Les modèles fixes passent l'hiver au sec, ou dehors sous une **housse respirante**, qui laisse s'échapper l'humidité. Avant de les ranger, lavez-les et laissez-les sécher complètement.
 
-Pour équiper un bar ou un restaurant, voyez nos [tabourets de bar professionnels](/collections/tabouret-de-bar-professionnel) ; pour gagner de la place, nos [tabourets de bar pliants](/collections/tabouret-de-bar-pliant).
+Pour équiper un bar ou un restaurant, voyez nos [tabourets de bar professionnels](/collections/tabouret-de-bar-professionnel).
 
 <!-- faq -->
 

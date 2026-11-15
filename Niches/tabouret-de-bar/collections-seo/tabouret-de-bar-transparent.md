@@ -45,7 +45,7 @@ Translucide comme du verre, ce siège haut se fait oublier. Le transparent montr
 
 Il va partout où l'on veut garder la lumière. Un siège haut d'îlot à coque claire comme du verre se fait presque invisible. Devant une crédence colorée ou un carrelage à motifs, il laisse le décor parler. Dans une cuisine blanche, il prolonge la **luminosité** ; dans une cuisine sombre, ses pieds dorés font briller l'ensemble. Seule la version **fumée**, teintée de gris, assombrit un peu le contraste.
 
-Pour d'autres matières légères, voyez nos [tabourets de bar en plastique](/collections/tabouret-de-bar-plastique) ; pour une silhouette signée, nos [tabourets de bar design](/collections/tabouret-de-bar-design).
+Pour d'autres matières légères, voyez nos [tabourets de bar en plastique](/collections/tabouret-de-bar-plastique).
 
 <!-- faq -->
 

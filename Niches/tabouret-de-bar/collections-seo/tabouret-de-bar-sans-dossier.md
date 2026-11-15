@@ -45,7 +45,7 @@ Ce qui leur manque leur donne leur nom : aucun dossier sur ces tabourets hauts, 
 
 Ce siège haut se réduit à son assise : rien derrière le dos pour s'appuyer. Plus qu'avec dossier : sans flancs ni accoudoirs, on se serre. Un tabouret haut au dos libre se serre plus facilement autour du comptoir. Comptez **50 à 55 cm** par tabouret rond et 60 cm pour un repas confortable. Un **comptoir** de 150 cm reçoit ainsi trois tabourets, voire quatre pour un apéro debout. Sans rien derrière le dos, ces sièges hauts se serrent mieux que tous les autres.
 
-Pour un siège qui se range à plat, voyez nos [tabourets de bar pliants](/collections/tabouret-de-bar-pliant) ; pour les longs repas, nos [tabourets de bar avec dossier](/collections/tabouret-de-bar-avec-dossier).
+Pour un siège qui se range à plat, voyez nos [tabourets de bar pliants](/collections/tabouret-de-bar-pliant).
 
 <!-- faq -->
 

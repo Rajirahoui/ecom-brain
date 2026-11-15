@@ -41,7 +41,7 @@ Brun chocolat, brun cognac, brun noisette : c'est la couleur de la châtaigne. D
 
 Le brun de la châtaigne et du café habille ce siège haut. Le marron aime le **bleu canard**, son complémentaire chic, et le vert olive, son voisin naturel. Sur un tabouret haut d'îlot couleur chocolat ou cognac, ces accords fonctionnent. Le **crème** et le blanc cassé l'éclairent sans le contrarier. Le noir, enfin, le rend plus graphique. Évitez seulement le gris très froid, qui le fait paraître terne.
 
-Pour le contraste inverse, voyez nos [tabourets de bar noirs](/collections/tabouret-de-bar-noir) ; pour l'aspect cuir, nos [tabourets de bar en cuir](/collections/tabouret-de-bar-cuir).
+Pour le contraste inverse, voyez nos [tabourets de bar noirs](/collections/tabouret-de-bar-noir).
 
 <!-- faq -->
 

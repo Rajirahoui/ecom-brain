@@ -37,7 +37,7 @@ Le duo **chêne et noir**, bois moyen sur métal noir mat, signe le **style indu
 
 Le point faible d'un mélange de matières, c'est la jonction. C'est vrai pour un tabouret haut d'îlot plus que pour tout autre siège, perché sur son repose-pieds. Le bois travaille avec l'humidité, le métal non : resserrez les **vis apparentes** une ou deux fois par an. Sous les pieds, des embouts ou des **patins antidérapants**, comme sur notre coque blanche et notre tissu gris, évitent les glissades et protègent le sol.
 
-Pour le bois seul, voyez nos [tabourets de bar en bois](/collections/tabouret-de-bar-bois) ; pour une assise plus douce, nos [tabourets de bar en tissu](/collections/tabouret-de-bar-tissu).
+Pour une assise plus douce, voyez nos [tabourets de bar en tissu](/collections/tabouret-de-bar-tissu).
 
 <!-- faq -->
 

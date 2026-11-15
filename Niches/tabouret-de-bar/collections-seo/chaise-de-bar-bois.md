@@ -39,7 +39,7 @@ Regardez la tranche et le dessous de l'assise. Sur une chaise haute d'îlot, per
 
 Un chiffon à peine humide au quotidien, jamais d'eau qui stagne au pied. Sur une chaise haute d'îlot, c'est le repose-pieds qui reçoit le plus de coups. Une **finition huilée** se nourrit une ou deux fois par an ; un **vernis mat** se nettoie et ne demande rien d'autre. Le cannage se dépoussière à la brosse souple. Gardez l'entretien à la cire pour le bois brut : sur un vernis, elle graisse sans pénétrer. En hêtre, en acacia ou en noyer, cette chaise haute garde son dossier là où un tabouret de bar n'en a pas.
 
-Vous mangez tous les jours à l'îlot ? Nos [chaises de bar de cuisine](/collections/chaise-de-bar-cuisine) sont choisies pour ça. Envie de fibre naturelle ? Voyez nos [chaises de bar en rotin](/collections/chaise-de-bar-rotin). Pour comparer tous les modèles, retrouvez [toutes nos chaises de bar](/collections/chaise-de-bar).
+Vous mangez tous les jours à l'îlot ? Nos [chaises de bar de cuisine](/collections/chaise-de-bar-cuisine) sont choisies pour ça.
 
 <!-- faq -->
 

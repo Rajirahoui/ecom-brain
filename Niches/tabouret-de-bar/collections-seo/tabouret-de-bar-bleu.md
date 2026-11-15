@@ -41,7 +41,7 @@ C'est l'image du **bord de mer** : murs blancs, bleu profond, bois flotté. Des 
 
 Le bleu a un complémentaire, l'orange : un pot en **terracotta**, un torchon rouille ou un plan en bois roux créent un contraste vivant. Autour d'un tabouret haut d'îlot couleur marine, ce contraste réveille la cuisine. Le **jaune moutarde**, plus audacieux, donne un air rétro. Pour rester sobre, associez-le au gris clair, au blanc cassé et au bois.
 
-Pour la teinte la plus tendance, voyez nos [tabourets de bar bleu canard](/collections/tabouret-de-bar-bleu-canard) ; pour le toucher, nos [tabourets de bar en velours](/collections/tabouret-de-bar-velours).
+Pour la teinte la plus tendance, voyez nos [tabourets de bar bleu canard](/collections/tabouret-de-bar-bleu-canard).
 
 <!-- faq -->
 

@@ -41,7 +41,7 @@ En **position basse**, l'enfant grimpe seul ; on le remonte ensuite à la bonne 
 
 Tout repose sur l'**embase ronde** : de 38,5 à 45 cm de diamètre sur nos modèles. Plus elle est large, plus le tabouret est stable. Un anneau antidérapant dessous protège le sol. Certains modèles ajoutent un **cache-vérin**, une jupe qui masque le piston chromé et le protège des chocs.
 
-Pour une assise qui tourne aussi, voyez nos [tabourets de bar pivotants](/collections/tabouret-de-bar-pivotant) ; pour les chaises, nos [chaises de bar réglables](/collections/chaise-de-bar-reglable).
+Pour une assise qui tourne aussi, voyez nos [tabourets de bar pivotants](/collections/tabouret-de-bar-pivotant).
 
 <!-- faq -->
 

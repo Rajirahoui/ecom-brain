@@ -39,7 +39,7 @@ Non, si le design part de l'usage. Nos modèles gardent tous un dossier : tress�
 
 ## Quelle chaise de bar design pour une petite cuisine ?
 
-Une pièce de designer avant tout, montée à hauteur de bar. Le transparent. C'est la signature des designers pour une chaise haute qui s'efface autour de l'îlot. Une chaise de bar transparente laisse passer la lumière et s'efface dans la pièce ; nous en proposons sur pieds chromés ou noirs, à 65 et 66 cm d'assise. Une teinte claire et un **piètement fin** produisent le même effet, et laissent le **plan dégagé**. Pour un contraste franc, voyez nos [chaises de bar noires](/collections/chaise-de-bar-noire). Vous hésitez encore ? Toute la gamme est réunie dans nos [chaises de bar](/collections/chaise-de-bar). Pièce de designer : la hauteur d'un tabouret de bar, mais le dossier d'une vraie chaise. C'est le siège transparent qu'ont rendu célèbre les designers, version chaise haute.
+Une pièce de designer avant tout, montée à hauteur de bar. Le transparent. C'est la signature des designers pour une chaise haute qui s'efface autour de l'îlot. Une chaise de bar transparente laisse passer la lumière et s'efface dans la pièce ; nous en proposons sur pieds chromés ou noirs, à 65 et 66 cm d'assise. Une teinte claire et un **piètement fin** produisent le même effet, et laissent le **plan dégagé**. Pour un contraste franc, voyez nos [chaises de bar noires](/collections/chaise-de-bar-noire). Pièce de designer : la hauteur d'un tabouret de bar, mais le dossier d'une vraie chaise. C'est le siège transparent qu'ont rendu célèbre les designers, version chaise haute.
 
 <!-- faq -->
 

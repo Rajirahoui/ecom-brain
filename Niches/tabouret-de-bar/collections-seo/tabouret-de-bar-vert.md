@@ -45,7 +45,7 @@ La couleur des feuilles et du sapin habille ce siège haut. Le vert profond appe
 
 Face à une **fenêtre** sur jardin, il prolonge le paysage à l'intérieur. Un tabouret haut d'îlot couleur sauge ou sapin y trouve sa place naturelle. Près de quelques **plantes**, il compose un coin vert cohérent. Dans une cuisine blanche, il devient la couleur principale de la pièce. Évitez seulement de le poser devant un îlot du même vert : il s'y fondrait.
 
-Pour un neutre facile, voyez nos [tabourets de bar gris](/collections/tabouret-de-bar-gris) ; pour les chaises, nos [chaises de bar vertes](/collections/chaise-de-bar-verte).
+Pour un neutre facile, voyez nos [tabourets de bar gris](/collections/tabouret-de-bar-gris).
 
 <!-- faq -->
 

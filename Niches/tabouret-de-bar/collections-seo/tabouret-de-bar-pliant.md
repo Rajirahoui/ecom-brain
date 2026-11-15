@@ -41,7 +41,7 @@ Nos modèles noirs de 77 et 80 cm et notre effet rotin marron sont prévus pour 
 
 Pliable à plat, ce siège haut se range en un geste. **Derrière une porte**, dans un placard à balais, sous un lit ou contre un mur. Un tabouret haut de comptoir replié à plat se glisse partout. Notre simili bleu, vendu par quatre, ne fait plus que 3,5 cm d'épaisseur plié. Un **crochet mural** solide permet aussi d'en suspendre un ou deux, assise contre le mur.
 
-Pour régler la hauteur au lieu de plier, voyez nos [tabourets de bar réglables](/collections/tabouret-de-bar-reglable) ; pour dehors, nos [tabourets de bar d'extérieur](/collections/tabouret-de-bar-exterieur).
+Pour régler la hauteur au lieu de plier, voyez nos [tabourets de bar réglables](/collections/tabouret-de-bar-reglable).
 
 <!-- faq -->
 

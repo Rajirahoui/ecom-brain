@@ -102,6 +102,8 @@ H4_SOUS_H2 = CORPS_OK.replace("### Le chêne, roi du tabouret de bar en bois\n\n
     (dict(corps=CORPS_OK.replace("**un mois d'usage**", "**dur et huilé**")), "double"),
     (dict(corps=CORPS_OK.replace("/collections/tabouret-de-bar-industriel", "/collections/inconnue")), "lien"),
     (dict(corps=CORPS_OK.replace("(/collections/tabouret-de-bar-industriel)", "(/collections/all)")), "suivante"),
+    # Raji, 15/11 : une collection ne lie QUE la collection fille suivante, jamais deux collections
+    (dict(corps=CORPS_OK + " Et nos [tabourets de bar en métal](/collections/tabouret-de-bar-metal)."), "un seul lien"),
     (dict(corps=CORPS_OK + " Livraison rapide."), "interdit"),
     (dict(seo_titre="Tabouret de bar en bois massif, chêne et acacia | Le Tabouret!"), "titre SEO"),
     (dict(seo_description="Trop court : tabouret de bar en bois."), "meta"),

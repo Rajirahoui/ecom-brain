@@ -45,7 +45,7 @@ Une **cuisine blanche** peut virer au laboratoire. Des tabourets hauts couleur n
 
 Le blanc se salit, le bois boit : deux entretiens différents. C'est le cas sur un tabouret haut d'îlot, entre une assise couleur neige et des pieds en hêtre. Sur le simili, une éponge et de l'**eau savonneuse**, puis un chiffon sec. Sur la **bouclette**, un coup de brosse douce et un détachant textile en cas de tache. Sur le bois, un chiffon à peine humide, jamais détrempé. Assise couleur neige d'un côté, pieds en hêtre de l'autre.
 
-Pour le blanc seul, voyez nos [tabourets de bar blancs](/collections/tabouret-de-bar-blanc) ; pour les chaises nordiques, nos [chaises de bar scandinaves](/collections/chaise-de-bar-scandinave).
+Pour le blanc seul, voyez nos [tabourets de bar blancs](/collections/tabouret-de-bar-blanc).
 
 <!-- faq -->
 

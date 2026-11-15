@@ -41,7 +41,7 @@ C'est la plus sombre des couleurs, celle de l'encre et du charbon. Plus qu'un gr
 
 La couleur de l'encre et du charbon, la plus sombre de toutes, habille ce siège haut. Noir sur noir, le tabouret disparaît. Un tabouret haut d'îlot couleur d'encre, devant des façades sombres, s'efface. Pour qu'il existe dans une **cuisine contemporaine** sombre, jouez sur la matière : un velours qui accroche la lumière, un cannage qui laisse voir à travers, ou des **pieds dorés** qui brillent sous l'îlot. Le transparent sur pieds noirs, lui, garde la ligne sans alourdir.
 
-Pour une touche plus douce, voyez nos [tabourets de bar blanc et bois](/collections/tabouret-de-bar-blanc-et-bois) ; pour le duo le plus demandé, nos [tabourets de bar noir et bois](/collections/tabouret-de-bar-noir-et-bois).
+Pour une touche plus douce, voyez nos [tabourets de bar blanc et bois](/collections/tabouret-de-bar-blanc-et-bois).
 
 <!-- faq -->
 

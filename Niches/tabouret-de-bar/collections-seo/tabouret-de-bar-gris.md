@@ -41,7 +41,7 @@ C'est la couleur entre le blanc et le noir, celle du béton et de l'ardoise. Not
 
 Entre le blanc et le noir, la couleur du béton et de l'ardoise habille ce siège haut. Gris sur gris, le risque est la monotonie. Des tabourets hauts couleur ardoise ou anthracite risquent de se fondre dans le décor. Devant un îlot en **béton ciré**, jouez la différence de matière plutôt que de couleur : un **tissu chiné**, un velours, un simili matelassé. La texture crée des ombres, et l'œil distingue le tabouret du plan sans qu'une couleur vive soit nécessaire.
 
-Pour une couleur plus profonde, voyez nos [tabourets de bar bleus](/collections/tabouret-de-bar-bleu) ; pour le toucher, nos [tabourets de bar en tissu](/collections/tabouret-de-bar-tissu).
+Pour une couleur plus profonde, voyez nos [tabourets de bar bleus](/collections/tabouret-de-bar-bleu).
 
 <!-- faq -->
 

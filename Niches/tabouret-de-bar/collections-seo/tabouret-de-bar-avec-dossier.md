@@ -41,7 +41,7 @@ L'assise, souvent ; le dossier, rarement en entier. C'est la partie où l'on s'a
 
 Un enfant bouge, se retourne, se penche. Sur un siège haut, un appui pour le dos change tout. Le dossier le retient et l'empêche de basculer en arrière : c'est la première règle de **sécurité des enfants** à l'îlot. Ajoutez un **repose-pieds bas**, à 20 cm environ, pour qu'il monte seul, et préférez quatre pieds écartés à un pied central qui tourne.
 
-Pour poser les bras, voyez nos [tabourets de bar avec accoudoirs](/collections/tabouret-de-bar-avec-accoudoir) ; pour la version la plus compacte, nos [tabourets de bar sans dossier](/collections/tabouret-de-bar-sans-dossier).
+Pour poser les bras, voyez nos [tabourets de bar avec accoudoirs](/collections/tabouret-de-bar-avec-accoudoir).
 
 <!-- faq -->
 

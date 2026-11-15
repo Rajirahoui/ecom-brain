@@ -41,7 +41,7 @@ Une coque en plastique moulé d'une seule pièce, ici du polypropylène, se nett
 
 Un siège haut en polypropylène ou en résine, lavable à grande eau. Un plastique terni est souvent un plastique encrassé. C'est vrai pour une coque de siège haut d'îlot en polypropylène comme pour une assise en résine. Lavez-le à l'eau chaude savonneuse, puis frottez les taches avec une pâte de **bicarbonate** et d'eau, à l'éponge douce. Rincez et laissez sécher. Évitez l'acétone, l'eau de Javel pure et les grattoirs : l'**entretien facile** du plastique ne demande rien de plus. C'est l'avantage du polypropylène sur toutes les autres matières.
 
-Pour retrouver une matière naturelle, voyez nos [tabourets de bar en bois](/collections/tabouret-de-bar-bois) ; pour la terrasse, nos [tabourets de bar d'extérieur](/collections/tabouret-de-bar-exterieur).
+Pour retrouver une matière naturelle, voyez nos [tabourets de bar en bois](/collections/tabouret-de-bar-bois).
 
 <!-- faq -->
 

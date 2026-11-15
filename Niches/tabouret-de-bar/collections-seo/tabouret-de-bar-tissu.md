@@ -41,7 +41,7 @@ Commencez par le choix du tissu : un **tissu chiné**, mêlant deux fils de tein
 
 Un tissu se juge à la main, mais il dure par ses **coutures**. Sur un tabouret haut d'îlot habillé de textile, ce sont elles qui travaillent à chaque passage. Elles doivent être droites, serrées, sans fil qui dépasse : c'est là que le tissu cède en premier. Le capitonnage de notre modèle bleu canard tient le tissu tendu et limite les plis. Sous le tissu, une **mousse dense** reprend sa forme au lieu de garder le creux de l'assise.
 
-Pour le toucher le plus chic, voyez nos [tabourets de bar en velours](/collections/tabouret-de-bar-velours) ; pour les chaises, nos [chaises de bar en tissu](/collections/chaise-de-bar-tissu).
+Pour le toucher le plus chic, voyez nos [tabourets de bar en velours](/collections/tabouret-de-bar-velours).
 
 <!-- faq -->
 

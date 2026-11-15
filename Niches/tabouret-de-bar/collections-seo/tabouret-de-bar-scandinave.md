@@ -45,7 +45,7 @@ Rien de trop : pas de moulure, pas de dorure inutile, pas de motif. Un siège ha
 
 On l'imagine dans une cuisine blanche, mais il brille aussi devant des façades vert foncé, bleu nuit ou anthracite. Le siège haut nordique, en hêtre clair, y gagne en éclat. Le **bois clair** y devient le point lumineux de la pièce, et le **contraste** rend ses lignes plus nettes. Notre coque noire sur hêtre, elle, relie les deux mondes.
 
-Pour l'élégance milanaise, voyez nos [tabourets de bar design italien](/collections/tabouret-de-bar-design-italien) ; pour les chaises, nos [chaises de bar scandinaves](/collections/chaise-de-bar-scandinave).
+Pour l'élégance milanaise, voyez nos [tabourets de bar design italien](/collections/tabouret-de-bar-design-italien).
 
 <!-- faq -->
 

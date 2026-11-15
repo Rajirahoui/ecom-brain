@@ -41,7 +41,7 @@ Pour le comptoir d'un café ou d'un restaurant, ce siège haut encaisse tout. Le
 
 Au **bar**, devant un comptoir de 105 à 110 cm, il faut une assise de 75 à 80 cm : nos modèles à 76 et 77 cm conviennent. Au **restaurant**, autour de tables hautes, un modèle réglable s'adapte au mobilier existant. Au bar d'un hôtel, les accoudoirs invitent à rester pour un deuxième verre.
 
-Pour la maison, voyez nos [tabourets de bar de cuisine](/collections/tabouret-de-bar-cuisine) ; pour la robustesse du métal, nos [tabourets de bar en métal](/collections/tabouret-de-bar-metal).
+Pour la maison, voyez nos [tabourets de bar de cuisine](/collections/tabouret-de-bar-cuisine).
 
 <!-- faq -->
 

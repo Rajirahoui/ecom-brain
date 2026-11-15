@@ -41,7 +41,7 @@ Le métal a la réputation d'être dur et froid, et c'est vrai pour un repas lon
 
 Un siège haut d'atelier, né dans les lofts. Mesurez votre plan, puis retirez 25 à 30 cm. C'est la règle pour un siège haut d'esprit atelier, en acier noir. Un îlot de 90 à 100 cm appelle nos modèles à 66,5, 71 ou 72 cm ; un **bar de 105 cm** appelle les 75,5 et 76 cm. Le **repose-pieds** compte autant : en barre ou en cadre, il doit tomber sous les talons.
 
-Pour une matière plus douce, voyez nos [tabourets de bar en rotin](/collections/tabouret-de-bar-rotin) ; pour la même allure en plus chaud, nos [tabourets de bar bois et métal](/collections/tabouret-de-bar-bois-et-metal).
+Pour une matière plus douce, voyez nos [tabourets de bar en rotin](/collections/tabouret-de-bar-rotin).
 
 <!-- faq -->
 

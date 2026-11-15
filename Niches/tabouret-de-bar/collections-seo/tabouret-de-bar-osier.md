@@ -41,7 +41,7 @@ Des brins de saule tressés, comme ceux des paniers de campagne, habillent ce si
 
 La vannerie de saule des paniers de campagne, sur un siège haut d'îlot. Dans une cuisine **bohème**, il s'entoure de plantes, de tapis berbères et de céramiques. Un tabouret haut d'îlot façon vannerie de saule y trouve naturellement sa place. Dans une maison de **bord de mer**, il appelle le blanc, le bleu délavé et le bois flotté. Dans une cuisine plus urbaine, ses pieds noirs le relient au métal des luminaires.
 
-Pour un tressage plus graphique, voyez nos [tabourets de bar transparents](/collections/tabouret-de-bar-transparent) ; pour la fibre de palmier, nos [tabourets de bar en rotin](/collections/tabouret-de-bar-rotin).
+Pour un tressage plus graphique, voyez nos [tabourets de bar transparents](/collections/tabouret-de-bar-transparent).
 
 <!-- faq -->
 

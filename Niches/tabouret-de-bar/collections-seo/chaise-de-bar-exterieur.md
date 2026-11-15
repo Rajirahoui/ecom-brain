@@ -37,7 +37,7 @@ Une table haute d'extérieur mesure souvent 105 à 110 cm, comme un comptoir : i
 
 Mieux vaut l'éviter. Une chaise haute de jardin, même en acacia ou en résine, vit plus longtemps à l'abri l'hiver. Même un bois d'extérieur grisaille sous les UV et se fend s'il gèle mouillé ; un **traitement anti-UV** ralentit la décoloration sans l'arrêter. Rentrez les chaises ou couvrez-les l'hiver. Beaucoup d'acheteurs découvrent trop tard que leurs chaises ne devaient pas sortir, faute de mention sur la fiche ; sur les nôtres, l'**usage intérieur ou extérieur** est écrit noir sur blanc.
 
-Pour d'autres lignes, voyez nos [chaises de bar design](/collections/chaise-de-bar-design) et notre [tabouret de bar d'extérieur](/collections/tabouret-de-bar-exterieur). Et pour voir l'ensemble de la gamme, parcourez [toutes nos chaises de bar](/collections/chaise-de-bar).
+Pour d'autres lignes, voyez nos [chaises de bar design](/collections/chaise-de-bar-design).
 
 <!-- faq -->
 
