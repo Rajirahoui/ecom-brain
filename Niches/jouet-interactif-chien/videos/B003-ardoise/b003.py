@@ -1,0 +1,535 @@
+"""Créa B003 (15/11) : pub Lekverk 1820992266006842 (créa n°3 du relevé du 14/11) refaite à l'identique avec nos mannequins.
+Ordres de Raji : la dame devient l'HOMME B (mannequins/homme-B.png, même âge qu'elle), la fille devient l'ADO (garçon aux cheveux
+longs, mannequins/ado-1.png) : son corps, ses jambes, ses mains aussi. « Fais attention au mouvement de la bouche » : les deux plans
+face caméra (S01, S20) sont tirés AVEC le son natif de Grok, qui dit la phrase française de voix-off-FR.md ; ce son sert de voix
+guide et ne va jamais sur la vidéo (la vraie voix sera posée par Raji).
+Méthode qui a marché sur B001 v3 et B002 :
+- clés par Codex (gratuit) aux secondes ENTIÈRES exactes de chaque plan, têtes de référence fixes (une par mannequin) ;
+- contrôle de chaque clé : cadrage sur la source (±2 %, <= 10 px) et dessins lumineux fidèles ; sinon nouvel essai ;
+- jamais d'objet ajouté dans une main cachée par les sous-titres (leçon B002 : le feutre inventé sous les mots) ;
+- UN tirage Grok continu par plan, au plus 4 repères (limite kie), étirement par flux optique (interp.py).
+Plafond : 300 crédits (choix écrit de Raji du 15/11). Registre : _travail/depenses.jsonl. Clé Kie : ~/.kie.env, jamais affichée.
+  python b003.py devis
+  python b003.py cles [S03 | 210 ...] [--essais 2] [--paralleles 3]   (Codex, gratuit)
+  python b003.py verif                       contrôle chiffré des clés + planches
+  python b003.py grok S01 ... [--dry-run]    (PAYANT, 4,5 cr par seconde en 720p)
+  python b003.py assembler                   tdn-B003-ardoise.mp4 (sans son) + contrôle des coupes
+  python b003.py apercu S01 ...              source | B003 côte à côte, joué deux fois
+  python b003.py comparaison                 ORIGINAL | B003 avec le son d'origine
+"""
+import json, math, os, shutil, subprocess, sys, threading, time, urllib.request
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime
+from pathlib import Path
+
+import av
+import cv2
+import numpy as np
+from PIL import Image, ImageDraw
+
+ICI = Path(__file__).resolve().parent
+B002 = ICI.parent / 'B002-ardoise'
+sys.path.insert(0, str(B002))
+import b002, codex_cles, interp, recaler   # outils génériques 720 x 1280 (b002 : api, televerser, solde, journal d'équipe)
+
+T = ICI / '_travail'
+CLES, CLIPS, VERIF, BRUTS, MANNEQUINS = T / 'cles', T / 'clips', T / 'verif', T / 'codex', T / 'mannequins'
+SOURCE = T / 'source' / 'lekverk-1820992266006842.mp4'
+SORTIE = ICI / 'tdn-B003-ardoise.mp4'
+REGISTRE = T / 'depenses.jsonl'
+W, H, FPS, N_IMAGES = 720, 1280, 30, 1255
+PROJET = 'TDN-B003-ardoise'
+PLAFOND = 300.0          # 15/11 : choix écrit de Raji « 300 crédits » pour la créa n°3
+SOLDE_PLANCHER = 20.0
+PRIX_GROK_S = 4.5        # grok-imagine-video-1-5-preview 720p, par seconde
+TETE_HOMME, MAIN_HOMME, TETE_ADO = MANNEQUINS / 'tete-homme.png', MANNEQUINS / 'main-homme.png', MANNEQUINS / 'tete-ado.png'
+
+HOMME = ("a man about 45 years old with short dark-brown hair greying at the temples and a short stubble beard, in a plain "
+         "royal-blue long-sleeve top")
+ADO = ("a slim teenage boy about 15 years old with long straight light-brown hair past his shoulders, in a plain heather-grey "
+       "hoodie and light-grey sweatpants")
+REPLIQUES = {   # voix-off-FR.md, phrases 1 et 10 (validées par Raji le 15/11)
+    'S01': "Je l'ai achetée pour mon fils… mais en fait, je la garde pour moi !",
+    'S20': "Pour Noël, un anniversaire… ou juste parce que tu adores créer !",
+}
+# (id, première image, dernière image, qui, genre, description) — coupes de la source (S19 = 11 « coupes » du chiffon rapide, un seul plan)
+PLANS = [
+    ('S01', 0, 120, {'homme'}, 'parole', "Handheld phone video in a cosy room lit in purple: " + HOMME + " sits at a wooden desk and draws on a "
+     "glowing transparent LED drawing board standing on its white stand, then turns his head to the camera, smiles and talks to the "
+     "camera, exactly as the reference frames show."),
+    ('S02', 121, 186, {'ado'}, 'geste', "From behind and slightly above: " + ADO + " sits at a wooden desk and draws on a glowing "
+     "transparent LED drawing board lying flat on a picture of a cat; warm dim light; handheld."),
+    ('S03', 187, 243, {'homme'}, 'dessin', HOMME[0].upper() + HOMME[1:] + " sits at a round wooden dining table and traces a picture on a "
+     "glowing transparent LED drawing board on its white stand; a framed drawing, a green plant and a sideboard behind; handheld."),
+    ('S04', 244, 414, {'homme'}, 'dessin', "Close-up of a glowing transparent LED drawing board on its white stand on a wooden table: the "
+     "man's hand, royal-blue sleeve, draws glowing blue flowers and green stems with a marker; warm light; handheld."),
+    ('S05', 415, 487, {'homme'}, 'dessin', "Close-up: the man's hand draws glowing yellow and purple neon leaves with a marker on a "
+     "transparent LED drawing board on its white stand; a potted plant behind; handheld."),
+    ('S06', 488, 538, {'homme'}, 'geste', "Close-up of a transparent LED drawing board covered with glowing white, yellow and purple neon "
+     "leaves; the man's hands hold the board by its lower edge; warm light; handheld."),
+    ('S07', 539, 563, {'ado'}, 'dessin', "Top view of a white desk: a glowing LED drawing board on a picture of a cat; the long-haired "
+     "teenage boy's head at the bottom of the frame, he draws; markers lying around; handheld."),
+    ('S08', 564, 587, {'ado'}, 'dessin', "Close-up from above: the teenage boy's slim hand, no nail polish, traces a glowing blue cat with a "
+     "white marker on a transparent LED board placed over a picture of a cat; his knees in light-grey sweatpants at the bottom; handheld."),
+    ('S09', 588, 610, {'ado'}, 'dessin', "Close-up from above: the teenage boy's slim hand, no nail polish, keeps tracing the glowing blue cat "
+     "with a marker on the transparent LED board over the cat picture; his knees in light-grey sweatpants at the bottom; handheld."),
+    ('S10', 611, 760, {'homme'}, 'dessin', "Close-up: the man's hand traces with a white marker a glowing white outline of a portrait on a "
+     "transparent LED board laid in a golden frame over a black-and-white picture; warm light; handheld."),
+    ('S11', 761, 813, {'homme'}, 'geste', "The coloured glowing portrait (yellow hair, blue dress) on the transparent LED board in the golden "
+     "frame, in a dark room; the camera moves slowly as the reference frames show."),
+    ('S12', 814, 863, {'ado'}, 'dessin', "From behind: " + ADO + " sits at a white desk and draws on a glowing LED drawing board; a wooden "
+     "dresser and toys behind; handheld."),
+    ('S13', 864, 894, {'ado'}, 'geste', "The teenage boy's hand holds up the transparent LED board with a glowing blue cat drawing, its white "
+     "stand next to it, near a wooden desk; handheld."),
+    ('S14', 895, 946, {'ado'}, 'geste', "Close-up of the glowing blue cat drawing on the transparent LED drawing board on its white stand, the "
+     "teenage boy's hand at the bottom; warm light; handheld."),
+    ('S15', 947, 988, {'ado', 'homme'}, 'geste', "On a wooden floor: the teenage boy stands in light-grey sweatpants and white socks, the "
+     "transparent LED board and its stand at his feet; the man's hand in a royal-blue sleeve hands him colourful markers and a grey "
+     "cloth; handheld."),
+    ('S16', 989, 1017, {'ado'}, 'geste', "The teenage boy sits on a white chair at a white table, his legs in light-grey sweatpants, and "
+     "scrolls on a phone in his slim hand, no nail polish; handheld."),
+    ('S17', 1018, 1051, {'ado'}, 'dessin', "In a dark room, a glowing transparent LED board with a blue wave and a white flower; the teenage "
+     "boy's long-haired head at the bottom right, he draws; handheld."),
+    ('S18', 1052, 1080, {'ado'}, 'dessin', "Close-up from above: the teenage boy's slim hand, no nail polish, traces the glowing blue cat with "
+     "a marker on the transparent LED board over the cat picture; his knees in light-grey sweatpants at the bottom; handheld."),
+    ('S19', 1081, 1130, {'ado'}, 'effacement', "Close-up: the teenage boy's slim hand, no nail polish, quickly wipes the glowing blue cat "
+     "drawing off a white board with a small grey cloth, fast back-and-forth movements; handheld."),
+    ('S20', 1131, 1254, {'homme'}, 'parole', "Handheld phone video: " + HOMME + " sits at a wooden table at home with a glowing transparent "
+     "LED drawing board on its white stand in front of him, a marker in his hand, and talks to the camera, exactly as the reference "
+     "frames show."),
+]
+ZONE = (40, 150, 680, 1150)   # zone de contrôle du cadrage et des dessins (repère 720 x 1280)
+
+# ---------------------------------------------------------------- consignes des clés (Codex)
+K_DEBUT = (
+    "Minimal local edit of this video frame (the first image). The composition must not change at all: same camera framing, every "
+    "person, arm, hand, finger, leg, marker, cloth, phone and object keeps exactly the same position, size, pose and cropping as in "
+    "the original, including anything cut off at the edge of the frame. Do not add, remove or move any object or drawing. "
+    "Change ONLY these things: "
+    "1) remove completely the big subtitle words with a thick black outline in the middle of the frame (white, yellow or blue "
+    "letters); rebuild only what continues from around them (table, floor, wall, furniture, board, glowing lines, clothes, skin) in "
+    "the simplest natural way. NEVER put a marker, pen, cloth, phone or any object in a hand, nor anything else, in the area of the "
+    "removed words unless it visibly continues from outside that area: a hand hidden by the words stays as it is outside them; ")
+K_HOMME = (
+    "2) the adult woman, or any part of her that is visible (face, hair, arms, adult hands), becomes OUR MAN: about 45 years old, with "
+    "the face, the short dark-brown hair greying at the temples and the short stubble beard of the reference image of his head; he "
+    "wears a plain royal-blue long-sleeve top. He keeps exactly her position, size, pose, head angle, gaze direction, mouth opening "
+    "and expression, arms, hands and whatever they hold. His hands are a man's hands: fair skin, short natural nails, no nail polish, "
+    "no rings, no bracelet, no watch. Where only part of her is visible (only a hand, only an arm), show only that same part, as his. "
+    "In this frame, every adult hand that draws or holds the board is HIS hand; ")
+K_ADO = (
+    "3) the girl, or any part of her that is visible (long hair from behind, head, hands with red nails, arms, legs, body), becomes OUR "
+    "TEENAGE BOY: about 15 years old, slim, with the face and the long straight light-brown hair (past the shoulders, parted in the "
+    "middle) of the reference image of his head; soft features but clearly a boy: flat chest, boyish shoulders and arms. He wears a "
+    "plain heather-grey hoodie, light-grey sweatpants and white socks. His hands are slim boy's hands: fair skin, short natural nails, "
+    "NO nail polish, no rings. He keeps exactly her position, size, pose, head angle, arms, hands, legs and whatever they hold. Where "
+    "only part of her is visible, show only that same part, as his. In this frame, the hands with red nails are HIS hands; ")
+K_FIN = (
+    "Everything else stays pixel-identical: same framing and camera angle, same light and colours, the clear acrylic LED board, its "
+    "stand and its glowing edge, every glowing neon drawing exactly as it is (same strokes, shapes, colours and positions; nothing "
+    "completed, erased, redrawn or simplified), the pictures under the board, the markers, the furniture, floor, walls and decor. They "
+    "look like real people filmed with an iPhone: real skin, natural hair, never waxy, plastic or doll-like. No added text, no logo, "
+    "no watermark.")
+
+
+def refs_et_texte(qui):
+    refs, noms = [], []
+    if 'homme' in qui: refs += [TETE_HOMME, MAIN_HOMME]; noms += ["a close crop of OUR MAN's head", "a close crop of OUR MAN's hand holding a marker"]
+    if 'ado' in qui: refs += [TETE_ADO]; noms += ["a portrait of OUR TEENAGE BOY"]
+    txt = (" The other attached images, in order after the first one, are: " + '; '.join(noms) + ". Use them ONLY for the identity "
+           "of these people (face, hair, skin, hands, clothes colour); never copy their pose, head angle, expression, framing, light or "
+           "background: the first image decides all of that. ")
+    return refs, txt
+
+
+K_BOUCHE = ("4) MOUTH: his lips are closed and relaxed, as just before he starts talking or just after he has finished his "
+            "sentence; same head angle, gaze and expression otherwise; ")
+
+
+def prompt_cle(k):
+    _, _, _, qui, genre, _ = plan_de(k)
+    _, txt = refs_et_texte(qui)
+    return (codex_cles.ENTETE + K_DEBUT + (K_HOMME if 'homme' in qui else '') + (K_ADO if 'ado' in qui else '')
+            + (K_BOUCHE if genre == 'parole' else '') + txt + K_FIN)
+
+
+# ---------------------------------------------------------------- consignes de Grok
+INTRO = (" This is one continuous shot. The extra reference images are exact checkpoints of this same shot at their timestamps: "
+         "the video passes through each of them exactly. The room, the furniture and the board stay solid and consistent the whole "
+         "time: no warping, no breathing, no wobble; nothing in the background moves, falls or changes shape.")
+GENRE = {
+    'dessin': (" Only the strokes that are in a later reference frame and not in an earlier one get drawn, by the marker tip, in the "
+               "marker's colour: the glowing line appears only exactly where the tip touches the board and grows continuously behind "
+               "it, like real ink. No line or drawing fades in, fades out or moves by itself; every other glowing drawing stays exactly "
+               "unchanged."),
+    'effacement': (" The blue drawing disappears only exactly where the cloth passes over it, as the cloth moves; parts the cloth has "
+                   "not touched stay exactly as they are, and nothing that was wiped ever reappears."),
+    'geste': " The glowing drawings stay exactly unchanged; nothing is drawn or erased.",
+    'parole': (" The glowing drawings stay exactly unchanged. He speaks French with natural, clearly articulated lip movements that "
+               "match every syllable of his words; when he has finished his sentence he closes his mouth and keeps looking at the camera."),
+}
+PERSONNES = {
+    'homme': (" Same man in every frame: same face, same short dark-brown hair greying at the temples, same stubble, same royal-blue "
+              "top; a man's hands with five fingers and no nail polish; his face keeps its shape while he moves, no morphing."),
+    'ado': (" Same teenage boy in every frame: same face, same long straight light-brown hair, same heather-grey hoodie and light-grey "
+            "sweatpants; slim boy's hands with five fingers and no nail polish; no morphing."),
+}
+FIN = (" The camera goes smoothly from the framing of each reference frame to the next exactly as they show, with no extra shake, "
+       "no zoom and no camera move that the reference frames do not show. Natural realistic motion. No other person, no extra arm "
+       "or hand. No text overlay, no captions, no subtitles, no sticker, no logo, no watermark.")
+
+
+def plan(pid):
+    return next(p for p in PLANS if p[0] == pid)
+
+
+def plan_de(i):
+    return next(p for p in PLANS if p[1] <= i <= p[2])
+
+
+def duree(pid):
+    _, a, b, _, genre, _ = plan(pid)
+    s = (b - a) / FPS
+    if genre == 'parole': return max(1, min(15, round(s)))   # parole : étirement proche de 1, la bouche garde le rythme de la voix
+    return max(1, min(15, math.ceil(s - 1e-6)))
+
+
+def cles_plan(pid):
+    """Clé t = image de la source à la seconde t du rendu Grok (D secondes étirées sur le plan) : t = 0..D.
+    Plans qui parlent : seulement la première et la dernière image (des repères intermédiaires imposeraient à chaque seconde la
+    bouche de la dame en norvégien, et Grok ne pourrait plus caler les lèvres sur la phrase française)."""
+    _, a, b, _, genre, _ = plan(pid); D = duree(pid)
+    if genre == 'parole': return [a, b]
+    return [a + round(t * (b - a) / D) for t in range(D + 1)]
+
+
+def toutes_cles():
+    return [k for p in PLANS for k in cles_plan(p[0])]
+
+
+def images_source(indices):
+    voulu, out = set(indices), {}
+    with av.open(str(SOURCE)) as c:
+        for i, f in enumerate(c.decode(video=0)):
+            if i in voulu: out[i] = f.to_image().convert('RGB').resize((W, H), Image.LANCZOS)
+            if i >= max(voulu): break
+    return out
+
+
+# ---------------------------------------------------------------- Codex (deux comptes ChatGPT, bascule sur « usage limit »)
+_compte = {'i': 0}; _verrou = threading.Lock()
+
+
+def codex(brut, prompt, refs, delai=1200):
+    brief = brut.with_name(brut.stem + '-brief.txt'); brief.write_text(prompt, encoding='utf-8')
+    codex_cles.archiver(brut)
+    while True:
+        with _verrou: k = _compte['i']
+        if k >= len(codex_cles.COMPTES): return 'ÉCHEC tous les comptes ChatGPT sont à leur limite'
+        env = dict(os.environ, CODEX_BIN=codex_cles.CODEX)
+        if codex_cles.COMPTES[k]: env['CODEX_HOME'] = codex_cles.COMPTES[k]
+        else: env.pop('CODEX_HOME', None)
+        try:
+            r = subprocess.run(['bash', str(codex_cles.SCRIPT), str(brut), str(brief)] + [str(x) for x in refs], env=env,
+                               capture_output=True, text=True, encoding='utf-8', errors='replace', timeout=delai)
+            sortie = (r.stdout + r.stderr).strip()[-200:]
+        except subprocess.TimeoutExpired:
+            sortie = f'délai de {delai} s dépassé'
+        if brut.exists(): return f'OK Codex (compte {k + 1})'
+        journal = Path(str(brut) + '.log')
+        limite = journal.exists() and 'usage limit' in journal.read_text(encoding='utf-8', errors='replace')
+        if not limite: return f'ÉCHEC {sortie}'
+        with _verrou:
+            if _compte['i'] == k: _compte['i'] = k + 1; print(f'compte {k + 1} à sa limite, passage au compte {k + 2}', flush=True)
+
+
+# ---------------------------------------------------------------- contrôle d'une clé
+_rembg = {}
+
+
+def masque_personnes(im):
+    if 's' not in _rembg:
+        from rembg import new_session
+        _rembg['s'] = new_session('u2net_human_seg')
+    from rembg import remove
+    m = (np.asarray(remove(im, session=_rembg['s'], only_mask=True)) > 40).astype(np.uint8)
+    return cv2.dilate(m, np.ones((31, 31), np.uint8)) > 0
+
+
+def neon(im):
+    h = cv2.cvtColor(np.asarray(im.convert('RGB')), cv2.COLOR_RGB2HSV)
+    return (h[..., 1] > 110) & (h[..., 2] > 200)
+
+
+def score(k, im):
+    """(pire écart de cadrage en %, fidélité des dessins 0..1, (s, dx, dy)) — mêmes mesures que B001 v3."""
+    src = Image.open(CLES / f'orig-{k:04d}.png').convert('RGB')
+    (s, dx, dy), _ = recaler.estimer(src, im, ZONE, fenetre=60)
+    pire = max(abs(s - 1) * 100, abs(dx) / 5, abs(dy) / 5)
+    zone = np.zeros((H, W), bool); zone[ZONE[1]:ZONE[3], ZONE[0]:ZONE[2]] = True
+    zone &= ~(masque_personnes(src) | masque_personnes(im))
+    a, b = neon(src) & zone, neon(im) & zone
+    if a.sum() < 200: return pire, 1.0, (s, dx, dy)
+    noyau = np.ones((15, 15), np.uint8)
+    rappel = (a & cv2.dilate(b.astype(np.uint8), noyau).astype(bool)).sum() / max(1, a.sum())
+    precision = (b & cv2.dilate(a.astype(np.uint8), noyau).astype(bool)).sum() / max(1, b.sum())
+    return pire, float(min(rappel, precision)), (s, dx, dy)
+
+
+SEUIL_FIDELITE = 0.60   # calibré sur B001 v3 (clé visuellement fidèle : 0,67)
+
+
+def faire_cle(k, essais=2):
+    pid, qui = plan_de(k)[0], plan_de(k)[3]
+    cible = CLES / f'cle-{k:04d}.png'
+    refs, _ = refs_et_texte(qui)
+    cands = []
+    for _ in range(essais):
+        n = 1
+        while (CLES / f'cle-{k:04d}-candidat{n}.png').exists(): n += 1
+        brut = BRUTS / f'codex-{k:04d}.png'
+        r = codex(brut, prompt_cle(k), [CLES / f'orig-{k:04d}.png'] + refs)
+        if not brut.exists():
+            print(f'{k} ({pid}) essai {n} : {r}', flush=True)
+            if 'limite' in r: break
+            continue
+        cand = CLES / f'cle-{k:04d}-candidat{n}.png'
+        im = Image.open(brut).convert('RGB').resize((W, H), Image.LANCZOS); im.save(cand)
+        pire, fid, geo = score(k, im)
+        cands.append((pire > 2, -fid if pire <= 2 else pire, cand))
+        print(f'{k} ({pid}) essai {n} : {r} | cadrage {geo} écart {pire:.1f} | dessins {fid:.2f}', flush=True)
+        if pire <= 2 and fid >= SEUIL_FIDELITE: break
+    if not cands: return f'{k} ({pid}) : AUCUNE clé'
+    best = min(cands)[2]
+    if not cible.exists() or best.read_bytes() != cible.read_bytes():
+        codex_cles.archiver(cible); shutil.copy2(best, cible)
+    return f'{k} ({pid}) : gardée {best.name}'
+
+
+def cles(choix, essais, par):
+    ids = []
+    for c in choix:
+        ids += cles_plan(c) if c.startswith('S') else [int(c)]
+    ids = sorted(set(ids or toutes_cles()))
+    manquantes = [k for k in ids if not (CLES / f'orig-{k:04d}.png').exists()]
+    if manquantes:
+        for k, im in images_source(manquantes).items(): im.save(CLES / f'orig-{k:04d}.png')
+    with ThreadPoolExecutor(par) as ex:
+        for l in ex.map(lambda k: faire_cle(k, essais), ids): print(l, flush=True)
+
+
+def verif():
+    lignes = []
+    for p in PLANS:
+        ks = [k for k in cles_plan(p[0]) if (CLES / f'cle-{k:04d}.png').exists()]
+        if not ks: continue
+        for k in ks:
+            pire, fid, geo = score(k, Image.open(CLES / f'cle-{k:04d}.png').convert('RGB'))
+            ok = pire <= 2 and fid >= SEUIL_FIDELITE
+            lignes.append(f"{k} ({p[0]}) {'OK ' if ok else 'ALERTE'} cadrage {geo} écart {pire:.1f} dessins {fid:.2f}")
+        TW, TH = 160, 284
+        pl = Image.new('RGB', (TW * len(ks), TH * 2), 'white'); d = ImageDraw.Draw(pl)
+        for j, k in enumerate(ks):
+            pl.paste(Image.open(CLES / f'orig-{k:04d}.png').resize((TW, TH)), (j * TW, 0))
+            pl.paste(Image.open(CLES / f'cle-{k:04d}.png').resize((TW, TH)), (j * TW, TH)); d.text((j * TW + 2, 2), str(k), fill='red')
+        pl.save(VERIF / f'cles-{p[0]}.jpg', quality=85)
+    print('\n'.join(lignes))
+
+
+# ---------------------------------------------------------------- dépense (garde-fou)
+VERROU = threading.Lock()
+
+
+def noter(ligne):
+    with REGISTRE.open('a', encoding='utf-8') as f: f.write(json.dumps(ligne, ensure_ascii=False) + '\n')
+
+
+def depense_cumulee():
+    t = {}
+    if REGISTRE.exists():
+        for l in REGISTRE.read_text(encoding='utf-8').splitlines():
+            d = json.loads(l); e = t.setdefault(d['tache'], {'estime': 0.0, 'reel': None})
+            if 'estime' in d: e['estime'] = d['estime']
+            if d.get('reel') is not None: e['reel'] = float(d['reel'])
+    return sum(e['reel'] if e['reel'] is not None else e['estime'] for e in t.values())
+
+
+def lancer(modele, entree, cout, quoi):
+    with VERROU:
+        deja = depense_cumulee()
+        if deja + cout > PLAFOND:
+            raise SystemExit(f"REFUS budget : {deja:g} déjà engagés + {cout:g} > plafond {PLAFOND:g} crédits. Rien n'est envoyé. "
+                             "Il faut le « oui » écrit de Raji pour relever PLAFOND.")
+        s = b002.solde()
+        if s - cout < SOLDE_PLANCHER:
+            raise SystemExit(f'REFUS solde : {s:g} - {cout:g} passerait sous le plancher de {SOLDE_PLANCHER:g}.')
+        rep = b002.api('https://api.kie.ai/api/v1/jobs/createTask', {'model': modele, 'input': entree})
+        if rep.get('code') != 200: return None, f'REFUS kie {rep.get("code")} {rep.get("msg")}'
+        t = rep['data']['taskId']
+        noter({'date': datetime.now().isoformat(timespec='seconds'), 'tache': t, 'quoi': quoi, 'modele': modele, 'estime': cout})
+    b002.journaliser({'date': datetime.now().isoformat(timespec='seconds'), 'taskId': t, 'alias': modele, 'model': modele,
+                      'type': 'video', 'prompt': entree.get('prompt'), 'cout_estime': cout, 'projet': PROJET, 'plan': quoi,
+                      'resolution': entree.get('resolution'), 'duree': entree.get('duration')})
+    return t, None
+
+
+def attendre(t, cible):
+    for _ in range(180):
+        time.sleep(5)
+        d = b002.api(f'https://api.kie.ai/api/v1/jobs/recordInfo?taskId={t}')['data']
+        if d.get('state') == 'success':
+            urllib.request.urlretrieve(json.loads(d['resultJson'])['resultUrls'][0], cible)
+            noter({'tache': t, 'reel': d.get('creditsConsumed')})
+            b002.journaliser({'date': datetime.now().isoformat(timespec='seconds'), 'taskId': t, 'etat': 'success',
+                              'credits': d.get('creditsConsumed'), 'fichiers': 1})
+            return f"OK {d.get('creditsConsumed')} cr"
+        if d.get('state') == 'fail':
+            noter({'tache': t, 'reel': d.get('creditsConsumed')})
+            return f"ÉCHEC {d.get('failMsg')}"
+    return 'délai dépassé (estimation gardée au registre)'
+
+
+# ---------------------------------------------------------------- Grok : un tirage continu par plan
+MAX_REPERES = 4   # kie : « keyframes must contain at most 4 items »
+
+
+def reperes(pid):
+    """Au plus MAX_REPERES secondes intermédiaires : on retire tour à tour la clé que ses deux voisines prédisent le mieux.
+    Plans qui parlent : aucun repère (début et fin seulement)."""
+    if plan(pid)[4] == 'parole': return []
+    ks, D = cles_plan(pid), duree(pid)
+    ts = list(range(1, D))
+    petite = {t: np.asarray(Image.open(CLES / f'cle-{ks[t]:04d}.png').convert('L').resize((90, 160)), dtype=np.float32) for t in range(D + 1)}
+    while len(ts) > MAX_REPERES:
+        g = [0] + ts + [D]
+        ecart = {t: float(np.abs(petite[t] - (petite[g[j]] + petite[g[j + 2]]) / 2).mean()) for j, t in enumerate(ts)}
+        ts.remove(min(ts, key=ecart.get))
+    return ts
+
+
+def requete(pid):
+    _, a, b, qui, genre, desc = plan(pid)
+    prompt = desc + INTRO + GENRE[genre] + ''.join(PERSONNES[q] for q in ('homme', 'ado') if q in qui) + FIN
+    if pid in REPLIQUES:
+        prompt += (f' He says in French, in a warm, natural, conversational voice, exactly these words and nothing else: "{REPLIQUES[pid]}" '
+                   'Only his voice: no music, no other sound.')
+    return cles_plan(pid), duree(pid), prompt
+
+
+def tirer(pid, dry=False):
+    ks, D, prompt = requete(pid)
+    cout = D * PRIX_GROK_S
+    if dry:
+        if plan(pid)[4] == 'parole': rep = []
+        elif all((CLES / f'cle-{k:04d}.png').exists() for k in ks): rep = reperes(pid)
+        else: rep = list(range(1, D))[:MAX_REPERES]
+        return f'{pid} : {D} s, {cout:g} cr, clés {ks}, repères {[(t, ks[t]) for t in rep]}, son {pid in REPLIQUES}\n    {prompt[:300]}…'
+    absentes = [k for k in ks if not (CLES / f'cle-{k:04d}.png').exists()]
+    if absentes: return f'{pid} : clés absentes {absentes}, rien envoyé'
+    sortie = CLIPS / f'{pid}-plan.mp4'
+    codex_cles.archiver(sortie)
+    u = [b002.televerser(CLES / f'cle-{k:04d}.png') for k in ks]
+    entree = {'prompt': prompt[:4096], 'image_urls': [u[0]], 'first_frame_url': u[0], 'last_frame_url': u[-1],
+              'aspect_ratio': '9:16', 'resolution': '720p', 'duration': D, 'enable_audio': pid in REPLIQUES}
+    if D > 1: entree['keyframes'] = [{'url': u[t], 'timestamp_s': t} for t in reperes(pid)]
+    t, err = lancer('grok-imagine-video-1-5-preview', entree, cout, f'{pid}-plan')
+    if err: return f'{pid} : {err}'
+    return f'{pid} : ' + attendre(t, sortie)
+
+
+def images_plan(pid):
+    _, a, b, *_ = plan(pid); ks = cles_plan(pid)
+    with av.open(str(CLIPS / f'{pid}-plan.mp4')) as c:
+        imgs = [np.asarray(f.to_image().convert('RGB').resize((W, H), Image.LANCZOS), dtype=np.float32) for f in c.decode(video=0)]
+    n = b - a + 1; out = []
+    for i in range(n):
+        x = i * (len(imgs) - 1) / (n - 1); j = int(x); f = x - j
+        im = imgs[j] if f == 0 or j + 1 >= len(imgs) else interp.intermediaire(imgs[j], imgs[j + 1], f)
+        out.append(Image.fromarray(np.clip(im, 0, 255).astype(np.uint8)))
+    out[0] = Image.open(CLES / f'cle-{ks[0]:04d}.png').convert('RGB')
+    out[-1] = Image.open(CLES / f'cle-{ks[-1]:04d}.png').convert('RGB')
+    return a, out
+
+
+def assembler():
+    """Plans rendus mis bout à bout ; un plan pas encore tiré garde provisoirement l'image source (signalé)."""
+    manquants = [p[0] for p in PLANS if not (CLIPS / f'{p[0]}-plan.mp4').exists()]
+    petites, n = [], 0
+    src = None
+    with av.open(str(SORTIE), 'w') as out:
+        st = out.add_stream('libx264', rate=FPS); st.width, st.height, st.pix_fmt = W, H, 'yuv420p'; st.options = {'crf': '18'}
+        def ecrire(im):
+            nonlocal n
+            petites.append(np.asarray(im.resize((90, 160))).astype(np.float32))
+            for pk in st.encode(av.VideoFrame.from_image(im.convert('RGB').resize((W, H)))): out.mux(pk)
+            n += 1
+        for p in PLANS:
+            if p[0] in manquants:
+                if src is None: src = images_source(range(N_IMAGES))
+                for i in range(p[1], p[2] + 1): ecrire(src[i])
+            else:
+                for im in images_plan(p[0])[1]: ecrire(im)
+        for pk in st.encode(): out.mux(pk)
+    assert n == N_IMAGES, n
+    attendues = [p[1] for p in PLANS[1:]]
+    trouvees = [i for i in range(1, n) if float(np.abs(petites[i] - petites[i - 1]).mean()) > 28]
+    print('plans pas encore tirés (image source à la place) :', manquants)
+    print('coupes manquantes :', sorted(set(attendues) - set(trouvees)), '| sauts hors coupe :', sorted(set(trouvees) - set(attendues)))
+    print('vidéo :', SORTIE, SORTIE.stat().st_size // 1024, 'Ko,', n, 'images à', FPS, 'i/s, sans son')
+
+
+def apercu(pids):
+    for pid in pids:
+        a, ims = images_plan(pid)
+        src = images_source(range(a, a + len(ims)))
+        cible = VERIF / f'apercu-{pid}.mp4'
+        with av.open(str(cible), 'w') as out:
+            st = out.add_stream('libx264', rate=FPS); st.width, st.height, st.pix_fmt = W, H // 2, 'yuv420p'; st.options = {'crf': '18'}
+            for _ in range(2):
+                for j, im in enumerate(ims):
+                    duo = Image.new('RGB', (W, H // 2)); duo.paste(src[a + j].resize((W // 2, H // 2)), (0, 0))
+                    duo.paste(im.resize((W // 2, H // 2)), (W // 2, 0))
+                    for q in st.encode(av.VideoFrame.from_image(duo)): out.mux(q)
+            for q in st.encode(): out.mux(q)
+        print('aperçu :', cible)
+
+
+def comparaison():
+    cible = T / 'comparaison-original-vs-B003.mp4'
+    codex_cles.archiver(cible)
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(SOURCE), '-i', str(SORTIE), '-filter_complex',
+                    '[0:v]scale=720:1280,setsar=1,fps=30[a];[1:v]scale=720:1280,setsar=1[b];[a][b]hstack=inputs=2[v]',
+                    '-map', '[v]', '-map', '0:a?', '-c:v', 'libx264', '-crf', '20', '-pix_fmt', 'yuv420p', '-c:a', 'aac',
+                    '-shortest', str(cible)], check=True)
+    print('comparaison :', cible)
+
+
+def devis():
+    tot = 0
+    for p in PLANS:
+        D = duree(p[0]); tot += D * PRIX_GROK_S
+        print(f'{p[0]} : images {p[1]}-{p[2]}, {D} s, {D * PRIX_GROK_S:g} cr, {"+".join(sorted(p[3]))}, {p[4]}, clés {cles_plan(p[0])}')
+    print(f'{len(toutes_cles())} clés Codex (gratuit) | Grok un passage : {tot:g} cr | plafond {PLAFOND:g} | engagé : {depense_cumulee():g}')
+
+
+if __name__ == '__main__':
+    args = sys.argv[1:]
+    def opt(nom, defaut):
+        if nom in args:
+            j = args.index(nom); v = args[j + 1]; del args[j:j + 2]; return int(v)
+        return defaut
+    essais, par = opt('--essais', 2), opt('--paralleles', 3)
+    dry = '--dry-run' in args; args = [x for x in args if x != '--dry-run']
+    cmd, reste = (args[0] if args else ''), args[1:]
+    for d in (CLES, CLIPS, VERIF, BRUTS): d.mkdir(parents=True, exist_ok=True)
+    if cmd == 'devis': devis()
+    elif cmd == 'cles': cles(reste, essais, par)
+    elif cmd == 'verif': verif()
+    elif cmd == 'grok':
+        with ThreadPoolExecutor(3) as ex:
+            for l in ex.map(lambda p: tirer(p, dry), reste or [p[0] for p in PLANS]): print(l, flush=True)
+        print('dépense cumulée B003 :', depense_cumulee(), '/', PLAFOND)
+    elif cmd == 'assembler': assembler()
+    elif cmd == 'apercu': apercu(reste or [p[0] for p in PLANS])
+    elif cmd == 'comparaison': comparaison()
+    else: print(__doc__)
