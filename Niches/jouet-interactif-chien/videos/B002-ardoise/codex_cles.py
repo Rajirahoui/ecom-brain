@@ -53,6 +53,11 @@ def faire(i):
                    "shape), the LED base, the table, the markers lying on the table and the whole background: pixel-identical "
                    "geometry, same camera position. From the FIRST image take ONLY the adult hand, the marker it holds and the glowing "
                    "drawing on the board, placed on the board exactly where they are on the board in the first image.")
+    elif getattr(b002, 'FOND_IMAGE', {}).get(pid):   # 15/11 : fond figé dans un fichier, valable aussi pour la clé modèle
+        refs.append(b002.CLES / b002.FOND_IMAGE[pid])
+        prompt += (" The LAST attached image is another frame of this same shot with the final plain neutral background: copy its "
+                   "background (wall colour, door-frame upright, skirting board, carpet, light) exactly; use it ONLY for the "
+                   "background, never for the boy, his hair or his pose.")
     elif ref_fond and i != ref_fond:   # même fond neutre sur toutes les clés du plan
         refs.append(b002.CLES / f'cle-{ref_fond:04d}.png')
         prompt += (" The LAST attached image is another frame of this same shot with the final plain neutral background: copy its "

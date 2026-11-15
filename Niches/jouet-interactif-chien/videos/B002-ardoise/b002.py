@@ -135,9 +135,13 @@ GROK_GENRE = {
     'effacement': (" The glowing letters disappear only exactly where the cloth passes over them, as the cloth moves; letters the "
                    "cloth has not touched stay exactly as they are and nothing reappears; nothing else fades in or out; every other "
                    "glowing drawing stays exactly unchanged."),
-    'enfant': (" Same boy in every frame: same new face, same very dark brown short hair with a short fringe, same light grey sweater "
-               "with navy collar; his face keeps its shape while he moves, no morphing. The glowing drawings on the board stay "
-               "exactly unchanged."),
+    # 15/11 : l'ancienne consigne disait « very dark brown hair » alors que le garçon est blond depuis la v3 : Grok recevait
+    # deux coiffures à la fois (Raji : « ses cheveux bougent, impression de déformation »). Coiffure verrouillée.
+    'enfant': (" Same boy in every frame: same face, same short golden blond hair with the same soft side-swept fringe, same light "
+               "grey sweater with navy collar. HAIR: the haircut keeps exactly the same shape, length, volume and fringe in every "
+               "frame and only moves rigidly together with his head; no strand grows, shrinks, waves, flickers or changes shape; "
+               "his face and head keep their shape while he moves, no morphing. The glowing drawings on the board stay exactly "
+               "unchanged."),
     'fixe': " Nothing is drawn or erased: every line on the board stays exactly unchanged.",
 }
 
@@ -276,6 +280,13 @@ PRODUIT_REF = {'P13': 552, 'P14': 609, 'P16': 755, 'P18': 893}
 CONSIGNES_CLE['P12'] += ("FRAMING: exactly the same camera position, distance and lens as the first image: do NOT zoom in, do NOT crop "
                          "closer; the glowing board, the blurry fingertip and the boy keep exactly the same size and position in the "
                          "frame as in the first image (the top edge of the board at the same height, the boy's head the same size); ")
+# P12 (15/11) : chaque clé avait une coiffure différente (volume, hauteur, mèche) -> Grok faisait « bouger » les cheveux.
+# Coiffure verrouillée sur la tête de référence (ancre-tete.png), et fond figé sur une copie de l'ancienne clé 433.
+CONSIGNES_CLE['P12'] += ("HAIR LOCK: his hair is EXACTLY the hair of the second image: same short haircut, same length, same low "
+                         "volume close to the head (not puffy, not spiky, not messy), same soft side-swept fringe falling to the same "
+                         "side over the forehead, same parting, same strands; it only turns with his head angle. No extra volume, no "
+                         "flyaway strands that are not in the second image; ")
+FOND_IMAGE = {'P12': 'fond-P12.png'}   # fichier dans CLES : référence de fond pour TOUTES les clés du plan (433 comprise)
 def plan_de(i):
     return next(p for p in PLANS if p[1] <= i <= p[2])
 
