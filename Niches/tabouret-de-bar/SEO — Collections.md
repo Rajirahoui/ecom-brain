@@ -33,7 +33,7 @@ tags: [tabouret-de-bar, seo, collections, hn, copy]
 - **Mots des clients** repris sans guillemets ni attribution.
 - **`<strong>`** : de 14 à 26 par page, intro et FAQ comprises, sans doublon. Au moins 2 dans chaque section H2 du texte du bas, au moins 3 dans les réponses de la FAQ (règle du 14/11, voir plus bas).
 - **Pas de gabarit recopié** : un même squelette de titre (le titre sans son mot-clé, par exemple « Les modèles de … ») ne revient pas sur plus de 4 pages. Le script le vérifie, questions de FAQ comprises.
-- **Maillage en boucle fermée** dans chaque colonne du menu : chaque page lie la suivante, et la dernière lie la première. S'y ajoute parfois un lien vers une collection sœur.
+- **Maillage en boucle fermée** dans chaque colonne du menu : chaque page lie la suivante, et la dernière lie la première. **Un seul lien de collection par page**, celui-là : ni 2e collection sœur, ni « toutes nos chaises de bar » (règle de Raji du 15/11, contrôlée par `tb_collections_seo.py`). La page mère « chaise de bar » ne lie que sa 1re fille.
 - **Angles distincts** quand chaise et tabouret partagent les mêmes produits : la chaise parle dossier, confort et repas ; le tabouret parle assise, hauteur, usage et matière.
   - La question « le vérin descend tout seul » est réservée au tabouret réglable, qui a deux fois plus de volume.
   - Côté chaise, la question correspondante est devenue « pour manger en famille ».
