@@ -27,6 +27,28 @@ Hub : [[05_CERVEAU_META_ADS/00_Cerveau META|META]] · méthode : [[05_CERVEAU_ME
 - La même page a déjà fait ce cycle : sous le nom TinyFetch, elle a tourné du 25-11-2025 au 01-06-2026, puis s'est arrêtée. Ces anciennes pubs, diffusées aussi en Europe, sont restées visibles (175 pubs).
 - Le PLAYBOOK dit, pour une chute brutale : **revérifier le lendemain**. Cause inconnue : pause, compte bloqué, rupture de stock ou nouvelle page. Raji tranche. La sélection ci-dessous reste valable comme preuve créative : ces pubs ont tourné longtemps, avec de grosses impressions.
 
+## Revérification du 15-11 : la page a tout relancé
+
+Bibliothèque, page 703242512866176, « Actives », tous pays, tri par impressions : **17 pubs actives**. Aucune des pubs relevées le 09-11 n'en fait partie. La page a coupé son ancienne vague, puis a relancé une vague neuve du 13 au 15-11, orientée pack et Black Friday.
+
+- Pays : 16 pubs aux États-Unis. Aucune en France, au Royaume-Uni ni en Allemagne.
+- Destination : 11 vers le pack `/products/ultimate-stimulation-bundle`, 6 vers la fiche `/products/interactive-stimulation-toy`.
+- Format : 14 vidéos (de 42 s à 1 min 22) et 3 images « Black Friday sale ».
+- Accroches : toujours une race par pub (Poodle, Golden Retriever, Cavoodle, Corgi, Dachshund), du type « Every Poodle owner needs to see this 😳 » ou « The Dachshund transformation… 👀 ».
+
+Les 6 pubs vers la fiche seule (règle de Raji : pas le pack) :
+
+| Pub | Début | Durée |
+|---|---|---|
+| « Every Corgi owner needs to see this 😳 » · [1617262616134159](https://www.facebook.com/ads/library/?id=1617262616134159) | 14-11 | 1 min 11 |
+| « Every Poodle owner needs to see this 😳 » · [2041457199900688](https://www.facebook.com/ads/library/?id=2041457199900688) | 14-11 | 1 min 22 |
+| « Every Corgi owner needs to see this 😳 » · [1810297743551536](https://www.facebook.com/ads/library/?id=1810297743551536) | 14-11 | 1 min 18 |
+| « The Poodle transformation… 👀 » · [1448238133399372](https://www.facebook.com/ads/library/?id=1448238133399372) | 14-11 | 49 s |
+| « The Dachshund transformation… 👀 » · [2262788644580637](https://www.facebook.com/ads/library/?id=2262788644580637) | 15-11 | 43 s |
+| « Every Dachshund owner needs to see this 😳 » · [1639400777935805](https://www.facebook.com/ads/library/?id=1639400777935805) | 15-11 | 1 min 14 |
+
+Toutes ont moins de 2 jours : ce sont des pubs en test, pas des gagnantes. Les 8 pubs retenues le 12-11 restent la preuve créative (plus d'un mois de diffusion). Revoir dans 2 à 4 semaines lesquelles des 17 tiennent encore.
+
 ## Les 8 pubs retenues (toutes renvoient à la fiche du produit seul)
 
 Ordre = impressions décroissantes, preuves de plus d'un mois d'abord. Toutes sont des vidéos : un seul type par ensemble de publicités, donc 8 ensembles vidéo.
