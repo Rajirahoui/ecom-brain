@@ -79,6 +79,8 @@ def rendre(html: str, handle: str | None, titre: str | None) -> str:
     if handle is None:
         return re.sub(r" [^.<>]*" + re.escape(REPERE) + r"[^.<]*\.", "", html)
     ancre = titre[:1].lower() + titre[1:]
+    if ancre.startswith("chaise"):  # le produit suivant est une chaise : l'article s'accorde
+        html = html.replace(" au " + REPERE, " à la " + REPERE).replace(" le " + REPERE, " la " + REPERE)
     return html.replace(REPERE, f'<a href="/products/{handle}">{ancre}</a>')
 
 

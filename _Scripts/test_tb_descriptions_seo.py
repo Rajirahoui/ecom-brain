@@ -94,3 +94,15 @@ def test_produit_affiche_dans_une_collection_qui_n_est_pas_la_sienne_ignore():
     ordres = {"col-a": ["p1", "intrus", "p2"]}
     mere = {"p1": "col-a", "p2": "col-a", "intrus": "col-b"}
     assert d.suivants_par_collection(ordres, mere) == {"p1": "p2", "p2": "p1", "intrus": None}
+
+
+@pytest.mark.parametrize("avant, apres", [
+    ("découvrez aussi le ", "découvrez aussi la "),
+    ("jetez un œil au ", "jetez un œil à la "),
+])
+def test_article_accorde_quand_le_produit_suivant_est_une_chaise(avant, apres):
+    html = "<p>Puis " + avant + d.REPERE + ".</p>"
+    assert d.rendre(html, "chaise-de-bar-x", "Chaise de bar verte") == (
+        '<p>Puis ' + apres + '<a href="/products/chaise-de-bar-x">chaise de bar verte</a>.</p>')
+    assert d.rendre(html, "tabouret-x", "Tabouret de bar vert") == (
+        '<p>Puis ' + avant + '<a href="/products/tabouret-x">tabouret de bar vert</a>.</p>')

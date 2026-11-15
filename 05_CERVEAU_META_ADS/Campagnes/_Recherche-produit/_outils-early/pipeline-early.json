@@ -671,7 +671,7 @@
    ]
   },
   "priorite": "basse",
-  "statut": "a-surveiller",
+  "statut": "en-validation",
   "ajoute_le": "2026-11-13T14:14:13+01:00",
   "par": "coach-trendtrack",
   "meta": {
@@ -687,7 +687,8 @@
    "lu_le": "2026-11-13",
    "par": "coach-meta"
   },
-  "revoir_le": "2026-11-20"
+  "revoir_le": "2026-11-20",
+  "note_meta": " | 15/11 : 96 actives, 1re 30/09, 5/96 de plus d un mois, fontaine inox SteelFlow (IT) → à valider (inactives)."
  },
  {
   "domaine": "clawval.com",
@@ -28443,7 +28444,9 @@
   },
   "note_meta": "✅ VALIDÉ 15/11 00h26 (boutique) : 278 actives, 157 inactives, 1re pub 07/09, 50/119 de plus d un mois, vers la fiche. Pince de préhension ergonomique avec compteur (SE) — même produit que lullandroot.com (validé) ; chaussettes chauffantes en inactives.",
   "ae": "https://fr.aliexpress.com/item/1005010572765368.html",
-  "valide_le": "2026-11-15"
+  "valide_le": "2026-11-15",
+  "france": "FR quasi vide (« renforceur de poignée » : 2 pubs etoiliene depuis 11/11) = IDÉAL",
+  "france_le": "2026-11-15"
  },
  {
   "domaine": "autarka-shop.com",
@@ -75168,7 +75171,9 @@
   },
   "ae": "https://fr.aliexpress.com/item/1005006980047950.html",
   "ae_autres": [],
-  "ae_comparaison": "bracelet « abondance » (citrine, œil de tigre, pyrite) — photo de la boutique non lue, à confirmer"
+  "ae_comparaison": "bracelet « abondance » (citrine, œil de tigre, pyrite) — photo de la boutique non lue, à confirmer",
+  "france": "FR ⚠️ installé : amecristal (05/2026), caelum-bijoux (02/2026) + récents curmana.com (26/10, 38 pubs), velvionna, arvelline",
+  "france_le": "2026-11-15"
  },
  {
   "domaine": "kisera.store",
@@ -75290,7 +75295,9 @@
   "ae_autres": [
    "https://fr.aliexpress.com/item/1005013427572242.html"
   ],
-  "ae_comparaison": "même type (culotte menstruelle sans couture) ; boutique injoignable depuis le navigateur AE, photo à confirmer"
+  "ae_comparaison": "même type (culotte menstruelle sans couture) ; boutique injoignable depuis le navigateur AE, photo à confirmer",
+  "france": "FR 🔴 saturé : mademoiselleculotte, blinx (01/2026), pubs depuis 2024",
+  "france_le": "2026-11-15"
  },
  {
   "domaine": "alorance.com",
@@ -75793,7 +75800,9 @@
   "ae_autres": [
    "https://fr.aliexpress.com/item/1005012717475767.html"
   ],
-  "ae_comparaison": "même type (stick baume collagène + PDRN), emballage de marque à refaire"
+  "ae_comparaison": "même type (stick baume collagène + PDRN), emballage de marque à refaire",
+  "france": "FR ⚠️ installé : leaf-cosmetics.com (depuis 19/06, 46 pubs), nuara.fr 07/2026, collavie 08/2026",
+  "france_le": "2026-11-15"
  },
  {
   "domaine": "davyn1371.de",
@@ -76685,7 +76694,9 @@
   },
   "note_meta": "✅ VALIDÉ 14/11 18h53 (boutique) : 427 actives, 126 inactives (≤ 3×), 1re pub active 30/08, 81/94 de plus d un mois, 0 active de plus de 3 mois (1 inactive isolée de mars), vers la fiche (PL).",
   "ae": "https://fr.aliexpress.com/item/1005012636408706.html",
-  "ae_comparaison": "même sangle rotulienne courbe à boucle ; ⚠️ éviter les annonces « Bauerfeind GenuPoint » (marque tierce)"
+  "ae_comparaison": "même sangle rotulienne courbe à boucle ; ⚠️ éviter les annonces « Bauerfeind GenuPoint » (marque tierce)",
+  "france": "FR ⚠️ : flytex.fr installé (05/2025) + inolyo.com récent (14/09, 35 pubs)",
+  "france_le": "2026-11-15"
  },
  {
   "domaine": "quiescalm.com",
@@ -76769,7 +76780,9 @@
   "ae_autres": [
    "https://fr.aliexpress.com/item/1005006188489629.html"
   ],
-  "ae_comparaison": "même collant polaire translucide noir ; la bande gainante taille haute de Ninon est à vérifier sur la fiche AE"
+  "ae_comparaison": "même collant polaire translucide noir ; la bande gainante taille haute de Ninon est à vérifier sur la fiche AE",
+  "france": "FR ⚠️ : Leggs installé (2023) + récents ophelietcie.com (19/10), sinella.fr (01/11) → preuve",
+  "france_le": "2026-11-15"
  },
  {
   "domaine": "princemaillots.com",
@@ -77152,7 +77165,9 @@
   },
   "note_meta": "✅ VALIDÉ 14/11 19h06 (boutique) : 785 actives, 24 inactives, 1re pub 30/08, 82/100 de plus d un mois, 0 de plus de 3 mois, vers la fiche. Genouillère « Kneeva » (NO + DK) — même famille que ankole.pl.",
   "ae": "https://fr.aliexpress.com/item/1005012816500758.html",
-  "ae_comparaison": "même genouillère tricotée grise à molette rotative et coussinet de rotule"
+  "ae_comparaison": "même genouillère tricotée grise à molette rotative et coussinet de rotule",
+  "france": "FR ⚠️ : flytex.fr installé (05/2025) + inolyo.com récent (14/09, 35 pubs)",
+  "france_le": "2026-11-15"
  },
  {
   "domaine": "peonelle.com",
@@ -77764,7 +77779,9 @@
    "https://fr.aliexpress.com/item/1005011767921549.html"
   ],
   "ae_comparaison": "même plage 5-165 kg ; photo de la boutique non lue (connexion refusée)",
-  "valide_le": "2026-11-14"
+  "valide_le": "2026-11-14",
+  "france": "FR quasi vide (« renforceur de poignée » : 2 pubs etoiliene depuis 11/11) = IDÉAL",
+  "france_le": "2026-11-15"
  },
  {
   "domaine": "welluna.co",
@@ -78520,7 +78537,9 @@
   "note_meta": "✅ VALIDÉ 14/11 19h50 (boutique) : 393 actives, 31 inactives, 1re pub 30/09, 17/90 de plus d un mois, 0 de plus de 3 mois, vers les fiches (ES, FR, DE). Bague double initiale ajustable + bracelet bébé personnalisé.",
   "ae": "https://fr.aliexpress.com/item/1005011972645641.html",
   "ae_comparaison": "bague à initiale A-Z (type proche ; la version « double initiale » reste à confirmer)",
-  "valide_le": "2026-11-14"
+  "valide_le": "2026-11-14",
+  "france": "FR ⚠️ : petale-paris.com récent (27/10, 34 pubs), chevaliere-royale installé (05/2026)",
+  "france_le": "2026-11-15"
  },
  {
   "domaine": "try-groomi.com",
@@ -78603,7 +78622,8 @@
   "ae": "https://fr.aliexpress.com/item/1005013090992255.html",
   "ae_comparaison": "fontaine inox 304 pour chat (type identique, à comparer)",
   "france": "FR ⚠️ installé : puricat.fr (depuis 21/04, 32 pubs FR) + mongrosmatou.com (depuis 23/06, fontaine inox filaire) ; biopetsco teste la France depuis le 11/11 (54 pubs FR). BE idem (puricat, mongrosmatou). IT : seul alfapets.it (31 pubs depuis le 05/10) → marché le moins disputé. DE : trinktiger.de (63 pubs depuis le 24/08). NL : fragmenté (revoloo, cat-elite, petree…). ES (marché principal de biopetsco, 147 pubs) : catvitalis.com depuis 02/2026, michishopp 09/2026.",
-  "france_le": "2026-11-15"
+  "france_le": "2026-11-15",
+  "italie": "IT 15/11 01h20 : concurrent principal alfapets.it (96 pubs, depuis le 30/09, advertoriaux « Dott. » vétérinaire, fontaine SteelFlow) + petits entrants récents : petfelice.it (09/2026, 7), vitagatti.it (03/11, 4), vivapet.it (11/11, 6) ; petsmoot.com ancien mais faible. Fenêtre ouverte mais qui se referme."
  },
  {
   "domaine": "madamerouge.com.tr",
@@ -78745,7 +78765,9 @@
   "note_meta": "✅ VALIDÉ 14/11 19h55 (boutique) : 276 actives, 0 inactive, 1re pub 06/09, 63/80 de plus d un mois, vers la fiche. Débardeur de compression gainant TORQ (JP).",
   "valide_le": "2026-11-14",
   "ae": "https://fr.aliexpress.com/item/1005011741643924.html",
-  "ae_comparaison": "débardeur de compression gainant (type proche ; vérifier homme/femme)"
+  "ae_comparaison": "débardeur de compression gainant (type proche ; vérifier homme/femme)",
+  "france": "FR : récents demainplus.com (07/10, 54 pubs), belayan.com (23/10) → PREUVE ; gaineup installé (05/2026)",
+  "france_le": "2026-11-15"
  },
  {
   "domaine": "lumhus.com",
