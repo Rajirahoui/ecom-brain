@@ -185665,5 +185665,256 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T12:34:39+01:00",
   "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lavoragroup.shop",
+  "produit": "KORA - Cápsulas para el mal aliento",
+  "fiche": "https://lavoragroup.shop/products/kora-capsulas-para-el-mal-aliento",
+  "prix": 89,
+  "devise": "PEN",
+  "niche": "Pet Supplies",
+  "passe": "C26 Animaux 10-29 (fin)",
+  "tt": {
+   "ads": 10,
+   "fiches": 4,
+   "creation": "2026-09-08",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    3,
+    0,
+    0,
+    5,
+    4,
+    6,
+    5,
+    9,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14900,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:38:44+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "pawlango.com",
+  "produit": "Free Regular Updates",
+  "fiche": "https://pawlango.com/products/labrador-gift-free-regular-updates",
+  "prix": 49,
+  "devise": "USD",
+  "niche": "Pet Supplies",
+  "passe": "C26 Animaux 10-29 (fin)",
+  "tt": {
+   "ads": 28,
+   "fiches": 52,
+   "creation": "2026-10-30",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    23,
+    28
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14899,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:38:44+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "maisonanimo.ca",
+  "produit": "Soulagez les raideurs des hanches et des articulations, pour un pitou plus mobile et confortable",
+  "fiche": "https://maisonanimo.ca/products/supplement-hanche-et-articulation-pour-chien",
+  "prix": 32.99,
+  "devise": "CAD",
+  "niche": "Pet Supplies",
+  "passe": "C26 Animaux 10-29 (fin)",
+  "tt": {
+   "ads": 24,
+   "fiches": 1,
+   "creation": "2026-09-08",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    16,
+    22
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14898,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:38:44+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "purrgraze.de",
+  "produit": "PurrGraze Kattengras Kauwsticks",
+  "fiche": "https://purrgraze.de/products/purrgraze",
+  "prix": 29.95,
+  "devise": "EUR",
+  "niche": "Pet Supplies",
+  "passe": "C26 Animaux 10-29 (fin)",
+  "tt": {
+   "ads": 13,
+   "fiches": 2,
+   "creation": "2026-08-16",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    5,
+    11,
+    18
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14897,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:38:44+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "dioxidething.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Pet Supplies",
+  "passe": "C26 Animaux 10-29 (fin)",
+  "tt": {
+   "ads": 18,
+   "fiches": null,
+   "creation": "2026-09-17",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    5,
+    6
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14896,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:38:44+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "patavia.es",
+  "produit": "Fórmula veterinaria natural para eliminar hongos en perros",
+  "fiche": "https://patavia.es/products/gotas-naturales-para-perros",
+  "prix": 34.95,
+  "devise": "EUR",
+  "niche": "Pet Supplies",
+  "passe": "C26 Animaux 10-29 (fin)",
+  "tt": {
+   "ads": 16,
+   "fiches": 1,
+   "creation": "2026-08-27",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    2,
+    1,
+    5,
+    8,
+    26,
+    36,
+    47,
+    47,
+    46,
+    55,
+    35,
+    19
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14895,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:38:44+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "pieski.store",
+  "produit": "Obcinacz do pazurów \"Snip\"",
+  "fiche": "https://pieski.store/products/pet-large-nail-clipper-cat-dog-small-nail-clipper-cleaning-nail-clipper",
+  "prix": 34.99,
+  "devise": "PLN",
+  "niche": "Pet Supplies",
+  "passe": "C26 Animaux 10-29 (fin)",
+  "tt": {
+   "ads": 18,
+   "fiches": 108,
+   "creation": "2026-09-17",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    10,
+    17,
+    16
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14894,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:38:44+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "bellaluzze.myshopify.com",
+  "produit": "Kit Antipelos",
+  "fiche": "https://bellaluzze.myshopify.com/products/kit-antipelos",
+  "prix": 49900,
+  "devise": "COP",
+  "niche": "Pet Supplies",
+  "passe": "C26 Animaux 10-29 (fin)",
+  "tt": {
+   "ads": 20,
+   "fiches": 10,
+   "creation": "2026-09-24",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    10,
+    12,
+    3,
+    2,
+    5,
+    11,
+    19,
+    21
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14893,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:38:44+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "2m0x9w-wb.myshopify.com",
+  "produit": "Cama de Lujo para Auto (2x1): Para viajes cómodos y tranquilidad.",
+  "fiche": "https://2m0x9w-wb.myshopify.com/products/cama-de-lujo-para-auto-garritas-para-viajes-comodos-y-tranquilidad",
+  "prix": 115900,
+  "devise": "ARS",
+  "niche": "Pet Supplies",
+  "passe": "C26 Animaux 10-29 (fin)",
+  "tt": {
+   "ads": 14,
+   "fiches": 5,
+   "creation": "2026-10-30",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    5,
+    21,
+    16
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14892,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:38:44+01:00",
+  "par": "session principale (TT sans agent)"
  }
 ]
