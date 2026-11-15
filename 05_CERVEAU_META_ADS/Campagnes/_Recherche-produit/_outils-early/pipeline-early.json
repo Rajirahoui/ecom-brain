@@ -28549,10 +28549,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": -17890
  },
  {
   "domaine": "baskclean.com",
@@ -98081,7 +98082,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 734,
+  "rang": -17887,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T18:52:58+01:00",
   "par": "session principale (TT sans agent)"
@@ -99247,7 +99248,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 775,
+  "rang": -17892,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:05:23+01:00",
   "par": "session principale (TT sans agent)"
@@ -99272,7 +99273,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 776,
+  "rang": -17868,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:05:23+01:00",
   "par": "session principale (TT sans agent)"
@@ -99301,7 +99302,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 777,
+  "rang": -17857,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:05:23+01:00",
   "par": "session principale (TT sans agent)"
@@ -99329,7 +99330,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 778,
+  "rang": -17854,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:05:23+01:00",
   "par": "session principale (TT sans agent)"
@@ -100180,7 +100181,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 807,
+  "rang": -17879,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:08:49+01:00",
   "par": "session principale (TT sans agent)"
@@ -100205,7 +100206,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 808,
+  "rang": -17875,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:08:49+01:00",
   "par": "session principale (TT sans agent)"
@@ -102412,7 +102413,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 884,
+  "rang": -17897,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:25:42+01:00",
   "par": "session principale (TT sans agent)"
@@ -104342,7 +104343,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 950,
+  "rang": -17898,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:36:27+01:00",
   "par": "session principale (TT sans agent)"
@@ -104370,7 +104371,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 951,
+  "rang": -17896,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:36:27+01:00",
   "par": "session principale (TT sans agent)"
@@ -105828,7 +105829,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1002,
+  "rang": -17888,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:49:31+01:00",
   "par": "session principale (TT sans agent)"
@@ -107282,7 +107283,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1052,
+  "rang": -17884,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T20:00:25+01:00",
   "par": "session principale (TT sans agent)"
@@ -129658,7 +129659,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1689,
+  "rang": -17882,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:56:28+01:00",
   "par": "session principale (TT sans agent)"
@@ -129689,7 +129690,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1690,
+  "rang": -17877,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:56:28+01:00",
   "par": "session principale (TT sans agent)"
@@ -129719,7 +129720,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1691,
+  "rang": -17872,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:56:28+01:00",
   "par": "session principale (TT sans agent)"
@@ -129748,7 +129749,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1692,
+  "rang": -17866,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:56:28+01:00",
   "par": "session principale (TT sans agent)"
@@ -129778,7 +129779,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1693,
+  "rang": -17864,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:56:28+01:00",
   "par": "session principale (TT sans agent)"
@@ -129809,7 +129810,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1694,
+  "rang": -17858,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:56:28+01:00",
   "par": "session principale (TT sans agent)"
@@ -129836,7 +129837,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1695,
+  "rang": -17856,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:56:28+01:00",
   "par": "session principale (TT sans agent)"
@@ -133188,7 +133189,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1813,
+  "rang": -17895,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:19:22+01:00",
   "par": "session principale (TT sans agent)"
@@ -133214,7 +133215,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1814,
+  "rang": -17889,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:19:22+01:00",
   "par": "session principale (TT sans agent)"
@@ -133241,7 +133242,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1815,
+  "rang": -17885,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:19:22+01:00",
   "par": "session principale (TT sans agent)"
@@ -133269,7 +133270,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1816,
+  "rang": -17883,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:19:22+01:00",
   "par": "session principale (TT sans agent)"
@@ -133298,7 +133299,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1817,
+  "rang": -17881,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:19:22+01:00",
   "par": "session principale (TT sans agent)"
@@ -133330,7 +133331,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1818,
+  "rang": -17880,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:19:22+01:00",
   "par": "session principale (TT sans agent)"
@@ -133360,7 +133361,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1819,
+  "rang": -17874,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:19:22+01:00",
   "par": "session principale (TT sans agent)"
@@ -133386,7 +133387,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1820,
+  "rang": -17873,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:19:22+01:00",
   "par": "session principale (TT sans agent)"
@@ -133412,7 +133413,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1821,
+  "rang": -17867,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:19:22+01:00",
   "par": "session principale (TT sans agent)"
@@ -133438,7 +133439,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1822,
+  "rang": -17863,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:19:22+01:00",
   "par": "session principale (TT sans agent)"
@@ -133469,7 +133470,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1823,
+  "rang": -17861,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:19:22+01:00",
   "par": "session principale (TT sans agent)"
@@ -133499,7 +133500,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1824,
+  "rang": -17860,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:19:22+01:00",
   "par": "session principale (TT sans agent)"
@@ -133525,7 +133526,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1825,
+  "rang": -17859,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:19:22+01:00",
   "par": "session principale (TT sans agent)"
@@ -159706,6 +159707,343 @@
   "rang": -17955,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T09:48:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "refyxa.com",
+  "produit": "Patella band",
+  "fiche": "https://refyxa.com/products/patella-band",
+  "prix": 44.95,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 13,
+   "fiches": 3,
+   "creation": "2026-09-12",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    15
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17900,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T09:53:23+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "trytuckt.com",
+  "produit": "Stödstrumpor",
+  "fiche": "https://trytuckt.com/products/stodstrumpor",
+  "prix": 299,
+  "devise": "NOK",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 20,
+   "fiches": 7,
+   "creation": "2026-09-12",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    5,
+    4,
+    1,
+    5
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17894,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T09:53:23+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "entregaschile.shop",
+  "produit": "Cargador Inteligente – Vuelve a Arrancar en Minutos",
+  "fiche": "https://entregaschile.shop/products/x-cargador-de-bateria-de-emergencia",
+  "prix": 29990,
+  "devise": "CLP",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 12,
+   "fiches": 33,
+   "creation": "2026-10-07",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    4,
+    1,
+    7,
+    12,
+    11,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17893,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T09:53:23+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nifolia.com",
+  "produit": "Nifolia Extra Virgin Olive Oil 1L Tin",
+  "fiche": "https://nifolia.com/products/nifolia-extra-virgin-olive-oil-1l-tin",
+  "prix": 34,
+  "devise": "AUD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 6,
+   "creation": "2026-09-10",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    12,
+    8,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17891,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T09:53:23+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "warmia.jp",
+  "produit": "着るだけで、肩からぽかぽか。｜あったかヒートショール",
+  "fiche": "https://warmia.jp/products/heatshowl",
+  "prix": 11980,
+  "devise": "JPY",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 15,
+   "fiches": 4,
+   "creation": "2026-09-10",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    2,
+    3,
+    3,
+    3,
+    4,
+    1,
+    3,
+    7,
+    8
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17886,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T09:53:23+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "roamstride.com",
+  "produit": "Jungfraujoch T-Shirt",
+  "fiche": "https://roamstride.com/products/jungfraujoch-t-shirt",
+  "prix": 32.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 19,
+   "fiches": 451,
+   "creation": "2026-08-19",
+   "w1": "2026-10-26",
+   "visites": 453,
+   "courbe": [
+    22,
+    24,
+    22
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17878,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T09:53:23+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "liavalenti.com",
+  "produit": "Nerea | Vestido con estampado floral en relieve",
+  "fiche": "https://liavalenti.com/products/vestido-con-estampado-floral-en-relieve",
+  "prix": 44.9,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 22,
+   "fiches": 2997,
+   "creation": "2026-08-22",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    1,
+    3,
+    3,
+    1,
+    2,
+    5,
+    5,
+    8,
+    7,
+    13,
+    22
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17871,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T09:53:23+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "trybelaza.com",
+  "produit": "Glossy Lip Plumper",
+  "fiche": "https://trybelaza.com/products/glossy-lip-plumper-1",
+  "prix": 48,
+  "devise": "CAD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 28,
+   "fiches": 4,
+   "creation": "2026-09-01",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    17,
+    6,
+    14,
+    32,
+    29,
+    19,
+    23,
+    13,
+    23,
+    28
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17869,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T09:53:23+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "wiseprelaunch.com",
+  "produit": "iGOREST CF688 — Smart Body Composition Scale",
+  "fiche": "https://wiseprelaunch.com/products/igorest-cf688-smart-body-composition-scale",
+  "prix": 2,
+  "devise": "HKD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 20,
+   "fiches": 7,
+   "creation": "2026-10-15",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    20
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17865,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T09:53:23+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "fluxty.cl",
+  "produit": "OxiStop™ - Convertidor de Óxido al Agua + Brocha 300 g",
+  "fiche": "https://fluxty.cl/products/convertidordeoxido",
+  "prix": 34990,
+  "devise": "CLP",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 11,
+   "fiches": 5,
+   "creation": "2026-10-07",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    9,
+    10,
+    23,
+    18,
+    8,
+    6
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17862,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T09:53:23+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "fernleafs.com",
+  "produit": "Retro Sporty Webbing Grey-white Half-zip Sweatshirt And Wide-leg Pants Set",
+  "fiche": "https://fernleafs.com/products/retro-sporty-webbing-grey-white-half-zip-sweatshirt-and-wide-leg-pants-set",
+  "prix": 18.62,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 18,
+   "fiches": 384,
+   "creation": "2026-10-08",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    21,
+    9,
+    2,
+    0,
+    6
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17855,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T09:53:23+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "defiantmoth.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 14,
+   "fiches": 95,
+   "creation": "2026-09-30",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    17,
+    17
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17853,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T09:53:23+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
