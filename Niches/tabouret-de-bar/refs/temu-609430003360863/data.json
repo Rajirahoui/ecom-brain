@@ -1,0 +1,193 @@
+{
+ "url": "https://www.temu.com/fr/bar-stool-54-854-896cm-upholstery-made-of-cowhide-filling-made-of-high-density-foam-curved-backrest-360-rotatable-wooden-frame-for-kitchen-restaurant-living-room-study-room-pub-g-609430003360863.html",
+ "goodsId": 609430003360863,
+ "name": "Tabouret de bar 54.8×54.8×96Cm, Rembourrage en cuir de vache, Garnissage en mousse haute densité, Dossier incurvé, Rotatif à 360°, Cadre en bois, pour cuisine restaurant salon bureau pub.",
+ "price": "187,56€",
+ "sold": 0,
+ "gallery": [
+  "https://img-eu.kwcdn.com/local-goods-img/863c387/21ee446c-003b-44f1-8fae-6882e36678f3/07f0e03169e4c9326c0d8339c8f76c12.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/ecda9a58/0d9e8469-6bfb-4c17-b0f7-05943a9aa072/6bb5560bef61720c124b068d0189d651.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/5445fa24/479ba343-71ea-4941-a40d-74eb6b924b95/c8989400344a92af680dd0cd04c08dc7.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/6851f87c/18456ab0-7cfd-4e71-af3c-58e4fbd240a2/b6b3d1ad58ee4ea302ad179166e8b63e.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/3cb97027/8e9e0a8a-aa7e-44cb-8278-cf494c619522/40db1000311991080d97c915fde51887.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/1ec6183b/0ed780f0-773d-42d1-b45b-9417fb2ae744/6b77d10ceaef12ef744e93900b5c1a0a.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/c9bcbce8/1a058a9a-1311-4bda-bfe0-48ead9610080/1acff7d19d1f03de7dba0548c40f9ba8.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/cab9dce0/cc66dfa7-9d56-4914-8955-5465e0257009/7764164a426caa9db7a936e450626ec7.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/48e6b89/31874772-a0e6-4ecc-8358-acfcd4775cb3/278269b37f4a827b1847f881c7a8c92c.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/b379d8c2/0b81bc06-3252-4ca2-a082-fc690398ac38/0bde55d6e384125ffe362c6270c23134.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/66e4beee/2f2c5fec-c5e8-4924-b55a-a49cce682db7/b1c4a0ab292abca3269f8212e0b0eef2.jpeg.a.jpg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Autre matériel",
+    "Panneau à base de bois"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Matériau du siège",
+   "values": [
+    "matériaux de revêtement"
+   ],
+   "refPid": 684,
+   "referenceId": 0
+  },
+  {
+   "key": "Caractéristiques du tabouret de bar",
+   "values": [
+    "Ajustable"
+   ],
+   "refPid": 685,
+   "referenceId": 0
+  },
+  {
+   "key": "Matériau du cadre",
+   "values": [
+    "Métal"
+   ],
+   "refPid": 186,
+   "referenceId": 0
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Contemporain"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Espèces d'arbres",
+   "values": [
+    "Bois dur"
+   ],
+   "refPid": 4097,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Type de formation de bois",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 4098,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Marque",
+   "values": [
+    "FAUMRTA"
+   ],
+   "refPid": 1960,
+   "referenceId": 110024343155
+  },
+  {
+   "key": "Propriétés de la batterie",
+   "values": [
+    "Sans batterie"
+   ],
+   "refPid": 2153,
+   "referenceId": 0
+  },
+  {
+   "key": "Assemblé ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 6495,
+   "referenceId": 0
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "19MX98WG24"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "Guangdong, China"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "text": "Le matériau des tabourets de bar : surface de siège avec revêtement en cuir de vache, rembourré. Rempli de mousse haute densité, dossier incurvé, doux et confortable. Cadre et dossier en bois blanc ivoire.\nLa fonction du tabouret de bar pivotant à 360 degrés met en valeur le dossier profilé pour un confort optimal au repas. Le siège du tabouret de bar est à la hauteur de 26”, adapté pour la cuisine à domicile, le restaurant, le salon, le bureau ou le pub.\nLa qualité supérieure des tabourets de bar. Notre bois offre non seulement une grande durabilité, mais il donne également à cette pièce un beau aspect de grain naturel. Cadre robuste en bois dur avec des pieds solides, finition ivoire.\nLe montage facile des tabourets de bar est livré avec des instructions d'assemblage et des outils, ainsi qu'une paire de gants pour une installation plus propre. Seulement quelques vis sont nécessaires pour assembler les tabourets en 10 minutes."
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/863c387/21ee446c-003b-44f1-8fae-6882e36678f3/07f0e03169e4c9326c0d8339c8f76c12.jpeg.a.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/5445fa24/479ba343-71ea-4941-a40d-74eb6b924b95/c8989400344a92af680dd0cd04c08dc7.jpeg.a.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/6851f87c/18456ab0-7cfd-4e71-af3c-58e4fbd240a2/b6b3d1ad58ee4ea302ad179166e8b63e.jpeg.a.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/f4411175/d60e7792-25ca-4916-819d-f97a6d46230a/831f99005cfa0b2bac180d93a571bc7a.jpeg.a.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/3cb97027/8e9e0a8a-aa7e-44cb-8278-cf494c619522/40db1000311991080d97c915fde51887.jpeg.a.jpg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Articles:Marron + cuir véritable + hauteur d'assise 65 cm",
+   "price": "187,56€",
+   "stock": 10
+  },
+  {
+   "spec": "Articles:Noir + cuir véritable + hauteur d'assise 65 cm",
+   "price": "187,56€",
+   "stock": 20
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 31,
+  "boutique_score": 4.4
+ },
+ "reviews": []
+}

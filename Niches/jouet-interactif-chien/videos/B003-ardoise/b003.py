@@ -537,8 +537,11 @@ def assembler():
         for nom in b003_edit.MORCEAUX:
             if (b003_edit.E / f'edit-{nom}.mp4').exists():
                 a0, ims = b003_edit.images_morceau(nom); retouche.update({a0 + i: im for i, im in enumerate(ims)})
+        # 15/11 nuit, Raji : S16 « il faut le téléphone en main » (la retouche l'avait changé en dessin) et S02 « il faut le
+        # produit » (le remplacement avait mis un livre à la place de l'ardoise) -> versions Grok, qui ont le bon contenu.
+        GARDER_GROK = {'S02', 'S16'}
         for p in PLANS:
-            if all(i in retouche for i in range(p[1], p[2] + 1)):
+            if p[0] not in GARDER_GROK and all(i in retouche for i in range(p[1], p[2] + 1)):
                 for i in range(p[1], p[2] + 1): ecrire(retouche[i])
             elif p[0] in manquants:
                 if src is None: src = images_source(range(N_IMAGES))
@@ -546,7 +549,7 @@ def assembler():
             else:
                 for im in images_plan(p[0])[1]: ecrire(im)
         for pk in st.encode(): out.mux(pk)
-        print('plans pris sur la vraie vidéo retouchée :', [p[0] for p in PLANS if all(i in retouche for i in range(p[1], p[2] + 1))])
+        print('plans pris sur la vraie vidéo retouchée :', [p[0] for p in PLANS if p[0] not in GARDER_GROK and all(i in retouche for i in range(p[1], p[2] + 1))])
     assert n == N_IMAGES, n
     attendues = [p[1] for p in PLANS[1:]]
     trouvees = [i for i in range(1, n) if float(np.abs(petites[i] - petites[i - 1]).mean()) > 28]
