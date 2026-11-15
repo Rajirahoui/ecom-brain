@@ -86741,7 +86741,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 345,
+  "rang": -18898,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:37:53+01:00",
   "par": "session principale (TT sans agent)"
@@ -88705,7 +88705,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -22963,
+  "rang": -18877,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:49:08+01:00",
   "par": "session principale (TT sans agent)"
@@ -103498,7 +103498,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -21464,
+  "rang": -18856,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:31:51+01:00",
   "par": "session principale (TT sans agent)"
@@ -117783,7 +117783,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -22497,
+  "rang": -18873,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:11:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -118392,7 +118392,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1340,
+  "rang": -18890,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:15:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -118419,7 +118419,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1341,
+  "rang": -18889,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:15:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -119235,7 +119235,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -19187,
+  "rang": -18868,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:19:31+01:00",
   "par": "session principale (TT sans agent)"
@@ -143522,7 +143522,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -23482,
+  "rang": -18896,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T04:01:50+01:00",
   "par": "session principale (TT sans agent)"
@@ -149475,7 +149475,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -23958,
+  "rang": -18899,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T05:36:27+01:00",
   "par": "session principale (TT sans agent)"
@@ -149844,7 +149844,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -23489,
+  "rang": -18897,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T06:08:03+01:00",
   "par": "session principale (TT sans agent)"
@@ -150136,7 +150136,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -23474,
+  "rang": -18894,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T06:08:03+01:00",
   "par": "session principale (TT sans agent)"
@@ -150291,7 +150291,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -23468,
+  "rang": -18893,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T06:08:03+01:00",
   "par": "session principale (TT sans agent)"
@@ -150356,7 +150356,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -23466,
+  "rang": -18892,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T06:08:03+01:00",
   "par": "session principale (TT sans agent)"
@@ -150740,7 +150740,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -22997,
+  "rang": -18886,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T06:17:53+01:00",
   "par": "session principale (TT sans agent)"
@@ -150804,7 +150804,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -22993,
+  "rang": -18885,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T06:17:53+01:00",
   "par": "session principale (TT sans agent)"
@@ -150952,7 +150952,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -22985,
+  "rang": -18883,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T06:17:53+01:00",
   "par": "session principale (TT sans agent)"
@@ -151035,7 +151035,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -22981,
+  "rang": -18882,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T06:17:53+01:00",
   "par": "session principale (TT sans agent)"
@@ -151117,7 +151117,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -22977,
+  "rang": -18881,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T06:17:53+01:00",
   "par": "session principale (TT sans agent)"
@@ -151204,7 +151204,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -22973,
+  "rang": -18880,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T06:17:53+01:00",
   "par": "session principale (TT sans agent)"
@@ -151329,7 +151329,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -22968,
+  "rang": -18879,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T06:17:53+01:00",
   "par": "session principale (TT sans agent)"
@@ -151384,7 +151384,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -22965,
+  "rang": -18878,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T06:17:53+01:00",
   "par": "session principale (TT sans agent)"
@@ -151436,7 +151436,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -22962,
+  "rang": -18876,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T06:17:53+01:00",
   "par": "session principale (TT sans agent)"
@@ -151491,7 +151491,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -22958,
+  "rang": -18875,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T06:17:53+01:00",
   "par": "session principale (TT sans agent)"
@@ -151551,7 +151551,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -22954,
+  "rang": -18874,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T06:17:53+01:00",
   "par": "session principale (TT sans agent)"
@@ -151722,7 +151722,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -22487,
+  "rang": -18871,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T06:23:50+01:00",
   "par": "session principale (TT sans agent)"
@@ -151804,7 +151804,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -22484,
+  "rang": -18870,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T06:23:50+01:00",
   "par": "session principale (TT sans agent)"
@@ -151893,7 +151893,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -22480,
+  "rang": -18869,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T06:23:50+01:00",
   "par": "session principale (TT sans agent)"
@@ -152139,7 +152139,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -22466,
+  "rang": -18867,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T06:23:50+01:00",
   "par": "session principale (TT sans agent)"
@@ -152851,7 +152851,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -21976,
+  "rang": -18865,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T06:26:38+01:00",
   "par": "session principale (TT sans agent)"
@@ -152915,7 +152915,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -21972,
+  "rang": -18864,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T06:26:38+01:00",
   "par": "session principale (TT sans agent)"
@@ -153129,7 +153129,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -21959,
+  "rang": -18863,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T06:26:38+01:00",
   "par": "session principale (TT sans agent)"
@@ -153193,7 +153193,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -21957,
+  "rang": -18862,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T06:26:38+01:00",
   "par": "session principale (TT sans agent)"
@@ -153257,7 +153257,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -21955,
+  "rang": -18861,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T06:26:38+01:00",
   "par": "session principale (TT sans agent)"
@@ -153785,7 +153785,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -21474,
+  "rang": -18859,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T06:29:04+01:00",
   "par": "session principale (TT sans agent)"
@@ -153814,7 +153814,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -21470,
+  "rang": -18858,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T06:29:04+01:00",
   "par": "session principale (TT sans agent)"
@@ -153904,7 +153904,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -21465,
+  "rang": -18857,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T06:29:04+01:00",
   "par": "session principale (TT sans agent)"
@@ -153987,7 +153987,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -21460,
+  "rang": -18855,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T06:29:04+01:00",
   "par": "session principale (TT sans agent)"
@@ -154039,7 +154039,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -21458,
+  "rang": -18854,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T06:29:04+01:00",
   "par": "session principale (TT sans agent)"
@@ -154149,7 +154149,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -21454,
+  "rang": -18853,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T06:29:04+01:00",
   "par": "session principale (TT sans agent)"
@@ -157903,6 +157903,155 @@
   "rang": -18956,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T08:58:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "regalatido.es",
+  "produit": "Cuentaluz™ – Proyector navideño mágico",
+  "fiche": "https://regalatido.es/products/luzdecuento-proyector-navideno-magico",
+  "prix": 39.99,
+  "devise": "EUR",
+  "niche": "langue es",
+  "passe": "C20 langue es p suivante",
+  "tt": {
+   "ads": 38,
+   "fiches": 94,
+   "creation": "2026-11-06",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    31
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -18895,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T09:03:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "loodsuy.com",
+  "produit": "CelluFit™ – Leggings 3D Anticelulíticos y Moldeadores",
+  "fiche": "https://loodsuy.com/products/leggings-3d-moldeadores",
+  "prix": 990,
+  "devise": "UYU",
+  "niche": "langue es",
+  "passe": "C20 langue es p suivante",
+  "tt": {
+   "ads": 37,
+   "fiches": 4,
+   "creation": "2026-10-26",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    24
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -18891,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T09:03:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "dermasecofficial.myshopify.com",
+  "produit": "DERMASEC™ – Cortá la sudoración excesiva y recuperá la confianza en tu cuerpo",
+  "fiche": "https://dermasecofficial.myshopify.com/products/dermasec%E2%84%A2-corta-la-sudoracion-excesiva-y-recupera-la-confianza-en-tu-cuerpo",
+  "prix": 59900,
+  "devise": "ARS",
+  "niche": "langue es",
+  "passe": "C20 langue es p suivante",
+  "tt": {
+   "ads": 36,
+   "fiches": 1,
+   "creation": "2026-10-13",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    8,
+    26
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -18887,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T09:03:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "hoodglassesheritage.com",
+  "produit": "Hexham (Talla M)",
+  "fiche": "https://hoodglassesheritage.com/products/hexham-talla-m",
+  "prix": 2400,
+  "devise": "MXN",
+  "niche": "langue es",
+  "passe": "C20 langue es p suivante",
+  "tt": {
+   "ads": 36,
+   "fiches": 40,
+   "creation": "2026-10-23",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    6,
+    23
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -18884,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T09:03:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "peptonxoficial.myshopify.com",
+  "produit": "Peptonx® – Microinfusión Capilar con Péptidos de Cobre",
+  "fiche": "https://peptonxoficial.myshopify.com/products/peptonx-c2-ae-sistema-de-microinfusion-capilar-con-peptidos-de-cobre",
+  "prix": 76990,
+  "devise": "ARS",
+  "niche": "langue es",
+  "passe": "C20 langue es p suivante",
+  "tt": {
+   "ads": 33,
+   "fiches": 1,
+   "creation": "2026-10-30",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    18,
+    56,
+    18
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -18866,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T09:03:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "sanovadentalarg.myshopify.com",
+  "produit": "Sanova Dental+",
+  "fiche": "https://sanovadentalarg.myshopify.com/products/sanova-dental",
+  "prix": 59990,
+  "devise": "ARS",
+  "niche": "langue es",
+  "passe": "C20 langue es p suivante",
+  "tt": {
+   "ads": 32,
+   "fiches": 1,
+   "creation": "2026-11-07",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    18,
+    35
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -18860,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T09:03:22+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
