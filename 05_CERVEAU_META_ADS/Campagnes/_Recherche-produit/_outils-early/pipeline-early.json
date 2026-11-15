@@ -34376,10 +34376,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": -17657
  },
  {
   "domaine": "tenoviashop.com",
@@ -98163,7 +98164,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 737,
+  "rang": -17671,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T18:52:58+01:00",
   "par": "session principale (TT sans agent)"
@@ -99448,7 +99449,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 782,
+  "rang": -17696,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:05:23+01:00",
   "par": "session principale (TT sans agent)"
@@ -99477,7 +99478,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 783,
+  "rang": -17681,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:05:23+01:00",
   "par": "session principale (TT sans agent)"
@@ -99504,7 +99505,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 784,
+  "rang": -17673,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:05:23+01:00",
   "par": "session principale (TT sans agent)"
@@ -100235,7 +100236,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 809,
+  "rang": -17698,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:08:49+01:00",
   "par": "session principale (TT sans agent)"
@@ -100263,7 +100264,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 810,
+  "rang": -17687,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:08:49+01:00",
   "par": "session principale (TT sans agent)"
@@ -100296,7 +100297,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 811,
+  "rang": -17684,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:08:49+01:00",
   "par": "session principale (TT sans agent)"
@@ -100324,7 +100325,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 812,
+  "rang": -17660,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:08:49+01:00",
   "par": "session principale (TT sans agent)"
@@ -103362,7 +103363,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 916,
+  "rang": -17683,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:31:51+01:00",
   "par": "session principale (TT sans agent)"
@@ -104456,7 +104457,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 954,
+  "rang": -17688,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:36:27+01:00",
   "par": "session principale (TT sans agent)"
@@ -105932,7 +105933,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1005,
+  "rang": -17680,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:49:31+01:00",
   "par": "session principale (TT sans agent)"
@@ -105962,7 +105963,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1006,
+  "rang": -17678,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:49:31+01:00",
   "par": "session principale (TT sans agent)"
@@ -105988,7 +105989,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1007,
+  "rang": -17656,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:49:31+01:00",
   "par": "session principale (TT sans agent)"
@@ -107309,7 +107310,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1053,
+  "rang": -17669,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T20:00:25+01:00",
   "par": "session principale (TT sans agent)"
@@ -107335,7 +107336,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1054,
+  "rang": -17667,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T20:00:25+01:00",
   "par": "session principale (TT sans agent)"
@@ -107362,7 +107363,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1055,
+  "rang": -17661,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T20:00:25+01:00",
   "par": "session principale (TT sans agent)"
@@ -130134,7 +130135,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1705,
+  "rang": -17697,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:56:28+01:00",
   "par": "session principale (TT sans agent)"
@@ -130187,7 +130188,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1707,
+  "rang": -17666,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:56:28+01:00",
   "par": "session principale (TT sans agent)"
@@ -130214,7 +130215,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1708,
+  "rang": -17665,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:56:28+01:00",
   "par": "session principale (TT sans agent)"
@@ -130248,7 +130249,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1709,
+  "rang": -17659,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:56:28+01:00",
   "par": "session principale (TT sans agent)"
@@ -133781,7 +133782,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1834,
+  "rang": -17700,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:19:22+01:00",
   "par": "session principale (TT sans agent)"
@@ -133808,7 +133809,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1835,
+  "rang": -17699,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:19:22+01:00",
   "par": "session principale (TT sans agent)"
@@ -133833,7 +133834,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1836,
+  "rang": -17693,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:19:22+01:00",
   "par": "session principale (TT sans agent)"
@@ -133860,7 +133861,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1837,
+  "rang": -17691,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:19:22+01:00",
   "par": "session principale (TT sans agent)"
@@ -133885,7 +133886,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1838,
+  "rang": -17685,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:19:22+01:00",
   "par": "session principale (TT sans agent)"
@@ -133912,7 +133913,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1839,
+  "rang": -17679,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:19:22+01:00",
   "par": "session principale (TT sans agent)"
@@ -160504,6 +160505,404 @@
   "rang": -17755,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T09:58:25+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tryfullr.com",
+  "produit": "fullr Peptid Shampoo – Zubuchung zur Kapsel-Kur",
+  "fiche": "https://tryfullr.com/products/peptid-shampoo-zubuchung",
+  "prix": 12.9,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 17,
+   "fiches": 6,
+   "creation": "2026-09-29",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    26,
+    17
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17694,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:03:20+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "cozydrum.com",
+  "produit": "Cozy Drum • Mini",
+  "fiche": "https://cozydrum.com/products/tongue-drum-mini",
+  "prix": 84.9,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 18,
+   "fiches": 13,
+   "creation": "2026-10-16",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    9,
+    12,
+    16
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17692,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:03:20+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "clarascopper.com",
+  "produit": "Clara's Wisp Copper Bracelet",
+  "fiche": "https://clarascopper.com/products/veras-wisp-copper-bracelet",
+  "prix": 59.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 21,
+   "fiches": 150,
+   "creation": "2026-10-06",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    7,
+    14
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17690,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:03:20+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "verofragrancias.com.br",
+  "produit": "Sospiro Vibrato",
+  "fiche": "https://verofragrancias.com.br/products/sospiro-vibrato",
+  "prix": 1700,
+  "devise": "BRL",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 12,
+   "fiches": 134,
+   "creation": "2026-08-24",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    24
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17689,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:03:20+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "owen-polska.pl",
+  "produit": "Sople LED 500 lampek, 25 m, ciepła biel z efektem flash",
+  "fiche": "https://owen-polska.pl/products/sople-led-500-25-m-ciepla-biel",
+  "prix": 120,
+  "devise": "PLN",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 17,
+   "fiches": 59,
+   "creation": "2026-10-13",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    12,
+    13,
+    16,
+    17
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17686,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:03:20+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "shop.trykelden.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 29,
+   "fiches": 3,
+   "creation": "2026-10-22",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    4,
+    2,
+    21
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17682,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:03:20+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "cozygrlzz.com",
+  "produit": "COZYGRLZ - Deep Fleeced lined Tights",
+  "fiche": "https://cozygrlzz.com/products/cozygrlz-deep-fleeced-lined-tights",
+  "prix": 19.99,
+  "devise": "GBP",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 11,
+   "fiches": 4,
+   "creation": "2026-08-24",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    2,
+    0,
+    0,
+    3,
+    8
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17675,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:03:20+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "thibliss.com",
+  "produit": "Priority Delivery",
+  "fiche": "https://thibliss.com/products/express-packing-priority",
+  "prix": 2.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 7,
+   "creation": "2026-10-19",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    4,
+    0,
+    5
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17670,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:03:20+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "zephynofficial.com",
+  "produit": "Dorothy V-Neck Knit Jumper",
+  "fiche": "https://zephynofficial.com/products/dorothy-v-neck-knit-jumper",
+  "prix": 32,
+  "devise": "GBP",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 13,
+   "fiches": 190,
+   "creation": "2026-10-16",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    5,
+    8,
+    7
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17668,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:03:20+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mayaverra-store.myshopify.com",
+  "produit": "Mayaverra Drenaje Linfático",
+  "fiche": "https://mayaverra-store.myshopify.com/products/mayaverra-drenaje-linfatico",
+  "prix": 33.9,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 12,
+   "fiches": 2,
+   "creation": "2026-10-13",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    7,
+    0,
+    0,
+    9,
+    9
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17664,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:03:20+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "renova-es.com",
+  "produit": "Ácido R-Alfa Lipoico 600 mg – Forma R Pura",
+  "fiche": "https://renova-es.com/products/acido-r-alfa-lipoico-600-mg-forma-r-pura",
+  "prix": 29.95,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 24,
+   "fiches": 1,
+   "creation": "2026-10-04",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    8,
+    7,
+    8,
+    9,
+    13
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17663,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:03:20+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tryinnerday.com",
+  "produit": "Papaya Seeds - Full Gut Reset Complex",
+  "fiche": "https://tryinnerday.com/products/papaya-seeds-gut-reset-complex",
+  "prix": 42.49,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 25,
+   "fiches": 6,
+   "creation": "2026-10-12",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    74,
+    92,
+    48,
+    32,
+    34
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17662,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:03:20+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "1pzung-kv.myshopify.com",
+  "produit": "Dermora | Skin Fold Relief Cream",
+  "fiche": "https://1pzung-kv.myshopify.com/products/dermora-skin-fold-relief-cream",
+  "prix": 29.95,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 19,
+   "fiches": 1,
+   "creation": "2026-10-18",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    15,
+    12,
+    28,
+    53
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17658,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:03:20+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "pswpfc-gh.myshopify.com",
+  "produit": "ERKĖXIN MIEL NATURELLE",
+  "fiche": "https://pswpfc-gh.myshopify.com/products/erkexin-herbal-men-paste",
+  "prix": 14900,
+  "devise": "XOF",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 19,
+   "fiches": 1,
+   "creation": "2026-09-29",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    16,
+    24,
+    5,
+    3,
+    6
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17655,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:03:20+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "juniperbays.com",
+  "produit": "Women's Original Magic Fleece Lined Leggings",
+  "fiche": "https://juniperbays.com/products/womens-original-magic-fleece-lined-leggings",
+  "prix": 12.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 18,
+   "fiches": 48,
+   "creation": "2026-10-22",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    10,
+    0,
+    5
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17654,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:03:20+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
