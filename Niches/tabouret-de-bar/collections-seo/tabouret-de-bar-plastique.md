@@ -35,7 +35,7 @@ Inspiré du fauteuil des montagnes Adirondack, il garde le dossier à lattes, l'
 
 ## Un tabouret de bar en plastique dans la cuisine
 
-Une coque en plastique moulé d'une seule pièce, en polypropylène, se nettoie d'un coup d'éponge : en cuisine, c'est la matière la plus simple à vivre. Notre modèle noir à **dossier ajouré** en losanges, sur des **pieds fuselés** en métal, a son assise à 64,5 cm, devant un plan de 90 à 95 cm. Notre coque noire sur pieds en hêtre ajoute un coussin en simili, pour un esprit scandinave. En intérieur, le plastique sait se faire discret.
+Une coque en plastique moulé d'une seule pièce, ici du polypropylène, se nettoie d'un coup d'éponge : en cuisine, la matière qui lui donne son nom est la plus simple à vivre. Notre modèle noir à **dossier ajouré** en losanges, sur des **pieds fuselés** en métal, a son assise à 64,5 cm, devant un plan de 90 à 95 cm. Notre coque noire sur pieds en hêtre ajoute un coussin en simili, pour un esprit scandinave. En intérieur, le plastique sait se faire discret.
 
 ## Comment nettoyer un tabouret de bar en plastique terni ?
 

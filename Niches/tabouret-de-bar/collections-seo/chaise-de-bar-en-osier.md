@@ -1,7 +1,7 @@
 ---
 seo_titre: "Chaise de bar en osier tressé | Le Tabouret de Bar"
 seo_description: "Choisissez une chaise de bar en osier ou en cannage : dossier tressé sur bois clair et lin, cannage sur noyer, ou résine tressée pour dehors."
-intro: "L'osier, c'est le brin de saule des paniers de vannier, pas la liane de palmier : la **chaise de bar en osier** en reprend le tressage, à la hauteur d'un tabouret de bar et avec un dossier, pour le charme de la **vannerie** à l'îlot."
+intro: "L'osier, c'est le brin de saule des paniers de vannier, pas la liane de palmier : la **chaise de bar en osier** en reprend le tressage. Une chaise à dossier, et non un tabouret, perchée à hauteur de comptoir pour le charme de la **vannerie** à l'îlot."
 bouton: "Tout savoir sur la chaise de bar en osier"
 ---
 

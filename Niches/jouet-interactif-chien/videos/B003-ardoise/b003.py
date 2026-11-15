@@ -39,7 +39,7 @@ SORTIE = ICI / 'tdn-B003-ardoise.mp4'
 REGISTRE = T / 'depenses.jsonl'
 W, H, FPS, N_IMAGES = 720, 1280, 30, 1255
 PROJET = 'TDN-B003-ardoise'
-PLAFOND = 300.0          # 15/11 : choix écrit de Raji « 300 crédits » pour la créa n°3
+PLAFOND = 850.0          # 15/11 soir : 300 -> 850 sur le choix écrit de Raji « +550 crédits » (refaire les scènes sur la vraie vidéo, Wan 2.7 Video Edit). Avant : 300 (choix « 300 crédits »)
 SOLDE_PLANCHER = 20.0
 PRIX_GROK_S = 4.5        # grok-imagine-video-1-5-preview 720p, par seconde
 TETE_HOMME, MAIN_HOMME, TETE_ADO = MANNEQUINS / 'tete-homme.png', MANNEQUINS / 'main-homme.png', MANNEQUINS / 'tete-ado.png'
@@ -531,13 +531,22 @@ def assembler():
             petites.append(np.asarray(im.resize((90, 160))).astype(np.float32))
             for pk in st.encode(av.VideoFrame.from_image(im.convert('RGB').resize((W, H)))): out.mux(pk)
             n += 1
+        # 15/11 soir : un morceau retouché sur la vraie vidéo (b003_edit.py, Wan 2.7 Video Edit) remplace la version Grok.
+        import b003_edit
+        retouche = {}
+        for nom in b003_edit.MORCEAUX:
+            if (b003_edit.E / f'edit-{nom}.mp4').exists():
+                a0, ims = b003_edit.images_morceau(nom); retouche.update({a0 + i: im for i, im in enumerate(ims)})
         for p in PLANS:
-            if p[0] in manquants:
+            if all(i in retouche for i in range(p[1], p[2] + 1)):
+                for i in range(p[1], p[2] + 1): ecrire(retouche[i])
+            elif p[0] in manquants:
                 if src is None: src = images_source(range(N_IMAGES))
                 for i in range(p[1], p[2] + 1): ecrire(src[i])
             else:
                 for im in images_plan(p[0])[1]: ecrire(im)
         for pk in st.encode(): out.mux(pk)
+        print('plans pris sur la vraie vidéo retouchée :', [p[0] for p in PLANS if all(i in retouche for i in range(p[1], p[2] + 1))])
     assert n == N_IMAGES, n
     attendues = [p[1] for p in PLANS[1:]]
     trouvees = [i for i in range(1, n) if float(np.abs(petites[i] - petites[i - 1]).mean()) > 28]

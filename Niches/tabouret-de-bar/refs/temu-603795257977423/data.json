@@ -1,0 +1,96 @@
+{
+ "url": "https://www.temu.com/fr-en/set-of-two-folding-bar-stools-backed-patio-chairs-ergonomic-footrest-portable-outdoor-dining-chairs-g-603795257977423.html",
+ "goodsId": 603795257977423,
+ "name": "Ensemble de deux tabourets de bar pliants, chaises de patio avec dossier, repose-pieds ergonomiques, chaises de salle à manger d'extérieur portables",
+ "price": "82,47€",
+ "sold": "36 ventes",
+ "gallery": [
+  "https://img-eu.kwcdn.com/local-goods-img/2079f65e42/1ab06609-52e0-4a92-b178-0d84fb72f84d.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/2079f65e42/e5a45f4f-2d60-40af-a980-b4bc78206574.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/2079f65e42/e4231e04-faea-4566-80e9-fcee64336f98.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Marque",
+   "values": [
+    "S AFSTAR"
+   ],
+   "refPid": 1960,
+   "referenceId": 110026395010
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "V5MXV3W257"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "Zhejiang, China"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "text": "Matériau : tissu, métal Taille déployée : 46 x 57 x 102 cm (longueur x largeur x hauteur) Taille pliée : 46 x 10 x 115 cm (longueur x largeur x hauteur) Taille du dossier : 46 x 39 cm (longueur x hauteur) Taille du siège : 42 x 41 cm (longueur x largeur) Hauteur du siège : 71 cm Hauteur du repose-pieds : 28 cm Capacité de charge maximale : 150 kg Poids net : 5 kg Le paquet comprend : 2 tabourets"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/2079f65e42/1ab06609-52e0-4a92-b178-0d84fb72f84d.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:Couleur",
+   "price": "82,47€",
+   "stock": 27
+  }
+ ],
+ "review": {
+  "num": 5,
+  "score": 5,
+  "boutique_num": 16014,
+  "boutique_score": 4.7
+ },
+ "reviews": [
+  {
+   "score": 5,
+   "texte": "Ganz tolle Stühle, bequem und sie haben die perfekte Höhe! Jederzeit wieder",
+   "nom": "s.***93",
+   "date": "le 30 avr. 2026",
+   "variante": "Couleur",
+   "photos": [],
+   "goodsId": "603666425678641"
+  },
+  {
+   "score": 5,
+   "texte": "",
+   "nom": "Catherine Roussel",
+   "date": "le 17 sept. 2026",
+   "variante": "Couleur",
+   "photos": [],
+   "goodsId": "603795257977423"
+  },
+  {
+   "score": 5,
+   "texte": "",
+   "nom": "HERVE “STARMAN”",
+   "date": "le 26 juil. 2026",
+   "variante": "Couleur",
+   "photos": [],
+   "goodsId": "603795257977423"
+  },
+  {
+   "score": 5,
+   "texte": "",
+   "nom": "Didier Berthet",
+   "date": "le 8 juin 2026",
+   "variante": "Couleur",
+   "photos": [],
+   "goodsId": "603795257977423"
+  }
+ ]
+}

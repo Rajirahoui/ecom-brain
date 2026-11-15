@@ -11,7 +11,7 @@ Plan de 90 cm moins 25 cm : la hauteur d'assise de ces tabourets tombe exactemen
 
 ## Tous nos tabourets de bar de 65 cm ont un dossier
 
-Retirez 25 cm à un plan de 90 cm : l'assise de ces tabourets tombe pile à 65 cm, d'où leur nom. À cette hauteur, on s'installe pour manger, pas pour un café debout : un dossier s'impose. Nos assises vont de 64,5 à 66,5 cm, soit 65 cm à un centimètre près.
+Retirez 25 cm à un plan de 90 cm : l'assise de ces tabourets tombe pile à 65 cm, et ce chiffre est leur nom. À cette hauteur, on s'installe pour manger, pas pour un café debout : un dossier s'impose. Toutes nos assises sont à 65 cm, à un centimètre près.
 
 ### Le tabouret de bar de 65 cm en matières naturelles
 
@@ -35,7 +35,7 @@ Un plan de 90 cm, moins 25 cm pour les genoux : l'assise tombe à 65 cm, la haut
 
 ## Combien de tabourets de bar de 65 cm autour d'un îlot ?
 
-Plan de 90 cm moins 25 cm : l'assise de ces tabourets est à 65 cm pile, d'où leur nom. Comptez **60 cm par place**. C'est la règle pour des tabourets de 65 cm, assis entre 64,5 et 66,5 cm devant un plan de 90 cm. Un îlot de 120 cm reçoit deux tabourets, un îlot de 180 cm en reçoit trois, un îlot de 240 cm en reçoit quatre. Nos modèles en chenille terracotta et en velours à demi-accoudoirs se vendent en **lot de quatre**, de quoi habiller un grand îlot d'un coup.
+Plan de 90 cm moins 25 cm : l'assise de ces tabourets est à 65 cm pile, un chiffre qui leur sert de nom. Comptez **60 cm par place**. C'est la règle pour des tabourets de 65 cm devant un plan de 90 cm. Un îlot de 120 cm reçoit deux tabourets, un îlot de 180 cm en reçoit trois, un îlot de 240 cm en reçoit quatre. Nos modèles en chenille terracotta et en velours à demi-accoudoirs se vendent en **lot de quatre**, de quoi habiller un grand îlot d'un coup.
 
 ## Mesurer avant de choisir un tabouret de bar de 65 cm
 

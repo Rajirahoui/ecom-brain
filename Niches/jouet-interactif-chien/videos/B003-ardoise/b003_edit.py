@@ -1,43 +1,97 @@
-"""B003 — retouche de la VRAIE vidéo source au lieu de la régénérer (15/11, après le refus de Raji : « plein de scènes buguent,
-ça ne remplace pas réellement avec les mannequins, ça ne se dessine pas réellement »).
-Outil : Wan 2.7 Video Edit (kie, `wan/2-7-videoedit`) : vidéo source 2 à 10 s + consigne (+ une image de référence facultative).
+"""B003 — retouche de la VRAIE vidéo source au lieu de la régénérer (15/11 soir, après le refus de Raji : « plein de scènes
+buguent, ça ne remplace pas réellement avec les mannequins, ça ne se dessine pas réellement »).
+Outil : Wan 2.7 Video Edit (kie, `wan/2-7-videoedit`) : vidéo source 2 à 10 s + consigne + une image de référence.
 Gestes, dessin qui se trace et décor viennent de la vraie vidéo ; le modèle change la personne et retire les sous-titres.
-Même garde-fou de budget que b003.py (registre _travail/depenses.jsonl, PLAFOND de b003.py).
-  python b003_edit.py tester MORCEAU            ex. S07-S09
+Test S07-S09 validé à l'œil (sous-titres partis, ongles sans vernis, vrai tracé du chat) : 32 cr pour 2,4 s (~13,3 cr/s).
+Les deux plans qui parlent (S01, S20) restent ceux de Grok (bouche calée sur le français).
+Budget : registre et PLAFOND de b003.py (850 depuis le « +550 » de Raji).
+  python b003_edit.py lancer [S02 S03 ...]     (PAYANT) retouche les morceaux, 4 à la fois ; attente jusqu'à 2 h chacun
+  python b003_edit.py devis
 """
-import base64, json, sys
-from pathlib import Path
+import base64, json, subprocess, sys, time, urllib.request
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime
+import av
+from PIL import Image
 import b003
 
 E = b003.T / 'edit'
-PRIX_EDIT_S = 16.0   # kie.ai/wan-2-7-video : 16 cr/s en 720p (tarif du modèle Wan 2.7 ; celui du mode edit n'est pas affiché à part)
+M = b003.MANNEQUINS
+PRIX_EDIT_S = 13.4   # mesuré sur le test S07-S09 (32 cr / 2,4 s)
+MIN_S = 2.0          # le modèle refuse moins de 2 s : les morceaux courts sont allongés en figeant la dernière image, puis recoupés
 
-MORCEAUX = {   # nom : (première image, dernière image, consigne, image de référence ou None)
-    'S07-S09': (539, 610, (
-        "Edit this video. Keep the camera motion, the framing, the timing, every movement and the glowing drawing exactly as they are: "
-        "the blue cat outline is traced by the marker exactly as in the original. Change only these things: (1) remove completely the "
-        "big subtitle words with a thick black outline in the middle of the frame, and show what is behind them; (2) the person is a "
-        "slim teenage boy: his hands are a boy's hands with fair skin and short natural nails, with NO nail polish (no red nails), no "
-        "rings; his knees and legs wear light-grey sweatpants instead of white trousers; his long light-brown hair, seen from behind, "
-        "stays long. Nothing else changes."), None),
+DEBUT = ("Edit this video. Keep the camera motion, the framing, the timing, every movement and gesture and every glowing drawing "
+         "exactly as they are: whatever is drawn is traced by the marker tip exactly as in the original, stroke by stroke. Change "
+         "only these things: (1) remove completely the big subtitle words with a thick black outline in the middle of the frame "
+         "(white, yellow or blue letters) and show what is behind them; ")
+FIN = " Nothing else changes: same room, same board, same drawing, same light, same colours."
+HOMME = ("(2) the woman becomes the man of the reference image: about 45 years old, short dark-brown hair greying at the temples, "
+         "a short stubble beard, a plain royal-blue long-sleeve top; his hands are a man's hands with fair skin and short natural "
+         "nails, no nail polish, no rings, no bracelet, no watch; he makes exactly her movements, with the same head angle and gaze.")
+MAIN_HOMME = ("(2) the hand that draws or holds the board is a man's hand like the hand of the reference image: fair skin, short "
+              "natural nails, no nail polish, no rings, no bracelet, no watch, with a royal-blue sleeve where a sleeve is visible; it "
+              "makes exactly the same movements. Only hands and forearms are in the shot: no head or face ever enters the frame.")
+ADO = ("(2) the girl becomes the teenage boy of the reference image: slim, about 15 years old, long straight light-brown hair, "
+       "boyish shoulders and arms, a plain heather-grey hoodie and light-grey sweatpants, white socks; his hands are slim boy's hands "
+       "with short natural nails, NO nail polish, no rings; he makes exactly her movements. Where only part of her is visible "
+       "(hair from behind, hands, legs), only that same part is visible, as his.")
+HABILLEE = (" (3) the black-and-white picture of a woman under the board and every glowing line traced or coloured over it show her "
+            "fully dressed in a long, loose, modest dress with long sleeves, coloured in blue where it is coloured, exactly like the "
+            "dressed woman of the reference image; no nudity at all.")
+
+MORCEAUX = {   # nom : (première image, dernière image, consigne, image de référence)
+    'S02': (121, 186, DEBUT + ADO + FIN, M / 'tete-ado.png'),
+    'S03': (187, 243, DEBUT + HOMME + FIN, M / 'tete-homme.png'),
+    'S04': (244, 414, DEBUT + MAIN_HOMME + FIN, M / 'main-homme.png'),
+    'S05-S06': (415, 538, DEBUT + MAIN_HOMME + FIN, M / 'main-homme.png'),
+    'S07-S09': (539, 610, DEBUT + ADO + FIN, None),   # test du 15/11, déjà fait
+    'S10': (611, 760, DEBUT + MAIN_HOMME + HABILLEE + FIN, b003.CLES / 'cle-0760.png'),
+    'S11': (761, 813, DEBUT + MAIN_HOMME + HABILLEE + FIN, b003.CLES / 'cle-0761.png'),
+    'S12-S14': (814, 946, DEBUT + ADO + FIN, M / 'tete-ado.png'),
+    'S15-S16': (947, 1017, DEBUT + ADO + (" The adult hand in a dark sleeve that hands him the markers is a man's hand in a "
+                                          "royal-blue sleeve, no rings.") + FIN, M / 'tete-ado.png'),
+    'S17-S19': (1018, 1130, DEBUT + ADO + FIN, M / 'tete-ado.png'),
 }
-NEGATIF = "subtitles, captions, text, letters, words, red nail polish, painted nails, rings, extra fingers, deformed hands, blurry"
+NEGATIF = ("subtitles, captions, text, letters, words, red nail polish, painted nails, rings, extra fingers, deformed hands, "
+           "nudity, bare breasts, blurry")
+
+
+def preparer(nom):
+    """Extrait le morceau de la source (allongé à 2 s si besoin en figeant la dernière image)."""
+    a, b, *_ = MORCEAUX[nom]
+    n = b - a + 1; total = max(n, int(MIN_S * b003.FPS + 0.999))
+    src = E / f'src-{nom}.mp4'
+    ims = b003.images_source(range(a, b + 1))
+    with av.open(str(src), 'w') as out:
+        st = out.add_stream('libx264', rate=b003.FPS); st.width, st.height, st.pix_fmt = b003.W, b003.H, 'yuv420p'; st.options = {'crf': '16'}
+        for i in range(total):
+            for p in st.encode(av.VideoFrame.from_image(ims[min(a + i, b)])): out.mux(p)
+        for p in st.encode(): out.mux(p)
+    return src, total
 
 
 def televerser_video(p):
     b64 = 'data:video/mp4;base64,' + base64.b64encode(p.read_bytes()).decode()
-    return b002_api('https://kieai.redpandaai.co/api/file-base64-upload', {'base64Data': b64, 'uploadPath': 'tildane', 'fileName': p.name})['data']['downloadUrl']
+    return b003.b002.api('https://kieai.redpandaai.co/api/file-base64-upload',
+                         {'base64Data': b64, 'uploadPath': 'tildane', 'fileName': p.name})['data']['downloadUrl']
 
 
-def b002_api(url, corps):
-    return b003.b002.api(url, corps)
+def attendre(t, cible, heures=2):
+    for _ in range(int(heures * 120)):
+        time.sleep(30)
+        d = b003.b002.api(f'https://api.kie.ai/api/v1/jobs/recordInfo?taskId={t}')['data']
+        if d.get('state') == 'success':
+            urllib.request.urlretrieve(json.loads(d['resultJson'])['resultUrls'][0], cible)
+            b003.noter({'tache': t, 'reel': d.get('creditsConsumed')}); return f"OK {d.get('creditsConsumed')} cr"
+        if d.get('state') == 'fail':
+            b003.noter({'tache': t, 'reel': d.get('creditsConsumed')}); return f"ÉCHEC {d.get('failMsg')}"
+    return 'délai dépassé (tâche peut-être encore en file chez kie)'
 
 
-def tester(nom):
+def lancer(nom):
     a, b, consigne, ref = MORCEAUX[nom]
-    src = E / f'src-{nom}.mp4'
-    duree = (b - a + 1) / b003.FPS
-    cout = round(duree * PRIX_EDIT_S, 1)
+    src, total = preparer(nom)
+    cout = round(total / b003.FPS * PRIX_EDIT_S, 1)
     entree = {'video_url': televerser_video(src), 'prompt': consigne, 'negative_prompt': NEGATIF, 'resolution': '720p',
               'duration': 0, 'audio_setting': 'origin', 'prompt_extend': False, 'watermark': False}
     if ref: entree['reference_image'] = b003.b002.televerser(ref)
@@ -45,12 +99,33 @@ def tester(nom):
     b003.codex_cles.archiver(sortie)
     t, err = b003.lancer('wan/2-7-videoedit', entree, cout, f'edit-{nom}')
     if err: return f'{nom} : {err}'
-    return f'{nom} : ' + b003.attendre(t, sortie)
+    return f'{nom} : ' + attendre(t, sortie)
+
+
+def images_morceau(nom):
+    """Images retouchées du morceau, ramenées à 720 x 1280, sans les images ajoutées pour atteindre 2 s."""
+    a, b, *_ = MORCEAUX[nom]
+    with av.open(str(E / f'edit-{nom}.mp4')) as c:
+        ims = [f.to_image().convert('RGB').resize((b003.W, b003.H), Image.LANCZOS) for f in c.decode(video=0)]
+    return a, ims[:b - a + 1]
+
+
+def devis():
+    tot = 0
+    for nom, (a, b, *_ ) in MORCEAUX.items():
+        s = max(b - a + 1, int(MIN_S * b003.FPS + 0.999)) / b003.FPS; tot += s * PRIX_EDIT_S
+        fait = (E / f'edit-{nom}.mp4').exists()
+        print(f'{nom:8s} images {a}-{b} : {s:.2f} s, ~{s * PRIX_EDIT_S:.0f} cr {"(déjà fait)" if fait else ""}')
+    print(f'total ~{tot:.0f} cr | engagé {b003.depense_cumulee():g} / {b003.PLAFOND:g}')
 
 
 if __name__ == '__main__':
-    if len(sys.argv) > 2 and sys.argv[1] == 'tester':
-        print(tester(sys.argv[2]), flush=True)
+    E.mkdir(parents=True, exist_ok=True)
+    args = sys.argv[1:]
+    if args[:1] == ['devis']: devis()
+    elif args[:1] == ['lancer']:
+        noms = args[1:] or [n for n in MORCEAUX if not (E / f'edit-{n}.mp4').exists()]
+        with ThreadPoolExecutor(4) as ex:
+            for l in ex.map(lancer, noms): print(l, flush=True)
         print('dépense cumulée B003 :', b003.depense_cumulee(), '/', b003.PLAFOND)
-    else:
-        print(__doc__)
+    else: print(__doc__)
