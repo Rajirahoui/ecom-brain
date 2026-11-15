@@ -32313,10 +32313,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": -14161
  },
  {
   "domaine": "nordstig.se",
@@ -33646,7 +33647,7 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
   "par": "coach-trendtrack",
-  "rang": -14394
+  "rang": -14155
  },
  {
   "domaine": "sealnook.com",
@@ -104075,7 +104076,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 940,
+  "rang": -14156,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:31:51+01:00",
   "par": "session principale (TT sans agent)"
@@ -104648,7 +104649,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 960,
+  "rang": -14158,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:36:27+01:00",
   "par": "session principale (TT sans agent)"
@@ -106977,7 +106978,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -15200,
+  "rang": -14192,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:55:28+01:00",
   "par": "session principale (TT sans agent)"
@@ -126911,7 +126912,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -15095,
+  "rang": -14188,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:32:18+01:00",
   "par": "session principale (TT sans agent)"
@@ -127165,7 +127166,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1601,
+  "rang": -14172,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:32:18+01:00",
   "par": "session principale (TT sans agent)"
@@ -127249,7 +127250,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1604,
+  "rang": -14169,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:32:18+01:00",
   "par": "session principale (TT sans agent)"
@@ -127946,7 +127947,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -15457,
+  "rang": -14198,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:37:15+01:00",
   "par": "session principale (TT sans agent)"
@@ -128030,7 +128031,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -15272,
+  "rang": -14194,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:37:15+01:00",
   "par": "session principale (TT sans agent)"
@@ -128134,7 +128135,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1635,
+  "rang": -14181,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:37:15+01:00",
   "par": "session principale (TT sans agent)"
@@ -128371,7 +128372,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1643,
+  "rang": -14166,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:37:15+01:00",
   "par": "session principale (TT sans agent)"
@@ -128521,7 +128522,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1648,
+  "rang": -14154,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:37:15+01:00",
   "par": "session principale (TT sans agent)"
@@ -129337,7 +129338,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1676,
+  "rang": -14153,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:52:36+01:00",
   "par": "session principale (TT sans agent)"
@@ -179881,7 +179882,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -15568,
+  "rang": -14200,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T11:48:22+01:00",
   "par": "session principale (TT sans agent)"
@@ -180733,7 +180734,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -15473,
+  "rang": -14199,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T11:53:22+01:00",
   "par": "session principale (TT sans agent)"
@@ -181550,7 +181551,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -15377,
+  "rang": -14197,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T11:58:23+01:00",
   "par": "session principale (TT sans agent)"
@@ -181609,7 +181610,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -15375,
+  "rang": -14196,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T11:58:23+01:00",
   "par": "session principale (TT sans agent)"
@@ -183158,7 +183159,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -15190,
+  "rang": -14191,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T12:26:32+01:00",
   "par": "session principale (TT sans agent)"
@@ -183722,7 +183723,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -15165,
+  "rang": -14190,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T12:26:32+01:00",
   "par": "session principale (TT sans agent)"
@@ -183800,7 +183801,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -15160,
+  "rang": -14189,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T12:26:32+01:00",
   "par": "session principale (TT sans agent)"
@@ -184650,7 +184651,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -15062,
+  "rang": -14187,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T12:30:36+01:00",
   "par": "session principale (TT sans agent)"
@@ -187291,5 +187292,344 @@
   "ajoute_le": "2026-11-15T13:08:19+01:00",
   "par": "session principale (TT sans agent)",
   "note": "GTA VI / PlayStation (marques de tiers)"
+ },
+ {
+  "domaine": "milenejoias.com.br",
+  "produit": "CLUTCH PÉTALAS/FLORES CETIM FECHO DUPLO",
+  "fiche": "https://milenejoias.com.br/products/clutch-petalas-cetim-fecho-duplo-9837",
+  "prix": 229.9,
+  "devise": "BRL",
+  "niche": "Gifts & Events",
+  "passe": "C32 Cadeaux 10-29 p suivante",
+  "tt": {
+   "ads": 18,
+   "fiches": 471,
+   "creation": "2026-10-13",
+   "w1": "2026-10-19",
+   "visites": 1465,
+   "courbe": [
+    42,
+    42,
+    28,
+    21
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14185,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T13:16:53+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ilersis.org",
+  "produit": "Caja grapada con tapa corredera para 3 botellas",
+  "fiche": "https://ilersis.org/products/caja-grapada-con-tapa-corredera-para-3-botellas",
+  "prix": 5.79,
+  "devise": "EUR",
+  "niche": "Gifts & Events",
+  "passe": "C32 Cadeaux 10-29 p suivante",
+  "tt": {
+   "ads": 16,
+   "fiches": 52,
+   "creation": "2026-09-23",
+   "w1": "2026-11-02",
+   "visites": 126,
+   "courbe": [
+    7,
+    16
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14184,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T13:16:53+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "gravwerk.com",
+  "produit": "Original Customizer",
+  "fiche": "https://gravwerk.com/products/original-customizer",
+  "prix": 39.95,
+  "devise": "EUR",
+  "niche": "Gifts & Events",
+  "passe": "C32 Cadeaux 10-29 p suivante",
+  "tt": {
+   "ads": 14,
+   "fiches": 4,
+   "creation": "2026-10-25",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    9,
+    13,
+    14
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14179,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T13:16:53+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "momigoods.com",
+  "produit": "13pcs Makeup Brush Set",
+  "fiche": "https://momigoods.com/products/13pcs-makeup-brush-set-foundation-concealer-powder-eyeshadow-blush-brush-kabuki-blending-cosmetic-beauty-tool-for-face",
+  "prix": 21.99,
+  "devise": "GBP",
+  "niche": "Gifts & Events",
+  "passe": "C32 Cadeaux 10-29 p suivante",
+  "tt": {
+   "ads": 20,
+   "fiches": 58,
+   "creation": "2026-08-24",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    0,
+    0,
+    0,
+    7,
+    0,
+    19,
+    2,
+    4,
+    9,
+    15,
+    17,
+    15,
+    25
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14176,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T13:16:53+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "christmasfindsco.com",
+  "produit": "🐶Nicco - My Realistic Robot Puppy",
+  "fiche": "https://christmasfindsco.com/products/nicco-my-realistic-robot-puppy",
+  "prix": 24.9,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C32 Cadeaux 10-29 p suivante",
+  "tt": {
+   "ads": 24,
+   "fiches": 20,
+   "creation": "2026-10-01",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    5,
+    8,
+    7,
+    4,
+    2,
+    8
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14173,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T13:16:53+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "thedoorstepedit.co.uk",
+  "produit": "The House Name",
+  "fiche": "https://thedoorstepedit.co.uk/products/the-house-name",
+  "prix": 39,
+  "devise": "GBP",
+  "niche": "Gifts & Events",
+  "passe": "C32 Cadeaux 10-29 p suivante",
+  "tt": {
+   "ads": 16,
+   "fiches": 10,
+   "creation": "2026-09-21",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    6,
+    7,
+    11,
+    16,
+    16,
+    15,
+    13,
+    15
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14170,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T13:16:53+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "0fhbi5-hf.myshopify.com",
+  "produit": "Gourmette Personnalisée \"Nom & Couronne\" | Acier Inoxydable 304",
+  "fiche": "https://0fhbi5-hf.myshopify.com/products/gourmette-1-prenom",
+  "prix": 13900,
+  "devise": "XOF",
+  "niche": "Gifts & Events",
+  "passe": "C32 Cadeaux 10-29 p suivante",
+  "tt": {
+   "ads": 16,
+   "fiches": 9,
+   "creation": "2026-10-28",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    6,
+    8
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14168,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T13:16:53+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "note23.de",
+  "produit": "NOTE23 Anker – Armband mit Namen",
+  "fiche": "https://note23.de/products/note23-anker",
+  "prix": 34.9,
+  "devise": "EUR",
+  "niche": "Gifts & Events",
+  "passe": "C32 Cadeaux 10-29 p suivante",
+  "tt": {
+   "ads": 28,
+   "fiches": 70,
+   "creation": "2026-09-21",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    50,
+    134,
+    43,
+    24,
+    26,
+    28
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14165,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T13:16:53+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "shopvelvetstandard.co",
+  "produit": "ParkDay Sling",
+  "fiche": "https://shopvelvetstandard.co/products/parkday-sling",
+  "prix": 29.99,
+  "devise": "USD",
+  "niche": "Gifts & Events",
+  "passe": "C32 Cadeaux 10-29 p suivante",
+  "tt": {
+   "ads": 11,
+   "fiches": 7,
+   "creation": "2026-09-10",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    8,
+    7,
+    7,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14164,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T13:16:53+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lyorabizuteria.pl",
+  "produit": "LYORA FOREVER™️ - Bransoletka z węzłem i inicjałem | znak nieskończonej więzi",
+  "fiche": "https://lyorabizuteria.pl/products/bransoletka-z-wezlem-i-inicjalem",
+  "prix": 109,
+  "devise": "PLN",
+  "niche": "Gifts & Events",
+  "passe": "C32 Cadeaux 10-29 p suivante",
+  "tt": {
+   "ads": 15,
+   "fiches": 10,
+   "creation": "2026-09-11",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    2,
+    0,
+    5,
+    8,
+    0,
+    9,
+    13,
+    6,
+    7
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14162,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T13:16:53+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "desirecards.co.uk",
+  "produit": "FREE Mystery Gift (Worth £10)",
+  "fiche": "https://desirecards.co.uk/products/free-mystery-gift-worth-10",
+  "prix": 0,
+  "devise": "GBP",
+  "niche": "Gifts & Events",
+  "passe": "C32 Cadeaux 10-29 p suivante",
+  "tt": {
+   "ads": 25,
+   "fiches": 2,
+   "creation": "2026-10-22",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    23,
+    24,
+    25
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14159,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T13:16:53+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nealieparis.com",
+  "produit": "Bracelet Mon Histoire",
+  "fiche": "https://nealieparis.com/products/bracelet-mon-histoire",
+  "prix": 34.99,
+  "devise": "EUR",
+  "niche": "Gifts & Events",
+  "passe": "C32 Cadeaux 10-29 p suivante",
+  "tt": {
+   "ads": 14,
+   "fiches": 5,
+   "creation": "2026-10-23",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    10,
+    13,
+    14
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14157,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T13:16:53+01:00",
+  "par": "session principale (TT sans agent)"
  }
 ]
