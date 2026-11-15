@@ -263,6 +263,10 @@ CONSIGNES_CLE['P12'] = ("5) the big blurry out-of-focus adult fingertip in the f
 for _p, _f in FOND_NEUTRE.items():
     CONSIGNES_CLE[_p] = CONSIGNES_CLE.get(_p, '') + f"BACKGROUND: replace everything behind the subject with {_f}; same light direction and colour temperature as the original; "
 
+# P14 (15/11) : avec le fond neutre, Codex réécrivait les lettres déjà effacées (625, 656). Les restes de lettres sont copiés tels quels.
+CONSIGNES_CLE['P14'] += ("ERASED LETTERS: at the top left of the board the first word has already been partly or fully wiped off by the "
+                         "cloth: copy exactly the faint fragments that remain in the original (or empty clear acrylic where nothing remains); "
+                         "never write, restore or complete any wiped letter; only 'Summer!', the cloud, the sun rays and the flower stay intact; ")
 def plan_de(i):
     return next(p for p in PLANS if p[1] <= i <= p[2])
 

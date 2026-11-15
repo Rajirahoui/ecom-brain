@@ -671,10 +671,23 @@
    ]
   },
   "priorite": "basse",
-  "statut": "en-validation",
+  "statut": "rejete",
   "ajoute_le": "2026-11-13T14:14:13+01:00",
   "par": "coach-trendtrack",
   "meta": {
+   "actives": 96,
+   "lues": 96,
+   "plus_ancienne": "2026-09-30",
+   "plus_1_mois": 5,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T01:33+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=alfapets.it"
+  },
+  "revoir_le": "2026-11-20",
+  "note_meta": "pas Early : pubs inactives depuis le 28/06 (16 de plus de 3 mois) — la boutique pousse la fontaine SteelFlow en Italie depuis juin ; 170 inactives / 96 actives",
+  "meta_avant": {
    "actives": 78,
    "plus_1_mois": 4,
    "couleur": "orange",
@@ -686,9 +699,7 @@
    "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=alfapets.it",
    "lu_le": "2026-11-13",
    "par": "coach-meta"
-  },
-  "revoir_le": "2026-11-20",
-  "note_meta": " | 15/11 : 96 actives, 1re 30/09, 5/96 de plus d un mois, fontaine inox SteelFlow (IT) → à valider (inactives)."
+  }
  },
  {
   "domaine": "clawval.com",
@@ -107912,7 +107923,9 @@
   "note_meta": "✅ VALIDÉ 14/11 20h31 (boutique) : 310 actives, 317 inactives (≤ 3×), 1re pub 23/09, 26/80 de plus d un mois, vers les fiches. Cordon anti-vol rétractable pour téléphone — déjà repéré Early le 09/11 (campagne « Early Market v2 lot 2 »), reconfirmé.",
   "valide_le": "2026-11-14",
   "ae": "https://fr.aliexpress.com/item/1005010423230192.html",
-  "ae_comparaison": "cordon antivol rétractable pour téléphone (type identique)"
+  "ae_comparaison": "cordon antivol rétractable pour téléphone (type identique)",
+  "france": "FR vide (« cordon anti-vol téléphone » : 0 pub) = IDÉAL",
+  "france_le": "2026-11-15"
  },
  {
   "domaine": "miamaemolly.com",
@@ -108080,7 +108093,9 @@
   "note_meta": "✅ VALIDÉ 14/11 20h38 (boutique) : 307 actives, 28 inactives, 1re pub 11/09, 69/120 de plus d un mois, 0 de plus de 3 mois, vers la fiche. Chaussettes de travail « pain free » (Northson).",
   "valide_le": "2026-11-14",
   "ae": "https://fr.aliexpress.com/item/1005011926907491.html",
-  "ae_comparaison": "chaussettes de compression rembourrées (type proche, à confirmer)"
+  "ae_comparaison": "chaussettes de compression rembourrées (type proche, à confirmer)",
+  "france": "FR ⚠️ : chaussettes de travail installées (sameo.fr 11/2025, lynae 02/2026, oxalys 05/2026)",
+  "france_le": "2026-11-15"
  },
  {
   "domaine": "biohack-tech.ro",
@@ -108372,7 +108387,9 @@
   "note_meta": "✅ VALIDÉ 14/11 20h42 (boutique) : 222 actives, 261 inactives (≤ 3×), 1re pub 01/09, 42/70 de plus d un mois, vers les fiches. Sabots (clogs) Birch / Cedar / Cabin.",
   "valide_le": "2026-11-14",
   "ae": "https://fr.aliexpress.com/item/1005013472118511.html",
-  "ae_comparaison": "sabots en daim doublés (type proche, à confirmer)"
+  "ae_comparaison": "sabots en daim doublés (type proche, à confirmer)",
+  "france": "FR quasi vide (« sabots fourrés » : 4 pubs dont Crocs) = IDÉAL",
+  "france_le": "2026-11-15"
  },
  {
   "domaine": "magnetic-skin.com",
@@ -108887,7 +108904,9 @@
   "note_meta": "✅ VALIDÉ 14/11 20h58 (boutique) : 199 actives, 192 inactives (≤ 3×), 1re pub 07/10, 30/80 de plus d un mois, vers la fiche. Pain de savon niacinamide + routine complète (soin visage). ⚠️ boutique beauté multi-produits (gummies sea moss en inactives).",
   "valide_le": "2026-11-14",
   "ae": "https://fr.aliexpress.com/item/1005013463589330.html",
-  "ae_comparaison": "savon niacinamide (type identique, routine complète à reconstituer)"
+  "ae_comparaison": "savon niacinamide (type identique, routine complète à reconstituer)",
+  "france": "FR ⚠️ : curma.fr installé (25/04, 24 pubs) + madi-fit.com récent (30/10)",
+  "france_le": "2026-11-15"
  },
  {
   "domaine": "noblplus.com",
@@ -110522,7 +110541,9 @@
   "note_meta": "✅ VALIDÉ 14/11 22h08 (boutique) : 165 actives, 238 inactives (≤ 3×), 1re pub 21/09, 14/70 de plus d un mois, vers les fiches. Surmatelas / matelas « Comfort » et « Essential » (DK).",
   "valide_le": "2026-11-14",
   "ae": "https://fr.aliexpress.com/item/1005013336200624.html",
-  "ae_comparaison": "surmatelas mémoire de forme (type proche ; modèle Comfort à confirmer)"
+  "ae_comparaison": "surmatelas mémoire de forme (type proche ; modèle Comfort à confirmer)",
+  "france": "FR 🔴 saturé (surmatelas : DODO, Mello, Morphea…)",
+  "france_le": "2026-11-15"
  },
  {
   "domaine": "colette-confort.ca",
@@ -111019,7 +111040,9 @@
   "note_meta": "✅ VALIDÉ 14/11 22h23 (boutique) : 150 actives, 0 inactive, 1re pub 10/09, 35/110 de plus d un mois, 0 de plus de 3 mois, vers la fiche. Percolateur électrique classique (Cafora).",
   "valide_le": "2026-11-14",
   "ae": "https://fr.aliexpress.com/item/1005007915518639.html",
-  "ae_comparaison": "percolateur électrique inox (type identique, à comparer)"
+  "ae_comparaison": "percolateur électrique inox (type identique, à comparer)",
+  "france": "FR vide (« percolateur » : 5 pubs) = IDÉAL",
+  "france_le": "2026-11-15"
  },
  {
   "domaine": "vontario.com",
@@ -111108,7 +111131,9 @@
   "note_meta": "✅ VALIDÉ 14/11 22h30 (boutique) : 157 actives, 10 inactives, 1re pub 04/10, 5/90 de plus d un mois, vers les fiches. Pastilles de nettoyage pour lave-linge + chiffons magiques (DK) ; même produit chez hjemzen.dk.",
   "valide_le": "2026-11-14",
   "ae": "https://fr.aliexpress.com/item/1005011831434798.html",
-  "ae_comparaison": "pastilles nettoyantes pour lave-linge (type identique)"
+  "ae_comparaison": "pastilles nettoyantes pour lave-linge (type identique)",
+  "france": "FR : dailynestbarn.com récent (10/10, 111 pubs) → PREUVE forte, 1 gros concurrent",
+  "france_le": "2026-11-15"
  },
  {
   "domaine": "mallownutrition.com",
@@ -111513,7 +111538,9 @@
   },
   "note_meta": "✅ même marque que renhjalte.dk (validé) — version NO : 162 actives, 1re 06/10, 5/100 de plus d un mois ; la marque tourne aussi en .se → 3 pays",
   "ae": "https://fr.aliexpress.com/item/1005011831434798.html",
-  "valide_le": "2026-11-14"
+  "valide_le": "2026-11-14",
+  "france": "FR : dailynestbarn.com récent (10/10, 111 pubs) → PREUVE forte",
+  "france_le": "2026-11-15"
  },
  {
   "domaine": "trystedman.com",
