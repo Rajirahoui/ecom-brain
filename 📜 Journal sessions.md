@@ -68,6 +68,21 @@ updated: 2026-11-15
   - Slide 03 ratée trois fois (îlot trop bas) : contrôle chiffré ajouté au prompt.
 - **Codex** : limite d'images de 05h à 15h27, puis limite d'usage à 16h53 (reprise annoncée à 19h37).
 - **À vérifier avant publication** : hauteur d'assise du tabouret cannage et simili marron ; assise de 50 à 68 cm seulement pour la fonte rouge ; prix d'achat élevés (terracotta tissu 201 €, fonte rouge 178 € les 2).
+## [2026-11-15] — le-sac-chat : article « Emmener son chat en Corse », publié, pas indexé (début d'après-midi, robot)
+
+- **Tâche confiée** : article, seule tâche en retard, ouverte par le robot à 13h10 en arrière-plan. La session robot de 07h57 était figée depuis 312 min : le robot l'a fermée. Son dossier de travail était vide, rien n'était à reprendre.
+- **Mot-clé** : la file §6 est vide et Search Console renvoie toujours `/search-console/about` sur le Chrome du robot (9444).
+  - La réserve SEMrush du 27-10, recroisée avec les 162 articles, n'a plus de question à volume sans article : déménagement, garde, harnais, calmant, avion et train sont tenus ou déjà arbitrés.
+  - Un scan du corpus sur ~120 noms de compagnies, pays et lieux a sorti la Corse : `corse` et `corsica` à 0 occurrence.
+  - Ubersuggest FR : `air corsica animaux` 40/mois, `corsica ferries animaux` 30, `corsica linea animaux` 30, `emmener son chat en corse` 10. Écartés : `air austral animaux` 70 (seul de sa famille), Royal Air Maroc 30, Air Algérie 10, Tunisair 10.
+- **Faits** : relevés le 15-11 dans le Chrome du robot sur les pages officielles de Corsica Linea, La Méridionale, Corsica Ferries et Air Corsica (onglets cliqués). Air Corsica affiche 30 € pour Paris ; un guide tiers disait 60 €. L'article dit ce que les pages ne donnent pas (supplément chenil de Corsica Linea, taille des box) et que nous ne vendons pas de caisse rigide.
+- **Publication** : article id 624485663060, `/blogs/actualites/emmener-son-chat-en-corse-sac-de-transport`, 13h23. 6 H2 et 19 H3, tous avec « sac ». 3 liens, FAQ et JSON-LD. La description SEO faisait 157 c : raccourcie à 146 c avant publication.
+  - Hero neuf par `codex_image_cli.sh`, sans fenêtre, en une minute environ : cabine de ferry, sac bleu jean du bloc produit, chat couché derrière la maille. Vérifié à l'œil.
+  - QC final : les 5 conditions passent, `verif-blog.py` 18/18. Les pages produit publiques répondaient 429 (frein Shopify par IP) : les deux produits sont actifs dans l'API.
+- **Indexation** : non demandée, Search Console déconnectée. Une note ajoutée à la file de correction met l'article en tête des 9 indexations dues.
+- **Écart fiche/visuel** : le sac grand espace ventilé dit 40 x 25 x 25 cm dans son texte et 40 x 20 x 25 cm sur son visuel. Non corrigé (hors tâche).
+- **Prochaine étape (Raji)** : reconnecter chatsacofficiel@ dans le Chrome du robot (9444) ; recharger e-Referer (lien payant obligatoire aujourd'hui à 19h49, solde lu à 15 € le 13-11).
+
 ## [2026-11-15] — le-sac-chat : Pinterest « nettoyage », Instagram « l'opération commando » publié, correction bloquée (nuit, robot)
 
 - **Tâches confiées** : pinterest, instagram, correction, ouvertes par le robot à 02h12 en arrière-plan (`screen robot-claude`). La session de 21h11 le 14-11 (lien payant + instagram) était figée depuis 301 min : le robot l'a fermée. Elle n'a rien acheté et rien publié. Son appel Codex avait reçu « usage limit … try again at Nov 15th, 12:41 AM ».
