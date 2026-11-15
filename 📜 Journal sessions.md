@@ -68,6 +68,20 @@ updated: 2026-11-15
   - Slide 03 ratée trois fois (îlot trop bas) : contrôle chiffré ajouté au prompt.
 - **Codex** : limite d'images de 05h à 15h27, puis limite d'usage à 16h53 (reprise annoncée à 19h37).
 - **À vérifier avant publication** : hauteur d'assise du tabouret cannage et simili marron ; assise de 50 à 68 cm seulement pour la fonte rouge ; prix d'achat élevés (terracotta tissu 201 €, fonte rouge 178 € les 2).
+## [2026-11-15] — le-sac-chat : Pinterest « nettoyage », Instagram « l'opération commando » publié, correction bloquée (nuit, robot)
+
+- **Tâches confiées** : pinterest, instagram, correction, ouvertes par le robot à 02h12 en arrière-plan (`screen robot-claude`). La session de 21h11 le 14-11 (lien payant + instagram) était figée depuis 301 min : le robot l'a fermée. Elle n'a rien acheté et rien publié. Son appel Codex avait reçu « usage limit … try again at Nov 15th, 12:41 AM ».
+- **Pinterest** : `--plan` a tiré le thème `nettoyage`, le sac transit souple rose et un jeune chat roux et blanc.
+  - Scène générée dans ChatGPT (Chrome 9444 invisible) : salle de bain, le coussin amovible sorti à côté du sac, une serviette propre sur la baignoire, le chat assis à côté. Aucune fenêtre ni inscription.
+  - Publiée dans le tableau « sac de transport pour chat ». Vérifiée en tête de `_created` : `/pin/1146306911443889156/`. Pas de prix dans la description.
+- **Instagram « l'opération commando »** : le carrousel préparé le 14-11 (image 1 déjà faite) a été terminé et publié comme post du 15-11.
+  - Images 2 et 3 par `codex_image_cli.sh`, sans fenêtre, 70 s chacune. Gants et sac vérifiés au zoom : aucun lettrage. Dans l'image 3, la chatte est voilée par la maille.
+  - Accroche « Rendez-vous chez le véto. » posée à x 0,56, y 0,035 : la première pose, à y 0,06, touchait les cheveux. Bulle « Mrrp. » de la chatte (satisfaction).
+  - Métadonnées C2PA retirées de v2. Essai à blanc relu, puis publication : `/p/Dfvl5kvCHUK/`. La sortie contient « fenetre de confirmation fermee ». Grille vérifiée : accroche entière, 14 hashtags, aucune mention IA.
+  - `social-etat.json` et `onomatopees.json` sont à jour. Les images finales sont dans `Niches/le-sac-chat/sorties/2026-11-15-commando-*`.
+- **Correction** : Search Console renvoie toujours `/search-console/about` à 02h25 sur 9444. `scan-gsc` reste A_FAIRE. Témoin écrit (0 élément, BLOQUÉ). Une note de la file liste 8 indexations dues.
+- **Reste du jour, côté robot** : l'article après 7h ; le lien payant à 19h49, obligatoire (écart 27 j), mais le solde lu le 13-11 était de 15 €.
+- **Prochaine étape (Raji)** : reconnecter chatsacofficiel@ dans le Chrome du robot (9444) ; recharger e-Referer (novembre 0/5).
 
 ## [2026-11-14] — le-sac-chat : article « Air Caraïbes et animaux », Instagram reporté (quota Codex), correction bloquée (après-midi, robot)
 
