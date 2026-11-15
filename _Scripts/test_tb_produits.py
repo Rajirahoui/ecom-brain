@@ -55,3 +55,20 @@ def test_lot_de_4_et_unite_nomment_la_variante_et_multiplient_le_poids():
     e1 = tp.construire_entree(dict(FICHE, lot=1), None, None)
     assert e1["variants"][0]["optionValues"][0]["name"] == "À l'unité"
     assert tp.construire_entree(FICHE, None, None)["variants"][0]["optionValues"][0]["name"] == "Lot de 2"
+
+
+def test_une_fiche_une_seule_collection_celle_de_son_titre():
+    f = dict(FICHE, titre="Tabouret de bar vert en velours", tags=["tabouret-de-bar-vert", "tabouret-de-bar-velours", "chaise-de-bar-verte"])
+    assert tp.collections_de(f) == ["tabouret-de-bar-vert"]
+
+
+def test_titre_sans_le_mot_de_sa_collection_refuse():
+    import pytest
+    f = dict(FICHE, titre="Tabouret de bar scandinave blanc", tags=["tabouret-de-bar-bois"])
+    with pytest.raises(ValueError, match="tabouret-de-bar-bois"):
+        tp.collections_de(f)
+
+
+def test_une_chaise_va_aussi_dans_la_mere_chaise_de_bar():
+    f = dict(FICHE, titre="Chaise de bar verte en velours", tags=["chaise-de-bar-verte"])
+    assert tp.collections_de(f) == ["chaise-de-bar-verte", "chaise-de-bar"]

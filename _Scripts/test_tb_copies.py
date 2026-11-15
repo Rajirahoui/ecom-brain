@@ -15,7 +15,7 @@ def test_fusion_reprend_l_original_et_remplace_titre_description_tags():
     assert f["titre"] == f["seo_titre"] == "Chaise de bar noire en velours"
     assert f["handle"] == "chaise-de-bar-noire-en-velours"
     assert f["description_html"] == "<p>c</p>" and f["seo_description"] == "D2"
-    assert f["tags"] == ["chaise-de-bar-noire"] and f["copie_de"] == "tabouret-velours-noir"
+    assert f["tags"] == ["chaise-de-bar-noire", "chaise-de-bar"] and f["copie_de"] == "tabouret-velours-noir"
     assert f["prix_provisoire"] == 199.9 and f["caracteristiques"] == ["L|V"] and f["carrousel"] == "x-v1"
     assert ORIG["titre"] == "Tabouret de bar velours noir"  # l'original n'est pas modifié
 

@@ -78,3 +78,16 @@ def test_insecables_avant_ponctuation_haute():
 def test_insecables_ne_touche_pas_les_attributs():
     html = '<a href="/x">lien ?</a>'
     assert d.insecables(html) == '<a href="/x">lien ?</a>'
+
+
+def test_suivant_dans_l_ordre_de_la_collection_en_boucle():
+    ordres = {"col-a": ["p3", "p1", "p2"], "col-b": ["p9"]}
+    mere = {"p1": "col-a", "p2": "col-a", "p3": "col-a", "p9": "col-b"}
+    assert d.suivants_par_collection(ordres, mere) == {"p3": "p1", "p1": "p2", "p2": "p3", "p9": None}
+
+
+def test_seul_dans_sa_collection_un_seul_lien_et_phrase_retiree():
+    html = "<p>Voyez nos <a href=\"/collections/c\">x</a>. Pour comparer, jetez un œil au " + d.REPERE + ".</p>"
+    assert d.rendre(html, None, None) == '<p>Voyez nos <a href="/collections/c">x</a>.</p>'
+    ok1 = OK.replace(' et le <a href="/products/tabouret-de-bar-selle">tabouret de bar à selle</a>', "")
+    assert d.controler(ok1, **dict(CTX, suivant=None)) == []
