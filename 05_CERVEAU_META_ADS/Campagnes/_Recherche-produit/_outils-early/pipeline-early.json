@@ -28759,10 +28759,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": -17974
  },
  {
   "domaine": "brighthabit.shop",
@@ -31470,10 +31471,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": -17992
  },
  {
   "domaine": "macrostackers.com",
@@ -33263,10 +33265,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": -17963
  },
  {
   "domaine": "rekovafr.com",
@@ -98024,7 +98027,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 732,
+  "rang": -17966,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T18:52:58+01:00",
   "par": "session principale (TT sans agent)"
@@ -98050,7 +98053,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 733,
+  "rang": -17962,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T18:52:58+01:00",
   "par": "session principale (TT sans agent)"
@@ -99188,7 +99191,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 773,
+  "rang": -17976,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:05:23+01:00",
   "par": "session principale (TT sans agent)"
@@ -99215,7 +99218,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 774,
+  "rang": -17957,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:05:23+01:00",
   "par": "session principale (TT sans agent)"
@@ -101898,7 +101901,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 866,
+  "rang": -17997,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:12:51+01:00",
   "par": "session principale (TT sans agent)"
@@ -101926,7 +101929,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 867,
+  "rang": -17990,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:12:51+01:00",
   "par": "session principale (TT sans agent)"
@@ -101955,7 +101958,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 868,
+  "rang": -17987,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:12:51+01:00",
   "par": "session principale (TT sans agent)"
@@ -101983,7 +101986,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 869,
+  "rang": -17981,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:12:51+01:00",
   "par": "session principale (TT sans agent)"
@@ -102011,7 +102014,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 870,
+  "rang": -17977,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:12:51+01:00",
   "par": "session principale (TT sans agent)"
@@ -102042,7 +102045,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 871,
+  "rang": -17973,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:12:51+01:00",
   "par": "session principale (TT sans agent)"
@@ -102071,7 +102074,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 872,
+  "rang": -17972,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:12:51+01:00",
   "par": "session principale (TT sans agent)"
@@ -102098,7 +102101,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 873,
+  "rang": -17968,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:12:51+01:00",
   "par": "session principale (TT sans agent)"
@@ -102125,7 +102128,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 874,
+  "rang": -17961,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:12:51+01:00",
   "par": "session principale (TT sans agent)"
@@ -102151,7 +102154,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 875,
+  "rang": -17958,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:12:51+01:00",
   "par": "session principale (TT sans agent)"
@@ -102328,7 +102331,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 881,
+  "rang": -18000,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:25:42+01:00",
   "par": "session principale (TT sans agent)"
@@ -102357,7 +102360,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 882,
+  "rang": -17967,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:25:42+01:00",
   "par": "session principale (TT sans agent)"
@@ -102383,7 +102386,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 883,
+  "rang": -17960,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:25:42+01:00",
   "par": "session principale (TT sans agent)"
@@ -104312,7 +104315,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 949,
+  "rang": -17954,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:36:27+01:00",
   "par": "session principale (TT sans agent)"
@@ -106723,7 +106726,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1032,
+  "rang": -17986,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:55:28+01:00",
   "par": "session principale (TT sans agent)"
@@ -129629,7 +129632,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1688,
+  "rang": -17953,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:56:28+01:00",
   "par": "session principale (TT sans agent)"
@@ -132928,7 +132931,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1804,
+  "rang": -17998,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:19:22+01:00",
   "par": "session principale (TT sans agent)"
@@ -132955,7 +132958,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1805,
+  "rang": -17991,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:19:22+01:00",
   "par": "session principale (TT sans agent)"
@@ -132980,7 +132983,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1806,
+  "rang": -17984,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:19:22+01:00",
   "par": "session principale (TT sans agent)"
@@ -133007,7 +133010,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1807,
+  "rang": -17983,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:19:22+01:00",
   "par": "session principale (TT sans agent)"
@@ -133039,7 +133042,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1808,
+  "rang": -17982,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:19:22+01:00",
   "par": "session principale (TT sans agent)"
@@ -133069,7 +133072,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1809,
+  "rang": -17979,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:19:22+01:00",
   "par": "session principale (TT sans agent)"
@@ -133098,7 +133101,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1810,
+  "rang": -17971,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:19:22+01:00",
   "par": "session principale (TT sans agent)"
@@ -159433,6 +159436,276 @@
   "rang": -18054,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T09:43:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "gridmugs.com",
+  "produit": "Gridmug™",
+  "fiche": "https://gridmugs.com/products/gridmug%E2%84%A2",
+  "prix": 399,
+  "devise": "SEK",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 12,
+   "fiches": 1,
+   "creation": "2026-10-14",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    6,
+    8,
+    7,
+    8,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17999,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T09:48:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mabelandirisjewels.com",
+  "produit": "Shipping protection",
+  "fiche": "https://mabelandirisjewels.com/products/shipping-protection",
+  "prix": 4.95,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 22,
+   "fiches": 341,
+   "creation": "2026-08-19",
+   "w1": "2026-06-22",
+   "visites": 0,
+   "courbe": [
+    27,
+    45,
+    75,
+    91,
+    0,
+    0,
+    0,
+    0,
+    0,
+    29,
+    58,
+    91,
+    0,
+    0,
+    0,
+    0,
+    1,
+    15,
+    27,
+    32,
+    0
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17996,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T09:48:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "chewfocusfuel.com",
+  "produit": "Focus Fuel Energy Gum",
+  "fiche": "https://chewfocusfuel.com/products/focus-fuel-energy-gum",
+  "prix": 50,
+  "devise": "NZD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 14,
+   "fiches": 1,
+   "creation": "2026-10-14",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    7,
+    15,
+    11,
+    12,
+    16
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17993,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T09:48:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "healmx.com",
+  "produit": "Vestido Moldeador HEALMX™",
+  "fiche": "https://healmx.com/products/vestido-moldeador-healmx%E2%84%A2",
+  "prix": 899,
+  "devise": "MXN",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 13,
+   "fiches": 1,
+   "creation": "2026-10-21",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    2,
+    6
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17989,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T09:48:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "jp.gymnasticsforza.com",
+  "produit": "Forza Rings & Backflip System",
+  "fiche": "https://jp.gymnasticsforza.com/products/forza-rings-backflip-system",
+  "prix": 45800,
+  "devise": "JPY",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 25,
+   "fiches": 11,
+   "creation": "2026-10-09",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    4,
+    15,
+    21,
+    22,
+    26,
+    25
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17988,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T09:48:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "dobrovitahr.shop",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 13,
+   "fiches": 0,
+   "creation": "2026-10-05",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    2,
+    4,
+    5,
+    1,
+    4,
+    8
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17985,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T09:48:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nobleworn.com",
+  "produit": "Tennis Bracelet | Sapphire Blue Silver",
+  "fiche": "https://nobleworn.com/products/blue-tennis-bracelet-i-4mm",
+  "prix": 56,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 12,
+   "fiches": 240,
+   "creation": "2026-10-09",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    6,
+    7,
+    9,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17980,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T09:48:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "puralung.com",
+  "produit": "Puralung - sprej pro pohodlné dýchání",
+  "fiche": "https://puralung.com/products/spray-cz",
+  "prix": 47.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 13,
+   "fiches": 5,
+   "creation": "2026-09-13",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    5,
+    8,
+    75,
+    224,
+    327,
+    380,
+    83,
+    2,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17969,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T09:48:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "cafetalibre.cl",
+  "produit": "CafetaLibre - Etiopía (1 kg)",
+  "fiche": "https://cafetalibre.cl/products/cafetalibre-etiopia-1-kg",
+  "prix": 39990,
+  "devise": "CLP",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 11,
+   "fiches": 7,
+   "creation": "2026-09-14",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    4,
+    1,
+    2,
+    9,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17955,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T09:48:22+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
