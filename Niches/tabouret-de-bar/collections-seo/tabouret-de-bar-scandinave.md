@@ -7,7 +7,7 @@ bouton: "Tout savoir sur le tabouret de bar scandinave"
 
 ## Le tabouret de bar scandinave, né des longs hivers du Nord
 
-En Finlande, en Suède ou au Danemark, l'hiver prive les maisons de lumière pendant des mois. Le siège haut d'îlot nordique en porte la trace. Les intérieurs ont donc appris à la retenir : murs clairs, bois blond, meubles qui ne bouchent pas la vue. En 1933, **Alvar Aalto** dessine un tabouret en bouleau cintré, édité ensuite par Artek, qui en devient l'archétype. L'esprit **hygge** danois, celui du confort chaleureux entre amis, a fait le reste.
+Nordique avant tout, ce siège haut vient du design de Finlande et du Danemark. En Finlande, en Suède ou au Danemark, l'hiver prive les maisons de lumière pendant des mois. Le siège haut d'îlot nordique en porte la trace. Les intérieurs ont donc appris à la retenir : murs clairs, bois blond, meubles qui ne bouchent pas la vue. En 1933, **Alvar Aalto** dessine un tabouret en bouleau cintré, édité ensuite par Artek, qui en devient l'archétype. L'esprit **hygge** danois, celui du confort chaleureux entre amis, a fait le reste.
 
 ## Hêtre, frêne ou chêne clair : le bois du tabouret de bar scandinave
 

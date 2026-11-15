@@ -7,11 +7,11 @@ bouton: "Tout savoir sur le tabouret de bar en osier"
 
 ## Le tabouret de bar en osier, l'esprit campagne en hauteur
 
-L'osier, ce sont les jeunes rameaux du **saule**, coupés en hiver, trempés puis tressés par le vannier. Sur un tabouret haut d'îlot, ce tressage de saule allège la silhouette. La **vannerie** est l'un des plus vieux savoir-faire artisanaux : paniers, hottes, corbeilles. Sur un tabouret de bar, le tressage apporte sa teinte blonde, sa légèreté et un air de maison de vacances, sans renoncer à la hauteur d'un îlot moderne.
+Des brins de saule tressés, comme ceux des paniers de campagne, habillent ce siège haut. L'osier, ce sont les jeunes rameaux du **saule**, coupés en hiver, trempés puis tressés par le vannier. Sur un tabouret haut d'îlot, ce tressage de saule allège la silhouette. La **vannerie** est l'un des plus vieux savoir-faire artisanaux : paniers, hottes, corbeilles. Sur un tabouret de bar, le tressage apporte sa teinte blonde, sa légèreté et un air de maison de vacances, sans renoncer à la hauteur d'un îlot moderne.
 
 ## Osier, rotin ou résine : de quoi est fait un tabouret de bar en osier ?
 
-Le mot désigne souvent un aspect plus qu'une matière. Il évoque la vannerie de saule, celle des paniers de campagne. Nos tabourets jouent le tressage avec plusieurs matières, toutes nommées sur la fiche : une fibre naturelle tressée, le **cannage** de rotin, le **cordage tressé** effet rotin et la résine tressée.
+La vannerie de saule des paniers de campagne, sur un siège haut d'îlot. Le mot désigne souvent un aspect plus qu'une matière. Il évoque la vannerie de saule, celle des paniers de campagne. Nos tabourets jouent le tressage avec plusieurs matières, toutes nommées sur la fiche : une fibre naturelle tressée, le **cannage** de rotin, le **cordage tressé** effet rotin et la résine tressée.
 
 ### Le tabouret de bar en osier pour l'intérieur
 
@@ -35,11 +35,11 @@ Le tressage ne change rien à la règle des 25 à 30 cm sous le plan. Un taboure
 
 ## Faut-il un coussin sur un tabouret de bar en osier ?
 
-Pour un café, non. Sur un tabouret haut d'îlot façon vannerie de saule, la galette fait la différence. Pour un dîner, oui : le tressage marque les cuisses au bout d'une heure. Nos modèles effet rotin arrivent avec leur **coussin** noir ; ailleurs, une galette en **lin lavé**, attachée par deux liens, reste dans l'esprit naturel.
+Des brins de saule tressés, comme ceux des paniers de campagne, habillent ce siège haut. Pour un café, non. Sur un tabouret haut d'îlot façon vannerie de saule, la galette fait la différence. Pour un dîner, oui : le tressage marque les cuisses au bout d'une heure. Nos modèles effet rotin arrivent avec leur **coussin** noir ; ailleurs, une galette en **lin lavé**, attachée par deux liens, reste dans l'esprit naturel.
 
 ## Bohème ou bord de mer : où placer un tabouret de bar en osier ?
 
-Dans une cuisine **bohème**, il s'entoure de plantes, de tapis berbères et de céramiques. Un tabouret haut d'îlot façon vannerie de saule y trouve naturellement sa place. Dans une maison de **bord de mer**, il appelle le blanc, le bleu délavé et le bois flotté. Dans une cuisine plus urbaine, ses pieds noirs le relient au métal des luminaires.
+La vannerie de saule des paniers de campagne, sur un siège haut d'îlot. Dans une cuisine **bohème**, il s'entoure de plantes, de tapis berbères et de céramiques. Un tabouret haut d'îlot façon vannerie de saule y trouve naturellement sa place. Dans une maison de **bord de mer**, il appelle le blanc, le bleu délavé et le bois flotté. Dans une cuisine plus urbaine, ses pieds noirs le relient au métal des luminaires.
 
 Pour un tressage plus graphique, voyez nos [tabourets de bar transparents](/collections/tabouret-de-bar-transparent) ; pour la fibre de palmier, nos [tabourets de bar en rotin](/collections/tabouret-de-bar-rotin).
 
@@ -49,7 +49,7 @@ Pour un tressage plus graphique, voyez nos [tabourets de bar transparents](/coll
 
 ### Un tabouret de bar en osier craque-t-il quand on s'assoit ?
 
-Une fibre naturelle peut émettre un léger craquement, surtout par air sec. C'est le propre d'un tabouret haut tressé comme un panier de saule. Le **cordage synthétique** et la résine restent silencieux.
+Une fibre naturelle peut émettre un léger craquement, surtout par air sec. Des brins de saule tressés, comme ceux des paniers de campagne, habillent ce siège haut. C'est le propre d'un tabouret haut tressé comme un panier de saule. Le **cordage synthétique** et la résine restent silencieux.
 
 ### Comment raviver la couleur d'un tabouret de bar en osier terni ?
 

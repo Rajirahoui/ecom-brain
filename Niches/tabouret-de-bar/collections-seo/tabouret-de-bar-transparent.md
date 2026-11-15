@@ -39,7 +39,7 @@ Sur un pied rond chromé de 41 cm, son vérin monte jusqu'à 80 cm ; un **coussi
 
 ## Rayures et traces de doigts sur un tabouret de bar transparent
 
-Le transparent montre tout : poussière, **traces de doigts**, rayures. Sur un siège haut d'îlot à coque claire comme du verre, c'est le prix de la légèreté. Nettoyez-le avec un chiffon en microfibre et de l'eau savonneuse, jamais à sec, car la poussière raye en frottant. Bannissez l'alcool, l'acétone et les produits pour vitres à l'ammoniaque, qui voilent ou fendillent le plastique. Les **rayures** fines s'atténuent avec un polish pour plastique.
+Translucide comme du verre, ce siège haut se fait oublier. Le transparent montre tout : poussière, **traces de doigts**, rayures. Sur un siège haut d'îlot à coque claire comme du verre, c'est le prix de la légèreté. Nettoyez-le avec un chiffon en microfibre et de l'eau savonneuse, jamais à sec, car la poussière raye en frottant. Bannissez l'alcool, l'acétone et les produits pour vitres à l'ammoniaque, qui voilent ou fendillent le plastique. Les **rayures** fines s'atténuent avec un polish pour plastique.
 
 ## Un tabouret de bar transparent pour quelle cuisine ?
 

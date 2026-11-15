@@ -1,7 +1,7 @@
 ---
 seo_titre: "Tabouret de bar pliant gain de place | Le Tabouret de Bar"
 seo_description: "Gagnez de la place avec un tabouret de bar pliant : bambou, résine noire à haut dossier, effet rotin ou simili bleu, de 60 à 80 cm d'assise."
-intro: "Le **tabouret de bar pliant**, haut comme un siège de comptoir, sort quand on reçoit et disparaît derrière une porte le reste du temps. Bambou, résine noire, effet rotin ou simili bleu, de 60 à 80 cm : le **siège d'appoint** qui ne prend pas de place."
+intro: "Le **tabouret de bar pliant**, perché à 60 ou 80 cm comme un siège de comptoir, se replie à plat derrière une porte. Bambou, résine noire, effet rotin ou simili bleu : le **siège d'appoint** qui ne prend pas de place."
 bouton: "Tout savoir sur le tabouret de bar pliant"
 ---
 
@@ -39,7 +39,7 @@ Nos modèles noirs de 77 et 80 cm et notre effet rotin marron sont prévus pour 
 
 ## Où ranger un tabouret de bar pliant entre deux dîners ?
 
-**Derrière une porte**, dans un placard à balais, sous un lit ou contre un mur. Un tabouret haut de comptoir replié à plat se glisse partout. Notre simili bleu, vendu par quatre, ne fait plus que 3,5 cm d'épaisseur plié. Un **crochet mural** solide permet aussi d'en suspendre un ou deux, assise contre le mur.
+Pliable à plat, ce siège haut se range en un geste. **Derrière une porte**, dans un placard à balais, sous un lit ou contre un mur. Un tabouret haut de comptoir replié à plat se glisse partout. Notre simili bleu, vendu par quatre, ne fait plus que 3,5 cm d'épaisseur plié. Un **crochet mural** solide permet aussi d'en suspendre un ou deux, assise contre le mur.
 
 Pour régler la hauteur au lieu de plier, voyez nos [tabourets de bar réglables](/collections/tabouret-de-bar-reglable) ; pour dehors, nos [tabourets de bar d'extérieur](/collections/tabouret-de-bar-exterieur).
 

@@ -1,7 +1,7 @@
 ---
 seo_titre: "Tabouret de bar moderne et sobre | Le Tabouret de Bar"
 seo_description: "Choisissez un tabouret de bar moderne aux lignes sobres : velours, tissu, simili ou transparent, fixe ou réglable, facile à associer à tout îlot."
-intro: "Le **tabouret de bar moderne** joue la sobriété, perché devant l'îlot : lignes nettes, couleurs calmes, confort réel. Velours, tissu, simili ou transparent, fixe ou réglable, il se fond dans un **intérieur actuel**."
+intro: "Le **tabouret de bar moderne** est contemporain avant tout : lignes sobres, tons neutres, aucun ornement, perché devant l'îlot. Velours, tissu, simili ou transparent, fixe ou réglable, il se fond dans un **intérieur actuel**."
 bouton: "Tout savoir sur le tabouret de bar moderne"
 ---
 
@@ -15,7 +15,7 @@ On confond souvent les deux. Pour un siège haut d'îlot contemporain, la nuance
 
 ## Les matières du tabouret de bar moderne
 
-Le moderne aime les matières douces et les teintes mates. Sur un siège haut d'îlot contemporain, elles donnent une ligne calme.
+Le style contemporain tient en trois mots : lignes sobres, tons neutres, aucun ornement. Le moderne aime les matières douces et les teintes mates. Sur un siège haut d'îlot contemporain, elles donnent une ligne calme.
 
 ### Le tabouret de bar moderne rembourré
 
@@ -35,11 +35,11 @@ Coque blanche ou noire sur hêtre, coque transparente, plastique noir ajouré : 
 
 ## Un tabouret de bar moderne pour la cuisine ouverte
 
-Dans une **cuisine ouverte**, l'**îlot** se voit depuis le salon. Un siège haut contemporain, aux lignes sobres, y fait le lien. Le tabouret de bar moderne fait le lien entre les deux pièces : ses teintes neutres reprennent celles du canapé, ses lignes celles des meubles de cuisine. Un modèle réglable suit aussi bien un îlot de 90 cm qu'un bar de 110 cm.
+Contemporain avant tout, ce siège haut joue la sobriété. Dans une **cuisine ouverte**, l'**îlot** se voit depuis le salon. Un siège haut contemporain, aux lignes sobres, y fait le lien. Le tabouret de bar moderne fait le lien entre les deux pièces : ses teintes neutres reprennent celles du canapé, ses lignes celles des meubles de cuisine. Un modèle réglable suit aussi bien un îlot de 90 cm qu'un bar de 110 cm.
 
 ## Le confort d'un tabouret de bar moderne
 
-Sobre ne veut pas dire dur. C'est vrai pour un siège haut d'îlot contemporain, aux lignes sobres. Le **confort** d'un tabouret moderne tient à trois choses : une mousse dense, un dossier qui soutient le bas du dos, et un **repose-pieds** bien placé. Sur certains modèles réglables, comme notre simili marron vieilli, l'anneau repose-pieds suit l'assise quand elle monte ou descend : il reste toujours à la bonne distance des pieds.
+Un siège haut contemporain, sans ornement. Sobre ne veut pas dire dur. C'est vrai pour un siège haut d'îlot contemporain, aux lignes sobres. Le **confort** d'un tabouret moderne tient à trois choses : une mousse dense, un dossier qui soutient le bas du dos, et un **repose-pieds** bien placé. Sur certains modèles réglables, comme notre simili marron vieilli, l'anneau repose-pieds suit l'assise quand elle monte ou descend : il reste toujours à la bonne distance des pieds.
 
 Pour une pièce plus affirmée, voyez nos [tabourets de bar design](/collections/tabouret-de-bar-design) ; pour le bois clair, nos [tabourets de bar scandinaves](/collections/tabouret-de-bar-scandinave).
 
@@ -49,7 +49,7 @@ Pour une pièce plus affirmée, voyez nos [tabourets de bar design](/collections
 
 ### Un tabouret de bar moderne va-t-il dans une cuisine ancienne ?
 
-Oui, et le contraste peut être très réussi : des lignes nettes devant des **poutres** ou des tomettes. Un siège haut contemporain, aux lignes épurées, s'y intègre très bien. Choisissez une couleur qui rappelle le bois ou la pierre.
+Oui, et le contraste peut être très réussi : des lignes nettes devant des **poutres** ou des tomettes. Le style contemporain tient en trois mots : lignes sobres, tons neutres, aucun ornement. Un siège haut contemporain, aux lignes épurées, s'y intègre très bien. Choisissez une couleur qui rappelle le bois ou la pierre.
 
 ### Quelle couleur de tabouret de bar moderne s'associe le plus facilement ?
 

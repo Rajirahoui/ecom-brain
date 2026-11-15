@@ -1,7 +1,7 @@
 ---
 seo_titre: "Tabouret de bar professionnel, CHR | Le Tabouret de Bar"
 seo_description: "Équipez un bar ou un restaurant avec un tabouret de bar professionnel : métal empilable, haut dossier, simili ou velours à accoudoirs, charge annoncée."
-intro: "Le **tabouret de bar professionnel** vit en un mois, au comptoir d'un café, ce qu'un tabouret de maison vit en un an. Métal empilable, haut dossier, simili ou velours à accoudoirs : des modèles retenus pour leur **structure**."
+intro: "Le **tabouret de bar professionnel** est le siège haut des comptoirs de café et de restaurant : il vit en un mois ce qu'un modèle de maison vit en un an. Métal empilable, haut dossier, simili ou velours à accoudoirs : retenus pour leur **structure**."
 bouton: "Tout savoir sur le tabouret de bar professionnel"
 ---
 
@@ -11,7 +11,7 @@ Dans le secteur **CHR**, cafés, hôtels et restaurants, un tabouret ne se repos
 
 ## Normes et tabouret de bar professionnel : ce que disent nos fiches
 
-La norme européenne **EN 16139** fixe les essais de résistance et de durabilité des sièges à usage non domestique. Elle concerne aussi les sièges hauts de comptoir des cafés et des restaurants. Les établissements recevant du public peuvent aussi exiger un **classement au feu** pour les assises rembourrées. Nos fiches ne revendiquent ni l'un ni l'autre. Si votre établissement y est soumis, demandez ces documents avant tout achat et vérifiez auprès de votre commission de sécurité.
+Le siège haut des comptoirs de café et de restaurant, fait pour la CHR. La norme européenne **EN 16139** fixe les essais de résistance et de durabilité des sièges à usage non domestique. Elle concerne aussi les sièges hauts de comptoir des cafés et des restaurants. Les établissements recevant du public peuvent aussi exiger un **classement au feu** pour les assises rembourrées. Nos fiches ne revendiquent ni l'un ni l'autre. Si votre établissement y est soumis, demandez ces documents avant tout achat et vérifiez auprès de votre commission de sécurité.
 
 ## Nos modèles de tabouret de bar professionnel
 
@@ -35,7 +35,7 @@ Simili gris aux accoudoirs chromés, de 55 à 76 cm, ou velours gris foncé aux 
 
 ## Un tabouret de bar professionnel qui se nettoie entre deux services
 
-Le temps manque en salle : l'**entretien rapide** est un critère d'achat. Au comptoir d'un café, un siège haut se nettoie entre deux services. Le simili et le métal s'essuient d'un chiffon humide **entre deux services**. Le velours se brosse et s'aspire en fin de journée. Bannissez l'eau de Javel pure sur le simili : elle le dessèche et le fait craqueler.
+Pour le comptoir d'un café ou d'un restaurant, ce siège haut encaisse tout. Le temps manque en salle : l'**entretien rapide** est un critère d'achat. Au comptoir d'un café, un siège haut se nettoie entre deux services. Le simili et le métal s'essuient d'un chiffon humide **entre deux services**. Le velours se brosse et s'aspire en fin de journée. Bannissez l'eau de Javel pure sur le simili : elle le dessèche et le fait craqueler.
 
 ## Bar, restaurant ou hôtel : quel tabouret de bar professionnel ?
 
@@ -49,7 +49,7 @@ Pour la maison, voyez nos [tabourets de bar de cuisine](/collections/tabouret-de
 
 ### Vos tabourets de bar professionnels sont-ils certifiés EN 16139 ?
 
-Non : nos fiches ne revendiquent pas cette norme. C'est la question que tout restaurateur pose pour les sièges hauts de son comptoir. Si votre établissement l'exige, demandez le **rapport d'essai** à votre fournisseur avant d'équiper la salle.
+Non : nos fiches ne revendiquent pas cette norme. Le siège haut des comptoirs de café et de restaurant, fait pour la CHR. C'est la question que tout restaurateur pose pour les sièges hauts de son comptoir. Si votre établissement l'exige, demandez le **rapport d'essai** à votre fournisseur avant d'équiper la salle.
 
 ### Quelle charge maximale pour un tabouret de bar professionnel ?
 

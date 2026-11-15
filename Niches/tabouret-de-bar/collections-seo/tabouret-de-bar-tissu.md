@@ -1,7 +1,7 @@
 ---
 seo_titre: "Tabouret de bar en tissu doux et chaud | Le Tabouret de Bar"
 seo_description: "Craquez pour un tabouret de bar en tissu : bouclette crème, chenille, effet lin, bleu canard capitonné, fixe ou réglable, de 58 à 85 cm d'assise."
-intro: "Le **tabouret de bar en tissu**, habillé de textile, transforme un siège de comptoir en petit fauteuil. Bouclette crème, chenille, effet lin ou bleu canard capitonné : des assises **douces au toucher**, fixes ou réglables."
+intro: "Le **tabouret de bar en tissu** est un siège haut habillé de textile, qui transforme le comptoir en petit salon. Bouclette crème, chenille, effet lin ou bleu canard capitonné : des assises **douces au toucher**, fixes ou réglables."
 bouton: "Tout savoir sur le tabouret de bar en tissu"
 ---
 
@@ -11,7 +11,7 @@ Le tissu apporte ce qu'aucune autre matière ne donne : une **chaleur** immédia
 
 ## Bouclette, chenille ou effet lin : choisir le tissu d'un tabouret de bar
 
-Le toucher change tout, et l'entretien aussi.
+Habillé de textile, de l'assise au dossier, ce siège haut est le plus doux. Le toucher change tout, et l'entretien aussi.
 
 ### Le tabouret de bar en tissu bouclé
 
@@ -31,7 +31,7 @@ La **chenille**, veloutée et dense, habille nos modèles terracotta et noir. L'
 
 ## Un tabouret de bar en tissu pour chaque hauteur de plan
 
-À hauteur fixe, nos tabourets en tissu vont d'environ 60 cm, pour un plan de 85 à 90 cm, à 80 cm pour un **bar de 104 à 109 cm**. Bouclette, chenille ou effet lin : le textile habille l'assise et le dossier. Les modèles réglables, effet lin, bleu canard, beige à dossier coquille ou vert sapin à coussins, montent et descendent par **vérin à gaz** entre 58 et 85 cm. Pratique quand la même place sert un enfant le matin et un adulte le soir.
+Un siège haut habillé de textile. À hauteur fixe, nos tabourets en tissu vont d'environ 60 cm, pour un plan de 85 à 90 cm, à 80 cm pour un **bar de 104 à 109 cm**. Bouclette, chenille ou effet lin : le textile habille l'assise et le dossier. Les modèles réglables, effet lin, bleu canard, beige à dossier coquille ou vert sapin à coussins, montent et descendent par **vérin à gaz** entre 58 et 85 cm. Pratique quand la même place sert un enfant le matin et un adulte le soir.
 
 ## Comment garder propre un tabouret de bar en tissu avec des enfants ?
 

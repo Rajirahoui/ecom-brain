@@ -31,7 +31,7 @@ Nos assises carrées ou rondes portent un **décor bois vieilli** ou rustique, i
 
 ## Tabouret de bar industriel empilable : la bonne idée pour un petit espace
 
-Quand la cuisine est petite, les tabourets empilés prennent la **place d'un seul**. Un siège haut d'esprit atelier, en acier noir et soudures apparentes, s'y prête. Notre modèle en métal noir, vendu par quatre, se range en pile contre un mur ; sa **poignée découpée** dans l'assise sert à le porter d'une main. À 76 cm d'assise, il se met à un bar ou à une table haute de 100 à 105 cm.
+Esprit atelier et loft d'abord : acier noir, soudures apparentes, siège haut. Quand la cuisine est petite, les tabourets empilés prennent la **place d'un seul**. Un siège haut d'esprit atelier, en acier noir et soudures apparentes, s'y prête. Notre modèle en métal noir, vendu par quatre, se range en pile contre un mur ; sa **poignée découpée** dans l'assise sert à le porter d'une main. À 76 cm d'assise, il se met à un bar ou à une table haute de 100 à 105 cm.
 
 ## Un tabouret de bar industriel peut-il être confortable ?
 
@@ -39,7 +39,7 @@ Le métal a la réputation d'être dur et froid, et c'est vrai pour un repas lon
 
 ## À quelle hauteur prendre un tabouret de bar industriel ?
 
-Mesurez votre plan, puis retirez 25 à 30 cm. C'est la règle pour un siège haut d'esprit atelier, en acier noir. Un îlot de 90 à 100 cm appelle nos modèles à 66,5, 71 ou 72 cm ; un **bar de 105 cm** appelle les 75,5 et 76 cm. Le **repose-pieds** compte autant : en barre ou en cadre, il doit tomber sous les talons.
+Un siège haut d'atelier, né dans les lofts. Mesurez votre plan, puis retirez 25 à 30 cm. C'est la règle pour un siège haut d'esprit atelier, en acier noir. Un îlot de 90 à 100 cm appelle nos modèles à 66,5, 71 ou 72 cm ; un **bar de 105 cm** appelle les 75,5 et 76 cm. Le **repose-pieds** compte autant : en barre ou en cadre, il doit tomber sous les talons.
 
 Pour une matière plus douce, voyez nos [tabourets de bar en rotin](/collections/tabouret-de-bar-rotin) ; pour la même allure en plus chaud, nos [tabourets de bar bois et métal](/collections/tabouret-de-bar-bois-et-metal).
 
@@ -49,7 +49,7 @@ Pour une matière plus douce, voyez nos [tabourets de bar en rotin](/collections
 
 ### Un tabouret de bar industriel raye-t-il le carrelage ?
 
-Pas avec des patins. Un siège haut d'îlot en acier, esprit atelier, reste ainsi silencieux. Notre modèle noir et bois vieilli en porte sous chaque pied, contre les rayures et le bruit ; l'empilable a des **patins antidérapants**.
+Pas avec des patins. L'esprit atelier, version siège haut d'îlot. Un siège haut d'îlot en acier, esprit atelier, reste ainsi silencieux. Notre modèle noir et bois vieilli en porte sous chaque pied, contre les rayures et le bruit ; l'empilable a des **patins antidérapants**.
 
 ### Un tabouret de bar industriel rouille-t-il ?
 

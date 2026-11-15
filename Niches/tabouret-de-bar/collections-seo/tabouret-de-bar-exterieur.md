@@ -53,7 +53,7 @@ Pour équiper un bar ou un restaurant, voyez nos [tabourets de bar professionnel
 
 ### Un tabouret de bar d'extérieur peut-il rester dehors toute l'année ?
 
-La résine le supporte mieux que le bois ou l'acier, mais l'hiver use tout. C'est vrai pour un tabouret haut de terrasse, perché devant une table haute. Rentrer les tabourets ou les couvrir double leur **durée de vie**.
+La résine le supporte mieux que le bois ou l'acier, mais l'hiver use tout. Un siège haut de terrasse et de jardin, pas un fauteuil bas. C'est vrai pour un tabouret haut de terrasse, perché devant une table haute. Rentrer les tabourets ou les couvrir double leur **durée de vie**.
 
 ### Comment nettoyer un tabouret de bar d'extérieur en résine ?
 

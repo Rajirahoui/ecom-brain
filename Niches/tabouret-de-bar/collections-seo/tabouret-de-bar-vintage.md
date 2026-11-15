@@ -39,7 +39,7 @@ Un velours orange capitonné, des **clous** argentés et un anneau décoratif au
 
 ## Tabouret de bar vintage de brocante ou neuf à l'ancienne ?
 
-Un tabouret chiné a une histoire, mais aussi des risques : pieds qui boitent, mousse affaissée, rouille cachée sous la peinture. Vérifiez la **stabilité** avant tout. Un tabouret **neuf** à l'aspect vintage offre l'allure sans les surprises : une mousse fraîche, un vérin qui fonctionne, une charge annoncée.
+Rétro avant tout, ce siège haut semble sortir d'un vieux bistrot. Un tabouret chiné a une histoire, mais aussi des risques : pieds qui boitent, mousse affaissée, rouille cachée sous la peinture. Vérifiez la **stabilité** avant tout. Un tabouret **neuf** à l'aspect vintage offre l'allure sans les surprises : une mousse fraîche, un vérin qui fonctionne, une charge annoncée.
 
 ## Composer une cuisine avec un tabouret de bar vintage
 

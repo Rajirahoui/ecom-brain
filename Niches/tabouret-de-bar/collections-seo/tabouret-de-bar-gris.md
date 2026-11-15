@@ -1,7 +1,7 @@
 ---
 seo_titre: "Tabouret de bar gris, clair ou foncé | Le Tabouret de Bar"
 seo_description: "Choisissez un tabouret de bar gris facile à associer : effet lin gris clair, velours gris foncé ou ardoise, simili gris à accoudoirs, résine grise."
-intro: "Le **tabouret de bar gris**, couleur perle, ardoise ou anthracite, s'entend avec toutes les cuisines, du blanc au bois. Effet lin **gris clair**, velours gris foncé ou ardoise, simili gris à accoudoirs, résine grise pour la terrasse."
+intro: "Le **tabouret de bar gris** porte la couleur entre le blanc et le noir, celle du béton et de l'ardoise. Effet lin **gris clair**, velours gris foncé ou ardoise, simili gris à accoudoirs, résine grise pour la terrasse."
 bouton: "Tout savoir sur le tabouret de bar gris"
 ---
 
@@ -35,11 +35,11 @@ Dans une **cuisine blanche**, un gris clair crée un ensemble doux et lumineux ;
 
 ## Un tabouret de bar gris pour la terrasse
 
-Notre modèle d'extérieur est taillé dans une **résine HDPE** grise, **aspect bois**, inspirée du fauteuil Adirondack. C'est un tabouret haut de terrasse couleur ardoise, à poser devant une table haute. Son assise inclinée, ses accoudoirs larges et ses 18,5 kg le rendent stable au vent. Il annonce 150 kg, selon le fabricant, et se lave au jet d'eau.
+C'est la couleur entre le blanc et le noir, celle du béton et de l'ardoise. Notre modèle d'extérieur est taillé dans une **résine HDPE** grise, **aspect bois**, inspirée du fauteuil Adirondack. C'est un tabouret haut de terrasse couleur ardoise, à poser devant une table haute. Son assise inclinée, ses accoudoirs larges et ses 18,5 kg le rendent stable au vent. Il annonce 150 kg, selon le fabricant, et se lave au jet d'eau.
 
 ## Le tabouret de bar gris et le béton ciré
 
-Gris sur gris, le risque est la monotonie. Des tabourets hauts couleur ardoise ou anthracite risquent de se fondre dans le décor. Devant un îlot en **béton ciré**, jouez la différence de matière plutôt que de couleur : un **tissu chiné**, un velours, un simili matelassé. La texture crée des ombres, et l'œil distingue le tabouret du plan sans qu'une couleur vive soit nécessaire.
+Entre le blanc et le noir, la couleur du béton et de l'ardoise habille ce siège haut. Gris sur gris, le risque est la monotonie. Des tabourets hauts couleur ardoise ou anthracite risquent de se fondre dans le décor. Devant un îlot en **béton ciré**, jouez la différence de matière plutôt que de couleur : un **tissu chiné**, un velours, un simili matelassé. La texture crée des ombres, et l'œil distingue le tabouret du plan sans qu'une couleur vive soit nécessaire.
 
 Pour une couleur plus profonde, voyez nos [tabourets de bar bleus](/collections/tabouret-de-bar-bleu) ; pour le toucher, nos [tabourets de bar en tissu](/collections/tabouret-de-bar-tissu).
 

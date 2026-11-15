@@ -1,7 +1,7 @@
 ---
 seo_titre: "Tabouret de bar sans dossier compact | Le Tabouret de Bar"
 seo_description: "Libérez l'espace avec un tabouret de bar sans dossier : rond en acacia, industriel, assise selle réglable ou pliant, qui se glisse sous le plan."
-intro: "Le **tabouret de bar sans dossier**, rien derrière le dos, se glisse tout entier sous le plan et libère le passage. Acacia rond, industriel, **assise selle** réglable ou pliant : le siège des cafés vite pris et des petites cuisines."
+intro: "Le **tabouret de bar sans dossier** se réduit à son assise, rien derrière le dos, et se glisse tout entier sous le plan. Acacia rond, industriel, **assise selle** réglable ou pliant : le siège des cafés vite pris et des petites cuisines."
 bouton: "Tout savoir sur le tabouret de bar sans dossier"
 ---
 
@@ -11,7 +11,7 @@ Aucun dossier ne dépasse : le tabouret **se glisse sous le plan** et la cuisine
 
 ## Rond, carré ou selle : la forme d'un tabouret de bar sans dossier
 
-La forme de l'assise change le confort plus qu'on ne le croit. Sans rien derrière le dos, c'est elle seule qui fait le confort.
+Ce siège haut se réduit à son assise : rien derrière le dos pour s'appuyer. La forme de l'assise change le confort plus qu'on ne le croit. Sans rien derrière le dos, c'est elle seule qui fait le confort.
 
 ### Le tabouret de bar sans dossier à assise ronde
 
@@ -35,15 +35,15 @@ Creusée pour les cuisses, elle tient le bassin ; sur son **pied central**, elle
 
 ## Un tabouret de bar sans dossier est-il confortable ?
 
-Pour un petit-déjeuner, un apéro ou un coup de main en cuisine, oui. Un tabouret haut au dos libre garde le buste actif. Sans dossier, on garde une **posture** active, le dos droit, comme sur un ballon. Pour un repas qui dure, en revanche, le dos fatigue. Le confort tient alors au **repose-pieds** : bien placé, il soulage les jambes et redresse le bassin.
+Rien derrière le dos : ce siège haut se résume à une assise et des pieds. Pour un petit-déjeuner, un apéro ou un coup de main en cuisine, oui. Un tabouret haut au dos libre garde le buste actif. Sans dossier, on garde une **posture** active, le dos droit, comme sur un ballon. Pour un repas qui dure, en revanche, le dos fatigue. Le confort tient alors au **repose-pieds** : bien placé, il soulage les jambes et redresse le bassin.
 
 ## Le tabouret de bar sans dossier d'appoint
 
-Nos pliants sans dossier, en bambou à 61 cm, en résine noire ou effet rotin à 80 cm, servent de siège d'**appoint**. Ce sont des tabourets au dos libre, hauts comme un siège de comptoir. On les sort pour l'**apéritif** entre amis, on les replie ensuite. Les modèles à 80 cm accompagnent une table haute de 105 à 110 cm, dedans comme dehors.
+Une assise, des pieds, et rien pour s'adosser. Nos pliants sans dossier, en bambou à 61 cm, en résine noire ou effet rotin à 80 cm, servent de siège d'**appoint**. Ce sont des tabourets au dos libre, hauts comme un siège de comptoir. On les sort pour l'**apéritif** entre amis, on les replie ensuite. Les modèles à 80 cm accompagnent une table haute de 105 à 110 cm, dedans comme dehors.
 
 ## Combien de tabourets de bar sans dossier sous un comptoir ?
 
-Plus qu'avec dossier : sans flancs ni accoudoirs, on se serre. Un tabouret haut au dos libre se serre plus facilement autour du comptoir. Comptez **50 à 55 cm** par tabouret rond et 60 cm pour un repas confortable. Un **comptoir** de 150 cm reçoit ainsi trois tabourets, voire quatre pour un apéro debout.
+Ce siège haut se réduit à son assise : rien derrière le dos pour s'appuyer. Plus qu'avec dossier : sans flancs ni accoudoirs, on se serre. Un tabouret haut au dos libre se serre plus facilement autour du comptoir. Comptez **50 à 55 cm** par tabouret rond et 60 cm pour un repas confortable. Un **comptoir** de 150 cm reçoit ainsi trois tabourets, voire quatre pour un apéro debout.
 
 Pour un siège qui se range à plat, voyez nos [tabourets de bar pliants](/collections/tabouret-de-bar-pliant) ; pour les longs repas, nos [tabourets de bar avec dossier](/collections/tabouret-de-bar-avec-dossier).
 
@@ -53,7 +53,7 @@ Pour un siège qui se range à plat, voyez nos [tabourets de bar pliants](/colle
 
 ### Un tabouret de bar sans dossier convient-il à un jeune enfant ?
 
-Avec prudence : sans dossier, rien ne le retient s'il se penche en arrière. Un tabouret haut au dos libre demande de la vigilance avec un petit. Avant six ou sept ans, un **modèle à dossier** est plus sûr.
+Avec prudence : sans dossier, rien ne le retient s'il se penche en arrière. Rien derrière le dos : ce siège haut se résume à une assise et des pieds. Un tabouret haut au dos libre demande de la vigilance avec un petit. Avant six ou sept ans, un **modèle à dossier** est plus sûr.
 
 ### Un tabouret de bar sans dossier fait-il mal au dos ?
 

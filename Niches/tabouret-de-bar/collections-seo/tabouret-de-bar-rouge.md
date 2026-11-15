@@ -7,7 +7,7 @@ bouton: "Tout savoir sur le tabouret de bar rouge"
 
 ## Le tabouret de bar rouge, l'esprit diner des années 50
 
-Le tabouret rouge sur pied chromé est né dans les **diners américains** des **années 50** : comptoirs en inox, banquettes en skaï, juke-box au fond de la salle. Couleur cerise sur pied chromé, il en reste l'emblème. Il en garde l'énergie rétro et pop. Aujourd'hui, il s'invite dans des cuisines bien plus sobres, où il joue le rôle de la touche de couleur qui fait sourire. Le bordeaux, lui, raconte une autre histoire, plus feutrée.
+C'est la couleur de la tomate et du piment, la plus vive de toutes. Le tabouret rouge sur pied chromé est né dans les **diners américains** des **années 50** : comptoirs en inox, banquettes en skaï, juke-box au fond de la salle. Couleur cerise sur pied chromé, il en reste l'emblème. Il en garde l'énergie rétro et pop. Aujourd'hui, il s'invite dans des cuisines bien plus sobres, où il joue le rôle de la touche de couleur qui fait sourire. Le bordeaux, lui, raconte une autre histoire, plus feutrée.
 
 ## Rouge vif ou bordeaux : choisir la nuance d'un tabouret de bar rouge
 
@@ -35,11 +35,11 @@ Un velours capitonné en carrés, un pied rond noir, une assise réglable de 59,
 
 ## Avec quoi associer un tabouret de bar rouge ?
 
-Le rouge a besoin de calme autour de lui. Un tabouret haut d'îlot couleur cerise ou carmin a besoin de ce calme. Une **cuisine blanche** le met en scène sans concurrence ; le noir et l'inox renforcent l'esprit rétro, surtout avec un pied **chromé**. Le bordeaux préfère le bois foncé, le gris anthracite et le laiton, qui soulignent sa profondeur. Le vert sauge, sa couleur complémentaire, l'apaise en douceur.
+C'est la couleur de la tomate et du piment, la plus vive de toutes. Le rouge a besoin de calme autour de lui. Un tabouret haut d'îlot couleur cerise ou carmin a besoin de ce calme. Une **cuisine blanche** le met en scène sans concurrence ; le noir et l'inox renforcent l'esprit rétro, surtout avec un pied **chromé**. Le bordeaux préfère le bois foncé, le gris anthracite et le laiton, qui soulignent sa profondeur. Le vert sauge, sa couleur complémentaire, l'apaise en douceur.
 
 ## Un tabouret de bar rouge, est-ce trop ?
 
-C'est la crainte la plus fréquente avant d'oser. Un tabouret haut d'îlot couleur cerise suffit à colorer toute la pièce. La règle est simple : une seule **couleur vive** par pièce, et un ou deux rappels discrets. Un torchon, une cocotte en fonte ou un vase suffisent ; au-delà, l'œil ne sait plus où se poser. Si le rouge vif vous intimide, le bordeaux offre la couleur sans le **choc visuel**.
+C'est la couleur de la tomate et du piment, la plus vive de toutes. C'est la crainte la plus fréquente avant d'oser. Un tabouret haut d'îlot couleur cerise suffit à colorer toute la pièce. La règle est simple : une seule **couleur vive** par pièce, et un ou deux rappels discrets. Un torchon, une cocotte en fonte ou un vase suffisent ; au-delà, l'œil ne sait plus où se poser. Si le rouge vif vous intimide, le bordeaux offre la couleur sans le **choc visuel**.
 
 ## Le tabouret de bar rouge traverse-t-il les années ?
 

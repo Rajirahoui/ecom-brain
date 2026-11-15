@@ -7,7 +7,7 @@ bouton: "Tout savoir sur la chaise de bar noire"
 
 ## Pourquoi choisir une chaise de bar noire en métal ?
 
-Le métal noir est l'héritier des ateliers. En 1934, Xavier Pauchard dessine à Autun la chaise A de Tolix, en tôle d'acier ; elle passe des cafés aux cuisines du monde entier. Une chaise de bar noire en métal en garde l'**esprit loft** : une structure tubulaire ou des barreaux soudés, une finition en **acier thermolaqué** qui résiste aux chocs du quotidien. Notre modèle empilable de 76 cm, vendu par quatre, en est la version la plus directe. Couleur charbon, haute et à dossier, elle tient tête à un îlot de cuisine blanc. Couleur d'encre ou de charbon, elle a le dossier d'une chaise et la hauteur d'un tabouret de bar.
+C'est la plus sombre des couleurs, celle de l'encre et du charbon, sur une chaise haute. Le métal noir est l'héritier des ateliers. En 1934, Xavier Pauchard dessine à Autun la chaise A de Tolix, en tôle d'acier ; elle passe des cafés aux cuisines du monde entier. Une chaise de bar noire en métal en garde l'**esprit loft** : une structure tubulaire ou des barreaux soudés, une finition en **acier thermolaqué** qui résiste aux chocs du quotidien. Notre modèle empilable de 76 cm, vendu par quatre, en est la version la plus directe. Couleur charbon, haute et à dossier, elle tient tête à un îlot de cuisine blanc. Couleur d'encre ou de charbon, elle a le dossier d'une chaise et la hauteur d'un tabouret de bar.
 
 ## Les matières d'une chaise de bar noire
 

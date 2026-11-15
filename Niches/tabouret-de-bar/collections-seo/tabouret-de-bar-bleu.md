@@ -7,7 +7,7 @@ bouton: "Tout savoir sur le tabouret de bar bleu"
 
 ## Le tabouret de bar bleu, la profondeur dans la cuisine
 
-Le bleu recule à l'œil : il agrandit l'espace et apaise. Sur un tabouret haut d'îlot, couleur marine ou nuit, l'effet se voit de toute la pièce. Sur un tabouret de bar, il apporte une **profondeur** qu'aucune couleur chaude ne donne, celle de la mer ou d'un ciel du soir. Bleu nuit, marine ou pétrole, il installe une **élégance** tranquille ; bleu ciel ou turquoise, il rafraîchit une cuisine baignée de soleil. Un tabouret haut d'îlot couleur marine en est l'exemple le plus simple.
+C'est la couleur de la mer et du ciel, posée sur un siège haut d'îlot. Le bleu recule à l'œil : il agrandit l'espace et apaise. Sur un tabouret haut d'îlot, couleur marine ou nuit, l'effet se voit de toute la pièce. Sur un tabouret de bar, il apporte une **profondeur** qu'aucune couleur chaude ne donne, celle de la mer ou d'un ciel du soir. Bleu nuit, marine ou pétrole, il installe une **élégance** tranquille ; bleu ciel ou turquoise, il rafraîchit une cuisine baignée de soleil. Un tabouret haut d'îlot couleur marine en est l'exemple le plus simple.
 
 ## Bleu nuit, bleu roi ou bleu canard : les tabourets de bar bleus
 
