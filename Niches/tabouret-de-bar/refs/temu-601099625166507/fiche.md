@@ -24,7 +24,7 @@
 ## Textes de la description
 
 
-## Avis clients (4 lus sur 25, note 4.5 ; boutique 4.7 sur 39701 avis)
+## Avis clients — 25 récupérés sur 25, 5 photos : voir avis.md
 
 - 5★ ka***ne (le 19 oct. 2025, 【Brun】 / 2) : « Bonne surprise à la réception des. Plus, assemblage facile et rendu qualitatif, assise vraiment confortable. A voir sur la durée mais après 2 semaines d’utilisation nous sommes ravis 🤩 »
 - 5★ Brigitte Mathieu (le 25 nov. 2025, Gris fumé / 2) : « je suis super ravie de ces tabourets. super qualité, ça c'est l'agréable surprise quand je les ai facilement montés.
