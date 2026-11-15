@@ -1,7 +1,7 @@
 ---
 seo_titre: "Tabouret de bar noir et bois | Le Tabouret de Bar"
 seo_description: "Mariez deux classiques avec un tabouret de bar noir et bois : assise selle teinte noyer, industriel en décor bois, coque noire sur hêtre ou acacia."
-intro: "Le **tabouret de bar noir et bois** marie l'acier de la couleur la plus sombre, celle de l'encre, et une essence de noyer, de hêtre ou d'acacia. Assise selle teinte noyer, industriel en **décor bois vieilli**, coque sur hêtre, ou résine et acacia pour dehors."
+intro: "Le **tabouret de bar noir et bois** joue le contraste : un piètement noir comme l'encre, une assise en bois chaud, noyer, hêtre ou acacia. Assise selle teinte noyer, **coque noire sur hêtre**, ou résine noire et acacia pour dehors."
 bouton: "Tout savoir sur le tabouret de bar noir et bois"
 ---
 
@@ -35,7 +35,7 @@ D'un côté l'acier couleur charbon, de l'autre le chêne ou le noyer. Chaque bo
 
 ## Le tabouret de bar noir et bois pour la terrasse
 
-Acier couleur d'encre et essence de chêne ou de noyer : le duo le plus contrasté. Notre modèle d'extérieur associe une structure en acier habillée de résine tressée noire et des **lattes d'acacia** pour l'assise et le dossier. C'est un tabouret haut couleur charbon et essence d'acacia, pour la terrasse. Ses **patins réglables** compensent un dallage inégal. Avec une assise d'environ 75 cm, il accompagne une table haute de 100 à 105 cm. Une huile pour bois d'extérieur, chaque printemps, garde l'acacia doré. Acier couleur d'encre et lattes d'acacia : le même duo, version terrasse.
+Le noir et le bois passent aussi dehors : une résine tressée noire comme le charbon, des lattes d'acacia couleur miel. Notre modèle d'extérieur habille sa structure en acier de **résine tressée** noire et porte des **lattes d'acacia** pour l'assise et le dossier. Ses **patins réglables** compensent un dallage inégal. Avec une assise d'environ 75 cm, il accompagne une table haute de 100 à 105 cm. Une huile pour bois d'extérieur, chaque printemps, garde l'acacia doré.
 
 ## Un tabouret de bar noir et bois dans une cuisine noire
 
@@ -49,7 +49,7 @@ Pour une couleur franche, voyez nos [tabourets de bar rouges](/collections/tabou
 
 ### Un tabouret de bar noir et bois va-t-il dans une cuisine blanche ?
 
-C'est l'un des mariages les plus réussis : le noir dessine l'îlot, le bois réchauffe le blanc. L'acier y est toujours de la couleur la plus sombre, celle de l'encre. D'un côté l'acier couleur charbon, de l'autre le chêne ou le noyer. Un tabouret haut d'îlot couleur charbon et teinte noyer y ressort nettement. Reprenez la teinte du bois dans une **étagère** ou une planche à découper.
+C'est l'un des mariages les plus réussis : le noir dessine l'îlot, le bois réchauffe le blanc. Un piètement noir comme l'encre et une assise teinte noyer y ressortent comme un trait d'encre sur une page. Reprenez la teinte du bois dans une **étagère** ou une planche à découper.
 
 ### Le bois d'un tabouret de bar noir et bois industriel est-il massif ?
 
@@ -65,4 +65,4 @@ Un plan en bois proche de celui du tabouret, un béton ciré ou un **marbre noir
 
 ### Un tabouret de bar noir et bois convient-il à un loft ?
 
-C'est même son décor d'origine : briques, poutres métalliques et grandes verrières. Le duo noir et bois en reprend les matières.
+C'est même son décor d'origine : briques, poutres métalliques et grandes verrières. Il en reprend les deux teintes : le noir des poutres, le bois des vieux parquets.

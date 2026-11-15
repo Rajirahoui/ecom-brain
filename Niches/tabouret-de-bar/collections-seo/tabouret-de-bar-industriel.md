@@ -31,7 +31,7 @@ Nos assises carrées ou rondes portent un **décor bois vieilli** ou rustique, i
 
 ## Tabouret de bar industriel empilable : la bonne idée pour un petit espace
 
-Esprit atelier et loft d'abord : acier noir, soudures apparentes, siège haut. Quand la cuisine est petite, les tabourets empilés prennent la **place d'un seul**. Un siège haut d'esprit atelier, en acier noir et soudures apparentes, s'y prête. Notre modèle en métal noir, vendu par quatre, se range en pile contre un mur ; sa **poignée découpée** dans l'assise sert à le porter d'une main. À 76 cm d'assise, il se met à un bar ou à une table haute de 100 à 105 cm. Esprit atelier, acier noir, soudures visibles : il vient tout droit des lofts.
+Le style industriel vient de l'usine : acier noir, soudures apparentes, aucun ornement. Quand la cuisine est petite, ces tabourets empilés prennent la **place d'un seul**. Notre modèle en métal noir, vendu par quatre, se range en pile contre un mur ; sa **poignée découpée** dans l'assise sert à le porter d'une main, comme dans un atelier. À 76 cm d'assise, il se met à un bar ou à une table haute de 100 à 105 cm.
 
 ## Un tabouret de bar industriel peut-il être confortable ?
 

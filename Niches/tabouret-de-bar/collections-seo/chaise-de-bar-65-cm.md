@@ -1,7 +1,7 @@
 ---
 seo_titre: "Chaise de bar 65 cm pour plan de 90 cm | Le Tabouret de Bar"
 seo_description: "Trouvez votre chaise de bar de 65 cm pour un plan de travail de 90 à 95 cm : bois et simili, chenille, transparent ou simili cognac, avec dossier."
-intro: "La **chaise de bar de 65 cm** a une assise à 90 moins 25 cm : pile la hauteur pour le **plan de travail à 90 cm** de la plupart des cuisines. Une chaise de repas à dossier, et non un tabouret, haute comme un siège de comptoir."
+intro: "La **chaise de bar de 65 cm** a son assise à 90 moins 25 cm, soit 65 cm : la hauteur du **plan de travail à 90 cm** de la plupart des cuisines. Une chaise de repas à dossier, et non un tabouret, haute comme un siège de comptoir."
 bouton: "Tout savoir sur la chaise de bar de 65 cm"
 ---
 
@@ -11,7 +11,7 @@ Une cuisine standard place son plan de travail à 90 cm du sol, parfois 95 avec 
 
 ## Rembourrée ou légère : quelle chaise de bar de 65 cm ?
 
-Plan de 90 cm moins 25 cm : la hauteur d'assise de ces chaises tombe exactement là. À cette hauteur, tous nos modèles ont un dossier : la chaise de 65 cm sert surtout aux repas. Ce sont des chaises, pas des tabourets : à 64,5 ou 66,5 cm d'assise, chacune garde son dossier. Ils se distinguent par leur matière, du plus douillet au plus léger. Faites le calcul : 90 cm de plan moins 25 cm d'espace pour les genoux, et vous tombez pile sur leur hauteur d'assise. Faites le calcul : 90 cm de plan moins 25 cm d'espace, et vous avez leur hauteur d'assise.
+Plan de 90 cm moins 25 cm pour les genoux : l'assise de ces chaises tombe pile à 65 cm. À cette hauteur, tous nos modèles ont un dossier : la chaise de 65 cm sert surtout aux repas. Ce sont des chaises, pas des tabourets : à 64,5 ou 66,5 cm d'assise, chacune garde son dossier. Elles se distinguent par leur matière, de la plus douillette à la plus légère.
 
 ### Chaise de bar de 65 cm rembourrée
 
@@ -35,7 +35,7 @@ Dix centimètres, et un plan différent. Dans les deux cas, on parle d'un siège
 
 ## Comment mesurer une chaise de bar de 65 cm ?
 
-Retirez 25 cm à un plan de 90 cm, et vous obtenez la hauteur d'assise de ces chaises. Mesurez avant d'acheter, du sol au point le plus haut de l'assise, coussin compris. Méfiez-vous des fiches vagues, qui donnent la hauteur totale à la place de l'assise : dix centimètres d'erreur suffisent à rendre une chaise inutilisable. Une chaise de bar trompe plus qu'un tabouret : sur nos modèles mi-hauteur, son dossier ajoute 20 à 37 cm à la hauteur totale. Vérifiez aussi que vos pieds touchent le repose-pieds une fois assis. Nos fiches donnent l'**assise réelle**, de 64,5 à 66,5 cm, et la **hauteur totale**, dossier compris. Retirez 25 cm à un plan de 90 cm : le résultat donne la hauteur d'assise exacte de ces modèles. Un plan de 90 cm, moins 25 cm pour les genoux : c'est exactement la hauteur de ces assises.
+Sur une chaise de bar de 65 cm, c'est l'assise qui compte : 90 cm de plan moins 25 cm pour les genoux, soit 65 cm pile. Mesurez avant d'acheter, du sol au point le plus haut de l'assise, coussin compris. Méfiez-vous des fiches vagues, qui donnent la hauteur totale à la place de l'assise : dix centimètres d'erreur suffisent à rendre une chaise inutilisable. Une chaise de bar trompe plus qu'un tabouret : sur nos modèles de 65 cm, son dossier ajoute 20 à 37 cm à la hauteur totale. Vérifiez aussi que vos pieds touchent le repose-pieds une fois assis. Nos fiches donnent l'**assise réelle**, de 64,5 à 66,5 cm, et la **hauteur totale**, dossier compris.
 
 Pour une matière plus noble, voyez nos [chaises de bar en cuir](/collections/chaise-de-bar-cuir) ; pour un plan de hauteur variable, nos [chaises de bar réglables](/collections/chaise-de-bar-reglable). Pour comparer tous les modèles, retrouvez [toutes nos chaises de bar](/collections/chaise-de-bar).
 
