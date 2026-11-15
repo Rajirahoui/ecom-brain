@@ -87570,9 +87570,10 @@
   },
   "priorite": "coachs",
   "rang": -28478,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T16:45:14+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "note": "doublon : sous-domaine de unfogged (déjà validée le 13/11)"
  },
  {
   "domaine": "nigeria.greenbay.market",
@@ -87600,9 +87601,10 @@
   },
   "priorite": "coachs",
   "rang": -28457,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T16:45:14+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "note": "revendeur électronique de marques (Samsung)"
  },
  {
   "domaine": "importacionchina-2.myshopify.com",
@@ -120236,9 +120238,22 @@
   },
   "priorite": "coachs",
   "rang": -28461,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T21:42:12+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 42,
+   "lues": 39,
+   "plus_ancienne": "2026-11-12",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T07:33+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=mykinstone.com"
+  },
+  "revoir_le": "2026-12-12",
+  "note_meta": "trop jeune"
  },
  {
   "domaine": "getpersonaltune.com",
@@ -142386,9 +142401,22 @@
   },
   "priorite": "coachs",
   "rang": -28463,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-15T03:00:50+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 70,
+   "lues": 69,
+   "plus_ancienne": "2026-10-27",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T07:33+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=confortshop.shop"
+  },
+  "revoir_le": "2026-11-30",
+  "note_meta": "trop jeune ; chaussure orthopédique (FR)"
  },
  {
   "domaine": "mymarrow.com",
@@ -142418,9 +142446,22 @@
   },
   "priorite": "coachs",
   "rang": -28462,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-15T03:00:50+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 70,
+   "lues": 70,
+   "plus_ancienne": "2026-11-11",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T07:33+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=mymarrow.com"
+  },
+  "revoir_le": "2026-12-11",
+  "note_meta": "trop jeune"
  },
  {
   "domaine": "regialatam.store",
@@ -142447,9 +142488,22 @@
   },
   "priorite": "coachs",
   "rang": -28460,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-15T03:00:50+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "lues": 0,
+   "plus_ancienne": null,
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T07:33+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=regialatam.store"
+  },
+  "revoir_le": "2026-12-01",
+  "note_meta": "0 pub"
  },
  {
   "domaine": "zeaoao.com",
@@ -142476,9 +142530,22 @@
   },
   "priorite": "coachs",
   "rang": -28459,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-15T03:00:50+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 59,
+   "lues": 47,
+   "plus_ancienne": "2026-10-09",
+   "plus_1_mois": 44,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T07:33+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=zeaoao.com"
+  },
+  "revoir_le": "2026-11-25",
+  "note_meta": "59 actives (1 sous le seuil de 60), 1re 09/10, 44 > 1 mois — à repasser vite ; support miroir crâne de cerf"
  },
  {
   "domaine": "atelier-bove.com",
@@ -142504,9 +142571,22 @@
   },
   "priorite": "coachs",
   "rang": -28458,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-15T03:00:50+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 2,
+   "lues": 0,
+   "plus_ancienne": null,
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T07:33+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=atelier-bove.com"
+  },
+  "revoir_le": "2026-12-01",
+  "note_meta": "2 pubs"
  },
  {
   "domaine": "noralert.com",
