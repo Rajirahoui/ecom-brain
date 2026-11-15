@@ -13,6 +13,7 @@ import numpy as np
 from PIL import Image
 
 import b002
+import interp
 
 CLIPS = b002.CLIPS
 INTRO = (" This is one continuous shot. The extra reference images are exact checkpoints of this same shot at their timestamps: "
@@ -68,7 +69,7 @@ def images_plan(pid):
     out = []
     for i in range(n):   # étirement linéaire du rendu sur les images d'origine, fondu entre les deux images voisines
         x = i * (len(imgs) - 1) / (n - 1); j = int(x); f = x - j
-        im = imgs[j] if f == 0 or j + 1 >= len(imgs) else imgs[j] * (1 - f) + imgs[j + 1] * f
+        im = imgs[j] if f == 0 or j + 1 >= len(imgs) else interp.intermediaire(imgs[j], imgs[j + 1], f)   # 15/11 : flux optique, plus de fondu 50/50
         out.append(Image.fromarray(np.clip(im, 0, 255).astype(np.uint8)))
     out[0] = Image.open(b002.CLES / f'cle-{k0:04d}.png').convert('RGB')
     out[-1] = Image.open(b002.CLES / f'cle-{k1:04d}.png').convert('RGB')

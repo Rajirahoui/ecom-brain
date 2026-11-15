@@ -614,7 +614,10 @@ def _images_clip(p, n, mode):
         x = k * L / (n + 1)
         if mode == 'proche': out.append(imgs[round(x)])
         else:
-            a = int(x); f = x - a; b = min(a + 1, L); out.append(imgs[a] * (1 - f) + imgs[b] * f)
+            a = int(x); f = x - a; b = min(a + 1, L)
+            if mode == 'flux':   # 15/11 : image intermédiaire par flux optique (plus de double image au mouvement rapide)
+                import interp; out.append(interp.intermediaire(imgs[a], imgs[b], f))
+            else: out.append(imgs[a] * (1 - f) + imgs[b] * f)
     return [Image.fromarray(np.clip(o, 0, 255).astype(np.uint8)) for o in out]
 
 
@@ -695,7 +698,7 @@ if __name__ == '__main__':
     args = [a for a in sys.argv[1:]]
     def opt(nom):
         if nom in args: j = args.index(nom); v = args[j + 1]; del args[j:j + 2]; return v
-    motif = opt('--motif'); mode = opt('--mode') or 'fondu'
+    motif = opt('--motif'); mode = opt('--mode') or 'flux'
     drapeaux = {a for a in args if a.startswith('--')}; args = [a for a in args if not a.startswith('--')]
     cmd, choix = (args[0] if args else ''), set(args[1:])
     dry, refaire, force = '--dry-run' in drapeaux, '--refaire' in drapeaux, '--force' in drapeaux

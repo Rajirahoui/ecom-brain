@@ -116644,9 +116644,22 @@
   },
   "priorite": "coachs",
   "rang": -30092,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T21:06:16+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 121,
+   "lues": 110,
+   "plus_ancienne": "2026-10-19",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T02:32+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=wygodnysklep.com"
+  },
+  "revoir_le": "2026-11-29",
+  "note_meta": "trop jeune : 1re pub 19/10 ; NeuroLoop anti-tabac (santé)"
  },
  {
   "domaine": "leisurelofty.com",
@@ -120506,9 +120519,21 @@
   },
   "priorite": "coachs",
   "rang": -30099,
-  "statut": "a-valider",
+  "statut": "rejete",
   "ajoute_le": "2026-11-14T21:57:52+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 90,
+   "lues": 81,
+   "plus_ancienne": "2026-05-25",
+   "plus_1_mois": 4,
+   "plus_3_mois": 3,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T02:32+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=vital-nest.online"
+  },
+  "note_meta": "pas Early : pubs depuis le 25/05 (3 de plus de 3 mois) ; complément alimentaire"
  },
  {
   "domaine": "vitalifecuador.com",
@@ -123555,9 +123580,22 @@
   },
   "priorite": "coachs",
   "rang": -30097,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-14T22:15:09+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 97,
+   "lues": 63,
+   "plus_ancienne": "2026-11-03",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T02:32+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=griotteco.com"
+  },
+  "revoir_le": "2026-12-03",
+  "note_meta": "trop jeune : 1re pub lue 03/11"
  },
  {
   "domaine": "withcalino.com",
@@ -137233,9 +137271,21 @@
   },
   "priorite": "coachs",
   "rang": -30100,
-  "statut": "a-valider",
+  "statut": "en-validation",
   "ajoute_le": "2026-11-15T01:52:39+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 0,
+   "lues": 0,
+   "plus_ancienne": null,
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T02:32+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=nolvet.com"
+  },
+  "note_meta": "0 pub sur le domaine — chercher la marque « NOLVET »"
  },
  {
   "domaine": "leadmarket.store",
@@ -137264,9 +137314,22 @@
   },
   "priorite": "coachs",
   "rang": -30098,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-15T01:52:39+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 3,
+   "lues": 0,
+   "plus_ancienne": null,
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T02:32+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=leadmarket.store"
+  },
+  "revoir_le": "2026-11-29",
+  "note_meta": "3 pubs seulement sur le domaine — chercher la page ; venin d’abeille verrues (santé)"
  },
  {
   "domaine": "madecool.co",
@@ -137290,9 +137353,22 @@
   },
   "priorite": "coachs",
   "rang": -30096,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-15T01:52:39+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 84,
+   "lues": 74,
+   "plus_ancienne": "2026-10-20",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T02:32+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=madecool.co"
+  },
+  "revoir_le": "2026-11-29",
+  "note_meta": "trop jeune : 1re pub 20/10, 0 > 1 mois"
  },
  {
   "domaine": "hushflex.com",
@@ -137316,9 +137392,22 @@
   },
   "priorite": "coachs",
   "rang": -30095,
-  "statut": "a-valider",
+  "statut": "a-surveiller",
   "ajoute_le": "2026-11-15T01:52:39+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 84,
+   "lues": 80,
+   "plus_ancienne": "2026-10-23",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T02:32+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=hushflex.com"
+  },
+  "revoir_le": "2026-11-29",
+  "note_meta": "trop jeune : 1re pub 23/10"
  },
  {
   "domaine": "simplenu.co",
@@ -137347,9 +137436,21 @@
   },
   "priorite": "coachs",
   "rang": -30094,
-  "statut": "a-valider",
+  "statut": "en-validation",
   "ajoute_le": "2026-11-15T01:52:39+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 168,
+   "lues": 61,
+   "plus_ancienne": "2026-11-04",
+   "plus_1_mois": 0,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T02:32+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=simplenu.co"
+  },
+  "note_meta": "61/168 lues — contrôle J30 ; complément (graines de courge + palmier nain) = santé"
  },
  {
   "domaine": "swiatmuslinu.pl",
@@ -137378,9 +137479,21 @@
   },
   "priorite": "coachs",
   "rang": -30093,
-  "statut": "a-valider",
+  "statut": "en-validation",
   "ajoute_le": "2026-11-15T01:52:39+01:00",
-  "par": "session principale (TT sans agent)"
+  "par": "session principale (TT sans agent)",
+  "meta": {
+   "actives": 82,
+   "lues": 80,
+   "plus_ancienne": "2026-09-26",
+   "plus_1_mois": 32,
+   "plus_3_mois": 0,
+   "liens": "",
+   "methode": "mot-clé domaine, session principale, profil Meta neuf (14/11)",
+   "lu_le": "2026-11-15T02:32+01:00",
+   "pubs_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=swiatmuslinu.pl"
+  },
+  "note_meta": "Early probable : 82 actives, 1re 26/09, 32 > 1 mois — restent inactives + J90 ; couverture mousseline"
  },
  {
   "domaine": "jybscarneseca.com",
