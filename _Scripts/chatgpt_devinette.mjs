@@ -8,7 +8,7 @@ import { join } from 'path';
 const PORT = Number(process.env.DEVINETTE_PORT || 9280);
 const pause = ms => new Promise(r => setTimeout(r, ms));
 const SAISIE = 'textarea[name="prompt"], #prompt-textarea, [contenteditable="true"]';
-const REPONSES = '[data-message-role="assistant"], [data-message-author-role="assistant"]';
+const REPONSES = '[data-message-role="assistant"], [data-message-author-role="assistant"], [data-markdown-text-style="assistant-message"]';
 
 async function connecter(neuf = false) {
   const liste = async () => (await (await fetch(`http://127.0.0.1:${PORT}/json/list`)).json()).filter(t => t.type === 'page' && t.url.includes('chatgpt.com'));
@@ -26,13 +26,37 @@ async function connecter(neuf = false) {
   return { cmd, ev, fermer: () => ws.close() };
 }
 
+// Compte connecté : DEVINETTE_TEMPORAIRE=1 → « Chat éphémère » + « Non personnalisé » (ni mémoire, ni instructions, ni historique),
+// vérifié avant CHAQUE envoi ; sans cette garantie, rien n'est envoyé.
+const TEMPORAIRE = process.env.DEVINETTE_TEMPORAIRE === '1';
+const NON_PERSO = 'Ce chat ignorera la mémoire';
+
+async function clicSouris(c, expr) {
+  const pos = await c.ev(`(() => { const e = ${expr}; if (!e) return null; const r = e.getBoundingClientRect(); return [r.x + r.width / 2, r.y + r.height / 2]; })()`);
+  if (!pos) return false;
+  for (const type of ['mouseMoved', 'mousePressed', 'mouseReleased'])
+    await c.cmd('Input.dispatchMouseEvent', { type, x: pos[0], y: pos[1], button: 'left', clickCount: 1 });
+  await pause(700);
+  return true;
+}
+
+async function garantirNonPersonnalise(c) {
+  await c.ev(`(() => { const b = [...document.querySelectorAll('button')].find(x => x.textContent.trim() === 'Continuer'); if (b) b.click(); })()`);
+  await pause(400);
+  if (await c.ev(`document.body.innerText.includes('${NON_PERSO}')`)) return;
+  await clicSouris(c, `[...document.querySelectorAll('button')].find(x => /^Personnalisé/.test(x.textContent.trim()))`);
+  await clicSouris(c, `[...document.querySelectorAll('[role=menuitemradio],[role=menuitem],[role=option],div')].filter(x => x.innerText && x.innerText.trim().startsWith('Non personnalisé')).sort((a, b) => a.innerText.length - b.innerText.length)[0]`);
+  if (!(await c.ev(`document.body.innerText.includes('${NON_PERSO}')`))) throw new Error('mode « Non personnalisé » non garanti : rien envoyé');
+}
+
 async function deviner(c, texte) {
-  await c.cmd('Page.navigate', { url: 'https://chatgpt.com/' });            // nouvelle conversation vide
+  await c.cmd('Page.navigate', { url: TEMPORAIRE ? 'https://chatgpt.com/?temporary-chat=true' : 'https://chatgpt.com/' });   // conversation neuve
   let pret = false;
   for (let i = 0; i < 40 && !pret; i++) { await pause(500); pret = await c.ev(`!!document.querySelector('${SAISIE}')`).catch(() => false); }
   if (!pret) throw new Error('champ de saisie absent');
   await pause(800);
   await c.ev(`(() => { const b = [...document.querySelectorAll('button')].find(x => /Refuser les cookies/.test(x.textContent)); if (b) b.click(); })()`);
+  if (TEMPORAIRE) await garantirNonPersonnalise(c);
   await c.ev(`(() => { const el = document.querySelector('${SAISIE}'); el.focus(); if ('value' in el) el.value = ''; })()`);
   await c.cmd('Input.insertText', { text: texte });
   const colle = await c.ev(`(() => { const el = document.querySelector('${SAISIE}'); return (el.value ?? el.innerText ?? '').length; })()`);
