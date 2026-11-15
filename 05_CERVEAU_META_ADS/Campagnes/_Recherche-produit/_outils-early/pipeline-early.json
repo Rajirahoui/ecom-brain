@@ -187265,5 +187265,31 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T13:03:50+01:00",
   "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "geek-zone.online",
+  "produit": "GTA VI Bundle - Game + DualSense",
+  "fiche": "https://geek-zone.online/products/gta-vi-bundle-game-dualsense",
+  "prix": 49.99,
+  "devise": "CAD",
+  "niche": "Electronics & Tech",
+  "passe": "C30 Électronique (fin)",
+  "tt": {
+   "ads": 10,
+   "fiches": 5,
+   "creation": "2026-08-20",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    10,
+    8
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14297,
+  "statut": "rejete",
+  "ajoute_le": "2026-11-15T13:08:19+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "GTA VI / PlayStation (marques de tiers)"
  }
 ]
