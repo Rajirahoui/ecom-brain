@@ -1,0 +1,66 @@
+{
+ "url": "https://www.temu.com/fr/tabouret--en-velours--g-603566550946187.html",
+ "goodsId": 603566550946187,
+ "name": "Tabouret Cannes en velours rose, Nature",
+ "price": "133,07€",
+ "sold": 0,
+ "gallery": [
+  "https://img-eu.kwcdn.com/local-goods-img/677272bb/ea6b3ed1-c586-45be-abf4-5af34cf1ff01.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/506f6a79/86804561-8d24-4b69-9e7e-84629afe79df.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/e7a7d228/122f2162-d0d7-409b-97d8-17685e9bdcfb.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "V6M7X3K189"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "Italy"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "text": "Tabouret Velours Cannes - Tabouret de Bar Haut Cannes inspiré du modèle rose, avec un siège rembourré confortable recouvert de velours 100% polyester : robuste et facile à nettoyer. La chaise à dossier haut est également dotée d'un cadre solide en bois de chêne. La base comprend un repose-pieds et des caractéristiques antidérapantes. Le design nordique du tabouret Cannes complète de nombreux styles d'intérieur. Composition du matériau : 100% Polyester Dimensions approximatives : Hauteur totale : 112 cm Largeur totale : 48 cm Profondeur totale : 56 cm Hauteur du siège : 76 cm Dimensions du siège (LxL) : 48 x 42 cm Hauteur du dossier : 45 cm Hauteur du repose-pieds : 30 cm Capacité de charge maximale : 115 kg Siège : Doublure : velours Dossier haut pour plus de confort Siège confortablement rembourré Base : Cadre robuste 4 pieds Matériau : bois (chêne) Repose-pieds pratique Caractéristique : Confort maximal Design scandinave Structure solide et doublure durable Manuel d'entretien : Pour nettoyer les surfaces, nous recommandons d'utiliser un chiffon en coton doux imbibé d'eau tiède. Pour la saleté légère, un chiffon en coton humide suffit. Il est conseillé de ne pas utiliser de détergents ménagers"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/506f6a79/86804561-8d24-4b69-9e7e-84629afe79df.jpeg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/677272bb/ea6b3ed1-c586-45be-abf4-5af34cf1ff01.jpeg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/e7a7d228/122f2162-d0d7-409b-97d8-17685e9bdcfb.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:rose",
+   "price": "133,07€",
+   "stock": 6
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 1139,
+  "boutique_score": 4.5
+ },
+ "reviews": []
+}

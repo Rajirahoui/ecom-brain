@@ -100,7 +100,7 @@ def erreurs_copie(slug: str) -> list[str]:
     en_ligne = {h for h, p in ds.produits_existants().items() if p["status"] == "ACTIVE"}
     suivant = m["suivant"].get(f["handle"])
     return ds.controler(ds.description_rendue(f), f["tags"][0], suivant, en_ligne, {h for _, h in tc._menu()},
-                        tc.lire_semantique().get(f["tags"][0], []), "chaise" if f["titre"].lower().startswith("chaise") else "tabouret")
+                        tc.lire_semantique().get(f["tags"][0], []), "chaise" if f["titre"].lower().startswith("chaise") else "tabouret") + ds.erreurs_si_derniere(f["description_html"])
 
 
 def pousser_copie(slug: str) -> str:

@@ -70,10 +70,10 @@ def test_insecables_ne_touche_pas_les_attributs():
     assert d.insecables(html) == '<a href="/x">lien ?</a>'
 
 
-def test_suivant_dans_l_ordre_de_la_collection_en_boucle():
+def test_suivant_dans_l_ordre_de_la_collection_le_dernier_ne_lie_que_la_collection():
     ordres = {"col-a": ["p3", "p1", "p2"], "col-b": ["p9"]}
     mere = {"p1": "col-a", "p2": "col-a", "p3": "col-a", "p9": "col-b"}
-    assert d.suivants_par_collection(ordres, mere) == {"p3": "p1", "p1": "p2", "p2": "p3", "p9": None}
+    assert d.suivants_par_collection(ordres, mere) == {"p3": "p1", "p1": "p2", "p2": None, "p9": None}
 
 
 def test_seul_dans_sa_collection_un_seul_lien_et_phrase_retiree():
@@ -83,17 +83,17 @@ def test_seul_dans_sa_collection_un_seul_lien_et_phrase_retiree():
     assert d.controler(ok1, **dict(CTX, suivant=None)) == []
 
 
-def test_fiche_hors_ligne_pointe_le_premier_en_ligne_de_sa_collection():
-    """Brouillon ou pas encore créée : elle referme la boucle sur le 1er produit affiché ; aucun produit en ligne ne la lie."""
+def test_fiche_hors_ligne_ne_lie_que_sa_collection():
+    """Brouillon ou pas encore créée : elle arrivera en dernier, donc aucun produit suivant ; aucun produit en ligne ne la lie."""
     ordres = {"col-a": ["p3", "p1"], "col-b": []}
     mere = {"p1": "col-a", "p3": "col-a", "brouillon": "col-a", "seule": "col-b"}
-    assert d.suivants_par_collection(ordres, mere) == {"p3": "p1", "p1": "p3", "brouillon": "p3", "seule": None}
+    assert d.suivants_par_collection(ordres, mere) == {"p3": "p1", "p1": None, "brouillon": None, "seule": None}
 
 
 def test_produit_affiche_dans_une_collection_qui_n_est_pas_la_sienne_ignore():
     ordres = {"col-a": ["p1", "intrus", "p2"]}
     mere = {"p1": "col-a", "p2": "col-a", "intrus": "col-b"}
-    assert d.suivants_par_collection(ordres, mere) == {"p1": "p2", "p2": "p1", "intrus": None}
+    assert d.suivants_par_collection(ordres, mere) == {"p1": "p2", "p2": None, "intrus": None}
 
 
 @pytest.mark.parametrize("avant, apres", [
@@ -118,3 +118,12 @@ def test_ordre_vitrine_refuse_une_page_pleine():
     import pytest
     with pytest.raises(ValueError, match="250"):
         d.ordre_vitrine({"products": [{"handle": f"p{i}"} for i in range(250)]})
+
+
+def test_une_fiche_garde_220_mots_si_elle_devient_derniere_de_sa_collection():
+    """Le tri « meilleures ventes » change l'ordre : n'importe quelle fiche peut devenir la dernière et perdre sa phrase."""
+    phrase = " Dans la même sélection, découvrez aussi le " + d.REPERE + "."
+    court = "<p>" + " ".join(["mot"] * 215) + "." + phrase + "</p>"
+    long = "<p>" + " ".join(["mot"] * 225) + "." + phrase + "</p>"
+    assert any("dernière" in e for e in d.erreurs_si_derniere(court))
+    assert d.erreurs_si_derniere(long) == []

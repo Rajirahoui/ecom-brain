@@ -3,8 +3,8 @@
 Source de vérité : Niches/tabouret-de-bar/fiches-produits/<slug>.json, champ `description_html`.
 Maillage (méthode du cerveau 01, § 6, règle de Raji du 15/11) : une fiche = une seule collection, la mère (1er tag).
 Chaque fiche porte exactement 2 liens : sa collection mère et le produit qui la suit DANS cette collection, dans l'ordre
-d'affichage de la boutique, en boucle fermée. Seule dans sa collection : 1 lien (la mère), la phrase du produit suivant
-est retirée. Le tri des collections est « meilleures ventes » : quand l'ordre change, relancer `--maillage --push`.
+d'affichage de la boutique. Le dernier de la collection, ou une fiche seule : 1 lien (la mère), la phrase du produit
+suivant est retirée. Le tri des collections est « meilleures ventes » : quand l'ordre change, relancer `--maillage --push`.
 
     python -I _Scripts/tb_descriptions_seo.py <slug>...              # contrôle
     SHOPIFY_ENV_FILE=~/.shopify-tabouret.env python -I _Scripts/tb_descriptions_seo.py --maillage --push   # tout réaligner
@@ -44,22 +44,18 @@ REPERE = "{{PRODUIT_SUIVANT}}"
 
 
 def suivants_par_collection(ordres: dict[str, list[str]], mere: dict[str, str]) -> dict[str, str | None]:
-    """Règle de Raji (15/11) : le produit suivant est celui qui suit dans SA collection, dans l'ordre d'affichage,
-    en boucle fermée (le dernier lie le premier). Seul dans sa collection : aucun produit suivant.
+    """Règle de Raji (15/11) : le produit suivant est celui qui suit dans SA collection, dans l'ordre d'affichage.
+    Le dernier de la collection ne lie que la collection (pas de retour au premier). Seul : aucun produit suivant.
 
-    `ordres` ne contient que les produits en ligne. Une fiche hors ligne (brouillon, pas encore créée) referme la boucle
-    sur le 1er produit affiché de sa collection : aucun produit en ligne ne la lie tant qu'elle n'est pas publiée."""
+    `ordres` ne contient que les produits en ligne. Une fiche hors ligne (brouillon, pas encore créée) n'a pas de
+    produit suivant, et aucun produit en ligne ne la lie tant qu'elle n'est pas publiée."""
     out: dict[str, str | None] = {}
-    premiers: dict[str, str] = {}
     for col, handles in ordres.items():
         membres = [h for h in handles if mere.get(h) == col]
-        if membres:
-            premiers[col] = membres[0]
         for i, h in enumerate(membres):
-            out[h] = membres[(i + 1) % len(membres)] if len(membres) > 1 else None
-    for h, col in mere.items():
-        if h not in out:
-            out[h] = premiers.get(col)
+            out[h] = membres[i + 1] if i + 1 < len(membres) else None
+    for h in mere:
+        out.setdefault(h, None)
     return out
 
 
@@ -109,6 +105,12 @@ def rendre(html: str, handle: str | None, titre: str | None) -> str:
     if ancre.startswith("chaise"):  # le produit suivant est une chaise : l'article s'accorde
         html = html.replace(" au " + REPERE, " à la " + REPERE).replace(" le " + REPERE, " la " + REPERE)
     return html.replace(REPERE, f'<a href="/products/{handle}">{ancre}</a>')
+
+
+def erreurs_si_derniere(description_html: str) -> list[str]:
+    """La fiche garde-t-elle ses MOTS_MIN mots sans la phrase du produit suivant (dernière de sa collection) ?"""
+    n = len(_visible(insecables(rendre(description_html, None, None))).split())
+    return [f"mots si dernière de sa collection : {n} ({MOTS_MIN} minimum)"] if n < MOTS_MIN else []
 
 
 def mot_cle_de(collection: str) -> str:
@@ -246,7 +248,7 @@ def main(args: list[str]) -> int:
             continue
         html = description_rendue(f)
         e = controler(html, f["tags"][0], suiv[f["handle"]], en_ligne, collections, sem.get(f["tags"][0], []),
-                     "chaise" if f["titre"].lower().startswith("chaise") else "tabouret")
+                     "chaise" if f["titre"].lower().startswith("chaise") else "tabouret") + erreurs_si_derniere(f["description_html"])
         for x in e:
             print(f"{s} : {x}")
         erreurs += len(e)
