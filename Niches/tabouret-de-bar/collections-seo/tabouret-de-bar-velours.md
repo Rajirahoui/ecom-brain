@@ -1,21 +1,21 @@
 ---
 seo_titre: "Tabouret de bar en velours élégant | Le Tabouret de Bar"
 seo_description: "Craquez pour un tabouret de bar en velours : bleu canard, bordeaux capitonné, caramel surpiqué, vert ou crème tressé, sur pied noir, chromé ou doré."
-intro: "Le **tabouret de bar en velours** donne à l'îlot les reflets d'un salon. Bleu canard, bordeaux capitonné, caramel surpiqué, vert bouteille ou crème tressé : des assises au **toucher doux**, pour la plupart réglables."
+intro: "Le **tabouret de bar en velours**, au poil doux et changeant, donne à l'îlot les reflets d'un salon. Bleu canard, bordeaux capitonné, caramel surpiqué, vert bouteille ou crème tressé : des assises au **toucher doux**, pour la plupart réglables."
 bouton: "Tout savoir sur le tabouret de bar en velours"
 ---
 
 ## Le tabouret de bar en velours, l'élégance au creux de la main
 
-Le velours est un tissu à poils serrés, dressés à la verticale : selon le sens où on le caresse, il s'éclaircit ou fonce. Ces **reflets** donnent du relief à la couleur. Le velours ras, à poil court, reste lisse et brillant ; le velours côtelé forme des côtes plus décontractées. Sur un tabouret de bar, il apporte une **élégance cocooning** qui transforme le coin repas en salon.
+Le velours est un tissu à poils serrés, dressés à la verticale : selon le sens où on le caresse, il s'éclaircit ou fonce. Sur un tabouret haut d'îlot, ces reflets habillent l'assise et le dossier. Ces **reflets** donnent du relief à la couleur. Le velours ras, à poil court, reste lisse et brillant ; le velours côtelé forme des côtes plus décontractées. Sur un tabouret de bar, il apporte une **élégance cocooning** qui transforme le coin repas en salon.
 
 ## Bleu canard, bordeaux ou caramel : la palette du tabouret de bar en velours
 
-Le velours révèle les couleurs saturées mieux que tout autre tissu. Les **tons profonds** dominent chez nous : **bleu canard** surpiqué, bleu à dossier haut, bordeaux, caramel, vert bouteille, gris ardoise et noir. Ils pardonnent les petites taches et vieillissent bien. Le crème, plus lumineux, demande davantage de soin ; l'orange et le terracotta réchauffent une cuisine grise.
+Le velours révèle les couleurs saturées mieux que tout autre tissu. Sur un tabouret haut d'îlot, c'est la couleur qu'on voit en premier. Les **tons profonds** dominent chez nous : **bleu canard** surpiqué, bleu à dossier haut, bordeaux, caramel, vert bouteille, gris ardoise et noir. Ils pardonnent les petites taches et vieillissent bien. Le crème, plus lumineux, demande davantage de soin ; l'orange et le terracotta réchauffent une cuisine grise.
 
 ## Capitonné, surpiqué ou tressé : le dossier d'un tabouret de bar en velours
 
-C'est le dossier qui fait le style, bien plus que l'assise.
+C'est le dossier qui fait le style, bien plus que l'assise. Son poil doux et ras accroche la lumière à chaque mouvement.
 
 ### Le tabouret de bar en velours capitonné
 
@@ -35,11 +35,11 @@ Des coutures verticales rythment le bleu canard et le caramel ; des bandes de ve
 
 ## Pied noir ou piètement doré pour un tabouret de bar en velours ?
 
-Le pied noir rond, avec son anneau repose-pieds, laisse la couleur parler seule : c'est le plus sobre. Le **piètement doré** ajoute une touche **Art déco**, ce style des années 1920 qui mariait velours, laiton et formes géométriques : il porte nos modèles tressés, réglables par manette. Le chromé, plus froid, accompagne notre velours vert à dossier enveloppant.
+Le pied noir rond, avec son anneau repose-pieds, laisse la couleur parler seule : c'est le plus sobre. Sous une assise au poil doux et changeant, il fait toute la différence. Le **piètement doré** ajoute une touche **Art déco**, ce style des années 1920 qui mariait velours, laiton et formes géométriques : il porte nos modèles tressés, réglables par manette. Le chromé, plus froid, accompagne notre velours vert à dossier enveloppant.
 
 ## Le tabouret de bar en velours et les poils d'animaux
 
-Le velours attire les **poils d'animaux**, c'est son défaut connu. Un rouleau adhésif en vient à bout, un gant en caoutchouc légèrement humide aussi, passé d'une main. Un **velours ras** retient moins les poils qu'un velours côtelé. Une brosse douce, passée chaque semaine dans le sens du poil, garde le tissu net.
+Le velours attire les **poils d'animaux**, c'est son défaut connu. Sur un tabouret haut d'îlot, c'est l'assise qui les attrape la première. Un rouleau adhésif en vient à bout, un gant en caoutchouc légèrement humide aussi, passé d'une main. Un **velours ras** retient moins les poils qu'un velours côtelé. Une brosse douce, passée chaque semaine dans le sens du poil, garde le tissu net.
 
 Pour la vannerie, voyez nos [tabourets de bar en osier](/collections/tabouret-de-bar-osier) ; pour les chaises, nos [chaises de bar en velours](/collections/chaise-de-bar-velours).
 

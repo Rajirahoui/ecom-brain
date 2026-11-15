@@ -1,17 +1,17 @@
 ---
 seo_titre: "Tabouret de bar vintage et rétro | Le Tabouret de Bar"
 seo_description: "Donnez du caractère à l'îlot avec un tabouret de bar vintage : simili marron vieilli, cognac capitonné, cannage, industriel ou velours à clous."
-intro: "Le **tabouret de bar vintage** a l'air d'avoir déjà vécu mille apéros, et c'est tout son charme. Simili marron **vieilli**, cognac capitonné, cannage, industriel noir ou velours orange à clous."
+intro: "Le **tabouret de bar vintage** a l'air d'avoir déjà vécu mille apéros au comptoir, et c'est tout son charme. Simili marron **vieilli**, cognac capitonné, cannage, industriel noir ou velours orange à clous."
 bouton: "Tout savoir sur le tabouret de bar vintage"
 ---
 
 ## Le tabouret de bar vintage, le charme de ce qui a vécu
 
-Un objet neuf impressionne, un objet vintage rassure. Le tabouret de bar vintage porte les traces d'un passé, réel ou suggéré : une **patine**, un cuir qui a pris la forme du corps, un métal un peu usé aux angles. C'est le plaisir de la **brocante** sans la chasse au trésor. Il donne à une cuisine récente l'âme qui lui manque parfois.
+Un objet neuf impressionne, un objet vintage rassure. Un tabouret haut de comptoir d'allure rétro rassure de la même façon. Le tabouret de bar vintage porte les traces d'un passé, réel ou suggéré : une **patine**, un cuir qui a pris la forme du corps, un métal un peu usé aux angles. C'est le plaisir de la **brocante** sans la chasse au trésor. Il donne à une cuisine récente l'âme qui lui manque parfois.
 
 ## Années 50, années 70 ou atelier : les époques du tabouret de bar vintage
 
-Le mot recouvre plusieurs décennies, et chacune a son allure. Les **années 50** sont celles des diners américains : skaï coloré, pied chromé, comptoir en inox. Les **années 70** préfèrent le velours orange ou marron et les formes arrondies. L'esprit atelier, lui, remonte aux tabourets d'usine en métal, réglables par une **manivelle** ou une vis centrale.
+Le mot recouvre plusieurs décennies, et chacune a son allure. Chaque époque a laissé son tabouret haut de comptoir, aujourd'hui rétro. Les **années 50** sont celles des diners américains : skaï coloré, pied chromé, comptoir en inox. Les **années 70** préfèrent le velours orange ou marron et les formes arrondies. L'esprit atelier, lui, remonte aux tabourets d'usine en métal, réglables par une **manivelle** ou une vis centrale.
 
 ## Nos tabourets de bar vintage
 
@@ -43,7 +43,7 @@ Un tabouret chiné a une histoire, mais aussi des risques : pieds qui boitent, m
 
 ## Composer une cuisine avec un tabouret de bar vintage
 
-Le vintage brille par contraste. Devant une cuisine moderne et lisse, il apporte la chaleur ; devant des **carreaux de ciment** et une suspension en laiton, il complète un décor **rétro** cohérent. Évitez seulement l'accumulation : un ou deux éléments anciens suffisent à donner le ton.
+Le vintage brille par contraste. Un tabouret haut de comptoir d'allure rétro en est la preuve. Devant une cuisine moderne et lisse, il apporte la chaleur ; devant des **carreaux de ciment** et une suspension en laiton, il complète un décor **rétro** cohérent. Évitez seulement l'accumulation : un ou deux éléments anciens suffisent à donner le ton.
 
 Pour des lignes plus sobres, voyez nos [tabourets de bar modernes](/collections/tabouret-de-bar-moderne) ; pour l'esprit atelier, nos [tabourets de bar industriels](/collections/tabouret-de-bar-industriel).
 
@@ -53,7 +53,7 @@ Pour des lignes plus sobres, voyez nos [tabourets de bar modernes](/collections/
 
 ### Un tabouret de bar vintage neuf est-il aussi solide qu'un ancien ?
 
-Souvent plus : sa structure n'a pas subi des décennies d'usure. Notre simili marron vieilli annonce **136 kg**, selon le fabricant.
+Souvent plus : sa structure n'a pas subi des décennies d'usure. Un tabouret haut de comptoir d'allure rétro, neuf, profite des matériaux d'aujourd'hui. Notre simili marron vieilli annonce **136 kg**, selon le fabricant.
 
 ### Comment patiner un tabouret de bar vintage en bois ?
 

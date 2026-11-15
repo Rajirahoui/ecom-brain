@@ -11,11 +11,11 @@ Un tabouret plein forme un bloc devant l'îlot ; un tabouret transparent le lais
 
 ## PET, polycarbonate ou plexiglas : la matière d'un tabouret de bar transparent
 
-Trois plastiques transparents se partagent le marché. Le **polycarbonate** est le plus résistant aux chocs : c'est celui de la Louis Ghost, dessinée par Philippe Starck pour Kartell en 2002. Le plexiglas, ou PMMA, est très limpide mais plus cassant. Nos coques sont en **PET**, le plastique des bouteilles d'eau, souple et léger : nous l'indiquons sur la fiche.
+Trois plastiques transparents se partagent le marché. Sur un siège haut d'îlot, ils forment une coque claire comme du verre. Le **polycarbonate** est le plus résistant aux chocs : c'est celui de la Louis Ghost, dessinée par Philippe Starck pour Kartell en 2002. Le plexiglas, ou PMMA, est très limpide mais plus cassant. Nos coques sont en **PET**, le plastique des bouteilles d'eau, souple et léger : nous l'indiquons sur la fiche.
 
 ## Pieds chromés, dorés ou noirs : habiller un tabouret de bar transparent
 
-Le piètement donne le style, puisque la coque, elle, se fait oublier.
+Le piètement donne le style, puisque la coque, elle, se fait oublier. Sur nos coques claires comme du verre, tout se joue en dessous.
 
 ### Le tabouret de bar transparent à quatre pieds
 
@@ -39,11 +39,11 @@ Sur un pied rond chromé de 41 cm, son vérin monte jusqu'à 80 cm ; un **coussi
 
 ## Rayures et traces de doigts sur un tabouret de bar transparent
 
-Le transparent montre tout : poussière, **traces de doigts**, rayures. Nettoyez-le avec un chiffon en microfibre et de l'eau savonneuse, jamais à sec, car la poussière raye en frottant. Bannissez l'alcool, l'acétone et les produits pour vitres à l'ammoniaque, qui voilent ou fendillent le plastique. Les **rayures** fines s'atténuent avec un polish pour plastique.
+Le transparent montre tout : poussière, **traces de doigts**, rayures. Sur un siège haut d'îlot à coque claire comme du verre, c'est le prix de la légèreté. Nettoyez-le avec un chiffon en microfibre et de l'eau savonneuse, jamais à sec, car la poussière raye en frottant. Bannissez l'alcool, l'acétone et les produits pour vitres à l'ammoniaque, qui voilent ou fendillent le plastique. Les **rayures** fines s'atténuent avec un polish pour plastique.
 
 ## Un tabouret de bar transparent pour quelle cuisine ?
 
-Il va partout où l'on veut garder la lumière. Devant une crédence colorée ou un carrelage à motifs, il laisse le décor parler. Dans une cuisine blanche, il prolonge la **luminosité** ; dans une cuisine sombre, ses pieds dorés font briller l'ensemble. Seule la version **fumée**, teintée de gris, assombrit un peu le contraste.
+Il va partout où l'on veut garder la lumière. Un siège haut d'îlot à coque claire comme du verre se fait presque invisible. Devant une crédence colorée ou un carrelage à motifs, il laisse le décor parler. Dans une cuisine blanche, il prolonge la **luminosité** ; dans une cuisine sombre, ses pieds dorés font briller l'ensemble. Seule la version **fumée**, teintée de gris, assombrit un peu le contraste.
 
 Pour d'autres matières légères, voyez nos [tabourets de bar en plastique](/collections/tabouret-de-bar-plastique) ; pour une silhouette signée, nos [tabourets de bar design](/collections/tabouret-de-bar-design).
 
@@ -53,7 +53,7 @@ Pour d'autres matières légères, voyez nos [tabourets de bar en plastique](/co
 
 ### Un tabouret de bar transparent est-il solide ?
 
-Plus qu'il n'en a l'air : la coque se plie un peu sans casser, et la structure porte. Notre modèle sur pieds chromés annonce **120 kg**, selon le fabricant.
+Plus qu'il n'en a l'air : la coque se plie un peu sans casser, et la structure porte. Un siège haut d'îlot à coque claire comme du verre porte un adulte sans faiblir. Notre modèle sur pieds chromés annonce **120 kg**, selon le fabricant.
 
 ### Un tabouret de bar transparent jaunit-il au soleil ?
 

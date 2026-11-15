@@ -1,13 +1,13 @@
 ---
 seo_titre: "Tabouret de bar rouge et bordeaux | Le Tabouret de Bar"
 seo_description: "Osez la couleur avec un tabouret de bar rouge : simili rouge matelassé sur pied chromé, bordeaux sur pied doré ou velours bordeaux capitonné."
-intro: "Le **tabouret de bar rouge** donne du caractère à l'îlot dès qu'on entre dans la pièce. Simili rouge matelassé sur pied chromé, **bordeaux** sur pied doré ou velours capitonné : tous réglables en hauteur."
+intro: "Le **tabouret de bar rouge**, couleur cerise, carmin ou bordeaux, donne du caractère à l'îlot dès qu'on entre. Simili rouge matelassé sur pied chromé, **bordeaux** sur pied doré ou velours capitonné : tous réglables en hauteur."
 bouton: "Tout savoir sur le tabouret de bar rouge"
 ---
 
 ## Le tabouret de bar rouge, l'esprit diner des années 50
 
-Le tabouret rouge sur pied chromé est né dans les **diners américains** des **années 50** : comptoirs en inox, banquettes en skaï, juke-box au fond de la salle. Il en garde l'énergie rétro et pop. Aujourd'hui, il s'invite dans des cuisines bien plus sobres, où il joue le rôle de la touche de couleur qui fait sourire. Le bordeaux, lui, raconte une autre histoire, plus feutrée.
+Le tabouret rouge sur pied chromé est né dans les **diners américains** des **années 50** : comptoirs en inox, banquettes en skaï, juke-box au fond de la salle. Couleur cerise sur pied chromé, il en reste l'emblème. Il en garde l'énergie rétro et pop. Aujourd'hui, il s'invite dans des cuisines bien plus sobres, où il joue le rôle de la touche de couleur qui fait sourire. Le bordeaux, lui, raconte une autre histoire, plus feutrée.
 
 ## Rouge vif ou bordeaux : choisir la nuance d'un tabouret de bar rouge
 
@@ -35,15 +35,15 @@ Un velours capitonné en carrés, un pied rond noir, une assise réglable de 59,
 
 ## Avec quoi associer un tabouret de bar rouge ?
 
-Le rouge a besoin de calme autour de lui. Une **cuisine blanche** le met en scène sans concurrence ; le noir et l'inox renforcent l'esprit rétro, surtout avec un pied **chromé**. Le bordeaux préfère le bois foncé, le gris anthracite et le laiton, qui soulignent sa profondeur. Le vert sauge, sa couleur complémentaire, l'apaise en douceur.
+Le rouge a besoin de calme autour de lui. Un tabouret haut d'îlot couleur cerise ou carmin a besoin de ce calme. Une **cuisine blanche** le met en scène sans concurrence ; le noir et l'inox renforcent l'esprit rétro, surtout avec un pied **chromé**. Le bordeaux préfère le bois foncé, le gris anthracite et le laiton, qui soulignent sa profondeur. Le vert sauge, sa couleur complémentaire, l'apaise en douceur.
 
 ## Un tabouret de bar rouge, est-ce trop ?
 
-C'est la crainte la plus fréquente avant d'oser. La règle est simple : une seule **couleur vive** par pièce, et un ou deux rappels discrets. Un torchon, une cocotte en fonte ou un vase suffisent ; au-delà, l'œil ne sait plus où se poser. Si le rouge vif vous intimide, le bordeaux offre la couleur sans le **choc visuel**.
+C'est la crainte la plus fréquente avant d'oser. Un tabouret haut d'îlot couleur cerise suffit à colorer toute la pièce. La règle est simple : une seule **couleur vive** par pièce, et un ou deux rappels discrets. Un torchon, une cocotte en fonte ou un vase suffisent ; au-delà, l'œil ne sait plus où se poser. Si le rouge vif vous intimide, le bordeaux offre la couleur sans le **choc visuel**.
 
 ## Le tabouret de bar rouge traverse-t-il les années ?
 
-Le rouge vif est une couleur de mode : il revient régulièrement, mais il marque son époque. Le bordeaux est plus **intemporel**, comme le cuir des clubs anglais. Dans les deux cas, éloignez le tabouret du **plein soleil** : les rouges sont parmi les teintes qui pâlissent le plus vite derrière une baie vitrée.
+Le rouge vif est une couleur de mode : il revient régulièrement, mais il marque son époque. Sur un tabouret haut d'îlot, la cerise date plus vite que le bordeaux. Le bordeaux est plus **intemporel**, comme le cuir des clubs anglais. Dans les deux cas, éloignez le tabouret du **plein soleil** : les rouges sont parmi les teintes qui pâlissent le plus vite derrière une baie vitrée.
 
 Pour une teinte plus douce, voyez nos [tabourets de bar beiges](/collections/tabouret-de-bar-beige) ; pour la matière, nos [tabourets de bar en cuir](/collections/tabouret-de-bar-cuir).
 
