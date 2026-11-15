@@ -14,6 +14,19 @@ raison_abandon: ""
 created: 2026-08-24
 updated: 2026-11-02
 tags: [ecom, niche]
+taches:
+  - quoi: "Reposer les 3 liens retour après parution des cibles (09, 18, 20/11) : poser_liens_retour.py"
+    quand: 2026-11-20
+    fait: false
+  - quoi: Lancer lier_lot6.py --ecrire (liens des anciens guides vers le lot 6)
+    quand: 2026-10-14
+    fait: false
+  - quoi: Relire en ligne le rendu des articles courts du lot 7
+    quand: 2026-11-06
+    fait: false
+  - quoi: Relever GSC sur les 15 articles courts du lot 7
+    quand: 2026-12-06
+    fait: false
 ---
 
 # 🎯 Arbre à chat

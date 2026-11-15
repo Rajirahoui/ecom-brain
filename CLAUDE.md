@@ -76,7 +76,7 @@ INTENTION  CRÉATION  TECHNIQUE  NICHE     META ADS
 | Outillage qui ne sert aucun cerveau en particulier (carte skills, recettes wiki/vidéo) | `_Systeme/` | cerveaux |
 | Intelligence cumulative (personas construits, teardowns concurrents, offres gagnantes, swipe copy, fournisseurs, patterns CRO) | `wiki/` | les cerveaux |
 | Transcript brut d'une vidéo (mot à mot, horodaté) | `raw/transcripts/` — immuable | wiki (n'y va que la synthèse citée) |
-| État d'une niche (statut, étape, store, métriques) | frontmatter de `Niches/<niche>/_index.md` (rendu live par `Niches/Niches.base`) | table markdown recopiée |
+| État d'une niche (statut, étape, store, métriques, taches) | frontmatter de `Niches/<niche>/_index.md` (rendu live par `Niches/Niches.base` et par le Cockpit) ; une session qui fait avancer une niche met à jour `taches` en plus de `etape_suivante` | table markdown recopiée |
 | Tracker vivant (vue d'ensemble + Prochaine action + log) | `🗂️ DASHBOARD.md` (embarque la Base) | wiki/log |
 | Artefacts par niche (BRIEF NICHE rempli, blueprint, copy finale) | `Niches/<niche>/` | les cerveaux |
 | Routeur cross-session (pointeurs) | mémoire `~/.claude/.../memory/` | — |

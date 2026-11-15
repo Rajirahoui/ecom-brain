@@ -13,6 +13,25 @@ raison_abandon: ""
 created: 2026-10-11
 updated: 2026-11-02
 tags: [ecom, niche]
+taches:
+  - quoi: Saisie Merchant Center
+    fait: false
+  - quoi: Relier dans DSERS les 28 fiches du 21/10 et les 15 déclinaisons du 23/10
+    fait: false
+  - quoi: Activer Shopify Payments
+    fait: false
+  - quoi: Passer le SHIP GATE
+    fait: false
+  - quoi: Reposer les 2 liens retour vers idee-cadeau-naissance
+    quand: 2026-11-13
+    fait: false
+  - quoi: Relever GSC Calinuage à J+30 (Chrome debug, authuser=2)
+    quand: 2026-12-06
+    fait: false
+  - quoi: "Finir les 11 galeries photos humaines : outils/relance_lot_humaines.sh"
+    fait: false
+  - quoi: Valider puis lancer les 9 statiques Meta (statiques/)
+    fait: false
 ---
 
 # 🎯 Doudou et peluche

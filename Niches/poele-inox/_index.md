@@ -12,6 +12,13 @@ raison_abandon: ""
 created: 2026-09-16
 updated: 2026-09-16
 tags: [ecom, niche]
+taches:
+  - quoi: "Trancher l'entrée de gamme : 3 poêles 179-215 € ou set 5-6 pièces 299-349 €"
+    fait: false
+  - quoi: Relever le délai fournisseur réel sur la fiche AliExpress retenue
+    fait: false
+  - quoi: Écrire persona puis BRIEF NICHE (étape 2)
+    fait: false
 ---
 
 # 🎯 Poêle inox

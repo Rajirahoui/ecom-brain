@@ -13,6 +13,17 @@ raison_abandon: ""
 created: 2026-10-11
 updated: 2026-10-27
 tags: [ecom, niche]
+taches:
+  - quoi: Visuels des ensembles (produit seul ou homme seul)
+    fait: false
+  - quoi: Page ensembles dans la maquette
+    fait: false
+  - quoi: Antériorité INPI et EUIPO pour Douce Veillée
+    fait: false
+  - quoi: Fixer le plancher de prix
+    fait: false
+  - quoi: Composer un coffret à panier d'au moins 100 €
+    fait: false
 ---
 
 # 🎯 Plaid
