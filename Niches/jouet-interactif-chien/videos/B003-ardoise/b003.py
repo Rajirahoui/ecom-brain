@@ -154,9 +154,20 @@ K_HABILLEE = (
     "the hair in yellow; ")
 REF_HABILLEE = 611
 PLANS_HABILLES = {'S10', 'S11'}
-K_REF_HABILLEE = (" The LAST attached image is another frame of this same video where the picture is already dressed: copy exactly that "
-                  "dress, that woman and that picture (same folds, same outline); use it ONLY for the picture and its drawing, the first "
-                  "image decides everything else, including how far the tracing has progressed. ")
+# 15/11 (2e essai) : « copie l'image ET son dessin » faisait recopier le tracé lumineux de 611 (presque vide) -> progression perdue
+# (641-700) ; et le coloriage reprenait la couleur chair du nu (730, 787, 813). Désormais :
+# - clés du décalque (641-700) : 611 ne donne QUE l'image noir et blanc habillée ; le tracé lumineux suit la source ;
+# - clés du coloriage (730, 760, 787, 813) : 761 (robe bleue, validée à l'œil) donne les couleurs ; la progression suit la source.
+REF_PAR_CLE = {641: (611, 'contour'), 671: (611, 'contour'), 700: (611, 'contour'),
+               730: (761, 'couleur'), 760: (761, 'couleur'), 787: (761, 'couleur'), 813: (761, 'couleur')}
+K_REF_CONTOUR = (" The LAST attached image is another frame of this same video: copy from it ONLY the black-and-white picture of the "
+                 "dressed woman lying under the board (same dress, same folds). The glowing white lines traced on the board come from "
+                 "the FIRST image: the parts that are already traced there are traced here too (same progress, same brightness, same "
+                 "thickness), following the outline of the dressed woman; parts not yet traced in the first image stay untraced. ")
+K_REF_COULEUR = (" The LAST attached image shows this same dressed woman already coloured in glowing neon on the board: copy exactly its "
+                 "colours and shapes (yellow hair, long blue dress, skin colour only on the face and hands, never on the body). Colour "
+                 "only the parts that are already coloured in the FIRST image (same progress); the rest keeps only its glowing white "
+                 "outline. ")
 
 
 K_BOUCHE = ("4) MOUTH: his lips are closed and relaxed, as just before he starts talking or just after he has finished his "
@@ -167,15 +178,16 @@ def prompt_cle(k):
     pid, _, _, qui, genre, _ = plan_de(k)
     _, txt = refs_et_texte(qui)
     habillee = pid in PLANS_HABILLES
+    ref = REF_PAR_CLE.get(k)
     return (codex_cles.ENTETE + K_DEBUT + (K_HOMME if 'homme' in qui else '') + (K_ADO if 'ado' in qui else '')
             + (K_BOUCHE if genre == 'parole' else '') + (K_HABILLEE if habillee else '') + txt
-            + (K_REF_HABILLEE if habillee and k != REF_HABILLEE else '') + K_FIN)
+            + ((K_REF_CONTOUR if ref[1] == 'contour' else K_REF_COULEUR) if ref else '') + K_FIN)
 
 
 def refs_cle(k):
-    pid, qui = plan_de(k)[0], plan_de(k)[3]
+    qui = plan_de(k)[3]
     refs, _ = refs_et_texte(qui)
-    if pid in PLANS_HABILLES and k != REF_HABILLEE: refs = refs + [CLES / f'cle-{REF_HABILLEE:04d}.png']
+    if k in REF_PAR_CLE: refs = refs + [CLES / f'cle-{REF_PAR_CLE[k][0]:04d}.png']
     return [CLES / f'orig-{k:04d}.png'] + refs
 
 
@@ -432,9 +444,22 @@ def reperes(pid):
     return ts
 
 
+# 15/11 : en S04 Grok a fait entrer la tête de l'homme (absente de la source et des clés) : le prompt décrivait son visage et ses
+# cheveux alors qu'on ne voit que sa main. Plans « mains seules » : on l'interdit noir sur blanc.
+MAINS_SEULES = {'S04', 'S05', 'S06', 'S08', 'S09', 'S10', 'S11', 'S13', 'S14', 'S18', 'S19'}
+MAINS_TXT = (" Only hands and forearms are visible in this shot, exactly as in the reference frames: no head, no face, no hair and no "
+             "other body part ever enters the frame.")
+CONSIGNES_GROK = {
+    # 15/11 : le bras de l'ado traversait toute l'ardoise vers la gauche ; dans la source la main reste près du chat.
+    'S07': (" His drawing hand stays on the right part of the board, next to the cat drawing, and only makes small drawing movements; "
+            "it never reaches across the board. His head stays big in the foreground at the bottom of the frame, as in the reference frames."),
+}
+
+
 def requete(pid):
     _, a, b, qui, genre, desc = plan(pid)
-    prompt = desc + INTRO + GENRE[genre] + ''.join(PERSONNES[q] for q in ('homme', 'ado') if q in qui) + FIN
+    prompt = (desc + INTRO + GENRE[genre] + ''.join(PERSONNES[q] for q in ('homme', 'ado') if q in qui)
+              + (MAINS_TXT if pid in MAINS_SEULES else '') + CONSIGNES_GROK.get(pid, '') + FIN)
     if pid in REPLIQUES:
         prompt += (f' He says in French, in a warm, natural, conversational voice, exactly these words and nothing else: "{REPLIQUES[pid]}" '
                    'Only his voice: no music, no other sound.')
