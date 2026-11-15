@@ -59,7 +59,7 @@ HABILLEE = (" (3) the black-and-white picture of a woman under the board and eve
             "dressed woman of the reference image; no nudity at all.")
 
 MORCEAUX = {   # nom : (première image, dernière image, consigne, image de référence)
-    'S02': (121, 186, DEBUT + ADO + FIN, M / 'tete-ado.png'),
+    'S02': (121, 186, DEBUT + ADO3 + FIN, M / 'tete-ado.png'),   # 15/11 nuit : refait avec ADO3 (cheveux longs d'homme, Raji)
     'S03': (187, 243, DEBUT + HOMME + FIN, M / 'tete-homme.png'),
     'S04': (244, 414, DEBUT + MAIN_HOMME + FIN, M / 'main-homme.png'),
     'S05-S06': (415, 538, DEBUT + MAIN_HOMME + FIN, M / 'main-homme.png'),
