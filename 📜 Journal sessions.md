@@ -33,9 +33,11 @@ updated: 2026-11-15
   - Par l'API : 131 produits en ligne et 10 brouillons ; 58 collections, aucune vide, aucun produit dans deux collections.
   - Liens de chaque produit conformes à l'ordre de sa collection, 0 écart.
   - En ligne : la boucle « bois » est conforme, et le produit scandinave est sorti de « bois ».
-- **À surveiller** :
-  - Le tri des collections est « meilleures ventes ». Chaque vente peut changer l'ordre ; il faut alors relancer `--maillage --push`.
-  - Avec zéro vente, la vitrine et l'API départagent parfois différemment les ex æquo. Le 15/11 à 01h43, 2 collections tout juste remplies (chaise réglable, tabouret avec dossier) avaient 2 produits inversés en vitrine.
+- **Piège trouvé et corrigé** : avec zéro vente, les API Admin et Storefront départagent les ex æquo du tri « meilleures ventes » par date de création, mais la vitrine les départage autrement.
+  - Deux collections (chaise réglable, tabouret avec dossier) avaient donc 2 produits inversés.
+  - L'outil lit maintenant l'ordre dans la vitrine elle-même (`/collections/<handle>/products.json`).
+  - Revérifié : 0 écart sur les 58 collections, contre l'ordre de la vitrine.
+- **À surveiller** : le tri des collections est « meilleures ventes ». Chaque vente peut changer l'ordre ; il faut alors relancer `--maillage --push`.
 - **Reste** : la 1re image des copies, avec un autre angle. Puis les copies et la mise en ligne des fiches du pipeline des carrousels. 4 d'entre elles (teck, cannage simili marron, pin blanc, tissu terracotta) seront refusées tant que leur titre ne porte pas le mot de leur collection.
 
 ## [2026-11-14] — Tabouret de bar : 43 produits DRAFT, tous les avis Temu récupérés (journée, PC Windows)

@@ -106,3 +106,15 @@ def test_article_accorde_quand_le_produit_suivant_est_une_chaise(avant, apres):
         '<p>Puis ' + apres + '<a href="/products/chaise-de-bar-x">chaise de bar verte</a>.</p>')
     assert d.rendre(html, "tabouret-x", "Tabouret de bar vert") == (
         '<p>Puis ' + avant + '<a href="/products/tabouret-x">tabouret de bar vert</a>.</p>')
+
+
+def test_ordre_d_affichage_lu_dans_la_vitrine():
+    """La vitrine (products.json) départage les ex æquo « meilleures ventes » autrement que l'API : c'est elle qui fait foi."""
+    reponse = {"products": [{"handle": "vert"}, {"handle": "rouge"}, {"handle": "gris"}]}
+    assert d.ordre_vitrine(reponse) == ["vert", "rouge", "gris"]
+
+
+def test_ordre_vitrine_refuse_une_page_pleine():
+    import pytest
+    with pytest.raises(ValueError, match="250"):
+        d.ordre_vitrine({"products": [{"handle": f"p{i}"} for i in range(250)]})

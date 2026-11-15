@@ -63,13 +63,40 @@ def suivants_par_collection(ordres: dict[str, list[str]], mere: dict[str, str]) 
     return out
 
 
+PAGE_VITRINE = 250
+
+
+def ordre_vitrine(reponse: dict) -> list[str]:
+    """Handles d'une réponse `/collections/<handle>/products.json`, dans l'ordre affiché."""
+    produits = reponse["products"]
+    if len(produits) >= PAGE_VITRINE:
+        raise ValueError(f"collection de {PAGE_VITRINE} produits ou plus : la pagination n'est pas gérée")
+    return [p["handle"] for p in produits]
+
+
 def ordres_collections(collections: list[str]) -> dict[str, list[str]]:
-    """Ordre d'affichage réel de chaque collection sur la boutique (tri de la collection)."""
-    q = """query($h:String!){ collectionByHandle(handle:$h){ products(first:250, sortKey:COLLECTION_DEFAULT){ nodes { handle status } } } }"""
+    """Ordre d'affichage RÉEL de chaque collection : celui de la vitrine (products.json, produits publiés seulement).
+
+    Pas l'API : avec des ventes à égalité, l'API Admin et l'API Storefront départagent le tri « meilleures ventes »
+    par date de création, la vitrine autrement (constaté le 15/11 sur 2 collections)."""
+    import time
+    import urllib.error
+    import urllib.request
+    boutique = _shopify()._env()["SHOPIFY_SHOP"]
+    ua = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36"
     out = {}
     for col in collections:
-        c = _shopify().gql(q, {"h": col})["collectionByHandle"]
-        out[col] = [n["handle"] for n in c["products"]["nodes"] if n["status"] == "ACTIVE"] if c else []
+        req = urllib.request.Request(f"https://{boutique}/collections/{col}/products.json?limit={PAGE_VITRINE}", headers={"User-Agent": ua})
+        for essai in range(5):
+            try:
+                with urllib.request.urlopen(req, timeout=30) as r:
+                    out[col] = ordre_vitrine(json.loads(r.read().decode("utf-8")))
+                break
+            except urllib.error.HTTPError as e:
+                if e.code != 429 or essai == 4:
+                    raise
+                time.sleep(5 * (essai + 1))
+        time.sleep(0.6)  # la vitrine répond 429 aux rafales
     return out
 
 
