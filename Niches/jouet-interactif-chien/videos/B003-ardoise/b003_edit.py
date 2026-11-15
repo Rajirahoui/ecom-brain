@@ -71,7 +71,33 @@ MORCEAUX = {   # nom : (première image, dernière image, consigne, image de ré
     'S15-S16': (947, 1017, DEBUT + ADO3 + (" The adult hand in a dark sleeve that hands him the markers is a man's hand in a "
                                            "royal-blue sleeve, no rings.") + FIN, M / 'tete-ado.png'),
     'S17-S19': (1018, 1130, DEBUT + ADO3 + FIN, M / 'tete-ado.png'),
+    # 15/11 nuit : dans S17-S19 les sous-titres sont restés (34,5-35 s et 36,2-37,7 s) -> S17 et S19 refaits séparément ;
+    # ils passent APRÈS S17-S19 dans ce dictionnaire, donc l'assemblage les prend en priorité.
+    'S17': (1018, 1051, DEBUT + ADO3 + FIN, M / 'ado-de-dos-833.png'),
+    'S19': (1081, 1130, DEBUT + ("(2) the hands are slim boy's hands with short natural nails, NO nail polish (no red nails), "
+                                 "no rings; they make exactly the same movements with the grey cloth.") + FIN, None),
 }
+
+# 15/11 nuit : S02, l'outil de retouche a gardé deux fois les cheveux de la fille. Raji : « change-la avec le mannequin que tu
+# as déjà mis dans la vidéo ». -> Wan 2.2 Animate Replace (personne entière, cheveux compris) sur notre version déjà retouchée
+# (sans sous-titres), image du modèle = l'ado de dos tiré de notre S12 (cheveux longs d'homme, sweat gris).
+PRIX_REMPLACE_S = 12.5   # kie.ai/wan-animate, 720p
+REMPLACEMENTS = {'S02': M / 'ado-de-dos-833.png'}
+
+
+def remplacer(nom):
+    a, b, *_ = MORCEAUX[nom]
+    sortie = E / f'edit-{nom}.mp4'
+    entree_video = E / f'avant-remplace-{nom}.mp4'
+    b003.codex_cles.archiver(entree_video)
+    entree_video.write_bytes(sortie.read_bytes())
+    cout = round((b - a + 1) / b003.FPS * PRIX_REMPLACE_S, 1)
+    entree = {'video_url': televerser_video(entree_video), 'image_url': b003.b002.televerser(REMPLACEMENTS[nom]),
+              'resolution': '720p', 'nsfw_checker': False}
+    t, err = b003.lancer('wan/2-2-animate-replace', entree, cout, f'remplace-{nom}')
+    if err: return f'{nom} : {err}'
+    b003.codex_cles.archiver(sortie)
+    return f'{nom} (remplacement) : ' + attendre(t, sortie)
 NEGATIF = ("subtitles, captions, text, letters, words, red nail polish, painted nails, rings, extra fingers, deformed hands, "
            "nudity, bare breasts, blurry")
 
@@ -164,6 +190,9 @@ if __name__ == '__main__':
     E.mkdir(parents=True, exist_ok=True)
     args = sys.argv[1:]
     if args[:1] == ['devis']: devis()
+    elif args[:1] == ['remplacer']:
+        print(remplacer(args[1]), flush=True)
+        print('dépense cumulée B003 :', b003.depense_cumulee(), '/', b003.PLAFOND)
     elif args[:1] == ['lancer']:
         noms = args[1:] or [n for n in MORCEAUX if not (E / f'edit-{n}.mp4').exists()]
         with ThreadPoolExecutor(4) as ex:
