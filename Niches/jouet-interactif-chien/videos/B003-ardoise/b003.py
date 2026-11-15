@@ -178,7 +178,7 @@ K_BOUCHE = ("4) MOUTH: his lips are closed and relaxed, as just before he starts
 
 def prompt_cle(k):
     pid, _, _, qui, genre, _ = plan_de(k)
-    _, txt = refs_et_texte(qui)
+    _, txt = refs_et_texte(qui, pid)
     habillee = pid in PLANS_HABILLES
     ref = REF_PAR_CLE.get(k)
     return (codex_cles.ENTETE + K_DEBUT + (K_HOMME if 'homme' in qui else '') + (K_ADO if 'ado' in qui else '')
@@ -187,8 +187,8 @@ def prompt_cle(k):
 
 
 def refs_cle(k):
-    qui = plan_de(k)[3]
-    refs, _ = refs_et_texte(qui)
+    pid, qui = plan_de(k)[0], plan_de(k)[3]
+    refs, _ = refs_et_texte(qui, pid)
     if k in REF_PAR_CLE: refs = refs + [CLES / f'cle-{REF_PAR_CLE[k][0]:04d}.png']
     return [CLES / f'orig-{k:04d}.png'] + refs
 

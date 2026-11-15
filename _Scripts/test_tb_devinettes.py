@@ -75,3 +75,7 @@ def test_equivalences_exactes_du_francais():
     assert dv.verdict("Tabouret de bar d'atelier\n…", ["tabouret", "bar", "industriel"]) == "devine"
     assert dv.verdict("Tabouret de bar en polypropylène\n…", ["tabouret", "bar", "plastique"]) == "devine"
     assert dv.verdict("Chaise de bar couleur sable\n…", ["chaise", "bar", "beige"]) == "proche"
+
+
+def test_une_essence_de_bois_vaut_bois():
+    assert dv.verdict("Tabouret de bar scandinave blanc avec pieds en hêtre\n…", ["tabouret", "bar", "blanc", "bois"]) == "devine"

@@ -95,7 +95,8 @@ SYNONYMES = {"exterieur": ["jardin", "terrasse", "plein air", "outdoor"], "plian
              "pivotant": ["rotati", "tournant"], "modern": ["contemporain"], "scandinav": ["nordique"], "vintag": ["retro"],
              "metal": ["metalliqu", "acier"], "transparent": ["translucid"],
              "terracotta": ["terre cuite"], "marron": ["brun"], "tissu": ["textile"], "industriel": ["atelier", "loft"],
-             "professionnel": ["restaurant", "cafe", "chr", "restauration"], "plastiqu": ["polypropylen", "polycarbonat"]}
+             "professionnel": ["restaurant", "cafe", "chr", "restauration"], "plastiqu": ["polypropylen", "polycarbonat"],
+             "boi": ["chene", "noyer", "hetre", "acacia", "teck", "frene", "pin ", "bouleau"]}
 
 
 def _trouve(racine_mot: str, texte: str) -> bool:
