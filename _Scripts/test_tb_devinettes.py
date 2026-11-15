@@ -49,3 +49,16 @@ def test_masque_les_accords_irreguliers():
     assert dv.masquer("la touche italienne", ["tabouret", "bar", "design", "italien"]) == "la touche ███"
     assert dv.masquer("des pieds en métaux", ["tabouret", "bar", "metal"]) == "des pieds en ███"
     assert dv.masquer("un barreau, une barre, un cuisiniste", ["tabouret", "bar", "cuisine"]) == "un barreau, une barre, un cuisiniste"
+
+
+def test_verdict_accepte_les_vrais_synonymes_mais_pas_les_couleurs_voisines():
+    assert dv.verdict("Une chaise de bar de jardin\n…", ["chaise", "bar", "exterieur"]) == "devine"
+    assert dv.verdict("Tabouret de bar pliable\n…", ["tabouret", "bar", "pliant"]) == "devine"
+    assert dv.verdict("Tabouret de bar nordique\n…", ["tabouret", "bar", "scandinave"]) == "devine"
+    assert dv.verdict("Chaise de bar anthracite\n…", ["chaise", "bar", "noire"]) == "proche"
+    assert dv.verdict("Tabouret de bar mi-hauteur\n…", ["tabouret", "bar", "65"]) == "proche"
+
+
+def test_verdict_exige_la_hauteur_de_bar():
+    assert dv.verdict("Une chaise de jardin\n…", ["chaise", "bar", "exterieur"]) == "proche"
+    assert dv.verdict("Chaises hautes de jardin\n…", ["chaise", "bar", "exterieur"]) == "devine"

@@ -88,13 +88,23 @@ def blocs_collection(src: Source, h1: str) -> list[tuple[str, str]]:
     return [(f"{i:02d}-{nom}", t) for i, (nom, t) in enumerate(blocs, 1)]
 
 
+# Vrais synonymes acceptés (même sens) ; les couleurs, la chaise et les hauteurs restent strictes.
+SYNONYMES = {"exterieur": ["jardin", "terrasse", "plein air", "outdoor"], "pliant": ["pliabl"], "reglabl": ["ajustabl"],
+             "pivotant": ["rotati", "tournant"], "modern": ["contemporain"], "scandinav": ["nordique"], "vintag": ["retro"],
+             "metal": ["metalliqu", "acier"], "transparent": ["translucid"]}
+
+
+def _trouve(racine_mot: str, texte: str) -> bool:
+    return racine_mot in texte or any(s in texte for s in SYNONYMES.get(racine_mot, []))
+
+
 def verdict(reponse: str, mots: list[str]) -> str:
     """devine : la base (tabouret / chaise) et tous les mots propres à la page ; proche : une partie ; rate : rien."""
     premiere = next((l for l in reponse.splitlines() if l.strip()), "")
     l = normaliser(premiere)
     base, propres = racine(mots[0]), [racine(m) for m in mots[2:]]
-    base_ok = base in l
-    propres_ok = all(p in l for p in propres)
+    base_ok = base in l and any(k in l for k in ("bar", "haut", "ilot", "comptoir"))   # une chaise de jardin n'est pas une chaise de bar
+    propres_ok = all(_trouve(p, l) for p in propres)
     if base_ok and propres_ok:
         return "devine"
     if base_ok or (propres and propres_ok) or (("tabouret" in l or "chais" in l) and propres_ok):
@@ -133,6 +143,8 @@ def juge(dossier: Path) -> dict:
                 continue
             r = t.with_name(t.stem + ".reponse.txt")
             rep = r.read_text(encoding="utf-8") if r.exists() else ""
+            if "rencontré un problème" in rep or "something went wrong" in rep.lower():   # erreur de ChatGPT : à retester
+                r.unlink(); rep = ""
             res[f"{d.name}/{t.stem}"] = {"verdict": verdict(rep, mots) if rep else "absent", "reponse": rep.split("\n")[0][:120]}
     (dossier / "resultats.json").write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
     return res
