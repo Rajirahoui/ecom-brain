@@ -99,6 +99,16 @@ def construire_entree(f: dict, fichiers: list[dict] | None, existant: dict | Non
     return entree
 
 
+def collections_de(f: dict) -> list[str]:
+    """Règle de Raji (15/11) : une fiche = une seule collection, la 1re de ses tags, et son titre doit en porter le mot.
+    Une chaise va aussi dans la page mère « chaise-de-bar »."""
+    from tb_collections_seo import porte_mot_cle
+    mere = f["tags"][0]
+    if not porte_mot_cle(f["titre"], mere):
+        raise ValueError(f"{f.get('slug', '?')} : le titre « {f['titre']} » ne porte pas le mot de sa collection {mere}")
+    return [mere] + (["chaise-de-bar"] if mere.startswith("chaise-de-bar-") else [])
+
+
 MOT_CLE = re.compile(r"tabourets?(?:\s+\S+){0,2}\s+de\s+bar", re.I)
 
 
@@ -116,6 +126,7 @@ def traiter(slug: str) -> None:
     existant = produit_existant(f["handle"])
     from tb_copies import charger_copies, tags_original
     f["tags"] = tags_original(f["tags"], [c["collection"] for c in charger_copies() if c["copie_de"] == f["slug"]])  # collections cédées aux copies
+    f["tags"] = collections_de(f)
     from tb_descriptions_seo import description_rendue
     f["description_html"] = description_rendue(f)  # lien vers le produit suivant + espaces insécables
     fichiers = None

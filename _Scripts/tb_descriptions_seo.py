@@ -62,8 +62,32 @@ def boucle(fiches: list[dict], ordre_menu: list[str]) -> dict[str, str]:
     return suivants(fiches, ordre_menu, {f["handle"] for f in fiches})
 
 
-def rendre(html: str, handle: str, titre: str) -> str:
-    """Remplace le repère par un lien vers le produit suivant, ancré sur son titre (mot-clé du produit cible)."""
+def suivants_par_collection(ordres: dict[str, list[str]], mere: dict[str, str]) -> dict[str, str | None]:
+    """Règle de Raji (15/11) : le produit suivant est celui qui suit dans SA collection, dans l'ordre d'affichage,
+    en boucle fermée (le dernier lie le premier). Seul dans sa collection : aucun produit suivant."""
+    out: dict[str, str | None] = {}
+    for col, handles in ordres.items():
+        membres = [h for h in handles if mere.get(h) == col]
+        for i, h in enumerate(membres):
+            out[h] = membres[(i + 1) % len(membres)] if len(membres) > 1 else None
+    return out
+
+
+def ordres_collections(collections: list[str]) -> dict[str, list[str]]:
+    """Ordre d'affichage réel de chaque collection sur la boutique (tri de la collection)."""
+    q = """query($h:String!){ collectionByHandle(handle:$h){ products(first:250, sortKey:COLLECTION_DEFAULT){ nodes { handle status } } } }"""
+    out = {}
+    for col in collections:
+        c = _shopify().gql(q, {"h": col})["collectionByHandle"]
+        out[col] = [n["handle"] for n in c["products"]["nodes"] if n["status"] == "ACTIVE"] if c else []
+    return out
+
+
+def rendre(html: str, handle: str | None, titre: str | None) -> str:
+    """Remplace le repère par un lien vers le produit suivant, ancré sur son titre (mot-clé du produit cible).
+    Sans produit suivant (seul dans sa collection), la phrase qui porte le repère est retirée."""
+    if handle is None:
+        return re.sub(r" [^.<>]*" + re.escape(REPERE) + r"[^.<]*\.", "", html)
     ancre = titre[:1].lower() + titre[1:]
     return html.replace(REPERE, f'<a href="/products/{handle}">{ancre}</a>')
 
@@ -91,8 +115,9 @@ def controler(html: str, mere: str, suivant: str, produits: set[str], collection
     for g in sorted({g for g in gras if gras.count(g) > 1}):
         err.append(f"<strong> en double : {g}")
     liens = re.findall(r'href="([^"]+)"', html)
-    if len(liens) != LIENS:
-        err.append(f"liens : {len(liens)} ({LIENS} : collection mère et produit suivant)")
+    attendus = LIENS if suivant else 1
+    if len(liens) != attendus:
+        err.append(f"liens : {len(liens)} ({attendus} : collection mère" + (" et produit suivant)" if suivant else ", seul dans sa collection)"))
     for u in liens:
         m = re.fullmatch(r"/(collections|products)/([a-z0-9-]+)", u)
         connus = collections if m and m.group(1) == "collections" else produits
@@ -100,7 +125,7 @@ def controler(html: str, mere: str, suivant: str, produits: set[str], collection
             err.append(f"lien inconnu : {u}")
     if f"/collections/{mere}" not in liens:
         err.append(f"collection mère non liée : /collections/{mere}")
-    if f"/products/{suivant}" not in liens:
+    if suivant and f"/products/{suivant}" not in liens:
         err.append(f"produit suivant non lié : /products/{suivant}")
     t = normaliser(texte)
     for mot in INTERDITS:

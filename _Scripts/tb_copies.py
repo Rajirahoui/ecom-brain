@@ -40,7 +40,7 @@ def fusion(original: dict, copie: dict) -> dict:
     f.update({"slug": copie["slug"], "copie_de": copie["copie_de"], "titre": copie["titre"], "seo_titre": copie["titre"],
               "handle": copie.get("handle") or handle_depuis_titre(copie["titre"]),
               "seo_description": copie["seo_description"], "description_html": copie["description_html"],
-              "tags": [copie["collection"]]})
+              "tags": [copie["collection"]] + (["chaise-de-bar"] if copie["collection"].startswith("chaise-de-bar-") else [])})
     if est_chaise(copie["collection"]):
         f["alts"] = [a.replace("Tabourets de bar", "Chaises de bar").replace("tabourets de bar", "chaises de bar")
                      .replace("Tabouret de bar", "Chaise de bar").replace("tabouret de bar", "chaise de bar") for a in f["alts"]]
