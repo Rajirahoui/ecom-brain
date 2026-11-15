@@ -27,7 +27,7 @@
 ## Textes de la description
 
 
-## Avis clients (1 lus sur 1, note 5 ; boutique 4.6 sur 128 avis)
+## Avis clients — 1 récupérés sur 1, 0 photos : voir avis.md
 
 - 5★ be***76 (le 12 nov. 2026, Blanc) : « parfait magnifique rien super bien dans ma cuisine blanche et bois »
 
