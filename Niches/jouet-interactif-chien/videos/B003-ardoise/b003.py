@@ -133,9 +133,11 @@ K_FIN = (
     "no watermark.")
 
 
-def refs_et_texte(qui):
+def refs_et_texte(qui, pid=None):
     refs, noms = [], []
-    if 'homme' in qui: refs += [TETE_HOMME, MAIN_HOMME]; noms += ["a close crop of OUR MAN's head", "a close crop of OUR MAN's hand holding a marker"]
+    if 'homme' in qui and pid in MAINS_SEULES:   # 15/11 : en S11 Codex a dessiné le visage de l'homme DANS le dessin lumineux
+        refs += [MAIN_HOMME]; noms += ["a close crop of OUR MAN's hand holding a marker (only his hands are in this shot)"]
+    elif 'homme' in qui: refs += [TETE_HOMME, MAIN_HOMME]; noms += ["a close crop of OUR MAN's head", "a close crop of OUR MAN's hand holding a marker"]
     if 'ado' in qui: refs += [TETE_ADO]; noms += ["a portrait of OUR TEENAGE BOY"]
     txt = (" The other attached images, in order after the first one, are: " + '; '.join(noms) + ". Use them ONLY for the identity "
            "of these people (face, hair, skin, hands, clothes colour); never copy their pose, head angle, expression, framing, light or "
