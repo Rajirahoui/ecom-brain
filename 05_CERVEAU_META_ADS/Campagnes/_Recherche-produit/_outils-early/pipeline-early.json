@@ -101088,7 +101088,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 838,
+  "rang": -15700,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:08:49+01:00",
   "par": "session principale (TT sans agent)"
@@ -101115,7 +101115,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 839,
+  "rang": -15678,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:08:49+01:00",
   "par": "session principale (TT sans agent)"
@@ -101149,7 +101149,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 840,
+  "rang": -15663,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:08:49+01:00",
   "par": "session principale (TT sans agent)"
@@ -126545,7 +126545,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1580,
+  "rang": -15696,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:32:18+01:00",
   "par": "session principale (TT sans agent)"
@@ -126575,7 +126575,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1581,
+  "rang": -15694,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:32:18+01:00",
   "par": "session principale (TT sans agent)"
@@ -126607,7 +126607,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1582,
+  "rang": -15684,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:32:18+01:00",
   "par": "session principale (TT sans agent)"
@@ -126668,7 +126668,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1584,
+  "rang": -15665,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:32:18+01:00",
   "par": "session principale (TT sans agent)"
@@ -132801,7 +132801,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1799,
+  "rang": -15686,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:14:56+01:00",
   "par": "session principale (TT sans agent)"
@@ -132829,7 +132829,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1800,
+  "rang": -15668,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:14:56+01:00",
   "par": "session principale (TT sans agent)"
@@ -178120,6 +178120,957 @@
   "rang": -15755,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T11:38:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "bellaradia.com",
+  "produit": "Knee-High Crystal Embellished Boots",
+  "fiche": "https://bellaradia.com/products/knee-high-boots-gold-lock-copy",
+  "prix": 1043,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 22,
+   "fiches": 702,
+   "creation": "2026-10-12",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    10,
+    17
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15699,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:43:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "dovia-shop.com",
+  "produit": "Limpiador de Oídos Adhesivo",
+  "fiche": "https://dovia-shop.com/products/limpiador-de-oidos-gel",
+  "prix": 499,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 16,
+   "fiches": 7,
+   "creation": "2026-10-08",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    5,
+    5,
+    6,
+    5,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15698,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:43:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "folvani.com",
+  "produit": "Folvani™ Anti-Theft Leather Shoulder Bag",
+  "fiche": "https://folvani.com/products/folvani-bag",
+  "prix": 58.95,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 20,
+   "fiches": 1,
+   "creation": "2026-10-06",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    20
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15695,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:43:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "durrahsilver.com",
+  "produit": "Cushion Cut Halo Pendant Necklace",
+  "fiche": "https://durrahsilver.com/products/cushion-cut-halo-pendant-necklace",
+  "prix": 1200,
+  "devise": "EGP",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 18,
+   "fiches": 71,
+   "creation": "2026-09-26",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    22,
+    21,
+    18,
+    14
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15693,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:43:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "rynseofficial.com",
+  "produit": "Rynse NMN Bone Complex",
+  "fiche": "https://rynseofficial.com/products/rynse-nmn-bone-complex",
+  "prix": 44.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 14,
+   "fiches": 8,
+   "creation": "2026-09-04",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    1,
+    1,
+    3,
+    15,
+    36,
+    36,
+    44,
+    40,
+    37,
+    29,
+    24
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15692,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:43:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "naturheld.de",
+  "produit": "NATURHELD® Schlupfwespen - gegen Lebensmittelmotten",
+  "fiche": "https://naturheld.de/products/schlupfwespen-gegen-lebensmittelmotten",
+  "prix": 39.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 16,
+   "fiches": 2,
+   "creation": "2026-09-02",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    6,
+    2,
+    8
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15691,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:43:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "sooviunwind.com",
+  "produit": "Jaw Relax Gummies",
+  "fiche": "https://sooviunwind.com/products/soovi-jaw-relax-gummies",
+  "prix": 49.95,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 13,
+   "fiches": 1,
+   "creation": "2026-10-14",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    14,
+    2,
+    15,
+    7,
+    9
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15690,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:43:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "rpunzel.com",
+  "produit": "Rpunzel Hair Growth Oil – 120 mL",
+  "fiche": "https://rpunzel.com/products/rapunzel-hair-growth-oil",
+  "prix": 64.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 16,
+   "fiches": 1,
+   "creation": "2026-09-12",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    14,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15689,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:43:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "myrukki.com",
+  "produit": "Cross-border baby waist seat multi-functional chair for children - baby carrier that can be used both front and back - lightweight and suitable for all seasons - baby carrier strap",
+  "fiche": "https://myrukki.com/products/cross-border-baby-waist-seat-multi-functional-chair-for-children-baby-carrier-that-can-be-used-both-front-and-back-lightweight-and-suitable-for-all-seasons-baby-carrier-strap",
+  "prix": 5.1,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 12,
+   "fiches": 5,
+   "creation": "2026-10-22",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15688,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:43:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "albadelmar.es",
+  "produit": "Abito Rita",
+  "fiche": "https://albadelmar.es/products/abito-rita-copia",
+  "prix": 39.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 15,
+   "fiches": 36,
+   "creation": "2026-10-04",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    5
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15687,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:43:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "stellose.com",
+  "produit": "Christmas Special Offer! Limited stock available.",
+  "fiche": "https://stellose.com/products/smart-ring",
+  "prix": 59.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 6,
+   "creation": "2026-09-22",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    1,
+    4,
+    3,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15685,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:43:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "liorewear.com",
+  "produit": "Sonbahar Üçlü Takım",
+  "fiche": "https://liorewear.com/products/sonbahar-uclu-takim",
+  "prix": 1099,
+  "devise": "TRY",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 12,
+   "fiches": 1,
+   "creation": "2026-10-02",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    4,
+    6,
+    8,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15683,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:43:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tryhartwell.co.uk",
+  "produit": "Hartwell Amla",
+  "fiche": "https://tryhartwell.co.uk/products/amla",
+  "prix": 34.95,
+  "devise": "GBP",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 18,
+   "fiches": 0,
+   "creation": "2026-08-25",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    2,
+    1,
+    3,
+    5,
+    4,
+    6,
+    12,
+    15,
+    14,
+    9,
+    14,
+    18
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15682,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:43:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "almendrashop3.myshopify.com",
+  "produit": "TENIS SUPERMAGMA PARA DAMA FB",
+  "fiche": "https://almendrashop3.myshopify.com/products/tenis-supermagma-para-dama-fb",
+  "prix": 130000,
+  "devise": "COP",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 15,
+   "fiches": 9,
+   "creation": "2026-10-05",
+   "w1": "2026-10-12",
+   "visites": 1482,
+   "courbe": [
+    8,
+    6,
+    10,
+    6,
+    13
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15681,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:43:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tryreconnect.co.za",
+  "produit": "30 High-Performance Nasal Strips",
+  "fiche": "https://tryreconnect.co.za/products/30-high-performance-nasal-strips",
+  "prix": 549,
+  "devise": "ZAR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 24,
+   "fiches": 1,
+   "creation": "2026-08-27",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    3,
+    1,
+    0,
+    0,
+    0,
+    0,
+    8,
+    9,
+    16,
+    23
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15680,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:43:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "limitlesstore.cl",
+  "produit": "PARCHES PARA VARICES",
+  "fiche": "https://limitlesstore.cl/products/parches",
+  "prix": 23990,
+  "devise": "CLP",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 11,
+   "fiches": 2,
+   "creation": "2026-10-01",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    6,
+    10,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15679,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:43:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nexochile.store",
+  "produit": "Nusava® Complejo de Vitamina B — B12 + B6 + B1 120ml",
+  "fiche": "https://nexochile.store/products/vitamina-b12-nusava-combo-x-2-unidades",
+  "prix": 29990,
+  "devise": "CLP",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 16,
+   "fiches": 9,
+   "creation": "2026-10-06",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    10,
+    3,
+    2,
+    3,
+    4,
+    7
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15677,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:43:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kotschmilz.shop",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 8,
+   "creation": "2026-09-11",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15676,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:43:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "christianfaithtees.com",
+  "produit": "Keep Christ in Christmas Sweatshirt | Christian Christmas Gift",
+  "fiche": "https://christianfaithtees.com/products/keep-christ-in-christmas-sweatshirt-christian-christmas-gift",
+  "prix": 40,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 24,
+   "fiches": 43,
+   "creation": "2026-10-24",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    24
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15675,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:43:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "calirolabs.com",
+  "produit": "Amla Superfruit Capsules",
+  "fiche": "https://calirolabs.com/products/aml",
+  "prix": 39.95,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 15,
+   "fiches": 9,
+   "creation": "2026-09-03",
+   "w1": "2026-09-07",
+   "visites": 16378,
+   "courbe": [
+    23,
+    32,
+    44,
+    136,
+    140,
+    54,
+    10,
+    28,
+    63,
+    66
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15674,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:43:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "purewallmx.com",
+  "produit": "Purewall Removedor de moho",
+  "fiche": "https://purewallmx.com/products/purewall-removedor-de-moho",
+  "prix": 899,
+  "devise": "MXN",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 14,
+   "fiches": 3,
+   "creation": "2026-10-15",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    9,
+    16,
+    16
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15673,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:43:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "novapetchile.com",
+  "produit": "Zapatos Para Macota | Cuida Sus Patitas Con Amor",
+  "fiche": "https://novapetchile.com/products/zapatos-para-macota-cuida-sus-patitas-con-amor",
+  "prix": 12990,
+  "devise": "CLP",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 12,
+   "fiches": 4,
+   "creation": "2026-10-07",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15672,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:43:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nexusenterprisevn.myshopify.com",
+  "produit": "truly after shave serum",
+  "fiche": "https://nexusenterprisevn.myshopify.com/products/truly-after-shave-serum",
+  "prix": 29900,
+  "devise": "VES",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 19,
+   "fiches": 7,
+   "creation": "2026-09-20",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    13,
+    24,
+    76,
+    50,
+    13,
+    22,
+    25,
+    21
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15671,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:43:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "preevi-nature.com",
+  "produit": "NightCalm",
+  "fiche": "https://preevi-nature.com/products/nightcalm",
+  "prix": 29.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 18,
+   "fiches": 2,
+   "creation": "2026-10-01",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    10,
+    13,
+    16
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15670,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:43:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "shopeverwellus.com",
+  "produit": "The Lost Skill of Independence",
+  "fiche": "https://shopeverwellus.com/products/the-lost-skill-of-independence",
+  "prix": 4.95,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 26,
+   "fiches": 11,
+   "creation": "2026-10-05",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    12,
+    13,
+    18
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15669,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:43:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "bellatravelsco.shop",
+  "produit": "WRINKLE FREE 3 PIECE TRAVEL SET",
+  "fiche": "https://bellatravelsco.shop/products/womenstravelset",
+  "prix": 61.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 18,
+   "fiches": 1,
+   "creation": "2026-10-16",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    5,
+    18,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15667,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:43:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "andabonita.com",
+  "produit": "Botas altas Negras Manila (Caña elástica adaptable)",
+  "fiche": "https://andabonita.com/products/botas-altas-negras-6359",
+  "prix": 29.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 51,
+   "creation": "2026-08-26",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    3,
+    6,
+    9,
+    7,
+    9,
+    9,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15666,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:43:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "useaxen.store",
+  "produit": "Axen Chocoloate",
+  "fiche": "https://useaxen.store/products/axen-chocoloate",
+  "prix": 22.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 24,
+   "fiches": 1,
+   "creation": "2026-10-16",
+   "w1": "2026-05-18",
+   "visites": 0,
+   "courbe": [
+    5,
+    9,
+    15,
+    0,
+    8,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    13,
+    17,
+    23,
+    24
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15664,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:43:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "soldahl.dk",
+  "produit": "Soldahl® Lugnhem refill 2 × 48 ml",
+  "fiche": "https://soldahl.dk/products/soldahl-lugnhem-refill",
+  "prix": 199,
+  "devise": "DKK",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 13,
+   "fiches": 136,
+   "creation": "2026-10-13",
+   "w1": "2026-11-09",
+   "visites": 0,
+   "courbe": [
+    19
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15661,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:43:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "feltra.de",
+  "produit": "Feltra Magnesium-Pflaster",
+  "fiche": "https://feltra.de/products/feltra-magnesium-pflaster",
+  "prix": 59.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 21,
+   "fiches": 8,
+   "creation": "2026-09-18",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    154,
+    5,
+    15,
+    26
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15660,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:43:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "czystycug.pl",
+  "produit": "Czysty Cug – proszek do wypalania sadzy z pieca i kominka",
+  "fiche": "https://czystycug.pl/products/proszek-do-usuwania-sadzy",
+  "prix": 49.99,
+  "devise": "PLN",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 18,
+   "fiches": 1,
+   "creation": "2026-10-15",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    14,
+    9,
+    12,
+    18,
+    18
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15658,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:43:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lavinia.fi",
+  "produit": "Sydänrannekoru – Äiti ja tytär",
+  "fiche": "https://lavinia.fi/products/sydanrannekoru-aiti-ja-tytar",
+  "prix": 27.5,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 11,
+   "fiches": 1,
+   "creation": "2026-10-12",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    8,
+    10,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15656,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:43:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tiendamaocol.shop",
+  "produit": "Pack de 2 medusas solares · 7 colores",
+  "fiche": "https://tiendamaocol.shop/products/lamparas-solares-medusa-7-colores",
+  "prix": 99900,
+  "devise": "COP",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 27,
+   "fiches": 27,
+   "creation": "2026-08-24",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    12,
+    5,
+    0,
+    4,
+    10,
+    22
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15655,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:43:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "getswae.com",
+  "produit": "Skin Twin CC Serum",
+  "fiche": "https://getswae.com/products/skin-twin-cc-serum",
+  "prix": 39.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 11,
+   "fiches": 2,
+   "creation": "2026-10-13",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    8,
+    2,
+    0,
+    4,
+    6
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15654,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T11:43:22+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
