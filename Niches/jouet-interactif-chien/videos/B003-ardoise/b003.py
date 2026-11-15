@@ -487,6 +487,11 @@ def tirer(pid, dry=False):
     return f'{pid} : ' + attendre(t, sortie)
 
 
+# 15/11 : S07 (0,8 s, la source bouge à peine) : deux tirages Grok ratés (bras qui traverse, puis tête qui se retourne) ->
+# images refaites par flux optique entre les clés 539 et 563 (gratuit, comme B001 v3 P2).
+CLES_SEULES = {'S07': [(539, 563)]}
+
+
 def images_plan(pid):
     _, a, b, *_ = plan(pid); ks = cles_plan(pid)
     with av.open(str(CLIPS / f'{pid}-plan.mp4')) as c:
@@ -498,6 +503,14 @@ def images_plan(pid):
         out.append(Image.fromarray(np.clip(im, 0, 255).astype(np.uint8)))
     out[0] = Image.open(CLES / f'cle-{ks[0]:04d}.png').convert('RGB')
     out[-1] = Image.open(CLES / f'cle-{ks[-1]:04d}.png').convert('RGB')
+    for d0, d1 in CLES_SEULES.get(pid, []):   # passages refaits par flux optique entre les clés, sans Grok
+        cs = [k for k in ks if d0 <= k <= d1]
+        for i in range(d0, d1 + 1):
+            j = max(n for n in range(len(cs)) if cs[n] <= i)
+            if cs[j] == i: out[i - a] = Image.open(CLES / f'cle-{i:04d}.png').convert('RGB'); continue
+            A = np.asarray(Image.open(CLES / f'cle-{cs[j]:04d}.png').convert('RGB'), dtype=np.float32)
+            B = np.asarray(Image.open(CLES / f'cle-{cs[j + 1]:04d}.png').convert('RGB'), dtype=np.float32)
+            out[i - a] = Image.fromarray(np.clip(interp.intermediaire(A, B, (i - cs[j]) / (cs[j + 1] - cs[j])), 0, 255).astype(np.uint8))
     return a, out
 
 
