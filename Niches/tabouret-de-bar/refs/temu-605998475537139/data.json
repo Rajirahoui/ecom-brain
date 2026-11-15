@@ -1,0 +1,286 @@
+{
+ "url": "https://www.temu.com/fr/tabourets-de-bar--en-chenille-lot-de-2-tabourets-de-cuisine-avec--ouvert-incurv%C3%A9-et-pieds-en-m%C3%A9tal-tabourets-de-comptoir-de--rembourr%C3%A9s-chaises-de-bar--accoudoirs-hauteur-d-assise-68-cm-pour-%C3%AElot-de-cuisine-pub-maison-et-bistro-g-605998475537139.html",
+ "goodsId": 605998475537139,
+ "name": "Tabourets de bar modernes en chenille, lot de 2, tabourets de cuisine avec dossier ouvert incurvé et pieds en métal, tabourets de comptoir de petit-déjeuner rembourrés, chaises de bar sans accoudoirs, hauteur d'assise 68 cm pour îlot de cuisine, pub maison et bistro",
+ "price": "112,89€",
+ "sold": "80 ventes",
+ "gallery": [
+  "https://img.kwcdn.com/product/fancy/dc342c45-d5da-4b06-87ae-0642f4867c52.jpg",
+  "https://img.kwcdn.com/product/fancy/d262f347-ebc0-4a78-a17d-374390eca8f0.jpg",
+  "https://img.kwcdn.com/product/fancy/a0505106-9a8a-4276-b9ac-d173fdabe597.jpg",
+  "https://img.kwcdn.com/product/fancy/c0ccf670-7791-403b-97c4-a2cf2a43f1dd.jpg",
+  "https://img.kwcdn.com/product/fancy/e5c1cd26-aae6-430d-80b2-5378fcd76fc5.jpg",
+  "https://img.kwcdn.com/product/fancy/ce7be5e1-d3b5-4792-b7f1-a847a0432764.jpg",
+  "https://img.kwcdn.com/product/fancy/dc342c45-d5da-4b06-87ae-0642f4867c52.jpg",
+  "https://img.kwcdn.com/product/fancy/23103e5b-292a-4c03-9221-a50e930b073b.jpg",
+  "https://img.kwcdn.com/product/fancy/7695c9bb-a9b0-41f2-ab79-41b85fccff97.jpg",
+  "https://img.kwcdn.com/product/fancy/169fac5e-25e8-47ab-a716-ec6dfb3d8047.jpg",
+  "https://img.kwcdn.com/product/fancy/613030f2-9dcc-4d4c-bf12-72c6b51fbaf1.jpg",
+  "https://img.kwcdn.com/product/fancy/6d79a933-aa43-45ec-9508-052f9330ca2c.jpg",
+  "https://img.kwcdn.com/product/fancy/015b995d-3cd3-4d7e-a1ad-8353ed27df34.jpg",
+  "https://img.kwcdn.com/product/fancy/2fab4af6-6f5c-4424-af84-8e91874e94e5.jpg",
+  "https://img.kwcdn.com/product/fancy/cad4e1f5-a78b-498d-97e2-43f9f444e1f8.jpg",
+  "https://img.kwcdn.com/b-product-video-frame-img/0443be1251d40d81b67d64234e953acefa282ba7.temu.000001.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Métal",
+    "Chenille"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Ovale"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Matériau du siège",
+   "values": [
+    "Tissu"
+   ],
+   "refPid": 684,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Caractéristiques du tabouret de bar",
+   "values": [
+    "Sans bras"
+   ],
+   "refPid": 685,
+   "referenceId": 0
+  },
+  {
+   "key": "Matériau du cadre",
+   "values": [
+    "Métal"
+   ],
+   "refPid": 186,
+   "referenceId": 0
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Moderne"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Non"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Marque",
+   "values": [
+    "QUACOSIE"
+   ],
+   "refPid": 1960,
+   "referenceId": 1000009329002
+  },
+  {
+   "key": "Propriétés de la batterie",
+   "values": [
+    "Sans batterie"
+   ],
+   "refPid": 2153,
+   "referenceId": 0
+  },
+  {
+   "key": "Assemblé ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 6495,
+   "referenceId": 0
+  },
+  {
+   "key": "Niveau de ressort à gaz",
+   "values": [
+    "Sans tige de levage de gaz"
+   ],
+   "refPid": 7973,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "85M2V5XW57"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "Zhejiang, China"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "img": "https://img.kwcdn.com/product/fancy/14d3d5af-468f-40d1-84d6-9e12690c4103.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/09f3dc9a-2d0a-4b53-a735-06517c4cad67.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/4ed0be65-073d-4f0f-84c5-c9f09d8756fc.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/0afa777c-e5be-425a-a168-b0c04e705a35.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/77932292-96c3-416e-a209-7f1cca0551cb.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/abc7171c-89a7-4c6a-8125-caa9ef39bf3e.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/a9edf499-573f-4cda-a3f7-1dbd188a535b.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/c1d10765-d991-4346-98f1-98c20cb6cacc.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/4e2fee4a-4528-46a8-9bcc-0324d7310445.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/442afc0d-56b8-449c-835e-cda7f6fc1b88.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/2336997e-eccf-4c4e-a8b4-3eb22d90ee11.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/b215f325-e797-4904-9293-a2b20ffd409e.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/ea80d3c6-db80-411a-9506-3d8bca5fe658.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/39a1548d-adc3-4440-8aef-2d1a939923de.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/f45e9552-f93d-4a25-bd70-0134f1def26d.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/6de1e737-e976-4577-86aa-dd379d155202.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/80b3e1e7-51e9-457b-bd22-2fe3ea2e953e.jpg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:Gris foncé",
+   "price": "112,89€",
+   "stock": 22
+  },
+  {
+   "spec": "Couleur:Crème",
+   "price": "108,88€",
+   "stock": 0
+  },
+  {
+   "spec": "Couleur:Kaki",
+   "price": "119,33€",
+   "stock": 0
+  },
+  {
+   "spec": "Couleur:Vert",
+   "price": "114,79€",
+   "stock": 0
+  },
+  {
+   "spec": "Couleur:【Brun】",
+   "price": "118,65€",
+   "stock": 0
+  }
+ ],
+ "review": {
+  "num": 17,
+  "score": 4.5,
+  "boutique_num": 56,
+  "boutique_score": 4.8
+ },
+ "reviews": [
+  {
+   "score": 5,
+   "texte": "Ils sont super ! Les pieds sont réglables en plus. Confortable et très belle couleur",
+   "nom": "ce***li",
+   "date": "le 31 oct. 2026",
+   "variante": "Kaki",
+   "photos": [],
+   "goodsId": "605998475537139"
+  },
+  {
+   "score": 5,
+   "texte": "Super rien à dire je suis satisfaite de mon achat, chaise très confortable.",
+   "nom": "Me***sa",
+   "date": "le 10 sept. 2026",
+   "variante": "Crème",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/2115234276c/ea1895cc-dfe6-4dfd-8f04-d99dd505012d_938x1200.jpeg"
+   ],
+   "goodsId": "605998475537139"
+  },
+  {
+   "score": 5,
+   "texte": "Belle belle belle veramente ,, sembrano di alto design ,, sono contentissimo per i sgabelli, tempi di consegna ed tutto il resto ,, grazie",
+   "nom": "38***82",
+   "date": "le 19 août 2026",
+   "variante": "Vert",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/21f0663c50/7892ddec-955c-42f1-9256-1f5977369438_900x1200.jpeg",
+    "https://rewimg-eu.kwcdn.com/review-image/21f0663c50/3393796c-e0bc-4328-bf89-601f1eb47073_900x1200.jpeg",
+    "https://rewimg-eu.kwcdn.com/review-image/21f0663c50/58d7726c-9962-4fe4-af28-be6287be659a_900x1200.jpeg",
+    "https://rewimg-eu.kwcdn.com/review-image/21f0663c50/5b5a6677-0d7a-402d-b809-66f003c372a7_900x1200.jpeg"
+   ],
+   "goodsId": "605998475537139"
+  },
+  {
+   "score": 5,
+   "texte": "Belle belle belle veramente ,, sembrano di alto design ,, sono contentissimo per i sgabelli, tempi di consegna ed tutto il resto ,, grazie",
+   "nom": "38***82",
+   "date": "le 19 août 2026",
+   "variante": "Vert",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/21f0663c50/fc2c05e5-7cf4-4245-bb16-877ac3c6dffc_900x1200.jpeg",
+    "https://rewimg-eu.kwcdn.com/review-image/21f0663c50/56112fcd-bbbb-44f9-9e73-aa70bc3948d5_900x1200.jpeg",
+    "https://rewimg-eu.kwcdn.com/review-image/21f0663c50/bbd6a180-0958-400e-bf59-4813ab60d11d_900x1200.jpeg"
+   ],
+   "goodsId": "605998475537139"
+  }
+ ]
+}
