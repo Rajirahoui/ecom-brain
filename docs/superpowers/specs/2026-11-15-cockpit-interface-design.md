@@ -185,6 +185,18 @@ Chaque étape est utilisable seule.
 
 Serveur à soi (VPS ou Mac mini toujours allumé), pas Vercel. Vault synchronisé par git, Playwright avec un navigateur sur le serveur, connexion par compte, rôles, pgvector, clé API Anthropic. Les extensions utilisées par Raji (MCP, skills) se réinstallent sur le serveur depuis la même config.
 
+## 10. Révision du 2026-11-15 au soir : centralisé et gratuit
+
+Décidé par Raji le 2026-11-15 (soir). Cette section remplace les passages contraires des sections 2, 5 et 8.
+
+- **Un serveur central, pas le Mac.** Oracle Cloud « Always Free » (VM ARM `VM.Standard.A1.Flex`, 4 OCPU, 24 Go, Ubuntu 24.04). Vercel, Render et Netlify écartés : ni Chrome, ni agent long, ni disque. L'hébergement n'est plus un non-objectif de la V1. Repli si Oracle refuse : même design sur un petit serveur payant (Hetzner ARM).
+- **Tout sur la même machine** : app Next.js (plan 1 inchangé, `VAULT_DIR=/srv/vault`), worker des agents (processus séparé), SQLite, Chrome du Cockpit, scripts Python, jetons Shopify et ADC Google. Seuls 80, 443 et 22 (clé SSH) sont ouverts ; l'app, le port CDP et l'écran distant écoutent sur `127.0.0.1`.
+- **Accès** : HTTPS par Caddy sur un sous-domaine DuckDNS gratuit, mot de passe (`basic_auth` de Caddy) tant que Raji est seul. Comptes et rôles restent V2.
+- **Vault** : clone git partiel du dépôt GitHub sur le serveur, `git pull --ff-only` toutes les 5 minutes quand l'arbre est propre. Le bouton « Commiter » de la section 5.5 commite **et pousse** (sinon le Mac ne voit jamais le travail du serveur) ; le reste de la règle tient : une action ne commite jamais seule.
+- **IA** : abonnement Claude de Raji par jeton `claude setup-token` (`CLAUDE_CODE_OAUTH_TOKEN`), 0 € en plus, quotas partagés avec ses sessions terminal. Clé API obligatoire dès qu'un autre membre lance un agent (règle Anthropic). Les plafonds en dollars restent, sur le coût estimé que rend le SDK.
+- **Navigateur** : Chromium sur le serveur dans un écran virtuel, joignable par écran distant (noVNC) à travers un tunnel SSH, pour que Raji se connecte une fois. Le MCP Playwright de l'agent s'y rattache en CDP.
+- **Base vectorielle** : reste SQLite (`sqlite-vec` + FTS5) sur le serveur. Recherche **hybride** BM25 + vecteur fusionnée par RRF, reranker seulement après un échec mesuré, jeu d'évaluation de 30 questions. Principes tirés du corpus Benoit Ferrere (`~/Downloads/benoit-ferrere-rag`) : filtre avant classement, passages récupérés traités comme données et jamais comme instructions, test d'injection rejouable.
+
 ## 9. Design (passe suivante)
 
 Minimaliste façon Apple, blanc dominant, vert en seconde couleur inspiré de TrendTrack, mobile pensé en même temps (80 % du trafic de Raji est mobile, et l'équipe consultera au téléphone). Fait après l'étape 6, sur des pages qui marchent déjà.

@@ -10,7 +10,7 @@
 
 **Spec:** `docs/superpowers/specs/2026-11-15-cockpit-interface-design.md` (sections 3, 5.2, 5.3, 5.4, étapes 1 et 2 de la section 6).
 
-**Plans suivants (hors de celui-ci) :** 2 Performance et Contenu (Shopify, GSC, caches) · 3 Réglages > Connexions et moteur d'actions (Agent SDK, validation, file) · 4 Base vectorielle et ⌘K · 5 Actions métier (audit, articles, recherche) · 6 Passe design.
+**Plans suivants (hors de celui-ci) :** 2 Performance et Contenu (Shopify, GSC, caches) · 3 Back : hébergement, moteur d'actions, cerveau (`2026-11-15-cockpit-plan-3-back-cerveau-hebergement.md`) · 5 Actions métier (audit, articles, recherche) · 6 Passe design.
 
 ## Global Constraints
 
