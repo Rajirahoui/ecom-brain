@@ -66,8 +66,13 @@ MAINS = ("(2) every hand becomes a MAN's hand (our man): slightly larger, fair s
          "nail polish (no orange, red or pink nails at all), no ring, no bracelet, no watch; a sleeve, where visible, is plain "
          "royal blue; every hand keeps exactly its movements and what it holds; there are exactly as many hands as in the original, "
          "in the same places: no extra hand, no head or face ever enters the frame.")
+# 15/11 23h : P01-P10 en UN morceau (9,2 s, 10 plans) a raté : sous-titres gardés partout, P02 avalé par P01 (144 cr perdus,
+# fichier edit-P01-P10.mp4 gardé mais plus lu). Refait en 4 morceaux courts, mêmes consignes (Raji : « oui monte à 570 »).
 MORCEAUX = {   # nom : (première image, dernière image, consigne, image de référence) — pas d'image de main (leçon B003 S04)
-    'P01-P10': (0, 276, DEBUT + MAINS + FIN, None),
+    'P01-P02': (0, 67, DEBUT + MAINS + FIN, None),
+    'P03-P05': (68, 148, DEBUT + MAINS + FIN, None),
+    'P06-P08': (149, 191, DEBUT + MAINS + FIN, None),
+    'P09-P10': (192, 276, DEBUT + MAINS + FIN, None),
     'P12': (373, 508, DEBUT + MAINS + FIN, None),
     'P19': (796, 827, DEBUT + MAINS + FIN, None),
     'P21': (869, 933, DEBUT + MAINS + FIN, None),
