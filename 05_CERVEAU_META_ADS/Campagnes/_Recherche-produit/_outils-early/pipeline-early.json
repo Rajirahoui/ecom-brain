@@ -29157,10 +29157,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": -19499
  },
  {
   "domaine": "czystyfotel.pl",
@@ -30013,10 +30014,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": -19480
  },
  {
   "domaine": "getlazrtag.com",
@@ -33668,7 +33670,7 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
   "par": "coach-trendtrack",
-  "rang": -27987
+  "rang": -19456
  },
  {
   "domaine": "shelfpike.com",
@@ -92767,7 +92769,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -28453,
+  "rang": -19462,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:41:31+01:00",
   "par": "session principale (TT sans agent)"
@@ -124748,7 +124750,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1522,
+  "rang": -19471,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:15:09+01:00",
   "par": "session principale (TT sans agent)"
@@ -124906,7 +124908,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1526,
+  "rang": -19469,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:15:09+01:00",
   "par": "session principale (TT sans agent)"
@@ -124935,7 +124937,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -28454,
+  "rang": -19463,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:15:09+01:00",
   "par": "session principale (TT sans agent)"
@@ -133122,7 +133124,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1811,
+  "rang": -19466,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:19:22+01:00",
   "par": "session principale (TT sans agent)"
@@ -142709,7 +142711,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -27999,
+  "rang": -19459,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T03:03:56+01:00",
   "par": "session principale (TT sans agent)"
@@ -142734,7 +142736,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -27998,
+  "rang": -19458,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T03:03:56+01:00",
   "par": "session principale (TT sans agent)"
@@ -142906,7 +142908,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -27991,
+  "rang": -19457,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T03:03:56+01:00",
   "par": "session principale (TT sans agent)"
@@ -144970,7 +144972,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -26500,
+  "rang": -19474,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T04:19:34+01:00",
   "par": "session principale (TT sans agent)"
@@ -157079,5 +157081,227 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T08:29:19+01:00",
   "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ceylarae.com",
+  "produit": "Ceylarae Ceylon Cinnamon Softgels",
+  "fiche": "https://ceylarae.com/products/ceylarae-ceylon-cinnamon",
+  "prix": 39.99,
+  "devise": "USD",
+  "niche": "Beauty & Care",
+  "passe": "C15 Beauté (fin)",
+  "tt": {
+   "ads": 69,
+   "fiches": 5,
+   "creation": "2026-10-14",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    86,
+    12,
+    38,
+    48
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -19497,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T08:33:27+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nordichigh.fi",
+  "produit": "Jalkahierontalaite Pro+™ 2.0",
+  "fiche": "https://nordichigh.fi/products/jalkahierontalaite",
+  "prix": 279,
+  "devise": "EUR",
+  "niche": "Beauty & Care",
+  "passe": "C15 Beauté (fin)",
+  "tt": {
+   "ads": 69,
+   "fiches": 25,
+   "creation": "2026-08-19",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    13,
+    21,
+    19,
+    48,
+    57
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -19496,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T08:33:27+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mysolus.shop",
+  "produit": "Solus™ Universal Flare Care",
+  "fiche": "https://mysolus.shop/products/solus-universal-flare-care",
+  "prix": 32.99,
+  "devise": "USD",
+  "niche": "Beauty & Care",
+  "passe": "C15 Beauté (fin)",
+  "tt": {
+   "ads": 69,
+   "fiches": 1,
+   "creation": "2026-09-16",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    2,
+    1,
+    0,
+    2,
+    2,
+    7,
+    12,
+    27,
+    47
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -19495,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T08:33:27+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "claireandsusan.com",
+  "produit": "Maisie | Asymmetric Velvet Top",
+  "fiche": "https://claireandsusan.com/products/maisie-asymmetric-velvet-top",
+  "prix": 40.95,
+  "devise": "GBP",
+  "niche": "Beauty & Care",
+  "passe": "C15 Beauté (fin)",
+  "tt": {
+   "ads": 69,
+   "fiches": 716,
+   "creation": "2026-10-27",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    8,
+    20,
+    48
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -19491,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T08:33:27+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "miamoura.com",
+  "produit": "Bel London, Argan, Cremesheen, Ruj cremos, 11, 3.3 g",
+  "fiche": "https://miamoura.com/products/bel-london-argan-cremesheen-cream-lipstick-11-3-3-g",
+  "prix": 41,
+  "devise": "RON",
+  "niche": "Beauty & Care",
+  "passe": "C15 Beauté (fin)",
+  "tt": {
+   "ads": 68,
+   "fiches": 16443,
+   "creation": "2026-08-26",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    9,
+    10,
+    10,
+    35,
+    58,
+    66
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -19490,
+  "statut": "rejete",
+  "ajoute_le": "2026-11-15T08:33:27+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "revendeur de marques cosmétiques (16 443 produits)"
+ },
+ {
+  "domaine": "peachmaple.com",
+  "produit": "Peach Maple Amla Superfruit Extract",
+  "fiche": "https://peachmaple.com/products/amla-superfruit-extract",
+  "prix": 34.95,
+  "devise": "USD",
+  "niche": "Beauty & Care",
+  "passe": "C15 Beauté (fin)",
+  "tt": {
+   "ads": 64,
+   "fiches": 8,
+   "creation": "2026-10-20",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    40,
+    46,
+    64
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -19472,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T08:33:27+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "prettle.com",
+  "produit": "Stylo vernis Prettle · Cerise",
+  "fiche": "https://prettle.com/products/stylo-vernis-cerise",
+  "prix": 19.95,
+  "devise": "EUR",
+  "niche": "Beauty & Care",
+  "passe": "C15 Beauté (fin)",
+  "tt": {
+   "ads": 60,
+   "fiches": 19,
+   "creation": "2026-10-24",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    14,
+    39
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -19461,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T08:33:27+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kickdept.co",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "AUD",
+  "niche": "Beauty & Care",
+  "passe": "C15 Beauté (fin)",
+  "tt": {
+   "ads": 60,
+   "fiches": 25001,
+   "creation": "2026-10-03",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    35,
+    19,
+    75,
+    103
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -19460,
+  "statut": "rejete",
+  "ajoute_le": "2026-11-15T08:33:27+01:00",
+  "par": "session principale (TT sans agent)",
+  "note": "marketplace 25 001 produits (revendeur)"
  }
 ]
