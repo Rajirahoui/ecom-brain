@@ -98197,7 +98197,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 738,
+  "rang": -17564,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T18:52:58+01:00",
   "par": "session principale (TT sans agent)"
@@ -99531,7 +99531,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 785,
+  "rang": -17590,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:05:23+01:00",
   "par": "session principale (TT sans agent)"
@@ -99559,7 +99559,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 786,
+  "rang": -17563,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:05:23+01:00",
   "par": "session principale (TT sans agent)"
@@ -103392,7 +103392,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 917,
+  "rang": -17577,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:31:51+01:00",
   "par": "session principale (TT sans agent)"
@@ -104484,7 +104484,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 955,
+  "rang": -17596,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:36:27+01:00",
   "par": "session principale (TT sans agent)"
@@ -104510,7 +104510,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 956,
+  "rang": -17589,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:36:27+01:00",
   "par": "session principale (TT sans agent)"
@@ -104536,7 +104536,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 957,
+  "rang": -17560,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:36:27+01:00",
   "par": "session principale (TT sans agent)"
@@ -104569,7 +104569,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 958,
+  "rang": -17558,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:36:27+01:00",
   "par": "session principale (TT sans agent)"
@@ -104596,7 +104596,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 959,
+  "rang": -17557,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:36:27+01:00",
   "par": "session principale (TT sans agent)"
@@ -106760,7 +106760,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1033,
+  "rang": -17592,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:55:28+01:00",
   "par": "session principale (TT sans agent)"
@@ -107390,7 +107390,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1056,
+  "rang": -17565,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T20:00:25+01:00",
   "par": "session principale (TT sans agent)"
@@ -130278,7 +130278,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1710,
+  "rang": -17595,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:56:28+01:00",
   "par": "session principale (TT sans agent)"
@@ -130304,7 +130304,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1711,
+  "rang": -17584,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:56:28+01:00",
   "par": "session principale (TT sans agent)"
@@ -130335,7 +130335,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1712,
+  "rang": -17583,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:56:28+01:00",
   "par": "session principale (TT sans agent)"
@@ -130362,7 +130362,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1713,
+  "rang": -17581,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:56:28+01:00",
   "par": "session principale (TT sans agent)"
@@ -130391,7 +130391,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1714,
+  "rang": -17559,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:56:28+01:00",
   "par": "session principale (TT sans agent)"
@@ -130420,7 +130420,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1715,
+  "rang": -17555,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:56:28+01:00",
   "par": "session principale (TT sans agent)"
@@ -130448,7 +130448,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1716,
+  "rang": -17553,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:56:28+01:00",
   "par": "session principale (TT sans agent)"
@@ -160903,6 +160903,740 @@
   "rang": -17654,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T10:03:20+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "vestraclothes.com",
+  "produit": "ENTERIZO NOIR",
+  "fiche": "https://vestraclothes.com/products/enterizo-noir",
+  "prix": 149900,
+  "devise": "COP",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 4,
+   "creation": "2026-10-08",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    3,
+    4,
+    4,
+    14,
+    14,
+    13
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17600,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:08:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "rwp2iv-c2.myshopify.com",
+  "produit": "CREATINA CON MONOHIDRATO PARA MUJER - TONIFICA TU CUERPO SIN INFLARTE",
+  "fiche": "https://rwp2iv-c2.myshopify.com/products/creatina-con-monohidrato-para-mujer-tonifica-tu-cuerpo-sin-inflarte",
+  "prix": 99,
+  "devise": "PEN",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 3,
+   "creation": "2026-09-25",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17599,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:08:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "fitalvigotas.com",
+  "produit": "Lymphatic Drainage",
+  "fiche": "https://fitalvigotas.com/products/lymphatic-drainage",
+  "prix": 89,
+  "devise": "PEN",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 14,
+   "fiches": 3,
+   "creation": "2026-08-21",
+   "w1": "2026-08-24",
+   "visites": 0,
+   "courbe": [
+    2,
+    5,
+    4,
+    8,
+    10,
+    11,
+    14,
+    20,
+    22,
+    24,
+    22,
+    24,
+    17
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17598,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:08:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "navashop.store",
+  "produit": "PrincesaNavidad™ - Vestido Elegancia y Encanto Ref 304 - Niña Tallas 4 a 16",
+  "fiche": "https://navashop.store/products/001-ves-ele",
+  "prix": 122900,
+  "devise": "COP",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 17,
+   "fiches": 29,
+   "creation": "2026-10-06",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    15,
+    15,
+    18
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17597,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:08:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "altirox.store",
+  "produit": "Sostén Premium Sin Aros Oferta al 50%",
+  "fiche": "https://altirox.store/products/sujetador-altirox",
+  "prix": 24.9,
+  "devise": "CLP",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 13,
+   "fiches": 3,
+   "creation": "2026-09-03",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    2,
+    0,
+    0,
+    0,
+    3,
+    7,
+    4,
+    1,
+    2,
+    9
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17594,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:08:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "maisonbeautytr.com",
+  "produit": "Kojik Asit & C Vitamini Işıltı Maskesi",
+  "fiche": "https://maisonbeautytr.com/products/kojik-asit-c-vitamini-isilti-maskesi",
+  "prix": 899.99,
+  "devise": "TRY",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 13,
+   "fiches": 2,
+   "creation": "2026-10-18",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    12,
+    12,
+    15
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17593,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:08:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "shiqinuowear.com",
+  "produit": "Men’s Breathable Velvet-Swirl Mesh Trunks – 4-Pack",
+  "fiche": "https://shiqinuowear.com/products/men-s-breathable-velvet-swirl-mesh-trunks-4-pack",
+  "prix": 24.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 4,
+   "creation": "2026-10-20",
+   "w1": null,
+   "visites": 0,
+   "courbe": [
+    0,
+    2
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17591,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:08:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nightshiftjo.com",
+  "produit": "Nightshift 3D Sleep Mask",
+  "fiche": "https://nightshiftjo.com/products/nightshift-3d-sleep-mask",
+  "prix": 29.96,
+  "devise": "JOD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 2,
+   "creation": "2026-10-06",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    9,
+    9,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17588,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:08:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "trylyria.com",
+  "produit": "Lyria Complete — 4 Pillar Support",
+  "fiche": "https://trylyria.com/products/lyria-complete",
+  "prix": 49.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 20,
+   "fiches": 1,
+   "creation": "2026-09-30",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    7,
+    7,
+    0,
+    0,
+    8,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17587,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:08:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "wownutrition.cl",
+  "produit": "WOW Bariatric",
+  "fiche": "https://wownutrition.cl/products/wow-bariatric",
+  "prix": 19990,
+  "devise": "CLP",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 22,
+   "fiches": 10,
+   "creation": "2026-08-24",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    1,
+    4,
+    33,
+    7,
+    13,
+    19,
+    0,
+    0,
+    19
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17586,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:08:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "vyndex.myshopify.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "GNF",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 23,
+   "fiches": 8,
+   "creation": "2026-10-06",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    9,
+    4,
+    23,
+    16,
+    14
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17585,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:08:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "oceanovahub.co.uk",
+  "produit": "Nativity Advent Calendar – 24-day Buildable Christmas Nativity Set",
+  "fiche": "https://oceanovahub.co.uk/products/nativity-advent-calendar-24-day-buildable-christmas-nativity-set",
+  "prix": 29.99,
+  "devise": "GBP",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 21,
+   "fiches": 253,
+   "creation": "2026-08-31",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    32,
+    8,
+    8,
+    8,
+    28
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17582,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:08:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "dmcnails.com",
+  "produit": "Imperial Violet Press-On Nails – Purple Cat Eye & Gold Gems",
+  "fiche": "https://dmcnails.com/products/imperial-violet-purple-cat-eye-gold-gem-press-on-nails",
+  "prix": 293,
+  "devise": "HKD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 12,
+   "fiches": 141,
+   "creation": "2026-10-12",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    6,
+    7
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17580,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:08:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "elisasoler.com",
+  "produit": "Camille | Vestido mini azul marino efecto ante con cremallera",
+  "fiche": "https://elisasoler.com/products/camille",
+  "prix": 59.95,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 11,
+   "fiches": 62,
+   "creation": "2026-10-05",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    2,
+    1,
+    5,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17579,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:08:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lumeachile.store",
+  "produit": "LUMEA — Despierta con la Piel que Quieres Ver al Espejo",
+  "fiche": "https://lumeachile.store/products/lumea-despierta-con-la-piel-que-quieres-ver-al-espejo",
+  "prix": 29990,
+  "devise": "CLP",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 4,
+   "creation": "2026-10-04",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    4,
+    2,
+    5,
+    3,
+    17
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17576,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:08:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ldnamaste.com",
+  "produit": "Day & Night Hair Ritual · 2 × 120 ml",
+  "fiche": "https://ldnamaste.com/products/ritual-capilar-dia-noche",
+  "prix": 129.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 17,
+   "fiches": 25,
+   "creation": "2026-09-16",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    12,
+    31,
+    16,
+    6,
+    8,
+    10,
+    16
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17575,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:08:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "globistix.store",
+  "produit": "Knee Massager For Pain Relief",
+  "fiche": "https://globistix.store/products/knee-massager-for-pain-relief",
+  "prix": 149,
+  "devise": "AED",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 18,
+   "fiches": 63,
+   "creation": "2026-09-24",
+   "w1": "2026-09-21",
+   "visites": 0,
+   "courbe": [
+    7,
+    8,
+    16,
+    16,
+    16,
+    12,
+    10,
+    9
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17574,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:08:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "jumaha.store",
+  "produit": "Jumaha Vision One — AI Smart Glasses",
+  "fiche": "https://jumaha.store/products/jumaha-vision-one-ai-smart-glasses-for-travel-work-everyday-capture",
+  "prix": 49.9,
+  "devise": "GBP",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 15,
+   "fiches": 10,
+   "creation": "2026-09-18",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    4,
+    4,
+    7,
+    4,
+    0,
+    11,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17572,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:08:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "8bqi0h-45.myshopify.com",
+  "produit": "ATALANYADO MEGLEPETES NELKUL",
+  "fiche": "https://8bqi0h-45.myshopify.com/products/atalanyado-meglepetes-nelkul",
+  "prix": 0,
+  "devise": "ARS",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 6,
+   "creation": "2026-10-06",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    4,
+    11,
+    16,
+    2,
+    8,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17571,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:08:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "edvistore.com",
+  "produit": "Cuban (Gold) 12mm",
+  "fiche": "https://edvistore.com/products/cuban-gold-12mm",
+  "prix": 116.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 20,
+   "fiches": 691,
+   "creation": "2026-10-04",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    6,
+    2,
+    1,
+    20
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17569,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:08:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "somospawzy.store",
+  "produit": "Limador de uñas eléctrico Pawzy – Silencioso y con luz LED para perros y gatos",
+  "fiche": "https://somospawzy.store/products/limador-de-unas-electrico-pawzy-silencioso-y-con-luz-led-para-perros-y-gatos",
+  "prix": 29.9,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 3,
+   "creation": "2026-10-17",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    3,
+    2
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17567,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:08:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "zc4itt-7z.myshopify.com",
+  "produit": "مجموعة ساعتين نسائيتين أنيقتين – زوج بسعر ساعة واحدة",
+  "fiche": "https://zc4itt-7z.myshopify.com/products/%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9-%D8%B3%D8%A7%D8%B9%D8%AA%D9%8A%D9%86-%D9%86%D8%B3%D8%A7%D8%A6%D9%8A%D8%AA%D9%8A%D9%86-%D8%A3%D9%86%D9%8A%D9%82%D8%AA%D9%8A%D9%86-%D8%B2%D9%88%D8%AC-%D8%A8%D8%B3%D8%B9%D8%B1-%D8%B3%D8%A7%D8%B9%D8%A9-%D9%88%D8%A7%D8%AD%D8%AF%D8%A9",
+  "prix": 2900,
+  "devise": "DZD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 20,
+   "fiches": 14,
+   "creation": "2026-10-19",
+   "w1": "2026-10-26",
+   "visites": 1258,
+   "courbe": [
+    0,
+    8,
+    18,
+    13
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17566,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:08:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "try-aurvelia.com",
+  "produit": "Built-In Bra Comfort Shaper Tank",
+  "fiche": "https://try-aurvelia.com/products/built-in-bra-comfort-shaper-tank",
+  "prix": 49.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 29,
+   "fiches": 2,
+   "creation": "2026-10-17",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    4,
+    21
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17562,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:08:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "somosdiven.com",
+  "produit": "PureDiven Retinol + Berry",
+  "fiche": "https://somosdiven.com/products/purediven-retinol-berry",
+  "prix": 800,
+  "devise": "MXN",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 18,
+   "fiches": 6,
+   "creation": "2026-10-16",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    20,
+    31,
+    21
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17561,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:08:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "getlorvo.com",
+  "produit": "Pew Brick",
+  "fiche": "https://getlorvo.com/products/pew-brick",
+  "prix": 39.9,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 13,
+   "fiches": 4,
+   "creation": "2026-09-29",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    1,
+    4,
+    10,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17556,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:08:21+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "limplus.com.tr",
+  "produit": "LIM+ Bitkisel Karışım - Doğal ve Etkili Sağlık Desteği (50 ml)",
+  "fiche": "https://limplus.com.tr/products/lim-bitkisel-karisim-50-ml",
+  "prix": 549,
+  "devise": "TRY",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 15,
+   "fiches": 1,
+   "creation": "2026-10-13",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    7,
+    1,
+    10,
+    9,
+    14
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -17554,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T10:08:21+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
