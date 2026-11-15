@@ -29460,10 +29460,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": -14395
  },
  {
   "domaine": "elarune.store",
@@ -29662,10 +29663,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": -14364
  },
  {
   "domaine": "flayo.co.uk",
@@ -31593,10 +31595,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": -14361
  },
  {
   "domaine": "mais0n-nova.com",
@@ -33639,10 +33642,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": -14394
  },
  {
   "domaine": "sealnook.com",
@@ -34441,10 +34445,11 @@
    "visites": null,
    "courbe": []
   },
-  "priorite": "basse",
+  "priorite": "coachs",
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
-  "par": "coach-trendtrack"
+  "par": "coach-trendtrack",
+  "rang": -14373
  },
  {
   "domaine": "the-stravon.online",
@@ -104105,7 +104110,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 941,
+  "rang": -14393,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:31:51+01:00",
   "par": "session principale (TT sans agent)"
@@ -107115,7 +107120,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1045,
+  "rang": -14397,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:55:28+01:00",
   "par": "session principale (TT sans agent)"
@@ -131579,7 +131584,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1755,
+  "rang": -14378,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:07:28+01:00",
   "par": "session principale (TT sans agent)"
@@ -134299,7 +134304,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1851,
+  "rang": -14391,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:24:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -134463,7 +134468,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1857,
+  "rang": -14367,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:24:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -134617,7 +134622,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1862,
+  "rang": -14356,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:24:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -134670,7 +134675,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1864,
+  "rang": -14355,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:24:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -186151,7 +186156,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -14782,
+  "rang": -14370,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T12:43:23+01:00",
   "par": "session principale (TT sans agent)"
@@ -186749,6 +186754,516 @@
   "rang": -14474,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T12:58:16+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "momevu.com",
+  "produit": "Momevu Gen 1",
+  "fiche": "https://momevu.com/products/momevu-gen-1",
+  "prix": 299,
+  "devise": "AUD",
+  "niche": "Electronics & Tech",
+  "passe": "C30 Électronique 10-29 p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 2,
+   "creation": "2026-08-30",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    7,
+    8
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14400,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T13:03:50+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "bestklick-shop.myshopify.com",
+  "produit": "Fini la Corvée du Ménage : Découvrez la Brosse Électrique Rotative Sans Fil 9-en-1 ! 🎁 BONUS OFFERT",
+  "fiche": "https://bestklick-shop.myshopify.com/products/fini-la-corvee-du-menage-decouvrez-la-brosse-electrique-rotative-sans-fil-9-en-1-%F0%9F%8E%81-bonus-offert",
+  "prix": 19900,
+  "devise": "XOF",
+  "niche": "Electronics & Tech",
+  "passe": "C30 Électronique 10-29 p suivante",
+  "tt": {
+   "ads": 14,
+   "fiches": 35,
+   "creation": "2026-11-02",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    10,
+    5
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14398,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T13:03:50+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "yourveyora.com",
+  "produit": "Silicone Steering Wheel Cover",
+  "fiche": "https://yourveyora.com/products/silicone-steering-wheel-cover",
+  "prix": 38.99,
+  "devise": "USD",
+  "niche": "Electronics & Tech",
+  "passe": "C30 Électronique 10-29 p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 1,
+   "creation": "2026-09-15",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    2,
+    0,
+    9,
+    7,
+    0,
+    1,
+    7,
+    4,
+    4
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14396,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T13:03:50+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mytooni.com",
+  "produit": "Custom TOONI – 3D Figurine",
+  "fiche": "https://mytooni.com/products/custom-tooni-figurine-from-photo",
+  "prix": 89.9,
+  "devise": "EUR",
+  "niche": "Electronics & Tech",
+  "passe": "C30 Électronique 10-29 p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 1,
+   "creation": "2026-09-27",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    34,
+    35,
+    30,
+    2
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14392,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T13:03:50+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "1tekac-20.myshopify.com",
+  "produit": "Handcrafted Natural Stone Bracelet, Original Gemstone Beads, Minimalist Couple Jewelry",
+  "fiche": "https://1tekac-20.myshopify.com/products/handcrafted-natural-stone-bracelet-original-gemstone-beads-minimalist-couple-jewelry",
+  "prix": 90000,
+  "devise": "UGX",
+  "niche": "Electronics & Tech",
+  "passe": "C30 Électronique 10-29 p suivante",
+  "tt": {
+   "ads": 27,
+   "fiches": 214,
+   "creation": "2026-09-04",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    1,
+    2,
+    3,
+    3,
+    6,
+    9,
+    11,
+    14,
+    11,
+    26,
+    27
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14388,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T13:03:50+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "frequenvia.com",
+  "produit": "Frequenvia PEMF & Sonido",
+  "fiche": "https://frequenvia.com/products/generador-de-frecuencias-frequenvia-pemf-y-sonido",
+  "prix": 94.9,
+  "devise": "EUR",
+  "niche": "Electronics & Tech",
+  "passe": "C30 Électronique 10-29 p suivante",
+  "tt": {
+   "ads": 17,
+   "fiches": 2,
+   "creation": "2026-08-27",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    8,
+    2,
+    3,
+    3,
+    12,
+    16,
+    16,
+    15,
+    16,
+    14,
+    14
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14387,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T13:03:50+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "shopduromax.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Electronics & Tech",
+  "passe": "C30 Électronique 10-29 p suivante",
+  "tt": {
+   "ads": 12,
+   "fiches": null,
+   "creation": "2026-09-17",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    4,
+    4,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14386,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T13:03:50+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "zelio44.myshopify.com",
+  "produit": "Tondeuse Professionnelle",
+  "fiche": "https://zelio44.myshopify.com/products/tondeuse-professionnelle",
+  "prix": 195000,
+  "devise": "GNF",
+  "niche": "Electronics & Tech",
+  "passe": "C30 Électronique 10-29 p suivante",
+  "tt": {
+   "ads": 22,
+   "fiches": 12,
+   "creation": "2026-10-18",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    12,
+    21
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14385,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T13:03:50+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "originafricaa.myshopify.com",
+  "produit": "Aspirateur à main sans fil puisance toute-en-un gn",
+  "fiche": "https://originafricaa.myshopify.com/products/aspirateur-a-main-sans-fil-puisance-toute-en-un-mal",
+  "prix": 459000,
+  "devise": "GNF",
+  "niche": "Electronics & Tech",
+  "passe": "C30 Électronique 10-29 p suivante",
+  "tt": {
+   "ads": 23,
+   "fiches": 13,
+   "creation": "2026-09-06",
+   "w1": "2026-09-07",
+   "visites": 0,
+   "courbe": [
+    12,
+    9,
+    7,
+    13,
+    9,
+    8,
+    5,
+    1,
+    8,
+    18
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14382,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T13:03:50+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kinvona.com",
+  "produit": "Kinvona MeasurePro — Digital Tape Measure",
+  "fiche": "https://kinvona.com/products/kinvona-measurepro",
+  "prix": 119.99,
+  "devise": "USD",
+  "niche": "Electronics & Tech",
+  "passe": "C30 Électronique 10-29 p suivante",
+  "tt": {
+   "ads": 17,
+   "fiches": 7,
+   "creation": "2026-09-23",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    2,
+    1,
+    7,
+    1,
+    1,
+    7,
+    21,
+    16
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14379,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T13:03:50+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "aichuna.shop",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Electronics & Tech",
+  "passe": "C30 Électronique 10-29 p suivante",
+  "tt": {
+   "ads": 21,
+   "fiches": null,
+   "creation": "2026-11-04",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    21,
+    27
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14375,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T13:03:50+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "kargot7.myshopify.com",
+  "produit": "picador de verduras",
+  "fiche": "https://kargot7.myshopify.com/products/picador-de-verduras",
+  "prix": 249,
+  "devise": "BOB",
+  "niche": "Electronics & Tech",
+  "passe": "C30 Électronique 10-29 p suivante",
+  "tt": {
+   "ads": 17,
+   "fiches": 16,
+   "creation": "2026-09-15",
+   "w1": "2026-09-21",
+   "visites": 520,
+   "courbe": [
+    6,
+    24,
+    24,
+    23,
+    23,
+    14,
+    16,
+    18
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14371,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T13:03:50+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "gadgetland.ma",
+  "produit": "Pack de 3 Trackers Nut 2 – Tracker Bluetooth anti-perte",
+  "fiche": "https://gadgetland.ma/products/nut-2-tracker-bluetooth-anti-perte",
+  "prix": 189,
+  "devise": "MAD",
+  "niche": "Electronics & Tech",
+  "passe": "C30 Électronique 10-29 p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 4,
+   "creation": "2026-10-23",
+   "w1": "2026-10-26",
+   "visites": 423,
+   "courbe": [
+    5,
+    8,
+    9
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14369,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T13:03:50+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "1k3g6p-qm.myshopify.com",
+  "produit": "Vinoap",
+  "fiche": "https://1k3g6p-qm.myshopify.com/products/vinoap",
+  "prix": 1200,
+  "devise": "TRY",
+  "niche": "Electronics & Tech",
+  "passe": "C30 Électronique 10-29 p suivante",
+  "tt": {
+   "ads": 17,
+   "fiches": 1,
+   "creation": "2026-10-25",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    2,
+    8,
+    17
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14363,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T13:03:50+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "ddrelief.store",
+  "produit": "D&D Relief",
+  "fiche": "https://ddrelief.store/products/rolling-massager",
+  "prix": 349,
+  "devise": "AED",
+  "niche": "Electronics & Tech",
+  "passe": "C30 Électronique 10-29 p suivante",
+  "tt": {
+   "ads": 12,
+   "fiches": 5,
+   "creation": "2026-08-30",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    1,
+    2,
+    5,
+    11,
+    13,
+    15,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14362,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T13:03:50+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "mercaone.es",
+  "produit": "Cámara de seguridad inalámbrica adaptador bombilla",
+  "fiche": "https://mercaone.es/products/camara-de-seguridad-inalambrica-adaptador-bombilla",
+  "prix": 29.99,
+  "devise": "EUR",
+  "niche": "Electronics & Tech",
+  "passe": "C30 Électronique 10-29 p suivante",
+  "tt": {
+   "ads": 16,
+   "fiches": 84,
+   "creation": "2026-09-05",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    19,
+    46,
+    20,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14358,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T13:03:50+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "noellux.pl",
+  "produit": "Noellux™ – Projektor Świąteczny LED",
+  "fiche": "https://noellux.pl/products/noellux%E2%84%A2-projektor-swiateczny-led",
+  "prix": 149.99,
+  "devise": "PLN",
+  "niche": "Electronics & Tech",
+  "passe": "C30 Électronique 10-29 p suivante",
+  "tt": {
+   "ads": 20,
+   "fiches": 2,
+   "creation": "2026-10-29",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    6,
+    1,
+    13
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14354,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T13:03:50+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "thegulfbasket.shop",
+  "produit": "Bakhoor Electric Incense Burner & Hair Fragrance Comb – 2-in-1 Portable",
+  "fiche": "https://thegulfbasket.shop/products/bakhoor-electric-incense-burner-hair-fragrance-comb-2-in-1-portable",
+  "prix": 110,
+  "devise": "AED",
+  "niche": "Electronics & Tech",
+  "passe": "C30 Électronique 10-29 p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 163,
+   "creation": "2026-09-23",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    10,
+    10,
+    10,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -14353,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T13:03:50+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
