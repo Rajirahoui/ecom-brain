@@ -39,7 +39,7 @@ Rien derrière le dos : ce siège haut se résume à une assise et des pieds. Po
 
 ## Le tabouret de bar sans dossier d'appoint
 
-Ces tabourets hauts portent dans leur nom ce qui leur manque : pas de dossier, rien qu'une assise et des pieds, et ils se replient. En bambou à 61 cm, en résine noire ou effet rotin à 80 cm, ils servent de siège d'**appoint**. On les sort pour l'**apéritif** entre amis, on les replie ensuite. Les modèles à 80 cm accompagnent une table haute de 105 à 110 cm, dedans comme dehors.
+Ce qui leur manque leur donne leur nom : aucun dossier sur ces tabourets hauts, rien qu'une assise et des pieds. En bambou à 61 cm, en résine noire ou effet rotin à 80 cm, ils servent de siège d'**appoint**. On les sort pour l'**apéritif** entre amis, on les replie ensuite. Les modèles à 80 cm accompagnent une table haute de 105 à 110 cm, dedans comme dehors.
 
 ## Combien de tabourets de bar sans dossier sous un comptoir ?
 

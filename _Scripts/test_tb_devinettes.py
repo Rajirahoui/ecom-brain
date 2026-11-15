@@ -79,3 +79,12 @@ def test_equivalences_exactes_du_francais():
 
 def test_une_essence_de_bois_vaut_bois():
     assert dv.verdict("Tabouret de bar scandinave blanc avec pieds en hêtre\n…", ["tabouret", "bar", "blanc", "bois"]) == "devine"
+
+
+def test_fauteuil_de_bar_vaut_tabouret_avec_accoudoir_et_seulement_lui():
+    # Décision de Raji (15/11) : « fauteuil de bar » = tabouret de bar avec accoudoirs, sur cette page seulement.
+    mots = dv.mots_cles("tabouret-de-bar-avec-accoudoir")
+    assert dv.verdict("Fauteuil de bar haut pour jardin\n…", mots) == "devine"
+    assert dv.verdict("Un fauteuil de jardin\n…", mots) != "devine"                       # la hauteur de bar reste exigée
+    assert dv.verdict("Fauteuil de bar\n…", dv.mots_cles("tabouret-de-bar-velours")) != "devine"
+    assert dv.verdict("Fauteuil de bar\n…", dv.mots_cles("chaise-de-bar-avec-accoudoir")) != "devine"

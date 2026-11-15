@@ -107,6 +107,8 @@ def verdict(reponse: str, mots: list[str]) -> str:
     """devine : la base (tabouret / chaise) et tous les mots propres à la page ; proche : une partie ; rate : rien."""
     premiere = next((l for l in reponse.splitlines() if l.strip()), "")
     l = normaliser(premiere)
+    if mots[0] == "tabouret" and "accoudoir" in mots:      # Raji, 15/11 : « fauteuil de bar » = tabouret de bar avec accoudoirs
+        l = l.replace("fauteuil", "tabouret avec accoudoir")
     base, propres = racine(mots[0]), [racine(m) for m in mots[2:]]
     base_ok = base in l and any(k in l for k in ("bar", "haut", "ilot", "comptoir"))   # une chaise de jardin n'est pas une chaise de bar
     propres_ok = all(_trouve(p, l) for p in propres)
