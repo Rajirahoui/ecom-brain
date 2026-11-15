@@ -35,11 +35,11 @@ Le noir sur **pieds dorés** fuselés, le bordeaux sur pied doré à socle rond 
 
 ## Un tabouret de bar en cuir réglable pour toute la famille
 
-Gainé d'une peau façon fauteuil club, ce siège haut a l'allure des bars anglais. Un **vérin à gaz** sous l'assise règle la hauteur d'un geste : la même place sert un adulte grand et un enfant. Gainé de simili façon peau, il s'essuie aussi d'un geste. Notre anthracite au dossier ajouré va de 61,5 à 83,5 cm, notre gris à accoudoirs de 55 à 76 cm. Leur pied central repose sur un **socle rond**, stable et facile à contourner pour passer la serpillière. Gainé de simili façon peau, il garde l'allure d'un siège de club.
+Gainé d'une peau façon fauteuil club, ce siège haut a l'allure des bars anglais. Un **vérin à gaz** sous l'assise règle la hauteur d'un geste : la même place sert un adulte grand et un enfant. Gainé de simili façon peau, il s'essuie aussi d'un geste. Notre anthracite au dossier ajouré va de 61,5 à 83,5 cm, notre gris à accoudoirs de 55 à 76 cm. Leur pied central repose sur un **socle rond**, stable et facile à contourner pour passer la serpillière. Gainé de simili façon peau, il garde l'allure d'un siège de club. Son revêtement en simili, façon peau de club anglais, fait tout son caractère.
 
 ## Où ranger un tabouret de bar en cuir pliant ?
 
-Une peau façon fauteuil club, sur un siège haut d'îlot. Derrière une porte, dans un placard ou contre un mur. C'est la question pour un tabouret haut gainé de simili façon peau, qui se replie. Notre modèle **pliant** en simili bleu, sur tubes de métal blanc, ne mesure plus que **3,5 cm d'épaisseur** une fois replié. Vendu par quatre, il dépanne les soirs où la tablée s'agrandit, puis disparaît. Gainé de simili façon peau, il se replie pourtant à plat.
+Une peau façon fauteuil club, sur un siège haut d'îlot. Derrière une porte, dans un placard ou contre un mur. C'est la question pour un tabouret haut gainé de simili façon peau, qui se replie. Notre modèle **pliant** en simili bleu, sur tubes de métal blanc, ne mesure plus que **3,5 cm d'épaisseur** une fois replié. Vendu par quatre, il dépanne les soirs où la tablée s'agrandit, puis disparaît. Gainé de simili façon peau, il se replie pourtant à plat. Son revêtement en simili, façon peau de club anglais, reste le même une fois plié.
 
 Pour le métal en vedette, voyez nos [tabourets de bar en métal](/collections/tabouret-de-bar-metal) ; pour les chaises, nos [chaises de bar en cuir](/collections/chaise-de-bar-cuir).
 

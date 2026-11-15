@@ -35,7 +35,7 @@ Le tressage ne change rien à la règle des 25 à 30 cm sous le plan. Un taboure
 
 ## Faut-il un coussin sur un tabouret de bar en osier ?
 
-Des brins de saule tressés, comme ceux des paniers de campagne, habillent ce siège haut. Pour un café, non. Sur un tabouret haut d'îlot façon vannerie de saule, la galette fait la différence. Pour un dîner, oui : le tressage marque les cuisses au bout d'une heure. Nos modèles effet rotin arrivent avec leur **coussin** noir ; ailleurs, une galette en **lin lavé**, attachée par deux liens, reste dans l'esprit naturel.
+Des brins de saule tressés, comme ceux des paniers de campagne, habillent ce siège haut. Pour un café, non. Sur un tabouret haut d'îlot façon vannerie de saule, la galette fait la différence. Pour un dîner, oui : le tressage marque les cuisses au bout d'une heure. Nos modèles effet rotin arrivent avec leur **coussin** noir ; ailleurs, une galette en **lin lavé**, attachée par deux liens, reste dans l'esprit naturel. Ce sont des brins de saule, la matière des paniers de vannier, pas une liane de palmier.
 
 ## Bohème ou bord de mer : où placer un tabouret de bar en osier ?
 

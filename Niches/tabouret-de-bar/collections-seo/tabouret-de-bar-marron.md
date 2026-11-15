@@ -1,7 +1,7 @@
 ---
 seo_titre: "Tabouret de bar marron et cognac | Le Tabouret de Bar"
 seo_description: "Réchauffez l'îlot avec un tabouret de bar marron : simili cognac capitonné, marron vieilli, velours caramel ou pivotant, acacia ou effet rotin."
-intro: "Le **tabouret de bar marron**, brun chocolat, cognac ou noisette, a la couleur de la châtaigne et réchauffe l'îlot. Simili cognac capitonné, **marron vieilli**, velours caramel ou marron pivotant, acacia rond ou effet rotin pliant."
+intro: "Le **tabouret de bar marron** est brun : chocolat, cognac ou noisette, la couleur de la châtaigne. Il réchauffe l'îlot comme un fauteuil de bibliothèque : simili cognac capitonné, **marron vieilli**, velours caramel, acacia ou effet rotin."
 bouton: "Tout savoir sur le tabouret de bar marron"
 ---
 

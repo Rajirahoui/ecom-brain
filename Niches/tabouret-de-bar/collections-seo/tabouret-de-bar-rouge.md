@@ -39,7 +39,7 @@ C'est la couleur de la tomate et du piment, la plus vive de toutes. Le rouge a b
 
 ## Un tabouret de bar rouge, est-ce trop ?
 
-C'est la couleur de la tomate et du piment, la plus vive de toutes. C'est la crainte la plus fréquente avant d'oser. Un tabouret haut d'îlot couleur cerise suffit à colorer toute la pièce. La règle est simple : une seule **couleur vive** par pièce, et un ou deux rappels discrets. Un torchon, une cocotte en fonte ou un vase suffisent ; au-delà, l'œil ne sait plus où se poser. Si le rouge vif vous intimide, le bordeaux offre la couleur sans le **choc visuel**.
+C'est la couleur de la tomate et du piment, la plus vive de toutes. C'est la crainte la plus fréquente avant d'oser. Un tabouret haut d'îlot couleur cerise suffit à colorer toute la pièce. La règle est simple : une seule **couleur vive** par pièce, et un ou deux rappels discrets. Un torchon, une cocotte en fonte ou un vase suffisent ; au-delà, l'œil ne sait plus où se poser. Si le rouge vif vous intimide, le bordeaux offre la couleur sans le **choc visuel**. Un seul siège haut couleur tomate, devant l'îlot, suffit à réveiller la pièce.
 
 ## Le tabouret de bar rouge traverse-t-il les années ?
 

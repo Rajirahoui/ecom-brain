@@ -39,7 +39,7 @@ S'asseoir sur un siège haut demande un appui ; s'en relever, encore plus. Sur u
 
 ## Un tabouret de bar avec accoudoirs pour le jardin
 
-Un siège haut, pas un fauteuil bas : deux larges appuis pour les bras, à hauteur de table haute. Notre modèle en **résine** grise, inspiré du fauteuil Adirondack, porte des **accoudoirs larges** et plats où l'on pose un verre. Perché à hauteur de table haute, c'est un siège de bar d'extérieur aux larges appuis pour les coudes. Son assise inclinée, à 62 cm à l'avant, se met devant une table haute de 85 à 90 cm. Avec ses 18,5 kg, il reste en place même par vent fort. C'est un tabouret haut, pas un fauteuil de jardin : il se perche devant une table haute, les coudes posés sur ses appuis.
+Un siège haut, pas un fauteuil bas : deux larges appuis pour les bras, à hauteur de table haute. Notre modèle en **résine** grise, inspiré du fauteuil Adirondack, porte des **accoudoirs larges** et plats où l'on pose un verre. Perché à hauteur de table haute, c'est un siège de bar d'extérieur aux larges appuis pour les coudes. Son assise inclinée, à 62 cm à l'avant, se met devant une table haute de 85 à 90 cm. Avec ses 18,5 kg, il reste en place même par vent fort. C'est un tabouret haut, pas un fauteuil de jardin : il se perche devant une table haute, les coudes posés sur ses appuis. Ses deux larges appuis pour les bras en font un siège haut où l'on pose les coudes.
 
 Pour un siège plus compact, voyez nos [tabourets de bar sans dossier](/collections/tabouret-de-bar-sans-dossier) ; pour les chaises, nos [chaises de bar avec accoudoirs](/collections/chaise-de-bar-avec-accoudoir).
 

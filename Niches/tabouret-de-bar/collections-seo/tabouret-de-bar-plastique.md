@@ -1,7 +1,7 @@
 ---
 seo_titre: "Tabouret de bar en plastique, pratique | Le Tabouret de Bar"
 seo_description: "Optez pour un tabouret de bar en plastique : coque en polypropylène, pliant pour la terrasse, résine façon Adirondack ou coque transparente."
-intro: "Le **tabouret de bar en plastique**, moulé d'une seule pièce, se lave à grande eau et passe de l'îlot à la table haute de la terrasse. Coque en **polypropylène**, pliant en résine, façon Adirondack ou transparent : un siège haut qui ne craint pas l'eau."
+intro: "Le **tabouret de bar en plastique**, en résine ou en polypropylène moulé, se lave à grande eau, de l'îlot à la table haute de la terrasse. Coque en **polypropylène**, pliant en résine, façon Adirondack ou transparent : rien ne craint l'eau."
 bouton: "Tout savoir sur le tabouret de bar en plastique"
 ---
 
@@ -15,7 +15,7 @@ En polypropylène moulé d'une seule pièce, ce siège haut ne craint rien. Chaq
 
 ## Le tabouret de bar en plastique pour la terrasse
 
-Un siège haut en polypropylène ou en résine, lavable à grande eau. Dehors, le plastique prend tout son sens : il est **résistant à l'eau** et sèche en quelques minutes. Un siège haut en polypropylène, devant une table haute, en profite pleinement.
+Un siège haut en polypropylène ou en résine, lavable à grande eau. Dehors, le plastique prend tout son sens : il est **résistant à l'eau** et sèche en quelques minutes. Un siège haut en polypropylène, devant une table haute, en profite pleinement. Polypropylène ou résine : c'est la matière qui fait tout ici.
 
 ### Tabouret de bar en plastique pliant
 
@@ -35,11 +35,11 @@ Inspiré du fauteuil des montagnes Adirondack, il garde le dossier à lattes, l'
 
 ## Un tabouret de bar en plastique dans la cuisine
 
-En polypropylène moulé d'une seule pièce, ce siège haut ne craint rien. En intérieur, le plastique sait se faire discret. Une coque moulée en polypropylène, sans couture, s'y fond facilement. Notre modèle noir à **dossier ajouré** en losanges, sur des **pieds fuselés** en métal, s'assoit à 64,5 cm devant un plan de 90 à 95 cm. Notre coque noire sur pieds en hêtre ajoute un coussin en simili, pour un esprit scandinave.
+En polypropylène moulé d'une seule pièce, ce siège haut ne craint rien. En intérieur, le plastique sait se faire discret. Une coque moulée en polypropylène, sans couture, s'y fond facilement. Notre modèle noir à **dossier ajouré** en losanges, sur des **pieds fuselés** en métal, s'assoit à 64,5 cm devant un plan de 90 à 95 cm. Notre coque noire sur pieds en hêtre ajoute un coussin en simili, pour un esprit scandinave. Une coque en polypropylène moulé, et rien d'autre.
 
 ## Comment nettoyer un tabouret de bar en plastique terni ?
 
-Un siège haut en polypropylène ou en résine, lavable à grande eau. Un plastique terni est souvent un plastique encrassé. C'est vrai pour une coque de siège haut d'îlot en polypropylène comme pour une assise en résine. Lavez-le à l'eau chaude savonneuse, puis frottez les taches avec une pâte de **bicarbonate** et d'eau, à l'éponge douce. Rincez et laissez sécher. Évitez l'acétone, l'eau de Javel pure et les grattoirs : l'**entretien facile** du plastique ne demande rien de plus.
+Un siège haut en polypropylène ou en résine, lavable à grande eau. Un plastique terni est souvent un plastique encrassé. C'est vrai pour une coque de siège haut d'îlot en polypropylène comme pour une assise en résine. Lavez-le à l'eau chaude savonneuse, puis frottez les taches avec une pâte de **bicarbonate** et d'eau, à l'éponge douce. Rincez et laissez sécher. Évitez l'acétone, l'eau de Javel pure et les grattoirs : l'**entretien facile** du plastique ne demande rien de plus. C'est l'avantage du polypropylène sur toutes les autres matières.
 
 Pour retrouver une matière naturelle, voyez nos [tabourets de bar en bois](/collections/tabouret-de-bar-bois) ; pour la terrasse, nos [tabourets de bar d'extérieur](/collections/tabouret-de-bar-exterieur).
 

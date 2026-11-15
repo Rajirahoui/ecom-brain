@@ -35,7 +35,7 @@ Simili gris aux accoudoirs chromés, de 55 à 76 cm, ou velours gris foncé aux 
 
 ## Un tabouret de bar professionnel qui se nettoie entre deux services
 
-Pour le comptoir d'un café ou d'un restaurant, ce siège haut encaisse tout. Le temps manque en salle : l'**entretien rapide** est un critère d'achat. Au comptoir d'un café, un siège haut se nettoie entre deux services. Le simili et le métal s'essuient d'un chiffon humide **entre deux services**. Le velours se brosse et s'aspire en fin de journée. Bannissez l'eau de Javel pure sur le simili : elle le dessèche et le fait craqueler.
+Pour le comptoir d'un café ou d'un restaurant, ce siège haut encaisse tout. Le temps manque en salle : l'**entretien rapide** est un critère d'achat. Au comptoir d'un café, un siège haut se nettoie entre deux services. Le simili et le métal s'essuient d'un chiffon humide **entre deux services**. Le velours se brosse et s'aspire en fin de journée. Bannissez l'eau de Javel pure sur le simili : elle le dessèche et le fait craqueler. C'est le siège haut des comptoirs de café, de restaurant et d'hôtel.
 
 ## Bar, restaurant ou hôtel : quel tabouret de bar professionnel ?
 

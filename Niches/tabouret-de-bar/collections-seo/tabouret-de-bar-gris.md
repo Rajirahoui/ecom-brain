@@ -1,7 +1,7 @@
 ---
 seo_titre: "Tabouret de bar gris, clair ou foncé | Le Tabouret de Bar"
 seo_description: "Choisissez un tabouret de bar gris facile à associer : effet lin gris clair, velours gris foncé ou ardoise, simili gris à accoudoirs, résine grise."
-intro: "Le **tabouret de bar gris** porte la couleur entre le blanc et le noir, celle du béton et de l'ardoise. Effet lin **gris clair**, velours gris foncé ou ardoise, simili gris à accoudoirs, résine grise pour la terrasse."
+intro: "Le **tabouret de bar gris** est un siège haut couleur béton et ardoise, entre le blanc et le noir, qui s'entend avec toutes les cuisines. Effet lin **gris clair**, velours gris foncé ou ardoise, simili gris à accoudoirs, résine grise pour la terrasse."
 bouton: "Tout savoir sur le tabouret de bar gris"
 ---
 
