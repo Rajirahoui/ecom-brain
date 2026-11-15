@@ -302,4 +302,5 @@ Méthode de Raji, donnée le 15/11/2026 : « si ChatGPT ne devine pas, le robot 
 - [ ] Le silo est dessiné (pilier → filles → produits + guides) et le maillage descendant est spécifié.
 - [ ] Le risque de cannibalisation collection/produit est traité ligne par ligne (titles différenciés, canoniques de variantes, filtres non indexables).
 - [ ] Zéro title ou meta contenant une promesse invérifiable.
+- [ ] Chaque texte de l'accueil et des collections passe le jeu des devinettes (§ 9 bis).
 - [ ] `Niches/<niche>/SEO — Carte mots-clés.md` écrit et daté ; la liste des pages à créer est remontée au cerveau qui construit le blueprint.
