@@ -44,8 +44,16 @@ def faire(i):
         prompt += (" The SECOND attached image is the first frame of the same shot with the final French lettering: copy its "
                    "three lines 'ARDOISE', 'LUMINEUSE', '7 COULEURS' exactly, same letter shapes, colours, sizes and positions; use it "
                    "ONLY for the lettering, the first image decides everything else (hand, markers, wavy lines, framing).")
+    ref_prod = getattr(b002, 'PRODUIT_REF', {}).get(pid)
     ref_fond = getattr(b002, 'FOND_REF', {}).get(pid)
-    if ref_fond and i != ref_fond:   # même fond neutre sur toutes les clés du plan
+    if ref_prod and i != ref_prod:   # 15/11 : produit identique sur toutes les clés du plan (clé modèle)
+        refs.append(b002.CLES / f'cle-{ref_prod:04d}.png')
+        prompt += (" The LAST attached image is the MASTER frame of this same shot. Copy from it, exactly and unchanged, the clear "
+                   "LED drawing board (its outline, size, thickness and position in the frame), its stand (same legs, same angles, same "
+                   "shape), the LED base, the table, the markers lying on the table and the whole background: pixel-identical "
+                   "geometry, same camera position. From the FIRST image take ONLY the adult hand, the marker it holds and the glowing "
+                   "drawing on the board, placed on the board exactly where they are on the board in the first image.")
+    elif ref_fond and i != ref_fond:   # même fond neutre sur toutes les clés du plan
         refs.append(b002.CLES / f'cle-{ref_fond:04d}.png')
         prompt += (" The LAST attached image is another frame of this same shot with the final plain neutral background: copy its "
                    "background (wall colour, light, empty surfaces) exactly; use it ONLY for the background.")

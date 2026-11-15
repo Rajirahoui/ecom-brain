@@ -38,7 +38,7 @@ EQUIPE = ICI.parents[3] / '05_CERVEAU_META_ADS' / 'Equipe_Ads'
 W, H, FPS, N_IMAGES = 720, 1280, 30, 1230
 PROJET = 'TDN-B002-ardoise'
 
-PLAFOND = 545.0          # crédits, toute la créa (clés + Grok + reprises). Relevé à 545 sur le « oui » écrit de Raji (14/11, 1A).
+PLAFOND = 560.0  # 15/11 : relevé de 545 à 560 sur le « ok » écrit de Raji (corrections produit + garçon). Ancien commentaire :          # crédits, toute la créa (clés + Grok + reprises). Relevé à 545 sur le « oui » écrit de Raji (14/11, 1A).
 SOLDE_PLANCHER = 20.0    # on ne descend jamais sous ce solde kie.ai
 PRIX_CLE = 4.0           # google/nano-banana-edit, kie.ai/pricing relevé le 14/11 (journal : 4,0 cr par image)
 PRIX_GROK_S = 4.5        # grok-imagine-video-1-5-preview 720p, par seconde (journal : 4,5 cr pour 1 s)
@@ -114,7 +114,7 @@ FIN_GROK = (" The camera goes smoothly from the framing of the first frame to th
             "no captions, no subtitles, no sticker, no logo added, no watermark.")
 # 15/11 : sur les plans où la caméra de la source est quasi fixe, « slight natural handheld phone shake » faisait bouger le fond
 # (Raji : « les scènes où le fond bouge, c'est trop bizarre »). Ces plans reçoivent une caméra fixe.
-PLANS_CAMERA_FIXE = {'P07', 'P08', 'P12', 'P22'}
+PLANS_CAMERA_FIXE = {'P07', 'P08', 'P12', 'P22', 'P13', 'P14', 'P16', 'P18'}
 FIN_GROK_FIXE = FIN_GROK.replace(
     " The camera goes smoothly from the framing of the first frame to the framing of the last frame with slight natural "
     "handheld phone shake; no zoom, no cut, no extra camera move.",
@@ -267,6 +267,11 @@ for _p, _f in FOND_NEUTRE.items():
 CONSIGNES_CLE['P14'] += ("ERASED LETTERS: at the top left of the board the first word has already been partly or fully wiped off by the "
                          "cloth: copy exactly the faint fragments that remain in the original (or empty clear acrylic where nothing remains); "
                          "never write, restore or complete any wiped letter; only 'Summer!', the cloud, the sun rays and the flower stay intact; ")
+# 15/11 : le produit (ardoise, pied, base LED) se tordait parce que Codex le redessinait un peu différemment sur chaque clé.
+# Une clé « modèle » par plan : toutes les autres clés du plan en recopient exactement le produit, la table et le fond ;
+# seuls la main, le feutre et le dessin viennent de leur image source (codex_cles.py).
+PRODUIT_REF = {'P13': 552, 'P14': 609, 'P16': 755, 'P18': 893}
+
 def plan_de(i):
     return next(p for p in PLANS if p[1] <= i <= p[2])
 
