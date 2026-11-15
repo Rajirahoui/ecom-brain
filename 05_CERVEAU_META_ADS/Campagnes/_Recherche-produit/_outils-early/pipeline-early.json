@@ -28104,7 +28104,7 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
   "par": "coach-trendtrack",
-  "rang": 425
+  "rang": -19279
  },
  {
   "domaine": "alarmiko.com",
@@ -28491,7 +28491,7 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
   "par": "coach-trendtrack",
-  "rang": 423
+  "rang": -19293
  },
  {
   "domaine": "autoscanix.com",
@@ -28944,7 +28944,7 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
   "par": "coach-trendtrack",
-  "rang": -19973
+  "rang": -19260
  },
  {
   "domaine": "clearoptics.co",
@@ -31144,7 +31144,7 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
   "par": "coach-trendtrack",
-  "rang": 424
+  "rang": -19281
  },
  {
   "domaine": "lamores.de",
@@ -35155,7 +35155,7 @@
   "statut": "a-valider",
   "ajoute_le": "2026-11-13T14:43:20+01:00",
   "par": "coach-trendtrack",
-  "rang": -23978
+  "rang": -19295
  },
  {
   "domaine": "twirluna.shop",
@@ -87751,7 +87751,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -19993,
+  "rang": -19280,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:45:14+01:00",
   "par": "session principale (TT sans agent)"
@@ -88625,7 +88625,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 411,
+  "rang": -19272,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:49:08+01:00",
   "par": "session principale (TT sans agent)"
@@ -88678,7 +88678,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -23954,
+  "rang": -19259,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T16:49:08+01:00",
   "par": "session principale (TT sans agent)"
@@ -90993,7 +90993,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 500,
+  "rang": -19265,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:26:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -91650,7 +91650,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -19992,
+  "rang": -19276,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:35:49+01:00",
   "par": "session principale (TT sans agent)"
@@ -94362,7 +94362,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -19987,
+  "rang": -19271,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T17:52:40+01:00",
   "par": "session principale (TT sans agent)"
@@ -97144,7 +97144,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -27474,
+  "rang": -19299,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T18:46:31+01:00",
   "par": "session principale (TT sans agent)"
@@ -97609,7 +97609,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -19999,
+  "rang": -19289,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T18:46:31+01:00",
   "par": "session principale (TT sans agent)"
@@ -117375,7 +117375,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -27456,
+  "rang": -19297,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:11:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -117500,7 +117500,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -20000,
+  "rang": -19291,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:11:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -117526,7 +117526,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -19998,
+  "rang": -19288,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:11:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -117553,7 +117553,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1311,
+  "rang": -19270,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:11:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -118743,7 +118743,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1353,
+  "rang": -19278,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:19:31+01:00",
   "par": "session principale (TT sans agent)"
@@ -119350,7 +119350,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -23496,
+  "rang": -19258,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:19:31+01:00",
   "par": "session principale (TT sans agent)"
@@ -120386,7 +120386,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -27476,
+  "rang": -19300,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:42:12+01:00",
   "par": "session principale (TT sans agent)"
@@ -120438,7 +120438,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1408,
+  "rang": -19298,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:42:12+01:00",
   "par": "session principale (TT sans agent)"
@@ -120520,7 +120520,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1411,
+  "rang": -19294,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T21:42:12+01:00",
   "par": "session principale (TT sans agent)"
@@ -122281,7 +122281,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -25469,
+  "rang": -19277,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:02:41+01:00",
   "par": "session principale (TT sans agent)"
@@ -125973,7 +125973,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -24998,
+  "rang": -19274,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:28:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -126027,7 +126027,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -19988,
+  "rang": -19273,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:28:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -126087,7 +126087,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -24967,
+  "rang": -19269,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:28:26+01:00",
   "par": "session principale (TT sans agent)"
@@ -145664,7 +145664,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -26453,
+  "rang": -19268,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T04:19:34+01:00",
   "par": "session principale (TT sans agent)"
@@ -147021,7 +147021,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -25454,
+  "rang": -19275,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T04:56:05+01:00",
   "par": "session principale (TT sans agent)"
@@ -147826,7 +147826,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -19984,
+  "rang": -19266,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T05:04:49+01:00",
   "par": "session principale (TT sans agent)"
@@ -148680,7 +148680,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -19980,
+  "rang": -19264,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T05:31:45+01:00",
   "par": "session principale (TT sans agent)"
@@ -149355,7 +149355,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -19975,
+  "rang": -19261,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T05:36:27+01:00",
   "par": "session principale (TT sans agent)"
@@ -149904,7 +149904,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -19969,
+  "rang": -19255,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T06:08:03+01:00",
   "par": "session principale (TT sans agent)"
@@ -151465,7 +151465,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -19960,
+  "rang": -19254,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T06:17:53+01:00",
   "par": "session principale (TT sans agent)"
@@ -156154,7 +156154,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -19994,
+  "rang": -19283,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T07:34:11+01:00",
   "par": "session principale (TT sans agent)"
@@ -156180,7 +156180,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -19985,
+  "rang": -19267,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T07:34:11+01:00",
   "par": "session principale (TT sans agent)"
@@ -156234,7 +156234,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -19970,
+  "rang": -19257,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T07:34:11+01:00",
   "par": "session principale (TT sans agent)"
@@ -156262,7 +156262,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": -19967,
+  "rang": -19253,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T07:34:11+01:00",
   "par": "session principale (TT sans agent)"
@@ -157329,6 +157329,58 @@
   "rang": -19399,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T08:38:20+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "handro.shop",
+  "produit": "Justerbar fingerskinne",
+  "fiche": "https://handro.shop/products/fingerskinne",
+  "prix": 77,
+  "devise": "NOK",
+  "niche": "Arts & Hobbies",
+  "passe": "C17 Loisirs p suivante",
+  "tt": {
+   "ads": 50,
+   "fiches": 9,
+   "creation": "2026-10-19",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    19,
+    64,
+    84,
+    68
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -19290,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T08:43:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "risesplendor.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "Arts & Hobbies",
+  "passe": "C17 Loisirs p suivante",
+  "tt": {
+   "ads": 47,
+   "fiches": null,
+   "creation": "2026-10-19",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    26,
+    28
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -19284,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T08:43:22+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
