@@ -33,22 +33,37 @@ def transformer(im, s, dx, dy, cx, cy):
     return big.transform((b002.W, b002.H), Image.AFFINE, coeffs, resample=Image.BICUBIC)
 
 
+def _bords_plein(im):
+    g = np.asarray(im.convert('L').resize((b002.W // 2, b002.H // 2)).filter(ImageFilter.FIND_EDGES), dtype=np.float32)
+    return g - g.mean()
+
+
+def estimer(src, cle, box, fenetre=70):
+    """Cherche (s, dx, dy) tels que transformer(cle, s, dx, dy) superpose ses contours à ceux de src dans la zone box.
+    Corrélation croisée par FFT avec bourrage (pas de repliement), décalage limité à +-fenetre px (demi-résolution)."""
+    cx, cy = (box[0] + box[2]) / 2, (box[1] + box[3]) / 2
+    S = _bords_plein(src); m = np.zeros_like(S); m[box[1] // 2:box[3] // 2, box[0] // 2:box[2] // 2] = 1; S = S * m
+    H, W = S.shape; PH, PW = 2 * H, 2 * W
+    FS = np.fft.rfft2(S, (PH, PW)); nS = np.linalg.norm(S)
+    best = (-1, None)
+    for sc in np.arange(0.86, 1.141, 0.01):
+        K = _bords_plein(transformer(cle, sc, 0, 0, cx, cy))
+        c = np.fft.irfft2(FS * np.conj(np.fft.rfft2(K, (PH, PW))), (PH, PW))
+        # c[t] = somme_p S(p) K(p - t) : la clé décalée de t recouvre la source
+        win = np.concatenate([c[:fenetre + 1], c[-fenetre:]], 0)
+        win = np.concatenate([win[:, :fenetre + 1], win[:, -fenetre:]], 1)
+        y, x = np.unravel_index(np.argmax(win), win.shape)
+        y = y if y <= fenetre else y - (2 * fenetre + 1)
+        x = x if x <= fenetre else x - (2 * fenetre + 1)
+        v = win.max() / (nS * np.linalg.norm(K * np.roll(np.roll(m, -y, 0), -x, 1)) + 1e-6)
+        if v > best[0]: best = (v, (round(float(sc), 2), int(2 * x), int(2 * y)))
+    return best[1], (cx, cy)
+
+
 def mesurer(k, im=None):
     pid = b002.plan_de(k)[0]; box = ZONES.get(pid, ZONE_DEFAUT)
     src = Image.open(b002.CLES / f'orig-{k:04d}.png'); cle = im or Image.open(b002.CLES / f'cle-{k:04d}.png')
-    S = _bords(src, box); cx, cy = (box[0] + box[2]) / 2, (box[1] + box[3]) / 2
-    best = (-1, None)
-    for s in np.arange(0.88, 1.121, 0.01):
-        C0 = transformer(cle, s, 0, 0, cx, cy)
-        C = _bords(C0, box)
-        A = np.fft.fft2(S - S.mean()); B = np.fft.fft2(C - C.mean()); R = A * np.conj(B); R /= np.abs(R) + 1e-6
-        r = np.abs(np.fft.ifft2(R)); v = r.max()
-        if v > best[0]:
-            y, x = np.unravel_index(np.argmax(r), r.shape)
-            if y > S.shape[0] // 2: y -= S.shape[0]
-            if x > S.shape[1] // 2: x -= S.shape[1]
-            best = (v, (round(float(s), 2), int(x), int(y)))
-    return best[1], (cx, cy)
+    return estimer(src, cle, box)
 
 
 def recaler(k):
