@@ -103653,7 +103653,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 926,
+  "rang": -15157,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:31:51+01:00",
   "par": "session principale (TT sans agent)"
@@ -106966,7 +106966,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1040,
+  "rang": -15200,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T19:55:28+01:00",
   "par": "session principale (TT sans agent)"
@@ -128629,7 +128629,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1652,
+  "rang": -15195,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:52:36+01:00",
   "par": "session principale (TT sans agent)"
@@ -128656,7 +128656,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1653,
+  "rang": -15163,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:52:36+01:00",
   "par": "session principale (TT sans agent)"
@@ -128683,7 +128683,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1654,
+  "rang": -15161,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T22:52:36+01:00",
   "par": "session principale (TT sans agent)"
@@ -130914,7 +130914,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1732,
+  "rang": -15178,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:01:46+01:00",
   "par": "session principale (TT sans agent)"
@@ -130941,7 +130941,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1733,
+  "rang": -15168,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:01:46+01:00",
   "par": "session principale (TT sans agent)"
@@ -130968,7 +130968,7 @@
    ]
   },
   "priorite": "coachs",
-  "rang": 1734,
+  "rang": -15153,
   "statut": "a-valider",
   "ajoute_le": "2026-11-14T23:01:46+01:00",
   "par": "session principale (TT sans agent)"
@@ -182893,6 +182893,984 @@
   "rang": -15255,
   "statut": "a-valider",
   "ajoute_le": "2026-11-15T12:03:22+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "hu.duppo.eu",
+  "produit": "No. 163 — Bomba",
+  "fiche": "https://hu.duppo.eu/products/no-163",
+  "prix": 3600,
+  "devise": "HUF",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 20,
+   "fiches": 113,
+   "creation": "2026-08-29",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    14,
+    6,
+    0,
+    0,
+    0,
+    15,
+    32,
+    15,
+    16,
+    22,
+    22
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15199,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:26:32+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "lurevixa.store",
+  "produit": "Pumpkin Seed Oil - Advanced Hair Loss Complex Softgels",
+  "fiche": "https://lurevixa.store/products/pumpkin-seed-oil-advanced-hair-loss-complex-softgels",
+  "prix": 39.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 12,
+   "fiches": 1,
+   "creation": "2026-08-31",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    5,
+    0,
+    3
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15198,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:26:32+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "galbaparis.com",
+  "produit": "Legging Sculptant Push-Up",
+  "fiche": "https://galbaparis.com/products/legging-sculptant-push-up",
+  "prix": 39.9,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 16,
+   "fiches": 1,
+   "creation": "2026-10-06",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    6,
+    15,
+    16
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15197,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:26:32+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "0udnek-3z.myshopify.com",
+  "produit": "TENTA™ — Perfume con Feromonas para Ella | Una Esencia Irresistible que Deja Huella",
+  "fiche": "https://0udnek-3z.myshopify.com/products/tenta%E2%84%A2-perfume-con-feromonas-para-ella-una-esencia-irresistible-que-deja-huella",
+  "prix": 54990,
+  "devise": "ARS",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 19,
+   "fiches": 1,
+   "creation": "2026-10-17",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    22,
+    32,
+    16,
+    20
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15196,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:26:32+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "vetalune.fr",
+  "produit": "Gouttes d'huile d'origan",
+  "fiche": "https://vetalune.fr/products/gouttes-huile-origan",
+  "prix": 39.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 18,
+   "fiches": 2,
+   "creation": "2026-08-30",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    14,
+    28,
+    17,
+    18
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15194,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:26:32+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "worengo.com",
+  "produit": "Rodillera de Compresión Worengo",
+  "fiche": "https://worengo.com/products/rodillera-de-compresion",
+  "prix": 0,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 15,
+   "fiches": 2,
+   "creation": "2026-09-07",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    4,
+    4,
+    6,
+    3
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15193,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:26:32+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "busybeaverexteriors.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "CAD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 0,
+   "creation": "2026-09-09",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    3,
+    0,
+    21,
+    7,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15192,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:26:32+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "goodbuyau.com",
+  "produit": "FREE Bonus: Board to Plate Cookbook (30 Recipes)",
+  "fiche": "https://goodbuyau.com/products/free-bonus-board-to-plate-cookbook-30-recipes",
+  "prix": 0,
+  "devise": "AUD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 8,
+   "creation": "2026-10-12",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    7,
+    8,
+    3,
+    12,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15191,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:26:32+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "getlunora.store",
+  "produit": "Lunora™ Dream Projector",
+  "fiche": "https://getlunora.store/products/lunora%E2%84%A2-dream-projector",
+  "prix": 34.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 28,
+   "fiches": 4,
+   "creation": "2026-08-31",
+   "w1": "2026-08-31",
+   "visites": 377,
+   "courbe": [
+    8,
+    8,
+    9,
+    8,
+    5,
+    0,
+    12,
+    38,
+    57,
+    24,
+    28
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15190,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:26:32+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "eversnug.store",
+  "produit": "EverSnug™ Rechargeable Hot Water Bottle",
+  "fiche": "https://eversnug.store/products/rechargeable-plush-hot-water-bottle",
+  "prix": 24.99,
+  "devise": "GBP",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 12,
+   "fiches": 4,
+   "creation": "2026-09-24",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    5,
+    5,
+    6,
+    8
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15189,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:26:32+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "coreplate.shop",
+  "produit": "Plaque vibrante COREPLATE®",
+  "fiche": "https://coreplate.shop/products/plaque-vibrante-coreplate",
+  "prix": 119.9,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 15,
+   "fiches": 1,
+   "creation": "2026-08-19",
+   "w1": "2026-08-31",
+   "visites": 0,
+   "courbe": [
+    3,
+    2,
+    2,
+    3,
+    6,
+    7,
+    9,
+    12,
+    12,
+    12,
+    14
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15188,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:26:32+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tetefroide.fr",
+  "produit": "Jamais de gauche. Même bourré.",
+  "fiche": "https://tetefroide.fr/products/jamais-de-gauche-t-shirt",
+  "prix": 34.9,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 17,
+   "fiches": 19,
+   "creation": "2026-10-18",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    4,
+    34,
+    38,
+    17
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15187,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:26:32+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "aumenco.com",
+  "produit": "Leather Bomber Jacket I",
+  "fiche": "https://aumenco.com/products/leather-bomber-jacket-copia",
+  "prix": 149.9,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 12,
+   "fiches": 69,
+   "creation": "2026-08-18",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    7,
+    13,
+    10,
+    3
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15185,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:26:32+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "intilume.com",
+  "produit": "🏆 2026 Best Seller | Limited-Time 49% OFF💧",
+  "fiche": "https://intilume.com/products/non-invasive-glucose-health-monitor",
+  "prix": 32.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 19,
+   "fiches": 54,
+   "creation": "2026-09-21",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    7,
+    59,
+    38,
+    21,
+    0,
+    4
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15184,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:26:32+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "sante01.myshopify.com",
+  "produit": "KIT COMPLET ANTI ALOPECIE",
+  "fiche": "https://sante01.myshopify.com/products/kit-complet-anti-alopecie",
+  "prix": 22000,
+  "devise": "XOF",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 16,
+   "fiches": 4,
+   "creation": "2026-10-16",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    6,
+    11,
+    23,
+    22,
+    23
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15183,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:26:32+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "trygooeto.com",
+  "produit": "Gooeto Health Cordless Heated Knee Massager with Vibration & Red Light",
+  "fiche": "https://trygooeto.com/products/cordless-heated-knee-massager-vibration-red-light",
+  "prix": 39.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 19,
+   "fiches": 3,
+   "creation": "2026-10-15",
+   "w1": "2026-11-02",
+   "visites": 296,
+   "courbe": [
+    4,
+    14
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15182,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:26:32+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "marekihelena.pl",
+  "produit": "Naszyjnik z sercem i inicjałem",
+  "fiche": "https://marekihelena.pl/products/hjarta-initial-halsband-guld",
+  "prix": 179,
+  "devise": "PLN",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 17,
+   "fiches": 174,
+   "creation": "2026-08-19",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    6,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15181,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:26:32+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "corvani.fr",
+  "produit": "CORVANI | MANTEAU TEXTURE SUÉDÉE AURÉLIE FEMME",
+  "fiche": "https://corvani.fr/products/corvani-manteau-texture-suedee-aurelie-femme",
+  "prix": 59.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 22,
+   "fiches": 411,
+   "creation": "2026-08-26",
+   "w1": "2026-09-14",
+   "visites": 0,
+   "courbe": [
+    4,
+    12,
+    30,
+    25,
+    20,
+    19,
+    8,
+    17,
+    21
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15180,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:26:32+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "pedidocr.store",
+  "produit": "Juego de 13 Brocas Recubiertas de Titanio 🔩 Metal, Madera y Plástico · Con Estuche",
+  "fiche": "https://pedidocr.store/products/juego-13-brocas-titanio",
+  "prix": 10300,
+  "devise": "CRC",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 13,
+   "fiches": 46,
+   "creation": "2026-10-10",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    22,
+    7,
+    4,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15179,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:26:32+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "iridosis.com",
+  "produit": "⏳ Limited Time 70% OFF | 🏆 2026 Best Seller",
+  "fiche": "https://iridosis.com/products/fluffy-cat-sleeping-bag",
+  "prix": 39.98,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 15,
+   "fiches": 89,
+   "creation": "2026-09-21",
+   "w1": "2026-09-28",
+   "visites": 0,
+   "courbe": [
+    4,
+    2,
+    3,
+    3,
+    8,
+    1,
+    5
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15177,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:26:32+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "pinelume.com",
+  "produit": "Shipping Insurance",
+  "fiche": "https://pinelume.com/products/shipping-insurance",
+  "prix": 2.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 28,
+   "fiches": 11,
+   "creation": "2026-10-20",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    25,
+    42,
+    21
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15175,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:26:32+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "melvorasg.com",
+  "produit": "Shipping protection",
+  "fiche": "https://melvorasg.com/products/shipping-protection",
+  "prix": 2.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 13,
+   "fiches": 19,
+   "creation": "2026-08-24",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    7,
+    3,
+    4,
+    2,
+    7,
+    15
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15174,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:26:32+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "leepofficial.com",
+  "produit": "Копринено-бамбукова калъфка за възглавница – Лилава",
+  "fiche": "https://leepofficial.com/products/%D0%BA%D0%BE%D0%BF%D1%80%D0%B8%D0%BD%D0%B5%D0%BD%D0%BE-%D0%B1%D0%B0%D0%BC%D0%B1%D1%83%D0%BA%D0%BE%D0%B2%D0%B0-%D0%BA%D0%B0%D0%BB%D1%8A%D1%84%D0%BA%D0%B0-%D0%B7%D0%B0-%D0%B2%D1%8A%D0%B7%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B8%D1%86%D0%B0-%D0%BB%D0%B8%D0%BB%D0%B0%D0%B2%D0%B0",
+  "prix": 24.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 11,
+   "creation": "2026-08-28",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    7,
+    9,
+    10
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15173,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:26:32+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "bioovital.online",
+  "produit": "VITIDERM",
+  "fiche": "https://bioovital.online/products/vitiderm",
+  "prix": 229,
+  "devise": "MAD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 24,
+   "fiches": 1,
+   "creation": "2026-10-20",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    25,
+    28,
+    24
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15172,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:26:32+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "vimelo.shop",
+  "produit": "Vimelo® Kaltgepresster Sauerkirsch-Extrakt",
+  "fiche": "https://vimelo.shop/products/sauerkirschen-extrakt",
+  "prix": 34.9,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 16,
+   "fiches": 5,
+   "creation": "2026-10-15",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    8,
+    12,
+    16,
+    13
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15171,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:26:32+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "glideasrow.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": null,
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 14,
+   "fiches": null,
+   "creation": "2026-10-08",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    2,
+    3,
+    12
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15170,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:26:32+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "stillara.store",
+  "produit": "Stillara Nasal Iodine Spray",
+  "fiche": "https://stillara.store/products/stillara-nasal-iodine-spray",
+  "prix": 29.99,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 11,
+   "fiches": 1,
+   "creation": "2026-09-20",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    10,
+    6,
+    13,
+    7,
+    9,
+    9
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15169,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:26:32+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "nolinu.pl",
+  "produit": "Nolinu Pakiet podróżny (PDF)",
+  "fiche": "https://nolinu.pl/products/pakiet-podrozny-nolinu-pdf",
+  "prix": 19.99,
+  "devise": "PLN",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 17,
+   "fiches": 6,
+   "creation": "2026-10-16",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    6,
+    10,
+    26,
+    27,
+    20
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15167,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:26:32+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "alenorte.com",
+  "produit": "Élise™ — Le confort sans renoncer au style",
+  "fiche": "https://alenorte.com/products/collar-amara",
+  "prix": 29.99,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 5,
+   "creation": "2026-10-06",
+   "w1": "2026-10-05",
+   "visites": 0,
+   "courbe": [
+    3,
+    8,
+    5,
+    4,
+    3,
+    2
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15165,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:26:32+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "tafitie.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 14,
+   "fiches": 2,
+   "creation": "2026-08-21",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    11,
+    14
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15164,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:26:32+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "smileke.com",
+  "produit": "Dr. Dent Whitening Strips, Max White Kit (42 Strips · 21 Treatments)",
+  "fiche": "https://smileke.com/products/dr-dent-whitening-strips-max-white-kit-42-strips-21-treatments",
+  "prix": 3990,
+  "devise": "KES",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 29,
+   "fiches": 2,
+   "creation": "2026-10-08",
+   "w1": "2026-10-12",
+   "visites": 0,
+   "courbe": [
+    9,
+    17,
+    26,
+    14,
+    28
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15162,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:26:32+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "regalacarino.com",
+  "produit": "Siempre serás mi niña - Collar para hija de parte de papá",
+  "fiche": "https://regalacarino.com/products/siempre-seras-mi-nina-collar-para-hija-de-parte-de-papa-shop-238635-6481",
+  "prix": 59.95,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 16,
+   "fiches": 29,
+   "creation": "2026-10-23",
+   "w1": "2026-11-02",
+   "visites": 0,
+   "courbe": [
+    11,
+    16
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15160,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:26:32+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "try-vitalora.com",
+  "produit": "nature à préciser",
+  "fiche": null,
+  "prix": null,
+  "devise": "USD",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 28,
+   "fiches": 0,
+   "creation": "2026-09-24",
+   "w1": "2026-10-19",
+   "visites": 0,
+   "courbe": [
+    9,
+    24,
+    38,
+    26
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15159,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:26:32+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "myhalvi.com",
+  "produit": "Diffuseur apaisant pour chat Halvi Pet",
+  "fiche": "https://myhalvi.com/products/diffuseur-apaisant-chat",
+  "prix": 29.9,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 10,
+   "fiches": 2,
+   "creation": "2026-10-20",
+   "w1": "2026-10-26",
+   "visites": 0,
+   "courbe": [
+    3,
+    4,
+    5
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15156,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:26:32+01:00",
+  "par": "session principale (TT sans agent)"
+ },
+ {
+  "domaine": "boutiquecasabella.com",
+  "produit": "Siena | Casaco de Pelo com Capuz",
+  "fiche": "https://boutiquecasabella.com/products/casaco-siena",
+  "prix": 72.9,
+  "devise": "EUR",
+  "niche": "toutes",
+  "passe": "C24 10-29 ads croissance p suivante",
+  "tt": {
+   "ads": 12,
+   "fiches": 14,
+   "creation": "2026-10-23",
+   "w1": "2026-10-26",
+   "visites": 594,
+   "courbe": [
+    6,
+    10,
+    11
+   ]
+  },
+  "priorite": "coachs",
+  "rang": -15155,
+  "statut": "a-valider",
+  "ajoute_le": "2026-11-15T12:26:32+01:00",
   "par": "session principale (TT sans agent)"
  }
 ]
