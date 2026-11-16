@@ -1,4 +1,4 @@
-# Guide « quelle hauteur d'assise » pour le tabouret velours crème réglable (55 à 77 cm).
+# Guide « quelle hauteur d'assise » pour le tabouret velours vert à losanges, réglable de 61 à 82 cm (Temu 601099664204268).
 # Silhouette = masque de 05-profil.png ; colonne raccourcie pour l'assise basse.
 import sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
@@ -22,14 +22,14 @@ for y in range(H):
     for x in range(W):
         if fp[x, y] != (255, 0, 255): mp[x, y] = 255
 m = m.filter(ImageFilter.MedianFilter(5))
-bb = m.getbbox(); TOP, SOL = bb[1], 1146          # sol = bas du socle
-SEAT = 302                                         # dessus de l'assise
-K = (SOL - SEAT) / 77.0                            # px par cm : la photo = assise au plus haut
+bb = m.getbbox(); TOP, SOL = bb[1], 1178          # sol = bas du socle
+SEAT = 400                                         # dessus de l'assise
+K = (SOL - SEAT) / 82.0                            # px par cm : la photo = assise au plus haut
 
 def silhouette(assise_cm):
-    retire = int(round((77 - assise_cm) * K))
+    retire = int(round((82 - assise_cm) * K))
     if retire <= 0: return m.crop((0, TOP, W, SOL + 1)), SEAT - TOP
-    c1, c2 = 560, 560 + retire                     # tronçon de colonne seule, sous la manette
+    c1, c2 = 600, 600 + retire                     # tronçon de colonne seule, sous la manette
     haut = m.crop((0, TOP, W, c1)); bas = m.crop((0, c2, W, SOL + 1))
     out = Image.new('L', (W, haut.height + bas.height), 0)
     out.paste(haut, (0, 0)); out.paste(bas, (0, haut.height))
@@ -42,7 +42,7 @@ def centre(txt, y, f, col=NOIR):
 centre("Quelle hauteur d'assise", 40, G(58)); centre("pour votre plan ?", 108, G(58))
 centre("Comptez 25 à 30 cm entre l'assise et le dessus du plan.", 198, D(30), GRIS)
 
-g = 5.0                    # px par cm sur la planche
+g = 4.5                    # px par cm sur la planche
 FLOOR = 890
 def tirets_v(x, y1, y2, col=TIRET):
     y = y1
@@ -64,11 +64,11 @@ def panneau(x0, x1, plan_cm, assise_cm, plage_assise, titre, sous_titre):
     img.paste(Image.new('RGB', sil.size, NOIR), (sx, sy), sil)
     seat_y = FLOOR - assise_cm * g; front = sx + sil.width
     top_y = FLOOR - plan_cm * g
-    slab_x = front + 190
+    slab_x = min(front + 190, x1 - 100)   # le comptoir reste dans le panneau
     d.rectangle([slab_x, top_y, slab_x + 60, FLOOR], fill=NOIR)
     d.rectangle([front - 40, top_y, slab_x + 60, top_y + 16], fill=NOIR)
-    xg = front + 95
-    tirets_v(xg, seat_y, FLOOR); label(xg, (seat_y + FLOOR) / 2, plage_assise)
+    xg = (front + slab_x) // 2
+    tirets_v(xg, seat_y, FLOOR); label(xg, (seat_y + FLOOR) / 2, plage_assise, D(24, 'SemiBold'))
     tirets_v(xg, top_y + 16, seat_y); label(xg, (top_y + 16 + seat_y) / 2, '25 à 30 cm', D(24, 'SemiBold'))
     xp = x1 - 22
     tirets_v(xp, top_y, FLOOR); label(xp, top_y - 34, f'{plan_cm} cm', ancre='r')
@@ -77,9 +77,9 @@ def panneau(x0, x1, plan_cm, assise_cm, plage_assise, titre, sous_titre):
     d.text((x0 + 28, 944), titre, font=f1, fill=CREME)
     w = d.textlength(sous_titre, font=f2); d.text((x1 - 28 - w, 956), sous_titre, font=f2, fill=CREME)
 
-panneau(50, 602, 90, 62, '60 à 65 cm', 'Îlot', "plan d'environ 90 cm")
-panneau(652, 1204, 105, 77, '75 à 77 cm', 'Table haute', "plan d'environ 105 cm")
-centre('Ce tabouret se règle de 55 à 77 cm : il convient aux deux.', 1030, D(28, 'Medium'))
+panneau(50, 602, 90, 63, '61 à 65 cm', 'Îlot', "plan d'environ 90 cm")
+panneau(652, 1204, 105, 78, '75 à 80 cm', 'Table haute', "plan d'environ 105 cm")
+centre('Ce tabouret se règle de 61 à 82 cm : il convient aux deux.', 1030, D(28, 'Medium'))
 # logo de la boutique, comme dans l'en-tête du thème (.logo2) : LE / Tabouret / DE BAR
 def espace(txt, f, y, track):
     w = sum(d.textlength(c, font=f) for c in txt) + track * (len(txt) - 1); x = (S - w) / 2

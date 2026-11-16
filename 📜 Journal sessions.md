@@ -8,6 +8,30 @@ updated: 2026-11-16
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+
+## [2026-11-16] — Tabouret de bar : le vrai carrousel, gabarit de 12 images, crème puis vert (soir, Mac)
+
+- **Demande de Raji :** refaire le carrousel image par image, sur ses exemples tirés de Maison Pavane.
+- **Gabarit validé** sur le tabouret velours crème tressé (Temu 601103039285958), dans `Niches/tabouret-de-bar/assets/carrousels/tabouret-velours-tresse-creme-dore-v2/`. Les 12 images, dans l'ordre :
+  1. 2 tabourets devant l'îlot ;
+  2. fond blanc, deux angles ;
+  3. cotes tracées en PIL ;
+  4. macro de la matière ;
+  5. guide des hauteurs aux couleurs de Maison Pavane, avec notre logo ;
+  6. profil ;
+  7. gros plan de l'assise ;
+  8. face ;
+  9. dos ;
+  10. gros plan de dos ;
+  11. trois-quarts avant ;
+  12. carte d'avis réel, mot pour mot, nom masqué, sans date.
+- **Décors :** 378 scènes de Maison Pavane relevées pour l'analyse seulement (`refs/decors-maison-pavane/`). La bibliothèque compte 27 familles de décors, écrites avec nos mots. Règle de Raji : un décor neuf par produit, on ne répète pas tant que les 27 n'ont pas servi.
+- **Deuxième produit :** le velours vert à losanges (Temu 601099664204268), décor D11, fait sur le même gabarit. Dossier : `tabouret-velours-vert-coque-losanges-v2/`.
+- **Outils :** les images sont faites avec `_Scripts/codex_image_cli.sh`, sans fenêtre. La limite Codex a été levée par Raji en cours de session.
+- **Reste à faire :**
+  - Raji doit valider le carrousel vert.
+  - Écrire la provenance des avis sur la fiche (point 6 de `Build — reste manuel`).
+  - Remplacer les carrousels v1 sur Shopify, sur accord de Raji.
 ## [2026-11-16] — le-sac-chat : lien payant pas acheté (solde 15 €), Instagram reporté (quota Codex) (soir, robot)
 
 - **Tâches confiées** : backlink-paye, instagram, ouvertes par le robot à 20h12 en arrière-plan. La session de l'après-midi était figée depuis 357 min : le robot l'a fermée.
