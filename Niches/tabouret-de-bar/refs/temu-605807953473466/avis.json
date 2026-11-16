@@ -1,0 +1,130 @@
+{
+ "goodsId": "605807953473466",
+ "total": 11,
+ "lus": 11,
+ "avis": [
+  {
+   "id": "74767476172287930",
+   "score": 5,
+   "texte": "Très bon produit, solide, facile à monter, très confortable. merci et bravo.",
+   "nom": "Christian Bejani",
+   "date": "le 30 sept. 2026",
+   "variante": "Vert / 2 pièces",
+   "photos": [],
+   "goodsId": "605807953473466"
+  },
+  {
+   "id": "74758471857237946",
+   "score": 5,
+   "texte": "Super Stühle, sehr bequem und schauen edel aus, kamen gut verpackt an und waren leicht zusammen zu bauen.",
+   "nom": "an***se",
+   "date": "le 22 sept. 2026",
+   "variante": "Café Léger / 2 pièces",
+   "photos": [],
+   "goodsId": "605807953473466"
+  },
+  {
+   "id": "74787533501788090",
+   "score": 5,
+   "texte": "Sehr schöne Stühle, leicht zum Zusammenbauen, sitzen sich prima, Preis Leistung top",
+   "nom": "be***ar",
+   "date": "le 18 oct. 2026",
+   "variante": "Café Léger / 2 pièces",
+   "photos": [],
+   "goodsId": "605807953473466"
+  },
+  {
+   "id": "74758021489651642",
+   "score": 5,
+   "texte": "Super Stühle, sehr bequem, habe mir gleich nochmal 2 bestellt.",
+   "nom": "an***se",
+   "date": "le 22 sept. 2026",
+   "variante": "Café Léger / 2 pièces",
+   "photos": [],
+   "goodsId": "605807953473466"
+  },
+  {
+   "id": "74751648362164154",
+   "score": 5,
+   "texte": "fáciles de montar y bastante comodos",
+   "original": "",
+   "nom": "Apolo Cervera",
+   "date": "le 17 sept. 2026",
+   "variante": "Noir / 2 pièces",
+   "photos": [],
+   "goodsId": "605807953473466"
+  },
+  {
+   "id": "74813983672004538",
+   "score": 5,
+   "texte": "Ich bin sehr zufrieden😍",
+   "original": "",
+   "nom": "Silvana Martin",
+   "date": "le 11 nov. 2026",
+   "variante": "Noir / 2 pièces",
+   "photos": [],
+   "goodsId": "605807953473466"
+  },
+  {
+   "id": "74814699891355578",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "po***an",
+   "date": "le 12 nov. 2026",
+   "variante": "Kaki 1 / 2 pièces",
+   "photos": [],
+   "goodsId": "605807953473466"
+  },
+  {
+   "id": "74769477945814970",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "la***rd",
+   "date": "le 2 oct. 2026",
+   "variante": "Blanc / 2 pièces",
+   "photos": [],
+   "goodsId": "605807953473466"
+  },
+  {
+   "id": "74747157738975162",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "bi***on",
+   "date": "le 12 sept. 2026",
+   "variante": "Café Léger / 2 pièces",
+   "photos": [],
+   "goodsId": "605807953473466"
+  },
+  {
+   "id": "74765075637891002",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "Dina Sebastião",
+   "date": "le 28 sept. 2026",
+   "variante": "Café Léger / 2 pièces",
+   "photos": [],
+   "goodsId": "605807953473466"
+  },
+  {
+   "id": "74755291702390714",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "fr***ja",
+   "date": "le 19 sept. 2026",
+   "variante": "Café Léger / 2 pièces",
+   "photos": [],
+   "goodsId": "605807953473466"
+  }
+ ],
+ "similaires_ecartes": 0,
+ "urls": [
+  "https://www.temu.com/fr/api/bg/engels/reviews/similar/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/info"
+ ]
+}
