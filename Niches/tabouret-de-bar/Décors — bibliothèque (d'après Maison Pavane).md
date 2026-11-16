@@ -77,5 +77,9 @@ Décors écartés : les scènes de terrasse, de jardin et de bord de mer. Les sc
 | Décor | Produit | Date |
 |---|---|---|
 | D2 | Tabouret velours crème, dossier tressé, pied doré (Temu 601103039285958), carrousel v2 | 2026-11-16 |
+| D11 | Tabouret velours vert, coque matelassée en losanges (Temu 601099664204268), carrousel v2 | 2026-11-16 |
+
+> [!important] Rotation des décors, ordre de Raji du 2026-11-16
+> Chaque nouveau carrousel prend un décor **pas encore attribué** dans ce tableau. On ne réutilise un décor que lorsque les 27 ont tous servi une fois. Le décor sert aux images 1 et 12 du carrousel, l'île et la scène d'avis. Les autres images sont sur fond blanc.
 
 Pourquoi D2 pour ce tabouret : le crème et le doré ressortent sur le noyer foncé, et le travertin reprend le beige du velours.
