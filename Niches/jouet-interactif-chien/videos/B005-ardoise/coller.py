@@ -77,65 +77,78 @@ def masque_reflets(f, quad_t):
     return cv2.dilate(m.astype(np.uint8), np.ones((7, 7), np.uint8)) > 0
 
 
-def reboucher_st(ims, ks, cle, a, quads=None):
-    """Sous-titres : rebouchés avec les VRAIES images voisines (même plan, recalées sur la table) là où leurs mots ne couvrent
-    pas la même place ; le reste (rare) avec la clé la plus proche, couleur égalisée. 16/11 : la clé seule laissait un
-    rectangle visible (grain du bois plus net et plus sombre que la vidéo)."""
-    n = len(ims)
+def reboucher_st(ims, ks, cle, a, Hb, quads):
+    """Sous-titres : rebouchés avec les VRAIES images voisines du plan, recalées sur la TABLE (homographie de départ = mouvement
+    de l'ardoise, affinée par ECC sur le bois sous l'ardoise, sous-titres exclus), là où leurs mots ne couvrent pas la même
+    place ; le reste avec la clé la plus proche, couleur égalisée. 16/11 : la clé seule laissait un rectangle visible (bois plus
+    net et plus sombre que la vidéo) ; SIFT ne trouvait pas assez de points sur ce bois flou."""
+    n = len(ims); Hh, Wd = ims[0].shape[:2]
     masques = [masque_texte(f) for f in ims]
-    feats = []
-    for f, m in zip(ims, masques):
-        r = np.zeros(m.shape, np.uint8); r[600:] = 255
-        if quads is not None:   # 16/11 : points pris SEULEMENT sur la table, sous le bord bas de l'ardoise (sinon le recalage
-            bl, br = quads[len(feats)][3], quads[len(feats)][2]   # suit l'ardoise et le bois se décale : couture visible)
-            ys_, xs_ = np.mgrid[0:m.shape[0], 0:m.shape[1]]
-            r[ys_ < (bl[1] + (br[1] - bl[1]) / max(1e-6, br[0] - bl[0]) * (xs_ - bl[0]) + 20)] = 0
-        r[cv2.dilate(m.astype(np.uint8), np.ones((21, 21), np.uint8)) > 0] = 0
-        feats.append(SIFT.detectAndCompute(gris(f), r))
-    bf = cv2.BFMatcher()
+    petits = [cv2.GaussianBlur(cv2.resize(gris(f), (Wd // 2, Hh // 2)), (0, 0), 1).astype(np.float32) for f in ims]
+    ys_, xs_ = np.mgrid[0:Hh, 0:Wd]
+    tables = []
+    for i, m in enumerate(masques):
+        bl, br = quads[i][3], quads[i][2]
+        r = ys_ >= bl[1] + (br[1] - bl[1]) / max(1e-6, br[0] - bl[0]) * (xs_ - bl[0]) + 20
+        r &= ~(cv2.dilate(m.astype(np.uint8), np.ones((21, 21), np.uint8)) > 0)
+        tables.append(r)
+    S2, S2i = np.diag([2., 2., 1.]), np.diag([.5, .5, 1.])
+    crit = (cv2.TERM_CRITERIA_EPS | cv2.TERM_CRITERIA_COUNT, 60, 1e-5)
+    stats = {'ecc': 0, 'echec': 0, 'rejet': 0}
 
-    def H_entre(i, j):
-        (k1, d1), (k2, d2) = feats[i], feats[j]
-        if d1 is None or d2 is None or len(k1) < 8 or len(k2) < 8: return None
-        bons = [m for m, n_ in bf.knnMatch(d1, d2, k=2) if m.distance < 0.75 * n_.distance]
-        if len(bons) < 12: return None
-        p1 = np.float32([k1[m.queryIdx].pt for m in bons]); p2 = np.float32([k2[m.trainIdx].pt for m in bons])
-        Hm, inl = cv2.findHomography(p1, p2, cv2.RANSAC, 1.5)
-        return Hm if Hm is not None and inl.sum() >= 12 else None
+    def W_vers(u, t):   # coordonnées de t -> coordonnées de u, sur le plan de la table
+        W0 = Hb[u] @ np.linalg.inv(Hb[t]); W0 = W0 / W0[2, 2]
+        w = (S2i @ W0 @ S2).astype(np.float32)
+        mt = cv2.resize(tables[t].astype(np.uint8) * 255, (Wd // 2, Hh // 2), interpolation=cv2.INTER_NEAREST)
+        try:
+            _, w = cv2.findTransformECC(petits[t], petits[u], w, cv2.MOTION_HOMOGRAPHY, crit, mt, 5)
+            stats['ecc'] += 1
+            return S2 @ w.astype(np.float64) @ S2i
+        except cv2.error:
+            stats['echec'] += 1
+            return W0
+
+    def tirer(im, W, interp=cv2.INTER_LINEAR, bord=cv2.BORDER_REPLICATE, val=0):
+        return cv2.warpPerspective(im, W, (Wd, Hh), flags=interp | cv2.WARP_INVERSE_MAP, borderMode=bord, borderValue=val)
 
     out, trous_tot = [], 0
     for t in range(n):
         m = masques[t]
         if not m.any(): out.append(ims[t]); continue
-        ys = np.where(m.any(axis=1))[0]; y0, y1 = max(0, ys.min() - 8), min(m.shape[0], ys.max() + 9)
+        ys = np.where(m.any(axis=1))[0]; y0, y1 = max(0, ys.min() - 8), min(Hh, ys.max() + 9)
+        anneau = cv2.dilate(m.astype(np.uint8), np.ones((31, 31), np.uint8)).astype(bool) & ~m & tables[t]
         pile = []
         for d in (3, -3, 6, -6, 9, -9, 12, -12, 15, -15, 18, -18):
             u = t + d
             if not 0 <= u < n: continue
-            Hm = H_entre(u, t)
-            if Hm is None: continue
-            g = cv2.warpPerspective(ims[u], Hm, (m.shape[1], m.shape[0]), flags=cv2.INTER_LINEAR)[y0:y1].astype(np.float32)
-            mm = cv2.warpPerspective(masques[u].astype(np.uint8) * 255, Hm, (m.shape[1], m.shape[0]), flags=cv2.INTER_NEAREST)[y0:y1] > 0
-            ok = cv2.warpPerspective(np.full(m.shape, 255, np.uint8), Hm, (m.shape[1], m.shape[0]), flags=cv2.INTER_NEAREST,
-                                     borderMode=cv2.BORDER_CONSTANT, borderValue=0)[y0:y1] > 250
-            g[~ok | mm] = np.nan
+            W = W_vers(u, t)
+            g = tirer(ims[u], W).astype(np.float32)
+            if anneau.any() and np.abs(g[anneau] - ims[t][anneau]).mean() > 10:   # recalage raté : on n'utilise pas
+                stats['rejet'] += 1; continue
+            mm = tirer(masques[u].astype(np.uint8) * 255, W, cv2.INTER_NEAREST) > 0
+            ok = tirer(np.full((Hh, Wd), 255, np.uint8), W, cv2.INTER_NEAREST, cv2.BORDER_CONSTANT, 0) > 250
+            g = g[y0:y1]; g[~ok[y0:y1] | mm[y0:y1]] = np.nan
             pile.append(g)
-        fond = np.nanmedian(np.stack(pile), axis=0) if pile else np.full((y1 - y0, m.shape[1], 3), np.nan, np.float32)
+        fond = np.full((y1 - y0, Wd, 3), np.nan, np.float32)
+        if pile:
+            with np.errstate(all='ignore'):
+                import warnings
+                with warnings.catch_warnings():
+                    warnings.simplefilter('ignore'); fond = np.nanmedian(np.stack(pile), axis=0)
         trous = np.isnan(fond).any(axis=-1) & m[y0:y1]
         trous_tot += int(trous.sum())
         im = ims[t].astype(np.float32)
         if trous.any():   # repli : clé la plus proche recalée, couleur égalisée sur l'anneau autour des trous
             k = min(ks, key=lambda x: abs(x - (a + t)))
-            Hs = H_entre(k - a, t) if k - a != t else np.eye(3)
-            pk = cv2.warpPerspective(cle[k], Hs if Hs is not None else np.eye(3), (m.shape[1], m.shape[0]))[y0:y1].astype(np.float32)
+            pk = tirer(cle[k], W_vers(k - a, t) if k - a != t else np.eye(3))[y0:y1].astype(np.float32)
             pk = cv2.GaussianBlur(pk, (0, 0), 1.2)
-            anneau = cv2.dilate(m[y0:y1].astype(np.uint8), np.ones((25, 25), np.uint8)).astype(bool) & ~m[y0:y1]
-            pk += (im[y0:y1][anneau].mean(axis=0) - pk[anneau].mean(axis=0))
+            an = anneau[y0:y1]
+            if an.any(): pk += (im[y0:y1][an].mean(axis=0) - pk[an].mean(axis=0))
             fond = np.where(np.isnan(fond), pk, fond)
         h = doux(m, 2)[y0:y1]
         im[y0:y1] = im[y0:y1] * (1 - h) + np.nan_to_num(fond) * h
         out.append(np.clip(im, 0, 255).astype(np.uint8))
-    print(f'sous-titres : pixels rebouchés par la clé (repli) = {trous_tot}', flush=True)
+    print(f'sous-titres : recalages {stats}, pixels rebouchés par la clé (repli) = {trous_tot}', flush=True)
     return out
 
 
@@ -153,11 +166,11 @@ def coller(pid, ref):
     zone = cv2.dilate(cv2.morphologyEx(diff, cv2.MORPH_CLOSE, np.ones((25, 25), np.uint8)), np.ones((21, 21), np.uint8)) > 0
     # points de suivi : les tracés lumineux d'origine de la référence (sur le plan de l'ardoise)
     suivi = cv2.dilate(diff, np.ones((9, 9), np.uint8)) > 0
-    out, journal, quads = [], [], []
+    out, journal, quads, Hb = [], [], [], []
     for i, f in enumerate(src):
         t = a + i
         Hm, n, err = (np.eye(3), 999, 0.0) if t == ref else homographie(S, suivi, f)
-        journal.append((t, n, round(err, 2)))
+        journal.append((t, n, round(err, 2))); Hb.append(Hm)
         if Hm is None: raise SystemExit(f'{pid} image {t} : suivi perdu ({n} points)')
         z = deformer(zone.astype(np.uint8) * 255, Hm, cv2.INTER_NEAREST) > 127
         g = doux(z)
@@ -173,7 +186,7 @@ def coller(pid, ref):
     print(pid, 'suivi (image, points, écart px) :', journal[::8], flush=True)
     pires = sorted(journal, key=lambda x: x[1])[:5]
     print('moins de points :', pires, flush=True)
-    return a, reboucher_st(out, ks, cle, a, quads if len(quads) == len(out) else None)
+    return a, reboucher_st(out, ks, cle, a, Hb, quads)
 
 
 if __name__ == '__main__':

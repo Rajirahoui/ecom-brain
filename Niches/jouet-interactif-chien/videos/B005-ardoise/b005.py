@@ -73,11 +73,11 @@ REPLIQUES = {}   # B005 : personne ne parle à l'écran (voix off seulement)
 # (id, première image, dernière image, qui, genre, description) — coupes de la source (S19 = 11 « coupes » du chiffon rapide, un seul plan)
 PLANS = [   # coupes de la source (B005 : sauts mesurés aux images 54, 82, 111, 181, 412, 469, 513, 542)
     # 16/11 : P01 contient deux coupes cachées (sauts aux images 15 et 33) ; un seul tirage Grok les changeait en fondus enchaînés
-    ('P01', 0, 14, {'homme'}, 'dessin', "Close-up: a man's hand colours a glowing neon cartoon octopus on a transparent LED board placed over a colouring sheet."),
-    ('P01b', 15, 32, {'homme'}, 'dessin', "Close-up: a man's hand colours a glowing neon cartoon octopus on a transparent LED board placed over a colouring sheet."),
-    ('P01c', 33, 53, {'homme'}, 'dessin', "Close-up: a man's hand colours a glowing neon cartoon octopus on a transparent LED board placed over a colouring sheet."),
-    ('P02', 54, 81, {'homme'}, 'dessin', "Close-up: a man's hand colours glowing neon cartoon sea animals on a transparent LED board placed over a colouring sheet."),
-    ('P03', 82, 110, {'homme'}, 'dessin', "Close-up: a man's hand colours glowing neon cartoon sea animals on a transparent LED board placed over a colouring sheet."),
+    ('P01', 0, 14, {'homme'}, 'dessin', "Close-up: a man's hand colours a glowing neon cartoon drawing on a transparent LED board placed over a colouring sheet."),
+    ('P01b', 15, 32, {'homme'}, 'dessin', "Close-up: a man's hand colours a glowing neon cartoon drawing on a transparent LED board placed over a colouring sheet."),
+    ('P01c', 33, 53, {'homme'}, 'dessin', "Close-up: a man's hand colours a glowing neon cartoon drawing on a transparent LED board placed over a colouring sheet."),
+    ('P02', 54, 81, {'homme'}, 'dessin', "Close-up: a man's hand colours glowing neon cartoon drawings on a transparent LED board placed over a colouring sheet."),
+    ('P03', 82, 110, {'homme'}, 'dessin', "Close-up: a man's hand colours glowing neon cartoon drawings on a transparent LED board placed over a colouring sheet."),
     ('P04', 111, 180, {'enfant'}, 'dessin', "A little boy draws with a marker on a transparent LED board glowing blue, on a dark desk."),
     ('P05', 181, 411, {'homme'}, 'dessin', "A man's hand writes the word Practice and 2x2 in glowing green on the LED board on a wooden floor."),
     ('P06', 412, 468, {'homme', 'enfant'}, 'geste', "On a blue towel on the floor by a window: " + HOMME + " sits next to " + ENFANT + ", in front of a small glowing LED board covered with colourful drawings; handheld."),
@@ -160,6 +160,11 @@ K_DESSINS['P02'] = K_DESSINS['P02'] + K_RIEN_DORIGINE
 K_DESSINS['P01b'] = K_DESSINS['P01c'] = K_DESSINS['P01']
 # Une clé de référence par plan : les autres clés du plan recopient ses dessins inventés (sinon ils changeraient d'une clé à l'autre).
 DESSIN_REF = {'P01': 53, 'P01b': 53, 'P01c': 53, 'P02': 81, 'P03': 81, 'P04': 180, 'P07': 469, 'P08': 513, 'P09': 542}
+# 16/11, Raji (choix « Mixte ») : « quand tu remplaces les choses par autre chose ça n'écrit pas ». Au début, la main colorie EN
+# DIRECT ; avec des dessins remplacés, chaque clé avait sa propre pieuvre / ses propres animaux -> ça ondulait au lieu de se
+# colorier. On garde les dessins d'origine sur ces plans, comme les créas 1 à 4 (seule la main change).
+DESSINS_ORIGINE = ('P01', 'P01b', 'P01c', 'P02', 'P03')
+for _p in DESSINS_ORIGINE: K_DESSINS.pop(_p, None); DESSIN_REF.pop(_p, None)
 K_REF_DESSIN = (" The LAST attached image is another frame of this same video, already edited: copy from it EXACTLY the new drawings "
                 "(same invented characters, same shapes, same words, same handwriting, same colours); the camera framing, the hand and "
                 "how far the colouring or tracing has progressed come from the FIRST image. ")
@@ -529,11 +534,11 @@ MAINS_SEULES = {'P01', 'P01b', 'P01c', 'P02', 'P03', 'P05'}
 MAINS_TXT = (" Only hands and forearms are visible in this shot, exactly as in the reference frames: no head, no face, no hair and no "
              "other body part ever enters the frame.")
 CONSIGNES_GROK = {
-    'P01': " The drawings are original cartoon sea animals; they never turn into any known cartoon character.",
-    'P01b': " The drawings are original cartoon sea animals; they never turn into any known cartoon character.",
-    'P01c': " The drawings are original cartoon sea animals; they never turn into any known cartoon character.",
-    'P02': " The drawings are original cartoon sea animals; they never turn into any known cartoon character.",
-    'P03': " The drawings are original cartoon sea animals; they never turn into any known cartoon character.",
+    'P01': " The glowing drawings stay exactly those of the keyframes: same characters, same lines, same colours; only the man's hand moves and the colouring progresses as in the keyframes.",
+    'P01b': " The glowing drawings stay exactly those of the keyframes: same characters, same lines, same colours; only the man's hand moves and the colouring progresses as in the keyframes.",
+    'P01c': " The glowing drawings stay exactly those of the keyframes: same characters, same lines, same colours; only the man's hand moves and the colouring progresses as in the keyframes.",
+    'P02': " The glowing drawings stay exactly those of the keyframes: same characters, same lines, same colours; only the man's hand moves and the colouring progresses as in the keyframes.",
+    'P03': " The glowing drawings stay exactly those of the keyframes: same characters, same lines, same colours; only the man's hand moves and the colouring progresses as in the keyframes.",
     'P04': " The little boy draws the glowing Christmas drawings; he stays the same little blond boy in light-blue pajamas.",
     'P06': " The man and the little boy look at the board together; the little boy stays the same blond boy in light-blue pajamas.",
     'P09': " The glowing handwritten French words 'Clique sur le panier' stay exactly the same, sharp and readable the whole time; only the handheld camera moves.",
@@ -584,6 +589,12 @@ ETIRER = {}
 
 def images_plan(pid):
     _, a, b, *_ = plan(pid); ks = cles_plan(pid)
+    # 16/11 (choix « Mixte ») : ardoises posées (P07, P08, P09) refaites par coller.py : texte ou dessin fait UNE fois, collé sur
+    # chaque image de la vraie vidéo en suivant l'ardoise. Si ce fichier existe, il remplace le rendu du plan.
+    colle = T / 'edit' / f'colle-{pid}.npz'
+    if colle.exists():
+        d = np.load(colle)
+        return int(d['a0']), [Image.fromarray(x) for x in d['images']]
     n = b - a + 1; out = []
     if not (CLIPS / f'{pid}-plan.mp4').exists() and CLES_SEULES.get(pid) == [(a, b)]:   # B004 P24 : plan fait sans Grok
         n_ = n; out = [None] * n_
