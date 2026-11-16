@@ -630,7 +630,9 @@ def tirer(pid, dry=False):
 
 # 15/11 : S07 (0,8 s, la source bouge à peine) : deux tirages Grok ratés (bras qui traverse, puis tête qui se retourne) ->
 # images refaites par flux optique entre les clés 539 et 563 (gratuit, comme B001 v3 P2).
-CLES_SEULES = {'P04': [(106, 111)]}   # B006 : P04 ne dure que 6 images -> fondu de mouvement entre ses 2 clés, sans Grok (gratuit)
+# 16/11 : P24 (11 images), Grok a fait apparaître la pièce en fantôme (1057-1063) et la bulle se coloriait puis se décolorait
+# -> fondu de mouvement entre les clés 1055 et 1065 (gratuit ; le rendu Grok de P24, 4,5 cr, n'est pas utilisé).
+CLES_SEULES = {'P04': [(106, 111)], 'P24': [(1055, 1065)]}   # B006 : P04 ne dure que 6 images -> fondu de mouvement entre ses 2 clés, sans Grok (gratuit)
 _CLES_SEULES_B005 = {'P07': [(469, 512)], 'P08': [(513, 541)]}   # 16/11 : P09 retiré (caméra qui zoome fort : le fondu doublait les images 590-640) -> Grok
 # 16/11 : P02, Grok a fondu la main aux images 76-77 (double image) -> on les remplace par les voisines nettes (gratuit, 2 images).
 REMPLACER = {}
