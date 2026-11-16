@@ -64,7 +64,10 @@ def doux(m, r=4):
 # Contour de l'ardoise sur l'image de référence (relevé à la grille, repère 720 x 1280) : haut-gauche, haut-droit, bas-droit,
 # bas-gauche. Sert à trouver les REFLETS de l'ancien texte dans le décor au-dessus de l'ardoise (P09 : « Click the basket »
 # se reflète dans la vitre de l'appareil derrière) : on les efface, sinon on lit encore « th… bu » en anglais.
-QUAD = {'P09': (619, [(58, 455), (625, 320), (680, 668), (180, 815)])}
+QUAD = {'P09': (619, [(58, 455), (625, 320), (680, 668), (180, 815)]),
+        'P07': (491, [(48, 337), (705, 335), (708, 780), (45, 787)]),     # relevés à la grille le 16/11
+        'P08': (541, [(12, 333), (712, 330), (712, 777), (12, 780)])}
+REFLETS = {'P09'}   # P07 et P08 (pièce sombre) : pas de reflet de l'ancien texte relevé
 
 
 def masque_reflets(f, quad_t):
@@ -191,8 +194,8 @@ def coller(pid, ref):
             qref, q = QUAD[pid]
             if qref != ref: raise SystemExit(f'QUAD[{pid}] relevé sur {qref}, référence {ref}')
             q_t = cv2.perspectiveTransform(np.float32([q]), Hm)[0]; quads.append(q_t)
-            mr = masque_reflets(im, q_t)
-            if mr.any(): im = cv2.inpaint(im, mr.astype(np.uint8) * 255, 6, cv2.INPAINT_TELEA)
+            mr = masque_reflets(im, q_t) if pid in REFLETS else None
+            if mr is not None and mr.any(): im = cv2.inpaint(im, mr.astype(np.uint8) * 255, 6, cv2.INPAINT_TELEA)
         out[i] = im
         src[i] = None   # mémoire du PC limitée
     print(pid, 'suivi (image, points, écart px) :', journal[::8], flush=True)
