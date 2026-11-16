@@ -1,0 +1,23 @@
+{
+ "goodsId": "605868955427081",
+ "total": 1,
+ "lus": 1,
+ "avis": [
+  {
+   "id": "74688036222296329",
+   "score": 5,
+   "texte": "Exactement comme la photo du site, très confortable, pivotant, je recommande cet achat et le prix est ultra compétitif toujours chez TEMU. merci Temu 👍👍👍👍👍👍👍👍👍👍👍👍👍",
+   "nom": "Fa***RE",
+   "date": "le 20 juil. 2026",
+   "variante": "Noir-A / 2 pièces/ensemble",
+   "photos": [],
+   "goodsId": "605868955427081"
+  }
+ ],
+ "similaires_ecartes": 0,
+ "urls": [
+  "https://www.temu.com/fr/api/bg/engels/reviews/similar/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/info"
+ ]
+}

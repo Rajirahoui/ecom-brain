@@ -1,0 +1,197 @@
+{
+ "url": "https://www.temu.com/fr/tabourets-de-bar-%C3%A9l%C3%A9gants-avec--en-m%C3%A9tal-et-barre-transversale-dor%C3%A9e-rembourrage--pieds-en-bois--inclin%C3%A9s-polyvalents-pour-caf%C3%A9-cuisine-r%C3%A9ception-g-609576837593613.html",
+ "goodsId": 609576837593613,
+ "name": "Tabourets de bar élégants avec dossier en métal et barre transversale dorée, rembourrage doux, pieds en bois massif inclinés, polyvalents pour café, cuisine, réception.",
+ "price": "120,76€",
+ "sold": 0,
+ "gallery": [
+  "https://img-eu.kwcdn.com/local-goods-img/fbdd0f42/fd62a736-4a43-4700-a812-c33f61bd546f/f1c9540fff84de3bf42c57b6b621f6be.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/ce78a670/bf23dc65-9e68-4f25-b754-f84043dee566/1e68d63bdaf364ab46897cd9bfa0e663.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/14c32943/9094804f-4ec2-451a-9091-c33d6fba8339/e917436a102511800d6f3fae448924ec.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/8e01896d/2edd3aaa-a436-48f8-89bc-aea7e79afe20/2b03c32c8445db3c68b6b3aafd890b45.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/e9b54a42/99416f6a-d6c3-48fc-8823-ea3133485ea0/18fdd9cbad4523b489267803cd6cc73b.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/cfec0ce2/b1f44f54-938c-44fb-aa06-bc4adbf47398/139bac7cf161684a8ca91210ca757d87.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/ce3e80a5/7bfad9ba-db2c-4212-9d26-cac62d159fe7/b1f059bc680b91099fcac96cb74447d4.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/d43dc23d/38ed6766-f054-4b0c-ae1f-b080988be3f0/75ab3e49eb318f3c83225725060723af.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/854b8268/4efe88f7-960c-4416-a10a-d8edc25bc995/0a92eddf429c6aaea90f0d25ff4532f7.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/b1815b75/d5a4c204-2bbe-45c6-8349-c47ff846625b/7bd225873025c6224ea1c485c0156f2c.jpeg.a.jpg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Autre matériel",
+    "Panneau à base de bois"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Matériau du siège",
+   "values": [
+    "Faux cuir"
+   ],
+   "refPid": 684,
+   "referenceId": 0
+  },
+  {
+   "key": "Caractéristiques du tabouret de bar",
+   "values": [
+    "Ajustable"
+   ],
+   "refPid": 685,
+   "referenceId": 0
+  },
+  {
+   "key": "Matériau du cadre",
+   "values": [
+    "Métal"
+   ],
+   "refPid": 186,
+   "referenceId": 0
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Contemporain"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Espèces d'arbres",
+   "values": [
+    "Bois dur"
+   ],
+   "refPid": 4097,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Type de formation de bois",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 4098,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Propriétés de la batterie",
+   "values": [
+    "Sans batterie"
+   ],
+   "refPid": 2153,
+   "referenceId": 0
+  },
+  {
+   "key": "Assemblé ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 6495,
+   "referenceId": 0
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "13MGK8Q05K"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "Guangdong, China"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "text": "Design scandinave élégant — accoudoir incurvé en métal et siège rembourré doucement en deux variantes : tissu teddy couleur crème ou cuir PU marron, parfait pour les comptoirs de cuisine et de bar modernes.\nCombinaison de matériaux de haute qualité — pieds en bois massif diagonaux et stables avec grain naturel, associés à un magnifique dossier et un repose-pieds en métal de forme élégante en finition dorée ou noire, durable et stylé.\nConfort ergonomique — le dossier incurvé offre un soutien optimal du dos, la surface de siège rembourrée (environ 42 cm de large) assure un assis confortable pendant des heures.\nDétails pratiques — Repose-pieds en métal intégré à la hauteur idéale pour une posture des jambes détendue ; les protections de sol antidérapantes protègent les sols sensibles des rayures.\nPolyvalent et applicable - idéal pour les îlots de cuisine, les bars, les cafés ou les bureaux à domicile ; assemblage facile, surfaces peu entretenantes et design intemporel pour tous les styles de vie.\nRemarque : En raison des différentes paramétrations d'écran, la couleur réelle du produit peut légèrement différer des images – ce qui est normal. Des petites variations peuvent survenir avec les tailles mesurées à la main. La taille réelle du produit livré est définitive. Merci de votre compréhension et de votre soutien."
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/2db6004/2d97de90-4f3f-406a-bc6b-0db3157782e6/f1c9540fff84de3bf42c57b6b621f6be.jpeg.a.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/800678ae/f42c4f56-ec87-4c30-a8de-0f7df82ce7f3/1e68d63bdaf364ab46897cd9bfa0e663.jpeg.a.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/7a410df3/e87ab9ca-ca85-4934-9e40-3cf1f4ba69b6/e917436a102511800d6f3fae448924ec.jpeg.a.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/d162f871/724a6f14-3e43-4fdf-afd3-0f6030110e09/2b03c32c8445db3c68b6b3aafd890b45.jpeg.a.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/f7d55708/64d75349-e612-499e-a1ee-461314fc6e36/18fdd9cbad4523b489267803cd6cc73b.jpeg.a.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/739274bb/d4a83d50-c707-4757-9080-83d75b61d2aa/139bac7cf161684a8ca91210ca757d87.jpeg.a.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/5b558d33/5fea930b-e738-4869-9caa-6e65a85fcd86/b1f059bc680b91099fcac96cb74447d4.jpeg.a.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/a2962c00/e986e1cc-d296-42b2-b885-4eb742676d2e/75ab3e49eb318f3c83225725060723af.jpeg.a.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/e2c616e4/9a6f0195-544b-4ce0-8bc0-7c62c3e1c93b/0a92eddf429c6aaea90f0d25ff4532f7.jpeg.a.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/2915e506/24786a11-8a92-49ea-9aed-7fd447a688eb/7bd225873025c6224ea1c485c0156f2c.jpeg.a.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/266da18/924413f3-dc71-44dc-a2ec-8f7dfcc6609c/38f28ab3a56ce01d13252c60bdb2bf8f.jpeg.a.jpg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Articles:Marron + Bois",
+   "price": "120,76€",
+   "stock": 26
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 571,
+  "boutique_score": 4.4
+ },
+ "reviews": []
+}
