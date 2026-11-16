@@ -8,6 +8,14 @@ updated: 2026-11-16
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-16] — le-sac-chat : lien payant pas acheté (solde 15 €), Instagram reporté (quota Codex) (soir, robot)
+
+- **Tâches confiées** : backlink-paye, instagram, ouvertes par le robot à 20h12 en arrière-plan. La session de l'après-midi était figée depuis 357 min : le robot l'a fermée.
+- **e-Referer** : session encore ouverte dans le Chrome du robot (9444, invisible). `/bo/exchange-order` relu : 26 commandes « Accepté et publié », aucune « Expiré ». Solde réel **15,00 €**, sous le plancher de 18 €. Aucun achat, aucun rechargement. Témoin réécrit (`2026-11-16 15,00 EUR`), relevé ajouté à la recette netlinking. Novembre 0/5, écart de 28 jours depuis le 19-10.
+- **Instagram** : reporté. Sonde Codex à 20h17 : « usage limit », reprise annoncée le 21-11 à 9h27. Rien généré, témoin `social-instagram-2026-11-16.txt` non posé.
+- Aucune dépense.
+- **Prochaine étape (Raji)** : recharger e-Referer ; reconnecter chatsacofficiel@ dans le Chrome du robot (9444), 9 indexations dues ; décider si Instagram passe en pause jusqu'au 21-11, sinon le robot rouvre une session à chaque réveil.
+
 ## [2026-11-16] — le-sac-chat : article « Sac de transport chat Morpilot », Pinterest « duo », Instagram reporté (quota Codex), correction bloquée (début d'après-midi, robot)
 
 - **Tâches confiées** : article, pinterest, instagram, correction, ouvertes par le robot à 14h15 en arrière-plan. La session précédente était figée depuis 414 min : le robot l'a fermée. Le lien payant n'était pas confié : le témoin de solde (15 € le 15-11) est en place.
