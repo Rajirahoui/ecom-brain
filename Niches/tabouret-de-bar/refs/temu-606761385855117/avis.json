@@ -1,0 +1,33 @@
+{
+ "goodsId": "606761385855117",
+ "total": 2,
+ "lus": 2,
+ "avis": [
+  {
+   "id": "74815428894918797",
+   "score": 4,
+   "texte": "je pensais que les accoudoirs étaient plus hauts mais bon ça reste confortable on va pas faire les difficiles",
+   "nom": "Stéban Gimo",
+   "date": "le 13 nov. 2026",
+   "variante": "Crème",
+   "photos": [],
+   "goodsId": "606761385855117"
+  },
+  {
+   "id": "74784747812817037",
+   "score": 5,
+   "texte": "",
+   "nom": "Valeriia Derevianko",
+   "date": "le 16 oct. 2026",
+   "variante": "Marron clair-1",
+   "photos": [],
+   "goodsId": "606761385855117"
+  }
+ ],
+ "similaires_ecartes": 0,
+ "urls": [
+  "https://www.temu.com/fr/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/similar/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/info"
+ ]
+}

@@ -1206,6 +1206,45 @@ def assembler():
     tmp.replace(SORTIE)
     print('raccords lissés :', LISSER)
 
+# ====================================================================================== B008 v4 (16/11 ~21h30)
+# Raji : « avant avec Grok les scènes sans mannequin tu y arrivais à la perfection, réapprends comment tu faisais ». Mesuré :
+# Grok NE respecte PAS les repères à la fraction de seconde (0,67 s placé à 0,92 s, 1,2 s à 1,38 s…) -> main au mauvais
+# endroit au mauvais moment. Créa 6 (validée) : repères aux SECONDES ENTIÈRES, respectés exactement ; spirale : tirage allongé
+# pour plus de repères. Retour à cette méthode : repères entiers, une clé toutes les ~15 images (durée de tirage = images / 15),
+# morceaux de 60 images au plus (4 s de tirage, 3 repères). Scènes d'enfants (vraie vidéo) et reprises de la créa 6 : inchangées.
+MORCEAU_MAX = 60
+PAS_CLE = 15
+PLANS, SUITES, MERE = [], {}, {}
+for _pid, _a, _b, _qui, _genre, _desc in PLANS_BRUTS:
+    _n = _b - _a + 1
+    _k = 1 if _genre in ('parole', 'reprise') else math.ceil(_n / MORCEAU_MAX)
+    _bornes = [_a - 1 + round(j * _n / _k) for j in range(_k + 1)]
+    for j in range(_k):
+        _id = _pid if j == 0 else _pid + 'bcdefgh'[j - 1]
+        PLANS.append((_id, _bornes[j] + 1, _bornes[j + 1], _qui, _genre, _desc))
+        MERE[_id] = _pid
+        if j: SUITES[_id] = PLANS[-2][0]
+ANCRE = {p[0]: p[1] for p in PLANS if p[0] == MERE[p[0]] and p[3]}
+ANCRE.update({'P01': 59, 'P06': 404, 'P11': 778})
+CONSIGNES_B007 = {p[0]: _GARDE for p in PLANS if p[4] == 'dessin'}
+for _p in PLANS:
+    if MERE[_p[0]] in ('P08', 'P09', 'P10'):
+        CONSIGNES_B007[_p[0]] = CONSIGNES_B007.get(_p[0], '') + " The child stays the same little blond boy in plain light sky-blue pajamas the whole time."
+    if MERE[_p[0]] == 'P05':
+        CONSIGNES_B007[_p[0]] = " No person and no hand ever enters the frame; the glowing words and drawings never change."
+
+
+def duree(pid):
+    _, a, b, _, genre, _ = plan(pid)
+    if genre == 'reprise': return 0
+    return max(1, min(5, math.ceil((b - a) / PAS_CLE)))
+
+
+def temps_cles(pid):
+    """Repères aux secondes ENTIÈRES (0, 1, …, D) : seuls respectés exactement par Grok (mesuré le 16/11)."""
+    if plan(pid)[4] == 'reprise': return []
+    return [float(t) for t in range(duree(pid) + 1)]
+
 if __name__ == '__main__':
     args = sys.argv[1:]
     def opt(nom, defaut):
