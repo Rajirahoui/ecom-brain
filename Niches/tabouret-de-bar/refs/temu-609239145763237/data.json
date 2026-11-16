@@ -1,0 +1,197 @@
+{
+ "url": "https://www.temu.com/fr/tabourets-de-bar-lot-de-2-hauteur-r%C3%A9glable-60-80-cm-pivotants-%C3%A0-360--transparent-assise-rembourr%C3%A9e--pieds-%C3%A0-pieds-crois%C3%A9s-en-m%C3%A9tal-pour-comptoir-de-cuisine-bar---caf%C3%A9-g-609239145763237.html",
+ "goodsId": 609239145763237,
+ "name": "Tabourets de bar lot de 2, hauteur réglable 60-80 cm, pivotants à 360°, dossier transparent, assise rembourrée, repose-pieds à pieds croisés en métal, pour comptoir de cuisine, bar domestique, bistrot, café",
+ "price": "122,64€",
+ "sold": 0,
+ "gallery": [
+  "https://img-eu.kwcdn.com/local-goods-img/31c18fd5/3d5ae4d8-db74-48fb-957f-27a06600cebe/4a22b9ac7583e7e02fca9863107d8d11.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/825fbb15/242af7f8-8811-485a-831d-a1912d8353ba/c1a7452cf3439ce4300cdc830a89ddfa.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/74acd192/3c0a24be-550c-4727-b562-ab22ccb7a173/eb40ed99a96d81ec84e7e8c586f150d3.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/da9b2f76/d901f72b-83ea-476b-b37c-fe0ca26e4bb7/45ebea298bf13297b7c9c2b710a2f820.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/76410486/0f8cb639-d824-4cb4-9ac0-a01efc2268b6/a654bcb5af95ffe629f2a2d70e75a367.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/47b6d7/bde192fa-7cef-457a-8275-58b39901dc8b/683daec325a2bf7744d9673aedc49f56.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/5a743a73/bead829f-7ce3-4eea-af01-9e12b706cf94/0f5edef625d04f9cb85c7af78d19323e.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/48424175/14d91314-9d58-490d-9042-56cac362a98d/5d813d2beddcd3e2b4067174bd8bf1cf.jpeg.a.jpg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Autre matériel",
+    "Panneau à base de bois"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Matériau du siège",
+   "values": [
+    "Faux cuir"
+   ],
+   "refPid": 684,
+   "referenceId": 0
+  },
+  {
+   "key": "Caractéristiques du tabouret de bar",
+   "values": [
+    "Ajustable"
+   ],
+   "refPid": 685,
+   "referenceId": 0
+  },
+  {
+   "key": "Matériau du cadre",
+   "values": [
+    "Métal"
+   ],
+   "refPid": 186,
+   "referenceId": 0
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Contemporain"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Espèces d'arbres",
+   "values": [
+    "Bois dur"
+   ],
+   "refPid": 4097,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Type de formation de bois",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 4098,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Marque",
+   "values": [
+    "FAUMRTA"
+   ],
+   "refPid": 1960,
+   "referenceId": 110024343155
+  },
+  {
+   "key": "Propriétés de la batterie",
+   "values": [
+    "Sans batterie"
+   ],
+   "refPid": 2153,
+   "referenceId": 0
+  },
+  {
+   "key": "Assemblé ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 6495,
+   "referenceId": 0
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "14MV68G58G"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "Guangdong, China"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "text": "Tabourets de Bar Transparents Modernes : Ce tabouret de bar transparent présente des lignes fluides et un design minimaliste. Le dossier en plastique hautement transparent crée un contraste net avec le coussin de siège en PU blanc et s'intègre facilement dans les styles d'intérieur nordique, moderne ou industriel\nTabourets de Bar Transparents Modernes : Ce tabouret de bar transparent présente des lignes fluides et un design minimaliste. Le dossier en plastique hautement transparent crée un contraste net avec le coussin de siège en PU blanc et s'intègre facilement dans les styles d'intérieur nordique, moderne ou industriel\nHauteur réglable et rotation à 360° : Les tabourets sont équipés d'un mécanisme de levage à gaz fiable. La hauteur du siège peut être ajustée en douceur de 60 cm à 80 cm pour s'adapter à la hauteur des comptoirs ou des bars, alliant fonctionnalité et esthétique. La fonction de pivotement à 360° améliore la flexibilité, facilitant les mouvements et les interactions sociales\nConstruction robuste et durable : Ces tabourets sont soutenus par une base métallique solide et un repose-pieds. Le diamètre de la base de 44,4 cm assure une excellente stabilité et sécurité, capable de supporter un poids allant jusqu'à 120 kg\nCaractéristiques améliorant le confort : Le dossier incurvé offre un soutien lombaire. Le siège mesure 45,7 cm"
+  },
+  {
+   "text": "de large, et l'anneau de pied intégré réduit la fatigue des jambes lors d'une utilisation prolongée, garantissant une posture détendue pour les repas et les conversations\nApplication polyvalente : Le design moderne et transparent s'intègre parfaitement à tout style de décoration. Idéal pour les cuisines compactes, les cafés tendance, les salons de bureau ou les bistrots commerciaux, il crée une atmosphère ouverte et aérée même dans les petits espaces\nAvantage gain de place : Le design de base compact et le cadre transparent minimisent l'encombrement visuel, rendant ces tabourets particulièrement adaptés aux appartements, aux petits espaces ou aux zones multifonctionnelles où l'efficacité de l'espace est importante\nAssemblage et entretien faciles : Comprend tout le matériel nécessaire et des instructions simples pour une installation rapide. Le siège en PU et le dossier en plastique résistant aux rayures avec une structure de support métallique peuvent être nettoyés sans effort, ce qui permet de gagner du temps en entretien\nRemarque : En raison des différences entre les appareils d'affichage et les conditions d'éclairage, il peut y avoir de légères variations de couleur entre le produit et l'image. Ceci est normal. Les dimensions mesurées manuellement peuvent varier ; la taille réelle du produit est définitive. Merci pour votre compréhension"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/a105b49d/f3fcc294-f3f5-42c2-a66b-5973f4890c7c/4a22b9ac7583e7e02fca9863107d8d11.jpeg.a.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/4033075/d9605b42-915e-4d79-a009-f0cb08565e64/c1a7452cf3439ce4300cdc830a89ddfa.jpeg.a.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/2f95674d/e6986f38-52b1-400b-b86a-e5c417a6e2d4/eb40ed99a96d81ec84e7e8c586f150d3.jpeg.a.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/1a665c01/daaca35e-c5b8-4c4f-beb5-2e9d0a97907b/45ebea298bf13297b7c9c2b710a2f820.jpeg.a.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/89dbc6d9/da8fc6bb-3bc7-42ba-99f5-7e80d49ab986/a654bcb5af95ffe629f2a2d70e75a367.jpeg.a.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/6f650295/c6756b2f-a35e-483f-b3f3-2a8345f602d7/683daec325a2bf7744d9673aedc49f56.jpeg.a.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/855be363/fdd9282c-2adc-4cfb-a75a-b5c6d5a5d4ed/0f5edef625d04f9cb85c7af78d19323e.jpeg.a.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/f02cbb8f/9f8d53f0-60c0-48e3-8ca9-c0b1799e5c22/5d813d2beddcd3e2b4067174bd8bf1cf.jpeg.a.jpg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Articles:Noir + Transparent + Métal + Plastique + Lot de 2",
+   "price": "122,64€",
+   "stock": 10
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 1465,
+  "boutique_score": 4.4
+ },
+ "reviews": []
+}
