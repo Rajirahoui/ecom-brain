@@ -1,0 +1,81 @@
+{
+ "goodsId": "603298920799898",
+ "total": 6,
+ "lus": 6,
+ "avis": [
+  {
+   "id": "74629581969039002",
+   "score": 5,
+   "texte": "Top magnifique et très costaud déjà étrenné 👍👍👍👍",
+   "nom": "Marie Laure Gallic",
+   "date": "le 28 mai 2026",
+   "variante": "jaune",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/21137b290dc/5423cb53-218c-4a87-bf7b-17086196f5ef_900x1200.jpeg"
+   ],
+   "goodsId": "603298920799898"
+  },
+  {
+   "id": "74682021942664858",
+   "score": 5,
+   "texte": "excellente\nmontage tres facile",
+   "nom": "ch***es",
+   "date": "le 14 juil. 2026",
+   "variante": "jaune",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/217a7c6468/2a918bca-e93e-4530-bf36-35b70e09fa1f.jpeg"
+   ],
+   "goodsId": "603298920799898"
+  },
+  {
+   "id": "74778372705623706",
+   "score": 5,
+   "texte": "",
+   "nom": "mi***14",
+   "date": "le 10 oct. 2026",
+   "variante": "jaune",
+   "photos": [],
+   "goodsId": "603298920799898"
+  },
+  {
+   "id": "74751825797979802",
+   "score": 5,
+   "texte": "",
+   "nom": "Baziluck Christelle",
+   "date": "le 16 sept. 2026",
+   "variante": "jaune",
+   "photos": [],
+   "goodsId": "603298920799898"
+  },
+  {
+   "id": "74768012338536090",
+   "score": 1,
+   "texte": "No comment",
+   "original": "",
+   "nom": "To***on",
+   "date": "le 1 oct. 2026",
+   "variante": "jaune",
+   "photos": [],
+   "goodsId": "603298920799898"
+  },
+  {
+   "id": "74630050237914778",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "Marie Laure Gallic",
+   "date": "le 28 mai 2026",
+   "variante": "jaune",
+   "photos": [],
+   "goodsId": "603298920799898"
+  }
+ ],
+ "similaires_ecartes": 0,
+ "urls": [
+  "https://www.temu.com/fr/api/bg/engels/reviews/similar/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/info",
+  "https://rewimg-eu.kwcdn.com/review-image/21137b290dc/5423cb53-218c-4a87-bf7b-17086196f5ef_900x1200.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/217a7c6468/2a918bca-e93e-4530-bf36-35b70e09fa1f.jpeg"
+ ]
+}

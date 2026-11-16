@@ -1,0 +1,141 @@
+{
+ "url": "https://www.temu.com/fr/ensemble-de--tabourets-de-bar-de-style-boh%C3%A8me-avec-support--en-rotin-pe-avec--pieds-dimensions-42-5-cm-x-52-cm-x-102-cm-en-jaune-et-noir-g-601103701333415.html",
+ "goodsId": 601103701333415,
+ "name": "Ensemble de deux tabourets de bar de style bohème avec support dorsal, en rotin PE, avec repose-pieds, dimensions 42,5 cm x 52 cm x 102 cm, en jaune et noir",
+ "price": "198,89€",
+ "sold": "1 vente",
+ "gallery": [
+  "https://img.kwcdn.com/product/open/f1c8037e2e1a413fbca74206291a3e17-goods.jpeg",
+  "https://img.kwcdn.com/product/open/8b1e4c32add84e1e9238b2c4e95b3320-goods.jpeg",
+  "https://img.kwcdn.com/product/open/70d13ed20700474089fa8a79afba7a93-goods.jpeg",
+  "https://img.kwcdn.com/product/open/7bd29e287c104e329fafdf98e9e47674-goods.jpeg",
+  "https://img.kwcdn.com/product/open/c378d2a8061b483e9f28cca28d2f404f-goods.jpeg",
+  "https://img.kwcdn.com/product/open/e089fef43ec943cc825abbab4439a947-goods.jpeg",
+  "https://img.kwcdn.com/product/open/e089fef43ec943cc825abbab4439a947-goods.jpeg",
+  "https://img.kwcdn.com/product/open/57d9ac9305874fd7aa684f2a1d7af408-goods.jpeg",
+  "https://img.kwcdn.com/product/open/107fc7656f404e3f839554654d837629-goods.jpeg",
+  "https://img.kwcdn.com/product/open/2392aa9d997b4380b6e3f2b72063749d-goods.jpeg",
+  "https://img.kwcdn.com/product/open/8990b591347d495d93409495c63c46c5-goods.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Métal"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Col rond"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Contemporain"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Non"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Assemblé ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 6495,
+   "referenceId": 0
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "QA7837850"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "Guangdong, China"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "img": "https://img.kwcdn.com/product/open/8b1e4c32add84e1e9238b2c4e95b3320-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/8b1e4c32add84e1e9238b2c4e95b3320-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/8b1e4c32add84e1e9238b2c4e95b3320-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/f1c8037e2e1a413fbca74206291a3e17-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/70d13ed20700474089fa8a79afba7a93-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/e089fef43ec943cc825abbab4439a947-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/7bd29e287c104e329fafdf98e9e47674-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/c378d2a8061b483e9f28cca28d2f404f-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/57d9ac9305874fd7aa684f2a1d7af408-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/107fc7656f404e3f839554654d837629-goods.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:835-856V00YL",
+   "price": "198,89€",
+   "stock": 90
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 152,
+  "boutique_score": 3.9
+ },
+ "reviews": []
+}
