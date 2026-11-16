@@ -1151,7 +1151,15 @@ def images_plan(pid):
                 if j >= i0: out.append(f.to_image().convert('RGB').resize((W, H), Image.LANCZOS))
         assert len(out) == n, (pid, len(out), n)
         return a, out
-    return _images_plan_b006(pid)
+    a, out = _images_plan_b006(pid)
+    # 16/11 : la dernière image forcée sur la clé Codex faisait un saut d'une image avant la coupe (606 : 38 contre 6 dans la
+    # source), et répétait la clé au raccord de deux morceaux (333 = 334 pendant le recul rapide de la caméra). On garde la
+    # dernière image de Grok ; la clé reste seulement en première image (le morceau suivant part d'elle).
+    if (CLIPS / f'{pid}-plan.mp4').exists() and pid not in CLES_SEULES:
+        with av.open(str(CLIPS / f'{pid}-plan.mp4')) as c:
+            for f in c.decode(video=0): der = f
+        out[-1] = der.to_image().convert('RGB').resize((W, H), Image.LANCZOS)
+    return a, out
 
 
 _GARDE = (" The glowing drawings stay exactly those of the keyframes: same lines, same colours; only the hand moves and the "
