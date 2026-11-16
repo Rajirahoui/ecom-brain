@@ -1,0 +1,23 @@
+{
+ "goodsId": "606713101057415",
+ "total": 1,
+ "lus": 1,
+ "avis": [
+  {
+   "id": "74786491301133703",
+   "score": 5,
+   "texte": "",
+   "nom": "El More",
+   "date": "le 17 oct. 2026",
+   "variante": "Vert + Métal & Bois + Mousse",
+   "photos": [],
+   "goodsId": "606713101057415"
+  }
+ ],
+ "similaires_ecartes": 0,
+ "urls": [
+  "https://www.temu.com/fr/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/similar/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/info"
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "goodsId": "606220270282531",
+ "total": 3,
+ "lus": 2,
+ "avis": [
+  {
+   "id": "74782271411889955",
+   "score": 5,
+   "texte": "Super wkomponować się w nowa kuchnie i salon bardzo wygodne i poprawnie wykonane polecam niezdecydowany towar wart swej ceny do wyspy pierwsza klasa",
+   "nom": "Zbigniew Szymoniak",
+   "date": "le 14 oct. 2026",
+   "variante": "Noir / 4 pièces",
+   "photos": [],
+   "goodsId": "606220270282531"
+  },
+  {
+   "id": "74719956872242979",
+   "score": 5,
+   "texte": "",
+   "nom": "Imen louati",
+   "date": "le 18 août 2026",
+   "variante": "Café Léger / 4 pièces",
+   "photos": [],
+   "goodsId": "606220270282531"
+  }
+ ],
+ "similaires_ecartes": 0,
+ "urls": [
+  "https://www.temu.com/fr/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/similar/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/info"
+ ]
+}
