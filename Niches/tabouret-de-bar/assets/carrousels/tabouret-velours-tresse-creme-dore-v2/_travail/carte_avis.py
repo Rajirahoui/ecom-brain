@@ -14,7 +14,7 @@ def D(s, w):
     except Exception: pass
     return f
 lignes = ['« ils sont magnifiques', 'comme sur la photo […]', 'facile à monter', 'et superbe qualité. »']
-cw, ch = 470, 470; cx0 = (W - cw) // 2; cy0 = 330
+cw, ch = 470, 440; cx0 = (W - cw) // 2; cy0 = 330
 # ombre douce
 om = Image.new('L', (W, H), 0); ImageDraw.Draw(om).rounded_rectangle([cx0 + 6, cy0 + 12, cx0 + cw + 6, cy0 + ch + 12], 28, fill=90)
 om = om.filter(ImageFilter.GaussianBlur(18)); img.paste((0, 0, 0), (0, 0), om)
@@ -34,6 +34,5 @@ for l in lignes:
     w = d.textlength(l, font=G); d.text(((W - w) / 2, y), l, font=G, fill=NOIR); y += 50
 y += 18; d.line([(W / 2 - 50, y), (W / 2 + 50, y)], fill=NOIR, width=2); y += 26
 n = 'ja***ed'; f = D(32, 'SemiBold'); w = d.textlength(n, font=f); d.text(((W - w) / 2, y), n, font=f, fill=NOIR); y += 50
-# Ligne « Avis sur ce modèle, coloris beige » retirée à la demande de Raji le 16/11 ; la date reste.
-s = 'janvier 2026'; f = D(21, 'Regular'); w = d.textlength(s, font=f); d.text(((W - w) / 2, y), s, font=f, fill=GRIS)
+# Lignes « Avis sur ce modèle, coloris beige » et date retirées à la demande de Raji le 16/11.
 img.save(OUT)
