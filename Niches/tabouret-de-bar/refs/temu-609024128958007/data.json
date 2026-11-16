@@ -1,0 +1,104 @@
+{
+ "url": "https://www.temu.com/fr/lot-de-4-tabourets-de-bar-en-m%C3%A9tal-de-24-pouces-tabourets-de-bar-%C3%A0-hauteur-de-comptoir-tabourets-de-cuisine---empilables-avec--pieds-g-609024128958007.html",
+ "goodsId": 609024128958007,
+ "name": "Lot de 4 tabourets de bar en métal de 24 pouces, tabourets de bar à hauteur de comptoir, tabourets de cuisine sans dossier empilables avec repose-pieds",
+ "price": "100,43€",
+ "sold": "5 ventes",
+ "gallery": [
+  "https://img-eu.kwcdn.com/local-goods-img/21674a234c/f1a84e57-1724-40c1-b085-09e77bcd7f0d.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/21674a234c/80fcfc79-b554-4300-ba6b-f173ce38d8c5.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/21674a234c/89bfff0b-5e80-4420-ab3a-7842a50967bf.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/21674a234c/13ba63c5-2f5a-4fa4-896b-865adcab740e.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Métal"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 0,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 0
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Non"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 0,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Marque",
+   "values": [
+    "S AFSTAR"
+   ],
+   "refPid": 1960,
+   "referenceId": 110026395010,
+   "enhanceDisplay": 0
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "18MGX8VX7X"
+   ],
+   "copyable": 1,
+   "customProperty": 2,
+   "enhanceDisplay": 0
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "Zhejiang, China"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "text": "Couleur : Noir\nMatériau : Métal\nDimensions globales : 16\" x 16\" x 24\" / 40 x 40 x 61 cm (L x l x H)\nTaille du siège : 12\" x 12\" / 30 x 30 cm (L x H)\nHauteur du repose-pieds : 7\"/ 18 cm\nCapacité de poids : 330 lbs/150 kg\nPoids net : 31 lbs / 14 kg\nContenu du colis :\n4 x Tabourets de bar en métal\n1 x Notice d'instructions"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/21674a234c/f1a84e57-1724-40c1-b085-09e77bcd7f0d.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:Noir",
+   "price": "100,43€",
+   "stock": 20
+  }
+ ],
+ "review": {
+  "num": 1,
+  "score": 5,
+  "boutique_num": 16014,
+  "boutique_score": 4.7
+ },
+ "reviews": [
+  {
+   "score": 5,
+   "texte": "",
+   "nom": "ve***.7",
+   "date": "le 8 nov. 2026",
+   "variante": "Noir",
+   "photos": [],
+   "goodsId": "609024128958007"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "goodsId": "609024128958007",
+ "total": 1,
+ "lus": 1,
+ "avis": [
+  {
+   "id": "74810650055982647",
+   "score": 5,
+   "texte": "",
+   "nom": "ve***.7",
+   "date": "le 8 nov. 2026",
+   "variante": "Noir",
+   "photos": [],
+   "goodsId": "609024128958007"
+  }
+ ],
+ "similaires_ecartes": 0,
+ "urls": [
+  "https://www.temu.com/fr/api/bg/engels/reviews/similar/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/info"
+ ]
+}
