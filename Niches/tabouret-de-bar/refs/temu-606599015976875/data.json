@@ -1,0 +1,217 @@
+{
+ "url": "https://www.temu.com/fr/lot-de-2-tabourets-de-bar-rotatifs-%C3%A0-360-et-%C3%A0-hauteur-r%C3%A9glable-en-bois-de--avec-rev%C3%AAtement-et--en-pu-pour-cuisine-restaurant-bar-g-606599015976875.html",
+ "goodsId": 606599015976875,
+ "name": "Lot de 2 tabourets de bar rotatifs à 360° et à hauteur réglable, en bois de noyer avec revêtement et dossier en PU, pour cuisine, restaurant, bar",
+ "price": "92,01€",
+ "sold": "69 ventes",
+ "gallery": [
+  "https://img.kwcdn.com/product/fancy/0f8a040c-abfb-4d5b-9000-f66e113b3b2b.jpg",
+  "https://img.kwcdn.com/product/fancy/46281dc7-7450-4fb1-8d5b-09f272550c4b.jpg",
+  "https://img.kwcdn.com/product/fancy/18c6d644-d770-48bf-b921-56b3b2e41cf4.jpg",
+  "https://img.kwcdn.com/product/fancy/726f01fb-3887-44a6-b627-a1b4159fcdcf.jpg",
+  "https://img.kwcdn.com/product/algo_framework/ImageCm2InAlgo/4dc8a918-3c8f-11f1-9f37-0a580ab03093.jpg",
+  "https://img.kwcdn.com/product/fancy/62ca2f12-ecf4-44f2-98f3-c42d4ad324af.jpg",
+  "https://img.kwcdn.com/product/fancy/5f984c7b-467d-468b-8afb-e42182e87a80.jpg",
+  "https://img.kwcdn.com/product/fancy/258dfd82-98b0-43f7-82a8-421293eec1da.jpg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "matériaux de revêtement",
+    "Panneau à base de bois"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 0
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 0
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Contemporain"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 0,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 0
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 0,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Espèces d'arbres",
+   "values": [
+    "Bois dur"
+   ],
+   "refPid": 4097,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 0
+  },
+  {
+   "key": "Type de formation de bois",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 4098,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 0
+  },
+  {
+   "key": "Assemblé ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 6495,
+   "referenceId": 0,
+   "enhanceDisplay": 0
+  },
+  {
+   "key": "Niveau de ressort à gaz",
+   "values": [
+    "Niveau 2"
+   ],
+   "refPid": 7973,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 0
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "2VM006K5W3"
+   ],
+   "copyable": 1,
+   "customProperty": 2,
+   "enhanceDisplay": 0
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "Zhejiang, China"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "img": "https://img.kwcdn.com/product/fancy/dd602b75-11fd-43bb-aeb5-58e3b05ad4c1.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/f90d64ed-fa49-449e-bd2e-0f4f2e81d369.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/92ab4db2-f8be-43c2-afc4-5d7c72823258.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/018653e6-1d34-424e-937b-e5021a18166f.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/31c1771a-5ad3-4f02-8b62-b99eec2dd3ba.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/726f01fb-3887-44a6-b627-a1b4159fcdcf.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/4b227b4a-28ea-4f0c-9b28-c02a40edf8f0.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/d765f882-982d-4265-969e-fa3eea745290.jpg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:Cuir Faux Marron",
+   "price": "92,01€",
+   "stock": 62
+  },
+  {
+   "spec": "Couleur:Noir + Similicuir",
+   "price": "92,01€",
+   "stock": 55
+  },
+  {
+   "spec": "Couleur:Rouge vin + lin",
+   "price": "92,01€",
+   "stock": 45
+  }
+ ],
+ "review": {
+  "num": 9,
+  "score": 5,
+  "boutique_num": 195,
+  "boutique_score": 4.6
+ },
+ "reviews": [
+  {
+   "score": 5,
+   "texte": "Livraison rapide, reçu en seulement 4 jours ! Les tabourets sont conformes à la description, bien finis, confortables et faciles à monter. Bon rapport qualité-prix. Je recommande sans hésiter, aussi bien pour le produit que pour la rapidité d'expédition.",
+   "nom": "Kableu",
+   "date": "le 4 sept. 2026",
+   "variante": "Noir + Similicuir",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/21152342a24/db7c7a1f-7a65-4d55-9bfa-97e4de76f154_450x747.png.compressed.png"
+   ],
+   "goodsId": "606599015976875"
+  },
+  {
+   "score": 5,
+   "texte": "Bien reçus, facile à monter.\nEncore plus beaux que sur l'image.\nBelle qualité, j'adore, je suis ravie !",
+   "nom": "Véronique VKL (Kika)",
+   "date": "le 10 nov. 2026",
+   "variante": "Noir + Similicuir",
+   "photos": [],
+   "goodsId": "606599015976875"
+  },
+  {
+   "score": 5,
+   "texte": "Рекомендую….",
+   "nom": "Oleksandra Vengrynyuk",
+   "date": "le 13 oct. 2026",
+   "variante": "Cuir Faux Marron",
+   "photos": [],
+   "goodsId": "606599015976875"
+  },
+  {
+   "score": 5,
+   "texte": "Super zufrieden :) Schnelle Lieferung, Hocker sehen aus wie auf den Fotos, einfache Montage, gut Qualität",
+   "nom": "Va***el",
+   "date": "le 29 oct. 2026",
+   "variante": "Cuir Faux Marron",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/21674a0bd0/a9456fc2-ed5d-4af4-88b9-bb7094fbd22e.jpeg"
+   ],
+   "goodsId": "606599015976875"
+  }
+ ]
+}
