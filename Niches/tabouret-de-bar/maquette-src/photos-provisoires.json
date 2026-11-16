@@ -348,15 +348,17 @@
   "pret": true
  },
  "../assets/carrousels/tabouret-velours-bleu-dossier-haut-v1/02-ilot-matin.png": {
-  "nom": "accueil-ilot-velours-bleu.jpg",
+  "nom": "accueil-50-hauteurs.jpg",
   "local": true,
-  "id": "gid://shopify/MediaImage/76183210557765",
-  "pret": true
+  "id": "gid://shopify/MediaImage/76249433637189",
+  "pret": true,
+  "remplace": "photo concurrente refaite avec notre tabouret, 2026-11-17"
  },
  "../assets/carrousels/tabouret-tissu-lin-gris-clair-v1/03-hauteur.png": {
-  "nom": "accueil-guide-hauteur-lin-gris.jpg",
+  "nom": "accueil-51-guide.jpg",
   "local": true,
-  "id": "gid://shopify/MediaImage/76183210885445",
-  "pret": true
+  "id": "gid://shopify/MediaImage/76249433669957",
+  "pret": true,
+  "remplace": "photo concurrente refaite avec notre tabouret, 2026-11-17"
  }
 }

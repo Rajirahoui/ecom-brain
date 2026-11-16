@@ -62,7 +62,7 @@
     "tb_hauteurs": {
       "type": "tb-hauteurs",
       "settings": {
-        "img_1": "shopify://shop_images/accueil-ilot-velours-bleu.jpg"
+        "img_1": "shopify://shop_images/accueil-50-hauteurs.jpg"
       }
     },
     "tb_manifeste": {
@@ -86,7 +86,7 @@
     "tb_annonce_marque": {
       "type": "tb-annonce-marque",
       "settings": {
-        "img_1": "shopify://shop_images/accueil-guide-hauteur-lin-gris.jpg"
+        "img_1": "shopify://shop_images/accueil-51-guide.jpg"
       }
     },
     "tb_promesse": {

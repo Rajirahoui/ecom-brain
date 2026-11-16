@@ -15,6 +15,7 @@ updated: 2026-11-16
 - **Correspondances** : héros gris = velours gris foncé pieds noirs ; héros cognac = simili cuir marron ; mosaïque = cannage noyer, osier et lin, velours marron réglable, velours crème doré (aussi dans la section îlot), bois et simili blanc ; styles = industriel carré lot de 4, scandinave coque noire hêtre, acacia rond, velours noir à accoudoirs ; lettre = scandinave coque blanche.
 - **Règles appliquées** : ni alcool (le meuble bar ne garde que verres et carafes), ni nourriture, ni dehors, ni affiche à figure.
 - **Moteur** : Codex au quota (« try again at 3:24 AM ») ; les 12 images viennent de ChatGPT web dans le Chrome 9444, sans fenêtre, 1 essai chacune. Outils et briefs : `Niches/tabouret-de-bar/assets/accueil/briefs/`.
+- **Ajout, à la demande de Raji** : les sections « Quelle hauteur choisir ? » et « Le guide des hauteurs » montraient nos images de carrousel (îlot velours bleu, infographie hauteur lin gris). Elles reçoivent maintenant deux scènes de Pavane refaites de la même façon : îlot zellige vert avec le velours vert pétale, îlot en chêne brut avec le velours bleu canard réglable. Textes alternatifs des deux sections mis à jour. Sur l'accueil actuel de Pavane, ces deux sections n'ont plus de photo, seulement des boutons : les scènes viennent des onglets produits de leur accueil.
 - **Reste provisoire** : 26 photos des cartes « coups de cœur » (cartes inventées, à brancher sur nos vrais produits) et 4 photos de personnes (promesse, engagements). Voir `Build — reste manuel` point 1.
 
 

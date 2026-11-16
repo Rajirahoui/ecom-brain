@@ -42,6 +42,8 @@ PLAN = {
     "37-style-bois": (["provisoire-37-"], "Deux tabourets de bar en bois d'acacia autour d'une table haute"),
     "38-style-velours": (["provisoire-38-"], "Tabouret de bar en velours noir à accoudoirs"),
     "47-lettre": (["provisoire-47-"], "Tabouret de bar scandinave blanc, pieds en hêtre"),
+    "50-hauteurs": (["accueil-ilot-velours-bleu"], "Deux tabourets de bar en velours vert devant un îlot en enduit et noyer"),
+    "51-guide": (["accueil-guide-hauteur-lin-gris"], "Deux tabourets de bar réglables en velours bleu canard devant un îlot en chêne"),
 }
 
 
