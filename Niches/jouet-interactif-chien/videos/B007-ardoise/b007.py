@@ -873,6 +873,11 @@ K_REF_COULEUR = (" The LAST attached image shows this same dressed seated woman 
                  "exactly its colours and shapes (yellow hair, soft pink long dress, blue drape, skin colour only on the face and "
                  "hands). Colour only the parts already coloured in the FIRST image (same progress); the rest keeps only its glowing "
                  "white outline. ")
+# 16/11 : la 1re réf. du contour (642) sortait avec la robe déjà coloriée en rose, alors qu'à ce moment la source n'a que le
+# tracé blanc -> consigne explicite pour les plans du décalque (P13, P14).
+K_HAB_CONTOUR = ("IN THIS FRAME NOTHING IS COLOURED YET: the printed picture under the board stays black and white (grey tones), the "
+                 "dress included; the only glow on it is the white traced outline, exactly as far as in the original. No pink, no "
+                 "yellow, no blue on the woman. ")
 K_FIN_HABILLEE = (
     "Apart from the picture of the woman changed in 5), everything stays pixel-identical: same framing and camera angle, same light "
     "and colours, the clear acrylic LED board, its frame and glowing edge, the markers, the furniture and decor. Hands look like "
@@ -934,7 +939,7 @@ def prompt_cle(k):
     ancre = m in ANCRE and k != ANCRE[m] and not hab
     return (codex_cles.ENTETE + K_DEBUT + (K_HOMME if 'homme' in qui else '') + (K_ADO if 'ado' in qui else '')
             + (K_ENFANT if 'enfant' in qui else '') + K_QUI.get(m, '') + (K_BOUCHE if genre == 'parole' else '')
-            + (K_HABILLEE if hab else '') + txt
+            + (K_HABILLEE if hab else '') + (K_HAB_CONTOUR if MERE[pid] in ('P13', 'P14') else '') + txt
             + ((K_REF_CONTOUR if ref[1] == 'contour' else K_REF_COULEUR) if ref else '')
             + (K_ANCRE if ancre else '') + (K_FIN_HABILLEE if hab else K_FIN))
 
