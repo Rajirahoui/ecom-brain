@@ -1,0 +1,88 @@
+{
+ "url": "https://www.temu.com/fr/bar-stool--argent-cm-%C3%B8-35x74-g-603989622026455.html",
+ "goodsId": 603989622026455,
+ "name": "BAR STOOL PARIS GRIS/ARGENT CM Ø 35X74",
+ "price": "99,40€",
+ "sold": "2 ventes",
+ "gallery": [
+  "https://img-eu.kwcdn.com/local-goods-img/f15a6c05/03096764-dcc3-45b0-80ce-199cfda8eecc/5d0025a9105c838a8dc1d433ce6082d7.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Marque",
+   "values": [
+    "MF MAURO FERRETTI"
+   ],
+   "refPid": 1960,
+   "referenceId": 110031937002
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "17053W0K7"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "Fujian, China"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "text": "Barre de tabouret en bois et velours bleu. Sièges finis en argent inspirés des salles de maquillage des grandes divas de Hollywood. Idéal pour le placer dans la chambre ou le salon pour se sentir comme une star."
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/4d132b5c/8d2b5272-b7bd-41a9-bd02-95d59683eacc/5d0025a9105c838a8dc1d433ce6082d7.jpeg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/be4f84ff/f25eaa9b-4e50-4042-b09c-03577fa17915/ce4d4fef6079a1aebfeaa5c724e8f112.jpeg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/71dab1e/01dc5fba-c3da-484c-800e-7aa9fa5f2ba3/245219199fcc98a65bc0c683aca57fa0.jpeg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/1db84e29/bd27f08e-3043-4019-a015-09af2846b216/3d1656c156ce1c50bce4f0ff441c3a16.jpeg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/7c2d50ba/e69c82ac-b074-4728-82c1-2519faa6fff1/d84524965107a6f0a17f3c3d591ac41f.jpeg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/e977a6f7/b2adb0b6-e5f4-4ec2-a868-4cd1dc1aa671/1f6ed19cee8ec31a241459ce7517b91f.jpeg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/15568794/32b5b2a2-25b7-4527-9610-58d2552093cb/d19202817b4151fa2f9a7558ca761d9a.jpeg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/a8b59cc9/a48f6b53-e808-4b16-af66-5fde47da24b1/65a5f8a2035a94fe99d77df0bdb108b3.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Quantité:5",
+   "price": "99,40€",
+   "stock": 24
+  }
+ ],
+ "review": {
+  "num": 1,
+  "score": 5,
+  "boutique_num": 122,
+  "boutique_score": 4.8
+ },
+ "reviews": [
+  {
+   "score": 5,
+   "texte": "Los taburetes,son igual que la foto,muy bonitos,pero el asiento no es blando,y vienen desmontado,es fácil.",
+   "nom": "Joaquin Alonso Marco",
+   "date": "le 10 nov. 2025",
+   "variante": "5",
+   "photos": [],
+   "goodsId": "603781316096469"
+  }
+ ]
+}
