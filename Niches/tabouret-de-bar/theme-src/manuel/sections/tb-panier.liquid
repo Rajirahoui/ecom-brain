@@ -1,0 +1,81 @@
+{%- comment -%}
+  Panier latéral calqué sur le cart-drawer de maisonpavane.com (relevé le 2026-11-16) :
+  « Votre panier • », articles (photo, titre, prix, croix, − 1 +), « Ajouter un code de réduction »,
+  Total estimé, « Livraison à domicile offerte », Voir le panier / Procéder au paiement, 4 réassurances.
+  Panier vide : message + « Explorez ces collections ».
+  Rendu par layout/tb.liquid ; tout ce qui est dans #tb-panier-contenu est re-rendu par l'API Section Rendering
+  (sections=tb-panier) après chaque ajout, suppression ou changement de quantité (assets/tb-pavane.js).
+{%- endcomment -%}
+<div class="tb-panier-tiroir" id="tb-panier" hidden>
+  <div class="tb-tp-voile" data-tb-panier-fermer></div>
+  <div class="tb-tp-in" role="dialog" aria-modal="true" aria-labelledby="tb-tp-titre" tabindex="-1">
+    <button type="button" class="tb-tp-fermer" data-tb-panier-fermer aria-label="Fermer le panier">{% render 'tb-panier-icone', nom: 'croix' %}</button>
+    <div class="tb-tp-contenu" id="tb-panier-contenu" data-tb-nb="{{ cart.item_count }}">
+      <div class="tb-tp-tete">
+        <p class="tb-tp-titre" id="tb-tp-titre">Votre panier{%- if cart.item_count > 0 -%}<span class="tb-tp-point" role="img" aria-label="{{ cart.item_count }} article{% if cart.item_count > 1 %}s{% endif %}"></span>{%- endif -%}</p>
+      </div>
+
+      {%- if cart.item_count == 0 -%}
+        <div class="tb-tp-corps tb-tp-vide">
+          <div class="tb-tp-vide-in">
+            <div>
+              <p class="tb-tp-vide-t">Votre panier est actuellement vide.</p>
+              <p class="tb-tp-vide-txt">Vous ne savez pas par où commencer ? Explorez ces collections :</p>
+            </div>
+            {% render 'tb-panier-collections' %}
+          </div>
+        </div>
+      {%- else -%}
+        <div class="tb-tp-corps">
+          <ul class="tb-tp-liste" role="list">
+            {%- for item in cart.items -%}{% render 'tb-panier-article', item: item %}{%- endfor -%}
+          </ul>
+        </div>
+
+        <div class="tb-tp-pied">
+          <div class="tb-tp-addons">
+            <button type="button" class="tb-tp-code-btn" data-tb-code-ouvrir aria-controls="tb-tp-code" aria-expanded="false">{% render 'tb-panier-icone', nom: 'etiquette' %}<span class="tb-lien">Ajouter un code de réduction</span></button>
+            {%- assign codes = cart.discount_applications | where: 'type', 'discount_code' -%}
+            {%- if codes.size > 0 -%}
+              <div class="tb-tp-codes">
+                {%- for code in codes -%}
+                  <button type="button" data-tb-code-retirer="{{ code.title | escape }}" aria-label="Retirer le code {{ code.title | escape }}">{{ code.title }}{% render 'tb-panier-icone', nom: 'croix' %}</button>
+                {%- endfor -%}
+              </div>
+            {%- endif -%}
+          </div>
+          <div>
+            {%- for remise in cart.cart_level_discount_applications -%}
+              <p class="tb-tp-ligne-remise"><span>{{ remise.title }}</span><span>−{{ remise.total_allocated_amount | money_without_currency }} €</span></p>
+            {%- endfor -%}
+            <p class="tb-tp-totaux"><span>Total estimé</span><b>{{ cart.total_price | money_without_currency }} €</b></p>
+          </div>
+          <p class="tb-tp-note">Livraison à domicile offerte</p>
+          <form action="{{ routes.cart_url }}" method="post" class="tb-tp-boutons" novalidate>
+            <a class="btn btn-sec" href="{{ routes.cart_url }}">Voir le panier</a>
+            <button class="btn btn-noir" type="submit" name="checkout">Procéder au paiement</button>
+          </form>
+          {% render 'tb-panier-reassurance' %}
+        </div>
+
+        <div class="tb-tp-code" id="tb-tp-code" hidden>
+          <div class="tb-tp-code-voile" data-tb-code-fermer></div>
+          <div class="tb-tp-code-in" role="dialog" aria-label="Ajouter un code de réduction">
+            <button type="button" class="tb-tp-code-fermer" data-tb-code-fermer aria-label="Fermer">{% render 'tb-panier-icone', nom: 'croix' %}</button>
+            <p class="tb-tp-code-t">Ajouter un code de réduction</p>
+            <form data-tb-code-form novalidate>
+              <label class="visually-hidden" for="tb-tp-code-champ">Code de réduction</label>
+              <input class="tb-champ" id="tb-tp-code-champ" name="discount" autocomplete="off" placeholder="Entrez le code de réduction ici" required>
+              <button class="btn btn-noir" type="submit">Appliquer</button>
+              <p class="tb-msg-erreur" role="alert" data-tb-code-erreur></p>
+            </form>
+          </div>
+        </div>
+      {%- endif -%}
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{ "name": "Panier latéral", "settings": [] }
+{% endschema %}

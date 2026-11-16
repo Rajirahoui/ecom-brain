@@ -9,7 +9,15 @@
 {%- assign menu = linklists[section.settings.menu] -%}
 <div class="tb tb-hdr">
   {%- if section.settings.annonce != blank -%}
-    <div class="annonce"><button type="button" aria-label="Message précédent" tabindex="-1">‹</button><span>{{ section.settings.annonce }}</span><button type="button" aria-label="Message suivant" tabindex="-1">›</button></div>
+    {%- comment -%} Plusieurs messages : les séparer par « | » dans le réglage. Ils défilent toutes les 5 s (assets/tb-pavane.js). {%- endcomment -%}
+    {%- assign messages = section.settings.annonce | split: '|' -%}
+    <div class="annonce">
+      <button type="button" aria-label="Message précédent" data-tb-annonce="-1"{% if messages.size < 2 %} hidden{% endif %}>‹</button>
+      <div class="tb-msgs" aria-live="polite">
+        {%- for m in messages -%}<span class="tb-msg" aria-hidden="{% if forloop.first %}false{% else %}true{% endif %}">{{ m | strip }}</span>{%- endfor -%}
+      </div>
+      <button type="button" aria-label="Message suivant" data-tb-annonce="1"{% if messages.size < 2 %} hidden{% endif %}>›</button>
+    </div>
   {%- endif -%}
   <header class="entete">
     <div style="display:flex;align-items:center">
@@ -22,7 +30,7 @@
           {%- assign a_colonnes = false -%}
           {%- for s in l.links -%}{%- if s.links.size > 0 -%}{%- assign a_colonnes = true -%}{%- endif -%}{%- endfor -%}
           <div class="tb-nav">
-            <a href="{{ l.url }}" aria-haspopup="true">{{ l.title }} <svg class="ico"><use href="#i-chev"/></svg></a>
+            <a href="{{ l.url }}" aria-haspopup="true"><span class="tb-lien">{{ l.title }}</span> <svg class="ico"><use href="#i-chev"/></svg></a>
             <div class="tb-mega">
               <div class="tb-mega-in{% if a_colonnes %} tb-mega-col{% endif %}">
                 {%- if a_colonnes -%}
@@ -52,14 +60,16 @@
     <div class="droite">
       <a class="recherche" href="{{ routes.search_url }}"><span>Rechercher un produit</span><svg class="ico" style="width:16px;height:16px"><use href="#i-recherche"/></svg></a>
       <a class="i" href="{{ routes.account_url }}" aria-label="Mon compte"><svg class="ico"><use href="#i-compte"/></svg></a>
-      <a class="i tb-panier" href="{{ routes.cart_url }}" aria-label="Panier, {{ cart.item_count }} article(s)"><svg class="ico"><use href="#i-sac"/></svg>{%- if cart.item_count > 0 -%}<span class="tb-pastille">{{ cart.item_count }}</span>{%- endif -%}</a>
+      <a class="i tb-panier" href="{{ routes.cart_url }}" aria-haspopup="dialog" aria-controls="tb-panier" aria-label="Panier, {{ cart.item_count }} article{% if cart.item_count > 1 %}s{% endif %}"><svg class="ico"><use href="#i-sac"/></svg>{%- if cart.item_count > 0 -%}<span class="tb-pastille" aria-hidden="true"></span>{%- endif -%}</a>
     </div>
   </header>
+  <div class="tb-voile-menu" aria-hidden="true"></div>
 
-  <div class="tb-tiroir" id="tb-tiroir" hidden>
+  <div class="tb-tiroir-voile" data-tb-fermer hidden></div>
+  <div class="tb-tiroir" id="tb-tiroir" role="dialog" aria-modal="true" aria-label="Menu" hidden>
     <div class="tb-tiroir-tete">
       <a class="logo2" href="{{ routes.root_url }}" aria-label="{{ shop.name }}, accueil"><span class="l1">Le</span><span class="l2">Tabouret</span><span class="l3">de Bar</span></a>
-      <button type="button" class="tb-fermer" aria-label="Fermer le menu" data-tb-fermer>×</button>
+      <button type="button" class="tb-fermer" aria-label="Fermer le menu" data-tb-fermer>{% render 'tb-panier-icone', nom: 'croix' %}</button>
     </div>
     <form class="tb-tiroir-rech" action="{{ routes.search_url }}" role="search">
       <input type="search" name="q" placeholder="Rechercher un produit" aria-label="Rechercher un produit">
@@ -88,31 +98,14 @@
   </div>
 </div>
 
-<script>
-  (function () {
-    var t = document.getElementById('tb-tiroir');
-    var b = document.querySelector('[data-tb-ouvrir]');
-    if (!t || !b) return;
-    function ouvrir() { t.hidden = false; b.setAttribute('aria-expanded', 'true'); document.documentElement.style.overflow = 'hidden'; }
-    function fermer() { t.hidden = true; b.setAttribute('aria-expanded', 'false'); document.documentElement.style.overflow = ''; b.focus(); }
-    b.addEventListener('click', ouvrir);
-    t.querySelector('[data-tb-fermer]').addEventListener('click', fermer);
-    t.addEventListener('click', function (e) { if (e.target.closest('a')) fermer(); });
-    document.addEventListener('keydown', function (e) {
-      if (e.key !== 'Escape') return;
-      if (!t.hidden) fermer();
-      var o = document.activeElement && document.activeElement.closest('.tb-nav');
-      if (o) { o.classList.add('tb-ferme'); document.activeElement.blur(); setTimeout(function(){ o.classList.remove('tb-ferme'); }, 300); }
-    });
-  })();
-</script>
+{%- comment -%} Ouverture du menu mobile, Échap, bandeau, ombre au défilement : assets/tb-pavane.js. {%- endcomment -%}
 
 {% schema %}
 {
   "name": "En-tête (maquette)",
   "settings": [
     { "type": "link_list", "id": "menu", "label": "Menu principal (méga-menu)", "default": "main-menu" },
-    { "type": "text", "id": "annonce", "label": "Bandeau d'annonce", "default": "Livraison offerte · expédiée sous 2 jours ouvrés, livrée en 2 à 4 jours" }
+    { "type": "text", "id": "annonce", "label": "Bandeau d'annonce", "info": "Plusieurs messages : séparez-les par |", "default":"Livraison offerte · expédiée sous 2 jours ouvrés, livrée en 2 à 4 jours" }
   ]
 }
 {% endschema %}

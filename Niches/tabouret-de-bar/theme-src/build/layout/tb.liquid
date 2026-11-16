@@ -3,7 +3,9 @@
   Mise en page « Le Tabouret de Bar » : reprend les maquettes accueil-v2 et fiche-produit-v1.
   CSS des maquettes préfixé .tb (assets/tb-accueil.css, assets/tb-fiche.css), polices auto-hébergées
   (snippets/tb-tokens.liquid). Utilisée par index, product, collection et page.
-  Le panier, la recherche et le compte gardent la mise en page Horizon (layout/theme.liquid).
+  Depuis le 2026-11-17, le panier aussi (templates/cart.json -> sections/tb-panier-page) ; le panier latéral
+  (sections/tb-panier) est rendu ici sur toutes ces pages. La recherche et le compte gardent la mise en page
+  Horizon (layout/theme.liquid).
 {%- endcomment -%}
 <html lang="{{ request.locale.iso_code }}">
   <head>
@@ -43,6 +45,9 @@
       {{ 'tb-accueil.css' | asset_url | stylesheet_tag }}
     {%- endif -%}
     {{ 'tb-commun.css' | asset_url | stylesheet_tag }}
+    {%- comment -%} Couleurs, effets et panier de Maison Pavane (demande de Raji du 2026-11-16) : en dernier, il l'emporte. {%- endcomment -%}
+    {{ 'tb-pavane.css' | asset_url | stylesheet_tag }}
+    <script src="{{ 'tb-pavane.js' | asset_url }}" defer></script>
     {%- if template.name == 'index' -%}
       {%- comment -%} Données structurées de l'accueil (la FAQPage est émise par la section tb-faq). {%- endcomment -%}
       {%- capture cible_recherche -%}{{ shop.url }}/search?q={search_term_string}{%- endcapture -%}
@@ -80,5 +85,6 @@
       {{ content_for_layout }}
     </main>
     {% section 'tb-footer' %}
+    {% section 'tb-panier' %}
   </body>
 </html>

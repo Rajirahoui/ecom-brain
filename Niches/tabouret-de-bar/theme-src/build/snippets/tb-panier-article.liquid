@@ -1,0 +1,28 @@
+{%- comment -%}
+  Un article du panier latéral (dessin du cart-drawer de Maison Pavane) : photo 100 px, titre, option,
+  prix de la ligne, croix de suppression et sélecteur − 1 + à droite.
+  Paramètre : item. Les boutons portent data-tb-cle / data-tb-qte, lus par assets/tb-pavane.js.
+  Pas de date de livraison par article : le délai fournisseur n'est pas encore fixé.
+{%- endcomment -%}
+<li class="tb-tp-art" data-tb-ligne="{{ item.key }}">
+  <a class="tb-tp-media" href="{{ item.url }}" tabindex="-1" aria-hidden="true">
+    {%- if item.image -%}{{ item.image | image_url: width: 240 | image_tag: alt: '', loading: 'lazy', width: 100, height: 100 }}{%- endif -%}
+  </a>
+  <div class="tb-tp-infos">
+    <a class="tb-tp-nom tb-lien" href="{{ item.url }}">{{ item.product.title }}</a>
+    {%- unless item.product.has_only_default_variant -%}<p class="tb-tp-opt">{{ item.variant.title }}</p>{%- endunless -%}
+    {%- for prop in item.properties -%}{%- unless prop.last == blank or prop.first contains '_' -%}<p class="tb-tp-opt">{{ prop.first }} : {{ prop.last }}</p>{%- endunless -%}{%- endfor -%}
+    <p class="tb-tp-prix">{{ item.final_line_price | money_without_currency }} €</p>
+    {%- for remise in item.line_level_discount_allocations -%}
+      <p class="tb-tp-remise">{{ remise.discount_application.title }} (−{{ remise.amount | money_without_currency }} €)</p>
+    {%- endfor -%}
+  </div>
+  <div class="tb-tp-actions">
+    <button type="button" class="tb-tp-suppr" data-tb-cle="{{ item.key }}" data-tb-qte="0" aria-label="Supprimer {{ item.product.title | escape }}">{% render 'tb-panier-icone', nom: 'croix' %}</button>
+    <div class="tb-qte">
+      <button type="button" data-tb-cle="{{ item.key }}" data-tb-qte="{{ item.quantity | minus: 1 }}" aria-label="Diminuer la quantité de {{ item.product.title | escape }}">{% render 'tb-panier-icone', nom: 'moins' %}</button>
+      <input type="number" min="0" step="1" inputmode="numeric" value="{{ item.quantity }}" data-tb-cle="{{ item.key }}" aria-label="Quantité de {{ item.product.title | escape }}">
+      <button type="button" data-tb-cle="{{ item.key }}" data-tb-qte="{{ item.quantity | plus: 1 }}" aria-label="Augmenter la quantité de {{ item.product.title | escape }}">{% render 'tb-panier-icone', nom: 'plus' %}</button>
+    </div>
+  </div>
+</li>

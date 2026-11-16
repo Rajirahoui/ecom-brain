@@ -1,0 +1,78 @@
+{%- comment -%}
+  Page panier (/cart) calquée sur maisonpavane.com/cart (relevée le 2026-11-16) : titre « Votre panier »,
+  tableau Produit / Prix / Quantité / Total, puis à droite les 4 réassurances, Total estimé,
+  « Livraison à domicile offerte » et « Procéder au paiement ». Sur mobile, une colonne.
+  Les quantités changent sans recharger la page (assets/tb-pavane.js, attribut data-tb-section).
+{%- endcomment -%}
+<div class="tb-pp" data-tb-section="{{ section.id }}">
+  <h1>Votre panier</h1>
+  {%- if cart.item_count == 0 -%}
+    <div class="tb-pp-vide">
+      <div>
+        <p class="tb-tp-vide-t">Votre panier est actuellement vide.</p>
+        <p class="tb-tp-vide-txt">Vous ne savez pas par où commencer ? Explorez ces collections :</p>
+      </div>
+      {% render 'tb-panier-collections' %}
+    </div>
+  {%- else -%}
+    <table class="tb-pp-table">
+      <thead><tr><th scope="col">Produit</th><th scope="col">Prix</th><th scope="col">Quantité</th><th scope="col">Total</th></tr></thead>
+      <tbody>
+        {%- for item in cart.items -%}
+          <tr class="tb-pp-ligne" data-tb-ligne="{{ item.key }}">
+            <td>
+              <div class="tb-pp-prod">
+                <a class="tb-tp-media" href="{{ item.url }}" tabindex="-1" aria-hidden="true">{%- if item.image -%}{{ item.image | image_url: width: 240 | image_tag: alt: '', loading: 'lazy', width: 100, height: 100 }}{%- endif -%}</a>
+                <div class="tb-tp-infos">
+                  <a class="tb-tp-nom tb-lien" href="{{ item.url }}">{{ item.product.title }}</a>
+                  {%- unless item.product.has_only_default_variant -%}<p class="tb-tp-opt">{{ item.variant.title }}</p>{%- endunless -%}
+                  {%- for remise in item.line_level_discount_allocations -%}<p class="tb-tp-remise">{{ remise.discount_application.title }} (−{{ remise.amount | money_without_currency }} €)</p>{%- endfor -%}
+                  <p class="tb-tp-prix tb-pp-mob-prix">{{ item.final_line_price | money_without_currency }} €</p>
+                  <button type="button" class="tb-pp-retirer tb-pp-bureau" data-tb-cle="{{ item.key }}" data-tb-qte="0">Retirer</button>
+                  <div class="tb-pp-mob">
+                    <div class="tb-qte">
+                      <button type="button" data-tb-cle="{{ item.key }}" data-tb-qte="{{ item.quantity | minus: 1 }}" aria-label="Diminuer la quantité de {{ item.product.title | escape }}">{% render 'tb-panier-icone', nom: 'moins' %}</button>
+                      <input type="number" min="0" step="1" inputmode="numeric" value="{{ item.quantity }}" data-tb-cle="{{ item.key }}" aria-label="Quantité de {{ item.product.title | escape }}">
+                      <button type="button" data-tb-cle="{{ item.key }}" data-tb-qte="{{ item.quantity | plus: 1 }}" aria-label="Augmenter la quantité de {{ item.product.title | escape }}">{% render 'tb-panier-icone', nom: 'plus' %}</button>
+                    </div>
+                    <button type="button" class="tb-pp-retirer" data-tb-cle="{{ item.key }}" data-tb-qte="0">Retirer</button>
+                  </div>
+                </div>
+              </div>
+            </td>
+            <td class="tb-pp-c-prix tb-pp-prix">{{ item.final_price | money_without_currency }} €</td>
+            <td class="tb-pp-c-qte">
+              <div class="tb-qte">
+                <button type="button" data-tb-cle="{{ item.key }}" data-tb-qte="{{ item.quantity | minus: 1 }}" aria-label="Diminuer la quantité de {{ item.product.title | escape }}">{% render 'tb-panier-icone', nom: 'moins' %}</button>
+                <input type="number" min="0" step="1" inputmode="numeric" value="{{ item.quantity }}" data-tb-cle="{{ item.key }}" aria-label="Quantité de {{ item.product.title | escape }}">
+                <button type="button" data-tb-cle="{{ item.key }}" data-tb-qte="{{ item.quantity | plus: 1 }}" aria-label="Augmenter la quantité de {{ item.product.title | escape }}">{% render 'tb-panier-icone', nom: 'plus' %}</button>
+              </div>
+            </td>
+            <td class="tb-pp-c-total tb-pp-prix">{{ item.final_line_price | money_without_currency }} €</td>
+          </tr>
+        {%- endfor -%}
+      </tbody>
+    </table>
+
+    <div class="tb-pp-bas">
+      <div class="tb-pp-resume">
+        {% render 'tb-panier-reassurance' %}
+        <div>
+          {%- for remise in cart.cart_level_discount_applications -%}
+            <p class="tb-tp-ligne-remise"><span>{{ remise.title }}</span><span>−{{ remise.total_allocated_amount | money_without_currency }} €</span></p>
+          {%- endfor -%}
+          <p class="tb-tp-totaux"><span>Total estimé</span><b>{{ cart.total_price | money_without_currency }} €</b></p>
+        </div>
+        <p class="tb-tp-note">Livraison à domicile offerte</p>
+        <form action="{{ routes.cart_url }}" method="post" novalidate>
+          <button class="btn btn-noir" type="submit" name="checkout">Procéder au paiement</button>
+        </form>
+        {%- if additional_checkout_buttons -%}<div class="tb-pp-express">{{ content_for_additional_checkout_buttons }}</div>{%- endif -%}
+      </div>
+    </div>
+  {%- endif -%}
+</div>
+
+{% schema %}
+{ "name": "Page panier (Pavane)", "settings": [] }
+{% endschema %}
