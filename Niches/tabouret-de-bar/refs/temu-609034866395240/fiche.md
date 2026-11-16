@@ -34,7 +34,7 @@ Design & Ergonomie : Le design moderne sans accoudoirs permet de gagner de l'esp
 Style & Design : Cette chaise est conçue dans un style contemporain, ce qui la fait s'intégrer facilement à divers styles de design - du scandinave et japonais au industriel. Le schéma de couleurs neutres du bois clair, du blanc et du noir la rendent un meuble polyvalent qui attire l'œil dans la cuisine, ainsi que dans les cafés ou les bars.
 Emballage et Installation : Emballage pratique : Vous recevez 2 chaises dans un seul paquet, ce qui simplifie l'assemblage et la livraison. Idéal pour une utilisation dans les bars à domicile, les salles à manger, les serres d'hiver ou les salles commerciales. Un meuble de rangement fonctionnel et esthétique qui répond aux plus hautes normes.
 
-## Avis clients (0 lus sur 0, note 0 ; boutique 4.5 sur 36 avis)
+## Avis clients — 0 récupérés sur 0, 0 photos : voir avis.md
 
 
 Photos : 16 en galerie, 18 dans la description (dossier detail/).
