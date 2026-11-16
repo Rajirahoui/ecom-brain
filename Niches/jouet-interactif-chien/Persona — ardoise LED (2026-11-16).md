@@ -42,6 +42,7 @@ Sources brutes : `05_CERVEAU_META_ADS/Campagnes/Ardoise-LED/_donnees-2026-11-16/
   - Vingt minutes de calme pour faire à manger.
   - Se sentir une bonne mère : l'enfant apprend ses lettres, son prénom, la motricité fine, « sans que ça ressemble à une leçon ».
   - En un mot : **remplacer l'écran, pas juste l'enlever.**
+- **Ce qui la fait craquer d'abord** (vidéos Lekverk) : ce n'est pas la douleur, c'est **l'émerveillement**. « C'est pas trop cool ? », « je l'ai achetée pour ma fille mais je veux la garder », « quand ils sont couchés, moi je continue ». La douleur des écrans vient en 2e phrase, comme la justification (« on achète avec l'émotion, on justifie par la raison »).
 - **Quand elle achète.** Octobre à décembre, pour Noël. Elle cherche un cadeau « qui ne finira pas au fond d'un placard ». Elle achète aussi pour les anniversaires.
 
 **Persona secondaire : les grands-parents de 55 à 70 ans, ainsi que les tantes et oncles.** Ils offrent à un petit-enfant, une nièce ou un neveu de 3 à 8 ans. Ils veulent :
@@ -104,7 +105,7 @@ Sur Amazon.fr, une bonne part des avis vient d'eux : « Mon petit fils était ra
 Détail complet dans le relevé du 16/11 :
 - **Angle n°1** : « Une raison lumineuse de poser l'écran ». C'est la pause écran, qui apporte magie, fierté et apprentissage. 57 pubs sur 82.
 - **Cible** : large. Interpellations directes dans certaines pubs : « Si tu es parent d'un enfant de 3 ans et plus… », « Pour le petit-enfant… ».
-- **Accroches qui gagnent** : démonstrations, mains qui dessinent dans la pénombre.
+- **Accroches qui gagnent** : démonstrations, mains qui dessinent dans la pénombre. Les 38 vidéos ont été écoutées une par une (22 scripts, chacun décliné en 2 à 4 accroches visuelles) : `05_CERVEAU_META_ADS/Campagnes/Ardoise-LED/2026-11-16 - Les 38 vidéos Lekverk, une par une.md`. En tête : « C'est pas trop cool, ça ? » (rang 1), « un de mes 5 cadeaux préférés » (2), « je l'ai achetée pour ma fille mais je veux la garder » (3), « de la magie pour les petits artistes » (5), « comment on a stoppé la crise du dîner en 30 secondes » (7).
 - **Preuves** : démonstration en direct, contenu de la boîte (rang 6 en 4 jours), réponse à un commentaire « Je l'ai acheté pour mon fils, il l'adore », témoignage « meilleure concentration en 3 semaines ».
 - **Ventes additionnelles** : lots de 2 et 3, +7 feutres.
 
@@ -255,6 +256,12 @@ L'ardoise classique, le tableau blanc, les feuilles et cahiers de coloriage, l'a
 | « Un dessin animé pendant le repas, ça compte ? » | culpabilité, sentiment d'être jugée | **Créer plutôt que regarder, sans jugement** | Lekverk T16 (« quelque chose pour créer, pas seulement à regarder ») |
 | 15 h-19 h, nuit à 16 h, tout le monde à bout | fatigue | **L'activité des fins d'après-midi d'hiver** | Lekverk (« soirée d'hiver »), Reddit |
 | L'enfant ne tient au coloriage que si je reste assise | manque de temps | **Il joue seul : moins de 5 min d'installation, zéro bazar** | Reddit, Mon Loulou |
+| (envie, pas douleur) « c'est trop beau » | émerveillement, désir | **« Je l'ai acheté pour ma fille… maintenant je veux le garder »**, la détente « comme de la méditation » | Vidéos Lekverk S3 et S4, **rangs 3 et 5** |
+| Crise au restaurant, en voiture, au dîner | stress en public | **Calme immédiat, toujours dans le sac** | Vidéo S5, **rang 7** |
+| « Je n'ai besoin que de 10 / 30 minutes » | épuisement | **Tes 10 minutes de calme t'attendent**, « petit zombie des écrans » | Vidéos S8 et S19, rangs 18 et 56 |
+| Épuisée, culpabilité de l'iPad, désordre de la peinture | désespoir | **« Au pire tu la renvoies, au mieux tu récupères tes soirées »** | Vidéo S9, rang 25 |
+| Seule avec l'enfant le soir, on ne se parle pas | solitude, culpabilité | **30 minutes où je retrouve mon enfant** | Vidéo S21, rang 73 |
+| Les enfants me demandent mon téléphone | lassitude | **« Qui en a le plus besoin, les enfants ou moi ? »** | Vidéo S18, rang 54 |
 
 ## 6. Objections et preuves (à mettre dans les créas et sur la fiche)
 
@@ -319,6 +326,25 @@ Tirées des mots exacts ci-dessus et des titres Lekverk et Lumizou. Une accroche
 28. « Moins de 5 minutes à installer. Zéro bazar. Il joue tout seul. »
 29. « Il fait nuit à 16 h. Voici l'activité qui sauve nos fins d'après-midi. »
 30. « Le cadeau qui ne finit pas sur le côté au bout de 30 minutes. » (angle tante ou grands-parents)
+
+**Ajouts après les 38 vidéos Lekverk** (accroches parlées prouvées, traduites ; détail dans `05_CERVEAU_META_ADS/Campagnes/Ardoise-LED/2026-11-16 - Les 38 vidéos Lekverk, une par une.md`)
+31. « C'est pas trop cool, ça ? » (S1, **rang 1**)
+32. « C'est un de mes 5 cadeaux préférés, impossible d'y résister. » (S2, **rang 2**)
+33. « Je l'ai achetée pour ma fille… mais maintenant j'ai envie de la garder. » (S3, **rang 3**)
+34. « De la magie pour les petits artistes. » (S4, **rang 5**)
+35. « Voici comment on a stoppé la crise du dîner en 30 secondes. » (S5, **rang 7**)
+36. « On a trouvé le nouveau jouet préféré des enfants. » (S6, rang 13)
+37. « Le meilleur cadeau qu'on utilise vraiment tous les jours. » (S7, rang 14)
+38. « Je n'aurais jamais cru que mon enfant oublierait l'iPad. » (S8, rang 18)
+39. « Je peux être honnête ? Je suis tellement fatiguée. » (S9, rang 25)
+40. « Des enfants dans toute la France s'arrachent cette ardoise. » (S10, rang 26, à adapter au marché)
+41. « Ça, c'était mon fils, 7 ans. 45 minutes d'iPad chaque soir. » (S16, rang 41)
+42. « J'ai acheté ça pour Noël à mes petits-enfants… six mois après, elle le réclame tous les jours. » (S17, rang 48)
+43. « Je suis souvent seule avec mon enfant le soir. On ne se parle pas. » (S21, rang 73)
+44. « Qui en a le plus besoin : les enfants… ou moi ? » (S18, rang 54)
+45. « J'avais juste besoin de dix minutes de calme. » (S19, rang 56)
+
+Leçon des tests Lekverk : chaque script est décliné en 2 à 4 accroches visuelles (même voix, image des 3 premières secondes différente). Les accroches « envie » (cool, cadeau, je le garde) passent devant les accroches « douleur ».
 
 Ton à garder sur toutes les pubs : **sans jugement**. On parle à la première personne (« moi aussi je… »). On n'affirme rien sur le lecteur : les règles Meta interdisent de présumer ses attributs personnels, par exemple « tu es une mauvaise mère ».
 

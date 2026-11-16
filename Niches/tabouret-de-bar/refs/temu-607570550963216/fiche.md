@@ -23,7 +23,7 @@
 ## Textes de la description
 
 
-## Avis clients (0 lus sur 0, note 0 ; boutique 3.7 sur 3 avis)
+## Avis clients — 0 récupérés sur 0, 0 photos : voir avis.md
 
 
 Photos : 6 en galerie, 5 dans la description (dossier detail/).
