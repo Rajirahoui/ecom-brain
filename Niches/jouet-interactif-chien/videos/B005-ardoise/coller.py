@@ -83,7 +83,8 @@ def reboucher_st(ims, ks, cle, a, Hb, quads):
     place ; le reste avec la clé la plus proche, couleur égalisée. 16/11 : la clé seule laissait un rectangle visible (bois plus
     net et plus sombre que la vidéo) ; SIFT ne trouvait pas assez de points sur ce bois flou."""
     n = len(ims); Hh, Wd = ims[0].shape[:2]
-    masques = [masque_texte(f) for f in ims]
+    # 16/11 : +5 px autour du masque, sinon le contour noir des lettres laissait un pointillé sombre au bord
+    masques = [cv2.dilate(masque_texte(f).astype(np.uint8), np.ones((11, 11), np.uint8)) > 0 for f in ims]
     petits = [cv2.GaussianBlur(cv2.resize(gris(f), (Wd // 2, Hh // 2)), (0, 0), 1).astype(np.float32) for f in ims]
     ys_, xs_ = np.mgrid[0:Hh, 0:Wd]
     tables = []
@@ -123,7 +124,7 @@ def reboucher_st(ims, ks, cle, a, Hb, quads):
             if not 0 <= u < n: continue
             W = W_vers(u, t)
             g = tirer(ims[u], W).astype(np.float32)
-            if anneau.any() and np.abs(g[anneau] - ims[t][anneau]).mean() > 10:   # recalage raté : on n'utilise pas
+            if anneau.any() and np.abs(g[anneau] - ims[t][anneau]).mean() > 14:   # recalage raté : on n'utilise pas
                 stats['rejet'] += 1; continue
             mm = tirer(masques[u].astype(np.uint8) * 255, W, cv2.INTER_NEAREST) > 0
             ok = tirer(np.full((Hh, Wd), 255, np.uint8), W, cv2.INTER_NEAREST, cv2.BORDER_CONSTANT, 0) > 250
