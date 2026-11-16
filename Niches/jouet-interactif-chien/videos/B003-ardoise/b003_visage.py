@@ -88,16 +88,78 @@ def lancer(nom):
 
 
 def morceau(nom):
-    """Images du résultat ramenées au nombre exact d'images du morceau (image la plus proche)."""
+    """Images du résultat (25 i/s chez kie) ramenées au nombre exact d'images du morceau (30 i/s) : les positions
+    intermédiaires sont faites par flux optique (interp.py de B002), pas en doublant des images (saccade une image sur cinq)."""
+    import numpy as np, interp
     a, b = MORCEAUX[nom]; n = b - a + 1
-    ims = images(V / f'apres-{nom}.mp4', 0, 10 ** 6)
-    return [ims[min(len(ims) - 1, round(i * (len(ims) - 1) / (n - 1)))] for i in range(n)]
+    ims = [np.asarray(x, dtype=np.float32) for x in images(V / f'apres-{nom}.mp4', 0, 10 ** 6)]
+    out = []
+    for i in range(n):
+        x = i * (len(ims) - 1) / (n - 1); j = int(x); f = x - j
+        im = ims[j] if f < 1e-6 or j + 1 >= len(ims) else interp.intermediaire(ims[j], ims[j + 1], f)
+        out.append(Image.fromarray(np.clip(im, 0, 255).astype(np.uint8)))
+    return out
+
+
+# 17/11 : Animate Replace a CHANGÉ LE PRODUIT (V20 : l'ardoise est devenue un verre de boisson verte ; V03 : feutres disparus
+# de la table, tracé effacé). Leçon B003 du 15/11 confirmée : contrôler le produit. On ne prend donc du résultat que la TÊTE
+# (visage, cheveux, cou), suivie image par image (YuNet), collée avec un bord fondu sur notre v2 : produit, mains, décor = v2.
+MODELES = Path('C:/Users/redle/AppData/Local/Temp/claude/0b7b92acb4967c66/ce84658e-d764-4a58-a84c-5fc880a1b7e0/scratchpad/b006/modeles')
+
+
+def boites(ims):
+    import cv2, numpy as np
+    det = cv2.FaceDetectorYN.create(str(MODELES / 'yunet.onnx'), '', (W, H), 0.5)
+    bx = []
+    for im in ims:
+        _, f = det.detect(cv2.cvtColor(np.asarray(im), cv2.COLOR_RGB2BGR))
+        bx.append(None if f is None else max(f, key=lambda r: r[2] * r[3])[:4].astype(float))
+    ok = [i for i, b in enumerate(bx) if b is not None]
+    for i in range(len(bx)):   # trous : boîte de l'image détectée la plus proche
+        if bx[i] is None: bx[i] = bx[min(ok, key=lambda j: abs(j - i))]
+    arr = np.array(bx)
+    return [arr[max(0, i - 2):i + 3].mean(0) for i in range(len(arr))]   # lissage sur 5 images (pas de tremblement du masque)
+
+
+_SEG = {}
+
+
+def silhouette(im):
+    """Masque de la personne (rembg u2net_human_seg), comme b008.masque_personnes."""
+    import numpy as np
+    from rembg import new_session, remove
+    if 's' not in _SEG: _SEG['s'] = new_session('u2net_human_seg')
+    return (np.asarray(remove(im, session=_SEG['s'], only_mask=True)) > 40).astype(np.uint8)
+
+
+def compo(nom):
+    # 17/11 : 1re version (ellipse large) : en V01 le fond à gauche de la tête venait du rendu Wan, qui a remplacé le haut du
+    # meuble en bois par un arceau doré -> masque = zone de la tête ∩ silhouette (ancienne ∪ nouvelle) : le décor reste celui de la v2.
+    import cv2, numpy as np
+    a, b = MORCEAUX[nom]
+    neuf, avant = morceau(nom), images(BASE, a, b)
+    bn, ba = boites(neuf), boites(avant)
+    out = []
+    for i in range(len(neuf)):
+        zone = np.zeros((H, W), np.uint8)
+        for (x, y, w, h) in (bn[i], ba[i]):   # union des deux têtes : ni l'ancienne coiffure ni la nouvelle ne dépassent
+            cx, cy = x + w / 2, y + h / 2
+            cv2.ellipse(zone, (int(cx), int(cy - 0.15 * h)), (int(0.85 * w), int(1.3 * h)), 0, 0, 360, 1, -1)
+            cv2.rectangle(zone, (int(cx - 0.4 * w), int(cy)), (int(cx + 0.4 * w), int(cy + 1.2 * h)), 1, -1)   # cou
+        pers = cv2.dilate(silhouette(neuf[i]) | silhouette(avant[i]), np.ones((9, 9), np.uint8))
+        m = cv2.GaussianBlur((zone & pers).astype(np.float32), (0, 0), 4)[..., None]
+        out.append(Image.fromarray(np.clip(np.asarray(neuf[i], np.float32) * m + np.asarray(avant[i], np.float32) * (1 - m), 0, 255).astype(np.uint8)))
+    return out
 
 
 def assembler():
     neuf = {}
     for nom, (a, b) in MORCEAUX.items():
-        if (V / f'apres-{nom}.mp4').exists(): neuf.update({a + i: im for i, im in enumerate(morceau(nom))})
+        cache = V / f'compo-{nom}.npz'   # compo() calculé une fois (rembg ~5 min), relu ensuite
+        if cache.exists():
+            import numpy as np
+            neuf.update({a + i: Image.fromarray(x) for i, x in enumerate(np.load(cache)['images'])})
+        elif (V / f'apres-{nom}.mp4').exists(): neuf.update({a + i: im for i, im in enumerate(compo(nom))})
     tmp = V / 'video-sans-son.mp4'
     with av.open(str(BASE)) as c, av.open(str(tmp), 'w') as out:
         st = out.add_stream('libx264', rate=FPS); st.width, st.height, st.pix_fmt = W, H, 'yuv420p'; st.options = {'crf': '18'}
