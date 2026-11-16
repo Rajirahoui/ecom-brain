@@ -160,6 +160,12 @@ K_FIN = (
     "look like real people filmed with an iPhone: real skin, natural hair, never waxy, plastic or doll-like. No added text, no logo, "
     "no watermark.")
 
+# 16/11 : K_FIN interdit de toucher aux dessins ; pour les plans dont les dessins sont remplacés (consigne 4), fin adaptée.
+K_FIN_DESSINS = (
+    "Apart from the drawings and words changed in 4), everything stays pixel-identical: same framing and camera angle, same light "
+    "and colours, the clear acrylic LED board, its stand and its glowing edge, the markers, the furniture, floor, walls and decor. "
+    "People look like real people filmed with an iPhone: real skin, natural hair, never waxy, plastic or doll-like. No added "
+    "caption, no logo, no watermark.")
 
 def refs_et_texte(qui, pid=None):
     refs, noms = [], []
@@ -174,7 +180,7 @@ def refs_et_texte(qui, pid=None):
                                             "shoulders (a boy's haircut grown long, not a girl's long hair), heather-grey hoodie"]
     elif 'ado' in qui: refs += [TETE_ADO]; noms += ["a portrait of OUR TEENAGE BOY"]
     if 'enfant' in qui: refs += [TETE_ENFANT]; noms += ["a close crop of OUR LITTLE BOY's head (golden blond tousled hair)"]
-    txt = (" The other attached images, in order after the first one, are: " + '; '.join(noms) + ". Use them ONLY for the identity "
+    txt = "" if not noms else (" The other attached images, in order after the first one, are: " + '; '.join(noms) + ". Use them ONLY for the identity "
            "of these people (face, hair, skin, hands, clothes colour); never copy their pose, head angle, expression, framing, light or "
            "background: the first image decides all of that. ")
     if pid in ADO_DE_DOS:
@@ -234,7 +240,7 @@ def prompt_cle(k):
             + (K_ENFANT if 'enfant' in qui else '') + K_DESSINS.get(pid, '')
             + (K_BOUCHE if genre == 'parole' else '') + (K_HABILLEE if habillee else '') + txt
             + ((K_REF_CONTOUR if ref[1] == 'contour' else K_REF_COULEUR) if ref else '')
-            + (K_REF_DESSIN if dref is not None and dref != k else '') + K_FIN)
+            + (K_REF_DESSIN if dref is not None and dref != k else '') + (K_FIN_DESSINS if pid in K_DESSINS else K_FIN))
 
 
 def refs_cle(k):
