@@ -23,13 +23,13 @@ Méthode qui a marché sur B001 v3 et B002 :
 - jamais d'objet ajouté dans une main cachée par les sous-titres (leçon B002 : le feutre inventé sous les mots) ;
 - UN tirage Grok continu par plan, au plus 4 repères (limite kie), étirement par flux optique (interp.py).
 Plafond : 300 crédits (choix écrit de Raji du 15/11). Registre : _travail/depenses.jsonl. Clé Kie : ~/.kie.env, jamais affichée.
-  python b005.py devis
-  python b005.py cles [S03 | 210 ...] [--essais 2] [--paralleles 3]   (Codex, gratuit)
-  python b005.py verif                       contrôle chiffré des clés + planches
-  python b005.py grok S01 ... [--dry-run]    (PAYANT, 4,5 cr par seconde en 720p)
-  python b005.py assembler                   tdn-B003-ardoise.mp4 (sans son) + contrôle des coupes
-  python b005.py apercu S01 ...              source | B003 côte à côte, joué deux fois
-  python b005.py comparaison                 ORIGINAL | B003 avec le son d'origine
+  python b006.py devis
+  python b006.py cles [S03 | 210 ...] [--essais 2] [--paralleles 3]   (Codex, gratuit)
+  python b006.py verif                       contrôle chiffré des clés + planches
+  python b006.py grok S01 ... [--dry-run]    (PAYANT, 4,5 cr par seconde en 720p)
+  python b006.py assembler                   tdn-B003-ardoise.mp4 (sans son) + contrôle des coupes
+  python b006.py apercu S01 ...              source | B003 côte à côte, joué deux fois
+  python b006.py comparaison                 ORIGINAL | B003 avec le son d'origine
 """
 import json, math, os, shutil, subprocess, sys, threading, time, urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -580,7 +580,7 @@ CONSIGNES_GROK_B005 = {
 def requete(pid):
     _, a, b, qui, genre, desc = plan(pid)
     prompt = (desc + INTRO + GENRE[genre] + ''.join(PERSONNES[q] for q in ('homme', 'ado', 'enfant') if q in qui)
-              + (MAINS_TXT if pid in MAINS_SEULES else '') + CONSIGNES_GROK.get(pid, '') + FIN)
+              + (MAINS_TXT if pid in MAINS_SEULES else '') + CONSIGNES_B006.get(pid, '') + FIN)
     if pid in REPLIQUES:
         prompt += (f' He says in French, in a warm, natural, conversational voice, exactly these words and nothing else: "{REPLIQUES[pid]}" '
                    'Only his voice: no music, no other sound.')
@@ -610,9 +610,11 @@ def tirer(pid, dry=False):
 
 # 15/11 : S07 (0,8 s, la source bouge à peine) : deux tirages Grok ratés (bras qui traverse, puis tête qui se retourne) ->
 # images refaites par flux optique entre les clés 539 et 563 (gratuit, comme B001 v3 P2).
-CLES_SEULES = {'P07': [(469, 512)], 'P08': [(513, 541)]}   # 16/11 : P09 retiré (caméra qui zoome fort : le fondu doublait les images 590-640) -> Grok
+CLES_SEULES = {'P04': [(106, 111)]}   # B006 : P04 ne dure que 6 images -> fondu de mouvement entre ses 2 clés, sans Grok (gratuit)
+_CLES_SEULES_B005 = {'P07': [(469, 512)], 'P08': [(513, 541)]}   # 16/11 : P09 retiré (caméra qui zoome fort : le fondu doublait les images 590-640) -> Grok
 # 16/11 : P02, Grok a fondu la main aux images 76-77 (double image) -> on les remplace par les voisines nettes (gratuit, 2 images).
-REMPLACER = {'P02': {76: 75, 77: 78}, 'P09': {670: 669}}   # P09 : la dernière image sautait vers la clé 670 (écart 13)   # B005 : tableaux sans personne, fondu de mouvement entre nos clés (gratuit)
+REMPLACER = {}
+_REMPLACER_B005 = {'P02': {76: 75, 77: 78}, 'P09': {670: 669}}   # P09 : la dernière image sautait vers la clé 670 (écart 13)   # B005 : tableaux sans personne, fondu de mouvement entre nos clés (gratuit)
 # 16/11, Raji : « à 25 s le mannequin change de cheveux un très court instant ». En P17, la clé de fin (751) a des cheveux plus
 # foncés que la clé 725 : Grok bascule vers elle à l'image 746. On garde le rendu jusqu'à 745 et on l'étire sur les 27 images
 # du plan (ralenti de 0,78 fois, invisible sur un plan de dos où il fait défiler son téléphone). Gratuit.
@@ -680,11 +682,7 @@ def assembler():
             for pk in st.encode(av.VideoFrame.from_image(im.convert('RGB').resize((W, H)))): out.mux(pk)
             n += 1
         # 15/11 soir : un morceau retouché sur la vraie vidéo (b003_edit.py, Wan 2.7 Video Edit) remplace la version Grok.
-        import b005_edit as b003_edit
-        retouche = {}
-        for nom in b003_edit.MORCEAUX:
-            if (b003_edit.E / f'edit-{nom}.mp4').exists():
-                a0, ims = b003_edit.images_morceau(nom); retouche.update({a0 + i: im for i, im in enumerate(ims)})
+        retouche = {}   # B006 : aucune retouche de la vraie vidéo
         # 15/11 nuit, Raji : S16 « il faut le téléphone en main » (la retouche l'avait changé en dessin) et S02 « il faut le
         # produit » (le remplacement avait mis un livre à la place de l'ardoise) -> versions Grok, qui ont le bon contenu.
         GARDER_GROK = set()
@@ -723,7 +721,7 @@ def apercu(pids):
 
 
 def comparaison():
-    cible = T / 'comparaison-original-vs-B005.mp4'
+    cible = T / 'comparaison-original-vs-B006.mp4'
     codex_cles.archiver(cible)
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(SOURCE), '-i', str(SORTIE), '-filter_complex',
                     '[0:v]scale=720:1280,setsar=1,fps=30[a];[1:v]scale=720:1280,setsar=1[b];[a][b]hstack=inputs=2[v]',
@@ -756,7 +754,7 @@ if __name__ == '__main__':
     elif cmd == 'grok':
         with ThreadPoolExecutor(3) as ex:
             for l in ex.map(lambda p: tirer(p, dry), reste or [p[0] for p in PLANS]): print(l, flush=True)
-        print('dépense cumulée B005 :', depense_cumulee(), '/', PLAFOND)
+        print('dépense cumulée B006 :', depense_cumulee(), '/', PLAFOND)
     elif cmd == 'assembler': assembler()
     elif cmd == 'apercu': apercu(reste or [p[0] for p in PLANS])
     elif cmd == 'comparaison': comparaison()
