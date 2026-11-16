@@ -1307,7 +1307,9 @@ def duree(pid):
     return SCENES_V6[pid] if pid in SCENES_V6 else _duree_v4(pid)
 
 
-for _s in SCENES_V6:
+# R01 (« Practice », reprise de la créa 6) : sa version v5 (vraie image + main collée) sautait de 5,1 sur la 1re clé de P01 (image
+# 59 = notre image 763 de la créa 6), contre 0,1 dans la source -> R01 revient à nos images de la créa 6 (raccord 0).
+for _s in list(SCENES_V6) + ['R01']:
     for _f in (T / 'edit').glob(f'compo-{_s}*.npz'):
         if not _f.stem.endswith(('-v5', '-ecarte')): _f.rename(_f.with_name(_f.stem + '-v5.npz'))
 

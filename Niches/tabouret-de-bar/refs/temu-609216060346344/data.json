@@ -1,0 +1,83 @@
+{
+ "url": "https://www.temu.com/fr/tabouret-de-bar-pivotant-ergonomique-avec-assise-en-velours--hauteur-r%C3%A9glable-et--pieds-int%C3%A9gr%C3%A9-chaise-de-comptoir-de-cuisine-moderne-g-609216060346344.html",
+ "goodsId": 609216060346344,
+ "name": "Tabouret de bar pivotant ergonomique avec assise en velours moelleux, hauteur réglable et repose-pieds intégré - Chaise de comptoir de cuisine moderne",
+ "price": "114,54€",
+ "sold": 0,
+ "gallery": [
+  "https://img-eu.kwcdn.com/local-goods-img/8c83aad/065f1125-6a90-4879-838f-8ed391b87cd6.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/9c7c08a9/6adc2309-3a63-482a-a541-33667a72a836.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/fc7510d0/e8b3cb73-4192-4c7a-8324-f321b9beb264.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/2690f33e/24a64fc7-25b8-4353-be2f-f4d73612bdc7.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Velours"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 0,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Matériau du cadre",
+   "values": [
+    "Métal"
+   ],
+   "refPid": 186,
+   "referenceId": 0,
+   "enhanceDisplay": 0
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 0
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "13M86817W3"
+   ],
+   "copyable": 1,
+   "customProperty": 2,
+   "enhanceDisplay": 0
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "Poland"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "text": "Améliorez votre espace de vie avec ce tabouret de bar pivotant sophistiqué, qui combine un design moderne avec un confort supérieur. Le riche rembourrage en velours offre un siège doux et accueillant, parfait pour les moments de détente. Un robuste repose-pieds carré est intégré pour offrir un excellent soutien des jambes. Le système de levage à gaz facile à utiliser vous permet de personnaliser la hauteur pour que votre comptoir ou votre bar soient parfaits. Sa structure métallique durable et sa base carrée stable assurent une utilisation longue durée et une sécurité. Ce tabouret est une addition chic à tout espace de cuisine contemporain ou de divertissement, offrant un endroit élégant et confortable pour le dîner et la conversation. Points importants : Coussin de siège en velours somptueux pour un confort supérieur ; Repose-pieds carré intégré pour une relaxation accrue ; Modification de la hauteur sans effort grâce au levage à gaz ; Structure métallique robuste avec une base carrée stable ; Design contemporain qui s'adapte au décor moderne"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/a447f974/74fffb6c-80af-4332-b74e-7dd09891cf06.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:nuances de jaune / Taille:hauteur : 114 cm, largeur : 40 cm, profondeur : 39 cm",
+   "price": "114,54€",
+   "stock": 22
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 19,
+  "boutique_score": 3.4
+ },
+ "reviews": []
+}
