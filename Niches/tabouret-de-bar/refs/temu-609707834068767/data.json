@@ -1,0 +1,79 @@
+{
+ "url": "https://www.temu.com/fr/tabouret-de-bar-en-fer--de-u-pour--g-609707834068767.html",
+ "goodsId": 609707834068767,
+ "name": "Tabouret de bar en fer en forme de U pour dossier",
+ "price": "91,99€",
+ "sold": 0,
+ "gallery": [
+  "https://img-eu.kwcdn.com/local-goods-img/f3b53bd8/b4df7bc5-1bfd-44a9-9301-6378fa2331f6.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/f153e6f5/9bb82cc4-1044-40f6-bfec-6c607bfac33c.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/6f971022/2c207915-4145-49b5-b712-cc427fdd9904.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/53d9563f/27c20c12-7ee5-486f-92a5-433e7c46064c.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/ce2c764d/a7a1d4dd-e108-45ed-86f0-0403dc8bec0a.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/5455621d/477290e1-1d5f-4402-a0d3-b2b54e2195e1.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/edc3ce80/f232dac6-5383-4fd0-afac-0387b5d0795f.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "12M2Q8W8W2"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "Guangdong, China"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/f153e6f5/9bb82cc4-1044-40f6-bfec-6c607bfac33c.jpeg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/f3b53bd8/b4df7bc5-1bfd-44a9-9301-6378fa2331f6.jpeg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/6f971022/2c207915-4145-49b5-b712-cc427fdd9904.jpeg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/53d9563f/27c20c12-7ee5-486f-92a5-433e7c46064c.jpeg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/ce2c764d/a7a1d4dd-e108-45ed-86f0-0403dc8bec0a.jpeg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/5455621d/477290e1-1d5f-4402-a0d3-b2b54e2195e1.jpeg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/edc3ce80/f232dac6-5383-4fd0-afac-0387b5d0795f.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Modèle:Noir 4 pièces",
+   "price": "91,99€",
+   "stock": 15
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 270,
+  "boutique_score": 4.5
+ },
+ "reviews": []
+}
