@@ -33,7 +33,7 @@ Decor objects only: plants in pots, ceramics, wooden boards, kitchenware, a cara
 Real-life details: a skirting board, one wall socket on the side of the island.
 ```
 
-## Les 13 décors
+## Les 27 décors
 
 | # | Nom | Famille reprise | Notre version, en prompt |
 |---|---|---|---|
@@ -51,7 +51,26 @@ Real-life details: a skirting board, one wall socket on the side of the island.
 | D12 | **Blanc et trois globes** | façades blanches sans poignée, colonnes chêne, trois suspensions globes | `Handle-less white kitchen with oak tall cabinets, a light oak island with a white worktop, three pleated white globe pendants above the island, pale oak floor, soft even light.` |
 | D13 | **Chêne clair et chevrons** | îlot chêne clair, plan blanc épais, parquet à chevrons | `Light oak kitchen island with a thick white worktop, herringbone oak parquet, wooden bowls and a small olive tree on the worktop, soft diffused light.` |
 
-Décors écartés : la scène de Maison Pavane avec un jardin derrière la porte-fenêtre ne garde que le coin bar (D4), sans la fenêtre. Leurs packshots sur fond blanc ne sont pas des décors.
+### Familles ajoutées après le relevé complet (378 scènes, `refs/decors-maison-pavane/`)
+
+| # | Nom | Famille reprise | Notre version, en prompt |
+|---|---|---|---|
+| D14 | **Noir mat et noyer** | façades noir mat, îlot en placage noyer, parquet chaud | `Kitchen with matte black handle-less cabinets, a walnut-veneer island with a slim black worktop, a warm strip light under the wall cabinets, mid-oak floor, evening light.` |
+| D15 | **Taupe et cave à vin** | façades gris taupe, îlot gris clair, colonne vitrée intégrée | `Kitchen with taupe-grey cabinets, a pale grey island with a thick stone worktop, a built-in glass-front cabinet filled with jars and glasses, light oak floor, soft daylight.` |
+| D16 | **Îlot bleu ciel cannelé et marbre** | îlot bleu pâle cannelé, plan marbre blanc veiné, façades crème | `Kitchen island with a pale sky-blue fluted front and a white veined marble worktop, cream shaker cabinets behind, honey oak floor, a bowl of red apples on the worktop.` |
+| D17 | **Terrazzo** | îlot en terrazzo coloré, mur blanc, parquet | `Kitchen island clad in light terrazzo with small terracotta, black and grey chips, white walls and white cabinets, natural oak floor, bright neutral light.` |
+| D18 | **Marbre noir veiné** | plan et crédence en marbre noir veiné, îlot blanc | `White kitchen island with a black marble worktop with fine gold veins, matching black marble backsplash, white cabinets, light floor, soft directional light.` |
+| D19 | **Brique et bleu nuit** | mur de briques rouges, façades bleu nuit ou vert foncé, plan bois | `Kitchen with a red-brick wall, midnight-blue lower cabinets, a solid oak worktop, black tap, light grey stone floor tiles, warm side light.` |
+| D20 | **Bleu nuit et marbre blanc** | îlot bleu nuit, plan marbre blanc épais, parquet foncé | `Kitchen island painted deep navy blue with a thick white marble worktop, white wall cabinets, dark herringbone parquet, a vase of white flowers.` |
+| D21 | **Vert forêt laqué** | façades vert sapin, marbre clair, bois chaud | `Kitchen with deep forest-green cabinets, a light marble backsplash, a slatted oak island front with a pale stone worktop, warm oak floor, soft evening light.` |
+| D22 | **Enduit beige et rotin** | îlot arrondi en enduit beige, trois suspensions en rotin, carrelage beige | `Kitchen with a rounded island finished in beige lime plaster and a matching worktop, three woven rattan pendants above it, plastered walls, large beige floor tiles, warm afternoon light.` |
+| D23 | **Poutres et blanc chaulé** | plafond à poutres de bois, cuisine blanche, suspensions en fibre | `Whitewashed kitchen under exposed dark wooden ceiling beams, white cabinets, a wooden island, two woven fibre pendants, terracotta floor tiles, Mediterranean warm light.` |
+| D24 | **Pierre grise brute** | îlot en pierre grise texturée, mur à tasseaux bois | `Kitchen island in rough textured grey stone with a matching worktop, a vertical oak slat wall behind, pale stone floor, soft cool daylight.` |
+| D25 | **Damier beige** | sol damier crème et beige, comptoir enduit, bois foncé | `Kitchen with a cream and beige checkerboard floor, a plastered counter in warm off-white, dark wood shelves with ceramics, soft warm light.` |
+| D26 | **Travertin et bois du soir** | bois chaud, plan et crédence en travertin, lumière basse dorée | `Warm wood kitchen with a travertine worktop and travertine backsplash, a walnut island, low golden evening light from the side, ceramic bowls and a linen towel.` |
+| D27 | **Table haute de salle à manger** | table haute en bois au milieu d'une pièce, sans cuisine | `Dining area with a solid wood high bar table in the middle of the room, a jute rug, a white wall with one framed abstract print, a paper pendant lamp above, oak floor.` |
+
+Décors écartés : les scènes de terrasse, de jardin et de bord de mer. Les scènes avec une grande baie vitrée ne gardent que la cuisine, la fenêtre devient un voilage. Les packshots sur fond blanc et les gros plans ne sont pas des décors.
 
 ## Attribution
 
