@@ -1,0 +1,33 @@
+{
+ "goodsId": "609809302651807",
+ "total": 2,
+ "lus": 2,
+ "avis": [
+  {
+   "id": "74811236218365848",
+   "score": 1,
+   "texte": "Die Nietenverarbeitung ist schief und entspricht nicht meinem Geschmack. Hinzu kommt, dass man den Shop einige auffordern muss um ein Rücksendeetikett zu bekommen.",
+   "nom": "an***ng",
+   "date": "le 9 nov. 2026",
+   "variante": "Noir + Velours + Mousse",
+   "photos": [],
+   "goodsId": "609044798498712"
+  },
+  {
+   "id": "74808184006567832",
+   "score": 1,
+   "texte": "Leider waren die Nieten sehr schief eingesetzt, das hat das Aussehen gemindert. Fotos liegen Rückerstattungsantrag bei.",
+   "nom": "ca***61",
+   "date": "le 6 nov. 2026",
+   "variante": "Noir + Velours + Mousse",
+   "photos": [],
+   "goodsId": "609044798498712"
+  }
+ ],
+ "similaires_ecartes": 9,
+ "urls": [
+  "https://www.temu.com/fr/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/similar/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/info"
+ ]
+}

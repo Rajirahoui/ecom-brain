@@ -26,13 +26,16 @@ Sources brutes : `05_CERVEAU_META_ADS/Campagnes/Ardoise-LED/_donnees-2026-11-16/
   - Quand elle éteint, c'est la crise. Cinq minutes après, elle entend « je m'ennuie ».
   - Un soir de fatigue, elle crie « plus d'écrans pendant un mois ! », puis elle culpabilise.
   - Elle se sent jugée par les autres parents : on lui fait la morale sur les écrans.
+- **Le moment critique : de 15 h à 19 h**, au retour de l'école ou de la crèche, jusqu'au dîner (« la demi-heure avant le dîner où tout le monde est à bout »). L'hiver, il fait nuit à 16 h et toute la maison tourne en rond : c'est notre saison de vente.
 - **Ce qu'elle a déjà essayé.**
   - Coloriages, feutres et papier : les dessins finissent partout dans la maison ou au fond d'un tiroir, il y a du papier gâché, parfois les murs y passent.
   - Pâte à modeler, Lego, livres d'activités, applis d'idées.
   - Préparer des activités à l'avance : « le temps de trouver et d'installer, il est déjà en crise ».
   - L'ardoise magique et la tablette LCD : l'enfant s'en lasse.
   - Limiter le temps d'écran : conflits permanents.
-- **Ce qu'elle en a pensé.** Rien ne tient plus de 5 minutes. Il faut trop de préparation, ça fait trop de désordre. L'écran gagne toujours, parce que c'est plus facile.
+- **Ce qu'elle en a pensé.** Rien ne tient plus de 5 minutes. Il faut trop de préparation, ça fait trop de désordre. L'écran gagne toujours, parce que c'est plus facile. Coloriage et décalque ne retiennent l'enfant que si un parent reste assis à côté de lui.
+- **Ce qu'elle ressent au fond** : « Est-ce que tout le monde ment sur le temps d'écran, ou est-ce que je suis juste une mauvaise mère ? » (Reddit, 980 réponses). Elle se sent coupable et vaincue, et elle demande « sans jugement ». Ses critères, mot pour mot : **moins de 5 minutes d'installation, l'enfant joue seul, pas de désordre, pas besoin qu'un parent reste assis à côté**.
+- **Ce dont elle rêve** (fil « 3e mois sans iPad », 330 réponses) : « Plus de sautes d'humeur. Plus de crises. Plus de colère. Il fait des jeux créatifs tout le temps maintenant. »
 - **Ce qu'elle veut.**
   - Une activité prête tout de suite, sans préparation et sans désordre.
   - Que l'enfant ait envie d'y retourner seul, et qu'elle tienne plus de 5 minutes.
@@ -45,6 +48,8 @@ Sources brutes : `05_CERVEAU_META_ADS/Campagnes/Ardoise-LED/_donnees-2026-11-16/
 - un cadeau qui fait briller les yeux à l'ouverture ;
 - un moment partagé ;
 - pas un écran de plus.
+
+Leur crainte, mot pour mot : « **Chaque jouet que je leur ai offert a servi une trentaine de minutes avant d'être jeté de côté pour un écran** » (une tante sur Reddit). Les grands-parents veulent aussi « **voir l'enfant utiliser tout de suite** ce qu'ils ont offert ». Sur Amazon.com, on lit « Je l'ai acheté pour mes petits-enfants, de 1 an à 11 ans… les adultes s'amusent aussi » et « Ma mère l'a offert à sa petite-fille… et s'en est acheté un pour elle ».
 
 Sur Amazon.fr, une bonne part des avis vient d'eux : « Mon petit fils était ravi », « Mes petits enfants adorent et… moi aussi », « pour ma nièce ». Lekverk les vise depuis le 21/10, et Lumizou aussi (« Le cadeau de tes petits-enfants 🎄 »).
 
@@ -161,6 +166,25 @@ Répartition des notes : 73 à 83 % de 5★ et 0 à 6 % de 1★ sur les fiches p
 - **Arrivée** : produit défectueux, carton abîmé, « dommage quand c'est pour un cadeau ».
 - **Usure** (Amazon.com) : « les lumières arrêtent de marcher avec le temps ».
 
+### Amazon.com, avec connexion (ajout du 16/11 au soir)
+
+Même connecté, Amazon.com n'affiche plus que les 8 avis du haut par fiche. Le filtre par étoiles est ignoré. On a lu 24 avis sur 3 fiches : la Crayola Ultimate Light Board (20 000 avis), un tableau LED 16 pouces (747 avis) et la tablette à décalquer Crayola (48 000 avis).
+
+- **Bénéfices** :
+  - « Elle **n'arrête pas** de dessiner dessus » ;
+  - « ses yeux brillent, **c'est magique pour eux** dans une pièce tamisée » ;
+  - « parfait pour **la voiture, le temps calme** » ;
+  - « J'en ai commandé **3, un par enfant, pour Noël** » ;
+  - « veilleuse » ;
+  - « suspendu à la porte de sa chambre » ;
+  - « **ça l'éloigne de son téléphone** ».
+- **Défauts** :
+  - « le seul souci, **c'est le nettoyage** » ;
+  - « après quelques utilisations, **les feutres s'effacent mal** et ça raye si on frotte trop » ;
+  - « **le câble casse facilement**, ma fille l'a arraché 5 minutes après l'ouverture » ;
+  - « la lumière a grillé en moins de 2 semaines ».
+- **Feutres** (r/Crayola) : « Il manque la plupart des feutres… **pourquoi Crayola ne vend pas les feutres de rechange ?** C'est frustrant. » C'est une vente additionnelle à prévoir.
+
 ### 3-4★ : ce qui manque
 
 Une ardoise plus grande, plus de feutres, un nettoyage plus simple, un bouton que l'enfant n'active pas par erreur, un câble plus long.
@@ -171,8 +195,8 @@ L'ardoise classique, le tableau blanc, les feuilles et cahiers de coloriage, l'a
 
 ## 4. Forums
 
-- **Reddit** : bloqué. Après les recherches automatiques, Reddit a demandé une vérification humaine, et je ne force pas.
-- **Lus à la place** : 6 fils Mumsnet (Royaume-Uni, environ 170 messages), 3 fils Doctissimo et Parents.fr, un témoignage de mère (avantapresgrossesse.fr, 14/11/2026).
+- **Reddit** : lu le 16/11 au soir, une fois Raji connecté dans le Chrome `chrome-recherche-persona`. 18 recherches, puis 24 fils lus (environ 950 commentaires, les plus votés en premier), dont 2 fils français (r/ParentingFR, r/AskFrance). Les recherches sur le produit lui-même ne donnent presque rien. Celles sur le problème sont très riches : voir la sous-partie Reddit plus bas.
+- **Mumsnet et forums français** : 6 fils Mumsnet (Royaume-Uni, environ 170 messages), 3 fils Doctissimo et Parents.fr, un témoignage de mère (avantapresgrossesse.fr, 14/11/2026).
 - **Réserve de la formation** (coaching 031) : les forums donnent moins sur un produit « wow » ou cadeau. Ici, ils renseignent surtout sur **la douleur des écrans**, pas sur l'ardoise.
 
 ### Ce que disent les parents (traduit quand c'est anglais)
@@ -193,6 +217,29 @@ L'ardoise classique, le tableau blanc, les feuilles et cahiers de coloriage, l'a
 - Témoignage : « **Plus d'écrans pendant un mois !** Cette phrase, beaucoup de parents l'ont déjà lancée, **un soir de fatigue, après le énième refus d'éteindre la tablette**. »
 - Conseils qui reviennent sur les forums : « remplacer l'écran plutôt que juste l'enlever », « avoir l'activité prête avant d'éteindre », « rotation des activités ».
 
+### Reddit (traduit, nombre de votes entre crochets)
+
+- r/toddlers, 980 réponses : « **Est-ce que tout le monde ment** sur le temps d'écran… **ou est-ce que je suis juste une mauvaise mère ?** 😔 Le seul moyen d'arriver à faire quelque chose, c'est de mettre un dessin animé. Après, **je me sens horrible**… je me sens vaincue. »
+- r/toddlers, 427 réponses : « Les parents sans écran… **comment vous faites ?!** Je veux un post **sans jugement**. Comment vous remplissez toutes ces heures d'éveil ? Signé : **une maman qui fait de son mieux**. » Réponses : [566] « Nos enfants étaient à la crèche à plein temps, ce serait très différent si on ne travaillait pas tous les deux », [151] « Je travaille à plein temps. Je ne pense pas qu'on serait sans écran si je restais à la maison. »
+- r/toddlers, 302 réponses : « Des jours où vous abandonnez et ne limitez pas les écrans ? » [1194] « Seulement les jours qui finissent en "di" » ; [506] « Ce n'est pas abandonner, c'est **choisir la paix de la maison** les jours où mes réserves sont à plat » ; « Enceinte de 39 semaines… j'essaie juste de survivre. »
+- r/toddlers, « Que fait ton enfant pendant que tu cuisines ? » : [276] « **Il crie, pleure, gémit, tire sur mon t-shirt**, parfois les quatre en même temps » ; [152] « **C'est là que la télé s'allume chez nous. C'est le seul moyen d'avoir un peu de paix pour cuisiner.** »
+- r/Parents : « Mes enfants demandent la tablette **dès le réveil**. J'essaie de mettre des limites, mais **ça finit en dispute**, surtout quand je suis occupée par les tâches ou le travail. »
+- r/Parenting, 171 réponses : « J'essaie tellement de réduire le temps d'écran, mais **rien ne retient leur attention longtemps**. »
+- r/lowscreenparenting : « Il rentre de l'école à 14 h 45, **le plus dur c'est 15 h-18 h**. On travaille tous les deux, avec un bébé d'un an. **Coloriage, décalque, fiches : ça ne le retient que si on reste assis avec lui.** Il s'ennuie vite. Pâte à modeler, sable, eau : impossible avec le bébé qui met tout à la bouche. Je cherche : **sans écran, peu de préparation, surtout en autonomie.** »
+- r/Preschoolers : « Ce que je vois en ligne demande **trop de préparation**, ou mon enfant **perd tout intérêt presque tout de suite**. Je cherche : **moins de 5 minutes d'installation**, peu de matériel, en autonomie, **et qui ne met pas la maison sens dessus dessous**. »
+- r/daddit : « Après-midi de pluie, salle d'attente, **la demi-heure avant le dîner où tout le monde est à bout** : quelque chose de calme, **mais pas juste "tiens, la tablette"**. Le coloriage marche le mieux, mais je suis à court de variantes. »
+- r/toddlers : « Maintenant qu'il fait **nuit avant 16 h**… à la maison tout l'après-midi avec les mêmes jouets, **tout le monde devient fou**. »
+- r/kindergarten, 330 réponses : « 3e mois sans iPad. C'est dur. **Plus de sautes d'humeur. Plus de crises. Plus de colère. Il fait des jeux créatifs tout le temps maintenant.** » ; [67] « **Retirer la tablette, c'est toujours une crise.** »
+- r/Parenting : « J'ai enlevé tablettes et téléphones et **ils s'ennuient** 🥱 C'est l'hiver, donc rien dehors. »
+- r/Preschoolers : « Que donner à un enfant de 4 ans **à la place d'une tablette** au restaurant ou chez le médecin ? **Je suis enceinte et j'ai le cerveau vide la moitié de la journée.** »
+- r/moderatelygranolamoms (une tante) : « Ma sœur a des enfants **"iPad"** de 3, 5 et 8 ans. **Chaque jouet que je leur ai offert a servi une trentaine de minutes avant d'être jeté de côté pour un écran.** »
+- r/Parents : « Ma fille va avoir 5 ans, elle adore dessiner. Elle a déjà plein de crayons et de cahiers. **Je cherche quelque chose sur quoi elle peut passer du temps**, pas un énième kit de dessin. »
+- **France, r/ParentingFR**, 86 réponses : « Avec une petite de 4 ans, c'est flou. **Un dessin animé pendant que je prépare le repas, ça compte ?** … **Vous faites une différence entre regarder et créer ?** … **Qu'est-ce qui a vraiment marché pour éviter la crise au moment d'éteindre ?** » Réponse : « Dessin animé pendant la préparation du repas pour ma part, environ 1 h par jour. »
+- **France, r/AskFrance** : « J'ai horreur de ce discours "0 écran", **c'est encore un truc pour culpabiliser les parents**, et franchement il y en a déjà pas mal. »
+- **Ce qu'on en retient** :
+  - Le parent distingue **« regarder » et « créer »**. Lekverk l'a mis dans sa pub : « Donne à l'enfant quelque chose pour créer, pas seulement quelque chose à regarder. »
+  - **Le ton** doit être **sans jugement** : ces parents sont déjà culpabilisés de toutes parts. Le message n'est pas « tu donnes trop d'écrans », mais « voici quelque chose qu'il a envie de faire, pendant que tu cuisines ».
+
 ## 5. Des douleurs aux angles
 
 | Douleur | Émotion | Angle | Déjà prouvé chez |
@@ -205,6 +252,9 @@ L'ardoise classique, le tableau blanc, les feuilles et cahiers de coloriage, l'a
 | « Maman, regarde ce que j'ai fait ! » | fierté, joie | **Ses propres dessins qui s'illuminent** | Lekverk T01 (pub n°1), Kidy |
 | Je veux qu'il apprenne, pas qu'il regarde | « bonne mère » | **Lettres, prénom, motricité fine, sans que ça ressemble à une leçon** | Lekverk T02 et T16 |
 | Quel cadeau pour mon petit-enfant ? | envie de faire plaisir, de partager | **Le cadeau qui fait briller ses yeux, un moment à deux** | Lekverk T09 et T15, Lumizou |
+| « Un dessin animé pendant le repas, ça compte ? » | culpabilité, sentiment d'être jugée | **Créer plutôt que regarder, sans jugement** | Lekverk T16 (« quelque chose pour créer, pas seulement à regarder ») |
+| 15 h-19 h, nuit à 16 h, tout le monde à bout | fatigue | **L'activité des fins d'après-midi d'hiver** | Lekverk (« soirée d'hiver »), Reddit |
+| L'enfant ne tient au coloriage que si je reste assise | manque de temps | **Il joue seul : moins de 5 min d'installation, zéro bazar** | Reddit, Mon Loulou |
 
 ## 6. Objections et preuves (à mettre dans les créas et sur la fiche)
 
@@ -262,10 +312,21 @@ Tirées des mots exacts ci-dessus et des titres Lekverk et Lumizou. Une accroche
 23. « Ce qui se passe quand ton enfant dessine dans le noir… »
 24. « Je l'ai acheté pour mon fils… il ne la lâche plus. » (format réponse à un commentaire, rang 28 chez Lekverk)
 
+**Ajouts après Reddit**
+25. « Un dessin animé pendant que je prépare le repas, ça compte ? » (la question de r/ParentingFR)
+26. « Regarder ou créer ? »
+27. « 17 h, il rentre de l'école. Avant, c'était la tablette. »
+28. « Moins de 5 minutes à installer. Zéro bazar. Il joue tout seul. »
+29. « Il fait nuit à 16 h. Voici l'activité qui sauve nos fins d'après-midi. »
+30. « Le cadeau qui ne finit pas sur le côté au bout de 30 minutes. » (angle tante ou grands-parents)
+
+Ton à garder sur toutes les pubs : **sans jugement**. On parle à la première personne (« moi aussi je… »). On n'affirme rien sur le lecteur : les règles Meta interdisent de présumer ses attributs personnels, par exemple « tu es une mauvaise mère ».
+
 ## 8. À corriger sur la fiche Tildane (issu des objections)
 
 1. La taille 30 × 20 cm est déjà écrite dans l'onglet « Informations produit » et dans la description. Il reste à la montrer en image : une photo avec un enfant pour donner l'échelle. Une taille promise et non tenue revient dans 3 des avis à 1-2★ relevés.
 2. Vérifier si notre ardoise est **rechargeable ou alimentée en USB**, et l'écrire honnêtement. Le rechargeable est un argument fort dans les avis.
 3. Ajouter « comment effacer » (chiffon légèrement humide) dans la foire aux questions et dans une vidéo.
-4. Mettre l'option feutres en avant (14 feutres), puis proposer une recharge.
+4. Mettre l'option feutres en avant (14 feutres), puis proposer une recharge de feutres vendue à part. Les clients de Crayola se plaignent de ne pas en trouver.
+4 bis. Câble : c'est un point fragile (« ma fille l'a arraché 5 minutes après l'ouverture »). Prévoir un câble de rechange, ou au minimum une réponse claire du service client.
 5. Montrer le visuel « contenu de la boîte » tôt dans la galerie.
