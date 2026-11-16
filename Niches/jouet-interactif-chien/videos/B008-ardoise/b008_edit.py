@@ -90,23 +90,15 @@ TAPIS = ("(2) the toddler seen from above becomes OUR little boy of the referenc
          "and fingers on the board. Only one child, no extra hand.")
 PERSONNE = "(2) there is no person in this shot: nothing else changes."
 MORCEAUX = {   # nom : (première image, dernière image, consigne, image de référence)
-    'T07a': (428, 484, DEBUT + MAINS + FIN, None),
-    'T09a': (607, 667, DEBUT + ENFANT + FIN, b003.CLES / 'cle-0607.png'),
-    # 16/11 soir : test validé (« Toute la vidéo, ~490 cr », Raji) -> toute la créa 8 en morceaux de 2 à 3 s, coupés aux coupes.
-    'E01a': (0, 59, DEBUT + MAINS_H + FIN, None),
-    'E01b': (60, 119, DEBUT + MAINS_H + FIN, None),
+    # 16/11 soir, Raji : « juste les moments où il y a le mannequin, fais-le avec Wan ; les autres scènes, normalement avec Grok ».
+    # -> seules les scènes où l'on voit une personne passent par la retouche de la vraie vidéo ; les plans de mains restent Grok.
     'E02': (120, 222, DEBUT + GARCON + FIN, b003.TETE_ENFANT),
-    'E03': (223, 297, DEBUT + MAINS_H + FIN, None),
-    'E05': (298, 369, DEBUT + PERSONNE + FIN, None),
-    'E06': (370, 427, DEBUT + MAINS_H + FIN, None),
-    'E07b': (485, 540, DEBUT + MAINS_H + FIN, None),
     'E08': (541, 606, DEBUT + TAPIS + FIN, b003.CLES / 'cle-0541.png'),
+    'T09a': (607, 667, DEBUT + ENFANT + FIN, b003.CLES / 'cle-0607.png'),
     'E09b': (668, 743, DEBUT + ENFANT + FIN, b003.CLES / 'cle-0607.png'),
-    'E11': (744, 826, DEBUT + MAINS_H + FIN, None),
-    'E12a': (827, 883, DEBUT + MAINS_H + FIN, None),
-    'E12b': (884, 940, DEBUT + MAINS_H + FIN, None),
-    'E13': (941, 1021, DEBUT + MAINS_H + FIN, None),
 }
+# Plans de mains : restent en version Grok (choix de Raji). Le test T07a (déjà payé) est gardé dans _travail/edit mais pas monté.
+MORCEAUX_MAINS_NON_UTILISES = {'T07a': (428, 484, DEBUT + MAINS + FIN, None)}
 
 # 15/11 nuit : S02, l'outil de retouche a gardé deux fois les cheveux de la fille. Raji : « change-la avec le mannequin que tu
 # as déjà mis dans la vidéo ». -> Wan 2.2 Animate Replace (personne entière, cheveux compris) sur notre version déjà retouchée
