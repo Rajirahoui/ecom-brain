@@ -1272,7 +1272,12 @@ def images_plan(pid):
 # morceaux est un défaut de plus), repères aux SECONDES ENTIÈRES, tirage allongé pour avoir le maximum de repères (4 : kie) ->
 # 6 clés réparties régulièrement sur la scène. Une scène à la fois : clés Codex, contrôle à l'œil, tirage, contrôle, avis de Raji.
 # Le rendu v5 (vraie image + main collée, compo-<plan>.npz) d'une scène refaite ici est mis de côté (compo-<plan>-v5.npz).
-SCENES_V6 = {'P01': 5}   # scène -> durée du tirage en secondes (P01 : 61 images, clés 59, 71, 83, 95, 107, 119)
+SCENES_V6 = {'P01': 5,   # scène -> durée du tirage en secondes (P01 : 61 images, clés 59, 71, 83, 95, 107, 119)
+             'P03': 1, 'P03b': 2, 'P03c': 2}
+# P03 : la lumière de la pièce change de couleur D'UN COUP (en une image) : cyan, jaune-vert à 235, bleu à 260. Un tirage qui
+# traverse ce changement le fait en fondu et fait des taches (v4/v5). Chaque changement = une coupe : un tirage par couleur,
+# chacun partant de sa propre clé (ce ne sont PAS des suites : pas de clé recopiée).
+COUPES_V6 = {'P03': [235, 260]}
 # Descriptions revues à l'œil sur la source (images 55-123) : « Practice 2x2 » est DÉJÀ écrit au début de P01 ; la main entre
 # par le haut à gauche, trace seulement le petit cœur sous 2x2 et ressort ; l'autre main reste posée en bas à gauche.
 DESC_V6 = {
@@ -1280,10 +1285,26 @@ DESC_V6 = {
             "green on it. A man's hand in a royal-blue sleeve comes in from the top left with a white marker, draws one small glowing "
             "green heart under '2x2', then moves back out at the top left. His other hand rests still on the table at the bottom "
             "left the whole time."),
+    'P03': ("In a dark room lit only by the coloured glow of an LED light strip on the wall, a transparent LED board on its "
+            "stand covered with glowing neon Halloween drawings (a spider web, a pumpkin, the word Halloween, a broom), a bag of "
+            "markers in front. In the blurry foreground at the bottom right, a man's hand and forearm, out of focus and close to "
+            "the camera, draw slowly near the bottom right of the board."),
 }
 PLANS_BRUTS = [(p, a, b, q, g, DESC_V6.get(p, d)) for p, a, b, q, g, d in PLANS_BRUTS]
+# Codex (16/11, anciennes clés de P03) : la main sortait NETTE, plus petite, posée sur l'ardoise ; dans la source elle est floue,
+# grande, au premier plan en bas à droite.
+K_QUI['P03'] = ("The hand and forearm at the bottom right are in the blurry foreground, close to the camera and OUT OF FOCUS, "
+                "exactly as in the original: same size, same place, same angle, same soft blur; never sharpen them, never make them "
+                "smaller, never move them onto the board. ")
 PLANS, SUITES, MERE = [], {}, {}
 for _pid, _a, _b, _qui, _genre, _desc in PLANS_BRUTS:
+    if _pid in COUPES_V6:   # coupes de lumière : plans indépendants (pas des suites), même scène mère (ancre, consignes)
+        _bornes = [_a] + COUPES_V6[_pid] + [_b + 1]
+        for j in range(len(_bornes) - 1):
+            _id = _pid if j == 0 else _pid + 'bcdefgh'[j - 1]
+            PLANS.append((_id, _bornes[j], _bornes[j + 1] - 1, _qui, _genre, _desc))
+            MERE[_id] = _pid
+        continue
     _n = _b - _a + 1
     _k = 1 if _genre in ('parole', 'reprise') or _pid in SCENES_V6 else math.ceil(_n / MORCEAU_MAX)
     _bornes = [_a - 1 + round(j * _n / _k) for j in range(_k + 1)]
@@ -1300,6 +1321,10 @@ for _p in PLANS:
         CONSIGNES_B007[_p[0]] = CONSIGNES_B007.get(_p[0], '') + " The child stays the same little blond boy in plain light sky-blue pajamas the whole time."
     if MERE[_p[0]] == 'P05':
         CONSIGNES_B007[_p[0]] = " No person and no hand ever enters the frame; the glowing words and drawings never change."
+    if MERE[_p[0]] in COUPES_V6:
+        CONSIGNES_B007[_p[0]] = CONSIGNES_B007.get(_p[0], '') + (
+            " The colour of the room light and of the glowing drawings stays exactly that of the reference frames the whole time: "
+            "it never changes, fades or flickers. The hand stays blurry and out of focus in the foreground.")
 _duree_v4 = duree
 
 
