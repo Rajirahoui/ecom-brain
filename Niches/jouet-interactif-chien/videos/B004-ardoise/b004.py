@@ -155,7 +155,9 @@ def refs_et_texte(qui, pid=None):
     if pid in ANCRE_ADO:
         refs += [ANCRE_ADO[pid]]
         txt += ("The LAST attached image is another frame of this same shot: the boy's hair must be EXACTLY the hair in it (same "
-                "length, same cut, same layers, same light-brown colour, same volume), only seen from this frame's camera angle. ")
+                "length, same cut, same layers, same light-brown colour, same volume), only seen from this frame's camera angle. "
+                # 16/11 : la clé 1181 sortait avec des cheveux plus foncés et plus longs que l'ancre (gros plan à contre-jour)
+                "Same light-brown colour with warm golden highlights as in that image, even in close-up: never darker, never longer. ")
     if 'homme' in qui and pid not in MAINS_SEULES:
         txt += "FACE: the man has exactly the face of the head references: warm brown eyes, the same nose, jaw and face shape. "
     return refs, txt
