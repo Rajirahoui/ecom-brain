@@ -1,0 +1,134 @@
+{
+ "url": "https://www.temu.com/fr/lot-de-2-tabourets-de-bar--en-velours-bleu-avec-si%C3%A8ges-rembourr%C3%A9s-chaises-douces-%C3%A0-hauteur-de-comptoir-adapt%C3%A9es-pour---bar-rev%C3%AAtement-aucun---g-606875571556414.html",
+ "goodsId": 606875571556414,
+ "name": "Lot de 2 tabourets de bar modernes en velours bleu avec sièges rembourrés - Chaises douces à hauteur de comptoir adaptées pour coin petit-déjeuner, bar - Revêtement, aucun assemblage requis",
+ "price": "156,04€",
+ "sold": 0,
+ "gallery": [
+  "https://img.kwcdn.com/product/open/73007dca972f40ceb08b033289f04fb0-goods.jpeg",
+  "https://img.kwcdn.com/product/open/aab3150cd65d4e2fb4a4d0ef7bd24291-goods.jpeg",
+  "https://img.kwcdn.com/product/open/913ce9e6a87d401289d364da0df0ef57-goods.jpeg",
+  "https://img.kwcdn.com/product/open/0ea24c11c0924925981e713ffbd3b528-goods.jpeg",
+  "https://img.kwcdn.com/product/open/e767fdbe50a246d4ae0d8d1897cd9f82-goods.jpeg",
+  "https://img.kwcdn.com/product/open/73007dca972f40ceb08b033289f04fb0-goods.jpeg",
+  "https://img.kwcdn.com/product/open/7d0e4a0836c046968a0fe15b3c1d81ee-goods.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Autre matériel"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Contemporain"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Non"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Assemblé ou non",
+   "values": [
+    "Non"
+   ],
+   "refPid": 6495,
+   "referenceId": 0
+  },
+  {
+   "key": "Niveau de ressort à gaz",
+   "values": [
+    "Sans tige de levage de gaz"
+   ],
+   "refPid": 7973,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "1QM0267X08"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "HK"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "img": "https://img.kwcdn.com/product/open/6d92d936cfec4d7d91ab6666438e1fb7-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/c7a0d332419949ee9a1beacd485cdc0c-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/84ab31f765fb40d18ec7cf058965cd01-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/4e2f125d61b24077ad4c6224f7a0fff4-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/b9faf77bb9ef49689bad66f5804039e8-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/1005dfc5e60a4330adb96c82d6644722-goods.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:I8711",
+   "price": "156,04€",
+   "stock": 2
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 3,
+  "boutique_score": 3.7
+ },
+ "reviews": []
+}
