@@ -1,0 +1,134 @@
+{
+ "url": "https://www.temu.com/fr/tabourets-de-bar-2-pi%C3%A8ces-velours--g-606600693651610.html",
+ "goodsId": 606600693651610,
+ "name": "Tabourets de bar, 2 pièces, Velours clair",
+ "price": "134,54€",
+ "sold": 0,
+ "gallery": [
+  "https://img.kwcdn.com/product/open/e5922587884a4ab9bfdf41d34b421cf8-goods.jpeg",
+  "https://img.kwcdn.com/product/open/1bc1bb4939ac4d8ea1840c27934aee77-goods.jpeg",
+  "https://img.kwcdn.com/product/open/3f3fc9e47cdf49b2b5f4145456924b76-goods.jpeg",
+  "https://img.kwcdn.com/product/open/109cce746063483babbbf892c76aad26-goods.jpeg",
+  "https://img.kwcdn.com/product/open/0822012c384a4429844508ab6d75edb3-goods.jpeg",
+  "https://img.kwcdn.com/product/open/e5922587884a4ab9bfdf41d34b421cf8-goods.jpeg",
+  "https://img.kwcdn.com/product/open/99d355415a26411eb7c97ae4a5457c9d-goods.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Autre matériel"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Contemporain"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Non"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Assemblé ou non",
+   "values": [
+    "Non"
+   ],
+   "refPid": 6495,
+   "referenceId": 0
+  },
+  {
+   "key": "Niveau de ressort à gaz",
+   "values": [
+    "Sans tige de levage de gaz"
+   ],
+   "refPid": 7973,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "1QM0065918"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "HK"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "img": "https://img.kwcdn.com/product/open/80a4f17969de40a1b418eb376b144a88-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/5ba05f53f119465c8dcdd1d939858093-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/fa124167d9794e02b726adba0dd468ab-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/8e7e2681b81648a58a55299266cec6f1-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/463422283ae44e5cbe8d8f5f81c8ea0e-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/a8d646d994ad4f01a3172b296326568f-goods.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:A1811",
+   "price": "134,54€",
+   "stock": 3
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 3,
+  "boutique_score": 3.7
+ },
+ "reviews": []
+}
