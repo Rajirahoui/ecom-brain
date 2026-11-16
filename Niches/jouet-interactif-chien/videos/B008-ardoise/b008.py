@@ -1273,11 +1273,19 @@ def images_plan(pid):
 # 6 clés réparties régulièrement sur la scène. Une scène à la fois : clés Codex, contrôle à l'œil, tirage, contrôle, avis de Raji.
 # Le rendu v5 (vraie image + main collée, compo-<plan>.npz) d'une scène refaite ici est mis de côté (compo-<plan>-v5.npz).
 SCENES_V6 = {'P01': 5,   # scène -> durée du tirage en secondes (P01 : 61 images, clés 59, 71, 83, 95, 107, 119)
-             'P03': 1, 'P03b': 2, 'P03c': 2}
+             'P03': 1, 'P03b': 2, 'P03c': 2,
+             # 16/11 ~23h30, Raji (P01 et P03 vus) : « ok fais tout le reste de la vidéo d'un coup ».
+             'P04': 1, 'P04b': 1, 'P06': 2, 'P07': 5, 'P11': 3, 'P12': 3, 'P12b': 5, 'P13': 5}
 # P03 : la lumière de la pièce change de couleur D'UN COUP (en une image) : cyan, jaune-vert à 235, bleu à 260. Un tirage qui
 # traverse ce changement le fait en fondu et fait des taches (v4/v5). Chaque changement = une coupe : un tirage par couleur,
-# chacun partant de sa propre clé (ce ne sont PAS des suites : pas de clé recopiée).
-COUPES_V6 = {'P03': [235, 260]}
+# chacun partant de sa propre clé (ce ne sont PAS des suites : pas de clé recopiée). P04 : rouge puis violet à 292.
+# P12 : le cœur se dessine en direct (827-852) -> clé toutes les ~10 images ; coupé à 859, pendant le geste rapide (flou) de la
+# main qui remonte en haut à gauche, où elle reste ensuite (clé toutes les ~16 images).
+COUPES_V6 = {'P03': [235, 260], 'P04': [292], 'P12': [859]}
+LUMIERE_V6 = {'P03', 'P04'}
+# P05 (ardoise seule, la caméra recule) : on GARDE la v5 = les vraies images du concurrent, sous-titres effacés (compo-P05*.npz) :
+# c'est déjà exactement la source, sans personne à remplacer. 0 crédit.
+PLAFOND = 850.0   # 16/11, Raji : « t'inquiète, les crédits utilise selon ton besoin, je vais recharger si besoin »
 # Descriptions revues à l'œil sur la source (images 55-123) : « Practice 2x2 » est DÉJÀ écrit au début de P01 ; la main entre
 # par le haut à gauche, trace seulement le petit cœur sous 2x2 et ressort ; l'autre main reste posée en bas à gauche.
 DESC_V6 = {
@@ -1289,6 +1297,21 @@ DESC_V6 = {
             "stand covered with glowing neon Halloween drawings (a spider web, a pumpkin, the word Halloween, a broom), a bag of "
             "markers in front. In the blurry foreground at the bottom right, a man's hand and forearm, out of focus and close to "
             "the camera, draw slowly near the bottom right of the board."),
+    'P04': ("In a dark room lit only by the coloured glow of an LED light strip on the wall, a transparent LED board on its "
+            "stand with glowing neon Halloween drawings, a bag of markers in front. In the blurry foreground, a man's hand and "
+            "forearm, out of focus and close to the camera, move slowly near the board."),
+    'P07': ("On a white speckled kitchen counter, a transparent LED board on its stand with the glowing handwritten words 'How "
+            "cool is this?' and a glowing smiley. A man's hand coming in from the bottom left slowly draws a small glowing pink "
+            "doodle on the right part of the board with a marker. A clear bag of markers in front; handheld."),
+    'P11': ("In a kitchen, a transparent LED board on its stand, a cardboard box behind it, a small glowing yellow spiral on the "
+            "board. A man's hand holding a marker comes in from the right and starts drawing next to the spiral; handheld."),
+    'P12': ("Top-down view of a transparent LED board lying on a wooden table, with the glowing orange word 'Gift' and a "
+            "glowing yellow sun on it, a row of markers on a white stand at the top. A man's hand in a royal-blue sleeve draws a "
+            "small glowing orange heart next to the sun, then moves up to the top left of the frame and stays there holding "
+            "the marker."),
+    'P13': ("A transparent LED board on its stand on a shaggy green rug in a dim room, covered with glowing blue waves and "
+            "glowing white and yellow flower drawings. A man's hand coming in from the right slowly draws on it with a white "
+            "marker."),
 }
 PLANS_BRUTS = [(p, a, b, q, g, DESC_V6.get(p, d)) for p, a, b, q, g, d in PLANS_BRUTS]
 # Codex (16/11, anciennes clés de P03) : la main sortait NETTE, plus petite, posée sur l'ardoise ; dans la source elle est floue,
@@ -1296,6 +1319,11 @@ PLANS_BRUTS = [(p, a, b, q, g, DESC_V6.get(p, d)) for p, a, b, q, g, d in PLANS_
 K_QUI['P03'] = ("The hand and forearm at the bottom right are in the blurry foreground, close to the camera and OUT OF FOCUS, "
                 "exactly as in the original: same size, same place, same angle, same soft blur; never sharpen them, never make them "
                 "smaller, never move them onto the board. ")
+K_QUI['P04'] = K_QUI['P03']
+# Les plans refaits ici ne reprennent plus rien des versions précédentes : P12b n'est plus la reprise v3 (images 884-940), et
+# son raccord lissé (881, 887) disparaît.
+REPRISES.pop('P12b', None)
+LISSER = [(664, 671)]
 PLANS, SUITES, MERE = [], {}, {}
 for _pid, _a, _b, _qui, _genre, _desc in PLANS_BRUTS:
     if _pid in COUPES_V6:   # coupes de lumière : plans indépendants (pas des suites), même scène mère (ancre, consignes)
@@ -1321,7 +1349,7 @@ for _p in PLANS:
         CONSIGNES_B007[_p[0]] = CONSIGNES_B007.get(_p[0], '') + " The child stays the same little blond boy in plain light sky-blue pajamas the whole time."
     if MERE[_p[0]] == 'P05':
         CONSIGNES_B007[_p[0]] = " No person and no hand ever enters the frame; the glowing words and drawings never change."
-    if MERE[_p[0]] in COUPES_V6:
+    if MERE[_p[0]] in LUMIERE_V6:
         CONSIGNES_B007[_p[0]] = CONSIGNES_B007.get(_p[0], '') + (
             " The colour of the room light and of the glowing drawings stays exactly that of the reference frames the whole time: "
             "it never changes, fades or flickers. The hand stays blurry and out of focus in the foreground.")
@@ -1334,7 +1362,8 @@ def duree(pid):
 
 # R01 (« Practice », reprise de la créa 6) : sa version v5 (vraie image + main collée) sautait de 5,1 sur la 1re clé de P01 (image
 # 59 = notre image 763 de la créa 6), contre 0,1 dans la source -> R01 revient à nos images de la créa 6 (raccord 0).
-for _s in list(SCENES_V6) + ['R01']:
+# Idem R06 (chiot) et R11 (spirale) : leurs voisines P06 (clé 404) et P11 (clé 778) partent / finissent sur nos images de la créa 6.
+for _s in list(SCENES_V6) + ['R01', 'R06', 'R11']:
     for _f in (T / 'edit').glob(f'compo-{_s}*.npz'):
         if not _f.stem.endswith(('-v5', '-ecarte')): _f.rename(_f.with_name(_f.stem + '-v5.npz'))
 
