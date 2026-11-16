@@ -1,0 +1,134 @@
+{
+ "url": "https://www.temu.com/fr/lot-de-2-tabourets-de-bar-en-velours--hauteur-comptoir-25-pouces--accoudoirs-avec--et--pieds-assise-en-mousse-haute--base-m%C3%A9tallique-stable-pour-%C3%AElot-de-cuisine-bar-salle-%C3%A0-manger-orange-g-606823427975168.html",
+ "goodsId": 606823427975168,
+ "name": "Lot de 2 tabourets de bar en velours côtelé à hauteur de comptoir, 63,5 cm, sans accoudoirs, avec dossier et repose-pieds, assise en mousse haute densité, base métallique stable pour îlot de cuisine, bar, salle à manger, orange",
+ "price": "161,90€",
+ "sold": 0,
+ "gallery": [
+  "https://img.kwcdn.com/product/open/8e663da35dc844db9f1a79a37d343d85-goods.jpeg",
+  "https://img.kwcdn.com/product/open/2d779fd88a364c008d2ddf9ea4f6c8e8-goods.jpeg",
+  "https://img.kwcdn.com/product/open/bf4c24d1f67241cd91fd78b31308e7f2-goods.jpeg",
+  "https://img.kwcdn.com/product/open/2a08146294b2476fa1fd21e128fc5c4b-goods.jpeg",
+  "https://img.kwcdn.com/product/open/2ffbe5487c0b47799b0a4c52b978f9b0-goods.jpeg",
+  "https://img.kwcdn.com/product/open/8e663da35dc844db9f1a79a37d343d85-goods.jpeg",
+  "https://img.kwcdn.com/product/open/efa77a1046924744bd0a9d2a1db597e2-goods.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Métal"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Col rond"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Moderne"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Non"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Assemblé ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 6495,
+   "referenceId": 0
+  },
+  {
+   "key": "Niveau de ressort à gaz",
+   "values": [
+    "Sans tige de levage de gaz"
+   ],
+   "refPid": 7973,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "2KM2X60014"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "HK"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "img": "https://img.kwcdn.com/product/open/c2909b5a30184c33920dc9d322962a44-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/95328abc3672497d8c6032dedeaab77e-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/33a9e96776b949109c8bf132cc61abfa-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/3bafb096bcbb4fb4aaa1be2008e2ba67-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/00b27f4eef8d462ca5fc2a8ceb2ebd8b-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/e6881c6faf1b4fda88cf5c212981d539-goods.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:M5922",
+   "price": "161,90€",
+   "stock": 108
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 217,
+  "boutique_score": 4
+ },
+ "reviews": []
+}
