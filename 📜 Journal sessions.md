@@ -23,6 +23,12 @@ updated: 2026-11-16
   - Après le renvoi du sitemap, Google l'a relu le 16/11, et `chaise-de-bar-noire` est entrée dans l'index. Il reste 3 collections absentes : `pivotante`, `beige` et `en-osier`.
   - La fenêtre du Chrome 9260 avait été rétrécie à 686 px : la barre d'inspection était repliée en loupe. Le robot clique maintenant la loupe d'abord.
   - Les demandes d'indexation butent toujours sur « Petit problème », 2 essais sur 2 URL. J'ai arrêté le robot. Une dernière tentative automatique est prévue à 08h47.
+- **Relance de 08h47** :
+  - La 1re demande (`chaise-de-bar-pivotante`) répond « Quota dépassé ». Le robot s'est arrêté seul.
+  - Ce matin, aucune collection n'a été demandée.
+  - Hypothèse : les essais ratés de la nuit (« Petit problème », 2 essais par URL) ont consommé le quota d'environ 10 demandes.
+  - Restent à demander les 58 collections, avec `pivotante`, `beige` et `en-osier` en tête de `a-demander.txt`.
+  - Reprise automatique programmée le 17/11 à 10h07. Elle ne part que si la session Claude est encore ouverte.
 
 ## [2026-11-15] — Tabouret de bar : jeu des devinettes TERMINÉ, 58 collections sur 58 devinées et en ligne (soir, PC Windows)
 
