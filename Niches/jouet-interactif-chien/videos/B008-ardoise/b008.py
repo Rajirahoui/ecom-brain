@@ -1264,6 +1264,53 @@ def images_plan(pid):
         return int(d['a0']), [Image.fromarray(x) for x in d['images']]
     return _images_plan_v4(pid)
 
+
+# ====================================================================================== B008 v6 (16/11 ~23h30)
+# Raji : « fais exactement la même [que le concurrent] sans sous-titres, rien ne change d'autre ; ne refais pas les scènes avec
+# les mannequins ; fais scène par scène, petit à petit, c'est peut-être ça qui bug ; c'était bien avec Grok 1,5 », « mets la main
+# de l'homme ». Méthode de la créa 6 (validée) : UN tirage Grok par scène (plus de morceaux : l'image figée au raccord de deux
+# morceaux est un défaut de plus), repères aux SECONDES ENTIÈRES, tirage allongé pour avoir le maximum de repères (4 : kie) ->
+# 6 clés réparties régulièrement sur la scène. Une scène à la fois : clés Codex, contrôle à l'œil, tirage, contrôle, avis de Raji.
+# Le rendu v5 (vraie image + main collée, compo-<plan>.npz) d'une scène refaite ici est mis de côté (compo-<plan>-v5.npz).
+SCENES_V6 = {'P01': 5}   # scène -> durée du tirage en secondes (P01 : 61 images, clés 59, 71, 83, 95, 107, 119)
+# Descriptions revues à l'œil sur la source (images 55-123) : « Practice 2x2 » est DÉJÀ écrit au début de P01 ; la main entre
+# par le haut à gauche, trace seulement le petit cœur sous 2x2 et ressort ; l'autre main reste posée en bas à gauche.
+DESC_V6 = {
+    'P01': ("Top-down view of a transparent LED board lying on a wooden table, the words 'Practice' and '2x2' already glowing "
+            "green on it. A man's hand in a royal-blue sleeve comes in from the top left with a white marker, draws one small glowing "
+            "green heart under '2x2', then moves back out at the top left. His other hand rests still on the table at the bottom "
+            "left the whole time."),
+}
+PLANS_BRUTS = [(p, a, b, q, g, DESC_V6.get(p, d)) for p, a, b, q, g, d in PLANS_BRUTS]
+PLANS, SUITES, MERE = [], {}, {}
+for _pid, _a, _b, _qui, _genre, _desc in PLANS_BRUTS:
+    _n = _b - _a + 1
+    _k = 1 if _genre in ('parole', 'reprise') or _pid in SCENES_V6 else math.ceil(_n / MORCEAU_MAX)
+    _bornes = [_a - 1 + round(j * _n / _k) for j in range(_k + 1)]
+    for j in range(_k):
+        _id = _pid if j == 0 else _pid + 'bcdefgh'[j - 1]
+        PLANS.append((_id, _bornes[j] + 1, _bornes[j + 1], _qui, _genre, _desc))
+        MERE[_id] = _pid
+        if j: SUITES[_id] = PLANS[-2][0]
+ANCRE = {p[0]: p[1] for p in PLANS if p[0] == MERE[p[0]] and p[3]}
+ANCRE.update({'P01': 59, 'P06': 404, 'P11': 778})
+CONSIGNES_B007 = {p[0]: _GARDE for p in PLANS if p[4] == 'dessin'}
+for _p in PLANS:
+    if MERE[_p[0]] in ('P08', 'P09', 'P10'):
+        CONSIGNES_B007[_p[0]] = CONSIGNES_B007.get(_p[0], '') + " The child stays the same little blond boy in plain light sky-blue pajamas the whole time."
+    if MERE[_p[0]] == 'P05':
+        CONSIGNES_B007[_p[0]] = " No person and no hand ever enters the frame; the glowing words and drawings never change."
+_duree_v4 = duree
+
+
+def duree(pid):
+    return SCENES_V6[pid] if pid in SCENES_V6 else _duree_v4(pid)
+
+
+for _s in SCENES_V6:
+    for _f in (T / 'edit').glob(f'compo-{_s}*.npz'):
+        if not _f.stem.endswith(('-v5', '-ecarte')): _f.rename(_f.with_name(_f.stem + '-v5.npz'))
+
 if __name__ == '__main__':
     args = sys.argv[1:]
     def opt(nom, defaut):
