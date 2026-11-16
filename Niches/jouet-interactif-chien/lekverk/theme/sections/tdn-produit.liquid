@@ -2,8 +2,10 @@
   Fiche produit Tildane, structure copiée du rendu de lekverk.no (13/11/2026) :
   galerie à vignettes, surtitre, titre, prix, intro, puces, offre par paliers (quantité 1/2/3),
   option « feutres en plus » (= 2e variante du produit), bouton, moyens de paiement, onglets.
-  Aucune remise n'est affichée tant que le réglage « remise » d'un palier vaut 0.
-  Une remise > 0 doit exister aussi au paiement (réduction automatique Shopify), sinon elle est fausse.
+  Prix d'un palier = prix unitaire x quantité x (1 - remise %) - remise fixe (€). Une remise > 0 doit exister aussi au paiement
+  (réduction automatique Shopify, voir lekverk/remise_lots.py), sinon elle est fausse.
+  Prix barré d'un palier = prix comparé (compare_at) x quantité ; pastille vide = « -NN % » calculé (1 - prix / barré),
+  comme les -25 / -33 / -39 % de lekverk (16/11).
 {%- endcomment -%}
 {%- assign s = section.settings -%}
 {%- assign v1 = product.variants.first -%}
@@ -50,10 +52,10 @@
           {%- for b in section.blocks -%}
             {%- if b.type == 'palier' -%}
               <label class="tdn-palier" {{ b.shopify_attributes }}>
-                <input type="radio" name="tdn-palier" value="{{ b.settings.quantite }}" data-remise="{{ b.settings.remise }}"{% if forloop.first %} checked{% endif %}>
+                <input type="radio" name="tdn-palier" value="{{ b.settings.quantite }}" data-remise="{{ b.settings.remise }}" data-remise-fixe="{{ b.settings.remise_fixe | default: 0 }}"{% if forloop.first %} checked{% endif %}>
                 <span class="tdn-palier__radio" aria-hidden="true"></span>
                 <span class="tdn-palier__texte">
-                  <strong>{{ b.settings.titre }}{%- if b.settings.badge != blank -%}<em class="{% if b.settings.badge contains '[' %}tdn-a-remplir{% endif %}">{{ b.settings.badge }}</em>{%- endif -%}</strong>
+                  <strong>{{ b.settings.titre }}{%- if b.settings.badge != blank -%}<em class="{% if b.settings.badge contains '[' %}tdn-a-remplir{% endif %}">{{ b.settings.badge }}</em>{%- else -%}<em data-tdn-palier-badge hidden></em>{%- endif -%}</strong>
                   {%- if b.settings.sous_titre != blank -%}<small class="{% if b.settings.sous_titre contains '[' %}tdn-a-remplir{% endif %}">{{ b.settings.sous_titre }}</small>{%- endif -%}
                 </span>
                 <span class="tdn-palier__prix"><s data-tdn-palier-barre hidden></s><span data-tdn-palier-prix></span></span>
@@ -87,19 +89,25 @@
   (function () {
     var racine = document.currentScript.previousElementSibling;
     var prix = {{ v1.price | json }}, prix2 = {{ v2.price | default: 0 | json }}, id1 = {{ v1.id | json }}, id2 = {{ v2.id | default: 0 | json }};
+    var barre1 = {{ v1.compare_at_price | default: 0 | json }}, barre2 = {{ v2.compare_at_price | default: 0 | json }};
     var euros = function (c) { return new Intl.NumberFormat('fr-FR', { style: 'currency', currency: {{ cart.currency.iso_code | json }} }).format(c / 100); };
     var id = racine.querySelector('[data-tdn-id]'), qte = racine.querySelector('[data-tdn-qte]'), ajout = racine.querySelector('[data-tdn-ajout]');
     function maj() {
       var unite = ajout && ajout.checked ? prix2 : prix;
+      var compare = ajout && ajout.checked ? barre2 : barre1;
+      if (!(compare > unite)) compare = unite;
       id.value = ajout && ajout.checked ? id2 : id1;
       racine.querySelectorAll('.tdn-palier').forEach(function (l) {
-        var r = l.querySelector('input'), n = +r.value || 1, remise = +r.dataset.remise || 0;
-        var plein = unite * n, net = Math.round(plein * (1 - remise / 100));
+        var r = l.querySelector('input'), n = +r.value || 1, remise = +r.dataset.remise || 0, fixe = Math.round((+r.dataset.remiseFixe || 0) * 100);
+        var plein = compare * n, net = Math.round(unite * n * (1 - remise / 100)) - fixe;
         l.querySelector('[data-tdn-palier-prix]').textContent = euros(net);
-        var s = l.querySelector('[data-tdn-palier-barre]'); s.hidden = !(remise > 0); s.textContent = euros(plein);
+        var s = l.querySelector('[data-tdn-palier-barre]'); s.hidden = !(plein > net); s.textContent = euros(plein);
+        var b = l.querySelector('[data-tdn-palier-badge]');
+        if (b) { var pc = Math.round((1 - net / plein) * 100); b.hidden = !(pc > 0); b.textContent = '−' + pc + ' %'; }
         if (r.checked) qte.value = n;
       });
       racine.querySelector('[data-tdn-prix]').textContent = euros(unite);
+      var hb = racine.querySelector('[data-tdn-barre]'); if (hb) { hb.hidden = !(compare > unite); hb.textContent = euros(compare); }
       var ap = racine.querySelector('[data-tdn-ajout-prix]'); if (ap) ap.textContent = '+' + euros(prix2 - prix);
     }
     racine.querySelectorAll('input[name="tdn-palier"]').forEach(function (r) { r.addEventListener('change', maj); });
@@ -138,9 +146,10 @@
     { "type": "palier", "name": "Palier de quantité", "settings": [
       { "type": "number", "id": "quantite", "label": "Quantité", "default": 1 },
       { "type": "text", "id": "titre", "label": "Titre" },
-      { "type": "text", "id": "badge", "label": "Pastille (ex. remise réelle)" },
+      { "type": "text", "id": "badge", "label": "Pastille (vide = « -NN % » calculé sur le prix barré)" },
       { "type": "text", "id": "sous_titre", "label": "Sous-titre" },
-      { "type": "number", "id": "remise", "label": "Remise en % (0 = aucune ; doit exister aussi au paiement)", "default": 0 }
+      { "type": "number", "id": "remise", "label": "Remise de lot en % (0 = aucune ; doit exister au paiement)", "default": 0 },
+      { "type": "number", "id": "remise_fixe", "label": "Remise de lot en euros (0 = aucune ; doit exister au paiement)", "default": 0 }
     ] }
   ]
 }

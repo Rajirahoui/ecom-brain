@@ -85,30 +85,34 @@ ACCUEIL = template(
 )
 
 PRODUIT = template(
-    ('bandeau', section('tdn-bandeau', {'titre': 'ÉCRAN ÉTEINT', 'texte': 'Petits moments. Grand jeu.'})),
+    ('bandeau', section('tdn-bandeau', {'titre': 'BLACK FRIDAY', 'texte': 'Petits moments. Grand jeu.'})),  # 16/11, Raji : Black Friday en haut ET sur l'offre, comme « Black Month » chez lekverk
     ('main', section('tdn-produit', {
         'kicker': 'Dessine, écris et illumine',
         'intro': ("Rendez le temps de dessin sans écran un peu plus magique. L'enfant dessine directement sur l'ardoise "
                   "transparente et voit ses couleurs s'illuminer à la lumière des LED."),
         'puces': ("Une créativité sans écran qui capte l'attention\nDes couleurs qui brillent dès que la lumière s'allume\n"
                   "On essuie et on recommence, encore et encore\nLumière LED alimentée par USB"),
-        'offre_titre': 'Choisissez votre formule',
-        'offre_texte': "Une ardoise, ou plusieurs pour les frères et sœurs. [À REMPLIR] Offre réelle : aucune remise affichée tant qu'elle n'existe pas au paiement.",
+        'offre_titre': 'Offre Black Friday',
+        'offre_texte': 'Choisissez votre formule : les prix ci-dessous sont nos offres Black Friday.',
         'ajout_titre': 'Ajouter 7 feutres en plus', 'ajout_texte': '14 feutres au total',
         'bouton': 'Ajouter au panier', 'paiement_texte': 'Paiement sécurisé avec',
         'onglet_1': 'Informations produit',
         'onglet_1_texte': ("<p>Une ardoise lumineuse transparente et réutilisable qui fait briller dessins et textes. "
                            "L'enfant dessine directement sur l'ardoise, essuie et recommence.</p>"
                            "<ul><li>Ardoise avec éclairage LED</li><li>Feutres de couleur [À VÉRIFIER : 7 ou 12 selon le fournisseur]</li>"
-                           "<li>Taille : [À VÉRIFIER : 20 × 20 cm ou 30 × 20 cm selon le fournisseur]</li>"
+                           "<li>Dimensions : 30 × 20 cm</li>"
                            "<li>Câble USB et chiffon fournis</li>"
                            "<li>Âge conseillé : [À VÉRIFIER sur la notice du fournisseur], avec un adulte pour les plus jeunes</li></ul>"),
         'onglet_2': 'Livraison',
         'onglet_2_texte': ("<p>[À REMPLIR] Délai réel de préparation et de livraison (selon le fournisseur retenu).</p>"
                            "<p>Les options et les frais de livraison s'affichent au paiement. Vous recevez le suivi par e-mail dès l'expédition.</p>")}, [
-        ('palier', {'quantite': 1, 'titre': '1 ardoise', 'badge': '', 'sous_titre': 'Un kit complet', 'remise': 0}),
-        ('palier', {'quantite': 2, 'titre': '2 ardoises', 'badge': '[À REMPLIR] remise réelle ?', 'sous_titre': '[À REMPLIR] « le plus choisi » : à prouver', 'remise': 0}),
-        ('palier', {'quantite': 3, 'titre': '3 ardoises', 'badge': '[À REMPLIR] remise réelle ?', 'sous_titre': '[À REMPLIR] « le plus avantageux » : à prouver', 'remise': 0}),
+        # 16/11, Raji : prix et offre « pareils que chez le concurrent » (lekverk : 1x -25 %, 2x -33 %, 3x -39 % sur le prix barré).
+        # Prix barré = compare_at du produit (53,20 € pour 39,90 €). « remise_fixe » = réduction de lot RÉELLE au paiement, en euros
+        # (réductions automatiques « Offre Black Friday · 2/3 ardoises », remise_lots.py) : 2 x 39,90 -> 70,90 €, 3 x 39,90 -> 97,90 €.
+        # La pastille (-25 %, -33 %, -39 %) est calculée par la page : 1 - prix payé / prix barré.
+        ('palier', {'quantite': 1, 'titre': '1x Ardoise', 'badge': '', 'sous_titre': 'Un kit complet', 'remise': 0, 'remise_fixe': 0}),
+        ('palier', {'quantite': 2, 'titre': '2x Ardoises', 'badge': '', 'sous_titre': 'Le plus populaire', 'remise': 0, 'remise_fixe': 8.9}),
+        ('palier', {'quantite': 3, 'titre': '3x Ardoises', 'badge': '', 'sous_titre': 'Le plus avantageux', 'remise': 0, 'remise_fixe': 21.8}),
     ])),
     ('histoire', section('tdn-histoire', {
         'fond': 'creme', 'image_gauche': False, 'kicker': 'Une pause sans écran',
