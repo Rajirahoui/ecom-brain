@@ -1,0 +1,23 @@
+{
+ "goodsId": "604085973522257",
+ "total": 1,
+ "lus": 1,
+ "avis": [
+  {
+   "id": "74781173594748184",
+   "score": 5,
+   "texte": "",
+   "nom": "Filipa Santos",
+   "date": "le 13 oct. 2026",
+   "variante": "Ivory + Chenille-2",
+   "photos": [],
+   "goodsId": "604085973579032"
+  }
+ ],
+ "similaires_ecartes": 2,
+ "urls": [
+  "https://www.temu.com/fr/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/info",
+  "https://www.temu.com/fr/api/bg/engels/reviews/similar/list"
+ ]
+}
