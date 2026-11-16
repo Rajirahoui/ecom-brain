@@ -32,7 +32,7 @@
 - HAUTEUR RÉGLABLE ET PIVOTANT : La hauteur du siège permet un réglage de précision de 38 à 49,5 cm et une rotation à 360°
 - Service pratique : le guide de montage et les outils sont inclus dans la boîte, assurez-vous de retirer le capuchon de protection sur la tige à gaz avant l'assemblage
 
-## Avis clients (4 lus sur 39, note 4.5 ; boutique 4.7 sur 38916 avis)
+## Avis clients — 39 récupérés sur 39, 1 photos : voir avis.md
 
 - 5★ ca***ie (le 21 févr. 2026, Gris clair / 2 pièces) : « Parfait »
 - 5★ ye***ar (le 26 janv. 2026, Gris foncé / 2 pièces) : « Super

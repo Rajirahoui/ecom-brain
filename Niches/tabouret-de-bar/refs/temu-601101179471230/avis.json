@@ -1,0 +1,442 @@
+{
+ "goodsId": "601101179471230",
+ "total": 39,
+ "lus": 39,
+ "avis": [
+  {
+   "id": "74524691418629502",
+   "score": 5,
+   "texte": "Parfait",
+   "nom": "ca***ie",
+   "date": "le 21 févr. 2026",
+   "variante": "Gris clair / 2 pièces",
+   "photos": [],
+   "goodsId": "601101179471230"
+  },
+  {
+   "id": "74496073598551422",
+   "score": 5,
+   "texte": "Super\nSchnell\nAufzubauen. Sieht schön aus und ist bequem",
+   "nom": "ye***ar",
+   "date": "le 26 janv. 2026",
+   "variante": "Gris foncé / 2 pièces",
+   "photos": [],
+   "goodsId": "601101179471230"
+  },
+  {
+   "id": "74422785048364414",
+   "score": 5,
+   "texte": "Sehr schneller Versand! Sehen wie beschrieben aus , allerdings dachte ich das man die höher ausziehen kann( gesamt Höhe ist ca 50 cm, wie normaler Stuhl), aber stört mich nicht da das passende Höhe für mein Esstisch ist( Platzsparend) und bequem...und ich bräuchte diese Höhe 😉🤗würde ich wieder kaufen 😊",
+   "nom": "E. G",
+   "date": "le 21 nov. 2025",
+   "variante": "Gris foncé / 2 pièces",
+   "photos": [],
+   "goodsId": "601101179471230"
+  },
+  {
+   "id": "74449763969320318",
+   "score": 5,
+   "texte": "Super Produkt, leicht zu zusammen bauen",
+   "nom": "da***ic",
+   "date": "le 15 déc. 2025",
+   "variante": "Noir / 2 pièces",
+   "photos": [],
+   "goodsId": "601101179471230"
+  },
+  {
+   "id": "74506998367962494",
+   "score": 5,
+   "texte": "diese Stühle sind sehr schön bin sehr zufrieden",
+   "original": "",
+   "nom": "katarzyna Pietryga",
+   "date": "le 5 févr. 2026",
+   "variante": "couleur rose / 2 pièces",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/212a0c7de0/cfeff01f-d1d3-4dae-b45c-c4aa8b03231b.jpeg"
+   ],
+   "goodsId": "601101179471230"
+  },
+  {
+   "id": "74298707486492030",
+   "score": 5,
+   "texte": "me encantan, buenísima calidad y envío rapidísimo",
+   "original": "",
+   "nom": "63***21",
+   "date": "le 31 juil. 2025",
+   "variante": "Gris clair / 2 pièces",
+   "photos": [],
+   "goodsId": "601101179471230"
+  },
+  {
+   "id": "74534973939434878",
+   "score": 5,
+   "texte": "güzel memnun kaldım",
+   "original": "",
+   "nom": "17***76",
+   "date": "le 3 mars 2026",
+   "variante": "Gris foncé / 2 pièces",
+   "photos": [],
+   "goodsId": "601101179471230"
+  },
+  {
+   "id": "74284057520817534",
+   "score": 5,
+   "texte": "Perfekt für mich. Schnell zusammen zu bauen",
+   "original": "",
+   "nom": "17***73",
+   "date": "le 17 juil. 2025",
+   "variante": "Noir / 2 pièces",
+   "photos": [],
+   "goodsId": "601101179471230"
+  },
+  {
+   "id": "74318435949004158",
+   "score": 5,
+   "texte": "alles bestens",
+   "original": "",
+   "nom": "Uwe ginsel",
+   "date": "le 18 août 2025",
+   "variante": "Gris foncé / 2 pièces",
+   "photos": [],
+   "goodsId": "601101179471230"
+  },
+  {
+   "id": "74436261565220222",
+   "score": 5,
+   "texte": "perfette e comode.",
+   "original": "",
+   "nom": "ca***02",
+   "date": "le 3 déc. 2025",
+   "variante": "Gris clair / 2 pièces",
+   "photos": [],
+   "goodsId": "601101179471230"
+  },
+  {
+   "id": "74401210018350462",
+   "score": 1,
+   "texte": "Laut Zusteller Paket erhalten. Habe mein Paket nicht bekommen. Bitte um Rückmeldung. Ich hatte schon mal geschrieben es sind zwei Pakete einmal ein Teppich und einmal diese Stühle hier ￼",
+   "original": "",
+   "nom": "e.***ia",
+   "date": "le 1 nov. 2025",
+   "variante": "Gris clair / 2 pièces",
+   "photos": [],
+   "goodsId": "601101179471230"
+  },
+  {
+   "id": "74636557616727422",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "ca***ie",
+   "date": "le 3 juin 2026",
+   "variante": "Gris clair / 2 pièces",
+   "photos": [],
+   "goodsId": "601101179471230"
+  },
+  {
+   "id": "74526769830479230",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "Michel Poutier",
+   "date": "le 23 févr. 2026",
+   "variante": "Gris foncé / 2 pièces",
+   "photos": [],
+   "goodsId": "601101179471230"
+  },
+  {
+   "id": "74390744508450174",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "da***ce",
+   "date": "le 22 oct. 2025",
+   "variante": "Noir / 2 pièces",
+   "photos": [],
+   "goodsId": "601101179471230"
+  },
+  {
+   "id": "74385398599566718",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "Pascale Remichi",
+   "date": "le 18 oct. 2025",
+   "variante": "couleur rose / 2 pièces",
+   "photos": [],
+   "goodsId": "601101179471230"
+  },
+  {
+   "id": "74358085006706046",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "Sarah Ghedbane",
+   "date": "le 23 sept. 2025",
+   "variante": "Gris foncé / 2 pièces",
+   "photos": [],
+   "goodsId": "601101179471230"
+  },
+  {
+   "id": "74487964700296574",
+   "score": 4,
+   "texte": "Très pratique, confortable, jolie matière, couleur lumineuse, et très facile à monter. J'ai également acheté les tabourets (sans dossier), très bien coordonnés. Les tabourets sont quelque peu plus confortables niveau assise.",
+   "original": "",
+   "nom": "Delphine Muller",
+   "date": "le 19 janv. 2026",
+   "variante": "Gris foncé / 2 pièces",
+   "photos": [],
+   "goodsId": "601101179471230"
+  },
+  {
+   "id": "74471372117558654",
+   "score": 3,
+   "texte": "petit pas mal mais très petit pas pour rester à table plus pour une table d'appoint",
+   "original": "",
+   "nom": "ma***er",
+   "date": "le 4 janv. 2026",
+   "variante": "Gris clair / 2 pièces",
+   "photos": [],
+   "goodsId": "601101179471230"
+  },
+  {
+   "id": "74224263019677054",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "Наталья Анатольевна",
+   "date": "le 24 mai 2025",
+   "variante": "Gris foncé / 2 pièces",
+   "photos": [],
+   "goodsId": "601101179471230"
+  },
+  {
+   "id": "74515608938530174",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "Legsor31",
+   "date": "le 13 févr. 2026",
+   "variante": "Gris foncé / 2 pièces",
+   "photos": [],
+   "goodsId": "601101179471230"
+  },
+  {
+   "id": "74504576090293630",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "ch***ff",
+   "date": "le 3 févr. 2026",
+   "variante": "Noir / 2 pièces",
+   "photos": [],
+   "goodsId": "601101179471230"
+  },
+  {
+   "id": "74504317368845694",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "ch***ff",
+   "date": "le 3 févr. 2026",
+   "variante": "Noir / 2 pièces",
+   "photos": [],
+   "goodsId": "601101179471230"
+  },
+  {
+   "id": "74495522148238718",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "ma***82",
+   "date": "le 26 janv. 2026",
+   "variante": "Gris foncé / 2 pièces",
+   "photos": [],
+   "goodsId": "601101179471230"
+  },
+  {
+   "id": "74479936517227902",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "Rawan Oudeh",
+   "date": "le 12 janv. 2026",
+   "variante": "Noir / 2 pièces",
+   "photos": [],
+   "goodsId": "601101179471230"
+  },
+  {
+   "id": "74290105791071614",
+   "score": 1,
+   "texte": "لقد وصل الطرد بسرعة كبيره ولاكن خدمة التوصيل سئ للغاية ارجو عدم شحن مع هذه الشركة مجددا لقد قام عامل التوصيل برمي الطرد على الارض دون ان يعلم احد",
+   "original": "",
+   "nom": "Tamir ",
+   "date": "le 23 juil. 2025",
+   "variante": "Gris foncé / 2 pièces",
+   "photos": [],
+   "goodsId": "601101179471230"
+  },
+  {
+   "id": "74465840233235838",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "Sabrina Rokitt",
+   "date": "le 30 déc. 2025",
+   "variante": "Noir / 2 pièces",
+   "photos": [],
+   "goodsId": "601101179471230"
+  },
+  {
+   "id": "74458345179759998",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "GiayBeauty",
+   "date": "le 23 déc. 2025",
+   "variante": "couleur rose / 2 pièces",
+   "photos": [],
+   "goodsId": "601101179471230"
+  },
+  {
+   "id": "74458368651085182",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "GiayBeauty",
+   "date": "le 23 déc. 2025",
+   "variante": "couleur rose / 2 pièces",
+   "photos": [],
+   "goodsId": "601101179471230"
+  },
+  {
+   "id": "74458506442360190",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "Lydia Broscheit",
+   "date": "le 23 déc. 2025",
+   "variante": "Noir / 2 pièces",
+   "photos": [],
+   "goodsId": "601101179471230"
+  },
+  {
+   "id": "74442806961161598",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "emmarerka",
+   "date": "le 9 déc. 2025",
+   "variante": "Gris clair / 2 pièces",
+   "photos": [],
+   "goodsId": "601101179471230"
+  },
+  {
+   "id": "74443357203514750",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "Th***D.",
+   "date": "le 9 déc. 2025",
+   "variante": "Noir / 2 pièces",
+   "photos": [],
+   "goodsId": "601101179471230"
+  },
+  {
+   "id": "74429858121303422",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "15***40",
+   "date": "le 28 nov. 2025",
+   "variante": "couleur rose / 2 pièces",
+   "photos": [],
+   "goodsId": "601101179471230"
+  },
+  {
+   "id": "74396109560137086",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "Vasea Todorov",
+   "date": "le 27 oct. 2025",
+   "variante": "Gris clair / 2 pièces",
+   "photos": [],
+   "goodsId": "601101179471230"
+  },
+  {
+   "id": "74336906254534014",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "62***21",
+   "date": "le 4 sept. 2025",
+   "variante": "couleur rose / 2 pièces",
+   "photos": [],
+   "goodsId": "601101179471230"
+  },
+  {
+   "id": "74335323693303166",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "AK",
+   "date": "le 2 sept. 2025",
+   "variante": "Gris foncé / 2 pièces",
+   "photos": [],
+   "goodsId": "601101179471230"
+  },
+  {
+   "id": "74579144909833598",
+   "score": 1,
+   "texte": "unterschiedliche Farben..",
+   "original": "",
+   "nom": "bi***ro",
+   "date": "le 12 avr. 2026",
+   "variante": "couleur rose / 2 pièces",
+   "photos": [],
+   "goodsId": "601101179471230"
+  },
+  {
+   "id": "74352797348316542",
+   "score": 4,
+   "texte": "",
+   "original": "",
+   "nom": "Dylan Doré",
+   "date": "le 18 sept. 2025",
+   "variante": "Noir / 2 pièces",
+   "photos": [],
+   "goodsId": "601101179471230"
+  },
+  {
+   "id": "74326581052491134",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "Rosa Mini Bibì",
+   "date": "le 25 août 2025",
+   "variante": "couleur rose / 2 pièces",
+   "photos": [],
+   "goodsId": "601101179471230"
+  },
+  {
+   "id": "74322918737233278",
+   "score": 3,
+   "texte": "",
+   "original": "",
+   "nom": "fe***77",
+   "date": "le 22 août 2025",
+   "variante": "Noir / 2 pièces",
+   "photos": [],
+   "goodsId": "601101179471230"
+  }
+ ],
+ "similaires_ecartes": 0,
+ "urls": [
+  "https://www.temu.com/fr/api/bg/engels/reviews/similar/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/info",
+  "https://rewimg-eu-2.kwcdn.com/review-image/212a0c7de0/cfeff01f-d1d3-4dae-b45c-c4aa8b03231b.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/212a0c7de0/cfeff01f-d1d3-4dae-b45c-c4aa8b03231b.jpeg"
+ ]
+}

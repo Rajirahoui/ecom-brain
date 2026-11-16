@@ -1,0 +1,29 @@
+# Lot de 4 tabourets de bar MADY en velours mix color pastel bleu, gris clair, gris foncé, rose
+
+- URL : https://www.temu.com/fr/lot-de-4-tabourets-de-bar--en-velours--pastel-bleu----fonc%C3%A9-rose-g-608866557354070.html
+- Prix : 125,98€
+- Ventes : 0
+
+## Spécifications
+
+- Matériau : Velours
+- Matériau du cadre : Métal
+- Style : Moderne
+- Mode d'alimentation : Utilisation sans électricité
+- Contenir des matériaux en bois ou non : Non
+- Marque : IDMARKET
+- Référence : 16M0886G06
+- Origine : Shanghai, China
+
+## Variantes
+
+- Couleur:Multicolore — 125,98€ (stock 215)
+
+## Textes de la description
+
+- Laissez-vous séduire par ce lot de 4 tabourets de bar aux différents coloris : bleu pastel, gris clair, gris foncé et rose et aménagez votre cuisine ou salle à manger en apportant une touche de modernité à votre pièce. Cet assortiment de couleurs se mariera parfaitement avec votre déco, mixez-les avec votre îlot de cuisine ou votre table à manger pour un rendu harmonieux et accueillant. Les nuances de couleurs apporteront une touche de pep's à votre intérieur ! Grâce à son assise moelleuse au revêtement en tissu velours, d'une profondeur de 35 cm, ce lot de 4 tabourets vous assure confort et douceur pendant vos repas entre amis ou en famille. De plus, les 4 pieds en métal noir garantissent stabilité et robustesse, le tout pour un design moderne et tendance. Vous pourrez placer ce lot de 4 tabourets de bar comme bon vous semble : aussi bien autour de votre îlot central dans votre cuisine, le long de votre bar ou même dans votre salle à manger. Profitez dès à présent de ce lot de tabourets de bar en velours MADY, véritable élément de décoration qui apportera une touche de modernité à votre intérieur ! Dimensions du lot de 4 tabourets MADY mix colorDimensions totales : Longueur 39 cm x largeur 45 cm x Hauteur 88 cmDimensions assise : L. 39 x l. 35 x H. 88 cmMatériaux : structure en métal, assise en veloursColoris : bleu pastel, gris clair, gris foncé et rose Vendu en lot de 4 tabouretsÀ monter soi-mêmeRetrouvez l'ensemble de nos tabourets de bar disponibles sur notre boutique en ligne !
+
+## Avis clients — 0 récupérés sur 0, 0 photos : voir avis.md
+
+
+Photos : 6 en galerie, 6 dans la description (dossier detail/).
