@@ -1,12 +1,12 @@
-# Trace les cotes fournisseur (Temu 601099664204268, galerie/04.jpg) sur la base générée.
-# Pas de profondeur d'assise (38 cm) : en trois-quarts elle ne se trace pas sans ambiguïté.
+# Trace les cotes fournisseur (Temu 601100684549472, galerie/05.jpg) sur la base générée.
+# Pas de profondeur d'assise (38 cm) ni de hauteur totale : la première ne se trace pas en trois-quarts, la seconde n'est pas donnée par le fournisseur.
 from PIL import Image, ImageDraw, ImageFont
 import sys
 base = Image.open(sys.argv[1]).convert('RGB')
 d = ImageDraw.Draw(base)
 F = ImageFont.truetype('/System/Library/Fonts/Avenir Next.ttc', 34, index=5)  # Medium
 C = (34, 34, 34); LW = 2
-SOL = 1112
+SOL = 1106
 
 def tirets(x1, y1, x2, y2, dash=9, gap=7):
     import math
@@ -33,17 +33,18 @@ def horizontale(x1, x2, y, txt, tick=14, fond=True):
     d.line([(x2, y - tick), (x2, y + tick)], fill=C, width=LW)
     if fond: etiquette((x1 + x2) / 2, y, txt)
 
-# 47 cm : largeur hors tout
-horizontale(166, 530, 92, '47 cm')
-tirets(166, 106, 166, 215); tirets(530, 106, 530, 258)
-# 26,5 cm : dossier au-dessus de l'assise
-tirets(100, 150, 300, 150); tirets(100, 425, 200, 425); verticale(86, 150, 425, '26,5 cm')
-# 61 à 82 cm : hauteur d'assise
-tirets(698, 425, 772, 425); verticale(780, 425, SOL, '61 à 82 cm')
-# 83 à 104 cm : hauteur totale
-tirets(480, 148, 942, 148); verticale(950, 148, SOL, '83 à 104 cm')
-# 39 cm : socle
-tirets(240, 1075, 240, 1150); tirets(634, 1075, 634, 1150); horizontale(240, 634, 1160, '39 cm')
+# 51 cm : largeur accoudoirs compris
+horizontale(162, 706, 40, '51 cm')
+tirets(706, 54, 706, 290)
+# 41 cm : largeur du dossier
+horizontale(162, 455, 100, '41 cm')
+tirets(162, 54, 162, 200); tirets(455, 114, 455, 150)
+# 37 cm : dossier au-dessus de l'assise
+tirets(100, 140, 300, 140); tirets(100, 420, 200, 420); verticale(86, 140, 420, '37 cm')
+# 53 à 73 cm : hauteur d'assise
+tirets(700, 420, 772, 420); verticale(780, 420, SOL, '53 à 73 cm')
+# 41 cm : socle
+tirets(234, 1060, 234, 1150); tirets(624, 1060, 624, 1150); horizontale(234, 624, 1160, '41 cm')
 # sol
-tirets(86, SOL, 950, SOL, dash=4, gap=8)
+tirets(86, SOL, 780, SOL, dash=4, gap=8)
 base.save(sys.argv[2])

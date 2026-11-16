@@ -27,6 +27,8 @@ updated: 2026-11-16
   12. carte d'avis réel, mot pour mot, nom masqué, sans date.
 - **Décors :** 378 scènes de Maison Pavane relevées pour l'analyse seulement (`refs/decors-maison-pavane/`). La bibliothèque compte 27 familles de décors, écrites avec nos mots. Règle de Raji : un décor neuf par produit, on ne répète pas tant que les 27 n'ont pas servi.
 - **Deuxième produit :** le velours vert à losanges (Temu 601099664204268), décor D11, fait sur le même gabarit. Dossier : `tabouret-velours-vert-coque-losanges-v2/`.
+- **Troisième produit :** le pivotant velours noir à accoudoirs (Temu 601100684549472), décor D1. Le tabouret ne monte qu'à 73 cm : le guide montre îlot et bar, pas de table haute.
+- **Carte d'avis :** étoiles et citation seulement, sans nom ni date, avec un vrai avis de chaque modèle. Raji voulait la même carte partout, sans mention : refusé, car l'avis du crème aurait été présenté comme celui d'un autre produit (avis trompeur).
 - **Outils :** les images sont faites avec `_Scripts/codex_image_cli.sh`, sans fenêtre. La limite Codex a été levée par Raji en cours de session.
 - **Reste à faire :**
   - Raji doit valider le carrousel vert.
