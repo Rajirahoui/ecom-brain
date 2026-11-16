@@ -1,0 +1,83 @@
+{
+ "url": "https://www.temu.com/fr/tabouret-de-bar-moderne-rembourr%C3%A9-en--tabouret-%C3%A0-cadre-en-cuivre-de-75-cm-de-hauteur-id%C3%A9al-pour-les-bars-%C3%A0-domicile-g-608921318186934.html",
+ "goodsId": 608921318186934,
+ "name": "Tabouret de bar moderne rembourré en jaune citron - Tabouret à cadre en cuivre de 75 cm de hauteur, idéal pour les bars à domicile",
+ "price": "180,65€",
+ "sold": 0,
+ "gallery": [
+  "https://img-eu.kwcdn.com/local-goods-img/31bdb97b/b8e7fe2f-1f69-4b65-b574-04a06616aa21.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/c1229522/d3d76472-95dd-4254-84fb-b544084b3796.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/37f5af78/cb4ad628-dea6-4fa4-9672-0fe9db1eb6fa.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Métal",
+    "Tissu"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 0,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Matériau du cadre",
+   "values": [
+    "Métal"
+   ],
+   "refPid": 186,
+   "referenceId": 0,
+   "enhanceDisplay": 0
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 0
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "14MQ886KWG"
+   ],
+   "copyable": 1,
+   "customProperty": 2,
+   "enhanceDisplay": 0
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "Poland"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "text": "Améliorez votre cuisine ou votre espace de divertissement avec ce tabouret de bar exceptionnellement confortable et visuellement attrayant. Conçu avec une base en métal résistante dotée d'une finition cuivre sophistiquée, il émet un design industriel-chic inspiré des lofts. Le siège est richement rembourré dans un tissu Monolith jaune citron durable, offrant un endroit accueillant et doux pour s'asseoir. À 75 cm de hauteur, il est idéalement adapté aux surfaces plus élevées comme les bars à petit-déjeuner et les îlots de cuisine (recommandé pour les comptoirs de 95 à 105 cm de hauteur). Conçu de manière ingénieuse avec des patins de protection, les pieds assurent que vos sols restent impeccables. Chaque tabouret est vendu séparément, vous donnant la liberté de créer votre configuration de sièges idéale. Points importants : Siège de bar inspiré des lofts avec une hauteur de siège de 75 cm ; Cadre en métal robuste avec une finition cuivre distinctive ; Siège rond et moelleux (34 cm de diamètre) dans un tissu Monolith jaune citron durable ; Les pieds sont équipés de protecteurs en caoutchouc pour éviter les rayures sur le sol ; Conçu pour les îlots de cuisine et les bars mesurant 95-105 cm."
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/92b4f0c9/702893ca-6313-426a-aba6-8f65021e1a9d.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:Moutarde / Taille:75cm",
+   "price": "180,65€",
+   "stock": 22
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 55,
+  "boutique_score": 4.1
+ },
+ "reviews": []
+}

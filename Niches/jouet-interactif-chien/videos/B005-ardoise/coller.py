@@ -177,6 +177,9 @@ def coller(pid, ref):
     diff[y0:] = 0
     diff = cv2.morphologyEx(diff.astype(np.uint8), cv2.MORPH_OPEN, np.ones((3, 3), np.uint8))
     zone = cv2.dilate(cv2.morphologyEx(diff, cv2.MORPH_CLOSE, np.ones((25, 25), np.uint8)), np.ones((21, 21), np.uint8)) > 0
+    if pid in QUAD:   # 16/11 (P07, image 469) : Codex avait aussi changé un objet hors de l'ardoise -> barre blanche collée à droite
+        plateau = np.zeros(zone.shape, np.uint8); cv2.fillConvexPoly(plateau, np.int32(QUAD[pid][1]), 1)
+        zone &= cv2.dilate(plateau, np.ones((25, 25), np.uint8)).astype(bool)
     # points de suivi : les tracés lumineux d'origine de la référence (sur le plan de l'ardoise)
     suivi = cv2.dilate(diff, np.ones((9, 9), np.uint8)) > 0
     journal, quads, Hb = [], [], []

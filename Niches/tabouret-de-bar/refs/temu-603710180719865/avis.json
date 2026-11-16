@@ -1,0 +1,53 @@
+{
+ "goodsId": "603710180719865",
+ "total": 4,
+ "lus": 4,
+ "avis": [
+  {
+   "id": "74810800212071046",
+   "score": 5,
+   "texte": "Ein sehr schöner Hocker,bin sehr zufrieden",
+   "nom": "me***ka",
+   "date": "le 9 nov. 2026",
+   "variante": "Pourriture",
+   "photos": [],
+   "goodsId": "603792053490310"
+  },
+  {
+   "id": "74559117527667334",
+   "score": 5,
+   "texte": "",
+   "nom": "Sabine Schinkel",
+   "date": "le 25 mars 2026",
+   "variante": "Pourriture",
+   "photos": [],
+   "goodsId": "603792053490310"
+  },
+  {
+   "id": "74510077339423366",
+   "score": 5,
+   "texte": "",
+   "nom": "sa***40",
+   "date": "le 8 févr. 2026",
+   "variante": "Pourriture",
+   "photos": [],
+   "goodsId": "603792053490310"
+  },
+  {
+   "id": "74344959955751558",
+   "score": 5,
+   "texte": "",
+   "nom": "i**o",
+   "date": "le 11 sept. 2025",
+   "variante": "Pourriture",
+   "photos": [],
+   "goodsId": "603792053490310"
+  }
+ ],
+ "similaires_ecartes": 0,
+ "urls": [
+  "https://www.temu.com/fr/api/bg/engels/reviews/similar/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/info"
+ ]
+}

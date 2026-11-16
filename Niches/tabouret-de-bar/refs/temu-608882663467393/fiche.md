@@ -38,7 +38,7 @@ Ensemble 2 pièces pour canapés doubles : L'ensemble comprend deux tabourets - 
 Trois variantes de pieds en métal pour des styles individuels : Choisissez entre des pieds en métal noir, doré ou argenté : Noir pour un style industriel cool ; Or pour un minimalisme de luxe moderne ; Argent pour une légèreté scandinave. Vous trouverez donc certainement le look qui vous convient pour vos meubles.
 Remarque : En raison de l'affichage sur l'écran et des conditions d'éclairage, des déviations de couleur mineures peuvent survenir. Les dimensions sont des valeurs approximatives - des déviations mineures sont possibles avec une mesure manuelle. Merci de votre compréhension !
 
-## Avis clients (0 lus sur 0, note 0 ; boutique 4.4 sur 561 avis)
+## Avis clients — 0 récupérés sur 0, 0 photos : voir avis.md
 
 
 Photos : 5 en galerie, 5 dans la description (dossier detail/).
