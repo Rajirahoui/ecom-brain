@@ -19,6 +19,10 @@ updated: 2026-11-16
   - Collections : vers 02h, chaque demande se termine sur « Petit problème… Un problème est survenu lors de l'envoi de votre demande d'indexation ». Le blocage vient de Google, pas des pages. Je n'ai pas insisté.
 - **Sitemap** : renvoyé (« Sitemap envoyé »). Il n'avait pas été relu depuis le 14/11.
 - **Prochaine étape** : relancer le robot `indexer.mjs` (scratchpad `gsc/`) quelques heures plus tard, d'abord sur les 4 absentes, puis sur les 54 autres, dont le texte a changé. Compter environ 10 demandes par 24 h glissantes, soit environ 6 jours pour tout passer.
+- **Relance de 04h47** :
+  - Après le renvoi du sitemap, Google l'a relu le 16/11, et `chaise-de-bar-noire` est entrée dans l'index. Il reste 3 collections absentes : `pivotante`, `beige` et `en-osier`.
+  - La fenêtre du Chrome 9260 avait été rétrécie à 686 px : la barre d'inspection était repliée en loupe. Le robot clique maintenant la loupe d'abord.
+  - Les demandes d'indexation butent toujours sur « Petit problème », 2 essais sur 2 URL. J'ai arrêté le robot. Une dernière tentative automatique est prévue à 08h47.
 
 ## [2026-11-15] — Tabouret de bar : jeu des devinettes TERMINÉ, 58 collections sur 58 devinées et en ligne (soir, PC Windows)
 
