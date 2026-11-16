@@ -72,7 +72,10 @@ ADO = ("a slim teenage boy about 15 years old with long straight light-brown hai
 REPLIQUES = {}   # B005 : personne ne parle à l'écran (voix off seulement)
 # (id, première image, dernière image, qui, genre, description) — coupes de la source (S19 = 11 « coupes » du chiffon rapide, un seul plan)
 PLANS = [   # coupes de la source (B005 : sauts mesurés aux images 54, 82, 111, 181, 412, 469, 513, 542)
-    ('P01', 0, 53, {'homme'}, 'dessin', "Close-up: a man's hand colours a glowing neon cartoon octopus on a transparent LED board placed over a colouring sheet."),
+    # 16/11 : P01 contient deux coupes cachées (sauts aux images 15 et 33) ; un seul tirage Grok les changeait en fondus enchaînés
+    ('P01', 0, 14, {'homme'}, 'dessin', "Close-up: a man's hand colours a glowing neon cartoon octopus on a transparent LED board placed over a colouring sheet."),
+    ('P01b', 15, 32, {'homme'}, 'dessin', "Close-up: a man's hand colours a glowing neon cartoon octopus on a transparent LED board placed over a colouring sheet."),
+    ('P01c', 33, 53, {'homme'}, 'dessin', "Close-up: a man's hand colours a glowing neon cartoon octopus on a transparent LED board placed over a colouring sheet."),
     ('P02', 54, 81, {'homme'}, 'dessin', "Close-up: a man's hand colours glowing neon cartoon sea animals on a transparent LED board placed over a colouring sheet."),
     ('P03', 82, 110, {'homme'}, 'dessin', "Close-up: a man's hand colours glowing neon cartoon sea animals on a transparent LED board placed over a colouring sheet."),
     ('P04', 111, 180, {'enfant'}, 'dessin', "A little boy draws with a marker on a transparent LED board glowing blue, on a dark desk."),
@@ -146,8 +149,9 @@ K_DESSINS = {
             "panier' on the second line, at the same places as the two original lines. "),
 }
 K_DESSINS['P03'] = K_DESSINS['P02']
+K_DESSINS['P01b'] = K_DESSINS['P01c'] = K_DESSINS['P01']
 # Une clé de référence par plan : les autres clés du plan recopient ses dessins inventés (sinon ils changeraient d'une clé à l'autre).
-DESSIN_REF = {'P01': 53, 'P02': 81, 'P03': 81, 'P04': 180, 'P07': 469, 'P08': 513, 'P09': 542}
+DESSIN_REF = {'P01': 53, 'P01b': 53, 'P01c': 53, 'P02': 81, 'P03': 81, 'P04': 180, 'P07': 469, 'P08': 513, 'P09': 542}
 K_REF_DESSIN = (" The LAST attached image is another frame of this same video, already edited: copy from it EXACTLY the new drawings "
                 "(same invented characters, same shapes, same words, same handwriting, same colours); the camera framing, the hand and "
                 "how far the colouring or tracing has progressed come from the FIRST image. ")
@@ -513,15 +517,18 @@ def reperes(pid):
 
 # 15/11 : en S04 Grok a fait entrer la tête de l'homme (absente de la source et des clés) : le prompt décrivait son visage et ses
 # cheveux alors qu'on ne voit que sa main. Plans « mains seules » : on l'interdit noir sur blanc.
-MAINS_SEULES = {'P01', 'P02', 'P03', 'P05'}
+MAINS_SEULES = {'P01', 'P01b', 'P01c', 'P02', 'P03', 'P05'}
 MAINS_TXT = (" Only hands and forearms are visible in this shot, exactly as in the reference frames: no head, no face, no hair and no "
              "other body part ever enters the frame.")
 CONSIGNES_GROK = {
     'P01': " The drawings are original cartoon sea animals; they never turn into any known cartoon character.",
+    'P01b': " The drawings are original cartoon sea animals; they never turn into any known cartoon character.",
+    'P01c': " The drawings are original cartoon sea animals; they never turn into any known cartoon character.",
     'P02': " The drawings are original cartoon sea animals; they never turn into any known cartoon character.",
     'P03': " The drawings are original cartoon sea animals; they never turn into any known cartoon character.",
     'P04': " The little boy draws the glowing Christmas drawings; he stays the same little blond boy in light-blue pajamas.",
     'P06': " The man and the little boy look at the board together; the little boy stays the same blond boy in light-blue pajamas.",
+    'P09': " The glowing handwritten French words 'Clique sur le panier' stay exactly the same, sharp and readable the whole time; only the handheld camera moves.",
 }
 
 
@@ -558,7 +565,9 @@ def tirer(pid, dry=False):
 
 # 15/11 : S07 (0,8 s, la source bouge à peine) : deux tirages Grok ratés (bras qui traverse, puis tête qui se retourne) ->
 # images refaites par flux optique entre les clés 539 et 563 (gratuit, comme B001 v3 P2).
-CLES_SEULES = {'P07': [(469, 512)], 'P08': [(513, 541)], 'P09': [(542, 670)]}   # B005 : tableaux sans personne, fondu de mouvement entre nos clés (gratuit)
+CLES_SEULES = {'P07': [(469, 512)], 'P08': [(513, 541)]}   # 16/11 : P09 retiré (caméra qui zoome fort : le fondu doublait les images 590-640) -> Grok
+# 16/11 : P02, Grok a fondu la main aux images 76-77 (double image) -> on les remplace par les voisines nettes (gratuit, 2 images).
+REMPLACER = {'P02': {76: 75, 77: 78}}   # B005 : tableaux sans personne, fondu de mouvement entre nos clés (gratuit)
 # 16/11, Raji : « à 25 s le mannequin change de cheveux un très court instant ». En P17, la clé de fin (751) a des cheveux plus
 # foncés que la clé 725 : Grok bascule vers elle à l'image 746. On garde le rendu jusqu'à 745 et on l'étire sur les 27 images
 # du plan (ralenti de 0,78 fois, invisible sur un plan de dos où il fait défiler son téléphone). Gratuit.
@@ -585,6 +594,7 @@ def images_plan(pid):
         out.append(Image.fromarray(np.clip(im, 0, 255).astype(np.uint8)))
     out[0] = Image.open(CLES / f'cle-{ks[0]:04d}.png').convert('RGB')
     out[-1] = Image.open(CLES / f'cle-{ks[-1]:04d}.png').convert('RGB')
+    for i, j in REMPLACER.get(pid, {}).items(): out[i - a] = out[j - a].copy()
     if pid in ETIRER:   # 16/11 : on jette la fin du rendu (cheveux qui changent) et on étire le reste sur tout le plan
         bon = out[:ETIRER[pid] - a + 1]
         A_ = [np.asarray(im, dtype=np.float32) for im in bon]; m = len(A_)

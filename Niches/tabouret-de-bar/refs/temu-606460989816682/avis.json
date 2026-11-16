@@ -1,0 +1,23 @@
+{
+ "goodsId": "606460989816682",
+ "total": 1,
+ "lus": 1,
+ "avis": [
+  {
+   "id": "74634733144784746",
+   "score": 5,
+   "texte": "wunderschöne Barhocker.\nbin begeistert, sehr massiv gebaut 👍🏻\neinfacher Zusammenbau.",
+   "nom": "Manfred Filzmoser",
+   "date": "le 1 juin 2026",
+   "variante": "Similicuir marron",
+   "photos": [],
+   "goodsId": "606460989816682"
+  }
+ ],
+ "similaires_ecartes": 0,
+ "urls": [
+  "https://www.temu.com/fr/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/similar/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/info"
+ ]
+}
