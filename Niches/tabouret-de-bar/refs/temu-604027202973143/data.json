@@ -1,0 +1,78 @@
+{
+ "url": "https://www.temu.com/fr/bar-stool--argent-cm-%C3%B8-35x74-g-604027202973143.html",
+ "goodsId": 604027202973143,
+ "name": "BAR STOOL PARIS BLUE/ARGENT CM Ø 35X74",
+ "price": "99,40€",
+ "sold": 0,
+ "gallery": [
+  "https://img-eu.kwcdn.com/local-goods-img/8caffd23/b78c8eb3-cccb-4e90-a13c-91a4765f2a94/73797a0e9f823b309043a2e6fd4acd96.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Marque",
+   "values": [
+    "MF MAURO FERRETTI"
+   ],
+   "refPid": 1960,
+   "referenceId": 110031937002
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "15953GKK7"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "Fujian, China"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "text": "Barre de tabouret en velours gris et bois. Sièges finis en argent inspirés des salles de maquillage des grandes divas de Hollywood. Idéal pour le placement dans la chambre ou le salon pour se sentir comme une star."
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/1c1ff950/ef28d883-326a-4784-8b43-34aeb0dbf900/73797a0e9f823b309043a2e6fd4acd96.jpeg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/390b1d43/78d9c669-b12a-4cbe-9c58-fb7aa678da5c/2c8dc70671ec54bbc76c7dd2ecd2a782.jpeg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/69d2ba95/b462cbe9-30f9-4373-946a-008f1a24bce7/08d5da22e00bbfca547c2fa282ceee5f.jpeg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/baec525d/a7651ae5-29aa-4b62-9af0-20c4af9a07e1/ee359970bae7f724d6efb4131d8f188e.jpeg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/9fa5e3bb/22c7f4df-dd71-4b86-946e-00745b7d33ee/ee9aea9cf8ca44a900345f530bc3d415.jpeg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/64413ce/57cd5a24-0162-4e37-8c2f-4d620f641cde/0f5aeb80a4c5be5888df98a91c7a4cee.jpeg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/27b9e7aa/32e6763e-43a4-48c9-8b39-734316d83c6b/57657fa1dfdb6053c27c03c63232f08b.jpeg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/1a6e2092/2d68ce45-ed58-4f1d-a582-9483cde5793e/20a0ef36ba0380be02883799f6451f96.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Quantité:5",
+   "price": "99,40€",
+   "stock": 1
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 122,
+  "boutique_score": 4.8
+ },
+ "reviews": []
+}
