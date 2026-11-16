@@ -406,7 +406,7 @@
           });
         } else if (el._tbZoom) {
           var z = el.animate([{ transform: 'scale(1.02)' }, { transform: 'none' }], { duration: 1000, easing: COURBE_APPARITION, fill: 'forwards' });
-          z.onfinish = function () { el.style.transform = ''; z.cancel(); };
+          z.onfinish = function () { el.style.transform = ''; z.cancel(); if (el._tbCadre) el._tbCadre.style.overflow = ''; };
         } else {
           var m = el.animate([{ opacity: 0.01, transform: 'translateY(25px)' }, { opacity: 1, transform: 'none' }],
             { duration: 500, delay: el._tbDelai || 0, easing: COURBE_APPARITION, fill: 'forwards' });
@@ -442,10 +442,17 @@
     });
 
     /* 3. Photos des sections (hors cartes et fiche) : passent de 102 % à 100 % en 1 s */
+    /* Le cadre de la photo coupe le débordement du zoom : soit il le fait déjà (overflow), soit il a
+       exactement la taille de la photo et on le coupe le temps de l'animation seulement. */
     $$('img', main).forEach(function (img) {
       if (img.closest('.produit, .pc, .tuile, .tb-panier-tiroir, .tb-pp, .collante, .heros')) return;
       var parent = img.parentElement;
-      if (!parent || getComputedStyle(parent).overflow === 'visible' || !sousEcran(img)) return;
+      if (!parent || !sousEcran(img)) return;
+      var ri = img.getBoundingClientRect(), rp = parent.getBoundingClientRect();
+      var coupe = getComputedStyle(parent).overflow !== 'visible';
+      var memeTaille = ri.width > 40 && Math.abs(ri.width - rp.width) < 3 && Math.abs(ri.height - rp.height) < 3;
+      if (!coupe && !memeTaille) return;
+      if (!coupe) { img._tbCadre = parent; parent.style.overflow = 'hidden'; }
       img.style.transform = 'scale(1.02)';
       img._tbZoom = true;
       vues.observe(img);

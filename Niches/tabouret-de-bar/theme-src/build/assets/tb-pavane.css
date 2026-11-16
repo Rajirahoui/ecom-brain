@@ -42,6 +42,8 @@
 .tb .btn-sec::after{background-color:var(--noir)}
 .tb .btn-sec:not([disabled]):hover{background-color:var(--noir);color:var(--blanc);border-color:var(--noir)}
 .tb .btn[disabled]{opacity:.5;cursor:not-allowed}
+/* « Ajouter au panier · 229,90 € » : le bouton est en flex, l'espace avant le prix disparaissait */
+.tb .btn.ajouter{column-gap:.3em}
 /* Roue de chargement (leur .loading__spinner : rotator + dash, 1,4 s) */
 .tb .btn.tb-charge{color:transparent!important;pointer-events:none}
 .tb .btn.tb-charge>*:not(.tb-roue){opacity:0}
@@ -79,7 +81,7 @@
    (leur .mega-menu__item : translateX(20%) -> 0, transform 1,5 s cubic-bezier(.075,.82,.165,1),
    opacité 0,9 s cubic-bezier(.19,1,.22,1), délai 0,25 s + 0,1 s par colonne) */
 @media (min-width:1024px){
-  .tb .tb-mega{display:block;visibility:hidden;opacity:0;pointer-events:none;border-top:1px solid var(--trait);box-shadow:none;
+  .tb .tb-mega{display:block;visibility:hidden;opacity:0;pointer-events:none;border-top:1px solid var(--trait);box-shadow:none;overflow:hidden;
     transition:opacity .3s cubic-bezier(.6,0,.4,1),visibility 0s linear .3s}
   .tb .tb-nav:hover .tb-mega,.tb .tb-nav:focus-within .tb-mega{visibility:visible;opacity:1;pointer-events:auto;transition:opacity .3s cubic-bezier(.6,0,.4,1),visibility 0s}
   .tb .tb-nav.tb-ferme .tb-mega{visibility:hidden;opacity:0}
