@@ -1,0 +1,23 @@
+{
+ "goodsId": "605913649933470",
+ "total": 1,
+ "lus": 1,
+ "avis": [
+  {
+   "id": "74633552817319070",
+   "score": 5,
+   "texte": "Très bon rapport qualité prix. Les chaises sembles solides. Elles sont bien finies, structure bois lamelles et pieds en acier avec réglages fin pour la stabilité. Conformes aux photos de présentation. Ravie de mon achat",
+   "nom": "Catherine Robert",
+   "date": "le 31 mai 2026",
+   "variante": "Noir",
+   "photos": [],
+   "goodsId": "605913649933470"
+  }
+ ],
+ "similaires_ecartes": 0,
+ "urls": [
+  "https://www.temu.com/fr/api/bg/engels/reviews/similar/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/info"
+ ]
+}

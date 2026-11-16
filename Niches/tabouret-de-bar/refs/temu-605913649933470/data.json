@@ -1,0 +1,181 @@
+{
+ "url": "https://www.temu.com/fr/-ensemble-de-2-tabourets-de-bar--century-avec-pieds-en-m%C3%A9tal-chaises-de-comptoir-pour--de-cuisine-g-605913649933470.html",
+ "goodsId": 605913649933470,
+ "name": "Lot de 2 tabourets de bar style mid-century avec pieds en métal, chaises de comptoir pour îlots de cuisine",
+ "price": "115,55€",
+ "sold": "6 ventes",
+ "gallery": [
+  "https://img.kwcdn.com/product/fancy/665f9b40-9d34-4d94-ab22-00f95db8c9d2.jpg",
+  "https://img.kwcdn.com/product/fancy/15606898-7dd8-4b3a-bdaf-c5933e8058e6.jpg",
+  "https://img.kwcdn.com/product/fancy/2a80793f-2e37-47a6-9d5c-5d3a708cd181.jpg",
+  "https://img.kwcdn.com/product/fancy/784fcf73-0f4d-49d1-8848-46ae785dc297.jpg",
+  "https://img.kwcdn.com/product/fancy/0e155bcd-24c6-4a90-95d1-0379daed6c60.jpg",
+  "https://img.kwcdn.com/product/fancy/640d34ef-954b-4e3c-b852-426406dc055e.jpg",
+  "https://img.kwcdn.com/product/fancy/1eadd27d-4ac3-4e50-a747-6f0f1a3ac7d6.jpg",
+  "https://img.kwcdn.com/product/fancy/73accc96-f540-459d-9b0a-39b0001ea709.jpg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Métal"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Matériau du siège",
+   "values": [
+    "matériaux de revêtement"
+   ],
+   "refPid": 684,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Caractéristiques du tabouret de bar",
+   "values": [
+    "Avec-dos"
+   ],
+   "refPid": 685,
+   "referenceId": 0
+  },
+  {
+   "key": "Matériau du cadre",
+   "values": [
+    "Métal"
+   ],
+   "refPid": 186,
+   "referenceId": 0
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Moderne"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Non"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Marque",
+   "values": [
+    "WAHSON OFFICE CHAIRS"
+   ],
+   "refPid": 1960,
+   "referenceId": 1000005271003
+  },
+  {
+   "key": "Assemblé ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 6495,
+   "referenceId": 0
+  },
+  {
+   "key": "Niveau de ressort à gaz",
+   "values": [
+    "Sans tige de levage de gaz"
+   ],
+   "refPid": 7973,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "87M0657937"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "Zhejiang, China"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "img": "https://img.kwcdn.com/product/fancy/15606898-7dd8-4b3a-bdaf-c5933e8058e6.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/665f9b40-9d34-4d94-ab22-00f95db8c9d2.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/2a80793f-2e37-47a6-9d5c-5d3a708cd181.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/784fcf73-0f4d-49d1-8848-46ae785dc297.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/0e155bcd-24c6-4a90-95d1-0379daed6c60.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/1eadd27d-4ac3-4e50-a747-6f0f1a3ac7d6.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/73accc96-f540-459d-9b0a-39b0001ea709.jpg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:Blanc",
+   "price": "115,55€",
+   "stock": 27
+  }
+ ],
+ "review": {
+  "num": 1,
+  "score": 5,
+  "boutique_num": 128,
+  "boutique_score": 4.6
+ },
+ "reviews": [
+  {
+   "score": 5,
+   "texte": "Très bon rapport qualité prix. Les chaises sembles solides. Elles sont bien finies, structure bois lamelles et pieds en acier avec réglages fin pour la stabilité. Conformes aux photos de présentation. Ravie de mon achat",
+   "nom": "Catherine Robert",
+   "date": "le 31 mai 2026",
+   "variante": "Noir",
+   "photos": [],
+   "goodsId": "605913649933470"
+  }
+ ]
+}
