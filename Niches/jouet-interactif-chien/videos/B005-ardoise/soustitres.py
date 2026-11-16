@@ -53,14 +53,18 @@ def corriger(nom):
     dec = [decalage(ref, f) for f in fr]
     # fond propre dans le repère de la 1re image : médiane des pixels non couverts
     y0, y1 = BANDE
+    # mémoire du PC limitée (16/11 : 2 Go libres) : une image sur trois, médiane calculée par bandes de 120 colonnes
     pile, pmask = [], []
-    for f, (dx, dy) in zip(fr, dec):
+    for f, (dx, dy) in list(zip(fr, dec))[::3]:
         g = deplacer(f, -dx, -dy)
         m = deplacer(masque_texte(f).astype(np.uint8) * 255, -dx, -dy) > 127
         pile.append(g[y0 - 20:y1 + 20]); pmask.append(m[y0 - 20:y1 + 20])
-    pile = np.stack(pile).astype(np.float32); pmask = np.stack(pmask)
-    pile[pmask] = np.nan
-    fond = np.nanmedian(pile, axis=0)
+    pile = np.stack(pile); pmask = np.stack(pmask)
+    fond = np.zeros(pile.shape[1:], np.float32)
+    for x in range(0, pile.shape[2], 120):
+        bloc = pile[:, :, x:x + 120].astype(np.float32); bloc[pmask[:, :, x:x + 120]] = np.nan
+        fond[:, x:x + 120] = np.nanmedian(bloc, axis=0)
+    del pile
     trous = np.isnan(fond).any(axis=-1)
     print(f'{nom} : {len(fr)} images, tremblé max {max(abs(d[0]) for d in dec):.1f} / {max(abs(d[1]) for d in dec):.1f} px, '
           f'pixels jamais visibles : {int(trous.sum())}', flush=True)
