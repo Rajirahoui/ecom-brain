@@ -8,6 +8,24 @@ updated: 2026-11-16
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-16] — le-sac-chat : article « Sac de transport chat Morpilot », Pinterest « duo », Instagram reporté (quota Codex), correction bloquée (début d'après-midi, robot)
+
+- **Tâches confiées** : article, pinterest, instagram, correction, ouvertes par le robot à 14h15 en arrière-plan. La session précédente était figée depuis 414 min : le robot l'a fermée. Le lien payant n'était pas confié : le témoin de solde (15 € le 15-11) est en place.
+- **Mot-clé** : la file §6 est vide et Search Console renvoie toujours `/search-console/about` sur le Chrome du robot (9444).
+  - Ubersuggest FR : `morpilot sac transport chat` 70/mois SD 16, `sac transport chat morpilot` 10, `morpilot sac transport chat chien` 10. Morpilot figurait « à faire » dans la liste des captures de marque (§8 de la recette blog).
+  - Écartés après mesure : `air france animaux` 320 et `transavia animaux` 170 (déjà arbitrés : tenus par deux articles compagnies), `rabbitgoo` 210 (harnais), pays (Canada 20, Maroc 10, Espagne 10), enseignes Decathlon, Lidl et Temu (0).
+  - Anti-cannibalisation : `morpilot` 1 occurrence sur les 163 articles publiés, en incidente dans l'article Amazon.
+- **Faits** : 5 fiches Morpilot lues en entier sur Amazon.fr le 16-11, par le Chrome du robot (headless). Le sac le plus vendu (29,99 €, 44 x 31 x 34 cm) annonce trois charges différentes : 7 kg, 8 kg et 16 livres. Les fiches disent « approuvé par les compagnies aériennes » sans nommer de compagnie. Toutes dépassent de 10 cm ou plus la hauteur cabine des cinq compagnies de notre guide.
+  - L'article dit que nous sommes juge et partie, consacre une section à ce que Morpilot fait mieux (prix, avis, gamme) et reconnaît que nos deux sacs ne passent pas tous sous un siège d'avion.
+  - Trois phrases sans preuve retirées à la relecture, avant publication.
+- **Publication** : article id 624506896724, `/blogs/actualites/morpilot-sac-de-transport-chat-avis-alternatives`, 14h28. 7 H2 et 20 H3, tous avec « sac ». 3 liens, 3 tableaux, FAQ et JSON-LD. QC final : les 5 conditions passent, `verif-blog.py` 18/18.
+  - Hero : `codex_image_cli.sh` a répondu « usage limit » (reprise le 21-11 à 9h27). Repli sur ChatGPT web dans le Chrome du robot, sans fenêtre (`outils-chatgpt/hero-gpt-2026-10-29.mjs`), bon du premier coup : salon, sac à dos gris du bloc produit, chat modèle, mètre ruban. Les chiffres du mètre étaient dans le désordre : flou de premier plan appliqué en local.
+- **Indexation** : non demandée, Search Console déconnectée. Note ajoutée à la file de correction : 9 indexations dues, l'article Morpilot en tête.
+- **Pinterest** : thème duo, Sac de transport pour 2 chats grand volume - Gris. Scène par `social-image-gpt.mjs` (ChatGPT web, headless) : entrée d'appartement, sac ouvert sur ses deux étages, deux chats différents assis à côté. Publiée et vérifiée en tête de `_created` : `/pin/1146306911444011111/`.
+- **Instagram** : reporté. La recette impose Codex CLI pour les carrousels et interdit le repli sur Chrome ; Codex est bloqué jusqu'au 21-11 à 9h27.
+- **Correction** : bloquée. Le seul élément de la file est `scan-gsc`, qui demande Search Console. Témoin `correction-2026-11-16.txt` posé.
+- **Prochaine étape (Raji)** : reconnecter chatsacofficiel@ dans le Chrome du robot (9444) ; recharger e-Referer ; décider s'il faut mettre Instagram en pause jusqu'au 21-11, sinon le robot rouvrira une session à chaque réveil.
+
 ## [2026-11-16] — Tabouret de bar : Search Console, indexation de l'accueil et des 58 collections (nuit, PC Windows)
 
 - **Demande de Raji** : demander l'indexation de la page d'accueil et de toutes les collections dans Search Console.
