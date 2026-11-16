@@ -559,7 +559,13 @@ MAINS_SEULES = {'P01', 'P02', 'P03', 'P04', 'P05', 'P06', 'P07', 'P08', 'P10', '
                 'P19', 'P20', 'P21', 'P22', 'P23', 'P24'}   # B006 : tout sauf P09 (personne) et P12 (visage du petit garçon)
 MAINS_TXT = (" Only hands and forearms are visible in this shot, exactly as in the reference frames: no head, no face, no hair and no "
              "other body part ever enters the frame.")
-CONSIGNES_GROK = {
+_GARDE = (" The glowing drawings and the printed sheet stay exactly those of the keyframes: same characters, same lines, same "
+          "colours; only the hand moves and the colouring progresses as in the keyframes.")
+CONSIGNES_B006 = {p[0]: _GARDE for p in PLANS if p[4] == 'dessin'}
+CONSIGNES_B006['P12'] = _GARDE + " The little boy stays the same blond boy in light sky-blue pajamas."
+CONSIGNES_B006['P13'] = _GARDE + " The child's sleeve is plain light sky-blue."
+CONSIGNES_B006['P14'] = " The board, its stand and the room stay solid; only the man's hand moves and wipes."
+CONSIGNES_GROK_B005 = {
     'P01': " The glowing drawings stay exactly those of the keyframes: same characters, same lines, same colours; only the man's hand moves and the colouring progresses as in the keyframes.",
     'P01b': " The glowing drawings stay exactly those of the keyframes: same characters, same lines, same colours; only the man's hand moves and the colouring progresses as in the keyframes.",
     'P01c': " The glowing drawings stay exactly those of the keyframes: same characters, same lines, same colours; only the man's hand moves and the colouring progresses as in the keyframes.",
