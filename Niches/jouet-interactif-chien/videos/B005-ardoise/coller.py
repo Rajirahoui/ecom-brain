@@ -85,14 +85,16 @@ def reboucher_st(ims, ks, cle, a, Hb, quads):
     n = len(ims); Hh, Wd = ims[0].shape[:2]
     # 16/11 : +5 px autour du masque, sinon le contour noir des lettres laissait un pointillé sombre au bord
     masques = [cv2.dilate(masque_texte(f).astype(np.uint8), np.ones((11, 11), np.uint8)) > 0 for f in ims]
-    petits = [cv2.GaussianBlur(cv2.resize(gris(f), (Wd // 2, Hh // 2)), (0, 0), 1).astype(np.float32) for f in ims]
-    ys_, xs_ = np.mgrid[0:Hh, 0:Wd]
-    tables = []
-    for i, m in enumerate(masques):
+    # 16/11 : mémoire du PC très limitée (≈ 250 Mo libres) -> petites images en uint8, tables calculées à la demande
+    petits = [cv2.GaussianBlur(cv2.resize(gris(f), (Wd // 2, Hh // 2)), (0, 0), 1) for f in ims]
+    ys_, xs_ = np.mgrid[0:Hh, 0:Wd].astype(np.float32)
+
+    def table(i):
         bl, br = quads[i][3], quads[i][2]
         r = ys_ >= bl[1] + (br[1] - bl[1]) / max(1e-6, br[0] - bl[0]) * (xs_ - bl[0]) + 20
-        r &= ~(cv2.dilate(m.astype(np.uint8), np.ones((21, 21), np.uint8)) > 0)
-        tables.append(r)
+        return r & ~(cv2.dilate(masques[i].astype(np.uint8), np.ones((21, 21), np.uint8)) > 0)
+    tables_petites = [cv2.resize(table(i).astype(np.uint8) * 255, (Wd // 2, Hh // 2), interpolation=cv2.INTER_NEAREST)
+                      for i in range(n)]
     S2, S2i = np.diag([2., 2., 1.]), np.diag([.5, .5, 1.])
     crit = (cv2.TERM_CRITERIA_EPS | cv2.TERM_CRITERIA_COUNT, 60, 1e-5)
     stats = {'ecc': 0, 'echec': 0, 'rejet': 0}
@@ -100,9 +102,9 @@ def reboucher_st(ims, ks, cle, a, Hb, quads):
     def W_vers(u, t):   # coordonnées de t -> coordonnées de u, sur le plan de la table
         W0 = Hb[u] @ np.linalg.inv(Hb[t]); W0 = W0 / W0[2, 2]
         w = (S2i @ W0 @ S2).astype(np.float32)
-        mt = cv2.resize(tables[t].astype(np.uint8) * 255, (Wd // 2, Hh // 2), interpolation=cv2.INTER_NEAREST)
         try:
-            _, w = cv2.findTransformECC(petits[t], petits[u], w, cv2.MOTION_HOMOGRAPHY, crit, mt, 5)
+            _, w = cv2.findTransformECC(petits[t].astype(np.float32), petits[u].astype(np.float32), w, cv2.MOTION_HOMOGRAPHY,
+                                        crit, tables_petites[t], 5)
             stats['ecc'] += 1
             return S2 @ w.astype(np.float64) @ S2i
         except cv2.error:
@@ -117,18 +119,18 @@ def reboucher_st(ims, ks, cle, a, Hb, quads):
         m = masques[t]
         if not m.any(): out.append(ims[t]); continue
         ys = np.where(m.any(axis=1))[0]; y0, y1 = max(0, ys.min() - 8), min(Hh, ys.max() + 9)
-        anneau = cv2.dilate(m.astype(np.uint8), np.ones((31, 31), np.uint8)).astype(bool) & ~m & tables[t]
+        anneau = cv2.dilate(m.astype(np.uint8), np.ones((31, 31), np.uint8)).astype(bool) & ~m & table(t)
         pile = []
         for d in (3, -3, 6, -6, 9, -9, 12, -12, 15, -15, 18, -18):
             u = t + d
             if not 0 <= u < n: continue
             W = W_vers(u, t)
-            g = tirer(ims[u], W).astype(np.float32)
-            if anneau.any() and np.abs(g[anneau] - ims[t][anneau]).mean() > 14:   # recalage raté : on n'utilise pas
+            g = tirer(ims[u], W)
+            if anneau.any() and np.abs(g[anneau].astype(np.float32) - ims[t][anneau]).mean() > 14:   # recalage raté : on n'utilise pas
                 stats['rejet'] += 1; continue
             mm = tirer(masques[u].astype(np.uint8) * 255, W, cv2.INTER_NEAREST) > 0
             ok = tirer(np.full((Hh, Wd), 255, np.uint8), W, cv2.INTER_NEAREST, cv2.BORDER_CONSTANT, 0) > 250
-            g = g[y0:y1]; g[~ok[y0:y1] | mm[y0:y1]] = np.nan
+            g = g[y0:y1].astype(np.float32); g[~ok[y0:y1] | mm[y0:y1]] = np.nan
             pile.append(g)
         fond = np.full((y1 - y0, Wd, 3), np.nan, np.float32)
         if pile:
