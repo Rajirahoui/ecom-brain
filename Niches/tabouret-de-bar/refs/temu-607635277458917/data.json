@@ -1,0 +1,130 @@
+{
+ "url": "https://www.temu.com/fr/set-of-2-transparent-bar-stools-modern-counter-height-chairs-clear-acrylic-seat-with-metal-frame-for-kitchen--bar-dining-room-breakfast-counter-g-607635277458917.html",
+ "goodsId": 607635277458917,
+ "name": "Ensemble de 2 tabourets de bar transparents, chaises modernes de comptoir, assise en acrylique transparent avec cadre en métal pour îlot de cuisine, bar à domicile, salle à manger, comptoir de petit-déjeuner",
+ "price": "132,44€",
+ "sold": 0,
+ "gallery": [
+  "https://img.kwcdn.com/product/open/ad425c4fce7f4f69b023a45d5ca1df35-goods.jpeg",
+  "https://img.kwcdn.com/product/open/d215ae3c356344b3be17883f873de1a4-goods.jpeg",
+  "https://img.kwcdn.com/product/open/f92c2750719f4b9e9cf1c1b81c3711a8-goods.jpeg",
+  "https://img.kwcdn.com/product/open/b9ccd1b124b64e2d93ca4c548eb2d464-goods.jpeg",
+  "https://img.kwcdn.com/product/open/a6ef2af77def4658a1b75a6df48f47e6-goods.jpeg",
+  "https://img.kwcdn.com/product/open/ad425c4fce7f4f69b023a45d5ca1df35-goods.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Acrylique"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Moderne"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Non"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Assemblé ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 6495,
+   "referenceId": 0
+  },
+  {
+   "key": "Niveau de ressort à gaz",
+   "values": [
+    "Sans tige de levage de gaz"
+   ],
+   "refPid": 7973,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "5KM8W6G7Q4"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "HK"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "img": "https://img.kwcdn.com/product/open/20a5fb7ddac54d33a65de586c690c4fc-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/13801185abf240599a31c88bfce137b2-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/c0c33b313c884a60a73db7711cd018fa-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/8ad214f514ea47e3a9d05ad1f2276751-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/cddf1ad003484648b9ea085a4f5a3cfb-goods.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:N5939",
+   "price": "132,44€",
+   "stock": 7
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 0,
+  "boutique_score": 0
+ },
+ "reviews": []
+}
