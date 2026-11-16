@@ -1,0 +1,46 @@
+{
+ "goodsId": "603382957859730",
+ "total": 3,
+ "lus": 3,
+ "avis": [
+  {
+   "id": "74475286980256775",
+   "score": 1,
+   "texte": "nulla di serio mai ricevuto il mio ordine. poi hanno fatto un rimborso dicendo che lo chiesto io ma non avevo chiesto nessun rimborso, che in più messo su credito di temu no sul mio conto. attenti non fidatevi non arrivano gli ordini che fate con questa azienda",
+   "nom": "Mya Tisti",
+   "date": "le 7 janv. 2026",
+   "variante": "Black",
+   "photos": [],
+   "goodsId": "603468320334855"
+  },
+  {
+   "id": "74450407241344007",
+   "score": 1,
+   "texte": "",
+   "nom": "Massimo Spaziani",
+   "date": "le 16 déc. 2025",
+   "variante": "Green",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/20195050000/a2e04a06-5b8d-4a22-b549-2f78c4a160e4_1200x900.jpeg"
+   ],
+   "goodsId": "603468320334855"
+  },
+  {
+   "id": "74430067215754247",
+   "score": 3,
+   "texte": "",
+   "nom": "ma***s2",
+   "date": "le 27 nov. 2025",
+   "variante": "Beige",
+   "photos": [],
+   "goodsId": "603468320334855"
+  }
+ ],
+ "similaires_ecartes": 0,
+ "urls": [
+  "https://www.temu.com/fr/api/bg/engels/reviews/similar/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/info",
+  "https://rewimg-eu.kwcdn.com/review-image/20195050000/a2e04a06-5b8d-4a22-b549-2f78c4a160e4_1200x900.jpeg"
+ ]
+}

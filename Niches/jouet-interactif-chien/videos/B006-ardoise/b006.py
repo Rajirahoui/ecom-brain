@@ -347,7 +347,14 @@ def plan_de(i):
     return next(p for p in PLANS if p[1] <= i <= p[2])
 
 
+# 16/11, Raji : « corrige la spirale, tu n'as pas mis les points pour être stable ». P18 (spirale, 58 images) n'avait qu'UN
+# repère (2 s : clés 764, 792, 821) : entre deux clés Grok inventait les tours, la spirale changeait de forme. Durée de tirage
+# forcée à 5 s -> clés toutes les ~11 images et 4 repères (le maximum) ; le rendu est ensuite ramené aux 58 images du plan.
+DUREE_FORCEE = {'P18': 5}
+
+
 def duree(pid):
+    if pid in DUREE_FORCEE: return DUREE_FORCEE[pid]
     _, a, b, _, genre, _ = plan(pid)
     s = (b - a) / FPS
     if genre == 'parole': return max(1, min(15, round(s)))   # parole : étirement proche de 1, la bouche garde le rythme de la voix
