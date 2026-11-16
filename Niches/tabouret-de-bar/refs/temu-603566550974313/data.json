@@ -1,0 +1,66 @@
+{
+ "url": "https://www.temu.com/fr/lot-de-2-tabourets-de-cuisine--en-velours-et-bois-rose-naturel-g-603566550974313.html",
+ "goodsId": 603566550974313,
+ "name": "Lot de 2 tabourets de cuisine Cannes en velours et bois, rose, naturel",
+ "price": "323,26€",
+ "sold": 0,
+ "gallery": [
+  "https://img-eu.kwcdn.com/local-goods-img/e67ffc0a/5dbbb8c8-ca8e-4562-ac8a-28ef35582279.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/5aa64612/3a01ffd4-cc79-422e-ab83-40f8910e97dd.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/af91c4e3/bc9e11f4-2d6a-498f-9a2f-c71b38b41f5a.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "V6M7X396WW"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "Italy"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "text": "Ensemble de 2 tabourets de bar en velours Cannes, inspirés du modèle rose, avec un siège rembourré confortable et un revêtement en velours 100% polyester : robuste et facile à nettoyer. Le tabouret à dossier haut est également doté d'un cadre en bois de chêne massif. La base comprend un repose-pieds et est antidérapante. Le design nordique du tabouret Cannes s'harmonise avec divers styles d'intérieur. Composition du matériau : 100% Polyester. Dimensions approximatives : Hauteur totale : 112 cm, Largeur totale : 48 cm, Profondeur totale : 56 cm, Hauteur du siège : 76 cm, Dimensions du siège (LxL) : 48 x 42 cm, Hauteur du dossier : 45 cm, Hauteur du repose-pieds : 30 cm, Capacité de charge maximale : 115 kg. Siège : Doublure : velours, Dossier haut pour plus de confort, Siège confortablement rembourré, Base : Cadre robuste avec 4 pieds, Matériau : bois (chêne), Repose-pieds pratique, Caractéristiques : Confort maximal, Design scandinave, Structure solide et doublure durable. Instructions d'entretien : Pour le nettoyage de surface, nous recommandons d'utiliser un chiffon en coton doux imbibé d'eau tiède. Pour les salissures légères, un chiffon en coton humide suffit. Il est conseillé de ne pas utiliser de détergents ménagers"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/5aa64612/3a01ffd4-cc79-422e-ab83-40f8910e97dd.jpeg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/e67ffc0a/5dbbb8c8-ca8e-4562-ac8a-28ef35582279.jpeg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/af91c4e3/bc9e11f4-2d6a-498f-9a2f-c71b38b41f5a.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:rose",
+   "price": "323,26€",
+   "stock": 6
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 1217,
+  "boutique_score": 4.5
+ },
+ "reviews": []
+}
