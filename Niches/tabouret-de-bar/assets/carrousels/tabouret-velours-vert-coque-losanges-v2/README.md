@@ -28,4 +28,4 @@ Fait sur le gabarit du carrousel crème (`../tabouret-velours-tresse-creme-dore-
 | 9 | `09-dos.png` | Dos lisse, conforme à la photo du client. |
 | 10 | `10-gros-plan-dos.png` | Gros plan de dos, coupé à gauche. |
 | 11 | `11-trois-quarts-avant.png` | Trois-quarts avant. |
-| 12 | `12-avis-client.png` | Avis réel de ce modèle (avis n° 21, `ro***so`, coloris Vert profond, 5 étoiles) : « Ils sont superbes et de plus d'une très bonne qualité », première proposition, mots inchangés. Sans date ni ligne de modèle. |
+| 12 | `12-avis-client.png` | Avis réel de ce modèle (avis n° 21, `ro***so`, coloris Vert profond, 5 étoiles) : « Ils sont superbes et de plus d'une très bonne qualité », première proposition, mots inchangés. La carte porte seulement les étoiles et la citation : ni nom, ni date, ni ligne de modèle. |
