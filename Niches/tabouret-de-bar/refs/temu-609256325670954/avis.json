@@ -1,0 +1,80 @@
+{
+ "goodsId": "609256325670954",
+ "total": 6,
+ "lus": 6,
+ "avis": [
+  {
+   "id": "74814151712612860",
+   "score": 1,
+   "texte": "kotu biri uzun biri kısa",
+   "nom": "ma***06",
+   "date": "le 12 nov. 2026",
+   "variante": "Black",
+   "photos": [],
+   "goodsId": "609531203527164"
+  },
+  {
+   "id": "74797596996059554",
+   "score": 5,
+   "texte": "Hochwertiges Material, einfach zusammengebaut! Vielen Dank",
+   "nom": "sa***le",
+   "date": "le 28 oct. 2026",
+   "variante": "Crème",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/21674a23b8/fe3d51df-58fd-48f4-8e40-4537e0f18a7e_675x1200.jpeg",
+    "https://rewimg-eu.kwcdn.com/review-image/21674a23b8/ca8da967-0c01-4e60-b235-e8ade3feedd4_675x1200.jpeg"
+   ],
+   "goodsId": "609572542595490"
+  },
+  {
+   "id": "74776642471379362",
+   "score": 5,
+   "texte": "Sind gut",
+   "nom": "Ar***fi",
+   "date": "le 8 oct. 2026",
+   "variante": "Noir",
+   "photos": [],
+   "goodsId": "609572542595490"
+  },
+  {
+   "id": "74790892602434044",
+   "score": 5,
+   "texte": "",
+   "nom": "ko***81",
+   "date": "le 21 oct. 2026",
+   "variante": "Black",
+   "photos": [],
+   "goodsId": "609531203527164"
+  },
+  {
+   "id": "74769126429606306",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "Eileen B.",
+   "date": "le 2 oct. 2026",
+   "variante": "Noir",
+   "photos": [],
+   "goodsId": "609572542595490"
+  },
+  {
+   "id": "74720966709658018",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "15***66",
+   "date": "le 19 août 2026",
+   "variante": "Marron",
+   "photos": [],
+   "goodsId": "609572542595490"
+  }
+ ],
+ "similaires_ecartes": 10,
+ "urls": [
+  "https://www.temu.com/fr/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/info",
+  "https://www.temu.com/fr/api/bg/engels/reviews/similar/list",
+  "https://rewimg-eu.kwcdn.com/review-image/21674a23b8/ca8da967-0c01-4e60-b235-e8ade3feedd4_675x1200.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/21674a23b8/fe3d51df-58fd-48f4-8e40-4537e0f18a7e_675x1200.jpeg"
+ ]
+}
