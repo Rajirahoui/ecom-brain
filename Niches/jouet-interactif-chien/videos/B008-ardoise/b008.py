@@ -1320,10 +1320,15 @@ K_QUI['P03'] = ("The hand and forearm at the bottom right are in the blurry fore
                 "exactly as in the original: same size, same place, same angle, same soft blur; never sharpen them, never make them "
                 "smaller, never move them onto the board. ")
 K_QUI['P04'] = K_QUI['P03']
+# 17/11 : P04 (7 images) et P04b (6 images) tirés à 1 s : Grok fait entrer une main ouverte à plat qui balaie l'image (sauts
+# 7,4 en moyenne contre 1,8 dans la source, où l'avant-bras flou bouge à peine). Comme B006 P04 / P24 : fondu de mouvement
+# entre les deux clés du plan, sans Grok (gratuit ; les rendus Grok restent dans clips/ mais ne sont pas montés).
+CLES_SEULES = {'P04': [(285, 291)], 'P04b': [(292, 297)]}
 # Les plans refaits ici ne reprennent plus rien des versions précédentes : P12b n'est plus la reprise v3 (images 884-940), et
 # son raccord lissé (881, 887) disparaît.
 REPRISES.pop('P12b', None)
-LISSER = [(664, 671)]
+# 17/11 : raccord P12 / P12b (859) : saut de 9,0 contre 2,6 dans la source (main en plein geste) -> fondu de mouvement 856-862.
+LISSER = [(664, 671), (856, 862)]
 PLANS, SUITES, MERE = [], {}, {}
 for _pid, _a, _b, _qui, _genre, _desc in PLANS_BRUTS:
     if _pid in COUPES_V6:   # coupes de lumière : plans indépendants (pas des suites), même scène mère (ancre, consignes)
