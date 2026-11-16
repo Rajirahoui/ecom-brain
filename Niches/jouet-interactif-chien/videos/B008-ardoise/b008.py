@@ -1245,6 +1245,12 @@ def temps_cles(pid):
     if plan(pid)[4] == 'reprise': return []
     return [float(t) for t in range(duree(pid) + 1)]
 
+# 16/11 ~22h : P12b refait aux secondes entières a inventé un soleil à grands rayons, un cœur tordu et une main au milieu de
+# l'ardoise (images 892-926), alors que les clés Codex étaient justes. La version précédente de ce passage (v3) était propre ->
+# on reprend ses images 884-940 (B008-v3-reserve.mp4 = notre version finale v3), gratuit.
+REPRISES['P12b'] = (T / 'B008-v3-reserve.mp4', 884)
+LISSER = [(664, 671), (881, 887)]   # 884 : raccord P12 (nouveau) / P12b (v3), saut 6,2
+
 if __name__ == '__main__':
     args = sys.argv[1:]
     def opt(nom, defaut):
