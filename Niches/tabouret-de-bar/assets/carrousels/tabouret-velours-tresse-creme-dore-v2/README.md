@@ -20,3 +20,6 @@ Ce carrousel remplace le v1, qui a 9 images toutes dans la même cuisine. Il est
 | # | Fichier | Prompt | Contrôle |
 |---|---|---|---|
 | 1 | `01-ilot-deux-tabourets.png` | `prompts/01-ilot-deux-tabourets.txt` | 16/11 : ouverte en grand et comparée à la photo du fournisseur. Bon : tressage, boules dorées, jonc doré de l'assise, manette, repose-pieds rond, pied trompette. Couleur beige blanc cassé. Aucun extérieur, aucun texte, aucune personne. Le motif vertical sur le pied est le reflet de la colonne. **À valider par Raji.** |
+| 2 | `02-fond-blanc-deux-angles.png` | `prompts/02-fond-blanc-deux-angles.txt` | 16/11 : fond blanc pur ; tabouret de gauche en trois-quarts (environ 25°), celui de droite presque de face, d'après l'exemple de Raji. Produit fidèle. |
+| 3 | `03-cotes.png` | base `prompts/03-cotes-base.txt`, cotes tracées par `_travail/cotes.py` | 16/11 : les cotes sont tracées en Avenir Next, pas gravées par le moteur. Valeurs du fournisseur (`refs/5-cotes-fournisseur.jpg`) : 51 cm au dossier, assise 40 cm, assise de 55 à 77 cm, 98 cm au plus haut, repose-pieds à 40,5 cm. Ni socle ni épaisseur d'assise : le fournisseur ne les donne pas. |
+| 4 | `04-macro-velours.png` | `prompts/04-macro-velours.txt` | 16/11 : velours beige blanc cassé, pli en diagonale, d'après l'exemple de Raji. Ni cuir, ni bouclette. |
