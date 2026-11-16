@@ -1,0 +1,64 @@
+{
+ "goodsId": "603805206811746",
+ "total": 5,
+ "lus": 5,
+ "avis": [
+  {
+   "id": "74726411503440994",
+   "score": 5,
+   "texte": "bon produit. merci",
+   "nom": "fa**sa",
+   "date": "le 24 août 2026",
+   "variante": "Noir",
+   "photos": [],
+   "goodsId": "603805206811746"
+  },
+  {
+   "id": "74652868040234082",
+   "score": 5,
+   "texte": "Très bien",
+   "nom": "Rosetta LEGGERI",
+   "date": "le 18 juin 2026",
+   "variante": "Couleur café et noir",
+   "photos": [],
+   "goodsId": "603805206811746"
+  },
+  {
+   "id": "74815511606629474",
+   "score": 5,
+   "texte": "Parfait, bon rapport qualité prix, montage très facile. Emballage soigné. Trés satisfaite du produit.",
+   "nom": "sy***rt",
+   "date": "le 13 nov. 2026",
+   "variante": "couleur vintage",
+   "photos": [],
+   "goodsId": "603805206811746"
+  },
+  {
+   "id": "74807332227290210",
+   "score": 5,
+   "texte": "",
+   "nom": "Annabelle Beauval",
+   "date": "le 6 nov. 2026",
+   "variante": "couleur vintage",
+   "photos": [],
+   "goodsId": "603805206811746"
+  },
+  {
+   "id": "74631238803035234",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "pr***00",
+   "date": "le 30 mai 2026",
+   "variante": "Couleur café et noir",
+   "photos": [],
+   "goodsId": "603805206811746"
+  }
+ ],
+ "similaires_ecartes": 0,
+ "urls": [
+  "https://www.temu.com/fr/api/bg/engels/reviews/info",
+  "https://www.temu.com/fr/api/bg/engels/reviews/similar/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/list"
+ ]
+}

@@ -149,6 +149,14 @@ K_DESSINS = {
             "panier' on the second line, at the same places as the two original lines. "),
 }
 K_DESSINS['P03'] = K_DESSINS['P02']
+# 16/11 : les clés 15 et 32 gardaient des morceaux des personnages d'origine au bord du cadre (tête en haut, jambes, chaussure
+# rose, corps carré jaune à droite) -> consigne renforcée : il ne reste RIEN des dessins d'origine, même coupé au bord.
+K_RIEN_DORIGINE = ("Nothing of the original drawings may remain anywhere in the frame: every other character, or any part of one, "
+                   "even cut off at the edge of the frame (a head at the top, legs, socks, shoes, a square yellow body, brown "
+                   "trousers, a sign at the right), is replaced by simple bubbles, seaweed and little fish in the same glowing "
+                   "colours. ")
+K_DESSINS['P01'] = K_DESSINS['P01'] + K_RIEN_DORIGINE
+K_DESSINS['P02'] = K_DESSINS['P02'] + K_RIEN_DORIGINE
 K_DESSINS['P01b'] = K_DESSINS['P01c'] = K_DESSINS['P01']
 # Une clé de référence par plan : les autres clés du plan recopient ses dessins inventés (sinon ils changeraient d'une clé à l'autre).
 DESSIN_REF = {'P01': 53, 'P01b': 53, 'P01c': 53, 'P02': 81, 'P03': 81, 'P04': 180, 'P07': 469, 'P08': 513, 'P09': 542}
