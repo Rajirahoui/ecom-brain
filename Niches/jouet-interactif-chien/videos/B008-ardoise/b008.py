@@ -1177,6 +1177,35 @@ for _p in PLANS:
         CONSIGNES_B007[_p[0]] = " No person and no hand ever enters the frame; the glowing words and drawings never change."
 
 
+# 16/11 soir : les scènes avec une personne viennent de la vraie vidéo retouchée (b008_edit.py) ; la scène de la tablette est en
+# deux morceaux retouchés séparément (T09a 607-667, E09b 668-743) : saut de 7,5 à l'image 668 (0,8 dans la source). On remplace
+# les images 665-670 par un fondu de mouvement entre 664 et 671 (interp.intermediaire), gratuit.
+LISSER = [(664, 671)]
+_assembler_b006 = assembler
+
+
+def assembler():
+    _assembler_b006()
+    if not LISSER: return
+    import numpy as np
+    tmp = SORTIE.with_name(SORTIE.stem + '-lisse.mp4')
+    garde = {}
+    voulues = {i for a, b in LISSER for i in (a, b)}
+    with av.open(str(SORTIE)) as c:
+        for i, f in enumerate(c.decode(video=0)):
+            if i in voulues: garde[i] = np.asarray(f.to_image().convert('RGB'), dtype=np.float32)
+    with av.open(str(SORTIE)) as c, av.open(str(tmp), 'w') as out:
+        st = out.add_stream('libx264', rate=FPS); st.width, st.height, st.pix_fmt = W, H, 'yuv420p'; st.options = {'crf': '18'}
+        for i, f in enumerate(c.decode(video=0)):
+            im = f.to_image().convert('RGB')
+            for a, b in LISSER:
+                if a < i < b:
+                    im = Image.fromarray(np.clip(interp.intermediaire(garde[a], garde[b], (i - a) / (b - a)), 0, 255).astype(np.uint8))
+            for pk in st.encode(av.VideoFrame.from_image(im)): out.mux(pk)
+        for pk in st.encode(): out.mux(pk)
+    tmp.replace(SORTIE)
+    print('raccords lissés :', LISSER)
+
 if __name__ == '__main__':
     args = sys.argv[1:]
     def opt(nom, defaut):
