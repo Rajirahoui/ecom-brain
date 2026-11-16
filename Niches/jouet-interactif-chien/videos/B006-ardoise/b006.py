@@ -305,8 +305,10 @@ GENRE = {
                "it, like real ink. No line or drawing fades in, fades out or moves by itself; every other glowing drawing stays exactly "
                "unchanged."),
     # B006 P14 : mots et dessins de plusieurs couleurs essuyés à la main (B004 : dessin bleu au chiffon)
-    'effacement': (" The glowing words and drawings disappear only exactly where his hand and the cloth pass over them, as they move; "
-                   "parts not yet wiped stay exactly as they are, and nothing that was wiped ever reappears."),
+    # 16/11 : dans la source, le chiffon gris n'efface que le mot du haut (« Happy ») ; « Summer! » reste, la main passe devant.
+    'effacement': (" Only the glowing strokes that are in an earlier reference frame and missing in a later one get wiped away, exactly "
+                   "where the grey cloth in his hand rubs them; every other glowing word and drawing stays exactly unchanged, even when "
+                   "the hand passes in front of it; nothing that was wiped ever reappears."),
     'geste': " The glowing drawings stay exactly unchanged; nothing is drawn or erased.",
     'parole': (" The glowing drawings stay exactly unchanged. He speaks French with natural, clearly articulated lip movements that "
                "match every syllable of his words; when he has finished his sentence he closes his mouth and keeps looking at the camera."),
