@@ -1,0 +1,130 @@
+{
+ "url": "https://www.temu.com/fr/tabouret-de-bar-40-x-40-x-95-cm-assise-en-velours-cadre-en-m%C3%A9tal-hauteur-r%C3%A9glable-avec---encombrant-pour-maison-%C3%AElot-de-cuisine-comptoir-de-bar-de-caf%C3%A9-g-607570550963216.html",
+ "goodsId": 607570550963216,
+ "name": "Tabouret de bar 40 x 40 x 95 cm, assise en velours, cadre en métal, hauteur réglable avec dossier, peu encombrant pour maison, îlot de cuisine, comptoir de bar de café",
+ "price": "96,85€",
+ "sold": 0,
+ "gallery": [
+  "https://img.kwcdn.com/product/open/fcf64c45bffb4a85bc7c1e1a0247851c-goods.jpeg",
+  "https://img.kwcdn.com/product/open/cb45411610d540a2b3ee9bd1e51966b6-goods.jpeg",
+  "https://img.kwcdn.com/product/open/dd69291f3a274ca7aeb07494033febf1-goods.jpeg",
+  "https://img.kwcdn.com/product/open/132d21c2cfaf4c1ca9b7a55f0ebb05fd-goods.jpeg",
+  "https://img.kwcdn.com/product/open/af18019302344cceb95130d5df73cf94-goods.jpeg",
+  "https://img.kwcdn.com/product/open/fcf64c45bffb4a85bc7c1e1a0247851c-goods.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Autre matériel"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Contemporain"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Non"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Assemblé ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 6495,
+   "referenceId": 0
+  },
+  {
+   "key": "Niveau de ressort à gaz",
+   "values": [
+    "Sans tige de levage de gaz"
+   ],
+   "refPid": 7973,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "15M476083X"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "HK"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "img": "https://img.kwcdn.com/product/open/e6083e7d6e4e485b91e9f242b27e27ea-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/24c5d9bb7ab546a29c50016c3a30e5d0-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/a2ef33ab7a604d8abca4bdb14369cd20-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/d4d2456d503f4b4caf7953673580756d-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/f2bef2b7d7674b269fa4db22f9ed6f29-goods.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:Style1",
+   "price": "96,85€",
+   "stock": 3
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 3,
+  "boutique_score": 3.7
+ },
+ "reviews": []
+}
