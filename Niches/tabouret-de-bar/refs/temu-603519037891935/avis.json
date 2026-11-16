@@ -1,0 +1,23 @@
+{
+ "goodsId": "603519037891935",
+ "total": 1,
+ "lus": 1,
+ "avis": [
+  {
+   "id": "74814848235477374",
+   "score": 5,
+   "texte": "bellissimi comodi meglio che in foto",
+   "nom": "sa***46",
+   "date": "le 12 nov. 2026",
+   "variante": "Gray + Velvet + Foam",
+   "photos": [],
+   "goodsId": "604068793686398"
+  }
+ ],
+ "similaires_ecartes": 10,
+ "urls": [
+  "https://www.temu.com/fr/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/info",
+  "https://www.temu.com/fr/api/bg/engels/reviews/similar/list"
+ ]
+}
