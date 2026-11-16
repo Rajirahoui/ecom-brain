@@ -1,0 +1,133 @@
+{
+ "url": "https://www.temu.com/fr/ensemble-de-4-tabourets-de-bar-%C3%A0-si%C3%A8ge-large-avec--mat%C3%A9riau-pp--et-beige-g-607262554818196.html",
+ "goodsId": 607262554818196,
+ "name": "Ensemble de 4 tabourets de bar à siège large avec dossier, matériau PP, gris et beige",
+ "price": "130,13€",
+ "sold": 0,
+ "gallery": [
+  "https://img.kwcdn.com/product/open/c68724fb781f47d58e502fc58a1f49e8-goods.jpeg",
+  "https://img.kwcdn.com/product/open/4fe01772821b4221b3b98a6c6e7baf5b-goods.jpeg",
+  "https://img.kwcdn.com/product/open/dc9d7095df4d4429b42c26aa4ab999b4-goods.jpeg",
+  "https://img.kwcdn.com/product/open/c68724fb781f47d58e502fc58a1f49e8-goods.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Métal"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Moderne"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Non"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Marque",
+   "values": [
+    "GOFLAME"
+   ],
+   "refPid": 1960,
+   "referenceId": 792657540
+  },
+  {
+   "key": "Assemblé ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 6495,
+   "referenceId": 0
+  },
+  {
+   "key": "Niveau de ressort à gaz",
+   "values": [
+    "Sans tige de levage de gaz"
+   ],
+   "refPid": 7973,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "4WM5962960"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "Hebei, China"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "img": "https://img.kwcdn.com/product/open/c68724fb781f47d58e502fc58a1f49e8-goods.jpeg"
+  },
+  {
+   "text": "Ce ensemble apporte le confort, la stabilité et une harmonie de couleurs élégante à la salle de vie, car les quatre chaises conviennent aussi convaincamment comme chaises de salle à manger que pour une utilisation au comptoir. La conception ergonomique avec dossier incurvé et accoudoirs intégrés favorise une assise confortable pendant une plus longue période, tandis que le siège ouvert favorise la ventilation. En tant que chaise de bar polyvalente avec cadre en métal thermolaqué, équerres transver renforcées et repose-pieds, elles offrent une utilisation stable jusqu'à 150 kg par chaise."
+  },
+  {
+   "text": "Les accoudoirs offrent un soutien confortable car ils se rapprochent du corps"
+  },
+  {
+   "text": "Couleur : Gris + Beige"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:Gris + Beige",
+   "price": "130,13€",
+   "stock": 40
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 18875,
+  "boutique_score": 4.7
+ },
+ "reviews": []
+}
