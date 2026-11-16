@@ -1,0 +1,106 @@
+{
+ "url": "https://www.temu.com/fr/tabouret-de-bar-en-bois-de-h%C3%AAtre-de-qualit%C3%A9-sup%C3%A9rieure-assise-en-tissu-bleu-marine--support-de-120-kg--s%C3%A9curis%C3%A9e-pour-le-sol-g-608941182449133.html",
+ "goodsId": 608941182449133,
+ "name": "Tabouret de bar en bois de hêtre de qualité supérieure - Assise en tissu bleu marine moelleux, support de 120 kg, conception sécurisée pour le sol",
+ "price": "157,17€",
+ "sold": 0,
+ "gallery": [
+  "https://img-eu.kwcdn.com/local-goods-img/ef333e72/bf4eb667-9803-4a81-a643-514386da8f76.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/4e7cc999/c30880d6-056b-4671-aaa7-ed706392248c.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/6ea16828/4d34d963-76c5-49b3-8518-4f17809684a5.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/6513c6cc/1d6301a2-ff72-4987-a6a2-26ac461bb016.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Tissu",
+    "Hêtre",
+    "Bois dur"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 0,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Matériau du cadre",
+   "values": [
+    "Plastique"
+   ],
+   "refPid": 186,
+   "referenceId": 0,
+   "enhanceDisplay": 0
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 0
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 0,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Type de formation de bois",
+   "values": [
+    "Contreplaqué (panneau à noyau mince)"
+   ],
+   "refPid": 4098,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 0
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "13M848Q7GW"
+   ],
+   "copyable": 1,
+   "customProperty": 2,
+   "enhanceDisplay": 0
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "Poland"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "text": "Découvrez une qualité artisanale exceptionnelle avec ce tabouret de cuisine, fabriqué à partir de bois de hêtre massif de qualité supérieure. Sa structure résistante, améliorée par des vis discrètes et un adhésif puissant, garantit une stabilité durable. Le siège moelleux, rembourré d'un tissu Focus bleu marine sophistiqué, offre un confort suprême. Avec une hauteur de 48cm et un diamètre de siège de 30cm, ce tabouret est conçu pour un assis optimal. Les protections de sol intégrées assurent que vos surfaces restent indemnes. Prêt à l'emploi, il soutient avec confiance jusqu'à 120kg, associant un design intemporel à une fonctionnalité moderne pour toute pièce de maison. Points clés : Construction en bois de hêtre naturel solide pour une qualité durable et un aspect esthétique.; Siège luxueux bleu marine rembourré en tissu Focus.; Structure renforcée robuste pour une stabilité et un soutien améliorés.; Coussinets en feutre pour le sol inclus pour protéger les surfaces des dommages.; Supporte une charge substantielle de jusqu'à 120kg pour une utilisation fiable."
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/d39c8854/e491169a-60c4-4465-823d-31a6c893090a.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:bleu marine / Taille:Hauteur de 48 cm, diamètre du siège de 30 cm",
+   "price": "157,17€",
+   "stock": 22
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 19,
+  "boutique_score": 3.4
+ },
+ "reviews": []
+}
