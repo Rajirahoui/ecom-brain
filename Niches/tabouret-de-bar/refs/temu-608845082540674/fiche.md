@@ -29,7 +29,7 @@ Le pack comprend :
 2 Tabourets de bar en rotin
 1 Manuel d'utilisation
 
-## Avis clients (0 lus sur 0, note 0 ; boutique 4.7 sur 25197 avis)
+## Avis clients — 0 récupérés sur 0, 0 photos : voir avis.md
 
 
 Photos : 3 en galerie, 1 dans la description (dossier detail/).

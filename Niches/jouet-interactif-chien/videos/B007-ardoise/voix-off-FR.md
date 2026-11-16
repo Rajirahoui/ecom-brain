@@ -1,43 +1,43 @@
 ---
 type: script-voix-off
-creative: B007 (ardoise lumineuse, Tildane)
-source: "pub Lekverk 4575817132735418 (créa n°7 du relevé du 14-11), voix norvégienne transcrite le 16-11 (faster-whisper small, corrigée avec les sous-titres incrustés)"
+creative: B007 (ardoise lumineuse, Tildane) = variante d'accroche de B003
+source: "pub Lekverk 4575817132735418 (créa n°7 du relevé du 14-11) = même vidéo que la créa 3 avec une autre accroche"
 created: 2026-11-16
-validation: "traduction faite par moi, à valider par Raji"
+validation: "phrases 2 à 10 = celles de B003, validées par Raji le 15/11 ; phrase 1 = nouvelle accroche"
 ---
 
-# B007 : voix française, calée sur la voix d'origine
+# B007 : voix française (variante d'accroche de B003)
 
-Vidéo source : 41,9 s, 1 255 images à 30 i/s. Phrases 1 à 9 : voix off (personne ne parle à l'écran). Phrase 10 : **l'homme parle face caméra** (35,96 → 41,72 s). Cette phrase est déjà dite par Grok sur le plan P25 pour caler les lèvres ; ce son sert de guide et ne va pas sur la vidéo.
+Vidéo : 40,0 s, 1 199 images. Montage sans rien régénérer (16/11, ordre de Raji : « tu compiles avec le reste de la vidéo à la place de régénérer ») :
+- 0 → 2,17 s : plan P21 de notre créa 4 (main qui colorie la sirène dans le noir, même décor que l'accroche Lekverk) ;
+- 2,17 s → fin : notre créa 3 v2 à partir de son image 121 (4,03 s), donc tout sauf son accroche.
 
-Adaptations pour rester vrai chez Tildane et coller à nos mannequins :
-- « Magic Sketch de Fjoro » → « l'ardoise lumineuse Tildane » ;
-- « ma fille » → « mon fils » (la fille devient notre ado).
+Les fenêtres des phrases 2 à 10 sont celles de B003 décalées de −1.87 s. La phrase 10 est dite face caméra (bouche de l'homme, déjà calée dans B003).
 
-| # | Fenêtre (s) | Original (norvégien) | Français |
-|---|---|---|---|
-| 1 | 0,00 → 2,20 | Magisk moro for små kunstnere. | De la magie pour les petits artistes. |
-| 2 | 2,20 → 6,52 | Jeg trodde først at det bare var et barneprodukt, men jeg ELSKER det! | Au début, je croyais que c'était juste pour les enfants, mais j'ADORE ! |
-| 3 | 6,52 → 11,48 | Dette er Magic Sketch fra Fjoro, et gjennomsiktig tegnebrett med LED-lys bak, | C'est l'ardoise lumineuse Tildane, une planche à dessin transparente éclairée par des LED, |
-| 4 | 11,48 → 15,64 | og når du tegner med disse neon-tusjene, så lyser alt opp som magi. | et quand tu dessines avec ces feutres néon, tout s'illumine comme par magie. |
-| 5 | 15,64 → 20,88 | Jeg kjøpte det egentlig til datteren min, men så testet jeg det, og nå bruker jeg det nesten hver kveld. | Je l'ai acheté pour mon fils, mais je l'ai testé, et maintenant je m'en sers presque tous les soirs. |
-| 6 | 20,88 → 24,48 | Og det er så avslappende, nesten som en meditasjon. | C'est tellement apaisant, presque comme de la méditation. |
-| 7 | 24,48 → 28,88 | Og ja, det er selvfølgelig perfekt for barn også. Det blir brukt masse her hjemme, | Et oui, c'est parfait pour les enfants aussi. On s'en sert énormément à la maison, |
-| 8 | 28,96 → 31,76 | og man slipper skjermer som iPad og telefon. | et ça évite les écrans comme la tablette et le téléphone. |
-| 9 | 31,76 → 35,96 | De kan sitte og tegne timesvis, og så er det null søl. Du bare tørker det vekk. | Ils dessinent pendant des heures, et zéro saleté : un coup de chiffon et c'est effacé. |
-| 10 | 35,96 → 41,72 | Om du trenger en gaveidé til jul, bursdag eller bare elsker å være kreativ selv, da bør du kjøpe denne. | **(face caméra)** Si tu cherches une idée cadeau pour Noël, pour un anniversaire, ou si tu aimes créer toi-même, prends celle-ci. |
+| # | Fenêtre (s) | Français |
+|---|---|---|
+| 1 | 0,00 → 2,17 | De la magie pour les petits artistes. |
+| 2 | 2,29 → 6,33 | Je pensais que c'était juste un jouet pour enfants… mais j'ADORE ! |
+| 3 | 6,85 → 11,19 | C'est l'ardoise lumineuse Tildane : un tableau transparent éclairé par LED. |
+| 4 | 11,57 → 15,39 | Tu dessines avec ces feutres fluo, et tout s'illumine comme par magie ! |
+| 5 | 16,01 → 20,95 | Je l'avais prise pour mon fils, je l'ai testée… et je m'en sers presque tous les soirs. |
+| 6 | 21,05 → 24,47 | Et c'est tellement relaxant… presque comme une méditation. |
+| 7 | 24,47 → 28,85 | Et oui, c'est parfait pour les enfants aussi. Chez nous, elle sert tout le temps. |
+| 8 | 29,09 → 33,69 | Fini les écrans, l'iPad, le téléphone… Ils peuvent dessiner pendant des heures. |
+| 9 | 33,91 → 35,81 | Zéro saleté : tu essuies, et hop ! |
+| 10 | 36,19 → 39,69 | Pour Noël, un anniversaire… ou juste parce que tu ADORES créer ! |
 
 ## Texte à coller dans le générateur de voix (une ligne par phrase)
 
 ```
 De la magie pour les petits artistes.
-Au début, je croyais que c'était juste pour les enfants, mais j'ADORE !
-C'est l'ardoise lumineuse Tildane, une planche à dessin transparente éclairée par des LED,
-et quand tu dessines avec ces feutres néon, tout s'illumine comme par magie.
-Je l'ai acheté pour mon fils, mais je l'ai testé, et maintenant je m'en sers presque tous les soirs.
-C'est tellement apaisant, presque comme de la méditation.
-Et oui, c'est parfait pour les enfants aussi. On s'en sert énormément à la maison,
-et ça évite les écrans comme la tablette et le téléphone.
-Ils dessinent pendant des heures, et zéro saleté : un coup de chiffon et c'est effacé.
-Si tu cherches une idée cadeau pour Noël, pour un anniversaire, ou si tu aimes créer toi-même, prends celle-ci.
+Je pensais que c'était juste un jouet pour enfants… mais j'ADORE !
+C'est l'ardoise lumineuse Tildane : un tableau transparent éclairé par LED.
+Tu dessines avec ces feutres fluo, et tout s'illumine comme par magie !
+Je l'avais prise pour mon fils, je l'ai testée… et je m'en sers presque tous les soirs.
+Et c'est tellement relaxant… presque comme une méditation.
+Et oui, c'est parfait pour les enfants aussi. Chez nous, elle sert tout le temps.
+Fini les écrans, l'iPad, le téléphone… Ils peuvent dessiner pendant des heures.
+Zéro saleté : tu essuies, et hop !
+Pour Noël, un anniversaire… ou juste parce que tu ADORES créer !
 ```
