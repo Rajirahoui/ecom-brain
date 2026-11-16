@@ -1,0 +1,139 @@
+{
+ "url": "https://www.temu.com/fr/ensemble-de--tabourets-de-bar--si%C3%A8ge-et--con%C3%A7us-pour-s-adapter-aux-courbes-du-corps-si%C3%A8ge-spacieux-combin%C3%A9-%C3%A0-un--pieds-pour-une-stabilit%C3%A9-et-durabilit%C3%A9-optimales-id%C3%A9al-pour-salons-et--%C3%A0-manger-g-605617716571489.html",
+ "goodsId": 605617716571489,
+ "name": "Ensemble de Deux Tabourets de Bar Modernes. Siège et Dossier Conçus pour S'adapter aux Courbes du Corps, Siège Spacieux Combiné à un Repose-Pieds pour une Stabilité et Durabilité Optimales. Idéal pour Salons et Salles à Manger",
+ "price": "159,05€",
+ "sold": "1 vente",
+ "gallery": [
+  "https://img.kwcdn.com/product/open/ac1c990f36a04e8f9bc3d69c9d9b1085-goods.jpeg",
+  "https://img.kwcdn.com/product/open/074820218b674c4bbd0406d4ede33163-goods.jpeg",
+  "https://img.kwcdn.com/product/open/547013fb65ea414dba8d0c0260205d6f-goods.jpeg",
+  "https://img.kwcdn.com/product/open/ac1c990f36a04e8f9bc3d69c9d9b1085-goods.jpeg",
+  "https://img.kwcdn.com/product/open/cb652ee1fcea4e6bb18865a2cb7a267f-goods.jpeg",
+  "https://img.kwcdn.com/product/open/ff60618e571b4af6beae0e3d603c097c-goods.jpeg",
+  "https://img.kwcdn.com/product/open/264110faf8d64b8595763bd99bd52837-goods.jpeg",
+  "https://img.kwcdn.com/product/open/87fa8ba1ab534262ae0f9c101f1c3f53-goods.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Bambou",
+    "Autre matériel"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Contemporain"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Non"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Assemblé ou non",
+   "values": [
+    "Non"
+   ],
+   "refPid": 6495,
+   "referenceId": 0
+  },
+  {
+   "key": "Niveau de ressort à gaz",
+   "values": [
+    "Sans tige de levage de gaz"
+   ],
+   "refPid": 7973,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "5WMK8586Q4"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "Shanxi, China"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "img": "https://img.kwcdn.com/product/open/074820218b674c4bbd0406d4ede33163-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/ac1c990f36a04e8f9bc3d69c9d9b1085-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/547013fb65ea414dba8d0c0260205d6f-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/cb652ee1fcea4e6bb18865a2cb7a267f-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/ff60618e571b4af6beae0e3d603c097c-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/264110faf8d64b8595763bd99bd52837-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/87fa8ba1ab534262ae0f9c101f1c3f53-goods.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:ROUGE VIN + Lin",
+   "price": "159,05€",
+   "stock": 25
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 32,
+  "boutique_score": 3.9
+ },
+ "reviews": []
+}

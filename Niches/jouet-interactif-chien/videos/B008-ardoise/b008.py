@@ -57,7 +57,7 @@ SORTIE = ICI / 'tdn-B008-ardoise.mp4'
 REGISTRE = T / 'depenses.jsonl'
 W, H, FPS, N_IMAGES = 720, 1280, 30, 1022
 PROJET = 'TDN-B008-ardoise'
-PLAFOND = 230.0          # 16/11 soir : Raji choisit « 230 crédits » pour la créa n°8
+PLAFOND = 730.0          # 16/11 soir : 230 (Grok) + ~490 accordés par Raji pour tout refaire sur la vraie vidéo (Wan 2.7 Video Edit)
 SOLDE_PLANCHER = 20.0
 PRIX_GROK_S = 4.5        # grok-imagine-video-1-5-preview 720p, par seconde
 TETE_HOMME, MAIN_HOMME, TETE_ADO = MANNEQUINS / 'tete-homme.png', MANNEQUINS / 'main-homme.png', MANNEQUINS / 'tete-ado.png'
@@ -729,7 +729,12 @@ def assembler():
             for pk in st.encode(av.VideoFrame.from_image(im.convert('RGB').resize((W, H)))): out.mux(pk)
             n += 1
         # 15/11 soir : un morceau retouché sur la vraie vidéo (b003_edit.py, Wan 2.7 Video Edit) remplace la version Grok.
-        retouche = {}   # B006 : aucune retouche de la vraie vidéo
+        retouche = {}
+        # B008 (16/11 soir) : toute la vidéo refaite sur la VRAIE vidéo (b008_edit.py, Wan 2.7 Video Edit) : prioritaire.
+        import b008_edit
+        for nom in b008_edit.MORCEAUX:
+            if (b008_edit.E / f'edit-{nom}.mp4').exists():
+                a0, ims = b008_edit.images_morceau(nom); retouche.update({a0 + i: im for i, im in enumerate(ims)})
         # 15/11 nuit, Raji : S16 « il faut le téléphone en main » (la retouche l'avait changé en dessin) et S02 « il faut le
         # produit » (le remplacement avait mis un livre à la place de l'ardoise) -> versions Grok, qui ont le bon contenu.
         GARDER_GROK = set()

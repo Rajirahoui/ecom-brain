@@ -25,7 +25,7 @@ import b008 as b003
 
 E = b003.T / 'edit'
 M = b003.MANNEQUINS
-PRIX_EDIT_S = 13.4   # mesuré sur le test S07-S09 (32 cr / 2,4 s)
+PRIX_EDIT_S = 16.0   # B008, 16/11 : 32 cr facturés pour 2,0 s (minimum par morceau ~32 cr)
 MIN_S = 2.0          # le modèle refuse moins de 2 s : les morceaux courts sont allongés en figeant la dernière image, puis recoupés
 
 DEBUT = ("Edit this video. Keep the camera motion, the framing, the timing, every movement and gesture and every glowing drawing "
@@ -79,9 +79,33 @@ ENFANT = ("(2) the little girl with dark hair in a patterned onesie becomes OUR 
           "short golden blond tousled hair, plain light sky-blue long-sleeve pajamas, bare feet; he makes exactly her movements, sits "
           "exactly where she sits and holds the same tablet; seen from behind exactly like her: no face appears where the original "
           "shows none. Only one child, no extra person, no extra hand.")
+# 16/11 soir : au test T07a, la main gardait une allure fine -> main d'homme dite plus nettement.
+MAINS_H = MAINS.replace("slightly larger, fair skin", "clearly a man's hand: broader palm, thicker fingers, fair skin")
+GARCON = ("(2) the little boy becomes OUR little boy of the reference image: about 4 years old, the face and the short golden blond "
+          "tousled hair of the reference image, plain light sky-blue long-sleeve pajamas; he keeps exactly his position, head angle, "
+          "gaze, expressions and every movement of his arms, hands and fingers, and holds the same marker. Only one child; the hand "
+          "in the foreground stays as it is.")
+TAPIS = ("(2) the toddler seen from above becomes OUR little boy of the reference image: short golden blond tousled hair, plain "
+         "light sky-blue long-sleeve pajamas, bare feet; he keeps exactly the same position, pose and every movement of his hands "
+         "and fingers on the board. Only one child, no extra hand.")
+PERSONNE = "(2) there is no person in this shot: nothing else changes."
 MORCEAUX = {   # nom : (première image, dernière image, consigne, image de référence)
     'T07a': (428, 484, DEBUT + MAINS + FIN, None),
     'T09a': (607, 667, DEBUT + ENFANT + FIN, b003.CLES / 'cle-0607.png'),
+    # 16/11 soir : test validé (« Toute la vidéo, ~490 cr », Raji) -> toute la créa 8 en morceaux de 2 à 3 s, coupés aux coupes.
+    'E01a': (0, 59, DEBUT + MAINS_H + FIN, None),
+    'E01b': (60, 119, DEBUT + MAINS_H + FIN, None),
+    'E02': (120, 222, DEBUT + GARCON + FIN, b003.TETE_ENFANT),
+    'E03': (223, 297, DEBUT + MAINS_H + FIN, None),
+    'E05': (298, 369, DEBUT + PERSONNE + FIN, None),
+    'E06': (370, 427, DEBUT + MAINS_H + FIN, None),
+    'E07b': (485, 540, DEBUT + MAINS_H + FIN, None),
+    'E08': (541, 606, DEBUT + TAPIS + FIN, b003.CLES / 'cle-0541.png'),
+    'E09b': (668, 743, DEBUT + ENFANT + FIN, b003.CLES / 'cle-0607.png'),
+    'E11': (744, 826, DEBUT + MAINS_H + FIN, None),
+    'E12a': (827, 883, DEBUT + MAINS_H + FIN, None),
+    'E12b': (884, 940, DEBUT + MAINS_H + FIN, None),
+    'E13': (941, 1021, DEBUT + MAINS_H + FIN, None),
 }
 
 # 15/11 nuit : S02, l'outil de retouche a gardé deux fois les cheveux de la fille. Raji : « change-la avec le mannequin que tu
@@ -143,7 +167,7 @@ def attendre(t, cible, heures=2):
 def lancer(nom):
     a, b, consigne, ref = MORCEAUX[nom]
     src, total = preparer(nom)
-    cout = round(total / b003.FPS * PRIX_EDIT_S, 1)
+    cout = max(32.0, round(total / b003.FPS * PRIX_EDIT_S, 1))
     entree = {'video_url': televerser_video(src), 'prompt': consigne, 'negative_prompt': NEGATIF, 'resolution': '720p',
               'duration': 0, 'audio_setting': 'origin', 'prompt_extend': False, 'watermark': False}
     if ref: entree['reference_image'] = b003.b002.televerser(ref)
