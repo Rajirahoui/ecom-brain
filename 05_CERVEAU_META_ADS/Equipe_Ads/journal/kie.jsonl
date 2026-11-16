@@ -776,3 +776,4 @@
 {"date": "2026-11-17T00:06:16", "taskId": "c1f230b3f399de2afb09d7c25e7c18a4", "etat": "success", "credits": 13.5, "fichiers": 1}
 {"date": "2026-11-17T00:06:21", "taskId": "c36163a5c3b9c28f4f0e24c9687da98a", "etat": "success", "credits": 13.5, "fichiers": 1}
 {"date": "2026-11-17T00:06:53", "taskId": "d1463d7b4b422ce333b3eeb11942f327", "etat": "success", "credits": 22.5, "fichiers": 1}
+{"date": "2026-11-17T00:30:56", "taskId": "f49c7ac5b11e9faea99a18938c781e2b", "alias": "wan/2-2-animate-replace", "model": "wan/2-2-animate-replace", "type": "video", "cout_estime": 23.8, "projet": "TDN-B003-v3", "plan": "V03"}
