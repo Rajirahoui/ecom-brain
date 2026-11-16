@@ -28,7 +28,7 @@ Dossier ergonomique – Bandes de coussin horizontales pour un confort d'assise 
 Anneau de pied – Stabilité supplémentaire et repose-pieds confortable
 Protecteurs de Sol Antidérapants – Protégez Vos Sols des Rayures
 
-## Avis clients (0 lus sur 0, note 0 ; boutique 4.4 sur 1465 avis)
+## Avis clients — 0 récupérés sur 0, 0 photos : voir avis.md
 
 
 Photos : 36 en galerie, 44 dans la description (dossier detail/).
