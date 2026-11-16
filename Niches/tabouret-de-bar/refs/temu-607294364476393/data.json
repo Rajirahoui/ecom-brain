@@ -1,0 +1,153 @@
+{
+ "url": "https://www.temu.com/fr/tabouret-de-bar-moderne-bleu-avec--pieds-cadre-en-acier-zingu%C3%A9-si%C3%A8ge-en-tissu-hauteur-r%C3%A9glable-pour-maison-cuisine-bar-salon-40x32x64cm-g-607294364476393.html",
+ "goodsId": 607294364476393,
+ "name": "Tabouret de bar moderne bleu avec repose-pieds, cadre en acier zingué, siège en tissu, hauteur réglable, pour maison, cuisine, bar, salon 40x32x64cm",
+ "price": "57,83€",
+ "sold": 0,
+ "gallery": [
+  "https://img.kwcdn.com/product/open/14fcb2ee6d9248bcac8553f645278349-goods.jpeg",
+  "https://img.kwcdn.com/product/open/ea54abbe8d814a4e87d71e26c173d648-goods.jpeg",
+  "https://img.kwcdn.com/product/open/b0a47f0c1fa643c6a94d1812000155a6-goods.jpeg",
+  "https://img.kwcdn.com/product/open/679eb6f9f9fc442cb9d58cb180ad6d5a-goods.jpeg",
+  "https://img.kwcdn.com/product/open/15fd89dff5e64f7d99c1a38b82196cb2-goods.jpeg",
+  "https://img.kwcdn.com/product/open/14fcb2ee6d9248bcac8553f645278349-goods.jpeg",
+  "https://img.kwcdn.com/product/open/2dbec6e75633457aadbfaa476ecfcdb4-goods.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Métal",
+    "Panneau à base de bois"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Européen"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Espèces d'arbres",
+   "values": [
+    "Bois dur"
+   ],
+   "refPid": 4097,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Type de formation de bois",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 4098,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Assemblé ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 6495,
+   "referenceId": 0
+  },
+  {
+   "key": "Niveau de ressort à gaz",
+   "values": [
+    "Sans tige de levage de gaz"
+   ],
+   "refPid": 7973,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "5GM45697X7"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "HK"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "img": "https://img.kwcdn.com/product/open/81c78f787e6f4ce494b595fd616a655c-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/1ea15c66fc3842bdb267d2f06b62b9aa-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/59ba4e4e07ad4f9fbf53da077dcf76f8-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/c5ad0ea338dc4b2b8c834e8eef1f9acc-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/8db3eb58c3744738a908ed096c4eef5b-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/72aa1a0c48cb4007b814eef6fc767370-goods.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:H9021",
+   "price": "57,83€",
+   "stock": 4
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 1,
+  "boutique_score": 1
+ },
+ "reviews": []
+}
