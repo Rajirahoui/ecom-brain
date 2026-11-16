@@ -1,0 +1,19 @@
+{
+ "goodsId": "603532208000990",
+ "total": 0,
+ "lus": 0,
+ "avis": [],
+ "similaires_ecartes": 10,
+ "urls": [
+  "https://www.temu.com/fr/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/info",
+  "https://www.temu.com/fr/api/bg/engels/reviews/similar/list",
+  "https://rewimg-eu.kwcdn.com/review-image/201365d75de/d681ace9-5517-4c23-8915-87ada1dd87f9_900x1200.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/201365d75de/fc2e6c3f-e55a-4307-bd12-1fada24d78b0_900x1200.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/21137b226c8/e52833f0-3e98-4ed1-ac7b-3c13eef65aea.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/21674a0e10/773e8427-619b-4caf-b0ee-7406105629fd_900x1200.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/21674a0e10/e433b345-cc6c-45f0-b776-8f4780e9c284_900x1200.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/2019505c8f8/213e278d-b31f-4a15-a806-f8eafec8a983_900x1200.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/2123a60e88/279482ac-9d16-4c59-bd26-201afe004b8a_900x1200.jpeg"
+ ]
+}
