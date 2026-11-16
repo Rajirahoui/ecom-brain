@@ -72,7 +72,7 @@ def masque_mains(S, G2):
 
 
 def composer(pid, seulement_st=False):
-    a, ours = b.images_plan(pid)
+    a, ours = getattr(b, '_images_plan_v4', b.images_plan)(pid)   # toujours notre rendu, jamais un collage déjà fait
     n = len(ours); src = b.images_source(range(a, a + n))
     out, stats = [], []
     for j in range(n):

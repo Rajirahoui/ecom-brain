@@ -1251,6 +1251,19 @@ def temps_cles(pid):
 REPRISES['P12b'] = (T / 'B008-v3-reserve.mp4', 884)
 LISSER = [(664, 671), (881, 887)]   # 884 : raccord P12 (nouveau) / P12b (v3), saut 6,2
 
+# 16/11 ~22h45 : scènes de mains / d'ardoises = VRAIE image du concurrent partout, sauf la main (notre rendu recalé) et les
+# sous-titres (composer.py). Si _travail/edit/compo-<plan>.npz existe, il remplace le rendu du plan. P04 (lumière qui change
+# trop vite, recalage impossible -> dessins en double) reste en rendu Grok.
+_images_plan_v4 = images_plan
+
+
+def images_plan(pid):
+    f = T / 'edit' / f'compo-{pid}.npz'
+    if f.exists():
+        d = np.load(f)
+        return int(d['a0']), [Image.fromarray(x) for x in d['images']]
+    return _images_plan_v4(pid)
+
 if __name__ == '__main__':
     args = sys.argv[1:]
     def opt(nom, defaut):

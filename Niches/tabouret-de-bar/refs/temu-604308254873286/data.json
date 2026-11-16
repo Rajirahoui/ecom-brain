@@ -1,0 +1,107 @@
+{
+ "url": "https://www.temu.com/fr/tabouret-de-bar--rose-55-x-56-x-104-cm-g-604308254873286.html",
+ "goodsId": 604308254873286,
+ "name": "Tabouret de Bar Prague Rose 55 x 56 x 104 cm",
+ "price": "204,64€",
+ "sold": 0,
+ "gallery": [
+  "https://img-eu.kwcdn.com/local-goods-img/a5516783/bc2190d6-81c4-4afd-814b-460cbad15a2d/0a0b11cb053de800ba02fd5cc3c351ca.jpeg.a.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Autre matériel"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Col rond"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Européen"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Non"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Assemblé ou non",
+   "values": [
+    "Non"
+   ],
+   "refPid": 6495,
+   "referenceId": 0
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "18K7356X6"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "Italy"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "text": "Les meubles et accessoires Mauro Ferretti allient sophistication, élégance et fonctionnalité. Avec un design unique et des matériaux de haute qualité, chaque pièce transforme votre espace, apportant beauté et style à votre intérieur avec une touche contemporaine et raffinée"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/a5516783/bc2190d6-81c4-4afd-814b-460cbad15a2d/0a0b11cb053de800ba02fd5cc3c351ca.jpeg.a.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Poids:8",
+   "price": "204,64€",
+   "stock": 10
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 82,
+  "boutique_score": 4.7
+ },
+ "reviews": []
+}
