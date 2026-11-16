@@ -1,0 +1,150 @@
+{
+ "url": "https://www.temu.com/fr/lot-de-6-tabourets-de-bar--%C3%A0-hauteur-de-comptoir-cadre-en-acier-design-ergonomique-avec--et--pieds--de-poids-de-350-lb-pour-%C3%AElot-de-cuisine-bar-salle-%C3%A0-manger-g-606519642929961.html",
+ "goodsId": 606519642929961,
+ "name": "Lot de 6 tabourets de bar gris à hauteur de comptoir, cadre en acier, design ergonomique avec dossier et repose-pieds, capacité de poids 158.76KG pour îlot de cuisine, bar, salle à manger",
+ "price": "149,55€",
+ "sold": 0,
+ "gallery": [
+  "https://img.kwcdn.com/product/open/c19a4f0c1e9446e0826cee5aa1edc0a1-goods.jpeg",
+  "https://img.kwcdn.com/product/open/d62418bbc98a4120b0062c9c1894ddb5-goods.jpeg",
+  "https://img.kwcdn.com/product/open/d62418bbc98a4120b0062c9c1894ddb5-goods.jpeg",
+  "https://img.kwcdn.com/product/open/0cb209b19238460ba0acb284dc56e80a-goods.jpeg",
+  "https://img.kwcdn.com/product/open/ac95c25bf83e483ea17e44430feff7b4-goods.jpeg",
+  "https://img.kwcdn.com/product/open/477c8abe8d0e4b1287dbd01d06a97c0e-goods.jpeg",
+  "https://img.kwcdn.com/product/open/470e3c0c16eb42558f8fa89d3291be0b-goods.jpeg",
+  "https://img.kwcdn.com/product/open/4c9296ade3a54461ac54530570efdc14-goods.jpeg",
+  "https://img.kwcdn.com/product/open/ba6f7bd4ff25435fb9a7441287f256c5-goods.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Métal"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Col carré"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Vintage"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Non"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Marque",
+   "values": [
+    "GAOMON"
+   ],
+   "refPid": 1960,
+   "referenceId": 1000004528028
+  },
+  {
+   "key": "Assemblé ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 6495,
+   "referenceId": 0
+  },
+  {
+   "key": "Niveau de ressort à gaz",
+   "values": [
+    "Sans tige de levage de gaz"
+   ],
+   "refPid": 7973,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "9WMQ7594KX"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "Guangdong, China"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "img": "https://img.kwcdn.com/product/open/d62418bbc98a4120b0062c9c1894ddb5-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/c19a4f0c1e9446e0826cee5aa1edc0a1-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/d62418bbc98a4120b0062c9c1894ddb5-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/0cb209b19238460ba0acb284dc56e80a-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/ac95c25bf83e483ea17e44430feff7b4-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/477c8abe8d0e4b1287dbd01d06a97c0e-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/4c9296ade3a54461ac54530570efdc14-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/ba6f7bd4ff25435fb9a7441287f256c5-goods.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:Gris",
+   "price": "149,55€",
+   "stock": 4
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 52,
+  "boutique_score": 4.6
+ },
+ "reviews": []
+}
