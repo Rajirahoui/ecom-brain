@@ -1,12 +1,24 @@
 ---
 type: journal
 title: Journal sessions
-updated: 2026-11-15
+updated: 2026-11-16
 ---
 
 # 📜 Journal sessions
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
+
+## [2026-11-16] — Tabouret de bar : Search Console, indexation de l'accueil et des 58 collections (nuit, PC Windows)
+
+- **Demande de Raji** : demander l'indexation de la page d'accueil et de toutes les collections dans Search Console.
+- **Inspection des 59 URL** :
+  - L'accueil et 54 collections sont déjà dans Google.
+  - 4 collections sont absentes : `chaise-de-bar-noire`, `chaise-de-bar-pivotante`, `chaise-de-bar-beige` et `chaise-de-bar-en-osier`. Elles figurent pourtant dans le sitemap, et le test en direct répond « Google a accès à cette URL ».
+- **Demandes d'indexation** :
+  - Accueil : « Indexation demandée », au 2e essai.
+  - Collections : vers 02h, chaque demande se termine sur « Petit problème… Un problème est survenu lors de l'envoi de votre demande d'indexation ». Le blocage vient de Google, pas des pages. Je n'ai pas insisté.
+- **Sitemap** : renvoyé (« Sitemap envoyé »). Il n'avait pas été relu depuis le 14/11.
+- **Prochaine étape** : relancer le robot `indexer.mjs` (scratchpad `gsc/`) quelques heures plus tard, d'abord sur les 4 absentes, puis sur les 54 autres, dont le texte a changé. Compter environ 10 demandes par 24 h glissantes, soit environ 6 jours pour tout passer.
 
 ## [2026-11-15] — Tabouret de bar : jeu des devinettes TERMINÉ, 58 collections sur 58 devinées et en ligne (soir, PC Windows)
 
