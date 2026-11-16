@@ -4,8 +4,8 @@
     "tb_heros": {
       "type": "tb-heros",
       "settings": {
-        "img_1": "shopify://shop_images/provisoire-01-banner-1-hamilton-grey.jpg",
-        "img_2": "shopify://shop_images/provisoire-02-diablo-oak-bar-stool-tan-our-story.jpg"
+        "img_1": "shopify://shop_images/accueil-01-heros-gauche.jpg",
+        "img_2": "shopify://shop_images/accueil-02-heros-droite.jpg"
       }
     },
     "tb_phrase": {
@@ -15,17 +15,17 @@
     "tb_mosaique": {
       "type": "tb-mosaique",
       "settings": {
-        "img_1": "shopify://shop_images/provisoire-03-2-chaises-de-bar-bar-en-marbre-et-bois-yuna.jpg",
-        "img_2": "shopify://shop_images/provisoire-04-knightsbridge-oak-stool-tweed-fabric-get-inspired.jpg",
-        "img_3": "shopify://shop_images/provisoire-05-banner-3-madrid-gaslift-tan.jpg",
-        "img_4": "shopify://shop_images/provisoire-06-lusso-bar-stool-cream-velvet-at-kitchen-island.jpg",
-        "img_5": "shopify://shop_images/provisoire-07-tetbury-cream-get-inspired.jpg"
+        "img_1": "shopify://shop_images/accueil-03-mosaique-grand.jpg",
+        "img_2": "shopify://shop_images/accueil-04-chaises-de-bar.jpg",
+        "img_3": "shopify://shop_images/accueil-05-reglables.jpg",
+        "img_4": "shopify://shop_images/accueil-06-pivotants.jpg",
+        "img_5": "shopify://shop_images/accueil-07-avec-dossier.jpg"
       }
     },
     "tb_ilot": {
       "type": "tb-ilot",
       "settings": {
-        "img_1": "shopify://shop_images/provisoire-09-lusso-bar-stool-cream-velvet-at-kitchen-island.jpg"
+        "img_1": "shopify://shop_images/accueil-06-pivotants.jpg"
       }
     },
     "tb_coups_de_coeur": {
@@ -72,10 +72,10 @@
     "tb_styles": {
       "type": "tb-styles",
       "settings": {
-        "img_1": "shopify://shop_images/provisoire-35-tabouret-bar-cuir-industriel-marron-maison-pavane.jpg",
-        "img_2": "shopify://shop_images/provisoire-36-jive-wooden-stool-black-get-inspired.jpg",
-        "img_3": "shopify://shop_images/provisoire-37-bravo-bar-table-antique-oak-get-inspired-2.jpg",
-        "img_4": "shopify://shop_images/provisoire-38-lusso-bar-stool-black-velvet-card.jpg"
+        "img_1": "shopify://shop_images/accueil-35-style-industriel.jpg",
+        "img_2": "shopify://shop_images/accueil-36-style-scandinave.jpg",
+        "img_3": "shopify://shop_images/accueil-37-style-bois.jpg",
+        "img_4": "shopify://shop_images/accueil-38-style-velours.jpg"
       }
     },
     "tb_avis": {
@@ -128,7 +128,7 @@
     "tb_lettre": {
       "type": "tb-lettre",
       "settings": {
-        "img_1": "shopify://shop_images/provisoire-47-drift-oak-and-white-bar-stool-card-2.jpg"
+        "img_1": "shopify://shop_images/accueil-47-lettre.jpg"
       }
     }
   },

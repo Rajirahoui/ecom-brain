@@ -8,6 +8,32 @@ updated: 2026-11-16
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-17] — Tabouret de bar : photos de l'accueil refaites avec nos tabourets (nuit, Mac)
+
+- **Demande de Raji** : refaire exactement les photos concurrentes de la page d'accueil, avec nos tabourets.
+- **Fait** : 12 scènes refaites, en ligne sur le thème principal 211229081925 (seul `templates/index.json` poussé, réglages de l'éditeur gardés). Chaque photo concurrente est décrite (cadrage, cuisine, lumière, objets) puis reconstruite autour de notre tabouret le plus proche. Leurs photos ne sont jamais jointes au générateur.
+- **Correspondances** : héros gris = velours gris foncé pieds noirs ; héros cognac = simili cuir marron ; mosaïque = cannage noyer, osier et lin, velours marron réglable, velours crème doré (aussi dans la section îlot), bois et simili blanc ; styles = industriel carré lot de 4, scandinave coque noire hêtre, acacia rond, velours noir à accoudoirs ; lettre = scandinave coque blanche.
+- **Règles appliquées** : ni alcool (le meuble bar ne garde que verres et carafes), ni nourriture, ni dehors, ni affiche à figure.
+- **Moteur** : Codex au quota (« try again at 3:24 AM ») ; les 12 images viennent de ChatGPT web dans le Chrome 9444, sans fenêtre, 1 essai chacune. Outils et briefs : `Niches/tabouret-de-bar/assets/accueil/briefs/`.
+- **Reste provisoire** : 26 photos des cartes « coups de cœur » (cartes inventées, à brancher sur nos vrais produits) et 4 photos de personnes (promesse, engagements). Voir `Build — reste manuel` point 1.
+
+
+## [2026-11-17] — Tabouret de bar : couleurs, panier latéral et effets de Maison Pavane (nuit, Mac)
+
+- **Demande de Raji** : reprendre exactement les couleurs de maisonpavane.com (surtout le header et les boutons du panier), le même panier, les mêmes transitions et les mêmes effets.
+- **Relevé** sur leur site, dans un Chrome sans fenêtre :
+  - styles calculés, `theme.css` et `theme.js` (thème Sleek 2.4.0) ;
+  - panier rempli puis vide, sur ordinateur et sur mobile, et page `/cart`.
+  - Correction en cours de route : leur header ne se cache pas au défilement (`data-sticky-type="always"`), il prend seulement une ombre.
+- **Décision** : les couleurs de Pavane s'appliquent à toute la boutique et remplacent la palette A du 11-11. Sinon, le bouton de la fiche n'irait pas avec ceux du panier.
+- **Construit** (fichiers dans `theme-src/manuel/`) : panier latéral, page panier, et les 11 effets relevés, avec leurs durées et leurs courbes. Les réassurances sont nos promesses, pas les leurs. Pas de date de livraison par article.
+- **Accès API sur le Mac** : Raji a donné l'ID client et le secret de l'app. Ils sont rangés dans `~/.shopify-tabouret.env`.
+- **Testé** sur la copie non publiée « TEST panier Pavane (2026-11-17) » (211596411205), sur ordinateur et sur mobile, sans erreur JavaScript ni Liquid. Deux bugs trouvés et corrigés pendant les tests :
+  - le méga-menu débordait à droite (1553 px de large au lieu de 1440) ;
+  - la flèche du panier vide disparaissait au survol.
+- Piège des tests : la barre d'aperçu Shopify (`#PBarNextFrameWrapper`, en couche du dessus) capte les clics en bas de l'écran. Il faut la retirer avant de cliquer.
+- **Constat hors périmètre** : la vitrine `le-tabouret-de-bar.com` répond sans mot de passe, avec 131 produits actifs. Le `_index` de la niche dit encore « sous mot de passe ».
+- **Prochaine étape** : accord de Raji pour la mise en ligne. Pousser seulement les 11 fichiers sur le thème principal 211229081925, pas un `--push` complet. Détail : `Niches/tabouret-de-bar/Panier et effets (d'après Maison Pavane).md`.
 
 ## [2026-11-16] — Tabouret de bar : le vrai carrousel, gabarit de 12 images, crème puis vert (soir, Mac)
 

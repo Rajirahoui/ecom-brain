@@ -1,38 +1,45 @@
 {
  "https://mondedutabouret.fr/cdn/shop/files/banner-1-hamilton-grey.jpg?width=1600": {
-  "nom": "provisoire-01-banner-1-hamilton-grey.jpg",
-  "id": "gid://shopify/MediaImage/76169763488069",
-  "pret": true
+  "nom": "accueil-01-heros-gauche.jpg",
+  "id": "gid://shopify/MediaImage/76249340805445",
+  "pret": true,
+  "remplace": "photo concurrente refaite avec notre tabouret, 2026-11-17"
  },
  "https://mondedutabouret.fr/cdn/shop/files/diablo-oak-bar-stool-tan-our-story.jpg?width=1400": {
-  "nom": "provisoire-02-diablo-oak-bar-stool-tan-our-story.jpg",
-  "id": "gid://shopify/MediaImage/76169763520837",
-  "pret": true
+  "nom": "accueil-02-heros-droite.jpg",
+  "id": "gid://shopify/MediaImage/76249340838213",
+  "pret": true,
+  "remplace": "photo concurrente refaite avec notre tabouret, 2026-11-17"
  },
  "https://www.maisonpavane.com/cdn/shop/files/2-chaises-de-bar-bar-en-marbre-et-bois-yuna.jpg?width=1500": {
-  "nom": "provisoire-03-2-chaises-de-bar-bar-en-marbre-et-bois-yuna.jpg",
-  "id": "gid://shopify/MediaImage/76169763553605",
-  "pret": true
+  "nom": "accueil-03-mosaique-grand.jpg",
+  "id": "gid://shopify/MediaImage/76249340870981",
+  "pret": true,
+  "remplace": "photo concurrente refaite avec notre tabouret, 2026-11-17"
  },
  "https://mondedutabouret.fr/cdn/shop/files/knightsbridge-oak-stool-tweed-fabric-get-inspired.jpg?width=800": {
-  "nom": "provisoire-04-knightsbridge-oak-stool-tweed-fabric-get-inspired.jpg",
-  "id": "gid://shopify/MediaImage/76169763586373",
-  "pret": true
+  "nom": "accueil-04-chaises-de-bar.jpg",
+  "id": "gid://shopify/MediaImage/76249340903749",
+  "pret": true,
+  "remplace": "photo concurrente refaite avec notre tabouret, 2026-11-17"
  },
  "https://mondedutabouret.fr/cdn/shop/files/banner-3-madrid-gaslift-tan.jpg?width=800": {
-  "nom": "provisoire-05-banner-3-madrid-gaslift-tan.jpg",
-  "id": "gid://shopify/MediaImage/76169763651909",
-  "pret": true
+  "nom": "accueil-05-reglables.jpg",
+  "id": "gid://shopify/MediaImage/76249340936517",
+  "pret": true,
+  "remplace": "photo concurrente refaite avec notre tabouret, 2026-11-17"
  },
  "https://mondedutabouret.fr/cdn/shop/files/lusso-bar-stool-cream-velvet-at-kitchen-island.jpg?width=800": {
-  "nom": "provisoire-06-lusso-bar-stool-cream-velvet-at-kitchen-island.jpg",
-  "id": "gid://shopify/MediaImage/76169763684677",
-  "pret": true
+  "nom": "accueil-06-pivotants.jpg",
+  "id": "gid://shopify/MediaImage/76249341002053",
+  "pret": true,
+  "remplace": "photo concurrente refaite avec notre tabouret, 2026-11-17"
  },
  "https://mondedutabouret.fr/cdn/shop/files/tetbury-cream-get-inspired.jpg?width=800": {
-  "nom": "provisoire-07-tetbury-cream-get-inspired.jpg",
-  "id": "gid://shopify/MediaImage/76169763717445",
-  "pret": true
+  "nom": "accueil-07-avec-dossier.jpg",
+  "id": "gid://shopify/MediaImage/76249341034821",
+  "pret": true,
+  "remplace": "photo concurrente refaite avec notre tabouret, 2026-11-17"
  },
  "https://mondedutabouret.fr/cdn/shop/files/lusso-bar-stool-cream-velvet-focal.jpg?width=700": {
   "nom": "provisoire-08-lusso-bar-stool-cream-velvet-focal.jpg",
@@ -40,9 +47,10 @@
   "pret": true
  },
  "https://mondedutabouret.fr/cdn/shop/files/lusso-bar-stool-cream-velvet-at-kitchen-island.jpg?width=1500": {
-  "nom": "provisoire-09-lusso-bar-stool-cream-velvet-at-kitchen-island.jpg",
-  "id": "gid://shopify/MediaImage/76169764077893",
-  "pret": true
+  "nom": "accueil-06-pivotants.jpg",
+  "id": "gid://shopify/MediaImage/76249341002053",
+  "pret": true,
+  "remplace": "photo concurrente refaite avec notre tabouret, 2026-11-17"
  },
  "https://www.maisonpavane.com/cdn/shop/files/2-tabourets-de-bar-cuir-synthetique-marron-fonce-pieds-noirs.jpg?width=700": {
   "nom": "provisoire-10-2-tabourets-de-bar-cuir-synthetique-marron-fonce-p.jpg",
@@ -170,24 +178,28 @@
   "pret": true
  },
  "https://www.maisonpavane.com/cdn/shop/files/tabouret-bar-cuir-industriel-marron-maison-pavane.jpg?width=1500": {
-  "nom": "provisoire-35-tabouret-bar-cuir-industriel-marron-maison-pavane.jpg",
-  "id": "gid://shopify/MediaImage/76169765028165",
-  "pret": true
+  "nom": "accueil-35-style-industriel.jpg",
+  "id": "gid://shopify/MediaImage/76249341100357",
+  "pret": true,
+  "remplace": "photo concurrente refaite avec notre tabouret, 2026-11-17"
  },
  "https://mondedutabouret.fr/cdn/shop/files/jive-wooden-stool-black-get-inspired.jpg?width=1500": {
-  "nom": "provisoire-36-jive-wooden-stool-black-get-inspired.jpg",
-  "id": "gid://shopify/MediaImage/76169765093701",
-  "pret": true
+  "nom": "accueil-36-style-scandinave.jpg",
+  "id": "gid://shopify/MediaImage/76249341133125",
+  "pret": true,
+  "remplace": "photo concurrente refaite avec notre tabouret, 2026-11-17"
  },
  "https://mondedutabouret.fr/cdn/shop/files/bravo-bar-table-antique-oak-get-inspired-2.jpg?width=1500": {
-  "nom": "provisoire-37-bravo-bar-table-antique-oak-get-inspired-2.jpg",
-  "id": "gid://shopify/MediaImage/76169765126469",
-  "pret": true
+  "nom": "accueil-37-style-bois.jpg",
+  "id": "gid://shopify/MediaImage/76249341165893",
+  "pret": true,
+  "remplace": "photo concurrente refaite avec notre tabouret, 2026-11-17"
  },
  "https://mondedutabouret.fr/cdn/shop/files/lusso-bar-stool-black-velvet-card.jpg?width=1500": {
-  "nom": "provisoire-38-lusso-bar-stool-black-velvet-card.jpg",
-  "id": "gid://shopify/MediaImage/76169765159237",
-  "pret": true
+  "nom": "accueil-38-style-velours.jpg",
+  "id": "gid://shopify/MediaImage/76249341198661",
+  "pret": true,
+  "remplace": "photo concurrente refaite avec notre tabouret, 2026-11-17"
  },
  "https://www.maisonpavane.com/cdn/shop/files/rencontre-pierre-leblond-artisan-usine-maison-pavane.jpg?width=1000": {
   "nom": "provisoire-39-rencontre-pierre-leblond-artisan-usine-maison-pava.jpg",
@@ -230,9 +242,10 @@
   "pret": true
  },
  "https://mondedutabouret.fr/cdn/shop/files/drift-oak-and-white-bar-stool-card-2.jpg?width=900": {
-  "nom": "provisoire-47-drift-oak-and-white-bar-stool-card-2.jpg",
-  "id": "gid://shopify/MediaImage/76169766043973",
-  "pret": true
+  "nom": "accueil-47-lettre.jpg",
+  "id": "gid://shopify/MediaImage/76249341231429",
+  "pret": true,
+  "remplace": "photo concurrente refaite avec notre tabouret, 2026-11-17"
  },
  "https://www.maisonpavane.com/cdn/shop/files/2-tabourets-de-bar-cuir-synthetique-marron-fonce-pieds-noirs.jpg?width=1200": {
   "nom": "provisoire-48-2-tabourets-de-bar-cuir-synthetique-marron-fonce-p.jpg",

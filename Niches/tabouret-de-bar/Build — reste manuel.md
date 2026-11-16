@@ -14,9 +14,10 @@ updated: 2026-11-13
 
 ## 🔴 Bloquant avant le retrait du mot de passe
 
-1. **Photos provisoires de l'accueil (40 photos).** Elles viennent de Maison Pavane et de Monde du Tabouret, et ne nous appartiennent pas.
-   - Elles sont dans Contenu › Fichiers, nommées `provisoire-NN-….jpg` ; la carte URL → fichier est dans `maquette-src/photos-provisoires.json`.
-   - Pour les remplacer : Personnaliser le thème › chaque section › « Photo N ».
+1. **Photos provisoires de l'accueil.** Elles viennent de Maison Pavane et de Monde du Tabouret, et ne nous appartiennent pas.
+   - **Fait le 2026-11-17 :** les 12 scènes de tabourets (héros, mosaïque, îlot, styles, lettre) sont refaites avec nos tabourets, même cadrage et même décor que la photo concurrente, et posées en ligne. Fichiers `accueil-NN-….jpg`, sources et briefs dans `assets/accueil/`.
+   - **Reste provisoire :** les 26 photos des cartes « Nos coups de cœur » (à remplacer en même temps que les cartes inventées, point 2) et les 4 photos de personnes de « Notre promesse » et des trois engagements (artisan, préparation de colis, service client, fondateurs). On ne génère pas de fausses personnes : il faut de vraies photos de Raji ou d'autres visuels.
+   - Ils sont dans Contenu › Fichiers, nommés `provisoire-NN-….jpg` ; la carte URL → fichier est dans `maquette-src/photos-provisoires.json`.
 2. **Cartes produits inventées sur l'accueil** : sections « Composez votre îlot » et « Nos coups de cœur » (Henrik, Baudoin, Sierra…). Ce sont les noms et prix fictifs de la maquette.
    - Il faut soit les remplacer par nos vrais produits, soit cacher ces sections.
    - Ne jamais les laisser en ligne : ce serait afficher des produits et des prix qui n'existent pas.

@@ -10,7 +10,7 @@ aov: ""
 dernier_feedback: ""
 raison_abandon: ""
 created: 2026-11-11
-updated: 2026-11-13
+updated: 2026-11-17
 tags: [ecom, niche]
 ---
 
@@ -23,7 +23,7 @@ tags: [ecom, niche]
 
 - Shopify : `nkzpcw-1y.myshopify.com`, nom « Le Tabouret de Bar », domaine principal `le-tabouret-de-bar.com` (OVH). Le `www` redirige en 301 vers le domaine principal. Vitrine sous mot de passe.
 - E-mail : `contact@le-tabouret-de-bar.com`, redirection OVH gratuite vers `tabouretofficial@gmail.com`, sans copie conservée.
-- Accès API : app Dev Dashboard « Claude API Tabouret de Bar », toutes les portées, jeton `client_credentials` (24 h). Les identifiants sont dans `~/.shopify-tabouret.env` sur le PC Windows, jamais dans le vault. Renouvellement : `SHOPIFY_ENV_FILE=~/.shopify-tabouret.env _Scripts/shopify_token.sh`.
+- Accès API : app Dev Dashboard « Claude API Tabouret de Bar », toutes les portées, jeton `client_credentials` (24 h). Les identifiants sont dans `~/.shopify-tabouret.env` sur le PC Windows, et sur le Mac depuis le 2026-11-17 (donnés par Raji), jamais dans le vault. Renouvellement : `SHOPIFY_ENV_FILE=~/.shopify-tabouret.env _Scripts/shopify_token.sh`.
 
 ## Notes de session
 
@@ -70,3 +70,4 @@ tags: [ecom, niche]
   - 2026-11-13 fin d'après-midi — **19 produits DRAFT** : + industriel noir et bois 71 cm, industriel carré lot de 4, selle bois à l'unité, rotin naturel 66 cm, pliant noir 80 cm, scandinave bois et simili blanc 65 cm (Temu 601099677866368). Sourcing repris sur un nouveau Chrome debug.
   - 2026-11-14 nuit — **36 produits DRAFT** : + 17 (velours noir accoudoirs, 2 transparents, scandinave coque blanche, chenille terracotta par 4, bleu canard, cannage, osier tressé lin, acacia, plastique ajouré, empilable par 4, simili rouge, velours bordeaux, 3 pliants, extérieur résine tressée à l'unité). 11 fiches écrites en attente de carrousel. Détail et points à vérifier : `📜 Journal sessions.md`, entrée du 14/11.
   - **Ce qui bloque le retrait du mot de passe** : `Build — reste manuel.md`. **Temu en captcha** depuis 04h30 environ : à résoudre à la main dans le Chrome du port 9251.
+- 2026-11-17, nuit — **Couleurs, panier latéral et effets de Maison Pavane**, sur demande de Raji. Toute la boutique passe à leurs couleurs (`#281C12`, `#F3EFEB`, `#202020`) à la place de la palette A. Le panier s'ouvre maintenant sur le côté, et la page `/cart` reprend leur dessin. Les boutons, le header, le méga-menu, les apparitions au défilement et les accordéons ont les mêmes durées et les mêmes courbes que chez eux. Testé sur la copie de thème « TEST panier Pavane » (211596411205). **Mise en ligne en attente de l'accord de Raji.** Détail, valeurs et tests : `Panier et effets (d'après Maison Pavane).md`.

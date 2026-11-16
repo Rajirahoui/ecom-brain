@@ -207,11 +207,11 @@
 .tb .tb-tp-colls .tb-tp-ct{flex:1;font-size:18px;font-weight:700;line-height:1.3}
 .tb .tb-rond{flex:none;width:43px;height:43px;padding:0;border-radius:50%;background:var(--blanc);color:var(--noir);border-color:var(--noir)}
 .tb .tb-rond svg{width:20px;height:20px}
-.tb a:hover .tb-rond{background-color:var(--noir);color:var(--blanc)}
-.tb a:hover .tb-rond::before,.tb a:hover .tb-rond::after{transform:translate(0)}
-.tb .tb-rond::before{background-color:var(--tb-balayage)}
-.tb .tb-rond::after{background-color:var(--noir)}
-.tb a:hover .tb-rond::after{transition-delay:.175s}
+.tb a:hover .tb-rond.btn,.tb .tb-rond.btn:not([disabled]):hover{background-color:var(--noir);color:var(--blanc);border-color:var(--noir)}
+.tb a:hover .tb-rond.btn::before,.tb a:hover .tb-rond.btn::after{transform:translate(0)}
+.tb .tb-rond.btn::before{background-color:var(--tb-balayage)}
+.tb .tb-rond.btn::after{background-color:var(--noir)}
+.tb a:hover .tb-rond.btn::after{transition-delay:.175s}
 /* Fenêtre « code de réduction » : monte du bas, à l'intérieur du tiroir (leur cart-addon-modal) */
 .tb .tb-tp-code{position:absolute;inset:0;z-index:4;pointer-events:none}
 .tb .tb-tp-code[hidden]{display:none}
