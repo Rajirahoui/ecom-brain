@@ -4,7 +4,7 @@ niche: "Tabouret de bar"
 produit: "Tabouret de bar velours crème, dossier tressé, pied doré, réglable — lot de 2"
 fournisseur: "Temu 601103039285958"
 created: 2026-11-16
-statut: en cours
+statut: en ligne
 ---
 
 # Carrousel v2 — Tabouret velours crème, dossier tressé, pied doré
@@ -31,3 +31,14 @@ Ce carrousel remplace le v1, qui a 9 images toutes dans la même cuisine. Il est
 | 9 | `09-dos.png` | `prompts/09-dos.txt` (+ `refs/6-client-dos-structure.jpeg`) | 16/11 : dos strict ; tige centrale et montants à boule conformes à la photo du client. Boules proches du bord haut. |
 | 11 | `11-trois-quarts-avant.png` | `prompts/11-trois-quarts-avant.txt` | 16/11 : trois-quarts avant, fidèle. |
 | 12 | `12-avis-client.png` | fond `prompts/12-fond-avis.txt`, carte `_travail/carte_avis.py` | 16/11 : demande de Raji, la 12 porte l'avis client, comme dans les autres carrousels. C'est un vrai avis de ce modèle (Temu 601103039285958, avis n° 2, `ja***ed`, 25 janv. 2026, coloris Beige, 5 étoiles), recopié mot pour mot et coupé avec […], nom masqué d'origine, sans photo de profil. Nom, date et ligne de modèle retirés à la demande de Raji : la carte porte seulement les étoiles et la citation. La cuisine est le décor D2 de l'image 1. L'ancien trois-quarts arrière est dans `archive/`. **Bloquant de lancement :** écrire la provenance des avis sur la fiche (voir `Build — reste manuel.md`, point 6). |
+
+## En ligne sur Shopify (2026-11-17)
+
+Sur demande de Raji (« fais-en un dans Shopify pour voir »), ces 12 images remplacent les 9 du v1 sur le produit `tabouret-de-bar-velours-creme-tresse-dore-lot-de-2` (`gid://shopify/Product/16369041375557`, ACTIVE). Elles ont été envoyées en JPEG qualité 86, sous le nom `<handle>-NN-<rôle>.jpg`. Les textes alternatifs sont dans la clé `alts` de `fiches-produits/tabouret-velours-tresse-creme-dore.json`, qui pointe désormais vers ce dossier.
+
+L'ancienne image 9 du v1 portait l'avis d'un tabouret en velours marron : elle n'est plus en ligne sur cette fiche. Elle reste sur les 3 copies de ce produit, qui ont encore le carrousel v1 :
+- `chaise-de-bar-velours-creme-dossier-tresse-dore`
+- `tabouret-de-bar-blanc-casse-en-velours-tresse`
+- `tabouret-de-bar-esprit-design-italien-velours-creme`
+
+Sur ordinateur, la galerie en mosaïque montre une grande photo puis des paires. Avec 12 images, la carte d'avis se retrouve seule sur sa dernière ligne.

@@ -34,7 +34,16 @@ updated: 2026-11-16
   - la flèche du panier vide disparaissait au survol.
 - Piège des tests : la barre d'aperçu Shopify (`#PBarNextFrameWrapper`, en couche du dessus) capte les clics en bas de l'écran. Il faut la retirer avant de cliquer.
 - **Constat hors périmètre** : la vitrine `le-tabouret-de-bar.com` répond sans mot de passe, avec 131 produits actifs. Le `_index` de la niche dit encore « sous mot de passe ».
-- **Prochaine étape** : accord de Raji pour la mise en ligne. Pousser seulement les 11 fichiers sur le thème principal 211229081925, pas un `--push` complet. Détail : `Niches/tabouret-de-bar/Panier et effets (d'après Maison Pavane).md`.
+- **Mis en ligne** sur ordre de Raji (« met le nouveau site en ligne ») :
+  - avant l'envoi, vérifié que le thème principal 211229081925 n'avait pas changé depuis le relevé, et sauvegardé ses fichiers ;
+  - poussé seulement les 11 fichiers ;
+  - contrôlé en ligne : 4 pages sans erreur Liquid ; sur ordinateur et sur mobile, l'ajout ouvre le panier, le total est juste et la page ne déborde pas.
+- **Premier carrousel v2 sur Shopify** (« fais-en un dans Shopify pour voir ») : les 12 images du velours crème tressé remplacent les 9 du v1 sur `tabouret-de-bar-velours-creme-tresse-dore-lot-de-2`.
+  - Ordre de l'opération : nouvelles images ajoutées, attente qu'elles soient toutes prêtes, puis retrait des anciennes.
+  - Contrôle en ligne : 12 images et 12 vignettes.
+  - La fiche `.json` pointe désormais vers le v2, avec 12 textes alternatifs.
+  - Les 3 copies de ce produit gardent le v1, dont l'avis du velours marron.
+- **Prochaine étape** : avis de Raji sur la fiche, puis carrousels v2 pour les autres produits. Il reste à faire : la carte d'avis 12 du vert et du noir, les décors suivants de la bibliothèque, et l'image 1 propre à chaque copie.
 
 ## [2026-11-16] — Tabouret de bar : le vrai carrousel, gabarit de 12 images, crème puis vert (soir, Mac)
 
