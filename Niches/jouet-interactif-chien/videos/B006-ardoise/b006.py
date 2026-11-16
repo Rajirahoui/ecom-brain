@@ -581,6 +581,16 @@ CONSIGNES_GROK_B005 = {
 }
 
 
+# 16/11 : P21 et P22 (gros plans sur Bob l'éponge), Codex est bloqué par la modération puis dessine un AUTRE personnage
+# (grenouille sur la clé 974, monstres sur 996 et 1017 ; cadrage décalé de 4 à 14 %). Ces deux plans finissent sur une vraie coupe
+# (sauts 975 et 1018) : on donne à Grok seulement les clés bonnes (indices t en secondes), sans image de fin.
+CLES_GARDEES = {'P21': [0, 1], 'P22': [0]}
+LIBRE_TXT = (" After the last reference frame, the man's hand keeps tracing the printed black outline of the same cartoon character "
+             "in glowing yellow, at the same slow pace: the glowing line appears only where the marker tip touches the board and grows "
+             "along the printed black outline behind it, like real ink. The printed drawing never changes; no new character appears.")
+for _p in CLES_GARDEES: CONSIGNES_B006[_p] = CONSIGNES_B006.get(_p, '') + LIBRE_TXT
+
+
 def requete(pid):
     _, a, b, qui, genre, desc = plan(pid)
     prompt = (desc + INTRO + GENRE[genre] + ''.join(PERSONNES[q] for q in ('homme', 'ado', 'enfant') if q in qui)
@@ -603,10 +613,16 @@ def tirer(pid, dry=False):
     if absentes: return f'{pid} : clés absentes {absentes}, rien envoyé'
     sortie = CLIPS / f'{pid}-plan.mp4'
     codex_cles.archiver(sortie)
-    u = [b002.televerser(CLES / f'cle-{k:04d}.png') for k in ks]
-    entree = {'prompt': prompt[:4096], 'image_urls': [u[0]], 'first_frame_url': u[0], 'last_frame_url': u[-1],
-              'aspect_ratio': '9:16', 'resolution': '720p', 'duration': D, 'enable_audio': pid in REPLIQUES}
-    if D > 1: entree['keyframes'] = [{'url': u[t], 'timestamp_s': t} for t in reperes(pid)]
+    if pid in CLES_GARDEES:   # sans image de fin (voir CLES_GARDEES)
+        ts = CLES_GARDEES[pid]; u = {t: b002.televerser(CLES / f'cle-{ks[t]:04d}.png') for t in ts}
+        entree = {'prompt': prompt[:4096], 'image_urls': [u[0]], 'first_frame_url': u[0], 'aspect_ratio': '9:16',
+                  'resolution': '720p', 'duration': D, 'enable_audio': pid in REPLIQUES}
+        if len(ts) > 1: entree['keyframes'] = [{'url': u[t], 'timestamp_s': t} for t in ts[1:]]
+    else:
+        u = [b002.televerser(CLES / f'cle-{k:04d}.png') for k in ks]
+        entree = {'prompt': prompt[:4096], 'image_urls': [u[0]], 'first_frame_url': u[0], 'last_frame_url': u[-1],
+                  'aspect_ratio': '9:16', 'resolution': '720p', 'duration': D, 'enable_audio': pid in REPLIQUES}
+        if D > 1: entree['keyframes'] = [{'url': u[t], 'timestamp_s': t} for t in reperes(pid)]
     t, err = lancer('grok-imagine-video-1-5-preview', entree, cout, f'{pid}-plan')
     if err: return f'{pid} : {err}'
     return f'{pid} : ' + attendre(t, sortie)
@@ -650,7 +666,7 @@ def images_plan(pid):
         im = imgs[j] if f == 0 or j + 1 >= len(imgs) else interp.intermediaire(imgs[j], imgs[j + 1], f)
         out.append(Image.fromarray(np.clip(im, 0, 255).astype(np.uint8)))
     out[0] = Image.open(CLES / f'cle-{ks[0]:04d}.png').convert('RGB')
-    out[-1] = Image.open(CLES / f'cle-{ks[-1]:04d}.png').convert('RGB')
+    if pid not in CLES_GARDEES: out[-1] = Image.open(CLES / f'cle-{ks[-1]:04d}.png').convert('RGB')   # P21, P22 : clé de fin ratée
     for i, j in REMPLACER.get(pid, {}).items(): out[i - a] = out[j - a].copy()
     if pid in ETIRER:   # 16/11 : on jette la fin du rendu (cheveux qui changent) et on étire le reste sur tout le plan
         bon = out[:ETIRER[pid] - a + 1]
