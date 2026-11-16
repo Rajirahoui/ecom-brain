@@ -10,6 +10,7 @@ source. Les sous-titres de la source sont rebouchés avec la clé Codex la plus 
 Gratuit (aucun crédit).
 """
 import sys
+from pathlib import Path
 
 import av
 import cv2
@@ -20,6 +21,8 @@ import b005
 from soustitres import masque_texte
 
 SIFT = cv2.SIFT_create(nfeatures=4000)
+# images de travail sur disque (hors vault) : mémoire du PC trop juste pour 129 images en RAM
+TMP = Path(r'C:/Users/redle/AppData/Local/Temp/claude/0b7b92acb4967c66/ce84658e-d764-4a58-a84c-5fc880a1b7e0/scratchpad/coller')
 
 
 def lire_source(a, b):
@@ -84,7 +87,11 @@ def reboucher_st(ims, ks, cle, a, Hb, quads):
     net et plus sombre que la vidéo) ; SIFT ne trouvait pas assez de points sur ce bois flou."""
     n = len(ims); Hh, Wd = ims[0].shape[:2]
     # 16/11 : +5 px autour du masque, sinon le contour noir des lettres laissait un pointillé sombre au bord
-    masques = [cv2.dilate(masque_texte(f).astype(np.uint8), np.ones((11, 11), np.uint8)) > 0 for f in ims]
+    # 16/11 : masques compactés (1 bit par pixel), images sur disque (mémoire du PC ≈ 250 Mo libres)
+    masques = [np.packbits(cv2.dilate(masque_texte(f).astype(np.uint8), np.ones((11, 11), np.uint8)) > 0) for f in ims]
+
+    def M(i):
+        return np.unpackbits(masques[i], count=Hh * Wd).reshape(Hh, Wd).astype(bool)
     # 16/11 : mémoire du PC très limitée (≈ 250 Mo libres) -> petites images en uint8, tables calculées à la demande
     petits = [cv2.GaussianBlur(cv2.resize(gris(f), (Wd // 2, Hh // 2)), (0, 0), 1) for f in ims]
     ys_, xs_ = np.mgrid[0:Hh, 0:Wd].astype(np.float32)
@@ -92,7 +99,7 @@ def reboucher_st(ims, ks, cle, a, Hb, quads):
     def table(i):
         bl, br = quads[i][3], quads[i][2]
         r = ys_ >= bl[1] + (br[1] - bl[1]) / max(1e-6, br[0] - bl[0]) * (xs_ - bl[0]) + 20
-        return r & ~(cv2.dilate(masques[i].astype(np.uint8), np.ones((21, 21), np.uint8)) > 0)
+        return r & ~(cv2.dilate(M(i).astype(np.uint8), np.ones((21, 21), np.uint8)) > 0)
     tables_petites = [cv2.resize(table(i).astype(np.uint8) * 255, (Wd // 2, Hh // 2), interpolation=cv2.INTER_NEAREST)
                       for i in range(n)]
     S2, S2i = np.diag([2., 2., 1.]), np.diag([.5, .5, 1.])
@@ -114,10 +121,10 @@ def reboucher_st(ims, ks, cle, a, Hb, quads):
     def tirer(im, W, interp=cv2.INTER_LINEAR, bord=cv2.BORDER_REPLICATE, val=0):
         return cv2.warpPerspective(im, W, (Wd, Hh), flags=interp | cv2.WARP_INVERSE_MAP, borderMode=bord, borderValue=val)
 
-    out, trous_tot = [], 0
+    trous_tot = 0
     for t in range(n):
-        m = masques[t]
-        if not m.any(): out.append(ims[t]); continue
+        m = M(t)
+        if not m.any(): continue
         ys = np.where(m.any(axis=1))[0]; y0, y1 = max(0, ys.min() - 8), min(Hh, ys.max() + 9)
         anneau = cv2.dilate(m.astype(np.uint8), np.ones((31, 31), np.uint8)).astype(bool) & ~m & table(t)
         pile = []
@@ -128,7 +135,7 @@ def reboucher_st(ims, ks, cle, a, Hb, quads):
             g = tirer(ims[u], W)
             if anneau.any() and np.abs(g[anneau].astype(np.float32) - ims[t][anneau]).mean() > 14:   # recalage raté : on n'utilise pas
                 stats['rejet'] += 1; continue
-            mm = tirer(masques[u].astype(np.uint8) * 255, W, cv2.INTER_NEAREST) > 0
+            mm = tirer(M(u).astype(np.uint8) * 255, W, cv2.INTER_NEAREST) > 0
             ok = tirer(np.full((Hh, Wd), 255, np.uint8), W, cv2.INTER_NEAREST, cv2.BORDER_CONSTANT, 0) > 250
             g = g[y0:y1].astype(np.float32); g[~ok[y0:y1] | mm[y0:y1]] = np.nan
             pile.append(g)
@@ -150,9 +157,9 @@ def reboucher_st(ims, ks, cle, a, Hb, quads):
             fond = np.where(np.isnan(fond), pk, fond)
         h = doux(m, 2)[y0:y1]
         im[y0:y1] = im[y0:y1] * (1 - h) + np.nan_to_num(fond) * h
-        out.append(np.clip(im, 0, 255).astype(np.uint8))
+        ims[t] = np.clip(im, 0, 255).astype(np.uint8)   # sur place : les masques des voisines sont déjà calculés
     print(f'sous-titres : recalages {stats}, pixels rebouchés par la clé (repli) = {trous_tot}', flush=True)
-    return out
+    return ims
 
 
 def coller(pid, ref):
@@ -169,7 +176,9 @@ def coller(pid, ref):
     zone = cv2.dilate(cv2.morphologyEx(diff, cv2.MORPH_CLOSE, np.ones((25, 25), np.uint8)), np.ones((21, 21), np.uint8)) > 0
     # points de suivi : les tracés lumineux d'origine de la référence (sur le plan de l'ardoise)
     suivi = cv2.dilate(diff, np.ones((9, 9), np.uint8)) > 0
-    out, journal, quads, Hb = [], [], [], []
+    journal, quads, Hb = [], [], []
+    TMP.mkdir(parents=True, exist_ok=True)
+    out = np.lib.format.open_memmap(TMP / f'colle-{pid}.npy', mode='w+', dtype=np.uint8, shape=(len(src),) + S.shape)
     for i, f in enumerate(src):
         t = a + i
         Hm, n, err = (np.eye(3), 999, 0.0) if t == ref else homographie(S, suivi, f)
@@ -184,7 +193,7 @@ def coller(pid, ref):
             q_t = cv2.perspectiveTransform(np.float32([q]), Hm)[0]; quads.append(q_t)
             mr = masque_reflets(im, q_t)
             if mr.any(): im = cv2.inpaint(im, mr.astype(np.uint8) * 255, 6, cv2.INPAINT_TELEA)
-        out.append(im)
+        out[i] = im
         src[i] = None   # mémoire du PC limitée
     print(pid, 'suivi (image, points, écart px) :', journal[::8], flush=True)
     pires = sorted(journal, key=lambda x: x[1])[:5]
@@ -196,7 +205,7 @@ if __name__ == '__main__':
     pid, ref = sys.argv[1], int(sys.argv[2])
     a0, out = coller(pid, ref)
     cible = b005.T / 'edit' / f'colle-{pid}.npz'
-    np.savez_compressed(cible, a0=a0, images=np.stack(out))
+    np.savez_compressed(cible, a0=a0, images=out)
     idx = np.linspace(0, len(out) - 1, 8).astype(int)
     pl = Image.new('RGB', (240 * len(idx), 427))
     for j, k in enumerate(idx):
