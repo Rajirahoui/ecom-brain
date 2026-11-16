@@ -7,7 +7,7 @@ import sys, time
 from pathlib import Path
 from PIL import Image
 ICI = Path(__file__).resolve().parent
-sys.path.insert(0, str(ICI)); sys.path.insert(0, str(ICI.parent))
+sys.path.insert(0, str(ICI.parent)); sys.path.insert(0, str(ICI))  # ICI d'abord : ../creer_produit.py (site chien) crée un produit à l'import
 from gql import gql
 from creer_produit import televerser
 import theme_io
