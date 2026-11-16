@@ -567,7 +567,7 @@ def tirer(pid, dry=False):
 # images refaites par flux optique entre les clés 539 et 563 (gratuit, comme B001 v3 P2).
 CLES_SEULES = {'P07': [(469, 512)], 'P08': [(513, 541)]}   # 16/11 : P09 retiré (caméra qui zoome fort : le fondu doublait les images 590-640) -> Grok
 # 16/11 : P02, Grok a fondu la main aux images 76-77 (double image) -> on les remplace par les voisines nettes (gratuit, 2 images).
-REMPLACER = {'P02': {76: 75, 77: 78}}   # B005 : tableaux sans personne, fondu de mouvement entre nos clés (gratuit)
+REMPLACER = {'P02': {76: 75, 77: 78}, 'P09': {670: 669}}   # P09 : la dernière image sautait vers la clé 670 (écart 13)   # B005 : tableaux sans personne, fondu de mouvement entre nos clés (gratuit)
 # 16/11, Raji : « à 25 s le mannequin change de cheveux un très court instant ». En P17, la clé de fin (751) a des cheveux plus
 # foncés que la clé 725 : Grok bascule vers elle à l'image 746. On garde le rendu jusqu'à 745 et on l'étire sur les 27 images
 # du plan (ralenti de 0,78 fois, invisible sur un plan de dos où il fait défiler son téléphone). Gratuit.
