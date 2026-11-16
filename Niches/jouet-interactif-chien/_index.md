@@ -10,7 +10,7 @@ aov: ""
 dernier_feedback: ""
 raison_abandon: ""
 created: 2026-11-10
-updated: 2026-11-14
+updated: 2026-11-16
 tags: [ecom, niche]
 ---
 
@@ -57,4 +57,11 @@ tags: [ecom, niche]
   - Le produit est passé ACTIF le 13/11 à 22h13, par Raji depuis l'admin. Il n'est publié que sur la boutique en ligne, pas sur le canal Facebook.
 - 2026-11-14 — **Créa B001 de l'ardoise** (copie de la pub Lekverk 1092338343698191, n°1 des impressions) refaite avec Grok Imagine 1.5 (Kie) : `videos/B001-ardoise/tdn-B001-ardoise.mp4`, 25,8 s, 720×1280, sans son, mêmes 7 plans et mêmes coupes que l'original. Changé : enfant (peau, cheveux bouclés foncés, pyjama bleu clair au lieu de jaune), tout le texte norvégien retiré ; ardoise, dessins, décor et mains d'adulte gardés. Méthode : 33 clés retouchées par Nano Banana Edit puis 26 tirages Grok d'1 s (`b001.py`). Coût ≈ 330 crédits Kie (398 → 70), reprises comprises. Voix off française calée plan par plan, à générer avec ElevenLabs : `videos/B001-ardoise/voix-off-FR.md`.
 - 2026-11-15 — Revérification de la page Meta de Benny & Bailey (703242512866176) : **17 pubs actives**, toutes neuves, lancées du 13 au 15-11 (16 en diffusion aux États-Unis, 0 en France, au Royaume-Uni et en Allemagne). Les 142 pubs du 09-11 sont coupées et remplacées : 11 envoient vers le pack « Interactive Stimulation Bundle », 6 vers la fiche « Interactive Stimulation Toy », dont 3 images « Black Friday sale ». Mêmes accroches par race (Poodle, Golden, Cavoodle, Corgi, Dachshund). Détail dans la note de sélection du cerveau 05.
+- 2026-11-16 — **Fiche de l'ardoise alignée sur l'offre de lekverk**, demande de Raji.
+  - Prix barré 53,20 € (7 feutres) et 57,20 € (14 feutres). Paliers 1x 39,90 € (−25 %), 2x 70,90 € (−33 %), 3x 97,90 € (−39 %).
+  - Les pastilles sont calculées par la page. Les prix des lots sont vrais au paiement : 2 réductions automatiques à montant fixe, « Offre Black Friday · 2 ardoises » (−8,90 €) et « · 3 ardoises » (−21,80 €). Le calcul de commande Shopify donne bien 70,90 € et 97,90 €. Un pourcentage donnait 70,92 €, car Shopify arrondit par article. Script : `lekverk/remise_lots.py`.
+  - « BLACK FRIDAY » apparaît à deux endroits, comme « Black Month » chez lekverk : le bandeau du haut et l'en-tête de l'offre.
+  - « Dimensions : 30 × 20 cm » est indiqué dans l'onglet « Informations produit » et dans la description.
+  - **Galerie v2** (`lekverk/images_v2.py`, Codex compte 2) : plus aucune femme ni fille. Les filles des slides 2 et 3 et le garçon de la slide 5 deviennent notre petit garçon blond ; la femme de la slide 4 devient l'homme B ; sur la slide 6, la mère et la fille deviennent l'homme B et le petit garçon. Slide 7 : canapé vert sauge. Slide 8 : mains claires. Slide 9 : « Foot » devient « Piscine » et « Soirée cocooning » devient « Soirée pyjama ». Les images sont remplacées à la même place (`pousser_galerie_v2.py`) et l'accueil reprend la nouvelle slide 3. La v1 reste dans `lekverk/images/produit/`.
+  - ⚠️ Le prix barré de 53,20 € n'a jamais été pratiqué. La directive Omnibus impose d'afficher le prix le plus bas des 30 derniers jours : le risque est à trancher par Raji.
 - Pas de BRIEF NICHE ni d'anti-doublon formel : c'est une base de travail demandée telle quelle, pas une passe du pipeline.
