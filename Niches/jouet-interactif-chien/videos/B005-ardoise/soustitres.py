@@ -72,6 +72,14 @@ def corriger(nom):
     if trous.any():
         fond = cv2.inpaint(fond, trous.astype(np.uint8) * 255, 9, cv2.INPAINT_TELEA)
     plaque = np.zeros_like(ref); plaque[y0 - 20:y1 + 20] = fond
+    # 16/11 : au centre, les mots couvrent TOUJOURS la même zone (12 757 pixels jamais visibles) -> bande floue. Si Codex a
+    # nettoyé une image du plan (_travail/cles/p05-plaque.png, recalée 1.0/0/0), c'est elle qui sert de fond (tremblé <= 0,3 px).
+    propre = ICI / '_travail' / 'cles' / f'{nom.lower()}-plaque.png'
+    if propre.exists():
+        from PIL import Image
+        plaque = np.asarray(Image.open(propre).convert('RGB').resize((ref.shape[1], ref.shape[0])))
+        dec = [(dx - dec[-1][0], dy - dec[-1][1]) for dx, dy in dec]   # la plaque vient de la dernière image
+        print('fond : plaque nettoyée par Codex', propre.name, flush=True)
     sortie = []
     for f, (dx, dy) in zip(fr, dec):
         m = masque_texte(f)

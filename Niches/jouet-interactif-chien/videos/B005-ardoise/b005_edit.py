@@ -195,3 +195,17 @@ if __name__ == '__main__':
             for l in ex.map(lancer, noms): print(l, flush=True)
         print('dépense cumulée B005 :', b003.depense_cumulee(), '/', b003.PLAFOND)
     else: print(__doc__)
+
+
+# 16/11 nuit : la retouche de P05 (7,7 s d'un seul tenant) a gardé les sous-titres ; ils sont retirés en local par
+# soustitres.py (fond propre nettoyé par Codex). Si la version corrigée existe, c'est elle que l'assembleur reçoit.
+_images_morceau_brut = images_morceau
+
+
+def images_morceau(nom):
+    corrige = E / f'sans-st-{nom}.npz'
+    if corrige.exists():
+        import numpy as np
+        d = np.load(corrige)
+        return int(d['a0']), [Image.fromarray(x) for x in d['images']]
+    return _images_morceau_brut(nom)
