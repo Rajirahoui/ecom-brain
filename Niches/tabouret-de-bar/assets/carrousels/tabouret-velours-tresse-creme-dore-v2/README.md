@@ -29,3 +29,4 @@ Ce carrousel remplace le v1, qui a 9 images toutes dans la même cuisine. Il est
 | 8 | `08-face.png` | `prompts/08-face.txt` | 16/11 : face stricte, centrée, d'après l'exemple de Raji. Fidèle. |
 | 10 | `10-gros-plan-dos.png` | `prompts/10-gros-plan-dos.txt` (+ `refs/6-client-dos-structure.jpeg`) | 16/11 : gros plan de dos en trois-quarts, coupé à gauche. Tiges dorées du dos conformes à la photo du client vue de dos. |
 | 12 | `12-trois-quarts-arriere.png` | `prompts/12-trois-quarts-arriere.txt` (+ `refs/6-client-dos-structure.jpeg`) | 16/11 : trois-quarts arrière. Deux montants à boule et une tige centrale, comme la photo du client. La boule de droite est proche du bord haut. |
+| 9 | `09-dos.png` | `prompts/09-dos.txt` (+ `refs/6-client-dos-structure.jpeg`) | 16/11 : dos strict ; tige centrale et montants à boule conformes à la photo du client. Boules proches du bord haut. |
