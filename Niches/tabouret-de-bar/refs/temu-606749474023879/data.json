@@ -1,0 +1,152 @@
+{
+ "url": "https://www.temu.com/fr/ensemble-de-2-tabourets-de-bar-pivotants-tabourets-de-bar---de-74-cm-avec-si%C3%A8ges-rembourr%C3%A9s-et-pieds-en-bois--chaises-de-bar-d-%C3%AElot-de-cuisine-avec--pieds-pour-salle-%C3%A0-manger-g-606749474023879.html",
+ "goodsId": 606749474023879,
+ "name": "Ensemble de 2 tabourets de bar pivotants, tabourets de bar sans dossier de 74 cm avec sièges rembourrés et pieds en bois massif, chaises de bar d'îlot de cuisine avec repose-pieds pour salle à manger",
+ "price": "101,04€",
+ "sold": "1 vente",
+ "gallery": [
+  "https://img.kwcdn.com/product/open/47affc14fe9f42dc9b01f7510ee74b7d-goods.jpeg",
+  "https://img.kwcdn.com/product/open/941e94ef4d9c4dd59204fdabb53a617b-goods.jpeg",
+  "https://img.kwcdn.com/product/open/8818849f9d7f44c792de532cfbc67e12-goods.jpeg",
+  "https://img.kwcdn.com/product/open/941e94ef4d9c4dd59204fdabb53a617b-goods.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Bois",
+    "Panneau à base de bois"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Moderne"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Espèces d'arbres",
+   "values": [
+    "Bois dur"
+   ],
+   "refPid": 4097,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Type de formation de bois",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 4098,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Marque",
+   "values": [
+    "GOFLAME"
+   ],
+   "refPid": 1960,
+   "referenceId": 792657540
+  },
+  {
+   "key": "Assemblé ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 6495,
+   "referenceId": 0
+  },
+  {
+   "key": "Niveau de ressort à gaz",
+   "values": [
+    "Sans tige de levage de gaz"
+   ],
+   "refPid": 7973,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "3VMX46V396"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "Malaysia"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "img": "https://img.kwcdn.com/product/open/941e94ef4d9c4dd59204fdabb53a617b-goods.jpeg"
+  },
+  {
+   "text": "Améliorez votre intérieur avec nos tabourets de bar sans dossier sophistiqués."
+  },
+  {
+   "text": "Tournez sans effort pour participer à la conversation ou prendre un snack avec un siège pivotant à 360°"
+  },
+  {
+   "text": "Couleur : Marron et Crème"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:Marron et crème",
+   "price": "101,04€",
+   "stock": 39
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 18843,
+  "boutique_score": 4.7
+ },
+ "reviews": []
+}
