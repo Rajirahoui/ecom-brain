@@ -93,7 +93,9 @@ PLANS = [
     ('P10', 245, 314, {'homme'}, 'dessin', "A man's hand traces the outline of a puppy drawing in glowing yellow" + _FEUILLE + "."),
     ('P11', 315, 349, {'homme'}, 'dessin', "Close-up: a man's hand traces the outline of a puppy drawing in glowing yellow" + _FEUILLE + "."),
     ('P12', 350, 455, {'enfant'}, 'dessin', "A little boy leans over a glowing LED board on a table and draws on it, his face lit by the board; handheld."),
-    ('P13', 456, 525, {'enfant'}, 'dessin', "Close-up: a child's hand draws in glowing green on an LED board covered with glowing neon drawings."),
+    # 16/11 : clé 502, Codex a fait entrer la tête du petit garçon dans le cadre (l'original ne montre qu'une chose verte floue qui
+    # tient le feutre). P13 = plan sans personne : seuls les sous-titres partent, la chose verte reste.
+    ('P13', 456, 525, set(), 'dessin', "Close-up: a marker held by a blurry green object in the foreground draws in glowing green on an LED board covered with glowing neon drawings."),
     ('P14', 526, 590, {'homme'}, 'effacement', "On a dining table, a man's hand wipes the glowing neon words and drawings off a transparent LED board on its stand."),
     ('P15', 591, 653, {'homme'}, 'dessin', "A man's hand draws a glowing green line on a lit LED board on a table, coloured markers lying above it."),
     ('P16', 654, 699, {'homme'}, 'dessin', "Close-up: a man's hand writes in glowing yellow with a marker on the LED board."),
@@ -563,7 +565,7 @@ _GARDE = (" The glowing drawings and the printed sheet stay exactly those of the
           "colours; only the hand moves and the colouring progresses as in the keyframes.")
 CONSIGNES_B006 = {p[0]: _GARDE for p in PLANS if p[4] == 'dessin'}
 CONSIGNES_B006['P12'] = _GARDE + " The little boy stays the same blond boy in light sky-blue pajamas."
-CONSIGNES_B006['P13'] = _GARDE + " The child's sleeve is plain light sky-blue."
+CONSIGNES_B006['P13'] = _GARDE + " The blurry green object holding the marker stays exactly as it is; no person, no head ever enters the frame."
 CONSIGNES_B006['P14'] = " The board, its stand and the room stay solid; only the man's hand moves and wipes."
 CONSIGNES_GROK_B005 = {
     'P01': " The glowing drawings stay exactly those of the keyframes: same characters, same lines, same colours; only the man's hand moves and the colouring progresses as in the keyframes.",
