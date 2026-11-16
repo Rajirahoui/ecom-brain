@@ -66,6 +66,16 @@ TETE_HOMME_2 = ICI.parent / 'B004-ardoise' / '_travail' / 'mannequins' / 'tete-h
 # cours de plan. Une seule coiffure, recopiée par toutes les clés de P25 : celle de la clé 1159 (la plus proche de l'ado validé
 # dans B003, ado-de-dos-833).
 ANCRE_ADO = {}
+# 16/11, Raji : « la tête du mannequin se déforme et change ». Mesure (SFace, similarité au mannequin modèle ancre-tete.png) :
+# 0,95 à l'image 350 puis 0,75 dès 355, jusqu'à 0,51 vers 395-430 ; elle suit les clés (376 : 0,71 ; 402 : 0,56 ; 429 : 0,43 ;
+# 455 : 0,77) : chaque clé Codex avait SON petit garçon (cheveux rabattus, plaqués en arrière, courts). Même cause que les cheveux
+# de l'ado en B004. Ancre = clé 350 (0,97, frange sur le front) : toutes les autres clés de P12 recopient sa tête.
+ANCRE_ENFANT = {'P12': (350, Path(__file__).resolve().parent / '_travail' / 'cles' / 'ancre-enfant-P12.png')}
+K_ANCRE_ENFANT = (" The LAST attached image is another frame of this same shot: the little boy's head must be EXACTLY the head in it: "
+                  "the same face (same eyes, eyebrows, nose, mouth, cheeks and face shape), the same haircut (the same golden blond "
+                  "tousled locks, the same fringe falling on the forehead, the same length and volume), the same skin and the same "
+                  "light sky-blue pajamas; only seen from this frame's camera angle and with this frame's expression and pose. Never "
+                  "sweep the hair back or to the side, never make it shorter, neater, flatter or darker. ")
 # 16/11 : le petit garçon = celui de B001 v3 et B002 (« notre mannequin modèle », Raji) : tête B002 ancre-tete.png, pyjama bleu clair.
 TETE_ENFANT = ICI.parent / 'B002-ardoise' / '_travail' / 'cles' / 'ancre-tete.png'
 
@@ -283,7 +293,9 @@ def prompt_cle(k):
             + (K_ENFANT if 'enfant' in qui else '') + K_DESSINS.get(pid, '')
             + (K_BOUCHE if genre == 'parole' else '') + (K_HABILLEE if habillee else '') + txt
             + ((K_REF_CONTOUR if ref[1] == 'contour' else K_REF_COULEUR) if ref else '')
-            + (K_REF_DESSIN if dref is not None and dref != k else '') + (K_FIN_DESSINS if pid in K_DESSINS else K_FIN))
+            + (K_REF_DESSIN if dref is not None and dref != k else '')
+            + (K_ANCRE_ENFANT if pid in ANCRE_ENFANT and k != ANCRE_ENFANT[pid][0] else '')
+            + (K_FIN_DESSINS if pid in K_DESSINS else K_FIN))
 
 
 def refs_cle(k):
@@ -292,6 +304,7 @@ def refs_cle(k):
     if k in REF_PAR_CLE: refs = refs + [CLES / f'cle-{REF_PAR_CLE[k][0]:04d}.png']
     dref = DESSIN_REF.get(pid)
     if dref is not None and dref != k: refs = refs + [CLES / f'cle-{dref:04d}.png']
+    if pid in ANCRE_ENFANT and k != ANCRE_ENFANT[pid][0]: refs = refs + [ANCRE_ENFANT[pid][1]]   # toujours la DERNIÈRE image
     return [CLES / f'orig-{k:04d}.png'] + refs
 
 
@@ -445,7 +458,7 @@ def faire_cle(k, essais=2):
         pire, fid, geo = score(k, im)
         cands.append((pire > 2, -fid if pire <= 2 else pire, cand))
         print(f'{k} ({pid}) essai {n} : {r} | cadrage {geo} écart {pire:.1f} | dessins {fid:.2f}', flush=True)
-        if pire <= 2 and fid >= SEUIL_FIDELITE: break
+        if pire <= 2 and fid >= SEUIL_FIDELITE and pid not in ANCRE_ENFANT: break   # P12 : tous les essais, tri par visage ensuite
     if not cands: return f'{k} ({pid}) : AUCUNE clé'
     best = min(cands)[2]
     if not cible.exists() or best.read_bytes() != cible.read_bytes():
