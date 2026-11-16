@@ -1,0 +1,43 @@
+{
+ "goodsId": "601103985048435",
+ "total": 3,
+ "lus": 3,
+ "avis": [
+  {
+   "id": "74726540318899059",
+   "score": 5,
+   "texte": "",
+   "nom": "Oleksandra Fursova",
+   "date": "le 24 août 2026",
+   "variante": "Blanc",
+   "photos": [],
+   "goodsId": "601103985048435"
+  },
+  {
+   "id": "74639130268564339",
+   "score": 5,
+   "texte": "",
+   "nom": "be***ck",
+   "date": "le 5 juin 2026",
+   "variante": "Blanc",
+   "photos": [],
+   "goodsId": "601103985048435"
+  },
+  {
+   "id": "74584694192110451",
+   "score": 5,
+   "texte": "",
+   "nom": "58***02",
+   "date": "le 17 avr. 2026",
+   "variante": "Noir",
+   "photos": [],
+   "goodsId": "601103985048435"
+  }
+ ],
+ "similaires_ecartes": 0,
+ "urls": [
+  "https://www.temu.com/fr/api/bg/engels/reviews/similar/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/info"
+ ]
+}
