@@ -1,0 +1,134 @@
+{
+ "url": "https://www.temu.com/fr/ensemble-de-2-tabourets-de-bar-en-velours-avec--boutonn%C3%A9--%C3%A0-volant--cadre-en-m%C3%A9tal-chrom%C3%A9--de-c-chaises-de--%C3%AElot-de-cuisine-g-607053577818187.html",
+ "goodsId": 607053577818187,
+ "name": "Ensemble de 2 tabourets de bar en velours avec dossier boutonné, conception à volant moelleux, cadre en métal chromé en forme de C, chaises de pub pour îlot de cuisine",
+ "price": "232,10€",
+ "sold": 0,
+ "gallery": [
+  "https://img.kwcdn.com/product/open/b03c3ea0531940c1ba77c35e331bc9b3-goods.jpeg",
+  "https://img.kwcdn.com/product/open/d5de2c87d7a84287958e2bfa64e48311-goods.jpeg",
+  "https://img.kwcdn.com/product/open/baa62cd6c7d84b92aff2a3dfe01c51e2-goods.jpeg",
+  "https://img.kwcdn.com/product/open/f1bf8b19f61f4803841f76174db6a92d-goods.jpeg",
+  "https://img.kwcdn.com/product/open/e49eac6dc4d2451b937067a718ecafda-goods.jpeg",
+  "https://img.kwcdn.com/product/open/d5de2c87d7a84287958e2bfa64e48311-goods.jpeg",
+  "https://img.kwcdn.com/product/open/c39863f785dd46ff885ded5182a5647c-goods.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Chambray"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Moderne"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Non"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Assemblé ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 6495,
+   "referenceId": 0
+  },
+  {
+   "key": "Niveau de ressort à gaz",
+   "values": [
+    "Sans tige de levage de gaz"
+   ],
+   "refPid": 7973,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "52M566K208"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "HK"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "img": "https://img.kwcdn.com/product/open/5df492c4cbce4e2fa7e20fb78d9cea3d-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/936bfc17be014aa28750c1a831f96542-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/686f0587b7d646e8aa5f8383a3fa253c-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/ce62a28923c04a2bbfacff7979a6a1fe-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/efd258a87b9444edac58dfe8a6dd9298-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/22eef597f7294bcc9ee68a5342d7bce3-goods.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:B1551",
+   "price": "232,10€",
+   "stock": 11
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 8,
+  "boutique_score": 4.1
+ },
+ "reviews": []
+}

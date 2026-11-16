@@ -104,7 +104,10 @@ MORCEAUX_MAINS_NON_UTILISES = {'T07a': (428, 484, DEBUT + MAINS + FIN, None)}
 # as déjà mis dans la vidéo ». -> Wan 2.2 Animate Replace (personne entière, cheveux compris) sur notre version déjà retouchée
 # (sans sous-titres), image du modèle = l'ado de dos tiré de notre S12 (cheveux longs d'homme, sweat gris).
 PRIX_REMPLACE_S = 12.5   # kie.ai/wan-animate, 720p
-REMPLACEMENTS = {}
+# 16/11 soir, Raji : « la première scène, tu dois la refaire avec le mannequin du petit garçon qu'on avait défini » -> Wan 2.2
+# Animate Replace sur notre version retouchée (sans sous-titres), image = notre petit garçon validé dans CETTE scène (B006 P12,
+# clé ancre 350, visage corrigé le 16/11).
+REMPLACEMENTS = {'E02': b003.ICI.parent / 'B006-ardoise' / '_travail' / 'cles' / 'ancre-enfant-P12.png'}
 
 
 def remplacer(nom):
