@@ -3,7 +3,8 @@
 import sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 FONTS = sys.argv[1]; SRC = sys.argv[2]; OUT = sys.argv[3]
-CREME = (242, 241, 231); NOIR = (23, 23, 23); GRIS = (95, 95, 90)
+# Code couleur demandé par Raji le 16/11 : celui du guide de Maison Pavane (fond #FBF9F7, brun #554433).
+CREME = (251, 249, 247); NOIR = (85, 68, 51); GRIS = (112, 108, 104); TIRET = (176, 170, 163)
 G = lambda s: ImageFont.truetype(f'{FONTS}/Gloock-Regular.ttf', s)
 def D(s, w='Regular'):
     f = ImageFont.truetype(f'{FONTS}/DMSans.ttf', s)
@@ -38,12 +39,12 @@ def silhouette(assise_cm):
 S = 1254; img = Image.new('RGB', (S, S), CREME); d = ImageDraw.Draw(img)
 def centre(txt, y, f, col=NOIR):
     w = d.textlength(txt, font=f); d.text(((S - w) / 2, y), txt, font=f, fill=col)
-centre("Quelle hauteur d'assise", 70, G(64)); centre("pour votre plan ?", 145, G(64))
-centre("Comptez 25 à 30 cm entre l'assise et le dessus du plan.", 245, D(30), GRIS)
+centre("Quelle hauteur d'assise", 40, G(58)); centre("pour votre plan ?", 108, G(58))
+centre("Comptez 25 à 30 cm entre l'assise et le dessus du plan.", 198, D(30), GRIS)
 
 g = 5.0                    # px par cm sur la planche
-FLOOR = 1010
-def tirets_v(x, y1, y2, col=GRIS):
+FLOOR = 890
+def tirets_v(x, y1, y2, col=TIRET):
     y = y1
     while y < y2: d.line([(x, y), (x, min(y + 10, y2))], fill=col, width=2); y += 17
     d.line([(x - 10, y1), (x + 10, y1)], fill=col, width=2); d.line([(x - 10, y2), (x + 10, y2)], fill=col, width=2)
@@ -71,12 +72,19 @@ def panneau(x0, x1, plan_cm, assise_cm, plage_assise, titre, sous_titre):
     tirets_v(xg, top_y + 16, seat_y); label(xg, (top_y + 16 + seat_y) / 2, '25 à 30 cm', D(24, 'SemiBold'))
     xp = x1 - 22
     tirets_v(xp, top_y, FLOOR); label(xp, top_y - 34, f'{plan_cm} cm', ancre='r')
-    d.rectangle([x0, 1060, x1, 1150], fill=NOIR)
+    d.rectangle([x0, 932, x1, 1010], fill=NOIR)
     f1 = G(40); f2 = D(26)
-    d.text((x0 + 28, 1080), titre, font=f1, fill=CREME)
-    w = d.textlength(sous_titre, font=f2); d.text((x1 - 28 - w, 1092), sous_titre, font=f2, fill=CREME)
+    d.text((x0 + 28, 944), titre, font=f1, fill=CREME)
+    w = d.textlength(sous_titre, font=f2); d.text((x1 - 28 - w, 956), sous_titre, font=f2, fill=CREME)
 
 panneau(50, 602, 90, 62, '60 à 65 cm', 'Îlot', "plan d'environ 90 cm")
 panneau(652, 1204, 105, 77, '75 à 77 cm', 'Table haute', "plan d'environ 105 cm")
-centre('Ce tabouret se règle de 55 à 77 cm : il convient aux deux.', 1180, D(30, 'Medium'))
+centre('Ce tabouret se règle de 55 à 77 cm : il convient aux deux.', 1030, D(28, 'Medium'))
+# logo de la boutique, comme dans l'en-tête du thème (.logo2) : LE / Tabouret / DE BAR
+def espace(txt, f, y, track):
+    w = sum(d.textlength(c, font=f) for c in txt) + track * (len(txt) - 1); x = (S - w) / 2
+    for c in txt: d.text((x, y), c, font=f, fill=NOIR); x += d.textlength(c, font=f) + track
+espace('LE', D(20, 'Regular'), 1094, 7)
+centre('Tabouret', 1110, G(60))
+espace('DE BAR', D(22, 'Medium'), 1176, 2)
 img.save(OUT)
