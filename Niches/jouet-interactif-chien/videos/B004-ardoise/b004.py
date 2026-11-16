@@ -43,10 +43,19 @@ SORTIE = ICI / 'tdn-B004-ardoise.mp4'
 REGISTRE = T / 'depenses.jsonl'
 W, H, FPS, N_IMAGES = 720, 1280, 30, 1255
 PROJET = 'TDN-B004-ardoise'
-PLAFOND = 570.0          # 15/11 23h : Raji « oui monte à 570 » (reprise de P01-P10 en 4 morceaux) ; avant : 480 (« fais-le au mieux »)
+PLAFOND = 650.0          # 16/11 : Raji « +80 cr, 7 scènes + P25 » (homme au visage de 11 s partout, cheveux de l'ado en P25) ; avant : 570 (« oui monte à 570 »), 480 (« fais-le au mieux »)
 SOLDE_PLANCHER = 20.0
 PRIX_GROK_S = 4.5        # grok-imagine-video-1-5-preview 720p, par seconde
 TETE_HOMME, MAIN_HOMME, TETE_ADO = MANNEQUINS / 'tete-homme.png', MANNEQUINS / 'main-homme.png', MANNEQUINS / 'tete-ado.png'
+# 16/11, Raji : « le mannequin à 11 s est très bien », mais à 17, 21, 26 et 40 s « ce n'est plus le même ». Le visage de 11 s
+# (P11, images 335-365) a été inventé par Grok, sans clé de face : yeux marron, visage plus plein. Les autres plans suivaient
+# tete-homme.png (yeux bleu-gris, visage anguleux). Nouvelle référence du visage = P11 images 360 (la plus nette) et 348.
+TETE_HOMME = T / 'mannequins' / 'tete-homme-P11-360.png'
+TETE_HOMME_2 = T / 'mannequins' / 'tete-homme-P11-348.png'
+# 16/11 : en P25, chaque clé Codex avait sa coiffure (1136 courte, 1181 plus volumineuse) -> les cheveux se transformaient en
+# cours de plan. Une seule coiffure, recopiée par toutes les clés de P25 : celle de la clé 1159 (la plus proche de l'ado validé
+# dans B003, ado-de-dos-833).
+ANCRE_ADO = {'P25': T / 'mannequins' / 'ancre-ado-P25-1159.png'}
 
 HOMME = ("a man about 45 years old with short dark-brown hair greying at the temples and a short stubble beard, in a plain "
          "royal-blue long-sleeve top")
@@ -129,7 +138,10 @@ def refs_et_texte(qui, pid=None):
     refs, noms = [], []
     if 'homme' in qui and pid in MAINS_SEULES:   # 15/11 : en S11 Codex a dessiné le visage de l'homme DANS le dessin lumineux
         refs += [MAIN_HOMME]; noms += ["a close crop of OUR MAN's hand holding a marker (only his hands are in this shot)"]
-    elif 'homme' in qui: refs += [TETE_HOMME, MAIN_HOMME]; noms += ["a close crop of OUR MAN's head", "a close crop of OUR MAN's hand holding a marker"]
+    elif 'homme' in qui:
+        refs += [TETE_HOMME, TETE_HOMME_2, MAIN_HOMME]
+        noms += ["a close crop of OUR MAN's head (his exact face: warm brown eyes, full face, dark-brown hair greying at the "
+                 "temples, stubble)", "another view of OUR MAN's same head", "a close crop of OUR MAN's hand holding a marker"]
     if 'ado' in qui and pid in ADO_DE_DOS:   # 15/11 nuit, Raji : S02 doit être l'ado de la vidéo (cheveux longs d'HOMME aux épaules)
         refs += [ADO_DE_DOS[pid]]; noms += ["OUR TEENAGE BOY seen from behind, exactly as he must look: long men's hair down to the "
                                             "shoulders (a boy's haircut grown long, not a girl's long hair), heather-grey hoodie"]
@@ -140,6 +152,12 @@ def refs_et_texte(qui, pid=None):
     if pid in ADO_DE_DOS:
         txt += ("HAIR: the boy's hair is exactly the hair of that reference: shoulder-length men's hair, never longer, never past the "
                 "shoulder blades, never the girl's hair colour or length. ")
+    if pid in ANCRE_ADO:
+        refs += [ANCRE_ADO[pid]]
+        txt += ("The LAST attached image is another frame of this same shot: the boy's hair must be EXACTLY the hair in it (same "
+                "length, same cut, same layers, same light-brown colour, same volume), only seen from this frame's camera angle. ")
+    if 'homme' in qui and pid not in MAINS_SEULES:
+        txt += "FACE: the man has exactly the face of the head references: warm brown eyes, the same nose, jaw and face shape. "
     return refs, txt
 
 
@@ -209,7 +227,7 @@ GENRE = {
                "match every syllable of his words; when he has finished his sentence he closes his mouth and keeps looking at the camera."),
 }
 PERSONNES = {
-    'homme': (" Same man in every frame: same face, same short dark-brown hair greying at the temples, same stubble, same royal-blue "
+    'homme': (" Same man in every frame: same face with warm brown eyes, same short dark-brown hair greying at the temples, same stubble, same royal-blue "
               "top; a man's hands with five fingers and no nail polish; his face keeps its shape while he moves, no morphing."),
     'ado': (" Same teenage boy in every frame: same face, same long straight light-brown hair, same heather-grey hoodie and light-grey "
             "sweatpants; slim boy's hands with five fingers and no nail polish; no morphing."),
@@ -494,6 +512,10 @@ def tirer(pid, dry=False):
 # 15/11 : S07 (0,8 s, la source bouge à peine) : deux tirages Grok ratés (bras qui traverse, puis tête qui se retourne) ->
 # images refaites par flux optique entre les clés 539 et 563 (gratuit, comme B001 v3 P2).
 CLES_SEULES = {'P24': [(1112, 1135)]}   # capture du site : nos 2 clés (fiche Tildane), fondu de mouvement
+# 16/11, Raji : « à 25 s le mannequin change de cheveux un très court instant ». En P17, la clé de fin (751) a des cheveux plus
+# foncés que la clé 725 : Grok bascule vers elle à l'image 746. On garde le rendu jusqu'à 745 et on l'étire sur les 27 images
+# du plan (ralenti de 0,78 fois, invisible sur un plan de dos où il fait défiler son téléphone). Gratuit.
+ETIRER = {'P17': 745}
 
 
 def images_plan(pid):
@@ -516,6 +538,14 @@ def images_plan(pid):
         out.append(Image.fromarray(np.clip(im, 0, 255).astype(np.uint8)))
     out[0] = Image.open(CLES / f'cle-{ks[0]:04d}.png').convert('RGB')
     out[-1] = Image.open(CLES / f'cle-{ks[-1]:04d}.png').convert('RGB')
+    if pid in ETIRER:   # 16/11 : on jette la fin du rendu (cheveux qui changent) et on étire le reste sur tout le plan
+        bon = out[:ETIRER[pid] - a + 1]
+        A_ = [np.asarray(im, dtype=np.float32) for im in bon]; m = len(A_)
+        out = []
+        for i in range(n):
+            x = i * (m - 1) / (n - 1); j = int(x); f = x - j
+            im = A_[j] if f == 0 or j + 1 >= m else interp.intermediaire(A_[j], A_[j + 1], f)
+            out.append(Image.fromarray(np.clip(im, 0, 255).astype(np.uint8)))
     for d0, d1 in CLES_SEULES.get(pid, []):   # passages refaits par flux optique entre les clés, sans Grok
         cs = [k for k in ks if d0 <= k <= d1]
         for i in range(d0, d1 + 1):
