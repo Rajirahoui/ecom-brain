@@ -1,0 +1,146 @@
+{
+ "url": "https://www.temu.com/fr/ensemble-de-6-tabourets-de-bar-de-hauteur-de-comptoir-65-cm-de-haut-rembourrage-en-velours--avec--et--pieds-en-m%C3%A9tal-dor%C3%A9--facile-pour-%C3%AElot-de-cuisine-et-salle-%C3%A0-manger-g-605901167688913.html",
+ "goodsId": 605901167688913,
+ "name": "Ensemble de 6 tabourets de bar de hauteur de comptoir 65 cm de haut, rembourrage en velours gris avec dossier et repose-pieds en métal doré, assemblage facile pour îlot de cuisine et salle à manger",
+ "price": "181,47€",
+ "sold": 0,
+ "gallery": [
+  "https://img.kwcdn.com/product/open/e4b1b5ec9c9a452ca234a5cf7889c89d-goods.jpeg",
+  "https://img.kwcdn.com/product/open/210edd62ac7f4a659605f2a642668d2c-goods.jpeg",
+  "https://img.kwcdn.com/product/open/b9010130d5884620b559559609d9e3a2-goods.jpeg",
+  "https://img.kwcdn.com/product/open/fb33b11f45d340489d2f64d46534645b-goods.jpeg",
+  "https://img.kwcdn.com/product/open/6e9786d0646748c69cb70808d0593a70-goods.jpeg",
+  "https://img.kwcdn.com/product/open/b43f3b89c9144e4f87cd3d3daa1798ea-goods.jpeg",
+  "https://img.kwcdn.com/product/open/b43f3b89c9144e4f87cd3d3daa1798ea-goods.jpeg",
+  "https://img.kwcdn.com/product/open/96da60329313481e89925685d4581961-goods.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Métal"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Vintage"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Non"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Marque",
+   "values": [
+    "GAOMON"
+   ],
+   "refPid": 1960,
+   "referenceId": 1000004528028
+  },
+  {
+   "key": "Assemblé ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 6495,
+   "referenceId": 0
+  },
+  {
+   "key": "Niveau de ressort à gaz",
+   "values": [
+    "Sans tige de levage de gaz"
+   ],
+   "refPid": 7973,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "9WMQG58Q3W"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "Guangdong, China"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "img": "https://img.kwcdn.com/product/open/210edd62ac7f4a659605f2a642668d2c-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/e4b1b5ec9c9a452ca234a5cf7889c89d-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/b9010130d5884620b559559609d9e3a2-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/fb33b11f45d340489d2f64d46534645b-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/6e9786d0646748c69cb70808d0593a70-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/b43f3b89c9144e4f87cd3d3daa1798ea-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/96da60329313481e89925685d4581961-goods.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:Doré",
+   "price": "181,47€",
+   "stock": 5
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 51,
+  "boutique_score": 4.6
+ },
+ "reviews": []
+}
