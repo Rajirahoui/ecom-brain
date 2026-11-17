@@ -45,7 +45,7 @@ Références (comme le gris) : `refs/1-produit-fournisseur` (meilleure vue nette
 Refais une image (2 essais en plus au plus, en corrigeant le prompt) si :
 - le produit n'est pas fidèle (forme, couleur, matière, nombre de pieds, accoudoirs, levier, repose-pieds, socle) ;
 - il y a une vue sur l'extérieur (fenêtre sur dehors, balcon, ciel, jardin), une personne, un texte, un logo, de la nourriture, une bouteille d'alcool ;
-- une prise murale visible n'est pas française ;
+- une prise murale visible n'est pas française (une prise ronde avec des griffes de terre en haut et en bas est allemande : refuse-la aussi). Si deux essais ratent encore la prise, remplace la prise seule en PIL par une prise française bien dessinée d'une autre image du même décor, comme `tabouret-velours-noir-accoudoirs-60-cm-v2/_travail/prise_francaise.py`, et note-le dans le README ;
 - le décor est vide (il doit être habillé) ou le produit n'est pas bien visible (image 1 : les deux tabourets entiers, environ 60 % de la largeur) ;
 - les cadrages imposés ne sont pas respectés (profil strict pour 6, coupe à droite pour 7, à gauche pour 10, centre vide pour le fond de 12).
 

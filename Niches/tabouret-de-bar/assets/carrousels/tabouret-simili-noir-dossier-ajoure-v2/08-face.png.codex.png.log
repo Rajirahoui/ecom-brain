@@ -1,5 +1,5 @@
 Reading additional input from stdin...
-{"type":"thread.started","thread_id":"01a1e93a-859d-7371-9bf0-ff4d7cd82693"}
+{"type":"thread.started","thread_id":"01a1e93e-aec9-7f32-ad84-7206da20e793"}
 {"type":"turn.started"}
 {"type":"item.completed","item":{"id":"item_0","type":"error","message":"Exceeded skills context budget. All skill descriptions were removed and 178 additional skills were not included in the model-visible skills list."}}
-{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"J’utilise l’outil de génération d’images pour produire la scène demandée, sans toucher aux fichiers."}}
+{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"J’utilise l’outil de génération d’images pour produire le packshot demandé, sans toucher aux fichiers."}}

@@ -5,6 +5,7 @@
 # D14 a un îlot : images 1 et 12 devant l'îlot en noyer, comme le vert (D3) ; image 1 nommée 01-ilot-deux-tabourets.
 # Ligne PROPORTIONS ajoutée après les 4 premières images : la base des cotes (1er essai) avait une coque trop grosse pour sa colonne
 # (assise à 54 % de la hauteur au lieu d'environ 70 % chez le fournisseur).
+# Prise décrite plus précisément (broche de terre, pas de clips) après le 1er fond de l'image 12, qui montrait une prise Schuko.
 from pathlib import Path
 P = Path(__file__).resolve().parent.parent / 'prompts'
 REF3 = ("Use the 3 attached photos ONLY as product reference (ignore the rooms and objects around the stools). Photo 1 = exact shape "
@@ -32,7 +33,7 @@ STUDIO = """- Seamless pure white studio background, no floor line, no props, no
 - 85 mm lens, f/11, everything sharp."""
 REGLES = "RULES\nNo text, no numbers, no logo, no watermark, no person.\n" + FINI
 DECOR = """THE KITCHEN (decor D14, "Noir mat et noyer")
-Kitchen with matte black handle-less cabinets, a walnut-veneer island with a slim black worktop, a warm strip light under the wall cabinets, mid-oak floor, evening light. The island front is smooth walnut veneer with a warm straight grain; its black worktop is thin, about 2 cm. Behind it, a run of matte black handle-less tall and wall cabinets, the warm LED strip glowing under the wall cabinets onto a plain dark backsplash. On the island worktop, only two objects: a tall sand-colored stoneware vase with a few dried branches and a small matte black ceramic carafe of water. Mid-oak floorboards with a plain black skirting board, one white French wall socket (round, with two round holes, European style) on the side of the island. No food anywhere.
+Kitchen with matte black handle-less cabinets, a walnut-veneer island with a slim black worktop, a warm strip light under the wall cabinets, mid-oak floor, evening light. The island front is smooth walnut veneer with a warm straight grain; its black worktop is thin, about 2 cm. Behind it, a run of matte black handle-less tall and wall cabinets, the warm LED strip glowing under the wall cabinets onto a plain dark backsplash. On the island worktop, only two objects: a tall sand-colored stoneware vase with a few dried branches and a small matte black ceramic carafe of water. Mid-oak floorboards with a plain black skirting board, one white French wall socket (round, with two round holes, European style) on the side of the island: French type, with a small round metal earth pin sticking out just above the two holes, NO metal side clips (not a German Schuko socket). No food anywhere.
 Warm evening light: the glow of the under-cabinet strip and a soft warm light from an off-frame lamp on the left, soft shadows of the stools on the floor."""
 DEHORS = """RULES
 Interior only. No window showing the outside, no glazed door, no balcony, no garden, no street, no sky. Any window in frame is covered by an opaque sheer or a lowered blind. Daylight enters as an off-frame source only. No exterior reflected anywhere.

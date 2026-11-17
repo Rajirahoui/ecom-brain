@@ -36,11 +36,11 @@ Les décors suivent la bibliothèque. D5 à D27 servent d'abord ; une fois les 2
 | 5 | `tabouret-velours-pivotant-marron` | 601101906944196 | D9 | en ligne |
 | 6 | `tabouret-bois-simili-blanc-scandinave` | 601099677866368 | D10 | en ligne |
 | 7 | `tabouret-plastique-noir-ajoure-65-cm` | 601099685252829 | D12 | en ligne |
-| 8 | `tabouret-velours-noir-accoudoirs-60-cm` | 605630802820401 | D13 | en cours |
-| 9 | `tabouret-coque-tissu-beige` | 601099671624751 | D14 | en cours |
+| 8 | `tabouret-velours-noir-accoudoirs-60-cm` | 605630802820401 | D13 | en ligne |
+| 9 | `tabouret-coque-tissu-beige` | 601099671624751 | D14 | en ligne |
 | 10 | `tabouret-simili-noir-dossier-ajoure` | 601099678696130 | D15 | en cours |
-| 11 | `tabouret-metal-noir-empilable-76-cm-lot-4` | 603976200220155 | D16 | à faire |
-| 12 | `tabouret-rotin-naturel-66-cm` | 604384222104195 | D17 | à faire |
+| 11 | `tabouret-metal-noir-empilable-76-cm-lot-4` | 603976200220155 | D16 | en cours |
+| 12 | `tabouret-rotin-naturel-66-cm` | 604384222104195 | D17 | en cours |
 | 13 | `tabouret-simili-gris-chrome-accoudoirs` | 605581544943010 | D18 | à faire |
 | 14 | `tabouret-velours-bordeaux-reglable` | 601099667516774 | D19 | à faire |
 | 15 | `tabouret-simili-cuir-marron` | 601102599222829 | D20 | à faire |

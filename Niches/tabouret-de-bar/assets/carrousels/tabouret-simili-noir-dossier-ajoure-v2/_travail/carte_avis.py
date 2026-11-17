@@ -1,11 +1,12 @@
 # Carte d'avis posée sur le fond de l'image 12.
-# Avis réel de CE modèle, Temu 601099657140716, avis n° 1 de refs/temu-601099657140716/avis.json :
-# « reçu très rapidement , j'en ais déjà acheté 4 et je suis très satisfaite de mon achat, pour le prix ils sont très beaux, le tissu est joli
-# mais comme c'est pour une cuisine j'ai commandé sur TEMUU des housses de protection, je recommande ce produit » — am**ng, 22 déc. 2025,
-# coloris Gris clair, 5 étoiles. Coupé avec […], mots inchangés.
+# Avis réel de CE modèle, Temu 601099678696130, avis n° 3 de refs/temu-601099678696130/avis.json :
+# « très satisfait correspondant bien à la description on l'air de bonne qualité à voir dans le temps » — 66***52, 1 juin 2026,
+# coloris Anthracite / 2 pièces (celui de la fiche), 5 étoiles. Coupé après « description », mots inchangés : la fin
+# (« on l'air de bonne qualité à voir dans le temps ») est une réserve, et « on l'air » une faute qu'on ne corrige pas.
 import sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 FONTS, FOND, OUT = sys.argv[1:4]
+CY0 = int(sys.argv[4]) if len(sys.argv) > 4 else 330
 img = Image.open(FOND).convert('RGB'); W, H = img.size
 NOIR = (40, 28, 18); GRIS = (90, 88, 84); CARTE = (250, 247, 240); ETOILE = (244, 165, 28)
 G = ImageFont.truetype(f'{FONTS}/Gloock-Regular.ttf', 32)
@@ -14,8 +15,11 @@ def D(s, w):
     try: f.set_variation_by_name(w)
     except Exception: pass
     return f
-lignes = ['« très satisfaite', 'de mon achat […]', 'ils sont très beaux,', 'le tissu est joli »']
-cw, ch = 390, 320; cx0 = (W - cw) // 2; cy0 = 330
+lignes = ['« très satisfait', 'correspondant bien', 'à la description »']
+mesure = ImageDraw.Draw(img)
+cw = max(390, int(max(mesure.textlength(l, font=G) for l in lignes)) + 80)
+ch = 125 + 46 * len(lignes) + 33
+cx0 = (W - cw) // 2; cy0 = CY0
 # ombre douce
 om = Image.new('L', (W, H), 0); ImageDraw.Draw(om).rounded_rectangle([cx0 + 6, cy0 + 12, cx0 + cw + 6, cy0 + ch + 12], 28, fill=90)
 om = om.filter(ImageFilter.GaussianBlur(18)); img.paste((0, 0, 0), (0, 0), om)
