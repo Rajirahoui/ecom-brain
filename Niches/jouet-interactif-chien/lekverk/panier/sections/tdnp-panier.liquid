@@ -29,7 +29,7 @@
       {%- if section.settings.bandeau != blank -%}
         <div class="tdnp-tp-bandeau">{{ section.settings.bandeau | image_url: width: 900 | image_tag: alt: section.settings.bandeau_alt, loading: 'lazy', widths: '450,900', sizes: '420px' }}</div>
       {%- else -%}
-        <div class="tdnp-tp-bandeau">{{ 'tdnp-bandeau.webp' | asset_url | image_tag: alt: section.settings.bandeau_alt, loading: 'lazy', width: 1100, height: 361 }}</div>
+        <div class="tdnp-tp-bandeau"><img src="{{ 'tdnp-bandeau.webp' | asset_url }}" alt="{{ section.settings.bandeau_alt | escape }}" width="1100" height="361" loading="lazy"></div>
       {%- endif -%}
 
       {%- if cart.item_count == 0 -%}

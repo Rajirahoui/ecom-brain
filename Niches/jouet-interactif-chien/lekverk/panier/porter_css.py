@@ -56,7 +56,13 @@ AJOUTS = """
 .tdn-pan .tdnp-tp-vide{display:grid;justify-items:center;gap:20px;text-align:center;padding:30px 20px}
 .tdn-pan .tdnp-tp-vide .tdnp-btn{max-width:320px}
 .tdn-pan .tdnp-qte{border-radius:8px}
-@media (max-width:480px){.tdn-pan .tdnp-tp-pied{padding:14px 16px 18px;gap:12px}.tdn-pan .tdnp-tp-bandeau{padding:0 12px 6px}}
+/* Roue de chargement aussi dans le bouton « Ajouter au panier » de la fiche (hors du tiroir) */
+.tdnp-charge{position:relative;color:transparent!important;pointer-events:none}
+.tdnp-charge>*:not(.tdnp-roue){opacity:0}
+.tdnp-roue{position:absolute;left:50%;top:50%;width:22px;height:22px;margin:-11px 0 0 -11px;color:#171717;z-index:1}
+.tdnp-roue svg{width:100%;height:100%;animation:tdnp-rotator 1.4s linear infinite}
+.tdnp-roue circle{fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-dasharray:280;stroke-dashoffset:0;transform-origin:center;animation:tdnp-dash 1.4s ease-in-out infinite}
+@media (max-width:480px){.tdn-pan .tdnp-tp-pied{padding:14px 16px 18px;gap:12px}.tdn-pan .tdnp-tp-bandeau{padding:0 12px 6px}.tdn-pan .tdnp-tp-contenu{overflow-y:auto;overscroll-behavior:contain}.tdn-pan .tdnp-tp-corps{flex:none;overflow:visible;min-height:auto}}
 """
 (ICI / 'assets/tdnp-panier.css').write_text(TETE + css + AJOUTS, encoding='utf-8')
 reste = re.findall(r'(?<![\w-])tb-|\.tb\b', css)
