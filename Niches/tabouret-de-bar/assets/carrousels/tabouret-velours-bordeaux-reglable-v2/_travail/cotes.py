@@ -1,6 +1,8 @@
-# Trace les cotes fournisseur (Temu 601099657140716, refs/5-cotes-fournisseur.jpg = galerie/04.jpg) sur la base générée 03-cotes-base.png.
-# Valeurs du fournisseur : dossier 32 cm au-dessus de l'assise, assise 44 cm de large, assise de 62 à 84 cm du sol,
-# hauteur totale 93 à 114 cm, socle 39 cm. Pas de profondeur d'assise (37 cm) : elle ne se lit pas de face.
+# Trace les cotes fournisseur (Temu 601099667516774, refs/5-cotes-fournisseur.jpg = galerie/04.jpg) sur la base générée 03-cotes-base.png.
+# Valeurs du fournisseur : dossier 23,5 cm au-dessus de l'assise, assise 42,5 cm de large, assise de 59,5 à 81 cm du sol,
+# hauteur totale 82,5 à 104 cm, socle 38,5 cm. Pas de profondeur d'assise (35 cm) : elle ne se lit pas de face.
+# COORDONNÉES À MESURER sur la base générée (balayage des lignes non blanches, comme le gris) : les nombres ci-dessous
+# sont encore ceux du gris. Base pas encore générée le 17-11 (quota Codex et ChatGPT web épuisés vers 12 h 37).
 from PIL import Image, ImageDraw, ImageFont
 import sys
 base = Image.open(sys.argv[1]).convert('RGB')
@@ -35,16 +37,16 @@ def horizontale(x1, x2, y, txt, tick=14, fond=True):
     if fond: etiquette((x1 + x2) / 2, y, txt)
 
 
-# 32 cm : hauteur du dossier au-dessus de l'assise
-tirets(180, 168, 320, 168); tirets(180, 465, 292, 465); verticale(196, 168, 465, '32 cm')
-# 44 cm : largeur de l'assise, sur la face avant
-horizontale(322, 748, 566, '44 cm')
-# 62 à 84 cm : hauteur d'assise
-tirets(748, 540, 840, 540); verticale(848, 540, SOL, '62 à 84 cm')
-# 93 à 114 cm : hauteur totale
-tirets(640, 168, 1010, 168); verticale(1018, 168, SOL, '93 à 114 cm')
-# 39 cm : socle
-tirets(329, 1070, 329, 1180); tirets(689, 1070, 689, 1180); horizontale(329, 689, 1170, '39 cm')
+# 23,5 cm : hauteur du dossier au-dessus de l'assise
+tirets(180, 168, 320, 168); tirets(180, 465, 292, 465); verticale(196, 168, 465, '23,5 cm')
+# 42,5 cm : largeur de l'assise, sur la face avant
+horizontale(322, 748, 566, '42,5 cm')
+# 59,5 à 81 cm : hauteur d'assise
+tirets(748, 540, 840, 540); verticale(848, 540, SOL, '59,5 à 81 cm')
+# 82,5 à 104 cm : hauteur totale
+tirets(640, 168, 1010, 168); verticale(1018, 168, SOL, '82,5 à 104 cm')
+# 38,5 cm : socle
+tirets(329, 1070, 329, 1180); tirets(689, 1070, 689, 1180); horizontale(329, 689, 1170, '38,5 cm')
 # sol
 tirets(180, SOL, 1018, SOL, dash=4, gap=8)
 base.save(sys.argv[2])

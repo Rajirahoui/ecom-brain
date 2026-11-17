@@ -1,8 +1,8 @@
 # Carte d'avis posée sur le fond de l'image 12.
-# Avis réel de CE modèle, Temu 601099657140716, avis n° 1 de refs/temu-601099657140716/avis.json :
-# « reçu très rapidement , j'en ais déjà acheté 4 et je suis très satisfaite de mon achat, pour le prix ils sont très beaux, le tissu est joli
-# mais comme c'est pour une cuisine j'ai commandé sur TEMUU des housses de protection, je recommande ce produit » — am**ng, 22 déc. 2025,
-# coloris Gris clair, 5 étoiles. Coupé avec […], mots inchangés.
+# Avis réel de CE modèle, Temu 601099667516774, avis n° 2 de refs/temu-601099667516774/avis.json :
+# « couleurs superbe et qualité au rendez vous . je recommande++ » — 29 juil. 2025, coloris Bourgogne, 5 étoiles.
+# Texte entier, mots inchangés (seule l'espace avant le point est retirée). Préféré au n° 1 (même coloris, « conforme à la description,
+# montage facile ») parce que le n° 1 dit aussi que la couleur n'est pas celle de l'appellation : le couper changerait son sens.
 import sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 FONTS, FOND, OUT = sys.argv[1:4]
@@ -14,7 +14,7 @@ def D(s, w):
     try: f.set_variation_by_name(w)
     except Exception: pass
     return f
-lignes = ['« très satisfaite', 'de mon achat […]', 'ils sont très beaux,', 'le tissu est joli »']
+lignes = ['« couleurs superbe', 'et qualité', 'au rendez vous.', 'je recommande++ »']
 cw, ch = 390, 320; cx0 = (W - cw) // 2; cy0 = 330
 # ombre douce
 om = Image.new('L', (W, H), 0); ImageDraw.Draw(om).rounded_rectangle([cx0 + 6, cy0 + 12, cx0 + cw + 6, cy0 + ch + 12], 28, fill=90)
@@ -31,7 +31,13 @@ def etoile(cx, cy, r):
     d.polygon(pts, fill=ETOILE)
 for i in range(5): etoile(W / 2 + (i - 2) * 56, cy0 + 70, 24)
 y = cy0 + 125
+# Gloock dessine « ++ » en tout petit : ces deux signes passent en DM Sans, à la même hauteur que le texte.
+P = D(30, 'SemiBold')
 for l in lignes:
-    w = d.textlength(l, font=G); d.text(((W - w) / 2, y), l, font=G, fill=NOIR); y += 46
+    morceaux = [(t, P if t == '++' else G) for t in l.replace('++', '\0++\0').split('\0') if t]
+    w = sum(d.textlength(t, font=f) for t, f in morceaux); x = (W - w) / 2
+    for t, f in morceaux:
+        d.text((x, y + (3 if f is P else 0)), t, font=f, fill=NOIR); x += d.textlength(t, font=f)
+    y += 46
 # Ni trait, ni nom, ni date, ni ligne de modèle : demande de Raji du 16/11, la carte porte les étoiles et l'avis, c'est tout.
 img.save(OUT)

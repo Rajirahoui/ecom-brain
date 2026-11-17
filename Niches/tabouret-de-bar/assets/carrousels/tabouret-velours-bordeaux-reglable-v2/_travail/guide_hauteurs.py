@@ -1,5 +1,7 @@
-# Guide « quelle hauteur d'assise » pour le tabouret tissu gris clair, réglable de 62 à 84 cm (Temu 601099657140716).
+# Guide « quelle hauteur d'assise » pour le tabouret velours bordeaux, réglable de 59,5 à 81 cm (Temu 601099667516774).
 # Silhouette = masque de 06-profil.png ; colonne raccourcie pour l'assise basse.
+# À MESURER sur 06-profil.png une fois générée : SOL, SEAT et ZONES ci-dessous sont encore ceux du gris
+# (quota Codex et ChatGPT web épuisés le 17-11 vers 12 h 37).
 import sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 FONTS = sys.argv[1]; SRC = sys.argv[2]; OUT = sys.argv[3]
@@ -24,12 +26,12 @@ for y in range(H):
 m = m.filter(ImageFilter.MedianFilter(5))
 bb = m.getbbox(); TOP, SOL = bb[1], 1228          # sol = bas du socle (mesuré sur 06-profil.png)
 SEAT = 370                                         # dessus de l'assise
-K = (SOL - SEAT) / 84.0                            # px par cm : la photo = assise au plus haut
+K = (SOL - SEAT) / 81.0                            # px par cm : la photo = assise au plus haut
 
 # Colonne seule, sans levier ni repose-pieds : 645-820 (sous le levier) puis 905-1075 (sous le repose-pieds).
 ZONES = [(645, 820), (905, 1075)]
 def silhouette(assise_cm):
-    retire = int(round((84 - assise_cm) * K))
+    retire = int(round((81 - assise_cm) * K))
     morceaux, debut = [], TOP
     for a, b in ZONES:
         if retire <= 0: break
@@ -84,7 +86,7 @@ def panneau(x0, x1, plan_cm, assise_cm, plage_assise, titre, sous_titre):
 
 panneau(50, 602, 90, 64, '62 à 65 cm', 'Îlot', "plan d'environ 90 cm")
 panneau(652, 1204, 105, 78, '75 à 80 cm', 'Table haute', "plan d'environ 105 cm")
-centre('Ce tabouret se règle de 62 à 84 cm : il convient aux deux.', 1030, D(28, 'Medium'))
+centre('Ce tabouret se règle de 59,5 à 81 cm : il convient aux deux.', 1030, D(28, 'Medium'))
 # logo de la boutique, comme dans l'en-tête du thème (.logo2) : LE / Tabouret / DE BAR
 def espace(txt, f, y, track):
     w = sum(d.textlength(c, font=f) for c in txt) + track * (len(txt) - 1); x = (S - w) / 2
