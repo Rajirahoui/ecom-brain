@@ -194,6 +194,7 @@ COMPOSITION
 - Exactly TWO identical bar stools in front of the kitchen island, FAR APART: one near the LEFT edge, one near the RIGHT edge, both fully visible, nothing cropped.
 - Each stool turned about 30 degrees toward the center.
 - The CENTER of the image, about 40% of the width, shows only the navy blue island front, the edge of the white marble worktop and the parquet: no stool, no object there.
+- The wall socket is FRENCH and upright: its two round holes sit side by side HORIZONTALLY (one left, one right) at mid-height of the round face, and the single small round earth pin sticks out ABOVE them, centered; nothing below them, nothing on the sides.
 - Camera at seat height, facing the island, 35 mm lens, f/5.6. Top edge of the worktop about one third from the top. Floor in the lower quarter.
 
 {DECOR}

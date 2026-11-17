@@ -15,7 +15,7 @@ def D(s, w):
     except Exception: pass
     return f
 lignes = ['« couleurs superbe', 'et qualité', 'au rendez vous.', 'je recommande++ »']
-cw, ch = 390, 320; cx0 = (W - cw) // 2; cy0 = 330
+cw, ch = 390, 320; cx0 = (W - cw) // 2; cy0 = 470   # sur la façade bleu nuit de l'îlot, sous la carafe et la plante du plan
 # ombre douce
 om = Image.new('L', (W, H), 0); ImageDraw.Draw(om).rounded_rectangle([cx0 + 6, cy0 + 12, cx0 + cw + 6, cy0 + ch + 12], 28, fill=90)
 om = om.filter(ImageFilter.GaussianBlur(18)); img.paste((0, 0, 0), (0, 0), om)

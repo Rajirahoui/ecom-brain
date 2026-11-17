@@ -38,7 +38,7 @@ def horizontale(x1, x2, y, txt, tick=14, fond=True):
 
 
 # 23,5 cm : hauteur du dossier au-dessus de l'assise
-tirets(170, 165, 330, 165); tirets(170, 470, 262, 470); verticale(186, 165, 470, '23,5 cm')
+tirets(130, 165, 330, 165); tirets(130, 470, 262, 470); verticale(146, 165, 470, '23,5 cm')
 # 42,5 cm : largeur de l'assise, sous le bord avant
 horizontale(285, 810, 585, '42,5 cm')
 # 59,5 à 81 cm : hauteur d'assise
@@ -48,5 +48,5 @@ tirets(600, 165, 1060, 165); verticale(1068, 165, SOL, '82,5 à 104 cm')
 # 38,5 cm : socle
 tirets(308, 1075, 308, 1192); tirets(737, 1075, 737, 1192); horizontale(308, 737, 1182, '38,5 cm')
 # sol
-tirets(170, SOL, 1068, SOL, dash=4, gap=8)
+tirets(130, SOL, 1068, SOL, dash=4, gap=8)
 base.save(sys.argv[2])

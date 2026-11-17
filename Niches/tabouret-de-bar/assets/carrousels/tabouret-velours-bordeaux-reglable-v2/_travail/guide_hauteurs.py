@@ -1,7 +1,7 @@
 # Guide « quelle hauteur d'assise » pour le tabouret velours bordeaux, réglable de 59,5 à 81 cm (Temu 601099667516774).
 # Silhouette = masque de 06-profil.png ; colonne raccourcie pour l'assise basse.
-# À MESURER sur 06-profil.png une fois générée : SOL, SEAT et ZONES ci-dessous sont encore ceux du gris
-# (quota Codex et ChatGPT web épuisés le 17-11 vers 12 h 37).
+# Mesures sur 06-profil.png (balayage du masque) : haut du dossier y = 58, dessus de l'assise y = 315, bas du socle y = 1215 ;
+# levier jusqu'à y = 555, repose-pieds de y = 795 à 825, bague du socle à partir de y = 1048.
 import sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 FONTS = sys.argv[1]; SRC = sys.argv[2]; OUT = sys.argv[3]
@@ -24,12 +24,12 @@ for y in range(H):
     for x in range(W):
         if fp[x, y] != (255, 0, 255): mp[x, y] = 255
 m = m.filter(ImageFilter.MedianFilter(5))
-bb = m.getbbox(); TOP, SOL = bb[1], 1228          # sol = bas du socle (mesuré sur 06-profil.png)
-SEAT = 370                                         # dessus de l'assise
+bb = m.getbbox(); TOP, SOL = bb[1], 1215          # sol = bas du socle (mesuré sur 06-profil.png)
+SEAT = 315                                         # dessus de l'assise
 K = (SOL - SEAT) / 81.0                            # px par cm : la photo = assise au plus haut
 
-# Colonne seule, sans levier ni repose-pieds : 645-820 (sous le levier) puis 905-1075 (sous le repose-pieds).
-ZONES = [(645, 820), (905, 1075)]
+# Colonne seule, sans levier ni repose-pieds : 565-785 (sous le levier) puis 835-1045 (sous le repose-pieds).
+ZONES = [(565, 785), (835, 1045)]
 def silhouette(assise_cm):
     retire = int(round((81 - assise_cm) * K))
     morceaux, debut = [], TOP

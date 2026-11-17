@@ -11,13 +11,15 @@
 #
 # COORDONNÉES À MESURER sur _travail/03-cotes-base.png avant de lancer (python3 _travail/mesurer_cotes.py _travail/03-cotes-base.png
 # donne les coins du dessus de l'assise et le bas des pieds ; le barreau se lit sur la colonne imprimée par ce script) :
-COIN_G = None    # (x, y) coin GAUCHE du dessus de l'assise
-COIN_A = None    # (x, y) coin ARRIÈRE (le plus haut) du dessus de l'assise
-COIN_D = None    # (x, y) coin DROIT du dessus de l'assise
-PIED_G = None    # (x, y) bas du pied gauche (sous COIN_G)
-PIED_P = None    # (x, y) bas du pied le plus proche (celui sous le coin avant)
-X23 = None       # x de la cote 23 cm : bord droit du pied le plus proche + 60 px (dans le vide entre ce pied et le suivant)
-BARRE_P = None   # y du dessous du barreau repose-pieds le plus bas, mesuré dans la colonne X23
+COIN_G = (377, 243)    # coin GAUCHE du dessus de l'assise (avant gauche)
+COIN_A = (525, 155)    # coin ARRIÈRE gauche, sommet de l'arrondi (le bord arrière est presque plat : l'extrême du script glissait à x 562)
+COIN_D = (859, 188)    # coin DROIT du dessus de l'assise (arrière droit)
+PIED_G = (396, 1044)   # bas du pied avant gauche (bord gauche), sous COIN_G
+PIED_P = (702, 1092)   # bas du pied avant droit, le plus proche (bord gauche)
+X23 = 688              # cote 23 cm : juste à gauche du pied avant droit (x 702-739) ; la base est sortie face large à GAUCHE,
+                       # le vide à droite de ce pied (40 px) est trop étroit : étiquette posée à gauche de la ligne (LX23)
+LX23 = 618             # x du centre de l'étiquette « 23 cm » (boîte d'environ 575 à 660, entre le pied arrière gauche et la ligne)
+BARRE_P = 852          # dessous du barreau avant dans la colonne X23 (barreau de y 817 à 852)
 DECAL = 46       # écart entre les bords de l'assise et les cotes obliques, en px
 from PIL import Image, ImageDraw, ImageFont
 import sys, math
@@ -39,11 +41,11 @@ def etiquette(cx, cy, txt):
     d.rectangle([cx - w / 2 - 10, cy - h / 2 - 6, cx + w / 2 + 10, cy + h / 2 + 6], fill=(255, 255, 255))
     d.text((cx - w / 2, cy - h / 2 - 7), txt, font=F, fill=C)
 
-def verticale(x, y1, y2, txt, tick=14):
+def verticale(x, y1, y2, txt, tick=14, lx=None):
     d.line([(x, y1), (x, y2)], fill=C, width=LW)
     d.line([(x - tick, y1), (x + tick, y1)], fill=C, width=LW)
     d.line([(x - tick, y2), (x + tick, y2)], fill=C, width=LW)
-    etiquette(x, (y1 + y2) / 2, txt)
+    etiquette(x if lx is None else lx, (y1 + y2) / 2, txt)
 
 def oblique(p1, p2, txt, decal=DECAL, tick=14, hors=0):
     # Cote parallèle au bord p1-p2, décalée de `decal` px vers le HAUT de l'image (hors de l'assise),
@@ -63,12 +65,12 @@ def oblique(p1, p2, txt, decal=DECAL, tick=14, hors=0):
 
 
 # 30 cm et 30 cm : les deux côtés du carré de l'assise, sur les deux bords arrière du dessus
-oblique(COIN_G, COIN_A, '30 cm')
+oblique(COIN_G, COIN_A, '30 cm', hors=30)   # bord court : étiquette poussée hors de la ligne, sinon elle mord sur le coin de l'assise
 oblique(COIN_A, COIN_D, '30 cm')
 # 72 cm : hauteur d'assise (= hauteur totale), à gauche
 xv = min(COIN_G[0], PIED_G[0]) - 70
 tirets(COIN_G[0] - 10, COIN_G[1], xv - 14, COIN_G[1]); tirets(PIED_G[0] - 10, PIED_G[1], xv - 14, PIED_G[1])
 verticale(xv, COIN_G[1], PIED_G[1], '72 cm')
-# 23 cm : repose-pieds, du sol au dessous du barreau, juste à droite du pied le plus proche
-verticale(X23, BARRE_P, PIED_P[1], '23 cm', tick=10)
+# 23 cm : repose-pieds, du sol (bas du pied avant droit) au dessous du barreau avant, le long du pied avant droit
+verticale(X23, BARRE_P, PIED_P[1], '23 cm', tick=10, lx=LX23)
 base.save(sys.argv[2])

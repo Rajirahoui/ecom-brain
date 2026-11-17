@@ -17,10 +17,9 @@ def D(s, w='Regular'):
     except Exception: pass
     return f
 
-# --- silhouette : SEAT = dessus de l'assise à l'avant, COUPE = bas du coussin d'assise, mesurés sur 06-profil.png
-#     (balayage des lignes non blanches). À remplir une fois l'image générée : le script refuse de tourner sans.
-SEAT, COUPE = None, None
-assert SEAT and COUPE, 'mesurer SEAT et COUPE sur 06-profil.png'
+# --- silhouette : mesures sur 06-profil.png (version à marges, réduite à 80 %) par balayage des colonnes non blanches :
+#     dessus de l'assise à l'avant y = 448 (x = 600 à 780), bas du coussin d'assise y = 576 ; dessous, le cadre pivotant et les pieds noirs.
+SEAT, COUPE = 448, 577
 src = Image.open(SRC).convert('RGB'); W, H = src.size; px = src.load()
 ff = src.copy()
 for c in [(0, 0), (W - 1, 0), (0, H - 1), (W - 1, H - 1)]:

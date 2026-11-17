@@ -42,10 +42,10 @@ Les décors suivent la bibliothèque. D5 à D27 servent d'abord ; une fois les 2
 | 11 | `tabouret-metal-noir-empilable-76-cm-lot-4` | 603976200220155 | D16 | en ligne |
 | 12 | `tabouret-rotin-naturel-66-cm` | 604384222104195 | D17 | en ligne |
 | 13 | `tabouret-simili-gris-chrome-accoudoirs` | 605581544943010 | D18 | en ligne (2026-11-18) |
-| 14 | `tabouret-velours-bordeaux-reglable` | 601099667516774 | D19 | en cours (reprise Codex le 18-11 à 00 h 15) |
+| 14 | `tabouret-velours-bordeaux-reglable` | 601099667516774 | D19 | en ligne (2026-11-18) |
 | 15 | `tabouret-simili-cuir-marron` | 601102599222829 | D20 | en cours (reprise Codex le 18-11 à 00 h 15) |
 | 16 | `tabouret-industriel-carre-sans-dossier-lot-4` | 603562541170348 | D21 | en cours (reprise Codex le 18-11) |
-| 17 | `tabouret-scandinave-coque-blanche-69-cm` | 603735682040120 | D22 | préparé, 0 image sur 12 (quota) |
+| 17 | `tabouret-scandinave-coque-blanche-69-cm` | 603735682040120 | D22 | en cours (reprise Codex le 18-11) |
 | 18 | `tabouret-acacia-rond-75-cm` | 604085990334732 | D23 | préparé, 0 image sur 12 (quota) |
 | 19 | `tabouret-bois-assise-selle-reglable` | 601099666161500 | D24 | à faire |
 | 20 | `tabouret-cannage-rotin-bois-66-cm` | 605638771992879 | D25 | à faire |

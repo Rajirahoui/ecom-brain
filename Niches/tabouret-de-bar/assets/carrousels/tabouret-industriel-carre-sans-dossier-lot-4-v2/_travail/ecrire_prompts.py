@@ -14,6 +14,8 @@
 # - cotes : la base de l'image 3 est un trois-quarts vu un peu d'en haut, comme la planche du fournisseur (galerie/02), pour que les
 #   deux côtés de 30 cm de l'assise se lisent ; de face, la profondeur ne se lirait pas.
 # D21 a un îlot : composition du gabarit, îlot rehaussé à 100 cm pour une assise à 72 cm (28 cm d'écart).
+# Refaite (2e essai) : 08, sortie au 1er essai vue d'en haut (dessus de l'assise visible), trop proche de la 09 : la caméra est
+# maintenant exigée exactement à hauteur du dessus de l'assise, assise vue par la tranche.
 # Leçons reprises du lot : prise française décrite en détail (broche de terre en haut, ni broche en bas ni griffes : pas allemande),
 # barreaux avant et arrière cachés derrière les pieds au profil, trois-quarts de 9 et 11 en miroir.
 from pathlib import Path
@@ -146,7 +148,7 @@ Create ONE ultra-realistic studio packshot, square 1:1.
 COMPOSITION
 - Exactly ONE backless bar stool seen FROM THE FRONT BY ONE OF ITS CORNERS, perfectly symmetrical: the stool is turned exactly 45 degrees, one leg points straight at the camera in the center, the two side legs are at equal distance left and right, the fourth leg is hidden behind the front one. We see two sides of the frame equally, with their staggered footrest bars.
 - Centered, fully visible, filling about 75% of the image height.
-- Camera at seat height, level.
+- Camera EXACTLY at the height of the seat top, perfectly level, NOT from above: the top surface of the seat is NOT visible at all, the square seat is seen exactly edge-on as a thin flat band with its two edge faces meeting at the front corner. The footrest bars are seen from their own height, almost as straight lines.
 {STUDIO}
 
 {PRODUIT}
