@@ -1,0 +1,23 @@
+{
+ "goodsId": "608900380260784",
+ "total": 1,
+ "lus": 1,
+ "avis": [
+  {
+   "id": "74815223155947952",
+   "score": 5,
+   "texte": "super tres beau fauteuil",
+   "nom": "ma***88",
+   "date": "le 13 nov. 2026",
+   "variante": "Couleur : PU marron à l'extérieur + blanc crème en lin à l'intérieur",
+   "photos": [],
+   "goodsId": "608900380260784"
+  }
+ ],
+ "similaires_ecartes": 0,
+ "urls": [
+  "https://www.temu.com/fr/api/bg/engels/reviews/similar/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/info"
+ ]
+}
