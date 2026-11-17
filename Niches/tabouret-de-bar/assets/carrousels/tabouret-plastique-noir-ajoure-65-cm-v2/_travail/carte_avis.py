@@ -1,11 +1,11 @@
 # Carte d'avis posée sur le fond de l'image 12.
-# Avis réel de CE modèle, Temu 601099657140716, avis n° 1 de refs/temu-601099657140716/avis.json :
-# « reçu très rapidement , j'en ais déjà acheté 4 et je suis très satisfaite de mon achat, pour le prix ils sont très beaux, le tissu est joli
-# mais comme c'est pour une cuisine j'ai commandé sur TEMUU des housses de protection, je recommande ce produit » — am**ng, 22 déc. 2025,
-# coloris Gris clair, 5 étoiles. Coupé avec […], mots inchangés.
+# Avis réel de CE modèle, Temu 601099685252829, avis n° 4 de refs/temu-601099685252829/avis.json :
+# « Conforme à la photo, c'est de très bonne qualité. » — coloris Noir / 2 pièces (le coloris de la fiche), 5 étoiles, 12 juil. 2025.
+# Avis entier, mots inchangés, sans coupe.
 import sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 FONTS, FOND, OUT = sys.argv[1:4]
+CY0 = int(sys.argv[4]) if len(sys.argv) > 4 else 330
 img = Image.open(FOND).convert('RGB'); W, H = img.size
 NOIR = (40, 28, 18); GRIS = (90, 88, 84); CARTE = (250, 247, 240); ETOILE = (244, 165, 28)
 G = ImageFont.truetype(f'{FONTS}/Gloock-Regular.ttf', 32)
@@ -14,8 +14,10 @@ def D(s, w):
     try: f.set_variation_by_name(w)
     except Exception: pass
     return f
-lignes = ['« très satisfaite', 'de mon achat […]', 'ils sont très beaux,', 'le tissu est joli »']
-cw, ch = 390, 320; cx0 = (W - cw) // 2; cy0 = 330
+lignes = ['« Conforme à la photo,', "c'est de très bonne", 'qualité. »']
+_m = ImageDraw.Draw(Image.new('RGB', (10, 10)))
+cw = max(390, int(max(_m.textlength(l, font=G) for l in lignes)) + 64)   # la carte suit sa plus longue ligne
+ch = 274; cx0 = (W - cw) // 2; cy0 = CY0
 # ombre douce
 om = Image.new('L', (W, H), 0); ImageDraw.Draw(om).rounded_rectangle([cx0 + 6, cy0 + 12, cx0 + cw + 6, cy0 + ch + 12], 28, fill=90)
 om = om.filter(ImageFilter.GaussianBlur(18)); img.paste((0, 0, 0), (0, 0), om)
