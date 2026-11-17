@@ -44,10 +44,10 @@ Les décors suivent la bibliothèque. D5 à D27 servent d'abord ; une fois les 2
 | 13 | `tabouret-simili-gris-chrome-accoudoirs` | 605581544943010 | D18 | en ligne (2026-11-18) |
 | 14 | `tabouret-velours-bordeaux-reglable` | 601099667516774 | D19 | en ligne (2026-11-18) |
 | 15 | `tabouret-simili-cuir-marron` | 601102599222829 | D20 | en ligne (2026-11-18) |
-| 16 | `tabouret-industriel-carre-sans-dossier-lot-4` | 603562541170348 | D21 | en cours (reprise Codex le 18-11) |
+| 16 | `tabouret-industriel-carre-sans-dossier-lot-4` | 603562541170348 | D21 | en ligne (2026-11-18) |
 | 17 | `tabouret-scandinave-coque-blanche-69-cm` | 603735682040120 | D22 | en cours (reprise Codex le 18-11) |
 | 18 | `tabouret-acacia-rond-75-cm` | 604085990334732 | D23 | en cours (reprise Codex le 18-11) |
-| 19 | `tabouret-bois-assise-selle-reglable` | 601099666161500 | D24 | à faire |
+| 19 | `tabouret-bois-assise-selle-reglable` | 601099666161500 | D24 | en cours (lancé le 18-11) |
 | 20 | `tabouret-cannage-rotin-bois-66-cm` | 605638771992879 | D25 | à faire |
 | 21 | `tabouret-pliant-effet-rotin-marron-80-cm` | 603357506816352 | D26 | à faire |
 | 22 | `tabouret-pliant-noir-dossier-60-cm` | 603446023411305 | D27 | à faire |

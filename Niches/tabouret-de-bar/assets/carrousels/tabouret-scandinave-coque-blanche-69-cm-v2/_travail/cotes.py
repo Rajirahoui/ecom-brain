@@ -15,17 +15,17 @@
 from PIL import Image, ImageDraw, ImageFont
 import sys
 
-# --- Coordonnées à relever sur la base générée (balayage des rangs non blancs, comme le gris). None = pas encore mesuré.
-HAUT = None        # y du haut du dossier
-ASSISE = None      # y du dessus de l'assise (coussin), à l'avant, côté droit
-ANNEAU = None      # y du dessus de l'anneau chromé, contre le pied avant droit
-SOL = None         # y du bas du pied avant droit (sol des verticales de droite)
-LARG = None        # (x gauche, x droit, y) de la face avant de l'assise, pour les 38,5 cm
-X_ASSISE_D = None  # x du bord droit de l'assise (départ des tirets des 69 cm)
-X_ANNEAU_D = None  # x du bord droit de l'anneau (départ des tirets des 30 cm)
-X_DOSSIER_D = None # x du bord droit du dossier, à sa hauteur (départ des tirets des 91 cm)
-X_PIED_D = None    # x du pied avant droit au sol (départ des tirets du sol)
-X_30, X_69, X_91 = None, None, None   # x des trois verticales, dans la bande blanche de droite, de gauche à droite
+# --- Coordonnées relevées le 18-11 sur la base générée (balayage des rangs non blancs, comme le gris, puis zoom à la grille).
+HAUT = 98          # y du haut du dossier
+ASSISE = 400        # y du dessus de l'assise (coussin), à l'avant, côté droit (pointe droite du coussin x = 698)
+ANNEAU = 820        # y du dessus de l'anneau chromé, contre le pied avant droit
+SOL = 1138          # y du bas du pied avant droit (sol des verticales de droite)
+LARG = (253, 698, 397)   # (x gauche, x droit, y) : pointes gauche et droite du coussin, pour les 38,5 cm
+X_ASSISE_D = 728    # x du bord droit de l'assise (départ des tirets des 69 cm)
+X_ANNEAU_D = 690    # x du bord droit du pied avant droit à la hauteur de l'anneau (départ des tirets des 30 cm)
+X_DOSSIER_D = 545   # x du bord droit du dossier, à sa hauteur (départ des tirets des 91 cm)
+X_PIED_D = 752      # x du pied avant droit au sol (départ des tirets du sol)
+X_30, X_69, X_91 = 830, 950, 1070   # x des trois verticales, dans la bande blanche de droite, de gauche à droite
 
 
 def mesure(chemin):

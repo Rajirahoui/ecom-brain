@@ -14,6 +14,8 @@
 # - hauteur fixe : voir guide_hauteurs.py.
 # D23 a un îlot (« a wooden island ») : composition du gabarit. Îlot décrit à 104 cm pour une assise à 75 cm (29 cm d'écart).
 # Pour que l'acacia miel ressorte, l'îlot est en bois foncé, du brun des poutres.
+# Image 1 refaite (2e essai) : au 1er essai, la prise avait un point entre les trous et des marques en haut et en bas (type allemand) :
+# une ligne de composition décrit la prise française, comme pour le fond de l'image 12 du métal noir.
 # Option : « python3 ecrire_prompts.py --situation » écrit aussi 12-situation.txt, l'image 12 de secours du brief (§ 3) si la carte
 # d'avis était refusée. Par défaut, on écrit les 11 prompts du gabarit.
 import sys
@@ -60,6 +62,7 @@ COMPOSITION
 - Both stools fully visible from the top of the seat down to the four feet, nothing cropped. Together they fill about 60% of the image width and about 60% of its height, centered.
 - Camera a little above seat height, facing the island, 40 mm lens, f/5.6. The top edge of the island worktop sits about one third down from the top of the image; the two woven pendants and the dark ceiling beams show at the top. The terracotta floor fills the lower quarter.
 - The seats are about 29 cm below the island worktop, like real bar stools at a 104 cm bar-height island: the worktop is clearly higher than the seats.
+- The wall socket on the back wall is FRENCH: a square white plate with a round recessed face, exactly two round holes side by side and ONE small round earth pin sticking out ABOVE them, and nothing else: no dot or pin between the holes, no pin below the holes, no metal clips at the top, bottom or sides (that would be a German socket).
 
 {DECOR}
 
