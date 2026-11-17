@@ -58,7 +58,27 @@ def images_s02():
     return out
 
 
+# 17/11 ~01h45 : avec la référence propre, l'ado est bon (cheveux, sweat), mais Wan invente encore le contenu de l'ardoise (une
+# feuille blanche à fleurs au lieu du dessin bleu). On ne garde donc du rendu que la PERSONNE (silhouette de l'ado ∪ silhouette
+# de la fille), posée sur la vraie vidéo ; la lumière du rendu (plus claire, plus froide) est ramenée à celle de la scène par
+# un gain par couleur mesuré sur le décor commun. Ardoise, décor et caméra = vidéo d'origine.
+def compo():
+    import numpy as np, cv2
+    neuf = images_s02(); avant = bv.images(ENTREE, 0, B - A)
+    out = []
+    for n_, a_ in zip(neuf, avant):
+        sn, sa = bv.silhouette(n_), bv.silhouette(a_)
+        N, O = np.asarray(n_, np.float32), np.asarray(a_, np.float32)
+        decor = cv2.erode(((sn | sa) == 0).astype(np.uint8), np.ones((25, 25), np.uint8)).astype(bool)
+        gain = (O[decor].mean(0) + 1) / (N[decor].mean(0) + 1) if decor.sum() > 5000 else np.ones(3)
+        m = cv2.GaussianBlur(cv2.dilate(sn | sa, np.ones((7, 7), np.uint8)).astype(np.float32), (0, 0), 3)[..., None]
+        out.append(Image.fromarray(np.clip(N * gain * m + O * (1 - m), 0, 255).astype(np.uint8)))
+    np.savez_compressed(ICI / '_travail' / 'v3homme' / 'S02-compo.npz', a0=A, images=np.stack([np.asarray(x) for x in out]))
+    return out
+
+
 if __name__ == '__main__':
     cmd = sys.argv[1] if len(sys.argv) > 1 else ''
     if cmd == 'lancer': print(lancer()); print('engagé', bv.depense(), '/', bv.PLAFOND)
+    elif cmd == 'compo': print(len(compo()), 'images')
     else: print(__doc__)
