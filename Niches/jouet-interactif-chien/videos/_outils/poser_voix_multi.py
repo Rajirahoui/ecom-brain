@@ -20,7 +20,7 @@ import sys
 from pathlib import Path
 
 VIDEOS = Path(__file__).resolve().parent.parent
-GAP_MIN, GAP_BON, AVANCE = 0.28, 0.60, 0.45     # blanc mini, blanc au-delà duquel ça « traîne », avance permise sur la source
+GAP_MIN, GAP_BON, AVANCE = 0.28, 0.40, 0.80     # Raji 17-11 : « ça doit tout le temps parler, être dynamique »     # blanc mini, blanc au-delà duquel ça « traîne », avance permise sur la source
 
 
 def dossier(prise: str) -> Path:
@@ -81,7 +81,7 @@ CREAS = {
         (22.92, [("max-b003", 5), ("max-b003-patch", 4)], None),
         (26.34, [("max-b003", 6), ("max-b003-patch", 5)], None),
         (30.96, [("max-b003", 7), ("max-b003-patch", 6)], None),
-        (35.78, [("max-b003", 8)], None),
+        (35.78, [("max-b003", 8), ("max-b003-l9", 0)], None),
         (38.06, [("max-b003", 9)], L("B003", "v3homme/clips/S20", 1131, 1254)),                                  # S20 face caméra : Grok parle dès 37,70
     ]),
     # B007 = plan P21 de la créa 4 (0 -> 2,17 s) puis la créa 3 depuis son image 121 (4,033 s) : B003 décalée de -1,863 s.
@@ -94,7 +94,7 @@ CREAS = {
         (21.06, [("max-b003", 5), ("max-b003-patch", 4)], None),
         (24.48, [("max-b003", 6), ("max-b003-patch", 5)], None),
         (29.10, [("max-b003", 7), ("max-b003-patch", 6)], None),
-        (33.92, [("max-b003", 8)], None),
+        (33.92, [("max-b003", 8), ("max-b003-l9", 0)], None),
         (36.20, [("max-b003", 9)], L("B003", "v3homme/clips/S20", 1075, 1198)),                                  # S20 face caméra (37,74 - 1,863)
     ]),
     "B004": dict(duree=41.833, lignes=[
@@ -167,7 +167,7 @@ def placer(creat, choix):
         if out and gap < GAP_MIN - 0.02:
             cout += 100 * (GAP_MIN - gap)              # chevauchement : interdit
         if out and gap > GAP_BON:
-            cout += 2.0 * (gap - GAP_BON)              # blanc qui traîne
+            cout += 8.0 * (gap - GAP_BON)              # blanc qui traîne
         cout += 0.6 * max(0.0, pos - src)              # retard sur la source
         cout -= 0.15 * k * (versions[k][0].endswith(("patch", "v2")))  # préférer la version plus fidèle à égalité
         out.append([prise, t0, t1, round(pos, 3), txt] + ([wav, round(d, 3)] if wav else [])); fin_prec = pos + d
@@ -179,6 +179,25 @@ def placer(creat, choix):
 def meilleur(creat):
     opts = [range(len(v)) for _, v, _ in CREAS[creat]["lignes"]]
     return min((placer(creat, ch) for ch in itertools.product(*opts)), key=lambda r: r[0])
+
+
+def etaler(creat, pieces):
+    """Le blanc qui reste avant une phrase calée sur les lèvres (ou avant la fin) est réparti sur tous les blancs de la série
+    de phrases libres qui la précède : aucun trou d'une seconde, la voix parle tout le temps (Raji 17-11)."""
+    dur = lambda p: p[6] if len(p) > 5 else p[2] - p[1]
+    fixes = [i for i, p in enumerate(pieces) if len(p) > 5] + [len(pieces)]
+    debut_serie = 0
+    for k in fixes:
+        serie = [i for i in range(debut_serie, k) if len(pieces[i]) <= 5 and i > 0]
+        if serie:
+            fin_serie = pieces[serie[-1]][3] + dur(pieces[serie[-1]])
+            limite = pieces[k][3] if k < len(pieces) else CREAS[creat]["duree"] - 0.10
+            reste = limite - fin_serie - (GAP_MIN if k < len(pieces) else 0.0)
+            if reste > 0.05 and k < len(pieces):
+                for r, i in enumerate(serie, 1):
+                    pieces[i][3] = round(pieces[i][3] + reste * r / (len(serie) + 1), 3)
+        debut_serie = k + 1
+    return pieces
 
 
 def rendu(creat, pieces):
@@ -215,6 +234,7 @@ def rendu(creat, pieces):
 def main():
     creat = sys.argv[1]
     cout, pieces = meilleur(creat)
+    pieces = etaler(creat, pieces)
     D = VIDEOS / f"{creat}-ardoise/_travail/voix"
     fin = 0.0
     for p in pieces:
