@@ -16,11 +16,12 @@ COIN_A = None    # (x, y) coin ARRIÈRE (le plus haut) du dessus de l'assise
 COIN_D = None    # (x, y) coin DROIT du dessus de l'assise
 PIED_G = None    # (x, y) bas du pied gauche (sous COIN_G)
 PIED_P = None    # (x, y) bas du pied le plus proche (celui sous le coin avant)
-BARRE_P = None   # y du dessous du barreau repose-pieds le plus bas, mesuré juste à droite du pied le plus proche
+X23 = None       # x de la cote 23 cm : bord droit du pied le plus proche + 60 px (dans le vide entre ce pied et le suivant)
+BARRE_P = None   # y du dessous du barreau repose-pieds le plus bas, mesuré dans la colonne X23
 DECAL = 46       # écart entre les bords de l'assise et les cotes obliques, en px
 from PIL import Image, ImageDraw, ImageFont
 import sys, math
-assert None not in (COIN_G, COIN_A, COIN_D, PIED_G, PIED_P, BARRE_P), "mesurer les coordonnées d'abord (voir l'en-tête)"
+assert None not in (COIN_G, COIN_A, COIN_D, PIED_G, PIED_P, X23, BARRE_P), "mesurer les coordonnées d'abord (voir l'en-tête)"
 base = Image.open(sys.argv[1]).convert('RGB')
 d = ImageDraw.Draw(base)
 F = ImageFont.truetype('/System/Library/Fonts/Avenir Next.ttc', 34, index=5)  # Medium
@@ -69,6 +70,5 @@ xv = min(COIN_G[0], PIED_G[0]) - 70
 tirets(COIN_G[0] - 10, COIN_G[1], xv - 14, COIN_G[1]); tirets(PIED_G[0] - 10, PIED_G[1], xv - 14, PIED_G[1])
 verticale(xv, COIN_G[1], PIED_G[1], '72 cm')
 # 23 cm : repose-pieds, du sol au dessous du barreau, juste à droite du pied le plus proche
-xr = PIED_P[0] + 46
-verticale(xr, BARRE_P, PIED_P[1], '23 cm', tick=10)
+verticale(X23, BARRE_P, PIED_P[1], '23 cm', tick=10)
 base.save(sys.argv[2])
