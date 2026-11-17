@@ -13,6 +13,8 @@ Ce sont les règles apprises en produisant des centaines de pubs. Tu peux en ajo
 - **Tout est refait en IA.** On ne livre jamais un morceau de la vidéo du concurrent.
 - **Personnes = avatars IA.** Chaque personne de la source est remplacée par un avatar IA créé pour l'occasion (planche personnage). On ne copie jamais le visage d'une vraie personne et on ne floute jamais.
 - **Aucun logo, marque ou offre du concurrent** ne reste dans l'image.
+- **Le texte aussi, à l'identique** (Raji, 17-11, B001) : la voix dit la traduction fidèle de ce que dit la source, phrase par phrase, promo comprise si elle est vraie chez nous. On ne remplace pas une phrase par une autre idée. Seule exception : raccourcir pour tenir dans la fenêtre du plan.
+- **Les sous-titres aussi, à l'identique** (Raji, 17-11, B001) : même style que la source (police la plus proche mesurée, taille, couleur, contour, position, animation). Cela remplace le § 5 quand on reproduit une pub.
 
 ## 3. Réalisme
 - **Humains ultra réalistes** : rendu « photo iPhone », vraie peau, mains justes, lumière naturelle. Zéro aspect IA (peau cireuse, doigts en trop, regards vides). En cas de doute, omar recale.
@@ -44,7 +46,7 @@ Ce sont les règles apprises en produisant des centaines de pubs. Tu peux en ajo
 - Pas d'attribut personnel adressé au spectateur : « your » ou « vous » + maladie, médicament, âge, religion, poids. On parle à la 1re personne (« moi, j'ai… ») ou à la 3e personne.
 - Pas d'avant / après sur le corps ou la santé, pas de fausse urgence (fausse rupture de stock, compte à rebours bidon).
 - Pas de faux média (fausse une de journal, faux logo de chaîne TV).
-- Mention « Dramatisation » ou « acteurs IA » en petit quand c'est joué.
+- Mention « Dramatisation » ou « acteurs IA » en petit quand c'est joué. **Exception** : quand on reproduit une pub qui n'en a pas, on ne l'ajoute pas (Raji l'a fait retirer de B001 le 17-11).
 - Si une règle force à adoucir le visuel du problème, **on propose la version prudente À CÔTÉ de la version forte**, jamais à la place sans le dire.
 
 ## 9. Site Shopify
