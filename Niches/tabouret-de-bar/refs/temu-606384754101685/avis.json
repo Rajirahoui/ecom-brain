@@ -1,0 +1,23 @@
+{
+ "goodsId": "606384754101685",
+ "total": 1,
+ "lus": 1,
+ "avis": [
+  {
+   "id": "74640160792284597",
+   "score": 5,
+   "texte": "",
+   "nom": "Di***en",
+   "date": "le 6 juin 2026",
+   "variante": "Blanc & Gris Foncé",
+   "photos": [],
+   "goodsId": "606384754101685"
+  }
+ ],
+ "similaires_ecartes": 0,
+ "urls": [
+  "https://www.temu.com/fr/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/similar/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/info"
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "goodsId": "603774605180963",
+ "total": 2,
+ "lus": 2,
+ "avis": [
+  {
+   "id": "74713873889935395",
+   "score": 5,
+   "texte": "",
+   "nom": "ca***ne",
+   "date": "le 12 août 2026",
+   "variante": "Jaune",
+   "photos": [],
+   "goodsId": "603774605180963"
+  },
+  {
+   "id": "74543209589555235",
+   "score": 5,
+   "texte": "",
+   "nom": "68***05",
+   "date": "le 10 mars 2026",
+   "variante": "Noir brillant",
+   "photos": [],
+   "goodsId": "603774605180963"
+  }
+ ],
+ "similaires_ecartes": 0,
+ "urls": [
+  "https://www.temu.com/fr/api/bg/engels/reviews/similar/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/info"
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "url": "https://www.temu.com/fr/tabouret-de-bar-pivotant-et-relevable-tabouret-de-bar-avec--en-cuir-pu-si%C3%A8ge-moderne-%C3%A0-hauteur-de-comptoir-convient-aux--de-cuisine-g-607644706260976.html",
+ "goodsId": 607644706260976,
+ "name": "Tabouret de bar pivotant et relevable, tabouret de bar avec dossier en PU, siège moderne à hauteur de comptoir, convient aux îlots de cuisine",
+ "price": "66,85€-67,32€",
+ "sold": "60 ventes",
+ "gallery": [
+  "https://img.kwcdn.com/product/fancy/2930f58d-983e-4c10-b02c-566065dacc68.jpg",
+  "https://img.kwcdn.com/product/fancy/5a176adc-deb0-4871-8046-a03c92b23e70.jpg",
+  "https://img.kwcdn.com/product/fancy/60c37862-6b69-4856-bc4f-1f317f99c3b0.jpg",
+  "https://img.kwcdn.com/product/fancy/1427e5e9-b80e-4168-838e-4868fb11f3a5.jpg",
+  "https://img.kwcdn.com/product/fancy/ce3e1ffb-1f29-4a32-b7bd-9dd3bd658374.jpg",
+  "https://img.kwcdn.com/product/fancy/6547dab7-9925-4bbd-a2eb-801142457ca3.jpg",
+  "https://img.kwcdn.com/product/fancy/ed3a9358-2572-448a-9204-eb466546c656.jpg",
+  "https://img.kwcdn.com/product/fancy/46c9e050-5e0e-4527-b727-347e32fe929f.jpg",
+  "https://img.kwcdn.com/product/fancy/39cad120-4b89-4ad7-936c-fb03f55bcaff.jpg",
+  "https://img.kwcdn.com/product/fancy/3cf187d0-1c25-47e7-8921-56fee4a795cb.jpg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Métal"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Contemporain"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Non"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Marque",
+   "values": [
+    "LIUSHADUOLA"
+   ],
+   "refPid": 1960,
+   "referenceId": 1000002904006
+  },
+  {
+   "key": "Assemblé ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 6495,
+   "referenceId": 0
+  },
+  {
+   "key": "Niveau de ressort à gaz",
+   "values": [
+    "Niveau 3"
+   ],
+   "refPid": 7973,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "37MXW60WV2"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "Guangdong, China"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "img": "https://img.kwcdn.com/product/fancy/ce3e1ffb-1f29-4a32-b7bd-9dd3bd658374.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/ec67b9e5-b78a-4ed7-83ca-3ada5538f245.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/358f998f-e612-4cb4-b477-bd59d75566dc.jpg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:【Noir】",
+   "price": "67,32€",
+   "stock": 6
+  },
+  {
+   "spec": "Couleur:Orange",
+   "price": "66,85€",
+   "stock": 6
+  },
+  {
+   "spec": "Couleur:Gris",
+   "price": "66,98€",
+   "stock": 2
+  },
+  {
+   "spec": "Couleur:Blanc",
+   "price": "67,20€",
+   "stock": 4
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 7104,
+  "boutique_score": 4.7
+ },
+ "reviews": []
+}
