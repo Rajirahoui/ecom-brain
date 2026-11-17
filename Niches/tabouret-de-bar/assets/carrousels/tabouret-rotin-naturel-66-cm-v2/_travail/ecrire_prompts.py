@@ -5,6 +5,7 @@
 # tabouret à coque tressée sur quatre pieds en acier noir. Profil strict renforcé comme le rouge et le scandinave (image 6),
 # coupe à droite de l'image 7 renforcée comme le scandinave.
 # Image 4, essai 1 : rotin ambré et tacheté (canne naturelle), plus foncé que les photos de clients ; couleur et stries précisées.
+# Fond 12 : 3 essais avec la consigne précisée, prise toujours ratée (marques en haut et en bas) : prise remplacée en PIL (_travail/prise_francaise.py).
 # Image 1, essai 1 : prise ronde à griffes de terre en haut et en bas (allemande) ; consigne de prise précisée (type E, broche en haut).
 # D17 a un îlot (terrazzo) : composition du gabarit. Hauteur d'îlot 95 cm : assise fixe 66 cm + 25 à 30 cm = plan de 91 à 96 cm.
 from pathlib import Path

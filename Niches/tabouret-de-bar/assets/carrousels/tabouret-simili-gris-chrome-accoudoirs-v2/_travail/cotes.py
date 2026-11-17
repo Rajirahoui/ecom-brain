@@ -45,9 +45,9 @@ def oblique(x1, y1, x2, y2, txt, tick=14):
     etiquette((x1 + x2) / 2, (y1 + y2) / 2, txt)
 
 # 30 cm : hauteur du dossier au-dessus de l'assise
-tirets(126, 161, 420, 161); tirets(126, 511, 245, 511); verticale(140, 161, 511, '30 cm')
+tirets(104, 161, 420, 161); tirets(104, 511, 245, 511); verticale(118, 161, 511, '30 cm')
 # 43 cm : largeur de l'assise, parallèle à la face avant
-tirets(445, 675, 445, 728); tirets(786, 595, 786, 648); oblique(445, 712, 786, 632, '43 cm')
+tirets(445, 675, 445, 768); tirets(786, 595, 786, 688); oblique(445, 752, 786, 672, '43 cm')
 # 55 à 76 cm : hauteur d'assise
 tirets(788, 548, 880, 548); verticale(888, 548, SOL, '55 à 76 cm')
 # 92 à 113 cm : hauteur totale
@@ -55,5 +55,5 @@ tirets(520, 161, 1050, 161); verticale(1058, 161, SOL, '92 à 113 cm')
 # 41 cm : socle
 tirets(290, 1070, 290, 1210); tirets(675, 1070, 675, 1210); horizontale(290, 675, 1196, '41 cm')
 # sol
-tirets(126, SOL, 1058, SOL, dash=4, gap=8)
+tirets(104, SOL, 1058, SOL, dash=4, gap=8)
 base.save(sys.argv[2])
