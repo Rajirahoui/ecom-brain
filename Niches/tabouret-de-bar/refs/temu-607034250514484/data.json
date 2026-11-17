@@ -1,0 +1,120 @@
+{
+ "url": "https://www.temu.com/fr/euupe-2-tabourets-pliants-29-5-pouces-tabourets-de-bar-pliants-avec--rembourr%C3%A9-rembourr%C3%A9-tabourets-de-bar-de-comptoir-portables-pour-camping-cuisine-bureau-%C3%A0-domicile-blanc-g-607034250514484.html",
+ "goodsId": 607034250514484,
+ "name": "EUUPE 2 tabourets pliants, tabourets de bar pliants de 74,93 cm avec dossier rembourré, tabourets de bar portables pour camping, cuisine, maison, bureau (blanc)",
+ "price": "97,71€",
+ "sold": 0,
+ "gallery": [
+  "https://img.kwcdn.com/product/open/c831f60958c64bf7ba838b34c97bb6f6-goods.jpeg",
+  "https://img.kwcdn.com/product/open/113a10c139134422a6b208d0cecdf134-goods.jpeg",
+  "https://img.kwcdn.com/product/open/f0443d0bb63641eebff92678978520f3-goods.jpeg",
+  "https://img.kwcdn.com/product/open/273e301d89db44fe9071b9318a500302-goods.jpeg",
+  "https://img.kwcdn.com/product/open/e36b48ab90de4f77bae9817df9759696-goods.jpeg",
+  "https://img.kwcdn.com/product/open/bdcd0341cb5d4db2ad9cdb0d41fbcc86-goods.jpeg",
+  "https://img.kwcdn.com/product/open/d9692d49dd4a4ee5b26f672deeab2b97-goods.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Autre matériel"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 0,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Col carré"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 0
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 0
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Non"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 0,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Marque",
+   "values": [
+    "DEINUNGEN"
+   ],
+   "refPid": 1960,
+   "referenceId": 1000004527011,
+   "enhanceDisplay": 0
+  },
+  {
+   "key": "Couleur",
+   "values": [
+    "Bleu"
+   ],
+   "refPid": 63,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 0
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "53MG662X0Q"
+   ],
+   "copyable": 1,
+   "customProperty": 2,
+   "enhanceDisplay": 0
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "HK"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "text": "Description du produit"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/273e301d89db44fe9071b9318a500302-goods.jpeg"
+  },
+  {
+   "text": "Diamètre de la pipe : 22.65mm/0.89in"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:Blanc",
+   "price": "97,71€",
+   "stock": 5
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 954,
+  "boutique_score": 4.7
+ },
+ "reviews": []
+}

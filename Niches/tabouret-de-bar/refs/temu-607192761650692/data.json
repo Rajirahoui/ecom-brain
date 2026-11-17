@@ -1,0 +1,134 @@
+{
+ "url": "https://www.temu.com/fr/tabourets-de-bar-pliants-avec--et--pieds-chaise-haute-avec-cadre-en-m%C3%A9tal-pour-patio-jardin-ensemble-de-2-g-607192761650692.html",
+ "goodsId": 607192761650692,
+ "name": "Tabourets de bar pliants avec dossier et repose-pieds, chaise haute avec cadre en métal pour patio, jardin, ensemble de 2",
+ "price": "131,07€",
+ "sold": 0,
+ "gallery": [
+  "https://img.kwcdn.com/product/open/2629ff9bcea8456f87094cd40bf8373f-goods.jpeg",
+  "https://img.kwcdn.com/product/open/476f0f4be4c04a5981401bd80cd41d71-goods.jpeg",
+  "https://img.kwcdn.com/product/open/6731bab793c348e080e1d0e2d21f96ad-goods.jpeg",
+  "https://img.kwcdn.com/product/open/cf67e858b7db4fa3975032f7aabd7b87-goods.jpeg",
+  "https://img.kwcdn.com/product/open/dc74602c89904a72b9852ea6f321216b-goods.jpeg",
+  "https://img.kwcdn.com/product/open/2629ff9bcea8456f87094cd40bf8373f-goods.jpeg",
+  "https://img.kwcdn.com/product/open/19250a47b73c4d92a138f1839954b377-goods.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Métal"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Moderne"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Non"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Assemblé ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 6495,
+   "referenceId": 0
+  },
+  {
+   "key": "Niveau de ressort à gaz",
+   "values": [
+    "Sans tige de levage de gaz"
+   ],
+   "refPid": 7973,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "4KM5162073"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "HK"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "img": "https://img.kwcdn.com/product/open/311d6cf97c194982b0dc2954ef9328db-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/0706a24c7db841bfb1fdc7384ed136d7-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/22ae79d8bdc44a3d99d1cdecdd912928-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/1c35ab223af841ecb92c70bfe9ca15c1-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/e8e368f8f9fd433e92e0a94f63e63a57-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/fb3e1c61636f4c7c930bd19430fd2046-goods.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:S6453",
+   "price": "131,07€",
+   "stock": 39
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 43,
+  "boutique_score": 4.5
+ },
+ "reviews": []
+}

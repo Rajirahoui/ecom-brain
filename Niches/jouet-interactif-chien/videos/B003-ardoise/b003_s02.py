@@ -82,3 +82,40 @@ if __name__ == '__main__':
     if cmd == 'lancer': print(lancer()); print('engagé', bv.depense(), '/', bv.PLAFOND)
     elif cmd == 'compo': print(len(compo()), 'images')
     else: print(__doc__)
+
+
+# 17/11 ~02h : Raji : « la scène est très bien, le seul problème est que le produit a changé ; il ne faut pas que la scène réelle
+# change, juste le mannequin ». Collages (personne sur la vraie scène, puis vraie ardoise sur Wan) ratés : scène trop sombre,
+# détourage qui déborde. -> Wan 2.7 Video Edit (l'outil qui garde la vidéo et ne change que la personne), sur la vraie vidéo
+# sans sous-titres, avec la référence PROPRE de l'ado (de dos, cheveux visibles) et la consigne ADO3 de la créa 3.
+SORTIE_EDIT = ICI / '_travail' / 'v3homme' / 'S02-videoedit.mp4'
+
+
+def lancer_edit():
+    import b003_edit as be
+    cout = 48.0
+    if bv.depense() + cout > bv.PLAFOND: return f'REFUS budget ({bv.depense():g} + {cout:g} > {bv.PLAFOND:g})'
+    consigne = (be.DEBUT + be.ADO3 + " The LED drawing board, its stand, its glowing frame and the drawing on it are the real product: "
+                "they stay exactly as in the original video, never replaced by paper, a book or another drawing." + be.FIN)
+    entree = {'video_url': bv.televerser_video(ENTREE), 'prompt': consigne, 'negative_prompt': be.NEGATIF, 'resolution': '720p',
+              'duration': 0, 'audio_setting': 'origin', 'prompt_extend': False, 'watermark': False,
+              'reference_image': b002.televerser(REF)}
+    rep = b002.api('https://api.kie.ai/api/v1/jobs/createTask', {'model': 'wan/2-7-videoedit', 'input': entree})
+    if rep.get('code') != 200: return f'REFUS kie {rep.get("code")} {rep.get("msg")}'
+    t = rep['data']['taskId']
+    bv.noter({'date': datetime.now().isoformat(timespec='seconds'), 'tache': t, 'quoi': 'S02-videoedit', 'estime': cout})
+    b002.journaliser({'date': datetime.now().isoformat(timespec='seconds'), 'taskId': t, 'alias': 'wan/2-7-videoedit',
+                      'model': 'wan/2-7-videoedit', 'type': 'video', 'cout_estime': cout, 'projet': 'TDN-B003-v3', 'plan': 'S02'})
+    for _ in range(240):
+        time.sleep(30)
+        d = b002.api(f'https://api.kie.ai/api/v1/jobs/recordInfo?taskId={t}')['data']
+        if d.get('state') == 'success':
+            urllib.request.urlretrieve(json.loads(d['resultJson'])['resultUrls'][0], SORTIE_EDIT)
+            bv.noter({'tache': t, 'reel': d.get('creditsConsumed')}); return f"S02 Video Edit : OK {d.get('creditsConsumed')} cr"
+        if d.get('state') == 'fail':
+            bv.noter({'tache': t, 'reel': d.get('creditsConsumed')}); return f"S02 Video Edit : ÉCHEC {d.get('failMsg')}"
+    return 'S02 Video Edit : délai dépassé'
+
+
+if __name__ == '__main__' and sys.argv[1:2] == ['edit']:
+    print(lancer_edit()); print('engagé', bv.depense(), '/', bv.PLAFOND)
