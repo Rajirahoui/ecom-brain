@@ -77,6 +77,7 @@
           <ul>{%- for type in shop.enabled_payment_types -%}<li>{{ type | payment_type_svg_tag }}</li>{%- endfor -%}</ul>
         </div>
       {%- endform -%}
+      {% render 'tdn-reassurance', mode: 'fiche' %}
 
       <div class="tdn-onglets">
         <details><summary>{{ s.onglet_1 }}<span aria-hidden="true">+</span></summary><div>{% if s.onglet_1_texte != blank %}{{ s.onglet_1_texte }}{% else %}{{ product.description }}{% endif %}</div></details>

@@ -1,0 +1,47 @@
+{%- comment -%}
+  Réassurance (Raji, 17/11) : fiche produit (sous « Paiement sécurisé ») et panier (tiroir + page, sous « Paiement »).
+  Uniquement des faits vérifiés le 17/11 :
+  - avis : 4,8/5 sur 180 avis lus sur la fiche AliExpress de la même ardoise (section « Tildane · Avis ») ;
+  - livraison offerte dès 70 € : tarif « Standard » 0 € à partir de 70 € (zones d'expédition) ; suivi envoyé par e-mail (politique d'expédition) ;
+  - retours gratuits sous 14 jours : politique de retour, « les frais d'expédition du retour sont à notre charge » ;
+  - paiement sécurisé : paiement Shopify (Shop Pay, Apple Pay, Google Pay, cartes).
+  Changer un fait ici = le changer aussi dans la politique ou les réglages de la boutique.
+  @param mode : 'fiche' (grille 2 × 2, lien vers les avis) ou 'panier' (liste compacte)
+{%- endcomment -%}
+{%- liquid
+  assign m = mode | default: 'panier'
+  assign lien_avis = ''
+  if m == 'fiche'
+    assign lien_avis = '#avis-tildane'
+  endif
+-%}
+<ul class="tdn-rea tdn-rea--{{ m }}" role="list">
+  <li>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/></svg>
+    <span>{% if lien_avis != blank %}<a href="{{ lien_avis }}">{% endif %}<strong>4,8/5</strong> sur 180 avis{% if lien_avis != blank %}</a>{% endif %}</span>
+  </li>
+  <li>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7zM6.5 18.5a1.5 1.5 0 1 0 0-.01M17.5 18.5a1.5 1.5 0 1 0 0-.01"/></svg>
+    <span><strong>Livraison suivie</strong>, offerte dès 70 €</span>
+  </li>
+  <li>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4"/></svg>
+    <span><strong>Retours gratuits</strong> sous 14 jours</span>
+  </li>
+  <li>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 10V8a6 6 0 0 1 12 0v2M5 10h14v10H5zM12 14v3"/></svg>
+    <span><strong>Paiement sécurisé</strong></span>
+  </li>
+</ul>
+<style>
+  .tdn-rea{list-style:none;margin:0;padding:0;display:grid;gap:10px;font-family:inherit;color:#171717}
+  .tdn-rea li{display:flex;align-items:center;gap:10px;font-size:13.5px;line-height:1.35;margin:0}
+  .tdn-rea svg{flex:none;width:20px;height:20px;fill:none;stroke:#315e49;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .tdn-rea li:first-child svg{fill:#315e49}
+  .tdn-rea strong{font-weight:700}
+  .tdn-rea a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+  .tdn-rea--fiche{grid-template-columns:1fr 1fr;gap:12px 16px;margin:16px 0 4px;padding:16px 18px;background:#F3EBDD;border-radius:12px}
+  .tdn-rea--panier{width:100%;box-sizing:border-box;margin-top:14px;padding:14px 16px;background:#F1F4EE;border:1px solid #d6e0d7;border-radius:10px;gap:8px}
+  .tdn-rea--panier li{font-size:12.5px}
+  @media(max-width:600px){.tdn-rea--fiche{grid-template-columns:1fr}}
+</style>
