@@ -1,4 +1,6 @@
-# Guide « quelle hauteur d'assise » pour le tabouret tissu gris clair, réglable de 62 à 84 cm (Temu 601099657140716).
+# Guide « quelle hauteur d'assise » pour le tabouret pivotant velours marron à accoudoirs, réglable de 53 à 73 cm (Temu 601101906944196).
+# Il ne monte pas assez pour une table haute de 105 cm : panneaux îlot (90 cm) et bar (100 cm), comme le noir pivotant
+# (même plage 53-73) et le plan conseillé de la fiche (80 à 100 cm).
 # Silhouette = masque de 06-profil.png ; colonne raccourcie pour l'assise basse.
 import sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
@@ -22,14 +24,14 @@ for y in range(H):
     for x in range(W):
         if fp[x, y] != (255, 0, 255): mp[x, y] = 255
 m = m.filter(ImageFilter.MedianFilter(5))
-bb = m.getbbox(); TOP, SOL = bb[1], 1228          # sol = bas du socle (mesuré sur 06-profil.png)
-SEAT = 370                                         # dessus de l'assise
-K = (SOL - SEAT) / 84.0                            # px par cm : la photo = assise au plus haut
+bb = m.getbbox(); TOP, SOL = bb[1], 1222          # sol = bas du socle (mesuré sur 06-profil.png)
+SEAT = 405                                         # dessus de l'assise (haut du bourrelet avant)
+K = (SOL - SEAT) / 73.0                            # px par cm : la photo = assise au plus haut
 
-# Colonne seule, sans levier ni repose-pieds : 645-820 (sous le levier) puis 905-1075 (sous le repose-pieds).
-ZONES = [(645, 820), (905, 1075)]
+# Colonne seule, sans levier ni repose-pieds : 630-845 (sous le levier) puis 905-1080 (sous le repose-pieds).
+ZONES = [(630, 845), (905, 1080)]
 def silhouette(assise_cm):
-    retire = int(round((84 - assise_cm) * K))
+    retire = int(round((73 - assise_cm) * K))
     morceaux, debut = [], TOP
     for a, b in ZONES:
         if retire <= 0: break
@@ -82,9 +84,9 @@ def panneau(x0, x1, plan_cm, assise_cm, plage_assise, titre, sous_titre):
     d.text((x0 + 28, 944), titre, font=f1, fill=CREME)
     w = d.textlength(sous_titre, font=f2); d.text((x1 - 28 - w, 956), sous_titre, font=f2, fill=CREME)
 
-panneau(50, 602, 90, 64, '62 à 65 cm', 'Îlot', "plan d'environ 90 cm")
-panneau(652, 1204, 105, 78, '75 à 80 cm', 'Table haute', "plan d'environ 105 cm")
-centre('Ce tabouret se règle de 62 à 84 cm : il convient aux deux.', 1030, D(28, 'Medium'))
+panneau(50, 602, 90, 62, '60 à 65 cm', 'Îlot', "plan d'environ 90 cm")
+panneau(652, 1204, 100, 72, '70 à 73 cm', 'Bar', "plan d'environ 100 cm")
+centre('Ce tabouret se règle de 53 à 73 cm : pour un plan de 80 à 100 cm.', 1030, D(28, 'Medium'))
 # logo de la boutique, comme dans l'en-tête du thème (.logo2) : LE / Tabouret / DE BAR
 def espace(txt, f, y, track):
     w = sum(d.textlength(c, font=f) for c in txt) + track * (len(txt) - 1); x = (S - w) / 2

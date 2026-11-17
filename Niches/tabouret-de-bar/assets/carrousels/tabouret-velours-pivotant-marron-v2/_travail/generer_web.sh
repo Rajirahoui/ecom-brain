@@ -1,13 +1,14 @@
 #!/bin/bash
 # generer_web.sh <nom1> [nom2 ...] : génère les images dans ChatGPT web (Chrome robot 9444), une après l'autre.
-# Copie du kit du vert (../../tabouret-coussins-tissu-vert-v2/_travail/generer_web.sh), références du gris.
-D="/Users/redle/Desktop/Ecom Brain/Niches/tabouret-de-bar/assets/carrousels/tabouret-tissu-lin-gris-clair-v2"
+# SECOURS seulement (Codex en « usage limit »). Copie du kit du gris, références du marron ;
+# gpt_image_web.mjs = version corrigée du rouge (referme son onglet même en cas d'erreur).
+D="/Users/redle/Desktop/Ecom Brain/Niches/tabouret-de-bar/assets/carrousels/tabouret-velours-pivotant-marron-v2"
 cd "$D"
-R3="refs/1-produit-fournisseur.jpg refs/2-client-profil.jpeg refs/3-client-coutures.jpeg"
+R3="refs/1-produit-fournisseur.jpg refs/2-client-couleur.jpeg refs/3-client-losanges.jpeg"
 for n in "$@"; do
   case "$n" in
     09-dos|10-gros-plan-dos) refs="$R3 refs/4-client-dos.jpeg" ;;
-    04-macro-tissu) refs="refs/3-client-coutures.jpeg refs/6-client-matiere.jpeg" ;;
+    04-macro-velours) refs="refs/3-client-losanges.jpeg refs/6-client-matiere.jpeg" ;;
     *) refs="$R3" ;;
   esac
   case "$n" in 03-cotes-base|12-fond-avis) out="_travail/$n.png" ;; *) out="$n.png" ;; esac
