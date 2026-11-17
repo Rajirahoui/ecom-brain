@@ -23,7 +23,7 @@ STUDIO = """- Seamless pure white studio background, no floor line, no props, no
 - 85 mm lens, f/11, everything sharp."""
 REGLES = "RULES\nNo text, no numbers, no logo, no watermark, no person.\n" + FINI
 DECOR = """THE KITCHEN (decor D3, "Bois cannelé miel")
-Kitchen island with a fluted honey-oak front and a thick white quartz worktop, a warm beige plastered wall behind with a low oak shelf, two wooden cutting boards leaning against the wall, wide oak floorboards with a plain skirting board, one white wall socket on the side of the island. On the island worktop, only two objects: a sand-colored stoneware vase with a few dried olive branches and a small glass carafe of water. No food anywhere.
+Kitchen island with a fluted honey-oak front and a thick white quartz worktop, a warm beige plastered wall behind with a low oak shelf, two wooden cutting boards leaning against the wall, wide oak floorboards with a plain skirting board, one white French wall socket (round, with two round holes, European style) on the side of the island. On the island worktop, only two objects: a sand-colored stoneware vase with a few dried olive branches and a small glass carafe of water. No food anywhere.
 Warm afternoon light from an off-frame source on the left, soft long shadows of the stools on the floor."""
 DEHORS = """RULES
 Interior only. No window showing the outside, no glazed door, no balcony, no garden, no street, no sky. Any window in frame is covered by an opaque sheer or a lowered blind. Daylight enters as an off-frame source only. No exterior reflected anywhere.
