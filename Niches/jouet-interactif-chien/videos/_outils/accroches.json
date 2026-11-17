@@ -41,7 +41,8 @@
       "[intrigued] Regarde ce qui se passe dans le noir…",
       "[happy] Une raison lumineuse de poser l'écran.",
       "[excited] Le cadeau qu'ils vont adorer à Noël !"
-    ]
+    ],
+    "ecartee": 1
   },
   "B005": {
     "voix": "Max - Charismatic & Friendly",
