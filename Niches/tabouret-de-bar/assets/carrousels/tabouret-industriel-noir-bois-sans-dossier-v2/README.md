@@ -63,6 +63,6 @@ Ces 12 images remplacent les 9 du v1 sur `tabouret-de-bar-industriel-noir-et-boi
 - Vérifié sur la boutique (`/products/tabouret-de-bar-industriel-noir-et-bois-lot-de-2.json`) : 12 images, première image avec le texte alternatif « Deux tabourets de bar industriels noir et bois vieilli devant un îlot en enduit blanc, crédence en zellige vert ».
 - Les textes alternatifs sont dans la clé `alts` de `fiches-produits/tabouret-industriel-noir-bois-sans-dossier.json`, qui pointe désormais vers ce dossier (`carrousel`).
 
-Les copies de ce produit (registre `fiches-produits/_copies.md`) gardent le v1 pour l'instant.
+Les 2 copies de ce produit (`tabouret-industriel-noir-bois-sans-dossier--noir` et `--vintage`, registre `fiches-produits/_copies.md`) gardent le v1 pour l'instant.
 
 Planche : `planche-contact.jpg`.
