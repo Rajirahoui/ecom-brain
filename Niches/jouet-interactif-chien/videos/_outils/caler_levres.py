@@ -20,7 +20,7 @@ import subprocess
 from pathlib import Path
 
 FPS_V, FPS_C = 30, 24
-VMIN, VMAX = 0.85, 1.25          # ralenti / accéléré au plus de 15 % / 25 %
+VMIN, VMAX = 0.80, 1.25          # ralenti / accéléré au plus de 15 % / 25 %
 
 
 def _norm(w):
@@ -93,7 +93,7 @@ def caler(prise, mots_prise, t0, t1, clip, a, b, sortie):
         if cible:
             f = min(VMAX, max(VMIN, (e - s) / cible))           # vitesse bornée : au-delà ça s'entend
             reste = cible - (e - s) / f
-            if reste > 0: avant, apres = 0.6 * reste, 0.4 * reste   # groupe plus court que la bouche : petit blanc autour
+            if reste > 0: avant, apres = 0.35 * reste, 0.65 * reste   # groupe plus court que la bouche : petit blanc autour
         facteurs.append(round(f, 2))
         filtres.append(f"[0:a]atrim=start={s:.3f}:end={e:.3f},asetpts=PTS-STARTPTS,{_tempo(f)},"
                        f"adelay={int(avant * 1000)}:all=1,apad=pad_dur={apres:.3f}[s{i}]")

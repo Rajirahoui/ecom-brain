@@ -20,7 +20,8 @@ import sys
 from pathlib import Path
 
 VIDEOS = Path(__file__).resolve().parent.parent
-GAP_MIN, GAP_BON, AVANCE = 0.28, 0.40, 0.80     # Raji 17-11 : « ça doit tout le temps parler, être dynamique »     # blanc mini, blanc au-delà duquel ça « traîne », avance permise sur la source
+GAP_CIBLE, RALENTI_MAX = 0.22, 1.08   # blancs NOMINAUX : chaque morceau garde ~0,15 s de souffle, le blanc entendu est plus long
+GAP_MIN, GAP_BON, AVANCE = 0.12, 0.30, 0.80     # Raji 17-11 : « ça doit tout le temps parler, être dynamique »     # blanc mini, blanc au-delà duquel ça « traîne », avance permise sur la source
 
 
 def dossier(prise: str) -> Path:
@@ -182,21 +183,26 @@ def meilleur(creat):
 
 
 def etaler(creat, pieces):
-    """Le blanc qui reste avant une phrase calée sur les lèvres (ou avant la fin) est réparti sur tous les blancs de la série
-    de phrases libres qui la précède : aucun trou d'une seconde, la voix parle tout le temps (Raji 17-11)."""
+    """Entre deux phrases calées sur les lèvres, la série de phrases libres remplit tout le temps (Raji 17-11 : « ça doit
+    tout le temps parler, être dynamique ») : ralenti léger (8 % au plus, inaudible) puis blancs égaux, visés à 0,30 s."""
     dur = lambda p: p[6] if len(p) > 5 else p[2] - p[1]
-    fixes = [i for i, p in enumerate(pieces) if len(p) > 5] + [len(pieces)]
-    debut_serie = 0
+    levre = lambda p: len(p) > 5 and p[5]
+    fixes = [i for i, p in enumerate(pieces) if levre(p)] + [len(pieces)]
+    prec = -1
     for k in fixes:
-        serie = [i for i in range(debut_serie, k) if len(pieces[i]) <= 5 and i > 0]
-        if serie:
-            fin_serie = pieces[serie[-1]][3] + dur(pieces[serie[-1]])
-            limite = pieces[k][3] if k < len(pieces) else CREAS[creat]["duree"] - 0.10
-            reste = limite - fin_serie - (GAP_MIN if k < len(pieces) else 0.0)
-            if reste > 0.05 and k < len(pieces):
-                for r, i in enumerate(serie, 1):
-                    pieces[i][3] = round(pieces[i][3] + reste * r / (len(serie) + 1), 3)
-        debut_serie = k + 1
+        serie = [i for i in range(prec + 1, k) if i > 0]
+        if serie and k < len(pieces):
+            debut = pieces[max(prec, 0)][3] + dur(pieces[max(prec, 0)])
+            W = pieces[k][3] - debut; T = sum(dur(pieces[i]) for i in serie); g = len(serie) + 1
+            f = min(RALENTI_MAX, max(1.0, (W - g * GAP_CIBLE) / T))
+            gap = (W - T * f) / g
+            if gap >= GAP_MIN - 0.01:
+                x = debut
+                for i in serie:
+                    x += gap; q = pieces[i]; d_out = round(dur(q) * f, 3)
+                    pieces[i] = q[:3] + [round(x, 3), q[4]] + ([None, d_out, round(1 / f, 4)] if f > 1.001 else [])
+                    x += d_out
+        prec = k
     return pieces
 
 
@@ -205,18 +211,19 @@ def rendu(creat, pieces):
     prises = sorted({p[0] for p in pieces}); entree = []
     for p in prises: entree += ["-i", str(dossier(p) / f"{p}-prise1.mp3")]
     filtres, noms = [], ""
-    wavs = [p[5] for p in pieces if len(p) > 5]
+    wavs = [p[5] for p in pieces if len(p) > 5 and p[5]]
     for w in wavs: entree += ["-i", w]
     for i, p in enumerate(pieces):
         prise, a, e, pos = p[:4]
-        if len(p) > 5:
+        if len(p) > 5 and p[5]:
             d = p[6]; ms = int(round(pos * 1000)); src = len(prises) + wavs.index(p[5])
             filtres.append(f"[{src}:a]aresample=48000,afade=t=in:d=0.02,afade=t=out:st={max(0.0, d - 0.04):.3f}:d=0.04,"
                            f"adelay={ms}|{ms}[p{i}]")
         else:
-            s = max(0.0, a - 0.04); d = round(e + 0.10 - s, 3); ms = int(round(max(0.0, pos - (a - s)) * 1000))
-            filtres.append(f"[{prises.index(prise)}:a]atrim=start={s:.3f}:duration={d},asetpts=PTS-STARTPTS,aresample=48000,"
-                           f"afade=t=in:d=0.02,afade=t=out:st={d - 0.04:.3f}:d=0.04,adelay={ms}|{ms}[p{i}]")
+            tempo = p[7] if len(p) > 7 else 1.0
+            s = max(0.0, a - 0.04); d = round(e + 0.10 - s, 3); ms = int(round(max(0.0, pos - (a - s) / tempo) * 1000))
+            filtres.append(f"[{prises.index(prise)}:a]atrim=start={s:.3f}:duration={d},asetpts=PTS-STARTPTS,atempo={tempo},"
+                           f"aresample=48000,afade=t=in:d=0.02,afade=t=out:st={d / tempo - 0.04:.3f}:d=0.04,adelay={ms}|{ms}[p{i}]")
         noms += f"[p{i}]"
     chaine = ("highpass=f=85,equalizer=f=250:t=q:w=1.2:g=-2,equalizer=f=3200:t=q:w=1.0:g=2.5,"
               "deesser=i=0.35,acompressor=threshold=-20dB:ratio=3:attack=8:release=120:makeup=3")
@@ -239,8 +246,9 @@ def main():
     fin = 0.0
     for p in pieces:
         d = p[6] if len(p) > 5 else p[2] - p[1]
-        lv = [v for k, v in _LEVRES.items() if v[2] == p[5]][0][3] if len(p) > 5 else ""
-        print(f"{p[3]:6.2f} -> {p[3] + d:6.2f}  (blanc {p[3] - fin:5.2f})  {p[0]:16} {p[4]}" + (f"   LÈVRES vitesses {lv}" if lv else ""))
+        lv = [v for k, v in _LEVRES.items() if v[2] == p[5]][0][3] if len(p) > 5 and p[5] else ""
+        if len(p) > 7: lv = f"ralenti {round((1 / p[7] - 1) * 100)} %"
+        print(f"{p[3]:6.2f} -> {p[3] + d:6.2f}  (blanc {p[3] - fin:5.2f})  {p[0]:16} {p[4]}" + (f"   {'' if 'ralenti' in str(lv) else 'LÈVRES vitesses '}{lv}" if lv else ""))
         fin = p[3] + d
     print(f"coût {cout:.2f} | fin {fin:.2f} / {CREAS[creat]['duree']}")
     (D / "placement-final.json").write_text(json.dumps(pieces, ensure_ascii=False, indent=0), encoding="utf-8")
