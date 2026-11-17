@@ -1,0 +1,153 @@
+{
+ "url": "https://www.temu.com/fr/tabouret-de-bar-en-tissu-vert-avec-accoudoirs-chaise-haute-pivotante-r%C3%A9glable-en-hauteur-pour-%C3%AElot-de-cuisine-et-salle-%C3%A0-manger-g-607556223259791.html",
+ "goodsId": 607556223259791,
+ "name": "Tabouret de bar en tissu vert avec accoudoirs, chaise haute pivotante réglable en hauteur pour îlot de cuisine et salle à manger",
+ "price": "81,02€",
+ "sold": 0,
+ "gallery": [
+  "https://img.kwcdn.com/product/open/269cf4d4e3184293b60f11987c20ff7e-goods.jpeg",
+  "https://img.kwcdn.com/product/open/44220ef162754e2bbfb037ecea13eb61-goods.jpeg",
+  "https://img.kwcdn.com/product/open/af2512b5bcdd49728a27588c50a6ed2e-goods.jpeg",
+  "https://img.kwcdn.com/product/open/dd8331d83cd04be2af864f82c1ba8732-goods.jpeg",
+  "https://img.kwcdn.com/product/open/d4a821e18d184e9696ea3a88bd0dfff4-goods.jpeg",
+  "https://img.kwcdn.com/product/open/44220ef162754e2bbfb037ecea13eb61-goods.jpeg",
+  "https://img.kwcdn.com/product/open/326fb15fd1f742a4a4302b27bf04c960-goods.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Tissu",
+    "Panneau à base de bois"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Col rond"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Moderne"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Espèces d'arbres",
+   "values": [
+    "Bois dur"
+   ],
+   "refPid": 4097,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Type de formation de bois",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 4098,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Assemblé ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 6495,
+   "referenceId": 0
+  },
+  {
+   "key": "Niveau de ressort à gaz",
+   "values": [
+    "Niveau 1"
+   ],
+   "refPid": 7973,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "4GMWQ6W12Q"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "HK"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "img": "https://img.kwcdn.com/product/open/7e70706c734c40a4bd7aca70da8eccaf-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/0dff5cf5142941568523789b745ad3fe-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/37958562c97f45b1a70e1a537caf99c5-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/c3259cbd0223424a93cdf618d101683a-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/e04609cc51c64a88b72dbcfd134d24b5-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/f4f108e45b704009a5114e6a4dafc39e-goods.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:V180",
+   "price": "81,02€",
+   "stock": 4
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 3,
+  "boutique_score": 5
+ },
+ "reviews": []
+}
