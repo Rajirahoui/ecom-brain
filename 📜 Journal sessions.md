@@ -58,6 +58,12 @@ updated: 2026-11-16
     - 7 pages (contact et pages légales) : meta descriptions propres. Celles générées par Shopify faisaient 320 caractères et celle du contact montrait le nom de Raji.
     - `/collections/all` : titre « Produits » remplacé, meta description ajoutée par le thème (`layout/tb.liquid`), H1 « Tous nos tabourets de bar » (`tb-collection.liquid`). Seuls ces 2 fichiers ont été poussés.
   - Non touché : la collection `frontpage`, créée par Shopify, vide de texte et absente des menus.
+- **Carrousel test avant la génération automatique** (« fais-moi un carrousel comme si tu allais les faire ») : le tabouret tissu gris clair réglable (Temu 601099657140716), décor D4.
+  - Méthode prévue pour les 31 modèles restants, appliquée sans étape en plus. Références prises chez ce modèle : galerie du fournisseur et photos de clients en gris clair.
+  - 11 images générées dans ChatGPT web, deux files en parallèle, toutes au premier essai, en 5 minutes.
+  - Faites par script : cotes, guide des hauteurs, carte d'avis (avis n° 1, gris clair, 5 étoiles).
+  - Mis en ligne sur la fiche d'origine : 12 images à la place des 9. La fausse carte « avis velours marron » du v1 disparaît. Les 3 copies gardent le v1.
+  - Dossier : `Niches/tabouret-de-bar/assets/carrousels/tabouret-tissu-lin-gris-clair-v2/`.
 - **Prochaine étape** : avis de Raji sur les deux fiches, puis carrousels v2 pour les autres produits. Il reste à faire : la carte d'avis 12 du vert et du noir, les décors suivants de la bibliothèque, et l'image 1 propre à chaque copie.
 
 ## [2026-11-16] — Tabouret de bar : le vrai carrousel, gabarit de 12 images, crème puis vert (soir, Mac)
