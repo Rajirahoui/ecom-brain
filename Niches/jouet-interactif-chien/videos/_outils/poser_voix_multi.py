@@ -45,12 +45,35 @@ def offset_mot(creat, prise, ligne, mot):
     raise SystemExit(f"mot repère « {mot} » introuvable dans {prise} ligne {ligne}")
 
 
+def L(creat, clip, a, b, depuis=None, texte=None):
+    """Phrase dite face caméra : calée sur les lèvres du clip Grok (caler_levres.py), plan [a, b] de la vidéo.
+    depuis/texte : phrase raccourcie (Raji 17-11 : « si elle est trop longue pour ses lèvres, raccourcis-la ») ; le
+    morceau commence au mot `depuis` de la prise et le sous-titre dit `texte`."""
+    return dict(clip=VIDEOS / f"{creat}-ardoise/_travail/{clip}-plan.mp4", a=a, b=b, depuis=depuis, texte=texte)
+
+
+_LEVRES = {}
+
+
+def levres(creat, prise, idx, fx):
+    sys.path.insert(0, str(Path(__file__).resolve().parent)); from caler_levres import caler
+    cle = (creat, prise, idx, str(fx["clip"]), fx["a"], fx["b"])
+    if cle not in _LEVRES:
+        t0, t1, _ = morceaux(creat, prise)[idx]
+        if fx.get("depuis"):
+            t0 = next(a for a, b, w in mots(creat, prise) if a >= t0 - 0.05 and re.sub(r"\W", "", w.lower()) == fx["depuis"]) - 0.04
+        sortie = VIDEOS / f"{creat}-ardoise/_travail/voix/levres-{idx:02d}-{fx['clip'].stem}.wav"
+        debut, fin, fac = caler(dossier(prise) / f"{prise}-prise1.mp3", mots(creat, prise), t0, t1, fx["clip"], fx["a"], fx["b"], sortie)
+        _LEVRES[cle] = (debut, fin, str(sortie), fac)
+    return _LEVRES[cle]
+
+
 # ligne = (source_debut, [versions], fixe)  ; version = (prise, index de ligne dans la prise) ; fixe = instant imposé
 # du début du morceau, ou (mot repère, instant de la bouche) pour une phrase dite face caméra.
 P = "max-b00{}-prise1"
 CREAS = {
     "B003": dict(duree=41.833, lignes=[
-        (0.08, [("max-b003", 0)], 0.50),                                   # S01 face caméra : Grok parle de 0,56 à 3,64
+        (0.08, [("max-b003", 0)], L("B003", "v3homme/clips/S01", 0, 120)),                                   # S01 face caméra : Grok parle de 0,56 à 3,64
         (4.16, [("max-b003", 1), ("max-b003-patch", 0)], None),
         (8.72, [("max-b003", 2), ("max-b003-patch", 1)], None),
         (13.44, [("max-b003", 3), ("max-b003-patch", 2)], None),
@@ -59,7 +82,7 @@ CREAS = {
         (26.34, [("max-b003", 6), ("max-b003-patch", 5)], None),
         (30.96, [("max-b003", 7), ("max-b003-patch", 6)], None),
         (35.78, [("max-b003", 8)], None),
-        (38.06, [("max-b003", 9)], 37.74),                                  # S20 face caméra : Grok parle dès 37,70
+        (38.06, [("max-b003", 9)], L("B003", "v3homme/clips/S20", 1131, 1254)),                                  # S20 face caméra : Grok parle dès 37,70
     ]),
     # B007 = plan P21 de la créa 4 (0 -> 2,17 s) puis la créa 3 depuis son image 121 (4,033 s) : B003 décalée de -1,863 s.
     "B007": dict(duree=39.967, lignes=[
@@ -72,26 +95,26 @@ CREAS = {
         (24.48, [("max-b003", 6), ("max-b003-patch", 5)], None),
         (29.10, [("max-b003", 7), ("max-b003-patch", 6)], None),
         (33.92, [("max-b003", 8)], None),
-        (36.20, [("max-b003", 9)], 35.88),                                  # S20 face caméra (37,74 - 1,863)
+        (36.20, [("max-b003", 9)], L("B003", "v3homme/clips/S20", 1075, 1198)),                                  # S20 face caméra (37,74 - 1,863)
     ]),
     "B004": dict(duree=41.833, lignes=[
         (0.36, [("max-b004", 0)], None),
         (2.40, [("max-b004", 1), ("max-b004-patch", 0)], None),
         (4.20, [("max-b004", 2), ("max-b004-patch", 1)], None),
         (7.22, [("max-b004", 3), ("max-b004-patch", 2)], None),
-        (9.18, [("max-b004", 4)], 9.25),                                    # P11 bouche 9,23 -> 12,21
+        (9.18, [("max-b004", 4)], L("B004", "clips/P11", 277, 372)),                                    # P11 bouche 9,23 -> 12,21
         (12.56, [("max-b004", 5), ("max-b004-patch", 3)], None),
-        (16.10, [("max-b004", 6)], ("pour", 16.99)),                        # P13 : « pour petits et grands » 16,97
+        (16.10, [("max-b004", 6)], L("B004", "clips/P13", 509, 549)),                        # P13 : « pour petits et grands » 16,97
         (18.54, [("max-b004", 7), ("max-b004-patch", 4)], None),
-        (20.60, [("max-b004", 8)], 20.62),                                  # P15 bouche 20,60 -> 23,03
+        (20.60, [("max-b004", 8)], L("B004", "clips/P15", 618, 691)),                                  # P15 bouche 20,60 -> 23,03
         (23.06, [("max-b004", 9)], None),
-        (25.20, [("max-b004", 10)], 25.09),                                 # P18 bouche 25,07
-        (26.66, [("max-b004", 11)], ("et", 27.75)),                         # P20 « et tu recommences » 27,60
+        (25.20, [("max-b004", 10)], L("B004", "clips/P18", 752, 795)),                                 # P18 bouche 25,07
+        (26.66, [("max-b004", 11)], L("B004", "clips/P20", 828, 868, "et", "Et tu recommences.")),   # « Un coup de chiffon, » chevauchait P18                         # P20 « et tu recommences » 27,60
         (28.86, [("max-b004", 12), ("max-b004-patch", 5)], None),
-        (31.13, [("max-b004-patch", 6)], 31.15),                            # P22 bouche 31,13 -> 33,0
-        (33.57, [("max-b004-patch", 7)], 33.59),                            # P23 bouche 33,57 -> 37,0
+        (31.13, [("max-b004-patch", 6)], L("B004", "clips/P22", 934, 1006)),                            # P22 bouche 31,13 -> 33,0
+        (33.57, [("max-b004-patch", 7)], L("B004", "clips/P23", 1007, 1111)),                            # P23 bouche 33,57 -> 37,0
         (36.64, [("max-b004", 15)], None),
-        (40.17, [("max-b004", 16)], 40.19),                                 # P26 bouche 40,17
+        (40.17, [("max-b004", 16)], L("B004", "clips/P26", 1205, 1254)),                                 # P26 bouche 40,17
     ]),
     "B005": dict(duree=22.367, lignes=[
         (0.00, [("max-b005", 0)], None),
@@ -130,7 +153,11 @@ def placer(creat, choix):
         prise, idx = versions[k]
         t0, t1, txt = morceaux(creat, prise)[idx]
         d = t1 - t0
-        if isinstance(fixe, tuple):
+        wav = None
+        if isinstance(fixe, dict):
+            pos, fin, wav, fac = levres(creat, prise, idx, fixe); d = fin - pos
+            txt = fixe.get("texte") or txt
+        elif isinstance(fixe, tuple):
             pos = fixe[1] - offset_mot(creat, prise, idx, fixe[0])
         elif fixe is not None:
             pos = fixe
@@ -143,7 +170,7 @@ def placer(creat, choix):
             cout += 2.0 * (gap - GAP_BON)              # blanc qui traîne
         cout += 0.6 * max(0.0, pos - src)              # retard sur la source
         cout -= 0.15 * k * (versions[k][0].endswith(("patch", "v2")))  # préférer la version plus fidèle à égalité
-        out.append([prise, t0, t1, round(pos, 3), txt]); fin_prec = pos + d
+        out.append([prise, t0, t1, round(pos, 3), txt] + ([wav, round(d, 3)] if wav else [])); fin_prec = pos + d
     if fin_prec > c["duree"] - 0.15:
         cout += 100 * (fin_prec - c["duree"] + 0.15)
     return cout, out
@@ -159,14 +186,22 @@ def rendu(creat, pieces):
     prises = sorted({p[0] for p in pieces}); entree = []
     for p in prises: entree += ["-i", str(dossier(p) / f"{p}-prise1.mp3")]
     filtres, noms = [], ""
-    for i, (prise, a, e, pos, _) in enumerate(pieces):
-        s = max(0.0, a - 0.04); d = round(e + 0.10 - s, 3); ms = int(round(max(0.0, pos - (a - s)) * 1000))
-        filtres.append(f"[{prises.index(prise)}:a]atrim=start={s:.3f}:duration={d},asetpts=PTS-STARTPTS,aresample=48000,"
-                       f"afade=t=in:d=0.02,afade=t=out:st={d - 0.04:.3f}:d=0.04,adelay={ms}|{ms}[p{i}]")
+    wavs = [p[5] for p in pieces if len(p) > 5]
+    for w in wavs: entree += ["-i", w]
+    for i, p in enumerate(pieces):
+        prise, a, e, pos = p[:4]
+        if len(p) > 5:
+            d = p[6]; ms = int(round(pos * 1000)); src = len(prises) + wavs.index(p[5])
+            filtres.append(f"[{src}:a]aresample=48000,afade=t=in:d=0.02,afade=t=out:st={max(0.0, d - 0.04):.3f}:d=0.04,"
+                           f"adelay={ms}|{ms}[p{i}]")
+        else:
+            s = max(0.0, a - 0.04); d = round(e + 0.10 - s, 3); ms = int(round(max(0.0, pos - (a - s)) * 1000))
+            filtres.append(f"[{prises.index(prise)}:a]atrim=start={s:.3f}:duration={d},asetpts=PTS-STARTPTS,aresample=48000,"
+                           f"afade=t=in:d=0.02,afade=t=out:st={d - 0.04:.3f}:d=0.04,adelay={ms}|{ms}[p{i}]")
         noms += f"[p{i}]"
     chaine = ("highpass=f=85,equalizer=f=250:t=q:w=1.2:g=-2,equalizer=f=3200:t=q:w=1.0:g=2.5,"
               "deesser=i=0.35,acompressor=threshold=-20dB:ratio=3:attack=8:release=120:makeup=3")
-    n = len(prises)
+    n = len(prises) + len(wavs)
     fc = (";".join(filtres) + f";{noms}amix=inputs={len(pieces)}:normalize=0:duration=longest,{chaine},apad=whole_dur={duree}[v];"
           f"[{n}:a]highpass=f=80,lowpass=f=3000,volume=-30dB[b];"
           f"[v][b]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=9,atrim=0:{duree}[out]")
@@ -183,8 +218,10 @@ def main():
     D = VIDEOS / f"{creat}-ardoise/_travail/voix"
     fin = 0.0
     for p in pieces:
-        print(f"{p[3]:6.2f} -> {p[3] + p[2] - p[1]:6.2f}  (blanc {p[3] - fin:5.2f})  {p[0]:16} {p[4]}")
-        fin = p[3] + p[2] - p[1]
+        d = p[6] if len(p) > 5 else p[2] - p[1]
+        lv = [v for k, v in _LEVRES.items() if v[2] == p[5]][0][3] if len(p) > 5 else ""
+        print(f"{p[3]:6.2f} -> {p[3] + d:6.2f}  (blanc {p[3] - fin:5.2f})  {p[0]:16} {p[4]}" + (f"   LÈVRES vitesses {lv}" if lv else ""))
+        fin = p[3] + d
     print(f"coût {cout:.2f} | fin {fin:.2f} / {CREAS[creat]['duree']}")
     (D / "placement-final.json").write_text(json.dumps(pieces, ensure_ascii=False, indent=0), encoding="utf-8")
     (D / "script-final.txt").write_text("\n".join(p[4] for p in pieces) + "\n", encoding="utf-8")

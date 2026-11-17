@@ -1,0 +1,23 @@
+{
+ "goodsId": "603367640262211",
+ "total": 1,
+ "lus": 1,
+ "avis": [
+  {
+   "id": "74754661919280133",
+   "score": 5,
+   "texte": "",
+   "nom": "j.***er",
+   "date": "le 18 sept. 2026",
+   "variante": "Transparent + Blanc + Métal + Plastique + Lot de 2",
+   "photos": [],
+   "goodsId": "604260993453061"
+  }
+ ],
+ "similaires_ecartes": 0,
+ "urls": [
+  "https://www.temu.com/fr/api/bg/engels/reviews/similar/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/info"
+ ]
+}

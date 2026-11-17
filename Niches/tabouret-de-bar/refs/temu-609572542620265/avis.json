@@ -1,0 +1,26 @@
+{
+ "goodsId": "609572542620265",
+ "total": 1,
+ "lus": 1,
+ "avis": [
+  {
+   "id": "74708602169860713",
+   "score": 1,
+   "texte": "Assise trop petite et la fonction descendre monter ne fonctionne pas",
+   "nom": "m.***53",
+   "date": "le 8 août 2026",
+   "variante": "Transparent + Blanc + Métal + Plastique + Lot de 2",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/21f0661bd0/597c4c3e-06cd-497d-9514-43af47edca98_900x1200.jpeg"
+   ],
+   "goodsId": "609572542620265"
+  }
+ ],
+ "similaires_ecartes": 4,
+ "urls": [
+  "https://www.temu.com/fr/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/info",
+  "https://www.temu.com/fr/api/bg/engels/reviews/similar/list",
+  "https://rewimg-eu.kwcdn.com/review-image/21f0661bd0/597c4c3e-06cd-497d-9514-43af47edca98_900x1200.jpeg"
+ ]
+}
