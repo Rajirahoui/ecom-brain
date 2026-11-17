@@ -26,6 +26,18 @@
           assign description_page = shop.metafields.global.description_tag.value
         endif
       endif
+      comment
+        /collections/all (menu « Tabourets de bar ») : collection automatique de Shopify, sans champ SEO modifiable.
+        Sans ceci, son titre est « Produits » et elle n'a pas de meta description (audit du 2026-11-17).
+      endcomment
+      if template.name == 'collection' and collection.handle == 'all'
+        if titre_page == blank or titre_page == 'Produits' or titre_page == 'Products'
+          assign titre_page = 'Tous nos tabourets de bar et chaises de bar'
+        endif
+        if description_page == blank
+          assign description_page = "Tous nos tabourets de bar et chaises de bar, fixes ou réglables, avec la hauteur d'assise écrite sur chaque fiche. Livraison offerte en France et en Belgique."
+        endif
+      endif
     -%}
     <title>{{ titre_page }}{% unless titre_page contains shop.name %} · {{ shop.name }}{% endunless %}</title>
     {%- if description_page != blank -%}<meta name="description" content="{{ description_page | escape }}">{%- endif -%}

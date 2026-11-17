@@ -49,6 +49,15 @@ updated: 2026-11-16
   - Faites à la main : les cotes, le guide des hauteurs et la carte d'avis (avis n° 3, Michel).
   - Mis en ligne sur la fiche : 12 images à la place des 9.
   - Défaut connu : la prise de l'image 1 est américaine.
+- **Audit SEO de toute la boutique** (« les meta descriptions, les liens, tout est bien mis ? ») :
+  - lecture de Shopify (141 produits, 59 collections, 7 pages, 3 menus) ;
+  - parcours en ligne de 199 pages et de 255 liens internes, avec curl et sans se faire passer pour Chrome : Shopify renvoie 429 au faux Chrome et au client Python.
+  - Résultat : produits et collections propres ; tous les liens répondent 200.
+  - **Corrigé :**
+    - 6 produits sans meta description : celle de leur fiche n'avait jamais été envoyée. La description du cannage a été ramenée à 154 caractères, fiche comprise.
+    - 7 pages (contact et pages légales) : meta descriptions propres. Celles générées par Shopify faisaient 320 caractères et celle du contact montrait le nom de Raji.
+    - `/collections/all` : titre « Produits » remplacé, meta description ajoutée par le thème (`layout/tb.liquid`), H1 « Tous nos tabourets de bar » (`tb-collection.liquid`). Seuls ces 2 fichiers ont été poussés.
+  - Non touché : la collection `frontpage`, créée par Shopify, vide de texte et absente des menus.
 - **Prochaine étape** : avis de Raji sur les deux fiches, puis carrousels v2 pour les autres produits. Il reste à faire : la carte d'avis 12 du vert et du noir, les décors suivants de la bibliothèque, et l'image 1 propre à chaque copie.
 
 ## [2026-11-16] — Tabouret de bar : le vrai carrousel, gabarit de 12 images, crème puis vert (soir, Mac)
