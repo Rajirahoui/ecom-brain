@@ -1,0 +1,161 @@
+{
+ "url": "https://www.temu.com/fr/lot-de-2-tabourets-de-bar--%C3%A0-hauteur-r%C3%A9glable-pivotants-rembourr%C3%A9s-en-velours-avec--pieds-pour-cuisine-et-salle-%C3%A0-manger-bleu-marine-g-607561189282957.html",
+ "goodsId": 607561189282957,
+ "name": "Lot de 2 tabourets de bar modernes à hauteur réglable, pivotants, rembourrés en velours, avec repose-pieds, pour cuisine et salle à manger, bleu marine",
+ "price": "142,18€",
+ "sold": 0,
+ "gallery": [
+  "https://img.kwcdn.com/product/open/20e428e6ce7a49cc89dd66dad0729743-goods.jpeg",
+  "https://img.kwcdn.com/product/open/847858e0bcd6481d881136d230974a9b-goods.jpeg",
+  "https://img.kwcdn.com/product/open/4437f52fd8504c47966fb49a88259b8f-goods.jpeg",
+  "https://img.kwcdn.com/product/open/f47aebda7daf428bb6e0cb7a7309c1bf-goods.jpeg",
+  "https://img.kwcdn.com/product/open/d47667855b99472b86b381967f8978fe-goods.jpeg",
+  "https://img.kwcdn.com/product/open/20e428e6ce7a49cc89dd66dad0729743-goods.jpeg",
+  "https://img.kwcdn.com/product/open/869c2370871d46d2818fdc54c0ba5fcf-goods.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Velours",
+    "Bois dur"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Col rond"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Moderne"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Espèces d'arbres",
+   "values": [
+    "Bois dur"
+   ],
+   "refPid": 4097,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Type de formation de bois",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 4098,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Marque",
+   "values": [
+    "VIDAXL"
+   ],
+   "refPid": 1960,
+   "referenceId": 1000002975021
+  },
+  {
+   "key": "Assemblé ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 6495,
+   "referenceId": 0
+  },
+  {
+   "key": "Niveau de ressort à gaz",
+   "values": [
+    "Niveau 3"
+   ],
+   "refPid": 7973,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "5VM076Q12G"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "HK"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "img": "https://img.kwcdn.com/product/open/9b3e6e0cb48d4dbc82a7e8bd36d3af27-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/9178fec1c2e64751b48c3131becd9d24-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/10addf300b264758a1f5716fba48556f-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/342055a751be4f8f9df48acb6937584d-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/b61cb0354c984d0ea972f73b091242bf-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/e537ea4d6b00436e83d81450b0ab6d16-goods.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:Y5116",
+   "price": "142,18€",
+   "stock": 52
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 0,
+  "boutique_score": 0
+ },
+ "reviews": []
+}

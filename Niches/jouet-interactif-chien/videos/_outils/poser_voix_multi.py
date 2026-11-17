@@ -1,0 +1,178 @@
+r"""
+Voix de Max (ElevenLabs) posée sur les créas ardoise 3 à 8, phrase par phrase, aux fenêtres de la source.
+
+Chaque ligne du script a une ou deux versions (prise 1 courte, prise « patch » rallongée). Le planificateur choisit
+la combinaison qui remplit le mieux les fenêtres de la source (blancs courts, aucun débordement), place chaque phrase
+au plus près de l'instant où la source dit la sienne (jamais d'accélération, jamais d'étirement), et cale les phrases
+dites face caméra sur la bouche (mot repère -> instant de la bouche).
+
+    python -I -X utf8 poser_voix_multi.py B003 [--rendu]
+
+Sorties dans B00N-ardoise/_travail/voix/ : placement-final.json, script-final.txt, voix-calee.wav (-14 LUFS).
+"""
+from __future__ import annotations
+
+import itertools
+import json
+import re
+import subprocess
+import sys
+from pathlib import Path
+
+VIDEOS = Path(__file__).resolve().parent.parent
+GAP_MIN, GAP_BON, AVANCE = 0.28, 0.60, 0.45     # blanc mini, blanc au-delà duquel ça « traîne », avance permise sur la source
+
+
+def morceaux(creat: str, prise: str) -> list:
+    return json.loads((VIDEOS / f"{creat}-ardoise/_travail/voix/{prise}-prise1-morceaux.json").read_text(encoding="utf-8"))
+
+
+def mots(creat: str, prise: str) -> list:
+    return json.loads((VIDEOS / f"{creat}-ardoise/_travail/voix/{prise}-prise1-mots.json").read_text(encoding="utf-8"))
+
+
+def offset_mot(creat, prise, ligne, mot):
+    """Écart entre le début du morceau et le début du mot repère (bouche) dans la prise."""
+    t0, t1, _ = morceaux(creat, prise)[ligne]
+    for a, b, w in mots(creat, prise):
+        if a >= t0 - 0.05 and a <= t1 and re.sub(r"\W", "", w.lower()) == mot:
+            return a - t0
+    raise SystemExit(f"mot repère « {mot} » introuvable dans {prise} ligne {ligne}")
+
+
+# ligne = (source_debut, [versions], fixe)  ; version = (prise, index de ligne dans la prise) ; fixe = instant imposé
+# du début du morceau, ou (mot repère, instant de la bouche) pour une phrase dite face caméra.
+P = "max-b00{}-prise1"
+CREAS = {
+    "B003": dict(duree=41.833, lignes=[
+        (0.08, [("max-b003", 0)], 0.50),                                   # S01 face caméra : Grok parle de 0,56 à 3,64
+        (4.16, [("max-b003", 1), ("max-b003-patch", 0)], None),
+        (8.72, [("max-b003", 2), ("max-b003-patch", 1)], None),
+        (13.44, [("max-b003", 3), ("max-b003-patch", 2)], None),
+        (17.88, [("max-b003", 4), ("max-b003-patch", 3)], None),
+        (22.92, [("max-b003", 5), ("max-b003-patch", 4)], None),
+        (26.34, [("max-b003", 6), ("max-b003-patch", 5)], None),
+        (30.96, [("max-b003", 7), ("max-b003-patch", 6)], None),
+        (35.78, [("max-b003", 8)], None),
+        (38.06, [("max-b003", 9)], 37.74),                                  # S20 face caméra : Grok parle dès 37,70
+    ]),
+    "B004": dict(duree=41.833, lignes=[
+        (0.36, [("max-b004", 0)], None),
+        (2.40, [("max-b004", 1), ("max-b004-patch", 0)], None),
+        (4.20, [("max-b004", 2), ("max-b004-patch", 1)], None),
+        (7.22, [("max-b004", 3), ("max-b004-patch", 2)], None),
+        (9.18, [("max-b004", 4)], 9.25),                                    # P11 bouche 9,23 -> 12,21
+        (12.56, [("max-b004", 5), ("max-b004-patch", 3)], None),
+        (16.10, [("max-b004", 6)], ("pour", 16.99)),                        # P13 : « pour petits et grands » 16,97
+        (18.54, [("max-b004", 7), ("max-b004-patch", 4)], None),
+        (20.60, [("max-b004", 8)], 20.62),                                  # P15 bouche 20,60 -> 23,03
+        (23.06, [("max-b004", 9)], None),
+        (25.20, [("max-b004", 10)], 25.09),                                 # P18 bouche 25,07
+        (26.66, [("max-b004", 11)], ("et", 27.75)),                         # P20 « et tu recommences » 27,60
+        (28.86, [("max-b004", 12), ("max-b004-patch", 5)], None),
+        (31.13, [("max-b004-patch", 6)], 31.15),                            # P22 bouche 31,13 -> 33,0
+        (33.57, [("max-b004-patch", 7)], 33.59),                            # P23 bouche 33,57 -> 37,0
+        (36.64, [("max-b004", 15)], None),
+        (40.17, [("max-b004", 16)], 40.19),                                 # P26 bouche 40,17
+    ]),
+    "B005": dict(duree=22.367, lignes=[
+        (0.00, [("max-b005", 0)], None),
+        (3.52, [("max-b005", 1)], None),
+        (6.08, [("max-b005", 2), ("max-b005-patch", 0)], None),
+        (9.30, [("max-b005", 3), ("max-b005-patch", 1)], None),
+        (13.62, [("max-b005", 4), ("max-b005-patch", 2)], None),
+        (17.92, [("max-b005", 5), ("max-b005-patch", 3)], None),
+    ]),
+    "B006": dict(duree=35.533, lignes=[
+        (0.00, [("max-b006-v2", 0)], None),
+        (3.32, [("max-b006-v2", 1), ("max-b006", 1)], None),
+        (7.38, [("max-b006-v2", 2), ("max-b006", 2)], None),
+        (11.54, [("max-b006-v2", 3)], None),
+        (14.94, [("max-b006-v2", 4), ("max-b006", 4)], None),
+        (21.64, [("max-b006-v2", 5), ("max-b006", 5)], None),
+        (25.30, [("max-b006-v2", 6), ("max-b006", 6)], None),
+        (29.78, [("max-b006-v2", 7), ("max-b006", 7)], None),
+    ]),
+    "B008": dict(duree=34.066, lignes=[
+        (0.00, [("max-b008-v2", 0), ("max-b008", 0)], None),
+        (3.84, [("max-b008-v2", 1), ("max-b008", 1)], None),
+        (9.80, [("max-b008-v2", 2), ("max-b008", 2)], None),
+        (14.00, [("max-b008-v2", 3), ("max-b008", 3)], None),
+        (18.00, [("max-b008-v2", 4), ("max-b008", 4)], None),
+        (24.68, [("max-b008-v2", 5), ("max-b008", 5)], None),
+        (27.40, [("max-b008-v2", 6), ("max-b008", 6)], None),
+        (31.20, [("max-b008-v2", 7), ("max-b008", 7)], None),
+    ]),
+}
+
+
+def placer(creat, choix):
+    c = CREAS[creat]; fin_prec = 0.0; out = []; cout = 0.0
+    for (src, versions, fixe), k in zip(c["lignes"], choix):
+        prise, idx = versions[k]
+        t0, t1, txt = morceaux(creat, prise)[idx]
+        d = t1 - t0
+        if isinstance(fixe, tuple):
+            pos = fixe[1] - offset_mot(creat, prise, idx, fixe[0])
+        elif fixe is not None:
+            pos = fixe
+        else:
+            pos = max(src - AVANCE, fin_prec + GAP_MIN) if out else max(0.05, src - AVANCE)
+        gap = pos - fin_prec if out else pos
+        if out and gap < GAP_MIN - 0.02:
+            cout += 100 * (GAP_MIN - gap)              # chevauchement : interdit
+        if out and gap > GAP_BON:
+            cout += 2.0 * (gap - GAP_BON)              # blanc qui traîne
+        cout += 0.6 * max(0.0, pos - src)              # retard sur la source
+        cout -= 0.15 * k * (versions[k][0].endswith(("patch", "v2")))  # préférer la version plus fidèle à égalité
+        out.append([prise, t0, t1, round(pos, 3), txt]); fin_prec = pos + d
+    if fin_prec > c["duree"] - 0.15:
+        cout += 100 * (fin_prec - c["duree"] + 0.15)
+    return cout, out
+
+
+def meilleur(creat):
+    opts = [range(len(v)) for _, v, _ in CREAS[creat]["lignes"]]
+    return min((placer(creat, ch) for ch in itertools.product(*opts)), key=lambda r: r[0])
+
+
+def rendu(creat, pieces):
+    D = VIDEOS / f"{creat}-ardoise/_travail/voix"; duree = CREAS[creat]["duree"]
+    prises = sorted({p[0] for p in pieces}); entree = []
+    for p in prises: entree += ["-i", str(D / f"{p}-prise1.mp3")]
+    filtres, noms = [], ""
+    for i, (prise, a, e, pos, _) in enumerate(pieces):
+        s = max(0.0, a - 0.04); d = round(e + 0.10 - s, 3); ms = int(round(max(0.0, pos - (a - s)) * 1000))
+        filtres.append(f"[{prises.index(prise)}:a]atrim=start={s:.3f}:duration={d},asetpts=PTS-STARTPTS,aresample=48000,"
+                       f"afade=t=in:d=0.02,afade=t=out:st={d - 0.04:.3f}:d=0.04,adelay={ms}|{ms}[p{i}]")
+        noms += f"[p{i}]"
+    chaine = ("highpass=f=85,equalizer=f=250:t=q:w=1.2:g=-2,equalizer=f=3200:t=q:w=1.0:g=2.5,"
+              "deesser=i=0.35,acompressor=threshold=-20dB:ratio=3:attack=8:release=120:makeup=3")
+    n = len(prises)
+    fc = (";".join(filtres) + f";{noms}amix=inputs={len(pieces)}:normalize=0:duration=longest,{chaine},apad=whole_dur={duree}[v];"
+          f"[{n}:a]highpass=f=80,lowpass=f=3000,volume=-30dB[b];"
+          f"[v][b]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=9,atrim=0:{duree}[out]")
+    sortie = D / "voix-calee.wav"
+    subprocess.run(["ffmpeg", "-y", "-v", "error", *entree, "-f", "lavfi", "-i",
+                    f"anoisesrc=color=pink:amplitude=0.02:d={duree}:r=48000", "-filter_complex", fc,
+                    "-map", "[out]", "-ar", "48000", str(sortie)], check=True)
+    return sortie
+
+
+def main():
+    creat = sys.argv[1]
+    cout, pieces = meilleur(creat)
+    D = VIDEOS / f"{creat}-ardoise/_travail/voix"
+    fin = 0.0
+    for p in pieces:
+        print(f"{p[3]:6.2f} -> {p[3] + p[2] - p[1]:6.2f}  (blanc {p[3] - fin:5.2f})  {p[0]:16} {p[4]}")
+        fin = p[3] + p[2] - p[1]
+    print(f"coût {cout:.2f} | fin {fin:.2f} / {CREAS[creat]['duree']}")
+    (D / "placement-final.json").write_text(json.dumps(pieces, ensure_ascii=False, indent=0), encoding="utf-8")
+    (D / "script-final.txt").write_text("\n".join(p[4] for p in pieces) + "\n", encoding="utf-8")
+    if "--rendu" in sys.argv:
+        print("ok", rendu(creat, pieces))
+
+
+if __name__ == "__main__":
+    main()
