@@ -1,0 +1,294 @@
+{
+ "menus": {
+  "nodes": [
+   {
+    "id": "gid://shopify/Menu/323630432600",
+    "handle": "main-menu",
+    "title": "Menu principal",
+    "items": [
+     {
+      "id": "gid://shopify/MenuItem/849040703832",
+      "title": "Accueil",
+      "type": "FRONTPAGE",
+      "url": "/",
+      "resourceId": null,
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/849040736600",
+      "title": "Jeu et stimulation",
+      "type": "HTTP",
+      "url": "#",
+      "resourceId": null,
+      "tags": [],
+      "items": [
+       {
+        "id": "gid://shopify/MenuItem/849040769368",
+        "title": "Jouet de stimulation interactif",
+        "type": "PRODUCT",
+        "url": "/products/jouet-de-stimulation-interactif",
+        "resourceId": "gid://shopify/Product/16228370874712",
+        "tags": [],
+        "items": []
+       }
+      ]
+     },
+     {
+      "id": "gid://shopify/MenuItem/849040802136",
+      "title": "Notre histoire",
+      "type": "HTTP",
+      "url": "/pages/notre-histoire",
+      "resourceId": null,
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/849040834904",
+      "title": "Nous contacter",
+      "type": "HTTP",
+      "url": "/pages/contact",
+      "resourceId": null,
+      "tags": [],
+      "items": []
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/Menu/323630465368",
+    "handle": "footer",
+    "title": "Menu du pied de page",
+    "items": [
+     {
+      "id": "gid://shopify/MenuItem/848915071320",
+      "title": "Rechercher",
+      "type": "SEARCH",
+      "url": "/search",
+      "resourceId": null,
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/848966877528",
+      "title": "Politique d'expédition",
+      "type": "HTTP",
+      "url": "/pages/politique-d-expedition",
+      "resourceId": null,
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/848966910296",
+      "title": "Politique de retour et de remboursement",
+      "type": "HTTP",
+      "url": "/pages/politique-de-retour-et-remboursement",
+      "resourceId": null,
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/848966943064",
+      "title": "Conditions générales de vente",
+      "type": "HTTP",
+      "url": "/pages/conditions-generales-de-vente",
+      "resourceId": null,
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/848966975832",
+      "title": "Conditions de service",
+      "type": "HTTP",
+      "url": "/pages/conditions-de-service",
+      "resourceId": null,
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/848967008600",
+      "title": "Politique de confidentialité",
+      "type": "HTTP",
+      "url": "/pages/politique-de-confidentialite",
+      "resourceId": null,
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/848967041368",
+      "title": "Mentions légales",
+      "type": "HTTP",
+      "url": "/pages/mentions-legales",
+      "resourceId": null,
+      "tags": [],
+      "items": []
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/Menu/323630498136",
+    "handle": "customer-account-main-menu",
+    "title": "Menu principal du compte client",
+    "items": [
+     {
+      "id": "gid://shopify/MenuItem/848915104088",
+      "title": "Commandes",
+      "type": "CUSTOMER_ACCOUNT_PAGE",
+      "url": "https://shopify.com/102628491608/account/orders",
+      "resourceId": "gid://shopify/CustomerAccountPage/259545596248",
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/848915136856",
+      "title": "Profil",
+      "type": "CUSTOMER_ACCOUNT_PAGE",
+      "url": "https://shopify.com/102628491608/account/profile",
+      "resourceId": "gid://shopify/CustomerAccountPage/259545629016",
+      "tags": [],
+      "items": []
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/Menu/323922919768",
+    "handle": "menu-ardoise",
+    "title": "Menu ardoise",
+    "items": [
+     {
+      "id": "gid://shopify/MenuItem/850067587416",
+      "title": "Accueil",
+      "type": "FRONTPAGE",
+      "url": "/",
+      "resourceId": null,
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/850067620184",
+      "title": "Jouets",
+      "type": "CATALOG",
+      "url": "/collections/all",
+      "resourceId": null,
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/850067652952",
+      "title": "Blog",
+      "type": "HTTP",
+      "url": "/blogs/actualites",
+      "resourceId": null,
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/850067685720",
+      "title": "Contact",
+      "type": "HTTP",
+      "url": "/pages/contact",
+      "resourceId": null,
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/850067718488",
+      "title": "À propos",
+      "type": "HTTP",
+      "url": "/pages/notre-histoire",
+      "resourceId": null,
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/850067751256",
+      "title": "Livraison",
+      "type": "HTTP",
+      "url": "/pages/politique-d-expedition",
+      "resourceId": null,
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/850067784024",
+      "title": "Suivre ma commande",
+      "type": "HTTP",
+      "url": "/account",
+      "resourceId": null,
+      "tags": [],
+      "items": []
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/Menu/323922952536",
+    "handle": "pied-ardoise",
+    "title": "Pied ardoise",
+    "items": [
+     {
+      "id": "gid://shopify/MenuItem/850067816792",
+      "title": "À propos",
+      "type": "HTTP",
+      "url": "/pages/notre-histoire",
+      "resourceId": null,
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/850067849560",
+      "title": "Service client",
+      "type": "HTTP",
+      "url": "/pages/contact",
+      "resourceId": null,
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/850067882328",
+      "title": "Livraison",
+      "type": "HTTP",
+      "url": "/pages/politique-d-expedition",
+      "resourceId": null,
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/850067915096",
+      "title": "Retours et rétractation",
+      "type": "HTTP",
+      "url": "/pages/politique-de-retour-et-remboursement",
+      "resourceId": null,
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/850067947864",
+      "title": "Conditions générales de vente",
+      "type": "HTTP",
+      "url": "/pages/conditions-generales-de-vente",
+      "resourceId": null,
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/850067980632",
+      "title": "Confidentialité",
+      "type": "HTTP",
+      "url": "/pages/politique-de-confidentialite",
+      "resourceId": null,
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/850068013400",
+      "title": "Suivre ma commande",
+      "type": "HTTP",
+      "url": "/account",
+      "resourceId": null,
+      "tags": [],
+      "items": []
+     }
+    ]
+   }
+  ]
+ }
+}
