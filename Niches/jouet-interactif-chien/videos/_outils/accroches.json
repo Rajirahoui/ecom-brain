@@ -1,5 +1,5 @@
 {
-  "_doc": "3 accroches par créa (Raji 17-11) : seule la 1re phrase change, images identiques. Tirées de « Persona — ardoise LED (2026-11-16) » § 5 et § 7 (accroches prouvées Lekverk). Chaque accroche est générée AVEC la phrase suivante (même prise) pour que l'intonation enchaîne ; on ne garde que l'accroche. fenetre = fin max de l'accroche (début de la phrase 2 - 0,2 s).",
+  "_doc": "3 accroches par créa (Raji 17-11) : seule la 1re phrase change, images identiques. Tirées de « Persona — ardoise LED (2026-11-16) » § 5 et § 7 (accroches prouvées Lekverk). Chaque accroche est générée AVEC la phrase suivante (même prise) pour que l'intonation enchaîne ; on ne garde que l'accroche. fenetre = fin de la phrase 1 d'origine (début de la phrase 2 - 0,2 s). Une accroche plus longue n'est ni raccourcie ni accélérée (Raji 17-11) : la suite recule (monter_accroches.pousser).",
   "B001": {
     "voix": "Émilie - Customer service advisor",
     "fenetre": 1.52,
@@ -7,7 +7,7 @@
     "accroches": [
       "[excited] Vous avez déjà vu ça ?",
       "[playfully] Bye bye la tablette !",
-      "[happy] Le cadeau rêvé !"
+      "[happy] Le cadeau de Noël rêvé !"
     ]
   },
   "B002": {
@@ -45,7 +45,7 @@
     "fenetre": 3.06,
     "suite": "[casually] L'ardoise lumineuse, toujours dans mon sac.",
     "accroches": [
-      "[tired] J'avais juste besoin de dix minutes de calme.",
+      "[sighs] J'avais juste besoin de dix minutes de calme au resto.",
       "[intrigued] La seule activité qui le tient plus de cinq minutes.",
       "[relieved] Fini la tablette au resto et en voiture."
     ]
@@ -67,7 +67,7 @@
     "accroches": [
       "[excited] C'est pas trop cool, ça ?",
       "[intrigued] Ce qui se passe quand il dessine dans le noir…",
-      "[happy] Celle-là, je la garde pour moi !"
+      "[laughs] Le cadeau de Noël que je garde pour moi !"
     ]
   },
   "B008": {

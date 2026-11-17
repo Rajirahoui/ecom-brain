@@ -5,8 +5,8 @@ les images et tout le reste de la voix restent ceux de la version validée.
     python -I -X utf8 monter_accroches.py B004 [1 2 3]
 
 Pour chaque accroche k : prise `<voix>-b00n-hk-prise1.mp3` (accroche + phrase suivante, même prise pour que l'intonation
-enchaîne) -> morceau de l'accroche (decouper.py) -> posé au début de la phrase 1 d'origine ; s'il dépasse la fenêtre
-(début de la phrase 2 - 0,2 s), il est accéléré de 12 % au plus -> voix complète (-14 LUFS) -> sous-titres façon concurrent
+enchaîne) -> morceau de l'accroche (decouper.py) -> posé au début de la phrase 1 d'origine, à sa vitesse naturelle ; plus
+court, la suite avance (resserrer) ; plus long, la suite recule (pousser) -> voix complète (-14 LUFS) -> sous-titres façon concurrent
 -> vidéo `_travail/accroches/B00N-accroche-k.mp4` (+ `-tel`). Créa 2 : badge Black Friday « JUSQU'À -39% » par-dessus.
 """
 import json
@@ -119,6 +119,41 @@ def resserrer(pieces):
     return pieces
 
 
+def pousser(pieces, duree_v):
+    """Accroche plus longue que la phrase d'origine (Raji 17-11 : « t'as aucune raison » de la raccourcir ni de l'accélérer) :
+    elle garde sa vitesse naturelle et c'est la suite qui recule. Chaque phrase libre commence à sa place d'origine ou, si la
+    précédente déborde, juste après elle (son blanc d'origine, 0,22 s au plus) : le décalage se résorbe dans les blancs
+    suivants. Si la série bute sur la prochaine phrase calée sur les lèvres (ou sur la fin de la vidéo), toute la série
+    accélère du même facteur, 5 % au plus."""
+    dur = lambda q, f=1.0: q[7] if q[6] else (q[2] - q[1]) / (q[5] * f)
+    fin_h = pieces[0][3] + dur(pieces[0])
+    if pieces[1][6] or fin_h + 0.12 <= pieces[1][3]:
+        return pieces
+    j = next((i for i in range(1, len(pieces)) if pieces[i][6]), len(pieces))
+    borne = pieces[j][3] - 0.12 if j < len(pieces) else duree_v - 0.15
+    orig = [q[3] for q in pieces]
+    blanc = {1: 0.22}
+    for i in range(2, j):
+        blanc[i] = min(0.22, max(0.12, orig[i] - (orig[i - 1] + dur(pieces[i - 1]))))
+
+    def placer(f):
+        x, pos = fin_h, {}
+        for i in range(1, j):
+            pos[i] = max(orig[i], x + blanc[i]); x = pos[i] + dur(pieces[i], f)
+        return pos, x
+
+    f = 1.0
+    pos, fin = placer(f)
+    while fin > borne and f < 1.05:
+        f = round(f + 0.005, 3); pos, fin = placer(f)
+    for i in range(1, j):
+        pieces[i][3] = round(pos[i], 3); pieces[i][5] = pieces[i][5] * f
+    recul = max(pos[i] - orig[i] for i in range(1, j))
+    print(f"  suite reculée : {recul:.2f} s au plus, vitesse de la suite x{f:.3f}, fin {fin:.2f} s / borne {borne:.2f} s"
+          f"{' ⚠ DÉBORDE' if fin > borne + 1e-6 else ''}")
+    return pieces
+
+
 def copie_tel(final):
     d = duree(final); kb = int(6.3 * 8192 / d) - 130
     run("ffmpeg", "-y", "-v", "error", "-i", str(final), "-c:v", "libx264", "-b:v", f"{kb}k", "-maxrate", f"{kb}k",
@@ -133,12 +168,10 @@ def accroche(c, k):
     h0, h1, htxt = json.loads(prise.with_name(prise.stem + "-morceaux.json").read_text(encoding="utf-8"))[0]
     pieces, video, duree_v, textes = base(c)
     pos = pieces[0][3]; d = h1 - h0
-    fin = CFG[c]["fenetre"]
-    tempo = 1.0 if pos + d <= fin else (d / (fin - pos))
-    alerte = tempo > VMAX
-    tempo = min(tempo, VMAX)
+    tempo, alerte = 1.0, False   # vitesse naturelle : une accroche longue fait reculer la suite (pousser)
     pieces[0] = [str(prise), h0, h1, pos, htxt, tempo, None, None]
     pieces = resserrer(pieces)
+    pieces = pousser(pieces, duree_v)
     voix = A / f"voix-h{k}.wav"
     rendre(pieces, duree_v, voix)
     lignes = [htxt] + textes[1:]
