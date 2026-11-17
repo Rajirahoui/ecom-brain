@@ -1,0 +1,32 @@
+{%- comment -%}
+  Emplacement des avis : la source affiche 25 avis (4,9/5). Ce ne sont pas les nôtres.
+  Aucun avis n'est inventé ici : l'emplacement reste vide et marqué jusqu'à l'installation d'une application d'avis
+  alimentée par de vrais clients.
+{%- endcomment -%}
+{%- assign s = section.settings -%}
+<section class="tdn tdn-avis">
+  <div class="tdn-shell">
+    <div class="tdn-avis__tete">
+      <div><p class="tdn-kicker">{{ s.kicker }}</p><h2>{{ s.titre }}</h2></div>
+      <a class="tdn-avis__bouton" href="{{ s.lien }}">{{ s.bouton }} <span aria-hidden="true">&nearr;</span></a>
+    </div>
+    <div class="tdn-avis__resume">
+      <div><p class="tdn-avis__note">&ndash;<small>/5</small></p><p>Aucun avis pour l'instant</p></div>
+      <p><span class="tdn-a-remplir">[À REMPLIR]</span> {{ s.note_vide }}</p>
+    </div>
+    <div class="tdn-avis__vide">{{ s.texte_vide }}</div>
+  </div>
+</section>
+{% schema %}
+{
+  "name": "Tildane · Avis",
+  "settings": [
+    { "type": "text", "id": "kicker", "label": "Surtitre" },
+    { "type": "text", "id": "titre", "label": "Titre" },
+    { "type": "text", "id": "bouton", "label": "Bouton" },
+    { "type": "text", "id": "lien", "label": "Lien du bouton", "default": "#" },
+    { "type": "text", "id": "note_vide", "label": "Note de l'emplacement" },
+    { "type": "richtext", "id": "texte_vide", "label": "Texte sous la note" }
+  ]
+}
+{% endschema %}

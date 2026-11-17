@@ -1,32 +1,131 @@
 {%- comment -%}
-  Emplacement des avis : la source affiche 25 avis (4,9/5). Ce ne sont pas les nôtres.
-  Aucun avis n'est inventé ici : l'emplacement reste vide et marqué jusqu'à l'installation d'une application d'avis
-  alimentée par de vrais clients.
+  Avis de la fiche, même présentation que la section avis de lekverk.no (« lekverk_product_reviews », capture du 13/11) :
+  note sur 5 + barres par étoiles + note de source, grille de cartes (étoiles, titre, texte, auteur · pays),
+  « Voir plus d'avis » par 6, formulaire « Écrire un avis » envoyé par le formulaire de contact.
+  Avis du 17/11 : acheteurs AliExpress de la même ardoise (Metoo Toys, 1005008319378174), 5 étoiles et positifs
+  seulement, traduits en français. Liste et sources : Niches/jouet-interactif-chien/lekverk/avis/avis-retenus.json.
+  La note et les barres reprennent la vraie répartition des avis lus (180), pas seulement la sélection.
 {%- endcomment -%}
-{%- assign s = section.settings -%}
-<section class="tdn tdn-avis">
-  <div class="tdn-shell">
-    <div class="tdn-avis__tete">
-      <div><p class="tdn-kicker">{{ s.kicker }}</p><h2>{{ s.titre }}</h2></div>
-      <a class="tdn-avis__bouton" href="{{ s.lien }}">{{ s.bouton }} <span aria-hidden="true">&nearr;</span></a>
+{%- liquid
+  assign s = section.settings
+  assign n5 = s.n5 | default: 0
+  assign n4 = s.n4 | default: 0
+  assign n3 = s.n3 | default: 0
+  assign n2 = s.n2 | default: 0
+  assign n1 = s.n1 | default: 0
+  assign total = n5 | plus: n4 | plus: n3 | plus: n2 | plus: n1
+  assign points = n5 | times: 5 | plus: 0
+  assign p4 = n4 | times: 4
+  assign p3 = n3 | times: 3
+  assign p2 = n2 | times: 2
+  assign points = points | plus: p4 | plus: p3 | plus: p2 | plus: n1
+  if total > 0
+    assign moyenne = points | times: 1.0 | divided_by: total
+    assign remplissage = moyenne | times: 20
+  else
+    assign moyenne = 0
+    assign remplissage = 0
+  endif
+  assign note_affichee = moyenne | round: 1 | append: '' | replace: '.', ','
+  assign uid = section.id
+-%}
+<style>
+  .lvr{background:#f1f4ee;color:#192c24;padding:80px 24px;font-family:inherit}.lvr-shell{max-width:1180px;margin:auto}.lvr-heading{display:flex;justify-content:space-between;align-items:center;gap:30px;margin-bottom:34px}.lvr-eyebrow{color:#315e49;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin:0 0 12px}.lvr h2{font-size:clamp(30px,3.3vw,44px);font-weight:700;line-height:1.1;letter-spacing:-.04em;margin:0 0 14px;color:inherit}.lvr-write,.lvr-submit,.lvr-more{display:inline-flex;justify-content:center;align-items:center;gap:18px;border:1px solid #315e49;border-radius:9px;padding:14px 22px;background:#315e49;color:#fff;text-decoration:none;font-size:14px;font-weight:700;cursor:pointer;white-space:nowrap;font-family:inherit}.lvr-summary{display:grid;grid-template-columns:220px minmax(0,1fr) 250px;gap:45px;align-items:center;padding:30px 38px;margin-bottom:27px;background:#fff;border:1px solid #d6e0d7;border-radius:18px}.lvr-score>strong{display:block;font-size:55px;font-weight:700;letter-spacing:-.05em;line-height:1.15}.lvr-score small{font-size:18px;font-weight:400;letter-spacing:0;margin-left:7px;color:#68776e}.lvr-stars{position:relative;display:inline-block;font-size:24px;letter-spacing:3px;line-height:1.5}.lvr-stars>span{color:#dbe4db}.lvr-stars>b{position:absolute;left:0;top:0;width:var(--fill);overflow:hidden;color:#315e49;white-space:nowrap;font-weight:400}.lvr-score p{font-size:12px;margin:6px 0 0;color:#68776e}.lvr-bars>div{display:grid;grid-template-columns:32px 1fr 25px;align-items:center;gap:12px;margin:9px 0;font-size:12px}.lvr-bar{height:7px;border-radius:5px;background:#e9eee7;overflow:hidden}.lvr-bar i{display:block;height:100%;background:#315e49;border-radius:5px}.lvr-bars small{text-align:right;color:#68776e}.lvr-summary-note{font-size:14px;line-height:1.65;margin:0;color:#526759}.lvr-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:start}.lvr-card{overflow:hidden;border:1px solid #d6e0d7;border-radius:15px;background:#fff}.lvr-card-content{padding:24px}.lvr-card-meta{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:13px}.lvr-card-stars{color:#315e49;font-size:18px;letter-spacing:2px;white-space:nowrap}.lvr-star-empty{color:#dbe4db}.lvr h3{color:inherit;font-size:18px;font-weight:700;line-height:1.35;margin:0 0 11px}.lvr-body{font-size:14px;line-height:1.7;margin:0 0 22px}.lvr-author{display:flex;justify-content:space-between;align-items:center;gap:8px;border-top:1px solid #edf0ea;padding-top:15px;font-size:12px}.lvr-more{display:flex;margin:26px auto 0;background:transparent;color:#315e49}.lvr-more[hidden],.lvr-card[hidden]{display:none}.lvr-form-panel{margin-top:28px;border:1px solid #d6e0d7;border-radius:14px;background:#fff;overflow:hidden}.lvr-form-panel>summary{display:flex;justify-content:space-between;align-items:center;list-style:none;padding:20px 26px;cursor:pointer;font-weight:700;font-size:15px}.lvr-form-panel>summary::-webkit-details-marker{display:none}.lvr-form-panel>summary span{font-size:24px}.lvr-form-panel[open]>summary span{transform:rotate(45deg)}.lvr-form{padding:0 26px 26px}.lvr-fields{display:grid;grid-template-columns:1fr 1fr;gap:20px}.lvr-form label{display:flex;flex-direction:column;gap:8px;margin-bottom:18px;font-weight:600;font-size:13px}.lvr-form input,.lvr-form select,.lvr-form textarea{width:100%;min-height:46px;padding:12px;border:1px solid #bccdbf;border-radius:8px;color:#192c24;background:#fff;font-family:inherit;font-size:15px;font-weight:400;line-height:1.4}.lvr-form textarea{resize:vertical}.lvr-form-note{color:#68776e;font-size:12px;line-height:1.5;margin:0 0 17px}.lvr-success{padding:16px;background:#e7eee4;border-radius:8px}.lvr :is(a,button,input,select,textarea,summary):focus-visible{outline:3px solid #cf8057;outline-offset:3px}.lvr-write:hover,.lvr-submit:hover{background:#244a39}
+  @media(max-width:900px){.lvr-summary{grid-template-columns:170px 1fr;gap:25px}.lvr-summary-note{grid-column:1/-1}.lvr-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media(max-width:600px){.lvr{padding:52px 16px}.lvr-heading{align-items:flex-start;flex-direction:column;gap:21px}.lvr-summary{padding:23px;grid-template-columns:1fr;gap:22px}.lvr-score,.lvr-summary-note{text-align:center}.lvr-grid{grid-template-columns:1fr;gap:15px}.lvr-fields{grid-template-columns:1fr;gap:0}.lvr-form-panel>summary{padding:18px 21px}.lvr-form{padding:0 21px 23px}.lvr-card-content{padding:23px}}
+</style>
+<section class="lvr" id="Avis-{{ uid }}" aria-labelledby="AvisTitre-{{ uid }}">
+  <div class="lvr-shell">
+    <div class="lvr-heading">
+      <div><p class="lvr-eyebrow">{{ s.kicker }}</p><h2 id="AvisTitre-{{ uid }}">{{ s.titre }}</h2></div>
+      <a class="lvr-write" href="#AvisFormulaire-{{ uid }}" data-lvr-write>{{ s.bouton }} <span aria-hidden="true">&nearr;</span></a>
     </div>
-    <div class="tdn-avis__resume">
-      <div><p class="tdn-avis__note">&ndash;<small>/5</small></p><p>Aucun avis pour l'instant</p></div>
-      <p><span class="tdn-a-remplir">[À REMPLIR]</span> {{ s.note_vide }}</p>
+    {%- if total > 0 -%}
+      <div class="lvr-summary">
+        <div class="lvr-score"><strong>{{ note_affichee }}<small>/5</small></strong><span class="lvr-stars" style="--fill:{{ remplissage }}%" aria-hidden="true"><span>★★★★★</span><b>★★★★★</b></span><p>Basé sur {{ total }} avis</p></div>
+        <div class="lvr-bars" aria-label="Répartition des notes">
+          {%- for e in (1..5) reversed -%}
+            {%- case e -%}{%- when 5 -%}{%- assign n = n5 -%}{%- when 4 -%}{%- assign n = n4 -%}{%- when 3 -%}{%- assign n = n3 -%}{%- when 2 -%}{%- assign n = n2 -%}{%- else -%}{%- assign n = n1 -%}{%- endcase -%}
+            {%- assign largeur = n | times: 100.0 | divided_by: total | round: 1 -%}
+            <div><span>{{ e }} <span aria-hidden="true">★</span></span><span class="lvr-bar"><i style="width:{{ largeur }}%"></i></span><small>{{ n }}</small></div>
+          {%- endfor -%}
+        </div>
+        {%- if s.note_source != blank -%}<p class="lvr-summary-note">{{ s.note_source }}</p>{%- endif -%}
+      </div>
+    {%- endif -%}
+    <div class="lvr-grid">
+      {%- for b in section.blocks -%}
+        {%- assign et = b.settings.etoiles | default: 5 -%}
+        <article class="lvr-card" data-lvr-card {% if forloop.index > 6 %}hidden{% endif %} {{ b.shopify_attributes }}>
+          <div class="lvr-card-content">
+            <div class="lvr-card-meta"><span class="lvr-card-stars" aria-label="{{ et }} sur 5 étoiles">{%- for i in (1..5) -%}<span{% if i > et %} class="lvr-star-empty"{% endif %} aria-hidden="true">★</span>{%- endfor -%}</span></div>
+            <h3>{{ b.settings.titre }}</h3>
+            <p class="lvr-body">{{ b.settings.texte }}</p>
+            <div class="lvr-author"><strong>{{ b.settings.auteur }}{% if b.settings.pays != blank %} · {{ b.settings.pays }}{% endif %}</strong></div>
+          </div>
+        </article>
+      {%- endfor -%}
     </div>
-    <div class="tdn-avis__vide">{{ s.texte_vide }}</div>
+    {%- if section.blocks.size > 6 -%}<button type="button" class="lvr-more" data-lvr-more>{{ s.plus }}</button>{%- endif -%}
+    <details class="lvr-form-panel" id="AvisFormulaire-{{ uid }}">
+      <summary>{{ s.bouton }}<span aria-hidden="true">+</span></summary>
+      {%- assign fid = 'AvisClient-' | append: uid -%}
+      {%- form 'contact', id: fid, class: 'lvr-form' -%}
+        {%- if form.posted_successfully? -%}<p class="lvr-success">Merci ! Votre avis a bien été envoyé. Il sera relu avant publication.</p>{%- endif -%}
+        <input type="hidden" name="contact[Produit]" value="{{ product.title | escape }}">
+        <input type="hidden" name="contact[URL du produit]" value="{{ shop.url }}{{ product.url }}">
+        <div class="lvr-fields"><label>Nom<input type="text" name="contact[name]" autocomplete="name" required></label><label>E-mail<input type="email" name="contact[email]" autocomplete="email" required></label></div>
+        <div class="lvr-fields"><label>Votre note<select name="contact[Note]" required><option value="">Choisissez le nombre d'étoiles</option><option value="5">5 / 5</option><option value="4">4 / 5</option><option value="3">3 / 5</option><option value="2">2 / 5</option><option value="1">1 / 5</option></select></label><label>Titre de votre avis<input type="text" name="contact[Titre de l'avis]" maxlength="100"></label></div>
+        <label>Racontez votre expérience<textarea name="contact[body]" rows="4" required></textarea></label>
+        <p class="lvr-form-note">Votre adresse e-mail n'est pas affichée. Les avis sont relus avant publication.</p>
+        <button type="submit" class="lvr-submit">Envoyer mon avis</button>
+      {%- endform -%}
+    </details>
   </div>
 </section>
+<script>
+  (function () {
+    var r = document.getElementById('Avis-{{ uid }}'); if (!r) return;
+    var plus = r.querySelector('[data-lvr-more]');
+    if (plus) plus.addEventListener('click', function () {
+      var caches = r.querySelectorAll('[data-lvr-card][hidden]');
+      for (var i = 0; i < caches.length && i < 6; i++) caches[i].hidden = false;
+      if (caches.length <= 6) plus.hidden = true;
+    });
+    var ecrire = r.querySelector('[data-lvr-write]'), panneau = r.querySelector('.lvr-form-panel');
+    if (ecrire && panneau) ecrire.addEventListener('click', function () { panneau.open = true; });
+    if (/AvisClient-/.test(location.hash) || /contact_posted=true/.test(location.search)) { if (panneau) panneau.open = true; }
+  })();
+</script>
 {% schema %}
 {
   "name": "Tildane · Avis",
   "settings": [
     { "type": "text", "id": "kicker", "label": "Surtitre" },
     { "type": "text", "id": "titre", "label": "Titre" },
-    { "type": "text", "id": "bouton", "label": "Bouton" },
-    { "type": "text", "id": "lien", "label": "Lien du bouton", "default": "#" },
-    { "type": "text", "id": "note_vide", "label": "Note de l'emplacement" },
-    { "type": "richtext", "id": "texte_vide", "label": "Texte sous la note" }
+    { "type": "text", "id": "bouton", "label": "Bouton « Écrire un avis »", "default": "Écrire un avis" },
+    { "type": "text", "id": "lien", "label": "Lien du bouton (inutilisé : le bouton ouvre le formulaire)", "default": "#" },
+    { "type": "header", "content": "Répartition des notes (tous les avis lus)" },
+    { "type": "number", "id": "n5", "label": "Avis 5 étoiles", "default": 0 },
+    { "type": "number", "id": "n4", "label": "Avis 4 étoiles", "default": 0 },
+    { "type": "number", "id": "n3", "label": "Avis 3 étoiles", "default": 0 },
+    { "type": "number", "id": "n2", "label": "Avis 2 étoiles", "default": 0 },
+    { "type": "number", "id": "n1", "label": "Avis 1 étoile", "default": 0 },
+    { "type": "textarea", "id": "note_source", "label": "Note sous la répartition (origine des avis)" },
+    { "type": "text", "id": "plus", "label": "Bouton « Voir plus »", "default": "Voir plus d'avis" }
+  ],
+  "blocks": [
+    {
+      "type": "avis",
+      "name": "Avis",
+      "settings": [
+        { "type": "range", "id": "etoiles", "label": "Étoiles", "min": 1, "max": 5, "step": 1, "default": 5 },
+        { "type": "text", "id": "titre", "label": "Titre" },
+        { "type": "textarea", "id": "texte", "label": "Texte" },
+        { "type": "text", "id": "auteur", "label": "Auteur" },
+        { "type": "text", "id": "pays", "label": "Pays" }
+      ]
+    }
   ]
 }
 {% endschema %}

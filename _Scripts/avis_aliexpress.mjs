@@ -22,7 +22,9 @@ if (!produit || !sortie) {
   process.exit(1);
 }
 const pages = Number(pagesArg || 5);
-const CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
+const CHROME = process.platform === 'win32'
+  ? 'C:/Program Files/Google/Chrome/Application/chrome.exe'
+  : '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
 const PORT = 9338;
 
 const prof = mkdtempSync(join(tmpdir(), 'avis-'));

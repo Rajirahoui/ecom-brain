@@ -1,0 +1,262 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "bandeau": {
+      "type": "tdn-bandeau",
+      "settings": {
+        "titre": "BLACK FRIDAY",
+        "texte": "Petits moments. Grand jeu."
+      }
+    },
+    "main": {
+      "type": "tdn-produit",
+      "settings": {
+        "kicker": "Dessine, écris et illumine",
+        "intro": "Rendez le temps de dessin sans écran un peu plus magique. L'enfant dessine directement sur l'ardoise transparente et voit ses couleurs s'illuminer à la lumière des LED.",
+        "puces": "Une créativité sans écran qui capte l'attention\nDes couleurs qui brillent dès que la lumière s'allume\nOn essuie et on recommence, encore et encore\nLumière LED alimentée par USB",
+        "offre_titre": "Offre Black Friday",
+        "offre_texte": "Choisissez votre formule : les prix ci-dessous sont nos offres Black Friday.",
+        "ajout_titre": "Ajouter 7 feutres en plus",
+        "ajout_texte": "14 feutres au total",
+        "bouton": "Ajouter au panier",
+        "paiement_texte": "Paiement sécurisé avec",
+        "onglet_1": "Informations produit",
+        "onglet_1_texte": "<p>Une ardoise lumineuse transparente et réutilisable qui fait briller dessins et textes. L'enfant dessine directement sur l'ardoise, essuie et recommence.</p><ul><li>Ardoise avec éclairage LED</li><li>Feutres de couleur [À VÉRIFIER : 7 ou 12 selon le fournisseur]</li><li>Dimensions : 30 × 20 cm</li><li>Câble USB et chiffon fournis</li><li>Âge conseillé : [À VÉRIFIER sur la notice du fournisseur], avec un adulte pour les plus jeunes</li></ul>",
+        "onglet_2": "Livraison",
+        "onglet_2_texte": "<p>[À REMPLIR] Délai réel de préparation et de livraison (selon le fournisseur retenu).</p><p>Les options et les frais de livraison s'affichent au paiement. Vous recevez le suivi par e-mail dès l'expédition.</p>"
+      },
+      "blocks": {
+        "b1": {
+          "type": "palier",
+          "settings": {
+            "quantite": 1,
+            "titre": "1x Ardoise",
+            "badge": "",
+            "sous_titre": "Un kit complet",
+            "remise": 0,
+            "remise_fixe": 0
+          }
+        },
+        "b2": {
+          "type": "palier",
+          "settings": {
+            "quantite": 2,
+            "titre": "2x Ardoises",
+            "badge": "",
+            "sous_titre": "Le plus populaire",
+            "remise": 0,
+            "remise_fixe": 8.9
+          }
+        },
+        "b3": {
+          "type": "palier",
+          "settings": {
+            "quantite": 3,
+            "titre": "3x Ardoises",
+            "badge": "",
+            "sous_titre": "Le plus avantageux",
+            "remise": 0,
+            "remise_fixe": 21.8
+          }
+        }
+      },
+      "block_order": [
+        "b1",
+        "b2",
+        "b3"
+      ]
+    },
+    "histoire": {
+      "type": "tdn-histoire",
+      "settings": {
+        "fond": "creme",
+        "image_gauche": false,
+        "kicker": "Une pause sans écran",
+        "titre": "Une raison lumineuse de poser l'écran.",
+        "texte": "<p>Une feuille de papier finit vite au fond d'un tiroir. Ici, chaque trait s'illumine aussitôt : l'enfant a envie d'essayer d'autres couleurs, d'autres lettres, d'autres idées.</p><p>L'ardoise sert aussi aux petits mots, au planning de la semaine ou à décorer la chambre. Une fois l'idée terminée, on essuie et on recommence.</p>",
+        "image": "tdn-dessin-anime.webp",
+        "alt": "Main qui dessine une fleur et un soleil lumineux sur l'ardoise LED"
+      }
+    },
+    "avantages": {
+      "type": "tdn-cartes",
+      "settings": {
+        "fond": "beige",
+        "numeros": true,
+        "kicker": "Un jeu créatif qui a du sens",
+        "titre": "Petites mains. Grandes idées."
+      },
+      "blocks": {
+        "b1": {
+          "type": "carte",
+          "settings": {
+            "titre": "Éveille l'envie de créer",
+            "texte": "La douce lumière LED fait briller chaque trait : dessiner, écrire et inventer ses motifs devient un jeu qui s'illumine."
+          }
+        },
+        "b2": {
+          "type": "carte",
+          "settings": {
+            "titre": "Un jeu qui fait travailler la main",
+            "texte": "En traçant lettres, formes et motifs, l'enfant exerce sa main et sa précision, tout en jouant."
+          }
+        },
+        "b3": {
+          "type": "carte",
+          "settings": {
+            "titre": "Une réussite qui se voit",
+            "texte": "Le trait de feutre devient un dessin qui brille, comme ce dinosaure tout vert : on a envie de finir, de montrer, puis de recommencer."
+          }
+        }
+      },
+      "block_order": [
+        "b1",
+        "b2",
+        "b3"
+      ]
+    },
+    "cadeau": {
+      "type": "tdn-histoire",
+      "settings": {
+        "fond": "beige",
+        "image_gauche": true,
+        "fondu": true,
+        "kicker": "Un cadeau qui sert vraiment",
+        "titre": "Ouvrez. Dessinez. Regardez briller.",
+        "texte": "<p>L'ardoise lumineuse plaît aux enfants qui aiment créer, et aux parents qui veulent plus de moments calmes sans écran à la maison. Les feutres de couleur laissent place à tout, des animaux imaginaires aux petits mots doux.</p>",
+        "image": "tdn-noel.jpg",
+        "alt": "Ardoise lumineuse avec un dessin « Joyeux Noël » au milieu des cadeaux"
+      }
+    },
+    "contenu_boite": {
+      "type": "tdn-cartes",
+      "settings": {
+        "fond": "creme",
+        "numeros": false,
+        "kicker": "Dans la boîte",
+        "titre": "Tout ce qu'il faut pour commencer."
+      },
+      "blocks": {
+        "b1": {
+          "type": "carte",
+          "settings": {
+            "titre": "Ardoise lumineuse",
+            "texte": "Ardoise en acrylique transparent avec socle lumineux et support."
+          }
+        },
+        "b2": {
+          "type": "carte",
+          "settings": {
+            "titre": "Feutres de couleur",
+            "texte": "Des feutres faits pour dessiner et écrire nettement sur l'ardoise. Ajoutez 7 feutres en plus dans l'offre si vous en voulez davantage. [À VÉRIFIER : 7 ou 12 feutres de base]"
+          }
+        },
+        "b3": {
+          "type": "carte",
+          "settings": {
+            "titre": "Câble USB et chiffon",
+            "texte": "Branchez la lumière, essuyez l'ardoise et recommencez."
+          }
+        }
+      },
+      "block_order": [
+        "b1",
+        "b2",
+        "b3"
+      ]
+    },
+    "faq": {
+      "type": "tdn-faq",
+      "settings": {
+        "fond": "beige",
+        "kicker": "Questions fréquentes",
+        "titre": "Bon à savoir.",
+        "texte": "Vous ne trouvez pas la réponse ? Écrivez-nous par e-mail."
+      },
+      "blocks": {
+        "b1": {
+          "type": "question",
+          "settings": {
+            "question": "Comment nettoyer l'ardoise ?",
+            "reponse": "<p>Passez le chiffon fourni sur l'ardoise sèche. Si besoin, humidifiez-le légèrement, puis séchez bien l'ardoise.</p>"
+          }
+        },
+        "b2": {
+          "type": "question",
+          "settings": {
+            "question": "L'ardoise est-elle réutilisable ?",
+            "reponse": "<p>Oui. Dessins et textes s'effacent : l'enfant peut créer quelque chose de nouveau aussi souvent qu'il le veut.</p>"
+          }
+        },
+        "b3": {
+          "type": "question",
+          "settings": {
+            "question": "Comment l'ardoise est-elle alimentée ?",
+            "reponse": "<p>Par le câble USB fourni, branché sur un chargeur USB, une batterie externe ou un ordinateur.</p>"
+          }
+        },
+        "b4": {
+          "type": "question",
+          "settings": {
+            "question": "À quoi l'enfant peut-il l'utiliser ?",
+            "reponse": "<p>Dessin libre, lettres à s'entraîner, petits mots, plannings simples et décoration de la chambre.</p>"
+          }
+        },
+        "b5": {
+          "type": "question",
+          "settings": {
+            "question": "À partir de quel âge ?",
+            "reponse": "<p>[À VÉRIFIER] Âge et marquage CE à reprendre de la notice du fournisseur. Pour les plus jeunes, nous conseillons de jouer avec un adulte.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5"
+      ]
+    },
+    "cta": {
+      "type": "tdn-cta",
+      "settings": {
+        "kicker": "Prêt pour plus de jeu créatif ?",
+        "titre": "Offrez-lui son ardoise lumineuse.",
+        "texte": "Dessiner, écrire, effacer et recommencer, encore et encore.",
+        "bouton": "Acheter",
+        "lien": "#tdn-achat"
+      }
+    },
+    "avis": {
+      "type": "tdn-avis",
+      "settings": {
+        "kicker": "Leurs retours au quotidien",
+        "titre": "Avis sur l'ardoise",
+        "bouton": "Écrire un avis",
+        "lien": "#",
+        "note_vide": "Note moyenne et répartition des étoiles : à brancher sur une application d’avis (ex. Judge.me) avec de vrais avis clients.",
+        "texte_vide": "<p>Les avis des clients s'afficheront ici. La source affiche 25 avis à 4,9/5 : ce ne sont pas les nôtres, rien n'est recopié.</p>"
+      }
+    }
+  },
+  "order": [
+    "bandeau",
+    "main",
+    "histoire",
+    "avantages",
+    "cadeau",
+    "contenu_boite",
+    "faq",
+    "cta",
+    "avis"
+  ]
+}
