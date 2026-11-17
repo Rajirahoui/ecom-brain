@@ -1,0 +1,56 @@
+{
+ "goodsId": "601102050678354",
+ "total": 4,
+ "lus": 4,
+ "avis": [
+  {
+   "id": "74391912471090770",
+   "score": 5,
+   "texte": "Super krzesełka, lekkie. Bardzo dobra jakość.",
+   "nom": "il***79",
+   "date": "le 24 oct. 2025",
+   "variante": "【Noir】",
+   "photos": [],
+   "goodsId": "601102050678354"
+  },
+  {
+   "id": "74297654095402578",
+   "score": 5,
+   "texte": "Dokładnie takie jak chcieliśmy :) świetne! I bardzo wygodne.",
+   "nom": "Daria Oliwia Pla",
+   "date": "le 30 juil. 2025",
+   "variante": "【Noir】",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/2079f65c67/3a6cfd09-009d-455e-84da-8c57cb0cb75a.jpeg"
+   ],
+   "goodsId": "601102050678354"
+  },
+  {
+   "id": "74319968665097810",
+   "score": 5,
+   "texte": "",
+   "nom": "60***06",
+   "date": "le 19 août 2025",
+   "variante": "【Noir】",
+   "photos": [],
+   "goodsId": "601102050678354"
+  },
+  {
+   "id": "74319763630741074",
+   "score": 5,
+   "texte": "",
+   "nom": "60***06",
+   "date": "le 19 août 2025",
+   "variante": "【Noir】",
+   "photos": [],
+   "goodsId": "601102050678354"
+  }
+ ],
+ "similaires_ecartes": 0,
+ "urls": [
+  "https://www.temu.com/fr/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/similar/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/info",
+  "https://rewimg-eu.kwcdn.com/review-image/2079f65c67/3a6cfd09-009d-455e-84da-8c57cb0cb75a.jpeg"
+ ]
+}

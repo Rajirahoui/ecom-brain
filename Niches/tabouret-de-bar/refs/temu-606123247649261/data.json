@@ -1,0 +1,135 @@
+{
+ "url": "https://www.temu.com/fr/2-tabourets-de-bar-marron-moderne-avec--ergonomique-parfaits-pour-les-bars-les-cuisines-et-les--%C3%A0-manger-g-606123247649261.html",
+ "goodsId": 606123247649261,
+ "name": "2 Tabourets de bar marron moderne avec dossier ergonomique, parfaits pour les bars, les cuisines et les salles à manger",
+ "price": "168,98€",
+ "sold": 0,
+ "gallery": [
+  "https://img.kwcdn.com/product/open/5d65b899328b4179bc72399c1319bc8c-goods.jpeg",
+  "https://img.kwcdn.com/product/open/a2cc7bcf97ab4285b07ba2872fb5ca6d-goods.jpeg",
+  "https://img.kwcdn.com/product/open/70922035d9c248cf88ca907927688a42-goods.jpeg",
+  "https://img.kwcdn.com/product/open/99f8c5a2ae85418a8862cd409b21e58a-goods.jpeg",
+  "https://img.kwcdn.com/product/open/4dfa1c7ae51546c48292f339ee4d7b2f-goods.jpeg",
+  "https://img.kwcdn.com/product/open/50af4a79fd134f73b9372627ba3d43e1-goods.jpeg",
+  "https://img.kwcdn.com/product/open/310341078bd2460cac0be4cbe4eb7964-goods.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Bambou",
+    "Autre matériel"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Moderne"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Non"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Assemblé ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 6495,
+   "referenceId": 0
+  },
+  {
+   "key": "Niveau de ressort à gaz",
+   "values": [
+    "Sans tige de levage de gaz"
+   ],
+   "refPid": 7973,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "75M895Q782"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "Guangdong, China"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "img": "https://img.kwcdn.com/product/open/a2cc7bcf97ab4285b07ba2872fb5ca6d-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/5d65b899328b4179bc72399c1319bc8c-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/70922035d9c248cf88ca907927688a42-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/99f8c5a2ae85418a8862cd409b21e58a-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/50af4a79fd134f73b9372627ba3d43e1-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/310341078bd2460cac0be4cbe4eb7964-goods.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:Brown + Métal + Cuir PU",
+   "price": "168,98€",
+   "stock": 100
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 31,
+  "boutique_score": 4.5
+ },
+ "reviews": []
+}
