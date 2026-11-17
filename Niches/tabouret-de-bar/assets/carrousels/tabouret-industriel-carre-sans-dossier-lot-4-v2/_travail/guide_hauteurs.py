@@ -1,5 +1,14 @@
-# Guide « quelle hauteur d'assise » pour le tabouret tissu gris clair, réglable de 62 à 84 cm (Temu 601099657140716).
-# Silhouette = masque de 06-profil.png ; colonne raccourcie pour l'assise basse.
+# Guide « quelle hauteur d'assise » pour le tabouret de bar industriel carré, assise FIXE à 72 cm, lot de 4 (Temu 603562541170348).
+# Copie de ../../tabouret-tissu-lin-gris-clair-v2/_travail/guide_hauteurs.py, adaptée au cas « hauteur fixe » du brief du 17-11
+# comme celles de l'industriel noir et bois et du métal noir empilable (../../tabouret-metal-noir-empilable-76-cm-lot-4-v2/_travail/guide_hauteurs.py) :
+# un seul panneau, recentré sur la planche, celui du plan qui va avec l'assise.
+# 72 cm + 25 à 30 cm = un plan de 97 à 102 cm : ni îlot de 90 cm (18 cm d'écart, trop serré), ni table haute de 105 cm (33 cm).
+# Panneau « Bar, plan d'environ 100 cm » (même tournure que le gris : « plan d'environ 90 cm », « plan d'environ 105 cm »),
+# plan dessiné à 100 cm (28 cm d'écart). Le fournisseur annonce un plan de 89 à 99 cm : 100 cm en est le haut, arrondi ; le bas
+# de sa plage (89 cm, 17 cm d'écart) ne respecte pas la règle des 25 à 30 cm écrite en tête de la planche.
+# Silhouette = masque de 06-profil.png par seuil, entière : pas de colonne à raccourcir (pas de vérin). Une fermeture (max puis min)
+# et le remplissage des petites zones claires enfermées bouchent les reflets de l'acier satiné sans remplir le vide entre les pieds.
+# Usage : python3 _travail/guide_hauteurs.py <dossier des polices> 06-profil.png 05-guide-hauteurs.png
 import sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 FONTS = sys.argv[1]; SRC = sys.argv[2]; OUT = sys.argv[3]
@@ -12,33 +21,30 @@ def D(s, w='Regular'):
     except Exception: pass
     return f
 
+ASSISE = 72; PLAN = 100
+
 # --- silhouette
+# Masque par seuil (pas par remplissage depuis les coins comme le gris) : le blanc enfermé entre les pieds et les barreaux
+# doit rester vide, sinon le piètement devient un rectangle plein.
 src = Image.open(SRC).convert('RGB'); W, H = src.size; px = src.load()
-ff = src.copy()
-for c in [(0, 0), (W - 1, 0), (0, H - 1), (W - 1, H - 1)]:
-    ImageDraw.floodfill(ff, c, (255, 0, 255), thresh=28)
-fp = ff.load(); m = Image.new('L', (W, H), 0); mp = m.load()
+m = Image.new('L', (W, H), 0); mp = m.load()
 for y in range(H):
     for x in range(W):
-        if fp[x, y] != (255, 0, 255): mp[x, y] = 255
-m = m.filter(ImageFilter.MedianFilter(5))
-bb = m.getbbox(); TOP, SOL = bb[1], 1228          # sol = bas du socle (mesuré sur 06-profil.png)
-SEAT = 370                                         # dessus de l'assise
-K = (SOL - SEAT) / 84.0                            # px par cm : la photo = assise au plus haut
-
-# Colonne seule, sans levier ni repose-pieds : 645-820 (sous le levier) puis 905-1075 (sous le repose-pieds).
-ZONES = [(645, 820), (905, 1075)]
-def silhouette(assise_cm):
-    retire = int(round((84 - assise_cm) * K))
-    morceaux, debut = [], TOP
-    for a, b in ZONES:
-        if retire <= 0: break
-        r = min(retire, b - a)
-        morceaux.append(m.crop((0, debut, W, a))); debut = a + r; retire -= r
-    morceaux.append(m.crop((0, debut, W, SOL + 1)))
-    out = Image.new('L', (W, sum(x.height for x in morceaux)), 0); y = 0
-    for x in morceaux: out.paste(x, (0, y)); y += x.height
-    return out, SEAT - TOP
+        if min(px[x, y]) < 200: mp[x, y] = 255
+m = m.filter(ImageFilter.MaxFilter(5)).filter(ImageFilter.MinFilter(5))
+# Les reflets de l'acier laissent parfois des îlots clairs DANS les pieds : toute zone claire enfermée de moins de 3000 px
+# passe en plein ; les grandes zones claires (entre les pieds, entre l'assise et le repose-pieds) et celles qui touchent le bord restent vides.
+import numpy as np
+from scipy import ndimage
+fg = np.array(m) > 0
+lab, n = ndimage.label(~fg)
+tailles = ndimage.sum(np.ones_like(lab), lab, index=range(1, n + 1))
+bord = set(np.unique(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]])))
+for i, t in enumerate(tailles, start=1):
+    if i not in bord and t < 3000: fg[lab == i] = True
+m = Image.fromarray((fg * 255).astype('uint8')).filter(ImageFilter.MedianFilter(3))
+# Pas de dossier : le haut du masque est le dessus de l'assise, le bas est le bas des pieds.
+sil = m.crop(m.getbbox())
 
 # --- planche
 S = 1254; img = Image.new('RGB', (S, S), CREME); d = ImageDraw.Draw(img)
@@ -59,32 +65,32 @@ def label(x, y, txt, f=None, ancre='m'):
     d.rectangle([xx - 8, y - 20, xx + w + 8, y + 20], fill=CREME)
     d.text((xx, y - 19), txt, font=f, fill=NOIR)
 
-def panneau(x0, x1, plan_cm, assise_cm, plage_assise, titre, sous_titre):
+def panneau(x0, x1, plan_cm, assise_cm, txt_assise, txt_plan, titre, sous_titre):
     d.line([(x0, FLOOR), (x1, FLOOR)], fill=NOIR, width=6)
-    sil, seat_off = silhouette(assise_cm)
-    sc = (assise_cm * g) / (sil.height - seat_off)
-    sil = sil.resize((int(sil.width * sc), int(sil.height * sc)), Image.LANCZOS)
-    sil = sil.crop(sil.getbbox())
-    sx = x0 + 20; sy = FLOOR - sil.height
-    img.paste(Image.new('RGB', sil.size, NOIR), (sx, sy), sil)
-    seat_y = FLOOR - assise_cm * g; front = sx + sil.width
+    sc = (assise_cm * g) / sil.height
+    s2 = sil.resize((max(1, int(sil.width * sc)), int(sil.height * sc)), Image.LANCZOS)
+    s2 = s2.crop(s2.getbbox())
+    sx = x0 + 40; sy = FLOOR - s2.height
+    img.paste(Image.new('RGB', s2.size, NOIR), (sx, sy), s2)
+    seat_y = FLOOR - assise_cm * g; front = sx + s2.width
     top_y = FLOOR - plan_cm * g
     slab_x = min(front + 190, x1 - 100)   # le comptoir reste dans le panneau
     d.rectangle([slab_x, top_y, slab_x + 60, FLOOR], fill=NOIR)
     d.rectangle([front - 40, top_y, slab_x + 60, top_y + 16], fill=NOIR)
     xg = (front + slab_x) // 2
-    tirets_v(xg, seat_y, FLOOR); label(xg, (seat_y + FLOOR) / 2, plage_assise, D(24, 'SemiBold'))
+    tirets_v(xg, seat_y, FLOOR); label(xg, (seat_y + FLOOR) / 2, txt_assise, D(24, 'SemiBold'))
     tirets_v(xg, top_y + 16, seat_y); label(xg, (top_y + 16 + seat_y) / 2, '25 à 30 cm', D(24, 'SemiBold'))
     xp = x1 - 22
-    tirets_v(xp, top_y, FLOOR); label(xp, top_y - 34, f'{plan_cm} cm', ancre='r')
+    tirets_v(xp, top_y, FLOOR); label(xp, top_y - 34, txt_plan, ancre='r')
     d.rectangle([x0, 932, x1, 1010], fill=NOIR)
     f1 = G(40); f2 = D(26)
     d.text((x0 + 28, 944), titre, font=f1, fill=CREME)
     w = d.textlength(sous_titre, font=f2); d.text((x1 - 28 - w, 956), sous_titre, font=f2, fill=CREME)
 
-panneau(50, 602, 90, 64, '62 à 65 cm', 'Îlot', "plan d'environ 90 cm")
-panneau(652, 1204, 105, 78, '75 à 80 cm', 'Table haute', "plan d'environ 105 cm")
-centre('Ce tabouret se règle de 62 à 84 cm : il convient aux deux.', 1030, D(28, 'Medium'))
+# Un seul panneau, recentré : même largeur que les autres modèles à hauteur fixe du lot (612 px).
+LP = 612; X0 = (S - LP) // 2
+panneau(X0, X0 + LP, PLAN, ASSISE, f'{ASSISE} cm', f'{PLAN} cm', 'Bar', "plan d'environ 100 cm")
+centre("Assise fixe à 72 cm : pour un plan de bar d'environ 100 cm.", 1030, D(28, 'Medium'))
 # logo de la boutique, comme dans l'en-tête du thème (.logo2) : LE / Tabouret / DE BAR
 def espace(txt, f, y, track):
     w = sum(d.textlength(c, font=f) for c in txt) + track * (len(txt) - 1); x = (S - w) / 2

@@ -1,16 +1,32 @@
-# Trace les cotes fournisseur (Temu 601099657140716, refs/5-cotes-fournisseur.jpg = galerie/04.jpg) sur la base générée 03-cotes-base.png.
-# Valeurs du fournisseur : dossier 32 cm au-dessus de l'assise, assise 44 cm de large, assise de 62 à 84 cm du sol,
-# hauteur totale 93 à 114 cm, socle 39 cm. Pas de profondeur d'assise (37 cm) : elle ne se lit pas de face.
+# Trace les cotes fournisseur (Temu 603562541170348, refs/5-cotes-fournisseur.jpg = galerie/02.jpg, identique à detail/01.jpg)
+# sur la base générée _travail/03-cotes-base.png. Copie de ../../tabouret-tissu-lin-gris-clair-v2/_travail/cotes.py.
+# Valeurs du fournisseur seulement (fiche et galerie/02) : assise carrée de 30 x 30 cm, hauteur 72 cm (assise fixe, pas de dossier :
+# c'est aussi la hauteur totale), repose-pieds à 23 cm du sol. Jamais de « Ø ».
+# Pas tracé : le plan conseillé (89 à 99 cm), qui n'est pas une cote du tabouret ; le poids et la charge.
+# La base est un trois-quarts vu un peu d'en haut, comme la planche du fournisseur : les deux côtés de 30 cm de l'assise se lisent,
+# tracés en oblique, parallèles aux deux bords arrière du dessus de l'assise (comme le fournisseur), au-dessus de l'assise.
+# 72 cm : verticale à gauche, du coin gauche du dessus de l'assise au bas du pied gauche (le pied est sous ce coin).
+# 23 cm : verticale juste à droite du pied le plus proche, du sol au dessous du barreau repose-pieds le plus bas sur ce pied
+# (la flèche du fournisseur va du sol au dessous du barreau).
+#
+# COORDONNÉES À MESURER sur _travail/03-cotes-base.png avant de lancer (python3 _travail/mesurer_cotes.py _travail/03-cotes-base.png
+# donne les coins du dessus de l'assise et le bas des pieds ; le barreau se lit sur la colonne imprimée par ce script) :
+COIN_G = None    # (x, y) coin GAUCHE du dessus de l'assise
+COIN_A = None    # (x, y) coin ARRIÈRE (le plus haut) du dessus de l'assise
+COIN_D = None    # (x, y) coin DROIT du dessus de l'assise
+PIED_G = None    # (x, y) bas du pied gauche (sous COIN_G)
+PIED_P = None    # (x, y) bas du pied le plus proche (celui sous le coin avant)
+BARRE_P = None   # y du dessous du barreau repose-pieds le plus bas, mesuré juste à droite du pied le plus proche
+DECAL = 46       # écart entre les bords de l'assise et les cotes obliques, en px
 from PIL import Image, ImageDraw, ImageFont
-import sys
+import sys, math
+assert None not in (COIN_G, COIN_A, COIN_D, PIED_G, PIED_P, BARRE_P), "mesurer les coordonnées d'abord (voir l'en-tête)"
 base = Image.open(sys.argv[1]).convert('RGB')
 d = ImageDraw.Draw(base)
 F = ImageFont.truetype('/System/Library/Fonts/Avenir Next.ttc', 34, index=5)  # Medium
 C = (34, 34, 34); LW = 2
-SOL = 1120
 
 def tirets(x1, y1, x2, y2, dash=9, gap=7):
-    import math
     L = math.hypot(x2 - x1, y2 - y1); n = 0.0
     while n < L:
         a = n / L; b = min(n + dash, L) / L
@@ -28,23 +44,31 @@ def verticale(x, y1, y2, txt, tick=14):
     d.line([(x - tick, y2), (x + tick, y2)], fill=C, width=LW)
     etiquette(x, (y1 + y2) / 2, txt)
 
-def horizontale(x1, x2, y, txt, tick=14, fond=True):
-    d.line([(x1, y), (x2, y)], fill=C, width=LW)
-    d.line([(x1, y - tick), (x1, y + tick)], fill=C, width=LW)
-    d.line([(x2, y - tick), (x2, y + tick)], fill=C, width=LW)
-    if fond: etiquette((x1 + x2) / 2, y, txt)
+def oblique(p1, p2, txt, decal=DECAL, tick=14, hors=0):
+    # Cote parallèle au bord p1-p2, décalée de `decal` px vers le HAUT de l'image (hors de l'assise),
+    # traits de rappel en tirets depuis les deux coins, petits traits perpendiculaires aux bouts.
+    # `hors` > 0 pousse l'étiquette au-delà de la ligne si le bord est trop court pour la porter.
+    (x1, y1), (x2, y2) = p1, p2
+    L = math.hypot(x2 - x1, y2 - y1); ux, uy = (x2 - x1) / L, (y2 - y1) / L
+    nx, ny = uy, -ux
+    if ny > 0: nx, ny = -nx, -ny
+    a = (x1 + nx * decal, y1 + ny * decal); b = (x2 + nx * decal, y2 + ny * decal)
+    tirets(x1 + nx * 8, y1 + ny * 8, a[0] + nx * 10, a[1] + ny * 10)
+    tirets(x2 + nx * 8, y2 + ny * 8, b[0] + nx * 10, b[1] + ny * 10)
+    d.line([a, b], fill=C, width=LW)
+    for (qx, qy) in (a, b):
+        d.line([(qx - nx * tick, qy - ny * tick), (qx + nx * tick, qy + ny * tick)], fill=C, width=LW)
+    etiquette((a[0] + b[0]) / 2 + nx * hors, (a[1] + b[1]) / 2 + ny * hors, txt)
 
 
-# 32 cm : hauteur du dossier au-dessus de l'assise
-tirets(180, 168, 320, 168); tirets(180, 465, 292, 465); verticale(196, 168, 465, '32 cm')
-# 44 cm : largeur de l'assise, sur la face avant
-horizontale(322, 748, 566, '44 cm')
-# 62 à 84 cm : hauteur d'assise
-tirets(748, 540, 840, 540); verticale(848, 540, SOL, '62 à 84 cm')
-# 93 à 114 cm : hauteur totale
-tirets(640, 168, 1010, 168); verticale(1018, 168, SOL, '93 à 114 cm')
-# 39 cm : socle
-tirets(329, 1070, 329, 1180); tirets(689, 1070, 689, 1180); horizontale(329, 689, 1170, '39 cm')
-# sol
-tirets(180, SOL, 1018, SOL, dash=4, gap=8)
+# 30 cm et 30 cm : les deux côtés du carré de l'assise, sur les deux bords arrière du dessus
+oblique(COIN_G, COIN_A, '30 cm')
+oblique(COIN_A, COIN_D, '30 cm')
+# 72 cm : hauteur d'assise (= hauteur totale), à gauche
+xv = min(COIN_G[0], PIED_G[0]) - 70
+tirets(COIN_G[0] - 10, COIN_G[1], xv - 14, COIN_G[1]); tirets(PIED_G[0] - 10, PIED_G[1], xv - 14, PIED_G[1])
+verticale(xv, COIN_G[1], PIED_G[1], '72 cm')
+# 23 cm : repose-pieds, du sol au dessous du barreau, juste à droite du pied le plus proche
+xr = PIED_P[0] + 46
+verticale(xr, BARRE_P, PIED_P[1], '23 cm', tick=10)
 base.save(sys.argv[2])

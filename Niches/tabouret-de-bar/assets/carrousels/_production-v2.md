@@ -45,8 +45,8 @@ Les décors suivent la bibliothèque. D5 à D27 servent d'abord ; une fois les 2
 | 14 | `tabouret-velours-bordeaux-reglable` | 601099667516774 | D19 | préparé, 0 image sur 12 (quota), reprise vers 22 h 30 |
 | 15 | `tabouret-simili-cuir-marron` | 601102599222829 | D20 | préparé, 0 image sur 12 (quota), reprise vers 22 h 30 |
 | 16 | `tabouret-industriel-carre-sans-dossier-lot-4` | 603562541170348 | D21 | préparation (quota) |
-| 17 | `tabouret-scandinave-coque-blanche-69-cm` | 603735682040120 | D22 | préparation (quota) |
-| 18 | `tabouret-acacia-rond-75-cm` | 604085990334732 | D23 | préparation (quota) |
+| 17 | `tabouret-scandinave-coque-blanche-69-cm` | 603735682040120 | D22 | préparé, 0 image sur 12 (quota) |
+| 18 | `tabouret-acacia-rond-75-cm` | 604085990334732 | D23 | préparé, 0 image sur 12 (quota) |
 | 19 | `tabouret-bois-assise-selle-reglable` | 601099666161500 | D24 | à faire |
 | 20 | `tabouret-cannage-rotin-bois-66-cm` | 605638771992879 | D25 | à faire |
 | 21 | `tabouret-pliant-effet-rotin-marron-80-cm` | 603357506816352 | D26 | à faire |

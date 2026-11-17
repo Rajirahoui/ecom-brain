@@ -1,13 +1,15 @@
 #!/bin/bash
 # generer_web.sh <nom1> [nom2 ...] : génère les images dans ChatGPT web (Chrome robot 9444), une après l'autre.
-# Copie du kit du vert (../../tabouret-coussins-tissu-vert-v2/_travail/generer_web.sh), références du gris.
-D="/Users/redle/Desktop/Ecom Brain/Niches/tabouret-de-bar/assets/carrousels/tabouret-tissu-lin-gris-clair-v2"
+# Moteur de SECOURS seulement, si Codex répond « usage limit » (brief du lot, § 4).
+# Copie du kit du gris (../../tabouret-tissu-lin-gris-clair-v2/_travail/generer_web.sh) ; gpt_image_web.mjs = version corrigée du rouge,
+# qui referme son propre onglet même en cas d'erreur (jamais browser.close(), jamais l'onglet d'un autre agent).
+# Pas de vue de dos réelle pour ce modèle : pas de 4e référence (images 09 et 10 = autres positions, mêmes 3 références).
+D="/Users/redle/Desktop/Ecom Brain/Niches/tabouret-de-bar/assets/carrousels/tabouret-industriel-carre-sans-dossier-lot-4-v2"
 cd "$D"
-R3="refs/1-produit-fournisseur.jpg refs/2-client-profil.jpeg refs/3-client-coutures.jpeg"
+R3="refs/1-produit-fournisseur.jpg refs/2-client-couleur.jpeg refs/3-client-rangee.jpeg"
 for n in "$@"; do
   case "$n" in
-    09-dos|10-gros-plan-dos) refs="$R3 refs/4-client-dos.jpeg" ;;
-    04-macro-tissu) refs="refs/3-client-coutures.jpeg refs/6-client-matiere.jpeg" ;;
+    04-macro-bois) refs="refs/2-client-couleur.jpeg refs/6-client-matiere.jpeg" ;;
     *) refs="$R3" ;;
   esac
   case "$n" in 03-cotes-base|12-fond-avis) out="_travail/$n.png" ;; *) out="$n.png" ;; esac
