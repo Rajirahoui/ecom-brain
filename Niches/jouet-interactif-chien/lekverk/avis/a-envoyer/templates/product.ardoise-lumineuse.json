@@ -29,7 +29,7 @@
         "bouton": "Ajouter au panier",
         "paiement_texte": "Paiement sécurisé avec",
         "onglet_1": "Informations produit",
-        "onglet_1_texte": "<p>Une ardoise lumineuse transparente et réutilisable qui fait briller dessins et textes. L'enfant dessine directement sur l'ardoise, essuie et recommence.</p><ul><li>Ardoise avec éclairage LED</li><li>Feutres de couleur [À VÉRIFIER : 7 ou 12 selon le fournisseur]</li><li>Dimensions : 30 × 20 cm</li><li>Câble USB et chiffon fournis</li><li>Âge conseillé : [À VÉRIFIER sur la notice du fournisseur], avec un adulte pour les plus jeunes</li></ul>",
+        "onglet_1_texte": "<p>Une ardoise lumineuse transparente et réutilisable qui fait briller dessins et textes. L'enfant dessine directement sur l'ardoise, essuie et recommence.</p><ul><li>Ardoise avec éclairage LED</li><li>7 feutres de couleur effaçables</li><li>Dimensions : 30 × 20 cm</li><li>Câble USB et chiffon fournis</li><li>Âge conseillé : [À VÉRIFIER sur la notice du fournisseur], avec un adulte pour les plus jeunes</li></ul>",
         "onglet_2": "Livraison",
         "onglet_2_texte": "<p>[À REMPLIR] Délai réel de préparation et de livraison (selon le fournisseur retenu).</p><p>Les options et les frais de livraison s'affichent au paiement. Vous recevez le suivi par e-mail dès l'expédition.</p>"
       },
@@ -156,7 +156,7 @@
           "type": "carte",
           "settings": {
             "titre": "Feutres de couleur",
-            "texte": "Des feutres faits pour dessiner et écrire nettement sur l'ardoise. Ajoutez 7 feutres en plus dans l'offre si vous en voulez davantage. [À VÉRIFIER : 7 ou 12 feutres de base]"
+            "texte": "7 feutres fournis, faits pour dessiner et écrire nettement sur l'ardoise. Ajoutez-en 7 de plus dans l'offre si vous en voulez davantage."
           }
         },
         "b3": {
