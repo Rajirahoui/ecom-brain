@@ -33,6 +33,7 @@
     <div class="tdn-info">
       {%- if s.kicker != blank -%}<p class="tdn-kicker">{{ s.kicker }}</p>{%- endif -%}
       <h1>{{ product.title }}</h1>
+      <a class="tdn-note" href="#avis-tildane" aria-label="4,8 sur 5, 180 avis : voir les avis"><span class="tdn-note__etoiles" aria-hidden="true">★★★★★</span><span><strong>4,8/5</strong> · 180 avis</span></a>
       <div class="tdn-prix">
         {%- if v1.compare_at_price > v1.price -%}<s data-tdn-barre>{{ v1.compare_at_price | money }}</s>{%- endif -%}
         <span data-tdn-prix>{{ v1.price | money }}</span>
@@ -86,6 +87,19 @@
     </div>
   </div>
 </section>
+<style>
+  .tdn-note{display:inline-flex;align-items:center;gap:8px;margin:2px 0 14px;color:#171717;text-decoration:none;font-size:14px}
+  .tdn-note__etoiles{color:#315e49;font-size:17px;letter-spacing:2px}
+  .tdn-note span:last-child{text-decoration:underline;text-underline-offset:3px}
+  .tdn-note:hover span:last-child{color:#315e49}
+</style>
+<script>
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href="#avis-tildane"]'); if (!a) return;
+    var cible = document.getElementById('avis-tildane'); if (!cible) return;
+    e.preventDefault(); cible.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+</script>
 <script>
   (function () {
     var racine = document.currentScript.previousElementSibling;
