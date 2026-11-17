@@ -1,0 +1,142 @@
+{
+ "url": "https://www.temu.com/fr/tabouret-de-bar-%C3%A0-hauteur-r%C3%A9glable-avec--pieds-chaise-de-comptoir-pivotante-rembourr%C3%A9e-en-velours-cadre-en-m%C3%A9tal-noir-jaune-moutarde-g-606674547007517.html",
+ "goodsId": 606674547007517,
+ "name": "Tabouret de bar à hauteur réglable avec repose-pieds, chaise de comptoir pivotante rembourrée en velours, cadre en métal noir, jaune moutarde",
+ "price": "115,14€",
+ "sold": "1 vente",
+ "gallery": [
+  "https://img.kwcdn.com/product/open/772da401e47a47dda96dfe964e84029d-goods.jpeg",
+  "https://img.kwcdn.com/product/open/b7e9c75e717e43c3a33f4ec6874ca386-goods.jpeg",
+  "https://img.kwcdn.com/product/open/0338a69272b842de9ff905b37c15b4fd-goods.jpeg",
+  "https://img.kwcdn.com/product/open/05a34038581b41b6955a8656a80b0725-goods.jpeg",
+  "https://img.kwcdn.com/product/open/ba27512e88514863827b349a1c5c7b9a-goods.jpeg",
+  "https://img.kwcdn.com/product/open/772da401e47a47dda96dfe964e84029d-goods.jpeg",
+  "https://img.kwcdn.com/product/open/2f8a2f2d170948eab4b6937417491bee-goods.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Métal"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Col rond"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Moderne"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Non"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Marque",
+   "values": [
+    "VIDAXL"
+   ],
+   "refPid": 1960,
+   "referenceId": 1000002975021
+  },
+  {
+   "key": "Assemblé ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 6495,
+   "referenceId": 0
+  },
+  {
+   "key": "Niveau de ressort à gaz",
+   "values": [
+    "Niveau 1"
+   ],
+   "refPid": 7973,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "50M486Q807"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "HK"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "img": "https://img.kwcdn.com/product/open/1e6137c38142405d8639be10e55d36be-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/6e503348e7d44bdfbb19efaaafa00af6-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/8d88f396d1a34ba29b8239c6dc1c8a4b-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/ef66794f19ec4d74b313370c9cd2ccff-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/36245e98d0fe48888a20de7147823faf-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/8a1b674acd7b419f894df7a43fd6b90b-goods.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:T3654",
+   "price": "115,14€",
+   "stock": 2
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 0,
+  "boutique_score": 0
+ },
+ "reviews": []
+}

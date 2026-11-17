@@ -1,0 +1,153 @@
+{
+ "url": "https://www.temu.com/fr/tabouret-de-bar-en-tissu-jaune-avec-cadre-en-acier-chrom%C3%A9--%C3%A0-gaz-hauteur-r%C3%A9glable-si%C3%A8ge-pivotant-pour-comptoir-de-cuisine-salon-chaise-haute-moderne-g-607109009799222.html",
+ "goodsId": 607109009799222,
+ "name": "Tabouret de bar en tissu jaune avec cadre en acier chromé, levier à gaz, hauteur réglable, siège pivotant pour comptoir de cuisine, salon, chaise haute moderne",
+ "price": "104,30€",
+ "sold": 0,
+ "gallery": [
+  "https://img.kwcdn.com/product/open/18a452597391409a8d76b261fa0f6a4e-goods.jpeg",
+  "https://img.kwcdn.com/product/open/d567e34a41f94d49b3c2d20376d78d1c-goods.jpeg",
+  "https://img.kwcdn.com/product/open/29bc125b86334fb2bca7b06bfafda2e8-goods.jpeg",
+  "https://img.kwcdn.com/product/open/7321d74fa41f4836a2ecbffbfc366799-goods.jpeg",
+  "https://img.kwcdn.com/product/open/49fb092612c545a5b8eb1a9dc0c61f88-goods.jpeg",
+  "https://img.kwcdn.com/product/open/097a3a348c194af49219251c1f5fc496-goods.jpeg",
+  "https://img.kwcdn.com/product/open/097a3a348c194af49219251c1f5fc496-goods.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Métal",
+    "Bois dur"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Moderne"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Espèces d'arbres",
+   "values": [
+    "Bois dur"
+   ],
+   "refPid": 4097,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Type de formation de bois",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 4098,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Assemblé ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 6495,
+   "referenceId": 0
+  },
+  {
+   "key": "Niveau de ressort à gaz",
+   "values": [
+    "Niveau 1"
+   ],
+   "refPid": 7973,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "4XMVV66X1W"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "HK"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "img": "https://img.kwcdn.com/product/open/9a72ab3ed0f1452bb59f7d4a5b605779-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/96068464926d40888f7bfcff59194859-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/d35efabc353549f58f71d1ac1d6524d7-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/693e4436e68f4584b8ece1717cbe7d0d-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/b880cfb69b774984acf5c1cfedaa6a22-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/42f14db498624b77aa21b09e32df1ed2-goods.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:A5292",
+   "price": "104,30€",
+   "stock": 4
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 3,
+  "boutique_score": 5
+ },
+ "reviews": []
+}

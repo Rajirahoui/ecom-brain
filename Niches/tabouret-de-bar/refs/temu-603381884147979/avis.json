@@ -1,0 +1,29 @@
+{
+ "goodsId": "603381884147979",
+ "total": 1,
+ "lus": 1,
+ "avis": [
+  {
+   "id": "74796723859380491",
+   "score": 5,
+   "texte": "livré tres rapidement\nbeaux tabourets",
+   "nom": "Isalli C'est la Vie",
+   "date": "le 27 oct. 2026",
+   "variante": "Vert clair / 2",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/21674a1f5c/1facf6de-b607-453a-b97f-fd6451ecf43b.jpeg"
+   ],
+   "goodsId": "603381884147979"
+  }
+ ],
+ "similaires_ecartes": 20,
+ "urls": [
+  "https://www.temu.com/fr/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/info",
+  "https://www.temu.com/fr/api/bg/engels/reviews/similar/list",
+  "https://rewimg-eu.kwcdn.com/review-image/21674a1f5c/1facf6de-b607-453a-b97f-fd6451ecf43b.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/211523436d4/a5dd892d-5f67-4a3e-90fa-cfd302e320c1.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/21140d63c60/9f34d065-3948-4e89-9d80-2589ff7b6d8e_5712x4284.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/21137b26a14/83b4b5f0-c46b-4e26-b88f-b4ddd1ff253a.jpeg"
+ ]
+}

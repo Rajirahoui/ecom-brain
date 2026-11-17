@@ -14,6 +14,7 @@ Ce sont les règles apprises en produisant des centaines de pubs. Tu peux en ajo
 - **Personnes = avatars IA.** Chaque personne de la source est remplacée par un avatar IA créé pour l'occasion (planche personnage). On ne copie jamais le visage d'une vraie personne et on ne floute jamais.
 - **Aucun logo, marque ou offre du concurrent** ne reste dans l'image.
 - **Le texte aussi, à l'identique** (Raji, 17-11, B001) : la voix dit la traduction fidèle de ce que dit la source, phrase par phrase, promo comprise si elle est vraie chez nous. On ne remplace pas une phrase par une autre idée. Seule exception : raccourcir pour tenir dans la fenêtre du plan.
+- **Fidèle au sens, jamais au mot à mot** (Raji, 17-11) : chaque phrase est reformulée comme la dirait un vrai créateur français, avec le même sens et le même ton que la source. Pas de calque du norvégien : on écrit « l'ardoise lumineuse », jamais « un tableau transparent éclairé par LED ». Test : lue à voix haute, la phrase doit sonner comme une vraie vidéo française, pas comme une traduction.
 - **Les sous-titres aussi, à l'identique** (Raji, 17-11, B001) : même style que la source (police la plus proche mesurée, taille, couleur, contour, position, animation). Cela remplace le § 5 quand on reproduit une pub.
 
 ## 3. Réalisme

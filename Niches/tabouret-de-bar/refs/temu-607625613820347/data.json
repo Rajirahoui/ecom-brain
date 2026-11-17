@@ -1,0 +1,134 @@
+{
+ "url": "https://www.temu.com/fr/set-of-2-modern-swivel-bar-stools-with-armrests-height-adjustable-360-degree-rotation-padded-counter-chairs-for-home-and-restaurant-g-607625613820347.html",
+ "goodsId": 607625613820347,
+ "name": "Lot de 2 tabourets de bar pivotants modernes avec accoudoirs, hauteur réglable, rotation à 360 degrés, chaises de comptoir rembourrées pour la maison et le restaurant",
+ "price": "135,91€",
+ "sold": 0,
+ "gallery": [
+  "https://img.kwcdn.com/product/open/c6b6462ddecb4bdfaf2145d0a014e9d9-goods.jpeg",
+  "https://img.kwcdn.com/product/open/e392b557f96749bca75cc3680a7069a8-goods.jpeg",
+  "https://img.kwcdn.com/product/open/d59c4ff361e948d088829a05c876223d-goods.jpeg",
+  "https://img.kwcdn.com/product/open/85a7876377904eb4ac0a840b373b3ab3-goods.jpeg",
+  "https://img.kwcdn.com/product/open/6046f933144b4b1998ad9d23b4380ef0-goods.jpeg",
+  "https://img.kwcdn.com/product/open/c6b6462ddecb4bdfaf2145d0a014e9d9-goods.jpeg",
+  "https://img.kwcdn.com/product/open/f80dfa0fb650446aaa3ed95f28942b7c-goods.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Tissu"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Col rond"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Moderne"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Non"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Assemblé ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 6495,
+   "referenceId": 0
+  },
+  {
+   "key": "Niveau de ressort à gaz",
+   "values": [
+    "Niveau 1"
+   ],
+   "refPid": 7973,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "5VMW76KK83"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "HK"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "img": "https://img.kwcdn.com/product/open/86b5e81fb4ff4865934d104eabcd0bd5-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/18ef3dff0501483e8682754f97741147-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/4c47df20db044a198b17dd0deb3a140d-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/8d20497598b5415885bb652b5f82a0dc-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/55d083d00cc345ab91ed2876a16ab2f9-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/9da68f0dd1fd433a9f812d43ab426735-goods.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:Y6672",
+   "price": "135,91€",
+   "stock": 36
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 5,
+  "boutique_score": 4.6
+ },
+ "reviews": []
+}

@@ -1,0 +1,24 @@
+{
+ "goodsId": "603678236850058",
+ "total": 1,
+ "lus": 1,
+ "avis": [
+  {
+   "id": "74791176321939338",
+   "score": 3,
+   "texte": "",
+   "nom": "ca***67",
+   "date": "le 22 oct. 2026",
+   "variante": "Gris clair / 1",
+   "photos": [],
+   "goodsId": "603678236850058"
+  }
+ ],
+ "similaires_ecartes": 15,
+ "urls": [
+  "https://www.temu.com/fr/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/info",
+  "https://www.temu.com/fr/api/bg/engels/reviews/similar/list",
+  "https://rewimg-eu.kwcdn.com/review-image/2079f65e42/be936341-9c78-49c3-84ff-ba7309abd2dd.jpeg"
+ ]
+}

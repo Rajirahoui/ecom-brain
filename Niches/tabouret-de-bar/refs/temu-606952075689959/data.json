@@ -1,0 +1,134 @@
+{
+ "url": "https://www.temu.com/fr/tabouret-de-bar-40x40x100cm-si%C3%A8ge-rembourr%C3%A9-housse-textile-cadre-en-m%C3%A9tal-chaise-de-comptoir-pour-%C3%AElot-de-cuisine-salle-%C3%A0-manger-caf%C3%A9-bar-r%C3%A9ception-g-606952075689959.html",
+ "goodsId": 606952075689959,
+ "name": "Tabouret de bar 40x40x100cm Siège rembourré Housse textile Cadre en métal Chaise de comptoir pour îlot de cuisine Salle à manger Café Bar Réception",
+ "price": "127,07€",
+ "sold": 0,
+ "gallery": [
+  "https://img.kwcdn.com/product/open/5c1a87f11f8d4f02b0fbefc872cf1d4c-goods.jpeg",
+  "https://img.kwcdn.com/product/open/ae0300e90e8f40549d4f6fd67a5a3dae-goods.jpeg",
+  "https://img.kwcdn.com/product/open/035b9a7e0ca5459cbb6c1c0445ee89a4-goods.jpeg",
+  "https://img.kwcdn.com/product/open/501edf0ac99d4a3180f1a107b9fcb76f-goods.jpeg",
+  "https://img.kwcdn.com/product/open/eae96e7257cd420cab255cc76e4866e4-goods.jpeg",
+  "https://img.kwcdn.com/product/open/5c1a87f11f8d4f02b0fbefc872cf1d4c-goods.jpeg",
+  "https://img.kwcdn.com/product/open/e1a7dbc0f5e648a18f527791bbb2b956-goods.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Autre matériel"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Contemporain"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Non"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Assemblé ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 6495,
+   "referenceId": 0
+  },
+  {
+   "key": "Niveau de ressort à gaz",
+   "values": [
+    "Sans tige de levage de gaz"
+   ],
+   "refPid": 7973,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "15M4G6V7WV"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "HK"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "img": "https://img.kwcdn.com/product/open/8c29c8bfe22d4c6c8010a1239f506592-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/621351c3ed624a73996af3e9b2eb4620-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/77782ea3fae741e1b914873db0be8d29-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/7135ddf9c8a44781b4c277c0c0d4d571-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/190b8016439842e6815bbf1a1835c988-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/4e01f6da72314cac85bad362de54a17f-goods.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:Style1",
+   "price": "127,07€",
+   "stock": 1
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 3,
+  "boutique_score": 3.7
+ },
+ "reviews": []
+}

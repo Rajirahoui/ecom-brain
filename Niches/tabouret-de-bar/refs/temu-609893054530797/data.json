@@ -1,0 +1,194 @@
+{
+ "url": "https://www.temu.com/fr/ensemble-de-2-tabourets-de-bar-2-coques-de-si%C3%A8ge-en-plastique-cadre-en-m%C3%A9tal-%C3%A0--pieds-avec-%C3%A9querres-embouts-antid%C3%A9rapants-tabouret-de-bar-moderne-pour-salon-de-caf%C3%A9-g-609893054530797.html",
+ "goodsId": 609893054530797,
+ "name": "Ensemble de 2 tabourets de bar, 2 coques de siège en plastique, cadre en métal à quatre pieds avec équerres, embouts antidérapants, tabouret de bar moderne pour salon de café",
+ "price": "181,98€",
+ "sold": 0,
+ "gallery": [
+  "https://img-eu.kwcdn.com/local-goods-img/737653b5/be0ba5f8-968e-4e2e-bef9-bf60c905b490/72406497df5efdb4bb6b9fea07671693.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/16789ff2/8fdd5cad-11e3-4da8-89cd-ab2a221f24d8/6e8311561bb799708e50f0aeb64b34df.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/8266dc62/010dc1f7-eeae-49d0-9c31-ad16341ae060/e2b2b9bd2378a31a50e78fbce22ad5be.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/b0bc37b7/607bb824-7142-4c9b-adbd-b2bf6663825d/21b54fc151d7594efed93bb4dc521ad5.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/e949decd/da58e7a5-5709-4ddb-9fd7-99491c349aa1/b14b5c6b705f1435d2c52ed8196e4373.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/215ca5d7/f1bd2b2d-8a82-41d4-bdd6-b9488fd10551/13e4aee130ad965f250f18f483060db1.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/de07d3be/a1b10d74-4945-4ab2-a6e0-50447ee2bac4/e494be9f03e0fb390626fd692cb3aacf.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/6a581ae5/cda0aa25-ff72-44a9-873d-991433314c9c/23594fbec9345087511573b4d6716368.jpeg.a.jpg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Autre matériel",
+    "Panneau à base de bois"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Matériau du siège",
+   "values": [
+    "matériaux de revêtement"
+   ],
+   "refPid": 684,
+   "referenceId": 0
+  },
+  {
+   "key": "Caractéristiques du tabouret de bar",
+   "values": [
+    "Ajustable"
+   ],
+   "refPid": 685,
+   "referenceId": 0
+  },
+  {
+   "key": "Matériau du cadre",
+   "values": [
+    "Métal"
+   ],
+   "refPid": 186,
+   "referenceId": 0
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Contemporain"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Espèces d'arbres",
+   "values": [
+    "Bois dur"
+   ],
+   "refPid": 4097,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Type de formation de bois",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 4098,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Marque",
+   "values": [
+    "FAUMRTA"
+   ],
+   "refPid": 1960,
+   "referenceId": 110024343155
+  },
+  {
+   "key": "Propriétés de la batterie",
+   "values": [
+    "Sans batterie"
+   ],
+   "refPid": 2153,
+   "referenceId": 0
+  },
+  {
+   "key": "Assemblé ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 6495,
+   "referenceId": 0
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "16MWW8Q722"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "Guangdong, China"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "text": "Toujours très polyvalent : Il combine une ambiance luxueuse avec un design moderne et minimaliste. L'abat-jour monochrome est complété par des pieds en métal à filigrane, dont les formes incurvées s'harmonisent. Convient aux espaces commerciaux comme les cafés, ainsi qu'aux environnements privés – qu'il s'agisse de l'îlot de cuisine, du balcon ou d'un salon – et s'harmonise avec divers styles d'intérieur.\nConception de confort ergonomique : La coque de siège monobloc est précisément adaptée aux courbes des fesses et du dos. Toutes les bords sont arrondis et polis, et le repose-pieds en métal assorti assure une assise sans fatigue - idéal pour les repas longs ou les moments de détente.\nMatériaux durables et pratiques : La surface de la coque de siège est lisse et résistante aux rayures. Les pieds en métal sont protégés contre la rouille et conservent leur brillant naturel, ne se décolorant pas ni s'oxydant même avec une utilisation à long terme.\nStabilité et sécurité : Le support à quatre pieds est incliné vers l'extérieur et équipé de contre-soutiens croisés, ce qui permet de supporter en toute sécurité une charge de jusqu'à 120 kg. Les capuchons de butée antidérapants assurent la stabilité, empêchent le glissement et protègent simultanément le sol des rayures.\nEmballage individuel : 2 tabourets sont livrés ensemble dans un seul paquet - facilite le transport et réduit le risque de dommages pendant la chaîne de livraison. Montage facile : avec les instructions d'assemblage incluses, la plupart des utilisateurs peuvent terminer l'assemblage en 15-20 minutes.\nRemarque : En raison des écrans et des conditions d'éclairage différents, il est possible que des déviations de couleur légères apparaissent entre le produit et l'image. Les tailles mesurées manuellement peuvent légèrement différer du produit livré. Merci de votre compréhension."
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/6a581ae5/cda0aa25-ff72-44a9-873d-991433314c9c/23594fbec9345087511573b4d6716368.jpeg.a.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/737653b5/be0ba5f8-968e-4e2e-bef9-bf60c905b490/72406497df5efdb4bb6b9fea07671693.jpeg.a.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/8266dc62/010dc1f7-eeae-49d0-9c31-ad16341ae060/e2b2b9bd2378a31a50e78fbce22ad5be.jpeg.a.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/b0bc37b7/607bb824-7142-4c9b-adbd-b2bf6663825d/21b54fc151d7594efed93bb4dc521ad5.jpeg.a.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/16789ff2/8fdd5cad-11e3-4da8-89cd-ab2a221f24d8/6e8311561bb799708e50f0aeb64b34df.jpeg.a.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/215ca5d7/f1bd2b2d-8a82-41d4-bdd6-b9488fd10551/13e4aee130ad965f250f18f483060db1.jpeg.a.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/e949decd/da58e7a5-5709-4ddb-9fd7-99491c349aa1/b14b5c6b705f1435d2c52ed8196e4373.jpeg.a.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/de07d3be/a1b10d74-4945-4ab2-a6e0-50447ee2bac4/e494be9f03e0fb390626fd692cb3aacf.jpeg.a.jpg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Articles:Variante 1",
+   "price": "181,98€",
+   "stock": 31
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 571,
+  "boutique_score": 4.4
+ },
+ "reviews": []
+}
