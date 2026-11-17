@@ -63,14 +63,33 @@ def refs_cle(k):
 
 
 def duree(pid):
+    if pid == 'S02': return 5   # S02 : 66 images, 6 clés (une toutes les 13 images) ; la v2 n'en avait que 3 -> lunettes, cheveux inventés
     return 4 if pid == 'S03' else _duree_b003(pid)   # S03 : 57 images, 5 clés aux secondes entières (une toutes les 14 images)
 
 
 b003.prompt_cle, b003.refs_cle, b003.duree = prompt_cle, refs_cle, duree
 
+# 17/11 ~02h30 — S02 (la fille de dos -> l'ado). Raji : « la vidéo doit être la même avec le même produit… aide-toi de Codex ».
+# Wan (Animate Replace puis Video Edit) redessinait l'ardoise (feuille à fleurs, visage au trait). Ici : clés Codex sur 6 vraies
+# images (l'ado seul change, ardoise au pixel près), ancre 121, référence de l'ado PROPRE (de dos, aucun objet), puis Grok.
+ANCRE['S02'] = 121
+b003.ADO_DE_DOS['S02'] = b003.T / 'mannequins' / 'ado-de-dos-ref-propre-720.jpg'
+K_PRODUIT = (" The LED drawing board, its white frame, its LED strip, the paper under it and the glowing blue drawing on it are the "
+             "real product: they stay pixel-identical to the first image, never replaced by a sheet, a book or another drawing. ")
+_prompt_v3 = prompt_cle
 
-def cles():
-    ids = sorted({k for p in PLANS_V3 for k in b003.cles_plan(p)})
+
+def prompt_cle(k):
+    return _prompt_v3(k) + (K_PRODUIT if b003.plan_de(k)[0] == 'S02' else '')
+
+
+b003.prompt_cle = prompt_cle
+b003.CONSIGNES_GROK['S02'] += (" The board, its frame, its LED strip and the drawing on it are never redrawn: they stay exactly those of the "
+                               "reference frames the whole time.")
+
+
+def cles(plans=None):
+    ids = sorted({k for p in (plans or PLANS_V3) for k in b003.cles_plan(p)})
     manquantes = [k for k in ids if not (b003.CLES / f'orig-{k:04d}.png').exists()]
     for k, im in b003.images_source(manquantes).items(): im.save(b003.CLES / f'orig-{k:04d}.png')
     for lot in ([k for k in ids if k in ANCRE.values()], [k for k in ids if k not in ANCRE.values()]):
@@ -123,7 +142,7 @@ def comparaison():
 if __name__ == '__main__':
     for d in (b003.CLES, b003.CLIPS, b003.VERIF, b003.BRUTS): d.mkdir(parents=True, exist_ok=True)
     cmd, reste = (sys.argv[1] if len(sys.argv) > 1 else ''), sys.argv[2:]
-    if cmd == 'cles': cles()
+    if cmd == 'cles': cles(reste or None)
     elif cmd == 'verif': verif()
     elif cmd == 'grok':
         with ThreadPoolExecutor(3) as ex:

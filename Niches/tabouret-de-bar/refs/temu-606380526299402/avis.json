@@ -1,0 +1,56 @@
+{
+ "goodsId": "606380526299402",
+ "total": 4,
+ "lus": 4,
+ "avis": [
+  {
+   "id": "74807073405167882",
+   "score": 4,
+   "texte": "",
+   "nom": "ja***61",
+   "date": "le 5 nov. 2026",
+   "variante": "Noir anthracite",
+   "photos": [],
+   "goodsId": "606380526299402"
+  },
+  {
+   "id": "74800846155573514",
+   "score": 4,
+   "texte": "",
+   "nom": "do***ba",
+   "date": "le 30 oct. 2026",
+   "variante": "【Beige】",
+   "photos": [],
+   "goodsId": "606380526299402"
+  },
+  {
+   "id": "74744073163925770",
+   "score": 5,
+   "texte": "",
+   "nom": "la***et",
+   "date": "le 9 sept. 2026",
+   "variante": "【Beige】",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/21152342fce/056b4d7a-02bc-4151-bf48-4cdd9462c456_675x1200.jpeg"
+   ],
+   "goodsId": "606380526299402"
+  },
+  {
+   "id": "74784778414483722",
+   "score": 4,
+   "texte": "",
+   "nom": "Michele Riemma",
+   "date": "le 16 oct. 2026",
+   "variante": "【Beige】",
+   "photos": [],
+   "goodsId": "606380526299402"
+  }
+ ],
+ "similaires_ecartes": 0,
+ "urls": [
+  "https://www.temu.com/fr/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/similar/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/info",
+  "https://rewimg-eu.kwcdn.com/review-image/21152342fce/056b4d7a-02bc-4151-bf48-4cdd9462c456_675x1200.jpeg"
+ ]
+}
