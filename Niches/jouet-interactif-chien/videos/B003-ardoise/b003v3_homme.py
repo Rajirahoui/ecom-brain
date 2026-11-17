@@ -18,10 +18,10 @@ import av
 from PIL import Image, ImageDraw
 import b003, b004
 
-PLANS_V3 = ['S01', 'S03', 'S20']
+PLANS_V3 = ['S01', 'S02', 'S03', 'S20']   # S02 ajouté le 17/11 (fille de dos -> ado, ardoise réelle)
 W3 = b003.T / 'v3homme'
 b003.CLES, b003.CLIPS, b003.VERIF, b003.BRUTS = W3 / 'cles', W3 / 'clips', W3 / 'verif', W3 / 'codex'
-b003.REGISTRE, b003.PLAFOND, b003.PROJET = W3 / 'depenses.jsonl', 75.0, 'TDN-B003-v3-homme'   # devis ~55 cr
+b003.REGISTRE, b003.PLAFOND, b003.PROJET = W3 / 'depenses.jsonl', 100.0, 'TDN-B003-v3-homme'   # devis ~55 cr ; +22,5 pour S02 (17/11, Raji : « les crédits utilise selon ton besoin »)
 b003.TETE_HOMME, b003.TETE_HOMME_2 = b004.TETE_HOMME, b004.TETE_HOMME_2
 b003.PERSONNES['homme'] = b004.PERSONNES['homme']   # « same face with warm brown eyes… no morphing » (créa 4)
 BASE = b003.ICI / 'B003-version-finale-v2.mp4'
