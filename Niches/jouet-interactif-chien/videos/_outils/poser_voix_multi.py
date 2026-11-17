@@ -87,7 +87,7 @@ CREAS = {
     ]),
     # B007 = plan P21 de la créa 4 (0 -> 2,17 s) puis la créa 3 depuis son image 121 (4,033 s) : B003 décalée de -1,863 s.
     "B007": dict(duree=39.967, lignes=[
-        (0.00, [("max-b004", 0)], None),
+        (0.00, [("max-b007-l1", 0)], None),          # 17-11 : accroche refaite, langue « French » (Raji : accent canadien)
         (2.30, [("max-b003", 1), ("max-b003-patch", 0)], None),
         (6.86, [("max-b003", 2), ("max-b003-patch", 1)], None),
         (11.58, [("max-b003", 3), ("max-b003-patch", 2)], None),
