@@ -1,13 +1,16 @@
-# Trace les cotes fournisseur (Temu 601099657140716, refs/5-cotes-fournisseur.jpg = galerie/04.jpg) sur la base générée 03-cotes-base.png.
-# Valeurs du fournisseur : dossier 32 cm au-dessus de l'assise, assise 44 cm de large, assise de 62 à 84 cm du sol,
-# hauteur totale 93 à 114 cm, socle 39 cm. Pas de profondeur d'assise (37 cm) : elle ne se lit pas de face.
+# Trace les cotes fournisseur (Temu 605581544943010, refs/5-cotes-fournisseur.jpg = galerie/04.jpg) sur la base générée 03-cotes-base.png.
+# Valeurs du fournisseur : dossier 30 cm au-dessus de l'assise, assise 43 cm de large, assise de 55 à 76 cm du sol,
+# hauteur totale 92 à 113 cm, socle 41 cm. Pas de profondeur d'assise (38 cm) : elle ne se lit pas sur cette vue.
+# Coordonnées mesurées sur la base (balayage des pixels non blancs) : haut du dossier 161, jonction dossier/assise (245, 511),
+# coin avant droit de l'assise (788, 548), face avant de l'assise de (445, 675) à (786, 595), socle de 290 à 675, sol 1155.
+# La base est tournée d'environ 25 degrés : la largeur d'assise se trace parallèle à la face avant (oblique).
 from PIL import Image, ImageDraw, ImageFont
 import sys
 base = Image.open(sys.argv[1]).convert('RGB')
 d = ImageDraw.Draw(base)
 F = ImageFont.truetype('/System/Library/Fonts/Avenir Next.ttc', 34, index=5)  # Medium
 C = (34, 34, 34); LW = 2
-SOL = 1120
+SOL = 1155
 
 def tirets(x1, y1, x2, y2, dash=9, gap=7):
     import math
@@ -35,16 +38,22 @@ def horizontale(x1, x2, y, txt, tick=14, fond=True):
     if fond: etiquette((x1 + x2) / 2, y, txt)
 
 
-# 32 cm : hauteur du dossier au-dessus de l'assise
-tirets(180, 168, 320, 168); tirets(180, 465, 292, 465); verticale(196, 168, 465, '32 cm')
-# 44 cm : largeur de l'assise, sur la face avant
-horizontale(322, 748, 566, '44 cm')
-# 62 à 84 cm : hauteur d'assise
-tirets(748, 540, 840, 540); verticale(848, 540, SOL, '62 à 84 cm')
-# 93 à 114 cm : hauteur totale
-tirets(640, 168, 1010, 168); verticale(1018, 168, SOL, '93 à 114 cm')
-# 39 cm : socle
-tirets(329, 1070, 329, 1180); tirets(689, 1070, 689, 1180); horizontale(329, 689, 1170, '39 cm')
+def oblique(x1, y1, x2, y2, txt, tick=14):
+    d.line([(x1, y1), (x2, y2)], fill=C, width=LW)
+    d.line([(x1, y1 - tick), (x1, y1 + tick)], fill=C, width=LW)
+    d.line([(x2, y2 - tick), (x2, y2 + tick)], fill=C, width=LW)
+    etiquette((x1 + x2) / 2, (y1 + y2) / 2, txt)
+
+# 30 cm : hauteur du dossier au-dessus de l'assise
+tirets(126, 161, 420, 161); tirets(126, 511, 245, 511); verticale(140, 161, 511, '30 cm')
+# 43 cm : largeur de l'assise, parallèle à la face avant
+tirets(445, 675, 445, 728); tirets(786, 595, 786, 648); oblique(445, 712, 786, 632, '43 cm')
+# 55 à 76 cm : hauteur d'assise
+tirets(788, 548, 880, 548); verticale(888, 548, SOL, '55 à 76 cm')
+# 92 à 113 cm : hauteur totale
+tirets(520, 161, 1050, 161); verticale(1058, 161, SOL, '92 à 113 cm')
+# 41 cm : socle
+tirets(290, 1070, 290, 1210); tirets(675, 1070, 675, 1210); horizontale(290, 675, 1196, '41 cm')
 # sol
-tirets(180, SOL, 1018, SOL, dash=4, gap=8)
+tirets(126, SOL, 1058, SOL, dash=4, gap=8)
 base.save(sys.argv[2])
