@@ -40,10 +40,10 @@ Les décors suivent la bibliothèque. D5 à D27 servent d'abord ; une fois les 2
 | 9 | `tabouret-coque-tissu-beige` | 601099671624751 | D14 | en ligne |
 | 10 | `tabouret-simili-noir-dossier-ajoure` | 601099678696130 | D15 | en ligne |
 | 11 | `tabouret-metal-noir-empilable-76-cm-lot-4` | 603976200220155 | D16 | en ligne |
-| 12 | `tabouret-rotin-naturel-66-cm` | 604384222104195 | D17 | en cours |
+| 12 | `tabouret-rotin-naturel-66-cm` | 604384222104195 | D17 | en ligne |
 | 13 | `tabouret-simili-gris-chrome-accoudoirs` | 605581544943010 | D18 | en cours |
 | 14 | `tabouret-velours-bordeaux-reglable` | 601099667516774 | D19 | en cours |
-| 15 | `tabouret-simili-cuir-marron` | 601102599222829 | D20 | à faire |
+| 15 | `tabouret-simili-cuir-marron` | 601102599222829 | D20 | en cours |
 | 16 | `tabouret-industriel-carre-sans-dossier-lot-4` | 603562541170348 | D21 | à faire |
 | 17 | `tabouret-scandinave-coque-blanche-69-cm` | 603735682040120 | D22 | à faire |
 | 18 | `tabouret-acacia-rond-75-cm` | 604085990334732 | D23 | à faire |

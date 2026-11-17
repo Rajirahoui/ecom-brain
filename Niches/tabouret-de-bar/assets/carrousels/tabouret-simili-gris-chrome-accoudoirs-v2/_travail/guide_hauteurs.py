@@ -1,4 +1,6 @@
-# Guide « quelle hauteur d'assise » pour le tabouret tissu gris clair, réglable de 62 à 84 cm (Temu 601099657140716).
+# Guide « quelle hauteur d'assise » pour le tabouret simili cuir gris chromé à accoudoirs, réglable de 55 à 76 cm (Temu 605581544943010).
+# Au plus haut (76 cm), il n'atteint que le bas de la plage d'une table haute de 105 cm (75-80 cm), et la fiche conseille un plan
+# de 80 à 100 cm : panneaux îlot (90 cm) et bar (100 cm), comme le noir pivotant (../../tabouret-velours-pivotant-noir-v2/).
 # Silhouette = masque de 06-profil.png ; colonne raccourcie pour l'assise basse.
 import sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
@@ -20,16 +22,19 @@ for c in [(0, 0), (W - 1, 0), (0, H - 1), (W - 1, H - 1)]:
 fp = ff.load(); m = Image.new('L', (W, H), 0); mp = m.load()
 for y in range(H):
     for x in range(W):
-        if fp[x, y] != (255, 0, 255): mp[x, y] = 255
+        if fp[x, y] != (255, 0, 255) and sum(px[x, y]) < 3 * 232: mp[x, y] = 255   # creux fermés (accoudoir, anneau) laissés vides
 m = m.filter(ImageFilter.MedianFilter(5))
-bb = m.getbbox(); TOP, SOL = bb[1], 1228          # sol = bas du socle (mesuré sur 06-profil.png)
-SEAT = 370                                         # dessus de l'assise
-K = (SOL - SEAT) / 84.0                            # px par cm : la photo = assise au plus haut
+# À MESURER sur 06-profil.png avant de lancer (06 pas encore généré : quotas Codex et ChatGPT web atteints le 17-11 vers 12 h 37).
+SOL = None                                         # sol = bas du socle
+SEAT = None                                        # dessus de l'assise, à l'avant
+assert SOL and SEAT, 'mesurer SOL, SEAT et ZONES sur 06-profil.png'
+bb = m.getbbox(); TOP = bb[1]
+K = (SOL - SEAT) / 76.0                            # px par cm : la photo = assise au plus haut
 
-# Colonne seule, sans levier ni repose-pieds : 645-820 (sous le levier) puis 905-1075 (sous le repose-pieds).
-ZONES = [(645, 820), (905, 1075)]
+# Colonne seule, sans levier ni repose-pieds : deux tronçons à mesurer sur 06-profil.png (sous le levier, puis sous le repose-pieds).
+ZONES = None
 def silhouette(assise_cm):
-    retire = int(round((84 - assise_cm) * K))
+    retire = int(round((76 - assise_cm) * K))
     morceaux, debut = [], TOP
     for a, b in ZONES:
         if retire <= 0: break
@@ -82,9 +87,9 @@ def panneau(x0, x1, plan_cm, assise_cm, plage_assise, titre, sous_titre):
     d.text((x0 + 28, 944), titre, font=f1, fill=CREME)
     w = d.textlength(sous_titre, font=f2); d.text((x1 - 28 - w, 956), sous_titre, font=f2, fill=CREME)
 
-panneau(50, 602, 90, 64, '62 à 65 cm', 'Îlot', "plan d'environ 90 cm")
-panneau(652, 1204, 105, 78, '75 à 80 cm', 'Table haute', "plan d'environ 105 cm")
-centre('Ce tabouret se règle de 62 à 84 cm : il convient aux deux.', 1030, D(28, 'Medium'))
+panneau(50, 602, 90, 63, '60 à 65 cm', 'Îlot', "plan d'environ 90 cm")
+panneau(652, 1204, 100, 72, '70 à 75 cm', 'Bar', "plan d'environ 100 cm")
+centre('Ce tabouret se règle de 55 à 76 cm : pour un plan de 80 à 100 cm.', 1030, D(28, 'Medium'))
 # logo de la boutique, comme dans l'en-tête du thème (.logo2) : LE / Tabouret / DE BAR
 def espace(txt, f, y, track):
     w = sum(d.textlength(c, font=f) for c in txt) + track * (len(txt) - 1); x = (S - w) / 2
