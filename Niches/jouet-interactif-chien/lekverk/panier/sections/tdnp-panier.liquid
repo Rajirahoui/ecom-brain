@@ -1,5 +1,5 @@
 {%- comment -%}
-  Panier latéral Tildane (Raji, 17/11) : même panier que la boutique tabourets (sections/tb-panier, calqué sur
+  Panier latéral Tildane (Raji, 17/11 ; sans code de réduction ni réassurance 2 × 2 depuis le 17/11 au soir, l'image les donne déjà) : même panier que la boutique tabourets (sections/tb-panier, calqué sur
   maisonpavane.com), aux couleurs Tildane, avec en plus :
   - l'image de confiance de Raji tout en haut (assets/tdnp-bandeau.webp, réglable dans l'éditeur) ;
   - « Vous économisez … » (prix barrés + réductions) au-dessus du total ;
@@ -45,17 +45,6 @@
         </div>
 
         <div class="tdnp-tp-pied">
-          <div class="tdnp-tp-addons">
-            <button type="button" class="tdnp-tp-code-btn" data-tdnp-code-ouvrir aria-controls="tdnp-tp-code" aria-expanded="false">{% render 'tdnp-panier-icone', nom: 'etiquette' %}<span class="tdnp-lien">Ajouter un code de réduction</span></button>
-            {%- assign codes = cart.discount_applications | where: 'type', 'discount_code' -%}
-            {%- if codes.size > 0 -%}
-              <div class="tdnp-tp-codes">
-                {%- for code in codes -%}
-                  <button type="button" data-tdnp-code-retirer="{{ code.title | escape }}" aria-label="Retirer le code {{ code.title | escape }}">{{ code.title }}{% render 'tdnp-panier-icone', nom: 'croix' %}</button>
-                {%- endfor -%}
-              </div>
-            {%- endif -%}
-          </div>
           <div class="tdnp-tp-recap">
             {%- for remise in cart.cart_level_discount_applications -%}
               <p class="tdnp-tp-ligne-remise"><span>{{ remise.title }}</span><span>−{{ remise.total_allocated_amount | money }}</span></p>
@@ -70,20 +59,6 @@
             <button class="tdnp-btn tdnp-btn-jaune" type="submit" name="checkout">Procéder au paiement</button>
           </form>
           {% render 'tdnp-panier-reassurance' %}
-        </div>
-
-        <div class="tdnp-tp-code" id="tdnp-tp-code" hidden>
-          <div class="tdnp-tp-code-voile" data-tdnp-code-fermer></div>
-          <div class="tdnp-tp-code-in" role="dialog" aria-label="Ajouter un code de réduction">
-            <button type="button" class="tdnp-tp-code-fermer" data-tdnp-code-fermer aria-label="Fermer">{% render 'tdnp-panier-icone', nom: 'croix' %}</button>
-            <p class="tdnp-tp-code-t">Ajouter un code de réduction</p>
-            <form data-tdnp-code-form novalidate>
-              <label class="visually-hidden" for="tdnp-tp-code-champ">Code de réduction</label>
-              <input class="tdnp-champ" id="tdnp-tp-code-champ" name="discount" autocomplete="off" placeholder="Entrez le code de réduction ici" required>
-              <button class="tdnp-btn tdnp-btn-noir" type="submit">Appliquer</button>
-              <p class="tdnp-msg-erreur" role="alert" data-tdnp-code-erreur></p>
-            </form>
-          </div>
         </div>
       {%- endif -%}
     </div>

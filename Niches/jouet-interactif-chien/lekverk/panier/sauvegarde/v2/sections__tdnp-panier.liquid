@@ -1,0 +1,103 @@
+{%- comment -%}
+  Panier latéral Tildane (Raji, 17/11) : même panier que la boutique tabourets (sections/tb-panier, calqué sur
+  maisonpavane.com), aux couleurs Tildane, avec en plus :
+  - l'image de confiance de Raji tout en haut (assets/tdnp-bandeau.webp, réglable dans l'éditeur) ;
+  - « Vous économisez … » (prix barrés + réductions) au-dessus du total ;
+  - la réassurance et les moyens de paiement tout en bas.
+  Rendu par layout/theme.liquid ; #tdnp-panier-contenu est re-rendu par l'API Section Rendering (sections=tdnp-panier)
+  après chaque ajout, suppression ou changement de quantité (assets/tdnp-panier.js).
+{%- endcomment -%}
+{%- liquid
+  assign economie = 0
+  for item in cart.items
+    if item.variant.compare_at_price > item.original_price
+      assign ecart = item.variant.compare_at_price | minus: item.original_price | times: item.quantity
+      assign economie = economie | plus: ecart
+    endif
+  endfor
+  assign economie = economie | plus: cart.total_discount
+-%}
+<div class="tdn-pan">
+<div class="tdnp-panier-tiroir" id="tdnp-panier" hidden>
+  <div class="tdnp-tp-voile" data-tdnp-panier-fermer></div>
+  <div class="tdnp-tp-in" role="dialog" aria-modal="true" aria-labelledby="tdnp-tp-titre" tabindex="-1">
+    <button type="button" class="tdnp-tp-fermer" data-tdnp-panier-fermer aria-label="Fermer le panier">{% render 'tdnp-panier-icone', nom: 'croix' %}</button>
+    <div class="tdnp-tp-contenu" id="tdnp-panier-contenu" data-tdnp-nb="{{ cart.item_count }}">
+      <div class="tdnp-tp-tete">
+        <p class="tdnp-tp-titre" id="tdnp-tp-titre">Votre panier{%- if cart.item_count > 0 -%}<span class="tdnp-tp-nb">{{ cart.item_count }}</span>{%- endif -%}</p>
+      </div>
+      {%- if section.settings.bandeau != blank -%}
+        <div class="tdnp-tp-bandeau">{{ section.settings.bandeau | image_url: width: 900 | image_tag: alt: section.settings.bandeau_alt, loading: 'lazy', widths: '450,900', sizes: '420px' }}</div>
+      {%- else -%}
+        <div class="tdnp-tp-bandeau"><img src="{{ 'tdnp-bandeau.webp' | asset_url }}" alt="{{ section.settings.bandeau_alt | escape }}" width="1100" height="361" loading="lazy"></div>
+      {%- endif -%}
+
+      {%- if cart.item_count == 0 -%}
+        <div class="tdnp-tp-corps tdnp-tp-vide">
+          <p class="tdnp-tp-vide-t">Votre panier est vide.</p>
+          <a class="tdnp-btn tdnp-btn-jaune" href="{{ section.settings.lien_vide | default: routes.all_products_collection_url }}">Découvrir l'ardoise lumineuse</a>
+        </div>
+      {%- else -%}
+        <div class="tdnp-tp-corps">
+          <ul class="tdnp-tp-liste" role="list">
+            {%- for item in cart.items -%}{% render 'tdnp-panier-article', item: item %}{%- endfor -%}
+          </ul>
+        </div>
+
+        <div class="tdnp-tp-pied">
+          <div class="tdnp-tp-addons">
+            <button type="button" class="tdnp-tp-code-btn" data-tdnp-code-ouvrir aria-controls="tdnp-tp-code" aria-expanded="false">{% render 'tdnp-panier-icone', nom: 'etiquette' %}<span class="tdnp-lien">Ajouter un code de réduction</span></button>
+            {%- assign codes = cart.discount_applications | where: 'type', 'discount_code' -%}
+            {%- if codes.size > 0 -%}
+              <div class="tdnp-tp-codes">
+                {%- for code in codes -%}
+                  <button type="button" data-tdnp-code-retirer="{{ code.title | escape }}" aria-label="Retirer le code {{ code.title | escape }}">{{ code.title }}{% render 'tdnp-panier-icone', nom: 'croix' %}</button>
+                {%- endfor -%}
+              </div>
+            {%- endif -%}
+          </div>
+          <div class="tdnp-tp-recap">
+            {%- for remise in cart.cart_level_discount_applications -%}
+              <p class="tdnp-tp-ligne-remise"><span>{{ remise.title }}</span><span>−{{ remise.total_allocated_amount | money }}</span></p>
+            {%- endfor -%}
+            {%- if economie > 0 -%}
+              <p class="tdnp-tp-economie"><span>Vous économisez</span><b>{{ economie | money }}</b></p>
+            {%- endif -%}
+            <p class="tdnp-tp-totaux"><span>Total</span><b>{{ cart.total_price | money }}</b></p>
+          </div>
+          <p class="tdnp-tp-note">Livraison gratuite en France et en Belgique</p>
+          <form action="{{ routes.cart_url }}" method="post" class="tdnp-tp-boutons" novalidate>
+            <button class="tdnp-btn tdnp-btn-jaune" type="submit" name="checkout">Procéder au paiement</button>
+          </form>
+          {% render 'tdnp-panier-reassurance' %}
+        </div>
+
+        <div class="tdnp-tp-code" id="tdnp-tp-code" hidden>
+          <div class="tdnp-tp-code-voile" data-tdnp-code-fermer></div>
+          <div class="tdnp-tp-code-in" role="dialog" aria-label="Ajouter un code de réduction">
+            <button type="button" class="tdnp-tp-code-fermer" data-tdnp-code-fermer aria-label="Fermer">{% render 'tdnp-panier-icone', nom: 'croix' %}</button>
+            <p class="tdnp-tp-code-t">Ajouter un code de réduction</p>
+            <form data-tdnp-code-form novalidate>
+              <label class="visually-hidden" for="tdnp-tp-code-champ">Code de réduction</label>
+              <input class="tdnp-champ" id="tdnp-tp-code-champ" name="discount" autocomplete="off" placeholder="Entrez le code de réduction ici" required>
+              <button class="tdnp-btn tdnp-btn-noir" type="submit">Appliquer</button>
+              <p class="tdnp-msg-erreur" role="alert" data-tdnp-code-erreur></p>
+            </form>
+          </div>
+        </div>
+      {%- endif -%}
+    </div>
+  </div>
+</div>
+</div>
+
+{% schema %}
+{
+  "name": "Panier latéral Tildane",
+  "settings": [
+    { "type": "image_picker", "id": "bandeau", "label": "Image en haut du panier (vide = image fournie le 17/11)" },
+    { "type": "text", "id": "bandeau_alt", "label": "Texte alternatif de l'image", "default": "Tildane : garantie 30 jours, paiement sécurisé" },
+    { "type": "url", "id": "lien_vide", "label": "Lien du bouton quand le panier est vide" }
+  ]
+}
+{% endschema %}
