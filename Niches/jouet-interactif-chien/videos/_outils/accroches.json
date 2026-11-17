@@ -52,7 +52,8 @@
       "[sighs] J'avais juste besoin de dix minutes de calme au resto.",
       "[intrigued] La seule activité qui le tient plus de cinq minutes.",
       "[relieved] Fini la tablette au resto et en voiture."
-    ]
+    ],
+    "ecartee": 2
   },
   "B006": {
     "voix": "Max - Charismatic & Friendly",
