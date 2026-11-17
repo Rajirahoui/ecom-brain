@@ -27,6 +27,8 @@ for y in range(H):
         r, g, b = px[x, y]
         if max(r, g, b) - min(r, g, b) > 45 or max(r, g, b) < 120: mp[x, y] = 255
 m = m.filter(ImageFilter.MaxFilter(9)).filter(ImageFilter.MinFilter(9))   # fermeture : bouche les jours du tressage
+# La coque (au-dessus du cadre d'assise, y < 580 sur 06-profil.png) est refermée plus fort : il restait des jours blancs dans le tressage.
+haut = m.crop((0, 0, W, 580)).filter(ImageFilter.MaxFilter(17)).filter(ImageFilter.MinFilter(17)); m.paste(haut, (0, 0))
 m = m.filter(ImageFilter.MedianFilter(5))
 bb = m.getbbox(); TOP = bb[1]
 SOL = int(sys.argv[4]); SEAT = int(sys.argv[5])   # bas des pieds et dessus de l'assise, mesurés sur 06-profil.png

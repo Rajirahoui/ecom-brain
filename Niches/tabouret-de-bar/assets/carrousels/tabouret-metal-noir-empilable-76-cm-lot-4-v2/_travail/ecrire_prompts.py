@@ -9,6 +9,8 @@
 #   l'avis n° 5 ; 10 = gros plan des pieds, des barreaux et des patins, coupé à gauche, angle de galerie/03 et detail/03) ;
 # - de face strict, ce piètement carré serait identique au profil : l'image 8 le montre de face « par un pied » (tourné de 45°) ;
 # - lot de 4 : l'image 1 montre quand même deux tabourets (gabarit).
+# Refaites (2e essai) : 11, sortie au 1er essai dans le même sens que la 9 (côté étroit à gauche, comme la photo 1) : le prompt
+# demande maintenant le miroir de la photo 1 ; 06, au 1er essai des bouts de barreaux dépassaient à l'extérieur des pieds.
 # D16 a un îlot : composition du gabarit, îlot rehaussé à 104 cm pour une assise à 76 cm (28 cm d'écart).
 # Décor D16 de la bibliothèque : le bol de pommes rouges est retiré (aucune nourriture), remplacé par une cruche à branches et une carafe d'eau.
 from pathlib import Path
@@ -107,7 +109,8 @@ Create ONE ultra-realistic studio packshot, square 1:1.
 
 COMPOSITION
 - Exactly ONE backless bar stool in PURE SIDE ELEVATION, seen exactly from one side at 90 degrees: one side of the square frame is perfectly parallel to the image, the two legs of that side cover the two legs behind them.
-- In this side view: the square seat seen exactly edge-on as a thin flat slab with its rolled edge and short skirt, the two splayed folded legs, the rung of this side, and the ends of the two perpendicular rungs seen end-on.
+- In this side view: the square seat seen exactly edge-on as a thin flat slab with its rolled edge and short skirt, the two splayed folded legs and the one rung of this side between them.
+- The front and back rungs run straight away from the camera, so they are HIDDEN behind the legs: nothing sticks out on the outer side of the legs, no rung end, no knob, no stub. The outer edges of the two legs are clean straight lines from the seat down to the feet.
 - Centered, fully visible, filling about 75% of the image height. Wide white margins left and right.
 - Camera at seat height, perfectly level.
 {STUDIO}
@@ -175,7 +178,8 @@ T['11-trois-quarts-avant'] = f"""{REF3}
 Create ONE ultra-realistic studio packshot, square 1:1.
 
 COMPOSITION
-- Exactly ONE backless bar stool in THREE-QUARTER FRONT view: turned about 30 degrees to the LEFT, so we see one side of the frame broadly and the next side, on the right, narrowly.
+- Exactly ONE backless bar stool in THREE-QUARTER FRONT view, the MIRROR of photo 1: in photo 1 the narrow side of the frame is on the LEFT; here it must be on the RIGHT.
+- The stool is turned about 30 degrees to the LEFT: its front face is seen broadly on the LEFT part of the stool, and its right side is seen narrowly on the RIGHT part of the stool. The leg closest to the camera is the front-RIGHT leg, standing right of the stool's center; the far back-left leg is hidden or barely visible behind the front-left leg.
 - Slightly right of center, fully visible, filling about 75% of the image height.
 - Camera a little above seat height, looking very slightly down, so the square top of the seat reads as a thin band.
 {STUDIO}

@@ -1,13 +1,19 @@
-# Trace les cotes fournisseur (Temu 601099657140716, refs/5-cotes-fournisseur.jpg = galerie/04.jpg) sur la base générée 03-cotes-base.png.
-# Valeurs du fournisseur : dossier 32 cm au-dessus de l'assise, assise 44 cm de large, assise de 62 à 84 cm du sol,
-# hauteur totale 93 à 114 cm, socle 39 cm. Pas de profondeur d'assise (37 cm) : elle ne se lit pas de face.
+# Trace les cotes fournisseur (Temu 603976200220155, refs/5-cotes-fournisseur.jpg = galerie/05.jpg) sur la base générée 03-cotes-base.png.
+# Copie de ../../tabouret-tissu-lin-gris-clair-v2/_travail/cotes.py. Valeurs du fournisseur seulement :
+# assise carrée de 31 cm, hauteur 76 cm (assise fixe, pas de dossier : c'est aussi la hauteur totale), encombrement au sol 43 cm
+# (entre les pieds avant), repose-pieds avant à 31 cm du sol. Jamais de « Ø ».
+# Pas tracée : la cote « 72,5 cm » de la planche du fournisseur, dont on ne sait pas d'où elle part (elle ne se lit pas sur la vue).
+# La profondeur de l'assise (31 cm) et du piètement (43 cm) ne se lit pas de face : seule la largeur est tracée.
+# Coordonnées mesurées sur la base par balayage des lignes non blanches (seuil 200) :
+# dessus de l'assise à y 105 ; rebord roulé le plus large de x 232 à 639 (y ≈ 195) ; pieds avant jusqu'à y 1132,
+# bord extérieur des pieds avant au sol à x 171 et 710 ; barreau avant de y 771 à 790, entre les pieds (x 303 à 580).
 from PIL import Image, ImageDraw, ImageFont
 import sys
 base = Image.open(sys.argv[1]).convert('RGB')
 d = ImageDraw.Draw(base)
 F = ImageFont.truetype('/System/Library/Fonts/Avenir Next.ttc', 34, index=5)  # Medium
 C = (34, 34, 34); LW = 2
-SOL = 1120
+SOL = 1132; ASSISE = 105; BARREAU = 790
 
 def tirets(x1, y1, x2, y2, dash=9, gap=7):
     import math
@@ -35,16 +41,14 @@ def horizontale(x1, x2, y, txt, tick=14, fond=True):
     if fond: etiquette((x1 + x2) / 2, y, txt)
 
 
-# 32 cm : hauteur du dossier au-dessus de l'assise
-tirets(180, 168, 320, 168); tirets(180, 465, 292, 465); verticale(196, 168, 465, '32 cm')
-# 44 cm : largeur de l'assise, sur la face avant
-horizontale(322, 748, 566, '44 cm')
-# 62 à 84 cm : hauteur d'assise
-tirets(748, 540, 840, 540); verticale(848, 540, SOL, '62 à 84 cm')
-# 93 à 114 cm : hauteur totale
-tirets(640, 168, 1010, 168); verticale(1018, 168, SOL, '93 à 114 cm')
-# 39 cm : socle
-tirets(329, 1070, 329, 1180); tirets(689, 1070, 689, 1180); horizontale(329, 689, 1170, '39 cm')
+# 31 cm : largeur de l'assise, au-dessus d'elle
+tirets(232, 190, 232, 50); tirets(639, 190, 639, 50); horizontale(232, 639, 58, '31 cm')
+# 76 cm : hauteur d'assise (= hauteur totale)
+tirets(645, ASSISE, 800, ASSISE); verticale(790, ASSISE, SOL, '76 cm')
+# 31 cm : hauteur du barreau repose-pieds avant, du sol au barreau, au milieu de la face avant
+verticale(441, BARREAU, SOL, '31 cm')
+# 43 cm : encombrement au sol, entre les bords extérieurs des pieds avant
+tirets(171, 1138, 171, 1196); tirets(710, 1138, 710, 1196); horizontale(171, 710, 1188, '43 cm')
 # sol
-tirets(180, SOL, 1018, SOL, dash=4, gap=8)
+tirets(150, SOL, 800, SOL, dash=4, gap=8)
 base.save(sys.argv[2])

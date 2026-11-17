@@ -14,7 +14,7 @@ def D(s, w):
     try: f.set_variation_by_name(w)
     except Exception: pass
     return f
-lignes = ['« Tabourets superbes, […]', 'de très bonne qualité ! »']
+lignes = ['« Tabourets superbes,', '[…] de très bonne', 'qualité ! »']   # trois lignes : la carte (402 px) tient entre les deux tabourets
 cw = max(390, int(max(ImageDraw.Draw(img).textlength(l, font=G) for l in lignes)) + 80)
 ch = 125 + 46 * len(lignes) + 30; cx0 = (W - cw) // 2; cy0 = int(sys.argv[4]) if len(sys.argv) > 4 else 330
 # ombre douce

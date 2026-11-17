@@ -4,6 +4,7 @@
 # (« six squares », « rolled edge », colonne, levier, anneau, socle chromés) sont remplacés par leur équivalent pour ce
 # tabouret à coque tressée sur quatre pieds en acier noir. Profil strict renforcé comme le rouge et le scandinave (image 6),
 # coupe à droite de l'image 7 renforcée comme le scandinave.
+# Image 4, essai 1 : rotin ambré et tacheté (canne naturelle), plus foncé que les photos de clients ; couleur et stries précisées.
 # Image 1, essai 1 : prise ronde à griffes de terre en haut et en bas (allemande) ; consigne de prise précisée (type E, broche en haut).
 # D17 a un îlot (terrazzo) : composition du gabarit. Hauteur d'îlot 95 cm : assise fixe 66 cm + 25 à 30 cm = plan de 91 à 96 cm.
 from pathlib import Path
@@ -93,8 +94,8 @@ COMPOSITION
 - Macro lens, shallow depth of field: the rim, the wrapping and the bindings are sharp, the top melts into blur. Soft directional light from the upper left, small crisp shadows between the strands.
 
 THE MATERIAL
-- Woven rattan strands with a fine streaked fiber texture and slight natural color variation; the wrapping strands are flat, the weave strands round. Matte to soft satin, NOT shiny plastic, NOT bamboo, NOT a wicker basket, NOT fabric.
-- Exact color of photo 1: warm golden honey. Not dark brown, not orange, not pale white.
+- Woven rattan strands with a fine, EVEN streaked fiber texture: thin lengthwise streaks of a slightly darker straw tone along each strand, like photos 1 and 2. NO dark spots, NO speckles, NO blotches, NO bark marks. The wrapping strands are flat, the weave strands round. Matte to soft satin, NOT shiny plastic, NOT bamboo, NOT a wicker basket, NOT fabric.
+- Exact color of photo 1: a LIGHT warm golden straw, a pale honey beige. Lighter and less saturated than amber: not amber, not caramel, not orange, not dark brown, not pale white.
 
 RULES
 No text, no logo, no watermark, no person, no hand, no object.
