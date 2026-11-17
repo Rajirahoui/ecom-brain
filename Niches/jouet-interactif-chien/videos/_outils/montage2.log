@@ -1,0 +1,183 @@
+  0.18   3.48  3.31  Je l'ai achetée pour Noël… et c'est moi qui ne la lâche plus !
+  3.57   8.56  5.00  Au début, je pensais que c'était juste un jouet pour les enfants, mais en vrai, j'adore !
+parole totale 8.3 | prise 8.91
+Traceback (most recent call last):
+  File "C:\Users\redle\OneDrive\Bureau\Ecom Brain Reda\Niches\jouet-interactif-chien\videos\_outils\sous_titres_concurrent.py", line 323, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "C:\Users\redle\OneDrive\Bureau\Ecom Brain Reda\Niches\jouet-interactif-chien\videos\_outils\sous_titres_concurrent.py", line 308, in main
+    phrases = aligner(mots_du_script(a.script, p.get("chiffres", {})), mots_reconnus(a.mots, a.voix))
+                                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\redle\OneDrive\Bureau\Ecom Brain Reda\Niches\jouet-interactif-chien\videos\_outils\sous_titres_concurrent.py", line 100, in mots_reconnus
+    m = WhisperModel("medium", device="cpu", compute_type="int8")
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\redle\AppData\Local\Programs\Python\Python312\Lib\site-packages\faster_whisper\transcribe.py", line 689, in __init__
+    self.model = ctranslate2.models.Whisper(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: mkl_malloc: failed to allocate memory
+Traceback (most recent call last):
+  File "C:\Users\redle\OneDrive\Bureau\Ecom Brain Reda\Niches\jouet-interactif-chien\videos\B003-ardoise\b003_accroches.py", line 101, in <module>
+    (grok if cmd == 'grok' else monter)(k)
+  File "C:\Users\redle\OneDrive\Bureau\Ecom Brain Reda\Niches\jouet-interactif-chien\videos\B003-ardoise\b003_accroches.py", line 88, in monter
+    subprocess.run([sys.executable, '-I', '-X', 'utf8', str(OUTILS / 'sous_titres_concurrent.py'), '--preset', 'B003', '--script',
+  File "C:\Users\redle\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['C:\\Users\\redle\\AppData\\Local\\Programs\\Python\\Python312\\python.exe', '-I', '-X', 'utf8', 'C:\\Users\\redle\\OneDrive\\Bureau\\Ecom Brain Reda\\Niches\\jouet-interactif-chien\\videos\\_outils\\sous_titres_concurrent.py', '--preset', 'B003', '--script', 'C:\\Users\\redle\\OneDrive\\Bureau\\Ecom Brain Reda\\Niches\\jouet-interactif-chien\\videos\\B003-ardoise\\_travail\\accroches\\script-final-h1.txt', '--mots', 'C:\\Users\\redle\\OneDrive\\Bureau\\Ecom Brain Reda\\Niches\\jouet-interactif-chien\\videos\\B003-ardoise\\_travail\\accroches\\mots-voix-h1.json', '--voix', 'C:\\Users\\redle\\OneDrive\\Bureau\\Ecom Brain Reda\\Niches\\jouet-interactif-chien\\videos\\B003-ardoise\\_travail\\accroches\\voix-h1.wav', '--duree', '40.700', '--sortie', 'C:\\Users\\redle\\OneDrive\\Bureau\\Ecom Brain Reda\\Niches\\jouet-interactif-chien\\videos\\B003-ardoise\\_travail\\accroches\\B003-accroche-1.ass']' returned non-zero exit status 1.
+  0.12   4.84  4.72  J'avais juste besoin de dix minutes de calme.
+  5.11   6.00  0.89  L'ardoise lumineuse, toujours dans mon sac.
+parole totale 5.61 | prise 6.19
+    0.00   1.45  J'AVAIS JUSTE
+    1.45   2.13  BESOIN DE DIX
+    2.13   3.33  MINUTES DE CALME.
+    3.33   3.73  L'ARDOISE
+    3.73   4.61  LUMINEUSE,
+    4.61   5.13  TOUJOURS DANS MON
+    5.13   5.83  SAC.
+    5.83   6.53  PAS DE CRAYONS À
+    6.53   7.65  CHERCHER PARTOUT,
+    7.65   8.89  ET PAS DE TACHES.
+    8.89   9.55  ELLE NOUS APPORTE
+    9.55  10.27  LE CALME AU
+   10.27  11.15  RESTO, EN
+   11.15  12.13  VOITURE,
+   12.13  12.87  ET FRANCHEMENT,
+   12.87  13.79  PARTOUT.
+   13.79  14.59  ON JOUE À
+   14.59  14.93  « DESSINE
+   14.93  15.77  L'ANIMAL »,
+   15.77  16.77  ON EFFACE,
+   16.77  17.41  ET C'EST REPARTI
+   17.41  18.49  POUR UN TOUR !
+   18.49  18.85  PRENDS-EN UNE
+   18.85  19.65  MAINTENANT :
+   19.65  20.71  UNE DANS LE SAC,
+   20.71  21.57  ET C'EST LE CALME
+   21.57  22.32  IMMÉDIAT.
+B005-accroche-1.ass : 27 légendes (preset B005, style A) ; polices : C:\Users\redle\OneDrive\Bureau\Ecom Brain Reda\Niches\jouet-interactif-chien\videos\_outils\polices
+B005 accroche 1 : « J'avais juste besoin de dix minutes de calme. » 4.72 s, vitesse 1.12 ⚠ DÉPASSE LA FENÊTRE -> B005-accroche-1.mp4
+  0.00   2.43  2.43  Celle-là, je la garde pour moi !
+  2.51   7.14  4.62  Au début, je pensais que c'était juste un jouet pour les enfants, mais en vrai, j'adore !
+parole totale 7.05 | prise 7.47
+  mot non reconnu, temps interpolé : « Celle-là, » 0.21
+  mot non reconnu, temps interpolé : « par-derrière. » 11.96
+    0.18   0.81  CELLE-LÀ,
+    0.81   1.51  JE LA GARDE POUR
+    1.51   3.25  MOI !
+    3.25   4.07  AU DÉBUT, JE
+    4.07   4.31  PENSAIS QUE
+    4.31   5.07  C'ÉTAIT JUSTE UN
+    5.07   5.67  JOUET POUR LES
+    5.67   6.49  ENFANTS, MAIS EN
+    6.49   7.87  VRAI, J'ADORE !
+    7.87   8.47  C'EST L'ARDOISE
+    8.47   8.93  LUMINEUSE
+    8.93   9.99  TILDANE : ELLE
+    9.99  10.45  EST TOUTE
+   10.45  11.25  TRANSPARENTE, ET
+   11.25  11.93  ELLE S'ÉCLAIRE
+   11.93  12.51  PAR-DERRIÈRE.
+   12.51  12.95  ET QUAND TU
+   12.95  13.69  DESSINES AVEC CES
+   13.69  14.61  FEUTRES FLUO,
+   14.61  15.21  TOUT S'ILLUMINE
+   15.21  15.93  DANS LE NOIR,
+   15.93  16.87  C'EST MAGIQUE !
+   16.87  17.35  ELLE ÉTAIT POUR
+   17.35  18.31  MON FILS, MAIS JE
+   18.31  19.27  L'AI TESTÉE, ET
+   19.27  19.79  MAINTENANT, JE
+   19.79  20.49  M'EN SERS PRESQUE
+   20.49  21.11  TOUS LES SOIRS !
+   21.11  21.99  ET C'EST HYPER
+   21.99  23.03  RELAXANT, PRESQUE
+   23.03  23.99  DE LA MÉDITATION.
+   23.99  25.05  ET OUI, BIEN SÛR,
+   25.05  25.65  C'EST PARFAIT
+   25.65  26.25  POUR LES ENFANTS
+   26.25  27.11  AUSSI : CHEZ
+   27.11  27.75  NOUS, ELLE SERT
+   27.75  28.25  TOUT LE TEMPS.
+   28.25  29.29  EN PLUS, ÇA LES
+   29.29  29.77  ÉLOIGNE DES
+   29.77  30.45  ÉCRANS, DE
+   30.45  31.21  L'IPAD, DU
+   31.21  32.03  TÉLÉPHONE :
+   32.03  32.37  ILS PEUVENT
+   32.37  33.11  DESSINER PENDANT
+   33.11  34.01  DES HEURES.
+   34.01  35.15  ET ZÉRO BAZAR :
+   35.15  35.91  ÇA S'ESSUIE !
+   35.91  36.97  POUR NOËL, UN
+   36.97  38.25  ANNIVERSAIRE, OU
+   38.25  38.77  JUSTE PARCE QUE
+   38.77  39.92  TU ADORES CRÉER !
+B007-accroche-3.ass : 51 légendes (preset B007, style A) ; polices : C:\Users\redle\OneDrive\Bureau\Ecom Brain Reda\Niches\jouet-interactif-chien\videos\_outils\polices
+B007 accroche 3 : « Celle-là, je la garde pour moi ! » 2.43 s, vitesse 1.11 -> B007-accroche-3.mp4
+  0.09   1.54  1.45  Le cadeau rêvé !
+  1.91   7.08  5.18  Avec l'ardoise lumineuse Tildane, l'enfant dessine en couleurs et voit ses propres dessins s'allumer.
+parole totale 6.63 | prise 7.31
+B001-accroche-3.ass : 62 légendes, 84 lignes d'étiquettes, mention non
+    0.00   0.40  Le
+    0.40   0.88  cadeau
+    0.88   1.52  rêvé
+    1.82   1.96  Avec
+    1.96   2.44  l'ardoise
+    2.44   2.88  lumineuse
+    2.88   3.58  Tildane
+    3.58   4.00  l'enfant
+    4.00   4.32  dessine
+    4.32   4.54  en
+    4.54   4.78  couleurs
+    4.78   5.08  et
+    5.08   5.52  voit ses
+    5.52   5.96  propres
+    5.96   6.18  dessins
+    6.18   6.96  s'allumer
+    7.24   7.60  Un cadeau
+    7.60   7.78  pour
+    7.78   7.96  les
+    7.96   8.22  petits
+    8.22   9.06  artistes
+    9.06   9.38  de la
+    9.38   9.74  place pour
+    9.74   9.94  les
+    9.94  10.20  grandes
+   10.20  10.82  idées
+   10.82  11.06  sans
+   11.06  11.36  aucun
+   11.36  11.82  écran
+   11.92  12.36  Et le mieux
+   12.54  12.72  On
+   12.72  13.50  efface
+   13.50  13.68  on
+   13.68  14.36  redessine
+   14.52  14.98  Encore
+   14.98  15.28  et
+   15.28  15.76  encore
+   15.96  16.14  7
+   16.14  16.48  feutres
+   16.48  16.72  sont
+   16.72  17.36  inclus
+   17.36  17.52  alors
+   17.52  17.84  l'enfant
+   17.84  18.16  peut s'y
+   18.16  18.44  mettre
+   18.44  18.72  tout
+   18.72  19.10  de suite
+   19.26  19.60  La dernière
+   19.60  19.80  fois que
+   19.80  20.00  j'ai
+   20.00  20.76  regardé
+   20.76  20.96  c'était
+   20.96  22.72  -25 %
+   22.90  23.28  Cliquez
+   23.28  23.46  sur
+   23.46  23.82  Acheter
+   23.82  24.08  et
+   24.08  24.36  voyez
+   24.36  24.54  si
+   24.54  24.84  l'offre
+   24.84  25.02  tient
+   25.02  25.44  toujours
+B001 accroche 3 : « Le cadeau rêvé ! » 1.45 s, vitesse 1.00 -> B001-accroche-3.mp4
+FINI

@@ -1,0 +1,83 @@
+{
+  "_doc": "3 accroches par créa (Raji 17-11) : seule la 1re phrase change, images identiques. Tirées de « Persona — ardoise LED (2026-11-16) » § 5 et § 7 (accroches prouvées Lekverk). Chaque accroche est générée AVEC la phrase suivante (même prise) pour que l'intonation enchaîne ; on ne garde que l'accroche. fenetre = fin max de l'accroche (début de la phrase 2 - 0,2 s).",
+  "B001": {
+    "voix": "Émilie - Customer service advisor",
+    "fenetre": 1.52,
+    "suite": "[happy] Avec l'ardoise lumineuse Tildane, l'enfant dessine en couleurs et voit ses propres dessins s'allumer.",
+    "accroches": [
+      "[excited] Vous avez déjà vu ça ?",
+      "[playfully] Bye bye la tablette !",
+      "[happy] Le cadeau rêvé !"
+    ]
+  },
+  "B002": {
+    "voix": "Émilie - Customer service advisor",
+    "fenetre": 4.67,
+    "suite": "[happy] C'est une ardoise transparente, qui est livrée avec sept feutres acryliques.",
+    "accroches": [
+      "[warmly] Le cadeau de Noël qui ne finira pas au fond d'un placard.",
+      "[curious] Votre enfant réclame la tablette dès qu'il rentre ? Regardez ça.",
+      "[playfully] N'achetez pas ça… sauf si vous voulez vingt minutes de calme."
+    ]
+  },
+  "B003": {
+    "voix": "Max - Charismatic & Friendly",
+    "levres": true,
+    "suite": "[laughs] Au début, je pensais que c'était juste un jouet pour les enfants, mais en vrai, j'adore !",
+    "accroches": [
+      "[excited] Je l'ai achetée pour Noël… et c'est moi qui ne la lâche plus !",
+      "[intrigued] Regarde ce qui se passe quand j'allume la lumière…",
+      "[amazed] Je n'aurais jamais cru que mon fils oublierait l'iPad."
+    ]
+  },
+  "B004": {
+    "voix": "Max - Charismatic & Friendly",
+    "fenetre": 2.0,
+    "suite": "[happy] Ça s'appelle l'ardoise Tildane.",
+    "accroches": [
+      "[intrigued] Regarde ce qui se passe dans le noir…",
+      "[happy] Une raison lumineuse de poser l'écran.",
+      "[excited] Le cadeau qu'ils vont adorer à Noël !"
+    ]
+  },
+  "B005": {
+    "voix": "Max - Charismatic & Friendly",
+    "fenetre": 3.06,
+    "suite": "[casually] L'ardoise lumineuse, toujours dans mon sac.",
+    "accroches": [
+      "[tired] J'avais juste besoin de dix minutes de calme.",
+      "[intrigued] La seule activité qui le tient plus de cinq minutes.",
+      "[relieved] Fini la tablette au resto et en voiture."
+    ]
+  },
+  "B006": {
+    "voix": "Max - Charismatic & Friendly",
+    "fenetre": 3.29,
+    "suite": "[happy] C'est une ardoise transparente, et elle est livrée avec sept feutres acryliques.",
+    "accroches": [
+      "[warmly] Le cadeau de Noël qui ne finira pas au fond d'un placard.",
+      "[intrigued] Les parents commencent à remplacer les écrans par ça.",
+      "[excited] Regarde ce que ça donne quand on l'allume."
+    ]
+  },
+  "B007": {
+    "voix": "Max - Charismatic & Friendly",
+    "fenetre": 2.24,
+    "suite": "[laughs] Au début, je pensais que c'était juste un jouet pour les enfants, mais en vrai, j'adore !",
+    "accroches": [
+      "[excited] C'est pas trop cool, ça ?",
+      "[intrigued] Ce qui se passe quand il dessine dans le noir…",
+      "[happy] Celle-là, je la garde pour moi !"
+    ]
+  },
+  "B008": {
+    "voix": "Max - Charismatic & Friendly",
+    "fenetre": 3.84,
+    "suite": "[amazed] Ils dessinent avec des feutres lumineux, et tout brille dans le noir, franchement, on dirait presque de la magie.",
+    "accroches": [
+      "[amazed] Je n'aurais jamais cru que mes enfants oublieraient l'iPad.",
+      "[warmly] Ils attendent le soir avec impatience pour allumer leur ardoise.",
+      "[casually] Dix-sept heures, ils rentrent de l'école. Avant, c'était la tablette."
+    ]
+  }
+}
