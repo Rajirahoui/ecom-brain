@@ -1,0 +1,95 @@
+{
+ "url": "https://www.temu.com/fr/ensemble-de-2-tabourets-de-bar-pivotants-r%C3%A9glables-avec--et--pieds-supportent-330-lb--g-609024128942391.html",
+ "goodsId": 609024128942391,
+ "name": "Ensemble de 2 tabourets de bar pivotants réglables avec dossier et repose-pieds, supportent 330 lb chacun",
+ "price": "86,66€",
+ "sold": "2 ventes",
+ "gallery": [
+  "https://img-eu.kwcdn.com/local-goods-img/21674a234c/f90a9080-855f-4237-842d-ba66c1a10e01.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/21674a234c/cbd8b80f-9905-4df1-913a-82604cc2082e.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Métal",
+    "Plastique",
+    "Lin",
+    "Autre matériel"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 0,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 0
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Non"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 0,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Marque",
+   "values": [
+    "S AFSTAR"
+   ],
+   "refPid": 1960,
+   "referenceId": 110026395010,
+   "enhanceDisplay": 0
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "18MGX8VX80"
+   ],
+   "copyable": 1,
+   "customProperty": 2,
+   "enhanceDisplay": 0
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "Zhejiang, China"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "text": "Couleur : Vert Olive\nMatériau : Métal, Éponge, PP, Tissu Lin\nDimensions du produit : 17\" x 17\" x 29.5\"-38\"/42 x 42 x 75-96.5 cm (L x L x H)\nHauteur du siège : 24\"-32.5\"/60.5-82 cm\nDimensions du siège : 14.5\" x 14\"/37.5 x 36.5 cm (L x P)\nRepose-pieds : Hauteur : 8\"-16.5\"/20-41.5cm\nHauteur de table idéale : 35\"-43\"/89-109 cm\nCapacité de charge de chaque tabouret : 330 lbs/150 kg\nPoids net du siège : 14 lbs/6,5 kg\n\nLe pack comprend :\n2 Tabourets\n1 x Guide de l'utilisateur"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/21674a234c/f90a9080-855f-4237-842d-ba66c1a10e01.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:Vert Olive",
+   "price": "86,66€",
+   "stock": 9
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 16073,
+  "boutique_score": 4.7
+ },
+ "reviews": []
+}
