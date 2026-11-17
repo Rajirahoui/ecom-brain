@@ -27,7 +27,7 @@
 ## Textes de la description
 
 
-## Avis clients (1 lus sur 1, note 5 ; boutique 4.7 sur 7104 avis)
+## Avis clients — 1 récupérés sur 1, 0 photos : voir avis.md
 
 - 5★ Alexey Grishaev (le 26 sept. 2026, Transparent) : «  »
 
