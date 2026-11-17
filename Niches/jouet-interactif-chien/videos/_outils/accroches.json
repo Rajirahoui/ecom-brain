@@ -63,7 +63,8 @@
       "[warmly] Le cadeau de Noël qui ne finira pas au fond d'un placard.",
       "[intrigued] Les parents commencent à remplacer les écrans par ça.",
       "[excited] Regarde ce que ça donne quand on l'allume."
-    ]
+    ],
+    "ecartee": 1
   },
   "B007": {
     "voix": "Max - Charismatic & Friendly",
