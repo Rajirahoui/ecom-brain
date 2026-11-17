@@ -8,12 +8,16 @@ const [sortie, brief, ...JOINDRE] = process.argv.slice(2);
 const PROMPT = fs.readFileSync(brief, 'utf8');
 const COMPOSEUR = '#prompt-textarea, div.ProseMirror[contenteditable="true"]';
 const pas = (m) => console.log('  ' + m);
-const nav = await chromium.connectOverCDP('http://127.0.0.1:9444');
+const nav = await chromium.connectOverCDP('http://127.0.0.1:9444', { timeout: 120000 }); // 120 s : Chrome partagé chargé (17-11)
 const ctx = nav.contexts()[0];
 const p = await ctx.newPage();
 const fin = async (code) => { await p.close().catch(() => {}); process.exit(code); };
+// Ajout du 17-11 (lot) : sur une erreur imprévue, refermer quand même notre onglet (sinon il reste ouvert dans le Chrome partagé).
+const surErreur = async (e) => { console.error(String(e && e.stack || e).slice(0, 800)); await p.close().catch(() => {}); process.exit(1); };
+process.on('uncaughtException', surErreur); process.on('unhandledRejection', surErreur);
+process.on('SIGTERM', () => surErreur('SIGTERM')); process.on('SIGINT', () => surErreur('SIGINT'));
 await p.goto('https://chatgpt.com/', { waitUntil: 'domcontentloaded' });
-await p.waitForSelector(COMPOSEUR, { timeout: 60000 });
+await p.waitForSelector(COMPOSEUR, { timeout: 120000 });
 pas('nouveau fil');
 await p.locator('input[type=file][multiple]:not([accept*="image"])').first().setInputFiles(JOINDRE);
 await p.waitForFunction((n) => document.querySelectorAll('img[alt*="oaded"], [data-testid*="attachment"], main img').length >= n, JOINDRE.length, { timeout: 120000 }).catch(() => pas('! vignettes non détectées'));

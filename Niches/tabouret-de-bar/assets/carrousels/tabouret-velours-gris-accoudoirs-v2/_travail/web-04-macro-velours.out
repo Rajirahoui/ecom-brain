@@ -1,0 +1,16 @@
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+page.waitForSelector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('#prompt-textarea, div.ProseMirror[contenteditable="true"]') to be visible
+
+    at /Users/redle/Desktop/Ecom Brain/Niches/tabouret-de-bar/assets/carrousels/tabouret-velours-gris-accoudoirs-v2/_travail/gpt_image_web.mjs:16:9 {
+  log: [
+    `  - waiting for locator('#prompt-textarea, div.ProseMirror[contenteditable="true"]') to be visible`
+  ],
+  name: 'TimeoutError'
+}
+
+Node.js v24.22.2

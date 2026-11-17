@@ -9,7 +9,7 @@ Tes paramètres (temu, slug, handle, gid, décor, dossier de travail) sont dans 
 1. Le modèle à reproduire, fait le 17-11 : `Niches/tabouret-de-bar/assets/carrousels/tabouret-tissu-lin-gris-clair-v2/`
    - `README.md` : ce qui est attendu, image par image ;
    - `_travail/ecrire_prompts.py` : structure EXACTE des 11 prompts. Tu ne changes que le bloc produit (PRODUIT, DOS, FINI), la matière de l'image 4, le décor et les références ;
-   - `_travail/generer_web.sh`, `_travail/gpt_image_web.mjs` : génération ;
+   - génération : voir § 4 (kit Codex du rouge) ;
    - `_travail/cotes.py`, `_travail/guide_hauteurs.py`, `_travail/carte_avis.py` : images 3, 5 et 12.
    - `planche-contact.jpg` : le rendu attendu.
 2. Le gabarit et ses règles : `~/.claude/projects/-Users-redle-Desktop-Ecom-Brain/memory/carrousel-tabouret-v2-gabarit.md`.
@@ -35,8 +35,9 @@ Références (comme le gris) : `refs/1-produit-fournisseur` (meilleure vue nette
 
 ## 4. Génération
 
-- Moteur : ChatGPT web dans le Chrome invisible du robot, port 9444, via `gpt_image_web.mjs` (nouvel onglet à chaque image, refermé à la fin). D'autres agents l'utilisent en même temps : n'ouvre que tes propres onglets, ne ferme jamais un onglet qui n'est pas à toi, jamais `browser.close()`. Deux files en parallèle au plus (comme `fileA` / `fileB` du gris).
-- Si le script sort avec le code 3 (quota) : passe à Codex, `_Scripts/codex_image_cli.sh <sortie.png> <brief.txt> <refs…>`, appelé via `bash -c` pour que la liste de refs se découpe. Codex peut se figer : garde-temps de 7 min (`timeout`/kill), une seule relance. Si les deux moteurs sont bloqués, arrête-toi et rapporte où tu en es.
+- **Moteur principal : Codex** (sans fenêtre). Copie `Niches/tabouret-de-bar/assets/carrousels/tabouret-simili-rouge-reglable-v2/_travail/generer_codex.sh`, corrige `D=`, `R3` et les noms d'images, puis lance au plus deux files en parallèle. Le script appelle `_Scripts/codex_image_cli.sh` avec un garde-temps de 7 min et une seule relance. Il sort avec le code 3 en cas de quota.
+- **Secours : ChatGPT web**, seulement si Codex répond « usage limit ». Le Chrome invisible du robot (port 9444) a saturé le 17-11 vers 11 h 33 : plus de composeur, connexions qui expirent. Prends la version corrigée du script : `tabouret-simili-rouge-reglable-v2/_travail/gpt_image_web.mjs`, qui referme son onglet même en cas d'erreur. D'autres agents utilisent ce Chrome : n'ouvre que tes propres onglets, ne ferme jamais un onglet qui n'est pas à toi, jamais `browser.close()`.
+- Si les deux moteurs sont bloqués, arrête-toi et rapporte où tu en es.
 - Les scripts PIL tournent avec `python3` (pas `python3 -I` : PIL est dans le site utilisateur). Polices : `/private/tmp/claude-501/-Users-redle-Desktop-Ecom-Brain/d6f86e86-f8d4-4578-bb6c-e27e1ccaca76/scratchpad/fonts` (`DMSans.ttf`, `Gloock-Regular.ttf`).
 
 ## 5. Contrôle de CHAQUE image (regarde-la, zoome si besoin)

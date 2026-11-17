@@ -8,10 +8,15 @@ const [sortie, brief, ...JOINDRE] = process.argv.slice(2);
 const PROMPT = fs.readFileSync(brief, 'utf8');
 const COMPOSEUR = '#prompt-textarea, div.ProseMirror[contenteditable="true"]';
 const pas = (m) => console.log('  ' + m);
-const nav = await chromium.connectOverCDP('http://127.0.0.1:9444');
+const nav = await chromium.connectOverCDP('http://127.0.0.1:9444', { timeout: 90000 });
 const ctx = nav.contexts()[0];
 const p = await ctx.newPage();
 const fin = async (code) => { await p.close().catch(() => {}); process.exit(code); };
+// Ajout du 17-11 (lot rouge) : sur une erreur non prévue (composeur jamais chargé…), on referme quand même NOTRE onglet,
+// sinon il reste ouvert dans le Chrome partagé. On note son identifiant de cible pour le retrouver.
+process.on('uncaughtException', async (e) => { console.error(e); await p.close().catch(() => {}); process.exit(1); });
+process.on('unhandledRejection', async (e) => { console.error(e); await p.close().catch(() => {}); process.exit(1); });
+try { const s = await ctx.newCDPSession(p); const { targetInfo } = await s.send('Target.getTargetInfo'); pas('onglet ' + targetInfo.targetId); await s.detach(); } catch {}
 await p.goto('https://chatgpt.com/', { waitUntil: 'domcontentloaded' });
 await p.waitForSelector(COMPOSEUR, { timeout: 60000 });
 pas('nouveau fil');

@@ -2,6 +2,7 @@
 # Copie du kit du gris (../../tabouret-tissu-lin-gris-clair-v2/_travail/ecrire_prompts.py) : même structure,
 # seuls le bloc produit (PRODUIT, DOS, FINI), la matière de l'image 4, le décor et les références changent.
 # D5 a une péninsule en noyer (îlot en retour) : les tabourets sont devant elle, comme devant un îlot.
+# Image 12, 2e essai : au 1er, les assises des deux tabourets entraient dans le centre ; on les pousse dans les 30 % de chaque bord.
 # Image 1, 2e essai : le 1er remplissait 85 % de la largeur ; on insiste sur 60 % et sur un recul de la caméra.
 from pathlib import Path
 P = Path(__file__).resolve().parent.parent / 'prompts'
@@ -187,10 +188,10 @@ T['12-fond-avis'] = f"""{REF3}
 Create ONE ultra-realistic interior photograph, square 1:1. It will be the background of a customer review card placed in the CENTER afterwards, so the center must stay calm and empty.
 
 COMPOSITION
-- Exactly TWO identical bar stools in front of the walnut peninsula, FAR APART: one near the LEFT edge, one near the RIGHT edge, both fully visible, nothing cropped.
+- Exactly TWO identical bar stools in front of the walnut peninsula, FAR APART: the left stool entirely inside the LEFT 30% of the image, the right stool entirely inside the RIGHT 30% of the image, both fully visible, nothing cropped. The stools are smaller in the frame, about 55% of the image height.
 - Each stool turned about 30 degrees toward the center.
-- The CENTER of the image, about 40% of the width, shows only the walnut front of the peninsula, its white worktop edge, the back wall and the floor: no stool, no object there.
-- Camera at seat height, facing the peninsula, 35 mm lens, f/5.6. Top edge of the peninsula worktop about one third from the top. Floor in the lower quarter.
+- The CENTER of the image, the middle 40% of the width, shows only the walnut front of the peninsula, its white worktop edge, the back wall and the floor: no stool, no part of a stool, no object there.
+- Camera at seat height, facing the peninsula, about 3.5 m away, 28 mm lens, f/5.6. Top edge of the peninsula worktop about one third from the top. Floor in the lower quarter.
 
 {DECOR}
 

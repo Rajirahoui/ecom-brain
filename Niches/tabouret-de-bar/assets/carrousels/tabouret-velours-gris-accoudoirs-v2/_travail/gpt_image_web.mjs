@@ -12,8 +12,15 @@ const nav = await chromium.connectOverCDP('http://127.0.0.1:9444');
 const ctx = nav.contexts()[0];
 const p = await ctx.newPage();
 const fin = async (code) => { await p.close().catch(() => {}); process.exit(code); };
-await p.goto('https://chatgpt.com/', { waitUntil: 'domcontentloaded' });
-await p.waitForSelector(COMPOSEUR, { timeout: 60000 });
+// Ajout du 17-11 (lot) : toute erreur referme NOTRE onglet, sinon il reste ouvert dans le Chrome partagé.
+process.on('uncaughtException', async (e) => { console.error('ERREUR ' + String(e && e.message || e).split('\n')[0]); await fin(1); });
+process.on('unhandledRejection', async (e) => { console.error('ERREUR ' + String(e && e.message || e).split('\n')[0]); await fin(1); });
+await p.goto('https://chatgpt.com/', { waitUntil: 'domcontentloaded', timeout: 90000 }).catch(() => pas('! goto lent'));
+if (!(await p.waitForSelector(COMPOSEUR, { timeout: 90000 }).then(() => true).catch(() => false))) {
+  pas('! composeur absent, rechargement');
+  await p.reload({ waitUntil: 'domcontentloaded', timeout: 90000 }).catch(() => {});
+  if (!(await p.waitForSelector(COMPOSEUR, { timeout: 90000 }).then(() => true).catch(() => false))) { console.error('COMPOSEUR ABSENT'); await fin(5); }
+}
 pas('nouveau fil');
 await p.locator('input[type=file][multiple]:not([accept*="image"])').first().setInputFiles(JOINDRE);
 await p.waitForFunction((n) => document.querySelectorAll('img[alt*="oaded"], [data-testid*="attachment"], main img').length >= n, JOINDRE.length, { timeout: 120000 }).catch(() => pas('! vignettes non détectées'));
