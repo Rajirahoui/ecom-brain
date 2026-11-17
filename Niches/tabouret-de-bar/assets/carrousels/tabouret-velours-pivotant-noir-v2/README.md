@@ -4,7 +4,7 @@ niche: "Tabouret de bar"
 produit: "Tabouret de bar pivotant velours noir matelassé, à accoudoirs, réglable — lot de 2"
 fournisseur: "Temu 601100684549472"
 created: 2026-11-16
-statut: à valider par Raji
+statut: en ligne (2026-11-17)
 ---
 
 # Carrousel v2 — Tabouret pivotant velours noir à accoudoirs
@@ -29,3 +29,10 @@ Troisième carrousel sur le gabarit crème (`../tabouret-velours-tresse-creme-do
 | 10 | `10-gros-plan-dos.png` | Gros plan de dos, coupé à gauche. |
 | 11 | `11-trois-quarts-avant.png` | Trois-quarts avant. |
 | 12 | `12-avis-client.png` | Avis réel de ce modèle (avis n° 32, coloris Noir, 5 étoiles) : « J'ai adoré, confortable et comme sur les photos ». Étoiles et citation seulement. |
+
+## En ligne sur Shopify (2026-11-17)
+
+Ces 12 images remplacent les 9 du v1 sur la fiche d'origine, lancée par Raji avec la génération automatique de tous les carrousels (« tu peux faire tous les carrousels, en automatique »).
+- Envoi en JPEG qualité 86.
+- Ordre de l'opération : nouvelles images ajoutées, attente qu'elles soient prêtes, puis retrait des anciennes.
+- Les textes alternatifs sont dans la clé `alts` de la fiche `.json`, qui pointe désormais vers ce dossier.

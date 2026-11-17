@@ -64,6 +64,10 @@ updated: 2026-11-16
   - Faites par script : cotes, guide des hauteurs, carte d'avis (avis n° 1, gris clair, 5 étoiles).
   - Mis en ligne sur la fiche d'origine : 12 images à la place des 9. La fausse carte « avis velours marron » du v1 disparaît. Les 3 copies gardent le v1.
   - Dossier : `Niches/tabouret-de-bar/assets/carrousels/tabouret-tissu-lin-gris-clair-v2/`.
+- **Tous les carrousels en automatique** (« ok parfait, tu peux faire tous les carrousels, en automatique ») :
+  - Le noir pivotant (D1) et le vert losanges (D11), prêts depuis le 16-11, sont mis en ligne sur leur fiche d'origine (12 images chacun, vérifiés en ligne).
+  - Lot des 30 autres modèles lancé : un agent par modèle, 3 à la fois, selon le brief `Niches/tabouret-de-bar/assets/carrousels/_brief-agent-carrousel-v2.md`. Suivi dans `_production-v2.md`, même dossier.
+  - Raji n'a pas répondu sur les cas sans avis ou sans vue de dos. J'ai appliqué ce que je lui avais proposé : une 2e photo en situation à la place de la carte, et pas de dos inventé.
 - **Prochaine étape** : avis de Raji sur les deux fiches, puis carrousels v2 pour les autres produits. Il reste à faire : la carte d'avis 12 du vert et du noir, les décors suivants de la bibliothèque, et l'image 1 propre à chaque copie.
 
 ## [2026-11-16] — Tabouret de bar : le vrai carrousel, gabarit de 12 images, crème puis vert (soir, Mac)

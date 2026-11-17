@@ -4,7 +4,7 @@ niche: "Tabouret de bar"
 produit: "Tabouret de bar velours vert, coque matelassée en losanges, pied noir, réglable — lot de 2"
 fournisseur: "Temu 601099664204268"
 created: 2026-11-16
-statut: à valider par Raji
+statut: en ligne (2026-11-17)
 ---
 
 # Carrousel v2 — Tabouret velours vert à losanges
@@ -29,3 +29,10 @@ Fait sur le gabarit du carrousel crème (`../tabouret-velours-tresse-creme-dore-
 | 10 | `10-gros-plan-dos.png` | Gros plan de dos, coupé à gauche. |
 | 11 | `11-trois-quarts-avant.png` | Trois-quarts avant. |
 | 12 | `12-avis-client.png` | Avis réel de ce modèle (avis n° 21, `ro***so`, coloris Vert profond, 5 étoiles) : « Ils sont superbes et de plus d'une très bonne qualité », première proposition, mots inchangés. La carte porte seulement les étoiles et la citation : ni nom, ni date, ni ligne de modèle. |
+
+## En ligne sur Shopify (2026-11-17)
+
+Ces 12 images remplacent les 9 du v1 sur la fiche d'origine, lancée par Raji avec la génération automatique de tous les carrousels (« tu peux faire tous les carrousels, en automatique »).
+- Envoi en JPEG qualité 86.
+- Ordre de l'opération : nouvelles images ajoutées, attente qu'elles soient prêtes, puis retrait des anciennes.
+- Les textes alternatifs sont dans la clé `alts` de la fiche `.json`, qui pointe désormais vers ce dossier.

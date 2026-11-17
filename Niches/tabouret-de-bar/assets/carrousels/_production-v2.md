@@ -1,0 +1,65 @@
+---
+type: suivi
+niche: "Tabouret de bar"
+created: 2026-11-17
+---
+
+# Production des carrousels v2 — suivi
+
+Le 17-11, Raji a validé le carrousel test (gris clair) et demandé tous les carrousels « en automatique ». Chaque modèle en ligne reçoit un carrousel de 12 images sur le gabarit crème, mis sur sa fiche d'origine. Les copies passent après tous les originaux : elles gardent les images 2 à 12 de l'original et ne changent que l'image 1, avec un autre décor.
+
+Le brief des agents (un agent par modèle, 3 en même temps) reprend le kit du gris (`tabouret-tissu-lin-gris-clair-v2/_travail/`). Décisions appliquées sans redemander :
+- pas d'avis utilisable : l'image 12 devient une 2e photo en situation, sans texte ;
+- pas de vue de dos réelle : les images 9 et 10 deviennent deux vues qui existent dans les photos réelles ;
+- hauteur fixe : un seul panneau dans le guide des hauteurs.
+
+## Déjà en ligne avant le lot
+
+| Modèle | Décor |
+|---|---|
+| tabouret-velours-tresse-creme-dore | D2 |
+| tabouret-velours-vert-coque-losanges | D11 |
+| tabouret-velours-pivotant-noir | D1 |
+| tabouret-coussins-tissu-vert | D3 |
+| tabouret-tissu-lin-gris-clair | D4 |
+
+## Lot automatique (30 modèles)
+
+Les décors suivent la bibliothèque. D5 à D27 servent d'abord ; une fois les 27 utilisés, la rotation reprend au plus ancien : D1, D2, D11, D3, D4, D5, D6, D7.
+
+| # | Fiche | Temu | Décor | État |
+|---|---|---|---|---|
+| 1 | `tabouret-velours-bleu-dossier-haut` | 601099676112099 | D5 | en cours |
+| 2 | `tabouret-velours-gris-accoudoirs` | 601099657628589 | D6 | en cours |
+| 3 | `tabouret-simili-rouge-reglable` | 601099625246036 | D7 | en cours |
+| 4 | `tabouret-industriel-noir-bois-sans-dossier` | 601099662939845 | D8 | à faire |
+| 5 | `tabouret-velours-pivotant-marron` | 601101906944196 | D9 | à faire |
+| 6 | `tabouret-bois-simili-blanc-scandinave` | 601099677866368 | D10 | à faire |
+| 7 | `tabouret-plastique-noir-ajoure-65-cm` | 601099685252829 | D12 | à faire |
+| 8 | `tabouret-velours-noir-accoudoirs-60-cm` | 605630802820401 | D13 | à faire |
+| 9 | `tabouret-coque-tissu-beige` | 601099671624751 | D14 | à faire |
+| 10 | `tabouret-simili-noir-dossier-ajoure` | 601099678696130 | D15 | à faire |
+| 11 | `tabouret-metal-noir-empilable-76-cm-lot-4` | 603976200220155 | D16 | à faire |
+| 12 | `tabouret-rotin-naturel-66-cm` | 604384222104195 | D17 | à faire |
+| 13 | `tabouret-simili-gris-chrome-accoudoirs` | 605581544943010 | D18 | à faire |
+| 14 | `tabouret-velours-bordeaux-reglable` | 601099667516774 | D19 | à faire |
+| 15 | `tabouret-simili-cuir-marron` | 601102599222829 | D20 | à faire |
+| 16 | `tabouret-industriel-carre-sans-dossier-lot-4` | 603562541170348 | D21 | à faire |
+| 17 | `tabouret-scandinave-coque-blanche-69-cm` | 603735682040120 | D22 | à faire |
+| 18 | `tabouret-acacia-rond-75-cm` | 604085990334732 | D23 | à faire |
+| 19 | `tabouret-bois-assise-selle-reglable` | 601099666161500 | D24 | à faire |
+| 20 | `tabouret-cannage-rotin-bois-66-cm` | 605638771992879 | D25 | à faire |
+| 21 | `tabouret-pliant-effet-rotin-marron-80-cm` | 603357506816352 | D26 | à faire |
+| 22 | `tabouret-pliant-noir-dossier-60-cm` | 603446023411305 | D27 | à faire |
+| 23 | `tabouret-transparent-pieds-chromes-66-cm` | 603524406589858 | D1 | à faire |
+| 24 | `tabouret-pliant-noir-haut-dossier-77-cm` | 604195763654611 | D2 | à faire |
+| 25 | `tabouret-osier-tresse-bois-lin-67-cm` | 606996266883677 | D11 | à faire |
+| 26 | `tabouret-exterieur-resine-tressee-acacia-100-cm` | 607013010521465 | D3 | à faire |
+| 27 | `tabouret-pliant-noir-80-cm` | 608917560108173 | D4 | à faire |
+| 28 | `tabouret-velours-bleu-canard-reglable` | 609508654999146 | D5 | à faire |
+| 29 | `tabouret-chenille-terracotta-65-cm-lot-4` | 609759910563068 | D6 | à faire |
+| 30 | `tabouret-transparent-pieds-noirs-65-cm` | 609855205152024 | D7 | à faire |
+
+## Copies
+
+À faire après les 30 originaux (registre : `fiches-produits/_copies.md`).
