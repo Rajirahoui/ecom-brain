@@ -1,16 +1,15 @@
 #!/bin/bash
 # generer_codex.sh <nom1> [nom2 ...] : génère les images avec Codex (_Scripts/codex_image_cli.sh, sans fenêtre), une après l'autre.
-# Moteur de secours du brief : ChatGPT web (Chrome 9444) ne chargeait plus le composeur le 17-11 vers 11 h 33
-# (« Impossible de charger l'historique », champ « pending-home-input » jamais remplacé), pour les trois agents du lot.
+# Moteur principal du lot (brief § 4) ; copie de ../../tabouret-simili-rouge-reglable-v2/_travail/generer_codex.sh.
 # Garde-temps de 7 min par essai (Codex peut se figer), une seule relance.
-D="/Users/redle/Desktop/Ecom Brain/Niches/tabouret-de-bar/assets/carrousels/tabouret-simili-rouge-reglable-v2"
+D="/Users/redle/Desktop/Ecom Brain/Niches/tabouret-de-bar/assets/carrousels/tabouret-velours-bordeaux-reglable-v2"
 CLI="/Users/redle/Desktop/Ecom Brain/_Scripts/codex_image_cli.sh"
 cd "$D"
-R3="refs/1-produit-fournisseur.jpg refs/2-client-couleur.jpeg refs/3-client-coutures.jpeg"
+R3="refs/1-produit-fournisseur.jpg refs/2-client-profil.jpeg refs/3-client-coutures.jpeg"
 for n in "$@"; do
   case "$n" in
     09-dos|10-gros-plan-dos) refs="$R3 refs/4-client-dos.jpeg" ;;
-    04-macro-simili) refs="refs/2-client-couleur.jpeg refs/6-client-matiere.jpeg" ;;
+    04-macro-velours) refs="refs/3-client-coutures.jpeg refs/6-client-matiere.jpeg" ;;
     *) refs="$R3" ;;
   esac
   case "$n" in 03-cotes-base|12-fond-avis) out="$D/_travail/$n.png" ;; *) out="$D/$n.png" ;; esac
