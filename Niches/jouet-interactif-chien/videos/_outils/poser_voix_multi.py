@@ -23,12 +23,17 @@ VIDEOS = Path(__file__).resolve().parent.parent
 GAP_MIN, GAP_BON, AVANCE = 0.28, 0.60, 0.45     # blanc mini, blanc au-delà duquel ça « traîne », avance permise sur la source
 
 
+def dossier(prise: str) -> Path:
+    """La prise « max-b003-patch » vit dans B003-ardoise/_travail/voix (B007 réutilise celles de B003 et B004)."""
+    return VIDEOS / f"B{prise.split('-')[1][1:]}-ardoise/_travail/voix"
+
+
 def morceaux(creat: str, prise: str) -> list:
-    return json.loads((VIDEOS / f"{creat}-ardoise/_travail/voix/{prise}-prise1-morceaux.json").read_text(encoding="utf-8"))
+    return json.loads((dossier(prise) / f"{prise}-prise1-morceaux.json").read_text(encoding="utf-8"))
 
 
 def mots(creat: str, prise: str) -> list:
-    return json.loads((VIDEOS / f"{creat}-ardoise/_travail/voix/{prise}-prise1-mots.json").read_text(encoding="utf-8"))
+    return json.loads((dossier(prise) / f"{prise}-prise1-mots.json").read_text(encoding="utf-8"))
 
 
 def offset_mot(creat, prise, ligne, mot):
@@ -55,6 +60,19 @@ CREAS = {
         (30.96, [("max-b003", 7), ("max-b003-patch", 6)], None),
         (35.78, [("max-b003", 8)], None),
         (38.06, [("max-b003", 9)], 37.74),                                  # S20 face caméra : Grok parle dès 37,70
+    ]),
+    # B007 = plan P21 de la créa 4 (0 -> 2,17 s) puis la créa 3 depuis son image 121 (4,033 s) : B003 décalée de -1,863 s.
+    "B007": dict(duree=39.967, lignes=[
+        (0.00, [("max-b004", 0)], None),
+        (2.30, [("max-b003", 1), ("max-b003-patch", 0)], None),
+        (6.86, [("max-b003", 2), ("max-b003-patch", 1)], None),
+        (11.58, [("max-b003", 3), ("max-b003-patch", 2)], None),
+        (16.02, [("max-b003", 4), ("max-b003-patch", 3)], None),
+        (21.06, [("max-b003", 5), ("max-b003-patch", 4)], None),
+        (24.48, [("max-b003", 6), ("max-b003-patch", 5)], None),
+        (29.10, [("max-b003", 7), ("max-b003-patch", 6)], None),
+        (33.92, [("max-b003", 8)], None),
+        (36.20, [("max-b003", 9)], 35.88),                                  # S20 face caméra (37,74 - 1,863)
     ]),
     "B004": dict(duree=41.833, lignes=[
         (0.36, [("max-b004", 0)], None),
@@ -139,7 +157,7 @@ def meilleur(creat):
 def rendu(creat, pieces):
     D = VIDEOS / f"{creat}-ardoise/_travail/voix"; duree = CREAS[creat]["duree"]
     prises = sorted({p[0] for p in pieces}); entree = []
-    for p in prises: entree += ["-i", str(D / f"{p}-prise1.mp3")]
+    for p in prises: entree += ["-i", str(dossier(p) / f"{p}-prise1.mp3")]
     filtres, noms = [], ""
     for i, (prise, a, e, pos, _) in enumerate(pieces):
         s = max(0.0, a - 0.04); d = round(e + 0.10 - s, 3); ms = int(round(max(0.0, pos - (a - s)) * 1000))
