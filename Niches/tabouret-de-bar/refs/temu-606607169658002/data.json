@@ -1,0 +1,134 @@
+{
+ "url": "https://www.temu.com/fr/tabouret-de-bar-taupe-rev%C3%AAtement-en-tissu-structure-en-acier-galvanis%C3%A9-40-x-32--cm-pour--de-cuisine-et-bars-domestiques-g-606607169658002.html",
+ "goodsId": 606607169658002,
+ "name": "Tabouret de bar taupe, revêtement en tissu, structure en acier galvanisé, 40 x 32 x 64 cm, pour îlots de cuisine et bars domestiques",
+ "price": "53,99€",
+ "sold": 0,
+ "gallery": [
+  "https://img.kwcdn.com/product/open/9e28555589a341b1b6b9c9029b9dc40d-goods.jpeg",
+  "https://img.kwcdn.com/product/open/ebac94b20a4749b0a8f0c6c10a443af2-goods.jpeg",
+  "https://img.kwcdn.com/product/open/7a1e8f7abbec43459d507e809bfb8353-goods.jpeg",
+  "https://img.kwcdn.com/product/open/523aa5c461bb45819f8c28a9f0a4d766-goods.jpeg",
+  "https://img.kwcdn.com/product/open/4ee71d02afe944acaecb3b8d798cee44-goods.jpeg",
+  "https://img.kwcdn.com/product/open/f08ab1c3509642bbaaa56a5d7954ff15-goods.jpeg",
+  "https://img.kwcdn.com/product/open/f08ab1c3509642bbaaa56a5d7954ff15-goods.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Métal"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Contemporain"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Non"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Assemblé ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 6495,
+   "referenceId": 0
+  },
+  {
+   "key": "Niveau de ressort à gaz",
+   "values": [
+    "Sans tige de levage de gaz"
+   ],
+   "refPid": 7973,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "5GM4064938"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "HK"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "img": "https://img.kwcdn.com/product/open/7640f3254f6e4f51801daeb9f2d1ac15-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/1ae821fce73b4416b771494bc8aa23ec-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/387d3156a1b04ac883f98178c07cda63-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/ddf520947aee4cdab415a321d72b4e7a-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/37ed00c753c24bf5b3a9741c78a16f02-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/8c437c4080a24ca78a7cd1a9494104a5-goods.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:G9196",
+   "price": "53,99€",
+   "stock": 4
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 1,
+  "boutique_score": 1
+ },
+ "reviews": []
+}
