@@ -95,6 +95,7 @@ Décors écartés : les scènes de terrasse, de jardin et de bord de mer. Les sc
 | D17 | Tabouret en rotin tressé naturel, 66 cm (Temu 604384222104195), carrousel v2 | 2026-11-17 |
 | D18 | Marbre noir veiné : tabouret simili gris chromé à accoudoirs (Temu 605581544943010), carrousel v2 | 2026-11-18 |
 | D19 | Brique et bleu nuit : tabouret velours bordeaux réglable (Temu 601099667516774), carrousel v2 | 2026-11-18 |
+| D20 | Bleu nuit et marbre blanc : tabouret simili cuir marron 65 cm (Temu 601102599222829), carrousel v2 | 2026-11-18 |
 
 > [!important] Rotation des décors, ordre de Raji du 2026-11-16
 > Chaque nouveau carrousel prend un décor **pas encore attribué** dans ce tableau. On ne réutilise un décor que lorsque les 27 ont tous servi une fois. Le décor sert aux images 1 et 12 du carrousel, l'île et la scène d'avis. Les autres images sont sur fond blanc.
