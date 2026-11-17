@@ -1,0 +1,17 @@
+{
+ "blogs": {
+  "nodes": [
+   {
+    "id": "gid://shopify/Blog/125622124888",
+    "handle": "actualites",
+    "title": "Actualités",
+    "articlesCount": {
+     "count": 0
+    },
+    "articles": {
+     "nodes": []
+    }
+   }
+  ]
+ }
+}

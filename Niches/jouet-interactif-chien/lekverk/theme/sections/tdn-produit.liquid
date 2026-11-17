@@ -35,8 +35,20 @@
       <h1>{{ product.title }}</h1>
       <a class="tdn-note" href="#avis-tildane" aria-label="4,8 sur 5, 180 avis : voir les avis"><span class="tdn-note__etoiles" aria-hidden="true">★★★★★</span><span><strong>4,8/5</strong> · 180 avis</span></a>
       <div class="tdn-prix">
-        {%- if v1.compare_at_price > v1.price -%}<s data-tdn-barre>{{ v1.compare_at_price | money }}</s>{%- endif -%}
-        <span data-tdn-prix>{{ v1.price | money }}</span>
+        {%- liquid
+          # Sans prix comparé, le prix affiché = prix - remise du palier 1 (remise automatique Shopify, Raji 17/11)
+          assign tdn_fixe1 = section.blocks.first.settings.remise_fixe | default: 0 | times: 100 | round
+          assign tdn_affiche = v1.price
+          assign tdn_barre = v1.compare_at_price | default: 0
+          unless v1.compare_at_price > v1.price
+            if tdn_fixe1 > 0
+              assign tdn_affiche = v1.price | minus: tdn_fixe1
+              assign tdn_barre = v1.price
+            endif
+          endunless
+        -%}
+        {%- if tdn_barre > tdn_affiche -%}<s data-tdn-barre>{{ tdn_barre | money }}</s>{%- endif -%}
+        <span data-tdn-prix>{{ tdn_affiche | money }}</span>
       </div>
       <p class="tdn-intro">{{ s.intro }}</p>
       {%- assign puces = s.puces | newline_to_br | split: '<br />' -%}
@@ -108,8 +120,10 @@
         if (b) { var pc = Math.round((1 - net / plein) * 100); b.hidden = !(pc > 0); b.textContent = '−' + pc + ' %'; }
         if (r.checked) qte.value = n;
       });
-      racine.querySelector('[data-tdn-prix]').textContent = euros(unite);
-      var hb = racine.querySelector('[data-tdn-barre]'); if (hb) { hb.hidden = !(compare > unite); hb.textContent = euros(compare); }
+      var p1 = racine.querySelector('input[name="tdn-palier"]'), f1 = p1 ? Math.round((+p1.dataset.remiseFixe || 0) * 100) : 0;
+      var aff = compare > unite ? unite : unite - f1, bar = compare > unite ? compare : unite;
+      racine.querySelector('[data-tdn-prix]').textContent = euros(aff);
+      var hb = racine.querySelector('[data-tdn-barre]'); if (hb) { hb.hidden = !(bar > aff); hb.textContent = euros(bar); }
       var ap = racine.querySelector('[data-tdn-ajout-prix]'); if (ap) ap.textContent = '+' + euros(prix2 - prix);
     }
     racine.querySelectorAll('input[name="tdn-palier"]').forEach(function (r) { r.addEventListener('change', maj); });

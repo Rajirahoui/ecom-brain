@@ -7,6 +7,8 @@
   assign barre = 0
   if item.variant.compare_at_price > item.original_price
     assign barre = item.variant.compare_at_price | times: item.quantity
+  elsif item.original_line_price > item.final_line_price
+    assign barre = item.original_line_price
   endif
 -%}
 <li class="tdnp-tp-art" data-tdnp-ligne="{{ item.key }}">
