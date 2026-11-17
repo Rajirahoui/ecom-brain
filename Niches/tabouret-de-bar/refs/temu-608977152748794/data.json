@@ -1,0 +1,83 @@
+{
+ "url": "https://www.temu.com/fr/le-nouveau-tabouret-de-bar-%C3%A9l%C3%A9gant-est-fabriqu%C3%A9-en-bois--et-en-cuir-pu-g-608977152748794.html",
+ "goodsId": 608977152748794,
+ "name": "Le nouveau tabouret de bar élégant est fabriqué en bois massif et en cuir PU.",
+ "price": "99,29€",
+ "sold": 0,
+ "gallery": [
+  "https://img-eu.kwcdn.com/local-goods-img/f9f3464/04f82b9c-51f8-4968-8ef2-526612241b1c.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/c31543c3/73a3f0c9-c2a6-41ec-9d86-37fb74563c16.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/20051b0d/36cff8b2-3463-4117-a41d-1b727c78a0b9.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/ee6f0f60/317336b0-5fe3-4823-813d-64c144c9d9ef.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/1827d199/6bd05603-d22e-45c3-b4ee-159a880c3ca4.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/95be04ff/2b92fa02-5ed0-4af4-8af2-5a20d7895fdf.jpg"
+ ],
+ "props": [
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Marque",
+   "values": [
+    "GAOMON"
+   ],
+   "refPid": 1960,
+   "referenceId": 110016669561
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "14M5485W34"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "Guangdong, China"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/c31543c3/73a3f0c9-c2a6-41ec-9d86-37fb74563c16.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/f9f3464/04f82b9c-51f8-4968-8ef2-526612241b1c.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/20051b0d/36cff8b2-3463-4117-a41d-1b727c78a0b9.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/ee6f0f60/317336b0-5fe3-4823-813d-64c144c9d9ef.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/1827d199/6bd05603-d22e-45c3-b4ee-159a880c3ca4.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/95be04ff/2b92fa02-5ed0-4af4-8af2-5a20d7895fdf.jpg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Modèle:Couleur : Noir - Spécifications : 2 pièces",
+   "price": "99,29€",
+   "stock": 53
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 627,
+  "boutique_score": 4.6
+ },
+ "reviews": []
+}

@@ -1,0 +1,204 @@
+{
+ "url": "https://www.temu.com/fr/chaise-bar-rotative-%C3%A0-barre-de-levage-tabouret-haut-mobilier-nordique--ergonomique-chaises-de-bar-en-velours-tabourets-de-bar-%C3%A0-hauteur-r%C3%A9glable-g-601103572460600.html",
+ "goodsId": 601103572460600,
+ "name": "Tabouret de bar rotatif avec repose-pieds, dossier ergonomique en velours, hauteur réglable, meuble nordique",
+ "price": "79,52€-79,80€",
+ "sold": "723 ventes",
+ "gallery": [
+  "https://img.kwcdn.com/product/fancy/833d8397-6d02-42e1-8f08-29cf29bba113.jpg",
+  "https://img.kwcdn.com/product/fancy/2a5cddc6-da42-4e05-bf9d-fea48ba9a4ed.jpg",
+  "https://img.kwcdn.com/product/fancy/6dec0a79-dc27-4dcd-9ad8-d45edaa6b06a.jpg",
+  "https://img.kwcdn.com/product/open/3a21e3277141492cb137492a298f1e54-goods.jpeg",
+  "https://img.kwcdn.com/product/fancy/ff9dcfcc-4f71-4493-93e8-8d72f7a4549c.jpg",
+  "https://img.kwcdn.com/product/fancy/41e3ae35-f2d0-4e82-9a12-7f29751c638f.jpg",
+  "https://img.kwcdn.com/product/fancy/894c5409-3152-42c3-b9c8-bff35d9979af.jpg",
+  "https://img.kwcdn.com/product/fancy/12c37b3f-de2d-4f16-bbf9-c2416947609e.jpg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Métal"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Glamour"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Non"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Marque",
+   "values": [
+    "LIUSHADUOLA"
+   ],
+   "refPid": 1960,
+   "referenceId": 1000002904006
+  },
+  {
+   "key": "Assemblé ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 6495,
+   "referenceId": 0
+  },
+  {
+   "key": "Niveau de ressort à gaz",
+   "values": [
+    "Niveau 3"
+   ],
+   "refPid": 7973,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "JA7577153"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "Guangdong, China"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "img": "https://img.kwcdn.com/product/fancy/6dec0a79-dc27-4dcd-9ad8-d45edaa6b06a.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/ab2e3332-4068-4d95-af6f-c43ee8a8f2fb.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/57330ef6-a7bf-4b62-9a3e-0b0f99d7586e.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/d6dc71e3-bc23-4712-a498-9e328ee917dc.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/d2603c01-e342-450d-96a0-0d475a95c8e6.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/2a5cddc6-da42-4e05-bf9d-fea48ba9a4ed.jpg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/894c5409-3152-42c3-b9c8-bff35d9979af.jpg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:Vert foncé",
+   "price": "79,52€",
+   "stock": 11
+  },
+  {
+   "spec": "Couleur:【Gris】",
+   "price": "79,67€",
+   "stock": 9
+  },
+  {
+   "spec": "Couleur:【rose】",
+   "price": "79,80€",
+   "stock": 8
+  }
+ ],
+ "review": {
+  "num": 27,
+  "score": 4.8,
+  "boutique_num": 7104,
+  "boutique_score": 4.7
+ },
+ "reviews": [
+  {
+   "score": 5,
+   "texte": "Son preciosos Tal como en la foto. Además son cómodos, su montaje es muy fácil (sin tornillos) y funcionan perfectamente (hacen el movimiento de subir y bajar para adaptar la altura). Estoy encantada.",
+   "nom": "Idoya Pelaez",
+   "date": "le 30 janv. 2026",
+   "variante": "【rose】",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/21a488e39a/2f8f4337-85f0-4324-911e-708e1b70612b.jpeg",
+    "https://rewimg-eu.kwcdn.com/review-image/21a488e39a/9bb4bf17-5c36-479a-bad2-830955e33876.jpeg",
+    "https://rewimg-eu.kwcdn.com/review-image/21a488e39a/cb09ac31-838f-43d6-b824-134fed5d4207.jpeg",
+    "https://rewimg-eu.kwcdn.com/review-image/21a488e39a/0d210ec1-6f12-424c-833b-ff06af256a22.jpeg",
+    "https://rewimg-eu.kwcdn.com/review-image/21a488e39a/1768f793-53a3-4b03-83ec-8598e569a0bc.jpeg"
+   ],
+   "goodsId": "601103572460600"
+  },
+  {
+   "score": 5,
+   "texte": "страхотен",
+   "nom": "Ra***ka",
+   "date": "le 9 mars 2026",
+   "variante": "【Gris】",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/211a2a49c9a/8cd32651-d286-4097-b505-2319c2060f41.jpeg"
+   ],
+   "goodsId": "601103572460600"
+  },
+  {
+   "score": 5,
+   "texte": "Super☑️",
+   "nom": "Janna",
+   "date": "le 20 mars 2026",
+   "variante": "【Noir】",
+   "photos": [],
+   "goodsId": "601103572460600"
+  },
+  {
+   "score": 5,
+   "texte": "",
+   "nom": "56***62",
+   "date": "le 15 nov. 2025",
+   "variante": "【Noir】",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/20add702f1/bcc93edf-1cb5-49dc-b4e3-7fe99bf9c95b_900x1200.jpeg",
+    "https://rewimg-eu.kwcdn.com/review-image/20add702f1/d50ecfca-fa81-4c9a-b865-3d901080c8c9_900x1200.jpeg"
+   ],
+   "goodsId": "601103572460600"
+  }
+ ]
+}
