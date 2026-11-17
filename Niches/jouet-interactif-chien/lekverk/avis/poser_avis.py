@@ -37,7 +37,7 @@ def main(essai):
     for i, a in enumerate(d['avis'], 1):
         k = f'avis_{i:02d}'
         av['blocks'][k] = {'type': 'avis', 'settings': {'etoiles': 5, 'titre': a['titre'], 'texte': a['texte'],
-                                                       'auteur': a['auteur'], 'pays': a['pays']}}
+                                                       'auteur': a['auteur'], 'pays': ''}}  # Raji 17-11 : pas de pays
         av['block_order'].append(k)
     sortie = ICI / 'a-envoyer'
     (sortie / 'templates').mkdir(parents=True, exist_ok=True)
