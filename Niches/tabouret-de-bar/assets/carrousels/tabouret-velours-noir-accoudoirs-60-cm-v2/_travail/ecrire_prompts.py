@@ -3,6 +3,7 @@
 # la matière de l'image 4, le décor et les références changent. D13 a un îlot : images 1 et 12 reprennent la composition « îlot ».
 # Les mots propres au gris dans les cadrages (six carrés, bord roulé, colonne, levier, anneau et socle chromés) sont remplacés
 # par ceux de ce modèle : coque fauteuil matelassée en losanges, accoudoirs, quatre pieds noirs, cadre repose-pieds carré.
+# Prise : 1er essai des images 1 et 12 = prise ronde à deux trous mais à clips de terre haut et bas (allemande) : consigne précisée.
 # Vue de dos réelle : celle du fournisseur (galerie/11.jpg, coloris gris), recadrée sur le tabouret de gauche.
 from pathlib import Path
 P = Path(__file__).resolve().parent.parent / 'prompts'
@@ -35,7 +36,7 @@ STUDIO = """- Seamless pure white studio background, no floor line, no props, no
 - 85 mm lens, f/11, everything sharp."""
 REGLES = "RULES\nNo text, no numbers, no logo, no watermark, no person.\n" + FINI
 DECOR = """THE KITCHEN (decor D13, "Chêne clair et chevrons")
-A bright kitchen: a light oak kitchen island, about 90 cm high, with a thick white worktop (a solid white slab about 6 cm thick with square edges); the island front is clad in light oak panels with a fine vertical grain. Behind it, tall handle-less cabinets in the same light oak and a warm white wall with one light oak open shelf holding a few cream ceramics. Light oak HERRINGBONE parquet floor, a plain white skirting board along the back wall, one white French wall socket (round, with two round holes, European style) on the side of the island: a French type E socket, a round recessed face with exactly TWO round holes side by side and a small round earth pin above them; no slot, no rectangular pins, not a British or American socket. On the white worktop, only two objects: one empty turned wooden bowl and a small olive tree in a cream ceramic pot. No food anywhere.
+A bright kitchen: a light oak kitchen island, about 90 cm high, with a thick white worktop (a solid white slab about 6 cm thick with square edges); the island front is clad in light oak panels with a fine vertical grain. Behind it, tall handle-less cabinets in the same light oak and a warm white wall with one light oak open shelf holding a few cream ceramics. Light oak HERRINGBONE parquet floor, a plain white skirting board along the back wall, one white French wall socket (round, with two round holes, European style) on the side of the island: a French type E socket, a round recessed face with exactly TWO round holes side by side and ONE small round metal earth pin sticking out of the TOP of the recess, above the holes; NO metal earth clips on the top and bottom edges of the recess (not a German Schuko socket), no slot, no rectangular pins, not a British or American socket. On the white worktop, only two objects: one empty turned wooden bowl and a small olive tree in a cream ceramic pot. No food anywhere.
 Soft diffused daylight from an off-frame source on the left, soft shadows of the stools on the parquet. The black velvet of the stools stands out clearly against the light oak and the white."""
 DEHORS = """RULES
 Interior only. No window showing the outside, no glazed door, no balcony, no garden, no street, no sky. Any window in frame is covered by an opaque sheer or a lowered blind. Daylight enters as an off-frame source only. No exterior reflected anywhere.

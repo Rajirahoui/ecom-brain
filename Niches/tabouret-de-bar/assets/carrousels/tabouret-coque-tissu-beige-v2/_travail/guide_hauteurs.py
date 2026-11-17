@@ -1,6 +1,7 @@
 # Guide « quelle hauteur d'assise » pour le tabouret coque tissu beige, réglable de 63 à 85 cm (Temu 601099671624751).
 # Copie de ../../tabouret-tissu-lin-gris-clair-v2/_travail/guide_hauteurs.py. Silhouette = masque de 06-profil.png ; colonne raccourcie pour l'assise basse.
-# MESURES_ICI
+# Mesures sur 06-profil.png : haut 74, dessus de l'assise 440 (creux entre le haut des ailes, 364, et l'avant, 480), levier 520-620,
+# repose-pieds 810-860, socle 1040-1184 (bas du socle pris à 1180).
 import sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 FONTS = sys.argv[1]; SRC = sys.argv[2]; OUT = sys.argv[3]
@@ -23,12 +24,12 @@ for y in range(H):
     for x in range(W):
         if fp[x, y] != (255, 0, 255): mp[x, y] = 255
 m = m.filter(ImageFilter.MedianFilter(5))
-bb = m.getbbox(); TOP, SOL = bb[1], 1228          # sol = bas du socle (mesuré sur 06-profil.png)
-SEAT = 370                                         # dessus de l'assise
+bb = m.getbbox(); TOP, SOL = bb[1], 1180          # sol = bas du socle (mesuré sur 06-profil.png)
+SEAT = 440                                         # dessus de l'assise
 K = (SOL - SEAT) / 85.0                            # px par cm : la photo = assise au plus haut
 
-# Colonne seule, sans levier ni repose-pieds : 645-820 (sous le levier) puis 905-1075 (sous le repose-pieds).
-ZONES = [(645, 820), (905, 1075)]
+# Colonne seule, sans levier ni repose-pieds : 625-805 (sous le levier) puis 865-1035 (sous le repose-pieds).
+ZONES = [(625, 805), (865, 1035)]
 def silhouette(assise_cm):
     retire = int(round((85 - assise_cm) * K))
     morceaux, debut = [], TOP
@@ -66,7 +67,7 @@ def panneau(x0, x1, plan_cm, assise_cm, plage_assise, titre, sous_titre):
     sc = (assise_cm * g) / (sil.height - seat_off)
     sil = sil.resize((int(sil.width * sc), int(sil.height * sc)), Image.LANCZOS)
     sil = sil.crop(sil.getbbox())
-    sx = x0 + 20; sy = FLOOR - sil.height
+    sx = x0 + 10; sy = FLOOR - sil.height
     img.paste(Image.new('RGB', sil.size, NOIR), (sx, sy), sil)
     seat_y = FLOOR - assise_cm * g; front = sx + sil.width
     top_y = FLOOR - plan_cm * g
@@ -74,6 +75,9 @@ def panneau(x0, x1, plan_cm, assise_cm, plage_assise, titre, sous_titre):
     d.rectangle([slab_x, top_y, slab_x + 60, FLOOR], fill=NOIR)
     d.rectangle([front - 40, top_y, slab_x + 60, top_y + 16], fill=NOIR)
     xg = (front + slab_x) // 2
+    # Coque large de profil : les étiquettes ne doivent pas mordre sur le pied du comptoir.
+    demi = max(d.textlength(t, font=D(24, 'SemiBold')) for t in (plage_assise, '25 à 30 cm')) / 2 + 8
+    xg = int(min(xg, slab_x - demi - 6))
     tirets_v(xg, seat_y, FLOOR); label(xg, (seat_y + FLOOR) / 2, plage_assise, D(24, 'SemiBold'))
     tirets_v(xg, top_y + 16, seat_y); label(xg, (top_y + 16 + seat_y) / 2, '25 à 30 cm', D(24, 'SemiBold'))
     xp = x1 - 22
