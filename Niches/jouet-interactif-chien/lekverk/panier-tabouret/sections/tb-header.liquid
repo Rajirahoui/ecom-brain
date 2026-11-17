@@ -1,0 +1,111 @@
+{%- comment -%}
+  En-tête de la maquette accueil-v2 (bandeau d'annonce + entête) avec le méga-menu.
+  Le menu vient de linklists[section.settings.menu] (main-menu, 3 niveaux) :
+  - niveau 1 avec des sous-niveaux qui ont eux-mêmes des liens -> méga-panneau en colonnes ;
+  - niveau 1 avec des liens simples -> panneau d'une colonne ;
+  - niveau 1 sans enfant -> lien souligné (« Guide des hauteurs »), comme la maquette.
+  Mobile (< 1024 px) : tiroir plein écran en accordéons.
+{%- endcomment -%}
+{%- assign menu = linklists[section.settings.menu] -%}
+<div class="tb tb-hdr">
+  {%- if section.settings.annonce != blank -%}
+    {%- comment -%} Plusieurs messages : les séparer par « | » dans le réglage. Ils défilent toutes les 5 s (assets/tb-pavane.js). {%- endcomment -%}
+    {%- assign messages = section.settings.annonce | split: '|' -%}
+    <div class="annonce">
+      <button type="button" aria-label="Message précédent" data-tb-annonce="-1"{% if messages.size < 2 %} hidden{% endif %}>‹</button>
+      <div class="tb-msgs" aria-live="polite">
+        {%- for m in messages -%}<span class="tb-msg" aria-hidden="{% if forloop.first %}false{% else %}true{% endif %}">{{ m | strip }}</span>{%- endfor -%}
+      </div>
+      <button type="button" aria-label="Message suivant" data-tb-annonce="1"{% if messages.size < 2 %} hidden{% endif %}>›</button>
+    </div>
+  {%- endif -%}
+  <header class="entete">
+    <div style="display:flex;align-items:center">
+      <button type="button" class="burger" aria-label="Ouvrir le menu" aria-controls="tb-tiroir" aria-expanded="false" data-tb-ouvrir><svg class="ico"><use href="#i-menu"/></svg></button>
+      <a class="logo2" href="{{ routes.root_url }}" aria-label="{{ shop.name }}, accueil"><span class="l1">Le</span><span class="l2">Tabouret</span><span class="l3">de Bar</span></a>
+    </div>
+    <nav class="menu" aria-label="Menu principal">
+      {%- for l in menu.links -%}
+        {%- if l.links.size > 0 -%}
+          {%- assign a_colonnes = false -%}
+          {%- for s in l.links -%}{%- if s.links.size > 0 -%}{%- assign a_colonnes = true -%}{%- endif -%}{%- endfor -%}
+          <div class="tb-nav">
+            <a href="{{ l.url }}" aria-haspopup="true"><span class="tb-lien">{{ l.title }}</span> <svg class="ico"><use href="#i-chev"/></svg></a>
+            <div class="tb-mega">
+              <div class="tb-mega-in{% if a_colonnes %} tb-mega-col{% endif %}">
+                {%- if a_colonnes -%}
+                  {%- for s in l.links -%}
+                    <div class="tb-col">
+                      <p class="tb-col-t">{{ s.title }}</p>
+                      <ul>{%- for t in s.links -%}<li><a href="{{ t.url }}">{{ t.title }}</a></li>{%- endfor -%}</ul>
+                    </div>
+                  {%- endfor -%}
+                {%- else -%}
+                  <div class="tb-col">
+                    <p class="tb-col-t">{{ l.title }}</p>
+                    <ul>{%- for s in l.links -%}<li><a href="{{ s.url }}">{{ s.title }}</a></li>{%- endfor -%}</ul>
+                  </div>
+                {%- endif -%}
+                {%- if l.url != '#' and l.url contains '/collections' -%}
+                  <a class="tb-mega-tout" href="{{ l.url }}">Voir tout : {{ l.title | downcase }}</a>
+                {%- endif -%}
+              </div>
+            </div>
+          </div>
+        {%- else -%}
+          <a class="fort" href="{{ l.url }}">{{ l.title }}</a>
+        {%- endif -%}
+      {%- endfor -%}
+    </nav>
+    <div class="droite">
+      <a class="recherche" href="{{ routes.search_url }}"><span>Rechercher un produit</span><svg class="ico" style="width:16px;height:16px"><use href="#i-recherche"/></svg></a>
+      <a class="i" href="{{ routes.account_url }}" aria-label="Mon compte"><svg class="ico"><use href="#i-compte"/></svg></a>
+      <a class="i tb-panier" href="{{ routes.cart_url }}" aria-haspopup="dialog" aria-controls="tb-panier" aria-label="Panier, {{ cart.item_count }} article{% if cart.item_count > 1 %}s{% endif %}"><svg class="ico"><use href="#i-sac"/></svg>{%- if cart.item_count > 0 -%}<span class="tb-pastille" aria-hidden="true"></span>{%- endif -%}</a>
+    </div>
+  </header>
+  <div class="tb-voile-menu" aria-hidden="true"></div>
+
+  <div class="tb-tiroir-voile" data-tb-fermer hidden></div>
+  <div class="tb-tiroir" id="tb-tiroir" role="dialog" aria-modal="true" aria-label="Menu" hidden>
+    <div class="tb-tiroir-tete">
+      <a class="logo2" href="{{ routes.root_url }}" aria-label="{{ shop.name }}, accueil"><span class="l1">Le</span><span class="l2">Tabouret</span><span class="l3">de Bar</span></a>
+      <button type="button" class="tb-fermer" aria-label="Fermer le menu" data-tb-fermer>{% render 'tb-panier-icone', nom: 'croix' %}</button>
+    </div>
+    <form class="tb-tiroir-rech" action="{{ routes.search_url }}" role="search">
+      <input type="search" name="q" placeholder="Rechercher un produit" aria-label="Rechercher un produit">
+    </form>
+    <nav aria-label="Menu mobile">
+      {%- for l in menu.links -%}
+        {%- if l.links.size > 0 -%}
+          <details class="n1">
+            <summary>{{ l.title }}</summary>
+            {%- for s in l.links -%}
+              {%- if s.links.size > 0 -%}
+                <details class="n2"><summary>{{ s.title }}</summary>
+                  <ul>{%- for t in s.links -%}<li><a href="{{ t.url }}">{{ t.title }}</a></li>{%- endfor -%}</ul>
+                </details>
+              {%- else -%}
+                <a class="n2-lien" href="{{ s.url }}">{{ s.title }}</a>
+              {%- endif -%}
+            {%- endfor -%}
+            {%- if l.url contains '/collections' -%}<a class="tb-tout" href="{{ l.url }}">Voir tout</a>{%- endif -%}
+          </details>
+        {%- else -%}
+          <a class="n1-lien" href="{{ l.url }}">{{ l.title }}</a>
+        {%- endif -%}
+      {%- endfor -%}
+    </nav>
+  </div>
+</div>
+
+{%- comment -%} Ouverture du menu mobile, Échap, bandeau, ombre au défilement : assets/tb-pavane.js. {%- endcomment -%}
+
+{% schema %}
+{
+  "name": "En-tête (maquette)",
+  "settings": [
+    { "type": "link_list", "id": "menu", "label": "Menu principal (méga-menu)", "default": "main-menu" },
+    { "type": "text", "id": "annonce", "label": "Bandeau d'annonce", "info": "Plusieurs messages : séparez-les par |", "default":"Livraison offerte · expédiée sous 2 jours ouvrés, livrée en 2 à 4 jours" }
+  ]
+}
+{% endschema %}

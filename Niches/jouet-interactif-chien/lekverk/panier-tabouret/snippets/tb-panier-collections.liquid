@@ -1,0 +1,21 @@
+{%- comment -%}
+  Liste « Explorez ces collections » du panier vide (comme Maison Pavane). Image : celle de la collection,
+  sinon la photo du premier produit (nos collections n'ont pas d'image propre au 2026-11-17).
+{%- endcomment -%}
+{%- assign poignees = 'all,chaise-de-bar,tabouret-de-bar-reglable,tabouret-de-bar-65-cm' | split: ',' -%}
+{%- assign libelles = 'Tabourets de bar|Chaises de bar|Tabourets réglables|Tabourets 65 cm' | split: '|' -%}
+<ul class="tb-tp-colls" role="list">
+  {%- for p in poignees -%}
+    {%- assign c = collections[p] -%}
+    {%- if c != blank and c.products_count > 0 -%}
+      {%- assign img = c.featured_image | default: c.products.first.featured_media -%}
+      <li>
+        <a href="{{ c.url }}">
+          <span class="tb-tp-cimg">{%- if img -%}{{ img | image_url: width: 200 | image_tag: alt: '', loading: 'lazy', width: 66, height: 66 }}{%- endif -%}</span>
+          <span class="tb-tp-ct">{{ libelles[forloop.index0] }}</span>
+          <span class="btn tb-rond" aria-hidden="true">{% render 'tb-panier-icone', nom: 'fleche' %}</span>
+        </a>
+      </li>
+    {%- endif -%}
+  {%- endfor -%}
+</ul>

@@ -1,0 +1,130 @@
+/* tdnp-panier.css — panier latéral Tildane (Raji 17/11), style repris du panier de la boutique tabourets
+   (assets/tb-pavane.css, partie « panier »), aux couleurs de Tildane. Généré par panier/porter_css.py. */
+.tdn-pan{--blanc:#FFF9EF;--noir:#171717;--gris:#6a675f;--creme:#F3EBDD;--trait:#E4D9C7;--jaune:#FFE343;--vert:#315e49;
+  --titre:Poppins,system-ui,sans-serif;--tdnp-courbe-tiroir:cubic-bezier(.7,0,.2,1);--tdnp-anim:.6s cubic-bezier(.3,1,.3,1);
+  font-family:Poppins,system-ui,sans-serif}
+.tdn-pan *,.tdn-pan *::before,.tdn-pan *::after{box-sizing:border-box}
+.tdn-pan p,.tdn-pan ul{margin:0;padding:0}
+.tdn-pan button{background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer}
+.tdn-pan a{color:inherit}
+.tdn-pan svg{display:block}
+.tdn-pan .visually-hidden{position:absolute!important;width:1px!important;height:1px!important;margin:-1px!important;padding:0!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;white-space:nowrap!important;border:0!important}
+.tdn-pan .tdnp-lien{text-decoration:underline;text-underline-offset:3px}
+.tdn-pan .tdnp-champ{width:100%;min-height:46px;border:1px solid var(--trait);border-radius:8px;padding:0 14px;font:inherit;font-size:15px;color:var(--noir);background:#fff}
+.tdn-pan .tdnp-btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 18px;border-radius:12px;font-size:16px;font-weight:700;text-decoration:none;cursor:pointer;line-height:1.2;text-align:center}
+.tdn-pan .tdnp-btn-jaune{width:100%;background:var(--jaune);color:var(--noir);border:2px solid var(--noir);box-shadow:0 4px 0 var(--noir)}
+.tdn-pan .tdnp-btn-jaune:hover{transform:translateY(1px);box-shadow:0 3px 0 var(--noir)}
+.tdn-pan .tdnp-btn-noir{background:var(--noir);color:#fff;border:2px solid var(--noir)}
+@keyframes tdnp-rotator{0%{transform:rotate(0)}to{transform:rotate(270deg)}}
+@keyframes tdnp-dash{0%{stroke-dashoffset:280}50%{stroke-dashoffset:75;transform:rotate(135deg)}to{stroke-dashoffset:280;transform:rotate(450deg)}}
+/* Roue de chargement (leur .loading__spinner : rotator + dash, 1,4 s) */
+.tdn-pan .tdnp-btn.tdnp-charge{color:transparent!important;pointer-events:none}
+.tdn-pan .tdnp-btn.tdnp-charge>*:not(.tdnp-roue){opacity:0}
+.tdn-pan .tdnp-roue{position:absolute;left:50%;top:50%;width:20px;height:20px;margin:-10px 0 0 -10px;color:var(--blanc);z-index:1}
+.tdn-pan .tdnp-btn-sec .tdnp-roue{color:var(--noir)}
+.tdn-pan .tdnp-roue svg{width:100%;height:100%;animation:tdnp-rotator 1.4s linear infinite}
+.tdn-pan .tdnp-roue circle{fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-dasharray:280;stroke-dashoffset:0;transform-origin:center;animation:tdnp-dash 1.4s ease-in-out infinite}
+.tdn-pan .tdnp-fermer svg,.tdn-pan .tdnp-tp-fermer svg,.tdn-pan .tdnp-tp-code-fermer svg{transition:transform .3s}
+.tdn-pan .tdnp-fermer:hover svg,.tdn-pan .tdnp-tp-fermer:hover svg,.tdn-pan .tdnp-tp-code-fermer:hover svg{transform:rotate(180deg)}
+/* ---- 10. Panier latéral (leur cart-drawer) ----
+   Tiroir de 460 px à droite, glisse en 0,6 s cubic-bezier(.7,0,.2,1) ; voile rgba(40,28,18,.5) en 0,8 s ;
+   curseur loupe sur le voile ; croix qui fait un demi-tour au survol. */
+.tdn-pan .tdnp-panier-tiroir{position:fixed;inset:0;z-index:200;pointer-events:none}
+.tdn-pan .tdnp-panier-tiroir[hidden]{display:none}
+.tdn-pan .tdnp-panier-tiroir.actif{pointer-events:auto}
+.tdn-pan .tdnp-tp-voile{position:absolute;inset:0;background:rgba(40,28,18,.5);opacity:0;visibility:hidden;
+  transition:opacity .8s var(--tdnp-courbe-tiroir),visibility .8s var(--tdnp-courbe-tiroir)}
+.tdn-pan .tdnp-panier-tiroir.actif .tdnp-tp-voile{opacity:1;visibility:visible;cursor:zoom-out}
+.tdn-pan .tdnp-tp-in{position:absolute;top:0;right:0;width:100%;max-width:460px;height:100%;overflow:hidden;background:var(--blanc);color:var(--noir);
+  transform:translate(100%);transition:transform .6s var(--tdnp-courbe-tiroir);outline:0}
+.tdn-pan .tdnp-panier-tiroir.actif .tdnp-tp-in{transform:none}
+.tdn-pan .tdnp-tp-fermer{position:absolute;top:10px;right:10px;z-index:3;width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--noir)}
+.tdn-pan .tdnp-tp-fermer svg,.tdn-pan .tdnp-tp-code-fermer svg{width:24px;height:24px}
+.tdn-pan .tdnp-tp-contenu{display:flex;flex-direction:column;height:100%;width:100%;margin-top:-1px}
+.tdn-pan .tdnp-tp-tete{padding:12px;padding-right:56px}
+.tdn-pan .tdnp-tp-titre{display:flex;align-items:center;gap:12px;font-family:var(--titre);font-size:25px;font-weight:400;letter-spacing:1px;line-height:1.35;color:var(--noir)}
+.tdn-pan .tdnp-tp-point{width:7px;height:7px;border-radius:50%;background:var(--noir);flex:none}
+.tdn-pan .tdnp-tp-corps{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:10px 12px 20px}
+.tdn-pan .tdnp-tp-liste{list-style:none;display:flex;flex-direction:column;gap:32px}
+.tdn-pan .tdnp-tp-art{display:flex;align-items:flex-start;gap:12px}
+.tdn-pan .tdnp-tp-media{flex:0 0 100px;aspect-ratio:1/1;overflow:hidden;background:rgba(40,28,18,.03)}
+.tdn-pan .tdnp-tp-media img{width:100%;height:100%;object-fit:cover;display:block}
+.tdn-pan .tdnp-tp-infos{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:8px}
+.tdn-pan .tdnp-tp-nom{font-size:13px;font-weight:700;line-height:1.5;color:var(--noir);align-self:flex-start}
+.tdn-pan .tdnp-tp-opt{font-size:12px;color:var(--gris);line-height:1.4}
+.tdn-pan .tdnp-tp-prix{font-size:14px;font-weight:700;line-height:1.4}
+.tdn-pan .tdnp-tp-remise{font-size:12px;color:var(--gris)}
+.tdn-pan .tdnp-tp-actions{flex:none;display:flex;flex-direction:column;align-items:flex-end;gap:16px}
+.tdn-pan .tdnp-tp-suppr{width:30px;height:30px;margin-right:-7px;display:flex;align-items:center;justify-content:center;color:var(--noir)}
+.tdn-pan .tdnp-tp-suppr svg{width:20px;height:20px}
+.tdn-pan .tdnp-qte{position:relative;display:flex;align-items:center;width:92px;height:43px;border-radius:4px;box-shadow:0 0 0 1px var(--trait)}
+.tdn-pan .tdnp-qte button{width:32px;height:100%;flex:none;display:flex;align-items:center;justify-content:center;color:var(--noir)}
+.tdn-pan .tdnp-qte button svg{width:16px;height:16px}
+.tdn-pan .tdnp-qte input{width:100%;min-width:0;height:100%;border:0;background:transparent;text-align:center;font:inherit;font-size:15px;color:var(--noir);-moz-appearance:textfield;appearance:textfield}
+.tdn-pan .tdnp-qte input::-webkit-outer-spin-button,.tdn-pan .tdnp-qte input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.tdn-pan .tdnp-tp-pied{flex:none;padding:16px 20px 24px;border-top:1px solid var(--trait);display:grid;gap:16px}
+.tdn-pan .tdnp-tp-addons{padding-bottom:16px;border-bottom:1px solid var(--trait);display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px}
+.tdn-pan .tdnp-tp-code-btn{display:inline-flex;align-items:center;gap:8px;font-size:15px;color:var(--noir);min-height:32px}
+.tdn-pan .tdnp-tp-code-btn svg{width:20px;height:20px}
+.tdn-pan .tdnp-tp-codes{display:flex;flex-wrap:wrap;gap:8px}
+.tdn-pan .tdnp-tp-codes button{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:4px;background:var(--creme);font-size:13px;color:var(--noir)}
+.tdn-pan .tdnp-tp-codes svg{width:12px;height:12px}
+.tdn-pan .tdnp-tp-totaux{display:flex;justify-content:space-between;align-items:center;font-size:18px;font-weight:600;line-height:1.4}
+.tdn-pan .tdnp-tp-totaux b{font-weight:700}
+.tdn-pan .tdnp-tp-ligne-remise{display:flex;justify-content:space-between;font-size:14px;color:var(--gris)}
+.tdn-pan .tdnp-tp-note{font-size:15px;line-height:1.5;margin-top:-8px}
+.tdn-pan .tdnp-tp-boutons{display:flex;flex-wrap:wrap;gap:8px}
+.tdn-pan .tdnp-tp-boutons .btn{min-height:43px;height:auto;padding:0 15px;white-space:normal;line-height:1.25;font-size:15px}
+.tdn-pan .tdnp-tp-boutons .tdnp-btn-sec{flex:3 1 0}
+.tdn-pan .tdnp-tp-boutons .tdnp-btn-noir{flex:5 1 0;font-size:16px}
+.tdn-pan .tdnp-tp-reass{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px 16px;font-size:13px;line-height:1.4}
+.tdn-pan .tdnp-tp-reass li{display:flex;align-items:center;gap:10px}
+.tdn-pan .tdnp-tp-reass svg{width:16px;height:16px;flex:none}
+/* Panier vide */
+.tdn-pan .tdnp-tp-vide{text-align:center;padding-top:30px}
+.tdn-pan .tdnp-tp-vide-in{max-width:350px;margin:0 auto;display:grid;gap:40px}
+.tdn-pan .tdnp-tp-vide-t{font-size:18px;font-weight:600;line-height:1.4}
+.tdn-pan .tdnp-tp-vide-txt{font-size:15px;line-height:1.6;margin-top:12px}
+.tdn-pan .tdnp-tp-colls{list-style:none;display:flex;flex-direction:column;gap:16px;text-align:left}
+.tdn-pan .tdnp-tp-colls a{display:flex;align-items:center;gap:12px;padding:14px;border:1px solid var(--trait)}
+.tdn-pan .tdnp-tp-colls .tdnp-tp-cimg{flex:0 0 66px;height:66px;overflow:hidden;background:var(--creme)}
+.tdn-pan .tdnp-tp-colls .tdnp-tp-cimg img{width:100%;height:100%;object-fit:cover;transition:transform var(--tdnp-anim)}
+.tdn-pan .tdnp-tp-colls a:hover .tdnp-tp-cimg img{transform:scale(1.08)}
+.tdn-pan .tdnp-tp-colls .tdnp-tp-ct{flex:1;font-size:18px;font-weight:700;line-height:1.3}
+/* Fenêtre « code de réduction » : monte du bas, à l'intérieur du tiroir (leur cart-addon-modal) */
+.tdn-pan .tdnp-tp-code{position:absolute;inset:0;z-index:4;pointer-events:none}
+.tdn-pan .tdnp-tp-code[hidden]{display:none}
+.tdn-pan .tdnp-tp-code.actif{pointer-events:auto}
+.tdn-pan .tdnp-tp-code-voile{position:absolute;inset:0;background:rgba(40,28,18,.3);opacity:0;transition:opacity .8s var(--tdnp-courbe-tiroir)}
+.tdn-pan .tdnp-tp-code.actif .tdnp-tp-code-voile{opacity:1;cursor:zoom-out}
+.tdn-pan .tdnp-tp-code-in{position:absolute;left:0;right:0;bottom:0;background:var(--blanc);padding:24px;display:grid;gap:20px;
+  transform:translateY(100%);transition:transform .6s var(--tdnp-courbe-tiroir)}
+.tdn-pan .tdnp-tp-code.actif .tdnp-tp-code-in{transform:none}
+.tdn-pan .tdnp-tp-code-fermer{position:absolute;top:10px;right:10px;width:40px;height:40px;display:flex;align-items:center;justify-content:center;color:var(--noir)}
+.tdn-pan .tdnp-tp-code-t{font-size:18px;font-weight:600}
+.tdn-pan .tdnp-tp-code form{display:grid;gap:20px}
+.tdn-pan .tdnp-tp-code .btn{width:100%;min-height:43px}
+.tdn-pan .tdnp-msg-erreur{font-size:14px;color:#B3261E;line-height:1.4}
+.tdn-pan .tdnp-msg-erreur:empty{display:none}
+.tdn-pan .tdnp-ajout-erreur{margin-top:10px}
+.tdn-pan .tdnp-pp-prod .tdnp-tp-media{flex-basis:100px}
+.tdn-pan .tdnp-pp-prod .tdnp-tp-infos{gap:6px;padding-top:6px}
+.tdn-pan .tdnp-pp-resume .tdnp-tp-reass{padding-bottom:20px;border-bottom:1px solid var(--trait)}
+/* ---- Ajouts Tildane du 17/11 ---- */
+.tdn-pan .tdnp-tp-titre{font-weight:700;letter-spacing:-.02em}
+.tdn-pan .tdnp-tp-nb{display:inline-grid;place-items:center;min-width:26px;height:26px;padding:0 7px;border-radius:999px;background:var(--jaune);font-size:14px;font-weight:700;letter-spacing:0}
+.tdn-pan .tdnp-tp-bandeau{flex:none;padding:0 16px 8px}
+.tdn-pan .tdnp-tp-bandeau img{display:block;width:100%;height:auto}
+.tdn-pan .tdnp-tp-prix s{margin-left:6px;color:var(--gris);font-weight:400}
+.tdn-pan .tdnp-tp-recap{display:grid;gap:8px}
+.tdn-pan .tdnp-tp-economie{display:flex;justify-content:space-between;align-items:center;padding:8px 12px;border-radius:8px;background:#E5F0E3;color:var(--vert);font-size:15px;font-weight:600}
+.tdn-pan .tdnp-tp-economie b{font-weight:800}
+.tdn-pan .tdnp-tp-note{margin-top:-4px;font-size:14px;color:var(--vert);font-weight:600}
+.tdn-pan .tdnp-tp-boutons .tdnp-btn{width:100%}
+.tdn-pan .tdnp-tp-reass svg{color:var(--vert)}
+.tdn-pan .tdnp-tp-paiements{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:6px}
+.tdn-pan .tdnp-tp-paiements svg{height:22px;width:auto}
+.tdn-pan .tdnp-tp-vide{display:grid;justify-items:center;gap:20px;text-align:center;padding:30px 20px}
+.tdn-pan .tdnp-tp-vide .tdnp-btn{max-width:320px}
+.tdn-pan .tdnp-qte{border-radius:8px}
+@media (max-width:480px){.tdn-pan .tdnp-tp-pied{padding:14px 16px 18px;gap:12px}.tdn-pan .tdnp-tp-bandeau{padding:0 12px 6px}}

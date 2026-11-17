@@ -1,0 +1,102 @@
+<!doctype html>
+{%- comment -%}
+  Mise en page « Le Tabouret de Bar » : reprend les maquettes accueil-v2 et fiche-produit-v1.
+  CSS des maquettes préfixé .tb (assets/tb-accueil.css, assets/tb-fiche.css), polices auto-hébergées
+  (snippets/tb-tokens.liquid). Utilisée par index, product, collection et page.
+  Depuis le 2026-11-17, le panier aussi (templates/cart.json -> sections/tb-panier-page) ; le panier latéral
+  (sections/tb-panier) est rendu ici sur toutes ces pages. La recherche et le compte gardent la mise en page
+  Horizon (layout/theme.liquid).
+{%- endcomment -%}
+<html lang="{{ request.locale.iso_code }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    {%- liquid
+      comment
+        Accueil : title et meta viennent des metafields global.title_tag / global.description_tag de la boutique
+        (posés par l'API, texte dans Niches/tabouret-de-bar/SEO — Accueil.md). Ailleurs : valeurs de Shopify.
+      endcomment
+      assign titre_page = page_title
+      assign description_page = page_description
+      if template.name == 'index'
+        if shop.metafields.global.title_tag.value != blank
+          assign titre_page = shop.metafields.global.title_tag.value
+        endif
+        if shop.metafields.global.description_tag.value != blank
+          assign description_page = shop.metafields.global.description_tag.value
+        endif
+      endif
+      comment
+        /collections/all (menu « Tabourets de bar ») : collection automatique de Shopify, sans champ SEO modifiable.
+        Sans ceci, son titre est « Produits » et elle n'a pas de meta description (audit du 2026-11-17).
+      endcomment
+      if template.name == 'collection' and collection.handle == 'all'
+        if titre_page == blank or titre_page == 'Produits' or titre_page == 'Products'
+          assign titre_page = 'Tous nos tabourets de bar et chaises de bar'
+        endif
+        if description_page == blank
+          assign description_page = "Tous nos tabourets de bar et chaises de bar, fixes ou réglables, avec la hauteur d'assise écrite sur chaque fiche. Livraison offerte en France et en Belgique."
+        endif
+      endif
+    -%}
+    <title>{{ titre_page }}{% unless titre_page contains shop.name %} · {{ shop.name }}{% endunless %}</title>
+    {%- if description_page != blank -%}<meta name="description" content="{{ description_page | escape }}">{%- endif -%}
+    <link rel="canonical" href="{{ canonical_url }}">
+    <meta property="og:site_name" content="{{ shop.name }}">
+    <meta property="og:title" content="{{ titre_page | escape }}">
+    {%- if description_page != blank -%}<meta property="og:description" content="{{ description_page | escape }}">{%- endif -%}
+    <meta property="og:url" content="{{ canonical_url }}">
+    {%- if page_image -%}<meta property="og:image" content="https:{{ page_image | image_url: width: 1200 }}">{%- endif -%}
+    {%- if settings.favicon != blank -%}
+      <link rel="icon" type="image/png" href="{{ settings.favicon | image_url: width: 32, height: 32 }}">
+    {%- endif -%}
+    {% render 'tb-tokens' %}
+    {%- if template.name == 'product' -%}
+      {{ 'tb-fiche.css' | asset_url | stylesheet_tag }}
+    {%- else -%}
+      {{ 'tb-accueil.css' | asset_url | stylesheet_tag }}
+    {%- endif -%}
+    {{ 'tb-commun.css' | asset_url | stylesheet_tag }}
+    {%- comment -%} Couleurs, effets et panier de Maison Pavane (demande de Raji du 2026-11-16) : en dernier, il l'emporte. {%- endcomment -%}
+    {{ 'tb-pavane.css' | asset_url | stylesheet_tag }}
+    <script src="{{ 'tb-pavane.js' | asset_url }}" defer></script>
+    {%- if template.name == 'index' -%}
+      {%- comment -%} Données structurées de l'accueil (la FAQPage est émise par la section tb-faq). {%- endcomment -%}
+      {%- capture cible_recherche -%}{{ shop.url }}/search?q={search_term_string}{%- endcapture -%}
+      <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "Organization",
+              "name": {{ shop.name | json }},
+              "url": {{ shop.url | append: '/' | json }},
+              "email": "contact@le-tabouret-de-bar.com"
+              {%- if settings.logo != blank -%}, "logo": {{ settings.logo | image_url: width: 600 | prepend: 'https:' | json }}{%- endif %}
+            },
+            {
+              "@type": "WebSite",
+              "name": {{ shop.name | json }},
+              "url": {{ shop.url | append: '/' | json }},
+              "potentialAction": {
+                "@type": "SearchAction",
+                "target": {{ cible_recherche | json }},
+                "query-input": "required name=search_term_string"
+              }
+            }
+          ]
+        }
+      </script>
+    {%- endif -%}
+    {{ content_for_header }}
+  </head>
+  <body class="tb tb-{{ template.name }}">
+    {% render 'tb-icones' %}
+    {% section 'tb-header' %}
+    <main id="contenu">
+      {{ content_for_layout }}
+    </main>
+    {% section 'tb-footer' %}
+    {% section 'tb-panier' %}
+  </body>
+</html>
