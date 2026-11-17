@@ -1,0 +1,43 @@
+{
+ "goodsId": "603931623179740",
+ "total": 3,
+ "lus": 3,
+ "avis": [
+  {
+   "id": "74761389331203548",
+   "score": 5,
+   "texte": "Très bien et comfortable",
+   "nom": "le***54",
+   "date": "le 25 sept. 2026",
+   "variante": "Beige / 53,5 x 46 x 103 cm",
+   "photos": [],
+   "goodsId": "603931623179740"
+  },
+  {
+   "id": "74629813075199452",
+   "score": 5,
+   "texte": "",
+   "nom": "Nawel Hs",
+   "date": "le 28 mai 2026",
+   "variante": "Beige / 53,5 x 46 x 103 cm",
+   "photos": [],
+   "goodsId": "603931623179740"
+  },
+  {
+   "id": "74757626738521879",
+   "score": 5,
+   "texte": "",
+   "nom": "Angela Di Gangi",
+   "date": "le 21 sept. 2026",
+   "variante": "Beige / 53.5 x 46 x 103 cm",
+   "photos": [],
+   "goodsId": "603983162783511"
+  }
+ ],
+ "similaires_ecartes": 10,
+ "urls": [
+  "https://www.temu.com/fr/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/similar/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/info"
+ ]
+}

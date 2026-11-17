@@ -1,0 +1,142 @@
+{
+ "url": "https://www.temu.com/fr/tabouret-de-bar-pivotant-et-r%C3%A9glable-avec-assise-et--pieds-en-velours--cadre-en-acier-noir--et--g-607047672242901.html",
+ "goodsId": 607047672242901,
+ "name": "Tabouret de bar pivotant et réglable avec assise et repose-pieds en velours doux, cadre en acier noir pour la maison et la cuisine",
+ "price": "108,34€",
+ "sold": 0,
+ "gallery": [
+  "https://img.kwcdn.com/product/open/19efe2248f9a4ae4bbc718a76a6bf3c8-goods.jpeg",
+  "https://img.kwcdn.com/product/open/95400d5577d94531a8300d3572f0f9d8-goods.jpeg",
+  "https://img.kwcdn.com/product/open/37b1b1beaf5f4327b5e656d43deeff67-goods.jpeg",
+  "https://img.kwcdn.com/product/open/09e2ee1b7113477389f46a5088d8a64f-goods.jpeg",
+  "https://img.kwcdn.com/product/open/11bc8389321547afa71c78e0379dac86-goods.jpeg",
+  "https://img.kwcdn.com/product/open/19efe2248f9a4ae4bbc718a76a6bf3c8-goods.jpeg",
+  "https://img.kwcdn.com/product/open/b66eadca6ec4491aa8b71122ed396976-goods.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Fibre de verre"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Moderne"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Non"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Marque",
+   "values": [
+    "VIDAXL"
+   ],
+   "refPid": 1960,
+   "referenceId": 1000002975021
+  },
+  {
+   "key": "Assemblé ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 6495,
+   "referenceId": 0
+  },
+  {
+   "key": "Niveau de ressort à gaz",
+   "values": [
+    "Niveau 1"
+   ],
+   "refPid": 7973,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "57M166GQ44"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "HK"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "img": "https://img.kwcdn.com/product/open/1b46655600a3401ba4a78321d891f698-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/12501c08c31149af9f31b780891227f9-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/c37850a6a5534c88b7029a709e85ca65-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/d9e7be3d93ba44ee814b972807d16bcd-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/5f565f16c35c44339cbd8811c9aa1ab3-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/53148a6e428744e3907ed00c1f244c61-goods.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:B3761",
+   "price": "108,34€",
+   "stock": 2
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 2,
+  "boutique_score": 5
+ },
+ "reviews": []
+}
