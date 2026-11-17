@@ -18,7 +18,7 @@ sys.path.insert(0, str(ICI))
 import b003_visage as bv   # televerser_video, images, registre propre (_travail/visage/depenses.jsonl), b002
 b002 = bv.b002
 ENTREE = ICI / '_travail' / 'edit' / 'avant-remplace-S02.mp4'
-REF = ICI / '_travail' / 'mannequins' / 'ado-de-dos-ref-propre.png'
+REF = ICI / '_travail' / 'mannequins' / 'ado-de-dos-ref-propre-720.jpg'
 SORTIE = ICI / '_travail' / 'v3homme' / 'S02-remplace.mp4'
 A, B = 121, 186
 bv.PLAFOND = 220.0   # registre commun aux corrections de la créa 3 du 17/11 (112,5 Animate Replace visage + ~37,5 ici)

@@ -1,0 +1,33 @@
+{
+ "goodsId": "609328266333844",
+ "total": 2,
+ "lus": 2,
+ "avis": [
+  {
+   "id": "74783031302354491",
+   "score": 5,
+   "texte": "",
+   "nom": "Ana Maria  *****en-Proenca",
+   "date": "le 14 oct. 2026",
+   "variante": "Bleu",
+   "photos": [],
+   "goodsId": "609111370495547"
+  },
+  {
+   "id": "74769183287604795",
+   "score": 5,
+   "texte": "",
+   "nom": "de***a8",
+   "date": "le 2 oct. 2026",
+   "variante": "Noir",
+   "photos": [],
+   "goodsId": "609111370495547"
+  }
+ ],
+ "similaires_ecartes": 0,
+ "urls": [
+  "https://www.temu.com/fr/api/bg/engels/reviews/similar/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/info"
+ ]
+}
