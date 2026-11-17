@@ -1,0 +1,38 @@
+{
+ "goodsId": "604386956772800",
+ "total": 2,
+ "lus": 2,
+ "avis": [
+  {
+   "id": "74637198892238272",
+   "score": 5,
+   "texte": "geniale, super qualité.",
+   "nom": "be***sa",
+   "date": "le 4 juin 2026",
+   "variante": "Noir+Naturel",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/2123a65a18/7443e1d9-df2c-40e9-b48a-550fe41a6180.jpeg",
+    "https://rewimg-eu.kwcdn.com/review-image/2123a65a18/6fca37cb-ee30-44db-9d3b-5ef4ea8383ab.jpeg"
+   ],
+   "goodsId": "604386956772800"
+  },
+  {
+   "id": "74557191251575239",
+   "score": 1,
+   "texte": "",
+   "nom": "m.***di",
+   "date": "le 23 mars 2026",
+   "variante": "Black+Natural",
+   "photos": [],
+   "goodsId": "603375492022727"
+  }
+ ],
+ "similaires_ecartes": 0,
+ "urls": [
+  "https://www.temu.com/fr/api/bg/engels/reviews/similar/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/info",
+  "https://rewimg-eu.kwcdn.com/review-image/2123a65a18/7443e1d9-df2c-40e9-b48a-550fe41a6180.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/2123a65a18/6fca37cb-ee30-44db-9d3b-5ef4ea8383ab.jpeg"
+ ]
+}

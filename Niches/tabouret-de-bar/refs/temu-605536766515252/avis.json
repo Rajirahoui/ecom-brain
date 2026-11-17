@@ -1,0 +1,53 @@
+{
+ "goodsId": "605536766515252",
+ "total": 4,
+ "lus": 4,
+ "avis": [
+  {
+   "id": "74631678970091572",
+   "score": 5,
+   "texte": "is looking good",
+   "nom": "el***er",
+   "date": "le 30 mai 2026",
+   "variante": "Noir",
+   "photos": [],
+   "goodsId": "605536766515252"
+  },
+  {
+   "id": "74816978589636660",
+   "score": 5,
+   "texte": "Buona qualità dei materiali, consono alle aspettative",
+   "nom": "Francesco Santoro",
+   "date": "le 14 nov. 2026",
+   "variante": "Noir",
+   "photos": [],
+   "goodsId": "605536766515252"
+  },
+  {
+   "id": "74644638195046452",
+   "score": 5,
+   "texte": "",
+   "nom": "na***79",
+   "date": "le 10 juin 2026",
+   "variante": "Noir",
+   "photos": [],
+   "goodsId": "605536766515252"
+  },
+  {
+   "id": "74697336168699956",
+   "score": 5,
+   "texte": "",
+   "nom": "Pamela Duroni",
+   "date": "le 28 juil. 2026",
+   "variante": "Noir",
+   "photos": [],
+   "goodsId": "605536766515252"
+  }
+ ],
+ "similaires_ecartes": 0,
+ "urls": [
+  "https://www.temu.com/fr/api/bg/engels/reviews/similar/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/info"
+ ]
+}

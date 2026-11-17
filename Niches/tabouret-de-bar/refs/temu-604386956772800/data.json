@@ -1,0 +1,90 @@
+{
+ "url": "https://www.temu.com/fr/lot-de-2-chaises-de-salle-%C3%A0-manger-en-rotin-tabouret-de-bar-moderne-avec--en-rotin-si%C3%A8ge-confortable-g-604386956772800.html",
+ "goodsId": 604386956772800,
+ "name": "Lot de 2 chaises de salle à manger en rotin, tabouret de bar moderne avec dossier en rotin, siège confortable",
+ "price": "115,36€",
+ "sold": "7 ventes",
+ "gallery": [
+  "https://img-eu.kwcdn.com/local-goods-img/2019505e2c8/01ea4d7b-fd34-41d4-8835-85f673c02565.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/2019505e2c8/fbf3be82-dc16-4322-926e-f361a30a8eeb.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/2019505e2c8/bcaa46b9-c48d-4591-9fc3-4177484103f6.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Marque",
+   "values": [
+    "S AFSTAR"
+   ],
+   "refPid": 1960,
+   "referenceId": 110026395010
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "K6MQW303G0"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "Zhejiang, China"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "text": "Caractéristiques :\nMatériaux : Contreplaqué, Métal, Cuir PU, Éponge\nDimensions totales : 45 x 45 x 94 cm (L x l x H)\nHauteur du siège : 65,5 cm\nDimensions du siège : 41 x 37 cm (L x l)\nHauteur de bar recommandée (non incluse) : 90-105 cm\nCapacité de charge de chaque tabouret de bar : 140 kg\nPoids net (2 tabourets) : 12 kgLe colis comprend :\n2 x Tabourets de bar en rotin\n1 x Manuel d'utilisation"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/2019505e2c8/01ea4d7b-fd34-41d4-8835-85f673c02565.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:Noir+Naturel",
+   "price": "115,36€",
+   "stock": 20
+  }
+ ],
+ "review": {
+  "num": 2,
+  "score": 3,
+  "boutique_num": 16073,
+  "boutique_score": 4.7
+ },
+ "reviews": [
+  {
+   "score": 5,
+   "texte": "geniale, super qualité.",
+   "nom": "be***sa",
+   "date": "le 4 juin 2026",
+   "variante": "Noir+Naturel",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/2123a65a18/7443e1d9-df2c-40e9-b48a-550fe41a6180.jpeg",
+    "https://rewimg-eu.kwcdn.com/review-image/2123a65a18/6fca37cb-ee30-44db-9d3b-5ef4ea8383ab.jpeg"
+   ],
+   "goodsId": "604386956772800"
+  },
+  {
+   "score": 1,
+   "texte": "",
+   "nom": "m.***di",
+   "date": "le 23 mars 2026",
+   "variante": "Black+Natural",
+   "photos": [],
+   "goodsId": "603375492022727"
+  }
+ ]
+}

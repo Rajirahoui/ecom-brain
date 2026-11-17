@@ -1,0 +1,97 @@
+{
+ "goodsId": "603796348459384",
+ "total": 8,
+ "lus": 8,
+ "avis": [
+  {
+   "id": "74420057425369464",
+   "score": 5,
+   "texte": "Article de qualité\ncorrespond au disagn\nmonté en 5'\nmerci TEMU SUPER",
+   "nom": "du***sa",
+   "date": "le 18 nov. 2025",
+   "variante": "Bourgogne / 1 Pièce",
+   "photos": [],
+   "goodsId": "603796348459384"
+  },
+  {
+   "id": "74693029943847597",
+   "score": 5,
+   "texte": "very nice chairs....highly recommend it. nicely packed and unlike Shien, the delivery was made at my doorstep and not at a collection point.",
+   "nom": "72***30",
+   "date": "le 24 juil. 2026",
+   "variante": "Rouge / 1 Pièce",
+   "photos": [],
+   "goodsId": "603632065981101"
+  },
+  {
+   "id": "74534447503956344",
+   "score": 5,
+   "texte": "",
+   "nom": "ve***86",
+   "date": "le 2 mars 2026",
+   "variante": "Noir / 1 Pièce",
+   "photos": [],
+   "goodsId": "603796348459384"
+  },
+  {
+   "id": "74418312645237112",
+   "score": 5,
+   "texte": "",
+   "nom": "auclair ",
+   "date": "le 17 nov. 2025",
+   "variante": "Bourgogne / 1 Pièce",
+   "photos": [],
+   "goodsId": "603796348459384"
+  },
+  {
+   "id": "74418299273795960",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "auclair ",
+   "date": "le 17 nov. 2025",
+   "variante": "Noir / 1 Pièce",
+   "photos": [],
+   "goodsId": "603796348459384"
+  },
+  {
+   "id": "74350449074952568",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "mi***ne",
+   "date": "le 16 sept. 2025",
+   "variante": "Bourgogne / 1 Pièce",
+   "photos": [],
+   "goodsId": "603796348459384"
+  },
+  {
+   "id": "74717419838384813",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "maria rosa alvarez gomez",
+   "date": "le 16 août 2026",
+   "variante": "Crème / 1 Pièce",
+   "photos": [],
+   "goodsId": "603632065981101"
+  },
+  {
+   "id": "74615208978426541",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "Barbara Quagliotti",
+   "date": "le 15 mai 2026",
+   "variante": "Blanc / 1 Pièce",
+   "photos": [],
+   "goodsId": "603632065981101"
+  }
+ ],
+ "similaires_ecartes": 10,
+ "urls": [
+  "https://www.temu.com/fr/api/bg/engels/reviews/info",
+  "https://www.temu.com/fr/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/similar/list"
+ ]
+}

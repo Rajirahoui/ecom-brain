@@ -1,0 +1,23 @@
+{
+ "goodsId": "609864063513232",
+ "total": 1,
+ "lus": 1,
+ "avis": [
+  {
+   "id": "74778838927733392",
+   "score": 5,
+   "texte": "",
+   "nom": "ma***14",
+   "date": "le 10 oct. 2026",
+   "variante": "Marron terracotta / 2 pièces",
+   "photos": [],
+   "goodsId": "609864063513232"
+  }
+ ],
+ "similaires_ecartes": 0,
+ "urls": [
+  "https://www.temu.com/fr/api/bg/engels/reviews/similar/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/info"
+ ]
+}
