@@ -1,0 +1,160 @@
+{
+ "url": "https://www.temu.com/fr/1-tabouret-de-bar-chaise-haute-pivotante-%C3%A0-360-hauteur-r%C3%A9glable-chaises-de-comptoir-de-cuisine--et-tabourets-de-bar-pour-salon-g-606934291813726.html",
+ "goodsId": 606934291813726,
+ "name": "1 tabouret de bar, chaise haute pivotante à 360°, hauteur réglable, chaises de comptoir de cuisine pour la maison et tabourets de bar pour salon",
+ "price": "58,49€-61,59€",
+ "sold": "146 ventes",
+ "gallery": [
+  "https://img.kwcdn.com/product/open/d8d3284f0bf64ad08636667103e3ce15-goods.jpeg",
+  "https://img.kwcdn.com/product/open/d09952a34f6a4538a7efc7399c18318a-goods.jpeg",
+  "https://img.kwcdn.com/product/open/a431d4dd56fa48b385eb7c47c7a55580-goods.jpeg",
+  "https://img.kwcdn.com/product/fancy/839fe5ac-890a-463f-85ce-b9c73535dfcd.jpg",
+  "https://img.kwcdn.com/product/fancy/6205454f-1e59-4401-a280-fb4a819ec0fe.jpg",
+  "https://img.kwcdn.com/product/open/d069962852df43989d0f7b4ed7287ad3-goods.jpeg",
+  "https://img.kwcdn.com/product/fancy/531e0222-3de2-4a7b-b838-379131f88816.jpg",
+  "https://img.kwcdn.com/product/fancy/5044a57a-47f1-4d4c-a365-0e2ea03fcd09.jpg",
+  "https://img.kwcdn.com/product/fancy/1636942c-8d6f-458e-8e81-41bc020c21a0.jpg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Métal"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Contemporain"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Non"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Marque",
+   "values": [
+    "LIUSHADUOLA"
+   ],
+   "refPid": 1960,
+   "referenceId": 1000002904006
+  },
+  {
+   "key": "Assemblé ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 6495,
+   "referenceId": 0
+  },
+  {
+   "key": "Niveau de ressort à gaz",
+   "values": [
+    "Niveau 3"
+   ],
+   "refPid": 7973,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "21M7267GG8"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "Guangdong, China"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "img": "https://img.kwcdn.com/product/open/ca816da912af45fabb301e819956bde2-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/291370d3c03c47d09a6ec55c162512fd-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/fancy/839fe5ac-890a-463f-85ce-b9c73535dfcd.jpg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:Transparent",
+   "price": "61,40€",
+   "stock": 11
+  },
+  {
+   "spec": "Couleur:Gris",
+   "price": "61,59€",
+   "stock": 7
+  },
+  {
+   "spec": "Couleur:【rose】",
+   "price": "61,02€",
+   "stock": 2
+  },
+  {
+   "spec": "Couleur:Brun Clair",
+   "price": "58,49€",
+   "stock": 8
+  }
+ ],
+ "review": {
+  "num": 1,
+  "score": 5,
+  "boutique_num": 7104,
+  "boutique_score": 4.7
+ },
+ "reviews": [
+  {
+   "score": 5,
+   "texte": "",
+   "nom": "Alexey Grishaev",
+   "date": "le 26 sept. 2026",
+   "variante": "Transparent",
+   "photos": [],
+   "goodsId": "606934291813726"
+  }
+ ]
+}
