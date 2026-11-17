@@ -5,7 +5,8 @@
 # Cas particuliers du brief (17-11) appliqués ici :
 # - sans dossier : l'image 7 devient un gros plan de l'assise ;
 # - pas de vue de dos réelle, et un piètement carré symétrique n'a pas d'arrière distinct : les images 9 et 10 deviennent
-#   deux autres positions (9 = vue de face plongeante sur le dessus de l'assise ; 10 = gros plan des repose-pieds et des
+#   deux autres positions (9 = vue de face légèrement plongeante sur le dessus de l'assise, 2e essai : le 1er, à 40°, avait
+#   trois barreaux sur la face avant et des barreaux latéraux en moignons, _travail/09-vue-plongeante-essai1-rejete.png ; 10 = gros plan des repose-pieds et des
 #   patins, de trois-quarts, coupé à gauche) ;
 # - de face strict, ce piètement carré serait identique au profil : l'image 8 le montre de face « par un pied »
 #   (tourné de 45°, symétrique), et l'image 11 est un trois-quarts plus fermé (environ 20°).
@@ -145,9 +146,10 @@ T['09-vue-plongeante'] = f"""{REF3}
 Create ONE ultra-realistic studio packshot, square 1:1.
 
 COMPOSITION
-- Exactly ONE backless bar stool seen from the front and FROM ABOVE: one side of the square frame faces the camera, and the camera looks down at about 40 degrees, so the whole round top of the seat is visible as a wide ellipse with its distressed wood-grain decor, and below it the four splayed legs and the two levels of rungs form nested squares.
+- Exactly ONE backless bar stool seen from the FRONT and SLIGHTLY FROM ABOVE: the camera stands about 50 cm above the seat and about 1.5 m in front of the stool, looking down at about 25 degrees. The whole round top of the seat is visible as a wide ellipse with its distressed wood-grain decor.
+- One side of the square frame faces the camera squarely: the two front legs stand in front, the two back legs are seen between them, a little higher in the image and a little closer together.
+- Each side of the frame has exactly TWO rungs, an upper one and a lower one, no more. Between the front legs we see the two front rungs; just above each of them, between the back legs, the matching back rung. The side rungs run from front to back and are seen foreshortened, a little lower than the front rungs (staggered).
 - Centered, fully visible from the seat to the four feet, filling about 75% of the image height.
-- Camera above the stool, looking down at about 40 degrees.
 {STUDIO}
 
 {PRODUIT}
