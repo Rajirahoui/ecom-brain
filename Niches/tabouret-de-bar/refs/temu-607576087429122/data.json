@@ -1,0 +1,161 @@
+{
+ "url": "https://www.temu.com/fr/tabourets-de-bar-avec-coussin-lot-de-2-chaises-hauteur-comptoir-en-bois-d---avec--design-ergonomique-pour-cuisine-salon-salle-%C3%A0-manger-g-607576087429122.html",
+ "goodsId": 607576087429122,
+ "name": "Tabourets de bar avec coussin, lot de 2, chaises hauteur comptoir en bois d'hévéa massif avec dossier, design ergonomique pour cuisine, salon, salle à manger",
+ "price": "155,76€",
+ "sold": 0,
+ "gallery": [
+  "https://img.kwcdn.com/product/open/d82e4e5147c54bc990479ab89aa99dc4-goods.jpeg",
+  "https://img.kwcdn.com/product/open/3c05d3a4b8ce4d1ba9afd937c6c6807a-goods.jpeg",
+  "https://img.kwcdn.com/product/open/74664cefbf354493abd1212832e5f1d6-goods.jpeg",
+  "https://img.kwcdn.com/product/open/5c3773d35b5e4bb0b56050788acfc58e-goods.jpeg",
+  "https://img.kwcdn.com/product/open/eb9db38e760047ec8d75bb731b8ebc70-goods.jpeg",
+  "https://img.kwcdn.com/product/open/d82e4e5147c54bc990479ab89aa99dc4-goods.jpeg",
+  "https://img.kwcdn.com/product/open/3e673ab463354297945316d25884fc81-goods.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Bois",
+    "Bois dur"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Moderne"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Espèces d'arbres",
+   "values": [
+    "Bois dur"
+   ],
+   "refPid": 4097,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Type de formation de bois",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 4098,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Marque",
+   "values": [
+    "VIDAXL"
+   ],
+   "refPid": 1960,
+   "referenceId": 1000002975021
+  },
+  {
+   "key": "Assemblé ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 6495,
+   "referenceId": 0
+  },
+  {
+   "key": "Niveau de ressort à gaz",
+   "values": [
+    "Sans tige de levage de gaz"
+   ],
+   "refPid": 7973,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "4WMX764000"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "HK"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "img": "https://img.kwcdn.com/product/open/7cb8d890d7ff4ceb9c1b243f6f6aa76d-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/bae6d5df15a74172afbaad249072f81e-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/aa846d8feaa34b5c93a5f59a64acf843-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/9940da7983f8427cb64f992b9f3723ef-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/4eb55d18b8e64e5f9d7470cf1a2f7427-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/04218e74e29843f59ea6d11b9d6ebdb1-goods.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:T3600",
+   "price": "155,76€",
+   "stock": 8
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 1,
+  "boutique_score": 5
+ },
+ "reviews": []
+}
