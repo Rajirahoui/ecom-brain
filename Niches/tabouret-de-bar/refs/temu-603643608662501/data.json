@@ -1,0 +1,107 @@
+{
+ "url": "https://www.temu.com/fr/tabouret-de-bar-en-rotin-r%C3%A9glable-en-hauteur-chaise-de-bar-pivotante-%C3%A0-360-avec--pieds-tabouret-de-cuisine-rembourr%C3%A9-en-velours-g-603643608662501.html",
+ "goodsId": 603643608662501,
+ "name": "Tabouret de bar en rotin réglable en hauteur, chaise de bar pivotante à 360° avec repose-pieds, tabouret de cuisine rembourré en velours",
+ "price": "69,99€",
+ "sold": "47 ventes",
+ "gallery": [
+  "https://img-eu.kwcdn.com/local-goods-img/2079f61f2c/a5a28563-8e49-4dca-892f-9d917020e5f0.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/2079f61f2c/e301c99e-32ad-47d1-abcf-cd990f2ed8fd.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/2079f61f2c/2e9896d4-10c3-4b60-bf41-1754879ebfaf.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Marque",
+   "values": [
+    "S AFSTAR"
+   ],
+   "refPid": 1960,
+   "referenceId": 110026395010
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "1G0G301V5"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "Fujian, China"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "text": "Matériau : Métal, Rotin PE, Éponge Dimensions Totales : cm (L x W x H) Taille du Siège : cm (L x W) Hauteur du Siège : (Coussin inclus) Hauteur du Tabouret : cm Poids Net : 37 lbs / 16.5 kg Capacité de Charge : kg Livrée Comprend : 1 x Tabouret Rotatif 1 x Instructions"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/2079f61f2c/a5a28563-8e49-4dca-892f-9d917020e5f0.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:Couleur",
+   "price": "69,99€",
+   "stock": 23
+  }
+ ],
+ "review": {
+  "num": 8,
+  "score": 5,
+  "boutique_num": 16073,
+  "boutique_score": 4.7
+ },
+ "reviews": [
+  {
+   "score": 5,
+   "texte": "Sympa",
+   "nom": "sa***rt",
+   "date": "le 8 juil. 2026",
+   "variante": "Couleur",
+   "photos": [],
+   "goodsId": "603643608662501"
+  },
+  {
+   "score": 5,
+   "texte": "Sehr schön und stabil",
+   "nom": "Bat Blisnjuk",
+   "date": "le 11 juil. 2026",
+   "variante": "Couleur",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/217a7c3564/bc714bdb-a40d-4326-a55b-df9cc3d8c9e7.jpeg"
+   ],
+   "goodsId": "604022908012177"
+  },
+  {
+   "score": 5,
+   "texte": "",
+   "nom": "Frédéric Hisbergue",
+   "date": "le 4 nov. 2026",
+   "variante": "Couleur",
+   "photos": [],
+   "goodsId": "603643608662501"
+  },
+  {
+   "score": 5,
+   "texte": "",
+   "nom": "Adrian Niedbalka",
+   "date": "le 20 oct. 2026",
+   "variante": "Color",
+   "photos": [],
+   "goodsId": "603875788567188"
+  }
+ ]
+}

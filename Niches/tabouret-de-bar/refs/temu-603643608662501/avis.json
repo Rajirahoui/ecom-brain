@@ -1,0 +1,100 @@
+{
+ "goodsId": "603643608662501",
+ "total": 8,
+ "lus": 8,
+ "avis": [
+  {
+   "id": "74674857048048101",
+   "score": 5,
+   "texte": "Sympa",
+   "nom": "sa***rt",
+   "date": "le 8 juil. 2026",
+   "variante": "Couleur",
+   "photos": [],
+   "goodsId": "603643608662501"
+  },
+  {
+   "id": "74678337649264273",
+   "score": 5,
+   "texte": "Sehr schön und stabil",
+   "nom": "Bat Blisnjuk",
+   "date": "le 11 juil. 2026",
+   "variante": "Couleur",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/217a7c3564/bc714bdb-a40d-4326-a55b-df9cc3d8c9e7.jpeg"
+   ],
+   "goodsId": "604022908012177"
+  },
+  {
+   "id": "74806315158897125",
+   "score": 5,
+   "texte": "",
+   "nom": "Frédéric Hisbergue",
+   "date": "le 4 nov. 2026",
+   "variante": "Couleur",
+   "photos": [],
+   "goodsId": "603643608662501"
+  },
+  {
+   "id": "74789727357678228",
+   "score": 5,
+   "texte": "",
+   "nom": "Adrian Niedbalka",
+   "date": "le 20 oct. 2026",
+   "variante": "Color",
+   "photos": [],
+   "goodsId": "603875788567188"
+  },
+  {
+   "id": "74697845323641492",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "Alex Alex",
+   "date": "le 29 juil. 2026",
+   "variante": "Color",
+   "photos": [],
+   "goodsId": "603875788567188"
+  },
+  {
+   "id": "74643295145334589",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "st***ca",
+   "date": "le 9 juin 2026",
+   "variante": "Color",
+   "photos": [],
+   "goodsId": "603625355056957"
+  },
+  {
+   "id": "74636987868426900",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "jo***97",
+   "date": "le 3 juin 2026",
+   "variante": "Color",
+   "photos": [],
+   "goodsId": "603875788567188"
+  },
+  {
+   "id": "74552857629581016",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "Vielen Dank",
+   "date": "le 19 mars 2026",
+   "variante": "Color",
+   "photos": [],
+   "goodsId": "604019418357464"
+  }
+ ],
+ "similaires_ecartes": 9,
+ "urls": [
+  "https://www.temu.com/fr/api/bg/engels/reviews/info",
+  "https://www.temu.com/fr/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/similar/list",
+  "https://rewimg-eu.kwcdn.com/review-image/217a7c3564/bc714bdb-a40d-4326-a55b-df9cc3d8c9e7.jpeg"
+ ]
+}
