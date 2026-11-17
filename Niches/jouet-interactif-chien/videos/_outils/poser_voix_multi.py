@@ -20,7 +20,7 @@ import sys
 from pathlib import Path
 
 VIDEOS = Path(__file__).resolve().parent.parent
-GAP_CIBLE, RALENTI_MAX = 0.22, 1.08   # blancs NOMINAUX : chaque morceau garde ~0,15 s de souffle, le blanc entendu est plus long
+GAP_CIBLE, RALENTI_MAX, FIN_LIBRE = 0.22, 1.08, 0.30   # blancs NOMINAUX : chaque morceau garde ~0,15 s de souffle, le blanc entendu est plus long
 GAP_MIN, GAP_BON, AVANCE = 0.12, 0.30, 0.80     # Raji 17-11 : « ça doit tout le temps parler, être dynamique »     # blanc mini, blanc au-delà duquel ça « traîne », avance permise sur la source
 
 
@@ -191,9 +191,10 @@ def etaler(creat, pieces):
     prec = -1
     for k in fixes:
         serie = [i for i in range(prec + 1, k) if i > 0]
-        if serie and k < len(pieces):
+        if serie:
             debut = pieces[max(prec, 0)][3] + dur(pieces[max(prec, 0)])
-            W = pieces[k][3] - debut; T = sum(dur(pieces[i]) for i in serie); g = len(serie) + 1
+            fin_serie = pieces[k][3] if k < len(pieces) else CREAS[creat]["duree"] - FIN_LIBRE   # la voix finit avec la vidéo
+            W = fin_serie - debut; T = sum(dur(pieces[i]) for i in serie); g = len(serie) + (1 if k < len(pieces) else 0)
             f = min(RALENTI_MAX, max(1.0, (W - g * GAP_CIBLE) / T))
             gap = (W - T * f) / g
             if gap >= GAP_MIN - 0.01:
