@@ -4,6 +4,7 @@
 # (« six squares », « linen-look weave ») sont remplacés par leur équivalent pour cette coque baquet à nervures verticales et ouverture.
 # Image 6 : cadrage de profil strict renforcé dès le 1er essai (leçon du rouge, coque baquet du même type).
 # D15 a un îlot : composition du gabarit (tabourets devant l'îlot), pas d'adaptation.
+# Image 9 : 2e essai, le 1er (_travail/09-dos-essai1-rejete.png) avait le levier du mauvais côté (à gauche vu de dos, comme vu de face).
 # Image 1 : 2e essai. Le 1er (_travail/01-ilot-deux-tabourets-essai1-rejete.png) montrait une prise Schuko (clips en haut et en bas)
 # et un îlot taupe : prise décrite avec sa broche de terre, îlot gris clair plus clair que les façades.
 from pathlib import Path
@@ -150,6 +151,7 @@ Create ONE ultra-realistic studio packshot, square 1:1.
 
 COMPOSITION
 - Exactly ONE bar stool seen PERFECTLY FROM BEHIND, symmetrical: we face the plain smooth outer back of the bucket shell.
+- The height lever is on the stool's own right-hand side: seen from the front it sticks out on the LEFT of the picture, so seen from behind, in this image, it sticks out under the seat on the RIGHT side of the image.
 - Centered, fully visible, filling about 75% of the image height.
 - Camera at seat height, level.
 {STUDIO}

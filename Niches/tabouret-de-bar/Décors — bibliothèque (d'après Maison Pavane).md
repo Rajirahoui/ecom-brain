@@ -90,6 +90,7 @@ Décors écartés : les scènes de terrasse, de jardin et de bord de mer. Les sc
 | D12 | Tabouret plastique noir à dossier ajouré, 65 cm (Temu 601099685252829), carrousel v2 | 2026-11-17 |
 | D13 | Tabouret velours noir à accoudoirs, 60 cm (Temu 605630802820401), carrousel v2 | 2026-11-17 |
 | D14 | Tabouret coque en tissu beige, réglable (Temu 601099671624751), carrousel v2 | 2026-11-17 |
+| D15 | Tabouret simili cuir anthracite à dossier ajouré, réglable (Temu 601099678696130), carrousel v2 | 2026-11-17 |
 
 > [!important] Rotation des décors, ordre de Raji du 2026-11-16
 > Chaque nouveau carrousel prend un décor **pas encore attribué** dans ce tableau. On ne réutilise un décor que lorsque les 27 ont tous servi une fois. Le décor sert aux images 1 et 12 du carrousel, l'île et la scène d'avis. Les autres images sont sur fond blanc.

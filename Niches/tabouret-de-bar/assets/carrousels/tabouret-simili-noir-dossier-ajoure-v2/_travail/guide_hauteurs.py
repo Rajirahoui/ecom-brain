@@ -1,5 +1,6 @@
 # Guide « quelle hauteur d'assise » pour le tabouret simili cuir anthracite à dossier ajouré, réglable de 61,5 à 83,5 cm (Temu 601099678696130).
-# Copie de ../../tabouret-tissu-lin-gris-clair-v2/_travail/guide_hauteurs.py : seuls la plage, les mesures de la silhouette et la phrase changent.
+# Copie de ../../tabouret-tissu-lin-gris-clair-v2/_travail/guide_hauteurs.py : la plage, les mesures de la silhouette et la phrase changent,
+# et la colonne est allongée (photo au plus bas) au lieu d'être raccourcie.
 # Silhouette = masque de 06-profil.png ; colonne raccourcie pour l'assise basse.
 import sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
@@ -25,18 +26,16 @@ for y in range(H):
 m = m.filter(ImageFilter.MedianFilter(5))
 bb = m.getbbox(); TOP, SOL = bb[1], 1201          # sol = bas du socle (mesuré sur 06-profil.png)
 SEAT = 385                                         # dessus de l'assise (bord avant, mesuré sur 06-profil.png)
-K = (SOL - SEAT) / 83.5                            # px par cm : la photo = assise au plus haut
-
-# Colonne seule, sans levier ni repose-pieds : 545-795 (sous le levier) puis 840-1060 (sous le repose-pieds).
-ZONES = [(545, 795), (840, 1060)]
+# La photo montre le tabouret au plus bas : dossier de 335 px pour 25 cm (fournisseur) et assise de 816 px pour 61,5 cm,
+# soit la même échelle (13,3 px/cm). On ALLONGE donc la colonne au lieu de la raccourcir comme le gris.
+K = (SOL - SEAT) / 61.5                            # px par cm : la photo = assise au plus bas
+# Colonne seule, sans levier ni repose-pieds : 545-795, entre le levier et le repose-pieds. Le repose-pieds est fixé
+# sur le tube bas : il garde sa hauteur, seule la partie haute de la colonne s'allonge.
+ZONE = (545, 795)
 def silhouette(assise_cm):
-    retire = int(round((83.5 - assise_cm) * K))
-    morceaux, debut = [], TOP
-    for a, b in ZONES:
-        if retire <= 0: break
-        r = min(retire, b - a)
-        morceaux.append(m.crop((0, debut, W, a))); debut = a + r; retire -= r
-    morceaux.append(m.crop((0, debut, W, SOL + 1)))
+    ajout = max(0, int(round((assise_cm - 61.5) * K)))
+    a, b = ZONE
+    morceaux = [m.crop((0, TOP, W, a)), m.crop((0, a, W, b)).resize((W, b - a + ajout), Image.NEAREST), m.crop((0, b, W, SOL + 1))]
     out = Image.new('L', (W, sum(x.height for x in morceaux)), 0); y = 0
     for x in morceaux: out.paste(x, (0, y)); y += x.height
     return out, SEAT - TOP
