@@ -3,6 +3,8 @@
 # la matière de l'image 4, le décor et les références changent. D18 a un îlot : les images 1 et 12 reprennent la composition
 # « îlot » (comme D6, ../../tabouret-velours-gris-accoudoirs-v2/). Les mots propres au gris clair dans les cadrages
 # (« linen-look weave ») sont remplacés par ceux de ce modèle (simili cuir, accoudoirs chromés).
+# 18-11 : le 1er fond de l'image 12 avait une prise allemande (griffes de terre en haut et en bas) ; la phrase de la prise est renforcée.
+# 2e fond : encore des griffes en haut et en bas, et la prise au centre ; 3e essai : « rien en bas », prise près du tabouret de gauche.
 from pathlib import Path
 P = Path(__file__).resolve().parent.parent / 'prompts'
 REF3 = ("Use the 3 attached photos ONLY as product reference. Photo 1 = exact shape and color of the bar stool from the supplier: "
@@ -30,7 +32,7 @@ STUDIO = """- Seamless pure white studio background, no floor line, no props, no
 - 85 mm lens, f/11, everything sharp."""
 REGLES = "RULES\nNo text, no numbers, no logo, no watermark, no person.\n" + FINI
 DECOR = """THE KITCHEN (decor D18, "Marbre noir veiné")
-A bright white kitchen: a white kitchen island with flat matte white cabinet doors, topped by a thick black marble worktop with fine gold veins; behind it, white wall cabinets and a matching black marble backsplash with the same fine gold veins. Light pale oak wide-plank floor, a plain white skirting board, one white French wall socket (round, with two round holes, European style) on the side of the island: a French type E socket, a round recessed face with exactly TWO round holes side by side and a small round earth pin sticking out above them; no earth clips at the top and bottom, no slot, no third hole, no rectangular pins, not a British, German or American socket. On the island worktop, only two objects: a white ceramic vase with a few green olive branches and a small round wooden board standing upright against the backsplash. No food anywhere.
+A bright white kitchen: a white kitchen island with flat matte white cabinet doors, topped by a thick black marble worktop with fine gold veins; behind it, white wall cabinets and a matching black marble backsplash with the same fine gold veins. Light pale oak wide-plank floor, a plain white skirting board, one white French wall socket (round, with two round holes, European style) on the side of the island: a French type E socket, a round recessed face with exactly TWO round holes side by side and ONE small round metal earth pin sticking out of the face ABOVE the two holes. Inside the round recess there are exactly three features: one pin at the TOP and two holes in the middle, NOTHING at the bottom. It is NOT a German Schuko socket: no metal earth clips at the top and bottom edges of the round recess, no slot, no third hole, no rectangular pins, not a British or American socket. On the island worktop, only two objects: a white ceramic vase with a few green olive branches and a small round wooden board standing upright against the backsplash. No food anywhere.
 Soft directional daylight from an off-frame source on the left, soft shadows of the stools on the floor. The grey faux leather and the chrome of the stools stand out clearly against the white island front."""
 DEHORS = """RULES
 Interior only. No window showing the outside, no glazed door, no balcony, no garden, no street, no sky. Any window in frame is covered by an opaque sheer or a lowered blind. Daylight enters as an off-frame source only. No exterior reflected anywhere.
@@ -190,7 +192,7 @@ Create ONE ultra-realistic interior photograph, square 1:1. It will be the backg
 COMPOSITION
 - Exactly TWO identical bar stools in front of the kitchen island, FAR APART: one near the LEFT edge, one near the RIGHT edge, both fully visible, nothing cropped.
 - Each stool turned about 30 degrees toward the center.
-- The CENTER of the image, about 40% of the width, shows only the white island front, the black marble worktop edge and the floor: no stool, no object there.
+- The CENTER of the image, about 40% of the width, shows only the white island front, the black marble worktop edge and the floor: no stool, no object there, no socket there. The French socket is low on the island front, near the LEFT stool, about 30 cm above the floor.
 - Camera at seat height, facing the island, 35 mm lens, f/5.6. Top edge of the worktop about one third from the top. Floor in the lower quarter.
 
 {DECOR}

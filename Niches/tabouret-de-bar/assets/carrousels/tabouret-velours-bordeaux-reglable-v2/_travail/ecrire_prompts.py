@@ -3,6 +3,8 @@
 # la matière de l'image 4, le décor et les références changent. Les mots propres au gris dans les cadrages
 # (« six squares », « linen-look weave », la ligne du profil) sont remplacés par leur équivalent pour cette coque baquet
 # en velours capitonné en carrés.
+# Images 1 et 12 : la prise sortait allemande (griffes de terre en haut et en bas) : consigne précisée (essai 2 de l'image 1),
+# puis prise déplacée sur la brique au-dessus du plan du fond et ligne de composition ajoutée (essai 3 de l'image 1, essai 2 de l'image 12).
 # D19 (brique et bleu nuit) n'a pas d'îlot écrit : on y place un îlot des mêmes façades bleu nuit à plan chêne massif,
 # devant le mur de briques et la rangée de meubles bas ; les tabourets sont devant cet îlot (assise vers 62-65 cm, plan de 90 cm).
 from pathlib import Path
@@ -33,12 +35,12 @@ STUDIO = """- Seamless pure white studio background, no floor line, no props, no
 REGLES = "RULES\nNo text, no numbers, no logo, no watermark, no person.\n" + FINI
 DECOR = """THE ROOM (decor D19, "Brique et bleu nuit")
 Kitchen with a red-brick wall, midnight-blue lower cabinets, a solid oak worktop, black tap, light grey stone floor tiles, warm side light.
-In front: a kitchen island, about 90 cm high, its front and sides made of the same matte midnight-blue cabinet doors with slim black handles, topped with a thick solid oak worktop with a small overhang on the side facing the camera. Behind it, along the bare red-brick wall: the run of midnight-blue lower cabinets with the same oak worktop and a black tap; above them, only the brick wall and one oak open shelf with a few cream ceramics. On the island worktop, two objects at most: a stoneware carafe of water and a small potted green plant. Light grey stone floor tiles, a plain skirting board along the back cabinets, one white French wall socket (round, with two round holes, European style) on the side of the island. No food anywhere.
+In front: a kitchen island, about 90 cm high, its front and sides made of the same matte midnight-blue cabinet doors with slim black handles, topped with a thick solid oak worktop with a small overhang on the side facing the camera. Behind it, along the bare red-brick wall: the run of midnight-blue lower cabinets with the same oak worktop and a black tap; above them, only the brick wall and one oak open shelf with a few cream ceramics. On the island worktop, two objects at most: a stoneware carafe of water and a small potted green plant. Light grey stone floor tiles, a plain skirting board along the back cabinets, one white French wall socket (round, with two round holes, European style) on the brick wall just above the back worktop, to the right of the tap. No food anywhere.
 Warm soft daylight from an off-frame source on the left, soft shadows of the stools on the floor."""
 DEHORS = """RULES
 Interior only. No window showing the outside, no glazed door, no balcony, no garden, no street, no sky. Any window in frame is covered by an opaque sheer or a lowered blind. Daylight enters as an off-frame source only. No exterior reflected anywhere.
 No human or human-like figure in any frame, poster or object. No wine, beer or spirits bottle. No food on plates.
-The wall socket is FRENCH: a round white face with two round holes side by side and one small round earth pin above them; no metal earth clips on the sides (that would be a German socket).
+The wall socket is FRENCH: a round white face with a round recess; inside it, two round holes side by side and ONE small round metal earth PIN sticking out at the top centre, above the holes. Nothing at the bottom of the recess, no metal clips at the top and bottom edges, no dot between the holes (that would be a German socket).
 No text, no logo, no watermark, no person.
 """ + FINI
 
@@ -52,6 +54,7 @@ COMPOSITION
 - Both stools fully visible from the top of the backrest down to the round base, nothing cropped. Together they fill about 60% of the image width and about 70% of its height, centered.
 - Camera at seat height, facing the island, 40 mm lens, f/5.6. The top edge of the island worktop sits about one quarter down from the top of the image. The floor fills the lower quarter.
 - The seats are about 27 cm below the worktop, like at a real kitchen island.
+- The wall socket above the back worktop is FRENCH: a round white face with exactly two round holes side by side and ONE small round earth pin ABOVE them, and nothing else: no pin below the holes, no metal clips at the top, bottom or sides (that would be a German socket).
 
 {DECOR}
 
@@ -196,6 +199,7 @@ COMPOSITION
 - Each stool turned about 30 degrees toward the center.
 - The CENTER of the image, about 40% of the width, shows only the midnight-blue front of the island, the edge of its oak worktop, the brick wall and the floor: no stool, no object there.
 - Camera at seat height, facing the island, 35 mm lens, f/5.6. Top edge of the island worktop about one third from the top. Floor in the lower quarter.
+- The wall socket above the back worktop is FRENCH: a round white face with exactly two round holes side by side and ONE small round earth pin ABOVE them, and nothing else: no pin below the holes, no metal clips at the top, bottom or sides (that would be a German socket).
 
 {DECOR}
 

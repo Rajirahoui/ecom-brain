@@ -4,16 +4,28 @@ niche: "Tabouret de bar"
 produit: "Tabouret de bar simili cuir gris chromé à accoudoirs, réglable — lot de 2"
 fournisseur: "Temu 605581544943010"
 created: 2026-11-17
-statut: bloqué à la génération (quotas Codex et ChatGPT web atteints), 5 images sur 12 prêtes, rien de changé sur Shopify
+statut: en ligne (2026-11-18), génération automatique du lot (n° 13), à valider par Raji
 ---
 
 # Carrousel v2 — Tabouret simili cuir gris chromé à accoudoirs
 
-Lot de la génération automatique du 17-11, sur le gabarit du gris clair (`../tabouret-tissu-lin-gris-clair-v2/`). Même kit ; seuls changent le bloc produit, la matière, le décor, les références et les cotes.
+Fait les 17 et 18-11 dans la génération automatique demandée par Raji après l'essai du gris clair (`../tabouret-tissu-lin-gris-clair-v2/`). Même gabarit de 12 images, même kit. Seuls changent le bloc produit, la matière, le décor, les références et les cotes.
 
-**Décor :** D18 « Marbre noir veiné », pour les images 1 et 12. Le décor a un îlot : composition « îlot », comme D6 (`../tabouret-velours-gris-accoudoirs-v2/`). Le texte anglais de la bibliothèque est repris ; s'y ajoutent une prise française de type E sur le flanc de l'îlot, deux objets sur le plan (un vase de branches d'olivier et une planche en bois ronde) et aucune nourriture.
+**Décor :** D18 « Marbre noir veiné », pour les images 1 et 12. Le décor a un îlot : les images 1 et 12 reprennent la composition « îlot », comme D6 (`../tabouret-velours-gris-accoudoirs-v2/`). La scène comprend :
+- un îlot blanc à plan épais en marbre noir veiné d'or, avec une crédence assortie ;
+- des placards blancs et un parquet en chêne clair ;
+- une prise française sur le flanc de l'îlot ;
+- deux objets sur le plan : un vase de branches d'olivier et une planche ronde en bois.
 
-**Le modèle :** simili cuir gris ardoise, coque d'une pièce, dossier à 6 carrés (3 × 2) et assise à 9 carrés (3 × 3). Les accoudoirs sont des tubes chromés : seul le bras horizontal est gainé de simili gris, le coude, le montant et l'embout restent chromés. Levier, vérin, repose-pieds rond et socle disque sont chromés. L'ancienne consigne de la fiche (`carrousel_cfg.lock`) disait « 2 colonnes × 3 rangées » : les photos montrent 3 × 2.
+Il n'y a aucune nourriture et aucune fenêtre.
+
+**Le modèle :**
+- simili cuir gris ardoise, une coque d'une pièce ;
+- un dossier à 6 carrés (3 × 2) et une assise à 9 carrés (3 × 3) ;
+- des accoudoirs en tube chromé : seul le bras horizontal est gainé de simili gris, le coude, le montant et l'embout restent chromés ;
+- un levier, un vérin, un repose-pieds rond et un socle disque, tous chromés.
+
+L'ancienne consigne de la fiche (`carrousel_cfg.lock`) disait « 2 colonnes × 3 rangées » : c'est faux, les photos montrent 3 × 2.
 
 **Références jointes au moteur** (toutes viennent de `refs/temu-605581544943010/`) :
 
@@ -27,44 +39,49 @@ Lot de la génération automatique du 17-11, sur le gabarit du gris clair (`../t
 
 Cotes : `refs/5-cotes-fournisseur.jpg` (`galerie/04.jpg`). Les seules photos client du coloris Gris (avis n° 21) sont des gros plans du chrome et du manchon : les vues entières viennent du coloris Noir.
 
-**Moteur :**
-- Codex (`_travail/generer_codex.sh`, deux files) a fait les images 1, 2, 3 (base), 4 et 7 au premier essai.
-- Vers 12 h 37, Codex a répondu « usage limit reached » (compte plus, remise à zéro annoncée dans environ 9 h 48, donc vers 22 h 25).
-- Le secours ChatGPT web (`_travail/generer_web.sh`, Chrome 9444) a répondu aussitôt « Vous avez épuisé votre quota d'images » pour les images 6 et 9. Ses deux onglets se sont refermés.
-- Les deux moteurs sont bloqués : arrêt, comme le prévoit le brief.
+**Moteur :** Codex (`_travail/generer_codex.sh`), sans fenêtre, deux files au plus.
+- **17-11** : les images 1, 2, 3 (base), 4 et 7 sont passées au premier essai. Vers 12 h 37, Codex a répondu « usage limit reached ». Le secours ChatGPT web (`_travail/generer_web.sh`, Chrome 9444) a répondu aussitôt « Vous avez épuisé votre quota d'images » ; ses deux onglets se sont refermés. Les deux moteurs étant bloqués, le travail s'est arrêté.
+- **18-11, 00 h 13** : le quota Codex était revenu. L'agent principal a généré l'image 6 avec le même script. Les images 8, 9, 10, 11 et le fond de l'image 12 ont suivi en deux files. Le fond 12 a demandé trois essais (voir le tableau).
+- Aucune image ne vient de ChatGPT web.
 
-| # | Fichier | Contrôle (17/11) |
+Les prompts sont écrits par `_travail/ecrire_prompts.py`, sur la structure du gris. Dans les lignes de composition, les mots propres au gris ont été remplacés par ceux de ce modèle (simili cuir, accoudoirs chromés). Les accoudoirs sont nommés dans les vues 2, 6, 7, 8, 9 et 10.
+
+| # | Fichier | Contrôle (17 et 18/11) |
 |---|---|---|
-| 1 | `01-ilot-deux-tabourets.png` | Prête. 2 tabourets entiers devant l'îlot blanc, plan et crédence en marbre noir veiné d'or, placards blancs, parquet chêne clair. Vase d'olivier et planche ronde sur le plan, rien d'autre. Prise française de type E (deux trous, broche de terre en haut) vérifiée au zoom. Aucune fenêtre visible. Produit fidèle. Les tabourets occupent environ 70 % de la largeur. |
-| 2 | `02-fond-blanc-deux-angles.png` | Prête. À gauche de trois-quarts, à droite presque de face. |
-| 3 | `03-cotes.png` | Prête. `_travail/cotes.py` trace le dossier de 30 cm, l'assise de 43 cm de large, de 55 à 76 cm du sol, la hauteur totale de 92 à 113 cm et le socle de 41 cm. La base est tournée d'environ 25° au lieu de 15° : la largeur d'assise est tracée en oblique, parallèle à la face avant. La profondeur d'assise (38 cm) ne se lit pas sur cette vue. |
-| 4 | `04-macro-simili.png` | Prête. Simili gris ardoise, grain fin, couture piquée en diagonale. |
-| 5 | `05-guide-hauteurs.png` | À faire, il attend `06-profil.png`. Le texte de `_travail/guide_hauteurs.py` est prêt ; il reste à mesurer SOL, SEAT et ZONES sur le profil. |
-| 6 | `06-profil.png` | À générer. |
-| 7 | `07-gros-plan-dossier-assise.png` | Prête. Gros plan du dossier, de l'assise et des accoudoirs, coupé à droite. |
-| 8 | `08-face.png` | À générer. |
-| 9 | `09-dos.png` | À générer. Il existe une vraie vue de dos (avis n° 12, Noir) : ce sera une vraie vue de dos. |
-| 10 | `10-gros-plan-dos.png` | À générer. |
-| 11 | `11-trois-quarts-avant.png` | À générer. |
-| 12 | `12-avis-client.png` | À générer (fond `_travail/12-fond-avis.png`). La carte `_travail/carte_avis.py` est prête. |
+| 1 | `01-ilot-deux-tabourets.png` | 2 tabourets entiers devant l'îlot blanc à plan en marbre noir veiné, vase d'olivier et planche ronde. Prise française de type E (deux trous, broche de terre en haut) vérifiée au zoom. Aucune fenêtre : la lumière n'entre que par des taches de soleil au sol. Produit fidèle. Les tabourets occupent environ 70 % de la largeur, plus que les 60 % visés, mais ils sont entiers et bien visibles. |
+| 2 | `02-fond-blanc-deux-angles.png` | Fond blanc ; à gauche de trois-quarts, à droite presque de face. |
+| 3 | `03-cotes.png` | `_travail/cotes.py` trace le dossier de 30 cm, l'assise de 43 cm de large, de 55 à 76 cm du sol, la hauteur totale de 92 à 113 cm et le socle de 41 cm. La base sort tournée d'environ 25° au lieu de 15° : la largeur d'assise est tracée en oblique, parallèle à la face avant. La profondeur d'assise (38 cm) ne se lit pas sur cette vue. |
+| 4 | `04-macro-simili.png` | Simili gris ardoise, grain fin, couture piquée en diagonale. Ni tissu, ni velours. |
+| 5 | `05-guide-hauteurs.png` | `_travail/guide_hauteurs.py`, deux panneaux. Silhouette tirée de `06-profil.png` : sol 1176, assise 462, colonne raccourcie dans le tronçon 700-850. Le creux sous l'accoudoir reste vide grâce à un remplissage depuis le point (620, 410). Le test « pixel quasi blanc » du velours gris n'a pas été repris : les reflets du chrome auraient percé la colonne. |
+| 6 | `06-profil.png` | Profil strict, dossier à gauche, accoudoir gainé avec embout chromé, coude et montant chromés. |
+| 7 | `07-gros-plan-dossier-assise.png` | Gros plan du dossier, de l'assise et des accoudoirs, coupé à droite. |
+| 8 | `08-face.png` | Face stricte, symétrique. Le produit sortait à 98 % de la hauteur, collé au cadre : l'image a été réduite sur fond blanc pour qu'il en fasse 86 % (`_travail/recadrer_blanc.py`, original dans `_travail/08-face-brut.png`). |
+| 9 | `09-dos.png` | Vraie vue de dos (référence : avis n° 12) : dossier uni, bras gainés et embouts chromés de chaque côté. Même réduction que l'image 8 (96 % → 86 %), original dans `_travail/09-dos-brut.png`. |
+| 10 | `10-gros-plan-dos.png` | Gros plan de dos de trois-quarts, coupé à gauche, bras gainé et embout chromé visibles. Le coude de l'accoudoir touche le bord droit : petit écart. |
+| 11 | `11-trois-quarts-avant.png` | Trois-quarts avant. |
+| 12 | `12-avis-client.png` | Fond `_travail/12-fond-avis.png` (décor D18, centre vide), carte `_travail/carte_avis.py` (carte à y = 445). **Prise remplacée en PIL.** Le 1er essai (`_travail/12-fond-avis-essai1-prise-allemande.png`) et le 2e essai (`…-essai2-prise-allemande.png`, prise au centre) avaient une prise à griffes de terre en haut et en bas, de type allemand. La phrase de la prise a été renforcée deux fois. Le 3e essai (`_travail/12-fond-avis-essai3-brut.png`) est bon, sauf qu'il garde une griffe en bas. Comme le prévoit le brief, la prise seule a été remplacée par la prise française de l'image 1 (`_travail/prise_francaise.py`, même décor, teinte ramenée à celle de la plaque d'origine). |
 
-**Guide des hauteurs (image 5).** Le tabouret se règle de 55 à 76 cm. Au plus haut, il touche à peine le bas de la plage d'une table haute de 105 cm (75 à 80 cm), et la fiche conseille un plan de 80 à 100 cm. Le guide aura donc deux panneaux, comme celui du noir pivotant :
+**Guide des hauteurs (image 5).** Le tabouret se règle de 55 à 76 cm. Au plus haut, il touche à peine le bas de la plage d'une table haute de 105 cm (75 à 80 cm), et la fiche conseille un plan de 80 à 100 cm. Le guide a donc deux panneaux, comme celui du noir pivotant (`../tabouret-velours-pivotant-noir-v2/`) :
 - îlot de 90 cm, assise de 60 à 65 cm ;
 - bar de 100 cm, assise de 70 à 75 cm.
 
-La phrase du bas sera : « Ce tabouret se règle de 55 à 76 cm : pour un plan de 80 à 100 cm. »
+La phrase du bas dit : « Ce tabouret se règle de 55 à 76 cm : pour un plan de 80 à 100 cm. »
 
 **Avis retenu (image 12).**
 - Avis n° 1 de `avis.json`, 5 étoiles, du 24 juil. 2026, coloris Noir.
-- Aucun avis en français pour le coloris Gris : il n'y a que « ok » et un 2 étoiles en allemand.
-- L'avis est repris en entier, mots inchangés : « Confortable, élégant, solide, facile à entretenir très satisfaite Je recommande ».
+- Aucun avis en français ne convient pour le coloris Gris : il n'y a que « ok » et un 2 étoiles en allemand.
+- L'avis est repris en entier, mots inchangés : « Confortable, élégant, solide, facile à entretenir très satisfaite Je recommande ». Seuls les retours à la ligne changent.
 - La carte porte seulement les étoiles et la citation.
 
-## Reprise
+Il existe une vraie vue de dos (avis n° 12) et un avis qui convient. Les deux consignes de Raji du 17-11 (pas de dos inventé, pas de carte sans avis) ne changent donc rien pour ce modèle.
 
-1. Relancer les 6 images manquantes avec Codex, quand le quota est revenu : `_travail/generer_codex.sh 06-profil 08-face 12-fond-avis` et `_travail/generer_codex.sh 09-dos 10-gros-plan-dos 11-trois-quarts-avant`, deux files au plus.
-2. Mesurer SOL, SEAT et ZONES sur `06-profil.png`, puis lancer `python3 _travail/guide_hauteurs.py <polices> 06-profil.png 05-guide-hauteurs.png`.
-3. Faire la carte : `python3 _travail/carte_avis.py <polices> _travail/12-fond-avis.png 12-avis-client.png [y de la carte]`.
-4. Mise en ligne : le brief du lot, § 6. La sauvegarde des médias v1 est déjà faite, dans le dossier de travail de la session : `sauvegarde-produit/tabouret-simili-gris-chrome-accoudoirs-v1-medias.json`, 9 médias. Les 12 textes alternatifs sont déjà écrits dans `alts.json`, dans le dossier de travail du lot.
+## En ligne sur Shopify (2026-11-18)
 
-Rien n'a été changé sur Shopify, et la fiche `fiches-produits/tabouret-simili-gris-chrome-accoudoirs.json` pointe toujours vers le v1.
+Ces 12 images remplacent les 9 du v1 sur `tabouret-de-bar-gris-chrome-accoudoirs-lot-de-2` (`gid://shopify/Product/16368064299333`, ACTIVE). Le v1 contenait en image 9 une carte « avis client, tabouret de bar velours marron », qui ne parlait pas de ce modèle : elle disparaît avec lui.
+- La sauvegarde des médias v1 est dans le dossier de travail de la session : `sauvegarde-produit/tabouret-simili-gris-chrome-accoudoirs-v1-medias.json`.
+- Envoi en JPEG qualité 86.
+- Ordre de l'opération : nouvelles images ajoutées, attente qu'elles soient prêtes, puis retrait des anciennes.
+- Vérifié sur `products/<handle>.json` : 12 images, premier texte alternatif « Deux tabourets de bar en simili cuir gris à accoudoirs chromés devant un îlot de cuisine blanc au plan en marbre noir ».
+- Les textes alternatifs sont dans la clé `alts` de `fiches-produits/tabouret-simili-gris-chrome-accoudoirs.json`, qui pointe désormais vers ce dossier.
+
+Planche : `planche-contact.jpg`.

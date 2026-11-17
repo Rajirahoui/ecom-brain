@@ -17,22 +17,22 @@ def D(s, w='Regular'):
 # --- silhouette
 src = Image.open(SRC).convert('RGB'); W, H = src.size; px = src.load()
 ff = src.copy()
-for c in [(0, 0), (W - 1, 0), (0, H - 1), (W - 1, H - 1)]:
+# Fond = remplissage depuis les coins, plus le creux fermé sous l'accoudoir (entre bras, dossier, assise et montant), point (620, 410).
+# Pas de test « pixel quasi blanc » comme le velours gris : les reflets du chrome perceraient la colonne et le socle.
+for c in [(0, 0), (W - 1, 0), (0, H - 1), (W - 1, H - 1), (620, 410)]:
     ImageDraw.floodfill(ff, c, (255, 0, 255), thresh=28)
 fp = ff.load(); m = Image.new('L', (W, H), 0); mp = m.load()
 for y in range(H):
     for x in range(W):
-        if fp[x, y] != (255, 0, 255) and sum(px[x, y]) < 3 * 232: mp[x, y] = 255   # creux fermés (accoudoir, anneau) laissés vides
+        if fp[x, y] != (255, 0, 255): mp[x, y] = 255
 m = m.filter(ImageFilter.MedianFilter(5))
-# À MESURER sur 06-profil.png avant de lancer (06 pas encore généré : quotas Codex et ChatGPT web atteints le 17-11 vers 12 h 37).
-SOL = None                                         # sol = bas du socle
-SEAT = None                                        # dessus de l'assise, à l'avant
-assert SOL and SEAT, 'mesurer SOL, SEAT et ZONES sur 06-profil.png'
 bb = m.getbbox(); TOP = bb[1]
+SOL = 1176                                         # sol = bas du socle (mesuré sur 06-profil.png)
+SEAT = 462                                         # dessus de l'assise, à l'avant (mesuré)
 K = (SOL - SEAT) / 76.0                            # px par cm : la photo = assise au plus haut
 
-# Colonne seule, sans levier ni repose-pieds : deux tronçons à mesurer sur 06-profil.png (sous le levier, puis sous le repose-pieds).
-ZONES = None
+# Colonne seule, sans levier ni repose-pieds : 700-850 (sous le levier) puis 900-1035 (sous le repose-pieds), mesurés sur 06-profil.png.
+ZONES = [(700, 850), (900, 1035)]
 def silhouette(assise_cm):
     retire = int(round((76 - assise_cm) * K))
     morceaux, debut = [], TOP

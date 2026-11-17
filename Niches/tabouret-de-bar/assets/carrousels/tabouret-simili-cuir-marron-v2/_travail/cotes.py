@@ -1,18 +1,19 @@
 # Trace les cotes fournisseur (Temu 601102599222829, refs/5-cotes-fournisseur.jpg = galerie/03.jpg) sur la base générée 03-cotes-base.png.
 # Copie de ../../tabouret-plastique-noir-ajoure-65-cm-v2/_travail/cotes.py (quatre pieds, cote au sol oblique), elle-même issue du gris.
-# Valeurs du fournisseur : dossier 32,5 cm au-dessus de l'assise, dossier 43 cm de large, assise 46 cm de large, assise fixe à 66,5 cm
-# du sol, hauteur totale 98 cm, 41 cm au sol entre les deux pieds avant.
+# Valeurs du fournisseur : dossier 32,5 cm au-dessus de l'assise, assise 46 cm de large, assise fixe à 66,5 cm du sol,
+# hauteur totale 98 cm, 41 cm au sol entre les deux pieds avant.
 # Pas de profondeur d'assise (39,5 cm), de profondeur hors tout (50 cm) ni d'épaisseur du coussin (9 cm) : illisibles de face.
-# Coordonnées à mesurer sur la base (balayage des lignes non blanches) avant de lancer : haut du dossier (HAUT), dessus de l'assise
-# à l'avant (ASSISE), bas du pied avant le plus proche des verticales (SOL), bords du dossier et de l'assise, bas des deux pieds avant.
+# Pas de largeur du dossier (43 cm) : l'étiquette tomberait sur le capitonnage ; le gris ne la trace pas non plus.
+# Coordonnées mesurées sur la base (balayage des lignes non blanches) : haut du dossier y = 131 ; dessus de l'assise au coin avant
+# droit (715, 507), contre le dossier y = 478 ; face avant de l'assise de x = 305 à 715 ; bas des pieds avant à (327, 1132) et
+# (694, 1096) (bords extérieurs). Les hauteurs partent du pied avant droit (y = 1096), sous le coin d'assise mesuré.
 from PIL import Image, ImageDraw, ImageFont
 import sys, math
 base = Image.open(sys.argv[1]).convert('RGB')
 d = ImageDraw.Draw(base)
 F = ImageFont.truetype('/System/Library/Fonts/Avenir Next.ttc', 34, index=5)  # Medium
 C = (34, 34, 34); LW = 2
-SOL = HAUT = ASSISE = None   # à mesurer sur la base générée
-assert SOL and HAUT and ASSISE, 'mesurer les coordonnées sur _travail/03-cotes-base.png'
+SOL = 1096; HAUT = 131; ASSISE = 507; ASSISE_DOS = 478
 
 def tirets(x1, y1, x2, y2, dash=9, gap=7):
     L = math.hypot(x2 - x1, y2 - y1); n = 0.0
@@ -53,11 +54,17 @@ def oblique(p1, p2, txt, decal=50, tick=14):
 
 
 
-# Tracés à placer une fois les coordonnées mesurées (modèle : ../../tabouret-plastique-noir-ajoure-65-cm-v2/_travail/cotes.py) :
-# 32,5 cm : verticale à gauche du dossier, de HAUT à ASSISE ;
-# 43 cm   : horizontale sur le haut du dossier, si les bords se lisent ;
-# 46 cm   : horizontale sous le rebord avant de l'assise ;
-# 66,5 cm : verticale à droite, de ASSISE à SOL ;
-# 98 cm   : verticale à droite, de HAUT à SOL ;
-# 41 cm   : oblique au sol entre les deux pieds avant.
+
+# 32,5 cm : hauteur du dossier au-dessus de l'assise, à gauche du tabouret
+tirets(100, HAUT, 420, HAUT); tirets(100, ASSISE_DOS, 192, ASSISE_DOS); verticale(116, HAUT, ASSISE_DOS, '32,5 cm')
+# 46 cm : largeur de l'assise, sur sa face avant
+horizontale(305, 715, 556, '46 cm')
+# 66,5 cm : hauteur d'assise
+tirets(722, ASSISE, 840, ASSISE); verticale(848, ASSISE, SOL, '66,5 cm')
+# 98 cm : hauteur totale
+tirets(500, HAUT, 1010, HAUT); verticale(1018, HAUT, SOL, '98 cm')
+# sol, au niveau du pied avant droit
+tirets(712, SOL, 1018, SOL, dash=4, gap=8)
+# 41 cm : écart des deux pieds avant, au sol
+oblique((327, 1132), (694, 1096), '41 cm')
 base.save(sys.argv[2])
