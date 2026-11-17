@@ -93,7 +93,13 @@ def assembler():
     neuf = {}
     for p in PLANS_V3:
         if (b003.CLIPS / f'{p}-plan.mp4').exists():
-            a, ims = b003.images_plan(p); neuf.update({a + i: im for i, im in enumerate(ims)})
+            a, ims = b003.images_plan(p)
+            # Leçon B008 (16/11) : la DERNIÈRE image = celle de Grok, pas la clé Codex de fin (S01 : saut de 7,7 à l'image 120
+            # avant la coupe, contre 4,3 dans la source).
+            with av.open(str(b003.CLIPS / f'{p}-plan.mp4')) as c:
+                for f in c.decode(video=0): der = f
+            ims[-1] = der.to_image().convert('RGB').resize((b003.W, b003.H), Image.LANCZOS)
+            neuf.update({a + i: im for i, im in enumerate(ims)})
     tmp = W3 / 'video.mp4'
     with av.open(str(BASE)) as c, av.open(str(tmp), 'w') as out:
         st = out.add_stream('libx264', rate=b003.FPS); st.width, st.height, st.pix_fmt = b003.W, b003.H, 'yuv420p'; st.options = {'crf': '18'}
