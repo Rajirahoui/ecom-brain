@@ -10,7 +10,7 @@ for n in "$@"; do
   esac
   case "$n" in 03-cotes-base|12-fond-avis) out="_travail/$n.png" ;; *) out="$n.png" ;; esac
   for essai in 1 2; do
-    node "/private/tmp/claude-501/-Users-redle-Desktop-Ecom-Brain/d6f86e86-f8d4-4578-bb6c-e27e1ccaca76/scratchpad/gptweb/gpt_image_web.mjs" "/Users/redle/Desktop/Ecom Brain/Niches/tabouret-de-bar/assets/carrousels/tabouret-coussins-tissu-vert-v2/$out" "prompts/$n.txt" $refs > "_travail/web-$n.out" 2>&1; code=$?
+    node "/Users/redle/Desktop/Ecom Brain/Niches/tabouret-de-bar/assets/carrousels/tabouret-coussins-tissu-vert-v2/_travail/gpt_image_web.mjs" "/Users/redle/Desktop/Ecom Brain/Niches/tabouret-de-bar/assets/carrousels/tabouret-coussins-tissu-vert-v2/$out" "prompts/$n.txt" $refs > "_travail/web-$n.out" 2>&1; code=$?
     echo "$n essai $essai code $code"
     [ $code -eq 0 ] && break
     [ $code -eq 3 ] && { echo "QUOTA"; exit 3; }

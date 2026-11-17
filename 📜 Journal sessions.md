@@ -43,7 +43,13 @@ updated: 2026-11-16
   - Contrôle en ligne : 12 images et 12 vignettes.
   - La fiche `.json` pointe désormais vers le v2, avec 12 textes alternatifs.
   - Les 3 copies de ce produit gardent le v1, dont l'avis du velours marron.
-- **Prochaine étape** : avis de Raji sur la fiche, puis carrousels v2 pour les autres produits. Il reste à faire : la carte d'avis 12 du vert et du noir, les décors suivants de la bibliothèque, et l'image 1 propre à chaque copie.
+- **Carrousel v2 fait de bout en bout** (« refais un carrousel pour voir comment tu t'en sors ») : le tabouret tissu vert à coussins (Temu 601101558970824), décor D3.
+  - Références : uniquement des photos de ce modèle (vues du fournisseur, photos de clients en vert pour la couleur, les coutures et le dos).
+  - La limite Codex a été atteinte à 00 h 56 (retour annoncé à 3 h 24). Les 11 images ont donc été générées dans ChatGPT web (Chrome robot 9444, `_travail/gpt_image_web.mjs`), toutes au premier essai.
+  - Faites à la main : les cotes, le guide des hauteurs et la carte d'avis (avis n° 3, Michel).
+  - Mis en ligne sur la fiche : 12 images à la place des 9.
+  - Défaut connu : la prise de l'image 1 est américaine.
+- **Prochaine étape** : avis de Raji sur les deux fiches, puis carrousels v2 pour les autres produits. Il reste à faire : la carte d'avis 12 du vert et du noir, les décors suivants de la bibliothèque, et l'image 1 propre à chaque copie.
 
 ## [2026-11-16] — Tabouret de bar : le vrai carrousel, gabarit de 12 images, crème puis vert (soir, Mac)
 
