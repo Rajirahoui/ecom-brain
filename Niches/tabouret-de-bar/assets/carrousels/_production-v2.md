@@ -30,10 +30,10 @@ Les décors suivent la bibliothèque. D5 à D27 servent d'abord ; une fois les 2
 | # | Fiche | Temu | Décor | État |
 |---|---|---|---|---|
 | 1 | `tabouret-velours-bleu-dossier-haut` | 601099676112099 | D5 | en cours |
-| 2 | `tabouret-velours-gris-accoudoirs` | 601099657628589 | D6 | en cours |
+| 2 | `tabouret-velours-gris-accoudoirs` | 601099657628589 | D6 | en ligne |
 | 3 | `tabouret-simili-rouge-reglable` | 601099625246036 | D7 | en ligne |
 | 4 | `tabouret-industriel-noir-bois-sans-dossier` | 601099662939845 | D8 | en cours |
-| 5 | `tabouret-velours-pivotant-marron` | 601101906944196 | D9 | à faire |
+| 5 | `tabouret-velours-pivotant-marron` | 601101906944196 | D9 | en cours |
 | 6 | `tabouret-bois-simili-blanc-scandinave` | 601099677866368 | D10 | à faire |
 | 7 | `tabouret-plastique-noir-ajoure-65-cm` | 601099685252829 | D12 | à faire |
 | 8 | `tabouret-velours-noir-accoudoirs-60-cm` | 605630802820401 | D13 | à faire |
