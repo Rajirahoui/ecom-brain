@@ -1,0 +1,153 @@
+{
+ "url": "https://www.temu.com/fr/ensemble-de-2-tabourets-de-bar-vert-fonc%C3%A9-si%C3%A8ges-d-int%C3%A9rieur--pour-%C3%AElot-de-cuisine-et-salon-40x32x64cm-g-606955900925717.html",
+ "goodsId": 606955900925717,
+ "name": "Ensemble de 2 tabourets de bar, vert foncé, sièges d'intérieur modernes pour îlot de cuisine et salon, 40X32X64Cm",
+ "price": "109,84€",
+ "sold": 0,
+ "gallery": [
+  "https://img.kwcdn.com/product/open/92b35e3b0f1a495d84ee83d7d2788c10-goods.jpeg",
+  "https://img.kwcdn.com/product/open/01c1986af111453cae76c1db2196d2cf-goods.jpeg",
+  "https://img.kwcdn.com/product/open/17376861cc8a4fdf8297dfe391af9178-goods.jpeg",
+  "https://img.kwcdn.com/product/open/16498a46e91f4434bae3aaf38230e1a7-goods.jpeg",
+  "https://img.kwcdn.com/product/algo_check/auto/a6d29771ab1e15a707aab291f7c0a91b_1787574823695.jpg",
+  "https://img.kwcdn.com/product/open/92b35e3b0f1a495d84ee83d7d2788c10-goods.jpeg",
+  "https://img.kwcdn.com/product/open/2d12e52166b645c5bc15c5e6ff43b1db-goods.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Métal",
+    "Panneau à base de bois"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Européen"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Espèces d'arbres",
+   "values": [
+    "Bois dur"
+   ],
+   "refPid": 4097,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Type de formation de bois",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 4098,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Assemblé ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 6495,
+   "referenceId": 0
+  },
+  {
+   "key": "Niveau de ressort à gaz",
+   "values": [
+    "Sans tige de levage de gaz"
+   ],
+   "refPid": 7973,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "31MXG6G8VW"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "HK"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "img": "https://img.kwcdn.com/product/open/1aa49cc937c4453495a5e8187df76f3e-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/3a49ae7dbea64543880516b1e23613f3-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/94002f6e62284e81874f5618bbb37aad-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/e5829c1f88994f65a7fb76409b526feb-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/05f8375a7b334ebb831e40038dda0499-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/a170d82d3d9945eaa49bdc550ec5144a-goods.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:W6178",
+   "price": "109,84€",
+   "stock": 5
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 1,
+  "boutique_score": 5
+ },
+ "reviews": []
+}

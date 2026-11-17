@@ -1,0 +1,142 @@
+{
+ "url": "https://www.temu.com/fr/ensemble-de-2-tabourets-de-bar-r%C3%A9glables-en-hauteur-tissu-vert-rembourr%C3%A9-chaises-pivotantes-de-comptoir-avec--pieds-cadre-en-acier-chrom%C3%A9-pour-cuisine-et-salle-%C3%A0-manger-g-607057637918735.html",
+ "goodsId": 607057637918735,
+ "name": "Ensemble de 2 tabourets de bar réglables en hauteur, tissu vert rembourré, chaises pivotantes de comptoir avec repose-pieds, cadre en acier chromé pour cuisine et salle à manger",
+ "price": "138,73€",
+ "sold": 0,
+ "gallery": [
+  "https://img.kwcdn.com/product/open/b3f23314b2504fdca449939161c428a6-goods.jpeg",
+  "https://img.kwcdn.com/product/open/e58d3ca6641347bfbf466c9302b606f3-goods.jpeg",
+  "https://img.kwcdn.com/product/open/a7b742f504a6493c83180750b7d64aac-goods.jpeg",
+  "https://img.kwcdn.com/product/open/ff82fbdddebc44bd92c00aba0d1d6ef2-goods.jpeg",
+  "https://img.kwcdn.com/product/open/f090cf9141274fc9ad542028951f7a71-goods.jpeg",
+  "https://img.kwcdn.com/product/open/b3f23314b2504fdca449939161c428a6-goods.jpeg",
+  "https://img.kwcdn.com/product/open/98deafba8a034d63ad93805db1cab9a9-goods.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Métal"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Contemporain"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Non"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Marque",
+   "values": [
+    "VIDAXL"
+   ],
+   "refPid": 1960,
+   "referenceId": 1000002975021
+  },
+  {
+   "key": "Assemblé ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 6495,
+   "referenceId": 0
+  },
+  {
+   "key": "Niveau de ressort à gaz",
+   "values": [
+    "Niveau 1"
+   ],
+   "refPid": 7973,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "3XMK66W012"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "HK"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "img": "https://img.kwcdn.com/product/open/bba36e68ad46441eb2bc9cc104e88400-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/e127edc7eca349f284508c615da5fbda-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/3b6ee8772af84d59994ccaa1971e4995-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/9d7e46c097ce4fafabc32b3c7b416f5f-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/715926f163ff43c692027dc04877e3f3-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/9956c86fcfea4c73a719c29332a6a287-goods.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:Y8297",
+   "price": "138,73€",
+   "stock": 2
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 0,
+  "boutique_score": 0
+ },
+ "reviews": []
+}

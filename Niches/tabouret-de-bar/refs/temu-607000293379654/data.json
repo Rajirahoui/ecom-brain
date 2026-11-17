@@ -1,0 +1,134 @@
+{
+ "url": "https://www.temu.com/fr/tabouret-de-bar-moderne-vert-fonc%C3%A9-avec--pieds-pieds-r%C3%A9glables-chaise-haute-cadre-en-acier-zingu%C3%A9-coussin-de-si%C3%A8ge-en-tissu-pour-salon-bar-tabouret-d%C3%A9contract%C3%A9-40x32x64cm-g-607000293379654.html",
+ "goodsId": 607000293379654,
+ "name": "Tabouret de bar moderne vert foncé avec repose-pieds, pieds réglables, chaise haute, cadre en acier zingué, coussin de siège en tissu, pour salon, bar, tabouret décontracté 40x32x64cm",
+ "price": "70,75€",
+ "sold": 0,
+ "gallery": [
+  "https://img.kwcdn.com/product/open/ba2bd776a3f6454c935ab7631260d63b-goods.jpeg",
+  "https://img.kwcdn.com/product/open/57f608d5cb194964904febc687d475dd-goods.jpeg",
+  "https://img.kwcdn.com/product/open/6605962e98f14ef7aba4ad8425dc2f08-goods.jpeg",
+  "https://img.kwcdn.com/product/open/e42ce68f52694dc6ab63f3e924def276-goods.jpeg",
+  "https://img.kwcdn.com/product/open/9eb6e0cca13f442c90a1b21c1a13f812-goods.jpeg",
+  "https://img.kwcdn.com/product/open/9eb6e0cca13f442c90a1b21c1a13f812-goods.jpeg",
+  "https://img.kwcdn.com/product/open/9787e95bdfea47a683dc0c932400fe13-goods.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Métal"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Moderne"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Non"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Assemblé ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 6495,
+   "referenceId": 0
+  },
+  {
+   "key": "Niveau de ressort à gaz",
+   "values": [
+    "Niveau 3"
+   ],
+   "refPid": 7973,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "47MQG66270"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "HK"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "img": "https://img.kwcdn.com/product/open/badcbc5dc6294e4598f9b9a17d5b24c2-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/938ef1fa9f594a8db55a376681b5d137-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/0be57ab737ce4c77bbb83d0b688ec101-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/c3e550177b0f4be88088f4833a98e050-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/2b773fd7e8fe4be9a7f484e5ca7023c5-goods.jpeg"
+  },
+  {
+   "img": "https://img.kwcdn.com/product/open/a2d0e6e21c7142068e97584e2f7caa9d-goods.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:Y8321",
+   "price": "70,75€",
+   "stock": 2
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 13,
+  "boutique_score": 4.8
+ },
+ "reviews": []
+}

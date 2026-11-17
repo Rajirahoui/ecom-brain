@@ -1,0 +1,15 @@
+{
+ "goodsId": "609707834059573",
+ "total": 0,
+ "lus": 0,
+ "avis": [],
+ "similaires_ecartes": 8,
+ "urls": [
+  "https://www.temu.com/fr/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/info",
+  "https://www.temu.com/fr/api/bg/engels/reviews/similar/list",
+  "https://rewimg-eu.kwcdn.com/review-image/211a2a41644/0c003031-1164-44bb-a7b5-6f69cb9eb8c8_675x1200.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/211a2a41644/2f75bcd4-eb54-4931-b398-0907fbcff992_894x1192.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/21f0663c50/35240f49-43f1-4297-84f8-54e69eab6d80.jpeg"
+ ]
+}
