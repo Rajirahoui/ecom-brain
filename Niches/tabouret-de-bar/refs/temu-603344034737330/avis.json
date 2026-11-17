@@ -1,0 +1,26 @@
+{
+ "goodsId": "603344034737330",
+ "total": 1,
+ "lus": 1,
+ "avis": [
+  {
+   "id": "74379767444417714",
+   "score": 5,
+   "texte": "très jolie et",
+   "nom": "Myriam Cosme",
+   "date": "le 13 oct. 2025",
+   "variante": "Couleur",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/2066d90104/d53e18aa-fd6d-4712-8e96-deee80ddcd87.jpeg"
+   ],
+   "goodsId": "603344034737330"
+  }
+ ],
+ "similaires_ecartes": 0,
+ "urls": [
+  "https://www.temu.com/fr/api/bg/engels/reviews/similar/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/info",
+  "https://rewimg-eu.kwcdn.com/review-image/2066d90104/d53e18aa-fd6d-4712-8e96-deee80ddcd87.jpeg"
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "url": "https://www.temu.com/fr/lot-de-2-tabourets-de-bar-pivotants-rev%C3%AAtement-en-velours-hollandais-hauteur-r%C3%A9glable--matelass%C3%A9-et--pieds-confortables-g-603344034737330.html",
+ "goodsId": 603344034737330,
+ "name": "Lot de 2 Tabourets de Bar Pivotants, Revêtement en Velours Hollandais, Hauteur Réglable, Dossier Matelassé et Repose-Pieds Confortables",
+ "price": "158,49€",
+ "sold": "13 ventes",
+ "gallery": [
+  "https://img-eu.kwcdn.com/local-goods-img/2079f61f2c/04a753d0-df1f-47ee-acc9-8a01991a6e5d.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/2079f61f2c/67e56534-1b8d-45a1-86ce-ec9a3faa5640.jpeg",
+  "https://img-eu.kwcdn.com/local-goods-img/2079f61f2c/7b0f501d-2970-4cc3-b4ef-0e6d21a2d6e8.jpeg"
+ ],
+ "props": [
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Marque",
+   "values": [
+    "S AFSTAR"
+   ],
+   "refPid": 1960,
+   "referenceId": 110026395010
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "19503GXQ2"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "Zhejiang, China"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "text": "Spécifications :\nMatériau : Velours hollandais, Éponge, Métal\nDimensions globales : 45 x 50 x 97-117 cm (L x l x H)\nTaille du dossier : 43 x 34 cm (L x H)\nTaille du siège : 45 x 42 cm (L x l)\nÉpaisseur du siège : 10 cm\nHauteur du siège : 67-87 cm\nHauteur du repose-pieds : 24-44 cm\nDiamètre de la base : 42 cm\nHauteur de table adaptée : 89-110 cm\nCapacité de charge maximale : 150 kg\nPoids brut de 2 chaises : 22,5 kg\nAucun texte fourni pour la traduction\nContenu du colis :\n2 x Chaises de bar\n1 x Guide de l'utilisateur"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/2079f61f2c/04a753d0-df1f-47ee-acc9-8a01991a6e5d.jpeg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Couleur:Couleur",
+   "price": "158,49€",
+   "stock": 4
+  }
+ ],
+ "review": {
+  "num": 1,
+  "score": 5,
+  "boutique_num": 16073,
+  "boutique_score": 4.7
+ },
+ "reviews": [
+  {
+   "score": 5,
+   "texte": "très jolie et",
+   "nom": "Myriam Cosme",
+   "date": "le 13 oct. 2025",
+   "variante": "Couleur",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/2066d90104/d53e18aa-fd6d-4712-8e96-deee80ddcd87.jpeg"
+   ],
+   "goodsId": "603344034737330"
+  }
+ ]
+}
