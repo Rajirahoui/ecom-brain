@@ -83,6 +83,7 @@ Décors écartés : les scènes de terrasse, de jardin et de bord de mer. Les sc
 | D4 | Tabouret tissu gris clair réglable, dossier à 6 carrés (Temu 601099657140716), carrousel v2 | 2026-11-17 |
 | D7 | Tabouret simili cuir rouge matelassé, pied chromé réglable (Temu 601099625246036), carrousel v2 | 2026-11-17 |
 | D6 | Tabouret velours gris foncé à accoudoirs, réglable (Temu 601099657628589), carrousel v2 | 2026-11-17 |
+| D5 | Tabouret velours bleu à dossier haut, réglable (Temu 601099676112099), carrousel v2 | 2026-11-17 |
 
 > [!important] Rotation des décors, ordre de Raji du 2026-11-16
 > Chaque nouveau carrousel prend un décor **pas encore attribué** dans ce tableau. On ne réutilise un décor que lorsque les 27 ont tous servi une fois. Le décor sert aux images 1 et 12 du carrousel, l'île et la scène d'avis. Les autres images sont sur fond blanc.
