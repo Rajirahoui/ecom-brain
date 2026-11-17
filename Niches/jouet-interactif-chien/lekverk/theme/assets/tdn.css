@@ -289,3 +289,6 @@ body{background:var(--tdn-creme)}
   .tdn-ajout{grid-template-columns:38px 1fr auto;gap:10px;padding:14px 12px}
   .tdn-avis h2{font-size:34px}
 }
+/* Raji 17/11 : galerie de la fiche glissable au doigt (mobile), une photo à la fois */
+.tdn-galerie__vue{overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.tdn-galerie__vue::-webkit-scrollbar{display:none}

@@ -87,19 +87,6 @@
     </div>
   </div>
 </section>
-<style>
-  .tdn-note{display:inline-flex;align-items:center;gap:8px;margin:2px 0 14px;color:#171717;text-decoration:none;font-size:14px}
-  .tdn-note__etoiles{color:#315e49;font-size:17px;letter-spacing:2px}
-  .tdn-note span:last-child{text-decoration:underline;text-underline-offset:3px}
-  .tdn-note:hover span:last-child{color:#315e49}
-</style>
-<script>
-  document.addEventListener('click', function (e) {
-    var a = e.target.closest && e.target.closest('a[href="#avis-tildane"]'); if (!a) return;
-    var cible = document.getElementById('avis-tildane'); if (!cible) return;
-    e.preventDefault(); cible.scrollIntoView({ behavior: 'smooth', block: 'start' });
-  });
-</script>
 <script>
   (function () {
     var racine = document.currentScript.previousElementSibling;
@@ -138,6 +125,59 @@
     if (n) n.addEventListener('click', function () { aller(Math.min(vign.length - 1, courant() + 1)); });
     vue.addEventListener('scroll', function () { var i = courant(); vign.forEach(function (b, k) { b.setAttribute('aria-current', k === i ? 'true' : 'false'); }); }, { passive: true });
   })();
+</script>
+<style>
+  .tdn-note{display:inline-flex;align-items:center;gap:8px;margin:2px 0 14px;color:#171717;text-decoration:none;font-size:14px}
+  .tdn-note__etoiles{color:#315e49;font-size:17px;letter-spacing:2px}
+  .tdn-note span:last-child{text-decoration:underline;text-underline-offset:3px}
+  .tdn-note:hover span:last-child{color:#315e49}
+</style>
+<script>
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href="#avis-tildane"]'); if (!a) return;
+    var cible = document.getElementById('avis-tildane'); if (!cible) return;
+    e.preventDefault(); cible.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+</script>
+<script type="module">
+  // Raji 17/11 : « Ajouter au panier » ouvre le panier latéral au lieu de la page panier.
+  // Même mécanique que le product-form du thème (Horizon) : CartLinesUpdateEvent + /cart/add avec les sections du panier.
+  import { CartLinesUpdateEvent } from '@shopify/events';
+  import { fetchConfig } from '@theme/utilities';
+  const form = document.getElementById('tdn-achat');
+  if (form && typeof Theme !== 'undefined' && Theme.routes && Theme.routes.cart_add_url) {
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const bouton = form.querySelector('.tdn-acheter');
+      if (bouton) bouton.disabled = true;
+      const fd = new FormData(form);
+      const ids = [...document.querySelectorAll('cart-items-component')].map((c) => c.dataset.sectionId).filter(Boolean);
+      if (ids.length) fd.append('sections', ids.join(','));
+      const qte = Number(fd.get('quantity')) || 1;
+      const differe = CartLinesUpdateEvent.createPromise();
+      form.dispatchEvent(new CartLinesUpdateEvent({ action: 'add', context: 'product', lines: [{ merchandiseId: String(fd.get('id')), quantity: qte }], promise: differe.promise }));
+      const cfg = fetchConfig('javascript', { body: fd });
+      fetch(Theme.routes.cart_add_url, { ...cfg, headers: { ...cfg.headers, Accept: 'text/html' } })
+        .then((r) => r.json())
+        .then(async (rep) => {
+          const panier = await fetch(Theme.routes.cart_url + '.json', { credentials: 'same-origin' }).then((r) => r.json());
+          differe.resolve({ cart: CartLinesUpdateEvent.createCartFromAjaxResponse(panier), detail: { items: panier.items, source: 'tdn-produit', sourceId: 'tdn-achat', itemCount: qte, sections: rep.sections, didError: Boolean(rep.status) } });
+          if (rep.status) alert(rep.description || rep.message || "Impossible d'ajouter ce produit au panier.");
+          if (!rep.status) {
+            // bulle du panier de l'en-tête Tildane (rendue côté serveur) + ouverture du panier latéral
+            document.querySelectorAll('a[href="' + Theme.routes.cart_url + '"][aria-label^="Panier"]').forEach((lien) => {
+              let bulle = lien.querySelector('.tdn-header__bulle');
+              if (!bulle) { bulle = document.createElement('span'); bulle.className = 'tdn-header__bulle'; lien.appendChild(bulle); }
+              bulle.textContent = panier.item_count; lien.setAttribute('aria-label', 'Panier (' + panier.item_count + ')');
+            });
+            const tiroir = document.querySelector('theme-drawer#cart-drawer');
+            setTimeout(() => { if (tiroir && typeof tiroir.open === 'function' && !tiroir.isOpen) tiroir.open(); }, 150);
+          }
+        })
+        .catch((err) => { differe.reject(err); form.submit(); })
+        .finally(() => { if (bouton) bouton.disabled = false; });
+    });
+  }
 </script>
 {% schema %}
 {
