@@ -1,0 +1,23 @@
+{
+ "goodsId": "604338034413834",
+ "total": 1,
+ "lus": 1,
+ "avis": [
+  {
+   "id": "74663611062063370",
+   "score": 4,
+   "texte": "",
+   "nom": "ir***ki",
+   "date": "le 28 juin 2026",
+   "variante": "Gris / 45,5 x 48 x 101 cm",
+   "photos": [],
+   "goodsId": "604338034413834"
+  }
+ ],
+ "similaires_ecartes": 0,
+ "urls": [
+  "https://www.temu.com/fr/api/bg/engels/reviews/similar/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/info"
+ ]
+}

@@ -1,0 +1,197 @@
+{
+ "url": "https://www.temu.com/fr/ensemble-de-2-tabourets-de-bar--en-m%C3%A9tal-peint-antirouille-et-antid%C3%A9rapants-tabouret-de-comptoir-chaise-rembourr%C3%A9e-cuisine-balcon-bar-moderne-46-2-59-8-96-5cm-g-609572542605789.html",
+ "goodsId": 609572542605789,
+ "name": "Ensemble de 2 tabourets de bar stables en métal peint, antirouille et antidérapants, tabouret de comptoir, chaise rembourrée, cuisine, balcon, bar moderne 46.2*59.8*96.5Cm",
+ "price": "106,35€",
+ "sold": 0,
+ "gallery": [
+  "https://img-eu.kwcdn.com/local-goods-img/35631d7f/74fa67cc-4236-421c-816f-845491ebee49/3310c6ea3c907467c2c70ede13698d95.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/9a14f213/42bd4220-dccd-43bf-a125-566e26aa390d/28d9048684cc9f14ee7c9f68a2b95dee.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/22fc6786/b7d68bde-4ceb-429c-9743-8bcec24c799f/0a97a3dae6a1b11d4dbc53e3839b6d3b.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/bfcc5797/dbe31577-c928-4f5c-9143-87afbe6e03bc/0e87ede86dba20cd988a881fe82bac54.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/e4236d0c/99b178e8-9364-459c-9875-5cd9822d2fed/d40d18305bd80ee33d8ea163215a8c0c.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/6e745c13/95ede24d-85e9-4a71-b914-2874b3e8a387/5021a4501c1cd74e8675a1ab0c2c2150.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/b5a02fc2/6cb85eb8-2826-4472-83f9-325bcbf6c0e1/c7b8815d457f63a8473742b37f7c555c.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/1e611353/10cfa975-6414-4bf5-a45c-7c599c5f8903/8ffd43640d196c55566066ca4f728b12.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/38cac1c/1dc1a21e-8f18-4775-aa34-7cb70c65b7cc/7efb52c081462392406fecaf2030f6ba.jpeg.a.jpg",
+  "https://img-eu.kwcdn.com/local-goods-img/4befdb38/73018bd5-a4a6-45ae-a02b-a3c62c2f5c47/a98ad2d94a72345c0fa346326de53810.jpeg.a.jpg"
+ ],
+ "props": [
+  {
+   "key": "Matériau",
+   "values": [
+    "Autre matériel",
+    "Panneau à base de bois"
+   ],
+   "refPid": 121,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/9ced962c-8099-4fce-b22a-4a2e77262854.png.slim.png"
+  },
+  {
+   "key": "Forme",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 134,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Matériau du siège",
+   "values": [
+    "Faux cuir"
+   ],
+   "refPid": 684,
+   "referenceId": 0
+  },
+  {
+   "key": "Caractéristiques du tabouret de bar",
+   "values": [
+    "Ajustable"
+   ],
+   "refPid": 685,
+   "referenceId": 0
+  },
+  {
+   "key": "Matériau du cadre",
+   "values": [
+    "Métal"
+   ],
+   "refPid": 186,
+   "referenceId": 0
+  },
+  {
+   "key": "Style",
+   "values": [
+    "Contemporain"
+   ],
+   "refPid": 19,
+   "referenceId": 0,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/8ebd2324-c399-4e0a-b8b0-c3aa01dbd229.png.slim.png"
+  },
+  {
+   "key": "Mode d'alimentation",
+   "values": [
+    "Utilisation sans électricité"
+   ],
+   "refPid": 1561,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Contenir des matériaux en bois ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 4102,
+   "referenceId": 0,
+   "important": 1,
+   "enhanceDisplay": 1,
+   "enhanceIcon": "https://aimg.kwcdn.com/upload_aimg/temu/4f6a8c00-e854-4354-b832-cadfc51e0389.png.slim.png"
+  },
+  {
+   "key": "Espèces d'arbres",
+   "values": [
+    "Bois dur"
+   ],
+   "refPid": 4097,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Type de formation de bois",
+   "values": [
+    "Autre"
+   ],
+   "refPid": 4098,
+   "referenceId": 0,
+   "important": 1
+  },
+  {
+   "key": "Propriétés de la batterie",
+   "values": [
+    "Sans batterie"
+   ],
+   "refPid": 2153,
+   "referenceId": 0
+  },
+  {
+   "key": "Assemblé ou non",
+   "values": [
+    "Oui"
+   ],
+   "refPid": 6495,
+   "referenceId": 0
+  },
+  {
+   "key": "Référence",
+   "values": [
+    "13M2K8QQ96"
+   ],
+   "copyable": 1,
+   "customProperty": 2
+  },
+  {
+   "key": "Origine",
+   "values": [
+    "Guangdong, China"
+   ],
+   "customProperty": 3
+  }
+ ],
+ "detail": [
+  {
+   "text": "2 Matériau et traitement : Ce tabouret de bar combine avec maestria des matériaux naturels au charme industriel. Le dossier est composé d'un cadre en bois massif avec un motif de rotin tressé pour une allure chaleureuse. Le siège est rembourré d'un tissu Chenille doux, tandis que le cadre est fabriqué en métal lacé robuste - durable, antirouille et facile à entretenir.\nDesign & Ergonomie : Le design moderne sans accoudoirs permet de gagner de l'espace et facilite le rangement sous le comptoir. Le dossier ergonomique et le coussin de siège rembourré offrent un confort élevé même pendant les périodes de sédentarité plus longues. La construction métallique stable assure une position stable sur tout type de sol.\nStyle & Design : Cette chaise est conçue dans un style contemporain, ce qui la fait s'intégrer facilement à divers styles de design - du scandinave et japonais au industriel. Le schéma de couleurs neutres du bois clair, du blanc et du noir la rendent un meuble polyvalent qui attire l'œil dans la cuisine, ainsi que dans les cafés ou les bars.\nEmballage et Installation : Emballage pratique : Vous recevez 2 chaises dans un seul paquet, ce qui simplifie l'assemblage et la livraison. Idéal pour une utilisation dans les bars à domicile, les salles à manger, les serres d'hiver ou les salles commerciales. Un meuble de rangement fonctionnel et esthétiquement agréable qui répond aux plus hautes normes."
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/667b88b3/2ae765c9-8c62-4ad6-8590-4acda7eeebcf/28d9048684cc9f14ee7c9f68a2b95dee.jpeg.a.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/45da361e/56a44c04-6efe-4474-84bc-8a65ca4de39f/0a97a3dae6a1b11d4dbc53e3839b6d3b.jpeg.a.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/1d761883/cdcada8a-4304-4135-818e-8c788f880f9a/d40d18305bd80ee33d8ea163215a8c0c.jpeg.a.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/395e990e/0cf4d4d3-4afa-40e4-8225-189cd6c71000/c7b8815d457f63a8473742b37f7c555c.jpeg.a.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/f1216c60/401ccc45-6911-4be1-9fcf-7e3a2a75c6d3/0e87ede86dba20cd988a881fe82bac54.jpeg.a.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/25cacde7/37ff25b7-9e48-48bb-8341-d6e042d49d09/7efb52c081462392406fecaf2030f6ba.jpeg.a.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/a1cfb2c2/d1347054-e233-453e-969d-37638242f89e/3310c6ea3c907467c2c70ede13698d95.jpeg.a.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/e97f47ab/f480e19b-c218-4141-8a4b-120abc39f8c9/a98ad2d94a72345c0fa346326de53810.jpeg.a.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/f9bd677e/cc065da4-850c-4a92-9ebf-32fd83d30265/5021a4501c1cd74e8675a1ab0c2c2150.jpeg.a.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/716772a6/e23fcbc9-e464-4cc9-9ead-07082dae598f/8ffd43640d196c55566066ca4f728b12.jpeg.a.jpg"
+  },
+  {
+   "img": "https://img-eu.kwcdn.com/local-goods-img/a2715afc/0a47627e-b09a-45ca-a4cc-287ffdbf37e9/bdd9df69a7ccf512ef977a253d1d687c.jpeg.a.jpg"
+  }
+ ],
+ "sku": [
+  {
+   "spec": "Articles:Ivoire + Chenille-2",
+   "price": "106,35€",
+   "stock": 53
+  }
+ ],
+ "review": {
+  "num": 0,
+  "score": 0,
+  "boutique_num": 571,
+  "boutique_score": 4.4
+ },
+ "reviews": []
+}

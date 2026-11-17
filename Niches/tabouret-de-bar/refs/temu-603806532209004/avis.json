@@ -1,0 +1,50 @@
+{
+ "goodsId": "603806532209004",
+ "total": 3,
+ "lus": 3,
+ "avis": [
+  {
+   "id": "74813788435548524",
+   "score": 5,
+   "texte": "mükemmel spor ve çok konforlu. oturma kısmı gayet geniş. çok memnun oldum. montaj da çok kolay. sorunsuz teslimat yapıldı. üç gün içinde teslim edildi. süper",
+   "nom": "do***70",
+   "date": "le 11 nov. 2026",
+   "variante": "Gris Clair / 49 x 53 x 93 cm",
+   "photos": [],
+   "goodsId": "603806532209004"
+  },
+  {
+   "id": "74615059426347372",
+   "score": 5,
+   "texte": "Bonne qualité, assise confortable, très jolies chaises",
+   "nom": "ma***17",
+   "date": "le 15 mai 2026",
+   "variante": "Gris Clair / 49 x 53 x 93 cm",
+   "photos": [],
+   "goodsId": "603806532209004"
+  },
+  {
+   "id": "74655589019453804",
+   "score": 5,
+   "texte": "correspond à la description. montage facile et notice tres clair. emballage tres soigné.",
+   "nom": "Laetitia Caubet",
+   "date": "le 20 juin 2026",
+   "variante": "Gris Clair / 49 x 53 x 93 cm",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/2123a63070/05b10d22-dd69-41ff-91a5-dcef64f89a16.jpeg",
+    "https://rewimg-eu.kwcdn.com/review-image/2123a63070/8ef932f5-a0f9-40ac-8b5b-691dda2387b1.jpeg",
+    "https://rewimg-eu.kwcdn.com/review-image/2123a63070/1c2886c7-272a-4f80-9c25-4cc82f687aad.jpeg"
+   ],
+   "goodsId": "603806532209004"
+  }
+ ],
+ "similaires_ecartes": 0,
+ "urls": [
+  "https://www.temu.com/fr/api/bg/engels/reviews/similar/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/info",
+  "https://rewimg-eu.kwcdn.com/review-image/2123a63070/8ef932f5-a0f9-40ac-8b5b-691dda2387b1.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/2123a63070/1c2886c7-272a-4f80-9c25-4cc82f687aad.jpeg",
+  "https://rewimg-eu.kwcdn.com/review-image/2123a63070/05b10d22-dd69-41ff-91a5-dcef64f89a16.jpeg"
+ ]
+}
