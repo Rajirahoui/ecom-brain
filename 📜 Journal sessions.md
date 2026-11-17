@@ -67,7 +67,13 @@ updated: 2026-11-16
 - **Tous les carrousels en automatique** (« ok parfait, tu peux faire tous les carrousels, en automatique ») :
   - Le noir pivotant (D1) et le vert losanges (D11), prêts depuis le 16-11, sont mis en ligne sur leur fiche d'origine (12 images chacun, vérifiés en ligne).
   - Lot des 30 autres modèles lancé : un agent par modèle, 3 à la fois, selon le brief `Niches/tabouret-de-bar/assets/carrousels/_brief-agent-carrousel-v2.md`. Suivi dans `_production-v2.md`, même dossier.
-  - Raji n'a pas répondu sur les cas sans avis ou sans vue de dos. J'ai appliqué ce que je lui avais proposé : une 2e photo en situation à la place de la carte, et pas de dos inventé.
+  - Raji a confirmé les deux règles : « sur ceux sans avis n'en mets pas, et pour le dos pas de dos inventé, une autre position ».
+  - Vers 11 h 33, ChatGPT web a saturé dans le Chrome du robot : 13 onglets bloqués, plus aucun composeur. Codex est devenu le moteur principal, et j'ai fermé les onglets bloqués.
+  - À 12 h 37, Codex et ChatGPT web ont tous deux atteint leur quota d'images. Retour annoncé de Codex vers 22 h 25.
+  - 12 modèles du lot sont en ligne, ce qui fait 17 carrousels v2 sur 35 avec les 5 d'avant :
+    - bleu, gris à accoudoirs, rouge, industriel, marron, bois blanc ;
+    - plastique ajouré, velours noir 60 cm, coque beige, simili noir ajouré, métal empilable, rotin.
+  - Le simili gris chromé est arrêté à 5 images sur 12. Suivi : `Niches/tabouret-de-bar/assets/carrousels/_production-v2.md`.
 - **Prochaine étape** : avis de Raji sur les deux fiches, puis carrousels v2 pour les autres produits. Il reste à faire : la carte d'avis 12 du vert et du noir, les décors suivants de la bibliothèque, et l'image 1 propre à chaque copie.
 
 ## [2026-11-16] — Tabouret de bar : le vrai carrousel, gabarit de 12 images, crème puis vert (soir, Mac)
