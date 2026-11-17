@@ -1,0 +1,89 @@
+{
+ "goodsId": "603678555622120",
+ "total": 7,
+ "lus": 7,
+ "avis": [
+  {
+   "id": "74653647023166148",
+   "score": 4,
+   "texte": "توصيل سريع وسهل التركيب\nحجم وطول مناسبين\nآمل أن يكون متين",
+   "nom": "Oula Fa",
+   "date": "le 19 juin 2026",
+   "variante": "Noir / 1 Pièce",
+   "photos": [],
+   "goodsId": "603608443638468"
+  },
+  {
+   "id": "74688430470124228",
+   "score": 5,
+   "texte": "It's Beautiful and comfortable to sit in…",
+   "nom": "Annita Murdock",
+   "date": "le 20 juil. 2026",
+   "variante": "Noir / 1 Pièce",
+   "photos": [],
+   "goodsId": "603608443638468"
+  },
+  {
+   "id": "74661016465625796",
+   "score": 5,
+   "texte": "Sehr schöner Hocker",
+   "nom": "Astrid Grauke",
+   "date": "le 25 juin 2026",
+   "variante": "Vert foncé / 1 Pièce",
+   "photos": [],
+   "goodsId": "603608443638468"
+  },
+  {
+   "id": "74745746540253892",
+   "score": 5,
+   "texte": "",
+   "nom": "F'A '",
+   "date": "le 10 sept. 2026",
+   "variante": "Noir / 1 Pièce",
+   "photos": [
+    "https://rewimg-eu.kwcdn.com/review-image/2115234276c/9b5223d4-5610-43fe-867e-14f7d73c5727_675x1200.jpeg"
+   ],
+   "goodsId": "603608443638468"
+  },
+  {
+   "id": "74754924868588228",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "Katya Boyko",
+   "date": "le 19 sept. 2026",
+   "variante": "Vert foncé / 1 Pièce",
+   "photos": [],
+   "goodsId": "603608443638468"
+  },
+  {
+   "id": "74714078202876612",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "sy***us",
+   "date": "le 13 août 2026",
+   "variante": "Rose / 1 Pièce",
+   "photos": [],
+   "goodsId": "603608443638468"
+  },
+  {
+   "id": "74628332754358980",
+   "score": 5,
+   "texte": "",
+   "original": "",
+   "nom": "Vanessa Oberländer",
+   "date": "le 27 mai 2026",
+   "variante": "Gris foncé / 1 Pièce",
+   "photos": [],
+   "goodsId": "603608443638468"
+  }
+ ],
+ "similaires_ecartes": 10,
+ "urls": [
+  "https://www.temu.com/fr/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/info",
+  "https://www.temu.com/fr/api/bg/engels/reviews/similar/list",
+  "https://rewimg-eu.kwcdn.com/review-image/2115234276c/9b5223d4-5610-43fe-867e-14f7d73c5727_675x1200.jpeg"
+ ]
+}

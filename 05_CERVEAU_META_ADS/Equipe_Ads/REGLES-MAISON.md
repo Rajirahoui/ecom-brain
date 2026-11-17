@@ -25,6 +25,7 @@ Ce sont les règles apprises en produisant des centaines de pubs. Tu peux en ajo
 - **Voix naturelles** (ElevenLabs) : une seule prise avec des balises d'émotion, stabilité 3 à 10 %, similarité 91 à 96 %. Jamais de voix accélérée artificiellement.
 - **Pas de silences** : 0,35 s maximum entre deux phrases. Un texte court donne une pub plus courte, jamais étirée.
 - **Volume** : -14 LUFS à l'export. La musique reste sous la voix.
+- **Le mannequin homme à l'image = SA voix d'homme** (Raji, 17-11) : dans toute créa où notre homme apparaît (homme B, créas 3 à 8), la voix off est une voix d'homme qui lui correspond (âge, timbre), jamais une voix de femme, même si la source avait une femme. Une seule voix d'homme pour lui, la même d'une créa à l'autre, et la même que celle qu'il a quand il parle face caméra.
 
 ## 5. Sous-titres (vidéo 9:16)
 - Style adulte et propre : Montserrat Bold (~56 px sur 1080 de large), blanc avec contour noir, mot prononcé en jaune `#FFD43B`, 3 à 5 mots par ligne, 2 lignes au plus.
