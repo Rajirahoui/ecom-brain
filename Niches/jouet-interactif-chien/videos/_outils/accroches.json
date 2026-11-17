@@ -19,7 +19,8 @@
       "[warmly] Le cadeau de Noël qui ne finira pas au fond d'un placard.",
       "[curious] Votre enfant réclame la tablette dès qu'il rentre ? Regardez ça.",
       "[playfully] N'achetez pas ça… sauf si vous voulez vingt minutes de calme."
-    ]
+    ],
+    "ecartee": 1
   },
   "B003": {
     "voix": "Max - Charismatic & Friendly",
