@@ -1,0 +1,33 @@
+{
+ "goodsId": "604074430809776",
+ "total": 2,
+ "lus": 2,
+ "avis": [
+  {
+   "id": "74745121672840880",
+   "score": 4,
+   "texte": "Identique à la photo , à un poids satisfaite",
+   "nom": "Vivi",
+   "date": "le 10 sept. 2026",
+   "variante": "Or,Transparent / Métal,Plastique",
+   "photos": [],
+   "goodsId": "604074430809776"
+  },
+  {
+   "id": "74684150568765104",
+   "score": 4,
+   "texte": "Jolie\nOn verra si c’est solide",
+   "nom": "Marie Ben",
+   "date": "le 16 juil. 2026",
+   "variante": "Or,Transparent / Métal,Plastique",
+   "photos": [],
+   "goodsId": "604074430809776"
+  }
+ ],
+ "similaires_ecartes": 0,
+ "urls": [
+  "https://www.temu.com/fr/api/bg/engels/reviews/similar/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/list",
+  "https://www.temu.com/fr/api/bg/engels/reviews/info"
+ ]
+}
