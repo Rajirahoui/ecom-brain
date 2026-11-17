@@ -1,5 +1,10 @@
-# Guide « quelle hauteur d'assise » pour le tabouret tissu gris clair, réglable de 62 à 84 cm (Temu 601099657140716).
-# Silhouette = masque de 06-profil.png ; colonne raccourcie pour l'assise basse.
+# Guide « quelle hauteur d'assise » pour le tabouret simili cuir marron cognac capitonné, assise FIXE à 66,5 cm (Temu 601102599222829).
+# Copie de ../../tabouret-tissu-lin-gris-clair-v2/_travail/guide_hauteurs.py, dans sa version « hauteur fixe » à quatre pieds
+# de ../../tabouret-plastique-noir-ajoure-65-cm-v2/_travail/guide_hauteurs.py : un seul panneau, recentré sur la planche, celui de l'îlot.
+# 66,5 cm + 25 à 30 cm = un îlot de 90 à 95 cm (le plan conseillé de la fiche). Pas de table haute de 105 cm (38,5 cm d'écart).
+# Silhouette = masque de 06-profil.png, entière : pas de colonne à raccourcir (quatre pieds, pas de vérin).
+# Masque en deux parties : au-dessus du bas de l'assise, remplissage depuis les coins (dossier et assise pleins) ;
+# en dessous, seuil (le blanc enfermé entre les pieds, le repose-pieds et l'assise reste vide).
 import sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 FONTS = sys.argv[1]; SRC = sys.argv[2]; OUT = sys.argv[3]
@@ -12,7 +17,10 @@ def D(s, w='Regular'):
     except Exception: pass
     return f
 
-# --- silhouette
+# --- silhouette : SEAT = dessus de l'assise à l'avant, COUPE = bas du coussin d'assise, mesurés sur 06-profil.png
+#     (balayage des lignes non blanches). À remplir une fois l'image générée : le script refuse de tourner sans.
+SEAT, COUPE = None, None
+assert SEAT and COUPE, 'mesurer SEAT et COUPE sur 06-profil.png'
 src = Image.open(SRC).convert('RGB'); W, H = src.size; px = src.load()
 ff = src.copy()
 for c in [(0, 0), (W - 1, 0), (0, H - 1), (W - 1, H - 1)]:
@@ -20,25 +28,12 @@ for c in [(0, 0), (W - 1, 0), (0, H - 1), (W - 1, H - 1)]:
 fp = ff.load(); m = Image.new('L', (W, H), 0); mp = m.load()
 for y in range(H):
     for x in range(W):
-        if fp[x, y] != (255, 0, 255): mp[x, y] = 255
-m = m.filter(ImageFilter.MedianFilter(5))
-bb = m.getbbox(); TOP, SOL = bb[1], 1228          # sol = bas du socle (mesuré sur 06-profil.png)
-SEAT = 370                                         # dessus de l'assise
-K = (SOL - SEAT) / 84.0                            # px par cm : la photo = assise au plus haut
-
-# Colonne seule, sans levier ni repose-pieds : 645-820 (sous le levier) puis 905-1075 (sous le repose-pieds).
-ZONES = [(645, 820), (905, 1075)]
-def silhouette(assise_cm):
-    retire = int(round((84 - assise_cm) * K))
-    morceaux, debut = [], TOP
-    for a, b in ZONES:
-        if retire <= 0: break
-        r = min(retire, b - a)
-        morceaux.append(m.crop((0, debut, W, a))); debut = a + r; retire -= r
-    morceaux.append(m.crop((0, debut, W, SOL + 1)))
-    out = Image.new('L', (W, sum(x.height for x in morceaux)), 0); y = 0
-    for x in morceaux: out.paste(x, (0, y)); y += x.height
-    return out, SEAT - TOP
+        if y < COUPE:
+            if fp[x, y] != (255, 0, 255): mp[x, y] = 255
+        elif min(px[x, y]) < 200: mp[x, y] = 255
+m = m.filter(ImageFilter.MedianFilter(3))
+bb = m.getbbox(); TOP = bb[1]
+sil = m.crop(bb); seat_off = SEAT - TOP
 
 # --- planche
 S = 1254; img = Image.new('RGB', (S, S), CREME); d = ImageDraw.Draw(img)
@@ -59,32 +54,33 @@ def label(x, y, txt, f=None, ancre='m'):
     d.rectangle([xx - 8, y - 20, xx + w + 8, y + 20], fill=CREME)
     d.text((xx, y - 19), txt, font=f, fill=NOIR)
 
-def panneau(x0, x1, plan_cm, assise_cm, plage_assise, titre, sous_titre):
+def panneau(x0, x1, plan_cm, assise_cm, txt_assise, txt_plan, titre, sous_titre):
     d.line([(x0, FLOOR), (x1, FLOOR)], fill=NOIR, width=6)
-    sil, seat_off = silhouette(assise_cm)
     sc = (assise_cm * g) / (sil.height - seat_off)
-    sil = sil.resize((int(sil.width * sc), int(sil.height * sc)), Image.LANCZOS)
-    sil = sil.crop(sil.getbbox())
-    sx = x0 + 20; sy = FLOOR - sil.height
-    img.paste(Image.new('RGB', sil.size, NOIR), (sx, sy), sil)
-    seat_y = FLOOR - assise_cm * g; front = sx + sil.width
+    s2 = sil.resize((max(1, int(sil.width * sc)), int(sil.height * sc)), Image.LANCZOS)
+    s2 = s2.crop(s2.getbbox())
+    sx = x0 + 40; sy = FLOOR - s2.height
+    img.paste(Image.new('RGB', s2.size, NOIR), (sx, sy), s2)
+    seat_y = FLOOR - assise_cm * g; front = sx + s2.width
     top_y = FLOOR - plan_cm * g
     slab_x = min(front + 190, x1 - 100)   # le comptoir reste dans le panneau
     d.rectangle([slab_x, top_y, slab_x + 60, FLOOR], fill=NOIR)
     d.rectangle([front - 40, top_y, slab_x + 60, top_y + 16], fill=NOIR)
     xg = (front + slab_x) // 2
-    tirets_v(xg, seat_y, FLOOR); label(xg, (seat_y + FLOOR) / 2, plage_assise, D(24, 'SemiBold'))
+    tirets_v(xg, seat_y, FLOOR); label(xg, (seat_y + FLOOR) / 2, txt_assise, D(24, 'SemiBold'))
     tirets_v(xg, top_y + 16, seat_y); label(xg, (top_y + 16 + seat_y) / 2, '25 à 30 cm', D(24, 'SemiBold'))
     xp = x1 - 22
-    tirets_v(xp, top_y, FLOOR); label(xp, top_y - 34, f'{plan_cm} cm', ancre='r')
+    tirets_v(xp, top_y, FLOOR); label(xp, top_y - 34, txt_plan, ancre='r')
     d.rectangle([x0, 932, x1, 1010], fill=NOIR)
     f1 = G(40); f2 = D(26)
     d.text((x0 + 28, 944), titre, font=f1, fill=CREME)
     w = d.textlength(sous_titre, font=f2); d.text((x1 - 28 - w, 956), sous_titre, font=f2, fill=CREME)
 
-panneau(50, 602, 90, 64, '62 à 65 cm', 'Îlot', "plan d'environ 90 cm")
-panneau(652, 1204, 105, 78, '75 à 80 cm', 'Table haute', "plan d'environ 105 cm")
-centre('Ce tabouret se règle de 62 à 84 cm : il convient aux deux.', 1030, D(28, 'Medium'))
+# Un seul panneau, recentré : même largeur que ceux du gris (552 px), plus 60 px pour l'étiquette « 90 à 95 cm ».
+# Plan dessiné à 93 cm (milieu de 90 à 95) : 26,5 cm au-dessus de l'assise.
+LP = 612; X0 = (S - LP) // 2
+panneau(X0, X0 + LP, 93, 66.5, '66,5 cm', '90 à 95 cm', 'Îlot', "plan de 90 à 95 cm")
+centre('Assise fixe à 66,5 cm : pour un îlot de 90 à 95 cm.', 1030, D(28, 'Medium'))
 # logo de la boutique, comme dans l'en-tête du thème (.logo2) : LE / Tabouret / DE BAR
 def espace(txt, f, y, track):
     w = sum(d.textlength(c, font=f) for c in txt) + track * (len(txt) - 1); x = (S - w) / 2

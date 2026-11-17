@@ -1,16 +1,20 @@
-# Trace les cotes fournisseur (Temu 601099657140716, refs/5-cotes-fournisseur.jpg = galerie/04.jpg) sur la base générée 03-cotes-base.png.
-# Valeurs du fournisseur : dossier 32 cm au-dessus de l'assise, assise 44 cm de large, assise de 62 à 84 cm du sol,
-# hauteur totale 93 à 114 cm, socle 39 cm. Pas de profondeur d'assise (37 cm) : elle ne se lit pas de face.
+# Trace les cotes fournisseur (Temu 601102599222829, refs/5-cotes-fournisseur.jpg = galerie/03.jpg) sur la base générée 03-cotes-base.png.
+# Copie de ../../tabouret-plastique-noir-ajoure-65-cm-v2/_travail/cotes.py (quatre pieds, cote au sol oblique), elle-même issue du gris.
+# Valeurs du fournisseur : dossier 32,5 cm au-dessus de l'assise, dossier 43 cm de large, assise 46 cm de large, assise fixe à 66,5 cm
+# du sol, hauteur totale 98 cm, 41 cm au sol entre les deux pieds avant.
+# Pas de profondeur d'assise (39,5 cm), de profondeur hors tout (50 cm) ni d'épaisseur du coussin (9 cm) : illisibles de face.
+# Coordonnées à mesurer sur la base (balayage des lignes non blanches) avant de lancer : haut du dossier (HAUT), dessus de l'assise
+# à l'avant (ASSISE), bas du pied avant le plus proche des verticales (SOL), bords du dossier et de l'assise, bas des deux pieds avant.
 from PIL import Image, ImageDraw, ImageFont
-import sys
+import sys, math
 base = Image.open(sys.argv[1]).convert('RGB')
 d = ImageDraw.Draw(base)
 F = ImageFont.truetype('/System/Library/Fonts/Avenir Next.ttc', 34, index=5)  # Medium
 C = (34, 34, 34); LW = 2
-SOL = 1120
+SOL = HAUT = ASSISE = None   # à mesurer sur la base générée
+assert SOL and HAUT and ASSISE, 'mesurer les coordonnées sur _travail/03-cotes-base.png'
 
 def tirets(x1, y1, x2, y2, dash=9, gap=7):
-    import math
     L = math.hypot(x2 - x1, y2 - y1); n = 0.0
     while n < L:
         a = n / L; b = min(n + dash, L) / L
@@ -28,23 +32,32 @@ def verticale(x, y1, y2, txt, tick=14):
     d.line([(x - tick, y2), (x + tick, y2)], fill=C, width=LW)
     etiquette(x, (y1 + y2) / 2, txt)
 
-def horizontale(x1, x2, y, txt, tick=14, fond=True):
+def horizontale(x1, x2, y, txt, tick=14):
     d.line([(x1, y), (x2, y)], fill=C, width=LW)
     d.line([(x1, y - tick), (x1, y + tick)], fill=C, width=LW)
     d.line([(x2, y - tick), (x2, y + tick)], fill=C, width=LW)
-    if fond: etiquette((x1 + x2) / 2, y, txt)
+    etiquette((x1 + x2) / 2, y, txt)
+
+def oblique(p1, p2, txt, decal=50, tick=14):
+    # cote parallèle au segment p1-p2 (au sol), décalée vers le bas, avec lignes de rappel depuis les pieds
+    dx, dy = p2[0] - p1[0], p2[1] - p1[1]; L = math.hypot(dx, dy)
+    nx, ny = -dy / L, dx / L
+    if ny < 0: nx, ny = -nx, -ny
+    a = (p1[0] + nx * decal, p1[1] + ny * decal); b = (p2[0] + nx * decal, p2[1] + ny * decal)
+    tirets(p1[0] + nx * 10, p1[1] + ny * 10, a[0] + nx * 8, a[1] + ny * 8)
+    tirets(p2[0] + nx * 10, p2[1] + ny * 10, b[0] + nx * 8, b[1] + ny * 8)
+    d.line([a, b], fill=C, width=LW)
+    for p in (a, b):
+        d.line([(p[0] - nx * tick, p[1] - ny * tick), (p[0] + nx * tick, p[1] + ny * tick)], fill=C, width=LW)
+    etiquette((a[0] + b[0]) / 2, (a[1] + b[1]) / 2, txt)
 
 
-# 32 cm : hauteur du dossier au-dessus de l'assise
-tirets(180, 168, 320, 168); tirets(180, 465, 292, 465); verticale(196, 168, 465, '32 cm')
-# 44 cm : largeur de l'assise, sur la face avant
-horizontale(322, 748, 566, '44 cm')
-# 62 à 84 cm : hauteur d'assise
-tirets(748, 540, 840, 540); verticale(848, 540, SOL, '62 à 84 cm')
-# 93 à 114 cm : hauteur totale
-tirets(640, 168, 1010, 168); verticale(1018, 168, SOL, '93 à 114 cm')
-# 39 cm : socle
-tirets(329, 1070, 329, 1180); tirets(689, 1070, 689, 1180); horizontale(329, 689, 1170, '39 cm')
-# sol
-tirets(180, SOL, 1018, SOL, dash=4, gap=8)
+
+# Tracés à placer une fois les coordonnées mesurées (modèle : ../../tabouret-plastique-noir-ajoure-65-cm-v2/_travail/cotes.py) :
+# 32,5 cm : verticale à gauche du dossier, de HAUT à ASSISE ;
+# 43 cm   : horizontale sur le haut du dossier, si les bords se lisent ;
+# 46 cm   : horizontale sous le rebord avant de l'assise ;
+# 66,5 cm : verticale à droite, de ASSISE à SOL ;
+# 98 cm   : verticale à droite, de HAUT à SOL ;
+# 41 cm   : oblique au sol entre les deux pieds avant.
 base.save(sys.argv[2])
