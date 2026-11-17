@@ -8,9 +8,9 @@ created: 2026-11-17
 
 Le 17-11, Raji a validé le carrousel test (gris clair) et demandé tous les carrousels « en automatique ». Chaque modèle en ligne reçoit un carrousel de 12 images sur le gabarit crème, mis sur sa fiche d'origine. Les copies passent après tous les originaux : elles gardent les images 2 à 12 de l'original et ne changent que l'image 1, avec un autre décor.
 
-Le brief des agents (un agent par modèle, 3 en même temps) reprend le kit du gris (`tabouret-tissu-lin-gris-clair-v2/_travail/`). Décisions appliquées sans redemander :
-- pas d'avis utilisable : l'image 12 devient une 2e photo en situation, sans texte ;
-- pas de vue de dos réelle : les images 9 et 10 deviennent deux vues qui existent dans les photos réelles ;
+Le brief des agents (un agent par modèle, 3 en même temps) reprend le kit du gris (`tabouret-tissu-lin-gris-clair-v2/_travail/`). Règles de Raji (17-11) : « sur ceux sans avis n'en mets pas, et pour le dos pas de dos inventé, une autre position ».
+- pas d'avis utilisable : ni avis ni carte, l'image 12 devient une 2e photo en situation, sans texte ;
+- pas de vue de dos réelle : les images 9 et 10 montrent deux autres positions du tabouret, visibles sur les vraies photos, jamais le dos ;
 - hauteur fixe : un seul panneau dans le guide des hauteurs.
 
 ## Déjà en ligne avant le lot
