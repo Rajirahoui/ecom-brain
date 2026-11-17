@@ -22,17 +22,22 @@ for y in range(H):
     for x in range(W):
         if fp[x, y] != (255, 0, 255): mp[x, y] = 255
 m = m.filter(ImageFilter.MedianFilter(5))
-bb = m.getbbox(); TOP, SOL = bb[1], 1178          # sol = bas du socle
-SEAT = 400                                         # dessus de l'assise
+bb = m.getbbox(); TOP, SOL = bb[1], 1188          # sol = bas du socle (mesuré sur 06-profil.png)
+SEAT = 372                                         # dessus de l'assise
 K = (SOL - SEAT) / 85.0                            # px par cm : la photo = assise au plus haut
 
+# Colonne seule, sans levier ni repose-pieds : 645-795 (sous le levier) puis 880-1015 (sous le repose-pieds).
+ZONES = [(645, 795), (880, 1015)]
 def silhouette(assise_cm):
     retire = int(round((85 - assise_cm) * K))
-    if retire <= 0: return m.crop((0, TOP, W, SOL + 1)), SEAT - TOP
-    c1, c2 = 600, 600 + retire                     # tronçon de colonne seule, sous la manette
-    haut = m.crop((0, TOP, W, c1)); bas = m.crop((0, c2, W, SOL + 1))
-    out = Image.new('L', (W, haut.height + bas.height), 0)
-    out.paste(haut, (0, 0)); out.paste(bas, (0, haut.height))
+    morceaux, debut = [], TOP
+    for a, b in ZONES:
+        if retire <= 0: break
+        r = min(retire, b - a)
+        morceaux.append(m.crop((0, debut, W, a))); debut = a + r; retire -= r
+    morceaux.append(m.crop((0, debut, W, SOL + 1)))
+    out = Image.new('L', (W, sum(x.height for x in morceaux)), 0); y = 0
+    for x in morceaux: out.paste(x, (0, y)); y += x.height
     return out, SEAT - TOP
 
 # --- planche
