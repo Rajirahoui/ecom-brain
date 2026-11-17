@@ -4,7 +4,7 @@
 # un seul panneau, recentré sur la planche, celui du plan qui va avec l'assise. 76 cm + 25 à 30 cm = un plan de 101 à 106 cm :
 # table haute (règle du brief : assise vers 75-80 cm, table haute de 105 cm), « plan de 100 à 105 cm », le plan conseillé de la fiche.
 # Silhouette = masque de 06-profil.png par seuil, entière : pas de colonne à raccourcir (pas de vérin). Une fermeture (max puis min)
-# bouche les reflets blancs du métal brillant sans remplir le vide entre les pieds.
+# et le remplissage des petites zones claires enfermées bouchent les reflets du métal brillant sans remplir le vide entre les pieds.
 import sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 FONTS = sys.argv[1]; SRC = sys.argv[2]; OUT = sys.argv[3]
@@ -25,7 +25,18 @@ m = Image.new('L', (W, H), 0); mp = m.load()
 for y in range(H):
     for x in range(W):
         if min(px[x, y]) < 200: mp[x, y] = 255
-m = m.filter(ImageFilter.MaxFilter(5)).filter(ImageFilter.MinFilter(5)).filter(ImageFilter.MedianFilter(3))
+m = m.filter(ImageFilter.MaxFilter(5)).filter(ImageFilter.MinFilter(5))
+# Les reflets du métal brillant laissent des îlots clairs DANS les pieds : toute zone claire enfermée de moins de 3000 px
+# (reflet) passe en noir ; les grandes zones claires (sous l'assise, entre les pieds) et celles qui touchent le bord restent vides.
+import numpy as np
+from scipy import ndimage
+fg = np.array(m) > 0
+lab, n = ndimage.label(~fg)
+tailles = ndimage.sum(np.ones_like(lab), lab, index=range(1, n + 1))
+bord = set(np.unique(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]])))
+for i, t in enumerate(tailles, start=1):
+    if i not in bord and t < 3000: fg[lab == i] = True
+m = Image.fromarray((fg * 255).astype('uint8')).filter(ImageFilter.MedianFilter(3))
 # Pas de dossier : le haut du masque est le dessus de l'assise, le bas est le dessous des patins.
 sil = m.crop(m.getbbox())
 

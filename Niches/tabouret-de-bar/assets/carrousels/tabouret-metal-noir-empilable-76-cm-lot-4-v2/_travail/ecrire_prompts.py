@@ -10,7 +10,9 @@
 # - de face strict, ce piètement carré serait identique au profil : l'image 8 le montre de face « par un pied » (tourné de 45°) ;
 # - lot de 4 : l'image 1 montre quand même deux tabourets (gabarit).
 # Refaites (2e essai) : 11, sortie au 1er essai dans le même sens que la 9 (côté étroit à gauche, comme la photo 1) : le prompt
-# demande maintenant le miroir de la photo 1 ; 06, au 1er essai des bouts de barreaux dépassaient à l'extérieur des pieds.
+# demande maintenant le miroir de la photo 1 ; 06, au 1er essai des bouts de barreaux dépassaient à l'extérieur des pieds ;
+# 12 (fond), au 1er essai la prise avait une broche de terre en haut ET en bas et des griffes sur les côtés (allemande) :
+# une ligne de composition précise la prise française.
 # D16 a un îlot : composition du gabarit, îlot rehaussé à 104 cm pour une assise à 76 cm (28 cm d'écart).
 # Décor D16 de la bibliothèque : le bol de pommes rouges est retiré (aucune nourriture), remplacé par une cruche à branches et une carafe d'eau.
 from pathlib import Path
@@ -197,6 +199,7 @@ COMPOSITION
 - The CENTER of the image, about 40% of the width, shows only the plain pale blue fluted front of the island, its marble worktop and the cream cabinets behind: no stool and no object there. The two objects on the worktop stand at its far left and far right ends.
 - Camera a little above seat height, facing the island, 35 mm lens, f/5.6. Top edge of the island worktop about one third from the top. Oak floor in the lower quarter.
 - The seats are about 28 cm below the island worktop.
+- The wall socket on the backsplash is FRENCH: a round white face with exactly two round holes side by side and ONE small round earth pin ABOVE them, and nothing else: no pin below the holes, no metal clips on the sides (that would be a German socket).
 
 {DECOR}
 
