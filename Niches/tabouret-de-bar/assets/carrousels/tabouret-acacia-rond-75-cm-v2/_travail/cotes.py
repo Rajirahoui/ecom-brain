@@ -9,9 +9,7 @@
 #   extérieurs des deux pieds avant.
 # Pas tracée : la profondeur (34 cm), illisible de face.
 #
-# Coordonnées À MESURER sur _travail/03-cotes-base.png par balayage des lignes et colonnes non blanches (seuil 200), comme le gris,
-# puis lancer : python3 _travail/cotes.py _travail/03-cotes-base.png 03-cotes.png
-# Ne pas tracer une valeur qui ne se lit pas sur la vue (ex. une traverse cachée) : mettre sa ligne en commentaire et le noter au README.
+# Lancer : python3 _travail/cotes.py _travail/03-cotes-base.png 03-cotes.png
 from PIL import Image, ImageDraw, ImageFont
 import sys, math
 base = Image.open(sys.argv[1]).convert('RGB')
@@ -19,19 +17,21 @@ d = ImageDraw.Draw(base)
 F = ImageFont.truetype('/System/Library/Fonts/Avenir Next.ttc', 34, index=5)  # Medium
 C = (34, 34, 34); LW = 2
 
-# --- coordonnées mesurées sur la base (à remplir)
-ASSISE = None             # y du dessus de l'assise (haut de l'ellipse ou bord avant, celui que prend la verticale)
-SEAT_Y = None             # y où l'assise est la plus large
-SEAT_X1 = SEAT_X2 = None  # bords gauche et droit de l'assise à SEAT_Y
-SOL = None                # y du bas des pieds avant
-TH_Y = None               # y juste sous la traverse avant HAUTE (la ligne passe sous elle, l'étiquette ne la couvre pas)
-TH_X1 = TH_X2 = None      # faces internes des pieds avant à la hauteur de la traverse haute
-TB_Y = None               # y juste sous la traverse avant BASSE
-TB_X1 = TB_X2 = None      # faces internes des pieds avant à la hauteur de la traverse basse
-PIED_X1 = PIED_X2 = None  # bords extérieurs des deux pieds avant au sol
-X_HAUT = None             # x de la verticale « 75 cm », dans la bande blanche à droite
-assert None not in (ASSISE, SEAT_Y, SEAT_X1, SEAT_X2, SOL, TH_Y, TH_X1, TH_X2, TB_Y, TB_X1, TB_X2, PIED_X1, PIED_X2, X_HAUT), \
-    'mesurer les coordonnées sur _travail/03-cotes-base.png'
+# --- coordonnées mesurées sur la base (balayage des lignes et colonnes non blanches, seuil 200, le 18-11)
+# Haut de l'ellipse de l'assise à y 163, assise la plus large à y 214 (x 269 à 679) ; pieds avant jusqu'à y 1115,
+# bords extérieurs au sol x 228 et 714. Traverse avant haute y 578-621, basse y 896-939 (colonne x 470) ; les pieds avant font
+# environ 48 px de large (y 950 : 247-295 et 647-695), d'où leurs faces internes : 332 et 611 au niveau haut, 298 et 648 au niveau bas.
+HAUT_ELLIPSE = 163        # haut de l'ellipse de l'assise (la cote de 30 cm passe au-dessus)
+ASSISE = 214              # y du dessus de l'assise, pris à sa ligne la plus large (comme l'industriel noir et bois)
+SEAT_Y = 214              # y où l'assise est la plus large
+SEAT_X1, SEAT_X2 = 269, 679
+SOL = 1115                # y du bas des pieds avant
+TH_Y = 650                # sous la traverse avant HAUTE (bas à 621) : l'étiquette ne la couvre pas
+TH_X1, TH_X2 = 332, 611   # faces internes des pieds avant à cette hauteur
+TB_Y = 967                # sous la traverse avant BASSE (bas à 939)
+TB_X1, TB_X2 = 298, 648
+PIED_X1, PIED_X2 = 228, 714
+X_HAUT = 800              # verticale « 75 cm », dans la bande blanche à droite
 
 def tirets(x1, y1, x2, y2, dash=9, gap=7):
     L = math.hypot(x2 - x1, y2 - y1); n = 0.0
@@ -59,7 +59,7 @@ def horizontale(x1, x2, y, txt, tick=14, fond=True, ty=None):
 
 
 # 30 cm : largeur de l'assise, au-dessus d'elle
-H30 = ASSISE - 50
+H30 = HAUT_ELLIPSE - 55
 tirets(SEAT_X1, SEAT_Y, SEAT_X1, H30); tirets(SEAT_X2, SEAT_Y, SEAT_X2, H30); horizontale(SEAT_X1, SEAT_X2, H30, '30 cm')
 # 75 cm : hauteur d'assise (= hauteur totale)
 tirets(SEAT_X2 + 5, ASSISE, X_HAUT + 8, ASSISE); verticale(X_HAUT, ASSISE, SOL, '75 cm')
