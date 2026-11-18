@@ -21,11 +21,16 @@ SIFT = cv2.SIFT_create(nfeatures=3000)
 BANDE = (430, 900)
 V3 = ICI / 'B003-version-finale-v3.mp4'
 OUT = b003.T / 'ziad-femme' / 'mains'
-PLANS = {'S04': 'source', 'S05': 'source', 'S06': 'source', 'S10': 'main', 'S11': 'main'}
+PLANS = {'S04': 'main_libre', 'S05': 'main_libre', 'S06': 'main_libre', 'S10': 'main', 'S11': 'main'}
+# 'main' = filtre peau (protège le dessin nu de S10-S11) ; 'main_libre' = sans filtre (S04-S06, pas de nu : le filtre
+# coupait les mains éclairées par l'ardoise et hachait la manche bleue de la main ajoutée par la v3).
+# 18/11 : S04-S06 passés en 'main' : le sous-titre couvre TOUJOURS le bas de l'ardoise (même place sur tout le plan), aucune
+# image voisine ne montre le dessous -> taches. On garde la v3 (sans sous-titres) et on n'y colle que la main de la dame.
 # S15 retiré (18/11) : le rendu Grok de la v3 diffère trop de la source (cadrage, objets) -> collage en doubles images ;
 # on garde la v3, dont la main a une manche bleu roi comme le pull de la femme.
 # côté par lequel la main de la dame entre (x0, y0, x1, y1) en 720 x 1280 : la main collée ne sort jamais de cette zone
-ZONE_MAIN = {'S10': (300, 0, 720, 900), 'S11': (0, 600, 720, 1280), 'S15': (0, 300, 400, 1280)}
+ZONE_MAIN = {'S10': (300, 0, 720, 900), 'S11': (0, 600, 720, 1280), 'S04': (330, 0, 720, 820),   # main qui dessine seulement ; en bas à gauche, la v3 (manche bleu roi = pull de la femme)
+              'S05': (0, 0, 720, 1280), 'S06': (0, 0, 720, 1280)}
 
 
 def lire(p, a, b):
@@ -171,9 +176,14 @@ def composer(pid):
             out.append(None)                            # rempli plus bas : lettres bouchées par les images voisines
         else:
             st = masque_sous_titres(S)
-            M = masque_main(S, G2, ZONE_MAIN[pid]) * peau(S, G2) * (1 - st)   # main de la dame seulement
+            M = masque_main(S, G2, ZONE_MAIN[pid]) * (peau(S, G2) if PLANS[pid] == 'main' else 1) * (1 - st)   # main de la dame seulement
             Mf = cv2.GaussianBlur(M.astype(np.float32), (0, 0), 3)[..., None]
-            out.append((G2.astype(np.float32) * (1 - Mf) + S.astype(np.float32) * Mf).astype(np.uint8))
+            R = (G2.astype(np.float32) * (1 - Mf) + S.astype(np.float32) * Mf).astype(np.uint8)
+            if False and PLANS[pid] == 'main_libre' and st.any():   # abandonné (18/11) : traînées sur le bord lumineux
+                # zone du sous-titre : la vraie image, seules les lettres bouchées (v3 si elle colle, sinon reconstruction)
+                Rf = cv2.GaussianBlur(st.astype(np.float32), (0, 0), 4)[..., None]
+                R = (R.astype(np.float32) * (1 - Rf) + boucher(S, G2, lettres(S)).astype(np.float32) * Rf).astype(np.uint8)
+            out.append(R)
     if PLANS[pid] == 'source':
         _feat.clear(); Ls = [lettres(S) for S in src]
         out = [boucher_temporel(i, src, Ls, None) for i in range(len(src))]
