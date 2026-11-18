@@ -53,9 +53,9 @@ Les décors suivent la bibliothèque. D5 à D27 servent d'abord ; une fois les 2
 | 22 | `tabouret-pliant-noir-dossier-60-cm` | 603446023411305 | D27 | en ligne (2026-11-18) |
 | 23 | `tabouret-transparent-pieds-chromes-66-cm` | 603524406589858 | D1 | en ligne (2026-11-18) |
 | 24 | `tabouret-pliant-noir-haut-dossier-77-cm` | 604195763654611 | D2 | en cours (lancé le 18-11) |
-| 25 | `tabouret-osier-tresse-bois-lin-67-cm` | 606996266883677 | D11 | en cours (lancé le 18-11) |
+| 25 | `tabouret-osier-tresse-bois-lin-67-cm` | 606996266883677 | D11 | en ligne (2026-11-18) |
 | 26 | `tabouret-exterieur-resine-tressee-acacia-100-cm` | 607013010521465 | D3 | en cours (lancé le 18-11) |
-| 27 | `tabouret-pliant-noir-80-cm` | 608917560108173 | D4 | à faire |
+| 27 | `tabouret-pliant-noir-80-cm` | 608917560108173 | D4 | en cours (lancé le 18-11) |
 | 28 | `tabouret-velours-bleu-canard-reglable` | 609508654999146 | D5 | à faire |
 | 29 | `tabouret-chenille-terracotta-65-cm-lot-4` | 609759910563068 | D6 | à faire |
 | 30 | `tabouret-transparent-pieds-noirs-65-cm` | 609855205152024 | D7 | en cours sur le PC (lancé le 18-11) |
