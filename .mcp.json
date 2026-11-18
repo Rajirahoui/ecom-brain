@@ -10,22 +10,6 @@
         "--browser",
         "chrome"
       ]
-    },
-    "reactbits": {
-      "type": "stdio",
-      "command": "npx",
-      "args": [
-        "-y",
-        "reactbits-dev-mcp-server"
-      ]
-    },
-    "shadcn": {
-      "type": "stdio",
-      "command": "npx",
-      "args": [
-        "shadcn@latest",
-        "mcp"
-      ]
     }
   }
 }
