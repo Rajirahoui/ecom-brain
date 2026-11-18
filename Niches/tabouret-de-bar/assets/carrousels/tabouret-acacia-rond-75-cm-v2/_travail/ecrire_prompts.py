@@ -16,6 +16,9 @@
 # Pour que l'acacia miel ressorte, l'îlot est en bois foncé, du brun des poutres.
 # Image 1 refaite (2e essai) : au 1er essai, la prise avait un point entre les trous et des marques en haut et en bas (type allemand) :
 # une ligne de composition décrit la prise française, comme pour le fond de l'image 12 du métal noir.
+# Image 10 refaite (2e essai) : au 1er, le pied avant gauche restait entier à 14 px du bord (pas de coupe à gauche).
+# Image 12-situation refaite (2e essai) : au 1er, prise floue à trois points alignés, pas lisible comme française ;
+# le 2e tabouret était sorti dans la pièce. Ligne de prise française et 2e tabouret contre l'îlot ajoutés.
 # Option : « python3 ecrire_prompts.py --situation » écrit aussi 12-situation.txt, l'image 12 de secours du brief (§ 3) si la carte
 # d'avis était refusée. Par défaut, on écrit les 11 prompts du gabarit.
 import sys
@@ -174,7 +177,7 @@ Create ONE ultra-realistic close-up studio photograph, square 1:1, of the LOWER 
 
 COMPOSITION
 - Close crop, three-quarter view from the right: the stool is turned about 35 degrees to the right, we see one side and the front of the frame.
-- The stool is BIG and cut by the frame: the top of the image cuts the legs just above the upper stretchers (no seat visible); the left legs go out of frame on the LEFT edge. The right leg is fully visible down to its foot, with white space on the right.
+- The stool is BIG and cut by the frame: the top of the image cuts the legs just above the upper stretchers (no seat visible). The LEFT edge of the image cuts straight through the front-left leg: about half of that leg, and the ends of the stretchers that join it, are OUTSIDE the frame on the left. The right leg is fully visible down to its foot, with white space on the right.
 - Visible: the square acacia legs with their grain, the square stretchers on two levels with their staggered heights, the small silver bolt heads on the outer faces of the legs, the square-cut feet resting on the white floor.
 - Camera at the height of the lower stretchers, looking very slightly down. 100 mm lens, f/8.
 - Seamless pure white background, large soft studio light. Crisp square edges and oiled wood grain.
@@ -220,10 +223,11 @@ if '--situation' in sys.argv:
 Create ONE ultra-realistic interior photograph, square 1:1, the second lifestyle image of an e-commerce product page. Same kitchen and same stools as the first image, another framing.
 
 COMPOSITION
-- ONE backless bar stool in a three-quarter view, standing close to the kitchen island, its seat just under the overhang of the worktop; a second identical stool further along the island, smaller in the image. Both fully visible from the seat down to the feet, nothing cropped.
+- ONE backless bar stool in a three-quarter view, standing close to the kitchen island, its seat just under the overhang of the worktop; a second identical stool further along the SAME island, also against it, smaller in the image. Both fully visible from the seat down to the feet, nothing cropped.
 - The front stool fills about 40% of the image width and about 65% of its height, slightly left of center.
 - Camera a little above seat height, at an angle of about 30 degrees to the island, 35 mm lens, f/4: the front stool is sharp, the end of the island blurs softly.
 - The seats are about 29 cm below the island worktop.
+- The wall socket on the back wall is FRENCH and in focus enough to read: a square white plate with a round recessed face, exactly two round holes side by side and ONE small round metal earth pin sticking out ABOVE them, and nothing else: no dot or pin between the holes, no pin below the holes, no metal clips at the top, bottom or sides (that would be a German socket).
 
 {DECOR}
 
