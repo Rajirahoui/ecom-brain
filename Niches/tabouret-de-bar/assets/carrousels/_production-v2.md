@@ -55,10 +55,14 @@ Les décors suivent la bibliothèque. D5 à D27 servent d'abord ; une fois les 2
 | 24 | `tabouret-pliant-noir-haut-dossier-77-cm` | 604195763654611 | D2 | en cours (lancé le 18-11) |
 | 25 | `tabouret-osier-tresse-bois-lin-67-cm` | 606996266883677 | D11 | en cours (lancé le 18-11) |
 | 26 | `tabouret-exterieur-resine-tressee-acacia-100-cm` | 607013010521465 | D3 | à faire |
-| 27 | `tabouret-pliant-noir-80-cm` | 608917560108173 | D4 | à faire |
-| 28 | `tabouret-velours-bleu-canard-reglable` | 609508654999146 | D5 | à faire |
-| 29 | `tabouret-chenille-terracotta-65-cm-lot-4` | 609759910563068 | D6 | à faire |
-| 30 | `tabouret-transparent-pieds-noirs-65-cm` | 609855205152024 | D7 | en cours sur le PC (lancé le 18-11) |
+| 27 | `tabouret-pliant-noir-80-cm` | 608917560108173 | D4 | en cours sur le PC (lancé le 18-11) |
+| 28 | `tabouret-velours-bleu-canard-reglable` | 609508654999146 | D5 | en cours sur le PC (lancé le 18-11) |
+| 29 | `tabouret-chenille-terracotta-65-cm-lot-4` | 609759910563068 | D6 | en ligne (2026-11-18, PC) |
+| 30 | `tabouret-transparent-pieds-noirs-65-cm` | 609855205152024 | D7 | en ligne (2026-11-18, PC) |
+
+## Partage Mac / PC (18-11)
+
+Le 18-11 au matin, le PC Windows a repris le lot par la FIN de la liste (30, 29, 28, 27) pendant que le Mac continuait dans l'ordre (22, 23, 24, 25). Avant de lancer un modèle : relire ce tableau après la synchro et ne prendre qu'une ligne « à faire ». Une ligne « en cours sur le PC » ou « en cours » appartient à l'autre machine.
 
 ## Copies
 

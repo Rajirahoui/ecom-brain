@@ -4,7 +4,7 @@ niche: "Tabouret de bar"
 produit: "Tabouret de bar à coque transparente et pieds en métal noir, assise fixe à 65 cm — lot de 2"
 fournisseur: "Temu 609855205152024"
 created: 2026-11-18
-statut: à contrôler
+statut: en ligne (2026-11-18), génération automatique du lot, faite sur le PC
 ---
 
 # Carrousel v2 — Tabouret de bar transparent à pieds noirs, 65 cm
@@ -41,6 +41,7 @@ Les prompts sont écrits par `_travail/ecrire_prompts.py`, sur la structure exac
 **Retouches après génération :**
 - **Prise de l'image 1** : la broche de terre est bien en haut, mais le moteur a laissé un point entre les deux trous, une marque sous les trous et une petite encoche à droite, ce qui en fait une prise allemande (brief § 5). Les trois marques sont effacées par `_travail/prise_nettoyage.py`, repris du pliant marron du Mac. Avant retouche : `_travail/01-table-haute-deux-tabourets-avant-prise.png`.
 - **Marges blanches** : Codex a cadré les images 6, 8, 9 et 11 trop serré (90 à 94 % de la hauteur, pour 75 % demandés). `_travail/marges.py` les réduit et les recentre à 80 %. Originaux : `_travail/*-brut.png`.
+- **Prise de l'image 12** : même défaut (une marque sous les trous), effacée par `_travail/prise_nettoyage_12.py`.
 - **Image 8** : l'ombre claire de la coque sur le sol est devenue une tache grise à bord net après la mise au blanc des blancs de 240 et plus. Elle flottait sous le repose-pieds et a été effacée (pixels clairs sous les pieds passés au blanc, pieds intacts).
 
 | # | Fichier | Contrôle (18/11, PC) |
@@ -56,4 +57,17 @@ Les prompts sont écrits par `_travail/ecrire_prompts.py`, sur la structure exac
 | 9 | `09-vue-plongeante.png` | Trois-quarts vu d'en haut : assise creusée, cadre noir et douilles vus à travers. Marges remises. |
 | 10 | `10-gros-plan-pieds.png` | Pieds effilés, cadre plat sous l'assise, repose-pieds à barres décalées, embouts au sol. |
 | 11 | `11-trois-quarts-avant.png` | Trois-quarts avant. Marges remises. |
-| 12 | `12-situation.png` | (à compléter) |
+| 12 | `12-situation.png` | Même cuisine, appareil de biais par la droite : un tabouret proche contre le plan en chêne, le second plus loin contre le même plan, le ficus coupé à droite ; carreaux à étoiles vus à travers la coque. Aucun texte. Prise au mur à gauche retouchée comme l'image 1 (marque sous les trous effacée par `_travail/prise_nettoyage_12.py`, en dégradé vertical ; avant : `_travail/12-situation-avant-prise.png`). |
+
+## En ligne sur Shopify (2026-11-18)
+
+Ces 12 images remplacent les 9 du v1 sur `tabouret-de-bar-transparent-pieds-noirs-65-cm-lot-de-2` (`gid://shopify/Product/16371175653701`, ACTIVE). Le v1 contenait en image 9 une carte « avis client, tabouret de bar velours marron », qui ne parlait pas de ce modèle : elle disparaît avec lui.
+- Envoi par `../_outils/envoi_shopify.py` (PC) : JPEG qualité 86, nommés `tabouret-de-bar-transparent-pieds-noirs-65-cm-lot-de-2-<NN-nom>.jpg`.
+- Sauvegarde des 9 médias du v1 (identifiants, textes alternatifs, URL) avant l'envoi : `_travail/sauvegarde-medias-avant.json`.
+- Ordre de l'opération : nouvelles images ajoutées, attente qu'elles soient prêtes (12 READY), puis retrait des 9 anciennes du produit (`fileUpdate`, `referencesToRemove` : les fichiers restent dans Contenu > Fichiers).
+- Vérifié par l'Admin API (12 médias, ordre et textes alternatifs identiques à la fiche) et sur la boutique (`/products/tabouret-de-bar-transparent-pieds-noirs-65-cm-lot-de-2.json` : 12 images, première image « Deux tabourets de bar transparents à pieds noirs devant une table en chêne… »).
+- Les textes alternatifs sont dans la clé `alts` de `fiches-produits/tabouret-transparent-pieds-noirs-65-cm.json`, qui pointe désormais vers ce dossier (`carrousel`).
+
+Les copies de ce produit (registre `fiches-produits/_copies.md`) gardent le v1 pour l'instant.
+
+Planche : `planche-contact.jpg`.

@@ -82,7 +82,9 @@ Décors écartés : les scènes de terrasse, de jardin et de bord de mer. Les sc
 | D3 | Tabouret tissu vert à coussins, dossier lombaire (Temu 601101558970824), carrousel v2 | 2026-11-17 |
 | D4 | Tabouret tissu gris clair réglable, dossier à 6 carrés (Temu 601099657140716), carrousel v2 | 2026-11-17 |
 | D7 | Tabouret simili cuir rouge matelassé, pied chromé réglable (Temu 601099625246036), carrousel v2 | 2026-11-17 |
+| D7 (2e usage) | Tabouret transparent à pieds noirs, 65 cm (Temu 609855205152024), carrousel v2 fait sur le PC : plan en chêne à 92 cm, carreaux à étoiles, appareil de biais | 2026-11-18 |
 | D6 | Tabouret velours gris foncé à accoudoirs, réglable (Temu 601099657628589), carrousel v2 | 2026-11-17 |
+| D6 (2e usage) | Tabouret chenille terracotta, 65 cm, lot de 4 (Temu 609759910563068), carrousel v2 fait sur le PC : retombée à gauche, olivier en terre cuite, appareil de biais | 2026-11-18 |
 | D5 | Tabouret velours bleu à dossier haut, réglable (Temu 601099676112099), carrousel v2 | 2026-11-17 |
 | D9 | Tabouret pivotant velours marron à accoudoirs, réglable (Temu 601101906944196), carrousel v2 | 2026-11-17 |
 | D10 | Tabouret scandinave en bois et simili cuir blanc, 65 cm (Temu 601099677866368), carrousel v2 | 2026-11-17 |
