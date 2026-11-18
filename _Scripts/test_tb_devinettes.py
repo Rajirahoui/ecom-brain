@@ -88,3 +88,46 @@ def test_fauteuil_de_bar_vaut_tabouret_avec_accoudoir_et_seulement_lui():
     assert dv.verdict("Un fauteuil de jardin\n…", mots) != "devine"                       # la hauteur de bar reste exigée
     assert dv.verdict("Fauteuil de bar\n…", dv.mots_cles("tabouret-de-bar-velours")) != "devine"
     assert dv.verdict("Fauteuil de bar\n…", dv.mots_cles("chaise-de-bar-avec-accoudoir")) != "devine"
+
+
+# --- Fiches produits (Raji, 18/11 : le jeu s'applique aussi aux fiches, en commençant par les 30 du carrousel v2) ---
+
+FICHE = {
+    "slug": "tabouret-velours-test", "titre": "Tabouret de bar en velours", "tags": ["tabouret-de-bar-velours", "chaise-de-bar"],
+    "accroche": "Velours doux, assise à 65 cm",
+    "puces": ["Un lot de 2|, pour l'îlot", "Assise à 65 cm|, pour un plan de 90 cm"],
+    "description_html": "<p><strong>Ce tabouret</strong> brille&nbsp;!</p><h3>Premier titre</h3><p>Texte un.</p>"
+                        "<h3>Second titre ?</h3><p>Texte deux.</p><p>Retrouvez nos <a href=\"/collections/x\">tabourets</a>. "
+                        "Dans la même sélection, découvrez aussi le {{PRODUIT_SUIVANT}}.</p>",
+    "faq": ["Q1 ?|R1.", "Q2 ?|R2."],
+}
+
+
+def test_mots_d_une_fiche_viennent_de_sa_collection_mere():
+    assert dv.mots_fiche(FICHE) == ["tabouret", "bar", "velours"]
+
+
+def test_la_base_d_une_fiche_est_celle_de_son_titre():
+    # Terracotta : mère « chaise-de-bar-terracotta », mais le titre dit « Tabouret » : c'est « tabouret » qu'on cache.
+    f = {"titre": "Tabouret de bar terracotta en tissu chenille 65 cm", "tags": ["chaise-de-bar-terracotta"]}
+    assert dv.mots_fiche(f) == ["tabouret", "bar", "terracotta"]
+
+
+def test_blocs_d_une_fiche_dans_l_ordre_de_la_page():
+    assert dv.blocs_fiche(FICHE) == [
+        ("01-haut", "Tabouret de bar en velours\nVelours doux, assise à 65 cm\nUn lot de 2, pour l'îlot\nAssise à 65 cm, pour un plan de 90 cm"),
+        ("02-intro", "Ce tabouret brille !"),
+        ("03-premier-titre", "Premier titre\nTexte un."),
+        ("04-second-titre", "Second titre ?\nTexte deux.\nRetrouvez nos tabourets."),
+        ("05-faq", "Q1 ?\nR1.\nQ2 ?\nR2."),
+    ]
+
+
+def test_prep_fiche_ecrit_les_textes_masques_et_les_mots(tmp_path):
+    dv.prep_fiche(FICHE, tmp_path)
+    d = tmp_path / "tabouret-velours-test"
+    assert sorted(p.name for p in d.glob("*.txt")) == ["01-haut.txt", "02-intro.txt", "03-premier-titre.txt",
+                                                        "04-second-titre.txt", "05-faq.txt"]
+    haut = (d / "01-haut.txt").read_text(encoding="utf-8")
+    assert "███\n███ doux, assise à 65 cm" in haut and "velours" not in haut.lower()
+    assert (d / "mots.json").read_text(encoding="utf-8") == '["tabouret", "bar", "velours"]'

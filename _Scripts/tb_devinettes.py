@@ -7,7 +7,8 @@ Chaque texte part dans une NOUVELLE conversation ChatGPT, non connectée (aucune
     python -I _Scripts/tb_devinettes.py prep <dossier> [handle…]     # écrit les textes masqués, un dossier par page
     node _Scripts/chatgpt_devinette.mjs <dossier>/<handle>/*.txt      # une conversation neuve par texte
     python -I _Scripts/tb_devinettes.py juge <dossier>                # verdicts : devine / proche / rate
-Les textes des fiches produits ne comptent pas.
+    python -I _Scripts/tb_devinettes.py prep-fiches <dossier> <slug>…  # fiches produits (mot-clé = collection mère)
+Fiches produits : ajoutées le 18/11 sur demande de Raji (d'abord les 30 du carrousel v2). Le 15/11 elles étaient exclues.
 """
 from __future__ import annotations
 
@@ -90,6 +91,48 @@ def blocs_collection(src: Source, h1: str) -> list[tuple[str, str]]:
     return [(f"{i:02d}-{nom}", t) for i, (nom, t) in enumerate(blocs, 1)]
 
 
+FICHES = Path(__file__).resolve().parent.parent / "Niches/tabouret-de-bar/fiches-produits"
+
+
+def mots_fiche(f: dict) -> list[str]:
+    """Le mot-clé d'une fiche = celui de sa collection mère (1er tag), avec la base de son titre (tabouret ou chaise)."""
+    base = "chaise" if _ascii(f["titre"]).startswith("chaise") else "tabouret"
+    return [base] + mots_cles(f["tags"][0])[1:]
+
+
+def _lignes_html(h: str) -> list[str]:
+    import html
+    t = re.sub(r"(?i)</?(?:p|h[1-6]|li|ul|ol|br)\b[^>]*>", "\n", h)
+    t = html.unescape(re.sub(r"<[^>]+>", "", t)).replace(" ", " ").replace(" ", " ")
+    return [" ".join(l.split()) for l in t.splitlines() if l.strip()]
+
+
+def blocs_fiche(f: dict) -> list[tuple[str, str]]:
+    """Les textes d'une fiche, dans l'ordre de la page : H1 + accroche + puces, intro, chaque section Hn, la FAQ.
+    La phrase du produit suivant (navigation) est retirée."""
+    from tb_descriptions_seo import rendre
+    morceaux = re.split(r"(?i)(?=<h[2-6][\s>])", rendre(f["description_html"], None, None))
+    haut = [f["titre"], f.get("accroche", "")] + [p.replace("|", "") for p in f.get("puces", [])]
+    blocs = [("haut", "\n".join(x for x in haut if x))]
+    if intro := _lignes_html(morceaux[0]):
+        blocs.append(("intro", "\n".join(intro)))
+    for m in morceaux[1:]:
+        if lignes := _lignes_html(m):
+            blocs.append((_slug(lignes[0]), "\n".join(lignes)))
+    if f.get("faq"):
+        blocs.append(("faq", "\n".join(x for qr in f["faq"] for x in qr.split("|", 1))))
+    return [(f"{i:02d}-{nom}", t) for i, (nom, t) in enumerate(blocs, 1)]
+
+
+def prep_fiche(f: dict, dossier: Path) -> None:
+    d = dossier / f["slug"]
+    d.mkdir(parents=True, exist_ok=True)
+    mots = mots_fiche(f)
+    for nom, texte in blocs_fiche(f):
+        (d / f"{nom}.txt").write_text(CONSIGNE.format(masquer(texte, mots)), encoding="utf-8")
+    (d / "mots.json").write_text(json.dumps(mots), encoding="utf-8")
+
+
 # Vrais synonymes acceptés (même sens) ; les couleurs, la chaise et les hauteurs restent strictes.
 SYNONYMES = {"exterieur": ["jardin", "terrasse", "plein air", "outdoor"], "pliant": ["pliabl"], "reglabl": ["ajustabl"],
              "pivotant": ["rotati", "tournant"], "modern": ["contemporain"], "scandinav": ["nordique"], "vintag": ["retro"],
@@ -162,6 +205,10 @@ if __name__ == "__main__":
     cmd, dossier, *reste = sys.argv[1:]
     if cmd == "prep":
         prep(Path(dossier), reste)
+    elif cmd == "prep-fiches":
+        for slug in reste:
+            prep_fiche(json.loads((FICHES / f"{slug}.json").read_text(encoding="utf-8")), Path(dossier))
+            print(slug, len(list((Path(dossier) / slug).glob("[0-9]*.txt"))), "textes")
     elif cmd == "juge":
         from collections import Counter
         r = juge(Path(dossier))
