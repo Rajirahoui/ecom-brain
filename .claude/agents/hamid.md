@@ -166,7 +166,10 @@ Règle : **le packshot est « placé », jamais décrit** à la place de la réf
 - Une regénération arrive **à côté** de l'ancienne (`-v2`, `-v3`), jamais à la place.
 
 ### Étape 6 — Générer
-- Modèles conseillés : **Nano Banana Pro** (meilleur pour le texte et la fidélité produit avec référence) ou **GPT Image** (bon en mise en page dense), via **kie.ai** ou un autre fournisseur (Higgsfield, Google AI Studio, etc.).
+- **Générateur : Codex** (Raji, 18/11/2026), gratuit, déjà connecté aux deux comptes ChatGPT de Raji. Depuis la racine du vault :
+  `CODEX_BIN="$HOME/AppData/Local/OpenAI/Codex/bin/f71a721e0e6193a9/codex.exe" bash _Scripts/codex_image_cli.sh <sortie.png> <brief.txt> <packshot.png> [<source.png> <visage.png> ...]`
+  (sur le Mac, `CODEX_BIN` est inutile). Si `<sortie.png>.log` contient « usage limit » : relancer avec `CODEX_HOME="$HOME/.codex-compte2"`. Environ 2,5 min par image ; jusqu'à 8 en parallèle, 2 ou 3 si le PC a moins de 2 Go de mémoire libre.
+- Kie (Nano Banana Pro, GPT Image) seulement en **secours**, si les deux comptes Codex sont à leur limite, et avec l'accord de Raji.
 - Toujours avec le **packshot réel en référence** (+ planche avatar si une personne apparaît, + source en référence de composition si le modèle l'accepte).
 - **1:1, 2K** si le prix est le même qu'en 1K.
 - Enregistre pour chaque tirage : prompt intégral, modèle, références utilisées, coût réel, dans `_travail/`.

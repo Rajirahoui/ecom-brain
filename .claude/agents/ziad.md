@@ -130,6 +130,7 @@ Pour chaque personne de la source, une **planche personnage** :
 La planche est validée par **omar** avant usage. Elle sert ensuite de référence de visage sur TOUS les
 plans. La source ne sert qu'à la composition.
 
+Les vues de la planche sont générées par **Codex** (§ 4, « Générer une image »).
 Prompts d'image : skill `prod-ai-video` (pipeline assets d'abord) et les règles de prompt d'image de
 l'équipe. Les images de départ des plans sont chacune **une seule retouche à partir de la planche
 maître**, jamais une image extraite d'une vidéo générée. Pas de mots de qualité (« realistic », « 4K »,
@@ -139,8 +140,32 @@ maître**, jamais une image extraite d'une vidéo générée. Pas de mots de qua
 
 ## 4. Étape 3 : images de départ et planche de validation
 
-Pour chaque plan : une image 9:16 de départ (modèle d'image type Nano Banana Pro, avec le packshot
-réel et la planche personnage en référence).
+Pour chaque plan : une image 9:16 de départ, générée par **Codex** (voir ci-dessous), avec le
+packshot réel et la planche personnage en référence.
+
+### Générer une image : Codex, jamais Kie (Raji, 18/11/2026)
+
+Toutes les images (planches personnage, images de départ, images de fin, corrections) se font avec
+**Codex** : gratuit, déjà connecté aux deux comptes ChatGPT de Raji. Kie ne sert **qu'à la vidéo**.
+Nano Banana Pro (Kie, 18 cr l'image) seulement en secours, si les deux comptes Codex sont à leur
+limite, et avec l'accord de Raji.
+
+```bash
+# depuis la racine du vault ; brief = fichier texte UTF-8 ; la 1re image jointe = la composition
+CODEX_BIN="$HOME/AppData/Local/OpenAI/Codex/bin/f71a721e0e6193a9/codex.exe" \
+  bash _Scripts/codex_image_cli.sh <sortie.png> <brief.txt> <ref1.png> [<ref2.png> ...]
+# compte 1 = ~/.codex (défaut). Si <sortie.png>.log contient « usage limit » : compte 2
+CODEX_HOME="$HOME/.codex-compte2" CODEX_BIN=... bash _Scripts/codex_image_cli.sh ...
+```
+
+- Sur le Mac, `CODEX_BIN` est inutile (le script prend le Codex de l'app ChatGPT).
+- Environ **2,5 min par image** quoi qu'il arrive. On lance les images en parallèle : 8 au plus,
+  2 ou 3 si le PC a moins de 2 Go de mémoire libre.
+- Écris dans le brief : « vertical 9:16, exactly the same framing as the first attached image ». Puis
+  ramène la sortie en 720 × 1280 (Pillow) et contrôle le cadrage contre la source : Codex décale
+  parfois l'image de quelques dizaines de pixels. Image décalée = on la refait, jamais livrée.
+- Chaque brief et chaque image restent dans `_travail/` (jamais effacés : un nouvel essai prend
+  `-v2`, `-v3`).
 
 Puis la **planche « plan original | notre image de départ »**, plan par plan, avec le numéro du plan
 et la phrase dite. Tu la vérifies toi-même : même cadrage, même action, même orientation du produit,

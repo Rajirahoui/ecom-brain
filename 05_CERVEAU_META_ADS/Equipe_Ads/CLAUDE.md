@@ -19,7 +19,8 @@ Quand l'utilisateur écrit le prénom d'un agent, délègue-lui la mission. Quan
 - `produits/<produit>/PRODUIT.md` : la seule source des claims, prix et offres. Si la fiche manque, crée-la avec l'utilisateur à partir de `modeles/PRODUIT.example.md` avant de produire quoi que ce soit.
 
 ## Outils
-- **Images et vidéos** : `python3 outils/kie.py` (kie.ai). Clé dans la variable `KIE_API_KEY`. Annonce toujours le coût (`--dry-run`) avant de dépenser.
+- **Images** : Codex, gratuit (`_Scripts/codex_image_cli.sh` à la racine du vault, deux comptes ChatGPT ; décision de Raji du 18/11/2026). Kie seulement en secours, avec son accord.
+- **Vidéos** : `python3 outils/kie.py` (kie.ai). Clé dans la variable `KIE_API_KEY`. Annonce toujours le coût (`--dry-run`) avant de dépenser.
 - **Contrôle vidéo** : `python3 outils/controle_video.py`, ffmpeg et ffprobe.
 - **Voix** : API ElevenLabs (`ELEVENLABS_API_KEY`).
 - **Musique, TTS, écoute** : Gemini (`GEMINI_API_KEY`).
