@@ -116,6 +116,7 @@ Décors écartés : les scènes de terrasse, de jardin et de bord de mer. Les sc
 | D5 | Noyer et plan blanc (2e passage) : tabouret velours bleu canard réglable (Temu 609508654999146), carrousel v2 fait par le PC | 2026-11-18 |
 | D6 | Bois foncé et suspensions bois (2e passage) : tabouret chenille terracotta 65 cm, lot de 4 (Temu 609759910563068), carrousel v2 fait par le PC | 2026-11-18 |
 | D7 | Carreaux ciment (2e passage) : tabouret transparent pieds noirs 65 cm (Temu 609855205152024), carrousel v2 fait par le PC | 2026-11-18 |
+| D8 | Enduit arrondi et zellige vert (2e passage) : tabouret pivotant velours gris profond à accoudoirs (Temu 601100684549472), carrousel v2 | 2026-11-18 |
 
 > [!important] Rotation des décors, ordre de Raji du 2026-11-16
 > Chaque nouveau carrousel prend un décor **pas encore attribué** dans ce tableau. On ne réutilise un décor que lorsque les 27 ont tous servi une fois. Le décor sert aux images 1 et 12 du carrousel, l'île et la scène d'avis. Les autres images sont sur fond blanc.

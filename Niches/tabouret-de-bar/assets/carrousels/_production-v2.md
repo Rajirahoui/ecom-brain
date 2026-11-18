@@ -59,7 +59,7 @@ Les décors suivent la bibliothèque. D5 à D27 servent d'abord ; une fois les 2
 | 28 | `tabouret-velours-bleu-canard-reglable` | 609508654999146 | D5 | en ligne (2026-11-18, PC) |
 | 29 | `tabouret-chenille-terracotta-65-cm-lot-4` | 609759910563068 | D6 | en ligne (2026-11-18, PC) |
 | 30 | `tabouret-transparent-pieds-noirs-65-cm` | 609855205152024 | D7 | en ligne (2026-11-18, PC) |
-| 31 | `tabouret-velours-pivotant-gris` | 601100684549472 | D8 | en cours sur le Mac (lancé le 18-11) : oublié du lot, même modèle que le pivotant noir, coloris gris profond |
+| 31 | `tabouret-velours-pivotant-gris` | 601100684549472 | D8 | en ligne (2026-11-18) ; oublié du lot, même modèle que le pivotant noir, coloris gris profond |
 
 ## Partage Mac / PC (18-11)
 
@@ -73,10 +73,10 @@ Partage Mac / PC : un groupe = une ligne. Ne prendre qu'un groupe « à faire »
 
 | Groupe | Copies (n°) | Originaux | État |
 |---|---|---|---|
-| 1 | 1 à 11 | `tabouret-velours-tresse-creme-dore`, `tabouret-velours-vert-coque-losanges`, `tabouret-velours-pivotant-noir`, `tabouret-coussins-tissu-vert` | en cours sur le Mac (lancé le 18-11) |
+| 1 | 1 à 11 | `tabouret-velours-tresse-creme-dore`, `tabouret-velours-vert-coque-losanges`, `tabouret-velours-pivotant-noir`, `tabouret-coussins-tissu-vert` | en ligne (2026-11-18, Mac), 11 copies vérifiées |
 | 2 | 12 à 22 | `tabouret-tissu-lin-gris-clair`, `tabouret-velours-bleu-dossier-haut`, `tabouret-velours-gris-accoudoirs`, `tabouret-simili-rouge-reglable` | en cours sur le Mac (lancé le 18-11) |
 | 3 | 23 à 32 | `tabouret-industriel-noir-bois-sans-dossier`, `tabouret-velours-pivotant-marron`, `tabouret-bois-simili-blanc-scandinave`, `tabouret-plastique-noir-ajoure-65-cm` | en cours sur le Mac (lancé le 18-11) |
-| 4 | 33 à 42 | `tabouret-velours-noir-accoudoirs-60-cm`, `tabouret-coque-tissu-beige`, `tabouret-simili-noir-dossier-ajoure`, `tabouret-metal-noir-empilable-76-cm-lot-4` | à faire |
+| 4 | 33 à 42 | `tabouret-velours-noir-accoudoirs-60-cm`, `tabouret-coque-tissu-beige`, `tabouret-simili-noir-dossier-ajoure`, `tabouret-metal-noir-empilable-76-cm-lot-4` | en cours sur le Mac (lancé le 18-11) |
 | 5 | 43 à 55 | `tabouret-rotin-naturel-66-cm`, `tabouret-simili-gris-chrome-accoudoirs`, `tabouret-velours-bordeaux-reglable`, `tabouret-simili-cuir-marron` | à faire |
 | 6 | 56 à 65 | `tabouret-industriel-carre-sans-dossier-lot-4`, `tabouret-scandinave-coque-blanche-69-cm`, `tabouret-acacia-rond-75-cm`, `tabouret-bois-assise-selle-reglable` | à faire |
 | 7 | 66 à 75 | `tabouret-cannage-rotin-bois-66-cm`, `tabouret-pliant-effet-rotin-marron-80-cm`, `tabouret-pliant-noir-dossier-60-cm`, `tabouret-transparent-pieds-chromes-66-cm` | à faire |
