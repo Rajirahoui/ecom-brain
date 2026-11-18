@@ -80,6 +80,7 @@ Décors écartés : les scènes de terrasse, de jardin et de bord de mer. Les sc
 | D11 | Tabouret velours vert, coque matelassée en losanges (Temu 601099664204268), carrousel v2 | 2026-11-16 |
 | D1 | Tabouret pivotant velours noir matelassé à accoudoirs (Temu 601100684549472), carrousel v2 | 2026-11-16 |
 | D3 | Tabouret tissu vert à coussins, dossier lombaire (Temu 601101558970824), carrousel v2 | 2026-11-17 |
+| D3 (2e usage) | Tabouret d'extérieur résine tressée et acacia, 100 cm (Temu 607013010521465), carrousel v2 fait sur le PC : îlot à 102 cm, bol noir et lavande, appareil de biais | 2026-11-18 |
 | D4 | Tabouret tissu gris clair réglable, dossier à 6 carrés (Temu 601099657140716), carrousel v2 | 2026-11-17 |
 | D4 (2e usage) | Tabouret pliant noir, 80 cm (Temu 608917560108173), carrousel v2 fait sur le PC : table haute en pin à 107 cm, plateau en rotin et tasses, pothos, appareil de biais | 2026-11-18 |
 | D7 | Tabouret simili cuir rouge matelassé, pied chromé réglable (Temu 601099625246036), carrousel v2 | 2026-11-17 |
