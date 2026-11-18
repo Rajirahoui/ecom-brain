@@ -1,0 +1,97 @@
+{
+ "produit": "gid://shopify/Product/16373507653957",
+ "handle": "tabouret-de-bar-effet-rotin-pliant-marron-80-cm",
+ "date": "2026-11-18 17:48",
+ "medias": [
+  {
+   "id": "gid://shopify/MediaImage/76192533381445",
+   "alt": "Lot de 2 tabourets de bar pliants effet rotin marron sur fond blanc",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:35:15Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-pliant-effet-rotin-marron-80-cm-lot-de-2-01-cover-fond-blanc.jpg?v=1794612917"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76192533414213",
+   "alt": "Quatre tabourets de bar pliants effet rotin devant un îlot",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:35:15Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-pliant-effet-rotin-marron-80-cm-lot-de-2-02-ilot-matin.jpg?v=1794612917"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76192533446981",
+   "alt": "Tabouret de bar pliant effet rotin, assise à 80 cm",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:35:15Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-pliant-effet-rotin-marron-80-cm-lot-de-2-03-hauteur.jpg?v=1794612917"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76192533479749",
+   "alt": "Gros plan sur l'assise en résine tressée effet rotin et sa poignée",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:35:15Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-pliant-effet-rotin-marron-80-cm-lot-de-2-04-macro-matiere.jpg?v=1794612917"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76192533512517",
+   "alt": "Pieds en croisillon et repose-pieds du tabouret de bar pliant effet rotin",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:35:15Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-pliant-effet-rotin-marron-80-cm-lot-de-2-05-tenue.jpg?v=1794612917"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76192533545285",
+   "alt": "Tabouret de bar effet rotin avec ses deux repose-pieds",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:35:15Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-pliant-effet-rotin-marron-80-cm-lot-de-2-06-confort.jpg?v=1794612917"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76192533578053",
+   "alt": "Tabouret de bar pliant effet rotin replié à plat contre un mur",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:35:15Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-pliant-effet-rotin-marron-80-cm-lot-de-2-07-dossier.jpg?v=1794612917"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76192533610821",
+   "alt": "Cotes du tabouret de bar pliant effet rotin",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:35:15Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-pliant-effet-rotin-marron-80-cm-lot-de-2-08-cotes.jpg?v=1794612917"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76192533643589",
+   "alt": "Avis client, tabouret de bar velours marron",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:35:15Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-pliant-effet-rotin-marron-80-cm-lot-de-2-09-avis-client.jpg?v=1794612917"
+   }
+  }
+ ]
+}
