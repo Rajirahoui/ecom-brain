@@ -1,0 +1,97 @@
+{
+ "produit": "gid://shopify/Product/16373540028741",
+ "handle": "chaise-de-bar-velours-bleu-canard-reglable",
+ "date": "2026-11-18 15:36",
+ "medias": [
+  {
+   "id": "gid://shopify/MediaImage/76191609061701",
+   "alt": "Lot de 2 tabourets de bar en velours bleu canard sur fond blanc",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:13:16Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-velours-bleu-canard-reglable-lot-de-2-01-cover-fond-blanc.jpg?v=1794611599"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76191609094469",
+   "alt": "Quatre tabourets de bar bleu canard devant un îlot",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:13:16Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-velours-bleu-canard-reglable-lot-de-2-02-ilot-matin.jpg?v=1794611599"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76191609127237",
+   "alt": "Tabouret de bar bleu canard, assise de 60 à 82 cm",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:13:16Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-velours-bleu-canard-reglable-lot-de-2-03-hauteur.jpg?v=1794611599"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76191609160005",
+   "alt": "Gros plan sur le velours bleu canard du tabouret de bar",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:13:16Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-velours-bleu-canard-reglable-lot-de-2-04-macro-matiere.jpg?v=1794611599"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76191609192773",
+   "alt": "Vérin, repose-pieds et pied noirs du tabouret de bar bleu canard",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:13:16Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-velours-bleu-canard-reglable-lot-de-2-05-tenue.jpg?v=1794611599"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76191609225541",
+   "alt": "Tabouret de bar bleu canard avec dossier arrondi et repose-pieds",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:13:16Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-velours-bleu-canard-reglable-lot-de-2-06-confort.jpg?v=1794611599"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76191609258309",
+   "alt": "Dossier arrondi du tabouret de bar bleu canard",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:13:16Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-velours-bleu-canard-reglable-lot-de-2-07-dossier.jpg?v=1794611599"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76191609291077",
+   "alt": "Cotes du tabouret de bar bleu canard réglable",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:13:16Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-velours-bleu-canard-reglable-lot-de-2-08-cotes.jpg?v=1794611599"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76191609323845",
+   "alt": "Avis client, tabouret de bar velours marron",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:13:16Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-velours-bleu-canard-reglable-lot-de-2-09-avis-client.jpg?v=1794611599"
+   }
+  }
+ ]
+}
