@@ -59,6 +59,7 @@ Les décors suivent la bibliothèque. D5 à D27 servent d'abord ; une fois les 2
 | 28 | `tabouret-velours-bleu-canard-reglable` | 609508654999146 | D5 | en ligne (2026-11-18, PC) |
 | 29 | `tabouret-chenille-terracotta-65-cm-lot-4` | 609759910563068 | D6 | en ligne (2026-11-18, PC) |
 | 30 | `tabouret-transparent-pieds-noirs-65-cm` | 609855205152024 | D7 | en ligne (2026-11-18, PC) |
+| 31 | `tabouret-velours-pivotant-gris` | 601100684549472 | D8 | en cours sur le Mac (lancé le 18-11) : oublié du lot, même modèle que le pivotant noir, coloris gris profond |
 
 ## Partage Mac / PC (18-11)
 
