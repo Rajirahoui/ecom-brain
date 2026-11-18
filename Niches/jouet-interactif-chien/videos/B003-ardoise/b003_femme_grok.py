@@ -20,13 +20,36 @@ b003.CLES, b003.CLIPS = V2 / 'cles', V2 / 'clips'
 v4.SORTIE = ICI / 'B003-version-finale-femme-v2.mp4'
 FEMME_A = ("an ordinary woman about 42 years old, not a model, with a round soft face, light freckles, fine lines and little make-up, "
            "honey-blond hair in a casual, slightly messy high ponytail with flyaway strands, in a blue long-sleeve top")
-b003.PLANS = [(p[0], p[1], p[2], p[3], p[4], p[5].replace(v4.FEMME, FEMME_A)) if p[0] in PLANS_F else p
+b003.PLANS = [(p[0], p[1], p[2], p[3], p[4], p[5].replace(v4.FEMME, FEMME_A).replace(v4.FEMME[0].upper() + v4.FEMME[1:], FEMME_A[0].upper() + FEMME_A[1:])) if p[0] in PLANS_F else p
               for PLANS_F in [('S01', 'S03', 'S20')] for p in b003.PLANS]
 v4.PERSONNE_F = (" Same ordinary woman in every frame: the same round soft face with light freckles and fine lines, the same "
                  "honey-blond messy high ponytail with flyaway strands, small pearl stud earrings, the same blue long-sleeve top, watch "
                  "and ring; real skin with pores, never smooth, waxy or doll-like; her face keeps its shape while she moves, no morphing. "
                  "The light on her face stays exactly that of the reference frames, with the same phone-video softness and grain.")
 PLANS = ['S01', 'S03', 'S20']
+# 19/11, Raji : « la tête ne bouge pas et le corps bouge » (5 clés avec la MÊME tête recollée -> tête figée). S03 : clé de début et
+# de fin seulement (même femme), 2 s (durée réelle du plan, 1,9 s), Grok libre de bouger la tête naturellement. +9 cr :
+# plafond 150 -> 160 sur « corrige » de Raji.
+b003.PLAFOND = 170.0   # 19/11 : +9 cr pour la version caméra fixe (« corrige »)
+_cles_plan, _duree = b003.cles_plan, b003.duree
+# 19/11 (2e correction) : la source est quasi immobile en S03 (caméra fixe, flux du décor = 0) ; début ET fin = la clé 215
+# (copiée en 187 et 243 dans `cles-fixe/`), la femme ne peut pas dériver ; seule la main dessine.
+b003.cles_plan = lambda pid: [187, 243] if pid == 'S03' else _cles_plan(pid)
+b003.duree = lambda pid: 2 if pid == 'S03' else _duree(pid)
+b003.CONSIGNES_GROK['S03'] = (" The camera is on a tripod: completely static, no movement, no sway, no zoom. She sits still and "
+                              "concentrates: only her drawing hand makes small, slow strokes with the marker on the board; her head "
+                              "and her body move only very slightly and naturally TOGETHER (a tiny breathing movement), never one "
+                              "without the other. Her face stays exactly the same woman. Nothing in the room moves.")
+_reperes, _requete = b003.reperes, b003.requete
+b003.reperes = lambda pid: [] if pid == 'S03' else _reperes(pid)          # début et fin seulement
+
+
+def _requete_f(pid):
+    ks, D, prompt = _requete(pid)
+    return ks, D, prompt + b003.CONSIGNES_GROK.get(pid, '') if pid == 'S03' else prompt
+
+
+b003.requete = _requete_f
 ETAGERE = False   # v2 : pas d'étagère inventée par Grok dans S01 (vérifié à l'œil), correctif coupé
 MAINS = ['S04', 'S05', 'S06', 'S10', 'S11']   # b003_mains_femme.py : vraies mains de la dame, sans IA
 
