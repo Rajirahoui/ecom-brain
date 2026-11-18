@@ -75,8 +75,8 @@ Partage Mac / PC : un groupe = une ligne. Ne prendre qu'un groupe « à faire »
 |---|---|---|---|
 | 1 | 1 à 11 | `tabouret-velours-tresse-creme-dore`, `tabouret-velours-vert-coque-losanges`, `tabouret-velours-pivotant-noir`, `tabouret-coussins-tissu-vert` | en ligne (2026-11-18, Mac), 11 copies vérifiées |
 | 2 | 12 à 22 | `tabouret-tissu-lin-gris-clair`, `tabouret-velours-bleu-dossier-haut`, `tabouret-velours-gris-accoudoirs`, `tabouret-simili-rouge-reglable` | en ligne (2026-11-18, Mac), 11 copies vérifiées |
-| 3 | 23 à 32 | `tabouret-industriel-noir-bois-sans-dossier`, `tabouret-velours-pivotant-marron`, `tabouret-bois-simili-blanc-scandinave`, `tabouret-plastique-noir-ajoure-65-cm` | en cours sur le Mac (lancé le 18-11) |
-| 4 | 33 à 42 | `tabouret-velours-noir-accoudoirs-60-cm`, `tabouret-coque-tissu-beige`, `tabouret-simili-noir-dossier-ajoure`, `tabouret-metal-noir-empilable-76-cm-lot-4` | en cours sur le Mac (lancé le 18-11) |
+| 3 | 23 à 32 | `tabouret-industriel-noir-bois-sans-dossier`, `tabouret-velours-pivotant-marron`, `tabouret-bois-simili-blanc-scandinave`, `tabouret-plastique-noir-ajoure-65-cm` | repris par le PC (18-11, 18 h, accord de Raji) : copies restantes |
+| 4 | 33 à 42 | `tabouret-velours-noir-accoudoirs-60-cm`, `tabouret-coque-tissu-beige`, `tabouret-simili-noir-dossier-ajoure`, `tabouret-metal-noir-empilable-76-cm-lot-4` | repris par le PC (18-11, 18 h, accord de Raji) : copies restantes |
 | 5 | 43 à 55 | `tabouret-rotin-naturel-66-cm`, `tabouret-simili-gris-chrome-accoudoirs`, `tabouret-velours-bordeaux-reglable`, `tabouret-simili-cuir-marron` | en cours sur le Mac (lancé le 18-11) |
 | 6 | 56 à 65 | `tabouret-industriel-carre-sans-dossier-lot-4`, `tabouret-scandinave-coque-blanche-69-cm`, `tabouret-acacia-rond-75-cm`, `tabouret-bois-assise-selle-reglable` | en cours sur le Mac (lancé le 18-11) |
 | 7 | 66 à 75 | `tabouret-cannage-rotin-bois-66-cm`, `tabouret-pliant-effet-rotin-marron-80-cm`, `tabouret-pliant-noir-dossier-60-cm`, `tabouret-transparent-pieds-chromes-66-cm` | en ligne (2026-11-18, PC), 10 copies vérifiées |
