@@ -105,6 +105,7 @@ Décors écartés : les scènes de terrasse, de jardin et de bord de mer. Les sc
 | D27 | Table haute de salle à manger : tabouret pliant noir à dossier 60 cm (Temu 603446023411305), carrousel v2 | 2026-11-18 |
 | D1 | Cuisine sauge (2e passage) : tabouret transparent pieds chromés 66 cm (Temu 603524406589858), carrousel v2 | 2026-11-18 |
 | D11 | Blanc lumineux (2e passage) : tabouret osier tressé bois et lin 67 cm (Temu 606996266883677), carrousel v2 | 2026-11-18 |
+| D2 | Tasseaux noyer et travertin (2e passage) : tabouret pliant noir à haut dossier 77 cm (Temu 604195763654611), carrousel v2 | 2026-11-18 |
 
 > [!important] Rotation des décors, ordre de Raji du 2026-11-16
 > Chaque nouveau carrousel prend un décor **pas encore attribué** dans ce tableau. On ne réutilise un décor que lorsque les 27 ont tous servi une fois. Le décor sert aux images 1 et 12 du carrousel, l'île et la scène d'avis. Les autres images sont sur fond blanc.
