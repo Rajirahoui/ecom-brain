@@ -99,6 +99,7 @@ Décors écartés : les scènes de terrasse, de jardin et de bord de mer. Les sc
 | D21 | Vert forêt laqué : tabouret industriel carré sans dossier, lot de 4 (Temu 603562541170348), carrousel v2 | 2026-11-18 |
 | D22 | Enduit beige et rotin : tabouret scandinave coque blanche 69 cm (Temu 603735682040120), carrousel v2 | 2026-11-18 |
 | D23 | Poutres et blanc chaulé : tabouret acacia rond 75 cm (Temu 604085990334732), carrousel v2 | 2026-11-18 |
+| D24 | Pierre grise brute : tabouret bois assise selle réglable (Temu 601099666161500), carrousel v2 | 2026-11-18 |
 
 > [!important] Rotation des décors, ordre de Raji du 2026-11-16
 > Chaque nouveau carrousel prend un décor **pas encore attribué** dans ce tableau. On ne réutilise un décor que lorsque les 27 ont tous servi une fois. Le décor sert aux images 1 et 12 du carrousel, l'île et la scène d'avis. Les autres images sont sur fond blanc.

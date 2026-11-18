@@ -15,20 +15,17 @@ def D(s, w='Regular'):
 
 # --- silhouette
 src = Image.open(SRC).convert('RGB'); W, H = src.size; px = src.load()
-ff = src.copy()
-for c in [(0, 0), (W - 1, 0), (0, H - 1), (W - 1, H - 1)]:
-    ImageDraw.floodfill(ff, c, (255, 0, 255), thresh=28)
-fp = ff.load(); m = Image.new('L', (W, H), 0); mp = m.load()
-for y in range(H):
-    for x in range(W):
-        if fp[x, y] != (255, 0, 255): mp[x, y] = 255
-m = m.filter(ImageFilter.MedianFilter(5))
-bb = m.getbbox(); TOP, SOL = bb[1], 1228          # sol = bas du socle (mesuré sur 06-profil.png)
-SEAT = 370                                         # dessus de l'assise
+# Masque par seuil (pas par remplissage depuis les coins comme le gris), comme l'industriel noir et bois : le blanc enfermé dans la
+# boucle du repose-pieds reste vide ; l'ombre de contact sous le socle (gris clair) n'entre pas dans la silhouette.
+m = src.convert('L').point(lambda v: 255 if v < 205 else 0)
+m = m.filter(ImageFilter.MedianFilter(3))
+bb = m.getbbox(); TOP, SOL = bb[1], 1105          # sol = bas du socle (mesuré sur 06-profil.png, après réduction des marges)
+SEAT = 135                                         # dessus de l'assise
 K = (SOL - SEAT) / 81.0                            # px par cm : la photo = assise au plus haut
 
-# Colonne seule, sans levier ni repose-pieds : 645-820 (sous le levier) puis 905-1075 (sous le repose-pieds).
-ZONES = [(645, 820), (905, 1075)]
+# Colonne seule, sans levier ni repose-pieds : 370-605 (sous le levier) puis 680-955 (sous le repose-pieds).
+# Mesures sur 06-profil.png : assise 125-215, levier 215-360, repose-pieds 615-670, socle 965-1105.
+ZONES = [(370, 605), (680, 955)]
 def silhouette(assise_cm):
     retire = int(round((81 - assise_cm) * K))
     morceaux, debut = [], TOP
