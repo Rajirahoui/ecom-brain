@@ -1,0 +1,88 @@
+{
+ "produit": "gid://shopify/Product/16369592992069",
+ "handle": "tabouret-de-bar-pliant-noir-80-cm-lot-de-2",
+ "date": "2026-11-18 09:07",
+ "medias": [
+  {
+   "id": "gid://shopify/MediaImage/76185445335365",
+   "alt": "Lot de 2 tabourets de bar pliants noirs sur fond blanc",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-pliant-noir-80-cm-lot-de-2-01-cover-fond-blanc.jpg?v=1794584072"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76185445368133",
+   "alt": "Quatre tabourets de bar pliants noirs devant un îlot",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-pliant-noir-80-cm-lot-de-2-02-ilot-matin.jpg?v=1794584072"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76185445400901",
+   "alt": "Tabouret de bar pliant, assise à 80 cm",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-pliant-noir-80-cm-lot-de-2-03-hauteur.jpg?v=1794584071"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76185445433669",
+   "alt": "Gros plan sur l'assise en résine et la poignée du tabouret de bar pliant",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-pliant-noir-80-cm-lot-de-2-04-macro-matiere.jpg?v=1794584072"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76185445466437",
+   "alt": "Goupille de sécurité et pieds en acier du tabouret de bar pliant",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-pliant-noir-80-cm-lot-de-2-05-tenue.jpg?v=1794584071"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76185445499205",
+   "alt": "Tabouret de bar pliant noir avec repose-pieds",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-pliant-noir-80-cm-lot-de-2-06-confort.jpg?v=1794584072"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76185445531973",
+   "alt": "Tabouret de bar pliant replié à plat contre un mur",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-pliant-noir-80-cm-lot-de-2-07-dossier.jpg?v=1794584072"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76185445564741",
+   "alt": "Cotes du tabouret de bar pliant noir",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-pliant-noir-80-cm-lot-de-2-08-cotes.jpg?v=1794584071"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76185445597509",
+   "alt": "Avis client, tabouret de bar velours marron",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-pliant-noir-80-cm-lot-de-2-09-avis-client.jpg?v=1794584072"
+   }
+  }
+ ]
+}

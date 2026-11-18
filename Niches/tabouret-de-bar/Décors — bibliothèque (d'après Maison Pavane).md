@@ -80,10 +80,15 @@ Décors écartés : les scènes de terrasse, de jardin et de bord de mer. Les sc
 | D11 | Tabouret velours vert, coque matelassée en losanges (Temu 601099664204268), carrousel v2 | 2026-11-16 |
 | D1 | Tabouret pivotant velours noir matelassé à accoudoirs (Temu 601100684549472), carrousel v2 | 2026-11-16 |
 | D3 | Tabouret tissu vert à coussins, dossier lombaire (Temu 601101558970824), carrousel v2 | 2026-11-17 |
+| D3 (2e usage) | Tabouret d'extérieur résine tressée et acacia, 100 cm (Temu 607013010521465), carrousel v2 fait sur le PC : îlot à 102 cm, bol noir et lavande, appareil de biais | 2026-11-18 |
 | D4 | Tabouret tissu gris clair réglable, dossier à 6 carrés (Temu 601099657140716), carrousel v2 | 2026-11-17 |
+| D4 (2e usage) | Tabouret pliant noir, 80 cm (Temu 608917560108173), carrousel v2 fait sur le PC : table haute en pin à 107 cm, plateau en rotin et tasses, pothos, appareil de biais | 2026-11-18 |
 | D7 | Tabouret simili cuir rouge matelassé, pied chromé réglable (Temu 601099625246036), carrousel v2 | 2026-11-17 |
+| D7 (2e usage) | Tabouret transparent à pieds noirs, 65 cm (Temu 609855205152024), carrousel v2 fait sur le PC : plan en chêne à 92 cm, carreaux à étoiles, appareil de biais | 2026-11-18 |
 | D6 | Tabouret velours gris foncé à accoudoirs, réglable (Temu 601099657628589), carrousel v2 | 2026-11-17 |
+| D6 (2e usage) | Tabouret chenille terracotta, 65 cm, lot de 4 (Temu 609759910563068), carrousel v2 fait sur le PC : retombée à gauche, olivier en terre cuite, appareil de biais | 2026-11-18 |
 | D5 | Tabouret velours bleu à dossier haut, réglable (Temu 601099676112099), carrousel v2 | 2026-11-17 |
+| D5 (2e usage) | Tabouret velours bleu canard réglable (Temu 609508654999146), carrousel v2 fait sur le PC : frigo à gauche, plateau en noyer et cruche, romarin, appareil de biais | 2026-11-18 |
 | D9 | Tabouret pivotant velours marron à accoudoirs, réglable (Temu 601101906944196), carrousel v2 | 2026-11-17 |
 | D10 | Tabouret scandinave en bois et simili cuir blanc, 65 cm (Temu 601099677866368), carrousel v2 | 2026-11-17 |
 | D8 | Tabouret industriel noir et bois vieilli, sans dossier, 71 cm (Temu 601099662939845), carrousel v2 | 2026-11-17 |
@@ -106,6 +111,11 @@ Décors écartés : les scènes de terrasse, de jardin et de bord de mer. Les sc
 | D1 | Cuisine sauge (2e passage) : tabouret transparent pieds chromés 66 cm (Temu 603524406589858), carrousel v2 | 2026-11-18 |
 | D11 | Blanc lumineux (2e passage) : tabouret osier tressé bois et lin 67 cm (Temu 606996266883677), carrousel v2 | 2026-11-18 |
 | D2 | Tasseaux noyer et travertin (2e passage) : tabouret pliant noir à haut dossier 77 cm (Temu 604195763654611), carrousel v2 | 2026-11-18 |
+| D3 | Bois cannelé miel (2e passage) : tabouret extérieur résine tressée noire et acacia 100 cm (Temu 607013010521465), carrousel v2 fait par le PC | 2026-11-18 |
+| D4 | Coin bar bohème (2e passage) : tabouret pliant noir 80 cm (Temu 608917560108173), carrousel v2 fait par le PC | 2026-11-18 |
+| D5 | Noyer et plan blanc (2e passage) : tabouret velours bleu canard réglable (Temu 609508654999146), carrousel v2 fait par le PC | 2026-11-18 |
+| D6 | Bois foncé et suspensions bois (2e passage) : tabouret chenille terracotta 65 cm, lot de 4 (Temu 609759910563068), carrousel v2 fait par le PC | 2026-11-18 |
+| D7 | Carreaux ciment (2e passage) : tabouret transparent pieds noirs 65 cm (Temu 609855205152024), carrousel v2 fait par le PC | 2026-11-18 |
 
 > [!important] Rotation des décors, ordre de Raji du 2026-11-16
 > Chaque nouveau carrousel prend un décor **pas encore attribué** dans ce tableau. On ne réutilise un décor que lorsque les 27 ont tous servi une fois. Le décor sert aux images 1 et 12 du carrousel, l'île et la scène d'avis. Les autres images sont sur fond blanc.

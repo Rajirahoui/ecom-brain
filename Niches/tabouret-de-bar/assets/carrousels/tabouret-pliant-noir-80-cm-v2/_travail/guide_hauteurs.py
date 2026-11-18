@@ -1,3 +1,7 @@
+# Guide « quelle hauteur d'assise » pour le tabouret de bar pliant noir, assise FIXE à 80 cm (Temu 608917560108173).
+# PC, 18-11 : copie de ../../tabouret-pliant-effet-rotin-marron-80-cm-v2/_travail/guide_hauteurs.py (Mac), mêmes valeurs (80 cm, plan de 105 à 110 cm,
+# « Plan conseillé » de fiches-produits/tabouret-pliant-noir-80-cm.json). Le reste de l'en-tête est celui du marron.
+# ---
 # Guide « quelle hauteur d'assise » pour le tabouret de bar pliant effet rotin marron, assise FIXE à 80 cm (Temu 603357506816352).
 # Copie de ../../tabouret-acacia-rond-75-cm-v2/_travail/guide_hauteurs.py (cas « hauteur fixe » du brief du 17-11, issu du gris
 # ../../tabouret-tissu-lin-gris-clair-v2/_travail/guide_hauteurs.py) : un seul panneau, recentré sur la planche, celui du plan qui
