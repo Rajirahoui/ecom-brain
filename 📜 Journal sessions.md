@@ -22,6 +22,23 @@ updated: 2026-11-16
 - Total : 23 carrousels v2 sur 35. Les modèles 19 à 21 tournent ; 22 à 30 suivent, trois à la fois. À partir du 23, les décors repartent de D1, les 27 ayant servi.
 - Prises allemandes encore fréquentes : quand deux essais ratent, la prise est remplacée en PIL par celle de l'image 1 du même décor, comme le prévoit le brief.
 - **Prochaine étape** : finir les originaux 19 à 30, puis les copies (nouvelle image 1 par copie, images 2 à 12 de l'original).
+- **Suite, jusqu'à 9 h 35** :
+  - Le Mac a mis en ligne les modèles 19 à 25.
+  - Le PC Windows avait repris le lot par la fin : il a fait les modèles 26 à 30, sans que le Mac le sache. Les agents du Mac pour les modèles 26 et 28 ont vu les médias v2 déjà en ligne et se sont arrêtés seuls. J'ai coupé celui du 27 avant tout envoi.
+  - Fusion git faite à la main : le dossier du 27 garde la version du PC, et le suivi comme la table des décors réunissent les deux machines.
+  - Les 35 originaux du lot sont en ligne.
+- **Oublié du lot** : `tabouret-velours-pivotant-gris`, en ligne avec ses 9 photos v1. C'est le même modèle que le pivotant noir, en gris profond. Ligne 31, décor D8, en cours sur le Mac.
+- **Synchro git pendant la génération** : un `pull --rebase --autostash` a recréé un dossier v2 en pleine génération, et des files Codex lancées avec des chemins relatifs ont échoué sans le dire. Le script de génération travaille désormais hors du vault (`tabouret-transparent-pieds-chromes-66-cm-v2/_travail/generer_codex.sh`).
+- **Réseau du matin** : un pare-feu Fortinet intercepte le site public (« SSL certificate problem »). Les vérifications passent par l'API Admin.
+- **Copies lancées (95)** :
+  - Partage Mac / PC par groupes, dans `_production-v2.md` : on réserve un groupe et on pousse avant de lancer.
+  - Décors attribués d'avance dans `_copies-v2.tsv` ; brief : `_brief-agent-copies-v2.md`.
+  - Un script met en ligne chaque copie : image 1 neuve, images 2 à 12 reprises de l'original en ligne, sauvegarde du v1 avant l'envoi.
+  - Groupes 1 et 2 en cours.
+- **Questions ouvertes pour Raji** :
+  - Les modèles vendus à l'unité montrent deux tabourets en image 1 : les garder ainsi ou n'en montrer qu'un ?
+  - Le cannage : la fiche dit 46 × 46 cm, la galerie du fournisseur 48 cm de face.
+  - L'osier : la fiche dit 41 cm de large et 44 cm de profondeur, la galerie dit l'inverse.
 
 ## [2026-11-17] — Tabouret de bar : photos de l'accueil refaites avec nos tabourets (nuit, Mac)
 
