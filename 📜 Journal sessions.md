@@ -615,3 +615,15 @@ updated: 2026-10-05
   - **Persona = racine, pas pair** : produit le BRIEF NICHE, les 4 autres cerveaux le consomment.
 - Écrit : CLAUDE.md, PLAYBOOK, DASHBOARD, SHIP GATE, Conformité HALAL e-commerce, BRIEF NICHE template, 5 cerveaux (_Brains/), ressources (recette MCP, design tokens, carte skills), templates, wiki vide.
 - **Prochaine étape : choisir la première niche** → PLAYBOOK étape 0.
+
+## 2026-11-14 · Campagne 28 (Qamar v2, TrendTrack V3)
+- Formation Qamar v2 relue depuis le vault Meta (Downloads), plan valide par Raji : Europe ouverte, Early + Proof, plancher 40 EUR.
+- TrendTrack V3 : routes internes retirees, recherche par produit via l'API ; 1 199 + 368 produits extraits, 15 008 credits utilises avant la fin d'abonnement.
+- Crible, Ads Library 5 pays, AliExpress : top 3 bloque-disque alarme (FR), planche inox (IT/ES), kit compression (FR) ; oreiller c27 ecarte.
+- Raji choisit le bloque-disque alarme. Module 2 : GO France (0 direct), preuves trylockt (UK, 362 actives) et locksteed (AU, 102) ; contrainte SRA francaise notee ; 7 videos concurrentes sauvegardees. 4 515 credits TrendTrack non utilises a la cloture.
+- Second tour TrendTrack (30-44 ads, cousins, depense UK sans Europe) : antivol de volant a ceinture retenu (meme marque que le bloque-disque) ; GritVac a surveiller ; whipmats en reserve. ~1 430 credits restants.
+- Tour emotion (enfants, chats, famille) : imprimante IA a autocollants (deplay NL, FR vide) et peluche lestee pour Calinuage ; pistes chats trop jeunes. ~730 credits restants.
+- Suite emotion : MagTrack mort (x1,7, FR prise pour Noel) ; sac a dos chat Catventure retenu (FR vide, x3,2). Credits TrendTrack restants : 197.
+- 15/11 : dernier tirage Cadeaux/Famille (rien de retenu), photo datee des retenus, quota TrendTrack epuise (1 credit).
+- 15/11 soir : route interne de l'interface TrendTrack (0 credit) trouvee et calibree ; 7 558 produits tires ; tour emotion sans nouvelle preuve solide.
+- Grille Qamar v2 stricte sur 7 558 produits : 80 passent, 1 inedit (saisonnier) ; produit valide = bloque-disque ; antivol volant et sac chat a passer en module 2.

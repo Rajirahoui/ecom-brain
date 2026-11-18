@@ -1,0 +1,1979 @@
+[
+{
+"produit": "balance IA calories",
+"pays": "FR",
+"mot": "balance calories",
+"total": 0,
+"annonceurs": {},
+"rem": "12980"
+},
+{
+"produit": "balance IA calories",
+"pays": "DE",
+"mot": "Kalorien Waage",
+"total": 0,
+"annonceurs": {},
+"rem": "12905"
+},
+{
+"produit": "balance IA calories",
+"pays": "NL",
+"mot": "calorie weegschaal",
+"total": 0,
+"annonceurs": {},
+"rem": "12830"
+},
+{
+"produit": "balance IA calories",
+"pays": "IT",
+"mot": "bilancia calorie",
+"total": 0,
+"annonceurs": {},
+"rem": "13055"
+},
+{
+"produit": "balance IA calories",
+"pays": "ES",
+"mot": "báscula calorías",
+"total": 0,
+"annonceurs": {},
+"rem": "12905"
+},
+{
+"produit": "bloque-disque alarme",
+"pays": "FR",
+"mot": "bloque disque",
+"total": 0,
+"annonceurs": {},
+"rem": "12905"
+},
+{
+"produit": "bloque-disque alarme",
+"pays": "DE",
+"mot": "Bremsscheibenschloss",
+"total": 9,
+"annonceurs": {
+"freudewing.de": {
+"ads": 9,
+"max_j": 16,
+"page": "Glückstür",
+"live": 568
+}
+},
+"rem": "12966"
+},
+{
+"produit": "bloque-disque alarme",
+"pays": "NL",
+"mot": "schijfremslot",
+"total": 2,
+"annonceurs": {
+"08c139.myshopify.com": {
+"ads": 1,
+"max_j": 206,
+"page": "Fatbikeskopen.nl",
+"live": 121
+},
+"pevore.com": {
+"ads": 1,
+"max_j": 189,
+"page": "Pevore store",
+"live": 36
+}
+},
+"rem": "13038"
+},
+{
+"produit": "bloque-disque alarme",
+"pays": "IT",
+"mot": "bloccadisco",
+"total": 3,
+"annonceurs": {
+"trackting.com": {
+"ads": 1,
+"max_j": 32,
+"page": "Trackting",
+"live": 52
+},
+"pusheblock.it": {
+"ads": 1,
+"max_j": 12,
+"page": "Push & Block - Antifurto per Moto e Scooter",
+"live": 2
+},
+"partseurope.eu": {
+"ads": 1,
+"max_j": 4,
+"page": "PARTS EUROPE",
+"live": 99
+}
+},
+"rem": "12808"
+},
+{
+"produit": "bloque-disque alarme",
+"pays": "ES",
+"mot": "candado de disco",
+"total": 4,
+"annonceurs": {
+"partseurope.eu": {
+"ads": 1,
+"max_j": 4,
+"page": "PARTS EUROPE",
+"live": 99
+},
+"vloha.online": {
+"ads": 3,
+"max_j": 3,
+"page": "Erik Nord",
+"live": 50
+}
+},
+"rem": "12877"
+},
+{
+"produit": "sac de frappe reflexe",
+"pays": "FR",
+"mot": "sac de frappe",
+"total": 10,
+"annonceurs": {
+"lorune.fr": {
+"ads": 1,
+"max_j": 345,
+"page": "Gary campusano",
+"live": 172
+},
+"L’Orange Bleue Courseulles-sur-Mer": {
+"ads": 1,
+"max_j": 5,
+"page": "L’Orange Bleue Courseulles-sur-Mer",
+"live": 1
+},
+"amazon.fr": {
+"ads": 2,
+"max_j": 4,
+"page": "Mariah Stone Author",
+"live": 258
+},
+"odxnfnjk.com": {
+"ads": 6,
+"max_j": 3,
+"page": "Romans incontournables",
+"live": 55
+}
+},
+"rem": "12937"
+},
+{
+"produit": "sac de frappe reflexe",
+"pays": "DE",
+"mot": "Boxsack",
+"total": 196,
+"annonceurs": {
+"tier-herzen.de": {
+"ads": 3,
+"max_j": 715,
+"page": "Tier-Herzen",
+"live": 223
+},
+"punchfit.de": {
+"ads": 27,
+"max_j": 705,
+"page": "PunchFit.de",
+"live": 236
+},
+"boutiqunb.com": {
+"ads": 1,
+"max_j": 254,
+"page": "Boutiqunb us",
+"live": 330
+},
+"vynexboxpro.com": {
+"ads": 2,
+"max_j": 176,
+"page": "VYNEX Boxpro",
+"live": 13
+},
+"kravmaganord.lu": {
+"ads": 2,
+"max_j": 171,
+"page": "Krav Maga Nord",
+"live": 51
+},
+"tierbedarf-pro.de": {
+"ads": 2,
+"max_j": 123,
+"page": "Tierbedarf-Plus",
+"live": 223
+},
+"pullup-dip.de": {
+"ads": 2,
+"max_j": 101,
+"page": "Pullup & Dip",
+"live": 348
+},
+"brooklynfitboxing.com": {
+"ads": 2,
+"max_j": 50,
+"page": "Brooklyn Fitboxing Germany",
+"live": 15
+},
+"betterme-betterwoman.com": {
+"ads": 8,
+"max_j": 28,
+"page": "Lessie Fitness",
+"live": 7508
+},
+"de.vivva.eu": {
+"ads": 1,
+"max_j": 30,
+"page": "Vivva De",
+"live": 241
+}
+},
+"rem": "12937"
+},
+{
+"produit": "sac de frappe reflexe",
+"pays": "NL",
+"mot": "bokszak",
+"total": 28,
+"annonceurs": {
+"boxingsociety.nl": {
+"ads": 8,
+"max_j": 217,
+"page": "Boxing Society",
+"live": 71
+},
+"joyagear.com": {
+"ads": 8,
+"max_j": 151,
+"page": "Joya Fightgear",
+"live": 58
+},
+"boxingcompany.nl": {
+"ads": 1,
+"max_j": 95,
+"page": "Boxing Company",
+"live": 3
+},
+"powerfulwomen.nl": {
+"ads": 5,
+"max_j": 51,
+"page": "Powerful Women",
+"live": 9
+},
+"fight2win.nl": {
+"ads": 5,
+"max_j": 36,
+"page": "Fight2win",
+"live": 20
+},
+"kobo.com": {
+"ads": 1,
+"max_j": 30,
+"page": "Mariah Stone Author",
+"live": 258
+}
+},
+"rem": "12820"
+},
+{
+"produit": "sac de frappe reflexe",
+"pays": "IT",
+"mot": "sacco da boxe",
+"total": 3,
+"annonceurs": {
+"bhnkmall.com": {
+"ads": 2,
+"max_j": 8,
+"page": "Bhnkmall US",
+"live": 674
+},
+"amazon.it": {
+"ads": 1,
+"max_j": 4,
+"page": "Mariah Stone Author",
+"live": 258
+}
+},
+"rem": "12815"
+},
+{
+"produit": "sac de frappe reflexe",
+"pays": "ES",
+"mot": "saco de boxeo",
+"total": 3,
+"annonceurs": {
+"info.gimnasioyboxeo.com": {
+"ads": 1,
+"max_j": 8,
+"page": "Phoenix Club",
+"live": 4
+},
+"amazon.es": {
+"ads": 2,
+"max_j": 4,
+"page": "Mariah Stone Author",
+"live": 258
+}
+},
+"rem": "12810"
+},
+{
+"produit": "lunchbox chauffante",
+"pays": "FR",
+"mot": "lunch box chauffante",
+"total": 6,
+"annonceurs": {
+"monbento.com": {
+"ads": 1,
+"max_j": 463,
+"page": "monbento",
+"live": 93
+},
+"play.google.com": {
+"ads": 1,
+"max_j": 387,
+"page": null,
+"live": null
+},
+"heatsbox.com": {
+"ads": 4,
+"max_j": 5,
+"page": "HeatsBox",
+"live": 301
+}
+},
+"rem": "12801"
+},
+{
+"produit": "lunchbox chauffante",
+"pays": "DE",
+"mot": "elektrische Lunchbox",
+"total": 11,
+"annonceurs": {
+"freudewing.de": {
+"ads": 1,
+"max_j": 101,
+"page": "Katzeohr",
+"live": 295
+},
+"vigoexpress.de": {
+"ads": 1,
+"max_j": 85,
+"page": "Vigoexpress",
+"live": 199
+},
+"duchro.com": {
+"ads": 2,
+"max_j": 61,
+"page": "Duchro us",
+"live": 127
+},
+"noveltyh.com": {
+"ads": 3,
+"max_j": 9,
+"page": "Noveltyh.shop",
+"live": 205
+},
+"gerwant.com": {
+"ads": 2,
+"max_j": 3,
+"page": "Gerwant",
+"live": 313
+},
+"vollstern.de": {
+"ads": 1,
+"max_j": 1,
+"page": "Herther67",
+"live": 206
+},
+"dussedorf.de": {
+"ads": 1,
+"max_j": 2,
+"page": "Dussedorf=m",
+"live": 1091
+}
+},
+"rem": "12784"
+},
+{
+"produit": "lunchbox chauffante",
+"pays": "NL",
+"mot": "verwarmde lunchbox",
+"total": 1,
+"annonceurs": {
+"forbyshopcn.com": {
+"ads": 1,
+"max_j": 1,
+"page": "Forbyshopcn shop",
+"live": 180
+}
+},
+"rem": "12782"
+},
+{
+"produit": "lunchbox chauffante",
+"pays": "IT",
+"mot": "lunch box elettrica",
+"total": 0,
+"annonceurs": {},
+"rem": "12782"
+},
+{
+"produit": "lunchbox chauffante",
+"pays": "ES",
+"mot": "fiambrera eléctrica",
+"total": 17,
+"annonceurs": {
+"jupplies.com": {
+"ads": 15,
+"max_j": 44,
+"page": "Jupplies",
+"live": 232
+},
+"myhometrucker.com": {
+"ads": 2,
+"max_j": 4,
+"page": "HomeTrucker España",
+"live": 16
+}
+},
+"rem": "12606"
+},
+{
+"produit": "couette lavable sechage rapide",
+"pays": "FR",
+"mot": "couette lavable",
+"total": 3,
+"annonceurs": {
+"zelesta.fr": {
+"ads": 2,
+"max_j": 22,
+"page": "Zelesta.fr",
+"live": 209
+},
+"lesdormeurs.com": {
+"ads": 1,
+"max_j": 4,
+"page": "Les Dormeurs",
+"live": 359
+}
+},
+"rem": "12676"
+},
+{
+"produit": "couette lavable sechage rapide",
+"pays": "DE",
+"mot": "Bettdecke waschbar",
+"total": 0,
+"annonceurs": {},
+"rem": "12751"
+},
+{
+"produit": "couette lavable sechage rapide",
+"pays": "NL",
+"mot": "dekbed wasbaar",
+"total": 2,
+"annonceurs": {
+"smulderstextiel.nl": {
+"ads": 1,
+"max_j": 194,
+"page": "Smulderstextiel.nl",
+"live": 126
+},
+"dekbed-discounter.nl": {
+"ads": 1,
+"max_j": 78,
+"page": "Dekbed-Discounter.nl",
+"live": 2284
+}
+},
+"rem": "12823"
+},
+{
+"produit": "couette lavable sechage rapide",
+"pays": "IT",
+"mot": "piumino lavabile",
+"total": 0,
+"annonceurs": {},
+"rem": "12673"
+},
+{
+"produit": "couette lavable sechage rapide",
+"pays": "ES",
+"mot": "edredón lavable",
+"total": 0,
+"annonceurs": {},
+"rem": "12673"
+},
+{
+"produit": "oreiller cervical",
+"pays": "FR",
+"mot": "oreiller cervical",
+"total": 61,
+"annonceurs": {
+"pages.somnilys.com": {
+"ads": 1,
+"max_j": 459,
+"page": "Somnilys",
+"live": 200
+},
+"somnilys.com": {
+"ads": 18,
+"max_j": 359,
+"page": "Céline Martinez",
+"live": 5
+},
+"ydeko.com": {
+"ads": 15,
+"max_j": 322,
+"page": "YDEKO",
+"live": 48
+},
+"cervizen-shop.com": {
+"ads": 7,
+"max_j": 138,
+"page": "ToutouPad",
+"live": 455
+},
+"odozod.com": {
+"ads": 2,
+"max_j": 125,
+"page": "Odozod",
+"live": 82
+},
+"t-comfort.com": {
+"ads": 1,
+"max_j": 47,
+"page": "Drynae",
+"live": 73
+},
+"sleeny.shop": {
+"ads": 2,
+"max_j": 20,
+"page": "Sleeny",
+"live": 13
+},
+"chambler.fr": {
+"ads": 2,
+"max_j": 16,
+"page": "Chambler",
+"live": 5
+},
+"cabellia.com": {
+"ads": 1,
+"max_j": 10,
+"page": "Cabellia",
+"live": 61
+},
+"lumiapro-fr.com": {
+"ads": 1,
+"max_j": 7,
+"page": "WirbelFix",
+"live": 29
+}
+},
+"rem": "12673"
+},
+{
+"produit": "oreiller cervical",
+"pays": "DE",
+"mot": "Nackenkissen",
+"total": 387,
+"annonceurs": {
+"travelhugs.de": {
+"ads": 10,
+"max_j": 378,
+"page": "TravelHugs",
+"live": 10
+},
+"smartsleep.com": {
+"ads": 3,
+"max_j": 263,
+"page": "smartsleep",
+"live": 163
+},
+"cozyze.de": {
+"ads": 2,
+"max_j": 184,
+"page": "Cozyze",
+"live": 2
+},
+"twentythree.de": {
+"ads": 6,
+"max_j": 180,
+"page": "twenty:three",
+"live": 2688
+},
+"shop.fitkissen.de": {
+"ads": 1,
+"max_j": 160,
+"page": "Fitkissen",
+"live": 141
+},
+"fitkissen.de": {
+"ads": 1,
+"max_j": 135,
+"page": "Fitkissen",
+"live": 141
+},
+"vitalogen.de": {
+"ads": 7,
+"max_j": 137,
+"page": "Naturheilkunde mit Sabine Hoffmann",
+"live": 356
+},
+"kaioticket.de": {
+"ads": 1,
+"max_j": 129,
+"page": "Kaioticket D",
+"live": 2581
+},
+"dussedorf.de": {
+"ads": 1,
+"max_j": 128,
+"page": "Dussedorf.DU02",
+"live": 241
+},
+"secretlab.eu": {
+"ads": 1,
+"max_j": 127,
+"page": "Secretlab",
+"live": 991
+},
+"dasana.de": {
+"ads": 1,
+"max_j": 123,
+"page": "Dasana",
+"live": 11
+},
+"freudewing.de": {
+"ads": 10,
+"max_j": 110,
+"page": "Katzeohr",
+"live": 295
+},
+"boutiqunb.com": {
+"ads": 1,
+"max_j": 107,
+"page": "Boutiqunb us",
+"live": 330
+},
+"amongoff.com": {
+"ads": 1,
+"max_j": 107,
+"page": "Amongoff",
+"live": 144
+},
+"ergo-kissen.com": {
+"ads": 1,
+"max_j": 99,
+"page": "ErgoKissen",
+"live": 59
+},
+"bestceatly.com": {
+"ads": 1,
+"max_j": 96,
+"page": "Bestceatly hom",
+"live": 78
+},
+"tagesio.com": {
+"ads": 1,
+"max_j": 85,
+"page": "Pre-Tagesio",
+"live": 30
+},
+"shop.pillowdaddy.de": {
+"ads": 1,
+"max_j": 85,
+"page": "Karin Zimmermann",
+"live": 11
+}
+},
+"rem": "12673"
+},
+{
+"produit": "oreiller cervical",
+"pays": "NL",
+"mot": "nekkussen",
+"total": 103,
+"annonceurs": {
+"oostenrijksewinkel.nl": {
+"ads": 1,
+"max_j": 166,
+"page": "Oostenrijksewinkel.nl",
+"live": 3
+},
+"exploreplus.co": {
+"ads": 1,
+"max_j": 162,
+"page": "Explore Plus",
+"live": 185
+},
+"exploreplus.nl": {
+"ads": 33,
+"max_j": 149,
+"page": "Explore Plus",
+"live": 185
+},
+"petra-amsterdam.nl": {
+"ads": 1,
+"max_j": 140,
+"page": "Petra Amsterdam",
+"live": 272
+},
+"okozod.com": {
+"ads": 2,
+"max_j": 131,
+"page": "Okozod",
+"live": 59
+},
+"blackroll.com": {
+"ads": 9,
+"max_j": 108,
+"page": "BLACKROLLnl",
+"live": 257
+},
+"jdurney.com": {
+"ads": 1,
+"max_j": 80,
+"page": "Jdurney gift",
+"live": 136
+},
+"gohomelyoo.com": {
+"ads": 2,
+"max_j": 43,
+"page": "Gohomelyoo",
+"live": 1244
+}
+},
+"rem": "12523"
+},
+{
+"produit": "oreiller cervical",
+"pays": "IT",
+"mot": "cuscino cervicale",
+"total": 178,
+"annonceurs": {
+"instagram.com": {
+"ads": 1,
+"max_j": 334,
+"page": "Cervicalm",
+"live": 3
+},
+"fisiotex.com": {
+"ads": 1,
+"max_j": 258,
+"page": "Fisiotex",
+"live": 16
+},
+"it.elefantico.eu": {
+"ads": 6,
+"max_j": 204,
+"page": "Elefantico It",
+"live": 207
+},
+"serenium.it": {
+"ads": 32,
+"max_j": 177,
+"page": "Prismé Beauty Trends",
+"live": 75
+},
+"coolmango.it": {
+"ads": 1,
+"max_j": 94,
+"page": "CM Italia",
+"live": 225
+},
+"riposolab.com": {
+"ads": 1,
+"max_j": 85,
+"page": "RiposoLab",
+"live": 10
+},
+"grupposanmarco.eu": {
+"ads": 1,
+"max_j": 75,
+"page": "Gruppo SAN MARCO",
+"live": 11
+},
+"it.nextshopping.net": {
+"ads": 1,
+"max_j": 73,
+"page": "Nextshopping It",
+"live": 140
+},
+"prezzoimperdibile.com": {
+"ads": 6,
+"max_j": 59,
+"page": "Idee & Soluzioni",
+"live": 164
+}
+},
+"rem": "12523"
+},
+{
+"produit": "oreiller cervical",
+"pays": "ES",
+"mot": "almohada cervical",
+"total": 197,
+"annonceurs": {
+"serenium.co": {
+"ads": 49,
+"max_j": 419,
+"page": "Serenium Salud Cervical",
+"live": 222
+},
+"labastre.com": {
+"ads": 1,
+"max_j": 168,
+"page": "Secretos de Viajeros",
+"live": 4
+}
+},
+"rem": "12298"
+},
+{
+"produit": "air fryer verre",
+"pays": "FR",
+"mot": "air fryer verre",
+"total": 0,
+"annonceurs": {},
+"rem": "12373"
+},
+{
+"produit": "air fryer verre",
+"pays": "DE",
+"mot": "Heißluftfritteuse Glas",
+"total": 0,
+"annonceurs": {},
+"rem": "12373"
+},
+{
+"produit": "air fryer verre",
+"pays": "NL",
+"mot": "airfryer glas",
+"total": 0,
+"annonceurs": {},
+"rem": "12448"
+},
+{
+"produit": "air fryer verre",
+"pays": "IT",
+"mot": "friggitrice ad aria vetro",
+"total": 0,
+"annonceurs": {},
+"rem": "12223"
+},
+{
+"produit": "air fryer verre",
+"pays": "ES",
+"mot": "freidora de aire de cristal",
+"total": 14,
+"annonceurs": {
+"sharkninja.es": {
+"ads": 7,
+"max_j": 51,
+"page": "Ninja Kitchen España",
+"live": 130
+},
+"create-store.com": {
+"ads": 1,
+"max_j": 8,
+"page": "Euronews Español",
+"live": 157
+},
+"es.dreametech.com": {
+"ads": 6,
+"max_j": 4,
+"page": "Dreame ES",
+"live": 85
+}
+},
+"rem": "12277"
+},
+{
+"produit": "filet plafond voiture",
+"pays": "FR",
+"mot": "filet plafond voiture",
+"total": 0,
+"annonceurs": {},
+"rem": "12352"
+},
+{
+"produit": "filet plafond voiture",
+"pays": "DE",
+"mot": "Gepäcknetz Autodach",
+"total": 0,
+"annonceurs": {},
+"rem": "12427"
+},
+{
+"produit": "filet plafond voiture",
+"pays": "NL",
+"mot": "bagagenet auto",
+"total": 0,
+"annonceurs": {},
+"rem": "12277"
+},
+{
+"produit": "filet plafond voiture",
+"pays": "IT",
+"mot": "rete portaoggetti auto",
+"total": 0,
+"annonceurs": {},
+"rem": "12277"
+},
+{
+"produit": "filet plafond voiture",
+"pays": "ES",
+"mot": "red techo coche",
+"total": 0,
+"annonceurs": {},
+"rem": "12352"
+},
+{
+"produit": "nid chat tresse",
+"pays": "FR",
+"mot": "nid chat",
+"total": 0,
+"annonceurs": {},
+"rem": "12427"
+},
+{
+"produit": "nid chat tresse",
+"pays": "DE",
+"mot": "Katzennest",
+"total": 0,
+"annonceurs": {},
+"rem": "12277"
+},
+{
+"produit": "nid chat tresse",
+"pays": "NL",
+"mot": "kattennest",
+"total": 8,
+"annonceurs": {
+"dierenhome.nl": {
+"ads": 8,
+"max_j": 38,
+"page": "Dierenhome",
+"live": 51
+}
+},
+"rem": "12265"
+},
+{
+"produit": "nid chat tresse",
+"pays": "IT",
+"mot": "cuccia gatto",
+"total": 0,
+"annonceurs": {},
+"rem": "12340"
+},
+{
+"produit": "nid chat tresse",
+"pays": "ES",
+"mot": "cama gato",
+"total": 0,
+"annonceurs": {},
+"rem": "12415"
+},
+{
+"produit": "kit bougies enfants",
+"pays": "FR",
+"mot": "kit bougie",
+"total": 1,
+"annonceurs": {
+"linstant-bougies.com": {
+"ads": 1,
+"max_j": 12,
+"page": "L'Instant Bougies",
+"live": 52
+}
+},
+"rem": "12263"
+},
+{
+"produit": "kit bougies enfants",
+"pays": "DE",
+"mot": "Kerzen gießen",
+"total": 67,
+"annonceurs": {
+"candle-shack.com": {
+"ads": 1,
+"max_j": 95,
+"page": "Candle Shack",
+"live": 206
+},
+"die-kerzenwerkstatt.de": {
+"ads": 45,
+"max_j": 71,
+"page": "Die Kerzenwerkstatt",
+"live": 181
+},
+"madeforfamilies.it": {
+"ads": 1,
+"max_j": 28,
+"page": "Familienhotel Huber",
+"live": 27
+},
+"drinkandpaint.de": {
+"ads": 3,
+"max_j": 14,
+"page": "Drink&Paint originals",
+"live": 329
+}
+},
+"rem": "12263"
+},
+{
+"produit": "kit bougies enfants",
+"pays": "NL",
+"mot": "kaarsen maken",
+"total": 19,
+"annonceurs": {
+"houtje-touwtje.com": {
+"ads": 1,
+"max_j": 730,
+"page": "Houtje Touwtje",
+"live": 51
+},
+"cozydesign.nl": {
+"ads": 5,
+"max_j": 471,
+"page": "CozyDesign.nl",
+"live": 14
+},
+"kaarsenwas.nl": {
+"ads": 8,
+"max_j": 86,
+"page": "Kaarsenwas.nl",
+"live": 84
+},
+"instagram.com": {
+"ads": 1,
+"max_j": 53,
+"page": "Houtje Touwtje",
+"live": 51
+},
+"imkershop.nl": {
+"ads": 1,
+"max_j": 44,
+"page": "Imkershop",
+"live": 7
+},
+"yourhomemadeworld.com": {
+"ads": 2,
+"max_j": 41,
+"page": "Het Kaarsenatelier",
+"live": 3
+},
+"fb.com": {
+"ads": 1,
+"max_j": 5,
+"page": "YouWishZeep",
+"live": 2
+}
+},
+"rem": "12234"
+},
+{
+"produit": "kit bougies enfants",
+"pays": "IT",
+"mot": "kit candele",
+"total": 0,
+"annonceurs": {},
+"rem": "12234"
+},
+{
+"produit": "kit bougies enfants",
+"pays": "ES",
+"mot": "kit velas",
+"total": 0,
+"annonceurs": {},
+"rem": "12234"
+},
+{
+"produit": "planche inox",
+"pays": "FR",
+"mot": "planche à découper inox",
+"total": 5,
+"annonceurs": {
+"info.bjarnvik.com": {
+"ads": 5,
+"max_j": 3,
+"page": "Bjornvik",
+"live": 75
+}
+},
+"rem": "12151"
+},
+{
+"produit": "planche inox",
+"pays": "DE",
+"mot": "Edelstahl Schneidebrett",
+"total": 53,
+"annonceurs": {
+"schickort.de": {
+"ads": 46,
+"max_j": 218,
+"page": "Schick_ort",
+"live": 2923
+},
+"paxcd.com": {
+"ads": 3,
+"max_j": 97,
+"page": "Paxcd shop",
+"live": 273
+},
+"bralaven.com": {
+"ads": 1,
+"max_j": 67,
+"page": "Bralaven shop",
+"live": 115
+}
+},
+"rem": "12076"
+},
+{
+"produit": "planche inox",
+"pays": "NL",
+"mot": "rvs snijplank",
+"total": 10,
+"annonceurs": {
+"inoxelle.nl": {
+"ads": 4,
+"max_j": 315,
+"page": "Inoxelle",
+"live": 5
+},
+"melandi.nl": {
+"ads": 6,
+"max_j": 231,
+"page": "Melandi",
+"live": 91
+}
+},
+"rem": "12136"
+},
+{
+"produit": "planche inox",
+"pays": "IT",
+"mot": "tagliere acciaio",
+"total": 0,
+"annonceurs": {},
+"rem": "12211"
+},
+{
+"produit": "planche inox",
+"pays": "ES",
+"mot": "tabla de cortar acero",
+"total": 0,
+"annonceurs": {},
+"rem": "11986"
+},
+{
+"produit": "coussin gel",
+"pays": "FR",
+"mot": "coussin gel",
+"total": 101,
+"annonceurs": {
+"norzenko.fr": {
+"ads": 1,
+"max_j": 180,
+"page": "Norzenko",
+"live": 1
+},
+"vivelan.fr": {
+"ads": 47,
+"max_j": 106,
+"page": "Vivélan",
+"live": 374
+},
+"vinisse.com": {
+"ads": 2,
+"max_j": 22,
+"page": "Velora",
+"live": 56
+}
+},
+"rem": "11986"
+},
+{
+"produit": "coussin gel",
+"pays": "DE",
+"mot": "Gelkissen",
+"total": 41,
+"annonceurs": {
+"kaiserschluepfer.de": {
+"ads": 2,
+"max_j": 194,
+"page": "Warme_Tage",
+"live": 10
+},
+"borvane.com": {
+"ads": 1,
+"max_j": 73,
+"page": "Thomas Weber",
+"live": 20
+},
+"thenovagel.com": {
+"ads": 22,
+"max_j": 61,
+"page": "Caregiver Journal",
+"live": 168
+},
+"zentrum-fussgesundheit.blog": {
+"ads": 3,
+"max_j": 29,
+"page": "Brigitte Glaser",
+"live": 88
+},
+"vivelan.de": {
+"ads": 10,
+"max_j": 25,
+"page": "Vivelan",
+"live": 37
+},
+"wearstepz.com": {
+"ads": 1,
+"max_j": 11,
+"page": "Brigitte Glaser",
+"live": 88
+},
+"fb.me": {
+"ads": 2,
+"max_j": 9,
+"page": "Naggura",
+"live": 54
+}
+},
+"rem": "11999"
+},
+{
+"produit": "coussin gel",
+"pays": "NL",
+"mot": "gelkussen",
+"total": 8,
+"annonceurs": {
+"petra-amsterdam.nl": {
+"ads": 1,
+"max_j": 147,
+"page": "Petra Amsterdam",
+"live": 272
+},
+"orlana.nl": {
+"ads": 2,
+"max_j": 59,
+"page": "Orlana",
+"live": 26
+},
+"ninisa.nl": {
+"ads": 5,
+"max_j": 23,
+"page": "Ninisa",
+"live": 85
+}
+},
+"rem": "12062"
+},
+{
+"produit": "coussin gel",
+"pays": "IT",
+"mot": "cuscino in gel",
+"total": 210,
+"annonceurs": {
+"covexia.eu": {
+"ads": 50,
+"max_j": 86,
+"page": "Covexia",
+"live": 836
+}
+},
+"rem": "11912"
+},
+{
+"produit": "coussin gel",
+"pays": "ES",
+"mot": "cojín de gel",
+"total": 203,
+"annonceurs": {
+"covexia.es": {
+"ads": 50,
+"max_j": 102,
+"page": "Covexia",
+"live": 836
+}
+},
+"rem": "11762"
+},
+{
+"produit": "chaussons confort",
+"pays": "FR",
+"mot": "chaussons",
+"total": 627,
+"annonceurs": {
+"pluffi.fr": {
+"ads": 20,
+"max_j": 767,
+"page": "Pluffi EU",
+"live": 43
+},
+"fb.com": {
+"ads": 1,
+"max_j": 739,
+"page": "Hardloop",
+"live": 237
+},
+"tichoups.fr": {
+"ads": 3,
+"max_j": 604,
+"page": "Tichoups",
+"live": 24
+},
+"valetta.fr": {
+"ads": 1,
+"max_j": 593,
+"page": "Valetta - Lingerie en ligne",
+"live": 6
+},
+"ledrivetoutnu.com": {
+"ads": 1,
+"max_j": 464,
+"page": "Le Drive tout nu",
+"live": 130
+},
+"lapantouflebio.com": {
+"ads": 3,
+"max_j": 437,
+"page": "Caussün · La pantoufle bio",
+"live": 23
+},
+"lorune.fr": {
+"ads": 1,
+"max_j": 363,
+"page": "Lorune",
+"live": 164
+},
+"mimao.eu": {
+"ads": 1,
+"max_j": 345,
+"page": "miMaO",
+"live": 118
+},
+"babysneakers.fr": {
+"ads": 2,
+"max_j": 345,
+"page": "Baby Sneakers Shop",
+"live": 45
+},
+"verdalyae.com": {
+"ads": 1,
+"max_j": 333,
+"page": "Verdalyae",
+"live": 178
+},
+"damart.fr": {
+"ads": 1,
+"max_j": 292,
+"page": "Damart FR",
+"live": 152
+},
+"miumiu.com": {
+"ads": 1,
+"max_j": 254,
+"page": "Miu Miu",
+"live": 507
+},
+"ucpa.com": {
+"ads": 1,
+"max_j": 213,
+"page": "UCPA Sport Station Nantes",
+"live": 9
+},
+"twirling-boutique.com": {
+"ads": 3,
+"max_j": 210,
+"page": "Twirling Boutique",
+"live": 62
+},
+"kilayou.com": {
+"ads": 1,
+"max_j": 206,
+"page": "Kilayou cool",
+"live": 56
+},
+"whatchic.com": {
+"ads": 2,
+"max_j": 189,
+"page": "Whatchic",
+"live": 327
+},
+"hardloop.fr": {
+"ads": 1,
+"max_j": 191,
+"page": "Hardloop",
+"live": 237
+},
+"santellia.com": {
+"ads": 2,
+"max_j": 175,
+"page": "Santéllia",
+"live": 348
+},
+"getmielle.com": {
+"ads": 1,
+"max_j": 160,
+"page": "Chloé Martin",
+"live": 42
+},
+"12avril.com": {
+"ads": 1,
+"max_j": 151,
+"page": "12avril_",
+"live": 8
+},
+"maisonpleinelune.com": {
+"ads": 1,
+"max_j": 144,
+"page": "Maison Pleine Lune",
+"live": 36
+},
+"angarde.fr": {
+"ads": 1,
+"max_j": 137,
+"page": "Angarde",
+"live": 187
+}
+},
+"rem": "11762"
+},
+{
+"produit": "chaussons confort",
+"pays": "DE",
+"mot": "Hausschuhe",
+"total": 796,
+"annonceurs": {
+"pluffishop.de": {
+"ads": 2,
+"max_j": 789,
+"page": "Pluffi Shop",
+"live": 25
+},
+"houstape.com": {
+"ads": 2,
+"max_j": 482,
+"page": "Houstape shop",
+"live": 32
+},
+"woolfit.de": {
+"ads": 10,
+"max_j": 447,
+"page": "WoolFit Hausschuhe",
+"live": 27
+},
+"uleva.de": {
+"ads": 1,
+"max_j": 296,
+"page": "Uleva",
+"live": 3
+},
+"fusskleidung.de": {
+"ads": 3,
+"max_j": 260,
+"page": "Fusskleidung",
+"live": 75
+},
+"nici.de": {
+"ads": 3,
+"max_j": 260,
+"page": "Die offizielle NICI Seite",
+"live": 110
+},
+"orangenkinder.com": {
+"ads": 9,
+"max_j": 245,
+"page": "Orangenkinder",
+"live": 19
+},
+"modivo.de": {
+"ads": 6,
+"max_j": 233,
+"page": "Modivo",
+"live": 20
+},
+"meindeinhaus.de": {
+"ads": 1,
+"max_j": 206,
+"page": "Meindeinhaus.de",
+"live": 47
+},
+"michael-herzig.de": {
+"ads": 1,
+"max_j": 182,
+"page": "Schamane des Herzens",
+"live": 2
+},
+"bit.ly": {
+"ads": 1,
+"max_j": 164,
+"page": "Hollert Leather Fashion",
+"live": 11
+},
+"gutmarkiert.de": {
+"ads": 1,
+"max_j": 117,
+"page": "Gutmarkiert",
+"live": 124
+},
+"mpdenmark.de": {
+"ads": 1,
+"max_j": 101,
+"page": "MELTON",
+"live": 46
+},
+"giesswein.com": {
+"ads": 2,
+"max_j": 102,
+"page": "Giesswein",
+"live": 149
+},
+"fb.me": {
+"ads": 5,
+"max_j": 79,
+"page": "gute-garne.de",
+"live": 7
+},
+"woolville.de": {
+"ads": 1,
+"max_j": 68,
+"page": "Woolville.de",
+"live": 74
+},
+"waldis-fellshop.com": {
+"ads": 1,
+"max_j": 66,
+"page": "Waldi's Fellshop",
+"live": 4
+}
+},
+"rem": "11762"
+},
+{
+"produit": "chaussons confort",
+"pays": "NL",
+"mot": "pantoffels",
+"total": 171,
+"annonceurs": {
+"thecozysheep.nl": {
+"ads": 1,
+"max_j": 619,
+"page": "The Cozy Sheep",
+"live": 296
+},
+"lokmeye.com": {
+"ads": 1,
+"max_j": 472,
+"page": "Lokmeye us",
+"live": 85
+},
+"maison-celeste.nl": {
+"ads": 4,
+"max_j": 305,
+"page": "Maison Celeste",
+"live": 5
+},
+"jdurney.com": {
+"ads": 1,
+"max_j": 209,
+"page": "Jdurney gift",
+"live": 136
+},
+"feelingm.com": {
+"ads": 1,
+"max_j": 202,
+"page": "Feelingm EStore",
+"live": 132
+},
+"petra-amsterdam.nl": {
+"ads": 4,
+"max_j": 147,
+"page": "Petra Fashion",
+"live": 266
+},
+"glerups.eu": {
+"ads": 1,
+"max_j": 115,
+"page": "glerups",
+"live": 158
+},
+"laberge.fr": {
+"ads": 9,
+"max_j": 113,
+"page": "La Berge",
+"live": 1402
+},
+"goedkopeschoenen.com": {
+"ads": 2,
+"max_j": 78,
+"page": "Goedkope Schoenen",
+"live": 22
+},
+"natur-el.nl": {
+"ads": 1,
+"max_j": 76,
+"page": "Natur-el",
+"live": 1
+},
+"joessunt.com": {
+"ads": 3,
+"max_j": 74,
+"page": "Joessunt Shop",
+"live": 23
+},
+"schapenvacht.nl": {
+"ads": 1,
+"max_j": 73,
+"page": "Schapenvachten Specialist Schapenvel.nl",
+"live": 8
+},
+"woolville.nl": {
+"ads": 2,
+"max_j": 68,
+"page": "Woolville.nl",
+"live": 85
+},
+"le-olive.com": {
+"ads": 1,
+"max_j": 59,
+"page": "Le Olive",
+"live": 114
+},
+"giveapon.nl": {
+"ads": 3,
+"max_j": 58,
+"page": "GIVE A PON",
+"live": 24
+},
+"houseoffeet.be": {
+"ads": 1,
+"max_j": 51,
+"page": "House of Feet by Eqwal",
+"live": 17
+},
+"hier.nu": {
+"ads": 1,
+"max_j": 47,
+"page": "HIER",
+"live": 327
+},
+"birkenstock.com": {
+"ads": 3,
+"max_j": 46,
+"page": "Birkenstock",
+"live": 1569
+},
+"usergreat.com": {
+"ads": 2,
+"max_j": 47,
+"page": "Usergreat",
+"live": 154
+},
+"shop.houseoffeet.be": {
+"ads": 1,
+"max_j": 44,
+"page": "House of Feet by Eqwal",
+"live": 17
+},
+"warmbat.nl": {
+"ads": 1,
+"max_j": 45,
+"page": "Warmbat Australia",
+"live": 10
+},
+"texelana.nl": {
+"ads": 1,
+"max_j": 44,
+"page": "Texelana. Schapenwollen slaapproducten, kleding, pantoffels en schoenen.",
+"live": 2
+},
+"femmefolie.com": {
+"ads": 2,
+"max_j": 39,
+"page": "Dr. Elise Verhoeven",
+"live": 49
+},
+"welnessafit.com": {
+"ads": 2,
+"max_j": 35,
+"page": "Stand City",
+"live": 8
+},
+"mayafreya.nl": {
+"ads": 1,
+"max_j": 34,
+"page": "Mayafreya.dk",
+"live": 1132
+}
+},
+"rem": "11537"
+},
+{
+"produit": "chaussons confort",
+"pays": "IT",
+"mot": "pantofole",
+"total": 496,
+"annonceurs": {
+"pluffi.it": {
+"ads": 19,
+"max_j": 767,
+"page": "Pluffi EU",
+"live": 43
+},
+"emango.it": {
+"ads": 1,
+"max_j": 702,
+"page": "eManGO Italy",
+"live": 220
+},
+"instagram.com": {
+"ads": 1,
+"max_j": 281,
+"page": "Deeva",
+"live": 71
+},
+"bhnkmall.com": {
+"ads": 1,
+"max_j": 206,
+"page": "Bhnkmall US",
+"live": 674
+},
+"enzicamed.it": {
+"ads": 1,
+"max_j": 148,
+"page": "EnzicaMilano",
+"live": 19
+},
+"subito.it": {
+"ads": 1,
+"max_j": 136,
+"page": "Subito",
+"live": 133
+},
+"maestridelcalcio.com": {
+"ads": 1,
+"max_j": 136,
+"page": "Maestri del Calcio",
+"live": 11
+},
+"laberge.fr": {
+"ads": 1,
+"max_j": 113,
+"page": "La Berge",
+"live": 1402
+},
+"dedoles.it": {
+"ads": 1,
+"max_j": 107,
+"page": "Dedoles",
+"live": 829
+},
+"matildeandco.com": {
+"ads": 1,
+"max_j": 90,
+"page": "Elena Riva",
+"live": 599
+},
+"it.tyberio.eu": {
+"ads": 1,
+"max_j": 78,
+"page": "Tyberio - It",
+"live": 117
+},
+"haflingershoes.it": {
+"ads": 3,
+"max_j": 67,
+"page": "Haflinger Shoes Italia",
+"live": 28
+},
+"birkenstock.com": {
+"ads": 1,
+"max_j": 46,
+"page": "Birkenstock",
+"live": 1569
+},
+"kyleastore.it": {
+"ads": 17,
+"max_j": 45,
+"page": "Kylea",
+"live": 144
+}
+},
+"rem": "11537"
+},
+{
+"produit": "chaussons confort",
+"pays": "ES",
+"mot": "zapatillas de casa",
+"total": 90,
+"annonceurs": {
+"salvicalzados.com": {
+"ads": 12,
+"max_j": 364,
+"page": "Salvi Confort",
+"live": 27
+},
+"vivant.es": {
+"ads": 2,
+"max_j": 357,
+"page": "Vivant",
+"live": 19
+},
+"lavalencianacalzados.com": {
+"ads": 2,
+"max_j": 59,
+"page": "La Valenciana Calzados",
+"live": 61
+},
+"caclesbarefoot.com": {
+"ads": 1,
+"max_j": 53,
+"page": "Cacles Barefoot",
+"live": 75
+},
+"birkenstock.com": {
+"ads": 4,
+"max_j": 46,
+"page": "Birkenstock",
+"live": 1569
+},
+"marinaroca.com": {
+"ads": 18,
+"max_j": 42,
+"page": "Marina Roca",
+"live": 160
+},
+"zapatoscarla.com": {
+"ads": 1,
+"max_j": 37,
+"page": "Zapatos Carla",
+"live": 10
+},
+"hotpotatoes.es": {
+"ads": 7,
+"max_j": 37,
+"page": "Hot Potatoes",
+"live": 16
+},
+"garridomuro.es": {
+"ads": 1,
+"max_j": 25,
+"page": "Garrido Muro",
+"live": 5
+},
+"tienda.burgoscf.es": {
+"ads": 2,
+"max_j": 18,
+"page": "Burgos Club de Fútbol",
+"live": 20
+}
+},
+"rem": "11537"
+},
+{
+"produit": "kit compression voyage",
+"pays": "FR",
+"mot": "sac sous vide voyage",
+"total": 0,
+"annonceurs": {},
+"rem": "11537"
+},
+{
+"produit": "kit compression voyage",
+"pays": "DE",
+"mot": "Vakuumbeutel Reise",
+"total": 0,
+"annonceurs": {},
+"rem": "11387"
+},
+{
+"produit": "kit compression voyage",
+"pays": "NL",
+"mot": "vacuümzak reis",
+"total": 0,
+"annonceurs": {},
+"rem": "11312"
+},
+{
+"produit": "kit compression voyage",
+"pays": "IT",
+"mot": "sacchetti sottovuoto viaggio",
+"total": 0,
+"annonceurs": {},
+"rem": "11462"
+},
+{
+"produit": "kit compression voyage",
+"pays": "ES",
+"mot": "bolsas de vacío viaje",
+"total": 0,
+"annonceurs": {},
+"rem": "11537"
+},
+{
+"produit": "balle aimant moustique",
+"pays": "FR",
+"mot": "piège moustique",
+"total": 0,
+"annonceurs": {},
+"rem": "11387"
+},
+{
+"produit": "balle aimant moustique",
+"pays": "DE",
+"mot": "Mückenfalle",
+"total": 2,
+"annonceurs": {
+"snugdayvibe.com": {
+"ads": 1,
+"max_j": 14,
+"page": "Zauberwalds9",
+"live": 1871
+},
+"novastorex.com": {
+"ads": 1,
+"max_j": 6,
+"page": "Meerzinfiy-A",
+"live": 293
+}
+},
+"rem": "11384"
+},
+{
+"produit": "balle aimant moustique",
+"pays": "NL",
+"mot": "muggenval",
+"total": 0,
+"annonceurs": {},
+"rem": "11459"
+},
+{
+"produit": "balle aimant moustique",
+"pays": "IT",
+"mot": "trappola zanzare",
+"total": 0,
+"annonceurs": {},
+"rem": "11459"
+},
+{
+"produit": "balle aimant moustique",
+"pays": "ES",
+"mot": "trampa mosquitos",
+"total": 0,
+"annonceurs": {},
+"rem": "11534"
+}
+]

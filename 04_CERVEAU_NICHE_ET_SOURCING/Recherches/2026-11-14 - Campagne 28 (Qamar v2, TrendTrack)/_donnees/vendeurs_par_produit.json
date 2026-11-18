@@ -1,0 +1,958 @@
+{
+"bloque-disque alarme": {
+"query": "disc lock / bremsscheibenschloss / bloque disque / bloccadisco",
+"total": 0,
+"vendeurs": {}
+},
+"sac de frappe reflexe": {
+"query": "reflex bag / reflex boxing / boxsack reflex / sac de frappe",
+"total": 0,
+"vendeurs": {}
+},
+"lunchbox chauffante": {
+"query": "heated lunch box / heating lunchbox / lunch box chauffante / beheizte lunchbox",
+"total": 18,
+"vendeurs": {
+"yakkagoods.com.au": {
+"titre": "Yakka Heating LunchBox + 5 Free Infill Tray",
+"actives": 78,
+"prix_usd": 119.12,
+"publie": "2026-10-23",
+"pays": {
+"AU": 66
+},
+"vente": [
+"AU"
+],
+"visites": 12704
+},
+"exploreressentialsofficial.com": {
+"titre": "UK Explorer 1.35L Heating Lunchbox™ - Portable And Convenien",
+"actives": 50,
+"prix_usd": 137.88,
+"publie": "2026-10-13",
+"pays": {
+"GB": 49
+},
+"vente": [
+"GB"
+],
+"visites": 10053
+},
+"heatboxaustralia.com": {
+"titre": "HeatBox Heating Lunchbox",
+"actives": 43,
+"prix_usd": 76.73,
+"publie": "2026-07-12",
+"pays": {
+"NZ": 43,
+"AU": 41
+},
+"vente": [
+"NZ",
+"AU"
+],
+"visites": 0
+},
+"cookmagnifique.com": {
+"titre": "Cordless Heated Lunch Box",
+"actives": 18,
+"prix_usd": 179.99,
+"publie": "2026-09-30",
+"pays": {
+"US": 14
+},
+"vente": [
+"US"
+],
+"visites": 89012
+},
+"tradieessentialsofficial.com": {
+"titre": "Tradie TuckerBox™ - 1L Wireless & Self Heating Lunchbox",
+"actives": 16,
+"prix_usd": 95.58,
+"publie": "2026-05-21",
+"pays": {
+"AU": 16
+},
+"vente": [
+"AU"
+],
+"visites": 19767
+},
+"myhomegadgets.store": {
+"titre": "HeatBox Go – Cordless Heated Lunch Box",
+"actives": 7,
+"prix_usd": 53.71,
+"publie": "2026-11-03",
+"pays": {
+"GB": 7
+},
+"vente": [
+"GB"
+],
+"visites": 0
+},
+"tenderhauz.myshopify.com": {
+"titre": "Heated Lunch Box - Hot Meals On Your Schedule",
+"actives": 5,
+"prix_usd": 99,
+"publie": "2026-11-05",
+"pays": {
+"CA": 3,
+"US": 2
+},
+"vente": [
+"CA",
+"US"
+],
+"visites": 0
+},
+"lunchybox.fr": {
+"titre": "Lunch Box Chauffante Électrique Inox 304 – Sans Ajout d'Eau",
+"actives": 5,
+"prix_usd": 39.08,
+"publie": "2026-08-25",
+"pays": {
+"FR": 5
+},
+"vente": [
+"FR"
+],
+"visites": 0
+}
+}
+},
+"couette sechage rapide": {
+"query": "quick dry duvet / quick drying doona / couette séchage / schnelltrocknende bettdecke",
+"total": 1,
+"vendeurs": {
+"ohmyswiss.ch": {
+"titre": "Ohmyswiss Schnelltrocknende Bettdecke",
+"actives": 36,
+"prix_usd": 98.11,
+"publie": "2026-06-12",
+"pays": {},
+"vente": [],
+"visites": 11807
+}
+}
+},
+"planche inox": {
+"query": "stainless steel cutting board / planche à découper inox / edelstahl schneidebrett / titanium cutting board",
+"total": 7,
+"vendeurs": {
+"lifestyleproducts.ch": {
+"titre": "Edelstahl Schneidebrett Alpura™ 2.0",
+"actives": 18,
+"prix_usd": 48.99,
+"publie": "2025-02-01",
+"pays": {},
+"vente": [],
+"visites": 653
+},
+"gizmihaul.com": {
+"titre": "Stainless Steel Cutting Board – Large Kitchen Chopping Board",
+"actives": 16,
+"prix_usd": 6.12,
+"publie": "2026-11-09",
+"pays": {
+"PK": 16
+},
+"vente": [
+"PK"
+],
+"visites": 0
+},
+"apexiqo.com": {
+"titre": "Apex Titanium Cutting Board",
+"actives": 14,
+"prix_usd": 114.59,
+"publie": "2025-11-10",
+"pays": {
+"CA": 10,
+"US": 10,
+"AU": 10,
+"IE": 2,
+"HK": 2,
+"MY": 2,
+"AE": 2,
+"DK": 2,
+"IT": 1,
+"DE": 1
+},
+"vente": [
+"CA",
+"US",
+"AU",
+"IE",
+"HK",
+"MY",
+"AE",
+"DK",
+"IT",
+"DE",
+"NL",
+"FR",
+"SG",
+"GB",
+"TH",
+"ES",
+"PT",
+"ZA",
+"QA"
+],
+"visites": 60231
+},
+"zorchro.com": {
+"titre": "🔪 50% OFF NOW! 🥩 304 Stainless Steel Cutting Board – Durable",
+"actives": 7,
+"prix_usd": 24.27,
+"publie": "2026-07-31",
+"pays": {
+"IE": 7,
+"GB": 7
+},
+"vente": [
+"IE",
+"GB"
+],
+"visites": 78201
+},
+"chopchopusa.com": {
+"titre": "ChopChop™ USA 100% Pure Titanium Cutting Board",
+"actives": 7,
+"prix_usd": 89.95,
+"publie": "2026-04-15",
+"pays": {
+"US": 7
+},
+"vente": [
+"US",
+"AU",
+"HK",
+"NZ",
+"ES",
+"PL",
+"IE",
+"BE",
+"FI",
+"DK",
+"DE",
+"NL",
+"SE",
+"GB"
+],
+"visites": 15220
+},
+"xploredeals.shop": {
+"titre": "Premium Titanium Cutting Board - لوح تقطيع فاخر من التيتانيو",
+"actives": 6,
+"prix_usd": 23.73,
+"publie": "2026-02-27",
+"pays": {
+"SA": 6
+},
+"vente": [
+"SA"
+],
+"visites": 0
+},
+"brixstr.com": {
+"titre": "Everboard™ Titanium Cutting Board",
+"actives": 5,
+"prix_usd": 39.97,
+"publie": "2026-09-13",
+"pays": {
+"AU": 5,
+"GB": 5,
+"CA": 4
+},
+"vente": [
+"AU",
+"GB",
+"CA"
+],
+"visites": 1258
+}
+}
+},
+"filet plafond voiture": {
+"query": "car ceiling cargo net / overhead storage net / filet plafond voiture",
+"total": 0,
+"vendeurs": {}
+},
+"kit bougies DIY": {
+"query": "kerzen gießen set / candle making kit / kit bougie",
+"total": 6,
+"vendeurs": {
+"sculpd.com": {
+"titre": "Sculpd Candle Making Kit",
+"actives": 50,
+"prix_usd": 59,
+"publie": "2021-11-19",
+"pays": {
+"US": 46,
+"AU": 4
+},
+"vente": [
+"US",
+"AU",
+"CA"
+],
+"visites": 27529
+},
+"sculpd.ca": {
+"titre": "Sculpd Candle Making Kit",
+"actives": 38,
+"prix_usd": 52.6,
+"publie": "2022-05-23",
+"pays": {
+"CA": 38
+},
+"vente": [
+"CA",
+"US"
+],
+"visites": 38081
+},
+"sculpd.co.uk": {
+"titre": "Sculpd Candle Making Kit",
+"actives": 34,
+"prix_usd": 46.99,
+"publie": "2021-11-05",
+"pays": {
+"GB": 34
+},
+"vente": [
+"GB",
+"DE",
+"ES",
+"IT",
+"NL",
+"FR",
+"PL",
+"CZ",
+"AT",
+"BE",
+"LU",
+"US"
+],
+"visites": 80915
+},
+"sculpd.eu": {
+"titre": "Sculpd Candle Making Kit",
+"actives": 18,
+"prix_usd": 50.23,
+"publie": "2021-11-19",
+"pays": {
+"DE": 11,
+"FR": 11,
+"NL": 11,
+"IT": 11,
+"ES": 11,
+"PL": 11,
+"BE": 11,
+"LU": 11,
+"CZ": 11,
+"GR": 11,
+"SE": 11,
+"PT": 11,
+"AT": 10,
+"GB": 3
+},
+"vente": [
+"DE",
+"FR",
+"NL",
+"IT",
+"ES",
+"PL",
+"BE",
+"LU",
+"CZ",
+"GR",
+"SE",
+"PT",
+"AT",
+"GB",
+"DK",
+"IE",
+"HR"
+],
+"visites": 10161
+},
+"au.sculpd.com": {
+"titre": "Sculpd Candle Making Kit",
+"actives": 8,
+"prix_usd": 60.28,
+"publie": "2025-06-19",
+"pays": {
+"AU": 8
+},
+"vente": [
+"AU"
+],
+"visites": 0
+},
+"warmnestcandle.com": {
+"titre": "Discovery Pack - DIY Candle Making Kit",
+"actives": 6,
+"prix_usd": 94.41,
+"publie": "2025-02-20",
+"pays": {
+"CA": 3,
+"US": 3,
+"IE": 3
+},
+"vente": [
+"CA",
+"US",
+"IE",
+"AU",
+"NZ",
+"GB"
+],
+"visites": 123857
+}
+}
+},
+"kit compression voyage": {
+"query": "compression bag / vacuum travel bag / travelvac / sac compression",
+"total": 6,
+"vendeurs": {
+"tryrhona.com": {
+"titre": "Rhona TravelVac Pro",
+"actives": 1126,
+"prix_usd": 39.93,
+"publie": "2026-03-17",
+"pays": {
+"CA": 342,
+"AU": 304,
+"GB": 278,
+"US": 263,
+"NZ": 249
+},
+"vente": [
+"CA",
+"AU",
+"GB",
+"US",
+"NZ"
+],
+"visites": 364
+},
+"perpetualing.com": {
+"titre": "🎁Cordless Travel Vacuum Storage Compression Bag Set",
+"actives": 52,
+"prix_usd": 19.99,
+"publie": "2026-09-15",
+"pays": {
+"PR": 29,
+"US": 27,
+"NZ": 26,
+"CA": 25,
+"RE": 22,
+"ES": 21,
+"PT": 18,
+"FR": 17,
+"MX": 16,
+"IE": 14,
+"IT": 13,
+"PF": 13,
+"BE": 12,
+"KW": 11,
+"AT": 10,
+"GU": 10,
+"HR": 10,
+"CZ": 9,
+"DK": 9,
+"NL": 9,
+"PL": 9,
+"SE": 9,
+"CL": 9,
+"DE": 7,
+"FI": 6,
+"SI": 4
+},
+"vente": [
+"PR",
+"US",
+"NZ",
+"CA",
+"RE",
+"ES",
+"PT",
+"FR",
+"MX",
+"IE",
+"IT",
+"PF",
+"BE",
+"KW",
+"AT",
+"GU",
+"HR",
+"CZ",
+"DK",
+"NL",
+"PL",
+"SE",
+"CL",
+"DE",
+"FI",
+"SI"
+],
+"visites": 7130
+},
+"theromabag.com": {
+"titre": "Roma Compression Bag",
+"actives": 14,
+"prix_usd": 62.38,
+"publie": "2026-10-19",
+"pays": {
+"NZ": 6,
+"AU": 4,
+"SG": 4,
+"CA": 3,
+"GB": 3,
+"HK": 2,
+"US": 1
+},
+"vente": [
+"NZ",
+"AU",
+"SG",
+"CA",
+"GB",
+"HK",
+"US"
+],
+"visites": 183
+},
+"gentlume.com": {
+"titre": "🎁Cordless Travel Vacuum Storage Compression Bag Set",
+"actives": 6,
+"prix_usd": 19.99,
+"publie": "2026-09-29",
+"pays": {
+"FR": 5,
+"PR": 4,
+"CA": 4,
+"ES": 4,
+"NZ": 4,
+"GF": 4,
+"US": 3,
+"IE": 3,
+"PT": 3,
+"GU": 3,
+"RE": 3,
+"AU": 3,
+"SE": 3,
+"GR": 3,
+"MT": 3,
+"NG": 3,
+"PL": 3,
+"AT": 3,
+"CY": 3,
+"MQ": 3,
+"ZM": 3,
+"GI": 3,
+"DK": 2,
+"IT": 2,
+"ZA": 2,
+"FI": 2,
+"GP": 2,
+"PH": 2,
+"RO": 2,
+"CZ": 2,
+"EE": 2,
+"HU": 2,
+"MA": 2,
+"BG": 2,
+"BM": 2,
+"DZ": 2,
+"MY": 2,
+"NP": 2,
+"DO": 2,
+"GH": 2,
+"VN": 2,
+"MU": 2,
+"MV": 2,
+"CD": 2,
+"TN": 2,
+"RW": 2,
+"AM": 2,
+"TZ": 2,
+"AE": 2,
+"VI": 1,
+"BE": 1,
+"NL": 1,
+"DE": 1,
+"JM": 1,
+"IL": 1,
+"IM": 1,
+"LT": 1,
+"SA": 1,
+"SI": 1,
+"YT": 1,
+"EG": 1,
+"PK": 1,
+"BD": 1,
+"GG": 1,
+"LV": 1,
+"MX": 1,
+"PF": 1,
+"SK": 1,
+"JE": 1,
+"LU": 1,
+"BB": 1,
+"KE": 1,
+"MP": 1,
+"TT": 1,
+"BS": 1,
+"ET": 1,
+"LK": 1,
+"SC": 1,
+"ZW": 1,
+"SR": 1,
+"CV": 1,
+"FJ": 1,
+"LR": 1,
+"NA": 1,
+"PE": 1,
+"AO": 1,
+"CL": 1,
+"GN": 1,
+"HT": 1,
+"MN": 1,
+"SX": 1,
+"TC": 1,
+"AZ": 1,
+"CK": 1,
+"DM": 1,
+"FM": 1,
+"GM": 1,
+"KR": 1,
+"MG": 1,
+"MR": 1,
+"PG": 1,
+"SZ": 1,
+"TD": 1,
+"TO": 1,
+"VG": 1,
+"ID": 1,
+"IN": 1,
+"KG": 1,
+"MO": 1,
+"TH": 1,
+"TR": 1
+},
+"vente": [
+"FR",
+"PR",
+"CA",
+"ES",
+"NZ",
+"GF",
+"US",
+"IE",
+"PT",
+"GU",
+"RE",
+"AU",
+"SE",
+"GR",
+"MT",
+"NG",
+"PL",
+"AT",
+"CY",
+"MQ",
+"ZM",
+"GI",
+"DK",
+"IT",
+"ZA",
+"FI",
+"GP",
+"PH",
+"RO",
+"CZ",
+"EE",
+"HU",
+"MA",
+"BG",
+"BM",
+"DZ",
+"MY",
+"NP",
+"DO",
+"GH",
+"VN",
+"MU",
+"MV",
+"CD",
+"TN",
+"RW",
+"AM",
+"TZ",
+"AE",
+"VI",
+"BE",
+"NL",
+"DE",
+"JM",
+"IL",
+"IM",
+"LT",
+"SA",
+"SI",
+"YT",
+"EG",
+"PK",
+"BD",
+"GG",
+"LV",
+"MX",
+"PF",
+"SK",
+"JE",
+"LU",
+"BB",
+"KE",
+"MP",
+"TT",
+"BS",
+"ET",
+"LK",
+"SC",
+"ZW",
+"SR",
+"CV",
+"FJ",
+"LR",
+"NA",
+"PE",
+"AO",
+"CL",
+"GN",
+"HT",
+"MN",
+"SX",
+"TC",
+"AZ",
+"CK",
+"DM",
+"FM",
+"GM",
+"KR",
+"MG",
+"MR",
+"PG",
+"SZ",
+"TD",
+"TO",
+"VG",
+"ID",
+"IN",
+"KG",
+"MO",
+"TH",
+"TR",
+"HR",
+"JP",
+"MF",
+"BN",
+"KW",
+"CW",
+"BZ",
+"CI",
+"KY",
+"SN",
+"AG",
+"BO",
+"BW",
+"CM",
+"CO",
+"HK",
+"HN",
+"KH",
+"PA",
+"SL",
+"VE",
+"AF",
+"BJ",
+"CN",
+"EC",
+"GD",
+"KN",
+"LS",
+"MH",
+"NC",
+"NE",
+"NF",
+"SO",
+"UG",
+"UZ",
+"VC",
+"AS",
+"AW",
+"CF",
+"CR",
+"GB",
+"GW",
+"GY",
+"LC",
+"LY",
+"MM",
+"MZ",
+"NI",
+"NR",
+"PY",
+"SB",
+"ST",
+"TL",
+"VU",
+"WS",
+"YE"
+],
+"visites": 0
+},
+"stowshift.com": {
+"titre": "Vacuum Travel Bag",
+"actives": 5,
+"prix_usd": 19.05,
+"publie": "2026-09-29",
+"pays": {
+"US": 5
+},
+"vente": [
+"US"
+],
+"visites": 0
+}
+}
+},
+"air fryer verre": {
+"query": "glass air fryer / friteuse verre / heißluftfritteuse glas",
+"total": 9,
+"vendeurs": {
+"chefsolutionsofficial.com": {
+"titre": "Premium Glass Air Fryer",
+"actives": 289,
+"prix_usd": 193.79,
+"publie": "2026-04-11",
+"pays": {
+"AU": 235,
+"GB": 54
+},
+"vente": [
+"AU",
+"GB",
+"US",
+"CA",
+"SG"
+],
+"visites": 42672
+},
+"nesterstore.com": {
+"titre": "Nester Home Cook Glass Air Fryer",
+"actives": 50,
+"prix_usd": 148.09,
+"publie": "2026-08-17",
+"pays": {
+"IN": 31
+},
+"vente": [
+"IN"
+],
+"visites": 62502
+},
+"sharkninja.com.au": {
+"titre": "Ninja Crispi Pro 6-in-1 Countertop Glass Air Fryer",
+"actives": 37,
+"prix_usd": 240.67,
+"publie": "2026-05-13",
+"pays": {
+"AU": 28
+},
+"vente": [
+"AU"
+],
+"visites": 450505
+},
+"sharkninja.co.nz": {
+"titre": "Ninja Crispi Pro 6-in-1 Countertop Glass Air Fryer",
+"actives": 19,
+"prix_usd": 277.62,
+"publie": "2026-07-27",
+"pays": {
+"NZ": 17
+},
+"vente": [
+"NZ"
+],
+"visites": 52768
+},
+"sharkninja.sg": {
+"titre": "Ninja CRISPi Pro Glass Air Fryer - AS101",
+"actives": 19,
+"prix_usd": 390.94,
+"publie": "2026-07-29",
+"pays": {
+"SG": 10
+},
+"vente": [
+"SG"
+],
+"visites": 39023
+},
+"sharkninja.my": {
+"titre": "Ninja CRISPi Pro Glass Air Fryer - AS101",
+"actives": 16,
+"prix_usd": 392.61,
+"publie": "2026-09-02",
+"pays": {
+"MY": 10
+},
+"vente": [
+"MY"
+],
+"visites": 10211
+},
+"dreame.com.au": {
+"titre": "Dreame PT60 5-in-1 Portable Glass Air Fryer with 2.5L & 4.5L",
+"actives": 13,
+"prix_usd": 123.38,
+"publie": "2026-01-02",
+"pays": {
+"AU": 13
+},
+"vente": [
+"AU"
+],
+"visites": 163885
+}
+}
+},
+"balance IA calories": {
+"query": "ai scale / calorie scale / smart food scale",
+"total": 1,
+"vendeurs": {
+"qalzy.com": {
+"titre": "The World's First AI Scale That Automatically Counts Calorie",
+"actives": 502,
+"prix_usd": 199,
+"publie": "2026-03-21",
+"pays": {
+"US": 495
+},
+"vente": [
+"US"
+],
+"visites": 12610
+}
+}
+}
+}

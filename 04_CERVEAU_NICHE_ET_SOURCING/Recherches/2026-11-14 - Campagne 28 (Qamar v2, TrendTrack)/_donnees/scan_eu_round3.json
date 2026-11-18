@@ -1,0 +1,51 @@
+{
+"antivol volant|FR": {
+"mot": "antivol volant",
+"total": 0,
+"annonceurs": {}
+},
+"antivol volant|DE": {
+"mot": "Lenkradschloss",
+"total": 0,
+"annonceurs": {}
+},
+"antivol volant|IT": {
+"mot": "bloccasterzo",
+"total": 2,
+"annonceurs": {
+"defendersecurity.it": [
+1,
+621
+],
+"Car Angel - automotive technology": [
+1,
+187
+]
+}
+},
+"antivol volant|ES": {
+"mot": "antirrobo volante",
+"total": 0,
+"annonceurs": {}
+},
+"aspirateur batterie outil|FR": {
+"mot": "aspirateur sans fil compatible batterie",
+"total": 0,
+"annonceurs": {}
+},
+"aspirateur batterie outil|DE": {
+"mot": "Akku Staubsauger Werkstatt",
+"total": 0,
+"annonceurs": {}
+},
+"aspirateur batterie outil|IT": {
+"mot": "aspirapolvere batteria utensili",
+"total": 0,
+"annonceurs": {}
+},
+"aspirateur batterie outil|ES": {
+"mot": "aspiradora batería herramientas",
+"total": 0,
+"annonceurs": {}
+}
+}

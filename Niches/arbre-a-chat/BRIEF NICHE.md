@@ -2,6 +2,7 @@
 type: brief
 title: BRIEF NICHE — Arbre à chat
 niche: arbre-a-chat
+marque: "Chateliers"
 updated: 2026-08-28
 tags: [ecom, brief, arbre-a-chat]
 ---

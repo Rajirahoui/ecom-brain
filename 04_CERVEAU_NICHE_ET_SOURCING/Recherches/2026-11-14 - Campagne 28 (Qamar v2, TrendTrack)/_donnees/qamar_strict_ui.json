@@ -1,0 +1,1501 @@
+[
+{
+"m": "Early",
+"a": 797,
+"i": 271,
+"tr": 6.88,
+"pe": 51.72,
+"v": 6193,
+"age": 79,
+"eu": [
+"AT",
+"DE"
+],
+"dom": "leichtkraut.de",
+"titre": "Leichtkraut™",
+"url": "https://leichtkraut.de/products/leichtkraut-manner",
+"nouveau": false,
+"pays": {
+"DE": 731,
+"AT": 707
+}
+},
+{
+"m": "Proof",
+"a": 790,
+"i": 8,
+"tr": null,
+"pe": 124.52,
+"v": 35500,
+"age": 179,
+"eu": [
+"DE"
+],
+"dom": "twentythree.de",
+"titre": "twentythree Lyocell Bettwäsche-Set",
+"url": "https://twentythree.de/products/lyocell-bettwaesche",
+"nouveau": false,
+"pays": {
+"DE": 784
+}
+},
+{
+"m": "Proof",
+"a": 508,
+"i": 682,
+"tr": 1.3,
+"pe": 128.44,
+"v": 17303,
+"age": 181,
+"eu": [
+"DE",
+"NL"
+],
+"dom": "pepticool.com",
+"titre": "Pepticool- Touch Screen Peptide Cooler",
+"url": "https://pepticool.com/products/pepticool-touch-screen-peptide-cooler",
+"nouveau": false,
+"pays": {
+"US": 465,
+"CA": 327
+}
+},
+{
+"m": "Proof",
+"a": 502,
+"i": 309,
+"tr": 2.54,
+"pe": 171.55,
+"v": 12610,
+"age": 239,
+"eu": [],
+"dom": "qalzy.com",
+"titre": "The World's First AI Scale That Automatically Counts Calories",
+"url": "https://qalzy.com/products/the-worlds-first-ai-scale-that-automatically-counts-calories",
+"nouveau": false,
+"pays": {
+"US": 495
+}
+},
+{
+"m": "Proof",
+"a": 421,
+"i": 548,
+"tr": 2.92,
+"pe": 43.09,
+"v": 43983,
+"age": 143,
+"eu": [
+"IE"
+],
+"dom": "sundayandstone.com",
+"titre": "Crown of Thorns Cuff",
+"url": "https://sundayandstone.com/products/crown-of-thorns-bracelet",
+"nouveau": false,
+"pays": {
+"US": 354,
+"IE": 54,
+"AU": 48,
+"CA": 47
+}
+},
+{
+"m": "Proof",
+"a": 289,
+"i": 244,
+"tr": 2.8,
+"pe": 167.06,
+"v": 42672,
+"age": 218,
+"eu": [],
+"dom": "chefsolutionsofficial.com",
+"titre": "Premium Glass Air Fryer",
+"url": "https://chefsolutionsofficial.com/products/premium-chemical-free-glass-air-fryer",
+"nouveau": false,
+"pays": {
+"AU": 235,
+"GB": 54
+}
+},
+{
+"m": "Proof",
+"a": 277,
+"i": 141,
+"tr": 1.29,
+"pe": 85.34,
+"v": 20058,
+"age": 218,
+"eu": [],
+"dom": "boxflex.co",
+"titre": "PHANTOM COBRA BAG",
+"url": "https://boxflex.co/products/phantom-reflex-bag",
+"nouveau": false,
+"pays": {
+"US": 228,
+"GB": 25
+}
+},
+{
+"m": "Early",
+"a": 247,
+"i": 34,
+"tr": null,
+"pe": 55.95,
+"v": 0,
+"age": 31,
+"eu": [],
+"dom": "naluu.co",
+"titre": "Naluu.co - Beach Towel 2.0",
+"url": "https://naluu.co/products/naluu-beach-towel-v2",
+"nouveau": false,
+"pays": {
+"AU": 233
+}
+},
+{
+"m": "Early",
+"a": 239,
+"i": 46,
+"tr": null,
+"pe": 68.1,
+"v": 4874,
+"age": 18,
+"eu": [],
+"dom": "the-snuggles.com",
+"titre": "Road Trip Pillow™",
+"url": "https://the-snuggles.com/products/road-trip-pillow",
+"nouveau": false,
+"pays": {
+"US": 238
+}
+},
+{
+"m": "Proof",
+"a": 237,
+"i": 153,
+"tr": 1.06,
+"pe": 84.58,
+"v": 11807,
+"age": 165,
+"eu": [],
+"dom": "ohmyswiss.ch",
+"titre": "Couette à séchage rapide Ohmyswiss",
+"url": "https://ohmyswiss.ch/products/couette-a-sechage-rapide-ohmyswiss",
+"nouveau": false,
+"pays": {}
+},
+{
+"m": "Proof",
+"a": 234,
+"i": 272,
+"tr": 1.26,
+"pe": 60.34,
+"v": 41837,
+"age": 241,
+"eu": [
+"ES"
+],
+"dom": "ouro-us.com",
+"titre": "14K Gold Monaco Cuban Chain",
+"url": "https://ouro-us.com/products/ouro%E2%84%A2-14k-gold-plated-monaco-cuban-chain",
+"nouveau": false,
+"pays": {
+"US": 208,
+"GB": 10
+}
+},
+{
+"m": "Proof",
+"a": 219,
+"i": 108,
+"tr": 5.58,
+"pe": 103.45,
+"v": 10573,
+"age": 226,
+"eu": [
+"DE"
+],
+"dom": "getkant.shop",
+"titre": "KANT™ Stainless Steel Workstation",
+"url": "https://getkant.shop/products/kant-honeycomp-stainless-steel-board",
+"nouveau": false,
+"pays": {
+"US": 196,
+"CA": 183,
+"GB": 169,
+"AU": 125
+}
+},
+{
+"m": "Proof",
+"a": 198,
+"i": 49,
+"tr": 2.51,
+"pe": 43.09,
+"v": 24307,
+"age": 157,
+"eu": [],
+"dom": "furstay.com",
+"titre": "NAD+ Formula",
+"url": "https://furstay.com/products/fun-26-cro-99",
+"nouveau": false,
+"pays": {
+"US": 188
+}
+},
+{
+"m": "Proof",
+"a": 190,
+"i": 92,
+"tr": null,
+"pe": 178.16,
+"v": 39469,
+"age": 150,
+"eu": [],
+"dom": "maxvoltagestore.com",
+"titre": "Father's Day Bundle",
+"url": "https://maxvoltagestore.com/products/ultimate-off-grid-power-bundle",
+"nouveau": false,
+"pays": {
+"AU": 171,
+"GB": 2,
+"US": 2
+}
+},
+{
+"m": "Early",
+"a": 185,
+"i": 543,
+"tr": 1.11,
+"pe": 68.92,
+"v": 5753,
+"age": 89,
+"eu": [
+"IE"
+],
+"dom": "naturiqfit.com",
+"titre": "Naturiq NexGen Prime Muscle Stimulator",
+"url": "https://naturiqfit.com/products/naturiq-nexgen-prime-muscle-stimulator",
+"nouveau": false,
+"pays": {
+"GB": 173,
+"AU": 166,
+"US": 165,
+"CA": 153
+}
+},
+{
+"m": "Early",
+"a": 172,
+"i": 255,
+"tr": 1.58,
+"pe": 58.03,
+"v": 2068,
+"age": 77,
+"eu": [
+"BE",
+"NL"
+],
+"dom": "monsori.nl",
+"titre": "Dromia™ - Het houdingskussen voor kinderen",
+"url": "https://monsori.nl/products/dromia-het-houdingskussen-voor-kinderen",
+"nouveau": false,
+"pays": {
+"BE": 170,
+"NL": 170
+}
+},
+{
+"m": "Proof",
+"a": 170,
+"i": 39,
+"tr": 2.9,
+"pe": 86.2,
+"v": 26303,
+"age": 198,
+"eu": [],
+"dom": "ventyfan.com",
+"titre": "VENTY COZYPOD",
+"url": "https://ventyfan.com/products/venty-cozypod",
+"nouveau": false,
+"pays": {
+"US": 141,
+"CA": 2
+}
+},
+{
+"m": "Proof",
+"a": 164,
+"i": 362,
+"tr": 5.57,
+"pe": 353.23,
+"v": 39469,
+"age": 126,
+"eu": [],
+"dom": "maxvoltagestore.com",
+"titre": "The Volt Dropper Max Bundle",
+"url": "https://maxvoltagestore.com/products/the-volt-dropper-max-bundle",
+"nouveau": false,
+"pays": {
+"AU": 133,
+"NZ": 13,
+"GB": 1
+}
+},
+{
+"m": "Early",
+"a": 163,
+"i": 195,
+"tr": null,
+"pe": 63.79,
+"v": 10395,
+"age": 46,
+"eu": [],
+"dom": "cleanguy.com",
+"titre": "LEATHER & TOBACCO BUNDLE — THE COMPLETE KIT",
+"url": "https://cleanguy.com/products/leather-tobacco-bundle-the-complete-kit",
+"nouveau": false,
+"pays": {
+"US": 156
+}
+},
+{
+"m": "Early",
+"a": 157,
+"i": 0,
+"tr": null,
+"pe": 58.16,
+"v": 11807,
+"age": 37,
+"eu": [],
+"dom": "ohmyswiss.ch",
+"titre": "Oreiller Ergonomique Cervical OHMYSWISS",
+"url": "https://ohmyswiss.ch/products/oreiller-ergonomique-somnia-ohmyswiss",
+"nouveau": false,
+"pays": {}
+},
+{
+"m": "Early",
+"a": 153,
+"i": 26,
+"tr": null,
+"pe": 120.68,
+"v": 14613,
+"age": 31,
+"eu": [],
+"dom": "tryfullforce.com",
+"titre": "FullForce™ 10 Speed DFM + Auto Start Stop Disabler",
+"url": "https://tryfullforce.com/products/fullforce-10-speed",
+"nouveau": false,
+"pays": {
+"US": 153
+}
+},
+{
+"m": "Proof",
+"a": 141,
+"i": 48,
+"tr": 1.54,
+"pe": 43.2,
+"v": 13433,
+"age": 197,
+"eu": [
+"BE",
+"NL"
+],
+"dom": "petcura.nl",
+"titre": "Dental Care",
+"url": "https://petcura.nl/products/dental-care",
+"nouveau": false,
+"pays": {
+"BE": 123,
+"NL": 123
+}
+},
+{
+"m": "Early",
+"a": 138,
+"i": 0,
+"tr": null,
+"pe": 43.09,
+"v": 1645,
+"age": 20,
+"eu": [],
+"dom": "tryayvor.com",
+"titre": "Ayvor™ Fruit & Vegetable Cleaner",
+"url": "https://tryayvor.com/products/ayvor%E2%84%A2-fruit-vegetable-cleaner",
+"nouveau": false,
+"pays": {
+"US": 138
+}
+},
+{
+"m": "Early",
+"a": 123,
+"i": 121,
+"tr": null,
+"pe": 47.33,
+"v": 9340,
+"age": 45,
+"eu": [],
+"dom": "orvialabs.co",
+"titre": "Liposomal NAC - Respiratory & Cellular Support",
+"url": "https://orvialabs.co/products/liposomal-nac-respiratory-cellular-support",
+"nouveau": false,
+"pays": {
+"US": 71,
+"GB": 51,
+"CA": 50,
+"NZ": 47
+}
+},
+{
+"m": "Proof",
+"a": 119,
+"i": 205,
+"tr": 2.0,
+"pe": 43.09,
+"v": 22959,
+"age": 144,
+"eu": [],
+"dom": "genimorugs.com",
+"titre": "Levara Washable Leopard Floral Beige Rug",
+"url": "https://genimorugs.com/products/levara-washable-leopard-floral-beige-rug",
+"nouveau": false,
+"pays": {
+"US": 110,
+"CA": 77
+}
+},
+{
+"m": "Early",
+"a": 119,
+"i": 41,
+"tr": 1.73,
+"pe": 47.66,
+"v": 3420,
+"age": 78,
+"eu": [
+"AT",
+"DE"
+],
+"dom": "roseva-skin.de",
+"titre": "Stoppt Rötungen an der Ursache",
+"url": "https://roseva-skin.de/products/roseva-maenner",
+"nouveau": false,
+"pays": {
+"DE": 108,
+"AT": 107
+}
+},
+{
+"m": "Proof",
+"a": 118,
+"i": 39,
+"tr": null,
+"pe": 304.62,
+"v": 47890,
+"age": 178,
+"eu": [
+"AT",
+"BE",
+"DE",
+"DK",
+"FI",
+"NL",
+"SE"
+],
+"dom": "reeflexstore.com",
+"titre": "G-Series - Ultra Telephoto 300-600mm",
+"url": "https://reeflexstore.com/products/g-series-ultra-telephoto",
+"nouveau": false,
+"pays": {
+"GB": 32,
+"AU": 29,
+"CA": 1
+}
+},
+{
+"m": "Early",
+"a": 118,
+"i": 55,
+"tr": null,
+"pe": 128.45,
+"v": 10071,
+"age": 23,
+"eu": [],
+"dom": "fieldandharvestco.com",
+"titre": "The Gable Pressure Washer Wand",
+"url": "https://fieldandharvestco.com/products/the-gable-pressure-washer-wand",
+"nouveau": false,
+"pays": {
+"US": 104,
+"AU": 78,
+"CA": 74,
+"GB": 18
+}
+},
+{
+"m": "Early",
+"a": 110,
+"i": 206,
+"tr": 2.01,
+"pe": 57.25,
+"v": 73,
+"age": 44,
+"eu": [
+"BE",
+"NL"
+],
+"dom": "restup.nl",
+"titre": "Wolkenkussen | Ergonomisch Nekkussen",
+"url": "https://restup.nl/products/wolk",
+"nouveau": false,
+"pays": {
+"NL": 109,
+"BE": 109
+}
+},
+{
+"m": "Early",
+"a": 107,
+"i": 111,
+"tr": 2.83,
+"pe": 41.69,
+"v": 10623,
+"age": 56,
+"eu": [],
+"dom": "purestrikegolfco.com",
+"titre": "The Purestrike - Ultimate Game Improvement Tool",
+"url": "https://purestrikegolfco.com/products/the-purestrike",
+"nouveau": false,
+"pays": {
+"AU": 91,
+"GB": 72,
+"US": 71,
+"CA": 64
+}
+},
+{
+"m": "Early",
+"a": 106,
+"i": 147,
+"tr": 1.41,
+"pe": 119.83,
+"v": 3718,
+"age": 80,
+"eu": [],
+"dom": "blossella.com",
+"titre": "Checks Track Top Set",
+"url": "https://blossella.com/products/checks-track-top-set",
+"nouveau": false,
+"pays": {
+"US": 98,
+"CA": 76,
+"GB": 65
+}
+},
+{
+"m": "Proof",
+"a": 105,
+"i": 124,
+"tr": null,
+"pe": 47.41,
+"v": 22326,
+"age": 129,
+"eu": [],
+"dom": "primo-goods.com",
+"titre": "Sentivo™ BOGO OFFER",
+"url": "https://primo-goods.com/products/sentivo-pdp",
+"nouveau": false,
+"pays": {
+"US": 101
+}
+},
+{
+"m": "Proof",
+"a": 104,
+"i": 69,
+"tr": 1.18,
+"pe": 386.19,
+"v": 28061,
+"age": 198,
+"eu": [],
+"dom": "sandblastkitpro.com",
+"titre": "Carbide 600 Pro — Gravity-Fed Bag System",
+"url": "https://sandblastkitpro.com/products/pro-sandblast-kit-carbide-pro-600-bar",
+"nouveau": false,
+"pays": {
+"US": 100
+}
+},
+{
+"m": "Proof",
+"a": 101,
+"i": 208,
+"tr": 3.14,
+"pe": 103.45,
+"v": 36409,
+"age": 132,
+"eu": [],
+"dom": "thehealthyhome.shop",
+"titre": "The Circadian Starter Kit",
+"url": "https://thehealthyhome.shop/products/the-circadian-starter-kit",
+"nouveau": false,
+"pays": {
+"US": 100
+}
+},
+{
+"m": "Early",
+"a": 98,
+"i": 94,
+"tr": 2.62,
+"pe": 120.6,
+"v": 3718,
+"age": 60,
+"eu": [],
+"dom": "blossella.com",
+"titre": "New Balance 9060",
+"url": "https://blossella.com/products/new-balance-9060",
+"nouveau": false,
+"pays": {
+"US": 96
+}
+},
+{
+"m": "Early",
+"a": 97,
+"i": 65,
+"tr": null,
+"pe": 81.89,
+"v": 1901,
+"age": 82,
+"eu": [],
+"dom": "trygigaselect.com",
+"titre": "9-Piece Universal Fit Leather Car Seat Cover Set",
+"url": "https://trygigaselect.com/products/9-piece-universal-fit-leather-car-seat-cover-set",
+"nouveau": false,
+"pays": {
+"US": 42,
+"CA": 19,
+"AU": 15,
+"GB": 11
+}
+},
+{
+"m": "Early",
+"a": 95,
+"i": 149,
+"tr": 0.95,
+"pe": 67.56,
+"v": 0,
+"age": 85,
+"eu": [
+"BE",
+"NL"
+],
+"dom": "advero.co",
+"titre": "Zachte Teen Corrector Pro",
+"url": "https://advero.co/products/zachte-teen-corrector-ems",
+"nouveau": false,
+"pays": {
+"NL": 93,
+"BE": 92
+}
+},
+{
+"m": "Proof",
+"a": 90,
+"i": 218,
+"tr": 0.94,
+"pe": 306.03,
+"v": 32213,
+"age": 228,
+"eu": [],
+"dom": "avaofnorway.us",
+"titre": "AVA EASY+ | Electric Pressure Washer | P50+ XL Bundle",
+"url": "https://avaofnorway.us/products/ava-easy-plus-pressure-washer-p50-x-large-bundle",
+"nouveau": false,
+"pays": {
+"US": 86
+}
+},
+{
+"m": "Proof",
+"a": 89,
+"i": 107,
+"tr": 0.95,
+"pe": 42.24,
+"v": 25032,
+"age": 191,
+"eu": [],
+"dom": "better-objects.com",
+"titre": "StitchGrid",
+"url": "https://better-objects.com/products/stitchgrid",
+"nouveau": false,
+"pays": {
+"US": 61
+}
+},
+{
+"m": "Proof",
+"a": 86,
+"i": 16,
+"tr": null,
+"pe": 255.36,
+"v": 40869,
+"age": 150,
+"eu": [
+"AT",
+"DE",
+"DK",
+"NL"
+],
+"dom": "birdie.design",
+"titre": "Birdie Pro",
+"url": "https://birdie.design/products/birdie-pro",
+"nouveau": false,
+"pays": {
+"AT": 30,
+"DE": 30,
+"DK": 29,
+"LU": 29
+}
+},
+{
+"m": "Proof",
+"a": 85,
+"i": 28,
+"tr": null,
+"pe": 117.79,
+"v": 34065,
+"age": 142,
+"eu": [],
+"dom": "gardenerscrate.com.au",
+"titre": "The Brancho Pruning Kit",
+"url": "https://gardenerscrate.com.au/products/the-branch-boss-pruning-kit-mini-chainsaw",
+"nouveau": false,
+"pays": {
+"AU": 81
+}
+},
+{
+"m": "Early",
+"a": 85,
+"i": 85,
+"tr": 3.24,
+"pe": 76.56,
+"v": 5384,
+"age": 82,
+"eu": [],
+"dom": "sleepclub-au.com",
+"titre": "DeepSleep Doona – The quick-drying 2-in-1 doona that means you can ditch the bed linen.",
+"url": "https://sleepclub-au.com/products/doona",
+"nouveau": false,
+"pays": {
+"AU": 83
+}
+},
+{
+"m": "Early",
+"a": 84,
+"i": 95,
+"tr": 1.26,
+"pe": 83.18,
+"v": 626,
+"age": 80,
+"eu": [],
+"dom": "rigminder.com.au",
+"titre": "CLANCY OBD2 DIAGNOSTIC TOOL",
+"url": "https://rigminder.com.au/products/clancy-obd2-diagnostic-tool",
+"nouveau": false,
+"pays": {
+"AU": 84
+}
+},
+{
+"m": "Proof",
+"a": 80,
+"i": 77,
+"tr": 1.0,
+"pe": 47.4,
+"v": 19225,
+"age": 235,
+"eu": [],
+"dom": "kangakargo.com",
+"titre": "Kanga Kargo™ Overhead Storage",
+"url": "https://kangakargo.com/products/kanga-kargo-overhead-storage",
+"nouveau": false,
+"pays": {
+"AU": 76
+}
+},
+{
+"m": "Proof",
+"a": 79,
+"i": 113,
+"tr": 1.18,
+"pe": 59.48,
+"v": 13101,
+"age": 144,
+"eu": [],
+"dom": "trubrain.com",
+"titre": "Ketone XL",
+"url": "https://trubrain.com/products/kxl17",
+"nouveau": false,
+"pays": {
+"US": 77
+}
+},
+{
+"m": "Early",
+"a": 78,
+"i": 224,
+"tr": null,
+"pe": 757.76,
+"v": 15665,
+"age": 52,
+"eu": [],
+"dom": "louxas.com",
+"titre": "Lindy Sofa Bed",
+"url": "https://louxas.com/products/lindy-sofa-bed",
+"nouveau": false,
+"pays": {
+"US": 78
+}
+},
+{
+"m": "Early",
+"a": 78,
+"i": 15,
+"tr": null,
+"pe": 102.69,
+"v": 12704,
+"age": 23,
+"eu": [],
+"dom": "yakkagoods.com.au",
+"titre": "Yakka Heating LunchBox + 5 Free Infill Tray",
+"url": "https://yakkagoods.com.au/products/yakka-heating-lunchbox-5-free-infill-tray",
+"nouveau": false,
+"pays": {
+"AU": 66
+}
+},
+{
+"m": "Early",
+"a": 78,
+"i": 74,
+"tr": null,
+"pe": 56.34,
+"v": 2127,
+"age": 40,
+"eu": [
+"BE",
+"NL"
+],
+"dom": "customlove.nl",
+"titre": "Aan Mijn Vrouw - Ik Zal De Man Zijn Die Jij Verdient - Gegraveerde Hart Ketting Met Geboortesteen",
+"url": "https://customlove.nl/products/aan-mijn-vrouw-ik-zal-de-man-zijn-die-jij-verdient-gegraveerde-hart-ketting-met-geboortesteen",
+"nouveau": false,
+"pays": {
+"NL": 77,
+"BE": 77
+}
+},
+{
+"m": "Proof",
+"a": 77,
+"i": 100,
+"tr": 1.54,
+"pe": 60.3,
+"v": 15331,
+"age": 182,
+"eu": [
+"NL"
+],
+"dom": "comforthikeshoes.com",
+"titre": "Vera™ – Hand-Stitched Slip-On Comfort Loafers | No-Bend Zipper, Wide Toe Box & All-Day Comfort",
+"url": "https://comforthikeshoes.com/products/vera-loafers",
+"nouveau": false,
+"pays": {
+"US": 63
+}
+},
+{
+"m": "Early",
+"a": 74,
+"i": 11,
+"tr": null,
+"pe": 128.45,
+"v": 1589,
+"age": 32,
+"eu": [],
+"dom": "us.octipa.com",
+"titre": "Men's Pelvic Pulse",
+"url": "https://us.octipa.com/products/mens-pelvic-pulse-complete-kit",
+"nouveau": false,
+"pays": {
+"US": 67
+}
+},
+{
+"m": "Early",
+"a": 74,
+"i": 31,
+"tr": null,
+"pe": 42.24,
+"v": 33,
+"age": 16,
+"eu": [],
+"dom": "shoploma.co",
+"titre": "The Lucile Pullover",
+"url": "https://shoploma.co/products/the-lucile-pullover",
+"nouveau": false,
+"pays": {
+"US": 74
+}
+},
+{
+"m": "Proof",
+"a": 73,
+"i": 121,
+"tr": 1.09,
+"pe": 43.54,
+"v": 32396,
+"age": 150,
+"eu": [
+"BE",
+"NL"
+],
+"dom": "glowdip.nl",
+"titre": "UV-Free Gel Wrap Bundle - 3+1 Gratis",
+"url": "https://glowdip.nl/products/uv-free-gel-wrap-bundle-3-1-gratis",
+"nouveau": false,
+"pays": {
+"NL": 63,
+"BE": 63
+}
+},
+{
+"m": "Early",
+"a": 73,
+"i": 0,
+"tr": 1.3,
+"pe": 198.27,
+"v": 10071,
+"age": 66,
+"eu": [],
+"dom": "fieldandharvestco.com",
+"titre": "The Yeoman Sweep",
+"url": "https://fieldandharvestco.com/products/the-yeoman-sweep",
+"nouveau": false,
+"pays": {
+"US": 70
+}
+},
+{
+"m": "Early",
+"a": 72,
+"i": 50,
+"tr": 1.47,
+"pe": 55.54,
+"v": 11343,
+"age": 55,
+"eu": [],
+"dom": "quebecelle.com",
+"titre": "Manteau Long Réversible Sherpa a Capuche",
+"url": "https://quebecelle.com/products/manteau-long-reversible-sherpa-a-capuche",
+"nouveau": false,
+"pays": {
+"CA": 72
+}
+},
+{
+"m": "Early",
+"a": 72,
+"i": 1,
+"tr": null,
+"pe": 119.83,
+"v": 1330,
+"age": 22,
+"eu": [
+"AT",
+"DE",
+"DK",
+"ES",
+"FI",
+"IT",
+"NL",
+"PL",
+"PT",
+"SE"
+],
+"dom": "timelens.co",
+"titre": "TimeLens® Replay Camcorder – White",
+"url": "https://timelens.co/products/timelens-replay-camcorder-white",
+"nouveau": false,
+"pays": {
+"PT": 27,
+"NL": 25,
+"CZ": 23,
+"LU": 22
+}
+},
+{
+"m": "Proof",
+"a": 69,
+"i": 10,
+"tr": 1.14,
+"pe": 1292.24,
+"v": 27924,
+"age": 140,
+"eu": [],
+"dom": "ovrperformance.com",
+"titre": "OVR Force",
+"url": "https://ovrperformance.com/products/ovr-force",
+"nouveau": false,
+"pays": {
+"US": 67,
+"BR": 1
+}
+},
+{
+"m": "Proof",
+"a": 68,
+"i": 44,
+"tr": 2.18,
+"pe": 100.85,
+"v": 18036,
+"age": 139,
+"eu": [],
+"dom": "alexandraaustralia.com",
+"titre": "OTTA Shirt White",
+"url": "https://alexandraaustralia.com/products/otta-shirt-white",
+"nouveau": false,
+"pays": {
+"AU": 68,
+"NZ": 56
+}
+},
+{
+"m": "Early",
+"a": 68,
+"i": 31,
+"tr": null,
+"pe": 310.34,
+"v": 9960,
+"age": 40,
+"eu": [],
+"dom": "goskoot.com",
+"titre": "The Trunk",
+"url": "https://goskoot.com/products/the-trunk",
+"nouveau": false,
+"pays": {
+"US": 62
+}
+},
+{
+"m": "Early",
+"a": 66,
+"i": 0,
+"tr": null,
+"pe": 128.45,
+"v": 6726,
+"age": 51,
+"eu": [],
+"dom": "piventra.com",
+"titre": "Piventra™ Toilet Safety Frame — Padded Armrests on Both Sides to Help You Up Off the Toilet After Knee or Hip Surgery",
+"url": "https://piventra.com/products/piventra-toilet-safety-rails",
+"nouveau": false,
+"pays": {
+"US": 62
+}
+},
+{
+"m": "Proof",
+"a": 65,
+"i": 186,
+"tr": 1.82,
+"pe": 256.9,
+"v": 47232,
+"age": 215,
+"eu": [],
+"dom": "nomadlane.com",
+"titre": "Bento Backpack",
+"url": "https://nomadlane.com/products/bento-backpack",
+"nouveau": false,
+"pays": {
+"US": 63
+}
+},
+{
+"m": "Early",
+"a": 65,
+"i": 0,
+"tr": null,
+"pe": 86.2,
+"v": 390,
+"age": 18,
+"eu": [],
+"dom": "stitchandhue.com",
+"titre": "STITCH AND HUE HEATED SHAWL BLANKET",
+"url": "https://stitchandhue.com/products/heated-wearable-blanket-cape",
+"nouveau": false,
+"pays": {
+"US": 55,
+"CA": 10
+}
+},
+{
+"m": "Proof",
+"a": 64,
+"i": 112,
+"tr": 2.33,
+"pe": 48.31,
+"v": 12704,
+"age": 141,
+"eu": [],
+"dom": "yakkagoods.com.au",
+"titre": "YAKKA Electric Barbie Cleaner",
+"url": "https://yakkagoods.com.au/products/yakka-electric-grill-brush",
+"nouveau": false,
+"pays": {
+"AU": 44
+}
+},
+{
+"m": "Proof",
+"a": 63,
+"i": 124,
+"tr": 1.06,
+"pe": 85.34,
+"v": 20597,
+"age": 172,
+"eu": [],
+"dom": "rextus.com",
+"titre": "SAINT MICHAEL",
+"url": "https://rextus.com/products/saint-michael",
+"nouveau": false,
+"pays": {
+"US": 62
+}
+},
+{
+"m": "Proof",
+"a": 63,
+"i": 15,
+"tr": 2.04,
+"pe": 43.55,
+"v": 15379,
+"age": 164,
+"eu": [
+"AT",
+"DE"
+],
+"dom": "einhornstaub.com",
+"titre": "Einhornstaub · Das Original",
+"url": "https://einhornstaub.com/products/einhornstaub-das-original",
+"nouveau": false,
+"pays": {
+"AT": 60,
+"DE": 60
+}
+},
+{
+"m": "Early",
+"a": 63,
+"i": 0,
+"tr": null,
+"pe": 51.72,
+"v": 1020,
+"age": 35,
+"eu": [],
+"dom": "shopsnowpal.com",
+"titre": "SnugHood Fleece Balaclava – Adjustable 3-in-1 Hood, Face Mask & Neck Warmer",
+"url": "https://shopsnowpal.com/products/snughood-fleece-balaclava-adjustable-3-in-1-hood-face-mask-neck-warmer",
+"nouveau": false,
+"pays": {
+"US": 55,
+"CA": 52,
+"GB": 47
+}
+},
+{
+"m": "Early",
+"a": 62,
+"i": 22,
+"tr": null,
+"pe": 116.33,
+"v": 11807,
+"age": 59,
+"eu": [],
+"dom": "ohmyswiss.ch",
+"titre": "ONIX - Chaussure de Sécurité S3 OHMYSWISS",
+"url": "https://ohmyswiss.ch/products/onix-chaussure-de-securite-s3-ohmyswiss",
+"nouveau": false,
+"pays": {}
+},
+{
+"m": "Early",
+"a": 61,
+"i": 139,
+"tr": 1.16,
+"pe": 67.1,
+"v": 12927,
+"age": 72,
+"eu": [],
+"dom": "quebecool.com",
+"titre": "NuageBoréal™ — Surmatelas Confort",
+"url": "https://quebecool.com/products/nuageboreal%E2%84%A2-surmatelas-confort",
+"nouveau": false,
+"pays": {
+"CA": 61
+}
+},
+{
+"m": "Early",
+"a": 61,
+"i": 73,
+"tr": null,
+"pe": 83.03,
+"v": 530,
+"age": 44,
+"eu": [],
+"dom": "brivori.com",
+"titre": "Brivori™ - Cojín Ergonómico de Intimidad para Parejas",
+"url": "https://brivori.com/products/brivori-cojin-ergonomico-de-intimidad-para-parejas",
+"nouveau": false,
+"pays": {
+"MX": 58
+}
+},
+{
+"m": "Proof",
+"a": 1263,
+"i": 884,
+"tr": 1.46,
+"pe": 58.07,
+"v": 12970,
+"age": 162,
+"eu": [
+"ES"
+],
+"dom": "titanoxoficial.com",
+"titre": "Sartén de titanio 100 % puro — TITANOX®",
+"url": "https://titanoxoficial.com/products/sarten-de-titanio-100-puro-titanox",
+"nouveau": false,
+"pays": {
+"ES": 1260
+}
+},
+{
+"m": "Early",
+"a": 562,
+"i": 42,
+"tr": 5.4,
+"pe": 43.56,
+"v": 7778,
+"age": 67,
+"eu": [
+"DK",
+"FI",
+"SE"
+],
+"dom": "scandiessentials.se",
+"titre": "Scandi® Lymph Drainage Softgels",
+"url": "https://scandiessentials.se/products/scandi%C2%AE-lymfdranage-softgels",
+"nouveau": false,
+"pays": {
+"SE": 435,
+"DK": 40,
+"FI": 35
+}
+},
+{
+"m": "Proof",
+"a": 255,
+"i": 189,
+"tr": 1.14,
+"pe": 47.66,
+"v": 21127,
+"age": 157,
+"eu": [
+"IT"
+],
+"dom": "sensa-store.com",
+"titre": "Ginocchiera StabiFlex™ - Muoviti con sicurezza, senza pensare al ginocchio",
+"url": "https://sensa-store.com/products/ginocchiera-stabiflex%E2%84%A2-muoviti-con-sicurezza-senza-pensare-al-ginocchio",
+"nouveau": false,
+"pays": {
+"IT": 255
+}
+},
+{
+"m": "Proof",
+"a": 225,
+"i": 51,
+"tr": 6.7,
+"pe": 70.26,
+"v": 18019,
+"age": 229,
+"eu": [
+"DK"
+],
+"dom": "nordvikhome.dk",
+"titre": "Certificeret Nordvik® Ren Titanium Skærebræt",
+"url": "https://nordvikhome.dk/products/certificeret-nordvik-ren-titanium-skaerebraet-v2-opdateret-design",
+"nouveau": false,
+"pays": {
+"DK": 224
+}
+},
+{
+"m": "Early",
+"a": 199,
+"i": 1,
+"tr": null,
+"pe": 52.29,
+"v": 7778,
+"age": 22,
+"eu": [
+"DK",
+"FI",
+"SE"
+],
+"dom": "scandiessentials.se",
+"titre": "Scandi Vitlöksextrakt – för hjärta & cirkulation",
+"url": "https://scandiessentials.se/products/scandi-vitloksextrakt",
+"nouveau": false,
+"pays": {
+"SE": 121,
+"DK": 29,
+"FI": 26
+}
+},
+{
+"m": "Early",
+"a": 152,
+"i": 0,
+"tr": null,
+"pe": 54.78,
+"v": 8678,
+"age": 41,
+"eu": [
+"PL"
+],
+"dom": "medifree.pl",
+"titre": "Lumexa",
+"url": "https://medifree.pl/products/lumexa",
+"nouveau": false,
+"pays": {
+"PL": 151
+}
+},
+{
+"m": "Proof",
+"a": 138,
+"i": 27,
+"tr": 1.39,
+"pe": 57.97,
+"v": 49277,
+"age": 155,
+"eu": [
+"ES"
+],
+"dom": "sonvital.com",
+"titre": "Nueva Fórmula de Máxima Potencia – Drenaje Linfático de SONVITAL",
+"url": "https://sonvital.com/products/nueva-formula",
+"nouveau": false,
+"pays": {
+"ES": 128
+}
+},
+{
+"m": "Proof",
+"a": 98,
+"i": 140,
+"tr": 1.23,
+"pe": 118.84,
+"v": 18922,
+"age": 152,
+"eu": [
+"PL"
+],
+"dom": "pl.baseus.com",
+"titre": "Baseus Inspire XH1 Słuchawki Bezprzewodowe Nauszne ANC Dolby Audio",
+"url": "https://pl.baseus.com/products/inspire-xh1-s-uchawki-bezprzewodowe-nauszne-anc-dolby-audi",
+"nouveau": false,
+"pays": {
+"PL": 90
+}
+},
+{
+"m": "Early",
+"a": 82,
+"i": 146,
+"tr": null,
+"pe": 44.33,
+"v": 4712,
+"age": 27,
+"eu": [],
+"dom": "lumanest.se",
+"titre": "Juleprojektor for tak og vegger",
+"url": "https://lumanest.se/products/julprojektor-no",
+"nouveau": true,
+"pays": {}
+},
+{
+"m": "Early",
+"a": 77,
+"i": 16,
+"tr": null,
+"pe": 57.87,
+"v": 853,
+"age": 46,
+"eu": [
+"ES"
+],
+"dom": "juliamadrid.com",
+"titre": "Renato™ | Chaqueta de otoño",
+"url": "https://juliamadrid.com/products/renato-herfst-jas",
+"nouveau": false,
+"pays": {
+"ES": 77
+}
+},
+{
+"m": "Early",
+"a": 69,
+"i": 124,
+"tr": 44.0,
+"pe": 91.66,
+"v": 0,
+"age": 86,
+"eu": [],
+"dom": "meetironlink.com",
+"titre": "IRONLINK - Varför betala 4000kr för en intercom?",
+"url": "https://meetironlink.com/products/ironlink-hvorfor-betale-4000-kr-for-en-intercom",
+"nouveau": false,
+"pays": {
+"US": 69
+}
+},
+{
+"m": "Early",
+"a": 62,
+"i": 84,
+"tr": null,
+"pe": 64.69,
+"v": 0,
+"age": 31,
+"eu": [],
+"dom": "nuvoraoficial.com",
+"titre": "Nuvora Crema para Caspa, Picazón y Descamación de barba y cuero cabelludo",
+"url": "https://nuvoraoficial.com/products/nuvora-crema-para-caspa-picazon-y-descamacion-de-barba-y-cuero-cabelludo",
+"nouveau": false,
+"pays": {
+"MX": 61
+}
+}
+]

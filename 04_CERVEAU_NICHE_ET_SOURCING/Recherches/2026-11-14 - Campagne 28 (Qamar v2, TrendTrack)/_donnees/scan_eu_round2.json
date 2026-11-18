@@ -1,0 +1,76 @@
+{
+"tapis voiture sur mesure|FR": {
+"mot": "tapis de voiture sur mesure",
+"total": 1,
+"annonceurs": {
+"roitapis.fr": [
+1,
+72
+]
+}
+},
+"tapis voiture sur mesure|DE": {
+"mot": "Auto Fußmatten maßgeschneidert",
+"total": 0,
+"annonceurs": {}
+},
+"tapis voiture sur mesure|IT": {
+"mot": "tappetini auto su misura",
+"total": 2,
+"annonceurs": {
+"officinemilano.com": [
+1,
+269
+],
+"retappetini.it": [
+1,
+2
+]
+}
+},
+"tapis voiture sur mesure|ES": {
+"mot": "alfombrillas coche a medida",
+"total": 0,
+"annonceurs": {}
+},
+"gilet reflechissant moto|FR": {
+"mot": "gilet réfléchissant moto",
+"total": 0,
+"annonceurs": {}
+},
+"gilet reflechissant moto|DE": {
+"mot": "Warnweste Motorrad",
+"total": 0,
+"annonceurs": {}
+},
+"gilet reflechissant moto|IT": {
+"mot": "gilet catarifrangente moto",
+"total": 0,
+"annonceurs": {}
+},
+"gilet reflechissant moto|ES": {
+"mot": "chaleco reflectante moto",
+"total": 0,
+"annonceurs": {}
+},
+"pistolet haute pression tuyau|FR": {
+"mot": "pistolet haute pression",
+"total": 0,
+"annonceurs": {}
+},
+"pistolet haute pression tuyau|DE": {
+"mot": "Hochdruckpistole Gartenschlauch",
+"total": 0,
+"annonceurs": {}
+},
+"pistolet haute pression tuyau|IT": {
+"mot": "pistola alta pressione",
+"total": 0,
+"annonceurs": {}
+},
+"pistolet haute pression tuyau|ES": {
+"mot": "pistola alta presión manguera",
+"total": 0,
+"annonceurs": {}
+}
+}

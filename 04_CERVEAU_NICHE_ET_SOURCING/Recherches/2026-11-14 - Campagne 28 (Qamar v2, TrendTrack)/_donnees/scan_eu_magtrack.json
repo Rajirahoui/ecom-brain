@@ -1,0 +1,27 @@
+{
+"FR": {
+"mot": "circuit magnétique",
+"total": 1,
+"annonceurs": {
+"eu.zawes.com": [
+1,
+8
+]
+}
+},
+"DE": {
+"mot": "Magnetbahn",
+"total": 0,
+"annonceurs": {}
+},
+"IT": {
+"mot": "pista magnetica",
+"total": 0,
+"annonceurs": {}
+},
+"ES": {
+"mot": "pista magnética",
+"total": 0,
+"annonceurs": {}
+}
+}

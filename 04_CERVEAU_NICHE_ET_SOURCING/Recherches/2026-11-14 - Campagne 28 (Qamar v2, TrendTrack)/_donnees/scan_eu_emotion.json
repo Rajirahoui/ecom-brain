@@ -1,0 +1,74 @@
+{
+"peluche lestee|FR": {
+"mot": "peluche lestée",
+"total": 63,
+"annonceurs": {
+"ma-peluche.fr": [
+9,
+302
+],
+"breaseworld.com": [
+24,
+111
+],
+"gamlight.fr": [
+17,
+24
+]
+}
+},
+"peluche lestee|DE": {
+"mot": "Gewichtetes Kuscheltier",
+"total": 3,
+"annonceurs": {
+"ulgago.de": [
+1,
+134
+],
+"membantustore.com": [
+2,
+124
+]
+}
+},
+"peluche lestee|IT": {
+"mot": "peluche ponderato",
+"total": 4,
+"annonceurs": {
+"breaseworld.com": [
+4,
+36
+]
+}
+},
+"peluche lestee|ES": {
+"mot": "peluche con peso",
+"total": 6,
+"annonceurs": {
+"es.ulgago.com": [
+6,
+3
+]
+}
+},
+"imprimante IA autocollants|FR": {
+"mot": "imprimante autocollant",
+"total": 0,
+"annonceurs": {}
+},
+"imprimante IA autocollants|DE": {
+"mot": "Stickerdrucker",
+"total": 0,
+"annonceurs": {}
+},
+"imprimante IA autocollants|IT": {
+"mot": "stampante adesivi",
+"total": 0,
+"annonceurs": {}
+},
+"imprimante IA autocollants|ES": {
+"mot": "impresora de pegatinas",
+"total": 0,
+"annonceurs": {}
+}
+}
