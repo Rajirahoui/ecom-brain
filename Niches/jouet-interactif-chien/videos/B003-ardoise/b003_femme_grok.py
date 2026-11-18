@@ -27,6 +27,7 @@ v4.PERSONNE_F = (" Same ordinary woman in every frame: the same round soft face 
                  "and ring; real skin with pores, never smooth, waxy or doll-like; her face keeps its shape while she moves, no morphing. "
                  "The light on her face stays exactly that of the reference frames, with the same phone-video softness and grain.")
 PLANS = ['S01', 'S03', 'S20']
+ETAGERE = False   # v2 : pas d'étagère inventée par Grok dans S01 (vérifié à l'œil), correctif coupé
 MAINS = ['S04', 'S05', 'S06', 'S10', 'S11']   # b003_mains_femme.py : vraies mains de la dame, sans IA
 
 
@@ -55,7 +56,7 @@ def assembler():
         with av.open(str(b003.CLIPS / f'{p}-plan.mp4')) as c:   # dernière image = celle de Grok (leçon B008)
             for f in c.decode(video=0): der = f
         ims[-1] = der.to_image().convert('RGB').resize((b003.W, b003.H), Image.LANCZOS)
-        if p == 'S01': ims = sans_etagere(ims)
+        if p == 'S01' and ETAGERE: ims = sans_etagere(ims)
         neuf.update({a + i: im for i, im in enumerate(ims)})
     faits = []
     for p in MAINS:
