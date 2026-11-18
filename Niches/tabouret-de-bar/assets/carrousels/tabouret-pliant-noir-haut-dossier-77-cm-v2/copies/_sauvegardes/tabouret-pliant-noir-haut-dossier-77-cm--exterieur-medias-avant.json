@@ -1,0 +1,97 @@
+{
+ "produit": "gid://shopify/Product/16373511913797",
+ "handle": "tabouret-de-bar-exterieur-pliant-a-haut-dossier",
+ "date": "2026-11-18 10:13",
+ "medias": [
+  {
+   "id": "gid://shopify/MediaImage/76192639746373",
+   "alt": "Lot de 2 tabourets de bar pliants noirs à haut dossier sur fond blanc",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:43:53Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-pliant-noir-haut-dossier-77-cm-lot-de-2-01-cover-fond-blanc.jpg?v=1794613436"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76192639779141",
+   "alt": "Quatre tabourets de bar pliants noirs à haut dossier devant un îlot",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:43:53Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-pliant-noir-haut-dossier-77-cm-lot-de-2-02-ilot-matin.jpg?v=1794613436"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76192639811909",
+   "alt": "Tabouret de bar pliant à haut dossier, assise à 77 cm",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:43:53Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-pliant-noir-haut-dossier-77-cm-lot-de-2-03-hauteur.jpg?v=1794613436"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76192639844677",
+   "alt": "Gros plan sur le dossier en résine noire et sa poignée",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:43:53Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-pliant-noir-haut-dossier-77-cm-lot-de-2-04-macro-matiere.jpg?v=1794613436"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76192639877445",
+   "alt": "Arceau repose-pieds et pieds en acier du tabouret de bar pliant",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:43:53Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-pliant-noir-haut-dossier-77-cm-lot-de-2-05-tenue.jpg?v=1794613436"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76192639910213",
+   "alt": "Tabouret de bar pliant noir avec dossier et repose-pieds",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:43:53Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-pliant-noir-haut-dossier-77-cm-lot-de-2-06-confort.jpg?v=1794613436"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76192639942981",
+   "alt": "Tabouret de bar pliant à haut dossier replié à plat contre un mur",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:43:53Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-pliant-noir-haut-dossier-77-cm-lot-de-2-07-dossier.jpg?v=1794613436"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76192639975749",
+   "alt": "Cotes du tabouret de bar pliant noir à haut dossier",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:43:53Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-pliant-noir-haut-dossier-77-cm-lot-de-2-08-cotes.jpg?v=1794613436"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76192640008517",
+   "alt": "Avis client, tabouret de bar velours marron",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:43:53Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-pliant-noir-haut-dossier-77-cm-lot-de-2-09-avis-client.jpg?v=1794613436"
+   }
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "produit": "gid://shopify/Product/16373494448453",
+ "handle": "chaise-de-bar-exterieur-en-resine-tressee-et-acacia",
+ "date": "2026-11-18 10:14",
+ "medias": [
+  {
+   "id": "gid://shopify/MediaImage/76192818626885",
+   "alt": "Tabouret de bar d'extérieur en résine tressée noire et acacia sur fond blanc",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:57:49Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-exterieur-resine-tressee-noire-acacia-01-cover-fond-blanc.jpg?v=1794614271"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76192818659653",
+   "alt": "Quatre tabourets de bar en résine tressée et acacia devant un bar",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:57:49Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-exterieur-resine-tressee-noire-acacia-02-ilot-matin.jpg?v=1794614271"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76192818692421",
+   "alt": "Tabouret de bar d'extérieur en résine tressée, assise à environ 75 cm",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:57:49Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-exterieur-resine-tressee-noire-acacia-03-hauteur.jpg?v=1794614273"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76192818725189",
+   "alt": "Gros plan sur l'assise en lattes d'acacia et la résine tressée",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:57:49Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-exterieur-resine-tressee-noire-acacia-04-macro-matiere.jpg?v=1794614272"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76192818757957",
+   "alt": "Pieds en résine tressée et repose-pieds du tabouret de bar d'extérieur",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:57:49Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-exterieur-resine-tressee-noire-acacia-05-tenue.jpg?v=1794614271"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76192818790725",
+   "alt": "Tabouret de bar en résine tressée avec dossier en acacia",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:57:49Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-exterieur-resine-tressee-noire-acacia-06-confort.jpg?v=1794614272"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76192818823493",
+   "alt": "Tabouret de bar en résine tressée glissé sous le plan",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:57:49Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-exterieur-resine-tressee-noire-acacia-07-dossier.jpg?v=1794614271"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76192818856261",
+   "alt": "Cotes du tabouret de bar d'extérieur en résine tressée",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:57:49Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-exterieur-resine-tressee-noire-acacia-08-cotes.jpg?v=1794614272"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76192818889029",
+   "alt": "Avis client, tabouret de bar velours marron",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:57:49Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-exterieur-resine-tressee-noire-acacia-09-avis-client.jpg?v=1794614271"
+   }
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "produit": "gid://shopify/Product/16373507064133",
+ "handle": "chaise-de-bar-en-bois-et-lin-dossier-tresse",
+ "date": "2026-11-18 10:13",
+ "medias": [
+  {
+   "id": "gid://shopify/MediaImage/76191896207685",
+   "alt": "Lot de 2 chaises de bar à dossier tressé, bois clair et lin sur fond blanc",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:20:50Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-osier-tresse-bois-lin-67-cm-lot-de-2-01-cover-fond-blanc.jpg?v=1794612052"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76191896240453",
+   "alt": "Quatre chaises de bar à dossier tressé devant un îlot",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:20:50Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-osier-tresse-bois-lin-67-cm-lot-de-2-02-ilot-matin.jpg?v=1794612052"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76191896273221",
+   "alt": "Chaise de bar à dossier tressé, assise à 67 cm",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:20:50Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-osier-tresse-bois-lin-67-cm-lot-de-2-03-hauteur.jpg?v=1794612052"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76191896305989",
+   "alt": "Gros plan sur le dossier tressé en fibre naturelle du chaise de bar",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:20:50Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-osier-tresse-bois-lin-67-cm-lot-de-2-04-macro-matiere.jpg?v=1794612052"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76191896338757",
+   "alt": "Pieds et traverses en bois clair du chaise de bar tressé",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:20:50Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-osier-tresse-bois-lin-67-cm-lot-de-2-05-tenue.jpg?v=1794612052"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76191896371525",
+   "alt": "Chaise de bar tressé avec assise en lin et repose-pieds",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:20:50Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-osier-tresse-bois-lin-67-cm-lot-de-2-06-confort.jpg?v=1794612052"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76191896404293",
+   "alt": "Dossier tressé du chaise de bar",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:20:50Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-osier-tresse-bois-lin-67-cm-lot-de-2-07-dossier.jpg?v=1794612052"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76191896437061",
+   "alt": "Cotes du chaise de bar à dossier tressé",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:20:50Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-osier-tresse-bois-lin-67-cm-lot-de-2-08-cotes.jpg?v=1794612052"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76191896469829",
+   "alt": "Avis client, chaise de bar velours marron",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:20:50Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-osier-tresse-bois-lin-67-cm-lot-de-2-09-avis-client.jpg?v=1794612052"
+   }
+  }
+ ]
+}
