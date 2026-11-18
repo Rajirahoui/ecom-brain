@@ -3,7 +3,7 @@ type: fiche-produit
 niche: "Tabouret de bar"
 produit: "Tabouret de bar gris chromé à accoudoirs, réglable"
 fournisseur: "Temu 605581544943010"
-carrousel: "assets/carrousels/tabouret-simili-gris-chrome-accoudoirs-v1/"
+carrousel: "assets/carrousels/tabouret-simili-gris-chrome-accoudoirs-v2/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-simili-gris-chrome-accoudoirs.json"
 ---
@@ -32,23 +32,23 @@ Provisoire : **209.90 €** le lot de 2 (fournisseur 82.74 € × 2,5, arrondi �
 - **Assise de 55 à 76 cm**, elle se règle sur votre plan de cuisine
 - **Tient 150 kg** sur un vérin à gaz et un socle chromé de 41 cm
 - **Pour manger midi et soir**, dossier matelassé et accoudoirs
-- **S'essuie d'un coup d'éponge**, simili cuir gris
+- **Un simili cuir gris**, qui s'essuie d'un coup d'éponge
 
 ## Description
 
-**Ce tabouret de bar gris chromé** pose les bras sur des accoudoirs gainés de simili cuir et le dos contre un dossier matelassé. Réglable de 55 à 76 cm, il s'essuie d'un coup d'éponge. Vendu par lot de 2.
+**Ce tabouret de bar gris chromé** doit son nom à sa couleur, ni noire ni blanche : un simili qui gaine les accoudoirs et le dossier matelassé, sur un pied en métal chromé. Réglable de 55 à 76 cm, il s'essuie d'un coup d'éponge. Vendu par lot de 2.
 
 ### Un tabouret de bar gris à accoudoirs
 
-Les **accoudoirs en métal chromé** sont gainés de simili cuir gris, doux sous l'avant-bras. Le dossier matelassé de 30 cm et l'assise de 43 × 38 cm forment un siège de repas complet. Le gris, neutre et discret, est facile à associer : cuisine blanche, cuisine bois, béton ciré.
+Les **accoudoirs en métal chromé** sont gainés de simili cuir gris, doux sous l'avant-bras. Le dossier matelassé de 30 cm et l'assise de 43 × 38 cm forment, jusqu'à 76 cm de haut, un siège de repas complet au comptoir. Le gris de son nom se marie à tout : cuisine blanche, cuisine bois, béton ciré.
 
-### Quelle hauteur de plan pour ce tabouret de bar réglable ?
+### Quelle hauteur de plan pour ce tabouret de bar gris ?
 
-Un vérin à gaz règle l'assise de 55 à 76 cm : la bonne plage pour un **plan de 80 à 100 cm**, celui de la plupart des cuisines. En position basse, un enfant ou une personne âgée s'y installe sans grimper. Le **socle chromé** de 41 cm repose sur un anneau en caoutchouc ; le fabricant annonce 150 kg.
+Sous l'assise en simili gris, la couleur de son nom, un vérin à gaz la règle de 55 à 76 cm : la bonne plage pour un **plan de 80 à 100 cm**, celui de la plupart des cuisines. En position basse, un enfant ou une personne âgée s'y installe sans grimper. Le **socle chromé** de 41 cm repose sur un anneau en caoutchouc ; le fabricant annonce 150 kg.
 
-### Un tabouret de bar en simili, intemporel et pratique
+### Un tabouret de bar gris en simili cuir
 
-Le **simili cuir** ne garde ni les taches ni les odeurs : une éponge et de l'eau savonneuse suffisent. Le gris chromé traverse les modes, et c'est ce qui en fait un choix intemporel pour une cuisine qu'on veut garder longtemps.
+Sur ces assises hautes, au comptoir comme à l'îlot, le **simili cuir** se nettoie à l'éponge et à l'eau savonneuse. Ni noir ni blanc, le gris traverse les modes, et c'est ce qui en fait un choix intemporel pour une cuisine qu'on veut garder longtemps.
 
 Voyez tous nos tabourets de bar gris. Dans la même sélection, découvrez aussi le {{PRODUIT_SUIVANT}}.
 
@@ -71,23 +71,26 @@ Voyez tous nos tabourets de bar gris. Dans la même sélection, découvrez aussi
 
 | Question | Réponse |
 |---|---|
+| Le simili cuir gris se nettoie-t-il facilement ? | Oui : une éponge humide suffit. Entre le noir et le blanc, sa couleur montre moins les taches qu'un simili clair. |
 | Quelle hauteur de tabouret pour mon plan de travail ? | Retirez 25 à 30 cm à la hauteur de votre plan. Réglable de 55 à 76 cm, ce tabouret convient aux plans de 80 à 100 cm environ, la hauteur d'une cuisine ou d'un îlot standard. |
 | Convient-il à un bar de 110 cm ? | Non : même au plus haut (76 cm), l'assise reste basse pour un bar de 110 cm. Choisissez un modèle qui monte à 85 cm. |
 | Est-ce qu'il est solide ? | Le fabricant annonce 150 kg, sur un vérin à gaz et un socle chromé de 41 cm. |
-| Le simili cuir se nettoie-t-il facilement ? | Oui : une éponge humide suffit pour une tache. |
 | Et si la hauteur ne va pas ? | Vous avez 14 jours après réception pour nous le retourner. |
 
 ## Textes alternatifs des images (ordre du carrousel)
 
-1. Lot de 2 tabourets de bar en simili cuir gris avec accoudoirs et pied chromé
-2. Quatre tabourets de bar gris chromés rangés devant un îlot de cuisine
-3. Tabouret de bar gris, assise réglable de 55 à 76 cm
-4. Simili cuir gris du tabouret de bar nettoyé à l'éponge
-5. Vérin à gaz chromé et socle de 41 cm du tabouret de bar, 150 kg
-6. Tabouret de bar gris avec dossier matelassé, accoudoirs et repose-pieds
-7. Accoudoirs chromés du tabouret de bar gris
-8. Cotes du tabouret de bar gris chromé
-9. Avis client, tabouret de bar velours marron
+1. Deux tabourets de bar en simili cuir gris à accoudoirs chromés devant un îlot de cuisine blanc au plan en marbre noir
+2. Tabouret de bar simili cuir gris à accoudoirs sur fond blanc, vu de trois-quarts et de face
+3. Dimensions du tabouret de bar simili cuir gris à accoudoirs, assise réglable de 55 à 76 cm
+4. Gros plan sur le simili cuir gris et la couture du tabouret de bar
+5. Guide pour choisir la hauteur d'assise du tabouret de bar selon votre îlot ou votre bar
+6. Tabouret de bar simili cuir gris vu de profil, accoudoir chromé, pied chromé et repose-pieds
+7. Gros plan sur le dossier, l'assise matelassée et les accoudoirs chromés du tabouret de bar gris
+8. Tabouret de bar simili cuir gris à accoudoirs vu de face
+9. Dos du tabouret de bar simili cuir gris, dossier uni et accoudoirs chromés
+10. Gros plan sur le dos et l'accoudoir du tabouret de bar simili cuir gris
+11. Tabouret de bar simili cuir gris réglable vu de trois-quarts avant, pied chromé
+12. Avis client cinq étoiles sur le tabouret de bar en simili cuir gris
 
 ## À valider avant la mise en ligne
 

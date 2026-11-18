@@ -3,7 +3,7 @@ type: fiche-produit
 niche: "Tabouret de bar"
 produit: "Tabouret de bar scandinave blanc, pieds hêtre 69 cm"
 fournisseur: "Temu 603735682040120"
-carrousel: "assets/carrousels/tabouret-scandinave-coque-blanche-69-cm-v1/"
+carrousel: "assets/carrousels/tabouret-scandinave-coque-blanche-69-cm-v2/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-scandinave-coque-blanche-69-cm.json"
 ---
@@ -40,15 +40,15 @@ Provisoire : **229.90 €** le lot de 2 (fournisseur 88.31 € × 2,5, arrondi �
 
 ### Un tabouret de bar scandinave à coque blanche
 
-La **coque blanche** moulée réunit assise et dossier d'un seul tenant ; un coussin rembourré y est posé pour le confort. Elle repose sur des **pieds en hêtre**, un bois clair et dense, selon le fabricant. Des pièces noires discrètes relient la coque aux pieds, un détail graphique typique du design nordique.
+La **coque blanche** moulée réunit assise et dossier d'un seul tenant, à 69 cm du sol ; un coussin rembourré y est posé pour le confort. Elle repose sur des **pieds en hêtre**, un bois clair et dense, selon le fabricant. Des pièces noires discrètes relient la coque aux pieds, un détail graphique typique du design nordique.
 
 ### Quelle hauteur de plan pour ce tabouret de bar de 69 cm ?
 
-L'assise fixe à 69 cm convient à un **plan de 95 à 100 cm**. Un **anneau chromé**, à 30 cm du sol, sert de repose-pieds. Assise de 38,5 × 33 cm ; hauteur totale : 91 cm ; encombrement au sol : 42,5 × 38,5 cm. Des patins antidérapants protègent le sol.
+L'assise fixe à 69 cm convient à un **plan de 95 à 100 cm**. Un **anneau chromé**, à 30 cm du sol, sert de repose-pieds. Assise de 38,5 × 33 cm ; hauteur totale : 91 cm ; encombrement au sol : 42,5 × 38,5 cm. Ses pieds en hêtre, le bois clair des intérieurs nordiques, finissent sur des patins antidérapants.
 
-### Un tabouret de bar nordique, lumineux et minimaliste
+### Un tabouret de bar nordique pour les cuisines claires
 
-Le blanc renvoie la lumière, le bois clair la réchauffe : c'est tout le minimalisme scandinave, celui des longs hivers du Nord. Il va avec une cuisine blanche, des tons pastel ou un plan en bois. La coque s'essuie d'un geste.
+Le blanc renvoie la lumière, le bois clair la réchauffe : c'est tout le minimalisme scandinave, celui des longs hivers du Nord. Il va avec une cuisine blanche, des tons pastel ou un plan en bois. La coque s'essuie d'un geste. Prévoyez une soixantaine de centimètres par tabouret le long du plan.
 
 Voyez tous nos tabourets de bar scandinaves. Vous aimerez peut-être aussi le {{PRODUIT_SUIVANT}}.
 
@@ -72,6 +72,7 @@ Voyez tous nos tabourets de bar scandinaves. Vous aimerez peut-être aussi le {{
 | Question | Réponse |
 |---|---|
 | Quelle hauteur de plan pour un tabouret de 69 cm ? | Un plan de 95 à 100 cm : un îlot haut, un plan snack ou un mange-debout. |
+| Avec quel décor l'associer ? | Une cuisine blanche, un plan en bois clair, des tons pastel : le décor des intérieurs du Nord, d'où vient son style. |
 | La coque est-elle confortable ? | Elle est moulée pour envelopper le dos, et un coussin rembourré couvre l'assise. |
 | Comment l'entretenir ? | Un chiffon humide sur la coque et le coussin ; les pieds en hêtre se dépoussièrent à sec. |
 | Il passe sous le plan ? | À 91 cm de haut, dossier compris, il se glisse sous un plan de 95 cm et plus. |
@@ -79,15 +80,18 @@ Voyez tous nos tabourets de bar scandinaves. Vous aimerez peut-être aussi le {{
 
 ## Textes alternatifs des images (ordre du carrousel)
 
-1. Lot de 2 tabourets de bar scandinaves à coque blanche et pieds en hêtre sur fond blanc
-2. Quatre tabourets de bar scandinaves blancs devant un îlot
-3. Tabouret de bar scandinave, assise à 69 cm
-4. Gros plan sur la coque blanche et le coussin du tabouret de bar scandinave
-5. Pieds en hêtre et repose-pieds chromé du tabouret de bar scandinave
-6. Tabouret de bar scandinave avec coque, coussin et repose-pieds
-7. Tabouret de bar scandinave blanc glissé sous le plan
-8. Cotes du tabouret de bar scandinave blanc
-9. Avis client, tabouret de bar velours marron
+1. Deux tabourets de bar scandinaves à coque blanche et pieds en hêtre devant un îlot arrondi en enduit beige
+2. Tabouret de bar scandinave à coque blanche et pieds en hêtre sur fond blanc, vu de trois-quarts et de face
+3. Dimensions du tabouret de bar scandinave à coque blanche, assise fixe à 69 cm
+4. Gros plan sur le coussin blanc rembourré posé dans la coque du tabouret de bar scandinave
+5. Guide pour choisir la hauteur d'assise : tabouret de bar de 69 cm pour un plan de 95 à 100 cm
+6. Tabouret de bar scandinave à coque blanche vu de profil, pieds en hêtre et repose-pieds chromé
+7. Gros plan sur la coque blanche et le coussin rembourré du tabouret de bar scandinave
+8. Tabouret de bar scandinave à coque blanche et pieds en hêtre vu de face
+9. Dos du tabouret de bar scandinave, coque blanche lisse sur support noir et pieds en hêtre
+10. Gros plan sur le dos de la coque blanche du tabouret de bar scandinave
+11. Tabouret de bar scandinave à coque blanche et pieds en hêtre vu de trois-quarts avant
+12. Avis client cinq étoiles sur le tabouret de bar scandinave à coque blanche
 
 ## À valider avant la mise en ligne
 

@@ -3,7 +3,7 @@ type: fiche-produit
 niche: "Tabouret de bar"
 produit: "Tabouret de bar pliant noir à haut dossier 77 cm"
 fournisseur: "Temu 604195763654611"
-carrousel: "assets/carrousels/tabouret-pliant-noir-haut-dossier-77-cm-v1/"
+carrousel: "assets/carrousels/tabouret-pliant-noir-haut-dossier-77-cm-v2/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-pliant-noir-haut-dossier-77-cm.json"
 ---
@@ -36,19 +36,19 @@ Provisoire : **169.90 €** le lot de 2 (fournisseur 67.96 € × 2,5, arrondi �
 
 ## Description
 
-**Ce tabouret de bar pliant à haut dossier** offre un vrai dossier, une assise large et une poignée pour le porter. En résine noire et acier, il passe de la cuisine à la terrasse, puis se replie à plat. Vendu par lot de 2.
+**Ce tabouret de bar pliant à haut dossier** offre un vrai dossier, une assise large perchée à 77 cm et une poignée pour le porter. En résine noire et acier, il passe de la cuisine à la terrasse, puis se replie à plat. Vendu par lot de 2.
 
 ### Un tabouret de bar pliant au vrai dossier
 
-Le dossier en résine noire monte jusqu'à 120 cm de hauteur totale, avec une **poignée découpée** pour soulever le tabouret. L'assise de 39 × 39 cm, en résine texturée, est plus large que celle d'un pliant classique. Le fabricant annonce **150 kg** par tabouret, sur une structure en tubes d'acier noir.
+Le dossier en résine noire monte jusqu'à 120 cm de hauteur totale : un vrai dossier, rare sur un tabouret pliant, avec une **poignée découpée** pour le soulever. L'assise de 39 × 39 cm, en résine texturée, est plus large que celle d'un pliant classique. Le fabricant annonce **150 kg** par tabouret, sur une structure en tubes d'acier noir qui se replie à plat.
 
 ### Quelle hauteur pour ce tabouret de bar de 77 cm ?
 
-L'assise fixe à 77 cm convient à une table haute ou à un bar de **105 à 110 cm**. Un arceau en acier, à l'avant, sert de repose-pieds. Dehors, il accompagne un mange-debout sur la terrasse ou le balcon.
+L'assise fixe à 77 cm convient à une table haute ou à un bar de **105 à 110 cm**. Un arceau en acier, à l'avant, sert de repose-pieds. Dehors, il accompagne un mange-debout sur la terrasse ou le balcon, puis se replie pour rentrer.
 
 ### Un tabouret de bar pliant, rangé en un geste
 
-Plié, il **se range à plat** dans un coin, un abri de jardin ou derrière une porte. Ce gain de place compte dans un studio comme dans une maison où l'on reçoit souvent. La résine se lave à l'eau ; rentrez-le l'hiver pour qu'il traverse les saisons.
+Déplié, il remonte son assise à 77 cm ; plié, il **se range à plat** dans un coin, un abri de jardin ou derrière une porte. Ce gain de place compte dans un studio comme dans une maison où l'on reçoit souvent. La résine se lave à l'eau ; rentrez-le l'hiver pour qu'il traverse les saisons. Prévoyez une soixantaine de centimètres par tabouret le long du plan.
 
 Voyez tous nos tabourets de bar pliants. Dans la même sélection, découvrez aussi le {{PRODUIT_SUIVANT}}.
 
@@ -79,15 +79,18 @@ Voyez tous nos tabourets de bar pliants. Dans la même sélection, découvrez au
 
 ## Textes alternatifs des images (ordre du carrousel)
 
-1. Lot de 2 tabourets de bar pliants noirs à haut dossier sur fond blanc
-2. Quatre tabourets de bar pliants noirs à haut dossier devant un îlot
-3. Tabouret de bar pliant à haut dossier, assise à 77 cm
-4. Gros plan sur le dossier en résine noire et sa poignée
-5. Arceau repose-pieds et pieds en acier du tabouret de bar pliant
-6. Tabouret de bar pliant noir avec dossier et repose-pieds
-7. Tabouret de bar pliant à haut dossier replié à plat contre un mur
-8. Cotes du tabouret de bar pliant noir à haut dossier
-9. Avis client, tabouret de bar velours marron
+1. Deux tabourets de bar pliants noirs à haut dossier devant un îlot en tasseaux de noyer à plan en travertin
+2. Tabouret de bar pliant noir à haut dossier sur fond blanc, vu de trois-quarts et de face
+3. Dimensions du tabouret de bar pliant noir à haut dossier : assise à 77 cm, hauteur totale de 120 cm
+4. Gros plan sur la résine noire texturée de l'assise du tabouret de bar pliant
+5. Guide pour choisir la hauteur de plan du tabouret de bar à assise fixe de 77 cm
+6. Tabouret de bar pliant noir vu de profil, cadre en acier et repose-pieds en U
+7. Gros plan sur le haut dossier en résine noire, sa poignée et l'assise du tabouret de bar pliant
+8. Tabouret de bar pliant noir à haut dossier vu de face
+9. Dos du tabouret de bar pliant noir, dossier en résine moulée avec poignée
+10. Gros plan sur le dos du dossier en résine noire et l'articulation du tabouret de bar pliant
+11. Tabouret de bar pliant noir à haut dossier vu de trois-quarts avant
+12. Avis client cinq étoiles sur le tabouret de bar pliant noir à haut dossier
 
 ## À valider avant la mise en ligne
 

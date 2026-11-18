@@ -3,7 +3,7 @@ type: fiche-produit
 niche: "Tabouret de bar"
 produit: "Tabouret de bar transparent pieds chromés 66 cm"
 fournisseur: "Temu 603524406589858"
-carrousel: "assets/carrousels/tabouret-transparent-pieds-chromes-66-cm-v1/"
+carrousel: "assets/carrousels/tabouret-transparent-pieds-chromes-66-cm-v2/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-transparent-pieds-chromes-66-cm.json"
 ---
@@ -40,15 +40,15 @@ Provisoire : **279.90 €** le lot de 2 (fournisseur 110.99 € × 2,5, arrondi 
 
 ### Un tabouret de bar transparent, l'effet invisible
 
-Sa coque en **plastique PET transparent** fait disparaître le siège : on voit le carrelage et les façades au travers. Cet **effet invisible** allège une petite cuisine et garde toute sa luminosité à la pièce. Le PET est plus souple que le plexiglas et plus léger que le polycarbonate des éditions de designer ; nous l'écrivons tel quel.
+Sa coque en **plastique PET transparent**, perchée à 66 cm, fait disparaître le siège : on voit le carrelage et les façades au travers. Cet **effet invisible** allège une petite cuisine et garde toute sa luminosité à la pièce. Le PET est plus souple que le plexiglas et plus léger que le polycarbonate des éditions de designer ; nous l'écrivons tel quel.
 
 ### Un tabouret de bar sur pieds chromés
 
-Les pieds en métal chromé sont renforcés par une **structure en X** sous l'assise. Un anneau chromé de 48,5 cm, à 21,5 cm du sol, sert de repose-pieds, et des patins en caoutchouc se règlent sur un sol inégal. L'assise fixe à 66 cm convient à un **plan de 90 à 96 cm**. Le fabricant annonce 120 kg.
+Sous la coque transparente qui lui donne son nom, les pieds en métal chromé sont renforcés par une **structure en X** sous l'assise. Un anneau chromé de 48,5 cm, à 21,5 cm du sol, sert de repose-pieds, et des patins en caoutchouc se règlent sur un sol inégal. L'assise fixe à 66 cm convient à un **plan de 90 à 96 cm**. Le fabricant annonce 120 kg.
 
 ### Entretenir un tabouret de bar transparent
 
-Le transparent montre les traces de doigts et la poussière. Nettoyez-le à l'eau savonneuse avec un chiffon microfibre, jamais à sec, pour éviter les rayures. Bannissez l'alcool et les produits pour vitres, qui voilent le plastique.
+Assise, dossier, tout est transparent : à hauteur d'îlot, la coque montre les traces de doigts et la poussière. Nettoyez-le à l'eau savonneuse avec un chiffon microfibre, jamais à sec, pour éviter les rayures. Bannissez l'alcool et les produits pour vitres, qui voilent le plastique.
 
 Voyez tous nos tabourets de bar transparents. Dans la même sélection, découvrez aussi le {{PRODUIT_SUIVANT}}.
 
@@ -71,23 +71,26 @@ Voyez tous nos tabourets de bar transparents. Dans la même sélection, découvr
 
 | Question | Réponse |
 |---|---|
+| Le plastique transparent se raye-t-il ? | Il s'essuie avec un chiffon doux et humide. Évitez les éponges abrasives et les produits à base d'alcool, qui voilent sa transparence. |
 | Quelle hauteur de plan pour un tabouret de 66 cm ? | Un plan de 90 à 96 cm : la hauteur d'un îlot de cuisine ou d'un plan snack. |
-| Le plastique transparent se raye-t-il ? | Il s'essuie avec un chiffon doux et humide. Évitez les éponges abrasives et les produits à base d'alcool, qui ternissent le plastique. |
 | Il passe sous le plan ? | À 102 cm de haut, dossier compris, il ne se glisse pas sous un plan de 96 cm : il se range devant. |
 | Est-ce qu'il est solide ? | Le fabricant annonce 120 kg par tabouret, sur une structure en métal avec un renfort en X. |
 | Et si la hauteur ne va pas ? | Vous avez 14 jours après réception pour nous le retourner. |
 
 ## Textes alternatifs des images (ordre du carrousel)
 
-1. Lot de 2 tabourets de bar transparents à pieds chromés sur fond blanc
-2. Quatre tabourets de bar transparents devant un îlot
-3. Tabouret de bar transparent, assise à 66 cm
-4. Gros plan sur la coque en plastique transparent du tabouret de bar
-5. Pieds chromés et anneau repose-pieds du tabouret de bar transparent
-6. Tabouret de bar transparent avec dossier et repose-pieds
-7. Dossier transparent du tabouret de bar
-8. Cotes du tabouret de bar transparent
-9. Avis client, tabouret de bar velours marron
+1. Deux tabourets de bar transparents à pieds chromés devant un îlot de cuisine vert sauge à plan en chêne
+2. Tabouret de bar transparent à pieds chromés sur fond blanc, vu de trois-quarts et de face
+3. Dimensions du tabouret de bar transparent à pieds chromés, assise fixe à 66 cm
+4. Gros plan sur la coque en plastique transparent du tabouret de bar et son renfort chromé vu au travers
+5. Guide pour choisir la hauteur d'assise : tabouret de bar de 66 cm pour un plan de 90 à 96 cm
+6. Tabouret de bar transparent vu de profil, pieds chromés et anneau repose-pieds
+7. Gros plan sur le dossier et l'assise en plastique transparent du tabouret de bar
+8. Tabouret de bar transparent à pieds chromés vu de face
+9. Dos du tabouret de bar transparent, coque en plastique incolore sur quatre pieds chromés
+10. Gros plan sur le dos de la coque transparente du tabouret de bar
+11. Tabouret de bar transparent à pieds chromés vu de trois-quarts avant
+12. Deux tabourets de bar transparents le long d'un îlot de cuisine vert sauge, sol en chêne clair
 
 ## À valider avant la mise en ligne
 

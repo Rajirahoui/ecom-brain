@@ -3,7 +3,7 @@ type: fiche-produit
 niche: "Tabouret de bar"
 produit: "Tabouret de bar style industriel noir et bois 71 cm"
 fournisseur: "Temu 601099662939845"
-carrousel: "assets/carrousels/tabouret-industriel-noir-bois-sans-dossier-v1/"
+carrousel: "assets/carrousels/tabouret-industriel-noir-bois-sans-dossier-v2/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-industriel-noir-bois-sans-dossier.json"
 ---
@@ -44,11 +44,11 @@ Quatre **tubes carrés en acier** noir mat portent une assise ronde de 30 cm. El
 
 ### Quelle hauteur de bar pour ce tabouret de bar de 71 cm ?
 
-Son assise fixe à 71 cm convient à un **plan de 95 à 100 cm** : un bar de cuisine ou un îlot un peu haut. Le fabricant annonce 120 kg par tabouret. Sous chaque pied, un **patin** protège le sol des rayures et étouffe le bruit quand on le tire.
+Son assise fixe à 71 cm, la hauteur des tabourets d'atelier, convient à un **plan de 95 à 100 cm** : un bar de cuisine ou un îlot un peu haut. Le fabricant annonce 120 kg par tabouret. Sous chaque pied, un **patin** protège le sol des rayures et étouffe le bruit quand on le tire.
 
 ### Un tabouret de bar pour une cuisine esprit loft
 
-Briques, acier brut, verrière : il prolonge l'esprit usine d'un loft, mais trouve aussi sa place dans une cuisine blanche, où le métal noir dessine l'îlot. Les deux tabourets sont à monter soi-même.
+Briques, acier brut, verrière : il prolonge l'esprit usine d'un loft, mais trouve aussi sa place dans une cuisine blanche, où le métal noir dessine l'îlot. Les deux tabourets sont à monter soi-même. Des patins, sous chaque pied, limitent les rayures et le bruit, sur le carrelage comme sur le parquet.
 
 Voyez tous nos tabourets de bar industriels. Pour comparer, jetez un œil au {{PRODUIT_SUIVANT}}.
 
@@ -78,15 +78,18 @@ Voyez tous nos tabourets de bar industriels. Pour comparer, jetez un œil au {{P
 
 ## Textes alternatifs des images (ordre du carrousel)
 
-1. Lot de 2 tabourets de bar industriels noir et bois vieilli sur fond blanc
-2. Quatre tabourets de bar sans dossier rangés devant un îlot
-3. Tabouret de bar industriel, assise à 71 cm
-4. Gros plan sur l'assise décor bois vieilli du tabouret de bar
-5. Pieds en acier noir et patins du tabouret de bar industriel
-6. Tabouret de bar sans dossier avec double repose-pieds
-7. Tabouret de bar industriel glissé sous le plan de travail
-8. Cotes du tabouret de bar industriel noir et bois
-9. Avis client, tabouret de bar velours marron
+1. Deux tabourets de bar industriels noir et bois vieilli devant un îlot en enduit blanc, crédence en zellige vert
+2. Tabouret de bar industriel noir et bois vieilli sur fond blanc, vu par l'angle et de face
+3. Dimensions du tabouret de bar industriel noir et bois, assise ronde de 30 cm à 71 cm du sol
+4. Gros plan sur l'assise ronde décor bois vieilli du tabouret de bar industriel
+5. Guide pour choisir la hauteur de plan du tabouret de bar à assise fixe de 71 cm
+6. Tabouret de bar industriel sans dossier vu de profil, pieds carrés en acier noir
+7. Gros plan sur l'assise décor bois vieilli et le cadre en acier noir du tabouret de bar
+8. Tabouret de bar industriel noir et bois vu de face, un pied vers l'avant
+9. Tabouret de bar industriel vu de dessus, assise ronde décor bois vieilli et double repose-pieds
+10. Gros plan sur les pieds en acier noir, le double repose-pieds et les patins du tabouret de bar
+11. Tabouret de bar industriel noir et bois vieilli vu de trois-quarts avant
+12. Avis client quatre étoiles sur le tabouret de bar industriel noir et bois
 
 ## À valider avant la mise en ligne
 

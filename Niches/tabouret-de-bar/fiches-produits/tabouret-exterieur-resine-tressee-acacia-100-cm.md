@@ -3,7 +3,7 @@ type: fiche-produit
 niche: "Tabouret de bar"
 produit: "Tabouret de bar extérieur en résine tressée et acacia"
 fournisseur: "Temu 607013010521465"
-carrousel: "assets/carrousels/tabouret-exterieur-resine-tressee-acacia-100-cm-v1/"
+carrousel: "assets/carrousels/tabouret-exterieur-resine-tressee-acacia-100-cm-v2/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-exterieur-resine-tressee-acacia-100-cm.json"
 ---
@@ -40,15 +40,15 @@ Provisoire : **229.90 €** l'unité (fournisseur 90.53 € × 2,5, arrondi à ,
 
 ### Un tabouret de bar en résine tressée et acacia
 
-La structure en acier est habillée de **résine tressée** noire, façon osier : elle ne craint ni la pluie ni le soleil, et son séchage rapide évite les assises humides. L'assise carrée et le dossier sont en **lattes d'acacia**, un bois dense, chaleureux sous la main, que l'on retrouve souvent en mobilier de jardin, comme le teck.
+La structure en acier est habillée de **résine tressée** noire, façon osier : elle ne craint ni la pluie ni le soleil, et son séchage rapide évite les assises humides. L'assise carrée, perchée à environ 75 cm, et le dossier sont en **lattes d'acacia**, un bois dense, chaleureux sous la main, que l'on retrouve souvent en mobilier de jardin, comme le teck.
 
 ### Quelle hauteur de table pour ce tabouret de bar d'extérieur ?
 
-Son assise se situe à environ 75 cm, relevés sur le schéma du fournisseur : elle convient à un mange-debout ou une table haute de **100 à 105 cm**. Des barres tressées sur les quatre côtés servent de repose-pieds. Hauteur totale : 100 cm ; encombrement : 40 × 44 cm.
+Son assise se situe à environ 75 cm, relevés sur le schéma du fournisseur : elle convient à un mange-debout de jardin ou à une table haute de terrasse de **100 à 105 cm**. Des barres tressées sur les quatre côtés servent de repose-pieds. Hauteur totale : 100 cm ; encombrement : 40 × 44 cm.
 
 ### Un tabouret de bar stable sur la terrasse
 
-Des **patins réglables** compensent un dallage inégal, pour qu'il ne boite pas. Une huile pour bois d'extérieur, au printemps, garde l'acacia doré. Rentrez-le l'hiver, ou couvrez-le d'une housse respirante, pour une cuisine d'été prête dès les beaux jours.
+Sous ses quatre pieds, des **patins réglables** compensent un dallage inégal : assis à 75 cm du sol, on ne sent pas le tabouret boiter. Une huile pour bois d'extérieur, au printemps, garde l'acacia doré. Rentrez-le l'hiver, ou couvrez-le d'une housse respirante, pour une cuisine d'été prête dès les beaux jours.
 
 Voyez tous nos tabourets de bar d'extérieur. Et pour varier les styles, voyez le {{PRODUIT_SUIVANT}}.
 
@@ -79,15 +79,18 @@ Voyez tous nos tabourets de bar d'extérieur. Et pour varier les styles, voyez l
 
 ## Textes alternatifs des images (ordre du carrousel)
 
-1. Tabouret de bar d'extérieur en résine tressée noire et acacia sur fond blanc
-2. Quatre tabourets de bar en résine tressée et acacia devant un bar
-3. Tabouret de bar d'extérieur en résine tressée, assise à environ 75 cm
-4. Gros plan sur l'assise en lattes d'acacia et la résine tressée
-5. Pieds en résine tressée et repose-pieds du tabouret de bar d'extérieur
-6. Tabouret de bar en résine tressée avec dossier en acacia
-7. Tabouret de bar en résine tressée glissé sous le plan
-8. Cotes du tabouret de bar d'extérieur en résine tressée
-9. Avis client, tabouret de bar velours marron
+1. Deux tabourets de bar en résine tressée noire et acacia devant un îlot de cuisine cannelé en chêne
+2. Tabouret de bar en résine tressée noire et acacia sur fond blanc, vu de trois-quarts et de face
+3. Dimensions du tabouret de bar en résine tressée et acacia : 40 cm de large, 100 cm de haut
+4. Gros plan sur les lattes d'acacia et la résine tressée noire de l'assise du tabouret de bar
+5. Guide pour choisir la hauteur de plan du tabouret de bar en résine tressée et acacia
+6. Tabouret de bar en résine tressée et acacia vu de profil, dossier à une latte
+7. Gros plan sur la latte de dossier et l'assise en lattes d'acacia du tabouret de bar
+8. Tabouret de bar en résine tressée noire et acacia vu de face
+9. Tabouret de bar en résine tressée vu d'en haut, assise carrée en lattes d'acacia
+10. Gros plan sur les repose-pieds en résine tressée et les patins réglables du tabouret de bar
+11. Tabouret de bar en résine tressée noire et acacia vu de trois-quarts avant
+12. Tabouret de bar en résine tressée et acacia contre un îlot de cuisine en chêne cannelé
 
 ## À valider avant la mise en ligne
 

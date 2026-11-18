@@ -3,7 +3,7 @@ type: fiche-produit
 niche: "Tabouret de bar"
 produit: "Tabouret de bar simili cuir marron capitonné 66,5 cm"
 fournisseur: "Temu 601102599222829"
-carrousel: "assets/carrousels/tabouret-simili-cuir-marron-v1/"
+carrousel: "assets/carrousels/tabouret-simili-cuir-marron-v2/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-simili-cuir-marron.json"
 ---
@@ -36,19 +36,19 @@ Provisoire : **299.90 €** le lot de 2 (fournisseur 119.38 € × 2,5, arrondi 
 
 ## Description
 
-**Ce tabouret de bar simili cuir marron** a l'allure d'un fauteuil de club : un dossier capitonné, une assise épaisse de 9 cm et une couleur cognac. Sur quatre pieds en acier, il s'assoit à 66,5 cm. Vendu par lot de 2.
+**Ce tabouret de bar simili cuir marron** a l'allure d'un fauteuil de club : un dossier capitonné, une assise épaisse de 9 cm et la couleur d'une châtaigne. Sur quatre pieds en acier, il s'assoit à 66,5 cm. Vendu par lot de 2.
 
-### Un tabouret de bar marron cognac, esprit club
+### Un tabouret de bar marron, esprit club
 
-Le **marron cognac**, entre le camel et le chocolat, réchauffe un îlot comme le cuir des clubs anglais. Le revêtement est un simili cuir (PU) : il garde ce ton chaleureux sans craindre les taches de cuisine. Le **dossier capitonné**, large de 43 cm, tend la matière et ajoute du relief.
+Ce **brun de châtaigne**, entre le camel et le chocolat, réchauffe un îlot comme le cuir des clubs anglais. Le revêtement est un simili cuir (PU) : il garde ce ton chaleureux sans craindre les taches de cuisine. Le **dossier capitonné**, large de 43 cm, tend la matière et ajoute du relief.
 
-### Quelle hauteur de plan pour ce tabouret de bar de 66,5 cm ?
+### Quelle hauteur de plan pour ce tabouret de bar brun de 66,5 cm ?
 
-L'assise fixe à 66,5 cm convient à un **plan de 90 à 95 cm**, celui d'un îlot de cuisine standard. Son **coussin de 9 cm** mesure 46 × 39,5 cm. Les quatre pieds en acier, reliés par un repose-pieds, reposent sur des patins ; le fabricant annonce 150 kg. Hauteur totale : 98 cm.
+L'assise fixe à 66,5 cm convient à un **plan de 90 à 95 cm**, celui d'un îlot de cuisine standard. Son **coussin de 9 cm**, brun comme tout le tabouret, mesure 46 × 39,5 cm. Les quatre pieds en acier, reliés par un repose-pieds, reposent sur des patins ; le fabricant annonce 150 kg. Hauteur totale : 98 cm.
 
 ### Un tabouret de bar vintage, facile à entretenir
 
-Il apporte un esprit bistrot ou vintage, avec du bois teinte noyer et une suspension en laiton. Un café renversé s'essuie d'un coup d'éponge, sans laisser de trace. Le simili ne se patine pas comme un cuir véritable, mais il garde sa couleur.
+Son simili brun apporte un esprit bistrot ou vintage, avec du bois teinte noyer et une suspension en laiton. Un café renversé s'essuie d'un coup d'éponge. Le simili ne se patine pas comme un vrai cuir.
 
 Voyez tous nos tabourets de bar marron. Et pour varier les styles, voyez le {{PRODUIT_SUIVANT}}.
 
@@ -74,21 +74,24 @@ Voyez tous nos tabourets de bar marron. Et pour varier les styles, voyez le {{PR
 |---|---|
 | Quelle hauteur de tabouret pour un îlot de 90 cm ? | Retirez 25 à 30 cm à la hauteur de votre plan. Avec son assise à 66,5 cm, ce tabouret va aux plans de 90 à 95 cm. |
 | Est-ce qu'il est bancal ? | Il repose sur 4 pieds en acier reliés par le repose-pieds, avec des patins dessous. |
-| Le simili cuir tache-t-il ? | Le fabricant le donne comme facile à nettoyer : une éponge humide suffit, même après un verre renversé. |
+| Le simili cuir marron tache-t-il ? | Le fabricant donne ce simili brun comme facile à nettoyer : une éponge humide suffit, même après un verre renversé. |
 | Le dossier passe-t-il sous le plan de travail ? | Non : avec 98 cm de haut, il ne se range pas sous un plan de 90 cm. Prévoyez la place autour de l'îlot. |
 | Et si la hauteur ne va pas ? | Vous avez 14 jours après réception pour nous le retourner. |
 
 ## Textes alternatifs des images (ordre du carrousel)
 
-1. Lot de 2 tabourets de bar en simili cuir marron sur fond blanc
-2. Quatre tabourets de bar simili cuir marron devant un îlot de cuisine
-3. Tabouret de bar simili cuir, assise à 66,5 cm pour îlot de 90 à 95 cm
-4. Simili cuir cognac du tabouret de bar nettoyé à l'éponge
-5. Pieds en acier et patins du tabouret de bar, 150 kg
-6. Tabouret de bar simili cuir avec dossier capitonné et repose-pieds
-7. Dossier capitonné du tabouret de bar simili cuir
-8. Cotes du tabouret de bar simili cuir marron
-9. Avis client, tabouret de bar velours marron
+1. Deux tabourets de bar en simili cuir marron cognac devant un îlot de cuisine bleu nuit à plan en marbre blanc
+2. Tabouret de bar simili cuir marron cognac sur fond blanc, vu de trois-quarts et de face
+3. Dimensions du tabouret de bar simili cuir marron, assise fixe à 66,5 cm
+4. Gros plan sur le simili cuir cognac et le capitonnage à boutons du tabouret de bar
+5. Guide pour choisir la hauteur d'assise : tabouret de bar de 66,5 cm pour un îlot de 90 à 95 cm
+6. Tabouret de bar simili cuir marron vu de profil, pieds en métal noir et repose-pieds
+7. Gros plan sur le dossier capitonné et l'assise épaisse du tabouret de bar marron
+8. Tabouret de bar simili cuir marron capitonné vu de face
+9. Dos du tabouret de bar marron, dossier en simili cuir uni
+10. Gros plan sur le dos du tabouret de bar simili cuir marron
+11. Tabouret de bar pivotant en simili cuir marron vu de trois-quarts avant
+12. Avis client cinq étoiles sur le tabouret de bar en simili cuir marron
 
 ## À valider avant la mise en ligne
 

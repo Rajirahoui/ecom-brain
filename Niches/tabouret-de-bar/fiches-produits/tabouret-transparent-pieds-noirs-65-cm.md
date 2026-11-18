@@ -3,7 +3,7 @@ type: fiche-produit
 niche: "Tabouret de bar"
 produit: "Tabouret de bar transparent pieds noirs 65 cm"
 fournisseur: "Temu 609855205152024"
-carrousel: "assets/carrousels/tabouret-transparent-pieds-noirs-65-cm-v1/"
+carrousel: "assets/carrousels/tabouret-transparent-pieds-noirs-65-cm-v2/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-transparent-pieds-noirs-65-cm.json"
 ---
@@ -36,7 +36,7 @@ Provisoire : **229.90 €** le lot de 2 (fournisseur 87.96 € × 2,5, arrondi �
 
 ## Description
 
-**Ce tabouret de bar transparent à pieds noirs** dessine l'îlot d'un trait graphique, sans l'alourdir. Une coque transparente à dossier haut, quatre pieds en métal noir, une assise fixe à 65 cm. Vendu par lot de 2.
+**Ce tabouret de bar transparent à pieds noirs** dessine l'îlot d'un trait graphique, sans l'alourdir : toute sa coque joue la transparence. Une coque transparente à dossier haut, quatre pieds en métal noir, une assise fixe à 65 cm. Vendu par lot de 2.
 
 ### Un tabouret de bar transparent au contraste net
 
@@ -44,11 +44,11 @@ La **coque transparente** laisse passer la lumière, les pieds noirs tracent la 
 
 ### Quelle hauteur de plan pour ce tabouret de bar de 65 cm ?
 
-L'assise fixe à 65 cm convient à un **plan de 90 à 95 cm**, celui d'un îlot de cuisine standard. Un **cadre repose-pieds** en métal noir court sur les quatre côtés. Hauteur totale : 101,6 cm ; assise de 43 × 38 cm.
+L'assise fixe à 65 cm convient à un **plan de 90 à 95 cm**, celui d'un îlot de cuisine standard. Un **cadre repose-pieds** en métal noir court sur les quatre côtés. Hauteur totale : 101,6 cm ; assise de 43 × 38 cm, dans la coque transparente de son nom, qui laisse voir le sol au travers.
 
 ### Un tabouret de bar transparent pour quelle cuisine ?
 
-Il va dans une cuisine blanche, qu'il souligne d'un trait noir, comme devant une crédence colorée, qu'il laisse voir. Un chiffon microfibre et de l'eau savonneuse retirent les traces de doigts sans rayures.
+On s'y assoit à 65 cm, et sa coque laisse voir au travers la crédence colorée ou la cuisine blanche, que ses pieds noirs soulignent d'un trait. Un chiffon microfibre et de l'eau savonneuse retirent les traces de doigts sans rayures. Un cadre repose-pieds en métal noir court sur les quatre côtés : les pieds trouvent un appui à chaque place.
 
 Voyez tous nos tabourets de bar transparents. Pour comparer, jetez un œil au {{PRODUIT_SUIVANT}}.
 
@@ -70,23 +70,26 @@ Voyez tous nos tabourets de bar transparents. Pour comparer, jetez un œil au {{
 
 | Question | Réponse |
 |---|---|
+| Le plastique transparent se raye-t-il ? | Il s'essuie avec un chiffon doux et humide. Évitez les éponges abrasives et les produits à base d'alcool, qui voilent sa transparence. |
 | Quelle hauteur de plan pour un tabouret de 65 cm ? | Un plan de 90 à 95 cm : la hauteur d'un îlot de cuisine ou d'un plan snack standard. |
-| Le plastique transparent se raye-t-il ? | Il s'essuie avec un chiffon doux et humide. Évitez les éponges abrasives et les produits à base d'alcool, qui ternissent le plastique. |
 | Il passe sous le plan ? | À 101,6 cm de haut, dossier compris, il ne se glisse pas sous un plan de 95 cm : il se range devant. |
 | Le montage est-il compliqué ? | La coque se visse sur le piètement ; la visserie est fournie. |
 | Et si la hauteur ne va pas ? | Vous avez 14 jours après réception pour nous le retourner. |
 
 ## Textes alternatifs des images (ordre du carrousel)
 
-1. Lot de 2 tabourets de bar transparents à pieds noirs sur fond blanc
-2. Quatre tabourets de bar transparents devant un îlot
-3. Tabouret de bar transparent, assise à 65 cm
-4. Gros plan sur la coque en plastique transparent du tabouret de bar
-5. Pieds en métal noir et repose-pieds du tabouret de bar transparent
-6. Tabouret de bar transparent avec dossier et repose-pieds
-7. Dossier transparent du tabouret de bar
-8. Cotes du tabouret de bar transparent à pieds noirs
-9. Avis client, tabouret de bar velours marron
+1. Deux tabourets de bar transparents à pieds noirs devant une table en chêne, sol en carreaux ciment noir et blanc
+2. Tabouret de bar transparent à pieds noirs sur fond blanc, vu de trois-quarts et de face
+3. Dimensions du tabouret de bar transparent : assise de 43 cm, hauteur d'assise 65 cm, hauteur totale 101,6 cm
+4. Gros plan sur la coque en plastique transparent et le bord arrondi de l'assise du tabouret de bar
+5. Guide pour choisir la hauteur de plan du tabouret de bar transparent à assise fixe de 65 cm
+6. Tabouret de bar transparent vu de profil, pieds en métal noir et repose-pieds
+7. Gros plan sur le dossier et l'assise en plastique transparent du tabouret de bar
+8. Tabouret de bar transparent à pieds noirs vu de face
+9. Tabouret de bar transparent vu de trois-quarts et d'en haut, assise creusée et cadre noir sous la coque
+10. Gros plan sur les pieds effilés en métal noir et le repose-pieds rectangulaire du tabouret de bar transparent
+11. Tabouret de bar transparent à pieds noirs vu de trois-quarts avant
+12. Tabouret de bar transparent contre une table en chêne, sur des carreaux ciment à motif d'étoiles
 
 ## À valider avant la mise en ligne
 

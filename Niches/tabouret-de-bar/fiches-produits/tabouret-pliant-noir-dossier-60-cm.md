@@ -3,7 +3,7 @@ type: fiche-produit
 niche: "Tabouret de bar"
 produit: "Tabouret de bar pliant noir avec dossier 60 cm"
 fournisseur: "Temu 603446023411305"
-carrousel: "assets/carrousels/tabouret-pliant-noir-dossier-60-cm-v1/"
+carrousel: "assets/carrousels/tabouret-pliant-noir-dossier-60-cm-v2/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-pliant-noir-dossier-60-cm.json"
 ---
@@ -40,15 +40,15 @@ Provisoire : **139.90 €** le lot de 2 (fournisseur 55.97 € × 2,5, arrondi �
 
 ### Un tabouret de bar pliant noir, façon bois
 
-L'assise de 32 × 32 cm et le dossier de 26 cm de large sont des panneaux **noir veiné façon bois** : l'aspect du bois, avec l'entretien d'un panneau. Les **pieds en croisillon**, en tubes d'acier noir, se replient d'un geste. Le fabricant annonce 120 kg par tabouret.
+L'assise de 32 × 32 cm, à 60 cm du sol, et le dossier de 26 cm de large sont des panneaux **noir veiné façon bois** : l'aspect du bois, avec l'entretien d'un panneau. Les **pieds en croisillon**, en tubes d'acier noir, se replient d'un geste. Le fabricant annonce 120 kg par tabouret.
 
 ### Quelle hauteur de plan pour ce tabouret de bar de 60 cm ?
 
-L'assise fixe à 60 cm convient à un **plan de 85 à 90 cm**, celui d'un plan de travail ou d'un comptoir bas. Une barre basse en acier sert de repose-pieds. Hauteur totale : 87 cm ; encombrement au sol : 37 × 45 cm.
+L'assise fixe à 60 cm convient à un **plan de 85 à 90 cm**, celui d'un plan de travail ou d'un comptoir bas. Une barre basse en acier sert de repose-pieds. Déplié, il mesure 87 cm de haut et occupe 37 × 45 cm au sol ; replié, il se range à plat.
 
 ### Un tabouret de bar d'appoint, pour gagner de la place
 
-Dans un studio ou une petite cuisine, il reste plié contre un mur ou derrière une porte et ne prend presque pas de place. Le jour où l'on reçoit, il ajoute une place avec dossier, plus confortable qu'un simple tabouret d'appoint. Sa **stabilité** tient au croisillon, bien écarté.
+Dans un studio ou une petite cuisine, il reste plié contre un mur ou derrière une porte et ne prend presque pas de place. Le jour où l'on reçoit, il ajoute une place avec dossier au comptoir, à 60 cm de haut, plus confortable qu'un simple tabouret d'appoint. Sa **stabilité** tient au croisillon, bien écarté.
 
 Voyez tous nos tabourets de bar pliants. Et pour varier les styles, voyez le {{PRODUIT_SUIVANT}}.
 
@@ -79,15 +79,18 @@ Voyez tous nos tabourets de bar pliants. Et pour varier les styles, voyez le {{P
 
 ## Textes alternatifs des images (ordre du carrousel)
 
-1. Lot de 2 tabourets de bar pliants noirs avec dossier sur fond blanc
-2. Quatre tabourets de bar pliants noirs devant un îlot
-3. Tabouret de bar pliant noir, assise à 60 cm
-4. Gros plan sur l'assise noire veinée façon bois du tabouret de bar pliant
-5. Pieds en croisillon et repose-pieds en acier du tabouret de bar pliant
-6. Tabouret de bar pliant avec dossier et repose-pieds
-7. Tabouret de bar pliant replié à plat contre un mur
-8. Cotes du tabouret de bar pliant noir avec dossier
-9. Avis client, tabouret de bar velours marron
+1. Deux tabourets de bar pliants noirs à dossier devant une table haute en chêne clair, sur un tapis en jute
+2. Tabouret de bar pliant noir à dossier sur fond blanc, vu de trois-quarts et de face
+3. Dimensions du tabouret de bar pliant noir à dossier, assise fixe à 60 cm
+4. Gros plan sur le panneau noir veiné façon bois de l'assise du tabouret de bar pliant
+5. Guide pour choisir la hauteur d'assise : tabouret de bar à 60 cm pour un plan de 85 à 90 cm
+6. Tabouret de bar pliant noir vu de profil, pieds en acier croisés en X
+7. Gros plan sur le dossier et l'assise noirs veinés façon bois du tabouret de bar pliant
+8. Tabouret de bar pliant noir à dossier vu de face, barre repose-pieds en acier
+9. Dos du tabouret de bar pliant noir, cadre en acier et petit dossier
+10. Gros plan sur le dos du dossier et les charnières de l'assise du tabouret de bar pliant
+11. Tabouret de bar pliant noir à dossier vu de trois-quarts avant
+12. Deux tabourets de bar pliants noirs le long d'une table haute en chêne, coin repas avec suspension en papier
 
 ## À valider avant la mise en ligne
 

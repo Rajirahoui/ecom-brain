@@ -3,7 +3,7 @@ type: fiche-produit
 niche: "Tabouret de bar"
 produit: "Tabouret de bar en rotin tressé naturel 66 cm"
 fournisseur: "Temu 604384222104195"
-carrousel: "assets/carrousels/tabouret-rotin-naturel-66-cm-v1/"
+carrousel: "assets/carrousels/tabouret-rotin-naturel-66-cm-v2/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-rotin-naturel-66-cm.json"
 ---
@@ -31,7 +31,7 @@ Provisoire : **319.90 €** le lot de 2 (fournisseur 124.68 € × 2,5, arrondi 
 
 - **Une coque en rotin tressé**, dossier et assise d'un seul tenant
 - **Assise à 66 cm**, pour un plan de 89 à 99 cm
-- **Un style bohème**, chaud et léger dans la cuisine
+- **Un style bohème**, l'esprit des vacances dans la cuisine
 - **Repose-pieds en acier noir**, avec patins antidérapants
 
 ## Description
@@ -40,11 +40,11 @@ Provisoire : **319.90 €** le lot de 2 (fournisseur 124.68 € × 2,5, arrondi 
 
 ### Un tabouret de bar en rotin tressé en chevrons
 
-Le rotin est la tige d'un palmier liane, pleine et souple. Tressé en **chevrons**, il forme une coque qui épouse le dos et donne un peu sous le poids, plus accueillante qu'une assise rigide. Sa **teinte miel** fonce doucement avec le temps : c'est la patine de la fibre naturelle.
+Le rotin est la tige d'un palmier liane, pleine et souple. Tressé en **chevrons**, il forme une coque perchée à 66 cm qui épouse le dos et donne un peu sous le poids, plus accueillante qu'une assise rigide. Sa **teinte miel** fonce doucement avec le temps : c'est la patine de la fibre naturelle.
 
 ### Quelle hauteur de plan pour ce tabouret de bar de 66 cm ?
 
-L'assise fixe à 66 cm convient à un **plan de 89 à 99 cm**, selon le fabricant. Un cadre en acier sur les quatre côtés sert de repose-pieds, et des patins antidérapants protègent le sol. Hauteur totale : 102 cm ; largeur 42,5 cm, profondeur 52 cm.
+L'assise fixe à 66 cm, dans sa coque en rotin tressé qui lui donne son nom, convient à un **plan de 89 à 99 cm**, selon le fabricant. Un cadre en acier sur les quatre côtés sert de repose-pieds, et des patins antidérapants protègent le sol. Hauteur totale : 102 cm ; largeur 42,5 cm, profondeur 52 cm.
 
 ### Un tabouret de bar bohème, du bord de mer à la ville
 
@@ -78,15 +78,18 @@ Voyez tous nos tabourets de bar en rotin. Pour comparer, jetez un œil au {{PROD
 
 ## Textes alternatifs des images (ordre du carrousel)
 
-1. Lot de 2 tabourets de bar en rotin tressé naturel sur fond blanc
-2. Quatre tabourets de bar en rotin devant un îlot
-3. Tabouret de bar rotin, assise à 66 cm
-4. Gros plan sur le tressage en chevrons du tabouret de bar rotin
-5. Pieds en acier noir et repose-pieds du tabouret de bar rotin
-6. Tabouret de bar rotin avec coque enveloppante et repose-pieds
-7. Dossier tressé du tabouret de bar en rotin naturel
-8. Cotes du tabouret de bar en rotin
-9. Avis client, tabouret de bar velours marron
+1. Deux tabourets de bar en rotin tressé naturel devant un îlot en terrazzo
+2. Tabouret de bar en rotin tressé naturel sur fond blanc, vu de trois-quarts et de face
+3. Dimensions du tabouret de bar en rotin tressé naturel, assise fixe à 66 cm
+4. Gros plan sur le rotin tressé couleur miel et le bord enroulé du tabouret de bar
+5. Guide pour choisir la hauteur d'assise : tabouret de bar à 66 cm pour un îlot de 91 à 96 cm
+6. Tabouret de bar en rotin tressé naturel vu de profil, pieds et repose-pieds en acier noir
+7. Gros plan sur le dossier et l'assise tressés en chevrons du tabouret de bar en rotin
+8. Tabouret de bar en rotin tressé naturel vu de face
+9. Dos du tabouret de bar en rotin naturel, coque tressée en chevrons
+10. Gros plan sur le dos du tabouret de bar en rotin tressé
+11. Tabouret de bar en rotin tressé naturel vu de trois-quarts avant
+12. Avis client cinq étoiles sur le tabouret de bar en rotin tressé naturel
 
 ## À valider avant la mise en ligne
 

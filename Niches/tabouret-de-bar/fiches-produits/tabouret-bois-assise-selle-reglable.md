@@ -3,7 +3,7 @@ type: fiche-produit
 niche: "Tabouret de bar"
 produit: "Tabouret de bar en bois réglable, selle teinte noyer"
 fournisseur: "Temu 601099666161500"
-carrousel: "assets/carrousels/tabouret-bois-assise-selle-reglable-v1/"
+carrousel: "assets/carrousels/tabouret-bois-assise-selle-reglable-v2/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-bois-assise-selle-reglable.json"
 ---
@@ -36,7 +36,7 @@ Provisoire : **129.90 €** l'unité (fournisseur 51.77 € × 2,5, arrondi à ,
 
 ## Description
 
-**Ce tabouret de bar en bois réglable** associe une assise selle en bois teinte noyer à un pied central en métal noir. Il monte et descend de 60 à 81 cm : la même assise sert le plan snack, l'îlot et le bar. Vendu à l'unité, pour en prendre autant qu'il faut.
+**Ce tabouret de bar en bois** pose une selle taillée dans le bois, teinte noyer, la matière qui lui donne son nom, sur un pied central en métal noir. Il monte et descend de 60 à 81 cm : la même assise sert le plan snack, l'îlot et le bar. Vendu à l'unité, pour en prendre autant qu'il faut.
 
 ### Un tabouret de bar à assise selle, sans dossier
 
@@ -44,7 +44,7 @@ L'**assise selle**, creusée pour les cuisses, tient le bassin mieux qu'une assi
 
 ### Comment régler ce tabouret de bar en bois ?
 
-Un **vérin à gaz** de classe 2, selon le fabricant, règle la hauteur d'un geste : assis, on tire le levier pour descendre ; debout, l'assise remonte. De 60 à 81 cm, il couvre un **plan de 85 à 110 cm**. Le repose-pieds en demi-cercle suit le pied, et le socle rond de 41 cm en métal noir assure l'appui au sol.
+Sous la selle en bois teinte noyer, la matière de son nom, un **vérin à gaz** de classe 2, selon le fabricant, règle la hauteur d'un geste : assis, on tire le levier pour descendre ; debout, l'assise remonte. De 60 à 81 cm, il couvre un **plan de 85 à 110 cm**. Le repose-pieds en demi-cercle suit le pied, et le socle rond de 41 cm en métal noir assure l'appui au sol.
 
 ### Un tabouret de bar bois et métal qui va partout
 
@@ -69,23 +69,26 @@ Voyez tous nos tabourets de bar en bois. Pour comparer, jetez un œil au {{PRODU
 
 | Question | Réponse |
 |---|---|
+| Comment entretenir la selle en bois teinte noyer ? | Un chiffon sec ou à peine humide, sans produit agressif. Une huile pour bois, une fois par an, nourrit le grain. |
 | Une assise selle, c'est confortable sans dossier ? | Le creux de la selle cale le bassin : on reste bien assis pour un café, un repas rapide ou un moment de travail au plan. |
 | Quelle hauteur de plan ? | Réglable de 60 à 81 cm, ce tabouret va avec un plan de 85 à 110 cm environ, de la table haute au bar. |
 | Pourquoi à l'unité ? | Pour compléter un îlot, remplacer un tabouret ou en prendre trois : vous choisissez le nombre. |
-| Comment entretenir l'assise en bois ? | Un chiffon sec ou à peine humide, sans produit agressif. |
 | Et si la hauteur ne va pas ? | Vous avez 14 jours après réception pour nous le retourner. |
 
 ## Textes alternatifs des images (ordre du carrousel)
 
-1. Tabouret de bar à assise selle en bois teinte noyer sur fond blanc
-2. Quatre tabourets de bar assise selle en bois devant un îlot
-3. Tabouret de bar bois réglable de 60 à 81 cm
-4. Gros plan sur l'assise selle en bois du tabouret de bar
-5. Vérin à gaz et socle de 41 cm du tabouret de bar en bois
-6. Tabouret de bar assise selle avec repose-pieds
-7. Tabouret de bar bois sans dossier glissé sous le plan
-8. Cotes du tabouret de bar assise selle en bois
-9. Avis client, tabouret de bar velours marron
+1. Deux tabourets de bar à assise selle en bois teinte noyer devant un îlot en pierre grise brute
+2. Tabouret de bar assise selle en bois teinte noyer sur fond blanc, vu de trois-quarts et de face
+3. Dimensions du tabouret de bar assise selle en bois, assise de 41,5 cm réglable de 60 à 81 cm, socle de 41 cm
+4. Gros plan sur le bois teinte noyer et le bord arrondi de l'assise selle du tabouret de bar
+5. Guide pour choisir la hauteur d'assise du tabouret de bar selon votre îlot ou votre table haute
+6. Tabouret de bar assise selle vu de profil, vérin à gaz noir, manette et repose-pieds
+7. Gros plan sur l'assise selle creusée en bois teinte noyer du tabouret de bar
+8. Tabouret de bar en bois teinte noyer sans dossier vu de face, pied noir et socle rond
+9. Tabouret de bar assise selle vu de trois-quarts et d'en haut, creux de l'assise en bois teinte noyer
+10. Gros plan sur le repose-pieds en demi-cercle et le socle rond en métal noir du tabouret de bar
+11. Tabouret de bar en bois teinte noyer réglable vu de trois-quarts avant
+12. Avis client cinq étoiles sur le tabouret de bar à assise selle en bois
 
 ## À valider avant la mise en ligne
 

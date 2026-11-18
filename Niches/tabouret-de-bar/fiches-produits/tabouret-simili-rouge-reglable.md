@@ -3,7 +3,7 @@ type: fiche-produit
 niche: "Tabouret de bar"
 produit: "Tabouret de bar rouge matelassé réglable, pied chromé"
 fournisseur: "Temu 601099625246036"
-carrousel: "assets/carrousels/tabouret-simili-rouge-reglable-v1/"
+carrousel: "assets/carrousels/tabouret-simili-rouge-reglable-v2/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-simili-rouge-reglable.json"
 ---
@@ -29,14 +29,14 @@ Provisoire : **199.90 €** le lot de 2 (fournisseur 78.66 € × 2,5, arrondi �
 
 ## Puces
 
-- **Un rouge franc**, en simili cuir matelassé
+- **Un rouge franc, celui de son nom**, en simili cuir matelassé
 - **Assise de 63 à 83 cm**, pour un plan de 90 à 110 cm
 - **Une assise baquet**, rembourrée de mousse
 - **Repose-pieds et pied chromés**, avec un anneau antidérapant
 
 ## Description
 
-**Ce tabouret de bar rouge matelassé** réveille l'îlot d'une couleur vive, sur un pied chromé qui rappelle les comptoirs des années 50. Réglable de 63 à 83 cm, il a l'énergie rétro d'un diner américain et le confort d'une assise baquet. Vendu par lot de 2.
+**Ce tabouret de bar rouge matelassé** doit son nom à sa couleur : un rouge vif qui réveille l'îlot, sur un pied chromé qui rappelle les comptoirs des années 50. Réglable de 63 à 83 cm, il a l'énergie rétro d'un diner américain et le confort d'une assise baquet. Vendu par lot de 2.
 
 ### Un tabouret de bar rouge, l'esprit diner américain
 
@@ -44,11 +44,11 @@ Le simili cuir rouge est **matelassé en losanges**, comme les banquettes en ska
 
 ### Comment régler ce tabouret de bar rouge ?
 
-Un vérin à gaz règle l'assise de 63 à 83 cm, pour un **plan de 90 à 110 cm**. Le **pied chromé** de 38,5 cm repose sur un anneau antidérapant, et le repose-pieds chromé suit l'assise. Le fabricant annonce 150 kg. Assise de 47 × 34,5 cm ; hauteur totale de 86 à 106 cm.
+Sous le simili rouge vif qui lui donne son nom, un vérin à gaz règle l'assise de 63 à 83 cm, pour un **plan de 90 à 110 cm**. Le **pied chromé** de 38,5 cm repose sur un anneau antidérapant, et le repose-pieds chromé suit l'assise. Le fabricant annonce 150 kg. Assise de 47 × 34,5 cm ; hauteur totale de 86 à 106 cm.
 
 ### Un tabouret de bar rétro facile à vivre
 
-Le simili s'essuie d'un coup d'éponge, sauce tomate comprise : pratique dans une cuisine familiale. Pour un ensemble vintage réussi, gardez le rouge sur les tabourets et laissez le reste en blanc, noir et chromé. Éloignez-les du plein soleil, qui pâlit les rouges.
+Le simili s'essuie d'un coup d'éponge, sauce tomate comprise : pratique dans une cuisine familiale. Pour un ensemble vintage réussi autour de l'îlot, gardez le rouge de son nom sur les tabourets hauts et laissez le reste en blanc, noir et chromé. Éloignez-les du plein soleil, qui pâlit les rouges.
 
 Voyez tous nos tabourets de bar rouges. Vous aimerez peut-être aussi le {{PRODUIT_SUIVANT}}.
 
@@ -71,23 +71,27 @@ Voyez tous nos tabourets de bar rouges. Vous aimerez peut-être aussi le {{PRODU
 
 | Question | Réponse |
 |---|---|
+| Quel rouge exactement ? | Un rouge franc et vif, celui des banquettes de diner américain. |
+| Le simili cuir rouge s'entretient comment ? | Un chiffon à peine humide suffit ; évitez les produits abrasifs et le plein soleil, qui pâlit le rouge. |
 | Quelle hauteur de plan pour ce tabouret ? | Son assise se règle de 63 à 83 cm : il va d'un plan de 90 cm à un bar de 110 cm. |
 | Comment régler la hauteur ? | On tire la manette sous l'assise : le vérin monte quand on se lève, descend quand on appuie. |
-| Le simili cuir s'entretient comment ? | Un chiffon à peine humide suffit ; évitez les produits abrasifs. |
 | Est-ce qu'il est solide ? | Le fabricant annonce 150 kg, sur un vérin à gaz et un pied rond chromé. |
-| Et si la couleur ne va pas ? | Vous avez 14 jours après réception pour nous le retourner. |
+| Et si la hauteur ne va pas ? | Vous avez 14 jours après réception pour nous le retourner. |
 
 ## Textes alternatifs des images (ordre du carrousel)
 
-1. Lot de 2 tabourets de bar rouges réglables en simili cuir sur fond blanc
-2. Quatre tabourets de bar rouges devant un îlot
-3. Tabouret de bar rouge, assise de 63 à 83 cm
-4. Gros plan sur le matelassage en losanges du tabouret de bar rouge
-5. Vérin, repose-pieds et pied chromés du tabouret de bar rouge
-6. Tabouret de bar rouge avec assise baquet et repose-pieds
-7. Dossier enveloppant du tabouret de bar rouge
-8. Cotes du tabouret de bar rouge réglable
-9. Avis client, tabouret de bar velours marron
+1. Deux tabourets de bar en simili cuir rouge devant une table de bar en bois, sol en carreaux de ciment
+2. Tabouret de bar simili cuir rouge sur fond blanc, vu de trois-quarts et de face
+3. Dimensions du tabouret de bar simili cuir rouge, assise réglable de 63 à 83 cm
+4. Gros plan sur le simili cuir rouge et les coutures en losanges du tabouret de bar
+5. Guide pour choisir la hauteur d'assise du tabouret de bar selon votre îlot ou votre table haute
+6. Tabouret de bar simili cuir rouge vu de profil, pied chromé et repose-pieds
+7. Gros plan sur l'assise baquet matelassée en losanges du tabouret de bar rouge
+8. Tabouret de bar simili cuir rouge vu de face
+9. Dos du tabouret de bar rouge, coque baquet en simili cuir lisse
+10. Gros plan sur le dos du tabouret de bar rouge
+11. Tabouret de bar simili cuir rouge réglable vu de trois-quarts avant
+12. Avis client cinq étoiles sur le tabouret de bar en simili cuir rouge
 
 ## À valider avant la mise en ligne
 

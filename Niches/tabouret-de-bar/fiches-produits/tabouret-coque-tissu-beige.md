@@ -3,7 +3,7 @@ type: fiche-produit
 niche: "Tabouret de bar"
 produit: "Tabouret de bar réglable avec dossier, tissu beige"
 fournisseur: "Temu 601099671624751"
-carrousel: "assets/carrousels/tabouret-coque-tissu-beige-v1/"
+carrousel: "assets/carrousels/tabouret-coque-tissu-beige-v2/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-coque-tissu-beige.json"
 ---
@@ -32,23 +32,23 @@ Provisoire : **209.90 €** le lot de 2 (fournisseur 80.84 € × 2,5, arrondi �
 - **Assise de 63 à 85 cm**, elle se règle sur votre îlot ou votre bar
 - **Tient 120 kg** sur un vérin à gaz et un socle de 41,5 cm
 - **Pour manger midi et soir**, coque enveloppante et repose-pieds
-- **Le dos bien calé** par un dossier coquille de 45 cm
+- **Un tissu beige, entre sable et crème**, sur un dossier coquille de 45 cm
 
 ## Description
 
-**Ce tabouret de bar réglable avec dossier** enveloppe le dos d'une coque en tissu beige, sur un pied central noir. Il se règle de 63 à 85 cm et apporte à l'îlot la douceur des tons naturels. Vendu par lot de 2.
+**Ce tabouret de bar beige** doit son nom à sa couleur, entre le sable et le crème : un tissu tendu sur une coque qui enveloppe le dos, posée sur un pied central noir. Il se règle de 63 à 85 cm et apporte à l'îlot la douceur des tons naturels. Vendu par lot de 2.
 
 ### Un tabouret de bar beige à dossier coquille
 
-Le **dossier coquille**, large de 45 cm et haut de 37 cm, cale le dos et les flancs comme un petit fauteuil. Le tissu beige, que le fabricant décrit comme un velours, couvre une assise rembourrée de 49 cm de large. Entre le sable et le crème, ce beige relie le bois, le blanc et la pierre sans jamais crier.
+Perché à hauteur d'îlot, le **dossier coquille**, large de 45 cm et haut de 37 cm, cale le dos et les flancs comme un petit fauteuil. Le tissu beige couvre une assise rembourrée de 49 cm de large. Entre le sable et le crème, ce beige, la couleur de son nom, relie le bois, le blanc et la pierre de la cuisine sans jamais crier.
 
 ### Comment régler ce tabouret de bar beige ?
 
-Un **vérin à gaz** règle l'assise de 63 à 85 cm, pour un **plan de 90 à 110 cm** : un îlot de cuisine comme un bar haut. Le socle rond de 41,5 cm en métal noir assure l'appui ; le fabricant annonce 120 kg. Hauteur totale : de 90,5 à 112,5 cm.
+Sous la coque, de la couleur de son nom, entre sable et crème, un **vérin à gaz** règle l'assise de 63 à 85 cm, pour un **plan de 90 à 110 cm** : un îlot de cuisine comme un bar haut. Le socle rond de 41,5 cm en métal noir assure l'appui ; le fabricant annonce 120 kg. Hauteur totale : de 90,5 à 112,5 cm.
 
-### Un tabouret de bar beige, esprit japandi
+### Un tabouret de bar beige, entre sable et crème
 
-Le beige sur **pied noir** donne une ligne graphique, typique du style japandi qui mêle douceur japonaise et confort scandinave. Associez-le à du bois clair, du lin et une touche de noir mat. Sur une tache de café, tamponnez vite à l'eau tiède, sans frotter.
+Une coque beige, la teinte de son nom, sur un **pied noir** réglable de 63 à 85 cm : la ligne graphique du style japandi, qui mêle douceur japonaise et confort scandinave. Associez-le à du bois clair, du lin et une touche de noir mat. Sur une tache de café, tamponnez vite à l'eau tiède, sans frotter.
 
 Voyez tous nos tabourets de bar beiges. Pour comparer, jetez un œil au {{PRODUIT_SUIVANT}}.
 
@@ -70,23 +70,26 @@ Voyez tous nos tabourets de bar beiges. Pour comparer, jetez un œil au {{PRODUI
 
 | Question | Réponse |
 |---|---|
+| Un tissu beige, c'est salissant ? | Un tissu clair, couleur sable, marque plus vite qu'un simili : si les enfants y mangent tous les jours, préférez un coloris foncé. |
 | Quelle hauteur de tabouret pour mon îlot ? | Retirez 25 à 30 cm à la hauteur de votre plan. Réglable de 63 à 85 cm, ce tabouret convient aux plans de 90 à 110 cm environ. |
 | Est-ce qu'il est solide ? | Le fabricant annonce 120 kg, sur un vérin à gaz et un socle en métal de 41,5 cm. |
-| Le beige est-il salissant ? | Un tissu clair marque plus vite qu'un simili : si les enfants y mangent tous les jours, préférez un coloris foncé. |
 | C'est compliqué à monter ? | Les acheteurs du fournisseur le disent facile à monter. Le vérin s'emboîte dans le socle, puis la coque se fixe dessus. |
 | Et si la hauteur ne va pas ? | Vous avez 14 jours après réception pour nous le retourner. |
 
 ## Textes alternatifs des images (ordre du carrousel)
 
-1. Lot de 2 tabourets de bar beige en tissu sur fond blanc
-2. Quatre tabourets de bar beige rangés devant un îlot de cuisine
-3. Tabouret de bar beige, assise réglable de 63 à 85 cm
-4. Main sur l'assise en tissu beige du tabouret de bar
-5. Vérin à gaz et socle de 41,5 cm du tabouret de bar, 120 kg
-6. Tabouret de bar beige à coque enveloppante, manette et repose-pieds
-7. Dossier coquille de 45 cm du tabouret de bar beige
-8. Cotes du tabouret de bar beige en tissu
-9. Avis client, tabouret de bar velours marron
+1. Deux tabourets de bar en tissu beige devant un îlot de cuisine en noyer, façades noires mates
+2. Tabouret de bar tissu beige sur fond blanc, vu de trois-quarts et de face
+3. Dimensions du tabouret de bar tissu beige, assise réglable de 63 à 85 cm
+4. Gros plan sur le tissu beige au toucher velours et la couture des nervures du tabouret de bar
+5. Guide pour choisir la hauteur d'assise du tabouret de bar selon votre îlot ou votre table haute
+6. Tabouret de bar tissu beige vu de profil, pied noir et repose-pieds
+7. Gros plan sur le dossier coquille et l'assise à nervures du tabouret de bar beige
+8. Tabouret de bar tissu beige vu de face
+9. Dos du tabouret de bar beige, coque en tissu uni
+10. Gros plan sur le dos du tabouret de bar beige
+11. Tabouret de bar tissu beige réglable vu de trois-quarts avant
+12. Avis client cinq étoiles sur le tabouret de bar en tissu beige
 
 ## À valider avant la mise en ligne
 

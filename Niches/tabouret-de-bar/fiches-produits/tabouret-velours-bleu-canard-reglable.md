@@ -3,7 +3,7 @@ type: fiche-produit
 niche: "Tabouret de bar"
 produit: "Tabouret de bar bleu canard velours réglable"
 fournisseur: "Temu 609508654999146"
-carrousel: "assets/carrousels/tabouret-velours-bleu-canard-reglable-v1/"
+carrousel: "assets/carrousels/tabouret-velours-bleu-canard-reglable-v2/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-velours-bleu-canard-reglable.json"
 ---
@@ -29,26 +29,26 @@ Provisoire : **259.90 €** le lot de 2 (fournisseur 101.65 € × 2,5, arrondi 
 
 ## Puces
 
-- **Un velours bleu canard**, profond et doux
+- **Un velours bleu canard**, la couleur des plumes du colvert
 - **Assise de 60 à 82 cm**, pour un plan de 85 à 110 cm
 - **Un dossier arrondi**, à surpiqûres verticales
 - **Vérin, repose-pieds et pied noirs**, avec anneau antidérapant
 
 ## Description
 
-**Ce tabouret de bar bleu canard** joue entre le bleu et le vert, une teinte profonde qui change avec la lumière. Son tissu effet velours, ses surpiqûres verticales et son pied noir en font une pièce de caractère, réglable de 60 à 82 cm. Vendu par lot de 2.
+**Ce tabouret de bar bleu canard** tient sa couleur des plumes du colvert : entre le bleu et le vert, une teinte profonde qui change avec la lumière. Son tissu effet velours, ses surpiqûres verticales et son pied noir en font une pièce de caractère, réglable de 60 à 82 cm. Vendu par lot de 2.
 
 ### Un tabouret de bar velours bleu canard
 
-Le bleu canard doit son nom aux plumes du colvert : un **vert-bleu** profond, proche du bleu pétrole. Sur ce **tissu effet velours**, il prend des reflets plus bleus le jour, plus verts le soir. Les **surpiqûres verticales** du dossier arrondi de 26 cm rythment la silhouette.
+Le bleu canard doit son nom aux plumes du canard colvert : un bleu profond, cousin du **bleu pétrole**, qui change avec la lumière. Sur ce **tissu effet velours**, il prend des reflets plus vifs le jour, plus sombres le soir. Les **surpiqûres verticales** du dossier arrondi de 26 cm rythment la silhouette, perchée sur un pied central jusqu'à 82 cm.
 
 ### Comment régler ce tabouret de bar bleu canard ?
 
-Un vérin à gaz règle l'assise de 60 à 82 cm, pour un **plan de 85 à 110 cm**. Le pied rond de 38,5 cm en acier noir repose sur un anneau antidérapant ; le fabricant annonce 120 kg. Assise de 43 × 40 cm ; hauteur totale de 84 à 106 cm.
+Sous le velours bleu canard, la couleur de son nom, un vérin à gaz règle l'assise de 60 à 82 cm, pour un **plan de 85 à 110 cm**. Le pied rond de 38,5 cm en acier noir repose sur un anneau antidérapant ; le fabricant annonce 120 kg. Assise de 43 × 40 cm ; hauteur totale de 84 à 106 cm.
 
 ### Avec quoi marier un tabouret de bar bleu canard ?
 
-Le jaune moutarde, le laiton et le bois foncé créent une ambiance cosy, presque Art déco. Dans une cuisine blanche, le bleu canard apporte un contraste chaleureux. Une brosse douce, dans le sens du tissu, garde son aspect velouté.
+Le jaune moutarde, le laiton et le bois foncé répondent au bleu canard de son nom : une ambiance cosy, presque Art déco. Dans une cuisine blanche, ces assises hautes apportent un contraste chaleureux. Une brosse douce, dans le sens du tissu, garde son aspect velouté.
 
 Voyez tous nos tabourets de bar bleu canard. Vous aimerez peut-être aussi le {{PRODUIT_SUIVANT}}.
 
@@ -72,6 +72,7 @@ Voyez tous nos tabourets de bar bleu canard. Vous aimerez peut-être aussi le {{
 
 | Question | Réponse |
 |---|---|
+| Le bleu canard, c'est quelle couleur ? | Un bleu profond, cousin du bleu pétrole, celui des plumes du canard colvert ; il change avec la lumière. |
 | Quelle hauteur de plan pour ce tabouret ? | Son assise se règle de 60 à 82 cm : il va d'un plan de 85 cm à un bar de 110 cm. |
 | Comment régler la hauteur ? | On tire la manette sous l'assise : le vérin monte quand on se lève, descend quand on appuie. |
 | Le velours s'entretient comment ? | Une brosse douce ou l'aspirateur pour la poussière, un chiffon à peine humide pour une tache, sans frotter. |
@@ -80,15 +81,18 @@ Voyez tous nos tabourets de bar bleu canard. Vous aimerez peut-être aussi le {{
 
 ## Textes alternatifs des images (ordre du carrousel)
 
-1. Lot de 2 tabourets de bar en velours bleu canard sur fond blanc
-2. Quatre tabourets de bar bleu canard devant un îlot
-3. Tabouret de bar bleu canard, assise de 60 à 82 cm
-4. Gros plan sur le velours bleu canard du tabouret de bar
-5. Vérin, repose-pieds et pied noirs du tabouret de bar bleu canard
-6. Tabouret de bar bleu canard avec dossier arrondi et repose-pieds
-7. Dossier arrondi du tabouret de bar bleu canard
-8. Cotes du tabouret de bar bleu canard réglable
-9. Avis client, tabouret de bar velours marron
+1. Deux tabourets de bar en velours bleu canard devant une péninsule de cuisine en noyer à plan blanc
+2. Tabouret de bar velours bleu canard réglable sur fond blanc, vu de trois-quarts et de face
+3. Dimensions du tabouret de bar velours bleu canard : assise de 43 cm réglable de 60 à 82 cm, socle de 38,5 cm
+4. Gros plan sur le velours bleu canard et les coutures verticales du dossier du tabouret de bar
+5. Guide pour choisir la hauteur d'assise du tabouret de bar réglable selon votre îlot ou votre table haute
+6. Tabouret de bar velours bleu canard vu de profil, vérin noir, manette et repose-pieds
+7. Gros plan sur le dossier à coutures verticales et l'assise en velours bleu canard du tabouret de bar
+8. Tabouret de bar velours bleu canard vu de face, pied central et socle rond noirs
+9. Dos lisse du dossier en velours bleu canard du tabouret de bar réglable
+10. Gros plan sur le dos du dossier en velours bleu canard et la manette de réglage du tabouret de bar
+11. Tabouret de bar velours bleu canard réglable vu de trois-quarts avant
+12. Tabouret de bar velours bleu canard contre une péninsule en noyer, dans une cuisine familiale
 
 ## À valider avant la mise en ligne
 

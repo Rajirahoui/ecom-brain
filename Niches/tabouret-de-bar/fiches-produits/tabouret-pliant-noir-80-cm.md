@@ -3,7 +3,7 @@ type: fiche-produit
 niche: "Tabouret de bar"
 produit: "Tabouret de bar pliant noir 80 cm sans dossier"
 fournisseur: "Temu 608917560108173"
-carrousel: "assets/carrousels/tabouret-pliant-noir-80-cm-v1/"
+carrousel: "assets/carrousels/tabouret-pliant-noir-80-cm-v2/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-pliant-noir-80-cm.json"
 ---
@@ -40,7 +40,7 @@ Provisoire : **99.90 €** le lot de 2 (fournisseur 39.74 € × 2,5, arrondi à
 
 ### Un tabouret de bar pliant avec verrouillage
 
-Ses pieds en croisillon se bloquent ouverts par une **goupille de sécurité** : une fois déplié, il ne peut pas se refermer sous le poids. Ce verrouillage et des **embouts caoutchoutés** sous les pieds lui donnent sa stabilité sur un carrelage comme sur une terrasse.
+Une fois déplié, on s'assoit à 80 cm : ses pieds en croisillon se bloquent ouverts par une **goupille de sécurité**, et il ne peut pas se refermer sous le poids. Ce verrouillage et des **embouts caoutchoutés** sous les pieds lui donnent sa stabilité à 80 cm de haut, sur un carrelage comme sur une terrasse.
 
 ### Un tabouret de bar pliant pour recevoir
 
@@ -48,7 +48,7 @@ Plié, il **se range à plat** derrière une porte ou dans un placard : un vrai 
 
 ### Un tabouret de bar pour le balcon et la terrasse
 
-La résine noire et l'acier supportent un été au balcon. Un coup d'éponge suffit à le nettoyer ; rentrez-le l'hiver pour garder son noir profond. Ne vous en servez pas comme marchepied : il est fait pour s'asseoir.
+La résine noire et l'acier supportent un été au balcon, autour d'une table haute. Un coup d'éponge suffit à le nettoyer ; à l'automne, repliez-le et rentrez-le pour garder son noir profond. Ne vous en servez pas comme marchepied : il est fait pour s'asseoir.
 
 Voyez tous nos tabourets de bar pliants. Vous aimerez peut-être aussi le {{PRODUIT_SUIVANT}}.
 
@@ -77,15 +77,18 @@ Voyez tous nos tabourets de bar pliants. Vous aimerez peut-être aussi le {{PROD
 
 ## Textes alternatifs des images (ordre du carrousel)
 
-1. Lot de 2 tabourets de bar pliants noirs sur fond blanc
-2. Quatre tabourets de bar pliants noirs devant un îlot
-3. Tabouret de bar pliant, assise à 80 cm
-4. Gros plan sur l'assise en résine et la poignée du tabouret de bar pliant
-5. Goupille de sécurité et pieds en acier du tabouret de bar pliant
-6. Tabouret de bar pliant noir avec repose-pieds
-7. Tabouret de bar pliant replié à plat contre un mur
-8. Cotes du tabouret de bar pliant noir
-9. Avis client, tabouret de bar velours marron
+1. Deux tabourets de bar pliants noirs devant une table haute en pin, dans un coin repas bohème
+2. Tabouret de bar pliant noir sur fond blanc, vu de trois-quarts et de face
+3. Dimensions du tabouret de bar pliant noir : assise de 29 cm de large, hauteur 80 cm
+4. Gros plan sur la résine noire granitée et la poignée de l'assise du tabouret de bar pliant
+5. Guide pour choisir la hauteur de plan du tabouret de bar pliant à assise fixe de 80 cm
+6. Tabouret de bar pliant noir vu de profil, pieds croisés en X et goupille de sécurité
+7. Gros plan sur l'assise ronde en résine noire et sa poignée de transport
+8. Tabouret de bar pliant noir vu de face, repose-pieds en acier
+9. Tabouret de bar pliant noir vu d'en haut, assise et poignée de transport
+10. Gros plan sur le croisement des pieds en acier noir et les repose-pieds du tabouret de bar pliant
+11. Tabouret de bar pliant noir vu de trois-quarts avant
+12. Avis client cinq étoiles sur le tabouret de bar pliant noir
 
 ## À valider avant la mise en ligne
 

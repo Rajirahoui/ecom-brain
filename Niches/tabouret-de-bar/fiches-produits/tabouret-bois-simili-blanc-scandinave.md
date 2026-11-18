@@ -1,14 +1,14 @@
 ---
 type: fiche-produit
 niche: "Tabouret de bar"
-produit: "Tabouret de bar en bois avec dossier blanc 65 cm"
+produit: "Tabouret de bar scandinave en bois avec dossier blanc"
 fournisseur: "Temu 601099677866368"
-carrousel: "assets/carrousels/tabouret-bois-simili-blanc-scandinave-v1/"
+carrousel: "assets/carrousels/tabouret-bois-simili-blanc-scandinave-v2/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-bois-simili-blanc-scandinave.json"
 ---
 
-# Fiche produit — Tabouret de bar en bois avec dossier blanc 65 cm
+# Fiche produit — Tabouret de bar scandinave en bois avec dossier blanc
 
 > Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-bois-simili-blanc-scandinave.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
 > Chiffres = fournisseur (`refs/temu-601099677866368/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
@@ -17,8 +17,8 @@ source_donnees: "tabouret-bois-simili-blanc-scandinave.json"
 
 | Champ | Valeur |
 |---|---|
-| Titre (H1) | Tabouret de bar en bois avec dossier blanc 65 cm |
-| Titre SEO (48 car.) | Tabouret de bar en bois avec dossier blanc 65 cm |
+| Titre (H1) | Tabouret de bar scandinave en bois avec dossier blanc |
+| Titre SEO (53 car.) | Tabouret de bar scandinave en bois avec dossier blanc |
 | Meta description (154 car.) | Lot de 2 tabourets de bar scandinaves : pieds en bois clair, assise et dossier rembourrés en simili cuir blanc, assise à 65 cm pour un plan de 90 à 95 cm. |
 | URL | `/products/tabouret-de-bar-bois-simili-blanc-scandinave-lot-de-2` |
 | Collections (tags) | tabouret-de-bar-scandinave, tabouret-de-bar-bois, tabouret-de-bar-blanc-et-bois, tabouret-de-bar-blanc, tabouret-de-bar-avec-dossier, tabouret-de-bar-65-cm, tabouret-de-bar-design, tabouret-de-bar-moderne, tabouret-de-bar-cuisine, chaise-de-bar, chaise-de-bar-bois, chaise-de-bar-65-cm, chaise-de-bar-design, chaise-de-bar-cuisine, chaise-de-bar-scandinave, tabouret-de-bar-cuir, chaise-de-bar-cuir |
@@ -29,7 +29,7 @@ Provisoire : **209.90 €** le lot de 2 (fournisseur 81.79 € × 2,5, arrondi �
 
 ## Puces
 
-- **Un style scandinave**, bois clair et simili cuir blanc
+- **Le style scandinave**, bois clair et simili blanc des cuisines du Nord
 - **Assise à 65 cm**, pour un plan de 90 à 95 cm
 - **Assise et dossier rembourrés**, garnis de mousse
 - **Repose-pieds en bois**, sur une structure à traverses
@@ -40,15 +40,15 @@ Provisoire : **209.90 €** le lot de 2 (fournisseur 81.79 € × 2,5, arrondi �
 
 ### Un tabouret de bar scandinave, bois clair et blanc
 
-La structure en **bois clair**, teinte naturelle, porte une assise et une galette de dossier en **simili cuir blanc**, rembourrées de mousse. C'est le duo du design nordique : le blanc renvoie la lumière, le bois la réchauffe. Les lignes simples, sans ornement, suivent l'esprit du minimalisme scandinave.
+La structure en **bois clair**, teinte naturelle, porte à 65 cm du sol une assise et une galette de dossier en **simili cuir blanc**, rembourrées de mousse. C'est le duo du design nordique : le blanc renvoie la lumière, le bois la réchauffe. Les lignes simples, sans ornement, suivent l'esprit du minimalisme scandinave.
 
 ### Quelle hauteur de plan pour ce tabouret de bar de 65 cm ?
 
-L'assise fixe à 65 cm convient à un **plan de 90 à 95 cm**, celui d'un îlot standard. Une **traverse en bois**, à 22 cm du sol, sert de repose-pieds. Assise de 42 × 36 cm ; hauteur totale : 92 cm ; encombrement au sol : 38 × 43 cm.
+L'assise fixe à 65 cm convient à un **plan de 90 à 95 cm**, celui d'un îlot standard. Une **traverse en bois** clair, à 22 cm du sol, sert de repose-pieds : un détail de menuiserie à la nordique. Assise de 42 × 36 cm ; hauteur totale : 92 cm ; encombrement au sol : 38 × 43 cm.
 
 ### Un tabouret de bar en bois pour une cuisine nordique
 
-Il apporte une ambiance hygge à une cuisine blanche, et s'accorde à un plan en hêtre ou en frêne. Le simili blanc s'essuie à l'eau savonneuse ; essuyez vite la teinture d'un jean neuf, qui marque les assises claires.
+Du bois clair, du blanc, aucune moulure : c'est le style des cuisines du Nord qui lui donne son nom. Il apporte une ambiance hygge à une cuisine blanche, et s'accorde à un plan en hêtre ou en frêne. Le simili blanc s'essuie à l'eau savonneuse ; essuyez vite la teinture d'un jean neuf, qui marque les assises claires.
 
 Voyez tous nos tabourets de bar scandinaves. Vous aimerez peut-être aussi le {{PRODUIT_SUIVANT}}.
 
@@ -72,6 +72,7 @@ Voyez tous nos tabourets de bar scandinaves. Vous aimerez peut-être aussi le {{
 | Question | Réponse |
 |---|---|
 | Quelle hauteur de plan pour un tabouret de 65 cm ? | Un plan de 90 à 95 cm : la hauteur d'un îlot de cuisine ou d'un plan snack standard. |
+| Avec quel décor l'associer ? | Une cuisine blanche, un plan en hêtre ou en frêne, du lin : l'esprit du Nord qui lui a donné son nom. |
 | Le simili cuir blanc se salit-il vite ? | Il se nettoie d'un chiffon à peine humide, sans produit agressif. Une tache de café s'essuie tout de suite. |
 | Il passe sous le plan ? | À 92 cm de haut, dossier compris, il dépasse d'un plan de 90 cm : il se range devant. |
 | Le montage est-il compliqué ? | Les pieds, les traverses, l'assise et le dossier se vissent ; la visserie est fournie. |
@@ -79,15 +80,18 @@ Voyez tous nos tabourets de bar scandinaves. Vous aimerez peut-être aussi le {{
 
 ## Textes alternatifs des images (ordre du carrousel)
 
-1. Lot de 2 tabourets de bar scandinaves en bois et simili cuir blanc sur fond blanc
-2. Quatre tabourets de bar scandinaves blancs devant un îlot
-3. Tabouret de bar scandinave, assise à 65 cm
-4. Gros plan sur l'assise en simili cuir blanc du tabouret de bar scandinave
-5. Pieds en bois et repose-pieds du tabouret de bar scandinave
-6. Tabouret de bar scandinave avec assise et dossier rembourrés
-7. Dossier rembourré du tabouret de bar scandinave blanc
-8. Cotes du tabouret de bar scandinave en bois et blanc
-9. Avis client, tabouret de bar velours marron
+1. Deux tabourets de bar scandinaves en bois et simili cuir blanc devant un îlot en zellige vert d'eau
+2. Tabouret de bar scandinave bois et simili cuir blanc sur fond blanc, vu de trois-quarts et de face
+3. Dimensions du tabouret de bar scandinave en bois et simili cuir blanc, assise fixe à 65 cm
+4. Gros plan sur le simili cuir blanc et la couture passepoilée du tabouret de bar scandinave
+5. Guide pour choisir la hauteur d'assise : tabouret de bar à 65 cm pour un îlot de 90 à 95 cm
+6. Tabouret de bar scandinave en bois et simili cuir blanc vu de profil, pieds et repose-pieds en bois
+7. Gros plan sur le dossier et l'assise rembourrés en simili cuir blanc du tabouret de bar scandinave
+8. Tabouret de bar scandinave en bois et simili cuir blanc vu de face
+9. Dos du tabouret de bar scandinave blanc, dossier en simili cuir porté par deux pieds en bois
+10. Gros plan sur le dos du tabouret de bar scandinave blanc
+11. Tabouret de bar scandinave en bois et simili cuir blanc vu de trois-quarts avant
+12. Avis client cinq étoiles sur le tabouret de bar scandinave en bois et simili cuir blanc
 
 ## À valider avant la mise en ligne
 

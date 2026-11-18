@@ -1,14 +1,14 @@
 ---
 type: fiche-produit
 niche: "Tabouret de bar"
-produit: "Tabouret de bar cannage et bois teinte noyer 66 cm"
+produit: "Tabouret de bar rotin cannage et bois teinte noyer"
 fournisseur: "Temu 605638771992879"
-carrousel: "assets/carrousels/tabouret-cannage-rotin-bois-66-cm-v1/"
+carrousel: "assets/carrousels/tabouret-cannage-rotin-bois-66-cm-v2/"
 statut: brouillon (produit DRAFT sur Shopify, prix provisoire)
 source_donnees: "tabouret-cannage-rotin-bois-66-cm.json"
 ---
 
-# Fiche produit — Tabouret de bar cannage et bois teinte noyer 66 cm
+# Fiche produit — Tabouret de bar rotin cannage et bois teinte noyer
 
 > Données boutique (source de l'envoi Shopify par `_Scripts/tb_produits.py`) : `tabouret-cannage-rotin-bois-66-cm.json`. Cette page en est le rendu lisible (`_Scripts/tb_fiche_md.py`).
 > Chiffres = fournisseur (`refs/temu-605638771992879/`), non mesurés. Pivot jamais mis en avant sans l'accord de Raji.
@@ -17,9 +17,9 @@ source_donnees: "tabouret-cannage-rotin-bois-66-cm.json"
 
 | Champ | Valeur |
 |---|---|
-| Titre (H1) | Tabouret de bar cannage et bois teinte noyer 66 cm |
-| Titre SEO (50 car.) | Tabouret de bar cannage et bois teinte noyer 66 cm |
-| Meta description (163 car.) | Lot de 2 tabourets de bar vintage : dossier en cannage de rotin dans un cadre en bois, assise rembourrée beige, pieds en bois et repose-pieds noir, assise à 66 cm. |
+| Titre (H1) | Tabouret de bar rotin cannage et bois teinte noyer |
+| Titre SEO (50 car.) | Tabouret de bar rotin cannage et bois teinte noyer |
+| Meta description (154 car.) | Lot de 2 tabourets de bar vintage : dossier en cannage de rotin, cadre en bois, assise rembourrée beige, pieds en bois, repose-pieds noir, assise à 66 cm. |
 | URL | `/products/tabouret-de-bar-cannage-rotin-bois-66-cm-lot-de-2` |
 | Collections (tags) | tabouret-de-bar-rotin, tabouret-de-bar-osier, tabouret-de-bar-bois, tabouret-de-bar-bois-et-metal, tabouret-de-bar-avec-dossier, tabouret-de-bar-vintage, tabouret-de-bar-beige, tabouret-de-bar-design, tabouret-de-bar-cuisine, chaise-de-bar, chaise-de-bar-rotin, chaise-de-bar-en-osier, chaise-de-bar-bois, chaise-de-bar-beige, chaise-de-bar-design, chaise-de-bar-cuisine, tabouret-de-bar-design-italien |
 
@@ -29,14 +29,14 @@ Provisoire : **309.90 €** le lot de 2 (fournisseur 120.32 € × 2,5, arrondi 
 
 ## Puces
 
-- **Un dossier en cannage de rotin**, dans un cadre en bois
+- **Un dossier en rotin, tige de palmier tressée en étoile**, dans un cadre en bois
 - **Assise à 66 cm**, pour un plan de 90 à 96 cm
 - **Une assise rembourrée beige**, en simili cuir
 - **Pieds en bois**, avec un repose-pieds en métal noir
 
 ## Description
 
-**Ce tabouret de bar cannage** réunit un dossier en cannage de rotin, un cadre en bois teinte noyer et une assise rembourrée beige. Il apporte la légèreté d'une fibre naturelle à l'îlot, sans renoncer au confort. Vendu par lot de 2.
+**Ce tabouret de bar en rotin** doit son nom à son dossier : un cannage tressé dans l'écorce du rotin, tendu dans un cadre en bois teinte noyer. L'assise rembourrée beige garde le confort d'une chaise, à hauteur d'îlot. Vendu par lot de 2.
 
 ### Un tabouret de bar au dossier en cannage de rotin
 
@@ -44,11 +44,11 @@ Le cannage est un tressage fin, en étoile, de l'écorce du rotin. Tendu dans un
 
 ### Quelle hauteur de plan pour ce tabouret de bar de 66 cm ?
 
-L'assise fixe à 66 cm convient à un **plan de 90 à 96 cm**, celui d'un îlot de cuisine standard. Un cadre en métal noir, à 22 cm du sol, sert de repose-pieds. Hauteur totale : 96 cm ; encombrement au sol : 46 × 46 cm.
+L'assise fixe à 66 cm convient à un **plan de 90 à 96 cm**, celui d'un îlot de cuisine standard. Un cadre en métal noir, à 22 cm du sol, sert de repose-pieds. Avec son dossier en rotin, la fibre qui lui donne son nom, il mesure 96 cm de haut ; encombrement au sol : 46 × 46 cm.
 
 ### Un tabouret de bar bohème et chic
 
-Le cannage évoque les maisons de vacances et le bord de mer, le bois foncé lui donne une allure plus habillée. Il s'accorde à une cuisine blanche, à du lin et à des plantes vertes, dans un esprit **bohème chic**. Gardez-le à l'abri des éclaboussures : le cannage aime le sec.
+Perché à 66 cm, le rotin tressé de son nom évoque les maisons de vacances et le bord de mer, le bois foncé lui donne une allure plus habillée. Il s'accorde à une cuisine blanche, à du lin et à des plantes vertes, dans un esprit **bohème chic**. Gardez-le à l'abri des éclaboussures : le rotin aime le sec.
 
 Voyez tous nos tabourets de bar en rotin. Et pour varier les styles, voyez le {{PRODUIT_SUIVANT}}.
 
@@ -72,22 +72,25 @@ Voyez tous nos tabourets de bar en rotin. Et pour varier les styles, voyez le {{
 | Question | Réponse |
 |---|---|
 | Quelle hauteur de plan pour un tabouret de 66 cm ? | Un plan de 90 à 96 cm : la hauteur d'un îlot de cuisine ou d'un plan snack. |
-| Le cannage est-il solide ? | Le cannage est tendu dans un cadre en bois qui le protège. On évite d'y appuyer un objet pointu ; un coup de chiffon sec suffit à l'entretenir. |
+| Le rotin du dossier est-il solide ? | Cette tige de palmier tressée est tendue dans un cadre en bois qui la protège. On évite d'y appuyer un objet pointu ; un coup de chiffon sec suffit à l'entretenir. |
 | Il passe sous le plan ? | À 96 cm de haut, dossier compris, il ne se glisse pas sous un plan de 96 cm : il se range devant. |
 | L'assise s'entretient comment ? | Un chiffon à peine humide sur le simili cuir, sans produit abrasif. |
 | Et si la hauteur ne va pas ? | Vous avez 14 jours après réception pour nous le retourner. |
 
 ## Textes alternatifs des images (ordre du carrousel)
 
-1. Lot de 2 tabourets de bar à dossier en cannage et pieds en bois sur fond blanc
-2. Quatre tabourets de bar en cannage devant un îlot
-3. Tabouret de bar en cannage, assise à 66 cm
-4. Gros plan sur le dossier en cannage de rotin du tabouret de bar
-5. Pieds en bois et repose-pieds noir du tabouret de bar en cannage
-6. Tabouret de bar en cannage avec assise rembourrée et repose-pieds
-7. Dossier en cannage du tabouret de bar
-8. Cotes du tabouret de bar en cannage et bois
-9. Avis client, tabouret de bar velours marron
+1. Deux tabourets de bar à dossier en cannage et pieds en bois teinte noyer devant un comptoir en enduit blanc cassé
+2. Tabouret de bar en cannage et bois teinte noyer, assise beige, sur fond blanc, vu de trois-quarts et de face
+3. Dimensions du tabouret de bar en cannage et bois, assise fixe à 66 cm
+4. Gros plan sur le cannage de rotin du dossier et son cadre en bois teinte noyer
+5. Guide pour choisir la hauteur d'assise : tabouret de bar de 66 cm pour un plan de 90 à 96 cm
+6. Tabouret de bar en cannage vu de profil, pieds en bois teinte noyer et repose-pieds noir
+7. Gros plan sur le dossier en cannage de rotin et l'assise rembourrée beige du tabouret de bar
+8. Tabouret de bar à dossier en cannage et pieds en bois teinte noyer vu de face
+9. Dos du tabouret de bar en cannage, dossier en bois teinte noyer tenu par deux tiges noires
+10. Gros plan sur le dos du dossier en bois et cannage du tabouret de bar
+11. Tabouret de bar en cannage et bois teinte noyer vu de trois-quarts avant
+12. Avis client cinq étoiles sur le tabouret de bar en cannage et bois
 
 ## À valider avant la mise en ligne
 
