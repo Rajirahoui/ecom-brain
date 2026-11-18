@@ -277,13 +277,16 @@ Conventions :
 Méthode de Raji, donnée le 15/11/2026 : « si ChatGPT ne devine pas, le robot de Google ne devinera pas ».
 
 1. Sur la page testée, on **cache le mot-clé principal sous toutes ses coupures** (« tabouret de bar », « tabouret », « bar », et « velours » sur la page velours, accords compris : blanche, grise, métaux…). On cache aussi **toutes les images**.
-2. On prend les textes **un par un, de haut en bas** : le texte du haut (H1 + intro), puis chaque section. Les textes des fiches produits ne comptent pas.
+2. On prend les textes **un par un, de haut en bas** : le texte du haut (H1 + intro), puis chaque section.
+   - **Fiches produits : incluses depuis le 18/11/2026** (demande de Raji ; le 15/11, elles étaient exclues). Blocs dans l'ordre de la page : H1 + accroche + puces, intro, chaque section Hn, FAQ. Le mot caché est celui de la **collection mère réelle** de la fiche (1er tag, une fois retirés les tags cédés à ses copies), avec la base de son titre (tabouret ou chaise).
 3. Chaque texte masqué part à **ChatGPT non connecté**, dans une **conversation neuve**. Sans mémoire ni historique, il ne peut pas deviner grâce aux essais précédents.
 4. ChatGPT doit nommer le sujet. **S'il ne devine pas, on réécrit le texte et on refait le test jusqu'à ce qu'il devine.** Le texte réécrit garde le mot-clé dans chaque Hn ; c'est seulement la copie de test qui est masquée.
 
 **Pourquoi ça marche** : un texte qui ne fait pas comprendre son sujet sans le mot-clé manque de contexte sémantique (lieu d'usage, mesures, matière, usage). C'est souvent un titre de section seul, une barre de réassurance ou une accroche de marque.
 
-**Outillage (store tabouret)** : `_Scripts/tb_devinettes.py` (masquage, découpage des collections en blocs, verdict), `_Scripts/chatgpt_devinette.mjs` (ChatGPT sur un Chrome dédié, port 9280, distinct des Chrome des autres sessions).
+**Ce qui rate sur une fiche, et le levier qui marche (18/11, 30 fiches)** : ChatGPT nomme le trait le plus visible du bloc (« réglable », « 75 cm », « cognac ») et lâche le mot de la collection. Chaque bloc doit porter, dans une phrase réécrite et sans empiler d'indices : l'assise, la hauteur de bar (îlot, comptoir, « perchée à 66 cm ») et le mot de la collection. Leviers : « doit son nom à… », un trou qui appelle le mot (« couleur de châtaigne » pour marron, « ni noir ni blanc » pour gris, « à la façon de l'osier, ces tiges de saule »), un mot voisin non masqué et vrai (« velouté », « dans le sens du poil », « transparence », « replié »). Retirer les mots qui attirent la mauvaise réponse (« cognac », « anthracite », « cannage »).
+
+**Outillage (store tabouret)** : `_Scripts/tb_devinettes.py` (masquage, découpage des collections et des fiches en blocs, verdict ; `prep-fiches` pour les fiches), `_Scripts/chatgpt_devinette.mjs` (ChatGPT sur un Chrome dédié, port 9280, distinct des Chrome des autres sessions).
 
 ## 10. Definition of done
 
@@ -302,5 +305,5 @@ Méthode de Raji, donnée le 15/11/2026 : « si ChatGPT ne devine pas, le robot 
 - [ ] Le silo est dessiné (pilier → filles → produits + guides) et le maillage descendant est spécifié.
 - [ ] Le risque de cannibalisation collection/produit est traité ligne par ligne (titles différenciés, canoniques de variantes, filtres non indexables).
 - [ ] Zéro title ou meta contenant une promesse invérifiable.
-- [ ] Chaque texte de l'accueil et des collections passe le jeu des devinettes (§ 9 bis).
+- [ ] Chaque texte de l'accueil, des collections et des fiches produits passe le jeu des devinettes (§ 9 bis).
 - [ ] `Niches/<niche>/SEO — Carte mots-clés.md` écrit et daté ; la liste des pages à créer est remontée au cerveau qui construit le blueprint.
