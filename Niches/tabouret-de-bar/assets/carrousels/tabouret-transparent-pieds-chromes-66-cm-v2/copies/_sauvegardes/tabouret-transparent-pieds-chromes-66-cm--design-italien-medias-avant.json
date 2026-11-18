@@ -1,0 +1,97 @@
+{
+ "produit": "gid://shopify/Product/16374691856709",
+ "handle": "tabouret-de-bar-transparent-esprit-design-italien",
+ "date": "2026-11-18 15:38",
+ "medias": [
+  {
+   "id": "gid://shopify/MediaImage/76188080111941",
+   "alt": "Lot de 2 tabourets de bar transparents à pieds chromés sur fond blanc",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T21:36:29Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-transparent-pieds-chromes-66-cm-lot-de-2-01-cover-fond-blanc.jpg?v=1794605792"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76188080144709",
+   "alt": "Quatre tabourets de bar transparents devant un îlot",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T21:36:29Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-transparent-pieds-chromes-66-cm-lot-de-2-02-ilot-matin.jpg?v=1794605792"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76188080177477",
+   "alt": "Tabouret de bar transparent, assise à 66 cm",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T21:36:29Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-transparent-pieds-chromes-66-cm-lot-de-2-03-hauteur.jpg?v=1794605792"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76188080210245",
+   "alt": "Gros plan sur la coque en plastique transparent du tabouret de bar",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T21:36:29Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-transparent-pieds-chromes-66-cm-lot-de-2-04-macro-matiere.jpg?v=1794605792"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76188080243013",
+   "alt": "Pieds chromés et anneau repose-pieds du tabouret de bar transparent",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T21:36:29Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-transparent-pieds-chromes-66-cm-lot-de-2-05-tenue.jpg?v=1794605792"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76188080275781",
+   "alt": "Tabouret de bar transparent avec dossier et repose-pieds",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T21:36:29Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-transparent-pieds-chromes-66-cm-lot-de-2-06-confort.jpg?v=1794605792"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76188080308549",
+   "alt": "Dossier transparent du tabouret de bar",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T21:36:29Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-transparent-pieds-chromes-66-cm-lot-de-2-07-dossier.jpg?v=1794605792"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76188080341317",
+   "alt": "Cotes du tabouret de bar transparent",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T21:36:29Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-transparent-pieds-chromes-66-cm-lot-de-2-08-cotes.jpg?v=1794605792"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76188080374085",
+   "alt": "Avis client, tabouret de bar velours marron",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T21:36:29Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-transparent-pieds-chromes-66-cm-lot-de-2-09-avis-client.jpg?v=1794605792"
+   }
+  }
+ ]
+}
