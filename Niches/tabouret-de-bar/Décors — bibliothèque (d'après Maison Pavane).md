@@ -117,6 +117,28 @@ Décors écartés : les scènes de terrasse, de jardin et de bord de mer. Les sc
 | D6 | Bois foncé et suspensions bois (2e passage) : tabouret chenille terracotta 65 cm, lot de 4 (Temu 609759910563068), carrousel v2 fait par le PC | 2026-11-18 |
 | D7 | Carreaux ciment (2e passage) : tabouret transparent pieds noirs 65 cm (Temu 609855205152024), carrousel v2 fait par le PC | 2026-11-18 |
 | D8 | Enduit arrondi et zellige vert (2e passage) : tabouret pivotant velours gris profond à accoudoirs (Temu 601100684549472), carrousel v2 | 2026-11-18 |
+| D9 | Chêne vieilli et mosaïque anthracite : image 1 de la copie `tabouret-velours-tresse-creme-dore--blanc` | 2026-11-18 |
+| D10 | Zellige vert d'eau : image 1 de la copie `tabouret-velours-tresse-creme-dore--c-velours` | 2026-11-18 |
+| D11 | Blanc lumineux : image 1 de la copie `tabouret-velours-tresse-creme-dore--design-italien` | 2026-11-18 |
+| D12 | Blanc et trois globes : image 1 de la copie `tabouret-velours-vert-coque-losanges--c-reglable` | 2026-11-18 |
+| D13 | Chêne clair et chevrons : image 1 de la copie `tabouret-velours-vert-coque-losanges--c-verte` | 2026-11-18 |
+| D14 | Noir mat et noyer : image 1 de la copie `tabouret-velours-vert-coque-losanges--pivotant` | 2026-11-18 |
+| D15 | Taupe et cave à vin : image 1 de la copie `tabouret-velours-pivotant-noir--c-pivotante` | 2026-11-18 |
+| D16 | Îlot bleu ciel cannelé et marbre : image 1 de la copie `tabouret-velours-pivotant-noir--noir` | 2026-11-18 |
+| D17 | Terrazzo : image 1 de la copie `tabouret-coussins-tissu-vert--avec-dossier` | 2026-11-18 |
+| D18 | Marbre noir veiné : image 1 de la copie `tabouret-coussins-tissu-vert--c-verte` | 2026-11-18 |
+| D19 | Brique et bleu nuit : image 1 de la copie `tabouret-coussins-tissu-vert--reglable` | 2026-11-18 |
+| D20 | Bleu nuit et marbre blanc : image 1 de la copie `tabouret-tissu-lin-gris-clair--c-reglable` | 2026-11-18 |
+| D21 | Vert forêt laqué : image 1 de la copie `tabouret-tissu-lin-gris-clair--c-tissu` | 2026-11-18 |
+| D22 | Enduit beige et rotin : image 1 de la copie `tabouret-tissu-lin-gris-clair--gris` | 2026-11-18 |
+| D23 | Poutres et blanc chaulé : image 1 de la copie `tabouret-velours-bleu-dossier-haut--avec-dossier` | 2026-11-18 |
+| D24 | Pierre grise brute : image 1 de la copie `tabouret-velours-bleu-dossier-haut--bleu` | 2026-11-18 |
+| D25 | Damier beige : image 1 de la copie `tabouret-velours-bleu-dossier-haut--c-confortable` | 2026-11-18 |
+| D26 | Travertin et bois du soir : image 1 de la copie `tabouret-velours-gris-accoudoirs--c-avec-accoudoir` | 2026-11-18 |
+| D27 | Table haute de salle à manger : image 1 de la copie `tabouret-velours-gris-accoudoirs--reglable` | 2026-11-18 |
+| D1 | Cuisine sauge : image 1 de la copie `tabouret-simili-rouge-reglable--c-confortable` | 2026-11-18 |
+| D2 | Tasseaux noyer et travertin : image 1 de la copie `tabouret-simili-rouge-reglable--c-reglable` | 2026-11-18 |
+| D3 | Bois cannelé miel : image 1 de la copie `tabouret-simili-rouge-reglable--cuir` | 2026-11-18 |
 
 > [!important] Rotation des décors, ordre de Raji du 2026-11-16
 > Chaque nouveau carrousel prend un décor **pas encore attribué** dans ce tableau. On ne réutilise un décor que lorsque les 27 ont tous servi une fois. Le décor sert aux images 1 et 12 du carrousel, l'île et la scène d'avis. Les autres images sont sur fond blanc.
