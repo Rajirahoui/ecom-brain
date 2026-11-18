@@ -23,7 +23,7 @@ TETE_A = V2 / 'mannequin' / 'tete-A.png'
 MODELES = b003.T / 'v4femme' / 'modeles'
 PLANS = {'S01': [0, 120], 'S03': [187, 201, 215, 229, 243], 'S20': [1131, 1254]}
 PAROLE = {0, 120, 1131, 1254}
-ANCRE = {'S01': 120, 'S03': 187, 'S20': 1131}
+ANCRE = {'S01': 120, 'S03': 215, 'S20': 1131}   # S03 : 187 sortait la tête tournée vers la caméra -> ancre = 215 (profil juste)
 
 IDENTITE = (
     "2) the woman in this frame becomes OUR WOMAN, exactly the woman of the reference images: the same ordinary face (about 42 years "
@@ -67,6 +67,12 @@ def tete(p_img, sortie, marge=0.55):
     cv2.imwrite(str(sortie), bgr[max(0, y - m):y + hh + m, max(0, x - m):x + ww + m]); return True
 
 
+POSE_S03 = (" POSE, very important: exactly like the original woman in the first image, she is seen in PROFILE from her left side, "
+            "her head bowed, her eyes looking DOWN at the tip of her marker on the board, her mouth closed, concentrating on her "
+            "drawing; she never looks up, never turns towards the camera, never opens her mouth. The glowing drawing on the board "
+            "stays exactly the white lines of the first image: nothing coloured, nothing added. ")
+
+
 def prompt(k):
     pid = plan_de(k)
     if k == 1131:   # l'ancre de S20 = le mannequin A validé, seule la bouche se ferme
@@ -74,7 +80,7 @@ def prompt(k):
                 "before she starts talking; her face, eyes, eyebrows, hair, skin, light, colours, grain, framing and everything else stay "
                 "pixel-identical. Never waxy or plastic. No added text.")
     return (codex_cles.ENTETE + b003.K_DEBUT + IDENTITE + (BOUCHE if k in PAROLE else '') + LUMIERE + REFS
-            + (REF_ANCRE if k != ANCRE[pid] else '') + (CADRE_S03 if pid == 'S03' else '') + b003.K_FIN)
+            + (REF_ANCRE if k != ANCRE[pid] else '') + (CADRE_S03 + POSE_S03 if pid == 'S03' else '') + b003.K_FIN)
 
 
 def refs(k):
