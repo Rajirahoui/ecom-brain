@@ -1,0 +1,97 @@
+{
+ "produit": "gid://shopify/Product/16373511389509",
+ "handle": "tabouret-de-bar-noir-pliant-a-dossier-60-cm",
+ "date": "2026-11-18 15:36",
+ "medias": [
+  {
+   "id": "gid://shopify/MediaImage/76192349454661",
+   "alt": "Lot de 2 tabourets de bar pliants noirs avec dossier sur fond blanc",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:30:23Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-pliant-noir-dossier-60-cm-lot-de-2-01-cover-fond-blanc.jpg?v=1794612626"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76192349487429",
+   "alt": "Quatre tabourets de bar pliants noirs devant un îlot",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:30:23Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-pliant-noir-dossier-60-cm-lot-de-2-02-ilot-matin.jpg?v=1794612625"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76192349520197",
+   "alt": "Tabouret de bar pliant noir, assise à 60 cm",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:30:23Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-pliant-noir-dossier-60-cm-lot-de-2-03-hauteur.jpg?v=1794612626"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76192349552965",
+   "alt": "Gros plan sur l'assise noire veinée façon bois du tabouret de bar pliant",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:30:23Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-pliant-noir-dossier-60-cm-lot-de-2-04-macro-matiere.jpg?v=1794612625"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76192349585733",
+   "alt": "Pieds en croisillon et repose-pieds en acier du tabouret de bar pliant",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:30:23Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-pliant-noir-dossier-60-cm-lot-de-2-05-tenue.jpg?v=1794612626"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76192349618501",
+   "alt": "Tabouret de bar pliant avec dossier et repose-pieds",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:30:23Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-pliant-noir-dossier-60-cm-lot-de-2-06-confort.jpg?v=1794612625"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76192349651269",
+   "alt": "Tabouret de bar pliant replié à plat contre un mur",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:30:23Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-pliant-noir-dossier-60-cm-lot-de-2-07-dossier.jpg?v=1794612625"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76192349684037",
+   "alt": "Cotes du tabouret de bar pliant noir avec dossier",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:30:23Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-pliant-noir-dossier-60-cm-lot-de-2-08-cotes.jpg?v=1794612625"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76192349716805",
+   "alt": "Avis client, tabouret de bar velours marron",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:30:23Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-pliant-noir-dossier-60-cm-lot-de-2-09-avis-client.jpg?v=1794612625"
+   }
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "produit": "gid://shopify/Product/16373489729861",
+ "handle": "chaise-de-bar-en-rotin-cannage-bois-teinte-noyer",
+ "date": "2026-11-18 15:35",
+ "medias": [
+  {
+   "id": "gid://shopify/MediaImage/76191712117061",
+   "alt": "Lot de 2 chaises de bar à dossier en cannage et pieds en bois sur fond blanc",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:16:15Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-cannage-rotin-bois-66-cm-lot-de-2-01-cover-fond-blanc.jpg?v=1794611777"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76191712149829",
+   "alt": "Quatre chaises de bar en cannage devant un îlot",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:16:15Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-cannage-rotin-bois-66-cm-lot-de-2-02-ilot-matin.jpg?v=1794611777"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76191712182597",
+   "alt": "Chaise de bar en cannage, assise à 66 cm",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:16:15Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-cannage-rotin-bois-66-cm-lot-de-2-03-hauteur.jpg?v=1794611777"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76191712215365",
+   "alt": "Gros plan sur le dossier en cannage de rotin du chaise de bar",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:16:15Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-cannage-rotin-bois-66-cm-lot-de-2-04-macro-matiere.jpg?v=1794611778"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76191712248133",
+   "alt": "Pieds en bois et repose-pieds noir du chaise de bar en cannage",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:16:15Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-cannage-rotin-bois-66-cm-lot-de-2-05-tenue.jpg?v=1794611777"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76191712280901",
+   "alt": "Chaise de bar en cannage avec assise rembourrée et repose-pieds",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:16:15Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-cannage-rotin-bois-66-cm-lot-de-2-06-confort.jpg?v=1794611777"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76191712313669",
+   "alt": "Dossier en cannage du chaise de bar",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:16:15Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-cannage-rotin-bois-66-cm-lot-de-2-07-dossier.jpg?v=1794611777"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76191712346437",
+   "alt": "Cotes du chaise de bar en cannage et bois",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:16:15Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-cannage-rotin-bois-66-cm-lot-de-2-08-cotes.jpg?v=1794611777"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76191712379205",
+   "alt": "Avis client, chaise de bar velours marron",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:16:15Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-cannage-rotin-bois-66-cm-lot-de-2-09-avis-client.jpg?v=1794611777"
+   }
+  }
+ ]
+}
