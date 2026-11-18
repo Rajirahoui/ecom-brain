@@ -48,10 +48,10 @@ Les décors suivent la bibliothèque. D5 à D27 servent d'abord ; une fois les 2
 | 17 | `tabouret-scandinave-coque-blanche-69-cm` | 603735682040120 | D22 | en ligne (2026-11-18) |
 | 18 | `tabouret-acacia-rond-75-cm` | 604085990334732 | D23 | en ligne (2026-11-18) |
 | 19 | `tabouret-bois-assise-selle-reglable` | 601099666161500 | D24 | en ligne (2026-11-18) |
-| 20 | `tabouret-cannage-rotin-bois-66-cm` | 605638771992879 | D25 | en cours (lancé le 18-11) |
+| 20 | `tabouret-cannage-rotin-bois-66-cm` | 605638771992879 | D25 | en ligne (2026-11-18) |
 | 21 | `tabouret-pliant-effet-rotin-marron-80-cm` | 603357506816352 | D26 | en cours (lancé le 18-11) |
 | 22 | `tabouret-pliant-noir-dossier-60-cm` | 603446023411305 | D27 | en cours (lancé le 18-11) |
-| 23 | `tabouret-transparent-pieds-chromes-66-cm` | 603524406589858 | D1 | à faire |
+| 23 | `tabouret-transparent-pieds-chromes-66-cm` | 603524406589858 | D1 | en cours (lancé le 18-11) |
 | 24 | `tabouret-pliant-noir-haut-dossier-77-cm` | 604195763654611 | D2 | à faire |
 | 25 | `tabouret-osier-tresse-bois-lin-67-cm` | 606996266883677 | D11 | à faire |
 | 26 | `tabouret-exterieur-resine-tressee-acacia-100-cm` | 607013010521465 | D3 | à faire |

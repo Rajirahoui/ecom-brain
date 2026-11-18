@@ -7,7 +7,7 @@
 # Silhouette = masque de 06-profil.png, entière (pas de vérin à raccourcir). Panneau de 612 px, comme le scandinave.
 #
 # Masque : remplissage du fond depuis les coins, plus des points pris dans le fond enfermé (entre les pieds, le repose-pieds et l'assise) ;
-# près du sol, seul le bois saturé est gardé (pas l'ombre portée).
+# près du sol, seuls le bois saturé et les patins noirs sont gardés (pas l'ombre portée grise).
 #
 # Usage : [MASQUE=1] python3 guide_hauteurs.py <polices> <06-profil.png> <05-guide-hauteurs.png> <SOL> <SEAT> [x,y;x,y… points du fond enfermé] [seuil]
 #   SOL  = y du bas des pieds sur 06-profil.png ; SEAT = y du dessus de l'assise (coussin) sur 06-profil.png.
@@ -36,9 +36,13 @@ for y in range(H):
     for x in range(W):
         p = px[x, y]
         if y > SOL - 40:   # près du sol : le bois seul (saturé), pas l'ombre grise portée sous les pieds
-            if max(p) - min(p) > 40: mp[x, y] = 255
+            if max(p) - min(p) > 40 or max(p) < 90: mp[x, y] = 255   # bois saturé, ou patins noirs
         elif fp[x, y] != (255, 0, 255): mp[x, y] = 255
 m = m.filter(ImageFilter.MedianFilter(5))
+# Bande du sol : ouverture (érosion puis dilatation) pour retirer les fines pointes laissées par les patins des pieds
+# du fond, visibles entre les deux pieds proches sur le profil ; les pieds proches, larges, restent entiers.
+bande = m.crop((0, SOL - 60, W, H)).filter(ImageFilter.MinFilter(15)).filter(ImageFilter.MaxFilter(15))
+m.paste(bande, (0, SOL - 60))
 bb = m.getbbox(); TOP = bb[1]
 def silhouette(assise_cm):
     return m.crop((0, TOP, W, SOL + 1)), SEAT - TOP

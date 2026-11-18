@@ -32,8 +32,8 @@ REF3 = ("Use the 3 attached photos ONLY as product reference; ignore everything 
         "legs splaying outward to the floor.")
 PRODUIT = """THE PRODUCT, kept EXACTLY identical to the photos, do not redesign it:
 - FOLDING BACKLESS bar stool, always shown fully UNFOLDED and standing on its four feet: NO backrest, NO armrests, NO cushion, NO swivel, NO gas lift, NO central column, NO round footrest ring, NO wood;
-- the seat is a flat ROUND disc, about 30 cm across and about 3 cm thick, in moulded dark chocolate-brown resin: its top has a woven RATTAN-EFFECT basket-weave relief (flat strands woven over and under in a staggered pattern), its edge all around is wrapped in fine vertical ribs like rattan binding, and near one edge a curved carry-handle slot goes right through the seat, like photo 2;
-- the legs are slim round steel tubes, about 2 cm thick, lacquered dark metallic brown with a soft bronze sheen, like photos 1 and 3. Four legs in two pairs. Seen from the side, the two pairs CROSS IN A TALL X: on each side, one leg runs from under the back of the seat down to the front, the other from under the front of the seat down to the back, and they cross a little above mid-height, about 50 cm above the floor, where a small silver pivot rivet joins them. This is the folding mechanism: keep the X and the two pivot rivets exactly like the photos;
+- the seat is a flat ROUND disc, about 30 cm across and about 3 cm thick, in moulded dark chocolate-brown resin: its top has a woven RATTAN-EFFECT basket-weave relief (flat strands woven over and under in a staggered pattern), its rim all around is wrapped in short vertical bands, each about 1 cm wide and set side by side like rattan binding wound around the rim, perpendicular to the edge, and near one edge a curved carry-handle slot goes right through the seat, like photo 2;
+- the legs are SLIM round steel tubes, only about 1.5 cm thick (thin compared with the 30 cm seat), lacquered dark metallic brown with a soft bronze sheen, like photos 1 and 3. Four legs in two pairs. Seen from the side, the two pairs CROSS IN A TALL X: on each side, one leg runs from under the back of the seat down to the front, the other from under the front of the seat down to the back, and they cross a little above mid-height, about 50 cm above the floor, where a small silver pivot rivet joins them. This is the folding mechanism: keep the X and the two pivot rivets exactly like the photos;
 - the top of each leg is fixed under the seat near its edge; the seat sits flat on top of the X;
 - in each pair, the two legs are joined by ONE straight horizontal footrest bar of the same brown tube: TWO footrest bars in total, both running across the width of the stool, about 20 and 25 cm above the floor, one slightly higher than the other. At each footrest bar the legs bend slightly (a small kink) and their lower part splays outward to the floor, so the four feet stand wider apart than the seat;
 - four small black rubber caps on the feet;
@@ -54,9 +54,10 @@ Interior only. No window showing the outside, no glazed door, no balcony, no gar
 No human or human-like figure in any frame, poster or object. No wine, beer or spirits bottle. No food on plates.
 No text, no logo, no watermark, no person.
 """ + FINI
-PRISE = ("- The wall socket on the backsplash is FRENCH: a square white plate with a round recessed face, exactly two round holes "
-         "side by side and ONE small round earth pin sticking out ABOVE them, and nothing else: no dot or pin between the holes, "
-         "no pin below the holes, no metal clips at the top, bottom or sides (that would be a German socket).")
+PRISE = ("- The wall socket on the backsplash is a FRENCH socket, seen from the front: a square white plate with a round recessed white "
+         "face; inside it, exactly two round holes side by side on a horizontal line, and ONE single small round metal earth pin sticking "
+         "out at the TOP of the round face (12 o'clock). The bottom of the round face (6 o'clock) is EMPTY: no pin, no clip, no dot. "
+         "No dot between the holes, no clips at the sides. A German Schuko socket (metal earth clips at the top AND the bottom) is WRONG.")
 
 T = {}
 T['01-ilot-deux-tabourets'] = f"""{REF3}
@@ -103,13 +104,13 @@ COMPOSITION
 {PRODUIT}
 
 {REGLES}"""
-T['04-macro-rotin'] = """Use the 2 attached photos ONLY as material reference: supplier close-ups of the stool's round seat (photo 1: the woven top, the carry-handle slot and the ribbed edge; photo 2: closer, the woven strands). Look at its surface: moulded resin with a woven rattan-effect relief, flat strands about 1 cm wide woven over and under in a staggered basket-weave, each strand with fine lengthwise grooves like real rattan, dark chocolate brown with slightly lighter brown on the raised strands; the edge of the seat is wrapped in fine vertical ribs. That is the exact material and color to show.
+T['04-macro-rotin'] = """Use the 2 attached photos ONLY as material reference: supplier close-ups of the stool's round seat (photo 1: the woven top, the carry-handle slot and the ribbed edge; photo 2: closer, the woven strands). Look at its surface: moulded resin with a woven rattan-effect relief, flat strands about 1 cm wide woven over and under in a staggered basket-weave, each strand with fine lengthwise grooves like real rattan, dark chocolate brown with slightly lighter brown on the raised strands; the rim of the seat is wrapped in short vertical bands, about 1 cm wide, side by side, each band running from the top surface down over the rim, perpendicular to the edge, separated by small grooves, like rattan binding wound around it. That is the exact material and color to show.
 
 Create ONE ultra-realistic macro photograph, square 1:1, of this seat surface alone.
 
 COMPOSITION
 - The seat surface fills almost the whole frame. No legs, no background, no object.
-- The woven top fills the upper two thirds, its strands running across it. Its curved front edge, wrapped in fine vertical ribs, crosses the frame diagonally, from the lower left to the right edge, about one third from the bottom; below that edge, the ribbed rim turns away into soft shadow; the very bottom corner fades into a soft neutral shadow.
+- The woven top fills the upper two thirds, its strands running across it. Its curved front edge crosses the frame diagonally, from the lower left to the right edge, about one third from the bottom; below that edge, the rim turns down: it shows the short vertical bands wound around it, each band PERPENDICULAR to the edge, like the lower part of photo 1, NOT smooth, NOT lines running along the edge; then it turns away into soft shadow; the very bottom corner fades into a soft neutral shadow.
 - Macro lens, shallow depth of field: the edge and the weave near it are sharp, the far part of the seat melts into blur. Soft directional light from the upper left, raking across the weave so every strand casts a tiny shadow.
 
 THE MATERIAL
@@ -138,7 +139,8 @@ T['07-gros-plan-assise'] = f"""{REF3}
 Create ONE ultra-realistic close-up studio photograph, square 1:1, of the TOP of the folding bar stool: the round woven seat.
 
 COMPOSITION
-- Seamless pure white background. Close crop: the round seat with its woven rattan-effect top, its ribbed edge and its curved carry-handle slot, and the top part of the slim brown legs fixed under it, down to just above the pivot rivets at the bottom edge.
+- Seamless pure white background. Close crop: the round seat with its woven rattan-effect top, its ribbed edge and its curved carry-handle slot, and the top part of the slim brown legs fixed under it, going out of the bottom edge.
+- Just under the seat the slim legs come down almost vertically, close to the edge of the seat, nearly parallel. They cross much lower, about 28 cm under the seat, OUTSIDE this close-up: no crossing and no rivet in this image, only the straight upper parts of the legs.
 - The stool is to the RIGHT of center and cut by the RIGHT edge of the image; its left side is fully visible with white space on the left.
 - The seat top seen as a wide ellipse, its back edge about 15% from the top, its front edge about 45% from the top; the carry-handle slot near the far edge of the seat.
 - Turned very slightly to the left; camera above the seat, looking down at about 30 degrees. 100 mm lens, f/8. Soft studio light.

@@ -5,6 +5,7 @@
 # (coque, coussin, anneau chromé, pieds en hêtre) sont remplacés par leur équivalent pour ce tabouret : dossier en cannage
 # dans un cadre en noyer, tenu par deux tiges noires, assise rembourrée beige, piètement en contreplaqué cintré, cadre repose-pieds noir.
 # D25 a un comptoir (enduit blanc cassé) : composition du gabarit, les tabourets devant le comptoir.
+# Fond 12, essai 2 : prise décrite plus précisément et coussin « fin » rappelé (l'essai 1 avait une prise ambiguë et des coussins épais).
 # Hauteur du comptoir 93 cm : assise fixe 66 cm + 27 cm, au milieu du plan conseillé de la fiche (90 à 96 cm).
 from pathlib import Path
 P = Path(__file__).resolve().parent.parent / 'prompts'
@@ -203,7 +204,8 @@ COMPOSITION
 - Exactly TWO identical bar stools in front of the plastered counter, FAR APART: the left stool entirely inside the LEFT 30% of the image, the right stool entirely inside the RIGHT 30% of the image, both fully visible, nothing cropped. The stools are smaller in the frame, about 55% of the image height.
 - Each stool turned about 30 degrees toward the center.
 - The CENTER of the image, the middle 40% of the width, shows only the plaster front of the counter, its worktop edge, the off-white cabinets and the dark wood shelves behind, and the checkerboard floor: no stool, no part of a stool, and no object on the worktop there.
-- The French wall socket stays on the plaster front of the counter, upright, just under the worktop, next to the left stool.
+- The French wall socket stays on the plaster front of the counter, upright, just under the worktop, next to the left stool, clearly readable: a square white plate, a round recessed face, exactly TWO round holes side by side in its middle and ONE short round metal earth pin sticking out ABOVE them at 12 o'clock; nothing between the two holes, nothing at 6 o'clock, no clips on the sides.
+- The seat cushions are THIN, about 4 cm, with softly rounded edges, like photo 1: not thick, not puffy.
 - Camera at seat height, facing the counter, about 3.5 m away, 28 mm lens, f/5.6. Top edge of the worktop about one third from the top. Floor in the lower quarter.
 
 {DECOR}
