@@ -65,6 +65,20 @@ Les décors suivent la bibliothèque. D5 à D27 servent d'abord ; une fois les 2
 
 Le 18-11 au matin, le PC Windows a repris le lot par la FIN de la liste (30, 29, 28, 27) pendant que le Mac continuait dans l'ordre (22, 23, 24, 25). Avant de lancer un modèle : relire ce tableau après la synchro et ne prendre qu'une ligne « à faire ». Une ligne « en cours sur le PC » ou « en cours » appartient à l'autre machine.
 
-## Copies
+## Copies (95, phase lancée le 18-11)
 
-À faire après les 30 originaux (registre : `fiches-produits/_copies.md`).
+Chaque copie garde les images 2 à 12 de son original (en ligne) et reçoit une image 1 neuve : même mise en page, autre décor de la rotation (D9 et suivants après le pivotant gris en D8, jamais le décor de l'original). Décor attribué à chaque copie : `_copies-v2.tsv` (même dossier). Brief des agents : `_brief-agent-copies-v2.md`.
+
+Partage Mac / PC : un groupe = une ligne. Ne prendre qu'un groupe « à faire », le marquer « en cours sur le PC » ou « sur le Mac » et pousser AVANT de lancer. Le PC prend par la fin s'il s'y met. Le groupe 9 contient les copies du pivotant gris : il attend la ligne 31.
+
+| Groupe | Copies (n°) | Originaux | État |
+|---|---|---|---|
+| 1 | 1 à 11 | `tabouret-velours-tresse-creme-dore`, `tabouret-velours-vert-coque-losanges`, `tabouret-velours-pivotant-noir`, `tabouret-coussins-tissu-vert` | en cours sur le Mac (lancé le 18-11) |
+| 2 | 12 à 22 | `tabouret-tissu-lin-gris-clair`, `tabouret-velours-bleu-dossier-haut`, `tabouret-velours-gris-accoudoirs`, `tabouret-simili-rouge-reglable` | en cours sur le Mac (lancé le 18-11) |
+| 3 | 23 à 32 | `tabouret-industriel-noir-bois-sans-dossier`, `tabouret-velours-pivotant-marron`, `tabouret-bois-simili-blanc-scandinave`, `tabouret-plastique-noir-ajoure-65-cm` | en cours sur le Mac (lancé le 18-11) |
+| 4 | 33 à 42 | `tabouret-velours-noir-accoudoirs-60-cm`, `tabouret-coque-tissu-beige`, `tabouret-simili-noir-dossier-ajoure`, `tabouret-metal-noir-empilable-76-cm-lot-4` | à faire |
+| 5 | 43 à 55 | `tabouret-rotin-naturel-66-cm`, `tabouret-simili-gris-chrome-accoudoirs`, `tabouret-velours-bordeaux-reglable`, `tabouret-simili-cuir-marron` | à faire |
+| 6 | 56 à 65 | `tabouret-industriel-carre-sans-dossier-lot-4`, `tabouret-scandinave-coque-blanche-69-cm`, `tabouret-acacia-rond-75-cm`, `tabouret-bois-assise-selle-reglable` | à faire |
+| 7 | 66 à 75 | `tabouret-cannage-rotin-bois-66-cm`, `tabouret-pliant-effet-rotin-marron-80-cm`, `tabouret-pliant-noir-dossier-60-cm`, `tabouret-transparent-pieds-chromes-66-cm` | à faire |
+| 8 | 76 à 84 | `tabouret-pliant-noir-haut-dossier-77-cm`, `tabouret-osier-tresse-bois-lin-67-cm`, `tabouret-exterieur-resine-tressee-acacia-100-cm`, `tabouret-pliant-noir-80-cm` | à faire |
+| 9 | 85 à 95 | `tabouret-velours-bleu-canard-reglable`, `tabouret-chenille-terracotta-65-cm-lot-4`, `tabouret-transparent-pieds-noirs-65-cm`, `tabouret-velours-pivotant-gris` | à faire |
