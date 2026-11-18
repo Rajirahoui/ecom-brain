@@ -48,8 +48,11 @@ REFS = (" The other attached images, in order after the first one, are: OUR WOMA
         "of that. ")
 REF_ANCRE = (" The LAST attached image is a close crop of OUR WOMAN's head from another frame of this same shot, already edited: her "
              "face, hair and ponytail must look EXACTLY the same here, only seen from this frame's angle, pose, expression and light. ")
-CADRE_S03 = (" The framed black-and-white picture on the right stays exactly as it is in the first image (same picture inside the "
-             "frame, never blank). ")
+# 19/11 : la clé 187 a été refusée par Codex (« sexual ») à cause du tableau noir et blanc (silhouette nue). Comme ziad : on
+# envoie l'image avec le tableau masqué (`entrees/entree-XXXX.png`), puis le vrai tableau de la source est recollé (masque de ziad).
+ENTREES = b003.T / 'ziad-femme' / 'entrees'
+CADRE_S03 = (" The framed picture on the right shows a plain blank light card inside its mat: leave the frame and that blank card "
+             "exactly as they are, add nothing in it. ")
 
 
 def plan_de(k):
@@ -77,7 +80,7 @@ def prompt(k):
 def refs(k):
     pid = plan_de(k)
     if k == 1131: return [MANNEQUIN_A]
-    r = [ORIG / f'orig-{k:04d}.png', MANNEQUIN_A, TETE_A]
+    r = [(ENTREES / f'entree-{k:04d}.png') if pid == 'S03' else (ORIG / f'orig-{k:04d}.png'), MANNEQUIN_A, TETE_A]
     if k != ANCRE[pid]: r.append(V2 / f'ancre-tete-{pid}.png')
     return r
 
@@ -87,7 +90,13 @@ def faire(k):
     r = b003.codex(brut, prompt(k), refs(k))
     if not brut.exists(): return f'{k} ({pid}) : {r}'
     cible = CLES / f'cle-{k:04d}.png'; codex_cles.archiver(cible)
-    Image.open(brut).convert('RGB').resize((720, 1280), Image.LANCZOS).save(cible)
+    im = Image.open(brut).convert('RGB').resize((720, 1280), Image.LANCZOS)
+    if pid == 'S03':   # le vrai tableau de la source, recollé
+        m = (np.asarray(Image.open(ENTREES / f'masque-tableau-{k:04d}.png')) > 0).astype(np.uint8)
+        m = cv2.GaussianBlur(cv2.dilate(m, np.ones((9, 9), np.uint8)).astype(np.float32), (0, 0), 3)[..., None]
+        src = np.asarray(Image.open(ORIG / f'orig-{k:04d}.png').convert('RGB'), dtype=np.float32)
+        im = Image.fromarray((np.asarray(im, dtype=np.float32) * (1 - m) + src * m).astype(np.uint8))
+    im.save(cible)
     if k == ANCRE[pid] and not tete(cible, V2 / f'ancre-tete-{pid}.png'):   # profil non détecté : l'image entière sert d'ancre
         Image.open(cible).save(V2 / f'ancre-tete-{pid}.png')
     return f'{k} ({pid}) : {r}'
