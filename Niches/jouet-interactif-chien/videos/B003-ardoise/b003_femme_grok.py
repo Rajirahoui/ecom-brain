@@ -14,11 +14,18 @@ import b003v4_femme as v4
 import b003
 
 ZF = b003.T / 'ziad-femme'
-b003.CLES, b003.CLIPS = ZF / 'cles', ZF / 'clips'
-v4.SORTIE = ICI / 'B003-version-finale-femme.mp4'
-v4.PERSONNE_F = (" Same woman in every frame: same face with green-blue eyes and light freckles, same honey-blond hair in a high "
-                 "ponytail, small pearl stud earrings, same royal-blue long-sleeve top, same watch and ring; a woman's hands with five "
-                 "fingers; her face keeps its shape while she moves, no morphing.")
+# v2 (18/11 23h50) : mannequin A, femme ordinaire créée dans la vraie scène (Raji : « la A parfait »)
+V2 = ZF / 'v2'
+b003.CLES, b003.CLIPS = V2 / 'cles', V2 / 'clips'
+v4.SORTIE = ICI / 'B003-version-finale-femme-v2.mp4'
+FEMME_A = ("an ordinary woman about 42 years old, not a model, with a round soft face, light freckles, fine lines and little make-up, "
+           "honey-blond hair in a casual, slightly messy high ponytail with flyaway strands, in a blue long-sleeve top")
+b003.PLANS = [(p[0], p[1], p[2], p[3], p[4], p[5].replace(v4.FEMME, FEMME_A)) if p[0] in PLANS_F else p
+              for PLANS_F in [('S01', 'S03', 'S20')] for p in b003.PLANS]
+v4.PERSONNE_F = (" Same ordinary woman in every frame: the same round soft face with light freckles and fine lines, the same "
+                 "honey-blond messy high ponytail with flyaway strands, small pearl stud earrings, the same blue long-sleeve top, watch "
+                 "and ring; real skin with pores, never smooth, waxy or doll-like; her face keeps its shape while she moves, no morphing. "
+                 "The light on her face stays exactly that of the reference frames, with the same phone-video softness and grain.")
 PLANS = ['S01', 'S03', 'S20']
 MAINS = ['S04', 'S05', 'S06', 'S10', 'S11']   # b003_mains_femme.py : vraies mains de la dame, sans IA
 
