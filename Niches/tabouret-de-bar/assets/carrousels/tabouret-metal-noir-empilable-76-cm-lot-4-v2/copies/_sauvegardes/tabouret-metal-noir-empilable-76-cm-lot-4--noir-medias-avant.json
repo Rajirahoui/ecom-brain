@@ -1,0 +1,97 @@
+{
+ "produit": "gid://shopify/Product/16373506998597",
+ "handle": "tabouret-de-bar-noir-empilable-assise-a-poignee",
+ "date": "2026-11-18 18:19",
+ "medias": [
+  {
+   "id": "gid://shopify/MediaImage/76187637711173",
+   "alt": "Lot de 4 tabourets de bar en métal noir empilables sur fond blanc",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T21:02:42Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-metal-noir-empilable-76-cm-lot-de-4-01-cover-fond-blanc.jpg?v=1794603764"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76187637743941",
+   "alt": "Quatre tabourets de bar industriels en métal noir devant un îlot",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T21:02:42Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-metal-noir-empilable-76-cm-lot-de-4-02-ilot-matin.jpg?v=1794603764"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76187637776709",
+   "alt": "Tabouret de bar en métal noir, assise à 76 cm",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T21:02:42Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-metal-noir-empilable-76-cm-lot-de-4-03-hauteur.jpg?v=1794603764"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76187637809477",
+   "alt": "Gros plan sur l'assise carrée en métal noir et sa poignée",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T21:02:42Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-metal-noir-empilable-76-cm-lot-de-4-04-macro-matiere.jpg?v=1794603764"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76187637842245",
+   "alt": "Pieds, barreaux et patins du tabouret de bar en métal noir",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T21:02:42Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-metal-noir-empilable-76-cm-lot-de-4-05-tenue.jpg?v=1794603764"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76187637875013",
+   "alt": "Tabouret de bar industriel avec renfort en X et repose-pieds",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T21:02:42Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-metal-noir-empilable-76-cm-lot-de-4-06-confort.jpg?v=1794603764"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76187637907781",
+   "alt": "Tabourets de bar en métal noir empilés",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T21:02:42Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-metal-noir-empilable-76-cm-lot-de-4-07-dossier.jpg?v=1794603765"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76187637940549",
+   "alt": "Cotes du tabouret de bar en métal noir",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T21:02:42Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-metal-noir-empilable-76-cm-lot-de-4-08-cotes.jpg?v=1794603764"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76187637973317",
+   "alt": "Avis client, tabouret de bar velours marron",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T21:02:42Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-metal-noir-empilable-76-cm-lot-de-4-09-avis-client.jpg?v=1794603764"
+   }
+  }
+ ]
+}

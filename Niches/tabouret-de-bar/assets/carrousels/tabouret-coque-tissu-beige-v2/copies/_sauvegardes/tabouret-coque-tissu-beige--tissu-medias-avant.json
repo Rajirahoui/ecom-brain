@@ -1,0 +1,97 @@
+{
+ "produit": "gid://shopify/Product/16373494186309",
+ "handle": "tabouret-de-bar-en-tissu-beige-a-dossier-coquille",
+ "date": "2026-11-18 18:19",
+ "medias": [
+  {
+   "id": "gid://shopify/MediaImage/76170125836613",
+   "alt": "Lot de 2 tabourets de bar beige en tissu sur fond blanc",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-12T23:45:53Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-beige-tissu-reglable-lot-de-2-01-cover-fond-blanc.jpg?v=1794527155"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76170125869381",
+   "alt": "Quatre tabourets de bar beige rangés devant un îlot de cuisine",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-12T23:45:53Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-beige-tissu-reglable-lot-de-2-02-ilot-matin.jpg?v=1794527155"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76170125902149",
+   "alt": "Tabouret de bar beige, assise réglable de 63 à 85 cm",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-12T23:45:53Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-beige-tissu-reglable-lot-de-2-03-hauteur.jpg?v=1794527155"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76170125934917",
+   "alt": "Main sur l'assise en tissu beige du tabouret de bar",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-12T23:45:53Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-beige-tissu-reglable-lot-de-2-04-macro-matiere.jpg?v=1794527155"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76170125967685",
+   "alt": "Vérin à gaz et socle de 41,5 cm du tabouret de bar, 120 kg",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-12T23:45:53Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-beige-tissu-reglable-lot-de-2-05-tenue.jpg?v=1794527155"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76170126000453",
+   "alt": "Tabouret de bar beige à coque enveloppante, manette et repose-pieds",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-12T23:45:53Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-beige-tissu-reglable-lot-de-2-06-confort.jpg?v=1794527155"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76170126033221",
+   "alt": "Dossier coquille de 45 cm du tabouret de bar beige",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-12T23:45:53Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-beige-tissu-reglable-lot-de-2-07-dossier.jpg?v=1794527155"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76170126065989",
+   "alt": "Cotes du tabouret de bar beige en tissu",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-12T23:45:53Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-beige-tissu-reglable-lot-de-2-08-cotes.jpg?v=1794527155"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76170126098757",
+   "alt": "Avis client, tabouret de bar velours marron",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-12T23:45:53Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-beige-tissu-reglable-lot-de-2-09-avis-client.jpg?v=1794527155"
+   }
+  }
+ ]
+}

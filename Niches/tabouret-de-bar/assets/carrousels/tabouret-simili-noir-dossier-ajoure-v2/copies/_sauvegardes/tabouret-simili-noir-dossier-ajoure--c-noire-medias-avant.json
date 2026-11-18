@@ -1,0 +1,97 @@
+{
+ "produit": "gid://shopify/Product/16373525676357",
+ "handle": "chaise-de-bar-noire-reglable-dossier-ajoure",
+ "date": "2026-11-18 18:19",
+ "medias": [
+  {
+   "id": "gid://shopify/MediaImage/76170373497157",
+   "alt": "Lot de 2 tabourets de bar noirs en simili cuir sur fond blanc",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T00:08:56Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-noir-simili-cuir-reglable-lot-de-2-01-cover-fond-blanc.jpg?v=1794528538"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76170373529925",
+   "alt": "Quatre tabourets de bar noirs rangés devant un îlot de cuisine",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T00:08:56Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-noir-simili-cuir-reglable-lot-de-2-02-ilot-matin.jpg?v=1794528539"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76170373562693",
+   "alt": "Tabouret de bar noir, assise réglable de 61,5 à 83,5 cm",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T00:08:56Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-noir-simili-cuir-reglable-lot-de-2-03-hauteur.jpg?v=1794528539"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76170373595461",
+   "alt": "Simili cuir anthracite du tabouret de bar nettoyé à l'éponge",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T00:08:56Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-noir-simili-cuir-reglable-lot-de-2-04-macro-matiere.jpg?v=1794528539"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76170373628229",
+   "alt": "Vérin à gaz et socle de 41,5 cm du tabouret de bar noir",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T00:08:56Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-noir-simili-cuir-reglable-lot-de-2-05-tenue.jpg?v=1794528539"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76170373660997",
+   "alt": "Tabouret de bar noir à dossier ajouré, manette et repose-pieds",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T00:08:56Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-noir-simili-cuir-reglable-lot-de-2-06-confort.jpg?v=1794528539"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76170373693765",
+   "alt": "Dossier ajouré de 25 cm du tabouret de bar noir",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T00:08:56Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-noir-simili-cuir-reglable-lot-de-2-07-dossier.jpg?v=1794528539"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76170373726533",
+   "alt": "Cotes du tabouret de bar noir en simili cuir",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T00:08:56Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-noir-simili-cuir-reglable-lot-de-2-08-cotes.jpg?v=1794528539"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76170373759301",
+   "alt": "Avis client, tabouret de bar velours marron",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T00:08:56Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-noir-simili-cuir-reglable-lot-de-2-09-avis-client.jpg?v=1794528539"
+   }
+  }
+ ]
+}

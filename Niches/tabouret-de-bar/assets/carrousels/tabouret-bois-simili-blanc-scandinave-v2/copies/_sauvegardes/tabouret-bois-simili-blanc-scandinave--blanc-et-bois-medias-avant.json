@@ -1,0 +1,97 @@
+{
+ "produit": "gid://shopify/Product/16373489533253",
+ "handle": "tabouret-de-bar-blanc-et-bois-scandinave-65-cm",
+ "date": "2026-11-18 18:19",
+ "medias": [
+  {
+   "id": "gid://shopify/MediaImage/76185561563461",
+   "alt": "Lot de 2 chaises de bar scandinaves en bois et simili cuir blanc sur fond blanc",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T15:43:42Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-bois-simili-blanc-scandinave-lot-de-2-01-cover-fond-blanc.jpg?v=1794584624"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76185561596229",
+   "alt": "Quatre chaises de bar scandinaves blancs devant un îlot",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T15:43:42Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-bois-simili-blanc-scandinave-lot-de-2-02-ilot-matin.jpg?v=1794584625"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76185561628997",
+   "alt": "Chaise de bar scandinave, assise à 65 cm",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T15:43:42Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-bois-simili-blanc-scandinave-lot-de-2-03-hauteur.jpg?v=1794584624"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76185561661765",
+   "alt": "Gros plan sur l'assise en simili cuir blanc du chaise de bar scandinave",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T15:43:42Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-bois-simili-blanc-scandinave-lot-de-2-04-macro-matiere.jpg?v=1794584624"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76185561694533",
+   "alt": "Pieds en bois et repose-pieds du chaise de bar scandinave",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T15:43:42Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-bois-simili-blanc-scandinave-lot-de-2-05-tenue.jpg?v=1794584624"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76185561727301",
+   "alt": "Chaise de bar scandinave avec assise et dossier rembourrés",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T15:43:42Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-bois-simili-blanc-scandinave-lot-de-2-06-confort.jpg?v=1794584625"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76185561760069",
+   "alt": "Dossier rembourré du chaise de bar scandinave blanc",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T15:43:42Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-bois-simili-blanc-scandinave-lot-de-2-07-dossier.jpg?v=1794584624"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76185561792837",
+   "alt": "Cotes du chaise de bar scandinave en bois et blanc",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T15:43:42Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-bois-simili-blanc-scandinave-lot-de-2-08-cotes.jpg?v=1794584624"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76185561825605",
+   "alt": "Avis client, chaise de bar velours marron",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T15:43:42Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-bois-simili-blanc-scandinave-lot-de-2-09-avis-client.jpg?v=1794584624"
+   }
+  }
+ ]
+}

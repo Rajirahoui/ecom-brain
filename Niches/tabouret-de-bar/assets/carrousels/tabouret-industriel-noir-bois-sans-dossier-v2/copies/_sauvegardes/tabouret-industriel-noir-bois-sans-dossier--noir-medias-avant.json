@@ -1,0 +1,97 @@
+{
+ "produit": "gid://shopify/Product/16373506834757",
+ "handle": "tabouret-de-bar-noir-industriel-rond-71-cm",
+ "date": "2026-11-18 18:20",
+ "medias": [
+  {
+   "id": "gid://shopify/MediaImage/76184157028677",
+   "alt": "Lot de 2 tabourets de bar industriels noir et bois vieilli sur fond blanc",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T14:40:42Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-industriel-noir-et-bois-lot-de-2-01-cover-fond-blanc.jpg?v=1794580845"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76184157061445",
+   "alt": "Quatre tabourets de bar sans dossier rangés devant un îlot",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T14:40:42Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-industriel-noir-et-bois-lot-de-2-02-ilot-matin.jpg?v=1794580844"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76184157094213",
+   "alt": "Tabouret de bar industriel, assise à 71 cm",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T14:40:42Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-industriel-noir-et-bois-lot-de-2-03-hauteur.jpg?v=1794580844"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76184157126981",
+   "alt": "Gros plan sur l'assise décor bois vieilli du tabouret de bar",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T14:40:42Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-industriel-noir-et-bois-lot-de-2-04-macro-matiere.jpg?v=1794580844"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76184157159749",
+   "alt": "Pieds en acier noir et patins du tabouret de bar industriel",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T14:40:42Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-industriel-noir-et-bois-lot-de-2-05-tenue.jpg?v=1794580845"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76184157192517",
+   "alt": "Tabouret de bar sans dossier avec double repose-pieds",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T14:40:42Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-industriel-noir-et-bois-lot-de-2-06-confort.jpg?v=1794580844"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76184157225285",
+   "alt": "Tabouret de bar industriel glissé sous le plan de travail",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T14:40:42Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-industriel-noir-et-bois-lot-de-2-07-dossier.jpg?v=1794580845"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76184157258053",
+   "alt": "Cotes du tabouret de bar industriel noir et bois",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T14:40:42Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-industriel-noir-et-bois-lot-de-2-08-cotes.jpg?v=1794580844"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76184157290821",
+   "alt": "Avis client, tabouret de bar velours marron",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T14:40:42Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-industriel-noir-et-bois-lot-de-2-09-avis-client.jpg?v=1794580844"
+   }
+  }
+ ]
+}
