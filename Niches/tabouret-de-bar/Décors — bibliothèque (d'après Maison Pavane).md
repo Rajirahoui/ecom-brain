@@ -102,6 +102,7 @@ Décors écartés : les scènes de terrasse, de jardin et de bord de mer. Les sc
 | D24 | Pierre grise brute : tabouret bois assise selle réglable (Temu 601099666161500), carrousel v2 | 2026-11-18 |
 | D25 | Damier beige : tabouret cannage rotin et bois 66 cm (Temu 605638771992879), carrousel v2 | 2026-11-18 |
 | D26 | Travertin et bois du soir : tabouret pliant effet rotin marron 80 cm (Temu 603357506816352), carrousel v2 | 2026-11-18 |
+| D27 | Table haute de salle à manger : tabouret pliant noir à dossier 60 cm (Temu 603446023411305), carrousel v2 | 2026-11-18 |
 
 > [!important] Rotation des décors, ordre de Raji du 2026-11-16
 > Chaque nouveau carrousel prend un décor **pas encore attribué** dans ce tableau. On ne réutilise un décor que lorsque les 27 ont tous servi une fois. Le décor sert aux images 1 et 12 du carrousel, l'île et la scène d'avis. Les autres images sont sur fond blanc.

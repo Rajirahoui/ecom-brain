@@ -1,3 +1,5 @@
+# NON UTILISÉ pour ce modèle (Temu 603446023411305) : ses 2 avis sont des notes sans texte, l'image 12 est 12-situation.png.
+# Copie du kit du gris gardée pour mémoire ; l'avis cité plus bas est celui du gris.
 # Carte d'avis posée sur le fond de l'image 12.
 # Avis réel de CE modèle, Temu 601099657140716, avis n° 1 de refs/temu-601099657140716/avis.json :
 # « reçu très rapidement , j'en ais déjà acheté 4 et je suis très satisfaite de mon achat, pour le prix ils sont très beaux, le tissu est joli

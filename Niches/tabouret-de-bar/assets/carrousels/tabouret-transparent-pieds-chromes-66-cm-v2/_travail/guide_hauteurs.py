@@ -1,16 +1,17 @@
-# Guide « quelle hauteur d'assise » pour le tabouret de bar cannage et bois teinte noyer, assise FIXE à 66 cm (Temu 605638771992879).
-# Copie de ../../tabouret-scandinave-coque-blanche-69-cm-v2/_travail/guide_hauteurs.py (elle-même copie du gris), cas « hauteur fixe »
-# du brief du 17-11 : un seul panneau, recentré sur la planche, celui du plan qui va avec l'assise. 66 cm + 25 à 30 cm = un plan de 91 à 96 cm.
-# Panneau « Îlot de cuisine, plan de 90 à 96 cm » : le plan conseillé de la fiche (fiches-produits/tabouret-cannage-rotin-bois-66-cm.json,
-# « Plan conseillé|90 à 96 cm », puce « Assise à 66 cm, pour un plan de 90 à 96 cm »), pour que la page ne dise pas deux choses,
-# comme le scandinave et le simili marron. Comptoir dessiné à 93 cm (27 cm d'écart, au milieu de la règle). Pas de table haute de 105 cm (39 cm).
-# Silhouette = masque de 06-profil.png, entière (pas de vérin à raccourcir). Panneau de 612 px, comme le scandinave.
+# Guide « quelle hauteur d'assise » pour le tabouret de bar transparent à pieds chromés, assise FIXE à 66 cm (Temu 603524406589858).
+# Copie de ../../tabouret-cannage-rotin-bois-66-cm-v2/_travail/guide_hauteurs.py (même assise fixe à 66 cm, même plan conseillé
+# de 90 à 96 cm dans la fiche), cas « hauteur fixe » du brief du 17-11 : un seul panneau, recentré sur la planche.
+# 66 cm + 25 à 30 cm = un plan de 91 à 96 cm. Panneau « Îlot de cuisine, plan de 90 à 96 cm » : le plan conseillé de la fiche
+# (fiches-produits/tabouret-transparent-pieds-chromes-66-cm.json, « Plan conseillé|90 à 96 cm », puce « Assise à 66 cm, pour un
+# plan de 90 à 96 cm »), pour que la page ne dise pas deux choses. Comptoir dessiné à 93 cm (27 cm d'écart). Pas de table haute.
+# Silhouette = masque de 06-profil.png, entière (pas de vérin à raccourcir). Panneau de 612 px, comme le cannage.
 #
-# Masque : remplissage du fond depuis les coins, plus des points pris dans le fond enfermé (entre les pieds, le repose-pieds et l'assise) ;
-# près du sol, seuls le bois saturé et les patins noirs sont gardés (pas l'ombre portée grise).
+# Masque : remplissage du fond depuis les coins, plus des points pris dans le fond enfermé (entre les pieds, l'anneau et l'assise) ;
+# près du sol, seuls le chrome et les patins noirs sont gardés (pas l'ombre portée grise).
+# Coque transparente : l'intérieur de la coque est presque blanc, comme le fond. Voir TRANSPARENT plus bas.
 #
 # Usage : [MASQUE=1] python3 guide_hauteurs.py <polices> <06-profil.png> <05-guide-hauteurs.png> <SOL> <SEAT> [x,y;x,y… points du fond enfermé] [seuil]
-#   SOL  = y du bas des pieds sur 06-profil.png ; SEAT = y du dessus de l'assise (coussin) sur 06-profil.png.
+#   SOL  = y du bas des pieds sur 06-profil.png ; SEAT = y du dessus de l'assise sur 06-profil.png.
 import sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 FONTS = sys.argv[1]; SRC = sys.argv[2]; OUT = sys.argv[3]

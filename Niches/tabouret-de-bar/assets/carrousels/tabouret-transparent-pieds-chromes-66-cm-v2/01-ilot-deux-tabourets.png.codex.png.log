@@ -1,5 +1,0 @@
-Reading additional input from stdin...
-{"type":"thread.started","thread_id":"01a1ed69-c4ba-75d0-b694-0ea015211caa"}
-{"type":"turn.started"}
-{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Exceeded skills context budget. All skill descriptions were removed and 178 additional skills were not included in the model-visible skills list."}}
-{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"Je génère l’image à partir des références produit, sans créer de fichier local."}}

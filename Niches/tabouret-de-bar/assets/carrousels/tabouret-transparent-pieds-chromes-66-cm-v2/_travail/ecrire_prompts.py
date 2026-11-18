@@ -39,15 +39,18 @@ DOS = ("SEEN FROM BEHIND (photo 4): the smooth convex outer back of the clear sh
        "seat level; through the clear backrest, the seat and the front of the shell are seen faintly; under the seat, the chrome X brace "
        "with its four bolts and small round spacers; the four chrome legs, the round chrome footrest ring and the black feet.")
 FINI = ("Real photograph look: perfectly clear colourless plastic, the background seen sharp through it, only a thin bright rim line "
-        "and a few soft natural highlights where its curves catch the light (no invented reflections, no window reflection, no rainbow "
-        "sheen, no tint, no frosting); mirror-polished chrome with clean neutral reflections. Not a 3D render.")
+        "and a few soft natural highlights where its curves catch the light (no invented reflections, no window-shaped or rectangular glare, "
+        "no rainbow sheen, no tint, no frosting); mirror-polished chrome with clean neutral reflections. Not a 3D render.")
 STUDIO = """- Seamless pure white studio background, no floor line, no props, no decor.
 - Large soft studio light from the front left. Only a soft, diffuse contact shadow under the four feet.
 - 85 mm lens, f/11, everything sharp."""
 REGLES = "RULES\nNo text, no numbers, no logo, no watermark, no person.\n" + FINI
-SOCKET = ("a French type E socket: a square white plate with a round recessed face, exactly TWO round holes side by side in its middle "
-          "and ONE short round metal earth pin sticking out ABOVE them at 12 o'clock; nothing between the two holes, nothing below them "
-          "at 6 o'clock, no metal clips on the sides, no slot, no rectangular pins: not a German, British or American socket")
+# Essai 1 de l'image 1 (_travail/01-ilot-deux-tabourets-essai1-rejete.png) : prise avec broche en haut, mais aussi un point entre
+# les trous, un en bas et une encoche à droite (lisible comme une prise allemande). Phrase durcie : « exactly three features only ».
+SOCKET = ("a French type E socket: a square white plate with a round recessed face showing EXACTLY THREE FEATURES ONLY: two round holes "
+          "side by side in its middle and ONE short round metal earth pin sticking out ABOVE them at 12 o'clock. The rest of the round "
+          "face is plain, smooth and empty: no screw or dot between the two holes, nothing at 3, 6 or 9 o'clock, no notch, no metal clips "
+          "on the sides, no slot, no rectangular pins: not a German, British or American socket")
 DECOR = f"""THE KITCHEN (decor D1, "Cuisine sauge")
 Kitchen with matte sage-green lower cabinets and no wall cabinets, one long solid oak open shelf with cream ceramics, white zellige backsplash, sage-green island with a thick oak worktop, light oak wide-plank floor, soft frontal daylight.
 In detail: in front, a kitchen island about 92 cm high, its front and its ends made of matte sage-green flat panels, topped with a thick solid oak worktop with a small overhang. Behind it, along the back wall: matte sage-green lower cabinets with a plain oak worktop, a backsplash of glossy white zellige tiles, and above it one long solid oak open shelf holding a few cream ceramics (bowls, a jug, small vases). No wall cabinets. Light oak wide-plank floor with a plain white skirting board. On the island worktop, two objects only: a white ribbed ceramic vase with a few olive branches, and a glass carafe of water on a small round oak tray. One white French wall socket (round, with two round holes, European style) on the sage-green END panel of the island, just under the worktop: {SOCKET}. No food anywhere: no fruit, no bread, no bowl of food.
