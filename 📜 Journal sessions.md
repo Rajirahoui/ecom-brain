@@ -8,6 +8,21 @@ updated: 2026-11-16
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-18] — Tabouret de bar : reprise nocturne des carrousels v2 (nuit, Mac)
+
+- Le quota Codex est revenu comme annoncé : une image test du simili gris chromé est sortie à 00 h 13. Les agents préparés le 17-11 ont été relancés, trois à la fois, avec Codex seul.
+- Le compte ChatGPT « seo officiel », ouvert pour Raji dans un Chrome de débogage (port 9470), est toujours en offre Free : l'achat n'a pas été fait, et ce compte ne sert pas.
+- En ligne entre 00 h 15 et 01 h 10, chacun vérifié sur la fiche publique (12 images, premier texte alternatif) :
+  - 13, simili gris chromé à accoudoirs (D18) ;
+  - 14, velours bordeaux réglable (D19) ;
+  - 15, simili cuir marron (D20) ;
+  - 16, industriel carré sans dossier, lot de 4 (D21) ;
+  - 17, scandinave coque blanche 69 cm (D22) ;
+  - 18, acacia rond 75 cm (D23), avec l'image 12 en situation : son seul avis ne se coupe pas sans retirer la réserve sur les vis.
+- Total : 23 carrousels v2 sur 35. Les modèles 19 à 21 tournent ; 22 à 30 suivent, trois à la fois. À partir du 23, les décors repartent de D1, les 27 ayant servi.
+- Prises allemandes encore fréquentes : quand deux essais ratent, la prise est remplacée en PIL par celle de l'image 1 du même décor, comme le prévoit le brief.
+- **Prochaine étape** : finir les originaux 19 à 30, puis les copies (nouvelle image 1 par copie, images 2 à 12 de l'original).
+
 ## [2026-11-17] — Tabouret de bar : photos de l'accueil refaites avec nos tabourets (nuit, Mac)
 
 - **Demande de Raji** : refaire exactement les photos concurrentes de la page d'accueil, avec nos tabourets.

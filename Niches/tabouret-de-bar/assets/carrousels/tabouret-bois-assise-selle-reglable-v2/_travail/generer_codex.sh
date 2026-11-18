@@ -1,15 +1,15 @@
 #!/bin/bash
 # generer_codex.sh <nom1> [nom2 ...] : génère les images avec Codex (_Scripts/codex_image_cli.sh, sans fenêtre), une après l'autre.
-# Copie du kit du rouge (../../tabouret-simili-rouge-reglable-v2/_travail/generer_codex.sh) : moteur principal du lot du 17-11.
-# Garde-temps de 7 min par essai (Codex peut se figer), une seule relance. Code 3 = quota Codex.
-# Pas de vue de dos réelle pour ce modèle : pas de 4e référence (images 09 et 10 = autres positions, mêmes 3 références).
-D="/Users/redle/Desktop/Ecom Brain/Niches/tabouret-de-bar/assets/carrousels/tabouret-industriel-carre-sans-dossier-lot-4-v2"
+# Copie du kit du rouge (../../tabouret-simili-rouge-reglable-v2/_travail/generer_codex.sh) : moteur principal du brief du 17-11.
+# Garde-temps de 7 min par essai (Codex peut se figer), une seule relance. Code 3 = quota.
+# Pas de photo de dos réelle : aucune image ne prend de 4e référence.
+D="/Users/redle/Desktop/Ecom Brain/Niches/tabouret-de-bar/assets/carrousels/tabouret-bois-assise-selle-reglable-v2"
 CLI="/Users/redle/Desktop/Ecom Brain/_Scripts/codex_image_cli.sh"
 cd "$D"
-R3="refs/1-produit-fournisseur.jpg refs/2-client-couleur.jpeg refs/3-client-rangee.jpeg"
+R3="refs/1-produit-fournisseur.jpg refs/2-client-profil.jpeg refs/3-client-assise.jpeg"
 for n in "$@"; do
   case "$n" in
-    04-macro-bois) refs="refs/2-client-couleur.jpeg refs/6-client-matiere.jpeg" ;;
+    04-macro-bois) refs="refs/3-client-assise.jpeg refs/6-client-matiere.jpeg" ;;
     *) refs="$R3" ;;
   esac
   case "$n" in 03-cotes-base|12-fond-avis) out="$D/_travail/$n.png" ;; *) out="$D/$n.png" ;; esac
@@ -20,7 +20,7 @@ for n in "$@"; do
     if kill -0 $pid 2>/dev/null; then pkill -P $pid; sleep 2; kill $pid 2>/dev/null; code=124; else wait $pid; code=$?; fi
     echo "$n essai $essai codex code $code (${t}s)"
     if [ $code -eq 0 ] && [ -s "$out.codex.png" ]; then mv "$out.codex.png" "$out"; break; fi
-    grep -qi "usage limit\|quota" "$out.codex.png.log" 2>/dev/null && { echo "QUOTA CODEX"; exit 3; }
+    grep -qi "usage limit\|usage_limit\|quota" "$out.codex.png.log" 2>/dev/null && { echo "QUOTA CODEX"; exit 3; }
   done
 done
 echo FINI

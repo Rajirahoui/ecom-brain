@@ -19,8 +19,8 @@
 # Image 10 refaite (2e essai) : au 1er, le pied avant gauche restait entier à 14 px du bord (pas de coupe à gauche).
 # Image 12-situation refaite (2e essai) : au 1er, prise floue à trois points alignés, pas lisible comme française ;
 # le 2e tabouret était sorti dans la pièce. Ligne de prise française et 2e tabouret contre l'îlot ajoutés.
-# Option : « python3 ecrire_prompts.py --situation » écrit aussi 12-situation.txt, l'image 12 de secours du brief (§ 3) si la carte
-# d'avis était refusée. Par défaut, on écrit les 11 prompts du gabarit.
+# Image 12 = « situation » (décision du coordinateur, 18-11 : le seul avis possible ne se coupe pas sans retirer sa réserve sur les vis).
+# Lancer « python3 ecrire_prompts.py --situation » : il écrit aussi 12-situation.txt. Le prompt 12-fond-avis.txt reste écrit mais ne sert pas.
 import sys
 from pathlib import Path
 P = Path(__file__).resolve().parent.parent / 'prompts'

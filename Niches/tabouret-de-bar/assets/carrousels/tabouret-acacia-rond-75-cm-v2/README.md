@@ -4,28 +4,22 @@ niche: "Tabouret de bar"
 produit: "Tabouret de bar rond en bois d'acacia, sans dossier, assise fixe à 75 cm — lot de 2"
 fournisseur: "Temu 604085990334732"
 created: 2026-11-17
-statut: préparé, images pas encore générées (quota Codex et ChatGPT web épuisés jusque vers 22 h 26 le 17-11) ; rien de changé sur Shopify
+statut: en ligne (2026-11-18), génération automatique du lot
 ---
 
 # Carrousel v2 — Tabouret de bar rond en bois d'acacia 75 cm
 
-Génération automatique lancée par Raji le 17-11, sur le kit du gris (`../tabouret-tissu-lin-gris-clair-v2/`) et le script Codex du rouge (`../tabouret-simili-rouge-reglable-v2/_travail/generer_codex.sh`). Ce qui change : le bloc produit, la matière de l'image 4, le décor, les références, les cotes, le guide et l'avis, plus les cadrages d'un tabouret sans dossier à piètement carré. Ces cadrages sont repris des deux autres tabourets de ce type du lot : l'industriel noir et bois (`../tabouret-industriel-noir-bois-sans-dossier-v2/`) et le métal noir (`../tabouret-metal-noir-empilable-76-cm-lot-4-v2/`).
+Fait par la génération automatique lancée par Raji le 17-11. Le kit vient du gris (`../tabouret-tissu-lin-gris-clair-v2/`), le moteur Codex du rouge (`../tabouret-simili-rouge-reglable-v2/_travail/generer_codex.sh`). Ce qui change : le bloc produit, la matière de l'image 4, le décor, les références, les cotes, le guide et l'image 12, plus les cadrages d'un tabouret sans dossier à piètement carré. Ces cadrages sont repris des deux autres tabourets de ce type du lot : l'industriel noir et bois (`../tabouret-industriel-noir-bois-sans-dossier-v2/`) et le métal noir (`../tabouret-metal-noir-empilable-76-cm-lot-4-v2/`).
 
-**État au 17-11, 13 h :** préparation faite en mode « sans moteur ». Les deux moteurs d'images sont à court de quota jusque vers 22 h 26 : aucun essai de génération n'a été lancé, Shopify n'a pas été touché. La fiche garde son carrousel v1. Sont prêts :
-- les références ;
-- les 11 prompts ;
-- `generer_codex.sh` et `generer_web.sh` ;
-- les valeurs des cotes et du guide ;
-- la carte d'avis ;
-- les 12 textes alternatifs (`alts.json` du dossier de travail du lot).
+Préparé le 17-11 (quota Codex et ChatGPT web épuisés jusqu'au soir), généré et mis en ligne le 18-11 dans la nuit, après le retour du quota Codex.
 
-**Décor :** D23 « Poutres et blanc chaulé », pour les images 1 et 12. Le texte anglais de la bibliothèque est repris mot pour mot en tête du bloc DECOR. D23 a un îlot (« a wooden island ») : la composition du gabarit ne change pas.
+**Décor :** D23 « Poutres et blanc chaulé », pour les images 1 et 12. Le texte anglais de la bibliothèque est repris mot pour mot en tête du bloc DECOR. D23 a un îlot (« a wooden island ») : composition du gabarit.
 - **Îlot :** façade en planches de chêne teinté foncé, du brun des poutres, plan en chêne foncé épais, à 104 cm (assise à 75 cm, donc 29 cm d'écart). L'îlot est foncé pour que l'acacia miel ressorte devant lui.
-- **Derrière :** meubles blancs à portes planes, plan arrière en pierre calcaire claire, mur à la chaux, plafond bas à poutres sombres, deux suspensions en fibre tressée, sol en tomettes carrées de terre cuite.
-- **Ajouts du brief :** prise murale française (décrite en détail comme pour le métal noir : deux trous ronds, une broche de terre en haut, ni griffes ni broche en bas), deux objets sur l'îlot (une cruche blanche avec des branches d'olivier, une petite carafe d'eau), aucune nourriture.
-- **Habillage du plan arrière :** une planche à découper et une pile de bols crème.
+- **Derrière :** meubles blancs, plan arrière en pierre claire, mur à la chaux, plafond à poutres sombres, deux suspensions en fibre tressée, sol en tomettes de terre cuite.
+- **Ajouts du brief :** prise murale française, deux objets sur l'îlot (une cruche blanche avec des branches d'olivier, une carafe d'eau), aucune nourriture.
+- **Plan arrière :** une planche à découper et une pile de bols crème.
 
-**Coloris :** un seul, l'acacia (`#a8692f` dans la fiche). Le prompt prend la couleur de la galerie du fournisseur : miel à brun moyen, veines plus sombres, finition huilée satinée.
+**Coloris :** un seul, l'acacia (`#a8692f` dans la fiche). Couleur prise sur la galerie du fournisseur : miel à brun moyen, veines plus sombres, finition huilée satinée.
 
 **Références jointes au moteur** (toutes viennent de `refs/temu-604085990334732/`) :
 
@@ -36,89 +30,55 @@ Génération automatique lancée par Raji le 17-11, sur le kit du gris (`../tabo
 | `refs/3-fournisseur-traverses.jpg` | `galerie/06.jpg` | pieds carrés, traverses décalées, têtes de boulons |
 | `refs/6-fournisseur-matiere.jpg` | `galerie/04.jpg`, recadrée sur le grain, un aboutage et le bord | matière, pour l'image 4 (avec la 2) |
 
-Cotes : `refs/5-cotes-fournisseur.jpg` (`galerie/07.jpg`). Le dossier `detail/` est une copie exacte de `galerie/` (mêmes fichiers, md5 identiques).
+Cotes : `refs/5-cotes-fournisseur.jpg` (`galerie/07.jpg`). Le dossier `detail/` est une copie exacte de `galerie/` (md5 identiques).
 
 **Cas particuliers du brief (§ 3) :**
-- **Pas de photo client utilisable** : les 5 photos d'avis (`avis-photos/006-1`, `012-1` à `012-4`) montrent une assise fendue et un pied fissuré. Elles sont rattachées à d'autres fiches (`goodsId` 603590190021901). Les trois références sont donc des photos du fournisseur, comme le prévoit le brief.
-- **Sans dossier** : l'image 7 est un gros plan de l'assise (`07-gros-plan-assise`).
+- **Pas de photo client utilisable** : les 5 photos d'avis (`avis-photos/006-1`, `012-1` à `012-4`) montrent une assise fendue et un pied fissuré, et sont rattachées à une autre fiche (`goodsId` 603590190021901). Les trois références sont des photos du fournisseur.
+- **Sans dossier** : l'image 7 est un gros plan de l'assise.
 - **Pas de vue de dos réelle** : ni le fournisseur ni un client n'ont de photo de l'arrière, et ce piètement carré est le même sur ses quatre faces. Pas de dos inventé. Les images 9 et 10 deviennent deux autres positions, prises parmi les angles des photos réelles :
-  - 9 : vue de face légèrement plongeante sur le dessus de l'assise (`09-vue-plongeante`, angle de `galerie/04` et `05`) ;
-  - 10 : gros plan des pieds et des deux niveaux de traverses, de trois-quarts, coupé à gauche (`10-gros-plan-repose-pieds`, angle de `galerie/06`).
-- **Face (image 8)** : de face strict, ce piètement serait presque identique au profil de l'image 6. L'image 8 le montre donc de face « par un pied » (tourné de 45°, symétrique), comme les deux autres modèles sans dossier.
-- **Image 11** : trois-quarts avant, miroir de la photo 1 (côté étroit à droite), pour ne pas répéter la 9 ni la photo 1.
-- **Hauteur fixe** : le guide (image 5) n'a qu'un panneau, recentré. 75 cm + 25 à 30 cm donnent un plan de 100 à 105 cm. C'est la règle du brief (assise vers 75-80 cm, table haute de 105 cm) et le plan conseillé de la fiche. Panneau « Table haute, plan de 100 à 105 cm » ; phrase du bas : « Assise fixe à 75 cm : pour un plan de 100 à 105 cm. »
-- **Lot de 2** : rien à adapter.
+  - 9 : vue de face légèrement plongeante sur le dessus de l'assise (angle de `galerie/04` et `05`) ;
+  - 10 : gros plan des pieds et des traverses, de trois-quarts, coupé à gauche (angle de `galerie/06`).
+- **Face (image 8)** : de face strict, ce piètement serait presque identique au profil. L'image 8 le montre donc de face « par un pied » (tourné de 45°, symétrique), comme les deux autres modèles sans dossier.
+- **Hauteur fixe** : le guide (image 5) n'a qu'un panneau, recentré. 75 cm + 25 à 30 cm donnent un plan de 100 à 105 cm, la règle du brief (assise vers 75-80 cm, table haute de 105 cm) et le plan conseillé de la fiche. Panneau « Table haute, plan de 100 à 105 cm » ; phrase du bas : « Assise fixe à 75 cm : pour un plan de 100 à 105 cm. »
+- **Image 12 : photo en situation, sans carte.** Voir « Avis » plus bas.
 
-**Produit (bloc PRODUIT des prompts) :**
-- Tout en acacia massif.
-- Assise ronde de 30 cm en lames collées, bord arrondi.
-- Petite ceinture carrée sous l'assise, en retrait du bord.
-- Quatre pieds carrés évasés (34 × 34 cm au sol), fixés à l'extérieur des angles de la ceinture.
-- Traverses carrées sur deux niveaux, servant de repose-pieds. À chaque niveau, les traverses avant et arrière sont un peu plus basses que les traverses latérales (décalées, comme sur `galerie/01` et `06`).
-- Petites têtes de boulons argentées sur les faces extérieures des pieds.
-- Ni métal (hors boulons), ni étiquette, ni patins.
+**Moteur :** Codex (`_Scripts/codex_image_cli.sh`, sans fenêtre), via `_travail/generer_codex.sh`, avec un garde-temps de 7 min et une relance. Deux files en parallèle au plus : `fileA` et `fileB`, puis `fileC`, `fileD` et `fileE` pour les reprises.
+- 11 images au premier essai, de 65 s à 2 min 30 chacune.
+- Trois refaites une fois (2e essai, 95 à 140 s), voir le tableau.
+- Aucun quota touché. ChatGPT web (`generer_web.sh`) pas utilisé.
 
-**Cotes (image 3, `_travail/cotes.py`) :** valeurs du fournisseur seulement.
-- 30 cm : assise. La planche du fournisseur écrit « Ø 30cm », notre image n'a jamais de « Ø ».
-- 75 cm : hauteur d'assise, qui est aussi la hauteur totale. La planche `galerie/07` dit 75,5 cm, le texte du fournisseur et la fiche disent 75 cm : on garde 75 cm, la valeur du titre.
-- 18 cm et 24 cm : traverses avant, haute et basse, tracées d'un pied à l'autre comme sur la planche du fournisseur.
-- 34 cm : encombrement au sol entre les pieds avant (planche et fiche ; le texte du fournisseur dit 35 × 35 cm hors tout).
-- Pas de profondeur : elle ne se lit pas de face.
-- Les coordonnées sont à mesurer sur la base générée. Le script refuse de tourner tant qu'elles ne sont pas remplies.
+Les prompts sont écrits par `_travail/ecrire_prompts.py --situation`. Le prompt `12-fond-avis.txt` est aussi écrit, mais il ne sert pas.
 
-**Moteur prévu :** Codex (`_Scripts/codex_image_cli.sh`, sans fenêtre), via `_travail/generer_codex.sh` :
-- garde-temps de 7 min, une relance ;
-- code 3 = quota ; le script cherche aussi `usage_limit` dans la sortie ;
-- deux files en parallèle au plus.
-
-Secours, seulement si Codex répond « usage limit » : `_travail/generer_web.sh` avec `_travail/gpt_image_web.mjs` (version corrigée du rouge, qui referme son onglet).
-
-Les prompts sont écrits par `_travail/ecrire_prompts.py`, sur la structure exacte du gris. Les cadrages des images 6 à 11 sont repris de l'industriel noir et bois et du métal noir.
-
-**Avis retenu (image 12) :** avis n° 5 de `refs/temu-604085990334732/avis.json`, 4 étoiles, 25 août 2026, variante « 2 pcs. Tabourets de bar en bois d'acacia » (le lot de 2 de la fiche, seul coloris).
-- **Texte complet :** « Ça rend super bien mais les vis ont donné du fil à retordre ».
-- **Carte :** coupée avec […], mots inchangés : « Ça rend super bien […] ». Quatre étoiles pleines et une grisée, la citation, rien d'autre (`_travail/carte_avis.py`, rendu vérifié sur un fond provisoire : carte de 436 × 182 px).
-- **Pourquoi lui :** seuls les avis n° 1, 2 et 5 sont rattachés à cette fiche (`goodsId` 604085990334732). Le n° 1 est le même texte, du même client, sur la variante « 4 pcs ». Le n° 2 (« fait le job ») ne dit rien du produit. Le n° 5 dit qu'il est beau, ce que demande le brief. La partie coupée parle des vis du montage.
-- **Les autres avis** (n° 3, 4, 6 à 17) viennent de fiches voisines et sont en italien, espagnol ou allemand : écartés.
-- **Si la coupe était refusée :** passer à l'image 12 de secours du brief (« situation », sans carte). `python3 _travail/ecrire_prompts.py --situation` écrit aussi `prompts/12-situation.txt` ; la générer à la place de `12-fond-avis`, la nommer `12-situation.png` et mettre le 12e texte alternatif à « Tabouret de bar rond en bois d'acacia près d'un îlot en bois foncé, cuisine aux poutres apparentes ».
-
-**Textes alternatifs :** les 12 sont prêts dans `alts.json`, dans le dossier de travail du lot (hors vault : `scratchpad/lot/18-tabouret-acacia-rond-75-cm/`). Le premier décrit l'îlot en bois foncé et les poutres : à ajuster si l'image 1 sort autrement.
-
-## Reprise (après 22 h 26)
-
-```bash
-cd "/Users/redle/Desktop/Ecom Brain/Niches/tabouret-de-bar/assets/carrousels/tabouret-acacia-rond-75-cm-v2"
-./_travail/generer_codex.sh 01-ilot-deux-tabourets 02-fond-blanc-deux-angles 03-cotes-base 04-macro-bois 06-profil > _travail/fileA.log 2>&1 &
-./_travail/generer_codex.sh 07-gros-plan-assise 08-face 09-vue-plongeante 10-gros-plan-repose-pieds 11-trois-quarts-avant 12-fond-avis > _travail/fileB.log 2>&1 &
-```
-
-Puis, après contrôle de chaque image (§ 5 du brief), avec `F=/private/tmp/claude-501/-Users-redle-Desktop-Ecom-Brain/d6f86e86-f8d4-4578-bb6c-e27e1ccaca76/scratchpad/fonts` :
-1. `_travail/cotes.py` : remplir les coordonnées listées en tête du script, en les mesurant sur `_travail/03-cotes-base.png` (balayage des lignes et colonnes non blanches, seuil 200). Puis `python3 _travail/cotes.py _travail/03-cotes-base.png 03-cotes.png`. Une traverse qui ne se lit pas : ne pas la tracer.
-2. `python3 _travail/guide_hauteurs.py "$F" 06-profil.png 05-guide-hauteurs.png`. Rien à mesurer : la silhouette est le masque entier du profil. Vérifier qu'aucune ombre portée ne s'y ajoute sous les pieds. Testé sur la photo du fournisseur : le panneau sort bien.
-3. `python3 _travail/carte_avis.py "$F" _travail/12-fond-avis.png 12-avis-client.png [haut de la carte]` : poser la carte sur la façade de l'îlot, au centre vide entre les deux tabourets.
-4. Mise en ligne (§ 6 du brief) :
-   - sauvegarde des médias v1 ;
-   - 12 JPEG qualité 86, nommés `tabouret-de-bar-acacia-rond-75-cm-lot-de-2-<NN-nom>.jpg`, dans `jpg/` du dossier de travail ;
-   - `carrousel_un.py gid://shopify/Product/16370109055301 <dossier>/jpg <dossier>/alts.json` ;
-   - vérification `/products/tabouret-de-bar-acacia-rond-75-cm-lot-de-2.json` ;
-   - fiche `.json` ;
-   - planche contact.
-
-Les 12 images attendues, dans l'ordre :
-
-| # | Fichier | Contrôle propre à ce modèle |
+| # | Fichier | Contrôle (18/11) |
 |---|---|---|
-| 1 | `01-ilot-deux-tabourets.png` | deux tabourets entiers, environ 60 % de la largeur ; plan nettement plus haut que les assises ; prise française ; pas de 3e traverse ni de dossier |
-| 2 | `02-fond-blanc-deux-angles.png` | à gauche par l'angle, à droite presque de face |
-| 3 | `03-cotes.png` | base `_travail/03-cotes-base.png` + `cotes.py` |
-| 4 | `04-macro-bois.png` | acacia huilé miel et brun, lames collées, bord arrondi ; ni vernis brillant, ni pin clair |
-| 5 | `05-guide-hauteurs.png` | `guide_hauteurs.py`, un panneau |
-| 6 | `06-profil.png` | élévation stricte, assise vue par la tranche, rien qui dépasse des pieds |
-| 7 | `07-gros-plan-assise.png` | coupé à droite |
-| 8 | `08-face.png` | par un pied, symétrique |
-| 9 | `09-vue-plongeante.png` | dessus de l'assise visible, deux traverses par face, pas plus |
-| 10 | `10-gros-plan-repose-pieds.png` | coupé à gauche, deux niveaux de traverses, boulons |
-| 11 | `11-trois-quarts-avant.png` | côté étroit à droite (miroir de la photo 1) |
-| 12 | `12-avis-client.png` | fond `_travail/12-fond-avis.png`, centre vide, mêmes îlot et objets qu'à l'image 1 |
+| 1 | `01-ilot-deux-tabourets.png` | Refaite une fois. Au 1er essai (`_travail/01-ilot-deux-tabourets-essai1-rejete.png`), la prise avait un point entre les trous et des marques en haut et en bas, de type allemand. 2e essai (ligne de composition sur la prise française) : prise française zoomée, deux trous ronds et broche de terre métallique en haut. Deux tabourets entiers devant l'îlot en planches de chêne foncé, plan épais nettement plus haut que les assises, poutres sombres, deux suspensions tressées, tomettes. Cruche d'olivier et carafe sur l'îlot ; planche et bols sur le plan arrière. Les deux tabourets prennent environ 58 % de la largeur. Produit fidèle : assise ronde en lames collées, ceinture, quatre pieds carrés évasés, traverses sur deux niveaux, boulons. |
+| 2 | `02-fond-blanc-deux-angles.png` | Fond blanc ; deux tabourets de trois-quarts sous deux angles différents (celui de gauche plus tourné). |
+| 3 | `03-cotes.png` | `_travail/cotes.py` sur `_travail/03-cotes-base.png`, coordonnées mesurées par balayage. Cotes tracées : assise de 30 cm, hauteur de 75 cm, traverses avant de 18 cm (haute) et 24 cm (basse), 34 cm au sol entre les pieds avant. Pas de « Ø », pas de profondeur (illisible de face). |
+| 4 | `04-macro-bois.png` | Acacia huilé miel et brun, lames collées, un aboutage, bord arrondi en diagonale. Ni vernis brillant, ni pin clair. |
+| 5 | `05-guide-hauteurs.png` | `_travail/guide_hauteurs.py`. Un seul panneau recentré : table haute, plan de 100 à 105 cm, assise 75 cm, 25 à 30 cm d'écart. Silhouette tirée de `06-profil.png` par seuil, propre, sans ombre sous les pieds. |
+| 6 | `06-profil.png` | Élévation de côté stricte, assise vue par la tranche, ceinture, deux traverses ; rien ne dépasse des pieds. |
+| 7 | `07-gros-plan-assise.png` | Gros plan de l'assise ronde, de la ceinture, du haut des pieds et d'un boulon, coupé à droite. |
+| 8 | `08-face.png` | Face « par un pied », symétrique ; caméra un peu au-dessus de l'assise (gardé, comme les deux autres modèles sans dossier). |
+| 9 | `09-vue-plongeante.png` | Face légèrement plongeante, dessus de l'assise visible, deux traverses par face, traverses latérales décalées. |
+| 10 | `10-gros-plan-repose-pieds.png` | Refaite une fois. Au 1er essai (`_travail/10-gros-plan-repose-pieds-essai1-rejete.png`), le pied avant gauche restait entier, à 14 px du bord : pas de coupe à gauche. 2e essai (prompt : le bord gauche coupe ce pied) : pied gauche coupé par le bord, traverses basses sur les quatre faces, boulon, pieds carrés au sol. |
+| 11 | `11-trois-quarts-avant.png` | Trois-quarts avant, miroir de la photo 1 (côté étroit à droite). |
+| 12 | `12-situation.png` | Refaite une fois. Au 1er essai (`_travail/12-situation-essai1-rejete.png`), la prise floue montrait trois points alignés, pas lisible comme française, et le 2e tabouret était sorti dans la pièce. 2e essai : prise française nette (zoomée : deux trous, broche en haut), un tabouret de trois-quarts contre l'îlot et le second plus loin le long du même îlot. Même décor et mêmes objets qu'à l'image 1, autre cadrage, aucun texte. |
 
-L'attribution de D23 dans la table des décors est laissée à l'agent principal (fichier partagé).
+**Avis (image 12) : pas de carte.** Seuls les avis n° 1, 2 et 5 sont rattachés à cette fiche (`goodsId` 604085990334732) ; les autres viennent de fiches voisines et ne sont pas en français.
+- n° 2 (« fait le job ») ne parle pas du produit.
+- n° 1 et 5 : même texte du même client, 4 étoiles, variantes 4 pcs et 2 pcs : « Ça rend super bien mais les vis ont donné du fil à retordre ».
+- Le 17-11, j'avais préparé une carte avec « Ça rend super bien […] ». Le coordinateur l'a refusée le 18-11 : cette coupe retire la réserve sur les vis, ce qui change le sens de l'avis.
+- Il n'existe donc aucun avis qui convient. L'image 12 devient une 2e photo en situation, sans aucun texte (brief § 3, consigne de Raji du 17-11). `_travail/carte_avis.py` est gardé pour mémoire, non utilisé.
+
+## En ligne sur Shopify (2026-11-18)
+
+Ces 12 images remplacent les 9 du v1 sur `tabouret-de-bar-acacia-rond-75-cm-lot-de-2` (`gid://shopify/Product/16370109055301`, ACTIVE). Le v1 contenait en image 9 une carte « avis client, tabouret de bar velours marron », qui ne parlait pas de ce modèle : elle disparaît avec lui.
+- Sauvegarde des 9 médias du v1 (identifiants, textes alternatifs, URL) avant l'envoi : `sauvegarde-produit/tabouret-acacia-rond-75-cm-v1-medias.json`, dans le dossier temporaire de la session du lot.
+- Envoi en JPEG qualité 86, nommés `tabouret-de-bar-acacia-rond-75-cm-lot-de-2-<NN-nom>.jpg`, par `carrousel_un.py`.
+- Ordre de l'opération : nouvelles images ajoutées, attente qu'elles soient prêtes (12 READY), puis retrait des 9 anciennes (aucune erreur).
+- Vérifié sur la boutique (`/products/tabouret-de-bar-acacia-rond-75-cm-lot-de-2.json`) : 12 images. Premier texte alternatif : « Deux tabourets de bar ronds en bois d'acacia devant un îlot en bois foncé, cuisine blanchie à la chaux sous poutres apparentes ».
+- Les textes alternatifs sont dans la clé `alts` de `fiches-produits/tabouret-acacia-rond-75-cm.json`, qui pointe désormais vers ce dossier (`carrousel`).
+
+Les 3 copies de ce produit (`tabouret-acacia-rond-75-cm--cuisine`, `--exterieur` et `--sans-dossier`, registre `fiches-produits/_copies.md`) gardent le v1 pour l'instant.
+
+Planche : `planche-contact.jpg`.

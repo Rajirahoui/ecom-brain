@@ -1,3 +1,5 @@
+# NON UTILISÉ (18-11) : l'image 12 est une photo en situation, sans carte (décision du coordinateur : l'avis n° 5 ne se coupe pas
+# sans retirer sa réserve sur les vis, ce qui en changerait le sens). Gardé pour mémoire.
 # Carte d'avis posée sur le fond de l'image 12. Copie de ../../tabouret-metal-noir-empilable-76-cm-lot-4-v2/_travail/carte_avis.py
 # (elle-même issue du gris), avec la note à 4 étoiles comme l'industriel noir et bois.
 # Avis réel de CE modèle, Temu 604085990334732, avis n° 5 de refs/temu-604085990334732/avis.json :
