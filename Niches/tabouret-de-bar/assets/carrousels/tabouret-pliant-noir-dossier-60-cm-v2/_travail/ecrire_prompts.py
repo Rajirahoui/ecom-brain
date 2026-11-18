@@ -14,7 +14,10 @@
 # D27 n'a pas d'îlot : comme D4 pour le gris, les tabourets sont devant la table haute en bois, ici à 90 cm (assise fixe à 60 cm,
 # 25 à 30 cm d'écart, plan de 85 à 90 cm comme la fiche).
 # Refaite : 01, sortie au 1er essai avec une prise allemande (une broche en haut ET un point en bas, marques sur les côtés) :
-# la phrase PRISE dit en plus que le bas de l'alvéole est vierge et qu'il n'y a aucun clip sur les côtés.
+# la phrase PRISE dit en plus que le bas de l'alvéole est vierge et qu'il n'y a aucun clip sur les côtés. Le 2e essai a encore
+# donné la prise allemande : le 3e ajoute l'image du cadran (broche à midi, rien à 6 h, 3 h et 9 h).
+# Refaite : 03-cotes-base, sortie au 1er essai de trois-quarts (environ 35°) et à 85 % de la hauteur : le cadrage demande
+# maintenant une vue de face stricte (5° au plus), petite dans le cadre.
 from pathlib import Path
 P = Path(__file__).resolve().parent.parent / 'prompts'
 REF3 = ("Use the 3 attached photos ONLY as product reference; ignore everything around the stool in them (walls, wooden slats, "
@@ -53,7 +56,9 @@ PRISE = ("The wall socket low on the white wall is FRENCH (type E): a white squa
          "side by side and ONE small round metal earth pin sticking out at the TOP edge of the recess. The BOTTOM edge of the recess is "
          "plain and empty: no second pin, no dot, no clip at the bottom, nothing on the sides. It is NOT a German Schuko socket (that one "
          "has two metal clips, top and bottom): exactly three features only, two holes and one pin at the top. Below the two holes "
-         "the white recess is completely blank: no dot, no hole, no screw, no mark of any kind; no metal clip on the left or right edge.")
+         "the white recess is completely blank: no dot, no hole, no screw, no mark of any kind; no metal clip on the left or right edge. "
+         "Think of a clock face: the earth pin is a short metal cylinder standing out of the recess at 12 o'clock; at 6 o'clock, 3 o'clock "
+         "and 9 o'clock there is nothing at all.")
 DECOR = """THE ROOM (decor D27, "Table haute de salle à manger")
 Dining area with a solid wood high bar table in the middle of the room, a jute rug, a white wall with one framed abstract print, a paper pendant lamp above, oak floor.
 A calm dining corner, no kitchen in sight. In the middle of the room: a solid light oak high table at counter height, about 90 cm high, with a thick rectangular oak top about 4 cm thick and four sturdy square solid oak legs, its long side facing the camera. It stands on a large flat-woven natural jute rug. Behind it, about two metres back: a plain warm-white plastered wall with a plain white skirting board; on the wall, one large framed abstract print in a thin oak frame, with soft beige, sand and terracotta shapes only (no figure, no face, no letters); one white French wall socket (round, with two round holes, European style) low on the wall, just above the skirting board. A large round white paper lantern pendant lamp hangs above the table. A tall green olive tree in a plain cream ceramic pot stands on the floor near the wall. Light oak wide-plank floor. On the table top, only two objects: a matte cream stoneware vase with a few dried branches and a small stack of two books. No food anywhere: no fruit, no bread, no bowl of food.
@@ -102,8 +107,8 @@ Create ONE ultra-realistic studio packshot, square 1:1. It will be the base of a
 
 COMPOSITION
 - Exactly ONE folding bar stool, UNFOLDED and standing open, on a seamless pure white background, no props.
-- Almost frontal, the same direction as photo 1 but turned only about 15 degrees, so the full width of the backrest board, of the seat and of the feet reads clearly; the footrest bar across the front feet.
-- SMALL in the frame: about 35% of the image width and 70% of the image height. Its axis at about 45% of the width. Top of the backrest at about 15% from the top; bottom of the feet at about 87% from the top. Wide empty white bands on the left and on the right.
+- FRONTAL, like a front elevation: the backrest board and the front edge of the seat face the camera squarely, turned at most 5 degrees, so the full width of the backrest board, of the seat and of the front feet reads clearly as straight horizontal lines; the footrest bar straight across between the front feet. NOT a three-quarter view.
+- SMALL in the frame, with a lot of white around it: about 35% of the image width and only 70% of the image height. Its axis at about 45% of the width. Top of the backrest at about 15% from the top; bottom of the feet at about 87% from the top. Wide empty white bands on the left and on the right.
 - Camera at seat height, level, 85 mm lens, f/11. Soft studio light, soft contact shadow only.
 
 {PRODUIT}

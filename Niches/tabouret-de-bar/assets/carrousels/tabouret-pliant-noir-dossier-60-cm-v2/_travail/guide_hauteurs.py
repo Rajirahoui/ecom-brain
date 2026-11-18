@@ -1,6 +1,8 @@
-# Guide « quelle hauteur d'assise » pour le tabouret velours noir à accoudoirs, assise FIXE à 60 cm (Temu 605630802820401).
-# Copie du guide du gris. Hauteur fixe (brief § 3) : un seul panneau, l'îlot de 90 cm (60 + 25 à 30 cm = plan de 85 à 90 cm),
-# recentré sur la planche, comme le scandinave. Silhouette = masque de 06-profil.png, entière (pas de colonne à raccourcir).
+# Guide « quelle hauteur d'assise » pour le tabouret de bar pliant noir à dossier, assise FIXE à 60 cm (Temu 603446023411305).
+# Copie du guide du velours noir 60 cm (../../tabouret-velours-noir-accoudoirs-60-cm-v2/_travail/guide_hauteurs.py), même hauteur :
+# hauteur fixe (brief § 3) : un seul panneau, l'îlot de 90 cm (60 + 25 à 30 cm = plan de 85 à 90 cm, comme la fiche),
+# recentré sur la planche. Silhouette = masque des pixels sombres de 06-profil.png (après marges.py), entière : bas des pieds
+# y = 1126, dessus de l'assise y = 446 (mesurés ligne par ligne). Le fond enfermé dans le X des pieds reste blanc.
 # Usage : guide_hauteurs.py <polices> <06-profil.png> <sortie> <y du bas des pieds> <y du dessus de l'assise>
 import sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
@@ -15,8 +17,8 @@ def D(s, w='Regular'):
     return f
 
 # --- silhouette
-# Tabouret noir sur fond blanc : on garde les pixels sombres (velours et métal noirs). Le fond enfermé entre les pieds,
-# l'assise et le cadre repose-pieds reste blanc, et l'ombre portée gris clair sous les pieds n'est pas prise.
+# Tabouret noir sur fond blanc : on garde les pixels sombres (tubes et panneaux noirs). Le fond enfermé dans le X des pieds
+# reste blanc, et l'ombre portée gris clair sous les pieds n'est pas prise.
 src = Image.open(SRC).convert('L'); W, H = src.size
 m = src.point(lambda v: 255 if v < 150 else 0)
 m = m.filter(ImageFilter.MaxFilter(5)).filter(ImageFilter.MinFilter(5)).filter(ImageFilter.MedianFilter(5))

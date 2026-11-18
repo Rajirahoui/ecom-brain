@@ -1,21 +1,22 @@
-# Remplace la prise du fond de l'image 12 (essai 1 : deux trous l'un au-dessus de l'autre et deux points sur les côtés, pas française)
-# par la prise française (deux trous côte à côte, broche de terre en haut) que le moteur a dessinée dans 01-ilot-deux-tabourets.png,
-# même décor D20, même mur blanc. Deux fonds ont raté la prise (essai 2 : quatre trous, sur le flanc de l'îlot), brief § 5 :
-# la prise seule est reprise. Copie de ../../tabouret-velours-noir-accoudoirs-60-cm-v2/_travail/prise_francaise.py.
-# La plaque de l'image 1 est sur un mur plus clair : chaque ligne est ramenée à la teinte de la plaque d'origine.
-# Usage : prise_francaise.py <12-fond-avis essai 1> <01-ilot-deux-tabourets.png> <sortie>
+# Remplace la prise de l'image 1 (trois essais, trois prises allemandes : une marque en haut ET une en bas, plus des marques sur
+# les côtés) par la prise française (deux trous côte à côte, broche de terre en haut, rien en bas) que le moteur a dessinée dans
+# 12-situation.png, même décor D27, même mur blanc enduit, même hauteur au-dessus de la plinthe. Brief § 5 : après deux essais
+# ratés en plus, la prise seule est reprise en PIL. Copie de ../../tabouret-bois-assise-selle-reglable-v2/_travail/prise_francaise.py
+# (lui-même repris du velours noir 60 cm). La plaque de l'image 12 est sur un mur plus clair : chaque ligne est ramenée à la
+# teinte de la plaque d'origine.
+# Usage : prise_francaise.py <01 essai 1> <12-situation.png> <sortie>
 import sys
 from PIL import Image, ImageFilter
 SRC, DON, OUT = sys.argv[1:4]
 img = Image.open(SRC).convert('RGB'); don = Image.open(DON).convert('RGB')
-CIBLE = (1145, 296, 1202, 356)            # plaque à remplacer dans le fond 12 (mesurée : x 1145-1201, y 296-355)
-PLAQUE = (1164, 642, 1227, 704)           # plaque française dans l'image 1 (x 1164-1226, y 642-703)
+CIBLE = (1150, 762, 1203, 815)            # plaque à remplacer dans l'image 1, essai 1 (mesurée : x 1151-1202, y 763-814)
+PLAQUE = (1165, 716, 1218, 770)           # plaque française dans 12-situation.png (x 1166-1217, y 717-769)
 p = img.load()
-ref = [p[x, y] for x in range(1147, 1153) for y in range(302, 350)]           # bord gauche de la plaque d'origine, uniforme
+ref = [p[x, y] for x in range(1153, 1158) for y in range(770, 806)]           # bord gauche de la plaque d'origine
 tr = [sum(c[i] for c in ref) / len(ref) for i in range(3)]
 pl = don.crop(PLAQUE); q = pl.load(); W, H = pl.size
 for y in range(H):
-    bord = [q[x, y] for x in list(range(3, 7)) + list(range(W - 7, W - 3))]
+    bord = [q[x, y] for x in list(range(2, 6))]
     m = [sum(c[i] for c in bord) / len(bord) for i in range(3)]
     g = [tr[i] / max(m[i], 1) for i in range(3)]
     for x in range(W):

@@ -57,7 +57,8 @@ No text, no logo, no watermark, no person.
 PRISE = ("- The wall socket on the backsplash is a FRENCH socket, seen from the front: a square white plate with a round recessed white "
          "face; inside it, exactly two round holes side by side on a horizontal line, and ONE single small round metal earth pin sticking "
          "out at the TOP of the round face (12 o'clock). The bottom of the round face (6 o'clock) is EMPTY: no pin, no clip, no dot. "
-         "No dot between the holes, no clips at the sides. A German Schuko socket (metal earth clips at the top AND the bottom) is WRONG.")
+         "No dot between the holes, no clips at the sides. A German Schuko socket (metal earth clips at the top AND the bottom) is WRONG. "
+         "Read it like a tiny face: two round eyes (the holes) and one dot on the forehead (the pin), and NOTHING under the eyes.")
 
 T = {}
 T['01-ilot-deux-tabourets'] = f"""{REF3}
@@ -127,6 +128,7 @@ COMPOSITION
 - Exactly ONE folding backless bar stool, UNFOLDED, in PURE SIDE ELEVATION, seen exactly from one side at 90 degrees: the plane of the X legs is perfectly parallel to the image, the two legs on the far side are hidden exactly behind the two near ones.
 - In this side view: the round seat seen exactly edge-on as a thin flat slab on top, with its ribbed edge; below it, the two near legs form a tall X, crossing at the small silver pivot rivet a little above mid-height; the two footrest bars run straight away from the camera, so they are seen END-ON as two small round tube ends on the legs, at about 20 and 25 cm from the floor; the legs go on down to the black foot caps.
 - Nothing else sticks out: no footrest bar seen lengthwise, no extra leg, no stub. The X is symmetrical: its two feet stand at equal distance from the axis of the seat.
+- PROPORTIONS like photo 1: a TALL, SLENDER stool. The height from the floor to the top of the seat is about 2.7 times the diameter of the seat. The X is NARROW: under the seat the two legs start about half a seat-width apart, and on the floor the two feet stand only about one seat-width apart (29 cm), not wider.
 - Centered, fully visible, filling about 75% of the image height. Wide white margins left and right.
 - Camera at seat height, perfectly level.
 {STUDIO}
@@ -209,7 +211,7 @@ T['12-situation'] = f"""{REF3}
 Create ONE ultra-realistic interior photograph, square 1:1, the second lifestyle image of an e-commerce product page. Same kitchen and same stools as the first image, another framing.
 
 COMPOSITION
-- ONE folding backless bar stool, UNFOLDED, in a three-quarter view, standing close to the kitchen island, its seat just under the overhang of the worktop; a second identical stool further along the SAME island, also against it, smaller in the image. Both fully visible from the seat down to the feet, nothing cropped.
+- ONE folding backless bar stool, UNFOLDED, in a three-quarter view, standing close to the kitchen island, its seat just under the overhang of the worktop; a second identical stool further along the SAME island, ALSO right against its walnut front, under the same worktop overhang, smaller in the image. The island runs on past the second stool to the right edge of the image: the second stool is NOT beyond the end of the island and NOT standing in the middle of the room. Both fully visible from the seat down to the feet, nothing cropped.
 - The front stool fills about 30% of the image width and about 65% of its height, slightly left of center.
 - Camera a little above seat height, at an angle of about 30 degrees to the island, 35 mm lens, f/4: the front stool is sharp, the end of the island blurs softly.
 - The seats are about 27 cm below the island worktop.
