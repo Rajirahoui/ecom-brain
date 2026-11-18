@@ -1,0 +1,97 @@
+{
+ "produit": "gid://shopify/Product/16373553824069",
+ "handle": "chaise-de-bar-pivotante-grise-en-velours",
+ "date": "2026-11-18 15:31",
+ "medias": [
+  {
+   "id": "gid://shopify/MediaImage/76183571792197",
+   "alt": "Lot de 2 tabourets de bar en velours gris matelassé sur fond blanc",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T14:00:55Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-velours-gris-matelasse-pivotant-lot-de-2-01-cover-fond-blanc.jpg?v=1794578458"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76183571824965",
+   "alt": "Quatre tabourets de bar en velours gris rangés devant un îlot central",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T14:00:55Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-velours-gris-matelasse-pivotant-lot-de-2-02-ilot-matin.jpg?v=1794578460"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76183571857733",
+   "alt": "Tabouret de bar velours gris, assise réglable de 53 à 73 cm",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T14:00:55Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-velours-gris-matelasse-pivotant-lot-de-2-03-hauteur.jpg?v=1794578458"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76183571890501",
+   "alt": "Main sur le velours gris matelassé en losanges du tabouret de bar",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T14:00:55Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-velours-gris-matelasse-pivotant-lot-de-2-04-macro-matiere.jpg?v=1794578458"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76183571923269",
+   "alt": "Vérin à gaz et socle de 41 cm du tabouret de bar, 150 kg",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T14:00:55Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-velours-gris-matelasse-pivotant-lot-de-2-05-tenue.jpg?v=1794578458"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76183571956037",
+   "alt": "Tabouret de bar en velours gris avec dossier, accoudoirs et repose-pieds",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T14:00:55Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-velours-gris-matelasse-pivotant-lot-de-2-06-confort.jpg?v=1794578458"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76183571988805",
+   "alt": "Dossier matelassé de 37 cm du tabouret de bar velours gris",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T14:00:55Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-velours-gris-matelasse-pivotant-lot-de-2-07-dossier.jpg?v=1794578458"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76183572021573",
+   "alt": "Cotes du tabouret de bar velours gris matelassé",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T14:00:55Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-velours-gris-matelasse-pivotant-lot-de-2-08-cotes.jpg?v=1794578458"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76183572054341",
+   "alt": "Avis client, tabouret de bar velours marron",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T14:00:55Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-velours-gris-matelasse-pivotant-lot-de-2-09-avis-client.jpg?v=1794578458"
+   }
+  }
+ ]
+}

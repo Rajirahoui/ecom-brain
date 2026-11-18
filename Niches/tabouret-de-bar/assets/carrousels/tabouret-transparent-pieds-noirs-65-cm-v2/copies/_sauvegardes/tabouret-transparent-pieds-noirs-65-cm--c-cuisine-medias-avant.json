@@ -1,0 +1,97 @@
+{
+ "produit": "gid://shopify/Product/16374690087237",
+ "handle": "chaise-de-bar-de-cuisine-transparente-pieds-noirs",
+ "date": "2026-11-18 15:31",
+ "medias": [
+  {
+   "id": "gid://shopify/MediaImage/76191168954693",
+   "alt": "Lot de 2 chaises de bar transparents à pieds noirs sur fond blanc",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:01:19Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-transparent-pieds-noirs-65-cm-lot-de-2-01-cover-fond-blanc.jpg?v=1794610881"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76191168987461",
+   "alt": "Quatre chaises de bar transparents devant un îlot",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:01:19Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-transparent-pieds-noirs-65-cm-lot-de-2-02-ilot-matin.jpg?v=1794610882"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76191169020229",
+   "alt": "Chaise de bar transparent, assise à 65 cm",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:01:19Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-transparent-pieds-noirs-65-cm-lot-de-2-03-hauteur.jpg?v=1794610881"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76191169052997",
+   "alt": "Gros plan sur la coque en plastique transparent du chaise de bar",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:01:19Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-transparent-pieds-noirs-65-cm-lot-de-2-04-macro-matiere.jpg?v=1794610883"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76191169085765",
+   "alt": "Pieds en métal noir et repose-pieds du chaise de bar transparent",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:01:19Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-transparent-pieds-noirs-65-cm-lot-de-2-05-tenue.jpg?v=1794610881"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76191169118533",
+   "alt": "Chaise de bar transparent avec dossier et repose-pieds",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:01:19Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-transparent-pieds-noirs-65-cm-lot-de-2-06-confort.jpg?v=1794610881"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76191169151301",
+   "alt": "Dossier transparent du chaise de bar",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:01:19Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-transparent-pieds-noirs-65-cm-lot-de-2-07-dossier.jpg?v=1794610882"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76191169184069",
+   "alt": "Cotes du chaise de bar transparent à pieds noirs",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:01:19Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-transparent-pieds-noirs-65-cm-lot-de-2-08-cotes.jpg?v=1794610881"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76191169216837",
+   "alt": "Avis client, chaise de bar velours marron",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:01:19Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-transparent-pieds-noirs-65-cm-lot-de-2-09-avis-client.jpg?v=1794610882"
+   }
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "produit": "gid://shopify/Product/16374692315461",
+ "handle": "tabouret-de-bar-de-cuisine-terracotta-tissu-chenille",
+ "date": "2026-11-18 15:30",
+ "medias": [
+  {
+   "id": "gid://shopify/MediaImage/76191482282309",
+   "alt": "Lot de 4 tabourets de bar en chenille terracotta sur fond blanc",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:09:09Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-chenille-terracotta-65-cm-lot-de-4-01-cover-fond-blanc.jpg?v=1794611352"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76191482315077",
+   "alt": "Quatre tabourets de bar terracotta devant un îlot",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:09:09Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-chenille-terracotta-65-cm-lot-de-4-02-ilot-matin.jpg?v=1794611352"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76191482347845",
+   "alt": "Tabouret de bar terracotta, assise à 65 cm",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:09:09Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-chenille-terracotta-65-cm-lot-de-4-03-hauteur.jpg?v=1794611351"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76191482380613",
+   "alt": "Gros plan sur la chenille terracotta du tabouret de bar",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:09:09Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-chenille-terracotta-65-cm-lot-de-4-04-macro-matiere.jpg?v=1794611352"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76191482413381",
+   "alt": "Pieds en métal noir et repose-pieds du tabouret de bar terracotta",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:09:09Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-chenille-terracotta-65-cm-lot-de-4-05-tenue.jpg?v=1794611352"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76191482446149",
+   "alt": "Tabouret de bar terracotta avec dossier arrondi et repose-pieds",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:09:09Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-chenille-terracotta-65-cm-lot-de-4-06-confort.jpg?v=1794611351"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76191482478917",
+   "alt": "Tabouret de bar terracotta glissé sous le plan",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:09:09Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-chenille-terracotta-65-cm-lot-de-4-07-dossier.jpg?v=1794611351"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76191482511685",
+   "alt": "Cotes du tabouret de bar terracotta",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:09:09Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-chenille-terracotta-65-cm-lot-de-4-08-cotes.jpg?v=1794611351"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76191482544453",
+   "alt": "Avis client, tabouret de bar velours marron",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:09:09Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-chenille-terracotta-65-cm-lot-de-4-09-avis-client.jpg?v=1794611351"
+   }
+  }
+ ]
+}
