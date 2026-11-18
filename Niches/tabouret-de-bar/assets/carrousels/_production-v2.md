@@ -58,7 +58,7 @@ Les décors suivent la bibliothèque. D5 à D27 servent d'abord ; une fois les 2
 | 27 | `tabouret-pliant-noir-80-cm` | 608917560108173 | D4 | à faire |
 | 28 | `tabouret-velours-bleu-canard-reglable` | 609508654999146 | D5 | à faire |
 | 29 | `tabouret-chenille-terracotta-65-cm-lot-4` | 609759910563068 | D6 | à faire |
-| 30 | `tabouret-transparent-pieds-noirs-65-cm` | 609855205152024 | D7 | à faire |
+| 30 | `tabouret-transparent-pieds-noirs-65-cm` | 609855205152024 | D7 | en cours sur le PC (lancé le 18-11) |
 
 ## Copies
 
