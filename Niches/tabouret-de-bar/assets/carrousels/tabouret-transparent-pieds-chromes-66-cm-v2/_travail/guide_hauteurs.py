@@ -17,7 +17,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 FONTS = sys.argv[1]; SRC = sys.argv[2]; OUT = sys.argv[3]
 SOL = int(sys.argv[4]); SEAT = int(sys.argv[5])
 GRAINES = [tuple(int(v) for v in p.split(',')) for p in sys.argv[6].split(';') if p] if len(sys.argv) > 6 else []
-SEUIL = int(sys.argv[7]) if len(sys.argv) > 7 else 14
+SEUIL = int(sys.argv[7]) if len(sys.argv) > 7 else 6
 # Code couleur demandé par Raji le 16/11 : celui du guide de Maison Pavane (fond #FBF9F7, brun #554433).
 CREME = (251, 249, 247); NOIR = (85, 68, 51); GRIS = (112, 108, 104); TIRET = (176, 170, 163)
 G = lambda s: ImageFont.truetype(f'{FONTS}/Gloock-Regular.ttf', s)
@@ -32,18 +32,18 @@ src = Image.open(SRC).convert('RGB'); W, H = src.size; px = src.load()
 ff = src.copy()
 for c in [(0, 0), (W - 1, 0), (0, H - 1), (W - 1, H - 1)] + GRAINES:
     ImageDraw.floodfill(ff, c, (255, 0, 255), thresh=SEUIL)
+# TRANSPARENT : l'intérieur de la coque est un gris très clair (242 à 245) et le fond un blanc de 253 à 255. Avec un seuil de 6
+# (14 chez le cannage), le remplissage depuis les coins s'arrête au bord de la coque : la coque entière reste dans la silhouette.
+# Les points GRAINES vident le fond enfermé entre les deux pieds, l'anneau et l'assise.
+# Près du sol, seuls les patins noirs sont gardés : le chrome y touche l'ombre grise portée, qu'on ne veut pas.
 fp = ff.load(); m = Image.new('L', (W, H), 0); mp = m.load()
 for y in range(H):
     for x in range(W):
         p = px[x, y]
-        if y > SOL - 40:   # près du sol : le bois seul (saturé), pas l'ombre grise portée sous les pieds
-            if max(p) - min(p) > 40 or max(p) < 90: mp[x, y] = 255   # bois saturé, ou patins noirs
+        if y > SOL - 20:   # près du sol : les patins noirs seuls, pas l'ombre grise portée sous les pieds
+            if max(p) < 90: mp[x, y] = 255
         elif fp[x, y] != (255, 0, 255): mp[x, y] = 255
 m = m.filter(ImageFilter.MedianFilter(5))
-# Bande du sol : ouverture (érosion puis dilatation) pour retirer les fines pointes laissées par les patins des pieds
-# du fond, visibles entre les deux pieds proches sur le profil ; les pieds proches, larges, restent entiers.
-bande = m.crop((0, SOL - 60, W, H)).filter(ImageFilter.MinFilter(15)).filter(ImageFilter.MaxFilter(15))
-m.paste(bande, (0, SOL - 60))
 bb = m.getbbox(); TOP = bb[1]
 def silhouette(assise_cm):
     return m.crop((0, TOP, W, SOL + 1)), SEAT - TOP

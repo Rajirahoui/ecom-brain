@@ -1,33 +1,34 @@
-# Trace les cotes fournisseur (Temu 605638771992879, refs/5-cotes-fournisseur.jpg = galerie/04.jpg) sur la base générée 03-cotes-base.png.
-# Copie du cotes.py du scandinave coque blanche (../../tabouret-scandinave-coque-blanche-69-cm-v2/_travail/cotes.py), lui-même copie du gris.
-# Valeurs du fournisseur tracées (galerie/04.jpg) :
-#   largeur du dossier 39 cm, largeur de l'assise 41,5 cm, hauteur d'assise 66 cm, hauteur totale 96 cm, repose-pieds à 22 cm du sol.
+# Trace les cotes fournisseur (Temu 603524406589858, refs/5-cotes-fournisseur.jpg = detail/04.jpg) sur la base générée 03-cotes-base.png.
+# Copie du cotes.py du cannage et bois 66 cm (../../tabouret-cannage-rotin-bois-66-cm-v2/_travail/cotes.py), lui-même copie du gris.
+# Valeurs du fournisseur tracées (detail/04.jpg, reprises dans la fiche) :
+#   largeur de l'assise 45 cm, anneau repose-pieds de 48,5 cm (sa largeur, lue d'un bord à l'autre), anneau à 21,5 cm du sol,
+#   hauteur d'assise 66 cm, hauteur totale 102 cm.
 # Non tracées :
-#   - profondeur d'assise 38 cm et profondeur au sol 46 cm : illisibles sur une vue presque de face ;
-#   - largeur au sol 48 cm (galerie/04) : la fiche (fiches-produits/tabouret-cannage-rotin-bois-66-cm.json) dit « 46 × 46 cm » ;
-#     on ne trace pas une valeur que le texte de la page contredit (écart signalé dans le README) ;
-#   - 32 cm de dossier (vue de profil du fournisseur) : sur la base de face, son point bas ne se lit pas.
-# Jamais de « Ø ».
+#   - profondeur d'assise 39 cm : illisible sur une vue presque de face ;
+#   - 41,5 et 59 cm au sol : le schéma ne dit pas laquelle est la profondeur (la fiche ne les retient pas non plus).
+# Jamais de « Ø » : la largeur de l'anneau est écrite « 48,5 cm ».
+# Base : essai 2 (_travail/03-cotes-base.png). L'essai 1 (_travail/03-cotes-base-essai1-45-degres.png) était vu à 45 degrés,
+# largeur d'assise illisible.
 #
 # Usage :
-#   python3 cotes.py --mesure _travail/03-cotes-base.png   -> profil des rangs non blancs, pour relever les coordonnées ci-dessous
+#   python3 cotes.py --mesure _travail/03-cotes-base.png   -> étendue des rangs non blancs, pour relever les coordonnées ci-dessous
 #   python3 cotes.py _travail/03-cotes-base.png 03-cotes.png -> trace les cotes
 from PIL import Image, ImageDraw, ImageFont
 import sys
 
 # --- Coordonnées relevées le 18-11 sur la base générée (balayage des rangs non blancs, puis zoom à la grille).
-HAUT = 101          # y du haut du dossier (point le plus haut, x = 463)
-DOSSIER = (188, 571, 220)   # (x gauche, x droit, y) : bords du dossier à sa plus grande largeur, pour les 39 cm
-Y_39 = 58           # y de la cote des 39 cm, au-dessus du dossier
-ASSISE = 458        # y du dessus du coussin, à son bord droit (pointe droite x = 715)
-LARG = (224, 722, 472)   # (x gauche, x droit, y) : bords gauche et droit de l'assise, pour les 41,5 cm
-REPOSE = 887        # y du dessus du repose-pieds, contre le pied avant droit
-SOL = 1086          # y du bas du patin du pied avant droit (sol des verticales de droite)
-X_ASSISE_D = 726    # x du bord droit de l'assise (départ des tirets des 66 cm)
-X_REPOSE_D = 731    # x du bord droit du pied avant droit à la hauteur du repose-pieds (départ des tirets des 22 cm)
-X_DOSSIER_D = 470   # x du point haut du dossier (départ des tirets des 96 cm)
-X_PIED_D = 756      # x du patin avant droit au sol (départ des tirets du sol)
-X_22, X_66, X_96 = 830, 950, 1070   # x des trois verticales, dans la bande blanche de droite, de gauche à droite
+HAUT = 122          # y du haut du dossier
+X_DOSSIER_D = 444   # x du bord droit du haut du dossier (départ des tirets des 102 cm)
+ASSISE = 505        # y du dessus de l'assise, à son bord droit (pointe droite x = 704, y = 512)
+X_ASSISE_D = 706    # x du bord droit de l'assise (départ des tirets des 66 cm)
+LARG = (249, 704, 512)   # (x gauche, x droit, y) : bords gauche et droit de l'assise à sa plus grande largeur, pour les 45 cm
+ANNEAU = (236, 677, 895) # (x gauche, x droit, y) : bords gauche et droit de l'anneau, à mi-tube, pour les 48,5 cm
+Y_48 = 1172         # y de la cote des 48,5 cm, sous les patins
+REPOSE = 895        # y de l'anneau (milieu du tube) contre le pied avant droit
+X_REPOSE_D = 680    # x de l'anneau au pied avant droit (départ des tirets des 21,5 cm)
+SOL = 1110          # y du bas du patin du pied avant droit (sol des verticales de droite)
+X_PIED_D = 718      # x du patin avant droit au sol (départ des tirets du sol)
+X_21, X_66, X_102 = 805, 940, 1085   # x des trois verticales, dans la bande blanche de droite
 
 
 def mesure(chemin):
@@ -36,19 +37,13 @@ def mesure(chemin):
     for y in range(0, H, 6):
         xs = [x for x in range(W) if min(px[x, y]) < 236]
         if not xs: continue
-        bois = [x for x in xs if max(px[x, y]) - min(px[x, y]) > 60 and max(px[x, y]) < 230]   # noyer : pixels saturés
-        noir = [x for x in xs if max(px[x, y]) < 70]                          # tiges et repose-pieds noirs, patins
+        noir = [x for x in xs if max(px[x, y]) < 70]                          # patins noirs
         f = lambda l: f'{l[0]}-{l[-1]}({len(l)})' if l else '-'
-        print(f'y={y:4d} tout {f(xs):>16} bois {f(bois):>16} noir {f(noir):>14}')
+        print(f'y={y:4d} tout {f(xs):>16} noir {f(noir):>14}')
 
 
 if len(sys.argv) > 2 and sys.argv[1] == '--mesure':
     mesure(sys.argv[2]); sys.exit(0)
-
-manque = [n for n in ('HAUT', 'DOSSIER', 'Y_39', 'ASSISE', 'REPOSE', 'SOL', 'LARG', 'X_ASSISE_D', 'X_REPOSE_D', 'X_DOSSIER_D', 'X_PIED_D', 'X_22', 'X_66', 'X_96')
-          if globals()[n] is None]
-if manque:
-    sys.exit('Coordonnées non mesurées : ' + ', '.join(manque) + ' (lancer d\'abord --mesure sur la base générée)')
 
 base = Image.open(sys.argv[1]).convert('RGB')
 d = ImageDraw.Draw(base)
@@ -81,17 +76,17 @@ def horizontale(x1, x2, y, txt, tick=14, fond=True):
     if fond: etiquette((x1 + x2) / 2, y, txt)
 
 
-# 39 cm : largeur du dossier, cote au-dessus, rappels en tirets depuis ses bords
-tirets(DOSSIER[0], DOSSIER[2], DOSSIER[0], Y_39 - 8); tirets(DOSSIER[1], DOSSIER[2], DOSSIER[1], Y_39 - 8)
-horizontale(DOSSIER[0], DOSSIER[1], Y_39, '39 cm')
-# 41,5 cm : largeur de l'assise, sur sa face avant
-horizontale(LARG[0], LARG[1], LARG[2], '41,5 cm')
-# 22 cm : repose-pieds
-tirets(X_REPOSE_D, REPOSE, X_22 + 8, REPOSE); verticale(X_22, REPOSE, SOL, '22 cm')
+# 45 cm : largeur de l'assise, à sa plus grande largeur
+horizontale(LARG[0], LARG[1], LARG[2], '45 cm')
+# 48,5 cm : largeur de l'anneau repose-pieds, rappels en tirets depuis ses bords jusque sous les patins
+tirets(ANNEAU[0], ANNEAU[2] + 8, ANNEAU[0], Y_48 + 8); tirets(ANNEAU[1], ANNEAU[2] + 8, ANNEAU[1], Y_48 + 8)
+horizontale(ANNEAU[0], ANNEAU[1], Y_48, '48,5 cm')
+# 21,5 cm : anneau repose-pieds
+tirets(X_REPOSE_D, REPOSE, X_21 + 8, REPOSE); verticale(X_21, REPOSE, SOL, '21,5 cm')
 # 66 cm : hauteur d'assise
 tirets(X_ASSISE_D, ASSISE, X_66 + 8, ASSISE); verticale(X_66, ASSISE, SOL, '66 cm')
-# 96 cm : hauteur totale
-tirets(X_DOSSIER_D, HAUT, X_96 + 8, HAUT); verticale(X_96, HAUT, SOL, '96 cm')
+# 102 cm : hauteur totale
+tirets(X_DOSSIER_D, HAUT, X_102 + 8, HAUT); verticale(X_102, HAUT, SOL, '102 cm')
 # sol, sous le pied avant droit
-tirets(X_PIED_D, SOL, X_96 + 8, SOL, dash=4, gap=8)
+tirets(X_PIED_D, SOL, X_102 + 8, SOL, dash=4, gap=8)
 base.save(sys.argv[2])

@@ -14,6 +14,9 @@
 # Pas d'avis sur la fiche Temu (0 avis) : image 12 = 2e photo en situation, sans texte (12-situation), même cuisine,
 # autre cadrage (caméra de biais par la DROITE, un tabouret proche, le second plus loin le long de l'îlot).
 # Vue de dos réelle chez le fournisseur (detail/14.jpg) : les images 9 et 10 restent des vues de dos.
+# Image 3 (base des cotes), essai 1 : vue à 45 degrés (un pied devant au milieu), largeur d'assise illisible : « presque de face » précisé.
+# Image 7, essai 1 : coque entière, haut du dossier collé au bord (2 %) : coupe à droite décrite deux fois, marge du haut rappelée.
+# Image 7, essai 2 : coupe à droite et marge justes, mais renfort en « + » (un bras vers le milieu du bord avant, sans pied) : X diagonal précisé.
 # Hauteur de l'îlot : 92 cm, assise fixe 66 cm + 26 cm, dans le plan conseillé de la fiche (90 à 96 cm).
 # Le haut du dossier (102 cm) dépasse le plan d'environ 10 cm, comme sur les photos du fournisseur (galerie/01, 03).
 from pathlib import Path
@@ -100,7 +103,8 @@ Create ONE ultra-realistic studio packshot, square 1:1. It will be the base of a
 
 COMPOSITION
 - Exactly ONE bar stool on a seamless pure white background, no props.
-- Almost frontal: turned only about 15 degrees to the right, so the full width of the seat, of the round footrest ring and of the two front legs reads clearly.
+- Almost frontal: the stool FACES the camera, turned only about 15 degrees to the right, so the full width of the seat, of the round footrest ring and of the two front legs reads clearly.
+- The front rim of the seat runs almost horizontally across the image; the two FRONT legs stand on the left and on the right of the image, the two rear legs between them, slightly behind. It is NOT a 45-degree three-quarter view: no single leg stands in the middle at the front.
 - SMALL in the frame: about 45% of the image width and 70% of the image height. Its axis at about 45% of the width. Top of the backrest at about 15% from the top; bottom of the feet at about 87% from the top. Wide empty white band on the right.
 - Camera at seat height, level, 85 mm lens, f/11. Soft studio light, soft contact shadow only.
 
@@ -147,9 +151,11 @@ Create ONE ultra-realistic close-up studio photograph, square 1:1, of the TOP of
 COMPOSITION
 - Seamless pure white background. Close crop: only the clear shell, plus the chrome X brace under the seat and the very top of the chrome legs at the bottom edge.
 - The stool is BIG, to the RIGHT of center, and CUT by the RIGHT edge of the image: the right side of the backrest and of the seat go OUT of frame on the right (about one fifth of the shell's width is cut off); its left side is fully visible with white space on the left.
-- Top of the backrest about 12% from the top; front edge of the seat about 75% from the top.
+- The right edge of the image passes THROUGH the shell: the right rim of the backrest, the right rim of the seat and the two right legs are NOT in the picture. The shell must touch and cross the right border of the image from top to bottom of the seat. It is not a full view of the shell.
+- Top of the backrest about 12% from the top, with clear white space above it; front edge of the seat about 75% from the top.
 - Almost frontal, turned very slightly to the left; camera a little above the seat, looking slightly down. 100 mm lens, f/8. Soft studio light.
 - Crisp detail on the rounded rim of the shell, the clearness of the plastic, and the chrome X brace with its bolts seen through the seat.
+- Seen from slightly above through the clear seat, the chrome brace reads as a DIAGONAL X: its four arms run from the center to the tops of the four legs, which stand at the four CORNERS under the seat (front-left, front-right, back-left, back-right). No arm points straight to the middle of the front edge; there is no leg and no cap in the middle of the front edge.
 
 {PRODUIT}
 
