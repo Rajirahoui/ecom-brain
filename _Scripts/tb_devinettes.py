@@ -94,6 +94,12 @@ def blocs_collection(src: Source, h1: str) -> list[tuple[str, str]]:
 FICHES = Path(__file__).resolve().parent.parent / "Niches/tabouret-de-bar/fiches-produits"
 
 
+def charger_fiche(slug: str) -> dict:
+    """La fiche telle que la boutique la range : sans les tags cédés à ses copies (son 1er tag est sa vraie mère)."""
+    from tb_copies import toutes_les_fiches
+    return next(f for f in toutes_les_fiches() if f["slug"] == slug)
+
+
 def mots_fiche(f: dict) -> list[str]:
     """Le mot-clé d'une fiche = celui de sa collection mère (1er tag), avec la base de son titre (tabouret ou chaise)."""
     base = "chaise" if _ascii(f["titre"]).startswith("chaise") else "tabouret"
@@ -207,7 +213,7 @@ if __name__ == "__main__":
         prep(Path(dossier), reste)
     elif cmd == "prep-fiches":
         for slug in reste:
-            prep_fiche(json.loads((FICHES / f"{slug}.json").read_text(encoding="utf-8")), Path(dossier))
+            prep_fiche(charger_fiche(slug), Path(dossier))
             print(slug, len(list((Path(dossier) / slug).glob("[0-9]*.txt"))), "textes")
     elif cmd == "juge":
         from collections import Counter

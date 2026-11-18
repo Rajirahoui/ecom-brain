@@ -131,3 +131,9 @@ def test_prep_fiche_ecrit_les_textes_masques_et_les_mots(tmp_path):
     haut = (d / "01-haut.txt").read_text(encoding="utf-8")
     assert "███\n███ doux, assise à 65 cm" in haut and "velours" not in haut.lower()
     assert (d / "mots.json").read_text(encoding="utf-8") == '["tabouret", "bar", "velours"]'
+
+
+def test_une_fiche_se_charge_avec_sa_mere_reelle_tags_cedes_aux_copies_retires():
+    # Terracotta : « chaise-de-bar-terracotta » est cédé à sa copie ; sa mère réelle est « tabouret-de-bar-tissu ».
+    f = dv.charger_fiche("tabouret-chenille-terracotta-65-cm-lot-4")
+    assert dv.mots_fiche(f) == ["tabouret", "bar", "tissu"]
