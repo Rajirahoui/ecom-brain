@@ -29,7 +29,7 @@ Provisoire : **409.90 €** le lot de 2 (fournisseur 163.93 € × 2,5, arrondi 
 
 ## Puces
 
-- **Un dossier façon osier**, tressé comme une vannerie de saule
+- **Un dossier tressé**, en fibre naturelle
 - **Assise à 67 cm**, pour un plan de 92 à 97 cm
 - **Une assise rembourrée**, gainée de lin beige
 - **Un cadre en bois clair**, avec repose-pieds en bois

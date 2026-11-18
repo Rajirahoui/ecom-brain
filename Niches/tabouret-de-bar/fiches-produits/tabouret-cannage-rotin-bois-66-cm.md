@@ -29,7 +29,7 @@ Provisoire : **309.90 €** le lot de 2 (fournisseur 120.32 € × 2,5, arrondi 
 
 ## Puces
 
-- **Un dossier en rotin, tige de palmier tressée en étoile**, dans un cadre en bois
+- **Un dossier en cannage de rotin**, dans un cadre en bois
 - **Assise à 66 cm**, pour un plan de 90 à 96 cm
 - **Une assise rembourrée beige**, en simili cuir
 - **Pieds en bois**, avec un repose-pieds en métal noir

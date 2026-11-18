@@ -32,7 +32,7 @@ Provisoire : **209.90 €** le lot de 2 (fournisseur 82.74 € × 2,5, arrondi �
 - **Assise de 55 à 76 cm**, elle se règle sur votre plan de cuisine
 - **Tient 150 kg** sur un vérin à gaz et un socle chromé de 41 cm
 - **Pour manger midi et soir**, dossier matelassé et accoudoirs
-- **Un simili cuir gris**, qui s'essuie d'un coup d'éponge
+- **S'essuie d'un coup d'éponge**, simili cuir gris
 
 ## Description
 

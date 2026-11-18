@@ -29,7 +29,7 @@ Provisoire : **199.90 €** le lot de 2 (fournisseur 78.66 € × 2,5, arrondi �
 
 ## Puces
 
-- **Un rouge franc, celui de son nom**, en simili cuir matelassé
+- **Un rouge franc**, en simili cuir matelassé
 - **Assise de 63 à 83 cm**, pour un plan de 90 à 110 cm
 - **Une assise baquet**, rembourrée de mousse
 - **Repose-pieds et pied chromés**, avec un anneau antidérapant

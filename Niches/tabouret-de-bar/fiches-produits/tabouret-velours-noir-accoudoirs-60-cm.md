@@ -31,7 +31,7 @@ Provisoire : **209.90 €** le lot de 2 (fournisseur 80.96 € × 2,5, arrondi �
 
 - **Une assise fauteuil**, dossier et accoudoirs d'un seul tenant
 - **Assise à 60 cm**, pour un plan de 85 à 90 cm
-- **Un tissu velouté noir**, piqué en losanges
+- **Velours noir matelassé**, piqué en losanges
 - **Quatre pieds en métal noir**, avec repose-pieds
 
 ## Description

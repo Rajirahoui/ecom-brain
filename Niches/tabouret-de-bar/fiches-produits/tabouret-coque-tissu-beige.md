@@ -32,7 +32,7 @@ Provisoire : **209.90 €** le lot de 2 (fournisseur 80.84 € × 2,5, arrondi �
 - **Assise de 63 à 85 cm**, elle se règle sur votre îlot ou votre bar
 - **Tient 120 kg** sur un vérin à gaz et un socle de 41,5 cm
 - **Pour manger midi et soir**, coque enveloppante et repose-pieds
-- **Un tissu beige, entre sable et crème**, sur un dossier coquille de 45 cm
+- **Le dos bien calé** par un dossier coquille de 45 cm
 
 ## Description
 

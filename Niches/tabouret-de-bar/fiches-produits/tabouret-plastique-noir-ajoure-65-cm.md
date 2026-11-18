@@ -31,7 +31,7 @@ Provisoire : **139.90 €** le lot de 2 (fournisseur 54.57 € × 2,5, arrondi �
 
 - **Une coque enveloppante**, dossier ajouré en losanges
 - **Assise à 64,5 cm**, pour un plan de 90 à 95 cm
-- **Un polypropylène qui s'essuie**, d'un coup d'éponge
+- **Un plastique qui s'essuie**, d'un coup d'éponge
 - **Repose-pieds en métal noir**, sur les quatre côtés
 
 ## Description

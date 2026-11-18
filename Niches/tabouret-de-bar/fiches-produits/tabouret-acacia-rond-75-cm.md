@@ -29,7 +29,7 @@ Provisoire : **199.90 €** le lot de 2 (fournisseur 77.97 € × 2,5, arrondi �
 
 ## Puces
 
-- **Tout en bois d'acacia**, pieds et traverses compris
+- **Tout en bois d'acacia**, veiné et chaleureux
 - **Assise à 75 cm**, pour un plan de 100 à 105 cm
 - **Dedans comme dehors**, de la cuisine à la terrasse
 - **Double repose-pieds**, deux niveaux de traverses

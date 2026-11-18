@@ -31,7 +31,7 @@ Provisoire : **359.90 €** le lot de 4 (fournisseur 140.98 € × 2,5, arrondi 
 
 - **Un lot de 4**, pour tout l'îlot d'un coup
 - **Assise à 65 cm**, pour un plan de 90 à 95 cm
-- **Un tissu chenille terracotta**, couleur argile cuite
+- **Une chenille terracotta**, douce et chaleureuse
 - **Pieds en métal noir**, avec un repose-pieds
 
 ## Description

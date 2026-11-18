@@ -31,7 +31,7 @@ Provisoire : **189.90 €** le lot de 2 (fournisseur 75.91 € × 2,5, arrondi �
 
 - **Un velours bordeaux**, capitonné en carrés
 - **Assise de 59,5 à 81 cm**, pour un plan de 85 à 110 cm
-- **Une assise baquet au toucher velouté**, qui enveloppe le dos
+- **Une assise baquet**, qui enveloppe le dos
 - **Pied et repose-pieds noirs**, mats
 
 ## Description

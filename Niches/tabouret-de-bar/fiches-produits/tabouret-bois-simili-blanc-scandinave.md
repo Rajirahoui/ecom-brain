@@ -29,7 +29,7 @@ Provisoire : **209.90 €** le lot de 2 (fournisseur 81.79 € × 2,5, arrondi �
 
 ## Puces
 
-- **Le style scandinave**, bois clair et simili blanc des cuisines du Nord
+- **Un style scandinave**, bois clair et simili cuir blanc
 - **Assise à 65 cm**, pour un plan de 90 à 95 cm
 - **Assise et dossier rembourrés**, garnis de mousse
 - **Repose-pieds en bois**, sur une structure à traverses

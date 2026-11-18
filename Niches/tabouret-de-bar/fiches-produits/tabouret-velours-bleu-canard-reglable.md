@@ -29,7 +29,7 @@ Provisoire : **259.90 €** le lot de 2 (fournisseur 101.65 € × 2,5, arrondi 
 
 ## Puces
 
-- **Un velours bleu canard**, la couleur des plumes du colvert
+- **Un velours bleu canard**, profond et doux
 - **Assise de 60 à 82 cm**, pour un plan de 85 à 110 cm
 - **Un dossier arrondi**, à surpiqûres verticales
 - **Vérin, repose-pieds et pied noirs**, avec anneau antidérapant

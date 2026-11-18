@@ -32,7 +32,7 @@ Provisoire : **219.90 €** le lot de 2 (fournisseur 87.14 € × 2,5, arrondi �
 - **Assise de 63 à 84 cm**, elle se règle sur votre îlot ou votre bar
 - **Tient 150 kg** sur un vérin à gaz et un socle de 41 cm
 - **Pour manger midi et soir**, dossier matelassé et accoudoirs
-- **Un tissu velouté gris**, avec des accoudoirs en métal
+- **Les bras bien posés** sur des accoudoirs en métal
 
 ## Description
 

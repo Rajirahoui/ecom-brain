@@ -32,7 +32,7 @@ Provisoire : **179.90 €** le lot de 4 (fournisseur 70.54 € × 2,5, arrondi �
 - **Un lot de 4**, pour tout l'îlot d'un coup
 - **Assise à 72 cm**, pour un plan de 89 à 99 cm
 - **Sans dossier**, ils se rangent sous le plan
-- **Tient 150 kg**, sur des tubes carrés en métal noir, style atelier
+- **Tient 150 kg**, sur une structure en métal noir
 
 ## Description
 

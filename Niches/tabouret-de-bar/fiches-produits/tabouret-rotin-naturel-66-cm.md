@@ -31,7 +31,7 @@ Provisoire : **319.90 €** le lot de 2 (fournisseur 124.68 € × 2,5, arrondi 
 
 - **Une coque en rotin tressé**, dossier et assise d'un seul tenant
 - **Assise à 66 cm**, pour un plan de 89 à 99 cm
-- **Un style bohème**, l'esprit des vacances dans la cuisine
+- **Un style bohème**, chaud et léger dans la cuisine
 - **Repose-pieds en acier noir**, avec patins antidérapants
 
 ## Description

@@ -32,7 +32,7 @@ Provisoire : **199.90 €** le lot de 2 (fournisseur 79.73 € × 2,5, arrondi �
 - **Assise de 61,5 à 83,5 cm**, elle se règle sur votre îlot ou votre bar
 - **Socle de 41,5 cm** et vérin à gaz
 - **Pour manger midi et soir**, assise rembourrée et repose-pieds
-- **Un simili presque noir**, qui s'essuie d'un coup d'éponge
+- **S'essuie d'un coup d'éponge**, simili cuir anthracite
 
 ## Description
 

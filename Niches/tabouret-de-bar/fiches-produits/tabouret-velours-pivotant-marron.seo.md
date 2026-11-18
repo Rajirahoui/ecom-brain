@@ -31,7 +31,7 @@ Provisoire : **219.90 €** le lot de 2 (fournisseur 85.94 € × 2,5, arrondi �
 
 - **Assise de 53 à 73 cm**, elle se règle sur votre îlot ou votre bar
 - **Tient 150 kg** sur un vérin à gaz et un socle de 41 cm
-- **Pour manger midi et soir**, dossier velouté et accoudoirs
+- **Pour manger midi et soir**, dossier enveloppant et accoudoirs
 - **Pivote à 360°**, on s'assoit sans reculer le tabouret
 
 ## Description
