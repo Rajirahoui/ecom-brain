@@ -81,6 +81,7 @@ Décors écartés : les scènes de terrasse, de jardin et de bord de mer. Les sc
 | D1 | Tabouret pivotant velours noir matelassé à accoudoirs (Temu 601100684549472), carrousel v2 | 2026-11-16 |
 | D3 | Tabouret tissu vert à coussins, dossier lombaire (Temu 601101558970824), carrousel v2 | 2026-11-17 |
 | D4 | Tabouret tissu gris clair réglable, dossier à 6 carrés (Temu 601099657140716), carrousel v2 | 2026-11-17 |
+| D4 (2e usage) | Tabouret pliant noir, 80 cm (Temu 608917560108173), carrousel v2 fait sur le PC : table haute en pin à 107 cm, plateau en rotin et tasses, pothos, appareil de biais | 2026-11-18 |
 | D7 | Tabouret simili cuir rouge matelassé, pied chromé réglable (Temu 601099625246036), carrousel v2 | 2026-11-17 |
 | D7 (2e usage) | Tabouret transparent à pieds noirs, 65 cm (Temu 609855205152024), carrousel v2 fait sur le PC : plan en chêne à 92 cm, carreaux à étoiles, appareil de biais | 2026-11-18 |
 | D6 | Tabouret velours gris foncé à accoudoirs, réglable (Temu 601099657628589), carrousel v2 | 2026-11-17 |
