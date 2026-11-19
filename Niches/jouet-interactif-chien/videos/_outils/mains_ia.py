@@ -37,7 +37,7 @@ m.CLES, m.CLIPS, m.VERIF, m.BRUTS = CLES, CLIPS, VERIF, BRUTS
 m.REGISTRE, m.PROJET = F / 'depenses.jsonl', f'TDN-{CREA}-mains-femme-ia'
 # 19/11, Raji : « si c'est bon, tu feras tout » (devis annoncé ~500 cr pour les 5 créas, solde 516) ; puis « si besoin, tu peux
 # utiliser plus de crédits, j'en ai encore » -> plafond par créa = devis + ~60 % pour refaire les plans ratés
-m.PLAFOND = {'B003': 150.0, 'B004': 130.0, 'B005': 100.0, 'B006': 260.0, 'B008': 150.0}[CREA]
+m.PLAFOND = {'B003': 260.0, 'B004': 200.0, 'B005': 100.0, 'B006': 260.0, 'B008': 150.0}[CREA]   # 19/11 ~11h : passage à Wan (« fais un truc, corrige-moi ça »)
 BASE = D / (f'{CREA}-version-finale-femme-v2.mp4' if CREA == 'B003' else f'{CREA}-version-finale-femme.mp4')
 SORTIE = D / f'{CREA}-version-finale-femme-ia.mp4'
 COMPOS = (m.T / 'ziad-femme' / 'mains') if CREA == 'B003' else (m.T / 'femme' / 'mains')
@@ -332,15 +332,26 @@ def wan_images(p):
     return [ims[min(utiles - 1, round(i * (utiles - 1) / max(1, n - 1)))] for i in range(n)]
 
 
+def source_de(p):
+    """Qui fait les images du plan : 'wan' (retouche de la vraie vidéo) > 'grok' (clés + tirage, ou fondu) > None (nuit)."""
+    if (WAN / f'edit-{p[0]}.mp4').exists(): return 'wan'
+    if (p[4] == 0 and all((CLES / f'cle-{k:04d}.png').exists() for k in cles_de(p))) or (CLIPS / f'{p[0]}-plan.mp4').exists():
+        return 'grok'
+    return None
+
+
+def images_finales(p):
+    return wan_images(p) if source_de(p) == 'wan' else images_plan(p)
+
+
 def prets():
-    return [p for p in plans() if (p[4] == 0 and all((CLES / f'cle-{k:04d}.png').exists() for k in cles_de(p)))
-            or (CLIPS / f'{p[0]}-plan.mp4').exists()]
+    return [p for p in plans() if source_de(p)]
 
 
 def verif(choix):
     for p in prets():
         if choix and p[0] not in choix and p[3] not in choix: continue
-        ims = images_plan(p); idx = list(range(0, len(ims), max(1, len(ims) // 8)))[:9]
+        ims = images_finales(p); idx = list(range(0, len(ims), max(1, len(ims) // 8)))[:9]
         TW, TH = 180, 320; pl = Image.new('RGB', (TW * len(idx), TH)); d = ImageDraw.Draw(pl)
         for j, i in enumerate(idx): pl.paste(ims[i].resize((TW, TH)), (j * TW, 0)); d.text((j * TW + 3, 3), str(p[1] + i), fill='red')
         pl.save(VERIF / f'rendu-{p[0]}.jpg', quality=85)
@@ -350,7 +361,7 @@ def verif(choix):
 def assembler():
     neuf, faits = {}, []
     for p in prets():
-        neuf.update({p[1] + i: im for i, im in enumerate(images_plan(p))}); faits.append(p[0])
+        neuf.update({p[1] + i: im for i, im in enumerate(images_finales(p))}); faits.append(f'{p[0]}:{source_de(p)}')
     tmp = F / 'video.mp4'; petites = []
     with av.open(str(BASE)) as c, av.open(str(tmp), 'w') as out:
         st = out.add_stream('libx264', rate=FPS); st.width, st.height, st.pix_fmt = 720, 1280, 'yuv420p'; st.options = {'crf': '18'}
@@ -360,7 +371,7 @@ def assembler():
             for q in st.encode(av.VideoFrame.from_image(im.convert('RGB'))): out.mux(q)
         for q in st.encode(): out.mux(q)
     codex_cles.archiver(SORTIE); tmp.replace(SORTIE)
-    manquants = [p[0] for p in plans() if p[0] not in faits]
+    manquants = [p[0] for p in plans() if not source_de(p)]
     sauts = [(i, round(float(np.abs(petites[i] - petites[i - 1]).mean()), 1)) for i in sorted(neuf) if i > 0
              and float(np.abs(petites[i] - petites[i - 1]).mean()) > 20]
     print('vidéo :', SORTIE, '| plans IA :', faits, '| encore de la nuit :', manquants, '| sauts > 20 :', sauts)
