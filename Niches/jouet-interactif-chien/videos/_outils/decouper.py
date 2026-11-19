@@ -29,20 +29,30 @@ out = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(prise), "-af", "silenc
 ss = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", out)]; se = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", out)]
 sil = list(zip(ss, se))
 dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(prise)], capture_output=True, text=True).stdout)
+# 19-11 : Lucie enchaîne parfois deux lignes sans aucun blanc (« artistes ! Ça s'appelle… ») : couper au 1er silence APRÈS
+# la ligne décalait toutes les lignes suivantes. On coupe désormais dans l'intervalle entre le dernier mot de la ligne et le
+# 1er mot de la suivante : au plus long silence qui s'y trouve, sinon au milieu.
 res = []
-fins = []
+debs, fins = [], []
 for i, l in enumerate(lignes):
     idx = [corr[k] for k, (j, _) in enumerate(plats) if j == i and k in corr]
-    fins.append(fus[max(idx)][1])
-debut = 0.0
+    debs.append(fus[min(idx)][0]); fins.append(fus[max(idx)][1])
+bornes = []
+for i in range(len(lignes) - 1):
+    a_, b_ = fins[i], debs[i + 1]
+    dedans = [(s, e) for s, e in sil if e > a_ - 0.08 and s < b_ + 0.08]
+    if dedans:
+        s, e = max(dedans, key=lambda x: x[1] - x[0]); bornes.append((max(s, a_ - 0.08), min(e, b_ + 0.02)))
+    else:
+        m = (a_ + b_) / 2; bornes.append((m, m))
+av = [e for s, e in sil if e <= debs[0] + 0.05]; debut = max(av) if av else max(0.0, debs[0] - 0.05)
 for i, l in enumerate(lignes):
-    if i == 0:
-        av = [e for s, e in sil if e <= fus[0][0] + 0.25]; debut = max(av) if av else 0.0
-    # le silence qui suit la ligne : le 1er dont la FIN dépasse la fin du dernier mot (whisper étire parfois ce mot
-    # dans le silence : 17-11, « calme. » 2,28-3,20 alors que le silence commence à 2,68)
-    ap = [(s, e) for s, e in sil if e >= fins[i] - 0.05 and s > debut + 0.3]
-    s, e = min(ap) if ap else (dur, dur)
-    res.append([round(debut, 3), round(s, 3), l]); debut = e
+    if i < len(lignes) - 1:
+        fin = bornes[i][0]
+    else:
+        ap = [s for s, e in sil if s >= fins[i] - 0.05]; fin = min(ap) if ap else dur
+    res.append([round(debut, 3), round(fin, 3), l])
+    if i < len(lignes) - 1: debut = bornes[i][1]
 for r in res: print(f"{r[0]:6.2f} {r[1]:6.2f} {r[1]-r[0]:5.2f}  {r[2]}")
 print("parole totale", round(sum(r[1] - r[0] for r in res), 2), "| prise", round(dur, 2))
 prise.with_name(prise.stem + "-morceaux.json").write_text(json.dumps(res, ensure_ascii=False, indent=0), encoding="utf-8")

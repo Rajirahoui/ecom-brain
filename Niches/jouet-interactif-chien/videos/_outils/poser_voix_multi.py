@@ -155,24 +155,42 @@ CREAS = {
 
 
 # Voix de Lucie : mêmes fenêtres de la source ; plans face caméra = clips de la FEMME (_travail/femme/clips).
+# B004 : prise « patch » = 5 phrases plus proches des mots de la bouche / plus courtes ; « c » = phrase 15 sans « tu vois »
+# (la bouche de P23 ne le dit pas) ; « p2 » ligne 12 = « Et hop, tu recommences. » (« Tu effaces, » chevauchait « zéro saleté » de P18).
 _LU = lambda c, i: [(f"lucie-{c.lower()}", i)]
 CREAS_LUCIE = {
     "B004": dict(duree=41.833, lignes=[
         (0.36, _LU("B004", 0), None), (2.40, _LU("B004", 1), None), (4.20, _LU("B004", 2), None), (7.22, _LU("B004", 3), None),
         (9.18, _LU("B004", 4), L("B004", "femme/clips/P11", 277, 372)),
         (12.56, _LU("B004", 5), None),
-        (16.10, _LU("B004", 6), L("B004", "femme/clips/P13", 509, 549)),
+        (16.10, [("lucie-b004-patch", 0), ("lucie-b004", 6)], L("B004", "femme/clips/P13", 509, 549)),
         (18.54, _LU("B004", 7), None),
-        (20.60, _LU("B004", 8), L("B004", "femme/clips/P15", 618, 691)),
+        (20.60, [("lucie-b004-patch", 1), ("lucie-b004", 8)], L("B004", "femme/clips/P15", 618, 691)),
         (23.06, _LU("B004", 9), None),
         (25.20, _LU("B004", 10), L("B004", "femme/clips/P18", 752, 795)),
-        (26.66, _LU("B004", 11), L("B004", "femme/clips/P20", 828, 868)),
+        (26.66, [("lucie-b004-p2", 1)], L("B004", "femme/clips/P20", 828, 868)),
         (28.86, _LU("B004", 12), None),
-        (31.13, _LU("B004", 13), L("B004", "femme/clips/P22", 934, 1006)),
-        (33.57, _LU("B004", 14), L("B004", "femme/clips/P23", 1007, 1111)),
-        (36.64, _LU("B004", 15), None),
+        (31.13, [("lucie-b004-patch", 3), ("lucie-b004", 13)], L("B004", "femme/clips/P22", 934, 1006)),
+        (33.57, [("lucie-b004-c", 0)], L("B004", "femme/clips/P23", 1007, 1111)),
+        (36.64, [("lucie-b004-patch", 4), ("lucie-b004", 15)], None),
         (40.17, _LU("B004", 16), L("B004", "femme/clips/P26", 1205, 1254)),
     ]),
+    "B003": dict(duree=41.833, lignes=[
+        (0.08, _LU("B003", 0), L("B003", "ziad-femme/v2/clips/S01", 0, 120)),
+        (4.16, _LU("B003", 1), None), (8.72, _LU("B003", 2), None), (13.44, _LU("B003", 3), None), (17.88, _LU("B003", 4), None),
+        (22.92, _LU("B003", 5), None), (26.34, _LU("B003", 6), None), (30.96, _LU("B003", 7), None), (35.78, _LU("B003", 8), None),
+        (38.06, _LU("B003", 9), L("B003", "ziad-femme/v2/clips/S20", 1131, 1254)),
+    ]),
+    # B007 = P21 de la créa 4 (0 -> 2,17 s) puis la créa 3 depuis son image 121 : 1re phrase = 1re phrase de Lucie en créa 4.
+    "B007": dict(duree=39.967, lignes=[
+        (0.00, [("lucie-b004", 0)], None),
+        (2.30, _LU("B003", 1), None), (6.86, _LU("B003", 2), None), (11.58, _LU("B003", 3), None), (16.02, _LU("B003", 4), None),
+        (21.06, _LU("B003", 5), None), (24.48, _LU("B003", 6), None), (29.10, _LU("B003", 7), None), (33.92, _LU("B003", 8), None),
+        (36.20, _LU("B003", 9), L("B003", "ziad-femme/v2/clips/S20", 1075, 1198)),
+    ]),
+    "B005": dict(duree=22.367, lignes=[(s, _LU("B005", i), None) for i, s in enumerate((0.00, 3.52, 6.08, 9.30, 13.62, 17.92))]),
+    "B006": dict(duree=35.533, lignes=[(s, _LU("B006", i), None) for i, s in enumerate((0.00, 3.32, 7.38, 11.54, 14.94, 21.64, 25.30, 29.78))]),
+    "B008": dict(duree=34.066, lignes=[(s, _LU("B008", i), None) for i, s in enumerate((0.00, 3.84, 9.80, 14.00, 18.00, 24.68, 27.40, 31.20))]),
 }
 if VOIX == "voix-lucie":
     CREAS.update(CREAS_LUCIE)
