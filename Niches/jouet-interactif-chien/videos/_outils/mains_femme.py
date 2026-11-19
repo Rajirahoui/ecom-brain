@@ -16,7 +16,7 @@ from PIL import Image, ImageDraw
 M = importlib.import_module(CREA.lower())
 BASE = VID / f'{CREA}-ardoise' / f'{CREA}-version-finale.mp4'
 OUT = M.T / 'femme' / 'mains'
-BANDE = (430, 900)
+BANDE = (430, 1150)   # 19/11 : créa 6, sous-titres jusque vers y 1090 (P14)
 ZONE_TOUT = (0, 0, 720, 1280)
 
 
@@ -33,21 +33,38 @@ SIFT = cv2.SIFT_create(nfeatures=3000)
 
 
 def masque_sous_titres(S):
-    hsv = cv2.cvtColor(S, cv2.COLOR_RGB2HSV)
-    blanc = (hsv[..., 2] > 200) & (hsv[..., 1] < 70)
-    bleu = (hsv[..., 0] > 95) & (hsv[..., 0] < 135) & (hsv[..., 1] > 110) & (hsv[..., 2] > 110)
-    noir = hsv[..., 2] < 45
-    m = ((blanc | bleu).astype(np.uint8)) & cv2.dilate(noir.astype(np.uint8), np.ones((5, 5), np.uint8))
-    m[:BANDE[0]] = 0; m[BANDE[1]:] = 0
-    m = cv2.dilate(m, np.ones((9, 9), np.uint8))
-    n, lab, st, _ = cv2.connectedComponentsWithStats(m, 8)
-    g = np.zeros_like(m)
-    for k in range(1, n):
-        if st[k, cv2.CC_STAT_AREA] > 40: g[lab == k] = 1
-    if g.sum() == 0: return g
-    ys, xs = np.nonzero(g)
-    m2 = np.zeros_like(g); m2[max(0, ys.min() - 14):ys.max() + 15, max(0, xs.min() - 14):xs.max() + 15] = 1
-    return m2
+    """19/11 : ligne de sous-titre = bande horizontale où lettres claires (blanc, jaune, bleu) et cerne noir alternent très
+    souvent (le texte), jamais les bords lumineux de l'ardoise ni la bande LED. Rend un rectangle (la ligne), ou vide."""
+    hsv = cv2.cvtColor(S, cv2.COLOR_RGB2HSV); H_, Sa, V = hsv[..., 0], hsv[..., 1], hsv[..., 2]
+    clair = (V > 160) & ((Sa < 90) | ((H_ >= 18) & (H_ <= 38) & (Sa > 60)) | ((H_ > 95) & (H_ < 140) & (Sa > 80)))
+    noir = V < 80
+    c, n = clair.astype(np.int8), noir.astype(np.int8)
+    trans = np.zeros(S.shape[:2], np.uint8)
+    for d in (1, 2, 3):   # clair puis noir (ou l'inverse) à 1-3 px : un bord de lettre cernée
+        trans[:, :-d] |= ((c[:, :-d] & n[:, d:]) | (n[:, :-d] & c[:, d:])).astype(np.uint8)
+    trans[:BANDE[0]] = 0; trans[BANDE[1]:] = 0
+    lignes = trans.sum(1).astype(np.float32)
+    lignes = np.convolve(lignes, np.ones(9) / 9, mode='same')
+    if lignes.max() < 12: return np.zeros(S.shape[:2], np.uint8)
+    y = int(lignes.argmax()); seuil = 0.35 * lignes.max()
+    y0 = y
+    while y0 > BANDE[0] and lignes[y0 - 1] > seuil: y0 -= 1
+    y1 = y
+    while y1 < BANDE[1] - 1 and lignes[y1 + 1] > seuil: y1 += 1
+    if not 14 <= y1 - y0 <= 110: return np.zeros(S.shape[:2], np.uint8)
+    cols = trans[y0:y1 + 1].sum(0)
+    xs = np.nonzero(cols > 0)[0]
+    if len(xs) < 20: return np.zeros(S.shape[:2], np.uint8)
+    # colonnes : on garde le bloc continu principal (trous de moins de 40 px = espaces entre mots)
+    groupes, debut, prec = [], xs[0], xs[0]
+    for x in xs[1:]:
+        if x - prec > 40: groupes.append((debut, prec)); debut = x
+        prec = x
+    groupes.append((debut, prec))
+    x0, x1 = max(groupes, key=lambda g: cols[g[0]:g[1] + 1].sum())
+    m = np.zeros(S.shape[:2], np.uint8)
+    m[max(0, y0 - 10):y1 + 11, max(0, x0 - 12):x1 + 13] = 1
+    return m
 
 
 def recaler(S, G):
@@ -83,8 +100,9 @@ def lettres(S):
     hsv = cv2.cvtColor(S, cv2.COLOR_RGB2HSV)
     blanc = (hsv[..., 2] > 170) & (hsv[..., 1] < 90)
     bleu = (hsv[..., 0] > 95) & (hsv[..., 0] < 140) & (hsv[..., 1] > 80) & (hsv[..., 2] > 80)
+    jaune = (hsv[..., 0] >= 18) & (hsv[..., 0] <= 38) & (hsv[..., 1] > 90) & (hsv[..., 2] > 170)
     noir = hsv[..., 2] < 60
-    l = ((blanc | bleu | noir).astype(np.uint8)) & R
+    l = ((blanc | bleu | jaune | noir).astype(np.uint8)) & R
     return cv2.dilate(l, np.ones((7, 7), np.uint8)) & cv2.dilate(R, np.ones((5, 5), np.uint8))
 
 
@@ -156,12 +174,34 @@ def boucher_temporel(i, src, Ls, G2):
     return (S.astype(np.float32) * (1 - Lf) + R.astype(np.float32) * Lf).astype(np.uint8)
 
 
+def boucher_bande(S, G2, st):
+    """Dans la bande du sous-titre : lettres = clair / noir / tout ce qui tranche sur le fond local (lettres + cerne + ombre),
+    dilatées ; remplies par notre version là où elle colle à la source autour, sinon reconstruites (petits trous)."""
+    hsv = cv2.cvtColor(S, cv2.COLOR_RGB2HSV); V, Sa, H_ = hsv[..., 2], hsv[..., 1], hsv[..., 0]
+    clair = (V > 150) & ((Sa < 100) | ((H_ >= 15) & (H_ <= 40)) | ((H_ > 95) & (H_ < 140) & (Sa > 80)))
+    noir = V < 85
+    fond = cv2.medianBlur(S, 31)
+    tranche = np.abs(S.astype(np.int16) - fond.astype(np.int16)).sum(2) > 90
+    L = ((clair | noir | tranche) & (st > 0)).astype(np.uint8)
+    L = cv2.dilate(L, np.ones((7, 7), np.uint8)) & cv2.dilate(st, np.ones((9, 9), np.uint8))
+    R = boucher(S, G2, L)
+    # restes sombres des cernes (points noirs) : sombres ici mais pas dans notre version -> reconstruits
+    vr = cv2.cvtColor(R, cv2.COLOR_RGB2HSV)[..., 2]; vg = cv2.cvtColor(G2, cv2.COLOR_RGB2HSV)[..., 2]
+    reste = ((vr < 75) & (vg > 95) & (cv2.dilate(st, np.ones((15, 15), np.uint8)) > 0)).astype(np.uint8)
+    if reste.any():
+        reste = cv2.dilate(reste, np.ones((5, 5), np.uint8))
+        inp = cv2.inpaint(R, reste * 255, 5, cv2.INPAINT_TELEA); R[reste > 0] = inp[reste > 0]
+    return R
+
+
 def composer(pid, mode):
     _, a, b, *_ = M.plan(pid)
     src, base = lire(M.SOURCE, a, b), lire(BASE, a, b)
     out = []
     for S, G in zip(src, base):
         G2 = recaler(S, G); st = masque_sous_titres(S)
+        if mode == 'source':   # 19/11 : vraie image partout (main de femme entière) ; dans la bande, seules les lettres bouchées
+            out.append(boucher_bande(S, G2, st) if st.any() else S); continue
         Mk = masque_main(S, G2, ZONE_TOUT) * (peau(S, G2) if mode == 'main' else 1) * (1 - st)
         Mf = cv2.GaussianBlur(Mk.astype(np.float32), (0, 0), 3)[..., None]
         out.append((G2.astype(np.float32) * (1 - Mf) + S.astype(np.float32) * Mf).astype(np.uint8))
@@ -178,6 +218,8 @@ def composer(pid, mode):
 
 if __name__ == '__main__':
     args = _argv[1:]
+    mode_defaut = 'source' if '--source' in args else 'main_libre'
+    args = [a for a in args if a != '--source']
     peau_plans = set(args[args.index('--peau') + 1:]) if '--peau' in args else set()
     plans = [x for x in (args[:args.index('--peau')] if '--peau' in args else args)] + sorted(peau_plans)
-    for p in plans: composer(p, 'main' if p in peau_plans else 'main_libre')
+    for p in plans: composer(p, 'main' if p in peau_plans else mode_defaut)
