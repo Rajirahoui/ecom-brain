@@ -21,7 +21,8 @@ VIDEOS = OUTILS.parent
 sys.path.insert(0, str(OUTILS))
 import poser_voix_multi as pvm  # noqa: E402
 
-CFG = json.loads((OUTILS / "accroches.json").read_text(encoding="utf-8"))
+LUCIE = pvm.VOIX == "voix-lucie"   # 19-11 : accroches avec la voix de Lucie (VOIX=voix-lucie), config accroches-lucie.json
+CFG = json.loads((OUTILS / ("accroches-lucie.json" if LUCIE else "accroches.json")).read_text(encoding="utf-8"))
 VMAX = 1.12
 CHAINE = ("highpass=f=85,equalizer=f=250:t=q:w=1.2:g=-2,equalizer=f=3200:t=q:w=1.0:g=2.5,"
           "deesser=i=0.35,acompressor=threshold=-20dB:ratio=3:attack=8:release=120:makeup=3")
@@ -58,7 +59,7 @@ def base(c):
         txt = phrases_emilie(B2 / "script-emilie-b002-v2.txt")
         pieces = [[str(prise), a, e, pos, None, 1.0, None, None] for a, e, pos in pl]
         return pieces, VIDEOS / "B002-ardoise/tdn-B002-ardoise.mp4", 41.0, txt
-    D = VIDEOS / f"{c}-ardoise/_travail/voix"
+    D = VIDEOS / f"{c}-ardoise/_travail/{pvm.VOIX}"
     pl = json.loads((D / "placement-final.json").read_text(encoding="utf-8"))
     pieces = []
     for p in pl:
@@ -67,7 +68,7 @@ def base(c):
             pieces.append([fichier, p[1], p[2], p[3], p[4], 1.0, p[5], p[6]])
         else:
             pieces.append([fichier, p[1], p[2], p[3], p[4], p[7] if len(p) > 7 else 1.0, None, None])
-    video = VIDEOS / f"{c}-ardoise/{c}-version-finale.mp4"
+    video = VIDEOS / f"{c}-ardoise/{c}-version-finale{'-femme-ia' if LUCIE else ''}.mp4"
     return pieces, video, pvm.CREAS[c]["duree"], [p[4] for p in pl]
 
 
@@ -161,8 +162,8 @@ def copie_tel(final):
 
 
 def accroche(c, k):
-    A = VIDEOS / f"{c}-ardoise/_travail/accroches"
-    qui = "max" if CFG[c]["voix"].startswith("Max") else "emilie"
+    A = VIDEOS / f"{c}-ardoise/_travail/{'accroches-lucie' if LUCIE else 'accroches'}"
+    qui = "lucie" if LUCIE else ("max" if CFG[c]["voix"].startswith("Max") else "emilie")
     prise = A / f"{qui}-{c.lower()}-h{k}-prise1.mp3"
     run(sys.executable, "-I", "-X", "utf8", str(OUTILS / "decouper.py"), str(prise), str(A / f"script-h{k}.txt"))
     h0, h1, htxt = json.loads(prise.with_name(prise.stem + "-morceaux.json").read_text(encoding="utf-8"))[0]

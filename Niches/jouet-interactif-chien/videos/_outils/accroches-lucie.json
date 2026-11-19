@@ -1,0 +1,43 @@
+{
+ "_doc": "19-11 : accroches avec la voix de Lucie (Raji : « tous les hooks qu'on a déjà »). Reprises de accroches.json (sans celles écartées), réécrites en phrases complètes (« il faut un mot entre ») ; « suite » = 2e phrase de Lucie de la créa. Créa 3 (1re phrase dite face caméra) : à part.",
+ "B004": {
+  "voix": "Lucie - Support Agent",
+  "suite": "Ça s'appelle l'ardoise Tildane.",
+  "accroches": {
+   "2": "[happy] J'ai enfin trouvé de quoi leur faire lâcher l'écran.",
+   "3": "[excited] C'est le cadeau qu'ils vont adorer à Noël !"
+  }
+ },
+ "B005": {
+  "voix": "Lucie - Support Agent",
+  "suite": "J'ai toujours l'ardoise Tildane dans mon sac.",
+  "accroches": {
+   "1": "[sighs] J'avais juste besoin de dix minutes de calme au resto.",
+   "3": "[relieved] On a dit adieu à la tablette au resto et en voiture."
+  }
+ },
+ "B006": {
+  "voix": "Lucie - Support Agent",
+  "suite": "C'est une ardoise transparente, et elle est livrée avec sept feutres acryliques.",
+  "accroches": {
+   "2": "[intrigued] Les parents commencent à remplacer les écrans par ça.",
+   "3": "[excited] Regarde ce que ça donne quand on l'allume."
+  }
+ },
+ "B007": {
+  "voix": "Lucie - Support Agent",
+  "suite": "Je pensais que c'était juste un jouet pour enfants, sauf que franchement, j'adore !",
+  "accroches": {
+   "1": "[excited] Franchement, c'est pas trop cool, ça ?",
+   "3": "[laughs] C'est le cadeau de Noël que je garde pour moi !"
+  }
+ },
+ "B008": {
+  "voix": "Lucie - Support Agent",
+  "suite": "Ils dessinent avec des feutres fluo, et ça brille dans le noir, on dirait presque de la magie.",
+  "accroches": {
+   "1": "[amazed] Je n'aurais jamais cru que mes enfants oublieraient l'iPad.",
+   "2": "[warmly] Ils attendent le soir avec impatience pour allumer leur ardoise."
+  }
+ }
+}
