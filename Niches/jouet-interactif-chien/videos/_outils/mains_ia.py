@@ -35,8 +35,9 @@ F = m.T / 'femme' / 'mains-ia'
 CLES, CLIPS, VERIF, BRUTS = F / 'cles', F / 'clips', F / 'verif', F / 'codex'
 m.CLES, m.CLIPS, m.VERIF, m.BRUTS = CLES, CLIPS, VERIF, BRUTS
 m.REGISTRE, m.PROJET = F / 'depenses.jsonl', f'TDN-{CREA}-mains-femme-ia'
-# 19/11, Raji : « si c'est bon, tu feras tout » (devis annoncé ~500 cr pour les 5 créas, solde 516) ; plafond par créa = devis + marge
-m.PLAFOND = {'B003': 100.0, 'B004': 90.0, 'B005': 70.0, 'B006': 190.0, 'B008': 105.0}[CREA]
+# 19/11, Raji : « si c'est bon, tu feras tout » (devis annoncé ~500 cr pour les 5 créas, solde 516) ; puis « si besoin, tu peux
+# utiliser plus de crédits, j'en ai encore » -> plafond par créa = devis + ~60 % pour refaire les plans ratés
+m.PLAFOND = {'B003': 150.0, 'B004': 130.0, 'B005': 100.0, 'B006': 260.0, 'B008': 150.0}[CREA]
 BASE = D / (f'{CREA}-version-finale-femme-v2.mp4' if CREA == 'B003' else f'{CREA}-version-finale-femme.mp4')
 SORTIE = D / f'{CREA}-version-finale-femme-ia.mp4'
 COMPOS = (m.T / 'ziad-femme' / 'mains') if CREA == 'B003' else (m.T / 'femme' / 'mains')
