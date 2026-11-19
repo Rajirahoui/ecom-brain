@@ -1,15 +1,21 @@
 """Plans « mains seules » refaits par l'IA avec les MAINS DE LA DAME (19/11, Raji) : « tu vas utiliser la méthode des agents
 avec Grok, comme d'habitude » — le collage sans IA de mains_femme.py laissait un flou à la place des sous-titres.
-Méthode des agents : clés Codex sur les VRAIES images du concurrent (la main de la dame reste telle quelle, seuls les
-sous-titres partent), puis UN tirage Grok par plan entre ces clés (repères aux secondes entières, comme b00N.tirer).
-Tout vit dans B00N-ardoise/_travail/femme/mains-ia/ (clés, clips, registre de dépense propre, plafond PLAFOND ci-dessous) ;
-les fichiers de la créa ne sont pas modifiés.
-  python mains_ia.py B006 cles P02 [P03 ...] [--essais 2]
-  python mains_ia.py B006 grok P02 [...] [--dry-run]       (PAYANT, 4,5 cr/s en 720p)
-  python mains_ia.py B006 apercu P02 [...]                 nuit (sans IA) | IA, côte à côte, pour le téléphone
-  python mains_ia.py B006 assembler                        B006-version-finale-femme.mp4 avec les plans IA déjà tirés
+Test validé par Raji le 19/11 (créa 6 P02 : « c'est bon, tu peux faire ça partout »).
+Méthode des agents (créa 6 validée) :
+- clés Codex sur les VRAIES images du concurrent, aux secondes entières du tirage : la main de la dame reste telle quelle, seuls
+  les sous-titres partent (créa 3 S10-S11 : image de départ = notre composition de la nuit, où le dessin de la dame est habillé) ;
+- UN tirage Grok 1.5 par plan, clé de début + clé de fin + repères aux secondes ENTIÈRES (les seuls que Grok respecte) ;
+  plan > 150 images -> morceaux de 150 au plus (4 repères max chez kie) ; plan <= 11 images -> fondu entre ses 2 clés (gratuit) ;
+- montage : la version femme validée, où seules les images de ces plans changent -> B00N-version-finale-femme-ia.mp4.
+Les plans sont ceux des compositions de la nuit (mêmes bornes). Tout vit dans B00N-ardoise/_travail/femme/mains-ia/
+(clés, clips, registre de dépense propre) ; les fichiers de la créa ne sont pas modifiés.
+  python mains_ia.py B006 plans                         plans, clés, durées, devis
+  python mains_ia.py B006 cles [P03 ...] [--paralleles 3]
+  python mains_ia.py B006 grok [P03 ...] [--dry-run]    (PAYANT, 4,5 cr/s en 720p)
+  python mains_ia.py B006 verif [P03 ...]               planches des rendus (images du plan)
+  python mains_ia.py B006 assembler
 """
-import json, sys
+import math, sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -23,92 +29,223 @@ import av
 import numpy as np
 from PIL import Image, ImageDraw
 m = importlib.import_module(CREA.lower())
-import codex_cles
+import b002, codex_cles, interp
 
 F = m.T / 'femme' / 'mains-ia'
-m.CLES, m.CLIPS, m.VERIF, m.BRUTS = F / 'cles', F / 'clips', F / 'verif', F / 'codex'
+CLES, CLIPS, VERIF, BRUTS = F / 'cles', F / 'clips', F / 'verif', F / 'codex'
+m.CLES, m.CLIPS, m.VERIF, m.BRUTS = CLES, CLIPS, VERIF, BRUTS
 m.REGISTRE, m.PROJET = F / 'depenses.jsonl', f'TDN-{CREA}-mains-femme-ia'
-# 19/11 : test d'une main validé d'abord par Raji (4,5 cr), puis « si c'est bon, tu feras tout » (devis ~500 cr pour les 5 créas)
-m.PLAFOND = 10.0
-BASE = D / f'{CREA}-version-finale-femme.mp4'      # version de la nuit (mains collées sans IA)
+# 19/11, Raji : « si c'est bon, tu feras tout » (devis annoncé ~500 cr pour les 5 créas, solde 516) ; plafond par créa = devis + marge
+m.PLAFOND = {'B003': 100.0, 'B004': 90.0, 'B005': 70.0, 'B006': 190.0, 'B008': 105.0}[CREA]
+BASE = D / (f'{CREA}-version-finale-femme-v2.mp4' if CREA == 'B003' else f'{CREA}-version-finale-femme.mp4')
+SORTIE = D / f'{CREA}-version-finale-femme-ia.mp4'
+COMPOS = (m.T / 'ziad-femme' / 'mains') if CREA == 'B003' else (m.T / 'femme' / 'mains')
+EXCLUS = {'S15'}                                   # main qui tend la tablette à l'ado : l'ado est à l'image (pas « que des mains »)
+DEPART_COMPO = {'B003': {'S10', 'S11'}}            # dessin de la dame habillé (le concurrent montre un nu)
+DUREE_FORCEE = {'B006': {'P18': 5}, 'B008': {'P11': 2}}   # spirales dessinées en direct (créa 6 validée : P18 en 5 s)
+MAX_IMAGES, FONDU_MAX, FPS = 150, 11, 30
+
+
+def plans():
+    """[(id, a, n, plan_mere, D)] ; D = 0 : fondu sans Grok."""
+    out = []
+    for f in sorted(COMPOS.glob('compo-*.npz')):
+        pid = f.stem[6:]
+        if pid in EXCLUS: continue
+        d = np.load(f); a, n = int(d['a0']), len(d['images'])
+        k = math.ceil(n / MAX_IMAGES); bornes = [a + round(j * n / k) for j in range(k + 1)]
+        for j in range(k):
+            a_, b_ = bornes[j] if j == 0 else bornes[j] - 1, bornes[j + 1] - 1   # morceaux qui se partagent leur clé de raccord
+            n_ = b_ - a_ + 1
+            if n_ <= FONDU_MAX: dd = 0
+            else: dd = DUREE_FORCEE.get(CREA, {}).get(pid) or max(1, math.ceil((n_ - 1) / FPS - 0.15))
+            out.append((pid if j == 0 else f'{pid}-{j + 1}', a_, n_, pid, dd))
+    return sorted(out, key=lambda p: p[1])
+
+
+def cles_de(p):
+    _, a, n, _, dd = p
+    return [a, a + n - 1] if dd == 0 else [a + round(t * (n - 1) / dd) for t in range(dd + 1)]
+
 
 K_MAIN = ("2) every hand and forearm stays EXACTLY as it is in this frame: the same woman's hands with the same skin, the same "
           "nails and nail polish, the same rings, sleeves and jewellery, the same fingers, grip and position, and whatever they hold; "
-          "never change a hand into another hand, never add or remove a finger or a hand; ")
+          "never change a hand into another hand, never add or remove a finger or a hand; also remove any blurry smudge, ghost or "
+          "leftover trace of removed subtitle letters, rebuilding what is behind it; ")
+K_HABILLEE = ("3) the black-and-white picture of the woman under the board and every glowing line or colour over it stay EXACTLY "
+              "as they are in this frame: she is fully dressed in a long dress, never undressed; ")
 
 
-def prompt_cle(k):
-    return codex_cles.ENTETE + m.K_DEBUT + K_MAIN + m.K_FIN
+def prompt_cle(k, mere):
+    return (codex_cles.ENTETE + m.K_DEBUT + K_MAIN + (K_HABILLEE if mere in DEPART_COMPO.get(CREA, ()) else '') + m.K_FIN)
+
+
+def images_depart(ks_par_mere):
+    """{k: image de départ} : vraie image du concurrent, ou image de notre composition de la nuit (DEPART_COMPO)."""
+    out, src = {}, set()
+    for mere, ks in ks_par_mere.items():
+        if mere in DEPART_COMPO.get(CREA, ()):
+            d = np.load(COMPOS / f'compo-{mere}.npz'); a0 = int(d['a0'])
+            for k in ks: out[k] = Image.fromarray(d['images'][k - a0])
+        else: src |= set(ks)
+    if src: out.update(m.images_source(sorted(src)))
+    return out
+
+
+def faire_cle(k, mere):
+    cible = CLES / f'cle-{k:04d}.png'
+    if cible.exists(): return f'{k} : déjà faite'
+    brut = BRUTS / f'codex-{k:04d}.png'
+    for essai in (1, 2):
+        r = m.codex(brut, prompt_cle(k, mere), [CLES / f'orig-{k:04d}.png'])
+        if brut.exists():
+            Image.open(brut).convert('RGB').resize((720, 1280), Image.LANCZOS).save(cible); return f'{k} ({mere}) : {r}'
+        if 'limite' in r: break
+    return f'{k} ({mere}) : AUCUNE clé — {r}'
+
+
+def planche_cles(p):
+    ks = cles_de(p); TW, TH = 180, 320
+    pl = Image.new('RGB', (TW * len(ks), TH * 2), 'white'); d = ImageDraw.Draw(pl)
+    for j, k in enumerate(ks):
+        pl.paste(Image.open(CLES / f'orig-{k:04d}.png').resize((TW, TH)), (j * TW, 0))
+        if (CLES / f'cle-{k:04d}.png').exists(): pl.paste(Image.open(CLES / f'cle-{k:04d}.png').resize((TW, TH)), (j * TW, TH))
+        d.text((j * TW + 3, 3), str(k), fill='red')
+    pl.save(VERIF / f'cles-{p[0]}.jpg', quality=85)
+
+
+def cles(choix, par):
+    ps = [p for p in plans() if not choix or p[0] in choix or p[3] in choix]
+    besoin = {}
+    for p in ps:
+        for k in cles_de(p): besoin.setdefault(k, p[3])
+    manq = [k for k in besoin if not (CLES / f'orig-{k:04d}.png').exists()]
+    par_mere = {}
+    for k in manq: par_mere.setdefault(besoin[k], []).append(k)
+    for k, im in images_depart(par_mere).items(): im.convert('RGB').resize((720, 1280), Image.LANCZOS).save(CLES / f'orig-{k:04d}.png')
+    with ThreadPoolExecutor(par) as ex:
+        for l in ex.map(lambda k: faire_cle(k, besoin[k]), sorted(besoin)): print(l, flush=True)
+    for p in ps: planche_cles(p)
+    print('planches :', VERIF)
 
 
 def feminin(t):
-    return (t.replace("A man's hands", "A woman's hands").replace("a man's hands", "a woman's hands")
-             .replace("A man's hand", "A woman's hand").replace("a man's hand", "a woman's hand").replace("the man's hand", "the woman's hand"))
+    for a, b in (("A man's hands", "A woman's hands"), ("a man's hands", "a woman's hands"), ("A man's hand", "A woman's hand"),
+                 ("a man's hand", "a woman's hand"), ("the man's hand", "the woman's hand"), ("The man's hand", "The woman's hand"),
+                 (" in a royal-blue sleeve", ""), (", royal-blue sleeve", ""), (" royal-blue", ""), ("His ", "Her "), (" his ", " her "),
+                 ("the man ", "the woman "), (" he ", " she ")):
+        t = t.replace(a, b)
+    return t
 
 
 PERSONNE_F = (" The same woman's hand in every frame, exactly the hand of the reference frames: same skin, same nails and nail "
               "polish, same rings and sleeve; five fingers; no morphing.")
+MAINS_TXT = (" Only hands and forearms are visible in this shot, exactly as in the reference frames: no head, no face, no hair and no "
+             "other body part ever enters the frame.")
+GARDE = (" The glowing drawings and the printed picture stay exactly those of the keyframes: same characters, same lines, same "
+         "colours; only the hand moves and the drawing or colouring progresses as in the keyframes.")
 
 
-def requete(pid):
-    _, a, b, qui, genre, desc = m.plan(pid)
-    consigne = feminin(getattr(m, 'CONSIGNES_' + CREA, {}).get(pid, ''))
-    prompt = (feminin(desc) + m.INTRO + m.GENRE[genre] + PERSONNE_F + (m.MAINS_TXT if pid in m.MAINS_SEULES else '')
-              + consigne + m.FIN)
-    return m.cles_plan(pid), m.duree(pid), prompt
+def desc_genre(mere):
+    desc6 = getattr(m, 'DESC_V6', {})
+    try: _, _, _, _, genre, desc = m.plan(mere)
+    except StopIteration: genre, desc = 'dessin', "Close-up: a woman's hand draws with a marker on a glowing transparent LED board."
+    if mere in desc6: desc = desc6[mere]
+    if mere[:3] in desc6 and mere not in desc6: desc = desc6[mere[:3]]
+    return genre, feminin(desc)
 
 
-m.requete = requete
-m.prompt_cle = prompt_cle
-m.refs_cle = lambda k: [m.CLES / f'orig-{k:04d}.png']   # aucune référence : la main de la vraie image reste
+def requete(p):
+    genre, desc = desc_genre(p[3])
+    prompt = (desc + m.INTRO + m.GENRE.get(genre, '') + PERSONNE_F + MAINS_TXT + (GARDE if genre == 'dessin' else '') + m.FIN)
+    return prompt[:4096]
 
 
-def apercu(pids):
-    base = {}
-    with av.open(str(BASE)) as c:
-        for i, f in enumerate(c.decode(video=0)): base[i] = f
-    for pid in pids:
-        a, ims = m.images_plan(pid)
-        cible = F / 'verif' / f'apercu-{pid}.mp4'
-        with av.open(str(cible), 'w') as out:
-            st = out.add_stream('libx264', rate=m.FPS); st.width, st.height, st.pix_fmt = 720, 640, 'yuv420p'; st.options = {'crf': '20'}
-            for _ in range(3):
-                for j, im in enumerate(ims):
-                    duo = Image.new('RGB', (720, 640)); dr = ImageDraw.Draw(duo)
-                    duo.paste(base[a + j].to_image().convert('RGB').resize((360, 640)), (0, 0)); duo.paste(im.resize((360, 640)), (360, 0))
-                    dr.text((6, 6), 'NUIT (sans IA)', fill='red'); dr.text((366, 6), 'IA (Codex + Grok)', fill='red')
-                    for q in st.encode(av.VideoFrame.from_image(duo)): out.mux(q)
-            for q in st.encode(): out.mux(q)
-        print('aperçu :', cible)
+def tirer(p, dry=False):
+    pid, a, n, mere, dd = p
+    if dd == 0: return f'{pid} : fondu entre {cles_de(p)}, sans Grok'
+    ks = cles_de(p); cout = dd * m.PRIX_GROK_S; sortie = CLIPS / f'{pid}-plan.mp4'
+    if dry: return f'{pid} ({a}-{a + n - 1}, {n} im) : {dd} s, {cout:g} cr, clés {ks}\n    {requete(p)[:400]}…'
+    if sortie.exists(): return f'{pid} : déjà tiré'
+    absentes = [k for k in ks if not (CLES / f'cle-{k:04d}.png').exists()]
+    if absentes: return f'{pid} : clés absentes {absentes}, rien envoyé'
+    u = [b002.televerser(CLES / f'cle-{k:04d}.png') for k in ks]
+    entree = {'prompt': requete(p), 'image_urls': [u[0]], 'first_frame_url': u[0], 'last_frame_url': u[-1], 'aspect_ratio': '9:16',
+              'resolution': '720p', 'duration': dd, 'enable_audio': False}
+    if dd > 1: entree['keyframes'] = [{'url': u[t], 'timestamp_s': t} for t in range(1, dd)]
+    t, err = m.lancer('grok-imagine-video-1-5-preview', entree, cout, f'{pid}-mains-femme')
+    if err: return f'{pid} : {err}'
+    return f'{pid} : ' + m.attendre(t, sortie)
+
+
+def images_plan(p):
+    pid, a, n, _, dd = p; ks = cles_de(p)
+    cle = lambda k: np.asarray(Image.open(CLES / f'cle-{k:04d}.png').convert('RGB'), dtype=np.float32)
+    if dd == 0:
+        A, B = cle(ks[0]), cle(ks[1])
+        return [Image.fromarray(np.clip(interp.intermediaire(A, B, i / (n - 1)), 0, 255).astype(np.uint8)) for i in range(n)]
+    with av.open(str(CLIPS / f'{pid}-plan.mp4')) as c:
+        ims = [np.asarray(f.to_image().convert('RGB').resize((720, 1280), Image.LANCZOS), dtype=np.float32) for f in c.decode(video=0)]
+    out = []
+    for i in range(n):
+        x = i * (len(ims) - 1) / (n - 1); j = int(x); f = x - j
+        im = ims[j] if f == 0 or j + 1 >= len(ims) else interp.intermediaire(ims[j], ims[j + 1], f)
+        out.append(Image.fromarray(np.clip(im, 0, 255).astype(np.uint8)))
+    out[0] = Image.open(CLES / f'cle-{ks[0]:04d}.png').convert('RGB')   # leçon B008 : la dernière image reste celle de Grok
+    return out
+
+
+def prets():
+    return [p for p in plans() if (p[4] == 0 and all((CLES / f'cle-{k:04d}.png').exists() for k in cles_de(p)))
+            or (CLIPS / f'{p[0]}-plan.mp4').exists()]
+
+
+def verif(choix):
+    for p in prets():
+        if choix and p[0] not in choix and p[3] not in choix: continue
+        ims = images_plan(p); idx = list(range(0, len(ims), max(1, len(ims) // 8)))[:9]
+        TW, TH = 180, 320; pl = Image.new('RGB', (TW * len(idx), TH)); d = ImageDraw.Draw(pl)
+        for j, i in enumerate(idx): pl.paste(ims[i].resize((TW, TH)), (j * TW, 0)); d.text((j * TW + 3, 3), str(p[1] + i), fill='red')
+        pl.save(VERIF / f'rendu-{p[0]}.jpg', quality=85)
+    print('planches :', VERIF)
 
 
 def assembler():
     neuf, faits = {}, []
-    for p in m.PLANS:
-        if (m.CLIPS / f'{p[0]}-plan.mp4').exists():
-            a, ims = m.images_plan(p[0]); neuf.update({a + i: im for i, im in enumerate(ims)}); faits.append(p[0])
-    tmp = F / 'video.mp4'
+    for p in prets():
+        neuf.update({p[1] + i: im for i, im in enumerate(images_plan(p))}); faits.append(p[0])
+    tmp = F / 'video.mp4'; petites = []
     with av.open(str(BASE)) as c, av.open(str(tmp), 'w') as out:
-        st = out.add_stream('libx264', rate=m.FPS); st.width, st.height, st.pix_fmt = 720, 1280, 'yuv420p'; st.options = {'crf': '18'}
+        st = out.add_stream('libx264', rate=FPS); st.width, st.height, st.pix_fmt = 720, 1280, 'yuv420p'; st.options = {'crf': '18'}
         for i, f in enumerate(c.decode(video=0)):
             im = neuf.get(i) or f.to_image().convert('RGB').resize((720, 1280))
+            petites.append(np.asarray(im.convert('L').resize((90, 160)), dtype=np.float32))
             for q in st.encode(av.VideoFrame.from_image(im.convert('RGB'))): out.mux(q)
         for q in st.encode(): out.mux(q)
-    sortie = D / f'{CREA}-version-finale-femme-ia.mp4'
-    codex_cles.archiver(sortie); tmp.replace(sortie); print('vidéo :', sortie, '| plans IA :', faits)
+    codex_cles.archiver(SORTIE); tmp.replace(SORTIE)
+    manquants = [p[0] for p in plans() if p[0] not in faits]
+    sauts = [(i, round(float(np.abs(petites[i] - petites[i - 1]).mean()), 1)) for i in sorted(neuf) if i > 0
+             and float(np.abs(petites[i] - petites[i - 1]).mean()) > 20]
+    print('vidéo :', SORTIE, '| plans IA :', faits, '| encore de la nuit :', manquants, '| sauts > 20 :', sauts)
 
 
 if __name__ == '__main__':
-    for d in (m.CLES, m.CLIPS, m.VERIF, m.BRUTS): d.mkdir(parents=True, exist_ok=True)
-    essais = 2
-    if '--essais' in _args: j = _args.index('--essais'); essais = int(_args[j + 1]); del _args[j:j + 2]
+    for d in (CLES, CLIPS, VERIF, BRUTS): d.mkdir(parents=True, exist_ok=True)
+    par = 3
+    if '--paralleles' in _args: j = _args.index('--paralleles'); par = int(_args[j + 1]); del _args[j:j + 2]
     dry = '--dry-run' in _args; _args = [x for x in _args if x != '--dry-run']
     cmd, reste = (_args[0] if _args else ''), _args[1:]
-    if cmd == 'cles': m.cles(reste, essais, 4); m.verif()
+    if cmd == 'plans':
+        tot = 0
+        for p in plans():
+            tot += p[4] * m.PRIX_GROK_S; print(p[0], f'{p[1]}-{p[1] + p[2] - 1}', f'{p[2]} im', f'{p[4]} s' if p[4] else 'fondu', cles_de(p))
+        print(f'{CREA} : {len(plans())} plans, {len({k for p in plans() for k in cles_de(p)})} clés, Grok {tot:g} cr | plafond {m.PLAFOND:g} | engagé {m.depense_cumulee():g}')
+    elif cmd == 'cles': cles(reste, par)
     elif cmd == 'grok':
+        ps = [p for p in plans() if not reste or p[0] in reste or p[3] in reste]
         with ThreadPoolExecutor(3) as ex:
-            for l in ex.map(lambda p: m.tirer(p, dry), reste): print(l, flush=True)
+            for l in ex.map(lambda p: tirer(p, dry), ps): print(l, flush=True)
         print('dépense mains IA', CREA, ':', m.depense_cumulee(), '/', m.PLAFOND)
-    elif cmd == 'apercu': apercu(reste)
+    elif cmd == 'verif': verif(reste)
     elif cmd == 'assembler': assembler()
     else: print(__doc__)
