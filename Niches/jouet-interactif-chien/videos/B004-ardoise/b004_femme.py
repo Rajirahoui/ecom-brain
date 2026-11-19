@@ -174,9 +174,14 @@ def requete(pid):
     if pid in b004.REPLIQUES:
         prompt += (f' She says in French, in a warm, natural, conversational female voice, exactly these words and nothing else: '
                    f'"{b004.REPLIQUES[pid]}" Only her voice: no music, no other sound.')
-    return b004.cles_plan(pid), b004.duree(pid), prompt
+    return b004.cles_plan(pid), b004.duree(pid), prompt + FIXE.get(pid, '')
 
 
+# 19/11 nuit : P18, Grok reculait la caméra au milieu du plan puis revenait d'un coup (saut 20) -> caméra bloquée.
+FIXE = {'P18': (" The camera does not move at all: exactly the framing of both reference frames the whole time, no zoom out, no pan, "
+                "the table and the woman stay the same size."),
+        'P20': (" The camera does not move at all: exactly the framing of both reference frames the whole time, no pan, no zoom; "
+                "she stays on the right side of the frame the whole time, the board stays on the left.")}
 b004.requete = requete
 
 
