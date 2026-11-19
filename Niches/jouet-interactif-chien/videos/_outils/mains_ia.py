@@ -37,7 +37,7 @@ m.CLES, m.CLIPS, m.VERIF, m.BRUTS = CLES, CLIPS, VERIF, BRUTS
 m.REGISTRE, m.PROJET = F / 'depenses.jsonl', f'TDN-{CREA}-mains-femme-ia'
 # 19/11, Raji : « si c'est bon, tu feras tout » (devis annoncé ~500 cr pour les 5 créas, solde 516) ; puis « si besoin, tu peux
 # utiliser plus de crédits, j'en ai encore » -> plafond par créa = devis + ~60 % pour refaire les plans ratés
-m.PLAFOND = {'B003': 540.0, 'B004': 200.0, 'B005': 100.0, 'B006': 260.0, 'B008': 150.0}[CREA]   # 19/11 ~11h : passage à Wan (« fais un truc, corrige-moi ça ») ; ~19h B003 540 : « tu vas utiliser Wan, fais la créa 3 » (devis ~340 cr)
+m.PLAFOND = {'B003': 640.0, 'B004': 200.0, 'B005': 100.0, 'B006': 260.0, 'B008': 150.0}[CREA]   # 19/11 ~11h : passage à Wan (« fais un truc, corrige-moi ça ») ; ~19h B003 540 : « tu vas utiliser Wan, fais la créa 3 » (devis ~340 cr) ; 640 : S10 à refaire (dessin devenu photo)
 BASE = D / (f'{CREA}-version-finale-femme-v2.mp4' if CREA == 'B003' else f'{CREA}-version-finale-femme.mp4')
 SORTIE = D / f'{CREA}-version-finale-femme-ia.mp4'
 COMPOS = (m.T / 'ziad-femme' / 'mains') if CREA == 'B003' else (m.T / 'femme' / 'mains')
@@ -287,7 +287,8 @@ W_MAIN = ("Every hand stays exactly as it is in the original: the same woman's h
           "sleeves and jewellery, making exactly the same movements and holding the same things; exactly as many hands as in the "
           "original, in the same places. ")
 W_FIN = "Nothing else changes: same room, same board, same drawing, same light, same colours."
-W_NEGATIF = "subtitles, captions, text overlay, letters, words, extra fingers, extra hand, deformed hands, blurry, flicker"
+W_NEGATIF = ("subtitles, captions, text overlay, letters, words, extra fingers, extra hand, deformed hands, blurry, flicker, "
+             "photograph of a woman, realistic face, different drawing, colour change")
 
 
 # 19/11 ~19h, Raji : « j'en ai marre de me casser la tête, tu vas utiliser Wan comme pour la créa 4, fais la créa 3, juste les
@@ -335,6 +336,14 @@ def images_entree(p, a, n):
     return [Image.fromarray(x).convert('RGB').resize((720, 1280)) for x in ims]
 
 
+# 19/11 ~19h20 : S10 avec K_HABILLEE_W (« the black-and-white picture of a woman… ») -> Wan a fait du dessin lumineux une PHOTO
+# de femme (visage) et a retiré le bleu de la robe (rendus mis de côté : wan/ecarte-S10-c*-dessin-devenu-photo.mp4). L'entrée
+# (notre composition) montre déjà le dessin habillé : la consigne interdit seulement d'y toucher.
+K_DESSIN_FIXE = ("Every glowing drawing and every picture on or under the board stays exactly as it is in the original video, frame "
+                 "by frame: same pose, same shape, same lines, same colours (the blue stays blue, the white lines stay white); never "
+                 "replace it, never turn it into a photograph, never add a face. ")
+
+
 def wan_un(p, a, n, sortie):
     import base64, json, time, urllib.request
     nom = sortie.stem[5:]
@@ -348,7 +357,7 @@ def wan_un(p, a, n, sortie):
     b64 = 'data:video/mp4;base64,' + base64.b64encode(src.read_bytes()).decode()
     url = b002.api('https://kieai.redpandaai.co/api/file-base64-upload', {'base64Data': b64, 'uploadPath': 'tildane', 'fileName': src.name})['data']['downloadUrl']
     compo = p[3] in DEPART_COMPO.get(CREA, ())
-    prompt = (W_DEBUT_COMPO if compo else W_DEBUT) + W_MAIN + (K_HABILLEE_W if compo else '') + W_FIN
+    prompt = (W_DEBUT_COMPO if compo else W_DEBUT) + W_MAIN + (K_DESSIN_FIXE if compo else '') + W_FIN
     entree = {'video_url': url, 'prompt': prompt, 'negative_prompt': W_NEGATIF, 'resolution': '720p',
               'duration': 0, 'audio_setting': 'origin', 'prompt_extend': False, 'watermark': False}
     t, err = m.lancer('wan/2-7-videoedit', entree, max(32.0, round(total / FPS * PRIX_WAN_S, 1)), f'wan-{nom}')
