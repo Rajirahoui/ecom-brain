@@ -45,6 +45,20 @@ EXCLUS = {'S15'}                                   # main qui tend la tablette �
 DEPART_COMPO = {'B003': {'S10', 'S11'}}            # dessin de la dame habillé (le concurrent montre un nu)
 DUREE_FORCEE = {'B006': {'P18': 5}, 'B008': {'P11': 2}}   # spirales dessinées en direct (créa 6 validée : P18 en 5 s)
 MAX_IMAGES, FONDU_MAX, FPS = 150, 11, 30
+# 19/11 : 267 (P05) — Codex a déplacé l'ardoise elle-même (recalage impossible) : pas donnée à Grok (repère sauté)
+CLES_ECARTEES = {'B005': {267}}
+# 19/11, 1er passage : descriptions des modules trompeuses -> Grok inventait le geste (P07 : main posée à plat sur l'ardoise alors
+# qu'elle sort du cadre ; P08 : main qui garde les feutres longtemps alors qu'elle les lâche tout de suite). Mouvement relu sur la source.
+DESC_FORCEE = {'B004': {
+    'P07': ("A woman's hand at the bottom right edge of the frame slides out of the frame to the right and disappears; it never "
+            "moves onto the board. The lit board with the SpongeBob colouring sheet, the candle, the plant and the desk stay still."),
+    'P08': ("Seen from above: a woman's hand holding a handful of coloured markers above a lit board with a SpongeBob colouring "
+            "sheet opens at once and lets them fall in the first quarter of a second, then moves up and out of the frame at the top "
+            "right; the markers drop, scatter and roll on the board until they rest exactly as in the last keyframe."),
+}}
+# 19/11 : images parasites au début du rendu Grok (B005 P01 : 3 images d'une autre scène) -> refaites par flux optique entre
+# les voisines saines (indices dans le plan, bornes incluses). Gratuit.
+REPARER = {'B005': {'P01': [(1, 3)]}}
 
 
 def plans():
@@ -93,6 +107,24 @@ def images_depart(ks_par_mere):
     return out
 
 
+def caler_brut(brut, orig):
+    """19/11 : Codex rend parfois en 4:5 (1122 x 1402) au lieu de 9:16 ; le simple redimensionnement étirait l'image (5 clés
+    décalées de 8 à 14 %). On cale l'image brute sur la vraie image (SIFT + affine RANSAC) ; les bandes qu'elle ne couvre pas
+    (haut / bas) sont reprises de la vraie image, bords adoucis."""
+    import cv2
+    O = np.asarray(Image.open(orig).convert('RGB')); B = np.asarray(Image.open(brut).convert('RGB'))
+    if abs(B.shape[1] / B.shape[0] - 9 / 16) < 0.01: return Image.fromarray(B).resize((720, 1280), Image.LANCZOS), 'format 9:16'
+    sift = cv2.SIFT_create(nfeatures=5000)
+    ko, do = sift.detectAndCompute(cv2.cvtColor(O, cv2.COLOR_RGB2GRAY), None); kb, db = sift.detectAndCompute(cv2.cvtColor(B, cv2.COLOR_RGB2GRAY), None)
+    good = [a for a, b in cv2.BFMatcher().knnMatch(db, do, k=2) if a.distance < 0.7 * b.distance]
+    A, inl = cv2.estimateAffine2D(np.float32([kb[g.queryIdx].pt for g in good]), np.float32([ko[g.trainIdx].pt for g in good]),
+                                  method=cv2.RANSAC, ransacReprojThreshold=3)
+    W = cv2.warpAffine(B, A, (720, 1280), flags=cv2.INTER_CUBIC, borderValue=0)
+    M = cv2.warpAffine(np.full(B.shape[:2], 255, np.uint8), A, (720, 1280), flags=cv2.INTER_NEAREST, borderValue=0)
+    M = cv2.GaussianBlur(cv2.erode(M, np.ones((9, 9), np.uint8)), (21, 21), 0)[..., None] / 255.0
+    return Image.fromarray((W * M + O * (1 - M)).astype(np.uint8)), f'format {B.shape[1]}x{B.shape[0]} recalé ({int(inl.sum())} points)'
+
+
 def faire_cle(k, mere):
     cible = CLES / f'cle-{k:04d}.png'
     if cible.exists(): return f'{k} : déjà faite'
@@ -100,7 +132,7 @@ def faire_cle(k, mere):
     for essai in (1, 2):
         r = m.codex(brut, prompt_cle(k, mere), [CLES / f'orig-{k:04d}.png'])
         if brut.exists():
-            Image.open(brut).convert('RGB').resize((720, 1280), Image.LANCZOS).save(cible); return f'{k} ({mere}) : {r}'
+            im, note = caler_brut(brut, CLES / f'orig-{k:04d}.png'); im.save(cible); return f'{k} ({mere}) : {r} | {note}'
         if 'limite' in r: break
     return f'{k} ({mere}) : AUCUNE clé — {r}'
 
@@ -153,6 +185,7 @@ def desc_genre(mere):
     except StopIteration: genre, desc = 'dessin', "Close-up: a woman's hand draws with a marker on a glowing transparent LED board."
     if mere in desc6: desc = desc6[mere]
     if mere[:3] in desc6 and mere not in desc6: desc = desc6[mere[:3]]
+    desc = DESC_FORCEE.get(CREA, {}).get(mere, desc)
     return genre, feminin(desc)
 
 
@@ -173,7 +206,8 @@ def tirer(p, dry=False):
     u = [b002.televerser(CLES / f'cle-{k:04d}.png') for k in ks]
     entree = {'prompt': requete(p), 'image_urls': [u[0]], 'first_frame_url': u[0], 'last_frame_url': u[-1], 'aspect_ratio': '9:16',
               'resolution': '720p', 'duration': dd, 'enable_audio': False}
-    if dd > 1: entree['keyframes'] = [{'url': u[t], 'timestamp_s': t} for t in range(1, dd)]
+    if dd > 1:
+        entree['keyframes'] = [{'url': u[t], 'timestamp_s': t} for t in range(1, dd) if ks[t] not in CLES_ECARTEES.get(CREA, ())]
     t, err = m.lancer('grok-imagine-video-1-5-preview', entree, cout, f'{pid}-mains-femme')
     if err: return f'{pid} : {err}'
     return f'{pid} : ' + m.attendre(t, sortie)
@@ -193,6 +227,10 @@ def images_plan(p):
         im = ims[j] if f == 0 or j + 1 >= len(ims) else interp.intermediaire(ims[j], ims[j + 1], f)
         out.append(Image.fromarray(np.clip(im, 0, 255).astype(np.uint8)))
     out[0] = Image.open(CLES / f'cle-{ks[0]:04d}.png').convert('RGB')   # leçon B008 : la dernière image reste celle de Grok
+    for i0, i1 in REPARER.get(CREA, {}).get(pid, []):
+        A, B = np.asarray(out[i0 - 1], dtype=np.float32), np.asarray(out[i1 + 1], dtype=np.float32)
+        for i in range(i0, i1 + 1):
+            out[i] = Image.fromarray(np.clip(interp.intermediaire(A, B, (i - i0 + 1) / (i1 - i0 + 2)), 0, 255).astype(np.uint8))
     return out
 
 
@@ -246,6 +284,12 @@ if __name__ == '__main__':
         ps = [p for p in plans() if not reste or p[0] in reste or p[3] in reste]
         with ThreadPoolExecutor(3) as ex:
             for l in ex.map(lambda p: tirer(p, dry), ps): print(l, flush=True)
+        print('dépense mains IA', CREA, ':', m.depense_cumulee(), '/', m.PLAFOND)
+    elif cmd == 'refaire':   # rendu raté : l'ancien clip est archivé (-eN), puis nouveau tirage
+        ps = [p for p in plans() if p[0] in reste]
+        for p in ps: codex_cles.archiver(CLIPS / f'{p[0]}-plan.mp4')
+        with ThreadPoolExecutor(3) as ex:
+            for l in ex.map(lambda p: tirer(p), ps): print(l, flush=True)
         print('dépense mains IA', CREA, ':', m.depense_cumulee(), '/', m.PLAFOND)
     elif cmd == 'verif': verif(reste)
     elif cmd == 'assembler': assembler()
