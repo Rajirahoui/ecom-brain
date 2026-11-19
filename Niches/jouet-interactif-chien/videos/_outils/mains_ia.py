@@ -58,7 +58,10 @@ DESC_FORCEE = {'B004': {
 }}
 # 19/11 : images parasites au début du rendu Grok (B005 P01 : 3 images d'une autre scène) -> refaites par flux optique entre
 # les voisines saines (indices dans le plan, bornes incluses). Gratuit.
-REPARER = {'B005': {'P01': [(1, 3)]}}
+REPARER = {}   # 19/11 : B005 P01 réparé ainsi -> main fantôme (le geste bouge trop entre les voisines) ; retiré, P01 retiré à Grok
+# 19/11 : B004 P07, Grok refait entrer une main (2 tirages) alors que dans la source elle est sortie à l'image 158 -> le rendu
+# s'arrête quand la main sort, puis l'ardoise vide de la clé de fin (166) jusqu'à la coupe. (indice début, indice fin, clé)
+FIGER = {'B004': {'P07': [(4, 12, 166)]}}
 
 
 def plans():
@@ -231,6 +234,9 @@ def images_plan(p):
         A, B = np.asarray(out[i0 - 1], dtype=np.float32), np.asarray(out[i1 + 1], dtype=np.float32)
         for i in range(i0, i1 + 1):
             out[i] = Image.fromarray(np.clip(interp.intermediaire(A, B, (i - i0 + 1) / (i1 - i0 + 2)), 0, 255).astype(np.uint8))
+    for i0, i1, k in FIGER.get(CREA, {}).get(pid, []):
+        fixe = Image.open(CLES / f'cle-{k:04d}.png').convert('RGB')
+        for i in range(i0, i1 + 1): out[i] = fixe
     return out
 
 
