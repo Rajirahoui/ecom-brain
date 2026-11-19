@@ -24,9 +24,15 @@ GAP_CIBLE, RALENTI_MAX, FIN_LIBRE = 0.22, 1.08, 0.30   # blancs NOMINAUX : chaqu
 GAP_MIN, GAP_BON, AVANCE = 0.12, 0.30, 0.80     # Raji 17-11 : « ça doit tout le temps parler, être dynamique »     # blanc mini, blanc au-delà duquel ça « traîne », avance permise sur la source
 
 
+# 19-11 : voix de femme « Lucie - Support Agent » (Raji, « la 3 ») : prises lucie-bNNN dans _travail/voix-lucie/, sorties
+# (placement, voix calée) dans _travail/<VOIX>/ (VOIX=voix-lucie) ; les fichiers de Max (_travail/voix/) ne sont pas touchés.
+import os
+VOIX = os.environ.get("VOIX", "voix")
+
+
 def dossier(prise: str) -> Path:
     """La prise « max-b003-patch » vit dans B003-ardoise/_travail/voix (B007 réutilise celles de B003 et B004)."""
-    return VIDEOS / f"B{prise.split('-')[1][1:]}-ardoise/_travail/voix"
+    return VIDEOS / f"B{prise.split('-')[1][1:]}-ardoise/_travail/" / ("voix-lucie" if prise.startswith("lucie") else "voix")
 
 
 def morceaux(creat: str, prise: str) -> list:
@@ -63,7 +69,7 @@ def levres(creat, prise, idx, fx):
         t0, t1, _ = morceaux(creat, prise)[idx]
         if fx.get("depuis"):
             t0 = next(a for a, b, w in mots(creat, prise) if a >= t0 - 0.05 and re.sub(r"\W", "", w.lower()) == fx["depuis"]) - 0.04
-        sortie = VIDEOS / f"{creat}-ardoise/_travail/voix/levres-{idx:02d}-{fx['clip'].stem}.wav"
+        sortie = VIDEOS / f"{creat}-ardoise/_travail/{VOIX}/levres-{idx:02d}-{fx['clip'].stem}.wav"
         debut, fin, fac = caler(dossier(prise) / f"{prise}-prise1.mp3", mots(creat, prise), t0, t1, fx["clip"], fx["a"], fx["b"], sortie)
         _LEVRES[cle] = (debut, fin, str(sortie), fac)
     return _LEVRES[cle]
@@ -148,6 +154,30 @@ CREAS = {
 }
 
 
+# Voix de Lucie : mêmes fenêtres de la source ; plans face caméra = clips de la FEMME (_travail/femme/clips).
+_LU = lambda c, i: [(f"lucie-{c.lower()}", i)]
+CREAS_LUCIE = {
+    "B004": dict(duree=41.833, lignes=[
+        (0.36, _LU("B004", 0), None), (2.40, _LU("B004", 1), None), (4.20, _LU("B004", 2), None), (7.22, _LU("B004", 3), None),
+        (9.18, _LU("B004", 4), L("B004", "femme/clips/P11", 277, 372)),
+        (12.56, _LU("B004", 5), None),
+        (16.10, _LU("B004", 6), L("B004", "femme/clips/P13", 509, 549)),
+        (18.54, _LU("B004", 7), None),
+        (20.60, _LU("B004", 8), L("B004", "femme/clips/P15", 618, 691)),
+        (23.06, _LU("B004", 9), None),
+        (25.20, _LU("B004", 10), L("B004", "femme/clips/P18", 752, 795)),
+        (26.66, _LU("B004", 11), L("B004", "femme/clips/P20", 828, 868)),
+        (28.86, _LU("B004", 12), None),
+        (31.13, _LU("B004", 13), L("B004", "femme/clips/P22", 934, 1006)),
+        (33.57, _LU("B004", 14), L("B004", "femme/clips/P23", 1007, 1111)),
+        (36.64, _LU("B004", 15), None),
+        (40.17, _LU("B004", 16), L("B004", "femme/clips/P26", 1205, 1254)),
+    ]),
+}
+if VOIX == "voix-lucie":
+    CREAS.update(CREAS_LUCIE)
+
+
 def placer(creat, choix):
     c = CREAS[creat]; fin_prec = 0.0; out = []; cout = 0.0
     for (src, versions, fixe), k in zip(c["lignes"], choix):
@@ -208,7 +238,7 @@ def etaler(creat, pieces):
 
 
 def rendu(creat, pieces):
-    D = VIDEOS / f"{creat}-ardoise/_travail/voix"; duree = CREAS[creat]["duree"]
+    D = VIDEOS / f"{creat}-ardoise/_travail/{VOIX}"; duree = CREAS[creat]["duree"]
     prises = sorted({p[0] for p in pieces}); entree = []
     for p in prises: entree += ["-i", str(dossier(p) / f"{p}-prise1.mp3")]
     filtres, noms = [], ""
@@ -243,7 +273,7 @@ def main():
     creat = sys.argv[1]
     cout, pieces = meilleur(creat)
     pieces = etaler(creat, pieces)
-    D = VIDEOS / f"{creat}-ardoise/_travail/voix"
+    D = VIDEOS / f"{creat}-ardoise/_travail/{VOIX}"
     fin = 0.0
     for p in pieces:
         d = p[6] if len(p) > 5 else p[2] - p[1]

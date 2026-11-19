@@ -27,7 +27,7 @@ def duree(p):
 
 
 def main(creat, video):
-    D = VIDEOS / f"{creat}-ardoise/_travail/voix"
+    D = VIDEOS / f"{creat}-ardoise/_travail" / os.environ.get("VOIX", "voix")   # 19-11 : VOIX=voix-lucie (voix de Lucie)
     video = Path(video).resolve()
     src = next((VIDEOS / f"{creat}-ardoise/_travail/source").glob("lekverk-*.mp4"))
     os.chdir(D)                                   # chemins relatifs pour le filtre subtitles (pas de « C: »)
