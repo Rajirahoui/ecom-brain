@@ -37,7 +37,7 @@ m.CLES, m.CLIPS, m.VERIF, m.BRUTS = CLES, CLIPS, VERIF, BRUTS
 m.REGISTRE, m.PROJET = F / 'depenses.jsonl', f'TDN-{CREA}-mains-femme-ia'
 # 19/11, Raji : « si c'est bon, tu feras tout » (devis annoncé ~500 cr pour les 5 créas, solde 516) ; puis « si besoin, tu peux
 # utiliser plus de crédits, j'en ai encore » -> plafond par créa = devis + ~60 % pour refaire les plans ratés
-m.PLAFOND = {'B003': 260.0, 'B004': 200.0, 'B005': 100.0, 'B006': 260.0, 'B008': 150.0}[CREA]   # 19/11 ~11h : passage à Wan (« fais un truc, corrige-moi ça »)
+m.PLAFOND = {'B003': 540.0, 'B004': 200.0, 'B005': 100.0, 'B006': 260.0, 'B008': 150.0}[CREA]   # 19/11 ~11h : passage à Wan (« fais un truc, corrige-moi ça ») ; ~19h B003 540 : « tu vas utiliser Wan, fais la créa 3 » (devis ~340 cr)
 BASE = D / (f'{CREA}-version-finale-femme-v2.mp4' if CREA == 'B003' else f'{CREA}-version-finale-femme.mp4')
 SORTIE = D / f'{CREA}-version-finale-femme-ia.mp4'
 COMPOS = (m.T / 'ziad-femme' / 'mains') if CREA == 'B003' else (m.T / 'femme' / 'mains')
@@ -290,34 +290,82 @@ W_FIN = "Nothing else changes: same room, same board, same drawing, same light, 
 W_NEGATIF = "subtitles, captions, text overlay, letters, words, extra fingers, extra hand, deformed hands, blurry, flicker"
 
 
-def wan_lancer(p):
+# 19/11 ~19h, Raji : « j'en ai marre de me casser la tête, tu vas utiliser Wan comme pour la créa 4, fais la créa 3, juste les
+# scènes avec les mains ». Les plans de la créa 3 cachent des COUPES (S04-2 : 346 ; S05 : 445, 462 ; S10 : 657, 707) que Grok
+# transformait en morphing. Wan : UN tirage par prise (de coupe à coupe), donc chaque coupe tombe pile sur l'image du concurrent.
+# S10-S11 : l'entrée est notre composition de la nuit (dessin habillé, robe bleue ; la vraie vidéo montre un nu, et Wan garde
+# ce qu'il voit) ; Wan y efface la trace floue des sous-titres.
+_COUPES = {}
+
+
+def coupes(p):
+    """Images de la vraie vidéo où une nouvelle prise commence, à l'intérieur du plan."""
+    if p[0] not in _COUPES:
+        a, n = p[1], p[2]; src = m.images_source(range(a, a + n))
+        g = [np.asarray(src[i].convert('L').resize((90, 160)), dtype=np.float32) for i in range(a, a + n)]
+        d = [float(np.abs(g[i] - g[i - 1]).mean()) for i in range(1, n)]
+        med = float(np.median(d)) if d else 0.0
+        _COUPES[p[0]] = [a + 1 + i for i, x in enumerate(d) if x > 12 and x > 5 * max(med, 0.5)]
+    return _COUPES[p[0]]
+
+
+def wan_fichiers(p):
+    """[(début, nb d'images, fichier Wan)] : un par prise. Ancien rendu d'un seul tenant (edit-<plan>.mp4) gardé tel quel."""
+    seul = WAN / f'edit-{p[0]}.mp4'
+    if seul.exists(): return [(p[1], p[2], seul)]
+    b = [p[1]] + coupes(p) + [p[1] + p[2]]
+    if len(b) == 2: return [(p[1], p[2], seul)]
+    return [(x, y - x, WAN / f'edit-{p[0]}-c{j}.mp4') for j, (x, y) in enumerate(zip(b, b[1:]))]
+
+
+W_DEBUT_COMPO = ("Edit this video. Keep the camera motion, the framing, the timing, every movement and gesture and every glowing "
+                 "drawing exactly as they are, stroke by stroke. Change only this: remove completely any blurry, smeared or ghostly "
+                 "patch in the middle of the frame where words used to be, and show cleanly what is behind it (the board, the glowing "
+                 "lines, the hand), consistent with the frames before and after; remove any flicker. ")
+
+
+def images_entree(p, a, n):
+    """Images données à Wan : vraie vidéo, ou notre composition de la nuit (DEPART_COMPO) réparée (image cassée -> la précédente)."""
+    if p[3] not in DEPART_COMPO.get(CREA, ()):
+        src = m.images_source(range(a, a + n)); return [src[i].convert('RGB').resize((720, 1280)) for i in range(a, a + n)]
+    d = np.load(COMPOS / f'compo-{p[3]}.npz'); a0 = int(d['a0']); ims = list(d['images'][a - a0:a - a0 + n])
+    noir = [float((x.max(2) < 12).mean()) for x in ims]; med = float(np.median(noir))
+    for i in range(n):
+        if noir[i] > 0.3 and noir[i] > 2 * med + 0.1: ims[i] = ims[i - 1] if i else ims[i + 1]
+    return [Image.fromarray(x).convert('RGB').resize((720, 1280)) for x in ims]
+
+
+def wan_un(p, a, n, sortie):
     import base64, json, time, urllib.request
-    pid, a, n = p[0], p[1], p[2]
-    sortie = WAN / f'edit-{pid}.mp4'
-    if sortie.exists(): return f'{pid} : déjà retouché'
-    total = max(n, 2 * FPS); src = WAN / f'src-{pid}.mp4'
-    ims = m.images_source(range(a, a + n))
+    nom = sortie.stem[5:]
+    if sortie.exists(): return f'{nom} : déjà retouché'
+    total = max(n, 2 * FPS); src = WAN / f'src-{nom}.mp4'; ims = images_entree(p, a, n)
     with av.open(str(src), 'w') as out:
         st = out.add_stream('libx264', rate=FPS); st.width, st.height, st.pix_fmt = 720, 1280, 'yuv420p'; st.options = {'crf': '16'}
         for i in range(total):
-            for q in st.encode(av.VideoFrame.from_image(ims[a + min(i, n - 1)].convert('RGB').resize((720, 1280)))): out.mux(q)
+            for q in st.encode(av.VideoFrame.from_image(ims[min(i, n - 1)])): out.mux(q)
         for q in st.encode(): out.mux(q)
     b64 = 'data:video/mp4;base64,' + base64.b64encode(src.read_bytes()).decode()
     url = b002.api('https://kieai.redpandaai.co/api/file-base64-upload', {'base64Data': b64, 'uploadPath': 'tildane', 'fileName': src.name})['data']['downloadUrl']
-    habillee = K_HABILLEE_W if p[3] in DEPART_COMPO.get(CREA, ()) else ''
-    entree = {'video_url': url, 'prompt': W_DEBUT + W_MAIN + habillee + W_FIN, 'negative_prompt': W_NEGATIF, 'resolution': '720p',
+    compo = p[3] in DEPART_COMPO.get(CREA, ())
+    prompt = (W_DEBUT_COMPO if compo else W_DEBUT) + W_MAIN + (K_HABILLEE_W if compo else '') + W_FIN
+    entree = {'video_url': url, 'prompt': prompt, 'negative_prompt': W_NEGATIF, 'resolution': '720p',
               'duration': 0, 'audio_setting': 'origin', 'prompt_extend': False, 'watermark': False}
-    t, err = m.lancer('wan/2-7-videoedit', entree, max(32.0, round(total / FPS * PRIX_WAN_S, 1)), f'wan-{pid}')
-    if err: return f'{pid} : {err}'
+    t, err = m.lancer('wan/2-7-videoedit', entree, max(32.0, round(total / FPS * PRIX_WAN_S, 1)), f'wan-{nom}')
+    if err: return f'{nom} : {err}'
     for _ in range(240):
         time.sleep(30)
         d = b002.api(f'https://api.kie.ai/api/v1/jobs/recordInfo?taskId={t}')['data']
         if d.get('state') == 'success':
             urllib.request.urlretrieve(json.loads(d['resultJson'])['resultUrls'][0], sortie)
-            m.noter({'tache': t, 'reel': d.get('creditsConsumed')}); return f"{pid} : OK {d.get('creditsConsumed')} cr"
+            m.noter({'tache': t, 'reel': d.get('creditsConsumed')}); return f"{nom} : OK {d.get('creditsConsumed')} cr"
         if d.get('state') == 'fail':
-            m.noter({'tache': t, 'reel': d.get('creditsConsumed')}); return f"{pid} : ÉCHEC {d.get('failMsg')}"
-    return f'{pid} : délai dépassé (2 h)'
+            m.noter({'tache': t, 'reel': d.get('creditsConsumed')}); return f"{nom} : ÉCHEC {d.get('failMsg')}"
+    return f'{nom} : délai dépassé (2 h)'
+
+
+def wan_lancer(p):
+    return '\n'.join(wan_un(p, a, n, f) for a, n, f in wan_fichiers(p))
 
 
 K_HABILLEE_W = ("The black-and-white picture of a woman under the board and every glowing line over it show her fully dressed in a "
@@ -325,22 +373,25 @@ K_HABILLEE_W = ("The black-and-white picture of a woman under the board and ever
 
 
 def wan_images(p):
-    """Images retouchées, ramenées aux n images du plan (image la plus proche) ; les images ajoutées pour atteindre 2 s sont retirées."""
-    with av.open(str(WAN / f'edit-{p[0]}.mp4')) as c:
-        ims = [f.to_image().convert('RGB').resize((720, 1280), Image.LANCZOS) for f in c.decode(video=0)]
-    n = p[2]; total = max(n, 2 * FPS); utiles = max(1, round(len(ims) * n / total))
-    out = [ims[min(utiles - 1, round(i * (utiles - 1) / max(1, n - 1)))] for i in range(n)]
-    # 19/11 ~14h : les 1res images de Wan « se posent » (créa 4 P09 : saut de 9,4 entre ses images 0 et 1, contre 2,3 dans la
-    # source ; déjà là dans la version homme). Une image de début qui bouge 2,5 fois plus que la source est remplacée par la
-    # suivante (3 au plus, juste après la coupe : invisible).
-    if n > 6:
-        g = lambda im: np.asarray(im.convert('L').resize((180, 320)), dtype=np.float32)
-        src = m.images_source(range(p[1], p[1] + 4))
-        k0 = 0
-        while k0 < 3 and (lambda dw, ds: dw > 3 and dw > 2.5 * max(ds, 0.8))(
-                float(np.abs(g(out[k0 + 1]) - g(out[k0])).mean()), float(np.abs(g(src[p[1] + k0 + 1]) - g(src[p[1] + k0])).mean())):
-            k0 += 1
-        for i in range(k0): out[i] = out[k0]
+    """Images retouchées, prise par prise, ramenées aux images de la prise ; les images ajoutées pour atteindre 2 s sont retirées."""
+    out = []
+    for a, n, f in wan_fichiers(p):
+        with av.open(str(f)) as c:
+            ims = [x.to_image().convert('RGB').resize((720, 1280), Image.LANCZOS) for x in c.decode(video=0)]
+        total = max(n, 2 * FPS); utiles = max(1, round(len(ims) * n / total))
+        pr = [ims[min(utiles - 1, round(i * (utiles - 1) / max(1, n - 1)))] for i in range(n)]
+        # 19/11 ~14h : les 1res images de Wan « se posent » (créa 4 P09 : saut de 9,4 entre ses images 0 et 1, contre 2,3 dans la
+        # source ; déjà là dans la version homme). Une image de début qui bouge 2,5 fois plus que la source est remplacée par la
+        # suivante (3 au plus, juste après la coupe : invisible).
+        if n > 6:
+            g = lambda im: np.asarray(im.convert('L').resize((180, 320)), dtype=np.float32)
+            src = m.images_source(range(a, a + 4))
+            k0 = 0
+            while k0 < 3 and (lambda dw, ds: dw > 3 and dw > 2.5 * max(ds, 0.8))(
+                    float(np.abs(g(pr[k0 + 1]) - g(pr[k0])).mean()), float(np.abs(g(src[a + k0 + 1]) - g(src[a + k0])).mean())):
+                k0 += 1
+            for i in range(k0): pr[i] = pr[k0]
+        out += pr
     return out
 
 
@@ -380,7 +431,7 @@ def source_de(p):
     """Qui fait les images du plan : 'plaque' (vraie vidéo + zone du sous-titre nettoyée) > 'wan' (retouche de la vraie vidéo)
     > 'grok' (clés + tirage, ou fondu) > None (nuit)."""
     if p[0] in PLAQUE.get(CREA, {}) and (CLES / f'cle-{PLAQUE[CREA][p[0]]:04d}.png').exists(): return 'plaque'
-    if (WAN / f'edit-{p[0]}.mp4').exists(): return 'wan'
+    if all(f.exists() for _, _, f in wan_fichiers(p)): return 'wan'
     if dense(p) and all((CLIPS / f'{p[0]}-d{j}.mp4').exists() for j in range(len(morceaux_dense(p)))): return 'dense'
     if (p[4] == 0 and all((CLES / f'cle-{k:04d}.png').exists() for k in cles_de(p))) or (CLIPS / f'{p[0]}-plan.mp4').exists():
         return 'grok'
@@ -505,8 +556,10 @@ if __name__ == '__main__':
         print('dépense mains IA', CREA, ':', m.depense_cumulee(), '/', m.PLAFOND)
     elif cmd == 'wan':   # PAYANT ~16 cr/s (2 s minimum par plan)
         WAN.mkdir(exist_ok=True); ps = [p for p in plans() if p[0] in reste or p[3] in reste]
-        with ThreadPoolExecutor(4) as ex:
-            for l in ex.map(wan_lancer, ps): print(l, flush=True)
+        travaux = [(p, a, n, f) for p in ps for a, n, f in wan_fichiers(p)]
+        for p, a, n, f in travaux: print(f.stem, f'{a}-{a + n - 1}', f'{n} im', flush=True)
+        with ThreadPoolExecutor(6) as ex:
+            for l in ex.map(lambda x: wan_un(*x), travaux): print(l, flush=True)
         print('dépense mains IA', CREA, ':', m.depense_cumulee(), '/', m.PLAFOND)
     elif cmd == 'verif': verif(reste)
     elif cmd == 'assembler': assembler()
