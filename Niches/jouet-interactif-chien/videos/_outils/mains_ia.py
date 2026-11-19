@@ -229,7 +229,8 @@ def images_plan(p):
         x = i * (len(ims) - 1) / (n - 1); j = int(x); f = x - j
         im = ims[j] if f == 0 or j + 1 >= len(ims) else interp.intermediaire(ims[j], ims[j + 1], f)
         out.append(Image.fromarray(np.clip(im, 0, 255).astype(np.uint8)))
-    out[0] = Image.open(CLES / f'cle-{ks[0]:04d}.png').convert('RGB')   # leçon B008 : la dernière image reste celle de Grok
+    # 19/11 : la clé Codex collée en 1re image faisait un saut (clé -> image 1 : 3,6 contre 1,7 avec l'image de Grok, créa 8 P01) :
+    # toutes les images, première et dernière comprises, sont celles de Grok.
     for i0, i1 in REPARER.get(CREA, {}).get(pid, []):
         A, B = np.asarray(out[i0 - 1], dtype=np.float32), np.asarray(out[i1 + 1], dtype=np.float32)
         for i in range(i0, i1 + 1):
@@ -238,6 +239,97 @@ def images_plan(p):
         fixe = Image.open(CLES / f'cle-{k:04d}.png').convert('RGB')
         for i in range(i0, i1 + 1): out[i] = fixe
     return out
+
+
+# 19/11 ~10h30, Raji : « il y a des endroits où ça bug, des tremblements… je lui demandais de carrément recopier en changeant
+# juste la main ». Mesuré : la vidéo brute de Grok tremble déjà (saccade 0,92 contre 0,20 dans la source, créa 8 P03b ; 3,09
+# contre 1,75, créa 6 P02) : Grok refabrique TOUTE l'image, décor compris. Or la main est déjà celle de la dame dans la source.
+# -> HYBRIDE (méthode des agents, B008 composer.py) : la VRAIE image du concurrent partout ; seules les lettres des sous-titres
+# sont remplies avec notre rendu IA recalé (homographie hors bande), là où il colle à la source autour ; sinon petit bouchage.
+_MF = {}
+
+
+def mf():
+    if not _MF:
+        import runpy
+        av_, sys.argv = sys.argv, ['mains_femme.py', CREA]
+        try: _MF.update(runpy.run_path(str(Path(__file__).with_name('mains_femme.py')), run_name='lib'))
+        finally: sys.argv = av_
+    return _MF
+
+
+def hybride(p):
+    """Images du plan : source partout, lettres des sous-titres remplies par le rendu IA recalé. Cache : F/hybride/<plan>.npz."""
+    cache = F / 'hybride' / f'{p[0]}.npz'
+    if cache.exists() and cache.stat().st_mtime > max((CLIPS / f'{p[0]}-plan.mp4').stat().st_mtime if (CLIPS / f'{p[0]}-plan.mp4').exists() else 0, Path(__file__).stat().st_mtime):
+        return [Image.fromarray(x) for x in np.load(cache)['images']]
+    g = mf(); ia = images_plan(p); src = m.images_source(range(p[1], p[1] + p[2])); out = []; stats = [0, 0]
+    for i, G in enumerate(ia):
+        S = np.asarray(src[p[1] + i].convert('RGB').resize((720, 1280))); st = g['masque_sous_titres'](S)
+        if st.sum() == 0: out.append(S); continue
+        G2 = g['recaler'](S, np.asarray(G.convert('RGB'))); out.append(g['boucher_bande'](S, G2, st))
+    cache.parent.mkdir(exist_ok=True); np.savez_compressed(cache, images=np.stack(out))
+    return [Image.fromarray(x) for x in out]
+
+
+HYBRIDE = False   # 19/11 : essai raté (traces noires des cernes, feutres fantômes quand la main passe sous les lettres)
+
+# 19/11 ~11h : méthode des agents qui marchait avec la main de l'homme sur les créas 3, 4, 5 = Wan 2.7 Video Edit (b00N_edit.py) :
+# retouche de la VRAIE vidéo, mouvement gardé (saccade mesurée = source : créa 4 P12 0,95 / 0,90 ; P21 0,61 / 0,51), alors que
+# Grok refabrique tout et tremble. Ici la consigne ne change QUE les sous-titres (la main de la dame reste). Pas de Codex.
+WAN = F / 'wan'
+PRIX_WAN_S = 16.0   # mesuré B008 (32 cr pour 2,0 s) ; B003 13,4
+W_DEBUT = ("Edit this video. Keep the camera motion, the framing, the timing, every movement and gesture and every glowing drawing "
+           "exactly as they are: whatever is drawn is traced by the marker tip exactly as in the original, stroke by stroke. Change "
+           "only this: remove completely the big subtitle words with a thick black outline in the middle of the frame (white, "
+           "yellow or blue letters) and show what is behind them. ")
+W_MAIN = ("Every hand stays exactly as it is in the original: the same woman's hands, the same skin, nails and nail polish, rings, "
+          "sleeves and jewellery, making exactly the same movements and holding the same things; exactly as many hands as in the "
+          "original, in the same places. ")
+W_FIN = "Nothing else changes: same room, same board, same drawing, same light, same colours."
+W_NEGATIF = "subtitles, captions, text overlay, letters, words, extra fingers, extra hand, deformed hands, blurry, flicker"
+
+
+def wan_lancer(p):
+    import base64, json, time, urllib.request
+    pid, a, n = p[0], p[1], p[2]
+    sortie = WAN / f'edit-{pid}.mp4'
+    if sortie.exists(): return f'{pid} : déjà retouché'
+    total = max(n, 2 * FPS); src = WAN / f'src-{pid}.mp4'
+    ims = m.images_source(range(a, a + n))
+    with av.open(str(src), 'w') as out:
+        st = out.add_stream('libx264', rate=FPS); st.width, st.height, st.pix_fmt = 720, 1280, 'yuv420p'; st.options = {'crf': '16'}
+        for i in range(total):
+            for q in st.encode(av.VideoFrame.from_image(ims[a + min(i, n - 1)].convert('RGB').resize((720, 1280)))): out.mux(q)
+        for q in st.encode(): out.mux(q)
+    b64 = 'data:video/mp4;base64,' + base64.b64encode(src.read_bytes()).decode()
+    url = b002.api('https://kieai.redpandaai.co/api/file-base64-upload', {'base64Data': b64, 'uploadPath': 'tildane', 'fileName': src.name})['data']['downloadUrl']
+    habillee = K_HABILLEE_W if p[3] in DEPART_COMPO.get(CREA, ()) else ''
+    entree = {'video_url': url, 'prompt': W_DEBUT + W_MAIN + habillee + W_FIN, 'negative_prompt': W_NEGATIF, 'resolution': '720p',
+              'duration': 0, 'audio_setting': 'origin', 'prompt_extend': False, 'watermark': False}
+    t, err = m.lancer('wan/2-7-videoedit', entree, max(32.0, round(total / FPS * PRIX_WAN_S, 1)), f'wan-{pid}')
+    if err: return f'{pid} : {err}'
+    for _ in range(240):
+        time.sleep(30)
+        d = b002.api(f'https://api.kie.ai/api/v1/jobs/recordInfo?taskId={t}')['data']
+        if d.get('state') == 'success':
+            urllib.request.urlretrieve(json.loads(d['resultJson'])['resultUrls'][0], sortie)
+            m.noter({'tache': t, 'reel': d.get('creditsConsumed')}); return f"{pid} : OK {d.get('creditsConsumed')} cr"
+        if d.get('state') == 'fail':
+            m.noter({'tache': t, 'reel': d.get('creditsConsumed')}); return f"{pid} : ÉCHEC {d.get('failMsg')}"
+    return f'{pid} : délai dépassé (2 h)'
+
+
+K_HABILLEE_W = ("The black-and-white picture of a woman under the board and every glowing line over it show her fully dressed in a "
+                "long, loose, modest dress with long sleeves; no nudity at all. ")
+
+
+def wan_images(p):
+    """Images retouchées, ramenées aux n images du plan (image la plus proche) ; les images ajoutées pour atteindre 2 s sont retirées."""
+    with av.open(str(WAN / f'edit-{p[0]}.mp4')) as c:
+        ims = [f.to_image().convert('RGB').resize((720, 1280), Image.LANCZOS) for f in c.decode(video=0)]
+    n = p[2]; total = max(n, 2 * FPS); utiles = max(1, round(len(ims) * n / total))
+    return [ims[min(utiles - 1, round(i * (utiles - 1) / max(1, n - 1)))] for i in range(n)]
 
 
 def prets():
@@ -296,6 +388,11 @@ if __name__ == '__main__':
         for p in ps: codex_cles.archiver(CLIPS / f'{p[0]}-plan.mp4')
         with ThreadPoolExecutor(3) as ex:
             for l in ex.map(lambda p: tirer(p), ps): print(l, flush=True)
+        print('dépense mains IA', CREA, ':', m.depense_cumulee(), '/', m.PLAFOND)
+    elif cmd == 'wan':   # PAYANT ~16 cr/s (2 s minimum par plan)
+        WAN.mkdir(exist_ok=True); ps = [p for p in plans() if p[0] in reste or p[3] in reste]
+        with ThreadPoolExecutor(4) as ex:
+            for l in ex.map(wan_lancer, ps): print(l, flush=True)
         print('dépense mains IA', CREA, ':', m.depense_cumulee(), '/', m.PLAFOND)
     elif cmd == 'verif': verif(reste)
     elif cmd == 'assembler': assembler()
