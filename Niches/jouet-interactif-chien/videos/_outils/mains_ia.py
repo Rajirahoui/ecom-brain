@@ -329,11 +329,57 @@ def wan_images(p):
     with av.open(str(WAN / f'edit-{p[0]}.mp4')) as c:
         ims = [f.to_image().convert('RGB').resize((720, 1280), Image.LANCZOS) for f in c.decode(video=0)]
     n = p[2]; total = max(n, 2 * FPS); utiles = max(1, round(len(ims) * n / total))
-    return [ims[min(utiles - 1, round(i * (utiles - 1) / max(1, n - 1)))] for i in range(n)]
+    out = [ims[min(utiles - 1, round(i * (utiles - 1) / max(1, n - 1)))] for i in range(n)]
+    # 19/11 ~14h : les 1res images de Wan « se posent » (créa 4 P09 : saut de 9,4 entre ses images 0 et 1, contre 2,3 dans la
+    # source ; déjà là dans la version homme). Une image de début qui bouge 2,5 fois plus que la source est remplacée par la
+    # suivante (3 au plus, juste après la coupe : invisible).
+    if n > 6:
+        g = lambda im: np.asarray(im.convert('L').resize((180, 320)), dtype=np.float32)
+        src = m.images_source(range(p[1], p[1] + 4))
+        k0 = 0
+        while k0 < 3 and (lambda dw, ds: dw > 3 and dw > 2.5 * max(ds, 0.8))(
+                float(np.abs(g(out[k0 + 1]) - g(out[k0])).mean()), float(np.abs(g(src[p[1] + k0 + 1]) - g(src[p[1] + k0])).mean())):
+            k0 += 1
+        for i in range(k0): out[i] = out[k0]
+    return out
+
+
+# 19/11 ~14h, Raji : « ça bug encore ». Créa 4 P07 : Grok fait revenir la main (2 tirages) et FIGER la faisait disparaître d'un
+# coup à l'image 158 (saut 9,4 contre 1,7). Or ici la main est DÉJÀ celle de la dame et l'ardoise ne bouge pas : la VRAIE vidéo
+# du concurrent partout (main et caméra réelles) ; seule la zone du sous-titre est prise sur la clé Codex sans lettres (clé k,
+# ramenée à la lumière de la source, recalée image par image), la main passe devant. Gratuit.
+PLAQUE = {'B004': {'P07': 166}}
+
+
+def plaque_images(p):
+    import cv2
+    a, n, k = p[1], p[2], PLAQUE[CREA][p[0]]
+    src = {i: np.asarray(im.convert('RGB').resize((720, 1280), Image.LANCZOS)) for i, im in m.images_source(range(a, max(a + n, k + 1))).items()}
+    P = np.asarray(Image.open(CLES / f'cle-{k:04d}.png').convert('RGB')).astype(np.float32); O = src[k]
+    d = np.abs(P - O).sum(2); lettres = np.zeros(d.shape, np.uint8); lettres[640:940] = d[640:940] > 60
+    v = 1 - cv2.dilate(lettres, np.ones((9, 9), np.uint8)).astype(np.float32)
+    Dc = cv2.GaussianBlur((O - P) * v[..., None], (0, 0), 20) / np.maximum(cv2.GaussianBlur(v, (0, 0), 20), 1e-3)[..., None]
+    P = np.clip(P + Dc, 0, 255).astype(np.uint8)
+    zone = cv2.morphologyEx(cv2.dilate(lettres, np.ones((25, 25), np.uint8)), cv2.MORPH_CLOSE, np.ones((41, 41), np.uint8))
+    sift = cv2.SIFT_create(4000); masque = np.full((1280, 720), 255, np.uint8); masque[680:900] = 0
+    ko, do = sift.detectAndCompute(cv2.cvtColor(O, cv2.COLOR_RGB2GRAY), masque); out = []
+    for i in range(a, a + n):
+        S = src[i]; ks, ds = sift.detectAndCompute(cv2.cvtColor(S, cv2.COLOR_RGB2GRAY), masque)
+        g = [q[0] for q in cv2.BFMatcher().knnMatch(do, ds, k=2) if len(q) == 2 and q[0].distance < 0.75 * q[1].distance]
+        Hm, _ = cv2.findHomography(np.float32([ko[x.queryIdx].pt for x in g]), np.float32([ks[x.trainIdx].pt for x in g]), cv2.RANSAC, 3.0)
+        Pw, Ow = (cv2.warpPerspective(x, Hm, (720, 1280), borderMode=cv2.BORDER_REPLICATE) for x in (P, O))
+        Z = cv2.warpPerspective(zone, Hm, (720, 1280), flags=cv2.INTER_NEAREST)
+        main = (cv2.GaussianBlur(np.abs(S.astype(np.int16) - Ow).sum(2).astype(np.float32), (9, 9), 0) > 90).astype(np.uint8)
+        main = cv2.dilate(cv2.morphologyEx(main, cv2.MORPH_OPEN, np.ones((7, 7), np.uint8)), np.ones((5, 5), np.uint8))
+        M = (cv2.GaussianBlur(Z.astype(np.float32), (31, 31), 0) * (1 - cv2.GaussianBlur(main.astype(np.float32), (15, 15), 0)))[..., None]
+        out.append(Image.fromarray((Pw * M + S * (1 - M)).astype(np.uint8)))
+    return out
 
 
 def source_de(p):
-    """Qui fait les images du plan : 'wan' (retouche de la vraie vidéo) > 'grok' (clés + tirage, ou fondu) > None (nuit)."""
+    """Qui fait les images du plan : 'plaque' (vraie vidéo + zone du sous-titre nettoyée) > 'wan' (retouche de la vraie vidéo)
+    > 'grok' (clés + tirage, ou fondu) > None (nuit)."""
+    if p[0] in PLAQUE.get(CREA, {}) and (CLES / f'cle-{PLAQUE[CREA][p[0]]:04d}.png').exists(): return 'plaque'
     if (WAN / f'edit-{p[0]}.mp4').exists(): return 'wan'
     if (p[4] == 0 and all((CLES / f'cle-{k:04d}.png').exists() for k in cles_de(p))) or (CLIPS / f'{p[0]}-plan.mp4').exists():
         return 'grok'
@@ -341,7 +387,8 @@ def source_de(p):
 
 
 def images_finales(p):
-    return wan_images(p) if source_de(p) == 'wan' else images_plan(p)
+    s = source_de(p)
+    return plaque_images(p) if s == 'plaque' else wan_images(p) if s == 'wan' else images_plan(p)
 
 
 def prets():
