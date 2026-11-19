@@ -141,7 +141,7 @@ def faire_cle(k, mere):
 
 
 def planche_cles(p):
-    ks = cles_de(p); TW, TH = 180, 320
+    ks = cles_dense(p) if dense(p) else cles_de(p); TW, TH = 180, 320
     pl = Image.new('RGB', (TW * len(ks), TH * 2), 'white'); d = ImageDraw.Draw(pl)
     for j, k in enumerate(ks):
         pl.paste(Image.open(CLES / f'orig-{k:04d}.png').resize((TW, TH)), (j * TW, 0))
@@ -154,7 +154,7 @@ def cles(choix, par):
     ps = [p for p in plans() if not choix or p[0] in choix or p[3] in choix]
     besoin = {}
     for p in ps:
-        for k in cles_de(p): besoin.setdefault(k, p[3])
+        for k in (cles_dense(p) if dense(p) else cles_de(p)): besoin.setdefault(k, p[3])
     manq = [k for k in besoin if not (CLES / f'orig-{k:04d}.png').exists()]
     par_mere = {}
     for k in manq: par_mere.setdefault(besoin[k], []).append(k)
@@ -381,14 +381,70 @@ def source_de(p):
     > 'grok' (clés + tirage, ou fondu) > None (nuit)."""
     if p[0] in PLAQUE.get(CREA, {}) and (CLES / f'cle-{PLAQUE[CREA][p[0]]:04d}.png').exists(): return 'plaque'
     if (WAN / f'edit-{p[0]}.mp4').exists(): return 'wan'
+    if dense(p) and all((CLIPS / f'{p[0]}-d{j}.mp4').exists() for j in range(len(morceaux_dense(p)))): return 'dense'
     if (p[4] == 0 and all((CLES / f'cle-{k:04d}.png').exists() for k in cles_de(p))) or (CLIPS / f'{p[0]}-plan.mp4').exists():
         return 'grok'
     return None
 
 
+# 19/11 ~18h30, Raji : « tu ne respectes pas exactement ce que fait le concurrent… avant tu prenais énormément d'images ». Vrai :
+# créas 7-8 (b008.py, B008 v4, 16/11) = une clé toutes les ~15 images, tirage Grok étiré (durée = images / 15) pour garder des
+# repères aux SECONDES ENTIÈRES (Grok ne respecte pas les fractions, mesuré le 16/11). Ici on avait repris la créa 6 : une clé
+# toutes les ~30 images -> Grok inventait 2 fois plus entre deux clés. DENSE : clés d'origine + une clé au MILIEU de chaque
+# intervalle ; tirages de 4 pas au plus (4 s, 3 repères), donc 2 s de tirage par seconde de plan (9 cr par seconde de plan).
+DENSE = {'B003': {'S10'}}   # test validé par Raji avant de l'étendre
+PAS_MORCEAU = 4
+
+
+def dense(p):
+    return p[4] > 0 and p[0] in DENSE.get(CREA, ())
+
+
+def cles_dense(p):
+    ks = cles_de(p); out = [ks[0]]
+    for x, y in zip(ks, ks[1:]): out += [round((x + y) / 2), y]
+    return out
+
+
+def morceaux_dense(p):
+    F = cles_dense(p); pas = len(F) - 1
+    return [F[s:min(s + PAS_MORCEAU, pas) + 1] for s in range(0, pas, PAS_MORCEAU)]
+
+
+def tirer_dense(p, dry=False):
+    pid = p[0]; ms = morceaux_dense(p); msgs = []
+    for j, ks in enumerate(ms):
+        D = len(ks) - 1; cout = D * m.PRIX_GROK_S; sortie = CLIPS / f'{pid}-d{j}.mp4'
+        if dry: msgs.append(f'{pid}-d{j} : {D} s, {cout:g} cr, clés {ks}'); continue
+        if sortie.exists(): msgs.append(f'{pid}-d{j} : déjà tiré'); continue
+        absentes = [k for k in ks if not (CLES / f'cle-{k:04d}.png').exists()]
+        if absentes: msgs.append(f'{pid}-d{j} : clés absentes {absentes}'); continue
+        u = [b002.televerser(CLES / f'cle-{k:04d}.png') for k in ks]
+        entree = {'prompt': requete(p), 'image_urls': [u[0]], 'first_frame_url': u[0], 'last_frame_url': u[-1], 'aspect_ratio': '9:16',
+                  'resolution': '720p', 'duration': D, 'enable_audio': False}
+        if D > 1: entree['keyframes'] = [{'url': u[t], 'timestamp_s': t} for t in range(1, D)]
+        t, err = m.lancer('grok-imagine-video-1-5-preview', entree, cout, f'{pid}-d{j}-mains-femme')
+        msgs.append(f'{pid}-d{j} : ' + (err or m.attendre(t, sortie)))
+    return '\n'.join(msgs)
+
+
+def images_dense(p):
+    out = []
+    for j, ks in enumerate(morceaux_dense(p)):
+        with av.open(str(CLIPS / f'{p[0]}-d{j}.mp4')) as c:
+            ims = [np.asarray(f.to_image().convert('RGB').resize((720, 1280), Image.LANCZOS), dtype=np.float32) for f in c.decode(video=0)]
+        n = ks[-1] - ks[0] + 1
+        for i in range(1 if j else 0, n):   # 1re image d'un morceau suivant = dernière du précédent (même clé)
+            x = i * (len(ims) - 1) / (n - 1); a = int(x); f = x - a
+            im = ims[a] if f == 0 or a + 1 >= len(ims) else interp.intermediaire(ims[a], ims[a + 1], f)
+            out.append(Image.fromarray(np.clip(im, 0, 255).astype(np.uint8)))
+    return out
+
+
 def images_finales(p):
     s = source_de(p)
-    return plaque_images(p) if s == 'plaque' else wan_images(p) if s == 'wan' else images_plan(p)
+    return (plaque_images(p) if s == 'plaque' else wan_images(p) if s == 'wan' else images_dense(p) if s == 'dense'
+            else images_plan(p))
 
 
 def prets():
@@ -439,7 +495,7 @@ if __name__ == '__main__':
     elif cmd == 'grok':
         ps = [p for p in plans() if not reste or p[0] in reste or p[3] in reste]
         with ThreadPoolExecutor(3) as ex:
-            for l in ex.map(lambda p: tirer(p, dry), ps): print(l, flush=True)
+            for l in ex.map(lambda p: tirer_dense(p, dry) if dense(p) else tirer(p, dry), ps): print(l, flush=True)
         print('dépense mains IA', CREA, ':', m.depense_cumulee(), '/', m.PLAFOND)
     elif cmd == 'refaire':   # rendu raté : l'ancien clip est archivé (-eN), puis nouveau tirage
         ps = [p for p in plans() if p[0] in reste]
