@@ -65,8 +65,12 @@ with sync_playwright() as p:
         return False
 
     def texte_editeur():
-        return pg.evaluate("() => [...document.querySelectorAll('[contenteditable=true]')].filter(e => e.offsetParent)"
-                           ".map(e => e.innerText).join(' ')")
+        """Texte des paragraphes seul : sans le libellé des boutons de voix, l'aide (éditeur vide), « Ajouter un locuteur »."""
+        t = pg.evaluate("() => [...document.querySelectorAll('[contenteditable=true]')].filter(e => e.offsetParent)"
+                        ".map(e => e.innerText).join(' ')")
+        for x in {voix, 'Ajouter un locuteur'} | {b for _, b in boutons_voix(pg)}:
+            t = t.replace(x, ' ')
+        return re.sub(r'Tapez votre texte[^\n]*', ' ', t)
 
     lettres = lambda t: re.sub(r'\W+', '', re.sub(r'\[[^\]]*\]', '', t)).lower()
     # 20-11 après-midi : 4 prises de hooks sont sorties avec 4 à 7 paragraphes (les textes des hooks précédents étaient
