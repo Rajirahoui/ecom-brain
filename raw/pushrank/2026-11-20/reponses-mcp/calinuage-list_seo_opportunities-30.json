@@ -1,0 +1,10 @@
+{
+ "input": {
+  "projectId": "cmwnwv7r504a30eo2ko5mvgnu",
+  "status": "all",
+  "type": "internal_linking",
+  "fields": "compact"
+ },
+ "is_error": false,
+ "reponse": "{\"items\":[],\"total\":0,\"countsByStatus\":{\"todo\":0,\"in_progress\":0,\"done\":0,\"verified\":0,\"still_present\":0,\"ignored\":0},\"countsByLifecycle\":{\"todo\":0,\"awaiting_verification\":0,\"verification_running\":0,\"resolved\":0,\"still_present\":0,\"reappeared\":0,\"verification_unavailable\":0,\"action_performed\":0,\"effect_observed\":0,\"effect_unknown\":0,\"ignored\":0,\"rule_changed\":0,\"not_applicable\":0},\"countsByLifecycleBucket\":{\"active\":0,\"completed\":0,\"ignored\":0},\"urgentCount\":0,\"completedToday\":0,\"hasNextPage\":false,\"hiddenFromScreen\":{\"total\":108,\"byReason\":{\"noPage\":0,\"outOfScopePage\":1,\"internalLinking\":107,\"hiddenRule\":0}},\"fields\":\"compact\"}"
+}

@@ -1,0 +1,10 @@
+{
+ "input": {
+  "projectId": "cmwnwv7r504a30eo2ko5mvgnu",
+  "dimension": "query_page",
+  "pageUrl": "https://calinuage.com/collections/peluche-herisson",
+  "limit": 50
+ },
+ "is_error": false,
+ "reponse": "{\"snapshot\":{\"id\":\"cmwomhfmq3tlm0gmld9gm94vk\",\"dimension\":\"query_page\",\"startDate\":\"2026-10-21\",\"endDate\":\"2026-11-17\",\"rowCount\":160,\"matchedRowCount\":5,\"capturedAt\":\"2026-11-20T06:53:18.050Z\",\"rows\":[{\"ctr\":0,\"keys\":[\"doudou herisson\",\"https://calinuage.com/collections/peluche-herisson\"],\"clicks\":0,\"position\":52,\"impressions\":2},{\"ctr\":0,\"keys\":[\"hérisson en peluche\",\"https://calinuage.com/collections/peluche-herisson\"],\"clicks\":0,\"position\":81,\"impressions\":1},{\"ctr\":0,\"keys\":[\"hérisson peluche\",\"https://calinuage.com/collections/peluche-herisson\"],\"clicks\":0,\"position\":74,\"impressions\":1},{\"ctr\":0,\"keys\":[\"peluche herisson\",\"https://calinuage.com/collections/peluche-herisson\"],\"clicks\":0,\"position\":61.333333333333336,\"impressions\":3},{\"ctr\":0,\"keys\":[\"peluche hérisson\",\"https://calinuage.com/collections/peluche-herisson\"],\"clicks\":0,\"position\":68.96875,\"impressions\":32}],\"pagination\":{\"offset\":0,\"limit\":50,\"returnedRows\":5,\"totalRows\":5,\"hasMore\":false}},\"comparison\":null,\"availablePeriods\":[{\"id\":\"cmwomhfmq3tlm0gmld9gm94vk\",\"startDate\":\"2026-10-21\",\"endDate\":\"2026-11-17\",\"rowCount\":160,\"capturedAt\":\"2026-11-20T06:53:18.050Z\"},{\"id\":\"cmwnwvbo107rx0eo2u318t787\",\"startDate\":\"2026-10-20\",\"endDate\":\"2026-11-16\",\"rowCount\":142,\"capturedAt\":\"2026-11-19T19:41:15.883Z\"}]}"
+}

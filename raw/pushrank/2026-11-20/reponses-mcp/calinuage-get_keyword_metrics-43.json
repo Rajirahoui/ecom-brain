@@ -1,0 +1,11 @@
+{
+ "input": {
+  "projectId": "cmwnwv7r504a30eo2ko5mvgnu",
+  "terms": [
+   "peluche hérisson",
+   "doudou lapin"
+  ]
+ },
+ "is_error": false,
+ "reponse": "{\"market\":{\"locale\":\"fr\",\"locationCode\":2250},\"items\":[{\"term\":\"peluche hérisson\",\"state\":\"missing\",\"reason\":\"not_cached\",\"metrics\":null,\"provider\":null,\"fetchedAt\":null,\"expiresAt\":null},{\"term\":\"doudou lapin\",\"state\":\"hit\",\"reason\":null,\"metrics\":{\"monthlyVolume\":10900,\"difficulty\":0,\"trend\":null,\"cpc\":null,\"topCompetitors\":[]},\"provider\":\"dataforseo_clickstream\",\"fetchedAt\":\"2026-11-19T19:40:30.962Z\",\"expiresAt\":\"2026-12-19T19:40:30.962Z\"}]}"
+}

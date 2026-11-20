@@ -1,0 +1,17 @@
+{
+ "input": {
+  "projectId": "cmwnwv7r504a30eo2ko5mvgnu",
+  "dimension": "page",
+  "period": {
+   "startDate": "2026-10-21",
+   "endDate": "2026-11-17"
+  },
+  "compareTo": {
+   "startDate": "2026-10-20",
+   "endDate": "2026-11-16"
+  },
+  "limit": 5
+ },
+ "is_error": false,
+ "reponse": "{\"snapshot\":{\"id\":\"cmwomhfmm3tlk0gml8xv3fpjb\",\"dimension\":\"page\",\"startDate\":\"2026-10-21\",\"endDate\":\"2026-11-17\",\"rowCount\":20,\"matchedRowCount\":20,\"capturedAt\":\"2026-11-20T06:53:18.046Z\",\"rows\":[{\"ctr\":0.25925925925925924,\"keys\":[\"https://calinuage.com/\"],\"clicks\":7,\"position\":7.814814814814815,\"impressions\":27},{\"ctr\":0.07142857142857142,\"keys\":[\"https://calinuage.com/blogs/conseils/doudou-plat-ou-peluche\"],\"clicks\":1,\"position\":36.857142857142854,\"impressions\":14},{\"ctr\":0.058823529411764705,\"keys\":[\"https://calinuage.com/collections/peluche-phoque\"],\"clicks\":1,\"position\":47,\"impressions\":17},{\"ctr\":0.25,\"keys\":[\"https://calinuage.com/pages/cgu\"],\"clicks\":1,\"position\":5.25,\"impressions\":4},{\"ctr\":0.25,\"keys\":[\"https://calinuage.com/products/peluche-brachiosaure-turquoise-tout-doux\"],\"clicks\":1,\"position\":3.75,\"impressions\":4}],\"pagination\":{\"offset\":0,\"limit\":5,\"returnedRows\":5,\"totalRows\":20,\"hasMore\":true}},\"comparison\":{\"snapshot\":{\"id\":\"cmwnwvbnw07rv0eo2yewywvxj\",\"dimension\":\"page\",\"startDate\":\"2026-10-20\",\"endDate\":\"2026-11-16\",\"rowCount\":20,\"matchedRowCount\":20,\"capturedAt\":\"2026-11-19T19:41:15.883Z\",\"rows\":[{\"ctr\":0.23809523809523808,\"keys\":[\"https://calinuage.com/\"],\"clicks\":5,\"position\":9.666666666666666,\"impressions\":21},{\"ctr\":0.07142857142857142,\"keys\":[\"https://calinuage.com/blogs/conseils/doudou-plat-ou-peluche\"],\"clicks\":1,\"position\":36.857142857142854,\"impressions\":14},{\"ctr\":0.08333333333333333,\"keys\":[\"https://calinuage.com/collections/peluche-phoque\"],\"clicks\":1,\"position\":50.25,\"impressions\":12},{\"ctr\":0.25,\"keys\":[\"https://calinuage.com/pages/cgu\"],\"clicks\":1,\"position\":5.25,\"impressions\":4},{\"ctr\":0.25,\"keys\":[\"https://calinuage.com/products/peluche-brachiosaure-turquoise-tout-doux\"],\"clicks\":1,\"position\":3.75,\"impressions\":4}],\"pagination\":{\"offset\":0,\"limit\":5,\"returnedRows\":5,\"totalRows\":20,\"hasMore\":true}},\"aggregate\":{\"scope\":\"filtered_cached_rows_before_pagination\",\"current\":{\"clicks\":12,\"impressions\":248,\"ctr\":0.04838709677419355,\"position\":24.266129032258064},\"compareTo\":{\"clicks\":10,\"impressions\":201,\"ctr\":0.04975124378109453,\"position\":22.880597014925375},\"delta\":{\"clicks\":{\"absolute\":2,\"percent\":0.2},\"impressions\":{\"absolute\":47,\"percent\":0.23383084577114427},\"ctr\":{\"absolute\":-0.0013641470069009828,\"percent\":-0.027419354838709754},\"position\":{\"absolute\":1.3855320173326895,\"percent\":0.06055488921153959}}}}}"
+}

@@ -1,0 +1,7 @@
+{
+ "input": {
+  "projectId": "cmwnwv7r504a30eo2ko5mvgnu"
+ },
+ "is_error": false,
+ "reponse": "{\"ok\":true,\"projectId\":\"cmwnwv7r504a30eo2ko5mvgnu\",\"projectUrl\":\"https://calinuage.com\",\"completed\":6,\"total\":6,\"steps\":[{\"key\":\"analysis\",\"done\":true},{\"key\":\"businessInfo\",\"done\":true},{\"key\":\"searchConsole\",\"done\":true},{\"key\":\"website\",\"done\":true},{\"key\":\"strategy\",\"done\":true},{\"key\":\"firstContent\",\"done\":true}],\"nextStep\":null,\"detectedCms\":\"shopify\",\"productAccess\":\"granted\",\"isOwner\":true,\"gift\":null,\"giftClaimable\":true,\"giftAwaitingPayment\":true,\"links\":{\"dashboard\":\"https://app.pushrank.io/dashboard/projects/cmwnwv7r504a30eo2ko5mvgnu?to=welcome\",\"analysis\":\"https://app.pushrank.io/dashboard/projects/cmwnwv7r504a30eo2ko5mvgnu\",\"businessInfo\":\"https://app.pushrank.io/dashboard/projects/cmwnwv7r504a30eo2ko5mvgnu?to=businessInfo\",\"searchConsole\":\"https://app.pushrank.io/dashboard/projects/cmwnwv7r504a30eo2ko5mvgnu?to=searchConsole\",\"website\":\"https://app.pushrank.io/dashboard/projects/cmwnwv7r504a30eo2ko5mvgnu?to=integrations\",\"strategy\":\"https://app.pushrank.io/dashboard/projects/cmwnwv7r504a30eo2ko5mvgnu?to=topics\",\"firstContent\":\"https://app.pushrank.io/dashboard/projects/cmwnwv7r504a30eo2ko5mvgnu?to=articles\",\"mcpSettings\":\"https://app.pushrank.io/settings/mcp\"}}"
+}

@@ -1,0 +1,9 @@
+{
+ "input": {
+  "projectId": "cmwnwv7r504a30eo2ko5mvgnu",
+  "keyword": "peluche lion",
+  "intent": "comparatif"
+ },
+ "is_error": false,
+ "reponse": "{\"ok\":true,\"readiness\":{\"projectId\":\"cmwnwv7r504a30eo2ko5mvgnu\",\"organisationId\":\"cmwnwr2l50a6y0lo2kbympkvt\",\"canDispatch\":true,\"requiresWarningAcknowledgement\":false,\"warnings\":[],\"missingBriefSignals\":[],\"projectContext\":{\"status\":\"ready\",\"blocked\":false,\"canGenerate\":true,\"work\":\"idle\",\"retry\":\"unavailable\"},\"quota\":{\"used\":1,\"limit\":5,\"remaining\":4,\"blocked\":false,\"isTrialing\":true,\"windowEnd\":\"2026-12-03T19:29:25.000Z\"}}}"
+}

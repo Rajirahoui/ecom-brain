@@ -1,0 +1,8 @@
+{
+ "input": {
+  "projectId": "cmwnwv7r504a30eo2ko5mvgnu",
+  "kind": "monthly_gsc"
+ },
+ "is_error": false,
+ "reponse": "{\"status\":\"absent\",\"report\":null,\"latestAttempt\":null}"
+}

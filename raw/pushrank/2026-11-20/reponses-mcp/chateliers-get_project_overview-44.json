@@ -1,0 +1,7 @@
+{
+ "input": {
+  "projectId": "cmwnwv7r504a30eo2ko5mvgnu"
+ },
+ "is_error": false,
+ "reponse": "{\"project\":{\"id\":\"cmwnwv7r504a30eo2ko5mvgnu\",\"name\":\"calinuage.com\",\"url\":\"https://calinuage.com\",\"profileType\":\"ecommerce\",\"gscSiteUrl\":\"sc-domain:calinuage.com\"},\"estimatedTraffic\":{\"estimatedMonthlyVisits\":null,\"source\":\"site_analysis_estimate\",\"capturedAt\":null,\"unavailableReason\":\"no_site_analysis_estimate\"},\"searchConsoleTraffic\":{\"clicks\":12,\"impressions\":1119,\"startDate\":\"2026-10-21\",\"endDate\":\"2026-11-17\",\"capturedAt\":\"2026-11-20T06:53:18.031Z\",\"unavailableReason\":null},\"latestDigest\":{\"id\":\"cmwof9zsw2hp20gmldad1excc\",\"periodStart\":\"2026-10-21\",\"periodEnd\":\"2026-11-17\",\"subject\":\"Ton rapport SEO calinuage.com : une priorité simple à traiter\",\"summary\":\"Du 21/10/2026 au 17/11/2026, ton site calinuage.com a reçu 12 clics pour 1 119 impressions dans Google. Le taux de clic est d'environ 1,1 % et la position moyenne est de 48. Le site est encore très peu visible: il apparaît surtout loin dans les résultats.\",\"createdAt\":\"2026-11-20T03:31:33.632Z\"},\"counts\":{\"articlesByStatus\":{\"scheduled\":1},\"opportunitiesByStatus\":{\"todo\":43},\"opportunitiesBySeverity\":{\"medium\":1,\"low\":42},\"opportunitiesByProgress\":{\"doneAllTime\":0,\"verifiedCorrections\":0,\"noLongerApplicable\":0},\"keywordsByStatus\":{\"candidate\":113,\"covered\":1}}}"
+}

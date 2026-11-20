@@ -1,0 +1,5 @@
+{
+ "input": {},
+ "is_error": false,
+ "reponse": "{\"ok\":true,\"user\":{\"name\":\"loris09890\",\"email\":\"loris09890@gmail.com\"},\"organisations\":[{\"id\":\"cmwnwr2l50a6y0lo2kbympkvt\",\"name\":\"loris09890\",\"role\":\"owner\",\"credits\":{\"included\":8,\"purchased\":0,\"reservedIncluded\":0,\"reservedPurchased\":0,\"available\":8,\"updatedAt\":\"2026-11-19T20:06:23.053Z\"}}],\"scopes\":[\"mcp:projects:read\",\"mcp:actions:read\",\"mcp:actions:write\",\"mcp:articles:generate\",\"mcp:articles:publish\",\"mcp:articles:write\",\"mcp:keywords:write\",\"mcp:analysis:run\",\"mcp:editorial:write\",\"mcp:integrations:write\",\"mcp:backlinks:write\",\"mcp:ai-visibility:write\",\"offline_access\"],\"links\":{\"mcpSettings\":\"https://app.pushrank.io/settings/mcp\"}}"
+}

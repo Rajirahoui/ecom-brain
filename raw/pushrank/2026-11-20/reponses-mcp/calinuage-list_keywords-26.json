@@ -1,0 +1,9 @@
+{
+ "input": {
+  "projectId": "cmwnwv7r504a30eo2ko5mvgnu",
+  "intent": "comparative",
+  "limit": 25
+ },
+ "is_error": false,
+ "reponse": "{\"items\":[],\"pagination\":{\"offset\":0,\"limit\":25,\"returned\":0,\"total\":0,\"hasMore\":false,\"nextOffset\":null}}"
+}

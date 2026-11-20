@@ -1,0 +1,8 @@
+{
+ "input": {
+  "projectId": "cmwnwv7r504a30eo2ko5mvgnu",
+  "pageUrl": "https://calinuage.com/collections/peluche-herisson"
+ },
+ "is_error": false,
+ "reponse": "{\"ok\":true,\"readiness\":{\"canRun\":true,\"cost\":3,\"availableCredits\":8,\"blockers\":[],\"page\":{\"id\":\"cmwnwv94s04as0eo2r0npljri\",\"url\":\"https://calinuage.com/collections/peluche-herisson\",\"lastSeenInCrawlAt\":\"2026-11-19T19:34:32.780Z\"},\"runningRequestId\":null}}"
+}

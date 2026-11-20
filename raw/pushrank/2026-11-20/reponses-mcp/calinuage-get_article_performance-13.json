@@ -1,0 +1,8 @@
+{
+ "input": {
+  "projectId": "cmwnwv7r504a30eo2ko5mvgnu",
+  "articleId": "cmwnyycw800260gmlo0pyy0cf"
+ },
+ "is_error": false,
+ "reponse": "{\"ok\":true,\"article\":{\"id\":\"cmwnyycw800260gmlo0pyy0cf\",\"title\":\"Peluche hérisson : pourquoi ce petit animal séduit les enfants\",\"cmsUrl\":null,\"updatedAt\":\"2026-11-19T20:11:38.871Z\"},\"performance\":null,\"reason\":\"articleNotPublished\"}"
+}

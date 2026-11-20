@@ -1,0 +1,7 @@
+{
+ "input": {
+  "projectId": "cmwnwv7r504a30eo2ko5mvgnu"
+ },
+ "is_error": false,
+ "reponse": "{\"ok\":true,\"config\":{\"cmsType\":\"shopify\",\"isConnected\":true,\"lastTestedAt\":\"2026-11-19T19:39:22.796Z\",\"wpUrl\":null,\"wpUsername\":null,\"webflowCollectionId\":null,\"wixSiteId\":null,\"wixMemberId\":null,\"framerProjectId\":null,\"framerCollectionId\":null,\"framerFieldMapping\":null,\"shopifyUrl\":\"016bth-kb.myshopify.com\",\"shopifyBlogId\":\"gid://shopify/Blog/132469391691\",\"webhookUrl\":null,\"hasWpPassword\":false,\"hasWebflowToken\":false,\"hasWixApiKey\":false,\"hasFramerApiKey\":false,\"hasShopifyToken\":true,\"hasWebhookSecret\":false,\"hasApiKey\":false,\"syncStatus\":\"success\",\"lastSyncAt\":\"2026-11-19T19:39:23.600Z\",\"syncedArticleCount\":0}}"
+}

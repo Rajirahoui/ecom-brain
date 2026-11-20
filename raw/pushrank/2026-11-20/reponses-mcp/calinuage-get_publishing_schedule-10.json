@@ -1,0 +1,7 @@
+{
+ "input": {
+  "projectId": "cmwnwv7r504a30eo2ko5mvgnu"
+ },
+ "is_error": false,
+ "reponse": "{\"ok\":true,\"schedule\":{\"enabled\":false,\"publishDays\":[\"tue\"],\"publishHour\":10,\"timezone\":\"Europe/Paris\",\"autoPublish\":false},\"eligible\":true,\"warnings\":[],\"nextArticle\":null}"
+}
