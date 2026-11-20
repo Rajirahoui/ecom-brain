@@ -38,13 +38,49 @@ dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=d
 # la ligne décalait toutes les lignes suivantes. On coupe désormais dans l'intervalle entre le dernier mot de la ligne et le
 # 1er mot de la suivante : au plus long silence qui s'y trouve, sinon au milieu.
 res = []
-debs, fins = [], []
+debs, fins, der_deb, prem_fin = [], [], [], []
 for i, l in enumerate(lignes):
     idx = [corr[k] for k, (j, _) in enumerate(plats) if j == i and k in corr]
     debs.append(fus[min(idx)][0]); fins.append(fus[max(idx)][1])
+    der_deb.append(fus[max(idx)][0]); prem_fin.append(fus[min(idx)][1])
+
+
+def _energie():
+    import numpy as np
+    b = subprocess.run(["ffmpeg", "-v", "error", "-i", str(prise), "-ac", "1", "-ar", "16000", "-f", "s16le", "-"], capture_output=True).stdout
+    x = np.frombuffer(b, np.int16).astype(np.float32) / 32768
+    fr = x[:len(x) // 160 * 160].reshape(-1, 160)
+    e = 20 * np.log10(np.sqrt((fr ** 2).mean(1)) + 1e-7)
+    return e < e.max() - 32                      # trames de 10 ms « calmes »
+
+
+CALME = _energie()
+
+
+def pause_energie(t0, t1):
+    """Plus longue plage calme (>= 60 ms) dans [t0, t1], en secondes ; None sinon."""
+    i, i1, best = max(0, int(t0 * 100)), min(len(CALME), int(t1 * 100)), None
+    while i < i1:
+        if not CALME[i]: i += 1; continue
+        j = i
+        while j < len(CALME) and CALME[j]: j += 1
+        if j - i >= 6 and (best is None or j - i > best[1] - best[0]): best = (i, j)
+        i = j
+    return (best[0] / 100, best[1] / 100) if best else None
+
+
 bornes = []
 for i in range(len(lignes) - 1):
     a_, b_ = fins[i], debs[i + 1]
+    # 20-11 (Raji : « on entend pas des petits mots ») : les temps de whisper sont faux d'un dixième ou plus aux bords des phrases ;
+    # créa 6 : « Et » (9,10-9,15 s) placé par whisper à 9,18, coupe tombée dans le silence du « k » de « quand » -> « Et » collé
+    # à la phrase d'avant. La coupe se fait désormais dans la vraie pause du SON (plus longue plage calme, crête -32 dB) entre le
+    # début du dernier mot de la ligne et la fin du 1er mot de la suivante. Rendu = [a-0,04 ; e+0,10] : la fin se place pour que
+    # e+0,10 ne déborde pas de la pause, le début au bout de la pause.
+    P = pause_energie(der_deb[i], max(prem_fin[i + 1], b_ + 0.15))
+    if P:
+        ls, le = P
+        bornes.append((ls if le - ls >= 0.10 else max(ls - 0.03, le - 0.10), le)); continue
     dedans = [(s, e) for s, e in sil if e > a_ - 0.08 and s < b_ + 0.08]
     if dedans:
         s, e = max(dedans, key=lambda x: x[1] - x[0]); bornes.append((max(s, a_ - 0.08), min(e, b_ + 0.02)))
