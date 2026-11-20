@@ -2,10 +2,15 @@
 
 20/11 ~00h45, Raji (captures de la créa 4 « COULEURS » et de la créa 3 « POUR MON FILS ») : « le modèle de la femme réelle
 utilisée est celui-ci, mais toi des fois tu utilises un modèle IA qui n'est pas notre modèle et qui ne fait pas du tout réel ».
-Scan SFace des 6 créas Lucie (contre mannequin-A + ses 2 captures) : plans face caméra 0,74-0,90 ; créa 3 S03 (femme à table,
-images 187-243, reprise dans la créa 7 en 131-187) 0,31-0,42 = visage plus lourd, plus âgé : pas A.
+Scan SFace des 6 créas Lucie (contre mannequin-A + ses 2 captures) : plans face caméra 0,74-0,90 ; créa 3 S03 (profil) 0,31-0,42.
+⚠️ Raji (20/11 ~01h) : « la créa 3 femme de profil, le mannequin est BON » -> un SFace bas de profil n'est pas une preuve ; c'est Raji
+qui désigne les moments à corriger (page `videos/_revue-femme/index.html`). Ne pas toucher à la main d'homme de la créa 3.
 Méthode = leçon du 16/11 (créa 8 E02) : visage d'UN mannequin précis -> Wan 2.2 Animate Replace avec SON image (Video Edit garde
 le visage d'origine). Image = tete-A.png (aucun objet dedans : un objet dans la référence passe dans la scène, leçon du 15/11).
+
+⛔ 20/11 ~01h, ÉCHEC du 1er essai (25 cr, `_travail-visage-a/ecarte-remplace-S03-scene-refaite.mp4`) : Animate Replace a
+REFAIT TOUTE LA SCÈNE (autre pièce, l'ardoise devenue un bol, femme aux cheveux courts, SFace A 0,06-0,20 contre 0,35 avant).
+Ne pas relancer tel quel : la femme de S03 est coupée au bord gauche et de profil, le modèle ne la suit pas.
 
     python visage_a.py B003 S03 lancer      # tirage Kie (~25 cr)
     python visage_a.py B003 S03 verif       # SFace image par image + planche
