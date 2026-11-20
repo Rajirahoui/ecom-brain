@@ -1,11 +1,11 @@
 """Galerie v3 de l'ardoise (20/11) : le carrousel du concurrent avec NOS mannequins, demande de Raji.
-- garçon -> notre petit garçon blond (déjà fait en v2 : slides 2, 3, 5, gardées telles quelles) ;
-- femme avec une fille (slide 6) -> la femme = NOTRE FEMME (mannequin A des créas), la fille -> notre petit garçon
-  (consigne Tildane du 18/11 toujours valable : enfants = garçons blancs) ;
-- l'homme B de la v2 (slides 4 et 6) -> notre femme A.
+- garçon du concurrent (slide 5) -> notre petit garçon blond (v2 gardée telle quelle) ;
+- fille du concurrent (slides 2, 3, 6) -> NOTRE FILLE (proposition C choisie par Raji le 20/11, images/v3/fille-C-tete.png ;
+  Raji : « si le concurrent a une fille, tu mets une fille ») ; slide 3 = la proposition C elle-même ;
+- femme du concurrent (slides 4, 6) -> NOTRE FEMME (mannequin A des créas), à la place de l'homme B de la v2.
 Base de chaque retouche = la photo DU CONCURRENT (refs/ref-0N.png) : pose, vêtements, expression et lumière de la source,
 la femme se crée dans la vraie scène (mémoire creas-femme-realiste-dans-la-scene).
-Usage : python images_v3.py [g04 g06] [--essai=N]   (sans id : toutes ; 2 en parallèle ; bascule de compte Codex au quota)
+Usage : python images_v3.py [g02 g04 g06 ...] [--essai=N]   (3 en parallèle ; bascule de compte Codex au quota)
 Sorties : images/v3/brut/<id>.png (+ .log), images/v3/produit/ardoise-lumineuse-NN.jpg (JPEG 1254 px) via jpeg()."""
 import os, subprocess, sys, threading
 from concurrent.futures import ThreadPoolExecutor
@@ -20,6 +20,7 @@ VIDEOS = ICI.parent / 'videos'
 GARCON = VIDEOS / 'B002-ardoise' / '_travail' / 'cles' / 'ancre-tete.png'                      # notre petit garçon blond
 FEMME = [VIDEOS / 'B003-ardoise' / '_travail' / 'ziad-femme' / 'v2' / 'mannequin' / 'tete-A.png',   # mannequin A (Raji 20/11)
          VIDEOS / 'B004-ardoise' / '_travail' / 'femme' / 'ancre-tete.png']                       # femme de la créa 4, validée
+FILLE = ICI / 'images' / 'v3' / 'fille-C-tete.png'                                                  # notre fille (choix C, 20/11)
 CODEX = os.environ.get('CODEX_BIN', str(Path.home() / 'AppData/Local/OpenAI/Codex/bin/f71a721e0e6193a9/codex.exe'))
 COMPTES = [None, str(Path.home() / '.codex-compte2')]
 _compte = {'i': 0}; _verrou = threading.Lock()
@@ -28,7 +29,7 @@ ENTETE = ("Image 1 is the photo to edit. Return the same photo with only the cha
           "PRESERVE EXACTLY: the square 1:1 framing, the camera angle, the lighting and colour grading, the room, the furniture, "
           "the props and their places, the transparent acrylic LED drawing board (clear sheet, warm LED strip along the bottom edge, "
           "white stand), every glowing drawing on it, every marker, the poses, gestures and clothes. "
-          "Photorealistic, natural, high detail. No logo, no brand name, no text and no watermark anywhere. ")
+          "Photorealistic, natural, high detail. No logo, no brand name and no watermark anywhere, and no text except what is asked below. ")
 P_FEMME = ("OUR WOMAN is the woman in images {a} and {b}: about 45 years old, dark-blonde hair pulled back in a loose, slightly "
            "messy ponytail with a few loose strands around the face (never long loose hair), blue-grey eyes, fair skin, small "
            "pearl stud earrings, the same face as images {a} and {b}. She is an ordinary real mother, not a model: visible pores, "
@@ -37,16 +38,25 @@ P_FEMME = ("OUR WOMAN is the woman in images {a} and {b}: about 45 years old, da
            "so she looks photographed in this room, never pasted in. ")
 P_GARCON = ("OUR LITTLE BOY is the child in image {c}: about 4 years old, short golden-blond hair with exactly the cut and colour "
             "of image {c}, fair skin with light freckles, the same face as image {c}. ")
+P_FILLE = ("OUR LITTLE GIRL is the girl in image {c}: about 5 years old, honey-blonde wavy shoulder-length hair half tied up "
+           "in a small top-knot, blue eyes, fair skin with a few faint freckles, a small gap between her front teeth, the same face "
+           "and hair as image {c}. An ordinary real child, not a child model; her face and hair get exactly the same light, "
+           "shadows, grain and softness as the rest of image 1. ")
 
 JOBS = {
     'g04': ('ref-04.png', 'f', "CHANGE ONLY the woman: she becomes OUR WOMAN, in the same place on the same sofa, same pose, same "
             "warm open smile at the camera, holding the same lit board in one hand and the same fan of markers in the other, same "
             "moss-green chunky knit sweater, same cream trousers, same ring. Only her face and hair change."),
-    'g06': ('ref-06.png', 'fg', "CHANGE ONLY the two people: the mother becomes OUR WOMAN and the little girl becomes OUR LITTLE "
-            "BOY, same places, same poses and same expressions: the boy draws on the board with the marker, the woman leans in "
-            "beside him, smiling, pointing at the drawing. The woman keeps the same oatmeal knit sweater. The boy wears a plain "
-            "cream knit sweater instead of the floral top, with his short blond hair instead of the girl's long hair. Nothing "
-            "remains of the girl, even at the edges. The glowing bear, flower and heart drawings stay exactly the same."),
+    'g06': ('ref-06.png', 'fl', "CHANGE ONLY the two faces and hairstyles: the mother becomes OUR WOMAN and the little girl "
+            "becomes OUR LITTLE GIRL, same places, same poses and same expressions: the girl draws on the board with the marker, "
+            "the woman leans in beside her, smiling, pointing at the drawing. Same clothes: the woman keeps the same oatmeal knit "
+            "sweater, the girl the same cream top with small flowers. The glowing bear, flower and heart drawings stay exactly the same."),
+    'g02': ('ref-02.png', 'l', "CHANGE ONLY the little girl: she becomes OUR LITTLE GIRL, seen from the side exactly like the girl "
+            "in image 1, same place, same pose, same hand drawing on the board, same cream sweater and same green corduroy overalls, "
+            "with her honey-blonde wavy hair half tied up in a small top-knot instead of the bun. The right-hand beige column keeps "
+            "its four round icons in the same layout and style, but its captions read exactly, in French, in the same bold "
+            "dark-green capitals: \"STIMULE LA CRÉATIVITÉ\", \"RÉUTILISABLE\", \"JEU SANS ÉCRAN\", \"12 FEUTRES INCLUS\". "
+            "No other text."),
 }
 
 # 20/11 (Raji) : « si le concurrent a une fille, tu mets une fille » -> NOTRE fille, créée dans la photo 3 du concurrent
@@ -73,6 +83,8 @@ def refs_et_texte(cle):
         refs += FEMME; texte += P_FEMME.format(a=2, b=3)
     if 'g' in qui:
         refs.append(GARCON); texte += P_GARCON.format(c=len(refs))
+    if 'l' in qui:
+        refs.append(FILLE); texte += P_FILLE.format(c=len(refs))
     return refs, texte + consigne
 
 
@@ -112,7 +124,7 @@ def jpeg(cle, source=None):
 
 if __name__ == '__main__':
     for d in (BRUT, BRIEFS): d.mkdir(parents=True, exist_ok=True)
-    assert GARCON.exists() and all(f.exists() for f in FEMME), 'références des mannequins introuvables'
+    assert GARCON.exists() and FILLE.exists() and all(f.exists() for f in FEMME), 'références des mannequins introuvables'
     args = sys.argv[1:]
     essai = ''
     if args and args[0].startswith('--essai='): essai = '-' + args.pop(0).split('=', 1)[1]
