@@ -182,6 +182,17 @@ def pousser(pieces, duree_v):
         while fin > borne and f < 1.05:
             f = round(f + 0.005, 3); pos, fin = placer(f)
         print("  blancs des morceaux retirés (mots entiers)")
+        if fin > borne + 1e-6:
+            # 20-11 (B004 h2 refaite avec Lucie, 0,17 s de trop après le resserrage) : un morceau resserré porte déjà 0,16 s
+            # de silence autour de ses mots (0,06 avant + 0,10 après) ; les blancs ajoutés descendent jusqu'à 0,04 s, soit un
+            # silence réel de 0,20 s au moins entre deux phrases. On garde le plus grand blanc qui tient, vitesse +5 % au plus.
+            for b in [x / 100 for x in range(11, 3, -1)]:
+                for i in range(1, j): blanc[i] = min(blanc[i], b)
+                f = 1.0; pos, fin = placer(f)
+                while fin > borne and f < 1.05:
+                    f = round(f + 0.005, 3); pos, fin = placer(f)
+                if fin <= borne + 1e-6: break
+            print(f"  blancs ajoutés réduits à {b:.2f} s (silence réel {b + 0.16:.2f} s)")
     for i in range(1, j):
         pieces[i][3] = round(pos[i], 3); pieces[i][5] = pieces[i][5] * f
     recul = max(pos[i] - orig[i] for i in range(1, j))
