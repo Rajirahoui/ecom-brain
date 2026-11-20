@@ -182,9 +182,11 @@ CREAS_LUCIE = {
         (38.06, _LU("B003", 9), L("B003", "ziad-femme/v2/clips/S20", 1131, 1254)),
     ]),
     # B007 = P21 de la créa 4 (0 -> 2,17 s) puis la créa 3 depuis son image 121 : 1re phrase = 1re phrase de Lucie en créa 4.
+    # 21-11 (Raji : « entre le hook et la suite ça se suit pas ») : hook + 2e phrase dans UNE prise (lucie-b007), même ton,
+    # 2e phrase reliée au hook (« Et pour les grands aussi ! ») ; l'ancienne pose = lucie-b004 ligne 0 + lucie-b003 ligne 1.
     "B007": dict(duree=39.967, lignes=[
-        (0.00, [("lucie-b004", 0)], None),
-        (2.30, _LU("B003", 1), None), (6.86, _LU("B003", 2), None), (11.58, _LU("B003", 3), None), (16.02, _LU("B003", 4), None),
+        (0.00, [("lucie-b007", 0)], None),
+        (2.30, [("lucie-b007", 1)], None), (6.86, _LU("B003", 2), None), (11.58, _LU("B003", 3), None), (16.02, _LU("B003", 4), None),
         (21.06, _LU("B003", 5), None), (24.48, _LU("B003", 6), None), (29.10, _LU("B003", 7), None), (33.92, _LU("B003", 8), None),
         (36.20, _LU("B003", 9), L("B003", "ziad-femme/v2/clips/S20", 1075, 1198)),
     ]),
