@@ -1,0 +1,25 @@
+"""Page de revue (20/11 nuit) : les 8 créas avec la voix de Lucie + tous les hooks Lucie. Ouvrir index.html dans Chrome."""
+import json
+from pathlib import Path
+R = Path(__file__).parent; V = R.parent
+cfg = json.loads((V / '_outils/accroches-lucie.json').read_text(encoding='utf-8'))
+def carte(titre, chemin, sous=''):
+    return (f'<div class="c"><h3>{titre}</h3><video src="../{chemin}" controls preload="metadata"></video>'
+            f'<p>{sous}</p></div>')
+blocs = []
+for n in range(1, 9):
+    c = f'B00{n}'; vid = f'{c}-ardoise/_travail/voix-lucie/apercu-{c}-voix-textes.mp4'
+    if not (V / vid).exists(): continue
+    cartes = [carte(f'Créa {n} — version complète', vid, '⚠ S01 (0-4 s) en cours de refonte' if n == 3 else '')]
+    for k, txt in (cfg.get(c, {}).get('accroches') or {}).items():
+        f = f'{c}-ardoise/_travail/accroches-lucie/{c}-accroche-{k}.mp4'
+        if (V / f).exists():
+            import re; cartes.append(carte(f'Créa {n} — hook {k}', f, '« ' + re.sub(r'\[[^\]]+\]\s*', '', txt) + ' »'))
+    blocs.append(f'<section><h2>Créa {n}</h2><div class="ligne">{"".join(cartes)}</div></section>')
+html = f'''<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Voix Lucie : créas et hooks</title><style>
+body{{background:#111;color:#eee;font-family:Segoe UI,Arial,sans-serif;margin:20px}} h1{{font-size:22px}}
+section{{background:#1c1c1c;border-radius:10px;padding:12px;margin-bottom:20px}} h2{{margin:0 0 8px;color:#ffd43b}}
+.ligne{{display:flex;gap:16px;flex-wrap:wrap}} .c{{width:300px}} .c h3{{font-size:15px;margin:4px 0}}
+video{{width:300px;height:533px;background:#000;border-radius:6px}} p{{font-size:14px;color:#ccc;margin:4px 0}}</style></head><body>
+<h1>Voix de Lucie — les 8 créas complètes + tous les hooks (20/11)</h1>{"".join(blocs)}</body></html>'''
+(R / 'index.html').write_text(html, encoding='utf-8'); print('ok', len(blocs), 'créas')
