@@ -46,6 +46,14 @@ def phrases_emilie(f):
 
 def base(c):
     """Morceaux de la version validée : [fichier, t0, t1, pos, texte, tempo, wav_levres, d_levres], vidéo, durée, texte."""
+    if c in ("B001", "B002") and LUCIE:   # 20-11 : créas 1-2 refaites avec Lucie (voix_lucie_b001_b002.py)
+        D = VIDEOS / f"{c}-ardoise/_travail/voix-lucie"
+        prise = D / f"lucie-{c.lower()}-prise1.mp3"
+        pl = json.loads((D / "placement-final.json").read_text(encoding="utf-8"))
+        txt = [l.strip() for l in (D / "script-final.txt").read_text(encoding="utf-8").splitlines() if l.strip()]
+        pieces = [[str(prise), a, e, pos, None, 1.0, None, None] for a, e, pos in pl]
+        video = VIDEOS / ("B001-ardoise/tdn-B001-ardoise-v3.mp4" if c == "B001" else "B002-ardoise/tdn-B002-ardoise.mp4")
+        return pieces, video, (25.8 if c == "B001" else 41.0), txt
     if c == "B001":
         prise = B1 / "emilie-v4-s6-sim94-texte2-prise2.mp3"
         pl = json.loads((B1 / "placement-texte2.json").read_text())
@@ -120,6 +128,19 @@ def resserrer(pieces):
     return pieces
 
 
+def serrer(q, debut=True):
+    """Ramène un morceau libre [fichier, a, e, pos, ...] à ses mots (+0,06 s avant, +0,10 s après), d'après `<prise>-mots.json`.
+    Le début des mots garde sa place dans la vidéo (pos décalé d'autant). debut=False : seule la fin est resserrée."""
+    m = Path(q[0]).with_name(Path(q[0]).stem + "-mots.json")
+    if q[6] or not m.exists(): return q
+    mots = [w for w in json.loads(m.read_text(encoding="utf-8")) if q[1] <= (w[0] + w[1]) / 2 <= q[2]]
+    if not mots: return q
+    a2 = max(q[1], mots[0][0] - 0.06) if debut else q[1]
+    e2 = min(q[2], mots[-1][1] + 0.10)
+    q[3] = round(q[3] + (a2 - q[1]) / q[5], 3); q[1], q[2] = a2, e2
+    return q
+
+
 def pousser(pieces, duree_v):
     """Accroche plus longue que la phrase d'origine (Raji 17-11 : « t'as aucune raison » de la raccourcir ni de l'accélérer) :
     elle garde sa vitesse naturelle et c'est la suite qui recule. Chaque phrase libre commence à sa place d'origine ou, si la
@@ -147,6 +168,20 @@ def pousser(pieces, duree_v):
     pos, fin = placer(f)
     while fin > borne and f < 1.05:
         f = round(f + 0.005, 3); pos, fin = placer(f)
+    if fin > borne + 1e-6:
+        # 20-11 (B004 h2 Lucie : 0,27 s de trop, deux voix en même temps sur la phrase calée sur les lèvres) : les morceaux sont
+        # coupés au milieu des silences (decouper.py) ; on retire le blanc qu'ils traînent avant et après leurs mots (temps des
+        # mots de la prise), les mots restent entiers. Puis même calcul : blancs de 0,12 à 0,22 s, vitesse +5 % au plus.
+        fin_h = serrer(pieces[0], debut=False)[3] + dur(pieces[0])
+        for i in range(1, j): serrer(pieces[i])
+        orig = [q[3] for q in pieces]
+        for i in range(2, j):
+            blanc[i] = min(0.22, max(0.12, orig[i] - (orig[i - 1] + dur(pieces[i - 1]))))
+        borne += 0.10   # la fin d'un morceau resserré = dernier mot + 0,10 s de silence : le blanc réel reste >= 0,12 s
+        f = 1.0; pos, fin = placer(f)
+        while fin > borne and f < 1.05:
+            f = round(f + 0.005, 3); pos, fin = placer(f)
+        print("  blancs des morceaux retirés (mots entiers)")
     for i in range(1, j):
         pieces[i][3] = round(pos[i], 3); pieces[i][5] = pieces[i][5] * f
     recul = max(pos[i] - orig[i] for i in range(1, j))

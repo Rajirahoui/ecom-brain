@@ -1,5 +1,5 @@
 {
- "_doc": "19-11 : accroches avec la voix de Lucie (Raji : « tous les hooks qu'on a déjà »). Reprises de accroches.json (sans celles écartées), réécrites en phrases complètes (« il faut un mot entre ») ; « suite » = 2e phrase de Lucie de la créa. Créa 3 (1re phrase dite face caméra) : à part.",
+ "_doc": "19-11 : accroches avec la voix de Lucie (Raji : « tous les hooks qu'on a déjà »). Reprises de accroches.json (sans celles écartées), réécrites en phrases complètes (« il faut un mot entre ») ; « suite » = 2e phrase de Lucie de la créa. Créa 3 (1re phrase dite face caméra) : à part. 20-11 : créas 1-2 ajoutées (hooks gardés d'Émilie, 1 écarté ; « Le cadeau de Noël rêvé » -> « C'est le… », « Bye bye la tablette » -> « Et c'est bye bye… »).",
  "B004": {
   "voix": "Lucie - Support Agent",
   "suite": "Ça s'appelle l'ardoise Tildane.",
@@ -38,6 +38,22 @@
   "accroches": {
    "1": "[amazed] Je n'aurais jamais cru que mes enfants oublieraient l'iPad.",
    "2": "[warmly] Ils attendent le soir avec impatience pour allumer leur ardoise."
+  }
+ },
+ "B001": {
+  "voix": "Lucie - Support Agent",
+  "suite": "Avec l'ardoise lumineuse Tildane, l'enfant dessine en couleurs et voit ses propres dessins s'allumer.",
+  "accroches": {
+   "2": "[playfully] Et c'est bye bye la tablette !",
+   "3": "[happy] C'est le cadeau de Noël rêvé !"
+  }
+ },
+ "B002": {
+  "voix": "Lucie - Support Agent",
+  "suite": "C'est une ardoise transparente, qui est livrée avec sept feutres acryliques.",
+  "accroches": {
+   "2": "[curious] Votre enfant réclame la tablette dès qu'il rentre ? Regardez ça.",
+   "3": "[playfully] N'achetez pas ça… sauf si vous voulez vingt minutes de calme."
   }
  }
 }
