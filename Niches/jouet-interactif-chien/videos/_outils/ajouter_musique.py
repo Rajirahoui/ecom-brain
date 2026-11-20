@@ -53,10 +53,16 @@ if __name__ == '__main__':
     # ecart : un nombre en dB, ou la vidéo du concurrent (l'écart est alors mesuré dessus)
     video, musique, ref, sortie = sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4]
     debut = float(sys.argv[5]) if len(sys.argv) > 5 else 0.0
-    try: cible = float(ref)
+    try:
+        # 20-11 : écart donné en dB = une seule passe, sans recalage. Pour une créa qui parle sans vraie pause (créas 6 et 8),
+        # la mesure sur le mix prend les fins de mots pour du « fond » et le recalage ne converge pas ; on donne alors
+        # écart du concurrent - 2,8 dB (correction trouvée sur la créa 2, validée par Raji, où la mesure est fiable).
+        ecart = float(ref)
+        voix, mn, g = ajouter(video, musique, ecart, sortie, debut)
+        print(f'{sortie} : musique réglée à {g:+.1f} dB (écart posé {ecart:+.1f} dB, une passe)'); sys.exit()
     except ValueError: cible = ecart_mesure(ref)
     ecart = cible
-    for passe in range(3):            # le mix change la mesure (la musique remplit les pauses) : on corrige jusqu'à 0,5 dB près
+    for passe in range(6):            # le mix change la mesure (la musique remplit les pauses) : on corrige jusqu'à 0,5 dB près
         voix, mn, g = ajouter(video, musique, ecart, sortie, debut)
         obtenu = ecart_mesure(sortie)
         print(f'passe {passe + 1} : écart obtenu {obtenu:+.1f} dB, visé {cible:+.1f} dB')
