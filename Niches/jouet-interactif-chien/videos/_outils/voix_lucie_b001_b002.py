@@ -77,6 +77,16 @@ def placer(c, D, prise):
             if s - fin > 0.35: s = max(fin + 0.30, pos - 0.6)
         rapport.append(f"  {i + 1}. {s:6.2f}-{s + e2 - a2:6.2f} (Émilie {pos:6.2f}){'' if fin is None else f', blanc {s - fin:.2f}'}  {txt[:50]}")
         pl.append([round(a2, 3), round(e2, 3), round(s, 3)]); fin = s + (e2 - a2)
+    limite = CFG[c]["duree"] - 0.15
+    if fin > limite:
+        # 20-11 (créa 2 : Lucie plus lente qu'Émilie sur les 2 dernières phrases, 0,24 s après la fin de la vidéo) : passe
+        # arrière, chaque phrase commence au plus tard à « début de la suivante - 0,15 s - sa durée ».
+        tard = limite
+        for q in reversed(pl):
+            q[2] = round(min(q[2], tard - (q[1] - q[0])), 3); tard = q[2] - 0.15
+        for i, q in enumerate(pl):
+            rapport.append(f"  -> {i + 1}. {q[2]:6.2f} (Émilie {ancien[i][2]:6.2f}, avance {max(0.0, ancien[i][2] - q[2]):.2f} s)")
+        fin = pl[-1][2] + pl[-1][1] - pl[-1][0]
     print("\n".join(rapport))
     print(f"  fin de la voix {fin:.2f} s / vidéo {CFG[c]['duree']} s{'  ⚠ DÉBORDE' if fin > CFG[c]['duree'] - 0.1 else ''}")
     (D / "placement-final.json").write_text(json.dumps(pl), encoding="utf-8")
@@ -114,7 +124,7 @@ def main(c):
         "-c:a", "aac", "-b:a", "192k", "-shortest", brut.name, cwd=D)
     if c == "B002":
         run(PY, "-I", "-X", "utf8", "badge_black_friday.py", "JUSQU'À", "-39%", brut, final, "--petit-haut", cwd=CFG[c]["ancien"])
-    if not final.with_name(final.stem + "-tel.mp4").exists() or c != "B002":
+    if True:   # copie téléphone (toujours refaite : le badge peut en écrire une plus ancienne)
         dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(final)],
                                    capture_output=True, text=True).stdout)
         kb = int(6.3 * 8192 / dur) - 130
