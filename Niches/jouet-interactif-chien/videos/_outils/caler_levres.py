@@ -38,6 +38,8 @@ def _fusion(mots):
 
 def mots_grok(clip: Path):
     cache = clip.with_name(clip.stem + "-mots-grok.json")
+    if cache.exists() and cache.stat().st_mtime < clip.stat().st_mtime:   # 20-11 : cache d'un ancien clip du même nom
+        cache.replace(cache.with_name(clip.stem + "-mots-grok.perime.json"))
     if cache.exists():
         return json.loads(cache.read_text(encoding="utf-8"))
     from faster_whisper import WhisperModel
@@ -52,6 +54,22 @@ def n_images(clip: Path) -> int:
     r = subprocess.run(["ffprobe", "-v", "error", "-count_frames", "-select_streams", "v:0", "-show_entries",
                         "stream=nb_read_frames", "-of", "csv=p=0", str(clip)], capture_output=True, text=True)
     return int(r.stdout.strip().split(",")[0])
+
+
+def fin_son(prise, depuis: float) -> float:
+    """Fin réelle de la parole après `depuis` : 1er silence de 80 ms (trames de 5 ms sous max(plancher + 20 dB, crête - 35 dB))."""
+    import numpy as np
+    b = subprocess.run(["ffmpeg", "-v", "error", "-i", str(prise), "-ac", "1", "-ar", "16000", "-f", "s16le", "-"],
+                       capture_output=True).stdout
+    x = np.frombuffer(b, np.int16).astype(np.float32) / 32768
+    fr = x[:len(x) // 80 * 80].reshape(-1, 80)
+    e = 20 * np.log10(np.sqrt((fr ** 2).mean(1)) + 1e-7)
+    p = e > max(np.percentile(e, 10) + 20, e.max() - 35)
+    i = int(depuis * 200)
+    while i < len(p):
+        if not p[i:i + 16].any(): return i / 200
+        i += 1
+    return len(p) / 200
 
 
 def _tempo(f):
@@ -84,7 +102,10 @@ def caler(prise, mots_prise, t0, t1, clip, a, b, sortie):
     rep.append((n[paires[-1][0]][1], g[paires[-1][1]][1]))
     segs = [(t0, rep[0][0], None)] if rep[0][0] - t0 > 0.02 else []
     segs += [(rep[i][0], rep[i + 1][0], rep[i + 1][1] - rep[i][1]) for i in range(len(rep) - 1)]
-    queue = min(t1, n[-1][1] + 0.12) if paires[-1][0] == len(n) - 1 else t1
+    # 20-11 : la fin whisper (medium) du dernier mot tombe souvent trop tôt ; « c'est mon tour ! » (créa 4) perdait 260 ms.
+    # La queue va jusqu'à la vraie fin du son (1er silence de 80 ms après le dernier mot), sans dépasser t1 + 0,10 s (la même
+    # marge que les morceaux libres, rendus jusqu'à e + 0,10).
+    queue = min(t1 + 0.10, max(n[-1][1] + 0.12, fin_son(prise, n[-1][0]) + 0.06)) if paires[-1][0] == len(n) - 1 else t1
     if queue - rep[-1][0] > 0.02:
         segs.append((rep[-1][0], queue, None))
     filtres, noms, facteurs = [], "", []

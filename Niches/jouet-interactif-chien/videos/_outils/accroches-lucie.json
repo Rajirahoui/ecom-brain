@@ -1,5 +1,5 @@
 {
- "_doc": "19-11 : accroches avec la voix de Lucie (Raji : « tous les hooks qu'on a déjà »). Reprises de accroches.json (sans celles écartées), réécrites en phrases complètes (« il faut un mot entre ») ; « suite » = 2e phrase de Lucie de la créa. Créa 3 (1re phrase dite face caméra) : à part. 20-11 : créas 1-2 ajoutées (hooks gardés d'Émilie, 1 écarté ; « Le cadeau de Noël rêvé » -> « C'est le… », « Bye bye la tablette » -> « Et c'est bye bye… »).",
+ "_doc": "19-11 : accroches avec la voix de Lucie (Raji : « tous les hooks qu'on a déjà »). Reprises de accroches.json (sans celles écartées), réécrites en phrases complètes (« il faut un mot entre ») ; « suite » = 2e phrase de Lucie de la créa. Créa 3 (1re phrase dite face caméra) : à part. 20-11 : créas 1-2 ajoutées (hooks gardés d'Émilie, 1 écarté ; « Le cadeau de Noël rêvé » -> « C'est le… », « Bye bye la tablette » -> « Et c'est bye bye… »). 20-11 après-midi, Raji : « tu ne peux pas passer du hook à un truc qui ne suit pas la phrase du hook ; le reste doit être pareil partout, mais le début doit être cohérent » -> « suites » : 2e phrase propre à un hook (dite dans la même prise, elle REMPLACE la 2e phrase de la créa) ; sans entrée, la 2e phrase de la créa reste. Créa 4 : 2e phrase calée sur les lèvres, inchangée (elle suit déjà ses hooks).",
  "B004": {
   "voix": "Lucie - Support Agent",
   "suite": "Ça s'appelle l'ardoise Tildane.",
@@ -14,6 +14,10 @@
   "accroches": {
    "1": "[sighs] J'avais juste besoin de dix minutes de calme au resto.",
    "3": "[relieved] On a dit adieu à la tablette au resto et en voiture."
+  },
+  "suites": {
+   "1": "Heureusement, j'ai toujours l'ardoise Tildane dans mon sac.",
+   "3": "Maintenant, j'ai toujours l'ardoise Tildane dans mon sac."
   }
  },
  "B006": {
@@ -22,6 +26,9 @@
   "accroches": {
    "2": "[intrigued] Les parents commencent à remplacer les écrans par ça.",
    "3": "[excited] Regarde ce que ça donne quand on l'allume."
+  },
+  "suites": {
+   "3": "En fait, c'est une ardoise transparente, et elle est livrée avec sept feutres acryliques."
   }
  },
  "B007": {
@@ -30,6 +37,9 @@
   "accroches": {
    "1": "[excited] Franchement, c'est pas trop cool, ça ?",
    "3": "[laughs] C'est le cadeau de Noël que je garde pour moi !"
+  },
+  "suites": {
+   "1": "Je pensais que c'était juste un jouet pour enfants, mais en vrai, j'adore !"
   }
  },
  "B008": {
@@ -38,6 +48,10 @@
   "accroches": {
    "1": "[amazed] Je n'aurais jamais cru que mes enfants oublieraient l'iPad.",
    "2": "[warmly] Ils attendent le soir avec impatience pour allumer leur ardoise."
+  },
+  "suites": {
+   "1": "Depuis qu'on a cette ardoise, ils dessinent avec des feutres fluo, et ça brille dans le noir, on dirait presque de la magie.",
+   "2": "Avec leurs feutres fluo, tout brille dans le noir, on dirait presque de la magie."
   }
  },
  "B001": {
@@ -46,6 +60,9 @@
   "accroches": {
    "2": "[playfully] Et c'est bye bye la tablette !",
    "3": "[happy] C'est le cadeau de Noël rêvé !"
+  },
+  "suites": {
+   "2": "Parce qu'avec l'ardoise lumineuse Tildane, l'enfant dessine en couleurs et voit ses propres dessins s'allumer."
   }
  },
  "B002": {
@@ -54,6 +71,9 @@
   "accroches": {
    "2": "[curious] Votre enfant réclame la tablette dès qu'il rentre ? Regardez ça.",
    "3": "[playfully] N'achetez pas ça… sauf si vous voulez vingt minutes de calme."
+  },
+  "suites": {
+   "3": "Parce qu'avec cette ardoise transparente et ses sept feutres acryliques, ils ne décrochent plus."
   }
  }
 }

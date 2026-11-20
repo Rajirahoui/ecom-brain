@@ -212,11 +212,21 @@ def accroche(c, k):
     qui = "lucie" if LUCIE else ("max" if CFG[c]["voix"].startswith("Max") else "emilie")
     prise = A / f"{qui}-{c.lower()}-h{k}-prise1.mp3"
     run(sys.executable, "-I", "-X", "utf8", str(OUTILS / "decouper.py"), str(prise), str(A / f"script-h{k}.txt"))
-    h0, h1, htxt = json.loads(prise.with_name(prise.stem + "-morceaux.json").read_text(encoding="utf-8"))[0]
+    morceaux = json.loads(prise.with_name(prise.stem + "-morceaux.json").read_text(encoding="utf-8"))
+    h0, h1, htxt = morceaux[0]
     pieces, video, duree_v, textes = base(c)
     pos = pieces[0][3]; d = h1 - h0
     tempo, alerte = 1.0, False   # vitesse naturelle : une accroche longue fait reculer la suite (pousser)
     pieces[0] = [str(prise), h0, h1, pos, htxt, tempo, None, None]
+    # 20-11, Raji : « tu ne peux pas passer du hook à un truc qui ne suit pas la phrase du hook ». Si le hook a sa propre 2e
+    # phrase (« suites » de la config), on prend celle de la prise du hook (même prise, l'intonation enchaîne), au rythme de
+    # la 2e phrase de la créa ; tout le reste de la créa ne change pas.
+    suite = CFG[c].get("suites", {}).get(str(k))
+    if suite:
+        assert not pieces[1][6], f"{c} : la 2e phrase est calée sur les lèvres, on ne la remplace pas"
+        s0, s1, stxt = morceaux[1]
+        pieces[1] = [str(prise), s0, s1, pieces[1][3], stxt, pieces[1][5], None, None]
+        textes = [textes[0], stxt] + list(textes[2:])
     pieces = resserrer(pieces)
     pieces = pousser(pieces, duree_v)
     voix = A / f"voix-h{k}.wav"

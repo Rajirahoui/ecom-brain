@@ -5,6 +5,11 @@ from pathlib import Path
 prise, script = Path(sys.argv[1]), Path(sys.argv[2])
 lignes = [re.sub(r"\[[^\]]+\]", "", l).strip() for l in script.read_text(encoding="utf-8").splitlines() if l.strip()]
 cache = prise.with_name(prise.stem + "-mots.json")
+# 20-11 : les 16 prises refaites avec Lucie à 08h gardaient le cache de mots des prises d'Adam (01h-02h, même nom de fichier) :
+# coupes calées sur le rythme d'Adam, petits mots coupés (Raji : « on entend pas des petits mots »). Cache plus vieux que la
+# prise = cache d'une autre prise : on le refait.
+if cache.exists() and cache.stat().st_mtime < prise.stat().st_mtime:
+    cache.replace(cache.with_name(prise.stem + "-mots.perime.json"))
 if cache.exists():
     mots = json.loads(cache.read_text(encoding="utf-8"))
 else:

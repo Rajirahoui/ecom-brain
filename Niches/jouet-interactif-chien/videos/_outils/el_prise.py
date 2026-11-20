@@ -82,4 +82,8 @@ with sync_playwright() as p:
     if not audio: print('aucun audio capté'); pg.screenshot(path=sortie + '.png'); sys.exit(1)
     data = max((a.body() for a in audio), key=len)
     open(sortie, 'wb').write(data)
+    # 20-11 : une nouvelle prise rend caduques les découpes de l'ancienne (même nom) ; on les écarte, decouper.py les refait
+    for suf in ('-mots.json', '-morceaux.json'):
+        v = Path(sortie).with_name(Path(sortie).stem + suf)
+        if v.exists(): v.replace(v.with_name(Path(sortie).stem + suf.replace('.json', '.perime.json')))
     print('ok', voix, f'sur {len(lus)} paragraphe(s) relus', len(data), 'octets')
