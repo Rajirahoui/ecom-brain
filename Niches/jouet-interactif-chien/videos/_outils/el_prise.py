@@ -1,48 +1,85 @@
 """Génère une prise ElevenLabs (site web, Chrome CDP 9300) : python el_prise.py "<voix>" <texte.txt> <sortie.mp3>
-La voix est choisie dans le panneau de droite (bibliothèque) ; une ligne du texte = une ligne de l'éditeur."""
+Une ligne du texte = une ligne (un paragraphe) de l'éditeur.
+
+20-11 : l'éditeur a changé (« Eleven v4 », une voix PAR PARAGRAPHE, bouton « Adam - Dominant, Firm » au-dessus de chacun).
+L'ancien choix dans le panneau de droite ne touchait plus les paragraphes : les 16 prises de la nuit du 19 au 20-11 (hooks
++ créas 1-2) sont sorties avec Adam, une voix d'homme, alors que le script affichait « ok Lucie ». Désormais : la voix est
+réglée sur CHAQUE paragraphe, puis relue ; si un seul paragraphe n'a pas la voix demandée, on ne génère rien (sortie 2)."""
+import re
 import sys
-from playwright.sync_api import sync_playwright
 from pathlib import Path
+from playwright.sync_api import sync_playwright
+
 voix, texte, sortie = sys.argv[1], sys.argv[2], sys.argv[3]
 LIGNES = [l.strip() for l in Path(texte).read_text(encoding='utf-8').splitlines() if l.strip()]
+
+
+def boutons_voix(pg):
+    """Le bouton de voix de chaque paragraphe de l'éditeur (à gauche du panneau de droite)."""
+    out = []
+    for x in pg.locator('button:visible').filter(has_text=' - ').all():
+        bb, t = x.bounding_box(), x.inner_text().strip()
+        if bb and bb['x'] < 900 and bb['height'] <= 45 and '\n' not in t and len(t) < 80:
+            out.append((x, t))
+    return out
+
+
+def choisir(pg, bouton):
+    bouton.click(); pg.wait_for_timeout(1200)
+    dlg = pg.locator('[role=dialog]:visible').filter(has=pg.locator('input[placeholder="Rechercher des voix..."]')).first
+    opt = dlg.locator('[role=option]').filter(has_text=voix)      # « En cours d'utilisation » / « Récents »
+    if not opt.count():
+        dlg.locator('input[placeholder="Rechercher des voix..."]').fill(voix.split(' - ')[0]); pg.wait_for_timeout(4500)
+        opt = dlg.locator('[role=option]').filter(has_text=voix)
+    if not opt.count():
+        pg.keyboard.press('Escape'); return False
+    opt.first.click(); pg.wait_for_timeout(1200)
+    if pg.locator('[role=dialog]:visible input[placeholder="Rechercher des voix..."]').count():
+        pg.keyboard.press('Escape'); pg.wait_for_timeout(400)
+    return True
+
+
+def regler_voix(pg):
+    for _ in range(40):
+        faux = [b for b, t in boutons_voix(pg) if t != voix]
+        if not faux: break
+        if not choisir(pg, faux[0]): break
+    return boutons_voix(pg)
+
+
 with sync_playwright() as p:
     b = p.chromium.connect_over_cdp('http://127.0.0.1:9300'); pg = b.contexts[0].pages[0]
     if 'text-to-speech' not in pg.url:
         pg.goto('https://elevenlabs.io/app/speech-synthesis/text-to-speech', wait_until='domcontentloaded'); pg.wait_for_timeout(5000)
     pg.keyboard.press('Escape'); pg.wait_for_timeout(500)
-    for lab in ('Passer',):
-        x = pg.get_by_text(lab, exact=True).locator('visible=true')
-        if x.count(): x.first.click(); pg.wait_for_timeout(800)
-    champ = pg.get_by_placeholder('Commencez à taper pour rechercher...').locator('visible=true')
-    if not champ.count():
-        pos = pg.evaluate("""()=>{let best=null; const NL=String.fromCharCode(10); for(const e of document.querySelectorAll('span,p,div')){const t=(e.innerText||'').trim();
-            if(t.indexOf(' - ')<1 || t.indexOf(NL)>=0 || t.length>100) continue; const r=e.getBoundingClientRect(); if(r.x<1000||r.width<50||r.height>60) continue;
-            if(!best||r.width*r.height<best.a) best={x:r.x+r.width/2,y:r.y+r.height/2,a:r.width*r.height,t}} return best}""")
-        if pos and voix in pos['t']: pos = None
-        if pos:
-            pg.mouse.click(pos['x'], pos['y']); pg.wait_for_timeout(2500)
-            champ = pg.get_by_placeholder('Commencez à taper pour rechercher...').locator('visible=true')
-    if champ.count():
-        champ.first.fill(voix.split(' - ')[0]); pg.wait_for_timeout(3500)
-        row = pg.get_by_text(voix, exact=True).locator('visible=true').first
-        row.hover(); pg.wait_for_timeout(800)
-        ry = row.bounding_box()['y']
-        bts = [(abs((x.bounding_box() or {'y': 1e9})['y'] - ry), x) for x in pg.locator('button:visible').filter(has_text='Utiliser').all()]
-        min(bts, key=lambda z: z[0])[1].click(); pg.wait_for_timeout(2500)
-        pg.keyboard.press('Escape'); pg.wait_for_timeout(500)
+    x = pg.get_by_text('Passer', exact=True).locator('visible=true')
+    if x.count(): x.first.click(); pg.wait_for_timeout(800)
+    # vider : un seul Ctrl+A ne sélectionne que le paragraphe courant ; deux Ctrl+A = tout l'éditeur (vérifié 20-11)
+    for _ in range(3):
+        ed = pg.locator('[contenteditable=true]:visible').first
+        ed.click(); pg.wait_for_timeout(300)
+        pg.keyboard.press('Control+A'); pg.wait_for_timeout(200); pg.keyboard.press('Control+A'); pg.wait_for_timeout(200)
+        pg.keyboard.press('Backspace'); pg.wait_for_timeout(800)
+        if len(boutons_voix(pg)) <= 1: break
+    regler_voix(pg)                       # le paragraphe vide d'abord : les suivants héritent souvent de sa voix
     ed = pg.locator('[contenteditable=true]:visible').first
-    ed.click(); pg.keyboard.press('Control+A'); pg.keyboard.press('Delete')
+    ed.click()
     for j, l in enumerate(LIGNES):
         if j: pg.keyboard.press('Shift+Enter')
         pg.keyboard.insert_text(l)
     pg.wait_for_timeout(800)
+    lus = [t for _, t in regler_voix(pg)]
+    if not lus or any(t != voix for t in lus):
+        pg.screenshot(path=sortie + '.png')
+        print(f'VOIX NON RÉGLÉE, rien généré : {lus}'); sys.exit(2)
     audio = []
     pg.on('response', lambda r: audio.append(r) if 'audio' in r.headers.get('content-type', '') else None)
-    pg.get_by_role('button', name=__import__('re').compile('n.rer (un|le) discours')).first.click()
-    for _ in range(60):
+    pg.get_by_role('button', name=re.compile('n.rer (un|le) discours')).first.click()
+    for _ in range(90):
         pg.wait_for_timeout(1000)
         if audio: break
     pg.wait_for_timeout(4000)
     if not audio: print('aucun audio capté'); pg.screenshot(path=sortie + '.png'); sys.exit(1)
     data = max((a.body() for a in audio), key=len)
-    open(sortie, 'wb').write(data); print('ok', voix, len(data), 'octets')
+    open(sortie, 'wb').write(data)
+    print('ok', voix, f'sur {len(lus)} paragraphe(s) relus', len(data), 'octets')

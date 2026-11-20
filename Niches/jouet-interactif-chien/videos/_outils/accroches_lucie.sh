@@ -13,6 +13,7 @@ for C in "$@"; do
 import json; d=json.load(open('accroches-lucie.json',encoding='utf-8'))['$C']
 open(r'$(cygpath -w "$A")/script-h$k.txt','w',encoding='utf-8').write(d['accroches']['$k']+'\n'+d['suite']+'\n')"
     [ -f "$A/lucie-$c-h$k-prise1.mp3" ] || python el_prise.py "Lucie - Support Agent" "$A/script-h$k.txt" "$A/lucie-$c-h$k-prise1.mp3" | tail -1
+    [ -f "$A/lucie-$c-h$k-prise1.mp3" ] || { echo "PRISE ÉCHOUÉE $C h$k : rien monté"; continue; }
     python -I -X utf8 monter_accroches.py $C $k 2>&1 | grep -v "^\s*[0-9.]* *[0-9.]*  [A-ZÀ-Ü]" | tail -4
   done
 done
