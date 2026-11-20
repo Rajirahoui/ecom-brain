@@ -116,3 +116,11 @@ Courbes SimilarWeb ajoutées partout (règle du décollage) : rhona 749/6195/144
 - **Relevé Bibliothèque Meta** de la page Lekverk (1427476283774522) : 79 pubs actives, 76 visuels différents, 60 de plus d'un mois (première pub le 01-10), toutes vers la fiche de l'ardoise. **0 pub inactive** : Lekverk ne coupe rien, donc le tri par impressions fait la preuve, pas l'âge seul.
 - **8 vidéos retenues** (les 8 premières vidéos par impressions, de plus d'un mois). Écartées : 1 pub lancée le 12-11 (en test) et 2 pubs dynamiques (combinaison gagnante impossible à connaître). Détail : `Campagnes/Ardoise-LED/2026-11-14 - Pubs Lekverk (Bibliothèque Meta).md`.
 - **Créa B001 produite** (14-11) : copie de la pub n°1 de Lekverk, refaite avec Grok 1.5, sans son, voix off française calée plan par plan à générer ensuite. Fichiers dans `Niches/jouet-interactif-chien/videos/B001-ardoise/`.
+
+## [2026-11-20] Pack de Malocom installé (Nadia, sites de montage, Launcher Meta)
+- **Demande de Raji** : ranger dans le cerveau Meta le pack donné par Malocom.
+- **Nadia** (email et rétention Klaviyo) : agent `.claude/agents/nadia.md` + 10 skills dans `.claude/skills/` (`copy-qa-voice` déjà présente, même version). Méthode Meta gardée telle quelle ; seuls changés : 2 chemins (fiche produit, livraisons) et 3 défauts du pack (code orphelin, section en double, restes de la boutique de l'auteur). Mode d'emploi : `Equipe_Ads/guides/09-NADIA-EMAIL-KLAVIYO.md`. Klaviyo pas encore connecté à Claude : Nadia livre en fichiers en attendant.
+- **Correction de Raji** : les règles mail de l'époque Google Ads (recette Olyvor : zéro urgence, aucun délai dans les mails) ne s'appliquent pas à un store Meta. Recette Olyvor marquée « stores Google » dans le hub et dans l'Orchestrateur ; nouvelle route `nadia`.
+- **Sites de montage** : `Equipe_Ads/guides/10-SITES-MONTAGE-ET-DESIGN.md` (12 sites, pour ziad et yassine).
+- **Launcher Meta Ads** : prompt rangé mot pour mot dans `_Ressources/Recette - Launcher Meta Ads.md`, pas construit. Préalable : étape 0 chez Meta, faite par Raji.
+

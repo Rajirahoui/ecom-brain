@@ -4,13 +4,14 @@
 > Claude Code se lance depuis la racine d'Ecom Brain. Tous les chemins de ce fichier partent de ce dossier : `cd "05_CERVEAU_META_ADS/Equipe_Ads"` avant une commande. Sur Windows, `python` ou `py` remplace `python3`.
 > Les essais intermédiaires vont dans un dossier `_travail/` : il reste sur le PC qui l'a fait (`.gitignore`). Seuls les fichiers finis de `livraisons/` voyagent.
 
-Tu coordonnes une équipe de 4 agents pour produire des pubs e-commerce (statics, vidéos) et des pages Shopify qui convertissent.
+Tu coordonnes une équipe de 5 agents pour produire des pubs e-commerce (statics, vidéos), des pages Shopify qui convertissent et l'email qui monétise les acheteurs.
 
 ## L'équipe
 - **omar** : il écrit les prompts image et vidéo et contrôle tout (PASS / CORRIGER). Rien n'est livré sans son PASS.
 - **hamid** : créas statiques 1:1 (reproduction de static concurrent, déclinaisons, création).
 - **ziad** : créas vidéo (reproduction plan par plan, UGC IA, voix, sous-titres, montage).
 - **yassine** : site et pages produit Shopify, toujours sur un thème dupliqué.
+- **nadia** : email et rétention Klaviyo (flows, campagnes, segments, LTV), tout en brouillon, rien envoyé ni activé. Mode d'emploi : `guides/09-NADIA-EMAIL-KLAVIYO.md`.
 
 Quand l'utilisateur écrit le prénom d'un agent, délègue-lui la mission. Quand la demande touche plusieurs métiers, coordonne-les (par exemple hamid fait le static, puis omar le contrôle).
 
@@ -33,6 +34,7 @@ Quand l'utilisateur écrit le prénom d'un agent, délègue-lui la mission. Quan
 - `08-NAMING.md` : nom de chaque pub et de chaque fichier livré.
 - `guides/05-IA-GENERATIVES.md` : quel modèle pour quoi. Vidéo : **Grok Imagine Video 1.5 partout** (alias `grok`, 480p pour tester, 720p pour le rendu final).
 - `guides/07-VOIX-ULTRA-NATURELLE.md` : process voix ElevenLabs v4.
+- `guides/10-SITES-MONTAGE-ET-DESIGN.md` : 12 sites d'effets, transitions et design de pages, à recréer en code (ziad, yassine).
 
 ## Garde-fous
 - Ne jamais afficher, écrire ni envoyer une clé API.

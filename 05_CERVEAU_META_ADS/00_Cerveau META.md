@@ -2,7 +2,7 @@
 type: cerveau
 title: Cerveau META ADS — créer la demande par interruption
 cerveau: META
-updated: 2026-11-10
+updated: 2026-11-20
 tags: [meta-ads, paid-social, creative, interruption, qamar-v2]
 aliases:
   - META
@@ -31,10 +31,10 @@ aliases:
 
 Les autres dossiers du cerveau :
 
-- `_Ressources/` — recettes et setups : recherche produit (Q4, fichier pour les coachs), vérification d'un concurrent, production et montage des créas, visuels Photoshop, flows Klaviyo (méthode Qamar), transcription de la formation v2, compte et accès.
+- `_Ressources/` — recettes et setups : recherche produit (Q4, fichier pour les coachs), vérification d'un concurrent, production et montage des créas, visuels Photoshop, flows Klaviyo (méthode Qamar), transcription de la formation v2, compte et accès, Launcher Meta Ads (prompt de Malocom, rangé, pas construit : [[05_CERVEAU_META_ADS/_Ressources/Recette - Launcher Meta Ads]]).
 - `_Templates/` — brief campagne, brief créa, analyse concurrent.
 - `Campagnes/` — un dossier par produit (Kit compression voyage, créas Rhona) et `Campagnes/_Recherche-produit/` : catalogues TrendTrack, validations Meta, recherche Early Market en continu et ses outils (`_outils-early/`). **Avant toute recherche TrendTrack** : lire [[05_CERVEAU_META_ADS/Campagnes/_Recherche-produit/_outils-early/TT-v3-filtres-reference]] (chaque filtre de l'écran = son paramètre API, niches v3 dans `tt-v3-niches.json`).
-- `Equipe_Ads/` — l'équipe créas en agents (rapatriée de `~/AgentsAds` le 2026-11-14, pour exister aussi sur le PC Windows) : **omar** (prompts et contrôle PASS / CORRIGER), **hamid** (statics), **ziad** (vidéos, Grok Imagine 1.5 via Kie), **yassine** (page produit Shopify). On les appelle par leur prénom. Agents dans `.claude/agents/`, skills dans `.claude/skills/`. Règles : [[05_CERVEAU_META_ADS/Equipe_Ads/REGLES-MAISON]] · nommage : [[05_CERVEAU_META_ADS/Equipe_Ads/08-NAMING]] · mode d'emploi : [[05_CERVEAU_META_ADS/Equipe_Ads/guides/04-UTILISER-LES-AGENTS]] · modèles IA : [[05_CERVEAU_META_ADS/Equipe_Ads/guides/05-IA-GENERATIVES]]. Toute génération Kie est payante : devis (`--dry-run`) et oui de Raji avant.
+- `Equipe_Ads/` — l'équipe créas en agents (rapatriée de `~/AgentsAds` le 2026-11-14, pour exister aussi sur le PC Windows) : **omar** (prompts et contrôle PASS / CORRIGER), **hamid** (statics), **ziad** (vidéos, Grok Imagine 1.5 via Kie), **yassine** (page produit Shopify), **nadia** (email et rétention Klaviyo, tout en brouillon — pack de Malocom du 2026-11-20 : [[05_CERVEAU_META_ADS/Equipe_Ads/guides/09-NADIA-EMAIL-KLAVIYO]]). On les appelle par leur prénom. Sites de référence pour le montage vidéo et le design de pages (ziad, yassine) : [[05_CERVEAU_META_ADS/Equipe_Ads/guides/10-SITES-MONTAGE-ET-DESIGN]]. Agents dans `.claude/agents/`, skills dans `.claude/skills/`. Règles : [[05_CERVEAU_META_ADS/Equipe_Ads/REGLES-MAISON]] · nommage : [[05_CERVEAU_META_ADS/Equipe_Ads/08-NAMING]] · mode d'emploi : [[05_CERVEAU_META_ADS/Equipe_Ads/guides/04-UTILISER-LES-AGENTS]] · modèles IA : [[05_CERVEAU_META_ADS/Equipe_Ads/guides/05-IA-GENERATIVES]]. Toute génération Kie est payante : devis (`--dry-run`) et oui de Raji avant.
 - `raw/` — transcriptions Qamar v1 (`raw/formation-qamar-ecom/`) et v2 (`raw/formation-qamar-ecom-v2/`). Immuable.
 - `_Scripts/qamar-v2/` — transcription de la formation v2.
 - `_Archives/` — PLAYBOOK v1, checklist v1, ancien AGENTS.md, et l'ancien contenu du 05 (§ 6).
@@ -65,7 +65,8 @@ Le vault n'a pas de cerveau rétention : la base que la publicité a payée se m
 | Fichier | Ce qu'il possède |
 |---|---|
 | [[05_CERVEAU_META_ADS/Retention_Email_et_SMS]] | flows panier abandonné et post-achat, SMS, cadre RGPD, condition de graduation en cerveau à part |
-| [[05_CERVEAU_META_ADS/Recette montage flows email Klaviyo]] | le montage rejoué d'Olyvor (compte, domaine d'envoi, 3 flows, popup, 9 mails, pièges de l'API). **Utilisée par le-sac-chat et luminaires** |
+| [[05_CERVEAU_META_ADS/Equipe_Ads/guides/09-NADIA-EMAIL-KLAVIYO]] | **email d'un store Meta** : l'agent nadia et ses skills (pack de Malocom, 2026-11-20), méthode Meta telle que livrée |
+| [[05_CERVEAU_META_ADS/Recette montage flows email Klaviyo]] | **stores Google seulement** (époque Google Ads) : le montage rejoué d'Olyvor (compte, domaine d'envoi, 3 flows, popup, 9 mails, pièges de l'API). **Utilisée par le-sac-chat et luminaires.** Ses règles (zéro urgence, aucun délai dans les mails) ne s'appliquent pas à un store Meta |
 
 ## 5. Skills
 
