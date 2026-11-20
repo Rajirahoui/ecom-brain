@@ -49,6 +49,22 @@ JOBS = {
             "remains of the girl, even at the edges. The glowing bear, flower and heart drawings stay exactly the same."),
 }
 
+# 20/11 (Raji) : « si le concurrent a une fille, tu mets une fille » -> NOTRE fille, créée dans la photo 3 du concurrent
+# (face caméra), 3 propositions ; Raji choisit, puis la même fille va sur les slides 2, 3 et 6.
+P_PROP = ("CHANGE ONLY the girl: she becomes a different little girl, OUR GIRL, about 5 years old, fair skin, an ordinary real "
+          "child photographed at home, not a child model: natural skin texture, slightly rosy cheeks, a few flyaway baby hairs, "
+          "natural unstyled hair, no make-up. Same place, same pose, same happy smile, same hand holding the marker on the glowing "
+          "cat, same lilac sweater. Her face and hair get exactly the same window light, colour temperature, shadows, grain and "
+          "softness as the rest of image 1. She must clearly be a different child from the one in image 1: different face shape, "
+          "eyes, nose and hair. Her look: ")
+FILLE_PROPS = {
+    'A': "dark-blonde straight hair falling just past the shoulders, held back on one side with a small pink clip, blue-grey "
+         "eyes, a few light freckles on the nose.",
+    'B': "light-brown hair in two loose low braids with a short straight fringe, hazel-green eyes, a slightly round face.",
+    'C': "honey-blonde wavy shoulder-length hair, half tied up in a small top-knot, blue eyes, a small gap between her front teeth.",
+}
+for _k, _v in FILLE_PROPS.items(): JOBS[f'fille-{_k}'] = ('ref-03.png', '', P_PROP + _v)
+
 
 def refs_et_texte(cle):
     ref, qui, consigne = JOBS[cle]
@@ -101,5 +117,5 @@ if __name__ == '__main__':
     essai = ''
     if args and args[0].startswith('--essai='): essai = '-' + args.pop(0).split('=', 1)[1]
     cles = args or list(JOBS)
-    with ThreadPoolExecutor(2) as ex:
+    with ThreadPoolExecutor(3) as ex:
         for ligne in ex.map(lambda c: generer(c, essai), cles): print(ligne, flush=True)
