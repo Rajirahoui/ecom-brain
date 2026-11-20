@@ -12,8 +12,8 @@ from gql import gql
 
 THEME = 'gid://shopify/OnlineStoreTheme/' + sys.argv[1]
 SECTION, GABARIT = 'sections/tdn-produit.liquid', 'templates/product.ardoise-lumineuse.json'
-TEXTE = "Pour l'avoir sous le sapin, commandez avant le <strong>lundi 7 décembre</strong>."
-FIN = '2026-12-07'
+TEXTE = "Pour l'avoir sous le sapin, commandez avant le <strong>jeudi 10 décembre</strong>."
+FIN = '2026-12-09'
 
 Q = '''query($id:ID!,$f:[String!]){theme(id:$id){role files(filenames:$f,first:5){nodes{filename checksumMd5
        body{... on OnlineStoreThemeFileBodyText{content}}}}}}'''
