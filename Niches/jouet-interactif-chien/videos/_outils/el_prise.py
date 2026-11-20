@@ -54,21 +54,39 @@ with sync_playwright() as p:
     pg.keyboard.press('Escape'); pg.wait_for_timeout(500)
     x = pg.get_by_text('Passer', exact=True).locator('visible=true')
     if x.count(): x.first.click(); pg.wait_for_timeout(800)
-    # vider : un seul Ctrl+A ne sélectionne que le paragraphe courant ; deux Ctrl+A = tout l'éditeur (vérifié 20-11)
-    for _ in range(3):
+    def vider():
+        # un seul Ctrl+A ne sélectionne que le paragraphe courant ; deux Ctrl+A = tout l'éditeur (vérifié 20-11)
+        for _ in range(8):
+            ed = pg.locator('[contenteditable=true]:visible').first
+            ed.click(); pg.wait_for_timeout(300)
+            for _ in range(3): pg.keyboard.press('Control+A'); pg.wait_for_timeout(200)
+            pg.keyboard.press('Backspace'); pg.wait_for_timeout(800)
+            if len(boutons_voix(pg)) <= 1 and not texte_editeur().strip(): return True
+        return False
+
+    def texte_editeur():
+        return pg.evaluate("() => [...document.querySelectorAll('[contenteditable=true]')].filter(e => e.offsetParent)"
+                           ".map(e => e.innerText).join(' ')")
+
+    lettres = lambda t: re.sub(r'\W+', '', re.sub(r'\[[^\]]*\]', '', t)).lower()
+    # 20-11 après-midi : 4 prises de hooks sont sorties avec 4 à 7 paragraphes (les textes des hooks précédents étaient
+    # restés dans l'éditeur, le vidage échouait en silence) : le hook était dit en 2e position. Désormais l'éditeur doit
+    # contenir EXACTEMENT nos lignes (un paragraphe par ligne, même texte), sinon on vide et on recommence ; jamais de prise sinon.
+    for essai in range(3):
+        vider()
+        regler_voix(pg)                       # le paragraphe vide d'abord : les suivants héritent souvent de sa voix
         ed = pg.locator('[contenteditable=true]:visible').first
-        ed.click(); pg.wait_for_timeout(300)
-        pg.keyboard.press('Control+A'); pg.wait_for_timeout(200); pg.keyboard.press('Control+A'); pg.wait_for_timeout(200)
-        pg.keyboard.press('Backspace'); pg.wait_for_timeout(800)
-        if len(boutons_voix(pg)) <= 1: break
-    regler_voix(pg)                       # le paragraphe vide d'abord : les suivants héritent souvent de sa voix
-    ed = pg.locator('[contenteditable=true]:visible').first
-    ed.click()
-    for j, l in enumerate(LIGNES):
-        if j: pg.keyboard.press('Shift+Enter')
-        pg.keyboard.insert_text(l)
-    pg.wait_for_timeout(800)
-    lus = [t for _, t in regler_voix(pg)]
+        ed.click()
+        for j, l in enumerate(LIGNES):
+            if j: pg.keyboard.press('Shift+Enter')
+            pg.keyboard.insert_text(l)
+        pg.wait_for_timeout(800)
+        lus = [t for _, t in regler_voix(pg)]
+        if len(lus) == len(LIGNES) and lettres(texte_editeur()) == lettres(''.join(LIGNES)): break
+        print(f'éditeur pas propre (essai {essai + 1}) : {len(lus)} paragraphe(s) pour {len(LIGNES)} ligne(s)', flush=True)
+    else:
+        pg.screenshot(path=sortie + '.png')
+        print(f'ÉDITEUR PAS PROPRE, rien généré : {len(lus)} paragraphe(s) pour {len(LIGNES)} ligne(s)'); sys.exit(2)
     if not lus or any(t != voix for t in lus):
         pg.screenshot(path=sortie + '.png')
         print(f'VOIX NON RÉGLÉE, rien généré : {lus}'); sys.exit(2)
