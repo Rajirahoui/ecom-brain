@@ -3,6 +3,9 @@ import json
 from pathlib import Path
 R = Path(__file__).parent; V = R.parent
 cfg = json.loads((V / '_outils/accroches-lucie.json').read_text(encoding='utf-8'))
+# créa 3 : hooks face caméra, à part (b003_accroches_lucie.py, 20/11) ; textes = h1, h2 de accroches.json (h3 écartée)
+_b3 = json.loads((V / '_outils/accroches.json').read_text(encoding='utf-8'))['B003']['accroches']
+cfg['B003'] = {'accroches': {'1': _b3[0], '2': _b3[1]}}
 def carte(titre, chemin, sous=''):
     return (f'<div class="c"><h3>{titre}</h3><video src="../{chemin}" controls preload="metadata"></video>'
             f'<p>{sous}</p></div>')
@@ -10,7 +13,7 @@ blocs = []
 for n in range(1, 9):
     c = f'B00{n}'; vid = f'{c}-ardoise/_travail/voix-lucie/apercu-{c}-voix-textes.mp4'
     if not (V / vid).exists(): continue
-    cartes = [carte(f'Créa {n} — version complète', vid, '⚠ S01 (0-4 s) en cours de refonte' if n == 3 else '')]
+    cartes = [carte(f'Créa {n} — version complète', vid, 'S01 (0-4 s) refait le 20/11 : femme de la créa 4' if n == 3 else '')]
     for k, txt in (cfg.get(c, {}).get('accroches') or {}).items():
         f = f'{c}-ardoise/_travail/accroches-lucie/{c}-accroche-{k}.mp4'
         if (V / f).exists():
