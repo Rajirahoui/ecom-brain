@@ -176,7 +176,7 @@ CREAS_LUCIE = {
         (40.17, _LU("B004", 16), L("B004", "femme/clips/P26", 1205, 1254)),
     ]),
     "B003": dict(duree=41.833, lignes=[
-        (0.08, _LU("B003", 0), L("B003", "ziad-femme/v2/clips/S01", 0, 120)),
+        (0.08, _LU("B003", 0), L("B003", "ziad-femme/v3/clips/S01", 0, 120)),     # S01 v3 (20-11, femme de la créa 4)
         (4.16, _LU("B003", 1), None), (8.72, _LU("B003", 2), None), (13.44, _LU("B003", 3), None), (17.88, _LU("B003", 4), None),
         (22.92, _LU("B003", 5), None), (26.34, _LU("B003", 6), None), (30.96, _LU("B003", 7), None), (35.78, _LU("B003", 8), None),
         (38.06, _LU("B003", 9), L("B003", "ziad-femme/v2/clips/S20", 1131, 1254)),
