@@ -68,9 +68,9 @@ def placer(c, D, prise):
     assert len(morceaux) == len(ancien), f"{len(morceaux)} morceaux pour {len(ancien)} places"
     pl, fin, rapport = [], None, []
     for i, ((a, e, txt), (_, _, pos)) in enumerate(zip(morceaux, ancien)):
-        ws = [w for w in mots if a <= (w[0] + w[1]) / 2 <= e]
-        a2 = max(a, ws[0][0] - 0.06) if ws else a
-        e2 = min(e, ws[-1][1] + 0.10) if ws else e
+        # 20-11 : les bornes de decouper.py sont posées sur les vraies pauses du son ; les ramener aux mots whisper (en retard au
+        # début, en avance à la fin) recoupait l'attaque des mots (créa 1 : « Encore », 90 ms). On les garde telles quelles.
+        a2, e2 = a, e
         s = pos
         if fin is not None:
             s = max(s, fin + 0.15)
