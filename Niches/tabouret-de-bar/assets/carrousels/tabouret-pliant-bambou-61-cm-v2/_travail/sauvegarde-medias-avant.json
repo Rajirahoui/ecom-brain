@@ -1,0 +1,88 @@
+{
+ "produit": "gid://shopify/Product/16373497037125",
+ "handle": "tabouret-de-bar-pliant-bambou-61-cm-lot-de-2",
+ "date": "2026-11-22 00:28",
+ "medias": [
+  {
+   "id": "gid://shopify/MediaImage/76205275283781",
+   "alt": "Lot de 2 tabourets de bar pliants en bambou sur fond blanc",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-pliant-bambou-61-cm-lot-de-2-01-cover-fond-blanc.jpg?v=1794666735"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76205275316549",
+   "alt": "Quatre tabourets de bar en bambou devant un îlot",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-pliant-bambou-61-cm-lot-de-2-02-ilot-matin.jpg?v=1794666735"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76205275349317",
+   "alt": "Tabouret de bar pliant en bambou, assise à 61 cm",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-pliant-bambou-61-cm-lot-de-2-03-hauteur.jpg?v=1794666735"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76205275382085",
+   "alt": "Gros plan sur l'assise ronde en bambou",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-pliant-bambou-61-cm-lot-de-2-04-macro-matiere.jpg?v=1794666735"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76205275414853",
+   "alt": "Pieds en X et barreaux du tabouret de bar en bambou",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-pliant-bambou-61-cm-lot-de-2-05-tenue.jpg?v=1794666735"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76205275447621",
+   "alt": "Tabouret de bar en bambou avec trois barreaux repose-pieds",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-pliant-bambou-61-cm-lot-de-2-06-confort.jpg?v=1794666735"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76205275480389",
+   "alt": "Tabouret de bar en bambou replié à plat contre un mur",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-pliant-bambou-61-cm-lot-de-2-07-dossier.jpg?v=1794666735"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76205275513157",
+   "alt": "Cotes du tabouret de bar pliant en bambou",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-pliant-bambou-61-cm-lot-de-2-08-cotes.jpg?v=1794666735"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76205275545925",
+   "alt": "Avis client, tabouret de bar velours marron",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-pliant-bambou-61-cm-lot-de-2-09-avis-client.jpg?v=1794666735"
+   }
+  }
+ ]
+}
