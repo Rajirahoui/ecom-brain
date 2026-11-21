@@ -32,4 +32,4 @@ Hypothèses : client en France (TVA 20 % incluse dans le prix affiché, régime 
 | 3 ardoises · 14 feutres | 109,90 € | 24,70 € | 64,44 € | **1,71** |
 | Mix 60/30/10 % (7 feutres) | 55,00 € (panier moyen) | — | 31,06 € | **1,77** |
 
-Grille Qamar (061) : 1,3 top · 1,4-1,5 ça va · 1,5-1,6 élevé · ~2 trop haut, sauf si la preuve scale à ce niveau. ⚠️ La taxe UE de 3 €/colis est supposée incluse dans les 10,30 € « tout compris ».
+Grille Qamar (061) : 1,3 top · 1,4-1,5 ça va · 1,5-1,6 élevé · ~2 trop haut, sauf si la preuve scale à ce niveau. ✅ Taxe UE de 3 €/colis **incluse** dans les 10,30 € (confirmé par Raji le 21/11).
