@@ -1,0 +1,88 @@
+{
+ "produit": "gid://shopify/Product/16374019686725",
+ "handle": "tabouret-de-bar-tissu-gris-accoudoirs-bois-80-cm-lot-de-2",
+ "date": "2026-11-21 20:19",
+ "medias": [
+  {
+   "id": "gid://shopify/MediaImage/76207414706501",
+   "alt": "Lot de 2 tabourets de bar en tissu gris à accoudoirs et pieds en bois sur fond blanc",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-tissu-gris-accoudoirs-bois-80-cm-lot-de-2-01-cover-fond-blanc.jpg?v=1794684894"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76207414739269",
+   "alt": "Quatre tabourets de bar gris à accoudoirs devant un îlot",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-tissu-gris-accoudoirs-bois-80-cm-lot-de-2-02-ilot-matin.jpg?v=1794684894"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76207414772037",
+   "alt": "Tabouret de bar gris à accoudoirs, assise à 80 cm",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-tissu-gris-accoudoirs-bois-80-cm-lot-de-2-03-hauteur.jpg?v=1794684894"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76207414804805",
+   "alt": "Gros plan sur le tissu aspect lin gris du tabouret de bar",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-tissu-gris-accoudoirs-bois-80-cm-lot-de-2-04-macro-matiere.jpg?v=1794684894"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76207414837573",
+   "alt": "Pieds en hêtre et repose-pieds noir du tabouret de bar gris",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-tissu-gris-accoudoirs-bois-80-cm-lot-de-2-05-tenue.jpg?v=1794684894"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76207414870341",
+   "alt": "Tabouret de bar gris avec accoudoirs, coussin et repose-pieds",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-tissu-gris-accoudoirs-bois-80-cm-lot-de-2-06-confort.jpg?v=1794684894"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76207414903109",
+   "alt": "Coque enveloppante à accoudoirs du tabouret de bar gris",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-tissu-gris-accoudoirs-bois-80-cm-lot-de-2-07-dossier.jpg?v=1794684894"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76207414935877",
+   "alt": "Cotes du tabouret de bar gris à accoudoirs",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-tissu-gris-accoudoirs-bois-80-cm-lot-de-2-08-cotes.jpg?v=1794684894"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76207414968645",
+   "alt": "Avis client, tabouret de bar velours marron",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-tissu-gris-accoudoirs-bois-80-cm-lot-de-2-09-avis-client.jpg?v=1794684894"
+   }
+  }
+ ]
+}

@@ -1,2 +1,11 @@
 01-ilot-deux-tabourets essai 1 compte 1 code 0 (201s)
 02-fond-blanc-deux-angles essai 1 compte 1 code 0 (343s)
+03-cotes-base essai 1 compte 1 code 0 (129s)
+04-macro-cannage-chenille essai 1 compte 1 code 1 (23s)
+QUOTA compte 1 -> compte 2
+04-macro-cannage-chenille essai 2 compte 2 code 1 (7s)
+06-profil essai 1 compte 2 code 1 (4s)
+07-gros-plan-dossier-assise essai 1 compte 2 code 1 (5s)
+08-face essai 1 compte 2 code 1 (5s)
+09-dos essai 1 compte 2 code 1 (5s)
+10-gros-plan-dos essai 1 compte 2 code 1 (11s)

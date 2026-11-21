@@ -69,6 +69,8 @@ def generer(d: Path, nom: str, forcees: dict[str, list[str]]) -> str:
     refs = refs_pour(d, nom, forcees)
     for essai in (1, 2, 3):
         with verrou:
+            if len(etat["sec"]) == len(COMPTES):   # les deux comptes à sec : ne plus rien lancer (PC, 21-11)
+                return f"{nom} QUOTA"
             k = etat["compte"]
         env = dict(os.environ, CODEX_BIN=CODEX)
         if COMPTES[k]:
