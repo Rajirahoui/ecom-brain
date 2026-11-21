@@ -1,0 +1,97 @@
+{
+ "produit": "gid://shopify/Product/16373552185669",
+ "handle": "chaise-de-bar-velours-bordeaux-capitonnee",
+ "date": "2026-11-21 19:38",
+ "medias": [
+  {
+   "id": "gid://shopify/MediaImage/76192697942341",
+   "alt": "Lot de 2 tabourets de bar en velours bordeaux sur fond blanc",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:48:45Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-velours-bordeaux-reglable-lot-de-2-01-cover-fond-blanc.jpg?v=1794613727"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76192697975109",
+   "alt": "Quatre tabourets de bar en velours bordeaux devant un îlot",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:48:45Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-velours-bordeaux-reglable-lot-de-2-02-ilot-matin.jpg?v=1794613728"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76192698007877",
+   "alt": "Tabouret de bar réglable en velours bordeaux, assise de 59,5 à 81 cm",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:48:45Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-velours-bordeaux-reglable-lot-de-2-03-hauteur.jpg?v=1794613727"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76192698040645",
+   "alt": "Gros plan sur le velours bordeaux capitonné du tabouret de bar",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:48:45Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-velours-bordeaux-reglable-lot-de-2-04-macro-matiere.jpg?v=1794613728"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76192698073413",
+   "alt": "Vérin à gaz, repose-pieds et pied rond noirs du tabouret de bar",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:48:45Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-velours-bordeaux-reglable-lot-de-2-05-tenue.jpg?v=1794613727"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76192698106181",
+   "alt": "Tabouret de bar en velours bordeaux avec dossier et repose-pieds",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:48:45Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-velours-bordeaux-reglable-lot-de-2-06-confort.jpg?v=1794613728"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76192698138949",
+   "alt": "Dossier enveloppant du tabouret de bar en velours bordeaux",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:48:45Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-velours-bordeaux-reglable-lot-de-2-07-dossier.jpg?v=1794613728"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76192698171717",
+   "alt": "Cotes du tabouret de bar en velours bordeaux",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:48:45Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-velours-bordeaux-reglable-lot-de-2-08-cotes.jpg?v=1794613727"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76192698204485",
+   "alt": "Avis client, tabouret de bar velours marron",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T23:48:45Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-velours-bordeaux-reglable-lot-de-2-09-avis-client.jpg?v=1794613728"
+   }
+  }
+ ]
+}

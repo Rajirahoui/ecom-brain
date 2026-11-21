@@ -1,0 +1,97 @@
+{
+ "produit": "gid://shopify/Product/16374691987781",
+ "handle": "tabouret-de-bar-gris-chrome-esprit-design-italien",
+ "date": "2026-11-21 19:37",
+ "medias": [
+  {
+   "id": "gid://shopify/MediaImage/76170854990149",
+   "alt": "Lot de 2 tabourets de bar en simili cuir gris avec accoudoirs et pied chromé",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T00:37:22Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-gris-chrome-accoudoirs-lot-de-2-01-cover-fond-blanc.jpg?v=1794530245"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76170855022917",
+   "alt": "Quatre tabourets de bar gris chromés rangés devant un îlot de cuisine",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T00:37:22Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-gris-chrome-accoudoirs-lot-de-2-02-ilot-matin.jpg?v=1794530245"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76170855055685",
+   "alt": "Tabouret de bar gris, assise réglable de 55 à 76 cm",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T00:37:22Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-gris-chrome-accoudoirs-lot-de-2-03-hauteur.jpg?v=1794530245"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76170855088453",
+   "alt": "Simili cuir gris du tabouret de bar nettoyé à l'éponge",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T00:37:22Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-gris-chrome-accoudoirs-lot-de-2-04-macro-matiere.jpg?v=1794530245"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76170855121221",
+   "alt": "Vérin à gaz chromé et socle de 41 cm du tabouret de bar, 150 kg",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T00:37:22Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-gris-chrome-accoudoirs-lot-de-2-05-tenue.jpg?v=1794530245"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76170855153989",
+   "alt": "Tabouret de bar gris avec dossier matelassé, accoudoirs et repose-pieds",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T00:37:22Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-gris-chrome-accoudoirs-lot-de-2-06-confort.jpg?v=1794530245"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76170855186757",
+   "alt": "Accoudoirs chromés du tabouret de bar gris",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T00:37:22Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-gris-chrome-accoudoirs-lot-de-2-07-dossier.jpg?v=1794530246"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76170855219525",
+   "alt": "Cotes du tabouret de bar gris chromé",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T00:37:22Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-gris-chrome-accoudoirs-lot-de-2-08-cotes.jpg?v=1794530245"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76170855252293",
+   "alt": "Avis client, tabouret de bar velours marron",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T00:37:22Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-gris-chrome-accoudoirs-lot-de-2-09-avis-client.jpg?v=1794530245"
+   }
+  }
+ ]
+}
