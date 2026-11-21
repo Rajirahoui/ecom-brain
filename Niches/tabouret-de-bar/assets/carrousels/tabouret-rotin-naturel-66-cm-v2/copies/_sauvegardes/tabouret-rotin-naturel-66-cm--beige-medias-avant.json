@@ -1,0 +1,97 @@
+{
+ "produit": "gid://shopify/Product/16373512667461",
+ "handle": "tabouret-de-bar-beige-en-rotin-naturel-66-cm",
+ "date": "2026-11-21 19:22",
+ "medias": [
+  {
+   "id": "gid://shopify/MediaImage/76184781816133",
+   "alt": "Lot de 2 chaises de bar en rotin tressé naturel sur fond blanc",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T15:07:46Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-rotin-naturel-66-cm-lot-de-2-01-cover-fond-blanc.jpg?v=1794582469"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76184781848901",
+   "alt": "Quatre chaises de bar en rotin devant un îlot",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T15:07:46Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-rotin-naturel-66-cm-lot-de-2-02-ilot-matin.jpg?v=1794582469"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76184781881669",
+   "alt": "Chaise de bar rotin, assise à 66 cm",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T15:07:46Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-rotin-naturel-66-cm-lot-de-2-03-hauteur.jpg?v=1794582469"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76184781914437",
+   "alt": "Gros plan sur le tressage en chevrons du chaise de bar rotin",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T15:07:46Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-rotin-naturel-66-cm-lot-de-2-04-macro-matiere.jpg?v=1794582469"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76184781947205",
+   "alt": "Pieds en acier noir et repose-pieds du chaise de bar rotin",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T15:07:46Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-rotin-naturel-66-cm-lot-de-2-05-tenue.jpg?v=1794582469"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76184781979973",
+   "alt": "Chaise de bar rotin avec coque enveloppante et repose-pieds",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T15:07:46Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-rotin-naturel-66-cm-lot-de-2-06-confort.jpg?v=1794582469"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76184782012741",
+   "alt": "Dossier tressé du chaise de bar en rotin naturel",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T15:07:46Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-rotin-naturel-66-cm-lot-de-2-07-dossier.jpg?v=1794582469"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76184782045509",
+   "alt": "Cotes du chaise de bar en rotin",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T15:07:46Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-rotin-naturel-66-cm-lot-de-2-08-cotes.jpg?v=1794582469"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76184782078277",
+   "alt": "Avis client, chaise de bar velours marron",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T15:07:46Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-rotin-naturel-66-cm-lot-de-2-09-avis-client.jpg?v=1794582469"
+   }
+  }
+ ]
+}
