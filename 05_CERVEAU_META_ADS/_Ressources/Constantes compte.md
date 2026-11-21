@@ -20,13 +20,16 @@
 
 ### Tildane — ardoise lumineuse (calcul du 2026-11-21, méthode vidéo 061)
 Compte pub « Tildane Ad Account » 979626014755647 · portefeuille Tildane 2121995444960358 · pixel 1112450508168555.
-Hypothèses : client en France (TVA 20 % incluse dans le prix affiché, régime assujetti normal) · coût produit **livraison comprise** donné par Raji : 1 ardoise 10,30 € · 2 ardoises 16 € · 3 ardoises 21,70 € (**supposé**, non confirmé) · frais Shopify Payments estimés 2 % + 0,25 € · TVA de la pub Meta neutre (n° TVA donné à Meta) · abonnement Shopify (fixe mensuel) hors calcul · aucune marge de sécurité remboursements.
+Hypothèses : client en France (TVA 20 % incluse dans le prix affiché, régime assujetti normal) · coût produit **livraison comprise** donné par Raji : 1 ardoise 10,30 € · 2 ardoises **16,90 €** · 3 ardoises 21,70 € (**supposé**, non confirmé) · option 14 feutres (+4 € par ardoise au client) : **~1 € de coût** par ardoise (estimation de Raji) · frais Shopify Payments estimés 2 % + 0,25 € · TVA de la pub Meta neutre (n° TVA donné à Meta) · abonnement Shopify (fixe mensuel) hors calcul · aucune marge de sécurité remboursements.
 
 | Pack | Prix TTC | Coût produit | Marge = **CPA max** | **ROAS de rentabilité** |
 |---|---|---|---|---|
-| 1 ardoise | 39,90 € | 10,30 € | 21,90 € | **1,82** |
-| 2 ardoises | 70,90 € | 16,00 € | 41,42 € | **1,71** |
-| 3 ardoises | 97,90 € | 21,70 € | 57,68 € | **1,70** |
-| Mix 60/30/10 % | 55,00 € (panier moyen) | — | 31,33 € | **1,76** |
+| 1 ardoise · 7 feutres | 39,90 € | 10,30 € | 21,90 € | **1,82** |
+| 2 ardoises · 7 feutres | 70,90 € | 16,90 € | 40,52 € | **1,75** |
+| 3 ardoises · 7 feutres | 97,90 € | 21,70 € | 57,68 € | **1,70** |
+| 1 ardoise · 14 feutres | 43,90 € | 11,30 € | 24,16 € | **1,82** |
+| 2 ardoises · 14 feutres | 78,90 € | 18,90 € | 45,02 € | **1,75** |
+| 3 ardoises · 14 feutres | 109,90 € | 24,70 € | 64,44 € | **1,71** |
+| Mix 60/30/10 % (7 feutres) | 55,00 € (panier moyen) | — | 31,06 € | **1,77** |
 
 Grille Qamar (061) : 1,3 top · 1,4-1,5 ça va · 1,5-1,6 élevé · ~2 trop haut, sauf si la preuve scale à ce niveau. ⚠️ La taxe UE de 3 €/colis est supposée incluse dans les 10,30 € « tout compris ».
