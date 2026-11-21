@@ -33,3 +33,6 @@ Hypothèses : client en France (TVA 20 % incluse dans le prix affiché, régime 
 | Mix 60/30/10 % (7 feutres) | 55,00 € (panier moyen) | — | 31,06 € | **1,77** |
 
 Grille Qamar (061) : 1,3 top · 1,4-1,5 ça va · 1,5-1,6 élevé · ~2 trop haut, sauf si la preuve scale à ce niveau. ✅ Taxe UE de 3 €/colis **incluse** dans les 10,30 € (confirmé par Raji le 21/11).
+
+### Préréglage de colonnes « Qamar KPI » (vidéo 062) — créé le 2026-11-21
+Préréglage id `1778753856547514` (compte Tildane). Ordre : Diffusion · Nom de l'ensemble de publicités · Budget · CPM · CTR (lien) · **Hook rate 3 secs** (indicateur personnalisé = lectures vidéo 3 s ÷ impressions, format %) · CPC (lien) · Coût/ajout au panier · Coût/paiement initié · Coût/achat · ROAS des achats · Valeur de conversion des achats · Montant dépensé · Achats.
