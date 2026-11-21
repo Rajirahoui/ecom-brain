@@ -13,12 +13,14 @@ Références jointes (convention du lot, comme les generer_codex.sh du Mac) :
   - 04-macro-* : refs/6-* puis refs/2-* ;
   - --refs nom=a,b remplace la liste pour ce nom (chemins relatifs au dossier du carrousel).
 Sorties : 03-cotes-base et 12-fond-avis vont dans _travail/, les autres à la racine du carrousel.
-Garde-temps de 10 min par essai (7 min jusqu au 21-11 : trop court le soir), une relance. Quota atteint (« usage limit ») : bascule sur l'autre compte.
+Garde-temps de 7 min 30 par essai ; à l échéance, l image est reprise dans generated_images si Codex est resté bloqué après l avoir faite, une relance. Quota atteint (« usage limit ») : bascule sur l'autre compte.
 Compte 1 = ~/.codex, compte 2 = ~/.codex-compte2 (CODEX_HOME). Code de sortie 3 si les deux comptes sont à sec.
 """
 from __future__ import annotations
 
 import os
+import re
+import shutil
 import subprocess
 import sys
 import threading
@@ -82,7 +84,7 @@ def generer(d: Path, nom: str, forcees: dict[str, list[str]]) -> str:
             p = subprocess.Popen(["bash", CLI.as_posix(), tmp.as_posix(), f"prompts/{nom}.txt", *refs],
                                  cwd=d, env=env, stdout=out, stderr=subprocess.STDOUT)
             try:
-                code = p.wait(timeout=600)
+                code = p.wait(timeout=450)
             except subprocess.TimeoutExpired:
                 tuer(p)
                 code = 124
@@ -92,6 +94,14 @@ def generer(d: Path, nom: str, forcees: dict[str, list[str]]) -> str:
             os.replace(tmp, sortie)
             return f"{nom} OK"
         texte = journal.read_text(encoding="utf-8", errors="replace").lower() if journal.exists() else ""
+        if code == 124:   # Codex garde parfois la main après avoir fini l'image (compte 2, 21-11) : on la reprend dans son dossier
+            m = re.search(r'"thread_id":"([0-9a-f-]+)"', texte)
+            base = Path(COMPTES[k]) if COMPTES[k] else HOME / ".codex"
+            images = sorted((base / "generated_images" / m.group(1)).glob("*.png")) if m else []
+            if images:
+                shutil.copy2(images[-1], sortie)
+                print(f"{nom} image reprise dans generated_images/{m.group(1)} (Codex bloqué après la génération)", flush=True)
+                return f"{nom} OK"
         if "usage limit" in texte or "quota" in texte:
             with verrou:
                 etat["sec"].add(k)
