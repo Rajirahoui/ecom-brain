@@ -1,9 +1,11 @@
-# Carte d'avis posée sur le fond de l'image 12. Copie de ../../tabouret-cannage-rotin-bois-66-cm-v2/_travail/carte_avis.py (Mac), PC, 18-11.
-# Avis réel de CE modèle (même fiche Temu 608917560108173), n° 2 de refs/temu-608917560108173/avis.json :
-# « Pas encore utilisé mais le produit m’a l’air solide et correspond à la description. Merci » — si***va, 21 juil. 2026, 5 étoiles,
-# variante « 13 » (la fiche ne dit pas quelle couleur porte ce nom). Gardé : la phrase qui parle du produit, entière, mots inchangés,
-# apostrophes d'origine ; coupé : « Merci », mot de politesse seul, sans rapport avec le produit. Il ne parle ni du prix, ni de la
-# livraison, ni de Temu. Écartés : n° 1 « super chouette merci » (ne dit rien du produit), n° 3 « 👍 », n° 4 à 7 sans texte.
+# Carte d'avis posée sur le fond de l'image 12. Copie de ../../tabouret-pliant-noir-80-cm-v2/_travail/carte_avis.py (PC), elle-même
+# du cannage (Mac) et du gris ; PC, 21-11.
+# Avis réel de CE modèle (même fiche Temu 603746419486250), n° 5 de refs/temu-603746419486250/avis.md :
+# « très bonne qualité identique à la photo » — my***er, 3 janv. 2026, 5 étoiles, coloris gris foncé (le seul de la fiche).
+# Texte complet, mots inchangés, rien de coupé. Il parle du produit (qualité, fidèle aux photos), ni du prix, ni de la livraison,
+# ni de Temu. Écartés : n° 1 (anglais, parle de la livraison et du prix), n° 2 (« livraison super rapide, parfaitement protégé et
+# encore plus beau en vrai. Je recommande le vendeur » : il faudrait couper la livraison, l'emballage et le vendeur), n° 3 et n° 4
+# (la livraison d'abord), n° 6 (espagnol), n° 7 à 13 sans texte.
 # Usage : python -I carte_avis.py <dossier polices> <fond 12-fond-avis.png> <sortie 12-avis-client.png> [y du haut de la carte, 330 par défaut]
 import sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
@@ -17,7 +19,7 @@ def D(s, w):
     try: f.set_variation_by_name(w)
     except Exception: pass
     return f
-lignes = ['« Pas encore utilisé mais le produit', 'm’a l’air solide et correspond', 'à la description. »']
+lignes = ['« très bonne qualité', 'identique à la photo »']
 mesure = ImageDraw.Draw(img)
 cw = max(390, int(max(mesure.textlength(l, font=G) for l in lignes)) + 64)
 ch = 125 + 46 * len(lignes) + 11

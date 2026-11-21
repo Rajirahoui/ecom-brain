@@ -85,7 +85,7 @@ Partage Mac / PC : un groupe = une ligne. Ne prendre qu'un groupe « à faire »
 
 ## Brouillons (10 modèles, lancés le 21-11 sur le PC)
 
-Les 10 produits en brouillon sur la boutique (créés le 14-11, carrousel v1 de 9 images) n'étaient pas dans le lot, limité aux modèles en ligne. Raji (21-11) : les faire aussi, puis le reste des produits. Un agent par modèle, quatre en même temps, une génération Codex chacun. Brief : `_brief-agent-carrousel-v2.md`, complété par `_brief-agent-carrousel-v2-PC.md`. Le produit reste en brouillon. Décors : la rotation reprend après les copies (D22 et suivants), choisis pour le contraste avec chaque tabouret.
+Les 10 produits en brouillon sur la boutique (créés le 14-11, carrousel v1 de 9 images) n'étaient pas dans le lot, limité aux modèles en ligne. Raji (21-11) : les faire aussi, puis le reste des produits. Fait dans la session principale, un modèle à la fois (Raji, 21-11 : les agents « font buger le processus » ; quatre agents lancés puis arrêtés au début, leurs références et les prompts du B3 sont repris). Brief : `_brief-agent-carrousel-v2.md`, complété par `_brief-agent-carrousel-v2-PC.md`. Le produit reste en brouillon. Décors : la rotation reprend après les copies (D22 et suivants), choisis pour le contraste avec chaque tabouret.
 
 | # | Fiche | Temu | Produit (gid) | Décor | État |
 |---|---|---|---|---|---|
