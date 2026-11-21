@@ -82,3 +82,20 @@ Partage Mac / PC : un groupe = une ligne. Ne prendre qu'un groupe « à faire »
 | 7 | 66 à 75 | `tabouret-cannage-rotin-bois-66-cm`, `tabouret-pliant-effet-rotin-marron-80-cm`, `tabouret-pliant-noir-dossier-60-cm`, `tabouret-transparent-pieds-chromes-66-cm` | en ligne (2026-11-18, PC), 10 copies vérifiées |
 | 8 | 76 à 84 | `tabouret-pliant-noir-haut-dossier-77-cm`, `tabouret-osier-tresse-bois-lin-67-cm`, `tabouret-exterieur-resine-tressee-acacia-100-cm`, `tabouret-pliant-noir-80-cm` | en ligne (2026-11-18, PC) |
 | 9 | 85 à 95 | `tabouret-velours-bleu-canard-reglable`, `tabouret-chenille-terracotta-65-cm-lot-4`, `tabouret-transparent-pieds-noirs-65-cm`, `tabouret-velours-pivotant-gris` | en ligne (2026-11-18, PC), 11 copies vérifiées |
+
+## Brouillons (10 modèles, lancés le 21-11 sur le PC)
+
+Les 10 produits en brouillon sur la boutique (créés le 14-11, carrousel v1 de 9 images) n'étaient pas dans le lot, limité aux modèles en ligne. Raji (21-11) : les faire aussi, puis le reste des produits. Un agent par modèle, quatre en même temps, une génération Codex chacun. Brief : `_brief-agent-carrousel-v2.md`, complété par `_brief-agent-carrousel-v2-PC.md`. Le produit reste en brouillon. Décors : la rotation reprend après les copies (D22 et suivants), choisis pour le contraste avec chaque tabouret.
+
+| # | Fiche | Temu | Produit (gid) | Décor | État |
+|---|---|---|---|---|---|
+| B1 | `tabouret-cannage-chenille-noire` | 609503017822342 | 16374003171653 | D22 | en cours sur le PC (21-11) |
+| B2 | `tabouret-exterieur-accoudoirs-resine-grise-62-cm` | 604152545526486 | 16373542781253 | D23 | en cours sur le PC (21-11) |
+| B3 | `tabouret-lin-gris-accoudoirs-bois-80-cm` | 603746419486250 | 16374019686725 | D27 | en cours sur le PC (21-11) |
+| B4 | `tabouret-pliant-bambou-61-cm` | 606906374557235 | 16373497037125 | D24 | en cours sur le PC (21-11) |
+| B5 | `tabouret-pliant-simili-bleu-62-cm-lot-4` | 609603144261114 | 16373588132165 | D25 | à faire |
+| B6 | `tabouret-simili-bordeaux-pied-dore-reglable` | 609305449307373 | 16374013264197 | D1 | à faire |
+| B7 | `tabouret-simili-noir-pieds-dores` | 604251329790160 | 16373799551301 | D26 | à faire |
+| B8 | `tabouret-velours-accoudoirs-terracotta-gris-beige-lot-4` | 609759910532581 | 16373797978437 | D4 | à faire |
+| B9 | `tabouret-velours-tresse-bleu-dore` | 604165178808964 | 16373668675909 | D3 | à faire |
+| B10 | `tabouret-velours-vert-petale-70-cm` | 603909410134930 | 16373670936901 | D2 | à faire |
