@@ -89,7 +89,7 @@ Les 10 produits en brouillon sur la boutique (créés le 14-11, carrousel v1 de 
 
 | # | Fiche | Temu | Produit (gid) | Décor | État |
 |---|---|---|---|---|---|
-| B1 | `tabouret-cannage-chenille-noire` | 609503017822342 | 16374003171653 | D22 | en cours sur le PC (21-11) |
+| B1 | `tabouret-cannage-chenille-noire` | 609503017822342 | 16374003171653 | D22 | sur la fiche, brouillon (2026-11-21, PC), 12 médias vérifiés |
 | B2 | `tabouret-exterieur-accoudoirs-resine-grise-62-cm` | 604152545526486 | 16373542781253 | D23 | en cours sur le PC (21-11) |
 | B3 | `tabouret-lin-gris-accoudoirs-bois-80-cm` | 603746419486250 | 16374019686725 | D27 | sur la fiche, brouillon (2026-11-21, PC), 12 médias vérifiés |
 | B4 | `tabouret-pliant-bambou-61-cm` | 606906374557235 | 16373497037125 | D24 | en cours sur le PC (21-11) |

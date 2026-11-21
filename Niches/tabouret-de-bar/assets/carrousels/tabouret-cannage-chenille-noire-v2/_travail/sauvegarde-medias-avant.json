@@ -1,0 +1,88 @@
+{
+ "produit": "gid://shopify/Product/16374003171653",
+ "handle": "tabouret-de-bar-cannage-chenille-noire-lot-de-2",
+ "date": "2026-11-21 23:35",
+ "medias": [
+  {
+   "id": "gid://shopify/MediaImage/76207333966149",
+   "alt": "Lot de 2 tabourets de bar à dossier en cannage et assise en chenille noire sur fond blanc",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-cannage-chenille-noire-lot-de-2-01-cover-fond-blanc.jpg?v=1794683507"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76207333998917",
+   "alt": "Quatre tabourets de bar en cannage et chenille noire devant un îlot",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-cannage-chenille-noire-lot-de-2-02-ilot-matin.jpg?v=1794683507"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76207334031685",
+   "alt": "Tabouret de bar en cannage, assise à environ 60 cm",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-cannage-chenille-noire-lot-de-2-03-hauteur.jpg?v=1794683507"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76207334064453",
+   "alt": "Gros plan sur le cannage de rotin du dossier",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-cannage-chenille-noire-lot-de-2-04-macro-matiere.jpg?v=1794683508"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76207334097221",
+   "alt": "Pieds en métal noir et repose-pieds du tabouret de bar en cannage",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-cannage-chenille-noire-lot-de-2-05-tenue.jpg?v=1794683507"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76207334129989",
+   "alt": "Tabouret de bar en cannage avec assise en chenille et repose-pieds",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-cannage-chenille-noire-lot-de-2-06-confort.jpg?v=1794683507"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76207334162757",
+   "alt": "Tabouret de bar en cannage glissé sous le plan",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-cannage-chenille-noire-lot-de-2-07-dossier.jpg?v=1794683507"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76207334195525",
+   "alt": "Cotes du tabouret de bar en cannage et chenille noire",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-cannage-chenille-noire-lot-de-2-08-cotes.jpg?v=1794683507"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76207334228293",
+   "alt": "Avis client, tabouret de bar velours marron",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-cannage-chenille-noire-lot-de-2-09-avis-client.jpg?v=1794683507"
+   }
+  }
+ ]
+}
