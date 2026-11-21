@@ -1,0 +1,97 @@
+{
+ "produit": "gid://shopify/Product/16373513027909",
+ "handle": "chaise-de-bar-scandinave-blanche-pieds-hetre",
+ "date": "2026-11-21 19:26",
+ "medias": [
+  {
+   "id": "gid://shopify/MediaImage/76188343435589",
+   "alt": "Lot de 2 chaises de bar scandinaves à coque blanche et pieds en hêtre sur fond blanc",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T21:46:25Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-scandinave-coque-blanche-69-cm-lot-de-2-01-cover-fond-blanc.jpg?v=1794606387"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76188343468357",
+   "alt": "Quatre chaises de bar scandinaves blancs devant un îlot",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T21:46:25Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-scandinave-coque-blanche-69-cm-lot-de-2-02-ilot-matin.jpg?v=1794606387"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76188343501125",
+   "alt": "Chaise de bar scandinave, assise à 69 cm",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T21:46:25Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-scandinave-coque-blanche-69-cm-lot-de-2-03-hauteur.jpg?v=1794606387"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76188343533893",
+   "alt": "Gros plan sur la coque blanche et le coussin du chaise de bar scandinave",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T21:46:25Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-scandinave-coque-blanche-69-cm-lot-de-2-04-macro-matiere.jpg?v=1794606388"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76188343566661",
+   "alt": "Pieds en hêtre et repose-pieds chromé du chaise de bar scandinave",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T21:46:25Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-scandinave-coque-blanche-69-cm-lot-de-2-05-tenue.jpg?v=1794606387"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76188343599429",
+   "alt": "Chaise de bar scandinave avec coque, coussin et repose-pieds",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T21:46:25Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-scandinave-coque-blanche-69-cm-lot-de-2-06-confort.jpg?v=1794606387"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76188343632197",
+   "alt": "Chaise de bar scandinave blanc glissé sous le plan",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T21:46:25Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-scandinave-coque-blanche-69-cm-lot-de-2-07-dossier.jpg?v=1794606387"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76188343664965",
+   "alt": "Cotes du chaise de bar scandinave blanc",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T21:46:25Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-scandinave-coque-blanche-69-cm-lot-de-2-08-cotes.jpg?v=1794606387"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76188343697733",
+   "alt": "Avis client, chaise de bar velours marron",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T21:46:25Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-scandinave-coque-blanche-69-cm-lot-de-2-09-avis-client.jpg?v=1794606389"
+   }
+  }
+ ]
+}
