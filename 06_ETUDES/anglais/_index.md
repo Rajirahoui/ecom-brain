@@ -7,7 +7,7 @@ etablissement: MKT B1 UE10 (autumn term)
 prof: ⚠️ non communiqué
 examen: ⚠️ non daté
 created: 2026-09-20
-updated: 2026-11-13
+updated: 2026-11-21
 tags: [etudes, anglais]
 ---
 
@@ -32,6 +32,7 @@ Partie **1. Selling a product** → **1.1 Consumer behaviour**.
 | 06 | [[06_ETUDES/anglais/06-comparatif-superlatif-regle-complete-et-casques\|Comparatif et superlatif, la règle complète (égalité, infériorité, supériorité, dénombrables) + casques audio, overrated / underrated]] | 2026-10-23 (cours du 2026-10-21 ⚠️) | non (audio bruité + notes) | 51 |
 | 07 | [[06_ETUDES/anglais/07-simple-past-past-continuous-et-situations\|Les temps du passé : simple past ou past continuous (when / while) + situations au travail (background, unexpected event, consequence)]] | 2026-11-05 | en partie (syllabus de grammaire p. 15-20 + audio bruité + notes de voc) | 41 |
 | 08 | [[06_ETUDES/anglais/08-partager-logement-obligation-interdiction-conseil\|Partager un logement : les règles en quatre cases (obligation, absence d'obligation, interdiction, conseil) + must, have to, don't have to, mustn't, should]] | 2026-11-13 (cours du 2026-11-12 ⚠️) | en partie (syllabus de grammaire ch. 11, p. 84-87 + audio bruité + 2 notes de voc) | 35 |
+| 09 | [[06_ETUDES/anglais/09-regles-au-travail-speed-meeting-stage-et-rapport\|Les règles au travail (obligation, nécessité, absence d'obligation, permission, interdiction, conseil) + speed meeting sur les stages et rapport écrit]] | 2026-11-21 (cours du 2026-11-18 et du 2026-11-19 ⚠️) | en partie (syllabus de grammaire ch. 11, p. 84-87 + notes de Raji + 2 audios très bruités) | 69 |
 
 ⚠️ Cours du 2026-11-04 (simple past à la forme affirmative, situation 1 avec Leonardo) : pas déposé.
 
@@ -48,6 +49,12 @@ Partie **1. Selling a product** → **1.1 Consumer behaviour**.
 - 2026-11-05 · **Vidéo** : jeu de rôle à deux (situation publiée par le prof) : comparer un produit, donner des conseils, avec comparatifs, questions, présent. Pas de TJ : sert d'entraînement avec retour avant l'examen. **À rendre « jusqu'au 11 »** ⚠️ je lis le 11 novembre.
 - 2026-11-05 · Correctifs du syllabus de grammaire publiés par le prof à la fin de chaque chapitre (déjà en ligne : comparatifs et superlatifs, présent simple, questions). Phrases de traduction ou à compléter : apporter la feuille, le prof corrige.
 - 2026-11-05 · Séances d'aide en petits groupes (« like a private class »), début la semaine prochaine, inscription dans le cours en ligne. ⚠️ passage mal capté, nom du professeur non capté.
+- 2026-11-18 · Une **deuxième *final task*** arrive, faite en classe, en une heure. ⚠️ date non captée.
+- 2026-11-18 · Un *extra* court sur les achats de Noël (habitudes d'achat). ⚠️ mal capté.
+- 2026-11-18 · **Séance de questions-réponses** avant l'examen, avec les consignes sur la façon dont se passe l'examen : venir seulement si on a des questions. ⚠️ date non captée.
+- 2026-11-18 · Suggestion du prof : une activité faite avec International Business 2e année (« it's amazing »), réponse par e-mail. ⚠️ nature de l'activité non captée.
+- 2026-11-18 · « We have this difference between *have to* and *must* » : le prof y revient ⚠️ je lis la semaine prochaine.
+- 2026-11-18 · Rapport du speed meeting à écrire sur papier et à remettre au prof : fait en classe le 2026-11-19.
 
 ## Points faibles
 

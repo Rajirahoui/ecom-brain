@@ -6,7 +6,7 @@ matiere: actualite-economique
 prof: R. Lepage – B. Nailis (HELMo, Économique & Juridique)
 examen: écrit en janvier (⚠️ jour non donné) — rattrapage juin et août
 created: 2026-09-30
-updated: 2026-10-23
+updated: 2026-11-21
 tags: [etudes, actualite-economique]
 ---
 
@@ -23,6 +23,7 @@ Bloc 1 Marketing · HELMo · 2026-2027. Les PDF du prof sont numérotés : « 1 
 | 00 | [[06_ETUDES/actualite-economique/00-introduction-a-l-economie\|Introduction à l'économie]] | 2026-10-23 (cours du 2026-09-23) | oui — « 1 - Intro MEP.pdf » (21 slides) + notes de Raji + audio en 2 parties | 33 |
 | 01 | [[06_ETUDES/actualite-economique/01-pestel-le-macro-environnement\|PESTEL — Le macro-environnement]] | 2026-09-30 | oui — « 2 - PESTEL.pdf » (11 slides, exemples donnés à l'oral) | 14 (1 levé le 2026-10-07 grâce à l'article du Sillon Belge) |
 | 02 | [[06_ETUDES/actualite-economique/02-agents-et-circuit-economiques\|Agents et circuit économiques]] | 2026-10-07 | oui — « 3 - Agents et circuit économiques.pdf » (27 slides) + article « 1. Sillon Belge - Transformation durable » | 34 |
+| 03 | [[06_ETUDES/actualite-economique/03-la-demographie\|La démographie]] | 2026-11-21 (cours du mercredi 2026-11-18, ⚠️ déduit) | non — notes de Raji + transcript très bruité ; slides non reçues | 35 |
 
 ## Ce que le prof attend
 
@@ -44,7 +45,12 @@ Bloc 1 Marketing · HELMo · 2026-2027. Les PDF du prof sont numérotés : « 1 
 
 **Exercice type examen** : le dossier de presse « SHEIN » (slide 27 du chapitre 02), « très bon pour l'examen ». Même méthode que l'article du Sillon Belge : acteurs → rôles → catégories (ménages, entreprises, État, reste du monde), puis flux réels et monétaires.
 
+**Calculs à l'examen** (cours 03, démographie) : « il est très probable que je vous demande de calculer » l'évolution d'une population à partir des chiffres d'un article. Formules : taux de croissance (Pn − P0) / P0 × 100, variation absolue, variation relative. Piège annoncé « important » : 100 → 800 personnes = +700 %. ⚠️ Calculatrice autorisée ? À demander au prof.
+
+**Savoir expliquer la transition démographique** (note de Raji, cours 03).
+
 **Documents sur la plateforme, non reçus :**
+- les **slides du cours 03 « démographie »** (graphiques population mondiale, transition démographique, projections, % des plus de 65 ans en Europe, Belgique 2024-2025, pyramide des âges) et l'**article des *Échos* sur le silver boom**
 - le **dossier de presse « SHEIN »** (exercice slide 27 du chapitre 02)
 - le **résumé « avec toutes les réponses »** montré en fin de cours 02 (le prof a dit de le prendre en photo)
 - les **missions du parcours en ligne** (cours 02 — trois missions, en faire au moins une)

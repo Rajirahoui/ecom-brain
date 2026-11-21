@@ -2,15 +2,15 @@
 type: lexique
 matiere: distribution-et-e-commerce
 title: Lexique — tous les mots théoriques du cours
-chapitres_couverts: [01, 02, 03, 04, 05, 06]
-updated: 2026-11-13
+chapitres_couverts: [01, 02, 03, 04, 05, 06, 07]
+updated: 2026-11-21
 tags: [etudes, distribution-et-e-commerce, lexique]
 ---
 
 # Lexique — distribution et e-commerce
 
 > Matière : [[06_ETUDES/distribution-et-e-commerce/_index]]
-> Couvre les chapitres 01 à 06. À compléter à chaque cours.
+> Couvre les chapitres 01 à 07. À compléter à chaque cours.
 
 Chaque entrée : **le mot** · sa définition utilisable telle quelle en copie · le piège associé.
 
@@ -117,6 +117,23 @@ petit magasin → supérette / supermarché de proximité → supermarché → h
 (« discount » figure dans le schéma des slides du cours 02, pas dans la liste orale du cours 01.)
 
 Le format se choisit selon la cible : consommateurs urbains → libre-service de proximité ; village à la campagne → épicerie.
+
+Détail au [[06_ETUDES/distribution-et-e-commerce/07-canaux-selon-le-format|chapitre 07]] :
+
+| Format | Le critère qui le distingue | Piège |
+|---|---|---|
+| **Commerce de proximité** | < 120 m², alimentation de première nécessité, zone de chalandise 5 min | ≠ supérette (plus petit, moins de références) |
+| **Supérette** | 120-400 m², centre-ville, peu de références, libre-service | Carrefour Express, Proxy = supérette, pas supermarché |
+| **Supermarché** | principalement alimentaire + petite gamme non alimentaire, parking pas systématique | — |
+| **Hypermarché** | > 2 500 m², hors ville, immense parking, gamme hyper large et profonde | — |
+| **Hard discount** | alimentaire, assortiment restreint, produits sur palette ou en carton | ≠ magasin populaire (non alimentaire) |
+| **Grand magasin** | une enseigne, plusieurs étages, plusieurs catégories non alimentaires, vendeurs-conseillers | ≠ centre commercial (plusieurs enseignes) : la Médiacité est un centre commercial |
+| **Magasin populaire** | rayons multiples non alimentaires, libre-service, service limité, prix accessibles | Action, Trafic ; Walmart = ex-grand bazar |
+| **Grande surface spécialisée** | une **catégorie**, libre-service, ≥ supermarché, prix bas, périphérie | lave-vaisselle → ici |
+| **Hyper spécialiste** | un **segment** d'une catégorie, conseil, prix supérieurs, petite surface | Bio-Planet = différenciation → supermarché |
+| **Zone de chalandise** | relie les points à une même distance-temps du magasin ; on y trouve les clients potentiels | détails en partie 6 |
+
+Règle de classement : on matche plus de cases d'un format → on s'apparente à ce format. Méthode et format se croisent : ne jamais répondre une méthode (libre-service) quand on demande un format.
 
 ---
 

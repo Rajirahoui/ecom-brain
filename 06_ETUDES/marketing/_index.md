@@ -6,7 +6,7 @@ matiere: marketing
 prof: Boland – Gribomont (HELMO, catégorie Économique)
 examen: ⚠️ non daté — à demander · défense orale après la Toussaint (macro-environnement)
 created: 2026-09-21
-updated: 2026-11-09
+updated: 2026-11-21
 tags: [etudes, marketing]
 ---
 
@@ -29,6 +29,7 @@ tags: [etudes, marketing]
 | 07 | [[06_ETUDES/marketing/07-chapitre-3-connaitre-les-marches-definir-et-indicateurs\|Chapitre 3 — Connaître les marchés : définir le marché (produit, besoin, gyroroue, café) · indicateurs de l'offre (volume, valeur, croissance, part de marché, distribution) et de la demande (8 situations, catégories, Q = n × p × q)]] | 2026-11-05 | oui — 2 PDF de slides (« PPT Marché intro définir », 11 slides · « PPT Marché indicateurs », 23 slides), sans notes ni transcript | 12 |
 | 08 | [[06_ETUDES/marketing/08-chapitre-4-diagnostic-swot\|Chapitre 4 — Diagnostic SWOT : analyse externe (opportunités / menaces, grille), analyse interne (forces / faiblesses), matrice et actions, du diagnostic à la stratégie · exemples Formule 1, marché atomisé, L'Esplanade]] | 2026-11-05 | oui, indirect — conversion Markdown du PPT « 4_1_-_PPT_SWOT_24-25_Q1.ppt » (14 slides, images transcrites par un tiers), PPT original non reçu | 6 |
 | 09 | [[06_ETUDES/marketing/09-correction-structure-offre-cafe-et-analyse-marche-snacking\|Analyse de marché — correction de la structure de l'offre du café (critères, marques, distribution) · méthode d'analyse d'un marché en 4 étapes · correction du snacking salé 2016 (2016 vs 2026, 4 niveaux, macro / micro)]] | 2026-11-09 | oui, indirect — transcript automatique du cours (4 parties, très bruité, ~20 passages hors-cours écartés) + notes de Raji | 14 |
+| 10 | [[06_ETUDES/marketing/10-fin-des-indicateurs-prix-et-demande\|Chapitre 3 (suite) — Fin des indicateurs : prix moyen et indice de prix (relevé de prix colas, UC et au litre) · demande : NA, quantité, fréquence et leviers · céréales 2009-2019 · taux de pénétration, d'équipement, d'occupation · indice et graphique de saisonnalité · quiz offre / demande]] | 2026-11-21 (cours a priori du 2026-11-16) | oui, indirect — transcript automatique du cours (très bruité, 13 passages hors-cours écartés) + notes de Raji · slides et tableaux non reçus | 24 |
 
 ## Ce que le prof attend
 
@@ -45,7 +46,9 @@ tags: [etudes, marketing]
 **Fil rouge du cours :** le **marché du café**, à travers l'entreprise **Café Liégeois** (nommée au cours du 2026-10-06). On y applique les optiques du marketing, puis l'analyse de l'environnement.
 
 **Travail en cours :**
-- **Autoformation « indicateurs »** : mise en ligne sur Learn le 2026-11-10, **à préparer pour le lundi 2026-11-16** (annoncé le 2026-11-09, chapitre 09). Prochaine séance : fin des indicateurs + exercices ; puis le diagnostic SWOT.
+- ~~Autoformation « indicateurs »~~ : la fin des indicateurs a été vue en classe (chapitre 10, cours a priori du 2026-11-16). **Prochaine séance : des exercices** sur les indicateurs. Venir avec sa **synthèse** et sa **feuille de formules**. Le prof : « le plus gros chapitre, c'est le plus gros chapitre de l'examen ». Puis le diagnostic SWOT.
+- **Pour le travail d'analyse de marché** (conseil du prof, chapitre 10) : calculer le prix moyen si on a les ventes en valeur et en volume ; faire un relevé de prix sur son marché principal et calculer l'indice de prix.
+- **À demander au prof** : la feuille de formules est-elle autorisée à l'examen ? · les slides de la séance du chapitre 10 (prix moyen → saisonnalité) et les tableaux d'exercice (colas, céréales, électricité), non reçus.
 - **TP déodorant** : compléter le micro-environnement en observant tout le marché du déodorant (pas seulement la bille) ; ne pas oublier la **distribution** ni l'**environnement public** (chapitre 09).
 - **Semaine digitale (a priori 13-17 octobre, à confirmer)** : Raji doit faire l'analyse de marché de l'entreprise partenaire où il est placé (macro, micro externe, micro interne, offre / demande, besoin et 4 niveaux de marché). Dit par Raji le 2026-10-08. Entreprise = **Domaine des Terres du Val** (Wanze, ex-« Domaine de Naxhelet »), brief reçu le 2026-10-12. Apprentissage pas à pas lancé le 2026-10-08, étape 1 = la carte macro / micro.
 - **Prochain cours (a priori 2026-10-13)** : correction du « choix » (⚠️ sans doute l'optique de Café Liégeois) **et de l'environnement** de Café Liégeois ; préparer « comment on entre dans l'analyse d'un marché » (on définit le marché) ; préparer ses questions. Venir avec sa synthèse : le prof a fait sortir ceux qui n'en avaient pas.

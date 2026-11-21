@@ -7,7 +7,7 @@ etablissement: HELMo Campus Guillemins — B1-MKT-NL (Q1, 2026-2027)
 prof: B. Nyssen & C. Luthers
 examen: écrit en janvier (fin Q1) + oral au Q2
 created: 2026-09-24
-updated: 2026-11-13
+updated: 2026-11-21
 tags: [etudes, neerlandais]
 ---
 
@@ -26,6 +26,7 @@ Cours du 2026-11-03 : **les mots interrogatifs** (structure de la question, p. 7
 Cours déposé le 2026-11-06 (notes seules) : **au téléphone** (*U spreekt met*, *Mag ik*, *Natuurlijk*, dialogue p. 80-81), **l'âge** (*Hoe oud ben je?*, p. 94-95), **Hoeveel kost het?** (théorie du prix p. 96, Oefenen 1 p. 96-97, Luisteren 2 p. 97). ⚠️ pages retrouvées par Claude, tes notes n'en donnent aucune.
 Cours déposé le 2026-11-13 : **Hoofdstuk 4 — De datum & het uur**. Fin de l'**Oefenen 8** (traduire avec un complément de temps : inversion, *op* devant les jours, *in* devant les mois, *'s morgens*, *thuis* / *naar huis*, p. 116-117), **exprimer l'heure** (p. 119), **Spreken 1** et dictée **Luisteren 2** (p. 120), **les prépositions de l'heure** et *binnen* / *over* (p. 123), **Luisteren 3** (track 19) et **Oefenen 4** (p. 123-124).
 Cours déposé le 2026-11-13, en second (il vient **avant** le chapitre 08 dans le syllabus) : **les démonstratifs** *deze / die / dit / dat* (p. 98) et traductions spontanées, **Oefenen 6** (traductions, p. 102), **Spreken 7-8** à l'oral (p. 102-103), *geen* = « pas de », puis **Hoofdstuk 4** : partie A passée (p. 108-111), **les jours, les mois, les saisons** (Oefenen 1 à 6, p. 112-113), les moments de la journée (p. 115). Ordre de révision : 07 → 09 → 08.
+Cours déposé le 2026-11-21 : **les pronoms personnels sujets et compléments** (p. 139-143) et 5 traductions de la prof (*met haar*, *mag ik*, *haar gsm … hem*, *ik wil die kopen*), la **partie négation passée** (p. 150-161), puis **Hoofdstuk 5 — De vrije tijd** : *Hoe ziet je dag eruit?* (Oefenen 1, Luisteren 2 et 3, Oefenen 4 et 5, p. 168-173). ⚠️ Aucun dépôt pour les p. 125-138 (auxiliaires de mode, futur).
 Page d'entraînement (vocabulaire p. 1-20, avec le son) : https://claude.ai/artifact/LY3h9ZYmLmAQ2q9VB8GcSU
 10 mots par jour (voix belge, un pack par jour) : https://claude.ai/artifact/31qmLwpJ92tpaZigmGia3y · mots donnés et file d'attente : [[06_ETUDES/neerlandais/mots-du-jour]]
 
@@ -42,6 +43,7 @@ Page d'entraînement (vocabulaire p. 1-20, avec le son) : https://claude.ai/arti
 | 07 | [[06_ETUDES/neerlandais/07-telephone-age-et-prix\|Au téléphone (U spreekt met, Mag ik), l'âge, Hoeveel kost het ? — le prix (p. 16, 81, 94-97)]] | 2026-11-06 | oui (syllabus) · notes seules | 8 doutes · pages retrouvées par Claude · traductions de l'Oefenen 3 et prix en chiffres de l'Oefenen 1 par Claude · Luisteren 2 non rempli (pas d'audio) |
 | 08 | [[06_ETUDES/neerlandais/08-la-date-et-l-heure\|Hoofdstuk 4 : la date (Oefenen 8, op / in / thuis / naar, inversion) et l'heure (kwart, half, over/voor, prépositions, binnen/over, p. 116-124)]] | 2026-11-13 | oui (syllabus) + transcription + notes | 27 doutes · Oefenen 8 : 19 phrases par Claude (pas dans la transcription) · heures en mots du Spreken 1 par Claude · Luisteren 3 d'après l'audio · dictée Luisteren 2 incomplète |
 | 09 | [[06_ETUDES/neerlandais/09-demonstratifs-jours-mois-saisons\|Les démonstratifs (deze, die, dit, dat), Oefenen 6 et Spreken 7-8, Hoofdstuk 4 : les jours, les mois, les saisons (p. 98-115)]] — **à réviser avant le 08** | 2026-11-13 | oui (syllabus) + transcription + notes | 22 doutes · fin de la phrase 1 de l'Oefenen 6 reconstruite · réponses 5-7 de l'Oefenen 2 et de l'Oefenen 6 (sauf 9-10) par Claude · 4 phrases du Spreken 7-8 reconstruites |
+| 10 | [[06_ETUDES/neerlandais/10-pronoms-complements-et-hoe-ziet-je-dag-eruit\|Les pronoms personnels compléments, traductions de la prof (p. 139-143), Hoofdstuk 5 : Hoe ziet je dag eruit ? (p. 168-173)]] | 2026-11-21 | oui (syllabus) + transcription + notes + audio pistes 21-22 | 30 doutes · Oefenen 4 n° 5-10 par Claude · Luisteren 2-3 d'après l'audio |
 
 ## Ce que le prof attend
 
@@ -71,6 +73,10 @@ Page d'entraînement (vocabulaire p. 1-20, avec le son) : https://claude.ai/arti
 - **Traductions** : trop de fautes dans une phrase = zéro (⚠️ « trois fautes »). Bloqué sur un mot : faire le reste.
 - **Hoofdstuk 4, p. 108-111** (*Het personeelsfeest*) : passé en classe, vocabulaire **pas à étudier** (⚠️ fin exacte : 110 ou 111).
 - **À faire** : « giga important » p. 104-105, *Extra oefeningen* E1 (25 traductions), faire puis vérifier (⚠️ « la page4 » lu p. 104) · mots croisés p. 113 · Oefenen 3 p. 112 · une **fiche « jamais »**.
+- **Examen (chapitre 10)** : la règle de **toutes** les phrases = verbe conjugué en 2e position « quoi qu'il arrive », infinitif à la fin, pronom à sa place · sans structure, « ce n'est pas une phrase » · **consignes en néerlandais** (*Wat zeg je in de volgende situatie?*) · les phrases de l'**Oefenen 4** (p. 171-172) = « vraiment le genre de phrases que vous aurez » · *Hoe ziet … eruit?* avec un autre sujet · **deux possibilités entre parenthèses = écrire les deux**.
+- **Pronoms** : les fiches récapitulatives (tableaux) suffisent, pas toute la théorie · *ze* / *hen* : la prof n'insiste pas (⚠️ phrase sur l'examen coupée) · exercices sur la plateforme.
+- **Négation (p. 150-161)** : passée en classe le 2026-11-21 (⚠️ rien dit sur l'examen). **Hoofdstuk 5** : surtout du vocabulaire, pas de nouvelle matière ; les deux dernières semaines, entraînement sur tout.
+- **Écoute** : s'exercer l'oreille dès maintenant (l'année prochaine, avec la collègue, il y aura de l'écoute). La prof enseigne la forme écrite correcte, même si l'audio dit autrement.
 
 ## Points faibles
 

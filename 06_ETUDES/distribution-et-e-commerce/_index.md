@@ -7,7 +7,7 @@ prof: C. MEIJER & T. HENRION (noms sur les slides) — l'un des deux est l'ex-co
 etablissement: HELMo — Marketing BAC 1, 2026-2027
 examen: session de janvier (rattrapages en juin, et a priori en août)
 created: 2026-09-17
-updated: 2026-11-13
+updated: 2026-11-21
 tags: [etudes, distribution-et-e-commerce]
 ---
 
@@ -23,6 +23,7 @@ tags: [etudes, distribution-et-e-commerce]
 - `raw/cours/distribution-et-e-commerce/2026-10-09-cours-04-notes-et-transcript.md` — cours 04 : notes de Raji + deux transcripts (pas de nouvelles slides, le cours commente les slides 22-28 de la partie 2.1 : choix du circuit, slide 25, case studies)
 - `raw/cours/distribution-et-e-commerce/2026-11-06-cours-05-notes-et-transcript.md` — cours 05 : deux transcripts + notes de Raji (2.2 les canaux). **Pas de slides 2.2**, et le second transcript est **coupé** en fin de message (limite de longueur) : la fin du cours manque
 - `raw/cours/distribution-et-e-commerce/2026-11-13-cours-06-notes-et-transcript.md` — cours 06 : notes de Raji + un transcript (2.2 suite, le canal Internet). Pas de slides 2.2
+- `raw/cours/distribution-et-e-commerce/2026-11-21-cours-07-notes-et-transcript.md` — cours 07 : notes de Raji + un transcript (2.2 suite, les canaux selon le format). Pas de slides 2.2 ; le transcript s'arrête à la pause, avant l'exercice d'analyse de points de vente
 - ⚠️ Manquent : les slides de la **partie 2.2** (canaux, dont la slide du **transfert de propriété** en rouge, cours 06) et la fin du cours 05 ; les slides de la **partie 1** (3 utilités, 5+1 bons, ATAWADAC, Pareto) et les notes perso de Raji du cours 02 (perdues à la troncature du message)
 
 ## Chapitres
@@ -35,6 +36,7 @@ tags: [etudes, distribution-et-e-commerce]
 | 04 | [[06_ETUDES/distribution-et-e-commerce/04-choix-du-circuit-et-cas-pratiques\|Choisir le bon circuit (2.1.2) — contraintes, indicateurs de gestion, case studies]] | 2026-10-09 | oui (slides 22-28 partie 2.1) + notes + 2 transcripts | 17 |
 | 05 | [[06_ETUDES/distribution-et-e-commerce/05-canaux-de-distribution\|Les canaux de distribution (2.2) — définition, choix, vente assistée, libre-service, vente automatique, grossistes, commerce ambulant, vente à domicile]] | 2026-11-06 | non (pas de slides 2.2) + notes + 2 transcripts, le second coupé | 35 |
 | 06 | [[06_ETUDES/distribution-et-e-commerce/06-le-canal-internet\|Le canal Internet (2.2, suite) — site en son nom, distributeur en ligne, marketplace, transfert de propriété, B2B/B2C/C2C, avantages de l'intermédiaire, application, commerce d'intention et de découverte, influenceur = promotion, tracking]] | 2026-11-13 | non (pas de slides 2.2) + notes + 1 transcript | 28 |
+| 07 | [[06_ETUDES/distribution-et-e-commerce/07-canaux-selon-le-format\|Les canaux selon le format (2.2, suite) — commerce de proximité et zone de chalandise, supérette, supermarché, hypermarché, hard discount, grand magasin vs centre commercial, magasin populaire (Walmart), grande surface spécialisée, hyper spécialiste]] | 2026-11-21 | non (pas de slides 2.2) + notes + 1 transcript | 48 |
 
 ## Ce que le prof attend
 
@@ -50,7 +52,7 @@ tags: [etudes, distribution-et-e-commerce]
 
 **Programme du quadrimestre — 6 parties** (table des matières des slides, confirmée le 2026-09-25) :
 1. Introduction à la distribution ← cours 01 · 1.2 typologie de produit ← cours 02
-2. Circuits & canaux de distribution ← cours 02 (2.1 circuits) · 2.2 canaux ← cours 05 et 06 (canal Internet) · 2.3 multi-canal, cross-canal, omnicanal
+2. Circuits & canaux de distribution ← cours 02 (2.1 circuits) · 2.2 canaux ← cours 05 et 06 (méthode de vente, dont le canal Internet) et 07 (format) · 2.3 multi-canal, cross-canal, omnicanal
 3. Fonctions de la distribution
 4. Modes de distribution
 5. Stratégies de distribution
@@ -67,6 +69,12 @@ tags: [etudes, distribution-et-e-commerce]
 **Ce qui rapporte des points (cours 06) :** les avantages de passer par un intermédiaire en ligne — infrastructure existante, **visibilité**, **confiance** qui se répercute sur la marque. Le prof l'a dit : « typiquement, ça, c'est une réponse qui rapporte des points à un examen ».
 
 **Deux pièges du cours 06 :** « sur Amazon, il y a deux possibilités, retenez-le bien » — distributeur en son nom (il achète) ou marketplace (jamais propriétaire, commission). Et un influenceur avec un lien, c'est de la **promotion**, pas de la distribution.
+
+**Format d'examen précisé (cours 07) :** une partie QCM + une partie questions ouvertes, mélange de **restitution** (« décrivez les caractéristiques du libre-service ») et d'**exercices** similaires à ceux du cours (analyse de points de vente). ⚠️ Possible pénalité au QCM (« si vous répondez mal, vous perdez » — à lui demander). ⚠️ Faut-il connaître les m² des formats ? Pas clair : les retenir par sécurité.
+
+**La justification vaut plus que la réponse (cours 07) :** question type « quel format pour vendre des lave-vaisselle ? » → **grande surface spécialisée** (pas « libre-service », qui est une méthode). Sur 5 points, peut-être 1 pour la réponse, le reste pour la justification.
+
+**Classer un format = cocher la liste des caractéristiques (cours 07) :** « à partir du moment où on matche plus de cases d'un format que d'un autre, on s'apparente à ce format ». Bio-Planet = supermarché (différenciation), pas hyper spécialiste. Et **méthode et format se croisent** : ne jamais répondre une méthode quand on demande un format.
 
 **Vidéo à regarder (cours 05) :** une petite vidéo sur les mécanismes du parcours en magasin (fonction expérientielle). Lien en ligne, dans le PDF ; si le lien ne marche pas, le prévenir.
 

@@ -7,7 +7,7 @@ etablissement: HELMo — Campus Guillemins, BLOC 1 Marketing 2026-2027
 prof: titulaire du cours 01 (enseignant à temps partiel, a déjà donné le cours l'an dernier) + ⚠️ une seconde enseignante pour la suite (nom brouillé dans le transcript : « Madame Spney » / « Madame Curban » / « Katia Ur » — à confirmer)
 examen: janvier (Q1). Réussi = dispensé pour l'année. Sinon juin, puis août.
 created: 2026-09-17
-updated: 2026-11-13
+updated: 2026-11-21
 tags: [etudes, statistiques]
 ---
 
@@ -26,12 +26,13 @@ tags: [etudes, statistiques]
 | 03 | [[06_ETUDES/statistiques/03-la-mediane-brute-discrete-continue\|La médiane : brute, discrète, continue (interpolation)]] | 2026-10-01 | oui (syllabus p. 31-36) | 8 |
 | 04 | [[06_ETUDES/statistiques/04-la-moyenne-arithmetique\|La moyenne arithmétique : brute, discrète, continue · quel graphique pour quel paramètre]] | 2026-11-05 | oui (syllabus Ch. I § 3 + tableau de synthèse) | 7 |
 | 05 | [[06_ETUDES/statistiques/05-exercice-type-examen-sms\|Exercice type examen : tous les paramètres sur une variable discrète (SMS)]] | 2026-11-13 | non (feuille d'exercice non transmise) | 8 |
+| 06 | [[06_ETUDES/statistiques/06-exercice-continu-mediane-et-d7\|Exercice sur une variable continue (n = 518) : fréquences, médiane par interpolation, D7]] | 2026-11-21 | non (feuille d'exercice non transmise) | 8 |
 
 ## Programme du Q1 (table des matières du syllabus)
 
 **PARTIE 1 — Statistique descriptive**
 1. Introduction à la statistique : I Généralités · II Présentation des résultats ← **cours 01** (I, II.1-II.2) · **cours 02** (II.3 à VI : classes, séries distribuées, exercices III.1-III.2, graphiques, pièges)
-2. Chapitre I — Les paramètres de l'ordre de grandeur (médiane, quartiles/déciles/centiles, mode, moyennes arithmétique / géométrique / pondérée / quadratique) ← **cours 02** : médiane, série brute + série discrète · **cours 03** (l'enseignante) : médiane reprise en entier — brute, discrète, continue par interpolation, détermination graphique, propriété. ⚠️ quartiles / déciles / centiles et mode : vus en classe entre le cours 03 et le cours 04, **pas déposés** (le cours 04 ne fait que rappeler le mode). · **cours 04** (2026-11-05) : moyenne arithmétique (brute, discrète, continue), graphique, propriété Σ(xᵢ − x̄) = 0. Reste à voir : relation Mé / Mo / x̄ (peut-être entamée), moyennes géométrique / pondérée / quadratique. · **cours 05** (2026-11-13) : exercice type examen sur une variable discrète (nombre de SMS, n = 150) : médiane, décile D7, seuil des 60 % du haut, mode, moyenne. ⚠️ feuille d'exercice manquante : tableau incomplet, mode et moyenne non captés.
+2. Chapitre I — Les paramètres de l'ordre de grandeur (médiane, quartiles/déciles/centiles, mode, moyennes arithmétique / géométrique / pondérée / quadratique) ← **cours 02** : médiane, série brute + série discrète · **cours 03** (l'enseignante) : médiane reprise en entier — brute, discrète, continue par interpolation, détermination graphique, propriété. ⚠️ quartiles / déciles / centiles et mode : vus en classe entre le cours 03 et le cours 04, **pas déposés** (le cours 04 ne fait que rappeler le mode). · **cours 04** (2026-11-05) : moyenne arithmétique (brute, discrète, continue), graphique, propriété Σ(xᵢ − x̄) = 0. Reste à voir : relation Mé / Mo / x̄ (peut-être entamée), moyennes géométrique / pondérée / quadratique. · **cours 05** (2026-11-13) : exercice type examen sur une variable discrète (nombre de SMS, n = 150) : médiane, décile D7, seuil des 60 % du haut, mode, moyenne. ⚠️ feuille d'exercice manquante : tableau incomplet, mode et moyenne non captés. · **cours 06** (déposé le 2026-11-21, date du cours non donnée) : même exercice en **variable continue** (un taux, n = 518) : fᵢ, médiane par interpolation (≈ 0,39), décile D7 (≈ 0,49, calcul refait), longueur de référence. ⚠️ feuille manquante : seules deux classes connues, mode et moyenne non captés.
 3. Chapitre II — Les paramètres de la dispersion (étendue, étendue réduite, interquartile, écart moyen, variance et écart-type, coefficient de variation, boîtes à moustaches)
 
 **PARTIE 2 — Statistique stochastique** (Q2)
