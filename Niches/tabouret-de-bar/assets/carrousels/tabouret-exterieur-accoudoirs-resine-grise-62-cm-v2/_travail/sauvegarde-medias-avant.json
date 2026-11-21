@@ -1,0 +1,88 @@
+{
+ "produit": "gid://shopify/Product/16373542781253",
+ "handle": "tabouret-de-bar-exterieur-accoudoirs-resine-grise-62-cm",
+ "date": "2026-11-22 00:09",
+ "medias": [
+  {
+   "id": "gid://shopify/MediaImage/76205519700293",
+   "alt": "Tabouret de bar d'extérieur à accoudoirs en résine grise sur fond blanc",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-exterieur-accoudoirs-resine-grise-62-cm-01-cover-fond-blanc.jpg?v=1794667457"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76205519733061",
+   "alt": "Tabouret de bar d'extérieur à accoudoirs devant un bar",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-exterieur-accoudoirs-resine-grise-62-cm-02-ilot-matin.jpg?v=1794667457"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76205519765829",
+   "alt": "Tabouret de bar d'extérieur en résine grise, assise à 62 cm",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-exterieur-accoudoirs-resine-grise-62-cm-03-hauteur.jpg?v=1794667457"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76205519798597",
+   "alt": "Gros plan sur les lattes en résine grise du tabouret de bar d'extérieur",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-exterieur-accoudoirs-resine-grise-62-cm-04-macro-matiere.jpg?v=1794667458"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76205519831365",
+   "alt": "Pieds et repose-pieds à lattes du tabouret de bar d'extérieur",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-exterieur-accoudoirs-resine-grise-62-cm-05-tenue.jpg?v=1794667458"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76205519864133",
+   "alt": "Tabouret de bar d'extérieur avec accoudoirs et repose-pieds",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-exterieur-accoudoirs-resine-grise-62-cm-06-confort.jpg?v=1794667458"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76205519896901",
+   "alt": "Haut dossier à lattes du tabouret de bar d'extérieur",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-exterieur-accoudoirs-resine-grise-62-cm-07-dossier.jpg?v=1794667457"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76205519929669",
+   "alt": "Cotes du tabouret de bar d'extérieur à accoudoirs",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-exterieur-accoudoirs-resine-grise-62-cm-08-cotes.jpg?v=1794667457"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76205519962437",
+   "alt": "Avis client, tabouret de bar velours marron",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-exterieur-accoudoirs-resine-grise-62-cm-09-avis-client.jpg?v=1794667457"
+   }
+  }
+ ]
+}
