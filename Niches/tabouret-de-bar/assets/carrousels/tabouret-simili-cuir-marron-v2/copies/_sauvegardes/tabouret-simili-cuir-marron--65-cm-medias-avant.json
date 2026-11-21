@@ -1,0 +1,97 @@
+{
+ "produit": "gid://shopify/Product/16373524889925",
+ "handle": "tabouret-de-bar-65-cm-simili-cuir-cognac",
+ "date": "2026-11-21 19:30",
+ "medias": [
+  {
+   "id": "gid://shopify/MediaImage/76169932865861",
+   "alt": "Lot de 2 chaises de bar en simili cuir marron sur fond blanc",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-12T23:09:00Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-simili-cuir-marron-65-cm-lot-de-2-01-cover-fond-blanc.jpg?v=1794524942"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76169932898629",
+   "alt": "Quatre chaises de bar simili cuir marron devant un îlot de cuisine",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-12T23:09:00Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-simili-cuir-marron-65-cm-lot-de-2-02-ilot-matin.jpg?v=1794524942"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76169932931397",
+   "alt": "Chaise de bar simili cuir, assise à 66,5 cm pour îlot de 90 à 95 cm",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-12T23:09:00Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-simili-cuir-marron-65-cm-lot-de-2-03-hauteur.jpg?v=1794524942"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76169932964165",
+   "alt": "Simili cuir cognac du chaise de bar nettoyé à l'éponge",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-12T23:09:00Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-simili-cuir-marron-65-cm-lot-de-2-04-macro-simili.jpg?v=1794524942"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76169932996933",
+   "alt": "Pieds en acier et patins du chaise de bar, 150 kg",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-12T23:09:00Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-simili-cuir-marron-65-cm-lot-de-2-05-tient-150-kg.jpg?v=1794524942"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76169933029701",
+   "alt": "Chaise de bar simili cuir avec dossier capitonné et repose-pieds",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-12T23:09:00Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-simili-cuir-marron-65-cm-lot-de-2-06-confort.jpg?v=1794524942"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76169933062469",
+   "alt": "Dossier capitonné du chaise de bar simili cuir",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-12T23:09:00Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-simili-cuir-marron-65-cm-lot-de-2-07-dossier.jpg?v=1794524942"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76169933095237",
+   "alt": "Cotes du chaise de bar simili cuir marron",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-12T23:09:00Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-simili-cuir-marron-65-cm-lot-de-2-08-cotes.jpg?v=1794524942"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76169933128005",
+   "alt": "Avis client, chaise de bar velours marron",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-12T23:09:00Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-simili-cuir-marron-65-cm-lot-de-2-09-avis-client.jpg?v=1794524942"
+   }
+  }
+ ]
+}
