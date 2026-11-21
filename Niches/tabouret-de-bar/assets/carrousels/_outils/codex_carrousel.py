@@ -13,7 +13,7 @@ Références jointes (convention du lot, comme les generer_codex.sh du Mac) :
   - 04-macro-* : refs/6-* puis refs/2-* ;
   - --refs nom=a,b remplace la liste pour ce nom (chemins relatifs au dossier du carrousel).
 Sorties : 03-cotes-base et 12-fond-avis vont dans _travail/, les autres à la racine du carrousel.
-Garde-temps de 7 min par essai, une relance. Quota atteint (« usage limit ») : bascule sur l'autre compte.
+Garde-temps de 10 min par essai (7 min jusqu au 21-11 : trop court le soir), une relance. Quota atteint (« usage limit ») : bascule sur l'autre compte.
 Compte 1 = ~/.codex, compte 2 = ~/.codex-compte2 (CODEX_HOME). Code de sortie 3 si les deux comptes sont à sec.
 """
 from __future__ import annotations
@@ -82,7 +82,7 @@ def generer(d: Path, nom: str, forcees: dict[str, list[str]]) -> str:
             p = subprocess.Popen(["bash", CLI.as_posix(), tmp.as_posix(), f"prompts/{nom}.txt", *refs],
                                  cwd=d, env=env, stdout=out, stderr=subprocess.STDOUT)
             try:
-                code = p.wait(timeout=420)
+                code = p.wait(timeout=600)
             except subprocess.TimeoutExpired:
                 tuer(p)
                 code = 124
