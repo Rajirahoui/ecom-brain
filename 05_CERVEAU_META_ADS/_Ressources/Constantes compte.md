@@ -34,5 +34,9 @@ Hypothèses : client en France (TVA 20 % incluse dans le prix affiché, régime 
 
 Grille Qamar (061) : 1,3 top · 1,4-1,5 ça va · 1,5-1,6 élevé · ~2 trop haut, sauf si la preuve scale à ce niveau. ✅ Taxe UE de 3 €/colis **incluse** dans les 10,30 € (confirmé par Raji le 21/11).
 
+### Tracking Tildane — vérifié le 2026-11-21 (Gestionnaire d'évènements)
+Pixel « Tildane Pixel » 1112450508168555, propriétaire BM Tildane, créé par Red Pro le 11/11, partagé avec le compte pub 979626014755647, catégorie aucune. Intégrations : **API Conversions • Pixel Meta** via l'app Shopify « Facebook & Instagram » (partage Maximum, vidéo 057). Diagnostics : aucun problème. Domaine tildane.com : **non vérifié** dans le BM. Correspondance automatique avancée sur le site : **désactivée**. Bannière cookies Shopify active (consentement requis BE/FR) : le pixel navigateur ne part qu'après acceptation.
+⚠️ Ne jamais tester le pixel depuis le PC de Raji : son logiciel de protection bloque `fbevents.js` et la bannière cookies dans Chrome. Tester depuis un téléphone en 4G.
+
 ### Préréglage de colonnes « Qamar KPI » (vidéo 062) — créé le 2026-11-21
 Préréglage id `1778753856547514` (compte Tildane). Ordre : Diffusion · Nom de l'ensemble de publicités · Budget · CPM · CTR (lien) · **Hook rate 3 secs** (indicateur personnalisé = lectures vidéo 3 s ÷ impressions, format %) · CPC (lien) · Coût/ajout au panier · Coût/paiement initié · Coût/achat · ROAS des achats · Valeur de conversion des achats · Montant dépensé · Achats.
