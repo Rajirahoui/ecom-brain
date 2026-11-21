@@ -1,0 +1,88 @@
+{
+ "produit": "gid://shopify/Product/16374013264197",
+ "handle": "tabouret-de-bar-simili-bordeaux-pied-dore-reglable-lot-de-2",
+ "date": "2026-11-22 00:47",
+ "medias": [
+  {
+   "id": "gid://shopify/MediaImage/76207368536389",
+   "alt": "Lot de 2 tabourets de bar en simili cuir bordeaux à pied doré sur fond blanc",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-simili-bordeaux-pied-dore-reglable-lot-de-2-01-cover-fond-blanc.jpg?v=1794684221"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76207368569157",
+   "alt": "Quatre tabourets de bar bordeaux et dorés devant un îlot",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-simili-bordeaux-pied-dore-reglable-lot-de-2-02-ilot-matin.jpg?v=1794684221"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76207368601925",
+   "alt": "Tabouret de bar bordeaux réglable en hauteur",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-simili-bordeaux-pied-dore-reglable-lot-de-2-03-hauteur.jpg?v=1794684221"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76207368634693",
+   "alt": "Gros plan sur le simili cuir bordeaux du dossier",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-simili-bordeaux-pied-dore-reglable-lot-de-2-04-macro-matiere.jpg?v=1794684221"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76207368667461",
+   "alt": "Pied doré, manette et repose-pieds du tabouret de bar bordeaux",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-simili-bordeaux-pied-dore-reglable-lot-de-2-05-tenue.jpg?v=1794684221"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76207368700229",
+   "alt": "Tabouret de bar bordeaux avec dossier enveloppant et repose-pieds doré",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-simili-bordeaux-pied-dore-reglable-lot-de-2-06-confort.jpg?v=1794684221"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76207368732997",
+   "alt": "Dossier enveloppant du tabouret de bar bordeaux",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-simili-bordeaux-pied-dore-reglable-lot-de-2-07-dossier.jpg?v=1794684221"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76207368765765",
+   "alt": "Cotes du tabouret de bar bordeaux et doré",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-simili-bordeaux-pied-dore-reglable-lot-de-2-08-cotes.jpg?v=1794684221"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76207368798533",
+   "alt": "Avis client, tabouret de bar velours marron",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-simili-bordeaux-pied-dore-reglable-lot-de-2-09-avis-client.jpg?v=1794684222"
+   }
+  }
+ ]
+}

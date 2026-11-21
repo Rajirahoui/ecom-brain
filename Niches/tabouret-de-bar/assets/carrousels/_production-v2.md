@@ -94,7 +94,7 @@ Les 10 produits en brouillon sur la boutique (créés le 14-11, carrousel v1 de 
 | B3 | `tabouret-lin-gris-accoudoirs-bois-80-cm` | 603746419486250 | 16374019686725 | D27 | sur la fiche, brouillon (2026-11-21, PC), 12 médias vérifiés |
 | B4 | `tabouret-pliant-bambou-61-cm` | 606906374557235 | 16373497037125 | D24 | sur la fiche, brouillon (2026-11-22, PC), 12 médias vérifiés |
 | B5 | `tabouret-pliant-simili-bleu-62-cm-lot-4` | 609603144261114 | 16373588132165 | D25 | sur la fiche, brouillon (2026-11-22, PC), 12 médias vérifiés |
-| B6 | `tabouret-simili-bordeaux-pied-dore-reglable` | 609305449307373 | 16374013264197 | D1 | à faire |
+| B6 | `tabouret-simili-bordeaux-pied-dore-reglable` | 609305449307373 | 16374013264197 | D1 | sur la fiche, brouillon (2026-11-22, PC), 12 médias vérifiés |
 | B7 | `tabouret-simili-noir-pieds-dores` | 604251329790160 | 16373799551301 | D26 | à faire |
 | B8 | `tabouret-velours-accoudoirs-terracotta-gris-beige-lot-4` | 609759910532581 | 16373797978437 | D4 | à faire |
 | B9 | `tabouret-velours-tresse-bleu-dore` | 604165178808964 | 16373668675909 | D3 | à faire |
