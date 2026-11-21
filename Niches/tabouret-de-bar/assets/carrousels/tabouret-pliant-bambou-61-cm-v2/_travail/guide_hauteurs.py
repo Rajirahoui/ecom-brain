@@ -1,16 +1,7 @@
-# Guide « quelle hauteur d'assise » pour le tabouret de bar transparent à pieds noirs, assise FIXE à 65 cm (Temu 609855205152024).
-# Fait sur le PC le 18-11. Copie de ../../tabouret-cannage-rotin-bois-66-cm-v2/_travail/guide_hauteurs.py (version du Mac), cas « hauteur fixe »
-# du brief du 17-11 : un seul panneau, recentré sur la planche, celui du plan qui va avec l'assise. 65 cm + 25 à 30 cm = un plan de 90 à 95 cm.
-# Panneau « Îlot de cuisine, plan de 90 à 95 cm » : le plan conseillé de la fiche (fiches-produits/tabouret-transparent-pieds-noirs-65-cm.json,
-# « Plan conseillé|90 à 95 cm »), pour que la page ne dise pas deux choses. Comptoir dessiné à 92 cm (27 cm d'écart, au milieu de la règle).
-# Pas de table haute de 105 cm (40 cm d'écart).
-# Silhouette = masque de 06-profil.png, entière (pas de vérin à raccourcir). Panneau de 612 px, comme le scandinave.
+# Guide « quelle hauteur d'assise » du tabouret pliant en bambou (Temu 606906374557235), assise FIXE à 61 cm, sans dossier
+# (estimée sur photo, fiche : « Plan conseillé|85 à 90 cm »). PC, 21-11. Copie du guide du chenille terracotta (PC, 18-11) :
+# un seul panneau, îlot dessiné à 88 cm. Silhouette = masque de _travail/06-profil-brut.png.
 #
-# Masque : remplissage du fond depuis les coins, plus des points pris dans le fond enfermé (entre les pieds, le repose-pieds et l'assise) ;
-# près du sol, seuls le bois saturé et les patins noirs sont gardés (pas l'ombre portée grise).
-#
-# Usage : [MASQUE=1] python3 guide_hauteurs.py <polices> <06-profil.png> <05-guide-hauteurs.png> <SOL> <SEAT> [x,y;x,y… points du fond enfermé] [seuil]
-#   SOL  = y du bas des pieds sur 06-profil.png ; SEAT = y du dessus de l'assise (coussin) sur 06-profil.png.
 import sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 FONTS = sys.argv[1]; SRC = sys.argv[2]; OUT = sys.argv[3]
@@ -93,8 +84,8 @@ def panneau(x0, x1, plan_cm, assise_cm, txt_assise, txt_plan, titre, sous_titre)
 
 # Un seul panneau, recentré : largeur des panneaux du gris (552 px) plus 60 px, comme le scandinave et l'industriel.
 LP = 612; X0 = (S - LP) // 2
-panneau(X0, X0 + LP, 92, 65, '65 cm', '90 à 95 cm', 'Îlot de cuisine', "plan de 90 à 95 cm")
-centre('Assise fixe à 65 cm : pour un plan de 90 à 95 cm.', 1030, D(28, 'Medium'))
+panneau(X0, X0 + LP, 88, 61, '61 cm', '85 à 90 cm', 'Îlot de cuisine', "plan de 85 à 90 cm")
+centre("Assise fixe à 61 cm : pour un plan de 85 à 90 cm.", 1030, D(28, 'Medium'))
 # logo de la boutique, comme dans l'en-tête du thème (.logo2) : LE / Tabouret / DE BAR
 def espace(txt, f, y, track):
     w = sum(d.textlength(c, font=f) for c in txt) + track * (len(txt) - 1); x = (S - w) / 2
