@@ -1,0 +1,264 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "hero": {
+      "type": "tdn-hero",
+      "settings": {
+        "kicker": "Lumière & jeu",
+        "ligne_1": "ÉCRAN",
+        "ligne_2": "ÉTEINT.",
+        "accroche": "Plus de place pour le jeu.",
+        "bouton": "Découvrir les jouets",
+        "bouton_lien": "#produits",
+        "lien_texte": "Comment nous choisissons nos jouets",
+        "lien_url": "/pages/notre-histoire",
+        "puces": "Jeu sans écran\nApprendre en jouant\nPaiement sécurisé",
+        "images": "tdn-g01.jpg, tdn-g03.jpg, tdn-g05.jpg",
+        "lien_images": "/products/ardoise-lumineuse-led-12-feutres",
+        "alt_images": "Ardoise lumineuse LED Tildane et ses feutres"
+      }
+    },
+    "bande": {
+      "type": "tdn-bande",
+      "settings": {
+        "texte": "Petits moments. Grand jeu."
+      }
+    },
+    "puces": {
+      "type": "tdn-puces",
+      "settings": {},
+      "blocks": {
+        "b1": {
+          "type": "puce",
+          "settings": {
+            "texte": "Jeu sans écran"
+          }
+        },
+        "b2": {
+          "type": "puce",
+          "settings": {
+            "texte": "Objectifs d'apprentissage clairs"
+          }
+        },
+        "b3": {
+          "type": "puce",
+          "settings": {
+            "texte": "Plusieurs niveaux de difficulté"
+          }
+        },
+        "b4": {
+          "type": "puce",
+          "settings": {
+            "texte": "Pour les enfants de 3 à 12 ans"
+          }
+        }
+      },
+      "block_order": [
+        "b1",
+        "b2",
+        "b3",
+        "b4"
+      ]
+    },
+    "produits": {
+      "type": "tdn-produits",
+      "settings": {
+        "kicker": "Jouets sélectionnés",
+        "titre": "Trouvez votre prochain jeu",
+        "texte": "Des jouets qui invitent l'enfant à construire, tester, dessiner et résoudre des problèmes à sa façon."
+      },
+      "blocks": {
+        "b1": {
+          "type": "carte",
+          "settings": {
+            "produit": "ardoise-lumineuse-led",
+            "image": "tdn-g01.jpg",
+            "prix_texte": "À partir de 39,90 €",
+            "lien": "/products/ardoise-lumineuse-led",
+            "age": "3-12 ans",
+            "surtitre": "Lumière, couleurs et créativité",
+            "titre": "Tildane Ardoise lumineuse – dessine, écris et illumine",
+            "texte": "Dessinez, écrivez et jouez avec la lumière sur une ardoise réutilisable encore et encore."
+          }
+        }
+      },
+      "block_order": [
+        "b1"
+      ]
+    },
+    "stim": {
+      "type": "tdn-stem",
+      "settings": {
+        "kicker": "Apprendre en jouant",
+        "titre": "Que veut dire STIM ?",
+        "texte": "STIM réunit quatre domaines qui aident les enfants à comprendre comment le monde fonctionne. Chez Tildane, on apprend en explorant librement, avec des défis concrets et la joie d'y arriver.",
+        "lien_texte": "Notre façon de choisir",
+        "lien_url": "/pages/notre-histoire"
+      },
+      "blocks": {
+        "b1": {
+          "type": "carte",
+          "settings": {
+            "lettre": "S",
+            "titre": "Sciences",
+            "texte": "Observer, s'étonner et tester ce qui se passe."
+          }
+        },
+        "b2": {
+          "type": "carte",
+          "settings": {
+            "lettre": "T",
+            "titre": "Technologie",
+            "texte": "Comprendre les systèmes, les étapes et le fonctionnement des choses."
+          }
+        },
+        "b3": {
+          "type": "carte",
+          "settings": {
+            "lettre": "I",
+            "titre": "Ingénierie",
+            "texte": "Construire, améliorer et trouver des solutions qui tiennent."
+          }
+        },
+        "b4": {
+          "type": "carte",
+          "settings": {
+            "lettre": "M",
+            "titre": "Mathématiques",
+            "texte": "Découvrir les motifs, les formes, les tailles et les directions."
+          }
+        }
+      },
+      "block_order": [
+        "b1",
+        "b2",
+        "b3",
+        "b4"
+      ]
+    },
+    "principes": {
+      "type": "tdn-principes",
+      "settings": {
+        "kicker": "Nos principes",
+        "titre": "Quatre exigences pour chaque jouet Tildane."
+      },
+      "blocks": {
+        "b1": {
+          "type": "principe",
+          "settings": {
+            "titre": "Jeu ouvert",
+            "texte": "Le jouet a plus d'une solution et laisse de la place aux idées de l'enfant."
+          }
+        },
+        "b2": {
+          "type": "principe",
+          "settings": {
+            "titre": "L'erreur fait partie du jeu",
+            "texte": "L'enfant peut essayer, ajuster et recommencer sans que le jouet décide à sa place."
+          }
+        },
+        "b3": {
+          "type": "principe",
+          "settings": {
+            "titre": "Sans écran",
+            "texte": "L'attention va à la matière, au défi et à ce que l'enfant crée lui-même."
+          }
+        },
+        "b4": {
+          "type": "principe",
+          "settings": {
+            "titre": "Le bon niveau",
+            "texte": "Facile à prendre en main, avec assez de profondeur pour grandir avec l'enfant."
+          }
+        }
+      },
+      "block_order": [
+        "b1",
+        "b2",
+        "b3",
+        "b4"
+      ]
+    },
+    "apropos": {
+      "type": "tdn-apropos",
+      "settings": {
+        "kicker": "À propos de Tildane",
+        "titre": "Nous choisissons des jouets qui ont un vrai rôle.",
+        "texte": "<p>Tildane part d'une question simple : pourquoi tant de jouets éducatifs sont-ils soit ennuyeux, soit un écran sous une autre forme ?</p><p>Nous vous aidons à trouver des jouets que les enfants utilisent vraiment, et qui font travailler la curiosité, la patience et la résolution de problèmes.</p>",
+        "bouton": "Lire notre histoire",
+        "lien": "/pages/notre-histoire"
+      }
+    },
+    "faq": {
+      "type": "tdn-faq",
+      "settings": {
+        "fond": "creme",
+        "kicker": "Questions fréquentes",
+        "titre": "Bon à savoir avant de choisir.",
+        "texte": "Vous ne trouvez pas la réponse ? Écrivez-nous, nous sommes là pour vous aider."
+      },
+      "blocks": {
+        "b1": {
+          "type": "question",
+          "settings": {
+            "question": "Qu'est-ce qu'un jouet STIM ?",
+            "reponse": "<p>STIM veut dire sciences, technologie, ingénierie et mathématiques. Ces jouets font découvrir ces matières en construisant, en testant, en repérant des motifs et en résolvant des problèmes.</p>"
+          }
+        },
+        "b2": {
+          "type": "question",
+          "settings": {
+            "question": "Comment choisir le bon jouet ?",
+            "reponse": "<p>Partez de l'âge et des goûts de l'enfant. Sur chaque fiche, nous indiquons l'âge conseillé, ce que l'enfant travaille et comment le jouet s'utilise à différents niveaux.</p>"
+          }
+        },
+        "b3": {
+          "type": "question",
+          "settings": {
+            "question": "Les jouets sont-ils sans écran ?",
+            "reponse": "<p>Oui. Tildane choisit des jouets que l'enfant utilise avec ses mains et sa tête, sans application ni écran.</p>"
+          }
+        },
+        "b4": {
+          "type": "question",
+          "settings": {
+            "question": "Sous quel délai expédiez-vous ?",
+            "reponse": "<p>Votre commande est expédiée sous 2 jours, puis livrée en 2 à 4 jours. La livraison est gratuite et suivie : vous recevez le numéro de suivi par e-mail dès l'expédition.</p>"
+          }
+        },
+        "b5": {
+          "type": "question",
+          "settings": {
+            "question": "Comment vous contacter ?",
+            "reponse": "<p>Écrivez-nous à contact@tildane.com. Nous répondons volontiers à vos questions sur les produits ou sur votre commande.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5"
+      ]
+    }
+  },
+  "order": [
+    "hero",
+    "bande",
+    "puces",
+    "produits",
+    "stim",
+    "principes",
+    "apropos",
+    "faq"
+  ]
+}

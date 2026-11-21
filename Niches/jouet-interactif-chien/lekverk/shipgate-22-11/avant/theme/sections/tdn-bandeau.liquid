@@ -1,0 +1,15 @@
+<div class="tdn tdn-bandeau tdn-fond-creme">
+  <div class="tdn-shell tdn-bandeau__inner">
+    <p class="tdn-bandeau__titre">{{ section.settings.titre }}<span aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" style="display:block" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M12 2.5v19M2.5 12h19M5.3 5.3l13.4 13.4M18.7 5.3L5.3 18.7"/></svg></span></p>
+    <p class="tdn-bandeau__texte">{{ section.settings.texte }}</p>
+  </div>
+</div>
+{% schema %}
+{
+  "name": "Tildane · Bandeau",
+  "settings": [
+    { "type": "text", "id": "titre", "label": "Titre (pastille noire)" },
+    { "type": "text", "id": "texte", "label": "Texte à droite" }
+  ]
+}
+{% endschema %}

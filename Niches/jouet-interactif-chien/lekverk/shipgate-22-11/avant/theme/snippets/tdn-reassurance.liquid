@@ -1,0 +1,46 @@
+{%- comment -%}
+  Réassurance (Raji, 17/11) : fiche produit (sous « Paiement sécurisé ») et panier (tiroir + page, sous « Paiement »).
+  Uniquement des faits vérifiés le 17/11 :
+  - livraison gratuite France et Belgique : tarifs Standard 0 € (17/11) et politique d'expédition ;
+  - service client du lundi au vendredi, 9 h-18 h : page Contact ;
+  - garantie 30 jours, retours gratuits : politique de retour (passée à 30 jours le 17/11), « les frais d'expédition du retour sont à notre charge » ;
+  - paiement sécurisé : paiement Shopify (Shop Pay, Apple Pay, Google Pay, cartes).
+  Changer un fait ici = le changer aussi dans la politique ou les réglages de la boutique.
+  @param mode : 'fiche' (grille 2 × 2, lien vers les avis) ou 'panier' (liste compacte)
+{%- endcomment -%}
+{%- liquid
+  assign m = mode | default: 'panier'
+  assign lien_avis = ''
+  if m == 'fiche'
+    assign lien_avis = '#avis-tildane'
+  endif
+-%}
+<ul class="tdn-rea tdn-rea--{{ m }}" role="list">
+  <li>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7zM6.5 18.5a1.5 1.5 0 1 0 0-.01M17.5 18.5a1.5 1.5 0 1 0 0-.01"/></svg>
+    <span><strong>Livraison gratuite</strong></span>
+  </li>
+  <li>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4"/></svg>
+    <span><strong>Garantie 30 jours</strong>, retours gratuits</span>
+  </li>
+  <li>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 10V8a6 6 0 0 1 12 0v2M5 10h14v10H5zM12 14v3"/></svg>
+    <span><strong>Paiement sécurisé</strong></span>
+  </li>
+  <li>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13v-1a8 8 0 0 1 16 0v1M4 13h3v5H4zM17 13h3v5h-3zM20 18a3 3 0 0 1-3 3h-3"/></svg>
+    <span><strong>Service client</strong> du lundi au vendredi</span>
+  </li>
+</ul>
+<style>
+  .tdn-rea{list-style:none;margin:0;padding:0;display:grid;gap:10px;font-family:inherit;color:#171717}
+  .tdn-rea li{display:flex;align-items:center;gap:10px;font-size:13.5px;line-height:1.35;margin:0}
+  .tdn-rea svg{flex:none;width:20px;height:20px;fill:none;stroke:#315e49;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .tdn-rea strong{font-weight:700}
+  .tdn-rea a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+  .tdn-rea--fiche{grid-template-columns:1fr 1fr;gap:12px 16px;margin:16px 0 4px;padding:16px 18px;background:#F3EBDD;border-radius:12px}
+  .tdn-rea--panier{width:100%;box-sizing:border-box;margin-top:14px;padding:14px 16px;background:#F1F4EE;border:1px solid #d6e0d7;border-radius:10px;gap:8px}
+  .tdn-rea--panier li{font-size:12.5px}
+  @media(max-width:600px){.tdn-rea--fiche{grid-template-columns:1fr}}
+</style>

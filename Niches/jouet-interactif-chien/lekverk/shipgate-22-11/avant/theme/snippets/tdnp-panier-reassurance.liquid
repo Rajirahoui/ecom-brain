@@ -1,0 +1,7 @@
+{%- comment -%}
+  Bas du panier latéral : moyens de paiement actifs, sur une seule ligne de badges de même taille.
+  (La réassurance 2 × 2 a été retirée le 17/11 à la demande de Raji : l'image du haut la donne déjà.)
+{%- endcomment -%}
+<ul class="tdnp-tp-paiements" role="list" aria-label="Moyens de paiement acceptés">
+  {%- for type in shop.enabled_payment_types -%}<li>{{ type | payment_type_svg_tag }}</li>{%- endfor -%}
+</ul>

@@ -1,0 +1,550 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "bandeau": {
+      "type": "tdn-bandeau",
+      "settings": {
+        "titre": "BLACK FRIDAY",
+        "texte": "Petits moments. Grand jeu."
+      }
+    },
+    "main": {
+      "type": "tdn-produit",
+      "settings": {
+        "kicker": "Dessine, écris et illumine",
+        "intro": "Rendez le temps de dessin sans écran un peu plus magique. L'enfant dessine directement sur l'ardoise transparente et voit ses couleurs s'illuminer à la lumière des LED.",
+        "puces": "Une créativité sans écran qui capte l'attention\nDes couleurs qui brillent dès que la lumière s'allume\nOn essuie et on recommence, encore et encore\nLumière LED alimentée par USB",
+        "offre_titre": "Offre Black Friday",
+        "offre_texte": "Choisissez votre formule : les prix ci-dessous sont nos offres Black Friday.",
+        "ajout_titre": "Ajouter 7 feutres en plus",
+        "ajout_texte": "14 feutres au total",
+        "bouton": "Ajouter au panier",
+        "paiement_texte": "Paiement sécurisé avec",
+        "onglet_1": "Informations produit",
+        "onglet_1_texte": "<p>Une ardoise lumineuse transparente et réutilisable qui fait briller dessins et textes. L'enfant dessine directement sur l'ardoise, essuie et recommence.</p><ul><li>Ardoise avec éclairage LED</li><li>7 feutres de couleur effaçables</li><li>Dimensions : 30 × 20 cm</li><li>Câble USB et chiffon fournis</li><li>Âge conseillé : [À VÉRIFIER sur la notice du fournisseur], avec un adulte pour les plus jeunes</li></ul>",
+        "onglet_2": "Livraison",
+        "onglet_2_texte": "<p>Livraison suivie : vous recevez le numéro de suivi par e-mail dès l'expédition. La livraison est offerte dès 70 € d'achat, et les options s'affichent au paiement.</p><p>Garantie 30 jours : retours gratuits sous 30 jours après réception : les frais de retour sont à notre charge. Une question ? contact@tildane.com, du lundi au vendredi de 9 h à 18 h.</p>",
+        "noel_texte": "Pour l'avoir sous le sapin, commandez avant le <strong>jeudi 10 décembre</strong>.",
+        "noel_fin": "2026-12-09",
+        "noel_debut": "2026-11-28",
+        "stock_texte": "Stock limité"
+      },
+      "blocks": {
+        "b1": {
+          "type": "palier",
+          "settings": {
+            "quantite": 1,
+            "titre": "1x Ardoise",
+            "badge": "",
+            "sous_titre": "Un kit complet",
+            "remise": 0,
+            "remise_fixe": 13.3
+          }
+        },
+        "b2": {
+          "type": "palier",
+          "settings": {
+            "quantite": 2,
+            "titre": "2x Ardoises",
+            "badge": "",
+            "sous_titre": "Le plus populaire",
+            "remise": 0,
+            "remise_fixe": 35.5
+          }
+        },
+        "b3": {
+          "type": "palier",
+          "settings": {
+            "quantite": 3,
+            "titre": "3x Ardoises",
+            "badge": "",
+            "sous_titre": "Le plus avantageux",
+            "remise": 0,
+            "remise_fixe": 61.7
+          }
+        }
+      },
+      "block_order": [
+        "b1",
+        "b2",
+        "b3"
+      ]
+    },
+    "histoire": {
+      "type": "tdn-histoire",
+      "settings": {
+        "fond": "creme",
+        "image_gauche": false,
+        "kicker": "Une pause sans écran",
+        "titre": "Une raison lumineuse de poser l'écran.",
+        "texte": "<p>Une feuille de papier finit vite au fond d'un tiroir. Ici, chaque trait s'illumine aussitôt : l'enfant a envie d'essayer d'autres couleurs, d'autres lettres, d'autres idées.</p><p>L'ardoise sert aussi aux petits mots, au planning de la semaine ou à décorer la chambre. Une fois l'idée terminée, on essuie et on recommence.</p>",
+        "image": "tdn-dessin-anime-400.webp",
+        "alt": "Main qui dessine une fleur et un soleil lumineux sur l'ardoise LED"
+      }
+    },
+    "avantages": {
+      "type": "tdn-cartes",
+      "settings": {
+        "fond": "beige",
+        "numeros": true,
+        "kicker": "Un jeu créatif qui a du sens",
+        "titre": "Petites mains. Grandes idées."
+      },
+      "blocks": {
+        "b1": {
+          "type": "carte",
+          "settings": {
+            "titre": "Éveille l'envie de créer",
+            "texte": "La douce lumière LED fait briller chaque trait : dessiner, écrire et inventer ses motifs devient un jeu qui s'illumine."
+          }
+        },
+        "b2": {
+          "type": "carte",
+          "settings": {
+            "titre": "Un jeu qui fait travailler la main",
+            "texte": "En traçant lettres, formes et motifs, l'enfant exerce sa main et sa précision, tout en jouant."
+          }
+        },
+        "b3": {
+          "type": "carte",
+          "settings": {
+            "titre": "Une réussite qui se voit",
+            "texte": "Le trait de feutre devient un dessin qui brille, comme ce dinosaure tout vert : on a envie de finir, de montrer, puis de recommencer."
+          }
+        }
+      },
+      "block_order": [
+        "b1",
+        "b2",
+        "b3"
+      ]
+    },
+    "cadeau": {
+      "type": "tdn-histoire",
+      "settings": {
+        "fond": "beige",
+        "image_gauche": true,
+        "fondu": true,
+        "kicker": "Un cadeau qui sert vraiment",
+        "titre": "Ouvrez. Dessinez. Regardez briller.",
+        "texte": "<p>L'ardoise lumineuse plaît aux enfants qui aiment créer, et aux parents qui veulent plus de moments calmes sans écran à la maison. Les feutres de couleur laissent place à tout, des animaux imaginaires aux petits mots doux.</p>",
+        "image": "tdn-noel-800.webp",
+        "alt": "Ardoise lumineuse avec un dessin « Joyeux Noël » au milieu des cadeaux"
+      }
+    },
+    "contenu_boite": {
+      "type": "tdn-cartes",
+      "settings": {
+        "fond": "creme",
+        "numeros": false,
+        "kicker": "Dans la boîte",
+        "titre": "Tout ce qu'il faut pour commencer."
+      },
+      "blocks": {
+        "b1": {
+          "type": "carte",
+          "settings": {
+            "titre": "Ardoise lumineuse",
+            "texte": "Ardoise en acrylique transparent avec socle lumineux et support."
+          }
+        },
+        "b2": {
+          "type": "carte",
+          "settings": {
+            "titre": "Feutres de couleur",
+            "texte": "7 feutres fournis, faits pour dessiner et écrire nettement sur l'ardoise. Ajoutez-en 7 de plus dans l'offre si vous en voulez davantage."
+          }
+        },
+        "b3": {
+          "type": "carte",
+          "settings": {
+            "titre": "Câble USB et chiffon",
+            "texte": "Branchez la lumière, essuyez l'ardoise et recommencez."
+          }
+        }
+      },
+      "block_order": [
+        "b1",
+        "b2",
+        "b3"
+      ]
+    },
+    "faq": {
+      "type": "tdn-faq",
+      "settings": {
+        "fond": "beige",
+        "kicker": "Questions fréquentes",
+        "titre": "Bon à savoir.",
+        "texte": "Vous ne trouvez pas la réponse ? Écrivez-nous par e-mail."
+      },
+      "blocks": {
+        "b1": {
+          "type": "question",
+          "settings": {
+            "question": "Comment nettoyer l'ardoise ?",
+            "reponse": "<p>Passez le chiffon fourni sur l'ardoise sèche. Si besoin, humidifiez-le légèrement, puis séchez bien l'ardoise.</p>"
+          }
+        },
+        "b2": {
+          "type": "question",
+          "settings": {
+            "question": "L'ardoise est-elle réutilisable ?",
+            "reponse": "<p>Oui. Dessins et textes s'effacent : l'enfant peut créer quelque chose de nouveau aussi souvent qu'il le veut.</p>"
+          }
+        },
+        "b3": {
+          "type": "question",
+          "settings": {
+            "question": "Comment l'ardoise est-elle alimentée ?",
+            "reponse": "<p>Par le câble USB fourni, branché sur un chargeur USB, une batterie externe ou un ordinateur.</p>"
+          }
+        },
+        "b4": {
+          "type": "question",
+          "settings": {
+            "question": "À quoi l'enfant peut-il l'utiliser ?",
+            "reponse": "<p>Dessin libre, lettres à s'entraîner, petits mots, plannings simples et décoration de la chambre.</p>"
+          }
+        },
+        "b5": {
+          "type": "question",
+          "settings": {
+            "question": "À partir de quel âge ?",
+            "reponse": "<p>[À VÉRIFIER] Âge et marquage CE à reprendre de la notice du fournisseur. Pour les plus jeunes, nous conseillons de jouer avec un adulte.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5"
+      ]
+    },
+    "cta": {
+      "type": "tdn-cta",
+      "settings": {
+        "kicker": "Prêt pour plus de jeu créatif ?",
+        "titre": "Offrez-lui son ardoise lumineuse.",
+        "texte": "Dessiner, écrire, effacer et recommencer, encore et encore.",
+        "bouton": "Acheter",
+        "lien": "#tdn-achat"
+      }
+    },
+    "avis": {
+      "type": "tdn-avis",
+      "settings": {
+        "kicker": "Leurs retours au quotidien",
+        "titre": "Avis sur l'ardoise",
+        "bouton": "Écrire un avis",
+        "lien": "#",
+        "n5": 160,
+        "n4": 9,
+        "n3": 3,
+        "n2": 2,
+        "n1": 6,
+        "note_source": "Avis d'acheteurs de cette même ardoise chez notre fabricant, traduits en français. Ci-dessous, une sélection d'avis 5 étoiles ; la note et la répartition portent sur tous les avis.",
+        "plus": "Voir plus d'avis"
+      },
+      "blocks": {
+        "avis_01": {
+          "type": "avis",
+          "settings": {
+            "etoiles": 5,
+            "titre": "Mon fils l'a adorée",
+            "texte": "Je suis très satisfait de l'ardoise lumineuse, c'est un bon achat. Mon fils l'a beaucoup aimée.",
+            "auteur": "A***o",
+            "pays": ""
+          }
+        },
+        "avis_02": {
+          "type": "avis",
+          "settings": {
+            "etoiles": 5,
+            "titre": "Qualité incroyable",
+            "texte": "Envoi rapide, très bon produit et qualité incroyable. Très content ! J'en recommanderai bientôt, c'est une bonne adresse pour les cadeaux. Merci et à bientôt !",
+            "auteur": "s***n",
+            "pays": ""
+          }
+        },
+        "avis_03": {
+          "type": "avis",
+          "settings": {
+            "etoiles": 5,
+            "titre": "Absolument magnifique",
+            "texte": "Absolument magnifique, exactement comme annoncé. J'en achèterai plein d'autres.",
+            "auteur": "U***r",
+            "pays": ""
+          }
+        },
+        "avis_04": {
+          "type": "avis",
+          "settings": {
+            "etoiles": 5,
+            "titre": "Ma fille est ravie",
+            "texte": "Excellent 👌 Ma fille est ravie de son ardoise.",
+            "auteur": "j***r",
+            "pays": ""
+          }
+        },
+        "avis_05": {
+          "type": "avis",
+          "settings": {
+            "etoiles": 5,
+            "titre": "Idéale pour offrir",
+            "texte": "Elle est superbe et parfaite, idéale pour faire un cadeau.",
+            "auteur": "Acheteur anonyme",
+            "pays": ""
+          }
+        },
+        "avis_06": {
+          "type": "avis",
+          "settings": {
+            "etoiles": 5,
+            "titre": "Franchement parfait",
+            "texte": "Franchement parfait rien à dire c’est top et vraiment bonne qualité",
+            "auteur": "a***r",
+            "pays": ""
+          }
+        },
+        "avis_07": {
+          "type": "avis",
+          "settings": {
+            "etoiles": 5,
+            "titre": "Je la rachèterais sans hésiter",
+            "texte": "C'est parfait, je l'ai adorée. Elle est idéale, je la rachèterais sans hésiter.",
+            "auteur": "Acheteur anonyme",
+            "pays": ""
+          }
+        },
+        "avis_08": {
+          "type": "avis",
+          "settings": {
+            "etoiles": 5,
+            "titre": "Ma petite-fille adore",
+            "texte": "parfait merci ma petite fille adore 🥰",
+            "auteur": "A***h",
+            "pays": ""
+          }
+        },
+        "avis_09": {
+          "type": "avis",
+          "settings": {
+            "etoiles": 5,
+            "titre": "Parfaite pour dessiner",
+            "texte": "Un objet très sympa pour dessiner. Bien fini, l'enfant est content.",
+            "auteur": "Acheteur anonyme",
+            "pays": ""
+          }
+        },
+        "avis_10": {
+          "type": "avis",
+          "settings": {
+            "etoiles": 5,
+            "titre": "Comme annoncé",
+            "texte": "Elle fonctionne comme annoncé et la qualité est bonne. Top.",
+            "auteur": "a***r",
+            "pays": ""
+          }
+        },
+        "avis_11": {
+          "type": "avis",
+          "settings": {
+            "etoiles": 5,
+            "titre": "Très bonne qualité",
+            "texte": "Elle est de très bonne qualité.",
+            "auteur": "B***o",
+            "pays": ""
+          }
+        },
+        "avis_12": {
+          "type": "avis",
+          "settings": {
+            "etoiles": 5,
+            "titre": "Pour ma classe",
+            "texte": "Mon élève à besoins particuliers va adorer.",
+            "auteur": "A***k",
+            "pays": ""
+          }
+        },
+        "avis_13": {
+          "type": "avis",
+          "settings": {
+            "etoiles": 5,
+            "titre": "Arrivée intacte",
+            "texte": "Arrivée intacte, livraison rapide. Je recommande !",
+            "auteur": "B***o",
+            "pays": ""
+          }
+        },
+        "avis_14": {
+          "type": "avis",
+          "settings": {
+            "etoiles": 5,
+            "titre": "Parfaite",
+            "texte": "Le produit est parfait et génial, exactement comme décrit.",
+            "auteur": "E***r",
+            "pays": ""
+          }
+        },
+        "avis_15": {
+          "type": "avis",
+          "settings": {
+            "etoiles": 5,
+            "titre": "Très belle",
+            "texte": "Très belle. C'est un cadeau, j'espère qu'elle va lui plaire. Merci, tout est conforme à la description.",
+            "auteur": "Acheteur anonyme",
+            "pays": ""
+          }
+        },
+        "avis_16": {
+          "type": "avis",
+          "settings": {
+            "etoiles": 5,
+            "titre": "Tout fonctionne",
+            "texte": "Ma fils va bien aimer tt fonctionne et livraison rapide",
+            "auteur": "P***e",
+            "pays": ""
+          }
+        },
+        "avis_17": {
+          "type": "avis",
+          "settings": {
+            "etoiles": 5,
+            "titre": "Conforme à la description",
+            "texte": "Produit conforme à la description, je recommande.",
+            "auteur": "J***a",
+            "pays": ""
+          }
+        },
+        "avis_18": {
+          "type": "avis",
+          "settings": {
+            "etoiles": 5,
+            "titre": "Je recommande",
+            "texte": "C'est un bon article, je le recommande.",
+            "auteur": "a***r",
+            "pays": ""
+          }
+        },
+        "avis_19": {
+          "type": "avis",
+          "settings": {
+            "etoiles": 5,
+            "titre": "Amusante",
+            "texte": "Amusante, et un bon produit.",
+            "auteur": "Acheteur anonyme",
+            "pays": ""
+          }
+        },
+        "avis_20": {
+          "type": "avis",
+          "settings": {
+            "etoiles": 5,
+            "titre": "Fonctionne très bien",
+            "texte": "fonctionne très bien.",
+            "auteur": "S***r",
+            "pays": ""
+          }
+        },
+        "avis_21": {
+          "type": "avis",
+          "settings": {
+            "etoiles": 5,
+            "titre": "Très jolie",
+            "texte": "Très jolie et très 👍",
+            "auteur": "Acheteur anonyme",
+            "pays": ""
+          }
+        },
+        "avis_22": {
+          "type": "avis",
+          "settings": {
+            "etoiles": 5,
+            "titre": "Parfait état",
+            "texte": "Commande arrivée en parfait état.",
+            "auteur": "E***z",
+            "pays": ""
+          }
+        },
+        "avis_23": {
+          "type": "avis",
+          "settings": {
+            "etoiles": 5,
+            "titre": "Tout est parfait",
+            "texte": "Tout est parfait.",
+            "auteur": "a***t",
+            "pays": ""
+          }
+        },
+        "avis_24": {
+          "type": "avis",
+          "settings": {
+            "etoiles": 5,
+            "titre": "Très bien",
+            "texte": "Très bien !",
+            "auteur": "y***n",
+            "pays": ""
+          }
+        },
+        "avis_25": {
+          "type": "avis",
+          "settings": {
+            "etoiles": 5,
+            "titre": "10/10",
+            "texte": "10/10",
+            "auteur": "E***r",
+            "pays": ""
+          }
+        }
+      },
+      "block_order": [
+        "avis_01",
+        "avis_02",
+        "avis_03",
+        "avis_04",
+        "avis_05",
+        "avis_06",
+        "avis_07",
+        "avis_08",
+        "avis_09",
+        "avis_10",
+        "avis_11",
+        "avis_12",
+        "avis_13",
+        "avis_14",
+        "avis_15",
+        "avis_16",
+        "avis_17",
+        "avis_18",
+        "avis_19",
+        "avis_20",
+        "avis_21",
+        "avis_22",
+        "avis_23",
+        "avis_24",
+        "avis_25"
+      ]
+    }
+  },
+  "order": [
+    "bandeau",
+    "main",
+    "histoire",
+    "avantages",
+    "cadeau",
+    "contenu_boite",
+    "faq",
+    "cta",
+    "avis"
+  ]
+}

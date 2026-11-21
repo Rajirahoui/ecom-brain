@@ -1,0 +1,45 @@
+{%- assign s = section.settings -%}
+<section class="tdn tdn-hero">
+  <div class="tdn-shell tdn-hero__grid">
+    <div>
+      <p class="tdn-kicker">{{ s.kicker }}</p>
+      <h1><span>{{ s.ligne_1 }}</span><span>{{ s.ligne_2 }}</span></h1>
+      <div class="tdn-hero__lead"><p>{{ s.accroche }}</p></div>
+      <div class="tdn-hero__actions">
+        <a class="tdn-btn" href="{{ s.bouton_lien }}">{{ s.bouton }}</a>
+        {%- if s.lien_texte != blank -%}<a class="tdn-lien-fort" href="{{ s.lien_url }}">{{ s.lien_texte }}</a>{%- endif -%}
+      </div>
+      {%- assign puces = s.puces | newline_to_br | split: '<br />' -%}
+      <ul class="tdn-confiance" role="list">
+        {%- for p in puces -%}{%- assign t = p | strip -%}{%- if t != blank -%}<li>{{ t }}</li>{%- endif -%}{%- endfor -%}
+      </ul>
+    </div>
+    <div class="tdn-collage">
+      {%- assign imgs = s.images | split: ',' -%}
+      {%- for i in imgs -%}
+        {%- assign f = i | strip -%}
+        <a class="tdn-collage__tuile" href="{{ s.lien_images }}"><img src="{{ f | asset_url }}" alt="{{ s.alt_images | escape }}" width="760" height="760" loading="eager"></a>
+      {%- endfor -%}
+      <span class="tdn-collage__eclat" aria-hidden="true"><svg viewBox="0 0 24 24" width="0.85em" height="0.85em" style="display:block" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M12 2.5v19M2.5 12h19M5.3 5.3l13.4 13.4M18.7 5.3L5.3 18.7"/></svg></span>
+    </div>
+  </div>
+</section>
+{% schema %}
+{
+  "name": "Tildane · Hero accueil",
+  "settings": [
+    { "type": "text", "id": "kicker", "label": "Surtitre" },
+    { "type": "text", "id": "ligne_1", "label": "Titre, ligne 1 (crème)" },
+    { "type": "text", "id": "ligne_2", "label": "Titre, ligne 2 (jaune)" },
+    { "type": "text", "id": "accroche", "label": "Accroche" },
+    { "type": "text", "id": "bouton", "label": "Bouton" },
+    { "type": "text", "id": "bouton_lien", "label": "Lien du bouton" },
+    { "type": "text", "id": "lien_texte", "label": "Lien secondaire" },
+    { "type": "text", "id": "lien_url", "label": "URL du lien secondaire" },
+    { "type": "textarea", "id": "puces", "label": "Puces (une par ligne)" },
+    { "type": "text", "id": "images", "label": "Images du collage (fichiers du thème, séparés par des virgules)" },
+    { "type": "text", "id": "lien_images", "label": "Lien des images" },
+    { "type": "text", "id": "alt_images", "label": "Texte alternatif des images" }
+  ]
+}
+{% endschema %}

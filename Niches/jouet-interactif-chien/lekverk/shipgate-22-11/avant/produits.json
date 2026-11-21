@@ -1,0 +1,44 @@
+[
+ {
+  "id": "gid://shopify/Product/16228370874712",
+  "title": "Jouet de stimulation interactif",
+  "handle": "jouet-de-stimulation-interactif",
+  "status": "DRAFT",
+  "tags": [],
+  "descriptionHtml": "",
+  "templateSuffix": null,
+  "seo": {
+   "title": null,
+   "description": null
+  },
+  "metafields": {
+   "nodes": []
+  }
+ },
+ {
+  "id": "gid://shopify/Product/16237701071192",
+  "title": "Tildane Ardoise lumineuse – dessine, écris et illumine",
+  "handle": "ardoise-lumineuse-led",
+  "status": "ACTIVE",
+  "tags": [
+   "base-lekverk",
+   "prix-provisoire"
+  ],
+  "descriptionHtml": "<p><strong>Le dessin s'illumine. Demain, on en dessine un autre.</strong> L'ardoise lumineuse est une plaque d'acrylique transparente éclairée par des LED sur sa tranche. Tout ce que l'enfant dessine ou écrit avec les feutres fournis se met à briller quand la lumière s'allume, puis s'efface avec un chiffon quand vient l'idée suivante.</p>\n<h3>Comment ça marche</h3>\n<p>La lumière entre par le bas de la plaque et reste piégée dans l'acrylique. Là où la plaque est vierge, elle passe tout droit. Là où il y a du feutre, elle rencontre la couleur et se diffuse : le trait s'allume. C'est pour cela qu'un simple trait ressemble à un néon, et que l'ardoise est presque invisible quand elle est vide.</p>\n<h3>Ce que l'enfant en fait</h3>\n<ul>\n<li>\n<strong>Il dessine et efface, encore et encore.</strong> Pas de feuilles qui manquent, pas de « c'est raté » : une erreur s'efface en deux secondes.</li>\n<li>\n<strong>Il écrit des petits mots.</strong> « Bonne nuit », « N'oublie pas ton sac de sport », le programme du jour : une veilleuse qui parle.</li>\n<li>\n<strong>Il joue avec la lumière et les couleurs.</strong> Quelle couleur brille le plus ? Que se passe-t-il quand on superpose deux couleurs ? Pourquoi le crayon à papier ne brille-t-il pas ?</li>\n<li>\n<strong>Il s'entraîne aux lettres et aux chiffres</strong>, sur une ardoise un peu plus amusante que le papier.</li>\n</ul>\n<h3>Ce qu'il y découvre</h3>\n<ul>\n<li>\n<strong>La lumière et les couleurs.</strong> Pourquoi le trait brille-t-il ? Pourquoi certaines couleurs ressortent-elles plus que d'autres ? De l'optique, découverte avec les mains.</li>\n<li>\n<strong>Préparer son dessin.</strong> La place est limitée : l'enfant apprend à réfléchir avant de dessiner, et que recommencer, ce n'est pas grave.</li>\n<li>\n<strong>La main et l'écriture.</strong> Une surface large et lisse, des feutres bien épais : les lettres soignées se voient, et les lettres nettes brillent.</li>\n<li>\n<strong>S'exprimer sans écran.</strong> Ce qui brille ici, c'est l'enfant qui l'a créé.</li>\n</ul>\n<h3>Selon l'âge</h3>\n<ul>\n<li>\n<strong>3-5 ans :</strong> dessin libre, couleurs et formes. Un adulte allume la lumière : la réaction vaut le coup.</li>\n<li>\n<strong>6-8 ans :</strong> lettres, mots, petits messages, bandes dessinées. Une veilleuse avec son propre dessin.</li>\n<li>\n<strong>9-12 ans :</strong> dessins détaillés, lettrage, plannings. Expériences de couleurs, lumière allumée puis éteinte.</li>\n</ul>\n<h3>Dans la boîte</h3>\n<ul>\n<li>1 ardoise lumineuse en acrylique, 30 × 20 cm, avec barre LED dans le socle</li>\n<li>1 support réglable</li>\n<li>7 feutres de couleur pour ardoise lumineuse, effaçables à sec (14 avec l'option « +7 feutres »)</li>\n<li>1 chiffon microfibre</li>\n<li>1 câble USB (chargeur USB, batterie externe ou ordinateur)</li>\n</ul>\n<h3>Caractéristiques</h3>\n<ul>\n<li>Âge conseillé : [À VÉRIFIER sur la notice du fournisseur]</li>\n<li>Dimensions : 30 × 20 cm · Alimentation : USB, 5 V</li>\n<li>Matières : acrylique, ABS [À VÉRIFIER]</li>\n<li>Marquage CE et norme EN71 : [À VÉRIFIER, certificats du fournisseur à obtenir avant toute vente]</li>\n</ul>\n<p><strong>[À REMPLIR] Livraison et retours :</strong> délai réel, seuil éventuel de livraison offerte, droit de rétractation de 14 jours.</p>",
+  "templateSuffix": "ardoise-lumineuse",
+  "seo": {
+   "title": null,
+   "description": null
+  },
+  "metafields": {
+   "nodes": [
+    {
+     "namespace": "custom",
+     "key": "remise_unitaire",
+     "type": "number_decimal",
+     "value": "13.3"
+    }
+   ]
+  }
+ }
+]

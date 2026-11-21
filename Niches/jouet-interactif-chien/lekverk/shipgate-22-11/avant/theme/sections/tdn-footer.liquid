@@ -1,0 +1,29 @@
+{%- assign menu = linklists[section.settings.menu] -%}
+<div class="tdn tdn-footer">
+  <div class="tdn-footer__haut">
+    <div class="tdn-footer__logo"><img src="{{ 'tdn-logo-fonce.png' | asset_url }}" alt="{{ shop.name | escape }}" width="909" height="228" loading="lazy"></div>
+    <div>
+      <h2>{{ section.settings.titre_menu }}</h2>
+      <ul>{%- for link in menu.links -%}<li><a href="{{ link.url }}">{{ link.title }}</a></li>{%- endfor -%}</ul>
+    </div>
+    <div>
+      <h2>{{ section.settings.titre_texte }}</h2>
+      <div class="tdn-footer__texte">{{ section.settings.texte }}<strong>Contact :</strong><a href="mailto:{{ section.settings.email }}">{{ section.settings.email }}</a></div>
+    </div>
+  </div>
+  <div class="tdn-footer__bas">
+    <ul class="tdn-footer__paiements" aria-label="Moyens de paiement">
+      {%- for type in shop.enabled_payment_types -%}<li>{{ type | payment_type_svg_tag }}</li>{%- endfor -%}
+    </ul>
+    <p class="tdn-footer__mentions">&copy; {{ 'now' | date: '%Y' }}, {{ shop.name }}{%- for policy in shop.policies -%}<span>&middot;</span><a href="{{ policy.url }}">{{ policy.title }}</a>{%- endfor -%}</p>
+  </div>
+</div>
+{% schema %}
+{ "name": "Tildane · Pied de page", "settings": [
+  { "type": "text", "id": "titre_menu", "label": "Titre du menu", "default": "Raccourcis" },
+  { "type": "link_list", "id": "menu", "label": "Menu", "default": "footer" },
+  { "type": "text", "id": "titre_texte", "label": "Titre du texte", "default": "Le jeu qui apprend aux enfants à réfléchir" },
+  { "type": "textarea", "id": "texte", "label": "Texte" },
+  { "type": "text", "id": "email", "label": "E-mail", "default": "contact@tildane.com" }
+] }
+{% endschema %}
