@@ -1,0 +1,97 @@
+{
+ "produit": "gid://shopify/Product/16374692446533",
+ "handle": "tabouret-de-bar-de-cuisine-rond-en-bois-d-acacia",
+ "date": "2026-11-21 19:15",
+ "medias": [
+  {
+   "id": "gid://shopify/MediaImage/76187264844101",
+   "alt": "Lot de 2 tabourets de bar ronds en bois d'acacia sur fond blanc",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T20:43:03Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-acacia-rond-75-cm-lot-de-2-01-cover-fond-blanc.jpg?v=1794602585"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76187264876869",
+   "alt": "Quatre tabourets de bar en bois d'acacia devant un îlot",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T20:43:03Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-acacia-rond-75-cm-lot-de-2-02-ilot-matin.jpg?v=1794602586"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76187264909637",
+   "alt": "Tabouret de bar en bois d'acacia, assise à 75 cm",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T20:43:03Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-acacia-rond-75-cm-lot-de-2-03-hauteur.jpg?v=1794602585"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76187264942405",
+   "alt": "Gros plan sur l'assise ronde en bois d'acacia",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T20:43:03Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-acacia-rond-75-cm-lot-de-2-04-macro-matiere.jpg?v=1794602585"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76187264975173",
+   "alt": "Pieds et traverses du tabouret de bar en bois d'acacia",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T20:43:03Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-acacia-rond-75-cm-lot-de-2-05-tenue.jpg?v=1794602585"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76187265007941",
+   "alt": "Tabouret de bar en acacia avec double repose-pieds",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T20:43:03Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-acacia-rond-75-cm-lot-de-2-06-confort.jpg?v=1794602585"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76187265040709",
+   "alt": "Tabouret de bar en bois d'acacia rangé sous le plan",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T20:43:03Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-acacia-rond-75-cm-lot-de-2-07-dossier.jpg?v=1794602585"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76187265073477",
+   "alt": "Cotes du tabouret de bar en bois d'acacia",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T20:43:03Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-acacia-rond-75-cm-lot-de-2-08-cotes.jpg?v=1794602585"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76187265106245",
+   "alt": "Avis client, tabouret de bar velours marron",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T20:43:03Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-acacia-rond-75-cm-lot-de-2-09-avis-client.jpg?v=1794602586"
+   }
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "produit": "gid://shopify/Product/16373494743365",
+ "handle": "tabouret-de-bar-en-metal-noir-assise-carree-72-cm",
+ "date": "2026-11-21 19:20",
+ "medias": [
+  {
+   "id": "gid://shopify/MediaImage/76184441422149",
+   "alt": "Tabourets de bar industriels carrés sans dossier, bois rustique et métal noir, sur fond blanc",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T14:51:31Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-industriel-carre-sans-dossier-lot-de-4-01-cover-fond-blanc.jpg?v=1794581494"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76184441454917",
+   "alt": "Quatre tabourets de bar carrés sans dossier devant un îlot",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T14:51:31Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-industriel-carre-sans-dossier-lot-de-4-02-ilot-matin.jpg?v=1794581494"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76184441487685",
+   "alt": "Tabouret de bar industriel carré, assise à 72 cm",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T14:51:31Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-industriel-carre-sans-dossier-lot-de-4-03-hauteur.jpg?v=1794581494"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76184441520453",
+   "alt": "Gros plan sur l'assise carrée décor bois rustique du tabouret de bar",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T14:51:31Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-industriel-carre-sans-dossier-lot-de-4-04-macro-matiere.jpg?v=1794581494"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76184441553221",
+   "alt": "Cadre en métal noir et repose-pieds du tabouret de bar industriel",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T14:51:31Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-industriel-carre-sans-dossier-lot-de-4-05-tenue.jpg?v=1794581494"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76184441585989",
+   "alt": "Tabouret de bar sans dossier avec cadre repose-pieds",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T14:51:31Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-industriel-carre-sans-dossier-lot-de-4-06-confort.jpg?v=1794581494"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76184441618757",
+   "alt": "Tabourets de bar carrés rangés sous le plan de l'îlot",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T14:51:31Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-industriel-carre-sans-dossier-lot-de-4-07-dossier.jpg?v=1794581494"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76184441651525",
+   "alt": "Cotes du tabouret de bar industriel carré",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T14:51:31Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-industriel-carre-sans-dossier-lot-de-4-08-cotes.jpg?v=1794581494"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76184441684293",
+   "alt": "Avis client, tabouret de bar velours marron",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T14:51:31Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-industriel-carre-sans-dossier-lot-de-4-09-avis-client.jpg?v=1794581494"
+   }
+  }
+ ]
+}
