@@ -1,0 +1,97 @@
+{
+ "produit": "gid://shopify/Product/16373489434949",
+ "handle": "tabouret-de-bar-noir-et-bois-reglable-assise-selle",
+ "date": "2026-11-21 19:20",
+ "medias": [
+  {
+   "id": "gid://shopify/MediaImage/76184755536197",
+   "alt": "Tabouret de bar à assise selle en bois teinte noyer sur fond blanc",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T15:06:50Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-bois-assise-selle-reglable-01-cover-fond-blanc.jpg?v=1794582412"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76184755568965",
+   "alt": "Quatre tabourets de bar assise selle en bois devant un îlot",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T15:06:50Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-bois-assise-selle-reglable-02-ilot-matin.jpg?v=1794582412"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76184755601733",
+   "alt": "Tabouret de bar bois réglable de 60 à 81 cm",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T15:06:50Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-bois-assise-selle-reglable-03-hauteur.jpg?v=1794582412"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76184755634501",
+   "alt": "Gros plan sur l'assise selle en bois du tabouret de bar",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T15:06:50Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-bois-assise-selle-reglable-04-macro-matiere.jpg?v=1794582412"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76184755667269",
+   "alt": "Vérin à gaz et socle de 41 cm du tabouret de bar en bois",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T15:06:50Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-bois-assise-selle-reglable-05-tenue.jpg?v=1794582413"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76184755700037",
+   "alt": "Tabouret de bar assise selle avec repose-pieds",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T15:06:50Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-bois-assise-selle-reglable-06-confort.jpg?v=1794582412"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76184755732805",
+   "alt": "Tabouret de bar bois sans dossier glissé sous le plan",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T15:06:50Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-bois-assise-selle-reglable-07-dossier.jpg?v=1794582413"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76184755765573",
+   "alt": "Cotes du tabouret de bar assise selle en bois",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T15:06:50Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-bois-assise-selle-reglable-08-cotes.jpg?v=1794582412"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76184755798341",
+   "alt": "Avis client, tabouret de bar velours marron",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "createdAt": "2026-11-13T15:06:50Z",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-bois-assise-selle-reglable-09-avis-client.jpg?v=1794582413"
+   }
+  }
+ ]
+}
