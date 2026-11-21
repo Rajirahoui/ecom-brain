@@ -44,13 +44,16 @@ elif sys.argv[1] == 'ecrire':
     th = gql('query($id:ID!){ theme(id:$id){ name role } }', {'id': gid(t)})['theme']
     assert th['role'] != 'MAIN', f"refus : {th['name']} est publié"
     print('thème :', th)
-    avant = lire(t, list(REGLES))
+    avant = lire(t, list(REGLES)); VUS = {}
     fichiers = []
     for f, regles in REGLES.items():
         c = avant[f]
         for a, n in regles:
-            k = c.count(a); assert k == 1, f'{f} : {k} occurrence(s) de {a[:60]!r}'
-            c = c.replace(a, n)
+            # le thème met une espace insécable avant « : » : on essaie la variante telle quelle puis insécable
+            for a2, n2 in ((a, n), (a.replace(' :', ' :'), n.replace(' :', ' :'))):
+                if c.count(a2) == 1: break
+            k = c.count(a2); assert k == 1, f'{f} : {k} occurrence(s) de {a[:60]!r}'
+            c = c.replace(a2, n2); VUS.setdefault(f, []).append((a2, n2))
         fichiers.append({'filename': f, 'body': {'type': 'TEXT', 'value': c}})
         if f.endswith('.json'): json.loads(re.sub(r'^/\*.*?\*/', '', c, flags=re.S))  # JSON valide
     r = gql('mutation($id:ID!,$f:[OnlineStoreThemeFilesUpsertFileInput!]!){ themeFilesUpsert(themeId:$id, files:$f){ upsertedThemeFiles{ filename } userErrors{ filename message } } }',
@@ -63,5 +66,5 @@ elif sys.argv[1] == 'ecrire':
     for n in d:
         c = n['body']['content']; f = n['filename']
         md5 = hashlib.md5(envoye[f].encode('utf-8')).hexdigest() == n['checksumMd5']
-        nouveaux = all(b in c for _, b in REGLES[f]); anciens = any(a in c for a, _ in REGLES[f])
+        nouveaux = all(b in c for _, b in VUS[f]); anciens = any(a in c for a, _ in VUS[f])
         print(f, '| MD5 identique :', md5, '| nouveaux textes présents :', nouveaux, '| anciens absents :', not anciens)
