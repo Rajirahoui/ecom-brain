@@ -14,3 +14,6 @@ QUOTA compte 1 -> compte 2
 08-face essai 1 compte 2 code 0 (188s)
 07-gros-plan-dossier-assise essai 1 compte 2 code 124 (420s)
 09-dos essai 1 compte 2 code 0 (197s)
+07-gros-plan-dossier-assise essai 2 compte 2 code 0 (363s)
+10-gros-plan-dos essai 1 compte 2 code 124 (420s)
+11-trois-quarts-avant essai 1 compte 2 code 0 (266s)
