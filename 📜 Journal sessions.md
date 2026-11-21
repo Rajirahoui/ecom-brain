@@ -8,6 +8,15 @@ updated: 2026-11-16
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-21] — Tabouret de bar : fin des copies des carrousels v2, groupes 5 et 6 (soir, PC)
+
+- Raji : « c'est que ce PC-là qui génère » les carrousels. Les groupes 5 et 6 étaient marqués « en cours sur le Mac » depuis le 18-11, mais le Mac n'avait fait que les n° 44 et 51.
+- Codex : le compte 1 (tahraouir0) marchait, à 92 % de sa limite de la semaine. Le compte 2 (goldeeneerst) avait son jeton révoqué : Raji s'est reconnecté. Le compte 2 restait ensuite à sa limite jusqu'à 23 h 05. Les 22 générations du lot n'ont pris qu'environ 1 % de la limite hebdomadaire du compte 1.
+- 21 copies en ligne, toutes « VÉRIFIÉ » par l'API Admin entre 19 h 15 et 19 h 45 (n° 43, 45 à 50, 52 à 65). Prompts : `assets/carrousels/_outils/copies_groupe56_prompts.py`. Détail par copie dans les `copies/README.md` de chaque original.
+- Prises : 4 images conformes, 8 nettoyées au pixel, 9 trop « allemandes » (point, encoches, clip en bas). Pour ces 9, la plaque est remplacée par la prise française propre de la copie n° 64. L'outil `_outils/prise_greffe.py` est écrit pour ça et testé (il reproduit la correction au pixel près).
+- Cadrage : Codex rend la paire plus large que les 60 % demandés, entre 61 et 78 % (les originaux sont eux-mêmes à environ 71 %). La n° 47 est refaite une fois (80 %, puis 76 %). Les autres sont gardées.
+- Toutes les copies du lot v2 (groupes 1 à 9) sont maintenant en ligne. Table d'attribution des décors complétée pour ces 21 copies.
+
 ## [2026-11-18] — Tabouret de bar : reprise nocturne des carrousels v2 (nuit, Mac)
 
 - Le quota Codex est revenu comme annoncé : une image test du simili gris chromé est sortie à 00 h 13. Les agents préparés le 17-11 ont été relancés, trois à la fois, avec Codex seul.

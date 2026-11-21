@@ -139,6 +139,27 @@ Décors écartés : les scènes de terrasse, de jardin et de bord de mer. Les sc
 | D1 | Cuisine sauge : image 1 de la copie `tabouret-simili-rouge-reglable--c-confortable` | 2026-11-18 |
 | D2 | Tasseaux noyer et travertin : image 1 de la copie `tabouret-simili-rouge-reglable--c-reglable` | 2026-11-18 |
 | D3 | Bois cannelé miel : image 1 de la copie `tabouret-simili-rouge-reglable--cuir` | 2026-11-18 |
+| D26 | Travertin et bois du soir : image 1 de la copie `tabouret-rotin-naturel-66-cm--beige` (PC) | 2026-11-21 |
+| D1 | Cuisine sauge : image 1 de la copie `tabouret-rotin-naturel-66-cm--c-rotin` (PC) | 2026-11-21 |
+| D2 | Tasseaux noyer et travertin : image 1 de la copie `tabouret-simili-gris-chrome-accoudoirs--c-avec-accoudoir` (PC) | 2026-11-21 |
+| D3 | Bois cannelé miel : image 1 de la copie `tabouret-simili-gris-chrome-accoudoirs--cuir` (PC) | 2026-11-21 |
+| D4 | Coin bar bohème : image 1 de la copie `tabouret-simili-gris-chrome-accoudoirs--design-italien` (PC) | 2026-11-21 |
+| D5 | Noyer et plan blanc : image 1 de la copie `tabouret-velours-bordeaux-reglable--c-velours` (PC) | 2026-11-21 |
+| D6 | Bois foncé et suspensions bois : image 1 de la copie `tabouret-velours-bordeaux-reglable--cuisine` (PC) | 2026-11-21 |
+| D8 | Enduit arrondi et zellige vert : image 1 de la copie `tabouret-simili-cuir-marron--65-cm` (PC) | 2026-11-21 |
+| D9 | Chêne vieilli et mosaïque anthracite : image 1 de la copie `tabouret-simili-cuir-marron--c-cuir` (PC) | 2026-11-21 |
+| D10 | Zellige vert d'eau : image 1 de la copie `tabouret-simili-cuir-marron--c-cuisine` (PC) | 2026-11-21 |
+| D11 | Blanc lumineux : image 1 de la copie `tabouret-simili-cuir-marron--vintage` (PC) | 2026-11-21 |
+| D12 | Blanc et trois globes : image 1 de la copie `tabouret-industriel-carre-sans-dossier-lot-4--metal` (PC) | 2026-11-21 |
+| D13 | Chêne clair et chevrons : image 1 de la copie `tabouret-industriel-carre-sans-dossier-lot-4--noir-et-bois` (PC) | 2026-11-21 |
+| D14 | Noir mat et noyer : image 1 de la copie `tabouret-scandinave-coque-blanche-69-cm--blanc-et-bois` (PC) | 2026-11-21 |
+| D15 | Taupe et cave à vin : image 1 de la copie `tabouret-scandinave-coque-blanche-69-cm--c-cuisine` (PC) | 2026-11-21 |
+| D16 | Îlot bleu ciel cannelé et marbre : image 1 de la copie `tabouret-scandinave-coque-blanche-69-cm--c-scandinave` (PC) | 2026-11-21 |
+| D17 | Terrazzo : image 1 de la copie `tabouret-acacia-rond-75-cm--cuisine` (PC) | 2026-11-21 |
+| D18 | Marbre noir veiné : image 1 de la copie `tabouret-acacia-rond-75-cm--exterieur` (PC) | 2026-11-21 |
+| D19 | Brique et bleu nuit : image 1 de la copie `tabouret-acacia-rond-75-cm--sans-dossier` (PC) | 2026-11-21 |
+| D20 | Bleu nuit et marbre blanc : image 1 de la copie `tabouret-bois-assise-selle-reglable--bois-et-metal` (PC) | 2026-11-21 |
+| D21 | Vert forêt laqué : image 1 de la copie `tabouret-bois-assise-selle-reglable--noir-et-bois` (PC) | 2026-11-21 |
 
 > [!important] Rotation des décors, ordre de Raji du 2026-11-16
 > Chaque nouveau carrousel prend un décor **pas encore attribué** dans ce tableau. On ne réutilise un décor que lorsque les 27 ont tous servi une fois. Le décor sert aux images 1 et 12 du carrousel, l'île et la scène d'avis. Les autres images sont sur fond blanc.
