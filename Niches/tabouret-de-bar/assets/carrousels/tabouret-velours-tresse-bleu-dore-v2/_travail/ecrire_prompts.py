@@ -4,7 +4,7 @@
 # fiche Temu ; structure de ../../tabouret-simili-bordeaux-pied-dore-reglable-v2/_travail/ecrire_prompts.py (PC, 21-11).
 # ⛔ Pivot : la fiche Temu annonce « structure pivotante » et une rotation à 360° ; non montré, non écrit (règle de Raji).
 #
-# Références : 1 = galerie/13 (deux tabourets bleus sur fond blanc) ; 2 = photo client de l'avis n° 11, coloris BLU (dossier tressé et
+# Références : 1 = galerie/14 (deux tabourets bleus sur fond blanc ; le 22-11, refs/1 contenait par erreur galerie/13, velours vert avec main et texte, gardée dans _travail/ref1-erreur-galerie13-vert.jpg : images 01 et 02 faites avec, sorties bleues et fidèles) ; 2 = photo client de l'avis n° 11, coloris BLU (dossier tressé et
 # assise vus d'en haut : vraie couleur, bleu roi profond) ; 3 = galerie/02 (vérin doré et repose-pieds de près) ; 5 = galerie/05
 # (cotes) ; 6 = recadrage de la photo client (velours de l'assise et cerclage doré).
 # Pas de vraie vue de dos (aucune photo ne montre l'arrière du dossier tressé) : 9 = trois-quarts depuis l'autre côté, 10 = gros plan

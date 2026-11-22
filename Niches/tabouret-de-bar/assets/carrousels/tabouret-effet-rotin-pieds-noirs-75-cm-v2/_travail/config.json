@@ -1,24 +1,49 @@
 {
- "_note": "Tabouret de bar tressé effet rotin, coussin noir, pieds noirs, assise fixe 75 cm, lot de 2 (Temu 608866557372012). PC, 21-11. Décor D5 (péninsule à 102 cm). Dos réel : galerie/05. Avis n° 1 (5 étoiles, Naturel) : « […] Structure résistante ».",
- "objet": "bar stool", "objets": "bar stools", "un": "bar stool",
+ "_note": "Tabouret de bar tressé effet rotin, coussin noir, pieds noirs, assise fixe 75 cm, lot de 2 (Temu 608866557372012). PC, 21-11. Décor D5 (péninsule à 102 cm). Dos réel : galerie/05. Avis n° 1 (5 étoiles, Naturel) : « […] Structure résistante ». 22-11 : description du dossier corrigée (elle disait « cordons verticaux par paires » ; le vrai dossier a des barreaux HORIZONTAUX croisés par trois tresses verticales). L'image 8, faite sur l'ancienne description, avait un dossier à barreaux verticaux : refaite.",
+ "objet": "bar stool",
+ "objets": "bar stools",
+ "un": "bar stool",
  "refs3": "Use the 3 attached images ONLY as product reference; ignore everything around the stool in them, only the stool matters. Image 1 = supplier picture of the stool seen from the front on white: the exact woven shell, the black seat cushion, the black legs and the footrest. Image 2 = supplier picture of two of these stools at a high table: their proportions and the true honey color. Image 3 = supplier picture of the same stool in three-quarter view: the shape of the woven shell and the open weave of the backrest.",
  "ref4": "Image 4 = supplier picture of the SAME stool seen from behind, three-quarter rear view: use it for the back only.",
- "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- bar stool with a SHELL of woven synthetic rattan cord (resin wicker) in a natural warm HONEY color, like images 1 to 3. Not dark brown, not white, not grey;\n- the shell: a backrest slightly wider at the top with rounded top corners, leaning back a little, made of a thick wrapped rim and an OPEN weave of vertical cords in pairs crossed by a few horizontal bands, see-through; it curves down into a woven seat base with a thick wrapped front edge;\n- on the seat, a square BLACK fabric CUSHION with rounded corners, about 4 cm thick, tied to the back of the shell with two small black fabric ties;\n- FOUR slim round MATTE BLACK metal legs, straight and slightly splayed, joined under the seat by a black frame;\n- a SQUARE MATTE BLACK FOOTREST FRAME of slim tube joining the four legs, about 26 cm above the floor.\nSeat height 75 cm, total height 102 cm, footprint about 47 x 52 cm.\nNo armrests, no swivel, no gas lift, no central column, no wood legs, no chrome, no gold, no label, no tag, no logo, nothing that is not in the pictures.",
+ "produit": "THE PRODUCT, kept EXACTLY identical to the pictures, do not redesign it:\n- bar stool with a SHELL of woven synthetic rattan cord (resin wicker) in a natural warm HONEY color, like images 1 to 3. Not dark brown, not white, not grey;\n- the shell: a backrest slightly wider at the top with rounded top corners, leaning back a little, made of a thick wrapped rim and an OPEN, see-through weave: about TEN thin HORIZONTAL wrapped rods stacked one above the other, crossed by exactly THREE VERTICAL BRAIDED (plaited) cords, one in the middle and one near each side; NO vertical rods, NO grid of vertical slats; it curves down into a woven seat base with a thick wrapped front edge;\n- on the seat, a square BLACK fabric CUSHION with rounded corners, about 4 cm thick, tied to the back of the shell with two small black fabric ties;\n- FOUR slim round MATTE BLACK metal legs, straight and slightly splayed, joined under the seat by a black frame;\n- a SQUARE MATTE BLACK FOOTREST FRAME of slim tube joining the four legs, about 26 cm above the floor.\nSeat height 75 cm, total height 102 cm, footprint about 47 x 52 cm.\nNo armrests, no swivel, no gas lift, no central column, no wood legs, no chrome, no gold, no label, no tag, no logo, nothing that is not in the pictures.",
  "dos": "SEEN FROM BEHIND (image 4): the back of the woven shell, the same open weave of vertical cords in pairs and horizontal bands seen from behind, the thick wrapped rim, the two small black ties of the cushion knotted at the back, the four black legs and the square black footrest.",
  "fini": "Real photograph look: natural woven resin cord with a slightly irregular honey color and soft shadows between the strands, matte black fabric cushion, matte black powder-coated metal. Not a 3D render.",
- "haut": "backrest", "bas": "feet",
+ "haut": "backrest",
+ "bas": "feet",
  "face01": "so the woven backrests and the black cushions face the camera",
- "decor": "D5", "h": 102, "ecart": 27, "angle01": "LEFT", "degres01": 25, "hauteur01": "a little above seat height",
+ "decor": "D5",
+ "h": 102,
+ "ecart": 27,
+ "angle01": "LEFT",
+ "degres01": 25,
+ "hauteur01": "a little above seat height",
  "largeur01": 55,
  "dossier_plan": "the tops of the woven backrests rise a little above the worktop edge",
  "decor_plus": "The peninsula is at bar height for these tall stools.",
- "objets_plan": ["a white ceramic jug with a few olive branches", "a small stack of two round wooden boards"],
+ "objets_plan": [
+  "a white ceramic jug with a few olive branches",
+  "a small stack of two round wooden boards"
+ ],
  "prise": "on the walnut END panel of the peninsula at the RIGHT, just under the worktop",
  "lumiere": "LEFT",
  "contraste": "The honey wicker and the black frames stand out clearly against the walnut and the white worktop.",
- "vues": {"02-gauche": ", the open weave of the backrest, the black cushion, two legs and the footrest", "02-droite": ": the whole woven backrest and the black cushion", "06": ": the woven shell seen from the side, the backrest leaning back, the cushion edge-on, only TWO black legs (the far legs hidden exactly behind them) and the footrest seen edge-on as a thin black bar", "08": ": the woven backrest, the black cushion, the two front legs and the front bar of the footrest horizontal"},
- "img7": "07-gros-plan-dossier-assise", "dessous": "black legs",
- "img9": "09-dos", "img10": "10-gros-plan-dos", "img12": "12-fond-avis",
- "macro": {"nom": "04-macro-tressage", "refs": ["refs/6-fournisseur-tressage.jpg", "refs/3-fournisseur-trois-quarts.jpg"],
-  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the stool. Image 1 = close-up of the woven backrest. Image 2 = the stool in three-quarter view. That is the exact material and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of the upper corner of the woven backrest.\n\nCOMPOSITION\n- The thick wrapped RIM of the backrest runs along the top and down the left side with its rounded corner; inside it, vertical cords in pairs and a horizontal band, an open weave you can see through; in the lower part, slightly out of focus, the edge of the black cushion.\n- Macro lens, shallow depth of field: the rim and the nearest cords are sharp, the rest melts into blur. Soft directional light from the upper left, small shadows between the cords.\n\nTHE MATERIAL\n- Synthetic resin wicker cord in a natural warm honey color with slight color variations; matte black fabric. NOT real cane, NOT dark brown.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look, natural grain. Not a 3D render."}
+ "vues": {
+  "02-gauche": ", the open weave of the backrest, the black cushion, two legs and the footrest",
+  "02-droite": ": the whole woven backrest and the black cushion",
+  "06": ": the woven shell seen from the side, the backrest leaning back, the cushion edge-on, only TWO black legs (the far legs hidden exactly behind them) and the footrest seen edge-on as a thin black bar",
+  "08": ": the woven backrest, the black cushion, the two front legs and the front bar of the footrest horizontal"
+ },
+ "img7": "07-gros-plan-dossier-assise",
+ "dessous": "black legs",
+ "img9": "09-dos",
+ "img10": "10-gros-plan-dos",
+ "img12": "12-fond-avis",
+ "macro": {
+  "nom": "04-macro-tressage",
+  "refs": [
+   "refs/6-fournisseur-tressage.jpg",
+   "refs/3-fournisseur-trois-quarts.jpg"
+  ],
+  "texte": "Use the 2 attached images ONLY as material reference: supplier pictures of the stool. Image 1 = close-up of the woven backrest. Image 2 = the stool in three-quarter view. That is the exact material and color to show.\n\nCreate ONE ultra-realistic macro photograph, square 1:1, of the upper corner of the woven backrest.\n\nCOMPOSITION\n- The thick wrapped RIM of the backrest runs along the top and down the left side with its rounded corner; inside it, vertical cords in pairs and a horizontal band, an open weave you can see through; in the lower part, slightly out of focus, the edge of the black cushion.\n- Macro lens, shallow depth of field: the rim and the nearest cords are sharp, the rest melts into blur. Soft directional light from the upper left, small shadows between the cords.\n\nTHE MATERIAL\n- Synthetic resin wicker cord in a natural warm honey color with slight color variations; matte black fabric. NOT real cane, NOT dark brown.\n\nRULES\nNo text, no logo, no watermark, no person, no hand, no object.\nReal photograph look, natural grain. Not a 3D render."
+ }
 }

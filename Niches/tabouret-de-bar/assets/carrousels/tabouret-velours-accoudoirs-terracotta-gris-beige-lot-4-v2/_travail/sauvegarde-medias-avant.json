@@ -1,0 +1,88 @@
+{
+ "produit": "gid://shopify/Product/16373797978437",
+ "handle": "tabouret-de-bar-velours-accoudoirs-terracotta-gris-beige-lot-de-4",
+ "date": "2026-11-22 01:05",
+ "medias": [
+  {
+   "id": "gid://shopify/MediaImage/76206275232069",
+   "alt": "Tabourets de bar en velours terracotta et gris foncé à accoudoirs sur fond blanc",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-velours-accoudoirs-terracotta-gris-beige-lot-de-4-01-cover-fond-blanc.jpg?v=1794672247"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76206275264837",
+   "alt": "Quatre tabourets de bar en velours terracotta, gris et beige devant un îlot",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-velours-accoudoirs-terracotta-gris-beige-lot-de-4-02-ilot-matin.jpg?v=1794672248"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76206275297605",
+   "alt": "Tabouret de bar en velours terracotta, assise à 65 cm",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-velours-accoudoirs-terracotta-gris-beige-lot-de-4-03-hauteur.jpg?v=1794672248"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76206275330373",
+   "alt": "Gros plan sur le velours terracotta et l'accoudoir du tabouret de bar",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-velours-accoudoirs-terracotta-gris-beige-lot-de-4-04-macro-matiere.jpg?v=1794672248"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76206275363141",
+   "alt": "Pieds en métal noir et repose-pieds du tabouret de bar en velours",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-velours-accoudoirs-terracotta-gris-beige-lot-de-4-05-tenue.jpg?v=1794672248"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76206275395909",
+   "alt": "Tabouret de bar en velours terracotta avec accoudoirs et repose-pieds",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-velours-accoudoirs-terracotta-gris-beige-lot-de-4-06-confort.jpg?v=1794672247"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76206275428677",
+   "alt": "Dossier enveloppant du tabouret de bar en velours terracotta",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-velours-accoudoirs-terracotta-gris-beige-lot-de-4-07-dossier.jpg?v=1794672248"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76206275461445",
+   "alt": "Cotes du tabouret de bar en velours à accoudoirs",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-velours-accoudoirs-terracotta-gris-beige-lot-de-4-08-cotes.jpg?v=1794672248"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76206275494213",
+   "alt": "Avis client, tabouret de bar velours marron",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-velours-accoudoirs-terracotta-gris-beige-lot-de-4-09-avis-client.jpg?v=1794672248"
+   }
+  }
+ ]
+}

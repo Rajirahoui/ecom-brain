@@ -1,0 +1,88 @@
+{
+ "produit": "gid://shopify/Product/16373668675909",
+ "handle": "tabouret-de-bar-velours-bleu-tresse-dore-lot-de-2",
+ "date": "2026-11-22 01:14",
+ "medias": [
+  {
+   "id": "gid://shopify/MediaImage/76205916913989",
+   "alt": "Lot de 2 tabourets de bar en velours bleu à dossier tressé et pied doré sur fond blanc",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-velours-bleu-tresse-dore-lot-de-2-01-cover-fond-blanc.jpg?v=1794669732"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76205916946757",
+   "alt": "Quatre tabourets de bar bleus et dorés devant un îlot",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-velours-bleu-tresse-dore-lot-de-2-02-ilot-matin.jpg?v=1794669732"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76205916979525",
+   "alt": "Tabouret de bar velours bleu, assise réglable de 56 à 77 cm",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-velours-bleu-tresse-dore-lot-de-2-03-hauteur.jpg?v=1794669732"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76205917012293",
+   "alt": "Gros plan sur le dossier tressé en velours bleu du tabouret de bar",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-velours-bleu-tresse-dore-lot-de-2-04-macro-matiere.jpg?v=1794669732"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76205917045061",
+   "alt": "Pied doré, manette et repose-pieds du tabouret de bar bleu",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-velours-bleu-tresse-dore-lot-de-2-05-tenue.jpg?v=1794669732"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76205917077829",
+   "alt": "Tabouret de bar bleu avec dossier tressé, assise ronde et repose-pieds doré",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-velours-bleu-tresse-dore-lot-de-2-06-confort.jpg?v=1794669732"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76205917110597",
+   "alt": "Dossier tressé en velours du tabouret de bar bleu et doré",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-velours-bleu-tresse-dore-lot-de-2-07-dossier.jpg?v=1794669732"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76205917143365",
+   "alt": "Cotes du tabouret de bar velours bleu tressé",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-velours-bleu-tresse-dore-lot-de-2-08-cotes.jpg?v=1794669732"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76205917176133",
+   "alt": "Avis client, tabouret de bar velours marron",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-velours-bleu-tresse-dore-lot-de-2-09-avis-client.jpg?v=1794669732"
+   }
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "produit": "gid://shopify/Product/16373670936901",
+ "handle": "tabouret-de-bar-velours-vert-petale-70-cm-lot-de-2",
+ "date": "2026-11-22 01:22",
+ "medias": [
+  {
+   "id": "gid://shopify/MediaImage/76205922222405",
+   "alt": "Lot de 2 tabourets de bar en velours vert à dossier pétale sur fond blanc",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-velours-vert-petale-70-cm-lot-de-2-01-cover-fond-blanc.jpg?v=1794669765"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76205922255173",
+   "alt": "Quatre tabourets de bar en velours vert devant un îlot",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-velours-vert-petale-70-cm-lot-de-2-02-ilot-matin.jpg?v=1794669766"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76205922287941",
+   "alt": "Tabouret de bar en velours vert, assise à 70,5 cm",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-velours-vert-petale-70-cm-lot-de-2-03-hauteur.jpg?v=1794669766"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76205922320709",
+   "alt": "Gros plan sur le dossier en pétales en velours vert",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-velours-vert-petale-70-cm-lot-de-2-04-macro-matiere.jpg?v=1794669766"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76205922353477",
+   "alt": "Pieds en acier noir et repose-pieds du tabouret de bar en velours vert",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-velours-vert-petale-70-cm-lot-de-2-05-tenue.jpg?v=1794669766"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76205922386245",
+   "alt": "Tabouret de bar en velours vert avec dossier pétale et repose-pieds",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-velours-vert-petale-70-cm-lot-de-2-06-confort.jpg?v=1794669766"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76205922419013",
+   "alt": "Dossier en pétales du tabouret de bar en velours vert",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-velours-vert-petale-70-cm-lot-de-2-07-dossier.jpg?v=1794669765"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76205922451781",
+   "alt": "Cotes du tabouret de bar en velours vert à dossier pétale",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-velours-vert-petale-70-cm-lot-de-2-08-cotes.jpg?v=1794669766"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76205922484549",
+   "alt": "Avis client, tabouret de bar velours marron",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-velours-vert-petale-70-cm-lot-de-2-09-avis-client.jpg?v=1794669766"
+   }
+  }
+ ]
+}

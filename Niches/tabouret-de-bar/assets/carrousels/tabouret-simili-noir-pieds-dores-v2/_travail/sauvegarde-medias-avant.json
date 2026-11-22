@@ -1,0 +1,88 @@
+{
+ "produit": "gid://shopify/Product/16373799551301",
+ "handle": "tabouret-de-bar-simili-noir-pieds-dores-lot-de-2",
+ "date": "2026-11-22 00:56",
+ "medias": [
+  {
+   "id": "gid://shopify/MediaImage/76206282899781",
+   "alt": "Lot de 2 tabourets de bar en simili cuir noir à pieds dorés sur fond blanc",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-simili-noir-pieds-dores-lot-de-2-01-cover-fond-blanc.jpg?v=1794672328"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76206282932549",
+   "alt": "Quatre tabourets de bar noirs et dorés devant un îlot",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-simili-noir-pieds-dores-lot-de-2-02-ilot-matin.jpg?v=1794672328"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76206282965317",
+   "alt": "Tabouret de bar noir et doré, assise à environ 65 cm",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-simili-noir-pieds-dores-lot-de-2-03-hauteur.jpg?v=1794672328"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76206282998085",
+   "alt": "Gros plan sur le dossier surpiqué en simili cuir noir",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-simili-noir-pieds-dores-lot-de-2-04-macro-matiere.jpg?v=1794672328"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76206283030853",
+   "alt": "Pieds dorés et repose-pieds du tabouret de bar noir",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-simili-noir-pieds-dores-lot-de-2-05-tenue.jpg?v=1794672328"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76206283063621",
+   "alt": "Tabouret de bar noir avec dossier, assise rembourrée et repose-pieds doré",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-simili-noir-pieds-dores-lot-de-2-06-confort.jpg?v=1794672328"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76206283096389",
+   "alt": "Dossier surpiqué du tabouret de bar noir et doré",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-simili-noir-pieds-dores-lot-de-2-07-dossier.jpg?v=1794672328"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76206283129157",
+   "alt": "Cotes du tabouret de bar noir et doré",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-simili-noir-pieds-dores-lot-de-2-08-cotes.jpg?v=1794672328"
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/76206283161925",
+   "alt": "Avis client, tabouret de bar velours marron",
+   "status": "READY",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1115/2346/3493/files/tabouret-de-bar-simili-noir-pieds-dores-lot-de-2-09-avis-client.jpg?v=1794672328"
+   }
+  }
+ ]
+}
