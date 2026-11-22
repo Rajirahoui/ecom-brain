@@ -37,7 +37,7 @@ Demande de Raji (22-11, soir) : « Est-ce qu'il continue, est-ce qu'il a changé
 
 ### Ce qui a changé depuis le 16-11
 
-1. **La page article « 8 raisons » gagne.** C'est le test de tunnel lancé le 16-11 : la pub mène d'abord à un article, puis à la fiche produit. Le 16-11 il était trop tôt pour juger ; aujourd'hui, les pubs de ce tunnel montent :
+1. **La page article « 8 raisons » commence à percer, mais reste un test à côté.** ⚠️ **Les pubs gagnantes vont toujours vers la fiche produit** : 78 pubs sur 82, dont tout le top 20 sauf le rang 6. Seules 4 pubs mènent à l'article. C'est le test de tunnel lancé le 16-11 : la pub mène d'abord à un article, puis à la fiche produit. Le 16-11 il était trop tôt pour juger ; aujourd'hui, ces 4 pubs montent :
    - l'image du **contenu de la boîte** (« Klar for neste tegneidé » : ardoise, feutres, câble USB, chiffon, avec le texte gagnant T02) passe du **rang 77 au rang 6** en 6 jours, et elle diffuse aujourd'hui. C'est exactement la même image que la pub du 12-11 vers la fiche produit, qui n'a diffusé qu'un jour. Lekverk a donc gardé l'image et changé la destination ;
    - la vidéo « problème » T16 (l'enfant se lasse de chaque activité en 5 minutes) passe du **rang 79 au rang 30** ;
    - la vidéo T18 (« les parents remplacent le temps d'écran par CECI ») passe du rang 81 au rang 63 ;
