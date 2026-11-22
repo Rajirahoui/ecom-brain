@@ -132,7 +132,7 @@ Note outil : le filtre **Niche** de TrendTrack est inactif sur l'abonnement, et 
 ## Campagnes
 | # | Produit | Campagne (ID) | Structure | Budget/j | Statut | Résultats clés |
 |---|---|---|---|---|---|---|
-| 1 | Ardoise lumineuse LED (Tildane) | `CBO – Testing – Ardoise lumineuse` (120252135592370737), compte 979626014755647 | CBO Ventes, 8 ensembles B001-B008 (France, Achat, broad), 3 pubs vidéo par ensemble = 24 | 100 € | **BROUILLON, rien publié** (22/11). Début pré-rempli 23/11 00:00 sur les 8 ensembles. Raji publie lui-même | — |
+| 1 | Ardoise lumineuse LED (Tildane) | `CBO – Testing – Ardoise lumineuse` (120252135592370737), compte 979626014755647 | CBO Ventes, 8 ensembles B001-B008 (France, Achat, broad), 3 pubs vidéo par ensemble = 24 | 100 € | **BROUILLON, rien publié** (22/11). Début 24/11 00:00 sur les 8 ensembles (chauffe coupée le 23/11 23:00). Raji publie lui-même | — |
 
 ## Comptes & accès
 _(à renseigner — cf [[05_CERVEAU_META_ADS/_Ressources/Constantes compte]])_
