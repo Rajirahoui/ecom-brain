@@ -4,7 +4,7 @@ niche: "Tabouret de bar"
 produit: "Tabouret de bar en tissu effet lin gris foncé, coque capitonnée en carrés, quatre pieds évasés en bois massif clair, repose-pieds carré en métal noir, assise fixe à 70 cm — lot de 2"
 fournisseur: "Temu 601099625198980"
 created: 2026-11-22
-statut: en cours (2026-11-22), fait sur le PC
+statut: sur la fiche en brouillon (2026-11-22), fait sur le PC
 ---
 
 # Carrousel v2 — Tabouret de bar lin gris foncé capitonné, pieds en bois, 70 cm
@@ -34,9 +34,15 @@ Nouveau produit N16 : la fiche existait dans le vault, pas sur la boutique. Conf
 
 **Retouches :**
 - Prise de l'image 1 (prise allemande) : remplacée par la plaque française du n° 64 (`../_outils/prise_greffe.py --teinte`), flou de 0,8. Avant : `_travail/01-ilot-deux-tabourets-avant-prise.png`.
+- Prise de l'image 12 (prise allemande, point entre les trous) : remplacée par la même plaque française, flou de 1,0. Avant : `_travail/12-fond-avis-avant-prise.png`.
 - Marges des images 6, 8, 9 et 11 ramenées à 80 %.
 
-**Contrôle :** les images ont été regardées. Produit fidèle :
+**Contrôle :** les 12 images ont été regardées. Produit fidèle :
 - tissu effet lin gris foncé, capitonnage en carrés (trois colonnes, deux rangs au dossier) ;
 - quatre pieds évasés en bois clair, plaque noire sous l'assise ;
 - cadre repose-pieds carré en métal noir.
+
+## Sur la boutique (2026-11-22)
+
+- Produit créé **en brouillon** par `_Scripts/tb_produits.py` (via `scratchpad/creer_brouillons.py`, sans lecture de la vitrine bloquée en 429) : `tabouret-de-bar-lin-gris-fonce-capitonne-pieds-bois-70-cm-lot-de-2` (`gid://shopify/Product/16403569344837`), 12 images.
+- Vérifié à la création : statut DRAFT, 12 médias, alts identiques à la fiche.

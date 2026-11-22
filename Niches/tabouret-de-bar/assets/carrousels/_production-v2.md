@@ -123,9 +123,13 @@ Raji (21-11) : après les brouillons, « reprendre les produits validés pas enc
 | N13 | `tabouret-rustique-bois-metal-dossier-74-cm` | 607485490518541 | D18 | brouillon créé (2026-11-22, PC), 12 médias vérifiés, gid 16403510690117 |
 | N14 | `tabouret-velours-beige-demi-accoudoirs-65-cm` | 609210154716275 | D17 | brouillon créé (2026-11-22, PC), 12 médias, gid 16403514589509 (même dessin que le B8, en beige, lot de 2) |
 | N15 | `tabouret-bistro-bois-simili-noir-75-cm` | 601099657799116 | D21 | brouillon créé (2026-11-22, PC), 12 médias, gid 16403525632325 (avis réel n° 4 en image 12) |
-| N16 | `tabouret-lin-gris-fonce-capitonne-pieds-bois-70-cm` | 601099625198980 | D10 | en génération (avis réel n° 2 en image 12) |
-| N17 | `tabouret-chenille-noire-dossier-bandeau-65-cm-lot-4` | 609759910552518 | D13 | en file |
-| N18 | `tabouret-exterieur-hdpe-noir-accoudoirs-70-cm` | 607162730422451 | D12 | en file |
+| N16 | `tabouret-lin-gris-fonce-capitonne-pieds-bois-70-cm` | 601099625198980 | D10 | brouillon créé `16403569344837`, 12 médias vérifiés (avis réel n° 2 en image 12) |
+| N17 | `tabouret-chenille-noire-dossier-bandeau-65-cm-lot-4` | 609759910552518 | D13 | brouillon créé `16403594707269`, 12 médias vérifiés |
+| N18 | `tabouret-exterieur-hdpe-noir-accoudoirs-70-cm` | 607162730422451 | D12 | brouillon créé `16403615383877`, 12 médias vérifiés |
+| N19 | `tabouret-coque-vert-olive-reglable` | 607479618445853 | D22 | brouillon créé `16403634979141`, 12 médias vérifiés |
+| N20 | `tabouret-velours-vert-fonce-capitonne-76-cm-lot-4` | 603871225203114 | D23 | 9/12 faits et vérifiés (01-09, guide, cotes) ; 10, 11, 12 bloqués par le quota Codex des deux comptes le 22-11 ~06h, remis en tête de file |
+| N21 | `tabouret-metal-bronze-dossier-haut-76-cm-lot-4` | 603668891989134 | D25 | en file (avis réel n° 3 en image 12) |
+| N22 | `tabouret-velours-gris-fonce-75-cm-lot-4` | 609273505539168 | D26 | en file (vraie vue de dos ; cotes 112 / 75,5 du dessin fournisseur galerie/08) |
 
 Reportés (22-11, données insuffisantes pour un carrousel juste ; à reprendre avec Raji) :
 - `tabouret-transparent-coussin-blanc-pied-chrome-reglable` (606676593809584) : hauteur « jusqu'à 80 cm » sans plage, photos en coloris mélangés (ambre, rose, gris), unique avis en anglais.

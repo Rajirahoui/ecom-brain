@@ -1,0 +1,25 @@
+02-fond-blanc-deux-angles essai 1 compte 2 code 0 (71s)
+01-ilot-deux-tabourets essai 1 compte 2 code 0 (120s)
+03-cotes-base essai 1 compte 2 code 0 (93s)
+04-macro-velours-capitonne essai 1 compte 2 code 0 (62s)
+06-profil essai 1 compte 2 code 0 (74s)
+07-gros-plan-dossier-assise essai 1 compte 2 code 0 (99s)
+08-face essai 1 compte 2 code 0 (75s)
+09-dos essai 1 compte 2 code 0 (79s)
+11-trois-quarts-avant essai 1 compte 2 code 1 (55s)
+QUOTA compte 2 -> compte 1
+10-gros-plan-dos essai 1 compte 2 code 1 (103s)
+QUOTA compte 2 -> compte 1
+11-trois-quarts-avant essai 2 compte 1 code 1 (13s)
+10-gros-plan-dos essai 2 compte 1 code 1 (13s)
+01-ilot-deux-tabourets OK
+02-fond-blanc-deux-angles OK
+03-cotes-base OK
+04-macro-velours-capitonne OK
+06-profil OK
+07-gros-plan-dossier-assise OK
+08-face OK
+09-dos OK
+10-gros-plan-dos QUOTA
+11-trois-quarts-avant QUOTA
+12-situation QUOTA
