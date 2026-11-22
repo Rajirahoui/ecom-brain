@@ -65,7 +65,7 @@ Une seule entité juridique, quel que soit le nombre de marques.
 > [!warning] Ces champs alimentent les mentions légales, les CGV et la politique de confidentialité de **chaque** store. Ils se recopient, ils ne se réécrivent pas store par store.
 
 > [!success] Levé le 2026-11-22
-> Raji est inscrit à la BCE : numéro d'entreprise 1045.394.833, TVA BE 1045.394.833. Le constat ci-dessous reste pour l'historique. Le-sac-chat porte les deux numéros depuis le 2026-11-22 (coordonnées, mentions légales, conditions de service, politique de retour). Estrora, Tildane et Le Tabouret de Bar ne les portent pas encore.
+> Raji est inscrit à la BCE : numéro d'entreprise 1045.394.833, TVA BE 1045.394.833. Le constat ci-dessous reste pour l'historique. Le-sac-chat et Le Tabouret de Bar portent les deux numéros depuis le 2026-11-22 (textes légaux et profil de facturation Shopify). Estrora et Tildane ne les portent pas encore.
 
 > [!danger] Constat du 2026-09-07 — l'opérateur n'est pas immatriculé
 > Raji vend depuis la Belgique et vise le marché français, **en tant que particulier, sans numéro d'entreprise ni numéro de TVA**.
