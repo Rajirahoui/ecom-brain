@@ -119,8 +119,8 @@ Raji (21-11) : après les brouillons, « reprendre les produits validés pas enc
 | N9 | `tabouret-effet-rotin-accoudoirs-75-cm` | 609759910562882 | D14 | carrousel fait (2026-11-22, PC), produit à créer |
 | N10 | `tabouret-scandinave-coque-noire-hetre-69-cm` | 608958899181245 | D16 | carrousel fait (2026-11-22, PC), produit à créer |
 | N11 | `tabouret-coque-plastique-rouge-pied-chrome-reglable` | 603566550949622 | D13 | carrousel fait (2026-11-22, PC), produit à créer |
-| N12 | `tabouret-bouclette-beige-dossier-ouvert-66-cm` | 609440740828255 | D15 | en génération |
-| N13 | `tabouret-rustique-bois-metal-dossier-74-cm` | 607485490518541 | D18 | en file |
+| N12 | `tabouret-bouclette-beige-dossier-ouvert-66-cm` | 609440740828255 | D15 | carrousel fait (2026-11-22, PC), produit à créer |
+| N13 | `tabouret-rustique-bois-metal-dossier-74-cm` | 607485490518541 | D18 | en génération |
 | N14 | `tabouret-velours-beige-demi-accoudoirs-65-cm` | 609210154716275 | D17 | en file (même dessin que le B8, en beige, lot de 2) |
 
 Reportés (22-11, données insuffisantes pour un carrousel juste ; à reprendre avec Raji) :
