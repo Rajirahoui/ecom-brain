@@ -53,7 +53,7 @@ Une seule entité juridique, quel que soit le nombre de marques.
 | Forme juridique | **entreprise en personne physique (indépendant), inscrite à la BCE**. Avant : particulier sans immatriculation (constaté le 2026-09-07) | rempli le 2026-11-22 |
 | SIREN / SIRET | sans objet : l'entité est belge, la BCE délivre un numéro d'entreprise, pas un SIRET | sans objet |
 | Numéro d'entreprise BCE | **1045.394.833** (donné par Raji le 2026-11-22, chiffre de contrôle modulo 97 vérifié) | rempli le 2026-11-22 |
-| TVA intracommunautaire | **BE 1045.394.833** (donné par Raji le 2026-11-22). Régime à confirmer : franchise (mention « Régime particulier de franchise des petites entreprises » sur les factures) ou régime normal | numéro rempli, régime À CONFIRMER |
+| TVA intracommunautaire | **BE 1045.394.833** (donné par Raji le 2026-11-22). **Régime normal**, statut étudiant indépendant (confirmé par Raji le 2026-11-22) : pas de mention de franchise. Prix toujours affichés TTC, aucune TVA ajoutée au panier (`taxesIncluded: true` sur le-sac-chat). La TVA due est donc **incluse** dans le prix : 21/121 du prix de vente en Belgique, à compter dans la marge | rempli le 2026-11-22 |
 | Adresse de l'éditeur (mentions légales) | Rue des Eburons 66, Boîte 01, 4000 Liège, Belgique | confirmé le 2026-09-07 |
 | Directeur de la publication | Reda Tahraoui | confirmé le 2026-09-07 |
 | Email de contact client | **une adresse par store** (`contact@<domaine>`), pas une constante opérateur — elle vit dans le `BRIEF NICHE` | par store |
