@@ -32,7 +32,10 @@ updated: 2026-11-16
 - Le sac-chat et le Tabouret affichent « Les versements reprendront le 26 novembre ». Les deux boutiques versent sur le même compte Revolut ••••2554. Les 3 documents d'identité ont été déposés ce matin sur l'entité du Tabouret, la pause vient sans doute de cette vérification.
 - Le Tabouret de Bar (`nkzpcw-1y`) : 5 politiques et 6 pages légales portent maintenant le numéro BCE, le numéro de TVA et l'adresse complète (sauvegarde : `Niches/tabouret-de-bar/sauvegardes-2026-11-22/`). Numéro de TVA ajouté au profil de facturation, en vérification VIES. Adresse de facturation corrigée (« Ma boutique » remplacé par « Le Tabouret de Bar », n° 66, boîte 01). L'entité (Particulier) porte déjà le numéro de TVA et les 3 documents. Son adresse n'a pas de numéro de rue, comme le relevé Revolut : laissée telle quelle pour ne pas casser la vérification.
 
-**Reste.** Cartes pro à saisir par Raji sur les deux boutiques (pages d'ajout ouvertes ; abonnement du Tabouret payé par Visa ••••3823). Changement d'entité du sac-chat à décider par Raji. Estrora et Tildane n'affichent pas encore les numéros.
+- Tildane (`6373wj-0j`) : les textes légaux portaient déjà les deux numéros (ajoutés par une autre session). Adresse complétée (n° 66, boîte 01) sur 5 politiques et 7 pages ; sauvegarde : `Niches/jouet-interactif-chien/sauvegardes-2026-11-22/`. Numéro de TVA ajouté au profil de facturation (en vérification VIES), adresse de facturation corrigée (« Tildane », n° 66, boîte 01). Paiements actifs, versements reçus, sans pause, sur un compte PREPAYMENT SOLUTIONS EU SA ••••0668, différent du Revolut des deux autres boutiques.
+- Pilotage : la modale TVA de Tildane n'apparaît pas dans le snapshot Playwright ; il a fallu `browser_run_code_unsafe` (recherche dans `page.frames()`, clic à la souris). La touche Échap ferme les modales Shopify sans enregistrer.
+
+**Reste.** Cartes pro à saisir par Raji sur les trois boutiques (pages d'ajout ouvertes ; abonnements du Tabouret et de Tildane payés par Visa ••••3823). Changement d'entité du sac-chat à décider par Raji. Estrora n'affiche pas encore les numéros.
 
 ## [2026-11-18] — Tabouret de bar : reprise nocturne des carrousels v2 (nuit, Mac)
 
