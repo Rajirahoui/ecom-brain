@@ -99,3 +99,20 @@ Les 10 produits en brouillon sur la boutique (créés le 14-11, carrousel v1 de 
 | B8 | `tabouret-velours-accoudoirs-terracotta-gris-beige-lot-4` | 609759910532581 | 16373797978437 | D4 | sur la fiche, brouillon (2026-11-22, PC), 12 médias vérifiés |
 | B9 | `tabouret-velours-tresse-bleu-dore` | 604165178808964 | 16373668675909 | D3 | sur la fiche, brouillon (2026-11-22, PC), 12 médias vérifiés |
 | B10 | `tabouret-velours-vert-petale-70-cm` | 603909410134930 | 16373670936901 | D2 | sur la fiche, brouillon (2026-11-22, PC), 12 médias vérifiés |
+
+## Nouveaux produits (fiches du vault pas encore sur la boutique, lancés le 21-11 sur le PC)
+
+Raji (21-11) : après les brouillons, « reprendre les produits validés pas encore en brouillon ». Ce sont les fiches `fiches-produits/*.json` sans dossier v2 ni produit Shopify (268 au 21-11). Pour chacune : `<slug>-v2/_travail/config.json` → `_outils/carrousel_v2.py prompts|file` → génération Codex → contrôle image par image → `carrousel` et `alts` dans la fiche → `_Scripts/tb_produits.py <slug>` crée le produit **en brouillon** avec les 12 images. Décors : rotation D5 et suivants, choisis pour le contraste.
+
+⚠ 22-11 vers 01 h 30 : `tb_produits.py` échoue sur `HTTP 429 local_rate_limited` de la vitrine (`tb_descriptions_seo.ordres_collections` lit `products.json` de chaque collection pour le lien vers le produit suivant). Les carrousels sont prêts ; la création attend la levée de la limite.
+
+| # | Fiche | Temu | Décor | État |
+|---|---|---|---|---|
+| N1 | `tabouret-effet-rotin-pieds-noirs-75-cm` | 608866557372012 | D5 | carrousel fait (2026-11-22, PC), produit à créer |
+| N2 | `tabouret-metal-blanc-dossier-bois-75-cm` | 603446023422195 | D6 | carrousel fait (2026-11-22, PC), produit à créer |
+| N3 | `tabouret-simili-marron-vintage-reglable` | 609219549997582 | D7 | carrousel fait (2026-11-22, PC), produit à créer |
+| N4 | `tabouret-tissu-bleu-canard-accoudoirs-reglable` | 604116306752202 | D9 | en génération |
+| N5 | `tabouret-transparent-pieds-dores-66-cm` | 606466761178192 | D8 | en file |
+| N6 | `tabouret-velours-caramel-reglable` | 609430003368149 | D10 | en file |
+| N7 | `tabouret-velours-orange-capitonne-bois` | 608863872983776 | D11 | en file |
+| N8 | `tabouret-velours-vert-pied-chrome-reglable` | 604116306726411 | D12 | en file |
