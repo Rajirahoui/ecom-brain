@@ -7,7 +7,7 @@ const [codeFile, outFile, arg] = process.argv.slice(2);
 let code = fs.readFileSync(codeFile, 'utf8').replace('__ARG__', arg || 'null');
 
 const child = spawn('cmd', ['/c', 'npx', '-y', '@playwright/mcp@latest', '--extension'], {
-  env: { ...process.env, PLAYWRIGHT_MCP_EXTENSION_TOKEN: process.env.TOK },
+  env: { ...process.env, PLAYWRIGHT_MCP_EXTENSION_TOKEN: process.env.TOK, PLAYWRIGHT_MCP_PROFILE_DIR_NAME: process.env.PROFIL || 'Profile 1' },
   stdio: ['pipe', 'pipe', 'pipe'],
 });
 child.stderr.on('data', d => process.stderr.write('[srv] ' + d));
