@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Créas ardoise — revue</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: outil de travail calme, avant de lancer la campagne Meta.
+   IDEA: une planche de montage — chaque créa est une bande, chaque vidéo un écran de téléphone.
+   PICTURE: les vidéos elles-mêmes, en cadres 9:16, rien autour.
+   COLOUR and TYPE: ardoise profonde, craie claire, jaune lumineux de l'ardoise LED en accent ; Outfit + Inter.
+   LAYOUT: rangée de liens fixe, puis une bande par créa, cartes qui passent à la ligne. */
+:root{color-scheme:light dark;--bg:light-dark(#eef0f3,#15181d);--band:light-dark(#ffffff,#1c2027);--ink:light-dark(#16191e,#eef0f3);--mute:light-dark(#5b6470,#9aa3ae);--acc:#ffd43b;--acc-ink:#1a1500;--line:light-dark(#d9dde3,#2a2f38)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+header{padding:clamp(24px,4vw,48px) max(5vw,16px) 12px;max-width:1240px;margin:0 auto}
+h1{font:700 clamp(30px,4vw,44px)/1.05 Outfit,system-ui,sans-serif;margin:0 0 10px;text-wrap:balance}
+header p{margin:0;color:var(--mute);max-width:70ch}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:6px;overflow-x:auto;padding:10px max(5vw,16px)}
+nav a{flex:none;color:var(--ink);text-decoration:none;font-weight:600;font-size:14px;padding:10px 14px;border-radius:999px;border:1px solid var(--line);min-height:44px;display:flex;align-items:center}
+nav a:hover,nav a:focus-visible{background:var(--acc);color:var(--acc-ink);border-color:var(--acc);outline:none}
+main{max-width:1240px;margin:0 auto;padding:16px max(5vw,16px) 64px}
+section{background:var(--band);border:1px solid var(--line);border-radius:14px;padding:18px;margin-top:18px;scroll-margin-top:80px}
+h2{font:700 24px/1.1 Outfit,system-ui,sans-serif;margin:0 0 14px}
+h2 small{font:400 14px Inter,sans-serif;color:var(--mute);margin-left:8px}
+.ligne{display:flex;gap:18px;flex-wrap:wrap}
+figure{margin:0;width:min(280px,100%)}
+.cadre{position:relative;border-radius:12px;overflow:hidden;background:#000;aspect-ratio:9/16}
+.cadre video{display:block;width:100%;height:100%;object-fit:contain;background:#000}
+.code{position:absolute;top:8px;left:8px;z-index:2;background:var(--acc);color:var(--acc-ink);font:700 13px Inter,sans-serif;padding:3px 8px;border-radius:6px;pointer-events:none}
+figure.joue .cadre{outline:3px solid var(--acc);outline-offset:-3px}
+figcaption{padding:10px 2px 0}
+figcaption b{font-size:16px}.d{color:var(--mute);font-size:14px;white-space:nowrap}
+figcaption p{margin:4px 0 0;color:var(--mute);font-size:14px}
+footer{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px) 40px;color:var(--mute);font-size:14px}
+@media(max-width:600px){section{padding:12px}figure{width:100%}}
+</style></head><body>
+<header><h1>Créas de l'ardoise : la dernière version de chacune</h1>
+<p>8 créas complètes et leurs 2 hooks gardés, soit 24 vidéos. Voix de Lucie, musique de fond à -34 dB. Rien ne démarre seul : appuie sur play. Lancer une vidéo met les autres en pause.</p></header>
+<nav aria-label="Créas">{{NAV}}</nav>
+<main>{{CREAS}}</main>
+<footer>Versions téléphone (720×1280, son compris). Les fichiers pleine qualité pour Meta sont les « -musique.mp4 » de chaque dossier B00x-ardoise/_travail.</footer>
+<script>{
+const vids=[...document.querySelectorAll('video')];
+for(const v of vids){
+  v.addEventListener('play',()=>{for(const o of vids){if(o!==v&&!o.paused)o.pause()}v.closest('figure').classList.add('joue')});
+  v.addEventListener('pause',()=>v.closest('figure').classList.remove('joue'));
+}
+}</script>
+</body></html>
