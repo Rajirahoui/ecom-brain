@@ -1,0 +1,8 @@
+Reading additional input from stdin...
+{"type":"thread.started","thread_id":"01a20104-011d-7ff3-b204-bf127f055eb8"}
+{"type":"turn.started"}
+2026-11-22T02:09:30.597430Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when AuthRequired(AuthRequiredError { www_authenticate_header: "Bearer error=\"invalid_token\", error_description=\"Missing Authorization header\", resource_metadata=\"https://ubersuggest-mcp.neilpatelapi.com/.well-known/oauth-protected-resource/mcp\"" })
+2026-11-22T02:09:32.106001Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://127.0.0.1:27124/mcp/)")))
+2026-11-22T02:09:34.417174Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://127.0.0.1:27124/mcp/)")))
+2026-11-22T02:09:37.457456Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://127.0.0.1:27124/mcp/)")))
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"J’utilise l’outil de génération d’images pour produire le packshot demandé à partir des quatre références."}}
