@@ -120,8 +120,9 @@ Raji (21-11) : après les brouillons, « reprendre les produits validés pas enc
 | N10 | `tabouret-scandinave-coque-noire-hetre-69-cm` | 608958899181245 | D16 | carrousel fait (2026-11-22, PC), produit à créer |
 | N11 | `tabouret-coque-plastique-rouge-pied-chrome-reglable` | 603566550949622 | D13 | carrousel fait (2026-11-22, PC), produit à créer |
 | N12 | `tabouret-bouclette-beige-dossier-ouvert-66-cm` | 609440740828255 | D15 | carrousel fait (2026-11-22, PC), produit à créer |
-| N13 | `tabouret-rustique-bois-metal-dossier-74-cm` | 607485490518541 | D18 | en génération |
-| N14 | `tabouret-velours-beige-demi-accoudoirs-65-cm` | 609210154716275 | D17 | en file (même dessin que le B8, en beige, lot de 2) |
+| N13 | `tabouret-rustique-bois-metal-dossier-74-cm` | 607485490518541 | D18 | carrousel fait (2026-11-22, PC), produit à créer |
+| N14 | `tabouret-velours-beige-demi-accoudoirs-65-cm` | 609210154716275 | D17 | en génération (même dessin que le B8, en beige, lot de 2) |
+| N15 | `tabouret-bistro-bois-simili-noir-75-cm` | 601099657799116 | D21 | en file (avis réel n° 4 en image 12) |
 
 Reportés (22-11, données insuffisantes pour un carrousel juste ; à reprendre avec Raji) :
 - `tabouret-transparent-coussin-blanc-pied-chrome-reglable` (606676593809584) : hauteur « jusqu'à 80 cm » sans plage, photos en coloris mélangés (ambre, rose, gris), unique avis en anglais.
