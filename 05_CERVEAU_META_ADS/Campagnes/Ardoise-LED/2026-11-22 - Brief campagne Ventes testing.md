@@ -2,7 +2,7 @@
 type: brief-campagne
 produit: "Ardoise lumineuse LED (Tildane)"
 created: 2026-11-22
-statut: en construction
+statut: brouillon complet, non publié
 ---
 
 # Brief — campagne Ventes testing, ardoise Tildane (22/11)
@@ -14,10 +14,10 @@ Demande de Raji (22/11, ~10h) : « avec la méthode de Qamar, mets la pub en pla
 ## Structure
 
 - Compte : Tildane Ad Account `979626014755647` · page Tildane (pas d'Instagram en testing) · pixel Tildane.
-- Campagne : **`CBO – Testing – Ardoise`**, objectif Ventes, budget de campagne (CBO) **100 €/jour** (validé par Raji le 22/11), volume le plus élevé.
+- Campagne : **`CBO – Testing – Ardoise lumineuse`** (120252135592370737), objectif Ventes, budget de campagne (CBO) **100 €/jour** (validé par Raji le 22/11), volume le plus élevé.
 - 8 ensembles de pubs, un par créa : `B00n – Vidéo – <angle>`. Réglages : Maximiser les conversions, événement Achat, attribution standard, **démarrage le 23/11 à 00:00**, pays **France**, aucun intérêt, nom de l'entreprise renseigné (bénéficiaire et payeur).
 - 3 pubs par ensemble : `n.1` version complète, `n.2` et `n.3` les 2 hooks gardés. Format Original, toutes les améliorations créatives désactivées, bouton **Acheter**, URL `https://tildane.com/products/ardoise-lumineuse-led`.
-- **Tout est créé en PAUSE**. Raji active la campagne lui-même avant minuit. Elle part alors à 00:00.
+- **Tout est en BROUILLON** (rien publié). Raji : « prépare juste la CBO sans rien programmer ». Il choisit la date et publie lui-même.
 
 ## Vidéos (pleine qualité, `Niches/jouet-interactif-chien/videos/`)
 
@@ -59,12 +59,12 @@ Structure et angle du texte gagnant de Lekverk (T02, 57 pubs sur 82), réécrit 
 
 ## Étapes
 
-- [ ] 1. Importer les 24 vidéos dans la bibliothèque du compte.
-- [ ] 2. Créer la campagne (en pause).
-- [ ] 3. Créer l'ensemble B001 et ses 3 pubs, puis le relire.
-- [ ] 4. Faire B002 à B008 de la même façon.
-- [ ] 5. Relire les 8 ensembles et les 24 pubs : statut en pause, date, pays, budget, URL, texte.
-- [ ] 6. Faire le récap à Raji, puis consigner dans le DASHBOARD Meta et le Journal Meta.
+- [x] 1. Importer les 24 vidéos dans la bibliothèque du compte.
+- [x] 2. Créer la campagne (en pause).
+- [x] 3. Créer l'ensemble B001 et ses 3 pubs, puis le relire.
+- [x] 4. Faire B002 à B008 de la même façon.
+- [x] 5. Relire les 8 ensembles et les 24 pubs : statut en pause, date, pays, budget, URL, texte.
+- [x] 6. Faire le récap à Raji, puis consigner dans le DASHBOARD Meta et le Journal Meta.
 
 ## Points ouverts (signalés, pas bloquants pour Raji)
 

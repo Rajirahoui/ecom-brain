@@ -3,6 +3,8 @@
 > **État vivant uniquement.** Historique → [[📜 Journal Meta]]. Méthode : [[📖 PLAYBOOK Meta]].
 
 ## ▶️ PROCHAINE ACTION
+**▶ 2026-11-22 — Ardoise (Tildane) : campagne Ventes testing PRÊTE EN BROUILLON.** 1 CBO 100 €/j, 8 ensembles (une créa chacun), 24 pubs, vidéos vérifiées une par une. Raji a demandé « prépare juste la CBO sans rien programmer » : il relit, choisit la date (chauffe finie le 24/11 00:00 = J7 Qamar) et publie lui-même (« Vérifier et publier »). Brief : `Campagnes/Ardoise-LED/2026-11-22 - Brief campagne Ventes testing.md`.
+
 **⭐ 2026-11-03 — BASCULE SUR LA FORMATION QAMAR v2.** La nouvelle version (learn.qamar-ecom.com) remplace la stratégie du cerveau et **prend le dessus sur la v1, sans rien supprimer**. 34 vidéos nouvelles ou refaites transcrites (`raw/formation-qamar-ecom-v2/`), 31 identiques à la v1. [[📖 PLAYBOOK Meta]] réécrit (v1 dans `_Archives/`), checklist boutique v2, 4 pages sources + 7 nouvelles pages + 23 pages v1 enrichies. Ce qui change pour l'opérationnel : recherche produit = **4 méthodes TrendTrack** + Product Tracker (score /10) ; analyse = **0 concurrent direct sur le pays cible** idéalement ; boutique = **Horizon + sections reproduites par IA**, x3,5 / ≥ 24,99 € ; testing = **1 CBO 100 €/j, 8 ad sets × 3 variantes**, décisions au panier moyen, scaling sur place.
 - **À trancher par l'utilisateur (⚖️)** : bandeau cookies (la v2 le supprime — illégal UE avec Pixel), avis importés réécrits sans mention d'origine, prix barrés jamais pratiqués, achat de BM/comptes en cas de blocage.
 - **À compléter plus tard** : vidéos v2 manquantes (paramétrage boutique : paiements/marchés/pages légales ; « 2 - Prompt » et coaching 22/05 en erreur), phase Scaling verrouillée sur le compte, lives vides → [[05_CERVEAU_META_ADS/_Ressources/Recette - Transcription formation Qamar v2]].
@@ -130,7 +132,7 @@ Note outil : le filtre **Niche** de TrendTrack est inactif sur l'abonnement, et 
 ## Campagnes
 | # | Produit | Campagne (ID) | Structure | Budget/j | Statut | Résultats clés |
 |---|---|---|---|---|---|---|
-| — | _(aucune campagne pour l'instant)_ | — | — | — | — | — |
+| 1 | Ardoise lumineuse LED (Tildane) | `CBO – Testing – Ardoise lumineuse` (120252135592370737), compte 979626014755647 | CBO Ventes, 8 ensembles B001-B008 (France, Achat, broad), 3 pubs vidéo par ensemble = 24 | 100 € | **BROUILLON, rien publié** (22/11). Début pré-rempli 23/11 00:00 sur les 8 ensembles. Raji publie lui-même | — |
 
 ## Comptes & accès
 _(à renseigner — cf [[05_CERVEAU_META_ADS/_Ressources/Constantes compte]])_
