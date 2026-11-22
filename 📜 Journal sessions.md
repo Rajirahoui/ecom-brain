@@ -25,7 +25,10 @@ updated: 2026-11-16
 - `00_CERVEAU_MERE/01_Constantes_Operateur.md` : lignes BCE et TVA remplies, constat « non immatriculé » marqué levé.
 - Trois fichiers d'identité réunis dans `~/Desktop/Carte identité` (recto, verso, relevé Revolut comme justificatif de domicile). Le relevé n'a pas le numéro de rue.
 
-**Reste.** Régime TVA à confirmer (franchise ou normal). Dans l'admin Shopify, à faire par Raji : numéro de TVA dans Facturation, carte pro dans les moyens de paiement, et l'entité (par le support Shopify si le champ est bloqué). Estrora, Tildane et Le Tabouret de Bar n'affichent pas encore les numéros.
+- Admin Shopify du sac-chat, piloté dans le Chrome de Raji (extension Playwright) : numéro de TVA `BE1045394833` ajouté au profil de facturation, en vérification VIES. Adresse de facturation complétée (boîte 01, Liège).
+- Entité commerciale : type « Particulier », sans champ TVA. Shopify indique que changer de type crée une nouvelle entité, et que changer d'entité juridique demande au support de désactiver Shopify Payments. Rien n'a été modifié : décision à Raji.
+
+**Reste.** Régime TVA à confirmer (franchise ou normal). Carte pro à saisir par Raji (page d'ajout ouverte). Changement d'entité à décider par Raji. Estrora, Tildane et Le Tabouret de Bar n'affichent pas encore les numéros.
 
 ## [2026-11-18] — Tabouret de bar : reprise nocturne des carrousels v2 (nuit, Mac)
 
