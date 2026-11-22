@@ -115,4 +115,11 @@ Raji (21-11) : après les brouillons, « reprendre les produits validés pas enc
 | N5 | `tabouret-transparent-pieds-dores-66-cm` | 606466761178192 | D8 | carrousel fait (2026-11-22, PC), produit à créer |
 | N6 | `tabouret-velours-caramel-reglable` | 609430003368149 | D10 | carrousel fait (2026-11-22, PC), produit à créer |
 | N7 | `tabouret-velours-orange-capitonne-bois` | 608863872983776 | D11 | carrousel fait (2026-11-22, PC), produit à créer |
-| N8 | `tabouret-velours-vert-pied-chrome-reglable` | 604116306726411 | D12 | en génération |
+| N8 | `tabouret-velours-vert-pied-chrome-reglable` | 604116306726411 | D12 | carrousel fait (2026-11-22, PC), produit à créer |
+| N9 | `tabouret-effet-rotin-accoudoirs-75-cm` | 609759910562882 | D14 | en génération |
+| N10 | `tabouret-scandinave-coque-noire-hetre-69-cm` | 608958899181245 | D16 | en file |
+| N11 | `tabouret-coque-plastique-rouge-pied-chrome-reglable` | 603566550949622 | D13 | en file |
+
+Reportés (22-11, données insuffisantes pour un carrousel juste ; à reprendre avec Raji) :
+- `tabouret-transparent-coussin-blanc-pied-chrome-reglable` (606676593809584) : hauteur « jusqu'à 80 cm » sans plage, photos en coloris mélangés (ambre, rose, gris), unique avis en anglais.
+- `tabouret-cannage-simili-marron-cadre-noir` (608953262018971) : neuf photos, toutes en situation avec texte allemand, mains ou personnes ; pas de hauteur d'assise, seulement 96,5 cm au total.
