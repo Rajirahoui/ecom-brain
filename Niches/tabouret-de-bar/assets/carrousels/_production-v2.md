@@ -125,7 +125,9 @@ Raji (21-11) : après les brouillons, « reprendre les produits validés pas enc
 | N15 | `tabouret-bistro-bois-simili-noir-75-cm` | 601099657799116 | D21 | brouillon créé (2026-11-22, PC), 12 médias, gid 16403525632325 (avis réel n° 4 en image 12) |
 | N16 | `tabouret-lin-gris-fonce-capitonne-pieds-bois-70-cm` | 601099625198980 | D10 | en génération (avis réel n° 2 en image 12) |
 | N17 | `tabouret-chenille-noire-dossier-bandeau-65-cm-lot-4` | 609759910552518 | D13 | en file |
+| N18 | `tabouret-exterieur-hdpe-noir-accoudoirs-70-cm` | 607162730422451 | D12 | en file |
 
 Reportés (22-11, données insuffisantes pour un carrousel juste ; à reprendre avec Raji) :
 - `tabouret-transparent-coussin-blanc-pied-chrome-reglable` (606676593809584) : hauteur « jusqu'à 80 cm » sans plage, photos en coloris mélangés (ambre, rose, gris), unique avis en anglais.
 - `tabouret-cannage-simili-marron-cadre-noir` (608953262018971) : neuf photos, toutes en situation avec texte allemand, mains ou personnes ; pas de hauteur d'assise, seulement 96,5 cm au total.
+- `tabouret-bois-blanc-assise-beige-63-cm` (607494046860085) : les sept photos montrent des personnes ou des collages avec texte ; aucune vue propre du tabouret seul.
