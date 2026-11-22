@@ -111,8 +111,8 @@ Raji (21-11) : après les brouillons, « reprendre les produits validés pas enc
 | N1 | `tabouret-effet-rotin-pieds-noirs-75-cm` | 608866557372012 | D5 | carrousel fait (2026-11-22, PC), produit à créer |
 | N2 | `tabouret-metal-blanc-dossier-bois-75-cm` | 603446023422195 | D6 | carrousel fait (2026-11-22, PC), produit à créer |
 | N3 | `tabouret-simili-marron-vintage-reglable` | 609219549997582 | D7 | carrousel fait (2026-11-22, PC), produit à créer |
-| N4 | `tabouret-tissu-bleu-canard-accoudoirs-reglable` | 604116306752202 | D9 | en génération |
-| N5 | `tabouret-transparent-pieds-dores-66-cm` | 606466761178192 | D8 | en file |
+| N4 | `tabouret-tissu-bleu-canard-accoudoirs-reglable` | 604116306752202 | D9 | carrousel fait (2026-11-22, PC), produit à créer |
+| N5 | `tabouret-transparent-pieds-dores-66-cm` | 606466761178192 | D8 | en génération |
 | N6 | `tabouret-velours-caramel-reglable` | 609430003368149 | D10 | en file |
 | N7 | `tabouret-velours-orange-capitonne-bois` | 608863872983776 | D11 | en file |
 | N8 | `tabouret-velours-vert-pied-chrome-reglable` | 604116306726411 | D12 | en file |
