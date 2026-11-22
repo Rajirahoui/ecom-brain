@@ -132,7 +132,7 @@ Note outil : le filtre **Niche** de TrendTrack est inactif sur l'abonnement, et 
 ## Campagnes
 | # | Produit | Campagne (ID) | Structure | Budget/j | Statut | Résultats clés |
 |---|---|---|---|---|---|---|
-| 1 | Ardoise lumineuse LED (Tildane) | `CBO – Testing – Ardoise lumineuse` (120252135592370737), compte 979626014755647 | CBO Ventes, 8 ensembles B001-B008 (France, Achat, broad), 3 pubs vidéo par ensemble = 24 | 100 € | **BROUILLON, rien publié** (22/11). Début 24/11 00:00 sur les 8 ensembles (chauffe coupée le 23/11 23:00). Publication BLOQUÉE par Meta (fil Instagram exige 4:5) : version 4:5 posée sur le seul groupe « Fils » de la 1.1 (erreur levée), 23 pubs à faire après GO de Raji | — |
+| 1 | Ardoise lumineuse LED (Tildane) | `CBO – Testing – Ardoise lumineuse` (120252135592370737), compte 979626014755647 | CBO Ventes, 8 ensembles B001-B008 (France, Achat, broad), 3 pubs vidéo par ensemble = 24 | 100 € | **BROUILLON, rien publié** (22/11). Début 24/11 00:00 sur les 8 ensembles (chauffe coupée le 23/11 23:00). Version 4:5 posée sur le seul groupe « Fils » des 24 pubs (Stories/Reels en 9:16) : « Vérifier et publier » = 0 erreur sur 24 (22/11 ~22h). Prête à publier, attend le GO de Raji | — |
 
 ## Comptes & accès
 _(à renseigner — cf [[05_CERVEAU_META_ADS/_Ressources/Constantes compte]])_
