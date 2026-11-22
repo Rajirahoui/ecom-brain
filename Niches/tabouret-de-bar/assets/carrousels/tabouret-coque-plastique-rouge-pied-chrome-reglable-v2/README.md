@@ -4,7 +4,7 @@ niche: "Tabouret de bar"
 produit: "Tabouret de bar à coque monobloc en polypropylène rouge, vérin, repose-pieds et socle rond chromés, assise réglable de 59 à 80 cm — lot de 2"
 fournisseur: "Temu 603566550949622"
 created: 2026-11-22
-statut: carrousel fait sur le PC (2026-11-22) ; produit pas encore créé sur Shopify
+statut: sur la fiche en brouillon (2026-11-22), fait sur le PC
 ---
 
 # Carrousel v2 — Tabouret de bar coque rouge, pied chromé, réglable
@@ -43,3 +43,8 @@ Nouveau produit N11 : la fiche existait dans le vault, pas sur la boutique. Conf
 **Contrôle :** les 12 images ont été regardées. Produit fidèle :
 - coque monobloc rouge satinée, profil en S ;
 - vérin chromé avec manette, repose-pieds en boucle, socle rond chromé avec la petite pièce rouge au pied de la colonne.
+
+## Sur la boutique (2026-11-22)
+
+- Produit créé **en brouillon** par `_Scripts/tb_produits.py` (via `scratchpad/creer_brouillons.py`, sans lecture de la vitrine bloquée en 429) : `tabouret-de-bar-rouge-coque-plastique-pied-chrome-lot-de-2` (`gid://shopify/Product/16403510526277`), 12 images.
+- Vérifié par l'API Admin : statut DRAFT, 12 médias, ordre et textes alternatifs OK.

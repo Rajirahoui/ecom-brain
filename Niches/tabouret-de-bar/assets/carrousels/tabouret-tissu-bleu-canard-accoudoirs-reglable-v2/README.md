@@ -4,7 +4,7 @@ niche: "Tabouret de bar"
 produit: "Tabouret de bar fauteuil en tissu tissé bleu canard capitonné, accoudoirs évasés, vérin noir, repose-pieds en piste, pied carré noir, assise réglable de 58 à 83 cm — à l'unité"
 fournisseur: "Temu 604116306752202"
 created: 2026-11-22
-statut: carrousel fait sur le PC (2026-11-22) ; produit pas encore créé sur Shopify
+statut: sur la fiche en brouillon (2026-11-22), fait sur le PC
 ---
 
 # Carrousel v2 — Tabouret de bar fauteuil en tissu bleu canard, réglable
@@ -49,3 +49,8 @@ Nouveau produit N4 : la fiche existait dans le vault, pas sur la boutique. Confi
 - tissu tissé bleu canard, capitonné en carrés (deux rangs de trois au dossier, trois à l'assise) ;
 - accoudoirs évasés ;
 - vérin noir avec manette, repose-pieds noir en forme de piste, pied carré noir.
+
+## Sur la boutique (2026-11-22)
+
+- Produit créé **en brouillon** par `_Scripts/tb_produits.py` (via `scratchpad/creer_brouillons.py`, sans lecture de la vitrine bloquée en 429) : `tabouret-de-bar-tissu-bleu-canard-accoudoirs-reglable` (`gid://shopify/Product/16403508363589`), 12 images.
+- Vérifié par l'API Admin : statut DRAFT, 12 médias, ordre et textes alternatifs OK.

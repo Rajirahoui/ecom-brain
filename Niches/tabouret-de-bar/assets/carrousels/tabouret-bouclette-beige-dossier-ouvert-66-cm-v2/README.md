@@ -4,7 +4,7 @@ niche: "Tabouret de bar"
 produit: "Tabouret de bar en bouclette beige, dossier en bandeau courbe séparé de l'assise, structure en métal noir mat, assise fixe à 66 cm — lot de 2"
 fournisseur: "Temu 609440740828255"
 created: 2026-11-22
-statut: carrousel fait sur le PC (2026-11-22) ; produit pas encore créé sur Shopify
+statut: sur la fiche en brouillon (2026-11-22), fait sur le PC
 ---
 
 # Carrousel v2 — Tabouret de bar bouclette beige, dossier ouvert, 66 cm
@@ -40,3 +40,8 @@ Nouveau produit N12 : la fiche existait dans le vault, pas sur la boutique. Conf
 - dossier en bandeau courbe, détaché de l'assise ronde ;
 - montants arrière noirs et barre courbe au dos ;
 - quatre pieds noirs, entretoises en H.
+
+## Sur la boutique (2026-11-22)
+
+- Produit créé **en brouillon** par `_Scripts/tb_produits.py` (via `scratchpad/creer_brouillons.py`, sans lecture de la vitrine bloquée en 429) : `tabouret-de-bar-bouclette-beige-66-cm-lot-de-2` (`gid://shopify/Product/16403510559045`), 12 images.
+- Vérifié par l'API Admin : statut DRAFT, 12 médias, ordre et textes alternatifs OK.

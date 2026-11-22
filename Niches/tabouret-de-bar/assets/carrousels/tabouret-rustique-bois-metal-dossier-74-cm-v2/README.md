@@ -4,7 +4,7 @@ niche: "Tabouret de bar"
 produit: "Tabouret de bar industriel : assise ronde et dossier en panneau aspect bois vieilli, dossier sur une plaque de métal courbe, quatre pieds en métal noir, anneau repose-pieds à 33 cm, assise fixe à 74 cm — lot de 2"
 fournisseur: "Temu 607485490518541"
 created: 2026-11-22
-statut: carrousel fait sur le PC (2026-11-22) ; produit pas encore créé sur Shopify
+statut: sur la fiche en brouillon (2026-11-22), fait sur le PC
 ---
 
 # Carrousel v2 — Tabouret de bar industriel bois et métal, à dossier, 74 cm
@@ -42,3 +42,8 @@ Nouveau produit N13 : la fiche existait dans le vault, pas sur la boutique. Conf
 - cerclage noir riveté sous l'assise ;
 - plaque de métal courbe sous le dossier ;
 - quatre pieds carrés noirs, anneau repose-pieds noir.
+
+## Sur la boutique (2026-11-22)
+
+- Produit créé **en brouillon** par `_Scripts/tb_produits.py` (via `scratchpad/creer_brouillons.py`, sans lecture de la vitrine bloquée en 429) : `tabouret-de-bar-industriel-bois-metal-dossier-74-cm-lot-de-2` (`gid://shopify/Product/16403510690117`), 12 images.
+- Vérifié par l'API Admin : statut DRAFT, 12 médias, ordre et textes alternatifs OK.

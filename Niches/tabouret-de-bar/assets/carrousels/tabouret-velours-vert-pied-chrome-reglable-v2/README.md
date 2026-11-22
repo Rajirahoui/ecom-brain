@@ -4,7 +4,7 @@ niche: "Tabouret de bar"
 produit: "Tabouret de bar en velours vert, coque à couture courbe, petites oreilles à l'avant de l'assise, vérin, anneau repose-pieds et socle rond chromés, assise réglable de 61 à 82 cm — lot de 2"
 fournisseur: "Temu 604116306726411"
 created: 2026-11-22
-statut: carrousel fait sur le PC (2026-11-22) ; produit pas encore créé sur Shopify
+statut: sur la fiche en brouillon (2026-11-22), fait sur le PC
 ---
 
 # Carrousel v2 — Tabouret de bar velours vert, pied chromé, réglable
@@ -45,3 +45,8 @@ Nouveau produit N8 : la fiche existait dans le vault, pas sur la boutique. Confi
 - velours vert émeraude ;
 - dossier à couture courbe en travers, petites oreilles évasées à l'avant de l'assise ;
 - vérin chromé avec manette, anneau repose-pieds et socle rond chromés.
+
+## Sur la boutique (2026-11-22)
+
+- Produit créé **en brouillon** par `_Scripts/tb_produits.py` (via `scratchpad/creer_brouillons.py`, sans lecture de la vitrine bloquée en 429) : `tabouret-de-bar-velours-vert-pied-chrome-reglable-lot-de-2` (`gid://shopify/Product/16403510362437`), 12 images.
+- Vérifié par l'API Admin : statut DRAFT, 12 médias, ordre et textes alternatifs OK.

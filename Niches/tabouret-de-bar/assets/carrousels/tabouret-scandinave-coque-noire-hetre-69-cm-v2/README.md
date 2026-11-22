@@ -4,7 +4,7 @@ niche: "Tabouret de bar"
 produit: "Tabouret de bar scandinave à coque noire, coussin en simili cuir noir, quatre pieds évasés en hêtre massif, anneau repose-pieds chromé à 30 cm, assise fixe à 69 cm — lot de 2"
 fournisseur: "Temu 608958899181245"
 created: 2026-11-22
-statut: carrousel fait sur le PC (2026-11-22) ; produit pas encore créé sur Shopify
+statut: sur la fiche en brouillon (2026-11-22), fait sur le PC
 ---
 
 # Carrousel v2 — Tabouret de bar scandinave coque noire, pieds en hêtre, 69 cm
@@ -42,3 +42,8 @@ Nouveau produit N10 : la fiche existait dans le vault, pas sur la boutique. Conf
 - coussin rond en simili cuir noir surpiqué ;
 - raccord noir sous l'assise ;
 - quatre pieds évasés en hêtre clair, anneau repose-pieds chromé.
+
+## Sur la boutique (2026-11-22)
+
+- Produit créé **en brouillon** par `_Scripts/tb_produits.py` (via `scratchpad/creer_brouillons.py`, sans lecture de la vitrine bloquée en 429) : `tabouret-de-bar-scandinave-coque-noire-hetre-69-cm-lot-de-2` (`gid://shopify/Product/16403510460741`), 12 images.
+- Vérifié par l'API Admin : statut DRAFT, 12 médias, ordre et textes alternatifs OK.

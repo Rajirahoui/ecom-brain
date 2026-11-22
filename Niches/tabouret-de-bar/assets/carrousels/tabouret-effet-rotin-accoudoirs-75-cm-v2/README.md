@@ -4,7 +4,7 @@ niche: "Tabouret de bar"
 produit: "Tabouret de bar fauteuil en cordage tressé effet rotin, à accoudoirs, coussin noir, quatre pieds en métal noir, repose-pieds carré à 26 cm, assise fixe à 75 cm — lot de 2"
 fournisseur: "Temu 609759910562882"
 created: 2026-11-22
-statut: carrousel fait sur le PC (2026-11-22) ; produit pas encore créé sur Shopify
+statut: sur la fiche en brouillon (2026-11-22), fait sur le PC
 ---
 
 # Carrousel v2 — Tabouret de bar effet rotin à accoudoirs, 75 cm
@@ -40,3 +40,8 @@ Nouveau produit N9 : la fiche existait dans le vault, pas sur la boutique. Confi
 - cordage enroulé couleur miel, dossier en grille ouverte, accoudoirs à barreaux verticaux ;
 - coussin noir attaché par deux liens ;
 - quatre pieds noirs, repose-pieds carré.
+
+## Sur la boutique (2026-11-22)
+
+- Produit créé **en brouillon** par `_Scripts/tb_produits.py` (via `scratchpad/creer_brouillons.py`, sans lecture de la vitrine bloquée en 429) : `tabouret-de-bar-effet-rotin-accoudoirs-75-cm-lot-de-2` (`gid://shopify/Product/16403510427973`), 12 images.
+- Vérifié par l'API Admin : statut DRAFT, 12 médias, ordre et textes alternatifs OK.

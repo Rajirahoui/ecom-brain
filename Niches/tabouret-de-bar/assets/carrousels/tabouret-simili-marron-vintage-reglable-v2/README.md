@@ -4,7 +4,7 @@ niche: "Tabouret de bar"
 produit: "Tabouret de bar vintage en simili cuir marron vieilli, coutures verticales, vérin, repose-pieds et socle rond noirs, assise réglable de 62 à 83 cm — lot de 2"
 fournisseur: "Temu 609219549997582"
 created: 2026-11-21
-statut: carrousel fait sur le PC (2026-11-22) ; produit pas encore créé sur Shopify
+statut: sur la fiche en brouillon (2026-11-22), fait sur le PC
 ---
 
 # Carrousel v2 — Tabouret de bar vintage simili marron, réglable
@@ -46,3 +46,8 @@ Nouveau produit N3 : la fiche existait dans le vault, pas sur la boutique. Confi
 - dossier à coutures verticales, couture centrale au dos ;
 - assise surpiquée ;
 - vérin noir avec manette, anneau repose-pieds et socle rond noirs.
+
+## Sur la boutique (2026-11-22)
+
+- Produit créé **en brouillon** par `_Scripts/tb_produits.py` (via `scratchpad/creer_brouillons.py`, sans lecture de la vitrine bloquée en 429) : `tabouret-de-bar-vintage-simili-marron-reglable-lot-de-2` (`gid://shopify/Product/16403507839301`), 12 images.
+- Vérifié par l'API Admin : statut DRAFT, 12 médias, ordre et textes alternatifs OK.

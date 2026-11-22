@@ -4,7 +4,7 @@ niche: "Tabouret de bar"
 produit: "Tabouret de bar en velours orange, haut dossier capitonné à boutons, clous argentés, anneau décoratif au dos, quatre pieds en bois massif noir avec traverses, assise fixe d'environ 66 cm — lot de 2"
 fournisseur: "Temu 608863872983776"
 created: 2026-11-22
-statut: carrousel fait sur le PC (2026-11-22) ; produit pas encore créé sur Shopify
+statut: sur la fiche en brouillon (2026-11-22), fait sur le PC
 ---
 
 # Carrousel v2 — Tabouret de bar velours orange capitonné, pieds en bois
@@ -39,3 +39,8 @@ Nouveau produit N7 : la fiche existait dans le vault, pas sur la boutique. Confi
 - clous argentés sur les côtés du dossier et le bas de l'assise ;
 - anneau argenté au dos ;
 - quatre pieds carrés en bois noir, traverses basses.
+
+## Sur la boutique (2026-11-22)
+
+- Produit créé **en brouillon** par `_Scripts/tb_produits.py` (via `scratchpad/creer_brouillons.py`, sans lecture de la vitrine bloquée en 429) : `tabouret-de-bar-velours-orange-capitonne-bois-lot-de-2` (`gid://shopify/Product/16403510100293`), 12 images.
+- Vérifié par l'API Admin : statut DRAFT, 12 médias, ordre et textes alternatifs OK.

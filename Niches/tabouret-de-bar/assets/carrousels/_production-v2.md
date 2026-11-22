@@ -104,25 +104,25 @@ Les 10 produits en brouillon sur la boutique (créés le 14-11, carrousel v1 de 
 
 Raji (21-11) : après les brouillons, « reprendre les produits validés pas encore en brouillon ». Ce sont les fiches `fiches-produits/*.json` sans dossier v2 ni produit Shopify (268 au 21-11). Pour chacune : `<slug>-v2/_travail/config.json` → `_outils/carrousel_v2.py prompts|file` → génération Codex → contrôle image par image → `carrousel` et `alts` dans la fiche → `_Scripts/tb_produits.py <slug>` crée le produit **en brouillon** avec les 12 images. Décors : rotation D5 et suivants, choisis pour le contraste.
 
-⚠ 22-11 vers 01 h 30 : `tb_produits.py` échoue sur `HTTP 429 local_rate_limited` de la vitrine (`tb_descriptions_seo.ordres_collections` lit `products.json` de chaque collection pour le lien vers le produit suivant). Les carrousels sont prêts ; la création attend la levée de la limite.
+⚠ 22-11 : la vitrine renvoie `HTTP 429 local_rate_limited` sur `/collections/*/products.json` pour notre IP (encore 2 h plus tard ; `/products.json` passe). `tb_descriptions_seo.ordres_collections` lit ces pages pour le lien « produit suivant ». Or un produit pas encore créé n'est dans aucune collection de la vitrine : son produit suivant vaut None de toute façon (`suivants_par_collection`, docstring). Les brouillons ont donc été créés par `scratchpad/creer_brouillons.py`, qui appelle `tb_produits.traiter` avec des ordres vides : description identique. Le lien « produit suivant » se posera à la publication (étape 8), quand `tb_descriptions_seo` repassera sur toutes les fiches.
 
 | # | Fiche | Temu | Décor | État |
 |---|---|---|---|---|
-| N1 | `tabouret-effet-rotin-pieds-noirs-75-cm` | 608866557372012 | D5 | carrousel fait (2026-11-22, PC), produit à créer |
-| N2 | `tabouret-metal-blanc-dossier-bois-75-cm` | 603446023422195 | D6 | carrousel fait (2026-11-22, PC), produit à créer |
-| N3 | `tabouret-simili-marron-vintage-reglable` | 609219549997582 | D7 | carrousel fait (2026-11-22, PC), produit à créer |
-| N4 | `tabouret-tissu-bleu-canard-accoudoirs-reglable` | 604116306752202 | D9 | carrousel fait (2026-11-22, PC), produit à créer |
-| N5 | `tabouret-transparent-pieds-dores-66-cm` | 606466761178192 | D8 | carrousel fait (2026-11-22, PC), produit à créer |
-| N6 | `tabouret-velours-caramel-reglable` | 609430003368149 | D10 | carrousel fait (2026-11-22, PC), produit à créer |
-| N7 | `tabouret-velours-orange-capitonne-bois` | 608863872983776 | D11 | carrousel fait (2026-11-22, PC), produit à créer |
-| N8 | `tabouret-velours-vert-pied-chrome-reglable` | 604116306726411 | D12 | carrousel fait (2026-11-22, PC), produit à créer |
-| N9 | `tabouret-effet-rotin-accoudoirs-75-cm` | 609759910562882 | D14 | carrousel fait (2026-11-22, PC), produit à créer |
-| N10 | `tabouret-scandinave-coque-noire-hetre-69-cm` | 608958899181245 | D16 | carrousel fait (2026-11-22, PC), produit à créer |
-| N11 | `tabouret-coque-plastique-rouge-pied-chrome-reglable` | 603566550949622 | D13 | carrousel fait (2026-11-22, PC), produit à créer |
-| N12 | `tabouret-bouclette-beige-dossier-ouvert-66-cm` | 609440740828255 | D15 | carrousel fait (2026-11-22, PC), produit à créer |
-| N13 | `tabouret-rustique-bois-metal-dossier-74-cm` | 607485490518541 | D18 | carrousel fait (2026-11-22, PC), produit à créer |
-| N14 | `tabouret-velours-beige-demi-accoudoirs-65-cm` | 609210154716275 | D17 | en génération (même dessin que le B8, en beige, lot de 2) |
-| N15 | `tabouret-bistro-bois-simili-noir-75-cm` | 601099657799116 | D21 | en file (avis réel n° 4 en image 12) |
+| N1 | `tabouret-effet-rotin-pieds-noirs-75-cm` | 608866557372012 | D5 | brouillon créé (2026-11-22, PC), 12 médias vérifiés, gid 16403506004293 |
+| N2 | `tabouret-metal-blanc-dossier-bois-75-cm` | 603446023422195 | D6 | brouillon créé (2026-11-22, PC), 12 médias vérifiés, gid 16403507216709 |
+| N3 | `tabouret-simili-marron-vintage-reglable` | 609219549997582 | D7 | brouillon créé (2026-11-22, PC), 12 médias vérifiés, gid 16403507839301 |
+| N4 | `tabouret-tissu-bleu-canard-accoudoirs-reglable` | 604116306752202 | D9 | brouillon créé (2026-11-22, PC), 12 médias vérifiés, gid 16403508363589 |
+| N5 | `tabouret-transparent-pieds-dores-66-cm` | 606466761178192 | D8 | brouillon créé (2026-11-22, PC), 12 médias vérifiés, gid 16403508855109 |
+| N6 | `tabouret-velours-caramel-reglable` | 609430003368149 | D10 | brouillon créé (2026-11-22, PC), 12 médias vérifiés, gid 16403509576005 |
+| N7 | `tabouret-velours-orange-capitonne-bois` | 608863872983776 | D11 | brouillon créé (2026-11-22, PC), 12 médias vérifiés, gid 16403510100293 |
+| N8 | `tabouret-velours-vert-pied-chrome-reglable` | 604116306726411 | D12 | brouillon créé (2026-11-22, PC), 12 médias vérifiés, gid 16403510362437 |
+| N9 | `tabouret-effet-rotin-accoudoirs-75-cm` | 609759910562882 | D14 | brouillon créé (2026-11-22, PC), 12 médias vérifiés, gid 16403510427973 |
+| N10 | `tabouret-scandinave-coque-noire-hetre-69-cm` | 608958899181245 | D16 | brouillon créé (2026-11-22, PC), 12 médias vérifiés, gid 16403510460741 |
+| N11 | `tabouret-coque-plastique-rouge-pied-chrome-reglable` | 603566550949622 | D13 | brouillon créé (2026-11-22, PC), 12 médias vérifiés, gid 16403510526277 |
+| N12 | `tabouret-bouclette-beige-dossier-ouvert-66-cm` | 609440740828255 | D15 | brouillon créé (2026-11-22, PC), 12 médias vérifiés, gid 16403510559045 |
+| N13 | `tabouret-rustique-bois-metal-dossier-74-cm` | 607485490518541 | D18 | brouillon créé (2026-11-22, PC), 12 médias vérifiés, gid 16403510690117 |
+| N14 | `tabouret-velours-beige-demi-accoudoirs-65-cm` | 609210154716275 | D17 | brouillon créé (2026-11-22, PC), 12 médias, gid 16403514589509 (même dessin que le B8, en beige, lot de 2) |
+| N15 | `tabouret-bistro-bois-simili-noir-75-cm` | 601099657799116 | D21 | en génération (avis réel n° 4 en image 12) |
 
 Reportés (22-11, données insuffisantes pour un carrousel juste ; à reprendre avec Raji) :
 - `tabouret-transparent-coussin-blanc-pied-chrome-reglable` (606676593809584) : hauteur « jusqu'à 80 cm » sans plage, photos en coloris mélangés (ambre, rose, gris), unique avis en anglais.

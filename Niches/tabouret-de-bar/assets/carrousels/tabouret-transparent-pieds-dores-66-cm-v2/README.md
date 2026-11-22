@@ -4,7 +4,7 @@ niche: "Tabouret de bar"
 produit: "Tabouret de bar à coque transparente avec dossier, quatre pieds en métal doré, anneau repose-pieds doré à 21,5 cm, assise fixe à 66 cm — lot de 2"
 fournisseur: "Temu 606466761178192"
 created: 2026-11-22
-statut: carrousel fait sur le PC (2026-11-22) ; produit pas encore créé sur Shopify
+statut: sur la fiche en brouillon (2026-11-22), fait sur le PC
 ---
 
 # Carrousel v2 — Tabouret de bar transparent, pieds dorés, 66 cm
@@ -40,3 +40,8 @@ Nouveau produit N5 : la fiche existait dans le vault, pas sur la boutique. Confi
 - coque monobloc transparente à dossier ;
 - quatre pieds fuselés dorés, petit cadre doré sous la coque ;
 - anneau repose-pieds doré, patins noirs.
+
+## Sur la boutique (2026-11-22)
+
+- Produit créé **en brouillon** par `_Scripts/tb_produits.py` (via `scratchpad/creer_brouillons.py`, sans lecture de la vitrine bloquée en 429) : `tabouret-de-bar-transparent-pieds-dores-66-cm-lot-de-2` (`gid://shopify/Product/16403508855109`), 12 images.
+- Vérifié par l'API Admin : statut DRAFT, 12 médias, ordre et textes alternatifs OK.

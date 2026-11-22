@@ -4,7 +4,7 @@ niche: "Tabouret de bar"
 produit: "Tabouret de bar en métal blanc, petit dossier en bois clair sur deux tubes, assise ronde blanche, anneau repose-pieds à 29 cm, assise fixe à 75,5 cm — lot de 2"
 fournisseur: "Temu 603446023422195"
 created: 2026-11-21
-statut: carrousel fait sur le PC (2026-11-22) ; produit pas encore créé sur Shopify
+statut: sur la fiche en brouillon (2026-11-22), fait sur le PC
 ---
 
 # Carrousel v2 — Tabouret de bar métal blanc, dossier en bois, 75 cm
@@ -43,3 +43,8 @@ Nouveau produit N2 : la fiche existait dans le vault, pas sur la boutique. Confi
 - panneau de dossier en bois clair sur deux tubes blancs ;
 - assise ronde blanche ;
 - quatre pieds en acier blanc, anneau repose-pieds blanc.
+
+## Sur la boutique (2026-11-22)
+
+- Produit créé **en brouillon** par `_Scripts/tb_produits.py` (via `scratchpad/creer_brouillons.py`, sans lecture de la vitrine bloquée en 429) : `tabouret-de-bar-metal-blanc-dossier-bois-75-cm-lot-de-2` (`gid://shopify/Product/16403507216709`), 12 images.
+- Vérifié par l'API Admin : statut DRAFT, 12 médias, ordre et textes alternatifs OK.
