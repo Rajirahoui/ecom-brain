@@ -16,6 +16,16 @@ updated: 2026-11-16
 - Prises : 4 images conformes, 8 nettoyées au pixel, 9 trop « allemandes » (point, encoches, clip en bas). Pour ces 9, la plaque est remplacée par la prise française propre de la copie n° 64. L'outil `_outils/prise_greffe.py` est écrit pour ça et testé (il reproduit la correction au pixel près).
 - Cadrage : Codex rend la paire plus large que les 60 % demandés, entre 61 et 78 % (les originaux sont eux-mêmes à environ 71 %). La n° 47 est refaite une fois (80 %, puis 76 %). Les autres sont gardées.
 - Toutes les copies du lot v2 (groupes 1 à 9) sont maintenant en ligne. Table d'attribution des décors complétée pour ces 21 copies.
+## [2026-11-22] — Numéro d'entreprise et TVA de Raji sur le-sac-chat (matin, Mac)
+
+**Contexte.** Raji est maintenant inscrit à la BCE. Il a donné ses numéros : entreprise 1045.394.833, TVA BE 1045.394.833. Il ne peut plus les ajouter lui-même à l'entité Shopify du sac-chat.
+
+**Fait.**
+- Le-sac-chat (`xsag03-1j`), par l'Admin API : coordonnées, mentions légales, conditions de service et politique de retour portent l'exploitant (entreprise en personne physique), l'adresse avec la boîte 01, le numéro BCE et le numéro de TVA. Les 4 pages en ligne sont vérifiées. Sauvegarde d'avant : `Niches/le-sac-chat/outils-boutique/sauvegardes-2026-11-22/politiques-avant-tva.json`.
+- `00_CERVEAU_MERE/01_Constantes_Operateur.md` : lignes BCE et TVA remplies, constat « non immatriculé » marqué levé.
+- Trois fichiers d'identité réunis dans `~/Desktop/Carte identité` (recto, verso, relevé Revolut comme justificatif de domicile). Le relevé n'a pas le numéro de rue.
+
+**Reste.** Régime TVA à confirmer (franchise ou normal). Dans l'admin Shopify, à faire par Raji : numéro de TVA dans Facturation, carte pro dans les moyens de paiement, et l'entité (par le support Shopify si le champ est bloqué). Estrora, Tildane et Le Tabouret de Bar n'affichent pas encore les numéros.
 
 ## [2026-11-18] — Tabouret de bar : reprise nocturne des carrousels v2 (nuit, Mac)
 

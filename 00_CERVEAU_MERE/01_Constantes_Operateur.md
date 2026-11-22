@@ -49,11 +49,11 @@ Une seule entité juridique, quel que soit le nombre de marques.
 | Champ | Valeur | Statut |
 |---|---|---|
 | Modèle de marque | **une marque par niche** — décision arrêtée le 2026-08-11 | acté |
-| Raison sociale (éditeur) | **aucune** — l'exploitant est **Reda Tahraoui**, personne physique. Les stores portent des noms commerciaux (Estrora…), pas des raisons sociales | BLOQUANT |
-| Forme juridique | **aucune — Raji opère en particulier, sans immatriculation** (constaté le 2026-09-07) | BLOQUANT |
-| SIREN / SIRET | `<…>` — **sans objet si l'entité est belge** : la BCE délivre un numéro d'entreprise `0XXX.XXX.XXX`, pas un SIRET | À REMPLIR |
-| Numéro d'entreprise BCE (si entité belge) | `<…>` | À REMPLIR |
-| TVA intracommunautaire | `<FR… ou "franchise en base — mention obligatoire sur factures">` | À REMPLIR |
+| Raison sociale (éditeur) | **aucune** : l'exploitant est **Reda Tahraoui**, entreprise en personne physique. Les stores portent des noms commerciaux (Estrora…), pas des raisons sociales | rempli le 2026-11-22 |
+| Forme juridique | **entreprise en personne physique (indépendant), inscrite à la BCE**. Avant : particulier sans immatriculation (constaté le 2026-09-07) | rempli le 2026-11-22 |
+| SIREN / SIRET | sans objet : l'entité est belge, la BCE délivre un numéro d'entreprise, pas un SIRET | sans objet |
+| Numéro d'entreprise BCE | **1045.394.833** (donné par Raji le 2026-11-22, chiffre de contrôle modulo 97 vérifié) | rempli le 2026-11-22 |
+| TVA intracommunautaire | **BE 1045.394.833** (donné par Raji le 2026-11-22). Régime à confirmer : franchise (mention « Régime particulier de franchise des petites entreprises » sur les factures) ou régime normal | numéro rempli, régime À CONFIRMER |
 | Adresse de l'éditeur (mentions légales) | Rue des Eburons 66, Boîte 01, 4000 Liège, Belgique | confirmé le 2026-09-07 |
 | Directeur de la publication | Reda Tahraoui | confirmé le 2026-09-07 |
 | Email de contact client | **une adresse par store** (`contact@<domaine>`), pas une constante opérateur — elle vit dans le `BRIEF NICHE` | par store |
@@ -63,6 +63,9 @@ Une seule entité juridique, quel que soit le nombre de marques.
 | Délégué / responsable RGPD | Reda Tahraoui | confirmé le 2026-09-07 |
 
 > [!warning] Ces champs alimentent les mentions légales, les CGV et la politique de confidentialité de **chaque** store. Ils se recopient, ils ne se réécrivent pas store par store.
+
+> [!success] Levé le 2026-11-22
+> Raji est inscrit à la BCE : numéro d'entreprise 1045.394.833, TVA BE 1045.394.833. Le constat ci-dessous reste pour l'historique. Le-sac-chat porte les deux numéros depuis le 2026-11-22 (coordonnées, mentions légales, conditions de service, politique de retour). Estrora, Tildane et Le Tabouret de Bar ne les portent pas encore.
 
 > [!danger] Constat du 2026-09-07 — l'opérateur n'est pas immatriculé
 > Raji vend depuis la Belgique et vise le marché français, **en tant que particulier, sans numéro d'entreprise ni numéro de TVA**.
