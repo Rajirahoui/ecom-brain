@@ -2,7 +2,7 @@
 type: journal
 title: Journal de révisions
 cerveau: ETUDES
-updated: 2026-11-21
+updated: 2026-11-23
 tags: [etudes, revisions]
 ---
 
@@ -68,6 +68,12 @@ tags: [etudes, revisions]
 | Marketing | 10 — Fin des indicateurs : prix moyen, indice de prix (colas) · demande : NA × quantité × fréquence, céréales 2009-2019, taux de pénétration, d'équipement, d'occupation, indice de saisonnalité | 2026-11-21 | 1 (J+1) | 2026-11-22 | à faire |
 | Actualité économique | 03 — La démographie : cible, population mondiale, taux de croissance (Pn − P0) / P0 × 100, variation absolue / relative, piège des %, transition démographique, vieillissement (silver boom, caisse lente), solde naturel, solde migratoire | 2026-11-21 | 1 (J+1) | 2026-11-22 | à faire |
 | Anglais | 09 — Les règles au travail (obligation, nécessité, absence d'obligation, permission, interdiction, conseil) + speed meeting sur les stages et rapport écrit | 2026-11-21 | 1 (J+1) | 2026-11-22 | à faire |
+| Logiciel d'édition | 01 — I. Tendances marketing : caractères, paragraphes, bordures et trames, pinceau, ligne horizontale, lettrine, symboles, puces | 2026-11-23 | 1 (J+1) | 2026-11-24 | à faire |
+| Logiciel d'édition | 02 — II. Oxfam : en-tête et pied de page, marges (2,5 cm), saut de page, colonnes, notes de bas de page, tabulations et points de suite | 2026-11-23 | 1 (J+1) | 2026-11-24 | à faire |
+| Logiciel d'édition | 03 — III. Coca Cola : images et habillage, WordArt, formes et zones de texte, SmartArt, tableaux (convertir, trier, formules), Excel et graphique | 2026-11-23 | 1 (J+1) | 2026-11-24 | à faire |
+| Logiciel d'édition | 04 — IV. Fondements du marketing : hiérarchisation, styles, table des matières | 2026-11-23 | 1 (J+1) | 2026-11-24 | à faire |
+| Logiciel d'édition | 05 — V. Corona : publipostage, texte conditionnel Si…Alors…Sinon, enveloppes et étiquettes | 2026-11-23 | 1 (J+1) | 2026-11-24 | à faire |
+| Logiciel d'édition | 06 — VI. Bibliographie : Zotero (récolte, collections, bibliographie, onglet Zotero dans Word) | 2026-11-23 | 1 (J+1) | 2026-11-24 | à faire |
 
 ## Examens à venir
 

@@ -84,6 +84,7 @@ Une matière n'est **jamais** liée à une autre. Pas de wikilink croisé entre 
 | Actualité économique | `actualite-economique/` | 4 | écrit en janvier (⚠️ jour non donné) · rattrapage juin et août · dossier dette publique à rendre le mar. 03/11/2026 23:59 · calcul d'évolution d'une population sur base d'un article « très probable » | 2026-11-21 |
 | Mathématiques pour marketeurs | `mathematiques/` | 1 | écrit par partie (Q1, Q2) — ⚠️ dates non données | 2026-10-01 |
 | Recherche d'information (Technique d'apprentissage, Senterre) | `recherche-d-information/` | 2 | travail déposé sur la plateforme · bibliographie APA 7 parfaite = prérequis (sinon 1/20) · ⚠️ date non donnée | 2026-11-08 |
+| Logiciel d'édition (UE 13, Word — Dejace, Vanderheyden) | `logiciel-d-edition/` | 6 | ⚠️ non daté · exercice de synthèse Word BELNATURA (2 h, /100) reçu le 2026-11-23 | 2026-11-23 |
 <!-- MATIERES:END -->
 
 ---

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Schéma de l'offre : les déodorants (critères produits)</title>
+<style>
+  @page { size: A4 landscape; margin: 8mm 11mm; }
+  body { font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; color: #1d2433; margin: 0; zoom: 0.88; }
+  h1 { font-size: 15pt; color: #13315c; margin: 0 0 1mm; }
+  .meta { font-size: 8.8pt; color: #4a5568; margin-bottom: 3mm; }
+  table { border-collapse: separate; border-spacing: 0 0.8mm; width: 100%; table-layout: fixed; font-size: 9pt; }
+  th { background: #13315c; color: #fff; text-align: left; padding: 1.8mm 2.2mm; font-size: 8.8pt; }
+  td { padding: 0.8mm 2mm; vertical-align: middle; line-height: 1.15; }
+  td.num { width: 3.5%; text-align: center; font-weight: 700; color: #fff; border-radius: 2mm 0 0 2mm; }
+  td.crit { width: 15%; font-weight: 700; }
+  td.opt { background: #fff; border: 1px solid #d5dbe5; border-radius: 1.6mm; }
+  td.opt b { display: block; font-size: 8.8pt; }
+  td.opt small { color: #5a6475; font-size: 7.1pt; }
+  td.vide { border: none; background: transparent; }
+  td.empty { background: #fff4c2; border: 1.6px dashed #c98a00; }
+  td.empty b { color: #7a4d00; }
+  td.opt.empty { background: #fff4c2; border: 1.6px dashed #c98a00; }
+  /* familles de critères */
+  .f1 .num { background: #2b5797; } .f1 .crit { background: #e3ecf8; }
+  .f2 .num { background: #2e8b57; } .f2 .crit { background: #e3f4ea; }
+  .f3 .num { background: #c0622b; } .f3 .crit { background: #fbe9dd; }
+  .f4 .num { background: #7b4fb0; } .f4 .crit { background: #eee6f8; }
+  .f5 .num { background: #6b7280; } .f5 .crit { background: #eceef1; }
+  .legend { display: flex; gap: 5mm; font-size: 8.2pt; margin: 1mm 0 0; color: #3a4252; }
+  .legend span::before { content: ""; display: inline-block; width: 3mm; height: 3mm; border-radius: 1mm; margin-right: 1.4mm; vertical-align: -0.4mm; }
+  .l1::before { background: #2b5797; } .l2::before { background: #2e8b57; } .l3::before { background: #c0622b; } .l4::before { background: #7b4fb0; } .l5::before { background: #6b7280; }
+  .note { margin-top: 2mm; font-size: 8pt; color: #4a5568; }
+</style>
+</head>
+<body>
+  <h1>Schéma de l'offre du marché générique : les déodorants</h1>
+  <div class="meta">Marketing Lab (UE 12) · Reda Tahraoui (ML8) · Groupe TP : ........ · Critères lus sur l'emballage ou sur le produit, qui servent à classer les déodorants.<br><b>Règle :</b> sur chaque ligne, chaque produit du marché va dans <b>une seule case</b>. Ordre : du critère le plus général (1) au plus spécifique (12).</div>
+  <table>
+    <tr><th style="width:3.5%">#</th><th style="width:15%">Critère</th><th>Option A</th><th>Option B</th><th>Option C</th><th>Option D</th><th>Option E</th></tr>
+    <tr class="f1"><td class="num">1</td><td class="crit">Format</td>
+      <td class="opt"><b>Spray</b><small>Dove, Axe, Fa</small></td>
+      <td class="opt"><b>Bille (roll-on)</b><small>Nivea, Sanex, Dove</small></td>
+      <td class="opt"><b>Stick</b><small>Rexona, Old Spice</small></td>
+      <td class="opt"><b>Crème</b><small>Sanex « crème pour tout le corps »</small></td>
+      <td class="opt"><b>Autre</b><small>gel (Likami)</small></td></tr>
+    <tr class="f2"><td class="num">2</td><td class="crit">Cible</td>
+      <td class="opt"><b>Femme</b><small>Dove, Fa, Rexona Women</small></td>
+      <td class="opt"><b>Homme</b><small>Axe, Men Expert, Dove Men+Care</small></td>
+      <td class="opt"><b>Mixte</b><small>aucun genre écrit sur le pack</small></td>
+      <td class="vide"></td>
+      <td class="vide"></td></tr>
+    <tr class="f3"><td class="num">3</td><td class="crit">Fonction</td>
+      <td class="opt"><b>Anti-transpirant</b><small>le mot « anti-transpirant » est écrit (Men Expert, Dove)</small></td>
+      <td class="opt"><b>Déodorant</b><small>le mot n'est pas écrit · ex. « 0 % aluminium »</small></td>
+      <td class="vide"></td>
+      <td class="vide"></td>
+      <td class="vide"></td></tr>
+    <tr class="f1"><td class="num">4</td><td class="crit">Zone d'application</td>
+      <td class="opt"><b>Aisselles</b></td>
+      <td class="opt"><b>Tout le corps</b><small>« pour le corps », « spray corporel »</small></td>
+      <td class="vide"></td>
+      <td class="vide"></td>
+      <td class="vide"></td></tr>
+    <tr class="f4"><td class="num">5</td><td class="crit">Parfum principal</td>
+      <td class="opt"><b>Frais</b><small>« Fresh », « Cool », « Ice Chill »</small></td>
+      <td class="opt"><b>Floral ou fruité</b><small>« framboise & rose », « Caribbean Lemon »</small></td>
+      <td class="opt"><b>Boisé, épicé ou musqué</b><small>« Musk », « Oud Wood »</small></td>
+      <td class="opt"><b>Poudré (talc)</b><small>« Talco », Borotalco</small></td>
+      <td class="opt"><b>Sans parfum</b></td></tr>
+    <tr class="f3"><td class="num">6</td><td class="crit">Durée écrite</td>
+      <td class="opt"><b>24 h</b><small>« 24h »</small></td>
+      <td class="opt"><b>48 h</b><small>« 48H Dry Non Stop »</small></td>
+      <td class="opt"><b>72 h</b><small>Rexona « 72H Nonstop »</small></td>
+      <td class="opt"><b>Pas de durée écrite</b></td>
+      <td class="vide"></td></tr>
+    <tr class="f1"><td class="num">7</td><td class="crit">Contenance</td>
+      <td class="opt"><b>Moins de 100 ml</b><small>billes 50 ml, sticks, crème</small></td>
+      <td class="opt"><b>100 à 150 ml</b><small>sprays 100 et 150 ml</small></td>
+      <td class="opt"><b>Plus de 150 ml</b><small>sprays 200 ml</small></td>
+      <td class="vide"></td>
+      <td class="vide"></td></tr>
+    <tr class="f3"><td class="num">8</td><td class="crit">Anti-taches</td>
+      <td class="opt"><b>Mention « Invisible » ou anti-taches</b><small>« Invisible Black & White »</small></td>
+      <td class="opt"><b>Pas de mention</b></td>
+      <td class="vide"></td>
+      <td class="vide"></td>
+      <td class="vide"></td></tr>
+    <tr class="f2"><td class="num">9</td><td class="crit">Peau sensible</td>
+      <td class="opt"><b>Mention « peau sensible »</b><small>« Sensitive », « Derma Control »</small></td>
+      <td class="opt"><b>Pas de mention</b></td>
+      <td class="vide"></td>
+      <td class="vide"></td>
+      <td class="vide"></td></tr>
+    <tr class="f4"><td class="num">10</td><td class="crit">Alcool</td>
+      <td class="opt"><b>Mention « 0 % alcool »</b><small>Dove « 0% alcohol »</small></td>
+      <td class="opt"><b>Pas de mention</b></td>
+      <td class="vide"></td>
+      <td class="vide"></td>
+      <td class="vide"></td></tr>
+    <tr class="f4"><td class="num">11</td><td class="crit">Vegan</td>
+      <td class="opt"><b>Logo « vegan »</b><small>bille Lacura Sensitive Care</small></td>
+      <td class="opt"><b>Pas de logo</b></td>
+      <td class="vide"></td>
+      <td class="vide"></td>
+      <td class="vide"></td></tr>
+    <tr class="f1"><td class="num">12</td><td class="crit">Recharge</td>
+      <td class="opt"><b>Jetable</b><small>tous les produits relevés</small></td>
+      <td class="opt empty"><b>Rechargeable</b><small>aucun produit trouvé : segment vide = opportunité Unilever</small></td>
+      <td class="vide"></td>
+      <td class="vide"></td>
+      <td class="vide"></td></tr>
+  </table>
+  <div class="legend"><span class="l1">Forme et usage</span><span class="l2">Pour qui</span><span class="l3">Efficacité</span><span class="l4">Composition et parfum</span></div>
+  <div class="note">But du schéma : segmenter le marché pour trouver où lancer un nouveau produit. Exemples lus sur les emballages ou dans le nom des produits (novembre 2026). Les noms de marques servent d'exemples : ils ne sont pas un critère.</div>
+</body>
+</html>

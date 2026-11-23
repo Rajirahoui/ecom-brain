@@ -137,7 +137,7 @@ Source : delhaize.be, catégories « Déostick et roller femmes » (23 produits)
 3. Les autres billes Unilever sont plus chères : Dove Invisible Dry (+17,5 %), Dove Men+Care (+34 % à +61 %), Rexona Invisible Aqua 72h (+45 %).
 4. Chez Sanex (53 ml), le classement change entre UC et litre : 31 % plus chère à l'achat, mais seulement 24 % plus chère au litre.
 5. Dans les déos femme de Delhaize, Unilever n'a que 3 billes sur 14 (Dove Original, Dove Invisible Dry, Rexona Invisible Aqua). Sanex en a 5 et Nivea 4.
-6. Rexona mise sur le stick plutôt que sur la bille : 3 sticks contre 1 bille, dont 2 nouveaux sticks à 11,99 € (60 ml, 199,83 €/l). C'est cohérent avec Passport : le stick est le segment qui grandira le plus vite.
+6. Rexona mise sur le stick plutôt que sur la bille : 3 sticks contre 1 bille, dont 3 sticks récents à 11,99 € (60 ml, 199,83 €/l). C'est cohérent avec Passport : le stick est le segment qui grandira le plus vite.
 7. Promotions vues : stick corporel Dove « 1+1 gratuit », Sanex Sensitive en lot « 2+1 » (en rupture). Aucune promotion sur une bille Dove ou Rexona.
 8. Aucune bille rechargeable dans la catégorie femmes de Delhaize (23 produits). Le segment est vide aussi chez Delhaize.
 
