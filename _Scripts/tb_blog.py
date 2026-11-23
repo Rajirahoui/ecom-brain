@@ -171,18 +171,26 @@ def produits(handle: str) -> list[dict]:
             for p in c["products"]["nodes"] if p["status"] == "ACTIVE"]
 
 
-def _envoyer_image(chemin: Path, alt: str) -> str:
-    """Envoie l'image dans Fichiers et rend son URL CDN (attend le traitement)."""
+def _envoyer_image(chemin: Path, alt: str, nom: str | None = None) -> str:
+    """Envoie l'image dans Fichiers sous un nom parlant (le handle de l'article) et rend son URL CDN."""
+    # L'antivirus AVG intercepte le HTTPS (racine « AVG Web/Mail Shield Root ») : on vérifie avec le
+    # magasin de certificats du système, comme tb_produits.py, au lieu du paquet certifi.
+    try:
+        import truststore
+        truststore.inject_into_ssl()
+    except ImportError:
+        pass
     import requests
     sa = _sa()
     data = chemin.read_bytes()
+    nom = nom or chemin.name
     mime = "image/webp" if chemin.suffix == ".webp" else "image/jpeg"
     t = sa.gql("""mutation($i:[StagedUploadInput!]!){ stagedUploadsCreate(input:$i){
       stagedTargets { url resourceUrl parameters { name value } } userErrors { field message } } }""",
-               {"i": [{"resource": "FILE", "filename": chemin.name, "mimeType": mime,
+               {"i": [{"resource": "FILE", "filename": nom, "mimeType": mime,
                        "httpMethod": "POST", "fileSize": str(len(data))}]})["stagedUploadsCreate"]["stagedTargets"][0]
     r = requests.post(t["url"], data={p["name"]: p["value"] for p in t["parameters"]},
-                      files={"file": (chemin.name, data, mime)}, timeout=180)
+                      files={"file": (nom, data, mime)}, timeout=180)
     if r.status_code not in (200, 201, 204):
         raise sa.ShopifyError(f"envoi image : HTTP {r.status_code} {r.text[:300]}")
     f = sa.gql("""mutation($f:[FileCreateInput!]!){ fileCreate(files:$f){ files { id } userErrors { field message } } }""",
@@ -210,7 +218,7 @@ def publier(dossier: Path) -> dict:
         raise SystemExit("Un article est déjà publié aujourd'hui : rien publié (un par jour).")
     if _norm(meta["title"]) in {_norm(a["title"]) for a in arts}:
         raise SystemExit("Ce titre existe déjà sur le blog : rien publié.")
-    url_img = _envoyer_image(dossier / "image.webp", meta["image_alt"])
+    url_img = _envoyer_image(dossier / "image.webp", meta["image_alt"], meta["handle"] + ".webp")
     entree = {"blogId": BLOG_ID, "title": meta["title"], "handle": meta["handle"], "body": corps,
               "summary": meta["summary"], "isPublished": True, "author": {"name": AUTEUR},
               "tags": meta.get("tags", []), "image": {"url": url_img, "altText": meta["image_alt"]},

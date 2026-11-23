@@ -8,6 +8,13 @@ updated: 2026-11-16
 
 > Append-only. Une entrée par session de travail : date, ce qui a été fait, décisions, prochaine étape.
 
+## [2026-11-23] — Tabouret de bar : stratégie de blog par les PAA et premier article du robot blog (soir, PC)
+
+- **Stratégie** : relevé des « Autres questions » de google.fr (71 recherches, 34 avec bloc, 848 questions uniques), triées en 51 articles avec leur collection liée et leur ordre. `Niches/tabouret-de-bar/Blog — Stratégie PAA (2026-11-23).md`, file `blog/file-paa.json`.
+- **Ordre de Raji** : un article par jour, image avec ChatGPT dans un Chrome connecté (port 9282, profil `chrome-robot-blog`), copywriting soigné, jeu des devinettes. Recette : `blog/Recette robot blog.md`. Rendez-vous quotidien programmé dans la session Claude du PC (vers 10h45), qui meurt avec la session.
+- **Premier article publié** : « Quelle hauteur de tabouret de bar choisir ? » (`/blogs/actualites/quelle-hauteur-de-tabouret-de-bar-choisir`), 2 produits (65 cm cognac, réglable velours gris), devinettes 8/8, image ChatGPT fidèle au tabouret cognac.
+- **Outils** : `_Scripts/tb_blog.py` (+ 19 tests), `_Scripts/chatgpt_image_blog.mjs` (interface ChatGPT de novembre : composer ProseMirror). `chatgpt_devinette.mjs` ne trouve plus « Non personnalisé » : devinettes faites par un agent neuf en attendant.
+
 ## [2026-11-21] — Tabouret de bar : fin des copies des carrousels v2, groupes 5 et 6 (soir, PC)
 
 - Raji : « c'est que ce PC-là qui génère » les carrousels. Les groupes 5 et 6 étaient marqués « en cours sur le Mac » depuis le 18-11, mais le Mac n'avait fait que les n° 44 et 51.
