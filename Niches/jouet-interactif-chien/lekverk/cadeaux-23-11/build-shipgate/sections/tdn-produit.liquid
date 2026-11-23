@@ -231,35 +231,42 @@
 </script>
 <script>
   /* Décomptes de la case de l'offre (23/11).
-     1. Offre cadeaux PAR CLIENT (Raji) : à la 1re visite de la fiche, ce navigateur reçoit une fin = maintenant + N minutes
-        (réglage « cadeaux_minutes »), gardée dans localStorage « tdnCadeauxFin ». Elle ne repart JAMAIS : à zéro, les cadeaux
-        disparaissent pour ce client (bloc masqué, retirés du panier par assets/tdnp-panier.js), même s'il revient plus tard.
-        La livraison gratuite n'est pas concernée. Sans localStorage (navigation bloquée), pas de décompte et cadeaux gardés.
+     1. Offre cadeaux PAR CLIENT (Raji) : chaque navigateur a N minutes (réglage « cadeaux_minutes ») de temps passé SUR LA
+        FICHE. Le reste est gardé dans localStorage « tdnCadeauxReste » (millisecondes). Le décompte ne tourne que si la fiche
+        est à l'écran : pause quand le panier latéral est ouvert, quand l'onglet est caché, sur les autres pages et hors du
+        site ; il reprend là où il s'était arrêté et ne repart jamais à N. À zéro, les cadeaux disparaissent pour ce client
+        (bloc masqué, retirés du panier par assets/tdnp-panier.js), même s'il revient plus tard. La livraison gratuite n'est
+        pas concernée. Sans localStorage (navigation bloquée), pas de décompte et cadeaux gardés.
      2. Black Friday : même date que la barre du haut (sections/tdn-decompte, data-fin) ; affiché quand l'offre cadeaux est finie. */
   (function () {
     var bf = document.querySelector('[data-tdn-offre-fin]'), cl = document.querySelector('[data-tdn-cadeaux-fin]');
     var bloc = document.querySelector('[data-tdn-cadeaux-bloc]'), h = document.querySelector('[data-tdn-decompte]');
-    var finBF = h && h.dataset.fin ? new Date(h.dataset.fin).getTime() : NaN, finC = NaN;
+    var finBF = h && h.dataset.fin ? new Date(h.dataset.fin).getTime() : NaN, CLE = 'tdnCadeauxReste', reste = NaN;
     if (bloc) {
       try {
-        finC = +localStorage.getItem('tdnCadeauxFin');
-        if (!finC) { finC = Date.now() + (+bloc.dataset.minutes || 14) * 60000; localStorage.setItem('tdnCadeauxFin', String(finC)); }
-      } catch (e) { finC = NaN; }
+        var lu = localStorage.getItem(CLE);
+        reste = lu === null || isNaN(+lu) ? (+bloc.dataset.minutes || 14) * 60000 : +lu;
+        localStorage.setItem(CLE, String(reste));
+      } catch (e) { reste = NaN; }
     }
     var deux = function (n) { return (n < 10 ? '0' : '') + n; };
     var champs = function (el, attr) { var u = {}; if (el) el.querySelectorAll('[' + attr + ']').forEach(function (e) { u[e.getAttribute(attr)] = e; }); return u; };
-    var uc = champs(cl, 'data-c'), ub = champs(bf, 'data-u'), prevenu = false;
+    var uc = champs(cl, 'data-c'), ub = champs(bf, 'data-u'), prevenu = false, dernier = Date.now();
+    function surLaFiche() { var p = document.getElementById('tdnp-panier'); return document.visibilityState === 'visible' && !(p && p.classList.contains('actif')); }
     function tic() {
-      var maintenant = Date.now();
-      /* fin comptée à la milliseconde, comme le panier (assets/tdnp-panier.js) : avec un arrondi à la seconde, la fiche
-         déclarait la fin jusqu'à 1 s trop tôt et le panier, encore dans les temps, gardait les cadeaux (23/11). */
-      var reste = finC - maintenant, finis = !isNaN(finC) && reste <= 0, cadeaux = !isNaN(finC) && reste > 0, rc = Math.ceil(reste / 1000);
+      var maintenant = Date.now(), ecart = Math.min(Math.max(maintenant - dernier, 0), 5000); dernier = maintenant;
+      if (!isNaN(reste) && reste > 0 && surLaFiche()) {
+        reste = Math.max(0, reste - ecart);
+        try { localStorage.setItem(CLE, String(reste)); } catch (e) {}
+      }
+      var finis = !isNaN(reste) && reste <= 0, cadeaux = !isNaN(reste) && reste > 0, rc = Math.ceil(reste / 1000);
       if (bloc) bloc.hidden = finis;
       if (cl) { cl.hidden = !cadeaux; if (cadeaux) { uc.m.textContent = deux(Math.floor(rc / 60)); uc.s.textContent = deux(rc % 60); } }
       if (finis && !prevenu) { prevenu = true; if (window.tdnPanierSynchro) window.tdnPanierSynchro(); }
       var rb = Math.floor((finBF - maintenant) / 1000), montreBF = !!bf && !isNaN(finBF) && rb > 0 && !cadeaux;
       if (bf) { bf.hidden = !montreBF; if (montreBF) { ub.j.textContent = deux(Math.floor(rb / 86400)); ub.h.textContent = deux(Math.floor(rb % 86400 / 3600)); ub.m.textContent = deux(Math.floor(rb % 3600 / 60)); ub.s.textContent = deux(rb % 60); } }
     }
+    document.addEventListener('visibilitychange', function () { dernier = Date.now(); });
     setInterval(tic, 1000); tic();
   })();
 </script>
@@ -282,7 +289,7 @@
     { "type": "text", "id": "ajout_texte", "label": "Option : texte" },
     { "type": "inline_richtext", "id": "noel_texte", "label": "Urgence Noël : phrase au-dessus du bouton (vide = masquée)" },
     { "type": "text", "id": "noel_debut", "label": "Urgence Noël : premier jour affiché (AAAA-MM-JJ)" },
-    { "type": "number", "id": "cadeaux_minutes", "label": "Offre cadeaux : minutes par client", "default": 14, "info": "Compté une seule fois par client, dès sa 1re visite de la fiche. À zéro, il perd les cadeaux pour de bon." },
+    { "type": "number", "id": "cadeaux_minutes", "label": "Offre cadeaux : minutes par client", "default": 14, "info": "Temps passé sur la fiche, par client. Pause quand il ouvre le panier ou quitte la fiche ; ne repart jamais à zéro. À zéro, il perd les cadeaux pour de bon." },
     { "type": "text", "id": "cadeaux_decompte_texte", "label": "Offre cadeaux : texte du décompte", "default": "L'offre cadeaux se termine dans" },
     { "type": "text", "id": "cadeaux_titre", "label": "Cadeaux offerts : titre du bloc (vide = bloc masqué)", "default": "Cadeaux offerts avec votre commande", "info": "Les cadeaux sont ajoutés au panier selon le nombre d'ardoises (assets/tdnp-panier.js)." },
     { "type": "text", "id": "stock_texte", "label": "Ligne stock au-dessus du bouton (vide = masquée)" },

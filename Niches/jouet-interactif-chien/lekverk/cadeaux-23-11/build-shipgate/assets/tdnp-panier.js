@@ -124,9 +124,9 @@
     if (!cfg || !cfg.ardoise || !cfg.cadeaux) return null;
     var n = 0;
     cart.items.forEach(function (i) { if (i.product_id === cfg.ardoise) n += i.quantity; });
-    /* Offre cadeaux par client (23/11) : fin gardée par la fiche (sections/tdn-produit). Passée = plus aucun cadeau. */
+    /* Offre cadeaux par client (23/11) : temps restant gardé par la fiche (sections/tdn-produit). À zéro = plus aucun cadeau. */
     var expire = false;
-    try { var finC = +localStorage.getItem('tdnCadeauxFin'); expire = !!finC && Date.now() >= finC; } catch (e) {}
+    try { var resteC = localStorage.getItem('tdnCadeauxReste'); expire = resteC !== null && +resteC <= 0; } catch (e) {}
     var maj = {}, change = false;
     cfg.cadeaux.forEach(function (c) {
       if (!c.v) return;
