@@ -1,0 +1,43 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "tdn_annonce": {
+      "type": "tdn-annonce",
+      "settings": {
+        "texte": "Le jeu sans écran qui donne envie d'apprendre"
+      }
+    },
+    "tdn_header": {
+      "type": "tdn-header",
+      "settings": {
+        "menu": "menu-ardoise",
+        "logo_hauteur": 40
+      }
+    },
+    "tdn_decompte": {
+      "type": "tdn-decompte",
+      "settings": {
+        "actif": true,
+        "titre": "Black Friday",
+        "texte": "se termine dans",
+        "fin_date": "2026-11-30",
+        "fin_heure": "23:59"
+      }
+    }
+  },
+  "order": [
+    "tdn_decompte",
+    "tdn_annonce",
+    "tdn_header"
+  ],
+  "name": "Header group",
+  "type": "header"
+}

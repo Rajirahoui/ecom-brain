@@ -1,0 +1,67 @@
+{%- comment -%}
+  Décompte Black Friday en haut du site (Raji 23/11). Simple affichage : relié à aucune remise. Raji choisit la date et
+  l'heure de fin dans l'éditeur (section « Tildane · Décompte », groupe d'en-tête) et gère l'offre lui-même.
+  À zéro, la barre disparaît seule (pas de décompte qui recommence). Heure de fin = heure de Paris.
+{%- endcomment -%}
+{%- liquid
+  assign s = section.settings
+  assign visible = false
+  if s.actif and s.fin_date != blank
+    assign heure = s.fin_heure | default: '23:59'
+    assign mois = s.fin_date | slice: 5, 2 | plus: 0
+    assign decalage = '+01:00'
+    if mois >= 4 and mois <= 10
+      assign decalage = '+02:00'
+    endif
+    assign fin_iso = s.fin_date | append: 'T' | append: heure | append: ':00' | append: decalage
+    assign fin_s = s.fin_date | append: ' ' | append: heure | append: ':00 ' | append: decalage | date: '%s' | plus: 0
+    assign maintenant_s = 'now' | date: '%s' | plus: 0
+    if fin_s > maintenant_s
+      assign visible = true
+    endif
+  endif
+-%}
+{%- if visible -%}
+  <div class="tdn tdn-decompte" data-tdn-decompte data-fin="{{ fin_iso }}" role="timer" aria-label="{{ s.titre | escape }} {{ s.texte | escape }}">
+    <strong class="tdn-decompte__titre">{{ s.titre }}</strong>
+    {%- if s.texte != blank -%}<span class="tdn-decompte__texte">{{ s.texte }}</span>{%- endif -%}
+    <span class="tdn-decompte__temps" aria-hidden="true"><b data-u="j">00</b><i>j</i><b data-u="h">00</b><i>h</i><b data-u="m">00</b><i>m</i><b data-u="s">00</b><i>s</i></span>
+  </div>
+  <script>
+    (function () {
+      var b = document.currentScript.previousElementSibling; if (!b) return;
+      var fin = new Date(b.dataset.fin).getTime(); if (isNaN(fin)) { b.remove(); return; }
+      var u = {}; b.querySelectorAll('[data-u]').forEach(function (e) { u[e.dataset.u] = e; });
+      var deux = function (n) { return (n < 10 ? '0' : '') + n; };
+      function tic() {
+        var r = Math.floor((fin - Date.now()) / 1000);
+        if (r <= 0) { b.remove(); clearInterval(t); return; }
+        u.j.textContent = deux(Math.floor(r / 86400)); u.h.textContent = deux(Math.floor(r % 86400 / 3600));
+        u.m.textContent = deux(Math.floor(r % 3600 / 60)); u.s.textContent = deux(r % 60);
+      }
+      var t = setInterval(tic, 1000); tic();
+    })();
+  </script>
+  <style>
+    .tdn-decompte{display:flex;align-items:center;justify-content:center;gap:10px;min-height:32px;padding:5px 12px;background:var(--tdn-ink,#171717);color:#fff;font-size:12.5px;line-height:1.2}
+    .tdn-decompte__titre{color:var(--tdn-jaune,#FFE343);font-weight:900;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+    .tdn-decompte__texte{font-weight:500;letter-spacing:.02em;opacity:.9;white-space:nowrap}
+    .tdn-decompte__temps{display:inline-flex;align-items:baseline;gap:2px;white-space:nowrap}
+    .tdn-decompte__temps b{display:inline-block;min-width:22px;padding:2px 4px;border-radius:5px;background:var(--tdn-jaune,#FFE343);color:var(--tdn-ink,#171717);font-weight:800;text-align:center;font-variant-numeric:tabular-nums}
+    .tdn-decompte__temps i{margin:0 4px 0 1px;font-style:normal;font-size:10.5px;opacity:.85}
+    .tdn-decompte__temps i:last-child{margin-right:0}
+    @media (max-width:400px){.tdn-decompte{gap:8px;font-size:12px}.tdn-decompte__texte{display:none}}
+  </style>
+{%- endif -%}
+{% schema %}
+{
+  "name": "Tildane · Décompte",
+  "settings": [
+    { "type": "checkbox", "id": "actif", "label": "Afficher le décompte", "default": true },
+    { "type": "text", "id": "titre", "label": "Titre", "default": "Black Friday" },
+    { "type": "text", "id": "texte", "label": "Texte avant le décompte (masqué sur petit téléphone)", "default": "se termine dans" },
+    { "type": "text", "id": "fin_date", "label": "Date de fin (AAAA-MM-JJ)", "info": "Exemple : 2026-11-30. Vide = décompte masqué. À zéro, la barre disparaît seule." },
+    { "type": "text", "id": "fin_heure", "label": "Heure de fin (HH:MM, heure de Paris)", "default": "23:59" }
+  ]
+}
+{% endschema %}
