@@ -27,15 +27,20 @@ RUNTIME = Path(__file__).resolve().parent / "dc-runtime.js"
 REGLES = (
     ("cadratin", r"—"),
     ("avis ou note chiffrée", r"\d[.,]\d\s*/\s*5|\b\d+\s*avis\b|\b\d+\s*étoiles?\b|\bnote de \d"),
-    ("fausse rareté", r"\bplus que \d+\b|\bil (n'en )?reste (que )?\d+\b|\bdernières? pièces?\b|\bstock limité\b"),
-    ("fausse urgence", r"\b\d{1,2}:\d{2}(:\d{2})?\b|\bse termine dans\b|\bdernières? heures?\b|\bfin (de l'offre )?dans\b"),
+    ("fausse rareté", r"\bplus que \d+\b|\bil (n['’]en )?reste (que )?\d+\b|\bdernières? pièces?\b|\bstock limité\b"),
+    ("fausse urgence", r"\b\d{1,2}:\d{2}:\d{2}\b|\b(dans|plus que|encore)\s+\d{1,2}:\d{2}\b|\bse termine dans\b|\bdernières? heures?\b|\bfin (de l['’]offre )?dans\b"),
     ("texte provisoire", r"lorem ipsum|\{\{|\}\}|\bTODO\b|\bXXX\b|\[à compléter\]"),
-    ("formule bannie", r"ce que nous ne savons pas encore|ce qu'il a\b"),
+    ("formule bannie", r"ce que nous ne savons pas encore|ce qu['’]il a\b"),
 )
 
 
 def fautes(texte: str) -> list[str]:
     return [nom for nom, motif in REGLES if re.search(motif, texte, re.I)]
+
+
+def fautes_rendu(nom: str, texte: str) -> list[str]:
+    """Fautes du texte rendu par le navigateur (couvre le contenu venu des scripts)."""
+    return [f"{nom}: {f}" for f in fautes(texte)]
 
 
 def nom_capture(page: str, largeur: str) -> str:
@@ -100,7 +105,7 @@ def _webp(chrome, largeur: int, qualite: int) -> bytes:
     return base64.b64decode(r["data"])
 
 
-def capturer(dossier: Path, sortie: Path) -> list[str]:
+def capturer(dossier: Path, sortie: Path) -> tuple[list[str], list[str]]:
     from cdp_headless import Chrome
 
     support = Path(dossier) / "support.js"
@@ -109,7 +114,7 @@ def capturer(dossier: Path, sortie: Path) -> list[str]:
             raise FileNotFoundError(f"support.js introuvable et {RUNTIME} absent : récupérer dc-runtime.js (voir la recette)")
         shutil.copy(RUNTIME, support)
     sortie.mkdir(parents=True, exist_ok=True)
-    manques = []
+    manques, rendues = [], []
     serveur = http.server.ThreadingHTTPServer(
         ("127.0.0.1", 0), functools.partial(_Silencieux, directory=str(dossier)))
     threading.Thread(target=serveur.serve_forever, daemon=True).start()
@@ -120,6 +125,7 @@ def capturer(dossier: Path, sortie: Path) -> list[str]:
         for page, couple in pages_attendues(dossier).items():
             for chemin, (cote, largeur) in zip(couple, LARGEURS.items()):
                 nom = nom_capture(page, cote)
+                (sortie / nom).unlink(missing_ok=True)  # jamais de capture périmée
                 if chemin is None:
                     manques.append(nom)
                     continue
@@ -133,6 +139,7 @@ def capturer(dossier: Path, sortie: Path) -> list[str]:
                     if stable >= 3:
                         break
                     time.sleep(0.25)
+                rendues += fautes_rendu(nom.removesuffix(".webp"), chrome.js("document.body.innerText") or "")
                 for q in (80, 60):
                     data = _webp(chrome, largeur, q)
                     if len(data) <= MAX_OCTETS:
@@ -144,7 +151,7 @@ def capturer(dossier: Path, sortie: Path) -> list[str]:
         chrome.close()
         serveur.shutdown()
         shutil.rmtree(profil, ignore_errors=True)
-    return manques
+    return manques, rendues
 
 
 class _Silencieux(http.server.SimpleHTTPRequestHandler):
@@ -164,7 +171,8 @@ def main(argv=None) -> int:
         lignes = verifier(a.dossier)
     else:
         try:
-            lignes = [f"manque: {n}" for n in capturer(a.dossier, a.sortie)]
+            manques, rendues = capturer(a.dossier, a.sortie)
+            lignes = rendues + [f"manque: {n}" for n in manques]
         except FileNotFoundError as e:
             print(e)
             return 1

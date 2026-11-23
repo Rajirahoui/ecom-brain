@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Tests de _Scripts/maquette_store.py (verifier + capturer).
 
-Lancer : python3 -m pytest _Scripts/test_maquette_store.py -q
+Lancer : python3 _Scripts/test_maquette_store.py
 """
 
 import subprocess
@@ -24,6 +24,21 @@ def test_fautes_detectees():
     assert "texte provisoire" in m.fautes("Lorem ipsum")
     assert "texte provisoire" in m.fautes("{{prix}}")
     assert "formule bannie" in m.fautes("Ce que nous ne savons pas encore")
+
+
+def test_apostrophe_courbe():
+    assert "formule bannie" in m.fautes("Ce qu\u2019il a")
+    assert "fausse rareté" in m.fautes("il n\u2019en reste que 2")
+
+
+def test_heure_n_est_pas_un_compte_a_rebours():
+    assert m.fautes("livré avant 14:00") == []
+    assert "fausse urgence" in m.fautes("se termine dans 02:59")
+    assert "fausse urgence" in m.fautes("00:12:30")
+
+
+def test_fautes_rendu():
+    assert m.fautes_rendu("accueil-telephone", "Plus que 3") == ["accueil-telephone: fausse rareté"]
 
 
 def test_texte_propre():
