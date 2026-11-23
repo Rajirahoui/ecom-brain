@@ -5,7 +5,7 @@
     "dossier": "2026-08-21 — Campagne 9 (arbitrage géographique US-UK → FR)",
     "date": "2026-08-21",
     "titre": "Campagne 9 (arbitrage géographique US-UK → FR)",
-    "canal": null,
+    "canal": "google",
     "canal_source": "deduit",
     "marche": null,
     "converti": true
@@ -14,7 +14,7 @@
     {
       "id": "equipement-aventurier-homme-montres-de-terrain-tactique-ironway-com",
       "nom": "Équipement aventurier homme (montres de terrain + tactique) — ironway.com",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "a_mesurer",
@@ -52,7 +52,7 @@
     {
       "id": "outil-d-angle-perceuse-offset-extension-wildbeartools-com",
       "nom": "Outil d'angle perceuse (Offset Extension) — wildbeartools.com",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "a_mesurer",
@@ -90,7 +90,7 @@
     {
       "id": "coussin-d-assise-100-gel-helloholie-com",
       "nom": "Coussin d'assise 100 % gel — helloholie.com",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "a_mesurer",
@@ -128,7 +128,7 @@
     {
       "id": "harnais-anti-traction-paropet-co-uk",
       "nom": "Harnais anti-traction — paropet.co.uk",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "a_mesurer",
@@ -166,7 +166,7 @@
     {
       "id": "valise-premium-dtc-uk-nobltravel-com",
       "nom": "Valise premium DTC — uk.nobltravel.com",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "a_mesurer",
@@ -204,7 +204,7 @@
     {
       "id": "securite-maison-dtc-trustsentinel-co-uk",
       "nom": "Sécurité maison DTC — trustsentinel.co.uk",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "a_mesurer",
@@ -242,7 +242,7 @@
     {
       "id": "boutique-chien-premium-thedoghubco-com",
       "nom": "Boutique chien premium — thedoghubco.com",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "a_mesurer",
@@ -280,7 +280,7 @@
     {
       "id": "print-custom-a-la-demande-xtramaker-com",
       "nom": "Print/custom à la demande — xtramaker.com",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "a_mesurer",
@@ -318,7 +318,7 @@
     {
       "id": "mystery-shop-boostiva-com",
       "nom": "Mystery shop — boostiva.com",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "a_mesurer",
@@ -356,7 +356,7 @@
     {
       "id": "panneaux-acoustiques-studio-gikacoustics-com",
       "nom": "Panneaux acoustiques studio — gikacoustics.com",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "a_mesurer",
@@ -394,7 +394,7 @@
     {
       "id": "liseuse-e-ink-de-poche-xteink-com",
       "nom": "Liseuse e-ink de poche — xteink.com",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -432,7 +432,7 @@
     {
       "id": "oreiller-cervical-sleepnucca-com",
       "nom": "Oreiller cervical — sleepnucca.com",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "a_mesurer",
@@ -470,7 +470,7 @@
     {
       "id": "tire-lait-connecte-uk-elvie-com-marque",
       "nom": "Tire-lait connecté — uk.elvie.com (marque)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "a_mesurer",
@@ -508,7 +508,7 @@
     {
       "id": "skincare-medical-us-coreen-claritymd-co-koriderm-com-shimma-com-houseofklone-com",
       "nom": "Skincare médical US/coréen — claritymd.co + koriderm.com + shimma.com + houseofklone.com",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -546,7 +546,7 @@
     {
       "id": "complements-minceur-sante-menerals-alvaslim-biorevive-pickpeanut-tradesmannutrition-holymouthwash",
       "nom": "Compléments/minceur/santé — menerals + alvaslim + biorevive + pickpeanut + tradesmannutrition + holymouthwash",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -584,7 +584,7 @@
     {
       "id": "generateur-de-frequences-bio-healing-calminity-com",
       "nom": "Générateur de fréquences « bio-healing » — calminity.com",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -622,7 +622,7 @@
     {
       "id": "mode-textile-femme-ambela-celinva-celsior-velombrance-bellabelts-aruvia-streetorigins",
       "nom": "Mode/textile femme — ambela + celinva + celsior + velombrance + bellabelts + aruvia + streetorigins",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -660,7 +660,7 @@
     {
       "id": "rations-lyophilisees-mre-mresworld-com",
       "nom": "Rations lyophilisées/MRE — mresworld.com",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -698,7 +698,7 @@
     {
       "id": "velo-e-urbain-ascent-bicycle-com",
       "nom": "Vélo é./urbain — ascent-bicycle.com",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -736,7 +736,7 @@
     {
       "id": "ferme-attraction-locale-pennywellfarm-co-uk",
       "nom": "Ferme-attraction locale — pennywellfarm.co.uk",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -774,7 +774,7 @@
     {
       "id": "merch-artiste-ukstore-hayleywilliams",
       "nom": "Merch artiste — ukstore.hayleywilliams",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -812,7 +812,7 @@
     {
       "id": "boisson-sport-gatorade-co-uk",
       "nom": "Boisson sport — gatorade.co.uk",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -850,7 +850,7 @@
     {
       "id": "pet-food-naturel-drharveys-com",
       "nom": "Pet food naturel — drharveys.com",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -888,7 +888,7 @@
     {
       "id": "jouets-indestructibles-chiens-puissants-bullymake-com",
       "nom": "Jouets indestructibles chiens puissants — bullymake.com",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "a_mesurer",
@@ -926,7 +926,7 @@
     {
       "id": "lunettes-dtc-a-faux-heritage-saintbrand-shop",
       "nom": "Lunettes DTC à faux héritage — saintbrand.shop",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -964,7 +964,7 @@
     {
       "id": "shapewear-lingerie-sculptante-getionix-com-ionix-labs",
       "nom": "Shapewear/lingerie sculptante — getionix.com (IONIX LABS)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1002,7 +1002,7 @@
     {
       "id": "nootropiques-sante-cerveau-neuro-bella-com",
       "nom": "Nootropiques/« santé cerveau » — neuro-bella.com",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1040,7 +1040,7 @@
     {
       "id": "supplements-premium-goldsealsupplements-com",
       "nom": "Suppléments premium — goldsealsupplements.com",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1078,7 +1078,7 @@
     {
       "id": "anti-chute-cheveux-femme-store-keranique-com",
       "nom": "Anti chute cheveux femme — store.keranique.com",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1116,7 +1116,7 @@
     {
       "id": "chapeaux-rafraichissants-aussiechiller-com",
       "nom": "Chapeaux rafraîchissants — aussiechiller.com",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1154,7 +1154,7 @@
     {
       "id": "passe-de-4-boutiques-mysteres-21-08-apres-midi-tout-rejete",
       "nom": "Passe DE + 4 boutiques mystères (21/08 après-midi) — TOUT REJETÉ",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",

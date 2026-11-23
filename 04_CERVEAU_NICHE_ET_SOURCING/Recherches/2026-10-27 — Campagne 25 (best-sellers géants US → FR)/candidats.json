@@ -359,9 +359,9 @@
       "canal": "google",
       "reference": false,
       "pays": null,
-      "verdict": "a_mesurer",
+      "verdict": "retenu",
       "rang": null,
-      "raison": "VIVANT — RECO MAINTENUE",
+      "raison": null,
       "mesures": {
         "volume_fr": null,
         "cpc": null,

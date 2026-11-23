@@ -5,7 +5,7 @@
     "dossier": "2026-08-24 — Campagne 16 (monlitcabane × niches mono-produit)",
     "date": "2026-08-24",
     "titre": "Campagne 16 (monlitcabane × niches mono-produit)",
-    "canal": null,
+    "canal": "google",
     "canal_source": "deduit",
     "marche": null,
     "converti": true
@@ -14,12 +14,12 @@
     {
       "id": "veilleuse-bebe",
       "nom": "Veilleuse bébé",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
-      "verdict": "retenu",
+      "verdict": "a_mesurer",
       "rang": null,
-      "raison": null,
+      "raison": "Validé",
       "mesures": {
         "volume_fr": 27100.0,
         "cpc": null,
@@ -58,7 +58,7 @@
     {
       "id": "table-a-langer",
       "nom": "Table à langer",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "a_mesurer",
@@ -102,7 +102,7 @@
     {
       "id": "parc-bebe",
       "nom": "Parc bébé",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "a_mesurer",
@@ -146,7 +146,7 @@
     {
       "id": "couffin-bebe",
       "nom": "Couffin bébé",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "a_mesurer",
@@ -190,7 +190,7 @@
     {
       "id": "nid-d-ange",
       "nom": "Nid d'ange",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "a_mesurer",
@@ -234,7 +234,7 @@
     {
       "id": "tapis-d-eveil-bebe",
       "nom": "Tapis d'éveil bébé",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "a_mesurer",
@@ -278,7 +278,7 @@
     {
       "id": "lit-superpose-mezzanine",
       "nom": "Lit superposé & mezzanine",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "a_mesurer",
@@ -322,7 +322,7 @@
     {
       "id": "lit-bebe-evolutif",
       "nom": "Lit bébé évolutif",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "a_mesurer",
@@ -366,12 +366,12 @@
     {
       "id": "lit-cabane",
       "nom": "Lit cabane",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
-      "verdict": "retenu",
+      "verdict": "a_mesurer",
       "rang": null,
-      "raison": null,
+      "raison": "Validé",
       "mesures": {
         "volume_fr": 60500.0,
         "cpc": null,
@@ -410,7 +410,7 @@
     {
       "id": "ciel-de-lit",
       "nom": "Ciel de lit",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "a_mesurer",
@@ -448,7 +448,7 @@
     {
       "id": "protege-matelas",
       "nom": "Protège-matelas",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "a_mesurer",
@@ -492,7 +492,7 @@
     {
       "id": "deco-chambre-bebe",
       "nom": "Déco chambre bébé",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -530,7 +530,7 @@
     {
       "id": "matelas-bebe",
       "nom": "Matelas bébé",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -568,7 +568,7 @@
     {
       "id": "panier-de-rangement",
       "nom": "Panier de rangement",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -612,7 +612,7 @@
     {
       "id": "reducteur-de-lit-bebe",
       "nom": "Réducteur de lit bébé",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -656,7 +656,7 @@
     {
       "id": "cadeau-de-naissance",
       "nom": "Cadeau de naissance",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -700,7 +700,7 @@
     {
       "id": "lit-montessori",
       "nom": "Lit Montessori",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -738,7 +738,7 @@
     {
       "id": "matelas-de-sol",
       "nom": "Matelas de sol",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -782,7 +782,7 @@
     {
       "id": "mobile-bebe",
       "nom": "Mobile bébé",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -826,7 +826,7 @@
     {
       "id": "tour-d-observation-montessori",
       "nom": "Tour d'observation Montessori",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -870,7 +870,7 @@
     {
       "id": "berceau-cododo",
       "nom": "Berceau cododo",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -914,7 +914,7 @@
     {
       "id": "tour-de-lit-tresse",
       "nom": "Tour de lit tressé",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -958,7 +958,7 @@
     {
       "id": "lit-tipi",
       "nom": "Lit tipi",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1002,7 +1002,7 @@
     {
       "id": "toile-habillage-de-lit-cabane",
       "nom": "Toile / habillage de lit cabane",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1040,7 +1040,7 @@
     {
       "id": "lit-voiture",
       "nom": "Lit voiture",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1084,7 +1084,7 @@
     {
       "id": "coussin-d-allaitement",
       "nom": "Coussin d'allaitement",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1128,7 +1128,7 @@
     {
       "id": "gigoteuse-bebe",
       "nom": "Gigoteuse bébé",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1172,7 +1172,7 @@
     {
       "id": "tapis-d-eveil-sans-bebe",
       "nom": "Tapis d'éveil (sans 'bébé')",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1216,7 +1216,7 @@
     {
       "id": "jouet-en-bois",
       "nom": "Jouet en bois",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1260,7 +1260,7 @@
     {
       "id": "panier-pour-chien",
       "nom": "Panier pour chien",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1304,7 +1304,7 @@
     {
       "id": "guirlande-lumineuse-chambre",
       "nom": "Guirlande lumineuse chambre",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1348,7 +1348,7 @@
     {
       "id": "stickers-chambre-bebe",
       "nom": "Stickers chambre bébé",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1392,7 +1392,7 @@
     {
       "id": "drap-housse-bebe",
       "nom": "Drap housse bébé",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1436,7 +1436,7 @@
     {
       "id": "les-19-themes-et-12-collections-de-mlc",
       "nom": "Les 19 thèmes et 12 collections de MLC",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",

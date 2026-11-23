@@ -5,7 +5,7 @@
     "dossier": "2026-08-15 — Campagne 3 (TrendTrack, boucle 40 produits)",
     "date": "2026-08-15",
     "titre": "Campagne 3 (TrendTrack, boucle 40 produits)",
-    "canal": null,
+    "canal": "google",
     "canal_source": "deduit",
     "marche": null,
     "converti": true
@@ -14,7 +14,7 @@
     {
       "id": "niche-sommeil-cervicales-heros-oreiller-ergonomique",
       "nom": "NICHE SOMMEIL & CERVICALES — héros : oreiller ergonomique",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "a_mesurer",
@@ -68,7 +68,7 @@
     {
       "id": "couverture-lestee-adulte",
       "nom": "Couverture lestée adulte",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -112,7 +112,7 @@
     {
       "id": "elastiques-de-musculation-set-home-gym",
       "nom": "Élastiques de musculation (set home gym)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -156,7 +156,7 @@
     {
       "id": "suspension-rotin-bambou",
       "nom": "Suspension rotin / bambou",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -200,7 +200,7 @@
     {
       "id": "sac-de-voyage-bagagerie-cabine",
       "nom": "Sac de voyage / bagagerie cabine",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -244,7 +244,7 @@
     {
       "id": "purificateur-d-air-hepa",
       "nom": "Purificateur d'air HEPA",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -298,7 +298,7 @@
     {
       "id": "deshumidificateur-20-l-j",
       "nom": "Déshumidificateur 20 L/j",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -352,7 +352,7 @@
     {
       "id": "servante-d-atelier",
       "nom": "Servante d'atelier",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -396,7 +396,7 @@
     {
       "id": "aquariophilie",
       "nom": "Aquariophilie",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -440,7 +440,7 @@
     {
       "id": "bureau-assis-debout",
       "nom": "Bureau assis-debout",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -484,7 +484,7 @@
     {
       "id": "poulailler-petit-elevage",
       "nom": "Poulailler / petit élevage",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -528,7 +528,7 @@
     {
       "id": "semelles-orthopediques-confort-plantaire",
       "nom": "Semelles orthopédiques / confort plantaire",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -577,7 +577,7 @@
     {
       "id": "anti-ronflement-orthese-bandeau-oreiller",
       "nom": "Anti-ronflement (orthèse, bandeau, oreiller)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -621,7 +621,7 @@
     {
       "id": "correcteur-de-posture",
       "nom": "Correcteur de posture",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -665,7 +665,7 @@
     {
       "id": "ceinture-lombaire",
       "nom": "Ceinture lombaire",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -709,7 +709,7 @@
     {
       "id": "veilleuse-sommeil-bebe",
       "nom": "Veilleuse / sommeil bébé",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -753,7 +753,7 @@
     {
       "id": "fontaine-a-eau-pour-chat",
       "nom": "Fontaine à eau pour chat",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -797,7 +797,7 @@
     {
       "id": "panier-orthopedique-chien-arthrose",
       "nom": "Panier orthopédique chien (arthrose)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -841,7 +841,7 @@
     {
       "id": "couteau-japonais-de-cuisine-santoku-set",
       "nom": "Couteau japonais de cuisine (santoku, set)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -890,7 +890,7 @@
     {
       "id": "lit-cabane-enfant-montessori",
       "nom": "Lit cabane enfant (Montessori)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "a_mesurer",
@@ -944,7 +944,7 @@
     {
       "id": "distributeur-croquettes-automatique-chat",
       "nom": "Distributeur croquettes automatique chat",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -988,7 +988,7 @@
     {
       "id": "valise-diagnostic-auto-obd2",
       "nom": "Valise diagnostic auto (OBD2)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1032,7 +1032,7 @@
     {
       "id": "niche-bijoux-homme-heros-bracelet-acier-argent",
       "nom": "NICHE BIJOUX HOMME — héros : bracelet acier/argent",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "a_mesurer",
@@ -1086,7 +1086,7 @@
     {
       "id": "linge-de-lit-en-lin",
       "nom": "Linge de lit en lin",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1130,7 +1130,7 @@
     {
       "id": "parfumerie-de-niche",
       "nom": "Parfumerie de niche",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1174,7 +1174,7 @@
     {
       "id": "recharge-vehicule-electrique-borne-cable",
       "nom": "Recharge véhicule électrique (borne + câble)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1218,7 +1218,7 @@
     {
       "id": "amenagement-utilitaire-fourgon-au-vehicule",
       "nom": "Aménagement utilitaire / fourgon (au véhicule)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1262,7 +1262,7 @@
     {
       "id": "chaise-de-bureau-ergonomique",
       "nom": "Chaise de bureau ergonomique",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1306,7 +1306,7 @@
     {
       "id": "tapis-de-course-pliable",
       "nom": "Tapis de course pliable",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1350,7 +1350,7 @@
     {
       "id": "fauteuil-gamer",
       "nom": "Fauteuil gamer",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",

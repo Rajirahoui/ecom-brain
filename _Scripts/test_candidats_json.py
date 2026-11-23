@@ -166,14 +166,22 @@ def test_deduire_canal_frontmatter_prime():
     assert cj.deduire_canal({}, "Campagne 27 (niche Meta, grille impulsion)", "") == "meta"
     assert cj.deduire_canal({}, "double canal Meta × Google", "") == "double"
     assert cj.deduire_canal({}, "Équipement de marque grand public", "") is None
+    assert cj.deduire_canal({}, "métal, redoublement", "") is None
+
+
+def test_deduire_canal_par_colonnes():
+    assert cj.deduire_canal({}, "x", "", {"SD UBERSUGGEST": [None, "38"], "STATUT": ["a"]}) == "google"
+    assert cj.deduire_canal({}, "x", "", {"CPC": [None, None], "SCORE META /63": [None]}) == "meta"
+    assert cj.deduire_canal({}, "x", "", {"VOLUME SEMRUSH": ["40 500"], "VETO TUEUR": [None]}) == "double"
 
 
 def test_classer_verdict():
     assert cj.classer_verdict("Top 2 · retenu") == ("retenu", 2)
     assert cj.classer_verdict("Écarté · V7") == ("ecarte", None)
-    assert cj.classer_verdict("Pressentie") == ("a_mesurer", None)   # inconnu
+    assert cj.classer_verdict("Pressentie") == ("reserve", None)   # même table que Cortex familleVerdict
+    assert cj.classer_verdict("Valide 100%") == ("a_mesurer", None)
     assert cj.classer_verdict("Réserve") == ("reserve", None)
-    assert cj.classer_verdict("V7, PAYANT SEULEMENT : MORT AU lancement") == ("ecarte", None)
+    assert cj.classer_verdict("V7, PAYANT SEULEMENT : MORT AU lancement") == ("a_mesurer", None)   # mots de tête seulement
     assert cj.classer_verdict(None) == ("a_mesurer", None)
 
 

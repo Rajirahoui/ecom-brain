@@ -17,9 +17,9 @@
       "canal": "google",
       "reference": false,
       "pays": null,
-      "verdict": "retenu",
+      "verdict": "a_mesurer",
       "rang": null,
-      "raison": null,
+      "raison": "Validé",
       "mesures": {
         "volume_fr": 90500.0,
         "cpc": 0.51,

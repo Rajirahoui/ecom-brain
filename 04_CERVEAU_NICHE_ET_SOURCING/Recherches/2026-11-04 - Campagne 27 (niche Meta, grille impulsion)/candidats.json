@@ -17,9 +17,9 @@
       "canal": "meta",
       "reference": false,
       "pays": null,
-      "verdict": "a_mesurer",
+      "verdict": "retenu",
       "rang": null,
-      "raison": "CANDIDATE n1 (GO conditionnel)",
+      "raison": null,
       "mesures": {
         "volume_fr": null,
         "cpc": null,
@@ -66,9 +66,9 @@
       "canal": "meta",
       "reference": false,
       "pays": null,
-      "verdict": "a_mesurer",
+      "verdict": "retenu",
       "rang": null,
-      "raison": "CANDIDATE n2 (GO impulsion, risque nomme)",
+      "raison": null,
       "mesures": {
         "volume_fr": null,
         "cpc": null,

@@ -5,7 +5,7 @@
     "dossier": "2026-08-18 — Campagne 6 (grand balayage plancher détail)",
     "date": "2026-08-18",
     "titre": "Campagne 6 (grand balayage plancher détail)",
-    "canal": null,
+    "canal": "google",
     "canal_source": "deduit",
     "marche": null,
     "converti": true
@@ -14,7 +14,7 @@
     {
       "id": "niche-luminaire-design-porte-d-entree-revisee-abat-jour-suspension-rotin-l-applique-reste-la-plus-grosse-tete-mais-son-clic-coute-trop-cher",
       "nom": "NICHE LUMINAIRE DESIGN — porte d'entrée révisée : **abat-jour / suspension rotin** (l'applique reste la plus grosse tête, mais son clic coûte trop cher)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "a_mesurer",
@@ -63,7 +63,7 @@
     {
       "id": "niche-deco-rangement-mural-tete-etagere-murale-grappe-porte-manteau-mural-etagere-bois-miroir-rond",
       "nom": "NICHE DÉCO & RANGEMENT MURAL — tête : étagère murale (grappe : porte-manteau mural, étagère bois, miroir rond)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -112,7 +112,7 @@
     {
       "id": "niche-wc-japonais-tete-reelle-abattant-wc-27-100-heros-kit-bidet-non-electrique",
       "nom": "NICHE WC JAPONAIS — tête réelle : **abattant wc** (27 100) · héros : kit bidet NON électrique",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "a_mesurer",
@@ -161,7 +161,7 @@
     {
       "id": "niche-housses-de-protection-meubles-tete-de-trafic-housse-de-canape-heros-de-marge-housse-de-fauteuil-relax",
       "nom": "NICHE HOUSSES DE PROTECTION MEUBLES — tête de trafic : housse de canapé · héros de MARGE : housse de fauteuil relax",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "a_mesurer",
@@ -210,7 +210,7 @@
     {
       "id": "niche-babyphone-heros-babyphone-camera-ecran-5-pouces-nouvelle-piste-du-19-08",
       "nom": "NICHE BABYPHONE — héros : babyphone caméra écran 5 pouces (nouvelle piste du 19/08)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -259,7 +259,7 @@
     {
       "id": "antivol-velo-haut-de-gamme-piste-economiquement-excellente-suspendue-a-l-homologation",
       "nom": "ANTIVOL VÉLO HAUT DE GAMME — piste économiquement excellente, suspendue à l'homologation",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -308,7 +308,7 @@
     {
       "id": "four-a-pizza-difficulte-14-pour-60-500-recherches-la-serp-la-plus-ouverte-de-la-campagne",
       "nom": "FOUR À PIZZA — difficulté 14 pour 60 500 recherches, la SERP la plus ouverte de la campagne",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "a_mesurer",
@@ -357,7 +357,7 @@
     {
       "id": "detecteur-de-metaux-quatre-niches-purs-en-serp-courbe-plate-produit-leger",
       "nom": "DÉTECTEUR DE MÉTAUX — quatre nichés purs en SERP, courbe plate, produit léger",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "a_mesurer",
@@ -406,7 +406,7 @@
     {
       "id": "niche-allaitement-heros-tire-lait-electrique-portable-mains-libres-sourcabilite-verifiee-le-19-08",
       "nom": "NICHE ALLAITEMENT — héros : tire-lait électrique portable mains libres (sourçabilité vérifiée le 19/08)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "a_mesurer",
@@ -455,7 +455,7 @@
     {
       "id": "fontaine-a-eau-pour-chat",
       "nom": "Fontaine à eau pour chat",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -499,7 +499,7 @@
     {
       "id": "semelle-orthopedique",
       "nom": "Semelle orthopédique",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -543,7 +543,7 @@
     {
       "id": "chaussures-de-securite",
       "nom": "Chaussures de sécurité",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -581,7 +581,7 @@
     {
       "id": "casque-anti-bruit",
       "nom": "Casque anti-bruit",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -619,7 +619,7 @@
     {
       "id": "etendoir-a-linge",
       "nom": "Étendoir à linge",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -663,7 +663,7 @@
     {
       "id": "miroir-mural",
       "nom": "Miroir mural",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -707,7 +707,7 @@
     {
       "id": "extracteur-de-jus",
       "nom": "Extracteur de jus",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -745,7 +745,7 @@
     {
       "id": "niveau-laser",
       "nom": "Niveau laser",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -783,7 +783,7 @@
     {
       "id": "lit-parapluie",
       "nom": "Lit parapluie",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -821,7 +821,7 @@
     {
       "id": "sac-de-couchage",
       "nom": "Sac de couchage",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -865,7 +865,7 @@
     {
       "id": "table-pliante",
       "nom": "Table pliante",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -909,7 +909,7 @@
     {
       "id": "gigoteuse",
       "nom": "Gigoteuse",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -947,7 +947,7 @@
     {
       "id": "pouf-poire",
       "nom": "Pouf poire",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -985,7 +985,7 @@
     {
       "id": "tapis-de-bain",
       "nom": "Tapis de bain",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1023,7 +1023,7 @@
     {
       "id": "rideau-de-douche",
       "nom": "Rideau de douche",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1061,7 +1061,7 @@
     {
       "id": "couvre-lit",
       "nom": "Couvre-lit",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1099,7 +1099,7 @@
     {
       "id": "pistolet-de-massage",
       "nom": "Pistolet de massage",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1143,7 +1143,7 @@
     {
       "id": "support-telephone-voiture",
       "nom": "Support téléphone voiture",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1187,7 +1187,7 @@
     {
       "id": "aspirateur-voiture",
       "nom": "Aspirateur voiture",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1231,7 +1231,7 @@
     {
       "id": "booster-de-batterie-voiture",
       "nom": "Booster de batterie voiture",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1275,7 +1275,7 @@
     {
       "id": "chevillere",
       "nom": "Chevillère",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1319,7 +1319,7 @@
     {
       "id": "ceinture-lombaire",
       "nom": "Ceinture lombaire",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1363,7 +1363,7 @@
     {
       "id": "taie-d-oreiller-en-soie",
       "nom": "Taie d'oreiller en soie",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1407,7 +1407,7 @@
     {
       "id": "litiere-autonettoyante",
       "nom": "Litière autonettoyante",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1451,7 +1451,7 @@
     {
       "id": "collier-gps-chien",
       "nom": "Collier GPS chien",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1495,7 +1495,7 @@
     {
       "id": "tapis-d-acupression",
       "nom": "Tapis d'acupression",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1539,7 +1539,7 @@
     {
       "id": "correcteur-de-posture",
       "nom": "Correcteur de posture",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1583,7 +1583,7 @@
     {
       "id": "humidificateur-d-air",
       "nom": "Humidificateur d'air",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1627,7 +1627,7 @@
     {
       "id": "babyphone",
       "nom": "Babyphone",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1665,7 +1665,7 @@
     {
       "id": "casque-moto",
       "nom": "Casque moto",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1709,7 +1709,7 @@
     {
       "id": "camera-de-surveillance",
       "nom": "Caméra de surveillance",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1753,7 +1753,7 @@
     {
       "id": "rasoir-de-surete-rasage-traditionnel",
       "nom": "Rasoir de sûreté (rasage traditionnel)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1791,7 +1791,7 @@
     {
       "id": "matcha-poudre-accessoires",
       "nom": "Matcha (poudre + accessoires)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1829,7 +1829,7 @@
     {
       "id": "sac-a-langer",
       "nom": "Sac à langer",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1878,7 +1878,7 @@
     {
       "id": "attelle-de-poignet",
       "nom": "Attelle de poignet",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1927,7 +1927,7 @@
     {
       "id": "montre-connectee-enfant",
       "nom": "Montre connectée enfant",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1976,7 +1976,7 @@
     {
       "id": "housse-de-chaise-vendue-seule",
       "nom": "Housse de chaise (vendue seule)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -2025,7 +2025,7 @@
     {
       "id": "griffoir-chat-distributeur-croquettes-gamelle-anti-glouton",
       "nom": "Griffoir chat / distributeur croquettes / gamelle anti-glouton",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -2074,7 +2074,7 @@
     {
       "id": "tondeuse-a-cheveux",
       "nom": "Tondeuse à cheveux",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -2112,7 +2112,7 @@
     {
       "id": "niche-jambes-lourdes-heros-bottes-de-pressotherapie-6-chambres",
       "nom": "NICHE JAMBES LOURDES — héros : bottes de pressothérapie (6 chambres)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -2161,7 +2161,7 @@
     {
       "id": "drap-housse",
       "nom": "Drap-housse",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -2199,7 +2199,7 @@
     {
       "id": "poele-inox-poele-sans-revetement",
       "nom": "Poêle inox / poêle sans revêtement",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -2237,7 +2237,7 @@
     {
       "id": "repulsif-chat-pigeon-exterieur",
       "nom": "Répulsif chat / pigeon extérieur",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -2275,7 +2275,7 @@
     {
       "id": "masseur-de-nuque-cervical",
       "nom": "Masseur de nuque / cervical",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -2313,7 +2313,7 @@
     {
       "id": "deambulateur-rollator",
       "nom": "Déambulateur / rollator",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -2351,7 +2351,7 @@
     {
       "id": "visiophone-interphone-video",
       "nom": "Visiophone / interphone vidéo",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -2389,7 +2389,7 @@
     {
       "id": "bouillotte-chaufferette",
       "nom": "Bouillotte / chaufferette",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -2427,7 +2427,7 @@
     {
       "id": "brise-vue-gazon-synthetique",
       "nom": "Brise-vue / gazon synthétique",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -2465,7 +2465,7 @@
     {
       "id": "masque-de-nuit-carafe-filtrante-prise-connectee",
       "nom": "Masque de nuit / carafe filtrante / prise connectée",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -2503,7 +2503,7 @@
     {
       "id": "sac-de-sport-trousse-de-toilette",
       "nom": "Sac de sport / trousse de toilette",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -2541,7 +2541,7 @@
     {
       "id": "halteres-sac-de-frappe-barre-de-traction",
       "nom": "Haltères / sac de frappe / barre de traction",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -2579,7 +2579,7 @@
     {
       "id": "climatiseur-mobile-ventilateur-de-plafond-rafraichisseur",
       "nom": "Climatiseur mobile / ventilateur de plafond / rafraîchisseur",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -2617,7 +2617,7 @@
     {
       "id": "preparateur-de-biberon",
       "nom": "Préparateur de biberon",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -2655,7 +2655,7 @@
     {
       "id": "filtre-a-eau-sur-robinet",
       "nom": "Filtre à eau sur robinet",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -2693,7 +2693,7 @@
     {
       "id": "clavier-mecanique",
       "nom": "Clavier mécanique",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -2731,7 +2731,7 @@
     {
       "id": "table-de-lit",
       "nom": "Table de lit",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -2780,7 +2780,7 @@
     {
       "id": "pilulier-semainier",
       "nom": "Pilulier semainier",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -2829,7 +2829,7 @@
     {
       "id": "caisse-de-transport-poussette-escalier-pour-chien",
       "nom": "Caisse de transport / poussette / escalier pour chien",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -2867,7 +2867,7 @@
     {
       "id": "pommeau-de-douche-filtrant-sous-niche-premium",
       "nom": "Pommeau de douche FILTRANT (sous-niche premium)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -2916,7 +2916,7 @@
     {
       "id": "mitigeur-thermostatique",
       "nom": "Mitigeur thermostatique",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -2954,7 +2954,7 @@
     {
       "id": "tensiometre",
       "nom": "Tensiomètre",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -2992,7 +2992,7 @@
     {
       "id": "robinet-de-cuisine",
       "nom": "Robinet de cuisine",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -3030,7 +3030,7 @@
     {
       "id": "seche-serviette-composteur-douche-solaire",
       "nom": "Sèche-serviette / composteur / douche solaire",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -3068,7 +3068,7 @@
     {
       "id": "imprimante-thermique-portable-toilette-seche-lanterne-solaire-mangeoire-connectee",
       "nom": "Imprimante thermique portable / toilette sèche / lanterne solaire / mangeoire connectée",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -3106,7 +3106,7 @@
     {
       "id": "machine-a-coudre",
       "nom": "Machine à coudre",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -3144,7 +3144,7 @@
     {
       "id": "ruche-apiculture",
       "nom": "Ruche / apiculture",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -3193,7 +3193,7 @@
     {
       "id": "resine-epoxy-pistolet-a-colle-tour-de-poterie-peche-a-la-mouche-aquascaping",
       "nom": "Résine époxy / pistolet à colle / tour de poterie / pêche à la mouche / aquascaping",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -3242,7 +3242,7 @@
     {
       "id": "sous-niches-premium-testees-apres-le-corollaire-sac-de-couchage-grand-froid-niveau-laser-vert-360-casque-anti-bruit-enfant-drap-housse-percale",
       "nom": "SOUS-NICHES PREMIUM testées après le corollaire (sac de couchage grand froid · niveau laser vert 360 · casque anti-bruit enfant · drap-housse percale)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -3291,7 +3291,7 @@
     {
       "id": "kit-solaire-plug-play-station-meteo-connectee-tente-de-toit",
       "nom": "Kit solaire plug & play · station météo connectée · tente de toit",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -3340,7 +3340,7 @@
     {
       "id": "niche-luminaire-design-porte-d-entree-revisee-abat-jour-suspension-rotin-l-applique-reste-la-plus-grosse-tete-mais-son-clic-coute-trop-cher-2",
       "nom": "NICHE LUMINAIRE DESIGN — porte d'entrée révisée : **abat-jour / suspension rotin** (l'applique reste la plus grosse tête, mais son clic coûte trop cher)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "a_mesurer",
@@ -3389,7 +3389,7 @@
     {
       "id": "parapluie-tempete-premium",
       "nom": "Parapluie tempête (premium)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -3438,7 +3438,7 @@
     {
       "id": "chatiere-dont-chatiere-a-puce-electronique",
       "nom": "Chatière (dont chatière à puce électronique)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -3476,7 +3476,7 @@
     {
       "id": "boite-a-colis-boite-aux-lettres-securisee",
       "nom": "Boîte à colis / boîte aux lettres sécurisée",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -3514,7 +3514,7 @@
     {
       "id": "filtre-a-eau-gravitaire-type-berkey",
       "nom": "Filtre à eau gravitaire (type Berkey)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -3552,7 +3552,7 @@
     {
       "id": "panneau-acoustique-bois-tasseaux",
       "nom": "Panneau acoustique bois (tasseaux)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -3601,7 +3601,7 @@
     {
       "id": "moustiquaire-fenetre-lunettes-anti-mal-des-transports",
       "nom": "Moustiquaire fenêtre · lunettes anti mal des transports",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -3650,7 +3650,7 @@
     {
       "id": "micro-niches-taboues-et-senior-testees-en-fin-de-nuit-coussin-hemorroides-pince-a-ongles-podologique-loupe-de-lecture-urinal-chaise-percee",
       "nom": "Micro-niches « taboues » et senior testées en fin de nuit (coussin hémorroïdes · pince à ongles podologique · loupe de lecture · urinal · chaise percée)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -3699,7 +3699,7 @@
     {
       "id": "ergonomie-et-grossesse-huit-tetes-mesurees-d-un-coup-tapis-anti-fatigue-coussin-de-maternite-ceinture-de-grossesse-siege-assis-genoux-tabouret-ergonomique-fauteuil-de-bureau-ergonomique-repose-pied-semelle-chauffante",
       "nom": "Ergonomie et grossesse — huit têtes mesurées d'un coup (tapis anti-fatigue · coussin de maternité · ceinture de grossesse · siège assis-genoux · tabouret ergonomique · fauteuil de bureau ergonomique · repose-pied · semelle chauffante)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -3737,7 +3737,7 @@
     {
       "id": "boite-aux-lettres-murale-le-format-leger-a-distinguer-de-la-boite-a-colis",
       "nom": "Boîte aux lettres MURALE (le format léger, à distinguer de la boîte à colis)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -3786,7 +3786,7 @@
     {
       "id": "valise-cabine",
       "nom": "Valise cabine",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -3835,7 +3835,7 @@
     {
       "id": "famille-chaussures-maroquinerie-homme-derbies-bottines-chaussons-ceinture-cuir-sac-cuir-chaussures-cuir",
       "nom": "Famille chaussures & maroquinerie homme (derbies · bottines · chaussons · ceinture cuir · sac cuir · chaussures cuir)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -3884,7 +3884,7 @@
     {
       "id": "recharge-de-voiture-electrique-wallbox-prise-renforcee-cable-type-2",
       "nom": "Recharge de voiture électrique (wallbox · prise renforcée · câble type 2)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "a_mesurer",
@@ -3922,7 +3922,7 @@
     {
       "id": "oreiller-cervical-ergonomique-le-dossier-de-la-campagne-3-tranche-par-la-marge",
       "nom": "Oreiller cervical / ergonomique — le dossier de la campagne 3, tranché par la marge",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -3971,7 +3971,7 @@
     {
       "id": "balayage-des-categories-non-couvertes-dispositifs-medicaux-pieces-auto-jouets-19-08-au-soir",
       "nom": "Balayage des catégories non couvertes (dispositifs médicaux · pièces auto · jouets) — 19/08 au soir",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "a_mesurer",
@@ -4009,7 +4009,7 @@
     {
       "id": "file-d-attente-du-20-08-mesuree-d-un-coup-surmatelas-liseuse-mangeoire-oiseaux-detecteur-de-fumee-tapis-berbere-ventilateur-de-plafond-antivol-velo-pliant-abattant-japonais",
       "nom": "File d'attente du 20/08 mesurée d'un coup (surmatelas · liseuse · mangeoire oiseaux · détecteur de fumée · tapis berbère · ventilateur de plafond · antivol vélo pliant · abattant japonais)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -4047,7 +4047,7 @@
     {
       "id": "cinq-tetes-middle-ticket-instruites-une-par-une-le-20-08-chatiere-pistolet-de-massage-videoprojecteur-litiere-autonettoyante-aspirateur-balai",
       "nom": "Cinq têtes middle ticket instruites une par une le 20/08 (chatière · pistolet de massage · vidéoprojecteur · litière autonettoyante · aspirateur balai)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -4085,7 +4085,7 @@
     {
       "id": "masque-led-visage",
       "nom": "Masque LED visage",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -4123,7 +4123,7 @@
     {
       "id": "balayage-des-30-nouvelles-tetes-demande-par-raji-le-20-08-le-detail-des-sorties",
       "nom": "BALAYAGE DES 30 NOUVELLES TÊTES (demandé par Raji le 20/08) — le détail des sorties",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "a_mesurer",

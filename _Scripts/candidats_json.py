@@ -287,30 +287,34 @@ def _sans_accent(s) -> str:
     return unicodedata.normalize("NFKD", str(s or "")).encode("ascii", "ignore").decode().lower()
 
 
-def deduire_canal(frontmatter: dict, titre: str, synthese: str) -> str | None:
-    """Frontmatter `canal` d'abord (déclaré), sinon titre + premier titre de la Synthèse."""
+def deduire_canal(frontmatter: dict, titre: str, synthese: str, colonnes: dict | None = None) -> str | None:
+    """Frontmatter `canal`, puis titre + premier titre de la Synthèse, puis colonnes du classeur
+    (colonnes : {en-tête: [valeurs]}) : mesures Google (VOLUME, SD UBERSUGGEST, CPC, MOT-CLÉ ADS) / Meta (SCORE META, GATE IMAGES, VETO TUEUR)."""
     h1 = next((l for l in synthese.splitlines() if l.startswith("# ")), "")
     for texte in (frontmatter.get("canal"), f"{titre} {h1}"):
         t = _sans_accent(texte)
-        meta, google = "meta" in t, "google" in t
-        if "double" in t or (meta and google):
+        meta, google = bool(re.search(r"\bmeta\b", t)), bool(re.search(r"\bgoogle\b", t))
+        if re.search(r"\bdouble\b", t) or (meta and google):
             return "double"
         if meta or google:
             return "meta" if meta else "google"
-    return None
+    cols = {_sans_accent(h).upper(): v for h, v in (colonnes or {}).items()}
+    google = any(h.startswith(("VOLUME", "SD UBERSUGGEST", "CPC", "MOT-CLE ADS")) and any(x is not None for x in v)
+                 for h, v in cols.items())
+    meta = any(h.startswith(("SCORE META", "GATE IMAGES", "VETO TUEUR")) for h in cols)
+    return "double" if google and meta else "google" if google else "meta" if meta else None
 
 
 def classer_verdict(statut) -> tuple[str, int | None]:
-    """STATUT libre d'un ancien classeur -> (verdict, rang) ; inconnu -> a_mesurer."""
+    """STATUT libre -> (verdict, rang) ; même table que familleVerdict de Cortex (recherche/candidats.ts), mots de tête."""
     t = _sans_accent(statut).strip()
-    if m := re.match(r"top\s*(\d+)", t):
-        return "retenu", int(m.group(1))
-    if re.match(r"(retenu|valide\b)", t):
-        return "retenu", None
-    if re.match(r"(ecart|rejet)", t) or re.search(r"\bmort\b", t):
-        return "ecarte", None
-    if re.match(r"reserve", t):
+    if re.match(r"(top|retenu|choisi|candidate|vivant|reco)", t):
+        m = re.match(r"top\s*(\d+)", t)
+        return "retenu", int(m.group(1)) if m else None
+    if re.match(r"(reserve|piste|pour |a surveiller|collection|pressentie)", t):
         return "reserve", None
+    if re.match(r"(ecarte|mort|rejet|sorti|hors|anti-doublon)", t):
+        return "ecarte", None
     return "a_mesurer", None
 
 
@@ -344,9 +348,8 @@ def convertir(dossier: Path, ecrire: bool = True) -> dict:
     texte = syn.read_text(encoding="utf-8") if syn.is_file() else ""
     fm = {k.strip(): v.strip() for k, v in _frontmatter(texte).items()}
     titre = re.sub(r"^\d{4}-\d{2}-\d{2}\s*[—-]\s*", "", nom)
-    canal = deduire_canal(fm, titre, texte)
-    camp = {"numero": int(num.group(1)) if num else None, "dossier": nom, "date": date, "titre": titre, "canal": canal,
-            "canal_source": "declare" if fm.get("canal") and canal else "deduit", "marche": fm.get("marche"),
+    camp = {"numero": int(num.group(1)) if num else None, "dossier": nom, "date": date, "titre": titre, "canal": None,
+            "canal_source": "deduit", "marche": fm.get("marche"),
             "converti": True}
     candidats, ids, entetes = [], set(), []
     xlsx = dossier / "Recherche.xlsx"
@@ -357,6 +360,10 @@ def convertir(dossier: Path, ecrire: bool = True) -> dict:
     except ValueError as e:
         camp["raison"] = str(e)
         lignes = []
+    colonnes = {h: [r.get(i) if i < r["_n"] else None for r in lignes] for i, h in enumerate(entetes) if h}
+    canal = camp["canal"] = deduire_canal(fm, titre, texte, colonnes)
+    if fm.get("canal") and canal:
+        camp["canal_source"] = "declare"
     col = lambda motif: next((i for i, h in enumerate(entetes) if i >= 17 and re.match(motif, _sans_accent(h).upper())), None)  # noqa: E731
     c_cpc, c_frais, c_src, c_pays = (col(m) for m in (r"CPC", r"FRAIS VARIABLES", r"SOURCE", r"PAYS CIBLE"))
     for r in lignes:

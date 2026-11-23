@@ -5,7 +5,7 @@
     "dossier": "2026-08-18 — Campagne 5 (Q4 annuel amplifié)",
     "date": "2026-08-18",
     "titre": "Campagne 5 (Q4 annuel amplifié)",
-    "canal": null,
+    "canal": "google",
     "canal_source": "deduit",
     "marche": null,
     "converti": true
@@ -14,7 +14,7 @@
     {
       "id": "niche-cadeau-photo-personnalise-heros-puzzle-photo-351000-pieces",
       "nom": "NICHE CADEAU PHOTO PERSONNALISÉ — héros : puzzle photo (35→1000 pièces)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -68,7 +68,7 @@
     {
       "id": "niche-mug-photo-personnalise-satellite-du-meme-store",
       "nom": "NICHE MUG PHOTO PERSONNALISÉ (satellite du même store)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -122,7 +122,7 @@
     {
       "id": "niche-puzzle-3d-bois-adulte-heros-circuit-a-billes-maquettes-mecaniques-sans-marque",
       "nom": "NICHE PUZZLE 3D BOIS ADULTE — héros : circuit à billes / maquettes mécaniques SANS MARQUE",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -176,7 +176,7 @@
     {
       "id": "peinture-par-numeros-adulte",
       "nom": "Peinture par numéros (adulte)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "a_mesurer",
@@ -220,7 +220,7 @@
     {
       "id": "busy-board-planche-d-activites-montessori",
       "nom": "Busy board / planche d'activités Montessori",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -264,7 +264,7 @@
     {
       "id": "jouet-montessori-generique",
       "nom": "Jouet Montessori (générique)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -308,7 +308,7 @@
     {
       "id": "collier-prenom-bijou-personnalise",
       "nom": "Collier prénom / bijou personnalisé",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -352,7 +352,7 @@
     {
       "id": "couverture-plaid-photo-personnalise",
       "nom": "Couverture / plaid photo personnalisé",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -396,7 +396,7 @@
     {
       "id": "kit-crochet-tricot-debutant",
       "nom": "Kit crochet / tricot débutant",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -440,7 +440,7 @@
     {
       "id": "projecteur-galaxie-ciel-etoile",
       "nom": "Projecteur galaxie / ciel étoilé",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -478,7 +478,7 @@
     {
       "id": "carte-parlante-educative",
       "nom": "Carte parlante éducative",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -516,7 +516,7 @@
     {
       "id": "coffret-cadeau-homme",
       "nom": "Coffret cadeau homme",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -554,7 +554,7 @@
     {
       "id": "figurine-personnalisee-mini-moi",
       "nom": "Figurine personnalisée (mini-moi)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -598,7 +598,7 @@
     {
       "id": "peluche-geante",
       "nom": "Peluche géante",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -642,7 +642,7 @@
     {
       "id": "jeu-d-echecs-bois-deco",
       "nom": "Jeu d'échecs (bois / déco)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -686,7 +686,7 @@
     {
       "id": "broderie-diamant",
       "nom": "Broderie diamant",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -724,7 +724,7 @@
     {
       "id": "rose-eternelle-fleurs-stabilisees",
       "nom": "Rose éternelle / fleurs stabilisées",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -762,7 +762,7 @@
     {
       "id": "lampe-lune-veilleuse-3d",
       "nom": "Lampe lune / veilleuse 3D",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",

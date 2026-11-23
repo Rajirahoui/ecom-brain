@@ -5,7 +5,7 @@
     "dossier": "2026-09-16 — Campagne 19 (objet compact a forte densite de valeur)",
     "date": "2026-09-16",
     "titre": "Campagne 19 (objet compact a forte densite de valeur)",
-    "canal": null,
+    "canal": "google",
     "canal_source": "deduit",
     "marche": null,
     "converti": true
@@ -14,7 +14,7 @@
     {
       "id": "borne-de-recharge",
       "nom": "borne de recharge",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -38,8 +38,8 @@
         "contribution": null,
         "cac_max": null,
         "roas_point_mort": null,
-        "cac_prevu_0_5": null,
-        "cac_prevu_2": null,
+        "cac_prevu_0_5": 232.0,
+        "cac_prevu_2": 58.0,
         "conversion_mini": null,
         "rentabilite": null
       },
@@ -63,7 +63,7 @@
     {
       "id": "cable-de-recharge-voiture-electrique",
       "nom": "cable de recharge voiture electrique",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -87,8 +87,8 @@
         "contribution": null,
         "cac_max": null,
         "roas_point_mort": null,
-        "cac_prevu_0_5": null,
-        "cac_prevu_2": null,
+        "cac_prevu_0_5": 200.0,
+        "cac_prevu_2": 50.0,
         "conversion_mini": null,
         "rentabilite": null
       },
@@ -112,7 +112,7 @@
     {
       "id": "borne-de-recharge-voiture-electrique",
       "nom": "borne de recharge voiture electrique",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -136,8 +136,8 @@
         "contribution": null,
         "cac_max": null,
         "roas_point_mort": null,
-        "cac_prevu_0_5": null,
-        "cac_prevu_2": null,
+        "cac_prevu_0_5": 224.0,
+        "cac_prevu_2": 56.0,
         "conversion_mini": null,
         "rentabilite": null
       },
@@ -161,7 +161,7 @@
     {
       "id": "traceur-gps",
       "nom": "traceur gps",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -185,8 +185,8 @@
         "contribution": null,
         "cac_max": null,
         "roas_point_mort": null,
-        "cac_prevu_0_5": null,
-        "cac_prevu_2": null,
+        "cac_prevu_0_5": 252.0,
+        "cac_prevu_2": 63.0,
         "conversion_mini": null,
         "rentabilite": null
       },
@@ -215,7 +215,7 @@
     {
       "id": "valise-diagnostic-auto",
       "nom": "valise diagnostic auto",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -239,8 +239,8 @@
         "contribution": null,
         "cac_max": null,
         "roas_point_mort": null,
-        "cac_prevu_0_5": null,
-        "cac_prevu_2": null,
+        "cac_prevu_0_5": 204.0,
+        "cac_prevu_2": 51.0,
         "conversion_mini": null,
         "rentabilite": null
       },
@@ -264,7 +264,7 @@
     {
       "id": "camera-de-surveillance",
       "nom": "camera de surveillance",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -288,8 +288,8 @@
         "contribution": null,
         "cac_max": null,
         "roas_point_mort": null,
-        "cac_prevu_0_5": null,
-        "cac_prevu_2": null,
+        "cac_prevu_0_5": 580.0,
+        "cac_prevu_2": 145.0,
         "conversion_mini": null,
         "rentabilite": null
       },
@@ -313,7 +313,7 @@
     {
       "id": "tapis-d-acupression",
       "nom": "tapis d acupression",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -337,8 +337,8 @@
         "contribution": null,
         "cac_max": null,
         "roas_point_mort": null,
-        "cac_prevu_0_5": null,
-        "cac_prevu_2": null,
+        "cac_prevu_0_5": 104.0,
+        "cac_prevu_2": 26.0,
         "conversion_mini": null,
         "rentabilite": null
       },
@@ -362,7 +362,7 @@
     {
       "id": "pistolet-de-massage",
       "nom": "pistolet de massage",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -386,8 +386,8 @@
         "contribution": null,
         "cac_max": null,
         "roas_point_mort": null,
-        "cac_prevu_0_5": null,
-        "cac_prevu_2": null,
+        "cac_prevu_0_5": 172.0,
+        "cac_prevu_2": 43.0,
         "conversion_mini": null,
         "rentabilite": null
       },
@@ -416,7 +416,7 @@
     {
       "id": "antivol-velo",
       "nom": "antivol velo",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -440,8 +440,8 @@
         "contribution": null,
         "cac_max": null,
         "roas_point_mort": null,
-        "cac_prevu_0_5": null,
-        "cac_prevu_2": null,
+        "cac_prevu_0_5": 52.0,
+        "cac_prevu_2": 13.0,
         "conversion_mini": null,
         "rentabilite": null
       },
@@ -465,7 +465,7 @@
     {
       "id": "serrure-connectee",
       "nom": "serrure connectee",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -489,8 +489,8 @@
         "contribution": null,
         "cac_max": null,
         "roas_point_mort": null,
-        "cac_prevu_0_5": null,
-        "cac_prevu_2": null,
+        "cac_prevu_0_5": 513.0,
+        "cac_prevu_2": 128.25,
         "conversion_mini": null,
         "rentabilite": null
       },
@@ -514,7 +514,7 @@
     {
       "id": "deshumidificateur",
       "nom": "deshumidificateur",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -538,8 +538,8 @@
         "contribution": null,
         "cac_max": null,
         "roas_point_mort": null,
-        "cac_prevu_0_5": null,
-        "cac_prevu_2": null,
+        "cac_prevu_0_5": 120.0,
+        "cac_prevu_2": 30.0,
         "conversion_mini": null,
         "rentabilite": null
       },
@@ -563,7 +563,7 @@
     {
       "id": "videoprojecteur",
       "nom": "videoprojecteur",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -587,8 +587,8 @@
         "contribution": null,
         "cac_max": null,
         "roas_point_mort": null,
-        "cac_prevu_0_5": null,
-        "cac_prevu_2": null,
+        "cac_prevu_0_5": 93.0,
+        "cac_prevu_2": 23.25,
         "conversion_mini": null,
         "rentabilite": null
       },
@@ -612,7 +612,7 @@
     {
       "id": "coffre-fort",
       "nom": "coffre fort",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -636,8 +636,8 @@
         "contribution": null,
         "cac_max": null,
         "roas_point_mort": null,
-        "cac_prevu_0_5": null,
-        "cac_prevu_2": null,
+        "cac_prevu_0_5": 188.0,
+        "cac_prevu_2": 47.0,
         "conversion_mini": null,
         "rentabilite": null
       },
@@ -666,7 +666,7 @@
     {
       "id": "station-meteo",
       "nom": "station meteo",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -690,8 +690,8 @@
         "contribution": null,
         "cac_max": null,
         "roas_point_mort": null,
-        "cac_prevu_0_5": null,
-        "cac_prevu_2": null,
+        "cac_prevu_0_5": 68.0,
+        "cac_prevu_2": 17.0,
         "conversion_mini": null,
         "rentabilite": null
       },
@@ -715,7 +715,7 @@
     {
       "id": "montre-gps-enfant",
       "nom": "montre gps enfant",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -739,8 +739,8 @@
         "contribution": null,
         "cac_max": null,
         "roas_point_mort": null,
-        "cac_prevu_0_5": null,
-        "cac_prevu_2": null,
+        "cac_prevu_0_5": 0.0,
+        "cac_prevu_2": 0.0,
         "conversion_mini": null,
         "rentabilite": null
       },
@@ -764,7 +764,7 @@
     {
       "id": "camera-thermique",
       "nom": "camera thermique",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -788,8 +788,8 @@
         "contribution": null,
         "cac_max": null,
         "roas_point_mort": null,
-        "cac_prevu_0_5": null,
-        "cac_prevu_2": null,
+        "cac_prevu_0_5": 128.0,
+        "cac_prevu_2": 32.0,
         "conversion_mini": null,
         "rentabilite": null
       },
@@ -813,7 +813,7 @@
     {
       "id": "platine-vinyle",
       "nom": "platine vinyle",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -837,8 +837,8 @@
         "contribution": null,
         "cac_max": null,
         "roas_point_mort": null,
-        "cac_prevu_0_5": null,
-        "cac_prevu_2": null,
+        "cac_prevu_0_5": 78.0,
+        "cac_prevu_2": 19.5,
         "conversion_mini": null,
         "rentabilite": null
       },
@@ -862,7 +862,7 @@
     {
       "id": "machine-a-coudre",
       "nom": "machine a coudre",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -886,8 +886,8 @@
         "contribution": null,
         "cac_max": null,
         "roas_point_mort": null,
-        "cac_prevu_0_5": null,
-        "cac_prevu_2": null,
+        "cac_prevu_0_5": 54.0,
+        "cac_prevu_2": 13.5,
         "conversion_mini": null,
         "rentabilite": null
       },
@@ -911,7 +911,7 @@
     {
       "id": "cheminee-ethanol",
       "nom": "cheminee ethanol",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -935,8 +935,8 @@
         "contribution": null,
         "cac_max": null,
         "roas_point_mort": null,
-        "cac_prevu_0_5": null,
-        "cac_prevu_2": null,
+        "cac_prevu_0_5": 188.0,
+        "cac_prevu_2": 47.0,
         "conversion_mini": null,
         "rentabilite": null
       },

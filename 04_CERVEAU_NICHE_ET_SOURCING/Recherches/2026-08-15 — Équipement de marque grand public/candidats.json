@@ -5,7 +5,7 @@
     "dossier": "2026-08-15 — Équipement de marque grand public",
     "date": "2026-08-15",
     "titre": "Équipement de marque grand public",
-    "canal": null,
+    "canal": "google",
     "canal_source": "deduit",
     "marche": null,
     "converti": true
@@ -14,7 +14,7 @@
     {
       "id": "adoucisseur-d-eau-au-sel",
       "nom": "Adoucisseur d'eau au sel",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -58,7 +58,7 @@
     {
       "id": "sondeur-de-peche-gps",
       "nom": "Sondeur de pêche GPS",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -102,7 +102,7 @@
     {
       "id": "telescope-astronomie",
       "nom": "Télescope astronomie",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -146,7 +146,7 @@
     {
       "id": "detecteur-de-metaux",
       "nom": "Détecteur de métaux",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -190,7 +190,7 @@
     {
       "id": "imprimante-3d",
       "nom": "Imprimante 3D",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -234,7 +234,7 @@
     {
       "id": "station-electrique-portable",
       "nom": "Station électrique portable",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "a_mesurer",
@@ -278,7 +278,7 @@
     {
       "id": "cave-a-vin-de-service",
       "nom": "Cave à vin de service",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -322,7 +322,7 @@
     {
       "id": "ruche-complete-apiculture",
       "nom": "Ruche complète apiculture",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",

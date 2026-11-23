@@ -5,7 +5,7 @@
     "dossier": "2026-08-17 — Campagne 4 (top-scaling FR)",
     "date": "2026-08-17",
     "titre": "Campagne 4 (top-scaling FR)",
-    "canal": null,
+    "canal": "google",
     "canal_source": "deduit",
     "marche": null,
     "converti": true
@@ -14,7 +14,7 @@
     {
       "id": "niche-promenade-du-chien-heros-harnais-anti-traction",
       "nom": "NICHE PROMENADE DU CHIEN — héros : harnais anti-traction",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "a_mesurer",
@@ -68,7 +68,7 @@
     {
       "id": "coussin-d-assise-gel-coccyx-anti-escarres",
       "nom": "Coussin d'assise gel (coccyx / anti-escarres)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -117,7 +117,7 @@
     {
       "id": "complements-drainage-lymphatique-detox",
       "nom": "Compléments drainage lymphatique / détox",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -155,7 +155,7 @@
     {
       "id": "surmatelas",
       "nom": "Surmatelas",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -199,7 +199,7 @@
     {
       "id": "chaussures-pieds-nus-barefoot",
       "nom": "Chaussures pieds nus / barefoot",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -243,7 +243,7 @@
     {
       "id": "chaussures-orthopediques-grand-public",
       "nom": "Chaussures orthopédiques (grand public)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -287,7 +287,7 @@
     {
       "id": "niche-univers-du-chat-d-interieur-heros-arbre-a-chat-design",
       "nom": "NICHE UNIVERS DU CHAT D'INTÉRIEUR — héros : arbre à chat design",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "a_mesurer",
@@ -341,7 +341,7 @@
     {
       "id": "papier-peint-panoramique",
       "nom": "Papier peint panoramique",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -385,7 +385,7 @@
     {
       "id": "tour-d-observation-montessori",
       "nom": "Tour d'observation Montessori",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -429,7 +429,7 @@
     {
       "id": "carre-potager",
       "nom": "Carré potager",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -473,7 +473,7 @@
     {
       "id": "jumelles-optique-de-loisir",
       "nom": "Jumelles / optique de loisir",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -517,7 +517,7 @@
     {
       "id": "mannequin-de-couture",
       "nom": "Mannequin de couture",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -561,7 +561,7 @@
     {
       "id": "tete-de-lit",
       "nom": "Tête de lit",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -605,7 +605,7 @@
     {
       "id": "gants-de-boxe-equipement-combat-maison",
       "nom": "Gants de boxe (équipement combat maison)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -649,7 +649,7 @@
     {
       "id": "pyjama-bebe-a-zip-vs-pressions",
       "nom": "Pyjama bébé à zip (vs pressions)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -693,7 +693,7 @@
     {
       "id": "bijoux-message-famille-message-card-jewelry",
       "nom": "Bijoux message famille (message-card jewelry)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -737,7 +737,7 @@
     {
       "id": "niche-genou-maintien-sport-heros-genouillere-compression-stabilisatrice",
       "nom": "NICHE GENOU & MAINTIEN SPORT — héros : genouillère compression/stabilisatrice",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "a_mesurer",
@@ -791,7 +791,7 @@
     {
       "id": "niche-mocassin-homme-heros-mocassin-cuir-sans-lacets",
       "nom": "NICHE MOCASSIN HOMME — héros : mocassin cuir sans lacets",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "a_mesurer",
@@ -845,7 +845,7 @@
     {
       "id": "niche-pour-chien-exterieur",
       "nom": "Niche pour chien extérieur",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -889,7 +889,7 @@
     {
       "id": "coffre-de-toit-auto",
       "nom": "Coffre de toit auto",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -933,7 +933,7 @@
     {
       "id": "draisienne-velo-enfant-sans-pedales",
       "nom": "Draisienne / vélo enfant sans pédales",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -977,7 +977,7 @@
     {
       "id": "securite-bebe-barriere-parc",
       "nom": "Sécurité bébé (barrière, parc)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1015,7 +1015,7 @@
     {
       "id": "porte-velo-attelage-hayon",
       "nom": "Porte-vélo (attelage/hayon)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1059,7 +1059,7 @@
     {
       "id": "boite-a-montre-ecrin-homme",
       "nom": "Boîte à montre / écrin homme",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1103,7 +1103,7 @@
     {
       "id": "niche-luminaire-d-ambiance-heros-lampadaire-design",
       "nom": "NICHE LUMINAIRE D'AMBIANCE — héros : lampadaire design",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "a_mesurer",
@@ -1157,7 +1157,7 @@
     {
       "id": "valet-de-chambre-meuble",
       "nom": "Valet de chambre (meuble)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1201,7 +1201,7 @@
     {
       "id": "cadeau-personnalise-photo-gravure-prenom",
       "nom": "Cadeau personnalisé (photo, gravure, prénom)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1245,7 +1245,7 @@
     {
       "id": "couchage-chien-panier-coussin",
       "nom": "Couchage chien (panier, coussin)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1289,7 +1289,7 @@
     {
       "id": "diffuseur-d-huiles-essentielles",
       "nom": "Diffuseur d'huiles essentielles",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1333,7 +1333,7 @@
     {
       "id": "gourde-isotherme",
       "nom": "Gourde isotherme",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",

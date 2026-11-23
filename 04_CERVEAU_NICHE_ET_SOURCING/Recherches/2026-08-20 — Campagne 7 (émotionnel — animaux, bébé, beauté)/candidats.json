@@ -5,7 +5,7 @@
     "dossier": "2026-08-20 — Campagne 7 (émotionnel — animaux, bébé, beauté)",
     "date": "2026-08-20",
     "titre": "Campagne 7 (émotionnel — animaux, bébé, beauté)",
-    "canal": null,
+    "canal": "google",
     "canal_source": "deduit",
     "marche": null,
     "converti": true
@@ -14,12 +14,12 @@
     {
       "id": "niche-portage-bebe-tete-porte-bebe-33-100-heros-porte-bebe-ergonomique-4-en-1-pack-portage",
       "nom": "NICHE PORTAGE BÉBÉ — tête : porte bebe (33 100) · héros : porte-bébé ergonomique 4-en-1 + pack portage",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
-      "verdict": "a_mesurer",
+      "verdict": "retenu",
       "rang": null,
-      "raison": "Candidate — DEUX RÉSERVES à trancher par Raji",
+      "raison": null,
       "mesures": {
         "volume_fr": null,
         "cpc": null,
@@ -63,7 +63,7 @@
     {
       "id": "faux-ongles-press-on-kits-reutilisables-lots",
       "nom": "Faux ongles press-on (kits réutilisables + lots)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "reserve",
@@ -112,7 +112,7 @@
     {
       "id": "tapis-d-eveil-arche",
       "nom": "Tapis d'éveil (+ arche)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -150,7 +150,7 @@
     {
       "id": "collier-chien-grappe-laisse",
       "nom": "Collier chien (grappe laisse)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -188,7 +188,7 @@
     {
       "id": "tondeuse-chien-toilettage-a-domicile",
       "nom": "Tondeuse chien (toilettage à domicile)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -226,7 +226,7 @@
     {
       "id": "veilleuse-bebe-sommeil",
       "nom": "Veilleuse bébé (sommeil)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -264,7 +264,7 @@
     {
       "id": "sac-de-transport-chat-tete-sous-niche-sac-a-dos-hublot-en-veille",
       "nom": "Sac de transport chat (tête) — sous-niche sac à dos hublot en veille",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -302,7 +302,7 @@
     {
       "id": "manteau-pour-chien",
       "nom": "Manteau pour chien",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -340,7 +340,7 @@
     {
       "id": "jouet-interactif-chien-jouet-d-occupation",
       "nom": "Jouet interactif chien / jouet d'occupation",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -378,7 +378,7 @@
     {
       "id": "siege-auto-panier-de-voiture-chien",
       "nom": "Siège auto / panier de voiture chien",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -416,7 +416,7 @@
     {
       "id": "portrait-animal-personnalise",
       "nom": "Portrait animal personnalisé",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -454,7 +454,7 @@
     {
       "id": "peluche-qui-respire-peluche-apaisante",
       "nom": "Peluche qui respire (peluche apaisante)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -492,7 +492,7 @@
     {
       "id": "echarpe-de-portage-satellite-du-portage",
       "nom": "Écharpe de portage (satellite du portage)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "a_mesurer",
@@ -530,7 +530,7 @@
     {
       "id": "coussin-d-allaitement-coussin-de-grossesse",
       "nom": "Coussin d'allaitement (+ coussin de grossesse)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -568,7 +568,7 @@
     {
       "id": "culotte-d-apprentissage-proprete",
       "nom": "Culotte d'apprentissage (propreté)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -606,7 +606,7 @@
     {
       "id": "etiquettes-prenom-tampon-vetements",
       "nom": "Étiquettes prénom / tampon vêtements",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -644,7 +644,7 @@
     {
       "id": "matelas-a-langer",
       "nom": "Matelas à langer",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -682,7 +682,7 @@
     {
       "id": "lange-couverture-d-emmaillotage",
       "nom": "Lange / couverture d'emmaillotage",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -720,7 +720,7 @@
     {
       "id": "berceau-cododo",
       "nom": "Berceau cododo",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -758,7 +758,7 @@
     {
       "id": "tipi-enfant-cabane-interieure",
       "nom": "Tipi enfant (cabane intérieure)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -796,7 +796,7 @@
     {
       "id": "piscine-a-balles-balles",
       "nom": "Piscine à balles (+ balles)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -834,7 +834,7 @@
     {
       "id": "cuisine-enfant-jouet-imitation",
       "nom": "Cuisine enfant (jouet imitation)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -872,7 +872,7 @@
     {
       "id": "ponceuse-ongles-electrique",
       "nom": "Ponceuse ongles électrique",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -910,7 +910,7 @@
     {
       "id": "epilateur-lumiere-pulsee-ipl",
       "nom": "Épilateur lumière pulsée (IPL)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -948,7 +948,7 @@
     {
       "id": "gua-sha-rouleau-de-jade",
       "nom": "Gua sha / rouleau de jade",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -986,7 +986,7 @@
     {
       "id": "brosse-lissante-chauffante",
       "nom": "Brosse lissante chauffante",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1024,7 +1024,7 @@
     {
       "id": "reveil-simulateur-d-aube",
       "nom": "Réveil simulateur d'aube",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1062,7 +1062,7 @@
     {
       "id": "mobile-bebe-musical",
       "nom": "Mobile bébé (musical)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1100,7 +1100,7 @@
     {
       "id": "cape-de-bain-bebe",
       "nom": "Cape de bain bébé",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "a_mesurer",
@@ -1138,7 +1138,7 @@
     {
       "id": "chanceliere-poussette",
       "nom": "Chancelière poussette",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "a_mesurer",
@@ -1176,7 +1176,7 @@
     {
       "id": "peluche-battement-de-cur-chiot-anxieux",
       "nom": "Peluche battement de cœur (chiot anxieux)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "a_mesurer",
@@ -1214,7 +1214,7 @@
     {
       "id": "arbre-a-chat-rappel-doublon",
       "nom": "Arbre à chat — RAPPEL doublon",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "a_mesurer",
@@ -1252,7 +1252,7 @@
     {
       "id": "niche-maroquinerie-homme-tete-sacoche-homme-90-500-satellite-portefeuille-rfid-60-500",
       "nom": "NICHE MAROQUINERIE HOMME — tête : sacoche homme (90 500) · satellite : portefeuille RFID (60 500)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1301,7 +1301,7 @@
     {
       "id": "robot-lave-vitres",
       "nom": "Robot lave-vitres",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "a_mesurer",
@@ -1350,7 +1350,7 @@
     {
       "id": "camera-de-chasse-l-exemple-du-template-ecom-boss-enfin-mesuree",
       "nom": "Caméra de chasse (l'exemple du template ECOM BOSS — enfin mesurée)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1388,7 +1388,7 @@
     {
       "id": "surmatelas-file-c6-2-quater",
       "nom": "Surmatelas (file c6 § 2 quater)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1426,7 +1426,7 @@
     {
       "id": "rasoir-crane-file-c6",
       "nom": "Rasoir crâne (file c6)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1470,7 +1470,7 @@
     {
       "id": "mangeoire-oiseaux-camera-file-c6",
       "nom": "Mangeoire oiseaux caméra (file c6)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1508,7 +1508,7 @@
     {
       "id": "enregistreur-vocal-ia-file-c6",
       "nom": "Enregistreur vocal IA (file c6)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1546,7 +1546,7 @@
     {
       "id": "tapis-berbere-tapis-laine-file-c6",
       "nom": "Tapis berbère / tapis laine (file c6)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1590,7 +1590,7 @@
     {
       "id": "pommeau-de-douche-filtrant-veille-c6-fermee",
       "nom": "Pommeau de douche filtrant (veille c6 — FERMÉE)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1634,7 +1634,7 @@
     {
       "id": "parapluie-tempete-veille-c6-fermee",
       "nom": "Parapluie tempête (veille c6 — FERMÉE)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1678,7 +1678,7 @@
     {
       "id": "trousse-de-toilette-homme-file-c6-exploration",
       "nom": "Trousse de toilette homme (file c6 exploration)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1716,7 +1716,7 @@
     {
       "id": "montre-automatique-file-c6-exploration",
       "nom": "Montre automatique (file c6 exploration)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1760,7 +1760,7 @@
     {
       "id": "moulin-a-cafe-manuel",
       "nom": "Moulin à café manuel",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1804,7 +1804,7 @@
     {
       "id": "verre-a-whisky-carafe-coffret",
       "nom": "Verre à whisky / carafe (coffret)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1842,7 +1842,7 @@
     {
       "id": "kit-brassage-biere",
       "nom": "Kit brassage bière",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1880,7 +1880,7 @@
     {
       "id": "potager-d-interieur",
       "nom": "Potager d'intérieur",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1918,7 +1918,7 @@
     {
       "id": "detecteur-de-fumee-connecte-file-c6-ferme-sans-rapport",
       "nom": "Détecteur de fumée connecté (file c6 — fermé SANS rapport)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1956,7 +1956,7 @@
     {
       "id": "jumelles-optique-de-loisir-dette-c4-soldee",
       "nom": "Jumelles / optique de loisir (dette c4 soldée)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1994,7 +1994,7 @@
     {
       "id": "gourde-isotherme-dette-c4-soldee",
       "nom": "Gourde isotherme (dette c4 soldée)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -2032,7 +2032,7 @@
     {
       "id": "diffuseur-d-huiles-essentielles-dette-c4-soldee",
       "nom": "Diffuseur d'huiles essentielles (dette c4 soldée)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -2070,7 +2070,7 @@
     {
       "id": "valet-de-chambre-dette-c4-soldee",
       "nom": "Valet de chambre (dette c4 soldée)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -2108,7 +2108,7 @@
     {
       "id": "gants-de-boxe-dette-c4-soldee",
       "nom": "Gants de boxe (dette c4 soldée)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -2146,7 +2146,7 @@
     {
       "id": "qamis-vetement-homme",
       "nom": "Qamis (vêtement homme)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -2184,7 +2184,7 @@
     {
       "id": "tapis-de-priere",
       "nom": "Tapis de prière",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -2222,7 +2222,7 @@
     {
       "id": "intercom-moto",
       "nom": "Intercom moto",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -2260,7 +2260,7 @@
     {
       "id": "niche-mode-pudique-femme-tete-abaya-33-100",
       "nom": "NICHE MODE PUDIQUE FEMME — tête : abaya (33 100)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "reserve",
@@ -2309,7 +2309,7 @@
     {
       "id": "sac-de-voyage-homme-sac-a-dos-homme-satellites-maroquinerie",
       "nom": "Sac de voyage homme · sac à dos homme (satellites maroquinerie)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "a_mesurer",
@@ -2347,7 +2347,7 @@
     {
       "id": "kit-lavage-detailing-voiture",
       "nom": "Kit lavage / détailing voiture",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -2391,7 +2391,7 @@
     {
       "id": "papier-peint-panoramique-dette-c4-soldee",
       "nom": "Papier peint panoramique (dette c4 soldée)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -2429,7 +2429,7 @@
     {
       "id": "coffre-de-toit-dette-c4-soldee",
       "nom": "Coffre de toit (dette c4 soldée)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -2467,7 +2467,7 @@
     {
       "id": "porte-velo-dette-c4-soldee",
       "nom": "Porte-vélo (dette c4 soldée)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -2505,7 +2505,7 @@
     {
       "id": "neon-led-personnalise",
       "nom": "Néon LED personnalisé",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -2543,7 +2543,7 @@
     {
       "id": "sac-a-pain-conservation-signal-weekly-gems-brivell-com",
       "nom": "Sac à pain conservation (signal weekly-gems : brivell.com)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -2587,7 +2587,7 @@
     {
       "id": "mocassin-homme-reserve-c4-desormais-entierement-chiffree",
       "nom": "Mocassin homme — réserve c4 désormais ENTIÈREMENT chiffrée",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "reserve",
@@ -2625,7 +2625,7 @@
     {
       "id": "souris-ergonomique-clavier-grappe-poste-de-travail",
       "nom": "Souris ergonomique (+ clavier — grappe poste de travail)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -2663,7 +2663,7 @@
     {
       "id": "machine-sous-vide-file-c6-exploration-soldee",
       "nom": "Machine sous vide (file c6 exploration soldée)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -2701,7 +2701,7 @@
     {
       "id": "casque-velo-tour-de-lit-fermes-sans-rapport",
       "nom": "Casque vélo · tour de lit (fermés SANS rapport)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -2739,7 +2739,7 @@
     {
       "id": "four-a-pizza-la-ligne-a-evaluer-de-la-c6-enfin-instruite-a-fond",
       "nom": "Four à pizza (la ligne « À évaluer » de la c6, enfin instruite à fond)",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",

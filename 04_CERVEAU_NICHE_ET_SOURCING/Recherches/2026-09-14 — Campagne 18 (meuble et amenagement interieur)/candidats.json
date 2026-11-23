@@ -5,7 +5,7 @@
     "dossier": "2026-09-14 — Campagne 18 (meuble et amenagement interieur)",
     "date": "2026-09-14",
     "titre": "Campagne 18 (meuble et amenagement interieur)",
-    "canal": null,
+    "canal": "google",
     "canal_source": "deduit",
     "marche": null,
     "converti": true
@@ -14,7 +14,7 @@
     {
       "id": "lit-escamotable",
       "nom": "lit escamotable",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -63,7 +63,7 @@
     {
       "id": "volet-roulant-solaire",
       "nom": "volet roulant solaire",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -112,7 +112,7 @@
     {
       "id": "table-ronde-extensible",
       "nom": "table ronde extensible",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -161,7 +161,7 @@
     {
       "id": "lit-coffre",
       "nom": "lit coffre",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -215,7 +215,7 @@
     {
       "id": "matelas-180x200",
       "nom": "matelas 180x200",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -264,7 +264,7 @@
     {
       "id": "lit-coffre-160-x-200",
       "nom": "lit coffre 160 x 200",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -318,7 +318,7 @@
     {
       "id": "insert-cheminee",
       "nom": "insert cheminee",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -367,7 +367,7 @@
     {
       "id": "volet-roulant-electrique",
       "nom": "volet roulant electrique",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -416,7 +416,7 @@
     {
       "id": "banquette-lit",
       "nom": "banquette lit",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -470,7 +470,7 @@
     {
       "id": "lit-banquette",
       "nom": "lit banquette",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -524,7 +524,7 @@
     {
       "id": "table-extensible",
       "nom": "table extensible",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -578,7 +578,7 @@
     {
       "id": "cheminee-ethanol",
       "nom": "cheminee ethanol",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -632,7 +632,7 @@
     {
       "id": "table-console-extensible",
       "nom": "table console extensible",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -681,7 +681,7 @@
     {
       "id": "lit-gigogne",
       "nom": "lit gigogne",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -735,7 +735,7 @@
     {
       "id": "stores-exterieurs",
       "nom": "stores exterieurs",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -784,7 +784,7 @@
     {
       "id": "chaise-ergonomique",
       "nom": "chaise ergonomique",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -838,7 +838,7 @@
     {
       "id": "bureau-d-angle",
       "nom": "bureau d angle",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -892,7 +892,7 @@
     {
       "id": "sommier-140x190",
       "nom": "sommier 140x190",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -946,7 +946,7 @@
     {
       "id": "moustiquaire-velux",
       "nom": "moustiquaire velux",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1000,7 +1000,7 @@
     {
       "id": "table-basse-relevable",
       "nom": "table basse relevable",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1054,7 +1054,7 @@
     {
       "id": "fauteuil-de-bureau",
       "nom": "fauteuil de bureau",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1108,7 +1108,7 @@
     {
       "id": "chaise-de-bureau",
       "nom": "chaise de bureau",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1162,7 +1162,7 @@
     {
       "id": "meuble-a-chaussures",
       "nom": "meuble a chaussures",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1211,7 +1211,7 @@
     {
       "id": "rideaux-occultant",
       "nom": "rideaux occultant",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1260,7 +1260,7 @@
     {
       "id": "moustiquaire-baie-vitree",
       "nom": "moustiquaire baie vitree",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1309,7 +1309,7 @@
     {
       "id": "moustiquaire",
       "nom": "moustiquaire",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1358,7 +1358,7 @@
     {
       "id": "moustiquaire-porte-fenetre",
       "nom": "moustiquaire porte fenetre",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",
@@ -1407,7 +1407,7 @@
     {
       "id": "rideaux-voilage",
       "nom": "rideaux voilage",
-      "canal": null,
+      "canal": "google",
       "reference": false,
       "pays": null,
       "verdict": "ecarte",

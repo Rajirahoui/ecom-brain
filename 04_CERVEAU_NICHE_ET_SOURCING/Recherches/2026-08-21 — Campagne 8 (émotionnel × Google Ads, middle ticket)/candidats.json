@@ -17,9 +17,9 @@
       "canal": "google",
       "reference": false,
       "pays": null,
-      "verdict": "a_mesurer",
+      "verdict": "retenu",
       "rang": null,
-      "raison": "CANDIDATE — la meilleure ligne €/commande après le WC japonais",
+      "raison": null,
       "mesures": {
         "volume_fr": null,
         "cpc": null,
@@ -66,9 +66,9 @@
       "canal": "google",
       "reference": false,
       "pays": null,
-      "verdict": "a_mesurer",
+      "verdict": "retenu",
       "rang": null,
-      "raison": "Candidate avec réserves — à trancher après le port",
+      "raison": null,
       "mesures": {
         "volume_fr": null,
         "cpc": null,
