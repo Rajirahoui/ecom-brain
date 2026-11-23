@@ -181,3 +181,21 @@ Compléter par `list-orders` / `get-order` (détail commandes) et `list-customer
 5. **Produits** : `productSet` en `DRAFT`, prix, variantes et photos réels du fournisseur (6.3). Chaque photo fournisseur est regardée avant le push : une photo montrant une femme est écartée (veto HALAL). Un visage d'homme reste permis, jamais présenté comme client.
 6. **Pages et politiques** : [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Configuration_Shopify/Pages légales (gabarits FR)]]. Store sous mot de passe (6.9).
 7. **Fin** : lien d'aperçu du thème non publié, captures du rendu réel à 1440 et 390 px, et la liste de ce qu'il reste au SHIP GATE (`00_CERVEAU_MERE/05_SHIP GATE`).
+
+---
+
+## Brouillon sans tap : pousser_brouillon.py
+
+> Suivi par la tâche Mac de Cortex (chantier `brouillon`). Contrat JSON et arrêts : `02_CERVEAU_CREATION_ET_CONVERSION/Recette métiers (Assistant)` § 7, en texte (autre cerveau). Décision de Raji du 2026-11-23 : ce script est le **seul** chemin d'écriture Shopify sans tap ; le MCP Shopify, une mutation GraphQL à la main, `curl` ou tout autre script restent interdits dans ce chantier.
+
+```
+python3 _Scripts/pousser_brouillon.py <niche> fiches|images|pages|faq [--ecrire] [--seul <handle>] [--theme <gid>]
+```
+
+- **Entrées** : `Niches/<niche>/offre.json`, `copy.json`, `images-<handle>.json`, déjà validés par `verifier_metier.py`.
+- **À blanc par défaut** : toutes les lectures, aucune mutation. `--ecrire` écrit. `--seul <handle>` limite à un produit.
+- **Quoi** : `fiches` crée le produit en `DRAFT` quand le handle n'existe pas, le remplit sinon (jamais un second produit) ; `images` pose les médias dans l'ordre avec les alt de `copy.json` ; `pages` crée des pages non publiées ; `faq` écrit la FAQ en métachamp.
+- **Refus** (code 1, ligne `refus: <raison>`, trace dans `Niches/<niche>/brouillon.json`) : boutique du jeton différente du `store_url` de `_index.md` ; mot de passe de la vitrine non confirmé ; un produit `ACTIVE` existe ; thème cible `MAIN` ou inconnu ; copy refusée par `_Scripts/regles_copy.py`. Une lecture à `null` est un refus, jamais un passage.
+- **Jamais** : `status: ACTIVE`, prix barré, remise, publication de produit ou de thème, page publiée. Les documents de mutation sont des constantes du script.
+- **Sauvegarde datée** avant toute écriture : `Niches/<niche>/brouillon/backup-<AAAA-MM-JJTHHMM>.json`, relecture après, diff dans `brouillon.json`.
+- Un refus est dit tel quel dans le compte rendu ; on ne le contourne pas par un autre outil. Passage en ligne : étape 8 uniquement (6.9).

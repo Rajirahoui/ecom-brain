@@ -12,7 +12,7 @@ tags: [ecom, images, carousel, img2img, chatgpt]
 
 > [!important] Partage des moteurs image (amende la constante CLAUDE.md du 2026-08-22)
 > **Carrousels produit = cette recette (ChatGPT img2img via Playwright).** Le double-attachement de références et la fidélité produit img2img sont le cœur de la méthode.
-> **Tout le reste** (bannières, visuels de sections, créas ads) = `mcp nanobanana`, comme avant.
+> **Tout le reste** (bannières, visuels de sections, créas ads) = ChatGPT aussi, même recette, Chrome du relais (décision de Raji du 2026-11-23, `mcp nanobanana` retiré).
 
 ## 0. Règle d'or (héritée Vinted, non négociable)
 
@@ -156,3 +156,17 @@ Un seul lieu pour toute la série, décrit avec la palette de la marque en hexad
 
 ### Ce qui casse encore, et qu'il faut surveiller
 Le moteur **rejoue la composition précédente** quand deux demandes se ressemblent, et le téléchargement peut **rapporter l'image de la demande d'avant**. Les deux se combinent en un décalage silencieux de toute la série. Contrôle obligatoire avant intégration : ouvrir chaque fichier, vérifier qu'il montre ce que son nom annonce, et vérifier qu'aucun n'est un doublon (`md5 -q *.png | sort | uniq -d`).
+
+---
+
+## 8. Chantier images (Assistant) : port 9444, un fil par image, plafond 10, vignettes
+
+> Suivi par la tâche Mac de Cortex (chantier `images`). Contrat JSON et arrêts : `02_CERVEAU_CREATION_ET_CONVERSION/Recette métiers (Assistant)` § 6, en texte (autre cerveau). Décisions de Raji du 2026-11-23.
+
+1. **Arrêts** : les deux jeux de références du § 1 manquent (refs concurrent via `_Scripts/dl_gallery.sh`, vraies photos fournisseur dans `Niches/<niche>/refs/<handle>/produit/`), ou `copy.json` n'est pas validé : on s'arrête et on le dit.
+2. **Chrome du relais, port 9444** : `python3 _Scripts/chatgpt_img2img.py <ref_scene> <ref_produit> <sortie> --port 9444 [--extra "<consigne>"] [--verrous <fichier>] [--md5]`. Le port 9222 reste celui de Raji, jamais utilisé par le chantier. Le script ouvre son propre onglet CDP et le ferme ; aucun autre outil Chrome pendant un appel, une image à la fois.
+3. **Un fil par image**, jamais deux images dans le même fil. Nombre : `nombre_vise = min(10, galerie du concurrent)`. L'ordre : la **cover** d'abord ; pour les suivantes, la cover devient la 3e référence jointe.
+4. **Verrous** (§ 7) passés par `--verrous` : palette et anti-références de `persona.json.direction_art`, matière et couleur de `fournisseur-<handle>.md`. Aucune femme dans le cadre ; un visage d'homme seulement comme modèle, jamais comme client.
+5. **Contrôle de chaque sortie** : 1254 × 1254, md5 renvoyé par `--md5` et distinct de toutes les autres, nom de fichier = contenu (ouvrir le fichier avant de l'inscrire), aucun logo concurrent. Un doublon : l'image est refaite, pas renommée.
+6. **Sortie** : `Niches/<niche>/assets/<handle>/01..NN.webp`, `Niches/<niche>/images-<handle>.json` (vérifié par `python3 _Scripts/verifier_metier.py images Niches/<niche> --handle <handle>`), et des vignettes de 600 px `<handle>-NN.webp` dans `$CORTEX_RELAIS_SORTIE`, 20 pièces au plus.
+7. **Quota ChatGPT atteint** (réponse en texte, pas d'image) : `etat: manquante` pour cette image et les suivantes, arrêt propre, message « N sur M, quota ChatGPT atteint, reprendre demain ». Une limite en texte n'est pas un timeout : ne pas relancer en boucle.
