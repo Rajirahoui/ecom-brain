@@ -1,0 +1,266 @@
+{%- comment -%}
+  Fiche produit Tildane, structure copiée du rendu de lekverk.no (13/11/2026) :
+  galerie à vignettes, surtitre, titre, prix, intro, puces, offre par paliers (quantité 1/2/3),
+  option « feutres en plus » (= 2e variante du produit), bouton, moyens de paiement, onglets.
+  Prix d'un palier = prix unitaire x quantité x (1 - remise %) - remise fixe (€). Une remise > 0 doit exister aussi au paiement
+  (réduction automatique Shopify, voir lekverk/remise_lots.py), sinon elle est fausse.
+  Prix barré d'un palier = prix comparé (compare_at) x quantité ; pastille vide = « -NN % » calculé (1 - prix / barré),
+  comme les -25 / -33 / -39 % de lekverk (16/11).
+{%- endcomment -%}
+{%- assign s = section.settings -%}
+{%- assign v1 = product.variants.first -%}
+{%- assign v2 = nil -%}
+{%- if product.variants.size > 1 -%}{%- assign v2 = product.variants[1] -%}{%- endif -%}
+<section class="tdn tdn-pdp tdn-fond-creme">
+  <div class="tdn-shell tdn-pdp__grille">
+    <div class="tdn-galerie" data-tdn-galerie>
+      <div class="tdn-galerie__vue" data-tdn-vue>
+        {%- for m in product.media -%}
+          <figure>{%- if forloop.first -%}{{ m | image_url: width: 1400 | image_tag: loading: 'eager', fetchpriority: 'high', widths: '600,750,900,1200,1400', sizes: '(min-width: 990px) 600px, 100vw', alt: m.alt }}{%- else -%}{{ m | image_url: width: 1400 | image_tag: loading: 'lazy', widths: '600,750,900,1200,1400', sizes: '(min-width: 990px) 600px, 100vw', alt: m.alt }}{%- endif -%}</figure>
+        {%- endfor -%}
+      </div>
+      {%- if product.media.size > 1 -%}
+        <button type="button" class="tdn-galerie__fleche tdn-galerie__fleche--prec" aria-label="Image précédente" data-tdn-prec>&lsaquo;</button>
+        <button type="button" class="tdn-galerie__fleche tdn-galerie__fleche--suiv" aria-label="Image suivante" data-tdn-suiv>&rsaquo;</button>
+        <div class="tdn-galerie__vignettes">
+          {%- for m in product.media -%}
+            <button type="button" aria-label="Image {{ forloop.index }}" aria-current="{% if forloop.first %}true{% else %}false{% endif %}" data-tdn-vignette="{{ forloop.index0 }}">{{ m | image_url: width: 180 | image_tag: loading: 'lazy', alt: '' }}</button>
+          {%- endfor -%}
+        </div>
+      {%- endif -%}
+    </div>
+
+    <div class="tdn-info">
+      {%- if s.kicker != blank -%}<p class="tdn-kicker">{{ s.kicker }}</p>{%- endif -%}
+      <h1>{{ product.title }}</h1>
+      <a class="tdn-note" href="#avis-tildane" aria-label="4,8 sur 5, 180 avis chez notre fabricant : voir les avis"><span class="tdn-note__etoiles" aria-hidden="true">★★★★★</span><span><strong>4,8/5</strong> · 180 avis chez notre fabricant</span></a>
+      <div class="tdn-prix">
+        {%- liquid
+          # Sans prix comparé, le prix affiché = prix - remise du palier 1 (remise automatique Shopify, Raji 17/11)
+          assign tdn_fixe1 = section.blocks.first.settings.remise_fixe | default: 0 | times: 100 | round
+          assign tdn_affiche = v1.price
+          assign tdn_barre = v1.compare_at_price | default: 0
+          unless v1.compare_at_price > v1.price
+            if tdn_fixe1 > 0
+              assign tdn_affiche = v1.price | minus: tdn_fixe1
+              assign tdn_barre = v1.price
+            endif
+          endunless
+        -%}
+        {%- if tdn_barre > tdn_affiche -%}<s data-tdn-barre>{{ tdn_barre | money }}</s>{%- endif -%}
+        <span data-tdn-prix>{{ tdn_affiche | money }}</span>
+      </div>
+      <p class="tdn-intro">{{ s.intro }}</p>
+      {%- assign puces = s.puces | newline_to_br | split: '<br />' -%}
+      <ul class="tdn-points">
+        {%- for p in puces -%}{%- assign t = p | strip -%}{%- if t != blank -%}<li>{{ t }}</li>{%- endif -%}{%- endfor -%}
+      </ul>
+
+      {%- form 'product', product, id: 'tdn-achat', class: 'tdn-form', data-tdn-form: '' -%}
+        <input type="hidden" name="id" value="{{ v1.id }}" data-tdn-id>
+        <input type="hidden" name="quantity" value="1" data-tdn-qte>
+        <div class="tdn-offre__tete"><strong>{{ s.offre_titre }}</strong><span>{{ s.offre_texte }}</span></div>
+        <fieldset class="tdn-paliers">
+          <legend class="visually-hidden">{{ s.offre_titre }}</legend>
+          {%- for b in section.blocks -%}
+            {%- if b.type == 'palier' -%}
+              <label class="tdn-palier" {{ b.shopify_attributes }}>
+                <input type="radio" name="tdn-palier" value="{{ b.settings.quantite }}" data-remise="{{ b.settings.remise }}" data-remise-fixe="{{ b.settings.remise_fixe | default: 0 }}"{% if forloop.first %} checked{% endif %}>
+                <span class="tdn-palier__radio" aria-hidden="true"></span>
+                <span class="tdn-palier__texte">
+                  <strong>{{ b.settings.titre }}{%- if b.settings.badge != blank -%}<em class="{% if b.settings.badge contains '[' %}tdn-a-remplir{% endif %}">{{ b.settings.badge }}</em>{%- else -%}<em data-tdn-palier-badge hidden></em>{%- endif -%}</strong>
+                  {%- if b.settings.sous_titre != blank -%}<small class="{% if b.settings.sous_titre contains '[' %}tdn-a-remplir{% endif %}">{{ b.settings.sous_titre }}</small>{%- endif -%}
+                </span>
+                <span class="tdn-palier__prix"><s data-tdn-palier-barre hidden></s><span data-tdn-palier-prix></span></span>
+              </label>
+            {%- endif -%}
+          {%- endfor -%}
+        </fieldset>
+        {%- if v2 -%}
+          <label class="tdn-ajout">
+            <input type="checkbox" data-tdn-ajout value="{{ v2.id }}">
+            <span class="tdn-ajout__case" aria-hidden="true"></span>
+            <span class="tdn-ajout__texte"><strong>{{ s.ajout_titre }}</strong><small>{{ s.ajout_texte }}</small></span>
+            <span class="tdn-ajout__meta"><b data-tdn-ajout-prix>+{{ v2.price | minus: v1.price | money }}</b><span class="tdn-ajout__etat tdn-ajout__etat--non">Ajouter</span><span class="tdn-ajout__etat tdn-ajout__etat--oui">Ajouté</span></span>
+          </label>
+        {%- endif -%}
+        {%- assign tdn_auj = 'now' | date: '%Y-%m-%d' -%}
+        {%- if s.noel_texte != blank -%}
+          {%- assign tdn_noel_on = true -%}
+          {%- if s.noel_debut != blank and tdn_auj < s.noel_debut -%}{%- assign tdn_noel_on = false -%}{%- endif -%}
+          {%- if s.noel_fin != blank and tdn_auj > s.noel_fin -%}{%- assign tdn_noel_on = false -%}{%- endif -%}
+          <p class="tdn-noel" data-tdn-noel data-debut="{{ s.noel_debut }}" data-fin="{{ s.noel_fin }}"{% unless tdn_noel_on %} hidden{% endunless %}>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M5 12v8a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-8"/><path d="M12 8v13"/><path d="M12 8S10.5 3 8 3a2.5 2.5 0 0 0 0 5"/><path d="M12 8s1.5-5 4-5a2.5 2.5 0 0 1 0 5"/></svg>
+            <span>{{ s.noel_texte }}</span>
+          </p>
+        {%- endif -%}
+        {%- comment -%} Cadeaux offerts par palier (Raji 23/11, modèle Lumizou). Les 3 cadeaux produits (tag tdn-cadeau, 0 €)
+          sont ajoutés ou retirés du panier par assets/tdnp-panier.js selon le nombre d'ardoises ; ici, simple affichage. {%- endcomment -%}
+        {%- if s.cadeaux_titre != blank -%}
+          <div class="tdn-cadeaux">
+            <p class="tdn-cadeaux__titre"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M5 12v8a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-8"/><path d="M12 8v13"/><path d="M12 8S10.5 3 8 3a2.5 2.5 0 0 0 0 5"/><path d="M12 8s1.5-5 4-5a2.5 2.5 0 0 1 0 5"/></svg>{{ s.cadeaux_titre }}</p>
+            <ul class="tdn-cadeaux__liste" role="list">
+              <li class="tdn-cadeau is-offert" data-tdn-cadeau data-des="1">
+                <span class="tdn-cadeau__icone" aria-hidden="true"><img src="{{ 'tdn-cadeau-livraison.webp' | asset_url }}" alt="" width="120" height="120" loading="lazy"></span>
+                <strong>Livraison gratuite</strong>
+                <small class="tdn-cadeau__oui">Offerte</small><small class="tdn-cadeau__non">dès 1 ardoise</small>
+              </li>
+              <li class="tdn-cadeau" data-tdn-cadeau data-des="2">
+                <span class="tdn-cadeau__icone" aria-hidden="true"><img src="{{ 'tdn-cadeau-pochette.webp' | asset_url }}" alt="" width="120" height="120" loading="lazy"></span>
+                <strong>Pochette de rangement</strong>
+                <small class="tdn-cadeau__oui">Offerte</small><small class="tdn-cadeau__non">dès 2 ardoises</small>
+              </li>
+              <li class="tdn-cadeau" data-tdn-cadeau data-des="2">
+                <span class="tdn-cadeau__icone" aria-hidden="true"><img src="{{ 'tdn-cadeau-dessin.webp' | asset_url }}" alt="" width="120" height="120" loading="lazy"></span>
+                <strong>Pack de dessin</strong>
+                <small class="tdn-cadeau__oui">Offert</small><small class="tdn-cadeau__non">dès 2 ardoises</small>
+              </li>
+              <li class="tdn-cadeau" data-tdn-cadeau data-des="3">
+                <span class="tdn-cadeau__icone" aria-hidden="true"><img src="{{ 'tdn-cadeau-mystere.webp' | asset_url }}" alt="" width="120" height="120" loading="lazy"></span>
+                <strong>Cadeau mystère</strong>
+                <small class="tdn-cadeau__oui">Offert</small><small class="tdn-cadeau__non">dès 3 ardoises</small>
+              </li>
+            </ul>
+          </div>
+        {%- endif -%}
+        {%- if s.stock_texte != blank -%}
+          <p class="tdn-stock"><span class="tdn-stock__point" aria-hidden="true"></span>{{ s.stock_texte }}</p>
+        {%- endif -%}
+        <button type="submit" class="tdn-acheter"{% unless product.available %} disabled{% endunless %}>{{ s.bouton }}</button>
+        <div class="tdn-paiement">
+          <span>{{ s.paiement_texte }}</span>
+          <ul>{%- for type in shop.enabled_payment_types -%}<li>{{ type | payment_type_svg_tag }}</li>{%- endfor -%}</ul>
+        </div>
+      {%- endform -%}
+      {% render 'tdn-reassurance', mode: 'fiche' %}
+
+      <div class="tdn-onglets">
+        <details><summary>{{ s.onglet_1 }}<span aria-hidden="true">+</span></summary><div>{% if s.onglet_1_texte != blank %}{{ s.onglet_1_texte }}{% else %}{{ product.description }}{% endif %}</div></details>
+        <details><summary>{{ s.onglet_2 }}<span aria-hidden="true">+</span></summary><div>{{ s.onglet_2_texte }}</div></details>
+      </div>
+    </div>
+  </div>
+</section>
+<script>
+  (function () {
+    var racine = document.currentScript.previousElementSibling;
+    var prix = {{ v1.price | json }}, prix2 = {{ v2.price | default: 0 | json }}, id1 = {{ v1.id | json }}, id2 = {{ v2.id | default: 0 | json }};
+    var barre1 = {{ v1.compare_at_price | default: 0 | json }}, barre2 = {{ v2.compare_at_price | default: 0 | json }};
+    var euros = function (c) { return new Intl.NumberFormat('fr-FR', { style: 'currency', currency: {{ cart.currency.iso_code | json }} }).format(c / 100); };
+    var id = racine.querySelector('[data-tdn-id]'), qte = racine.querySelector('[data-tdn-qte]'), ajout = racine.querySelector('[data-tdn-ajout]');
+    function maj() {
+      var unite = ajout && ajout.checked ? prix2 : prix;
+      var compare = ajout && ajout.checked ? barre2 : barre1;
+      if (!(compare > unite)) compare = unite;
+      id.value = ajout && ajout.checked ? id2 : id1;
+      racine.querySelectorAll('.tdn-palier').forEach(function (l) {
+        var r = l.querySelector('input'), n = +r.value || 1, remise = +r.dataset.remise || 0, fixe = Math.round((+r.dataset.remiseFixe || 0) * 100);
+        var plein = compare * n, net = Math.round(unite * n * (1 - remise / 100)) - fixe;
+        l.querySelector('[data-tdn-palier-prix]').textContent = euros(net);
+        var s = l.querySelector('[data-tdn-palier-barre]'); s.hidden = !(plein > net); s.textContent = euros(plein);
+        var b = l.querySelector('[data-tdn-palier-badge]');
+        if (b) { var pc = Math.round((1 - net / plein) * 100); b.hidden = !(pc > 0); b.textContent = '−' + pc + ' %'; }
+        if (r.checked) qte.value = n;
+      });
+      var p1 = racine.querySelector('input[name="tdn-palier"]'), f1 = p1 ? Math.round((+p1.dataset.remiseFixe || 0) * 100) : 0;
+      var aff = compare > unite ? unite : unite - f1, bar = compare > unite ? compare : unite;
+      racine.querySelector('[data-tdn-prix]').textContent = euros(aff);
+      var hb = racine.querySelector('[data-tdn-barre]'); if (hb) { hb.hidden = !(bar > aff); hb.textContent = euros(bar); }
+      var ap = racine.querySelector('[data-tdn-ajout-prix]'); if (ap) ap.textContent = '+' + euros(prix2 - prix);
+      var choisi = +qte.value || 1;
+      racine.querySelectorAll('[data-tdn-cadeau]').forEach(function (c) { c.classList.toggle('is-offert', choisi >= (+c.dataset.des || 1)); });
+    }
+    racine.querySelectorAll('input[name="tdn-palier"]').forEach(function (r) { r.addEventListener('change', maj); });
+    if (ajout) ajout.addEventListener('change', maj);
+    maj();
+    var vue = racine.querySelector('[data-tdn-vue]'), vign = racine.querySelectorAll('[data-tdn-vignette]');
+    if (!vue) return;
+    var aller = function (i) { vue.scrollTo({ left: vue.clientWidth * i, behavior: 'smooth' }); };
+    var courant = function () { return Math.round(vue.scrollLeft / vue.clientWidth); };
+    vign.forEach(function (b) { b.addEventListener('click', function () { aller(+b.dataset.tdnVignette); }); });
+    var p = racine.querySelector('[data-tdn-prec]'), n = racine.querySelector('[data-tdn-suiv]');
+    if (p) p.addEventListener('click', function () { aller(Math.max(0, courant() - 1)); });
+    if (n) n.addEventListener('click', function () { aller(Math.min(vign.length - 1, courant() + 1)); });
+    vue.addEventListener('scroll', function () { var i = courant(); vign.forEach(function (b, k) { b.setAttribute('aria-current', k === i ? 'true' : 'false'); }); }, { passive: true });
+  })();
+</script>
+<style>
+  .tdn-noel{display:flex;align-items:center;gap:11px;margin:0;padding:13px 16px;border-left:4px solid var(--tdn-ink);border-radius:0 10px 10px 0;background:var(--tdn-jaune-clair);color:var(--tdn-ink);font-size:14.5px;line-height:1.4;font-weight:550}
+  .tdn-noel[hidden]{display:none}
+  .tdn-stock{display:flex;align-items:center;justify-content:center;gap:10px;margin:2px 0 0;color:var(--tdn-ink);font-size:15px;font-weight:800;letter-spacing:.01em}
+  .tdn-stock__point{position:relative;flex:0 0 auto;width:10px;height:10px;border-radius:50%;background:#E3342F}
+  .tdn-stock__point:after{content:"";position:absolute;inset:0;border-radius:50%;background:#E3342F;animation:tdn-pouls 1.6s ease-out infinite}
+  @keyframes tdn-pouls{0%{transform:scale(1);opacity:.7}100%{transform:scale(2.6);opacity:0}}
+  @media (prefers-reduced-motion:reduce){.tdn-stock__point:after{animation:none}}
+  .tdn-cadeaux{margin:2px 0 0;padding:14px 12px 14px;border:2px dashed var(--tdn-ink);border-radius:18px;background:#FFFDF8}
+  .tdn-cadeaux__titre{display:flex;align-items:center;justify-content:center;gap:8px;margin:0 0 12px;color:var(--tdn-ink);font-size:13px;font-weight:900;letter-spacing:.06em;text-transform:uppercase;line-height:1.2}
+  .tdn-cadeaux__titre svg{flex:0 0 auto;width:19px;height:19px}
+  .tdn-cadeaux__liste{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:0;padding:0;list-style:none}
+  .tdn-cadeau{position:relative;display:grid;justify-items:center;align-content:start;gap:6px;padding:12px 4px 10px;border:1px solid var(--tdn-trait);border-radius:14px;background:#fff;text-align:center;opacity:.55;filter:grayscale(1);transition:opacity .2s ease,background-color .2s ease,border-color .2s ease}
+  .tdn-cadeau.is-offert{opacity:1;filter:none;border:2px solid var(--tdn-ink);padding:11px 3px 9px;background:var(--tdn-jaune-clair)}
+  .tdn-cadeau.is-offert:after{content:'\2713';position:absolute;top:-8px;right:-6px;display:grid;place-items:center;width:20px;height:20px;border-radius:50%;background:var(--tdn-ink);color:#fff;font-size:11px;font-weight:900;line-height:1}
+  .tdn-cadeau__icone{display:block;width:58px;height:58px;border-radius:12px;overflow:hidden;background:#fff}
+  .tdn-cadeau__icone img{display:block;width:100%;height:100%;object-fit:cover}
+  .tdn-cadeau strong{color:var(--tdn-ink);font-size:11.5px;line-height:1.2;font-weight:800}
+  .tdn-cadeau small{font-size:9.6px;line-height:1.2;font-weight:700}
+  .tdn-cadeau__oui{display:none;padding:3px 8px;border-radius:999px;background:var(--tdn-ink);color:#fff;letter-spacing:.05em;text-transform:uppercase}
+  .tdn-cadeau__non{color:#5F574C}
+  .tdn-cadeau.is-offert .tdn-cadeau__oui{display:inline-block}
+  .tdn-cadeau.is-offert .tdn-cadeau__non{display:none}
+  @media (max-width:420px){.tdn-cadeaux{padding:12px 8px}.tdn-cadeaux__liste{gap:6px}.tdn-cadeau strong{font-size:10.6px}.tdn-cadeau__icone{width:52px;height:52px}}
+  .tdn-noel svg{flex:0 0 auto;width:22px;height:22px}
+  .tdn-noel strong{font-weight:800;white-space:nowrap}
+  .tdn-note{display:inline-flex;align-items:center;gap:8px;margin:2px 0 14px;color:#171717;text-decoration:none;font-size:14px}
+  .tdn-note__etoiles{color:#315e49;font-size:17px;letter-spacing:2px}
+  .tdn-note span:last-child{text-decoration:underline;text-underline-offset:3px}
+  .tdn-note:hover span:last-child{color:#315e49}
+</style>
+<script>
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href="#avis-tildane"]'); if (!a) return;
+    var cible = document.getElementById('avis-tildane'); if (!cible) return;
+    e.preventDefault(); cible.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+</script>
+<script>
+  (function () {
+    var b = document.querySelector('[data-tdn-noel]'); if (!b) return;
+    var t = Date.now(), d = b.dataset.debut, f = b.dataset.fin;
+    b.hidden = !((!d || t >= new Date(d + 'T00:00:00+01:00').getTime()) && (!f || t <= new Date(f + 'T23:59:59+01:00').getTime()));
+  })();
+</script>
+{% schema %}
+{
+  "name": "Tildane · Fiche produit",
+  "settings": [
+    { "type": "text", "id": "kicker", "label": "Surtitre" },
+    { "type": "textarea", "id": "intro", "label": "Introduction" },
+    { "type": "textarea", "id": "puces", "label": "Puces (une par ligne)" },
+    { "type": "text", "id": "offre_titre", "label": "Titre de l'offre" },
+    { "type": "text", "id": "offre_texte", "label": "Texte de l'offre" },
+    { "type": "text", "id": "ajout_titre", "label": "Option : titre (2e variante)" },
+    { "type": "text", "id": "ajout_texte", "label": "Option : texte" },
+    { "type": "inline_richtext", "id": "noel_texte", "label": "Urgence Noël : phrase au-dessus du bouton (vide = masquée)" },
+    { "type": "text", "id": "noel_debut", "label": "Urgence Noël : premier jour affiché (AAAA-MM-JJ)" },
+    { "type": "text", "id": "cadeaux_titre", "label": "Cadeaux offerts : titre du bloc (vide = bloc masqué)", "default": "Cadeaux offerts avec votre commande", "info": "Les cadeaux sont ajoutés au panier selon le nombre d'ardoises (assets/tdnp-panier.js)." },
+    { "type": "text", "id": "stock_texte", "label": "Ligne stock au-dessus du bouton (vide = masquée)" },
+    { "type": "text", "id": "noel_fin", "label": "Urgence Noël : dernier jour affiché (AAAA-MM-JJ)", "info": "La phrase disparaît seule le lendemain." },
+    { "type": "text", "id": "bouton", "label": "Bouton", "default": "Ajouter au panier" },
+    { "type": "text", "id": "paiement_texte", "label": "Texte au-dessus des moyens de paiement" },
+    { "type": "text", "id": "onglet_1", "label": "Onglet 1 : titre" },
+    { "type": "richtext", "id": "onglet_1_texte", "label": "Onglet 1 : texte (vide = description du produit)" },
+    { "type": "text", "id": "onglet_2", "label": "Onglet 2 : titre" },
+    { "type": "richtext", "id": "onglet_2_texte", "label": "Onglet 2 : texte" }
+  ],
+  "blocks": [
+    { "type": "palier", "name": "Palier de quantité", "settings": [
+      { "type": "number", "id": "quantite", "label": "Quantité", "default": 1 },
+      { "type": "text", "id": "titre", "label": "Titre" },
+      { "type": "text", "id": "badge", "label": "Pastille (vide = « -NN % » calculé sur le prix barré)" },
+      { "type": "text", "id": "sous_titre", "label": "Sous-titre" },
+      { "type": "number", "id": "remise", "label": "Remise de lot en % (0 = aucune ; doit exister au paiement)", "default": 0 },
+      { "type": "number", "id": "remise_fixe", "label": "Remise de lot en euros (0 = aucune ; doit exister au paiement)", "default": 0 }
+    ] }
+  ]
+}
+{% endschema %}
