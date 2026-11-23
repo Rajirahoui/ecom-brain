@@ -29,7 +29,7 @@ REGLES = (
     ("avis ou note chiffrée", r"\d[.,]\d\s*/\s*5|\b\d+\s*avis\b|\b\d+\s*étoiles?\b|\bnote de \d"),
     ("fausse rareté", r"\bplus que \d+\b|\bil (n['’]en )?reste (que )?\d+\b|\bdernières? pièces?\b|\bstock limité\b"),
     ("fausse urgence", r"\b\d{1,2}:\d{2}:\d{2}\b|\b(dans|plus que|encore)\s+\d{1,2}:\d{2}\b|\bse termine dans\b|\bdernières? heures?\b|\bfin (de l['’]offre )?dans\b"),
-    ("texte provisoire", r"lorem ipsum|\{\{|\}\}|\bTODO\b|\bXXX\b|\[à compléter\]"),
+    ("texte provisoire", r"lorem ipsum|\bTODO\b|\bXXX\b|\[à compléter\]|(?-i:\[[A-ZÀ-Ü][A-ZÀ-Ü _]*\])"),
     ("formule bannie", r"ce que nous ne savons pas encore|ce qu['’]il a\b"),
 )
 
@@ -40,7 +40,10 @@ def fautes(texte: str) -> list[str]:
 
 def fautes_rendu(nom: str, texte: str) -> list[str]:
     """Fautes du texte rendu par le navigateur (couvre le contenu venu des scripts)."""
-    return [f"{nom}: {f}" for f in fautes(texte)]
+    trouvees = fautes(texte)
+    if "{{" in texte or "}}" in texte:  # liaison non résolue visible à l'écran
+        trouvees.append("texte provisoire")
+    return [f"{nom}: {f}" for f in dict.fromkeys(trouvees)]
 
 
 def nom_capture(page: str, largeur: str) -> str:
@@ -97,8 +100,14 @@ def _port_libre() -> int:
         return s.getsockname()[1]
 
 
-def _webp(chrome, largeur: int, qualite: int) -> bytes:
-    h = int(chrome.js("Math.max(document.documentElement.scrollHeight, document.body.scrollHeight)"))
+HAUTEUR_MAX = 16000
+
+
+def _hauteur(chrome) -> int:
+    return int(chrome.js("Math.max(document.documentElement.scrollHeight, document.body.scrollHeight)"))
+
+
+def _webp(chrome, largeur: int, h: int, qualite: int) -> bytes:
     chrome.emulate(largeur, h, dpr=1, mobile=False)
     r = chrome.cmd("Page.captureScreenshot", format="webp", quality=qualite,
                    captureBeyondViewport=True, clip=dict(x=0, y=0, width=largeur, height=h, scale=1))
@@ -108,6 +117,9 @@ def _webp(chrome, largeur: int, qualite: int) -> bytes:
 def capturer(dossier: Path, sortie: Path) -> tuple[list[str], list[str]]:
     from cdp_headless import Chrome
 
+    statiques = [l for l in verifier(dossier) if not l.endswith("page absente")]
+    if statiques:  # aucune capture tant que les sources ont des fautes
+        return [], statiques
     support = Path(dossier) / "support.js"
     if not support.exists():
         if not RUNTIME.exists():
@@ -120,11 +132,13 @@ def capturer(dossier: Path, sortie: Path) -> tuple[list[str], list[str]]:
     threading.Thread(target=serveur.serve_forever, daemon=True).start()
     base = f"http://127.0.0.1:{serveur.server_address[1]}"
     profil = tempfile.mkdtemp(prefix="maquette-chrome-")
-    chrome = Chrome(port=_port_libre(), profile=profil)
+    chrome = None
     try:
+        chrome = Chrome(port=_port_libre(), profile=profil)
         for page, couple in pages_attendues(dossier).items():
             for chemin, (cote, largeur) in zip(couple, LARGEURS.items()):
                 nom = nom_capture(page, cote)
+                court = nom.removesuffix(".webp")
                 (sortie / nom).unlink(missing_ok=True)  # jamais de capture périmée
                 if chemin is None:
                     manques.append(nom)
@@ -139,16 +153,29 @@ def capturer(dossier: Path, sortie: Path) -> tuple[list[str], list[str]]:
                     if stable >= 3:
                         break
                     time.sleep(0.25)
-                rendues += fautes_rendu(nom.removesuffix(".webp"), chrome.js("document.body.innerText") or "")
+                texte = chrome.js("document.body.innerText") or ""
+                fautes_page = fautes_rendu(court, texte)
+                if not texte.strip():
+                    fautes_page.append(f"{court}: texte rendu vide")
+                for src in chrome.js("[...document.images].filter(i => i.complete && i.naturalWidth === 0).map(i => i.src)") or []:
+                    fautes_page.append(f"{court}: image non chargée {src}")
+                h = _hauteur(chrome)
+                if h > HAUTEUR_MAX:
+                    fautes_page.append(f"{court}: page trop haute ({h} px)")
+                rendues += fautes_page
+                if fautes_page:
+                    manques.append(nom)
+                    continue
                 for q in (80, 60):
-                    data = _webp(chrome, largeur, q)
+                    data = _webp(chrome, largeur, h, q)
                     if len(data) <= MAX_OCTETS:
                         (sortie / nom).write_bytes(data)
                         break
                 else:
                     manques.append(nom)
     finally:
-        chrome.close()
+        if chrome is not None:
+            chrome.close()
         serveur.shutdown()
         shutil.rmtree(profil, ignore_errors=True)
     return manques, rendues

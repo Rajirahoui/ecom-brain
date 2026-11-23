@@ -39,13 +39,13 @@ Modèle : `Niches/doudou-peluche/build-theme/maquette-v2/` (une page et sa page 
 | panier | `Panier.dc.html` | `PanierMobile.dc.html` |
 | contenu | `Contenu.dc.html` | `ContenuMobile.dc.html` |
 
-- La page `Mobile` copie le modèle `AccueilV2Mobile.dc.html` à l'identique : `<script src="./support.js">`, un `<div>` contenant `<dc-import name="Accueil" hint-size="100%,<hauteur>px">`, puis le bloc `<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":<hauteur>}}'>` avec son stub `class Component extends DCLogic { renderVals() { return {}; } }`. Elle ne duplique pas le contenu : la mise en page mobile vient des `@media` de la page. `<hauteur>` : la hauteur rendue de la page ordinateur, ou une grande valeur ; `capturer` mesure lui-même la vraie hauteur.
+- La page `Mobile` copie le modèle `AccueilV2Mobile.dc.html` à l'identique : `<script src="./support.js">`, `<helmet><style>body{margin:0}</style></helmet>`, un `<div>` contenant `<dc-import name="Accueil" hint-size="100%,<hauteur>px">`, puis le bloc `<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":<hauteur>}}'>` avec son stub `class Component extends DCLogic { renderVals() { return {}; } }`. Elle ne duplique pas le contenu : la mise en page mobile vient des `@media` de la page. `<hauteur>` : la hauteur rendue de la page ordinateur, ou une grande valeur ; `capturer` mesure lui-même la vraie hauteur.
 - Le runtime (`support.js`) est copié par `maquette_store.py` lui-même : ne rien copier à la main.
 - Trafic mobile à 80 % : dessiner le téléphone avec le même soin que l'ordinateur (390 px).
 
 ## 3. Contenu
 
-- **Photos produit** : d'abord `Niches/<niche>/assets/`. Sinon les télécharger depuis la fiche fournisseur citée par le BRIEF ou par `00_CERVEAU_MERE/02_Catalogue_Produits`, puis les ranger dans `Niches/<niche>/assets/`. Chaque photo est regardée avant usage. Une photo montrant une femme est écartée (veto HALAL, `00_CERVEAU_MERE/04_Conformité HALAL` § 5).
+- **Photos produit** : d'abord `Niches/<niche>/assets/`. Sinon les télécharger depuis la fiche fournisseur citée par le BRIEF ou par `00_CERVEAU_MERE/02_Catalogue_Produits`, puis les ranger dans `Niches/<niche>/assets/`. Chaque photo est regardée avant usage. Les photos utilisées sont copiées dans `Niches/<niche>/maquette/v<N>/img/` et référencées `img/<fichier>` : chaque version est autonome. Jamais d'URL `/_blob/`, jamais de hauteur en `vh` (le capteur mesure la page elle-même). Une photo montrant une femme est écartée (veto HALAL, `00_CERVEAU_MERE/04_Conformité HALAL` § 5).
 - **Ambiance** : aucune image générée dans la maquette. Chaque emplacement d'ambiance est un cadre à aplat qui décrit sa future image : sujet, cadrage, intention. Les images sont produites au build, par [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Design_et_UX/Recette carrousel produit (img2img ChatGPT)]].
 - **Copy** : tirée du BRIEF. Aucun chiffre, avis ni urgence inventés. Règles anti-IA : pas de tiret cadratin, une puce = une ligne, aucun texte de remplissage.
 - **Couleurs et typo** : les tokens du store, pas des valeurs inventées en route.
