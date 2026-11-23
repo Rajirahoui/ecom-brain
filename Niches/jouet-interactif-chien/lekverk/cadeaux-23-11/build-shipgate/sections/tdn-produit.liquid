@@ -143,7 +143,15 @@
       {%- assign tdn_avis = section.blocks | where: 'type', 'avis_fiche' -%}
       {%- if tdn_avis.size > 0 -%}
         <div class="tdn-mini-avis">
-          {%- if s.avis_fiche_titre != blank -%}<p class="tdn-mini-avis__titre">{{ s.avis_fiche_titre }}</p>{%- endif -%}
+          <div class="tdn-mini-avis__tete">
+            {%- if s.avis_fiche_titre != blank -%}<p class="tdn-mini-avis__titre">{{ s.avis_fiche_titre }}</p>{%- endif -%}
+            {%- if tdn_avis.size > 1 -%}
+              <div class="tdn-mini-avis__fleches">
+                <button type="button" aria-label="Avis précédent" data-tdn-avis-prec>&lsaquo;</button>
+                <button type="button" aria-label="Avis suivant" data-tdn-avis-suiv>&rsaquo;</button>
+              </div>
+            {%- endif -%}
+          </div>
           <div class="tdn-mini-avis__liste" data-tdn-mini-avis>
           {%- for b in tdn_avis -%}
             <figure class="tdn-mini-avis__carte" {{ b.shopify_attributes }}>
@@ -159,15 +167,25 @@
           {%- endif -%}
         </div>
         <script>
-          /* Carrousel des avis sur téléphone (23/11) : glisser au doigt, le point actif suit l'avis visible. */
+          /* Carrousel des avis (23/11) : glisser au doigt sur téléphone (1 avis et le bord du suivant), flèches sur
+             ordinateur (2 avis côte à côte). Le point actif suit l'avis visible. */
           (function () {
             var l = document.querySelector('[data-tdn-mini-avis]'); if (!l) return;
-            var pts = l.parentNode.querySelectorAll('.tdn-mini-avis__points span'); if (!pts.length) return;
-            l.addEventListener('scroll', function () {
-              var c = l.children[0]; if (!c) return;
-              var i = Math.round(l.scrollLeft / (c.getBoundingClientRect().width + 10));
+            var bloc = l.parentNode, pts = bloc.querySelectorAll('.tdn-mini-avis__points span');
+            var pas = function () { var c = l.children[0]; return c ? c.getBoundingClientRect().width + 10 : l.clientWidth; };
+            var maj = function () {
+              var fin = l.scrollLeft + l.clientWidth >= l.scrollWidth - 4;
+              var i = fin ? pts.length - 1 : Math.round(l.scrollLeft / pas());
               pts.forEach(function (p, k) { p.classList.toggle('is-actif', k === Math.min(i, pts.length - 1)); });
-            }, { passive: true });
+              var pr = bloc.querySelector('[data-tdn-avis-prec]'), su = bloc.querySelector('[data-tdn-avis-suiv]');
+              if (pr) pr.disabled = l.scrollLeft <= 4; if (su) su.disabled = fin;
+            };
+            var pr = bloc.querySelector('[data-tdn-avis-prec]'), su = bloc.querySelector('[data-tdn-avis-suiv]');
+            if (pr) pr.addEventListener('click', function () { l.scrollBy({ left: -pas(), behavior: 'smooth' }); });
+            if (su) su.addEventListener('click', function () { l.scrollBy({ left: pas(), behavior: 'smooth' }); });
+            /* les styles du carrousel sont plus bas dans la section : recalcul une fois la page prête et à chaque redimensionnement */
+            l.addEventListener('scroll', maj, { passive: true }); window.addEventListener('resize', maj);
+            document.addEventListener('DOMContentLoaded', maj); window.addEventListener('load', maj); maj();
           })();
         </script>
       {%- endif -%}
@@ -252,16 +270,20 @@
   .tdn-note__txt{display:inline-flex;align-items:center;gap:6px}
   .tdn-mini-avis{display:grid;gap:10px;margin:18px 0 0}
   .tdn-mini-avis__titre{margin:0 0 2px;font-size:17px;font-weight:900;letter-spacing:-.01em}
-  .tdn-mini-avis__liste{display:grid;gap:10px}
-  .tdn-mini-avis__carte{display:grid;align-content:start;gap:7px;margin:0;padding:14px 16px;border:1px solid var(--tdn-trait);border-radius:16px;background:#FFFDF8}
-  .tdn-mini-avis__points{display:none}
+  .tdn-mini-avis__tete{display:flex;align-items:center;justify-content:space-between;gap:10px}
+  .tdn-mini-avis__fleches{display:flex;gap:6px}
+  .tdn-mini-avis__fleches button{display:grid;place-items:center;width:34px;height:34px;padding:0 0 3px;border:1px solid var(--tdn-ink);border-radius:50%;background:#fff;color:var(--tdn-ink);font:inherit;font-size:22px;line-height:1;cursor:pointer}
+  .tdn-mini-avis__fleches button:disabled{opacity:.3;cursor:default}
+  .tdn-mini-avis__liste{display:flex;gap:10px;padding:0 0 4px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .tdn-mini-avis__liste::-webkit-scrollbar{display:none}
+  .tdn-mini-avis__carte{display:grid;align-content:start;gap:7px;flex:0 0 calc(50% - 5px);margin:0;padding:14px 16px;border:1px solid var(--tdn-trait);border-radius:16px;background:#FFFDF8;scroll-snap-align:start}
+  .tdn-mini-avis__points{display:flex;justify-content:center;gap:7px;margin-top:2px}
+  .tdn-mini-avis__points span{width:7px;height:7px;border-radius:50%;background:#d9cfbf;transition:background-color .2s,width .2s}
+  .tdn-mini-avis__points span.is-actif{width:18px;border-radius:4px;background:var(--tdn-ink)}
   @media (max-width:749px){
-    .tdn-mini-avis__liste{display:flex;gap:10px;margin:0 -14px;padding:0 14px 4px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:14px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
-    .tdn-mini-avis__liste::-webkit-scrollbar{display:none}
-    .tdn-mini-avis__carte{flex:0 0 84%;scroll-snap-align:start}
-    .tdn-mini-avis__points{display:flex;justify-content:center;gap:7px;margin-top:2px}
-    .tdn-mini-avis__points span{width:7px;height:7px;border-radius:50%;background:#d9cfbf;transition:background-color .2s,width .2s}
-    .tdn-mini-avis__points span.is-actif{width:18px;border-radius:4px;background:var(--tdn-ink)}
+    .tdn-mini-avis__fleches{display:none}
+    .tdn-mini-avis__liste{margin:0 -14px;padding:0 14px 4px;scroll-padding-left:14px}
+    .tdn-mini-avis__carte{flex:0 0 84%}
   }
   .tdn-mini-avis__carte .tdn-note__etoiles svg{width:18px;height:18px}
   .tdn-mini-avis__carte strong{font-size:14.5px;font-weight:800;line-height:1.3}
