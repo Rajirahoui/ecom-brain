@@ -43,14 +43,14 @@
     })();
   </script>
   <style>
-    .tdn-decompte{display:flex;align-items:center;justify-content:center;gap:10px;min-height:32px;padding:5px 12px;background:var(--tdn-ink,#171717);color:#fff;font-size:12.5px;line-height:1.2}
-    .tdn-decompte__titre{color:var(--tdn-jaune,#FFE343);font-weight:900;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+    .tdn-decompte{display:flex;align-items:center;justify-content:center;gap:14px;min-height:46px;padding:7px 12px;background:var(--tdn-ink,#171717);color:#fff;font-size:15px;line-height:1.2}
+    .tdn-decompte__titre{color:var(--tdn-jaune,#FFE343);font-size:17px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
     .tdn-decompte__texte{font-weight:500;letter-spacing:.02em;opacity:.9;white-space:nowrap}
     .tdn-decompte__temps{display:inline-flex;align-items:baseline;gap:2px;white-space:nowrap}
-    .tdn-decompte__temps b{display:inline-block;min-width:22px;padding:2px 4px;border-radius:5px;background:var(--tdn-jaune,#FFE343);color:var(--tdn-ink,#171717);font-weight:800;text-align:center;font-variant-numeric:tabular-nums}
-    .tdn-decompte__temps i{margin:0 4px 0 1px;font-style:normal;font-size:10.5px;opacity:.85}
+    .tdn-decompte__temps b{display:inline-block;min-width:30px;padding:4px 5px;border-radius:7px;font-size:16px;background:var(--tdn-jaune,#FFE343);color:var(--tdn-ink,#171717);font-weight:800;text-align:center;font-variant-numeric:tabular-nums}
+    .tdn-decompte__temps i{margin:0 5px 0 2px;font-style:normal;font-size:12px;font-weight:600;opacity:.9}
     .tdn-decompte__temps i:last-child{margin-right:0}
-    @media (max-width:400px){.tdn-decompte{gap:8px;font-size:12px}.tdn-decompte__texte{display:none}}
+    @media (max-width:480px){.tdn-decompte{gap:10px;min-height:44px;padding:6px 8px}.tdn-decompte__titre{font-size:15px;letter-spacing:.05em}.tdn-decompte__texte{display:none}.tdn-decompte__temps b{min-width:27px;font-size:15px;padding:3px 4px}.tdn-decompte__temps i{margin:0 4px 0 1px;font-size:11px}}
   </style>
 {%- endif -%}
 {% schema %}
