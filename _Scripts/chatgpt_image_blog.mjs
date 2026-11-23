@@ -3,7 +3,7 @@
 // La photo du vrai produit est jointe en référence ; l'image est récupérée par fetch dans la page
 // et écrite sous le nom demandé (jamais « ChatGPT Image … »).
 // Sélecteurs repris de ~/.claude/dolphin-vinted/gen-set-chemise.js (éprouvés) : #upload-photos,
-// #prompt-textarea, send-button, stop-button, img[alt^="Image g"].
+// (interface de novembre 2026 : composer ProseMirror, envoi par Entrée, image dans le message assistant).
 // usage : node _Scripts/chatgpt_image_blog.mjs <ref.jpg|url> <prompt.txt> <sortie.png>
 // codes : 0 image écrite · 2 ChatGPT déconnecté (Raji doit se connecter) · 3 pas d'image · 4 Chrome absent
 import { createRequire } from 'node:module';
@@ -38,37 +38,45 @@ const page = await ctx.newPage();
 const fin = async code => { await page.close().catch(() => {}); await b.close().catch(() => {}); process.exit(code); };
 
 await delai(page.goto('https://chatgpt.com/', { waitUntil: 'domcontentloaded', timeout: 60000 }), 70000, 'goto').catch(e => log(e.message));
-for (let k = 0; k < 24; k++) { if (await page.locator('#prompt-textarea').count().catch(() => 0)) break; await sleep(2500); }
-// Connecté ? Le composer existe aussi déconnecté : on exige l'absence des invitations à se connecter.
-const etat = await delai(page.evaluate(() => {
-  const boutons = [...document.querySelectorAll('button, a')].map(e => (e.innerText || '').trim()).join(' | ');
-  return { url: location.href, composer: !!document.querySelector('#prompt-textarea'),
-           invite: /Se connecter|Connexion|Log in|Inscription|Sign up/i.test(boutons) || /accounts\.google|auth\.openai/.test(location.href) };
-}), 15000, 'etat').catch(() => ({ composer: false, invite: true }));
-if (!etat.composer || etat.invite) { log('CHATGPT DECONNECTE dans le Chrome', PORT, '— Raji doit se connecter'); await fin(2); }
+// Interface de novembre 2026 : composer ProseMirror, plus de #prompt-textarea ni de data-testid d'envoi.
+const COMPOSER = '.ProseMirror[contenteditable="true"], #prompt-textarea';
+for (let k = 0; k < 24; k++) { if (await page.locator(COMPOSER).count().catch(() => 0)) break; await sleep(2500); }
+// Connecté ? Un titre de conversation peut contenir « inscription » : on exige un BOUTON dont le texte est
+// exactement « Se connecter » / « Log in », et on tient l'historique (/c/…) pour preuve de connexion.
+const etat = await delai(page.evaluate(sel => {
+  const exact = [...document.querySelectorAll('button, a')].some(e => /^(Se connecter|Log in|Sign up|S’inscrire|S'inscrire)$/i.test((e.innerText || '').trim()));
+  return { composer: !!document.querySelector(sel), connexion: exact || /accounts\.google|auth\.openai|\/auth\/login/.test(location.href),
+           historique: document.querySelectorAll('a[href^="/c/"]').length };
+}, COMPOSER), 15000, 'etat').catch(() => ({ composer: false, connexion: true, historique: 0 }));
+if (!etat.composer || etat.connexion || !etat.historique) { log('CHATGPT DECONNECTE dans le Chrome', PORT, JSON.stringify(etat), '— Raji doit se connecter'); await fin(2); }
 
-const nImgs = () => page.locator('img[alt^="Image g"]').count();
-const avant = await nImgs();
-await page.locator('#upload-photos').setInputFiles(refLocal);
+// Images générées : dans les messages de l'assistant, assez grandes pour ne pas être la vignette envoyée.
+const generees = () => page.evaluate(() => [...document.querySelectorAll('img')]
+  .filter(i => i.closest('[data-message-author-role="assistant"]') || /^Image g/i.test(i.alt || ''))
+  .filter(i => i.naturalWidth >= 512).map(i => i.src));
+const avant = (await generees()).length;
+const champ = page.locator('input[type="file"][accept="image/*"][multiple]').first();
+await (await champ.count() ? champ : page.locator('input[type="file"][accept^="image"]').first()).setInputFiles(refLocal);
 await sleep(9000);
-await page.locator('#prompt-textarea').click();
+await page.locator(COMPOSER).first().click();
 await page.keyboard.insertText(prompt);
-await sleep(1200);
-const envoi = page.locator('[data-testid="send-button"]');
-if (await envoi.count()) await envoi.click().catch(() => page.keyboard.press('Enter')); else await page.keyboard.press('Enter');
+await sleep(1500);
+await page.keyboard.press('Enter');
 log('prompt envoyé, génération…');
-await sleep(10000);
-const t0 = Date.now();
-while (Date.now() - t0 < 6 * 60000) {
-  const occupe = await page.locator('[data-testid="stop-button"]').count().catch(() => 0);
-  if (!occupe && (await nImgs()) > avant) break;
-  await sleep(6000);
+await sleep(15000);
+const t0 = Date.now(); let dernier = null, stableDepuis = 0;
+while (Date.now() - t0 < 7 * 60000) {
+  const l = await generees().catch(() => []);
+  if (l.length > avant) {
+    const src = l[l.length - 1];
+    if (src === dernier) { if (Date.now() - stableDepuis > 20000) break; } else { dernier = src; stableDepuis = Date.now(); }
+  }
+  await sleep(5000);
 }
-if ((await nImgs()) <= avant) { log('PAS D\'IMAGE après 6 min'); await fin(3); }
-await sleep(8000); // l'image s'affine encore quelques secondes après l'arrêt du bouton stop
+if ((await generees()).length <= avant) { log('PAS D\'IMAGE après 7 min'); await fin(3); }
 for (let a = 0; a < 6; a++) {
   const b64 = await delai(page.evaluate(async () => {
-    const im = [...document.querySelectorAll('img[alt^="Image g"]')].pop();
+    const im = [...document.querySelectorAll('img')].filter(i => (i.closest('[data-message-author-role="assistant"]') || /^Image g/i.test(i.alt || '')) && i.naturalWidth >= 512).pop();
     if (!im) return null;
     const r = await fetch(im.src); const u = new Uint8Array(await r.arrayBuffer());
     let s = ''; for (let i = 0; i < u.length; i += 0x8000) s += String.fromCharCode.apply(null, u.subarray(i, i + 0x8000));
