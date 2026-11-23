@@ -4,6 +4,8 @@
   python3 _Scripts/verifier_metier.py <metier> <Niches/niche> [--handle h]
   metier : persona | angles | offre | copy | images | brouillon   (--handle obligatoire pour images)
 
+Chaque lancement ecrit Niches/<niche>/verif-<metier>[-<handle>].json (hash sha256 du livrable, fautes, avertissements) ;
+Cortex le lit et bloque Valider si la trace manque, est perimee (hash different) ou porte une faute.
 Sortie : `faute: <metier> : <texte>` et `avertissement: <metier> : <texte>`, une par ligne ; code 1 s'il y a une faute.
 Un fichier absent ou illisible est une faute. Notation : `?` = clé facultative (absente ou null) ; `|null` = valeur null admise.
 
@@ -52,10 +54,13 @@ images-<handle>.json
   cohérence : fichier existe sinon etat = manquante ; md5 distincts ; halal.femme et halal.logo_concurrent faux.
 brouillon.json
   store str  etat_lu{mot_de_passe bool, theme_role bool, actifs bool}   les trois vrais
+  (ecrit par pousser_brouillon seul : agregat des traces brouillon-<quoi>.json, + lecture{mot_de_passe, actifs int,
+   theme_role, theme_id, lu_le} = valeurs brutes lues, null = non lu, + passes{<quoi>: trace})
   ecritures[{quoi str, handle str, resultat str, le str}]  refus[str] (non vide : avertissement)  sauvegarde str|null
 """
 
 import argparse
+import hashlib
 import json
 import re
 import sys
@@ -382,6 +387,21 @@ def verifier(niche_dir: Path, metier: str, handle: str | None = None) -> tuple[l
     return verifier_donnees(metier, d, Path(niche_dir), handle=handle)
 
 
+def ecrire_verif(niche_dir: Path, metier: str, handle: str | None, fautes: list, avert: list) -> None:
+    """Trace lue par Cortex : verif-<metier>[-<handle>].json = {metier, cible?, hash du livrable, fautes, avertissements, le}.
+    Un livrable modifie apres coup change de hash : la trace est alors perimee."""
+    src = chemin(niche_dir, metier, handle)
+    if not src.is_file():
+        return
+    nu = lambda L: [x.split(" : ", 1)[-1] for x in L]
+    d = {"metier": metier, "hash": hashlib.sha256(src.read_bytes()).hexdigest(), "fautes": nu(fautes),
+         "avertissements": nu(avert), "le": datetime.now().isoformat(timespec="seconds")}
+    if metier == "images":
+        d["cible"] = handle
+    nom = f"verif-{metier}-{handle}.json" if metier == "images" else f"verif-{metier}.json"
+    (Path(niche_dir) / nom).write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("metier", choices=METIERS)
@@ -389,6 +409,7 @@ def main(argv=None) -> int:
     ap.add_argument("--handle")
     a = ap.parse_args(argv)
     f, av = verifier(a.niche, a.metier, a.handle)
+    ecrire_verif(a.niche, a.metier, a.handle, f, av)
     if f or av:
         print("\n".join(f + av))
     return 1 if f else 0

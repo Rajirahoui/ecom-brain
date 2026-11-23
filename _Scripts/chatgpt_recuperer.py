@@ -16,18 +16,20 @@ s'agit, sans risque d'inversion.
 Une connexion CDP neuve par fil : reutiliser le meme websocket sur plusieurs
 navigations le fait tomber en ConnectionResetError.
 """
+import argparse
 import json
 import sys
 import time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
+import chatgpt_img2img  # noqa: E402
 from chatgpt_img2img import Chat  # noqa: E402
 
 ATTENTE = 90
 
 
-def recuperer(fil, dossier, port=9222):
+def recuperer(fil, dossier, port=chatgpt_img2img.PORT):
     chat = Chat(port)
     chat.cmd("Page.enable")
     chat.cmd("Page.navigate", url=f"https://chatgpt.com/c/{fil}")
@@ -52,15 +54,13 @@ def recuperer(fil, dossier, port=9222):
 
 
 if __name__ == "__main__":
-    args = sys.argv[1:]
-    port = 9222
-    if args[:1] == ["--port"] and len(args) > 1:
-        port, args = int(args[1]), args[2:]
-    if len(args) < 2:
-        raise SystemExit(__doc__)
-    dossier = args[0]
-    for fil in args[1:]:
+    ap = argparse.ArgumentParser(description=__doc__.split("\n")[1])
+    ap.add_argument("--port", type=int, default=chatgpt_img2img.PORT)  # 9444 sous le relais, jamais le Chrome 9222 de Raji
+    ap.add_argument("dossier")
+    ap.add_argument("fils", nargs="+")
+    a = ap.parse_args()
+    for fil in a.fils:
         try:
-            print(recuperer(fil, dossier, port), flush=True)
+            print(recuperer(fil, a.dossier, a.port), flush=True)
         except Exception as exc:
             print(f"{fil[:8]} : ECHEC {type(exc).__name__} {exc}", flush=True)

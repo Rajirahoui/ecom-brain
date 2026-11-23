@@ -4,9 +4,13 @@
   python3 _Scripts/pousser_brouillon.py <niche> fiches|images|pages|faq [--ecrire] [--seul <handle>] [--theme <gid>]
 
 Par defaut : mode a blanc (toutes les lectures, aucune mutation). --ecrire ecrit.
-Refus (code 1, `refus: <raison>`, trace dans Niches/<niche>/brouillon.json) si :
+Refus (code 1, `refus: <raison>`) si :
 boutique du jeton != store_url de _index.md, mot de passe de la vitrine non confirme,
-un produit ACTIVE existe, theme cible MAIN ou inconnu, copy refusee par regles_copy.
+un produit ACTIVE existe, theme cible MAIN ou inconnu, copy refusee par regles_copy,
+ou une faute de verifier_metier sur offre, copy ou images (relance avant toute mutation).
+Trace : une par passe, Niches/<niche>/brouillon-<quoi>.json, ecrite des le debut (refus ["... en cours"]) puis a
+chaque sortie, plantage compris ; brouillon.json = agregat des passes {etat_lu, lecture{mot_de_passe, actifs, theme_role,
+theme_id, lu_le : valeurs brutes, null = non lu}, passes, ecritures, refus, sauvegarde}. Seul ce script les ecrit.
 Les documents GraphQL de mutation sont des constantes de ce fichier (MUTATIONS) ;
 aucune entree libre ne devient un document. Statut toujours DRAFT, pages jamais publiees.
 Entrees (contrat de verifier_metier.py) : Niches/<niche>/offre.json, copy.json, images-<handle>.json.
@@ -32,6 +36,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import regles_copy  # noqa: E402
+import verifier_metier  # noqa: E402
 
 RACINE = Path(__file__).resolve().parent.parent
 ENV_DIR = Path.home()
@@ -517,9 +522,27 @@ def sauvegarder(niche, env, contenu):
     raise Refus("impossible de nommer la sauvegarde")
 
 
-def executer(niche, quoi, ecrire=False, seul=None, theme=None, transport=None, sonde=None, env=None, televerser=None):
+def verifier_livrables(niche, quoi, seul, verifier=None):
+    """Relance le verificateur (offre, copy, images) avant toute mutation : une faute = refus."""
+    v = verifier or verifier_metier.verifier
+    d = RACINE / "Niches" / niche
+    cibles = [("offre", None), ("copy", None)]
+    if quoi == "images":
+        cibles += [("images", f.stem[len("images-"):]) for f in sorted(d.glob("images-*.json"))
+                   if not seul or f.stem[len("images-"):] == seul]
+    for metier, h in cibles:
+        fautes, _ = v(d, metier, h)
+        if fautes:
+            raise Refus("verificateur : " + " ; ".join(x.split(" : ", 1)[-1] for x in fautes[:3]))
+
+
+def executer(niche, quoi, ecrire=False, seul=None, theme=None, transport=None, sonde=None, env=None, televerser=None,
+             verifier=None):
     trace = {"schema": 1, "store": "", "etat_lu": {"mot_de_passe": False, "theme_role": False, "actifs": False},
-             "lecture": {"quoi": quoi, "ecrire": ecrire}, "ecritures": [], "refus": [], "sauvegarde": None}
+             "lecture": {"quoi": quoi, "ecrire": ecrire, "mot_de_passe": None, "actifs": None, "theme_role": None,
+                         "theme_id": None, "lu_le": None},
+             "ecritures": [], "refus": [f"{quoi} en cours ou interrompu"], "sauvegarde": None}
+    _ecrire_trace(niche, quoi, trace)  # un plantage laisse ainsi la trace de CETTE passe, pas celle d'avant
     try:
         attendu = store_url(niche)
         trace["store"] = attendu
@@ -531,11 +554,12 @@ def executer(niche, quoi, ecrire=False, seul=None, theme=None, transport=None, s
         if servie != attendu:
             raise Refus(f"le jeton repond pour {servie}, attendu {attendu}")
         etat = etat_non_public(env, transport, sonde, theme)
-        trace["lecture"].update({k: etat.get(k) for k in ("actifs", "theme_role", "boutique", "lu_le")})
+        trace["lecture"].update({k: etat.get(k) for k in ("mot_de_passe", "actifs", "theme_role", "theme_id", "boutique", "lu_le")})
         trace["etat_lu"] = {"mot_de_passe": etat["mot_de_passe"] is True, "actifs": etat["actifs"] == 0,
                             "theme_role": etat["theme_role"] in ("DEVELOPMENT", "UNPUBLISHED")}
         if raisons := raisons_refus(etat):
             raise Refus("; ".join(raisons))
+        verifier_livrables(niche, quoi, seul, verifier)
         copy = json_niche(niche, "copy.json")
         if quoi == "fiches":
             prep = preparer_fiches(env, niche, json_niche(niche, "offre.json"), copy, transport, seul)
@@ -553,21 +577,42 @@ def executer(niche, quoi, ecrire=False, seul=None, theme=None, transport=None, s
             pousser_images(env, prep, ecrire, transport, trace["ecritures"], televerser)
         else:
             pousser_pages(env, prep, ecrire, transport, trace["ecritures"])
-        _ecrire_trace(niche, trace)
+        trace["refus"] = []
+        _ecrire_trace(niche, quoi, trace)
         return trace
     except (Refus, ValueError, KeyError, TypeError, AttributeError, urllib.error.URLError, json.JSONDecodeError) as e:
-        trace["refus"].append(str(e) if isinstance(e, Refus) else f"{type(e).__name__}: {e}")
-        raise SystemExit(_sortir(niche, trace)) from None
+        trace["refus"] = [str(e) if isinstance(e, Refus) else f"{type(e).__name__}: {e}"]
+    except KeyboardInterrupt:
+        trace["refus"] = ["interrompu"]
+    except Exception as e:  # noqa: BLE001  TimeoutError, OSError, CalledProcessError... : un mot, jamais de detail
+        trace["refus"] = [type(e).__name__]
+    raise SystemExit(_sortir(niche, quoi, trace)) from None
 
 
-def _ecrire_trace(niche, trace):
+PASSES = ("fiches", "images", "pages", "faq")
+
+
+def _ecrire_trace(niche, quoi, trace):
+    """Une trace par passe (brouillon-<quoi>.json) puis l'agregat brouillon.json relu depuis les quatre."""
     d = RACINE / "Niches" / niche
-    if d.is_dir():
-        (d / "brouillon.json").write_text(json.dumps(trace, ensure_ascii=False, indent=1), encoding="utf-8")
+    if not d.is_dir():
+        return
+    ecrire = lambda nom, o: (d / nom).write_text(json.dumps(o, ensure_ascii=False, indent=1), encoding="utf-8")
+    ecrire(f"brouillon-{quoi}.json", trace)
+    passes = {}
+    for q in PASSES:
+        try:
+            passes[q] = json.loads((d / f"brouillon-{q}.json").read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            pass
+    ecrire("brouillon.json", {
+        "schema": 1, "store": trace["store"], "etat_lu": trace["etat_lu"], "lecture": trace["lecture"],
+        "passes": passes, "ecritures": [e for t in passes.values() for e in t.get("ecritures", [])],
+        "refus": [r for t in passes.values() for r in t.get("refus", [])], "sauvegarde": trace["sauvegarde"]})
 
 
-def _sortir(niche, trace):
-    _ecrire_trace(niche, trace)
+def _sortir(niche, quoi, trace):
+    _ecrire_trace(niche, quoi, trace)
     print("refus: " + " | ".join(trace["refus"]), file=sys.stderr)
     return 1
 

@@ -31,6 +31,7 @@ import argparse
 import base64
 import hashlib
 import json
+import os
 import sys
 import time
 import urllib.request
@@ -39,7 +40,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from cdp_headless import WS  # noqa: E402
 
-PORT = 9222
+PORT = 9444 if os.environ.get("CORTEX_RELAIS_SORTIE") else 9222  # le relais ne touche jamais le Chrome 9222 de Raji
 
 # Le 2026-09-25, ChatGPT a change son interface en pleine serie : le composer a
 # perdu l'id `prompt-textarea` et le champ de fichiers l'id `upload-photos`, les

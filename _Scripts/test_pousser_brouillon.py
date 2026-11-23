@@ -103,7 +103,11 @@ def mondial(tmp, store=BOUTIQUE, offre=OFFRE, copy=COPY):
     return n
 
 
+SANS_FAUTE = lambda niche, metier, handle=None: ([], [])  # les fixtures minimales ne sont pas des livrables complets
+
+
 def lancer(quoi, faux, ecrire=False, sonde=lambda e: True, tmp=None, **kw):
+    kw.setdefault("verifier", SANS_FAUTE)
     return p.executer("n", quoi, ecrire, transport=faux, sonde=sonde, env=dict(ENV, **kw.pop("env", {})), **kw)
 
 
@@ -382,6 +386,60 @@ def test_trace_a_blanc_et_refus_valides():
         assert b["etat_lu"]["actifs"] is False and b["refus"]
         fautes, avert = vm.verifier_donnees("brouillon", b)
         assert fautes and avert  # l'etat faux est une faute, le refus un avertissement
+
+
+FIX = Path(__file__).resolve().parent / "fixtures" / "metiers"
+
+
+def _niche_reelle(tmp, copy="copy-ok.json"):
+    """Vrais livrables des fixtures du verificateur, sans stub : le pousseur relance verifier_metier."""
+    n = mondial(tmp)
+    shutil_copy = __import__("shutil").copy
+    for m, src in (("offre", "offre-ok.json"), ("copy", copy)):
+        shutil_copy(FIX / src, n / f"{m}.json")
+    shutil_copy(FIX / "fournisseur-plaid-laine.md", n / "fournisseur-plaid-laine.md")
+    return n
+
+
+def test_faute_du_verificateur_refuse_avant_toute_mutation():
+    with tempfile.TemporaryDirectory() as t:
+        n = _niche_reelle(t, "copy-piege.json")
+        f = Faux()
+        refus(lambda: lancer("fiches", f, True, verifier=None))
+        assert f.mutations() == []
+        assert json.loads((n / "brouillon.json").read_text())["refus"][0].startswith("verificateur :")
+
+
+def test_verificateur_vert_laisse_passer():
+    with tempfile.TemporaryDirectory() as t:
+        n = _niche_reelle(t)
+        lancer("fiches", Faux(), False, verifier=None)
+        assert json.loads((n / "brouillon.json").read_text())["refus"] == []
+
+
+def test_trace_par_passe_et_agregat():
+    with tempfile.TemporaryDirectory() as t:
+        n = mondial(t)
+        lancer("fiches", Faux(), False)
+        refus(lambda: lancer("pages", Faux(actifs=1), False))
+        b = json.loads((n / "brouillon.json").read_text())
+        assert set(b["passes"]) == {"fiches", "pages"} and (n / "brouillon-fiches.json").is_file()
+        assert b["passes"]["fiches"]["refus"] == [] and b["refus"] and "actifs" in b["refus"][0]
+        assert b["ecritures"] and all(e["resultat"] == "à blanc" for e in b["ecritures"])  # ceux de fiches, pas ecrases
+        assert b["lecture"]["mot_de_passe"] is True and b["lecture"]["theme_id"] == "gid://shopify/OnlineStoreTheme/2"
+        assert b["lecture"]["lu_le"]
+
+
+def test_plantage_laisse_une_trace_d_un_mot():
+    with tempfile.TemporaryDirectory() as t:
+        n = mondial(t)
+        lancer("fiches", Faux(), False)  # succes precedent
+        boom = lambda *a, **k: (_ for _ in ()).throw(TimeoutError("lent"))
+        refus(lambda: lancer("fiches", Faux(), False, sonde=boom))
+        b = json.loads((n / "brouillon-fiches.json").read_text())
+        assert b["refus"] == ["TimeoutError"]
+        refus(lambda: lancer("fiches", Faux(), False, sonde=lambda e: (_ for _ in ()).throw(KeyboardInterrupt())))
+        assert json.loads((n / "brouillon.json").read_text())["refus"] == ["interrompu"]
 
 
 def test_ecriture_partielle_tracee():

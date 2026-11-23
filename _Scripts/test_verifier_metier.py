@@ -213,6 +213,18 @@ def test_images_vide_ou_incomplet_et_handle():
     _a(vm.verifier_donnees("images", d, handle="autre")[0], "différent du handle")
 
 
+def test_cli_ecrit_la_trace_verif():
+    import hashlib
+    with tempfile.TemporaryDirectory() as t:
+        n = _niche(Path(t), "persona")
+        subprocess.run([sys.executable, str(SCRIPT), "persona", str(n)], capture_output=True, text=True)
+        v = json.loads((n / "verif-persona.json").read_text())
+        assert v["hash"] == hashlib.sha256((n / "persona.json").read_bytes()).hexdigest()
+        assert v["fautes"] and "24 < 30" in v["fautes"][0] and "cible" not in v
+        subprocess.run([sys.executable, str(SCRIPT), "images", str(n), "--handle", HANDLE], capture_output=True, text=True)
+        assert json.loads((n / f"verif-images-{HANDLE}.json").read_text())["cible"] == HANDLE
+
+
 def test_cli_codes_de_sortie():
     with tempfile.TemporaryDirectory() as t:
         n = _niche(Path(t), "persona")
