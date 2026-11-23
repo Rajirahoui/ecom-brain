@@ -24,7 +24,7 @@ def _donnees(tmp: Path, nom_ligne=NOM):
     ligne = {"A": nom_ligne, "D": "17,65", "E": "64,90", "frais_variables_ht": 6.5}
     (d / "rows.json").write_text(json.dumps({"titre": "t", "canal": "meta", "lignes": [ligne], "top5": []}))
     fiche = {"nom": NOM, "reference": False, "pays": "FR", "verdict": "retenu", "rang": 1, "raison": "ok",
-             "mesures": {"ads_actives": 316}, "sources": {"ads_actives": {"outil": "TrendTrack", "date": "2026-11-14"}},
+             "mesures": {"ads_actives": 316}, "sources": {k: {"outil": "TrendTrack", "date": "2026-11-14"} for k in ("ads_actives", "prix_vente_ttc", "cout_livre", "frais_variables_ht")},
              "vetos": [{"code": f"V{i}", "libelle": "x", "etat": "leve"} for i in range(1, 6)],
              "grille": {"echelle": 63, "total": 53, "criteres": []}, "concurrents": [], "delai_fournisseur": "5 à 12 j"}
     (d / "fiches.json").write_text(json.dumps({
@@ -137,11 +137,39 @@ def test_construire_mesure_texte_francais():
         p = tmp / "_donnees" / "fiches.json"
         d = json.loads(p.read_text())
         d["fiches"][0]["mesures"].update(prix_vente_ttc="64,90", cout_livre="à relever", plancher_detail_fr="59,99")
+        d["fiches"][0]["sources"]["plancher_detail_fr"] = {"outil": "Amazon FR", "date": "2026-11-14"}
         p.write_text(json.dumps(d))
         assert cj.construire(tmp) == []
         m = json.loads((tmp / "candidats.json").read_text())["candidats"][0]["mesures"]
         # « à relever » -> None dans la fiche, puis repli sur la colonne D de la ligne
         assert m["plancher_detail_fr"] == 59.99 and m["prix_vente_ttc"] == 64.9 and m["cout_livre"] == 17.65
+
+
+def test_construire_refuse_d_ecrire_si_fautes():
+    with tempfile.TemporaryDirectory() as t:
+        tmp = Path(t)
+        _donnees(tmp)
+        p = tmp / "_donnees" / "fiches.json"
+        d = json.loads(p.read_text())
+        f = d["fiches"][0]
+        f.update(rang="1", pays=["FR"], delai_fournisseur=12, concurrents=[{"pays": "FR"}], grille=[1])
+        p.write_text(json.dumps(d))
+        fautes = "\n".join(cj.construire(tmp))
+        for attendu in ("rang '1' doit être un entier", "pays doit être un texte", "delai_fournisseur doit être un texte",
+                        "concurrent sans domaine", "grille doit être un objet"):
+            assert attendu in fautes, fautes
+        assert not (tmp / "candidats.json").exists()
+        d["fiches"][0].update(rang=1, pays="FR", delai_fournisseur="5 j", concurrents=[], grille=None)
+        d["campagne"]["date"] = "14/11/2026"
+        p.write_text(json.dumps(d))
+        assert "date absente ou hors format" in "\n".join(cj.construire(tmp))
+
+
+def test_verifier_echelle_sans_canal():
+    with tempfile.TemporaryDirectory() as t:
+        tmp = Path(t)
+        _un_candidat(tmp, canal=None, grille={"echelle": 5, "total": 1, "criteres": []})
+        assert "grille : echelle 5, attendu 63 ou 10" in "\n".join(cj.verifier(tmp))
 
 
 def test_cli_codes_de_sortie():
@@ -152,9 +180,8 @@ def test_cli_codes_de_sortie():
         _donnees(tmp)
         r = subprocess.run([sys.executable, str(SCRIPT), "construire", t], capture_output=True, text=True)
         assert r.returncode == 0, r.stdout
-        # prix et coût viennent de la ligne : leurs sources sont à fournir, le vérificateur le dit
         r = subprocess.run([sys.executable, str(SCRIPT), "verifier", t], capture_output=True, text=True)
-        assert r.returncode == 1 and "mesure prix_vente_ttc sans source" in r.stdout
+        assert r.returncode == 0, r.stdout
 
 VAULT = Path(__file__).resolve().parent.parent
 RECH = VAULT / "04_CERVEAU_NICHE_ET_SOURCING/Recherches"

@@ -13,7 +13,7 @@ tags: [niche, recherche, campagne, cortex, recette]
 
 ## 0. Arrêts (avant d'écrire quoi que ce soit)
 
-- Le dossier de la campagne existe déjà : on s'arrête et on le dit. Une campagne écrite n'est jamais réécrite, sauf correction explicite de Raji, datée dans `Synthèse.md`.
+- Un dossier `Campagne <N>` existe déjà dans `Recherches/` (v1) : on s'arrête et on l'écrit en résultat. Pour une correction, c'est l'inverse : on le rouvre. Le dossier de la campagne existe déjà : on s'arrête et on le dit. Une campagne écrite n'est jamais réécrite, sauf correction explicite de Raji, datée dans `Synthèse.md`.
 - Un slug de référence demandé n'existe pas dans `Niches/` : on s'arrête et on le dit.
 - Règle d'arrêt de toute la tâche : ne jamais ouvrir une niche, ne jamais écrire dans `Niches/`, ne rien publier. Résultat attendu : le chemin du dossier et la ligne de verdict.
 
@@ -31,7 +31,7 @@ Les douze niches mortes (liste au § 8 du Tableur) et les candidats écartés de
 
 ## 2. Le dossier
 
-`04_CERVEAU_NICHE_ET_SOURCING/Recherches/<date> - Campagne <N> (<titre court>)/`, `<N>` = plus grand numéro existant plus un (Cortex le donne dans la consigne).
+`04_CERVEAU_NICHE_ET_SOURCING/Recherches/<AAAA-MM-JJ> - Campagne <N> (<titre court>)/` (format littéral : date, espace, tiret, espace, `Campagne <N>`, titre court entre parenthèses), `<N>` = plus grand numéro existant plus un (Cortex le donne dans la consigne).
 
 ```
 <dossier>/
@@ -50,7 +50,7 @@ Vivier de 20 à 30 lignes. **Gate HALAL amont et anti-doublon avant toute mesure
 
 - **Google** : Ubersuggest (volume FR sans accent puis accentué, CPC, difficulté, intention, série 12 points), SERP, Google Trends (espacé), AliExpress (coût livré ; un contrôle banal avant de tuer une niche à 0 résultat), plancher de détail FR (Amazon FR, IKEA, Lidl). Plafond : 60 rapports Ubersuggest par campagne, le reste est « à relever ».
 - **Meta** : Ad Library Meta (annonceurs actifs par produit, ads actives, ads de plus d'un mois, pays) et best-sellers Shopify des boutiques trouvées, AliExpress, plancher de détail FR. Pas de TrendTrack depuis le 2026-11-14 : méthode et limites dans [[04_CERVEAU_NICHE_ET_SOURCING/Validation_Niche_Meta_TikTok/Lecture_Signaux_Concurrents]]. Si l'Ad Library ne se lit pas (blocage, captcha), l'écrire en clair dans `Synthèse.md`, laisser les mesures à `null`, ne rien estimer.
-- **Double** : les deux blocs, deux grilles, deux verdicts.
+- **Double** : les deux blocs, deux grilles, deux verdicts. Une campagne `double` produit une fiche par canal pour chaque candidat : ids `<slug>-google` et `<slug>-meta`, `canal` `google` (grille sur 10) et `meta` (grille sur 63). Le canal `double` n'est jamais posé au niveau du candidat.
 - **Références** : chaque niche de référence demandée est notée sur la ou les grilles du canal, `reference: true`. On re-mesure seulement le mot-clé principal (un rapport Ubersuggest par référence, compté dans le plafond) ; le reste (coût livré, plancher, concurrents, délai) est repris du vault avec sa date d'origine dans `sources`.
 
 ## 4. Les fichiers d'entrée
@@ -76,7 +76,7 @@ Vivier de 20 à 30 lignes. **Gate HALAL amont et anti-doublon avant toute mesure
 
 Règles qui font échouer `verifier` :
 
-- Toute mesure non nulle exige une entrée `sources` (outil, date). Seules les mesures calculées en sont dispensées : `coefficient`, `pv_ht`, `contribution`, `cac_max`, `roas_point_mort`, `cac_prevu_0_5`, `cac_prevu_2`, `conversion_mini`, `rentabilite`. Ne pas les écrire dans la fiche : le script les calcule par la méthode du Tableur § 9 et écrase toute valeur fournie.
+- Toute mesure non nulle exige une entrée `sources` (outil, date) : `prix_vente_ttc` et `cout_livre`, même repris de `rows.json`, exigent une entrée `sources` dans `fiches.json`. Seules les mesures calculées en sont dispensées : `coefficient`, `pv_ht`, `contribution`, `cac_max`, `roas_point_mort`, `cac_prevu_0_5`, `cac_prevu_2`, `conversion_mini`, `rentabilite`. Ne pas les écrire dans la fiche : le script les calcule par la méthode du Tableur § 9 et écrase toute valeur fournie.
 - `approximatif` est réservé aux campagnes converties ou au canal déduit : jamais dans une campagne nouvelle.
 - Une fiche s'apparie à sa ligne par `nom` (espaces réduits, accents normalisés) : le nom doit être identique dans `rows.json` et `fiches.json`.
 - Échelle de grille : 63 pour Meta, 10 pour Google. Un score ne se compare qu'à la même échelle. Une référence n'entre jamais dans les totaux.
@@ -92,5 +92,5 @@ Règles qui font échouer `verifier` :
 
 ## 6. Correction et instruction
 
-- **Correction** : même campagne, version suivante. Relire `Synthèse.md` et `candidats.json`, appliquer la correction demandée, réécrire `Recherche.xlsx` et `candidats.json` du même dossier, dater la correction dans `Synthèse.md`.
-- **Instruction** (après Valider) : pour chaque candidat `retenu`, instruire selon la fiche de validation du canal (teardown des concurrents, sourcing, délai réel, plan de tournage si Meta), compléter dans `candidats.json` les vetos, la grille entière, les concurrents et le délai, et la `Synthèse.md`. Un verdict par candidat. Toujours sans ouvrir de niche.
+- **Correction** : même campagne, version suivante. Relire `Synthèse.md` et `candidats.json`, puis appliquer la correction demandée dans `_donnees/fiches.json` (et la ligne de `_donnees/rows.json` si un prix change), jamais dans `candidats.json` à la main. Ensuite `python3 _Scripts/candidats_json.py construire <dossier> --corriger`, puis `verifier`, réécrire `Recherche.xlsx`, dater la correction dans `Synthèse.md`.
+- **Instruction** (après Valider) : pour chaque candidat `retenu`, instruire selon la fiche de validation du canal (teardown des concurrents, sourcing, délai réel, plan de tournage si Meta), mettre à jour sa fiche dans `_donnees/fiches.json` (et sa ligne dans `_donnees/rows.json` si un prix change) : vetos, grille entière, concurrents, délai, sources de chaque nouveau chiffre ; puis `python3 _Scripts/candidats_json.py construire <dossier> --corriger` et `verifier`, jamais `candidats.json` à la main ; enfin la `Synthèse.md`. Un verdict par candidat. Toujours sans ouvrir de niche.

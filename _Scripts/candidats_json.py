@@ -171,6 +171,9 @@ def construire(dossier: Path, corriger: bool = False) -> list[str]:
                         "date": camp.get("date"), "titre": camp.get("titre"), "canal": camp.get("canal"),
                         "canal_source": "declare", "marche": camp.get("marche")},
            "candidats": candidats}
+    fautes = verifier_donnees(doc)  # jamais d'écriture d'un fichier que le lecteur de Cortex refuserait
+    if fautes:
+        return fautes
     sortie.write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     return []
 
@@ -205,10 +208,26 @@ def verifier_donnees(d: dict) -> list[str]:
         fautes.append(f"faute: campagne : canal {camp['canal']!r} inconnu")
     if camp.get("canal_source") not in ("declare", "deduit"):
         fautes.append("faute: campagne : canal_source doit valoir declare ou deduit")
+    if not isinstance(camp.get("date"), str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", camp["date"]):
+        fautes.append("faute: campagne : date absente ou hors format AAAA-MM-JJ")
+    if not isinstance(camp.get("titre"), str):
+        fautes.append("faute: campagne : titre absent ou non textuel")
     vus = set()
     for c in d["candidats"]:
         i = c.get("id") or "?"
         f = lambda t: fautes.append(f"faute: {i} : {t}")  # noqa: E731
+        if c.get("rang") is not None and (isinstance(c["rang"], bool) or not isinstance(c["rang"], int)):
+            f(f"rang {c['rang']!r} doit être un entier")
+        for k in ("pays", "raison", "delai_fournisseur"):
+            if c.get(k) is not None and not isinstance(c[k], str):
+                f(f"{k} doit être un texte ({c[k]!r})")
+        for k in ("concurrents", "vetos"):
+            if not isinstance(c.get(k) or [], list) or not all(isinstance(x, dict) for x in c.get(k) or []):
+                f(f"{k} doit être une liste d'objets")
+                c = {**c, k: []}
+        for k in c.get("concurrents") or []:
+            if not isinstance(k.get("domaine"), str):
+                f("concurrent sans domaine textuel")
         if i in vus:
             f("id en double")
         vus.add(i)
@@ -224,12 +243,16 @@ def verifier_donnees(d: dict) -> list[str]:
         if set(m) != set(MESURES):
             f("mesures : clés manquantes ou inconnues " + ", ".join(sorted(set(m) ^ set(MESURES))))
         for v in c.get("vetos") or []:
+            if not isinstance(v.get("code"), str) or not isinstance(v.get("libelle"), str):
+                f(f"veto {v.get('code')} : code et libelle doivent être des textes")
             if v.get("etat") not in ETATS_VETO:
                 f(f"veto {v.get('code')} : etat {v.get('etat')!r} inconnu")
         g = c.get("grille")
-        if g:
+        if g is not None and not isinstance(g, dict):
+            f("grille doit être un objet ou null")
+        elif g:
             ech = g.get("echelle")
-            attendues = {"meta": (63,), "google": (10,), "double": (63, 10)}.get(c.get("canal"))
+            attendues = {"meta": (63,), "google": (10,), "double": (63, 10)}.get(c.get("canal"), (63, 10))
             if attendues and ech not in attendues:
                 f(f"grille : echelle {ech!r}, attendu {' ou '.join(map(str, attendues))} pour le canal {c['canal']}")
             if not isinstance(g.get("total"), (int, float)) or not isinstance(ech, (int, float)) or g["total"] > ech:
