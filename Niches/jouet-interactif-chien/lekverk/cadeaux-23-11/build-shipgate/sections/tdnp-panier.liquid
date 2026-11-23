@@ -58,7 +58,9 @@
         <div class="tdnp-tp-corps">
           <ul class="tdnp-tp-liste" role="list">
             {%- for item in cart.items -%}{%- unless item.product.tags contains 'tdn-cadeau' -%}{% render 'tdnp-panier-article', item: item %}{%- endunless -%}{%- endfor -%}
-            {%- for item in cart.items -%}{%- if item.product.tags contains 'tdn-cadeau' -%}{% render 'tdnp-panier-article', item: item %}{%- endif -%}{%- endfor -%}
+            {%- comment -%} Cadeaux dans un ordre fixe (Raji 23/11) : pochette, pack de dessin, cadeau mystère toujours en dernier. {%- endcomment -%}
+            {%- assign tdn_ordre = 'tildane-cadeau-pochette,tildane-cadeau-pack-dessin,tildane-cadeau-mystere' | split: ',' -%}
+            {%- for h in tdn_ordre -%}{%- for item in cart.items -%}{%- if item.product.handle == h -%}{% render 'tdnp-panier-article', item: item %}{%- endif -%}{%- endfor -%}{%- endfor -%}
           </ul>
         </div>
 
