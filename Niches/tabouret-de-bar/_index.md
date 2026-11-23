@@ -21,7 +21,7 @@ tags: [ecom, niche]
 
 ## Boutique
 
-- Shopify : `nkzpcw-1y.myshopify.com`, nom « Le Tabouret de Bar », domaine principal `le-tabouret-de-bar.com` (OVH). Le `www` redirige en 301 vers le domaine principal. Vitrine sous mot de passe.
+- Shopify : `nkzpcw-1y.myshopify.com`, nom « Le Tabouret de Bar », domaine principal `le-tabouret-de-bar.com` (OVH). Le `www` redirige en 301 vers le domaine principal. Vitrine ouverte : mot de passe retiré (confirmé par Raji le 2026-11-23).
 - E-mail : `contact@le-tabouret-de-bar.com`, redirection OVH gratuite vers `tabouretofficial@gmail.com`, sans copie conservée.
 - Accès API : app Dev Dashboard « Claude API Tabouret de Bar », toutes les portées, jeton `client_credentials` (24 h). Les identifiants sont dans `~/.shopify-tabouret.env` sur le PC Windows, et sur le Mac depuis le 2026-11-17 (donnés par Raji), jamais dans le vault. Renouvellement : `SHOPIFY_ENV_FILE=~/.shopify-tabouret.env _Scripts/shopify_token.sh`.
 

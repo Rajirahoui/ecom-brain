@@ -1,0 +1,1520 @@
+{
+ "comment choisir un tabouret de bar": {
+  "paa": [
+   {
+    "q": "Quelle est la taille idéale d'un tabouret de bar ?",
+    "rang": 1,
+    "origine": "initiale",
+    "domaine": "delavelle-design.fr"
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour un bar de 90cm ?",
+    "rang": 2,
+    "origine": "initiale",
+    "domaine": "4-pieds.com"
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour un bar de 88 cm ?",
+    "rang": 3,
+    "origine": "initiale",
+    "domaine": "delavelle-design.fr"
+   },
+   {
+    "q": "Quelle hauteur de tabouret choisir pour une table de 100 cm ?",
+    "rang": 4,
+    "origine": "initiale",
+    "domaine": "4-pieds.com"
+   },
+   {
+    "q": "Comment bien choisir son tabouret de bar ?",
+    "rang": 5,
+    "origine": "Quelle est la taille idéale d'un tabouret de bar ?",
+    "domaine": "leroymerlin.fr"
+   },
+   {
+    "q": "Quelle hauteur de tabouret choisir pour un bar de 110 cm de hauteur ?",
+    "rang": 6,
+    "origine": "Quelle est la taille idéale d'un tabouret de bar ?",
+    "domaine": "delavelle-design.fr"
+   },
+   {
+    "q": "Quelle est la hauteur standard d'un bar professionnel avec tabouret ?",
+    "rang": 7,
+    "origine": "Quelle hauteur de tabouret pour un bar de 90cm ?",
+    "domaine": "barcircus.com"
+   },
+   {
+    "q": "Quelle hauteur de chaise est adaptée à une table de 85 cm ?",
+    "rang": 8,
+    "origine": "Quelle hauteur de tabouret pour un bar de 90cm ?",
+    "domaine": "4-pieds.com"
+   },
+   {
+    "q": "Où puis-je trouver une chaise pour table haute de 90 cm ?",
+    "rang": 9,
+    "origine": "Quelle hauteur de tabouret pour un bar de 90cm ?",
+    "domaine": "la-galette-de-chaise.fr"
+   },
+   {
+    "q": "Quelle hauteur de chaise pour table de 93 cm ?",
+    "rang": 10,
+    "origine": "Quelle hauteur de tabouret pour un bar de 88 cm ?",
+    "domaine": "you.fr"
+   },
+   {
+    "q": "Où puis-je trouver des tabourets de cuisine ?",
+    "rang": 11,
+    "origine": "Quelle hauteur de tabouret pour un bar de 88 cm ?",
+    "domaine": "laredoute.fr"
+   },
+   {
+    "q": "Quelle est la hauteur idéale pour une table mange-debout dans une cuisine ?",
+    "rang": 12,
+    "origine": "Quelle hauteur de tabouret pour un bar de 88 cm ?",
+    "domaine": "ynspir.com"
+   },
+   {
+    "q": "Quelle hauteur de tabouret de bar choisir pour une table de 90 cm de haut ?",
+    "rang": 13,
+    "origine": "Quelle hauteur de tabouret choisir pour une table de 100 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la bonne hauteur pour un tabouret de bar ?",
+    "rang": 14,
+    "origine": "Quelle hauteur de tabouret choisir pour une table de 100 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour un ilot de 92 cm ?",
+    "rang": 15,
+    "origine": "Quelle hauteur de tabouret choisir pour une table de 100 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour une table de 105 cm ?",
+    "rang": 16,
+    "origine": "Comment bien choisir son tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel est le prix d'un tabouret de bar ?",
+    "rang": 17,
+    "origine": "Comment bien choisir son tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment rehausser des tabourets de bar ?",
+    "rang": 18,
+    "origine": "Comment bien choisir son tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelles sont les dimensions standard d'un tabouret ?",
+    "rang": 19,
+    "origine": "Quelle hauteur de tabouret choisir pour un bar de 110 cm de hauteur ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de chaise par rapport à la table ?",
+    "rang": 20,
+    "origine": "Quelle hauteur de tabouret choisir pour un bar de 110 cm de hauteur ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la taille idéale pour un bar ?",
+    "rang": 21,
+    "origine": "Quelle est la hauteur standard d'un bar professionnel avec tabouret ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur pour 1 bar ?",
+    "rang": 22,
+    "origine": "Quelle est la hauteur standard d'un bar professionnel avec tabouret ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelles sont les normes à respecter dans un bar ?",
+    "rang": 23,
+    "origine": "Quelle est la hauteur standard d'un bar professionnel avec tabouret ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de chaise pour une table de 77 cm de haut ?",
+    "rang": 24,
+    "origine": "Quelle hauteur de chaise est adaptée à une table de 85 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je acheter une chaise de bar de 65 cm de hauteur ?",
+    "rang": 25,
+    "origine": "Quelle hauteur de chaise est adaptée à une table de 85 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de chaise pour bar 110 cm ?",
+    "rang": 26,
+    "origine": "Quelle hauteur de chaise est adaptée à une table de 85 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour un bar de 90 cm ?",
+    "rang": 27,
+    "origine": "Où puis-je trouver une chaise pour table haute de 90 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de chaise pour table 85 cm ?",
+    "rang": 28,
+    "origine": "Où puis-je trouver une chaise pour table haute de 90 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur d'assise pour tabouret de bar ?",
+    "rang": 29,
+    "origine": "Où puis-je trouver une chaise pour table haute de 90 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour table de 100 cm ?",
+    "rang": 30,
+    "origine": "Quelle hauteur de chaise pour table de 93 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je trouver un tabouret de bar pas cher ?",
+    "rang": 31,
+    "origine": "Où puis-je trouver des tabourets de cuisine ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment choisir ses tabourets de bar ?",
+    "rang": 32,
+    "origine": "Où puis-je trouver des tabourets de cuisine ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je trouver des tabourets de bar dans le magasin JYSK ?",
+    "rang": 33,
+    "origine": "Où puis-je trouver des tabourets de cuisine ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je trouver des tables et des chaises de bar pour cuisine chez IKEA ?",
+    "rang": 34,
+    "origine": "Quelle est la hauteur idéale pour une table mange-debout dans une cuisine ?",
+    "domaine": null
+   },
+   {
+    "q": "C'est quoi un mange-debout ?",
+    "rang": 35,
+    "origine": "Quelle est la hauteur idéale pour une table mange-debout dans une cuisine ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je trouver une table de mange debout haute de 90 cm ?",
+    "rang": 36,
+    "origine": "Quelle est la hauteur idéale pour une table mange-debout dans une cuisine ?",
+    "domaine": null
+   }
+  ],
+  "assoc": [
+   "Hauteur tabouret bar 110 cm",
+   "Tabouret de bar hauteur 65 cm",
+   "Tabouret de bar IKEA",
+   "Lot de 2 Tabouret de bar Leroy Merlin",
+   "Hauteur tabouret de bar",
+   "Hauteur chaise de bar pour îlot",
+   "Tabouret Bar Leroy Merlin",
+   "Hauteur tabouret bas",
+   "Navigation par pages"
+  ],
+  "clics": 12,
+  "date": "2026-11-23T15:53:09.751Z"
+ },
+ "quelle hauteur de tabouret de bar choisir": {
+  "paa": [
+   {
+    "q": "Quelle hauteur de tabouret pour un bar de 95 cm ?",
+    "rang": 1,
+    "origine": "initiale",
+    "domaine": "4-pieds.com"
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour un bar de 110 cm ?",
+    "rang": 2,
+    "origine": "initiale",
+    "domaine": "jmf-mobilier.com"
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour plan de travail de 90 cm ?",
+    "rang": 3,
+    "origine": "initiale",
+    "domaine": "4-pieds.com"
+   },
+   {
+    "q": "Où puis-je acheter une chaise de bar de 65 cm de hauteur ?",
+    "rang": 4,
+    "origine": "initiale",
+    "domaine": "maisonpavane.com"
+   },
+   {
+    "q": "Quelle est la bonne hauteur pour un tabouret de bar ?",
+    "rang": 5,
+    "origine": "Quelle hauteur de tabouret pour un bar de 95 cm ?",
+    "domaine": "delavelle-design.fr"
+   },
+   {
+    "q": "Quelle hauteur de chaise pour table de 93 cm ?",
+    "rang": 6,
+    "origine": "Quelle hauteur de tabouret pour un bar de 95 cm ?",
+    "domaine": "you.fr"
+   },
+   {
+    "q": "Quelle est la hauteur standard d'un bar professionnel avec tabouret ?",
+    "rang": 7,
+    "origine": "Quelle hauteur de tabouret pour un bar de 110 cm ?",
+    "domaine": "barcircus.com"
+   },
+   {
+    "q": "Quelle hauteur de chaise par rapport à la table ?",
+    "rang": 8,
+    "origine": "Quelle hauteur de tabouret pour un bar de 110 cm ?",
+    "domaine": "idmarket.com"
+   },
+   {
+    "q": "Quelles sont les dimensions standard d'un tabouret ?",
+    "rang": 9,
+    "origine": "Quelle hauteur de tabouret pour un bar de 110 cm ?",
+    "domaine": "osaupt.com"
+   },
+   {
+    "q": "Quelle hauteur de tabouret choisir pour une table de 85 cm ?",
+    "rang": 10,
+    "origine": "Quelle hauteur de tabouret pour plan de travail de 90 cm ?",
+    "domaine": "4-pieds.com"
+   },
+   {
+    "q": "Où puis-je trouver une chaise pour table haute de 90 cm ?",
+    "rang": 11,
+    "origine": "Quelle hauteur de tabouret pour plan de travail de 90 cm ?",
+    "domaine": "la-galette-de-chaise.fr"
+   },
+   {
+    "q": "Quelle hauteur de chaise pour table 80 cm ?",
+    "rang": 12,
+    "origine": "Quelle hauteur de tabouret pour plan de travail de 90 cm ?",
+    "domaine": "addesign.fr"
+   },
+   {
+    "q": "Quelle hauteur de chaise pour bar 110 cm ?",
+    "rang": 13,
+    "origine": "Où puis-je acheter une chaise de bar de 65 cm de hauteur ?",
+    "domaine": "drawer.fr"
+   },
+   {
+    "q": "Comment choisir ses tabourets de bar ?",
+    "rang": 14,
+    "origine": "Où puis-je acheter une chaise de bar de 65 cm de hauteur ?",
+    "domaine": "leroymerlin.fr"
+   },
+   {
+    "q": "Où puis-je trouver une chaise haute de bar chez IKEA ?",
+    "rang": 15,
+    "origine": "Où puis-je acheter une chaise de bar de 65 cm de hauteur ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de tabouret de bar choisir pour une table de 90 cm de haut ?",
+    "rang": 16,
+    "origine": "Quelle est la bonne hauteur pour un tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment rehausser des tabourets de bar ?",
+    "rang": 17,
+    "origine": "Quelle est la bonne hauteur pour un tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la hauteur idéale des chaises pour une table bar ?",
+    "rang": 18,
+    "origine": "Quelle hauteur de chaise pour table de 93 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour un ilot de 92 cm ?",
+    "rang": 19,
+    "origine": "Quelle hauteur de chaise pour table de 93 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour table de 100 cm ?",
+    "rang": 20,
+    "origine": "Quelle hauteur de chaise pour table de 93 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la taille idéale pour un bar ?",
+    "rang": 21,
+    "origine": "Quelle est la hauteur standard d'un bar professionnel avec tabouret ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur pour 1 bar ?",
+    "rang": 22,
+    "origine": "Quelle est la hauteur standard d'un bar professionnel avec tabouret ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la hauteur d'une table bistrot ?",
+    "rang": 23,
+    "origine": "Quelle est la hauteur standard d'un bar professionnel avec tabouret ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la hauteur d'assise idéale pour une personne âgée ?",
+    "rang": 24,
+    "origine": "Quelle hauteur de chaise par rapport à la table ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de chaise pour une table de 77 cm de haut ?",
+    "rang": 25,
+    "origine": "Quelle hauteur de chaise par rapport à la table ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de chaise pour table 85 cm ?",
+    "rang": 26,
+    "origine": "Quelle hauteur de chaise par rapport à la table ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment bien choisir son tabouret de bar ?",
+    "rang": 27,
+    "origine": "Quelles sont les dimensions standard d'un tabouret ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la hauteur d'assise idéale pour une chaise à table de 90 cm ?",
+    "rang": 28,
+    "origine": "Quelles sont les dimensions standard d'un tabouret ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la hauteur idéale pour une table mange-debout dans une cuisine ?",
+    "rang": 29,
+    "origine": "Quelles sont les dimensions standard d'un tabouret ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la hauteur idéale pour un tabouret de bar ?",
+    "rang": 30,
+    "origine": "Quelle hauteur de tabouret choisir pour une table de 85 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je trouver des promos pour les tabourets de bar ?",
+    "rang": 31,
+    "origine": "Quelle hauteur de tabouret choisir pour une table de 85 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de chaise pour table de 100 cm ?",
+    "rang": 32,
+    "origine": "Où puis-je trouver une chaise pour table haute de 90 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je trouver des chaises de bar pivotants ?",
+    "rang": 33,
+    "origine": "Où puis-je trouver une chaise pour table haute de 90 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la hauteur idéale entre une chaise et une table ?",
+    "rang": 34,
+    "origine": "Où puis-je trouver une chaise pour table haute de 90 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de chaise pour table 78cm ?",
+    "rang": 35,
+    "origine": "Quelle hauteur de chaise pour table 80 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour une table de 110 cm ?",
+    "rang": 36,
+    "origine": "Quelle hauteur de chaise pour table 80 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Combien de place faut-il laisser derrière une chaise ?",
+    "rang": 37,
+    "origine": "Quelle hauteur de chaise pour table 80 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour table de 95 cm ?",
+    "rang": 38,
+    "origine": "Quelle hauteur de chaise pour bar 110 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la hauteur d'assise idéale pour une chaise ?",
+    "rang": 39,
+    "origine": "Quelle hauteur de chaise pour bar 110 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour un bar de 88 cm ?",
+    "rang": 40,
+    "origine": "Comment choisir ses tabourets de bar ?",
+    "domaine": null
+   }
+  ],
+  "assoc": [
+   "Tabouret de bar hauteur 65 cm",
+   "Quelle hauteur tabouret pour bar 90 cm",
+   "Hauteur tabouret bar 110 cm",
+   "Tabouret de bar, hauteur assise 90 cm - IKEA",
+   "Tabouret de bar Hauteur assise 100 cm",
+   "Hauteur tabouret de bar îlot central",
+   "Tabouret hauteur 65",
+   "Hauteur tabouret mange-debout",
+   "Navigation par pages"
+  ],
+  "clics": 14,
+  "date": "2026-11-23T15:54:32.195Z"
+ },
+ "quelle hauteur de tabouret pour un ilot central": {
+  "paa": [
+   {
+    "q": "Quelle est la bonne hauteur pour un îlot central ?",
+    "rang": 1,
+    "origine": "initiale",
+    "domaine": "cuisine-plus.fr"
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour plan de travail de 90 cm ?",
+    "rang": 2,
+    "origine": "initiale",
+    "domaine": "4-pieds.com"
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour un bar de 80 cm ?",
+    "rang": 3,
+    "origine": "initiale",
+    "domaine": "delavelle-design.fr"
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour un bar de 95 cm ?",
+    "rang": 4,
+    "origine": "initiale",
+    "domaine": "4-pieds.com"
+   },
+   {
+    "q": "Quelle est la hauteur idéale d'un tabouret pour un îlot central ?",
+    "rang": 5,
+    "origine": "Quelle est la bonne hauteur pour un îlot central ?",
+    "domaine": "chaisier.fr"
+   },
+   {
+    "q": "Qu'est-ce qui remplace l'îlot de cuisine en 2026 ?",
+    "rang": 6,
+    "origine": "Quelle est la bonne hauteur pour un îlot central ?",
+    "domaine": "scavolini.com"
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour table de 100 cm ?",
+    "rang": 7,
+    "origine": "Quelle hauteur de tabouret pour plan de travail de 90 cm ?",
+    "domaine": "4-pieds.com"
+   },
+   {
+    "q": "Quelles sont les dimensions standard d'un tabouret ?",
+    "rang": 8,
+    "origine": "Quelle hauteur de tabouret pour plan de travail de 90 cm ?",
+    "domaine": "osaupt.com"
+   },
+   {
+    "q": "Quelle est la hauteur idéale pour une table mange-debout dans une cuisine ?",
+    "rang": 9,
+    "origine": "Quelle hauteur de tabouret pour plan de travail de 90 cm ?",
+    "domaine": "ynspir.com"
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour un bar de 110 cm ?",
+    "rang": 10,
+    "origine": "Quelle hauteur de tabouret pour un bar de 80 cm ?",
+    "domaine": "jmf-mobilier.com"
+   },
+   {
+    "q": "Quelle est la hauteur standard d'un comptoir de bar avec tabouret ?",
+    "rang": 11,
+    "origine": "Quelle hauteur de tabouret pour un bar de 80 cm ?",
+    "domaine": "lafabriqueabois.com"
+   },
+   {
+    "q": "Quelle hauteur de chaise pour table de 93 cm ?",
+    "rang": 12,
+    "origine": "Quelle hauteur de tabouret pour un bar de 80 cm ?",
+    "domaine": "you.fr"
+   },
+   {
+    "q": "Quelle est la hauteur de tabouret idéale pour une table de 90 cm ?",
+    "rang": 13,
+    "origine": "Quelle hauteur de tabouret pour un bar de 95 cm ?",
+    "domaine": "4-pieds.com"
+   },
+   {
+    "q": "Quelle est la hauteur d'un îlot central de cuisine ?",
+    "rang": 14,
+    "origine": "Quelle hauteur de tabouret pour un bar de 95 cm ?",
+    "domaine": "lafabriqueabois.com"
+   },
+   {
+    "q": "Quelle hauteur de chaise est adaptée à une table de 85 cm ?",
+    "rang": 15,
+    "origine": "Quelle hauteur de tabouret pour un bar de 95 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour un ilot de 92 cm ?",
+    "rang": 16,
+    "origine": "Quelle est la hauteur idéale d'un tabouret pour un îlot central ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour un bar de 88 cm ?",
+    "rang": 17,
+    "origine": "Quelle est la hauteur idéale d'un tabouret pour un îlot central ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle chaise haute pour îlot central ?",
+    "rang": 18,
+    "origine": "Quelle est la hauteur idéale d'un tabouret pour un îlot central ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelles sont les tendances cuisine pour la période 2026-2027 ?",
+    "rang": 19,
+    "origine": "Qu'est-ce qui remplace l'îlot de cuisine en 2026 ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment aménager une cuisine avec un îlot central ?",
+    "rang": 20,
+    "origine": "Qu'est-ce qui remplace l'îlot de cuisine en 2026 ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelles sont les 3 règles d'or qu'il faut respecter lors de la construction d'une cuisine ?",
+    "rang": 21,
+    "origine": "Qu'est-ce qui remplace l'îlot de cuisine en 2026 ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de chaise pour une table de 70 cm ?",
+    "rang": 22,
+    "origine": "Quelle hauteur de tabouret pour table de 100 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour une table de 105 cm ?",
+    "rang": 23,
+    "origine": "Quelles sont les dimensions standard d'un tabouret ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de tabouret de bar choisir pour une table de 90 cm de haut ?",
+    "rang": 24,
+    "origine": "Quelles sont les dimensions standard d'un tabouret ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur assise pour table 80 cm ?",
+    "rang": 25,
+    "origine": "Quelle est la hauteur idéale pour une table mange-debout dans une cuisine ?",
+    "domaine": null
+   },
+   {
+    "q": "C'est quoi un mange-debout ?",
+    "rang": 26,
+    "origine": "Quelle est la hauteur idéale pour une table mange-debout dans une cuisine ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je trouver une table de mange debout haute de 90 cm ?",
+    "rang": 27,
+    "origine": "Quelle est la hauteur idéale pour une table mange-debout dans une cuisine ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour un bar de 85 cm ?",
+    "rang": 28,
+    "origine": "Quelle hauteur de tabouret pour un bar de 110 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de tabouret de bar choisir ?",
+    "rang": 29,
+    "origine": "Quelle est la hauteur standard d'un comptoir de bar avec tabouret ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de tabouret choisir pour un bar de 110 cm de hauteur ?",
+    "rang": 30,
+    "origine": "Quelle est la hauteur standard d'un comptoir de bar avec tabouret ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment puis-je aménager un bar dans ma cuisine ?",
+    "rang": 31,
+    "origine": "Quelle est la hauteur standard d'un comptoir de bar avec tabouret ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour un plan de travail ?",
+    "rang": 32,
+    "origine": "Quelle hauteur de chaise pour table de 93 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je trouver une chaise pour table haute de 90 cm ?",
+    "rang": 33,
+    "origine": "Quelle hauteur de chaise pour table de 93 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de chaise pour table de 100 cm ?",
+    "rang": 34,
+    "origine": "Quelle est la hauteur de tabouret idéale pour une table de 90 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je trouver des tabourets de bar chez IKEA ?",
+    "rang": 35,
+    "origine": "Quelle est la hauteur de tabouret idéale pour une table de 90 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour un ilot de 90 cm ?",
+    "rang": 36,
+    "origine": "Quelle est la hauteur d'un îlot central de cuisine ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelles sont les dimensions standard d'un ilot central de cuisine ?",
+    "rang": 37,
+    "origine": "Quelle est la hauteur d'un îlot central de cuisine ?",
+    "domaine": null
+   }
+  ],
+  "assoc": [
+   "Hauteur assise chaise pour table 90 cm",
+   "Quelle hauteur tabouret pour bar 90 cm",
+   "Quelle hauteur de chaise pour table 80 cm",
+   "Tabouret hauteur 65",
+   "Quelle hauteur de chaise pour table 85 cm",
+   "Hauteur tabouret bar 110 cm",
+   "Tabouret de bar hauteur 65 cm",
+   "Quelle hauteur de chaise pour une table de 75 cm",
+   "Navigation par pages"
+  ],
+  "clics": 14,
+  "date": "2026-11-23T15:55:19.787Z"
+ },
+ "tabouret de bar 65 ou 75 cm": {
+  "paa": [
+   {
+    "q": "Quelle est la taille idéale d'un tabouret de bar ?",
+    "rang": 1,
+    "origine": "initiale",
+    "domaine": "delavelle-design.fr"
+   },
+   {
+    "q": "Quelle hauteur de table choisir pour un tabouret de 75 cm ?",
+    "rang": 2,
+    "origine": "initiale",
+    "domaine": "4-pieds.com"
+   },
+   {
+    "q": "Où puis-je acheter une chaise de bar de 65 cm de hauteur ?",
+    "rang": 3,
+    "origine": "initiale",
+    "domaine": "maisonpavane.com"
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour un bar de 90cm ?",
+    "rang": 4,
+    "origine": "initiale",
+    "domaine": "4-pieds.com"
+   },
+   {
+    "q": "Comment choisir ses tabourets de bar ?",
+    "rang": 5,
+    "origine": "Quelle est la taille idéale d'un tabouret de bar ?",
+    "domaine": "leroymerlin.fr"
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour un bar de 88 cm ?",
+    "rang": 6,
+    "origine": "Quelle est la taille idéale d'un tabouret de bar ?",
+    "domaine": "delavelle-design.fr"
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour un bar de 110 cm ?",
+    "rang": 7,
+    "origine": "Quelle hauteur de table choisir pour un tabouret de 75 cm ?",
+    "domaine": "jmf-mobilier.com"
+   },
+   {
+    "q": "Quelle hauteur de chaise pour une table de 77 cm de haut ?",
+    "rang": 8,
+    "origine": "Quelle hauteur de table choisir pour un tabouret de 75 cm ?",
+    "domaine": "amadeco.fr"
+   },
+   {
+    "q": "Quelle hauteur assise pour table 80 cm ?",
+    "rang": 9,
+    "origine": "Quelle hauteur de table choisir pour un tabouret de 75 cm ?",
+    "domaine": "addesign.fr"
+   },
+   {
+    "q": "Où puis-je trouver des tabourets de comptoir chez IKEA ?",
+    "rang": 10,
+    "origine": "Où puis-je acheter une chaise de bar de 65 cm de hauteur ?",
+    "domaine": "ikea.com"
+   },
+   {
+    "q": "Où puis-je trouver un tabouret de bar pas cher ?",
+    "rang": 11,
+    "origine": "Où puis-je acheter une chaise de bar de 65 cm de hauteur ?",
+    "domaine": "idmarket.com"
+   },
+   {
+    "q": "Où puis-je trouver des tabourets de bar chez Conforama ?",
+    "rang": 12,
+    "origine": "Où puis-je acheter une chaise de bar de 65 cm de hauteur ?",
+    "domaine": "conforama.fr"
+   },
+   {
+    "q": "Quelle est la bonne hauteur pour un tabouret de bar ?",
+    "rang": 13,
+    "origine": "Quelle hauteur de tabouret pour un bar de 90cm ?",
+    "domaine": "delavelle-design.fr"
+   },
+   {
+    "q": "Quelle est la hauteur standard d'un bar professionnel avec tabouret ?",
+    "rang": 14,
+    "origine": "Quelle hauteur de tabouret pour un bar de 90cm ?",
+    "domaine": "barcircus.com"
+   },
+   {
+    "q": "Où puis-je trouver une chaise pour table haute de 90 cm ?",
+    "rang": 15,
+    "origine": "Quelle hauteur de tabouret pour un bar de 90cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour un ilot de 90cm ?",
+    "rang": 16,
+    "origine": "Comment choisir ses tabourets de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment rehausser des tabourets de bar ?",
+    "rang": 17,
+    "origine": "Comment choisir ses tabourets de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de chaise pour table de 75 cm ?",
+    "rang": 18,
+    "origine": "Quelle hauteur de tabouret pour un bar de 88 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel tabouret de bar choisir ?",
+    "rang": 19,
+    "origine": "Quelle hauteur de tabouret pour un bar de 88 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de chaise pour table de 93 cm ?",
+    "rang": 20,
+    "origine": "Quelle hauteur de tabouret pour un bar de 88 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour un bar de 95 cm ?",
+    "rang": 21,
+    "origine": "Quelle hauteur de tabouret pour un bar de 110 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de chaise pour table 80 cm ?",
+    "rang": 22,
+    "origine": "Quelle hauteur de tabouret pour un bar de 110 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelles sont les dimensions standard d'un tabouret ?",
+    "rang": 23,
+    "origine": "Quelle hauteur de tabouret pour un bar de 110 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour une table de 110 cm ?",
+    "rang": 24,
+    "origine": "Quelle hauteur de chaise pour une table de 77 cm de haut ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la hauteur idéale des chaises pour une table bar ?",
+    "rang": 25,
+    "origine": "Quelle hauteur de chaise pour une table de 77 cm de haut ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la taille standard d'une personne assise ?",
+    "rang": 26,
+    "origine": "Quelle hauteur de chaise pour une table de 77 cm de haut ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de chaise pour table 77 cm ?",
+    "rang": 27,
+    "origine": "Quelle hauteur assise pour table 80 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la hauteur d'assise idéale pour une personne âgée ?",
+    "rang": 28,
+    "origine": "Quelle hauteur assise pour table 80 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Combien de personnes peuvent manger à une table de 200x100 cm ?",
+    "rang": 29,
+    "origine": "Quelle hauteur assise pour table 80 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je trouver un tabouret de bar blanc chez IKEA ?",
+    "rang": 30,
+    "origine": "Où puis-je trouver des tabourets de comptoir chez IKEA ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je trouver un tabouret de bar pliable ?",
+    "rang": 31,
+    "origine": "Où puis-je trouver des tabourets de comptoir chez IKEA ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je trouver un tabouret chez Brico Dépôt ?",
+    "rang": 32,
+    "origine": "Où puis-je trouver un tabouret de bar pas cher ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je trouver des tabourets de bar dans le magasin JYSK ?",
+    "rang": 33,
+    "origine": "Où puis-je trouver un tabouret de bar pas cher ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je trouver un tabouret Gifi ?",
+    "rang": 34,
+    "origine": "Où puis-je trouver des tabourets de bar chez Conforama ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment choisir un tabouret de bar ?",
+    "rang": 35,
+    "origine": "Où puis-je trouver des tabourets de bar chez Conforama ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de tabouret de bar choisir pour une table de 90 cm de haut ?",
+    "rang": 36,
+    "origine": "Quelle est la bonne hauteur pour un tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment rehausser un tabouret de bar ?",
+    "rang": 37,
+    "origine": "Quelle est la bonne hauteur pour un tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je trouver des tabourets de cuisine ?",
+    "rang": 38,
+    "origine": "Quelle est la bonne hauteur pour un tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la taille idéale pour un bar ?",
+    "rang": 39,
+    "origine": "Quelle est la hauteur standard d'un bar professionnel avec tabouret ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de tabouret choisir pour un bar de 110 cm de hauteur ?",
+    "rang": 40,
+    "origine": "Quelle est la hauteur standard d'un bar professionnel avec tabouret ?",
+    "domaine": null
+   }
+  ],
+  "assoc": [
+   "Tabouret de bar 75 cm IKEA",
+   "Tabouret de bar 75 cm maison du Monde",
+   "Sklum Tabouret 65 cm",
+   "Tabouret de bar 75 cm bois",
+   "Tabouret de bar 75 cm Conforama",
+   "Tabouret 65 cm maison du Monde",
+   "Navigation par pages"
+  ],
+  "clics": 14,
+  "date": "2026-11-23T15:56:05.145Z"
+ },
+ "comment choisir une chaise de bar": {
+  "paa": [
+   {
+    "q": "Quelle est la taille de chaise idéale pour un bar ?",
+    "rang": 1,
+    "origine": "initiale",
+    "domaine": "delavelle-design.fr"
+   },
+   {
+    "q": "Comment bien choisir une chaise ?",
+    "rang": 2,
+    "origine": "initiale",
+    "domaine": "maisonpavane.com"
+   },
+   {
+    "q": "Quelle hauteur pour une chaise bar de 90 cm ?",
+    "rang": 3,
+    "origine": "initiale",
+    "domaine": "4-pieds.com"
+   },
+   {
+    "q": "Comment savoir si une chaise est confortable ?",
+    "rang": 4,
+    "origine": "initiale",
+    "domaine": "novomeuble.com"
+   },
+   {
+    "q": "Comment choisir ses chaises de bar ?",
+    "rang": 5,
+    "origine": "Quelle est la taille de chaise idéale pour un bar ?",
+    "domaine": "leroymerlin.fr"
+   },
+   {
+    "q": "Où puis-je acheter une chaise de bar de 65 cm de hauteur ?",
+    "rang": 6,
+    "origine": "Quelle est la taille de chaise idéale pour un bar ?",
+    "domaine": "maisonpavane.com"
+   },
+   {
+    "q": "Quelles sont les chaises les plus confortables ?",
+    "rang": 7,
+    "origine": "Quelle hauteur pour une chaise bar de 90 cm ?",
+    "domaine": "ameublier.com"
+   },
+   {
+    "q": "Quelle est la chaise tendance du moment ?",
+    "rang": 8,
+    "origine": "Quelle hauteur pour une chaise bar de 90 cm ?",
+    "domaine": "rhinov.fr"
+   },
+   {
+    "q": "Quelle chaise pour ne pas avoir mal au dos ?",
+    "rang": 9,
+    "origine": "Quelle hauteur pour une chaise bar de 90 cm ?",
+    "domaine": "4-pieds.com"
+   },
+   {
+    "q": "Quelle hauteur de chaise pour bar 110 cm ?",
+    "rang": 10,
+    "origine": "Quelle hauteur pour une chaise bar de 90 cm ?",
+    "domaine": "drawer.fr"
+   },
+   {
+    "q": "Où puis-je trouver une chaise pour table haute de 90 cm ?",
+    "rang": 11,
+    "origine": "Quelle hauteur pour une chaise bar de 90 cm ?",
+    "domaine": "la-galette-de-chaise.fr"
+   },
+   {
+    "q": "Quelle hauteur de chaise est adaptée à une table de 85 cm ?",
+    "rang": 12,
+    "origine": "Quelle hauteur pour une chaise bar de 90 cm ?",
+    "domaine": "4-pieds.com"
+   },
+   {
+    "q": "Quelles sont les chaises tendance pour la salle à manger en 2026 ?",
+    "rang": 13,
+    "origine": "Comment savoir si une chaise est confortable ?",
+    "domaine": "gautier.fr"
+   },
+   {
+    "q": "Quelle chaise est très confortable ?",
+    "rang": 14,
+    "origine": "Comment savoir si une chaise est confortable ?",
+    "domaine": "ikea.com"
+   },
+   {
+    "q": "Quelle est la densité d'assise idéale pour une chaise confortable ?",
+    "rang": 15,
+    "origine": "Comment savoir si une chaise est confortable ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la taille d'une chaise de bar idéale ?",
+    "rang": 16,
+    "origine": "Comment choisir ses chaises de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Où acheter des chaises de qualité ?",
+    "rang": 17,
+    "origine": "Comment choisir ses chaises de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment rehausser des chaises de bar ?",
+    "rang": 18,
+    "origine": "Comment choisir ses chaises de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la meilleure chaise de bar ?",
+    "rang": 19,
+    "origine": "Où puis-je acheter une chaise de bar de 65 cm de hauteur ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel est le prix d'une chaise de bar ?",
+    "rang": 20,
+    "origine": "Où puis-je acheter une chaise de bar de 65 cm de hauteur ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment choisir sa chaise de bar ?",
+    "rang": 21,
+    "origine": "Où puis-je acheter une chaise de bar de 65 cm de hauteur ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la chaise la plus vendue au monde ?",
+    "rang": 22,
+    "origine": "Quelles sont les chaises les plus confortables ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la meilleure chaise pour le mal de dos ?",
+    "rang": 23,
+    "origine": "Quelles sont les chaises les plus confortables ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelles sont les chaises à la mode ?",
+    "rang": 24,
+    "origine": "Quelles sont les chaises les plus confortables ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle chaise en 2026 ?",
+    "rang": 25,
+    "origine": "Quelle est la chaise tendance du moment ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelles sont les chaises les plus solides ?",
+    "rang": 26,
+    "origine": "Quelle est la chaise tendance du moment ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle couleur de chaise choisir ?",
+    "rang": 27,
+    "origine": "Quelle est la chaise tendance du moment ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la meilleure chaise ergonomique en 2026 ?",
+    "rang": 28,
+    "origine": "Quelle chaise pour ne pas avoir mal au dos ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment bien s'asseoir pour ne pas avoir mal au dos ?",
+    "rang": 29,
+    "origine": "Quelle chaise pour ne pas avoir mal au dos ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la meilleure marque de chaise ergonomique ?",
+    "rang": 30,
+    "origine": "Quelle chaise pour ne pas avoir mal au dos ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la taille standard d'une chaise de bar ?",
+    "rang": 31,
+    "origine": "Quelle hauteur de chaise pour bar 110 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de chaise pour bar de 90 cm ?",
+    "rang": 32,
+    "origine": "Quelle hauteur de chaise pour bar 110 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour un bar de 100 cm ?",
+    "rang": 33,
+    "origine": "Où puis-je trouver une chaise pour table haute de 90 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je trouver des chaises de bar pivotants ?",
+    "rang": 34,
+    "origine": "Où puis-je trouver une chaise pour table haute de 90 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de chaise pour table 80 cm ?",
+    "rang": 35,
+    "origine": "Où puis-je trouver une chaise pour table haute de 90 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment choisir la hauteur des chaises ?",
+    "rang": 36,
+    "origine": "Quelle hauteur de chaise est adaptée à une table de 85 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je trouver une chaise de bar ?",
+    "rang": 37,
+    "origine": "Quelle hauteur de chaise est adaptée à une table de 85 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de chaise pour une table de 77 cm de haut ?",
+    "rang": 38,
+    "origine": "Quelle hauteur de chaise est adaptée à une table de 85 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelles sont les couleurs tendance pour la salle à manger en 2026 ?",
+    "rang": 39,
+    "origine": "Quelles sont les chaises tendance pour la salle à manger en 2026 ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelles sont les plus belles chaises de salle à manger ?",
+    "rang": 40,
+    "origine": "Quelles sont les chaises tendance pour la salle à manger en 2026 ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelles sont les tendances de mobilier de salon à éviter en 2026 ?",
+    "rang": 41,
+    "origine": "Quelles sont les chaises tendance pour la salle à manger en 2026 ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la chaise la plus confortable au monde ?",
+    "rang": 42,
+    "origine": "Quelle chaise est très confortable ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelles chaises ergonomiques IKEA sont disponibles ?",
+    "rang": 43,
+    "origine": "Quelle chaise est très confortable ?",
+    "domaine": null
+   }
+  ],
+  "assoc": [
+   "Hauteur chaise de bar pour îlot",
+   "Hauteur tabouret bar 110 cm",
+   "Chaise de bar hauteur 65 cm",
+   "Tabouret de bar",
+   "Chaise de bar IKEA",
+   "Lot de 2 Tabouret de bar Leroy Merlin",
+   "Tabouret Bar Leroy Merlin",
+   "Quelle hauteur tabouret pour bar 90 cm",
+   "Navigation par pages"
+  ],
+  "clics": 14,
+  "date": "2026-11-23T15:56:53.099Z"
+ },
+ "différence entre chaise de bar et tabouret de bar": {
+  "paa": [
+   {
+    "q": "Quelle est la différence entre une chaise et un tabouret ?",
+    "rang": 1,
+    "origine": "initiale",
+    "domaine": "dekoflix.com"
+   },
+   {
+    "q": "Quelle hauteur pour des chaises de bar ?",
+    "rang": 2,
+    "origine": "initiale",
+    "domaine": "leroymerlin.fr"
+   },
+   {
+    "q": "Comment choisir ses chaises de bar ?",
+    "rang": 3,
+    "origine": "initiale",
+    "domaine": "leroymerlin.fr"
+   },
+   {
+    "q": "Quelle est la différence entre siège et chaise ?",
+    "rang": 4,
+    "origine": "initiale",
+    "domaine": "fr.wikipedia.org"
+   },
+   {
+    "q": "Quel est un autre nom pour un tabouret ?",
+    "rang": 5,
+    "origine": "Quelle est la différence entre une chaise et un tabouret ?",
+    "domaine": "dictionnaire.lerobert.com"
+   },
+   {
+    "q": "Quel est le prix d'un tabouret de bar ?",
+    "rang": 6,
+    "origine": "Quelle est la différence entre une chaise et un tabouret ?",
+    "domaine": "ikea.com"
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour un bar de 95 cm ?",
+    "rang": 7,
+    "origine": "Quelle hauteur pour des chaises de bar ?",
+    "domaine": "4-pieds.com"
+   },
+   {
+    "q": "Où puis-je acheter une chaise de bar de 65 cm de hauteur ?",
+    "rang": 8,
+    "origine": "Quelle hauteur pour des chaises de bar ?",
+    "domaine": "maisonpavane.com"
+   },
+   {
+    "q": "Comment rehausser des chaises de bar ?",
+    "rang": 9,
+    "origine": "Quelle hauteur pour des chaises de bar ?",
+    "domaine": "4-pieds.com"
+   },
+   {
+    "q": "Où acheter des chaises de qualité ?",
+    "rang": 10,
+    "origine": "Comment choisir ses chaises de bar ?",
+    "domaine": "structube.com"
+   },
+   {
+    "q": "Quelles sont les dimensions d'une chaise de bar standard ?",
+    "rang": 11,
+    "origine": "Comment choisir ses chaises de bar ?",
+    "domaine": "chaisier.fr"
+   },
+   {
+    "q": "Comment puis-je refaire l'assise de ma chaise de bar ?",
+    "rang": 12,
+    "origine": "Comment choisir ses chaises de bar ?",
+    "domaine": "manomano.fr"
+   },
+   {
+    "q": "Quelle chaise est la plus confortable ?",
+    "rang": 13,
+    "origine": "Quelle est la différence entre siège et chaise ?",
+    "domaine": "diotti.com"
+   },
+   {
+    "q": "Quels sont les différents types de chaises ?",
+    "rang": 14,
+    "origine": "Quelle est la différence entre siège et chaise ?",
+    "domaine": "chaisier.fr"
+   },
+   {
+    "q": "Pourquoi dit-on chaise ?",
+    "rang": 15,
+    "origine": "Quelle est la différence entre siège et chaise ?",
+    "domaine": null
+   },
+   {
+    "q": "C'est quoi un tabouret ?",
+    "rang": 16,
+    "origine": "Quel est un autre nom pour un tabouret ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment s'appelle un tabouret à trois pieds ?",
+    "rang": 17,
+    "origine": "Quel est un autre nom pour un tabouret ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel est le synonyme de \"tabouret\" ?",
+    "rang": 18,
+    "origine": "Quel est un autre nom pour un tabouret ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je trouver des chaises de bar chez IKEA ?",
+    "rang": 19,
+    "origine": "Quel est le prix d'un tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de tabouret de bar choisir ?",
+    "rang": 20,
+    "origine": "Quel est le prix d'un tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je trouver une chaise de bar ?",
+    "rang": 21,
+    "origine": "Quel est le prix d'un tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelles sont les dimensions standard d'un tabouret ?",
+    "rang": 22,
+    "origine": "Quelle hauteur de tabouret pour un bar de 95 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je trouver une chaise pour table haute de 90 cm ?",
+    "rang": 23,
+    "origine": "Quelle hauteur de tabouret pour un bar de 95 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour un bar de 110 cm ?",
+    "rang": 24,
+    "origine": "Quelle hauteur de tabouret pour un bar de 95 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je trouver des tabourets de bar chez Conforama ?",
+    "rang": 25,
+    "origine": "Où puis-je acheter une chaise de bar de 65 cm de hauteur ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je trouver des tabourets de comptoir chez IKEA ?",
+    "rang": 26,
+    "origine": "Où puis-je acheter une chaise de bar de 65 cm de hauteur ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la taille standard d'une chaise de bar ?",
+    "rang": 27,
+    "origine": "Où puis-je acheter une chaise de bar de 65 cm de hauteur ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment rehausser des chaises trop basses ?",
+    "rang": 28,
+    "origine": "Comment rehausser des chaises de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur pour une chaise bar de 90 cm ?",
+    "rang": 29,
+    "origine": "Comment rehausser des chaises de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelles sont les chaises tendance pour 2026 ?",
+    "rang": 30,
+    "origine": "Où acheter des chaises de qualité ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la chaise la plus vendue au monde ?",
+    "rang": 31,
+    "origine": "Où acheter des chaises de qualité ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelles sont les chaises les plus solides ?",
+    "rang": 32,
+    "origine": "Où acheter des chaises de qualité ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la meilleure chaise de bar ?",
+    "rang": 33,
+    "origine": "Quelles sont les dimensions d'une chaise de bar standard ?",
+    "domaine": null
+   },
+   {
+    "q": "Combien coûte la refection d'une assise de chaise ?",
+    "rang": 34,
+    "origine": "Comment puis-je refaire l'assise de ma chaise de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur d'assise pour un tabouret de bar ?",
+    "rang": 35,
+    "origine": "Comment puis-je refaire l'assise de ma chaise de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je trouver un couvre-tabouret de bar ?",
+    "rang": 36,
+    "origine": "Comment puis-je refaire l'assise de ma chaise de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle chaise pour ne pas avoir mal au dos ?",
+    "rang": 37,
+    "origine": "Quelle chaise est la plus confortable ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la chaise tendance du moment ?",
+    "rang": 38,
+    "origine": "Quelle chaise est la plus confortable ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la meilleure chaise ergonomique en 2026 ?",
+    "rang": 39,
+    "origine": "Quelle chaise est la plus confortable ?",
+    "domaine": null
+   },
+   {
+    "q": "Où trouver des chaises de qualité ?",
+    "rang": 40,
+    "origine": "Quels sont les différents types de chaises ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelles sont les tendances pour les chaises de salle à manger en 2026 ?",
+    "rang": 41,
+    "origine": "Quels sont les différents types de chaises ?",
+    "domaine": null
+   },
+   {
+    "q": "Quels sont les fauteuils tendance pour 2026 ?",
+    "rang": 42,
+    "origine": "Quels sont les différents types de chaises ?",
+    "domaine": null
+   }
+  ],
+  "assoc": [],
+  "clics": 14,
+  "date": "2026-11-23T15:57:36.702Z"
+ }
+}
