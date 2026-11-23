@@ -35,7 +35,7 @@
     <p class="tdnp-tp-nom">{{ item.product.title | split: ' (' | first }}</p>
     <p class="tdnp-tp-cadeau">Cadeau offert</p>
   </div>
-  <div class="tdnp-tp-actions"><p class="tdnp-tp-prix">Offert</p></div>
+  <div class="tdnp-tp-actions"><p class="tdnp-tp-prix">{%- if item.variant.compare_at_price > 0 -%}<s>{{ item.variant.compare_at_price | money }}</s> {% endif -%}Offert</p></div>
 </li>
 {%- else -%}
 <li class="tdnp-tp-art" data-tdnp-ligne="{{ item.key }}">

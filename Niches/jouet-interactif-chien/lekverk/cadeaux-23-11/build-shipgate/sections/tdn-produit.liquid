@@ -107,17 +107,17 @@
               </li>
               <li class="tdn-cadeau" data-tdn-cadeau data-des="2">
                 <span class="tdn-cadeau__icone" aria-hidden="true"><img src="{{ 'tdn-cadeau-pochette.webp' | asset_url }}" alt="" width="120" height="120" loading="lazy"></span>
-                <strong>Pochette de rangement</strong>
+                <strong>Pochette de rangement</strong>{%- assign tdn_val = all_products['tildane-cadeau-pochette'].selected_or_first_available_variant.compare_at_price -%}{%- if tdn_val > 0 -%}<s class="tdn-cadeau__valeur">{{ tdn_val | money }}</s>{%- endif -%}
                 <small class="tdn-cadeau__oui">Offerte</small><small class="tdn-cadeau__non">dès 2 ardoises</small>
               </li>
               <li class="tdn-cadeau" data-tdn-cadeau data-des="2">
                 <span class="tdn-cadeau__icone" aria-hidden="true"><img src="{{ 'tdn-cadeau-dessin.webp' | asset_url }}" alt="" width="120" height="120" loading="lazy"></span>
-                <strong>Pack de dessin</strong>
+                <strong>Pack de dessin</strong>{%- assign tdn_val = all_products['tildane-cadeau-pack-dessin'].selected_or_first_available_variant.compare_at_price -%}{%- if tdn_val > 0 -%}<s class="tdn-cadeau__valeur">{{ tdn_val | money }}</s>{%- endif -%}
                 <small class="tdn-cadeau__oui">Offert</small><small class="tdn-cadeau__non">dès 2 ardoises</small>
               </li>
               <li class="tdn-cadeau" data-tdn-cadeau data-des="3">
                 <span class="tdn-cadeau__icone" aria-hidden="true"><img src="{{ 'tdn-cadeau-mystere.webp' | asset_url }}" alt="" width="120" height="120" loading="lazy"></span>
-                <strong>Cadeau mystère</strong>
+                <strong>Cadeau mystère</strong>{%- assign tdn_val = all_products['tildane-cadeau-mystere'].selected_or_first_available_variant.compare_at_price -%}{%- if tdn_val > 0 -%}<s class="tdn-cadeau__valeur">{{ tdn_val | money }}</s>{%- endif -%}
                 <small class="tdn-cadeau__oui">Offert</small><small class="tdn-cadeau__non">dès 3 ardoises</small>
               </li>
             </ul>
@@ -205,6 +205,7 @@
   .tdn-cadeau small{font-size:9.6px;line-height:1.2;font-weight:700}
   .tdn-cadeau__oui{display:none;padding:3px 8px;border-radius:999px;background:var(--tdn-ink);color:#fff;letter-spacing:.05em;text-transform:uppercase}
   .tdn-cadeau__non{color:#5F574C}
+  .tdn-cadeau__valeur{margin-top:-2px;color:#5F574C;font-size:10.5px;font-weight:700;text-decoration-thickness:1.5px}
   .tdn-cadeau.is-offert .tdn-cadeau__oui{display:inline-block}
   .tdn-cadeau.is-offert .tdn-cadeau__non{display:none}
   @media (max-width:420px){.tdn-cadeaux{padding:12px 8px}.tdn-cadeaux__liste{gap:6px}.tdn-cadeau strong{font-size:10.6px}.tdn-cadeau__icone{width:52px;height:52px}}
