@@ -1,0 +1,68 @@
+#!/usr/bin/env python3
+"""Tests de _Scripts/maquette_store.py (verifier + capturer).
+
+Lancer : python3 -m pytest _Scripts/test_maquette_store.py -q
+"""
+
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+import maquette_store as m  # noqa: E402
+
+SCRIPT = Path(m.__file__)
+
+
+def test_fautes_detectees():
+    assert "cadratin" in m.fautes("Livraison rapide — en 7 jours")
+    assert "avis ou note chiffrée" in m.fautes("4,8/5 sur 312 avis")
+    assert "fausse rareté" in m.fautes("Plus que 3 en stock")
+    assert "fausse urgence" in m.fautes("L'offre se termine dans 02:59")
+    assert "texte provisoire" in m.fautes("Lorem ipsum")
+    assert "texte provisoire" in m.fautes("{{prix}}")
+    assert "formule bannie" in m.fautes("Ce que nous ne savons pas encore")
+
+
+def test_texte_propre():
+    assert m.fautes("Plaid en laine, livré en 12 jours") == []
+
+
+def test_nom_capture():
+    assert m.nom_capture("produit", "telephone") == "produit-telephone.webp"
+
+
+def test_pages_attendues():
+    with tempfile.TemporaryDirectory() as d:
+        (Path(d) / "Accueil.dc.html").write_text("x")
+        p = m.pages_attendues(Path(d))
+        assert p["accueil"] == (Path(d) / "Accueil.dc.html", None)
+        for k in ("collection", "produit", "panier", "contenu"):
+            assert p[k] == (None, None)
+
+
+def test_verifier_page_absente_et_ligne():
+    with tempfile.TemporaryDirectory() as d:
+        (Path(d) / "Accueil.dc.html").write_text(
+            "<html><style>a{}</style>\n<p>Bon — texte</p><script>x='{{y}}'</script>")
+        r = subprocess.run([sys.executable, str(SCRIPT), "verifier", d],
+                           capture_output=True, text=True)
+        assert r.returncode == 1
+        assert "Panier.dc.html: page absente" in r.stdout
+        assert "Accueil.dc.html:2: cadratin" in r.stdout
+        assert "provisoire" not in r.stdout
+
+
+if __name__ == "__main__":  # pytest n'est pas installé dans ce vault : runner minimal
+    echecs = 0
+    for nom, f in sorted(globals().items()):
+        if nom.startswith("test_") and callable(f):
+            try:
+                f()
+                print(f"  ok   {nom}")
+            except Exception as e:  # noqa: BLE001
+                echecs += 1
+                print(f"  FAIL {nom} {e!r}")
+    sys.exit(1 if echecs else 0)
