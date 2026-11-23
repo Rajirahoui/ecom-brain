@@ -60,6 +60,16 @@ def publie_aujourdhui(articles: list[dict], jour: date, tz=None) -> bool:
     return False
 
 
+def typo_fr(html: str) -> str:
+    """Espace insécable avant « : ; ? ! » dans le texte (pas dans les balises ni le JSON-LD) :
+    sinon un « : » peut partir seul à la ligne dans un titre (vu le 23/11)."""
+    morceaux = re.split(r"(<script.*?</script>|<[^>]+>)", html, flags=re.S | re.I)
+    for i, m in enumerate(morceaux):
+        if not m.startswith("<"):
+            morceaux[i] = re.sub(r"[  ](?=[:;?!])", " ", m)
+    return "".join(morceaux)
+
+
 def _texte(h: str) -> str:
     return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", h)).strip()
 
@@ -214,7 +224,7 @@ def publier(dossier: Path) -> dict:
     sa = _sa()
     sa.assert_shop()
     meta = json.loads((dossier / "article.json").read_text(encoding="utf-8"))
-    corps = (dossier / "corps.html").read_text(encoding="utf-8")
+    corps = typo_fr((dossier / "corps.html").read_text(encoding="utf-8"))
     erreurs = lint(corps, meta["title"])
     if erreurs:
         raise SystemExit("LINT KO, rien publié :\n- " + "\n- ".join(erreurs))

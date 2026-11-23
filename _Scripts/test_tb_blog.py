@@ -131,3 +131,10 @@ def test_lint_refuse_les_styles_en_ligne():
 def test_lint_refuse_une_description_sous_le_produit():
     html = BON.replace('<p class="tb-produit-nom">A</p>', '<p class="tb-produit-nom">A</p><p>Assise à 65 cm.</p>')
     assert any("description" in e for e in b.lint(html, "Quelle hauteur de tabouret de bar choisir ?"))
+
+
+def test_typo_fr_espace_insecable_avant_la_ponctuation_double_hors_balises_et_script():
+    h = '<h2>Tabouret de bar : deux familles ?</h2><p>Oui ! Non ; peut-être.</p><script>{"a": "b ?"}</script>'
+    t = b.typo_fr(h)
+    assert "bar : deux familles ?" in t and "Oui !" in t and "Non ;" in t
+    assert '{"a": "b ?"}' in t
