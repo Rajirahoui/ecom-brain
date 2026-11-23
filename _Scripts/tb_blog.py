@@ -9,6 +9,7 @@ Commandes :
   python tb_blog.py suivant              -> la prochaine entrée de la file
   python tb_blog.py produits <handle>    -> produits ACTIFS d'une collection (titre, url, prix, image)
   python tb_blog.py lint <dossier>       -> contrôles du corps (corps.html) et du titre (article.json)
+  python tb_blog.py devinettes <dossier> -> textes masqués du jeu des devinettes dans <dossier>/devinettes/blog/
   python tb_blog.py publier <dossier>    -> lint, image, articleCreate publié, file mise à jour
 
 Un dossier d'article contient article.json (n, title, handle, summary, seo_title, seo_description,
@@ -248,6 +249,9 @@ def main(argv: list[str]) -> None:
                  json.loads((d / "article.json").read_text(encoding="utf-8"))["title"])
         sortie({"ok": not e, "erreurs": e})
         sys.exit(0 if not e else 1)
+    elif cmd == "devinettes":
+        d = Path(argv[1])
+        print(prep_devinettes((d / "corps.html").read_text(encoding="utf-8"), d / "devinettes"))
     elif cmd == "publier":
         sortie(publier(Path(argv[1])))
     else:
