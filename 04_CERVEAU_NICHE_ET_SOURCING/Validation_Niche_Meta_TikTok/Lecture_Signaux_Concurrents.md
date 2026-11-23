@@ -102,3 +102,25 @@ Signal composite recherché : **haut volume de pubs + forte croissance + dépens
 - [ ] Aucune courbe décroissante retenue.
 - [ ] Le marché est choisi avec sa contrainte légale et logistique vérifiée, pas seulement son CPM.
 - [ ] Les chiffres repris de la source sont marqués `asserted` et recalibrés sur nos propres données dès qu'elles existent.
+
+## 7. Sans TrendTrack (depuis le 2026-11-14)
+
+> [!check] Décision de Raji du 2026-11-23
+> TrendTrack n'est plus une source des campagnes Meta. Les deux sources de remplacement sont gratuites et publiques : l'Ad Library Meta et les best-sellers des boutiques Shopify trouvées. Cette section ne remplace pas les § 1 à 3 (critères et patterns de courbe) : elle dit seulement où lire les chiffres.
+
+**Ad Library Meta** (`facebook.com/ads/library`, publique, sans connexion)
+
+1. Filtrer sur le pays visé (France pour un marché FR), toutes catégories, ads actives.
+2. Chercher le produit par mot-clé, relever les annonceurs distincts. Pour chaque annonceur : le nombre d'ads actives sur ce produit, et parmi elles combien ont plus d'un mois (date de début affichée sur chaque ad). Les ads inactives se comptent à part si la bibliothèque les montre.
+3. Écrire dans `fiches.json` : `ads_actives`, `ads_plus_un_mois`, `ads_inactives` par annonceur dans `concurrents[]`, et la somme dans `mesures`, avec `sources` (outil `Ad Library Meta`, date du jour de lecture). Une ad de plus d'un mois est le signal de tenue ; une courbe sur 4 semaines n'est pas lisible ici, `courbe_4_semaines` reste `null` sauf relevé daté réel.
+
+**Best-sellers des boutiques trouvées**
+
+Pour chaque boutique Shopify repérée dans l'Ad Library : lire `/collections/all?sort_by=best-selling` **en HTML**, pas `products.json` (qui ne donne pas le classement des ventes). Le rang du produit dans cette page est le signal ; le noter avec la date.
+
+**Limites à écrire telles quelles**
+
+- Un captcha ou un blocage peut interdire l'Ad Library : le dire dans `Synthèse.md`, laisser les mesures à `null`, ne rien estimer. La première campagne Meta qui la lit valide la méthode.
+- Les comptes sont un instantané daté du jour de lecture, pas une série : ils ne remplacent pas la courbe de TrendTrack et ne donnent ni dépense ni chiffre d'affaires.
+- Le filtre pays change les comptes : toujours noter le pays lu.
+- Coût en crédits : nul.

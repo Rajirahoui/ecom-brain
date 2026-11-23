@@ -87,6 +87,10 @@ Recherches/
 2. **🔍 Candidates** — une ligne par niche, 21 colonnes. Les cellules **jaunes** se saisissent, les **grises** se calculent (prix de vente cible, PV HT, prix d'achat maximum, marge nette en euros et en %, coefficient).
 3. **⭐ Synthèse** — le classement, une phrase par niche, et la section « ce qui reste à vérifier ».
 
+**La Synthèse.md porte une ligne « Rentabilité » dans le tableau des retenus** (« Les trois retenus »), obligatoire depuis le 2026-11-22, avec la même écriture que la colonne du tableur (§ 9) pour que Cortex la colore : `✓` en vert, `✗` en rouge. Canal Google : le CAC prévu aux deux bornes contre le CAC max, par exemple `✓ Rentable à 2 % (CAC 20 € à 2 %, 80 € à 0,5 % ; CAC max 25 €)`. Canal Meta : le ROAS de point mort contre le seuil de 2 (décision de Raji du 2026-11-22), par exemple `✓ Rentable (ROAS point mort 1,43 ≤ 2)` ou `✗ Pas rentable (ROAS point mort 2,5 > 2)`. Une donnée manquante s'écrit `à calculer : <ce qui manque>`, jamais un chiffre supposé. La ligne se place juste sous « Coefficient » ; le chapeau « Verdict en une ligne » reprend le ✓ ou le ✗ du premier retenu.
+
+**`candidats.json`, le fichier lu par Cortex** : chaque dossier de campagne porte aussi `candidats.json`, écrit par `_Scripts/candidats_json.py` (jamais à la main) depuis `_donnees/rows.json` et `_donnees/fiches.json`, puis contrôlé par `verifier` : un chiffre sans outil ni date est refusé. Contrat et schéma : en-tête du script ; marche à suivre : [[04_CERVEAU_NICHE_ET_SOURCING/Recette recherche produit (Assistant)]].
+
 **Règle de saisie, la même que partout** : une colonne dont la donnée n'est pas relevée reste **vide**. Un tableur invite à remplir ses cases, c'est son principal danger.
 
 > [!check] Trois décisions de Raji du 2026-08-16 — la forme du tableau change
@@ -105,6 +109,82 @@ Recherches/
 
 | `2026-09-16 — Campagne 19 (objet compact à forte densité de valeur)` | l'**inverse du meuble** : un objet léger et cher, dont le prix ne soit pas fait de port | 19 | **0** | Le compact renverse le problème du meuble sans le résoudre : **lourd → pas d'arbitrage, léger → pas de panier**. `traceur gps` (27 100, SD 21, un spécialiste à DA 21 en 3ᵉ position devant Amazon) meurt à 92,99 € de médiane, sept euros sous le plancher ; `pistolet de massage` à 59,99 €. La seule ligne à passer la marge au seuil écrit, `cheminee ethanol` (achat HOMCOM 80,16 € contre 98,10 € d'achat max, 18 % sous la limite), tombe sur V7 : 3 600 en juin contre 74 000 en novembre. **Le seuil de marge a été arbitré ce jour-là** : la règle écrite (45-65 % net, coefficient ×2,5 à ×5,5) l'emporte sur le ×4 de la campagne 17. Et le verrou mesuré sur les deux campagnes est ailleurs : **36 têtes sur 115 meurent uniquement sur le plancher de volume de 15 000, dont 18 à difficulté ≤ 25 en intention transactionnelle.** |
 
+**Table à jour au 2026-11-23** (sortie de `python3 _Scripts/candidats_json.py lister`, à recoller à chaque nouvelle campagne ; la table du dessus garde le détail des enseignements, celle-ci compte les 29 dossiers lus ; `?` = canal non renseigné) :
+
+| Campagne | Canal | Candidats | Retenus | Écartés |
+|---|---|---|---|---|
+| Campagne 3 | google | 30 | 0 | 27 |
+| 2026-08-15 — Catégories sans hiérarchie de marque | ? | 0 | 0 | 0 |
+| 2026-08-15 — Équipement de marque grand public | google | 8 | 0 | 7 |
+| Campagne 4 | google | 30 | 0 | 25 |
+| Campagne 5 | google | 18 | 0 | 17 |
+| Campagne 6 | google | 97 | 0 | 87 |
+| Campagne 7 | google | 70 | 1 | 59 |
+| Campagne 10 | google | 0 | 0 | 0 |
+| Campagne 11 | google | 34 | 0 | 22 |
+| Campagne 8 | google | 10 | 2 | 8 |
+| Campagne 9 | google | 31 | 0 | 18 |
+| Campagne 12 | ? | 0 | 0 | 0 |
+| Campagne 13 | ? | 0 | 0 | 0 |
+| Campagne 14 | google | 23 | 0 | 21 |
+| Campagne 15 | google | 21 | 0 | 0 |
+| Campagne 16 | google | 34 | 0 | 23 |
+| Campagne 17 | ? | 0 | 0 | 0 |
+| Campagne 18 | google | 28 | 0 | 28 |
+| Campagne 19 | google | 19 | 0 | 19 |
+| Campagne 20 | ? | 0 | 0 | 0 |
+| Campagne 21 | google | 24 | 0 | 24 |
+| Campagne 22 | google | 44 | 0 | 32 |
+| Campagne 23 | double | 0 | 0 | 0 |
+| 2026-10-11 — Doudou-nounours et plaid | ? | 0 | 0 | 0 |
+| Campagne 24 | google | 8 | 1 | 4 |
+| Campagne 25 | google | 10 | 1 | 9 |
+| Campagne 26 | google | 13 | 2 | 11 |
+| Campagne 27 | meta | 12 | 2 | 9 |
+| Campagne 28 | meta | 16 | 4 | 5 |
+
 **Douze niches sont donc déjà mortes avec leur motif** : adoucisseur d'eau, sondeur pêche, télescope, détecteur de métaux, imprimante 3D, cave à vin, ruche, bureau assis-debout, poulailler, rangement d'atelier, aquariophilie, traitement de l'air. On n'y retourne pas sans donnée nouvelle. Motifs ligne à ligne dans le `Recherche.xlsx` de chaque campagne.
 
 **Ce que les deux campagnes disent ensemble sur la construction du vivier** : filtrer sur le prix sélectionne les catégories que les marques tiennent ; filtrer sur l'absence de marque sélectionne les catégories que la grande distribution importe en masse. La troisième voie n'a pas encore été essayée — les catégories que **personne n'importe en conteneur** : sur-mesure, configurable, vendu à la dimension ou au cahier des charges, accessoire de niche à faible volume unitaire.
+
+---
+
+## 9. Les colonnes de rentabilité, obligatoires depuis le 2026-11-22
+
+> [!check] Décision de Raji du 2026-11-22
+> Tout tableau de campagne porte, à droite, un bloc **calculé** qui rend le verdict économique en une lecture. Le client et lui ne lisent pas un calcul : ils lisent **une cellule verte ou rouge**. `_Scripts/build_recherche.py` l'ajoute d'office, selon la clé `"canal"` du JSON (`google` ou `meta`).
+
+**Saisies (cellules jaunes, vides tant que non relevées, jamais un 0 inventé)** : `CPC (UBERSUGGEST)` (canal Google, relevé dans le même appel que le volume, outil et date au commentaire) et `FRAIS VARIABLES HT` (port sortant, emballage, frais de paiement, provision retours, en euros par unité). `P. VENTE` (colonne E) se lit **TTC**, `P. ACHAT` (colonne D) se lit **coût d'achat livré**.
+
+**Canal Google** (méthode : `04_CERVEAU_NICHE_ET_SOURCING/Sourcing_et_Fournisseurs/Epreuve_Economique_Amont` § 3 et § 5 bis)
+
+| Colonne (grise) | Formule | Source |
+|---|---|---|
+| PV HT | `P. VENTE ÷ 1,2` | TVA française |
+| CONTRIBUTION | `PV HT − P. ACHAT − FRAIS VARIABLES` | § 2 |
+| CAC MAX | `CONTRIBUTION − 45 % × PV HT` | § 5 bis (marge avant publicité moins 45 % du PV HT) |
+| CAC PRÉVU à 0,5 % | `CPC ÷ 0,005` | § 2 et § 3, borne basse |
+| CAC PRÉVU à 2 % | `CPC ÷ 0,02` | § 2 et § 3, borne haute |
+| CONVERSION MINI | `CPC ÷ CAC MAX` | § 5 bis, à comparer au réel FR de 1 à 2,5 % |
+| RENTABILITÉ | voir ci-dessous | § 3 et § 5 bis |
+
+**Lecture de RENTABILITÉ**, dans cet ordre :
+- `✓ Rentable aux deux bornes` : CAC prévu à 0,5 % ≤ CAC max (GO économique).
+- `✓ Rentable à 2 %` : tient à 2 % mais pas à 0,5 % (Pari : le mot s'écrit dans la fiche).
+- `✗ Conversion mini > 2,5 %` : la conversion exigée dépasse le réel FR, la niche n'est pas lançable en payant.
+- `✗ Pas rentable` : échec aux deux bornes, ou CAC max nul ou négatif. Ce n'est pas un Stop : c'est l'étape leviers du § 3 de l'épreuve, qui rejoue le calcul en entier sur le panier obtenu. Une donnée approximative ne tue pas seule.
+- Case vide : le CPC, le prix d'achat ou les frais manquent. Rien ne se suppose.
+
+La marge nette visée est tenue à son plancher de 45 % (§ 5 de l'épreuve : 45 à 65 %). Un verdict vert à 45 % ne dit pas que 65 % est atteint.
+
+**Canal Meta** (méthode : `04_CERVEAU_NICHE_ET_SOURCING/Sourcing_et_Fournisseurs/Fiches_Calcul_Marges` (6) et (7), et la grille impulsion). Pas de CPC de mot-clé : le coût se lit en CPM et en taux d'accroche, que le tableur ne relève pas.
+
+| Colonne (grise) | Formule | Source |
+|---|---|---|
+| PV HT, CONTRIBUTION, CAC MAX | identiques au canal Google | idem |
+| ROAS DE POINT MORT | `PV HT ÷ CONTRIBUTION` | fiches calcul marges (7) |
+| RENTABILITÉ | `✓ Rentable (ROAS point mort ≤ 2)` si ROAS de point mort ≤ 2, sinon `✗ Pas rentable (ROAS point mort > 2)` (contribution nulle ou négative : ✗) ; case vide si une entrée manque | décision de Raji du 2026-11-22 |
+
+**Seuil Meta** : ROAS de point mort ≤ 2, décision de Raji du 2026-11-22. Il est codé dans `_Scripts/build_recherche.py` (`SEUIL_ROAS_META`). Le vault n'avait aucun seuil avant cette date ; le reporter aussi dans `05_CERVEAU_META_ADS/Strategies_Achat_Media/Regles_Scaling_et_Budgets` (champ `roas_min` du plan de lancement) reste à faire par le cerveau Meta.
+
+**Couleur** : vert pour `✓`, rouge pour `✗` (mise en forme conditionnelle sur la colonne RENTABILITÉ). `
