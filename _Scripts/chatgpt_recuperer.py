@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """Recupere le rendu d'un fil ChatGPT deja genere, sans regenerer.
 
-  python3 _Scripts/chatgpt_recuperer.py <dossier_sortie> <id_fil> [<id_fil> ...]
+  python3 _Scripts/chatgpt_recuperer.py [--port 9444] <dossier_sortie> <id_fil> [<id_fil> ...]
 
 Sert quand une generation a reussi mais que le script l'a crue perdue : c'est
 arrive le 2026-09-12, la detection filtrait sur naturalWidth alors qu'une fenetre
@@ -27,8 +27,8 @@ from chatgpt_img2img import Chat  # noqa: E402
 ATTENTE = 90
 
 
-def recuperer(fil, dossier):
-    chat = Chat()
+def recuperer(fil, dossier, port=9222):
+    chat = Chat(port)
     chat.cmd("Page.enable")
     chat.cmd("Page.navigate", url=f"https://chatgpt.com/c/{fil}")
     scene = None
@@ -52,11 +52,15 @@ def recuperer(fil, dossier):
 
 
 if __name__ == "__main__":
-    if len(sys.argv) < 3:
+    args = sys.argv[1:]
+    port = 9222
+    if args[:1] == ["--port"] and len(args) > 1:
+        port, args = int(args[1]), args[2:]
+    if len(args) < 2:
         raise SystemExit(__doc__)
-    dossier = sys.argv[1]
-    for fil in sys.argv[2:]:
+    dossier = args[0]
+    for fil in args[1:]:
         try:
-            print(recuperer(fil, dossier), flush=True)
+            print(recuperer(fil, dossier, port), flush=True)
         except Exception as exc:
             print(f"{fil[:8]} : ECHEC {type(exc).__name__} {exc}", flush=True)

@@ -2,7 +2,9 @@
 # -*- coding: utf-8 -*-
 """Pilote ChatGPT en img2img par CDP, sans playwright.
 
-  python3 _Scripts/chatgpt_img2img.py <ref_mise_en_scene> <ref_produit> <sortie.png> ["<consigne en plus>"]
+  python3 _Scripts/chatgpt_img2img.py <ref_mise_en_scene> <ref_produit> <sortie.png>
+      [--extra "<consigne en plus>"] [--port 9444] [--verrous verrous.txt] [--md5]
+  (ancienne forme gardee : un 4e positionnel = --extra)
 
 Ni playwright-core ni le playwright Python ne sont installes sur ce poste : on
 parle CDP en stdlib, avec le client websocket de cdp_headless.py. Le navigateur
@@ -25,7 +27,9 @@ Selecteurs releves le 2026-08-30, a recapturer s'ils bougent :
   champ de fichiers   #upload-photos, sinon input[type=file][accept^="image"]
   generation en cours [data-testid="stop-button"]
 """
+import argparse
 import base64
+import hashlib
 import json
 import sys
 import time
@@ -51,12 +55,18 @@ ATTENTE_MAX = 900
 
 CONSIGNE = """Use ONLY the two images I just attached.
 Image 1 = staging reference: reproduce its composition, camera angle, lighting, mood and background exactly.
-Image 2 = the product: keep it EXACTLY identical, shape, rope colour, fibre texture, proportions, material, finish. Do not redesign it. The rope colour and fibre of image 2 are what must appear.
+Image 2 = the product: keep it EXACTLY identical, shape, proportions, material, finish. Do not redesign it.
+{verrous}
 Replace the product of image 1 by the product of image 2.
 Remove any brand name, logo, watermark or text coming from either image.
-No people in frame, neither men nor women.
+No women in frame. A man may appear only as a model, never presented as a customer or reviewer.
 Photorealistic, 4K, square 1:1.
 {extra}"""
+
+
+def consigne(extra="", verrous=""):
+    """Texte envoye a ChatGPT. `verrous` (palette, matiere, typo propres a la niche) passe avant `extra`."""
+    return CONSIGNE.format(verrous=verrous.strip(), extra=extra)
 
 
 def onglet_chatgpt(port=PORT):
@@ -74,6 +84,7 @@ def onglet_chatgpt(port=PORT):
 
 class Chat:
     def __init__(self, port=PORT):
+        self.port = port
         self.ws = WS(onglet_chatgpt(port)["webSocketDebuggerUrl"])
         self.id = 0
         # NI DOM.enable NI Runtime.enable : les commandes qu'on utilise marchent
@@ -347,7 +358,7 @@ class Chat:
             # Une connexion courte par sondage, jamais l'attente sur la connexion
             # d'envoi (voir la memoire websocket CDP). Et on la FERME : sans close, des centaines de sockets restaient
             # ouvertes et la suivante restait pendue a la poignee de main.
-            sonde = Chat()
+            sonde = Chat(self.port)
             try:
                 n = sonde.compte_rendus()
             finally:
@@ -410,15 +421,29 @@ class Chat:
         return d["w"], d["h"], d["alt"]
 
 
+def parse_args(argv):
+    ap = argparse.ArgumentParser(description="ChatGPT img2img par CDP")
+    ap.add_argument("ref_scene")
+    ap.add_argument("ref_produit")
+    ap.add_argument("sortie")
+    ap.add_argument("extra_pos", nargs="?", default=None, help="ancienne forme : consigne en plus")
+    ap.add_argument("--extra", default=None)
+    ap.add_argument("--port", type=int, default=PORT)
+    ap.add_argument("--verrous", default=None, help="fichier texte ajoute a la consigne")
+    ap.add_argument("--md5", action="store_true")
+    a = ap.parse_args(argv)
+    a.extra = a.extra if a.extra is not None else (a.extra_pos or "")
+    return a
+
+
 def main():
-    if len(sys.argv) < 4:
-        raise SystemExit(__doc__)
-    ref_scene, ref_produit, sortie = sys.argv[1], sys.argv[2], sys.argv[3]
-    extra = sys.argv[4] if len(sys.argv) > 4 else ""
+    a = parse_args(sys.argv[1:])
+    ref_scene, ref_produit, sortie, extra = a.ref_scene, a.ref_produit, a.sortie, a.extra
+    verrous = Path(a.verrous).read_text(encoding="utf-8") if a.verrous else ""
     for p in (ref_scene, ref_produit):
         if not Path(p).exists():
             raise SystemExit(f"reference absente : {p}")
-    chat = Chat()
+    chat = Chat(a.port)
     if not chat.connecte():
         raise SystemExit("session ChatGPT fermee sur le profil de debug : se connecter a la main")
     chat.fil_neuf()
@@ -427,15 +452,17 @@ def main():
     # faisait 1 aussi, et l'attente tournait 30 min sur une image deja faite.
     avant = 0
     chat.joindre([ref_scene, ref_produit])
-    chat.ecrire(CONSIGNE.format(extra=extra))
+    chat.ecrire(consigne(extra, verrous))
     chat.envoyer()
     chat.attendre(avant)
     # Connexion neuve pour telecharger : le 12/10, la longue attente avait
     # use la premiere, et le toDataURL est mort en ConnectionResetError avec
     # l'image deja generee dans le fil.
-    chat = Chat()
+    chat = Chat(a.port)
     w, h, alt = chat.dernier_rendu(sortie)
     print(f"{sortie}  {w}x{h}  alt={alt!r}")
+    if a.md5:
+        print(hashlib.md5(Path(sortie).read_bytes()).hexdigest())
 
 
 if __name__ == "__main__":
