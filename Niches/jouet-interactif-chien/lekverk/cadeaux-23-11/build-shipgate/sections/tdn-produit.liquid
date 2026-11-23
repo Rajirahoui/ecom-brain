@@ -59,7 +59,7 @@
       {%- form 'product', product, id: 'tdn-achat', class: 'tdn-form', data-tdn-form: '' -%}
         <input type="hidden" name="id" value="{{ v1.id }}" data-tdn-id>
         <input type="hidden" name="quantity" value="1" data-tdn-qte>
-        <div class="tdn-offre__tete"><strong>{{ s.offre_titre }}</strong><span>{{ s.offre_texte }}</span><p class="tdn-offre__fin tdn-offre__fin--cadeaux" data-tdn-cadeaux-fin hidden>{{ s.cadeaux_decompte_texte | default: "L'offre cadeaux se termine dans" }} <em><b data-c="m">{{ s.cadeaux_minutes | default: 14 }}</b> min <b data-c="s">00</b> s</em></p><p class="tdn-offre__fin" data-tdn-offre-fin hidden>L'offre se termine dans <em><b data-u="j">00</b>j <b data-u="h">00</b>h <b data-u="m">00</b>m <b data-u="s">00</b>s</em></p></div>
+        <div class="tdn-offre__tete"><div class="tdn-offre__cadeaux" data-tdn-tete-cadeaux><strong class="tdn-offre__urgence">{{ s.cadeaux_decompte_texte | default: "Vos cadeaux offerts expirent" }} <em data-tdn-cadeaux-fin>dans <b data-c="m">{{ s.cadeaux_minutes | default: 14 }}</b>:<b data-c="s">00</b></em></strong>{%- if s.cadeaux_decompte_sous != blank -%}<span>{{ s.cadeaux_decompte_sous }}</span>{%- endif -%}</div><div data-tdn-tete-bf hidden><strong>{{ s.offre_titre }}</strong><p class="tdn-offre__fin" data-tdn-offre-fin hidden>L'offre se termine dans <em><b data-u="j">00</b>j <b data-u="h">00</b>h <b data-u="m">00</b>m <b data-u="s">00</b>s</em></p></div></div>
         <fieldset class="tdn-paliers">
           <legend class="visually-hidden">{{ s.offre_titre }}</legend>
           {%- for b in section.blocks -%}
@@ -241,6 +241,7 @@
   (function () {
     var bf = document.querySelector('[data-tdn-offre-fin]'), cl = document.querySelector('[data-tdn-cadeaux-fin]');
     var bloc = document.querySelector('[data-tdn-cadeaux-bloc]'), h = document.querySelector('[data-tdn-decompte]');
+    var teteC = document.querySelector('[data-tdn-tete-cadeaux]'), teteBF = document.querySelector('[data-tdn-tete-bf]');
     var finBF = h && h.dataset.fin ? new Date(h.dataset.fin).getTime() : NaN, CLE = 'tdnCadeauxReste', reste = NaN;
     if (bloc) {
       try {
@@ -261,7 +262,9 @@
       }
       var finis = !isNaN(reste) && reste <= 0, cadeaux = !isNaN(reste) && reste > 0, rc = Math.ceil(reste / 1000);
       if (bloc) bloc.hidden = finis;
-      if (cl) { cl.hidden = !cadeaux; if (cadeaux) { uc.m.textContent = deux(Math.floor(rc / 60)); uc.s.textContent = deux(rc % 60); } }
+      if (cl && cadeaux) { uc.m.textContent = deux(Math.floor(rc / 60)); uc.s.textContent = deux(rc % 60); }
+      if (teteC) teteC.hidden = !cadeaux;
+      if (teteBF) teteBF.hidden = cadeaux;
       if (finis && !prevenu) { prevenu = true; if (window.tdnPanierSynchro) window.tdnPanierSynchro(); }
       var rb = Math.floor((finBF - maintenant) / 1000), montreBF = !!bf && !isNaN(finBF) && rb > 0 && !cadeaux;
       if (bf) { bf.hidden = !montreBF; if (montreBF) { ub.j.textContent = deux(Math.floor(rb / 86400)); ub.h.textContent = deux(Math.floor(rb % 86400 / 3600)); ub.m.textContent = deux(Math.floor(rb % 3600 / 60)); ub.s.textContent = deux(rb % 60); } }
@@ -272,7 +275,11 @@
 </script>
 <style>
   .tdn-offre__fin{display:flex;align-items:center;flex-wrap:wrap;gap:6px 8px;margin:10px 0 0;font-size:12.5px;line-height:1.3;font-weight:800;letter-spacing:.02em}
-  .tdn-offre__fin[hidden],.tdn-cadeaux[hidden]{display:none}
+  .tdn-offre__fin[hidden],.tdn-cadeaux[hidden],.tdn-offre__tete [hidden]{display:none}
+  .tdn-offre__urgence{display:flex!important;flex-wrap:wrap;align-items:center;gap:6px 8px;font-size:19px!important;line-height:1.2!important}
+  .tdn-offre__urgence em{display:inline-flex;align-items:center;gap:4px;font-style:normal;font-size:19px;font-weight:900;white-space:nowrap}
+  .tdn-offre__urgence b{display:inline-block;min-width:34px;padding:3px 5px;border-radius:7px;background:var(--tdn-ink);color:#fff;text-align:center;font-variant-numeric:tabular-nums}
+  .tdn-offre__tete [data-tdn-tete-bf] .tdn-offre__fin{margin-top:8px}
   .tdn-offre__fin em{font-style:normal;white-space:nowrap;font-size:11px;font-weight:700}
   .tdn-offre__fin b{display:inline-block;min-width:25px;margin-left:2px;padding:2px 4px;border-radius:6px;background:var(--tdn-ink);color:#fff;font-size:12.5px;font-weight:800;text-align:center;font-variant-numeric:tabular-nums}
 </style>
@@ -290,7 +297,8 @@
     { "type": "inline_richtext", "id": "noel_texte", "label": "Urgence Noël : phrase au-dessus du bouton (vide = masquée)" },
     { "type": "text", "id": "noel_debut", "label": "Urgence Noël : premier jour affiché (AAAA-MM-JJ)" },
     { "type": "number", "id": "cadeaux_minutes", "label": "Offre cadeaux : minutes par client", "default": 14, "info": "Temps passé sur la fiche, par client. Pause quand il ouvre le panier ou quitte la fiche ; ne repart jamais à zéro. À zéro, il perd les cadeaux pour de bon." },
-    { "type": "text", "id": "cadeaux_decompte_texte", "label": "Offre cadeaux : texte du décompte", "default": "L'offre cadeaux se termine dans" },
+    { "type": "text", "id": "cadeaux_decompte_texte", "label": "Offre cadeaux : titre au-dessus des formules (suivi de « dans 13:52 »)", "default": "Vos cadeaux offerts expirent" },
+    { "type": "text", "id": "cadeaux_decompte_sous", "label": "Offre cadeaux : phrase sous le titre", "default": "Commandez avant la fin du décompte pour les recevoir avec vos ardoises." },
     { "type": "text", "id": "cadeaux_titre", "label": "Cadeaux offerts : titre du bloc (vide = bloc masqué)", "default": "Cadeaux offerts avec votre commande", "info": "Les cadeaux sont ajoutés au panier selon le nombre d'ardoises (assets/tdnp-panier.js)." },
     { "type": "text", "id": "stock_texte", "label": "Ligne stock au-dessus du bouton (vide = masquée)" },
     { "type": "text", "id": "noel_fin", "label": "Urgence Noël : dernier jour affiché (AAAA-MM-JJ)", "info": "La phrase disparaît seule le lendemain." },
