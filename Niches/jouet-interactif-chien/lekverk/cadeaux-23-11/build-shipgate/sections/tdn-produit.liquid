@@ -33,7 +33,7 @@
     <div class="tdn-info">
       {%- if s.kicker != blank -%}<p class="tdn-kicker">{{ s.kicker }}</p>{%- endif -%}
       <h1>{{ product.title }}</h1>
-      <a class="tdn-note" href="#avis-tildane" aria-label="4,8 sur 5, 180 avis : voir les avis"><span class="tdn-note__etoiles" aria-hidden="true"><svg viewBox="0 0 20 20"><rect width="20" height="20" fill="currentColor"/><path d="M10 3.2l2 4.6 5 .4-3.8 3.3 1.2 4.9L10 13.8l-4.4 2.6 1.2-4.9L3 8.2l5-.4z" fill="#fff"/></svg><svg viewBox="0 0 20 20"><rect width="20" height="20" fill="currentColor"/><path d="M10 3.2l2 4.6 5 .4-3.8 3.3 1.2 4.9L10 13.8l-4.4 2.6 1.2-4.9L3 8.2l5-.4z" fill="#fff"/></svg><svg viewBox="0 0 20 20"><rect width="20" height="20" fill="currentColor"/><path d="M10 3.2l2 4.6 5 .4-3.8 3.3 1.2 4.9L10 13.8l-4.4 2.6 1.2-4.9L3 8.2l5-.4z" fill="#fff"/></svg><svg viewBox="0 0 20 20"><rect width="20" height="20" fill="currentColor"/><path d="M10 3.2l2 4.6 5 .4-3.8 3.3 1.2 4.9L10 13.8l-4.4 2.6 1.2-4.9L3 8.2l5-.4z" fill="#fff"/></svg><svg viewBox="0 0 20 20"><rect width="20" height="20" fill="currentColor"/><path d="M10 3.2l2 4.6 5 .4-3.8 3.3 1.2 4.9L10 13.8l-4.4 2.6 1.2-4.9L3 8.2l5-.4z" fill="#fff"/></svg></span><span class="tdn-note__txt"><strong>4,8/5</strong><i aria-hidden="true">-</i><span>180 avis</span></span></a>
+      <a class="tdn-note" href="#avis-tildane" aria-label="4,8 sur 5, 180 avis vérifiés : voir les avis"><span class="tdn-note__etoiles" aria-hidden="true"><svg viewBox="0 0 20 20"><rect width="20" height="20" fill="currentColor"/><path d="M10 3.2l2 4.6 5 .4-3.8 3.3 1.2 4.9L10 13.8l-4.4 2.6 1.2-4.9L3 8.2l5-.4z" fill="#fff"/></svg><svg viewBox="0 0 20 20"><rect width="20" height="20" fill="currentColor"/><path d="M10 3.2l2 4.6 5 .4-3.8 3.3 1.2 4.9L10 13.8l-4.4 2.6 1.2-4.9L3 8.2l5-.4z" fill="#fff"/></svg><svg viewBox="0 0 20 20"><rect width="20" height="20" fill="currentColor"/><path d="M10 3.2l2 4.6 5 .4-3.8 3.3 1.2 4.9L10 13.8l-4.4 2.6 1.2-4.9L3 8.2l5-.4z" fill="#fff"/></svg><svg viewBox="0 0 20 20"><rect width="20" height="20" fill="currentColor"/><path d="M10 3.2l2 4.6 5 .4-3.8 3.3 1.2 4.9L10 13.8l-4.4 2.6 1.2-4.9L3 8.2l5-.4z" fill="#fff"/></svg><svg viewBox="0 0 20 20"><rect width="20" height="20" fill="currentColor"/><path d="M10 3.2l2 4.6 5 .4-3.8 3.3 1.2 4.9L10 13.8l-4.4 2.6 1.2-4.9L3 8.2l5-.4z" fill="#fff"/></svg></span><span class="tdn-note__txt"><strong>4,8/5</strong><i aria-hidden="true">-</i><span>180 avis vérifiés</span></span></a>
       <div class="tdn-prix">
         {%- liquid
           # Sans prix comparé, le prix affiché = prix - remise du palier 1 (remise automatique Shopify, Raji 17/11)
@@ -211,9 +211,11 @@
   @media (max-width:420px){.tdn-cadeaux{padding:12px 8px}.tdn-cadeaux__liste{gap:6px}.tdn-cadeau strong{font-size:10.6px}.tdn-cadeau__icone{width:52px;height:52px}}
   .tdn-noel svg{flex:0 0 auto;width:22px;height:22px}
   .tdn-noel strong{font-weight:800;white-space:nowrap}
-  .tdn-note{display:inline-flex;align-items:center;gap:9px;margin:2px 0 14px;color:#171717;text-decoration:none;font-size:15px;line-height:1}
-  .tdn-note__etoiles{display:inline-flex;gap:1px;color:#315e49}
-  .tdn-note__etoiles svg{display:block;width:15px;height:15px}
+  .tdn-note{display:inline-flex;align-items:center;flex-wrap:wrap;gap:6px 10px;margin:12px 0 4px;color:#171717;text-decoration:none;font-size:16px;line-height:1.1}
+  .tdn-note__etoiles{display:inline-flex;gap:2px;color:#315e49}
+  .tdn-note__etoiles svg{display:block;width:21px;height:21px}
+  .tdn-pdp .tdn-info h1{font-size:clamp(28px,3vw,38px);line-height:1.08}
+  @media (max-width:749px){.tdn-pdp .tdn-info h1{font-size:28px}.tdn-note{font-size:15px}.tdn-note__etoiles svg{width:20px;height:20px}}
   .tdn-note__txt{display:inline-flex;align-items:center;gap:6px}
   .tdn-note__txt strong{font-weight:700}
   .tdn-note__txt i{font-style:normal}
