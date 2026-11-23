@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "campagne": {
+    "numero": 12,
+    "dossier": "2026-08-22 — Campagne 12 (émotionnel, grille stricte)",
+    "date": "2026-08-22",
+    "titre": "Campagne 12 (émotionnel, grille stricte)",
+    "canal": null,
+    "canal_source": "deduit",
+    "marche": null,
+    "converti": true,
+    "raison": "Recherche.xlsx absent"
+  },
+  "candidats": []
+}

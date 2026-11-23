@@ -1,0 +1,402 @@
+{
+  "schema": 1,
+  "campagne": {
+    "numero": 24,
+    "dossier": "2026-10-14 - Campagne 24 (déco intérieure × Google Ads)",
+    "date": "2026-10-14",
+    "titre": "Campagne 24 (déco intérieure × Google Ads)",
+    "canal": "google",
+    "canal_source": "deduit",
+    "marche": null,
+    "converti": true
+  },
+  "candidats": [
+    {
+      "id": "plafonnier-suspension-led-design-tier-verre-laiton-pierre",
+      "nom": "Plafonnier / suspension LED design (tier verre, laiton, pierre)",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "retenu",
+      "rang": null,
+      "raison": null,
+      "mesures": {
+        "volume_fr": null,
+        "cpc": 0.53,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 106.0,
+        "cac_prevu_2": 26.5,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-10-14",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "applique-murale-design",
+      "nom": "Applique murale design",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "reserve",
+      "rang": null,
+      "raison": "Panier unitaire sous 200 € : vit en collection et en pack, pas en tête Ads seule.",
+      "mesures": {
+        "volume_fr": null,
+        "cpc": 0.68,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": 52.99,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 136.0,
+        "cac_prevu_2": 34.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-10-14",
+          "approximatif": true
+        },
+        "cout_livre": {
+          "outil": "classeur",
+          "date": "2026-10-14",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "suspension-luminaire",
+      "nom": "Suspension luminaire",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "a_mesurer",
+      "rang": null,
+      "raison": "COLLECTION, pas tête",
+      "mesures": {
+        "volume_fr": null,
+        "cpc": 0.57,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": 31.59,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 114.0,
+        "cac_prevu_2": 28.5,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-10-14",
+          "approximatif": true
+        },
+        "cout_livre": {
+          "outil": "classeur",
+          "date": "2026-10-14",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "lampadaire",
+      "nom": "Lampadaire",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "SERP tenue par les enseignes ; colis long et lourd.",
+      "mesures": {
+        "volume_fr": 49500.0,
+        "cpc": 0.44,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 88.0,
+        "cac_prevu_2": 22.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-10-14",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-10-14",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "lustre",
+      "nom": "Lustre",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Intention Informational, quel que soit le volume.",
+      "mesures": {
+        "volume_fr": 40500.0,
+        "cpc": 0.37,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 74.0,
+        "cac_prevu_2": 18.5,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-10-14",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-10-14",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "miroir-mural",
+      "nom": "Miroir mural",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "a_mesurer",
+      "rang": null,
+      "raison": "PRESSENTIE, non instruite",
+      "mesures": {
+        "volume_fr": 18100.0,
+        "cpc": 0.31,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 62.0,
+        "cac_prevu_2": 15.5,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-10-14",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-10-14",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "tapis-berbere",
+      "nom": "Tapis berbère",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "V1 : tête sous 15 000 ; panier des nichés sous 100 €.",
+      "mesures": {
+        "volume_fr": 12100.0,
+        "cpc": 0.59,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 118.0,
+        "cac_prevu_2": 29.5,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-10-14",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-10-14",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "decoration-murale-metal",
+      "nom": "Décoration murale métal",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "V1 : 480 recherches/mois.",
+      "mesures": {
+        "volume_fr": 480.0,
+        "cpc": 0.38,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 76.0,
+        "cac_prevu_2": 19.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-10-14",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-10-14",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    }
+  ]
+}

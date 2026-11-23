@@ -1,0 +1,1746 @@
+{
+  "schema": 1,
+  "campagne": {
+    "numero": 11,
+    "dossier": "2026-08-21 — Campagne 11 (profil inerte × preuve Google Ads)",
+    "date": "2026-08-21",
+    "titre": "Campagne 11 (profil inerte × preuve Google Ads)",
+    "canal": "google",
+    "canal_source": "deduit",
+    "marche": null,
+    "converti": true
+  },
+  "candidats": [
+    {
+      "id": "pieds-de-table-metal-epingle-x-u-design",
+      "nom": "Pieds de table métal (épingle/X/U/design)",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "retenu",
+      "rang": null,
+      "raison": null,
+      "mesures": {
+        "volume_fr": 14800.0,
+        "cpc": 0.6,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 90.0,
+        "cout_livre": 20.0,
+        "coefficient": 4.5,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 75.0,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 120.0,
+        "cac_prevu_2": 30.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        },
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        },
+        "cout_livre": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "futon-japonais-tatami",
+      "nom": "Futon japonais (+ tatami)",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "retenu",
+      "rang": null,
+      "raison": null,
+      "mesures": {
+        "volume_fr": 27100.0,
+        "cpc": 0.6,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 159.0,
+        "cout_livre": 45.0,
+        "coefficient": 3.53,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 132.5,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 120.0,
+        "cac_prevu_2": 30.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        },
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        },
+        "cout_livre": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "panneaux-acoustiques-tasseaux-bois",
+      "nom": "Panneaux acoustiques tasseaux bois",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "retenu",
+      "rang": null,
+      "raison": null,
+      "mesures": {
+        "volume_fr": 22200.0,
+        "cpc": 0.83,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 89.0,
+        "cout_livre": 28.0,
+        "coefficient": 3.18,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 74.17,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 166.0,
+        "cac_prevu_2": 41.5,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        },
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        },
+        "cout_livre": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "kit-beton-cire-10-m2",
+      "nom": "Kit béton ciré 10 m²",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "a_mesurer",
+      "rang": null,
+      "raison": "En réserve",
+      "mesures": {
+        "volume_fr": 33100.0,
+        "cpc": 3.64,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 290.0,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 241.67,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 728.0,
+        "cac_prevu_2": 182.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        },
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "kit-moulure-murale-pret-a-poser",
+      "nom": "Kit moulure murale prêt-à-poser",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "a_mesurer",
+      "rang": null,
+      "raison": "En réserve",
+      "mesures": {
+        "volume_fr": 22200.0,
+        "cpc": 0.32,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 149.0,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 124.17,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 64.0,
+        "cac_prevu_2": 16.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        },
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "paroi-de-douche-italienne",
+      "nom": "Paroi de douche italienne",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "a_mesurer",
+      "rang": null,
+      "raison": "En réserve",
+      "mesures": {
+        "volume_fr": 40500.0,
+        "cpc": 0.51,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 102.0,
+        "cac_prevu_2": 25.5,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "porte-coulissante-interieure",
+      "nom": "Porte coulissante intérieure",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "a_mesurer",
+      "rang": null,
+      "raison": "En réserve",
+      "mesures": {
+        "volume_fr": 60500.0,
+        "cpc": 0.27,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 54.0,
+        "cac_prevu_2": 13.5,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "extincteur-maison",
+      "nom": "Extincteur maison",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "a_mesurer",
+      "rang": null,
+      "raison": "En réserve",
+      "mesures": {
+        "volume_fr": 33100.0,
+        "cpc": 1.43,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 286.0,
+        "cac_prevu_2": 71.5,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "panneau-japonais-rideau-coulissant",
+      "nom": "Panneau japonais (rideau coulissant)",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "a_mesurer",
+      "rang": null,
+      "raison": "En réserve",
+      "mesures": {
+        "volume_fr": 12100.0,
+        "cpc": 0.32,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 64.0,
+        "cac_prevu_2": 16.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "plantes-artificielles-premium-olivier",
+      "nom": "Plantes artificielles premium (olivier)",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "a_mesurer",
+      "rang": null,
+      "raison": "En réserve",
+      "mesures": {
+        "volume_fr": 12100.0,
+        "cpc": 0.55,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 110.0,
+        "cac_prevu_2": 27.5,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "cocotte-en-fonte",
+      "nom": "Cocotte en fonte",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "V7 : ratio 7:1 (cadeau de Noël)",
+      "mesures": {
+        "volume_fr": 40500.0,
+        "cpc": 0.43,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 86.0,
+        "cac_prevu_2": 21.5,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "four-a-pizza-exterieur",
+      "nom": "Four à pizza extérieur",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "DEUX ROIS : SharkNinja n°1 + Ooni DA60 + Boulanger/Darty",
+      "mesures": {
+        "volume_fr": 60500.0,
+        "cpc": 0.53,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 106.0,
+        "cac_prevu_2": 26.5,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "poubelle-de-cuisine",
+      "nom": "Poubelle de cuisine",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Mur marque Brabantia DA58 + enseignes",
+      "mesures": {
+        "volume_fr": 22200.0,
+        "cpc": 0.39,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 78.0,
+        "cac_prevu_2": 19.5,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "portant-vetement",
+      "nom": "Portant vêtement",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Centrakor n°1 (12 946 clics) = plancher discount en tête",
+      "mesures": {
+        "volume_fr": 49500.0,
+        "cpc": 0.37,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 74.0,
+        "cac_prevu_2": 18.5,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "echelle-telescopique",
+      "nom": "Échelle télescopique",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "SD 57 > butée absolue 35 (G3)",
+      "mesures": {
+        "volume_fr": 27100.0,
+        "cpc": 0.32,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 64.0,
+        "cac_prevu_2": 16.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "babyfoot",
+      "nom": "Babyfoot",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Poids 40-70 kg emballé — précédent poulailler",
+      "mesures": {
+        "volume_fr": 40500.0,
+        "cpc": 1.17,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 234.0,
+        "cac_prevu_2": 58.5,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "jumelles",
+      "nom": "Jumelles",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Informational (règle 2 bis) + marques optiques",
+      "mesures": {
+        "volume_fr": 27100.0,
+        "cpc": 0.88,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 176.0,
+        "cac_prevu_2": 44.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "claustra",
+      "nom": "Claustra",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Informational",
+      "mesures": {
+        "volume_fr": 33100.0,
+        "cpc": 0.3,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 60.0,
+        "cac_prevu_2": 15.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "credence-cuisine",
+      "nom": "Crédence cuisine",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "74 000 mais Informational — piège volume (cas aquarium)",
+      "mesures": {
+        "volume_fr": 74000.0,
+        "cpc": 0.41,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 82.0,
+        "cac_prevu_2": 20.5,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "paravent",
+      "nom": "Paravent",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Informational",
+      "mesures": {
+        "volume_fr": 33100.0,
+        "cpc": 0.52,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 104.0,
+        "cac_prevu_2": 26.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "store-jour-nuit",
+      "nom": "Store jour-nuit",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "V1 + Informational",
+      "mesures": {
+        "volume_fr": 6600.0,
+        "cpc": 0.38,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 76.0,
+        "cac_prevu_2": 19.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "verriere-atelier",
+      "nom": "Verrière atelier",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "V1 + Navigational + poids",
+      "mesures": {
+        "volume_fr": 2900.0,
+        "cpc": 2.32,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 464.0,
+        "cac_prevu_2": 116.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "grille-de-defense-fenetre",
+      "nom": "Grille de défense fenêtre",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "V1",
+      "mesures": {
+        "volume_fr": 2900.0,
+        "cpc": 0.67,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 134.0,
+        "cac_prevu_2": 33.5,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "casier-a-bouteilles",
+      "nom": "Casier à bouteilles",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "V1",
+      "mesures": {
+        "volume_fr": 4400.0,
+        "cpc": 0.42,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 84.0,
+        "cac_prevu_2": 21.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "tapis-acupression",
+      "nom": "Tapis acupression",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "V1 (et profil Meta)",
+      "mesures": {
+        "volume_fr": 6600.0,
+        "cpc": 0.46,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 92.0,
+        "cac_prevu_2": 23.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "range-buches",
+      "nom": "Range-bûches",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "V1 + saisonnier",
+      "mesures": {
+        "volume_fr": 5400.0,
+        "cpc": 0.32,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 64.0,
+        "cac_prevu_2": 16.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "boite-a-colis",
+      "nom": "Boîte à colis",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "V1",
+      "mesures": {
+        "volume_fr": 3600.0,
+        "cpc": 1.11,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 222.0,
+        "cac_prevu_2": 55.5,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "escalier-escamotable",
+      "nom": "Escalier escamotable",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "V1 (stable, pas montant — la tolérance 10K exige une courbe montante)",
+      "mesures": {
+        "volume_fr": 9900.0,
+        "cpc": 0.29,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 58.0,
+        "cac_prevu_2": 14.5,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "armoire-a-fusil",
+      "nom": "Armoire à fusil",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Volume 0 mesuré",
+      "mesures": {
+        "volume_fr": 0.0,
+        "cpc": 0.0,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 0.0,
+        "cac_prevu_2": 0.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "coffre-de-toit",
+      "nom": "Coffre de toit",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "V7 forme (7,5:1 vacances) + marques",
+      "mesures": {
+        "volume_fr": 27100.0,
+        "cpc": 0.29,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 58.0,
+        "cac_prevu_2": 14.5,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "arbre-a-chat-xxl-grande-taille",
+      "nom": "Arbre à chat XXL / grande taille",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "retenu",
+      "rang": null,
+      "raison": null,
+      "mesures": {
+        "volume_fr": 90500.0,
+        "cpc": 0.51,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 249.0,
+        "cout_livre": 59.0,
+        "coefficient": 4.22,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 207.5,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 102.0,
+        "cac_prevu_2": 25.5,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        },
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        },
+        "cout_livre": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "tour-d-observation-montessori-3-en-1",
+      "nom": "Tour d observation Montessori 3-en-1",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "retenu",
+      "rang": null,
+      "raison": null,
+      "mesures": {
+        "volume_fr": 22200.0,
+        "cpc": 0.375,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 129.0,
+        "cout_livre": 47.0,
+        "coefficient": 2.74,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 107.5,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 75.0,
+        "cac_prevu_2": 18.75,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "Trends",
+          "date": "2026-08-21",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "Trends",
+          "date": "2026-08-21",
+          "approximatif": true
+        },
+        "prix_vente_ttc": {
+          "outil": "Trends",
+          "date": "2026-08-21",
+          "approximatif": true
+        },
+        "cout_livre": {
+          "outil": "Trends",
+          "date": "2026-08-21",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "sac-a-langer-premium",
+      "nom": "Sac à langer premium",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "MORT au plancher 3b.0 : Shopping 21/08 médiane 40 € (Q1 25 / Q3 60, 20 offres) — la bande 89-149 appartient aux MARQUES à image (Rive Droite) ; un site neuf à 79-99 € = pari de marque (règle G8). Tout le reste était vert — le panier tue",
+      "mesures": {
+        "volume_fr": 40500.0,
+        "cpc": 0.49,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": 20.0,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 98.0,
+        "cac_prevu_2": 24.5,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        },
+        "cout_livre": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "poussette-pour-chien",
+      "nom": "Poussette pour chien",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "V1 (9 900) + saisonnier + SD 46",
+      "mesures": {
+        "volume_fr": 9900.0,
+        "cpc": 0.22,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 44.0,
+        "cac_prevu_2": 11.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-08-21",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "campagne": {
+    "numero": 23,
+    "dossier": "2026-10-09 — Campagne 23 (double canal Meta × Google)",
+    "date": "2026-10-09",
+    "titre": "Campagne 23 (double canal Meta × Google)",
+    "canal": "double",
+    "canal_source": "deduit",
+    "marche": null,
+    "converti": true,
+    "raison": "Recherche.xlsx absent"
+  },
+  "candidats": []
+}

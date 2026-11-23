@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "campagne": {
+    "numero": null,
+    "dossier": "2026-08-15 — Catégories sans hiérarchie de marque",
+    "date": "2026-08-15",
+    "titre": "Catégories sans hiérarchie de marque",
+    "canal": null,
+    "canal_source": "deduit",
+    "marche": null,
+    "converti": true,
+    "raison": "feuille « 🔍 Recherche Produit » absente"
+  },
+  "candidats": []
+}

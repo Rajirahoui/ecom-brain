@@ -3,6 +3,8 @@
 
   python3 _Scripts/candidats_json.py construire <dossier> [--corriger]
   python3 _Scripts/candidats_json.py verifier <dossier>
+  python3 _Scripts/candidats_json.py convertir <dossier>      (ancienne campagne : Recherche.xlsx -> candidats.json)
+  python3 _Scripts/candidats_json.py lister [racine]          (table markdown Campagne | Canal | Candidats | Retenus | Écartés)
 
 Sortie : une faute par ligne, `faute: <id ou campagne> : <texte>`, code 1 s'il y en a.
 
@@ -12,13 +14,15 @@ CONTRAT de <dossier>/candidats.json (schema 1)
    "candidats": [{id, nom, canal, reference, pays, verdict, rang, raison, mesures, sources,
                   vetos, grille, concurrents, delai_fournisseur}]}
   canal            : google | meta | double (null si non déductible)
-  canal_source     : declare (fiches.json) | deduit (ancien classeur converti)
+  canal_source     : declare (fiches.json ou frontmatter `canal` d'une Synthèse) | deduit (titre du dossier)
+  campagne.converti: true sur une campagne issue de `convertir` (seule à admettre approximatif avec declare) ;
+                     campagne.raison : pourquoi la liste est vide (classeur absent), sinon absent.
   verdict          : retenu | reserve | ecarte | a_mesurer ; rang seulement pour retenu ; raison obligatoire si ecarte
   mesures          : les 21 clés de MESURES, toutes présentes, null tant que non relevées.
                      intention et courbe_4_semaines : texte ; rentabilite : RENTABILITES ; le reste : nombre.
   sources          : {mesure: {outil, date[, approximatif: true]}} ; toute mesure non nulle en exige une, sauf les
                      mesures calculées (coefficient, pv_ht, contribution, cac_max, roas_point_mort, cac_prevu_*,
-                     conversion_mini, rentabilite). approximatif n'est admis que si canal_source = deduit.
+                     conversion_mini, rentabilite). approximatif n'est admis que si canal_source = deduit ou campagne.converti.
   vetos            : [{code, libelle, etat}] ; grille : {echelle, total, criteres:[{code, libelle, note, sur}]} | null
   concurrents      : [{domaine, pays, ads_actives, ads_plus_un_mois, ads_inactives, visites}]
   reference: true  : niche de comparaison, jamais comptée dans les totaux.
@@ -44,6 +48,7 @@ import sys
 import unicodedata
 from pathlib import Path
 
+VAULT = Path(__file__).resolve().parent.parent
 SCHEMA = 1
 CANAUX = ("google", "meta", "double")
 VERDICTS = ("retenu", "reserve", "ecarte", "a_mesurer")
@@ -255,7 +260,7 @@ def verifier_donnees(d: dict) -> list[str]:
                 f(f"source {k} sans outil ou sans date")
             elif s.get("approximatif"):
                 approx = True
-        if approx and camp.get("canal_source") != "deduit":
+        if approx and camp.get("canal_source") != "deduit" and not camp.get("converti"):
             f("source approximative sur une campagne déclarée")
     return fautes
 
@@ -271,6 +276,131 @@ def verifier(dossier: Path) -> list[str]:
     return ecart + verifier_donnees(d)
 
 
+# ---------------------------------------------------------------- conversion des anciennes campagnes
+FEUILLE = "🔍 Recherche Produit"
+PREMIERE_LIGNE = 5          # mêmes constantes que build_recherche.py : 2 = en-têtes, données dès la 5
+OUTILS = (("Ubersuggest", "ubersuggest"), ("TrendTrack", "trendtrack"), ("AliExpress", "aliexpress"),
+          ("Amazon", "amazon"), ("Trends", "trends"))
+
+
+def _sans_accent(s) -> str:
+    return unicodedata.normalize("NFKD", str(s or "")).encode("ascii", "ignore").decode().lower()
+
+
+def deduire_canal(frontmatter: dict, titre: str, synthese: str) -> str | None:
+    """Frontmatter `canal` d'abord (déclaré), sinon titre + premier titre de la Synthèse."""
+    h1 = next((l for l in synthese.splitlines() if l.startswith("# ")), "")
+    for texte in (frontmatter.get("canal"), f"{titre} {h1}"):
+        t = _sans_accent(texte)
+        meta, google = "meta" in t, "google" in t
+        if "double" in t or (meta and google):
+            return "double"
+        if meta or google:
+            return "meta" if meta else "google"
+    return None
+
+
+def classer_verdict(statut) -> tuple[str, int | None]:
+    """STATUT libre d'un ancien classeur -> (verdict, rang) ; inconnu -> a_mesurer."""
+    t = _sans_accent(statut).strip()
+    if m := re.match(r"top\s*(\d+)", t):
+        return "retenu", int(m.group(1))
+    if re.match(r"(retenu|valide\b)", t):
+        return "retenu", None
+    if re.match(r"(ecart|rejet)", t) or re.search(r"\bmort\b", t):
+        return "ecarte", None
+    if re.match(r"reserve", t):
+        return "reserve", None
+    return "a_mesurer", None
+
+
+def _frontmatter(texte: str) -> dict:
+    m = re.match(r"---\n(.*?)\n---", texte, re.S)
+    return dict(l.split(":", 1) for l in m.group(1).splitlines() if ":" in l) if m else {}
+
+
+def _lignes_classeur(xlsx: Path):
+    """(en-têtes, lignes produit) ; ValueError si la feuille manque. Une ligne produit : nom + coût, prix ou statut."""
+    import openpyxl  # seulement ici : construire et verifier n'en ont pas besoin
+    wb = openpyxl.load_workbook(xlsx, data_only=True, read_only=True)
+    if FEUILLE not in wb.sheetnames:
+        raise ValueError(f"feuille « {FEUILLE} » absente")
+    lignes = list(wb[FEUILLE].iter_rows(values_only=True))
+    wb.close()
+    entetes = [str(v or "") for v in (lignes[1] if len(lignes) > 1 else ())]
+    prod = [{**dict(enumerate(r)), "_n": len(r)} for r in lignes[PREMIERE_LIGNE - 1:]
+            if r and isinstance(r[0], str) and r[0].strip()
+            and any(len(r) > i and r[i] is not None for i in (3, 4, 15))]
+    return entetes, prod
+
+
+def convertir(dossier: Path, ecrire: bool = True) -> dict:
+    """Ancienne campagne (Synthèse.md + Recherche.xlsx) -> dict candidats.json ; mesures `approximatif`."""
+    dossier = Path(dossier)
+    nom = unicodedata.normalize("NFC", dossier.name)
+    date = (re.match(r"\d{4}-\d{2}-\d{2}", nom) or [None])[0]
+    num = re.search(r"Campagne (\d+)", nom)
+    syn = dossier / "Synthèse.md"
+    texte = syn.read_text(encoding="utf-8") if syn.is_file() else ""
+    fm = {k.strip(): v.strip() for k, v in _frontmatter(texte).items()}
+    titre = re.sub(r"^\d{4}-\d{2}-\d{2}\s*[—-]\s*", "", nom)
+    canal = deduire_canal(fm, titre, texte)
+    camp = {"numero": int(num.group(1)) if num else None, "dossier": nom, "date": date, "titre": titre, "canal": canal,
+            "canal_source": "declare" if fm.get("canal") and canal else "deduit", "marche": fm.get("marche"),
+            "converti": True}
+    candidats, ids, entetes = [], set(), []
+    xlsx = dossier / "Recherche.xlsx"
+    try:
+        if not xlsx.is_file():
+            raise ValueError("Recherche.xlsx absent")
+        entetes, lignes = _lignes_classeur(xlsx)
+    except ValueError as e:
+        camp["raison"] = str(e)
+        lignes = []
+    col = lambda motif: next((i for i, h in enumerate(entetes) if i >= 17 and re.match(motif, _sans_accent(h).upper())), None)  # noqa: E731
+    c_cpc, c_frais, c_src, c_pays = (col(m) for m in (r"CPC", r"FRAIS VARIABLES", r"SOURCE", r"PAYS CIBLE"))
+    for r in lignes:
+        v = lambda i: r.get(i) if i is not None and i < r["_n"] else None  # noqa: E731
+        base = slugifier(r[0]) or "ligne"
+        ident, k = base, 2
+        while ident in ids:
+            ident, k = f"{base}-{k}", k + 1
+        ids.add(ident)
+        verdict, rang = classer_verdict(v(15))
+        statut, comm = str(v(15) or "").strip(), str(v(16) or "").strip()
+        m = {k: None for k in MESURES}
+        m.update(volume_fr=nombre(v(7)), cpc=nombre(v(c_cpc)), frais_variables_ht=nombre(v(c_frais)),
+                 cout_livre=nombre(v(3)), prix_vente_ttc=nombre(v(4)))
+        m.update(rentabilite(canal, m))
+        if m["prix_vente_ttc"] and m["cout_livre"]:
+            m["coefficient"] = round(m["prix_vente_ttc"] / m["cout_livre"], 2)
+        brut = f"{v(c_src) or ''} {comm}".lower()
+        outil = next((n for n, motif in OUTILS if motif in brut), "classeur")
+        sources = {k: {"outil": outil, "date": date or "inconnue", "approximatif": True}
+                   for k, x in m.items() if x is not None and k not in CALCULEES}
+        raison = (comm or statut or None) if verdict in ("ecarte", "reserve") else (statut or None) if verdict == "a_mesurer" else None
+        c = {"id": ident, "nom": r[0].strip(), "canal": canal, "reference": False, "pays": str(v(c_pays) or "").strip() or None,
+             "verdict": verdict, "rang": rang, "raison": raison, "mesures": m, "sources": sources, "vetos": [],
+             "grille": None, "concurrents": [], "delai_fournisseur": None}
+        candidats.append({k: c[k] for k in ORDRE_CANDIDAT})
+    doc = {"schema": SCHEMA, "campagne": camp, "candidats": candidats}
+    if ecrire:
+        (dossier / "candidats.json").write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    return doc
+
+
+def lister(racine: Path) -> str:
+    """Table markdown des campagnes qui ont un candidats.json (références exclues des totaux)."""
+    lignes = ["| Campagne | Canal | Candidats | Retenus | Écartés |", "|---|---|---|---|---|"]
+    for f in sorted(Path(racine).glob("*/candidats.json")):
+        d = _lire(f)
+        cs = [c for c in d["candidats"] if not c.get("reference")]
+        n = d["campagne"].get("numero")
+        lignes.append(f"| {f'Campagne {n}' if n else d['campagne'].get('dossier')} | {d['campagne'].get('canal') or '?'} | "
+                      f"{len(cs)} | {sum(c['verdict'] == 'retenu' for c in cs)} | {sum(c['verdict'] == 'ecarte' for c in cs)} |")
+    return "\n".join(lignes)
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -278,8 +408,21 @@ def main(argv=None) -> int:
     c.add_argument("dossier", type=Path)
     c.add_argument("--corriger", action="store_true")
     sub.add_parser("verifier").add_argument("dossier", type=Path)
+    sub.add_parser("convertir").add_argument("dossier", type=Path)
+    sub.add_parser("lister").add_argument("racine", type=Path, nargs="?", default=VAULT / "04_CERVEAU_NICHE_ET_SOURCING/Recherches")
     a = ap.parse_args(argv)
-    lignes = construire(a.dossier, a.corriger) if a.cmd == "construire" else verifier(a.dossier)
+    if a.cmd == "lister":
+        print(lister(a.racine))
+        return 0
+    if a.cmd == "convertir":
+        cible = a.dossier / "candidats.json"
+        if cible.exists() and not _lire(cible).get("campagne", {}).get("converti"):
+            lignes = ["faute: campagne : candidats.json construit (non converti), jamais écrasé par convertir"]
+        else:
+            convertir(a.dossier)
+            lignes = []
+    else:
+        lignes = construire(a.dossier, a.corriger) if a.cmd == "construire" else verifier(a.dossier)
     if lignes:
         print("\n".join(lignes))
     return 1 if lignes else 0

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "campagne": {
+    "numero": 10,
+    "dossier": "2026-08-21 — Campagne 10 (marché éduqué × Google Ads)",
+    "date": "2026-08-21",
+    "titre": "Campagne 10 (marché éduqué × Google Ads)",
+    "canal": "google",
+    "canal_source": "deduit",
+    "marche": null,
+    "converti": true,
+    "raison": "Recherche.xlsx absent"
+  },
+  "candidats": []
+}

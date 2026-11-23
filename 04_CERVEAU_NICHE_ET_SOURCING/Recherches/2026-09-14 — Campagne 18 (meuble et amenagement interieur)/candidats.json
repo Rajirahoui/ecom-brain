@@ -1,0 +1,1457 @@
+{
+  "schema": 1,
+  "campagne": {
+    "numero": 18,
+    "dossier": "2026-09-14 — Campagne 18 (meuble et amenagement interieur)",
+    "date": "2026-09-14",
+    "titre": "Campagne 18 (meuble et amenagement interieur)",
+    "canal": null,
+    "canal_source": "deduit",
+    "marche": null,
+    "converti": true
+  },
+  "candidats": [
+    {
+      "id": "lit-escamotable",
+      "nom": "lit escamotable",
+      "canal": null,
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "aucune armoire-lit : lits pliants, lits de camp, canapes-lits seulement",
+      "mesures": {
+        "volume_fr": 33100.0,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 502.78,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 418.98,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        },
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "volet-roulant-solaire",
+      "nom": "volet roulant solaire",
+      "canal": null,
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "aucun volet roulant : modules relais Tuya et auvents retractables",
+      "mesures": {
+        "volume_fr": 40500.0,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 489.26,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 407.72,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        },
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "table-ronde-extensible",
+      "nom": "table ronde extensible",
+      "canal": null,
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "aucune table ronde extensible : tables basses et tables pliantes",
+      "mesures": {
+        "volume_fr": 60500.0,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 429.0,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 357.5,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        },
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "lit-coffre",
+      "nom": "lit coffre",
+      "canal": null,
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Superaly lit double rembourre avec rangement ; le 27 € est un accessoire",
+      "mesures": {
+        "volume_fr": 60500.0,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 422.55,
+        "cout_livre": 210.84,
+        "coefficient": 2.0,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 352.12,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        },
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        },
+        "cout_livre": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "matelas-180x200",
+      "nom": "matelas 180x200",
+      "canal": null,
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "aucun matelas 180x200 de chambre : la liste ne rend que des matelas pliants d'appoint Vesgantti (3 volets)",
+      "mesures": {
+        "volume_fr": 18100.0,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 384.99,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 320.83,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        },
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "lit-coffre-160-x-200",
+      "nom": "lit coffre 160 x 200",
+      "canal": null,
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "meme produit que 'lit coffre' : Superaly lit rembourre avec rangement",
+      "mesures": {
+        "volume_fr": 60500.0,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 383.0,
+        "cout_livre": 210.84,
+        "coefficient": 1.82,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 319.17,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        },
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        },
+        "cout_livre": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "insert-cheminee",
+      "nom": "insert cheminee",
+      "canal": null,
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "aucun insert a bois : cheminees electriques LED et pare-feu",
+      "mesures": {
+        "volume_fr": 22200.0,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 330.0,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 275.0,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        },
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "volet-roulant-electrique",
+      "nom": "volet roulant electrique",
+      "canal": null,
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "aucun volet roulant motorise : modules relais et moteurs de rideaux",
+      "mesures": {
+        "volume_fr": 22200.0,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 329.0,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 274.17,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        },
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "banquette-lit",
+      "nom": "banquette lit",
+      "canal": null,
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "premiere vraie banquette-lit",
+      "mesures": {
+        "volume_fr": 22200.0,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 326.8,
+        "cout_livre": 105.28,
+        "coefficient": 3.1,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 272.33,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        },
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        },
+        "cout_livre": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "lit-banquette",
+      "nom": "lit banquette",
+      "canal": null,
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "meme produit que 'banquette lit'",
+      "mesures": {
+        "volume_fr": 22200.0,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 319.2,
+        "cout_livre": 105.28,
+        "coefficient": 3.03,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 266.0,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        },
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        },
+        "cout_livre": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "table-extensible",
+      "nom": "table extensible",
+      "canal": null,
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "HOMCOM table ovale extensible 2 abattants — MAIS HOMCOM vend en direct en France a 71,90-129,90 €",
+      "mesures": {
+        "volume_fr": 33100.0,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 299.0,
+        "cout_livre": 66.29,
+        "coefficient": 4.51,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 249.17,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        },
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        },
+        "cout_livre": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "cheminee-ethanol",
+      "nom": "cheminee ethanol",
+      "canal": null,
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "HOMCOM cheminee bioethanol 60x20x79 ; le 64,21 € est un brûleur de TABLE, pas le produit qui fixe la mediane a 299 €",
+      "mesures": {
+        "volume_fr": 22200.0,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 299.0,
+        "cout_livre": 91.49,
+        "coefficient": 3.27,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 249.17,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        },
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        },
+        "cout_livre": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "table-console-extensible",
+      "nom": "table console extensible",
+      "canal": null,
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "aucune console extensible : tables pliantes et de camping",
+      "mesures": {
+        "volume_fr": 18100.0,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 299.0,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 249.17,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        },
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "lit-gigogne",
+      "nom": "lit gigogne",
+      "canal": null,
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "premier vrai lit gigogne",
+      "mesures": {
+        "volume_fr": 40500.0,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 269.0,
+        "cout_livre": 243.67,
+        "coefficient": 1.1,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 224.17,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        },
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        },
+        "cout_livre": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "stores-exterieurs",
+      "nom": "stores exterieurs",
+      "canal": null,
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "aucune carte rendue par la recherche",
+      "mesures": {
+        "volume_fr": 18100.0,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 199.0,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 165.83,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        },
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "chaise-ergonomique",
+      "nom": "chaise ergonomique",
+      "canal": null,
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "chaise de bureau ergonomique maille, support lombaire",
+      "mesures": {
+        "volume_fr": 22200.0,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 187.44,
+        "cout_livre": 59.23,
+        "coefficient": 3.16,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 156.2,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        },
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        },
+        "cout_livre": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "bureau-d-angle",
+      "nom": "bureau d angle",
+      "canal": null,
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "premier bureau d'angle plausible",
+      "mesures": {
+        "volume_fr": 27100.0,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 169.99,
+        "cout_livre": 47.99,
+        "coefficient": 3.54,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 141.66,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        },
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        },
+        "cout_livre": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "sommier-140x190",
+      "nom": "sommier 140x190",
+      "canal": null,
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "aucun sommier seul : la liste rend des CADRES de lit ; le moins cher comparable est un cadre metal a lattes 65,54 €",
+      "mesures": {
+        "volume_fr": 40500.0,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 167.64,
+        "cout_livre": 65.54,
+        "coefficient": 2.56,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 139.7,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        },
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        },
+        "cout_livre": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "moustiquaire-velux",
+      "nom": "moustiquaire velux",
+      "canal": null,
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "moustiquaire plissee alu 80x100 de fenetre DROITE — ce n'est pas un modele fenetre de toit",
+      "mesures": {
+        "volume_fr": 22200.0,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 120.0,
+        "cout_livre": 10.03,
+        "coefficient": 11.96,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 100.0,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        },
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        },
+        "cout_livre": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "table-basse-relevable",
+      "nom": "table basse relevable",
+      "canal": null,
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "premiere vraie relevable, compartiment cache",
+      "mesures": {
+        "volume_fr": 40500.0,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 119.0,
+        "cout_livre": 77.79,
+        "coefficient": 1.53,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 99.17,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        },
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        },
+        "cout_livre": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "fauteuil-de-bureau",
+      "nom": "fauteuil de bureau",
+      "canal": null,
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "chaise de bureau ergonomique maille",
+      "mesures": {
+        "volume_fr": 27100.0,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 119.0,
+        "cout_livre": 52.69,
+        "coefficient": 2.26,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 99.17,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        },
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        },
+        "cout_livre": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "chaise-de-bureau",
+      "nom": "chaise de bureau",
+      "canal": null,
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "meme produit que 'fauteuil de bureau' : chaise ergonomique maille",
+      "mesures": {
+        "volume_fr": 74000.0,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 104.49,
+        "cout_livre": 52.69,
+        "coefficient": 1.98,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 87.08,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        },
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        },
+        "cout_livre": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "meuble-a-chaussures",
+      "nom": "meuble a chaussures",
+      "canal": null,
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "non source",
+      "mesures": {
+        "volume_fr": 60500.0,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 74.99,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 62.49,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        },
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "rideaux-occultant",
+      "nom": "rideaux occultant",
+      "canal": null,
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "non source",
+      "mesures": {
+        "volume_fr": 49500.0,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 44.9,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 37.42,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        },
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "moustiquaire-baie-vitree",
+      "nom": "moustiquaire baie vitree",
+      "canal": null,
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "non source",
+      "mesures": {
+        "volume_fr": 22200.0,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 44.1,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 36.75,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        },
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "moustiquaire",
+      "nom": "moustiquaire",
+      "canal": null,
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "non source",
+      "mesures": {
+        "volume_fr": 60500.0,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 32.79,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 27.32,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        },
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "moustiquaire-porte-fenetre",
+      "nom": "moustiquaire porte fenetre",
+      "canal": null,
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "non source",
+      "mesures": {
+        "volume_fr": 33100.0,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 29.99,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 24.99,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        },
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "rideaux-voilage",
+      "nom": "rideaux voilage",
+      "canal": null,
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "non source",
+      "mesures": {
+        "volume_fr": 27100.0,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 22.9,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 19.08,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        },
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-09-14",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    }
+  ]
+}

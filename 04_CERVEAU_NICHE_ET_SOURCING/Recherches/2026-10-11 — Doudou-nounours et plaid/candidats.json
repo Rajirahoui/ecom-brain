@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "campagne": {
+    "numero": null,
+    "dossier": "2026-10-11 — Doudou-nounours et plaid",
+    "date": "2026-10-11",
+    "titre": "Doudou-nounours et plaid",
+    "canal": null,
+    "canal_source": "deduit",
+    "marche": null,
+    "converti": true,
+    "raison": "Recherche.xlsx absent"
+  },
+  "candidats": []
+}

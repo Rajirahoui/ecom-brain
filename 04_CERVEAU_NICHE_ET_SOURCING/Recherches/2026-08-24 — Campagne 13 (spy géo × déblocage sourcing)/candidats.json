@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "campagne": {
+    "numero": 13,
+    "dossier": "2026-08-24 — Campagne 13 (spy géo × déblocage sourcing)",
+    "date": "2026-08-24",
+    "titre": "Campagne 13 (spy géo × déblocage sourcing)",
+    "canal": null,
+    "canal_source": "deduit",
+    "marche": null,
+    "converti": true,
+    "raison": "Recherche.xlsx absent"
+  },
+  "candidats": []
+}

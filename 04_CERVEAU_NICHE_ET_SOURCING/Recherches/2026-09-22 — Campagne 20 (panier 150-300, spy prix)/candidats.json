@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "campagne": {
+    "numero": 20,
+    "dossier": "2026-09-22 — Campagne 20 (panier 150-300, spy prix)",
+    "date": "2026-09-22",
+    "titre": "Campagne 20 (panier 150-300, spy prix)",
+    "canal": null,
+    "canal_source": "deduit",
+    "marche": null,
+    "converti": true,
+    "raison": "Recherche.xlsx absent"
+  },
+  "candidats": []
+}

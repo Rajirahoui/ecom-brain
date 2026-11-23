@@ -1,0 +1,1125 @@
+{
+  "schema": 1,
+  "campagne": {
+    "numero": 14,
+    "dossier": "2026-08-24 — Campagne 14 (annonceurs FR à gros compteur Google)",
+    "date": "2026-08-24",
+    "titre": "Campagne 14 (annonceurs FR à gros compteur Google)",
+    "canal": "google",
+    "canal_source": "deduit",
+    "marche": null,
+    "converti": true
+  },
+  "candidats": [
+    {
+      "id": "arbre-a-chat-xxl-grande-taille",
+      "nom": "Arbre à chat XXL / grande taille",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "retenu",
+      "rang": null,
+      "raison": null,
+      "mesures": {
+        "volume_fr": 90500.0,
+        "cpc": 0.51,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 249.0,
+        "cout_livre": 59.0,
+        "coefficient": 4.22,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 207.5,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 102.0,
+        "cac_prevu_2": 25.5,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-08-24",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-08-24",
+          "approximatif": true
+        },
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-08-24",
+          "approximatif": true
+        },
+        "cout_livre": {
+          "outil": "classeur",
+          "date": "2026-08-24",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "couteau-japonais-santoku-gyuto-nakiri",
+      "nom": "Couteau japonais (santoku, gyuto, nakiri)",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "a_mesurer",
+      "rang": null,
+      "raison": "En réserve",
+      "mesures": {
+        "volume_fr": 33100.0,
+        "cpc": 1.48,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 296.0,
+        "cac_prevu_2": 74.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-08-24",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-08-24",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "cheminee-poele-ethanol",
+      "nom": "Cheminée / poêle éthanol",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Le SEO met 3 à 6 mois à monter, la fenêtre commerciale dure 10 semaines. Un lancement en février devient visible en juin, au creux absolu. L'année entière se joue sur nov-déc : une rupture, un refus Merchant Center, et douze mois sont perdus.",
+      "mesures": {
+        "volume_fr": 22200.0,
+        "cpc": 0.79,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 158.0,
+        "cac_prevu_2": 39.5,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-08-24",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-08-24",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "coffre-de-jardin-banc-coffre",
+      "nom": "Coffre de jardin / banc-coffre",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Même mécanique que la cheminée éthanol, saison inversée. Même mur que la serre de jardin et la tente de toit.",
+      "mesures": {
+        "volume_fr": 22200.0,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-08-24",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "sac-de-frappe",
+      "nom": "Sac de frappe",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Le clic le moins cher jamais relevé (0,30 €) et aucune marketplace en tête — mais 6 600 « décathlon sac de frappe » + 5 400 « sac de frappe décathlon » + Intersport, Domyos, Outshock : Decathlon pèse ~14 000 des 18 100 recherches. Même premier sur le générique, on paie le clic pour envoyer le visiteur chez Decathlon.",
+      "mesures": {
+        "volume_fr": 18100.0,
+        "cpc": 0.3,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 60.0,
+        "cac_prevu_2": 15.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-08-24",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-08-24",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "meuble-a-chaussures",
+      "nom": "Meuble à chaussures",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Sweeek n°1 avec 22 000 clics, puis Cdiscount, Conforama et IKEA — ces deux-là avec « pas cher » dans le titre. Quand IKEA et Cdiscount tiennent une catégorie, ils fixent le prix de référence : un meuble à chaussures « vaut » 40 à 80 €. À 60 € il ne reste rien après le clic.",
+      "mesures": {
+        "volume_fr": 60500.0,
+        "cpc": 0.32,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 64.0,
+        "cac_prevu_2": 16.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-08-24",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-08-24",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "pied-de-table-metal-epingle-x-u",
+      "nom": "Pied de table métal (épingle / X / U)",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Était donné « 100 % vert » en c11 : la médiane de marché relevée le 24/08 est à 53 €, VEVOR / Leroy Merlin / Amazon en tête. Le panier réalisable passe sous 100 € sans multi-achat garanti — la marge ×4 ne tient pas.",
+      "mesures": {
+        "volume_fr": 14800.0,
+        "cpc": 0.6,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": 18.0,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 120.0,
+        "cac_prevu_2": 30.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "Amazon",
+          "date": "2026-08-24",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "Amazon",
+          "date": "2026-08-24",
+          "approximatif": true
+        },
+        "cout_livre": {
+          "outil": "Amazon",
+          "date": "2026-08-24",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "boite-a-cles-securisee",
+      "nom": "Boîte à clés sécurisée",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Médiane 30 € sur 84 prix relevés, ManoMano / Leroy / Amazon / Cdiscount en tête. On en achète UNE, il n'y a pas de panier-projet. Le segment pro à 110-240 € ne pèse que 1 300 recherches.",
+      "mesures": {
+        "volume_fr": 22200.0,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "Amazon",
+          "date": "2026-08-24",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "aquarium",
+      "nom": "Aquarium",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Le plus gros volume de la campagne et il ne vaut rien : les gens cherchent l'Aquarium de La Rochelle, comment nettoyer le leur, quel poisson mettre. Difficulté 80 — la page est tenue par des institutions et des gros médias qu'un site neuf ne déplace jamais.",
+      "mesures": {
+        "volume_fr": 135000.0,
+        "cpc": 0.2,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 40.0,
+        "cac_prevu_2": 10.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-08-24",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-08-24",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "chaise-de-bureau-ergonomique",
+      "nom": "Chaise de bureau ergonomique",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Les gens cherchent à COMPRENDRE (quelle chaise pour le mal de dos, comment la régler) : ils lisent un comparatif et repartent. Et le clic coûte 2,15 €, presque cinq fois celui du couteau japonais, contre des budgets qu'on n'a pas.",
+      "mesures": {
+        "volume_fr": 14800.0,
+        "cpc": 2.15,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 430.0,
+        "cac_prevu_2": 107.5,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-08-24",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-08-24",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "table-de-massage-pliante",
+      "nom": "Table de massage pliante",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "La page était ouverte et les concurrents petits — mais PERSONNE n'achète de publicité dessus : 9 annonces au n°2 français, 26 chez Earthlite US, quand les gagnantes du vault sont entre 200 et 500. Une place libre que personne ne prend n'est pas une aubaine : l'acheteur est un praticien qui compare des semaines, achète tous les cinq ans et se décide sur la réputation.",
+      "mesures": {
+        "volume_fr": 12100.0,
+        "cpc": 1.38,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 276.0,
+        "cac_prevu_2": 69.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-08-24",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-08-24",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "oreiller-cervical-ergonomique",
+      "nom": "Oreiller cervical / ergonomique",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Rejeté SUR CE CANAL, pas en absolu : la marque la mieux installée met 14 fois plus de budget sur l'interruption que sur l'intention. La niche part au dossier Meta (cerveau 05), elle ne se juge pas à la grille Google.",
+      "mesures": {
+        "volume_fr": null,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {},
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "toilette-seche",
+      "nom": "Toilette sèche",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Deux graphies du même mot qui ne s'additionnent pas dans une campagne Ads à mot-clé unique — donc sous le plancher de 15 000. Et saisonnier d'été par-dessus.",
+      "mesures": {
+        "volume_fr": null,
+        "cpc": 0.84,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 168.0,
+        "cac_prevu_2": 42.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-08-24",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "telescope",
+      "nom": "Télescope",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Difficulté 38, au-dessus de la butée absolue de 35. Les pages du haut ont une autorité qu'un domaine neuf ne rattrape pas en moins d'un ou deux ans : revendeurs installés et médias scientifiques. On écrirait dix-huit mois pour rester en page 2.",
+      "mesures": {
+        "volume_fr": 33100.0,
+        "cpc": 0.49,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 98.0,
+        "cac_prevu_2": 24.5,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-08-24",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-08-24",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "table-basse-relevable",
+      "nom": "Table basse relevable",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Difficulté pile à la butée (35) ET 30-50 kg emballée avec des plateaux verre — là où est morte la tête de lit. Deux colonnes jaunes = mort.",
+      "mesures": {
+        "volume_fr": 40500.0,
+        "cpc": 0.56,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 112.0,
+        "cac_prevu_2": 28.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-08-24",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-08-24",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "billard-table-de-billard",
+      "nom": "Billard / table de billard",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Une table pèse 200 à 400 kg, livraison sur palette à deux personnes. Le babyfoot avait déjà été refusé à 40-70 kg.",
+      "mesures": {
+        "volume_fr": 49500.0,
+        "cpc": 0.53,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 106.0,
+        "cac_prevu_2": 26.5,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-08-24",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-08-24",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "niche-pour-chien",
+      "nom": "Niche pour chien",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Sous le plancher de 15 000 et difficulté 33, proche de la butée : la première place demanderait un an. À 12 000 recherches, premier avec 30 % des clics = 3 600 visites, soit 40 à 70 commandes — ça ne fait pas vivre un store.",
+      "mesures": {
+        "volume_fr": 12100.0,
+        "cpc": 0.59,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 118.0,
+        "cac_prevu_2": 29.5,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-08-24",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-08-24",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "meuble-a-litiere-cache-litiere",
+      "nom": "Meuble à litière / cache-litière",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Très sous le plancher. Confirme la campagne 12 : c'est un article du CATALOGUE du store arbre à chat, pas un store à lui seul. À garder comme référence de collection quand la niche arbre à chat ouvre.",
+      "mesures": {
+        "volume_fr": 8100.0,
+        "cpc": 0.26,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 52.0,
+        "cac_prevu_2": 13.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-08-24",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-08-24",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "moulinet-de-peche",
+      "nom": "Moulinet de pêche",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Très loin du plancher et en déclin. La pêche se cherche par marque et par technique précise, pas par catégorie générique.",
+      "mesures": {
+        "volume_fr": 2400.0,
+        "cpc": 0.24,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 48.0,
+        "cac_prevu_2": 12.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-08-24",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-08-24",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "jeu-d-echecs",
+      "nom": "Jeu d'échecs",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Trop peu de demande, page tenue par Wikipédia, Chess.com et les fédérations, et surtout : les gens veulent JOUER EN LIGNE, pas acheter un plateau.",
+      "mesures": {
+        "volume_fr": 1300.0,
+        "cpc": 0.66,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 132.0,
+        "cac_prevu_2": 33.0,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-08-24",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-08-24",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "panneau-mural-salle-de-bain",
+      "nom": "Panneau mural salle de bain",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "MEILLEURE difficulté relevée de la campagne (13) mais sous le plancher et courbe plate — donc aucune exception possible. Découverte au passage : c'est la première ligne de trafic de bymydeco, 4× le panneau acoustique qui avait motivé toute la c13.",
+      "mesures": {
+        "volume_fr": 9900.0,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-08-24",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "panneau-acoustique-tasseaux-12060",
+      "nom": "Panneau acoustique tasseaux 120×60",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Tranché le 24/08. Raji a corrigé G1 (la bande 15-25K n'est plus jaune par position) — mais la grappe mesurée EN ENTIER fait 41 350, soit 1,86× la tête, sous le plancher de 2× : G1 reste jaune pour un second motif que la correction ne couvre pas. G3 reste jaune (SD 31). Deux jaunes = mort, règle stricte.",
+      "mesures": {
+        "volume_fr": 22200.0,
+        "cpc": 0.83,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 89.0,
+        "cout_livre": 25.0,
+        "coefficient": 3.56,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 74.17,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": 166.0,
+        "cac_prevu_2": 41.5,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-08-24",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-08-24",
+          "approximatif": true
+        },
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-08-24",
+          "approximatif": true
+        },
+        "cout_livre": {
+          "outil": "classeur",
+          "date": "2026-08-24",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "support-velo-mural-range-velo-meuble-a-vinyles-abri-poubelle-cache-compteur-5-tetes-groupees",
+      "nom": "Support vélo mural · range-vélo · meuble à vinyles · abri poubelle · cache-compteur (5 têtes groupées)",
+      "canal": "google",
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Cinq têtes jugées ensemble parce qu'elles meurent du même mur : support vélo mural 4 400, abri poubelle 5 400, cache-compteur 880, meuble à vinyles 720, range-vélo mural 480. Très loin du plancher de 15 000 — aucune ne mérite un relevé complet.",
+      "mesures": {
+        "volume_fr": null,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {},
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    }
+  ]
+}

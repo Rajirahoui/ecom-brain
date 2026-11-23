@@ -1,0 +1,563 @@
+{
+  "schema": 1,
+  "campagne": {
+    "numero": 27,
+    "dossier": "2026-11-04 - Campagne 27 (niche Meta, grille impulsion)",
+    "date": "2026-11-04",
+    "titre": "Campagne 27 (niche Meta, grille impulsion)",
+    "canal": "meta",
+    "canal_source": "deduit",
+    "marche": null,
+    "converti": true
+  },
+  "candidats": [
+    {
+      "id": "oreiller-cervical-a-memoire-de-forme",
+      "nom": "Oreiller cervical a memoire de forme",
+      "canal": "meta",
+      "reference": false,
+      "pays": null,
+      "verdict": "a_mesurer",
+      "rang": null,
+      "raison": "CANDIDATE n1 (GO conditionnel)",
+      "mesures": {
+        "volume_fr": null,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 99.0,
+        "cout_livre": 11.99,
+        "coefficient": 8.26,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 82.5,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-11-04",
+          "approximatif": true
+        },
+        "cout_livre": {
+          "outil": "classeur",
+          "date": "2026-11-04",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "portefeuille-compact-homme-anti-rfid",
+      "nom": "Portefeuille compact homme anti-RFID",
+      "canal": "meta",
+      "reference": false,
+      "pays": null,
+      "verdict": "a_mesurer",
+      "rang": null,
+      "raison": "CANDIDATE n2 (GO impulsion, risque nomme)",
+      "mesures": {
+        "volume_fr": null,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 45.9,
+        "cout_livre": 3.79,
+        "coefficient": 12.11,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 38.25,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-11-04",
+          "approximatif": true
+        },
+        "cout_livre": {
+          "outil": "classeur",
+          "date": "2026-11-04",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "chaussettes-bambou-homme-sans-elastique-serrant",
+      "nom": "Chaussettes bambou homme sans elastique serrant",
+      "canal": "meta",
+      "reference": false,
+      "pays": null,
+      "verdict": "reserve",
+      "rang": null,
+      "raison": "Coefficient le plus large du crible (x12,5) et gate images parfait, mais C4 effet de surprise a 1 (un lot de chaussettes est banal) et les trois challengers du marche ont tous arrete leurs creas : le marche n'absorbe peut-etre qu'un acteur. Les creas d'Alessio vendent la circulation sanguine, angle que notre gate V3 interdit : il faut reecrire l'angle sur le confort materiel.",
+      "mesures": {
+        "volume_fr": null,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 39.9,
+        "cout_livre": 3.19,
+        "coefficient": 12.51,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 33.25,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-11-04",
+          "approximatif": true
+        },
+        "cout_livre": {
+          "outil": "classeur",
+          "date": "2026-11-04",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "poele-en-titane-pur-sans-revetement",
+      "nom": "Poele en titane pur sans revetement",
+      "canal": "meta",
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "La demande est la (courbe x22,9 en 6 mois, la plus violente du crible) et le gate images est parfait, mais le sourcing tue la ligne : la poele titane pur non revetue dont le TITRE correspond est a 21,79 EUR pour un prix de marche a 59,99 EUR. Les 12,99 EUR du crible sont un revetement ceramique titane, pas le meme produit.",
+      "mesures": {
+        "volume_fr": null,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 59.99,
+        "cout_livre": 21.79,
+        "coefficient": 2.75,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 49.99,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-11-04",
+          "approximatif": true
+        },
+        "cout_livre": {
+          "outil": "classeur",
+          "date": "2026-11-04",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "coussin-de-grossesse-ergonomique-en-u",
+      "nom": "Coussin de grossesse ergonomique en U",
+      "canal": "meta",
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "C'est le produit heros de Chillow, et il meurt sur notre contrainte d'image : la preuve visuelle d'un coussin de corps est une femme allongee dessus. Les creas lues le disent noir sur blanc (vous caler sans etre serree, emoji femme). Aucun plan alternatif credible. Le reste du catalogue Chillow, l'oreiller cervical, remonte en ligne 1.",
+      "mesures": {
+        "volume_fr": null,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 99.0,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 82.5,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-11-04",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "kit-de-couture-pret-a-coudre",
+      "nom": "Kit de couture pret a coudre",
+      "canal": "meta",
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "La courbe est bonne (x2,24, impressions 377 K la derniere semaine) et le gate images passe (mains et tissu), mais un kit couture est un assemblage de tissu, patron et mercerie : il n'existe pas tel quel chez un fournisseur AliExpress. Hors modele drop halal arrete le 17/08 (jamais de stock, jamais d'assemblage).",
+      "mesures": {
+        "volume_fr": null,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 49.9,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 41.58,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "prix_vente_ttc": {
+          "outil": "AliExpress",
+          "date": "2026-11-04",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "lessive-en-poudre-au-magnesium",
+      "nom": "Lessive en poudre au magnesium",
+      "canal": "meta",
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Deux raisons cumulees : la courbe se retourne (avg7 248 sous avg30 266, trafic -35 % sur 30 j, solde de creas negatif sur 7 j) et un detergent vendu en France releve de l'etiquetage CLP et de la declaration de composition, ce qu'un drop AliExpress ne tient pas.",
+      "mesures": {
+        "volume_fr": null,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 39.9,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 33.25,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "prix_vente_ttc": {
+          "outil": "AliExpress",
+          "date": "2026-11-04",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "tete-de-lit-en-rotin-et-vasque-en-beton",
+      "nom": "Tete de lit en rotin et vasque en beton",
+      "canal": "meta",
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Panier le plus eleve du crible apres les batteries, mais c'est du meuble : la campagne 18 l'a tue sur le coefficient AliExpress (x1,05 a x3,37 sur 14 mesures) et le port d'une tete de lit de 160 cm mange la contribution. Trafic en baisse de 23 % sur 30 j, 35 creas actives seulement.",
+      "mesures": {
+        "volume_fr": null,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 199.0,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 165.83,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "prix_vente_ttc": {
+          "outil": "AliExpress",
+          "date": "2026-11-04",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "peinture-decorative-a-l-argile",
+      "nom": "Peinture decorative a l'argile",
+      "canal": "meta",
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Liquide lourd en pot : le port sortant et le risque de casse sortent du modele drop, et une peinture importee demande fiche de donnees de securite et classification CLP. Courbe honnete (x1,53) mais 98 creas et 20 K impressions, le volume ne compense rien.",
+      "mesures": {
+        "volume_fr": null,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 64.9,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 54.08,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-11-04",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "batterie-de-stockage-domestique",
+      "nom": "Batterie de stockage domestique",
+      "canal": "meta",
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Materiel electrique sous CE, DEEE, declaration de conformite et garantie : un drop AliExpress ne peut pas porter cette responsabilite produit. Et c'est le site officiel d'un fabricant, pas une niche prenable.",
+      "mesures": {
+        "volume_fr": null,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 1249.0,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 1040.83,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "prix_vente_ttc": {
+          "outil": "AliExpress",
+          "date": "2026-11-04",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "serum-et-soin-capillaire",
+      "nom": "Serum et soin capillaire",
+      "canal": "meta",
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Double veto : la preuve d'un soin capillaire ou d'un serum passe par un visage et une chevelure de femme (V2), et les fiches vendent la fin de l'inconfort et des douleurs, donc une allegation sante (V3). Rejetee a l'intake, avant toute instruction.",
+      "mesures": {
+        "volume_fr": null,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 37.9,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 31.58,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-11-04",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "tapis-de-salon-lavable",
+      "nom": "Tapis de salon lavable",
+      "canal": "meta",
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Deja tuee par la campagne 26 sur le poids (un 170x240 depasse 15 kg) et le panier. La courbe Meta de teppana est bonne (+128 % de trafic sur 30 j) mais le produit reste un colis lourd a port destructeur de marge.",
+      "mesures": {
+        "volume_fr": null,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 73.0,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 60.83,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-11-04",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    }
+  ]
+}

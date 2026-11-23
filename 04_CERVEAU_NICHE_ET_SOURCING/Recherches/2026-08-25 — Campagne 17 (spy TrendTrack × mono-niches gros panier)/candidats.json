@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "campagne": {
+    "numero": 17,
+    "dossier": "2026-08-25 — Campagne 17 (spy TrendTrack × mono-niches gros panier)",
+    "date": "2026-08-25",
+    "titre": "Campagne 17 (spy TrendTrack × mono-niches gros panier)",
+    "canal": null,
+    "canal_source": "deduit",
+    "marche": null,
+    "converti": true,
+    "raison": "Recherche.xlsx absent"
+  },
+  "candidats": []
+}

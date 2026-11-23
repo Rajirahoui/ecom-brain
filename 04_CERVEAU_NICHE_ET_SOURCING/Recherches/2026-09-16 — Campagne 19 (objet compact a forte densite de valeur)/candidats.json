@@ -1,0 +1,961 @@
+{
+  "schema": 1,
+  "campagne": {
+    "numero": 19,
+    "dossier": "2026-09-16 — Campagne 19 (objet compact a forte densite de valeur)",
+    "date": "2026-09-16",
+    "titre": "Campagne 19 (objet compact a forte densite de valeur)",
+    "canal": null,
+    "canal_source": "deduit",
+    "marche": null,
+    "converti": true
+  },
+  "candidats": [
+    {
+      "id": "borne-de-recharge",
+      "nom": "borne de recharge",
+      "canal": null,
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "courbe en expansion 60500->110000, cluster voldt.fr G131 + depow.fr G37",
+      "mesures": {
+        "volume_fr": 90500.0,
+        "cpc": 1.16,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-09-16",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-09-16",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "cable-de-recharge-voiture-electrique",
+      "nom": "cable de recharge voiture electrique",
+      "canal": null,
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "à relever",
+      "mesures": {
+        "volume_fr": 1600.0,
+        "cpc": 1.0,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-09-16",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-09-16",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "borne-de-recharge-voiture-electrique",
+      "nom": "borne de recharge voiture electrique",
+      "canal": null,
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "à relever",
+      "mesures": {
+        "volume_fr": 6600.0,
+        "cpc": 1.12,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-09-16",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-09-16",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "traceur-gps",
+      "nom": "traceur gps",
+      "canal": null,
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "à relever",
+      "mesures": {
+        "volume_fr": 27100.0,
+        "cpc": 1.26,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 92.99,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 77.49,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-09-16",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-09-16",
+          "approximatif": true
+        },
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-09-16",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "valise-diagnostic-auto",
+      "nom": "valise diagnostic auto",
+      "canal": null,
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "à relever",
+      "mesures": {
+        "volume_fr": 8100.0,
+        "cpc": 1.02,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-09-16",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-09-16",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "camera-de-surveillance",
+      "nom": "camera de surveillance",
+      "canal": null,
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "à relever",
+      "mesures": {
+        "volume_fr": 60500.0,
+        "cpc": 2.9,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-09-16",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-09-16",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "tapis-d-acupression",
+      "nom": "tapis d acupression",
+      "canal": null,
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "à relever",
+      "mesures": {
+        "volume_fr": 8100.0,
+        "cpc": 0.52,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-09-16",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-09-16",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "pistolet-de-massage",
+      "nom": "pistolet de massage",
+      "canal": null,
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "à relever",
+      "mesures": {
+        "volume_fr": 18100.0,
+        "cpc": 0.86,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 59.99,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 49.99,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-09-16",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-09-16",
+          "approximatif": true
+        },
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-09-16",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "antivol-velo",
+      "nom": "antivol velo",
+      "canal": null,
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "à relever",
+      "mesures": {
+        "volume_fr": 12100.0,
+        "cpc": 0.26,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-09-16",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-09-16",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "serrure-connectee",
+      "nom": "serrure connectee",
+      "canal": null,
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "à relever",
+      "mesures": {
+        "volume_fr": 12100.0,
+        "cpc": 2.565,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-09-16",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-09-16",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "deshumidificateur",
+      "nom": "deshumidificateur",
+      "canal": null,
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "à relever",
+      "mesures": {
+        "volume_fr": 74000.0,
+        "cpc": 0.6,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-09-16",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-09-16",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "videoprojecteur",
+      "nom": "videoprojecteur",
+      "canal": null,
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "à relever",
+      "mesures": {
+        "volume_fr": 40500.0,
+        "cpc": 0.465,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-09-16",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-09-16",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "coffre-fort",
+      "nom": "coffre fort",
+      "canal": null,
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "à relever",
+      "mesures": {
+        "volume_fr": 49500.0,
+        "cpc": 0.94,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 139.9,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 116.58,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-09-16",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-09-16",
+          "approximatif": true
+        },
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-09-16",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "station-meteo",
+      "nom": "station meteo",
+      "canal": null,
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "à relever",
+      "mesures": {
+        "volume_fr": 40500.0,
+        "cpc": 0.34,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-09-16",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-09-16",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "montre-gps-enfant",
+      "nom": "montre gps enfant",
+      "canal": null,
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "à relever",
+      "mesures": {
+        "volume_fr": 0.0,
+        "cpc": 0.0,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-09-16",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-09-16",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "camera-thermique",
+      "nom": "camera thermique",
+      "canal": null,
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "à relever",
+      "mesures": {
+        "volume_fr": 22200.0,
+        "cpc": 0.64,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-09-16",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-09-16",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "platine-vinyle",
+      "nom": "platine vinyle",
+      "canal": null,
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "à relever",
+      "mesures": {
+        "volume_fr": 49500.0,
+        "cpc": 0.39,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-09-16",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-09-16",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "machine-a-coudre",
+      "nom": "machine a coudre",
+      "canal": null,
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "à relever",
+      "mesures": {
+        "volume_fr": 40500.0,
+        "cpc": 0.27,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-09-16",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-09-16",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "cheminee-ethanol",
+      "nom": "cheminee ethanol",
+      "canal": null,
+      "reference": false,
+      "pays": null,
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "seule ligne du corpus a passer la marge au seuil ecrit : achat HOMCOM 80,16 € livraison gratuite contre 98,10 € d'achat max, 18 % sous la limite. Tuee par la forme de la courbe, pas par l'economie.",
+      "mesures": {
+        "volume_fr": 22200.0,
+        "cpc": 0.94,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": null,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": null,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "volume_fr": {
+          "outil": "classeur",
+          "date": "2026-09-16",
+          "approximatif": true
+        },
+        "cpc": {
+          "outil": "classeur",
+          "date": "2026-09-16",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    }
+  ]
+}

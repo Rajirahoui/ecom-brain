@@ -1,0 +1,774 @@
+{
+  "schema": 1,
+  "campagne": {
+    "numero": 28,
+    "dossier": "2026-11-14 - Campagne 28 (Qamar v2, TrendTrack)",
+    "date": "2026-11-14",
+    "titre": "Campagne 28 (Qamar v2, TrendTrack)",
+    "canal": "meta",
+    "canal_source": "declare",
+    "marche": "Europe ouverte",
+    "converti": true
+  },
+  "candidats": [
+    {
+      "id": "antivol-bloque-disque-avec-alarme-120-db-moto-scooter",
+      "nom": "Antivol bloque-disque avec alarme 120 dB (moto, scooter)",
+      "canal": "meta",
+      "reference": false,
+      "pays": "France, puis Belgique",
+      "verdict": "retenu",
+      "rang": 1,
+      "raison": null,
+      "mesures": {
+        "volume_fr": null,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 64.9,
+        "cout_livre": 17.65,
+        "coefficient": 3.68,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 54.08,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "prix_vente_ttc": {
+          "outil": "AliExpress",
+          "date": "2026-11-14",
+          "approximatif": true
+        },
+        "cout_livre": {
+          "outil": "AliExpress",
+          "date": "2026-11-14",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "planche-a-decouper-inox-304-double-face-grappe-titane-inox",
+      "nom": "Planche a decouper inox 304 double face (grappe titane / inox)",
+      "canal": "meta",
+      "reference": false,
+      "pays": "Italie, Espagne",
+      "verdict": "retenu",
+      "rang": 2,
+      "raison": null,
+      "mesures": {
+        "volume_fr": null,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 49.9,
+        "cout_livre": 7.6,
+        "coefficient": 6.57,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 41.58,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-11-14",
+          "approximatif": true
+        },
+        "cout_livre": {
+          "outil": "classeur",
+          "date": "2026-11-14",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "kit-compression-voyage-sacs-pompe-electrique-sans-fil",
+      "nom": "Kit compression voyage : sacs + pompe electrique sans fil",
+      "canal": "meta",
+      "reference": false,
+      "pays": "France",
+      "verdict": "retenu",
+      "rang": 3,
+      "raison": null,
+      "mesures": {
+        "volume_fr": null,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 59.9,
+        "cout_livre": 11.88,
+        "coefficient": 5.04,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 49.92,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-11-14",
+          "approximatif": true
+        },
+        "cout_livre": {
+          "outil": "classeur",
+          "date": "2026-11-14",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "antivol-de-volant-a-boucle-de-ceinture-voiture",
+      "nom": "Antivol de volant a boucle de ceinture (voiture)",
+      "canal": "meta",
+      "reference": false,
+      "pays": "France",
+      "verdict": "retenu",
+      "rang": 2,
+      "raison": null,
+      "mesures": {
+        "volume_fr": null,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 49.9,
+        "cout_livre": 13.49,
+        "coefficient": 3.7,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 41.58,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-11-14",
+          "approximatif": true
+        },
+        "cout_livre": {
+          "outil": "classeur",
+          "date": "2026-11-14",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "aspirateur-d-atelier-sur-batterie-d-outils-18-21-v-type-gritvac",
+      "nom": "Aspirateur d'atelier sur batterie d'outils 18-21 V (type GritVac)",
+      "canal": "meta",
+      "reference": false,
+      "pays": "France, Allemagne",
+      "verdict": "a_mesurer",
+      "rang": null,
+      "raison": "A SURVEILLER (Early trop jeune)",
+      "mesures": {
+        "volume_fr": null,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 129.0,
+        "cout_livre": 37.99,
+        "coefficient": 3.4,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 107.5,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-11-14",
+          "approximatif": true
+        },
+        "cout_livre": {
+          "outil": "classeur",
+          "date": "2026-11-14",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "sac-a-dos-d-aventure-a-hublot-pour-chat-type-catventure",
+      "nom": "Sac a dos d'aventure a hublot pour chat (type Catventure)",
+      "canal": "meta",
+      "reference": false,
+      "pays": "France",
+      "verdict": "a_mesurer",
+      "rang": null,
+      "raison": "PISTE CHAT n1 (France ; ou catalogue Chateliers)",
+      "mesures": {
+        "volume_fr": null,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 99.0,
+        "cout_livre": 30.99,
+        "coefficient": 3.19,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 82.5,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-11-14",
+          "approximatif": true
+        },
+        "cout_livre": {
+          "outil": "classeur",
+          "date": "2026-11-14",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "tapis-de-voiture-sur-mesure-type-whipmats",
+      "nom": "Tapis de voiture sur mesure (type whipmats)",
+      "canal": "meta",
+      "reference": false,
+      "pays": "France",
+      "verdict": "reserve",
+      "rang": null,
+      "raison": "Le plus gros scaler du lot hors marques (549 actives, ads x8,6 en 4 semaines, 1,9 M de personnes touchees par la meilleure ad), mais le sur-mesure par modele complique le drop et les retours.",
+      "mesures": {
+        "volume_fr": null,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 70.0,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 58.33,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-11-14",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "filet-de-rangement-au-plafond-de-la-voiture",
+      "nom": "Filet de rangement au plafond de la voiture",
+      "canal": "meta",
+      "reference": false,
+      "pays": "France ou Allemagne",
+      "verdict": "reserve",
+      "rang": null,
+      "raison": "Europe entierement vide et coefficient large, mais une seule preuve, ratio 1:1 et faible valeur percue : un filet se trouve a 15 EUR en rayon auto.",
+      "mesures": {
+        "volume_fr": null,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 39.9,
+        "cout_livre": 5.8,
+        "coefficient": 6.88,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 33.25,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-11-14",
+          "approximatif": true
+        },
+        "cout_livre": {
+          "outil": "classeur",
+          "date": "2026-11-14",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "lunchbox-chauffante-sur-batterie",
+      "nom": "Lunchbox chauffante sur batterie",
+      "canal": "meta",
+      "reference": false,
+      "pays": "aucun",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Vendeurs AliExpress notes 4,3 a 4,5, sous le seuil Qamar de 4,8 ; HeatsBox tient deja la France et l'Italie est saturee de generalistes.",
+      "mesures": {
+        "volume_fr": null,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 89.9,
+        "cout_livre": 26.03,
+        "coefficient": 3.45,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 74.92,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "prix_vente_ttc": {
+          "outil": "AliExpress",
+          "date": "2026-11-14",
+          "approximatif": true
+        },
+        "cout_livre": {
+          "outil": "AliExpress",
+          "date": "2026-11-14",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "sac-de-frappe-reflexe-cobra",
+      "nom": "Sac de frappe reflexe Cobra",
+      "canal": "meta",
+      "reference": false,
+      "pays": "aucun",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Bonne preuve (149 ads de plus d'un mois) mais coefficient x2,3 : sous le plancher x3 de Qamar, et un colis lourd.",
+      "mesures": {
+        "volume_fr": null,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 85.0,
+        "cout_livre": 37.19,
+        "coefficient": 2.29,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 70.83,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-11-14",
+          "approximatif": true
+        },
+        "cout_livre": {
+          "outil": "classeur",
+          "date": "2026-11-14",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "couette-sechage-rapide-housse-integree",
+      "nom": "Couette sechage rapide, housse integree",
+      "canal": "meta",
+      "reference": false,
+      "pays": "aucun",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Le marche est ouvert mais le produit exact (sechage 2 h, housse cousue) n'existe pas sur AliExpress : les resultats sont des couettes d'ete. Piste 1688 seulement, hors modele drop.",
+      "mesures": {
+        "volume_fr": null,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 84.58,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 70.48,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "prix_vente_ttc": {
+          "outil": "AliExpress",
+          "date": "2026-11-14",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "balance-ia-qui-compte-les-calories-camera",
+      "nom": "Balance IA qui compte les calories (camera)",
+      "canal": "meta",
+      "reference": false,
+      "pays": "a decider",
+      "verdict": "reserve",
+      "rang": null,
+      "raison": "Meilleur score de tri du crible et Europe vide, mais la preuve vend sur la perte de poids (V3) et une balance a camera avec application est un sourcing incertain.",
+      "mesures": {
+        "volume_fr": null,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 171.55,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 142.96,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-11-14",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "oreiller-cervical-memoire-de-forme-re-mesure-campagne-27",
+      "nom": "Oreiller cervical memoire de forme (re-mesure campagne 27)",
+      "canal": "meta",
+      "reference": false,
+      "pays": "aucun",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Qamar v2 : des concurrents installes qui font le meme funnel ferment le pays a une copie. Seul l'angle switch resterait, reserve aux boutiques a 50 K EUR de CA.",
+      "mesures": {
+        "volume_fr": null,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 99.0,
+        "cout_livre": 11.99,
+        "coefficient": 8.26,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 82.5,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-11-14",
+          "approximatif": true
+        },
+        "cout_livre": {
+          "outil": "classeur",
+          "date": "2026-11-14",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "imprimante-ia-a-autocollants-pour-enfants-dictee-vocale",
+      "nom": "Imprimante IA a autocollants pour enfants (dictee vocale)",
+      "canal": "meta",
+      "reference": false,
+      "pays": "France, Allemagne",
+      "verdict": "a_mesurer",
+      "rang": null,
+      "raison": "PISTE EMOTION (sourcing a instruire)",
+      "mesures": {
+        "volume_fr": null,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 77.0,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 64.17,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-11-14",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "peluche-lestee-2-kg-pour-calinuage",
+      "nom": "Peluche lestee 2 kg (pour Calinuage)",
+      "canal": "meta",
+      "reference": false,
+      "pays": "France via Calinuage ; DE, IT, ES pour une boutique neuve",
+      "verdict": "a_mesurer",
+      "rang": null,
+      "raison": "POUR CALINUAGE (France occupee pour une nouvelle boutique)",
+      "mesures": {
+        "volume_fr": null,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 63.0,
+        "cout_livre": null,
+        "coefficient": null,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 52.5,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-11-14",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    },
+    {
+      "id": "circuit-magnetique-avec-voiture-motorisee-type-thoson-magtrack",
+      "nom": "Circuit magnetique avec voiture motorisee (type Thoson MagTrack)",
+      "canal": "meta",
+      "reference": false,
+      "pays": "aucun",
+      "verdict": "ecarte",
+      "rang": null,
+      "raison": "Angle emotion tres fort (l'enfant construit au lieu de scroller) et preuve correcte, mais x1,7 a 59 EUR et la France vient d'etre prise par trois boutiques pour Noel.",
+      "mesures": {
+        "volume_fr": null,
+        "cpc": null,
+        "difficulte": null,
+        "intention": null,
+        "ads_actives": null,
+        "ads_plus_un_mois": null,
+        "ads_inactives": null,
+        "courbe_4_semaines": null,
+        "prix_vente_ttc": 59.0,
+        "cout_livre": 35.53,
+        "coefficient": 1.66,
+        "plancher_detail_fr": null,
+        "frais_variables_ht": null,
+        "pv_ht": 49.17,
+        "contribution": null,
+        "cac_max": null,
+        "roas_point_mort": null,
+        "cac_prevu_0_5": null,
+        "cac_prevu_2": null,
+        "conversion_mini": null,
+        "rentabilite": null
+      },
+      "sources": {
+        "prix_vente_ttc": {
+          "outil": "classeur",
+          "date": "2026-11-14",
+          "approximatif": true
+        },
+        "cout_livre": {
+          "outil": "classeur",
+          "date": "2026-11-14",
+          "approximatif": true
+        }
+      },
+      "vetos": [],
+      "grille": null,
+      "concurrents": [],
+      "delai_fournisseur": null
+    }
+  ]
+}

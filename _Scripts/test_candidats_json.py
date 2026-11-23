@@ -156,6 +156,76 @@ def test_cli_codes_de_sortie():
         r = subprocess.run([sys.executable, str(SCRIPT), "verifier", t], capture_output=True, text=True)
         assert r.returncode == 1 and "mesure prix_vente_ttc sans source" in r.stdout
 
+VAULT = Path(__file__).resolve().parent.parent
+RECH = VAULT / "04_CERVEAU_NICHE_ET_SOURCING/Recherches"
+
+
+def test_deduire_canal_frontmatter_prime():
+    assert cj.deduire_canal({"canal": "Meta (interruption)"}, "Campagne 24 (déco × Google Ads)", "") == "meta"
+    assert cj.deduire_canal({}, "Campagne 24 (déco intérieure × Google Ads)", "") == "google"
+    assert cj.deduire_canal({}, "Campagne 27 (niche Meta, grille impulsion)", "") == "meta"
+    assert cj.deduire_canal({}, "double canal Meta × Google", "") == "double"
+    assert cj.deduire_canal({}, "Équipement de marque grand public", "") is None
+
+
+def test_classer_verdict():
+    assert cj.classer_verdict("Top 2 · retenu") == ("retenu", 2)
+    assert cj.classer_verdict("Écarté · V7") == ("ecarte", None)
+    assert cj.classer_verdict("Pressentie") == ("a_mesurer", None)   # inconnu
+    assert cj.classer_verdict("Réserve") == ("reserve", None)
+    assert cj.classer_verdict("V7, PAYANT SEULEMENT : MORT AU lancement") == ("ecarte", None)
+    assert cj.classer_verdict(None) == ("a_mesurer", None)
+
+
+def test_convertir_campagne_28_reelle():
+    # le vrai classeur porte 16 lignes produit (le brief en annonçait 9) ; frontmatter canal présent
+    d = cj.convertir(RECH / "2026-11-14 - Campagne 28 (Qamar v2, TrendTrack)", ecrire=False)
+    assert d["campagne"]["canal"] == "meta" and d["campagne"]["canal_source"] == "declare" and d["campagne"]["numero"] == 28
+    assert len(d["candidats"]) == 16
+    assert all(c["sources"].get(k, {}).get("approximatif") for c in d["candidats"]
+               for k, v in c["mesures"].items() if v is not None and k not in cj.CALCULEES)
+    assert d["candidats"][0]["verdict"] == "retenu" and d["candidats"][0]["rang"] == 1
+    assert cj.verifier_donnees(d) == []
+
+
+def test_convertir_dossier_sans_classeur():
+    with tempfile.TemporaryDirectory() as t:
+        dossier = Path(t) / "2026-10-11 — Doudou-nounours et plaid"
+        dossier.mkdir()
+        (dossier / "Synthèse.md").write_text("# x\n")
+        d = cj.convertir(dossier, ecrire=False)
+        assert d["candidats"] == [] and d["campagne"]["raison"] == "Recherche.xlsx absent"
+        assert d["campagne"]["numero"] is None and d["campagne"]["date"] == "2026-10-11"
+        assert d["campagne"]["canal"] is None and d["campagne"]["canal_source"] == "deduit"
+        assert cj.verifier_donnees(d) == []
+
+
+def test_convertir_ecrit_et_refuse_d_ecraser_une_campagne_declaree():
+    with tempfile.TemporaryDirectory() as t:
+        dossier = Path(t) / "2026-10-11 — Campagne 99 (Google Ads)"
+        dossier.mkdir()
+        assert cj.main(["convertir", str(dossier)]) == 0 and cj.verifier(dossier) == []
+        assert cj.main(["convertir", str(dossier)]) == 0     # une conversion se rejoue
+        d = json.loads((dossier / "candidats.json").read_text())
+        d["campagne"]["converti"] = False
+        (dossier / "candidats.json").write_text(json.dumps(d))
+        assert cj.main(["convertir", str(dossier)]) == 1     # jamais écraser un fichier construit
+
+
+def test_lister_table():
+    with tempfile.TemporaryDirectory() as t:
+        dossier = Path(t) / "2026-11-04 - Campagne 27 (niche Meta)"
+        dossier.mkdir()
+        _un_candidat(dossier, verdict="ecarte")
+        d = json.loads((dossier / "candidats.json").read_text())
+        d["campagne"].update(numero=27, canal="meta")
+        d["candidats"].append(dict(d["candidats"][0], id="b", verdict="retenu", rang=1, reference=False))
+        d["candidats"].append(dict(d["candidats"][0], id="ref", reference=True))
+        (dossier / "candidats.json").write_text(json.dumps(d))
+        out = cj.lister(Path(t))
+        assert out.splitlines()[0] == "| Campagne | Canal | Candidats | Retenus | Écartés |"
+        assert "| Campagne 27 | meta | 2 | 1 | 1 |" in out
+
 
 if __name__ == "__main__":  # pytest n'est pas installé dans ce vault : runner minimal
     echecs = 0
