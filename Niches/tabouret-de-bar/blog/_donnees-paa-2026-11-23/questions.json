@@ -1,253 +1,503 @@
 [
  {
   "question": "Quelle hauteur de tabouret de bar choisir pour une table de 90 cm de haut ?",
-  "nb_serp": 11,
+  "nb_serp": 17,
   "rang_min": 2,
   "domaines": "delavelle-design.fr",
   "sujet": "oui",
   "deja_hn": "",
   "semrush": "hauteur tabouret de bar (1460)",
-  "seeds": "comment choisir un tabouret de bar | différence entre tabouret de bar et tabouret de comptoir | quel espace entre deux tabourets de bar | quel poids supporte un tabouret de bar | quel prix pour un tabouret de bar de qualité | quel tabouret de bar pour une cuisine blanche | quelle couleur de tabouret de bar choisir | quelle hauteur de tabouret de bar choisir | quelle hauteur de tabouret pour un ilot central | tabouret de bar 65 ou 75 cm | tabouret de bar extérieur quelle matière"
+  "seeds": "comment choisir un tabouret de bar | différence entre tabouret de bar et tabouret de comptoir | faut-il un dossier sur un tabouret de bar | pourquoi choisir un tabouret de bar pivotant | pourquoi choisir un tabouret de bar pliant | quel espace entre deux tabourets de bar | quel est l'intérêt d'un tabouret de bar réglable | quel est le tabouret de bar le plus confortable | quel poids supporte un tabouret de bar | quel prix pour un tabouret de bar de qualité | quel tabouret de bar pour une cuisine blanche | quelle couleur de tabouret de bar choisir | quelle hauteur de tabouret de bar choisir | quelle hauteur de tabouret pour un ilot central | quelle matière choisir pour un tabouret de bar | tabouret de bar 65 ou 75 cm | tabouret de bar extérieur quelle matière"
  },
  {
   "question": "Quel est le prix d'un tabouret de bar ?",
-  "nb_serp": 11,
-  "rang_min": 5,
+  "nb_serp": 17,
+  "rang_min": 3,
   "domaines": "ikea.com, mondedutabouret.fr",
   "sujet": "oui",
   "deja_hn": "",
   "semrush": "",
-  "seeds": "comment choisir un tabouret de bar | différence entre chaise de bar et tabouret de bar | différence entre tabouret de bar et tabouret de comptoir | quel espace entre deux tabourets de bar | quel poids supporte un tabouret de bar | quel prix pour un tabouret de bar de qualité | quel tabouret de bar pour une cuisine blanche | quelle couleur de tabouret de bar choisir | tabouret de bar extérieur quelle matière | tabouret de bar qui descend tout seul | tabouret de bar rotin entretien"
- },
- {
-  "question": "Où puis-je acheter une chaise de bar de 65 cm de hauteur ?",
-  "nb_serp": 10,
-  "rang_min": 3,
-  "domaines": "maisonpavane.com",
-  "sujet": "oui",
-  "deja_hn": "",
-  "semrush": "hauteur chaise de bar (860)",
-  "seeds": "comment choisir un tabouret de bar | comment choisir une chaise de bar | différence entre chaise de bar et tabouret de bar | différence entre tabouret de bar et tabouret de comptoir | quel espace entre deux tabourets de bar | quel poids supporte un tabouret de bar | quel prix pour un tabouret de bar de qualité | quelle hauteur de tabouret de bar choisir | quelle hauteur pour un plan snack | tabouret de bar 65 ou 75 cm"
- },
- {
-  "question": "Quelle hauteur de tabouret choisir pour un bar de 110 cm de hauteur ?",
-  "nb_serp": 9,
-  "rang_min": 6,
-  "domaines": "delavelle-design.fr",
-  "sujet": "oui",
-  "deja_hn": "chaise-de-bar : Quelle hauteur de chaise de bar pour un bar de 110 cm ? (0.57)",
-  "semrush": "hauteur tabouret de bar (1460)",
-  "seeds": "comment choisir un tabouret de bar | différence entre tabouret de bar et tabouret de comptoir | quel espace entre deux tabourets de bar | quel poids supporte un tabouret de bar | quel prix pour un tabouret de bar de qualité | quel tabouret de bar pour une cuisine blanche | quelle couleur de tabouret de bar choisir | quelle hauteur de tabouret pour un ilot central | tabouret de bar 65 ou 75 cm"
- },
- {
-  "question": "Où puis-je trouver une chaise pour table haute de 90 cm ?",
-  "nb_serp": 9,
-  "rang_min": 9,
-  "domaines": "la-galette-de-chaise.fr",
-  "sujet": "oui",
-  "deja_hn": "",
-  "semrush": "",
-  "seeds": "comment choisir un tabouret de bar | comment choisir une chaise de bar | différence entre chaise de bar et tabouret de bar | quel espace entre deux tabourets de bar | quel poids supporte un tabouret de bar | quel prix pour un tabouret de bar de qualité | quelle hauteur de tabouret de bar choisir | quelle hauteur de tabouret pour un ilot central | tabouret de bar 65 ou 75 cm"
+  "seeds": "comment choisir un tabouret de bar | différence entre chaise de bar et tabouret de bar | différence entre tabouret de bar et tabouret de comptoir | faut-il un dossier sur un tabouret de bar | pourquoi choisir un tabouret de bar pivotant | pourquoi choisir un tabouret de bar pliant | quel espace entre deux tabourets de bar | quel est l'intérêt d'un tabouret de bar réglable | quel est le tabouret de bar le plus confortable | quel poids supporte un tabouret de bar | quel prix pour un tabouret de bar de qualité | quel tabouret de bar pour une cuisine blanche | quelle couleur de tabouret de bar choisir | quelle matière choisir pour un tabouret de bar | tabouret de bar extérieur quelle matière | tabouret de bar qui descend tout seul | tabouret de bar rotin entretien"
  },
  {
   "question": "Quel tabouret de bar choisir ?",
-  "nb_serp": 8,
+  "nb_serp": 14,
   "rang_min": 1,
   "domaines": "leroymerlin.fr",
   "sujet": "oui",
   "deja_hn": "tabouret-de-bar-reglable : Quelle plage choisir pour un tabouret de bar réglable ? (0.60)",
   "semrush": "choisir tabouret de bar (40)",
-  "seeds": "différence entre tabouret de bar et tabouret de comptoir | quel espace entre deux tabourets de bar | quel prix pour un tabouret de bar de qualité | quel tabouret de bar pour une cuisine blanche | tabouret de bar 65 ou 75 cm | tabouret de bar extérieur quelle matière | tabouret de bar mal au dos | tabouret de bar qui descend tout seul"
+  "seeds": "différence entre tabouret de bar et tabouret de comptoir | faut-il un dossier sur un tabouret de bar | pourquoi choisir un tabouret de bar pivotant | pourquoi choisir un tabouret de bar pliant | quel espace entre deux tabourets de bar | quel est l'intérêt d'un tabouret de bar réglable | quel est le tabouret de bar le plus confortable | quel prix pour un tabouret de bar de qualité | quel tabouret de bar pour une cuisine blanche | quelle matière choisir pour un tabouret de bar | tabouret de bar 65 ou 75 cm | tabouret de bar extérieur quelle matière | tabouret de bar mal au dos | tabouret de bar qui descend tout seul"
+ },
+ {
+  "question": "Quelle hauteur de tabouret choisir pour un bar de 110 cm de hauteur ?",
+  "nb_serp": 14,
+  "rang_min": 6,
+  "domaines": "delavelle-design.fr",
+  "sujet": "oui",
+  "deja_hn": "chaise-de-bar : Quelle hauteur de chaise de bar pour un bar de 110 cm ? (0.57)",
+  "semrush": "hauteur tabouret de bar (1460)",
+  "seeds": "comment choisir un tabouret de bar | différence entre tabouret de bar et tabouret de comptoir | faut-il un dossier sur un tabouret de bar | pourquoi choisir un tabouret de bar pivotant | pourquoi choisir un tabouret de bar pliant | quel espace entre deux tabourets de bar | quel est l'intérêt d'un tabouret de bar réglable | quel est le tabouret de bar le plus confortable | quel poids supporte un tabouret de bar | quel prix pour un tabouret de bar de qualité | quel tabouret de bar pour une cuisine blanche | quelle couleur de tabouret de bar choisir | quelle hauteur de tabouret pour un ilot central | tabouret de bar 65 ou 75 cm"
+ },
+ {
+  "question": "Comment choisir ses tabourets de bar ?",
+  "nb_serp": 12,
+  "rang_min": 1,
+  "domaines": "leroymerlin.fr",
+  "sujet": "oui",
+  "deja_hn": "chaise-de-bar : Comment choisir une chaise de bar ? (0.50)",
+  "semrush": "",
+  "seeds": "comment choisir un tabouret de bar | différence entre tabouret de bar et tabouret de comptoir | pourquoi choisir un tabouret de bar pivotant | pourquoi choisir un tabouret de bar pliant | quel est l'intérêt d'un tabouret de bar réglable | quel est le tabouret de bar le plus confortable | quel tabouret de bar pour une cuisine blanche | quelle couleur de tabouret de bar choisir | quelle hauteur de tabouret de bar choisir | quelle matière choisir pour un tabouret de bar | tabouret de bar 65 ou 75 cm | tabouret de bar extérieur quelle matière"
  },
  {
   "question": "Quelles sont les dimensions standard d'un tabouret ?",
-  "nb_serp": 8,
-  "rang_min": 8,
+  "nb_serp": 12,
+  "rang_min": 7,
   "domaines": "osaupt.com",
   "sujet": "oui",
   "deja_hn": "",
   "semrush": "",
-  "seeds": "comment choisir un tabouret de bar | différence entre chaise de bar et tabouret de bar | différence entre tabouret de bar et tabouret de comptoir | quel poids supporte un tabouret de bar | quel prix pour un tabouret de bar de qualité | quelle hauteur de tabouret de bar choisir | quelle hauteur de tabouret pour un ilot central | tabouret de bar 65 ou 75 cm"
+  "seeds": "combien de tabourets autour d'un ilot central | comment choisir un tabouret de bar | différence entre chaise de bar et tabouret de bar | différence entre tabouret de bar et tabouret de comptoir | pourquoi choisir un tabouret de bar pivotant | quel est le tabouret de bar le plus confortable | quel poids supporte un tabouret de bar | quel prix pour un tabouret de bar de qualité | quelle hauteur de tabouret de bar choisir | quelle hauteur de tabouret pour un ilot central | quelle matière choisir pour un tabouret de bar | tabouret de bar 65 ou 75 cm"
+ },
+ {
+  "question": "Où puis-je acheter une chaise de bar de 65 cm de hauteur ?",
+  "nb_serp": 11,
+  "rang_min": 3,
+  "domaines": "maisonpavane.com",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "hauteur chaise de bar (860)",
+  "seeds": "comment choisir un tabouret de bar | comment choisir une chaise de bar | différence entre chaise de bar et tabouret de bar | différence entre tabouret de bar et tabouret de comptoir | quel espace entre deux tabourets de bar | quel poids supporte un tabouret de bar | quel prix pour un tabouret de bar de qualité | quelle hauteur de tabouret de bar choisir | quelle hauteur pour un plan snack | quelle matière choisir pour un tabouret de bar | tabouret de bar 65 ou 75 cm"
+ },
+ {
+  "question": "Où puis-je trouver une chaise pour table haute de 90 cm ?",
+  "nb_serp": 11,
+  "rang_min": 9,
+  "domaines": "la-galette-de-chaise.fr",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment choisir un tabouret de bar | comment choisir une chaise de bar | différence entre chaise de bar et tabouret de bar | quel espace entre deux tabourets de bar | quel est le tabouret de bar le plus confortable | quel poids supporte un tabouret de bar | quel prix pour un tabouret de bar de qualité | quelle chaise haute pour une personne âgée | quelle hauteur de tabouret de bar choisir | quelle hauteur de tabouret pour un ilot central | tabouret de bar 65 ou 75 cm"
  },
  {
   "question": "Quelle est la taille idéale d'un tabouret de bar ?",
-  "nb_serp": 7,
+  "nb_serp": 10,
   "rang_min": 1,
   "domaines": "delavelle-design.fr",
   "sujet": "oui",
   "deja_hn": "",
   "semrush": "taille tabouret de bar (30)",
-  "seeds": "comment choisir un tabouret de bar | quel espace entre deux tabourets de bar | quel poids supporte un tabouret de bar | quel tabouret de bar pour une cuisine blanche | quelle couleur de tabouret de bar choisir | tabouret de bar 65 ou 75 cm | tabouret de bar extérieur quelle matière"
- },
- {
-  "question": "Quelle est la taille idéale pour un bar ?",
-  "nb_serp": 7,
-  "rang_min": 2,
-  "domaines": "ynspir.com",
-  "sujet": "oui",
-  "deja_hn": "",
-  "semrush": "",
-  "seeds": "comment choisir un tabouret de bar | différence entre tabouret de bar et tabouret de comptoir | quel espace entre deux tabourets de bar | quel poids supporte un tabouret de bar | quelle hauteur de bar de cuisine | quelle hauteur de tabouret de bar choisir | tabouret de bar 65 ou 75 cm"
- },
- {
-  "question": "Comment choisir ses tabourets de bar ?",
-  "nb_serp": 7,
-  "rang_min": 2,
-  "domaines": "leroymerlin.fr",
-  "sujet": "oui",
-  "deja_hn": "chaise-de-bar : Comment choisir une chaise de bar ? (0.50)",
-  "semrush": "",
-  "seeds": "comment choisir un tabouret de bar | différence entre tabouret de bar et tabouret de comptoir | quel tabouret de bar pour une cuisine blanche | quelle couleur de tabouret de bar choisir | quelle hauteur de tabouret de bar choisir | tabouret de bar 65 ou 75 cm | tabouret de bar extérieur quelle matière"
+  "seeds": "comment choisir un tabouret de bar | pourquoi choisir un tabouret de bar pivotant | pourquoi choisir un tabouret de bar pliant | quel espace entre deux tabourets de bar | quel est le tabouret de bar le plus confortable | quel poids supporte un tabouret de bar | quel tabouret de bar pour une cuisine blanche | quelle couleur de tabouret de bar choisir | tabouret de bar 65 ou 75 cm | tabouret de bar extérieur quelle matière"
  },
  {
   "question": "Quelle hauteur de tabouret pour un bar de 110 cm ?",
-  "nb_serp": 7,
+  "nb_serp": 10,
   "rang_min": 2,
   "domaines": "jmf-mobilier.com",
   "sujet": "oui",
   "deja_hn": "chaise-de-bar : Quelle hauteur de chaise de bar pour un bar de 110 cm ? (0.67)",
   "semrush": "hauteur tabouret de bar (1460)",
-  "seeds": "différence entre chaise de bar et tabouret de bar | quel espace entre deux tabourets de bar | quel poids supporte un tabouret de bar | quelle hauteur de bar de cuisine | quelle hauteur de tabouret de bar choisir | quelle hauteur de tabouret pour un ilot central | tabouret de bar 65 ou 75 cm"
- },
- {
-  "question": "Quelle hauteur de tabouret pour un bar de 88 cm ?",
-  "nb_serp": 7,
-  "rang_min": 3,
-  "domaines": "delavelle-design.fr",
-  "sujet": "oui",
-  "deja_hn": "",
-  "semrush": "hauteur tabouret de bar (1460)",
-  "seeds": "comment choisir un tabouret de bar | quel espace entre deux tabourets de bar | quel poids supporte un tabouret de bar | quel tabouret de bar pour une cuisine blanche | quelle hauteur de tabouret de bar choisir | quelle hauteur de tabouret pour un ilot central | tabouret de bar 65 ou 75 cm"
- },
- {
-  "question": "Quelle hauteur de tabouret pour un bar de 90cm ?",
-  "nb_serp": 6,
-  "rang_min": 2,
-  "domaines": "4-pieds.com",
-  "sujet": "oui",
-  "deja_hn": "",
-  "semrush": "hauteur tabouret de bar (1460)",
-  "seeds": "comment choisir un tabouret de bar | différence entre tabouret de bar et tabouret de comptoir | quel espace entre deux tabourets de bar | quel poids supporte un tabouret de bar | quel prix pour un tabouret de bar de qualité | tabouret de bar 65 ou 75 cm"
- },
- {
-  "question": "Quelle est la bonne hauteur pour un tabouret de bar ?",
-  "nb_serp": 6,
-  "rang_min": 5,
-  "domaines": "delavelle-design.fr",
-  "sujet": "oui",
-  "deja_hn": "tabouret-de-bar-avec-dossier : Quelle hauteur de dossier pour un tabouret de bar avec dossier confortable ? (0.50)",
-  "semrush": "hauteur tabouret de bar (1460)",
-  "seeds": "comment choisir un tabouret de bar | différence entre tabouret de bar et tabouret de comptoir | quel poids supporte un tabouret de bar | quel tabouret de bar pour une cuisine blanche | quelle hauteur de tabouret de bar choisir | tabouret de bar 65 ou 75 cm"
- },
- {
-  "question": "Quelle hauteur de chaise pour table de 93 cm ?",
-  "nb_serp": 6,
-  "rang_min": 6,
-  "domaines": "you.fr",
-  "sujet": "oui",
-  "deja_hn": "",
-  "semrush": "",
-  "seeds": "comment choisir un tabouret de bar | quel espace entre deux tabourets de bar | quel poids supporte un tabouret de bar | quelle hauteur de tabouret de bar choisir | quelle hauteur de tabouret pour un ilot central | tabouret de bar 65 ou 75 cm"
- },
- {
-  "question": "Quelle est la hauteur idéale pour une table mange-debout dans une cuisine ?",
-  "nb_serp": 6,
-  "rang_min": 9,
-  "domaines": "ynspir.com",
-  "sujet": "oui",
-  "deja_hn": "",
-  "semrush": "",
-  "seeds": "comment choisir un tabouret de bar | différence entre tabouret de bar et tabouret de comptoir | quel espace entre deux tabourets de bar | quelle hauteur de bar de cuisine | quelle hauteur de tabouret de bar choisir | quelle hauteur de tabouret pour un ilot central"
- },
- {
-  "question": "Comment rehausser des tabourets de bar ?",
-  "nb_serp": 6,
-  "rang_min": 9,
-  "domaines": "4-pieds.com",
-  "sujet": "oui",
-  "deja_hn": "",
-  "semrush": "",
-  "seeds": "comment choisir un tabouret de bar | différence entre tabouret de bar et tabouret de comptoir | quel espace entre deux tabourets de bar | quelle couleur de tabouret de bar choisir | quelle hauteur de tabouret de bar choisir | tabouret de bar 65 ou 75 cm"
- },
- {
-  "question": "Quelle hauteur de chaise pour table 80 cm ?",
-  "nb_serp": 6,
-  "rang_min": 11,
-  "domaines": "addesign.fr",
-  "sujet": "oui",
-  "deja_hn": "",
-  "semrush": "",
-  "seeds": "comment choisir une chaise de bar | quel espace entre deux tabourets de bar | quel poids supporte un tabouret de bar | quelle hauteur de bar de cuisine | quelle hauteur de tabouret de bar choisir | tabouret de bar 65 ou 75 cm"
- },
- {
-  "question": "Où puis-je trouver des chaises de bar chez IKEA ?",
-  "nb_serp": 6,
-  "rang_min": 16,
-  "domaines": "",
-  "sujet": "oui",
-  "deja_hn": "",
-  "semrush": "",
-  "seeds": "différence entre chaise de bar et tabouret de bar | quel poids supporte un tabouret de bar | quel prix pour un tabouret de bar de qualité | quel tabouret de bar pour une cuisine blanche | quelle couleur de tabouret de bar choisir | tabouret de bar qui descend tout seul"
- },
- {
-  "question": "Où puis-je trouver un tabouret chez Brico Dépôt ?",
-  "nb_serp": 6,
-  "rang_min": 17,
-  "domaines": "",
-  "sujet": "oui",
-  "deja_hn": "",
-  "semrush": "",
-  "seeds": "différence entre tabouret de bar et tabouret de comptoir | quel prix pour un tabouret de bar de qualité | quel tabouret de bar pour une cuisine blanche | quelle couleur de tabouret de bar choisir | tabouret de bar 65 ou 75 cm | tabouret de bar extérieur quelle matière"
- },
- {
-  "question": "Quelle hauteur de tabouret pour un bar de 95 cm ?",
-  "nb_serp": 5,
-  "rang_min": 1,
-  "domaines": "4-pieds.com",
-  "sujet": "oui",
-  "deja_hn": "",
-  "semrush": "hauteur tabouret de bar (1460)",
-  "seeds": "différence entre chaise de bar et tabouret de bar | différence entre tabouret de bar et tabouret de comptoir | quelle hauteur de tabouret de bar choisir | quelle hauteur de tabouret pour un ilot central | tabouret de bar 65 ou 75 cm"
- },
- {
-  "question": "Quelle est la hauteur standard d'un bar professionnel avec tabouret ?",
-  "nb_serp": 5,
-  "rang_min": 7,
-  "domaines": "barcircus.com",
-  "sujet": "oui",
-  "deja_hn": "",
-  "semrush": "hauteur tabouret de bar (1460)",
-  "seeds": "comment choisir un tabouret de bar | différence entre tabouret de bar et tabouret de comptoir | quel poids supporte un tabouret de bar | quelle hauteur de tabouret de bar choisir | tabouret de bar 65 ou 75 cm"
+  "seeds": "différence entre chaise de bar et tabouret de bar | quel espace entre deux tabourets de bar | quel est l'intérêt d'un tabouret de bar réglable | quel est le tabouret de bar le plus confortable | quel poids supporte un tabouret de bar | quelle hauteur de bar de cuisine | quelle hauteur de tabouret de bar choisir | quelle hauteur de tabouret pour un ilot central | quelle matière choisir pour un tabouret de bar | tabouret de bar 65 ou 75 cm"
  },
  {
   "question": "Quelle hauteur de tabouret pour un ilot de 92 cm ?",
-  "nb_serp": 5,
+  "nb_serp": 10,
   "rang_min": 7,
   "domaines": "maisonpavane.com",
   "sujet": "oui",
   "deja_hn": "",
   "semrush": "",
-  "seeds": "comment choisir un tabouret de bar | quel espace entre deux tabourets de bar | quel poids supporte un tabouret de bar | quelle hauteur de tabouret de bar choisir | quelle hauteur de tabouret pour un ilot central"
+  "seeds": "combien de tabourets autour d'un ilot central | comment choisir un tabouret de bar | faut-il un dossier sur un tabouret de bar | pourquoi choisir un tabouret de bar pivotant | pourquoi choisir un tabouret de bar pliant | quel espace entre deux tabourets de bar | quel est l'intérêt d'un tabouret de bar réglable | quel poids supporte un tabouret de bar | quelle hauteur de tabouret de bar choisir | quelle hauteur de tabouret pour un ilot central"
+ },
+ {
+  "question": "Comment rehausser des tabourets de bar ?",
+  "nb_serp": 10,
+  "rang_min": 8,
+  "domaines": "4-pieds.com",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment choisir un tabouret de bar | différence entre tabouret de bar et tabouret de comptoir | faut-il un dossier sur un tabouret de bar | pourquoi choisir un tabouret de bar pivotant | quel espace entre deux tabourets de bar | quel est l'intérêt d'un tabouret de bar réglable | quelle couleur de tabouret de bar choisir | quelle hauteur de tabouret de bar choisir | quelle matière choisir pour un tabouret de bar | tabouret de bar 65 ou 75 cm"
+ },
+ {
+  "question": "Quelle hauteur de tabouret pour un bar de 90cm ?",
+  "nb_serp": 9,
+  "rang_min": 2,
+  "domaines": "4-pieds.com",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "hauteur tabouret de bar (1460)",
+  "seeds": "comment choisir un tabouret de bar | différence entre tabouret de bar et tabouret de comptoir | pourquoi choisir un tabouret de bar pivotant | pourquoi choisir un tabouret de bar pliant | quel espace entre deux tabourets de bar | quel est le tabouret de bar le plus confortable | quel poids supporte un tabouret de bar | quel prix pour un tabouret de bar de qualité | tabouret de bar 65 ou 75 cm"
+ },
+ {
+  "question": "Quelle est la bonne hauteur pour un tabouret de bar ?",
+  "nb_serp": 9,
+  "rang_min": 2,
+  "domaines": "delavelle-design.fr",
+  "sujet": "oui",
+  "deja_hn": "tabouret-de-bar-avec-dossier : Quelle hauteur de dossier pour un tabouret de bar avec dossier confortable ? (0.50)",
+  "semrush": "hauteur tabouret de bar (1460)",
+  "seeds": "comment choisir un tabouret de bar | différence entre tabouret de bar et tabouret de comptoir | faut-il un dossier sur un tabouret de bar | quel est l'intérêt d'un tabouret de bar réglable | quel poids supporte un tabouret de bar | quel tabouret de bar pour une cuisine blanche | quelle hauteur de tabouret de bar choisir | quelle matière choisir pour un tabouret de bar | tabouret de bar 65 ou 75 cm"
+ },
+ {
+  "question": "Quelle est la taille idéale pour un bar ?",
+  "nb_serp": 9,
+  "rang_min": 2,
+  "domaines": "ynspir.com",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment choisir un tabouret de bar | différence entre tabouret de bar et tabouret de comptoir | pourquoi choisir un tabouret de bar pivotant | quel espace entre deux tabourets de bar | quel est le tabouret de bar le plus confortable | quel poids supporte un tabouret de bar | quelle hauteur de bar de cuisine | quelle hauteur de tabouret de bar choisir | tabouret de bar 65 ou 75 cm"
+ },
+ {
+  "question": "Quelle hauteur de tabouret pour un bar de 80 cm ?",
+  "nb_serp": 9,
+  "rang_min": 3,
+  "domaines": "delavelle-design.fr",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "hauteur tabouret de bar (1460)",
+  "seeds": "faut-il un dossier sur un tabouret de bar | pourquoi choisir un tabouret de bar pliant | quel est l'intérêt d'un tabouret de bar réglable | quel est le tabouret de bar le plus confortable | quel prix pour un tabouret de bar de qualité | quelle hauteur de bar de cuisine | quelle hauteur de tabouret pour un ilot central | quelle matière choisir pour un tabouret de bar | tabouret de bar qui descend tout seul"
+ },
+ {
+  "question": "Où puis-je trouver des chaises de bar chez IKEA ?",
+  "nb_serp": 9,
+  "rang_min": 12,
+  "domaines": "ikea.com",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "différence entre chaise de bar et tabouret de bar | pourquoi choisir un tabouret de bar pivotant | pourquoi choisir un tabouret de bar pliant | quel poids supporte un tabouret de bar | quel prix pour un tabouret de bar de qualité | quel tabouret de bar pour une cuisine blanche | quelle couleur de tabouret de bar choisir | quelle matière choisir pour un tabouret de bar | tabouret de bar qui descend tout seul"
+ },
+ {
+  "question": "Quelle est la meilleure chaise ergonomique en 2026 ?",
+  "nb_serp": 9,
+  "rang_min": 13,
+  "domaines": "flexispot.ca",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment choisir une chaise de bar | différence entre chaise de bar et tabouret de bar | faut-il un dossier sur un tabouret de bar | pourquoi choisir un tabouret de bar pivotant | pourquoi choisir un tabouret de bar pliant | quel est l'intérêt d'un tabouret de bar réglable | quel est le tabouret de bar le plus confortable | quelle chaise haute pour une personne âgée | tabouret de bar mal au dos"
+ },
+ {
+  "question": "Quelle hauteur de tabouret pour un bar de 88 cm ?",
+  "nb_serp": 8,
+  "rang_min": 3,
+  "domaines": "delavelle-design.fr",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "hauteur tabouret de bar (1460)",
+  "seeds": "comment choisir un tabouret de bar | quel espace entre deux tabourets de bar | quel est l'intérêt d'un tabouret de bar réglable | quel poids supporte un tabouret de bar | quel tabouret de bar pour une cuisine blanche | quelle hauteur de tabouret de bar choisir | quelle hauteur de tabouret pour un ilot central | tabouret de bar 65 ou 75 cm"
+ },
+ {
+  "question": "Quelle hauteur de chaise pour table de 93 cm ?",
+  "nb_serp": 8,
+  "rang_min": 6,
+  "domaines": "you.fr",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment choisir un tabouret de bar | pourquoi choisir un tabouret de bar pliant | quel espace entre deux tabourets de bar | quel est le tabouret de bar le plus confortable | quel poids supporte un tabouret de bar | quelle hauteur de tabouret de bar choisir | quelle hauteur de tabouret pour un ilot central | tabouret de bar 65 ou 75 cm"
+ },
+ {
+  "question": "Quelle est la hauteur standard d'un bar professionnel avec tabouret ?",
+  "nb_serp": 7,
+  "rang_min": 7,
+  "domaines": "barcircus.com",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "hauteur tabouret de bar (1460)",
+  "seeds": "comment choisir un tabouret de bar | différence entre tabouret de bar et tabouret de comptoir | pourquoi choisir un tabouret de bar pivotant | quel est le tabouret de bar le plus confortable | quel poids supporte un tabouret de bar | quelle hauteur de tabouret de bar choisir | tabouret de bar 65 ou 75 cm"
  },
  {
   "question": "Quelle hauteur de tabouret pour table de 100 cm ?",
-  "nb_serp": 5,
+  "nb_serp": 7,
   "rang_min": 7,
   "domaines": "4-pieds.com",
   "sujet": "oui",
   "deja_hn": "",
   "semrush": "",
-  "seeds": "comment choisir un tabouret de bar | quel espace entre deux tabourets de bar | quel poids supporte un tabouret de bar | quelle hauteur de tabouret de bar choisir | quelle hauteur de tabouret pour un ilot central"
+  "seeds": "comment choisir un tabouret de bar | pourquoi choisir un tabouret de bar pivotant | quel espace entre deux tabourets de bar | quel poids supporte un tabouret de bar | quelle hauteur de tabouret de bar choisir | quelle hauteur de tabouret pour un ilot central | quelle matière choisir pour un tabouret de bar"
+ },
+ {
+  "question": "Quelle hauteur de tabouret pour un bar de 85 cm ?",
+  "nb_serp": 7,
+  "rang_min": 7,
+  "domaines": "4-pieds.com",
+  "sujet": "oui",
+  "deja_hn": "tabouret-de-bar-65-cm : Un tabouret de bar de 65 cm convient-il à un plan de 85 cm ? (0.50)",
+  "semrush": "hauteur tabouret de bar (1460)",
+  "seeds": "pourquoi choisir un tabouret de bar pivotant | pourquoi choisir un tabouret de bar pliant | quel espace entre deux tabourets de bar | quel est le tabouret de bar le plus confortable | quel poids supporte un tabouret de bar | quelle hauteur de tabouret pour un ilot central | tabouret de bar extérieur quelle matière"
+ },
+ {
+  "question": "Quelle est la hauteur idéale pour une table mange-debout dans une cuisine ?",
+  "nb_serp": 7,
+  "rang_min": 9,
+  "domaines": "ynspir.com",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment choisir un tabouret de bar | différence entre tabouret de bar et tabouret de comptoir | pourquoi choisir un tabouret de bar pivotant | quel espace entre deux tabourets de bar | quelle hauteur de bar de cuisine | quelle hauteur de tabouret de bar choisir | quelle hauteur de tabouret pour un ilot central"
+ },
+ {
+  "question": "Où puis-je trouver un tabouret de bar pas cher ?",
+  "nb_serp": 7,
+  "rang_min": 11,
+  "domaines": "idmarket.com",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment choisir un tabouret de bar | différence entre tabouret de bar et tabouret de comptoir | pourquoi choisir un tabouret de bar pliant | quel est le tabouret de bar le plus confortable | quelle matière choisir pour un tabouret de bar | tabouret de bar 65 ou 75 cm | tabouret de bar qui descend tout seul"
+ },
+ {
+  "question": "Quelle hauteur de chaise pour table 80 cm ?",
+  "nb_serp": 7,
+  "rang_min": 11,
+  "domaines": "addesign.fr",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment choisir une chaise de bar | pourquoi choisir un tabouret de bar pivotant | quel espace entre deux tabourets de bar | quel poids supporte un tabouret de bar | quelle hauteur de bar de cuisine | quelle hauteur de tabouret de bar choisir | tabouret de bar 65 ou 75 cm"
+ },
+ {
+  "question": "Où puis-je trouver un tabouret chez Brico Dépôt ?",
+  "nb_serp": 7,
+  "rang_min": 11,
+  "domaines": "bricodepot.fr",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "différence entre tabouret de bar et tabouret de comptoir | quel prix pour un tabouret de bar de qualité | quel tabouret de bar pour une cuisine blanche | quelle couleur de tabouret de bar choisir | quelle matière choisir pour un tabouret de bar | tabouret de bar 65 ou 75 cm | tabouret de bar extérieur quelle matière"
+ },
+ {
+  "question": "Quelle hauteur de tabouret pour une table de 105 cm ?",
+  "nb_serp": 7,
+  "rang_min": 16,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment choisir un tabouret de bar | différence entre tabouret de bar et tabouret de comptoir | pourquoi choisir un tabouret de bar pliant | quel espace entre deux tabourets de bar | quel est l'intérêt d'un tabouret de bar réglable | quel est le tabouret de bar le plus confortable | quelle hauteur de tabouret pour un ilot central"
+ },
+ {
+  "question": "Comment refaire l'assise d'un tabouret de bar ?",
+  "nb_serp": 7,
+  "rang_min": 16,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "différence entre tabouret de bar et tabouret de comptoir | faut-il un dossier sur un tabouret de bar | quel espace entre deux tabourets de bar | quel est l'intérêt d'un tabouret de bar réglable | quelle couleur de tabouret de bar choisir | quelle matière choisir pour un tabouret de bar | tabouret de bar qui descend tout seul"
+ },
+ {
+  "question": "Quelle est la hauteur d'assise idéale pour un tabouret de bar ?",
+  "nb_serp": 7,
+  "rang_min": 16,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "hauteur tabouret de bar (1460)",
+  "seeds": "différence entre tabouret de bar et tabouret de comptoir | pourquoi choisir un tabouret de bar pivotant | pourquoi choisir un tabouret de bar pliant | quel est l'intérêt d'un tabouret de bar réglable | quel est le tabouret de bar le plus confortable | quel prix pour un tabouret de bar de qualité | quelle matière choisir pour un tabouret de bar"
+ },
+ {
+  "question": "Quelle hauteur de tabouret pour un bar de 95 cm ?",
+  "nb_serp": 6,
+  "rang_min": 1,
+  "domaines": "4-pieds.com",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "hauteur tabouret de bar (1460)",
+  "seeds": "différence entre chaise de bar et tabouret de bar | différence entre tabouret de bar et tabouret de comptoir | quelle hauteur de tabouret de bar choisir | quelle hauteur de tabouret pour un ilot central | quelle matière choisir pour un tabouret de bar | tabouret de bar 65 ou 75 cm"
+ },
+ {
+  "question": "Comment puis-je refaire l'assise de mon tabouret de bar ?",
+  "nb_serp": 6,
+  "rang_min": 3,
+  "domaines": "4-pieds.com",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quel est le tabouret de bar le plus confortable | quel poids supporte un tabouret de bar | quel prix pour un tabouret de bar de qualité | quelle matière choisir pour un tabouret de bar | tabouret de bar qui descend tout seul | tabouret de bar rotin entretien"
+ },
+ {
+  "question": "Qui sont les fabricants de tabourets de bar ?",
+  "nb_serp": 6,
+  "rang_min": 4,
+  "domaines": "chaises-nicolle.com",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "pourquoi choisir un tabouret de bar pivotant | pourquoi choisir un tabouret de bar pliant | quel est le tabouret de bar le plus confortable | quel prix pour un tabouret de bar de qualité | quelle matière choisir pour un tabouret de bar | tabouret de bar extérieur quelle matière"
+ },
+ {
+  "question": "Où puis-je trouver un couvre-tabouret de bar ?",
+  "nb_serp": 6,
+  "rang_min": 5,
+  "domaines": "housse-design.com",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "différence entre chaise de bar et tabouret de bar | différence entre tabouret de bar et tabouret de comptoir | faut-il un dossier sur un tabouret de bar | quel poids supporte un tabouret de bar | quelle matière choisir pour un tabouret de bar | tabouret de bar qui descend tout seul"
+ },
+ {
+  "question": "Quelle est la meilleure chaise pour le mal de dos ?",
+  "nb_serp": 6,
+  "rang_min": 7,
+  "domaines": "4-pieds.com",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment choisir une chaise de bar | pourquoi choisir un tabouret de bar pivotant | pourquoi choisir un tabouret de bar pliant | quel est l'intérêt d'un tabouret de bar réglable | quel est le tabouret de bar le plus confortable | tabouret de bar mal au dos"
  },
  {
   "question": "Quelle hauteur de chaise pour une table de 77 cm de haut ?",
-  "nb_serp": 5,
+  "nb_serp": 6,
   "rang_min": 8,
   "domaines": "amadeco.fr",
   "sujet": "oui",
   "deja_hn": "",
   "semrush": "",
-  "seeds": "comment choisir un tabouret de bar | comment choisir une chaise de bar | quel espace entre deux tabourets de bar | quelle hauteur de tabouret de bar choisir | tabouret de bar 65 ou 75 cm"
+  "seeds": "comment choisir un tabouret de bar | comment choisir une chaise de bar | quel espace entre deux tabourets de bar | quelle chaise haute pour une personne âgée | quelle hauteur de tabouret de bar choisir | tabouret de bar 65 ou 75 cm"
+ },
+ {
+  "question": "Où puis-je trouver des tabourets de cuisine ?",
+  "nb_serp": 6,
+  "rang_min": 9,
+  "domaines": "laredoute.fr",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment choisir un tabouret de bar | pourquoi choisir un tabouret de bar pivotant | pourquoi choisir un tabouret de bar pliant | quel prix pour un tabouret de bar de qualité | quel tabouret de bar pour une cuisine blanche | tabouret de bar 65 ou 75 cm"
+ },
+ {
+  "question": "Où puis-je trouver des tabourets de bar réglables chez Maxi Bazar ?",
+  "nb_serp": 6,
+  "rang_min": 10,
+  "domaines": "maxibazar.fr",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "pourquoi choisir un tabouret de bar pivotant | quel est l'intérêt d'un tabouret de bar réglable | quel est le tabouret de bar le plus confortable | quel poids supporte un tabouret de bar | quelle matière choisir pour un tabouret de bar | tabouret de bar qui descend tout seul"
+ },
+ {
+  "question": "Où puis-je trouver des tabourets de bar dans le magasin JYSK ?",
+  "nb_serp": 6,
+  "rang_min": 15,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment choisir un tabouret de bar | pourquoi choisir un tabouret de bar pliant | quel espace entre deux tabourets de bar | quel prix pour un tabouret de bar de qualité | quelle matière choisir pour un tabouret de bar | tabouret de bar 65 ou 75 cm"
+ },
+ {
+  "question": "Comment bien choisir son tabouret de bar ?",
+  "nb_serp": 5,
+  "rang_min": 1,
+  "domaines": "leroymerlin.fr",
+  "sujet": "oui",
+  "deja_hn": "tabouret-de-bar-reglable : Quelle plage choisir pour un tabouret de bar réglable ? (0.60)",
+  "semrush": "choisir tabouret de bar (40)",
+  "seeds": "comment choisir un tabouret de bar | pourquoi choisir un tabouret de bar pliant | quel espace entre deux tabourets de bar | quel poids supporte un tabouret de bar | quelle hauteur de tabouret de bar choisir"
+ },
+ {
+  "question": "Quelle est la hauteur d'assise idéale pour une personne âgée ?",
+  "nb_serp": 5,
+  "rang_min": 2,
+  "domaines": "autonomia.org",
+  "sujet": "oui",
+  "deja_hn": "chaise-de-bar-avec-accoudoir : Quelle hauteur d'assise de chaise de bar avec accoudoirs pour une personne âgée ? (0.50)",
+  "semrush": "",
+  "seeds": "faut-il un dossier sur un tabouret de bar | quel poids supporte un tabouret de bar | quelle chaise haute pour une personne âgée | quelle hauteur de tabouret de bar choisir | tabouret de bar 65 ou 75 cm"
+ },
+ {
+  "question": "Où acheter des chaises de qualité ?",
+  "nb_serp": 5,
+  "rang_min": 2,
+  "domaines": "structube.com",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment choisir une chaise de bar | différence entre chaise de bar et tabouret de bar | quel est le tabouret de bar le plus confortable | quel prix pour un tabouret de bar de qualité | quelle matière choisir pour un tabouret de bar"
+ },
+ {
+  "question": "Quels sont les bienfaits d'un tabouret ergonomique ?",
+  "nb_serp": 5,
+  "rang_min": 2,
+  "domaines": "wearewobblez.com",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "pourquoi choisir un tabouret de bar pivotant | pourquoi choisir un tabouret de bar pliant | quel est l'intérêt d'un tabouret de bar réglable | quel est le tabouret de bar le plus confortable | tabouret de bar mal au dos"
+ },
+ {
+  "question": "Quel est le meilleur tabouret ergonomique ?",
+  "nb_serp": 5,
+  "rang_min": 2,
+  "domaines": "passionteletravail.fr",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "pourquoi choisir un tabouret de bar pivotant | pourquoi choisir un tabouret de bar pliant | quel est l'intérêt d'un tabouret de bar réglable | quel est le tabouret de bar le plus confortable | tabouret de bar mal au dos"
+ },
+ {
+  "question": "Comment nettoyer des tabourets de bar ?",
+  "nb_serp": 5,
+  "rang_min": 2,
+  "domaines": "by-crea.com",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer un tabouret de bar en velours | faut-il un dossier sur un tabouret de bar | quel poids supporte un tabouret de bar | quelle couleur de tabouret de bar choisir | tabouret de bar rotin entretien"
+ },
+ {
+  "question": "Quelle hauteur de chaise est adaptée à une table de 85 cm ?",
+  "nb_serp": 5,
+  "rang_min": 8,
+  "domaines": "4-pieds.com",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment choisir un tabouret de bar | comment choisir une chaise de bar | pourquoi choisir un tabouret de bar pliant | quel poids supporte un tabouret de bar | quelle hauteur de tabouret pour un ilot central"
+ },
+ {
+  "question": "Quels sont les avantages d'un tabouret selle de cheval ?",
+  "nb_serp": 5,
+  "rang_min": 8,
+  "domaines": "ergofrance.com",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "pourquoi choisir un tabouret de bar pivotant | pourquoi choisir un tabouret de bar pliant | quel est l'intérêt d'un tabouret de bar réglable | quel est le tabouret de bar le plus confortable | tabouret de bar mal au dos"
+ },
+ {
+  "question": "Quelle hauteur assise pour table 80 cm ?",
+  "nb_serp": 5,
+  "rang_min": 9,
+  "domaines": "addesign.fr",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "pourquoi choisir un tabouret de bar pivotant | quel espace entre deux tabourets de bar | quelle hauteur de tabouret pour un ilot central | quelle hauteur pour un plan snack | tabouret de bar 65 ou 75 cm"
+ },
+ {
+  "question": "Quelle est la meilleure marque de chaise ergonomique ?",
+  "nb_serp": 5,
+  "rang_min": 9,
+  "domaines": "numerama.com",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment choisir une chaise de bar | quel est l'intérêt d'un tabouret de bar réglable | quel est le tabouret de bar le plus confortable | quelle chaise haute pour une personne âgée | tabouret de bar mal au dos"
+ },
+ {
+  "question": "Quelle hauteur de chaise pour bar 110 cm ?",
+  "nb_serp": 5,
+  "rang_min": 10,
+  "domaines": "drawer.fr",
+  "sujet": "oui",
+  "deja_hn": "chaise-de-bar : Quelle hauteur de chaise de bar pour un bar de 110 cm ? (1.00)",
+  "semrush": "hauteur chaise de bar (860)",
+  "seeds": "comment choisir un tabouret de bar | comment choisir une chaise de bar | pourquoi choisir un tabouret de bar pliant | quel poids supporte un tabouret de bar | quelle hauteur de tabouret de bar choisir"
  },
  {
   "question": "Quelle hauteur pour 1 bar ?",
@@ -260,54 +510,54 @@
   "seeds": "comment choisir un tabouret de bar | différence entre tabouret de bar et tabouret de comptoir | quel espace entre deux tabourets de bar | quel poids supporte un tabouret de bar | quelle hauteur de tabouret de bar choisir"
  },
  {
-  "question": "Comment bien choisir son tabouret de bar ?",
+  "question": "Comment choisir un tabouret de bar ?",
   "nb_serp": 4,
   "rang_min": 1,
   "domaines": "leroymerlin.fr",
   "sujet": "oui",
   "deja_hn": "tabouret-de-bar-reglable : Quelle plage choisir pour un tabouret de bar réglable ? (0.60)",
   "semrush": "choisir tabouret de bar (40)",
-  "seeds": "comment choisir un tabouret de bar | quel espace entre deux tabourets de bar | quel poids supporte un tabouret de bar | quelle hauteur de tabouret de bar choisir"
+  "seeds": "quel est l'intérêt d'un tabouret de bar réglable | quel prix pour un tabouret de bar de qualité | quelle matière choisir pour un tabouret de bar | tabouret de bar 65 ou 75 cm"
  },
  {
-  "question": "Comment nettoyer des tabourets de bar ?",
+  "question": "Comment recouvrir un tabouret de bar avec dossier ?",
   "nb_serp": 4,
-  "rang_min": 2,
-  "domaines": "by-crea.com",
+  "rang_min": 1,
+  "domaines": "4-pieds.com",
   "sujet": "oui",
-  "deja_hn": "",
-  "semrush": "",
-  "seeds": "comment nettoyer un tabouret de bar en velours | quel poids supporte un tabouret de bar | quelle couleur de tabouret de bar choisir | tabouret de bar rotin entretien"
+  "deja_hn": "tabouret-de-bar-cuisine : Faut-il un dossier sur un tabouret de bar de cuisine ? (0.60)",
+  "semrush": "comment recouvrir un tabouret de bar avec dossier (50)",
+  "seeds": "faut-il un dossier sur un tabouret de bar | quelle matière choisir pour un tabouret de bar | tabouret de bar qui descend tout seul | tabouret de bar rotin entretien"
  },
  {
-  "question": "Quelle hauteur de tabouret pour un bar de 80 cm ?",
+  "question": "Quelle hauteur de tabouret pour un bar de 100 cm ?",
   "nb_serp": 4,
   "rang_min": 3,
-  "domaines": "delavelle-design.fr",
+  "domaines": "chaiseprivee.fr",
   "sujet": "oui",
-  "deja_hn": "",
+  "deja_hn": "tabouret-de-bar-sans-dossier : Quelle hauteur de tabouret de bar sans dossier pour un comptoir de 100 cm ? (0.62)",
   "semrush": "hauteur tabouret de bar (1460)",
-  "seeds": "quel prix pour un tabouret de bar de qualité | quelle hauteur de bar de cuisine | quelle hauteur de tabouret pour un ilot central | tabouret de bar qui descend tout seul"
+  "seeds": "comment choisir une chaise de bar | pourquoi choisir un tabouret de bar pivotant | quel espace entre deux tabourets de bar | quelle hauteur de bar de cuisine"
  },
  {
-  "question": "Comment puis-je refaire l'assise de mon tabouret de bar ?",
+  "question": "Quelle hauteur de tabouret choisir pour une table de 100 cm ?",
   "nb_serp": 4,
-  "rang_min": 3,
+  "rang_min": 4,
   "domaines": "4-pieds.com",
   "sujet": "oui",
   "deja_hn": "",
   "semrush": "",
-  "seeds": "quel poids supporte un tabouret de bar | quel prix pour un tabouret de bar de qualité | tabouret de bar qui descend tout seul | tabouret de bar rotin entretien"
+  "seeds": "comment choisir un tabouret de bar | différence entre tabouret de bar et tabouret de comptoir | faut-il un dossier sur un tabouret de bar | pourquoi choisir un tabouret de bar pliant"
  },
  {
-  "question": "Quelle hauteur de chaise est adaptée à une table de 85 cm ?",
+  "question": "Quelle hauteur de tabouret choisir pour une table de 85 cm ?",
   "nb_serp": 4,
   "rang_min": 8,
   "domaines": "4-pieds.com",
   "sujet": "oui",
   "deja_hn": "",
   "semrush": "",
-  "seeds": "comment choisir un tabouret de bar | comment choisir une chaise de bar | quel poids supporte un tabouret de bar | quelle hauteur de tabouret pour un ilot central"
+  "seeds": "différence entre tabouret de bar et tabouret de comptoir | pourquoi choisir un tabouret de bar pivotant | quel espace entre deux tabourets de bar | quelle hauteur de tabouret de bar choisir"
  },
  {
   "question": "Quelles sont les chaises les plus solides ?",
@@ -320,24 +570,14 @@
   "seeds": "comment choisir une chaise de bar | différence entre chaise de bar et tabouret de bar | quel poids supporte un tabouret de bar | quel prix pour un tabouret de bar de qualité"
  },
  {
-  "question": "Quelle hauteur assise pour table 80 cm ?",
+  "question": "Quelle chaise pour ne pas avoir mal au dos ?",
   "nb_serp": 4,
   "rang_min": 9,
-  "domaines": "addesign.fr",
+  "domaines": "4-pieds.com",
   "sujet": "oui",
   "deja_hn": "",
   "semrush": "",
-  "seeds": "quel espace entre deux tabourets de bar | quelle hauteur de tabouret pour un ilot central | quelle hauteur pour un plan snack | tabouret de bar 65 ou 75 cm"
- },
- {
-  "question": "Quelle hauteur de chaise pour bar 110 cm ?",
-  "nb_serp": 4,
-  "rang_min": 10,
-  "domaines": "drawer.fr",
-  "sujet": "oui",
-  "deja_hn": "chaise-de-bar : Quelle hauteur de chaise de bar pour un bar de 110 cm ? (1.00)",
-  "semrush": "hauteur chaise de bar (860)",
-  "seeds": "comment choisir un tabouret de bar | comment choisir une chaise de bar | quel poids supporte un tabouret de bar | quelle hauteur de tabouret de bar choisir"
+  "seeds": "comment choisir une chaise de bar | différence entre chaise de bar et tabouret de bar | faut-il un dossier sur un tabouret de bar | quelle chaise haute pour une personne âgée"
  },
  {
   "question": "Où puis-je trouver des tabourets de comptoir chez IKEA ?",
@@ -350,104 +590,114 @@
   "seeds": "différence entre chaise de bar et tabouret de bar | différence entre tabouret de bar et tabouret de comptoir | quel tabouret de bar pour une cuisine blanche | tabouret de bar 65 ou 75 cm"
  },
  {
-  "question": "Où puis-je trouver des tabourets de cuisine ?",
-  "nb_serp": 4,
-  "rang_min": 11,
-  "domaines": "laredoute.fr",
-  "sujet": "oui",
-  "deja_hn": "",
-  "semrush": "",
-  "seeds": "comment choisir un tabouret de bar | quel prix pour un tabouret de bar de qualité | quel tabouret de bar pour une cuisine blanche | tabouret de bar 65 ou 75 cm"
- },
- {
-  "question": "Où puis-je trouver un tabouret de bar pas cher ?",
-  "nb_serp": 4,
-  "rang_min": 11,
-  "domaines": "idmarket.com",
-  "sujet": "oui",
-  "deja_hn": "",
-  "semrush": "",
-  "seeds": "comment choisir un tabouret de bar | différence entre tabouret de bar et tabouret de comptoir | tabouret de bar 65 ou 75 cm | tabouret de bar qui descend tout seul"
- },
- {
-  "question": "Où puis-je trouver un couvre-tabouret de bar ?",
+  "question": "Où puis-je trouver des tabourets de bar chez Conforama ?",
   "nb_serp": 4,
   "rang_min": 12,
-  "domaines": "housse-design.com",
+  "domaines": "conforama.fr",
   "sujet": "oui",
   "deja_hn": "",
   "semrush": "",
-  "seeds": "différence entre chaise de bar et tabouret de bar | différence entre tabouret de bar et tabouret de comptoir | quel poids supporte un tabouret de bar | tabouret de bar qui descend tout seul"
+  "seeds": "différence entre chaise de bar et tabouret de bar | pourquoi choisir un tabouret de bar pliant | quelle matière choisir pour un tabouret de bar | tabouret de bar 65 ou 75 cm"
  },
  {
-  "question": "Où puis-je trouver des tabourets de bar dans le magasin JYSK ?",
-  "nb_serp": 4,
-  "rang_min": 15,
-  "domaines": "",
-  "sujet": "oui",
-  "deja_hn": "",
-  "semrush": "",
-  "seeds": "comment choisir un tabouret de bar | quel espace entre deux tabourets de bar | quel prix pour un tabouret de bar de qualité | tabouret de bar 65 ou 75 cm"
- },
- {
-  "question": "Quelle hauteur de tabouret pour une table de 105 cm ?",
-  "nb_serp": 4,
-  "rang_min": 16,
-  "domaines": "",
-  "sujet": "oui",
-  "deja_hn": "",
-  "semrush": "",
-  "seeds": "comment choisir un tabouret de bar | différence entre tabouret de bar et tabouret de comptoir | quel espace entre deux tabourets de bar | quelle hauteur de tabouret pour un ilot central"
- },
- {
-  "question": "Comment refaire l'assise d'un tabouret de bar ?",
-  "nb_serp": 4,
-  "rang_min": 19,
-  "domaines": "",
-  "sujet": "oui",
-  "deja_hn": "",
-  "semrush": "",
-  "seeds": "différence entre tabouret de bar et tabouret de comptoir | quel espace entre deux tabourets de bar | quelle couleur de tabouret de bar choisir | tabouret de bar qui descend tout seul"
- },
- {
-  "question": "Quelle hauteur de tabouret pour un bar de 85 cm ?",
+  "question": "Quelle est la chaise la plus vendue au monde ?",
   "nb_serp": 4,
   "rang_min": 22,
   "domaines": "",
   "sujet": "oui",
-  "deja_hn": "tabouret-de-bar-65-cm : Un tabouret de bar de 65 cm convient-il à un plan de 85 cm ? (0.50)",
-  "semrush": "hauteur tabouret de bar (1460)",
-  "seeds": "quel espace entre deux tabourets de bar | quel poids supporte un tabouret de bar | quelle hauteur de tabouret pour un ilot central | tabouret de bar extérieur quelle matière"
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment choisir une chaise de bar | différence entre chaise de bar et tabouret de bar | quel prix pour un tabouret de bar de qualité | quelle couleur de chaise avec une cuisine en bois"
  },
  {
-  "question": "Où acheter des chaises de qualité ?",
-  "nb_serp": 3,
-  "rang_min": 2,
-  "domaines": "structube.com",
+  "question": "Quelle chaise est recommandée pour une hernie discale lombaire ?",
+  "nb_serp": 4,
+  "rang_min": 23,
+  "domaines": "",
   "sujet": "oui",
   "deja_hn": "",
   "semrush": "",
-  "seeds": "comment choisir une chaise de bar | différence entre chaise de bar et tabouret de bar | quel prix pour un tabouret de bar de qualité"
+  "seeds": "pourquoi choisir un tabouret de bar pivotant | pourquoi choisir un tabouret de bar pliant | quel est l'intérêt d'un tabouret de bar réglable | quel est le tabouret de bar le plus confortable"
  },
  {
-  "question": "Quelle hauteur de tabouret pour un bar de 100 cm ?",
-  "nb_serp": 3,
-  "rang_min": 3,
-  "domaines": "chaiseprivee.fr",
+  "question": "Où puis-je trouver un tabouret en forme de selle ?",
+  "nb_serp": 4,
+  "rang_min": 25,
+  "domaines": "",
   "sujet": "oui",
-  "deja_hn": "tabouret-de-bar-sans-dossier : Quelle hauteur de tabouret de bar sans dossier pour un comptoir de 100 cm ? (0.62)",
-  "semrush": "hauteur tabouret de bar (1460)",
-  "seeds": "comment choisir une chaise de bar | quel espace entre deux tabourets de bar | quelle hauteur de bar de cuisine"
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "pourquoi choisir un tabouret de bar pivotant | pourquoi choisir un tabouret de bar pliant | quel est l'intérêt d'un tabouret de bar réglable | quel est le tabouret de bar le plus confortable"
  },
  {
-  "question": "Quelle hauteur de tabouret choisir pour une table de 85 cm ?",
+  "question": "Quelles sont les dimensions standard d'un tabouret de bar ?",
   "nb_serp": 3,
-  "rang_min": 8,
+  "rang_min": 1,
+  "domaines": "osaupt.com",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quel espace entre deux tabourets de bar | quel prix pour un tabouret de bar de qualité | quelle matière choisir pour un tabouret de bar"
+ },
+ {
+  "question": "Quelle hauteur de tabouret pour plan de travail de 90 cm ?",
+  "nb_serp": 3,
+  "rang_min": 2,
   "domaines": "4-pieds.com",
   "sujet": "oui",
   "deja_hn": "",
   "semrush": "",
-  "seeds": "différence entre tabouret de bar et tabouret de comptoir | quel espace entre deux tabourets de bar | quelle hauteur de tabouret de bar choisir"
+  "seeds": "combien de tabourets autour d'un ilot central | quelle hauteur de tabouret de bar choisir | quelle hauteur de tabouret pour un ilot central"
+ },
+ {
+  "question": "Qu'est-ce qui remplace l'îlot de cuisine en 2026 ?",
+  "nb_serp": 3,
+  "rang_min": 2,
+  "domaines": "scavolini.com",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "combien de tabourets autour d'un ilot central | comment décorer un ilot central | quelle hauteur de tabouret pour un ilot central"
+ },
+ {
+  "question": "Comment choisir ses chaises de bar ?",
+  "nb_serp": 3,
+  "rang_min": 3,
+  "domaines": "leroymerlin.fr",
+  "sujet": "oui",
+  "deja_hn": "chaise-de-bar : Comment choisir une chaise de bar ? (0.50)",
+  "semrush": "",
+  "seeds": "comment choisir une chaise de bar | différence entre chaise de bar et tabouret de bar | quelle matière choisir pour un tabouret de bar"
+ },
+ {
+  "question": "Comment aménager une cuisine avec un îlot central ?",
+  "nb_serp": 3,
+  "rang_min": 4,
+  "domaines": "ikea.com",
+  "sujet": "oui",
+  "deja_hn": "chaise-de-bar-cuisine : Quelle chaise de bar de cuisine pour un îlot central ? (0.50)",
+  "semrush": "",
+  "seeds": "combien de tabourets autour d'un ilot central | comment décorer un ilot central | quelle hauteur de tabouret pour un ilot central"
+ },
+ {
+  "question": "Comment rehausser un tabouret de bar ?",
+  "nb_serp": 3,
+  "rang_min": 6,
+  "domaines": "4-pieds.com",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "faut-il un dossier sur un tabouret de bar | tabouret de bar 65 ou 75 cm | tabouret de bar qui descend tout seul"
+ },
+ {
+  "question": "Quelles sont les chaises tendance pour 2026 ?",
+  "nb_serp": 3,
+  "rang_min": 7,
+  "domaines": "boizar.com",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "différence entre chaise de bar et tabouret de bar | quel prix pour un tabouret de bar de qualité | quelle couleur de chaise avec une cuisine en bois"
  },
  {
   "question": "Comment puis-je aménager un bar dans ma cuisine ?",
@@ -470,34 +720,34 @@
   "seeds": "quel tabouret de bar pour une cuisine blanche | quelle hauteur de tabouret pour un ilot central | tabouret de bar 65 ou 75 cm"
  },
  {
-  "question": "Quelle est la meilleure chaise ergonomique en 2026 ?",
+  "question": "Comment puis-je refaire l'assise de ma chaise bistrot ?",
   "nb_serp": 3,
-  "rang_min": 13,
-  "domaines": "flexispot.ca",
+  "rang_min": 11,
+  "domaines": "lionshome.fr",
   "sujet": "oui",
   "deja_hn": "",
   "semrush": "",
-  "seeds": "comment choisir une chaise de bar | différence entre chaise de bar et tabouret de bar | tabouret de bar mal au dos"
+  "seeds": "faut-il un dossier sur un tabouret de bar | tabouret de bar qui descend tout seul | tabouret de bar rotin entretien"
  },
  {
-  "question": "Quelle est la chaise la plus vendue au monde ?",
+  "question": "Où puis-je trouver une table de mange debout haute de 90 cm ?",
+  "nb_serp": 3,
+  "rang_min": 18,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment choisir un tabouret de bar | pourquoi choisir un tabouret de bar pliant | quelle hauteur de tabouret pour un ilot central"
+ },
+ {
+  "question": "Quelle est la hauteur de tabouret idéale pour un bar de 90 cm ?",
   "nb_serp": 3,
   "rang_min": 22,
   "domaines": "",
   "sujet": "oui",
   "deja_hn": "",
-  "semrush": "",
-  "seeds": "comment choisir une chaise de bar | différence entre chaise de bar et tabouret de bar | quel prix pour un tabouret de bar de qualité"
- },
- {
-  "question": "Quelle est la hauteur d'assise idéale pour une personne âgée ?",
-  "nb_serp": 3,
-  "rang_min": 24,
-  "domaines": "",
-  "sujet": "oui",
-  "deja_hn": "chaise-de-bar-avec-accoudoir : Quelle hauteur d'assise de chaise de bar avec accoudoirs pour une personne âgée ? (0.50)",
-  "semrush": "",
-  "seeds": "quel poids supporte un tabouret de bar | quelle hauteur de tabouret de bar choisir | tabouret de bar 65 ou 75 cm"
+  "semrush": "hauteur tabouret de bar (1460)",
+  "seeds": "pourquoi choisir un tabouret de bar pivotant | pourquoi choisir un tabouret de bar pliant | quel est l'intérêt d'un tabouret de bar réglable"
  },
  {
   "question": "Quelle hauteur de chaise pour table 85 cm ?",
@@ -520,6 +770,16 @@
   "seeds": "comment choisir une chaise de bar | quel poids supporte un tabouret de bar | quelle hauteur de tabouret de bar choisir"
  },
  {
+  "question": "Quelle est la bonne hauteur pour un îlot central ?",
+  "nb_serp": 2,
+  "rang_min": 1,
+  "domaines": "cuisine-plus.fr",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "combien de tabourets autour d'un ilot central | quelle hauteur de tabouret pour un ilot central"
+ },
+ {
   "question": "Quelle est la différence entre une chaise et un tabouret ?",
   "nb_serp": 2,
   "rang_min": 1,
@@ -528,16 +788,6 @@
   "deja_hn": "chaise-de-bar : Chaise de bar ou tabouret : quelle différence ? (0.60)",
   "semrush": "",
   "seeds": "différence entre chaise de bar et tabouret de bar | tabouret de bar mal au dos"
- },
- {
-  "question": "Quelles sont les dimensions standard d'un tabouret de bar ?",
-  "nb_serp": 2,
-  "rang_min": 1,
-  "domaines": "osaupt.com",
-  "sujet": "oui",
-  "deja_hn": "",
-  "semrush": "",
-  "seeds": "quel espace entre deux tabourets de bar | quel prix pour un tabouret de bar de qualité"
  },
  {
   "question": "Quelle est la couleur tendance pour un bar ?",
@@ -550,16 +800,6 @@
   "seeds": "quelle couleur de tabouret de bar choisir | tabouret de bar extérieur quelle matière"
  },
  {
-  "question": "Quelle hauteur de tabouret pour plan de travail de 90 cm ?",
-  "nb_serp": 2,
-  "rang_min": 2,
-  "domaines": "4-pieds.com",
-  "sujet": "oui",
-  "deja_hn": "",
-  "semrush": "",
-  "seeds": "quelle hauteur de tabouret de bar choisir | quelle hauteur de tabouret pour un ilot central"
- },
- {
   "question": "Quelle hauteur pour une chaise bar de 90 cm ?",
   "nb_serp": 2,
   "rang_min": 3,
@@ -570,14 +810,14 @@
   "seeds": "comment choisir une chaise de bar | différence entre chaise de bar et tabouret de bar"
  },
  {
-  "question": "Comment choisir ses chaises de bar ?",
+  "question": "Quelle chaise est adaptée aux personnes âgées ?",
   "nb_serp": 2,
   "rang_min": 3,
-  "domaines": "leroymerlin.fr",
+  "domaines": "4-pieds.com",
   "sujet": "oui",
-  "deja_hn": "chaise-de-bar : Comment choisir une chaise de bar ? (0.50)",
+  "deja_hn": "",
   "semrush": "",
-  "seeds": "comment choisir une chaise de bar | différence entre chaise de bar et tabouret de bar"
+  "seeds": "quelle chaise haute pour une personne âgée | tabouret de bar qui descend tout seul"
  },
  {
   "question": "Quelle est la taille idéale pour un tabouret de bar ?",
@@ -590,24 +830,14 @@
   "seeds": "quel prix pour un tabouret de bar de qualité | tabouret de bar qui descend tout seul"
  },
  {
-  "question": "Quelle hauteur de tabouret choisir pour une table de 100 cm ?",
+  "question": "Quelle est la hauteur idéale pour un bar de cuisine avec tabouret ?",
   "nb_serp": 2,
   "rang_min": 4,
-  "domaines": "4-pieds.com",
+  "domaines": "ynspir.com",
   "sujet": "oui",
-  "deja_hn": "",
-  "semrush": "",
-  "seeds": "comment choisir un tabouret de bar | différence entre tabouret de bar et tabouret de comptoir"
- },
- {
-  "question": "Qui sont les fabricants de tabourets de bar ?",
-  "nb_serp": 2,
-  "rang_min": 4,
-  "domaines": "chaises-nicolle.com",
-  "sujet": "oui",
-  "deja_hn": "",
-  "semrush": "",
-  "seeds": "quel prix pour un tabouret de bar de qualité | tabouret de bar extérieur quelle matière"
+  "deja_hn": "tabouret-de-bar-cuisine : Faut-il un dossier sur un tabouret de bar de cuisine ? (0.50)",
+  "semrush": "hauteur tabouret de bar (1460)",
+  "seeds": "quel espace entre deux tabourets de bar | quel est l'intérêt d'un tabouret de bar réglable"
  },
  {
   "question": "Quelle est la hauteur standard d'un comptoir de cuisine ?",
@@ -640,14 +870,14 @@
   "seeds": "quelle couleur de tabouret de bar choisir | tabouret de bar extérieur quelle matière"
  },
  {
-  "question": "Comment rehausser un tabouret de bar ?",
+  "question": "Quelles sont les alternatives à la chaise haute ?",
   "nb_serp": 2,
-  "rang_min": 6,
-  "domaines": "4-pieds.com",
+  "rang_min": 5,
+  "domaines": "craft-child.com",
   "sujet": "oui",
   "deja_hn": "",
   "semrush": "",
-  "seeds": "tabouret de bar 65 ou 75 cm | tabouret de bar qui descend tout seul"
+  "seeds": "combien de tabourets autour d'un ilot central | quelle chaise haute pour une personne âgée"
  },
  {
   "question": "Quelle est la hauteur standard d'un plateau de bar ?",
@@ -660,6 +890,16 @@
   "seeds": "quel espace entre deux tabourets de bar | quelle hauteur de bar de cuisine"
  },
  {
+  "question": "Quelle est la meilleure chaise pour soulager les maux de dos ?",
+  "nb_serp": 2,
+  "rang_min": 6,
+  "domaines": "ergofrance.com",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quel est le tabouret de bar le plus confortable | tabouret de bar mal au dos"
+ },
+ {
   "question": "Quelle couleur attire le bar ?",
   "nb_serp": 2,
   "rang_min": 6,
@@ -668,16 +908,6 @@
   "deja_hn": "",
   "semrush": "",
   "seeds": "quelle couleur de tabouret de bar choisir | tabouret de bar extérieur quelle matière"
- },
- {
-  "question": "Quelles sont les chaises tendance pour 2026 ?",
-  "nb_serp": 2,
-  "rang_min": 7,
-  "domaines": "boizar.com",
-  "sujet": "oui",
-  "deja_hn": "",
-  "semrush": "",
-  "seeds": "différence entre chaise de bar et tabouret de bar | quel prix pour un tabouret de bar de qualité"
  },
  {
   "question": "Quelle hauteur de chaise par rapport à la table ?",
@@ -700,14 +930,14 @@
   "seeds": "comment choisir une chaise de bar | différence entre chaise de bar et tabouret de bar"
  },
  {
-  "question": "Quelle chaise pour ne pas avoir mal au dos ?",
+  "question": "Quelle hauteur de tabouret pour table de 95 cm ?",
   "nb_serp": 2,
   "rang_min": 9,
   "domaines": "4-pieds.com",
   "sujet": "oui",
   "deja_hn": "",
   "semrush": "",
-  "seeds": "comment choisir une chaise de bar | différence entre chaise de bar et tabouret de bar"
+  "seeds": "quelle chaise haute pour une personne âgée | quelle hauteur de tabouret de bar choisir"
  },
  {
   "question": "Comment rehausser des chaises de bar ?",
@@ -730,6 +960,16 @@
   "seeds": "différence entre tabouret de bar et tabouret de comptoir | quelle hauteur de bar de cuisine"
  },
  {
+  "question": "Quel meuble pour un ilot central ?",
+  "nb_serp": 2,
+  "rang_min": 10,
+  "domaines": "mobalpa.fr",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "combien de tabourets autour d'un ilot central | comment décorer un ilot central"
+ },
+ {
   "question": "Quelle hauteur d'assise pour bar 110 cm ?",
   "nb_serp": 2,
   "rang_min": 11,
@@ -740,24 +980,14 @@
   "seeds": "différence entre tabouret de bar et tabouret de comptoir | quelle hauteur de bar de cuisine"
  },
  {
-  "question": "Comment puis-je refaire l'assise de ma chaise bistrot ?",
-  "nb_serp": 2,
-  "rang_min": 11,
-  "domaines": "lionshome.fr",
-  "sujet": "oui",
-  "deja_hn": "",
-  "semrush": "",
-  "seeds": "tabouret de bar qui descend tout seul | tabouret de bar rotin entretien"
- },
- {
-  "question": "Où puis-je trouver des tabourets de bar chez Conforama ?",
+  "question": "Comment s'asseoir sur un tabouret ?",
   "nb_serp": 2,
   "rang_min": 12,
-  "domaines": "conforama.fr",
+  "domaines": "youtube.com",
   "sujet": "oui",
   "deja_hn": "",
   "semrush": "",
-  "seeds": "différence entre chaise de bar et tabouret de bar | tabouret de bar 65 ou 75 cm"
+  "seeds": "pourquoi choisir un tabouret de bar pliant | tabouret de bar mal au dos"
  },
  {
   "question": "Quelles sont les chaises tendance pour la salle à manger en 2026 ?",
@@ -790,14 +1020,24 @@
   "seeds": "quel poids supporte un tabouret de bar | quel prix pour un tabouret de bar de qualité"
  },
  {
-  "question": "Où puis-je trouver des tabourets de bar réglables chez Maxi Bazar ?",
+  "question": "Est-il préférable d'avoir un îlot central dans la cuisine ?",
   "nb_serp": 2,
-  "rang_min": 17,
+  "rang_min": 13,
+  "domaines": "lamaisonsaintgobain.fr",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "combien de tabourets autour d'un ilot central | comment décorer un ilot central"
+ },
+ {
+  "question": "Quelle hauteur de tabouret pour mange-debout ?",
+  "nb_serp": 2,
+  "rang_min": 16,
   "domaines": "",
   "sujet": "oui",
   "deja_hn": "",
   "semrush": "",
-  "seeds": "quel poids supporte un tabouret de bar | tabouret de bar qui descend tout seul"
+  "seeds": "pourquoi choisir un tabouret de bar pliant | quel est l'intérêt d'un tabouret de bar réglable"
  },
  {
   "question": "Quelle est la hauteur idéale des chaises pour une table bar ?",
@@ -820,6 +1060,26 @@
   "seeds": "comment choisir une chaise de bar | différence entre chaise de bar et tabouret de bar"
  },
  {
+  "question": "Quelle chaise est confortable pour une personne âgée ?",
+  "nb_serp": 2,
+  "rang_min": 19,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle chaise haute pour une personne âgée | tabouret de bar qui descend tout seul"
+ },
+ {
+  "question": "Quelle est la bonne hauteur pour un tabouret ?",
+  "nb_serp": 2,
+  "rang_min": 19,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quel prix pour un tabouret de bar de qualité | quelle matière choisir pour un tabouret de bar"
+ },
+ {
   "question": "Quelle hauteur de tabouret de bar choisir ?",
   "nb_serp": 2,
   "rang_min": 20,
@@ -840,16 +1100,6 @@
   "seeds": "comment choisir un tabouret de bar | quelle hauteur de bar de cuisine"
  },
  {
-  "question": "Quelle est la meilleure marque de chaise ergonomique ?",
-  "nb_serp": 2,
-  "rang_min": 21,
-  "domaines": "",
-  "sujet": "oui",
-  "deja_hn": "",
-  "semrush": "",
-  "seeds": "comment choisir une chaise de bar | tabouret de bar mal au dos"
- },
- {
   "question": "Où puis-je trouver une chaise de bar ?",
   "nb_serp": 2,
   "rang_min": 21,
@@ -860,14 +1110,34 @@
   "seeds": "comment choisir une chaise de bar | différence entre chaise de bar et tabouret de bar"
  },
  {
-  "question": "Quelle est la meilleure chaise pour le mal de dos ?",
+  "question": "Comment changer l'assise d'un tabouret de bar ?",
   "nb_serp": 2,
-  "rang_min": 23,
+  "rang_min": 21,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "comment changer assise tabouret de bar (40)",
+  "seeds": "pourquoi choisir un tabouret de bar pliant | quel est le tabouret de bar le plus confortable"
+ },
+ {
+  "question": "Quelle hauteur de chaise pour une table de 70 cm ?",
+  "nb_serp": 2,
+  "rang_min": 22,
   "domaines": "",
   "sujet": "oui",
   "deja_hn": "",
   "semrush": "",
-  "seeds": "comment choisir une chaise de bar | tabouret de bar mal au dos"
+  "seeds": "faut-il un dossier sur un tabouret de bar | quelle hauteur de tabouret pour un ilot central"
+ },
+ {
+  "question": "Quelle déco sur un îlot central ?",
+  "nb_serp": 2,
+  "rang_min": 22,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "combien de tabourets autour d'un ilot central | comment décorer un ilot central"
  },
  {
   "question": "Quelle hauteur de tabouret pour une table de 110 cm ?",
@@ -910,24 +1180,14 @@
   "seeds": "comment choisir un tabouret de bar | quelle hauteur de tabouret pour un ilot central"
  },
  {
-  "question": "Comment recouvrir un tabouret de bar avec dossier ?",
-  "nb_serp": 2,
-  "rang_min": 26,
-  "domaines": "",
-  "sujet": "oui",
-  "deja_hn": "tabouret-de-bar-cuisine : Faut-il un dossier sur un tabouret de bar de cuisine ? (0.60)",
-  "semrush": "comment recouvrir un tabouret de bar avec dossier (50)",
-  "seeds": "tabouret de bar qui descend tout seul | tabouret de bar rotin entretien"
- },
- {
-  "question": "Où puis-je trouver une table de mange debout haute de 90 cm ?",
+  "question": "Quelle couleur de chaise choisir ?",
   "nb_serp": 2,
   "rang_min": 27,
   "domaines": "",
   "sujet": "oui",
-  "deja_hn": "",
+  "deja_hn": "chaise-de-bar : Comment choisir une chaise de bar ? (0.50)",
   "semrush": "",
-  "seeds": "comment choisir un tabouret de bar | quelle hauteur de tabouret pour un ilot central"
+  "seeds": "comment choisir une chaise de bar | quelle couleur de chaise avec une cuisine en bois"
  },
  {
   "question": "Quelle est la taille standard d'une chaise de bar ?",
@@ -950,14 +1210,44 @@
   "seeds": "comment choisir une chaise de bar | quel prix pour un tabouret de bar de qualité"
  },
  {
-  "question": "Comment choisir un tabouret de bar ?",
+  "question": "Quelle est la hauteur idéale pour un mange-debout ?",
   "nb_serp": 2,
-  "rang_min": 31,
+  "rang_min": 27,
   "domaines": "",
   "sujet": "oui",
-  "deja_hn": "tabouret-de-bar-reglable : Quelle plage choisir pour un tabouret de bar réglable ? (0.60)",
-  "semrush": "choisir tabouret de bar (40)",
-  "seeds": "quel prix pour un tabouret de bar de qualité | tabouret de bar 65 ou 75 cm"
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quel est le tabouret de bar le plus confortable | quel poids supporte un tabouret de bar"
+ },
+ {
+  "question": "Comment choisir la hauteur d'un tabouret de bar ?",
+  "nb_serp": 2,
+  "rang_min": 28,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "tabouret-de-bar-avec-dossier : Quelle hauteur de dossier pour un tabouret de bar avec dossier confortable ? (0.50)",
+  "semrush": "hauteur tabouret de bar (1460)",
+  "seeds": "faut-il un dossier sur un tabouret de bar | quel poids supporte un tabouret de bar"
+ },
+ {
+  "question": "Quelle hauteur d'assise pour tabouret de bar ?",
+  "nb_serp": 2,
+  "rang_min": 29,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "tabouret-de-bar-avec-dossier : Quelle hauteur de dossier pour un tabouret de bar avec dossier confortable ? (0.50)",
+  "semrush": "hauteur tabouret de bar (1460)",
+  "seeds": "comment choisir un tabouret de bar | pourquoi choisir un tabouret de bar pliant"
+ },
+ {
+  "question": "Comment habiller un îlot central ?",
+  "nb_serp": 2,
+  "rang_min": 30,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "combien de tabourets autour d'un ilot central | comment décorer un ilot central"
  },
  {
   "question": "Quelle hauteur de chaise pour table de 100 cm ?",
@@ -970,14 +1260,24 @@
   "seeds": "quelle hauteur de tabouret de bar choisir | quelle hauteur de tabouret pour un ilot central"
  },
  {
-  "question": "Quelle est la hauteur d'assise idéale pour un tabouret de bar ?",
+  "question": "Où puis-je trouver un tabouret Gifi ?",
   "nb_serp": 2,
   "rang_min": 33,
   "domaines": "",
   "sujet": "oui",
   "deja_hn": "",
-  "semrush": "hauteur tabouret de bar (1460)",
-  "seeds": "différence entre tabouret de bar et tabouret de comptoir | quel prix pour un tabouret de bar de qualité"
+  "semrush": "",
+  "seeds": "quelle matière choisir pour un tabouret de bar | tabouret de bar 65 ou 75 cm"
+ },
+ {
+  "question": "Combien coûte la refection d'une assise de chaise ?",
+  "nb_serp": 2,
+  "rang_min": 34,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "différence entre chaise de bar et tabouret de bar | quelle matière choisir pour un tabouret de bar"
  },
  {
   "question": "Quelles sont les tendances pour les chaises de salle à manger en 2026 ?",
@@ -990,14 +1290,14 @@
   "seeds": "différence entre chaise de bar et tabouret de bar | tabouret de bar qui descend tout seul"
  },
  {
-  "question": "Quelle est la bonne hauteur pour un îlot central ?",
-  "nb_serp": 1,
-  "rang_min": 1,
-  "domaines": "cuisine-plus.fr",
+  "question": "Quelles sont les plus belles chaises de salle à manger ?",
+  "nb_serp": 2,
+  "rang_min": 40,
+  "domaines": "",
   "sujet": "oui",
   "deja_hn": "",
   "semrush": "",
-  "seeds": "quelle hauteur de tabouret pour un ilot central"
+  "seeds": "comment choisir une chaise de bar | quelle couleur de chaise avec une cuisine en bois"
  },
  {
   "question": "Quelle est la taille de chaise idéale pour un bar ?",
@@ -1040,6 +1340,56 @@
   "seeds": "quelle hauteur pour un plan snack"
  },
  {
+  "question": "Quelle est la hauteur de tabouret idéale pour un îlot central ?",
+  "nb_serp": 1,
+  "rang_min": 1,
+  "domaines": "chaisier.fr",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "combien de tabourets autour d'un ilot central"
+ },
+ {
+  "question": "Quelle chaise haute est adaptée aux personnes âgées ?",
+  "nb_serp": 1,
+  "rang_min": 1,
+  "domaines": "aidealautonomie.net",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle chaise haute pour une personne âgée"
+ },
+ {
+  "question": "Comment nettoyer une chaise en tissu non déhoussable ?",
+  "nb_serp": 1,
+  "rang_min": 1,
+  "domaines": "hellin.fr",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer une chaise en tissu"
+ },
+ {
+  "question": "Comment protéger les pieds de chaises ?",
+  "nb_serp": 1,
+  "rang_min": 1,
+  "domaines": "castorama.fr",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment protéger le parquet des pieds de chaise"
+ },
+ {
+  "question": "Que puis-je mettre sur un îlot central pour le décorer ?",
+  "nb_serp": 1,
+  "rang_min": 1,
+  "domaines": "maisonsdumonde.com",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment décorer un ilot central"
+ },
+ {
   "question": "Quelle hauteur de table choisir pour un tabouret de 75 cm ?",
   "nb_serp": 1,
   "rang_min": 2,
@@ -1070,14 +1420,44 @@
   "seeds": "différence entre chaise de bar et tabouret de bar"
  },
  {
-  "question": "Quels sont les bienfaits d'un tabouret ergonomique ?",
+  "question": "Qu'est-ce que le dossier d'une chaise ?",
   "nb_serp": 1,
   "rang_min": 2,
-  "domaines": "wearewobblez.com",
+  "domaines": "fr.wikipedia.org",
   "sujet": "oui",
   "deja_hn": "",
   "semrush": "",
-  "seeds": "tabouret de bar mal au dos"
+  "seeds": "faut-il un dossier sur un tabouret de bar"
+ },
+ {
+  "question": "Quel tabouret ergonomique choisir ?",
+  "nb_serp": 1,
+  "rang_min": 2,
+  "domaines": "postureassise.com",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "pourquoi choisir un tabouret de bar pivotant"
+ },
+ {
+  "question": "Quel produit pour nettoyer une chaise en tissu ?",
+  "nb_serp": 1,
+  "rang_min": 2,
+  "domaines": "made-in-meubles.com",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer une chaise en tissu"
+ },
+ {
+  "question": "Comment raviver des chaises en plastique transparent ?",
+  "nb_serp": 1,
+  "rang_min": 2,
+  "domaines": "youtube.com",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer un tabouret en plastique transparent"
  },
  {
   "question": "Quelle hauteur pour un comptoir bar ?",
@@ -1120,6 +1500,16 @@
   "seeds": "quelle hauteur de bar de cuisine"
  },
  {
+  "question": "Quel espace autour d'un ilot central ?",
+  "nb_serp": 1,
+  "rang_min": 3,
+  "domaines": "selectioncuisines.com",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "combien de tabourets autour d'un ilot central"
+ },
+ {
   "question": "Comment savoir si une chaise est confortable ?",
   "nb_serp": 1,
   "rang_min": 4,
@@ -1148,16 +1538,6 @@
   "deja_hn": "",
   "semrush": "",
   "seeds": "différence entre tabouret de bar et tabouret de comptoir"
- },
- {
-  "question": "Quelle est la hauteur idéale pour un bar de cuisine avec tabouret ?",
-  "nb_serp": 1,
-  "rang_min": 4,
-  "domaines": "ynspir.com",
-  "sujet": "oui",
-  "deja_hn": "tabouret-de-bar-cuisine : Faut-il un dossier sur un tabouret de bar de cuisine ? (0.50)",
-  "semrush": "hauteur tabouret de bar (1460)",
-  "seeds": "quel espace entre deux tabourets de bar"
  },
  {
   "question": "Quelle chaise est recommandée pour éviter les maux de dos ?",
@@ -1210,6 +1590,46 @@
   "seeds": "quel poids supporte un tabouret de bar"
  },
  {
+  "question": "Comment appelle-t-on une chaise sans dossier ?",
+  "nb_serp": 1,
+  "rang_min": 4,
+  "domaines": "fr.wikipedia.org",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "faut-il un dossier sur un tabouret de bar"
+ },
+ {
+  "question": "Quelle est la dimension idéale d'un îlot central ?",
+  "nb_serp": 1,
+  "rang_min": 4,
+  "domaines": "ixina.fr",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "combien de tabourets autour d'un ilot central"
+ },
+ {
+  "question": "Quel type de chaise haute choisir ?",
+  "nb_serp": 1,
+  "rang_min": 4,
+  "domaines": "naturiou.fr",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle chaise haute pour une personne âgée"
+ },
+ {
+  "question": "Comment choisir la couleur des chaises ?",
+  "nb_serp": 1,
+  "rang_min": 4,
+  "domaines": "hemisphere-sud.com",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle couleur de chaise avec une cuisine en bois"
+ },
+ {
   "question": "Quelle est la hauteur idéale d'un tabouret pour un îlot central ?",
   "nb_serp": 1,
   "rang_min": 5,
@@ -1250,14 +1670,24 @@
   "seeds": "quelle hauteur pour un plan snack"
  },
  {
-  "question": "Qu'est-ce qui remplace l'îlot de cuisine en 2026 ?",
+  "question": "Quelle est la dimension idéale d'un îlot central pour manger à 6 personnes ?",
   "nb_serp": 1,
-  "rang_min": 6,
-  "domaines": "scavolini.com",
+  "rang_min": 5,
+  "domaines": "osaupt.com",
   "sujet": "oui",
   "deja_hn": "",
   "semrush": "",
-  "seeds": "quelle hauteur de tabouret pour un ilot central"
+  "seeds": "combien de tabourets autour d'un ilot central"
+ },
+ {
+  "question": "Où puis-je trouver une protection en silicone pour pied de chaise ?",
+  "nb_serp": 1,
+  "rang_min": 5,
+  "domaines": "amazon.fr",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment protéger le parquet des pieds de chaise"
  },
  {
   "question": "Où puis-je trouver un tabouret de comptoir pivotant ?",
@@ -1280,16 +1710,6 @@
   "seeds": "quel espace entre deux tabourets de bar"
  },
  {
-  "question": "Quelle est la meilleure chaise pour soulager les maux de dos ?",
-  "nb_serp": 1,
-  "rang_min": 6,
-  "domaines": "ergofrance.com",
-  "sujet": "oui",
-  "deja_hn": "",
-  "semrush": "",
-  "seeds": "tabouret de bar mal au dos"
- },
- {
   "question": "Quelle chaise d'extérieur ne rouille pas ?",
   "nb_serp": 1,
   "rang_min": 6,
@@ -1310,6 +1730,56 @@
   "seeds": "quelle hauteur pour un plan snack"
  },
  {
+  "question": "Comment puis-je rénover un tabouret de bar ?",
+  "nb_serp": 1,
+  "rang_min": 6,
+  "domaines": "4-pieds.com",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "faut-il un dossier sur un tabouret de bar"
+ },
+ {
+  "question": "Quelle chaise haute pour un ilot central ?",
+  "nb_serp": 1,
+  "rang_min": 6,
+  "domaines": "4-pieds.com",
+  "sujet": "oui",
+  "deja_hn": "chaise-de-bar-cuisine : Quelle chaise de bar de cuisine pour un îlot central ? (0.50)",
+  "semrush": "",
+  "seeds": "combien de tabourets autour d'un ilot central"
+ },
+ {
+  "question": "Comment laver une chaise en tissu ?",
+  "nb_serp": 1,
+  "rang_min": 6,
+  "domaines": "hellin.fr",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer une chaise en tissu"
+ },
+ {
+  "question": "Où puis-je trouver des protèges pieds de chaise Action ?",
+  "nb_serp": 1,
+  "rang_min": 6,
+  "domaines": "action.com",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment protéger le parquet des pieds de chaise"
+ },
+ {
+  "question": "Comment éclairer un ilot central ?",
+  "nb_serp": 1,
+  "rang_min": 6,
+  "domaines": "youtube.com",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment décorer un ilot central"
+ },
+ {
   "question": "Quelles sont les chaises les plus confortables ?",
   "nb_serp": 1,
   "rang_min": 7,
@@ -1318,16 +1788,6 @@
   "deja_hn": "",
   "semrush": "",
   "seeds": "comment choisir une chaise de bar"
- },
- {
-  "question": "Quel est le meilleur tabouret ergonomique ?",
-  "nb_serp": 1,
-  "rang_min": 7,
-  "domaines": "passionteletravail.fr",
-  "sujet": "oui",
-  "deja_hn": "",
-  "semrush": "",
-  "seeds": "tabouret de bar mal au dos"
  },
  {
   "question": "Comment puis-je rénover ma chaise en simili cuir ?",
@@ -1360,6 +1820,36 @@
   "seeds": "quelle hauteur pour un plan snack"
  },
  {
+  "question": "Quelle est la hauteur idéale d'un dossier de chaise ?",
+  "nb_serp": 1,
+  "rang_min": 7,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "faut-il un dossier sur un tabouret de bar"
+ },
+ {
+  "question": "Quelle est la hauteur d'assise idéale pour une chaise haute ?",
+  "nb_serp": 1,
+  "rang_min": 7,
+  "domaines": "maisonsdumonde.com",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle chaise haute pour une personne âgée"
+ },
+ {
+  "question": "Comment nettoyer des chaises en plexiglas ?",
+  "nb_serp": 1,
+  "rang_min": 7,
+  "domaines": "polycarbonate-plexi.com",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer un tabouret en plastique transparent"
+ },
+ {
   "question": "Comment protéger des chaises en velours ?",
   "nb_serp": 1,
   "rang_min": 8,
@@ -1380,6 +1870,16 @@
   "seeds": "quelle hauteur pour un plan snack"
  },
  {
+  "question": "Quelles sont les idées pour réaliser un îlot de cuisine moderne ?",
+  "nb_serp": 1,
+  "rang_min": 8,
+  "domaines": "lafabriquedespieds.com",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment décorer un ilot central"
+ },
+ {
   "question": "Quelle chaise aide à se lever ?",
   "nb_serp": 1,
   "rang_min": 9,
@@ -1398,6 +1898,26 @@
   "deja_hn": "",
   "semrush": "",
   "seeds": "quel prix pour un tabouret de bar de qualité"
+ },
+ {
+  "question": "Comment nettoyer une chaise de bureau en tissu ?",
+  "nb_serp": 1,
+  "rang_min": 9,
+  "domaines": "wecasa.fr",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer une chaise en tissu"
+ },
+ {
+  "question": "Quelles sont les alternatives à un îlot central dans une cuisine ?",
+  "nb_serp": 1,
+  "rang_min": 9,
+  "domaines": "socooc.com",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment décorer un ilot central"
  },
  {
   "question": "Comment rénover une chaise en rotin ?",
@@ -1428,6 +1948,16 @@
   "deja_hn": "",
   "semrush": "",
   "seeds": "quel prix pour un tabouret de bar de qualité"
+ },
+ {
+  "question": "Où puis-je trouver un protecteur de plancher pour chaise et bureau ?",
+  "nb_serp": 1,
+  "rang_min": 10,
+  "domaines": "canac.ca",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment protéger le parquet des pieds de chaise"
  },
  {
   "question": "Quelle est la hauteur standard d'un comptoir de bar avec tabouret ?",
@@ -1470,6 +2000,26 @@
   "seeds": "quel prix pour un tabouret de bar de qualité"
  },
  {
+  "question": "Quel est l'espace idéal entre l'ilot et la cuisine ?",
+  "nb_serp": 1,
+  "rang_min": 11,
+  "domaines": "interieur-maison.com",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "combien de tabourets autour d'un ilot central"
+ },
+ {
+  "question": "Où puis-je trouver un protecteur de chaise ?",
+  "nb_serp": 1,
+  "rang_min": 11,
+  "domaines": "amazon.fr",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment protéger le parquet des pieds de chaise"
+ },
+ {
   "question": "Comment puis-je refaire l'assise de ma chaise de bar ?",
   "nb_serp": 1,
   "rang_min": 12,
@@ -1488,6 +2038,26 @@
   "deja_hn": "",
   "semrush": "",
   "seeds": "quelle hauteur de bar de cuisine"
+ },
+ {
+  "question": "Où placer une prise sur un ilot ?",
+  "nb_serp": 1,
+  "rang_min": 12,
+  "domaines": "instagram.com",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "combien de tabourets autour d'un ilot central"
+ },
+ {
+  "question": "Où puis-je trouver des patins pour chaises ?",
+  "nb_serp": 1,
+  "rang_min": 12,
+  "domaines": "canadiantire.ca",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment protéger le parquet des pieds de chaise"
  },
  {
   "question": "Quelle est la hauteur de tabouret idéale pour une table de 90 cm ?",
@@ -1550,6 +2120,26 @@
   "seeds": "quelle hauteur pour un plan snack"
  },
  {
+  "question": "Où puis-je trouver un tabouret de bar réglable en hauteur avec dossier ?",
+  "nb_serp": 1,
+  "rang_min": 13,
+  "domaines": "4-pieds.com",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "hauteur tabouret de bar (1460)",
+  "seeds": "quel est l'intérêt d'un tabouret de bar réglable"
+ },
+ {
+  "question": "Quelle est la meilleure chaise haute évolutive ?",
+  "nb_serp": 1,
+  "rang_min": 13,
+  "domaines": "je-suis-papa.ouest-france.fr",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle chaise haute pour une personne âgée"
+ },
+ {
   "question": "Quelle est la hauteur d'un îlot central de cuisine ?",
   "nb_serp": 1,
   "rang_min": 14,
@@ -1610,6 +2200,66 @@
   "seeds": "quel poids supporte un tabouret de bar"
  },
  {
+  "question": "Où puis-je trouver un tabouret pivotant réglable en hauteur ?",
+  "nb_serp": 1,
+  "rang_min": 14,
+  "domaines": "homedepot.ca",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quel est l'intérêt d'un tabouret de bar réglable"
+ },
+ {
+  "question": "Où puis-je trouver des tabourets de bar JYSK ?",
+  "nb_serp": 1,
+  "rang_min": 14,
+  "domaines": "jysk.fr",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quel est le tabouret de bar le plus confortable"
+ },
+ {
+  "question": "Quelle hauteur de tabouret pour ilot central ?",
+  "nb_serp": 1,
+  "rang_min": 14,
+  "domaines": "maisonpavane.com",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "combien de tabourets autour d'un ilot central"
+ },
+ {
+  "question": "Quel est l'âge maximum pour utiliser une chaise haute ?",
+  "nb_serp": 1,
+  "rang_min": 14,
+  "domaines": "bebe9.com",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle chaise haute pour une personne âgée"
+ },
+ {
+  "question": "Quel tissu pour recouvrir une assise de chaise ?",
+  "nb_serp": 1,
+  "rang_min": 14,
+  "domaines": "mondialtissus.fr",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle matière choisir pour un tabouret de bar"
+ },
+ {
+  "question": "Quelle couleur de chaise avec une table en bois ?",
+  "nb_serp": 1,
+  "rang_min": 14,
+  "domaines": "monmeublesurmesure.design",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle couleur de chaise avec une cuisine en bois"
+ },
+ {
   "question": "Où puis-je trouver une chaise haute de bar chez IKEA ?",
   "nb_serp": 1,
   "rang_min": 15,
@@ -1660,6 +2310,56 @@
   "seeds": "quelle hauteur pour un plan snack"
  },
  {
+  "question": "Pourquoi appelle-t-on une chaise Montauban ?",
+  "nb_serp": 1,
+  "rang_min": 15,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "faut-il un dossier sur un tabouret de bar"
+ },
+ {
+  "question": "Où puis-je trouver un tabouret sur roulettes réglable en hauteur ?",
+  "nb_serp": 1,
+  "rang_min": 15,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quel est l'intérêt d'un tabouret de bar réglable"
+ },
+ {
+  "question": "Quelle est la surface minimale d'une cuisine avec îlot central ?",
+  "nb_serp": 1,
+  "rang_min": 15,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "combien de tabourets autour d'un ilot central"
+ },
+ {
+  "question": "Où puis-je trouver des bouchons pour pieds de chaise ?",
+  "nb_serp": 1,
+  "rang_min": 15,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment protéger le parquet des pieds de chaise"
+ },
+ {
+  "question": "Quelles sont les chaises de cuisine tendance ?",
+  "nb_serp": 1,
+  "rang_min": 15,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle couleur de chaise avec une cuisine en bois"
+ },
+ {
   "question": "Quelle est la taille d'une chaise de bar idéale ?",
   "nb_serp": 1,
   "rang_min": 16,
@@ -1678,6 +2378,36 @@
   "deja_hn": "",
   "semrush": "",
   "seeds": "différence entre chaise de bar et tabouret de bar"
+ },
+ {
+  "question": "Quelle est la dimension idéale d'un îlot central dans une cuisine ?",
+  "nb_serp": 1,
+  "rang_min": 16,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "combien de tabourets autour d'un ilot central"
+ },
+ {
+  "question": "Comment choisir une bonne chaise haute ?",
+  "nb_serp": 1,
+  "rang_min": 16,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle chaise haute pour une personne âgée"
+ },
+ {
+  "question": "Comment faire pour que les pieds de chaise ne s'enfoncent pas dans la terre ?",
+  "nb_serp": 1,
+  "rang_min": 16,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment protéger le parquet des pieds de chaise"
  },
  {
   "question": "Comment s'appelle un tabouret à trois pieds ?",
@@ -1718,6 +2448,56 @@
   "deja_hn": "",
   "semrush": "",
   "seeds": "quelle hauteur pour un plan snack"
+ },
+ {
+  "question": "Quel budget pour une cuisine avec îlot central ?",
+  "nb_serp": 1,
+  "rang_min": 17,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "chaise-de-bar-cuisine : Quelle chaise de bar de cuisine pour un îlot central ? (0.50)",
+  "semrush": "",
+  "seeds": "combien de tabourets autour d'un ilot central"
+ },
+ {
+  "question": "Quelle chaise haute est équivalente à la chaise Stokke ?",
+  "nb_serp": 1,
+  "rang_min": 17,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle chaise haute pour une personne âgée"
+ },
+ {
+  "question": "Comment raviver des chaises de jardin en plastique ?",
+  "nb_serp": 1,
+  "rang_min": 17,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer un tabouret en plastique transparent"
+ },
+ {
+  "question": "Comment faire pour que les chaises ne fassent pas de bruit ?",
+  "nb_serp": 1,
+  "rang_min": 17,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment protéger le parquet des pieds de chaise"
+ },
+ {
+  "question": "Quelles sont les marques de chaises scandinaves ?",
+  "nb_serp": 1,
+  "rang_min": 17,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment reconnaître le style scandinave"
  },
  {
   "question": "Quelle chaise haute pour îlot central ?",
@@ -1770,6 +2550,46 @@
   "seeds": "quelle hauteur de bar de cuisine"
  },
  {
+  "question": "Quel est l'espace idéal autour d'un îlot de cuisine ?",
+  "nb_serp": 1,
+  "rang_min": 18,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "combien de tabourets autour d'un ilot central"
+ },
+ {
+  "question": "Quelle est la meilleure chaise haute pliable ?",
+  "nb_serp": 1,
+  "rang_min": 18,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle chaise haute pour une personne âgée"
+ },
+ {
+  "question": "Comment réparer un pied de chaise ?",
+  "nb_serp": 1,
+  "rang_min": 18,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment protéger le parquet des pieds de chaise"
+ },
+ {
+  "question": "Quel luminaire au-dessus d'un ilot central ?",
+  "nb_serp": 1,
+  "rang_min": 18,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment décorer un ilot central"
+ },
+ {
   "question": "Quelle chaise pour douleur lombaire ?",
   "nb_serp": 1,
   "rang_min": 19,
@@ -1800,24 +2620,24 @@
   "seeds": "quelle hauteur pour un plan snack"
  },
  {
-  "question": "Quelle est la bonne hauteur pour un tabouret ?",
+  "question": "Quel est le meilleur nettoyant pour une chaise en tissu ?",
   "nb_serp": 1,
   "rang_min": 19,
   "domaines": "",
   "sujet": "oui",
   "deja_hn": "",
   "semrush": "",
-  "seeds": "quel prix pour un tabouret de bar de qualité"
+  "seeds": "comment nettoyer une chaise en tissu"
  },
  {
-  "question": "Comment aménager une cuisine avec un îlot central ?",
+  "question": "Comment faire tenir des patins de chaise ?",
   "nb_serp": 1,
-  "rang_min": 20,
+  "rang_min": 19,
   "domaines": "",
   "sujet": "oui",
-  "deja_hn": "chaise-de-bar-cuisine : Quelle chaise de bar de cuisine pour un îlot central ? (0.50)",
+  "deja_hn": "",
   "semrush": "",
-  "seeds": "quelle hauteur de tabouret pour un ilot central"
+  "seeds": "comment protéger le parquet des pieds de chaise"
  },
  {
   "question": "Quel est le prix d'une chaise de bar ?",
@@ -1890,14 +2710,14 @@
   "seeds": "quelle hauteur pour un plan snack"
  },
  {
-  "question": "Quelle hauteur de chaise pour une table de 70 cm ?",
+  "question": "Comment nettoyer des dessus de chaise en tissu ?",
   "nb_serp": 1,
-  "rang_min": 22,
+  "rang_min": 21,
   "domaines": "",
   "sujet": "oui",
   "deja_hn": "",
   "semrush": "",
-  "seeds": "quelle hauteur de tabouret pour un ilot central"
+  "seeds": "comment nettoyer une chaise en tissu"
  },
  {
   "question": "Comment choisir son tabouret de bar ?",
@@ -1930,14 +2750,24 @@
   "seeds": "quelle hauteur pour un plan snack"
  },
  {
-  "question": "Quels sont les avantages d'un tabouret selle de cheval ?",
+  "question": "Quand mettre une chaise haute ?",
   "nb_serp": 1,
-  "rang_min": 23,
+  "rang_min": 22,
   "domaines": "",
   "sujet": "oui",
   "deja_hn": "",
   "semrush": "",
-  "seeds": "tabouret de bar mal au dos"
+  "seeds": "quelle chaise haute pour une personne âgée"
+ },
+ {
+  "question": "Comment nettoyer du tissu de chaise ?",
+  "nb_serp": 1,
+  "rang_min": 22,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer une chaise en tissu"
  },
  {
   "question": "Quelle est la dimension standard d'un comptoir de cuisine ?",
@@ -1960,6 +2790,16 @@
   "seeds": "quelle hauteur pour un plan snack"
  },
  {
+  "question": "Quelle hauteur de chaise choisir ?",
+  "nb_serp": 1,
+  "rang_min": 23,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "chaise-de-bar : Comment choisir une chaise de bar ? (0.50)",
+  "semrush": "",
+  "seeds": "quelle chaise haute pour une personne âgée"
+ },
+ {
   "question": "Comment fabriquer un plan de travail pour un bar ?",
   "nb_serp": 1,
   "rang_min": 24,
@@ -1968,6 +2808,16 @@
   "deja_hn": "",
   "semrush": "",
   "seeds": "quelle hauteur de bar de cuisine"
+ },
+ {
+  "question": "Comment décorer un îlot central ?",
+  "nb_serp": 1,
+  "rang_min": 24,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment décorer un ilot central"
  },
  {
   "question": "Quelle chaise en 2026 ?",
@@ -2010,6 +2860,16 @@
   "seeds": "quelle hauteur de bar de cuisine"
  },
  {
+  "question": "Qu'est-ce qui remplace un îlot central ?",
+  "nb_serp": 1,
+  "rang_min": 25,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment décorer un ilot central"
+ },
+ {
   "question": "Quelle est la taille standard d'une personne assise ?",
   "nb_serp": 1,
   "rang_min": 26,
@@ -2030,6 +2890,26 @@
   "seeds": "quelle hauteur pour un plan snack"
  },
  {
+  "question": "Quelles sont les tendances pour l'îlot central dans la cuisine en 2026 ?",
+  "nb_serp": 1,
+  "rang_min": 26,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment décorer un ilot central"
+ },
+ {
+  "question": "Quelle est la hauteur standard d'un bar de cuisine ?",
+  "nb_serp": 1,
+  "rang_min": 26,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "chaise-de-bar-cuisine : Quelle hauteur de chaise de bar de cuisine pour un enfant ? (0.50)",
+  "semrush": "",
+  "seeds": "pourquoi choisir un tabouret de bar pliant"
+ },
+ {
   "question": "Quelle hauteur de chaise pour table 77 cm ?",
   "nb_serp": 1,
   "rang_min": 27,
@@ -2038,16 +2918,6 @@
   "deja_hn": "",
   "semrush": "",
   "seeds": "tabouret de bar 65 ou 75 cm"
- },
- {
-  "question": "Quelle couleur de chaise choisir ?",
-  "nb_serp": 1,
-  "rang_min": 27,
-  "domaines": "",
-  "sujet": "oui",
-  "deja_hn": "chaise-de-bar : Comment choisir une chaise de bar ? (0.50)",
-  "semrush": "",
-  "seeds": "comment choisir une chaise de bar"
  },
  {
   "question": "Où puis-je trouver des tabourets de bar pivotants ?",
@@ -2100,14 +2970,44 @@
   "seeds": "quelle hauteur de bar de cuisine"
  },
  {
-  "question": "Quelle est la hauteur idéale pour un mange-debout ?",
+  "question": "Quels sont les avis sur la chaise selle de cheval ?",
   "nb_serp": 1,
   "rang_min": 27,
   "domaines": "",
   "sujet": "oui",
   "deja_hn": "",
   "semrush": "",
-  "seeds": "quel poids supporte un tabouret de bar"
+  "seeds": "quel est le tabouret de bar le plus confortable"
+ },
+ {
+  "question": "Où puis-je trouver un tabouret de bar en tissu ?",
+  "nb_serp": 1,
+  "rang_min": 27,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle matière choisir pour un tabouret de bar"
+ },
+ {
+  "question": "Comment nettoyer une chaise en plastique blanche ?",
+  "nb_serp": 1,
+  "rang_min": 27,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer un tabouret en plastique transparent"
+ },
+ {
+  "question": "Quelles sont les inspirations pour une cuisine avec îlot central ?",
+  "nb_serp": 1,
+  "rang_min": 27,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment décorer un ilot central"
  },
  {
   "question": "Quelle est la hauteur d'assise idéale pour une chaise à table de 90 cm ?",
@@ -2150,14 +3050,14 @@
   "seeds": "quelle hauteur de bar de cuisine"
  },
  {
-  "question": "Quelle hauteur d'assise pour tabouret de bar ?",
+  "question": "Quelle hauteur de chaise pour une table de 75 cm de haut ?",
   "nb_serp": 1,
-  "rang_min": 29,
+  "rang_min": 28,
   "domaines": "",
   "sujet": "oui",
-  "deja_hn": "tabouret-de-bar-avec-dossier : Quelle hauteur de dossier pour un tabouret de bar avec dossier confortable ? (0.50)",
-  "semrush": "hauteur tabouret de bar (1460)",
-  "seeds": "comment choisir un tabouret de bar"
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle chaise haute pour une personne âgée"
  },
  {
   "question": "Quelle est la hauteur de chaise idéale pour un bar ?",
@@ -2170,16 +3070,6 @@
   "seeds": "quel espace entre deux tabourets de bar"
  },
  {
-  "question": "Comment s'asseoir sur un tabouret ?",
-  "nb_serp": 1,
-  "rang_min": 29,
-  "domaines": "",
-  "sujet": "oui",
-  "deja_hn": "",
-  "semrush": "",
-  "seeds": "tabouret de bar mal au dos"
- },
- {
   "question": "Comment créer un bar dans sa maison soi-même ?",
   "nb_serp": 1,
   "rang_min": 29,
@@ -2190,16 +3080,6 @@
   "seeds": "tabouret de bar extérieur quelle matière"
  },
  {
-  "question": "Quelle chaise est confortable pour une personne âgée ?",
-  "nb_serp": 1,
-  "rang_min": 29,
-  "domaines": "",
-  "sujet": "oui",
-  "deja_hn": "",
-  "semrush": "",
-  "seeds": "tabouret de bar qui descend tout seul"
- },
- {
   "question": "Quelle table avec des chaises bistrot ?",
   "nb_serp": 1,
   "rang_min": 29,
@@ -2208,6 +3088,46 @@
   "deja_hn": "",
   "semrush": "",
   "seeds": "quel prix pour un tabouret de bar de qualité"
+ },
+ {
+  "question": "Quels sont les avis sur les chaises ergonomiques ?",
+  "nb_serp": 1,
+  "rang_min": 29,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quel est l'intérêt d'un tabouret de bar réglable"
+ },
+ {
+  "question": "Quelle est la meilleure chaise ergonomique pas chère ?",
+  "nb_serp": 1,
+  "rang_min": 29,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quel est le tabouret de bar le plus confortable"
+ },
+ {
+  "question": "Quelle est la hauteur idéale entre la table et la chaise ?",
+  "nb_serp": 1,
+  "rang_min": 29,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle chaise haute pour une personne âgée"
+ },
+ {
+  "question": "Comment puis-je enlever la crasse sur des chaises en bois ?",
+  "nb_serp": 1,
+  "rang_min": 29,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer une chaise en tissu"
  },
  {
   "question": "Quelle est la hauteur idéale pour un tabouret de bar ?",
@@ -2250,14 +3170,34 @@
   "seeds": "tabouret de bar extérieur quelle matière"
  },
  {
-  "question": "Quelle chaise est adaptée aux personnes âgées ?",
+  "question": "Comment puis-je refaire l'assise d'un tabouret de bar ?",
   "nb_serp": 1,
   "rang_min": 30,
   "domaines": "",
   "sujet": "oui",
   "deja_hn": "",
   "semrush": "",
-  "seeds": "tabouret de bar qui descend tout seul"
+  "seeds": "faut-il un dossier sur un tabouret de bar"
+ },
+ {
+  "question": "Où puis-je trouver un mini tabouret pliable ?",
+  "nb_serp": 1,
+  "rang_min": 30,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle matière choisir pour un tabouret de bar"
+ },
+ {
+  "question": "Quel est le meilleur sous-patte pour chaise ?",
+  "nb_serp": 1,
+  "rang_min": 30,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment protéger le parquet des pieds de chaise"
  },
  {
   "question": "Où puis-je trouver des promos pour les tabourets de bar ?",
@@ -2290,14 +3230,14 @@
   "seeds": "quel espace entre deux tabourets de bar"
  },
  {
-  "question": "Comment choisir la hauteur d'un tabouret de bar ?",
+  "question": "Où puis-je trouver un couvre patte de chaise Canac ?",
   "nb_serp": 1,
   "rang_min": 31,
   "domaines": "",
   "sujet": "oui",
-  "deja_hn": "tabouret-de-bar-avec-dossier : Quelle hauteur de dossier pour un tabouret de bar avec dossier confortable ? (0.50)",
-  "semrush": "hauteur tabouret de bar (1460)",
-  "seeds": "quel poids supporte un tabouret de bar"
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment protéger le parquet des pieds de chaise"
  },
  {
   "question": "Quelle hauteur de tabouret pour un plan de travail ?",
@@ -2360,6 +3300,46 @@
   "seeds": "quel poids supporte un tabouret de bar"
  },
  {
+  "question": "Quel espace laisser autour d'un ilot central ?",
+  "nb_serp": 1,
+  "rang_min": 32,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "combien de tabourets autour d'un ilot central"
+ },
+ {
+  "question": "Où puis-je acheter un tabouret de bar industriel ?",
+  "nb_serp": 1,
+  "rang_min": 32,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle matière choisir pour un tabouret de bar"
+ },
+ {
+  "question": "Comment puis-je rénover une chaise en plastique ?",
+  "nb_serp": 1,
+  "rang_min": 32,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer un tabouret en plastique transparent"
+ },
+ {
+  "question": "C'est quoi une chaise scandinave ?",
+  "nb_serp": 1,
+  "rang_min": 32,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "chaise-de-bar-scandinave : Qu'est-ce qu'une chaise de bar scandinave ? (0.50)",
+  "semrush": "",
+  "seeds": "comment reconnaître le style scandinave"
+ },
+ {
   "question": "Quel est le bar le plus original du monde ?",
   "nb_serp": 1,
   "rang_min": 33,
@@ -2390,6 +3370,26 @@
   "seeds": "quel prix pour un tabouret de bar de qualité"
  },
  {
+  "question": "Comment placer un ilot dans une cuisine ?",
+  "nb_serp": 1,
+  "rang_min": 33,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "combien de tabourets autour d'un ilot central"
+ },
+ {
+  "question": "Quelle est l'astuce pour nettoyer une chaise en tissu ?",
+  "nb_serp": 1,
+  "rang_min": 33,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer une chaise en tissu"
+ },
+ {
   "question": "Où puis-je trouver des tables et des chaises de bar pour cuisine chez IKEA ?",
   "nb_serp": 1,
   "rang_min": 34,
@@ -2410,26 +3410,6 @@
   "seeds": "quelle hauteur de tabouret de bar choisir"
  },
  {
-  "question": "Où puis-je trouver un tabouret Gifi ?",
-  "nb_serp": 1,
-  "rang_min": 34,
-  "domaines": "",
-  "sujet": "oui",
-  "deja_hn": "",
-  "semrush": "",
-  "seeds": "tabouret de bar 65 ou 75 cm"
- },
- {
-  "question": "Combien coûte la refection d'une assise de chaise ?",
-  "nb_serp": 1,
-  "rang_min": 34,
-  "domaines": "",
-  "sujet": "oui",
-  "deja_hn": "",
-  "semrush": "",
-  "seeds": "différence entre chaise de bar et tabouret de bar"
- },
- {
   "question": "Quel est l'espace idéal entre chaque chaise ?",
   "nb_serp": 1,
   "rang_min": 34,
@@ -2448,6 +3428,26 @@
   "deja_hn": "",
   "semrush": "",
   "seeds": "quel tabouret de bar pour une cuisine blanche"
+ },
+ {
+  "question": "Quelle hauteur d'assise pour un bar de 95 cm ?",
+  "nb_serp": 1,
+  "rang_min": 34,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quel est le tabouret de bar le plus confortable"
+ },
+ {
+  "question": "Où puis-je trouver un tabouret de bar gris ?",
+  "nb_serp": 1,
+  "rang_min": 34,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle matière choisir pour un tabouret de bar"
  },
  {
   "question": "Quelle hauteur de chaise pour table 78cm ?",
@@ -2520,6 +3520,26 @@
   "seeds": "quel poids supporte un tabouret de bar"
  },
  {
+  "question": "Comment fabriquer un bar avec un plan de travail ?",
+  "nb_serp": 1,
+  "rang_min": 35,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "pourquoi choisir un tabouret de bar pivotant"
+ },
+ {
+  "question": "Comment nettoyer ma chaise de bureau ?",
+  "nb_serp": 1,
+  "rang_min": 35,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer une chaise en tissu"
+ },
+ {
   "question": "Comment choisir la hauteur des chaises ?",
   "nb_serp": 1,
   "rang_min": 36,
@@ -2548,6 +3568,26 @@
   "deja_hn": "",
   "semrush": "",
   "seeds": "quelle hauteur de bar de cuisine"
+ },
+ {
+  "question": "Qu'est-ce qui va remplacer les îlots de cuisine ?",
+  "nb_serp": 1,
+  "rang_min": 36,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "combien de tabourets autour d'un ilot central"
+ },
+ {
+  "question": "Où puis-je trouver un tabouret haut en bois d'IKEA ?",
+  "nb_serp": 1,
+  "rang_min": 36,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle matière choisir pour un tabouret de bar"
  },
  {
   "question": "Combien de place faut-il laisser derrière une chaise ?",
@@ -2580,14 +3620,24 @@
   "seeds": "différence entre tabouret de bar et tabouret de comptoir"
  },
  {
-  "question": "Quelle hauteur de tabouret pour table de 95 cm ?",
+  "question": "Quel est le meilleur tabouret de bar en termes de rapport qualité-prix ?",
   "nb_serp": 1,
   "rang_min": 38,
   "domaines": "",
   "sujet": "oui",
   "deja_hn": "",
   "semrush": "",
-  "seeds": "quelle hauteur de tabouret de bar choisir"
+  "seeds": "quel est l'intérêt d'un tabouret de bar réglable"
+ },
+ {
+  "question": "Quelle est la hauteur standard d'une table de bar ?",
+  "nb_serp": 1,
+  "rang_min": 38,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "pourquoi choisir un tabouret de bar pivotant"
  },
  {
   "question": "Quelle est la hauteur d'assise idéale pour une chaise ?",
@@ -2610,14 +3660,14 @@
   "seeds": "tabouret de bar qui descend tout seul"
  },
  {
-  "question": "Quelles sont les plus belles chaises de salle à manger ?",
+  "question": "Quels sont les avis sur les chaises hautes évolutives ?",
   "nb_serp": 1,
-  "rang_min": 40,
+  "rang_min": 39,
   "domaines": "",
   "sujet": "oui",
   "deja_hn": "",
   "semrush": "",
-  "seeds": "comment choisir une chaise de bar"
+  "seeds": "quelle chaise haute pour une personne âgée"
  },
  {
   "question": "Quelle hauteur de chaise pour une table de 75 cm ?",
@@ -2660,6 +3710,46 @@
   "seeds": "quelle hauteur de bar de cuisine"
  },
  {
+  "question": "Quand utiliser une chaise haute ?",
+  "nb_serp": 1,
+  "rang_min": 40,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle chaise haute pour une personne âgée"
+ },
+ {
+  "question": "Quel tissu est le plus approprié pour habiller des chaises ?",
+  "nb_serp": 1,
+  "rang_min": 40,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle matière choisir pour un tabouret de bar"
+ },
+ {
+  "question": "Comment nettoyer une chaise en plexiglas ?",
+  "nb_serp": 1,
+  "rang_min": 40,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer un tabouret en plastique transparent"
+ },
+ {
+  "question": "Où puis-je trouver un tabouret pliant IKEA ?",
+  "nb_serp": 1,
+  "rang_min": 40,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "pourquoi choisir un tabouret de bar pliant"
+ },
+ {
   "question": "Quelle est la meilleure chaise ergonomique en termes de rapport qualité-prix ?",
   "nb_serp": 1,
   "rang_min": 41,
@@ -2678,6 +3768,16 @@
   "deja_hn": "",
   "semrush": "",
   "seeds": "quel poids supporte un tabouret de bar"
+ },
+ {
+  "question": "Quand passer du transat à la chaise haute ?",
+  "nb_serp": 1,
+  "rang_min": 41,
+  "domaines": "",
+  "sujet": "oui",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle chaise haute pour une personne âgée"
  },
  {
   "question": "Comment choisir sa chaise ergonomique ?",
@@ -2710,14 +3810,64 @@
   "seeds": "quel poids supporte un tabouret de bar"
  },
  {
+  "question": "Quelles sont les tendances cuisine pour la période 2026-2027 ?",
+  "nb_serp": 5,
+  "rang_min": 7,
+  "domaines": "ateliersjacob.com",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "combien de tabourets autour d'un ilot central | comment décorer un ilot central | quel tabouret de bar pour une cuisine blanche | quelle couleur de chaise avec une cuisine en bois | quelle hauteur de tabouret pour un ilot central"
+ },
+ {
   "question": "Quelles sont les 3 règles d'or qu'il faut respecter lors de la construction d'une cuisine ?",
-  "nb_serp": 3,
+  "nb_serp": 4,
   "rang_min": 2,
   "domaines": "destock-menuiserie.fr",
   "sujet": "hors sujet ?",
   "deja_hn": "",
   "semrush": "",
-  "seeds": "quelle hauteur de bar de cuisine | quelle hauteur de tabouret pour un ilot central | quelle hauteur pour un plan snack"
+  "seeds": "combien de tabourets autour d'un ilot central | quelle hauteur de bar de cuisine | quelle hauteur de tabouret pour un ilot central | quelle hauteur pour un plan snack"
+ },
+ {
+  "question": "Quel est le meilleur fauteuil pour une personne âgée ?",
+  "nb_serp": 4,
+  "rang_min": 10,
+  "domaines": "lpamedical.com",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quel poids supporte un tabouret de bar | quelle chaise haute pour une personne âgée | tabouret de bar mal au dos | tabouret de bar qui descend tout seul"
+ },
+ {
+  "question": "Quel est le fauteuil le plus confortable du monde ?",
+  "nb_serp": 4,
+  "rang_min": 23,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "faut-il un dossier sur un tabouret de bar | pourquoi choisir un tabouret de bar pivotant | quel est le tabouret de bar le plus confortable | quelle chaise haute pour une personne âgée"
+ },
+ {
+  "question": "Comment rendre une cuisine moderne chaleureuse ?",
+  "nb_serp": 3,
+  "rang_min": 5,
+  "domaines": "marieclaire.fr",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "combien de tabourets autour d'un ilot central | comment décorer un ilot central | quel tabouret de bar pour une cuisine blanche"
+ },
+ {
+  "question": "Quelle est la couleur la plus chic ?",
+  "nb_serp": 3,
+  "rang_min": 7,
+  "domaines": "salutbonjour.ca",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quel tabouret de bar pour une cuisine blanche | quelle couleur de chaise avec une cuisine en bois | quelle couleur de tabouret de bar choisir"
  },
  {
   "question": "Quelle taille de table basse par rapport au canapé ?",
@@ -2730,14 +3880,64 @@
   "seeds": "différence entre tabouret de bar et tabouret de comptoir | quelle hauteur de bar de cuisine | quelle hauteur pour un plan snack"
  },
  {
-  "question": "Quel est le meilleur fauteuil pour une personne âgée ?",
+  "question": "Quelle est la plus belle couleur pour une cuisine ?",
   "nb_serp": 3,
-  "rang_min": 18,
+  "rang_min": 12,
+  "domaines": "youtube.com",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "combien de tabourets autour d'un ilot central | comment décorer un ilot central | quel tabouret de bar pour une cuisine blanche"
+ },
+ {
+  "question": "Comment nettoyer un tissu qui ne se lave pas ?",
+  "nb_serp": 3,
+  "rang_min": 15,
   "domaines": "",
   "sujet": "hors sujet ?",
   "deja_hn": "",
   "semrush": "",
-  "seeds": "quel poids supporte un tabouret de bar | tabouret de bar mal au dos | tabouret de bar qui descend tout seul"
+  "seeds": "comment nettoyer un tabouret de bar en velours | comment nettoyer un tabouret en plastique transparent | comment nettoyer une chaise en tissu"
+ },
+ {
+  "question": "Quelle est la nouvelle couleur pour 2026 ?",
+  "nb_serp": 3,
+  "rang_min": 17,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment décorer un ilot central | quelle couleur de chaise avec une cuisine en bois | quelle couleur de tabouret de bar choisir"
+ },
+ {
+  "question": "Quel est le fauteuil le plus confortable au monde ?",
+  "nb_serp": 3,
+  "rang_min": 20,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "pourquoi choisir un tabouret de bar pliant | quel est l'intérêt d'un tabouret de bar réglable | tabouret de bar mal au dos"
+ },
+ {
+  "question": "Quelles sont les couleurs de meubles tendance pour 2026 ?",
+  "nb_serp": 3,
+  "rang_min": 22,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "combien de tabourets autour d'un ilot central | comment décorer un ilot central | quelle couleur de chaise avec une cuisine en bois"
+ },
+ {
+  "question": "Comment bien s'asseoir pour ne pas avoir mal au dos ?",
+  "nb_serp": 3,
+  "rang_min": 29,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment choisir une chaise de bar | faut-il un dossier sur un tabouret de bar | quelle chaise haute pour une personne âgée"
  },
  {
   "question": "Quelle est la tendance des tables basses ?",
@@ -2760,6 +3960,46 @@
   "seeds": "différence entre tabouret de bar et tabouret de comptoir | quelle hauteur de bar de cuisine"
  },
  {
+  "question": "Quel est le remède de grand mère pour nettoyer un canapé en tissu ?",
+  "nb_serp": 2,
+  "rang_min": 5,
+  "domaines": "bissell.fr",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer un tabouret de bar en velours | comment nettoyer une chaise en tissu"
+ },
+ {
+  "question": "Quelles sont les couleurs tendance pour la cuisine en 2026 ?",
+  "nb_serp": 2,
+  "rang_min": 5,
+  "domaines": "ideo-cuisines.be",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment décorer un ilot central | quel tabouret de bar pour une cuisine blanche"
+ },
+ {
+  "question": "Quelles sont les couleurs tendance pour les meubles en 2026 ?",
+  "nb_serp": 2,
+  "rang_min": 5,
+  "domaines": "mshdecodecap.fr",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quel tabouret de bar pour une cuisine blanche | quelle couleur de chaise avec une cuisine en bois"
+ },
+ {
+  "question": "Quels sont les 3 types d'ergonomie ?",
+  "nb_serp": 2,
+  "rang_min": 7,
+  "domaines": "handinorme.com",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "pourquoi choisir un tabouret de bar pivotant | tabouret de bar mal au dos"
+ },
+ {
   "question": "Quel est le produit le plus efficace pour nettoyer ?",
   "nb_serp": 2,
   "rang_min": 7,
@@ -2770,14 +4010,54 @@
   "seeds": "comment nettoyer un tabouret de bar en velours | tabouret de bar rotin entretien"
  },
  {
-  "question": "Quelle est la couleur la plus chic ?",
+  "question": "C'est quoi le rocking chair ?",
   "nb_serp": 2,
-  "rang_min": 10,
-  "domaines": "salutbonjour.ca",
+  "rang_min": 7,
+  "domaines": "petiteamelie.fr",
   "sujet": "hors sujet ?",
   "deja_hn": "",
   "semrush": "",
-  "seeds": "quel tabouret de bar pour une cuisine blanche | quelle couleur de tabouret de bar choisir"
+  "seeds": "faut-il un dossier sur un tabouret de bar | tabouret de bar qui descend tout seul"
+ },
+ {
+  "question": "Comment enlever des taches incrustées sur du tissu ?",
+  "nb_serp": 2,
+  "rang_min": 8,
+  "domaines": "atelier.sos-accessoire.com",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer un tabouret de bar en velours | comment nettoyer une chaise en tissu"
+ },
+ {
+  "question": "Quel siège ergonomique choisir ?",
+  "nb_serp": 2,
+  "rang_min": 9,
+  "domaines": "bruneau.fr",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quel est l'intérêt d'un tabouret de bar réglable | tabouret de bar mal au dos"
+ },
+ {
+  "question": "Comment puis-je nettoyer un fauteuil en tissu très sale ?",
+  "nb_serp": 2,
+  "rang_min": 9,
+  "domaines": "monsieur-meuble.com",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer un tabouret de bar en velours | comment nettoyer une chaise en tissu"
+ },
+ {
+  "question": "Où mettre le frigo dans une petite cuisine ?",
+  "nb_serp": 2,
+  "rang_min": 9,
+  "domaines": "youtube.com",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "combien de tabourets autour d'un ilot central | quelle hauteur pour un plan snack"
  },
  {
   "question": "Quelles sont les tendances pour les tables à manger en 2026 ?",
@@ -2790,6 +4070,26 @@
   "seeds": "quelle couleur de tabouret de bar choisir | quelle hauteur pour un plan snack"
  },
  {
+  "question": "Comment rendre son intérieur plus chic ?",
+  "nb_serp": 2,
+  "rang_min": 12,
+  "domaines": "youtube.com",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment décorer un ilot central | quelle couleur de tabouret de bar choisir"
+ },
+ {
+  "question": "Comment nettoyer un fauteuil en tissu avec des produits naturels ?",
+  "nb_serp": 2,
+  "rang_min": 13,
+  "domaines": "monsieur-meuble.com",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer un tabouret de bar en velours | comment nettoyer une chaise en tissu"
+ },
+ {
   "question": "Quelles sont les tendances pour les plans de travail de cuisine en 2026 ?",
   "nb_serp": 2,
   "rang_min": 15,
@@ -2798,16 +4098,6 @@
   "deja_hn": "",
   "semrush": "",
   "seeds": "quel tabouret de bar pour une cuisine blanche | quelle hauteur pour un plan snack"
- },
- {
-  "question": "Quelles sont les tendances cuisine pour la période 2026-2027 ?",
-  "nb_serp": 2,
-  "rang_min": 16,
-  "domaines": "",
-  "sujet": "hors sujet ?",
-  "deja_hn": "",
-  "semrush": "",
-  "seeds": "quel tabouret de bar pour une cuisine blanche | quelle hauteur de tabouret pour un ilot central"
  },
  {
   "question": "Quels sont les produits tendance pour 2026 ?",
@@ -2820,6 +4110,26 @@
   "seeds": "quelle couleur de tabouret de bar choisir | tabouret de bar extérieur quelle matière"
  },
  {
+  "question": "Comment relooker une cuisine avec un budget serré ?",
+  "nb_serp": 2,
+  "rang_min": 16,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment décorer un ilot central | quel tabouret de bar pour une cuisine blanche"
+ },
+ {
+  "question": "Qu'est-ce que veut dire ergonomique ?",
+  "nb_serp": 2,
+  "rang_min": 22,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "pourquoi choisir un tabouret de bar pivotant | tabouret de bar mal au dos"
+ },
+ {
   "question": "Qu'est-ce qu'il ne faut pas nettoyer avec le vinaigre blanc ?",
   "nb_serp": 2,
   "rang_min": 22,
@@ -2830,6 +4140,96 @@
   "seeds": "comment nettoyer un tabouret de bar en velours | tabouret de bar rotin entretien"
  },
  {
+  "question": "Quel est le prix d'un fauteuil rocking chair ?",
+  "nb_serp": 2,
+  "rang_min": 22,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "faut-il un dossier sur un tabouret de bar | tabouret de bar qui descend tout seul"
+ },
+ {
+  "question": "Quelle couleur rajeunit le plus ?",
+  "nb_serp": 2,
+  "rang_min": 22,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle couleur de chaise avec une cuisine en bois | quelle couleur de tabouret de bar choisir"
+ },
+ {
+  "question": "Quels sont les 10 principes d'ergonomie ?",
+  "nb_serp": 2,
+  "rang_min": 23,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "pourquoi choisir un tabouret de bar pivotant | tabouret de bar mal au dos"
+ },
+ {
+  "question": "Quels sont quelques exemples d'objets ergonomiques ?",
+  "nb_serp": 2,
+  "rang_min": 24,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "pourquoi choisir un tabouret de bar pivotant | tabouret de bar mal au dos"
+ },
+ {
+  "question": "Comment nettoyer un canapé en tissu sans shampouineuse ?",
+  "nb_serp": 2,
+  "rang_min": 24,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer un tabouret de bar en velours | comment nettoyer une chaise en tissu"
+ },
+ {
+  "question": "C'est quoi une selle de cheval ?",
+  "nb_serp": 2,
+  "rang_min": 26,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "pourquoi choisir un tabouret de bar pliant | quel est l'intérêt d'un tabouret de bar réglable"
+ },
+ {
+  "question": "Quels sont les fauteuils tendance pour 2026 ?",
+  "nb_serp": 2,
+  "rang_min": 30,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "différence entre chaise de bar et tabouret de bar | quelle chaise haute pour une personne âgée"
+ },
+ {
+  "question": "Quel est le meilleur fauteuil quand on a mal au dos ?",
+  "nb_serp": 2,
+  "rang_min": 30,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quel est le tabouret de bar le plus confortable | quel poids supporte un tabouret de bar"
+ },
+ {
+  "question": "Quelles sont les tendances couleurs pour 2026 ?",
+  "nb_serp": 2,
+  "rang_min": 31,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle couleur de chaise avec une cuisine en bois | tabouret de bar extérieur quelle matière"
+ },
+ {
   "question": "Quelles sont les tendances de mobilier de salon à éviter en 2026 ?",
   "nb_serp": 2,
   "rang_min": 34,
@@ -2838,6 +4238,16 @@
   "deja_hn": "",
   "semrush": "",
   "seeds": "comment choisir une chaise de bar | quelle couleur de tabouret de bar choisir"
+ },
+ {
+  "question": "Comment surélever une table trop basse ?",
+  "nb_serp": 2,
+  "rang_min": 35,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quel espace entre deux tabourets de bar | quel est l'intérêt d'un tabouret de bar réglable"
  },
  {
   "question": "Est-ce que le siège assis debout est bon pour les maux de dos ?",
@@ -2900,6 +4310,36 @@
   "seeds": "quel tabouret de bar pour une cuisine blanche"
  },
  {
+  "question": "Comment puis-je faire revenir le plastique transparent à sa transparence ?",
+  "nb_serp": 1,
+  "rang_min": 1,
+  "domaines": "comptoir.bricozor.com",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer un tabouret en plastique transparent"
+ },
+ {
+  "question": "Quelle couleur associer avec une cuisine en bois ?",
+  "nb_serp": 1,
+  "rang_min": 1,
+  "domaines": "facebook.com",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle couleur de chaise avec une cuisine en bois"
+ },
+ {
+  "question": "Qu'est-ce que le style scandinave ?",
+  "nb_serp": 1,
+  "rang_min": 1,
+  "domaines": "maisondeco.com",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment reconnaître le style scandinave"
+ },
+ {
   "question": "Comment nettoyer des sièges en similicuir ?",
   "nb_serp": 1,
   "rang_min": 2,
@@ -2928,6 +4368,36 @@
   "deja_hn": "",
   "semrush": "",
   "seeds": "tabouret de bar qui descend tout seul"
+ },
+ {
+  "question": "Comment puis-je protéger mon parquet des meubles ?",
+  "nb_serp": 1,
+  "rang_min": 2,
+  "domaines": "bona.com",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment protéger le parquet des pieds de chaise"
+ },
+ {
+  "question": "Quelle couleur se marie le plus avec le bois ?",
+  "nb_serp": 1,
+  "rang_min": 2,
+  "domaines": "nvgallery.com",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle couleur de chaise avec une cuisine en bois"
+ },
+ {
+  "question": "Quelles sont les caractéristiques du style de maison scandinave ?",
+  "nb_serp": 1,
+  "rang_min": 2,
+  "domaines": "klasthome.com",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment reconnaître le style scandinave"
  },
  {
   "question": "Comment nettoyer un fauteuil en velours très sale ?",
@@ -2990,6 +4460,66 @@
   "seeds": "quelle hauteur pour un plan snack"
  },
  {
+  "question": "Comment nettoyer des sièges en tissu ?",
+  "nb_serp": 1,
+  "rang_min": 3,
+  "domaines": "youtube.com",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer une chaise en tissu"
+ },
+ {
+  "question": "Avec quoi puis-je nettoyer du plastique transparent ?",
+  "nb_serp": 1,
+  "rang_min": 3,
+  "domaines": "enseigneplus.fr",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer un tabouret en plastique transparent"
+ },
+ {
+  "question": "Quel est le meilleur protège-plancher pour meubles ?",
+  "nb_serp": 1,
+  "rang_min": 3,
+  "domaines": "cdiscount.com",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment protéger le parquet des pieds de chaise"
+ },
+ {
+  "question": "Quelle couleur pour faire ressortir les meubles en bois ?",
+  "nb_serp": 1,
+  "rang_min": 3,
+  "domaines": "nvgallery.com",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle couleur de chaise avec une cuisine en bois"
+ },
+ {
+  "question": "Quelles images représentent le style scandinave ?",
+  "nb_serp": 1,
+  "rang_min": 3,
+  "domaines": "youtube.com",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment reconnaître le style scandinave"
+ },
+ {
+  "question": "Quelles sont les astuces déco pour décorer un intérieur ?",
+  "nb_serp": 1,
+  "rang_min": 3,
+  "domaines": "mobilierdefrance.com",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment décorer un ilot central"
+ },
+ {
   "question": "Est-ce que le velour se lave ?",
   "nb_serp": 1,
   "rang_min": 4,
@@ -3018,6 +4548,56 @@
   "deja_hn": "",
   "semrush": "",
   "seeds": "quelle couleur de tabouret de bar choisir"
+ },
+ {
+  "question": "Où puis-je trouver un banc ajustable en hauteur ?",
+  "nb_serp": 1,
+  "rang_min": 4,
+  "domaines": "but.fr",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quel est l'intérêt d'un tabouret de bar réglable"
+ },
+ {
+  "question": "Comment nettoyer un fauteuil en tissu très sale ?",
+  "nb_serp": 1,
+  "rang_min": 4,
+  "domaines": "monsieur-meuble.com",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer une chaise en tissu"
+ },
+ {
+  "question": "Comment redonner de la transparence à du plexiglas ?",
+  "nb_serp": 1,
+  "rang_min": 4,
+  "domaines": "plexi-cindar.com",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer un tabouret en plastique transparent"
+ },
+ {
+  "question": "Quel produit puis-je utiliser pour protéger mon parquet ?",
+  "nb_serp": 1,
+  "rang_min": 4,
+  "domaines": "boutique-parquet.com",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment protéger le parquet des pieds de chaise"
+ },
+ {
+  "question": "Quel est le style vestimentaire scandinave ?",
+  "nb_serp": 1,
+  "rang_min": 4,
+  "domaines": "c-and-a.com",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment reconnaître le style scandinave"
  },
  {
   "question": "Quel est le meilleur fauteuil pour soulager les douleurs au dos ?",
@@ -3080,14 +4660,24 @@
   "seeds": "tabouret de bar qui descend tout seul"
  },
  {
-  "question": "Quelles sont les couleurs tendance pour la cuisine en 2026 ?",
+  "question": "Quel produit pour raviver le plastique ?",
   "nb_serp": 1,
   "rang_min": 5,
-  "domaines": "ideo-cuisines.be",
+  "domaines": "youtube.com",
   "sujet": "hors sujet ?",
   "deja_hn": "",
   "semrush": "",
-  "seeds": "quel tabouret de bar pour une cuisine blanche"
+  "seeds": "comment nettoyer un tabouret en plastique transparent"
+ },
+ {
+  "question": "Quels sont les meubles de salon de style scandinave ?",
+  "nb_serp": 1,
+  "rang_min": 5,
+  "domaines": "zago-store.com",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment reconnaître le style scandinave"
  },
  {
   "question": "Comment nettoyer du tissu velours ?",
@@ -3130,6 +4720,46 @@
   "seeds": "quel tabouret de bar pour une cuisine blanche"
  },
  {
+  "question": "Quel est le meilleur fauteuil médical pour une personne âgée ?",
+  "nb_serp": 1,
+  "rang_min": 6,
+  "domaines": "innov-sa.com",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle chaise haute pour une personne âgée"
+ },
+ {
+  "question": "Comment faire blanchir du plastique transparent jauni ?",
+  "nb_serp": 1,
+  "rang_min": 6,
+  "domaines": "comptoir.bricozor.com",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer un tabouret en plastique transparent"
+ },
+ {
+  "question": "Quelle couleur de canapé avec des meubles en bois ?",
+  "nb_serp": 1,
+  "rang_min": 6,
+  "domaines": "lamaisonconvertible.com",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle couleur de chaise avec une cuisine en bois"
+ },
+ {
+  "question": "Quelle couleur pour un déco scandinave ?",
+  "nb_serp": 1,
+  "rang_min": 6,
+  "domaines": "concept-scandinave.com",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment reconnaître le style scandinave"
+ },
+ {
   "question": "Quelle table de jardin peut rester dehors toute l'année ?",
   "nb_serp": 1,
   "rang_min": 7,
@@ -3140,24 +4770,34 @@
   "seeds": "tabouret de bar extérieur quelle matière"
  },
  {
-  "question": "C'est quoi le rocking chair ?",
+  "question": "Quel produit puis-je utiliser pour nettoyer mon fauteuil en tissu ?",
   "nb_serp": 1,
   "rang_min": 7,
-  "domaines": "petiteamelie.fr",
+  "domaines": "bissell.fr",
   "sujet": "hors sujet ?",
   "deja_hn": "",
   "semrush": "",
-  "seeds": "tabouret de bar qui descend tout seul"
+  "seeds": "comment nettoyer une chaise en tissu"
  },
  {
-  "question": "Quels sont les 3 types d'ergonomie ?",
+  "question": "Quelle protection pour le parquet ?",
   "nb_serp": 1,
-  "rang_min": 8,
-  "domaines": "handinorme.com",
+  "rang_min": 7,
+  "domaines": "boutique-parquet.com",
   "sujet": "hors sujet ?",
   "deja_hn": "",
   "semrush": "",
-  "seeds": "tabouret de bar mal au dos"
+  "seeds": "comment protéger le parquet des pieds de chaise"
+ },
+ {
+  "question": "Quelles sont les marques de design scandinave ?",
+  "nb_serp": 1,
+  "rang_min": 7,
+  "domaines": "elle.fr",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment reconnaître le style scandinave"
  },
  {
   "question": "Quelle est la protection pour le simili cuir ?",
@@ -3190,14 +4830,64 @@
   "seeds": "tabouret de bar qui descend tout seul"
  },
  {
-  "question": "Comment puis-je nettoyer un fauteuil en tissu très sale ?",
+  "question": "Quelle est l'inclinaison idéale pour un dossier ?",
   "nb_serp": 1,
-  "rang_min": 9,
-  "domaines": "monsieur-meuble.com",
+  "rang_min": 8,
+  "domaines": "au-mobilier-pro.fr",
   "sujet": "hors sujet ?",
   "deja_hn": "",
   "semrush": "",
-  "seeds": "comment nettoyer un tabouret de bar en velours"
+  "seeds": "faut-il un dossier sur un tabouret de bar"
+ },
+ {
+  "question": "Quel est le type de lit le plus confortable pour une personne âgée ?",
+  "nb_serp": 1,
+  "rang_min": 8,
+  "domaines": "andreviger.com",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle chaise haute pour une personne âgée"
+ },
+ {
+  "question": "Comment enlever la crasse sur du plastique ?",
+  "nb_serp": 1,
+  "rang_min": 8,
+  "domaines": "darty.com",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer un tabouret en plastique transparent"
+ },
+ {
+  "question": "Quelle est la meilleure huile pour parquet ?",
+  "nb_serp": 1,
+  "rang_min": 8,
+  "domaines": "boutique-parquet.com",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment protéger le parquet des pieds de chaise"
+ },
+ {
+  "question": "Quelle couleur avec beige et bois ?",
+  "nb_serp": 1,
+  "rang_min": 8,
+  "domaines": "nvgallery.com",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle couleur de chaise avec une cuisine en bois"
+ },
+ {
+  "question": "Quels sont les différents styles de maison ?",
+  "nb_serp": 1,
+  "rang_min": 8,
+  "domaines": "cosilio.fr",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment reconnaître le style scandinave"
  },
  {
   "question": "Comment nettoyer du simili cuir avec du savon noir ?",
@@ -3230,14 +4920,54 @@
   "seeds": "tabouret de bar extérieur quelle matière"
  },
  {
-  "question": "Où mettre le frigo dans une petite cuisine ?",
+  "question": "Comment faire un angle tapissier ?",
   "nb_serp": 1,
   "rang_min": 9,
-  "domaines": "youtube.com",
+  "domaines": "facebook.com",
   "sujet": "hors sujet ?",
   "deja_hn": "",
   "semrush": "",
-  "seeds": "quelle hauteur pour un plan snack"
+  "seeds": "faut-il un dossier sur un tabouret de bar"
+ },
+ {
+  "question": "Quel produit utiliser pour nettoyer du plexiglas ?",
+  "nb_serp": 1,
+  "rang_min": 9,
+  "domaines": "enseigneplus.fr",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer un tabouret en plastique transparent"
+ },
+ {
+  "question": "Faut-il cirer ou huiler un parquet ?",
+  "nb_serp": 1,
+  "rang_min": 9,
+  "domaines": "decoplus-parquet.com",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment protéger le parquet des pieds de chaise"
+ },
+ {
+  "question": "Quelle couleur avec un meuble en bois foncé ?",
+  "nb_serp": 1,
+  "rang_min": 9,
+  "domaines": "bowa-concept.com",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle couleur de chaise avec une cuisine en bois"
+ },
+ {
+  "question": "Quelles sont les idées pour décorer une salle à manger scandinave ?",
+  "nb_serp": 1,
+  "rang_min": 9,
+  "domaines": "houzz.fr",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment reconnaître le style scandinave"
  },
  {
   "question": "Comment calmer rapidement un mal de dos ?",
@@ -3280,6 +5010,56 @@
   "seeds": "quel tabouret de bar pour une cuisine blanche"
  },
  {
+  "question": "Comment nettoyer un tissu d'ameublement ?",
+  "nb_serp": 1,
+  "rang_min": 10,
+  "domaines": "4-pieds.com",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer une chaise en tissu"
+ },
+ {
+  "question": "Comment raviver du plastique terne ?",
+  "nb_serp": 1,
+  "rang_min": 10,
+  "domaines": "owatrol.com",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer un tabouret en plastique transparent"
+ },
+ {
+  "question": "Quelles sont les couleurs de meubles tendance ?",
+  "nb_serp": 1,
+  "rang_min": 10,
+  "domaines": "4-pieds.com",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle couleur de chaise avec une cuisine en bois"
+ },
+ {
+  "question": "C'est quoi un meuble scandinave ?",
+  "nb_serp": 1,
+  "rang_min": 10,
+  "domaines": "pib.eu",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment reconnaître le style scandinave"
+ },
+ {
+  "question": "Quelles sont les 10 erreurs déco à éviter ?",
+  "nb_serp": 1,
+  "rang_min": 10,
+  "domaines": "drawer.fr",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment décorer un ilot central"
+ },
+ {
   "question": "Comment savoir si un mal de dos est musculaire ou pas ?",
   "nb_serp": 1,
   "rang_min": 11,
@@ -3288,16 +5068,6 @@
   "deja_hn": "",
   "semrush": "",
   "seeds": "tabouret de bar mal au dos"
- },
- {
-  "question": "Quel est le remède de grand mère pour nettoyer un canapé en tissu ?",
-  "nb_serp": 1,
-  "rang_min": 11,
-  "domaines": "bissell.fr",
-  "sujet": "hors sujet ?",
-  "deja_hn": "",
-  "semrush": "",
-  "seeds": "comment nettoyer un tabouret de bar en velours"
  },
  {
   "question": "Comment enlever des taches sur du similicuir blanc ?",
@@ -3340,6 +5110,66 @@
   "seeds": "quelle hauteur pour un plan snack"
  },
  {
+  "question": "Qu'est-ce qu'un fauteuil gériatrique ?",
+  "nb_serp": 1,
+  "rang_min": 11,
+  "domaines": "lpamedical.com",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle chaise haute pour une personne âgée"
+ },
+ {
+  "question": "Comment nettoyer les sièges ?",
+  "nb_serp": 1,
+  "rang_min": 11,
+  "domaines": "services.totalenergies.fr",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer une chaise en tissu"
+ },
+ {
+  "question": "Comment nettoyer un parapluie en plastique transparent ?",
+  "nb_serp": 1,
+  "rang_min": 11,
+  "domaines": "parapluiedecherbourg.com",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer un tabouret en plastique transparent"
+ },
+ {
+  "question": "Quelle est la couleur la plus apaisante ?",
+  "nb_serp": 1,
+  "rang_min": 11,
+  "domaines": "nvgallery.com",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle couleur de chaise avec une cuisine en bois"
+ },
+ {
+  "question": "Quelles sont les idées de déco pour une chambre au style scandinave ?",
+  "nb_serp": 1,
+  "rang_min": 11,
+  "domaines": "4-pieds.com",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment reconnaître le style scandinave"
+ },
+ {
+  "question": "Quelles sont les tendances de décoration d'intérieur pour 2026 ?",
+  "nb_serp": 1,
+  "rang_min": 11,
+  "domaines": "lp-promotion.com",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment décorer un ilot central"
+ },
+ {
   "question": "Quelle est la position idéale quand on a mal au dos ?",
   "nb_serp": 1,
   "rang_min": 12,
@@ -3380,16 +5210,6 @@
   "seeds": "tabouret de bar rotin entretien"
  },
  {
-  "question": "Quelle est la plus belle couleur pour une cuisine ?",
-  "nb_serp": 1,
-  "rang_min": 12,
-  "domaines": "youtube.com",
-  "sujet": "hors sujet ?",
-  "deja_hn": "",
-  "semrush": "",
-  "seeds": "quel tabouret de bar pour une cuisine blanche"
- },
- {
   "question": "Quelles sont les couleurs tendance pour la peinture en 2026 ?",
   "nb_serp": 1,
   "rang_min": 12,
@@ -3408,6 +5228,46 @@
   "deja_hn": "",
   "semrush": "",
   "seeds": "quelle hauteur pour un plan snack"
+ },
+ {
+  "question": "Quel est le meilleur produit pour nettoyer un siège de voiture en tissu ?",
+  "nb_serp": 1,
+  "rang_min": 12,
+  "domaines": "youtube.com",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer une chaise en tissu"
+ },
+ {
+  "question": "Comment nettoyer du plastique très sale ?",
+  "nb_serp": 1,
+  "rang_min": 12,
+  "domaines": "lebriochin.com",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer un tabouret en plastique transparent"
+ },
+ {
+  "question": "Quelle couleur associer avec des meubles en chêne moyen ?",
+  "nb_serp": 1,
+  "rang_min": 12,
+  "domaines": "hellin.fr",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle couleur de chaise avec une cuisine en bois"
+ },
+ {
+  "question": "Quel est le style de vie nordique ?",
+  "nb_serp": 1,
+  "rang_min": 12,
+  "domaines": "empreinte-baroudeuse.fr",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment reconnaître le style scandinave"
  },
  {
   "question": "Quel produit pour nettoyer du velours ?",
@@ -3468,6 +5328,36 @@
   "deja_hn": "",
   "semrush": "",
   "seeds": "quel poids supporte un tabouret de bar"
+ },
+ {
+  "question": "Comment nettoyer du plexiglas transparent ?",
+  "nb_serp": 1,
+  "rang_min": 13,
+  "domaines": "enseigneplus.fr",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer un tabouret en plastique transparent"
+ },
+ {
+  "question": "Quel produit mettre sur du parquet ?",
+  "nb_serp": 1,
+  "rang_min": 13,
+  "domaines": "leroymerlin.fr",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment protéger le parquet des pieds de chaise"
+ },
+ {
+  "question": "C'est quoi le design scandinave ?",
+  "nb_serp": 1,
+  "rang_min": 13,
+  "domaines": "fr.wikipedia.org",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment reconnaître le style scandinave"
  },
  {
   "question": "Quelle est la bonne hauteur pour une table ?",
@@ -3560,6 +5450,46 @@
   "seeds": "quel prix pour un tabouret de bar de qualité"
  },
  {
+  "question": "Quel est le meilleur produit pour nettoyer un canapé en tissu ?",
+  "nb_serp": 1,
+  "rang_min": 14,
+  "domaines": "maison-aubertin.com",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer une chaise en tissu"
+ },
+ {
+  "question": "Comment rénover du plexiglas devenu opaque ?",
+  "nb_serp": 1,
+  "rang_min": 14,
+  "domaines": "youtube.com",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer un tabouret en plastique transparent"
+ },
+ {
+  "question": "Quel est le nettoyant naturel le plus adapté pour le parquet ?",
+  "nb_serp": 1,
+  "rang_min": 14,
+  "domaines": "oleobois.com",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment protéger le parquet des pieds de chaise"
+ },
+ {
+  "question": "Quelles sont quelques marques de mode scandinaves ?",
+  "nb_serp": 1,
+  "rang_min": 14,
+  "domaines": "elle.be",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment reconnaître le style scandinave"
+ },
+ {
   "question": "Quelle est la bonne hauteur pour une table de cuisine ?",
   "nb_serp": 1,
   "rang_min": 15,
@@ -3578,16 +5508,6 @@
   "deja_hn": "",
   "semrush": "",
   "seeds": "tabouret de bar mal au dos"
- },
- {
-  "question": "Comment nettoyer un tissu qui ne se lave pas ?",
-  "nb_serp": 1,
-  "rang_min": 15,
-  "domaines": "",
-  "sujet": "hors sujet ?",
-  "deja_hn": "",
-  "semrush": "",
-  "seeds": "comment nettoyer un tabouret de bar en velours"
  },
  {
   "question": "Comment nettoyer le cuir avec du bicarbonate de soude ?",
@@ -3618,6 +5538,36 @@
   "deja_hn": "",
   "semrush": "",
   "seeds": "quelle couleur de tabouret de bar choisir"
+ },
+ {
+  "question": "Comment nettoyer un fauteuil en tissu qui a des auréoles ?",
+  "nb_serp": 1,
+  "rang_min": 15,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer une chaise en tissu"
+ },
+ {
+  "question": "Quelle est la différence entre polycarbonate et plexiglas ?",
+  "nb_serp": 1,
+  "rang_min": 15,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer un tabouret en plastique transparent"
+ },
+ {
+  "question": "Quelles sont les caractéristiques du style maison scandinave ?",
+  "nb_serp": 1,
+  "rang_min": 15,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment reconnaître le style scandinave"
  },
  {
   "question": "Où puis-je trouver un siège ergonomique pour le dos ?",
@@ -3690,6 +5640,26 @@
   "seeds": "quelle hauteur pour un plan snack"
  },
  {
+  "question": "Comment redonner de la transparence à du plastique ?",
+  "nb_serp": 1,
+  "rang_min": 16,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer un tabouret en plastique transparent"
+ },
+ {
+  "question": "Quel style de meuble en 2026 ?",
+  "nb_serp": 1,
+  "rang_min": 16,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment reconnaître le style scandinave"
+ },
+ {
   "question": "Quel est le meilleur fauteuil confortable pour un dos fragile ?",
   "nb_serp": 1,
   "rang_min": 17,
@@ -3758,6 +5728,26 @@
   "deja_hn": "",
   "semrush": "",
   "seeds": "quelle hauteur de bar de cuisine"
+ },
+ {
+  "question": "Quelle est l'astuce pour nettoyer un canapé en tissu ?",
+  "nb_serp": 1,
+  "rang_min": 17,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer une chaise en tissu"
+ },
+ {
+  "question": "Quelles sont les idées de décoration pour une cuisine ?",
+  "nb_serp": 1,
+  "rang_min": 17,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment décorer un ilot central"
  },
  {
   "question": "Quel produit utiliser pour nettoyer un fauteuil ?",
@@ -3830,6 +5820,46 @@
   "seeds": "quelle hauteur pour un plan snack"
  },
  {
+  "question": "Comment nettoyer à sec un canapé en tissu ?",
+  "nb_serp": 1,
+  "rang_min": 18,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer une chaise en tissu"
+ },
+ {
+  "question": "Comment redonner du brillant à du plastique ?",
+  "nb_serp": 1,
+  "rang_min": 18,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer un tabouret en plastique transparent"
+ },
+ {
+  "question": "Quelle est la meilleure couleur pour les meubles de cuisine ?",
+  "nb_serp": 1,
+  "rang_min": 18,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle couleur de chaise avec une cuisine en bois"
+ },
+ {
+  "question": "Quelles sont les idées pour une salle de bain scandinave ?",
+  "nb_serp": 1,
+  "rang_min": 18,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment reconnaître le style scandinave"
+ },
+ {
   "question": "Comment laver du velours à la main ?",
   "nb_serp": 1,
   "rang_min": 19,
@@ -3890,14 +5920,44 @@
   "seeds": "quelle couleur de tabouret de bar choisir"
  },
  {
-  "question": "Quel est le fauteuil le plus confortable au monde ?",
+  "question": "Le percarbonate de soude est-il efficace pour blanchir le plastique ?",
   "nb_serp": 1,
-  "rang_min": 20,
+  "rang_min": 19,
   "domaines": "",
   "sujet": "hors sujet ?",
   "deja_hn": "",
   "semrush": "",
-  "seeds": "tabouret de bar mal au dos"
+  "seeds": "comment nettoyer un tabouret en plastique transparent"
+ },
+ {
+  "question": "Quelle couleur se marie le mieux avec le bois ?",
+  "nb_serp": 1,
+  "rang_min": 19,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle couleur de chaise avec une cuisine en bois"
+ },
+ {
+  "question": "Quelles sont les couleurs à éviter pour une chambre ?",
+  "nb_serp": 1,
+  "rang_min": 19,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment reconnaître le style scandinave"
+ },
+ {
+  "question": "Quelles sont les tendances luminaires pour la cuisine en 2026 ?",
+  "nb_serp": 1,
+  "rang_min": 19,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment décorer un ilot central"
  },
  {
   "question": "Quelle matière est le velours ?",
@@ -3950,6 +6010,76 @@
   "seeds": "quel tabouret de bar pour une cuisine blanche"
  },
  {
+  "question": "Quelles sont les tendances pour les fauteuils en 2026 ?",
+  "nb_serp": 1,
+  "rang_min": 20,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle chaise haute pour une personne âgée"
+ },
+ {
+  "question": "Comment nettoyer les sièges en tissu ?",
+  "nb_serp": 1,
+  "rang_min": 20,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer une chaise en tissu"
+ },
+ {
+  "question": "Quel produit puis-je utiliser pour nettoyer le plastique jauni ?",
+  "nb_serp": 1,
+  "rang_min": 20,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer un tabouret en plastique transparent"
+ },
+ {
+  "question": "Que puis-je mettre au dessus d'un parquet ?",
+  "nb_serp": 1,
+  "rang_min": 20,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment protéger le parquet des pieds de chaise"
+ },
+ {
+  "question": "Quelle couleur peindre une cuisine avec des meubles en bois ?",
+  "nb_serp": 1,
+  "rang_min": 20,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle couleur de chaise avec une cuisine en bois"
+ },
+ {
+  "question": "Quelle est la couleur dominante des maisons en Norvège ?",
+  "nb_serp": 1,
+  "rang_min": 20,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment reconnaître le style scandinave"
+ },
+ {
+  "question": "Quelle couleur pour illuminer une cuisine ?",
+  "nb_serp": 1,
+  "rang_min": 20,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment décorer un ilot central"
+ },
+ {
   "question": "Quels sont les avantages du velours ?",
   "nb_serp": 1,
   "rang_min": 21,
@@ -3990,16 +6120,6 @@
   "seeds": "tabouret de bar qui descend tout seul"
  },
  {
-  "question": "Quelles sont les couleurs tendance pour les meubles en 2026 ?",
-  "nb_serp": 1,
-  "rang_min": 21,
-  "domaines": "",
-  "sujet": "hors sujet ?",
-  "deja_hn": "",
-  "semrush": "",
-  "seeds": "quel tabouret de bar pour une cuisine blanche"
- },
- {
   "question": "C'est quoi la couleur pêche ?",
   "nb_serp": 1,
   "rang_min": 21,
@@ -4008,6 +6128,56 @@
   "deja_hn": "",
   "semrush": "",
   "seeds": "quelle couleur de tabouret de bar choisir"
+ },
+ {
+  "question": "Où puis-je trouver un fauteuil médical en pharmacie ?",
+  "nb_serp": 1,
+  "rang_min": 21,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle chaise haute pour une personne âgée"
+ },
+ {
+  "question": "Comment faire revenir du plexiglas jauni ?",
+  "nb_serp": 1,
+  "rang_min": 21,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer un tabouret en plastique transparent"
+ },
+ {
+  "question": "Quelle est la meilleure huile dure naturelle pour le parquet ?",
+  "nb_serp": 1,
+  "rang_min": 21,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment protéger le parquet des pieds de chaise"
+ },
+ {
+  "question": "Quelle couleur de sol avec un meuble en bois ?",
+  "nb_serp": 1,
+  "rang_min": 21,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle couleur de chaise avec une cuisine en bois"
+ },
+ {
+  "question": "Quelles sont les tendances couleurs pour la décoration en 2026 ?",
+  "nb_serp": 1,
+  "rang_min": 21,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment reconnaître le style scandinave"
  },
  {
   "question": "Comment réparer du similicuir qui s'effrite ?",
@@ -4030,14 +6200,34 @@
   "seeds": "tabouret de bar extérieur quelle matière"
  },
  {
-  "question": "Quel est le prix d'un fauteuil rocking chair ?",
+  "question": "Comment retrouver la transparence du plexiglas ?",
   "nb_serp": 1,
   "rang_min": 22,
   "domaines": "",
   "sujet": "hors sujet ?",
   "deja_hn": "",
   "semrush": "",
-  "seeds": "tabouret de bar qui descend tout seul"
+  "seeds": "comment nettoyer un tabouret en plastique transparent"
+ },
+ {
+  "question": "Comment mettre de l'huile de lin sur un parquet ?",
+  "nb_serp": 1,
+  "rang_min": 22,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment protéger le parquet des pieds de chaise"
+ },
+ {
+  "question": "Quelles sont les marques de canapés scandinaves ?",
+  "nb_serp": 1,
+  "rang_min": 22,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment reconnaître le style scandinave"
  },
  {
   "question": "Quelle est la hauteur d'une table bistrot ?",
@@ -4110,14 +6300,74 @@
   "seeds": "quel prix pour un tabouret de bar de qualité"
  },
  {
-  "question": "Quel siège ergonomique choisir ?",
+  "question": "Comment faire les angle ?",
   "nb_serp": 1,
-  "rang_min": 24,
+  "rang_min": 23,
   "domaines": "",
   "sujet": "hors sujet ?",
   "deja_hn": "",
   "semrush": "",
-  "seeds": "tabouret de bar mal au dos"
+  "seeds": "faut-il un dossier sur un tabouret de bar"
+ },
+ {
+  "question": "Quel spray nettoyant est recommandé pour nettoyer un canapé en tissu ?",
+  "nb_serp": 1,
+  "rang_min": 23,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer une chaise en tissu"
+ },
+ {
+  "question": "Comment nettoyer la crasse sur du plastique ?",
+  "nb_serp": 1,
+  "rang_min": 23,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer un tabouret en plastique transparent"
+ },
+ {
+  "question": "Quelle huile peut remplacer l'huile de lin ?",
+  "nb_serp": 1,
+  "rang_min": 23,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment protéger le parquet des pieds de chaise"
+ },
+ {
+  "question": "Quelles couleurs font luxe ?",
+  "nb_serp": 1,
+  "rang_min": 23,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle couleur de chaise avec une cuisine en bois"
+ },
+ {
+  "question": "Quel est le meilleur site de décoration scandinave en ligne ?",
+  "nb_serp": 1,
+  "rang_min": 23,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment reconnaître le style scandinave"
+ },
+ {
+  "question": "Quelles sont les tendances déco pour l'intérieur en 2027 ?",
+  "nb_serp": 1,
+  "rang_min": 23,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment décorer un ilot central"
  },
  {
   "question": "Quelle est l'astuce pour nettoyer rapidement ?",
@@ -4180,14 +6430,74 @@
   "seeds": "quelle hauteur pour un plan snack"
  },
  {
-  "question": "Qu'est-ce que veut dire ergonomique ?",
+  "question": "Quel matériel pour retapisser un fauteuil ?",
   "nb_serp": 1,
-  "rang_min": 25,
+  "rang_min": 24,
   "domaines": "",
   "sujet": "hors sujet ?",
   "deja_hn": "",
   "semrush": "",
-  "seeds": "tabouret de bar mal au dos"
+  "seeds": "faut-il un dossier sur un tabouret de bar"
+ },
+ {
+  "question": "Quelle est la couleur tendance pour une cuisine en 2026 ?",
+  "nb_serp": 1,
+  "rang_min": 24,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "combien de tabourets autour d'un ilot central"
+ },
+ {
+  "question": "Quelles sont les aides pour une personne de 80 ans ?",
+  "nb_serp": 1,
+  "rang_min": 24,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle chaise haute pour une personne âgée"
+ },
+ {
+  "question": "Est-ce que je peux utiliser du vinaigre blanc sur du polycarbonate ?",
+  "nb_serp": 1,
+  "rang_min": 24,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer un tabouret en plastique transparent"
+ },
+ {
+  "question": "Quelle huilé mettre sur le parquet ?",
+  "nb_serp": 1,
+  "rang_min": 24,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment protéger le parquet des pieds de chaise"
+ },
+ {
+  "question": "Quelle est la couleur la plus belle ?",
+  "nb_serp": 1,
+  "rang_min": 24,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle couleur de chaise avec une cuisine en bois"
+ },
+ {
+  "question": "Quelles sont les idées de déco pour une chambre dans le style scandinave ?",
+  "nb_serp": 1,
+  "rang_min": 24,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment reconnaître le style scandinave"
  },
  {
   "question": "Comment prendre soin du similicuir ?",
@@ -4210,14 +6520,74 @@
   "seeds": "tabouret de bar extérieur quelle matière"
  },
  {
-  "question": "Quels sont quelques exemples d'objets ergonomiques ?",
+  "question": "Comment faire un coin parfait en couture ?",
   "nb_serp": 1,
-  "rang_min": 26,
+  "rang_min": 25,
   "domaines": "",
   "sujet": "hors sujet ?",
   "deja_hn": "",
   "semrush": "",
-  "seeds": "tabouret de bar mal au dos"
+  "seeds": "faut-il un dossier sur un tabouret de bar"
+ },
+ {
+  "question": "Quelle est la hauteur de lit idéale pour une personne âgée ?",
+  "nb_serp": 1,
+  "rang_min": 25,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle chaise haute pour une personne âgée"
+ },
+ {
+  "question": "Comment utiliser le bicarbonate de soude pour détacher des tissus ?",
+  "nb_serp": 1,
+  "rang_min": 25,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer une chaise en tissu"
+ },
+ {
+  "question": "Comment nettoyer du plastique transparent ?",
+  "nb_serp": 1,
+  "rang_min": 25,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer un tabouret en plastique transparent"
+ },
+ {
+  "question": "Comment savoir si un parquet est cire ou huilé ?",
+  "nb_serp": 1,
+  "rang_min": 25,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment protéger le parquet des pieds de chaise"
+ },
+ {
+  "question": "Quelle couleur ne va pas avec le beige ?",
+  "nb_serp": 1,
+  "rang_min": 25,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle couleur de chaise avec une cuisine en bois"
+ },
+ {
+  "question": "Quelle est la façade d'une maison simple et élégante ?",
+  "nb_serp": 1,
+  "rang_min": 25,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment reconnaître le style scandinave"
  },
  {
   "question": "Quel est le meilleur nettoyant pour un canapé en velours ?",
@@ -4270,14 +6640,64 @@
   "seeds": "quelle hauteur de bar de cuisine"
  },
  {
-  "question": "Quels sont les 10 principes d'ergonomie ?",
+  "question": "Quel est le mobilier adapté aux personnes âgées ?",
   "nb_serp": 1,
-  "rang_min": 27,
+  "rang_min": 26,
   "domaines": "",
   "sujet": "hors sujet ?",
   "deja_hn": "",
   "semrush": "",
-  "seeds": "tabouret de bar mal au dos"
+  "seeds": "quelle chaise haute pour une personne âgée"
+ },
+ {
+  "question": "Comment enlever des taches qui ne partent pas ?",
+  "nb_serp": 1,
+  "rang_min": 26,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer une chaise en tissu"
+ },
+ {
+  "question": "Comment faire revenir le plastique blanc ?",
+  "nb_serp": 1,
+  "rang_min": 26,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer un tabouret en plastique transparent"
+ },
+ {
+  "question": "Quelle est la meilleure cire pour le parquet ?",
+  "nb_serp": 1,
+  "rang_min": 26,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment protéger le parquet des pieds de chaise"
+ },
+ {
+  "question": "Quelle couleur associer avec des meubles en chêne clair cuisine ?",
+  "nb_serp": 1,
+  "rang_min": 26,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle couleur de chaise avec une cuisine en bois"
+ },
+ {
+  "question": "Quel est un bon nom pour une maison ancienne ?",
+  "nb_serp": 1,
+  "rang_min": 26,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment reconnaître le style scandinave"
  },
  {
   "question": "Est-ce que le savon noir est bon pour le cuir ?",
@@ -4310,14 +6730,64 @@
   "seeds": "quelle hauteur pour un plan snack"
  },
  {
-  "question": "Comment nettoyer un fauteuil en tissu avec des produits naturels ?",
+  "question": "Quel siège pour mal de dos ?",
   "nb_serp": 1,
-  "rang_min": 28,
+  "rang_min": 27,
   "domaines": "",
   "sujet": "hors sujet ?",
   "deja_hn": "",
   "semrush": "",
-  "seeds": "comment nettoyer un tabouret de bar en velours"
+  "seeds": "quel est l'intérêt d'un tabouret de bar réglable"
+ },
+ {
+  "question": "Quelles sont les astuces pour organiser sa cuisine ?",
+  "nb_serp": 1,
+  "rang_min": 27,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "combien de tabourets autour d'un ilot central"
+ },
+ {
+  "question": "Comment puis-je enlever les taches brunes sur un tissu ?",
+  "nb_serp": 1,
+  "rang_min": 27,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer une chaise en tissu"
+ },
+ {
+  "question": "Où puis-je trouver un protecteur de plancher ?",
+  "nb_serp": 1,
+  "rang_min": 27,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment protéger le parquet des pieds de chaise"
+ },
+ {
+  "question": "Quelle est la couleur qui se marie le mieux avec le beige ?",
+  "nb_serp": 1,
+  "rang_min": 27,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle couleur de chaise avec une cuisine en bois"
+ },
+ {
+  "question": "Quels sont les différents styles de décoration d'intérieur ?",
+  "nb_serp": 1,
+  "rang_min": 27,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment reconnaître le style scandinave"
  },
  {
   "question": "Comment utiliser le bicarbonate de soude pour nettoyer le cuir ?",
@@ -4360,6 +6830,56 @@
   "seeds": "quel prix pour un tabouret de bar de qualité"
  },
  {
+  "question": "Quel produit utiliser pour nettoyer les bureaux ?",
+  "nb_serp": 1,
+  "rang_min": 28,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer une chaise en tissu"
+ },
+ {
+  "question": "Comment décrasser du plexiglas ?",
+  "nb_serp": 1,
+  "rang_min": 28,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer un tabouret en plastique transparent"
+ },
+ {
+  "question": "Où puis-je trouver des patins glisseurs pour meubles ?",
+  "nb_serp": 1,
+  "rang_min": 28,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment protéger le parquet des pieds de chaise"
+ },
+ {
+  "question": "Quelle couleur pour une cuisine scandinave ?",
+  "nb_serp": 1,
+  "rang_min": 28,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment reconnaître le style scandinave"
+ },
+ {
+  "question": "Quelles sont les idées pour relooker une cuisine avec un petit budget ?",
+  "nb_serp": 1,
+  "rang_min": 28,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment décorer un ilot central"
+ },
+ {
   "question": "Combien de personnes peuvent manger à une table de 200x100 cm ?",
   "nb_serp": 1,
   "rang_min": 29,
@@ -4368,16 +6888,6 @@
   "deja_hn": "",
   "semrush": "",
   "seeds": "tabouret de bar 65 ou 75 cm"
- },
- {
-  "question": "Comment bien s'asseoir pour ne pas avoir mal au dos ?",
-  "nb_serp": 1,
-  "rang_min": 29,
-  "domaines": "",
-  "sujet": "hors sujet ?",
-  "deja_hn": "",
-  "semrush": "",
-  "seeds": "comment choisir une chaise de bar"
  },
  {
   "question": "Quels sont les produits pour nettoyer un fauteuil en tissu ?",
@@ -4430,14 +6940,74 @@
   "seeds": "quelle hauteur pour un plan snack"
  },
  {
-  "question": "Comment enlever des taches incrustées sur du tissu ?",
+  "question": "Comment faire pour rehausser ?",
   "nb_serp": 1,
-  "rang_min": 30,
+  "rang_min": 29,
   "domaines": "",
   "sujet": "hors sujet ?",
   "deja_hn": "",
   "semrush": "",
-  "seeds": "comment nettoyer un tabouret de bar en velours"
+  "seeds": "faut-il un dossier sur un tabouret de bar"
+ },
+ {
+  "question": "Quelle est la disposition idéale d'une cuisine ?",
+  "nb_serp": 1,
+  "rang_min": 29,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "combien de tabourets autour d'un ilot central"
+ },
+ {
+  "question": "Comment nettoyer du plexiglas sans le rayer ?",
+  "nb_serp": 1,
+  "rang_min": 29,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer un tabouret en plastique transparent"
+ },
+ {
+  "question": "Où acheter des patins pour parquet ?",
+  "nb_serp": 1,
+  "rang_min": 29,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment protéger le parquet des pieds de chaise"
+ },
+ {
+  "question": "Quelle couleur avec un meuble en bois et noir ?",
+  "nb_serp": 1,
+  "rang_min": 29,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle couleur de chaise avec une cuisine en bois"
+ },
+ {
+  "question": "Quels sont les meubles de salle à manger tendance pour 2026 ?",
+  "nb_serp": 1,
+  "rang_min": 29,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment reconnaître le style scandinave"
+ },
+ {
+  "question": "Quelles sont les astuces pour décorer son intérieur à moindre coût ?",
+  "nb_serp": 1,
+  "rang_min": 29,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment décorer un ilot central"
  },
  {
   "question": "Qu'est-ce qu'il ne faut pas nettoyer avec du vinaigre blanc ?",
@@ -4488,6 +7058,56 @@
   "deja_hn": "",
   "semrush": "",
   "seeds": "quel prix pour un tabouret de bar de qualité"
+ },
+ {
+  "question": "Quel produit puis-je utiliser pour nettoyer le tissu de mon fauteuil ?",
+  "nb_serp": 1,
+  "rang_min": 30,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer une chaise en tissu"
+ },
+ {
+  "question": "Comment nettoyer le polycarbonate transparent ?",
+  "nb_serp": 1,
+  "rang_min": 30,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer un tabouret en plastique transparent"
+ },
+ {
+  "question": "Quel mur peindre en foncé dans une cuisine ?",
+  "nb_serp": 1,
+  "rang_min": 30,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle couleur de chaise avec une cuisine en bois"
+ },
+ {
+  "question": "Quelle est la meilleure couleur pour une salle à manger ?",
+  "nb_serp": 1,
+  "rang_min": 30,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment reconnaître le style scandinave"
+ },
+ {
+  "question": "Quelles sont les 22 erreurs de décoration à éviter ?",
+  "nb_serp": 1,
+  "rang_min": 30,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment décorer un ilot central"
  },
  {
   "question": "Quel est le médicament le plus efficace contre le mal de dos ?",
@@ -4560,6 +7180,66 @@
   "seeds": "quelle hauteur de bar de cuisine"
  },
  {
+  "question": "Quel est le meuble indispensable dans une cuisine équipée ?",
+  "nb_serp": 1,
+  "rang_min": 31,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "combien de tabourets autour d'un ilot central"
+ },
+ {
+  "question": "C'est quoi Maxi Bazar ?",
+  "nb_serp": 1,
+  "rang_min": 31,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle matière choisir pour un tabouret de bar"
+ },
+ {
+  "question": "Quel est le meilleur nettoyant pour les meubles en tissu ?",
+  "nb_serp": 1,
+  "rang_min": 31,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer une chaise en tissu"
+ },
+ {
+  "question": "Quel produit pour redonner vie au plastique ?",
+  "nb_serp": 1,
+  "rang_min": 31,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer un tabouret en plastique transparent"
+ },
+ {
+  "question": "Qu'est-ce que le design scandinave ?",
+  "nb_serp": 1,
+  "rang_min": 31,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment reconnaître le style scandinave"
+ },
+ {
+  "question": "Qu'est-ce que la règle des 60-30-10 ?",
+  "nb_serp": 1,
+  "rang_min": 31,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment décorer un ilot central"
+ },
+ {
   "question": "Où appuyer pour soulager le dos ?",
   "nb_serp": 1,
   "rang_min": 32,
@@ -4600,16 +7280,6 @@
   "seeds": "quel tabouret de bar pour une cuisine blanche"
  },
  {
-  "question": "Quelle couleur rajeunit le plus ?",
-  "nb_serp": 1,
-  "rang_min": 32,
-  "domaines": "",
-  "sujet": "hors sujet ?",
-  "deja_hn": "",
-  "semrush": "",
-  "seeds": "quelle couleur de tabouret de bar choisir"
- },
- {
   "question": "Quelle est la hauteur idéale d'une table de cuisine ?",
   "nb_serp": 1,
   "rang_min": 32,
@@ -4628,6 +7298,26 @@
   "deja_hn": "",
   "semrush": "",
   "seeds": "quelle hauteur pour un plan snack"
+ },
+ {
+  "question": "Quel est le fauteuil relax le plus confortable ?",
+  "nb_serp": 1,
+  "rang_min": 32,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle chaise haute pour une personne âgée"
+ },
+ {
+  "question": "Quelle couleur va bien avec des meubles en bois ?",
+  "nb_serp": 1,
+  "rang_min": 32,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle couleur de chaise avec une cuisine en bois"
  },
  {
   "question": "Quels sont 10 exercices efficaces pour soulager le mal de dos ?",
@@ -4700,6 +7390,66 @@
   "seeds": "quelle hauteur pour un plan snack"
  },
  {
+  "question": "Quel est le meilleur fauteuil pour seniors ?",
+  "nb_serp": 1,
+  "rang_min": 33,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle chaise haute pour une personne âgée"
+ },
+ {
+  "question": "Comment enlever l'opacité du plastique ?",
+  "nb_serp": 1,
+  "rang_min": 33,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer un tabouret en plastique transparent"
+ },
+ {
+  "question": "Comment protéger mon parquet ?",
+  "nb_serp": 1,
+  "rang_min": 33,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment protéger le parquet des pieds de chaise"
+ },
+ {
+  "question": "Quelles couleurs sont modernes pour une cuisine ?",
+  "nb_serp": 1,
+  "rang_min": 33,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle couleur de chaise avec une cuisine en bois"
+ },
+ {
+  "question": "Quelle est une marque de meubles scandinave ?",
+  "nb_serp": 1,
+  "rang_min": 33,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment reconnaître le style scandinave"
+ },
+ {
+  "question": "Quelles sont les tendances rideaux pour 2026 ?",
+  "nb_serp": 1,
+  "rang_min": 33,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment décorer un ilot central"
+ },
+ {
   "question": "Où se situe le mal de dos dû au stress ?",
   "nb_serp": 1,
   "rang_min": 34,
@@ -4740,6 +7490,86 @@
   "seeds": "tabouret de bar rotin entretien"
  },
  {
+  "question": "Quelle distance entre deux prises ?",
+  "nb_serp": 1,
+  "rang_min": 34,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "combien de tabourets autour d'un ilot central"
+ },
+ {
+  "question": "Quels sont les fauteuils pris en charge par la Sécurité sociale ?",
+  "nb_serp": 1,
+  "rang_min": 34,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle chaise haute pour une personne âgée"
+ },
+ {
+  "question": "Comment nettoyer une banquette en tissu ?",
+  "nb_serp": 1,
+  "rang_min": 34,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer une chaise en tissu"
+ },
+ {
+  "question": "Comment nettoyer une nappe en plastique transparent ?",
+  "nb_serp": 1,
+  "rang_min": 34,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer un tabouret en plastique transparent"
+ },
+ {
+  "question": "Comment nettoyer un parquet astuce de grand-mère ?",
+  "nb_serp": 1,
+  "rang_min": 34,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment protéger le parquet des pieds de chaise"
+ },
+ {
+  "question": "Quelle est la couleur la plus positive ?",
+  "nb_serp": 1,
+  "rang_min": 34,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle couleur de chaise avec une cuisine en bois"
+ },
+ {
+  "question": "Quelles sont les tendances déco pour la chambre à coucher en 2026 ?",
+  "nb_serp": 1,
+  "rang_min": 34,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment reconnaître le style scandinave"
+ },
+ {
+  "question": "Quelles sont les couleurs de murs intérieurs tendance pour 2026 ?",
+  "nb_serp": 1,
+  "rang_min": 34,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment décorer un ilot central"
+ },
+ {
   "question": "Quelle est la relation entre la pression et la hauteur ?",
   "nb_serp": 1,
   "rang_min": 35,
@@ -4760,16 +7590,6 @@
   "seeds": "tabouret de bar mal au dos"
  },
  {
-  "question": "Comment nettoyer un canapé en tissu sans shampouineuse ?",
-  "nb_serp": 1,
-  "rang_min": 35,
-  "domaines": "",
-  "sujet": "hors sujet ?",
-  "deja_hn": "",
-  "semrush": "",
-  "seeds": "comment nettoyer un tabouret de bar en velours"
- },
- {
   "question": "Comment nettoyer du cuir très sale ?",
   "nb_serp": 1,
   "rang_min": 35,
@@ -4778,16 +7598,6 @@
   "deja_hn": "",
   "semrush": "",
   "seeds": "comment nettoyer un tabouret en simili cuir"
- },
- {
-  "question": "Quelles sont les tendances couleurs pour 2026 ?",
-  "nb_serp": 1,
-  "rang_min": 35,
-  "domaines": "",
-  "sujet": "hors sujet ?",
-  "deja_hn": "",
-  "semrush": "",
-  "seeds": "tabouret de bar extérieur quelle matière"
  },
  {
   "question": "Quel luminaire pour cuisine blanche ?",
@@ -4818,6 +7628,76 @@
   "deja_hn": "",
   "semrush": "",
   "seeds": "quelle hauteur pour un plan snack"
+ },
+ {
+  "question": "Doit-on placer les prises électriques dans la crédence ou au-dessus ?",
+  "nb_serp": 1,
+  "rang_min": 35,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "combien de tabourets autour d'un ilot central"
+ },
+ {
+  "question": "Quel fauteuil pour ne pas avoir mal au dos ?",
+  "nb_serp": 1,
+  "rang_min": 35,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle chaise haute pour une personne âgée"
+ },
+ {
+  "question": "Comment laver un coussin de bain de soleil ?",
+  "nb_serp": 1,
+  "rang_min": 35,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer un tabouret en plastique transparent"
+ },
+ {
+  "question": "Est-ce que le vinaigre blanc abîme le parquet ?",
+  "nb_serp": 1,
+  "rang_min": 35,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment protéger le parquet des pieds de chaise"
+ },
+ {
+  "question": "Quelle couleur calme l'anxiété ?",
+  "nb_serp": 1,
+  "rang_min": 35,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle couleur de chaise avec une cuisine en bois"
+ },
+ {
+  "question": "Comment rendre sa chambre jolie ?",
+  "nb_serp": 1,
+  "rang_min": 35,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment reconnaître le style scandinave"
+ },
+ {
+  "question": "Quelles sont les meilleures idées pour décorer mon intérieur ?",
+  "nb_serp": 1,
+  "rang_min": 35,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment décorer un ilot central"
  },
  {
   "question": "Comment soulager le dos quand la douleur est insupportable ?",
@@ -4880,6 +7760,76 @@
   "seeds": "quelle hauteur pour un plan snack"
  },
  {
+  "question": "Comment s'appelle un fauteuil qui s'allonge ?",
+  "nb_serp": 1,
+  "rang_min": 36,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "faut-il un dossier sur un tabouret de bar"
+ },
+ {
+  "question": "Comment nettoyer un siège en tissu ?",
+  "nb_serp": 1,
+  "rang_min": 36,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer une chaise en tissu"
+ },
+ {
+  "question": "Est-ce qu'on peut passer la serpillière sur du parquet ?",
+  "nb_serp": 1,
+  "rang_min": 36,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment protéger le parquet des pieds de chaise"
+ },
+ {
+  "question": "Quelle couleur pour une pièce zen ?",
+  "nb_serp": 1,
+  "rang_min": 36,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle couleur de chaise avec une cuisine en bois"
+ },
+ {
+  "question": "Comment rendre une chambre chaleureuse ?",
+  "nb_serp": 1,
+  "rang_min": 36,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment reconnaître le style scandinave"
+ },
+ {
+  "question": "Comment rendre une maison moderne chaleureuse ?",
+  "nb_serp": 1,
+  "rang_min": 36,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment décorer un ilot central"
+ },
+ {
+  "question": "Pourquoi je n'arrive pas à rester assis ?",
+  "nb_serp": 1,
+  "rang_min": 36,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "pourquoi choisir un tabouret de bar pliant"
+ },
+ {
   "question": "Quels sont les mouvements à faire quand on a mal au dos ?",
   "nb_serp": 1,
   "rang_min": 37,
@@ -4930,16 +7880,6 @@
   "seeds": "quel tabouret de bar pour une cuisine blanche"
  },
  {
-  "question": "Quelle est la nouvelle couleur pour 2026 ?",
-  "nb_serp": 1,
-  "rang_min": 37,
-  "domaines": "",
-  "sujet": "hors sujet ?",
-  "deja_hn": "",
-  "semrush": "",
-  "seeds": "quelle couleur de tabouret de bar choisir"
- },
- {
   "question": "Quelle hauteur pour une table à manger ?",
   "nb_serp": 1,
   "rang_min": 37,
@@ -4950,14 +7890,54 @@
   "seeds": "quelle hauteur pour un plan snack"
  },
  {
-  "question": "Comment surélever une table trop basse ?",
+  "question": "Comment rendre un rocking chair confortable ?",
   "nb_serp": 1,
-  "rang_min": 38,
+  "rang_min": 37,
   "domaines": "",
   "sujet": "hors sujet ?",
   "deja_hn": "",
   "semrush": "",
-  "seeds": "quel espace entre deux tabourets de bar"
+  "seeds": "faut-il un dossier sur un tabouret de bar"
+ },
+ {
+  "question": "Quelle est la recette de grand mère pour nettoyer le siège d'une voiture ?",
+  "nb_serp": 1,
+  "rang_min": 37,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer une chaise en tissu"
+ },
+ {
+  "question": "Comment bien nettoyer du plastique transparent ?",
+  "nb_serp": 1,
+  "rang_min": 37,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer un tabouret en plastique transparent"
+ },
+ {
+  "question": "Quelle couleur avec une cuisine en bois clair ?",
+  "nb_serp": 1,
+  "rang_min": 37,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle couleur de chaise avec une cuisine en bois"
+ },
+ {
+  "question": "Qu'est-ce qu'un meuble scandinave ?",
+  "nb_serp": 1,
+  "rang_min": 37,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment reconnaître le style scandinave"
  },
  {
   "question": "Quel organe peut provoquer des douleurs au dos ?",
@@ -5030,6 +8010,56 @@
   "seeds": "quelle hauteur pour un plan snack"
  },
  {
+  "question": "Quels sont les tissus de qualité siège disponibles chez tissu qualité siège ?",
+  "nb_serp": 1,
+  "rang_min": 38,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle matière choisir pour un tabouret de bar"
+ },
+ {
+  "question": "Comment nettoyer un siège auto en tissu avec du bicarbonate de soude ?",
+  "nb_serp": 1,
+  "rang_min": 38,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer une chaise en tissu"
+ },
+ {
+  "question": "Comment faire revenir du plastique terni ?",
+  "nb_serp": 1,
+  "rang_min": 38,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer un tabouret en plastique transparent"
+ },
+ {
+  "question": "Quelle couleur est classe et chic ?",
+  "nb_serp": 1,
+  "rang_min": 38,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle couleur de chaise avec une cuisine en bois"
+ },
+ {
+  "question": "Quel est le style vestimentaire suedois ?",
+  "nb_serp": 1,
+  "rang_min": 38,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment reconnaître le style scandinave"
+ },
+ {
   "question": "Quelles sont les couleurs tendance pour la salle à manger en 2026 ?",
   "nb_serp": 1,
   "rang_min": 39,
@@ -5080,16 +8110,6 @@
   "seeds": "tabouret de bar rotin entretien"
  },
  {
-  "question": "Comment relooker une cuisine avec un budget serré ?",
-  "nb_serp": 1,
-  "rang_min": 39,
-  "domaines": "",
-  "sujet": "hors sujet ?",
-  "deja_hn": "",
-  "semrush": "",
-  "seeds": "quel tabouret de bar pour une cuisine blanche"
- },
- {
   "question": "Quelle est la couleur tendance pour le salon en 2027 ?",
   "nb_serp": 1,
   "rang_min": 39,
@@ -5118,6 +8138,46 @@
   "deja_hn": "",
   "semrush": "",
   "seeds": "quel poids supporte un tabouret de bar"
+ },
+ {
+  "question": "Comment nettoyer un canapé en tissu à sec ?",
+  "nb_serp": 1,
+  "rang_min": 39,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer une chaise en tissu"
+ },
+ {
+  "question": "Est-ce que le WD40 abîme le plastique ?",
+  "nb_serp": 1,
+  "rang_min": 39,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer un tabouret en plastique transparent"
+ },
+ {
+  "question": "Comment relooker une cuisine en chêne ?",
+  "nb_serp": 1,
+  "rang_min": 39,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "quelle couleur de chaise avec une cuisine en bois"
+ },
+ {
+  "question": "Quelle est une marque suedoise connue ?",
+  "nb_serp": 1,
+  "rang_min": 39,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment reconnaître le style scandinave"
  },
  {
   "question": "Comment raviver la couleur d'un canapé en velours ?",
@@ -5180,6 +8240,16 @@
   "seeds": "quel prix pour un tabouret de bar de qualité"
  },
  {
+  "question": "Comment nettoyer un canapé en tissu sans eau ?",
+  "nb_serp": 1,
+  "rang_min": 40,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer une chaise en tissu"
+ },
+ {
   "question": "Est-il possible de laver du velours côtelé à la machine ?",
   "nb_serp": 1,
   "rang_min": 41,
@@ -5220,16 +8290,6 @@
   "seeds": "quel tabouret de bar pour une cuisine blanche"
  },
  {
-  "question": "Comment rendre son intérieur plus chic ?",
-  "nb_serp": 1,
-  "rang_min": 41,
-  "domaines": "",
-  "sujet": "hors sujet ?",
-  "deja_hn": "",
-  "semrush": "",
-  "seeds": "quelle couleur de tabouret de bar choisir"
- },
- {
   "question": "Quelle est la marque belge de mobilier ?",
   "nb_serp": 1,
   "rang_min": 41,
@@ -5240,14 +8300,24 @@
   "seeds": "quel prix pour un tabouret de bar de qualité"
  },
  {
-  "question": "Quels sont les fauteuils tendance pour 2026 ?",
+  "question": "Quel est le meilleur nettoyeur canapé en tissu ?",
   "nb_serp": 1,
-  "rang_min": 42,
+  "rang_min": 41,
   "domaines": "",
   "sujet": "hors sujet ?",
   "deja_hn": "",
   "semrush": "",
-  "seeds": "différence entre chaise de bar et tabouret de bar"
+  "seeds": "comment nettoyer une chaise en tissu"
+ },
+ {
+  "question": "Quel produit utiliser pour nettoyer le plexiglas ?",
+  "nb_serp": 1,
+  "rang_min": 41,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer un tabouret en plastique transparent"
  },
  {
   "question": "Est-ce que le velours est du coton ?",
@@ -5280,16 +8350,6 @@
   "seeds": "tabouret de bar qui descend tout seul"
  },
  {
-  "question": "Comment rendre une cuisine moderne chaleureuse ?",
-  "nb_serp": 1,
-  "rang_min": 42,
-  "domaines": "",
-  "sujet": "hors sujet ?",
-  "deja_hn": "",
-  "semrush": "",
-  "seeds": "quel tabouret de bar pour une cuisine blanche"
- },
- {
   "question": "Quelles sont les idées de décoration murale tendance pour la salle à manger ?",
   "nb_serp": 1,
   "rang_min": 42,
@@ -5310,14 +8370,34 @@
   "seeds": "quel prix pour un tabouret de bar de qualité"
  },
  {
-  "question": "Quel est le meilleur fauteuil quand on a mal au dos ?",
+  "question": "Quel âge rehausseur de table ?",
   "nb_serp": 1,
   "rang_min": 42,
   "domaines": "",
   "sujet": "hors sujet ?",
   "deja_hn": "",
   "semrush": "",
-  "seeds": "quel poids supporte un tabouret de bar"
+  "seeds": "quelle chaise haute pour une personne âgée"
+ },
+ {
+  "question": "Comment nettoyer un canapé en tissu avec du vinaigre blanc ?",
+  "nb_serp": 1,
+  "rang_min": 42,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer une chaise en tissu"
+ },
+ {
+  "question": "Comment raviver du plexiglas ?",
+  "nb_serp": 1,
+  "rang_min": 42,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer un tabouret en plastique transparent"
  },
  {
   "question": "Quel est le fauteuil le plus adapté pour soulager les maux de dos ?",
@@ -5360,6 +8440,16 @@
   "seeds": "quelle couleur de tabouret de bar choisir"
  },
  {
+  "question": "Quelle différence entre plexiglas et polycarbonate ?",
+  "nb_serp": 1,
+  "rang_min": 43,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer un tabouret en plastique transparent"
+ },
+ {
   "question": "Quel est l'anti-inflammatoire naturel le plus efficace contre le mal de dos ?",
   "nb_serp": 1,
   "rang_min": 44,
@@ -5378,5 +8468,15 @@
   "deja_hn": "",
   "semrush": "",
   "seeds": "quelle couleur de tabouret de bar choisir"
+ },
+ {
+  "question": "Comment nettoyer du plexiglas opaque ?",
+  "nb_serp": 1,
+  "rang_min": 44,
+  "domaines": "",
+  "sujet": "hors sujet ?",
+  "deja_hn": "",
+  "semrush": "",
+  "seeds": "comment nettoyer un tabouret en plastique transparent"
  }
 ]
