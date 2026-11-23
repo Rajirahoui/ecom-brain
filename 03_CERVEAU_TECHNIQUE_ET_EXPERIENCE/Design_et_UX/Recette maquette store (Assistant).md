@@ -1,0 +1,57 @@
+---
+type: methode
+title: Recette maquette store (Assistant) : 5 pages en HTML, vérifiées puis capturées
+updated: 2026-11-23
+tags: [ecom, design, maquette, cortex, recette]
+---
+
+# 🖼️ Recette maquette store (Assistant)
+
+> Suivie par la tâche Mac de Cortex qui dessine la maquette d'un store (étape 4 du `📖 PLAYBOOK`). Une niche, une version `v<N>`, cinq pages en HTML, chacune en vue ordinateur et téléphone, puis dix captures webp. Hub : [[TECHNIQUE]].
+> Amont : BRIEF NICHE validé. Aval : section « Depuis une maquette validée » de [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Configuration_Shopify/Recette build Shopify (MCP)]].
+
+## 0. Arrêts (avant d'écrire quoi que ce soit)
+
+- Le dossier `Niches/<niche>/maquette/v<N>/` existe déjà : on s'arrête et on le dit. Une version écrite n'est jamais écrasée.
+- `Niches/<niche>/BRIEF NICHE.md` manque : on s'arrête et on le dit.
+
+## 1. Entrées
+
+| Entrée | Où | Sert à |
+|---|---|---|
+| BRIEF NICHE | `Niches/<niche>/BRIEF NICHE.md` : § 0 marque et voix, `direction_art`, offre | nom, voix, couleurs, ambiance, prix |
+| Design tokens | [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Design_et_UX/Design tokens]] | couleurs, typo, espacements, rayons |
+| Blueprint | `Niches/<niche>/Blueprint store.md` § 2 à 5 et 7 (pages, produit, home, collections, plan images) | l'ordre des sections de chaque page |
+
+Si un correctif de Raji est donné dans la consigne : partir de `Niches/<niche>/maquette/v<base>/`, le copier dans le nouveau dossier, ne pas y toucher.
+
+## 2. Fichiers
+
+Modèle : `Niches/doudou-peluche/build-theme/maquette-v2/` (une page et sa page `Mobile`).
+
+| Page | Ordinateur | Téléphone |
+|---|---|---|
+| accueil | `Accueil.dc.html` | `AccueilMobile.dc.html` |
+| collection | `Collection.dc.html` | `CollectionMobile.dc.html` |
+| produit | `Produit.dc.html` | `ProduitMobile.dc.html` |
+| panier | `Panier.dc.html` | `PanierMobile.dc.html` |
+| contenu | `Contenu.dc.html` | `ContenuMobile.dc.html` |
+
+- La page `Mobile` est une simple enveloppe : un `<dc-import name="Accueil" hint-size="100%,<hauteur>px">` dans un canvas de 390 px. Elle ne duplique pas le contenu : la mise en page mobile de la page s'obtient par ses `@media`.
+- Le runtime (`support.js`) est copié par `maquette_store.py` lui-même : ne rien copier à la main.
+- Trafic mobile à 80 % : dessiner le téléphone avec le même soin que l'ordinateur (390 px).
+
+## 3. Contenu
+
+- **Photos produit** : d'abord `Niches/<niche>/assets/`. Sinon les télécharger depuis la fiche fournisseur citée par le BRIEF ou par `00_CERVEAU_MERE/02_Catalogue_Produits`, puis les ranger dans `Niches/<niche>/assets/`. Chaque photo est regardée avant usage. Une photo montrant une femme est écartée (veto HALAL, `00_CERVEAU_MERE/04_Conformité HALAL` § 5).
+- **Ambiance** : aucune image générée dans la maquette. Chaque emplacement d'ambiance est un cadre à aplat qui décrit sa future image : sujet, cadrage, intention. Les images sont produites au build, par [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Design_et_UX/Recette carrousel produit (img2img ChatGPT)]].
+- **Copy** : tirée du BRIEF. Aucun chiffre, avis ni urgence inventés. Règles anti-IA : pas de tiret cadratin, une puce = une ligne, aucun texte de remplissage.
+- **Couleurs et typo** : les tokens du store, pas des valeurs inventées en route.
+
+## 4. Fin de tâche (toujours depuis la racine du vault)
+
+1. `python3 _Scripts/maquette_store.py verifier Niches/<niche>/maquette/v<N>/` : corriger jusqu'à zéro faute.
+2. `python3 _Scripts/maquette_store.py capturer Niches/<niche>/maquette/v<N>/ --sortie "$CORTEX_RELAIS_SORTIE"` : écrit `<page>-ordinateur.webp` et `<page>-telephone.webp` pour les cinq pages.
+3. Compter les 10 fichiers webp dans `$CORTEX_RELAIS_SORTIE` avant de finir.
+
+Le vérificateur signale une faute qu'on ne sait pas corriger : s'arrêter et dire pourquoi, sans livrer de captures.

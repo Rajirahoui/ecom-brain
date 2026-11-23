@@ -167,3 +167,17 @@ Compléter par `list-orders` / `get-order` (détail commandes) et `list-customer
 3. Screenshots à chaque écran (mobile + desktop) → `Niches/<niche>/screenshots/` — ils servent de pièces au 05_SHIP GATE (étape 8).
 4. Contrôler pendant le parcours : frais de port annoncés avant checkout, délai ≤ 30 j visible, pages légales accessibles depuis le footer, zéro lien mort, zéro placeholder.
 5. MAJ 🗂️ DASHBOARD (statut `build` → `seo`) + entrée 📜 Journal sessions. Étape suivante : passe SEO (📖 PLAYBOOK étape 7).
+
+---
+
+## Depuis une maquette validée
+
+> Suivie par la tâche Mac de Cortex quand Raji a validé `Niches/<niche>/maquette/v<N>/` (recette : [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Design_et_UX/Recette maquette store (Assistant)]]). Les 6.1 à 6.9 restent vraies ; cette section dit comment les appliquer quand la maquette tient lieu de blueprint. Sortie : un thème non publié, des produits en `DRAFT`, le store sous mot de passe. Jamais de publication ni de produit `ACTIVE` : c'est le SHIP GATE et le GO de Raji.
+
+1. **Arrêts, sans rien écrire** : le dossier `maquette/v<N>/` manque, le `BRIEF NICHE.md` manque, ou le store relié n'est pas celui de la niche. `switch-shop` puis `get-shop-info` avant toute écriture (6.2).
+2. **Images d'ambiance d'abord**, par [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Design_et_UX/Recette carrousel produit (img2img ChatGPT)]] : une référence par image, produit gardé 1:1, gate HALAL (aucune femme), rangées dans `Niches/<niche>/assets/`. Une référence manquante : le cadre reste un aplat, on le signale.
+3. **Thème** : `themeDuplicate` du thème Horizon du store, attendre `processing` à `false` (la copie est asynchrone, tout fichier poussé avant est écrasé), renommer en `Cortex maquette v<N>`. Ne jamais écrire sur le thème `MAIN`.
+4. **Sections** : découpées depuis les `.dc.html` par équilibrage des `div`, une section par bloc de la maquette. Mêmes pièges que la build par API (assets servis minifiés, `themeFilesUpsert` plafonné et visible au second push, section écrite avant son template JSON, nettoyage de copy jamais sur du code).
+5. **Produits** : `productSet` en `DRAFT`, prix, variantes et photos réels du fournisseur (6.3).
+6. **Pages et politiques** : [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Configuration_Shopify/Pages légales (gabarits FR)]]. Store sous mot de passe (6.9).
+7. **Fin** : lien d'aperçu du thème non publié, captures du rendu réel à 1440 et 390 px, et la liste de ce qu'il reste au SHIP GATE (`00_CERVEAU_MERE/05_SHIP GATE`).
