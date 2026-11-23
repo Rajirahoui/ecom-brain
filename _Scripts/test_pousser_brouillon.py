@@ -7,10 +7,12 @@ import json
 import re
 import sys
 import tempfile
+import urllib.error
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import pousser_brouillon as p  # noqa: E402
+import verifier_metier as vm  # noqa: E402
 
 BOUTIQUE = "test-1.myshopify.com"
 ENV = {"SHOPIFY_SHOP": BOUTIQUE, "SHOPIFY_ACCESS_TOKEN": "t", "SHOPIFY_API_VERSION": "2026-10"}
@@ -20,8 +22,7 @@ COPY = {"produits": [{"handle": "plaid-x", "titre": "Plaid X chaud", "h1": "Plai
                       "benefices": ["Doux", "Lourd"], "recevez": ["Un plaid"], "description_html": "<p>Doux</p>",
                       "faq": [{"q": "Q ?", "r": "R."}], "specs": [{"cle": "Matiere", "valeur": "Laine", "source": "fournisseur"}],
                       "seo": {"title": "Plaid X", "description": "Un plaid doux."}, "alt": ["vue 1", "vue 2"]}],
-        "faq_globale": [{"q": "Delai ?", "r": "Sous 30 jours."}],
-        "pages": {"livraison": "<p>Livraison</p>", "retours": {"titre": "Retours", "html": "<p>14 j</p>"}}}
+        "pages": {"livraison": "<p>Livraison</p>", "retours": "<p>Retours sous 14 j</p>", "a_propos": "<p>Qui nous sommes</p>"}}
 
 
 def md5(b):
@@ -30,12 +31,15 @@ def md5(b):
 
 class Faux:
     """Transport factice : enregistre tout, repond selon l'etat."""
-    def __init__(self, produits=None, actifs=0, themes=None, domaine=BOUTIQUE):
-        self.produits = dict(produits or {})  # handle -> {id,status}
+    def __init__(self, produits=None, actifs=0, themes=None, domaine=BOUTIQUE, pages=None, echec_sur=None, derive=False):
+        self.produits = json.loads(json.dumps(produits or {}))  # handle -> {id,status}
         self.actifs = actifs
         self.themes = themes if themes is not None else [{"id": "gid://shopify/OnlineStoreTheme/2", "role": "UNPUBLISHED"},
                                                          {"id": "gid://shopify/OnlineStoreTheme/1", "role": "MAIN"}]
         self.domaine = domaine
+        self.pages = dict(pages or {})
+        self.echec_sur = echec_sur
+        self.derive = derive
         self.calls = []
 
     def mutations(self):
@@ -44,9 +48,7 @@ class Faux:
     def __call__(self, env, q, v):
         self.calls.append((q, v))
         d = {}
-        if "metafield(namespace" in q:
-            d = {"shop": {"id": "gid://shopify/Shop/1", "metafield": None}}
-        elif "myshopifyDomain" in q:
+        if "myshopifyDomain" in q:
             d = {"shop": {"name": "T", "myshopifyDomain": self.domaine}}
         elif "status:active" in q:
             d = {"products": {"edges": [{"node": {"id": "x"}}] * self.actifs}}
@@ -58,25 +60,35 @@ class Faux:
             d = {"productByIdentifier": dict(pr, handle=h) if pr else None}
         elif "productSet(" in q:
             i = v["input"]
-            self.produits[i["handle"]] = {"id": i.get("id") or "gid://shopify/Product/9", "status": i["status"],
-                                          "title": i["title"], "descriptionHtml": i["descriptionHtml"], "seo": i["seo"]}
+            if i["handle"] == self.echec_sur:
+                raise urllib.error.URLError("reseau coupe")
+            self.produits[i["handle"]] = {"id": i.get("id") or f"gid://shopify/Product/{len(self.produits) + 9}",
+                                          "status": i["status"], "title": i["title"] + ("!" if self.derive else ""),
+                                          "descriptionHtml": i["descriptionHtml"], "seo": i["seo"]}
             d = {"productSet": {"product": dict(self.produits[i["handle"]], handle=i["handle"]), "userErrors": []}}
         elif "metafieldsSet" in q:
             d = {"metafieldsSet": {"userErrors": []}}
         elif "stagedUploadsCreate" in q:
-            d = {"stagedUploadsCreate": {"stagedTargets": [{"url": "https://up/x", "resourceUrl": "https://r/x", "parameters": []}
-                                                           for _ in v["input"]], "userErrors": []}}
+            d = {"stagedUploadsCreate": {"stagedTargets": [{"url": "https://up/x", "resourceUrl": f"https://r/{k}", "parameters": []}
+                                                           for k, _ in enumerate(v["input"])], "userErrors": []}}
         elif "productCreateMedia" in q:
-            d = {"productCreateMedia": {"media": [{"id": f"m{i}"} for i, _ in enumerate(v["media"])], "mediaUserErrors": []}}
+            pr = next(x for x in self.produits.values() if x["id"] == v["id"])
+            nodes = pr.setdefault("media", {"nodes": []})["nodes"]
+            nouveaux = [{"id": f"m{len(nodes) + k}", "alt": m["alt"]} for k, m in enumerate(v["media"])]
+            nodes.extend(nouveaux[::-1] if self.derive else nouveaux)
+            d = {"productCreateMedia": {"media": nouveaux, "mediaUserErrors": []}}
         elif "productReorderMedia" in q:
             d = {"productReorderMedia": {"userErrors": []}}
-        elif "pageCreate" in q or "pageUpdate" in q:
-            d = {"pageCreate": {"page": {"id": "p"}, "userErrors": []}, "pageUpdate": {"page": {"id": "p"}, "userErrors": []}}
+        elif "pageCreate" in q:
+            p = dict(v["page"], id="gid://shopify/Page/" + v["page"]["handle"])
+            self.pages[p["handle"]] = p
+            d = {"pageCreate": {"page": {"id": p["id"]}, "userErrors": []}}
+        elif "pageUpdate" in q:
+            h = next(k for k, x in self.pages.items() if x["id"] == v["id"])
+            self.pages[h] = dict(self.pages[h], **dict(v["page"], body=v["page"]["body"] + ("!" if self.derive else "")))
+            d = {"pageUpdate": {"page": {"id": v["id"]}, "userErrors": []}}
         elif "pages(" in q:
-            d = {"pages": {"nodes": []}}
-        elif "product(id" in q:
-            pr = next((dict(x, handle=h) for h, x in self.produits.items() if x["id"] == v["id"]), None)
-            d = {"product": pr}
+            d = {"pages": {"nodes": [dict(x, handle=h) for h, x in self.pages.items()]}}
         return {"data": d}
 
 
@@ -259,24 +271,80 @@ def test_status_toujours_draft():
         assert "ACTIVE" not in txt and "compareAtPrice" not in txt and "compare_at" not in txt
 
 
-def test_images_ordre_et_alt():
+def _images(n, cases, offre_h="plaid-x", **ov):
+    """cases : liste de (n, nom, octets, etat, halal)."""
+    imgs = []
+    for k, nom, o, etat, halal in cases:
+        (n / nom).parent.mkdir(parents=True, exist_ok=True)
+        (n / nom).write_bytes(o)
+        imgs.append({"n": k, "fichier": nom, "role": "cover", "md5": md5(o), "etat": etat, "halal": halal})
+    (n / f"images-{offre_h}.json").write_text(json.dumps({"images": imgs}), encoding="utf-8")
+
+
+PROPRE = {"femme": False, "logo_concurrent": False, "texte": False}
+DRAFT9 = {"plaid-x": {"id": "gid://shopify/Product/9", "status": "DRAFT"}}
+
+
+def test_images_ordre_et_alt_par_n():
     with tempfile.TemporaryDirectory() as t:
         n = mondial(t)
-        (n / "a.webp").write_bytes(b"1")
-        (n / "b.webp").write_bytes(b"2")
-        (n / "images-plaid-x.json").write_text(json.dumps({"images": [
-            {"n": 2, "fichier": "b.webp", "role": "ambiance", "md5": md5(b"2"), "etat": "ok"},
-            {"n": 1, "fichier": "a.webp", "role": "principal", "md5": md5(b"1"), "etat": "ok"}]}), encoding="utf-8")
-        f = Faux(produits={"plaid-x": {"id": "gid://shopify/Product/9", "status": "DRAFT"}})
+        _images(n, [(2, "b.webp", b"2", "ok", PROPRE), (1, "a.webp", b"1", "ok", PROPRE)])
+        f = Faux(produits=DRAFT9)
         envoyes = []
         lancer("images", f, True, televerser=lambda url, params, data: envoyes.append(data))
-        assert envoyes == [b"1", b"2"]  # ordre n
+        assert envoyes == [b"1", b"2"]
         med = [v["media"] for q, v in f.calls if "productCreateMedia" in q][0]
         assert [m["alt"] for m in med] == ["vue 1", "vue 2"]
         assert any("productReorderMedia" in q for q, v in f.calls)
 
 
-def test_sauvegarde_et_relecture():
+def test_alt_suit_n_pas_la_position():
+    with tempfile.TemporaryDirectory() as t:
+        n = mondial(t)
+        _images(n, [(2, "b.webp", b"2", "ok", PROPRE)])  # seule l'image 2 : alt[1]
+        f = Faux(produits=DRAFT9)
+        lancer("images", f, True, televerser=lambda *a: None)
+        assert [m["alt"] for q, v in f.calls if "productCreateMedia" in q for m in v["media"]] == ["vue 2"]
+
+
+def test_images_halal_et_etat_refuses():
+    for halal, etat in (({"femme": True, "logo_concurrent": False, "texte": False}, "ok"),
+                        ({"femme": False, "logo_concurrent": True, "texte": False}, "ok"),
+                        ({"femme": False, "logo_concurrent": False, "texte": True}, "ok"),
+                        ({"femme": False, "logo_concurrent": False}, "ok"),
+                        (PROPRE, "valide"), (PROPRE, "a_refaire")):
+        with tempfile.TemporaryDirectory() as t:
+            n = mondial(t)
+            _images(n, [(1, "a.webp", b"1", etat, halal)])
+            f = Faux(produits=DRAFT9)
+            refus(lambda: lancer("images", f, True, televerser=lambda *a: None))
+            assert f.mutations() == [], (halal, etat)
+
+
+def test_images_chemin_hors_niche():
+    with tempfile.TemporaryDirectory() as t:
+        n = mondial(t)
+        (Path(t) / "secret.webp").write_bytes(b"s")
+        _images(n, [(1, "a.webp", b"1", "ok", PROPRE)])
+        j = json.loads((n / "images-plaid-x.json").read_text())
+        j["images"][0]["fichier"] = "../../secret.webp"
+        j["images"][0]["md5"] = md5(b"s")
+        (n / "images-plaid-x.json").write_text(json.dumps(j))
+        f = Faux(produits=DRAFT9)
+        refus(lambda: lancer("images", f, True, televerser=lambda *a: None))
+        assert f.mutations() == []
+
+
+def test_images_relecture_ordre_faux():
+    with tempfile.TemporaryDirectory() as t:
+        n = mondial(t)
+        _images(n, [(1, "a.webp", b"1", "ok", PROPRE), (2, "b.webp", b"2", "ok", PROPRE)])
+        f = Faux(produits=DRAFT9, derive=True)
+        refus(lambda: lancer("images", f, True, televerser=lambda *a: None))
+        assert "relecture" in json.loads((n / "brouillon.json").read_text())["refus"][0]
+
+
+def test_sauvegarde_relecture_et_contrat():
     with tempfile.TemporaryDirectory() as t:
         n = mondial(t)
         f = Faux(produits={"plaid-x": {"id": "gid://shopify/Product/9", "status": "DRAFT", "title": "Ancien"}})
@@ -284,29 +352,140 @@ def test_sauvegarde_et_relecture():
         sauv = list((n / "brouillon").glob("backup-*.json"))
         assert len(sauv) == 1 and json.loads(sauv[0].read_text())["produits"]["plaid-x"]["title"] == "Ancien"
         b = json.loads((n / "brouillon.json").read_text())
-        assert b["store"] == BOUTIQUE and b["etat_lu"]["mot_de_passe"] is True and b["sauvegarde"]
-        assert b["ecritures"][0]["relu"] is True and b["ecritures"][0]["diff"] == []
-        # la sauvegarde precede la premiere mutation
+        assert b["store"] == BOUTIQUE and b["sauvegarde"] and b["lecture"]["actifs"] == 0
+        assert b["etat_lu"] == {"mot_de_passe": True, "theme_role": True, "actifs": True}
+        assert [e["quoi"] for e in b["ecritures"]] == ["productSet", "metafieldsSet"]
+        fautes, avert = vm.verifier_donnees("brouillon", b)
+        assert fautes == [] and avert == [], (fautes, avert)
         i_mut = next(i for i, (q, v) in enumerate(f.calls) if q.lstrip().startswith("mutation"))
         assert i_mut > 0
 
 
-def test_pages_non_publiees():
+def test_sauvegarde_jamais_ecrasee():
+    with tempfile.TemporaryDirectory() as t:
+        n = mondial(t)
+        f = Faux()
+        for _ in range(3):
+            lancer("fiches", f, False)
+        assert len(list((n / "brouillon").glob("backup-*.json"))) == 3
+
+
+def test_trace_a_blanc_et_refus_valides():
+    with tempfile.TemporaryDirectory() as t:
+        n = mondial(t)
+        lancer("fiches", Faux(), False)
+        b = json.loads((n / "brouillon.json").read_text())
+        assert vm.verifier_donnees("brouillon", b) == ([], [])
+        assert all(e["resultat"] == "à blanc" for e in b["ecritures"])
+        refus(lambda: lancer("fiches", Faux(actifs=2), True))
+        b = json.loads((n / "brouillon.json").read_text())
+        assert b["etat_lu"]["actifs"] is False and b["refus"]
+        fautes, avert = vm.verifier_donnees("brouillon", b)
+        assert fautes and avert  # l'etat faux est une faute, le refus un avertissement
+
+
+def test_ecriture_partielle_tracee():
+    with tempfile.TemporaryDirectory() as t:
+        o = json.loads(json.dumps(OFFRE))
+        o["produits"].append(dict(o["produits"][0], handle="plaid-y"))
+        c = json.loads(json.dumps(COPY))
+        c["produits"].append(dict(c["produits"][0], handle="plaid-y"))
+        n = mondial(t, offre=o, copy=c)
+        f = Faux(echec_sur="plaid-y")
+        refus(lambda: lancer("fiches", f, True))
+        b = json.loads((n / "brouillon.json").read_text())
+        assert [(e["quoi"], e["handle"]) for e in b["ecritures"]] == [("productSet", "plaid-x"), ("metafieldsSet", "plaid-x")]
+        assert b["refus"][0].startswith("fiche plaid-y :") and "reseau coupe" in b["refus"][0]
+
+
+def test_preflight_zero_mutation():
+    with tempfile.TemporaryDirectory() as t:
+        o = json.loads(json.dumps(OFFRE))
+        o["produits"].append(dict(o["produits"][0], handle="plaid-y"))  # pas de copy pour plaid-y
+        mondial(t, offre=o)
+        f = Faux()
+        refus(lambda: lancer("fiches", f, True))
+        assert f.mutations() == []
+    with tempfile.TemporaryDirectory() as t:
+        o = json.loads(json.dumps(OFFRE))
+        o["produits"].append(dict(o["produits"][0], handle="plaid-y", prix_ttc=0, variantes=[]))
+        c = json.loads(json.dumps(COPY))
+        c["produits"].append(dict(c["produits"][0], handle="plaid-y"))
+        mondial(t, offre=o, copy=c)
+        f = Faux()
+        refus(lambda: lancer("fiches", f, True))
+        assert f.mutations() == []
+
+
+def test_tags():
+    with tempfile.TemporaryDirectory() as t:
+        mondial(t)
+        f = Faux()
+        lancer("fiches", f, True)
+        assert [v["input"]["tags"] for q, v in f.calls if "productSet(" in q] == [["cortex", "n"]]
+
+
+def test_pages_non_publiees_et_titres():
     with tempfile.TemporaryDirectory() as t:
         mondial(t)
         f = Faux()
         lancer("pages", f, True)
-        vs = [v for q, v in f.calls if "pageCreate" in q]
-        assert len(vs) == 2 and all(v["page"]["isPublished"] is False for v in vs)
+        vs = [v["page"] for q, v in f.calls if "pageCreate" in q]
+        assert [(x["handle"], x["title"]) for x in vs] == [("livraison", "Livraison"), ("retours", "Retours"), ("a-propos", "À propos")]
+        assert all(x["isPublished"] is False for x in vs)
 
 
-def test_faq_metachamp_boutique():
+def test_page_publiee_jamais_touchee():
+    with tempfile.TemporaryDirectory() as t:
+        n = mondial(t)
+        f = Faux(pages={"retours": {"id": "gid://shopify/Page/r", "title": "Retours", "body": "x", "isPublished": True}})
+        refus(lambda: lancer("pages", f, True))
+        assert f.mutations() == []
+        assert "page retours publiée : pas touchée" in json.loads((n / "brouillon.json").read_text())["refus"][0]
+
+
+def test_page_existante_sauvegardee_et_relecture():
+    with tempfile.TemporaryDirectory() as t:
+        n = mondial(t)
+        f = Faux(pages={"retours": {"id": "gid://shopify/Page/r", "title": "R", "body": "ancien", "isPublished": False}})
+        lancer("pages", f, True)
+        sauv = json.loads(next((n / "brouillon").glob("backup-*.json")).read_text())
+        assert sauv["pages"]["retours"]["body"] == "ancien"
+        f2 = Faux(pages={"retours": {"id": "gid://shopify/Page/r", "title": "R", "body": "ancien", "isPublished": False}}, derive=True)
+        refus(lambda: lancer("pages", f2, True))  # relecture ne concorde pas
+
+
+def test_faq_est_une_page():
     with tempfile.TemporaryDirectory() as t:
         mondial(t)
         f = Faux()
         lancer("faq", f, True)
-        m = [x for q, v in f.calls if "metafieldsSet" in q for x in v["m"]]
-        assert m and m[0]["key"] == "faq_globale" and m[0]["namespace"] == "cx"
+        assert not any("metafieldsSet" in q for q, v in f.calls)
+        pg = [v["page"] for q, v in f.calls if "pageCreate" in q]
+        assert len(pg) == 1 and pg[0]["handle"] == "faq" and pg[0]["title"] == "FAQ" and pg[0]["isPublished"] is False
+        assert "Q ?" in pg[0]["body"]
+
+
+def test_jeton_apres_verification_boutique():
+    with tempfile.TemporaryDirectory() as t:
+        mondial(t)
+        appels = []
+        orig = p.jeton
+        p.jeton = lambda niche, env: appels.append(1) or env
+        try:
+            refus(lambda: lancer("fiches", Faux(), True, env={"SHOPIFY_SHOP": "autre.myshopify.com"}))
+            assert appels == []
+            lancer("fiches", Faux(), False)
+            assert appels == [1]
+        finally:
+            p.jeton = orig
+
+
+def test_store_url_frontmatter_seulement():
+    with tempfile.TemporaryDirectory() as t:
+        n = mondial(t)
+        (n / "_index.md").write_text('---\ntitre: x\n---\nstore_url: "autre.myshopify.com"\n', encoding="utf-8")
+        refus(lambda: lancer("fiches", Faux(), False))
 
 
 def test_cli_codes():
