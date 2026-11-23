@@ -1,0 +1,28 @@
+{%- assign s = section.settings -%}
+<section class="tdn tdn-section tdn-fond-{{ s.fond }}">
+  <div class="tdn-shell tdn-histoire{% if s.image_gauche %} tdn-histoire--image-gauche{% endif %}{% if s.fondu %} tdn-histoire--fondu{% endif %}{% if s.media_haut_mobile %} tdn-histoire--media-haut{% endif %}">
+    <div>
+      <p class="tdn-kicker">{{ s.kicker }}</p>
+      <h2>{{ s.titre }}</h2>
+      <div class="tdn-prose">{{ s.texte }}</div>
+    </div>
+    <div class="tdn-histoire__media"><img src="{{ s.image | asset_url }}" alt="{{ s.alt | escape }}" width="1100" height="1100" loading="lazy"></div>
+  </div>
+</section>
+<style>@media (max-width:989px){.tdn-histoire--media-haut .tdn-histoire__media{order:-1}}</style>
+{% schema %}
+{
+  "name": "Tildane · Texte + image",
+  "settings": [
+    { "type": "select", "id": "fond", "label": "Fond", "options": [ { "value": "creme", "label": "Crème" }, { "value": "beige", "label": "Beige" } ], "default": "creme" },
+    { "type": "checkbox", "id": "image_gauche", "label": "Image à gauche", "default": false },
+    { "type": "checkbox", "id": "fondu", "label": "Bords de l'image en fondu", "default": false },
+    { "type": "checkbox", "id": "media_haut_mobile", "label": "Image au-dessus du texte sur téléphone", "default": false },
+    { "type": "text", "id": "kicker", "label": "Surtitre" },
+    { "type": "text", "id": "titre", "label": "Titre" },
+    { "type": "richtext", "id": "texte", "label": "Texte" },
+    { "type": "text", "id": "image", "label": "Image (fichier du thème)" },
+    { "type": "text", "id": "alt", "label": "Texte alternatif" }
+  ]
+}
+{% endschema %}
