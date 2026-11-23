@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Pousseur Shopify sur sur par construction : seul chemin d'ecriture sans tap.
+"""Pousseur Shopify sur par construction : seul chemin d'ecriture sans tap.
 
   python3 _Scripts/pousser_brouillon.py <niche> fiches|images|pages|faq [--ecrire] [--seul <handle>] [--theme <gid>]
 
@@ -266,7 +266,7 @@ def entree_set(offre_p, c, oid):
             d["sku"] = v["sku"]
         variants.append(d)
     e = {"handle": offre_p["handle"], "title": c["titre"], "descriptionHtml": c["description_html"],
-         "status": "DRAFT", "seo": {"title": c["seo"]["title"], "description": c["seo"]["seo".replace("seo", "description")]},
+         "status": "DRAFT", "seo": {"title": c["seo"]["title"], "description": c["seo"]["description"]},
          "productOptions": [{"name": opt, "values": [{"name": x["optionValues"][0]["name"]} for x in variants]}],
          "variants": variants}
     if offre_p.get("tags"):
