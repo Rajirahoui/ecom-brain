@@ -61,9 +61,7 @@
 
         <div class="tdnp-tp-pied">
           <div class="tdnp-tp-recap">
-            {%- for remise in cart.cart_level_discount_applications -%}
-              <p class="tdnp-tp-ligne-remise"><span>{{ remise.title }}</span><span>−{{ remise.total_allocated_amount | money }}</span></p>
-            {%- endfor -%}
+            {%- comment -%} 23/11 : remises de lot désormais incluses dans le prix de la ligne (snippets/tdnp-panier-article), plus affichées ici en double. {%- endcomment -%}
             {%- if economie > 0 -%}
               <p class="tdnp-tp-economie"><span>Vous économisez</span><b>{{ economie | money }}</b></p>
             {%- endif -%}

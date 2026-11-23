@@ -8,14 +8,14 @@ async (page) => {
   const haut = async () => ((await dtxt()).match(/Contenu multimédia\n([^\n]+)\n([^\n]+)/) || []).slice(1).join(' ');
   const d = () => page.locator('[role="dialog"]').last();
   if (!await d().getByPlaceholder('Rechercher du contenu multimédia').count()) {
-    await d().getByText('Changer', { exact: true }).first().click({ timeout: 8000 });
+    await d().getByText('Changer', { exact: true }).first().click({ timeout: 8000, force: true });
     await page.waitForTimeout(3000);
   }
   for (const u of (a.uploads || [])) {
     const url = 'https://adsmanager.facebook.com/__tdn_up/' + encodeURIComponent(u.nom);
     await page.route(url, r => r.fulfill({ path: u.chemin, contentType: 'video/mp4' }));
     await page.evaluate(() => { window.__inp = null; if (!window.__origClick) { window.__origClick = HTMLInputElement.prototype.click; HTMLInputElement.prototype.click = function () { if (this.type === 'file') { window.__inp = this; return; } return window.__origClick.call(this); }; } });
-    await d().getByRole('button', { name: 'Importer', exact: true }).first().click({ timeout: 8000 });
+    await d().getByRole('button', { name: 'Importer', exact: true }).first().click({ timeout: 8000, force: true });
     await page.waitForTimeout(1500);
     const r = await page.evaluate(async ([url, nom]) => {
       if (!window.__inp) return 'champ non capté';
@@ -40,7 +40,7 @@ async (page) => {
   await page.waitForTimeout(3500);
   const cartes = [...new Set(((await dtxt()).split('Rechercher du contenu multimédia')[1] || '').match(/B00\d-\d-[a-z0-9]+(-50)?(-4x5)?\.mp4/g) || [])];
   if (!cartes.includes(a.fichier)) return log.concat('STOP cartes=' + JSON.stringify(cartes));
-  await d().getByText(a.fichier, { exact: true }).last().click({ timeout: 8000 });
+  await d().getByText(a.fichier, { exact: true }).last().click({ timeout: 8000, force: true });
   await page.waitForTimeout(3000);
   return log.concat('cartes=' + JSON.stringify(cartes), 'haut = ' + await haut());
 }

@@ -9,7 +9,7 @@ async (page) => {
     return false;
   });
   if (!ok) return 'groupes invisibles';
-  await page.getByRole('button', { name: 'Modifier le groupe', exact: true }).locator('visible=true').nth(g).click({ timeout: 8000 });
+  await page.getByRole('button', { name: 'Modifier le groupe', exact: true }).locator('visible=true').nth(g).click({ timeout: 8000, force: true });
   await page.waitForTimeout(2500);
   return await page.evaluate(() => [...document.querySelectorAll('[role="dialog"]')].map(d => d.innerText.replace(/\u200b/g, '').replace(/[\u00a0\u202f]/g, ' ')).filter(t => t.startsWith('Modification de')).pop() || '');
 }
