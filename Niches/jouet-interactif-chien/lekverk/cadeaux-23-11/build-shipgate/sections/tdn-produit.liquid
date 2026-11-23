@@ -59,7 +59,7 @@
       {%- form 'product', product, id: 'tdn-achat', class: 'tdn-form', data-tdn-form: '' -%}
         <input type="hidden" name="id" value="{{ v1.id }}" data-tdn-id>
         <input type="hidden" name="quantity" value="1" data-tdn-qte>
-        <div class="tdn-offre__tete"><div class="tdn-offre__cadeaux" data-tdn-tete-cadeaux><strong class="tdn-offre__urgence">{{ s.cadeaux_decompte_texte | default: "Vos cadeaux offerts expirent" }} <em data-tdn-cadeaux-fin>dans <b data-c="m">{{ s.cadeaux_minutes | default: 14 }}</b>:<b data-c="s">00</b></em></strong>{%- if s.cadeaux_decompte_sous != blank -%}<span>{{ s.cadeaux_decompte_sous }}</span>{%- endif -%}</div><div data-tdn-tete-bf hidden><strong>{{ s.offre_titre }}</strong><p class="tdn-offre__fin" data-tdn-offre-fin hidden>L'offre se termine dans <em><b data-u="j">00</b>j <b data-u="h">00</b>h <b data-u="m">00</b>m <b data-u="s">00</b>s</em></p></div></div>
+        <div class="tdn-offre__tete"><div class="tdn-offre__cadeaux" data-tdn-tete-cadeaux><strong class="tdn-offre__urgence">{{ s.cadeaux_decompte_texte | default: "L'offre expire" }} <em data-tdn-cadeaux-fin>dans <b data-c="m">{{ s.cadeaux_minutes | default: 14 }}</b>:<b data-c="s">00</b></em></strong>{%- if s.cadeaux_decompte_sous != blank -%}<span>{{ s.cadeaux_decompte_sous }}</span>{%- endif -%}</div><div data-tdn-tete-bf hidden><strong>{{ s.offre_titre }}</strong><p class="tdn-offre__fin" data-tdn-offre-fin hidden>L'offre se termine dans <em><b data-u="j">00</b>j <b data-u="h">00</b>h <b data-u="m">00</b>m <b data-u="s">00</b>s</em></p></div></div>
         <fieldset class="tdn-paliers">
           <legend class="visually-hidden">{{ s.offre_titre }}</legend>
           {%- for b in section.blocks -%}
@@ -297,8 +297,8 @@
     { "type": "inline_richtext", "id": "noel_texte", "label": "Urgence Noël : phrase au-dessus du bouton (vide = masquée)" },
     { "type": "text", "id": "noel_debut", "label": "Urgence Noël : premier jour affiché (AAAA-MM-JJ)" },
     { "type": "number", "id": "cadeaux_minutes", "label": "Offre cadeaux : minutes par client", "default": 14, "info": "Temps passé sur la fiche, par client. Pause quand il ouvre le panier ou quitte la fiche ; ne repart jamais à zéro. À zéro, il perd les cadeaux pour de bon." },
-    { "type": "text", "id": "cadeaux_decompte_texte", "label": "Offre cadeaux : titre au-dessus des formules (suivi de « dans 13:52 »)", "default": "Vos cadeaux offerts expirent" },
-    { "type": "text", "id": "cadeaux_decompte_sous", "label": "Offre cadeaux : phrase sous le titre", "default": "Commandez avant la fin du décompte pour les recevoir avec vos ardoises." },
+    { "type": "text", "id": "cadeaux_decompte_texte", "label": "Offre cadeaux : titre au-dessus des formules (suivi de « dans 13:52 »)", "default": "L'offre expire" },
+    { "type": "text", "id": "cadeaux_decompte_sous", "label": "Offre cadeaux : phrase sous le titre (vide = aucune)" },
     { "type": "text", "id": "cadeaux_titre", "label": "Cadeaux offerts : titre du bloc (vide = bloc masqué)", "default": "Cadeaux offerts avec votre commande", "info": "Les cadeaux sont ajoutés au panier selon le nombre d'ardoises (assets/tdnp-panier.js)." },
     { "type": "text", "id": "stock_texte", "label": "Ligne stock au-dessus du bouton (vide = masquée)" },
     { "type": "text", "id": "noel_fin", "label": "Urgence Noël : dernier jour affiché (AAAA-MM-JJ)", "info": "La phrase disparaît seule le lendemain." },
