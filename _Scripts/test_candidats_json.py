@@ -8,6 +8,7 @@ import json
 import subprocess
 import sys
 import tempfile
+import unicodedata
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -94,6 +95,53 @@ def test_verifier_mesure_sans_source_et_ecarte_sans_raison():
         assert "faute: antivol-bloque-disque-a-alarme : mesure ads_actives sans source" in fautes
         assert "faute: planche-inox : écarté sans raison" in fautes
         assert "faute: antivol-bloque-disque-a-alarme : source approximative sur une campagne déclarée" in fautes
+
+
+def _un_candidat(tmp: Path, **champs):
+    _ecrire_a_la_main(tmp)
+    d = json.loads((tmp / "candidats.json").read_text())
+    d["campagne"]["dossier"] = tmp.name
+    d["candidats"] = [dict(d["candidats"][1], raison="r", **champs)]
+    (tmp / "candidats.json").write_text(json.dumps(d))
+
+
+def test_verifier_grille_et_vetos():
+    with tempfile.TemporaryDirectory() as t:
+        tmp = Path(t)
+        _un_candidat(tmp, canal="google", vetos=[{"code": "V1", "libelle": "x", "etat": "peut-etre"}],
+                     grille={"echelle": 63, "total": 70, "criteres": [{"code": "C1", "note": 9, "sur": 7}]})
+        fautes = "\n".join(cj.verifier(tmp))
+        assert "grille : echelle 63, attendu 10 pour le canal google" in fautes
+        assert "grille : total absent ou supérieur" in fautes and "note absente ou supérieure" in fautes
+        assert "veto V1 : etat 'peut-etre' inconnu" in fautes
+
+
+def test_verifier_dossier_nfd():
+    with tempfile.TemporaryDirectory() as t:
+        nfd = Path(t) / unicodedata.normalize("NFD", "Campagne 1 (équipe)")
+        nfd.mkdir()
+        _un_candidat(nfd)
+        d = json.loads((nfd / "candidats.json").read_text())
+        d["campagne"]["dossier"] = unicodedata.normalize("NFC", nfd.name)
+        (nfd / "candidats.json").write_text(json.dumps(d))
+        assert not any("ne correspond pas" in f for f in cj.verifier(nfd))
+        d["campagne"]["dossier"] = unicodedata.normalize("NFD", nfd.name)  # NFD brut : écart
+        (nfd / "candidats.json").write_text(json.dumps(d))
+        assert any("ne correspond pas" in f for f in cj.verifier(nfd))
+
+
+def test_construire_mesure_texte_francais():
+    with tempfile.TemporaryDirectory() as t:
+        tmp = Path(t)
+        _donnees(tmp)
+        p = tmp / "_donnees" / "fiches.json"
+        d = json.loads(p.read_text())
+        d["fiches"][0]["mesures"].update(prix_vente_ttc="64,90", cout_livre="à relever", plancher_detail_fr="59,99")
+        p.write_text(json.dumps(d))
+        assert cj.construire(tmp) == []
+        m = json.loads((tmp / "candidats.json").read_text())["candidats"][0]["mesures"]
+        # « à relever » -> None dans la fiche, puis repli sur la colonne D de la ligne
+        assert m["plancher_detail_fr"] == 59.99 and m["prix_vente_ttc"] == 64.9 and m["cout_livre"] == 17.65
 
 
 def test_cli_codes_de_sortie():

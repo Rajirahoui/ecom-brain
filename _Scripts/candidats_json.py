@@ -54,6 +54,7 @@ MESURES = ("volume_fr", "cpc", "difficulte", "intention", "ads_actives", "ads_pl
            "cac_prevu_2", "conversion_mini", "rentabilite")
 CALCULEES = ("coefficient", "pv_ht", "contribution", "cac_max", "roas_point_mort", "cac_prevu_0_5",
              "cac_prevu_2", "conversion_mini", "rentabilite")
+ETATS_VETO = ("leve", "en_attente", "tombe")
 TEXTES = ("intention", "courbe_4_semaines")
 ORDRE_CANDIDAT = ("id", "nom", "canal", "reference", "pays", "verdict", "rang", "raison", "mesures", "sources",
                   "vetos", "grille", "concurrents", "delai_fournisseur")
@@ -141,7 +142,8 @@ def construire(dossier: Path, corriger: bool = False) -> list[str]:
             continue
         canal = f.get("canal") or camp.get("canal")
         m = {k: None for k in MESURES}
-        m.update({k: v for k, v in (f.get("mesures") or {}).items() if k in m and k not in CALCULEES})
+        m.update({k: (v if k in TEXTES else nombre(v)) for k, v in (f.get("mesures") or {}).items()
+                  if k in m and k not in CALCULEES})
         for cle, col in (("prix_vente_ttc", "E"), ("cout_livre", "D"), ("cpc", "cpc_ubersuggest"),
                          ("frais_variables_ht", "frais_variables_ht")):
             if m[cle] is None:
@@ -160,7 +162,7 @@ def construire(dossier: Path, corriger: bool = False) -> list[str]:
         return fautes
     num = re.search(r"Campagne (\d+)", dossier.name)
     doc = {"schema": SCHEMA,
-           "campagne": {"numero": int(num.group(1)) if num else None, "dossier": dossier.name,
+           "campagne": {"numero": int(num.group(1)) if num else None, "dossier": unicodedata.normalize("NFC", dossier.name),
                         "date": camp.get("date"), "titre": camp.get("titre"), "canal": camp.get("canal"),
                         "canal_source": "declare", "marche": camp.get("marche")},
            "candidats": candidats}
@@ -216,6 +218,23 @@ def verifier_donnees(d: dict) -> list[str]:
         m = c["mesures"]
         if set(m) != set(MESURES):
             f("mesures : clés manquantes ou inconnues " + ", ".join(sorted(set(m) ^ set(MESURES))))
+        for v in c.get("vetos") or []:
+            if v.get("etat") not in ETATS_VETO:
+                f(f"veto {v.get('code')} : etat {v.get('etat')!r} inconnu")
+        g = c.get("grille")
+        if g:
+            ech = g.get("echelle")
+            attendues = {"meta": (63,), "google": (10,), "double": (63, 10)}.get(c.get("canal"))
+            if attendues and ech not in attendues:
+                f(f"grille : echelle {ech!r}, attendu {' ou '.join(map(str, attendues))} pour le canal {c['canal']}")
+            if not isinstance(g.get("total"), (int, float)) or not isinstance(ech, (int, float)) or g["total"] > ech:
+                f("grille : total absent ou supérieur à l'échelle")
+            for cr in g.get("criteres") or []:
+                sur, note = cr.get("sur"), cr.get("note")
+                if isinstance(sur, bool) or not isinstance(sur, int) or sur <= 0:
+                    f(f"grille : critère {cr.get('code')} sur invalide")
+                elif not isinstance(note, (int, float)) or note > sur:
+                    f(f"grille : critère {cr.get('code')} note absente ou supérieure à sur")
         approx = False
         for k in MESURES:
             v = m.get(k)
@@ -246,7 +265,10 @@ def verifier(dossier: Path) -> list[str]:
         d = charger(dossier)
     except ValueError as e:
         return str(e).splitlines()
-    return verifier_donnees(d)
+    nom = unicodedata.normalize("NFC", Path(dossier).resolve().name)
+    ecart = [] if d["campagne"].get("dossier") == nom else [
+        f"faute: campagne : dossier {d['campagne'].get('dossier')} ne correspond pas au dossier {nom}"]
+    return ecart + verifier_donnees(d)
 
 
 def main(argv=None) -> int:
