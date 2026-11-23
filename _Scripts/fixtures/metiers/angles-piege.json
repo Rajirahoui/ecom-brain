@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "principal": {
+    "phrase": "Le plaid qui garde la chaleur du soir",
+    "pourquoi": "Répond à la douleur n°1",
+    "douleur": "Une douleur inconnue du persona",
+    "levier": "soulagement",
+    "forme_licite": "promesse de confort sans chiffre inventé"
+  },
+  "secondaires": [
+    {
+      "phrase": "Ne bouloche plus",
+      "pourquoi": "douleur 2"
+    },
+    {
+      "phrase": "Une laine qui ne gratte pas",
+      "pourquoi": "objection 1"
+    }
+  ],
+  "test_solidite": {
+    "passe": true,
+    "notes": "ok"
+  },
+  "declinaisons": {
+    "hero": "h",
+    "fiche": "f",
+    "ad": "a"
+  }
+}

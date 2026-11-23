@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "verbatims": {
+    "total": 24,
+    "par_source": {
+      "amazon": 20,
+      "reddit": 12
+    },
+    "chemin_raw": "raw/2026-11-20 — verbatims plaid-test.md"
+  },
+  "douleurs": [
+    {
+      "texte": "Il a froid dès que le soir tombe sur le canapé",
+      "rang": 1,
+      "occurrences": 14,
+      "verbatims": [
+        "J'ai toujours froid le soir"
+      ]
+    },
+    {
+      "texte": "Les plaids bon marché boulochent vite",
+      "rang": 2,
+      "occurrences": 8,
+      "verbatims": [
+        "Il bouloche après deux lavages"
+      ]
+    }
+  ],
+  "desirs": [
+    "Une douceur qui dure"
+  ],
+  "objections": [
+    {
+      "objection": "La laine gratte",
+      "reponse": "Laine mérinos lavée, sans irritation"
+    }
+  ],
+  "vocabulaire": [
+    "doux",
+    "chaud",
+    "enveloppant"
+  ],
+  "awareness": "conscient du problème",
+  "sophistication": "2",
+  "prix_psychologique": {
+    "bas": 39,
+    "median": 59,
+    "haut": 79
+  },
+  "canaux": [
+    "meta"
+  ],
+  "direction_art": {
+    "mood": "chaleureux",
+    "palette": [
+      "#E8DCCB"
+    ],
+    "references": [
+      "salon cosy"
+    ],
+    "anti_references": [
+      "studio froid"
+    ]
+  },
+  "seo_seed": [
+    "plaid laine"
+  ],
+  "concurrents": [
+    {
+      "domaine": "exemple.fr",
+      "teardown": "Niches/plaid-test/teardown.md"
+    }
+  ],
+  "sources": [
+    "amazon.fr"
+  ]
+}

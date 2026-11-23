@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "store": "plaid-test.myshopify.com",
+  "etat_lu": {
+    "mot_de_passe": false,
+    "theme_role": true,
+    "actifs": true
+  },
+  "ecritures": [
+    {
+      "quoi": "fiche",
+      "handle": "plaid-laine",
+      "resultat": "DRAFT",
+      "le": "2026-11-23"
+    }
+  ],
+  "refus": [],
+  "sauvegarde": null
+}

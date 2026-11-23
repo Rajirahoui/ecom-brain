@@ -1,0 +1,192 @@
+#!/usr/bin/env python3
+"""Tests de _Scripts/verifier_metier.py (contrats JSON des six métiers).
+
+Lancer : python3 _Scripts/test_verifier_metier.py
+"""
+
+import json
+import shutil
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import verifier_metier as vm  # noqa: E402
+
+FIX = Path(__file__).resolve().parent / "fixtures" / "metiers"
+SCRIPT = Path(__file__).resolve().parent / "verifier_metier.py"
+HANDLE = "plaid-laine"
+
+
+def _niche(tmp: Path, piege: str | None = None) -> Path:
+    """Niches/plaid-test/ avec tous les -ok ; le métier `piege` prend sa version -piege."""
+    n = tmp / "Niches" / "plaid-test"
+    n.mkdir(parents=True)
+    for m in vm.METIERS:
+        src = f"{m}-piege.json" if m == piege else f"{m}-ok.json"
+        shutil.copy(FIX / src, vm.chemin(n, m, HANDLE))
+    shutil.copy(FIX / "fournisseur-plaid-laine.md", n / "fournisseur-plaid-laine.md")
+    (n / "assets" / HANDLE).mkdir(parents=True)
+    for i in (1, 2):
+        (n / "assets" / HANDLE / f"0{i}.webp").write_bytes(b"x")
+    return n
+
+
+def _run(metier, piege=False):
+    with tempfile.TemporaryDirectory() as t:
+        return vm.verifier(_niche(Path(t), metier if piege else None), metier, HANDLE)
+
+
+def _a(liste, *morceaux):
+    assert all(any(m in x for x in liste) for m in morceaux), (morceaux, liste)
+
+
+def test_ok_pour_chaque_metier():
+    for m in vm.METIERS:
+        assert _run(m) == ([], []), m
+
+
+def test_persona_piege():
+    f, _ = _run("persona", True)
+    _a(f, "24 < 30")
+
+
+def test_persona_seuil_abaisse_par_correction():
+    d = json.loads((FIX / "persona-piege.json").read_text())
+    d["params"] = {"seuil_verbatims": 20}
+    assert vm.verifier_donnees("persona", d)[0] == []
+
+
+def test_persona_deux_douleurs_rang_1():
+    d = json.loads((FIX / "persona-ok.json").read_text())
+    d["douleurs"][1]["rang"] = 1
+    _a(vm.verifier_donnees("persona", d)[0], "2 douleurs de rang 1")
+
+
+def test_angles_piege():
+    f, _ = _run("angles", True)
+    _a(f, "principal.douleur")
+
+
+def test_angles_deux_secondaires():
+    d = json.loads((FIX / "angles-ok.json").read_text())
+    d["secondaires"].pop()
+    _a(vm.verifier_donnees("angles", d)[0], "secondaires")
+
+
+def test_offre_piege():
+    f, _ = _run("offre", True)
+    _a(f, "preuve vide", "marge_nette_pct")
+
+
+def test_offre_prix_barre_recent_et_urgence_et_variante():
+    d = json.loads((FIX / "offre-ok.json").read_text())
+    d["prix_barre_justifie"] = {"prix": 79.9, "pratique_depuis": "2026-11-20", "preuve": "capture"}
+    d["urgence_reelle"] = {"type": "compteur", "preuve": "x"}
+    d["produits"][0]["variantes"][0]["prix_ttc"] = 0
+    f = vm.verifier_donnees("offre", d, aujourdhui=__import__("datetime").date(2026, 11, 23))[0]
+    _a(f, "moins de 30 j", "urgence_reelle", "prix_ttc <= 0")
+
+
+def test_offre_handles_en_double():
+    d = json.loads((FIX / "offre-ok.json").read_text())
+    d["produits"].append(dict(d["produits"][0]))
+    _a(vm.verifier_donnees("offre", d)[0], "en double")
+
+
+def test_copy_piege():
+    f, _ = _run("copy", True)
+    _a(f, "fausse rareté", "180 cm", "plaid-inconnu : handle absent")
+
+
+def test_copy_fournisseur_absent_et_budget_et_faq():
+    with tempfile.TemporaryDirectory() as t:
+        n = _niche(Path(t))
+        (n / "fournisseur-plaid-laine.md").unlink()
+        d = json.loads((n / "copy.json").read_text())
+        d["produits"][0]["benefices"][0] = "x" * 43
+        d["produits"][0]["faq"] = [{"q": "Matière ?", "r": "Laine."}]
+        f = vm.verifier_donnees("copy", d, n)[0]
+        _a(f, "fournisseur-plaid-laine.md absent", "> 42 car.", "livraison", "retours")
+
+
+def test_copy_code_et_mot_banni():
+    d = json.loads((FIX / "copy-ok.json").read_text())
+    d["produits"][0]["accroche"] = "Un plaid incroyable"
+    d["hero"]["subheadline"] = "<style>a{}</style>"
+    f = vm.verifier_donnees("copy", d)[0]
+    _a(f, "mot banni", "code dans un texte client")
+
+
+def test_images_piege():
+    f, _ = _run("images", True)
+    _a(f, "09.webp absent", "halal.femme")
+
+
+def test_images_manquante_sans_fichier_est_permise_avec_avertissement():
+    d = json.loads((FIX / "images-ok.json").read_text())
+    d["images"][1].update(etat="manquante", fichier="assets/plaid-laine/09.webp", md5=None)
+    with tempfile.TemporaryDirectory() as t:
+        f, a = vm.verifier_donnees("images", d, _niche(Path(t)))
+    assert f == [] and any("1 sur 2" in x for x in a), (f, a)
+
+
+def test_images_md5_double_et_nombre_vise():
+    d = json.loads((FIX / "images-ok.json").read_text())
+    d["images"][1]["md5"] = d["images"][0]["md5"]
+    d["nombre_vise"] = 11
+    _a(vm.verifier_donnees("images", d)[0], "md5 en double", "nombre_vise 11")
+
+
+def test_brouillon_piege():
+    f, _ = _run("brouillon", True)
+    _a(f, "etat_lu.mot_de_passe")
+
+
+def test_brouillon_refus_est_un_avertissement():
+    d = json.loads((FIX / "brouillon-ok.json").read_text())
+    d["refus"] = ["mutation hors liste"]
+    f, a = vm.verifier_donnees("brouillon", d)
+    assert f == [] and a, (f, a)
+
+
+def test_schema_manquant_ou_faux_type():
+    d = json.loads((FIX / "brouillon-ok.json").read_text())
+    d["schema"] = 2
+    del d["store"]
+    d["etat_lu"]["actifs"] = "oui"
+    f, _ = vm.verifier_donnees("brouillon", d)
+    _a(f, "schema", "store", "etat_lu.actifs")
+
+
+def test_fichier_absent_ou_illisible():
+    with tempfile.TemporaryDirectory() as t:
+        n = Path(t)
+        _a(vm.verifier(n, "offre")[0], "offre.json absent")
+        (n / "offre.json").write_text("{")
+        _a(vm.verifier(n, "offre")[0], "illisible")
+        _a(vm.verifier(n, "images")[0], "handle")
+
+
+def test_cli_codes_de_sortie():
+    with tempfile.TemporaryDirectory() as t:
+        n = _niche(Path(t), "persona")
+        base = [sys.executable, str(SCRIPT)]
+        ko = subprocess.run(base + ["persona", str(n)], capture_output=True, text=True)
+        assert ko.returncode == 1 and "faute: persona :" in ko.stdout, ko.stdout
+        ok = subprocess.run(base + ["images", str(n), "--handle", HANDLE], capture_output=True, text=True)
+        assert ok.returncode == 0 and ok.stdout == "", ok.stdout
+
+
+if __name__ == "__main__":  # pytest n'est pas installé dans ce vault : runner minimal
+    echecs = 0
+    for nom, f in sorted(globals().items()):
+        if nom.startswith("test_") and callable(f):
+            try:
+                f()
+                print(f"  ok   {nom}")
+            except Exception as e:  # noqa: BLE001
+                echecs += 1
+                print(f"  FAIL {nom} {e!r}")
+    sys.exit(1 if echecs else 0)

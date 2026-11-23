@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "charte": {
+    "registre": "chaleureux",
+    "tu_vous": "vous",
+    "mots_signature": [
+      "doux"
+    ],
+    "mots_bannis": [
+      "incroyable"
+    ],
+    "budget_puce": 42
+  },
+  "produits": [
+    {
+      "handle": "plaid-laine",
+      "titre": "Plaid en laine mérinos",
+      "h1": "Plaid en laine mérinos",
+      "accroche": "Un plaid de 170 cm pour les soirées fraîches",
+      "benefices": [
+        "Doux dès la première nuit",
+        "Chaud sans peser",
+        "Se lave en machine"
+      ],
+      "recevez": [
+        "Un plaid de 1,2 kg",
+        "Une housse"
+      ],
+      "description_html": "<p>Un plaid doux et chaud, 1,2 kg de laine.</p>",
+      "faq": [
+        {
+          "q": "Quel est le délai de livraison ?",
+          "r": "Livraison suivie, 30 j maximum."
+        },
+        {
+          "q": "Puis-je retourner mon plaid ?",
+          "r": "Oui, sous 14 j."
+        }
+      ],
+      "specs": [
+        {
+          "cle": "Longueur",
+          "valeur": "170 cm",
+          "source": "fournisseur-plaid-laine.md"
+        },
+        {
+          "cle": "Poids",
+          "valeur": "1,2 kg",
+          "source": "fournisseur-plaid-laine.md"
+        }
+      ],
+      "seo": {
+        "title": "Plaid en laine mérinos, doux et chaud",
+        "description": "Un plaid en laine mérinos pour les soirées fraîches."
+      },
+      "alt": [
+        "Plaid écru sur un canapé"
+      ],
+      "brief_applique": "BRIEF §3 angle principal"
+    }
+  ],
+  "hero": {
+    "headline": "Le soir, enfin au chaud",
+    "subheadline": "Un plaid en laine qui reste doux",
+    "cta": "Voir le plaid",
+    "brief_applique": "BRIEF §0 promesse"
+  },
+  "pages": {
+    "livraison": "Livraison suivie, 30 j maximum.",
+    "retours": "Retour sous 14 j.",
+    "a_propos": "Une petite boutique de plaids."
+  },
+  "sources": {
+    "fournisseur": "fournisseur-plaid-laine.md"
+  }
+}

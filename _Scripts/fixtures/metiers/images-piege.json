@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "produit": "plaid-laine",
+  "concurrent": {
+    "domaine": "exemple.fr",
+    "galerie_n": 2
+  },
+  "nombre_vise": 2,
+  "images": [
+    {
+      "n": 1,
+      "fichier": "assets/plaid-laine/01.webp",
+      "role": "cover",
+      "fil_chatgpt": "https://chatgpt.com/c/x",
+      "refs": [
+        "refs/a.webp"
+      ],
+      "md5": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "halal": {
+        "femme": false,
+        "logo_concurrent": false,
+        "texte": false
+      },
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "etat": "ok"
+    },
+    {
+      "n": 2,
+      "fichier": "assets/plaid-laine/09.webp",
+      "role": "detail",
+      "fil_chatgpt": "https://chatgpt.com/c/x",
+      "refs": [
+        "refs/a.webp"
+      ],
+      "md5": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "halal": {
+        "femme": true,
+        "logo_concurrent": false,
+        "texte": false
+      },
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "etat": "ok"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "prix_ttc": 59.9,
+  "prix_barre_justifie": false,
+  "stack_valeur": [
+    "Housse offerte"
+  ],
+  "bundle": null,
+  "garantie": "Retour sous 14 j",
+  "urgence_reelle": "aucune",
+  "couts": {
+    "cout_livre": 18.0,
+    "frais_variables_ht": 4.0,
+    "cogs_source": "fournisseur-plaid-laine.md"
+  },
+  "marge_nette_pct": 55.9,
+  "variantes_ab": [],
+  "produits": [
+    {
+      "handle": "plaid-laine",
+      "titre_provisoire": "Plaid en laine",
+      "prix_ttc": 59.9,
+      "variantes": [
+        {
+          "titre": "Écru",
+          "prix_ttc": 59.9
+        }
+      ]
+    }
+  ]
+}

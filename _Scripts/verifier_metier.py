@@ -1,0 +1,373 @@
+#!/usr/bin/env python3
+"""Vérifie les livrables JSON des six métiers d'une niche (contrat partagé avec Cortex, le lecteur zod et les consignes).
+
+  python3 _Scripts/verifier_metier.py <metier> <Niches/niche> [--handle h]
+  metier : persona | angles | offre | copy | images | brouillon   (--handle obligatoire pour images)
+
+Sortie : `faute: <metier> : <texte>` et `avertissement: <metier> : <texte>`, une par ligne ; code 1 s'il y a une faute.
+Un fichier absent ou illisible est une faute. Notation : `?` = clé facultative (absente ou null) ; `|null` = valeur null admise.
+
+CONTRAT (schema 1, toute clé non marquée est obligatoire, tout fichier porte `"schema": 1`)
+  Fichiers dans Niches/<niche>/ : persona.json angles.json offre.json copy.json brouillon.json ;
+  images-<handle>.json (un niveau sous la niche) ; fournisseur-<handle>.md (tableau des specs + lien source).
+
+persona.json
+  verbatims{total int, par_source{<source>: int}, chemin_raw str}
+  douleurs[{texte str, rang int, occurrences int, verbatims[str]}]   exactement une douleur rang 1
+  desirs[str]  objections[{objection str, reponse str}]  vocabulaire[str]
+  awareness str  sophistication str|int
+  prix_psychologique{bas num, median num, haut num}  canaux[str]
+  direction_art{mood str, palette[str], references[str], anti_references[str]}
+  seo_seed[str]  concurrents[{domaine str, teardown str}]  sources[str]
+  params?{seuil_verbatims int}   écrit par le Mac depuis une correction de Raji
+  cohérence : verbatims.total >= 30, sauf params.seuil_verbatims (alors >= ce seuil)
+angles.json
+  principal{phrase, pourquoi, douleur, levier, forme_licite : str}   douleur = un douleurs[].texte de persona.json
+  secondaires[{phrase str, pourquoi str}]   exactement 2
+  test_solidite{passe bool, notes str}  declinaisons{hero str, fiche str, ad str}
+offre.json
+  prix_ttc num
+  prix_barre_justifie  false | {prix num, pratique_depuis "AAAA-MM-JJ" (>= 30 j avant aujourd'hui), preuve str non vide}
+  stack_valeur[str]  bundle object|null  garantie str
+  urgence_reelle  "aucune" | {type, preuve str non vide}   type dans URGENCES_LICITES
+  couts{cout_livre num, frais_variables_ht num, cogs_source str}
+  marge_nette_pct num (en %)   = (prix_ttc/1.2 - cout_livre - frais_variables_ht) / (prix_ttc/1.2) * 100, à 1 point près
+  variantes_ab[object]
+  produits[{handle slug unique, titre_provisoire str, prix_ttc num, variantes[{titre str, prix_ttc num > 0, sku?}], stock_initial? int}]  non vide
+copy.json
+  charte{registre str, tu_vous str, mots_signature[str], mots_bannis[str], budget_puce? int (défaut 42)}
+  produits[{handle (dans offre.json produits[]), titre, h1, accroche, description_html, brief_applique : str non vides,
+            benefices[str] (1 ligne, <= budget_puce), recevez[str], faq[{q,r}] (une question livraison, une retour),
+            specs[{cle, valeur, source : str non vides}], seo{title <= 70, description <= 160}, alt[str]}]
+  hero{headline, subheadline, cta, brief_applique : str}  pages{livraison, retours, a_propos : str}
+  sources{fournisseur str}
+  cohérence : tout texte client passe regles_copy.fautes (mots_bannis inclus), n'est pas du code (est_code) ;
+  chaque nombre avec unité y est présent dans fournisseur-<handle>.md (obligatoire par produit) ou offre.json,
+  hors liste blanche 14 j, 30 j, 24 h.
+images-<handle>.json
+  produit str  concurrent{domaine str, galerie_n int}  nombre_vise int <= 10
+  images[{n int, fichier str (relatif à la niche), role cover|benefice|detail|echelle|contexte, fil_chatgpt str|null,
+          refs[str], md5 str|null, halal{femme bool, logo_concurrent bool, texte bool}, dimensions[int, int],
+          etat ok|a_refaire|manquante}]
+  cohérence : fichier existe sinon etat = manquante ; md5 distincts ; halal.femme et halal.logo_concurrent faux.
+brouillon.json
+  store str  etat_lu{mot_de_passe bool, theme_role bool, actifs bool}   les trois vrais
+  ecritures[{quoi str, handle str, resultat str, le str}]  refus[str] (non vide : avertissement)  sauvegarde str|null
+"""
+
+import argparse
+import json
+import re
+import sys
+import unicodedata
+from datetime import date, datetime, timedelta
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import regles_copy  # noqa: E402
+
+METIERS = ("persona", "angles", "offre", "copy", "images", "brouillon")
+URGENCES_LICITES = ("precommande_cloture", "date_limite_fournisseur", "stock_reel_verifie")
+ROLES = ("cover", "benefice", "detail", "echelle", "contexte")
+ETATS = ("ok", "a_refaire", "manquante")
+BLANCHE = {"14j", "30j", "24h"}
+S, N, B, NUL = str, (int, float), bool, type(None)
+SLUG = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*$")
+
+SCHEMAS = {
+    "persona": {"verbatims": {"total": int, "par_source": dict, "chemin_raw": S},
+                "douleurs": [{"texte": S, "rang": int, "occurrences": int, "verbatims": [S]}],
+                "desirs": [S], "objections": [{"objection": S, "reponse": S}], "vocabulaire": [S],
+                "awareness": S, "sophistication": (S, int), "prix_psychologique": {"bas": N, "median": N, "haut": N},
+                "canaux": [S], "direction_art": {"mood": S, "palette": [S], "references": [S], "anti_references": [S]},
+                "seo_seed": [S], "concurrents": [{"domaine": S, "teardown": S}], "sources": [S],
+                "params?": {"seuil_verbatims?": int}},
+    "angles": {"principal": {"phrase": S, "pourquoi": S, "douleur": S, "levier": S, "forme_licite": S},
+               "secondaires": [{"phrase": S, "pourquoi": S}],
+               "test_solidite": {"passe": B, "notes": S}, "declinaisons": {"hero": S, "fiche": S, "ad": S}},
+    "offre": {"prix_ttc": N, "prix_barre_justifie": (False, {"prix": N, "pratique_depuis": S, "preuve": S}),
+              "stack_valeur": [S], "bundle": (dict, NUL), "garantie": S,
+              "urgence_reelle": ("aucune", {"type": S, "preuve": S}),
+              "couts": {"cout_livre": N, "frais_variables_ht": N, "cogs_source": S}, "marge_nette_pct": N,
+              "variantes_ab": [dict],
+              "produits": [{"handle": S, "titre_provisoire": S, "prix_ttc": N,
+                            "variantes": [{"titre": S, "prix_ttc": N, "sku?": S}], "stock_initial?": int}]},
+    "copy": {"charte": {"registre": S, "tu_vous": S, "mots_signature": [S], "mots_bannis": [S], "budget_puce?": int},
+             "produits": [{"handle": S, "titre": S, "h1": S, "accroche": S, "benefices": [S], "recevez": [S],
+                           "description_html": S, "faq": [{"q": S, "r": S}],
+                           "specs": [{"cle": S, "valeur": S, "source": S}],
+                           "seo": {"title": S, "description": S}, "alt": [S], "brief_applique": S}],
+             "hero": {"headline": S, "subheadline": S, "cta": S, "brief_applique": S},
+             "pages": {"livraison": S, "retours": S, "a_propos": S}, "sources": {"fournisseur": S}},
+    "images": {"produit": S, "concurrent": {"domaine": S, "galerie_n": int}, "nombre_vise": int,
+               "images": [{"n": int, "fichier": S, "role": ROLES, "fil_chatgpt": (S, NUL), "refs": [S],
+                           "md5": (S, NUL), "halal": {"femme": B, "logo_concurrent": B, "texte": B},
+                           "dimensions": [int], "etat": ETATS}]},
+    "brouillon": {"store": S, "etat_lu": {"mot_de_passe": B, "theme_role": B, "actifs": B},
+                  "ecritures": [{"quoi": S, "handle": S, "resultat": S, "le": S}], "refus": [S],
+                  "sauvegarde": (S, NUL)},
+}
+
+
+def chemin(niche_dir: Path, metier: str, handle: str | None = None) -> Path:
+    if metier == "images":
+        if not handle:
+            raise ValueError("images demande un handle")
+        return Path(niche_dir) / f"images-{handle}.json"
+    return Path(niche_dir) / f"{metier}.json"
+
+
+def _ok(v, o) -> bool:
+    """Une option de schéma : type, objet/liste imbriqué, ou littéral (False, "aucune", valeur d'enum)."""
+    if isinstance(o, (dict, list)):
+        return not _check(v, o, "", [])
+    if isinstance(o, type):
+        return isinstance(v, o) and (o is bool or not isinstance(v, bool))  # bool est un int en Python
+    return v is o if isinstance(o, bool) else v == o
+
+
+def _check(v, spec, path: str, out: list) -> list:
+    ici = path.rstrip(".") or "racine"
+    if isinstance(spec, dict):
+        if not isinstance(v, dict):
+            out.append(f"{ici} : objet attendu")
+            return out
+        for k, s in spec.items():
+            clef = k.rstrip("?")
+            if v.get(clef) is None:
+                if not k.endswith("?") and not (isinstance(s, tuple) and NUL in s):
+                    out.append(f"{path}{clef} : clé obligatoire absente")
+            else:
+                _check(v[clef], s, f"{path}{clef}.", out)
+    elif isinstance(spec, list):
+        if not isinstance(v, list):
+            out.append(f"{ici} : liste attendue")
+            return out
+        for i, x in enumerate(v):
+            _check(x, spec[0], f"{path}{i}.", out)
+    elif not any(_ok(v, o) for o in (spec if isinstance(spec, tuple) else (spec,))):
+        out.append(f"{ici} : valeur invalide ({v!r})")
+    return out
+
+
+def _norm(t: str) -> str:
+    return re.sub(r"\s+", "", t.replace(",", ".")).casefold()
+
+
+def _lire(p: Path):
+    try:
+        return json.loads(p.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
+
+
+def _textes_copy(p: dict) -> list[str]:
+    t = [p.get(k, "") for k in ("titre", "h1", "accroche", "description_html")]
+    t += p.get("benefices", []) + p.get("recevez", []) + p.get("alt", [])
+    t += [x for f in p.get("faq", []) for x in (f.get("q", ""), f.get("r", ""))]
+    t += [x for s in p.get("specs", []) for x in (s.get("cle", ""), s.get("valeur", ""))]
+    t += list((p.get("seo") or {}).values())
+    return [x for x in t if isinstance(x, str)]
+
+
+def _nombres_offre(offre: dict) -> set:
+    ok = set()
+
+    def parcourir(v):
+        if isinstance(v, bool):
+            return
+        if isinstance(v, (int, float)):
+            for f in {str(v), str(int(v)) if float(v).is_integer() else str(v)}:
+                ok.add(_norm(f + "€"))
+        elif isinstance(v, str):
+            ok.update(_norm(n) for n in regles_copy.nombres_avec_unite(v))
+        elif isinstance(v, dict):
+            [parcourir(x) for x in v.values()]
+        elif isinstance(v, list):
+            [parcourir(x) for x in v]
+    parcourir(offre)
+    return ok
+
+
+def _regles(metier: str, d: dict, niche_dir: Path | None, aujourdhui: date) -> tuple[list, list]:
+    f, a = [], []
+    voisin = (lambda nom: _lire(Path(niche_dir) / nom)) if niche_dir else (lambda nom: None)
+
+    if metier == "persona":
+        seuil = (d.get("params") or {}).get("seuil_verbatims", 30)
+        if d["verbatims"]["total"] < seuil:
+            f.append(f"verbatims.total {d['verbatims']['total']} < {seuil}")
+        n1 = sum(1 for x in d["douleurs"] if x["rang"] == 1)
+        if n1 != 1:
+            f.append(f"{n1} douleurs de rang 1, une seule attendue")
+
+    elif metier == "angles":
+        if len(d["secondaires"]) != 2:
+            f.append(f"secondaires : {len(d['secondaires'])} au lieu de 2")
+        persona = voisin("persona.json")
+        if persona is None:
+            a.append("persona.json absent, douleur non recoupée")
+        elif d["principal"]["douleur"] not in [x.get("texte") for x in persona.get("douleurs", [])]:
+            f.append("principal.douleur absente de persona.json douleurs[].texte")
+
+    elif metier == "offre":
+        pb = d["prix_barre_justifie"]
+        if pb is True:
+            f.append("prix_barre_justifie : true interdit, false ou {prix, pratique_depuis, preuve}")
+        elif isinstance(pb, dict):
+            try:
+                depuis = datetime.strptime(pb["pratique_depuis"], "%Y-%m-%d").date()
+                if depuis > aujourdhui - timedelta(days=30):
+                    f.append(f"prix barré pratiqué depuis {pb['pratique_depuis']} : moins de 30 j")
+            except ValueError:
+                f.append("prix_barre_justifie.pratique_depuis : date AAAA-MM-JJ attendue")
+            if not pb["preuve"].strip():
+                f.append("prix_barre_justifie.preuve vide")
+        u = d["urgence_reelle"]
+        if u != "aucune" and not (isinstance(u, dict) and u["type"] in URGENCES_LICITES and u["preuve"].strip()):
+            f.append(f"urgence_reelle : \"aucune\" ou {{type dans {'|'.join(URGENCES_LICITES)}, preuve}}")
+        if not d["produits"]:
+            f.append("produits[] vide")
+        vus = set()
+        for p in d["produits"]:
+            if not SLUG.match(p["handle"]) or p["handle"] in vus:
+                f.append(f"handle {p['handle']!r} : slug invalide ou en double")
+            vus.add(p["handle"])
+            if not p["variantes"] or any(v["prix_ttc"] <= 0 for v in p["variantes"]):
+                f.append(f"produit {p['handle']} : variantes[] vide ou prix_ttc <= 0")
+        pv = d["prix_ttc"] / 1.2
+        marge = (pv - d["couts"]["cout_livre"] - d["couts"]["frais_variables_ht"]) / pv * 100
+        if abs(marge - d["marge_nette_pct"]) > 1:
+            f.append(f"marge_nette_pct {d['marge_nette_pct']} recalculée {marge:.1f}")
+
+    elif metier == "copy":
+        budget = d["charte"].get("budget_puce") or 42
+        bannis = d["charte"]["mots_bannis"]
+        offre = voisin("offre.json")
+        handles = {p["handle"] for p in (offre or {}).get("produits", [])}
+        if offre is None and niche_dir:
+            a.append("offre.json absent, handles et nombres non recoupés")
+        textes_hero = list(d["hero"].values()) + list(d["pages"].values())
+        for t in textes_hero:
+            _texte_client(t, "hero/pages", bannis, f)
+        if not d["hero"]["brief_applique"].strip():
+            f.append("hero : brief_applique vide")
+        autorises = BLANCHE | (_nombres_offre(offre) if offre else set())
+        for t in textes_hero:
+            _nombres(t, autorises, "hero/pages", f)
+        for p in d["produits"]:
+            h = p["handle"]
+            if offre is not None and h not in handles:
+                f.append(f"{h} : handle absent de offre.json produits[]")
+            if not p["brief_applique"].strip():
+                f.append(f"{h} : brief_applique vide")
+            for b in p["benefices"]:
+                if "\n" in b or len(b) > budget:
+                    f.append(f"{h} : bénéfice {b!r} sur plusieurs lignes ou > {budget} car.")
+            if len(p["seo"]["title"]) > 70 or len(p["seo"]["description"]) > 160:
+                f.append(f"{h} : seo.title <= 70 et seo.description <= 160")
+            plat = [unicodedata.normalize("NFD", x["q"]).casefold() for x in p["faq"]]
+            for mot in ("livraison", "retour"):
+                if not any(mot in q for q in plat):
+                    f.append(f"{h} : faq sans question sur {'la livraison' if mot == 'livraison' else 'les retours'}")
+            for s in p["specs"]:
+                if not s["source"].strip():
+                    f.append(f"{h} : specs {s['cle']!r} sans source")
+            textes = _textes_copy(p)
+            for t in textes:
+                _texte_client(t, h, bannis, f)
+            if niche_dir:
+                fiche = Path(niche_dir) / f"fournisseur-{h}.md"
+                if not fiche.is_file():
+                    f.append(f"{h} : fournisseur-{h}.md absent")
+                    continue
+                ok = autorises | {_norm(n) for n in regles_copy.nombres_avec_unite(fiche.read_text(encoding="utf-8"))}
+                for t in textes:
+                    _nombres(t, ok, h, f)
+
+    elif metier == "images":
+        if d["nombre_vise"] > 10:
+            f.append(f"nombre_vise {d['nombre_vise']} > 10")
+        vus = set()
+        for im in d["images"]:
+            n = f"image {im['n']}"
+            if niche_dir and im["etat"] != "manquante" and not (Path(niche_dir) / im["fichier"]).is_file():
+                f.append(f"{n} : fichier {im['fichier']} absent alors que etat = {im['etat']}")
+            if im["md5"]:
+                if im["md5"] in vus:
+                    f.append(f"{n} : md5 en double")
+                vus.add(im["md5"])
+            if im["halal"]["femme"]:
+                f.append(f"{n} : halal.femme vrai (veto)")
+            if im["halal"]["logo_concurrent"]:
+                f.append(f"{n} : halal.logo_concurrent vrai")
+            if im["halal"]["texte"]:
+                a.append(f"{n} : texte dans l'image")
+        manque = sum(1 for im in d["images"] if im["etat"] != "ok")
+        if manque:
+            a.append(f"{len(d['images']) - manque} sur {d['nombre_vise']} images prêtes, {manque} à produire")
+
+    elif metier == "brouillon":
+        for k, v in d["etat_lu"].items():
+            if v is not True:
+                f.append(f"etat_lu.{k} faux : l'état doit être lu avant toute écriture")
+        if d["refus"]:
+            a.append(f"{len(d['refus'])} refus : {'; '.join(d['refus'])}")
+    return f, a
+
+
+def _texte_client(t: str, ident: str, bannis, f: list):
+    if regles_copy.est_code(t):
+        f.append(f"{ident} : code dans un texte client ({t[:30]!r})")
+    for nom in regles_copy.fautes(t, bannis):
+        f.append(f"{ident} : {nom} ({t[:40]!r})")
+
+
+def _nombres(t: str, autorises: set, ident: str, f: list):
+    for n in regles_copy.nombres_avec_unite(t):
+        if _norm(n) not in autorises:
+            f.append(f"{ident} : nombre {n!r} absent de la fiche fournisseur et de offre.json")
+
+
+def verifier_donnees(metier: str, d: dict, niche_dir: Path | None = None, aujourdhui: date | None = None) -> tuple[list[str], list[str]]:
+    if metier not in METIERS:
+        return [f"faute: {metier} : métier inconnu"], []
+    if not isinstance(d, dict):
+        return [f"faute: {metier} : objet JSON attendu"], []
+    brut = []
+    if d.get("schema") != 1:
+        brut.append("schema : 1 attendu")
+    _check(d, SCHEMAS[metier], "", brut)
+    if brut:  # sans schéma valide, les règles de cohérence liraient des clés absentes
+        return [f"faute: {metier} : {x}" for x in brut], []
+    f, a = _regles(metier, d, niche_dir, aujourdhui or date.today())
+    return [f"faute: {metier} : {x}" for x in f], [f"avertissement: {metier} : {x}" for x in a]
+
+
+def verifier(niche_dir: Path, metier: str, handle: str | None = None) -> tuple[list[str], list[str]]:
+    try:
+        p = chemin(niche_dir, metier, handle)
+    except ValueError as e:
+        return [f"faute: {metier} : {e}"], []
+    if not p.is_file():
+        return [f"faute: {metier} : {p.name} absent"], []
+    d = _lire(p)
+    if d is None:
+        return [f"faute: {metier} : {p.name} illisible (JSON invalide)"], []
+    return verifier_donnees(metier, d, Path(niche_dir))
+
+
+def main(argv=None) -> int:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("metier", choices=METIERS)
+    ap.add_argument("niche", type=Path)
+    ap.add_argument("--handle")
+    a = ap.parse_args(argv)
+    f, av = verifier(a.niche, a.metier, a.handle)
+    if f or av:
+        print("\n".join(f + av))
+    return 1 if f else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
