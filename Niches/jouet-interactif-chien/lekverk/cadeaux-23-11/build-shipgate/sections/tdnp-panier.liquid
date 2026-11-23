@@ -43,10 +43,13 @@
       <div class="tdnp-tp-tete">
         <p class="tdnp-tp-titre" id="tdnp-tp-titre">Votre panier{%- if nb_articles > 0 -%}<span class="tdnp-tp-nb">{{ nb_articles }}</span>{%- endif -%}</p>
       </div>
+      {%- comment -%} Image du haut du panier masquée le 23/11 (Raji) : « 10 000+ clients satisfaits » et « Support 24/7 » non vrais, et elle repoussait le bouton de paiement. Case « Afficher l'image » pour la remettre. {%- endcomment -%}
+      {%- if section.settings.afficher_bandeau -%}
       {%- if section.settings.bandeau != blank -%}
-        <div class="tdnp-tp-bandeau">{{ section.settings.bandeau | image_url: width: 900 | image_tag: alt: section.settings.bandeau_alt, loading: 'lazy', widths: '450,900', sizes: '420px' }}</div>
-      {%- else -%}
-        <div class="tdnp-tp-bandeau"><img src="{{ 'tdnp-bandeau.webp' | asset_url }}" alt="{{ section.settings.bandeau_alt | escape }}" width="1100" height="361" loading="lazy"></div>
+          <div class="tdnp-tp-bandeau">{{ section.settings.bandeau | image_url: width: 900 | image_tag: alt: section.settings.bandeau_alt, loading: 'lazy', widths: '450,900', sizes: '420px' }}</div>
+        {%- else -%}
+          <div class="tdnp-tp-bandeau"><img src="{{ 'tdnp-bandeau.webp' | asset_url }}" alt="{{ section.settings.bandeau_alt | escape }}" width="1100" height="361" loading="lazy"></div>
+        {%- endif -%}
       {%- endif -%}
 
       {%- if cart.item_count == 0 -%}
@@ -88,6 +91,7 @@
 {
   "name": "Panier latéral Tildane",
   "settings": [
+    { "type": "checkbox", "id": "afficher_bandeau", "label": "Afficher l'image en haut du panier", "default": false },
     { "type": "image_picker", "id": "bandeau", "label": "Image en haut du panier (vide = image fournie le 17/11)" },
     { "type": "text", "id": "bandeau_alt", "label": "Texte alternatif de l'image", "default": "Tildane : garantie 30 jours, paiement sécurisé" },
     { "type": "url", "id": "lien_vide", "label": "Lien du bouton quand le panier est vide" }
