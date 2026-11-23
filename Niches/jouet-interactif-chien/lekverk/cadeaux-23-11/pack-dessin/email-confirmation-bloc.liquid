@@ -1,0 +1,34 @@
+{%- comment -%} Tildane : pack de dessin offert (produit numérique, 23/11). Bouton de téléchargement, seulement si la commande contient le cadeau. {%- endcomment -%}
+{%- assign tdn_pack_dessin = false -%}
+{%- for line in line_items -%}
+  {%- if line.product_id == 16262730416472 or line.variant_id == 59216873488728 or line.title contains 'Pack de dessin' -%}{%- assign tdn_pack_dessin = true -%}{%- endif -%}
+{%- endfor -%}
+{%- if tdn_pack_dessin -%}
+<table class="row section">
+  <tr>
+    <td class="section__cell">
+      <center>
+        <table class="container">
+          <tr>
+            <td>
+              <h3>Votre pack de dessin offert est prêt</h3>
+              <p>10 coloriages à imprimer en A4. Téléchargez-le dès maintenant et imprimez-le autant de fois que vous le souhaitez.</p>
+              <table class="row actions">
+                <tr>
+                  <td class="actions__cell">
+                    <table class="button main-action-cell">
+                      <tr>
+                        <td class="button__cell"><a href="https://cdn.shopify.com/s/files/1/1026/2849/1608/files/Pack-de-dessin-Tildane.pdf?v=1795470312" class="button__text">Télécharger le pack de dessin</a></td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </center>
+    </td>
+  </tr>
+</table>
+{%- endif -%}
