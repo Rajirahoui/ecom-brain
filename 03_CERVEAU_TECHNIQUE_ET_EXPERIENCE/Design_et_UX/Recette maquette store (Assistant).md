@@ -21,7 +21,9 @@ tags: [ecom, design, maquette, cortex, recette]
 |---|---|---|
 | BRIEF NICHE | `Niches/<niche>/BRIEF NICHE.md` : § 0 marque et voix, `direction_art`, offre | nom, voix, couleurs, ambiance, prix |
 | Design tokens | [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Design_et_UX/Design tokens]] | couleurs, typo, espacements, rayons |
-| Blueprint | `Niches/<niche>/Blueprint store.md` § 2 à 5 et 7 (pages, produit, home, collections, plan images) | l'ordre des sections de chaque page |
+| Blueprint | `Niches/<niche>/Blueprint store.md` § 2 à 5 et 7 (pages, produit, home, collections, plan images) ; absent : voir ci-dessous | l'ordre des sections de chaque page |
+
+**Blueprint absent** (aucune niche n'en a encore) : pas d'arrêt. Dériver les pages de [[03_CERVEAU_TECHNIQUE_ET_EXPERIENCE/Blueprint store (template)]] § 2 à 5 et 7, remplies avec le BRIEF. Ne rien écrire dans un fichier Blueprint, et dire dans le résumé final qu'on a travaillé depuis le gabarit.
 
 Si un correctif de Raji est donné dans la consigne : partir de `Niches/<niche>/maquette/v<base>/`, le copier dans le nouveau dossier, ne pas y toucher.
 
@@ -37,7 +39,7 @@ Modèle : `Niches/doudou-peluche/build-theme/maquette-v2/` (une page et sa page 
 | panier | `Panier.dc.html` | `PanierMobile.dc.html` |
 | contenu | `Contenu.dc.html` | `ContenuMobile.dc.html` |
 
-- La page `Mobile` est une simple enveloppe : un `<dc-import name="Accueil" hint-size="100%,<hauteur>px">` dans un canvas de 390 px. Elle ne duplique pas le contenu : la mise en page mobile de la page s'obtient par ses `@media`.
+- La page `Mobile` copie le modèle `AccueilV2Mobile.dc.html` à l'identique : `<script src="./support.js">`, un `<div>` contenant `<dc-import name="Accueil" hint-size="100%,<hauteur>px">`, puis le bloc `<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":<hauteur>}}'>` avec son stub `class Component extends DCLogic { renderVals() { return {}; } }`. Elle ne duplique pas le contenu : la mise en page mobile vient des `@media` de la page. `<hauteur>` : la hauteur rendue de la page ordinateur, ou une grande valeur ; `capturer` mesure lui-même la vraie hauteur.
 - Le runtime (`support.js`) est copié par `maquette_store.py` lui-même : ne rien copier à la main.
 - Trafic mobile à 80 % : dessiner le téléphone avec le même soin que l'ordinateur (390 px).
 
