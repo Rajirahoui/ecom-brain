@@ -24,9 +24,11 @@ Toutes les commandes se lancent depuis la racine du vault, avec `PYTHONIOENCODIN
 5. **Produits** : `python _Scripts/tb_blog.py produits <collection>` puis 1 ou 2 produits ACTIFS. Les cotes se lisent dans la fiche du produit, jamais inventées. Pas de prix dans l'article : il change avec le lot.
 6. **Écrire** `blog/articles/<date>-<handle>/corps.html` et `article.json` (n, title, handle, summary, seo_title < 60 car., seo_description 140-160 car., image_alt, tags). Modèle : l'article du 2026-11-23.
    - Intro de 80 mots au plus, réponse dès la 1re phrase, lien principal dans l'intro (accueil avec l'ancre « tabouret de bar », sinon `/collections/<lien>`).
-   - Bloc `tb-produits` juste après l'intro, boutons = liens, images non cliquables. 3 liens au total.
+   - Bloc `tb-produits` juste après l'intro, **image, nom et bouton seulement, aucune description** (Raji, 23/11) :
+     `<div class="tb-produits"><div class="tb-produit"><img src=… alt=… loading="lazy"><p class="tb-produit-nom">Nom</p><a class="tb-produit-btn" href="/products/…">Voir le tabouret …</a></div>…</div>`. Images non cliquables. 3 liens au total.
+   - **Aucun style en ligne** : la DA (polices, couleurs, tailles) vient du thème, `assets/tb-blog.css`. Le lint le refuse.
    - Environ 6 H2, 2 H3 chacun, « tabouret de bar » dans chaque Hn, sans commencer tous les H2 par le mot-clé suivi de deux-points.
-   - Encadré « Conseil » (bordure `#281C12`, fond `#F3EFEB`), un tableau si utile, FAQ de 5 questions en H3 + JSON-LD FAQPage identique.
+   - Encadré « Conseil » (`<blockquote><p><strong>Conseil :</strong> …</p></blockquote>`), un tableau si utile, FAQ de 5 questions en H3 + JSON-LD FAQPage identique.
    - 8 `<strong>` au moins, utiles au SEO. Ni tiret long, ni `**`, ni bloc Sources.
 6 bis. **Copywriting exceptionnel** (Raji, 23/11 : « beau à lire, bien à lire ») : skill `copywriting` avant d'écrire. Partir des mots et des scènes des clients (`Persona et verbatims`), phrases courtes et longues en alternance, une idée par section, du concret (genoux qui cognent, jambes qui pendent) plutôt que des adjectifs, aucun chiffre inventé. Puis `python .claude/skills/copy-qa-voice/scripts/voice-lint.py <texte>` (texte sans balises) : 0 signal.
 7. **Contrôle** : `python _Scripts/tb_blog.py lint <dossier>` jusqu'à `ok: true`.

@@ -41,7 +41,7 @@ def test_publie_aujourdhui_faux_si_hier_ou_brouillon():
 
 
 BON = """<p>Pour un plan de 90 cm, prenez un <strong>tabouret de bar</strong> de 65 cm d'assise. <a href="/">tabouret de bar</a></p>
-<div class="tb-produits"><div class="tb-produit"><a href="/products/a">Voir</a></div></div>
+<div class="tb-produits"><div class="tb-produit"><p class="tb-produit-nom">A</p><a class="tb-produit-btn" href="/products/a">Voir</a></div></div>
 <h2>La hauteur du tabouret de bar selon le plan</h2><p><strong>a</strong> <strong>b</strong> <strong>c</strong></p>
 <h3>Un tabouret de bar pour un îlot de 90 cm</h3><p><strong>d</strong> <strong>e</strong> <strong>f</strong> <strong>g</strong></p>
 <h2>Questions fréquentes sur le tabouret de bar</h2>
@@ -88,8 +88,8 @@ def test_lint_refuse_bloc_sources():
 
 
 def test_lint_exige_produits_avant_le_premier_h2():
-    html = BON.replace('<div class="tb-produits"><div class="tb-produit"><a href="/products/a">Voir</a></div></div>\n', "")
-    html = html.replace("<h2>Questions", '<div class="tb-produits"><div class="tb-produit"><a href="/products/a">Voir</a></div></div><h2>Questions')
+    bloc = '<div class="tb-produits"><div class="tb-produit"><p class="tb-produit-nom">A</p><a class="tb-produit-btn" href="/products/a">Voir</a></div></div>'
+    html = BON.replace(bloc + "\n", "").replace("<h2>Questions", bloc + "<h2>Questions")
     assert any("produit" in e for e in b.lint(html, "Quelle hauteur de tabouret de bar choisir ?"))
 
 
@@ -121,3 +121,13 @@ def test_prep_devinettes_masque_tabouret_et_bar(tmp_path):
     t = (tmp_path / "blog" / "00-intro.txt").read_text(encoding="utf-8")
     assert "███" in t and "tabouret" not in t.split('"""')[1].lower()
     assert (tmp_path / "blog" / "mots.json").exists()
+
+
+def test_lint_refuse_les_styles_en_ligne():
+    html = BON.replace("<p>Oui.</p>", '<p style="color:red">Oui.</p>')
+    assert any("style" in e for e in b.lint(html, "Quelle hauteur de tabouret de bar choisir ?"))
+
+
+def test_lint_refuse_une_description_sous_le_produit():
+    html = BON.replace('<p class="tb-produit-nom">A</p>', '<p class="tb-produit-nom">A</p><p>Assise à 65 cm.</p>')
+    assert any("description" in e for e in b.lint(html, "Quelle hauteur de tabouret de bar choisir ?"))

@@ -1,0 +1,30 @@
+{%- comment -%}
+  Liste des articles du blog dans la DA de la boutique (demande de Raji du 2026-11-23). Styles : assets/tb-blog.css.
+{%- endcomment -%}
+{%- paginate blog.articles by 12 -%}
+  <section class="tb-blog">
+    <h1 class="tb-blog-titre">Le blog du tabouret de bar</h1>
+    <p class="tb-blog-intro">Hauteur, matières, entretien : nos guides pour bien choisir votre tabouret de bar, et le garder longtemps.</p>
+    <div class="tb-blog-grille">
+      {%- for a in blog.articles -%}
+        <a class="tb-blog-carte" href="{{ a.url }}">
+          {%- if a.image -%}
+            <span class="tb-blog-carte-img">
+              {{ a.image | image_url: width: 900 | image_tag: loading: 'lazy', widths: '400, 600, 900', sizes: '(min-width: 990px) 33vw, (min-width: 600px) 50vw, 100vw', alt: a.image.alt }}
+            </span>
+          {%- endif -%}
+          <span class="tb-blog-carte-date">{{ a.published_at | date: '%d/%m/%Y' }}</span>
+          <h2 class="tb-blog-carte-titre">{{ a.title }}</h2>
+          {%- if a.excerpt != blank -%}<p class="tb-blog-carte-resume">{{ a.excerpt | strip_html | truncate: 150 }}</p>{%- endif -%}
+          <span class="tb-blog-carte-lire">Lire le guide</span>
+        </a>
+      {%- else -%}
+        <p>Les premiers guides arrivent bientôt.</p>
+      {%- endfor -%}
+    </div>
+    {%- if paginate.pages > 1 -%}<nav class="tb-blog-pages">{{ paginate | default_pagination }}</nav>{%- endif -%}
+  </section>
+{%- endpaginate -%}
+{% schema %}
+{ "name": "Blog (maquette)", "settings": [] }
+{% endschema %}

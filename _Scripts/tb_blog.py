@@ -82,6 +82,11 @@ def lint(html: str, titre: str) -> list[str]:
         err.append("tiret long interdit")
     if "**" in visible:
         err.append("markdown ** dans le HTML")
+    if re.search(r"\sstyle=", visible, re.I):
+        err.append("style en ligne interdit : la DA vient du thème (assets/tb-blog.css)")
+    for carte in re.findall(r'<div class="tb-produit">(.*?)</div>', visible, re.S):
+        if re.search(r"<p(?![^>]*tb-produit-nom)", carte):
+            err.append("description sous un produit : image, nom et bouton seulement (Raji, 23/11)")
     if len(re.findall(r"<strong>", visible, re.I)) < 8:
         err.append("trop peu de <strong> (8 au moins)")
     # produits : 1 ou 2, juste après l'intro (avant le premier h2)

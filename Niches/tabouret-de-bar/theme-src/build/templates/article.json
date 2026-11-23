@@ -1,0 +1,12 @@
+{
+  "layout": "tb",
+  "sections": {
+    "main": {
+      "type": "tb-article",
+      "settings": {}
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

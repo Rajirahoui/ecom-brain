@@ -1,0 +1,82 @@
+/* Blog et articles dans la DA de la boutique (Raji, 2026-11-23).
+   Polices et couleurs : variables de tb-tokens et tb-pavane (--titre Tenor Sans, --texte DM Sans,
+   --noir #281C12, --creme #F3EFEB, --gris #78706A, --trait #CFC8C4, --clair #FAF9F7). */
+
+/* ---- Article ---- */
+.tb .tb-article{max-width:760px;margin:0 auto;padding:40px 20px 72px}
+.tb .tb-article-fil{text-align:center;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gris);margin-bottom:14px}
+.tb .tb-article-fil a{color:var(--gris);text-decoration:none}
+.tb .tb-article-fil a:hover{color:var(--noir)}
+.tb .tb-article-titre{font-family:var(--titre);font-weight:400;font-size:32px;line-height:1.2;letter-spacing:.3px;text-align:center;color:var(--noir);text-wrap:balance}
+.tb .tb-article-info{margin-top:12px;text-align:center;font-size:13px;color:var(--gris)}
+.tb .tb-article-image{margin:28px -20px 0}
+.tb .tb-article-image img{display:block;width:100%;height:auto}
+@media (min-width:1024px){.tb .tb-article-image{margin:36px -120px 0}}
+
+.tb .tb-article-corps{margin-top:36px;font-size:16px;line-height:1.75;color:#202020}
+.tb .tb-article-corps>*+*{margin-top:18px}
+.tb .tb-article-corps h2{font-family:var(--titre);font-weight:400;font-size:24px;line-height:1.3;color:var(--noir);margin-top:48px;text-wrap:balance}
+.tb .tb-article-corps h3{font-family:var(--texte);font-weight:600;font-size:17px;line-height:1.4;color:var(--noir);margin-top:28px}
+.tb .tb-article-corps h4{font-family:var(--texte);font-weight:600;font-size:15px;color:var(--noir);margin-top:20px}
+.tb .tb-article-corps h2+p,.tb .tb-article-corps h3+p,.tb .tb-article-corps h4+p{margin-top:8px}
+.tb .tb-article-corps h2+p>em:only-child{display:block;color:var(--gris)}
+.tb .tb-article-corps strong{font-weight:600;color:var(--noir)}
+.tb .tb-article-corps a{color:var(--noir);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.tb .tb-article-corps ul,.tb .tb-article-corps ol{padding-left:22px}
+.tb .tb-article-corps li+li{margin-top:6px}
+.tb .tb-article-corps img{max-width:100%;height:auto}
+
+/* Encadré « Conseil » */
+.tb .tb-article-corps blockquote{background:var(--creme);border-left:3px solid var(--noir);padding:16px 20px;border-radius:0 4px 4px 0}
+.tb .tb-article-corps blockquote p{margin:0}
+
+/* Tableau */
+.tb .tb-article-corps table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.45}
+.tb .tb-article-corps th{background:var(--noir);color:var(--blanc);font-weight:600;text-align:left;padding:10px 12px}
+.tb .tb-article-corps td{padding:10px 12px;border-bottom:1px solid var(--trait);vertical-align:top}
+.tb .tb-article-corps tbody tr:nth-child(even){background:var(--clair)}
+
+/* Produits mis en avant : image, nom, bouton (pas de description, Raji 23/11) */
+.tb .tb-article-corps .tb-produits{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:560px;margin:28px auto 0}
+.tb .tb-article-corps .tb-produits:has(>.tb-produit:only-child){grid-template-columns:minmax(0,340px);justify-content:center}
+.tb .tb-article-corps .tb-produit{display:flex;flex-direction:column;background:var(--clair);border:1px solid var(--trait);border-radius:4px;overflow:hidden}
+.tb .tb-article-corps .tb-produit img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover}
+.tb .tb-article-corps .tb-produit-nom{margin:12px 14px 0;font-size:15px;font-weight:600;line-height:1.35;color:var(--noir);flex-grow:1}
+.tb .tb-article-corps .tb-produit-btn{display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.25;padding:8px 12px;min-height:44px;margin:12px 14px 14px;border-radius:4px;background:var(--noir);color:var(--blanc);font-size:15px;font-weight:600;text-decoration:none;transition:background .2s}
+.tb .tb-article-corps .tb-produit-btn:hover{background:#000}
+
+.tb .tb-article-retour{margin-top:48px;text-align:center}
+
+@media (max-width:767px){
+  .tb .tb-article{padding:28px 16px 56px}
+  .tb .tb-article-titre{font-size:26px}
+  .tb .tb-article-image{margin:22px -16px 0}
+  .tb .tb-article-corps{margin-top:28px}
+  .tb .tb-article-corps h2{font-size:21px;margin-top:40px}
+  .tb .tb-article-corps h3{font-size:16px}
+  .tb .tb-article-corps table{display:block;overflow-x:auto;font-size:14px}
+  .tb .tb-article-corps .tb-produits{gap:10px}
+  .tb .tb-article-corps .tb-produit-nom{font-size:14px;margin:10px 10px 0}
+  .tb .tb-article-corps .tb-produit-btn{margin:10px;font-size:13px;min-height:40px;padding:8px}
+}
+
+/* ---- Liste du blog ---- */
+.tb .tb-blog{max-width:1200px;margin:0 auto;padding:44px 20px 72px}
+.tb .tb-blog-titre{font-family:var(--titre);font-weight:400;font-size:32px;line-height:1.2;text-align:center;color:var(--noir)}
+.tb .tb-blog-intro{max-width:620px;margin:12px auto 0;text-align:center;color:var(--gris)}
+.tb .tb-blog-grille{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 24px;margin-top:40px}
+.tb .tb-blog-carte{display:flex;flex-direction:column;color:var(--noir);text-decoration:none}
+.tb .tb-blog-carte-img{display:block;overflow:hidden;border-radius:4px;aspect-ratio:16/10;background:var(--creme)}
+.tb .tb-blog-carte-img img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s cubic-bezier(0,0,.3,1)}
+.tb .tb-blog-carte:hover .tb-blog-carte-img img{transform:scale(1.04)}
+.tb .tb-blog-carte-date{margin-top:14px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--gris)}
+.tb .tb-blog-carte-titre{margin-top:6px;font-family:var(--titre);font-weight:400;font-size:20px;line-height:1.3;text-wrap:balance}
+.tb .tb-blog-carte-resume{margin-top:8px;font-size:14px;line-height:1.55;color:var(--gris)}
+.tb .tb-blog-carte-lire{margin-top:12px;font-size:14px;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.tb .tb-blog-pages{margin-top:40px;text-align:center}
+@media (max-width:989px){.tb .tb-blog-grille{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:599px){
+  .tb .tb-blog{padding:28px 16px 56px}
+  .tb .tb-blog-titre{font-size:26px}
+  .tb .tb-blog-grille{grid-template-columns:1fr;gap:28px;margin-top:28px}
+}
