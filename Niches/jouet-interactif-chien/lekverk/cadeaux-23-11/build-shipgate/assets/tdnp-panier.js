@@ -124,10 +124,13 @@
     if (!cfg || !cfg.ardoise || !cfg.cadeaux) return null;
     var n = 0;
     cart.items.forEach(function (i) { if (i.product_id === cfg.ardoise) n += i.quantity; });
+    /* Offre cadeaux par client (23/11) : fin gardée par la fiche (sections/tdn-produit). Passée = plus aucun cadeau. */
+    var expire = false;
+    try { var finC = +localStorage.getItem('tdnCadeauxFin'); expire = !!finC && Date.now() >= finC; } catch (e) {}
     var maj = {}, change = false;
     cfg.cadeaux.forEach(function (c) {
       if (!c.v) return;
-      var voulu = n >= c.des ? 1 : 0;
+      var voulu = !expire && n >= c.des ? 1 : 0;
       var actuel = cart.items.reduce(function (s, i) { return i.variant_id === c.v ? s + i.quantity : s; }, 0);
       if (actuel !== voulu) { maj[c.v] = voulu; change = true; }
     });
@@ -309,6 +312,8 @@
   });
 
   /* Au chargement : remet les cadeaux d'accord avec le panier (panier ancien, page /cart, ajout venu d'ailleurs). */
+  /* Appelé par la fiche quand l'offre cadeaux du client tombe à zéro : retire les cadeaux du panier. */
+  window.tdnPanierSynchro = function () { synchroCadeaux(null).then(function (s) { if (s) appliquerSections(s); }); };
   if (window.tdnCadeaux && window.tdnCadeaux.nb > 0) synchroCadeaux(null).then(function (s) { if (s) appliquerSections(s); });
 
   document.addEventListener('keydown', function (e) {
