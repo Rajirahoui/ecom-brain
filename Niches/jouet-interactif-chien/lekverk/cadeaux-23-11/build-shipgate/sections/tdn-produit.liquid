@@ -59,7 +59,7 @@
       {%- form 'product', product, id: 'tdn-achat', class: 'tdn-form', data-tdn-form: '' -%}
         <input type="hidden" name="id" value="{{ v1.id }}" data-tdn-id>
         <input type="hidden" name="quantity" value="1" data-tdn-qte>
-        <div class="tdn-offre__tete"><strong>{{ s.offre_titre }}</strong><span>{{ s.offre_texte }}</span></div>
+        <div class="tdn-offre__tete"><strong>{{ s.offre_titre }}</strong><span>{{ s.offre_texte }}</span><p class="tdn-offre__fin" data-tdn-offre-fin hidden>L'offre se termine dans <em><b data-u="j">00</b>j <b data-u="h">00</b>h <b data-u="m">00</b>m <b data-u="s">00</b>s</em></p></div>
         <fieldset class="tdn-paliers">
           <legend class="visually-hidden">{{ s.offre_titre }}</legend>
           {%- for b in section.blocks -%}
@@ -229,6 +229,31 @@
     b.hidden = !((!d || t >= new Date(d + 'T00:00:00+01:00').getTime()) && (!f || t <= new Date(f + 'T23:59:59+01:00').getTime()));
   })();
 </script>
+<script>
+  /* Décompte de l'offre (23/11) : lit la MÊME date que la barre du haut (sections/tdn-decompte, attribut data-fin),
+     pour que les deux affichent toujours le même temps. Sans barre du haut (masquée ou finie), la ligne reste cachée. */
+  (function () {
+    var l = document.querySelector('[data-tdn-offre-fin]'), h = document.querySelector('[data-tdn-decompte]');
+    if (!l || !h || !h.dataset.fin) return;
+    var fin = new Date(h.dataset.fin).getTime(); if (isNaN(fin)) return;
+    var u = {}; l.querySelectorAll('[data-u]').forEach(function (e) { u[e.dataset.u] = e; });
+    var deux = function (n) { return (n < 10 ? '0' : '') + n; };
+    function tic() {
+      var r = Math.floor((fin - Date.now()) / 1000);
+      if (r <= 0) { l.hidden = true; clearInterval(i); return; }
+      u.j.textContent = deux(Math.floor(r / 86400)); u.h.textContent = deux(Math.floor(r % 86400 / 3600));
+      u.m.textContent = deux(Math.floor(r % 3600 / 60)); u.s.textContent = deux(r % 60);
+      l.hidden = false;
+    }
+    var i = setInterval(tic, 1000); tic();
+  })();
+</script>
+<style>
+  .tdn-offre__fin{display:flex;align-items:center;flex-wrap:wrap;gap:6px 8px;margin:10px 0 0;font-size:12.5px;line-height:1.3;font-weight:800;letter-spacing:.02em}
+  .tdn-offre__fin[hidden]{display:none}
+  .tdn-offre__fin em{font-style:normal;white-space:nowrap;font-size:11px;font-weight:700}
+  .tdn-offre__fin b{display:inline-block;min-width:25px;margin-left:2px;padding:2px 4px;border-radius:6px;background:var(--tdn-ink);color:#fff;font-size:12.5px;font-weight:800;text-align:center;font-variant-numeric:tabular-nums}
+</style>
 {% schema %}
 {
   "name": "Tildane · Fiche produit",
