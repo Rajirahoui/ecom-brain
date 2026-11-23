@@ -20,6 +20,19 @@
     </figure>
   {%- endif -%}
   <div class="tb-article-corps">{{ article.content }}</div>
+  {%- liquid
+    assign auteur = article.author | default: section.settings.nom
+    assign mots_nom = auteur | split: ' '
+  -%}
+  {%- comment -%} Encadré auteur (Raji, 2026-11-23) : nom de plume « Lucka Tart », bio modifiable dans l'éditeur du thème. {%- endcomment -%}
+  <aside class="tb-auteur" aria-label="L'auteur">
+    <span class="tb-auteur-avatar" aria-hidden="true">{% for m in mots_nom limit: 2 %}{{ m | slice: 0 | upcase }}{% endfor %}</span>
+    <div>
+      <p class="tb-auteur-qui">Écrit par</p>
+      <p class="tb-auteur-nom">{{ auteur }}</p>
+      <p class="tb-auteur-bio">{{ section.settings.bio }}</p>
+    </div>
+  </aside>
   <p class="tb-article-retour"><a class="btn btn-sec" href="{{ blog.url }}">Tous nos guides</a></p>
 </article>
 <script type="application/ld+json">
@@ -30,12 +43,18 @@
     "datePublished": {{ article.published_at | date: '%Y-%m-%dT%H:%M:%S%z' | json }},
     "dateModified": {{ article.updated_at | date: '%Y-%m-%dT%H:%M:%S%z' | json }},
     {%- if article.image -%}"image": {{ article.image | image_url: width: 1600 | prepend: 'https:' | json }},{%- endif -%}
-    "author": { "@type": "Organization", "name": {{ shop.name | json }} },
+    "author": { "@type": "Person", "name": {{ article.author | default: section.settings.nom | json }} },
     "publisher": { "@type": "Organization", "name": {{ shop.name | json }}{% if settings.logo != blank %}, "logo": { "@type": "ImageObject", "url": {{ settings.logo | image_url: width: 600 | prepend: 'https:' | json }} }{% endif %} },
     "mainEntityOfPage": {{ canonical_url | json }},
     "description": {{ article.excerpt_or_content | strip_html | truncate: 160 | json }}
   }
 </script>
 {% schema %}
-{ "name": "Article (maquette)", "settings": [] }
+{
+  "name": "Article (maquette)",
+  "settings": [
+    { "type": "text", "id": "nom", "label": "Nom de l'auteur (si l'article n'en a pas)", "default": "Lucka Tart" },
+    { "type": "textarea", "id": "bio", "label": "Bio de l'auteur", "default": "Lucka Tart signe les guides du Tabouret de Bar. Une question par article, celle que l'on se pose avant d'acheter, et une réponse chiffrée à partir des fiches de nos modèles." }
+  ]
+}
 {% endschema %}

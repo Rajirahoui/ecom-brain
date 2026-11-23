@@ -29,7 +29,7 @@ ICI = Path(__file__).resolve().parent
 BLOG_DIR = ICI.parent / "Niches" / "tabouret-de-bar" / "blog"
 FILE_PAA = BLOG_DIR / "file-paa.json"
 BLOG_ID = "gid://shopify/Blog/134567985477"  # blog « Actualités »
-AUTEUR = "Le Tabouret de Bar"
+AUTEUR = "Lucka Tart"  # nom de plume de Raji (2026-11-23), affiché dans l'encadré auteur
 DOMAINE = "https://le-tabouret-de-bar.com"
 
 # « tabouret de bar » accordé ou coupé : tabouret(s) [haut(s)] de bar.
