@@ -138,6 +138,22 @@
         <details><summary>{{ s.onglet_1 }}<span aria-hidden="true">+</span></summary><div>{% if s.onglet_1_texte != blank %}{{ s.onglet_1_texte }}{% else %}{{ product.description }}{% endif %}</div></details>
         <details><summary>{{ s.onglet_2 }}<span aria-hidden="true">+</span></summary><div>{{ s.onglet_2_texte }}</div></details>
       </div>
+      {%- comment -%} 3 avis qui lèvent les dernières hésitations (Raji 23/11) : blocs « Avis sous la fiche » de la section,
+        texte exact des avis clients. Mêmes carrés verts que sous le titre. {%- endcomment -%}
+      {%- assign tdn_avis = section.blocks | where: 'type', 'avis_fiche' -%}
+      {%- if tdn_avis.size > 0 -%}
+        <div class="tdn-mini-avis">
+          {%- if s.avis_fiche_titre != blank -%}<p class="tdn-mini-avis__titre">{{ s.avis_fiche_titre }}</p>{%- endif -%}
+          {%- for b in tdn_avis -%}
+            <figure class="tdn-mini-avis__carte" {{ b.shopify_attributes }}>
+              <span class="tdn-note__etoiles" role="img" aria-label="5 étoiles sur 5"><svg viewBox="0 0 20 20"><rect width="20" height="20" fill="currentColor"/><path d="M10 3.2l2 4.6 5 .4-3.8 3.3 1.2 4.9L10 13.8l-4.4 2.6 1.2-4.9L3 8.2l5-.4z" fill="#fff"/></svg><svg viewBox="0 0 20 20"><rect width="20" height="20" fill="currentColor"/><path d="M10 3.2l2 4.6 5 .4-3.8 3.3 1.2 4.9L10 13.8l-4.4 2.6 1.2-4.9L3 8.2l5-.4z" fill="#fff"/></svg><svg viewBox="0 0 20 20"><rect width="20" height="20" fill="currentColor"/><path d="M10 3.2l2 4.6 5 .4-3.8 3.3 1.2 4.9L10 13.8l-4.4 2.6 1.2-4.9L3 8.2l5-.4z" fill="#fff"/></svg><svg viewBox="0 0 20 20"><rect width="20" height="20" fill="currentColor"/><path d="M10 3.2l2 4.6 5 .4-3.8 3.3 1.2 4.9L10 13.8l-4.4 2.6 1.2-4.9L3 8.2l5-.4z" fill="#fff"/></svg><svg viewBox="0 0 20 20"><rect width="20" height="20" fill="currentColor"/><path d="M10 3.2l2 4.6 5 .4-3.8 3.3 1.2 4.9L10 13.8l-4.4 2.6 1.2-4.9L3 8.2l5-.4z" fill="#fff"/></svg></span>
+              {%- if b.settings.titre != blank -%}<strong>{{ b.settings.titre }}</strong>{%- endif -%}
+              <blockquote>{{ b.settings.texte }}</blockquote>
+              {%- if b.settings.auteur != blank -%}<figcaption>{{ b.settings.auteur }}</figcaption>{%- endif -%}
+            </figure>
+          {%- endfor -%}
+        </div>
+      {%- endif -%}
     </div>
   </div>
 </section>
@@ -217,6 +233,13 @@
   .tdn-pdp .tdn-info h1{font-size:clamp(28px,3vw,38px);line-height:1.08}
   @media (max-width:749px){.tdn-pdp .tdn-info h1{font-size:28px}.tdn-note{font-size:15px}.tdn-note__etoiles svg{width:20px;height:20px}}
   .tdn-note__txt{display:inline-flex;align-items:center;gap:6px}
+  .tdn-mini-avis{display:grid;gap:10px;margin:18px 0 0}
+  .tdn-mini-avis__titre{margin:0 0 2px;font-size:17px;font-weight:900;letter-spacing:-.01em}
+  .tdn-mini-avis__carte{display:grid;gap:7px;margin:0;padding:14px 16px;border:1px solid var(--tdn-trait);border-radius:16px;background:#FFFDF8}
+  .tdn-mini-avis__carte .tdn-note__etoiles svg{width:18px;height:18px}
+  .tdn-mini-avis__carte strong{font-size:14.5px;font-weight:800;line-height:1.3}
+  .tdn-mini-avis__carte blockquote{margin:0;font-size:14px;line-height:1.5;color:#2b2b2b}
+  .tdn-mini-avis__carte figcaption{font-size:12px;font-weight:700;color:#5F574C}
   .tdn-note__txt strong{font-weight:700}
   .tdn-note__txt i{font-style:normal}
   .tdn-note__txt>span{text-decoration:underline;text-underline-offset:3px}
@@ -311,6 +334,7 @@
     { "type": "text", "id": "noel_fin", "label": "Urgence Noël : dernier jour affiché (AAAA-MM-JJ)", "info": "La phrase disparaît seule le lendemain." },
     { "type": "text", "id": "bouton", "label": "Bouton", "default": "Ajouter au panier" },
     { "type": "text", "id": "paiement_texte", "label": "Texte au-dessus des moyens de paiement" },
+    { "type": "text", "id": "avis_fiche_titre", "label": "Avis sous les onglets : titre (vide = aucun)", "default": "Ce qu'ils en disent" },
     { "type": "text", "id": "onglet_1", "label": "Onglet 1 : titre" },
     { "type": "richtext", "id": "onglet_1_texte", "label": "Onglet 1 : texte (vide = description du produit)" },
     { "type": "text", "id": "onglet_2", "label": "Onglet 2 : titre" },
@@ -324,6 +348,11 @@
       { "type": "text", "id": "sous_titre", "label": "Sous-titre" },
       { "type": "number", "id": "remise", "label": "Remise de lot en % (0 = aucune ; doit exister au paiement)", "default": 0 },
       { "type": "number", "id": "remise_fixe", "label": "Remise de lot en euros (0 = aucune ; doit exister au paiement)", "default": 0 }
+    ] },
+    { "type": "avis_fiche", "name": "Avis sous la fiche", "settings": [
+      { "type": "text", "id": "titre", "label": "Titre de l'avis" },
+      { "type": "textarea", "id": "texte", "label": "Texte exact de l'avis" },
+      { "type": "text", "id": "auteur", "label": "Auteur (ex. U***r)" }
     ] }
   ]
 }

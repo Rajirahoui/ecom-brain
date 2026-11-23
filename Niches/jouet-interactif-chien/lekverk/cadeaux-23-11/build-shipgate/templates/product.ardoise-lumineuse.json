@@ -71,12 +71,39 @@
             "remise": 0,
             "remise_fixe": 79.7
           }
+        },
+        "fa1": {
+          "type": "avis_fiche",
+          "settings": {
+            "titre": "Absolument magnifique",
+            "texte": "Absolument magnifique, exactement comme annoncé. J'en achèterai plein d'autres.",
+            "auteur": "U***r"
+          }
+        },
+        "fa2": {
+          "type": "avis_fiche",
+          "settings": {
+            "titre": "Ma fille est ravie",
+            "texte": "Excellent 👌 Ma fille est ravie de son ardoise.",
+            "auteur": "j***r"
+          }
+        },
+        "fa3": {
+          "type": "avis_fiche",
+          "settings": {
+            "titre": "Qualité incroyable",
+            "texte": "Envoi rapide, très bon produit et qualité incroyable. Très content ! J'en recommanderai bientôt, c'est une bonne adresse pour les cadeaux.",
+            "auteur": "s***n"
+          }
         }
       },
       "block_order": [
         "b1",
         "b2",
-        "b3"
+        "b3",
+        "fa1",
+        "fa2",
+        "fa3"
       ]
     },
     "histoire": {
