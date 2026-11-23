@@ -1,0 +1,12 @@
+<div class="tdn tdn-puces">
+  <div class="tdn-shell tdn-puces__grille">
+    {%- for b in section.blocks -%}<span {{ b.shopify_attributes }}>{{ b.settings.texte }}</span>{%- endfor -%}
+  </div>
+</div>
+{% schema %}
+{
+  "name": "Tildane · Bande de puces",
+  "max_blocks": 4,
+  "blocks": [ { "type": "puce", "name": "Puce", "settings": [ { "type": "text", "id": "texte", "label": "Texte" } ] } ]
+}
+{% endschema %}
