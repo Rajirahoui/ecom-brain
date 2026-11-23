@@ -28,9 +28,11 @@
       "settings": {
         "actif": true,
         "titre": "Black Friday",
-        "texte": "se termine dans",
         "fin_date": "2026-11-30",
-        "fin_heure": "23:59"
+        "fin_heure": "23:59",
+        "accent": "VIP",
+        "sous_titre": "Jusqu'à -50 % + cadeaux offerts",
+        "sous_titre_court": "Jusqu'à -50 % + cadeaux"
       }
     }
   },
