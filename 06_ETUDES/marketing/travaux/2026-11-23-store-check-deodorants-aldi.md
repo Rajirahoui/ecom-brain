@@ -107,7 +107,39 @@ Bille 50 ml (seulement Lacura, 1,19 €)
 | Lacura Body spray | MDD | 200 ml | 1,59 € | 7,95 € | 49,8 | 37,4 | 50 % moins cher à l'UC, 63 % moins cher au litre |
 | Lacura bille | MDD | 50 ml | 1,19 € | 23,80 € | 37,3 | 111,9 | 63 % moins cher à l'UC, mais 12 % plus cher au litre |
 
-⚠️ La bille est comparée à un spray : ce sont deux formes différentes, donc cet indice est seulement indicatif. Pour un vrai indice dans le marché principal (bille contre bille du leader), il faut relever le prix d'une bille Dove ou Rexona dans un autre magasin (Delhaize, Carrefour ou Kruidvat).
+⚠️ Ici, la bille est comparée à un spray : ce sont deux formes différentes, donc cet indice est seulement indicatif. Le vrai indice du marché principal (bille contre bille du leader) est au point 3 bis.
+
+## 3 bis. Relevé de prix des billes chez Delhaize (e-shop, 23 novembre 2026)
+
+Source : delhaize.be, catégories « Déostick et roller femmes » (23 produits) et « Déostick et roller hommes », lues le 23/11/2026. Ce sont les prix de l'e-shop : en magasin, ils peuvent être un peu différents.
+
+**La référence : la bille Dove Original 50 ml, 3,65 € (73,00 €/l).** C'est la bille de base de Dove, la marque du leader Unilever. Toutes les billes du tableau font 50 ml, sauf Sanex Sensitive (53 ml) : l'indice à l'UC et l'indice au litre sont donc égaux, sauf pour Sanex.
+
+| Bille | Marque (groupe) | Contenance | Prix UC | Prix au litre | Indice UC | Indice au litre | Lecture |
+|---|---|---|---|---|---|---|---|
+| Dove Original | Dove (Unilever) | 50 ml | 3,65 € | 73,00 € | 100 | 100 | référence |
+| Dove Invisible Dry | Dove (Unilever) | 50 ml | 4,29 € | 85,80 € | 117,5 | 117,5 | 17,5 % plus chère |
+| Dove Men+Care Extra Fresh | Dove (Unilever) | 50 ml | 4,89 € | 97,80 € | 134,0 | 134,0 | 34 % plus chère |
+| Dove Men+Care Clean Comfort | Dove (Unilever) | 50 ml | 5,89 € | 117,80 € | 161,4 | 161,4 | 61 % plus chère |
+| Rexona 72h Invisible Aqua | Rexona (Unilever) | 50 ml | 5,29 € | 105,80 € | 144,9 | 144,9 | 45 % plus chère |
+| Nivea Dry Comfort | Nivea (Beiersdorf) | 50 ml | 3,95 € | 79,00 € | 108,2 | 108,2 | 8 % plus chère |
+| Nivea Fresh Pure | Nivea (Beiersdorf) | 50 ml | 4,89 € | 97,80 € | 134,0 | 134,0 | 34 % plus chère |
+| Sanex Zero% Extra Control | Sanex (Colgate-Palmolive) | 50 ml | 4,99 € | 99,80 € | 136,7 | 136,7 | 37 % plus chère |
+| Sanex Sensitive | Sanex (Colgate-Palmolive) | 53 ml | 4,79 € | 90,38 € | 131,2 | 123,8 | 31 % plus chère à l'UC, 24 % au litre |
+| Fa Caribbean Lemon | Fa (Henkel) | 50 ml | 3,65 € | 73,00 € | 100 | 100 | même prix que Dove |
+| Men Expert 48H Dry Non Stop | Men Expert (L'Oréal) | 50 ml | 3,99 € | 79,80 € | 109,3 | 109,3 | 9 % plus chère |
+| Borotalco Original | Borotalco | 50 ml | 6,05 € | 121,00 € | 165,8 | 165,8 | 66 % plus chère, la plus chère |
+| **Lacura (Aldi)** | MDD | 50 ml | 1,19 € | 23,80 € | **32,6** | **32,6** | **67 % moins chère** |
+
+**Interprétation**
+1. Les billes de marque coûtent entre 3,65 € et 6,05 € (73 € à 121 € le litre). La bille Aldi coûte 1,19 € : son indice est 32,6, soit 67 % moins cher que la bille Dove de base.
+2. La bille Dove Original est la bille de marque la moins chère de Delhaize, à égalité avec Fa (3,65 €). Unilever tient l'entrée de gamme des marques.
+3. Les autres billes Unilever sont plus chères : Dove Invisible Dry (+17,5 %), Dove Men+Care (+34 % à +61 %), Rexona Invisible Aqua 72h (+45 %).
+4. Chez Sanex (53 ml), le classement change entre UC et litre : 31 % plus chère à l'achat, mais seulement 24 % plus chère au litre.
+5. Dans les déos femme de Delhaize, Unilever n'a que 3 billes sur 14 (Dove Original, Dove Invisible Dry, Rexona Invisible Aqua). Sanex en a 5 et Nivea 4.
+6. Rexona mise sur le stick plutôt que sur la bille : 3 sticks contre 1 bille, dont 2 nouveaux sticks à 11,99 € (60 ml, 199,83 €/l). C'est cohérent avec Passport : le stick est le segment qui grandira le plus vite.
+7. Promotions vues : stick corporel Dove « 1+1 gratuit », Sanex Sensitive en lot « 2+1 » (en rupture). Aucune promotion sur une bille Dove ou Rexona.
+8. Aucune bille rechargeable dans la catégorie femmes de Delhaize (23 produits). Le segment est vide aussi chez Delhaize.
 
 **Interprétation**
 1. Chez Aldi, la marque de distributeur Lacura est 2 à 3 fois moins chère que les marques nationales.
@@ -149,7 +181,9 @@ Bille 50 ml (seulement Lacura, 1,19 €)
 
 ## 7. Pistes pour le SWOT
 
-- **Opportunité :** aucune bille rechargeable et aucune bille de marque chez Aldi. Ce segment est vide.
+- **Opportunité :** aucune bille rechargeable chez Aldi ni chez Delhaize (catégorie femmes, 23 produits), et aucune bille de marque chez Aldi. Ce segment est vide.
+- **Menace :** chez Delhaize, Sanex (5 billes) et Nivea (4 billes) occupent plus de place que Unilever (3 billes) sur la bille femme.
+- **Opportunité :** la bille Dove Original (3,65 €) est déjà la bille de marque la moins chère. Une version rechargeable peut s'appuyer sur ce prix d'entrée.
 - **Menace :** la bille Lacura à 1,19 € met une forte pression sur les prix chez les discounters.
 - **Opportunité :** Lacura met en avant « 0 % aluminium » et « vegan » sur sa bille. La demande de formules plus douces existe déjà en rayon (Passport : les clients paient plus pour de meilleures formules).
 
@@ -158,4 +192,4 @@ Bille 50 ml (seulement Lacura, 1,19 €)
 - La ville du magasin.
 - Les variantes Nivea, et la fonction (déodorant ou anti-transpirant).
 - Les noms des billes à bouchon rose et bleu clair (photo de face).
-- Un relevé dans un 2e magasin qui vend des billes Unilever (Dove, Rexona), pour l'indice bille contre bille.
+- Les billes Rexona homme : aucune trouvée sur l'e-shop Delhaize (Carrefour refuse la lecture automatique de son site).
