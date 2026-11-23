@@ -19,23 +19,13 @@ import time
 from html.parser import HTMLParser
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from regles_copy import REGLES, fautes  # noqa: E402,F401
+
 PAGES = ("accueil", "collection", "produit", "panier", "contenu")
 LARGEURS = {"ordinateur": 1440, "telephone": 390}
 MAX_OCTETS = 10 * 1024 * 1024
 RUNTIME = Path(__file__).resolve().parent / "dc-runtime.js"
-
-REGLES = (
-    ("cadratin", r"—"),
-    ("avis ou note chiffrée", r"\d[.,]\d\s*/\s*5|\b\d+\s*avis\b|\b\d+\s*étoiles?\b|\bnote de \d"),
-    ("fausse rareté", r"\bplus que \d+\b|\bil (n['’]en )?reste (que )?\d+\b|\bdernières? pièces?\b|\bstock limité\b"),
-    ("fausse urgence", r"\b\d{1,2}:\d{2}:\d{2}\b|\b(dans|plus que|encore)\s+\d{1,2}:\d{2}\b|\bse termine dans\b|\bdernières? heures?\b|\bfin (de l['’]offre )?dans\b"),
-    ("texte provisoire", r"lorem ipsum|\bTODO\b|\bXXX\b|\[à compléter\]|(?-i:\[[A-ZÀ-Ü][A-ZÀ-Ü _]*\])"),
-    ("formule bannie", r"ce que nous ne savons pas encore|ce qu['’]il a\b"),
-)
-
-
-def fautes(texte: str) -> list[str]:
-    return [nom for nom, motif in REGLES if re.search(motif, texte, re.I)]
 
 
 def fautes_rendu(nom: str, texte: str) -> list[str]:
