@@ -1516,5 +1516,4035 @@
   "assoc": [],
   "clics": 14,
   "date": "2026-11-23T15:57:36.702Z"
+ },
+ "différence entre tabouret de bar et tabouret de comptoir": {
+  "paa": [
+   {
+    "q": "Quelle est la hauteur standard d'un tabouret de comptoir ?",
+    "rang": 1,
+    "origine": "initiale",
+    "domaine": "ikea.com"
+   },
+   {
+    "q": "Quel tabouret de bar choisir ?",
+    "rang": 2,
+    "origine": "initiale",
+    "domaine": "leroymerlin.fr"
+   },
+   {
+    "q": "Quelle hauteur pour un comptoir bar ?",
+    "rang": 3,
+    "origine": "initiale",
+    "domaine": "lafabriqueabois.com"
+   },
+   {
+    "q": "Quelle est la hauteur standard d'un comptoir ?",
+    "rang": 4,
+    "origine": "initiale",
+    "domaine": "caesarstone.ca"
+   },
+   {
+    "q": "Quelle est la hauteur d'un tabouret de bar ?",
+    "rang": 5,
+    "origine": "Quelle est la hauteur standard d'un tabouret de comptoir ?",
+    "domaine": "delavelle-design.fr"
+   },
+   {
+    "q": "Où puis-je trouver un tabouret de comptoir pivotant ?",
+    "rang": 6,
+    "origine": "Quelle est la hauteur standard d'un tabouret de comptoir ?",
+    "domaine": "chaisier.fr"
+   },
+   {
+    "q": "Quel est le prix d'un tabouret de bar ?",
+    "rang": 7,
+    "origine": "Quel tabouret de bar choisir ?",
+    "domaine": "mondedutabouret.fr"
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour un bar de 95 cm ?",
+    "rang": 8,
+    "origine": "Quel tabouret de bar choisir ?",
+    "domaine": "4-pieds.com"
+   },
+   {
+    "q": "Comment rehausser des tabourets de bar ?",
+    "rang": 9,
+    "origine": "Quel tabouret de bar choisir ?",
+    "domaine": "4-pieds.com"
+   },
+   {
+    "q": "Quelle est la hauteur standard d'un comptoir de bar ?",
+    "rang": 10,
+    "origine": "Quelle hauteur pour un comptoir bar ?",
+    "domaine": "ksl-living.fr"
+   },
+   {
+    "q": "Quelle hauteur d'assise pour bar 110 cm ?",
+    "rang": 11,
+    "origine": "Quelle hauteur pour un comptoir bar ?",
+    "domaine": "drawer.fr"
+   },
+   {
+    "q": "Quelle hauteur pour 1 bar ?",
+    "rang": 12,
+    "origine": "Quelle hauteur pour un comptoir bar ?",
+    "domaine": "filtralife-solution.com"
+   },
+   {
+    "q": "Quelle est la taille standard d'un comptoir ?",
+    "rang": 13,
+    "origine": "Quelle est la hauteur standard d'un comptoir ?",
+    "domaine": "lafabriqueabois.com"
+   },
+   {
+    "q": "Quelle est la bonne hauteur pour une table ?",
+    "rang": 14,
+    "origine": "Quelle est la hauteur standard d'un comptoir ?",
+    "domaine": "ynspir.com"
+   },
+   {
+    "q": "Quelle hauteur de tabouret choisir pour une table de 100 cm ?",
+    "rang": 15,
+    "origine": "Quelle est la hauteur d'un tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je acheter une chaise de bar de 65 cm de hauteur ?",
+    "rang": 16,
+    "origine": "Quelle est la hauteur d'un tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la hauteur standard d'un bar professionnel avec tabouret ?",
+    "rang": 17,
+    "origine": "Quelle est la hauteur d'un tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de tabouret de bar choisir pour une table de 90 cm de haut ?",
+    "rang": 18,
+    "origine": "Où puis-je trouver un tabouret de comptoir pivotant ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je trouver un tabouret de bar pas cher ?",
+    "rang": 19,
+    "origine": "Où puis-je trouver un tabouret de comptoir pivotant ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la bonne hauteur pour un tabouret de bar ?",
+    "rang": 20,
+    "origine": "Où puis-je trouver un tabouret de comptoir pivotant ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je trouver des tabourets de comptoir chez IKEA ?",
+    "rang": 21,
+    "origine": "Quel est le prix d'un tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je trouver un tabouret chez Brico Dépôt ?",
+    "rang": 22,
+    "origine": "Quel est le prix d'un tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment choisir ses tabourets de bar ?",
+    "rang": 23,
+    "origine": "Quel est le prix d'un tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de tabouret choisir pour un bar de 110 cm de hauteur ?",
+    "rang": 24,
+    "origine": "Quelle hauteur de tabouret pour un bar de 95 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de tabouret choisir pour une table de 85 cm ?",
+    "rang": 25,
+    "origine": "Quelle hauteur de tabouret pour un bar de 95 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelles sont les dimensions standard d'un tabouret ?",
+    "rang": 26,
+    "origine": "Quelle hauteur de tabouret pour un bar de 95 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment refaire l'assise d'un tabouret de bar ?",
+    "rang": 27,
+    "origine": "Comment rehausser des tabourets de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je trouver un couvre-tabouret de bar ?",
+    "rang": 28,
+    "origine": "Comment rehausser des tabourets de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la hauteur idéale pour une table mange-debout dans une cuisine ?",
+    "rang": 29,
+    "origine": "Comment rehausser des tabourets de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur pour un comptoir de bar ?",
+    "rang": 30,
+    "origine": "Quelle est la hauteur standard d'un comptoir de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour un bar de 90cm ?",
+    "rang": 31,
+    "origine": "Quelle hauteur d'assise pour bar 110 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour une table de 105 cm ?",
+    "rang": 32,
+    "origine": "Quelle hauteur d'assise pour bar 110 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la hauteur d'assise idéale pour un tabouret de bar ?",
+    "rang": 33,
+    "origine": "Quelle hauteur d'assise pour bar 110 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la taille idéale pour un bar ?",
+    "rang": 34,
+    "origine": "Quelle hauteur pour 1 bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la relation entre la pression et la hauteur ?",
+    "rang": 35,
+    "origine": "Quelle hauteur pour 1 bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la hauteur des bars ?",
+    "rang": 36,
+    "origine": "Quelle hauteur pour 1 bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la taille standard d'un tabouret ?",
+    "rang": 37,
+    "origine": "Quelle est la bonne hauteur pour une table ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle taille de table basse par rapport au canapé ?",
+    "rang": 38,
+    "origine": "Quelle est la bonne hauteur pour une table ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la tendance des tables basses ?",
+    "rang": 39,
+    "origine": "Quelle est la bonne hauteur pour une table ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de chaise pour une table de 75 cm ?",
+    "rang": 40,
+    "origine": "Quelle est la bonne hauteur pour une table ?",
+    "domaine": null
+   }
+  ],
+  "assoc": [],
+  "clics": 14,
+  "date": "2026-11-23T15:58:22.096Z"
+ },
+ "tabouret de bar avec ou sans dossier": {
+  "paa": [],
+  "assoc": [
+   "Tabouret de bar sans dossier IKEA",
+   "Tabouret de bar avec dossier IKEA",
+   "Tabouret de bar sans Dossier BUT",
+   "Tabouret de bar sans dossier hauteur 65 cm",
+   "Tabouret de bar sans dossier Conforama",
+   "Tabouret dossier bas",
+   "Tabouret sans dossier",
+   "Tabouret de bar sans dossier Bois",
+   "Navigation par pages"
+  ],
+  "clics": 0,
+  "date": "2026-11-23T15:58:41.554Z"
+ },
+ "tabouret de bar réglable ou fixe": {
+  "paa": [],
+  "assoc": [],
+  "clics": 0,
+  "date": "2026-11-23T15:58:56.932Z"
+ },
+ "tabouret de bar pivotant avantages": {
+  "paa": [],
+  "assoc": [],
+  "clics": 0,
+  "date": "2026-11-23T15:59:16.934Z"
+ },
+ "tabouret de bar confortable pour manger": {
+  "paa": [],
+  "assoc": [
+   "Tabouret de bar confortable avec dossier",
+   "Tabouret de bar solide et confortable",
+   "Tabouret de bar design italien",
+   "Tabouret de bar confortable avec accoudoir",
+   "Tabouret de bar design luxe",
+   "Tabouret de bar design original",
+   "Navigation par pages"
+  ],
+  "clics": 0,
+  "date": "2026-11-23T15:59:37.067Z"
+ },
+ "combien de tabourets pour un ilot central": {
+  "paa": [],
+  "assoc": [
+   "Tabouret îlot central 65 cm",
+   "Tabouret îlot central",
+   "Tabouret îlot central IKEA",
+   "Tabouret îlot pivotant",
+   "Dimension tabouret bar",
+   "Îlot central cuisine",
+   "Navigation par pages"
+  ],
+  "clics": 0,
+  "date": "2026-11-23T15:59:54.260Z"
+ },
+ "quel espace entre deux tabourets de bar": {
+  "paa": [
+   {
+    "q": "Quelles sont les dimensions standard d'un tabouret de bar ?",
+    "rang": 1,
+    "origine": "initiale",
+    "domaine": "osaupt.com"
+   },
+   {
+    "q": "Quelle hauteur de tabouret de bar choisir pour une table de 90 cm de haut ?",
+    "rang": 2,
+    "origine": "initiale",
+    "domaine": "delavelle-design.fr"
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour un bar de 100 cm ?",
+    "rang": 3,
+    "origine": "initiale",
+    "domaine": "chaiseprivee.fr"
+   },
+   {
+    "q": "Quelle est la hauteur idéale pour un bar de cuisine avec tabouret ?",
+    "rang": 4,
+    "origine": "initiale",
+    "domaine": "ynspir.com"
+   },
+   {
+    "q": "Comment bien choisir son tabouret de bar ?",
+    "rang": 5,
+    "origine": "Quelles sont les dimensions standard d'un tabouret de bar ?",
+    "domaine": "leroymerlin.fr"
+   },
+   {
+    "q": "Où puis-je trouver un lot de 4 tabourets de bar ?",
+    "rang": 6,
+    "origine": "Quelles sont les dimensions standard d'un tabouret de bar ?",
+    "domaine": "cdiscount.com"
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour un ilot de 92 cm ?",
+    "rang": 7,
+    "origine": "Quelle hauteur de tabouret de bar choisir pour une table de 90 cm de haut ?",
+    "domaine": "maisonpavane.com"
+   },
+   {
+    "q": "Quelle hauteur de tabouret choisir pour une table de 85 cm ?",
+    "rang": 8,
+    "origine": "Quelle hauteur de tabouret de bar choisir pour une table de 90 cm de haut ?",
+    "domaine": "4-pieds.com"
+   },
+   {
+    "q": "Quelle hauteur de chaise pour table de 93 cm ?",
+    "rang": 9,
+    "origine": "Quelle hauteur de tabouret de bar choisir pour une table de 90 cm de haut ?",
+    "domaine": "you.fr"
+   },
+   {
+    "q": "Où puis-je trouver une chaise pour table haute de 90 cm ?",
+    "rang": 10,
+    "origine": "Quelle hauteur de tabouret pour un bar de 100 cm ?",
+    "domaine": "la-galette-de-chaise.fr"
+   },
+   {
+    "q": "Quelle hauteur de chaise pour table 80 cm ?",
+    "rang": 11,
+    "origine": "Quelle hauteur de tabouret pour un bar de 100 cm ?",
+    "domaine": "addesign.fr"
+   },
+   {
+    "q": "Comment rehausser des tabourets de bar ?",
+    "rang": 12,
+    "origine": "Quelle hauteur de tabouret pour un bar de 100 cm ?",
+    "domaine": "4-pieds.com"
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour un plan de travail cuisine ?",
+    "rang": 13,
+    "origine": "Quelle est la hauteur idéale pour un bar de cuisine avec tabouret ?",
+    "domaine": "chaiseprivee.fr"
+   },
+   {
+    "q": "Quelle est la taille idéale pour un bar ?",
+    "rang": 14,
+    "origine": "Quelle est la hauteur idéale pour un bar de cuisine avec tabouret ?",
+    "domaine": "ynspir.com"
+   },
+   {
+    "q": "Quelle est la bonne hauteur pour une table de cuisine ?",
+    "rang": 15,
+    "origine": "Quelle est la hauteur idéale pour un bar de cuisine avec tabouret ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la taille idéale d'un tabouret de bar ?",
+    "rang": 16,
+    "origine": "Comment bien choisir son tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour une table de 105 cm ?",
+    "rang": 17,
+    "origine": "Comment bien choisir son tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel est le prix d'un tabouret de bar ?",
+    "rang": 18,
+    "origine": "Comment bien choisir son tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je trouver des tabourets de bar dans le magasin JYSK ?",
+    "rang": 19,
+    "origine": "Où puis-je trouver un lot de 4 tabourets de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour un bar de 90cm ?",
+    "rang": 20,
+    "origine": "Où puis-je trouver un lot de 4 tabourets de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel tabouret de bar choisir ?",
+    "rang": 21,
+    "origine": "Où puis-je trouver un lot de 4 tabourets de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour un bar de 85 cm ?",
+    "rang": 22,
+    "origine": "Quelle hauteur de tabouret pour un ilot de 92 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de tabouret choisir pour un bar de 110 cm de hauteur ?",
+    "rang": 23,
+    "origine": "Quelle hauteur de tabouret pour un ilot de 92 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la hauteur idéale pour une table mange-debout dans une cuisine ?",
+    "rang": 24,
+    "origine": "Quelle hauteur de tabouret pour un ilot de 92 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur assise pour table 80 cm ?",
+    "rang": 25,
+    "origine": "Quelle hauteur de tabouret choisir pour une table de 85 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je acheter une chaise de bar de 65 cm de hauteur ?",
+    "rang": 26,
+    "origine": "Quelle hauteur de tabouret choisir pour une table de 85 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je trouver des tabourets de bar pivotants ?",
+    "rang": 27,
+    "origine": "Quelle hauteur de tabouret choisir pour une table de 85 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour table de 100 cm ?",
+    "rang": 28,
+    "origine": "Quelle hauteur de chaise pour table de 93 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la hauteur de chaise idéale pour un bar ?",
+    "rang": 29,
+    "origine": "Quelle hauteur de chaise pour table de 93 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour un bar de 90 cm ?",
+    "rang": 30,
+    "origine": "Où puis-je trouver une chaise pour table haute de 90 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la taille d'un tabouret de bar ?",
+    "rang": 31,
+    "origine": "Où puis-je trouver une chaise pour table haute de 90 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de chaise pour une table de 77 cm de haut ?",
+    "rang": 32,
+    "origine": "Où puis-je trouver une chaise pour table haute de 90 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour un bar de 88 cm ?",
+    "rang": 33,
+    "origine": "Quelle hauteur de chaise pour table 80 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel est l'espace idéal entre chaque chaise ?",
+    "rang": 34,
+    "origine": "Quelle hauteur de chaise pour table 80 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la hauteur idéale entre la chaise et la table ?",
+    "rang": 35,
+    "origine": "Quelle hauteur de chaise pour table 80 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour un bar de 110 cm ?",
+    "rang": 36,
+    "origine": "Comment rehausser des tabourets de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment refaire l'assise d'un tabouret de bar ?",
+    "rang": 37,
+    "origine": "Comment rehausser des tabourets de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment surélever une table trop basse ?",
+    "rang": 38,
+    "origine": "Comment rehausser des tabourets de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de chaise pour table 85 cm ?",
+    "rang": 39,
+    "origine": "Quelle hauteur de tabouret pour un plan de travail cuisine ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la hauteur standard d'un plateau de bar ?",
+    "rang": 40,
+    "origine": "Quelle hauteur de tabouret pour un plan de travail cuisine ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment puis-je aménager un bar dans ma cuisine ?",
+    "rang": 41,
+    "origine": "Quelle est la taille idéale pour un bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur pour 1 bar ?",
+    "rang": 42,
+    "origine": "Quelle est la taille idéale pour un bar ?",
+    "domaine": null
+   }
+  ],
+  "assoc": [
+   "Dimension tabouret bar",
+   "Quelle hauteur tabouret pour bar 90 cm",
+   "Tabouret îlot pivotant",
+   "Tabouret îlot central 65 cm",
+   "Tabouret de bar",
+   "Tabouret îlot central IKEA",
+   "Tabouret îlot cuisine",
+   "Profondeur bar pour jambes",
+   "Navigation par pages"
+  ],
+  "clics": 14,
+  "date": "2026-11-23T16:00:40.158Z"
+ },
+ "tabouret de bar pour enfant": {
+  "paa": [],
+  "assoc": [
+   "Chaise haute enfant IKEA",
+   "Chaise bar enfant - IKEA",
+   "Chaise enfant pour îlot central",
+   "Chaise haute enfant 6 ans",
+   "Chaise haute enfant 3 ans",
+   "Chaise junior",
+   "Navigation par pages"
+  ],
+  "clics": 0,
+  "date": "2026-11-23T16:01:00.685Z"
+ },
+ "tabouret de bar pour personne âgée": {
+  "paa": [],
+  "assoc": [
+   "Tabouret de bar solide et confortable",
+   "Tabouret de bar pour personne forte",
+   "Tabouret de bar 150 kg",
+   "Tabouret pour personne forte",
+   "Tabouret de bar à lunité",
+   "Chaise haute pour senior",
+   "Navigation par pages"
+  ],
+  "clics": 0,
+  "date": "2026-11-23T16:01:15.610Z"
+ },
+ "tabouret de bar mal au dos": {
+  "paa": [
+   {
+    "q": "Est-ce que le siège assis debout est bon pour les maux de dos ?",
+    "rang": 1,
+    "origine": "initiale",
+    "domaine": "pstformation.com"
+   },
+   {
+    "q": "Quels sont les bienfaits d'un tabouret ergonomique ?",
+    "rang": 2,
+    "origine": "initiale",
+    "domaine": "wearewobblez.com"
+   },
+   {
+    "q": "Quelle est la meilleure position assise pour soulager les maux de dos ?",
+    "rang": 3,
+    "origine": "initiale",
+    "domaine": "conseilsante.cliniquecmi.com"
+   },
+   {
+    "q": "Quelle chaise est recommandée pour éviter les maux de dos ?",
+    "rang": 4,
+    "origine": "initiale",
+    "domaine": "4-pieds.com"
+   },
+   {
+    "q": "Quel est le meilleur fauteuil pour soulager les douleurs au dos ?",
+    "rang": 5,
+    "origine": "Est-ce que le siège assis debout est bon pour les maux de dos ?",
+    "domaine": "aosom.fr"
+   },
+   {
+    "q": "Quelle est la meilleure chaise pour soulager les maux de dos ?",
+    "rang": 6,
+    "origine": "Est-ce que le siège assis debout est bon pour les maux de dos ?",
+    "domaine": "ergofrance.com"
+   },
+   {
+    "q": "Quel est le meilleur tabouret ergonomique ?",
+    "rang": 7,
+    "origine": "Quels sont les bienfaits d'un tabouret ergonomique ?",
+    "domaine": "passionteletravail.fr"
+   },
+   {
+    "q": "Quels sont les 3 types d'ergonomie ?",
+    "rang": 8,
+    "origine": "Quels sont les bienfaits d'un tabouret ergonomique ?",
+    "domaine": "handinorme.com"
+   },
+   {
+    "q": "Quelle est la différence entre une chaise et un tabouret ?",
+    "rang": 9,
+    "origine": "Quels sont les bienfaits d'un tabouret ergonomique ?",
+    "domaine": "dekoflix.com"
+   },
+   {
+    "q": "Comment calmer rapidement un mal de dos ?",
+    "rang": 10,
+    "origine": "Quelle est la meilleure position assise pour soulager les maux de dos ?",
+    "domaine": "jeromeaugerkine.com"
+   },
+   {
+    "q": "Comment savoir si un mal de dos est musculaire ou pas ?",
+    "rang": 11,
+    "origine": "Quelle est la meilleure position assise pour soulager les maux de dos ?",
+    "domaine": "bloon-paris.fr"
+   },
+   {
+    "q": "Quelle est la position idéale quand on a mal au dos ?",
+    "rang": 12,
+    "origine": "Quelle est la meilleure position assise pour soulager les maux de dos ?",
+    "domaine": "neo-forma.fr"
+   },
+   {
+    "q": "Quelle est la meilleure chaise ergonomique en 2026 ?",
+    "rang": 13,
+    "origine": "Quelle chaise est recommandée pour éviter les maux de dos ?",
+    "domaine": "flexispot.ca"
+   },
+   {
+    "q": "Quels accessoires peuvent soulager le mal de dos ?",
+    "rang": 14,
+    "origine": "Quelle chaise est recommandée pour éviter les maux de dos ?",
+    "domaine": "kinatex.com"
+   },
+   {
+    "q": "Comment s'assoir avec une lombalgie ?",
+    "rang": 15,
+    "origine": "Quelle chaise est recommandée pour éviter les maux de dos ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je trouver un siège ergonomique pour le dos ?",
+    "rang": 16,
+    "origine": "Quel est le meilleur fauteuil pour soulager les douleurs au dos ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel est le meilleur fauteuil confortable pour un dos fragile ?",
+    "rang": 17,
+    "origine": "Quel est le meilleur fauteuil pour soulager les douleurs au dos ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel est le meilleur fauteuil pour une personne âgée ?",
+    "rang": 18,
+    "origine": "Quel est le meilleur fauteuil pour soulager les douleurs au dos ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle chaise pour douleur lombaire ?",
+    "rang": 19,
+    "origine": "Quelle est la meilleure chaise pour soulager les maux de dos ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel est le fauteuil le plus confortable au monde ?",
+    "rang": 20,
+    "origine": "Quelle est la meilleure chaise pour soulager les maux de dos ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la meilleure marque de chaise ergonomique ?",
+    "rang": 21,
+    "origine": "Quelle est la meilleure chaise pour soulager les maux de dos ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel tabouret de bar choisir ?",
+    "rang": 22,
+    "origine": "Quel est le meilleur tabouret ergonomique ?",
+    "domaine": null
+   },
+   {
+    "q": "Quels sont les avantages d'un tabouret selle de cheval ?",
+    "rang": 23,
+    "origine": "Quel est le meilleur tabouret ergonomique ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel siège ergonomique choisir ?",
+    "rang": 24,
+    "origine": "Quel est le meilleur tabouret ergonomique ?",
+    "domaine": null
+   },
+   {
+    "q": "Qu'est-ce que veut dire ergonomique ?",
+    "rang": 25,
+    "origine": "Quels sont les 3 types d'ergonomie ?",
+    "domaine": null
+   },
+   {
+    "q": "Quels sont quelques exemples d'objets ergonomiques ?",
+    "rang": 26,
+    "origine": "Quels sont les 3 types d'ergonomie ?",
+    "domaine": null
+   },
+   {
+    "q": "Quels sont les 10 principes d'ergonomie ?",
+    "rang": 27,
+    "origine": "Quels sont les 3 types d'ergonomie ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel est un autre nom pour un tabouret ?",
+    "rang": 28,
+    "origine": "Quelle est la différence entre une chaise et un tabouret ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment s'asseoir sur un tabouret ?",
+    "rang": 29,
+    "origine": "Quelle est la différence entre une chaise et un tabouret ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle chaise est la plus confortable ?",
+    "rang": 30,
+    "origine": "Quelle est la différence entre une chaise et un tabouret ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel est le médicament le plus efficace contre le mal de dos ?",
+    "rang": 31,
+    "origine": "Comment calmer rapidement un mal de dos ?",
+    "domaine": null
+   },
+   {
+    "q": "Où appuyer pour soulager le dos ?",
+    "rang": 32,
+    "origine": "Comment calmer rapidement un mal de dos ?",
+    "domaine": null
+   },
+   {
+    "q": "Quels sont 10 exercices efficaces pour soulager le mal de dos ?",
+    "rang": 33,
+    "origine": "Comment calmer rapidement un mal de dos ?",
+    "domaine": null
+   },
+   {
+    "q": "Où se situe le mal de dos dû au stress ?",
+    "rang": 34,
+    "origine": "Comment savoir si un mal de dos est musculaire ou pas ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment savoir si mon mal de dos est inflammatoire ?",
+    "rang": 35,
+    "origine": "Comment savoir si un mal de dos est musculaire ou pas ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment soulager le dos quand la douleur est insupportable ?",
+    "rang": 36,
+    "origine": "Comment savoir si un mal de dos est musculaire ou pas ?",
+    "domaine": null
+   },
+   {
+    "q": "Quels sont les mouvements à faire quand on a mal au dos ?",
+    "rang": 37,
+    "origine": "Quelle est la position idéale quand on a mal au dos ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel organe peut provoquer des douleurs au dos ?",
+    "rang": 38,
+    "origine": "Quelle est la position idéale quand on a mal au dos ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment enlever l'inflammation dans le dos ?",
+    "rang": 39,
+    "origine": "Quelle est la position idéale quand on a mal au dos ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la meilleure chaise pour le mal de dos ?",
+    "rang": 40,
+    "origine": "Quelle est la meilleure chaise ergonomique en 2026 ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la meilleure chaise ergonomique en termes de rapport qualité-prix ?",
+    "rang": 41,
+    "origine": "Quelle est la meilleure chaise ergonomique en 2026 ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment choisir sa chaise ergonomique ?",
+    "rang": 42,
+    "origine": "Quelle est la meilleure chaise ergonomique en 2026 ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel est le fauteuil le plus adapté pour soulager les maux de dos ?",
+    "rang": 43,
+    "origine": "Quels accessoires peuvent soulager le mal de dos ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel est l'anti-inflammatoire naturel le plus efficace contre le mal de dos ?",
+    "rang": 44,
+    "origine": "Quels accessoires peuvent soulager le mal de dos ?",
+    "domaine": null
+   }
+  ],
+  "assoc": [
+   "Tabouret ergonomique mal de dos",
+   "Tabouret ergonomique médical",
+   "Tabouret ergonomique IKEA",
+   "Tabouret ergonomique assis-debout",
+   "Tabouret oscillant",
+   "Tabouret assis debout",
+   "Tabouret selle de cheval",
+   "Tabouret ergonomique bureau",
+   "Navigation par pages"
+  ],
+  "clics": 14,
+  "date": "2026-11-23T16:01:56.549Z"
+ },
+ "tabouret de bar en bois ou en métal": {
+  "paa": [],
+  "assoc": [
+   "Tabouret de bar métal industriel",
+   "Tabouret de bar industriel IKEA",
+   "Tabouret de bar industriel métal avec dossier",
+   "Tabouret de bar en bois IKEA",
+   "Tabouret de bar en bois avec dossier",
+   "Tabouret de bar industriel vintage",
+   "Navigation par pages"
+  ],
+  "clics": 0,
+  "date": "2026-11-23T16:02:16.352Z"
+ },
+ "tabouret de bar velours ou simili cuir": {
+  "paa": [],
+  "assoc": [
+   "Tabouret de bar design italien",
+   "Tabouret de bar design luxe",
+   "Tabouret de bar design original",
+   "Tabouret de bar tendance 2026",
+   "Tabouret de bar bleu pétrole",
+   "Tabouret de bar cuir",
+   "Navigation par pages"
+  ],
+  "clics": 0,
+  "date": "2026-11-23T16:02:36.744Z"
+ },
+ "tabouret de bar en tissu entretien": {
+  "paa": [],
+  "assoc": [],
+  "clics": 0,
+  "date": "2026-11-23T16:02:51.109Z"
+ },
+ "comment nettoyer un tabouret de bar en velours": {
+  "paa": [
+   {
+    "q": "Quel produit utiliser pour nettoyer du velours ?",
+    "rang": 1,
+    "origine": "initiale",
+    "domaine": "madeintissus.fr"
+   },
+   {
+    "q": "Comment nettoyer des tabourets de bar ?",
+    "rang": 2,
+    "origine": "initiale",
+    "domaine": "by-crea.com"
+   },
+   {
+    "q": "Comment nettoyer un fauteuil en velours très sale ?",
+    "rang": 3,
+    "origine": "initiale",
+    "domaine": "4-pieds.com"
+   },
+   {
+    "q": "Est-ce que le velour se lave ?",
+    "rang": 4,
+    "origine": "initiale",
+    "domaine": "madeintissus.fr"
+   },
+   {
+    "q": "Comment nettoyer un fauteuil en velours avec du bicarbonate ?",
+    "rang": 5,
+    "origine": "Quel produit utiliser pour nettoyer du velours ?",
+    "domaine": "4-pieds.com"
+   },
+   {
+    "q": "Comment nettoyer du tissu velours ?",
+    "rang": 6,
+    "origine": "Quel produit utiliser pour nettoyer du velours ?",
+    "domaine": "madeintissus.fr"
+   },
+   {
+    "q": "Quel est le produit le plus efficace pour nettoyer ?",
+    "rang": 7,
+    "origine": "Comment nettoyer des tabourets de bar ?",
+    "domaine": "quechoisir.org"
+   },
+   {
+    "q": "Comment protéger des chaises en velours ?",
+    "rang": 8,
+    "origine": "Comment nettoyer des tabourets de bar ?",
+    "domaine": "4-pieds.com"
+   },
+   {
+    "q": "Comment puis-je nettoyer un fauteuil en tissu très sale ?",
+    "rang": 9,
+    "origine": "Comment nettoyer des tabourets de bar ?",
+    "domaine": "monsieur-meuble.com"
+   },
+   {
+    "q": "Comment nettoyer un canapé en velours à sec ?",
+    "rang": 10,
+    "origine": "Comment nettoyer un fauteuil en velours très sale ?",
+    "domaine": "tediber.com"
+   },
+   {
+    "q": "Quel est le remède de grand mère pour nettoyer un canapé en tissu ?",
+    "rang": 11,
+    "origine": "Comment nettoyer un fauteuil en velours très sale ?",
+    "domaine": "bissell.fr"
+   },
+   {
+    "q": "Comment puis-je nettoyer un canapé en velours avec du vinaigre blanc ?",
+    "rang": 12,
+    "origine": "Comment nettoyer un fauteuil en velours très sale ?",
+    "domaine": "tediber.com"
+   },
+   {
+    "q": "Quel produit pour nettoyer du velours ?",
+    "rang": 13,
+    "origine": "Est-ce que le velour se lave ?",
+    "domaine": "madeintissus.fr"
+   },
+   {
+    "q": "Quelle est la différence entre le velours et le velours côtelé ?",
+    "rang": 14,
+    "origine": "Est-ce que le velour se lave ?",
+    "domaine": "deer-and-doe-blog.closetcorepatterns.com"
+   },
+   {
+    "q": "Comment nettoyer un tissu qui ne se lave pas ?",
+    "rang": 15,
+    "origine": "Est-ce que le velour se lave ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment raviver un fauteuil en velours ?",
+    "rang": 16,
+    "origine": "Comment nettoyer un fauteuil en velours avec du bicarbonate ?",
+    "domaine": null
+   },
+   {
+    "q": "Est-ce que le bicarbonate de soude décolore les tissus ?",
+    "rang": 17,
+    "origine": "Comment nettoyer un fauteuil en velours avec du bicarbonate ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel produit utiliser pour nettoyer un fauteuil ?",
+    "rang": 18,
+    "origine": "Comment nettoyer un fauteuil en velours avec du bicarbonate ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment laver du velours à la main ?",
+    "rang": 19,
+    "origine": "Comment nettoyer du tissu velours ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle matière est le velours ?",
+    "rang": 20,
+    "origine": "Comment nettoyer du tissu velours ?",
+    "domaine": null
+   },
+   {
+    "q": "Quels sont les avantages du velours ?",
+    "rang": 21,
+    "origine": "Comment nettoyer du tissu velours ?",
+    "domaine": null
+   },
+   {
+    "q": "Qu'est-ce qu'il ne faut pas nettoyer avec le vinaigre blanc ?",
+    "rang": 22,
+    "origine": "Quel est le produit le plus efficace pour nettoyer ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel est le produit de nettoyage Le Vrai ?",
+    "rang": 23,
+    "origine": "Quel est le produit le plus efficace pour nettoyer ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est l'astuce pour nettoyer rapidement ?",
+    "rang": 24,
+    "origine": "Quel est le produit le plus efficace pour nettoyer ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel est le meilleur nettoyant pour une chaise en velours ?",
+    "rang": 25,
+    "origine": "Comment protéger des chaises en velours ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel est le meilleur nettoyant pour un canapé en velours ?",
+    "rang": 26,
+    "origine": "Comment protéger des chaises en velours ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la meilleure astuce pour nettoyer des chaises en tissu ?",
+    "rang": 27,
+    "origine": "Comment protéger des chaises en velours ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment nettoyer un fauteuil en tissu avec des produits naturels ?",
+    "rang": 28,
+    "origine": "Comment puis-je nettoyer un fauteuil en tissu très sale ?",
+    "domaine": null
+   },
+   {
+    "q": "Quels sont les produits pour nettoyer un fauteuil en tissu ?",
+    "rang": 29,
+    "origine": "Comment puis-je nettoyer un fauteuil en tissu très sale ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment enlever des taches incrustées sur du tissu ?",
+    "rang": 30,
+    "origine": "Comment puis-je nettoyer un fauteuil en tissu très sale ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment nettoyer du velours ?",
+    "rang": 31,
+    "origine": "Comment nettoyer un canapé en velours à sec ?",
+    "domaine": null
+   },
+   {
+    "q": "Est-ce que le nettoyage à sec est efficace ?",
+    "rang": 32,
+    "origine": "Comment nettoyer un canapé en velours à sec ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel est le meilleur nettoyant pour un canapé en tissu ?",
+    "rang": 33,
+    "origine": "Quel est le remède de grand mère pour nettoyer un canapé en tissu ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment redonner de l'éclat à un canapé en tissu ?",
+    "rang": 34,
+    "origine": "Quel est le remède de grand mère pour nettoyer un canapé en tissu ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment nettoyer un canapé en tissu sans shampouineuse ?",
+    "rang": 35,
+    "origine": "Quel est le remède de grand mère pour nettoyer un canapé en tissu ?",
+    "domaine": null
+   },
+   {
+    "q": "Où ne faut-il pas utiliser le vinaigre blanc ?",
+    "rang": 36,
+    "origine": "Comment puis-je nettoyer un canapé en velours avec du vinaigre blanc ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel produit pour nettoyer un fauteuil en velours ?",
+    "rang": 37,
+    "origine": "Comment puis-je nettoyer un canapé en velours avec du vinaigre blanc ?",
+    "domaine": null
+   },
+   {
+    "q": "Est-ce que le vinaigre blanc abîme les tissus ?",
+    "rang": 38,
+    "origine": "Comment puis-je nettoyer un canapé en velours avec du vinaigre blanc ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment nettoyer un canapé en velours beige ?",
+    "rang": 39,
+    "origine": "Quel produit pour nettoyer du velours ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment raviver la couleur d'un canapé en velours ?",
+    "rang": 40,
+    "origine": "Quel produit pour nettoyer du velours ?",
+    "domaine": null
+   },
+   {
+    "q": "Est-il possible de laver du velours côtelé à la machine ?",
+    "rang": 41,
+    "origine": "Quelle est la différence entre le velours et le velours côtelé ?",
+    "domaine": null
+   },
+   {
+    "q": "Est-ce que le velours est du coton ?",
+    "rang": 42,
+    "origine": "Quelle est la différence entre le velours et le velours côtelé ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel est le tissu d'ameublement en velours côtelé ?",
+    "rang": 43,
+    "origine": "Quelle est la différence entre le velours et le velours côtelé ?",
+    "domaine": null
+   }
+  ],
+  "assoc": [],
+  "clics": 14,
+  "date": "2026-11-23T16:03:33.591Z"
+ },
+ "comment nettoyer un tabouret en simili cuir": {
+  "paa": [
+   {
+    "q": "Quel est le meilleur nettoyant pour le simili cuir ?",
+    "rang": 1,
+    "origine": "initiale",
+    "domaine": "materiel-tapissier.com"
+   },
+   {
+    "q": "Comment nettoyer des sièges en similicuir ?",
+    "rang": 2,
+    "origine": "initiale",
+    "domaine": "chaisebureau365.fr"
+   },
+   {
+    "q": "Comment nettoyer du skaï encrassé ?",
+    "rang": 3,
+    "origine": "initiale",
+    "domaine": "skai.com"
+   },
+   {
+    "q": "Comment puis-je nettoyer une chaise en simili cuir ?",
+    "rang": 4,
+    "origine": "initiale",
+    "domaine": "chaisebureau365.fr"
+   },
+   {
+    "q": "Quels sont les inconvénients du similicuir ?",
+    "rang": 5,
+    "origine": "Quel est le meilleur nettoyant pour le simili cuir ?",
+    "domaine": "fr.microfiber-leather.com"
+   },
+   {
+    "q": "Comment rénover du similicuir ?",
+    "rang": 6,
+    "origine": "Quel est le meilleur nettoyant pour le simili cuir ?",
+    "domaine": "renovation-du-cuir.fr"
+   },
+   {
+    "q": "Comment puis-je rénover ma chaise en simili cuir ?",
+    "rang": 7,
+    "origine": "Comment nettoyer des sièges en similicuir ?",
+    "domaine": "youtube.com"
+   },
+   {
+    "q": "Quelle est la protection pour le simili cuir ?",
+    "rang": 8,
+    "origine": "Comment nettoyer des sièges en similicuir ?",
+    "domaine": "addictauto.com"
+   },
+   {
+    "q": "Comment nettoyer du simili cuir avec du savon noir ?",
+    "rang": 9,
+    "origine": "Comment nettoyer des sièges en similicuir ?",
+    "domaine": "lamaisonconvertible.com"
+   },
+   {
+    "q": "Est-ce que le vinaigre blanc abîme le cuir ?",
+    "rang": 10,
+    "origine": "Comment nettoyer du skaï encrassé ?",
+    "domaine": "lepetitplacard.store"
+   },
+   {
+    "q": "Comment enlever des taches sur du similicuir blanc ?",
+    "rang": 11,
+    "origine": "Comment nettoyer du skaï encrassé ?",
+    "domaine": "alta-cuir.com"
+   },
+   {
+    "q": "Comment enlever la crasse du cuir ?",
+    "rang": 12,
+    "origine": "Comment nettoyer du skaï encrassé ?",
+    "domaine": "buyleatheronline.com"
+   },
+   {
+    "q": "Quel produit utiliser pour nettoyer du similicuir ?",
+    "rang": 13,
+    "origine": "Comment puis-je nettoyer une chaise en simili cuir ?",
+    "domaine": "labelleadresse.com"
+   },
+   {
+    "q": "Comment restaurer un fauteuil en skai ?",
+    "rang": 14,
+    "origine": "Comment puis-je nettoyer une chaise en simili cuir ?",
+    "domaine": "renovation-du-cuir.fr"
+   },
+   {
+    "q": "Comment nettoyer le cuir avec du bicarbonate de soude ?",
+    "rang": 15,
+    "origine": "Comment puis-je nettoyer une chaise en simili cuir ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la différence entre le simili cuir et le skaï ?",
+    "rang": 16,
+    "origine": "Quels sont les inconvénients du similicuir ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la durée de vie du simili cuir ?",
+    "rang": 17,
+    "origine": "Quels sont les inconvénients du similicuir ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment éviter que le similicuir craquele ?",
+    "rang": 18,
+    "origine": "Quels sont les inconvénients du similicuir ?",
+    "domaine": null
+   },
+   {
+    "q": "Pourquoi le simili cuir s'effrite-t-il ?",
+    "rang": 19,
+    "origine": "Comment rénover du similicuir ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel produit utiliser pour réparer du simili cuir ?",
+    "rang": 20,
+    "origine": "Comment rénover du similicuir ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment recouvrir un tabouret de bar en similicuir ?",
+    "rang": 21,
+    "origine": "Comment puis-je rénover ma chaise en simili cuir ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment réparer du similicuir qui s'effrite ?",
+    "rang": 22,
+    "origine": "Comment puis-je rénover ma chaise en simili cuir ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel produit pour nettoyer le similicuir ?",
+    "rang": 23,
+    "origine": "Quelle est la protection pour le simili cuir ?",
+    "domaine": null
+   },
+   {
+    "q": "Quels sont les inconvénients du simili cuir ?",
+    "rang": 24,
+    "origine": "Quelle est la protection pour le simili cuir ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment prendre soin du similicuir ?",
+    "rang": 25,
+    "origine": "Quelle est la protection pour le simili cuir ?",
+    "domaine": null
+   },
+   {
+    "q": "Où ne pas utiliser le savon noir ?",
+    "rang": 26,
+    "origine": "Comment nettoyer du simili cuir avec du savon noir ?",
+    "domaine": null
+   },
+   {
+    "q": "Est-ce que le savon noir est bon pour le cuir ?",
+    "rang": 27,
+    "origine": "Comment nettoyer du simili cuir avec du savon noir ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment utiliser le bicarbonate de soude pour nettoyer le cuir ?",
+    "rang": 28,
+    "origine": "Comment nettoyer du simili cuir avec du savon noir ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel est un nettoyant naturel pour le cuir ?",
+    "rang": 29,
+    "origine": "Est-ce que le vinaigre blanc abîme le cuir ?",
+    "domaine": null
+   },
+   {
+    "q": "Qu'est-ce qu'il ne faut pas nettoyer avec du vinaigre blanc ?",
+    "rang": 30,
+    "origine": "Est-ce que le vinaigre blanc abîme le cuir ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment nettoyer du similicuir blanc qui a jauni ?",
+    "rang": 31,
+    "origine": "Est-ce que le vinaigre blanc abîme le cuir ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment nettoyer une chaise en simili cuir ?",
+    "rang": 32,
+    "origine": "Comment enlever des taches sur du similicuir blanc ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment nettoyer un fauteuil en skai ?",
+    "rang": 33,
+    "origine": "Comment enlever des taches sur du similicuir blanc ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment enlever des auréoles sur du cuir ?",
+    "rang": 34,
+    "origine": "Comment enlever la crasse du cuir ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment nettoyer du cuir très sale ?",
+    "rang": 35,
+    "origine": "Comment enlever la crasse du cuir ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel savon pour nettoyer le cuir ?",
+    "rang": 36,
+    "origine": "Comment enlever la crasse du cuir ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel produit puis-je utiliser pour rénover du simili cuir ?",
+    "rang": 37,
+    "origine": "Quel produit utiliser pour nettoyer du similicuir ?",
+    "domaine": null
+   },
+   {
+    "q": "Qu'est-ce que le skai ?",
+    "rang": 38,
+    "origine": "Comment restaurer un fauteuil en skai ?",
+    "domaine": null
+   },
+   {
+    "q": "Combien coûte la restauration d'un fauteuil en cuir ?",
+    "rang": 39,
+    "origine": "Comment restaurer un fauteuil en skai ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment rénover un fauteuil ?",
+    "rang": 40,
+    "origine": "Comment restaurer un fauteuil en skai ?",
+    "domaine": null
+   }
+  ],
+  "assoc": [
+   "Nettoyer simili cuir bicarbonate",
+   "Nettoyer du skaï très sales",
+   "Comment nettoyer des chaises en simili cuir noir",
+   "Nettoyer simili cuir savon noir",
+   "Comment nettoyer du skaï",
+   "Nettoyer simili cuir blanc jauni",
+   "Produit entretien simili cuir",
+   "Nettoyer du simili cuir noir",
+   "Navigation par pages"
+  ],
+  "clics": 14,
+  "date": "2026-11-23T16:04:17.325Z"
+ },
+ "tabouret de bar rotin entretien": {
+  "paa": [
+   {
+    "q": "Quel produit pour entretenir le rotin ?",
+    "rang": 1,
+    "origine": "initiale",
+    "domaine": "brindouest.com"
+   },
+   {
+    "q": "Comment nettoyer des tabourets de bar ?",
+    "rang": 2,
+    "origine": "initiale",
+    "domaine": "by-crea.com"
+   },
+   {
+    "q": "Comment redonner vie au rotin ?",
+    "rang": 3,
+    "origine": "initiale",
+    "domaine": "fauvette.com"
+   },
+   {
+    "q": "Comment nettoyer du rotin qui a noirci ?",
+    "rang": 4,
+    "origine": "initiale",
+    "domaine": "brindouest.com"
+   },
+   {
+    "q": "Comment redonner de l'éclat à de l'osier ?",
+    "rang": 5,
+    "origine": "Quel produit pour entretenir le rotin ?",
+    "domaine": "4-pieds.com"
+   },
+   {
+    "q": "Comment puis-je rénover un fauteuil en rotin ?",
+    "rang": 6,
+    "origine": "Quel produit pour entretenir le rotin ?",
+    "domaine": "naturedurotin.fr"
+   },
+   {
+    "q": "Quel est le produit le plus efficace pour nettoyer ?",
+    "rang": 7,
+    "origine": "Comment nettoyer des tabourets de bar ?",
+    "domaine": "quechoisir.org"
+   },
+   {
+    "q": "Comment puis-je refaire l'assise de mon tabouret de bar ?",
+    "rang": 8,
+    "origine": "Comment nettoyer des tabourets de bar ?",
+    "domaine": "4-pieds.com"
+   },
+   {
+    "q": "Comment enlever la crasse sur le bois ?",
+    "rang": 9,
+    "origine": "Comment nettoyer des tabourets de bar ?",
+    "domaine": "bowa-concept.com"
+   },
+   {
+    "q": "Comment rénover une chaise en rotin ?",
+    "rang": 10,
+    "origine": "Comment redonner vie au rotin ?",
+    "domaine": "jardiland.com"
+   },
+   {
+    "q": "Comment nettoyer un meuble en osier rotin ?",
+    "rang": 11,
+    "origine": "Comment redonner vie au rotin ?",
+    "domaine": "4-pieds.com"
+   },
+   {
+    "q": "Faut-il peindre du rotin avec du vernis ?",
+    "rang": 12,
+    "origine": "Comment redonner vie au rotin ?",
+    "domaine": "naturedurotin.fr"
+   },
+   {
+    "q": "Quelle huile pour le rotin ?",
+    "rang": 13,
+    "origine": "Comment nettoyer du rotin qui a noirci ?",
+    "domaine": "brindouest.com"
+   },
+   {
+    "q": "Quel effet a le vinaigre blanc sur du bois ?",
+    "rang": 14,
+    "origine": "Comment nettoyer du rotin qui a noirci ?",
+    "domaine": "compagnie-bicarbonate.com"
+   },
+   {
+    "q": "Comment éclaircir du rotin foncé ?",
+    "rang": 15,
+    "origine": "Comment nettoyer du rotin qui a noirci ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment utiliser de l'huile de lin pour entretenir le rotin ?",
+    "rang": 16,
+    "origine": "Comment redonner de l'éclat à de l'osier ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la différence entre rotin et osier ?",
+    "rang": 17,
+    "origine": "Comment redonner de l'éclat à de l'osier ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment rénover un fauteuil en rotin noirci ?",
+    "rang": 18,
+    "origine": "Comment redonner de l'éclat à de l'osier ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment protéger un fauteuil en rotin ?",
+    "rang": 19,
+    "origine": "Comment puis-je rénover un fauteuil en rotin ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment nettoyer du rotin vernis ?",
+    "rang": 20,
+    "origine": "Comment puis-je rénover un fauteuil en rotin ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment puis-je rénover un vieux fauteuil ?",
+    "rang": 21,
+    "origine": "Comment puis-je rénover un fauteuil en rotin ?",
+    "domaine": null
+   },
+   {
+    "q": "Qu'est-ce qu'il ne faut pas nettoyer avec le vinaigre blanc ?",
+    "rang": 22,
+    "origine": "Quel est le produit le plus efficace pour nettoyer ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel est le produit le plus efficace ?",
+    "rang": 23,
+    "origine": "Quel est le produit le plus efficace pour nettoyer ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel produit pour nettoyer un WC encrasse ?",
+    "rang": 24,
+    "origine": "Quel est le produit le plus efficace pour nettoyer ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel est le prix d'un tabouret de bar ?",
+    "rang": 25,
+    "origine": "Comment puis-je refaire l'assise de mon tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment recouvrir un tabouret de bar avec dossier ?",
+    "rang": 26,
+    "origine": "Comment puis-je refaire l'assise de mon tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment puis-je refaire l'assise de ma chaise bistrot ?",
+    "rang": 27,
+    "origine": "Comment puis-je refaire l'assise de mon tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Le savon noir est-il efficace pour nettoyer le bois ?",
+    "rang": 28,
+    "origine": "Comment enlever la crasse sur le bois ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est l'astuce de grand mère pour faire briller le bois ?",
+    "rang": 29,
+    "origine": "Comment enlever la crasse sur le bois ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment nettoyer du bois très sale ?",
+    "rang": 30,
+    "origine": "Comment enlever la crasse sur le bois ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment puis-je redonner vie à mon rotin ?",
+    "rang": 31,
+    "origine": "Comment rénover une chaise en rotin ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment nettoyer le rotin ancien ?",
+    "rang": 32,
+    "origine": "Comment rénover une chaise en rotin ?",
+    "domaine": null
+   },
+   {
+    "q": "Peut-on peindre du rotin avec du vernis ?",
+    "rang": 33,
+    "origine": "Comment rénover une chaise en rotin ?",
+    "domaine": null
+   },
+   {
+    "q": "Est-ce que l'osier se lave ?",
+    "rang": 34,
+    "origine": "Comment nettoyer un meuble en osier rotin ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment rénover des chaises en rotin ?",
+    "rang": 35,
+    "origine": "Comment nettoyer un meuble en osier rotin ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel vernis pour le rotin ?",
+    "rang": 36,
+    "origine": "Faut-il peindre du rotin avec du vernis ?",
+    "domaine": null
+   },
+   {
+    "q": "Est-ce que le rotin se peinture ?",
+    "rang": 37,
+    "origine": "Faut-il peindre du rotin avec du vernis ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle peinture utiliser pour peindre du rotin ?",
+    "rang": 38,
+    "origine": "Faut-il peindre du rotin avec du vernis ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment nettoyer un meuble très encrassé ?",
+    "rang": 39,
+    "origine": "Quelle huile pour le rotin ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment protéger le rotin en extérieur ?",
+    "rang": 40,
+    "origine": "Quelle huile pour le rotin ?",
+    "domaine": null
+   },
+   {
+    "q": "Est-ce que l'huile de lin est adaptée pour le teck ?",
+    "rang": 41,
+    "origine": "Quelle huile pour le rotin ?",
+    "domaine": null
+   },
+   {
+    "q": "Pourquoi mettre du vinaigre blanc ?",
+    "rang": 42,
+    "origine": "Quel effet a le vinaigre blanc sur du bois ?",
+    "domaine": null
+   },
+   {
+    "q": "Est-ce que je peux utiliser du savon noir pour nettoyer du bois vernis ?",
+    "rang": 43,
+    "origine": "Quel effet a le vinaigre blanc sur du bois ?",
+    "domaine": null
+   }
+  ],
+  "assoc": [
+   "Nettoyer rotin noirci",
+   "Entretien rotin extérieur",
+   "Comment nettoyer du rotin vernis",
+   "Entretien rotin huile de lin",
+   "Comment nettoyer du rotin tressé",
+   "Nettoyer rotin moisi",
+   "Navigation par pages"
+  ],
+  "clics": 14,
+  "date": "2026-11-23T16:05:01.189Z"
+ },
+ "tabouret de bar en plexiglas transparent": {
+  "paa": [],
+  "assoc": [
+   "Tabouret de bar transparent IKEA",
+   "Tabouret transparent IKEA",
+   "Tabouret de bar transparent gifi",
+   "Tabouret de bar transparent BUT",
+   "Tabouret plexiglas transparent",
+   "Tabouret de Bar Transparent amazon",
+   "Navigation par pages"
+  ],
+  "clics": 0,
+  "date": "2026-11-23T16:05:18.949Z"
+ },
+ "tabouret de bar extérieur quelle matière": {
+  "paa": [
+   {
+    "q": "Quelle est la matière la plus résistante pour un salon de jardin ?",
+    "rang": 1,
+    "origine": "initiale",
+    "domaine": "oviala.com"
+   },
+   {
+    "q": "Quelle est la meilleure matière pour une table d'extérieur ?",
+    "rang": 2,
+    "origine": "initiale",
+    "domaine": "lafuma-mobilier.fr"
+   },
+   {
+    "q": "Quel revêtement pour un bar ?",
+    "rang": 3,
+    "origine": "initiale",
+    "domaine": "barcircus.com"
+   },
+   {
+    "q": "Quel tabouret de bar choisir ?",
+    "rang": 4,
+    "origine": "initiale",
+    "domaine": "leroymerlin.fr"
+   },
+   {
+    "q": "Quel matériau résiste le mieux aux intempéries ?",
+    "rang": 5,
+    "origine": "Quelle est la matière la plus résistante pour un salon de jardin ?",
+    "domaine": "gammvert.fr"
+   },
+   {
+    "q": "Quelle chaise d'extérieur ne rouille pas ?",
+    "rang": 6,
+    "origine": "Quelle est la matière la plus résistante pour un salon de jardin ?",
+    "domaine": "gammvert.fr"
+   },
+   {
+    "q": "Quelle table de jardin peut rester dehors toute l'année ?",
+    "rang": 7,
+    "origine": "Quelle est la meilleure matière pour une table d'extérieur ?",
+    "domaine": "jardiland.com"
+   },
+   {
+    "q": "Quel matériau pour un meuble extérieur ?",
+    "rang": 8,
+    "origine": "Quelle est la meilleure matière pour une table d'extérieur ?",
+    "domaine": "4-pieds.com"
+   },
+   {
+    "q": "Quels sont les inconvénients d'une table en aluminium ?",
+    "rang": 9,
+    "origine": "Quelle est la meilleure matière pour une table d'extérieur ?",
+    "domaine": "verano-design.com"
+   },
+   {
+    "q": "Comment faire un bar extérieur ?",
+    "rang": 10,
+    "origine": "Quel revêtement pour un bar ?",
+    "domaine": "youtube.com"
+   },
+   {
+    "q": "Quelles sont les tendances bar pour 2026 ?",
+    "rang": 11,
+    "origine": "Quel revêtement pour un bar ?",
+    "domaine": "distilnews.fr"
+   },
+   {
+    "q": "Quelle est la couleur tendance pour un bar ?",
+    "rang": 12,
+    "origine": "Quel revêtement pour un bar ?",
+    "domaine": "rhinov.fr"
+   },
+   {
+    "q": "Quelle est la taille idéale d'un tabouret de bar ?",
+    "rang": 13,
+    "origine": "Quel tabouret de bar choisir ?",
+    "domaine": "delavelle-design.fr"
+   },
+   {
+    "q": "Quel est le prix d'un tabouret de bar ?",
+    "rang": 14,
+    "origine": "Quel tabouret de bar choisir ?",
+    "domaine": "mondedutabouret.fr"
+   },
+   {
+    "q": "Qui sont les fabricants de tabourets de bar ?",
+    "rang": 15,
+    "origine": "Quel tabouret de bar choisir ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la matière la plus résistante ?",
+    "rang": 16,
+    "origine": "Quel matériau résiste le mieux aux intempéries ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel bois résiste le mieux aux intempéries ?",
+    "rang": 17,
+    "origine": "Quel matériau résiste le mieux aux intempéries ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel est le métal le plus résistant et léger ?",
+    "rang": 18,
+    "origine": "Quel matériau résiste le mieux aux intempéries ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle matière pour mobilier extérieur ?",
+    "rang": 19,
+    "origine": "Quelle chaise d'extérieur ne rouille pas ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel est le mobilier extérieur résistant aux intempéries ?",
+    "rang": 20,
+    "origine": "Quelle chaise d'extérieur ne rouille pas ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la meilleure marque de mobilier d'extérieur ?",
+    "rang": 21,
+    "origine": "Quelle chaise d'extérieur ne rouille pas ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle matière pour table extérieure ?",
+    "rang": 22,
+    "origine": "Quelle table de jardin peut rester dehors toute l'année ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle table de jardin est résistante aux intempéries ?",
+    "rang": 23,
+    "origine": "Quelle table de jardin peut rester dehors toute l'année ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel bois résiste le mieux en extérieur ?",
+    "rang": 24,
+    "origine": "Quel matériau pour un meuble extérieur ?",
+    "domaine": null
+   },
+   {
+    "q": "Est-il possible de laisser une table en aluminium dehors ?",
+    "rang": 25,
+    "origine": "Quels sont les inconvénients d'une table en aluminium ?",
+    "domaine": null
+   },
+   {
+    "q": "L'aluminium chauffe-t-il au soleil ?",
+    "rang": 26,
+    "origine": "Quels sont les inconvénients d'une table en aluminium ?",
+    "domaine": null
+   },
+   {
+    "q": "Quels sont les avis sur les tables de jardin en aluminium ?",
+    "rang": 27,
+    "origine": "Quels sont les inconvénients d'une table en aluminium ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la largeur idéale d'une planche de bar ?",
+    "rang": 28,
+    "origine": "Comment faire un bar extérieur ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment créer un bar dans sa maison soi-même ?",
+    "rang": 29,
+    "origine": "Comment faire un bar extérieur ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle taille minimum pour un bar ?",
+    "rang": 30,
+    "origine": "Comment faire un bar extérieur ?",
+    "domaine": null
+   },
+   {
+    "q": "Quels sont les produits tendance pour 2026 ?",
+    "rang": 31,
+    "origine": "Quelles sont les tendances bar pour 2026 ?",
+    "domaine": null
+   },
+   {
+    "q": "Qu'est-ce qui rapporte le plus dans un bar ?",
+    "rang": 32,
+    "origine": "Quelles sont les tendances bar pour 2026 ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel est le bar le plus original du monde ?",
+    "rang": 33,
+    "origine": "Quelles sont les tendances bar pour 2026 ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle couleur attire le bar ?",
+    "rang": 34,
+    "origine": "Quelle est la couleur tendance pour un bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelles sont les tendances couleurs pour 2026 ?",
+    "rang": 35,
+    "origine": "Quelle est la couleur tendance pour un bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment dynamiser un bar ?",
+    "rang": 36,
+    "origine": "Quelle est la couleur tendance pour un bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment choisir ses tabourets de bar ?",
+    "rang": 37,
+    "origine": "Quelle est la taille idéale d'un tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de tabouret de bar choisir pour une table de 90 cm de haut ?",
+    "rang": 38,
+    "origine": "Quelle est la taille idéale d'un tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour un bar de 85 cm ?",
+    "rang": 39,
+    "origine": "Quelle est la taille idéale d'un tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je trouver un tabouret de bar extérieur ?",
+    "rang": 40,
+    "origine": "Quel est le prix d'un tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je trouver un tabouret chez Brico Dépôt ?",
+    "rang": 41,
+    "origine": "Quel est le prix d'un tabouret de bar ?",
+    "domaine": null
+   }
+  ],
+  "assoc": [
+   "Tabouret de bar extérieur avec dossier",
+   "Tabouret de bar, extérieur IKEA",
+   "Tabouret de bar extérieur Gifi",
+   "Tabouret de bar extérieur en aluminium",
+   "Tabouret de bar extérieur Leroy Merlin",
+   "Tabouret de bar extérieur professionnel",
+   "Navigation par pages"
+  ],
+  "clics": 14,
+  "date": "2026-11-23T16:06:01.812Z"
+ },
+ "tabouret de bar qui descend tout seul": {
+  "paa": [
+   {
+    "q": "Pourquoi mon tabouret de bar descend tout seul ?",
+    "rang": 1,
+    "origine": "initiale",
+    "domaine": "4-pieds.com"
+   },
+   {
+    "q": "Que faire si mon siège descend tout seul ?",
+    "rang": 2,
+    "origine": "initiale",
+    "domaine": "fr.sihoo.com"
+   },
+   {
+    "q": "Comment puis-je refaire l'assise de mon tabouret de bar ?",
+    "rang": 3,
+    "origine": "initiale",
+    "domaine": "4-pieds.com"
+   },
+   {
+    "q": "Comment remplacer le piston d'une chaise de bureau ?",
+    "rang": 4,
+    "origine": "initiale",
+    "domaine": "jungheinrich-profishop.fr"
+   },
+   {
+    "q": "Que faire si mon fauteuil de bureau se baisse tout seul ?",
+    "rang": 5,
+    "origine": "Pourquoi mon tabouret de bar descend tout seul ?",
+    "domaine": "prosiege.fr"
+   },
+   {
+    "q": "Comment rehausser un tabouret de bar ?",
+    "rang": 6,
+    "origine": "Pourquoi mon tabouret de bar descend tout seul ?",
+    "domaine": "4-pieds.com"
+   },
+   {
+    "q": "C'est quoi le rocking chair ?",
+    "rang": 7,
+    "origine": "Que faire si mon siège descend tout seul ?",
+    "domaine": "petiteamelie.fr"
+   },
+   {
+    "q": "Comment empêcher un fauteuil de bureau de descendre ?",
+    "rang": 8,
+    "origine": "Que faire si mon siège descend tout seul ?",
+    "domaine": "adopteunbureau.fr"
+   },
+   {
+    "q": "Quelle chaise aide à se lever ?",
+    "rang": 9,
+    "origine": "Que faire si mon siège descend tout seul ?",
+    "domaine": "amazon.fr"
+   },
+   {
+    "q": "Quel est le prix d'un tabouret de bar ?",
+    "rang": 10,
+    "origine": "Comment puis-je refaire l'assise de mon tabouret de bar ?",
+    "domaine": "mondedutabouret.fr"
+   },
+   {
+    "q": "Comment puis-je refaire l'assise de ma chaise bistrot ?",
+    "rang": 11,
+    "origine": "Comment puis-je refaire l'assise de mon tabouret de bar ?",
+    "domaine": "lionshome.fr"
+   },
+   {
+    "q": "Où puis-je trouver un couvre-tabouret de bar ?",
+    "rang": 12,
+    "origine": "Comment puis-je refaire l'assise de mon tabouret de bar ?",
+    "domaine": "housse-design.com"
+   },
+   {
+    "q": "Comment réparer une chaise de bureau qui descend ?",
+    "rang": 13,
+    "origine": "Comment remplacer le piston d'une chaise de bureau ?",
+    "domaine": "adopteunbureau.fr"
+   },
+   {
+    "q": "Quelle est la durée de vie moyenne d'une chaise de bureau ?",
+    "rang": 14,
+    "origine": "Comment remplacer le piston d'une chaise de bureau ?",
+    "domaine": "hjh-office.fr"
+   },
+   {
+    "q": "Comment enlever un vérin ?",
+    "rang": 15,
+    "origine": "Comment remplacer le piston d'une chaise de bureau ?",
+    "domaine": null
+   },
+   {
+    "q": "Que faire si mon fauteuil descend tout seul ?",
+    "rang": 16,
+    "origine": "Que faire si mon fauteuil de bureau se baisse tout seul ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment remplacer le vérin d'une chaise de bureau ?",
+    "rang": 17,
+    "origine": "Que faire si mon fauteuil de bureau se baisse tout seul ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment démonter un piston de chaise de bureau ?",
+    "rang": 18,
+    "origine": "Que faire si mon fauteuil de bureau se baisse tout seul ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment refaire l'assise d'un tabouret de bar ?",
+    "rang": 19,
+    "origine": "Comment rehausser un tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour un bar de 80 cm ?",
+    "rang": 20,
+    "origine": "Comment rehausser un tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment rehausser un fauteuil trop bas ?",
+    "rang": 21,
+    "origine": "Comment rehausser un tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel est le prix d'un fauteuil rocking chair ?",
+    "rang": 22,
+    "origine": "C'est quoi le rocking chair ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel rocking chair choisir ?",
+    "rang": 23,
+    "origine": "C'est quoi le rocking chair ?",
+    "domaine": null
+   },
+   {
+    "q": "Quels sont les bienfaits du rocking chair ?",
+    "rang": 24,
+    "origine": "C'est quoi le rocking chair ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment réparer une chaise de bureau qui descend toute seule ?",
+    "rang": 25,
+    "origine": "Comment empêcher un fauteuil de bureau de descendre ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelles sont les astuces pour rehausser un bureau ?",
+    "rang": 26,
+    "origine": "Comment empêcher un fauteuil de bureau de descendre ?",
+    "domaine": null
+   },
+   {
+    "q": "Que faire si ma chaise couine ?",
+    "rang": 27,
+    "origine": "Comment empêcher un fauteuil de bureau de descendre ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel est le meilleur fauteuil pour une personne âgée ?",
+    "rang": 28,
+    "origine": "Quelle chaise aide à se lever ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle chaise est confortable pour une personne âgée ?",
+    "rang": 29,
+    "origine": "Quelle chaise aide à se lever ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle chaise est adaptée aux personnes âgées ?",
+    "rang": 30,
+    "origine": "Quelle chaise aide à se lever ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je trouver des tabourets de bar réglables chez Maxi Bazar ?",
+    "rang": 31,
+    "origine": "Quel est le prix d'un tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel tabouret de bar choisir ?",
+    "rang": 32,
+    "origine": "Quel est le prix d'un tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je trouver des chaises de bar chez IKEA ?",
+    "rang": 33,
+    "origine": "Quel est le prix d'un tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelles sont les tendances pour les chaises de salle à manger en 2026 ?",
+    "rang": 34,
+    "origine": "Comment puis-je refaire l'assise de ma chaise bistrot ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je trouver une assise de chaise en paille chez Leroy Merlin ?",
+    "rang": 35,
+    "origine": "Comment puis-je refaire l'assise de ma chaise bistrot ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je trouver un tabouret de bar pas cher ?",
+    "rang": 36,
+    "origine": "Où puis-je trouver un couvre-tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment recouvrir un tabouret de bar avec dossier ?",
+    "rang": 37,
+    "origine": "Où puis-je trouver un couvre-tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la taille idéale pour un tabouret de bar ?",
+    "rang": 38,
+    "origine": "Où puis-je trouver un couvre-tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Que faire si ma chaise descend toute seule ?",
+    "rang": 39,
+    "origine": "Comment réparer une chaise de bureau qui descend ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment puis-je consolider une chaise qui bouge ?",
+    "rang": 40,
+    "origine": "Comment réparer une chaise de bureau qui descend ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel fauteuil pour une personne âgée ?",
+    "rang": 41,
+    "origine": "Quelle est la durée de vie moyenne d'une chaise de bureau ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel prix pour refaire un fauteuil ?",
+    "rang": 42,
+    "origine": "Quelle est la durée de vie moyenne d'une chaise de bureau ?",
+    "domaine": null
+   }
+  ],
+  "assoc": [
+   "Vérin qui descend tout seul",
+   "Tabouret de bar qui bouge",
+   "Tabouret de bar bloqué en position haute",
+   "Vérin de tabouret de bar",
+   "Comment démonter un vérin de tabouret de bar",
+   "Vérin chaise de bureau descend tout seul",
+   "Chaise de bar qui grince : que faire",
+   "Comment démonter un tabouret de bar",
+   "Navigation par pages"
+  ],
+  "clics": 14,
+  "date": "2026-11-23T16:06:49.913Z"
+ },
+ "comment réparer un tabouret de bar à vérin": {
+  "paa": [],
+  "assoc": [
+   "Vérin de tabouret de bar",
+   "Comment démonter un tabouret de bar",
+   "Tabouret de bar qui bouge",
+   "Tabouret de bar bloqué en position haute",
+   "Réparer tabouret de bar qui descend tout seul",
+   "Comment réparer un piston de chaise",
+   "Réparer assise tabouret de bar",
+   "Comment démonter un tabouret pneumatique",
+   "Navigation par pages"
+  ],
+  "clics": 0,
+  "date": "2026-11-23T16:07:06.909Z"
+ },
+ "comment monter un tabouret de bar": {
+  "paa": [],
+  "assoc": [
+   "Video montage tabouret de bar",
+   "Comment démonter un tabouret de bar",
+   "Problème montage tabouret de bar",
+   "Montage tabouret de bar Conforama",
+   "Comment démonter un vérin de tabouret de bar",
+   "Comment monter un tabouret de cuisine",
+   "Réparer vérin tabouret de bar",
+   "Tabouret de bar qui bouge",
+   "Navigation par pages"
+  ],
+  "clics": 0,
+  "date": "2026-11-23T16:07:26.255Z"
+ },
+ "comment protéger le sol des tabourets de bar": {
+  "paa": [],
+  "assoc": [
+   "Protection repose pied tabouret de bar",
+   "Protection Pied tabouret de bar Leroy Merlin",
+   "Protection caoutchouc profilé pour pieds de tabourets chaise ilot bar",
+   "Protection repose pied chaise haute",
+   "Housse tabouret de bar",
+   "Navigation par pages"
+  ],
+  "clics": 0,
+  "date": "2026-11-23T16:07:43.201Z"
+ },
+ "quel tabouret de bar pour une cuisine blanche": {
+  "paa": [
+   {
+    "q": "Comment rendre plus chaleureuse une cuisine blanche ?",
+    "rang": 1,
+    "origine": "initiale",
+    "domaine": "so-deco.fr"
+   },
+   {
+    "q": "Comment choisir ses tabourets de bar ?",
+    "rang": 2,
+    "origine": "initiale",
+    "domaine": "leroymerlin.fr"
+   },
+   {
+    "q": "Quelle couleur peut-on mettre avec une cuisine blanche ?",
+    "rang": 3,
+    "origine": "initiale",
+    "domaine": "4-pieds.com"
+   },
+   {
+    "q": "Quel plan de travail est le plus adapté à une cuisine blanche ?",
+    "rang": 4,
+    "origine": "initiale",
+    "domaine": "easyplandetravail.com"
+   },
+   {
+    "q": "Quelles sont les couleurs tendance pour la cuisine en 2026 ?",
+    "rang": 5,
+    "origine": "Comment rendre plus chaleureuse une cuisine blanche ?",
+    "domaine": "ideo-cuisines.be"
+   },
+   {
+    "q": "Quelle déco avec un meuble blanc ?",
+    "rang": 6,
+    "origine": "Comment rendre plus chaleureuse une cuisine blanche ?",
+    "domaine": "blog.gallerytendances.com"
+   },
+   {
+    "q": "Quelle est la taille idéale d'un tabouret de bar ?",
+    "rang": 7,
+    "origine": "Comment choisir ses tabourets de bar ?",
+    "domaine": "delavelle-design.fr"
+   },
+   {
+    "q": "Quel est le prix d'un tabouret de bar ?",
+    "rang": 8,
+    "origine": "Comment choisir ses tabourets de bar ?",
+    "domaine": "mondedutabouret.fr"
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour un ilot de 90cm ?",
+    "rang": 9,
+    "origine": "Comment choisir ses tabourets de bar ?",
+    "domaine": "4-pieds.com"
+   },
+   {
+    "q": "Quelle est la couleur qui se marie le mieux avec le blanc ?",
+    "rang": 10,
+    "origine": "Quelle couleur peut-on mettre avec une cuisine blanche ?",
+    "domaine": "littlecigogne.com"
+   },
+   {
+    "q": "Quelle couleur d'électroménager pour cuisine blanche ?",
+    "rang": 11,
+    "origine": "Quelle couleur peut-on mettre avec une cuisine blanche ?",
+    "domaine": "candy-home.com"
+   },
+   {
+    "q": "Quelle est la plus belle couleur pour une cuisine ?",
+    "rang": 12,
+    "origine": "Quelle couleur peut-on mettre avec une cuisine blanche ?",
+    "domaine": "youtube.com"
+   },
+   {
+    "q": "Comment rendre chaleureuse une cuisine blanche ?",
+    "rang": 13,
+    "origine": "Quel plan de travail est le plus adapté à une cuisine blanche ?",
+    "domaine": "so-deco.fr"
+   },
+   {
+    "q": "Comment faire ressortir une cuisine blanche ?",
+    "rang": 14,
+    "origine": "Quel plan de travail est le plus adapté à une cuisine blanche ?",
+    "domaine": "houzz.fr"
+   },
+   {
+    "q": "Quelles sont les tendances pour les plans de travail de cuisine en 2026 ?",
+    "rang": 15,
+    "origine": "Quel plan de travail est le plus adapté à une cuisine blanche ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelles sont les tendances cuisine pour la période 2026-2027 ?",
+    "rang": 16,
+    "origine": "Quelles sont les couleurs tendance pour la cuisine en 2026 ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelles sont les nouvelles couleurs à venir en 2026 ?",
+    "rang": 17,
+    "origine": "Quelles sont les couleurs tendance pour la cuisine en 2026 ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelles sont les tendances de crédence pour cuisine en 2026 ?",
+    "rang": 18,
+    "origine": "Quelles sont les couleurs tendance pour la cuisine en 2026 ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle couleur mettre dans une cuisine avec des meubles blancs ?",
+    "rang": 19,
+    "origine": "Quelle déco avec un meuble blanc ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment rendre chaleureuse une pièce blanche ?",
+    "rang": 20,
+    "origine": "Quelle déco avec un meuble blanc ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelles sont les couleurs tendance pour les meubles en 2026 ?",
+    "rang": 21,
+    "origine": "Quelle déco avec un meuble blanc ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel tabouret de bar choisir ?",
+    "rang": 22,
+    "origine": "Quelle est la taille idéale d'un tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de tabouret de bar choisir pour une table de 90 cm de haut ?",
+    "rang": 23,
+    "origine": "Quelle est la taille idéale d'un tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je trouver des tabourets de cuisine ?",
+    "rang": 24,
+    "origine": "Quelle est la taille idéale d'un tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je trouver des chaises de bar chez IKEA ?",
+    "rang": 25,
+    "origine": "Quel est le prix d'un tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je trouver des tabourets de comptoir chez IKEA ?",
+    "rang": 26,
+    "origine": "Quel est le prix d'un tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je trouver un tabouret chez Brico Dépôt ?",
+    "rang": 27,
+    "origine": "Quel est le prix d'un tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la bonne hauteur pour un tabouret de bar ?",
+    "rang": 28,
+    "origine": "Quelle hauteur de tabouret pour un ilot de 90cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de tabouret choisir pour un bar de 110 cm de hauteur ?",
+    "rang": 29,
+    "origine": "Quelle hauteur de tabouret pour un ilot de 90cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour un bar de 88 cm ?",
+    "rang": 30,
+    "origine": "Quelle hauteur de tabouret pour un ilot de 90cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle couleur de murs avec une cuisine blanche ?",
+    "rang": 31,
+    "origine": "Quelle est la couleur qui se marie le mieux avec le blanc ?",
+    "domaine": null
+   },
+   {
+    "q": "Qu'est-ce que la règle des 3 couleurs ?",
+    "rang": 32,
+    "origine": "Quelle est la couleur qui se marie le mieux avec le blanc ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la couleur complémentaire de blanc ?",
+    "rang": 33,
+    "origine": "Quelle est la couleur qui se marie le mieux avec le blanc ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel plan de travail mettre avec une cuisine blanche ?",
+    "rang": 34,
+    "origine": "Quelle couleur d'électroménager pour cuisine blanche ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel luminaire pour cuisine blanche ?",
+    "rang": 35,
+    "origine": "Quelle couleur d'électroménager pour cuisine blanche ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la couleur la plus chic ?",
+    "rang": 36,
+    "origine": "Comment rendre chaleureuse une cuisine blanche ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelles sont les tendances cuisines pour 2026 ?",
+    "rang": 37,
+    "origine": "Comment rendre chaleureuse une cuisine blanche ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle couleur éviter dans une cuisine ?",
+    "rang": 38,
+    "origine": "Comment faire ressortir une cuisine blanche ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment relooker une cuisine avec un budget serré ?",
+    "rang": 39,
+    "origine": "Comment faire ressortir une cuisine blanche ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle couleur de carrelage avec cuisine blanche ?",
+    "rang": 40,
+    "origine": "Comment faire ressortir une cuisine blanche ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle couleur associer avec une cuisine blanche ?",
+    "rang": 41,
+    "origine": "Comment faire ressortir une cuisine blanche ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment rendre une cuisine moderne chaleureuse ?",
+    "rang": 42,
+    "origine": "Comment faire ressortir une cuisine blanche ?",
+    "domaine": null
+   }
+  ],
+  "assoc": [
+   "Tabouret de bar, blanc IKEA",
+   "Tabouret de bar, blanc et bois IKEA",
+   "Tabouret bar blanc et bois",
+   "Tabouret de bar blanc avec dossier",
+   "Tabouret de bar Blanc maison du Monde",
+   "Tabouret de bar blanc design",
+   "Tabouret de bar blanc Conforama",
+   "Chaise haute blanche IKEA",
+   "Navigation par pages"
+  ],
+  "clics": 14,
+  "date": "2026-11-23T16:08:29.897Z"
+ },
+ "quel tabouret de bar pour une cuisine en bois": {
+  "paa": [],
+  "assoc": [
+   "Tabouret de bar en bois avec dossier et Accoudoir",
+   "Tabouret de bar en bois IKEA",
+   "Tabouret de bar en bois avec dossier IKEA",
+   "Tabouret de bar bois Lot de 4",
+   "Tabouret de bar bois scandinave",
+   "Lot de 2 Tabouret de bar Leroy Merlin",
+   "Hauteur chaise de bar pour îlot",
+   "Hauteur tabouret bar 110 cm",
+   "Navigation par pages"
+  ],
+  "clics": 0,
+  "date": "2026-11-23T16:08:45.712Z"
+ },
+ "quelle couleur de tabouret de bar choisir": {
+  "paa": [
+   {
+    "q": "Quelle est la couleur tendance pour un bar ?",
+    "rang": 1,
+    "origine": "initiale",
+    "domaine": "rhinov.fr"
+   },
+   {
+    "q": "Comment choisir ses tabourets de bar ?",
+    "rang": 2,
+    "origine": "initiale",
+    "domaine": "leroymerlin.fr"
+   },
+   {
+    "q": "Quelle couleur est la plus tendance pour une table de salle à manger ?",
+    "rang": 3,
+    "origine": "initiale",
+    "domaine": "collection.atome.black"
+   },
+   {
+    "q": "Quelles sont les couleurs tendance pour une salle à manger ?",
+    "rang": 4,
+    "origine": "initiale",
+    "domaine": "pipcke.fr"
+   },
+   {
+    "q": "Quelles sont les tendances bar pour 2026 ?",
+    "rang": 5,
+    "origine": "Quelle est la couleur tendance pour un bar ?",
+    "domaine": "distilnews.fr"
+   },
+   {
+    "q": "Quelle couleur attire le bar ?",
+    "rang": 6,
+    "origine": "Quelle est la couleur tendance pour un bar ?",
+    "domaine": "dpsg.fr"
+   },
+   {
+    "q": "Quelle est la taille idéale d'un tabouret de bar ?",
+    "rang": 7,
+    "origine": "Comment choisir ses tabourets de bar ?",
+    "domaine": "delavelle-design.fr"
+   },
+   {
+    "q": "Quel est le prix d'un tabouret de bar ?",
+    "rang": 8,
+    "origine": "Comment choisir ses tabourets de bar ?",
+    "domaine": "mondedutabouret.fr"
+   },
+   {
+    "q": "Comment rehausser des tabourets de bar ?",
+    "rang": 9,
+    "origine": "Comment choisir ses tabourets de bar ?",
+    "domaine": "4-pieds.com"
+   },
+   {
+    "q": "Quelle est la couleur la plus chic ?",
+    "rang": 10,
+    "origine": "Quelle couleur est la plus tendance pour une table de salle à manger ?",
+    "domaine": "salutbonjour.ca"
+   },
+   {
+    "q": "Quelles sont les tendances pour les tables à manger en 2026 ?",
+    "rang": 11,
+    "origine": "Quelle couleur est la plus tendance pour une table de salle à manger ?",
+    "domaine": "maisonpavane.com"
+   },
+   {
+    "q": "Quelles sont les couleurs tendance pour la peinture en 2026 ?",
+    "rang": 12,
+    "origine": "Quelle couleur est la plus tendance pour une table de salle à manger ?",
+    "domaine": "sorainstyles.com"
+   },
+   {
+    "q": "Comment rendre une salle à manger chaleureuse ?",
+    "rang": 13,
+    "origine": "Quelles sont les couleurs tendance pour une salle à manger ?",
+    "domaine": "cotemaison.fr"
+   },
+   {
+    "q": "Quelles sont les couleurs de peinture lumineuses pour le salon en 2026 ?",
+    "rang": 14,
+    "origine": "Quelles sont les couleurs tendance pour une salle à manger ?",
+    "domaine": "tableauxdumonde.com"
+   },
+   {
+    "q": "Quelles sont les tendances déco pour la salle à manger ?",
+    "rang": 15,
+    "origine": "Quelles sont les couleurs tendance pour une salle à manger ?",
+    "domaine": null
+   },
+   {
+    "q": "Quels sont les produits tendance pour 2026 ?",
+    "rang": 16,
+    "origine": "Quelles sont les tendances bar pour 2026 ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment dynamiser son bar ?",
+    "rang": 17,
+    "origine": "Quelles sont les tendances bar pour 2026 ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel est le cocktail de l'été 2026 ?",
+    "rang": 18,
+    "origine": "Quelles sont les tendances bar pour 2026 ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle couleur associer avec la couleur pêche ?",
+    "rang": 19,
+    "origine": "Quelle couleur attire le bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel est l'appât préféré du bar ?",
+    "rang": 20,
+    "origine": "Quelle couleur attire le bar ?",
+    "domaine": null
+   },
+   {
+    "q": "C'est quoi la couleur pêche ?",
+    "rang": 21,
+    "origine": "Quelle couleur attire le bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment choisir son tabouret de bar ?",
+    "rang": 22,
+    "origine": "Quelle est la taille idéale d'un tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de tabouret de bar choisir pour une table de 90 cm de haut ?",
+    "rang": 23,
+    "origine": "Quelle est la taille idéale d'un tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de tabouret choisir pour un bar de 110 cm de hauteur ?",
+    "rang": 24,
+    "origine": "Quelle est la taille idéale d'un tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je trouver des chaises de bar chez IKEA ?",
+    "rang": 25,
+    "origine": "Quel est le prix d'un tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je trouver un tabouret chez Brico Dépôt ?",
+    "rang": 26,
+    "origine": "Quel est le prix d'un tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur d'assise pour un tabouret bar ?",
+    "rang": 27,
+    "origine": "Quel est le prix d'un tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment refaire l'assise d'un tabouret de bar ?",
+    "rang": 28,
+    "origine": "Comment rehausser des tabourets de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment nettoyer des tabourets de bar ?",
+    "rang": 29,
+    "origine": "Comment rehausser des tabourets de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel est le meilleur coussin pour rehausser un fauteuil ?",
+    "rang": 30,
+    "origine": "Comment rehausser des tabourets de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle couleur tendance été 2026 ?",
+    "rang": 31,
+    "origine": "Quelle est la couleur la plus chic ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle couleur rajeunit le plus ?",
+    "rang": 32,
+    "origine": "Quelle est la couleur la plus chic ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la couleur la plus attirante ?",
+    "rang": 33,
+    "origine": "Quelle est la couleur la plus chic ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelles sont les tendances de mobilier de salon à éviter en 2026 ?",
+    "rang": 34,
+    "origine": "Quelles sont les tendances pour les tables à manger en 2026 ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelles sont les tendances déco pour le printemps-été 2026 ?",
+    "rang": 35,
+    "origine": "Quelles sont les tendances pour les tables à manger en 2026 ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment puis-je relooker ma table à manger ?",
+    "rang": 36,
+    "origine": "Quelles sont les tendances pour les tables à manger en 2026 ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la nouvelle couleur pour 2026 ?",
+    "rang": 37,
+    "origine": "Quelles sont les couleurs tendance pour la peinture en 2026 ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la couleur la plus à la mode en ce moment ?",
+    "rang": 38,
+    "origine": "Quelles sont les couleurs tendance pour la peinture en 2026 ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la couleur tendance pour le salon en 2027 ?",
+    "rang": 39,
+    "origine": "Quelles sont les couleurs tendance pour la peinture en 2026 ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelles sont les tendances déco pour la salle à manger en 2026 ?",
+    "rang": 40,
+    "origine": "Comment rendre une salle à manger chaleureuse ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment rendre son intérieur plus chic ?",
+    "rang": 41,
+    "origine": "Comment rendre une salle à manger chaleureuse ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelles sont les idées de décoration murale tendance pour la salle à manger ?",
+    "rang": 42,
+    "origine": "Comment rendre une salle à manger chaleureuse ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelles sont les couleurs tendance pour le printemps 2026 ?",
+    "rang": 43,
+    "origine": "Quelles sont les couleurs de peinture lumineuses pour le salon en 2026 ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelles sont les deux couleurs qui vont bien ensemble pour un salon ?",
+    "rang": 44,
+    "origine": "Quelles sont les couleurs de peinture lumineuses pour le salon en 2026 ?",
+    "domaine": null
+   }
+  ],
+  "assoc": [],
+  "clics": 14,
+  "date": "2026-11-23T16:09:34.409Z"
+ },
+ "tabouret de bar style industriel déco": {
+  "paa": [],
+  "assoc": [
+   "Tabouret de bar métal industriel",
+   "Tabouret de bar industriel IKEA",
+   "Tabouret de bar industriel métal avec dossier",
+   "Tabouret de bar industriel vintage",
+   "Tabouret de bar industriel maison du Monde",
+   "Tabouret de bar industriel Leroy Merlin",
+   "Navigation par pages"
+  ],
+  "clics": 0,
+  "date": "2026-11-23T16:09:50.833Z"
+ },
+ "tabouret de bar scandinave déco": {
+  "paa": [],
+  "assoc": [
+   "Tabouret de bar scandinave IKEA",
+   "Tabouret de bar scandinave maison du Monde",
+   "Tabouret de bar scandinave lot de 2",
+   "Tabouret scandinave 65 cm",
+   "Tabouret de bar design italien",
+   "Tabouret Scandinave bois",
+   "Navigation par pages"
+  ],
+  "clics": 0,
+  "date": "2026-11-23T16:10:05.529Z"
+ },
+ "tabouret de bar tendance 2026": {
+  "paa": [],
+  "assoc": [
+   "Tabouret de bar design italien",
+   "Tabouret de bar design original",
+   "Tabouret de bar design luxe",
+   "Calicosy tabouret de bar",
+   "Tabouret de bar IKEA",
+   "Tabouret de bar qualité",
+   "Navigation par pages"
+  ],
+  "clics": 0,
+  "date": "2026-11-23T16:10:22.478Z"
+ },
+ "comment décorer un bar de cuisine": {
+  "paa": [],
+  "assoc": [
+   "Habiller un bar de cuisine",
+   "Décoration pour bar maison",
+   "Cuisine avec bar ouvert sur salon",
+   "Décoration bar professionnel",
+   "Cuisine avec bar plan de travail",
+   "Décoration bar en bois",
+   "Idée de bar maison",
+   "Décoration bar vintage",
+   "Navigation par pages"
+  ],
+  "clics": 0,
+  "date": "2026-11-23T16:10:38.937Z"
+ },
+ "comment aménager un ilot central avec tabourets": {
+  "paa": [],
+  "assoc": [
+   "Fabriquer un îlot central ikea",
+   "Que mettre sur un îlot central",
+   "Que mettre sur un îlot de cuisine",
+   "Îlot central cuisine IKEA",
+   "Îlot central cuisine",
+   "Navigation par pages"
+  ],
+  "clics": 0,
+  "date": "2026-11-23T16:10:53.786Z"
+ },
+ "quelle hauteur de bar de cuisine": {
+  "paa": [
+   {
+    "q": "Quelle est la hauteur des bars ?",
+    "rang": 1,
+    "origine": "initiale",
+    "domaine": "ynspir.com"
+   },
+   {
+    "q": "Quelle est la taille idéale pour un bar ?",
+    "rang": 2,
+    "origine": "initiale",
+    "domaine": "ynspir.com"
+   },
+   {
+    "q": "Quelle est la hauteur idéale d'un comptoir de cuisine et de bar ?",
+    "rang": 3,
+    "origine": "initiale",
+    "domaine": "lafabriqueabois.com"
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour un bar de 100 cm ?",
+    "rang": 4,
+    "origine": "initiale",
+    "domaine": "chaiseprivee.fr"
+   },
+   {
+    "q": "Quelle hauteur de bar ?",
+    "rang": 5,
+    "origine": "Quelle est la hauteur des bars ?",
+    "domaine": "delavelle-design.fr"
+   },
+   {
+    "q": "Quelle est la hauteur standard d'un plateau de bar ?",
+    "rang": 6,
+    "origine": "Quelle est la hauteur des bars ?",
+    "domaine": "lafabriqueabois.com"
+   },
+   {
+    "q": "Quelle profondeur pour un bar de cuisine ?",
+    "rang": 7,
+    "origine": "Quelle est la taille idéale pour un bar ?",
+    "domaine": "hemea.com"
+   },
+   {
+    "q": "Comment puis-je aménager un bar dans ma cuisine ?",
+    "rang": 8,
+    "origine": "Quelle est la taille idéale pour un bar ?",
+    "domaine": "leroymerlin.fr"
+   },
+   {
+    "q": "Quelle est la hauteur standard d'un comptoir de cuisine ?",
+    "rang": 9,
+    "origine": "Quelle est la taille idéale pour un bar ?",
+    "domaine": "planner5d.com"
+   },
+   {
+    "q": "Quelle est la hauteur standard d'un comptoir de bar ?",
+    "rang": 10,
+    "origine": "Quelle est la hauteur idéale d'un comptoir de cuisine et de bar ?",
+    "domaine": "ksl-living.fr"
+   },
+   {
+    "q": "Quelle est la bonne hauteur d'un plan de travail cuisine ?",
+    "rang": 11,
+    "origine": "Quelle est la hauteur idéale d'un comptoir de cuisine et de bar ?",
+    "domaine": "arthur-bonnet.com"
+   },
+   {
+    "q": "Quelle hauteur pour un mange debout ?",
+    "rang": 12,
+    "origine": "Quelle est la hauteur idéale d'un comptoir de cuisine et de bar ?",
+    "domaine": "matelpro.com"
+   },
+   {
+    "q": "Quelle hauteur d'assise pour un bar de 90 cm ?",
+    "rang": 13,
+    "origine": "Quelle hauteur de tabouret pour un bar de 100 cm ?",
+    "domaine": "4-pieds.com"
+   },
+   {
+    "q": "Quelle est la hauteur standard d'une table à manger ?",
+    "rang": 14,
+    "origine": "Quelle hauteur de tabouret pour un bar de 100 cm ?",
+    "domaine": "ynspir.com"
+   },
+   {
+    "q": "Quelle hauteur de chaise pour table 80 cm ?",
+    "rang": 15,
+    "origine": "Quelle hauteur de tabouret pour un bar de 100 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour un bar de 110 cm ?",
+    "rang": 16,
+    "origine": "Quelle hauteur de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la hauteur standard d'une table de cuisine ?",
+    "rang": 17,
+    "origine": "Quelle hauteur de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la hauteur idéale pour un bar de cuisine ?",
+    "rang": 18,
+    "origine": "Quelle est la hauteur standard d'un plateau de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la taille standard d'un bar ?",
+    "rang": 19,
+    "origine": "Quelle est la hauteur standard d'un plateau de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la hauteur idéale d'un bar de café avec tabouret ?",
+    "rang": 20,
+    "origine": "Quelle est la hauteur standard d'un plateau de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelles sont les normes à respecter dans un bar ?",
+    "rang": 21,
+    "origine": "Quelle profondeur pour un bar de cuisine ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel espace derrière un bar ?",
+    "rang": 22,
+    "origine": "Comment puis-je aménager un bar dans ma cuisine ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la dimension standard d'un comptoir de cuisine ?",
+    "rang": 23,
+    "origine": "Comment puis-je aménager un bar dans ma cuisine ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment fabriquer un plan de travail pour un bar ?",
+    "rang": 24,
+    "origine": "Comment puis-je aménager un bar dans ma cuisine ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel est le meilleur comptoir de cuisine ?",
+    "rang": 25,
+    "origine": "Quelle est la hauteur standard d'un comptoir de cuisine ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la bonne hauteur pour des meubles de cuisine ?",
+    "rang": 26,
+    "origine": "Quelle est la hauteur standard d'un comptoir de cuisine ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la taille idéale d'un bar de cuisine ?",
+    "rang": 27,
+    "origine": "Quelle est la hauteur standard d'un comptoir de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle dimension pour le bar ?",
+    "rang": 28,
+    "origine": "Quelle est la hauteur standard d'un comptoir de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la hauteur standard d'une cuisine IKEA ?",
+    "rang": 29,
+    "origine": "Quelle est la bonne hauteur d'un plan de travail cuisine ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelles sont les 3 règles d'or qu'il faut respecter lors de la construction d'une cuisine ?",
+    "rang": 30,
+    "origine": "Quelle est la bonne hauteur d'un plan de travail cuisine ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la taille idéale d'une cuisine ?",
+    "rang": 31,
+    "origine": "Quelle est la bonne hauteur d'un plan de travail cuisine ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la hauteur idéale d'une table de cuisine ?",
+    "rang": 32,
+    "origine": "Quelle hauteur pour un mange debout ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la taille standard d'un mange-debout ?",
+    "rang": 33,
+    "origine": "Quelle hauteur pour un mange debout ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle taille de table basse par rapport au canapé ?",
+    "rang": 34,
+    "origine": "Quelle hauteur pour un mange debout ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour un bar de 80 cm ?",
+    "rang": 35,
+    "origine": "Quelle hauteur d'assise pour un bar de 90 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur pour faire un bar ?",
+    "rang": 36,
+    "origine": "Quelle hauteur d'assise pour un bar de 90 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur d'assise pour bar 110 cm ?",
+    "rang": 37,
+    "origine": "Quelle hauteur d'assise pour un bar de 90 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la hauteur idéale pour une table mange-debout dans une cuisine ?",
+    "rang": 38,
+    "origine": "Quelle est la hauteur standard d'une table à manger ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la tendance des tables basses ?",
+    "rang": 39,
+    "origine": "Quelle est la hauteur standard d'une table à manger ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur d'assise pour une table de 75 cm ?",
+    "rang": 40,
+    "origine": "Quelle est la hauteur standard d'une table à manger ?",
+    "domaine": null
+   }
+  ],
+  "assoc": [
+   "Hauteur standard comptoir bar",
+   "Hauteur bar 120 cm",
+   "Hauteur d'un bar de cuisine",
+   "Hauteur tabouret bar 110 cm",
+   "Hauteur bar cuisine IKEA",
+   "Hauteur d'un bar de café",
+   "Hauteur d' un tabouret de bar",
+   "Hauteur îlot bar cuisine",
+   "Navigation par pages"
+  ],
+  "clics": 14,
+  "date": "2026-11-23T16:11:34.101Z"
+ },
+ "quelle hauteur pour un plan snack": {
+  "paa": [
+   {
+    "q": "Quelle est la hauteur idéale pour un plan de travail ?",
+    "rang": 1,
+    "origine": "initiale",
+    "domaine": "arthur-bonnet.com"
+   },
+   {
+    "q": "Quelles sont les 3 règles d'or qu'il faut respecter lors de la construction d'une cuisine ?",
+    "rang": 2,
+    "origine": "initiale",
+    "domaine": "destock-menuiserie.fr"
+   },
+   {
+    "q": "Quelle est la bonne hauteur pour une table à manger ?",
+    "rang": 3,
+    "origine": "initiale",
+    "domaine": "oberian.fr"
+   },
+   {
+    "q": "Quelle est la hauteur standard d'un comptoir de cuisine ?",
+    "rang": 4,
+    "origine": "initiale",
+    "domaine": "planner5d.com"
+   },
+   {
+    "q": "Quelle est la hauteur d'un plan de travail Ikea ?",
+    "rang": 5,
+    "origine": "Quelle est la hauteur idéale pour un plan de travail ?",
+    "domaine": "ikea.com"
+   },
+   {
+    "q": "Quelle est la meilleure épaisseur pour un plan de travail ?",
+    "rang": 6,
+    "origine": "Quelle est la hauteur idéale pour un plan de travail ?",
+    "domaine": "ilicut.com"
+   },
+   {
+    "q": "Quelle profondeur pour un plan de travail cuisine ?",
+    "rang": 7,
+    "origine": "Quelles sont les 3 règles d'or qu'il faut respecter lors de la construction d'une cuisine ?",
+    "domaine": "cuisines-references.fr"
+   },
+   {
+    "q": "Quelle est la meilleure matière pour un plan de travail en cuisine ?",
+    "rang": 8,
+    "origine": "Quelles sont les 3 règles d'or qu'il faut respecter lors de la construction d'une cuisine ?",
+    "domaine": "cuisine-plus.fr"
+   },
+   {
+    "q": "Où mettre le frigo dans une petite cuisine ?",
+    "rang": 9,
+    "origine": "Quelles sont les 3 règles d'or qu'il faut respecter lors de la construction d'une cuisine ?",
+    "domaine": "youtube.com"
+   },
+   {
+    "q": "Quelle taille de table basse par rapport au canapé ?",
+    "rang": 10,
+    "origine": "Quelle est la bonne hauteur pour une table à manger ?",
+    "domaine": "histoiressingulieres.fr"
+   },
+   {
+    "q": "Où placer la table à manger ?",
+    "rang": 11,
+    "origine": "Quelle est la bonne hauteur pour une table à manger ?",
+    "domaine": "idmarket.com"
+   },
+   {
+    "q": "Quelle est la largeur idéale d'une table à manger ?",
+    "rang": 12,
+    "origine": "Quelle est la bonne hauteur pour une table à manger ?",
+    "domaine": "artmeta.fr"
+   },
+   {
+    "q": "Quelle est la hauteur idéale pour un plan snack ?",
+    "rang": 13,
+    "origine": "Quelle est la hauteur standard d'un comptoir de cuisine ?",
+    "domaine": "lafabriqueabois.com"
+   },
+   {
+    "q": "Quelle est la bonne hauteur pour un plan de travail cuisine ?",
+    "rang": 14,
+    "origine": "Quelle est la hauteur standard d'un comptoir de cuisine ?",
+    "domaine": "ikea.com"
+   },
+   {
+    "q": "Quelle est la profondeur standard d'un comptoir lunch ?",
+    "rang": 15,
+    "origine": "Quelle est la hauteur standard d'un comptoir de cuisine ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la hauteur d'un meuble IKEA PAX ?",
+    "rang": 16,
+    "origine": "Quelle est la hauteur d'un plan de travail Ikea ?",
+    "domaine": null
+   },
+   {
+    "q": "Est-ce que le plan de travail doit dépasser des meubles ?",
+    "rang": 17,
+    "origine": "Quelle est la hauteur d'un plan de travail Ikea ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel est l'espace idéal entre les meubles hauts et bas de cuisine ?",
+    "rang": 18,
+    "origine": "Quelle est la hauteur d'un plan de travail Ikea ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel est le plan de travail le plus solide ?",
+    "rang": 19,
+    "origine": "Quelle est la meilleure épaisseur pour un plan de travail ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est l'épaisseur standard d'un plan de travail stratifié ?",
+    "rang": 20,
+    "origine": "Quelle est la meilleure épaisseur pour un plan de travail ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle épaisseur de plan de travail choisir, 28 mm ou 38 mm ?",
+    "rang": 21,
+    "origine": "Quelle est la meilleure épaisseur pour un plan de travail ?",
+    "domaine": null
+   },
+   {
+    "q": "Où trouver un plan de travail de 70cm de profondeur ?",
+    "rang": 22,
+    "origine": "Quelle profondeur pour un plan de travail cuisine ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle distance entre plan de travail et meuble haut ?",
+    "rang": 23,
+    "origine": "Quelle profondeur pour un plan de travail cuisine ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la hauteur standard des meubles hauts et bas de cuisine chez IKEA ?",
+    "rang": 24,
+    "origine": "Quelle profondeur pour un plan de travail cuisine ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelles sont les tendances pour les plans de travail de cuisine en 2026 ?",
+    "rang": 25,
+    "origine": "Quelle est la meilleure matière pour un plan de travail en cuisine ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment puis-je fabriquer mon propre plan de travail ?",
+    "rang": 26,
+    "origine": "Quelle est la meilleure matière pour un plan de travail en cuisine ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel est le sol tendance pour une cuisine ?",
+    "rang": 27,
+    "origine": "Quelle est la meilleure matière pour un plan de travail en cuisine ?",
+    "domaine": null
+   },
+   {
+    "q": "Où mettre un four dans une petite cuisine ?",
+    "rang": 28,
+    "origine": "Où mettre le frigo dans une petite cuisine ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle distance entre frigo et plaque de cuisson ?",
+    "rang": 29,
+    "origine": "Où mettre le frigo dans une petite cuisine ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment aménager une petite cuisine de manière optimale ?",
+    "rang": 30,
+    "origine": "Où mettre le frigo dans une petite cuisine ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la tendance des tables basses ?",
+    "rang": 31,
+    "origine": "Quelle taille de table basse par rapport au canapé ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la distance idéale entre un canapé et une table basse ?",
+    "rang": 32,
+    "origine": "Quelle taille de table basse par rapport au canapé ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelles sont les tendances pour les tables basses en 2026 ?",
+    "rang": 33,
+    "origine": "Quelle taille de table basse par rapport au canapé ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelles sont les tendances pour les tables à manger en 2026 ?",
+    "rang": 34,
+    "origine": "Où placer la table à manger ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment mettre la table parfaitement ?",
+    "rang": 35,
+    "origine": "Où placer la table à manger ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle table à manger pour un petit salon ?",
+    "rang": 36,
+    "origine": "Où placer la table à manger ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur pour une table à manger ?",
+    "rang": 37,
+    "origine": "Quelle est la largeur idéale d'une table à manger ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle largeur pour manger ?",
+    "rang": 38,
+    "origine": "Quelle est la largeur idéale d'une table à manger ?",
+    "domaine": null
+   },
+   {
+    "q": "Combien de personnes peut accueillir une table de 160 cm ?",
+    "rang": 39,
+    "origine": "Quelle est la largeur idéale d'une table à manger ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur assise pour table 80 cm ?",
+    "rang": 40,
+    "origine": "Quelle est la hauteur idéale pour un plan snack ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je acheter une chaise de bar de 65 cm de hauteur ?",
+    "rang": 41,
+    "origine": "Quelle est la hauteur idéale pour un plan snack ?",
+    "domaine": null
+   }
+  ],
+  "assoc": [
+   "Plan snack arrondi",
+   "Plan snack cuisine",
+   "Plan snack 40 cm",
+   "Plan snack sur plan de travail",
+   "Plan snack cuisine Brico Dépôt",
+   "Hauteur standard comptoir bar",
+   "Hauteur plan de travail cuisine",
+   "Plan snack bar",
+   "Navigation par pages"
+  ],
+  "clics": 14,
+  "date": "2026-11-23T16:12:21.088Z"
+ },
+ "tabouret de bar pliant avantages": {
+  "paa": [],
+  "assoc": [
+   "Tabouret de bar pliant Gifi",
+   "Tabouret pliant avec dossier GiFi",
+   "Chaise haute PLIANTE Maxi Bazar",
+   "Maxi Bazar tabouret de bar",
+   "Tabouret de bar Bazarland",
+   "Tabouret Maxi Bazar",
+   "Navigation par pages"
+  ],
+  "clics": 0,
+  "date": "2026-11-23T16:12:41.446Z"
+ },
+ "tabouret de bar empilable": {
+  "paa": [],
+  "assoc": [
+   "Tabouret de bar empilable IKEA",
+   "Tabouret de bar empilable pas cher",
+   "Tabouret empilable avec dossier",
+   "Tabouret empilable Gifi",
+   "Tabouret haut empilable",
+   "Tabouret empilable 65 cm",
+   "Navigation par pages"
+  ],
+  "clics": 0,
+  "date": "2026-11-23T16:12:58.129Z"
+ },
+ "quel prix pour un tabouret de bar de qualité": {
+  "paa": [
+   {
+    "q": "Quel tabouret de bar choisir ?",
+    "rang": 1,
+    "origine": "initiale",
+    "domaine": "leroymerlin.fr"
+   },
+   {
+    "q": "Où acheter des chaises de qualité ?",
+    "rang": 2,
+    "origine": "initiale",
+    "domaine": "structube.com"
+   },
+   {
+    "q": "Quelle est la taille idéale pour un tabouret de bar ?",
+    "rang": 3,
+    "origine": "initiale",
+    "domaine": "delavelle-design.fr"
+   },
+   {
+    "q": "Qui sont les fabricants de tabourets de bar ?",
+    "rang": 4,
+    "origine": "initiale",
+    "domaine": "chaises-nicolle.com"
+   },
+   {
+    "q": "Quel est le prix d'un tabouret de bar ?",
+    "rang": 5,
+    "origine": "Quel tabouret de bar choisir ?",
+    "domaine": "mondedutabouret.fr"
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour un bar de 90cm ?",
+    "rang": 6,
+    "origine": "Quel tabouret de bar choisir ?",
+    "domaine": "4-pieds.com"
+   },
+   {
+    "q": "Quelles sont les chaises tendance pour 2026 ?",
+    "rang": 7,
+    "origine": "Où acheter des chaises de qualité ?",
+    "domaine": "boizar.com"
+   },
+   {
+    "q": "Quelles sont les chaises les plus solides ?",
+    "rang": 8,
+    "origine": "Où acheter des chaises de qualité ?",
+    "domaine": "4-pieds.com"
+   },
+   {
+    "q": "Qui est un fabricant de chaises de bistrot ?",
+    "rang": 9,
+    "origine": "Où acheter des chaises de qualité ?",
+    "domaine": "maisonlouisdrucker.com"
+   },
+   {
+    "q": "Où puis-je trouver un tabouret de bar contemporain ?",
+    "rang": 10,
+    "origine": "Quelle est la taille idéale pour un tabouret de bar ?",
+    "domaine": "boconcept.com"
+   },
+   {
+    "q": "Où puis-je trouver des tabourets de bar en bois ?",
+    "rang": 11,
+    "origine": "Quelle est la taille idéale pour un tabouret de bar ?",
+    "domaine": "laredoute.fr"
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour un bar de 80 cm ?",
+    "rang": 12,
+    "origine": "Quelle est la taille idéale pour un tabouret de bar ?",
+    "domaine": "delavelle-design.fr"
+   },
+   {
+    "q": "Comment choisir un tabouret bar ?",
+    "rang": 13,
+    "origine": "Qui sont les fabricants de tabourets de bar ?",
+    "domaine": "leroymerlin.fr"
+   },
+   {
+    "q": "Quelles sont les meilleures marques de mobilier ?",
+    "rang": 14,
+    "origine": "Qui sont les fabricants de tabourets de bar ?",
+    "domaine": "direct-d-sign.com"
+   },
+   {
+    "q": "Où puis-je trouver des tabourets de bar dans le magasin JYSK ?",
+    "rang": 15,
+    "origine": "Qui sont les fabricants de tabourets de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je trouver des chaises de bar chez IKEA ?",
+    "rang": 16,
+    "origine": "Quel est le prix d'un tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je trouver un tabouret chez Brico Dépôt ?",
+    "rang": 17,
+    "origine": "Quel est le prix d'un tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelles sont les dimensions standard d'un tabouret de bar ?",
+    "rang": 18,
+    "origine": "Quel est le prix d'un tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la bonne hauteur pour un tabouret ?",
+    "rang": 19,
+    "origine": "Quelle hauteur de tabouret pour un bar de 90cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je trouver une chaise pour table haute de 90 cm ?",
+    "rang": 20,
+    "origine": "Quelle hauteur de tabouret pour un bar de 90cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de tabouret choisir pour un bar de 110 cm de hauteur ?",
+    "rang": 21,
+    "origine": "Quelle hauteur de tabouret pour un bar de 90cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la chaise la plus vendue au monde ?",
+    "rang": 22,
+    "origine": "Quelles sont les chaises tendance pour 2026 ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelles sont les couleurs de fauteuils tendance pour 2026 ?",
+    "rang": 23,
+    "origine": "Quelles sont les chaises tendance pour 2026 ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelles sont les chaises à la mode ?",
+    "rang": 24,
+    "origine": "Quelles sont les chaises tendance pour 2026 ?",
+    "domaine": null
+   },
+   {
+    "q": "Où trouver des chaises de qualité ?",
+    "rang": 25,
+    "origine": "Quelles sont les chaises les plus solides ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelles sont les chaises tendance pour la salle à manger en 2026 ?",
+    "rang": 26,
+    "origine": "Quelles sont les chaises les plus solides ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la chaise la plus confortable au monde ?",
+    "rang": 27,
+    "origine": "Quelles sont les chaises les plus solides ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelles sont les marques de mobilier haut de gamme ?",
+    "rang": 28,
+    "origine": "Qui est un fabricant de chaises de bistrot ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle table avec des chaises bistrot ?",
+    "rang": 29,
+    "origine": "Qui est un fabricant de chaises de bistrot ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je trouver des banquettes professionnelles pour restaurant ?",
+    "rang": 30,
+    "origine": "Qui est un fabricant de chaises de bistrot ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment choisir un tabouret de bar ?",
+    "rang": 31,
+    "origine": "Où puis-je trouver un tabouret de bar contemporain ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel est le prix d'un tabouret en bois foncé ?",
+    "rang": 32,
+    "origine": "Où puis-je trouver des tabourets de bar en bois ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je acheter un tabouret en bois et métal ?",
+    "rang": 33,
+    "origine": "Où puis-je trouver des tabourets de bar en bois ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la hauteur d'assise idéale pour un tabouret de bar ?",
+    "rang": 34,
+    "origine": "Quelle hauteur de tabouret pour un bar de 80 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelles sont les dimensions standard d'un tabouret ?",
+    "rang": 35,
+    "origine": "Quelle hauteur de tabouret pour un bar de 80 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de tabouret de bar choisir pour une table de 90 cm de haut ?",
+    "rang": 36,
+    "origine": "Quelle hauteur de tabouret pour un bar de 80 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment puis-je refaire l'assise de mon tabouret de bar ?",
+    "rang": 37,
+    "origine": "Comment choisir un tabouret bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je acheter une chaise de bar de 65 cm de hauteur ?",
+    "rang": 38,
+    "origine": "Comment choisir un tabouret bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je trouver des tabourets de cuisine ?",
+    "rang": 39,
+    "origine": "Comment choisir un tabouret bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Où acheter du mobilier de qualité ?",
+    "rang": 40,
+    "origine": "Quelles sont les meilleures marques de mobilier ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la marque belge de mobilier ?",
+    "rang": 41,
+    "origine": "Quelles sont les meilleures marques de mobilier ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelles sont les tendances mobilier pour 2026 ?",
+    "rang": 42,
+    "origine": "Quelles sont les meilleures marques de mobilier ?",
+    "domaine": null
+   }
+  ],
+  "assoc": [
+   "Tabouret de bar solide et confortable",
+   "Tabouret de bar haute qualité",
+   "Tabouret de bar design italien",
+   "Tabouret de bar IKEA",
+   "Tabouret de bar design luxe",
+   "Tabouret de bar confortable avec dossier",
+   "Navigation par pages"
+  ],
+  "clics": 14,
+  "date": "2026-11-23T16:13:45.253Z"
+ },
+ "tabouret de bar pas cher bonne qualité": {
+  "paa": [],
+  "assoc": [
+   "Lot de 4 Tabouret de bar pas cher",
+   "Tabouret de bar pas cher Action",
+   "Tabouret de bar pas cher GIFI",
+   "Tabouret de bar pas cher Lot de 2",
+   "Tabouret de Bar pas cher Amazon",
+   "Tabouret de bar design italien",
+   "Navigation par pages"
+  ],
+  "clics": 0,
+  "date": "2026-11-23T16:14:01.545Z"
+ },
+ "quel poids supporte un tabouret de bar": {
+  "paa": [
+   {
+    "q": "Comment bien choisir son tabouret de bar ?",
+    "rang": 1,
+    "origine": "initiale",
+    "domaine": "leroymerlin.fr"
+   },
+   {
+    "q": "Quelle est la taille idéale d'un tabouret de bar ?",
+    "rang": 2,
+    "origine": "initiale",
+    "domaine": "delavelle-design.fr"
+   },
+   {
+    "q": "Quelle hauteur de tabouret de bar choisir pour une table de 90 cm de haut ?",
+    "rang": 3,
+    "origine": "initiale",
+    "domaine": "delavelle-design.fr"
+   },
+   {
+    "q": "Quel est le poids moyen d'une chaise ?",
+    "rang": 4,
+    "origine": "initiale",
+    "domaine": "axess-industries.com"
+   },
+   {
+    "q": "Quel est le prix d'un tabouret de bar ?",
+    "rang": 5,
+    "origine": "Comment bien choisir son tabouret de bar ?",
+    "domaine": "mondedutabouret.fr"
+   },
+   {
+    "q": "Comment puis-je refaire l'assise de mon tabouret de bar ?",
+    "rang": 6,
+    "origine": "Comment bien choisir son tabouret de bar ?",
+    "domaine": "4-pieds.com"
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour un bar de 88 cm ?",
+    "rang": 7,
+    "origine": "Quelle est la taille idéale d'un tabouret de bar ?",
+    "domaine": "delavelle-design.fr"
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour un bar de 110 cm ?",
+    "rang": 8,
+    "origine": "Quelle est la taille idéale d'un tabouret de bar ?",
+    "domaine": "jmf-mobilier.com"
+   },
+   {
+    "q": "Quelle est la hauteur standard d'un bar professionnel avec tabouret ?",
+    "rang": 9,
+    "origine": "Quelle est la taille idéale d'un tabouret de bar ?",
+    "domaine": "barcircus.com"
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour un ilot de 92 cm ?",
+    "rang": 10,
+    "origine": "Quelle hauteur de tabouret de bar choisir pour une table de 90 cm de haut ?",
+    "domaine": "maisonpavane.com"
+   },
+   {
+    "q": "Quelle hauteur de chaise est adaptée à une table de 85 cm ?",
+    "rang": 11,
+    "origine": "Quelle hauteur de tabouret de bar choisir pour une table de 90 cm de haut ?",
+    "domaine": "4-pieds.com"
+   },
+   {
+    "q": "Où puis-je trouver une chaise pour table haute de 90 cm ?",
+    "rang": 12,
+    "origine": "Quelle hauteur de tabouret de bar choisir pour une table de 90 cm de haut ?",
+    "domaine": "la-galette-de-chaise.fr"
+   },
+   {
+    "q": "Quel fauteuil pour personne obèse ?",
+    "rang": 13,
+    "origine": "Quel est le poids moyen d'une chaise ?",
+    "domaine": "prevenchute.com"
+   },
+   {
+    "q": "Quel poids peut supporter une chaise ?",
+    "rang": 14,
+    "origine": "Quel est le poids moyen d'une chaise ?",
+    "domaine": "hjh-office.fr"
+   },
+   {
+    "q": "Quelles sont les chaises les plus solides ?",
+    "rang": 15,
+    "origine": "Quel est le poids moyen d'une chaise ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment choisir un tabouret bar ?",
+    "rang": 16,
+    "origine": "Quel est le prix d'un tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je trouver des tabourets de bar réglables chez Maxi Bazar ?",
+    "rang": 17,
+    "origine": "Quel est le prix d'un tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je trouver des chaises de bar chez IKEA ?",
+    "rang": 18,
+    "origine": "Quel est le prix d'un tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je trouver un couvre-tabouret de bar ?",
+    "rang": 19,
+    "origine": "Comment puis-je refaire l'assise de mon tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la bonne hauteur pour un tabouret de bar ?",
+    "rang": 20,
+    "origine": "Comment puis-je refaire l'assise de mon tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment nettoyer des tabourets de bar ?",
+    "rang": 21,
+    "origine": "Comment puis-je refaire l'assise de mon tabouret de bar ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour un bar de 90cm ?",
+    "rang": 22,
+    "origine": "Quelle hauteur de tabouret pour un bar de 88 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de tabouret choisir pour un bar de 110 cm de hauteur ?",
+    "rang": 23,
+    "origine": "Quelle hauteur de tabouret pour un bar de 88 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour table de 100 cm ?",
+    "rang": 24,
+    "origine": "Quelle hauteur de tabouret pour un bar de 88 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de chaise pour table de 93 cm ?",
+    "rang": 25,
+    "origine": "Quelle hauteur de tabouret pour un bar de 110 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelles sont les dimensions standard d'un tabouret ?",
+    "rang": 26,
+    "origine": "Quelle hauteur de tabouret pour un bar de 110 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la hauteur idéale pour un mange-debout ?",
+    "rang": 27,
+    "origine": "Quelle est la hauteur standard d'un bar professionnel avec tabouret ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur pour 1 bar ?",
+    "rang": 28,
+    "origine": "Quelle est la hauteur standard d'un bar professionnel avec tabouret ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la taille idéale pour un bar ?",
+    "rang": 29,
+    "origine": "Quelle est la hauteur standard d'un bar professionnel avec tabouret ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de tabouret pour un bar de 85 cm ?",
+    "rang": 30,
+    "origine": "Quelle hauteur de tabouret pour un ilot de 92 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Comment choisir la hauteur d'un tabouret de bar ?",
+    "rang": 31,
+    "origine": "Quelle hauteur de tabouret pour un ilot de 92 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la hauteur d'un tabouret idéale pour un plan de travail de 90 cm ?",
+    "rang": 32,
+    "origine": "Quelle hauteur de chaise est adaptée à une table de 85 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je acheter une chaise de bar de 65 cm de hauteur ?",
+    "rang": 33,
+    "origine": "Quelle hauteur de chaise est adaptée à une table de 85 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de chaise pour bar 110 cm ?",
+    "rang": 34,
+    "origine": "Quelle hauteur de chaise est adaptée à une table de 85 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de chaise pour table de 92 cm ?",
+    "rang": 35,
+    "origine": "Où puis-je trouver une chaise pour table haute de 90 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Où puis-je trouver des chaises de bar pivotants ?",
+    "rang": 36,
+    "origine": "Où puis-je trouver une chaise pour table haute de 90 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle hauteur de chaise pour table 80 cm ?",
+    "rang": 37,
+    "origine": "Où puis-je trouver une chaise pour table haute de 90 cm ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel est le meilleur fauteuil pour une personne âgée ?",
+    "rang": 38,
+    "origine": "Quel fauteuil pour personne obèse ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel type de mobilier est adapté aux personnes obèses ?",
+    "rang": 39,
+    "origine": "Quel fauteuil pour personne obèse ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle est la hauteur d'assise idéale pour une personne âgée ?",
+    "rang": 40,
+    "origine": "Quel fauteuil pour personne obèse ?",
+    "domaine": null
+   },
+   {
+    "q": "Quelle chaise de bureau est adaptée à une personne obèse ?",
+    "rang": 41,
+    "origine": "Quel poids peut supporter une chaise ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel est le meilleur fauteuil quand on a mal au dos ?",
+    "rang": 42,
+    "origine": "Quel poids peut supporter une chaise ?",
+    "domaine": null
+   },
+   {
+    "q": "Quel âge arrêter une chaise haute ?",
+    "rang": 43,
+    "origine": "Quel poids peut supporter une chaise ?",
+    "domaine": null
+   }
+  ],
+  "assoc": [
+   "Tabouret de bar 150 kg",
+   "Tabouret de bar solide et confortable",
+   "Tabouret de bar poids lourd",
+   "Tabouret de bar pour personne forte",
+   "Tabouret de bar professionnel",
+   "Tabouret de bar haute qualité",
+   "Lot Tabouret de bar réglable",
+   "Tabouret de bar à lunité",
+   "Navigation par pages"
+  ],
+  "clics": 14,
+  "date": "2026-11-23T16:14:44.641Z"
  }
 }

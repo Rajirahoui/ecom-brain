@@ -77,7 +77,7 @@ for (const seed of seeds) {
   res[seed] = { paa: ordre.map(q => { const v = vus.get(q); return { q: v.q, rang: v.rang, origine: v.origine, domaine: v.domaine }; }), assoc: r.assoc, clics, date: new Date().toISOString() };
   fs.writeFileSync(OUT, JSON.stringify(res, null, 1));
   log(seed, '| PAA', ordre.length, '| clics', clics, '|', ordre.slice(0, 2).join(' / '));
-  await sleep(9000 + Math.random() * 7000);
+  await sleep(18000 + Math.random() * 12000); // 18 à 30 s : captcha au bout de 43 recherches à 2 par minute le 23/11
 }
 log('FINI', Object.keys(res).length, 'requêtes');
 await b.close();
